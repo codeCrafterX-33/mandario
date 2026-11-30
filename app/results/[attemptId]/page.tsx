@@ -1,0 +1,106 @@
+import { snapshotPaperConfig } from "@/lib/hsk-paper";
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
+import { auth } from "@clerk/nextjs/server";
+import { ExamAttemptStatus } from "@/generated/prisma/enums";
+import { ResultsSummary } from "@/components/results/ResultsSummary";
+import { ReviewPanel } from "@/components/results/ReviewPanel";
+import { getAttemptAnswers } from "@/lib/exam-attempt";
+import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
+import { storedQuestionSelect } from "@/lib/exam-questions";
+import { scoreExamAttempt } from "@/lib/exam-scoring";
+import { canAccessMockExam } from "@/lib/course-membership";
+import { prismadb } from "@/lib/prismadb";
+
+export const dynamic = "force-dynamic";
+
+export default async function ExamResultsPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ attemptId: string }>;
+  searchParams: Promise<{ question?: string }>;
+}) {
+  const { attemptId } = await params;
+  const { question } = await searchParams;
+  const { userId } = await auth();
+
+  if (!userId) {
+    redirect("/sign-in");
+  }
+
+  const attempt = await prismadb.examAttempt.findFirst({
+    where: { id: attemptId, userId },
+    include: {
+      exam: {
+        select: {
+          slug: true,
+          title: true,
+          questions: {
+            orderBy: [{ createdAt: "asc" as const }, { id: "asc" as const }],
+            select: storedQuestionSelect,
+          },
+        },
+      },
+    },
+  });
+
+  if (!attempt) {
+    notFound();
+  }
+
+  if (!(await canAccessMockExam(userId, attempt.examId))) {
+    redirect("/profile/access");
+  }
+
+  if (attempt.status === ExamAttemptStatus.IN_PROGRESS) {
+    redirect(`/exam/${attempt.exam.slug}/attempt`);
+  }
+
+  const questions = resolveAttemptQuestions(
+    attempt.questionSnapshot,
+    attempt.exam.questions,
+  );
+  const review = scoreExamAttempt(questions, getAttemptAnswers(attempt.answers));
+  const percentage = Number(attempt.score);
+  const requestedQuestionId = Number.parseInt(question ?? "", 10);
+  const initialQuestionId = review.questions.some((q) => q.id === requestedQuestionId)
+    ? requestedQuestionId
+    : undefined;
+
+  return (
+    <main className="min-h-screen bg-paper px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+      <div className="mx-auto max-w-6xl">
+        <Link className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700" href="/hsk-exams">
+          ← Back to HSK Exams
+        </Link>
+
+        <header className="mt-6">
+          <p className="text-xs font-bold uppercase tracking-widest text-vermilion-600">
+            Exam Results
+          </p>
+          <h1 className="mt-2 text-3xl font-black text-ink sm:text-5xl">
+            {attempt.exam.title}
+          </h1>
+        </header>
+
+        {snapshotPaperConfig(attempt.questionSnapshot) ? <p className="mt-5 rounded-xl bg-white p-4 text-sm text-zinc-600">Practice accuracy: this percentage counts correct answers out of 60, with listening and reading breakdowns below. It is not an official scaled HSK certificate score.</p> : null}
+        <div className="mt-8">
+          <ResultsSummary
+            correctCount={attempt.correctCount}
+            incorrectCount={attempt.incorrectCount}
+            isPassed={percentage >= 60}
+            percentage={percentage}
+            sections={review.sections}
+            totalQuestions={questions.length}
+            unansweredCount={review.unansweredCount}
+          />
+        </div>
+
+        <Link className="mt-8 inline-flex rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${attempt.exam.slug}/start`}>Retake Exam</Link>
+
+        <ReviewPanel initialQuestionId={initialQuestionId} questions={review.questions} />
+      </div>
+    </main>
+  );
+}

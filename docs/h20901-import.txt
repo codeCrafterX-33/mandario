@@ -1,0 +1,39 @@
+H20901 IMPORT
+
+Added HSK 2 · H20901 Full Paper, free for signed-in learners, using the existing original-paper exam flow.
+
+CONTENT
+- content/exams/h20901/paper.json: 60 ordered questions, official answer choices, native Chinese/pinyin presentation, and private answer explanations/listening transcripts.
+- content/exams/h20901/source-verification.json: source SHA-256 hashes, source page ranges, picture crop coordinates, and listening item anchor checks.
+- storage/exams/h20901/: 27 picture WebPs and the full original listening track compressed to mono 48 kbps MP3 (about 9.4 MB total).
+- Original source files were not altered. Source PDF pages 2-13 contain questions, 14-17 contain the listening script, and 18 contains the answer key. No original PDF, transcript file or answer-key file is served by the media endpoint.
+- Listening 21-35 uses native hanzi/pinyin choices. All 25 reading questions use native ruby presentation. Only real picture choices remain raster images.
+
+TIMING
+The encoded browser track is 1559.771429 seconds. Listening lasts 1560 seconds, followed by 180 seconds of answer transfer/checking and 1320 seconds of reading: 3060 seconds total, or 51 minutes. The full recording retains instructions, repeated questions, and trailing audio; it has not been rearranged into synthetic question clips.
+Local faster-whisper small Chinese recognition was compared with the printed script. All 35 item anchors match in source order, including the final ticket-date dialogue and closing announcement. This is recognition-assisted verification, not a claim of a separate human listening review. Anchor timestamps identify a recognized occurrence, which may be the second repetition.
+
+IMPORT
+Use Node 22 (the project supports Node >=20 <23).
+node --import tsx scripts/import-h20901.ts
+node --import tsx scripts/import-h20901.ts --apply
+
+The first command validates structure, choice indices, ruby option order and asset existence without database writes. The second creates the exam and questions atomically with an audit log. Identical imports are no-ops. Changed existing H20901 content is rejected, including when attempts exist. No seed rerun, schema migration, overwrite or learner attempt deletion is required.
+The original scripts/import-h21004.ts command now shares the importer. Its existing pre-attempt correction flag remains restricted to H21004. H21004 content and media remain unchanged.
+The authenticated media route has an explicit two-paper registration, strict filename allowlist, ownership/access checks, reading-phase locks and MP3 byte-range support.
+Ship storage/exams/h20901 with the Node application when deploying. The Neon import does not deploy application code or local media files to a hosted frontend.
+
+VERIFICATION
+- npm run db:validate: passed.
+- npm run typecheck: passed.
+- npm test: all 31 tests passed, including source key agreement for all 60 questions, F-answer preservation, scoring, phase boundaries, native pinyin, picture existence and traversal/source-file rejection.
+- Both H20901 and H21004 importer dry runs passed.
+- Final compressed audio decoded fully without errors; browser metadata reports 1559.771429 seconds and active playback was observed.
+- Fresh disposable PostgreSQL database: applied existing migrations locally, imported H20901 twice (second run no-op), exercised actual production start/save/submit/results/media handlers using test Clerk identity stubs. Concurrent start, stale revisions, early-submit denial, cross-user denial, anonymous denial, reading locks, byte ranges, 60/60 score, results rendering and retake preservation passed.
+- Browser QA on an isolated /tmp preview with a fixed test identity and disposable local database: started exam, played timed audio, selected true/false and F picture choices, navigated listening and reading questions, checked native pinyin wrapping, saved answers, submitted with unanswered confirmation, and verified 7 correct / 53 unanswered plus review filtering and loaded images. Only the disposable attempt timestamps were advanced to test the reading transition; no real learner clock or attempt was changed.
+- Main-app preview started on Node 22 at `http://localhost:3002`. The HSK 2 catalog visibly lists H20901 and H21004; the H20901 detail page shows Free, 51 minutes, and 60 questions. Port 3002 was used because another server was already listening on port 3000. The app and media changes are local and have not been deployed.
+- Neon read-back confirms H20901 is free, 51 minutes, and has 60 question rows. The pre-existing records kept the same before/after fingerprint: five exams, 74 questions, and three attempts (digest `337214255739d36947cc4f8a71792335ee82087add9a103f6e1c6cf410334d5a`). H20901 has no learner attempts.
+
+TEST COMMAND
+DATABASE_URL=postgresql://<local-test-user>@127.0.0.1:<port>/mandario_hsk_paper_<suffix> node --import tsx scripts/verify-h20901-local.mjs
+The handler check refuses non-local databases and database names outside that disposable prefix. It creates test identities/attempts only in that database; it does not clean up or delete learner data.

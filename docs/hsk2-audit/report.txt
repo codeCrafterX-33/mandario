@@ -1,0 +1,277 @@
+HSK 2 RESOURCE AUDIT - 2026-12-01
+
+Source: /Users/codecrafterx/Desktop/HSK RESOURCES/真题/HSK2级真题 30套
+
+RESULT
+30 folders; 29 distinct sets: 28 numbered exam codes and one official sample.
+148 resource files: 85 PDFs, 23 DOCs, 2 DOCXs, 28 MP3s, 10 WMAs. Hidden Finder files and two Thumbs.db files excluded.
+73 byte-distinct PDFs; all 591 unique PDF pages rendered and reviewed at contact-sheet scale. 679 PDF pages including duplicate copies.
+28 complete source answer keys extracted (1,680 answers). All contain exactly questions 1-60; duplicate key sources agree; answer symbols checked against section ranges.
+38 audio files decoded in full. 37 report no decoder errors. H21555C reports one error despite process exit code 0.
+26 distinct sets have a question paper, complete answer key, and audio that decoded without errors. This includes two scan-only papers and WMA sources requiring conversion; it is not publication readiness.
+
+IMPORTANT FINDINGS
+- Folder 21110 contains H21220, not H21110. Its three PDFs exactly match the corresponding files in 21220; count this paper once.
+- 20000 is the official sample exam with introductory material, transcript, answers, sample answer card and administration notes.
+- H21334 lacks both an answer key and a transcript. Its PDF contains questions only.
+- H21440 lacks audio. It is suitable for 25 reading items only until listening audio is supplied.
+- H21336/H21339 are faint scans with no usable question text layer. Their DOCX answer keys are complete.
+- H21555C is MP3Wrap audio with unreliable reported duration and a decoder error; inspect before use.
+- H21004/H21005 files named 试题及答案 contain no answer-key section. Use the actual keys identified below.
+- Reading passages and questions sometimes continue onto the next page. Sparse pages are not automatically missing material.
+- PDF pinyin and hanzi often extract in interleaved order; plain text extraction is not safe final exam content.
+- Legacy DOC files that macOS textutil failed to decode were successfully read via bundled LibreOffice, without editing originals.
+
+REVIEW BOUNDARIES
+This audit establishes file identities, source roles, page structure, key completeness, duplicate relationships, extraction limitations and audio decode integrity.
+The contact-sheet review checks visible page structure and scan quality, not character-perfect transcription of every question.
+Audio decoding is a technical integrity check, not listening/transcribing all recordings or verifying spoken paper codes, item order, pronunciation or silence.
+Answer keys are source answers; their pedagogical correctness has not been independently re-solved for every question.
+No exam has been imported, no database records were modified, and original resources were not altered.
+
+FOLDER-BY-FOLDER SOURCE MAP
+All paths below are relative to the source folder. Page numbers refer to PDF pages (1-based), not printed footer numbering.
+
+20000 -> SAMPLE-HSK2
+  Status: AUDIO_CONVERSION_REQUIRED
+  Questions: 20000/HSK2.pdf (32 PDF pages)
+  Answers: 20000/HSK2.pdf; page 27; 60 answers
+  Transcript: 20000/HSK2.pdf
+  Audio: 20000/level-2.wma
+  Note: Official sample paper, not a numbered past paper. Questions PDF pp.7-18; transcript pp.19-26; key p.27; cover p.5.
+
+20901 -> H20901
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 20901/H20901.pdf (18 PDF pages)
+  Answers: 20901/H20901.pdf; page 18; 60 answers
+  Transcript: 20901/H20901.pdf
+  Audio: 20901/H20901.mp3
+  Note: Combined PDF: questions pp.2-13; transcript pp.14-17; answers p.18.
+
+20902 -> H20902
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 20902/H20902.pdf (19 PDF pages)
+  Answers: 20902/H20902答案.pdf; page 1; 60 answers
+  Transcript: 20902/H20902听力材料.pdf
+  Audio: 20902/H20902.mp3
+
+21003 -> H21003
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21003/H21003.pdf (18 PDF pages)
+  Answers: 21003/H21003.pdf; page 18; 60 answers
+  Transcript: 21003/H21003.pdf
+  Audio: 21003/H21003.mp3
+  Note: Combined PDF: questions pp.2-13; transcript pp.14-17; answers p.18.
+
+21004 -> H21004
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21004/H21004.pdf (18 PDF pages)
+  Answers: 21004/H21004.pdf; page 18; 60 answers
+  Transcript: 21004/H21004.pdf
+  Audio: 21004/H21004.mp3
+  Note: Combined PDF: questions pp.2-13; transcript pp.14-17; answers p.18.
+  Note: 试题.pdf is a byte-identical copy of the main combined PDF. 试题及答案.pdf is an alternate question-only layout despite its name.
+
+21005 -> H21005
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21005/H21005.pdf (18 PDF pages)
+  Answers: 21005/H21005.pdf; page 18; 60 answers
+  Transcript: 21005/H21005.pdf
+  Audio: 21005/H21005.mp3
+  Note: Combined PDF: questions pp.2-13; transcript pp.14-17; answers p.18.
+  Note: 试题.pdf is a byte-identical copy of the main combined PDF. 试题及答案.pdf is an alternate question-only layout despite its name.
+
+21006 -> H21006
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21006/H21006试题.pdf (13 PDF pages)
+  Answers: 21006/H21006答案.pdf; page 1; 60 answers
+  Transcript: 21006/H21006听力文本.pdf
+  Audio: 21006/H21006.mp3
+  Note: Use extractable 试题.pdf (13 pages) instead of the scan H21006.pdf. Use H21006答案.pdf instead of the scanned answer sheet with a space in its name. Two MP3 encodings have near-equal durations.
+
+21007 -> H21007
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21007/H21007_35797__21367.pdf (14 PDF pages)
+  Answers: 21007/H21007_31572__26696.pdf; page 1; 60 answers
+  Transcript: 21007/H21007_21548__21147__26448__26009.pdf
+  Audio: 21007/H21007.mp3
+  Note: Use extractable _35797__21367.pdf instead of the scan H21007.pdf. _21548__21147__26448__26009 means listening transcript; _31572__26696 means answers. Alternate layout splits a reading item across pages.
+
+21008 -> H21008
+  Status: AUDIO_CONVERSION_REQUIRED
+  Questions: 21008/H21008试卷.pdf (14 PDF pages)
+  Answers: 21008/H21008答案.pdf; page 1; 60 answers
+  Transcript: 21008/H21008听力材料.pdf
+  Audio: 21008/H21008听力.wma
+  Note: WMA-only listening source; convert a copy to browser-compatible audio before import. Reading layout splits an item across pages.
+
+21009 -> H21009
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21009/H21009_35797__21367.pdf (14 PDF pages)
+  Answers: 21009/H21009_31572__26696.pdf; page 1; 60 answers
+  Transcript: 21009/H21009_21548__21147__26448__26009.pdf
+  Audio: 21009/HSK2 - H21009.mp3
+  Note: _35797__21367 is the question paper; _21548__21147__26448__26009 is the transcript; _31572__26696 is the answer key.
+
+21110 -> H21220
+  Duplicate of folder 21220; do not import twice.
+  Note: Question PDF, transcript PDF, and answer PDF are byte-identical to folder 21220. Audio is a different encoding; spoken alignment not checked.
+
+21112 -> H21112
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21112/H21112_35797__21367.pdf (14 PDF pages)
+  Answers: 21112/H21112_31572__26696.pdf; page 1; 60 answers
+  Transcript: 21112/H21112_21548__21147__26448__26009.pdf
+  Audio: 21112/HSK2 - H21112.mp3
+  Note: _35797__21367 is the question paper; _21548__21147__26448__26009 is the transcript; _31572__26696 is the answer key.
+
+21113 -> H21113
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21113/H21113_35797__21367.pdf (14 PDF pages)
+  Answers: 21113/H21113_31572__26696.pdf; page 1; 60 answers
+  Transcript: 21113/H21113_21548__21147__26448__26009.pdf
+  Audio: 21113/HSK2 - H21113.mp3
+  Note: _35797__21367 is the question paper; _21548__21147__26448__26009 is the transcript; _31572__26696 is the answer key.
+
+21220 -> H21220
+  Status: AUDIO_CONVERSION_REQUIRED
+  Questions: 21220/H21220.pdf (14 PDF pages)
+  Answers: 21220/H21220答案.pdf; page 1; 60 answers
+  Transcript: 21220/H21220听力材料.pdf
+  Audio: 21220/H21220.wma
+
+21221 -> H21221
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21221/H21221.pdf (14 PDF pages)
+  Answers: 21221/H21221答案.pdf; page 1; 60 answers
+  Transcript: 21221/H21221_21548__21147__26448__26009.pdf; 21221/H21221听力材料.pdf
+  Audio: 21221/HSK2 - H21221.mp3
+
+21222 -> H21222
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21222/H21222.pdf (14 PDF pages)
+  Answers: 21222/H21222答案.pdf; page 1; 60 answers
+  Transcript: 21222/H21222_21548__21147__26448__26009.pdf; 21222/H21222听力材料.pdf
+  Audio: 21222/HSK2 - H21222.mp3
+
+21223 -> H21223
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21223/H21223.pdf (14 PDF pages)
+  Answers: 21223/H21223答案.pdf; page 1; 60 answers
+  Transcript: 21223/H21223_21548__21147__26448__26009.pdf; 21223/H21223听力材料.pdf
+  Audio: 21223/HSK2 - H21223.mp3
+
+21329 -> H21329
+  Status: AUDIO_CONVERSION_REQUIRED
+  Questions: 21329/H21329.pdf (14 PDF pages)
+  Answers: 21329/H21329答案.pdf; page 1; 60 answers
+  Transcript: 21329/H21329听力材料.pdf
+  Audio: 21329/H21329.wma
+  Note: WMA-only listening source; convert a copy to browser-compatible audio before import.
+
+21330 -> H21330
+  Status: AUDIO_CONVERSION_REQUIRED
+  Questions: 21330/H21330.pdf (14 PDF pages)
+  Answers: 21330/H21330答案.pdf; page 1; 60 answers
+  Transcript: 21330/H21330听力材料.pdf
+  Audio: 21330/H21330.wma
+  Note: WMA-only listening source; convert a copy to browser-compatible audio before import.
+
+21331 -> H21331
+  Status: AUDIO_CONVERSION_REQUIRED
+  Questions: 21331/H21331.pdf (14 PDF pages)
+  Answers: 21331/H21331答案.pdf; page 1; 60 answers
+  Transcript: 21331/H21331听力材料.pdf
+  Audio: 21331/H21331.wma
+  Note: WMA-only listening source; convert a copy to browser-compatible audio before import.
+
+21332 -> H21332
+  Status: AUDIO_CONVERSION_REQUIRED
+  Questions: 21332/H21332.pdf (14 PDF pages)
+  Answers: 21332/H21332答案.pdf; page 1; 60 answers
+  Transcript: 21332/H21332听力材料.pdf
+  Audio: 21332/H21332.wma
+  Note: WMA-only listening source; convert a copy to browser-compatible audio before import.
+
+21333 -> H21333
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21333/H21333.pdf (14 PDF pages)
+  Answers: 21333/H21333▌≡▌╕.doc; page 1; 60 answers
+  Transcript: 21333/H21333▌²-ª▌--╧.doc
+  Audio: 21333/H21333.mp3
+  Note: Garbled filename ▌²-ª▌--╧ is the listening transcript; ▌≡▌╕ is the full answer key.
+
+21334 -> H21334
+  Status: MISSING_ANSWER_KEY
+  Questions: 21334/H21334.pdf (14 PDF pages)
+  Answers: MISSING
+  Transcript: NOT FOUND
+  Audio: 21334/H21334.mp3
+  Note: No answer key or listening transcript found; PDF ends with question 60 and does not embed answers. Do not infer listening answers.
+
+21335 -> H21335
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21335/H21335.pdf (14 PDF pages)
+  Answers: 21335/H21335_Loesung.pdf; page 1; 60 answers
+  Transcript: 21335/H21335_Transkript.doc
+  Audio: 21335/H21335.mp3
+  Note: Loesung.pdf is the 60-answer key; Transkript.doc is the listening transcript.
+
+21336 -> H21336
+  Status: OCR_REQUIRED
+  Questions: 21336/H21336.pdf (14 PDF pages)
+  Answers: 21336/H21336卷答案.docx; page 1; 60 answers
+  Transcript: NOT FOUND
+  Audio: 21336/H21336.mp3
+  Note: Faint image-only 14-page paper; needs OCR/manual verification and image extraction. DOCX key contains all 60 answers (X means false). No separate listening transcript found.
+
+21339 -> H21339
+  Status: OCR_REQUIRED
+  Questions: 21339/H21339.pdf (14 PDF pages)
+  Answers: 21339/H21339卷答案.docx; page 1; 60 answers
+  Transcript: NOT FOUND
+  Audio: 21339/H21339.mp3
+  Note: Faint image-only 14-page paper; needs OCR/manual verification and image extraction. DOCX key contains all 60 answers (X means false). No separate listening transcript found.
+
+21440（缺听力，可做笔试） -> H21440
+  Status: READING_ONLY
+  Questions: 21440（缺听力，可做笔试）/H21440卷.pdf (14 PDF pages)
+  Answers: 21440（缺听力，可做笔试）/H21440答案.doc; page 1; 60 answers
+  Transcript: NOT FOUND
+  Audio: MISSING
+  Note: No audio or listening transcript in this folder. Reading questions 36-60 can form a separate 25-question reading practice set.
+
+21555B -> H21555B
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21555B/H21555B试卷.pdf (14 PDF pages)
+  Answers: 21555B/H21555B答案.doc; page 1; 60 answers
+  Transcript: 21555B/H21555B听力文本.doc; 21555B/H21555B听力文本.pdf
+  Audio: 21555B/H21555B.mp3
+
+21555C -> H21555C
+  Status: AUDIO_REVIEW_REQUIRED
+  Questions: 21555C/H21555C试卷.pdf (14 PDF pages)
+  Answers: 21555C/H21555C答案.doc; page 1; 60 answers
+  Transcript: 21555C/H21555C听力文本.doc
+  Audio: 21555C/H21555C.mp3
+  Note: MP3Wrap metadata; ffprobe reports 23:26.01, full decode reaches 26:15.47. One decoder error and 12,460 bytes of initial junk reported. Inspect/repackage a copy and verify all 35 listening items before release; missing speech has not been established.
+
+21555D -> H21555D
+  Status: SOURCE_COMPONENTS_PRESENT
+  Questions: 21555D/H21555D.pdf (14 PDF pages)
+  Answers: 21555D/H21555D答案.doc; page 1; 60 answers
+  Transcript: 21555D/H21555D听力文本.doc
+  Audio: 21555D/H21555D.mp3
+
+IMPORT RECOMMENDATION
+Start with clean, extractable papers with complete keys and transcripts, such as H20901, H21003 and H21005. Keep the sample separate and deduplicate H21220.
+Use each source key exactly; preserve image-choice labels and the six-option A-F sections. Handle X/×/√ as true/false, not letter choices.
+Keep transcripts and answer keys out of in-progress exam prompts. Retain the original full listening order; establish timing from decoded browser audio.
+Leave H21334 unscored until its key is located, offer H21440 as reading-only, and hold H21555C for audio review.
+Verify scan OCR, image crops, question-to-option mappings and all key indices before database import. Preserve the existing H21004 paper and prior attempts.
+
+EVIDENCE FILES
+inventory.json: per-file SHA-256, PDF page counts, text/image extraction metadata, observed paper codes, audio metadata.
+source-map.json: recommended question, answer, transcript and audio sources for every folder.
+answer-keys.json: normalized complete answer keys with original source file and page locators.
+audio-integrity.json: full audio decode results, including non-fatal decoder messages.

@@ -1,0 +1,664 @@
+{
+  "paper": "H20901",
+  "sourceFiles": [
+    {
+      "name": "H20901.pdf",
+      "sha256": "61575a9aa25c564e0d7fe147d52c10da49581543ec597074701bce4a308affe9"
+    },
+    {
+      "name": "H20901.mp3",
+      "sha256": "3d443c0b087ad46a295f4ddbce45d11d38eba9e4ab444f283686483044f37342"
+    }
+  ],
+  "pdfPages": {
+    "questions": [
+      2,
+      13
+    ],
+    "transcript": [
+      14,
+      17
+    ],
+    "answerKey": [
+      18,
+      18
+    ]
+  },
+  "audio": {
+    "encoding": "MP3, mono, 44.1 kHz, 48 kbps",
+    "encodedDurationSeconds": 1559.771429,
+    "listeningPeriodSeconds": 1560,
+    "transferSeconds": 180,
+    "readingSeconds": 1320,
+    "method": "Local faster-whisper small Chinese recognition compared with the supplied printed listening script. All 35 item anchors matched in order. Timestamps refer to a recognized occurrence (the recording repeats items), not precise per-question clip boundaries. No synthetic speech or question reordering.",
+    "endAnnouncementSeconds": 1523.2,
+    "itemAnchors": [
+      {
+        "number": 1,
+        "startSeconds": 110.22,
+        "similarity": 1,
+        "sourceAnchor": "我买了一个新电视。",
+        "recognizedAnchor": "我买了一个新电视。"
+      },
+      {
+        "number": 2,
+        "startSeconds": 127.32,
+        "similarity": 1,
+        "sourceAnchor": "对不起，我错了。",
+        "recognizedAnchor": "对不起,我错了。"
+      },
+      {
+        "number": 3,
+        "startSeconds": 144.26,
+        "similarity": 1,
+        "sourceAnchor": "再见，欢迎您下次再来。",
+        "recognizedAnchor": "再见! 欢迎您下次再来!"
+      },
+      {
+        "number": 4,
+        "startSeconds": 163.24,
+        "similarity": 1,
+        "sourceAnchor": "这是他给妻子买的。",
+        "recognizedAnchor": "这是她给妻子买的。"
+      },
+      {
+        "number": 5,
+        "startSeconds": 180.53,
+        "similarity": 1,
+        "sourceAnchor": "女儿让我回家的时候买些鸡蛋。",
+        "recognizedAnchor": "女儿让我回家的时候买些鸡蛋。"
+      },
+      {
+        "number": 6,
+        "startSeconds": 200.43,
+        "similarity": 1,
+        "sourceAnchor": "他回来的时候，我正在洗衣服呢。",
+        "recognizedAnchor": "她回来的时候,我正在洗衣服呢。"
+      },
+      {
+        "number": 7,
+        "startSeconds": 221.34,
+        "similarity": 1,
+        "sourceAnchor": "服务员，请给我来一杯咖啡。",
+        "recognizedAnchor": "服务员,请给我来一杯咖啡。"
+      },
+      {
+        "number": 8,
+        "startSeconds": 231.98,
+        "similarity": 1,
+        "sourceAnchor": "爸爸，你别走。",
+        "recognizedAnchor": "爸爸,你别走。"
+      },
+      {
+        "number": 9,
+        "startSeconds": 257.1,
+        "similarity": 1,
+        "sourceAnchor": "王小姐的猫是黑色的。",
+        "recognizedAnchor": "王小姐的猫是黑色的。"
+      },
+      {
+        "number": 10,
+        "startSeconds": 275.33,
+        "similarity": 1,
+        "sourceAnchor": "今天要做的事情真多。",
+        "recognizedAnchor": "今天要做的事情真多。"
+      },
+      {
+        "number": 11,
+        "startSeconds": 331.36,
+        "similarity": 1,
+        "sourceAnchor": "女：后面，最右边的是我，找到了吗？",
+        "recognizedAnchor": "十一,后面,最右边的是我。找到了吗?"
+      },
+      {
+        "number": 12,
+        "startSeconds": 376.52,
+        "similarity": 1,
+        "sourceAnchor": "男：生日快乐！这是我送给你的。",
+        "recognizedAnchor": "生日快乐,这是我送给你的。"
+      },
+      {
+        "number": 13,
+        "startSeconds": 404.74,
+        "similarity": 1,
+        "sourceAnchor": "女：谁来回答这个问题？",
+        "recognizedAnchor": "谁来回答这个问题?"
+      },
+      {
+        "number": 14,
+        "startSeconds": 431.25,
+        "similarity": 0.88,
+        "sourceAnchor": "男：再来点儿米饭吧，你吃得太少了。",
+        "recognizedAnchor": "再来点米饭吧。你吃的太少了。"
+      },
+      {
+        "number": 15,
+        "startSeconds": 464.51,
+        "similarity": 1,
+        "sourceAnchor": "女：这几件怎么样？你试一试？",
+        "recognizedAnchor": "这几件怎么样? 你试一试。"
+      },
+      {
+        "number": 16,
+        "startSeconds": 505.0,
+        "similarity": 1,
+        "sourceAnchor": "男：你那儿有今天的报纸吗？",
+        "recognizedAnchor": "你那儿有今天的报纸吗?"
+      },
+      {
+        "number": 17,
+        "startSeconds": 544.39,
+        "similarity": 1,
+        "sourceAnchor": "女：告诉我，哪个最漂亮？",
+        "recognizedAnchor": "告诉我,哪个最漂亮?"
+      },
+      {
+        "number": 18,
+        "startSeconds": 574.52,
+        "similarity": 1,
+        "sourceAnchor": "男：您做什么工作？",
+        "recognizedAnchor": "您做什么工作?"
+      },
+      {
+        "number": 19,
+        "startSeconds": 601.58,
+        "similarity": 1,
+        "sourceAnchor": "女：现在是八点，不是七点。",
+        "recognizedAnchor": "现在是八点,不是七点。"
+      },
+      {
+        "number": 20,
+        "startSeconds": 635.52,
+        "similarity": 1,
+        "sourceAnchor": "男：这是李小姐的电影票，你能帮我给她吗？",
+        "recognizedAnchor": "这是李小姐的电影票。你能帮我给她吗?"
+      },
+      {
+        "number": 21,
+        "startSeconds": 726.33,
+        "similarity": 1,
+        "sourceAnchor": "男：天气太热了，家里有西瓜吗？",
+        "recognizedAnchor": "天气太热了,家里有西瓜吗?"
+      },
+      {
+        "number": 22,
+        "startSeconds": 771.6,
+        "similarity": 1,
+        "sourceAnchor": "女：您是第一次来我们这儿吗？",
+        "recognizedAnchor": "您是第一次来我们这儿吗?"
+      },
+      {
+        "number": 23,
+        "startSeconds": 816.89,
+        "similarity": 1,
+        "sourceAnchor": "男：你妹妹现在还住在学校里？",
+        "recognizedAnchor": "你妹妹现在还住在学校里?"
+      },
+      {
+        "number": 24,
+        "startSeconds": 879.58,
+        "similarity": 1,
+        "sourceAnchor": "女：今天你准备几点起床？",
+        "recognizedAnchor": "今天你准备几点起床?"
+      },
+      {
+        "number": 25,
+        "startSeconds": 906.96,
+        "similarity": 1,
+        "sourceAnchor": "男：小刘，中午有人给我打电话吗？",
+        "recognizedAnchor": "小刘,中午有人给我打电话吗?"
+      },
+      {
+        "number": 26,
+        "startSeconds": 957.9,
+        "similarity": 0.769,
+        "sourceAnchor": "女：今天太晚了，我们别去小张家了。",
+        "recognizedAnchor": "今天太晚了。我們別去小張家了。"
+      },
+      {
+        "number": 27,
+        "startSeconds": 1004.72,
+        "similarity": 1,
+        "sourceAnchor": "男：鱼真便宜，现在三块钱一斤了。",
+        "recognizedAnchor": "鱼真便宜,现在三块钱一斤了。"
+      },
+      {
+        "number": 28,
+        "startSeconds": 1046.41,
+        "similarity": 0.968,
+        "sourceAnchor": "女：你多穿件儿衣服，外面阴天，可能会下雨。",
+        "recognizedAnchor": "你多穿件衣服,外面阴天,可能会下雨。"
+      },
+      {
+        "number": 29,
+        "startSeconds": 1095.0,
+        "similarity": 0.957,
+        "sourceAnchor": "男：吃点儿水果吧？水果在桌子上。",
+        "recognizedAnchor": "吃点水果吧。水果在桌子上。"
+      },
+      {
+        "number": 30,
+        "startSeconds": 1137.75,
+        "similarity": 1,
+        "sourceAnchor": "女：明天下午你去唱歌吗？",
+        "recognizedAnchor": "明天下午,你去唱歌吗?"
+      },
+      {
+        "number": 31,
+        "startSeconds": 1242.35,
+        "similarity": 1,
+        "sourceAnchor": "女：你学汉语多长时间了？",
+        "recognizedAnchor": "你学汉语多长时间了?"
+      },
+      {
+        "number": 32,
+        "startSeconds": 1296.58,
+        "similarity": 1,
+        "sourceAnchor": "女：这个椅子怎么样？",
+        "recognizedAnchor": "这个椅子怎么样?"
+      },
+      {
+        "number": 33,
+        "startSeconds": 1357.68,
+        "similarity": 1,
+        "sourceAnchor": "男：听说你们学校很大，老师很多。",
+        "recognizedAnchor": "听说你们学校很大,老师很多。"
+      },
+      {
+        "number": 34,
+        "startSeconds": 1435.58,
+        "similarity": 1,
+        "sourceAnchor": "女：吃药了吗？现在身体怎么样？",
+        "recognizedAnchor": "34. 吃药了吗? 现在身体怎么样?"
+      },
+      {
+        "number": 35,
+        "startSeconds": 1500.63,
+        "similarity": 0.857,
+        "sourceAnchor": "男：请问，十四号到北京的车票还有吗？",
+        "recognizedAnchor": "请问,14号到北京的车票还有吗?"
+      }
+    ]
+  },
+  "pictures": [
+    {
+      "asset": "q1.webp",
+      "pdf_page": 2,
+      "bbox": [
+        229.2799988,
+        350.9600067,
+        310.7079926,
+        422.8600006
+      ],
+      "size": [
+        226,
+        200
+      ]
+    },
+    {
+      "asset": "q2.webp",
+      "pdf_page": 2,
+      "bbox": [
+        222.6199951,
+        432.9199982,
+        317.5399933,
+        505.3600006
+      ],
+      "size": [
+        263,
+        201
+      ]
+    },
+    {
+      "asset": "q3.webp",
+      "pdf_page": 2,
+      "bbox": [
+        238.3999939,
+        511.1600036,
+        301.6179962,
+        591.5200043
+      ],
+      "size": [
+        176,
+        224
+      ]
+    },
+    {
+      "asset": "q4.webp",
+      "pdf_page": 2,
+      "bbox": [
+        233.3600006,
+        601.3399962999999,
+        306.6399994,
+        669.5800018
+      ],
+      "size": [
+        204,
+        190
+      ]
+    },
+    {
+      "asset": "q5.webp",
+      "pdf_page": 2,
+      "bbox": [
+        231.0800018,
+        676.5200043,
+        309.1320038,
+        754.8999939
+      ],
+      "size": [
+        217,
+        218
+      ]
+    },
+    {
+      "asset": "q6.webp",
+      "pdf_page": 3,
+      "bbox": [
+        237.7400055,
+        106.03999329999999,
+        302.35900879999997,
+        185.9199982
+      ],
+      "size": [
+        179,
+        222
+      ]
+    },
+    {
+      "asset": "q7.webp",
+      "pdf_page": 3,
+      "bbox": [
+        225.8000031,
+        196.4599915,
+        314.4550019,
+        265.5399933
+      ],
+      "size": [
+        247,
+        192
+      ]
+    },
+    {
+      "asset": "q8.webp",
+      "pdf_page": 3,
+      "bbox": [
+        235.3999939,
+        276.4400024,
+        304.8609924,
+        355.7200012
+      ],
+      "size": [
+        193,
+        220
+      ]
+    },
+    {
+      "asset": "q9.webp",
+      "pdf_page": 3,
+      "bbox": [
+        240.2599945,
+        362.0,
+        300.0889893,
+        440.1399994
+      ],
+      "size": [
+        166,
+        217
+      ]
+    },
+    {
+      "asset": "q10.webp",
+      "pdf_page": 3,
+      "bbox": [
+        221.7200012,
+        451.3399964,
+        318.4860077,
+        520.9600067
+      ],
+      "size": [
+        269,
+        194
+      ]
+    },
+    {
+      "asset": "l11-0.webp",
+      "pdf_page": 4,
+      "bbox": [
+        171.6799927,
+        163.93998720000002,
+        259.8519898,
+        255.0399933
+      ],
+      "size": [
+        245,
+        253
+      ]
+    },
+    {
+      "asset": "l11-1.webp",
+      "pdf_page": 4,
+      "bbox": [
+        377.7799988,
+        170.36000060000003,
+        468.78399659999997,
+        248.61999509999998
+      ],
+      "size": [
+        253,
+        218
+      ]
+    },
+    {
+      "asset": "l11-2.webp",
+      "pdf_page": 4,
+      "bbox": [
+        179.3600006,
+        272.36000060000003,
+        252.1450043,
+        384.6399994
+      ],
+      "size": [
+        203,
+        312
+      ]
+    },
+    {
+      "asset": "l11-3.webp",
+      "pdf_page": 4,
+      "bbox": [
+        389.4199982,
+        271.22000119999996,
+        457.3950043,
+        391.6000061
+      ],
+      "size": [
+        189,
+        334
+      ]
+    },
+    {
+      "asset": "l11-4.webp",
+      "pdf_page": 4,
+      "bbox": [
+        157.3399963,
+        408.6200104,
+        273.8509979,
+        486.6399994
+      ],
+      "size": [
+        324,
+        217
+      ]
+    },
+    {
+      "asset": "l11-5.webp",
+      "pdf_page": 4,
+      "bbox": [
+        354.6199951,
+        403.0400085,
+        492.23098749999997,
+        492.1000061
+      ],
+      "size": [
+        383,
+        247
+      ]
+    },
+    {
+      "asset": "l16-0.webp",
+      "pdf_page": 5,
+      "bbox": [
+        172.9400024,
+        131.59999089999997,
+        258.2299957,
+        225.0399933
+      ],
+      "size": [
+        237,
+        259
+      ]
+    },
+    {
+      "asset": "l16-1.webp",
+      "pdf_page": 5,
+      "bbox": [
+        383.0599976,
+        129.67999270000007,
+        463.56199649999996,
+        226.89999390000003
+      ],
+      "size": [
+        224,
+        271
+      ]
+    },
+    {
+      "asset": "l16-2.webp",
+      "pdf_page": 5,
+      "bbox": [
+        157.3999939,
+        256.5800018,
+        273.8519897,
+        338.1399994
+      ],
+      "size": [
+        324,
+        227
+      ]
+    },
+    {
+      "asset": "l16-3.webp",
+      "pdf_page": 5,
+      "bbox": [
+        366.3800049,
+        262.1599884,
+        480.0230103,
+        340.3600006
+      ],
+      "size": [
+        316,
+        218
+      ]
+    },
+    {
+      "asset": "l16-4.webp",
+      "pdf_page": 5,
+      "bbox": [
+        151.3399963,
+        373.4599914,
+        280.269989,
+        459.3399963
+      ],
+      "size": [
+        358,
+        238
+      ]
+    },
+    {
+      "asset": "r36-0.webp",
+      "pdf_page": 8,
+      "bbox": [
+        167.8999939,
+        189.68000800000004,
+        263.28199770000003,
+        264.8800049
+      ],
+      "size": [
+        265,
+        209
+      ]
+    },
+    {
+      "asset": "r36-1.webp",
+      "pdf_page": 8,
+      "bbox": [
+        377.2400055,
+        184.63999939999997,
+        469.2750092,
+        269.9199982
+      ],
+      "size": [
+        256,
+        237
+      ]
+    },
+    {
+      "asset": "r36-2.webp",
+      "pdf_page": 8,
+      "bbox": [
+        176.5399933,
+        282.13999939999997,
+        255.074997,
+        389.2599945
+      ],
+      "size": [
+        218,
+        298
+      ]
+    },
+    {
+      "asset": "r36-3.webp",
+      "pdf_page": 8,
+      "bbox": [
+        382.6399994,
+        282.5,
+        464.0800018,
+        388.9600067
+      ],
+      "size": [
+        227,
+        296
+      ]
+    },
+    {
+      "asset": "r36-4.webp",
+      "pdf_page": 8,
+      "bbox": [
+        159.1999969,
+        404.0,
+        272.3040008,
+        481.5399933
+      ],
+      "size": [
+        315,
+        215
+      ]
+    },
+    {
+      "asset": "r36-5.webp",
+      "pdf_page": 8,
+      "bbox": [
+        363.5599976,
+        399.5,
+        470.90800479999996,
+        486.1000061
+      ],
+      "size": [
+        299,
+        241
+      ]
+    }
+  ],
+  "answers": "All 60 entries match the audit extraction of original PDF page 18. True/false mapped to A=True, B=False; A-F choices retained."
+}

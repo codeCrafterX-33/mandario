@@ -1,0 +1,812 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { Clock, Flag, Eye, EyeOff, CheckCircle2, AlertTriangle } from "lucide-react";
+import { QuestionSection } from "@/generated/prisma/enums";
+import { saveAttemptProgress, submitAttempt } from "@/app/exam/[slug]/attempt/actions";
+import { QuestionBody } from "./QuestionBody";
+import { QuestionOptionText } from "./QuestionOptionText";
+import { PaperAudioPlayer } from "./PaperAudioPlayer";
+import { canEditPaperSection, getPaperPhase, type PaperConfig, type QuestionPresentation } from "@/lib/hsk-paper";
+import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
+import {
+  createLocalAttemptState,
+  getAttemptRecovery,
+  getProgressSnapshot,
+  type LocalAttemptState,
+} from "@/lib/exam-attempt-storage";
+import type { DatabaseAttemptState } from "@/lib/exam-attempt";
+import {
+  getAutosaveDebounceMs,
+  getSubmissionFailureAction,
+  isAttemptEditingLocked,
+  isTerminalAttemptStatus,
+  shouldClearLocalAttemptBackup,
+} from "@/lib/exam-submit-state";
+import { getSubmissionSummary } from "@/lib/exam-submission";
+import { getRemainingSecondsFromDeadline } from "@/lib/exam-timer";
+
+export type MockQuestion = {
+  id: number;
+  section: QuestionSection;
+  question: string;
+  pinyin: string | null;
+  audioUrl: string | null;
+  options: string[];
+  presentation?: QuestionPresentation | null;
+};
+
+type ExamEngineProps = {
+  paperConfig?: PaperConfig | null;
+  serverTimeMs?: number;
+  slug: string;
+  title: string;
+  categoryTitle: string;
+  durationSeconds: number;
+  allowPinyinToggle: boolean;
+  initialAttempt: DatabaseAttemptState;
+  questions: MockQuestion[];
+};
+
+const optionLabels = ["A", "B", "C", "D", "E", "F"];
+
+function formatClock(totalSeconds: number) {
+  const mins = Math.floor(totalSeconds / 60);
+  const secs = totalSeconds % 60;
+  return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+}
+
+export function ExamEngine({
+  paperConfig,
+  serverTimeMs,
+  durationSeconds,
+  allowPinyinToggle,
+  categoryTitle,
+  initialAttempt,
+  questions,
+  slug,
+  title,
+}: ExamEngineProps) {
+  const router = useRouter();
+  const deadlineMs = Date.parse(initialAttempt.expiresAt);
+  const [currentQuestionIndex, setCurrentQuestionIndex] = useState(() =>
+    Math.min(initialAttempt.currentQuestionIndex, Math.max(questions.length - 1, 0)),
+  );
+  const [selectedAnswers, setSelectedAnswers] = useState<Record<number, number>>(
+    initialAttempt.selectedAnswers,
+  );
+  const [reviewQuestionIds, setReviewQuestionIds] = useState<Set<number>>(
+    () => new Set(initialAttempt.reviewQuestionIds),
+  );
+  const [showPinyin, setShowPinyin] = useState(allowPinyinToggle);
+  const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isFinalized, setIsFinalized] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const [expiredWithUnsavedChanges, setExpiredWithUnsavedChanges] = useState(false);
+  const [recoveryConflict, setRecoveryConflict] = useState<LocalAttemptState | null>(null);
+  const [saveStatus, setSaveStatus] = useState<"saved" | "saving" | "offline" | "conflict">("saved");
+  const [remainingSeconds, setRemainingSeconds] = useState(() =>
+    getRemainingSecondsFromDeadline(deadlineMs, serverTimeMs),
+  );
+
+  const attemptStorageKey = `mandario:exam-attempt:${initialAttempt.id}`;
+  const startedAtMs = deadlineMs - durationSeconds * 1000;
+  const paperPhase = paperConfig ? getPaperPhase(paperConfig, startedAtMs, deadlineMs - remainingSeconds * 1000) : null;
+  const questionAvailable = (index: number) => !paperConfig || canEditPaperSection(questions[index]?.section, paperConfig, startedAtMs, deadlineMs - remainingSeconds * 1000);
+  const availableIndices = questions.map((_, index) => index).filter(questionAvailable);
+  const displayIndex = paperConfig && !questionAvailable(currentQuestionIndex) ? (availableIndices[0] ?? currentQuestionIndex) : currentQuestionIndex;
+  const currentQuestion = questions[displayIndex];
+  const goToQuestion = (index: number) => { if (questionAvailable(index)) setCurrentQuestionIndex(index); };
+  const paperSubmitLocked = Boolean(paperPhase && paperPhase.phase !== "READING");
+
+  const attemptSnapshot = useMemo(
+    () =>
+      getProgressSnapshot({
+        currentQuestionIndex,
+        reviewQuestionIds: Array.from(reviewQuestionIds).sort((a, b) => a - b),
+        selectedAnswers,
+      }),
+    [currentQuestionIndex, reviewQuestionIds, selectedAnswers],
+  );
+
+  const lastSavedSnapshot = useRef(attemptSnapshot);
+  const nextProgressRevision = useRef(initialAttempt.progressRevision);
+  const lastAcceptedRevision = useRef(initialAttempt.progressRevision);
+  const autosaveTimerRef = useRef<number | null>(null);
+  const isSubmittingRef = useRef(false);
+  const isFinalizedRef = useRef(false);
+  const hasExpiredRef = useRef(remainingSeconds <= 0);
+  const pendingAutoSubmitRef = useRef(false);
+  const retryTimerRef = useRef<number | null>(null);
+
+  const isEditingLocked = isAttemptEditingLocked({
+    remainingSeconds,
+    isSubmitting,
+    isFinalized,
+    expiresAtMs: deadlineMs,
+    nowMs: Date.now(),
+  });
+
+  const canEditNow = useCallback(() => {
+    const nowMs = Date.now();
+    const locked = isAttemptEditingLocked({
+      remainingSeconds: getRemainingSecondsFromDeadline(deadlineMs, nowMs),
+      isSubmitting: isSubmittingRef.current,
+      isFinalized: isFinalizedRef.current,
+      expiresAtMs: deadlineMs,
+      nowMs,
+    });
+    if (locked && nowMs >= deadlineMs) {
+      hasExpiredRef.current = true;
+      setRemainingSeconds(0);
+    }
+    return !locked;
+  }, [deadlineMs]);
+
+  const handleSelectAnswer = useCallback(
+    (questionId: number, optionIdx: number) => {
+      if (!canEditNow()) return;
+      const question = questions.find(q => q.id === questionId);
+      if (paperConfig && (!question || !canEditPaperSection(question.section, paperConfig, startedAtMs))) return;
+      setSelectedAnswers((prev) => ({
+        ...prev,
+        [questionId]: optionIdx,
+      }));
+    },
+    [canEditNow, paperConfig, questions, startedAtMs],
+  );
+
+  const handleToggleReviewFlag = useCallback(
+    (questionId: number) => {
+      if (!canEditNow()) return;
+      setReviewQuestionIds((prev) => {
+        const next = new Set(prev);
+        if (next.has(questionId)) {
+          next.delete(questionId);
+        } else {
+          next.add(questionId);
+        }
+        return next;
+      });
+    },
+    [canEditNow],
+  );
+
+  const restoreBackup = useCallback(
+    (backup: LocalAttemptState) => {
+      if (!canEditNow()) return;
+      setCurrentQuestionIndex(
+        Math.min(backup.currentQuestionIndex, Math.max(questions.length - 1, 0)),
+      );
+      setSelectedAnswers(backup.selectedAnswers);
+      setReviewQuestionIds(new Set(backup.reviewQuestionIds));
+    },
+    [canEditNow, questions.length],
+  );
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(attemptStorageKey);
+      const recovery = getAttemptRecovery(initialAttempt, raw);
+      if (recovery.backup) {
+        if (recovery.conflict) {
+          setRecoveryConflict(recovery.backup);
+        } else {
+          restoreBackup(recovery.backup);
+        }
+      }
+    } catch {
+      // Ignore storage errors in restricted environments
+    }
+  }, [attemptStorageKey, initialAttempt, restoreBackup]);
+
+  useEffect(() => {
+    try {
+      const localState = createLocalAttemptState({
+        attemptId: initialAttempt.id,
+        expiresAt: initialAttempt.expiresAt,
+        baseRevision: lastAcceptedRevision.current,
+        currentQuestionIndex,
+        selectedAnswers,
+        reviewQuestionIds: Array.from(reviewQuestionIds).sort((a, b) => a - b),
+      });
+      window.localStorage.setItem(attemptStorageKey, JSON.stringify(localState));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [
+    attemptStorageKey,
+    currentQuestionIndex,
+    initialAttempt.expiresAt,
+    initialAttempt.id,
+    reviewQuestionIds,
+    selectedAnswers,
+  ]);
+
+  const flushAutosave = useCallback(async () => {
+    if (isFinalizedRef.current || isSubmittingRef.current || recoveryConflict) {
+      return;
+    }
+    if (attemptSnapshot === lastSavedSnapshot.current) {
+      return;
+    }
+
+    setSaveStatus("saving");
+    const targetRevision = nextProgressRevision.current + 1;
+    nextProgressRevision.current = targetRevision;
+
+    try {
+      const result = await saveAttemptProgress({
+        id: initialAttempt.id,
+        currentQuestionIndex,
+        progressRevision: targetRevision,
+        reviewQuestionIds: Array.from(reviewQuestionIds),
+        selectedAnswers,
+      });
+
+      if (isTerminalAttemptStatus(result.status)) {
+        isFinalizedRef.current = true;
+        setIsFinalized(true);
+        const hasUnsavedLocalChanges = attemptSnapshot !== lastSavedSnapshot.current;
+        if (shouldClearLocalAttemptBackup(result, hasUnsavedLocalChanges)) {
+          try {
+            window.localStorage.removeItem(attemptStorageKey);
+          } catch {
+            // Ignore
+          }
+          router.push(`/results/${initialAttempt.id}`);
+        } else {
+          setExpiredWithUnsavedChanges(true);
+          setSubmitError(
+            "Time expired on the server before your latest unsaved changes finished syncing. Your local backup has been preserved.",
+          );
+        }
+        return;
+      }
+
+      if (result.accepted) {
+        lastSavedSnapshot.current = attemptSnapshot;
+        lastAcceptedRevision.current = result.progressRevision;
+        setSaveStatus("saved");
+      } else {
+        setSaveStatus("conflict");
+      }
+    } catch {
+      setSaveStatus("offline");
+    }
+  }, [
+    attemptSnapshot,
+    attemptStorageKey,
+    currentQuestionIndex,
+    initialAttempt.id,
+    recoveryConflict,
+    reviewQuestionIds,
+    router,
+    selectedAnswers,
+  ]);
+
+  const flushAutosaveRef = useRef(flushAutosave);
+  useEffect(() => {
+    flushAutosaveRef.current = flushAutosave;
+  }, [flushAutosave]);
+
+  useEffect(() => {
+    if (
+      attemptSnapshot === lastSavedSnapshot.current ||
+      recoveryConflict ||
+      isFinalizedRef.current
+    ) {
+      return;
+    }
+
+    const remainingMs = deadlineMs - Date.now();
+    const phaseRemainingMs = paperConfig ? getPaperPhase(paperConfig, startedAtMs).secondsLeft * 1000 : remainingMs;
+    const delayMs = getAutosaveDebounceMs(Math.min(remainingMs, phaseRemainingMs));
+
+    if (delayMs === 0) {
+      void flushAutosave();
+      return;
+    }
+
+    const timer = window.setTimeout(() => {
+      autosaveTimerRef.current = null;
+      void flushAutosave();
+    }, delayMs);
+    autosaveTimerRef.current = timer;
+
+    return () => {
+      window.clearTimeout(timer);
+      if (autosaveTimerRef.current === timer) {
+        autosaveTimerRef.current = null;
+      }
+    };
+  }, [attemptSnapshot, deadlineMs, flushAutosave, recoveryConflict]);
+
+  const scheduleExpiredRetry = useCallback(() => {
+    if (isFinalizedRef.current || retryTimerRef.current !== null) return;
+    retryTimerRef.current = window.setTimeout(() => {
+      retryTimerRef.current = null;
+      if (!isFinalizedRef.current && hasExpiredRef.current) {
+        void submitRef.current("auto");
+      }
+    }, 3000);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (retryTimerRef.current !== null) {
+        window.clearTimeout(retryTimerRef.current);
+      }
+    };
+  }, []);
+
+  const handleFinalSubmit = useCallback(
+    async (trigger: "manual" | "auto" = "manual") => {
+      if (isFinalizedRef.current) return;
+      if (autosaveTimerRef.current !== null) {
+        window.clearTimeout(autosaveTimerRef.current);
+        autosaveTimerRef.current = null;
+      }
+      if (isSubmittingRef.current) {
+        if (trigger === "auto") {
+          pendingAutoSubmitRef.current = true;
+        }
+        return;
+      }
+
+      isSubmittingRef.current = true;
+      if (trigger === "auto") {
+        pendingAutoSubmitRef.current = false;
+      }
+      setIsSubmitting(true);
+      setSubmitError(null);
+      const targetRevision = nextProgressRevision.current + 1;
+      nextProgressRevision.current = targetRevision;
+
+      try {
+        const result = await submitAttempt({
+          id: initialAttempt.id,
+          currentQuestionIndex,
+          progressRevision: targetRevision,
+          reviewQuestionIds: Array.from(reviewQuestionIds),
+          selectedAnswers,
+        });
+
+        const hasUnsavedLocalChanges = attemptSnapshot !== lastSavedSnapshot.current;
+        if (shouldClearLocalAttemptBackup(result, hasUnsavedLocalChanges)) {
+          isFinalizedRef.current = true;
+          setIsFinalized(true);
+          try {
+            window.localStorage.removeItem(attemptStorageKey);
+          } catch {
+            // Ignore
+          }
+        }
+
+        if (isTerminalAttemptStatus(result.status)) {
+          isFinalizedRef.current = true;
+          setIsFinalized(true);
+          if (result.accepted || !hasUnsavedLocalChanges) {
+            router.push(`/results/${initialAttempt.id}`);
+          } else {
+            setExpiredWithUnsavedChanges(true);
+            setSubmitError(
+              "Time expired on the server before your latest unsaved changes finished syncing. Your local backup has been preserved.",
+            );
+            isSubmittingRef.current = false;
+            setIsSubmitting(false);
+          }
+          return;
+        }
+
+        setSubmitError(
+          "A newer session updated this attempt. Your local backup was preserved—please review or retry submitting.",
+        );
+        isSubmittingRef.current = false;
+        setIsSubmitting(false);
+        if (
+          getSubmissionFailureAction({
+            hasExpired: hasExpiredRef.current,
+            hasPendingAutoSubmit: pendingAutoSubmitRef.current,
+          }) === "retry_expired"
+        ) {
+          scheduleExpiredRetry();
+        }
+        router.refresh();
+      } catch (error) {
+        setSubmitError(
+          error instanceof Error
+            ? error.message
+            : "Could not submit exam. Your local backup is preserved—please retry.",
+        );
+        isSubmittingRef.current = false;
+        setIsSubmitting(false);
+        if (
+          getSubmissionFailureAction({
+            hasExpired: hasExpiredRef.current,
+            hasPendingAutoSubmit: pendingAutoSubmitRef.current,
+          }) === "retry_expired"
+        ) {
+          scheduleExpiredRetry();
+        }
+      }
+    },
+    [
+      attemptSnapshot,
+      attemptStorageKey,
+      currentQuestionIndex,
+      initialAttempt.id,
+      reviewQuestionIds,
+      router,
+      scheduleExpiredRetry,
+      selectedAnswers,
+    ],
+  );
+
+  const submitRef = useRef(handleFinalSubmit);
+  useEffect(() => {
+    submitRef.current = handleFinalSubmit;
+  }, [handleFinalSubmit]);
+
+  useEffect(() => {
+    const checkDeadline = () => {
+      const remainingMs = deadlineMs - Date.now();
+      const nextRemaining = getRemainingSecondsFromDeadline(deadlineMs);
+      setRemainingSeconds(nextRemaining);
+      if (remainingMs > 0 && remainingMs <= 2000 && !isFinalizedRef.current) {
+        void flushAutosaveRef.current();
+      }
+      if (nextRemaining <= 0) {
+        hasExpiredRef.current = true;
+        if (!isFinalizedRef.current) {
+          void submitRef.current("auto");
+        }
+        return true;
+      }
+      return false;
+    };
+
+    if (checkDeadline()) return;
+
+    const interval = window.setInterval(() => {
+      if (checkDeadline()) {
+        window.clearInterval(interval);
+      }
+    }, 1000);
+
+    return () => window.clearInterval(interval);
+  }, [deadlineMs]);
+
+  if (!currentQuestion) {
+    return (
+      <main className="min-h-screen bg-paper px-5 py-16">
+        <div className="mx-auto max-w-2xl rounded-3xl border border-zinc-200 bg-white p-8 text-center">
+          <p className="text-lg font-bold text-ink">No questions found for this exam.</p>
+        </div>
+      </main>
+    );
+  }
+
+  const summary = getSubmissionSummary(questions.length, selectedAnswers);
+  const isFlagged = reviewQuestionIds.has(currentQuestion.id);
+
+  return (
+    <main className="min-h-screen bg-paper px-4 py-8 sm:px-8" data-exam-slug={slug}>
+      <div className="mx-auto max-w-6xl">
+        {/* Top bar */}
+        <header className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-zinc-200 bg-white px-6 py-4 shadow-sm">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-widest text-vermilion-600">
+              {categoryTitle}
+            </p>
+            <h1 className="text-lg font-black text-ink sm:text-xl">{title}</h1>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3">
+            {allowPinyinToggle ? (
+              <button
+                className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 px-3.5 py-1.5 text-xs font-bold text-zinc-700 transition hover:bg-zinc-50"
+                onClick={() => setShowPinyin((prev) => !prev)}
+                type="button"
+              >
+                {showPinyin ? <EyeOff size={14} /> : <Eye size={14} />}
+                {showPinyin ? "Hide Pinyin" : "Show Pinyin"}
+              </button>
+            ) : null}
+
+            <span className="rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-bold text-zinc-700">
+              {saveStatus === "saved" && "Saved"}
+              {saveStatus === "saving" && "Saving..."}
+              {saveStatus === "offline" && "Offline backup active"}
+              {saveStatus === "conflict" && "Sync conflict"}
+            </span>
+
+            <span
+              className={`inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-sm font-black ${
+                remainingSeconds < 120
+                  ? "bg-vermilion-100 text-vermilion-700"
+                  : "bg-ink text-white"
+              }`}
+            >
+              <Clock size={15} />
+              {formatClock(remainingSeconds)}
+            </span>
+
+            <button
+              className="rounded-full bg-jade-600 px-5 py-2 text-xs font-bold text-white transition hover:bg-jade-700 disabled:cursor-not-allowed disabled:opacity-50"
+              disabled={isEditingLocked || paperSubmitLocked}
+              onClick={() => setIsSubmitModalOpen(true)}
+              type="button"
+            >
+              {isSubmitting ? "Submitting..." : "Submit Exam"}
+            </button>
+          </div>
+        </header>
+
+        {paperConfig && paperPhase ? <section className="mt-4 space-y-3 rounded-2xl border border-zinc-300 bg-white p-5">
+          <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Answer transfer: check your listening answers" : paperPhase.phase === "READING" ? "Reading section" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
+          <p className="text-sm leading-6 text-zinc-600">Listening follows the original recording ({paperConfig.listeningSeconds} seconds), followed by 3 minutes to check listening answers and 22 minutes of reading. Sections unlock automatically; listening answers lock when reading begins. Pinyin is printed in the original paper images.</p>
+          {paperPhase.phase === "LISTENING" ? <PaperAudioPlayer src={paperConfig.audioUrl} startedAtMs={startedAtMs} listeningSeconds={paperConfig.listeningSeconds} /> : null}
+        </section> : null}
+
+        {submitError && !isSubmitModalOpen ? (
+          <div
+            className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-vermilion-300 bg-vermilion-50 p-4 text-sm text-vermilion-800"
+            role="alert"
+          >
+            <div className="flex items-center gap-2 font-semibold">
+              <AlertTriangle size={18} />
+              <span>{submitError}</span>
+            </div>
+            {expiredWithUnsavedChanges ? (
+              <button
+                className="rounded-full bg-vermilion-600 px-4 py-1.5 text-xs font-bold text-white transition hover:bg-vermilion-700"
+                onClick={() => router.push(`/results/${initialAttempt.id}`)}
+                type="button"
+              >
+                View Submitted Results
+              </button>
+            ) : (
+              <button
+                className="rounded-full bg-vermilion-600 px-4 py-1.5 text-xs font-bold text-white transition hover:bg-vermilion-700 disabled:opacity-50"
+                disabled={isSubmitting}
+                onClick={() => void handleFinalSubmit("manual")}
+                type="button"
+              >
+                {isSubmitting ? "Retrying..." : "Retry Submit"}
+              </button>
+            )}
+          </div>
+        ) : null}
+
+        {recoveryConflict ? (
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
+            <div className="flex items-center gap-2 font-semibold">
+              <AlertTriangle size={18} />
+              Unsaved local answers from an earlier revision were found on this browser.
+            </div>
+            <div className="flex gap-2">
+              <button
+                className="rounded-full bg-amber-900 px-4 py-1.5 text-xs font-bold text-white disabled:cursor-not-allowed disabled:opacity-50"
+                disabled={isEditingLocked}
+                onClick={() => {
+                  restoreBackup(recoveryConflict);
+                  setRecoveryConflict(null);
+                }}
+                type="button"
+              >
+                Restore Local Backup
+              </button>
+              <button
+                className="rounded-full border border-amber-400 bg-white px-4 py-1.5 text-xs font-bold text-amber-900"
+                onClick={() => setRecoveryConflict(null)}
+                type="button"
+              >
+                Keep Server Copy
+              </button>
+            </div>
+          </div>
+        ) : null}
+
+        <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_280px]">
+          {/* Question card */}
+          <section className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm sm:p-8">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
+                  Question {displayIndex + 1} of {questions.length}
+                </span>
+                <span className="rounded-full bg-vermilion-50 px-3 py-1 text-xs font-bold text-vermilion-700">
+                  {currentQuestion.section}
+                </span>
+              </div>
+
+              <button
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold transition disabled:cursor-not-allowed disabled:opacity-50 ${
+                  isFlagged
+                    ? "bg-amber-100 text-amber-800"
+                    : "border border-zinc-200 text-zinc-600 hover:bg-zinc-50"
+                }`}
+                disabled={isEditingLocked}
+                onClick={() => handleToggleReviewFlag(currentQuestion.id)}
+                type="button"
+              >
+                <Flag size={13} />
+                {isFlagged ? "Flagged" : "Flag for review"}
+              </button>
+            </div>
+
+            {!paperConfig && currentQuestion.section === QuestionSection.LISTENING ? (
+              <AudioPromptPlayer
+                audioUrl={currentQuestion.audioUrl}
+                key={currentQuestion.id}
+                speechText={currentQuestion.question}
+              />
+            ) : null}
+
+            {currentQuestion.presentation ? <div className="mt-5 space-y-3">
+              <p className="text-sm font-bold text-zinc-600">{currentQuestion.presentation.part}</p>
+              {currentQuestion.presentation.imageUrl && <img src={currentQuestion.presentation.imageUrl} alt={`Original paper question ${currentQuestion.id}, including printed pinyin`} className="max-h-[420px] w-auto max-w-full rounded-xl border border-zinc-100 object-contain" />}
+            </div> : null}
+            <div className="mt-6">
+              <p className={currentQuestion.presentation?.body || currentQuestion.presentation?.optionPinyin ? "text-sm font-medium leading-relaxed text-zinc-600" : "text-xl font-bold leading-relaxed text-ink sm:text-2xl"}>
+                {currentQuestion.presentation?.body || currentQuestion.presentation?.optionPinyin ? currentQuestion.question.replace(/^Question \d+: /, "").replace(/^./, letter => letter.toUpperCase()) : currentQuestion.question}
+              </p>
+              {currentQuestion.presentation?.body && <QuestionBody presentation={currentQuestion.presentation} />}
+              {showPinyin && currentQuestion.pinyin ? (
+                <p className="mt-2 text-base font-medium text-vermilion-600">
+                  {currentQuestion.pinyin}
+                </p>
+              ) : null}
+            </div>
+
+            <div className={currentQuestion.presentation?.optionImages ? "mt-6 grid gap-3 sm:grid-cols-2" : "mt-6 space-y-3"}>
+              {currentQuestion.options.map((option, optionIdx) => {
+                const isSelected = selectedAnswers[currentQuestion.id] === optionIdx;
+                return (
+                  <button
+                    className={`flex w-full items-start gap-3.5 rounded-2xl border p-4 text-left transition disabled:cursor-not-allowed disabled:opacity-60 ${
+                      isSelected
+                        ? "border-vermilion-500 bg-vermilion-50/70 ring-2 ring-vermilion-200"
+                        : "border-zinc-200 bg-white hover:border-zinc-300 hover:bg-zinc-50"
+                    }`}
+                    disabled={isEditingLocked || !questionAvailable(displayIndex)}
+                    key={`${currentQuestion.id}-${optionIdx}`}
+                    onClick={() => handleSelectAnswer(currentQuestion.id, optionIdx)}
+                    type="button"
+                  >
+                    <span
+                      className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-black ${
+                        isSelected
+                          ? "bg-vermilion-500 text-white"
+                          : "bg-zinc-100 text-zinc-700"
+                      }`}
+                    >
+                      {optionLabels[optionIdx]}
+                    </span>
+                    <span className="whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : <QuestionOptionText text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="mt-8 flex items-center justify-between border-t border-zinc-100 pt-6">
+              <button
+                className="rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-zinc-50 disabled:opacity-40"
+                disabled={displayIndex === availableIndices[0]}
+                onClick={() => goToQuestion(availableIndices[availableIndices.indexOf(displayIndex) - 1])}
+                type="button"
+              >
+                Previous
+              </button>
+
+              {displayIndex < availableIndices[availableIndices.length - 1] ? (
+                <button
+                  className="rounded-full bg-ink px-6 py-2.5 text-sm font-bold text-white transition hover:bg-vermilion-600"
+                  onClick={() =>
+                    goToQuestion(availableIndices[availableIndices.indexOf(displayIndex) + 1] ?? displayIndex)
+                  }
+                  type="button"
+                >
+                  Next Question
+                </button>
+              ) : (
+                <button
+                  className="rounded-full bg-jade-600 px-6 py-2.5 text-sm font-bold text-white transition hover:bg-jade-700 disabled:cursor-not-allowed disabled:opacity-50"
+                  disabled={isEditingLocked || paperSubmitLocked}
+                  onClick={() => setIsSubmitModalOpen(true)}
+                  type="button"
+                >
+                  {isSubmitting ? "Submitting..." : "Review & Submit"}
+                </button>
+              )}
+            </div>
+          </section>
+
+          {/* Navigator */}
+          <aside className="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm">
+            <h2 className="text-sm font-black uppercase tracking-wider text-zinc-700">
+              Question Navigator
+            </h2>
+            <p className="mt-1 text-xs text-zinc-500">
+              {summary.answeredCount} / {summary.totalQuestions} answered
+            </p>
+            <div className="mt-4 grid grid-cols-5 gap-2">
+              {questions.map((question, idx) => {
+                const answered = selectedAnswers[question.id] !== undefined;
+                const flagged = reviewQuestionIds.has(question.id);
+                const isCurrent = idx === currentQuestionIndex;
+
+                return (
+                  <button
+                    className={`relative h-10 rounded-xl text-xs font-bold transition ${
+                      isCurrent
+                        ? "bg-ink text-white ring-2 ring-vermilion-400"
+                        : answered
+                          ? "bg-jade-100 text-jade-700"
+                          : "bg-zinc-100 text-zinc-600 hover:bg-zinc-200"
+                    }`}
+                    key={question.id}
+                    disabled={!questionAvailable(idx)}
+                    onClick={() => goToQuestion(idx)}
+                    type="button"
+                  >
+                    {idx + 1}
+                    {flagged ? (
+                      <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-amber-500" />
+                    ) : null}
+                  </button>
+                );
+              })}
+            </div>
+          </aside>
+        </div>
+
+        {/* Submit Modal */}
+        {isSubmitModalOpen ? (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
+            <div className="w-full max-w-md rounded-3xl bg-white p-7 shadow-xl">
+              <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-jade-100 text-jade-700">
+                <CheckCircle2 size={24} />
+              </span>
+              <h2 className="mt-4 text-2xl font-black text-ink">Submit {title}?</h2>
+              <p className="mt-2 text-sm leading-6 text-zinc-600">
+                You have answered {summary.answeredCount} of {summary.totalQuestions} questions.
+                {summary.hasUnanswered
+                  ? ` ${summary.unansweredCount} question(s) remain unanswered.`
+                  : " All questions are answered."}
+              </p>
+
+              {submitError ? (
+                <p className="mt-3 rounded-xl bg-vermilion-50 p-3 text-xs font-semibold text-vermilion-700">
+                  {submitError}
+                </p>
+              ) : null}
+
+              <div className="mt-6 flex items-center justify-end gap-3">
+                <button
+                  className="rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-bold text-ink"
+                  disabled={isSubmitting}
+                  onClick={() => setIsSubmitModalOpen(false)}
+                  type="button"
+                >
+                  Keep Working
+                </button>
+                <button
+                  className="rounded-full bg-vermilion-500 px-6 py-2.5 text-sm font-bold text-white transition hover:bg-vermilion-600 disabled:opacity-50"
+                  disabled={isSubmitting}
+                  onClick={() => void handleFinalSubmit("manual")}
+                  type="button"
+                >
+                  {isSubmitting ? "Submitting..." : "Confirm Submit"}
+                </button>
+              </div>
+            </div>
+          </div>
+        ) : null}
+      </div>
+    </main>
+  );
+}

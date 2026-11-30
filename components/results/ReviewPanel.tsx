@@ -1,0 +1,122 @@
+"use client";
+
+import { QuestionBody } from "@/components/exam/QuestionBody";
+import { QuestionOptionText } from "@/components/exam/QuestionOptionText";
+import { useState } from "react";
+import { CheckCircle2, XCircle, MinusCircle } from "lucide-react";
+import type { ScoredQuestion } from "@/lib/exam-scoring";
+
+const optionLabels = ["A", "B", "C", "D", "E", "F"];
+
+export function ReviewPanel({
+  questions,
+  initialQuestionId,
+}: {
+  questions: ScoredQuestion[];
+  initialQuestionId?: number;
+}) {
+  const [filter, setFilter] = useState<"all" | "incorrect" | "correct">("all");
+  const filtered = questions.filter((q) =>
+    filter === "all" ? true : q.status === filter,
+  );
+
+  return (
+    <section className="mt-10 space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <h2 className="text-2xl font-black text-ink">Answer &amp; Pinyin Review</h2>
+        <div className="flex gap-2">
+          {(["all", "incorrect", "correct"] as const).map((mode) => (
+            <button
+              className={`rounded-full px-4 py-1.5 text-xs font-bold capitalize transition ${
+                filter === mode
+                  ? "bg-ink text-white"
+                  : "border border-zinc-300 bg-white text-zinc-700 hover:bg-zinc-50"
+              }`}
+              key={mode}
+              onClick={() => setFilter(mode)}
+              type="button"
+            >
+              {mode}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="space-y-5">
+        {filtered.map((q) => {
+          const isHighlighted = initialQuestionId === q.id;
+          return (
+            <article
+              className={`rounded-3xl border bg-white p-6 shadow-sm ${
+                isHighlighted ? "border-vermilion-400 ring-2 ring-vermilion-200" : "border-zinc-200"
+              }`}
+              key={q.databaseId}
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
+                    Q{q.id}
+                  </span>
+                  <span className="rounded-full bg-vermilion-50 px-3 py-1 text-xs font-bold text-vermilion-700">
+                    {q.section}
+                  </span>
+                </div>
+
+                {q.status === "correct" ? (
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-jade-700">
+                    <CheckCircle2 size={15} /> Correct
+                  </span>
+                ) : q.status === "incorrect" ? (
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-vermilion-700">
+                    <XCircle size={15} /> Incorrect
+                  </span>
+                ) : (
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-zinc-500">
+                    <MinusCircle size={15} /> Unanswered
+                  </span>
+                )}
+              </div>
+
+              <p className="mt-4 text-lg font-bold text-ink">{q.question}</p>
+              {q.pinyin ? (
+                <p className="mt-1 text-sm font-medium text-vermilion-600">{q.pinyin}</p>
+              ) : null}
+              {q.englishTranslation ? (
+                <p className="mt-1 text-sm text-zinc-500">{q.englishTranslation}</p>
+              ) : null}
+
+              {q.presentation?.body && <QuestionBody presentation={q.presentation} />}
+              {q.presentation?.imageUrl && <img src={q.presentation.imageUrl} alt={`Original question ${q.id}`} className="mt-4 max-h-96 max-w-full object-contain" />}
+              <div className="mt-4 grid gap-2 sm:grid-cols-2">
+                {q.options.map((opt, idx) => {
+                  const isCorrect = idx === q.correctAnswer;
+                  const isSelected = idx === q.selectedAnswer;
+                  return (
+                    <div
+                      className={`rounded-xl border px-4 py-2.5 text-sm font-medium ${
+                        isCorrect
+                          ? "border-jade-500 bg-jade-50 text-jade-900"
+                          : isSelected
+                            ? "border-vermilion-400 bg-vermilion-50 text-vermilion-900"
+                            : "border-zinc-200 bg-zinc-50/50 text-zinc-700"
+                      }`}
+                      key={idx}
+                    >
+                      <span className="mr-2 font-black">{optionLabels[idx]}.</span>
+                      {q.presentation?.optionImages?.[idx] ? <img src={q.presentation.optionImages[idx]} alt={opt} className="mt-2 h-28 object-contain" /> : <QuestionOptionText text={opt} pinyin={q.presentation?.optionPinyin?.[idx]} segments={q.presentation?.optionRuby?.[idx]} />}
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="mt-4 rounded-2xl bg-paper p-4 text-sm leading-6 text-zinc-700">
+                <span className="font-bold text-ink">Explanation: </span>
+                {q.explanation}
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  );
+}

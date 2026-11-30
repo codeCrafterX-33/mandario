@@ -1,0 +1,3990 @@
+{
+  "code": "H21004",
+  "slug": "hsk-2-h21004",
+  "title": "HSK 2 · H21004 Full Paper",
+  "paperConfig": {
+    "code": "H21004",
+    "audioUrl": "/api/exam-media/hsk-2-h21004/listening.mp3",
+    "listeningSeconds": 1580,
+    "transferSeconds": 180,
+    "readingSeconds": 1320
+  },
+  "questions": [
+    {
+      "id": "h21004-q01",
+      "section": "LISTENING",
+      "questionText": "Question 1: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: ×. Listening transcript: 她在洗孩子的衣服。",
+      "presentation": {
+        "number": 1,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q1.webp"
+      }
+    },
+    {
+      "id": "h21004-q02",
+      "section": "LISTENING",
+      "questionText": "Question 2: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: √. Listening transcript: 这次我们是第一！",
+      "presentation": {
+        "number": 2,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q2.webp"
+      }
+    },
+    {
+      "id": "h21004-q03",
+      "section": "LISTENING",
+      "questionText": "Question 3: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: ×. Listening transcript: 她笑着说：“明天见。”",
+      "presentation": {
+        "number": 3,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q3.webp"
+      }
+    },
+    {
+      "id": "h21004-q04",
+      "section": "LISTENING",
+      "questionText": "Question 4: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: √. Listening transcript: 前面的人真多！",
+      "presentation": {
+        "number": 4,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q4.webp"
+      }
+    },
+    {
+      "id": "h21004-q05",
+      "section": "LISTENING",
+      "questionText": "Question 5: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: ×. Listening transcript: 我们跑步去学校吧。",
+      "presentation": {
+        "number": 5,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q5.webp"
+      }
+    },
+    {
+      "id": "h21004-q06",
+      "section": "LISTENING",
+      "questionText": "Question 6: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: ×. Listening transcript: 给，喝杯茶。",
+      "presentation": {
+        "number": 6,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q6.webp"
+      }
+    },
+    {
+      "id": "h21004-q07",
+      "section": "LISTENING",
+      "questionText": "Question 7: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: ×. Listening transcript: 小姐，这里不能打电话。",
+      "presentation": {
+        "number": 7,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q7.webp"
+      }
+    },
+    {
+      "id": "h21004-q08",
+      "section": "LISTENING",
+      "questionText": "Question 8: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: √. Listening transcript: 你别睡了，快起床。",
+      "presentation": {
+        "number": 8,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q8.webp"
+      }
+    },
+    {
+      "id": "h21004-q09",
+      "section": "LISTENING",
+      "questionText": "Question 9: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: √. Listening transcript: 没错，现在是三点零五分。",
+      "presentation": {
+        "number": 9,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q9.webp"
+      }
+    },
+    {
+      "id": "h21004-q10",
+      "section": "LISTENING",
+      "questionText": "Question 10: listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: √. Listening transcript: 你想知道？好吧，那我告诉你。",
+      "presentation": {
+        "number": 10,
+        "part": "Listening · Part 1 · Picture true/false",
+        "imageUrl": "/api/exam-media/hsk-2-h21004/q10.webp"
+      }
+    },
+    {
+      "id": "h21004-q11",
+      "section": "LISTENING",
+      "questionText": "Question 11: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B. Listening transcript: 女：谢谢你！谢谢你帮我找到了小狗。\n男：不客气。",
+      "presentation": {
+        "number": 11,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l11-0.webp",
+          "/api/exam-media/hsk-2-h21004/l11-1.webp",
+          "/api/exam-media/hsk-2-h21004/l11-2.webp",
+          "/api/exam-media/hsk-2-h21004/l11-3.webp",
+          "/api/exam-media/hsk-2-h21004/l11-4.webp",
+          "/api/exam-media/hsk-2-h21004/l11-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q12",
+      "section": "LISTENING",
+      "questionText": "Question 12: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Official answer key: E. Listening transcript: 男：你怎么了？\n女：没什么，今天的工作我没做好。",
+      "presentation": {
+        "number": 12,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l11-0.webp",
+          "/api/exam-media/hsk-2-h21004/l11-1.webp",
+          "/api/exam-media/hsk-2-h21004/l11-2.webp",
+          "/api/exam-media/hsk-2-h21004/l11-3.webp",
+          "/api/exam-media/hsk-2-h21004/l11-4.webp",
+          "/api/exam-media/hsk-2-h21004/l11-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q13",
+      "section": "LISTENING",
+      "questionText": "Question 13: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A. Listening transcript: 女：我穿这件衣服怎么样？\n男：我觉得很漂亮。",
+      "presentation": {
+        "number": 13,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l11-0.webp",
+          "/api/exam-media/hsk-2-h21004/l11-1.webp",
+          "/api/exam-media/hsk-2-h21004/l11-2.webp",
+          "/api/exam-media/hsk-2-h21004/l11-3.webp",
+          "/api/exam-media/hsk-2-h21004/l11-4.webp",
+          "/api/exam-media/hsk-2-h21004/l11-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q14",
+      "section": "LISTENING",
+      "questionText": "Question 14: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Official answer key: F. Listening transcript: 男：咖啡喝太多了对身体不好。\n女：我知道，我就每天上午喝两杯。",
+      "presentation": {
+        "number": 14,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l11-0.webp",
+          "/api/exam-media/hsk-2-h21004/l11-1.webp",
+          "/api/exam-media/hsk-2-h21004/l11-2.webp",
+          "/api/exam-media/hsk-2-h21004/l11-3.webp",
+          "/api/exam-media/hsk-2-h21004/l11-4.webp",
+          "/api/exam-media/hsk-2-h21004/l11-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q15",
+      "section": "LISTENING",
+      "questionText": "Question 15: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C. Listening transcript: 女：你到哪儿了？\n男：我在公共汽车上呢，你再等我几分钟。",
+      "presentation": {
+        "number": 15,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l11-0.webp",
+          "/api/exam-media/hsk-2-h21004/l11-1.webp",
+          "/api/exam-media/hsk-2-h21004/l11-2.webp",
+          "/api/exam-media/hsk-2-h21004/l11-3.webp",
+          "/api/exam-media/hsk-2-h21004/l11-4.webp",
+          "/api/exam-media/hsk-2-h21004/l11-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q16",
+      "section": "LISTENING",
+      "questionText": "Question 16: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B. Listening transcript: 男：你生病了？\n女：没事儿，吃点儿药就好了。",
+      "presentation": {
+        "number": 16,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l16-0.webp",
+          "/api/exam-media/hsk-2-h21004/l16-1.webp",
+          "/api/exam-media/hsk-2-h21004/l16-2.webp",
+          "/api/exam-media/hsk-2-h21004/l16-3.webp",
+          "/api/exam-media/hsk-2-h21004/l16-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q17",
+      "section": "LISTENING",
+      "questionText": "Question 17: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Official answer key: E. Listening transcript: 女：张先生，您看一下，您的名字我没写错吧？\n男：没错。",
+      "presentation": {
+        "number": 17,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l16-0.webp",
+          "/api/exam-media/hsk-2-h21004/l16-1.webp",
+          "/api/exam-media/hsk-2-h21004/l16-2.webp",
+          "/api/exam-media/hsk-2-h21004/l16-3.webp",
+          "/api/exam-media/hsk-2-h21004/l16-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q18",
+      "section": "LISTENING",
+      "questionText": "Question 18: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Official answer key: D. Listening transcript: 男：大家都准备好了吗？\n女：没问题，可以开始了。",
+      "presentation": {
+        "number": 18,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l16-0.webp",
+          "/api/exam-media/hsk-2-h21004/l16-1.webp",
+          "/api/exam-media/hsk-2-h21004/l16-2.webp",
+          "/api/exam-media/hsk-2-h21004/l16-3.webp",
+          "/api/exam-media/hsk-2-h21004/l16-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q19",
+      "section": "LISTENING",
+      "questionText": "Question 19: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C. Listening transcript: 女：这些桌子和椅子是什么时候买的？\n男：今天中午。",
+      "presentation": {
+        "number": 19,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l16-0.webp",
+          "/api/exam-media/hsk-2-h21004/l16-1.webp",
+          "/api/exam-media/hsk-2-h21004/l16-2.webp",
+          "/api/exam-media/hsk-2-h21004/l16-3.webp",
+          "/api/exam-media/hsk-2-h21004/l16-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q20",
+      "section": "LISTENING",
+      "questionText": "Question 20: listen and choose the matching picture.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A. Listening transcript: 男：他的舞跳得好不好？\n女：非常好，我喜欢。",
+      "presentation": {
+        "number": 20,
+        "part": "Listening · Part 2 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/l16-0.webp",
+          "/api/exam-media/hsk-2-h21004/l16-1.webp",
+          "/api/exam-media/hsk-2-h21004/l16-2.webp",
+          "/api/exam-media/hsk-2-h21004/l16-3.webp",
+          "/api/exam-media/hsk-2-h21004/l16-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q21",
+      "section": "LISTENING",
+      "questionText": "Question 21: listen and choose the correct answer.",
+      "options": [
+        "下雨",
+        "太忙了",
+        "要考试了"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A. Listening transcript: 女：昨天没踢足球？\n男：因为下雨，所以我们都没去。\n问：他们为什么没去踢足球？",
+      "presentation": {
+        "number": 21,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "xià yǔ",
+          "tài máng le",
+          "yào kǎoshì le"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q22",
+      "section": "LISTENING",
+      "questionText": "Question 22: listen and choose the correct answer.",
+      "options": [
+        "今天",
+        "明天",
+        "后天"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B. Listening transcript: 男：买到电影票了？今天晚上的？\n女：没有，是明天的。但是比今天的便宜四十块钱。\n问：他们什么时候去看电影？",
+      "presentation": {
+        "number": 22,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "jīntiān",
+          "míngtiān",
+          "hòutiān"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q23",
+      "section": "LISTENING",
+      "questionText": "Question 23: listen and choose the correct answer.",
+      "options": [
+        "很高",
+        "做妈妈了",
+        "没男朋友"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B. Listening transcript: 女：你姐姐真漂亮，我给她介绍个男朋友吧？\n男：我姐姐的儿子都两岁了。\n问：他姐姐怎么样？",
+      "presentation": {
+        "number": 23,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "hěn gāo",
+          "zuò māma le",
+          "méi nánpéngyou"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q24",
+      "section": "LISTENING",
+      "questionText": "Question 24: listen and choose the correct answer.",
+      "options": [
+        "没开机",
+        "找不到了",
+        "快没电了"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C. Listening transcript: 男：我的手机快没电了，这件事情晚上再说吧。\n女：也好，晚上等你电话。\n问：男的手机怎么了？",
+      "presentation": {
+        "number": 24,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "méi kāi jī",
+          "zhǎobúdào le",
+          "kuài méi diàn le"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q25",
+      "section": "LISTENING",
+      "questionText": "Question 25: listen and choose the correct answer.",
+      "options": [
+        "教室",
+        "公司",
+        "医院"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C. Listening transcript: 女：你真的认识路？是不是走错了？\n男：没错，那个医院我去过好几次了，就在前面。\n问：他们要去哪儿？",
+      "presentation": {
+        "number": 25,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "jiàoshì",
+          "gōngsī",
+          "yīyuàn"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q26",
+      "section": "LISTENING",
+      "questionText": "Question 26: listen and choose the correct answer.",
+      "options": [
+        "家里",
+        "商店",
+        "饭馆儿"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A. Listening transcript: 男：我回来了，给我做什么好吃的了？\n女：有你最爱吃的鱼。\n问：他们最可能在哪儿？",
+      "presentation": {
+        "number": 26,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "jiā li",
+          "shāngdiàn",
+          "fànguǎnr"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q27",
+      "section": "LISTENING",
+      "questionText": "Question 27: listen and choose the correct answer.",
+      "options": [
+        "多运动",
+        "少吃肉",
+        "多吃水果"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A. Listening transcript: 女：爸，我现在七十公斤了。\n男：多少？七十公斤？那你真要多运动了。\n问：爸爸让女儿做什么？",
+      "presentation": {
+        "number": 27,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "duō yùndòng",
+          "shǎo chī ròu",
+          "duō chī shuǐguǒ"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q28",
+      "section": "LISTENING",
+      "questionText": "Question 28: listen and choose the correct answer.",
+      "options": [
+        "在右边",
+        "有两张",
+        "还没看见"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C. Listening transcript: 男：看见没？那报纸就在电视旁边，左边。\n女：等一下，你这儿的东西太多了。\n问：女的是什么意思？",
+      "presentation": {
+        "number": 28,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "zài yòubian",
+          "yǒu liǎng zhāng",
+          "hái méi kànjiàn"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q29",
+      "section": "LISTENING",
+      "questionText": "Question 29: listen and choose the correct answer.",
+      "options": [
+        "5分钟",
+        "10分钟",
+        "15分钟"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B. Listening transcript: 女：你住哪儿？离学校远吗？\n男：离学校很近，从我家到学校也就十分钟的路。\n问：从他家到学校要多长时间？",
+      "presentation": {
+        "number": 29,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "5 fēnzhōng",
+          "10 fēnzhōng",
+          "15 fēnzhōng"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q30",
+      "section": "LISTENING",
+      "questionText": "Question 30: listen and choose the correct answer.",
+      "options": [
+        "菜",
+        "身体",
+        "茶馆儿"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C. Listening transcript: 男：这个茶馆儿是什么时候开的？\n女：去年，那时候你还没来中国呢。\n问：他们在说什么？",
+      "presentation": {
+        "number": 30,
+        "part": "Listening · Part 3 · Dialogue comprehension",
+        "optionPinyin": [
+          "cài",
+          "shēntǐ",
+          "cháguǎnr"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q31",
+      "section": "LISTENING",
+      "questionText": "Question 31: listen and choose the correct answer.",
+      "options": [
+        "机场",
+        "路上",
+        "飞机上"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B. Listening transcript: 男：你现在到哪儿了？\n女：正在去飞机场的路上，你已经到了吗？\n男：对，我下飞机了。你多长时间能到这儿？\n女：对不起，很快，十分钟就到。\n问：女的现在在哪里？",
+      "presentation": {
+        "number": 31,
+        "part": "Listening · Part 4 · Dialogue comprehension",
+        "optionPinyin": [
+          "jīchǎng",
+          "lù shang",
+          "fēijī shang"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q32",
+      "section": "LISTENING",
+      "questionText": "Question 32: listen and choose the correct answer.",
+      "options": [
+        "5点",
+        "6点",
+        "7点"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A. Listening transcript: 女：您还有什么问题吗？\n男：你们公司早上几点上班？\n女：九点。下午五点下班。\n男：好的，谢谢。\n问：这个公司几点下班？",
+      "presentation": {
+        "number": 32,
+        "part": "Listening · Part 4 · Dialogue comprehension",
+        "optionPinyin": [
+          "5 diǎn",
+          "6 diǎn",
+          "7 diǎn"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q33",
+      "section": "LISTENING",
+      "questionText": "Question 33: listen and choose the correct answer.",
+      "options": [
+        "8月1号",
+        "10月1号",
+        "10月2号"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B. Listening transcript: 男：九月去北京旅游最好，是吗？\n女：对，北京九月天气不冷也不热。\n男：我去玩儿两个星期，十月一号回来。\n女：那你要多休息，别太累了。\n问：男的哪天回来？",
+      "presentation": {
+        "number": 33,
+        "part": "Listening · Part 4 · Dialogue comprehension",
+        "optionPinyin": [
+          "8 yuè 1 hào",
+          "10 yuè 1 hào",
+          "10 yuè 2 hào"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q34",
+      "section": "LISTENING",
+      "questionText": "Question 34: listen and choose the correct answer.",
+      "options": [
+        "手表",
+        "电脑",
+        "自行车"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A. Listening transcript: 女：生日快乐！这是送给你的。\n男：谢谢妈！是什么？\n女：你打开看看，希望你会喜欢。\n男：手表？太好了！\n问：妈妈送的是什么？",
+      "presentation": {
+        "number": 34,
+        "part": "Listening · Part 4 · Dialogue comprehension",
+        "optionPinyin": [
+          "shǒubiǎo",
+          "diànnǎo",
+          "zìxíngchē"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q35",
+      "section": "LISTENING",
+      "questionText": "Question 35: listen and choose the correct answer.",
+      "options": [
+        "妻子",
+        "同学",
+        "学生"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C. Listening transcript: 男：请问，张老师在家吗？\n女：请进，你是？\n男：我叫李红，我是张老师的学生。\n女：请坐，他在房间里看书，我去叫他。\n问：谁找张老师？",
+      "presentation": {
+        "number": 35,
+        "part": "Listening · Part 4 · Dialogue comprehension",
+        "optionPinyin": [
+          "qīzi",
+          "tóngxué",
+          "xuésheng"
+        ]
+      }
+    },
+    {
+      "id": "h21004-q36",
+      "section": "READING",
+      "questionText": "Question 36: choose the picture matching the sentence.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Official answer key: E.",
+      "presentation": {
+        "number": 36,
+        "part": "Reading · Part 1 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/r36-0.webp",
+          "/api/exam-media/hsk-2-h21004/r36-1.webp",
+          "/api/exam-media/hsk-2-h21004/r36-2.webp",
+          "/api/exam-media/hsk-2-h21004/r36-3.webp",
+          "/api/exam-media/hsk-2-h21004/r36-4.webp",
+          "/api/exam-media/hsk-2-h21004/r36-5.webp"
+        ],
+        "body": [
+          {
+            "text": "不好意思，",
+            "pinyin": "Bù hǎo yìsi"
+          },
+          {
+            "text": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "text": "还没",
+            "pinyin": "hái méi"
+          },
+          {
+            "text": "学会",
+            "pinyin": "xuéhuì"
+          },
+          {
+            "text": "游泳",
+            "pinyin": "yóuyǒng"
+          },
+          {
+            "text": "呢。",
+            "pinyin": "ne"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q37",
+      "section": "READING",
+      "questionText": "Question 37: choose the picture matching the sentence.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A.",
+      "presentation": {
+        "number": 37,
+        "part": "Reading · Part 1 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/r36-0.webp",
+          "/api/exam-media/hsk-2-h21004/r36-1.webp",
+          "/api/exam-media/hsk-2-h21004/r36-2.webp",
+          "/api/exam-media/hsk-2-h21004/r36-3.webp",
+          "/api/exam-media/hsk-2-h21004/r36-4.webp",
+          "/api/exam-media/hsk-2-h21004/r36-5.webp"
+        ],
+        "body": [
+          {
+            "text": "太好了！",
+            "pinyin": "Tài hǎo le"
+          },
+          {
+            "text": "男朋友",
+            "pinyin": "Nánpéngyou"
+          },
+          {
+            "text": "要",
+            "pinyin": "yào"
+          },
+          {
+            "text": "和",
+            "pinyin": "hé"
+          },
+          {
+            "text": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "text": "一起",
+            "pinyin": "yìqǐ"
+          },
+          {
+            "text": "去",
+            "pinyin": "qù"
+          },
+          {
+            "text": "旅游",
+            "pinyin": "lǚyóu"
+          },
+          {
+            "text": "了。",
+            "pinyin": "le"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q38",
+      "section": "READING",
+      "questionText": "Question 38: choose the picture matching the sentence.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B.",
+      "presentation": {
+        "number": 38,
+        "part": "Reading · Part 1 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/r36-0.webp",
+          "/api/exam-media/hsk-2-h21004/r36-1.webp",
+          "/api/exam-media/hsk-2-h21004/r36-2.webp",
+          "/api/exam-media/hsk-2-h21004/r36-3.webp",
+          "/api/exam-media/hsk-2-h21004/r36-4.webp",
+          "/api/exam-media/hsk-2-h21004/r36-5.webp"
+        ],
+        "body": [
+          {
+            "text": "外面的",
+            "pinyin": "Wàimiàn de"
+          },
+          {
+            "text": "雪",
+            "pinyin": "xuě"
+          },
+          {
+            "text": "真大，",
+            "pinyin": "zhēn dà"
+          },
+          {
+            "text": "我们",
+            "pinyin": "wǒmen"
+          },
+          {
+            "text": "出去",
+            "pinyin": "chūqù"
+          },
+          {
+            "text": "玩儿",
+            "pinyin": "wánr"
+          },
+          {
+            "text": "吧？",
+            "pinyin": "ba"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q39",
+      "section": "READING",
+      "questionText": "Question 39: choose the picture matching the sentence.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Official answer key: F.",
+      "presentation": {
+        "number": 39,
+        "part": "Reading · Part 1 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/r36-0.webp",
+          "/api/exam-media/hsk-2-h21004/r36-1.webp",
+          "/api/exam-media/hsk-2-h21004/r36-2.webp",
+          "/api/exam-media/hsk-2-h21004/r36-3.webp",
+          "/api/exam-media/hsk-2-h21004/r36-4.webp",
+          "/api/exam-media/hsk-2-h21004/r36-5.webp"
+        ],
+        "body": [
+          {
+            "text": "喂，",
+            "pinyin": "Wèi"
+          },
+          {
+            "text": "不要",
+            "pinyin": "bú yào"
+          },
+          {
+            "text": "看",
+            "pinyin": "kàn"
+          },
+          {
+            "text": "报纸",
+            "pinyin": "bàozhǐ"
+          },
+          {
+            "text": "了，",
+            "pinyin": "le"
+          },
+          {
+            "text": "开始",
+            "pinyin": "kāishǐ"
+          },
+          {
+            "text": "工作",
+            "pinyin": "gōngzuò"
+          },
+          {
+            "text": "吧。",
+            "pinyin": "ba"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q40",
+      "section": "READING",
+      "questionText": "Question 40: choose the picture matching the sentence.",
+      "options": [
+        "Picture A",
+        "Picture B",
+        "Picture C",
+        "Picture D",
+        "Picture E",
+        "Picture F"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C.",
+      "presentation": {
+        "number": 40,
+        "part": "Reading · Part 1 · Picture matching",
+        "optionImages": [
+          "/api/exam-media/hsk-2-h21004/r36-0.webp",
+          "/api/exam-media/hsk-2-h21004/r36-1.webp",
+          "/api/exam-media/hsk-2-h21004/r36-2.webp",
+          "/api/exam-media/hsk-2-h21004/r36-3.webp",
+          "/api/exam-media/hsk-2-h21004/r36-4.webp",
+          "/api/exam-media/hsk-2-h21004/r36-5.webp"
+        ],
+        "body": [
+          {
+            "text": "你",
+            "pinyin": "Nǐ"
+          },
+          {
+            "text": "说",
+            "pinyin": "shuō"
+          },
+          {
+            "text": "什么？",
+            "pinyin": "shénme"
+          },
+          {
+            "text": "对不起，",
+            "pinyin": "Duìbuqǐ"
+          },
+          {
+            "text": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "text": "没",
+            "pinyin": "méi"
+          },
+          {
+            "text": "听懂。",
+            "pinyin": "tīng dǒng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q41",
+      "section": "READING",
+      "questionText": "Question 41: choose the word that fills the blank.",
+      "options": [
+        "新 · xīn",
+        "百 · bǎi",
+        "小时 · xiǎoshí",
+        "回答 · huídá",
+        "贵 · guì",
+        "牛奶 · niúnǎi"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Official answer key: D.",
+      "presentation": {
+        "number": 41,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "body": [
+          {
+            "text": "别",
+            "pinyin": "Bié"
+          },
+          {
+            "text": "说话，",
+            "pinyin": "shuōhuà"
+          },
+          {
+            "text": "听听",
+            "pinyin": "tīngting"
+          },
+          {
+            "text": "她",
+            "pinyin": "tā"
+          },
+          {
+            "text": "怎么",
+            "pinyin": "zěnme"
+          },
+          {
+            "text": "（　）"
+          },
+          {
+            "text": "这个",
+            "pinyin": "zhège"
+          },
+          {
+            "text": "题。",
+            "pinyin": "tí"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "新",
+              "pinyin": "xīn"
+            }
+          ],
+          [
+            {
+              "text": "百",
+              "pinyin": "bǎi"
+            }
+          ],
+          [
+            {
+              "text": "小时",
+              "pinyin": "xiǎoshí"
+            }
+          ],
+          [
+            {
+              "text": "回答",
+              "pinyin": "huídá"
+            }
+          ],
+          [
+            {
+              "text": "贵",
+              "pinyin": "guì"
+            }
+          ],
+          [
+            {
+              "text": "牛奶",
+              "pinyin": "niúnǎi"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q42",
+      "section": "READING",
+      "questionText": "Question 42: choose the word that fills the blank.",
+      "options": [
+        "新 · xīn",
+        "百 · bǎi",
+        "小时 · xiǎoshí",
+        "回答 · huídá",
+        "贵 · guì",
+        "牛奶 · niúnǎi"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B.",
+      "presentation": {
+        "number": 42,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "body": [
+          {
+            "text": "你好，",
+            "pinyin": "Nǐ hǎo"
+          },
+          {
+            "text": "这个",
+            "pinyin": "zhège"
+          },
+          {
+            "text": "篮球",
+            "pinyin": "lánqiú"
+          },
+          {
+            "text": "卖",
+            "pinyin": "mài"
+          },
+          {
+            "text": "三",
+            "pinyin": "sān"
+          },
+          {
+            "text": "（　）。"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "新",
+              "pinyin": "xīn"
+            }
+          ],
+          [
+            {
+              "text": "百",
+              "pinyin": "bǎi"
+            }
+          ],
+          [
+            {
+              "text": "小时",
+              "pinyin": "xiǎoshí"
+            }
+          ],
+          [
+            {
+              "text": "回答",
+              "pinyin": "huídá"
+            }
+          ],
+          [
+            {
+              "text": "贵",
+              "pinyin": "guì"
+            }
+          ],
+          [
+            {
+              "text": "牛奶",
+              "pinyin": "niúnǎi"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q43",
+      "section": "READING",
+      "questionText": "Question 43: choose the word that fills the blank.",
+      "options": [
+        "新 · xīn",
+        "百 · bǎi",
+        "小时 · xiǎoshí",
+        "回答 · huídá",
+        "贵 · guì",
+        "牛奶 · niúnǎi"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Official answer key: F.",
+      "presentation": {
+        "number": 43,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "body": [
+          {
+            "text": "喝",
+            "pinyin": "Hē"
+          },
+          {
+            "text": "（　）"
+          },
+          {
+            "text": "前，",
+            "pinyin": "qián"
+          },
+          {
+            "text": "先",
+            "pinyin": "xiān"
+          },
+          {
+            "text": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "text": "个",
+            "pinyin": "ge"
+          },
+          {
+            "text": "鸡蛋",
+            "pinyin": "jīdàn"
+          },
+          {
+            "text": "吧。",
+            "pinyin": "ba"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "新",
+              "pinyin": "xīn"
+            }
+          ],
+          [
+            {
+              "text": "百",
+              "pinyin": "bǎi"
+            }
+          ],
+          [
+            {
+              "text": "小时",
+              "pinyin": "xiǎoshí"
+            }
+          ],
+          [
+            {
+              "text": "回答",
+              "pinyin": "huídá"
+            }
+          ],
+          [
+            {
+              "text": "贵",
+              "pinyin": "guì"
+            }
+          ],
+          [
+            {
+              "text": "牛奶",
+              "pinyin": "niúnǎi"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q44",
+      "section": "READING",
+      "questionText": "Question 44: choose the word that fills the blank.",
+      "options": [
+        "新 · xīn",
+        "百 · bǎi",
+        "小时 · xiǎoshí",
+        "回答 · huídá",
+        "贵 · guì",
+        "牛奶 · niúnǎi"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C.",
+      "presentation": {
+        "number": 44,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "body": [
+          {
+            "text": "你",
+            "pinyin": "Nǐ"
+          },
+          {
+            "text": "知道",
+            "pinyin": "zhīdào"
+          },
+          {
+            "text": "吗？",
+            "pinyin": "ma"
+          },
+          {
+            "text": "一年",
+            "pinyin": "Yì nián"
+          },
+          {
+            "text": "有",
+            "pinyin": "yǒu"
+          },
+          {
+            "text": "8700"
+          },
+          {
+            "text": "多个",
+            "pinyin": "duō ge"
+          },
+          {
+            "text": "（　）。"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "新",
+              "pinyin": "xīn"
+            }
+          ],
+          [
+            {
+              "text": "百",
+              "pinyin": "bǎi"
+            }
+          ],
+          [
+            {
+              "text": "小时",
+              "pinyin": "xiǎoshí"
+            }
+          ],
+          [
+            {
+              "text": "回答",
+              "pinyin": "huídá"
+            }
+          ],
+          [
+            {
+              "text": "贵",
+              "pinyin": "guì"
+            }
+          ],
+          [
+            {
+              "text": "牛奶",
+              "pinyin": "niúnǎi"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q45",
+      "section": "READING",
+      "questionText": "Question 45: choose the word that fills the blank.",
+      "options": [
+        "新 · xīn",
+        "百 · bǎi",
+        "小时 · xiǎoshí",
+        "回答 · huídá",
+        "贵 · guì",
+        "牛奶 · niúnǎi"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A.",
+      "presentation": {
+        "number": 45,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "body": [
+          {
+            "text": "女："
+          },
+          {
+            "text": "你",
+            "pinyin": "Nǐ"
+          },
+          {
+            "text": "（　）"
+          },
+          {
+            "text": "买的",
+            "pinyin": "mǎi de"
+          },
+          {
+            "text": "车",
+            "pinyin": "chē"
+          },
+          {
+            "text": "是",
+            "pinyin": "shì"
+          },
+          {
+            "text": "什么",
+            "pinyin": "shénme"
+          },
+          {
+            "text": "颜色的？",
+            "pinyin": "yánsè de"
+          },
+          {
+            "text": "\n男："
+          },
+          {
+            "text": "黑色的。",
+            "pinyin": "Hēisè de"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "新",
+              "pinyin": "xīn"
+            }
+          ],
+          [
+            {
+              "text": "百",
+              "pinyin": "bǎi"
+            }
+          ],
+          [
+            {
+              "text": "小时",
+              "pinyin": "xiǎoshí"
+            }
+          ],
+          [
+            {
+              "text": "回答",
+              "pinyin": "huídá"
+            }
+          ],
+          [
+            {
+              "text": "贵",
+              "pinyin": "guì"
+            }
+          ],
+          [
+            {
+              "text": "牛奶",
+              "pinyin": "niúnǎi"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q46",
+      "section": "READING",
+      "questionText": "Question 46: decide whether the starred statement agrees with the passage.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: √.",
+      "presentation": {
+        "number": 46,
+        "part": "Reading · Part 3 · True/false",
+        "body": [
+          {
+            "text": "唱歌",
+            "pinyin": "Chànggē"
+          },
+          {
+            "text": "是",
+            "pinyin": "shì"
+          },
+          {
+            "text": "一件",
+            "pinyin": "yí jiàn"
+          },
+          {
+            "text": "让",
+            "pinyin": "ràng"
+          },
+          {
+            "text": "人",
+            "pinyin": "rén"
+          },
+          {
+            "text": "高兴的",
+            "pinyin": "gāoxìng de"
+          },
+          {
+            "text": "事情，",
+            "pinyin": "shìqing"
+          },
+          {
+            "text": "每年",
+            "pinyin": "měi nián"
+          },
+          {
+            "text": "生日",
+            "pinyin": "shēngrì"
+          },
+          {
+            "text": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "text": "都会",
+            "pinyin": "dōu huì"
+          },
+          {
+            "text": "和",
+            "pinyin": "hé"
+          },
+          {
+            "text": "朋友们",
+            "pinyin": "péngyoumen"
+          },
+          {
+            "text": "去",
+            "pinyin": "qù"
+          },
+          {
+            "text": "唱歌。",
+            "pinyin": "chànggē"
+          }
+        ],
+        "statement": [
+          {
+            "text": "我",
+            "pinyin": "Wǒ"
+          },
+          {
+            "text": "爱",
+            "pinyin": "ài"
+          },
+          {
+            "text": "唱歌。",
+            "pinyin": "chànggē"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q47",
+      "section": "READING",
+      "questionText": "Question 47: decide whether the starred statement agrees with the passage.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: ×.",
+      "presentation": {
+        "number": 47,
+        "part": "Reading · Part 3 · True/false",
+        "body": [
+          {
+            "text": "你看，",
+            "pinyin": "Nǐ kàn"
+          },
+          {
+            "text": "这就是",
+            "pinyin": "zhè jiù shì"
+          },
+          {
+            "text": "我家的",
+            "pinyin": "wǒ jiā de"
+          },
+          {
+            "text": "猫，",
+            "pinyin": "māo"
+          },
+          {
+            "text": "眼睛",
+            "pinyin": "yǎnjing"
+          },
+          {
+            "text": "漂亮",
+            "pinyin": "piàoliang"
+          },
+          {
+            "text": "不？",
+            "pinyin": "bu"
+          },
+          {
+            "text": "它是",
+            "pinyin": "Tā shì"
+          },
+          {
+            "text": "我妹",
+            "pinyin": "wǒ mèi"
+          },
+          {
+            "text": "送给",
+            "pinyin": "sòng gěi"
+          },
+          {
+            "text": "我们的。",
+            "pinyin": "wǒmen de"
+          }
+        ],
+        "statement": [
+          {
+            "text": "猫",
+            "pinyin": "Māo"
+          },
+          {
+            "text": "是",
+            "pinyin": "shì"
+          },
+          {
+            "text": "弟弟",
+            "pinyin": "dìdi"
+          },
+          {
+            "text": "家的。",
+            "pinyin": "jiā de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q48",
+      "section": "READING",
+      "questionText": "Question 48: decide whether the starred statement agrees with the passage.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: √.",
+      "presentation": {
+        "number": 48,
+        "part": "Reading · Part 3 · True/false",
+        "body": [
+          {
+            "text": "中国人",
+            "pinyin": "Zhōngguórén"
+          },
+          {
+            "text": "喜欢",
+            "pinyin": "xǐhuan"
+          },
+          {
+            "text": "说",
+            "pinyin": "shuō"
+          },
+          {
+            "text": "“好好学习，",
+            "pinyin": "hǎohao xuéxí"
+          },
+          {
+            "text": "天天向上”，",
+            "pinyin": "tiāntian xiàngshàng"
+          },
+          {
+            "text": "意思是",
+            "pinyin": "yìsi shì"
+          },
+          {
+            "text": "希望",
+            "pinyin": "xīwàng"
+          },
+          {
+            "text": "孩子们",
+            "pinyin": "háizimen"
+          },
+          {
+            "text": "从小",
+            "pinyin": "cóng xiǎo"
+          },
+          {
+            "text": "爱学习，",
+            "pinyin": "ài xuéxí"
+          },
+          {
+            "text": "多学",
+            "pinyin": "duō xué"
+          },
+          {
+            "text": "东西。",
+            "pinyin": "dōngxi"
+          }
+        ],
+        "statement": [
+          {
+            "text": "中国人",
+            "pinyin": "Zhōngguórén"
+          },
+          {
+            "text": "希望",
+            "pinyin": "xīwàng"
+          },
+          {
+            "text": "孩子",
+            "pinyin": "háizi"
+          },
+          {
+            "text": "多",
+            "pinyin": "duō"
+          },
+          {
+            "text": "学习。",
+            "pinyin": "xuéxí"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q49",
+      "section": "READING",
+      "questionText": "Question 49: decide whether the starred statement agrees with the passage.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: ×.",
+      "presentation": {
+        "number": 49,
+        "part": "Reading · Part 3 · True/false",
+        "body": [
+          {
+            "text": "你",
+            "pinyin": "Nǐ"
+          },
+          {
+            "text": "去过",
+            "pinyin": "qùguo"
+          },
+          {
+            "text": "“一元店”",
+            "pinyin": "yì yuán diàn"
+          },
+          {
+            "text": "吗？",
+            "pinyin": "ma"
+          },
+          {
+            "text": "在",
+            "pinyin": "Zài"
+          },
+          {
+            "text": "这样的",
+            "pinyin": "zhèyàng de"
+          },
+          {
+            "text": "商店里，",
+            "pinyin": "shāngdiàn li"
+          },
+          {
+            "text": "一块钱",
+            "pinyin": "yí kuài qián"
+          },
+          {
+            "text": "就可以",
+            "pinyin": "jiù kěyǐ"
+          },
+          {
+            "text": "买",
+            "pinyin": "mǎi"
+          },
+          {
+            "text": "一件",
+            "pinyin": "yí jiàn"
+          },
+          {
+            "text": "东西。",
+            "pinyin": "dōngxi"
+          }
+        ],
+        "statement": [
+          {
+            "text": "“一元店”的",
+            "pinyin": "Yì yuán diàn de"
+          },
+          {
+            "text": "东西",
+            "pinyin": "dōngxi"
+          },
+          {
+            "text": "很贵。",
+            "pinyin": "hěn guì"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q50",
+      "section": "READING",
+      "questionText": "Question 50: decide whether the starred statement agrees with the passage.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: √.",
+      "presentation": {
+        "number": 50,
+        "part": "Reading · Part 3 · True/false",
+        "body": [
+          {
+            "text": "水果中，",
+            "pinyin": "Shuǐguǒ zhōng"
+          },
+          {
+            "text": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "text": "最爱",
+            "pinyin": "zuì ài"
+          },
+          {
+            "text": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "text": "苹果",
+            "pinyin": "píngguǒ"
+          },
+          {
+            "text": "和",
+            "pinyin": "hé"
+          },
+          {
+            "text": "西瓜。",
+            "pinyin": "xīguā"
+          },
+          {
+            "text": "我",
+            "pinyin": "Wǒ"
+          },
+          {
+            "text": "每天",
+            "pinyin": "měi tiān"
+          },
+          {
+            "text": "都要",
+            "pinyin": "dōu yào"
+          },
+          {
+            "text": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "text": "一个",
+            "pinyin": "yí ge"
+          },
+          {
+            "text": "苹果，",
+            "pinyin": "píngguǒ"
+          },
+          {
+            "text": "医生说，",
+            "pinyin": "yīshēng shuō"
+          },
+          {
+            "text": "多吃",
+            "pinyin": "duō chī"
+          },
+          {
+            "text": "苹果",
+            "pinyin": "píngguǒ"
+          },
+          {
+            "text": "对",
+            "pinyin": "duì"
+          },
+          {
+            "text": "身体",
+            "pinyin": "shēntǐ"
+          },
+          {
+            "text": "好。",
+            "pinyin": "hǎo"
+          }
+        ],
+        "statement": [
+          {
+            "text": "我",
+            "pinyin": "Wǒ"
+          },
+          {
+            "text": "觉得",
+            "pinyin": "juéde"
+          },
+          {
+            "text": "西瓜",
+            "pinyin": "xīguā"
+          },
+          {
+            "text": "很好吃。",
+            "pinyin": "hěn hǎochī"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h21004-q51",
+      "section": "READING",
+      "questionText": "Question 51: choose the sentence that matches.",
+      "options": [
+        "那本书我已经看完了。\nNà běn shū wǒ yǐjīng kàn wán le.",
+        "船快开了，你回去吧。\nChuán kuài kāi le, nǐ huíqu ba.",
+        "我想买500斤大米，你们能帮我送一下吗？\nWǒ xiǎng mǎi wǔbǎi jīn dàmǐ, nǐmen néng bāng wǒ sòng yíxià ma?",
+        "这两件我都喜欢。\nZhè liǎng jiàn wǒ dōu xǐhuan.",
+        "他在哪儿呢？你看见他了吗？\nTā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+        "服务员，我想要杯热水，谢谢你。\nFúwùyuán, wǒ xiǎng yào bēi rè shuǐ, xièxie nǐ."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A.",
+      "presentation": {
+        "number": 51,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "怎么",
+            "pinyin": "Zěnme"
+          },
+          {
+            "text": "这么快？",
+            "pinyin": "zhème kuài"
+          },
+          {
+            "text": "有",
+            "pinyin": "Yǒu"
+          },
+          {
+            "text": "意思",
+            "pinyin": "yìsi"
+          },
+          {
+            "text": "吗？",
+            "pinyin": "ma"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "那",
+              "pinyin": "Nà"
+            },
+            {
+              "text": "本",
+              "pinyin": "běn"
+            },
+            {
+              "text": "书",
+              "pinyin": "shū"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "已经",
+              "pinyin": "yǐjīng"
+            },
+            {
+              "text": "看完",
+              "pinyin": "kàn wán"
+            },
+            {
+              "text": "了。",
+              "pinyin": "le"
+            }
+          ],
+          [
+            {
+              "text": "船",
+              "pinyin": "Chuán"
+            },
+            {
+              "text": "快开",
+              "pinyin": "kuài kāi"
+            },
+            {
+              "text": "了，",
+              "pinyin": "le"
+            },
+            {
+              "text": "你",
+              "pinyin": "nǐ"
+            },
+            {
+              "text": "回去",
+              "pinyin": "huíqu"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "我",
+              "pinyin": "Wǒ"
+            },
+            {
+              "text": "想",
+              "pinyin": "xiǎng"
+            },
+            {
+              "text": "买",
+              "pinyin": "mǎi"
+            },
+            {
+              "text": "500"
+            },
+            {
+              "text": "斤",
+              "pinyin": "jīn"
+            },
+            {
+              "text": "大米，",
+              "pinyin": "dàmǐ"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "能",
+              "pinyin": "néng"
+            },
+            {
+              "text": "帮",
+              "pinyin": "bāng"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "送",
+              "pinyin": "sòng"
+            },
+            {
+              "text": "一下",
+              "pinyin": "yíxià"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "这",
+              "pinyin": "Zhè"
+            },
+            {
+              "text": "两件",
+              "pinyin": "liǎng jiàn"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "都",
+              "pinyin": "dōu"
+            },
+            {
+              "text": "喜欢。",
+              "pinyin": "xǐhuan"
+            }
+          ],
+          [
+            {
+              "text": "他",
+              "pinyin": "Tā"
+            },
+            {
+              "text": "在",
+              "pinyin": "zài"
+            },
+            {
+              "text": "哪儿",
+              "pinyin": "nǎr"
+            },
+            {
+              "text": "呢？",
+              "pinyin": "ne"
+            },
+            {
+              "text": "你",
+              "pinyin": "Nǐ"
+            },
+            {
+              "text": "看见",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "了",
+              "pinyin": "le"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "服务员，",
+              "pinyin": "Fúwùyuán"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "想要",
+              "pinyin": "xiǎng yào"
+            },
+            {
+              "text": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "text": "热水，",
+              "pinyin": "rè shuǐ"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你。",
+              "pinyin": "nǐ"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q52",
+      "section": "READING",
+      "questionText": "Question 52: choose the sentence that matches.",
+      "options": [
+        "那本书我已经看完了。\nNà běn shū wǒ yǐjīng kàn wán le.",
+        "船快开了，你回去吧。\nChuán kuài kāi le, nǐ huíqu ba.",
+        "我想买500斤大米，你们能帮我送一下吗？\nWǒ xiǎng mǎi wǔbǎi jīn dàmǐ, nǐmen néng bāng wǒ sòng yíxià ma?",
+        "这两件我都喜欢。\nZhè liǎng jiàn wǒ dōu xǐhuan.",
+        "他在哪儿呢？你看见他了吗？\nTā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+        "服务员，我想要杯热水，谢谢你。\nFúwùyuán, wǒ xiǎng yào bēi rè shuǐ, xièxie nǐ."
+      ],
+      "correctAnswer": "D",
+      "explanation": "Official answer key: D.",
+      "presentation": {
+        "number": 52,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "你",
+            "pinyin": "Nǐ"
+          },
+          {
+            "text": "觉得",
+            "pinyin": "juéde"
+          },
+          {
+            "text": "红色的",
+            "pinyin": "hóngsè de"
+          },
+          {
+            "text": "和",
+            "pinyin": "hé"
+          },
+          {
+            "text": "白色的",
+            "pinyin": "báisè de"
+          },
+          {
+            "text": "哪个",
+            "pinyin": "nǎge"
+          },
+          {
+            "text": "好？",
+            "pinyin": "hǎo"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "那",
+              "pinyin": "Nà"
+            },
+            {
+              "text": "本",
+              "pinyin": "běn"
+            },
+            {
+              "text": "书",
+              "pinyin": "shū"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "已经",
+              "pinyin": "yǐjīng"
+            },
+            {
+              "text": "看完",
+              "pinyin": "kàn wán"
+            },
+            {
+              "text": "了。",
+              "pinyin": "le"
+            }
+          ],
+          [
+            {
+              "text": "船",
+              "pinyin": "Chuán"
+            },
+            {
+              "text": "快开",
+              "pinyin": "kuài kāi"
+            },
+            {
+              "text": "了，",
+              "pinyin": "le"
+            },
+            {
+              "text": "你",
+              "pinyin": "nǐ"
+            },
+            {
+              "text": "回去",
+              "pinyin": "huíqu"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "我",
+              "pinyin": "Wǒ"
+            },
+            {
+              "text": "想",
+              "pinyin": "xiǎng"
+            },
+            {
+              "text": "买",
+              "pinyin": "mǎi"
+            },
+            {
+              "text": "500"
+            },
+            {
+              "text": "斤",
+              "pinyin": "jīn"
+            },
+            {
+              "text": "大米，",
+              "pinyin": "dàmǐ"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "能",
+              "pinyin": "néng"
+            },
+            {
+              "text": "帮",
+              "pinyin": "bāng"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "送",
+              "pinyin": "sòng"
+            },
+            {
+              "text": "一下",
+              "pinyin": "yíxià"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "这",
+              "pinyin": "Zhè"
+            },
+            {
+              "text": "两件",
+              "pinyin": "liǎng jiàn"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "都",
+              "pinyin": "dōu"
+            },
+            {
+              "text": "喜欢。",
+              "pinyin": "xǐhuan"
+            }
+          ],
+          [
+            {
+              "text": "他",
+              "pinyin": "Tā"
+            },
+            {
+              "text": "在",
+              "pinyin": "zài"
+            },
+            {
+              "text": "哪儿",
+              "pinyin": "nǎr"
+            },
+            {
+              "text": "呢？",
+              "pinyin": "ne"
+            },
+            {
+              "text": "你",
+              "pinyin": "Nǐ"
+            },
+            {
+              "text": "看见",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "了",
+              "pinyin": "le"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "服务员，",
+              "pinyin": "Fúwùyuán"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "想要",
+              "pinyin": "xiǎng yào"
+            },
+            {
+              "text": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "text": "热水，",
+              "pinyin": "rè shuǐ"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你。",
+              "pinyin": "nǐ"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q53",
+      "section": "READING",
+      "questionText": "Question 53: choose the sentence that matches.",
+      "options": [
+        "那本书我已经看完了。\nNà běn shū wǒ yǐjīng kàn wán le.",
+        "船快开了，你回去吧。\nChuán kuài kāi le, nǐ huíqu ba.",
+        "我想买500斤大米，你们能帮我送一下吗？\nWǒ xiǎng mǎi wǔbǎi jīn dàmǐ, nǐmen néng bāng wǒ sòng yíxià ma?",
+        "这两件我都喜欢。\nZhè liǎng jiàn wǒ dōu xǐhuan.",
+        "他在哪儿呢？你看见他了吗？\nTā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+        "服务员，我想要杯热水，谢谢你。\nFúwùyuán, wǒ xiǎng yào bēi rè shuǐ, xièxie nǐ."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B.",
+      "presentation": {
+        "number": 53,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "好，",
+            "pinyin": "Hǎo"
+          },
+          {
+            "text": "再见，",
+            "pinyin": "zàijiàn"
+          },
+          {
+            "text": "到了",
+            "pinyin": "dàole"
+          },
+          {
+            "text": "给",
+            "pinyin": "gěi"
+          },
+          {
+            "text": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "text": "来个",
+            "pinyin": "lái ge"
+          },
+          {
+            "text": "电话。",
+            "pinyin": "diànhuà"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "那",
+              "pinyin": "Nà"
+            },
+            {
+              "text": "本",
+              "pinyin": "běn"
+            },
+            {
+              "text": "书",
+              "pinyin": "shū"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "已经",
+              "pinyin": "yǐjīng"
+            },
+            {
+              "text": "看完",
+              "pinyin": "kàn wán"
+            },
+            {
+              "text": "了。",
+              "pinyin": "le"
+            }
+          ],
+          [
+            {
+              "text": "船",
+              "pinyin": "Chuán"
+            },
+            {
+              "text": "快开",
+              "pinyin": "kuài kāi"
+            },
+            {
+              "text": "了，",
+              "pinyin": "le"
+            },
+            {
+              "text": "你",
+              "pinyin": "nǐ"
+            },
+            {
+              "text": "回去",
+              "pinyin": "huíqu"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "我",
+              "pinyin": "Wǒ"
+            },
+            {
+              "text": "想",
+              "pinyin": "xiǎng"
+            },
+            {
+              "text": "买",
+              "pinyin": "mǎi"
+            },
+            {
+              "text": "500"
+            },
+            {
+              "text": "斤",
+              "pinyin": "jīn"
+            },
+            {
+              "text": "大米，",
+              "pinyin": "dàmǐ"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "能",
+              "pinyin": "néng"
+            },
+            {
+              "text": "帮",
+              "pinyin": "bāng"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "送",
+              "pinyin": "sòng"
+            },
+            {
+              "text": "一下",
+              "pinyin": "yíxià"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "这",
+              "pinyin": "Zhè"
+            },
+            {
+              "text": "两件",
+              "pinyin": "liǎng jiàn"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "都",
+              "pinyin": "dōu"
+            },
+            {
+              "text": "喜欢。",
+              "pinyin": "xǐhuan"
+            }
+          ],
+          [
+            {
+              "text": "他",
+              "pinyin": "Tā"
+            },
+            {
+              "text": "在",
+              "pinyin": "zài"
+            },
+            {
+              "text": "哪儿",
+              "pinyin": "nǎr"
+            },
+            {
+              "text": "呢？",
+              "pinyin": "ne"
+            },
+            {
+              "text": "你",
+              "pinyin": "Nǐ"
+            },
+            {
+              "text": "看见",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "了",
+              "pinyin": "le"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "服务员，",
+              "pinyin": "Fúwùyuán"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "想要",
+              "pinyin": "xiǎng yào"
+            },
+            {
+              "text": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "text": "热水，",
+              "pinyin": "rè shuǐ"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你。",
+              "pinyin": "nǐ"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q54",
+      "section": "READING",
+      "questionText": "Question 54: choose the sentence that matches.",
+      "options": [
+        "那本书我已经看完了。\nNà běn shū wǒ yǐjīng kàn wán le.",
+        "船快开了，你回去吧。\nChuán kuài kāi le, nǐ huíqu ba.",
+        "我想买500斤大米，你们能帮我送一下吗？\nWǒ xiǎng mǎi wǔbǎi jīn dàmǐ, nǐmen néng bāng wǒ sòng yíxià ma?",
+        "这两件我都喜欢。\nZhè liǎng jiàn wǒ dōu xǐhuan.",
+        "他在哪儿呢？你看见他了吗？\nTā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+        "服务员，我想要杯热水，谢谢你。\nFúwùyuán, wǒ xiǎng yào bēi rè shuǐ, xièxie nǐ."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C.",
+      "presentation": {
+        "number": 54,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "可以，",
+            "pinyin": "Kěyǐ"
+          },
+          {
+            "text": "您",
+            "pinyin": "nín"
+          },
+          {
+            "text": "住",
+            "pinyin": "zhù"
+          },
+          {
+            "text": "哪儿？",
+            "pinyin": "nǎr"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "那",
+              "pinyin": "Nà"
+            },
+            {
+              "text": "本",
+              "pinyin": "běn"
+            },
+            {
+              "text": "书",
+              "pinyin": "shū"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "已经",
+              "pinyin": "yǐjīng"
+            },
+            {
+              "text": "看完",
+              "pinyin": "kàn wán"
+            },
+            {
+              "text": "了。",
+              "pinyin": "le"
+            }
+          ],
+          [
+            {
+              "text": "船",
+              "pinyin": "Chuán"
+            },
+            {
+              "text": "快开",
+              "pinyin": "kuài kāi"
+            },
+            {
+              "text": "了，",
+              "pinyin": "le"
+            },
+            {
+              "text": "你",
+              "pinyin": "nǐ"
+            },
+            {
+              "text": "回去",
+              "pinyin": "huíqu"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "我",
+              "pinyin": "Wǒ"
+            },
+            {
+              "text": "想",
+              "pinyin": "xiǎng"
+            },
+            {
+              "text": "买",
+              "pinyin": "mǎi"
+            },
+            {
+              "text": "500"
+            },
+            {
+              "text": "斤",
+              "pinyin": "jīn"
+            },
+            {
+              "text": "大米，",
+              "pinyin": "dàmǐ"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "能",
+              "pinyin": "néng"
+            },
+            {
+              "text": "帮",
+              "pinyin": "bāng"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "送",
+              "pinyin": "sòng"
+            },
+            {
+              "text": "一下",
+              "pinyin": "yíxià"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "这",
+              "pinyin": "Zhè"
+            },
+            {
+              "text": "两件",
+              "pinyin": "liǎng jiàn"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "都",
+              "pinyin": "dōu"
+            },
+            {
+              "text": "喜欢。",
+              "pinyin": "xǐhuan"
+            }
+          ],
+          [
+            {
+              "text": "他",
+              "pinyin": "Tā"
+            },
+            {
+              "text": "在",
+              "pinyin": "zài"
+            },
+            {
+              "text": "哪儿",
+              "pinyin": "nǎr"
+            },
+            {
+              "text": "呢？",
+              "pinyin": "ne"
+            },
+            {
+              "text": "你",
+              "pinyin": "Nǐ"
+            },
+            {
+              "text": "看见",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "了",
+              "pinyin": "le"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "服务员，",
+              "pinyin": "Fúwùyuán"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "想要",
+              "pinyin": "xiǎng yào"
+            },
+            {
+              "text": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "text": "热水，",
+              "pinyin": "rè shuǐ"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你。",
+              "pinyin": "nǐ"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q55",
+      "section": "READING",
+      "questionText": "Question 55: choose the sentence that matches.",
+      "options": [
+        "那本书我已经看完了。\nNà běn shū wǒ yǐjīng kàn wán le.",
+        "船快开了，你回去吧。\nChuán kuài kāi le, nǐ huíqu ba.",
+        "我想买500斤大米，你们能帮我送一下吗？\nWǒ xiǎng mǎi wǔbǎi jīn dàmǐ, nǐmen néng bāng wǒ sòng yíxià ma?",
+        "这两件我都喜欢。\nZhè liǎng jiàn wǒ dōu xǐhuan.",
+        "他在哪儿呢？你看见他了吗？\nTā zài nǎr ne? Nǐ kànjiàn tā le ma?",
+        "服务员，我想要杯热水，谢谢你。\nFúwùyuán, wǒ xiǎng yào bēi rè shuǐ, xièxie nǐ."
+      ],
+      "correctAnswer": "F",
+      "explanation": "Official answer key: F.",
+      "presentation": {
+        "number": 55,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "星期日，",
+            "pinyin": "Xīngqīrì"
+          },
+          {
+            "text": "她",
+            "pinyin": "tā"
+          },
+          {
+            "text": "和",
+            "pinyin": "hé"
+          },
+          {
+            "text": "丈夫",
+            "pinyin": "zhàngfu"
+          },
+          {
+            "text": "在",
+            "pinyin": "zài"
+          },
+          {
+            "text": "饭店",
+            "pinyin": "fàndiàn"
+          },
+          {
+            "text": "吃",
+            "pinyin": "chī"
+          },
+          {
+            "text": "晚饭。",
+            "pinyin": "wǎnfàn"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "那",
+              "pinyin": "Nà"
+            },
+            {
+              "text": "本",
+              "pinyin": "běn"
+            },
+            {
+              "text": "书",
+              "pinyin": "shū"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "已经",
+              "pinyin": "yǐjīng"
+            },
+            {
+              "text": "看完",
+              "pinyin": "kàn wán"
+            },
+            {
+              "text": "了。",
+              "pinyin": "le"
+            }
+          ],
+          [
+            {
+              "text": "船",
+              "pinyin": "Chuán"
+            },
+            {
+              "text": "快开",
+              "pinyin": "kuài kāi"
+            },
+            {
+              "text": "了，",
+              "pinyin": "le"
+            },
+            {
+              "text": "你",
+              "pinyin": "nǐ"
+            },
+            {
+              "text": "回去",
+              "pinyin": "huíqu"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "我",
+              "pinyin": "Wǒ"
+            },
+            {
+              "text": "想",
+              "pinyin": "xiǎng"
+            },
+            {
+              "text": "买",
+              "pinyin": "mǎi"
+            },
+            {
+              "text": "500"
+            },
+            {
+              "text": "斤",
+              "pinyin": "jīn"
+            },
+            {
+              "text": "大米，",
+              "pinyin": "dàmǐ"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "能",
+              "pinyin": "néng"
+            },
+            {
+              "text": "帮",
+              "pinyin": "bāng"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "送",
+              "pinyin": "sòng"
+            },
+            {
+              "text": "一下",
+              "pinyin": "yíxià"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "这",
+              "pinyin": "Zhè"
+            },
+            {
+              "text": "两件",
+              "pinyin": "liǎng jiàn"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "都",
+              "pinyin": "dōu"
+            },
+            {
+              "text": "喜欢。",
+              "pinyin": "xǐhuan"
+            }
+          ],
+          [
+            {
+              "text": "他",
+              "pinyin": "Tā"
+            },
+            {
+              "text": "在",
+              "pinyin": "zài"
+            },
+            {
+              "text": "哪儿",
+              "pinyin": "nǎr"
+            },
+            {
+              "text": "呢？",
+              "pinyin": "ne"
+            },
+            {
+              "text": "你",
+              "pinyin": "Nǐ"
+            },
+            {
+              "text": "看见",
+              "pinyin": "kànjiàn"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "了",
+              "pinyin": "le"
+            },
+            {
+              "text": "吗？",
+              "pinyin": "ma"
+            }
+          ],
+          [
+            {
+              "text": "服务员，",
+              "pinyin": "Fúwùyuán"
+            },
+            {
+              "text": "我",
+              "pinyin": "wǒ"
+            },
+            {
+              "text": "想要",
+              "pinyin": "xiǎng yào"
+            },
+            {
+              "text": "杯",
+              "pinyin": "bēi"
+            },
+            {
+              "text": "热水，",
+              "pinyin": "rè shuǐ"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你。",
+              "pinyin": "nǐ"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q56",
+      "section": "READING",
+      "questionText": "Question 56: choose the sentence that matches.",
+      "options": [
+        "就知道他姓张。\nJiù zhīdào tā xìng Zhāng.",
+        "没关系，你们坐出租车去吧。\nMéi guānxi, nǐmen zuò chūzūchē qù ba.",
+        "好的，谢谢你们。\nHǎo de, xièxie nǐmen.",
+        "哥，明天天气怎么样？是阴天？\nGē, míngtiān tiānqì zěnmeyàng? Shì yīntiān?",
+        "同学们，今天我们开始学习第五课。\nTóngxuémen, jīntiān wǒmen kāishǐ xuéxí dì-wǔ kè."
+      ],
+      "correctAnswer": "A",
+      "explanation": "Official answer key: A.",
+      "presentation": {
+        "number": 56,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "那个",
+            "pinyin": "Nàge"
+          },
+          {
+            "text": "医生",
+            "pinyin": "yīshēng"
+          },
+          {
+            "text": "没",
+            "pinyin": "méi"
+          },
+          {
+            "text": "告诉",
+            "pinyin": "gàosu"
+          },
+          {
+            "text": "我",
+            "pinyin": "wǒ"
+          },
+          {
+            "text": "他的",
+            "pinyin": "tā de"
+          },
+          {
+            "text": "名字。",
+            "pinyin": "míngzi"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "就",
+              "pinyin": "Jiù"
+            },
+            {
+              "text": "知道",
+              "pinyin": "zhīdào"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "姓",
+              "pinyin": "xìng"
+            },
+            {
+              "text": "张。",
+              "pinyin": "Zhāng"
+            }
+          ],
+          [
+            {
+              "text": "没关系，",
+              "pinyin": "Méi guānxi"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "text": "出租车",
+              "pinyin": "chūzūchē"
+            },
+            {
+              "text": "去",
+              "pinyin": "qù"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "好的，",
+              "pinyin": "Hǎo de"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你们。",
+              "pinyin": "nǐmen"
+            }
+          ],
+          [
+            {
+              "text": "哥，",
+              "pinyin": "Gē"
+            },
+            {
+              "text": "明天",
+              "pinyin": "míngtiān"
+            },
+            {
+              "text": "天气",
+              "pinyin": "tiānqì"
+            },
+            {
+              "text": "怎么样？",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "text": "是",
+              "pinyin": "Shì"
+            },
+            {
+              "text": "阴天？",
+              "pinyin": "yīntiān"
+            }
+          ],
+          [
+            {
+              "text": "同学们，",
+              "pinyin": "Tóngxuémen"
+            },
+            {
+              "text": "今天",
+              "pinyin": "jīntiān"
+            },
+            {
+              "text": "我们",
+              "pinyin": "wǒmen"
+            },
+            {
+              "text": "开始",
+              "pinyin": "kāishǐ"
+            },
+            {
+              "text": "学习",
+              "pinyin": "xuéxí"
+            },
+            {
+              "text": "第五",
+              "pinyin": "dì-wǔ"
+            },
+            {
+              "text": "课。",
+              "pinyin": "kè"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q57",
+      "section": "READING",
+      "questionText": "Question 57: choose the sentence that matches.",
+      "options": [
+        "就知道他姓张。\nJiù zhīdào tā xìng Zhāng.",
+        "没关系，你们坐出租车去吧。\nMéi guānxi, nǐmen zuò chūzūchē qù ba.",
+        "好的，谢谢你们。\nHǎo de, xièxie nǐmen.",
+        "哥，明天天气怎么样？是阴天？\nGē, míngtiān tiānqì zěnmeyàng? Shì yīntiān?",
+        "同学们，今天我们开始学习第五课。\nTóngxuémen, jīntiān wǒmen kāishǐ xuéxí dì-wǔ kè."
+      ],
+      "correctAnswer": "D",
+      "explanation": "Official answer key: D.",
+      "presentation": {
+        "number": 57,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "晴天，",
+            "pinyin": "Qíngtiān"
+          },
+          {
+            "text": "但是",
+            "pinyin": "dànshì"
+          },
+          {
+            "text": "很冷，",
+            "pinyin": "hěn lěng"
+          },
+          {
+            "text": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "text": "出门",
+            "pinyin": "chū mén"
+          },
+          {
+            "text": "多穿",
+            "pinyin": "duō chuān"
+          },
+          {
+            "text": "点儿。",
+            "pinyin": "diǎnr"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "就",
+              "pinyin": "Jiù"
+            },
+            {
+              "text": "知道",
+              "pinyin": "zhīdào"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "姓",
+              "pinyin": "xìng"
+            },
+            {
+              "text": "张。",
+              "pinyin": "Zhāng"
+            }
+          ],
+          [
+            {
+              "text": "没关系，",
+              "pinyin": "Méi guānxi"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "text": "出租车",
+              "pinyin": "chūzūchē"
+            },
+            {
+              "text": "去",
+              "pinyin": "qù"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "好的，",
+              "pinyin": "Hǎo de"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你们。",
+              "pinyin": "nǐmen"
+            }
+          ],
+          [
+            {
+              "text": "哥，",
+              "pinyin": "Gē"
+            },
+            {
+              "text": "明天",
+              "pinyin": "míngtiān"
+            },
+            {
+              "text": "天气",
+              "pinyin": "tiānqì"
+            },
+            {
+              "text": "怎么样？",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "text": "是",
+              "pinyin": "Shì"
+            },
+            {
+              "text": "阴天？",
+              "pinyin": "yīntiān"
+            }
+          ],
+          [
+            {
+              "text": "同学们，",
+              "pinyin": "Tóngxuémen"
+            },
+            {
+              "text": "今天",
+              "pinyin": "jīntiān"
+            },
+            {
+              "text": "我们",
+              "pinyin": "wǒmen"
+            },
+            {
+              "text": "开始",
+              "pinyin": "kāishǐ"
+            },
+            {
+              "text": "学习",
+              "pinyin": "xuéxí"
+            },
+            {
+              "text": "第五",
+              "pinyin": "dì-wǔ"
+            },
+            {
+              "text": "课。",
+              "pinyin": "kè"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q58",
+      "section": "READING",
+      "questionText": "Question 58: choose the sentence that matches.",
+      "options": [
+        "就知道他姓张。\nJiù zhīdào tā xìng Zhāng.",
+        "没关系，你们坐出租车去吧。\nMéi guānxi, nǐmen zuò chūzūchē qù ba.",
+        "好的，谢谢你们。\nHǎo de, xièxie nǐmen.",
+        "哥，明天天气怎么样？是阴天？\nGē, míngtiān tiānqì zěnmeyàng? Shì yīntiān?",
+        "同学们，今天我们开始学习第五课。\nTóngxuémen, jīntiān wǒmen kāishǐ xuéxí dì-wǔ kè."
+      ],
+      "correctAnswer": "B",
+      "explanation": "Official answer key: B.",
+      "presentation": {
+        "number": 58,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "火车站",
+            "pinyin": "Huǒchēzhàn"
+          },
+          {
+            "text": "离",
+            "pinyin": "lí"
+          },
+          {
+            "text": "这儿",
+            "pinyin": "zhèr"
+          },
+          {
+            "text": "很远。",
+            "pinyin": "hěn yuǎn"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "就",
+              "pinyin": "Jiù"
+            },
+            {
+              "text": "知道",
+              "pinyin": "zhīdào"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "姓",
+              "pinyin": "xìng"
+            },
+            {
+              "text": "张。",
+              "pinyin": "Zhāng"
+            }
+          ],
+          [
+            {
+              "text": "没关系，",
+              "pinyin": "Méi guānxi"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "text": "出租车",
+              "pinyin": "chūzūchē"
+            },
+            {
+              "text": "去",
+              "pinyin": "qù"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "好的，",
+              "pinyin": "Hǎo de"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你们。",
+              "pinyin": "nǐmen"
+            }
+          ],
+          [
+            {
+              "text": "哥，",
+              "pinyin": "Gē"
+            },
+            {
+              "text": "明天",
+              "pinyin": "míngtiān"
+            },
+            {
+              "text": "天气",
+              "pinyin": "tiānqì"
+            },
+            {
+              "text": "怎么样？",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "text": "是",
+              "pinyin": "Shì"
+            },
+            {
+              "text": "阴天？",
+              "pinyin": "yīntiān"
+            }
+          ],
+          [
+            {
+              "text": "同学们，",
+              "pinyin": "Tóngxuémen"
+            },
+            {
+              "text": "今天",
+              "pinyin": "jīntiān"
+            },
+            {
+              "text": "我们",
+              "pinyin": "wǒmen"
+            },
+            {
+              "text": "开始",
+              "pinyin": "kāishǐ"
+            },
+            {
+              "text": "学习",
+              "pinyin": "xuéxí"
+            },
+            {
+              "text": "第五",
+              "pinyin": "dì-wǔ"
+            },
+            {
+              "text": "课。",
+              "pinyin": "kè"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q59",
+      "section": "READING",
+      "questionText": "Question 59: choose the sentence that matches.",
+      "options": [
+        "就知道他姓张。\nJiù zhīdào tā xìng Zhāng.",
+        "没关系，你们坐出租车去吧。\nMéi guānxi, nǐmen zuò chūzūchē qù ba.",
+        "好的，谢谢你们。\nHǎo de, xièxie nǐmen.",
+        "哥，明天天气怎么样？是阴天？\nGē, míngtiān tiānqì zěnmeyàng? Shì yīntiān?",
+        "同学们，今天我们开始学习第五课。\nTóngxuémen, jīntiān wǒmen kāishǐ xuéxí dì-wǔ kè."
+      ],
+      "correctAnswer": "C",
+      "explanation": "Official answer key: C.",
+      "presentation": {
+        "number": 59,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "慢走，",
+            "pinyin": "Màn zǒu"
+          },
+          {
+            "text": "欢迎",
+            "pinyin": "huānyíng"
+          },
+          {
+            "text": "您",
+            "pinyin": "nín"
+          },
+          {
+            "text": "下次",
+            "pinyin": "xià cì"
+          },
+          {
+            "text": "再来。",
+            "pinyin": "zài lái"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "就",
+              "pinyin": "Jiù"
+            },
+            {
+              "text": "知道",
+              "pinyin": "zhīdào"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "姓",
+              "pinyin": "xìng"
+            },
+            {
+              "text": "张。",
+              "pinyin": "Zhāng"
+            }
+          ],
+          [
+            {
+              "text": "没关系，",
+              "pinyin": "Méi guānxi"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "text": "出租车",
+              "pinyin": "chūzūchē"
+            },
+            {
+              "text": "去",
+              "pinyin": "qù"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "好的，",
+              "pinyin": "Hǎo de"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你们。",
+              "pinyin": "nǐmen"
+            }
+          ],
+          [
+            {
+              "text": "哥，",
+              "pinyin": "Gē"
+            },
+            {
+              "text": "明天",
+              "pinyin": "míngtiān"
+            },
+            {
+              "text": "天气",
+              "pinyin": "tiānqì"
+            },
+            {
+              "text": "怎么样？",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "text": "是",
+              "pinyin": "Shì"
+            },
+            {
+              "text": "阴天？",
+              "pinyin": "yīntiān"
+            }
+          ],
+          [
+            {
+              "text": "同学们，",
+              "pinyin": "Tóngxuémen"
+            },
+            {
+              "text": "今天",
+              "pinyin": "jīntiān"
+            },
+            {
+              "text": "我们",
+              "pinyin": "wǒmen"
+            },
+            {
+              "text": "开始",
+              "pinyin": "kāishǐ"
+            },
+            {
+              "text": "学习",
+              "pinyin": "xuéxí"
+            },
+            {
+              "text": "第五",
+              "pinyin": "dì-wǔ"
+            },
+            {
+              "text": "课。",
+              "pinyin": "kè"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "h21004-q60",
+      "section": "READING",
+      "questionText": "Question 60: choose the sentence that matches.",
+      "options": [
+        "就知道他姓张。\nJiù zhīdào tā xìng Zhāng.",
+        "没关系，你们坐出租车去吧。\nMéi guānxi, nǐmen zuò chūzūchē qù ba.",
+        "好的，谢谢你们。\nHǎo de, xièxie nǐmen.",
+        "哥，明天天气怎么样？是阴天？\nGē, míngtiān tiānqì zěnmeyàng? Shì yīntiān?",
+        "同学们，今天我们开始学习第五课。\nTóngxuémen, jīntiān wǒmen kāishǐ xuéxí dì-wǔ kè."
+      ],
+      "correctAnswer": "E",
+      "explanation": "Official answer key: E.",
+      "presentation": {
+        "number": 60,
+        "part": "Reading · Part 4 · Sentence matching",
+        "body": [
+          {
+            "text": "请",
+            "pinyin": "Qǐng"
+          },
+          {
+            "text": "你",
+            "pinyin": "nǐ"
+          },
+          {
+            "text": "读",
+            "pinyin": "dú"
+          },
+          {
+            "text": "一下",
+            "pinyin": "yíxià"
+          },
+          {
+            "text": "这",
+            "pinyin": "zhè"
+          },
+          {
+            "text": "几个",
+            "pinyin": "jǐ ge"
+          },
+          {
+            "text": "汉字。",
+            "pinyin": "Hànzì"
+          }
+        ],
+        "optionRuby": [
+          [
+            {
+              "text": "就",
+              "pinyin": "Jiù"
+            },
+            {
+              "text": "知道",
+              "pinyin": "zhīdào"
+            },
+            {
+              "text": "他",
+              "pinyin": "tā"
+            },
+            {
+              "text": "姓",
+              "pinyin": "xìng"
+            },
+            {
+              "text": "张。",
+              "pinyin": "Zhāng"
+            }
+          ],
+          [
+            {
+              "text": "没关系，",
+              "pinyin": "Méi guānxi"
+            },
+            {
+              "text": "你们",
+              "pinyin": "nǐmen"
+            },
+            {
+              "text": "坐",
+              "pinyin": "zuò"
+            },
+            {
+              "text": "出租车",
+              "pinyin": "chūzūchē"
+            },
+            {
+              "text": "去",
+              "pinyin": "qù"
+            },
+            {
+              "text": "吧。",
+              "pinyin": "ba"
+            }
+          ],
+          [
+            {
+              "text": "好的，",
+              "pinyin": "Hǎo de"
+            },
+            {
+              "text": "谢谢",
+              "pinyin": "xièxie"
+            },
+            {
+              "text": "你们。",
+              "pinyin": "nǐmen"
+            }
+          ],
+          [
+            {
+              "text": "哥，",
+              "pinyin": "Gē"
+            },
+            {
+              "text": "明天",
+              "pinyin": "míngtiān"
+            },
+            {
+              "text": "天气",
+              "pinyin": "tiānqì"
+            },
+            {
+              "text": "怎么样？",
+              "pinyin": "zěnmeyàng"
+            },
+            {
+              "text": "是",
+              "pinyin": "Shì"
+            },
+            {
+              "text": "阴天？",
+              "pinyin": "yīntiān"
+            }
+          ],
+          [
+            {
+              "text": "同学们，",
+              "pinyin": "Tóngxuémen"
+            },
+            {
+              "text": "今天",
+              "pinyin": "jīntiān"
+            },
+            {
+              "text": "我们",
+              "pinyin": "wǒmen"
+            },
+            {
+              "text": "开始",
+              "pinyin": "kāishǐ"
+            },
+            {
+              "text": "学习",
+              "pinyin": "xuéxí"
+            },
+            {
+              "text": "第五",
+              "pinyin": "dì-wǔ"
+            },
+            {
+              "text": "课。",
+              "pinyin": "kè"
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

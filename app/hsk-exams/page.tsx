@@ -1,0 +1,61 @@
+import { HskNovuExperience } from "@/components/hsk/HskNovuExperience";
+import { isDatabaseConfigured } from "@/lib/env-flags";
+import { previewCategories } from "@/lib/preview-data";
+import { prismadb } from "@/lib/prismadb";
+
+export const dynamic = "force-dynamic";
+
+export default async function HskExamsPage() {
+  const categories = isDatabaseConfigured()
+    ? await prismadb.examCategory.findMany({
+        orderBy: [{ hskLevel: "asc" }, { name: "asc" }],
+        include: {
+          exams: {
+            orderBy: [{ hskLevel: "asc" }, { title: "asc" }],
+            select: {
+              id: true,
+              title: true,
+              slug: true,
+              price: true,
+              duration: true,
+              questionCount: true,
+              hskLevel: true,
+              subjects: true,
+            },
+          },
+        },
+      })
+    : previewCategories;
+
+  const serialized = categories.map((category) => ({
+    id: category.id,
+    name: category.name,
+    slug: category.slug,
+    description: category.description,
+    exams: category.exams.map((exam) => ({
+      id: exam.id,
+      title: exam.title,
+      slug: exam.slug,
+      price: Number(exam.price),
+      duration: exam.duration,
+      questionCount: exam.questionCount,
+      hskLevel: exam.hskLevel,
+      subjects: exam.subjects,
+    })),
+  }));
+
+  const allCategories = serialized.map((category) => ({
+    id: category.id,
+    name: category.name,
+    slug: category.slug,
+    examCount: category.exams.length,
+  }));
+
+  return (
+    <HskNovuExperience
+      allCategories={allCategories}
+      categories={serialized}
+      mode="index"
+    />
+  );
+}

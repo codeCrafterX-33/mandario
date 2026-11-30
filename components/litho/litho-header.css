@@ -1,0 +1,368 @@
+@font-face {
+  font-family: "Montserrat Variable";
+  src: url("https://cdn.jsdelivr.net/fontsource/fonts/montserrat:vf@latest/latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+#main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 70;
+  background: #0c0a07;
+  color: #f4ece2;
+  font-family: "Montserrat Variable", sans-serif;
+  padding: 0.75rem 0;
+  box-sizing: border-box;
+}
+
+#main-header * {
+  box-sizing: border-box;
+}
+
+:where(#main-header) ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+:where(#main-header) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#main-header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+}
+
+.litho-logo {
+  font-family: "Montserrat Variable", sans-serif;
+  font-weight: 900;
+  font-size: 22px;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  gap: 0.08em;
+  color: #f4ece2;
+}
+
+.litho-logo i {
+  display: inline-block;
+  width: 0.82em;
+  height: 0.82em;
+  border-radius: 9999px;
+  background: #f4ece2;
+}
+
+.litho-nav-list {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.litho-nav-list > li > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+}
+
+.litho-nav-active {
+  border-bottom: 1px solid rgba(244, 236, 226, 0.7);
+  padding-bottom: 0.15rem;
+}
+
+.litho-has-dropdown {
+  position: relative;
+}
+
+.litho-burger {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f4ece2;
+  cursor: pointer;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.litho-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (min-width: 1024px) {
+  #main-header .litho-dropdown {
+    width: 260px;
+    min-width: 260px;
+    align-items: stretch;
+    gap: 0.2rem;
+    background: rgba(12, 10, 7, 0.96);
+    border: 1px solid rgba(244, 236, 226, 0.14);
+    border-radius: 0.85rem;
+    padding: 0.85rem;
+    margin-top: 0;
+    max-height: calc(100dvh - 76px);
+    overflow-y: auto;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  #main-header .litho-dropdown li {
+    width: 100%;
+  }
+
+  #main-header .litho-dropdown li a,
+  #main-header .litho-dropdown li button {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 0.75rem 1.1rem;
+    border-radius: 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+  }
+
+  #main-header .litho-dropdown li a:hover,
+  #main-header .litho-dropdown li button:hover {
+    background: rgba(244, 236, 226, 0.09);
+    color: #ffffff;
+    transform: translateX(4px);
+  }
+}
+
+.litho-dropdown li.litho-close {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .litho-dropdown {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
+    height: calc(100dvh - 64px);
+    overflow-y: auto;
+    width: 100%;
+    padding-top: 1.5rem;
+    padding-right: 1rem;
+  }
+
+  .litho-dropdown li {
+    transition: padding-right 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .litho-dropdown li:hover {
+    padding-right: 1rem;
+  }
+
+  .litho-dropdown li a {
+    display: block;
+    padding: 1rem 0;
+  }
+
+  .litho-dropdown li.litho-close {
+    display: block;
+    margin-top: 2.5rem;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}
+
+.litho-nav-actions,
+.litho-account-links {
+  display: flex;
+  align-items: center;
+}
+
+.litho-nav-actions {
+  gap: clamp(1rem, 3vw, 3rem);
+}
+
+.litho-account-links {
+  gap: 1.25rem;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+#main-header .litho-join {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 40px;
+  padding: 0.65rem 1.2rem;
+  border: 1px solid #f4ece2;
+  border-radius: 999px;
+  background: #f4ece2;
+  color: #0c0a07;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#main-header .litho-join:hover {
+  background: #ff5b35;
+  border-color: #ff5b35;
+}
+
+#main-header .litho-sign-in:hover {
+  color: #ff8b6e;
+}
+
+#main-header .litho-account-links a:focus-visible {
+  outline: 2px solid #ff8b6e;
+  outline-offset: 5px;
+}
+
+.litho-account-loading {
+  width: 150px;
+  height: 40px;
+}
+
+@media (max-width: 767px) {
+  .litho-primary-link {
+    display: none;
+  }
+
+  .litho-nav-actions {
+    gap: 0.65rem;
+  }
+
+  .litho-account-links {
+    gap: 0.65rem;
+    font-size: 12px;
+  }
+
+  #main-header .litho-join {
+    padding: 0.55rem 0.85rem;
+    gap: 0.5rem;
+  }
+
+  .litho-logo {
+    font-size: 18px;
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main-header .litho-join {
+    transition: none;
+  }
+}
+
+.litho-burger.litho-avatar-trigger {
+  width: auto;
+  min-width: 64px;
+  gap: 0.5rem;
+  padding: 0.2rem 0.55rem 0.2rem 0.25rem;
+  border: 1px solid rgba(244, 236, 226, 0.45);
+  border-radius: 999px;
+}
+
+.litho-avatar-trigger img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.litho-burger:focus-visible,
+#main-header .litho-dropdown a:focus-visible,
+#main-header .litho-dropdown button:focus-visible {
+  outline: 2px solid #ff8b6e;
+  outline-offset: -2px;
+}
+
+#main-header .litho-dropdown button {
+  background: transparent;
+  color: inherit;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+}
+
+#main-header .litho-dropdown button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.litho-menu-identity {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.65rem 1.1rem 1rem;
+  border-bottom: 1px solid rgba(244, 236, 226, 0.16);
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.litho-menu-identity span {
+  color: #bfb4a8;
+  font-size: 0.75rem;
+}
+
+.litho-menu-error {
+  padding: 0.75rem;
+  color: #ffab91;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 1023px) {
+  #main-header .litho-dropdown {
+    align-items: flex-end;
+    padding-bottom: 1.5rem;
+  }
+
+  #main-header .litho-dropdown li {
+    max-width: 100%;
+  }
+
+  #main-header .litho-dropdown li a,
+  #main-header .litho-dropdown li button {
+    padding: 0.75rem 0;
+    min-height: 44px;
+    font-size: 1rem;
+  }
+
+  .litho-menu-identity {
+    text-align: right;
+    padding-right: 0;
+  }
+}
+
+#main-header .litho-dropdown li a,
+#main-header .litho-dropdown .litho-menu-logout {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.litho-menu-icon {
+  flex-shrink: 0;
+}

@@ -1,0 +1,661 @@
+{
+  "source_root": "/Users/codecrafterx/Desktop/HSK RESOURCES/真题/HSK2级真题 30套",
+  "sets": [
+    {
+      "folder": "20000",
+      "code": "SAMPLE-HSK2",
+      "question_count": 60,
+      "paper": "20000/HSK2.pdf",
+      "paper_pages": 32,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "20000/HSK2.pdf",
+        "page": 27
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "20000/HSK2.pdf"
+      ],
+      "audio": "20000/level-2.wma",
+      "audio_metadata_seconds": 1526.125,
+      "audio_decode_errors": "",
+      "status": "AUDIO_CONVERSION_REQUIRED",
+      "notes": [
+        "Official sample paper, not a numbered past paper. Questions PDF pp.7-18; transcript pp.19-26; key p.27; cover p.5."
+      ]
+    },
+    {
+      "folder": "20901",
+      "code": "H20901",
+      "question_count": 60,
+      "paper": "20901/H20901.pdf",
+      "paper_pages": 18,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "20901/H20901.pdf",
+        "page": 18
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "20901/H20901.pdf"
+      ],
+      "audio": "20901/H20901.mp3",
+      "audio_metadata_seconds": 1558.4342,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "Combined PDF: questions pp.2-13; transcript pp.14-17; answers p.18."
+      ]
+    },
+    {
+      "folder": "20902",
+      "code": "H20902",
+      "question_count": 60,
+      "paper": "20902/H20902.pdf",
+      "paper_pages": 19,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "20902/H20902答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "20902/H20902听力材料.pdf"
+      ],
+      "audio": "20902/H20902.mp3",
+      "audio_metadata_seconds": 1556.3201,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": []
+    },
+    {
+      "folder": "21003",
+      "code": "H21003",
+      "question_count": 60,
+      "paper": "21003/H21003.pdf",
+      "paper_pages": 18,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21003/H21003.pdf",
+        "page": 18
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21003/H21003.pdf"
+      ],
+      "audio": "21003/H21003.mp3",
+      "audio_metadata_seconds": 1567.6997,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "Combined PDF: questions pp.2-13; transcript pp.14-17; answers p.18."
+      ]
+    },
+    {
+      "folder": "21004",
+      "code": "H21004",
+      "question_count": 60,
+      "paper": "21004/H21004.pdf",
+      "paper_pages": 18,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21004/H21004.pdf",
+        "page": 18
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21004/H21004.pdf"
+      ],
+      "audio": "21004/H21004.mp3",
+      "audio_metadata_seconds": 1578.2963,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "Combined PDF: questions pp.2-13; transcript pp.14-17; answers p.18.",
+        "试题.pdf is a byte-identical copy of the main combined PDF. 试题及答案.pdf is an alternate question-only layout despite its name."
+      ]
+    },
+    {
+      "folder": "21005",
+      "code": "H21005",
+      "question_count": 60,
+      "paper": "21005/H21005.pdf",
+      "paper_pages": 18,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21005/H21005.pdf",
+        "page": 18
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21005/H21005.pdf"
+      ],
+      "audio": "21005/H21005.mp3",
+      "audio_metadata_seconds": 1541.3648,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "Combined PDF: questions pp.2-13; transcript pp.14-17; answers p.18.",
+        "试题.pdf is a byte-identical copy of the main combined PDF. 试题及答案.pdf is an alternate question-only layout despite its name."
+      ]
+    },
+    {
+      "folder": "21006",
+      "code": "H21006",
+      "question_count": 60,
+      "paper": "21006/H21006试题.pdf",
+      "paper_pages": 13,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21006/H21006答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21006/H21006听力文本.pdf"
+      ],
+      "audio": "21006/H21006.mp3",
+      "audio_metadata_seconds": 1577.508563,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "Use extractable 试题.pdf (13 pages) instead of the scan H21006.pdf. Use H21006答案.pdf instead of the scanned answer sheet with a space in its name. Two MP3 encodings have near-equal durations."
+      ]
+    },
+    {
+      "folder": "21007",
+      "code": "H21007",
+      "question_count": 60,
+      "paper": "21007/H21007_35797__21367.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21007/H21007_31572__26696.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21007/H21007_21548__21147__26448__26009.pdf"
+      ],
+      "audio": "21007/H21007.mp3",
+      "audio_metadata_seconds": 1560.137125,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "Use extractable _35797__21367.pdf instead of the scan H21007.pdf. _21548__21147__26448__26009 means listening transcript; _31572__26696 means answers. Alternate layout splits a reading item across pages."
+      ]
+    },
+    {
+      "folder": "21008",
+      "code": "H21008",
+      "question_count": 60,
+      "paper": "21008/H21008试卷.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21008/H21008答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21008/H21008听力材料.pdf"
+      ],
+      "audio": "21008/H21008听力.wma",
+      "audio_metadata_seconds": 1559.759,
+      "audio_decode_errors": "",
+      "status": "AUDIO_CONVERSION_REQUIRED",
+      "notes": [
+        "WMA-only listening source; convert a copy to browser-compatible audio before import. Reading layout splits an item across pages."
+      ]
+    },
+    {
+      "folder": "21009",
+      "code": "H21009",
+      "question_count": 60,
+      "paper": "21009/H21009_35797__21367.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21009/H21009_31572__26696.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21009/H21009_21548__21147__26448__26009.pdf"
+      ],
+      "audio": "21009/HSK2 - H21009.mp3",
+      "audio_metadata_seconds": 1577.888798,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "_35797__21367 is the question paper; _21548__21147__26448__26009 is the transcript; _31572__26696 is the answer key."
+      ]
+    },
+    {
+      "folder": "21110",
+      "code": "H21220",
+      "duplicate_of": "21220",
+      "notes": [
+        "Question PDF, transcript PDF, and answer PDF are byte-identical to folder 21220. Audio is a different encoding; spoken alignment not checked."
+      ]
+    },
+    {
+      "folder": "21112",
+      "code": "H21112",
+      "question_count": 60,
+      "paper": "21112/H21112_35797__21367.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21112/H21112_31572__26696.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21112/H21112_21548__21147__26448__26009.pdf"
+      ],
+      "audio": "21112/HSK2 - H21112.mp3",
+      "audio_metadata_seconds": 1551.046531,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "_35797__21367 is the question paper; _21548__21147__26448__26009 is the transcript; _31572__26696 is the answer key."
+      ]
+    },
+    {
+      "folder": "21113",
+      "code": "H21113",
+      "question_count": 60,
+      "paper": "21113/H21113_35797__21367.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21113/H21113_31572__26696.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21113/H21113_21548__21147__26448__26009.pdf"
+      ],
+      "audio": "21113/HSK2 - H21113.mp3",
+      "audio_metadata_seconds": 1575.427483,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "_35797__21367 is the question paper; _21548__21147__26448__26009 is the transcript; _31572__26696 is the answer key."
+      ]
+    },
+    {
+      "folder": "21220",
+      "code": "H21220",
+      "question_count": 60,
+      "paper": "21220/H21220.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21220/H21220答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21220/H21220听力材料.pdf"
+      ],
+      "audio": "21220/H21220.wma",
+      "audio_metadata_seconds": 1580.257,
+      "audio_decode_errors": "",
+      "status": "AUDIO_CONVERSION_REQUIRED",
+      "notes": []
+    },
+    {
+      "folder": "21221",
+      "code": "H21221",
+      "question_count": 60,
+      "paper": "21221/H21221.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21221/H21221答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21221/H21221_21548__21147__26448__26009.pdf",
+        "21221/H21221听力材料.pdf"
+      ],
+      "audio": "21221/HSK2 - H21221.mp3",
+      "audio_metadata_seconds": 1573.477007,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": []
+    },
+    {
+      "folder": "21222",
+      "code": "H21222",
+      "question_count": 60,
+      "paper": "21222/H21222.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21222/H21222答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21222/H21222_21548__21147__26448__26009.pdf",
+        "21222/H21222听力材料.pdf"
+      ],
+      "audio": "21222/HSK2 - H21222.mp3",
+      "audio_metadata_seconds": 1567.532698,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": []
+    },
+    {
+      "folder": "21223",
+      "code": "H21223",
+      "question_count": 60,
+      "paper": "21223/H21223.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21223/H21223答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21223/H21223_21548__21147__26448__26009.pdf",
+        "21223/H21223听力材料.pdf"
+      ],
+      "audio": "21223/HSK2 - H21223.mp3",
+      "audio_metadata_seconds": 1570.829932,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": []
+    },
+    {
+      "folder": "21329",
+      "code": "H21329",
+      "question_count": 60,
+      "paper": "21329/H21329.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21329/H21329答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21329/H21329听力材料.pdf"
+      ],
+      "audio": "21329/H21329.wma",
+      "audio_metadata_seconds": 1553.739,
+      "audio_decode_errors": "",
+      "status": "AUDIO_CONVERSION_REQUIRED",
+      "notes": [
+        "WMA-only listening source; convert a copy to browser-compatible audio before import."
+      ]
+    },
+    {
+      "folder": "21330",
+      "code": "H21330",
+      "question_count": 60,
+      "paper": "21330/H21330.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21330/H21330答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21330/H21330听力材料.pdf"
+      ],
+      "audio": "21330/H21330.wma",
+      "audio_metadata_seconds": 1550.303,
+      "audio_decode_errors": "",
+      "status": "AUDIO_CONVERSION_REQUIRED",
+      "notes": [
+        "WMA-only listening source; convert a copy to browser-compatible audio before import."
+      ]
+    },
+    {
+      "folder": "21331",
+      "code": "H21331",
+      "question_count": 60,
+      "paper": "21331/H21331.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21331/H21331答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21331/H21331听力材料.pdf"
+      ],
+      "audio": "21331/H21331.wma",
+      "audio_metadata_seconds": 1543.43,
+      "audio_decode_errors": "",
+      "status": "AUDIO_CONVERSION_REQUIRED",
+      "notes": [
+        "WMA-only listening source; convert a copy to browser-compatible audio before import."
+      ]
+    },
+    {
+      "folder": "21332",
+      "code": "H21332",
+      "question_count": 60,
+      "paper": "21332/H21332.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21332/H21332答案.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21332/H21332听力材料.pdf"
+      ],
+      "audio": "21332/H21332.wma",
+      "audio_metadata_seconds": 1547.656,
+      "audio_decode_errors": "",
+      "status": "AUDIO_CONVERSION_REQUIRED",
+      "notes": [
+        "WMA-only listening source; convert a copy to browser-compatible audio before import."
+      ]
+    },
+    {
+      "folder": "21333",
+      "code": "H21333",
+      "question_count": 60,
+      "paper": "21333/H21333.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21333/H21333▌≡▌╕.doc",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21333/H21333▌²-ª▌--╧.doc"
+      ],
+      "audio": "21333/H21333.mp3",
+      "audio_metadata_seconds": 1561.730612,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "Garbled filename ▌²-ª▌--╧ is the listening transcript; ▌≡▌╕ is the full answer key."
+      ]
+    },
+    {
+      "folder": "21334",
+      "code": "H21334",
+      "question_count": 60,
+      "paper": "21334/H21334.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": null,
+      "answer_count": 0,
+      "transcripts": [],
+      "audio": "21334/H21334.mp3",
+      "audio_metadata_seconds": 1568.143719,
+      "audio_decode_errors": "",
+      "status": "MISSING_ANSWER_KEY",
+      "notes": [
+        "No answer key or listening transcript found; PDF ends with question 60 and does not embed answers. Do not infer listening answers."
+      ]
+    },
+    {
+      "folder": "21335",
+      "code": "H21335",
+      "question_count": 60,
+      "paper": "21335/H21335.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21335/H21335_Loesung.pdf",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21335/H21335_Transkript.doc"
+      ],
+      "audio": "21335/H21335.mp3",
+      "audio_metadata_seconds": 1546.074467,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": [
+        "Loesung.pdf is the 60-answer key; Transkript.doc is the listening transcript."
+      ]
+    },
+    {
+      "folder": "21336",
+      "code": "H21336",
+      "question_count": 60,
+      "paper": "21336/H21336.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": false,
+      "answer_key": {
+        "file": "21336/H21336卷答案.docx",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [],
+      "audio": "21336/H21336.mp3",
+      "audio_metadata_seconds": 1557.077,
+      "audio_decode_errors": "",
+      "status": "OCR_REQUIRED",
+      "notes": [
+        "Faint image-only 14-page paper; needs OCR/manual verification and image extraction. DOCX key contains all 60 answers (X means false). No separate listening transcript found."
+      ]
+    },
+    {
+      "folder": "21339",
+      "code": "H21339",
+      "question_count": 60,
+      "paper": "21339/H21339.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": false,
+      "answer_key": {
+        "file": "21339/H21339卷答案.docx",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [],
+      "audio": "21339/H21339.mp3",
+      "audio_metadata_seconds": 1625.2502,
+      "audio_decode_errors": "",
+      "status": "OCR_REQUIRED",
+      "notes": [
+        "Faint image-only 14-page paper; needs OCR/manual verification and image extraction. DOCX key contains all 60 answers (X means false). No separate listening transcript found."
+      ]
+    },
+    {
+      "folder": "21440（缺听力，可做笔试）",
+      "code": "H21440",
+      "question_count": 60,
+      "paper": "21440（缺听力，可做笔试）/H21440卷.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21440（缺听力，可做笔试）/H21440答案.doc",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [],
+      "audio": null,
+      "audio_metadata_seconds": null,
+      "audio_decode_errors": null,
+      "status": "READING_ONLY",
+      "notes": [
+        "No audio or listening transcript in this folder. Reading questions 36-60 can form a separate 25-question reading practice set."
+      ]
+    },
+    {
+      "folder": "21555B",
+      "code": "H21555B",
+      "question_count": 60,
+      "paper": "21555B/H21555B试卷.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21555B/H21555B答案.doc",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21555B/H21555B听力文本.doc",
+        "21555B/H21555B听力文本.pdf"
+      ],
+      "audio": "21555B/H21555B.mp3",
+      "audio_metadata_seconds": 1632.914286,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": []
+    },
+    {
+      "folder": "21555C",
+      "code": "H21555C",
+      "question_count": 60,
+      "paper": "21555C/H21555C试卷.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21555C/H21555C答案.doc",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21555C/H21555C听力文本.doc"
+      ],
+      "audio": "21555C/H21555C.mp3",
+      "audio_metadata_seconds": 1406.011542,
+      "audio_decode_errors": "[aist#0:0/mp3 @ 0x7861014300] [dec:mp3float @ 0x786101c280] Error submitting packet to decoder: Invalid data found when processing input\n",
+      "status": "AUDIO_REVIEW_REQUIRED",
+      "notes": [
+        "MP3Wrap metadata; ffprobe reports 23:26.01, full decode reaches 26:15.47. One decoder error and 12,460 bytes of initial junk reported. Inspect/repackage a copy and verify all 35 listening items before release; missing speech has not been established."
+      ]
+    },
+    {
+      "folder": "21555D",
+      "code": "H21555D",
+      "question_count": 60,
+      "paper": "21555D/H21555D.pdf",
+      "paper_pages": 14,
+      "paper_text_extractable": true,
+      "answer_key": {
+        "file": "21555D/H21555D答案.doc",
+        "page": 1
+      },
+      "answer_count": 60,
+      "transcripts": [
+        "21555D/H21555D听力文本.doc"
+      ],
+      "audio": "21555D/H21555D.mp3",
+      "audio_metadata_seconds": 1604.493061,
+      "audio_decode_errors": "",
+      "status": "SOURCE_COMPONENTS_PRESENT",
+      "notes": []
+    }
+  ]
+}

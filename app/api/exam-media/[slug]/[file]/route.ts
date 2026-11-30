@@ -1,0 +1,44 @@
+import { auth } from "@clerk/nextjs/server";
+import { open, stat } from "node:fs/promises";
+import { resolveExamMedia } from "@/lib/exam-media";
+import { canAccessMockExam } from "@/lib/course-membership";
+import { prismadb } from "@/lib/prismadb";
+import { getPaperPhase, snapshotPaperConfig } from "@/lib/hsk-paper";
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
+export async function GET(request: Request, { params }: { params: Promise<{ slug: string; file: string }> }) {
+  const { userId } = await auth();
+  if (!userId) return new Response("Sign in required", { status: 401 });
+  const { slug, file } = await params;
+  const asset = resolveExamMedia(slug, file);
+  if (!asset) return new Response("Not found", { status: 404 });
+  const exam = await prismadb.exam.findUnique({ where: { slug }, select: { id: true, paperConfig: true } });
+  if (!exam || !(await canAccessMockExam(userId, exam.id))) return new Response("Access required", { status: 403 });
+  const attempt = await prismadb.examAttempt.findFirst({ where: { userId, examId: exam.id },
+    orderBy: [{ createdAt: "desc" }, { id: "desc" }], select: { status: true, startedAt: true, questionSnapshot: true } });
+  const paper = attempt ? snapshotPaperConfig(attempt.questionSnapshot) : null;
+  if (!paper || !attempt) return new Response("Start the exam first", { status: 403 });
+  if (asset.isReading && attempt.status === "IN_PROGRESS" && ["LISTENING", "TRANSFER"].includes(getPaperPhase(paper, attempt.startedAt.getTime()).phase)) return new Response("Reading has not started", { status: 403 });
+  const filename = asset.filename;
+  const info = await stat(filename).catch(() => null);
+  if (!info) return new Response("Not found", { status: 404 });
+  let start = 0, end = info.size - 1;
+  const range = request.headers.get("range");
+  if (range) {
+    const match = /^bytes=(\d*)-(\d*)$/.exec(range);
+    if (!match || (!match[1] && !match[2])) return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${info.size}` } });
+    if (!match[1]) start = Math.max(0, info.size - Number(match[2]));
+    else { start = Number(match[1]); if (match[2]) end = Math.min(end, Number(match[2])); }
+    if (!Number.isSafeInteger(start) || !Number.isSafeInteger(end) || start > end || start >= info.size) return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${info.size}` } });
+  }
+  const handle = await open(filename, "r");
+  const bytes = new Uint8Array(end - start + 1);
+  try { await handle.read(bytes, 0, bytes.length, start); } finally { await handle.close(); }
+  return new Response(bytes, { status: range ? 206 : 200, headers: {
+    "Content-Type": file.endsWith(".mp3") ? "audio/mpeg" : "image/webp", "Content-Length": String(bytes.length),
+    "Accept-Ranges": "bytes", "Cache-Control": "private, no-store", "X-Content-Type-Options": "nosniff",
+    ...(range ? { "Content-Range": `bytes ${start}-${end}/${info.size}` } : {}),
+  } });
+}

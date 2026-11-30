@@ -1,0 +1,167 @@
+"use client";
+
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Pause, Play, Volume2 } from "lucide-react";
+
+type AudioPromptPlayerProps = {
+  audioUrl: string | null;
+  speechText: string;
+};
+
+export function stopAudioElement(audioElement: HTMLAudioElement | null): void {
+  if (!audioElement) return;
+  audioElement.pause();
+  audioElement.currentTime = 0;
+}
+
+export function AudioPromptPlayer({ audioUrl, speechText }: AudioPromptPlayerProps) {
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const playbackTokenRef = useRef(0);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [playbackRate, setPlaybackRate] = useState<0.8 | 1>(1);
+  const [playCount, setPlayCount] = useState(0);
+  const [speechSupported, setSpeechSupported] = useState(false);
+
+  const stopPlayback = useCallback((capturedAudio?: HTMLAudioElement | null) => {
+    playbackTokenRef.current += 1;
+    stopAudioElement(capturedAudio ?? audioRef.current);
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+    setIsPlaying(false);
+  }, []);
+
+  useEffect(() => {
+    const capturedAudio = audioRef.current;
+    setSpeechSupported(
+      typeof window !== "undefined" && "speechSynthesis" in window,
+    );
+    return () => {
+      stopPlayback(capturedAudio);
+    };
+  }, [audioUrl, speechText, stopPlayback]);
+
+  const startSpeechFallback = useCallback(
+    (token: number) => {
+      if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+        if (playbackTokenRef.current === token) {
+          setIsPlaying(false);
+        }
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(speechText);
+      utterance.lang = "zh-CN";
+      utterance.rate = playbackRate;
+      utterance.onend = () => {
+        if (playbackTokenRef.current === token) {
+          setIsPlaying(false);
+        }
+      };
+      utterance.onerror = () => {
+        if (playbackTokenRef.current === token) {
+          setIsPlaying(false);
+        }
+      };
+      setIsPlaying(true);
+      setPlayCount((prev) => prev + 1);
+      window.speechSynthesis.speak(utterance);
+    },
+    [playbackRate, speechText],
+  );
+
+  const handleTogglePlay = () => {
+    if (isPlaying) {
+      stopPlayback();
+      return;
+    }
+
+    stopPlayback();
+    const token = playbackTokenRef.current;
+
+    if (audioUrl && audioRef.current) {
+      const audioElement = audioRef.current;
+      audioElement.playbackRate = playbackRate;
+      audioElement.currentTime = 0;
+      setIsPlaying(true);
+
+      const playPromise = audioElement.play();
+      if (playPromise && typeof playPromise.then === "function") {
+        void playPromise
+          .then(() => {
+            if (playbackTokenRef.current !== token) {
+              stopAudioElement(audioElement);
+              return;
+            }
+            setPlayCount((prev) => prev + 1);
+          })
+          .catch(() => {
+            if (playbackTokenRef.current !== token) return;
+            setIsPlaying(false);
+            if (speechSupported) {
+              startSpeechFallback(token);
+            }
+          });
+      } else {
+        setPlayCount((prev) => prev + 1);
+      }
+      return;
+    }
+
+    startSpeechFallback(token);
+  };
+
+  return (
+    <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-vermilion-200 bg-vermilion-50/70 px-4 py-3">
+      {audioUrl ? (
+        <audio
+          onEnded={() => setIsPlaying(false)}
+          onError={() => setIsPlaying(false)}
+          onPause={() => setIsPlaying(false)}
+          ref={audioRef}
+          src={audioUrl}
+        />
+      ) : null}
+
+      <div className="flex items-center gap-3">
+        <button
+          className="inline-flex items-center gap-2 rounded-full bg-vermilion-500 px-4 py-2 text-xs font-bold text-white transition hover:bg-vermilion-600 disabled:opacity-50"
+          disabled={!audioUrl && !speechSupported}
+          onClick={handleTogglePlay}
+          type="button"
+        >
+          {isPlaying ? <Pause size={14} /> : <Play size={14} />}
+          {isPlaying ? "Pause Audio" : "Play Listening Track"}
+        </button>
+        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-600">
+          <Volume2 size={14} />
+          Played {playCount} {playCount === 1 ? "time" : "times"}
+        </span>
+      </div>
+
+      <div className="flex items-center gap-1.5">
+        <span className="text-xs font-semibold text-zinc-500">Speed:</span>
+        {([0.8, 1] as const).map((rate) => (
+          <button
+            className={`rounded-full px-2.5 py-1 text-xs font-bold transition ${
+              playbackRate === rate
+                ? "bg-ink text-white"
+                : "bg-white text-zinc-700 hover:bg-zinc-100"
+            }`}
+            key={rate}
+            onClick={() => {
+              setPlaybackRate(rate);
+              if (audioRef.current) {
+                audioRef.current.playbackRate = rate;
+              }
+            }}
+            type="button"
+          >
+            {rate}x
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}

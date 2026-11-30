@@ -1,0 +1,341 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum AnswerOption {
+  A
+  B
+  C
+  D
+  E
+  F
+}
+
+enum ExamType {
+  HSK_MOCK
+  LISTENING_QUIZ
+  READING_QUIZ
+  VOCABULARY_QUIZ
+}
+
+enum QuestionSection {
+  LISTENING
+  READING
+  WRITING
+  VOCABULARY
+  GRAMMAR
+}
+
+enum MembershipPlan {
+  MONTHLY
+  THREE_MONTH
+  SIX_MONTH
+}
+
+enum MembershipStatus {
+  ACTIVE
+  CANCELLED
+  EXPIRED
+}
+
+enum ExamAttemptStatus {
+  IN_PROGRESS
+  SUBMITTED
+  AUTO_SUBMITTED
+}
+
+enum AuditOutcome {
+  SUCCESS
+  FAILURE
+}
+
+enum AuditSource {
+  ADMIN
+  USER
+  STRIPE
+  CLERK
+  SYSTEM
+}
+
+enum StripeEventStatus {
+  PROCESSING
+  COMPLETED
+  FAILED
+}
+
+model User {
+  id        String    @id
+  email     String?
+  firstName String?
+  lastName  String?
+  imageUrl  String?
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  deletedAt DateTime?
+
+  attempts           ExamAttempt[]
+  memberships        CourseMembership[]
+  examGrants         ExamAccessGrant[]
+  vocabularyProgress VocabularyProgress[]
+
+  @@index([email])
+  @@map("users")
+}
+
+model CourseMembership {
+  id                    String           @id @default(cuid())
+  userId                String
+  plan                  MembershipPlan
+  status                MembershipStatus @default(ACTIVE)
+  stripeSessionId       String?          @unique
+  stripePaymentIntentId String?          @unique
+  stripeSubscriptionId  String?          @unique
+  startsAt              DateTime         @default(now())
+  endsAt                DateTime?
+  cancelledAt           DateTime?
+  createdAt             DateTime         @default(now())
+  updatedAt             DateTime         @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  @@index([userId, status])
+  @@index([endsAt])
+  @@map("course_memberships")
+}
+
+model StudySession {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  startsAt    DateTime
+  endsAt      DateTime
+  timezone    String   @default("America/Toronto")
+  joinUrl     String
+  isPublished Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([isPublished, startsAt])
+  @@map("study_sessions")
+}
+
+model StudyNote {
+  id          String    @id @default(cuid())
+  title       String
+  slug        String    @unique
+  summary     String
+  content     String
+  pdfUrl      String?
+  isPublished Boolean   @default(false)
+  publishedAt DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@index([isPublished, publishedAt])
+  @@map("study_notes")
+}
+
+model ExamCategory {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  description String
+  hskLevel    Int?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  exams Exam[]
+
+  @@map("exam_categories")
+}
+
+model Exam {
+  id                String   @id @default(cuid())
+  categoryId        String
+  title             String
+  slug              String   @unique
+  price             Decimal  @db.Decimal(10, 2)
+  duration          Int
+  questionCount     Int
+  subjects          String[]
+  hskLevel          Int?
+  examType          ExamType @default(HSK_MOCK)
+  allowPinyinToggle Boolean  @default(true)
+  paperConfig       Json?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  category     ExamCategory      @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  questions    Question[]
+  attempts     ExamAttempt[]
+  accessGrants ExamAccessGrant[]
+
+  @@index([categoryId])
+  @@index([hskLevel])
+  @@map("exams")
+}
+
+model Question {
+  id                 String          @id @default(cuid())
+  examId             String
+  section            QuestionSection @default(READING)
+  questionText       String
+  pinyin             String?
+  englishTranslation String?
+  audioUrl           String?
+  optionA            String
+  optionB            String
+  optionC            String
+  optionD            String
+  optionE            String          @default("")
+  optionF            String          @default("")
+  presentation       Json?
+  correctAnswer      AnswerOption
+  explanation        String
+  createdAt          DateTime        @default(now())
+  updatedAt          DateTime        @updatedAt
+
+  exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
+
+  @@index([examId])
+  @@map("questions")
+}
+
+model ExamAttempt {
+  id                   String            @id @default(cuid())
+  userId               String
+  examId               String
+  answers              Json
+  questionSnapshot     Json
+  reviewQuestionIds    Int[]             @default([])
+  currentQuestionIndex Int               @default(0)
+  progressRevision     Int               @default(0)
+  durationSeconds      Int
+  startedAt            DateTime          @default(now())
+  expiresAt            DateTime
+  score                Decimal           @db.Decimal(5, 2)
+  correctCount         Int
+  incorrectCount       Int
+  status               ExamAttemptStatus @default(IN_PROGRESS)
+  submittedAt          DateTime?
+  createdAt            DateTime          @default(now())
+  updatedAt            DateTime          @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Restrict)
+  exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
+
+  @@index([userId, examId, createdAt])
+  @@index([examId])
+  @@index([userId])
+  @@index([submittedAt])
+  @@index([expiresAt])
+  @@map("exam_attempts")
+}
+
+model VocabularyItem {
+  id             String   @id @default(cuid())
+  hskLevel       Int
+  hanzi          String
+  pinyin         String
+  english        String
+  partOfSpeech   String?
+  exampleHanzi   String?
+  examplePinyin  String?
+  exampleEnglish String?
+  audioUrl       String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  progress VocabularyProgress[]
+
+  @@index([hskLevel])
+  @@map("vocabulary_items")
+}
+
+model VocabularyProgress {
+  id             String    @id @default(cuid())
+  userId         String
+  vocabularyId   String
+  masteryLevel   Int       @default(0)
+  correctCount   Int       @default(0)
+  incorrectCount Int       @default(0)
+  nextReviewAt   DateTime?
+  updatedAt      DateTime  @updatedAt
+
+  user       User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabulary VocabularyItem @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, vocabularyId])
+  @@index([userId])
+  @@map("vocabulary_progress")
+}
+
+model PageView {
+  id        String   @id @default(cuid())
+  visitorId String
+  sessionId String
+  path      String
+  referrer  String?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([visitorId, createdAt])
+  @@index([path, createdAt])
+  @@map("page_views")
+}
+
+model AuditLog {
+  id           String       @id @default(cuid())
+  actorId      String?
+  actorEmail   String?
+  action       String
+  resourceType String
+  resourceId   String?
+  outcome      AuditOutcome
+  source       AuditSource
+  summary      String?
+  metadata     Json?
+  ipAddress    String?
+  userAgent    String?
+  createdAt    DateTime     @default(now())
+
+  @@index([createdAt])
+  @@index([actorId, createdAt])
+  @@index([resourceType, resourceId])
+  @@index([source, outcome, createdAt])
+  @@map("audit_logs")
+}
+
+model StripeEvent {
+  id            String            @id @default(cuid())
+  stripeEventId String            @unique
+  type          String
+  status        StripeEventStatus @default(PROCESSING)
+  processedAt   DateTime?
+  error         String?
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+
+  @@index([status, createdAt])
+  @@map("stripe_events")
+}
+
+model ExamAccessGrant {
+  id        String   @id @default(cuid())
+  userId    String
+  examId    String
+  grantedBy String
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, examId])
+  @@index([examId])
+  @@map("exam_access_grants")
+}

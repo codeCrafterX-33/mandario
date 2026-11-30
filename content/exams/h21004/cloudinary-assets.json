@@ -1,0 +1,685 @@
+{
+  "testId": "H21004",
+  "assets": [
+    {
+      "file": "l11-0.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l11-0",
+      "assetId": "a9ee7fca0c3e2d3b8e56e009c720d939",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8290,
+      "version": 1796019639
+    },
+    {
+      "file": "l11-1.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l11-1",
+      "assetId": "948c54dc251aa84c3b3dfdfacd1ef9d9",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8864,
+      "version": 1796019639
+    },
+    {
+      "file": "l11-2.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l11-2",
+      "assetId": "b55ebf64ea7b3f4e45b1d2459e4b41cf",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 4538,
+      "version": 1796019641
+    },
+    {
+      "file": "l11-3.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l11-3",
+      "assetId": "bf59ccb572e351ee40125925c2036af9",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 7026,
+      "version": 1796019642
+    },
+    {
+      "file": "l11-4.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l11-4",
+      "assetId": "bde32169bcf4efd0713ba6c5a654b6a3",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6000,
+      "version": 1796019643
+    },
+    {
+      "file": "l11-5.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l11-5",
+      "assetId": "47a52affb2522a508d28036f95f26ae4",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 7632,
+      "version": 1796019644
+    },
+    {
+      "file": "l16-0.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l16-0",
+      "assetId": "3e1da11ac867c264dfc16fdbed2c30e1",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5370,
+      "version": 1796019645
+    },
+    {
+      "file": "l16-1.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l16-1",
+      "assetId": "769ad648406bdac7a62283bccaa7c090",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 11006,
+      "version": 1796019646
+    },
+    {
+      "file": "l16-2.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l16-2",
+      "assetId": "6cc8058b10c0c3fefa8a04558147e297",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6692,
+      "version": 1796019647
+    },
+    {
+      "file": "l16-3.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l16-3",
+      "assetId": "fcc73b4b60e1ee558d00fd4e7821e8c7",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 10108,
+      "version": 1796019648
+    },
+    {
+      "file": "l16-4.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-l16-4",
+      "assetId": "10f1d05b2c8cb1f6d38e8f3cb17989f4",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 11096,
+      "version": 1796019649
+    },
+    {
+      "file": "listening.mp3",
+      "publicId": "mandario/exams/H21004/audio/H21004-listening",
+      "assetId": "32d19acf4ac1867d8e7c3ff1975a864a",
+      "resourceType": "video",
+      "type": "authenticated",
+      "format": "mp3",
+      "bytes": 9478486,
+      "version": 1796019654
+    },
+    {
+      "file": "q1.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q1",
+      "assetId": "8f19ab711b997fa1d7849577f73ee2fb",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 4664,
+      "version": 1796019656
+    },
+    {
+      "file": "q10.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q10",
+      "assetId": "8eff07aa44de2ac394cfe683d03c7a02",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 7188,
+      "version": 1796019656
+    },
+    {
+      "file": "q2.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q2",
+      "assetId": "ecaa50ccf60e240dd9c1631fccc2d48c",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5236,
+      "version": 1796019657
+    },
+    {
+      "file": "q21.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q21",
+      "assetId": "821e304c8e8537dfdef84215d4c9211d",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6784,
+      "version": 1796019658
+    },
+    {
+      "file": "q22.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q22",
+      "assetId": "ac92503fcdde97b4985f93aebf39b40c",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5046,
+      "version": 1796019659
+    },
+    {
+      "file": "q23.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q23",
+      "assetId": "e5c5184e51597163dd52058f10f8d90f",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8522,
+      "version": 1796019660
+    },
+    {
+      "file": "q24.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q24",
+      "assetId": "2f83a2427952426f6f9ba715b27a675c",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8174,
+      "version": 1796019660
+    },
+    {
+      "file": "q25.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q25",
+      "assetId": "7e7661016b5777e4cf9579b5c1825a79",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5852,
+      "version": 1796019661
+    },
+    {
+      "file": "q26.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q26",
+      "assetId": "5d4a063e310b553683ea5533520f7a00",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6310,
+      "version": 1796019662
+    },
+    {
+      "file": "q27.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q27",
+      "assetId": "3abfd045943f3ab927da65b10462df78",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8522,
+      "version": 1796019663
+    },
+    {
+      "file": "q28.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q28",
+      "assetId": "c69e1b691acc1ab8a549ad0c764cd062",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8582,
+      "version": 1796019664
+    },
+    {
+      "file": "q29.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q29",
+      "assetId": "d7054d50292ded5f29468e00eadd7dff",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6962,
+      "version": 1796019665
+    },
+    {
+      "file": "q3.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q3",
+      "assetId": "5bb4baaa5f5d70db495be238b4cbd745",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 9224,
+      "version": 1796019666
+    },
+    {
+      "file": "q30.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q30",
+      "assetId": "f58e7325b2c19f0cc99c4519a10a9283",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5486,
+      "version": 1796019667
+    },
+    {
+      "file": "q31.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q31",
+      "assetId": "d75ed0f7d79a2a3f9521e935c6d96c81",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5728,
+      "version": 1796019667
+    },
+    {
+      "file": "q32.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q32",
+      "assetId": "4fecd05cae72bb77b8978302c6e1b198",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 4188,
+      "version": 1796019668
+    },
+    {
+      "file": "q33.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q33",
+      "assetId": "08f61155d06e2db288133720a1bc286a",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6556,
+      "version": 1796019669
+    },
+    {
+      "file": "q34.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q34",
+      "assetId": "23e45c705d262c4a3ab20e457fa24927",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6102,
+      "version": 1796019670
+    },
+    {
+      "file": "q35.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q35",
+      "assetId": "79b4b4c5ceb816a337252736b23fde6a",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5448,
+      "version": 1796019671
+    },
+    {
+      "file": "q36.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q36",
+      "assetId": "c61845c89fbdb188e96b71cc5c4a9b38",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8590,
+      "version": 1796019671
+    },
+    {
+      "file": "q37.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q37",
+      "assetId": "66e0c3a297147158c18faacbc128e66d",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 9572,
+      "version": 1796019672
+    },
+    {
+      "file": "q38.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q38",
+      "assetId": "e00b3a4b4a310e3b510408206a7210de",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8970,
+      "version": 1796019673
+    },
+    {
+      "file": "q39.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q39",
+      "assetId": "e3fbfaade1b8987b4b1d56573257c4b1",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8668,
+      "version": 1796019674
+    },
+    {
+      "file": "q4.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q4",
+      "assetId": "ef316892aadf6dda4bf68288420dc020",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 11072,
+      "version": 1796019675
+    },
+    {
+      "file": "q40.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q40",
+      "assetId": "08306ab70f9e4940bf6a5868de1f9c38",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8098,
+      "version": 1796019675
+    },
+    {
+      "file": "q41.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q41",
+      "assetId": "ff8ec7869f7a6a5e654bf0a1b7d8812a",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8036,
+      "version": 1796019676
+    },
+    {
+      "file": "q42.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q42",
+      "assetId": "106045ded13a31e17ad8c9f02da4d58b",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6354,
+      "version": 1796019678
+    },
+    {
+      "file": "q43.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q43",
+      "assetId": "913213f8207d4a6f61b5739834811640",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5952,
+      "version": 1796019678
+    },
+    {
+      "file": "q44.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q44",
+      "assetId": "acebeb02bb44ac057f5b4cfc10e80f42",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6996,
+      "version": 1796019679
+    },
+    {
+      "file": "q45.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q45",
+      "assetId": "be641342e16cfd08c7a49743395fdc1f",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 10186,
+      "version": 1796019680
+    },
+    {
+      "file": "q46.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q46",
+      "assetId": "4ba02c8c9968167a7c5ebd33fd0d9585",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 20980,
+      "version": 1796019681
+    },
+    {
+      "file": "q47.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q47",
+      "assetId": "917b402b2572783d0b3fe938c71956c4",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 20922,
+      "version": 1796019682
+    },
+    {
+      "file": "q48.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q48",
+      "assetId": "8450834a314cfbfedff244038246b405",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 28310,
+      "version": 1796019683
+    },
+    {
+      "file": "q49.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q49",
+      "assetId": "3591ee55b53444bd6c6fb2a4bb417ba8",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 21510,
+      "version": 1796019684
+    },
+    {
+      "file": "q5.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q5",
+      "assetId": "bc10b836cd25f1d86762fa2b4197d935",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6120,
+      "version": 1796019685
+    },
+    {
+      "file": "q50.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q50",
+      "assetId": "e05ddf196baad9d45d9e5af7cfb9ef70",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 28648,
+      "version": 1796019686
+    },
+    {
+      "file": "q51.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q51",
+      "assetId": "df833eccb89ab04a82d6b1df4406d773",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6550,
+      "version": 1796019687
+    },
+    {
+      "file": "q52.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q52",
+      "assetId": "e32cc5aae37b37f5576a3ea687690cac",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8778,
+      "version": 1796019688
+    },
+    {
+      "file": "q53.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q53",
+      "assetId": "629f20c87e494ab81b067b77fe5ffd10",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 7634,
+      "version": 1796019688
+    },
+    {
+      "file": "q54.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q54",
+      "assetId": "d5c8768056cdfaa926784f95ae39c5fb",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 4156,
+      "version": 1796019689
+    },
+    {
+      "file": "q55.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q55",
+      "assetId": "fe3b2aa987e7d47de849528e575ace4d",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8742,
+      "version": 1796019690
+    },
+    {
+      "file": "q56.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q56",
+      "assetId": "55a979fcfcd299d17dae0747e54f0fac",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8374,
+      "version": 1796019692
+    },
+    {
+      "file": "q57.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q57",
+      "assetId": "a50ef6d24652b8b930cabfbda766149d",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 8776,
+      "version": 1796019693
+    },
+    {
+      "file": "q58.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q58",
+      "assetId": "b4bc9519b40738f414fde4c22aa8da47",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 5766,
+      "version": 1796019694
+    },
+    {
+      "file": "q59.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q59",
+      "assetId": "f8a5bf0d630c687efc03903d8559ddf0",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6680,
+      "version": 1796019694
+    },
+    {
+      "file": "q6.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q6",
+      "assetId": "48ca22fd80e17d497cc1bcbac2003198",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6576,
+      "version": 1796019695
+    },
+    {
+      "file": "q60.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q60",
+      "assetId": "a7474c0230d55303afba0cd1b6b976dd",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6404,
+      "version": 1796019696
+    },
+    {
+      "file": "q7.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q7",
+      "assetId": "4b4134597ad1a4bf97afc1ad55e83a93",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 7376,
+      "version": 1796019697
+    },
+    {
+      "file": "q8.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q8",
+      "assetId": "e0d137695b99ed49fdedbb7724abecbb",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 7296,
+      "version": 1796019698
+    },
+    {
+      "file": "q9.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-q9",
+      "assetId": "38ed1be2b64b8127f7fc3c3a4701e1f3",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6950,
+      "version": 1796019698
+    },
+    {
+      "file": "r36-0.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-r36-0",
+      "assetId": "b34a7c11a37556aed886fc2aef3b1b4b",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6286,
+      "version": 1796019699
+    },
+    {
+      "file": "r36-1.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-r36-1",
+      "assetId": "62267ecede964d3a79cc2a9b7d8287aa",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 14408,
+      "version": 1796019700
+    },
+    {
+      "file": "r36-2.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-r36-2",
+      "assetId": "e9a5eda41f5af5d0c4a1c93baea395c9",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6854,
+      "version": 1796019701
+    },
+    {
+      "file": "r36-3.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-r36-3",
+      "assetId": "f0f01803a6327f80fc24fd0aa67159a5",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 6716,
+      "version": 1796019701
+    },
+    {
+      "file": "r36-4.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-r36-4",
+      "assetId": "70ac6d71e2da6f9792e54f722905213a",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 14566,
+      "version": 1796019702
+    },
+    {
+      "file": "r36-5.webp",
+      "publicId": "mandario/exams/H21004/images/H21004-r36-5",
+      "assetId": "e51f841b34e05e51bc0178f8e8af56fd",
+      "resourceType": "image",
+      "type": "authenticated",
+      "format": "webp",
+      "bytes": 12648,
+      "version": 1796019703
+    }
+  ]
+}

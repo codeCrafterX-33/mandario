@@ -1,0 +1,15 @@
+node_modules
+.next
+/.next-stale-*
+.env
+.env*.local
+dist
+coverage
+.vercel
+*.log
+*.tsbuildinfo
+.DS_Store
+/.clerk/
+
+# Local scratch files and audit renders
+/tmp/

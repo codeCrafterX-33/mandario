@@ -1,0 +1,172 @@
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { ArrowUpRight, BookOpen, ShieldCheck } from "lucide-react";
+import { isCurrentUserAdmin } from "@/lib/admin-auth";
+import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
+import { availableWithoutMembershipWhere } from "@/lib/learning-access-policy";
+import { summarizeLearnerProgress } from "@/lib/learner-dashboard";
+import { prismadb } from "@/lib/prismadb";
+
+export const dynamic = "force-dynamic";
+
+const panel = "rounded-3xl border border-zinc-200 bg-white p-6 sm:p-8";
+const linkClass = "inline-flex items-center gap-2 text-sm font-bold text-vermilion-600 hover:text-vermilion-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4";
+
+export default async function ProfilePage() {
+  const userId = await syncCurrentClerkUser();
+  if (!userId) redirect("/sign-in?redirect_url=/profile");
+
+  const fullAccess = await canAccessLearningLibrary(userId);
+  const accessibleExams = fullAccess ? {} : availableWithoutMembershipWhere(userId);
+  const [user, attempts, exams, vocabulary, isAdmin] = await Promise.all([
+    prismadb.user.findUnique({ where: { id: userId } }),
+    prismadb.examAttempt.findMany({
+      where: { userId },
+      orderBy: [{ updatedAt: "desc" }, { id: "desc" }],
+      select: {
+        id: true, examId: true, status: true, score: true, expiresAt: true,
+        submittedAt: true, updatedAt: true,
+        exam: { select: { title: true, slug: true, hskLevel: true } },
+      },
+    }),
+    prismadb.exam.findMany({
+      where: accessibleExams,
+      select: { id: true, title: true, slug: true, hskLevel: true },
+      orderBy: [{ hskLevel: "asc" }, { title: "asc" }, { id: "asc" }],
+    }),
+    fullAccess ? prismadb.vocabularyProgress.count({
+      where: { userId, masteryLevel: 5 },
+    }) : null,
+    isCurrentUserAdmin(),
+  ]);
+
+  const now = new Date();
+  const accessibleIds = new Set(exams.map((exam) => exam.id));
+  const progress = summarizeLearnerProgress(
+    attempts.map((attempt) => ({ ...attempt, score: Number(attempt.score) })), now,
+  );
+  const attemptedIds = new Set(attempts.map((attempt) => attempt.examId));
+  const resume = attempts.find((attempt) =>
+    accessibleIds.has(attempt.examId) && attempt.status === "IN_PROGRESS" && attempt.expiresAt > now,
+  );
+  const nextExam = exams.find((exam) => !attemptedIds.has(exam.id));
+  const metrics = [
+    { label: "Completed exams", value: progress.completed },
+    { label: "Average score", value: progress.averageScore === null ? "—" : `${Math.round(progress.averageScore)}%` },
+    { label: "Best score", value: progress.bestScore === null ? "—" : `${Math.round(progress.bestScore)}%` },
+    { label: "Active attempts", value: progress.active },
+  ];
+
+  return (
+    <main className="min-h-screen bg-paper px-5 py-12 sm:px-8 sm:py-16">
+      <div className="mx-auto max-w-7xl space-y-10">
+        <header className="flex flex-wrap items-end justify-between gap-6 border-b border-zinc-200 pb-8">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-vermilion-600">Your learning dashboard</p>
+            <h1 className="mt-3 text-4xl font-black tracking-tight text-ink sm:text-5xl">
+              Welcome{user?.firstName ? `, ${user.firstName}` : " back"}.
+            </h1>
+          </div>
+          <Link className={linkClass} href="/profile/access"><ShieldCheck size={17} />{fullAccess ? "Full learning access" : "View learning access"}</Link>
+        </header>
+
+        <nav aria-label="Dashboard" className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-vermilion-600">
+          <Link href="/profile/progress">Exam history</Link>
+          <Link href="/profile/review">Review queue</Link>
+          <Link href="/profile/settings">Account settings</Link>
+          <Link href="/profile/access">Learning access</Link>
+          {isAdmin && <Link href="/admin">Admin dashboard</Link>}
+        </nav>
+
+        <section aria-label="Performance summary" className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {metrics.map(({ label, value }) => (
+            <div className={panel} key={label}>
+              <p className="text-3xl font-black tracking-tight text-ink sm:text-4xl">{value}</p>
+              <p className="mt-3 text-sm text-zinc-600">{label}</p>
+            </div>
+          ))}
+        </section>
+
+        <section className="grid gap-5 lg:grid-cols-[1.4fr_1fr]">
+          <div className="rounded-3xl bg-ink p-7 text-paper sm:p-9">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-orange-300">Keep moving</p>
+            <h2 className="mt-4 text-2xl font-bold">{resume ? resume.exam.title : nextExam ? nextExam.title : "Find your next challenge"}</h2>
+            <p className="mt-3 max-w-lg text-sm leading-6 text-zinc-300">
+              {resume ? "Continue your timed attempt before its deadline." : nextExam ? "This exam is available to you and ready to start." : "Browse the HSK collection or check your access to more practice."}
+            </p>
+            <Link className="mt-6 inline-flex items-center gap-3 rounded-full bg-paper px-6 py-3 text-sm font-bold text-ink hover:bg-orange-200"
+              href={resume ? `/exam/${resume.exam.slug}/attempt` : nextExam ? `/exam/${nextExam.slug}` : "/hsk-exams"}>
+              {resume ? "Resume exam" : nextExam ? "Open exam" : "Explore HSK exams"}<ArrowUpRight size={17} />
+            </Link>
+          </div>
+          <div className={panel}>
+            <BookOpen className="text-jade-600" size={25} />
+            <h2 className="mt-4 text-xl font-bold text-ink">Vocabulary practice</h2>
+            <p className="mt-3 text-sm leading-6 text-zinc-600">
+              {vocabulary === null ? "Full learning access includes flashcards, pronunciation, and recall quizzes." : `${vocabulary} word${vocabulary === 1 ? "" : "s"} at mastery level 5. Keep practicing to strengthen recall.`}
+            </p>
+            <Link className={`mt-5 ${linkClass}`} href={fullAccess ? "/vocabulary" : "/profile/access"}>{fullAccess ? "Open vocabulary" : "Check access"}<ArrowUpRight size={16} /></Link>
+          </div>
+        </section>
+
+        <section aria-labelledby="learning-path-title" className="space-y-5">
+          <div>
+            <h2 className="text-2xl font-black text-ink" id="learning-path-title">Your HSK learning path</h2>
+            <p className="mt-2 text-sm leading-6 text-zinc-600">Track completed exams at each level. Choose the level that fits your studies.</p>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {[1, 2, 3, 4, 5, 6].map((level) => {
+              const levelExams = exams.filter((exam) => exam.hskLevel === level);
+              const completed = attempts.filter((attempt) =>
+                attempt.exam.hskLevel === level && attempt.status !== "IN_PROGRESS" && accessibleIds.has(attempt.examId),
+              ).length;
+              const total = levelExams.length;
+              const next = levelExams.find((exam) => !attemptedIds.has(exam.id));
+              return (
+                <div className={panel} key={level}>
+                  <h3 className="text-xl font-black text-ink">HSK {level}</h3>
+                  <p className="mt-3 text-sm text-zinc-600">{total ? `${completed} of ${total} available exams completed` : "No exams currently available to you"}</p>
+                  {total > 0 && <progress aria-label={`HSK ${level} exam completion`} className="mt-4 h-2 w-full accent-vermilion-500" value={completed} max={total} />}
+                  <Link className={`mt-5 ${linkClass}`} href={next ? `/exam/${next.slug}` : "/hsk-exams"}>
+                    {next ? "Next exam" : "Browse exams"}<ArrowUpRight size={15} />
+                  </Link>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        <section className={panel} aria-labelledby="recent-title">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 className="text-2xl font-black text-ink" id="recent-title">Recent exams</h2>
+            <Link className={linkClass} href="/profile/progress">Full history<ArrowUpRight size={16} /></Link>
+          </div>
+          {attempts.length === 0 ? <p className="mt-6 text-sm text-zinc-600">Your exam history will appear here after your first attempt.</p> : (
+            <ul className="mt-6 divide-y divide-zinc-100">
+              {attempts.slice(0, 5).map((attempt) => {
+                const allowed = accessibleIds.has(attempt.examId);
+                const completed = attempt.status !== "IN_PROGRESS";
+                const expired = !completed && attempt.expiresAt <= now;
+                return (
+                  <li className="flex flex-wrap items-center justify-between gap-4 py-5" key={attempt.id}>
+                    <div>
+                      <p className="font-bold text-ink">{attempt.exam.title}</p>
+                      <p className="mt-1 text-sm text-zinc-500">
+                        {completed ? `${Math.round(Number(attempt.score))}% · Completed` : expired ? "Time ended · Results pending" : "In progress"}
+                        {" · "}{(attempt.submittedAt ?? attempt.updatedAt).toISOString().slice(0, 10)}
+                      </p>
+                    </div>
+                    <Link className={linkClass} href={!allowed ? "/profile/access" : completed ? `/results/${attempt.id}` : `/exam/${attempt.exam.slug}/attempt`}>
+                      {!allowed ? "Check access" : completed ? "Review results" : expired ? "Finalize results" : "Resume"}<ArrowUpRight size={16} />
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </section>
+      </div>
+    </main>
+  );
+}

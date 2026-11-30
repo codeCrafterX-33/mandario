@@ -1,0 +1,62 @@
+{
+  "name": "mandario",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20 <23"
+  },
+  "scripts": {
+    "dev": "node scripts/check-local-env.mjs && next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:validate": "prisma validate",
+    "env:check": "node scripts/check-production-env.mjs",
+    "deploy:build": "npm run env:check && npm run db:deploy && npm run build",
+    "postinstall": "prisma generate",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^7.5.12",
+    "@prisma/adapter-pg": "7.9.1",
+    "@prisma/client": "7.9.1",
+    "@stripe/react-stripe-js": "^6.8.0",
+    "@stripe/stripe-js": "^9.12.1",
+    "autoprefixer": "^10.5.2",
+    "dotenv": "^17.4.1",
+    "framer-motion": "^12.42.2",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.24.0",
+    "next": "^15.5.22",
+    "pg": "^8.20.0",
+    "postcss": "^8.5.26",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "recharts": "^3.9.2",
+    "sharp": "^0.35.3",
+    "stripe": "^22.3.2",
+    "tailwindcss": "^3.4.19",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/pg": "^8.20.0",
+    "@types/three": "^0.187.0",
+    "prisma": "7.9.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "8.5.25",
+      "sharp": "0.35.4"
+    },
+    "browserslist": "4.28.7",
+    "deepmerge-ts": "8.0.0"
+  }
+}
