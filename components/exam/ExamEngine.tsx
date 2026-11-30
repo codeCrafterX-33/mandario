@@ -2,13 +2,13 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Clock, Flag, Eye, EyeOff, CheckCircle2, AlertTriangle } from "lucide-react";
+import { Clock, Flag, Eye, EyeOff, CheckCircle2, AlertTriangle, RotateCcw } from "lucide-react";
 import { QuestionSection } from "@/generated/prisma/enums";
-import { saveAttemptProgress, submitAttempt } from "@/app/exam/[slug]/attempt/actions";
+import { resetAttemptForDevelopment, saveAttemptProgress, submitAttempt } from "@/app/exam/[slug]/attempt/actions";
 import { QuestionBody } from "./QuestionBody";
 import { QuestionOptionText } from "./QuestionOptionText";
 import { PaperAudioPlayer } from "./PaperAudioPlayer";
-import { canEditPaperSection, getPaperPhase, type PaperConfig, type QuestionPresentation } from "@/lib/hsk-paper";
+import { canEditPaperSection, formatPaperTime, getPaperPhase, paperDuration, type PaperConfig, type QuestionPresentation } from "@/lib/hsk-paper";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
 import {
   createLocalAttemptState,
@@ -43,6 +43,7 @@ type ExamEngineProps = {
   slug: string;
   title: string;
   categoryTitle: string;
+  showDeveloperReset: boolean;
   durationSeconds: number;
   allowPinyinToggle: boolean;
   initialAttempt: DatabaseAttemptState;
@@ -61,6 +62,7 @@ export function ExamEngine({
   paperConfig,
   serverTimeMs,
   durationSeconds,
+  showDeveloperReset,
   allowPinyinToggle,
   categoryTitle,
   initialAttempt,
@@ -82,6 +84,8 @@ export function ExamEngine({
   const [showPinyin, setShowPinyin] = useState(allowPinyinToggle);
   const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isResetting, setIsResetting] = useState(false);
+  const [resetError, setResetError] = useState<string | null>(null);
   const [isFinalized, setIsFinalized] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [expiredWithUnsavedChanges, setExpiredWithUnsavedChanges] = useState(false);
@@ -98,6 +102,9 @@ export function ExamEngine({
   const availableIndices = questions.map((_, index) => index).filter(questionAvailable);
   const displayIndex = paperConfig && !questionAvailable(currentQuestionIndex) ? (availableIndices[0] ?? currentQuestionIndex) : currentQuestionIndex;
   const currentQuestion = questions[displayIndex];
+  const sourcePageImages = currentQuestion?.presentation?.imageUrls ?? [];
+  const sourcePageImage = sourcePageImages.length > 0;
+  const binarySourceQuestion = Boolean(currentQuestion?.presentation && (currentQuestion.presentation.number <= 10 || (currentQuestion.presentation.number >= 46 && currentQuestion.presentation.number <= 50)));
   const goToQuestion = (index: number) => { if (questionAvailable(index)) setCurrentQuestionIndex(index); };
   const paperSubmitLocked = Boolean(paperPhase && paperPhase.phase !== "READING");
 
@@ -116,6 +123,7 @@ export function ExamEngine({
   const lastAcceptedRevision = useRef(initialAttempt.progressRevision);
   const autosaveTimerRef = useRef<number | null>(null);
   const isSubmittingRef = useRef(false);
+  const isResettingRef = useRef(false);
   const isFinalizedRef = useRef(false);
   const hasExpiredRef = useRef(remainingSeconds <= 0);
   const pendingAutoSubmitRef = useRef(false);
@@ -130,6 +138,7 @@ export function ExamEngine({
   });
 
   const canEditNow = useCallback(() => {
+    if (isResettingRef.current) return false;
     const nowMs = Date.now();
     const locked = isAttemptEditingLocked({
       remainingSeconds: getRemainingSecondsFromDeadline(deadlineMs, nowMs),
@@ -226,7 +235,7 @@ export function ExamEngine({
   ]);
 
   const flushAutosave = useCallback(async () => {
-    if (isFinalizedRef.current || isSubmittingRef.current || recoveryConflict) {
+    if (isFinalizedRef.current || isSubmittingRef.current || isResettingRef.current || recoveryConflict) {
       return;
     }
     if (attemptSnapshot === lastSavedSnapshot.current) {
@@ -240,6 +249,7 @@ export function ExamEngine({
     try {
       const result = await saveAttemptProgress({
         id: initialAttempt.id,
+        expiresAt: initialAttempt.expiresAt,
         currentQuestionIndex,
         progressRevision: targetRevision,
         reviewQuestionIds: Array.from(reviewQuestionIds),
@@ -344,7 +354,7 @@ export function ExamEngine({
 
   const handleFinalSubmit = useCallback(
     async (trigger: "manual" | "auto" = "manual") => {
-      if (isFinalizedRef.current) return;
+      if (isFinalizedRef.current || isResettingRef.current) return;
       if (autosaveTimerRef.current !== null) {
         window.clearTimeout(autosaveTimerRef.current);
         autosaveTimerRef.current = null;
@@ -368,6 +378,7 @@ export function ExamEngine({
       try {
         const result = await submitAttempt({
           id: initialAttempt.id,
+          expiresAt: initialAttempt.expiresAt,
           currentQuestionIndex,
           progressRevision: targetRevision,
           reviewQuestionIds: Array.from(reviewQuestionIds),
@@ -450,6 +461,49 @@ export function ExamEngine({
     submitRef.current = handleFinalSubmit;
   }, [handleFinalSubmit]);
 
+  const handleDevelopmentReset = async () => {
+    if (
+      !showDeveloperReset ||
+      isResettingRef.current ||
+      isSubmittingRef.current ||
+      isFinalizedRef.current
+    ) return;
+
+    const confirmed = window.confirm(
+      "Reset this development attempt? All answers and review flags will be cleared, and the timer and listening audio will restart from the beginning.",
+    );
+    if (!confirmed) return;
+
+    isResettingRef.current = true;
+    setIsResetting(true);
+    setResetError(null);
+    if (autosaveTimerRef.current !== null) {
+      window.clearTimeout(autosaveTimerRef.current);
+      autosaveTimerRef.current = null;
+    }
+    if (retryTimerRef.current !== null) {
+      window.clearTimeout(retryTimerRef.current);
+      retryTimerRef.current = null;
+    }
+
+    try {
+      await resetAttemptForDevelopment({
+        attemptId: initialAttempt.id,
+        expectedExpiresAt: initialAttempt.expiresAt,
+      });
+      try {
+        window.localStorage.removeItem(attemptStorageKey);
+      } catch {
+        // Ignore local storage errors.
+      }
+      router.refresh();
+    } catch (error) {
+      isResettingRef.current = false;
+      setIsResetting(false);
+      setResetError(error instanceof Error ? error.message : "Could not reset this attempt.");
+    }
+  };
+
   useEffect(() => {
     const checkDeadline = () => {
       const remainingMs = deadlineMs - Date.now();
@@ -516,6 +570,18 @@ export function ExamEngine({
               </button>
             ) : null}
 
+            {showDeveloperReset ? (
+              <button
+                className="inline-flex items-center gap-1.5 rounded-full border border-vermilion-200 px-3.5 py-1.5 text-xs font-bold text-vermilion-700 transition hover:bg-vermilion-50 disabled:cursor-not-allowed disabled:opacity-50"
+                disabled={isResetting || isSubmitting || isFinalized || isSubmitModalOpen}
+                onClick={() => void handleDevelopmentReset()}
+                type="button"
+              >
+                <RotateCcw size={13} />
+                {isResetting ? "Resetting..." : "Reset (dev)"}
+              </button>
+            ) : null}
+
             <span className="rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-bold text-zinc-700">
               {saveStatus === "saved" && "Saved"}
               {saveStatus === "saving" && "Saving..."}
@@ -545,9 +611,11 @@ export function ExamEngine({
           </div>
         </header>
 
+        {resetError ? <p className="mt-3 rounded-xl border border-vermilion-200 bg-vermilion-50 px-4 py-3 text-sm text-vermilion-800" role="alert">{resetError}</p> : null}
+
         {paperConfig && paperPhase ? <section className="mt-4 space-y-3 rounded-2xl border border-zinc-300 bg-white p-5">
           <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Answer transfer: check your listening answers" : paperPhase.phase === "READING" ? "Reading section" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
-          <p className="text-sm leading-6 text-zinc-600">Listening follows the original recording ({paperConfig.listeningSeconds} seconds), followed by 3 minutes to check listening answers and 22 minutes of reading. Sections unlock automatically; listening answers lock when reading begins. Pinyin is printed in the original paper images.</p>
+          <p className="text-sm leading-6 text-zinc-600">Listening follows the original recording ({formatPaperTime(paperConfig.listeningSeconds)}), followed by {formatPaperTime(paperConfig.transferSeconds)} to check listening answers and {formatPaperTime(paperConfig.readingSeconds)} of reading ({formatPaperTime(paperDuration(paperConfig))} total). Sections unlock automatically; listening answers lock when reading begins.</p>
           {paperPhase.phase === "LISTENING" ? <PaperAudioPlayer src={paperConfig.audioUrl} startedAtMs={startedAtMs} listeningSeconds={paperConfig.listeningSeconds} /> : null}
         </section> : null}
 
@@ -648,6 +716,10 @@ export function ExamEngine({
 
             {currentQuestion.presentation ? <div className="mt-5 space-y-3">
               <p className="text-sm font-bold text-zinc-600">{currentQuestion.presentation.part}</p>
+              {sourcePageImages.map((url, index) => <a href={url} target="_blank" rel="noopener noreferrer" className="block" key={url}>
+                <img src={url} alt={`Original HSK 2 paper page ${index + 1} of ${sourcePageImages.length} for question ${currentQuestion.id}`} loading="lazy" decoding="async" className="w-full rounded-xl border border-zinc-100 object-contain" />
+                <span className="mt-2 inline-block text-xs font-semibold text-vermilion-700 underline">Open source page {url.match(/-page-(\d+)\.webp$/)?.[1]} to zoom</span>
+              </a>)}
               {currentQuestion.presentation.imageUrl && <img src={currentQuestion.presentation.imageUrl} alt={`Original paper question ${currentQuestion.id}, including printed pinyin`} className="max-h-[420px] w-auto max-w-full rounded-xl border border-zinc-100 object-contain" />}
             </div> : null}
             <div className="mt-6">
@@ -686,7 +758,7 @@ export function ExamEngine({
                     >
                       {optionLabels[optionIdx]}
                     </span>
-                    <span className="whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : <QuestionOptionText text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
+                    <span className="whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : sourcePageImage && !binarySourceQuestion ? <span className="sr-only">{option}</span> : <QuestionOptionText text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
                   </button>
                 );
               })}

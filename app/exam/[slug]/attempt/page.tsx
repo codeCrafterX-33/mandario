@@ -62,6 +62,7 @@ export default async function ExamAttemptPage({
 
   return (
     <ExamEngine
+      key={`${attempt.id}:${attempt.expiresAt.getTime()}`}
       serverTimeMs={Date.now()}
       paperConfig={snapshotPaperConfig(attempt.questionSnapshot)}
       allowPinyinToggle={exam.allowPinyinToggle}
@@ -76,6 +77,7 @@ export default async function ExamAttemptPage({
         expiresAt: attempt.expiresAt.toISOString(),
         status: attempt.status,
       }}
+      showDeveloperReset={process.env.NODE_ENV === "development"}
       questions={questions.map((q) => ({
         id: q.id,
         section: q.section,

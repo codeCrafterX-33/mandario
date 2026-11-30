@@ -1,2 +1,2 @@
 import { importHskPaper } from "./lib/import-hsk-paper";
-await importHskPaper("h21004");
+await importHskPaper("H21004");

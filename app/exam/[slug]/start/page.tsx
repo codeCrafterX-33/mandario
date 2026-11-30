@@ -1,5 +1,7 @@
+import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
+import { ExamPaintedBackground } from "@/components/exam/ExamPaintedBackground";
 import { beginExam } from "./actions";
-import { parsePaperConfig } from "@/lib/hsk-paper";
+import { formatPaperTime, paperDuration, parsePaperConfig } from "@/lib/hsk-paper";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ArrowRight, Clock, Layers } from "lucide-react";
@@ -55,14 +57,18 @@ export default async function ExamStartPage({
     }
   }
 
+  const paperConfig = parsePaperConfig(exam.paperConfig);
+
   return (
-    <main className="min-h-screen bg-paper px-5 py-16 sm:px-8">
-      <div className="mx-auto max-w-2xl rounded-[2rem] border border-zinc-200 bg-white p-8 shadow-sm sm:p-10">
-        <p className="text-xs font-bold uppercase tracking-widest text-vermilion-600">
+    <main className="exam-start-page relative isolate min-h-screen overflow-hidden bg-paper px-5 py-16 sm:px-8">
+      <ExamPaintedBackground />
+      <div className="relative z-10 mx-auto max-w-2xl">
+      <GlowingExamCard>
+        <p className="text-xs font-bold uppercase tracking-widest text-pink-200">
           {existingAttempt ? "Ready to retake" : "Ready to begin"}
         </p>
-        <h1 className="mt-3 text-3xl font-black text-ink">{exam.title}</h1>
-        <div className="mt-6 flex gap-6 text-sm font-semibold text-zinc-600">
+        <h1 className="mt-3 text-3xl font-medium tracking-tight text-white">{exam.title}</h1>
+        <div className="mt-6 flex flex-wrap gap-6 text-sm font-semibold text-gray-400">
           <span className="inline-flex items-center gap-2">
             <Clock size={16} /> {exam.duration} minutes
           </span>
@@ -70,26 +76,27 @@ export default async function ExamStartPage({
             <Layers size={16} /> {exam.questionCount} questions
           </span>
         </div>
-        <p className="mt-5 text-sm leading-6 text-zinc-600">
+        <p className="mt-5 text-sm leading-6 text-gray-400">
           Once you start, the countdown timer begins immediately. Your answers are saved
           automatically and backed up locally so you can safely refresh or resume if needed.
         </p>
 
-        {parsePaperConfig(exam.paperConfig) ? <div className="mt-5 rounded-2xl bg-paper p-5 text-sm leading-6 text-zinc-700">
-          <p className="font-bold">Original-paper simulation</p>
-          <p>35 listening questions, then 3 minutes to check listening answers, then 25 reading questions in 22 minutes. The listening section follows the full recording (about 26 minutes), including instructions and repeated questions.</p>
+        {paperConfig ? <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-5 text-sm leading-6 text-gray-300">
+          <p className="font-bold">60-minute full paper</p>
+          <p>35 listening questions in {formatPaperTime(paperConfig.listeningSeconds)}, {formatPaperTime(paperConfig.transferSeconds)} to check listening answers, then 25 reading questions in {formatPaperTime(paperConfig.readingSeconds)}. Total time: {formatPaperTime(paperDuration(paperConfig))}.</p>
           <p className="mt-2">Use headphones. Press Play / retry timed audio as soon as the exam opens. Audio resumes at the current exam time; the clock continues during connection problems. Listening locks when reading starts. Printed pinyin is retained. Your result is a practice accuracy score, not an official scaled HSK score.</p>
         </div> : null}
-        <div className="mt-8 flex items-center gap-4">
+        <div className="mt-8 flex flex-wrap items-center gap-4">
           <form action={beginExam.bind(null, exam.slug)}>
             <button type="submit" className="inline-flex items-center gap-2 rounded-full bg-[#e44747] px-7 py-3.5 text-base font-bold text-white transition hover:brightness-95">
-              {existingAttempt ? "Begin Retake" : "Begin Timed Exam"} <ArrowRight size={18} />
+              {existingAttempt ? "Begin Retake" : "Begin Exam"} <ArrowRight size={18} />
             </button>
           </form>
-          <Link className="text-sm font-semibold text-zinc-600 hover:text-ink" href={`/exam/${exam.slug}`}>
+          <Link className="text-sm font-semibold text-gray-300 hover:text-white" href={`/exam/${exam.slug}`}>
             Cancel
           </Link>
         </div>
+      </GlowingExamCard>
       </div>
     </main>
   );

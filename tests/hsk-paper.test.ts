@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { canEditPaperSection, getPaperPhase, paperDuration, parsePaperConfig } from "../lib/hsk-paper";
+import { canEditPaperSection, formatPaperTime, getPaperPhase, paperDuration, parsePaperConfig, withOneHourPaperDuration } from "../lib/hsk-paper";
 import { createQuestionSnapshot, resolveAttemptQuestions } from "../lib/exam-question-snapshot";
 import { mapStoredQuestions, type StoredQuestion } from "../lib/exam-questions";
 import { scoreExamAttempt } from "../lib/exam-scoring";
@@ -23,6 +23,18 @@ test("H21004 phase boundaries enforce listening, transfer, reading and final dea
   assert.equal(canEditPaperSection(QuestionSection.LISTENING, config, start, start + 1760000), false);
   assert.equal(canEditPaperSection(QuestionSection.READING, config, start, start + 1760000), true);
   assert.equal(getPaperPhase(config, start, start + 3080000).phase, "FINISHED");
+});
+
+test("Full HSK 2 papers preserve their listening and transfer phases inside a 60-minute timer", () => {
+  const oneHour = withOneHourPaperDuration(config);
+  assert.equal(oneHour.listeningSeconds, config.listeningSeconds);
+  assert.equal(oneHour.transferSeconds, config.transferSeconds);
+  assert.equal(oneHour.readingSeconds, 1840);
+  assert.equal(paperDuration(oneHour), 3600);
+  assert.equal(getPaperPhase(oneHour, 1_000_000, 1_000_000 + 1760000).phase, "READING");
+  assert.equal(getPaperPhase(oneHour, 1_000_000, 1_000_000 + 3600000).phase, "FINISHED");
+  assert.equal(formatPaperTime(oneHour.transferSeconds), "3 min");
+  assert.equal(formatPaperTime(oneHour.readingSeconds), "30 min 40 sec");
 });
 
 test("H21004 snapshots retain all 60 source positions, image groups and F answers", () => {

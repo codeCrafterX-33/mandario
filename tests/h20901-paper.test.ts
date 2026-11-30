@@ -9,7 +9,7 @@ import { getPaperPhase, paperDuration } from "../lib/hsk-paper";
 import { type StoredQuestion } from "../lib/exam-questions";
 
 const source = JSON.parse(readFileSync(new URL("../content/exams/h20901/paper.json", import.meta.url), "utf8"));
-const paper = validateHskPaperManifest(source, "h20901");
+const paper = validateHskPaperManifest(source, "H20901");
 const sourceKey = JSON.parse(readFileSync(new URL("../docs/hsk2-audit/answer-keys.json", import.meta.url), "utf8")).answers.H20901;
 const stored: StoredQuestion[] = paper.questions.map(q => ({ ...q, pinyin: null, englishTranslation: null, audioUrl: null, optionA: q.options[0], optionB: q.options[1], optionC: q.options[2] ?? "", optionD: q.options[3] ?? "", optionE: q.options[4] ?? "", optionF: q.options[5] ?? "" }));
 
@@ -75,10 +75,10 @@ test("Paper import rejects shifted numbering, missing choices, cross-paper asset
     (p: typeof source) => { p.questions[0].section = "READING"; },
   ]) {
     const edited = structuredClone(source); mutate(edited);
-    assert.throws(() => validateHskPaperManifest(edited, "h20901"), /Invalid/);
+    assert.throws(() => validateHskPaperManifest(edited, "H20901"), /Invalid/);
   }
   const oldPaper = JSON.parse(readFileSync(new URL("../content/exams/h21004/paper.json", import.meta.url), "utf8"));
-  assert.equal(validateHskPaperManifest(oldPaper, "h21004").questions.length, 60);
+  assert.equal(validateHskPaperManifest(oldPaper, "H21004").questions.length, 60);
 });
 
 test("Media registration retains H21004 and rejects source documents, unknown papers and path traversal", () => {
@@ -86,4 +86,7 @@ test("Media registration retains H21004 and rejects source documents, unknown pa
   assert.ok(resolveExamMedia("hsk-2-h20901", "r36-5.webp")?.isReading);
   for (const slug of ["../h20901", "hsk-2-h21334", "toString"]) assert.equal(resolveExamMedia(slug, "q1.webp"), null);
   for (const file of ["../paper.json", "answers.pdf", "listening-transcript.txt", "q0.webp", "q61.webp", "l16-5.webp", "r36-6.webp", "q1.webp/../../.env.local", "%2e%2e%2fpaper.json"]) assert.equal(resolveExamMedia("hsk-2-h20901", file), null);
+  assert.ok(resolveExamMedia("hsk-2-h20902", "listening-page-2.webp"));
+  assert.ok(resolveExamMedia("hsk-2-h20902", "reading-page-9.webp")?.isReading);
+  for (const file of ["reading-page-0.webp", "listening-page-100.webp", "answers-page-1.webp"]) assert.equal(resolveExamMedia("hsk-2-h20902", file), null);
 });

@@ -20,6 +20,7 @@ type AttemptUpdateInput = Pick<
   DatabaseAttemptState,
   | "id"
   | "currentQuestionIndex"
+  | "expiresAt"
   | "progressRevision"
   | "reviewQuestionIds"
   | "selectedAnswers"
@@ -120,6 +121,15 @@ export async function saveAttemptProgress(
     };
   }
 
+  if (attempt.expiresAt.toISOString() !== input.expiresAt) {
+    return {
+      attemptId: attempt.id,
+      status: attempt.status,
+      progressRevision: attempt.progressRevision,
+      accepted: false,
+    };
+  }
+
   const now = new Date();
   if (attempt.expiresAt <= now) {
     return finalizeExpiredAttempt(attempt.id, userId);
@@ -152,7 +162,7 @@ export async function saveAttemptProgress(
       userId,
       status: ExamAttemptStatus.IN_PROGRESS,
       progressRevision: attempt.progressRevision < input.progressRevision ? attempt.progressRevision : -1,
-      expiresAt: { gt: now },
+      expiresAt: { equals: attempt.expiresAt, gt: now },
     },
     data: {
       answers: sanitized.selectedAnswers,
@@ -207,6 +217,15 @@ export async function submitAttempt(
     };
   }
 
+  if (attempt.expiresAt.toISOString() !== input.expiresAt) {
+    return {
+      attemptId: attempt.id,
+      status: attempt.status,
+      progressRevision: attempt.progressRevision,
+      accepted: false,
+    };
+  }
+
   const now = new Date();
   if (attempt.expiresAt <= now) {
     return finalizeExpiredAttempt(attempt.id, userId);
@@ -240,7 +259,7 @@ export async function submitAttempt(
       userId,
       status: ExamAttemptStatus.IN_PROGRESS,
       progressRevision: attempt.progressRevision < input.progressRevision ? attempt.progressRevision : -1,
-      expiresAt: { gt: now },
+      expiresAt: { equals: attempt.expiresAt, gt: now },
     },
     data: {
       answers: sanitized.selectedAnswers,
@@ -280,4 +299,90 @@ export async function submitAttempt(
     progressRevision: latest.progressRevision,
     accepted: false,
   };
+}
+
+export async function resetAttemptForDevelopment(input: {
+  attemptId: string;
+  expectedExpiresAt: string;
+}) {
+  if (process.env.NODE_ENV !== "development") {
+    throw new Error("Exam reset is available only in development.");
+  }
+
+  const userId = await requireUserId();
+  const expectedExpiresAt = new Date(input.expectedExpiresAt);
+  if (
+    !Number.isFinite(expectedExpiresAt.getTime()) ||
+    expectedExpiresAt.toISOString() !== input.expectedExpiresAt
+  ) {
+    throw new Error("This attempt has changed. Refresh the page and try again.");
+  }
+
+  const attempt = await prismadb.examAttempt.findFirst({
+    where: { id: input.attemptId, userId },
+    select: {
+      id: true,
+      examId: true,
+      durationSeconds: true,
+      expiresAt: true,
+      progressRevision: true,
+      status: true,
+    },
+  });
+  if (!attempt) throw new Error("Exam attempt not found.");
+  if (attempt.status !== ExamAttemptStatus.IN_PROGRESS) {
+    throw new Error("Only an active exam can be reset.");
+  }
+  if (attempt.expiresAt.getTime() !== expectedExpiresAt.getTime()) {
+    throw new Error("This attempt has changed. Refresh the page and try again.");
+  }
+  if (!(await canAccessMockExam(userId, attempt.examId))) {
+    throw new Error("You no longer have access to this exam.");
+  }
+
+  let expectedRevision = attempt.progressRevision;
+  for (let retry = 0; retry < 4; retry += 1) {
+    if (expectedRevision >= 2_147_483_647) {
+      throw new Error("This attempt cannot be reset. Start a new attempt instead.");
+    }
+    const startedAt = new Date();
+    const expiresAt = new Date(startedAt.getTime() + attempt.durationSeconds * 1000);
+    const updated = await prismadb.examAttempt.updateMany({
+      where: {
+        id: attempt.id,
+        userId,
+        status: ExamAttemptStatus.IN_PROGRESS,
+        progressRevision: expectedRevision,
+        expiresAt: expectedExpiresAt,
+      },
+      data: {
+        answers: {},
+        currentQuestionIndex: 0,
+        incorrectCount: 0,
+        progressRevision: expectedRevision + 1,
+        reviewQuestionIds: [],
+        score: 0,
+        startedAt,
+        expiresAt,
+        submittedAt: null,
+      },
+    });
+    if (updated.count === 1) {
+      return { expiresAt: expiresAt.toISOString(), progressRevision: expectedRevision + 1 };
+    }
+
+    const latest = await prismadb.examAttempt.findFirst({
+      where: { id: attempt.id, userId },
+      select: { status: true, progressRevision: true, expiresAt: true },
+    });
+    if (!latest || latest.status !== ExamAttemptStatus.IN_PROGRESS) {
+      throw new Error("This attempt is no longer active. Refresh the page.");
+    }
+    if (latest.expiresAt.getTime() !== expectedExpiresAt.getTime()) {
+      throw new Error("This attempt has already been reset. Refresh the page.");
+    }
+    expectedRevision = latest.progressRevision;
+  }
+
+  throw new Error("The attempt kept changing. Refresh the page and try again.");
 }

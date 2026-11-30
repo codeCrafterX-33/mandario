@@ -2,7 +2,8 @@ import { QuestionSection } from "@/generated/prisma/enums";
 
 export type PaperConfig = { code: string; audioUrl: string; listeningSeconds: number; transferSeconds: number; readingSeconds: number };
 export type RubySegment = { text: string; pinyin?: string };
-export type QuestionPresentation = { number: number; part: string; imageUrl?: string; optionImages?: string[]; optionPinyin?: string[]; body?: RubySegment[]; statement?: RubySegment[]; optionRuby?: RubySegment[][] };
+export type QuestionPresentation = { number: number; part: string; imageUrl?: string; imageUrls?: string[]; optionImages?: string[]; optionPinyin?: string[]; body?: RubySegment[]; statement?: RubySegment[]; optionRuby?: RubySegment[][] };
+export const ONE_HOUR_PAPER_SECONDS = 60 * 60;
 
 export function parsePaperConfig(value: unknown): PaperConfig | null {
   if (!value || typeof value !== "object") return null;
@@ -17,6 +18,7 @@ export function parseQuestionPresentation(value: unknown): QuestionPresentation 
   const safeUrl = (s: unknown) => typeof s === "string" && /^\/api\/exam-media\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/.test(s);
   if (typeof v.number !== "number" || !Number.isInteger(v.number) || v.number < 1 || typeof v.part !== "string") return null;
   if (v.imageUrl !== undefined && !safeUrl(v.imageUrl)) return null;
+  if (v.imageUrls !== undefined && (!Array.isArray(v.imageUrls) || v.imageUrls.length === 0 || !v.imageUrls.every(safeUrl) || new Set(v.imageUrls).size !== v.imageUrls.length)) return null;
   if (v.optionImages !== undefined && (!Array.isArray(v.optionImages) || !v.optionImages.every(safeUrl))) return null;
   if (v.optionPinyin !== undefined && (!Array.isArray(v.optionPinyin) || !v.optionPinyin.every(s => typeof s === "string"))) return null;
   const validRuby = (line: unknown) => Array.isArray(line) && line.length > 0 && line.every(piece => piece && typeof piece === "object" && typeof piece.text === "string" && (piece.pinyin === undefined || typeof piece.pinyin === "string"));
@@ -26,6 +28,18 @@ export function parseQuestionPresentation(value: unknown): QuestionPresentation 
   return v as QuestionPresentation;
 }
 export function paperDuration(config: PaperConfig) { return config.listeningSeconds + config.transferSeconds + config.readingSeconds; }
+export function withOneHourPaperDuration(config: PaperConfig): PaperConfig {
+  const readingSeconds = ONE_HOUR_PAPER_SECONDS - config.listeningSeconds - config.transferSeconds;
+  if (readingSeconds <= 0) throw new Error("Listening and transfer phases must fit within the one-hour paper timer");
+  return { ...config, readingSeconds };
+}
+export function formatPaperTime(seconds: number) {
+  const minutes = Math.floor(seconds / 60);
+  const remainingSeconds = seconds % 60;
+  if (remainingSeconds === 0) return `${minutes} min`;
+  if (minutes === 0) return `${remainingSeconds} sec`;
+  return `${minutes} min ${remainingSeconds} sec`;
+}
 export function getPaperPhase(config: PaperConfig, startedAtMs: number, nowMs = Date.now()) {
   const elapsed = Math.max(0, Math.floor((nowMs - startedAtMs) / 1000));
   const listeningEnd = config.listeningSeconds;

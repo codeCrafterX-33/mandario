@@ -2,19 +2,22 @@ import { config } from "dotenv";
 import { readFile, access } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { Prisma } from "../../generated/prisma/client";
-import { paperDuration } from "../../lib/hsk-paper";
+import { parsePaperConfig, paperDuration, withOneHourPaperDuration } from "../../lib/hsk-paper";
 import { validateHskPaperManifest } from "../../lib/hsk-paper-manifest";
 import { resolveExamMedia } from "../../lib/exam-media";
+import type { Hsk2PaperCode } from "../../lib/hsk2-paper-codes";
 
-export async function importHskPaper(code: "h21004" | "h20901") {
+export async function importHskPaper(code: Hsk2PaperCode) {
   config({ path: [".env.local", ".env"], quiet: true });
-  const raw = await readFile(new URL(`../../content/exams/${code}/paper.json`, import.meta.url), "utf8");
-  const paper = validateHskPaperManifest(JSON.parse(raw), code);
+  const raw = await readFile(new URL(`../../content/exams/${code.toLowerCase()}/paper.json`, import.meta.url), "utf8");
+  const sourcePaper = validateHskPaperManifest(JSON.parse(raw), code);
+  const paper = { ...sourcePaper, paperConfig: withOneHourPaperDuration(sourcePaper.paperConfig) };
   const timing = paper.paperConfig;
   for (const q of paper.questions) {
-    for (const url of [q.presentation.imageUrl, ...(q.presentation.optionImages ?? [])].filter((s): s is string => Boolean(s))) {
+    for (const url of [q.presentation.imageUrl, ...(q.presentation.imageUrls ?? []), ...(q.presentation.optionImages ?? [])].filter((s): s is string => Boolean(s))) {
       const asset = resolveExamMedia(paper.slug, url.split("/").pop()!);
       if (!asset) throw new Error(`Unsupported media URL: ${url}`);
+      if (asset.isReading !== (q.section === "READING")) throw new Error(`Wrong-phase media URL: ${url}`);
       await access(asset.filename);
     }
   }
@@ -22,7 +25,7 @@ export async function importHskPaper(code: "h21004" | "h20901") {
   if (!audio) throw new Error("Unsupported listening source");
   await access(audio.filename);
   if (!process.argv.includes("--apply")) {
-    console.log(`Validated ${paper.code}: 60 questions, picture assets, six-option answers, listening audio. No database writes. Use --apply to import free for signed-in users.`);
+    console.log(`Validated ${paper.code}: 60 questions, source-page assets, answer key, and listening audio. No database writes. Use --apply to import free for signed-in users.`);
     return;
   }
   const digest = createHash("sha256").update(raw).digest("hex");
@@ -30,9 +33,22 @@ export async function importHskPaper(code: "h21004" | "h20901") {
   const { prismadb: db } = await import("../../lib/prismadb");
   try {
     const result = await db.$transaction(async tx => {
-      const existing = await tx.exam.findUnique({ where: { slug: paper.slug }, select: { id: true, paperConfig: true, _count: { select: { questions: true } } } });
+      const existing = await tx.exam.findUnique({ where: { slug: paper.slug }, select: { id: true, duration: true, paperConfig: true, _count: { select: { questions: true } } } });
       if (existing) {
-        if ((existing.paperConfig as Record<string, unknown> | null)?.sourceDigest === digest && existing._count.questions === 60) return { id: existing.id, imported: false };
+        if ((existing.paperConfig as Record<string, unknown> | null)?.sourceDigest === digest && existing._count.questions === 60) {
+          const previousTiming = parsePaperConfig(existing.paperConfig);
+          const timerUpdated = existing.duration !== 60 || !previousTiming || paperDuration(previousTiming) !== 3600;
+          if (timerUpdated) {
+            await tx.exam.update({ where: { id: existing.id }, data: { paperConfig: { ...timing, sourceDigest: digest }, duration: 60 } });
+            await tx.auditLog.create({ data: {
+              action: "HSK_PAPER_TIMER_UPDATED", resourceType: "Exam", resourceId: existing.id,
+              source: "SYSTEM", outcome: "SUCCESS",
+              summary: `Set ${paper.code} to a 60-minute paper timer without changing its questions or attempts.`,
+              metadata: { sourceDigest: digest, previousExamDurationMinutes: existing.duration, previousPaperSeconds: previousTiming ? paperDuration(previousTiming) : null, paperSeconds: 3600 },
+            } });
+          }
+          return { id: existing.id, imported: false, timerUpdated };
+        }
         // Retain the existing H21004 pre-attempt correction command. New papers
         // are create-only: a different source must never overwrite an exam.
         if (code !== "h21004" || !process.argv.includes("--refresh-unattempted") || existing._count.questions !== 60 || await tx.examAttempt.count({ where: { examId: existing.id } })) throw new Error("Paper already exists with different data or attempts. Refusing to change it.");
@@ -46,7 +62,7 @@ export async function importHskPaper(code: "h21004" | "h20901") {
       const category = await tx.examCategory.upsert({ where: { slug: "hsk-1-2" }, update: {}, create: { name: "HSK 1–2 Foundations", slug: "hsk-1-2", description: "Beginner HSK exams and skill practice.", hskLevel: 1 } });
       const exam = await tx.exam.create({ data: {
         title: paper.title, slug: paper.slug, categoryId: category.id, price: 0, hskLevel: 2, examType: "HSK_MOCK",
-        duration: Math.ceil(paperDuration(timing) / 60), questionCount: 60, subjects: ["Listening", "Reading"], allowPinyinToggle: false,
+        duration: 60, questionCount: 60, subjects: ["Listening", "Reading"], allowPinyinToggle: false,
         paperConfig: { ...timing, sourceDigest: digest },
       } });
       const base = Date.now();

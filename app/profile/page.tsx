@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { ArrowUpRight, BookOpen, ShieldCheck } from "lucide-react";
 import { isCurrentUserAdmin } from "@/lib/admin-auth";
+import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { availableWithoutMembershipWhere } from "@/lib/learning-access-policy";
@@ -10,7 +11,7 @@ import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
 
-const panel = "rounded-3xl border border-zinc-200 bg-white p-6 sm:p-8";
+const panel = "rounded-3xl border border-zinc-200/80 bg-white/80 p-6 shadow-sm backdrop-blur-sm sm:p-8";
 const linkClass = "inline-flex items-center gap-2 text-sm font-bold text-vermilion-600 hover:text-vermilion-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4";
 
 export default async function ProfilePage() {
@@ -59,9 +60,17 @@ export default async function ProfilePage() {
   ];
 
   return (
-    <main className="min-h-screen bg-paper px-5 py-12 sm:px-8 sm:py-16">
+    <main
+      className="min-h-screen px-5 py-12 sm:px-8 sm:py-16"
+      style={{
+        backgroundImage: "linear-gradient(rgba(250, 247, 242, 0.2), rgba(250, 247, 242, 0.2)), url('/images/mandario/profile-ink-landscape.webp')",
+        backgroundAttachment: "fixed",
+        backgroundPosition: "center",
+        backgroundSize: "cover",
+      }}
+    >
       <div className="mx-auto max-w-7xl space-y-10">
-        <header className="flex flex-wrap items-end justify-between gap-6 border-b border-zinc-200 pb-8">
+        <header className="flex flex-wrap items-end justify-between gap-6 border-b border-zinc-300/70 pb-8">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-vermilion-600">Your learning dashboard</p>
             <h1 className="mt-3 text-4xl font-black tracking-tight text-ink sm:text-5xl">
@@ -81,10 +90,10 @@ export default async function ProfilePage() {
 
         <section aria-label="Performance summary" className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {metrics.map(({ label, value }) => (
-            <div className={panel} key={label}>
-              <p className="text-3xl font-black tracking-tight text-ink sm:text-4xl">{value}</p>
-              <p className="mt-3 text-sm text-zinc-600">{label}</p>
-            </div>
+            <GlowingExamCard key={label} variant="stat">
+              <p className="text-3xl font-black tracking-tight text-white sm:text-4xl">{value}</p>
+              <p className="mt-3 text-sm text-zinc-300">{label}</p>
+            </GlowingExamCard>
           ))}
         </section>
 

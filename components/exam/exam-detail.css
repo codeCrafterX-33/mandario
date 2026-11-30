@@ -1,0 +1,62 @@
+.exam-detail-background {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.exam-detail-landscape {
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/mandario/exam-intro-landscape.webp");
+  background-position: center;
+  background-size: cover;
+  opacity: 0.48;
+}
+
+.exam-detail-mist {
+  position: absolute;
+  inset: -8%;
+  background:
+    radial-gradient(ellipse at 44% 30%, rgb(255 255 255 / 54%), transparent 43%),
+    radial-gradient(ellipse at 78% 74%, rgb(255 255 255 / 34%), transparent 46%);
+  opacity: 0.2;
+  animation: exam-intro-mist 4.8s ease-out both;
+}
+
+.exam-detail-wash {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgb(250 247 242 / 16%) 0%,
+    rgb(250 247 242 / 8%) 42%,
+    rgb(250 247 242 / 74%) 100%
+  );
+}
+
+@keyframes exam-intro-mist {
+  from {
+    opacity: 0.2;
+    transform: translate3d(-0.7%, 0.2%, 0);
+  }
+
+  to {
+    opacity: 0.56;
+    transform: translate3d(0.7%, -0.2%, 0);
+  }
+}
+
+.exam-start-page .exam-detail-landscape {
+  background-image: url("/images/mandario/exam-start-lotus.webp");
+  opacity: 0.78;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exam-detail-mist {
+    animation: none;
+    opacity: 0.42;
+    transform: none;
+  }
+}

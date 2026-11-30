@@ -1,0 +1,1229 @@
+{
+  "code": "H21555B",
+  "slug": "hsk-2-h21555b",
+  "title": "HSK 2 · H21555B Full Paper",
+  "paperConfig": {
+    "code": "H21555B",
+    "audioUrl": "/api/exam-media/hsk-2-h21555b/listening.mp3",
+    "listeningSeconds": 1633,
+    "transferSeconds": 180,
+    "readingSeconds": 1787
+  },
+  "questions": [
+    {
+      "id": "h21555b-q01",
+      "section": "LISTENING",
+      "questionText": "Question 1: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H21555B).",
+      "presentation": {
+        "number": 1,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q02",
+      "section": "LISTENING",
+      "questionText": "Question 2: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H21555B).",
+      "presentation": {
+        "number": 2,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q03",
+      "section": "LISTENING",
+      "questionText": "Question 3: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H21555B).",
+      "presentation": {
+        "number": 3,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q04",
+      "section": "LISTENING",
+      "questionText": "Question 4: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H21555B).",
+      "presentation": {
+        "number": 4,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q05",
+      "section": "LISTENING",
+      "questionText": "Question 5: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H21555B).",
+      "presentation": {
+        "number": 5,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-2.webp",
+          "/api/exam-media/hsk-2-h21555b/listening-page-3.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q06",
+      "section": "LISTENING",
+      "questionText": "Question 6: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H21555B).",
+      "presentation": {
+        "number": 6,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-3.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q07",
+      "section": "LISTENING",
+      "questionText": "Question 7: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H21555B).",
+      "presentation": {
+        "number": 7,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-3.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q08",
+      "section": "LISTENING",
+      "questionText": "Question 8: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H21555B).",
+      "presentation": {
+        "number": 8,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-3.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q09",
+      "section": "LISTENING",
+      "questionText": "Question 9: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H21555B).",
+      "presentation": {
+        "number": 9,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-3.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q10",
+      "section": "LISTENING",
+      "questionText": "Question 10: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H21555B).",
+      "presentation": {
+        "number": 10,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-3.webp",
+          "/api/exam-media/hsk-2-h21555b/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q11",
+      "section": "LISTENING",
+      "questionText": "Question 11: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 11,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q12",
+      "section": "LISTENING",
+      "questionText": "Question 12: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (H21555B).",
+      "presentation": {
+        "number": 12,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q13",
+      "section": "LISTENING",
+      "questionText": "Question 13: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 13,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q14",
+      "section": "LISTENING",
+      "questionText": "Question 14: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 14,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q15",
+      "section": "LISTENING",
+      "questionText": "Question 15: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (H21555B).",
+      "presentation": {
+        "number": 15,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-4.webp",
+          "/api/exam-media/hsk-2-h21555b/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q16",
+      "section": "LISTENING",
+      "questionText": "Question 16: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (H21555B).",
+      "presentation": {
+        "number": 16,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q17",
+      "section": "LISTENING",
+      "questionText": "Question 17: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (H21555B).",
+      "presentation": {
+        "number": 17,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q18",
+      "section": "LISTENING",
+      "questionText": "Question 18: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 18,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q19",
+      "section": "LISTENING",
+      "questionText": "Question 19: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 19,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q20",
+      "section": "LISTENING",
+      "questionText": "Question 20: Listen and choose the picture that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 20,
+        "part": "Listening · Part 2 · Picture choice",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-5.webp",
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q21",
+      "section": "LISTENING",
+      "questionText": "Question 21: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 21,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q22",
+      "section": "LISTENING",
+      "questionText": "Question 22: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 22,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q23",
+      "section": "LISTENING",
+      "questionText": "Question 23: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 23,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q24",
+      "section": "LISTENING",
+      "questionText": "Question 24: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 24,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q25",
+      "section": "LISTENING",
+      "questionText": "Question 25: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 25,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q26",
+      "section": "LISTENING",
+      "questionText": "Question 26: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 26,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q27",
+      "section": "LISTENING",
+      "questionText": "Question 27: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 27,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q28",
+      "section": "LISTENING",
+      "questionText": "Question 28: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 28,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q29",
+      "section": "LISTENING",
+      "questionText": "Question 29: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 29,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q30",
+      "section": "LISTENING",
+      "questionText": "Question 30: Listen and choose the best response.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 30,
+        "part": "Listening · Part 3 · Choose a response",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-6.webp",
+          "/api/exam-media/hsk-2-h21555b/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q31",
+      "section": "LISTENING",
+      "questionText": "Question 31: Listen to the conversation and choose the answer.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 31,
+        "part": "Listening · Part 4 · Conversation",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q32",
+      "section": "LISTENING",
+      "questionText": "Question 32: Listen to the conversation and choose the answer.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 32,
+        "part": "Listening · Part 4 · Conversation",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q33",
+      "section": "LISTENING",
+      "questionText": "Question 33: Listen to the conversation and choose the answer.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 33,
+        "part": "Listening · Part 4 · Conversation",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q34",
+      "section": "LISTENING",
+      "questionText": "Question 34: Listen to the conversation and choose the answer.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 34,
+        "part": "Listening · Part 4 · Conversation",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q35",
+      "section": "LISTENING",
+      "questionText": "Question 35: Listen to the conversation and choose the answer.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 35,
+        "part": "Listening · Part 4 · Conversation",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q36",
+      "section": "READING",
+      "questionText": "Question 36: Choose the picture that matches the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 36,
+        "part": "Reading · Part 1 · Picture matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q37",
+      "section": "READING",
+      "questionText": "Question 37: Choose the picture that matches the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (H21555B).",
+      "presentation": {
+        "number": 37,
+        "part": "Reading · Part 1 · Picture matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q38",
+      "section": "READING",
+      "questionText": "Question 38: Choose the picture that matches the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (H21555B).",
+      "presentation": {
+        "number": 38,
+        "part": "Reading · Part 1 · Picture matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q39",
+      "section": "READING",
+      "questionText": "Question 39: Choose the picture that matches the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 39,
+        "part": "Reading · Part 1 · Picture matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q40",
+      "section": "READING",
+      "questionText": "Question 40: Choose the picture that matches the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 40,
+        "part": "Reading · Part 1 · Picture matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-9.webp",
+          "/api/exam-media/hsk-2-h21555b/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q41",
+      "section": "READING",
+      "questionText": "Question 41: Choose the word that completes the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 41,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q42",
+      "section": "READING",
+      "questionText": "Question 42: Choose the word that completes the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 42,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q43",
+      "section": "READING",
+      "questionText": "Question 43: Choose the word that completes the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 43,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q44",
+      "section": "READING",
+      "questionText": "Question 44: Choose the word that completes the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (H21555B).",
+      "presentation": {
+        "number": 44,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q45",
+      "section": "READING",
+      "questionText": "Question 45: Choose the word that completes the sentence.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (H21555B).",
+      "presentation": {
+        "number": 45,
+        "part": "Reading · Part 2 · Complete the sentence",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-10.webp",
+          "/api/exam-media/hsk-2-h21555b/reading-page-11.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q46",
+      "section": "READING",
+      "questionText": "Question 46: Decide whether the statement is true or false.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H21555B).",
+      "presentation": {
+        "number": 46,
+        "part": "Reading · Part 3 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-11.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q47",
+      "section": "READING",
+      "questionText": "Question 47: Decide whether the statement is true or false.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H21555B).",
+      "presentation": {
+        "number": 47,
+        "part": "Reading · Part 3 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-11.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q48",
+      "section": "READING",
+      "questionText": "Question 48: Decide whether the statement is true or false.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H21555B).",
+      "presentation": {
+        "number": 48,
+        "part": "Reading · Part 3 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-11.webp",
+          "/api/exam-media/hsk-2-h21555b/reading-page-12.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q49",
+      "section": "READING",
+      "questionText": "Question 49: Decide whether the statement is true or false.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H21555B).",
+      "presentation": {
+        "number": 49,
+        "part": "Reading · Part 3 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-12.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q50",
+      "section": "READING",
+      "questionText": "Question 50: Decide whether the statement is true or false.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H21555B).",
+      "presentation": {
+        "number": 50,
+        "part": "Reading · Part 3 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-12.webp",
+          "/api/exam-media/hsk-2-h21555b/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q51",
+      "section": "READING",
+      "questionText": "Question 51: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 51,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q52",
+      "section": "READING",
+      "questionText": "Question 52: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 52,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q53",
+      "section": "READING",
+      "questionText": "Question 53: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (H21555B).",
+      "presentation": {
+        "number": 53,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q54",
+      "section": "READING",
+      "questionText": "Question 54: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 54,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q55",
+      "section": "READING",
+      "questionText": "Question 55: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper",
+        "Choice F on the source paper"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (H21555B).",
+      "presentation": {
+        "number": 55,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-13.webp",
+          "/api/exam-media/hsk-2-h21555b/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q56",
+      "section": "READING",
+      "questionText": "Question 56: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H21555B).",
+      "presentation": {
+        "number": 56,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q57",
+      "section": "READING",
+      "questionText": "Question 57: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (H21555B).",
+      "presentation": {
+        "number": 57,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q58",
+      "section": "READING",
+      "questionText": "Question 58: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (H21555B).",
+      "presentation": {
+        "number": 58,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q59",
+      "section": "READING",
+      "questionText": "Question 59: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H21555B).",
+      "presentation": {
+        "number": 59,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "h21555b-q60",
+      "section": "READING",
+      "questionText": "Question 60: Choose the sentence that matches.",
+      "options": [
+        "Choice A on the source paper",
+        "Choice B on the source paper",
+        "Choice C on the source paper",
+        "Choice D on the source paper",
+        "Choice E on the source paper"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H21555B).",
+      "presentation": {
+        "number": 60,
+        "part": "Reading · Part 4 · Sentence matching",
+        "imageUrls": [
+          "/api/exam-media/hsk-2-h21555b/reading-page-14.webp"
+        ]
+      }
+    }
+  ]
+}
