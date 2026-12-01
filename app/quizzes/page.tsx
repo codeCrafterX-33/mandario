@@ -58,7 +58,7 @@ export default async function QuizzesPage() {
                       {meta.label}
                     </span>
                     <span className="text-xs font-bold text-zinc-500">
-                      {isFree ? "Free" : "Approval required"}
+                      {isFree ? "Free" : "Included"}
                     </span>
                   </div>
                   <h2 className="mt-4 text-xl font-bold text-ink">{quiz.title}</h2>

@@ -10,6 +10,8 @@ type ResultsSummaryProps = {
   sections: SectionBreakdown[];
   objectiveCount?: number;
   reviewCount?: number;
+  listeningReadingPractice?: boolean;
+  practicePoints?: number | null;
 };
 
 export function ResultsSummary({
@@ -22,16 +24,18 @@ export function ResultsSummary({
   unansweredCount,
   objectiveCount,
   reviewCount = 0,
+  listeningReadingPractice = false,
+  practicePoints = null,
 }: ResultsSummaryProps) {
   return (
     <section className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="text-xs font-bold uppercase tracking-widest text-zinc-500">
-            {reviewCount ? "Automatically Graded Accuracy" : "Overall Score"}
+            {reviewCount ? "Automatically Graded Accuracy" : listeningReadingPractice ? "Listening + Reading Practice Score" : "Overall Score"}
           </p>
           <div className="mt-2 flex items-baseline gap-3">
-            <span className="text-5xl font-black text-ink">{percentage.toFixed(0)}%</span>
+            <span className="text-5xl font-black text-ink">{listeningReadingPractice && practicePoints !== null ? `${practicePoints.toFixed(0)} / 200` : `${percentage.toFixed(0)}%`}</span>
             {reviewCount ? <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">Writing for self-review</span> : <span
               className={`rounded-full px-3 py-1 text-xs font-bold ${
                 isPassed
@@ -39,7 +43,7 @@ export function ResultsSummary({
                   : "bg-vermilion-100 text-vermilion-700"
               }`}
             >
-              {isPassed ? "Passed (≥ 60%)" : "Needs Review (< 60%)"}
+              {listeningReadingPractice ? (isPassed ? "Practice pass (≥ 120/200)" : "Below practice pass (120/200)") : isPassed ? "Passed (≥ 60%)" : "Needs Review (< 60%)"}
             </span>}
           </div>
         </div>
@@ -78,7 +82,7 @@ export function ResultsSummary({
                 key={section.section}
               >
                 <p className="text-xs font-bold text-vermilion-700">{section.section}</p>
-                <p className="mt-1 text-2xl font-black text-ink">{section.reviewCount === section.total ? "Self-review" : `${section.percentage}%`}</p>
+                <p className="mt-1 text-2xl font-black text-ink">{section.reviewCount === section.total ? "Self-review" : listeningReadingPractice ? `${section.percentage} / 100` : `${section.percentage}%`}</p>
                 <p className="mt-1 text-xs text-zinc-600">{section.reviewCount === section.total ? `${section.total} written responses` : `${section.correct} / ${section.total - (section.reviewCount ?? 0)} auto graded correct`}</p>
               </div>
             ))}

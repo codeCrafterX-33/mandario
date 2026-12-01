@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
-import { canAccessLearningLibrary } from "@/lib/course-membership";
-import { availableWithoutMembershipWhere } from "@/lib/learning-access-policy";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
@@ -12,7 +10,6 @@ export default async function ProfileProgressPage() {
   if (!userId) redirect("/sign-in?redirect_url=/profile/progress");
 
   const now = new Date();
-  const fullAccess = await canAccessLearningLibrary(userId);
   const attempts = await prismadb.examAttempt.findMany({
     where: { userId },
     orderBy: { updatedAt: "desc" },
@@ -20,11 +17,6 @@ export default async function ProfileProgressPage() {
       exam: { select: { title: true, slug: true, hskLevel: true } },
     },
   });
-
-  const accessibleIds = new Set((await prismadb.exam.findMany({
-    where: fullAccess ? {} : availableWithoutMembershipWhere(userId),
-    select: { id: true },
-  })).map((exam) => exam.id));
 
   return (
     <main className="min-h-screen bg-paper px-5 py-16 sm:px-8">
@@ -47,7 +39,6 @@ export default async function ProfileProgressPage() {
         ) : (
           <div className="space-y-4">
             {attempts.map((attempt) => {
-              const allowed = accessibleIds.has(attempt.examId);
               const completed = attempt.status !== "IN_PROGRESS";
               const expired = !completed && attempt.expiresAt <= now;
               return (
@@ -68,12 +59,12 @@ export default async function ProfileProgressPage() {
                 <Link
                   className="rounded-full bg-ink px-5 py-2 text-xs font-bold text-white hover:bg-vermilion-600"
                   href={
-                    !allowed ? "/profile/access" : attempt.status === "IN_PROGRESS"
+                    attempt.status === "IN_PROGRESS"
                       ? `/exam/${attempt.exam.slug}/attempt`
                       : `/results/${attempt.id}`
                   }
                 >
-                  {!allowed ? "Check access" : completed ? "View Results" : expired ? "Finalize Results" : "Resume"}
+                  {completed ? "View Results" : expired ? "Finalize Results" : "Resume"}
                 </Link>
               </div>
               );

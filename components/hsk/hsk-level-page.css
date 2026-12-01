@@ -52,6 +52,19 @@
 @media(max-width:700px){
   .has-video-header .hsk-video-art{mask-image:linear-gradient(0deg,#000 0%,#000 86%,transparent 100%);-webkit-mask-image:linear-gradient(0deg,#000 0%,#000 86%,transparent 100%)}
 }
+.has-portrait-header .has-study-scene{min-height:clamp(430px,62svh,540px)}
+.has-portrait-header .hsk-garden-art{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;mask-image:none;-webkit-mask-image:none}
+.hsk-garden-art>img{width:100%;height:100%;object-fit:cover;object-position:center 18%;animation:hsk-garden-breathe 14s ease-in-out infinite alternate}
+.has-portrait-header .hsk-garden-art:after{background:linear-gradient(90deg,#e9e6e1 0%,rgb(233 230 225 / 68%) 27%,transparent 57%),linear-gradient(0deg,#e9e6e1,transparent 17%)}
+.hsk-garden-light{position:absolute;inset:0;background:radial-gradient(circle at 76% 16%,rgb(255 240 202 / 24%),transparent 43%);animation:hsk-garden-glow 8s ease-in-out infinite alternate}
+.hsk-garden-petal{position:absolute;z-index:1;width:9px;height:6px;border-radius:100% 0 100% 0;background:#dba8a6;opacity:0;animation:hsk-garden-petal-fall 9s linear infinite}
+.hsk-garden-petal.petal-one{left:82%;top:10%}.hsk-garden-petal.petal-two{left:89%;top:18%;animation-delay:-3s}.hsk-garden-petal.petal-three{left:76%;top:6%;animation-delay:-6s}
+.hsk-study-scene.is-paused .hsk-garden-art>img,.hsk-study-scene.is-paused .hsk-garden-light,.hsk-study-scene.is-paused .hsk-garden-petal{animation-play-state:paused}
+@keyframes hsk-garden-breathe{from{transform:scale(1)}to{transform:scale(1.035)}}
+@keyframes hsk-garden-glow{from{opacity:.3}to{opacity:.8}}
+@keyframes hsk-garden-petal-fall{0%{opacity:0;transform:translate(0,0) rotate(0)}15%{opacity:.65}80%{opacity:.45}100%{opacity:0;transform:translate(-58px,195px) rotate(110deg)}}
+@media(max-width:700px){.has-portrait-header .has-study-scene{min-height:650px}.has-portrait-header .hsk-garden-art{top:auto;bottom:0;height:390px}.hsk-garden-art>img{object-position:70% 18%}.has-portrait-header .hsk-garden-art:after{background:linear-gradient(0deg,#e9e6e1 0%,transparent 16%,transparent 80%,#e9e6e1 100%)}}
+@media(prefers-reduced-motion:reduce){.hsk-garden-art>img,.hsk-garden-light,.hsk-garden-petal{animation:none}.hsk-garden-petal{display:none}}
 .hsk-level-catalog-painted {
   position: relative;
   isolation: isolate;

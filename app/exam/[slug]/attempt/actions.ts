@@ -13,7 +13,7 @@ import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { scoreExamAttempt } from "@/lib/exam-scoring";
 import { finalizeExpiredAttempt } from "@/lib/exam-finalization";
 import { storedQuestionSelect, type ExamQuestion } from "@/lib/exam-questions";
-import { canAccessMockExam } from "@/lib/course-membership";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 
 type AttemptUpdateInput = Pick<
@@ -68,7 +68,7 @@ async function getOwnedAttempt(attemptId: string, userId: string) {
     throw new Error("Exam attempt not found.");
   }
 
-  if (!(await canAccessMockExam(userId, attempt.exam.id))) {
+  if (!(await canAccessLearningLibrary(userId))) {
     throw new Error("You no longer have access to this exam.");
   }
 
@@ -343,7 +343,7 @@ export async function resetAttemptForDevelopment(input: {
   if (attempt.expiresAt.getTime() !== expectedExpiresAt.getTime()) {
     throw new Error("This attempt has changed. Refresh the page and try again.");
   }
-  if (!(await canAccessMockExam(userId, attempt.examId))) {
+  if (!(await canAccessLearningLibrary(userId))) {
     throw new Error("You no longer have access to this exam.");
   }
 

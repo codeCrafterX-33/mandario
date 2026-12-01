@@ -15,12 +15,3 @@ export function activeLearningMembershipWhere(now = new Date()) {
     OR: [{ endsAt: null }, { endsAt: { gt: now } }],
   } satisfies Prisma.CourseMembershipWhereInput;
 }
-
-export function availableWithoutMembershipWhere(userId: string) {
-  return {
-    OR: [
-      { price: 0 },
-      { accessGrants: { some: { userId, user: { deletedAt: null } } } },
-    ],
-  } satisfies Prisma.ExamWhereInput;
-}

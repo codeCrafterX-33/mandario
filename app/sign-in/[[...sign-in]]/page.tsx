@@ -15,7 +15,15 @@ export default async function SignInPage({
 
   return (
     <main className="flex min-h-[80vh] items-center justify-center bg-paper px-4 py-12">
-      <SignIn fallbackRedirectUrl={fallbackRedirectUrl} />
+      <SignIn
+        appearance={{
+          layout: {
+            logoImageUrl: "/images/mandario/mandario-logo.svg",
+            logoLinkUrl: "/",
+          },
+        }}
+        fallbackRedirectUrl={fallbackRedirectUrl}
+      />
     </main>
   );
 }

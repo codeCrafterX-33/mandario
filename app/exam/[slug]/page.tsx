@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { auth } from "@clerk/nextjs/server";
 import { ArrowRight, Clock, Layers, ShieldCheck } from "lucide-react";
-import { canAccessMockExam } from "@/lib/course-membership";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 import { ExamPaintedBackground } from "@/components/exam/ExamPaintedBackground";
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
@@ -28,7 +28,7 @@ export default async function ExamDetailPage({
 
   const { userId } = await auth();
   const isFree = Number(exam.price) === 0;
-  const hasAccess = userId && (await canAccessMockExam(userId, exam.id));
+  const hasAccess = userId && (await canAccessLearningLibrary(userId));
   const existingAttempt = userId && hasAccess
     ? await prismadb.examAttempt.findFirst({
         where: { userId, examId: exam.id },
@@ -56,7 +56,7 @@ export default async function ExamDetailPage({
               </span>
             ) : null}
             <span className="rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-bold text-emerald-200">
-              {isFree ? "Free" : hasAccess ? "Access granted" : "Approval required"}
+              {isFree ? "Free" : hasAccess ? "Included" : "Sign-in required"}
             </span>
             {exam.allowPinyinToggle ? (
               <span className="rounded-full bg-pink-400/15 px-3 py-1 text-xs font-bold text-pink-200">

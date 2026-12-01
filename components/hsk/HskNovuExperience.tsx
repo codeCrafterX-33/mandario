@@ -1703,7 +1703,7 @@ export function HskNovuExperience({
               <p className="novu-catalog-sub">
                 {mode === "category" && activeCategory
                   ? activeCategory.description
-                  : "Choose a level in the explorer above. Free exams require sign-in but no approval; restricted exams need full access or an individual grant."}
+                  : "Sign in for full access to every HSK exam, quiz, and vocabulary practice activity."}
               </p>
             </div>
             {mode === "category" ? (

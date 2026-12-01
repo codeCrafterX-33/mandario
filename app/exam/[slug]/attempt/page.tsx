@@ -2,7 +2,7 @@ import { notFound, redirect } from "next/navigation";
 import { ExamAttemptStatus } from "@/generated/prisma/enums";
 import { ExamEngine } from "@/components/exam/ExamEngine";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
-import { canAccessMockExam } from "@/lib/course-membership";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { snapshotPaperConfig } from "@/lib/hsk-paper";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { finalizeExpiredAttempt } from "@/lib/exam-finalization";
@@ -39,7 +39,7 @@ export default async function ExamAttemptPage({
     notFound();
   }
 
-  if (!(await canAccessMockExam(userId, exam.id))) {
+  if (!(await canAccessLearningLibrary(userId))) {
     redirect("/profile/access");
   }
 

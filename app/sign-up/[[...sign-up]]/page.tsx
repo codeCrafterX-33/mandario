@@ -15,7 +15,15 @@ export default async function SignUpPage({
 
   return (
     <main className="flex min-h-[80vh] items-center justify-center bg-paper px-4 py-12">
-      <SignUp fallbackRedirectUrl={fallbackRedirectUrl} />
+      <SignUp
+        appearance={{
+          layout: {
+            logoImageUrl: "/images/mandario/mandario-logo.svg",
+            logoLinkUrl: "/",
+          },
+        }}
+        fallbackRedirectUrl={fallbackRedirectUrl}
+      />
     </main>
   );
 }

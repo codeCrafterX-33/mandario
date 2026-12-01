@@ -9,7 +9,7 @@ import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { storedQuestionSelect } from "@/lib/exam-questions";
 import { scoreExamAttempt } from "@/lib/exam-scoring";
-import { canAccessMockExam } from "@/lib/course-membership";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
@@ -49,7 +49,7 @@ export default async function ExamResultsPage({
     notFound();
   }
 
-  if (!(await canAccessMockExam(userId, attempt.examId))) {
+  if (!(await canAccessLearningLibrary(userId))) {
     redirect("/profile/access");
   }
 
@@ -63,6 +63,14 @@ export default async function ExamResultsPage({
   );
   const review = scoreExamAttempt(questions, getAttemptAnswers(attempt.answers));
   const percentage = Number(attempt.score);
+  const listeningReadingPractice = /^hsk-[34]-/.test(attempt.exam.slug)
+    && review.reviewCount === 0
+    && review.sections.length === 2
+    && review.sections.some(section => section.section === "LISTENING")
+    && review.sections.some(section => section.section === "READING");
+  const practicePoints = listeningReadingPractice
+    ? review.sections.reduce((sum, section) => sum + section.percentage, 0)
+    : null;
   const requestedQuestionId = Number.parseInt(question ?? "", 10);
   const initialQuestionId = review.questions.some((q) => q.id === requestedQuestionId)
     ? requestedQuestionId
@@ -84,18 +92,20 @@ export default async function ExamResultsPage({
           </h1>
         </header>
 
-        {snapshotPaperConfig(attempt.questionSnapshot) ? <p className="mt-5 rounded-xl bg-white p-4 text-sm text-zinc-600">{review.reviewCount ? `Practice accuracy covers ${review.objectiveCount} automatically graded questions. The ${review.reviewCount} writing responses are saved for self-review against source answers and are excluded from this percentage; it is not a full-paper pass or fail result.` : `Practice accuracy counts correct answers out of ${questions.length}.`} This is not an official scaled HSK certificate score.</p> : null}
+        {snapshotPaperConfig(attempt.questionSnapshot) ? <p className="mt-5 rounded-xl bg-white p-4 text-sm text-zinc-600">{review.reviewCount ? `Practice accuracy covers ${review.objectiveCount} automatically graded questions. The ${review.reviewCount} writing responses are saved for self-review against source answers and are excluded from this percentage; it is not a full-paper pass or fail result.` : listeningReadingPractice ? `Listening and reading are each estimated out of 100 points. A combined 120/200 is the app's practice pass mark. The official HSK 3/4 pass is 180/300 and includes writing.` : `Practice accuracy counts correct answers out of ${questions.length}.`} This is not an official scaled HSK certificate score.</p> : null}
         <div className="mt-8">
           <ResultsSummary
             correctCount={attempt.correctCount}
             incorrectCount={attempt.incorrectCount}
-            isPassed={percentage >= 60}
+            isPassed={practicePoints === null ? percentage >= 60 : practicePoints >= 120}
             percentage={percentage}
             sections={review.sections}
             totalQuestions={questions.length}
             unansweredCount={review.unansweredCount}
             objectiveCount={review.objectiveCount}
             reviewCount={review.reviewCount}
+            listeningReadingPractice={listeningReadingPractice}
+            practicePoints={practicePoints}
           />
         </div>
 

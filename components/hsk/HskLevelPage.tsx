@@ -23,14 +23,14 @@ export async function HskLevelPage({ level }: { level: number }) {
       })
     : previewCategories.flatMap<HskExamSummary & { examType: ExamType }>(category => category.exams.map(exam => ({ id: exam.id, title: exam.title, slug: exam.slug, price: exam.price, duration: exam.duration, questionCount: exam.questionCount, hskLevel: exam.hskLevel, subjects: exam.subjects, examType: exam.examType }))).filter(exam => exam.hskLevel === level);
 
-  const hasStudyScene = level >= 1 && level <= 3;
+  const hasStudyScene = level >= 1 && level <= 4;
   const fullExams = exams.filter(exam => exam.examType === ExamType.HSK_MOCK);
   const quizzes = exams.filter(exam => exam.examType !== ExamType.HSK_MOCK);
 
-  return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}`}>
+  return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}`}>
     {!hasStudyScene ? <Link className="hsk-level-back" href="/hsk-exams#partners"><ArrowLeft size={16} /> All HSK levels</Link> : null}
     <header className={`hsk-level-heading${hasStudyScene ? " has-study-scene" : ""}`}>
-      {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners"><ArrowLeft size={16} /> All HSK levels</Link></> : null}
+      {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : level === 4 ? 4 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners"><ArrowLeft size={16} /> All HSK levels</Link></> : null}
       <div className="hsk-level-hero-copy">
         <p className="hsk-level-eyebrow">MANDARIO / EXAM STUDIO / 0{level}</p>
         <h1>HSK {level}<span>{tiers[level - 1]}</span></h1>

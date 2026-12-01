@@ -2,8 +2,6 @@ import { QuestionBody } from "@/components/exam/QuestionBody";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
-import { canAccessLearningLibrary } from "@/lib/course-membership";
-import { availableWithoutMembershipWhere } from "@/lib/learning-access-policy";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { storedQuestionSelect } from "@/lib/exam-questions";
@@ -18,12 +16,10 @@ export default async function ReviewQueuePage() {
   const userId = await syncCurrentClerkUser();
   if (!userId) redirect("/sign-in?redirect_url=/profile/review");
 
-  const fullAccess = await canAccessLearningLibrary(userId);
   const attempts = await prismadb.examAttempt.findMany({
     where: {
       userId,
       status: { in: ["SUBMITTED", "AUTO_SUBMITTED"] },
-      exam: fullAccess ? undefined : availableWithoutMembershipWhere(userId),
     },
     orderBy: [{ submittedAt: "desc" }, { id: "desc" }],
     select: {
@@ -59,7 +55,7 @@ export default async function ReviewQueuePage() {
         <Link className="text-sm font-bold text-vermilion-600" href="/profile">← Your dashboard</Link>
         <header>
           <h1 className="text-3xl font-black text-ink sm:text-4xl">Your review queue</h1>
-          <p className="mt-3 text-sm leading-6 text-zinc-600">Revisit incorrect and flagged questions from completed exams you can currently access.</p>
+          <p className="mt-3 text-sm leading-6 text-zinc-600">Revisit incorrect and flagged questions from your completed exams.</p>
           <p className="mt-4 font-bold text-ink">{items.length} question{items.length === 1 ? "" : "s"} to revisit</p>
         </header>
         {items.length === 0 ? (

@@ -1,7 +1,7 @@
 import { auth } from "@clerk/nextjs/server";
 import { open, stat } from "node:fs/promises";
 import { resolveExamMedia } from "@/lib/exam-media";
-import { canAccessMockExam } from "@/lib/course-membership";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 import { getPaperPhase, snapshotPaperConfig } from "@/lib/hsk-paper";
 
@@ -15,7 +15,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
   const asset = resolveExamMedia(slug, file);
   if (!asset) return new Response("Not found", { status: 404 });
   const exam = await prismadb.exam.findUnique({ where: { slug }, select: { id: true, paperConfig: true } });
-  if (!exam || !(await canAccessMockExam(userId, exam.id))) return new Response("Access required", { status: 403 });
+  if (!exam || !(await canAccessLearningLibrary(userId))) return new Response("Access required", { status: 403 });
   const attempt = await prismadb.examAttempt.findFirst({ where: { userId, examId: exam.id },
     orderBy: [{ createdAt: "desc" }, { id: "desc" }], select: { status: true, startedAt: true, questionSnapshot: true } });
   const paper = attempt ? snapshotPaperConfig(attempt.questionSnapshot) : null;

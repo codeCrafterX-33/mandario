@@ -5,7 +5,6 @@ import { isCurrentUserAdmin } from "@/lib/admin-auth";
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
-import { availableWithoutMembershipWhere } from "@/lib/learning-access-policy";
 import { summarizeLearnerProgress } from "@/lib/learner-dashboard";
 import { prismadb } from "@/lib/prismadb";
 
@@ -19,7 +18,6 @@ export default async function ProfilePage() {
   if (!userId) redirect("/sign-in?redirect_url=/profile");
 
   const fullAccess = await canAccessLearningLibrary(userId);
-  const accessibleExams = fullAccess ? {} : availableWithoutMembershipWhere(userId);
   const [user, attempts, exams, vocabulary, isAdmin] = await Promise.all([
     prismadb.user.findUnique({ where: { id: userId } }),
     prismadb.examAttempt.findMany({
@@ -32,7 +30,6 @@ export default async function ProfilePage() {
       },
     }),
     prismadb.exam.findMany({
-      where: accessibleExams,
       select: { id: true, title: true, slug: true, hskLevel: true },
       orderBy: [{ hskLevel: "asc" }, { title: "asc" }, { id: "asc" }],
     }),

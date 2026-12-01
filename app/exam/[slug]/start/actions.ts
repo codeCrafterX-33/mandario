@@ -2,7 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
-import { canAccessMockExam } from "@/lib/course-membership";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 import { parsePaperConfig, paperDuration } from "@/lib/hsk-paper";
 import { createQuestionSnapshot } from "@/lib/exam-question-snapshot";
@@ -16,7 +16,7 @@ export async function beginExam(slug: string) {
     include: { questions: { orderBy: [{ createdAt: "asc" }, { id: "asc" }], select: storedQuestionSelect } },
   });
   if (!exam) throw new Error("Exam not found");
-  if (!(await canAccessMockExam(userId, exam.id))) redirect("/profile/access");
+  if (!(await canAccessLearningLibrary(userId))) redirect("/profile/access");
   const active = await prismadb.examAttempt.findFirst({ where: { userId, examId: exam.id, status: "IN_PROGRESS" } });
   if (!active) {
     const paper = parsePaperConfig(exam.paperConfig);

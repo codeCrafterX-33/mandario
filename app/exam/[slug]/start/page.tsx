@@ -6,7 +6,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ArrowRight, Clock, Layers } from "lucide-react";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
-import { canAccessMockExam } from "@/lib/course-membership";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
@@ -42,7 +42,7 @@ export default async function ExamStartPage({
     notFound();
   }
 
-  if (!(await canAccessMockExam(userId, exam.id))) {
+  if (!(await canAccessLearningLibrary(userId))) {
     redirect("/profile/access");
   }
 

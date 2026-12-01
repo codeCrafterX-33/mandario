@@ -124,7 +124,7 @@ export function HskExamDeckCard({ exam, kind = "exam", paper = false }: { exam: 
             </span>
           ) : (
             <span className="exam-deck-access-pill">
-              Approval required
+              Included
             </span>
           )}
           <span aria-hidden="true" className="exam-deck-icon-dot">
