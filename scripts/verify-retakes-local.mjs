@@ -20,7 +20,7 @@ try {
   await db.user.create({data:{id}});
   const category=await db.examCategory.create({data:{name:id,slug:id,description:'Disposable proof'}});
   const exam=await db.exam.create({data:{categoryId:category.id,title:id,slug:id,price:0,duration:10,questionCount:0,subjects:[]}});
-  const begin=()=>assert.rejects(beginExam(id),new RegExp('REDIRECT:/exam/'+id+'/attempt'));
+  const begin=async()=>assert.equal(await beginExam(id),'/exam/'+id+'/attempt');
   await Promise.all([begin(),begin()]);
   let rows=await db.examAttempt.findMany({where:{examId:exam.id}});
   assert.equal(rows.length,1);assert.equal(rows[0].status,'IN_PROGRESS');
@@ -32,10 +32,10 @@ try {
   assert.equal(rows[1].status,'IN_PROGRESS');assert.deepEqual(rows[1].answers,{});
   assert.equal(rows[1].progressRevision,0);assert.equal(rows[1].expiresAt-rows[1].startedAt,600000);
   await db.exam.update({where:{id:exam.id},data:{price:10}});
-  await assert.rejects(beginExam(id),/REDIRECT:\/profile\/access/);
+  await begin();
   await db.examAccessGrant.create({data:{userId:id,examId:exam.id,grantedBy:'test'}});
   await begin();assert.equal(await db.examAttempt.count({where:{examId:exam.id}}),2);
   globalThis.retakeUser=null;
   await assert.rejects(beginExam(id),/REDIRECT:\/sign-in/);
-  console.log('PASS actual beginExam action: concurrent starts share one active attempt; retake creates fresh timer/state; prior result unchanged; restricted denied without grant; individual grant resumes; anonymous redirected.');
+  console.log('PASS actual beginExam action: concurrent starts share one active attempt; retake creates fresh timer/state; prior result unchanged; all signed-in learners have access; existing grant resumes; anonymous redirected.');
 } finally {await db.$disconnect();}

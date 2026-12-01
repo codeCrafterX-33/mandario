@@ -1,10 +1,10 @@
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
 import { ExamPaintedBackground } from "@/components/exam/ExamPaintedBackground";
-import { beginExam } from "./actions";
+import { BeginExamButton } from "@/components/exam/BeginExamButton";
 import { formatPaperTime, paperDuration, parsePaperConfig } from "@/lib/hsk-paper";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { ArrowRight, Clock, Layers } from "lucide-react";
+import { Clock, Layers } from "lucide-react";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
@@ -91,11 +91,7 @@ export default async function ExamStartPage({
           <p className="mt-2">Use headphones. Audio starts when the exam opens. If your browser blocks it, select Enable sound. Sections advance automatically and completed sections lock. This practice result is not an official HSK score.</p>
         </div> : null}
         <div className="mt-8 flex flex-wrap items-center gap-4">
-          <form action={beginExam.bind(null, exam.slug)}>
-            <button type="submit" className="inline-flex items-center gap-2 rounded-full bg-[#e44747] px-7 py-3.5 text-base font-bold text-white transition hover:brightness-95">
-              {existingAttempt ? "Begin Retake" : "Begin Exam"} <ArrowRight size={18} />
-            </button>
-          </form>
+          <BeginExamButton slug={exam.slug} retake={Boolean(existingAttempt)} />
           <Link className="text-sm font-semibold text-gray-300 hover:text-white" href={`/exam/${exam.slug}`}>
             Cancel
           </Link>

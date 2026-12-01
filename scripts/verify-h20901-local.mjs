@@ -34,7 +34,7 @@ try {
  assert.equal((await request('q1.webp')).status,403); // no attempt
  assert.equal((await request('answers.pdf')).status,404);
  assert.equal((await request('q1.webp',{},'hsk-2-unknown')).status,404);
- const begin=()=>assert.rejects(beginExam(slug),/REDIRECT:.*\/attempt/);
+ const begin=async()=>assert.equal(await beginExam(slug),`/exam/${slug}/attempt`);
  await Promise.all([begin(),begin()]);
  assert.equal(await db.examAttempt.count({where:{examId:exam.id,userId}}),1);
  let row=await db.examAttempt.findFirstOrThrow({where:{examId:exam.id,userId}});

@@ -36,5 +36,5 @@ export async function beginExam(slug: string) {
       if (!(await prismadb.examAttempt.findFirst({ where: { userId, examId: exam.id, status: "IN_PROGRESS" } }))) throw error;
     }
   }
-  redirect(`/exam/${exam.slug}/attempt`);
+  return `/exam/${exam.slug}/attempt`;
 }
