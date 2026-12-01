@@ -9,17 +9,28 @@ const statGradient = "linear-gradient(137deg, #E44747 0%, #F3B6B6 52%, #C93636 1
 export function GlowingExamCard({
   children,
   variant = "default",
+  className = "",
 }: {
   children: ReactNode;
-  variant?: "default" | "stat";
+  variant?: "default" | "stat" | "paper";
+  className?: string;
 }) {
   const reducedMotion = useReducedMotion();
+  if (variant === "paper") {
+    return <div
+      className={`relative isolate w-full rounded-3xl border-2 border-transparent text-ink ${className}`}
+      style={{
+        background: "linear-gradient(#fff, #fff) padding-box, linear-gradient(137deg, #e8aaa5, #f6e6df 45%, #e8c2a6) border-box",
+        boxShadow: "0 0 28px rgb(228 71 71 / 9%), 0 8px 24px rgb(91 54 38 / 5%)",
+      }}
+    >{children}</div>;
+  }
   const isStat = variant === "stat";
   const cardGradient = isStat ? statGradient : gradient;
 
   return (
     <motion.div
-      className={`relative isolate w-full ${isStat ? "h-full" : "mx-auto mt-6"}`}
+      className={`relative isolate w-full ${isStat ? "h-full" : "mx-auto mt-6"} ${className}`}
       initial={reducedMotion ? false : { opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, ease: "easeOut", delay: 0.1 }}

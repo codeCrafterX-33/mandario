@@ -19,8 +19,10 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
   const attempt = await prismadb.examAttempt.findFirst({ where: { userId, examId: exam.id },
     orderBy: [{ createdAt: "desc" }, { id: "desc" }], select: { status: true, startedAt: true, questionSnapshot: true } });
   const paper = attempt ? snapshotPaperConfig(attempt.questionSnapshot) : null;
-  if (!paper || !attempt) return new Response("Start the exam first", { status: 403 });
-  if (asset.isReading && attempt.status === "IN_PROGRESS" && ["LISTENING", "TRANSFER"].includes(getPaperPhase(paper, attempt.startedAt.getTime()).phase)) return new Response("Reading has not started", { status: 403 });
+  // Listening audio can be prepared before the timed attempt begins.
+  // Question images remain protected by the attempt and section checks.
+  if ((!paper || !attempt) && file !== "listening.mp3") return new Response("Start the exam first", { status: 403 });
+  if (asset.isReading && paper && attempt && attempt.status === "IN_PROGRESS" && ["LISTENING", "TRANSFER"].includes(getPaperPhase(paper, attempt.startedAt.getTime()).phase)) return new Response("Reading has not started", { status: 403 });
   const filename = asset.filename;
   const info = await stat(filename).catch(() => null);
   if (!info) return new Response("Not found", { status: 404 });

@@ -81,17 +81,17 @@ export default async function ExamStartPage({
           </span>
         </div>
         <p className="mt-5 text-sm leading-6 text-gray-400">
-          Once you start, the countdown timer begins immediately. Your answers are saved
-          automatically. You can refresh and resume your attempt.
+          Review the exam briefing before you begin. Your answers are saved as you work,
+          and you can return to an unfinished attempt.
         </p>
 
         {paperConfig ? <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-5 text-sm leading-6 text-gray-300">
           <p className="font-bold">{formatPaperTime(paperDuration(paperConfig))} {/^hsk-[34]-/.test(exam.slug) && writingCount === 0 ? "listening and reading practice" : "full paper"}</p>
           <p>{listeningCount} listening questions in {formatPaperTime(paperConfig.listeningSeconds)}, {formatPaperTime(paperConfig.transferSeconds)} to check listening answers, then {readingCount} reading questions in {formatPaperTime(paperConfig.readingSeconds)}{writingCount && paperConfig.writingSeconds ? `, followed by ${writingCount} writing questions in ${formatPaperTime(paperConfig.writingSeconds)}` : ""}. Total time: {formatPaperTime(paperDuration(paperConfig))}.</p>
-          <p className="mt-2">Use headphones. Audio starts when the exam opens. If your browser blocks it, select Enable sound. Sections advance automatically and completed sections lock. This practice result is not an official HSK score.</p>
+          <p className="mt-2">Use headphones. Your time starts after audio playback begins. Completed sections lock. This practice result is not an official HSK score.</p>
         </div> : null}
         <div className="mt-8 flex flex-wrap items-center gap-4">
-          <BeginExamButton slug={exam.slug} retake={Boolean(existingAttempt)} />
+          <BeginExamButton slug={exam.slug} retake={Boolean(existingAttempt)} title={exam.title} durationMinutes={exam.duration} paperConfig={paperConfig} />
           <Link className="text-sm font-semibold text-gray-300 hover:text-white" href={`/exam/${exam.slug}`}>
             Cancel
           </Link>

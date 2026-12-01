@@ -1,6 +1,5 @@
 "use server";
 
-import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
@@ -10,13 +9,13 @@ import { storedQuestionSelect } from "@/lib/exam-questions";
 
 export async function beginExam(slug: string) {
   const userId = await syncCurrentClerkUser();
-  if (!userId) redirect(`/sign-in?redirect_url=${encodeURIComponent(`/exam/${slug}/start`)}`);
+  if (!userId) return `/sign-in?redirect_url=${encodeURIComponent(`/exam/${slug}/start`)}`;
   const exam = await prismadb.exam.findUnique({
     where: { slug },
     include: { questions: { orderBy: [{ createdAt: "asc" }, { id: "asc" }], select: storedQuestionSelect } },
   });
   if (!exam) throw new Error("Exam not found");
-  if (!(await canAccessLearningLibrary(userId))) redirect("/profile");
+  if (!(await canAccessLearningLibrary(userId))) return "/profile";
   const active = await prismadb.examAttempt.findFirst({ where: { userId, examId: exam.id, status: "IN_PROGRESS" } });
   if (!active) {
     const paper = parsePaperConfig(exam.paperConfig);

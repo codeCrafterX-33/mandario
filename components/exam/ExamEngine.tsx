@@ -8,6 +8,9 @@ import { resetAttemptForDevelopment, saveAttemptProgress, submitAttempt } from "
 import { QuestionBody } from "./QuestionBody";
 import { QuestionOptionText } from "./QuestionOptionText";
 import { PaperAudioPlayer } from "./PaperAudioPlayer";
+import { GlowingExamCard } from "./GlowingExamCard";
+import { useOptionalExamAudio } from "./ExamAudioProvider";
+import { ExamPaintedBackground } from "./ExamPaintedBackground";
 import { canEditPaperSection, getPaperPhase, type PaperConfig, type QuestionPresentation } from "@/lib/hsk-paper";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
 import {
@@ -25,7 +28,7 @@ import {
   shouldClearLocalAttemptBackup,
 } from "@/lib/exam-submit-state";
 import { getSubmissionSummary } from "@/lib/exam-submission";
-import { getRemainingSecondsFromDeadline } from "@/lib/exam-timer";
+import { getRemainingSecondsFromDeadline, getServerNowMs } from "@/lib/exam-timer";
 
 export type MockQuestion = {
   id: number;
@@ -51,6 +54,7 @@ type ExamEngineProps = {
 };
 
 const optionLabels = ["A", "B", "C", "D", "E", "F"];
+const LEAVE_EXAM_WARNING = "Your exam timer will continue while you’re away.";
 
 function formatClock(totalSeconds: number) {
   const mins = Math.floor(totalSeconds / 60);
@@ -71,6 +75,9 @@ export function ExamEngine({
   title,
 }: ExamEngineProps) {
   const router = useRouter();
+  const examAudio = useOptionalExamAudio();
+  const [clockOffsetMs] = useState(() => (serverTimeMs !== undefined ? serverTimeMs - Date.now() : 0));
+  const getNowMs = useCallback(() => getServerNowMs(clockOffsetMs), [clockOffsetMs]);
   const deadlineMs = Date.parse(initialAttempt.expiresAt);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(() =>
     Math.min(initialAttempt.currentQuestionIndex, Math.max(questions.length - 1, 0)),
@@ -109,8 +116,14 @@ export function ExamEngine({
   const paperSubmitLocked = Boolean(paperPhase && paperPhase.phase !== (paperConfig?.writingSeconds ? "WRITING" : "READING"));
 
   useEffect(() => {
+    if (paperConfig && paperPhase?.phase !== "LISTENING") {
+      examAudio?.stopAudio();
+    }
+  }, [examAudio, paperConfig, paperPhase?.phase]);
+
+  useEffect(() => {
     // Prime only the nearby questions in the section the learner can currently open.
-    const now = Date.now();
+    const now = getNowMs();
     const urls = new Set<string>();
     for (let index = displayIndex; index < Math.min(displayIndex + 4, questions.length); index++) {
       const question = questions[index];
@@ -126,10 +139,10 @@ export function ExamEngine({
       return image;
     });
     return () => { images.forEach(image => { image.onload = null; image.onerror = null; }); };
-  }, [displayIndex, questions, paperConfig, startedAtMs, paperPhase?.phase]);
+  }, [displayIndex, questions, paperConfig, startedAtMs, paperPhase?.phase, getNowMs]);
 
   useEffect(() => {
-    const now = Date.now();
+    const now = getNowMs();
     const urls = new Set<string>();
     for (const question of questions) {
       if (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs, now)) continue;
@@ -155,7 +168,7 @@ export function ExamEngine({
       window.clearTimeout(timer);
       if (image) image.onload = image.onerror = null;
     };
-  }, [questions, paperConfig, startedAtMs, paperPhase?.phase]);
+  }, [questions, paperConfig, startedAtMs, paperPhase?.phase, getNowMs]);
 
   const attemptSnapshot = useMemo(
     () =>
@@ -183,12 +196,12 @@ export function ExamEngine({
     isSubmitting,
     isFinalized,
     expiresAtMs: deadlineMs,
-    nowMs: Date.now(),
+    nowMs: getNowMs(),
   });
 
   const canEditNow = useCallback(() => {
     if (isResettingRef.current) return false;
-    const nowMs = Date.now();
+    const nowMs = getNowMs();
     const locked = isAttemptEditingLocked({
       remainingSeconds: getRemainingSecondsFromDeadline(deadlineMs, nowMs),
       isSubmitting: isSubmittingRef.current,
@@ -201,32 +214,32 @@ export function ExamEngine({
       setRemainingSeconds(0);
     }
     return !locked;
-  }, [deadlineMs]);
+  }, [deadlineMs, getNowMs]);
 
   const handleSelectAnswer = useCallback(
     (questionId: number, optionIdx: number) => {
       if (!canEditNow()) return;
       const question = questions.find(q => q.id === questionId);
-      if (paperConfig && (!question || !canEditPaperSection(question.section, paperConfig, startedAtMs))) return;
+      if (paperConfig && (!question || !canEditPaperSection(question.section, paperConfig, startedAtMs, getNowMs()))) return;
       setSelectedAnswers((prev) => ({
         ...prev,
         [questionId]: optionIdx,
       }));
     },
-    [canEditNow, paperConfig, questions, startedAtMs],
+    [canEditNow, getNowMs, paperConfig, questions, startedAtMs],
   );
 
   const handleTextAnswer = useCallback((questionId: number, value: string) => {
     if (!canEditNow()) return;
     const question = questions.find(q => q.id === questionId);
-    if (!question?.presentation?.responseMode || (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs))) return;
+    if (!question?.presentation?.responseMode || (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs, getNowMs()))) return;
     setSelectedAnswers(previous => {
       const next = { ...previous };
       if (value.trim()) next[questionId] = value;
       else delete next[questionId];
       return next;
     });
-  }, [canEditNow, paperConfig, questions, startedAtMs]);
+  }, [canEditNow, getNowMs, paperConfig, questions, startedAtMs]);
 
   const handleToggleReviewFlag = useCallback(
     (questionId: number) => {
@@ -372,8 +385,9 @@ export function ExamEngine({
       return;
     }
 
-    const remainingMs = deadlineMs - Date.now();
-    const phaseRemainingMs = paperConfig ? getPaperPhase(paperConfig, startedAtMs).secondsLeft * 1000 : remainingMs;
+    const nowMs = getNowMs();
+    const remainingMs = deadlineMs - nowMs;
+    const phaseRemainingMs = paperConfig ? getPaperPhase(paperConfig, startedAtMs, nowMs).secondsLeft * 1000 : remainingMs;
     const delayMs = getAutosaveDebounceMs(Math.min(remainingMs, phaseRemainingMs));
 
     if (delayMs === 0) {
@@ -567,8 +581,9 @@ export function ExamEngine({
 
   useEffect(() => {
     const checkDeadline = () => {
-      const remainingMs = deadlineMs - Date.now();
-      const nextRemaining = getRemainingSecondsFromDeadline(deadlineMs);
+      const nowMs = getNowMs();
+      const remainingMs = deadlineMs - nowMs;
+      const nextRemaining = getRemainingSecondsFromDeadline(deadlineMs, nowMs);
       setRemainingSeconds(nextRemaining);
       if (remainingMs > 0 && remainingMs <= 2000 && !isFinalizedRef.current) {
         void flushAutosaveRef.current();
@@ -590,9 +605,60 @@ export function ExamEngine({
         window.clearInterval(interval);
       }
     }, 1000);
+    const onVisibilityChange = () => {
+      if (document.visibilityState === "visible") {
+        checkDeadline();
+      }
+    };
+    document.addEventListener("visibilitychange", onVisibilityChange);
 
-    return () => window.clearInterval(interval);
-  }, [deadlineMs]);
+    return () => {
+      window.clearInterval(interval);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+    };
+  }, [deadlineMs, getNowMs]);
+
+  useEffect(() => {
+    const isActiveExam = () =>
+      !isFinalizedRef.current &&
+      !isSubmittingRef.current &&
+      !isResettingRef.current &&
+      !hasExpiredRef.current;
+
+    const handleBeforeUnload = (event: BeforeUnloadEvent) => {
+      if (!isActiveExam()) return;
+      event.preventDefault();
+      event.returnValue = LEAVE_EXAM_WARNING;
+    };
+
+    const handleDocumentClick = (event: MouseEvent) => {
+      if (!isActiveExam()) return;
+      if (event.defaultPrevented || event.button !== 0) return;
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const target = event.target instanceof Element ? event.target.closest("a[href]") : null;
+      if (!(target instanceof HTMLAnchorElement)) return;
+      if (target.target === "_blank" || target.hasAttribute("download")) return;
+      const nextUrl = new URL(target.href, window.location.href);
+      if (
+        nextUrl.origin === window.location.origin &&
+        nextUrl.pathname === window.location.pathname &&
+        nextUrl.search === window.location.search
+      ) {
+        return;
+      }
+      if (!window.confirm(LEAVE_EXAM_WARNING)) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    };
+
+    window.addEventListener("beforeunload", handleBeforeUnload);
+    document.addEventListener("click", handleDocumentClick, true);
+    return () => {
+      window.removeEventListener("beforeunload", handleBeforeUnload);
+      document.removeEventListener("click", handleDocumentClick, true);
+    };
+  }, []);
 
   if (!currentQuestion) {
     return (
@@ -608,10 +674,12 @@ export function ExamEngine({
   const isFlagged = reviewQuestionIds.has(currentQuestion.id);
 
   return (
-    <main className="min-h-screen bg-paper px-4 py-8 sm:px-8" data-exam-slug={slug}>
-      <div className="mx-auto max-w-6xl">
+    <main className="exam-attempt-page relative isolate min-h-screen bg-paper px-4 py-8 sm:px-8" data-exam-slug={slug}>
+      <ExamPaintedBackground />
+      <div className="relative z-10 mx-auto max-w-6xl">
         {/* Top bar */}
-        <header className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-zinc-200 bg-white px-6 py-4 shadow-sm">
+        <GlowingExamCard variant="paper">
+        <header className="flex flex-wrap items-center justify-between gap-4 rounded-3xl px-6 py-4">
           <div>
             <p className="text-xs font-bold uppercase tracking-widest text-vermilion-600">
               {categoryTitle}
@@ -671,14 +739,15 @@ export function ExamEngine({
             </button>
           </div>
         </header>
+        </GlowingExamCard>
 
         {resetError ? <p className="mt-3 rounded-xl border border-vermilion-200 bg-vermilion-50 px-4 py-3 text-sm text-vermilion-800" role="alert">{resetError}</p> : null}
 
-        {paperConfig && paperPhase ? <section className="mt-4 space-y-3 rounded-2xl border border-zinc-300 bg-white p-5">
-          <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Answer transfer: check your listening answers" : paperPhase.phase === "WRITING" ? "Writing section" : paperPhase.phase === "READING" ? "Reading section" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
+        {paperConfig && paperPhase ? <GlowingExamCard variant="paper" className="mt-4"><section className="space-y-3 rounded-3xl p-5">
+          <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Answer transfer: check your listening answers" : paperPhase.phase === "WRITING" ? "Writing section" : paperPhase.phase === "READING" ? "Reading section" : paperPhase.phase === "FINISHED" ? "Time ended" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
           <p className="text-sm text-zinc-600">Sections advance automatically. Answers lock when each section ends.</p>
-          {paperPhase.phase === "LISTENING" ? <PaperAudioPlayer src={paperConfig.audioUrl} startedAtMs={startedAtMs} listeningSeconds={paperConfig.listeningSeconds} /> : null}
-        </section> : null}
+          {paperPhase.phase === "LISTENING" ? <PaperAudioPlayer src={paperConfig.audioUrl} startedAtMs={startedAtMs} listeningSeconds={paperConfig.listeningSeconds} clockOffsetMs={clockOffsetMs} /> : null}
+        </section></GlowingExamCard> : null}
 
         {submitError && !isSubmitModalOpen ? (
           <div
@@ -741,7 +810,8 @@ export function ExamEngine({
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_280px]">
           {/* Question card */}
-          <section className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm sm:p-8">
+          <GlowingExamCard variant="paper">
+          <section className="rounded-3xl p-6 sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2">
                 <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
@@ -863,9 +933,11 @@ export function ExamEngine({
               )}
             </div>
           </section>
+          </GlowingExamCard>
 
           {/* Navigator */}
-          <aside className="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm">
+          <GlowingExamCard variant="paper" className="self-start">
+          <aside className="rounded-3xl p-5">
             <h2 className="text-sm font-black uppercase tracking-wider text-zinc-700">
               Question Navigator
             </h2>
@@ -876,7 +948,7 @@ export function ExamEngine({
               {questions.map((question, idx) => {
                 const answered = selectedAnswers[question.id] !== undefined;
                 const flagged = reviewQuestionIds.has(question.id);
-                const isCurrent = idx === currentQuestionIndex;
+                const isCurrent = idx === displayIndex;
 
                 return (
                   <button
@@ -901,6 +973,7 @@ export function ExamEngine({
               })}
             </div>
           </aside>
+          </GlowingExamCard>
         </div>
 
         {/* Submit Modal */}

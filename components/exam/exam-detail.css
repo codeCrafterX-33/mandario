@@ -53,6 +53,18 @@
   opacity: 0.78;
 }
 
+.exam-attempt-page .exam-detail-background {
+  position: fixed;
+}
+
+.exam-attempt-page .exam-detail-landscape {
+  opacity: 0.36;
+}
+
+.exam-attempt-page .exam-detail-wash {
+  background: rgb(250 247 242 / 62%);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .exam-detail-mist {
     animation: none;
