@@ -1,5 +1,6 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { syncPaperAudio } from "@/lib/paper-audio";
 
 export function PaperAudioPlayer({ src, startedAtMs, listeningSeconds }: { src: string; startedAtMs: number; listeningSeconds: number }) {
   const ref = useRef<HTMLAudioElement>(null);
@@ -10,12 +11,10 @@ export function PaperAudioPlayer({ src, startedAtMs, listeningSeconds }: { src: 
   const formatTime = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
   const timelineDuration = duration ?? listeningSeconds;
   const progress = timelineDuration > 0 ? Math.min(100, (position / timelineDuration) * 100) : 0;
-  const sync = useCallback(() => {
+  const sync = useCallback((seekToClock = false) => {
     const audio = ref.current;
     if (!audio) return;
-    const elapsed = Math.max(0, (Date.now() - startedAtMs) / 1000);
-    if (elapsed >= listeningSeconds) { audio.pause(); setPlaying(false); return; }
-    if (Number.isFinite(audio.duration) && Math.abs(audio.currentTime - elapsed) > 2) audio.currentTime = Math.min(elapsed, audio.duration);
+    setPosition(syncPaperAudio(audio, startedAtMs, listeningSeconds, seekToClock));
   }, [startedAtMs, listeningSeconds]);
   const play = useCallback(async () => {
     const audio = ref.current;
@@ -26,7 +25,7 @@ export function PaperAudioPlayer({ src, startedAtMs, listeningSeconds }: { src: 
     }
     try {
       if (audio.error) audio.load();
-      sync();
+      sync(true);
       await audio.play();
     } catch (error) {
       if (error instanceof Error && error.name === "AbortError") return;
@@ -39,10 +38,11 @@ export function PaperAudioPlayer({ src, startedAtMs, listeningSeconds }: { src: 
   useEffect(() => {
     const audio = ref.current;
     void play();
-    return () => audio?.pause();
-  }, [play]);
+    const timer = window.setInterval(() => sync(), 1000);
+    return () => { window.clearInterval(timer); audio?.pause(); };
+  }, [play, sync]);
   return <div className="rounded-2xl border border-zinc-300 bg-paper p-4">
-    <audio ref={ref} src={src} preload="auto" onPlaying={() => { setPlaying(true); setMessage("Playing"); }} onWaiting={() => { setPlaying(false); setMessage("Buffering audio…"); }} onLoadedMetadata={() => { const audio = ref.current; if (audio && Number.isFinite(audio.duration)) setDuration(audio.duration); sync(); }} onTimeUpdate={() => { sync(); setPosition(ref.current?.currentTime ?? 0); }} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} onError={() => { setPlaying(false); setMessage("Audio unavailable. Check your connection and try again."); }} />
+    <audio ref={ref} src={src} preload="auto" onPlaying={() => { setPlaying(true); setMessage("Playing"); }} onWaiting={() => { setPlaying(false); setMessage("Buffering audio…"); }} onLoadedMetadata={() => { const audio = ref.current; if (audio && Number.isFinite(audio.duration)) setDuration(audio.duration); sync(true); }} onTimeUpdate={() => sync()} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} onError={() => { setPlaying(false); setMessage("Audio unavailable. Check your connection and try again."); }} />
     <p className="text-sm font-bold">Listening audio</p>
     <p className="mt-2 text-xs leading-5 text-zinc-600" role="status">{message}</p>
     <div className="mt-4" aria-label="Listening recording position at current exam time">
