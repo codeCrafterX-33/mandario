@@ -11,7 +11,7 @@ export default async function SignInPage({
   if (!isClerkConfigured()) return <AuthUnavailable />;
 
   const { redirect_url } = await searchParams;
-  const fallbackRedirectUrl = getSafeAuthRedirect(redirect_url, "/profile");
+  const fallbackRedirectUrl = getSafeAuthRedirect(redirect_url, "/");
 
   return (
     <main className="flex min-h-[80vh] items-center justify-center bg-paper px-4 py-12">
