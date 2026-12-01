@@ -32,7 +32,7 @@ export function ResultsSummary({
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="text-xs font-bold uppercase tracking-widest text-zinc-500">
-            {reviewCount ? "Automatically Graded Accuracy" : listeningReadingPractice ? "Listening + Reading Practice Score" : "Overall Score"}
+            {reviewCount ? "Objective Score" : listeningReadingPractice ? "Listening + Reading Practice Score" : "Overall Score"}
           </p>
           <div className="mt-2 flex items-baseline gap-3">
             <span className="text-5xl font-black text-ink">{listeningReadingPractice && practicePoints !== null ? `${practicePoints.toFixed(0)} / 200` : `${percentage.toFixed(0)}%`}</span>
@@ -53,7 +53,7 @@ export function ResultsSummary({
             <p className="text-xs text-zinc-500">Total</p>
             <p className="text-lg font-black text-ink">{totalQuestions}</p>
           </div>
-          {reviewCount ? <div><p className="text-xs text-zinc-500">Auto graded</p><p className="text-lg font-black text-ink">{objectiveCount}</p></div> : null}
+          {reviewCount ? <div><p className="text-xs text-zinc-500">Scored questions</p><p className="text-lg font-black text-ink">{objectiveCount}</p></div> : null}
           {reviewCount ? <div><p className="text-xs text-amber-700">Writing review</p><p className="text-lg font-black text-amber-800">{reviewCount}</p></div> : null}
           <div>
             <p className="text-xs text-jade-600">Correct</p>
@@ -83,7 +83,7 @@ export function ResultsSummary({
               >
                 <p className="text-xs font-bold text-vermilion-700">{section.section}</p>
                 <p className="mt-1 text-2xl font-black text-ink">{section.reviewCount === section.total ? "Self-review" : listeningReadingPractice ? `${section.percentage} / 100` : `${section.percentage}%`}</p>
-                <p className="mt-1 text-xs text-zinc-600">{section.reviewCount === section.total ? `${section.total} written responses` : `${section.correct} / ${section.total - (section.reviewCount ?? 0)} auto graded correct`}</p>
+                <p className="mt-1 text-xs text-zinc-600">{section.reviewCount === section.total ? `${section.total} written responses` : `${section.correct} / ${section.total - (section.reviewCount ?? 0)} correct`}</p>
               </div>
             ))}
           </div>

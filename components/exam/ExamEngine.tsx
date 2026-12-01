@@ -8,7 +8,7 @@ import { resetAttemptForDevelopment, saveAttemptProgress, submitAttempt } from "
 import { QuestionBody } from "./QuestionBody";
 import { QuestionOptionText } from "./QuestionOptionText";
 import { PaperAudioPlayer } from "./PaperAudioPlayer";
-import { canEditPaperSection, formatPaperTime, getPaperPhase, paperDuration, type PaperConfig, type QuestionPresentation } from "@/lib/hsk-paper";
+import { canEditPaperSection, getPaperPhase, type PaperConfig, type QuestionPresentation } from "@/lib/hsk-paper";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
 import {
   createLocalAttemptState,
@@ -489,9 +489,9 @@ export function ExamEngine({
         router.refresh();
       } catch (error) {
         setSubmitError(
-          error instanceof Error
+          error instanceof Error && !/unexpected response|failed to fetch|fetch failed|server components render|server action/i.test(error.message)
             ? error.message
-            : "Could not submit exam. Your local backup is preserved—please retry.",
+            : "We couldn’t submit your exam. Your answers are kept on this device. Refresh the page, then try submitting again.",
         );
         isSubmittingRef.current = false;
         setIsSubmitting(false);
@@ -676,7 +676,7 @@ export function ExamEngine({
 
         {paperConfig && paperPhase ? <section className="mt-4 space-y-3 rounded-2xl border border-zinc-300 bg-white p-5">
           <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Answer transfer: check your listening answers" : paperPhase.phase === "WRITING" ? "Writing section" : paperPhase.phase === "READING" ? "Reading section" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
-          <p className="text-sm leading-6 text-zinc-600">Listening follows the original recording ({formatPaperTime(paperConfig.listeningSeconds)}), followed by {formatPaperTime(paperConfig.transferSeconds)} to check listening answers, {formatPaperTime(paperConfig.readingSeconds)} of reading{paperConfig.writingSeconds ? `, and ${formatPaperTime(paperConfig.writingSeconds)} of writing` : ""} ({formatPaperTime(paperDuration(paperConfig))} total). Sections unlock automatically; earlier answers lock when the next section begins.</p>
+          <p className="text-sm text-zinc-600">Sections advance automatically. Answers lock when each section ends.</p>
           {paperPhase.phase === "LISTENING" ? <PaperAudioPlayer src={paperConfig.audioUrl} startedAtMs={startedAtMs} listeningSeconds={paperConfig.listeningSeconds} /> : null}
         </section> : null}
 
@@ -779,7 +779,7 @@ export function ExamEngine({
               <p className="text-sm font-bold text-zinc-600">{currentQuestion.presentation.part}</p>
               {sourcePageImages.map((url, index) => <a href={url} target="_blank" rel="noopener noreferrer" className="block" key={url}>
                 <img src={url} alt={`Original ${paperConfig?.code ?? "HSK"} paper page ${index + 1} of ${sourcePageImages.length} for question ${currentQuestion.id}`} loading="lazy" decoding="async" className="w-full rounded-xl border border-zinc-100 object-contain" />
-                <span className="mt-2 inline-block text-xs font-semibold text-vermilion-700 underline">Open source page {url.match(/-page-(\d+)\.webp$/)?.[1]} to zoom</span>
+                <span className="mt-2 inline-block text-xs font-semibold text-vermilion-700 underline">Enlarge page {url.match(/-page-(\d+)\.webp$/)?.[1]} to zoom</span>
               </a>)}
               {currentQuestion.presentation.imageUrl && <img src={currentQuestion.presentation.imageUrl} alt={`Original paper question ${currentQuestion.id}, including printed pinyin`} className="max-h-[420px] w-auto max-w-full rounded-xl border border-zinc-100 object-contain" />}
             </div> : null}
@@ -800,7 +800,7 @@ export function ExamEngine({
                 {currentQuestion.presentation.responseMode === "TEXT_EXACT" ? "Enter the order of A, B, C" : "Write your answer in Chinese"}
               </label>
               <textarea id={`answer-${currentQuestion.id}`} className="min-h-24 w-full rounded-2xl border border-zinc-300 bg-white p-4 text-base text-ink focus:border-vermilion-500 focus:outline-none focus:ring-2 focus:ring-vermilion-200 disabled:opacity-60" maxLength={500} disabled={isEditingLocked || !questionAvailable(displayIndex)} value={typeof selectedAnswers[currentQuestion.id] === "string" ? selectedAnswers[currentQuestion.id] as string : ""} onChange={event => handleTextAnswer(currentQuestion.id, event.target.value)} />
-              {currentQuestion.presentation.responseMode === "TEXT_REVIEW" ? <p className="mt-2 text-xs text-zinc-600">Your response is saved for self-review against the source answer after submission.</p> : null}
+              {currentQuestion.presentation.responseMode === "TEXT_REVIEW" ? <p className="mt-2 text-xs text-zinc-600">Review your written response with the answer guide after submission.</p> : null}
             </div> : <div className={currentQuestion.presentation?.optionImages ? "mt-6 grid gap-3 sm:grid-cols-2" : "mt-6 space-y-3"}>
               {currentQuestion.options.map((option, optionIdx) => {
                 const isSelected = selectedAnswers[currentQuestion.id] === optionIdx;
