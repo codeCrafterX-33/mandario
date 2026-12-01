@@ -17,7 +17,7 @@ export default async function SignInPage({
     <main className="flex min-h-[80vh] items-center justify-center bg-paper px-4 py-12">
       <SignIn
         appearance={{
-          layout: {
+          options: {
             logoImageUrl: "/images/mandario/mandario-logo.svg",
             logoLinkUrl: "/",
           },
