@@ -11,7 +11,7 @@ Comprehensive Mandarin Chinese & HSK (1–6) exam preparation platform built wit
 
 ## Accounts and Access
 
-Clerk sign-up creates the learner account. The Clerk webhook syncs it to Mandario, and visiting Learning Access after sign-up also syncs the profile. Signing in is required to start exams and save progress. Administrators retain the existing membership and individual exam grant controls in **Admin → Users & Grants**. All signed-in learners receive full learning access by default, independently of these records. The Audit Logs page records changes.
+Clerk sign-up creates the learner account. The Clerk webhook syncs it to Mandario, and visiting the learner dashboard after sign-up also syncs the profile. Signing in is required to start exams and save progress. Administrators retain the existing membership and individual exam grant controls in **Admin → Users & Grants**. All signed-in learners receive full learning access by default, independently of these records. The Audit Logs page records changes.
 
 ## Local Development
 ```bash

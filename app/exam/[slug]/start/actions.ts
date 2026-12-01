@@ -16,7 +16,7 @@ export async function beginExam(slug: string) {
     include: { questions: { orderBy: [{ createdAt: "asc" }, { id: "asc" }], select: storedQuestionSelect } },
   });
   if (!exam) throw new Error("Exam not found");
-  if (!(await canAccessLearningLibrary(userId))) redirect("/profile/access");
+  if (!(await canAccessLearningLibrary(userId))) redirect("/profile");
   const active = await prismadb.examAttempt.findFirst({ where: { userId, examId: exam.id, status: "IN_PROGRESS" } });
   if (!active) {
     const paper = parsePaperConfig(exam.paperConfig);

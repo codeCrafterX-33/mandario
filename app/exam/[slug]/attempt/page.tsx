@@ -40,7 +40,7 @@ export default async function ExamAttemptPage({
   }
 
   if (!(await canAccessLearningLibrary(userId))) {
-    redirect("/profile/access");
+    redirect("/profile");
   }
 
   const attempt = await prismadb.examAttempt.findFirst({

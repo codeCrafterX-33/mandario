@@ -4,6 +4,8 @@
 
 :root {
   color-scheme: light;
+  --font-instrument: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-jetbrains-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
 body {

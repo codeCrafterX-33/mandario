@@ -94,7 +94,7 @@ export async function createMembershipCheckout(
 
   if (currentMembership) {
     if (planRank[databasePlans[planId]] <= planRank[currentMembership.plan]) {
-      redirect("/profile/access");
+      redirect("/profile");
     }
     if (
       currentMembership.plan === MembershipPlan.MONTHLY &&
@@ -104,10 +104,10 @@ export async function createMembershipCheckout(
         currentMembership.stripeSubscriptionId,
       );
       if (!getStripeSubscriptionPeriodEnd(sub)) {
-        redirect("/profile/access");
+        redirect("/profile");
       }
     } else if (!currentMembership.endsAt) {
-      redirect("/profile/access");
+      redirect("/profile");
     }
   }
 

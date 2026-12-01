@@ -1,12 +1,14 @@
 import path from "node:path";
 import { HSK2_PAPER_CODES, hsk2PaperSlug } from "@/lib/hsk2-paper-codes";
 import { HSK1_PAPER_CODES, hsk1PaperSlug } from "@/lib/hsk1-paper-codes";
+import { HSK34_PAPER_CODES, hsk34PaperSlug } from "@/lib/hsk34-paper-codes";
 
 // Explicitly registered papers only. Never expose source PDFs, transcripts, keys,
 // or a filesystem path supplied by the caller.
 const paperDirectories = new Map([
   ...HSK1_PAPER_CODES.map(code => [hsk1PaperSlug(code), code.toLowerCase()] as const),
   ...HSK2_PAPER_CODES.map(code => [hsk2PaperSlug(code), code.toLowerCase()] as const),
+  ...HSK34_PAPER_CODES.map(code => [hsk34PaperSlug(code), code.toLowerCase()] as const),
 ]);
 const allowedFile = /^(?:listening\.mp3|(?:listening|reading|writing)-page-[1-9]\d?\.webp|q(?:[1-9]|[1-5]\d|60)\.webp|l11-[0-5]\.webp|l16-[0-4]\.webp|r36-[0-5]\.webp)$/;
 

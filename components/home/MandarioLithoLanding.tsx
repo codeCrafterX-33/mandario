@@ -7,7 +7,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import { LithoParticleCanvas } from "@/components/litho/LithoParticleCanvas";
 import { useFitHeroTitle } from "@/components/litho/useFitHeroTitle";
-import "./litho.css";
 
 export function MandarioLithoLanding() {
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -319,9 +318,9 @@ export function MandarioLithoLanding() {
               </span>
               <span className="litho-member">
                 <span className="litho-who">
-                  <span>Learning Access</span>
-                  <span className="litho-role">Check Approval</span>
-                  <Link className="litho-in" href="/profile/access">
+                  <span>Your Dashboard</span>
+                  <span className="litho-role">Track Progress</span>
+                  <Link className="litho-in" href="/profile">
                     go
                   </Link>
                 </span>

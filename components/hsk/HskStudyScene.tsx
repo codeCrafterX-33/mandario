@@ -6,7 +6,7 @@ import { Pause, Play } from "lucide-react";
 export function HskStudyScene({ level = 2 }: { level?: 1 | 2 | 3 | 4 }) {
   const hasWideArt = level !== 2;
   const poster = level === 4 ? "/images/mandario/hsk-4-garden-poster.webp" : level === 3 ? "/images/mandario/hsk-3-library-poster.webp" : "/images/mandario/hsk-1-coffee-poster.webp";
-  const videoSrc = level === 1 ? "/videos/hsk-1-coffee-loop.mp4" : level === 3 ? "/videos/hsk-3-library-loop.mp4" : undefined;
+  const videoSrc = level === 1 ? "/videos/hsk-1-coffee-loop.mp4" : level === 3 ? "/videos/hsk-3-library-loop.mp4" : level === 4 ? "/videos/hsk-4-garden-loop.mp4" : undefined;
   const [paused, setPaused] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(true);
   const [videoFailed, setVideoFailed] = useState(false);

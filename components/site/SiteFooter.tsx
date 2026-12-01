@@ -26,8 +26,8 @@ export function SiteFooter() {
           <Link className="hover:text-vermilion-600" href="/vocabulary">
             Vocabulary
           </Link>
-          <Link className="hover:text-vermilion-600" href="/profile/access">
-            Learning Access
+          <Link className="hover:text-vermilion-600" href="/profile">
+            Your dashboard
           </Link>
         </div>
       </div>

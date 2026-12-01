@@ -11,14 +11,14 @@ export default async function SignInPage({
   if (!isClerkConfigured()) return <AuthUnavailable />;
 
   const { redirect_url } = await searchParams;
-  const fallbackRedirectUrl = getSafeAuthRedirect(redirect_url, "/profile/access");
+  const fallbackRedirectUrl = getSafeAuthRedirect(redirect_url, "/profile");
 
   return (
     <main className="flex min-h-[80vh] items-center justify-center bg-paper px-4 py-12">
       <SignIn
         appearance={{
-          layout: {
-            logoImageUrl: "/images/mandario/mandario-logo.svg",
+          options: {
+            logoImageUrl: "/images/mandario/mandario-logo.png",
             logoLinkUrl: "/",
           },
         }}

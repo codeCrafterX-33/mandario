@@ -29,9 +29,6 @@ export async function SiteHeader() {
           <Link className="transition hover:text-vermilion-600" href="/vocabulary">
             Vocabulary
           </Link>
-          <Link className="transition hover:text-vermilion-600" href="/profile/access">
-            Learning Access
-          </Link>
           {userId ? (
             <Link className="transition hover:text-vermilion-600" href="/profile">
               Profile

@@ -43,7 +43,7 @@ export default async function ExamStartPage({
   }
 
   if (!(await canAccessLearningLibrary(userId))) {
-    redirect("/profile/access");
+    redirect("/profile");
   }
 
   const existingAttempt = await prismadb.examAttempt.findFirst({
@@ -86,7 +86,7 @@ export default async function ExamStartPage({
         </p>
 
         {paperConfig ? <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-5 text-sm leading-6 text-gray-300">
-          <p className="font-bold">{formatPaperTime(paperDuration(paperConfig))} full paper</p>
+          <p className="font-bold">{formatPaperTime(paperDuration(paperConfig))} {/^hsk-[34]-/.test(exam.slug) && writingCount === 0 ? "listening and reading practice" : "full paper"}</p>
           <p>{listeningCount} listening questions in {formatPaperTime(paperConfig.listeningSeconds)}, {formatPaperTime(paperConfig.transferSeconds)} to check listening answers, then {readingCount} reading questions in {formatPaperTime(paperConfig.readingSeconds)}{writingCount && paperConfig.writingSeconds ? `, followed by ${writingCount} writing questions in ${formatPaperTime(paperConfig.writingSeconds)}` : ""}. Total time: {formatPaperTime(paperDuration(paperConfig))}.</p>
           <p className="mt-2">Use headphones. Press Play / retry timed audio as soon as the exam opens. Audio resumes at the current exam time; the clock continues during connection problems. Listening locks when reading starts. Printed pinyin is retained. Your result is a practice accuracy score, not an official scaled HSK score.</p>
         </div> : null}

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { ArrowUpRight, BookOpen, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, BookOpen } from "lucide-react";
 import { isCurrentUserAdmin } from "@/lib/admin-auth";
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
@@ -74,14 +74,12 @@ export default async function ProfilePage() {
               Welcome{user?.firstName ? `, ${user.firstName}` : " back"}.
             </h1>
           </div>
-          <Link className={linkClass} href="/profile/access"><ShieldCheck size={17} />{fullAccess ? "Full learning access" : "View learning access"}</Link>
         </header>
 
         <nav aria-label="Dashboard" className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-vermilion-600">
           <Link href="/profile/progress">Exam history</Link>
           <Link href="/profile/review">Review queue</Link>
           <Link href="/profile/settings">Account settings</Link>
-          <Link href="/profile/access">Learning access</Link>
           {isAdmin && <Link href="/admin">Admin dashboard</Link>}
         </nav>
 
@@ -112,7 +110,7 @@ export default async function ProfilePage() {
             <p className="mt-3 text-sm leading-6 text-zinc-600">
               {vocabulary === null ? "Full learning access includes flashcards, pronunciation, and recall quizzes." : `${vocabulary} word${vocabulary === 1 ? "" : "s"} at mastery level 5. Keep practicing to strengthen recall.`}
             </p>
-            <Link className={`mt-5 ${linkClass}`} href={fullAccess ? "/vocabulary" : "/profile/access"}>{fullAccess ? "Open vocabulary" : "Check access"}<ArrowUpRight size={16} /></Link>
+            <Link className={`mt-5 ${linkClass}`} href={fullAccess ? "/vocabulary" : "/profile"}>{fullAccess ? "Open vocabulary" : "Check access"}<ArrowUpRight size={16} /></Link>
           </div>
         </section>
 
@@ -163,7 +161,7 @@ export default async function ProfilePage() {
                         {" · "}{(attempt.submittedAt ?? attempt.updatedAt).toISOString().slice(0, 10)}
                       </p>
                     </div>
-                    <Link className={linkClass} href={!allowed ? "/profile/access" : completed ? `/results/${attempt.id}` : `/exam/${attempt.exam.slug}/attempt`}>
+                    <Link className={linkClass} href={!allowed ? "/profile" : completed ? `/results/${attempt.id}` : `/exam/${attempt.exam.slug}/attempt`}>
                       {!allowed ? "Check access" : completed ? "Review results" : expired ? "Finalize results" : "Resume"}<ArrowUpRight size={16} />
                     </Link>
                   </li>

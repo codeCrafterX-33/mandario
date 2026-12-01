@@ -14,7 +14,7 @@ export default async function VocabularyPage({ searchParams }: { searchParams: P
   const returnUrl = level ? `/vocabulary?level=${level}` : "/vocabulary";
   const userId = isClerkConfigured() ? await syncCurrentClerkUser() : null;
   if (!userId) redirect(`/sign-in?redirect_url=${encodeURIComponent(returnUrl)}`);
-  if (!(await canAccessLearningLibrary(userId))) redirect("/profile/access");
+  if (!(await canAccessLearningLibrary(userId))) redirect("/profile");
 
   const [items, progressRows] = await Promise.all([
     prismadb.vocabularyItem.findMany({

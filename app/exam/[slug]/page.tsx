@@ -87,7 +87,7 @@ export default async function ExamDetailPage({
                 className="inline-flex items-center gap-2 rounded-full bg-jade-600 px-7 py-3.5 text-base font-bold text-white transition hover:bg-jade-700"
                 href={`/results/${existingAttempt.id}`}
               >
-                View Results ({Number(existingAttempt.score)}%) <ArrowRight size={18} />
+                View Results{/^hsk-[34]-/.test(exam.slug) ? "" : ` (${Number(existingAttempt.score)}%)`} <ArrowRight size={18} />
               </Link>
             ) : hasAccess ? (
               <Link
@@ -99,7 +99,7 @@ export default async function ExamDetailPage({
             ) : (
               <Link
                 className="inline-flex items-center gap-2 rounded-full bg-vermilion-500 px-7 py-3.5 text-base font-bold text-white transition hover:bg-vermilion-600"
-                href={userId ? "/profile/access" : `/sign-in?redirect_url=/exam/${exam.slug}`}
+                href={userId ? "/profile" : `/sign-in?redirect_url=/exam/${exam.slug}`}
               >
                 {userId ? "Check learning access" : isFree ? "Sign in to start" : "Sign in for access"} <ArrowRight size={18} />
               </Link>

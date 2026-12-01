@@ -170,7 +170,6 @@ function HeaderView({
     { href: "/hsk-exams", label: "HSK Exams", icon: ClipboardList },
     { href: "/quizzes", label: "Quizzes", icon: ListChecks },
     { href: "/vocabulary", label: "Vocabulary", icon: Layers },
-    { href: "/profile/access", label: "Learning access", icon: ShieldCheck },
     ...(account ? [
       { href: "/profile", label: "Profile overview", icon: UserRound },
       { href: "/profile/progress", label: "Your progress", icon: BarChart3 },

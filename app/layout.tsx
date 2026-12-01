@@ -1,28 +1,10 @@
 import type { Metadata } from "next";
-import { Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import { ClerkProvider } from "@clerk/nextjs";
 import { SiteChrome } from "@/components/site/SiteChrome";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { isClerkConfigured } from "@/lib/env-flags";
 import "./globals.css";
-
-const instrumentSerif = Instrument_Serif({
-  display: "swap",
-  preload: false,
-  style: ["normal", "italic"],
-  subsets: ["latin"],
-  variable: "--font-instrument",
-  weight: "400",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  display: "swap",
-  preload: false,
-  subsets: ["latin"],
-  variable: "--font-jetbrains-mono",
-  weight: ["400", "500", "600"],
-});
 
 export const metadata: Metadata = {
   applicationName: "Mandario",
@@ -50,11 +32,7 @@ export default function RootLayout({
   );
 
   return (
-    <html
-      className={`${instrumentSerif.variable} ${jetbrainsMono.variable}`}
-      lang="en"
-      suppressHydrationWarning
-    >
+    <html lang="en" suppressHydrationWarning>
       {clerkEnabled ? <ClerkProvider>{shell}</ClerkProvider> : shell}
     </html>
   );

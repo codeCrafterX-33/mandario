@@ -50,7 +50,7 @@ export default async function ExamResultsPage({
   }
 
   if (!(await canAccessLearningLibrary(userId))) {
-    redirect("/profile/access");
+    redirect("/profile");
   }
 
   if (attempt.status === ExamAttemptStatus.IN_PROGRESS) {

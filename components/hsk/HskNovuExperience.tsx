@@ -1779,9 +1779,6 @@ export function HskNovuExperience({
           </div>
 
           <div className="novu-foot-col">
-            <Link href="/profile/access">
-              Learning Access <span>↗</span>
-            </Link>
             <Link href="/profile">
               Learner Profile <span>↗</span>
             </Link>
@@ -1800,8 +1797,8 @@ export function HskNovuExperience({
           <Link className="novu-legal-link" href="/hsk-exams">
             HSK EXAMS
           </Link>
-          <Link className="novu-legal-link" href="/profile/access">
-            LEARNING ACCESS
+          <Link className="novu-legal-link" href="/profile">
+            YOUR DASHBOARD
           </Link>
           <div aria-hidden="true" className="novu-dots">
             <i />
