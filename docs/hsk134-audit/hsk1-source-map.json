@@ -1,0 +1,1180 @@
+[
+  {
+    "code": "SAMPLE-HSK1",
+    "sourceFolder": "10000",
+    "questionPdf": "HSK10000.pdf",
+    "questionPdfSha256": "c1682447f514406cf4008601ca02f65601f49aa6eeb95b3cb5d0a0cb50d67c1e",
+    "answerPdf": "HSK10000.pdf",
+    "answerPdfSha256": "c1682447f514406cf4008601ca02f65601f49aa6eeb95b3cb5d0a0cb50d67c1e",
+    "audio": "level-1.wma",
+    "audioSha256": "691459e296b6a0e8dcb289345e2f7535d958a5784ea63e08e27219f107a619d3",
+    "audioDurationSeconds": 879.934,
+    "pageGroups": {
+      "1": [
+        7
+      ],
+      "6": [
+        8,
+        9
+      ],
+      "11": [
+        10
+      ],
+      "16": [
+        11
+      ],
+      "21": [
+        12
+      ],
+      "26": [
+        13
+      ],
+      "31": [
+        14
+      ],
+      "36": [
+        15
+      ]
+    },
+    "answers": "×√√××ACBCBDEBAFBCAAC×√√√×FCDBAEBCDAFBACE"
+  },
+  {
+    "code": "H10901",
+    "sourceFolder": "10901",
+    "questionPdf": "H10901.pdf",
+    "questionPdfSha256": "550263995e8882e75bca1ad90a3c8468226fbbe1139fbecd058a5fc1f9928e53",
+    "answerPdf": "H10901.pdf",
+    "answerPdfSha256": "550263995e8882e75bca1ad90a3c8468226fbbe1139fbecd058a5fc1f9928e53",
+    "audio": "H10901.mp3",
+    "audioSha256": "de8f27e7b7dd10d54b66962c9728171e80d4006bc700f1007b917c0f7726a240",
+    "audioDurationSeconds": 873.958,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√×××√AACACDBAEFBBCCB√√××√DFCABCDABEFBEAC"
+  },
+  {
+    "code": "H10902",
+    "sourceFolder": "10902",
+    "questionPdf": "H10902.pdf",
+    "questionPdfSha256": "f0a8e32b0126f759916251d901f5b0b2baaeb6c6d8855ed2c90bf04091cc78fe",
+    "answerPdf": "H10902.pdf",
+    "answerPdfSha256": "f0a8e32b0126f759916251d901f5b0b2baaeb6c6d8855ed2c90bf04091cc78fe",
+    "audio": "H10902.mp3",
+    "audioSha256": "5485c6f62ecc73d4a4a0175bad6bd2a49e83ee694e6eb623603189f2e779d4d5",
+    "audioDurationSeconds": 866.800417,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×××√√BACABEFDBACACCB×√×√√ABCDFCEBDABEAFC"
+  },
+  {
+    "code": "H11003",
+    "sourceFolder": "11003",
+    "questionPdf": "H11003.pdf",
+    "questionPdfSha256": "07ecc0db8ab30ab2abe159139e6473ad347f6190c9cd36f28a6174bd22e33a19",
+    "answerPdf": "H11003.pdf",
+    "answerPdfSha256": "07ecc0db8ab30ab2abe159139e6473ad347f6190c9cd36f28a6174bd22e33a19",
+    "audio": "H11003.mp3",
+    "audioSha256": "c5542008c165ed59f55f3a2a91f4452150d10401c5449db70c49344441396a70",
+    "audioDurationSeconds": 883.2,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×√√××CACBCEFABDACABB×√√√×BAFCDDCAEBEFCBA"
+  },
+  {
+    "code": "H11004",
+    "sourceFolder": "11004",
+    "questionPdf": "H11004.pdf",
+    "questionPdfSha256": "5b51bde9c9df652d7aa681313aee49dcda92aaa8e1b2f64682246c2a70bc6a07",
+    "answerPdf": "H11004.pdf",
+    "answerPdfSha256": "5b51bde9c9df652d7aa681313aee49dcda92aaa8e1b2f64682246c2a70bc6a07",
+    "audio": "H11004.mp3",
+    "audioSha256": "ee5eb84151d7bbfd74800609b3dff7a02785043354fa2c39fb7c61217a023767",
+    "audioDurationSeconds": 877.327792,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "××√√√ABCBBADBFECACCA√√×××DBACFBEDACBCFEA"
+  },
+  {
+    "code": "H11005",
+    "sourceFolder": "11005",
+    "questionPdf": "H11005.pdf",
+    "questionPdfSha256": "25caf242ea1454e06a088a35b98f63bf1a3427418212c952a487df97cb5a97d7",
+    "answerPdf": "H11005.pdf",
+    "answerPdfSha256": "25caf242ea1454e06a088a35b98f63bf1a3427418212c952a487df97cb5a97d7",
+    "audio": "H11005.mp3",
+    "audioSha256": "d42621d4632a145ebd0584cb8e47a6ca837cf5d787e6d8404484485e9230beee",
+    "audioDurationSeconds": 922.540417,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√√×××AABBCABDEFCBACC××√√√BAFCDDECBACFEBA"
+  },
+  {
+    "code": "H11006",
+    "sourceFolder": "11006",
+    "questionPdf": "H11006试题.pdf",
+    "questionPdfSha256": "65de4a6b4c8e291ac83296cce6c14263de46ff6fb885fbe2ae572f3a14b34c33",
+    "answerPdf": "H11006答案.pdf",
+    "answerPdfSha256": "2c5c37a278dc2f965dfcfab20ff2106a721e7be1c8ec7aae2956ff77dc308b8a",
+    "audio": "H11006.mp3",
+    "audioSha256": "3ae8925698e797832e35ddf4777793f2c6afbd8534f77538381adac008ef29b5",
+    "audioDurationSeconds": 902.556688,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "××√×√ACBCAEDAFBBABCC√×√√×DCBFADAEBCFCBEA"
+  },
+  {
+    "code": "H11007",
+    "sourceFolder": "11007",
+    "questionPdf": "H11007试题.pdf",
+    "questionPdfSha256": "68911f10d0596d10deb1b61aaef29ea954570cae6c045fc7f08e857984e0a521",
+    "answerPdf": "H11007答案.pdf",
+    "answerPdfSha256": "d3fcd9d888cd406fdbcef7d850400ac89b6ee9962df5e7691bc4bc12e9a6f5d9",
+    "audio": "H11007.mp3",
+    "audioSha256": "b3ee3567e51469fc0969d0b2e79194dc13a49086710eb146b4f38dae2a15bae4",
+    "audioDurationSeconds": 920.842438,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√××√×ACBABBFEADCCBCA√××√√FDACBAEDBCACFBE"
+  },
+  {
+    "code": "H11008",
+    "sourceFolder": "11008",
+    "questionPdf": "H11008试题.pdf",
+    "questionPdfSha256": "b7a6fb9d76d3a958397c871ab707da5b7ab95fcac54731f51c755bfc1d63a1cd",
+    "answerPdf": "H11008答案.pdf",
+    "answerPdfSha256": "aa89ff6eb895a671bb9393877a82a055134a184dd4caf659793509b7af4c1cce",
+    "audio": "HSK1 - H11008.mp3",
+    "audioSha256": "036308603bd8c4874c0ca5c7d82d3e167e69bdf7fb35d847939637e2e2f138dd",
+    "audioDurationSeconds": 906.924989,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×√×√√ACCABFEDBABCBAC√××√×CDBFAEBCDAECBFA"
+  },
+  {
+    "code": "H11009",
+    "sourceFolder": "11009",
+    "questionPdf": "H11009试题.pdf",
+    "questionPdfSha256": "033d48afaf1228b0d054a2af6e02ac2ee383c0896b301229663f5e39bbbf28dc",
+    "answerPdf": "H11009答案.pdf",
+    "answerPdfSha256": "3b43cfc54884f815659df9e6495cf752c93853adb3a6b38c2344550a9503523c",
+    "audio": "HSK1 - H11009.mp3",
+    "audioSha256": "7009027df216ad5b27c66c43ed4e4c476088f99f53edecaf8979a741c26e1008",
+    "audioDurationSeconds": 934.417415,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "××√×√ABACBABEDFCCABC√×√×√BFCADCEBDAFCBAE"
+  },
+  {
+    "code": "H11112",
+    "sourceFolder": "11112",
+    "questionPdf": "H11112试题.pdf",
+    "questionPdfSha256": "da97c4c7932ce4f16d80a32141d9eb98171bc3a7a68f9623499cd1e8692af7eb",
+    "answerPdf": "H11112答案.pdf",
+    "answerPdfSha256": "2d4384023ad66339e6daaaa0a2cc1e5036d14744c36aee59c5f2b1e903ef9350",
+    "audio": "HSK1 - H11112.mp3",
+    "audioSha256": "abb0680e126b15589a87e8108bc39f3870ffaf017c4626d73fdc93dc991c0478",
+    "audioDurationSeconds": 921.135601,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×√√×√BACBCABFDECBAAC√×××√BDACFEABCDBAFCE"
+  },
+  {
+    "code": "H11113",
+    "sourceFolder": "11113",
+    "questionPdf": "H11113试题.pdf",
+    "questionPdfSha256": "200cf5ade9d7997aa253dcc4206b8c9f9aa1ef79ab03942fddbf8aa9e63532d2",
+    "answerPdf": "H11113答案.pdf",
+    "answerPdfSha256": "c9626cf21fd05a8db8da60b2a0973e4e22981b18cc7d324ec8629abd4ab45537",
+    "audio": "HSK1 - H11113.mp3",
+    "audioSha256": "24e0b16c7f7ae091b5c06f4c0d09538fd37992b3ee1f61936bddc78f388d9718",
+    "audioDurationSeconds": 920.485442,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√××√√ACCBABDEFABACCB××√√×BDCFAEABCDECFBA"
+  },
+  {
+    "code": "H11220",
+    "sourceFolder": "11220",
+    "questionPdf": "H11220试题.pdf",
+    "questionPdfSha256": "1941d175c47236e211353567fab7076d278f87e26e901c6c8b4ba55419a0429c",
+    "answerPdf": "H11220答案.pdf",
+    "answerPdfSha256": "7b136c03c61d6b7a46a227ea531521dc289cc35e729b4eba9a696dcc3b2f846e",
+    "audio": "HSK1 - H11220.mp3",
+    "audioSha256": "e9c65994a47e976a317fadaad8f77c466f3c11b5dbe1a10637ce02feca44613d",
+    "audioDurationSeconds": 920.253243,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√×××√CBACBAFEDBCCAAB×√√×√DFACBEDBCAFEBCA"
+  },
+  {
+    "code": "H11221",
+    "sourceFolder": "11221",
+    "questionPdf": "H11221试题.pdf",
+    "questionPdfSha256": "d7c4f646ac9d327bbdc3e36ca7b72f5210c789c48e05cc19614f9e37f85ce515",
+    "answerPdf": "H11221答案.pdf",
+    "answerPdfSha256": "530cec0887f6d43dc6611b66c9fa09be6dcd2cc8e2ea16432ff3bc1fe7c5311a",
+    "audio": "HSK1 - H11221.mp3",
+    "audioSha256": "2775c6ab3dea70c63b995e3d1ffcc2084c11baf01c5d3f471c8faa397f9b7c46",
+    "audioDurationSeconds": 928.101587,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×√××√CCABCFBEDACBBAA×√√×√ADBFCDBCEABEFCA"
+  },
+  {
+    "code": "H11222",
+    "sourceFolder": "11222",
+    "questionPdf": "H11222试题.pdf",
+    "questionPdfSha256": "fd03e3768c812516511c78f8d7fc7adb09bf3b6fefb90892d111d2877cede769",
+    "answerPdf": "H11222答案.pdf",
+    "answerPdfSha256": "0e19935cd920baae2b8994d60446c23ed9b48101e4b0a8b445b00a89c66f5efa",
+    "audio": "HSK1 - H11222.mp3",
+    "audioSha256": "2775c6ab3dea70c63b995e3d1ffcc2084c11baf01c5d3f471c8faa397f9b7c46",
+    "audioDurationSeconds": 928.101587,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√×√×√CCBBCDFEABAACBA×√××√FDCBADABCEEBACF"
+  },
+  {
+    "code": "H11223",
+    "sourceFolder": "11223",
+    "questionPdf": "H11223试题.pdf",
+    "questionPdfSha256": "6038c8ebcb7a2c350ef5602e076d8894da77b003731f1c5302a76dbf3b331c75",
+    "answerPdf": "H11223答案.pdf",
+    "answerPdfSha256": "ab0b7850fdbe68fbfe2647c43e028bc5ef539cbbd4a3dfc4b74e6c960b7ebaf1",
+    "audio": "HSK1 - H11223.mp3",
+    "audioSha256": "02fc5e0caeb1534b8b336a97fa5e8da9b5bb13c86ac0a71c7786c2cc0627ee10",
+    "audioDurationSeconds": 909.525624,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×√×√×BACCCFDABEABACB√×√×√BFDCADEACBEFCBA"
+  },
+  {
+    "code": "H11329",
+    "sourceFolder": "11329",
+    "questionPdf": "H11329.pdf",
+    "questionPdfSha256": "5b119dffaef843f5367d344991b2f9569b7040ff333c53c1ad1724cfb3cc26a2",
+    "answerPdf": "H11329答案.pdf",
+    "answerPdfSha256": "bfc35b64bf91b0f12c7588e630416311b1060b10e8ccc625d2b15e911c211bef",
+    "audio": "H11329.wma",
+    "audioSha256": "e3ad82a3e2e50bf3f257baf52a4e93acefe57cd87d44b26fb47e9159f803b7f0",
+    "audioDurationSeconds": 903.162,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√×××√CBCABBEFADACBCA×√√√×DBFACCEBDAFEACB"
+  },
+  {
+    "code": "H11330",
+    "sourceFolder": "11330",
+    "questionPdf": "H11330.pdf",
+    "questionPdfSha256": "b4025071c993ee6a327fc24a2236b0451abde72970457f786713c694a7c9c6c5",
+    "answerPdf": "H11330答案.pdf",
+    "answerPdfSha256": "10fdf094dee25b621b995fa5d52f768972dabb2bb944b1f2c59eac981e64b274",
+    "audio": "H11330.wma",
+    "audioSha256": "92f289e9d19ad373e94a825347578d3038bf3e7fac0d908b83c134567c75aadd",
+    "audioDurationSeconds": 899.494,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×√√×√AABCCFBADEACBCB×√××√BDAFCEABCDEFCAB"
+  },
+  {
+    "code": "H11331",
+    "sourceFolder": "11331",
+    "questionPdf": "H11331.pdf",
+    "questionPdfSha256": "ea4278f6502c716b141741df99eff42a327ff9a99c6e2e4ded98df17d0cdfcb0",
+    "answerPdf": "H11331答案.pdf",
+    "answerPdfSha256": "26d84868c5d9af30e618c798b8c416f100481c399fb2726eefd54955c752d58b",
+    "audio": "H11331.wma",
+    "audioSha256": "c0ec68abf027b39a0f2c4a340b2b7a9717ee821e34349bdaf13590920b40bf60",
+    "audioDurationSeconds": 906.088,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×√√√×CABBCBEAFDCCABA××√√×BDFACDEABCECFBA"
+  },
+  {
+    "code": "H11332",
+    "sourceFolder": "11332",
+    "questionPdf": "H11332.pdf",
+    "questionPdfSha256": "9128607455208b871046c9ddf7788fdbee5ccb481f55a8ca7578543caaf9ed26",
+    "answerPdf": "H11332答案.pdf",
+    "answerPdfSha256": "3e3bc8947065cd04668731821e9feece3e7137bc3a9efd79c6d8eb04d2fec367",
+    "audio": "H11332.wma",
+    "audioSha256": "5f7721d0a6dfe626163efe56c72bfac5b97d9f15680f8b8f5e807610caf13617",
+    "audioDurationSeconds": 896.707,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√√××√CABCBAFDEBAABCC√√×××DBFACCBEDACAFBE"
+  },
+  {
+    "code": "H11334",
+    "sourceFolder": "11334",
+    "questionPdf": "H11334.pdf",
+    "questionPdfSha256": "6bc877bfe0b5169cfd01347a2b32941b71c1e7fb6f3ca435bd8d9047c8e6151a",
+    "answerPdf": "H11334_Loesungen.pdf",
+    "answerPdfSha256": "b394fad43854c8a6cd3e6525902340bd3eeee18ccdae660122819f220b494626",
+    "audio": "H11334.mp3",
+    "audioSha256": "979781c190c7e12c7402a2136a5103240826f923e913bf3a3a31fdd3bb7745e0",
+    "audioDurationSeconds": 894.487506,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√√×××BCACCDFBEAAACBB×√√√×CDAFBDECBAEBFCA"
+  },
+  {
+    "code": "H11335",
+    "sourceFolder": "11335",
+    "questionPdf": "H11335.pdf",
+    "questionPdfSha256": "6248f5b1b615c171c6072f8df06c7d8195500f43d26b3bf87882a12970d9bec5",
+    "answerPdf": "H11335_Loesungen.pdf",
+    "answerPdfSha256": "f880d0cbbaff400c5c451d96c48661571d8bb850b289d12714a27bfe88b83a0c",
+    "audio": "H11335.mp3",
+    "audioSha256": "3725b6ad227fe052ff63754e5c3a9dda7bb58295c191f1fd817e8308cd253cdd",
+    "audioDurationSeconds": 872.324943,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "××√√×CACCBBFAEDBACBA××√√√DACBFDABCEEABFC"
+  },
+  {
+    "code": "H11440",
+    "sourceFolder": "11440",
+    "questionPdf": "H11440.pdf",
+    "questionPdfSha256": "ae6d81c2643076393cf46b5f025d159c385f9b46b3dbec4490ee02dc32bc3fd9",
+    "answerPdf": "H11440卷答案.pdf",
+    "answerPdfSha256": "b0dcc6ee2a97f7657e2b71fadb2df73b80d7dfd1b2f77079bdc7ebda12bc8035",
+    "audio": "H11440.wav",
+    "audioSha256": "bc9f96030077103a93a2a7aafd8c59b04d02172fc4d2d3dc589091ad11cc73f0",
+    "audioDurationSeconds": 899.114308,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×××√√BACBCDEFBAAACCB√√××√DCFBAEBACDCFAEB"
+  },
+  {
+    "code": "H11555B",
+    "sourceFolder": "11555B",
+    "questionPdf": "H11555B试卷.pdf",
+    "questionPdfSha256": "a4daad45e38da08fb3f79e9d4189c79ba50fd62c5b2e95249d1957b3b32c4f61",
+    "answerPdf": "H11555B答案.pdf",
+    "answerPdfSha256": "7c710c6a0c691fa1ab01373ab24b42a4284eb0481337321b5f4df9e8358e9d75",
+    "audio": "H11555B.mp3",
+    "audioSha256": "676ce68feda92494c3029d7da1b86730db8ca6b4830102724799886679447d65",
+    "audioDurationSeconds": 908.225306,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "××√×√AACBBAEFDBACBBB√××√√BDFACADCEBAFBEC"
+  },
+  {
+    "code": "H11555C",
+    "sourceFolder": "11555C",
+    "questionPdf": "H11555C试卷.pdf",
+    "questionPdfSha256": "2f0f952ca51ef71ec7af48f1e2e84e9a20e00dd1f3c4de81968764ca7948f31d",
+    "answerPdf": "H11555C答案.pdf",
+    "answerPdfSha256": "c5c6679d3dd66938779e1dcfcc9f4aad551e6273cfade3901f0acf1f910459c5",
+    "audio": "H11555C.mp3",
+    "audioSha256": "1902ece76b398df3c691898dc9fa1ea4e2900ded6332b487e66f43e246d261a3",
+    "audioDurationSeconds": 896.339592,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×√√×√ABACCEADBFAAABB×√×√×CABDFCBADEEFBAC"
+  },
+  {
+    "code": "H11224",
+    "sourceFolder": "11224",
+    "questionPdf": "11224试题及答案.pdf",
+    "questionPdfSha256": "d7f11ffd18806a86bf49884d9435b31132e23c0f1ba179b0a8da7f5f073c679b",
+    "answerPdf": "11224试题及答案.pdf",
+    "answerPdfSha256": "d7f11ffd18806a86bf49884d9435b31132e23c0f1ba179b0a8da7f5f073c679b",
+    "answerKeyPage": 14,
+    "keyMethod": "Manually transcribed from rendered scanned answer page",
+    "audio": "H11224.mp3",
+    "audioSha256": "ab4dd70edd0f95c4a38f180e85d483d5ad1407ef29fc24f0e726c287c1f50609",
+    "audioDurationSeconds": 917.263991,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√×√××CACCBAEBDFABACB√×√×√FADCBEABCDACFBE"
+  },
+  {
+    "code": "H11225",
+    "sourceFolder": "11225",
+    "questionPdf": "11225试题及答案.pdf",
+    "questionPdfSha256": "d6521eb7be6580117f84774a8be36de9d59e589b3e02f514e29bd18023289bb7",
+    "answerPdf": "11225试题及答案.pdf",
+    "answerPdfSha256": "d6521eb7be6580117f84774a8be36de9d59e589b3e02f514e29bd18023289bb7",
+    "answerKeyPage": 14,
+    "keyMethod": "Manually transcribed from rendered scanned answer page",
+    "audio": "H11225.mp3",
+    "audioSha256": "be460f1c2be517c1064fc42622c28ab507c7896479cfa48282d0548567776ba6",
+    "audioDurationSeconds": 911.857007,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×××√√AACBCBEDAFBACBC×√×√√FCBDAEBACDEBAFC"
+  },
+  {
+    "code": "H11226",
+    "sourceFolder": "11226",
+    "questionPdf": "11226试题及答案.pdf",
+    "questionPdfSha256": "f56030d63c0d173c377d4770193ed383b3842dbe7a60c612d1b6aab6e17d5a5c",
+    "answerPdf": "11226试题及答案.pdf",
+    "answerPdfSha256": "f56030d63c0d173c377d4770193ed383b3842dbe7a60c612d1b6aab6e17d5a5c",
+    "answerKeyPage": 14,
+    "keyMethod": "Manually transcribed from rendered scanned answer page",
+    "audio": "H11226.mp3",
+    "audioSha256": "b8fa6987464d806f60bdaad7d5b0c009e8a3f224229aa85823a8485cd62dc746",
+    "audioDurationSeconds": 909.819002,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "×××√√ACCABDAEBFCBBCA√×√√×CABFDCDBAECEFAB"
+  },
+  {
+    "code": "H11333",
+    "sourceFolder": "11333",
+    "questionPdf": "H11333.pdf",
+    "questionPdfSha256": "54817743cf451229b9cc69449d71a93658ca6d8c00e21eb8d50a487a8b4c0bad",
+    "answerDoc": "H11333▌≡▌╕.doc",
+    "answerDocSha256": "dcae3a581c9930460d9df12162c63b5a7cba6ed67245703adef2db6f5e81f6ed",
+    "audio": "H11333.mp3",
+    "audioSha256": "bbc8cdee2f917b8b0a8d85c8473b65d90af69408e6eeba87d2788af99a511df1",
+    "audioDurationSeconds": 904.411429,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "××√×√ABCABADBFECCCAB××√√√ABDFCCBDAECEABF"
+  },
+  {
+    "code": "H11555D",
+    "sourceFolder": "11555D",
+    "questionDoc": "H11555D试卷.doc",
+    "questionDocSha256": "796c39cf1420516d628fa29f166abea22ac5adaba7c12fe890106c1782431b99",
+    "questionPages": "Original PDF pages 2-9, plus questions 9-10 restored from DOC page 4",
+    "answerPdf": "H11555D答案.pdf",
+    "answerPdfSha256": "8d3e4323e836556d3cc7824a55ea3cad9b46ca8c7e7cdb6d8b860ebca5af5a23",
+    "audio": "H11555D.mp3",
+    "audioSha256": "fb6e084588bf0de8ae6b4a201d3efb8220b1a9165de1b601bbf51c83575c6693",
+    "audioDurationSeconds": 935.209796,
+    "pageGroups": {
+      "1": [
+        2
+      ],
+      "6": [
+        3,
+        4
+      ],
+      "11": [
+        5
+      ],
+      "16": [
+        6
+      ],
+      "21": [
+        7
+      ],
+      "26": [
+        8
+      ],
+      "31": [
+        9
+      ],
+      "36": [
+        10
+      ]
+    },
+    "answers": "√×××√ACCAAADFBEAACCC√√××√DCAFBADEBCACFBE",
+    "questionPdf": "H11555D试卷.pdf"
+  }
+]

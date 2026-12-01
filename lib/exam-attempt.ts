@@ -1,10 +1,11 @@
 export type AttemptStatus = "IN_PROGRESS" | "SUBMITTED" | "AUTO_SUBMITTED";
+export type AttemptAnswer = number | string;
 
 export type DatabaseAttemptState = {
   id: string;
   currentQuestionIndex: number;
   progressRevision: number;
-  selectedAnswers: Record<number, number>;
+  selectedAnswers: Record<number, AttemptAnswer>;
   reviewQuestionIds: number[];
   expiresAt: string;
   status: AttemptStatus;
@@ -15,23 +16,26 @@ type AttemptStateInput = Omit<
   "id" | "expiresAt" | "progressRevision" | "status"
 >;
 
-function isAnswerRecord(value: unknown): value is Record<number, number> {
+export function isAttemptAnswer(value: unknown): value is AttemptAnswer {
+  return typeof value === "number"
+    ? Number.isInteger(value) && value >= 0 && value <= 5
+    : typeof value === "string" && value.length > 0 && value.length <= 500 && value.trim().length > 0;
+}
+
+function isAnswerRecord(value: unknown): value is Record<number, AttemptAnswer> {
   if (!value || typeof value !== "object" || Array.isArray(value)) {
     return false;
   }
 
-  return Object.entries(value).every(([questionId, answerIndex]) => {
+  return Object.entries(value).every(([questionId, answer]) => {
     return (
-      Number.isInteger(Number(questionId)) &&
-      typeof answerIndex === "number" &&
-      Number.isInteger(answerIndex) &&
-      answerIndex >= 0 &&
-      answerIndex <= 5
+      Number.isInteger(Number(questionId)) && Number(questionId) > 0 &&
+      isAttemptAnswer(answer)
     );
   });
 }
 
-export function getAttemptAnswers(value: unknown): Record<number, number> {
+export function getAttemptAnswers(value: unknown): Record<number, AttemptAnswer> {
   return isAnswerRecord(value) ? value : {};
 }
 

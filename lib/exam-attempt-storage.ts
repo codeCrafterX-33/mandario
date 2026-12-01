@@ -1,4 +1,4 @@
-import type { DatabaseAttemptState } from "@/lib/exam-attempt";
+import { isAttemptAnswer, type DatabaseAttemptState, type AttemptAnswer } from "@/lib/exam-attempt";
 
 export type LocalAttemptState = {
   version: 2;
@@ -6,7 +6,7 @@ export type LocalAttemptState = {
   expiresAt: string;
   baseRevision: number;
   currentQuestionIndex: number;
-  selectedAnswers: Record<number, number>;
+  selectedAnswers: Record<number, AttemptAnswer>;
   reviewQuestionIds: number[];
 };
 
@@ -41,10 +41,7 @@ export function parseLocalAttemptState(raw: string | null): LocalAttemptState | 
         ([id, answer]) =>
           Number.isInteger(Number(id)) &&
           Number(id) > 0 &&
-          typeof answer === "number" &&
-          Number.isInteger(answer) &&
-          answer >= 0 &&
-          answer <= 5,
+          isAttemptAnswer(answer),
       )
     ) {
       return null;

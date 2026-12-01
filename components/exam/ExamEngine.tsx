@@ -75,7 +75,7 @@ export function ExamEngine({
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(() =>
     Math.min(initialAttempt.currentQuestionIndex, Math.max(questions.length - 1, 0)),
   );
-  const [selectedAnswers, setSelectedAnswers] = useState<Record<number, number>>(
+  const [selectedAnswers, setSelectedAnswers] = useState<Record<number, number | string>>(
     initialAttempt.selectedAnswers,
   );
   const [reviewQuestionIds, setReviewQuestionIds] = useState<Set<number>>(
@@ -104,9 +104,58 @@ export function ExamEngine({
   const currentQuestion = questions[displayIndex];
   const sourcePageImages = currentQuestion?.presentation?.imageUrls ?? [];
   const sourcePageImage = sourcePageImages.length > 0;
-  const binarySourceQuestion = Boolean(currentQuestion?.presentation && (currentQuestion.presentation.number <= 10 || (currentQuestion.presentation.number >= 46 && currentQuestion.presentation.number <= 50)));
+  const binarySourceQuestion = Boolean(currentQuestion?.presentation && currentQuestion.options.length === 2);
   const goToQuestion = (index: number) => { if (questionAvailable(index)) setCurrentQuestionIndex(index); };
-  const paperSubmitLocked = Boolean(paperPhase && paperPhase.phase !== "READING");
+  const paperSubmitLocked = Boolean(paperPhase && paperPhase.phase !== (paperConfig?.writingSeconds ? "WRITING" : "READING"));
+
+  useEffect(() => {
+    // Prime only the nearby questions in the section the learner can currently open.
+    const now = Date.now();
+    const urls = new Set<string>();
+    for (let index = displayIndex; index < Math.min(displayIndex + 4, questions.length); index++) {
+      const question = questions[index];
+      if (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs, now)) continue;
+      const presentation = question.presentation;
+      if (presentation?.imageUrl) urls.add(presentation.imageUrl);
+      presentation?.imageUrls?.forEach(url => urls.add(url));
+      presentation?.optionImages?.forEach(url => urls.add(url));
+    }
+    const images = Array.from(urls, url => {
+      const image = new Image();
+      image.src = url;
+      return image;
+    });
+    return () => { images.forEach(image => { image.onload = null; image.onerror = null; }); };
+  }, [displayIndex, questions, paperConfig, startedAtMs, paperPhase?.phase]);
+
+  useEffect(() => {
+    const now = Date.now();
+    const urls = new Set<string>();
+    for (const question of questions) {
+      if (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs, now)) continue;
+      const presentation = question.presentation;
+      if (presentation?.imageUrl) urls.add(presentation.imageUrl);
+      presentation?.imageUrls?.forEach(url => urls.add(url));
+      presentation?.optionImages?.forEach(url => urls.add(url));
+    }
+
+    const pending = Array.from(urls);
+    let stopped = false;
+    let image: HTMLImageElement | null = null;
+    const loadNext = () => {
+      if (stopped || !pending.length) return;
+      image = new Image();
+      image.fetchPriority = "low";
+      image.onload = image.onerror = loadNext;
+      image.src = pending.shift()!;
+    };
+    const timer = window.setTimeout(loadNext, 1500);
+    return () => {
+      stopped = true;
+      window.clearTimeout(timer);
+      if (image) image.onload = image.onerror = null;
+    };
+  }, [questions, paperConfig, startedAtMs, paperPhase?.phase]);
 
   const attemptSnapshot = useMemo(
     () =>
@@ -166,6 +215,18 @@ export function ExamEngine({
     },
     [canEditNow, paperConfig, questions, startedAtMs],
   );
+
+  const handleTextAnswer = useCallback((questionId: number, value: string) => {
+    if (!canEditNow()) return;
+    const question = questions.find(q => q.id === questionId);
+    if (!question?.presentation?.responseMode || (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs))) return;
+    setSelectedAnswers(previous => {
+      const next = { ...previous };
+      if (value.trim()) next[questionId] = value;
+      else delete next[questionId];
+      return next;
+    });
+  }, [canEditNow, paperConfig, questions, startedAtMs]);
 
   const handleToggleReviewFlag = useCallback(
     (questionId: number) => {
@@ -614,8 +675,8 @@ export function ExamEngine({
         {resetError ? <p className="mt-3 rounded-xl border border-vermilion-200 bg-vermilion-50 px-4 py-3 text-sm text-vermilion-800" role="alert">{resetError}</p> : null}
 
         {paperConfig && paperPhase ? <section className="mt-4 space-y-3 rounded-2xl border border-zinc-300 bg-white p-5">
-          <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Answer transfer: check your listening answers" : paperPhase.phase === "READING" ? "Reading section" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
-          <p className="text-sm leading-6 text-zinc-600">Listening follows the original recording ({formatPaperTime(paperConfig.listeningSeconds)}), followed by {formatPaperTime(paperConfig.transferSeconds)} to check listening answers and {formatPaperTime(paperConfig.readingSeconds)} of reading ({formatPaperTime(paperDuration(paperConfig))} total). Sections unlock automatically; listening answers lock when reading begins.</p>
+          <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Answer transfer: check your listening answers" : paperPhase.phase === "WRITING" ? "Writing section" : paperPhase.phase === "READING" ? "Reading section" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
+          <p className="text-sm leading-6 text-zinc-600">Listening follows the original recording ({formatPaperTime(paperConfig.listeningSeconds)}), followed by {formatPaperTime(paperConfig.transferSeconds)} to check listening answers, {formatPaperTime(paperConfig.readingSeconds)} of reading{paperConfig.writingSeconds ? `, and ${formatPaperTime(paperConfig.writingSeconds)} of writing` : ""} ({formatPaperTime(paperDuration(paperConfig))} total). Sections unlock automatically; earlier answers lock when the next section begins.</p>
           {paperPhase.phase === "LISTENING" ? <PaperAudioPlayer src={paperConfig.audioUrl} startedAtMs={startedAtMs} listeningSeconds={paperConfig.listeningSeconds} /> : null}
         </section> : null}
 
@@ -717,7 +778,7 @@ export function ExamEngine({
             {currentQuestion.presentation ? <div className="mt-5 space-y-3">
               <p className="text-sm font-bold text-zinc-600">{currentQuestion.presentation.part}</p>
               {sourcePageImages.map((url, index) => <a href={url} target="_blank" rel="noopener noreferrer" className="block" key={url}>
-                <img src={url} alt={`Original HSK 2 paper page ${index + 1} of ${sourcePageImages.length} for question ${currentQuestion.id}`} loading="lazy" decoding="async" className="w-full rounded-xl border border-zinc-100 object-contain" />
+                <img src={url} alt={`Original ${paperConfig?.code ?? "HSK"} paper page ${index + 1} of ${sourcePageImages.length} for question ${currentQuestion.id}`} loading="lazy" decoding="async" className="w-full rounded-xl border border-zinc-100 object-contain" />
                 <span className="mt-2 inline-block text-xs font-semibold text-vermilion-700 underline">Open source page {url.match(/-page-(\d+)\.webp$/)?.[1]} to zoom</span>
               </a>)}
               {currentQuestion.presentation.imageUrl && <img src={currentQuestion.presentation.imageUrl} alt={`Original paper question ${currentQuestion.id}, including printed pinyin`} className="max-h-[420px] w-auto max-w-full rounded-xl border border-zinc-100 object-contain" />}
@@ -734,7 +795,13 @@ export function ExamEngine({
               ) : null}
             </div>
 
-            <div className={currentQuestion.presentation?.optionImages ? "mt-6 grid gap-3 sm:grid-cols-2" : "mt-6 space-y-3"}>
+            {currentQuestion.presentation?.responseMode ? <div className="mt-6">
+              <label className="mb-2 block text-sm font-bold text-ink" htmlFor={`answer-${currentQuestion.id}`}>
+                {currentQuestion.presentation.responseMode === "TEXT_EXACT" ? "Enter the order of A, B, C" : "Write your answer in Chinese"}
+              </label>
+              <textarea id={`answer-${currentQuestion.id}`} className="min-h-24 w-full rounded-2xl border border-zinc-300 bg-white p-4 text-base text-ink focus:border-vermilion-500 focus:outline-none focus:ring-2 focus:ring-vermilion-200 disabled:opacity-60" maxLength={500} disabled={isEditingLocked || !questionAvailable(displayIndex)} value={typeof selectedAnswers[currentQuestion.id] === "string" ? selectedAnswers[currentQuestion.id] as string : ""} onChange={event => handleTextAnswer(currentQuestion.id, event.target.value)} />
+              {currentQuestion.presentation.responseMode === "TEXT_REVIEW" ? <p className="mt-2 text-xs text-zinc-600">Your response is saved for self-review against the source answer after submission.</p> : null}
+            </div> : <div className={currentQuestion.presentation?.optionImages ? "mt-6 grid gap-3 sm:grid-cols-2" : "mt-6 space-y-3"}>
               {currentQuestion.options.map((option, optionIdx) => {
                 const isSelected = selectedAnswers[currentQuestion.id] === optionIdx;
                 return (
@@ -762,7 +829,7 @@ export function ExamEngine({
                   </button>
                 );
               })}
-            </div>
+            </div>}
 
             <div className="mt-8 flex items-center justify-between border-t border-zinc-100 pt-6">
               <button

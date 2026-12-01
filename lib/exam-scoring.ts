@@ -1,6 +1,7 @@
 import { QuestionSection } from "@/generated/prisma/enums";
 import type { QuestionPresentation } from "@/lib/hsk-paper";
 import type { ExamQuestion } from "@/lib/exam-questions";
+import type { AttemptAnswer } from "@/lib/exam-attempt";
 
 export type ScoredQuestion = {
   id: number;
@@ -12,10 +13,10 @@ export type ScoredQuestion = {
   audioUrl: string | null;
   options: string[];
   presentation?: QuestionPresentation | null;
-  selectedAnswer: number | null;
+  selectedAnswer: AttemptAnswer | null;
   correctAnswer: number;
   explanation: string;
-  status: "correct" | "incorrect" | "unanswered";
+  status: "correct" | "incorrect" | "unanswered" | "review";
 };
 
 export type SectionBreakdown = {
@@ -25,6 +26,7 @@ export type SectionBreakdown = {
   incorrect: number;
   unanswered: number;
   percentage: number;
+  reviewCount?: number;
 };
 
 export type ExamScore = {
@@ -34,6 +36,9 @@ export type ExamScore = {
   unansweredCount: number;
   percentage: number;
   passed: boolean;
+  objectiveCount: number;
+  reviewCount: number;
+  reviewAnsweredCount: number;
   sections: SectionBreakdown[];
   questions: ScoredQuestion[];
 };
@@ -42,16 +47,18 @@ const PASSING_PERCENTAGE = 60;
 
 export function scoreExamAttempt(
   examQuestions: ExamQuestion[],
-  selectedAnswers: Record<number, number>,
+  selectedAnswers: Record<number, AttemptAnswer>,
 ): ExamScore {
   const questions = examQuestions.map((question) => {
     const selectedAnswer = selectedAnswers[question.id] ?? null;
-    const status: ScoredQuestion["status"] =
-      selectedAnswer === null
-        ? "unanswered"
-        : selectedAnswer === question.correctAnswer
-          ? "correct"
-          : "incorrect";
+    const responseMode = question.presentation?.responseMode;
+    let status: ScoredQuestion["status"];
+    if (selectedAnswer === null) status = "unanswered";
+    else if (responseMode === "TEXT_REVIEW") status = "review";
+    else if (responseMode === "TEXT_EXACT") {
+      const expected = question.options[question.correctAnswer]?.trim().toUpperCase().replace(/\s+/g, "");
+      status = typeof selectedAnswer === "string" && selectedAnswer.trim().toUpperCase().replace(/\s+/g, "") === expected ? "correct" : "incorrect";
+    } else status = selectedAnswer === question.correctAnswer ? "correct" : "incorrect";
 
     return {
       ...question,
@@ -63,10 +70,13 @@ export function scoreExamAttempt(
   const correctCount = questions.filter((q) => q.status === "correct").length;
   const incorrectCount = questions.filter((q) => q.status === "incorrect").length;
   const unansweredCount = questions.filter((q) => q.status === "unanswered").length;
+  const reviewCount = questions.filter(q => q.presentation?.responseMode === "TEXT_REVIEW").length;
+  const reviewAnsweredCount = questions.filter(q => q.status === "review").length;
+  const objectiveCount = examQuestions.length - reviewCount;
   const percentage =
-    examQuestions.length === 0
+    objectiveCount === 0
       ? 0
-      : Number(((correctCount / examQuestions.length) * 100).toFixed(2));
+      : Number(((correctCount / objectiveCount) * 100).toFixed(2));
 
   const sectionOrder: QuestionSection[] = [
     QuestionSection.LISTENING,
@@ -83,13 +93,15 @@ export function scoreExamAttempt(
       const correct = items.filter((q) => q.status === "correct").length;
       const incorrect = items.filter((q) => q.status === "incorrect").length;
       const unanswered = items.filter((q) => q.status === "unanswered").length;
+      const review = items.filter(q => q.presentation?.responseMode === "TEXT_REVIEW").length;
       return {
         section,
         total: items.length,
         correct,
         incorrect,
         unanswered,
-        percentage: Number(((correct / items.length) * 100).toFixed(1)),
+        percentage: Number(((correct / (items.length - review || 1)) * 100).toFixed(1)),
+        ...(review ? { reviewCount: review } : {}),
       };
     })
     .filter((entry): entry is SectionBreakdown => entry !== null);
@@ -100,7 +112,10 @@ export function scoreExamAttempt(
     incorrectCount,
     unansweredCount,
     percentage,
-    passed: percentage >= PASSING_PERCENTAGE,
+    passed: reviewCount === 0 && percentage >= PASSING_PERCENTAGE,
+    objectiveCount,
+    reviewCount,
+    reviewAnsweredCount,
     sections,
     questions,
   };

@@ -1,0 +1,829 @@
+{
+  "code": "H11224",
+  "slug": "hsk-1-h11224",
+  "title": "HSK 1 · H11224 Full Paper",
+  "paperConfig": {
+    "code": "H11224",
+    "audioUrl": "/api/exam-media/hsk-1-h11224/listening.mp3",
+    "listeningSeconds": 923,
+    "transferSeconds": 180,
+    "readingSeconds": 1020
+  },
+  "questions": [
+    {
+      "id": "h11224-q01",
+      "section": "LISTENING",
+      "questionText": "Question 1: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H11224, scanned page 14).",
+      "presentation": {
+        "number": 1,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q02",
+      "section": "LISTENING",
+      "questionText": "Question 2: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H11224, scanned page 14).",
+      "presentation": {
+        "number": 2,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q03",
+      "section": "LISTENING",
+      "questionText": "Question 3: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H11224, scanned page 14).",
+      "presentation": {
+        "number": 3,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q04",
+      "section": "LISTENING",
+      "questionText": "Question 4: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H11224, scanned page 14).",
+      "presentation": {
+        "number": 4,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q05",
+      "section": "LISTENING",
+      "questionText": "Question 5: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H11224, scanned page 14).",
+      "presentation": {
+        "number": 5,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-2.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q06",
+      "section": "LISTENING",
+      "questionText": "Question 6: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H11224, scanned page 14).",
+      "presentation": {
+        "number": 6,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-3.webp",
+          "/api/exam-media/hsk-1-h11224/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q07",
+      "section": "LISTENING",
+      "questionText": "Question 7: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H11224, scanned page 14).",
+      "presentation": {
+        "number": 7,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-3.webp",
+          "/api/exam-media/hsk-1-h11224/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q08",
+      "section": "LISTENING",
+      "questionText": "Question 8: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H11224, scanned page 14).",
+      "presentation": {
+        "number": 8,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-3.webp",
+          "/api/exam-media/hsk-1-h11224/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q09",
+      "section": "LISTENING",
+      "questionText": "Question 9: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H11224, scanned page 14).",
+      "presentation": {
+        "number": 9,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-3.webp",
+          "/api/exam-media/hsk-1-h11224/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q10",
+      "section": "LISTENING",
+      "questionText": "Question 10: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H11224, scanned page 14).",
+      "presentation": {
+        "number": 10,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-3.webp",
+          "/api/exam-media/hsk-1-h11224/listening-page-4.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q11",
+      "section": "LISTENING",
+      "questionText": "Question 11: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H11224, scanned page 14).",
+      "presentation": {
+        "number": 11,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q12",
+      "section": "LISTENING",
+      "questionText": "Question 12: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (H11224, scanned page 14).",
+      "presentation": {
+        "number": 12,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q13",
+      "section": "LISTENING",
+      "questionText": "Question 13: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H11224, scanned page 14).",
+      "presentation": {
+        "number": 13,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q14",
+      "section": "LISTENING",
+      "questionText": "Question 14: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (H11224, scanned page 14).",
+      "presentation": {
+        "number": 14,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q15",
+      "section": "LISTENING",
+      "questionText": "Question 15: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (H11224, scanned page 14).",
+      "presentation": {
+        "number": 15,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-5.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q16",
+      "section": "LISTENING",
+      "questionText": "Question 16: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H11224, scanned page 14).",
+      "presentation": {
+        "number": 16,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q17",
+      "section": "LISTENING",
+      "questionText": "Question 17: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H11224, scanned page 14).",
+      "presentation": {
+        "number": 17,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q18",
+      "section": "LISTENING",
+      "questionText": "Question 18: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H11224, scanned page 14).",
+      "presentation": {
+        "number": 18,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q19",
+      "section": "LISTENING",
+      "questionText": "Question 19: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H11224, scanned page 14).",
+      "presentation": {
+        "number": 19,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q20",
+      "section": "LISTENING",
+      "questionText": "Question 20: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H11224, scanned page 14).",
+      "presentation": {
+        "number": 20,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/listening-page-6.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q21",
+      "section": "READING",
+      "questionText": "Question 21: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H11224, scanned page 14).",
+      "presentation": {
+        "number": 21,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q22",
+      "section": "READING",
+      "questionText": "Question 22: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H11224, scanned page 14).",
+      "presentation": {
+        "number": 22,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q23",
+      "section": "READING",
+      "questionText": "Question 23: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H11224, scanned page 14).",
+      "presentation": {
+        "number": 23,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q24",
+      "section": "READING",
+      "questionText": "Question 24: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (H11224, scanned page 14).",
+      "presentation": {
+        "number": 24,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q25",
+      "section": "READING",
+      "questionText": "Question 25: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (H11224, scanned page 14).",
+      "presentation": {
+        "number": 25,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q26",
+      "section": "READING",
+      "questionText": "Question 26: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (H11224, scanned page 14).",
+      "presentation": {
+        "number": 26,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-8.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q27",
+      "section": "READING",
+      "questionText": "Question 27: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H11224, scanned page 14).",
+      "presentation": {
+        "number": 27,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-8.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q28",
+      "section": "READING",
+      "questionText": "Question 28: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (H11224, scanned page 14).",
+      "presentation": {
+        "number": 28,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-8.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q29",
+      "section": "READING",
+      "questionText": "Question 29: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H11224, scanned page 14).",
+      "presentation": {
+        "number": 29,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-8.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q30",
+      "section": "READING",
+      "questionText": "Question 30: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H11224, scanned page 14).",
+      "presentation": {
+        "number": 30,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-8.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q31",
+      "section": "READING",
+      "questionText": "Question 31: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (H11224, scanned page 14).",
+      "presentation": {
+        "number": 31,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q32",
+      "section": "READING",
+      "questionText": "Question 32: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H11224, scanned page 14).",
+      "presentation": {
+        "number": 32,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q33",
+      "section": "READING",
+      "questionText": "Question 33: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H11224, scanned page 14).",
+      "presentation": {
+        "number": 33,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q34",
+      "section": "READING",
+      "questionText": "Question 34: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H11224, scanned page 14).",
+      "presentation": {
+        "number": 34,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q35",
+      "section": "READING",
+      "questionText": "Question 35: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (H11224, scanned page 14).",
+      "presentation": {
+        "number": 35,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q36",
+      "section": "READING",
+      "questionText": "Question 36: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (H11224, scanned page 14).",
+      "presentation": {
+        "number": 36,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q37",
+      "section": "READING",
+      "questionText": "Question 37: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (H11224, scanned page 14).",
+      "presentation": {
+        "number": 37,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q38",
+      "section": "READING",
+      "questionText": "Question 38: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (H11224, scanned page 14).",
+      "presentation": {
+        "number": 38,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q39",
+      "section": "READING",
+      "questionText": "Question 39: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (H11224, scanned page 14).",
+      "presentation": {
+        "number": 39,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "h11224-q40",
+      "section": "READING",
+      "questionText": "Question 40: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (H11224, scanned page 14).",
+      "presentation": {
+        "number": 40,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-h11224/reading-page-10.webp"
+        ]
+      }
+    }
+  ]
+}

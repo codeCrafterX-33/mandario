@@ -8,6 +8,8 @@ type ResultsSummaryProps = {
   incorrectCount: number;
   unansweredCount: number;
   sections: SectionBreakdown[];
+  objectiveCount?: number;
+  reviewCount?: number;
 };
 
 export function ResultsSummary({
@@ -18,17 +20,19 @@ export function ResultsSummary({
   sections,
   totalQuestions,
   unansweredCount,
+  objectiveCount,
+  reviewCount = 0,
 }: ResultsSummaryProps) {
   return (
     <section className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="text-xs font-bold uppercase tracking-widest text-zinc-500">
-            Overall Score
+            {reviewCount ? "Automatically Graded Accuracy" : "Overall Score"}
           </p>
           <div className="mt-2 flex items-baseline gap-3">
             <span className="text-5xl font-black text-ink">{percentage.toFixed(0)}%</span>
-            <span
+            {reviewCount ? <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">Writing for self-review</span> : <span
               className={`rounded-full px-3 py-1 text-xs font-bold ${
                 isPassed
                   ? "bg-jade-100 text-jade-700"
@@ -36,7 +40,7 @@ export function ResultsSummary({
               }`}
             >
               {isPassed ? "Passed (≥ 60%)" : "Needs Review (< 60%)"}
-            </span>
+            </span>}
           </div>
         </div>
 
@@ -45,6 +49,8 @@ export function ResultsSummary({
             <p className="text-xs text-zinc-500">Total</p>
             <p className="text-lg font-black text-ink">{totalQuestions}</p>
           </div>
+          {reviewCount ? <div><p className="text-xs text-zinc-500">Auto graded</p><p className="text-lg font-black text-ink">{objectiveCount}</p></div> : null}
+          {reviewCount ? <div><p className="text-xs text-amber-700">Writing review</p><p className="text-lg font-black text-amber-800">{reviewCount}</p></div> : null}
           <div>
             <p className="text-xs text-jade-600">Correct</p>
             <p className="text-lg font-black text-jade-700">{correctCount}</p>
@@ -72,10 +78,8 @@ export function ResultsSummary({
                 key={section.section}
               >
                 <p className="text-xs font-bold text-vermilion-700">{section.section}</p>
-                <p className="mt-1 text-2xl font-black text-ink">{section.percentage}%</p>
-                <p className="mt-1 text-xs text-zinc-600">
-                  {section.correct} / {section.total} correct
-                </p>
+                <p className="mt-1 text-2xl font-black text-ink">{section.reviewCount === section.total ? "Self-review" : `${section.percentage}%`}</p>
+                <p className="mt-1 text-xs text-zinc-600">{section.reviewCount === section.total ? `${section.total} written responses` : `${section.correct} / ${section.total - (section.reviewCount ?? 0)} auto graded correct`}</p>
               </div>
             ))}
           </div>

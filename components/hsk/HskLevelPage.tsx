@@ -1,3 +1,4 @@
+import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
 import { ExamType } from "@/generated/prisma/enums";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -6,6 +7,7 @@ import { isDatabaseConfigured } from "@/lib/env-flags";
 import { previewCategories } from "@/lib/preview-data";
 import type { HskExamSummary } from "./HskNovuExperience";
 import { HskStudyScene } from "./HskStudyScene";
+import { HskExamCatalog } from "./HskExamCatalog";
 import { HskExamDeckCard } from "./HskExamDeckCard";
 import "./hsk-novu.css";
 import "./hsk-level-page.css";
@@ -37,18 +39,21 @@ export async function HskLevelPage({ level }: { level: number }) {
       {!hasStudyScene ? <p>Choose your next exam.<br />Practice with a timer, save your progress, and review your results.</p> : null}
     </header>
 
+    <div className={`hsk-level-catalog hsk-level-catalog-painted hsk-level-catalog-${level}`}>
+      <div className="hsk-level-catalog-painting" aria-hidden="true" />
     <section aria-labelledby="level-exams-title" className="hsk-level-directory">
       <div className="hsk-level-directory-head"><h2 id="level-exams-title">Full HSK exams <span>({fullExams.length})</span></h2></div>
-      {fullExams.length ? <div className="novu-exam-grid">{fullExams.map(exam => <HskExamDeckCard key={exam.id} exam={{ ...exam, price: Number(exam.price) }} />)}</div> : <div className="hsk-level-empty"><span>MORE TO COME</span><h3>No full HSK {level} papers published yet.</h3><p>Explore another level to find available practice.</p><Link href="/hsk-exams#partners">Explore levels <ArrowRight size={16} /></Link></div>}
+      {fullExams.length ? <HskExamCatalog key={level} exams={fullExams.map(exam => ({ ...exam, price: Number(exam.price) }))} /> : <div className="hsk-level-empty"><span>MORE TO COME</span><h3>No full HSK {level} papers published yet.</h3><p>Explore another level to find available practice.</p><Link href="/hsk-exams#partners">Explore levels <ArrowRight size={16} /></Link></div>}
     </section>
     <section className="hsk-level-directory" aria-labelledby="level-quizzes-title">
       <div className="hsk-level-directory-head"><h2 id="level-quizzes-title">Skill quizzes <span>({quizzes.length})</span></h2></div>
-      {quizzes.length ? <div className="novu-exam-grid">{quizzes.map(quiz => <HskExamDeckCard key={quiz.id} kind="quiz" exam={{ ...quiz, price: Number(quiz.price) }} />)}</div> : <p className="text-sm text-zinc-600">No HSK {level} skill quizzes published yet.</p>}
+      {quizzes.length ? <div className="novu-exam-grid">{quizzes.map(quiz => <HskExamDeckCard key={quiz.id} kind="quiz" paper exam={{ ...quiz, price: Number(quiz.price) }} />)}</div> : <p className="text-sm text-zinc-600">No HSK {level} skill quizzes published yet.</p>}
     </section>
     <section className="hsk-level-directory" aria-labelledby="level-flashcards-title">
       <div className="hsk-level-directory-head"><h2 id="level-flashcards-title">Flashcards</h2></div>
-      <Link className="hsk-level-flashcard" href={`/vocabulary?level=${level}`}><div><span>HSK {level} / VOCABULARY</span><h3>Build your word memory.</h3><p>Hanzi, pinyin, pronunciation and recall practice for this level.</p></div><span>Study flashcards <ArrowRight size={18} /></span></Link>
+      <GlowingExamCard><Link className="hsk-level-flashcard hsk-level-flashcard-glowing" href={`/vocabulary?level=${level}`}><div><span>HSK {level} / VOCABULARY</span><h3>Build your word memory.</h3><p>Hanzi, pinyin, pronunciation and recall practice for this level.</p></div><span>Study flashcards <ArrowRight size={18} /></span></Link></GlowingExamCard>
     </section>
+    </div>
     <footer className="hsk-level-footer"><Link href="/hsk-exams#partners">MANDARIO / HSK EXAM STUDIO</Link><Link href="/profile">Your exam progress <ArrowRight size={16} /></Link></footer>
   </main>;
 }

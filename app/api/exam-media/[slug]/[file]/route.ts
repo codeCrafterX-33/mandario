@@ -38,7 +38,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
   try { await handle.read(bytes, 0, bytes.length, start); } finally { await handle.close(); }
   return new Response(bytes, { status: range ? 206 : 200, headers: {
     "Content-Type": file.endsWith(".mp3") ? "audio/mpeg" : "image/webp", "Content-Length": String(bytes.length),
-    "Accept-Ranges": "bytes", "Cache-Control": "private, no-store", "X-Content-Type-Options": "nosniff",
+    "Accept-Ranges": "bytes", "Cache-Control": file.endsWith(".webp") ? "private, max-age=120" : "private, no-store", "X-Content-Type-Options": "nosniff",
     ...(range ? { "Content-Range": `bytes ${start}-${end}/${info.size}` } : {}),
   } });
 }

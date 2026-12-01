@@ -7,7 +7,7 @@ export type SubmissionSummary = {
 
 export function getSubmissionSummary(
   totalQuestions: number,
-  selectedAnswers: Record<number, number>,
+  selectedAnswers: Record<number, number | string>,
 ): SubmissionSummary {
   const answeredCount = Object.keys(selectedAnswers).length;
   const unansweredCount = Math.max(totalQuestions - answeredCount, 0);

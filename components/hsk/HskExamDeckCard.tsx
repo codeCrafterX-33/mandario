@@ -53,7 +53,7 @@ function ExamIcon({ exam }: { exam: HskExamSummary }) {
   return <Sparkles size={15} />;
 }
 
-export function HskExamDeckCard({ exam, kind = "exam" }: { exam: HskExamSummary; kind?: "exam" | "quiz" }) {
+export function HskExamDeckCard({ exam, kind = "exam", paper = false }: { exam: HskExamSummary; kind?: "exam" | "quiz"; paper?: boolean }) {
   const cardRef = useRef<HTMLAnchorElement | null>(null);
   const theme = themeForExam(exam);
   const isFree = exam.price === 0;
@@ -92,22 +92,23 @@ export function HskExamDeckCard({ exam, kind = "exam" }: { exam: HskExamSummary;
 
   return (
     <Link
-      className="exam-deck-card"
+      className={`exam-deck-card${paper ? " exam-deck-paper" : ""}`}
       href={`/exam/${exam.slug}`}
       onMouseLeave={handleMouseLeave}
       onMouseMove={handleMouseMove}
       ref={cardRef}
-      style={{
+      style={paper ? undefined : {
         backgroundImage: theme.bg,
         borderColor: "rgba(255, 255, 255, 0.14)",
       }}
     >
       <span aria-hidden="true" className="exam-deck-sheen" />
+      {paper ? <span aria-hidden="true" className="exam-deck-paper-seal">汉</span> : null}
 
       <div className="exam-deck-top">
         <span
           className="exam-deck-meta-pill"
-          style={{
+          style={paper ? undefined : {
             borderColor: `${theme.accent}55`,
             color: theme.accent,
           }}
@@ -118,10 +119,7 @@ export function HskExamDeckCard({ exam, kind = "exam" }: { exam: HskExamSummary;
 
         <div className="exam-deck-top-right">
           {isFree ? (
-            <span
-              className="exam-deck-access-pill is-free"
-              style={{ backgroundColor: theme.accent }}
-            >
+            <span className="exam-deck-access-pill is-free" style={paper ? undefined : { backgroundColor: theme.accent }}>
               Free
             </span>
           ) : (

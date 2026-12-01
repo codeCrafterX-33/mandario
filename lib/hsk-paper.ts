@@ -1,8 +1,8 @@
 import { QuestionSection } from "@/generated/prisma/enums";
 
-export type PaperConfig = { code: string; audioUrl: string; listeningSeconds: number; transferSeconds: number; readingSeconds: number };
+export type PaperConfig = { code: string; audioUrl: string; listeningSeconds: number; transferSeconds: number; readingSeconds: number; writingSeconds?: number };
 export type RubySegment = { text: string; pinyin?: string };
-export type QuestionPresentation = { number: number; part: string; imageUrl?: string; imageUrls?: string[]; optionImages?: string[]; optionPinyin?: string[]; body?: RubySegment[]; statement?: RubySegment[]; optionRuby?: RubySegment[][] };
+export type QuestionPresentation = { number: number; part: string; imageUrl?: string; imageUrls?: string[]; optionImages?: string[]; optionPinyin?: string[]; body?: RubySegment[]; statement?: RubySegment[]; optionRuby?: RubySegment[][]; responseMode?: "TEXT_EXACT" | "TEXT_REVIEW" };
 export const ONE_HOUR_PAPER_SECONDS = 60 * 60;
 
 export function parsePaperConfig(value: unknown): PaperConfig | null {
@@ -10,6 +10,7 @@ export function parsePaperConfig(value: unknown): PaperConfig | null {
   const v = value as Record<string, unknown>;
   if (typeof v.code !== "string" || typeof v.audioUrl !== "string" || !v.audioUrl.startsWith("/api/exam-media/")) return null;
   if (![v.listeningSeconds, v.transferSeconds, v.readingSeconds].every(n => typeof n === "number" && Number.isInteger(n) && n > 0 && n <= 7200)) return null;
+  if (v.writingSeconds !== undefined && (typeof v.writingSeconds !== "number" || !Number.isInteger(v.writingSeconds) || v.writingSeconds <= 0 || v.writingSeconds > 7200)) return null;
   return v as PaperConfig;
 }
 export function parseQuestionPresentation(value: unknown): QuestionPresentation | null {
@@ -25,9 +26,10 @@ export function parseQuestionPresentation(value: unknown): QuestionPresentation 
   if (v.body !== undefined && !validRuby(v.body)) return null;
   if (v.statement !== undefined && !validRuby(v.statement)) return null;
   if (v.optionRuby !== undefined && (!Array.isArray(v.optionRuby) || !v.optionRuby.every(validRuby))) return null;
+  if (v.responseMode !== undefined && v.responseMode !== "TEXT_EXACT" && v.responseMode !== "TEXT_REVIEW") return null;
   return v as QuestionPresentation;
 }
-export function paperDuration(config: PaperConfig) { return config.listeningSeconds + config.transferSeconds + config.readingSeconds; }
+export function paperDuration(config: PaperConfig) { return config.listeningSeconds + config.transferSeconds + config.readingSeconds + (config.writingSeconds ?? 0); }
 export function withOneHourPaperDuration(config: PaperConfig): PaperConfig {
   const readingSeconds = ONE_HOUR_PAPER_SECONDS - config.listeningSeconds - config.transferSeconds;
   if (readingSeconds <= 0) throw new Error("Listening and transfer phases must fit within the one-hour paper timer");
@@ -44,14 +46,16 @@ export function getPaperPhase(config: PaperConfig, startedAtMs: number, nowMs = 
   const elapsed = Math.max(0, Math.floor((nowMs - startedAtMs) / 1000));
   const listeningEnd = config.listeningSeconds;
   const readingStart = listeningEnd + config.transferSeconds;
-  const end = readingStart + config.readingSeconds;
-  const phase = elapsed < listeningEnd ? "LISTENING" : elapsed < readingStart ? "TRANSFER" : elapsed < end ? "READING" : "FINISHED";
-  const secondsLeft = Math.max(0, (phase === "LISTENING" ? listeningEnd : phase === "TRANSFER" ? readingStart : end) - elapsed);
+  const writingStart = readingStart + config.readingSeconds;
+  const end = writingStart + (config.writingSeconds ?? 0);
+  const phase = elapsed < listeningEnd ? "LISTENING" : elapsed < readingStart ? "TRANSFER" : elapsed < writingStart ? "READING" : elapsed < end ? "WRITING" : "FINISHED";
+  const secondsLeft = Math.max(0, (phase === "LISTENING" ? listeningEnd : phase === "TRANSFER" ? readingStart : phase === "READING" ? writingStart : end) - elapsed);
   return { phase, secondsLeft, elapsed };
 }
 export function canEditPaperSection(section: QuestionSection, config: PaperConfig, startedAtMs: number, nowMs = Date.now()) {
   const { phase } = getPaperPhase(config, startedAtMs, nowMs);
-  return section === QuestionSection.LISTENING ? phase === "LISTENING" || phase === "TRANSFER" : section === QuestionSection.READING && phase === "READING";
+  return section === QuestionSection.LISTENING ? phase === "LISTENING" || phase === "TRANSFER" :
+    section === QuestionSection.READING ? phase === "READING" : section === QuestionSection.WRITING && phase === "WRITING";
 }
 export function snapshotPaperConfig(snapshot: unknown) {
   return snapshot && typeof snapshot === "object" && !Array.isArray(snapshot) ? parsePaperConfig((snapshot as Record<string, unknown>).paper) : null;

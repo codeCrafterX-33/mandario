@@ -34,6 +34,7 @@ export default async function ExamStartPage({
       questionCount: true,
       hskLevel: true,
       subjects: true,
+      questions: { select: { section: true } },
     },
   });
 
@@ -58,6 +59,9 @@ export default async function ExamStartPage({
   }
 
   const paperConfig = parsePaperConfig(exam.paperConfig);
+  const listeningCount = exam.questions.filter(question => question.section === "LISTENING").length;
+  const readingCount = exam.questions.filter(question => question.section === "READING").length;
+  const writingCount = exam.questions.filter(question => question.section === "WRITING").length;
 
   return (
     <main className="exam-start-page relative isolate min-h-screen overflow-hidden bg-paper px-5 py-16 sm:px-8">
@@ -82,8 +86,8 @@ export default async function ExamStartPage({
         </p>
 
         {paperConfig ? <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-5 text-sm leading-6 text-gray-300">
-          <p className="font-bold">60-minute full paper</p>
-          <p>35 listening questions in {formatPaperTime(paperConfig.listeningSeconds)}, {formatPaperTime(paperConfig.transferSeconds)} to check listening answers, then 25 reading questions in {formatPaperTime(paperConfig.readingSeconds)}. Total time: {formatPaperTime(paperDuration(paperConfig))}.</p>
+          <p className="font-bold">{formatPaperTime(paperDuration(paperConfig))} full paper</p>
+          <p>{listeningCount} listening questions in {formatPaperTime(paperConfig.listeningSeconds)}, {formatPaperTime(paperConfig.transferSeconds)} to check listening answers, then {readingCount} reading questions in {formatPaperTime(paperConfig.readingSeconds)}{writingCount && paperConfig.writingSeconds ? `, followed by ${writingCount} writing questions in ${formatPaperTime(paperConfig.writingSeconds)}` : ""}. Total time: {formatPaperTime(paperDuration(paperConfig))}.</p>
           <p className="mt-2">Use headphones. Press Play / retry timed audio as soon as the exam opens. Audio resumes at the current exam time; the clock continues during connection problems. Listening locks when reading starts. Printed pinyin is retained. Your result is a practice accuracy score, not an official scaled HSK score.</p>
         </div> : null}
         <div className="mt-8 flex flex-wrap items-center gap-4">

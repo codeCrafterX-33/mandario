@@ -84,7 +84,7 @@ export default async function ExamResultsPage({
           </h1>
         </header>
 
-        {snapshotPaperConfig(attempt.questionSnapshot) ? <p className="mt-5 rounded-xl bg-white p-4 text-sm text-zinc-600">Practice accuracy: this percentage counts correct answers out of 60, with listening and reading breakdowns below. It is not an official scaled HSK certificate score.</p> : null}
+        {snapshotPaperConfig(attempt.questionSnapshot) ? <p className="mt-5 rounded-xl bg-white p-4 text-sm text-zinc-600">{review.reviewCount ? `Practice accuracy covers ${review.objectiveCount} automatically graded questions. The ${review.reviewCount} writing responses are saved for self-review against source answers and are excluded from this percentage; it is not a full-paper pass or fail result.` : `Practice accuracy counts correct answers out of ${questions.length}.`} This is not an official scaled HSK certificate score.</p> : null}
         <div className="mt-8">
           <ResultsSummary
             correctCount={attempt.correctCount}
@@ -94,6 +94,8 @@ export default async function ExamResultsPage({
             sections={review.sections}
             totalQuestions={questions.length}
             unansweredCount={review.unansweredCount}
+            objectiveCount={review.objectiveCount}
+            reviewCount={review.reviewCount}
           />
         </div>
 

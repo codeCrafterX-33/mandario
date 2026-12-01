@@ -1,0 +1,829 @@
+{
+  "code": "SAMPLE-HSK1",
+  "slug": "hsk-1-sample-hsk1",
+  "title": "HSK 1 · Official Sample Full Paper",
+  "paperConfig": {
+    "code": "SAMPLE-HSK1",
+    "audioUrl": "/api/exam-media/hsk-1-sample-hsk1/listening.mp3",
+    "listeningSeconds": 885,
+    "transferSeconds": 180,
+    "readingSeconds": 1020
+  },
+  "questions": [
+    {
+      "id": "sample-hsk1-q01",
+      "section": "LISTENING",
+      "questionText": "Question 1: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (official HSK 1 sample).",
+      "presentation": {
+        "number": 1,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q02",
+      "section": "LISTENING",
+      "questionText": "Question 2: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (official HSK 1 sample).",
+      "presentation": {
+        "number": 2,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q03",
+      "section": "LISTENING",
+      "questionText": "Question 3: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (official HSK 1 sample).",
+      "presentation": {
+        "number": 3,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q04",
+      "section": "LISTENING",
+      "questionText": "Question 4: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (official HSK 1 sample).",
+      "presentation": {
+        "number": 4,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q05",
+      "section": "LISTENING",
+      "questionText": "Question 5: Listen and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (official HSK 1 sample).",
+      "presentation": {
+        "number": 5,
+        "part": "Listening · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-7.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q06",
+      "section": "LISTENING",
+      "questionText": "Question 6: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (official HSK 1 sample).",
+      "presentation": {
+        "number": 6,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-8.webp",
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q07",
+      "section": "LISTENING",
+      "questionText": "Question 7: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (official HSK 1 sample).",
+      "presentation": {
+        "number": 7,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-8.webp",
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q08",
+      "section": "LISTENING",
+      "questionText": "Question 8: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (official HSK 1 sample).",
+      "presentation": {
+        "number": 8,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-8.webp",
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q09",
+      "section": "LISTENING",
+      "questionText": "Question 9: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (official HSK 1 sample).",
+      "presentation": {
+        "number": 9,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-8.webp",
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q10",
+      "section": "LISTENING",
+      "questionText": "Question 10: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (official HSK 1 sample).",
+      "presentation": {
+        "number": 10,
+        "part": "Listening · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-8.webp",
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-9.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q11",
+      "section": "LISTENING",
+      "questionText": "Question 11: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (official HSK 1 sample).",
+      "presentation": {
+        "number": 11,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q12",
+      "section": "LISTENING",
+      "questionText": "Question 12: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (official HSK 1 sample).",
+      "presentation": {
+        "number": 12,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q13",
+      "section": "LISTENING",
+      "questionText": "Question 13: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (official HSK 1 sample).",
+      "presentation": {
+        "number": 13,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q14",
+      "section": "LISTENING",
+      "questionText": "Question 14: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (official HSK 1 sample).",
+      "presentation": {
+        "number": 14,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q15",
+      "section": "LISTENING",
+      "questionText": "Question 15: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (official HSK 1 sample).",
+      "presentation": {
+        "number": 15,
+        "part": "Listening · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-10.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q16",
+      "section": "LISTENING",
+      "questionText": "Question 16: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (official HSK 1 sample).",
+      "presentation": {
+        "number": 16,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-11.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q17",
+      "section": "LISTENING",
+      "questionText": "Question 17: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (official HSK 1 sample).",
+      "presentation": {
+        "number": 17,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-11.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q18",
+      "section": "LISTENING",
+      "questionText": "Question 18: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (official HSK 1 sample).",
+      "presentation": {
+        "number": 18,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-11.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q19",
+      "section": "LISTENING",
+      "questionText": "Question 19: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (official HSK 1 sample).",
+      "presentation": {
+        "number": 19,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-11.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q20",
+      "section": "LISTENING",
+      "questionText": "Question 20: Listen and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (official HSK 1 sample).",
+      "presentation": {
+        "number": 20,
+        "part": "Listening · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/listening-page-11.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q21",
+      "section": "READING",
+      "questionText": "Question 21: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (official HSK 1 sample).",
+      "presentation": {
+        "number": 21,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-12.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q22",
+      "section": "READING",
+      "questionText": "Question 22: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (official HSK 1 sample).",
+      "presentation": {
+        "number": 22,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-12.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q23",
+      "section": "READING",
+      "questionText": "Question 23: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (official HSK 1 sample).",
+      "presentation": {
+        "number": 23,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-12.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q24",
+      "section": "READING",
+      "questionText": "Question 24: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: √ (official HSK 1 sample).",
+      "presentation": {
+        "number": 24,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-12.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q25",
+      "section": "READING",
+      "questionText": "Question 25: Read and decide whether the picture matches.",
+      "options": [
+        "√ True",
+        "× False"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: × (official HSK 1 sample).",
+      "presentation": {
+        "number": 25,
+        "part": "Reading · Part 1 · True or false",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-12.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q26",
+      "section": "READING",
+      "questionText": "Question 26: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (official HSK 1 sample).",
+      "presentation": {
+        "number": 26,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q27",
+      "section": "READING",
+      "questionText": "Question 27: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (official HSK 1 sample).",
+      "presentation": {
+        "number": 27,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q28",
+      "section": "READING",
+      "questionText": "Question 28: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (official HSK 1 sample).",
+      "presentation": {
+        "number": 28,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q29",
+      "section": "READING",
+      "questionText": "Question 29: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (official HSK 1 sample).",
+      "presentation": {
+        "number": 29,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q30",
+      "section": "READING",
+      "questionText": "Question 30: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (official HSK 1 sample).",
+      "presentation": {
+        "number": 30,
+        "part": "Reading · Part 2 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-13.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q31",
+      "section": "READING",
+      "questionText": "Question 31: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (official HSK 1 sample).",
+      "presentation": {
+        "number": 31,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q32",
+      "section": "READING",
+      "questionText": "Question 32: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (official HSK 1 sample).",
+      "presentation": {
+        "number": 32,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q33",
+      "section": "READING",
+      "questionText": "Question 33: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (official HSK 1 sample).",
+      "presentation": {
+        "number": 33,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q34",
+      "section": "READING",
+      "questionText": "Question 34: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Source answer key: D (official HSK 1 sample).",
+      "presentation": {
+        "number": 34,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q35",
+      "section": "READING",
+      "questionText": "Question 35: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (official HSK 1 sample).",
+      "presentation": {
+        "number": 35,
+        "part": "Reading · Part 3 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-14.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q36",
+      "section": "READING",
+      "questionText": "Question 36: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "F",
+      "explanation": "Source answer key: F (official HSK 1 sample).",
+      "presentation": {
+        "number": 36,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-15.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q37",
+      "section": "READING",
+      "questionText": "Question 37: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Source answer key: B (official HSK 1 sample).",
+      "presentation": {
+        "number": 37,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-15.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q38",
+      "section": "READING",
+      "questionText": "Question 38: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Source answer key: A (official HSK 1 sample).",
+      "presentation": {
+        "number": 38,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-15.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q39",
+      "section": "READING",
+      "questionText": "Question 39: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Source answer key: C (official HSK 1 sample).",
+      "presentation": {
+        "number": 39,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-15.webp"
+        ]
+      }
+    },
+    {
+      "id": "sample-hsk1-q40",
+      "section": "READING",
+      "questionText": "Question 40: Read and choose the matching answer from the original paper.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "correctAnswer": "E",
+      "explanation": "Source answer key: E (official HSK 1 sample).",
+      "presentation": {
+        "number": 40,
+        "part": "Reading · Part 4 · Choose the matching answer",
+        "imageUrls": [
+          "/api/exam-media/hsk-1-sample-hsk1/reading-page-15.webp"
+        ]
+      }
+    }
+  ]
+}

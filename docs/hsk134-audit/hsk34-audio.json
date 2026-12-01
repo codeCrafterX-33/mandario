@@ -1,0 +1,575 @@
+[
+  {
+    "level": 3,
+    "folder": "30000",
+    "selectedAudio": "level-3.wma",
+    "audioSha256": "fa9292af2eaf78fe9e00a5f08a7c3329d1b276cb285330e3ea81cc2263e61212",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2117.171,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31001",
+    "selectedAudio": "H31001.mp3",
+    "audioSha256": "9be2a614748eb2f4a712a9373098f8f143bd1953efa8370abd42d9e238aa4e4d",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2176.0124,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31002",
+    "selectedAudio": "H31002.mp3",
+    "audioSha256": "6ae4863b11027316cd3f82ac11c200567e2440c255ab1b938f6ac98a22dadee1",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2176.5605,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31003",
+    "selectedAudio": "H31003.mp3",
+    "audioSha256": "cd7fe5ece53354cef62e7c1ed498afae33e7fcc92a3542a22f11dcba7bc46fa7",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2165.8073,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31004",
+    "selectedAudio": "H31004.mp3",
+    "audioSha256": "f58d71ab4125e171ece1e01edc8b40f213744d59503429c01a4377958f0c622b",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2184.6776,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31005",
+    "selectedAudio": "H31005.mp3",
+    "audioSha256": "da8ed352548415023226d1ffe7c7cea8dc7d1441ade8db5cf1ec680b53fa0060",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2172.3584,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31006",
+    "selectedAudio": "H31006.mp3",
+    "audioSha256": "3a0c4a28eb5b86b8f7c4794523584147a37ae888ebe5973e16f9e0db98e2d058",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2155.311,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31007",
+    "selectedAudio": "H31007.mp3",
+    "audioSha256": "ebda4b0b4af70bf6dc8306bc3b50f1eabbf7985a89ac8bab14b7854cf6e2a56c",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2167.144438,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31008",
+    "selectedAudio": "H31008.mp3",
+    "audioSha256": "0ba0068aae2fb02bd57f4b24f67ebeef2cea70a65055772d75ecedca7ae7d499",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2172.8,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31009",
+    "selectedAudio": "HSK3 - H31009.mp3",
+    "audioSha256": "5457df73fbdf1ad33f55e77889984c4ec44bfbeaac3b393592a13f308d957e07",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2171.576599,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31110",
+    "selectedAudio": "HSK3 - H31110.mp3",
+    "audioSha256": "fcf54ca217aef537b56de8e28f3bbc803326589cb164e0fdf01de8bfaf455ebe",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2178.356825,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31111",
+    "selectedAudio": "HSK3 - H31111.mp3",
+    "audioSha256": "16c4db8a4467b33d487b55fea94e8887ecf6a302e343290b20effeb12c55a490",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2170.88,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31218",
+    "selectedAudio": "HSK3 - H31218.mp3",
+    "audioSha256": "50eb7a5cb4d2c89d9cbae0d980c384df84df795682358486b769ab1e6d4ea1d1",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2166.700408,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31219",
+    "selectedAudio": "HSK3 - H31219.mp3",
+    "audioSha256": "e3e2414f6a465b1c30b6c805b005817fc38bf8e1b652b1e510dfffd33dc7f7fb",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2177.985306,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31220",
+    "selectedAudio": "HSK3 - H31220.mp3",
+    "audioSha256": "2416a0bb2b0f139af2cae8caba7602d7c352f3d36efd3932f4650a339e909b94",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2176.08127,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31221",
+    "selectedAudio": "HSK3 - H31221.mp3",
+    "audioSha256": "679d3cf39077daa2ba8b6e2a3d63a65b7db5d35c705ad2e4d98e05ae69c9eb58",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2162.567256,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31327",
+    "selectedAudio": "H31327.wma",
+    "audioSha256": "b7046885a46bc98a70e328db39736bee445f8dd3ce43a5215938aa5df7ab5fdb",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2150.399,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31328",
+    "selectedAudio": "H31328.mp3",
+    "audioSha256": "3c9f8bf5f38738498427f34bf938bc27768186125ebd1a68d7ccb8002ecfbb51",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2116.278685,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31329",
+    "selectedAudio": "H31329.mp3",
+    "audioSha256": "ac50645779c5adcc8277fa487bf9b59d50a04b6a4a2b6909c077a8e690bc6cbf",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2170.439751,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31330",
+    "selectedAudio": "H31330.mp3",
+    "audioSha256": "bfe42e5363af0281263a1eab5c854191e441d717c582830431ad51a21d99646a",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2133.476236,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31331",
+    "selectedAudio": "H31331.mp3",
+    "audioSha256": "caa687d9bd18cbf25e5a596dfd6bbc8afcbb49990d79fdf1d72044baeb9aee98",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2173.037,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31332",
+    "selectedAudio": "H31332.mp3",
+    "audioSha256": "f509e57d0ff4a1218fd701e8f7fa046e130cbb5a0f48dabb61299a5836769008",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2166.72932,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31333",
+    "selectedAudio": "H31333.mp3",
+    "audioSha256": "5af6815503b485ce5565a8748a446028ad61be913c612e93733f73e00c9dfe89",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2095.950227,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31335",
+    "selectedAudio": "H31335.mp3",
+    "audioSha256": "64ddc42caf56c59df483aa72d29f71a47330f240b737eec0e86df4f22c716ef8",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2122.0898,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31438（缺听力，可做笔试）",
+    "selectedAudio": null,
+    "audioSha256": null,
+    "audioDecode": null,
+    "audioDurationSeconds": null
+  },
+  {
+    "level": 3,
+    "folder": "31446",
+    "selectedAudio": "H31446.mp3",
+    "audioSha256": "9fffecdddaa856a2440220c7bdaf1359ca1a9097fb947f47595d86fcb2b2bf56",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2235.5726,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31447",
+    "selectedAudio": "H31447.mp3",
+    "audioSha256": "11a29b5bd0379482c31dff163a6cd522b22c1a9d7497d8b4d3cd49bc0331cf3c",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2192.7164,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31448",
+    "selectedAudio": "H31448.mp3",
+    "audioSha256": "0c6c466bbafb4e15059e243a2cb963f9f44371cff5ba353555434b66a890865a",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2137.3583,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31550",
+    "selectedAudio": "H31550.mp3",
+    "audioSha256": "930d0abf0056d7cccfd1a3b2411267763fa4dd67fd7d755d901d63e0695385df",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2079.4424,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31553B",
+    "selectedAudio": "H31553B.mp3",
+    "audioSha256": "6f8f9e7afeecf04ecbc426b32ac116e1c9e9590435321fa875a68bfc915475b5",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2251.180408,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31553C",
+    "selectedAudio": "H31553C.mp3",
+    "audioSha256": "022fdb23bd5de6ef0d57b65ce758b97ef05560c2fac18dc6fddd2f9163558209",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2260.088163,
+    "audioError": null
+  },
+  {
+    "level": 3,
+    "folder": "31553D",
+    "selectedAudio": "H31553D.mp3",
+    "audioSha256": "a5a844e02b8bcf1024fc543fa4d9949e2d637441be99469822083881c0622521",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 2251.781224,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "40000",
+    "selectedAudio": "HSK4 - H40000.mp3",
+    "audioSha256": "54ff23a6959bd89010c9b5f66ee4a1c5e1c453955562a321e2ebc8398e28fd3c",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1789.886984,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41001",
+    "selectedAudio": "H41001.mp3",
+    "audioSha256": "3ae81d029251fd6ba9bd0f0522d515dc86647b292b551ec1b325bdc99caa05a7",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1853.9384,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41002",
+    "selectedAudio": "H41002.mp3",
+    "audioSha256": "5daa6ee820a11d05d495b6f9423521757515b097232ad0444fc2fba0af6a70a1",
+    "audioDecode": "ERROR",
+    "audioDurationSeconds": 1871.321,
+    "audioError": "[mp3float @ 0x7c1f03ce00] Header missing\n[aist#0:0/mp3 @ 0x7c1f404300] [dec:mp3float @ 0x7c1e808280] Error submitting packet to decoder: Invalid data found when processing input\n[aist#0:0/mp3 @ 0x7c1f404300] [dec:mp3float @ 0x7c1e808280] Error processing packet in decoder: Invalid data found when pr"
+  },
+  {
+    "level": 4,
+    "folder": "41003",
+    "selectedAudio": "H41003.mp3",
+    "audioSha256": "95233a14a1d75054a82d8445c9b1161d7888156a1354734601f335faa6684ec9",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1872.5216,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41004",
+    "selectedAudio": "H41004.mp3",
+    "audioSha256": "36b88e981ad41bf6ee748368891bf68f2fe960a87cc0b87e79112bbf2f6a54eb",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1873.45,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41005",
+    "selectedAudio": "H41005.mp3",
+    "audioSha256": "dea9c1cfe399bd834cd1da004ea0f12f47c2ae476afd5fc723355b6ecef4fa07",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1867.3277,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41006",
+    "selectedAudio": "H41006.mp3",
+    "audioSha256": "4a3fed42ae7bb96b0f7a89e661b98fada6f7d11ca6588735b88be5747ab3c6df",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1869.844875,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41007",
+    "selectedAudio": "H41007.mp3",
+    "audioSha256": "9fbb8ad54796205539714b87c089fc99324e13fd33011088d97155b553a0586d",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1871.856313,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41008",
+    "selectedAudio": "HSK4 - H41008.mp3",
+    "audioSha256": "92881637eab025e8a95b7b12009d9b7bb85f2575108a5972791f33ca6afc6ef0",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1866.280635,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41009",
+    "selectedAudio": "HSK4 - H41009.mp3",
+    "audioSha256": "e60c71564f0a26fd9186761ae69bcb0d85320a6991450fcdee03a292a7b78011",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1869.856508,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41110",
+    "selectedAudio": "HSK4 - H41010.mp3",
+    "audioSha256": "91f979122e18cabd8330185b5c790cb24c97bc11ca06bb710d16ec4d6c7e43a2",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1840.878005,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41111",
+    "selectedAudio": "HSK4 - H41111.mp3",
+    "audioSha256": "b72fb18fdd039c3df9e28c78aec4acab51cb6b12962887472f2913c4ce3ebac0",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1871.063946,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41218",
+    "selectedAudio": "HSK4 - H41218.mp3",
+    "audioSha256": "02c7e82f8fe524cfe56be1104070f6f97b77318b616a09b4b954a9b4c03da6aa",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1854.438458,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41219",
+    "selectedAudio": "HSK4 - H41219.mp3",
+    "audioSha256": "1eea6baa8063b42652d184bc43f7144a92a9d8f6ae47b3cd2b14b3173da79d35",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1840.785125,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41220",
+    "selectedAudio": "HSK4 - H41220.mp3",
+    "audioSha256": "aeed83b7ba57c0f980198ce97dcd3b62ec6b0fb5ee257be4972aa9df3c6df49b",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1864.051519,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41221",
+    "selectedAudio": "HSK4 - H41221.mp3",
+    "audioSha256": "5fd54eba1a72577b7cd0cfabc5a364a0df507f98abcb8f71f731725a638ad00f",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1850.769705,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41222",
+    "selectedAudio": "H41222.mp3",
+    "audioSha256": "aa0df57115d71509af6cb0608041048eff66c878ebd9ce3c200bb78d70197045",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1852.081995,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41223",
+    "selectedAudio": "H41223.mp3",
+    "audioSha256": "a8cff8fe60732688af93ce8bd870c260833d9b95eb375f0a922d67c6d97baa2c",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1833.351995,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41224",
+    "selectedAudio": "H41224.mp3",
+    "audioSha256": "694dcac46ff4165d137b3d6e60a7321314471fce9904e901d03dc2b2eb48e990",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1860.728005,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41225",
+    "selectedAudio": "H41225.mp3",
+    "audioSha256": "8237915888aab8d1ea7668ec7af7b73f512e712ede1ff6bec23a2f5b6ff274e0",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1827.291995,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41327",
+    "selectedAudio": "H41327.wma",
+    "audioSha256": "2f2f287782f35ca0e9be1f482407f2b41cd50786b23031ab0948ee9bd37a7068",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1822.998,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41328",
+    "selectedAudio": "H41328.mp3",
+    "audioSha256": "55ae8e47bb215f75edc8604c8cc302f3e8a10a5c279fbd5064443e33c74ea6a3",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1797.131497,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41329",
+    "selectedAudio": "H41329.mp3",
+    "audioSha256": "830f3a184f982d92013b67bc95a5ff11aecf87971266c1173559db6a614962c6",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1805.423197,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41330",
+    "selectedAudio": "H41330.mp3",
+    "audioSha256": "31d034bf9ddd6a87796358dd53972e242909283a4dde03f2666b0e069728109d",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1788.497574,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41331",
+    "selectedAudio": "H41331.mp3",
+    "audioSha256": "19690943d78260f90d1a8e94a2212fa159297d770bb40e537d050ee025b51504",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1826.037551,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41332",
+    "selectedAudio": "H41332.mp3",
+    "audioSha256": "2121f3b8d17b396a388df661f4b1232803547035de087179e5383645c3fdfeb0",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1808.490816,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41333",
+    "selectedAudio": "H41333.mp3",
+    "audioSha256": "55e5420b68d8254844ba1c96a5bb1891962f1800e3b8145d0ac56ffbccfb5098",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1789.49873,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41335（缺听力，可做笔试）",
+    "selectedAudio": null,
+    "audioSha256": null,
+    "audioDecode": null,
+    "audioDurationSeconds": null
+  },
+  {
+    "level": 4,
+    "folder": "41438（缺听力，可做笔试）",
+    "selectedAudio": null,
+    "audioSha256": null,
+    "audioDecode": null,
+    "audioDurationSeconds": null
+  },
+  {
+    "level": 4,
+    "folder": "41553B",
+    "selectedAudio": "H41553B.mp3",
+    "audioSha256": "21c0e5cec8b4e6e78d0706fcaeed065d024c32c0581ae5756e0db9580549da3a",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1907.513469,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41553C",
+    "selectedAudio": "H41553C.mp3",
+    "audioSha256": "8d1f0d082dc226d3a5aa06b54e79bb29adda4b114b195a6715f78e50e277c806",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1969.580408,
+    "audioError": null
+  },
+  {
+    "level": 4,
+    "folder": "41553D",
+    "selectedAudio": "H41553D.mp3",
+    "audioSha256": "cee2e0abf350ce4bbcefcf2497be4711b54bfe5a2ad736532e1b269c36ae3261",
+    "audioDecode": "OK",
+    "audioDurationSeconds": 1924.858776,
+    "audioError": null
+  }
+]

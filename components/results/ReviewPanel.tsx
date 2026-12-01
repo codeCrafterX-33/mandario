@@ -70,6 +70,8 @@ export function ReviewPanel({
                   <span className="inline-flex items-center gap-1 text-xs font-bold text-vermilion-700">
                     <XCircle size={15} /> Incorrect
                   </span>
+                ) : q.status === "review" ? (
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-amber-700">Self-review</span>
                 ) : (
                   <span className="inline-flex items-center gap-1 text-xs font-bold text-zinc-500">
                     <MinusCircle size={15} /> Unanswered
@@ -87,7 +89,12 @@ export function ReviewPanel({
 
               {q.presentation?.body && <QuestionBody presentation={q.presentation} />}
               {q.presentation?.imageUrl && <img src={q.presentation.imageUrl} alt={`Original question ${q.id}`} className="mt-4 max-h-96 max-w-full object-contain" />}
-              <div className="mt-4 grid gap-2 sm:grid-cols-2">
+              {q.presentation?.imageUrls?.map(url => <a className="mt-4 block" href={url} key={url} rel="noopener noreferrer" target="_blank"><img src={url} alt={`Original paper page for question ${q.id}`} className="max-w-full rounded-xl border border-zinc-200" /></a>)}
+              {q.presentation?.responseMode ? <div className="mt-4 space-y-3 rounded-2xl bg-paper p-4 text-sm text-ink">
+                <p><strong>Your answer:</strong> {typeof q.selectedAnswer === "string" ? q.selectedAnswer : "No answer entered"}</p>
+                <p><strong>{q.presentation.responseMode === "TEXT_REVIEW" ? "Source reference answer" : "Expected order"}:</strong> {q.options[q.correctAnswer]}</p>
+                {q.presentation.responseMode === "TEXT_REVIEW" ? <p className="text-zinc-600">Compare the meaning, word order, and characters yourself. Valid answers can differ from the reference.</p> : null}
+              </div> : <div className="mt-4 grid gap-2 sm:grid-cols-2">
                 {q.options.map((opt, idx) => {
                   const isCorrect = idx === q.correctAnswer;
                   const isSelected = idx === q.selectedAnswer;
@@ -107,7 +114,7 @@ export function ReviewPanel({
                     </div>
                   );
                 })}
-              </div>
+              </div>}
 
               <div className="mt-4 rounded-2xl bg-paper p-4 text-sm leading-6 text-zinc-700">
                 <span className="font-bold text-ink">Explanation: </span>

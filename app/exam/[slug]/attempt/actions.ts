@@ -12,7 +12,7 @@ import {
 import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { scoreExamAttempt } from "@/lib/exam-scoring";
 import { finalizeExpiredAttempt } from "@/lib/exam-finalization";
-import { storedQuestionSelect } from "@/lib/exam-questions";
+import { storedQuestionSelect, type ExamQuestion } from "@/lib/exam-questions";
 import { canAccessMockExam } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 
@@ -106,6 +106,17 @@ function sanitizeAttemptState(input: AttemptUpdateInput, questionCount: number) 
   };
 }
 
+function removeInvalidQuestionAnswers(answers: Record<number, number | string>, questions: ExamQuestion[]) {
+  for (const question of questions) {
+    const answer = answers[question.id];
+    if (answer === undefined) continue;
+    const mode = question.presentation?.responseMode;
+    if (mode ? typeof answer !== "string" : typeof answer !== "number" || answer >= question.options.length) {
+      delete answers[question.id];
+    }
+  }
+}
+
 export async function saveAttemptProgress(
   input: AttemptUpdateInput,
 ): Promise<AttemptUpdateResult> {
@@ -151,9 +162,7 @@ export async function saveAttemptProgress(
       }
     }
   }
-  for (const question of questions) {
-    if (sanitized.selectedAnswers[question.id] >= question.options.length) delete sanitized.selectedAnswers[question.id];
-  }
+  removeInvalidQuestionAnswers(sanitized.selectedAnswers, questions);
   const score = scoreExamAttempt(questions, sanitized.selectedAnswers);
 
   const updated = await prismadb.examAttempt.updateMany({
@@ -237,7 +246,7 @@ export async function submitAttempt(
   );
   const sanitized = sanitizeAttemptState(input, questions.length);
   const paper = snapshotPaperConfig(attempt.questionSnapshot);
-  if (paper && getPaperPhase(paper, attempt.startedAt.getTime(), now.getTime()).phase !== "READING") throw new Error("Complete the listening and transfer periods before submitting the paper.");
+  if (paper && getPaperPhase(paper, attempt.startedAt.getTime(), now.getTime()).phase !== (paper.writingSeconds ? "WRITING" : "READING")) throw new Error("Complete the preceding sections before submitting the paper.");
   const previousAnswers = getAttemptAnswers(attempt.answers);
   if (paper) {
     // Locked sections retain only previously acknowledged answers. Client timestamps are never trusted.
@@ -248,9 +257,7 @@ export async function submitAttempt(
       }
     }
   }
-  for (const question of questions) {
-    if (sanitized.selectedAnswers[question.id] >= question.options.length) delete sanitized.selectedAnswers[question.id];
-  }
+  removeInvalidQuestionAnswers(sanitized.selectedAnswers, questions);
   const score = scoreExamAttempt(questions, sanitized.selectedAnswers);
 
   const updated = await prismadb.examAttempt.updateMany({

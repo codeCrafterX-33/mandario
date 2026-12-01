@@ -1,0 +1,5049 @@
+[
+  {
+    "level": 1,
+    "folder": "10000",
+    "files": [
+      {
+        "name": "HSK10000.pdf",
+        "kind": "pdf",
+        "sha256": "c1682447f514406cf4008601ca02f65601f49aa6eeb95b3cb5d0a0cb50d67c1e",
+        "bytes": 827525,
+        "pages": 25,
+        "textChars": 7970,
+        "answerPages": [
+          3,
+          20,
+          24
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "level-1.wma",
+        "kind": "wma",
+        "sha256": "691459e296b6a0e8dcb289345e2f7535d958a5784ea63e08e27219f107a619d3",
+        "bytes": 14159553
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "HSK10000.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "10901",
+    "files": [
+      {
+        "name": "H10901.mp3",
+        "kind": "mp3",
+        "sha256": "de8f27e7b7dd10d54b66962c9728171e80d4006bc700f1007b917c0f7726a240",
+        "bytes": 20974992
+      },
+      {
+        "name": "H10901.pdf",
+        "kind": "pdf",
+        "sha256": "550263995e8882e75bca1ad90a3c8468226fbbe1139fbecd058a5fc1f9928e53",
+        "bytes": 401913,
+        "pages": 14,
+        "textChars": 3255,
+        "answerPages": [
+          14
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "HSK1 - H10901.mp3",
+        "kind": "mp3",
+        "sha256": "de8f27e7b7dd10d54b66962c9728171e80d4006bc700f1007b917c0f7726a240",
+        "bytes": 20974992
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H10901.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "10902",
+    "files": [
+      {
+        "name": "H10902.mp3",
+        "kind": "mp3",
+        "sha256": "5485c6f62ecc73d4a4a0175bad6bd2a49e83ee694e6eb623603189f2e779d4d5",
+        "bytes": 20803210
+      },
+      {
+        "name": "H10902.pdf",
+        "kind": "pdf",
+        "sha256": "f0a8e32b0126f759916251d901f5b0b2baaeb6c6d8855ed2c90bf04091cc78fe",
+        "bytes": 806854,
+        "pages": 14,
+        "textChars": 3256,
+        "answerPages": [
+          14
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "HSK1 - H10902.mp3",
+        "kind": "mp3",
+        "sha256": "5485c6f62ecc73d4a4a0175bad6bd2a49e83ee694e6eb623603189f2e779d4d5",
+        "bytes": 20803210
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H10902.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11003",
+    "files": [
+      {
+        "name": "H11003.mp3",
+        "kind": "mp3",
+        "sha256": "c5542008c165ed59f55f3a2a91f4452150d10401c5449db70c49344441396a70",
+        "bytes": 21196800
+      },
+      {
+        "name": "H11003.pdf",
+        "kind": "pdf",
+        "sha256": "07ecc0db8ab30ab2abe159139e6473ad347f6190c9cd36f28a6174bd22e33a19",
+        "bytes": 401043,
+        "pages": 14,
+        "textChars": 3260,
+        "answerPages": [
+          14
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "HSK1 - H11003.mp3",
+        "kind": "mp3",
+        "sha256": "c5542008c165ed59f55f3a2a91f4452150d10401c5449db70c49344441396a70",
+        "bytes": 21196800
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11003.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11004",
+    "files": [
+      {
+        "name": "H11004.mp3",
+        "kind": "mp3",
+        "sha256": "ee5eb84151d7bbfd74800609b3dff7a02785043354fa2c39fb7c61217a023767",
+        "bytes": 21055867
+      },
+      {
+        "name": "H11004.pdf",
+        "kind": "pdf",
+        "sha256": "5b51bde9c9df652d7aa681313aee49dcda92aaa8e1b2f64682246c2a70bc6a07",
+        "bytes": 407831,
+        "pages": 14,
+        "textChars": 3391,
+        "answerPages": [
+          14
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "HSK1 - H11004.mp3",
+        "kind": "mp3",
+        "sha256": "ee5eb84151d7bbfd74800609b3dff7a02785043354fa2c39fb7c61217a023767",
+        "bytes": 21055867
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11004.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11005",
+    "files": [
+      {
+        "name": "H11005.mp3",
+        "kind": "mp3",
+        "sha256": "d42621d4632a145ebd0584cb8e47a6ca837cf5d787e6d8404484485e9230beee",
+        "bytes": 22140970
+      },
+      {
+        "name": "H11005.pdf",
+        "kind": "pdf",
+        "sha256": "25caf242ea1454e06a088a35b98f63bf1a3427418212c952a487df97cb5a97d7",
+        "bytes": 373605,
+        "pages": 14,
+        "textChars": 3309,
+        "answerPages": [
+          14
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "HSK1 - H11005.mp3",
+        "kind": "mp3",
+        "sha256": "d42621d4632a145ebd0584cb8e47a6ca837cf5d787e6d8404484485e9230beee",
+        "bytes": 22140970
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11005.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11006",
+    "files": [
+      {
+        "name": "H11006 答案.pdf",
+        "kind": "pdf",
+        "sha256": "99ee0bfad3fdf3d20d9857f4c51fa614b44a278f04ba67c0ba9d99897ea5d9de",
+        "bytes": 70094,
+        "pages": 1,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11006.mp3",
+        "kind": "mp3",
+        "sha256": "3ae8925698e797832e35ddf4777793f2c6afbd8534f77538381adac008ef29b5",
+        "bytes": 14440907
+      },
+      {
+        "name": "H11006.pdf",
+        "kind": "pdf",
+        "sha256": "382a36a762a20f3d68da85adfae2afc19abf29a68961b7ca024d2e3ceb89aaf4",
+        "bytes": 3019428,
+        "pages": 10,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11006听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "835dc6943b38f77c33e0226df5709c94c8be1e75bcf481c356f8a9510f3419c0",
+        "bytes": 63144,
+        "pages": 3,
+        "textChars": 709,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11006答案.pdf",
+        "kind": "pdf",
+        "sha256": "2c5c37a278dc2f965dfcfab20ff2106a721e7be1c8ec7aae2956ff77dc308b8a",
+        "bytes": 15199,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11006试题.pdf",
+        "kind": "pdf",
+        "sha256": "65de4a6b4c8e291ac83296cce6c14263de46ff6fb885fbe2ae572f3a14b34c33",
+        "bytes": 689033,
+        "pages": 10,
+        "textChars": 2291,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11006.mp3",
+        "kind": "mp3",
+        "sha256": "059e6580f46eac703d2ff01acacfb859bd37fd48ffa6d752f9db239ea807d806",
+        "bytes": 4783878
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11006答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11007",
+    "files": [
+      {
+        "name": "H11007 答案.pdf",
+        "kind": "pdf",
+        "sha256": "ba4792704d4e7ed4d49251b3a9caa50e552caebf562f77f740824370b48c843c",
+        "bytes": 70179,
+        "pages": 1,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11007.mp3",
+        "kind": "mp3",
+        "sha256": "b3ee3567e51469fc0969d0b2e79194dc13a49086710eb146b4f38dae2a15bae4",
+        "bytes": 14733479
+      },
+      {
+        "name": "H11007.pdf",
+        "kind": "pdf",
+        "sha256": "e2a1a811694128781faef543cc340a55f393af579cb3e767abb3f96799e82be4",
+        "bytes": 2931330,
+        "pages": 10,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11007听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "723addd55b7bd6f7b39624d34a9e5920246e60f2c3c74d809e75957e49a80682",
+        "bytes": 62529,
+        "pages": 3,
+        "textChars": 708,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11007答案.pdf",
+        "kind": "pdf",
+        "sha256": "d3fcd9d888cd406fdbcef7d850400ac89b6ee9962df5e7691bc4bc12e9a6f5d9",
+        "bytes": 15185,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11007试题.pdf",
+        "kind": "pdf",
+        "sha256": "68911f10d0596d10deb1b61aaef29ea954570cae6c045fc7f08e857984e0a521",
+        "bytes": 689576,
+        "pages": 10,
+        "textChars": 2327,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11007.mp3",
+        "kind": "mp3",
+        "sha256": "99c63fa9b6736fb6ba4fd4386cce8e2b9094db8c7d2f5f408b7e196cfbe496c9",
+        "bytes": 5804160
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11007答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11008",
+    "files": [
+      {
+        "name": "H11008听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "f3f0169c56a0285c134e61821450aa765bda5d01a569227d4bd04499ed86f0ad",
+        "bytes": 62235,
+        "pages": 3,
+        "textChars": 708,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11008答案.pdf",
+        "kind": "pdf",
+        "sha256": "aa89ff6eb895a671bb9393877a82a055134a184dd4caf659793509b7af4c1cce",
+        "bytes": 15269,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11008试题.pdf",
+        "kind": "pdf",
+        "sha256": "b7a6fb9d76d3a958397c871ab707da5b7ab95fcac54731f51c755bfc1d63a1cd",
+        "bytes": 690476,
+        "pages": 10,
+        "textChars": 2398,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11008.mp3",
+        "kind": "mp3",
+        "sha256": "036308603bd8c4874c0ca5c7d82d3e167e69bdf7fb35d847939637e2e2f138dd",
+        "bytes": 5677696
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11008答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11009",
+    "files": [
+      {
+        "name": "H11009听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "6373d50799c9a9fa1a944edda23f6c4aeda80c7902b4c1f8c7307dd25bca9169",
+        "bytes": 61141,
+        "pages": 3,
+        "textChars": 706,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11009答案.pdf",
+        "kind": "pdf",
+        "sha256": "3b43cfc54884f815659df9e6495cf752c93853adb3a6b38c2344550a9503523c",
+        "bytes": 15162,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11009试题.pdf",
+        "kind": "pdf",
+        "sha256": "033d48afaf1228b0d054a2af6e02ac2ee383c0896b301229663f5e39bbbf28dc",
+        "bytes": 680334,
+        "pages": 10,
+        "textChars": 2402,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11009.mp3",
+        "kind": "mp3",
+        "sha256": "7009027df216ad5b27c66c43ed4e4c476088f99f53edecaf8979a741c26e1008",
+        "bytes": 6006400
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11009答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11112",
+    "files": [
+      {
+        "name": "H11112听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "65308a05eb18dbdd432c2f450f7fd4830adc6b3a395543556c9ed978c710ea52",
+        "bytes": 64464,
+        "pages": 3,
+        "textChars": 717,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11112答案.pdf",
+        "kind": "pdf",
+        "sha256": "2d4384023ad66339e6daaaa0a2cc1e5036d14744c36aee59c5f2b1e903ef9350",
+        "bytes": 15199,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11112试题.pdf",
+        "kind": "pdf",
+        "sha256": "da97c4c7932ce4f16d80a32141d9eb98171bc3a7a68f9623499cd1e8692af7eb",
+        "bytes": 707112,
+        "pages": 10,
+        "textChars": 2280,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11112.mp3",
+        "kind": "mp3",
+        "sha256": "abb0680e126b15589a87e8108bc39f3870ffaf017c4626d73fdc93dc991c0478",
+        "bytes": 5923456
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11112答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11113",
+    "files": [
+      {
+        "name": "H11113听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "cbcf56ac7d3c71949460c76e83c9ad0ecf9149184a3c61f76733881137b07f70",
+        "bytes": 60289,
+        "pages": 3,
+        "textChars": 704,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11113答案.pdf",
+        "kind": "pdf",
+        "sha256": "c9626cf21fd05a8db8da60b2a0973e4e22981b18cc7d324ec8629abd4ab45537",
+        "bytes": 15166,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11113试题.pdf",
+        "kind": "pdf",
+        "sha256": "200cf5ade9d7997aa253dcc4206b8c9f9aa1ef79ab03942fddbf8aa9e63532d2",
+        "bytes": 686530,
+        "pages": 10,
+        "textChars": 2449,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11113.mp3",
+        "kind": "mp3",
+        "sha256": "24e0b16c7f7ae091b5c06f4c0d09538fd37992b3ee1f61936bddc78f388d9718",
+        "bytes": 6037120
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11113答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11220",
+    "files": [
+      {
+        "name": "H11220.doc",
+        "kind": "doc",
+        "sha256": "ad8e7f057d2ece6db7c92d76df548ecbf12172c54345607def2b6f36763656ac",
+        "bytes": 7196672
+      },
+      {
+        "name": "H11220.pdf",
+        "kind": "pdf",
+        "sha256": "1941d175c47236e211353567fab7076d278f87e26e901c6c8b4ba55419a0429c",
+        "bytes": 660980,
+        "pages": 10,
+        "textChars": 2200,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11220.wma",
+        "kind": "wma",
+        "sha256": "257ebc55a10393826a6d6a82e9496b08cb28015920a1bfec6c9cda7edc0a9fdc",
+        "bytes": 15853322
+      },
+      {
+        "name": "H11220听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "8965ddf09cf6e7ae3d788de9dc34c0f5a6bea00d9b37e9a0ba9c1a0b25001432",
+        "bytes": 61133,
+        "pages": 3,
+        "textChars": 703,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11220听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "8965ddf09cf6e7ae3d788de9dc34c0f5a6bea00d9b37e9a0ba9c1a0b25001432",
+        "bytes": 61133,
+        "pages": 3,
+        "textChars": 703,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11220答案.pdf",
+        "kind": "pdf",
+        "sha256": "7b136c03c61d6b7a46a227ea531521dc289cc35e729b4eba9a696dcc3b2f846e",
+        "bytes": 15323,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11220试题.pdf",
+        "kind": "pdf",
+        "sha256": "1941d175c47236e211353567fab7076d278f87e26e901c6c8b4ba55419a0429c",
+        "bytes": 660980,
+        "pages": 10,
+        "textChars": 2200,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11220.mp3",
+        "kind": "mp3",
+        "sha256": "e9c65994a47e976a317fadaad8f77c466f3c11b5dbe1a10637ce02feca44613d",
+        "bytes": 6003840
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11220答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11221",
+    "files": [
+      {
+        "name": "H11221.doc",
+        "kind": "doc",
+        "sha256": "3bf4228a2f9f7ff7eb6b980b1327ca86280d267e75e16d37edff1328b8b2ea13",
+        "bytes": 7483392
+      },
+      {
+        "name": "H11221.pdf",
+        "kind": "pdf",
+        "sha256": "d7c4f646ac9d327bbdc3e36ca7b72f5210c789c48e05cc19614f9e37f85ce515",
+        "bytes": 655233,
+        "pages": 10,
+        "textChars": 2167,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11221.wma",
+        "kind": "wma",
+        "sha256": "ab211f4e4a78a93a0419fd946989d07e01557d9bf17fbe0193d487fbf35e1b76",
+        "bytes": 15990922
+      },
+      {
+        "name": "H11221听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "fb3d874b0d59173788d4c95eb1dffc4f77ccbdb31dcd2800e0c17f4c925db95a",
+        "bytes": 61457,
+        "pages": 3,
+        "textChars": 708,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11221听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "fb3d874b0d59173788d4c95eb1dffc4f77ccbdb31dcd2800e0c17f4c925db95a",
+        "bytes": 61457,
+        "pages": 3,
+        "textChars": 708,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11221答案.pdf",
+        "kind": "pdf",
+        "sha256": "530cec0887f6d43dc6611b66c9fa09be6dcd2cc8e2ea16432ff3bc1fe7c5311a",
+        "bytes": 15380,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11221试题.pdf",
+        "kind": "pdf",
+        "sha256": "d7c4f646ac9d327bbdc3e36ca7b72f5210c789c48e05cc19614f9e37f85ce515",
+        "bytes": 655233,
+        "pages": 10,
+        "textChars": 2167,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11221.mp3",
+        "kind": "mp3",
+        "sha256": "2775c6ab3dea70c63b995e3d1ffcc2084c11baf01c5d3f471c8faa397f9b7c46",
+        "bytes": 6119040
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11221答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11222",
+    "files": [
+      {
+        "name": "H11222.doc",
+        "kind": "doc",
+        "sha256": "1ea4789c240c870beb0f7d68b48490d3c940082818a6c8b7ad21119301a98de7",
+        "bytes": 7602688
+      },
+      {
+        "name": "H11222.pdf",
+        "kind": "pdf",
+        "sha256": "fd03e3768c812516511c78f8d7fc7adb09bf3b6fefb90892d111d2877cede769",
+        "bytes": 676755,
+        "pages": 10,
+        "textChars": 2175,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11222.wma",
+        "kind": "wma",
+        "sha256": "34b2be5d5089dfb02dfead8ce06752f99778a50aeda448251d0a2c1e78a0c1a7",
+        "bytes": 16048522
+      },
+      {
+        "name": "H11222听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "79af3d3743b7d784355e8c79da23909ee95be3031749fcbe27e677921ad914c5",
+        "bytes": 62981,
+        "pages": 3,
+        "textChars": 714,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11222听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "79af3d3743b7d784355e8c79da23909ee95be3031749fcbe27e677921ad914c5",
+        "bytes": 62981,
+        "pages": 3,
+        "textChars": 714,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11222答案.pdf",
+        "kind": "pdf",
+        "sha256": "0e19935cd920baae2b8994d60446c23ed9b48101e4b0a8b445b00a89c66f5efa",
+        "bytes": 15341,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11222试题.pdf",
+        "kind": "pdf",
+        "sha256": "fd03e3768c812516511c78f8d7fc7adb09bf3b6fefb90892d111d2877cede769",
+        "bytes": 676755,
+        "pages": 10,
+        "textChars": 2175,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11222.mp3",
+        "kind": "mp3",
+        "sha256": "2775c6ab3dea70c63b995e3d1ffcc2084c11baf01c5d3f471c8faa397f9b7c46",
+        "bytes": 6119040
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11222答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11223",
+    "files": [
+      {
+        "name": "H11223.doc",
+        "kind": "doc",
+        "sha256": "aa6338ae57f22c3f220d1def739c0fbe6f8aca72ee6305e5919af4ff3b0afb98",
+        "bytes": 10015232
+      },
+      {
+        "name": "H11223.pdf",
+        "kind": "pdf",
+        "sha256": "6038c8ebcb7a2c350ef5602e076d8894da77b003731f1c5302a76dbf3b331c75",
+        "bytes": 633172,
+        "pages": 10,
+        "textChars": 2260,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11223.wma",
+        "kind": "wma",
+        "sha256": "7ae2f9a13db04355ea2bf6db2050e318b9d67cccb139bdc55c6d38623ea988fe",
+        "bytes": 15670922
+      },
+      {
+        "name": "H11223听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "d7203f4b9a23d85f88c463f446a84bfe49c2ca0c43d889b7621bd1358790aa54",
+        "bytes": 64395,
+        "pages": 3,
+        "textChars": 696,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11223听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "d7203f4b9a23d85f88c463f446a84bfe49c2ca0c43d889b7621bd1358790aa54",
+        "bytes": 64395,
+        "pages": 3,
+        "textChars": 696,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11223答案.pdf",
+        "kind": "pdf",
+        "sha256": "ab0b7850fdbe68fbfe2647c43e028bc5ef539cbbd4a3dfc4b74e6c960b7ebaf1",
+        "bytes": 15076,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11223试题.pdf",
+        "kind": "pdf",
+        "sha256": "6038c8ebcb7a2c350ef5602e076d8894da77b003731f1c5302a76dbf3b331c75",
+        "bytes": 633172,
+        "pages": 10,
+        "textChars": 2260,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK1 - H11223.mp3",
+        "kind": "mp3",
+        "sha256": "02fc5e0caeb1534b8b336a97fa5e8da9b5bb13c86ac0a71c7786c2cc0627ee10",
+        "bytes": 6036608
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11223答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11224",
+    "files": [
+      {
+        "name": "11224试题及答案.pdf",
+        "kind": "pdf",
+        "sha256": "d7f11ffd18806a86bf49884d9435b31132e23c0f1ba179b0a8da7f5f073c679b",
+        "bytes": 340858,
+        "pages": 14,
+        "textChars": 14,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11224.mp3",
+        "kind": "mp3",
+        "sha256": "ab4dd70edd0f95c4a38f180e85d483d5ad1407ef29fc24f0e726c287c1f50609",
+        "bytes": 7427166
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 1,
+    "folder": "11225",
+    "files": [
+      {
+        "name": "11225试题及答案.pdf",
+        "kind": "pdf",
+        "sha256": "d6521eb7be6580117f84774a8be36de9d59e589b3e02f514e29bd18023289bb7",
+        "bytes": 352588,
+        "pages": 14,
+        "textChars": 14,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11225.mp3",
+        "kind": "mp3",
+        "sha256": "be460f1c2be517c1064fc42622c28ab507c7896479cfa48282d0548567776ba6",
+        "bytes": 7383128
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 1,
+    "folder": "11226",
+    "files": [
+      {
+        "name": "11226试题及答案.pdf",
+        "kind": "pdf",
+        "sha256": "f56030d63c0d173c377d4770193ed383b3842dbe7a60c612d1b6aab6e17d5a5c",
+        "bytes": 357293,
+        "pages": 14,
+        "textChars": 14,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11226.mp3",
+        "kind": "mp3",
+        "sha256": "b8fa6987464d806f60bdaad7d5b0c009e8a3f224229aa85823a8485cd62dc746",
+        "bytes": 7366643
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 1,
+    "folder": "11227",
+    "files": [
+      {
+        "name": "11227试题及答案.pdf",
+        "kind": "pdf",
+        "sha256": "fa012e93da7ef0b0e6956ce0d50f9366c317dce55be057244801f9a7654dab6a",
+        "bytes": 365318,
+        "pages": 14,
+        "textChars": 14,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11227.mp3",
+        "kind": "mp3",
+        "sha256": "68eb81a76cd777c3936d70ac7f45cffe8b09dfef3156eba22d5301aa14de8ca4",
+        "bytes": 5553097
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 1,
+    "folder": "11329",
+    "files": [
+      {
+        "name": "H11329.doc",
+        "kind": "doc",
+        "sha256": "0d46aa018891630732aa20217cbe5a4945a831376a2f828d2390b43ec4a91a05",
+        "bytes": 18481152
+      },
+      {
+        "name": "H11329.pdf",
+        "kind": "pdf",
+        "sha256": "5b119dffaef843f5367d344991b2f9569b7040ff333c53c1ad1724cfb3cc26a2",
+        "bytes": 627445,
+        "pages": 10,
+        "textChars": 2276,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11329.wma",
+        "kind": "wma",
+        "sha256": "e3ad82a3e2e50bf3f257baf52a4e93acefe57cd87d44b26fb47e9159f803b7f0",
+        "bytes": 62234144
+      },
+      {
+        "name": "H11329听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "3764834a15d07d9bb01b947f5263283ebbda9de9fb18b740396366737b935c19",
+        "bytes": 78302,
+        "pages": 3,
+        "textChars": 698,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11329答案.pdf",
+        "kind": "pdf",
+        "sha256": "bfc35b64bf91b0f12c7588e630416311b1060b10e8ccc625d2b15e911c211bef",
+        "bytes": 42266,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11329答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11330",
+    "files": [
+      {
+        "name": "H11330.doc",
+        "kind": "doc",
+        "sha256": "430290bc0451d8d56c46995e8a78fbee258250c1e70f1d31fcc101aaa428164a",
+        "bytes": 23385600
+      },
+      {
+        "name": "H11330.pdf",
+        "kind": "pdf",
+        "sha256": "b4025071c993ee6a327fc24a2236b0451abde72970457f786713c694a7c9c6c5",
+        "bytes": 702700,
+        "pages": 10,
+        "textChars": 2192,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11330.wma",
+        "kind": "wma",
+        "sha256": "92f289e9d19ad373e94a825347578d3038bf3e7fac0d908b83c134567c75aadd",
+        "bytes": 61981344
+      },
+      {
+        "name": "H11330听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "0e9b7f3c1da53fb83caa7da1dec8db4eef4d157c78eaa888ecb8931bb86db872",
+        "bytes": 72479,
+        "pages": 3,
+        "textChars": 693,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11330答案.pdf",
+        "kind": "pdf",
+        "sha256": "10fdf094dee25b621b995fa5d52f768972dabb2bb944b1f2c59eac981e64b274",
+        "bytes": 23922,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11330答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11331",
+    "files": [
+      {
+        "name": "H11331.doc",
+        "kind": "doc",
+        "sha256": "3410a9824d7b29e6cb1b0566a6be4d2e57b3934a27f98823e0c202964a862e30",
+        "bytes": 20294656
+      },
+      {
+        "name": "H11331.pdf",
+        "kind": "pdf",
+        "sha256": "ea4278f6502c716b141741df99eff42a327ff9a99c6e2e4ded98df17d0cdfcb0",
+        "bytes": 591797,
+        "pages": 10,
+        "textChars": 2273,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11331.wma",
+        "kind": "wma",
+        "sha256": "c0ec68abf027b39a0f2c4a340b2b7a9717ee821e34349bdaf13590920b40bf60",
+        "bytes": 62435744
+      },
+      {
+        "name": "H11331听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "5d3826b6e46de3363e396537d49e01f8d8b450f075362de55f0f31d89a8dc254",
+        "bytes": 75406,
+        "pages": 3,
+        "textChars": 698,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11331答案.pdf",
+        "kind": "pdf",
+        "sha256": "26d84868c5d9af30e618c798b8c416f100481c399fb2726eefd54955c752d58b",
+        "bytes": 24096,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11331答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11332",
+    "files": [
+      {
+        "name": "H11332.doc",
+        "kind": "doc",
+        "sha256": "c897780ac7f4dbeb0ea84cd15d61572aa738f5f81367b0507d959d5d2761e533",
+        "bytes": 23853568
+      },
+      {
+        "name": "H11332.pdf",
+        "kind": "pdf",
+        "sha256": "9128607455208b871046c9ddf7788fdbee5ccb481f55a8ca7578543caaf9ed26",
+        "bytes": 651818,
+        "pages": 10,
+        "textChars": 2271,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11332.wma",
+        "kind": "wma",
+        "sha256": "5f7721d0a6dfe626163efe56c72bfac5b97d9f15680f8b8f5e807610caf13617",
+        "bytes": 61789344
+      },
+      {
+        "name": "H11332听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "2314579ec36a5c7c68e6c155c47a10837631a9b4a082aea47f03d035c7253c11",
+        "bytes": 73646,
+        "pages": 3,
+        "textChars": 697,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11332答案.pdf",
+        "kind": "pdf",
+        "sha256": "3e3bc8947065cd04668731821e9feece3e7137bc3a9efd79c6d8eb04d2fec367",
+        "bytes": 23947,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11332答案.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11333",
+    "files": [
+      {
+        "name": "H11333.doc",
+        "kind": "doc",
+        "sha256": "1ace170820279501e588db5bda7e65455ce94eca48ab1a03bfaf7d8f866cbe0e",
+        "bytes": 7986176
+      },
+      {
+        "name": "H11333.mp3",
+        "kind": "mp3",
+        "sha256": "bbc8cdee2f917b8b0a8d85c8473b65d90af69408e6eeba87d2788af99a511df1",
+        "bytes": 3617977
+      },
+      {
+        "name": "H11333.pdf",
+        "kind": "pdf",
+        "sha256": "54817743cf451229b9cc69449d71a93658ca6d8c00e21eb8d50a487a8b4c0bad",
+        "bytes": 703550,
+        "pages": 10,
+        "textChars": 2248,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11333▌²-ª▌--╧.doc",
+        "kind": "doc",
+        "sha256": "65262d28805a180b2a5956c835dabc9f220fee1761b03cef857fc3e3734dda07",
+        "bytes": 43520
+      },
+      {
+        "name": "H11333▌≡▌╕.doc",
+        "kind": "doc",
+        "sha256": "dcae3a581c9930460d9df12162c63b5a7cba6ed67245703adef2db6f5e81f6ed",
+        "bytes": 34816
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 1,
+    "folder": "11334",
+    "files": [
+      {
+        "name": "H11334.mp3",
+        "kind": "mp3",
+        "sha256": "979781c190c7e12c7402a2136a5103240826f923e913bf3a3a31fdd3bb7745e0",
+        "bytes": 21469517
+      },
+      {
+        "name": "H11334.pdf",
+        "kind": "pdf",
+        "sha256": "6bc877bfe0b5169cfd01347a2b32941b71c1e7fb6f3ca435bd8d9047c8e6151a",
+        "bytes": 609545,
+        "pages": 10,
+        "textChars": 2240,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11334_Loesungen.pdf",
+        "kind": "pdf",
+        "sha256": "b394fad43854c8a6cd3e6525902340bd3eeee18ccdae660122819f220b494626",
+        "bytes": 15335,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11334_Loesungen.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11335",
+    "files": [
+      {
+        "name": "H11335.mp3",
+        "kind": "mp3",
+        "sha256": "3725b6ad227fe052ff63754e5c3a9dda7bb58295c191f1fd817e8308cd253cdd",
+        "bytes": 20937246
+      },
+      {
+        "name": "H11335.pdf",
+        "kind": "pdf",
+        "sha256": "6248f5b1b615c171c6072f8df06c7d8195500f43d26b3bf87882a12970d9bec5",
+        "bytes": 659007,
+        "pages": 10,
+        "textChars": 2260,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11335_Loesungen.pdf",
+        "kind": "pdf",
+        "sha256": "f880d0cbbaff400c5c451d96c48661571d8bb850b289d12714a27bfe88b83a0c",
+        "bytes": 15327,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11335_Transkript.doc",
+        "kind": "doc",
+        "sha256": "6d39c9a0918b0007562ef00b6b8acc1861dd1cc6d97e4485edd338685b02cc90",
+        "bytes": 32768
+      },
+      {
+        "name": "Thumbs.db",
+        "kind": "db",
+        "sha256": "0b1bb5b4fca6cea4cd46018ff113ad949e219f93792138d35db24619da1ac61c",
+        "bytes": 10240
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11335_Loesungen.pdf"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11440",
+    "files": [
+      {
+        "name": "H11440.doc",
+        "kind": "doc",
+        "sha256": "c81540533e8e59374360b3b6821fa4a8a9b9ce8b1bfbd7c8f223af505bb985ab",
+        "bytes": 13485056
+      },
+      {
+        "name": "H11440.pdf",
+        "kind": "pdf",
+        "sha256": "ae6d81c2643076393cf46b5f025d159c385f9b46b3dbec4490ee02dc32bc3fd9",
+        "bytes": 328583,
+        "pages": 10,
+        "textChars": 2172,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11440.wav",
+        "kind": "wav",
+        "sha256": "bc9f96030077103a93a2a7aafd8c59b04d02172fc4d2d3dc589091ad11cc73f0",
+        "bytes": 158605392
+      },
+      {
+        "name": "H11440卷听力材料.doc",
+        "kind": "doc",
+        "sha256": "9dbe0d1ed8e00b5fa5371e4adbf6e33ca516a6cc320be18aee693ce67b3709ed",
+        "bytes": 46592
+      },
+      {
+        "name": "H11440卷听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "e3bd1575a2f70e9647e47441cdeeed2c35bee7943d40f774308dd4d98e7fb2ff",
+        "bytes": 73556,
+        "pages": 3,
+        "textChars": 693,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11440卷答案.doc",
+        "kind": "doc",
+        "sha256": "3486b9da885856f3669049d073aa27db86338ef4244a8ae24bc6e5f459f5f937",
+        "bytes": 34304,
+        "docKeyCandidateCount": 40
+      },
+      {
+        "name": "H11440卷答案.pdf",
+        "kind": "pdf",
+        "sha256": "b0dcc6ee2a97f7657e2b71fadb2df73b80d7dfd1b2f77079bdc7ebda12bc8035",
+        "bytes": 38298,
+        "pages": 1,
+        "textChars": 253,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11440卷答案.pdf",
+      "H11440卷答案.doc"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11451",
+    "files": [
+      {
+        "name": "H11451.mp3",
+        "kind": "mp3",
+        "sha256": "e49a8bf455870a8d6cc1adf0cde3300c1be0f523a5ba80057a64d34106226aea",
+        "bytes": 36001344
+      },
+      {
+        "name": "H11451.pdf",
+        "kind": "pdf",
+        "sha256": "647bf8078e661e0ae668cc58796e509bbba94f44a466415da3a7aaa2b238e6a6",
+        "bytes": 2700303,
+        "pages": 10,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11451卷听力材料.docx",
+        "kind": "docx",
+        "sha256": "31713a76376219d1a5cf6292d8065399a9b3e1e90905f7fc9fb8fc6905bab277",
+        "bytes": 15294
+      },
+      {
+        "name": "H11451卷听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "34807c98deba2dd964b49ce51542f44414079ab76757d369b59af0db441e046b",
+        "bytes": 39379,
+        "pages": 3,
+        "textChars": 694,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 1,
+    "folder": "11552",
+    "files": [
+      {
+        "name": "H11552.mp3",
+        "kind": "mp3",
+        "sha256": "b997ec40db06236fe3ae418d669f189668a568fedb93558453c42e8cc1437a75",
+        "bytes": 34523040
+      },
+      {
+        "name": "H11552.pdf",
+        "kind": "pdf",
+        "sha256": "1500ce66beeb47dcf92141323f7550fd045115199fa17e914f66f4f2987a2e3a",
+        "bytes": 2697970,
+        "pages": 10,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11552卷听力材料.docx",
+        "kind": "docx",
+        "sha256": "71699b23cbac4edceffefbcfd525b9a8bb49d68e6bf3508dc489ea170bed8ada",
+        "bytes": 17296
+      },
+      {
+        "name": "H11552卷听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "5618e236d2eaab94075b5fd18a6337e932e42009278ce60bc49704843a4c3b3e",
+        "bytes": 39337,
+        "pages": 3,
+        "textChars": 691,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 1,
+    "folder": "11555B",
+    "files": [
+      {
+        "name": "H11555B.mp3",
+        "kind": "mp3",
+        "sha256": "676ce68feda92494c3029d7da1b86730db8ca6b4830102724799886679447d65",
+        "bytes": 3633403
+      },
+      {
+        "name": "H11555B听力文本.doc",
+        "kind": "doc",
+        "sha256": "7afa0d2d34d6dde36e8fd2a0659bbad0c21b221a38e0acc0a3c4bf8ead667a78",
+        "bytes": 33280
+      },
+      {
+        "name": "H11555B听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "a526d417c4174d8565a949a26c7d5fc06f0b29920e2369b15d2f85329bf2c57d",
+        "bytes": 73846,
+        "pages": 3,
+        "textChars": 700,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11555B答案.doc",
+        "kind": "doc",
+        "sha256": "79900affc84c0a0266770119e7591bae8be873a0971e61b9755200350e3be397",
+        "bytes": 26624,
+        "docKeyCandidateCount": 40
+      },
+      {
+        "name": "H11555B答案.pdf",
+        "kind": "pdf",
+        "sha256": "7c710c6a0c691fa1ab01373ab24b42a4284eb0481337321b5f4df9e8358e9d75",
+        "bytes": 38579,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11555B试卷.doc",
+        "kind": "doc",
+        "sha256": "88f94c1cdc6a5a75fa49db35ddcd4cd1c38d3778db74c82432a6be43614905cf",
+        "bytes": 12963840
+      },
+      {
+        "name": "H11555B试卷.pdf",
+        "kind": "pdf",
+        "sha256": "a4daad45e38da08fb3f79e9d4189c79ba50fd62c5b2e95249d1957b3b32c4f61",
+        "bytes": 506158,
+        "pages": 10,
+        "textChars": 2220,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11555B答案.pdf",
+      "H11555B答案.doc"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11555C",
+    "files": [
+      {
+        "name": "H11555C.mp3",
+        "kind": "mp3",
+        "sha256": "1902ece76b398df3c691898dc9fa1ea4e2900ded6332b487e66f43e246d261a3",
+        "bytes": 3585860
+      },
+      {
+        "name": "H11555C听力文本.doc",
+        "kind": "doc",
+        "sha256": "0278865a59c075eb8ed7677f271766cda48c6a4d9dd45fbf21051dae6c2732b5",
+        "bytes": 32768
+      },
+      {
+        "name": "H11555C听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "d01e5fe6342dbc84998737f9ef55d81ff105b56001bcc342354ec451fc65a79c",
+        "bytes": 72772,
+        "pages": 3,
+        "textChars": 685,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11555C答案.doc",
+        "kind": "doc",
+        "sha256": "ae6b9962cfc8c86efb858d7ffcd94db1d1161f2ff9368e9f09bc14aba241b169",
+        "bytes": 26624,
+        "docKeyCandidateCount": 40
+      },
+      {
+        "name": "H11555C答案.pdf",
+        "kind": "pdf",
+        "sha256": "c5c6679d3dd66938779e1dcfcc9f4aad551e6273cfade3901f0acf1f910459c5",
+        "bytes": 38508,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11555C试卷.doc",
+        "kind": "doc",
+        "sha256": "d03e6dc6c26883f4a5c88c69c8b4e1d33127a2bb159a4b7d802f02817f29711c",
+        "bytes": 12454400
+      },
+      {
+        "name": "H11555C试卷.pdf",
+        "kind": "pdf",
+        "sha256": "2f0f952ca51ef71ec7af48f1e2e84e9a20e00dd1f3c4de81968764ca7948f31d",
+        "bytes": 470291,
+        "pages": 10,
+        "textChars": 2310,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11555C答案.pdf",
+      "H11555C答案.doc"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11555D",
+    "files": [
+      {
+        "name": "H11555D.mp3",
+        "kind": "mp3",
+        "sha256": "fb6e084588bf0de8ae6b4a201d3efb8220b1a9165de1b601bbf51c83575c6693",
+        "bytes": 3741341
+      },
+      {
+        "name": "H11555D听力文本.doc",
+        "kind": "doc",
+        "sha256": "e4f2f2408fb452f53fa00a0a72307ec6941766a79006bac63a6566dac567cd11",
+        "bytes": 33280
+      },
+      {
+        "name": "H11555D听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "972eaf400bc76054325257600b94f4cf0d89c51711ffad0a364a5ac0d5a21b3b",
+        "bytes": 76147,
+        "pages": 3,
+        "textChars": 715,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H11555D答案.doc",
+        "kind": "doc",
+        "sha256": "e42d95f43be44d4607f2a58dd23bf88c34c7cedf47b01664e9114423d3e2d41e",
+        "bytes": 27648,
+        "docKeyCandidateCount": 40
+      },
+      {
+        "name": "H11555D答案.pdf",
+        "kind": "pdf",
+        "sha256": "8d3e4323e836556d3cc7824a55ea3cad9b46ca8c7e7cdb6d8b860ebca5af5a23",
+        "bytes": 38474,
+        "pages": 1,
+        "textChars": 254,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 40
+      },
+      {
+        "name": "H11555D试卷.doc",
+        "kind": "doc",
+        "sha256": "796c39cf1420516d628fa29f166abea22ac5adaba7c12fe890106c1782431b99",
+        "bytes": 15820800
+      },
+      {
+        "name": "H11555D试卷.pdf",
+        "kind": "pdf",
+        "sha256": "8855c85c6b6df41ac475071565ebe2e0065f57fa725bcfcd7f0c8a84c63c2091",
+        "bytes": 432416,
+        "pages": 9,
+        "textChars": 2250,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H11555D答案.pdf",
+      "H11555D答案.doc"
+    ]
+  },
+  {
+    "level": 1,
+    "folder": "11556",
+    "files": [
+      {
+        "name": "H11556.mp3",
+        "kind": "mp3",
+        "sha256": "0bd3a83191713442c6fa544027059ae40849ad0d8462cf608c638052703dac66",
+        "bytes": 34991796
+      },
+      {
+        "name": "H11556.pdf",
+        "kind": "pdf",
+        "sha256": "740e8dd1e451f4a9dfe15cd728c567aa9347cc8754bfc11becf1cd846a7139eb",
+        "bytes": 2947290,
+        "pages": 10,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 3,
+    "folder": "30000",
+    "files": [
+      {
+        "name": "HSK30000.pdf",
+        "kind": "pdf",
+        "sha256": "83ea0340f01eba535a9314df52ccc7a2a3f84beb13849ca506d946e4d1f1ef7e",
+        "bytes": 4951322,
+        "pages": 33,
+        "textChars": 10621,
+        "answerPages": [
+          3,
+          4,
+          26,
+          31,
+          32
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "level-3.wma",
+        "kind": "wma",
+        "sha256": "fa9292af2eaf78fe9e00a5f08a7c3329d1b276cb285330e3ea81cc2263e61212",
+        "bytes": 25590919
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "HSK30000.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31001",
+    "files": [
+      {
+        "name": "H31001.mp3",
+        "kind": "mp3",
+        "sha256": "9be2a614748eb2f4a712a9373098f8f143bd1953efa8370abd42d9e238aa4e4d",
+        "bytes": 87044592
+      },
+      {
+        "name": "H31001.pdf",
+        "kind": "pdf",
+        "sha256": "fafdab23a1a63a7f571bf44fb8dd0df8907f7c20d4b0c0840fac1c2b8ac3194f",
+        "bytes": 604662,
+        "pages": 22,
+        "textChars": 7226,
+        "answerPages": [
+          21
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "HSK3 - H31001.mp3",
+        "kind": "mp3",
+        "sha256": "9be2a614748eb2f4a712a9373098f8f143bd1953efa8370abd42d9e238aa4e4d",
+        "bytes": 87044592
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31001.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31002",
+    "files": [
+      {
+        "name": "H31002.mp3",
+        "kind": "mp3",
+        "sha256": "6ae4863b11027316cd3f82ac11c200567e2440c255ab1b938f6ac98a22dadee1",
+        "bytes": 87066516
+      },
+      {
+        "name": "H31002.pdf",
+        "kind": "pdf",
+        "sha256": "a3e5f3c59d86b6b68e085f0f656121e958bdb7edb8f372752bd7be0b86387717",
+        "bytes": 602196,
+        "pages": 22,
+        "textChars": 7112,
+        "answerPages": [
+          21
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "HSK3 - H31002.mp3",
+        "kind": "mp3",
+        "sha256": "6ae4863b11027316cd3f82ac11c200567e2440c255ab1b938f6ac98a22dadee1",
+        "bytes": 87066516
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31002.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31003",
+    "files": [
+      {
+        "name": "H31003.mp3",
+        "kind": "mp3",
+        "sha256": "cd7fe5ece53354cef62e7c1ed498afae33e7fcc92a3542a22f11dcba7bc46fa7",
+        "bytes": 86636388
+      },
+      {
+        "name": "H31003.pdf",
+        "kind": "pdf",
+        "sha256": "e03b2ec903fa1a707276e1df3a9e40648f73c3769aa977bd9f509de8160e902a",
+        "bytes": 593461,
+        "pages": 22,
+        "textChars": 7276,
+        "answerPages": [
+          21
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "HSK3 - H31003.mp3",
+        "kind": "mp3",
+        "sha256": "cd7fe5ece53354cef62e7c1ed498afae33e7fcc92a3542a22f11dcba7bc46fa7",
+        "bytes": 86636388
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31003.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31004",
+    "files": [
+      {
+        "name": "H31004.mp3",
+        "kind": "mp3",
+        "sha256": "f58d71ab4125e171ece1e01edc8b40f213744d59503429c01a4377958f0c622b",
+        "bytes": 87391200
+      },
+      {
+        "name": "H31004.pdf",
+        "kind": "pdf",
+        "sha256": "3a718f54277c99d516060a451b3ba9c74161b2dc6ddf528480eb205d19c883fd",
+        "bytes": 587285,
+        "pages": 22,
+        "textChars": 7276,
+        "answerPages": [
+          21
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31004_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "2e3586d4a86c0e1391f50eac232902d563a6a3067211cac31a37bcafac0e0a16",
+        "bytes": 153919,
+        "pages": 6,
+        "textChars": 2883,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31004_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "7b42d48bf3b13868c426a9c4eef2e9522dbd908581eaf3c1b6afc82ae3a6995a",
+        "bytes": 30530,
+        "pages": 2,
+        "textChars": 516,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31004_35797__21367.pdf",
+        "kind": "pdf",
+        "sha256": "a84fc716feb186392a805a559b6c9c2848fb5820c638eb48be538b21f61114b7",
+        "bytes": 525279,
+        "pages": 14,
+        "textChars": 3817,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "HSK3 - H31004.mp3",
+        "kind": "mp3",
+        "sha256": "f58d71ab4125e171ece1e01edc8b40f213744d59503429c01a4377958f0c622b",
+        "bytes": 87391200
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31004.pdf",
+      "H31004_31572__26696.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31005",
+    "files": [
+      {
+        "name": "H31005.mp3",
+        "kind": "mp3",
+        "sha256": "da8ed352548415023226d1ffe7c7cea8dc7d1441ade8db5cf1ec680b53fa0060",
+        "bytes": 86898432
+      },
+      {
+        "name": "H31005.pdf",
+        "kind": "pdf",
+        "sha256": "0dc8e5a2524319a6bb8367d018544fb5c097761b91cce7de8c9d58c1c9f57591",
+        "bytes": 610484,
+        "pages": 22,
+        "textChars": 7146,
+        "answerPages": [
+          21
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31005_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "7a84f7e24ef1ed71acbbd54e571bc3830c119658510be9b385981dc26629dd14",
+        "bytes": 157075,
+        "pages": 6,
+        "textChars": 2859,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31005_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "5c02736ecc410f620e6db026dfccd53a12503512c7ed40d0cee02c43df4a2707",
+        "bytes": 31403,
+        "pages": 2,
+        "textChars": 522,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31005_35797__21367.pdf",
+        "kind": "pdf",
+        "sha256": "d4969f287911ab20c15120a9d7dc0f5d67defe8e77a1c7c486751ea8e68d71a2",
+        "bytes": 543998,
+        "pages": 14,
+        "textChars": 3705,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "HSK3 - H31005.mp3",
+        "kind": "mp3",
+        "sha256": "da8ed352548415023226d1ffe7c7cea8dc7d1441ade8db5cf1ec680b53fa0060",
+        "bytes": 86898432
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31005.pdf",
+      "H31005_31572__26696.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31006",
+    "files": [
+      {
+        "name": "H31006 答案.pdf",
+        "kind": "pdf",
+        "sha256": "00d08dd88d43d24e2aac3d1d65049d72482d2286b482b4b295249419608ac15d",
+        "bytes": 139508,
+        "pages": 2,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31006.mp3",
+        "kind": "mp3",
+        "sha256": "3a0c4a28eb5b86b8f7c4794523584147a37ae888ebe5973e16f9e0db98e2d058",
+        "bytes": 34484976
+      },
+      {
+        "name": "H31006.pdf",
+        "kind": "pdf",
+        "sha256": "f91a81b1301046c712789c3bf8c7eba5b5649bd493d7ec5d26de98b6c5e165dd",
+        "bytes": 1469537,
+        "pages": 14,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31006_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "d2b25ad88172480b00c6c4e0ea3c1160048e7984637cb27be516c20f16a8361a",
+        "bytes": 152616,
+        "pages": 6,
+        "textChars": 2869,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31006_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "ec26502a433c57fc5c06284ac41da7cd735fa6bcd1ff17e1a18afdddbb8188ac",
+        "bytes": 32784,
+        "pages": 2,
+        "textChars": 523,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31006_35797__21367.pdf",
+        "kind": "pdf",
+        "sha256": "f47a96411b43e35c814c269f79336c5e032d8e47190335348f5244bd55c40415",
+        "bytes": 538356,
+        "pages": 14,
+        "textChars": 3683,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "HSK3 - H31006.mp3",
+        "kind": "mp3",
+        "sha256": "e989601c3dcd08d387af58b669afcbfb7eec1bfefc927862824b53cb6d91a903",
+        "bytes": 34124416
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31006_31572__26696.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31007",
+    "files": [
+      {
+        "name": "H31007 答案.pdf",
+        "kind": "pdf",
+        "sha256": "460c2946a26d538155d183e96b72b8ee174f64ebb1698b372fbeece8e7e8951f",
+        "bytes": 135477,
+        "pages": 2,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31007.mp3",
+        "kind": "mp3",
+        "sha256": "ebda4b0b4af70bf6dc8306bc3b50f1eabbf7985a89ac8bab14b7854cf6e2a56c",
+        "bytes": 34674311
+      },
+      {
+        "name": "H31007.pdf",
+        "kind": "pdf",
+        "sha256": "06ed24398c335d24e1e3d99a697194b658720caefdb1187d9c2fe6dd5255cc57",
+        "bytes": 1337113,
+        "pages": 14,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31007_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "bbac3895a007b2270192b3b3edbb8aa3ee6d0417f6e45ea4b6141ee881d92054",
+        "bytes": 158891,
+        "pages": 6,
+        "textChars": 2862,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31007_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "8a70ec8fca1faf164ff313152783b9a20da8e602cdac36265279216661cad394",
+        "bytes": 30204,
+        "pages": 2,
+        "textChars": 509,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31007_35797__21367.pdf",
+        "kind": "pdf",
+        "sha256": "f0bbe5a856a396245a540c4412eb2bb3b5b3a9f7361927b1f2f5d2470a4fdd20",
+        "bytes": 525528,
+        "pages": 14,
+        "textChars": 3701,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "HSK3 - H31007.mp3",
+        "kind": "mp3",
+        "sha256": "e53c2b84b9ab98298f1d45fed4f816b9cebdde7100f3e5cb3caddb273c5764d8",
+        "bytes": 32114304
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31007_31572__26696.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31008",
+    "files": [
+      {
+        "name": "H31008.mp3",
+        "kind": "mp3",
+        "sha256": "0ba0068aae2fb02bd57f4b24f67ebeef2cea70a65055772d75ecedca7ae7d499",
+        "bytes": 17568917
+      },
+      {
+        "name": "H31008.pdf",
+        "kind": "pdf",
+        "sha256": "ae2482e27125c693c5f7754195296b21e938ae44f99f489bf037ba3be156a63e",
+        "bytes": 671723,
+        "pages": 22,
+        "textChars": 7055,
+        "answerPages": [
+          21
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31008_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "cc0000d96583d71790df2159e82a55efe9d3a3607310423c440a7e28b3252ff3",
+        "bytes": 151842,
+        "pages": 6,
+        "textChars": 2882,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31008_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "970f3d16c58a7b2be36ef437a4eec30c615ada6a1e136a951c9d6bcdf1a44640",
+        "bytes": 30803,
+        "pages": 2,
+        "textChars": 505,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31008_35797__21367.pdf",
+        "kind": "pdf",
+        "sha256": "71c8f0142990ca611f8a198e4d1ac3bc2fd4af291d23c638945497445f933b14",
+        "bytes": 526408,
+        "pages": 14,
+        "textChars": 3694,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "HSK3 - H31008.mp3",
+        "kind": "mp3",
+        "sha256": "bdfc950fd86f8648a9099ff0946079bd5f5136c56be717d433ad117af989cd7e",
+        "bytes": 32891520
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31008.pdf",
+      "H31008_31572__26696.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31009",
+    "files": [
+      {
+        "name": "H31009_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "630d0ac817e385dd5cb2100edf0272527e6106e56b8b1fdaa3fedecb3166b03b",
+        "bytes": 150490,
+        "pages": 6,
+        "textChars": 2863,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31009_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "7f0f9c83c13e9bd2db2713636745a17331fd604d9d7619bd0772223d5a11b36f",
+        "bytes": 32487,
+        "pages": 2,
+        "textChars": 508,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31009_35797__21367.pdf",
+        "kind": "pdf",
+        "sha256": "c79b0a55fede5a9b7a6ebaf07da39e3c105d0c1c9f53df42723fa2ae214c6c43",
+        "bytes": 545971,
+        "pages": 14,
+        "textChars": 3686,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "HSK3 - H31009.mp3",
+        "kind": "mp3",
+        "sha256": "5457df73fbdf1ad33f55e77889984c4ec44bfbeaac3b393592a13f308d957e07",
+        "bytes": 33884288
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31009_31572__26696.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31110",
+    "files": [
+      {
+        "name": "H31110_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "c9d4738fc31d16175ebcefa9855d9c00a7c4ffe9c26497b59e2d4a26de7f89c7",
+        "bytes": 159639,
+        "pages": 6,
+        "textChars": 2858,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31110_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "7972b246edcca15b883047565f5702801a9d8ecfcaf71aa82e35d58a08416069",
+        "bytes": 33081,
+        "pages": 2,
+        "textChars": 514,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31110_35797__21367.pdf",
+        "kind": "pdf",
+        "sha256": "306c4f9f367bf8edc8c51d636f479612aaebaefde1bc725fa44c09e2eb2b8f2d",
+        "bytes": 542135,
+        "pages": 14,
+        "textChars": 3676,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "HSK3 - H31110.mp3",
+        "kind": "mp3",
+        "sha256": "fcf54ca217aef537b56de8e28f3bbc803326589cb164e0fdf01de8bfaf455ebe",
+        "bytes": 33527424
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31110_31572__26696.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31111",
+    "files": [
+      {
+        "name": "H31111_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "6b97b338da87bf2b1a43c43fd515aeed4fb76e61959611de512f1a522c29febd",
+        "bytes": 150456,
+        "pages": 6,
+        "textChars": 2856,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31111_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "66bebeb93254ef91ccc3abcc805a70b3f416f24b9bf7fbcc5d3d2c3ca37155e8",
+        "bytes": 31001,
+        "pages": 2,
+        "textChars": 513,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31111_35797__21367.pdf",
+        "kind": "pdf",
+        "sha256": "9ffbd787f050bafa6e71a4ac798f61a25beaea99e3a0911da9f2bd3eab50fc17",
+        "bytes": 540701,
+        "pages": 14,
+        "textChars": 3659,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "HSK3 - H31111.mp3",
+        "kind": "mp3",
+        "sha256": "16c4db8a4467b33d487b55fea94e8887ecf6a302e343290b20effeb12c55a490",
+        "bytes": 33356416
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31111_31572__26696.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31218",
+    "files": [
+      {
+        "name": "H31218.doc",
+        "kind": "doc",
+        "sha256": "813af6cc51a99a0f9e0ee9f1ee2ff2e6330f3d8156042812887b0a6f00d69341",
+        "bytes": 2736640
+      },
+      {
+        "name": "H31218.pdf",
+        "kind": "pdf",
+        "sha256": "934b7b710ba67a014d84c6473db00a02c648e6cd229143ffff76824c1dee30dc",
+        "bytes": 492547,
+        "pages": 14,
+        "textChars": 3610,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31218.wma",
+        "kind": "wma",
+        "sha256": "4af25769b0c9f8aeb49eecd4db07aea5e26eeb13eac150eeebb6423d91d649cb",
+        "bytes": 37325322
+      },
+      {
+        "name": "H31218_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "45d4de89d513ef6391fd9d3995eb11ba8ea9563a92558031b3fe5ada3d7b1fcf",
+        "bytes": 154444,
+        "pages": 6,
+        "textChars": 2863,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31218_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "b96c76bc444bfe9acb9ee7c15d1f3639983a8c9e9f2028c5161f50f23bc2f7cc",
+        "bytes": 31488,
+        "pages": 2,
+        "textChars": 504,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31218听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "45d4de89d513ef6391fd9d3995eb11ba8ea9563a92558031b3fe5ada3d7b1fcf",
+        "bytes": 154444,
+        "pages": 6,
+        "textChars": 2863,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31218答案.pdf",
+        "kind": "pdf",
+        "sha256": "b96c76bc444bfe9acb9ee7c15d1f3639983a8c9e9f2028c5161f50f23bc2f7cc",
+        "bytes": 31488,
+        "pages": 2,
+        "textChars": 504,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "HSK3 - H31218.mp3",
+        "kind": "mp3",
+        "sha256": "50eb7a5cb4d2c89d9cbae0d980c384df84df795682358486b769ab1e6d4ea1d1",
+        "bytes": 32403072
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31218_31572__26696.pdf",
+      "H31218答案.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31219",
+    "files": [
+      {
+        "name": "H31219.doc",
+        "kind": "doc",
+        "sha256": "0af37fb6ce5dbe0ba4d2c919b24b745371654975f682dd826b3a1512a76074aa",
+        "bytes": 2704896
+      },
+      {
+        "name": "H31219.pdf",
+        "kind": "pdf",
+        "sha256": "0808ce39adb74e3d970e0cf2bb7536fc95c2aee648b8e1fd9ad0c3a4166e7a0c",
+        "bytes": 493715,
+        "pages": 14,
+        "textChars": 3632,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31219.wma",
+        "kind": "wma",
+        "sha256": "3a91eaa94a98eb9bebe260784c6478982e532158ee45a299fc98b9284d5fe7cc",
+        "bytes": 37520522
+      },
+      {
+        "name": "H31219_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "f10351684b08977ff2ccb93a72208a0e0b89ba615158c62809652e62e62e3f0e",
+        "bytes": 152993,
+        "pages": 6,
+        "textChars": 2881,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31219_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "7d11ac16ae732d970612a306102e156f5b343c41fe8e7fdb7a142d600f66ea31",
+        "bytes": 31202,
+        "pages": 2,
+        "textChars": 504,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31219听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "f10351684b08977ff2ccb93a72208a0e0b89ba615158c62809652e62e62e3f0e",
+        "bytes": 152993,
+        "pages": 6,
+        "textChars": 2881,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31219答案.pdf",
+        "kind": "pdf",
+        "sha256": "7d11ac16ae732d970612a306102e156f5b343c41fe8e7fdb7a142d600f66ea31",
+        "bytes": 31202,
+        "pages": 2,
+        "textChars": 504,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "HSK3 - H31219.mp3",
+        "kind": "mp3",
+        "sha256": "e3e2414f6a465b1c30b6c805b005817fc38bf8e1b652b1e510dfffd33dc7f7fb",
+        "bytes": 32609920
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31219_31572__26696.pdf",
+      "H31219答案.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31220",
+    "files": [
+      {
+        "name": "H31220.doc",
+        "kind": "doc",
+        "sha256": "7c37873ef5dcf17bc141bf31de265d8eac8d890cac2da2f81040dcdce372fbd9",
+        "bytes": 2419200
+      },
+      {
+        "name": "H31220.pdf",
+        "kind": "pdf",
+        "sha256": "38af7e0d69000b25026fda92b79bebee208e57c2a4336024c69782299f22f053",
+        "bytes": 494503,
+        "pages": 14,
+        "textChars": 3629,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31220.wma",
+        "kind": "wma",
+        "sha256": "6762b14cf2a353cffc362c494b45600f7d9bf44dd6e900d0e4c0734ec932ec0b",
+        "bytes": 37488522
+      },
+      {
+        "name": "H31220_21548__21147__26448__26009.pdf",
+        "kind": "pdf",
+        "sha256": "d9d6c81d1c4a06a4d1cb98d20f357548c0958659ff8600e3aac5c46dc9c03775",
+        "bytes": 153218,
+        "pages": 6,
+        "textChars": 2856,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31220_31572__26696.pdf",
+        "kind": "pdf",
+        "sha256": "75079ebe7604b130820e71075fe4a6e0e564faae01d0478e7d6e2cf9321f2754",
+        "bytes": 30959,
+        "pages": 2,
+        "textChars": 503,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31220听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "d9d6c81d1c4a06a4d1cb98d20f357548c0958659ff8600e3aac5c46dc9c03775",
+        "bytes": 153218,
+        "pages": 6,
+        "textChars": 2856,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31220答案.pdf",
+        "kind": "pdf",
+        "sha256": "75079ebe7604b130820e71075fe4a6e0e564faae01d0478e7d6e2cf9321f2754",
+        "bytes": 30959,
+        "pages": 2,
+        "textChars": 503,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "HSK3 - H31220.mp3",
+        "kind": "mp3",
+        "sha256": "2416a0bb2b0f139af2cae8caba7602d7c352f3d36efd3932f4650a339e909b94",
+        "bytes": 33176704
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31220_31572__26696.pdf",
+      "H31220答案.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31221",
+    "files": [
+      {
+        "name": "H31221.doc",
+        "kind": "doc",
+        "sha256": "a1a9424c7736fb3fc0b9adca0a1bc413d0764578532a0eec70628c7e1e5fa8ca",
+        "bytes": 3445248
+      },
+      {
+        "name": "H31221.pdf",
+        "kind": "pdf",
+        "sha256": "c008fe29b97d344f41823b13a02bab2b55eaf639d1c01cd08b91cdbbe02dc90f",
+        "bytes": 507306,
+        "pages": 14,
+        "textChars": 3627,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31221.wma",
+        "kind": "wma",
+        "sha256": "79e13a5ae0c2631a2660f8d253113c8f7a967ad52ad9c0d7e2800d25df991686",
+        "bytes": 37254922
+      },
+      {
+        "name": "H31221_answers.pdf",
+        "kind": "pdf",
+        "sha256": "038854c35d2f80cc43e0af8bb05d25435ef75a2006a958e3d0d603366670b4ef",
+        "bytes": 32081,
+        "pages": 2,
+        "textChars": 511,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31221_scripts.pdf",
+        "kind": "pdf",
+        "sha256": "451c80e5090b3fe57c66405c8adac9a17c274bf1af5bc2975d2a8dd3b613f8c9",
+        "bytes": 154755,
+        "pages": 6,
+        "textChars": 2882,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31221听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "451c80e5090b3fe57c66405c8adac9a17c274bf1af5bc2975d2a8dd3b613f8c9",
+        "bytes": 154755,
+        "pages": 6,
+        "textChars": 2882,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31221答案.pdf",
+        "kind": "pdf",
+        "sha256": "038854c35d2f80cc43e0af8bb05d25435ef75a2006a958e3d0d603366670b4ef",
+        "bytes": 32081,
+        "pages": 2,
+        "textChars": 511,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "HSK3 - H31221.mp3",
+        "kind": "mp3",
+        "sha256": "679d3cf39077daa2ba8b6e2a3d63a65b7db5d35c705ad2e4d98e05ae69c9eb58",
+        "bytes": 33431168
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31221_answers.pdf",
+      "H31221答案.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31327",
+    "files": [
+      {
+        "name": "H31327.doc",
+        "kind": "doc",
+        "sha256": "b18db8a2f931a07e9aeb6610b6bb9c3f897af1fed3a30e79568b0ee17640b88a",
+        "bytes": 3421696
+      },
+      {
+        "name": "H31327.pdf",
+        "kind": "pdf",
+        "sha256": "6587b4b848835b91ef7ae8e872ef5d37935353108065ea50fac184e4f621605f",
+        "bytes": 490280,
+        "pages": 14,
+        "textChars": 3644,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31327.wma",
+        "kind": "wma",
+        "sha256": "b7046885a46bc98a70e328db39736bee445f8dd3ce43a5215938aa5df7ab5fdb",
+        "bytes": 148176544
+      },
+      {
+        "name": "H31327听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "54c8038231681bc9b12532bea421a1c9b0dc8054f6f11000d33293173e03d029",
+        "bytes": 195733,
+        "pages": 6,
+        "textChars": 2898,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31327答案.pdf",
+        "kind": "pdf",
+        "sha256": "72927ceac906d2f6299fdf1ab5f11f13ffa7fbe14b10a0a934820c619f77efa2",
+        "bytes": 59579,
+        "pages": 2,
+        "textChars": 511,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31327答案.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31328",
+    "files": [
+      {
+        "name": "H31328.doc",
+        "kind": "doc",
+        "sha256": "071cc1aa52e219b0afa1eab1e359f7edd4c9606c7a973533d45ea58c57ed2993",
+        "bytes": 2655744
+      },
+      {
+        "name": "H31328.mp3",
+        "kind": "mp3",
+        "sha256": "3c9f8bf5f38738498427f34bf938bc27768186125ebd1a68d7ccb8002ecfbb51",
+        "bytes": 17172660
+      },
+      {
+        "name": "H31328.pdf",
+        "kind": "pdf",
+        "sha256": "f51392405313a39c8bccbb85d723b21f19084815a941bacde43e4cfcf7badfd6",
+        "bytes": 599526,
+        "pages": 16,
+        "textChars": 4458,
+        "answerPages": [
+          15
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31328.wma",
+        "kind": "wma",
+        "sha256": "47b822eddb1e8210cf7557cb0b41a2ec887a5727a396f793d73fb77b55c91692",
+        "bytes": 145827744
+      },
+      {
+        "name": "H31328听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "5e38e7cd7ae728706e24960ad027ef45795953650dd46957b69c7f45967ca482",
+        "bytes": 191311,
+        "pages": 6,
+        "textChars": 2886,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31328答案.pdf",
+        "kind": "pdf",
+        "sha256": "679d1cb0a6a08972b7dcc370fb8a75b86b319ede68871dbd87718d54623dc78c",
+        "bytes": 48271,
+        "pages": 2,
+        "textChars": 511,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31328.pdf",
+      "H31328答案.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31329",
+    "files": [
+      {
+        "name": "H31329.doc",
+        "kind": "doc",
+        "sha256": "135de290221f0be4c585d9672d300df19c32ff53eacfab7febd4aaebe7d47b92",
+        "bytes": 4552192
+      },
+      {
+        "name": "H31329.mp3",
+        "kind": "mp3",
+        "sha256": "ac50645779c5adcc8277fa487bf9b59d50a04b6a4a2b6909c077a8e690bc6cbf",
+        "bytes": 17795862
+      },
+      {
+        "name": "H31329.pdf",
+        "kind": "pdf",
+        "sha256": "b588493ddcc776c803c8b95363850e51a22745cf37ecc4d268e60f47152a0f64",
+        "bytes": 544856,
+        "pages": 16,
+        "textChars": 4454,
+        "answerPages": [
+          15
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31329.wma",
+        "kind": "wma",
+        "sha256": "0d621e0ea76c55584279d3a044c4d444823852d60ddd11bca7996c51df625d78",
+        "bytes": 149558944
+      },
+      {
+        "name": "H31329听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "60b7580ca24bc0aae67a0013c8dfade4e642d6ed572388277e9a0e9122458518",
+        "bytes": 191107,
+        "pages": 6,
+        "textChars": 2856,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31329答案.pdf",
+        "kind": "pdf",
+        "sha256": "9e9a66c61e0dee672e02da3d68027b964c193a0988f108ad282a65f910140870",
+        "bytes": 47581,
+        "pages": 2,
+        "textChars": 511,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31329.pdf",
+      "H31329答案.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31330",
+    "files": [
+      {
+        "name": "H31330.doc",
+        "kind": "doc",
+        "sha256": "b8359b55086e8494184e148cf26007220164a0dc16ba456d605fdd2493f04372",
+        "bytes": 4185600
+      },
+      {
+        "name": "H31330.mp3",
+        "kind": "mp3",
+        "sha256": "bfe42e5363af0281263a1eab5c854191e441d717c582830431ad51a21d99646a",
+        "bytes": 17718351
+      },
+      {
+        "name": "H31330.pdf",
+        "kind": "pdf",
+        "sha256": "9872d8aaeb2849eeba624c664262ee657740e4f5a26f6f2e59678d2617a17927",
+        "bytes": 538680,
+        "pages": 16,
+        "textChars": 4448,
+        "answerPages": [
+          15
+        ],
+        "keyCandidateCount": 70
+      },
+      {
+        "name": "H31330.wma",
+        "kind": "wma",
+        "sha256": "7b312f60065a781e7d9db8020199191fb082864b999938845bae4bb0f8062d38",
+        "bytes": 147011744
+      },
+      {
+        "name": "H31330听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "41f9851c57960d470d837fc627817ddfea83e1937efdc94360326ed0a13f74b7",
+        "bytes": 194365,
+        "pages": 6,
+        "textChars": 2898,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31330答案.pdf",
+        "kind": "pdf",
+        "sha256": "2d46a0480e1f4e849544aba68a8edadf0267051b006d7b51a02537feea8fe22c",
+        "bytes": 46833,
+        "pages": 2,
+        "textChars": 507,
+        "answerPages": [
+          1
+        ],
+        "keyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31330.pdf",
+      "H31330答案.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31331",
+    "files": [
+      {
+        "name": "H31331.mp3",
+        "kind": "mp3",
+        "sha256": "caa687d9bd18cbf25e5a596dfd6bbc8afcbb49990d79fdf1d72044baeb9aee98",
+        "bytes": 86925576
+      },
+      {
+        "name": "H31331.pdf",
+        "kind": "pdf",
+        "sha256": "4219f69250875251659fc3b1d5c5789a4a2cf9477dfad9ff0a9fde70e3f29fd9",
+        "bytes": 3570729,
+        "pages": 14,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31331答案.docx",
+        "kind": "docx",
+        "sha256": "435ad24ee0f6f2979149009ad722e2fbaabb49d0fa5322f4df7710383daff99f",
+        "bytes": 19067,
+        "docKeyCandidateCount": 64
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 3,
+    "folder": "31332",
+    "files": [
+      {
+        "name": "H31332.mp3",
+        "kind": "mp3",
+        "sha256": "f509e57d0ff4a1218fd701e8f7fa046e130cbb5a0f48dabb61299a5836769008",
+        "bytes": 52003316
+      },
+      {
+        "name": "H31332.pdf",
+        "kind": "pdf",
+        "sha256": "0d623c9c8b9715390c10a4c92e649280dbe892a0355ecd9913190bf2ed627d5f",
+        "bytes": 377554,
+        "pages": 16,
+        "textChars": 4166,
+        "answerPages": [
+          15
+        ],
+        "keyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31332.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31333",
+    "files": [
+      {
+        "name": "H31333.mp3",
+        "kind": "mp3",
+        "sha256": "5af6815503b485ce5565a8748a446028ad61be913c612e93733f73e00c9dfe89",
+        "bytes": 17031657
+      },
+      {
+        "name": "H31333.pdf",
+        "kind": "pdf",
+        "sha256": "e8ba3c9a38c36904cc73b19dc3305385c6dbf623987b0143bd95c0b2689f3b34",
+        "bytes": 827508,
+        "pages": 22,
+        "textChars": 7417,
+        "answerPages": [
+          21
+        ],
+        "keyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31333.pdf"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31335",
+    "files": [
+      {
+        "name": "H31335.mp3",
+        "kind": "mp3",
+        "sha256": "64ddc42caf56c59df483aa72d29f71a47330f240b737eec0e86df4f22c716ef8",
+        "bytes": 84887688
+      },
+      {
+        "name": "H31335.pdf",
+        "kind": "pdf",
+        "sha256": "538bb54592b1e4a7dd75c17aa988d9680eec41f65d6a7b7b1c219893da4d0075",
+        "bytes": 3509757,
+        "pages": 14,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31335答案.docx",
+        "kind": "docx",
+        "sha256": "ca247b0f8556d188b32c58efba15acb5d9c5337a14bda370776035883bef9924",
+        "bytes": 20377,
+        "docKeyCandidateCount": 65
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 3,
+    "folder": "31438（缺听力，可做笔试）",
+    "files": [
+      {
+        "name": "H31438.pdf",
+        "kind": "pdf",
+        "sha256": "023b1634c65c54603ca7c95fcbe18964ac0d02f4c5204a95ed8ce7c54ebde32d",
+        "bytes": 235707,
+        "pages": 14,
+        "textChars": 3611,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31438答案.doc",
+        "kind": "doc",
+        "sha256": "a029b3e20cd894718fb81d3c0948ecea1ccc179ae015482396b305ff196781c1",
+        "bytes": 28672,
+        "docKeyCandidateCount": 70
+      }
+    ],
+    "audioPresent": false,
+    "textKeyCandidates": [
+      "H31438答案.doc"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31446",
+    "files": [
+      {
+        "name": "H31446.mp3",
+        "kind": "mp3",
+        "sha256": "9fffecdddaa856a2440220c7bdaf1359ca1a9097fb947f47595d86fcb2b2bf56",
+        "bytes": 89427000
+      },
+      {
+        "name": "H31446.pdf",
+        "kind": "pdf",
+        "sha256": "de6cf789894be903fe1c1bdaef56173c9c44d1f92f4c7291098acf3cfdb8c7af",
+        "bytes": 3683518,
+        "pages": 14,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31446卷答案.docx",
+        "kind": "docx",
+        "sha256": "c1682311fc565fe2329806e5e8b3d51f2c5ed3a27b0d24044a0a3a37a396aa03",
+        "bytes": 20287,
+        "docKeyCandidateCount": 64
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 3,
+    "folder": "31447",
+    "files": [
+      {
+        "name": "H31447.mp3",
+        "kind": "mp3",
+        "sha256": "11a29b5bd0379482c31dff163a6cd522b22c1a9d7497d8b4d3cd49bc0331cf3c",
+        "bytes": 87712752
+      },
+      {
+        "name": "H31447.pdf",
+        "kind": "pdf",
+        "sha256": "85e22172e2fdd7f83b35cb705559752f3ea70f38b6c4bee89f6beb4ee6156af0",
+        "bytes": 3632115,
+        "pages": 14,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31447卷答案.docx",
+        "kind": "docx",
+        "sha256": "4407b30a0e0d3af5ac4560cc65743b2ef4bfa4bfd8a29cddc8210370321e1840",
+        "bytes": 20095,
+        "docKeyCandidateCount": 64
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 3,
+    "folder": "31448",
+    "files": [
+      {
+        "name": "H31448.mp3",
+        "kind": "mp3",
+        "sha256": "0c6c466bbafb4e15059e243a2cb963f9f44371cff5ba353555434b66a890865a",
+        "bytes": 85498428
+      },
+      {
+        "name": "H31448.pdf",
+        "kind": "pdf",
+        "sha256": "bcced9cbb063bcf75bd2225fcbd0bd72ffd0dbda404eab8d1e571bc2342944a1",
+        "bytes": 3657336,
+        "pages": 14,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31448卷答案.docx",
+        "kind": "docx",
+        "sha256": "bae7b9413fb0c0def3ea4d9b933a56d91ddd3d0e918c3f2006c22bd1cc314347",
+        "bytes": 20154,
+        "docKeyCandidateCount": 64
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 3,
+    "folder": "31550",
+    "files": [
+      {
+        "name": "H31550.mp3",
+        "kind": "mp3",
+        "sha256": "930d0abf0056d7cccfd1a3b2411267763fa4dd67fd7d755d901d63e0695385df",
+        "bytes": 83181792
+      },
+      {
+        "name": "H31550.pdf",
+        "kind": "pdf",
+        "sha256": "bd465f028574f0b565401502109037867aadfca929bc4aa8200b571e71e0fa8a",
+        "bytes": 3587838,
+        "pages": 14,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H31550答案.docx",
+        "kind": "docx",
+        "sha256": "380d4406c758ac2b003670a815738e197f044d4d4c6440551fb89660b49647e9",
+        "bytes": 19004,
+        "docKeyCandidateCount": 64
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 3,
+    "folder": "31553B",
+    "files": [
+      {
+        "name": "H31553B.doc",
+        "kind": "doc",
+        "sha256": "44b54662db9a0be8d1d026e1445d76eaa4b8fe9344f77788fa55a29e19bea58a",
+        "bytes": 5767168
+      },
+      {
+        "name": "H31553B.mp3",
+        "kind": "mp3",
+        "sha256": "6f8f9e7afeecf04ecbc426b32ac116e1c9e9590435321fa875a68bfc915475b5",
+        "bytes": 9005223
+      },
+      {
+        "name": "H31553B.pdf",
+        "kind": "pdf",
+        "sha256": "48c68dca080fa33e3ce99390ff457453314b82f5fdb8a15165b71e9384ceb663",
+        "bytes": 233769,
+        "pages": 14,
+        "textChars": 3530,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31553B听力文本.doc",
+        "kind": "doc",
+        "sha256": "ffef06c2c6864ec71745b374678f386a0126041267ea6701b771503c0f9de1ee",
+        "bytes": 55043
+      },
+      {
+        "name": "H31553B答案.doc",
+        "kind": "doc",
+        "sha256": "f0680e1cd43a63fc85f4761a16763cb5fc17d3224602793addabab8009626759",
+        "bytes": 30720,
+        "docKeyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31553B答案.doc"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31553C",
+    "files": [
+      {
+        "name": "H31553C.doc",
+        "kind": "doc",
+        "sha256": "57d9a4dfa1425ea23a58e44a0a78260e6876ebde579c460d6322156c18c601e6",
+        "bytes": 2911744
+      },
+      {
+        "name": "H31553C.mp3",
+        "kind": "mp3",
+        "sha256": "022fdb23bd5de6ef0d57b65ce758b97ef05560c2fac18dc6fddd2f9163558209",
+        "bytes": 9040854
+      },
+      {
+        "name": "H31553C.pdf",
+        "kind": "pdf",
+        "sha256": "f0a69d2cbee8e9b3ebbd2db132d32b0804e5abd4f7a89d5df686dcec0046b8bb",
+        "bytes": 273673,
+        "pages": 14,
+        "textChars": 3623,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31553C听力文本.doc",
+        "kind": "doc",
+        "sha256": "7ff67a66504af884cef6216e6cb3f7c6eb66d5b5ab0782f0f977812e91013d01",
+        "bytes": 54543
+      },
+      {
+        "name": "H31553C答案.doc",
+        "kind": "doc",
+        "sha256": "531929db4e6d1d42fc8c2986a8e18753af032b0ca0bad4f744860e1002474ae2",
+        "bytes": 28672,
+        "docKeyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31553C答案.doc"
+    ]
+  },
+  {
+    "level": 3,
+    "folder": "31553D",
+    "files": [
+      {
+        "name": "H31553D.doc",
+        "kind": "doc",
+        "sha256": "8e90179ea544a3effe3dc4608d00df49f15c7544970eb29d4c6563a710c4e54e",
+        "bytes": 2646016
+      },
+      {
+        "name": "H31553D.mp3",
+        "kind": "mp3",
+        "sha256": "a5a844e02b8bcf1024fc543fa4d9949e2d637441be99469822083881c0622521",
+        "bytes": 9007626
+      },
+      {
+        "name": "H31553D.pdf",
+        "kind": "pdf",
+        "sha256": "e3d3d18e6106f4d1fbfad1636e9566651f42d4a5f9d8e92db57b82d8654dff3f",
+        "bytes": 274341,
+        "pages": 14,
+        "textChars": 3619,
+        "answerPages": [],
+        "keyCandidateCount": 20
+      },
+      {
+        "name": "H31553D听力文本.doc",
+        "kind": "doc",
+        "sha256": "5a2e7a5b75e9d9fc099804664246e50fddfc80a5c31249e0df3a44718540b3d3",
+        "bytes": 55354
+      },
+      {
+        "name": "H31553D答案.doc",
+        "kind": "doc",
+        "sha256": "fa5c8814b491c545b8b7b85ce730a47f12d7095c6c95df8562e06209e8939f78",
+        "bytes": 28672,
+        "docKeyCandidateCount": 70
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H31553D答案.doc"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "40000",
+    "files": [
+      {
+        "name": "HSK4 - H40000.mp3",
+        "kind": "mp3",
+        "sha256": "54ff23a6959bd89010c9b5f66ee4a1c5e1c453955562a321e2ebc8398e28fd3c",
+        "bytes": 20116608
+      },
+      {
+        "name": "HSK4样卷.pdf",
+        "kind": "pdf",
+        "sha256": "f385fefdb5a042fb69f129653355547b6537dc96447fdce14da5372baef3af40",
+        "bytes": 4645636,
+        "pages": 35,
+        "textChars": 12924,
+        "answerPages": [
+          3,
+          4,
+          8,
+          10,
+          16,
+          21,
+          28,
+          29,
+          34,
+          35
+        ],
+        "keyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "HSK4样卷.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41001",
+    "files": [
+      {
+        "name": "H41001.mp3",
+        "kind": "mp3",
+        "sha256": "3ae81d029251fd6ba9bd0f0522d515dc86647b292b551ec1b325bdc99caa05a7",
+        "bytes": 74161632
+      },
+      {
+        "name": "H41001.pdf",
+        "kind": "pdf",
+        "sha256": "f386635792a03936200ab21e698d41fcdf8945123e47dfbd9f589f25ed8e7874",
+        "bytes": 512560,
+        "pages": 24,
+        "textChars": 10062,
+        "answerPages": [
+          3,
+          5,
+          11,
+          14,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41001.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41002",
+    "files": [
+      {
+        "name": "H41002.mp3",
+        "kind": "mp3",
+        "sha256": "5daa6ee820a11d05d495b6f9423521757515b097232ad0444fc2fba0af6a70a1",
+        "bytes": 74856936
+      },
+      {
+        "name": "H41002.pdf",
+        "kind": "pdf",
+        "sha256": "64b0679af59defa676b7775e8e643cd67f820e41fce7199485ae909f538e9eca",
+        "bytes": 520404,
+        "pages": 24,
+        "textChars": 10343,
+        "answerPages": [
+          3,
+          5,
+          11,
+          15,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41002试题含答案.pdf",
+        "kind": "pdf",
+        "sha256": "64b0679af59defa676b7775e8e643cd67f820e41fce7199485ae909f538e9eca",
+        "bytes": 520404,
+        "pages": 24,
+        "textChars": 10343,
+        "answerPages": [
+          3,
+          5,
+          11,
+          15,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "HSK4 - H41002.mp3",
+        "kind": "mp3",
+        "sha256": "520a34360b7aa7fb288129e38ec926a6085962d9111ef540dfdf3f4d15feeba7",
+        "bytes": 74856936
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41002.pdf",
+      "H41002试题含答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41003",
+    "files": [
+      {
+        "name": "H41003.mp3",
+        "kind": "mp3",
+        "sha256": "95233a14a1d75054a82d8445c9b1161d7888156a1354734601f335faa6684ec9",
+        "bytes": 74901037
+      },
+      {
+        "name": "H41003.pdf",
+        "kind": "pdf",
+        "sha256": "dc7caa0d209d1e8bb4269123fe3ccd47d8193c70675b3ee06038c732d2f8aa04",
+        "bytes": 514627,
+        "pages": 24,
+        "textChars": 10153,
+        "answerPages": [
+          3,
+          5,
+          11,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41003试题含答案.pdf",
+        "kind": "pdf",
+        "sha256": "dc7caa0d209d1e8bb4269123fe3ccd47d8193c70675b3ee06038c732d2f8aa04",
+        "bytes": 514627,
+        "pages": 24,
+        "textChars": 10153,
+        "answerPages": [
+          3,
+          5,
+          11,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "HSK4 - H41003.mp3",
+        "kind": "mp3",
+        "sha256": "95233a14a1d75054a82d8445c9b1161d7888156a1354734601f335faa6684ec9",
+        "bytes": 74901037
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41003.pdf",
+      "H41003试题含答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41004",
+    "files": [
+      {
+        "name": "H41004.mp3",
+        "kind": "mp3",
+        "sha256": "36b88e981ad41bf6ee748368891bf68f2fe960a87cc0b87e79112bbf2f6a54eb",
+        "bytes": 15166901
+      },
+      {
+        "name": "H41004.pdf",
+        "kind": "pdf",
+        "sha256": "9e8b719a53f77f3941f8ba1b46fec4216a8c939ac62662efca65257f41c3644c",
+        "bytes": 519478,
+        "pages": 24,
+        "textChars": 10577,
+        "answerPages": [
+          3,
+          5,
+          11,
+          22,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41004听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "e143e78f0b2971cdef40ec3c46892f2df05cd07ffd67a8009969ec52de8821fe",
+        "bytes": 205341,
+        "pages": 6,
+        "textChars": 3893,
+        "answerPages": [
+          6
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41004答案.pdf",
+        "kind": "pdf",
+        "sha256": "23909bd93dc3f959aa29462d1c288f82e482cb6b0ddae873aaa039fee3641643",
+        "bytes": 62195,
+        "pages": 2,
+        "textChars": 749,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41004试题.pdf",
+        "kind": "pdf",
+        "sha256": "2c47fa8061be501b43750f9c2f7fb80f02ee2bd98bbd93f353a4d03c6404f67a",
+        "bytes": 446410,
+        "pages": 16,
+        "textChars": 5875,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41004试题含答案.pdf",
+        "kind": "pdf",
+        "sha256": "9e8b719a53f77f3941f8ba1b46fec4216a8c939ac62662efca65257f41c3644c",
+        "bytes": 519478,
+        "pages": 24,
+        "textChars": 10577,
+        "answerPages": [
+          3,
+          5,
+          11,
+          22,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "HSK4 - H41004.mp3",
+        "kind": "mp3",
+        "sha256": "f4cb4804b56c1cd8007073dab0de4c924d5eea2eae30fa28fcd61c101931f04b",
+        "bytes": 74877816
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41004.pdf",
+      "H41004答案.pdf",
+      "H41004试题含答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41005",
+    "files": [
+      {
+        "name": "H41005.mp3",
+        "kind": "mp3",
+        "sha256": "dea9c1cfe399bd834cd1da004ea0f12f47c2ae476afd5fc723355b6ecef4fa07",
+        "bytes": 74693281
+      },
+      {
+        "name": "H41005.pdf",
+        "kind": "pdf",
+        "sha256": "7679ee28ddfc5134d13bf9b5ce6388b60c551dda645798bf9356aae3774fea49",
+        "bytes": 514866,
+        "pages": 24,
+        "textChars": 10275,
+        "answerPages": [
+          3,
+          5,
+          10,
+          11,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41005听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "b14bd44ff98a56910def84f86441401d8986decf0e6928ca3f693834a0ef13a9",
+        "bytes": 191129,
+        "pages": 6,
+        "textChars": 3687,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41005答案.pdf",
+        "kind": "pdf",
+        "sha256": "5ec87b4a850f4a8689ae14175380fea02972def1ef0dccdeaadf8e45d39eda6e",
+        "bytes": 60074,
+        "pages": 2,
+        "textChars": 760,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41005试题.pdf",
+        "kind": "pdf",
+        "sha256": "7679ee28ddfc5134d13bf9b5ce6388b60c551dda645798bf9356aae3774fea49",
+        "bytes": 514866,
+        "pages": 24,
+        "textChars": 10275,
+        "answerPages": [
+          3,
+          5,
+          10,
+          11,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41005试题含答案.pdf",
+        "kind": "pdf",
+        "sha256": "85e256e2d616289431696481eb8a7c8f44626b414062b7eb714415b4d5bbce59",
+        "bytes": 438095,
+        "pages": 16,
+        "textChars": 5768,
+        "answerPages": [
+          3,
+          5,
+          10,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41005.mp3",
+        "kind": "mp3",
+        "sha256": "dea9c1cfe399bd834cd1da004ea0f12f47c2ae476afd5fc723355b6ecef4fa07",
+        "bytes": 74693281
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41005.pdf",
+      "H41005答案.pdf",
+      "H41005试题.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41006",
+    "files": [
+      {
+        "name": "H41006.mp3",
+        "kind": "mp3",
+        "sha256": "4a3fed42ae7bb96b0f7a89e661b98fada6f7d11ca6588735b88be5747ab3c6df",
+        "bytes": 29917518
+      },
+      {
+        "name": "H41006.pdf",
+        "kind": "pdf",
+        "sha256": "87a26bb3430559f439a14b83635b2c1d5772adc8730401a6491a564437493060",
+        "bytes": 1316327,
+        "pages": 16,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41006听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "0ef8459a63dece690c311eea1b9ad647d89c7b06b9a2790cd66d52a07cac2a37",
+        "bytes": 189361,
+        "pages": 6,
+        "textChars": 3711,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41006答案.pdf",
+        "kind": "pdf",
+        "sha256": "05f78bb05304fa301a350bf0311fb5edcab15e8a938bbc4ce72c56e1f69d7424",
+        "bytes": 61940,
+        "pages": 2,
+        "textChars": 774,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41006试题.pdf",
+        "kind": "pdf",
+        "sha256": "2ee10a2c34d82310e1d9db5c3281ac58275049edb7540f1c57e16403f3abd893",
+        "bytes": 442612,
+        "pages": 16,
+        "textChars": 5721,
+        "answerPages": [
+          3,
+          5,
+          6,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41006.mp3",
+        "kind": "mp3",
+        "sha256": "5e698488bfc2f7bd95aaa9872c9cc041e71b8dc443629f2171ba59579171dc64",
+        "bytes": 23734400
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41006答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41007",
+    "files": [
+      {
+        "name": "H41007.mp3",
+        "kind": "mp3",
+        "sha256": "9fbb8ad54796205539714b87c089fc99324e13fd33011088d97155b553a0586d",
+        "bytes": 29949701
+      },
+      {
+        "name": "H41007.pdf",
+        "kind": "pdf",
+        "sha256": "467e4f3afd72a50b47d9e6f683ce4a31b4a35bf62c76d15b97b04a732d544a0a",
+        "bytes": 610355,
+        "pages": 11,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41007听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "ddf6dfa1fdbee8faaafdb562cd067d552fd82e4fdb99721c4328f124cf15859e",
+        "bytes": 195544,
+        "pages": 6,
+        "textChars": 3758,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41007答案.pdf",
+        "kind": "pdf",
+        "sha256": "0e2c3d278f1a27355f22255f3c76aa4fa27a43ba00041a07671b1ba183e36c62",
+        "bytes": 58994,
+        "pages": 2,
+        "textChars": 736,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41007试题.pdf",
+        "kind": "pdf",
+        "sha256": "5d399cc31eaed4c573f9129e21cc99912b7d78239cf2759f8eb921ff53320349",
+        "bytes": 451540,
+        "pages": 16,
+        "textChars": 5741,
+        "answerPages": [
+          3,
+          5,
+          11,
+          15
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41007.mp3",
+        "kind": "mp3",
+        "sha256": "45283924c9c2bc66719ee4601cc67fe6b29a8e44b71b9eb0a12459b538d345c3",
+        "bytes": 25550976
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41007答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41008",
+    "files": [
+      {
+        "name": "H41008听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "ba273a71f04925b1c5606494aef77a055e6b25912a6699506e2cff7b588b40b5",
+        "bytes": 192662,
+        "pages": 6,
+        "textChars": 3722,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41008答案.pdf",
+        "kind": "pdf",
+        "sha256": "2941ab164ed7cb3b9145ebd01613815c8aead870882000a2e41fbffd8a9be23e",
+        "bytes": 61436,
+        "pages": 2,
+        "textChars": 738,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41008试题.pdf",
+        "kind": "pdf",
+        "sha256": "070dad5acb6a6b22c6b9563dfd7edc2182d67258a0981ead88056ac55dd0eaab",
+        "bytes": 443528,
+        "pages": 16,
+        "textChars": 5691,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41008.mp3",
+        "kind": "mp3",
+        "sha256": "92881637eab025e8a95b7b12009d9b7bb85f2575108a5972791f33ca6afc6ef0",
+        "bytes": 24871552
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41008答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41009",
+    "files": [
+      {
+        "name": "H41009听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "d553bec260cb78195983162a4a4cffcb53ac6539a69985b6a813a4cb830efae2",
+        "bytes": 188797,
+        "pages": 6,
+        "textChars": 3658,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41009答案.pdf",
+        "kind": "pdf",
+        "sha256": "c2186a4da176845679b6c3e0a58ecf1a2266c05ed21b1787075166a4bc46b1cf",
+        "bytes": 63758,
+        "pages": 2,
+        "textChars": 769,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41009试题.pdf",
+        "kind": "pdf",
+        "sha256": "ca70d3816d70abd953638be0a64b68fd76f688a1209f6a908ea2aababe2c03aa",
+        "bytes": 448562,
+        "pages": 16,
+        "textChars": 5739,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41009.mp3",
+        "kind": "mp3",
+        "sha256": "e60c71564f0a26fd9186761ae69bcb0d85320a6991450fcdee03a292a7b78011",
+        "bytes": 24931456
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41009答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41110",
+    "files": [
+      {
+        "name": "H41110听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "2e7a33217b469efe126ac353bbd0d7b463856142be59953e4427853f8624ee6b",
+        "bytes": 195271,
+        "pages": 6,
+        "textChars": 3691,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41110答案.pdf",
+        "kind": "pdf",
+        "sha256": "e3d5d0c3c872b007c001d9f21a59f14740106087ae0fd64401fd60ca4ee3e363",
+        "bytes": 60689,
+        "pages": 2,
+        "textChars": 748,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41110试题.pdf",
+        "kind": "pdf",
+        "sha256": "7efbd4a253e401c552b787a2726dc80b945d884e2cd2eabf79bb8d09669641c0",
+        "bytes": 439181,
+        "pages": 16,
+        "textChars": 5754,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41010.mp3",
+        "kind": "mp3",
+        "sha256": "91f979122e18cabd8330185b5c790cb24c97bc11ca06bb710d16ec4d6c7e43a2",
+        "bytes": 23549056
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41110答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41111",
+    "files": [
+      {
+        "name": "H41111听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "1d31d06f496fee92e6b1bdd42db6b0f74007ed37800c2ca469d4d2e759052fef",
+        "bytes": 191535,
+        "pages": 6,
+        "textChars": 3709,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41111答案.pdf",
+        "kind": "pdf",
+        "sha256": "b60b6edc8247a1f0d1269d083cfa171f6e47acd5d27f6bd4b5d488dd09d061db",
+        "bytes": 59139,
+        "pages": 2,
+        "textChars": 737,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41111试题.pdf",
+        "kind": "pdf",
+        "sha256": "25438d66ef4d3c4ab45ee0feba1ce308271390765c1a002153329ff59f23b78c",
+        "bytes": 444323,
+        "pages": 16,
+        "textChars": 5707,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41111.mp3",
+        "kind": "mp3",
+        "sha256": "b72fb18fdd039c3df9e28c78aec4acab51cb6b12962887472f2913c4ce3ebac0",
+        "bytes": 24748160
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41111答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41218",
+    "files": [
+      {
+        "name": "H41218.doc",
+        "kind": "doc",
+        "sha256": "2a2d7713ccfefe51cc04f76229d72ba5c95be0abe018c98f3a7475effc019a6f",
+        "bytes": 1496576
+      },
+      {
+        "name": "H41218.pdf",
+        "kind": "pdf",
+        "sha256": "923438aa5066c8d99ad3370905cce4a163adb47ffd56b35be41a68fcb5da69b2",
+        "bytes": 538150,
+        "pages": 16,
+        "textChars": 5626,
+        "answerPages": [
+          2,
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41218.wma",
+        "kind": "wma",
+        "sha256": "d316e1732273f306ed4e8811f885fbd9dd37b0186a2177697a4ccb5e2c5f0e5d",
+        "bytes": 31946122
+      },
+      {
+        "name": "H41218听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "8246f67252ae3953f76eb2c24f93b39386ea1cfc7162efeb6bd9327e426a8d2a",
+        "bytes": 190969,
+        "pages": 6,
+        "textChars": 3623,
+        "answerPages": [
+          2
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41218答案.pdf",
+        "kind": "pdf",
+        "sha256": "8b11457c8858749115d890ff26e1b19d11ba9ab60df5de55cbc806cca06b45b0",
+        "bytes": 59899,
+        "pages": 2,
+        "textChars": 737,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41218试卷.pdf",
+        "kind": "pdf",
+        "sha256": "923438aa5066c8d99ad3370905cce4a163adb47ffd56b35be41a68fcb5da69b2",
+        "bytes": 538150,
+        "pages": 16,
+        "textChars": 5626,
+        "answerPages": [
+          2,
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41218.mp3",
+        "kind": "mp3",
+        "sha256": "02c7e82f8fe524cfe56be1104070f6f97b77318b616a09b4b954a9b4c03da6aa",
+        "bytes": 23787648
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41218答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41219",
+    "files": [
+      {
+        "name": "H41219.doc",
+        "kind": "doc",
+        "sha256": "cedf837e0f0048f8a5b4a19052040da2268ea5434207c44e3f95efafcceb867b",
+        "bytes": 1401344
+      },
+      {
+        "name": "H41219.pdf",
+        "kind": "pdf",
+        "sha256": "b776d72ace5390e2577a5a009ad867390351e3d638b3f156ca64e9cdb4efc5f9",
+        "bytes": 531229,
+        "pages": 16,
+        "textChars": 5627,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41219.wma",
+        "kind": "wma",
+        "sha256": "6aeb104ef353b8fe642f91d74fac6d6d2abda79327802aef256db618dcc85026",
+        "bytes": 31712522
+      },
+      {
+        "name": "H41219听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "389479c6ef38dbaaf8873b05e684e99f8ddd64ba202c1c54b782375e0825fd0a",
+        "bytes": 189292,
+        "pages": 6,
+        "textChars": 3650,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41219答案.pdf",
+        "kind": "pdf",
+        "sha256": "d00f303f58f63dc977292b58b40f262efb0909b555905ae6fe121920378ca325",
+        "bytes": 60122,
+        "pages": 2,
+        "textChars": 750,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41219试卷.pdf",
+        "kind": "pdf",
+        "sha256": "b776d72ace5390e2577a5a009ad867390351e3d638b3f156ca64e9cdb4efc5f9",
+        "bytes": 531229,
+        "pages": 16,
+        "textChars": 5627,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41219.mp3",
+        "kind": "mp3",
+        "sha256": "1eea6baa8063b42652d184bc43f7144a92a9d8f6ae47b3cd2b14b3173da79d35",
+        "bytes": 23396992
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41219答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41220",
+    "files": [
+      {
+        "name": "H41220.doc",
+        "kind": "doc",
+        "sha256": "16113565fd67f7ea34a0a4b6cd5272e08e483069d2696fab797d51f82928fab0",
+        "bytes": 1452544
+      },
+      {
+        "name": "H41220.pdf",
+        "kind": "pdf",
+        "sha256": "4ade11031f2ab786b117728c42908a29171bafbd3914c7c50e34ed28368ccaa2",
+        "bytes": 532749,
+        "pages": 16,
+        "textChars": 5711,
+        "answerPages": [
+          3,
+          5,
+          10,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41220.wma",
+        "kind": "wma",
+        "sha256": "a83c2c663f0af9a6a54518af6b16f53daa9c63bb6c9d175026bde09043f22ebf",
+        "bytes": 32112522
+      },
+      {
+        "name": "H41220听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "c9689c7142051b1c2ac8f7354d8f05379ed61f0ffa91a1daa52be8e0c2f45992",
+        "bytes": 195109,
+        "pages": 6,
+        "textChars": 3616,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41220答案.pdf",
+        "kind": "pdf",
+        "sha256": "9cc7784e4deedcec68fe231fa5314bbeee2b29f9169e5034e1800fdc1622d0a3",
+        "bytes": 59818,
+        "pages": 2,
+        "textChars": 735,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41220试卷.pdf",
+        "kind": "pdf",
+        "sha256": "4ade11031f2ab786b117728c42908a29171bafbd3914c7c50e34ed28368ccaa2",
+        "bytes": 532749,
+        "pages": 16,
+        "textChars": 5711,
+        "answerPages": [
+          3,
+          5,
+          10,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41220.mp3",
+        "kind": "mp3",
+        "sha256": "aeed83b7ba57c0f980198ce97dcd3b62ec6b0fb5ee257be4972aa9df3c6df49b",
+        "bytes": 24253568
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41220答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41221",
+    "files": [
+      {
+        "name": "H41221.doc",
+        "kind": "doc",
+        "sha256": "1f82c3a0b5a3c81f3cec09cd2938c2522a165f0073518849eef44b5ffe1a4659",
+        "bytes": 1312256
+      },
+      {
+        "name": "H41221.pdf",
+        "kind": "pdf",
+        "sha256": "a50e2a169b1f1d66f401f6935a18d8848083b8b09d57a1143caedeae1fe5cb3f",
+        "bytes": 529162,
+        "pages": 16,
+        "textChars": 5657,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41221.wma",
+        "kind": "wma",
+        "sha256": "172385ce55b6cb53d63b1281630fc77d6de46ff5063ce6aa3fb3a3376cb35dcf",
+        "bytes": 31885322
+      },
+      {
+        "name": "H41221听力文本.pdf",
+        "kind": "pdf",
+        "sha256": "8d80ff165d3c8617f58031bd0546e2ef659728b745dafccc6f306c5d4e6fcdd7",
+        "bytes": 202448,
+        "pages": 6,
+        "textChars": 3638,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41221答案.pdf",
+        "kind": "pdf",
+        "sha256": "cfded9c97a64249eb001de9765a0ee1585c129c57e116d5f26592dce216ce748",
+        "bytes": 58656,
+        "pages": 2,
+        "textChars": 734,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41221试卷.pdf",
+        "kind": "pdf",
+        "sha256": "a50e2a169b1f1d66f401f6935a18d8848083b8b09d57a1143caedeae1fe5cb3f",
+        "bytes": 529162,
+        "pages": 16,
+        "textChars": 5657,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "HSK4 - H41221.mp3",
+        "kind": "mp3",
+        "sha256": "5fd54eba1a72577b7cd0cfabc5a364a0df507f98abcb8f71f731725a638ad00f",
+        "bytes": 24043648
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41221答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41222",
+    "files": [
+      {
+        "name": "41222试题及答案.pdf",
+        "kind": "pdf",
+        "sha256": "7b0059f1c323a7d23be5860d1186b5cbc455525e36635c713d017e5ee1605a9e",
+        "bytes": 3160816,
+        "pages": 24,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41222.mp3",
+        "kind": "mp3",
+        "sha256": "aa0df57115d71509af6cb0608041048eff66c878ebd9ce3c200bb78d70197045",
+        "bytes": 14993991
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 4,
+    "folder": "41223",
+    "files": [
+      {
+        "name": "41223试题及答案.pdf",
+        "kind": "pdf",
+        "sha256": "ffcb545d2b88489f6d0bcc26213252a28887984fb144f7dc19e14877d0943f9a",
+        "bytes": 3175694,
+        "pages": 24,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41223.mp3",
+        "kind": "mp3",
+        "sha256": "a8cff8fe60732688af93ce8bd870c260833d9b95eb375f0a922d67c6d97baa2c",
+        "bytes": 14842493
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 4,
+    "folder": "41224",
+    "files": [
+      {
+        "name": "41224试题及答案.pdf",
+        "kind": "pdf",
+        "sha256": "586dfd304040278b01e21ee933d847d38f6c35d2e04fef95ae7e2509244740ea",
+        "bytes": 3140343,
+        "pages": 24,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41224.mp3",
+        "kind": "mp3",
+        "sha256": "694dcac46ff4165d137b3d6e60a7321314471fce9904e901d03dc2b2eb48e990",
+        "bytes": 15063910
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 4,
+    "folder": "41225",
+    "files": [
+      {
+        "name": "41225试题及答案.pdf",
+        "kind": "pdf",
+        "sha256": "7715bd7cdec234bacf80d1c23d6383197f66959bfc6bb702d1229bd2d3156cc7",
+        "bytes": 3157794,
+        "pages": 24,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41225.mp3",
+        "kind": "mp3",
+        "sha256": "8237915888aab8d1ea7668ec7af7b73f512e712ede1ff6bec23a2f5b6ff274e0",
+        "bytes": 14793248
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 4,
+    "folder": "41327",
+    "files": [
+      {
+        "name": "H41327.doc",
+        "kind": "doc",
+        "sha256": "dbf17c4f81afc89e501060b00a836cdeac22844fb841df702a4b76c72c4944bc",
+        "bytes": 3672064
+      },
+      {
+        "name": "H41327.pdf",
+        "kind": "pdf",
+        "sha256": "4d98db51b94e9cd67972585a73cf778c23b7b191dc839ab43fe7f93a13214689",
+        "bytes": 537602,
+        "pages": 16,
+        "textChars": 5700,
+        "answerPages": [
+          3,
+          5,
+          9,
+          11,
+          16
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41327.wma",
+        "kind": "wma",
+        "sha256": "2f2f287782f35ca0e9be1f482407f2b41cd50786b23031ab0948ee9bd37a7068",
+        "bytes": 125616544
+      },
+      {
+        "name": "H41327听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "5a347bf69f3b269482efe8ef1f2ab0ae2ca6ef3322ba23ff5575b3cf4b43a8f6",
+        "bytes": 236767,
+        "pages": 6,
+        "textChars": 3705,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41327答案.pdf",
+        "kind": "pdf",
+        "sha256": "f71413d499f0e769ab148b84b17d3e49225317104323079f2928884d95e3a83e",
+        "bytes": 134995,
+        "pages": 2,
+        "textChars": 749,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41327答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41328",
+    "files": [
+      {
+        "name": "H41328.doc",
+        "kind": "doc",
+        "sha256": "00b5b1daa0b9e4b60a742ce51bc39e58d5c283a293755b8c468416add5354de2",
+        "bytes": 2955264
+      },
+      {
+        "name": "H41328.mp3",
+        "kind": "mp3",
+        "sha256": "55ae8e47bb215f75edc8604c8cc302f3e8a10a5c279fbd5064443e33c74ea6a3",
+        "bytes": 12946441
+      },
+      {
+        "name": "H41328.pdf",
+        "kind": "pdf",
+        "sha256": "2fe4476d299459da935bcf08037ad8848104eb17d3d86cb35a421e665dad8a49",
+        "bytes": 626468,
+        "pages": 18,
+        "textChars": 6785,
+        "answerPages": [
+          3,
+          5,
+          10,
+          11,
+          17,
+          18
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41328.wma",
+        "kind": "wma",
+        "sha256": "04e0ec9c53dc3b0cb83b1a7e2cbce6795edc8fb78e8dffbc350bbf0051232854",
+        "bytes": 123834144
+      },
+      {
+        "name": "H41328听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "0894f1d1317cdc4b8bed7fbe77141de52d37aafc99fbcd9814912131be74298f",
+        "bytes": 242028,
+        "pages": 6,
+        "textChars": 3673,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41328答案.pdf",
+        "kind": "pdf",
+        "sha256": "82cd48e780ff08d2a4a59e6a144dab620032289fb269c857339a6aa64872808a",
+        "bytes": 80436,
+        "pages": 2,
+        "textChars": 760,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41328.pdf",
+      "H41328答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41329",
+    "files": [
+      {
+        "name": "H41329.doc",
+        "kind": "doc",
+        "sha256": "fd10a8350f6d925b58c71f6651203b718d592aa0ba6a8b02d96bd9f3efd0498d",
+        "bytes": 5170688
+      },
+      {
+        "name": "H41329.mp3",
+        "kind": "mp3",
+        "sha256": "830f3a184f982d92013b67bc95a5ff11aecf87971266c1173559db6a614962c6",
+        "bytes": 13061524
+      },
+      {
+        "name": "H41329.pdf",
+        "kind": "pdf",
+        "sha256": "36cde255da2b4b8b222d0a88828dc9c1777471b77fed58b23271a74bfba0073c",
+        "bytes": 569848,
+        "pages": 18,
+        "textChars": 6767,
+        "answerPages": [
+          3,
+          5,
+          9,
+          11,
+          17,
+          18
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41329.wma",
+        "kind": "wma",
+        "sha256": "c6529c8154194e48fb86343611d22ccc4ae33561aa7ec95869d57a982e6fe8e3",
+        "bytes": 124406944
+      },
+      {
+        "name": "H41329听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "e56c4d4ecf672f5629c46b6abc9c89895df8b323739a665c6dd7e869e07641ad",
+        "bytes": 233260,
+        "pages": 6,
+        "textChars": 3675,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41329答案.pdf",
+        "kind": "pdf",
+        "sha256": "1d2b2b308663ba052479fb9c94724e89c445292d3614d97b376fa1afbef61feb",
+        "bytes": 81778,
+        "pages": 2,
+        "textChars": 756,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41329试题.pdf",
+        "kind": "pdf",
+        "sha256": "2671b9c97fe6b5c00939eba3b6b580c172ed840dc4d578b5400bc35d2f2dba7a",
+        "bytes": 414994,
+        "pages": 16,
+        "textChars": 5705,
+        "answerPages": [
+          3,
+          5,
+          9,
+          11
+        ],
+        "keyCandidateCount": 0
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41329.pdf",
+      "H41329答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41330",
+    "files": [
+      {
+        "name": "H41330.doc",
+        "kind": "doc",
+        "sha256": "6f4af9faa654eede88d72e3508021789b7a9cc90b0257f151619c247eec4ac54",
+        "bytes": 7100416
+      },
+      {
+        "name": "H41330.mp3",
+        "kind": "mp3",
+        "sha256": "31d034bf9ddd6a87796358dd53972e242909283a4dde03f2666b0e069728109d",
+        "bytes": 13008137
+      },
+      {
+        "name": "H41330.pdf",
+        "kind": "pdf",
+        "sha256": "82766723aa898ee72fc10af9334a09960da5d90cb3392a4098e283a0f568d6c9",
+        "bytes": 571842,
+        "pages": 18,
+        "textChars": 6776,
+        "answerPages": [
+          3,
+          5,
+          11,
+          17,
+          18
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41330.wma",
+        "kind": "wma",
+        "sha256": "71137c406373268243d2e5b452b747c5b010c9b72adfeaa2c28cc10fc0095724",
+        "bytes": 123242144
+      },
+      {
+        "name": "H41330听力材料.pdf",
+        "kind": "pdf",
+        "sha256": "a51acda28d84212577d181f8ccfb89fa54eb4f98d381e3f241f4de6c3574a5e7",
+        "bytes": 240841,
+        "pages": 6,
+        "textChars": 3649,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41330答案.pdf",
+        "kind": "pdf",
+        "sha256": "95da8dc0b925d9f66e6c86ab7602bbefc646a24eade89e16101e52f89bbde881",
+        "bytes": 78320,
+        "pages": 2,
+        "textChars": 752,
+        "answerPages": [
+          1,
+          2
+        ],
+        "keyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41330.pdf",
+      "H41330答案.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41331",
+    "files": [
+      {
+        "name": "H41331.doc",
+        "kind": "doc",
+        "sha256": "d4a739f125772af63e338b52f75cedc3efc20cbca09ba64b9116076fb89fe446",
+        "bytes": 1688576
+      },
+      {
+        "name": "H41331.mp3",
+        "kind": "mp3",
+        "sha256": "19690943d78260f90d1a8e94a2212fa159297d770bb40e537d050ee025b51504",
+        "bytes": 7304482
+      },
+      {
+        "name": "H41331.pdf",
+        "kind": "pdf",
+        "sha256": "562b0a73135ac654da02c8918e72eb9d30fa43a484341995b3aead46e033f897",
+        "bytes": 490290,
+        "pages": 16,
+        "textChars": 5583,
+        "answerPages": [
+          3,
+          5,
+          11,
+          13
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41331▌²-ª▌--╧.doc",
+        "kind": "doc",
+        "sha256": "5d6d98ab25a47e370471b06788f10d8012975e9280904f449e9a6bc62b915444",
+        "bytes": 55808
+      },
+      {
+        "name": "H41331▌≡▌╕.doc",
+        "kind": "doc",
+        "sha256": "36629384662f9bf76fb671a9eeffac2d1788f59652ea766a974ca6ddb73af04f",
+        "bytes": 33280
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 4,
+    "folder": "41332",
+    "files": [
+      {
+        "name": "H41332.mp3",
+        "kind": "mp3",
+        "sha256": "2121f3b8d17b396a388df661f4b1232803547035de087179e5383645c3fdfeb0",
+        "bytes": 12880321
+      },
+      {
+        "name": "H41332.pdf",
+        "kind": "pdf",
+        "sha256": "ea2ee733e22f86cfbee47d4ca2b7047e89829e4e75eb2319fe890a81521aa3e3",
+        "bytes": 606113,
+        "pages": 18,
+        "textChars": 6745,
+        "answerPages": [
+          3,
+          5,
+          11,
+          17,
+          18
+        ],
+        "keyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41332.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41333",
+    "files": [
+      {
+        "name": "H41333.mp3",
+        "kind": "mp3",
+        "sha256": "55e5420b68d8254844ba1c96a5bb1891962f1800e3b8145d0ac56ffbccfb5098",
+        "bytes": 13116002
+      },
+      {
+        "name": "H41333答案.pdf",
+        "kind": "pdf",
+        "sha256": "cc1a73afc8b86c324c04b5c65065b2708b3bf08be0f84356e62ca3f1e84ec416",
+        "bytes": 695309,
+        "pages": 24,
+        "textChars": 10591,
+        "answerPages": [
+          3,
+          5,
+          11,
+          18,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      },
+      {
+        "name": "H41333试题.pdf",
+        "kind": "pdf",
+        "sha256": "cc1a73afc8b86c324c04b5c65065b2708b3bf08be0f84356e62ca3f1e84ec416",
+        "bytes": 695309,
+        "pages": 24,
+        "textChars": 10591,
+        "answerPages": [
+          3,
+          5,
+          11,
+          18,
+          23,
+          24
+        ],
+        "keyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41333答案.pdf",
+      "H41333试题.pdf"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41335（缺听力，可做笔试）",
+    "files": [
+      {
+        "name": "H41335.pdf",
+        "kind": "pdf",
+        "sha256": "20303cdd85cd1e45b576598009d9779c282da6e260355906897cccc9d54735ca",
+        "bytes": 4645555,
+        "pages": 16,
+        "textChars": 0,
+        "answerPages": [],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41335卷答案.docx",
+        "kind": "docx",
+        "sha256": "45e9afd28f97854eea700fa23302e2e5e5ea8f927a7cbfd04cbe495b6ec3d72f",
+        "bytes": 19848,
+        "docKeyCandidateCount": 80
+      }
+    ],
+    "audioPresent": false,
+    "textKeyCandidates": []
+  },
+  {
+    "level": 4,
+    "folder": "41438（缺听力，可做笔试）",
+    "files": [
+      {
+        "name": "H41438.pdf",
+        "kind": "pdf",
+        "sha256": "33e8c78565391fc7e2a6169c8b6d7044b6f64bef7cac5089bacbf50231876144",
+        "bytes": 371286,
+        "pages": 16,
+        "textChars": 5670,
+        "answerPages": [
+          3,
+          5,
+          11,
+          12
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41438答案.doc",
+        "kind": "doc",
+        "sha256": "cc50992e38cd197d8c3717217d6b359042872ea4a093c07e53dea6db0ccdf8ff",
+        "bytes": 34816,
+        "docKeyCandidateCount": 85
+      }
+    ],
+    "audioPresent": false,
+    "textKeyCandidates": [
+      "H41438答案.doc"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41553B",
+    "files": [
+      {
+        "name": "H41553B.doc",
+        "kind": "doc",
+        "sha256": "2cc48927cb739b7a3265f1cb2c4d59ccfa8dc8ca770e8c0dd95c55a3a1a3b71a",
+        "bytes": 5254144
+      },
+      {
+        "name": "H41553B.mp3",
+        "kind": "mp3",
+        "sha256": "21c0e5cec8b4e6e78d0706fcaeed065d024c32c0581ae5756e0db9580549da3a",
+        "bytes": 7630555
+      },
+      {
+        "name": "H41553B.pdf",
+        "kind": "pdf",
+        "sha256": "412bc8dd049b0175cef578cf7cfe7136284ef14c914037d7da42c68e6aa73426",
+        "bytes": 226432,
+        "pages": 16,
+        "textChars": 5657,
+        "answerPages": [
+          3,
+          5,
+          11,
+          15
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41553B听力材料.doc",
+        "kind": "doc",
+        "sha256": "fce24ba057b35593df6c144a27c320d96417653f1570e4152bd2a13ea83949d7",
+        "bytes": 65024
+      },
+      {
+        "name": "H41553B答案.doc",
+        "kind": "doc",
+        "sha256": "7fc03f66e8f840e81d60bae16589cd1d809a2643f938e84f8fd640ccd293a8dd",
+        "bytes": 32256,
+        "docKeyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41553B答案.doc"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41553C",
+    "files": [
+      {
+        "name": "H41553C.doc",
+        "kind": "doc",
+        "sha256": "9f14b088dc4d2a4685ce3fa039118f60413bad5957ba1f1bbe370faadc0678ce",
+        "bytes": 4304384
+      },
+      {
+        "name": "H41553C.mp3",
+        "kind": "mp3",
+        "sha256": "8d1f0d082dc226d3a5aa06b54e79bb29adda4b114b195a6715f78e50e277c806",
+        "bytes": 7878823
+      },
+      {
+        "name": "H41553C.pdf",
+        "kind": "pdf",
+        "sha256": "a5efe1a59b7f01450b9164f23636b499a9e5f8c9bff700723bc619a31b9c539e",
+        "bytes": 224201,
+        "pages": 16,
+        "textChars": 5674,
+        "answerPages": [
+          3,
+          5,
+          11
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41553C听力文本.doc",
+        "kind": "doc",
+        "sha256": "3052401faede93a9a7f2c76c8554dd6c3004d10a53c0ab61437604f04705a46f",
+        "bytes": 65024
+      },
+      {
+        "name": "H41553C答案.doc",
+        "kind": "doc",
+        "sha256": "77141f2b73769a6b099d601c7e690e3d8a9d7ccdb5eb7157b8bb311b7caef2a3",
+        "bytes": 31744,
+        "docKeyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41553C答案.doc"
+    ]
+  },
+  {
+    "level": 4,
+    "folder": "41553D",
+    "files": [
+      {
+        "name": "H41553D.doc",
+        "kind": "doc",
+        "sha256": "b6bcc7bd42548314d3d9ae8c78da6df7c3a33f0748a033ea3a0d5b5b6fbb14f2",
+        "bytes": 4626944
+      },
+      {
+        "name": "H41553D.mp3",
+        "kind": "mp3",
+        "sha256": "cee2e0abf350ce4bbcefcf2497be4711b54bfe5a2ad736532e1b269c36ae3261",
+        "bytes": 7699937
+      },
+      {
+        "name": "H41553D.pdf",
+        "kind": "pdf",
+        "sha256": "04aa14c90123ddfb0bc97b945b968bf5aea9d8c0b4639fc2ae97a1e82ec9be56",
+        "bytes": 226066,
+        "pages": 16,
+        "textChars": 5641,
+        "answerPages": [
+          3,
+          5,
+          11,
+          15
+        ],
+        "keyCandidateCount": 0
+      },
+      {
+        "name": "H41553D听力文本.doc",
+        "kind": "doc",
+        "sha256": "64d4f3dcc37d2edc6410c44612e6c6c81f388305effdaa9b24a48dba9b28e49b",
+        "bytes": 65024
+      },
+      {
+        "name": "H41553D答案.doc",
+        "kind": "doc",
+        "sha256": "abbb7a13a154c12dcd98190eded1c1d11607f2d00293d755335f207a8967d339",
+        "bytes": 31744,
+        "docKeyCandidateCount": 85
+      }
+    ],
+    "audioPresent": true,
+    "textKeyCandidates": [
+      "H41553D答案.doc"
+    ]
+  }
+]
