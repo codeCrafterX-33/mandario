@@ -182,16 +182,16 @@ function HeaderView({
   return (
     <header id="main-header" ref={headerRef}>
       <nav aria-label="Primary">
-        <Link aria-label="Mandario home" className="litho-logo" href={isHome ? "#home" : "/"}>
+        <Link aria-label="Mandario home" className="litho-logo" href={isHome ? "#home" : "/"} prefetch={false}>
           MANDARI<i />
         </Link>
         <div className="litho-nav-actions">
           <ul className="litho-nav-list">
             <li className="litho-primary-link">
-              <Link className={activePath.startsWith("/hsk-exams") ? "litho-nav-active" : undefined} href="/hsk-exams">HSK Exams</Link>
+              <Link className={activePath.startsWith("/hsk-exams") ? "litho-nav-active" : undefined} href="/hsk-exams" prefetch={false}>HSK Exams</Link>
             </li>
             <li className="litho-primary-link">
-              <Link className={activePath.startsWith("/vocabulary") ? "litho-nav-active" : undefined} href="/vocabulary">Vocabulary</Link>
+              <Link className={activePath.startsWith("/vocabulary") ? "litho-nav-active" : undefined} href="/vocabulary" prefetch={false}>Vocabulary</Link>
             </li>
             <li className="litho-has-dropdown">
               <button aria-controls={menuId} aria-expanded="false" aria-label={account ? "Open account menu" : "Open navigation menu"}
@@ -211,7 +211,7 @@ function HeaderView({
                   </li>
                 )}
                 {links.map(({ href, label, icon: Icon }) => (
-                  <li key={href}><Link aria-current={pathname === href ? "page" : undefined} href={href}><Icon aria-hidden="true" className="litho-menu-icon" size={18} />{label}</Link></li>
+                  <li key={href}><Link aria-current={pathname === href ? "page" : undefined} href={href} prefetch={false}><Icon aria-hidden="true" className="litho-menu-icon" size={18} />{label}</Link></li>
                 ))}
                 {account && (
                   <li>
@@ -234,8 +234,8 @@ function HeaderView({
             <div className="litho-account-links">
               {isAccountLoading ? <span aria-label="Loading account" className="litho-account-loading" /> : (
                 <>
-                  <Link className="litho-sign-in" href="/sign-in">Sign in</Link>
-                  <Link className="litho-join" href="/sign-up">Join <span aria-hidden="true">↗</span></Link>
+                  <Link className="litho-sign-in" href="/sign-in" prefetch={false}>Sign in</Link>
+                  <Link className="litho-join" href="/sign-up" prefetch={false}>Join <span aria-hidden="true">↗</span></Link>
                 </>
               )}
             </div>

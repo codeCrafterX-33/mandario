@@ -17,16 +17,16 @@ export function SiteFooter() {
         </div>
 
         <div className="flex flex-wrap gap-6 text-sm font-semibold text-zinc-600">
-          <Link className="hover:text-vermilion-600" href="/hsk-exams">
+          <Link className="hover:text-vermilion-600" href="/hsk-exams" prefetch={false}>
             HSK Exams
           </Link>
-          <Link className="hover:text-vermilion-600" href="/quizzes">
+          <Link className="hover:text-vermilion-600" href="/quizzes" prefetch={false}>
             Quizzes
           </Link>
-          <Link className="hover:text-vermilion-600" href="/vocabulary">
+          <Link className="hover:text-vermilion-600" href="/vocabulary" prefetch={false}>
             Vocabulary
           </Link>
-          <Link className="hover:text-vermilion-600" href="/profile">
+          <Link className="hover:text-vermilion-600" href="/profile" prefetch={false}>
             Your dashboard
           </Link>
         </div>
