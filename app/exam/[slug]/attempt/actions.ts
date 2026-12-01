@@ -1,6 +1,6 @@
 "use server";
 
-import { canEditPaperSection, snapshotPaperConfig, getPaperPhase } from "@/lib/hsk-paper";
+import { canEditPaperSection, snapshotPaperConfig, startReadingAfterReview } from "@/lib/hsk-paper";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { auth } from "@clerk/nextjs/server";
 import { ExamAttemptStatus } from "@/generated/prisma/enums";
@@ -48,6 +48,7 @@ async function getOwnedAttempt(attemptId: string, userId: string) {
       id: true,
       questionSnapshot: true,
       startedAt: true,
+      durationSeconds: true,
       answers: true,
       exam: {
         select: {
@@ -119,6 +120,7 @@ function removeInvalidQuestionAnswers(answers: Record<number, number | string>, 
 
 export async function saveAttemptProgress(
   input: AttemptUpdateInput,
+  startReading = false,
 ): Promise<AttemptUpdateResult> {
   const userId = await requireUserId();
   const attempt = await getOwnedAttempt(input.id, userId);
@@ -152,6 +154,8 @@ export async function saveAttemptProgress(
   );
   const sanitized = sanitizeAttemptState(input, questions.length);
   const paper = snapshotPaperConfig(attempt.questionSnapshot);
+  const transition = startReading && paper ? startReadingAfterReview(paper, attempt.startedAt.getTime(), now.getTime()) : null;
+  if (startReading && !transition) throw new Error("This attempt has no listening review period.");
   const previousAnswers = getAttemptAnswers(attempt.answers);
   if (paper) {
     // Locked sections retain only previously acknowledged answers. Client timestamps are never trusted.
@@ -174,6 +178,11 @@ export async function saveAttemptProgress(
       expiresAt: { equals: attempt.expiresAt, gt: now },
     },
     data: {
+      ...(transition ? {
+        questionSnapshot: { ...(attempt.questionSnapshot as object), paper: transition.paper },
+        durationSeconds: attempt.durationSeconds - transition.skippedSeconds,
+        expiresAt: new Date(attempt.expiresAt.getTime() - transition.skippedSeconds * 1000),
+      } : {}),
       answers: sanitized.selectedAnswers,
       currentQuestionIndex: sanitized.currentQuestionIndex,
       progressRevision: input.progressRevision,
@@ -246,7 +255,6 @@ export async function submitAttempt(
   );
   const sanitized = sanitizeAttemptState(input, questions.length);
   const paper = snapshotPaperConfig(attempt.questionSnapshot);
-  if (paper && getPaperPhase(paper, attempt.startedAt.getTime(), now.getTime()).phase !== (paper.writingSeconds ? "WRITING" : "READING")) throw new Error("Complete the preceding sections before submitting the paper.");
   const previousAnswers = getAttemptAnswers(attempt.answers);
   if (paper) {
     // Locked sections retain only previously acknowledged answers. Client timestamps are never trusted.

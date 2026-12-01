@@ -2,14 +2,15 @@ import { QuestionSection } from "@/generated/prisma/enums";
 
 export type PaperConfig = { code: string; audioUrl: string; listeningSeconds: number; transferSeconds: number; readingSeconds: number; writingSeconds?: number };
 export type RubySegment = { text: string; pinyin?: string };
-export type QuestionPresentation = { number: number; part: string; imageUrl?: string; imageUrls?: string[]; optionImages?: string[]; optionPinyin?: string[]; body?: RubySegment[]; statement?: RubySegment[]; optionRuby?: RubySegment[][]; responseMode?: "TEXT_EXACT" | "TEXT_REVIEW" };
+export type QuestionPresentation = { number: number; part: string; choiceCount?: number; imageUrl?: string; imageUrls?: string[]; exampleImages?: string[]; optionImages?: string[]; optionPinyin?: string[]; body?: RubySegment[]; statement?: RubySegment[]; optionRuby?: RubySegment[][]; responseMode?: "TEXT_EXACT" | "TEXT_REVIEW" };
 export const ONE_HOUR_PAPER_SECONDS = 60 * 60;
 
 export function parsePaperConfig(value: unknown): PaperConfig | null {
   if (!value || typeof value !== "object") return null;
   const v = value as Record<string, unknown>;
   if (typeof v.code !== "string" || typeof v.audioUrl !== "string" || !v.audioUrl.startsWith("/api/exam-media/")) return null;
-  if (![v.listeningSeconds, v.transferSeconds, v.readingSeconds].every(n => typeof n === "number" && Number.isInteger(n) && n > 0 && n <= 7200)) return null;
+  if (![v.listeningSeconds, v.readingSeconds].every(n => typeof n === "number" && Number.isInteger(n) && n > 0 && n <= 7200)) return null;
+  if (typeof v.transferSeconds !== "number" || !Number.isInteger(v.transferSeconds) || v.transferSeconds < 0 || v.transferSeconds > 7200) return null;
   if (v.writingSeconds !== undefined && (typeof v.writingSeconds !== "number" || !Number.isInteger(v.writingSeconds) || v.writingSeconds <= 0 || v.writingSeconds > 7200)) return null;
   return v as PaperConfig;
 }
@@ -18,8 +19,10 @@ export function parseQuestionPresentation(value: unknown): QuestionPresentation 
   const v = value as Record<string, unknown>;
   const safeUrl = (s: unknown) => typeof s === "string" && /^\/api\/exam-media\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/.test(s);
   if (typeof v.number !== "number" || !Number.isInteger(v.number) || v.number < 1 || typeof v.part !== "string") return null;
+  if (v.choiceCount !== undefined && (typeof v.choiceCount !== "number" || !Number.isInteger(v.choiceCount) || v.choiceCount < 2 || v.choiceCount > 6)) return null;
   if (v.imageUrl !== undefined && !safeUrl(v.imageUrl)) return null;
   if (v.imageUrls !== undefined && (!Array.isArray(v.imageUrls) || v.imageUrls.length === 0 || !v.imageUrls.every(safeUrl) || new Set(v.imageUrls).size !== v.imageUrls.length)) return null;
+  if (v.exampleImages !== undefined && (!Array.isArray(v.exampleImages) || v.exampleImages.length === 0 || !v.exampleImages.every(safeUrl))) return null;
   if (v.optionImages !== undefined && (!Array.isArray(v.optionImages) || !v.optionImages.every(safeUrl))) return null;
   if (v.optionPinyin !== undefined && (!Array.isArray(v.optionPinyin) || !v.optionPinyin.every(s => typeof s === "string"))) return null;
   const validRuby = (line: unknown) => Array.isArray(line) && line.length > 0 && line.every(piece => piece && typeof piece === "object" && typeof piece.text === "string" && (piece.pinyin === undefined || typeof piece.pinyin === "string"));
@@ -59,4 +62,12 @@ export function canEditPaperSection(section: QuestionSection, config: PaperConfi
 }
 export function snapshotPaperConfig(snapshot: unknown) {
   return snapshot && typeof snapshot === "object" && !Array.isArray(snapshot) ? parsePaperConfig((snapshot as Record<string, unknown>).paper) : null;
+}
+
+// Preserve the full reading/writing allocation when review time is skipped.
+export function startReadingAfterReview(config: PaperConfig, startedAtMs: number, nowMs: number) {
+  const phase = getPaperPhase(config, startedAtMs, nowMs);
+  if (phase.phase !== "TRANSFER") throw new Error("Reading can start early only during listening review time.");
+  const transferSeconds = phase.elapsed - config.listeningSeconds;
+  return { paper: { ...config, transferSeconds }, skippedSeconds: config.transferSeconds - transferSeconds };
 }

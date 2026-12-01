@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { canEditPaperSection, formatPaperTime, getPaperPhase, paperDuration, parsePaperConfig, withOneHourPaperDuration } from "../lib/hsk-paper";
+import { startReadingAfterReview, canEditPaperSection, formatPaperTime, getPaperPhase, paperDuration, parsePaperConfig, withOneHourPaperDuration } from "../lib/hsk-paper";
 import { createQuestionSnapshot, resolveAttemptQuestions } from "../lib/exam-question-snapshot";
 import { mapStoredQuestions, type StoredQuestion } from "../lib/exam-questions";
 import { scoreExamAttempt } from "../lib/exam-scoring";
@@ -106,4 +106,26 @@ test("All 25 reading prompts use native text and preserve original picture group
   const answers = Object.fromEntries(after.map(q => [q.id, q.correctAnswer]));
   assert.equal(scoreExamAttempt(after, answers).correctCount, 60);
   assert.equal(scoreExamAttempt(before, answers).correctCount, 60);
+});
+
+
+test("skipping review locks listening and preserves full reading time after reload", () => {
+  const start = 1_000_000;
+  const now = start + (config.listeningSeconds + 45) * 1000;
+  const result = startReadingAfterReview(config, start, now);
+  const restored = parsePaperConfig(JSON.parse(JSON.stringify(result.paper)))!;
+  assert.equal(result.skippedSeconds, config.transferSeconds - 45);
+  assert.equal(getPaperPhase(restored, start, now).phase, "READING");
+  assert.equal(getPaperPhase(restored, start, now).secondsLeft, config.readingSeconds);
+  assert.equal(canEditPaperSection(QuestionSection.LISTENING, restored, start, now), false);
+  assert.equal(paperDuration(restored), paperDuration(config) - result.skippedSeconds);
+});
+
+test("reading transition is restricted to review time including zero seconds used", () => {
+  const start = 1_000_000;
+  assert.throws(() => startReadingAfterReview(config, start, start), /review time/);
+  assert.throws(() => startReadingAfterReview(config, start, start + (config.listeningSeconds + config.transferSeconds) * 1000), /review time/);
+  const result = startReadingAfterReview(config, start, start + config.listeningSeconds * 1000);
+  assert.equal(parsePaperConfig(result.paper)?.transferSeconds, 0);
+  assert.equal(getPaperPhase(result.paper, start, start + config.listeningSeconds * 1000).phase, "READING");
 });

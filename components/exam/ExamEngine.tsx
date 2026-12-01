@@ -27,6 +27,7 @@ import {
   isTerminalAttemptStatus,
   shouldClearLocalAttemptBackup,
 } from "@/lib/exam-submit-state";
+import { guardExamBack } from "@/lib/exam-navigation-guard";
 import { getSubmissionSummary } from "@/lib/exam-submission";
 import { getRemainingSecondsFromDeadline, getServerNowMs } from "@/lib/exam-timer";
 
@@ -76,6 +77,8 @@ export function ExamEngine({
 }: ExamEngineProps) {
   const router = useRouter();
   const examAudio = useOptionalExamAudio();
+  const pendingHistoryLeaveRef = useRef<(() => void) | null>(null);
+  const leaveDialogRef = useRef<HTMLDialogElement>(null);
   const [clockOffsetMs] = useState(() => (serverTimeMs !== undefined ? serverTimeMs - Date.now() : 0));
   const getNowMs = useCallback(() => getServerNowMs(clockOffsetMs), [clockOffsetMs]);
   const deadlineMs = Date.parse(initialAttempt.expiresAt);
@@ -90,7 +93,10 @@ export function ExamEngine({
   );
   const [showPinyin, setShowPinyin] = useState(allowPinyinToggle);
   const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
+  const [pendingLeaveUrl, setPendingLeaveUrl] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isStartingReading, setIsStartingReading] = useState(false);
+  const [isReadingConfirmOpen, setIsReadingConfirmOpen] = useState(false);
   const [isResetting, setIsResetting] = useState(false);
   const [resetError, setResetError] = useState<string | null>(null);
   const [isFinalized, setIsFinalized] = useState(false);
@@ -113,7 +119,6 @@ export function ExamEngine({
   const sourcePageImage = sourcePageImages.length > 0;
   const binarySourceQuestion = Boolean(currentQuestion?.presentation && currentQuestion.options.length === 2);
   const goToQuestion = (index: number) => { if (questionAvailable(index)) setCurrentQuestionIndex(index); };
-  const paperSubmitLocked = Boolean(paperPhase && paperPhase.phase !== (paperConfig?.writingSeconds ? "WRITING" : "READING"));
 
   useEffect(() => {
     if (paperConfig && paperPhase?.phase !== "LISTENING") {
@@ -163,9 +168,37 @@ export function ExamEngine({
   const isSubmittingRef = useRef(false);
   const isResettingRef = useRef(false);
   const isFinalizedRef = useRef(false);
+  const isLeavingRef = useRef(false);
   const hasExpiredRef = useRef(remainingSeconds <= 0);
   const pendingAutoSubmitRef = useRef(false);
   const retryTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    const dialog = leaveDialogRef.current;
+    if (!dialog) return;
+    if (pendingLeaveUrl && !dialog.open) dialog.showModal();
+    else if (!pendingLeaveUrl && dialog.open) dialog.close();
+  }, [pendingLeaveUrl]);
+
+  const confirmLeave = () => {
+    if (!pendingLeaveUrl) return;
+    const historyLeave = pendingHistoryLeaveRef.current;
+    pendingHistoryLeaveRef.current = null;
+    if (historyLeave) {
+      isLeavingRef.current = true;
+      setPendingLeaveUrl(null);
+      historyLeave();
+      return;
+    }
+    const destination = new URL(pendingLeaveUrl, window.location.href);
+    setPendingLeaveUrl(null);
+    isLeavingRef.current = true;
+    if (destination.origin === window.location.origin) {
+      router.push(`${destination.pathname}${destination.search}${destination.hash}`);
+    } else {
+      window.location.assign(destination.href);
+    }
+  };
 
   const isEditingLocked = isAttemptEditingLocked({
     remainingSeconds,
@@ -507,6 +540,30 @@ export function ExamEngine({
     ],
   );
 
+  async function handleStartReading() {
+    if (isSubmittingRef.current || isStartingReading) return;
+    isSubmittingRef.current = true;
+    setIsStartingReading(true);
+    setIsSubmitting(true);
+    setSubmitError(null);
+    if (autosaveTimerRef.current !== null) window.clearTimeout(autosaveTimerRef.current);
+    try {
+      const result = await saveAttemptProgress({
+        id: initialAttempt.id, expiresAt: initialAttempt.expiresAt,
+        currentQuestionIndex, progressRevision: ++nextProgressRevision.current,
+        reviewQuestionIds: Array.from(reviewQuestionIds), selectedAnswers,
+      }, true);
+      if (!result.accepted) throw new Error("Your attempt changed in another session. Refresh before continuing.");
+      window.location.reload();
+    } catch (error) {
+      setSubmitError(error instanceof Error ? error.message : "Could not start reading. Try again.");
+      isSubmittingRef.current = false;
+      setIsStartingReading(false);
+      setIsSubmitting(false);
+      setIsReadingConfirmOpen(false);
+    }
+  }
+
   const submitRef = useRef(handleFinalSubmit);
   useEffect(() => {
     submitRef.current = handleFinalSubmit;
@@ -599,6 +656,7 @@ export function ExamEngine({
       !isFinalizedRef.current &&
       !isSubmittingRef.current &&
       !isResettingRef.current &&
+      !isLeavingRef.current &&
       !hasExpiredRef.current;
 
     const handleBeforeUnload = (event: BeforeUnloadEvent) => {
@@ -622,15 +680,20 @@ export function ExamEngine({
       ) {
         return;
       }
-      if (!window.confirm(LEAVE_EXAM_WARNING)) {
-        event.preventDefault();
-        event.stopPropagation();
-      }
+      event.preventDefault();
+      event.stopPropagation();
+      pendingHistoryLeaveRef.current = null;
+      setPendingLeaveUrl(nextUrl.href);
     };
 
+    const removeBackGuard = guardExamBack(window, isActiveExam, leave => {
+      pendingHistoryLeaveRef.current = leave;
+      setPendingLeaveUrl("history-back");
+    });
     window.addEventListener("beforeunload", handleBeforeUnload);
     document.addEventListener("click", handleDocumentClick, true);
     return () => {
+      removeBackGuard();
       window.removeEventListener("beforeunload", handleBeforeUnload);
       document.removeEventListener("click", handleDocumentClick, true);
     };
@@ -707,7 +770,7 @@ export function ExamEngine({
 
             <button
               className="rounded-full bg-jade-600 px-5 py-2 text-xs font-bold text-white transition hover:bg-jade-700 disabled:cursor-not-allowed disabled:opacity-50"
-              disabled={isEditingLocked || paperSubmitLocked}
+              disabled={isEditingLocked}
               onClick={() => setIsSubmitModalOpen(true)}
               type="button"
             >
@@ -720,8 +783,9 @@ export function ExamEngine({
         {resetError ? <p className="mt-3 rounded-xl border border-vermilion-200 bg-vermilion-50 px-4 py-3 text-sm text-vermilion-800" role="alert">{resetError}</p> : null}
 
         {paperConfig && paperPhase ? <GlowingExamCard variant="paper" className="mt-4"><section className="space-y-3 rounded-3xl p-5">
-          <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Answer transfer: check your listening answers" : paperPhase.phase === "WRITING" ? "Writing section" : paperPhase.phase === "READING" ? "Reading section" : paperPhase.phase === "FINISHED" ? "Time ended" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
-          <p className="text-sm text-zinc-600">Sections advance automatically. Answers lock when each section ends.</p>
+          <h2 className="font-bold">{paperPhase.phase === "TRANSFER" ? "Listening finished · Review time" : paperPhase.phase === "WRITING" ? "Writing section" : paperPhase.phase === "READING" ? "Reading section" : paperPhase.phase === "FINISHED" ? "Time ended" : "Listening section"} · {formatClock(paperPhase.secondsLeft)}</h2>
+          <p className="text-sm text-zinc-600">Check listening answers during review time. Reading starts automatically when review time ends; listening answers then lock.</p>
+          {paperPhase.phase === "TRANSFER" ? <button type="button" className="rounded-full bg-jade-600 px-5 py-2 text-sm font-bold text-white disabled:opacity-50" disabled={isEditingLocked || isStartingReading || Boolean(recoveryConflict)} onClick={() => setIsReadingConfirmOpen(true)}>Start reading now →</button> : null}
           {paperPhase.phase === "LISTENING" ? <PaperAudioPlayer src={paperConfig.audioUrl} startedAtMs={startedAtMs} listeningSeconds={paperConfig.listeningSeconds} clockOffsetMs={clockOffsetMs} /> : null}
         </section></GlowingExamCard> : null}
 
@@ -823,9 +887,16 @@ export function ExamEngine({
 
             {currentQuestion.presentation ? <div className="mt-5 space-y-3">
               <p className="text-sm font-bold text-zinc-600">{currentQuestion.presentation.part}</p>
+              {currentQuestion.presentation.exampleImages?.length ? <details className="rounded-xl border border-zinc-200 bg-zinc-50 p-4" key={`example-${currentQuestion.id}`}>
+                <summary className="cursor-pointer text-sm font-bold text-ink">View example</summary>
+                <p className="mt-2 text-xs text-zinc-600">Original worked example. This is not a question to answer.</p>
+                {currentQuestion.presentation.exampleImages.map(url => <a href={url} target="_blank" rel="noopener noreferrer" className="mt-3 block" key={url}>
+                  <img src={url} alt="Original worked example, including the sample answer" loading="lazy" className="max-h-[420px] w-auto max-w-full rounded-lg object-contain" />
+                </a>)}
+              </details> : null}
               {sourcePageImages.map((url, index) => <a href={url} target="_blank" rel="noopener noreferrer" className="block" key={url}>
-                <img src={url} alt={`Original ${paperConfig?.code ?? "HSK"} paper page ${index + 1} of ${sourcePageImages.length} for question ${currentQuestion.id}`} loading="lazy" decoding="async" className="w-full rounded-xl border border-zinc-100 object-contain" />
-                <span className="mt-2 inline-block text-xs font-semibold text-vermilion-700 underline">Enlarge page {url.match(/-page-(\d+)\.webp$/)?.[1]} to zoom</span>
+                <img src={url} alt={`Original ${paperConfig?.code ?? "HSK"} ${url.includes("-question-") ? "question material" : "paper page"} ${index + 1} of ${sourcePageImages.length} for question ${currentQuestion.id}`} loading="lazy" decoding="async" className={`${url.includes("-question-") ? "max-h-[560px] w-auto max-w-full" : "w-full"} rounded-xl border border-zinc-100 object-contain`} />
+                <span className="mt-2 inline-block text-xs font-semibold text-vermilion-700 underline">{url.includes("-question-") ? "Enlarge question material" : `Enlarge page ${url.match(/-page-(\d+)\.webp$/)?.[1]}`} to zoom</span>
               </a>)}
               {currentQuestion.presentation.imageUrl && <img src={currentQuestion.presentation.imageUrl} alt={`Original paper question ${currentQuestion.id}, including printed pinyin`} className="max-h-[420px] w-auto max-w-full rounded-xl border border-zinc-100 object-contain" />}
             </div> : null}
@@ -900,7 +971,7 @@ export function ExamEngine({
               ) : (
                 <button
                   className="rounded-full bg-jade-600 px-6 py-2.5 text-sm font-bold text-white transition hover:bg-jade-700 disabled:cursor-not-allowed disabled:opacity-50"
-                  disabled={isEditingLocked || paperSubmitLocked}
+                  disabled={isEditingLocked}
                   onClick={() => setIsSubmitModalOpen(true)}
                   type="button"
                 >
@@ -952,6 +1023,11 @@ export function ExamEngine({
           </GlowingExamCard>
         </div>
 
+        {isReadingConfirmOpen ? <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"><div role="dialog" aria-modal="true" aria-labelledby="reading-confirm-title" className="w-full max-w-md rounded-3xl bg-white p-7 shadow-xl">
+          <h2 id="reading-confirm-title" className="text-2xl font-black">Start reading?</h2>
+          <p className="mt-3 text-sm text-zinc-600">Your listening answers will be saved and locked. You will have the full reading time; unused review time will be skipped.</p>
+          <div className="mt-6 flex justify-end gap-3"><button type="button" disabled={isStartingReading} onClick={() => setIsReadingConfirmOpen(false)}>Keep reviewing</button><button type="button" disabled={isStartingReading} className="rounded-full bg-jade-600 px-5 py-2 text-white" onClick={() => void handleStartReading()}>{isStartingReading ? "Starting…" : "Start reading"}</button></div>
+        </div></div> : null}
         {/* Submit Modal */}
         {isSubmitModalOpen ? (
           <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
@@ -994,6 +1070,39 @@ export function ExamEngine({
             </div>
           </div>
         ) : null}
+
+        <dialog
+          ref={leaveDialogRef}
+          aria-labelledby="leave-exam-title"
+          aria-describedby="leave-exam-description"
+          onCancel={event => { event.preventDefault(); setPendingLeaveUrl(null); pendingHistoryLeaveRef.current = null; }}
+          className="m-auto max-h-[90svh] w-[calc(100%_-_2rem)] max-w-lg overflow-y-auto border-0 bg-transparent p-0 text-white shadow-none backdrop:bg-black/60"
+        >
+          <GlowingExamCard className="mt-0 w-full">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#ffb1ce]">Before you leave</p>
+            <h2 id="leave-exam-title" className="mt-3 text-2xl font-black text-white">Leave this exam?</h2>
+            <p id="leave-exam-description" className="mt-3 text-sm leading-6 text-white/75">
+              Your exam timer will keep running while you’re away.
+            </p>
+            <div className="mt-6 flex flex-wrap justify-end gap-3">
+              <button
+                autoFocus
+                className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white/10"
+                onClick={() => { setPendingLeaveUrl(null); pendingHistoryLeaveRef.current = null; }}
+                type="button"
+              >
+                Stay in exam
+              </button>
+              <button
+                className="rounded-full bg-[#e44747] px-5 py-2.5 text-sm font-bold text-white transition hover:brightness-110"
+                onClick={confirmLeave}
+                type="button"
+              >
+                Leave exam
+              </button>
+            </div>
+          </GlowingExamCard>
+        </dialog>
       </div>
     </main>
   );
