@@ -121,11 +121,13 @@ export function ExamEngine({
     }
   }, [examAudio, paperConfig, paperPhase?.phase]);
 
+  const preloadedMediaUrlsRef = useRef<Set<string>>(new Set());
+
   useEffect(() => {
-    // Prime only the nearby questions in the section the learner can currently open.
+    // Prime only the next 1-2 upcoming questions in the section the learner can currently open.
     const now = getNowMs();
     const urls = new Set<string>();
-    for (let index = displayIndex; index < Math.min(displayIndex + 4, questions.length); index++) {
+    for (let index = displayIndex + 1; index < Math.min(displayIndex + 3, questions.length); index++) {
       const question = questions[index];
       if (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs, now)) continue;
       const presentation = question.presentation;
@@ -133,42 +135,16 @@ export function ExamEngine({
       presentation?.imageUrls?.forEach(url => urls.add(url));
       presentation?.optionImages?.forEach(url => urls.add(url));
     }
-    const images = Array.from(urls, url => {
+    const images: HTMLImageElement[] = [];
+    for (const url of urls) {
+      if (preloadedMediaUrlsRef.current.has(url)) continue;
+      preloadedMediaUrlsRef.current.add(url);
       const image = new Image();
       image.src = url;
-      return image;
-    });
+      images.push(image);
+    }
     return () => { images.forEach(image => { image.onload = null; image.onerror = null; }); };
   }, [displayIndex, questions, paperConfig, startedAtMs, paperPhase?.phase, getNowMs]);
-
-  useEffect(() => {
-    const now = getNowMs();
-    const urls = new Set<string>();
-    for (const question of questions) {
-      if (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs, now)) continue;
-      const presentation = question.presentation;
-      if (presentation?.imageUrl) urls.add(presentation.imageUrl);
-      presentation?.imageUrls?.forEach(url => urls.add(url));
-      presentation?.optionImages?.forEach(url => urls.add(url));
-    }
-
-    const pending = Array.from(urls);
-    let stopped = false;
-    let image: HTMLImageElement | null = null;
-    const loadNext = () => {
-      if (stopped || !pending.length) return;
-      image = new Image();
-      image.fetchPriority = "low";
-      image.onload = image.onerror = loadNext;
-      image.src = pending.shift()!;
-    };
-    const timer = window.setTimeout(loadNext, 1500);
-    return () => {
-      stopped = true;
-      window.clearTimeout(timer);
-      if (image) image.onload = image.onerror = null;
-    };
-  }, [questions, paperConfig, startedAtMs, paperPhase?.phase, getNowMs]);
 
   const attemptSnapshot = useMemo(
     () =>
