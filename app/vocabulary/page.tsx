@@ -34,7 +34,7 @@ export default async function VocabularyPage({ searchParams }: { searchParams: P
   return (
     <main className="min-h-screen bg-paper px-5 py-16 sm:px-8">
       <div className="mx-auto max-w-6xl">
-        {level ? <Link className="mb-6 inline-block text-sm font-bold text-ink" href={`/hsk-exams/level-${level}`}>← HSK {level}</Link> : null}
+        {level ? <Link className="mb-6 inline-block text-sm font-bold text-ink" href={`/hsk-exams/level-${level}`} prefetch={false}>← HSK {level}</Link> : null}
         <p className="text-xs font-bold uppercase tracking-widest text-vermilion-600">
           Vocabulary Studio
         </p>

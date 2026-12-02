@@ -108,7 +108,7 @@ export function HskDepthExplorer({ active, onLevelChange }: { active: number; on
     <aside className="hsk-depth-level" aria-label="Selected HSK level">
       <span>YOUR NEXT CHALLENGE</span>
       <div key={active} className="hsk-depth-level-copy"><span className="hsk-depth-level-number">0{active + 1}</span><h3>HSK {active + 1}</h3><p>{tiers[active]}</p></div>
-      <Link href={`/hsk-exams/level-${active + 1}`}>View HSK {active + 1} exams <ArrowRight size={18} /></Link>
+      <Link href={`/hsk-exams/level-${active + 1}`} prefetch={false}>View HSK {active + 1} exams <ArrowRight size={18} /></Link>
       <p className="hsk-depth-level-help">Drag, scroll horizontally, or use the arrow keys to explore all six levels.</p>
     </aside>
     <nav className="hsk-depth-tabs" aria-label="Choose HSK level">{tiers.map((tier, i) => <button type="button" key={tier} aria-pressed={active === i} onClick={() => select(i)}>HSK {i + 1}<span>{tier}</span></button>)}</nav>

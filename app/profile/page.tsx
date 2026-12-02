@@ -77,10 +77,10 @@ export default async function ProfilePage() {
         </header>
 
         <nav aria-label="Dashboard" className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-vermilion-600">
-          <Link href="/profile/progress">Exam history</Link>
-          <Link href="/profile/review">Review queue</Link>
-          <Link href="/profile/settings">Account settings</Link>
-          {isAdmin && <Link href="/admin">Admin dashboard</Link>}
+          <Link href="/profile/progress" prefetch={false}>Exam history</Link>
+          <Link href="/profile/review" prefetch={false}>Review queue</Link>
+          <Link href="/profile/settings" prefetch={false}>Account settings</Link>
+          {isAdmin && <Link href="/admin" prefetch={false}>Admin dashboard</Link>}
         </nav>
 
         <section aria-label="Performance summary" className="grid grid-cols-2 gap-4 lg:grid-cols-4">
@@ -100,7 +100,7 @@ export default async function ProfilePage() {
               {resume ? "Continue your timed attempt before its deadline." : nextExam ? "This exam is available to you and ready to start." : "Browse the HSK collection or check your access to more practice."}
             </p>
             <Link className="mt-6 inline-flex items-center gap-3 rounded-full bg-paper px-6 py-3 text-sm font-bold text-ink hover:bg-orange-200"
-              href={resume ? `/exam/${resume.exam.slug}/attempt` : nextExam ? `/exam/${nextExam.slug}` : "/hsk-exams"}>
+              href={resume ? `/exam/${resume.exam.slug}/attempt` : nextExam ? `/exam/${nextExam.slug}` : "/hsk-exams"} prefetch={false}>
               {resume ? "Resume exam" : nextExam ? "Open exam" : "Explore HSK exams"}<ArrowUpRight size={17} />
             </Link>
           </div>
@@ -110,7 +110,7 @@ export default async function ProfilePage() {
             <p className="mt-3 text-sm leading-6 text-zinc-600">
               {vocabulary === null ? "Full learning access includes flashcards, pronunciation, and recall quizzes." : `${vocabulary} word${vocabulary === 1 ? "" : "s"} at mastery level 5. Keep practicing to strengthen recall.`}
             </p>
-            <Link className={`mt-5 ${linkClass}`} href={fullAccess ? "/vocabulary" : "/profile"}>{fullAccess ? "Open vocabulary" : "Check access"}<ArrowUpRight size={16} /></Link>
+            <Link className={`mt-5 ${linkClass}`} href={fullAccess ? "/vocabulary" : "/profile"} prefetch={false}>{fullAccess ? "Open vocabulary" : "Check access"}<ArrowUpRight size={16} /></Link>
           </div>
         </section>
 
@@ -132,7 +132,7 @@ export default async function ProfilePage() {
                   <h3 className="text-xl font-black text-ink">HSK {level}</h3>
                   <p className="mt-3 text-sm text-zinc-600">{total ? `${completed} of ${total} available exams completed` : "No exams currently available to you"}</p>
                   {total > 0 && <progress aria-label={`HSK ${level} exam completion`} className="mt-4 h-2 w-full accent-vermilion-500" value={completed} max={total} />}
-                  <Link className={`mt-5 ${linkClass}`} href={next ? `/exam/${next.slug}` : "/hsk-exams"}>
+                  <Link className={`mt-5 ${linkClass}`} href={next ? `/exam/${next.slug}` : "/hsk-exams"} prefetch={false}>
                     {next ? "Next exam" : "Browse exams"}<ArrowUpRight size={15} />
                   </Link>
                 </div>
@@ -144,7 +144,7 @@ export default async function ProfilePage() {
         <section className={panel} aria-labelledby="recent-title">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-2xl font-black text-ink" id="recent-title">Recent exams</h2>
-            <Link className={linkClass} href="/profile/progress">Full history<ArrowUpRight size={16} /></Link>
+            <Link className={linkClass} href="/profile/progress" prefetch={false}>Full history<ArrowUpRight size={16} /></Link>
           </div>
           {attempts.length === 0 ? <p className="mt-6 text-sm text-zinc-600">Your exam history will appear here after your first attempt.</p> : (
             <ul className="mt-6 divide-y divide-zinc-100">
@@ -161,7 +161,7 @@ export default async function ProfilePage() {
                         {" · "}{(attempt.submittedAt ?? attempt.updatedAt).toISOString().slice(0, 10)}
                       </p>
                     </div>
-                    <Link className={linkClass} href={!allowed ? "/profile" : completed ? `/results/${attempt.id}` : `/exam/${attempt.exam.slug}/attempt`}>
+                    <Link className={linkClass} href={!allowed ? "/profile" : completed ? `/results/${attempt.id}` : `/exam/${attempt.exam.slug}/attempt`} prefetch={false}>
                       {!allowed ? "Check access" : completed ? "Review results" : expired ? "Finalize results" : "Resume"}<ArrowUpRight size={16} />
                     </Link>
                   </li>

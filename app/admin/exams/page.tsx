@@ -65,7 +65,7 @@ export default async function AdminExamsPage() {
               <Link
                 className="rounded-full bg-ink px-4 py-2 text-xs font-bold text-white hover:bg-vermilion-600"
                 href={`/admin/exams/${exam.id}/questions`}
-              >
+              prefetch={false}>
                 Manage Questions
               </Link>
             </div>

@@ -52,7 +52,7 @@ export default async function ReviewQueuePage() {
   return (
     <main className="min-h-screen bg-paper px-5 py-12 sm:px-8">
       <div className="mx-auto max-w-5xl space-y-7">
-        <Link className="text-sm font-bold text-vermilion-600" href="/profile">← Your dashboard</Link>
+        <Link className="text-sm font-bold text-vermilion-600" href="/profile" prefetch={false}>← Your dashboard</Link>
         <header>
           <h1 className="text-3xl font-black text-ink sm:text-4xl">Your review queue</h1>
           <p className="mt-3 text-sm leading-6 text-zinc-600">Revisit incorrect and flagged questions from your completed exams.</p>
@@ -62,7 +62,7 @@ export default async function ReviewQueuePage() {
           <section className="rounded-3xl border border-dashed border-zinc-300 bg-white p-8">
             <h2 className="text-lg font-bold text-ink">Your queue is clear</h2>
             <p className="mt-3 text-sm leading-6 text-zinc-600">Complete an exam to see questions you missed or marked for review.</p>
-            <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href="/hsk-exams">Browse exams →</Link>
+            <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href="/hsk-exams" prefetch={false}>Browse exams →</Link>
           </section>
         ) : items.map((item) => (
           <article className="rounded-3xl border border-zinc-200 bg-white p-6 sm:p-8" key={`${item.attemptId}-${item.databaseId}`}>
@@ -72,7 +72,7 @@ export default async function ReviewQueuePage() {
             {item.pinyin && <p className="mt-2 text-sm text-zinc-500">{item.pinyin}</p>}
             <p className="mt-4 text-sm leading-6 text-zinc-700"><strong>Correct answer</strong> · {item.options[item.correctAnswer]}</p>
             <p className="mt-3 text-sm leading-6 text-zinc-600">{item.explanation}</p>
-            <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href={`/results/${item.attemptId}?question=${item.id}`}>Open full result →</Link>
+            <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href={`/results/${item.attemptId}?question=${item.id}`} prefetch={false}>Open full result →</Link>
           </article>
         ))}
       </div>

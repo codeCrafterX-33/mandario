@@ -26,7 +26,7 @@ export default async function AdminOverviewPage() {
   return (
     <main className="mx-auto max-w-7xl px-5 py-12 sm:px-8">
       <h1 className="text-3xl font-black text-ink">Mandario Overview</h1>
-      <Link className="mt-4 inline-block font-bold text-vermilion-600" href="/admin/users">
+      <Link className="mt-4 inline-block font-bold text-vermilion-600" href="/admin/users" prefetch={false}>
         Manage learner access →
       </Link>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

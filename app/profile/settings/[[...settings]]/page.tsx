@@ -12,7 +12,7 @@ export default async function AccountSettingsPage() {
   return (
     <main className="min-h-screen bg-paper px-5 py-12 sm:px-8">
       <div className="mx-auto max-w-6xl">
-        <Link className="text-sm font-bold text-vermilion-600" href="/profile">← Your dashboard</Link>
+        <Link className="text-sm font-bold text-vermilion-600" href="/profile" prefetch={false}>← Your dashboard</Link>
         <h1 className="mt-6 text-3xl font-black text-ink sm:text-4xl">Account settings</h1>
         <p className="mt-3 text-sm leading-6 text-zinc-600">Manage your profile, email addresses, sign-in methods, and account security.</p>
         <div className="mt-8 flex justify-center">

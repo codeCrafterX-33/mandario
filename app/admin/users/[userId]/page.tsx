@@ -60,7 +60,7 @@ export default async function AdminLearnerPage({
 
   return (
     <main className="mx-auto max-w-4xl space-y-6 px-5 py-12 sm:px-8">
-      <Link className="text-sm font-bold text-vermilion-600" href="/admin/users">← Learners &amp; Access Grants</Link>
+      <Link className="text-sm font-bold text-vermilion-600" href="/admin/users" prefetch={false}>← Learners &amp; Access Grants</Link>
       <header>
         <h1 className="text-3xl font-black text-ink">{name || learner.email || userId}</h1>
         <p className="text-sm text-zinc-600">{learner.email ?? userId}</p>

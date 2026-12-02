@@ -127,8 +127,10 @@ export function ExamEngine({
   }, [examAudio, paperConfig, paperPhase?.phase]);
 
   const preloadedMediaUrlsRef = useRef<Set<string>>(new Set());
+  const isExamSessionActive = !isFinalized && !isSubmitting && remainingSeconds > 0;
 
   useEffect(() => {
+    if (!isExamSessionActive) return;
     // Prime only the next 1-2 upcoming questions in the section the learner can currently open.
     const now = getNowMs();
     const urls = new Set<string>();
@@ -149,7 +151,7 @@ export function ExamEngine({
       images.push(image);
     }
     return () => { images.forEach(image => { image.onload = null; image.onerror = null; }); };
-  }, [displayIndex, questions, paperConfig, startedAtMs, paperPhase?.phase, getNowMs]);
+  }, [isExamSessionActive, displayIndex, questions, paperConfig, startedAtMs, paperPhase?.phase, getNowMs]);
 
   const attemptSnapshot = useMemo(
     () =>

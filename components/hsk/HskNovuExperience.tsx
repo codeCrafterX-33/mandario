@@ -1438,7 +1438,7 @@ export function HskNovuExperience({
 
       {/* Sub-navigation bar below global #main-header */}
       <nav aria-label="HSK Studio Controls" className="novu-nav">
-        <Link className="novu-pill novu-nav-left" href={primaryExamHref}>
+        <Link className="novu-pill novu-nav-left" href={primaryExamHref} prefetch={false}>
           <span className="novu-pill-text">START MOCK</span>
           <span className="novu-pill-circle">
             <svg viewBox="0 0 10 10" fill="currentColor">
@@ -1521,7 +1521,7 @@ export function HskNovuExperience({
           <span className="novu-switch-hint">TO SWITCH</span>
         </div>
 
-        <Link className="novu-label novu-bar-index" href="/vocabulary">
+        <Link className="novu-label novu-bar-index" href="/vocabulary" prefetch={false}>
           VOCABULARY LAB
           <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
             <path d="M2.5 9.5 L9.5 2.5 M4 2.5 H9.5 V8" />
@@ -1708,7 +1708,7 @@ export function HskNovuExperience({
               </p>
             </div>
             {mode === "category" ? (
-              <Link className="novu-cat-link" href="/hsk-exams">
+              <Link className="novu-cat-link" href="/hsk-exams" prefetch={false}>
                 ← All HSK Exams
               </Link>
             ) : null}
@@ -1718,7 +1718,7 @@ export function HskNovuExperience({
             <Link
               className="novu-filter-pill"
               href="/hsk-exams"
-            >
+            prefetch={false}>
               All Levels
             </Link>
             {allCategories.map((category) => (
@@ -1728,7 +1728,7 @@ export function HskNovuExperience({
                 }`}
                 href={`/hsk-exams/${category.slug}`}
                 key={category.id}
-              >
+              prefetch={false}>
                 {category.name}
               </Link>
             ))}
@@ -1740,7 +1740,7 @@ export function HskNovuExperience({
               <p className="novu-catalog-sub">{levelExams.length} {levelExams.length === 1 ? "exam" : "exams"} available{mode === "category" ? " in this category" : ""}</p>
               {levelExams.length ? <div className="novu-exam-grid">
                 {levelExams.map(exam => <HskExamDeckCard exam={exam} key={exam.id} />)}
-              </div> : <p className="novu-catalog-sub">No exams at this level{mode === "category" ? " in this category" : ""} yet. Choose another level or <Link href="/hsk-exams#partners">browse all levels</Link>.</p>}
+              </div> : <p className="novu-catalog-sub">No exams at this level{mode === "category" ? " in this category" : ""} yet. Choose another level or <Link href="/hsk-exams#partners" prefetch={false}>browse all levels</Link>.</p>}
             </div>
           </div>
         </div> : null}
@@ -1765,25 +1765,25 @@ export function HskNovuExperience({
           </p>
 
           <div className="novu-foot-col">
-            <Link href="/hsk-exams">
+            <Link href="/hsk-exams" prefetch={false}>
               All HSK Exams <span>↗</span>
             </Link>
-            <Link href="/exam/free-hsk-1-mock">
+            <Link href="/exam/free-hsk-1-mock" prefetch={false}>
               Free HSK 1 Mock <span>↗</span>
             </Link>
-            <Link href="/quizzes">
+            <Link href="/quizzes" prefetch={false}>
               Skill Quizzes <span>↗</span>
             </Link>
-            <Link href="/vocabulary">
+            <Link href="/vocabulary" prefetch={false}>
               Vocabulary Studio <span>↗</span>
             </Link>
           </div>
 
           <div className="novu-foot-col">
-            <Link href="/profile">
+            <Link href="/profile" prefetch={false}>
               Learner Profile <span>↗</span>
             </Link>
-            <Link href="/">
+            <Link href="/" prefetch={false}>
               Mandario Home <span>↗</span>
             </Link>
           </div>
@@ -1795,10 +1795,10 @@ export function HskNovuExperience({
             <span className="novu-legal-mute">CRAFTED FOR</span> HSK 1–6 LEARNERS
           </span>
           <span className="novu-legal-space" />
-          <Link className="novu-legal-link" href="/hsk-exams">
+          <Link className="novu-legal-link" href="/hsk-exams" prefetch={false}>
             HSK EXAMS
           </Link>
-          <Link className="novu-legal-link" href="/profile">
+          <Link className="novu-legal-link" href="/profile" prefetch={false}>
             YOUR DASHBOARD
           </Link>
           <div aria-hidden="true" className="novu-dots">

@@ -92,7 +92,7 @@ export default async function ExamStartPage({
         </div> : null}
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <BeginExamButton slug={exam.slug} retake={Boolean(existingAttempt)} title={exam.title} durationMinutes={exam.duration} paperConfig={paperConfig} />
-          <Link className="text-sm font-semibold text-gray-300 hover:text-white" href={`/exam/${exam.slug}`}>
+          <Link className="text-sm font-semibold text-gray-300 hover:text-white" href={`/exam/${exam.slug}`} prefetch={false}>
             Cancel
           </Link>
         </div>

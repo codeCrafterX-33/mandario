@@ -65,6 +65,19 @@
   background: rgb(250 247 242 / 62%);
 }
 
+/* Portrait phones otherwise crop the wide painting to its mostly empty
+   center. Keep the pine/bamboo edge visible outside the opaque exam cards. */
+@media (max-width: 767px) {
+  .exam-attempt-page .exam-detail-landscape {
+    background-position: left center;
+    opacity: 0.7;
+  }
+
+  .exam-attempt-page .exam-detail-wash {
+    background: rgb(250 247 242 / 22%);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .exam-detail-mist {
     animation: none;

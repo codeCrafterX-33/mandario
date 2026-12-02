@@ -41,9 +41,9 @@ export async function HskLevelPage({ level }: { level: number }) {
   const quizzes = cards.filter(exam => exam.examType !== ExamType.HSK_MOCK);
 
   return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}`}>
-    {!hasStudyScene ? <Link className="hsk-level-back" href="/hsk-exams#partners"><ArrowLeft size={16} /> All HSK levels</Link> : null}
+    {!hasStudyScene ? <Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link> : null}
     <header className={`hsk-level-heading${hasStudyScene ? " has-study-scene" : ""}`}>
-      {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : level === 4 ? 4 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners"><ArrowLeft size={16} /> All HSK levels</Link></> : null}
+      {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : level === 4 ? 4 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link></> : null}
       <div className="hsk-level-hero-copy">
         <p className="hsk-level-eyebrow">MANDARIO / EXAM STUDIO / 0{level}</p>
         <h1>HSK {level}<span>{tiers[level - 1]}</span></h1>
@@ -56,7 +56,7 @@ export async function HskLevelPage({ level }: { level: number }) {
       <div className="hsk-level-catalog-painting" aria-hidden="true" />
     <section aria-labelledby="level-exams-title" className="hsk-level-directory">
       <div className="hsk-level-directory-head"><h2 id="level-exams-title">Full HSK exams <span>({fullExams.length})</span></h2></div>
-      {fullExams.length ? <HskExamCatalog key={level} exams={fullExams.map(exam => ({ ...exam, price: Number(exam.price) }))} /> : <div className="hsk-level-empty"><span>MORE TO COME</span><h3>No full HSK {level} papers published yet.</h3><p>Explore another level to find available practice.</p><Link href="/hsk-exams#partners">Explore levels <ArrowRight size={16} /></Link></div>}
+      {fullExams.length ? <HskExamCatalog key={level} exams={fullExams.map(exam => ({ ...exam, price: Number(exam.price) }))} /> : <div className="hsk-level-empty"><span>MORE TO COME</span><h3>No full HSK {level} papers published yet.</h3><p>Explore another level to find available practice.</p><Link href="/hsk-exams#partners" prefetch={false}>Explore levels <ArrowRight size={16} /></Link></div>}
     </section>
     <section className="hsk-level-directory" aria-labelledby="level-quizzes-title">
       <div className="hsk-level-directory-head"><h2 id="level-quizzes-title">Skill quizzes <span>({quizzes.length})</span></h2></div>
@@ -64,9 +64,9 @@ export async function HskLevelPage({ level }: { level: number }) {
     </section>
     <section className="hsk-level-directory" aria-labelledby="level-flashcards-title">
       <div className="hsk-level-directory-head"><h2 id="level-flashcards-title">Flashcards</h2></div>
-      <GlowingExamCard><Link className="hsk-level-flashcard hsk-level-flashcard-glowing" href={`/vocabulary?level=${level}`}><div><span>HSK {level} / VOCABULARY</span><h3>Build your word memory.</h3><p>Hanzi, pinyin, pronunciation and recall practice for this level.</p></div><span>Study flashcards <ArrowRight size={18} /></span></Link></GlowingExamCard>
+      <GlowingExamCard><Link className="hsk-level-flashcard hsk-level-flashcard-glowing" href={`/vocabulary?level=${level}`} prefetch={false}><div><span>HSK {level} / VOCABULARY</span><h3>Build your word memory.</h3><p>Hanzi, pinyin, pronunciation and recall practice for this level.</p></div><span>Study flashcards <ArrowRight size={18} /></span></Link></GlowingExamCard>
     </section>
     </div>
-    <footer className="hsk-level-footer"><Link href="/hsk-exams#partners">MANDARIO / HSK EXAM STUDIO</Link><Link href="/profile">Your exam progress <ArrowRight size={16} /></Link></footer>
+    <footer className="hsk-level-footer"><Link href="/hsk-exams#partners" prefetch={false}>MANDARIO / HSK EXAM STUDIO</Link><Link href="/profile" prefetch={false}>Your exam progress <ArrowRight size={16} /></Link></footer>
   </main>;
 }

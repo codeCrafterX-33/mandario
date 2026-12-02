@@ -116,7 +116,7 @@ export default async function AdminUsersPage({
             <UsersRound aria-hidden="true" className="mx-auto text-zinc-400" size={32} />
             <h2 className="mt-4 font-bold text-ink">No matching learners</h2>
             <p className="mt-2 text-sm text-zinc-500">Try another name or access filter.</p>
-            <Link className={`mt-5 inline-block text-sm font-bold text-vermilion-600 ${focusClass}`} href="/admin/users">Clear filters</Link>
+            <Link className={`mt-5 inline-block text-sm font-bold text-vermilion-600 ${focusClass}`} href="/admin/users" prefetch={false}>Clear filters</Link>
           </div>
         ) : (
           <div className="overflow-x-auto">
@@ -165,7 +165,7 @@ export default async function AdminUsersPage({
                       <td className="px-6 py-5">
                         <Link aria-label={`Manage ${name} (${user.email ?? user.id})`}
                           className={`inline-flex items-center gap-2 rounded-full border border-zinc-300 px-4 py-2 text-xs font-bold text-ink hover:border-vermilion-500 hover:text-vermilion-600 ${focusClass}`}
-                          href={`/admin/users/${encodeURIComponent(user.id)}`}>Manage<ArrowUpRight aria-hidden="true" size={14} /></Link>
+                          href={`/admin/users/${encodeURIComponent(user.id)}`} prefetch={false}>Manage<ArrowUpRight aria-hidden="true" size={14} /></Link>
                       </td>
                     </tr>
                   );
@@ -179,8 +179,8 @@ export default async function AdminUsersPage({
       <nav aria-label="Learner pages" className="flex flex-wrap items-center justify-between gap-4 text-sm font-bold">
         <p className="text-zinc-500">Page {page} of {totalPages}</p>
         <div className="flex gap-5 text-vermilion-600">
-          {page > 1 && <Link className={focusClass} href={pageHref(page - 1)}>Previous</Link>}
-          {page < totalPages && <Link className={focusClass} href={pageHref(page + 1)}>Next</Link>}
+          {page > 1 && <Link className={focusClass} href={pageHref(page - 1)} prefetch={false}>Previous</Link>}
+          {page < totalPages && <Link className={focusClass} href={pageHref(page + 1)} prefetch={false}>Next</Link>}
         </div>
       </nav>
     </main>

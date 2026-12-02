@@ -44,7 +44,7 @@ export default async function ExamDetailPage({
         <Link
           className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700"
           href={exam.hskLevel ? `/hsk-exams/level-${exam.hskLevel}` : `/hsk-exams/${exam.category.slug}`}
-        >
+        prefetch={false}>
           ← {exam.hskLevel ? `HSK ${exam.hskLevel}` : exam.category.name}
         </Link>
 
@@ -86,25 +86,25 @@ export default async function ExamDetailPage({
               <Link
                 className="inline-flex items-center gap-2 rounded-full bg-jade-600 px-7 py-3.5 text-base font-bold text-white transition hover:bg-jade-700"
                 href={`/results/${existingAttempt.id}`}
-              >
+              prefetch={false}>
                 View Results{/^hsk-[34]-/.test(exam.slug) ? "" : ` (${Number(existingAttempt.score)}%)`} <ArrowRight size={18} />
               </Link>
             ) : hasAccess ? (
               <Link
                 className="inline-flex items-center gap-2 rounded-full bg-vermilion-500 px-7 py-3.5 text-base font-bold text-white transition hover:bg-vermilion-600"
                 href={existingAttempt ? `/exam/${exam.slug}/attempt` : `/exam/${exam.slug}/start`}
-              >
+              prefetch={false}>
                 {existingAttempt ? "Resume Exam" : "Start Exam"} <ArrowRight size={18} />
               </Link>
             ) : (
               <Link
                 className="inline-flex items-center gap-2 rounded-full bg-vermilion-500 px-7 py-3.5 text-base font-bold text-white transition hover:bg-vermilion-600"
                 href={userId ? "/profile" : `/sign-in?redirect_url=/exam/${exam.slug}`}
-              >
+              prefetch={false}>
                 {userId ? "Check learning access" : isFree ? "Sign in to start" : "Sign in for access"} <ArrowRight size={18} />
               </Link>
             )}
-            {hasAccess && existingAttempt && existingAttempt.status !== "IN_PROGRESS" ? <Link className="inline-flex items-center rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${exam.slug}/start`}>Retake Exam</Link> : null}
+            {hasAccess && existingAttempt && existingAttempt.status !== "IN_PROGRESS" ? <Link className="inline-flex items-center rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${exam.slug}/start`} prefetch={false}>Retake Exam</Link> : null}
           </div>
         </GlowingExamCard>
       </div>

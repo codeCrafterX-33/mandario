@@ -81,7 +81,7 @@ export default async function ExamResultsPage({
   return (
     <main className="results-page min-h-screen px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
       <div className="mx-auto max-w-6xl">
-        <Link className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700" href="/hsk-exams">
+        <Link className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700" href="/hsk-exams" prefetch={false}>
           ← Back to HSK Exams
         </Link>
 
@@ -111,7 +111,7 @@ export default async function ExamResultsPage({
           />
         </div>
 
-        <Link className="mt-8 inline-flex rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${attempt.exam.slug}/start`}>Retake Exam</Link>
+        <Link className="mt-8 inline-flex rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${attempt.exam.slug}/start`} prefetch={false}>Retake Exam</Link>
 
         <ReviewPanel initialQuestionId={initialQuestionId} questions={review.questions} answerReviews={Object.fromEntries(review.questions.flatMap(q => { const content = answerReviewFor(q); return content ? [[q.databaseId, content]] : []; }))} />
       </div>

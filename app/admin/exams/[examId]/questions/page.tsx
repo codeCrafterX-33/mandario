@@ -26,7 +26,7 @@ export default async function AdminExamQuestionsPage({
   return (
     <main className="mx-auto max-w-6xl space-y-8 px-5 py-12 sm:px-8">
       <div>
-        <Link className="text-sm font-bold text-vermilion-600" href="/admin/exams">
+        <Link className="text-sm font-bold text-vermilion-600" href="/admin/exams" prefetch={false}>
           ← Back to Exams
         </Link>
         <h1 className="mt-2 text-3xl font-black text-ink">{exam.title} — Questions</h1>

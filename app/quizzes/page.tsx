@@ -70,7 +70,7 @@ export default async function QuizzesPage() {
                 <Link
                   className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-bold text-white transition hover:bg-vermilion-600"
                   href={`/exam/${quiz.slug}`}
-                >
+                prefetch={false}>
                   Start quiz <ArrowRight size={15} />
                 </Link>
               </article>

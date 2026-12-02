@@ -9,7 +9,7 @@ export function AuthUnavailable() {
           This Mandario instance needs Clerk configuration before you can sign in,
           create an account, or open pages that require an account.
         </p>
-        <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href="/">
+        <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href="/" prefetch={false}>
           Back to Mandario
         </Link>
       </div>

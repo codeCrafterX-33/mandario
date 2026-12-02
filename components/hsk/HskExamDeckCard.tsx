@@ -93,7 +93,7 @@ export function HskExamDeckCard({ exam, kind = "exam", paper = false }: { exam: 
         backgroundImage: theme.bg,
         borderColor: "rgba(255, 255, 255, 0.14)",
       }}
-    >
+    prefetch={false}>
       <span aria-hidden="true" className="exam-deck-sheen" />
       {paper ? <span aria-hidden="true" className="exam-deck-paper-seal">汉</span> : null}
 

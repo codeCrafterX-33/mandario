@@ -29,7 +29,7 @@ export default async function AdminLayout({
                 className="rounded-full px-3 py-1 transition hover:bg-zinc-100 hover:text-ink"
                 href={link.href}
                 key={link.href}
-              >
+              prefetch={false}>
                 {link.label}
               </Link>
             ))}

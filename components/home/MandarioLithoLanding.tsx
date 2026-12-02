@@ -119,8 +119,8 @@ export function MandarioLithoLanding() {
               <strong>listening fluency.</strong>
             </p>
             <div className="litho-hero-actions">
-              <Link href="/hsk-exams">Take a Free HSK Mock →</Link>
-              <Link href="/vocabulary">Practice Vocabulary →</Link>
+              <Link href="/hsk-exams" prefetch={false}>Take a Free HSK Mock →</Link>
+              <Link href="/vocabulary" prefetch={false}>Practice Vocabulary →</Link>
             </div>
           </div>
         </section>
@@ -224,7 +224,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span>HSK 1</span>
                   <span className="litho-role">150 Core Words</span>
-                  <Link className="litho-in" href="/hsk-exams">
+                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -233,7 +233,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span className="litho-text-outline">HSK 2</span>
                   <span className="litho-role">300 Words</span>
-                  <Link className="litho-in" href="/hsk-exams">
+                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -242,7 +242,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span>HSK 3</span>
                   <span className="litho-role">600 Words</span>
-                  <Link className="litho-in" href="/hsk-exams">
+                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -251,7 +251,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span className="litho-text-outline">HSK 4</span>
                   <span className="litho-role">1,200 Words</span>
-                  <Link className="litho-in" href="/hsk-exams">
+                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -263,7 +263,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span>Listening</span>
                   <span className="litho-role">Audio Drills</span>
-                  <Link className="litho-in" href="/quizzes">
+                  <Link className="litho-in" href="/quizzes" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -272,7 +272,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span className="litho-text-outline">Vocabulary</span>
                   <span className="litho-role">Flashcards</span>
-                  <Link className="litho-in" href="/vocabulary">
+                  <Link className="litho-in" href="/vocabulary" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -281,7 +281,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span>Reading</span>
                   <span className="litho-role">Passage Practice</span>
-                  <Link className="litho-in" href="/quizzes">
+                  <Link className="litho-in" href="/quizzes" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -290,7 +290,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span className="litho-text-outline">Grammar</span>
                   <span className="litho-role">Pattern Review</span>
-                  <Link className="litho-in" href="/quizzes">
+                  <Link className="litho-in" href="/quizzes" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -302,7 +302,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span>HSK 5</span>
                   <span className="litho-role">2,500 Words</span>
-                  <Link className="litho-in" href="/hsk-exams">
+                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -311,7 +311,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span className="litho-text-outline">HSK 6</span>
                   <span className="litho-role">5,000+ Words</span>
-                  <Link className="litho-in" href="/hsk-exams">
+                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -320,7 +320,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span>Your Dashboard</span>
                   <span className="litho-role">Track Progress</span>
-                  <Link className="litho-in" href="/profile">
+                  <Link className="litho-in" href="/profile" prefetch={false}>
                     go
                   </Link>
                 </span>
@@ -329,7 +329,7 @@ export function MandarioLithoLanding() {
                 <span className="litho-who">
                   <span className="litho-text-outline">Free Mock</span>
                   <span className="litho-role">Start Today</span>
-                  <Link className="litho-in" href="/exam/free-hsk-1-mock">
+                  <Link className="litho-in" href="/exam/free-hsk-1-mock" prefetch={false}>
                     go
                   </Link>
                 </span>

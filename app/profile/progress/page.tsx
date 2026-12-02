@@ -21,7 +21,7 @@ export default async function ProfileProgressPage() {
   return (
     <main className="min-h-screen bg-paper px-5 py-16 sm:px-8">
       <div className="mx-auto max-w-4xl space-y-6">
-        <Link className="text-sm font-bold text-vermilion-600" href="/profile">
+        <Link className="text-sm font-bold text-vermilion-600" href="/profile" prefetch={false}>
           ← Back to Profile
         </Link>
         <h1 className="text-3xl font-black text-ink">Exam Progress</h1>
@@ -32,7 +32,7 @@ export default async function ProfileProgressPage() {
             <Link
               className="mt-4 inline-block rounded-full bg-vermilion-500 px-5 py-2.5 text-sm font-bold text-white"
               href="/hsk-exams"
-            >
+            prefetch={false}>
               Browse HSK Exams
             </Link>
           </div>
@@ -63,7 +63,7 @@ export default async function ProfileProgressPage() {
                       ? `/exam/${attempt.exam.slug}/attempt`
                       : `/results/${attempt.id}`
                   }
-                >
+                prefetch={false}>
                   {completed ? "View Results" : expired ? "Finalize Results" : "Resume"}
                 </Link>
               </div>

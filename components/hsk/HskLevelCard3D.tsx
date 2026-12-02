@@ -58,7 +58,7 @@ export function HskLevelCard3D({ card, onClick }: HskLevelCard3DProps) {
       onClick={onClick}
       onMouseLeave={handleMouseLeave}
       onMouseMove={handleMouseMove}
-    >
+    prefetch={false}>
       <div className="novu-card-3d-body" ref={bodyRef}>
         {THICKNESS_SLICES.map((zOffset, sliceIdx) => {
           const isFront = sliceIdx === THICKNESS_SLICES.length - 1;
