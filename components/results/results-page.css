@@ -1,0 +1,18 @@
+.results-page {
+  position: relative;
+  isolation: isolate;
+  background: #faf7f2;
+}
+.results-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgb(250 247 242 / 12%), rgb(250 247 242 / 62%) 850px, #faf7f2 1300px),
+    url("/images/mandario/results-landscape.svg") center top / max(100%, 1300px) auto no-repeat;
+}
+.results-page > div > header {
+  padding-block: 1rem;
+}

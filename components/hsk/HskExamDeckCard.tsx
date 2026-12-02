@@ -2,7 +2,6 @@
 
 import { useRef } from "react";
 import Link from "next/link";
-import { BookOpen, Headphones, Sparkles } from "lucide-react";
 import type { HskExamSummary } from "./HskNovuExperience";
 
 type CardTheme = {
@@ -42,21 +41,14 @@ function themeForExam(exam: HskExamSummary): CardTheme {
   };
 }
 
-function ExamIcon({ exam }: { exam: HskExamSummary }) {
-  const titleLower = exam.title.toLowerCase();
-  if (titleLower.includes("listening")) {
-    return <Headphones size={15} />;
-  }
-  if (titleLower.includes("reading") || titleLower.includes("grammar")) {
-    return <BookOpen size={15} />;
-  }
-  return <Sparkles size={15} />;
-}
-
 export function HskExamDeckCard({ exam, kind = "exam", paper = false }: { exam: HskExamSummary; kind?: "exam" | "quiz"; paper?: boolean }) {
   const cardRef = useRef<HTMLAnchorElement | null>(null);
   const theme = themeForExam(exam);
   const isFree = exam.price === 0;
+  const progress = exam.progress;
+  const href = progress?.status === "completed" ? `/results/${progress.attemptId}`
+    : progress ? `/exam/${exam.slug}/attempt` : `/exam/${exam.slug}`;
+  const cue = progress?.status === "active" ? "Resume exam" : progress ? "Review results" : `Open ${kind}`;
   const primarySubject = exam.subjects[0];
 
   const handleMouseMove = (e: React.MouseEvent<HTMLAnchorElement>) => {
@@ -93,7 +85,7 @@ export function HskExamDeckCard({ exam, kind = "exam", paper = false }: { exam: 
   return (
     <Link
       className={`exam-deck-card${paper ? " exam-deck-paper" : ""}`}
-      href={`/exam/${exam.slug}`}
+      href={href}
       onMouseLeave={handleMouseLeave}
       onMouseMove={handleMouseMove}
       ref={cardRef}
@@ -127,9 +119,6 @@ export function HskExamDeckCard({ exam, kind = "exam", paper = false }: { exam: 
               Included
             </span>
           )}
-          <span aria-hidden="true" className="exam-deck-icon-dot">
-            <ExamIcon exam={exam} />
-          </span>
         </div>
       </div>
 
@@ -140,11 +129,14 @@ export function HskExamDeckCard({ exam, kind = "exam", paper = false }: { exam: 
         ) : null}
       </div>
 
+      {progress ? <p className="exam-deck-progress" translate="no">
+        {progress.status === "active" ? "In progress" : progress.status === "expired" ? "Time ended" : `Completed · ${progress.score}%`}
+      </p> : null}
       <div className="exam-deck-foot">
         <span className="exam-deck-formula">
           {exam.duration} MIN · {exam.questionCount} QUESTIONS
         </span>
-        <span className="exam-deck-cue">Open {kind} →</span>
+        <span className="exam-deck-cue">{cue} →</span>
       </div>
     </Link>
   );

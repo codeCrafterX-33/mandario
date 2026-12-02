@@ -1,18 +1,23 @@
 "use client";
 
+import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
 import { QuestionBody } from "@/components/exam/QuestionBody";
 import { QuestionOptionText } from "@/components/exam/QuestionOptionText";
 import { useState } from "react";
 import { CheckCircle2, XCircle, MinusCircle } from "lucide-react";
 import type { ScoredQuestion } from "@/lib/exam-scoring";
 
+import type { AnswerReviewContent } from "@/lib/answer-review-types";
+
 const optionLabels = ["A", "B", "C", "D", "E", "F"];
 
 export function ReviewPanel({
   questions,
   initialQuestionId,
+  answerReviews = {},
 }: {
   questions: ScoredQuestion[];
+  answerReviews?: Record<string, AnswerReviewContent>;
   initialQuestionId?: number;
 }) {
   const [filter, setFilter] = useState<"all" | "incorrect" | "correct">("all");
@@ -44,14 +49,11 @@ export function ReviewPanel({
 
       <div className="space-y-5">
         {filtered.map((q) => {
+          const bilingual = answerReviews[q.databaseId];
           const isHighlighted = initialQuestionId === q.id;
           return (
-            <article
-              className={`rounded-3xl border bg-white p-6 shadow-sm ${
-                isHighlighted ? "border-vermilion-400 ring-2 ring-vermilion-200" : "border-zinc-200"
-              }`}
-              key={q.databaseId}
-            >
+            <GlowingExamCard variant="paper" key={q.databaseId} className={isHighlighted ? "ring-2 ring-vermilion-400" : ""}>
+            <article className="rounded-3xl p-6">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
                   <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
@@ -116,11 +118,24 @@ export function ReviewPanel({
                 })}
               </div>}
 
+              {bilingual ? <div className="mt-5 space-y-4 rounded-2xl border border-jade-100 bg-jade-50/40 p-4">
+                <h3 className="font-bold text-ink">Understand the answer</h3>
+                <p className="text-sm text-zinc-700">{bilingual.guide}</p>
+                {bilingual.units.map((unit, index) => <div className="space-y-2 border-t border-jade-100 pt-3" key={index}>
+                  <h4 className="text-xs font-bold uppercase tracking-wide text-jade-800">{({ transcript: "Listening transcript", passage: "Reading passage", choices: "Answer choices", statement: "Question statement", answer: "Correct answer meaning", completed: "Text with the correct answer" } as Record<string, string>)[unit.role] ?? "Source text"}</h4>
+                  <p className="whitespace-pre-line leading-relaxed" lang="zh-Hans">{unit.chinese}</p>
+                  <p className="whitespace-pre-line text-sm leading-relaxed text-vermilion-700" lang="zh-Latn">{unit.pinyin}</p>
+                  <p className="whitespace-pre-line text-sm leading-relaxed text-zinc-700" lang="en"><strong>English (automatic): </strong>{unit.english}</p>
+                </div>)}
+                <p className="text-xs text-zinc-500">English translations and pinyin are generated automatically; compare them with the original Chinese and paper images.{bilingual.machineTranscript ? " This listening transcript was generated from audio and may contain recognition errors." : ""}</p>
+                {bilingual.transcriptPending ? <p className="text-sm text-amber-800">A reliable transcript is still being prepared for this recording.</p> : null}
+              </div> : null}
               <div className="mt-4 rounded-2xl bg-paper p-4 text-sm leading-6 text-zinc-700">
                 <span className="font-bold text-ink">Explanation: </span>
                 {q.explanation}
               </div>
             </article>
+            </GlowingExamCard>
           );
         })}
       </div>

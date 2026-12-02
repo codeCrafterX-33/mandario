@@ -1,0 +1,3602 @@
+{
+  "sample-hsk1-q01": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-1.webp"
+  ],
+  "sample-hsk1-q02": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-1.webp"
+  ],
+  "sample-hsk1-q03": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-1.webp"
+  ],
+  "sample-hsk1-q04": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-1.webp"
+  ],
+  "sample-hsk1-q05": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-1.webp"
+  ],
+  "sample-hsk1-q06": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-6.webp"
+  ],
+  "sample-hsk1-q07": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-6.webp"
+  ],
+  "sample-hsk1-q08": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-6.webp"
+  ],
+  "sample-hsk1-q09": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-6.webp"
+  ],
+  "sample-hsk1-q10": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-6.webp"
+  ],
+  "sample-hsk1-q11": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-11.webp"
+  ],
+  "sample-hsk1-q12": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-11.webp"
+  ],
+  "sample-hsk1-q13": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-11.webp"
+  ],
+  "sample-hsk1-q14": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-11.webp"
+  ],
+  "sample-hsk1-q15": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-11.webp"
+  ],
+  "sample-hsk1-q16": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-16.webp"
+  ],
+  "sample-hsk1-q17": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-16.webp"
+  ],
+  "sample-hsk1-q18": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-16.webp"
+  ],
+  "sample-hsk1-q19": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-16.webp"
+  ],
+  "sample-hsk1-q20": [
+    "/api/exam-media/hsk-1-sample-hsk1/listening-example-16.webp"
+  ],
+  "sample-hsk1-q21": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-21.webp"
+  ],
+  "sample-hsk1-q22": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-21.webp"
+  ],
+  "sample-hsk1-q23": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-21.webp"
+  ],
+  "sample-hsk1-q24": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-21.webp"
+  ],
+  "sample-hsk1-q25": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-21.webp"
+  ],
+  "sample-hsk1-q26": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-26.webp"
+  ],
+  "sample-hsk1-q27": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-26.webp"
+  ],
+  "sample-hsk1-q28": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-26.webp"
+  ],
+  "sample-hsk1-q29": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-26.webp"
+  ],
+  "sample-hsk1-q30": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-26.webp"
+  ],
+  "sample-hsk1-q31": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-31.webp"
+  ],
+  "sample-hsk1-q32": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-31.webp"
+  ],
+  "sample-hsk1-q33": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-31.webp"
+  ],
+  "sample-hsk1-q34": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-31.webp"
+  ],
+  "sample-hsk1-q35": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-31.webp"
+  ],
+  "sample-hsk1-q36": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-36.webp"
+  ],
+  "sample-hsk1-q37": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-36.webp"
+  ],
+  "sample-hsk1-q38": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-36.webp"
+  ],
+  "sample-hsk1-q39": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-36.webp"
+  ],
+  "sample-hsk1-q40": [
+    "/api/exam-media/hsk-1-sample-hsk1/reading-example-36.webp"
+  ],
+  "h10901-q01": [
+    "/api/exam-media/hsk-1-h10901/listening-example-1.webp"
+  ],
+  "h10901-q02": [
+    "/api/exam-media/hsk-1-h10901/listening-example-1.webp"
+  ],
+  "h10901-q03": [
+    "/api/exam-media/hsk-1-h10901/listening-example-1.webp"
+  ],
+  "h10901-q04": [
+    "/api/exam-media/hsk-1-h10901/listening-example-1.webp"
+  ],
+  "h10901-q05": [
+    "/api/exam-media/hsk-1-h10901/listening-example-1.webp"
+  ],
+  "h10901-q06": [
+    "/api/exam-media/hsk-1-h10901/listening-example-6.webp"
+  ],
+  "h10901-q07": [
+    "/api/exam-media/hsk-1-h10901/listening-example-6.webp"
+  ],
+  "h10901-q08": [
+    "/api/exam-media/hsk-1-h10901/listening-example-6.webp"
+  ],
+  "h10901-q09": [
+    "/api/exam-media/hsk-1-h10901/listening-example-6.webp"
+  ],
+  "h10901-q10": [
+    "/api/exam-media/hsk-1-h10901/listening-example-6.webp"
+  ],
+  "h10901-q11": [
+    "/api/exam-media/hsk-1-h10901/listening-example-11.webp"
+  ],
+  "h10901-q12": [
+    "/api/exam-media/hsk-1-h10901/listening-example-11.webp"
+  ],
+  "h10901-q13": [
+    "/api/exam-media/hsk-1-h10901/listening-example-11.webp"
+  ],
+  "h10901-q14": [
+    "/api/exam-media/hsk-1-h10901/listening-example-11.webp"
+  ],
+  "h10901-q15": [
+    "/api/exam-media/hsk-1-h10901/listening-example-11.webp"
+  ],
+  "h10901-q16": [
+    "/api/exam-media/hsk-1-h10901/listening-example-16.webp"
+  ],
+  "h10901-q17": [
+    "/api/exam-media/hsk-1-h10901/listening-example-16.webp"
+  ],
+  "h10901-q18": [
+    "/api/exam-media/hsk-1-h10901/listening-example-16.webp"
+  ],
+  "h10901-q19": [
+    "/api/exam-media/hsk-1-h10901/listening-example-16.webp"
+  ],
+  "h10901-q20": [
+    "/api/exam-media/hsk-1-h10901/listening-example-16.webp"
+  ],
+  "h10901-q21": [
+    "/api/exam-media/hsk-1-h10901/reading-example-21.webp"
+  ],
+  "h10901-q22": [
+    "/api/exam-media/hsk-1-h10901/reading-example-21.webp"
+  ],
+  "h10901-q23": [
+    "/api/exam-media/hsk-1-h10901/reading-example-21.webp"
+  ],
+  "h10901-q24": [
+    "/api/exam-media/hsk-1-h10901/reading-example-21.webp"
+  ],
+  "h10901-q25": [
+    "/api/exam-media/hsk-1-h10901/reading-example-21.webp"
+  ],
+  "h10901-q26": [
+    "/api/exam-media/hsk-1-h10901/reading-example-26.webp"
+  ],
+  "h10901-q27": [
+    "/api/exam-media/hsk-1-h10901/reading-example-26.webp"
+  ],
+  "h10901-q28": [
+    "/api/exam-media/hsk-1-h10901/reading-example-26.webp"
+  ],
+  "h10901-q29": [
+    "/api/exam-media/hsk-1-h10901/reading-example-26.webp"
+  ],
+  "h10901-q30": [
+    "/api/exam-media/hsk-1-h10901/reading-example-26.webp"
+  ],
+  "h10901-q31": [
+    "/api/exam-media/hsk-1-h10901/reading-example-31.webp"
+  ],
+  "h10901-q32": [
+    "/api/exam-media/hsk-1-h10901/reading-example-31.webp"
+  ],
+  "h10901-q33": [
+    "/api/exam-media/hsk-1-h10901/reading-example-31.webp"
+  ],
+  "h10901-q34": [
+    "/api/exam-media/hsk-1-h10901/reading-example-31.webp"
+  ],
+  "h10901-q35": [
+    "/api/exam-media/hsk-1-h10901/reading-example-31.webp"
+  ],
+  "h10901-q36": [
+    "/api/exam-media/hsk-1-h10901/reading-example-36.webp"
+  ],
+  "h10901-q37": [
+    "/api/exam-media/hsk-1-h10901/reading-example-36.webp"
+  ],
+  "h10901-q38": [
+    "/api/exam-media/hsk-1-h10901/reading-example-36.webp"
+  ],
+  "h10901-q39": [
+    "/api/exam-media/hsk-1-h10901/reading-example-36.webp"
+  ],
+  "h10901-q40": [
+    "/api/exam-media/hsk-1-h10901/reading-example-36.webp"
+  ],
+  "h10902-q01": [
+    "/api/exam-media/hsk-1-h10902/listening-example-1.webp"
+  ],
+  "h10902-q02": [
+    "/api/exam-media/hsk-1-h10902/listening-example-1.webp"
+  ],
+  "h10902-q03": [
+    "/api/exam-media/hsk-1-h10902/listening-example-1.webp"
+  ],
+  "h10902-q04": [
+    "/api/exam-media/hsk-1-h10902/listening-example-1.webp"
+  ],
+  "h10902-q05": [
+    "/api/exam-media/hsk-1-h10902/listening-example-1.webp"
+  ],
+  "h10902-q06": [
+    "/api/exam-media/hsk-1-h10902/listening-example-6.webp"
+  ],
+  "h10902-q07": [
+    "/api/exam-media/hsk-1-h10902/listening-example-6.webp"
+  ],
+  "h10902-q08": [
+    "/api/exam-media/hsk-1-h10902/listening-example-6.webp"
+  ],
+  "h10902-q09": [
+    "/api/exam-media/hsk-1-h10902/listening-example-6.webp"
+  ],
+  "h10902-q10": [
+    "/api/exam-media/hsk-1-h10902/listening-example-6.webp"
+  ],
+  "h10902-q11": [
+    "/api/exam-media/hsk-1-h10902/listening-example-11.webp"
+  ],
+  "h10902-q12": [
+    "/api/exam-media/hsk-1-h10902/listening-example-11.webp"
+  ],
+  "h10902-q13": [
+    "/api/exam-media/hsk-1-h10902/listening-example-11.webp"
+  ],
+  "h10902-q14": [
+    "/api/exam-media/hsk-1-h10902/listening-example-11.webp"
+  ],
+  "h10902-q15": [
+    "/api/exam-media/hsk-1-h10902/listening-example-11.webp"
+  ],
+  "h10902-q16": [
+    "/api/exam-media/hsk-1-h10902/listening-example-16.webp"
+  ],
+  "h10902-q17": [
+    "/api/exam-media/hsk-1-h10902/listening-example-16.webp"
+  ],
+  "h10902-q18": [
+    "/api/exam-media/hsk-1-h10902/listening-example-16.webp"
+  ],
+  "h10902-q19": [
+    "/api/exam-media/hsk-1-h10902/listening-example-16.webp"
+  ],
+  "h10902-q20": [
+    "/api/exam-media/hsk-1-h10902/listening-example-16.webp"
+  ],
+  "h10902-q21": [
+    "/api/exam-media/hsk-1-h10902/reading-example-21.webp"
+  ],
+  "h10902-q22": [
+    "/api/exam-media/hsk-1-h10902/reading-example-21.webp"
+  ],
+  "h10902-q23": [
+    "/api/exam-media/hsk-1-h10902/reading-example-21.webp"
+  ],
+  "h10902-q24": [
+    "/api/exam-media/hsk-1-h10902/reading-example-21.webp"
+  ],
+  "h10902-q25": [
+    "/api/exam-media/hsk-1-h10902/reading-example-21.webp"
+  ],
+  "h10902-q26": [
+    "/api/exam-media/hsk-1-h10902/reading-example-26.webp"
+  ],
+  "h10902-q27": [
+    "/api/exam-media/hsk-1-h10902/reading-example-26.webp"
+  ],
+  "h10902-q28": [
+    "/api/exam-media/hsk-1-h10902/reading-example-26.webp"
+  ],
+  "h10902-q29": [
+    "/api/exam-media/hsk-1-h10902/reading-example-26.webp"
+  ],
+  "h10902-q30": [
+    "/api/exam-media/hsk-1-h10902/reading-example-26.webp"
+  ],
+  "h10902-q31": [
+    "/api/exam-media/hsk-1-h10902/reading-example-31.webp"
+  ],
+  "h10902-q32": [
+    "/api/exam-media/hsk-1-h10902/reading-example-31.webp"
+  ],
+  "h10902-q33": [
+    "/api/exam-media/hsk-1-h10902/reading-example-31.webp"
+  ],
+  "h10902-q34": [
+    "/api/exam-media/hsk-1-h10902/reading-example-31.webp"
+  ],
+  "h10902-q35": [
+    "/api/exam-media/hsk-1-h10902/reading-example-31.webp"
+  ],
+  "h10902-q36": [
+    "/api/exam-media/hsk-1-h10902/reading-example-36.webp"
+  ],
+  "h10902-q37": [
+    "/api/exam-media/hsk-1-h10902/reading-example-36.webp"
+  ],
+  "h10902-q38": [
+    "/api/exam-media/hsk-1-h10902/reading-example-36.webp"
+  ],
+  "h10902-q39": [
+    "/api/exam-media/hsk-1-h10902/reading-example-36.webp"
+  ],
+  "h10902-q40": [
+    "/api/exam-media/hsk-1-h10902/reading-example-36.webp"
+  ],
+  "h11003-q01": [
+    "/api/exam-media/hsk-1-h11003/listening-example-1.webp"
+  ],
+  "h11003-q02": [
+    "/api/exam-media/hsk-1-h11003/listening-example-1.webp"
+  ],
+  "h11003-q03": [
+    "/api/exam-media/hsk-1-h11003/listening-example-1.webp"
+  ],
+  "h11003-q04": [
+    "/api/exam-media/hsk-1-h11003/listening-example-1.webp"
+  ],
+  "h11003-q05": [
+    "/api/exam-media/hsk-1-h11003/listening-example-1.webp"
+  ],
+  "h11003-q06": [
+    "/api/exam-media/hsk-1-h11003/listening-example-6.webp"
+  ],
+  "h11003-q07": [
+    "/api/exam-media/hsk-1-h11003/listening-example-6.webp"
+  ],
+  "h11003-q08": [
+    "/api/exam-media/hsk-1-h11003/listening-example-6.webp"
+  ],
+  "h11003-q09": [
+    "/api/exam-media/hsk-1-h11003/listening-example-6.webp"
+  ],
+  "h11003-q10": [
+    "/api/exam-media/hsk-1-h11003/listening-example-6.webp"
+  ],
+  "h11003-q11": [
+    "/api/exam-media/hsk-1-h11003/listening-example-11.webp"
+  ],
+  "h11003-q12": [
+    "/api/exam-media/hsk-1-h11003/listening-example-11.webp"
+  ],
+  "h11003-q13": [
+    "/api/exam-media/hsk-1-h11003/listening-example-11.webp"
+  ],
+  "h11003-q14": [
+    "/api/exam-media/hsk-1-h11003/listening-example-11.webp"
+  ],
+  "h11003-q15": [
+    "/api/exam-media/hsk-1-h11003/listening-example-11.webp"
+  ],
+  "h11003-q16": [
+    "/api/exam-media/hsk-1-h11003/listening-example-16.webp"
+  ],
+  "h11003-q17": [
+    "/api/exam-media/hsk-1-h11003/listening-example-16.webp"
+  ],
+  "h11003-q18": [
+    "/api/exam-media/hsk-1-h11003/listening-example-16.webp"
+  ],
+  "h11003-q19": [
+    "/api/exam-media/hsk-1-h11003/listening-example-16.webp"
+  ],
+  "h11003-q20": [
+    "/api/exam-media/hsk-1-h11003/listening-example-16.webp"
+  ],
+  "h11003-q21": [
+    "/api/exam-media/hsk-1-h11003/reading-example-21.webp"
+  ],
+  "h11003-q22": [
+    "/api/exam-media/hsk-1-h11003/reading-example-21.webp"
+  ],
+  "h11003-q23": [
+    "/api/exam-media/hsk-1-h11003/reading-example-21.webp"
+  ],
+  "h11003-q24": [
+    "/api/exam-media/hsk-1-h11003/reading-example-21.webp"
+  ],
+  "h11003-q25": [
+    "/api/exam-media/hsk-1-h11003/reading-example-21.webp"
+  ],
+  "h11003-q26": [
+    "/api/exam-media/hsk-1-h11003/reading-example-26.webp"
+  ],
+  "h11003-q27": [
+    "/api/exam-media/hsk-1-h11003/reading-example-26.webp"
+  ],
+  "h11003-q28": [
+    "/api/exam-media/hsk-1-h11003/reading-example-26.webp"
+  ],
+  "h11003-q29": [
+    "/api/exam-media/hsk-1-h11003/reading-example-26.webp"
+  ],
+  "h11003-q30": [
+    "/api/exam-media/hsk-1-h11003/reading-example-26.webp"
+  ],
+  "h11003-q31": [
+    "/api/exam-media/hsk-1-h11003/reading-example-31.webp"
+  ],
+  "h11003-q32": [
+    "/api/exam-media/hsk-1-h11003/reading-example-31.webp"
+  ],
+  "h11003-q33": [
+    "/api/exam-media/hsk-1-h11003/reading-example-31.webp"
+  ],
+  "h11003-q34": [
+    "/api/exam-media/hsk-1-h11003/reading-example-31.webp"
+  ],
+  "h11003-q35": [
+    "/api/exam-media/hsk-1-h11003/reading-example-31.webp"
+  ],
+  "h11003-q36": [
+    "/api/exam-media/hsk-1-h11003/reading-example-36.webp"
+  ],
+  "h11003-q37": [
+    "/api/exam-media/hsk-1-h11003/reading-example-36.webp"
+  ],
+  "h11003-q38": [
+    "/api/exam-media/hsk-1-h11003/reading-example-36.webp"
+  ],
+  "h11003-q39": [
+    "/api/exam-media/hsk-1-h11003/reading-example-36.webp"
+  ],
+  "h11003-q40": [
+    "/api/exam-media/hsk-1-h11003/reading-example-36.webp"
+  ],
+  "h11004-q01": [
+    "/api/exam-media/hsk-1-h11004/listening-example-1.webp"
+  ],
+  "h11004-q02": [
+    "/api/exam-media/hsk-1-h11004/listening-example-1.webp"
+  ],
+  "h11004-q03": [
+    "/api/exam-media/hsk-1-h11004/listening-example-1.webp"
+  ],
+  "h11004-q04": [
+    "/api/exam-media/hsk-1-h11004/listening-example-1.webp"
+  ],
+  "h11004-q05": [
+    "/api/exam-media/hsk-1-h11004/listening-example-1.webp"
+  ],
+  "h11004-q06": [
+    "/api/exam-media/hsk-1-h11004/listening-example-6.webp"
+  ],
+  "h11004-q07": [
+    "/api/exam-media/hsk-1-h11004/listening-example-6.webp"
+  ],
+  "h11004-q08": [
+    "/api/exam-media/hsk-1-h11004/listening-example-6.webp"
+  ],
+  "h11004-q09": [
+    "/api/exam-media/hsk-1-h11004/listening-example-6.webp"
+  ],
+  "h11004-q10": [
+    "/api/exam-media/hsk-1-h11004/listening-example-6.webp"
+  ],
+  "h11004-q11": [
+    "/api/exam-media/hsk-1-h11004/listening-example-11.webp"
+  ],
+  "h11004-q12": [
+    "/api/exam-media/hsk-1-h11004/listening-example-11.webp"
+  ],
+  "h11004-q13": [
+    "/api/exam-media/hsk-1-h11004/listening-example-11.webp"
+  ],
+  "h11004-q14": [
+    "/api/exam-media/hsk-1-h11004/listening-example-11.webp"
+  ],
+  "h11004-q15": [
+    "/api/exam-media/hsk-1-h11004/listening-example-11.webp"
+  ],
+  "h11004-q16": [
+    "/api/exam-media/hsk-1-h11004/listening-example-16.webp"
+  ],
+  "h11004-q17": [
+    "/api/exam-media/hsk-1-h11004/listening-example-16.webp"
+  ],
+  "h11004-q18": [
+    "/api/exam-media/hsk-1-h11004/listening-example-16.webp"
+  ],
+  "h11004-q19": [
+    "/api/exam-media/hsk-1-h11004/listening-example-16.webp"
+  ],
+  "h11004-q20": [
+    "/api/exam-media/hsk-1-h11004/listening-example-16.webp"
+  ],
+  "h11004-q21": [
+    "/api/exam-media/hsk-1-h11004/reading-example-21.webp"
+  ],
+  "h11004-q22": [
+    "/api/exam-media/hsk-1-h11004/reading-example-21.webp"
+  ],
+  "h11004-q23": [
+    "/api/exam-media/hsk-1-h11004/reading-example-21.webp"
+  ],
+  "h11004-q24": [
+    "/api/exam-media/hsk-1-h11004/reading-example-21.webp"
+  ],
+  "h11004-q25": [
+    "/api/exam-media/hsk-1-h11004/reading-example-21.webp"
+  ],
+  "h11004-q26": [
+    "/api/exam-media/hsk-1-h11004/reading-example-26.webp"
+  ],
+  "h11004-q27": [
+    "/api/exam-media/hsk-1-h11004/reading-example-26.webp"
+  ],
+  "h11004-q28": [
+    "/api/exam-media/hsk-1-h11004/reading-example-26.webp"
+  ],
+  "h11004-q29": [
+    "/api/exam-media/hsk-1-h11004/reading-example-26.webp"
+  ],
+  "h11004-q30": [
+    "/api/exam-media/hsk-1-h11004/reading-example-26.webp"
+  ],
+  "h11004-q31": [
+    "/api/exam-media/hsk-1-h11004/reading-example-31.webp"
+  ],
+  "h11004-q32": [
+    "/api/exam-media/hsk-1-h11004/reading-example-31.webp"
+  ],
+  "h11004-q33": [
+    "/api/exam-media/hsk-1-h11004/reading-example-31.webp"
+  ],
+  "h11004-q34": [
+    "/api/exam-media/hsk-1-h11004/reading-example-31.webp"
+  ],
+  "h11004-q35": [
+    "/api/exam-media/hsk-1-h11004/reading-example-31.webp"
+  ],
+  "h11004-q36": [
+    "/api/exam-media/hsk-1-h11004/reading-example-36.webp"
+  ],
+  "h11004-q37": [
+    "/api/exam-media/hsk-1-h11004/reading-example-36.webp"
+  ],
+  "h11004-q38": [
+    "/api/exam-media/hsk-1-h11004/reading-example-36.webp"
+  ],
+  "h11004-q39": [
+    "/api/exam-media/hsk-1-h11004/reading-example-36.webp"
+  ],
+  "h11004-q40": [
+    "/api/exam-media/hsk-1-h11004/reading-example-36.webp"
+  ],
+  "h11005-q01": [
+    "/api/exam-media/hsk-1-h11005/listening-example-1.webp"
+  ],
+  "h11005-q02": [
+    "/api/exam-media/hsk-1-h11005/listening-example-1.webp"
+  ],
+  "h11005-q03": [
+    "/api/exam-media/hsk-1-h11005/listening-example-1.webp"
+  ],
+  "h11005-q04": [
+    "/api/exam-media/hsk-1-h11005/listening-example-1.webp"
+  ],
+  "h11005-q05": [
+    "/api/exam-media/hsk-1-h11005/listening-example-1.webp"
+  ],
+  "h11005-q06": [
+    "/api/exam-media/hsk-1-h11005/listening-example-6.webp"
+  ],
+  "h11005-q07": [
+    "/api/exam-media/hsk-1-h11005/listening-example-6.webp"
+  ],
+  "h11005-q08": [
+    "/api/exam-media/hsk-1-h11005/listening-example-6.webp"
+  ],
+  "h11005-q09": [
+    "/api/exam-media/hsk-1-h11005/listening-example-6.webp"
+  ],
+  "h11005-q10": [
+    "/api/exam-media/hsk-1-h11005/listening-example-6.webp"
+  ],
+  "h11005-q11": [
+    "/api/exam-media/hsk-1-h11005/listening-example-11.webp"
+  ],
+  "h11005-q12": [
+    "/api/exam-media/hsk-1-h11005/listening-example-11.webp"
+  ],
+  "h11005-q13": [
+    "/api/exam-media/hsk-1-h11005/listening-example-11.webp"
+  ],
+  "h11005-q14": [
+    "/api/exam-media/hsk-1-h11005/listening-example-11.webp"
+  ],
+  "h11005-q15": [
+    "/api/exam-media/hsk-1-h11005/listening-example-11.webp"
+  ],
+  "h11005-q16": [
+    "/api/exam-media/hsk-1-h11005/listening-example-16.webp"
+  ],
+  "h11005-q17": [
+    "/api/exam-media/hsk-1-h11005/listening-example-16.webp"
+  ],
+  "h11005-q18": [
+    "/api/exam-media/hsk-1-h11005/listening-example-16.webp"
+  ],
+  "h11005-q19": [
+    "/api/exam-media/hsk-1-h11005/listening-example-16.webp"
+  ],
+  "h11005-q20": [
+    "/api/exam-media/hsk-1-h11005/listening-example-16.webp"
+  ],
+  "h11005-q21": [
+    "/api/exam-media/hsk-1-h11005/reading-example-21.webp"
+  ],
+  "h11005-q22": [
+    "/api/exam-media/hsk-1-h11005/reading-example-21.webp"
+  ],
+  "h11005-q23": [
+    "/api/exam-media/hsk-1-h11005/reading-example-21.webp"
+  ],
+  "h11005-q24": [
+    "/api/exam-media/hsk-1-h11005/reading-example-21.webp"
+  ],
+  "h11005-q25": [
+    "/api/exam-media/hsk-1-h11005/reading-example-21.webp"
+  ],
+  "h11005-q26": [
+    "/api/exam-media/hsk-1-h11005/reading-example-26.webp"
+  ],
+  "h11005-q27": [
+    "/api/exam-media/hsk-1-h11005/reading-example-26.webp"
+  ],
+  "h11005-q28": [
+    "/api/exam-media/hsk-1-h11005/reading-example-26.webp"
+  ],
+  "h11005-q29": [
+    "/api/exam-media/hsk-1-h11005/reading-example-26.webp"
+  ],
+  "h11005-q30": [
+    "/api/exam-media/hsk-1-h11005/reading-example-26.webp"
+  ],
+  "h11005-q31": [
+    "/api/exam-media/hsk-1-h11005/reading-example-31.webp"
+  ],
+  "h11005-q32": [
+    "/api/exam-media/hsk-1-h11005/reading-example-31.webp"
+  ],
+  "h11005-q33": [
+    "/api/exam-media/hsk-1-h11005/reading-example-31.webp"
+  ],
+  "h11005-q34": [
+    "/api/exam-media/hsk-1-h11005/reading-example-31.webp"
+  ],
+  "h11005-q35": [
+    "/api/exam-media/hsk-1-h11005/reading-example-31.webp"
+  ],
+  "h11005-q36": [
+    "/api/exam-media/hsk-1-h11005/reading-example-36.webp"
+  ],
+  "h11005-q37": [
+    "/api/exam-media/hsk-1-h11005/reading-example-36.webp"
+  ],
+  "h11005-q38": [
+    "/api/exam-media/hsk-1-h11005/reading-example-36.webp"
+  ],
+  "h11005-q39": [
+    "/api/exam-media/hsk-1-h11005/reading-example-36.webp"
+  ],
+  "h11005-q40": [
+    "/api/exam-media/hsk-1-h11005/reading-example-36.webp"
+  ],
+  "h11006-q01": [
+    "/api/exam-media/hsk-1-h11006/listening-example-1.webp"
+  ],
+  "h11006-q02": [
+    "/api/exam-media/hsk-1-h11006/listening-example-1.webp"
+  ],
+  "h11006-q03": [
+    "/api/exam-media/hsk-1-h11006/listening-example-1.webp"
+  ],
+  "h11006-q04": [
+    "/api/exam-media/hsk-1-h11006/listening-example-1.webp"
+  ],
+  "h11006-q05": [
+    "/api/exam-media/hsk-1-h11006/listening-example-1.webp"
+  ],
+  "h11006-q06": [
+    "/api/exam-media/hsk-1-h11006/listening-example-6.webp"
+  ],
+  "h11006-q07": [
+    "/api/exam-media/hsk-1-h11006/listening-example-6.webp"
+  ],
+  "h11006-q08": [
+    "/api/exam-media/hsk-1-h11006/listening-example-6.webp"
+  ],
+  "h11006-q09": [
+    "/api/exam-media/hsk-1-h11006/listening-example-6.webp"
+  ],
+  "h11006-q10": [
+    "/api/exam-media/hsk-1-h11006/listening-example-6.webp"
+  ],
+  "h11006-q11": [
+    "/api/exam-media/hsk-1-h11006/listening-example-11.webp"
+  ],
+  "h11006-q12": [
+    "/api/exam-media/hsk-1-h11006/listening-example-11.webp"
+  ],
+  "h11006-q13": [
+    "/api/exam-media/hsk-1-h11006/listening-example-11.webp"
+  ],
+  "h11006-q14": [
+    "/api/exam-media/hsk-1-h11006/listening-example-11.webp"
+  ],
+  "h11006-q15": [
+    "/api/exam-media/hsk-1-h11006/listening-example-11.webp"
+  ],
+  "h11006-q16": [
+    "/api/exam-media/hsk-1-h11006/listening-example-16.webp"
+  ],
+  "h11006-q17": [
+    "/api/exam-media/hsk-1-h11006/listening-example-16.webp"
+  ],
+  "h11006-q18": [
+    "/api/exam-media/hsk-1-h11006/listening-example-16.webp"
+  ],
+  "h11006-q19": [
+    "/api/exam-media/hsk-1-h11006/listening-example-16.webp"
+  ],
+  "h11006-q20": [
+    "/api/exam-media/hsk-1-h11006/listening-example-16.webp"
+  ],
+  "h11006-q21": [
+    "/api/exam-media/hsk-1-h11006/reading-example-21.webp"
+  ],
+  "h11006-q22": [
+    "/api/exam-media/hsk-1-h11006/reading-example-21.webp"
+  ],
+  "h11006-q23": [
+    "/api/exam-media/hsk-1-h11006/reading-example-21.webp"
+  ],
+  "h11006-q24": [
+    "/api/exam-media/hsk-1-h11006/reading-example-21.webp"
+  ],
+  "h11006-q25": [
+    "/api/exam-media/hsk-1-h11006/reading-example-21.webp"
+  ],
+  "h11006-q26": [
+    "/api/exam-media/hsk-1-h11006/reading-example-26.webp"
+  ],
+  "h11006-q27": [
+    "/api/exam-media/hsk-1-h11006/reading-example-26.webp"
+  ],
+  "h11006-q28": [
+    "/api/exam-media/hsk-1-h11006/reading-example-26.webp"
+  ],
+  "h11006-q29": [
+    "/api/exam-media/hsk-1-h11006/reading-example-26.webp"
+  ],
+  "h11006-q30": [
+    "/api/exam-media/hsk-1-h11006/reading-example-26.webp"
+  ],
+  "h11006-q31": [
+    "/api/exam-media/hsk-1-h11006/reading-example-31.webp"
+  ],
+  "h11006-q32": [
+    "/api/exam-media/hsk-1-h11006/reading-example-31.webp"
+  ],
+  "h11006-q33": [
+    "/api/exam-media/hsk-1-h11006/reading-example-31.webp"
+  ],
+  "h11006-q34": [
+    "/api/exam-media/hsk-1-h11006/reading-example-31.webp"
+  ],
+  "h11006-q35": [
+    "/api/exam-media/hsk-1-h11006/reading-example-31.webp"
+  ],
+  "h11006-q36": [
+    "/api/exam-media/hsk-1-h11006/reading-example-36.webp"
+  ],
+  "h11006-q37": [
+    "/api/exam-media/hsk-1-h11006/reading-example-36.webp"
+  ],
+  "h11006-q38": [
+    "/api/exam-media/hsk-1-h11006/reading-example-36.webp"
+  ],
+  "h11006-q39": [
+    "/api/exam-media/hsk-1-h11006/reading-example-36.webp"
+  ],
+  "h11006-q40": [
+    "/api/exam-media/hsk-1-h11006/reading-example-36.webp"
+  ],
+  "h11007-q01": [
+    "/api/exam-media/hsk-1-h11007/listening-example-1.webp"
+  ],
+  "h11007-q02": [
+    "/api/exam-media/hsk-1-h11007/listening-example-1.webp"
+  ],
+  "h11007-q03": [
+    "/api/exam-media/hsk-1-h11007/listening-example-1.webp"
+  ],
+  "h11007-q04": [
+    "/api/exam-media/hsk-1-h11007/listening-example-1.webp"
+  ],
+  "h11007-q05": [
+    "/api/exam-media/hsk-1-h11007/listening-example-1.webp"
+  ],
+  "h11007-q06": [
+    "/api/exam-media/hsk-1-h11007/listening-example-6.webp"
+  ],
+  "h11007-q07": [
+    "/api/exam-media/hsk-1-h11007/listening-example-6.webp"
+  ],
+  "h11007-q08": [
+    "/api/exam-media/hsk-1-h11007/listening-example-6.webp"
+  ],
+  "h11007-q09": [
+    "/api/exam-media/hsk-1-h11007/listening-example-6.webp"
+  ],
+  "h11007-q10": [
+    "/api/exam-media/hsk-1-h11007/listening-example-6.webp"
+  ],
+  "h11007-q11": [
+    "/api/exam-media/hsk-1-h11007/listening-example-11.webp"
+  ],
+  "h11007-q12": [
+    "/api/exam-media/hsk-1-h11007/listening-example-11.webp"
+  ],
+  "h11007-q13": [
+    "/api/exam-media/hsk-1-h11007/listening-example-11.webp"
+  ],
+  "h11007-q14": [
+    "/api/exam-media/hsk-1-h11007/listening-example-11.webp"
+  ],
+  "h11007-q15": [
+    "/api/exam-media/hsk-1-h11007/listening-example-11.webp"
+  ],
+  "h11007-q16": [
+    "/api/exam-media/hsk-1-h11007/listening-example-16.webp"
+  ],
+  "h11007-q17": [
+    "/api/exam-media/hsk-1-h11007/listening-example-16.webp"
+  ],
+  "h11007-q18": [
+    "/api/exam-media/hsk-1-h11007/listening-example-16.webp"
+  ],
+  "h11007-q19": [
+    "/api/exam-media/hsk-1-h11007/listening-example-16.webp"
+  ],
+  "h11007-q20": [
+    "/api/exam-media/hsk-1-h11007/listening-example-16.webp"
+  ],
+  "h11007-q21": [
+    "/api/exam-media/hsk-1-h11007/reading-example-21.webp"
+  ],
+  "h11007-q22": [
+    "/api/exam-media/hsk-1-h11007/reading-example-21.webp"
+  ],
+  "h11007-q23": [
+    "/api/exam-media/hsk-1-h11007/reading-example-21.webp"
+  ],
+  "h11007-q24": [
+    "/api/exam-media/hsk-1-h11007/reading-example-21.webp"
+  ],
+  "h11007-q25": [
+    "/api/exam-media/hsk-1-h11007/reading-example-21.webp"
+  ],
+  "h11007-q26": [
+    "/api/exam-media/hsk-1-h11007/reading-example-26.webp"
+  ],
+  "h11007-q27": [
+    "/api/exam-media/hsk-1-h11007/reading-example-26.webp"
+  ],
+  "h11007-q28": [
+    "/api/exam-media/hsk-1-h11007/reading-example-26.webp"
+  ],
+  "h11007-q29": [
+    "/api/exam-media/hsk-1-h11007/reading-example-26.webp"
+  ],
+  "h11007-q30": [
+    "/api/exam-media/hsk-1-h11007/reading-example-26.webp"
+  ],
+  "h11007-q31": [
+    "/api/exam-media/hsk-1-h11007/reading-example-31.webp"
+  ],
+  "h11007-q32": [
+    "/api/exam-media/hsk-1-h11007/reading-example-31.webp"
+  ],
+  "h11007-q33": [
+    "/api/exam-media/hsk-1-h11007/reading-example-31.webp"
+  ],
+  "h11007-q34": [
+    "/api/exam-media/hsk-1-h11007/reading-example-31.webp"
+  ],
+  "h11007-q35": [
+    "/api/exam-media/hsk-1-h11007/reading-example-31.webp"
+  ],
+  "h11007-q36": [
+    "/api/exam-media/hsk-1-h11007/reading-example-36.webp"
+  ],
+  "h11007-q37": [
+    "/api/exam-media/hsk-1-h11007/reading-example-36.webp"
+  ],
+  "h11007-q38": [
+    "/api/exam-media/hsk-1-h11007/reading-example-36.webp"
+  ],
+  "h11007-q39": [
+    "/api/exam-media/hsk-1-h11007/reading-example-36.webp"
+  ],
+  "h11007-q40": [
+    "/api/exam-media/hsk-1-h11007/reading-example-36.webp"
+  ],
+  "h11008-q01": [
+    "/api/exam-media/hsk-1-h11008/listening-example-1.webp"
+  ],
+  "h11008-q02": [
+    "/api/exam-media/hsk-1-h11008/listening-example-1.webp"
+  ],
+  "h11008-q03": [
+    "/api/exam-media/hsk-1-h11008/listening-example-1.webp"
+  ],
+  "h11008-q04": [
+    "/api/exam-media/hsk-1-h11008/listening-example-1.webp"
+  ],
+  "h11008-q05": [
+    "/api/exam-media/hsk-1-h11008/listening-example-1.webp"
+  ],
+  "h11008-q06": [
+    "/api/exam-media/hsk-1-h11008/listening-example-6.webp"
+  ],
+  "h11008-q07": [
+    "/api/exam-media/hsk-1-h11008/listening-example-6.webp"
+  ],
+  "h11008-q08": [
+    "/api/exam-media/hsk-1-h11008/listening-example-6.webp"
+  ],
+  "h11008-q09": [
+    "/api/exam-media/hsk-1-h11008/listening-example-6.webp"
+  ],
+  "h11008-q10": [
+    "/api/exam-media/hsk-1-h11008/listening-example-6.webp"
+  ],
+  "h11008-q11": [
+    "/api/exam-media/hsk-1-h11008/listening-example-11.webp"
+  ],
+  "h11008-q12": [
+    "/api/exam-media/hsk-1-h11008/listening-example-11.webp"
+  ],
+  "h11008-q13": [
+    "/api/exam-media/hsk-1-h11008/listening-example-11.webp"
+  ],
+  "h11008-q14": [
+    "/api/exam-media/hsk-1-h11008/listening-example-11.webp"
+  ],
+  "h11008-q15": [
+    "/api/exam-media/hsk-1-h11008/listening-example-11.webp"
+  ],
+  "h11008-q16": [
+    "/api/exam-media/hsk-1-h11008/listening-example-16.webp"
+  ],
+  "h11008-q17": [
+    "/api/exam-media/hsk-1-h11008/listening-example-16.webp"
+  ],
+  "h11008-q18": [
+    "/api/exam-media/hsk-1-h11008/listening-example-16.webp"
+  ],
+  "h11008-q19": [
+    "/api/exam-media/hsk-1-h11008/listening-example-16.webp"
+  ],
+  "h11008-q20": [
+    "/api/exam-media/hsk-1-h11008/listening-example-16.webp"
+  ],
+  "h11008-q21": [
+    "/api/exam-media/hsk-1-h11008/reading-example-21.webp"
+  ],
+  "h11008-q22": [
+    "/api/exam-media/hsk-1-h11008/reading-example-21.webp"
+  ],
+  "h11008-q23": [
+    "/api/exam-media/hsk-1-h11008/reading-example-21.webp"
+  ],
+  "h11008-q24": [
+    "/api/exam-media/hsk-1-h11008/reading-example-21.webp"
+  ],
+  "h11008-q25": [
+    "/api/exam-media/hsk-1-h11008/reading-example-21.webp"
+  ],
+  "h11008-q26": [
+    "/api/exam-media/hsk-1-h11008/reading-example-26.webp"
+  ],
+  "h11008-q27": [
+    "/api/exam-media/hsk-1-h11008/reading-example-26.webp"
+  ],
+  "h11008-q28": [
+    "/api/exam-media/hsk-1-h11008/reading-example-26.webp"
+  ],
+  "h11008-q29": [
+    "/api/exam-media/hsk-1-h11008/reading-example-26.webp"
+  ],
+  "h11008-q30": [
+    "/api/exam-media/hsk-1-h11008/reading-example-26.webp"
+  ],
+  "h11008-q31": [
+    "/api/exam-media/hsk-1-h11008/reading-example-31.webp"
+  ],
+  "h11008-q32": [
+    "/api/exam-media/hsk-1-h11008/reading-example-31.webp"
+  ],
+  "h11008-q33": [
+    "/api/exam-media/hsk-1-h11008/reading-example-31.webp"
+  ],
+  "h11008-q34": [
+    "/api/exam-media/hsk-1-h11008/reading-example-31.webp"
+  ],
+  "h11008-q35": [
+    "/api/exam-media/hsk-1-h11008/reading-example-31.webp"
+  ],
+  "h11008-q36": [
+    "/api/exam-media/hsk-1-h11008/reading-example-36.webp"
+  ],
+  "h11008-q37": [
+    "/api/exam-media/hsk-1-h11008/reading-example-36.webp"
+  ],
+  "h11008-q38": [
+    "/api/exam-media/hsk-1-h11008/reading-example-36.webp"
+  ],
+  "h11008-q39": [
+    "/api/exam-media/hsk-1-h11008/reading-example-36.webp"
+  ],
+  "h11008-q40": [
+    "/api/exam-media/hsk-1-h11008/reading-example-36.webp"
+  ],
+  "h11009-q01": [
+    "/api/exam-media/hsk-1-h11009/listening-example-1.webp"
+  ],
+  "h11009-q02": [
+    "/api/exam-media/hsk-1-h11009/listening-example-1.webp"
+  ],
+  "h11009-q03": [
+    "/api/exam-media/hsk-1-h11009/listening-example-1.webp"
+  ],
+  "h11009-q04": [
+    "/api/exam-media/hsk-1-h11009/listening-example-1.webp"
+  ],
+  "h11009-q05": [
+    "/api/exam-media/hsk-1-h11009/listening-example-1.webp"
+  ],
+  "h11009-q06": [
+    "/api/exam-media/hsk-1-h11009/listening-example-6.webp"
+  ],
+  "h11009-q07": [
+    "/api/exam-media/hsk-1-h11009/listening-example-6.webp"
+  ],
+  "h11009-q08": [
+    "/api/exam-media/hsk-1-h11009/listening-example-6.webp"
+  ],
+  "h11009-q09": [
+    "/api/exam-media/hsk-1-h11009/listening-example-6.webp"
+  ],
+  "h11009-q10": [
+    "/api/exam-media/hsk-1-h11009/listening-example-6.webp"
+  ],
+  "h11009-q11": [
+    "/api/exam-media/hsk-1-h11009/listening-example-11.webp"
+  ],
+  "h11009-q12": [
+    "/api/exam-media/hsk-1-h11009/listening-example-11.webp"
+  ],
+  "h11009-q13": [
+    "/api/exam-media/hsk-1-h11009/listening-example-11.webp"
+  ],
+  "h11009-q14": [
+    "/api/exam-media/hsk-1-h11009/listening-example-11.webp"
+  ],
+  "h11009-q15": [
+    "/api/exam-media/hsk-1-h11009/listening-example-11.webp"
+  ],
+  "h11009-q16": [
+    "/api/exam-media/hsk-1-h11009/listening-example-16.webp"
+  ],
+  "h11009-q17": [
+    "/api/exam-media/hsk-1-h11009/listening-example-16.webp"
+  ],
+  "h11009-q18": [
+    "/api/exam-media/hsk-1-h11009/listening-example-16.webp"
+  ],
+  "h11009-q19": [
+    "/api/exam-media/hsk-1-h11009/listening-example-16.webp"
+  ],
+  "h11009-q20": [
+    "/api/exam-media/hsk-1-h11009/listening-example-16.webp"
+  ],
+  "h11009-q21": [
+    "/api/exam-media/hsk-1-h11009/reading-example-21.webp"
+  ],
+  "h11009-q22": [
+    "/api/exam-media/hsk-1-h11009/reading-example-21.webp"
+  ],
+  "h11009-q23": [
+    "/api/exam-media/hsk-1-h11009/reading-example-21.webp"
+  ],
+  "h11009-q24": [
+    "/api/exam-media/hsk-1-h11009/reading-example-21.webp"
+  ],
+  "h11009-q25": [
+    "/api/exam-media/hsk-1-h11009/reading-example-21.webp"
+  ],
+  "h11009-q26": [
+    "/api/exam-media/hsk-1-h11009/reading-example-26.webp"
+  ],
+  "h11009-q27": [
+    "/api/exam-media/hsk-1-h11009/reading-example-26.webp"
+  ],
+  "h11009-q28": [
+    "/api/exam-media/hsk-1-h11009/reading-example-26.webp"
+  ],
+  "h11009-q29": [
+    "/api/exam-media/hsk-1-h11009/reading-example-26.webp"
+  ],
+  "h11009-q30": [
+    "/api/exam-media/hsk-1-h11009/reading-example-26.webp"
+  ],
+  "h11009-q31": [
+    "/api/exam-media/hsk-1-h11009/reading-example-31.webp"
+  ],
+  "h11009-q32": [
+    "/api/exam-media/hsk-1-h11009/reading-example-31.webp"
+  ],
+  "h11009-q33": [
+    "/api/exam-media/hsk-1-h11009/reading-example-31.webp"
+  ],
+  "h11009-q34": [
+    "/api/exam-media/hsk-1-h11009/reading-example-31.webp"
+  ],
+  "h11009-q35": [
+    "/api/exam-media/hsk-1-h11009/reading-example-31.webp"
+  ],
+  "h11009-q36": [
+    "/api/exam-media/hsk-1-h11009/reading-example-36.webp"
+  ],
+  "h11009-q37": [
+    "/api/exam-media/hsk-1-h11009/reading-example-36.webp"
+  ],
+  "h11009-q38": [
+    "/api/exam-media/hsk-1-h11009/reading-example-36.webp"
+  ],
+  "h11009-q39": [
+    "/api/exam-media/hsk-1-h11009/reading-example-36.webp"
+  ],
+  "h11009-q40": [
+    "/api/exam-media/hsk-1-h11009/reading-example-36.webp"
+  ],
+  "h11112-q01": [
+    "/api/exam-media/hsk-1-h11112/listening-example-1.webp"
+  ],
+  "h11112-q02": [
+    "/api/exam-media/hsk-1-h11112/listening-example-1.webp"
+  ],
+  "h11112-q03": [
+    "/api/exam-media/hsk-1-h11112/listening-example-1.webp"
+  ],
+  "h11112-q04": [
+    "/api/exam-media/hsk-1-h11112/listening-example-1.webp"
+  ],
+  "h11112-q05": [
+    "/api/exam-media/hsk-1-h11112/listening-example-1.webp"
+  ],
+  "h11112-q06": [
+    "/api/exam-media/hsk-1-h11112/listening-example-6.webp"
+  ],
+  "h11112-q07": [
+    "/api/exam-media/hsk-1-h11112/listening-example-6.webp"
+  ],
+  "h11112-q08": [
+    "/api/exam-media/hsk-1-h11112/listening-example-6.webp"
+  ],
+  "h11112-q09": [
+    "/api/exam-media/hsk-1-h11112/listening-example-6.webp"
+  ],
+  "h11112-q10": [
+    "/api/exam-media/hsk-1-h11112/listening-example-6.webp"
+  ],
+  "h11112-q11": [
+    "/api/exam-media/hsk-1-h11112/listening-example-11.webp"
+  ],
+  "h11112-q12": [
+    "/api/exam-media/hsk-1-h11112/listening-example-11.webp"
+  ],
+  "h11112-q13": [
+    "/api/exam-media/hsk-1-h11112/listening-example-11.webp"
+  ],
+  "h11112-q14": [
+    "/api/exam-media/hsk-1-h11112/listening-example-11.webp"
+  ],
+  "h11112-q15": [
+    "/api/exam-media/hsk-1-h11112/listening-example-11.webp"
+  ],
+  "h11112-q16": [
+    "/api/exam-media/hsk-1-h11112/listening-example-16.webp"
+  ],
+  "h11112-q17": [
+    "/api/exam-media/hsk-1-h11112/listening-example-16.webp"
+  ],
+  "h11112-q18": [
+    "/api/exam-media/hsk-1-h11112/listening-example-16.webp"
+  ],
+  "h11112-q19": [
+    "/api/exam-media/hsk-1-h11112/listening-example-16.webp"
+  ],
+  "h11112-q20": [
+    "/api/exam-media/hsk-1-h11112/listening-example-16.webp"
+  ],
+  "h11112-q21": [
+    "/api/exam-media/hsk-1-h11112/reading-example-21.webp"
+  ],
+  "h11112-q22": [
+    "/api/exam-media/hsk-1-h11112/reading-example-21.webp"
+  ],
+  "h11112-q23": [
+    "/api/exam-media/hsk-1-h11112/reading-example-21.webp"
+  ],
+  "h11112-q24": [
+    "/api/exam-media/hsk-1-h11112/reading-example-21.webp"
+  ],
+  "h11112-q25": [
+    "/api/exam-media/hsk-1-h11112/reading-example-21.webp"
+  ],
+  "h11112-q26": [
+    "/api/exam-media/hsk-1-h11112/reading-example-26.webp"
+  ],
+  "h11112-q27": [
+    "/api/exam-media/hsk-1-h11112/reading-example-26.webp"
+  ],
+  "h11112-q28": [
+    "/api/exam-media/hsk-1-h11112/reading-example-26.webp"
+  ],
+  "h11112-q29": [
+    "/api/exam-media/hsk-1-h11112/reading-example-26.webp"
+  ],
+  "h11112-q30": [
+    "/api/exam-media/hsk-1-h11112/reading-example-26.webp"
+  ],
+  "h11112-q31": [
+    "/api/exam-media/hsk-1-h11112/reading-example-31.webp"
+  ],
+  "h11112-q32": [
+    "/api/exam-media/hsk-1-h11112/reading-example-31.webp"
+  ],
+  "h11112-q33": [
+    "/api/exam-media/hsk-1-h11112/reading-example-31.webp"
+  ],
+  "h11112-q34": [
+    "/api/exam-media/hsk-1-h11112/reading-example-31.webp"
+  ],
+  "h11112-q35": [
+    "/api/exam-media/hsk-1-h11112/reading-example-31.webp"
+  ],
+  "h11112-q36": [
+    "/api/exam-media/hsk-1-h11112/reading-example-36.webp"
+  ],
+  "h11112-q37": [
+    "/api/exam-media/hsk-1-h11112/reading-example-36.webp"
+  ],
+  "h11112-q38": [
+    "/api/exam-media/hsk-1-h11112/reading-example-36.webp"
+  ],
+  "h11112-q39": [
+    "/api/exam-media/hsk-1-h11112/reading-example-36.webp"
+  ],
+  "h11112-q40": [
+    "/api/exam-media/hsk-1-h11112/reading-example-36.webp"
+  ],
+  "h11113-q01": [
+    "/api/exam-media/hsk-1-h11113/listening-example-1.webp"
+  ],
+  "h11113-q02": [
+    "/api/exam-media/hsk-1-h11113/listening-example-1.webp"
+  ],
+  "h11113-q03": [
+    "/api/exam-media/hsk-1-h11113/listening-example-1.webp"
+  ],
+  "h11113-q04": [
+    "/api/exam-media/hsk-1-h11113/listening-example-1.webp"
+  ],
+  "h11113-q05": [
+    "/api/exam-media/hsk-1-h11113/listening-example-1.webp"
+  ],
+  "h11113-q06": [
+    "/api/exam-media/hsk-1-h11113/listening-example-6.webp"
+  ],
+  "h11113-q07": [
+    "/api/exam-media/hsk-1-h11113/listening-example-6.webp"
+  ],
+  "h11113-q08": [
+    "/api/exam-media/hsk-1-h11113/listening-example-6.webp"
+  ],
+  "h11113-q09": [
+    "/api/exam-media/hsk-1-h11113/listening-example-6.webp"
+  ],
+  "h11113-q10": [
+    "/api/exam-media/hsk-1-h11113/listening-example-6.webp"
+  ],
+  "h11113-q11": [
+    "/api/exam-media/hsk-1-h11113/listening-example-11.webp"
+  ],
+  "h11113-q12": [
+    "/api/exam-media/hsk-1-h11113/listening-example-11.webp"
+  ],
+  "h11113-q13": [
+    "/api/exam-media/hsk-1-h11113/listening-example-11.webp"
+  ],
+  "h11113-q14": [
+    "/api/exam-media/hsk-1-h11113/listening-example-11.webp"
+  ],
+  "h11113-q15": [
+    "/api/exam-media/hsk-1-h11113/listening-example-11.webp"
+  ],
+  "h11113-q16": [
+    "/api/exam-media/hsk-1-h11113/listening-example-16.webp"
+  ],
+  "h11113-q17": [
+    "/api/exam-media/hsk-1-h11113/listening-example-16.webp"
+  ],
+  "h11113-q18": [
+    "/api/exam-media/hsk-1-h11113/listening-example-16.webp"
+  ],
+  "h11113-q19": [
+    "/api/exam-media/hsk-1-h11113/listening-example-16.webp"
+  ],
+  "h11113-q20": [
+    "/api/exam-media/hsk-1-h11113/listening-example-16.webp"
+  ],
+  "h11113-q21": [
+    "/api/exam-media/hsk-1-h11113/reading-example-21.webp"
+  ],
+  "h11113-q22": [
+    "/api/exam-media/hsk-1-h11113/reading-example-21.webp"
+  ],
+  "h11113-q23": [
+    "/api/exam-media/hsk-1-h11113/reading-example-21.webp"
+  ],
+  "h11113-q24": [
+    "/api/exam-media/hsk-1-h11113/reading-example-21.webp"
+  ],
+  "h11113-q25": [
+    "/api/exam-media/hsk-1-h11113/reading-example-21.webp"
+  ],
+  "h11113-q26": [
+    "/api/exam-media/hsk-1-h11113/reading-example-26.webp"
+  ],
+  "h11113-q27": [
+    "/api/exam-media/hsk-1-h11113/reading-example-26.webp"
+  ],
+  "h11113-q28": [
+    "/api/exam-media/hsk-1-h11113/reading-example-26.webp"
+  ],
+  "h11113-q29": [
+    "/api/exam-media/hsk-1-h11113/reading-example-26.webp"
+  ],
+  "h11113-q30": [
+    "/api/exam-media/hsk-1-h11113/reading-example-26.webp"
+  ],
+  "h11113-q31": [
+    "/api/exam-media/hsk-1-h11113/reading-example-31.webp"
+  ],
+  "h11113-q32": [
+    "/api/exam-media/hsk-1-h11113/reading-example-31.webp"
+  ],
+  "h11113-q33": [
+    "/api/exam-media/hsk-1-h11113/reading-example-31.webp"
+  ],
+  "h11113-q34": [
+    "/api/exam-media/hsk-1-h11113/reading-example-31.webp"
+  ],
+  "h11113-q35": [
+    "/api/exam-media/hsk-1-h11113/reading-example-31.webp"
+  ],
+  "h11113-q36": [
+    "/api/exam-media/hsk-1-h11113/reading-example-36.webp"
+  ],
+  "h11113-q37": [
+    "/api/exam-media/hsk-1-h11113/reading-example-36.webp"
+  ],
+  "h11113-q38": [
+    "/api/exam-media/hsk-1-h11113/reading-example-36.webp"
+  ],
+  "h11113-q39": [
+    "/api/exam-media/hsk-1-h11113/reading-example-36.webp"
+  ],
+  "h11113-q40": [
+    "/api/exam-media/hsk-1-h11113/reading-example-36.webp"
+  ],
+  "h11220-q01": [
+    "/api/exam-media/hsk-1-h11220/listening-example-1.webp"
+  ],
+  "h11220-q02": [
+    "/api/exam-media/hsk-1-h11220/listening-example-1.webp"
+  ],
+  "h11220-q03": [
+    "/api/exam-media/hsk-1-h11220/listening-example-1.webp"
+  ],
+  "h11220-q04": [
+    "/api/exam-media/hsk-1-h11220/listening-example-1.webp"
+  ],
+  "h11220-q05": [
+    "/api/exam-media/hsk-1-h11220/listening-example-1.webp"
+  ],
+  "h11220-q06": [
+    "/api/exam-media/hsk-1-h11220/listening-example-6.webp"
+  ],
+  "h11220-q07": [
+    "/api/exam-media/hsk-1-h11220/listening-example-6.webp"
+  ],
+  "h11220-q08": [
+    "/api/exam-media/hsk-1-h11220/listening-example-6.webp"
+  ],
+  "h11220-q09": [
+    "/api/exam-media/hsk-1-h11220/listening-example-6.webp"
+  ],
+  "h11220-q10": [
+    "/api/exam-media/hsk-1-h11220/listening-example-6.webp"
+  ],
+  "h11220-q11": [
+    "/api/exam-media/hsk-1-h11220/listening-example-11.webp"
+  ],
+  "h11220-q12": [
+    "/api/exam-media/hsk-1-h11220/listening-example-11.webp"
+  ],
+  "h11220-q13": [
+    "/api/exam-media/hsk-1-h11220/listening-example-11.webp"
+  ],
+  "h11220-q14": [
+    "/api/exam-media/hsk-1-h11220/listening-example-11.webp"
+  ],
+  "h11220-q15": [
+    "/api/exam-media/hsk-1-h11220/listening-example-11.webp"
+  ],
+  "h11220-q16": [
+    "/api/exam-media/hsk-1-h11220/listening-example-16.webp"
+  ],
+  "h11220-q17": [
+    "/api/exam-media/hsk-1-h11220/listening-example-16.webp"
+  ],
+  "h11220-q18": [
+    "/api/exam-media/hsk-1-h11220/listening-example-16.webp"
+  ],
+  "h11220-q19": [
+    "/api/exam-media/hsk-1-h11220/listening-example-16.webp"
+  ],
+  "h11220-q20": [
+    "/api/exam-media/hsk-1-h11220/listening-example-16.webp"
+  ],
+  "h11220-q21": [
+    "/api/exam-media/hsk-1-h11220/reading-example-21.webp"
+  ],
+  "h11220-q22": [
+    "/api/exam-media/hsk-1-h11220/reading-example-21.webp"
+  ],
+  "h11220-q23": [
+    "/api/exam-media/hsk-1-h11220/reading-example-21.webp"
+  ],
+  "h11220-q24": [
+    "/api/exam-media/hsk-1-h11220/reading-example-21.webp"
+  ],
+  "h11220-q25": [
+    "/api/exam-media/hsk-1-h11220/reading-example-21.webp"
+  ],
+  "h11220-q26": [
+    "/api/exam-media/hsk-1-h11220/reading-example-26.webp"
+  ],
+  "h11220-q27": [
+    "/api/exam-media/hsk-1-h11220/reading-example-26.webp"
+  ],
+  "h11220-q28": [
+    "/api/exam-media/hsk-1-h11220/reading-example-26.webp"
+  ],
+  "h11220-q29": [
+    "/api/exam-media/hsk-1-h11220/reading-example-26.webp"
+  ],
+  "h11220-q30": [
+    "/api/exam-media/hsk-1-h11220/reading-example-26.webp"
+  ],
+  "h11220-q31": [
+    "/api/exam-media/hsk-1-h11220/reading-example-31.webp"
+  ],
+  "h11220-q32": [
+    "/api/exam-media/hsk-1-h11220/reading-example-31.webp"
+  ],
+  "h11220-q33": [
+    "/api/exam-media/hsk-1-h11220/reading-example-31.webp"
+  ],
+  "h11220-q34": [
+    "/api/exam-media/hsk-1-h11220/reading-example-31.webp"
+  ],
+  "h11220-q35": [
+    "/api/exam-media/hsk-1-h11220/reading-example-31.webp"
+  ],
+  "h11220-q36": [
+    "/api/exam-media/hsk-1-h11220/reading-example-36.webp"
+  ],
+  "h11220-q37": [
+    "/api/exam-media/hsk-1-h11220/reading-example-36.webp"
+  ],
+  "h11220-q38": [
+    "/api/exam-media/hsk-1-h11220/reading-example-36.webp"
+  ],
+  "h11220-q39": [
+    "/api/exam-media/hsk-1-h11220/reading-example-36.webp"
+  ],
+  "h11220-q40": [
+    "/api/exam-media/hsk-1-h11220/reading-example-36.webp"
+  ],
+  "h11221-q01": [
+    "/api/exam-media/hsk-1-h11221/listening-example-1.webp"
+  ],
+  "h11221-q02": [
+    "/api/exam-media/hsk-1-h11221/listening-example-1.webp"
+  ],
+  "h11221-q03": [
+    "/api/exam-media/hsk-1-h11221/listening-example-1.webp"
+  ],
+  "h11221-q04": [
+    "/api/exam-media/hsk-1-h11221/listening-example-1.webp"
+  ],
+  "h11221-q05": [
+    "/api/exam-media/hsk-1-h11221/listening-example-1.webp"
+  ],
+  "h11221-q06": [
+    "/api/exam-media/hsk-1-h11221/listening-example-6.webp"
+  ],
+  "h11221-q07": [
+    "/api/exam-media/hsk-1-h11221/listening-example-6.webp"
+  ],
+  "h11221-q08": [
+    "/api/exam-media/hsk-1-h11221/listening-example-6.webp"
+  ],
+  "h11221-q09": [
+    "/api/exam-media/hsk-1-h11221/listening-example-6.webp"
+  ],
+  "h11221-q10": [
+    "/api/exam-media/hsk-1-h11221/listening-example-6.webp"
+  ],
+  "h11221-q11": [
+    "/api/exam-media/hsk-1-h11221/listening-example-11.webp"
+  ],
+  "h11221-q12": [
+    "/api/exam-media/hsk-1-h11221/listening-example-11.webp"
+  ],
+  "h11221-q13": [
+    "/api/exam-media/hsk-1-h11221/listening-example-11.webp"
+  ],
+  "h11221-q14": [
+    "/api/exam-media/hsk-1-h11221/listening-example-11.webp"
+  ],
+  "h11221-q15": [
+    "/api/exam-media/hsk-1-h11221/listening-example-11.webp"
+  ],
+  "h11221-q16": [
+    "/api/exam-media/hsk-1-h11221/listening-example-16.webp"
+  ],
+  "h11221-q17": [
+    "/api/exam-media/hsk-1-h11221/listening-example-16.webp"
+  ],
+  "h11221-q18": [
+    "/api/exam-media/hsk-1-h11221/listening-example-16.webp"
+  ],
+  "h11221-q19": [
+    "/api/exam-media/hsk-1-h11221/listening-example-16.webp"
+  ],
+  "h11221-q20": [
+    "/api/exam-media/hsk-1-h11221/listening-example-16.webp"
+  ],
+  "h11221-q21": [
+    "/api/exam-media/hsk-1-h11221/reading-example-21.webp"
+  ],
+  "h11221-q22": [
+    "/api/exam-media/hsk-1-h11221/reading-example-21.webp"
+  ],
+  "h11221-q23": [
+    "/api/exam-media/hsk-1-h11221/reading-example-21.webp"
+  ],
+  "h11221-q24": [
+    "/api/exam-media/hsk-1-h11221/reading-example-21.webp"
+  ],
+  "h11221-q25": [
+    "/api/exam-media/hsk-1-h11221/reading-example-21.webp"
+  ],
+  "h11221-q26": [
+    "/api/exam-media/hsk-1-h11221/reading-example-26.webp"
+  ],
+  "h11221-q27": [
+    "/api/exam-media/hsk-1-h11221/reading-example-26.webp"
+  ],
+  "h11221-q28": [
+    "/api/exam-media/hsk-1-h11221/reading-example-26.webp"
+  ],
+  "h11221-q29": [
+    "/api/exam-media/hsk-1-h11221/reading-example-26.webp"
+  ],
+  "h11221-q30": [
+    "/api/exam-media/hsk-1-h11221/reading-example-26.webp"
+  ],
+  "h11221-q31": [
+    "/api/exam-media/hsk-1-h11221/reading-example-31.webp"
+  ],
+  "h11221-q32": [
+    "/api/exam-media/hsk-1-h11221/reading-example-31.webp"
+  ],
+  "h11221-q33": [
+    "/api/exam-media/hsk-1-h11221/reading-example-31.webp"
+  ],
+  "h11221-q34": [
+    "/api/exam-media/hsk-1-h11221/reading-example-31.webp"
+  ],
+  "h11221-q35": [
+    "/api/exam-media/hsk-1-h11221/reading-example-31.webp"
+  ],
+  "h11221-q36": [
+    "/api/exam-media/hsk-1-h11221/reading-example-36.webp"
+  ],
+  "h11221-q37": [
+    "/api/exam-media/hsk-1-h11221/reading-example-36.webp"
+  ],
+  "h11221-q38": [
+    "/api/exam-media/hsk-1-h11221/reading-example-36.webp"
+  ],
+  "h11221-q39": [
+    "/api/exam-media/hsk-1-h11221/reading-example-36.webp"
+  ],
+  "h11221-q40": [
+    "/api/exam-media/hsk-1-h11221/reading-example-36.webp"
+  ],
+  "h11222-q01": [
+    "/api/exam-media/hsk-1-h11222/listening-example-1.webp"
+  ],
+  "h11222-q02": [
+    "/api/exam-media/hsk-1-h11222/listening-example-1.webp"
+  ],
+  "h11222-q03": [
+    "/api/exam-media/hsk-1-h11222/listening-example-1.webp"
+  ],
+  "h11222-q04": [
+    "/api/exam-media/hsk-1-h11222/listening-example-1.webp"
+  ],
+  "h11222-q05": [
+    "/api/exam-media/hsk-1-h11222/listening-example-1.webp"
+  ],
+  "h11222-q06": [
+    "/api/exam-media/hsk-1-h11222/listening-example-6.webp"
+  ],
+  "h11222-q07": [
+    "/api/exam-media/hsk-1-h11222/listening-example-6.webp"
+  ],
+  "h11222-q08": [
+    "/api/exam-media/hsk-1-h11222/listening-example-6.webp"
+  ],
+  "h11222-q09": [
+    "/api/exam-media/hsk-1-h11222/listening-example-6.webp"
+  ],
+  "h11222-q10": [
+    "/api/exam-media/hsk-1-h11222/listening-example-6.webp"
+  ],
+  "h11222-q11": [
+    "/api/exam-media/hsk-1-h11222/listening-example-11.webp"
+  ],
+  "h11222-q12": [
+    "/api/exam-media/hsk-1-h11222/listening-example-11.webp"
+  ],
+  "h11222-q13": [
+    "/api/exam-media/hsk-1-h11222/listening-example-11.webp"
+  ],
+  "h11222-q14": [
+    "/api/exam-media/hsk-1-h11222/listening-example-11.webp"
+  ],
+  "h11222-q15": [
+    "/api/exam-media/hsk-1-h11222/listening-example-11.webp"
+  ],
+  "h11222-q16": [
+    "/api/exam-media/hsk-1-h11222/listening-example-16.webp"
+  ],
+  "h11222-q17": [
+    "/api/exam-media/hsk-1-h11222/listening-example-16.webp"
+  ],
+  "h11222-q18": [
+    "/api/exam-media/hsk-1-h11222/listening-example-16.webp"
+  ],
+  "h11222-q19": [
+    "/api/exam-media/hsk-1-h11222/listening-example-16.webp"
+  ],
+  "h11222-q20": [
+    "/api/exam-media/hsk-1-h11222/listening-example-16.webp"
+  ],
+  "h11222-q21": [
+    "/api/exam-media/hsk-1-h11222/reading-example-21.webp"
+  ],
+  "h11222-q22": [
+    "/api/exam-media/hsk-1-h11222/reading-example-21.webp"
+  ],
+  "h11222-q23": [
+    "/api/exam-media/hsk-1-h11222/reading-example-21.webp"
+  ],
+  "h11222-q24": [
+    "/api/exam-media/hsk-1-h11222/reading-example-21.webp"
+  ],
+  "h11222-q25": [
+    "/api/exam-media/hsk-1-h11222/reading-example-21.webp"
+  ],
+  "h11222-q26": [
+    "/api/exam-media/hsk-1-h11222/reading-example-26.webp"
+  ],
+  "h11222-q27": [
+    "/api/exam-media/hsk-1-h11222/reading-example-26.webp"
+  ],
+  "h11222-q28": [
+    "/api/exam-media/hsk-1-h11222/reading-example-26.webp"
+  ],
+  "h11222-q29": [
+    "/api/exam-media/hsk-1-h11222/reading-example-26.webp"
+  ],
+  "h11222-q30": [
+    "/api/exam-media/hsk-1-h11222/reading-example-26.webp"
+  ],
+  "h11222-q31": [
+    "/api/exam-media/hsk-1-h11222/reading-example-31.webp"
+  ],
+  "h11222-q32": [
+    "/api/exam-media/hsk-1-h11222/reading-example-31.webp"
+  ],
+  "h11222-q33": [
+    "/api/exam-media/hsk-1-h11222/reading-example-31.webp"
+  ],
+  "h11222-q34": [
+    "/api/exam-media/hsk-1-h11222/reading-example-31.webp"
+  ],
+  "h11222-q35": [
+    "/api/exam-media/hsk-1-h11222/reading-example-31.webp"
+  ],
+  "h11222-q36": [
+    "/api/exam-media/hsk-1-h11222/reading-example-36.webp"
+  ],
+  "h11222-q37": [
+    "/api/exam-media/hsk-1-h11222/reading-example-36.webp"
+  ],
+  "h11222-q38": [
+    "/api/exam-media/hsk-1-h11222/reading-example-36.webp"
+  ],
+  "h11222-q39": [
+    "/api/exam-media/hsk-1-h11222/reading-example-36.webp"
+  ],
+  "h11222-q40": [
+    "/api/exam-media/hsk-1-h11222/reading-example-36.webp"
+  ],
+  "h11223-q01": [
+    "/api/exam-media/hsk-1-h11223/listening-example-1.webp"
+  ],
+  "h11223-q02": [
+    "/api/exam-media/hsk-1-h11223/listening-example-1.webp"
+  ],
+  "h11223-q03": [
+    "/api/exam-media/hsk-1-h11223/listening-example-1.webp"
+  ],
+  "h11223-q04": [
+    "/api/exam-media/hsk-1-h11223/listening-example-1.webp"
+  ],
+  "h11223-q05": [
+    "/api/exam-media/hsk-1-h11223/listening-example-1.webp"
+  ],
+  "h11223-q06": [
+    "/api/exam-media/hsk-1-h11223/listening-example-6.webp"
+  ],
+  "h11223-q07": [
+    "/api/exam-media/hsk-1-h11223/listening-example-6.webp"
+  ],
+  "h11223-q08": [
+    "/api/exam-media/hsk-1-h11223/listening-example-6.webp"
+  ],
+  "h11223-q09": [
+    "/api/exam-media/hsk-1-h11223/listening-example-6.webp"
+  ],
+  "h11223-q10": [
+    "/api/exam-media/hsk-1-h11223/listening-example-6.webp"
+  ],
+  "h11223-q11": [
+    "/api/exam-media/hsk-1-h11223/listening-example-11.webp"
+  ],
+  "h11223-q12": [
+    "/api/exam-media/hsk-1-h11223/listening-example-11.webp"
+  ],
+  "h11223-q13": [
+    "/api/exam-media/hsk-1-h11223/listening-example-11.webp"
+  ],
+  "h11223-q14": [
+    "/api/exam-media/hsk-1-h11223/listening-example-11.webp"
+  ],
+  "h11223-q15": [
+    "/api/exam-media/hsk-1-h11223/listening-example-11.webp"
+  ],
+  "h11223-q16": [
+    "/api/exam-media/hsk-1-h11223/listening-example-16.webp"
+  ],
+  "h11223-q17": [
+    "/api/exam-media/hsk-1-h11223/listening-example-16.webp"
+  ],
+  "h11223-q18": [
+    "/api/exam-media/hsk-1-h11223/listening-example-16.webp"
+  ],
+  "h11223-q19": [
+    "/api/exam-media/hsk-1-h11223/listening-example-16.webp"
+  ],
+  "h11223-q20": [
+    "/api/exam-media/hsk-1-h11223/listening-example-16.webp"
+  ],
+  "h11223-q21": [
+    "/api/exam-media/hsk-1-h11223/reading-example-21.webp"
+  ],
+  "h11223-q22": [
+    "/api/exam-media/hsk-1-h11223/reading-example-21.webp"
+  ],
+  "h11223-q23": [
+    "/api/exam-media/hsk-1-h11223/reading-example-21.webp"
+  ],
+  "h11223-q24": [
+    "/api/exam-media/hsk-1-h11223/reading-example-21.webp"
+  ],
+  "h11223-q25": [
+    "/api/exam-media/hsk-1-h11223/reading-example-21.webp"
+  ],
+  "h11223-q26": [
+    "/api/exam-media/hsk-1-h11223/reading-example-26.webp"
+  ],
+  "h11223-q27": [
+    "/api/exam-media/hsk-1-h11223/reading-example-26.webp"
+  ],
+  "h11223-q28": [
+    "/api/exam-media/hsk-1-h11223/reading-example-26.webp"
+  ],
+  "h11223-q29": [
+    "/api/exam-media/hsk-1-h11223/reading-example-26.webp"
+  ],
+  "h11223-q30": [
+    "/api/exam-media/hsk-1-h11223/reading-example-26.webp"
+  ],
+  "h11223-q31": [
+    "/api/exam-media/hsk-1-h11223/reading-example-31.webp"
+  ],
+  "h11223-q32": [
+    "/api/exam-media/hsk-1-h11223/reading-example-31.webp"
+  ],
+  "h11223-q33": [
+    "/api/exam-media/hsk-1-h11223/reading-example-31.webp"
+  ],
+  "h11223-q34": [
+    "/api/exam-media/hsk-1-h11223/reading-example-31.webp"
+  ],
+  "h11223-q35": [
+    "/api/exam-media/hsk-1-h11223/reading-example-31.webp"
+  ],
+  "h11223-q36": [
+    "/api/exam-media/hsk-1-h11223/reading-example-36.webp"
+  ],
+  "h11223-q37": [
+    "/api/exam-media/hsk-1-h11223/reading-example-36.webp"
+  ],
+  "h11223-q38": [
+    "/api/exam-media/hsk-1-h11223/reading-example-36.webp"
+  ],
+  "h11223-q39": [
+    "/api/exam-media/hsk-1-h11223/reading-example-36.webp"
+  ],
+  "h11223-q40": [
+    "/api/exam-media/hsk-1-h11223/reading-example-36.webp"
+  ],
+  "h11329-q01": [
+    "/api/exam-media/hsk-1-h11329/listening-example-1.webp"
+  ],
+  "h11329-q02": [
+    "/api/exam-media/hsk-1-h11329/listening-example-1.webp"
+  ],
+  "h11329-q03": [
+    "/api/exam-media/hsk-1-h11329/listening-example-1.webp"
+  ],
+  "h11329-q04": [
+    "/api/exam-media/hsk-1-h11329/listening-example-1.webp"
+  ],
+  "h11329-q05": [
+    "/api/exam-media/hsk-1-h11329/listening-example-1.webp"
+  ],
+  "h11329-q06": [
+    "/api/exam-media/hsk-1-h11329/listening-example-6.webp"
+  ],
+  "h11329-q07": [
+    "/api/exam-media/hsk-1-h11329/listening-example-6.webp"
+  ],
+  "h11329-q08": [
+    "/api/exam-media/hsk-1-h11329/listening-example-6.webp"
+  ],
+  "h11329-q09": [
+    "/api/exam-media/hsk-1-h11329/listening-example-6.webp"
+  ],
+  "h11329-q10": [
+    "/api/exam-media/hsk-1-h11329/listening-example-6.webp"
+  ],
+  "h11329-q11": [
+    "/api/exam-media/hsk-1-h11329/listening-example-11.webp"
+  ],
+  "h11329-q12": [
+    "/api/exam-media/hsk-1-h11329/listening-example-11.webp"
+  ],
+  "h11329-q13": [
+    "/api/exam-media/hsk-1-h11329/listening-example-11.webp"
+  ],
+  "h11329-q14": [
+    "/api/exam-media/hsk-1-h11329/listening-example-11.webp"
+  ],
+  "h11329-q15": [
+    "/api/exam-media/hsk-1-h11329/listening-example-11.webp"
+  ],
+  "h11329-q16": [
+    "/api/exam-media/hsk-1-h11329/listening-example-16.webp"
+  ],
+  "h11329-q17": [
+    "/api/exam-media/hsk-1-h11329/listening-example-16.webp"
+  ],
+  "h11329-q18": [
+    "/api/exam-media/hsk-1-h11329/listening-example-16.webp"
+  ],
+  "h11329-q19": [
+    "/api/exam-media/hsk-1-h11329/listening-example-16.webp"
+  ],
+  "h11329-q20": [
+    "/api/exam-media/hsk-1-h11329/listening-example-16.webp"
+  ],
+  "h11329-q21": [
+    "/api/exam-media/hsk-1-h11329/reading-example-21.webp"
+  ],
+  "h11329-q22": [
+    "/api/exam-media/hsk-1-h11329/reading-example-21.webp"
+  ],
+  "h11329-q23": [
+    "/api/exam-media/hsk-1-h11329/reading-example-21.webp"
+  ],
+  "h11329-q24": [
+    "/api/exam-media/hsk-1-h11329/reading-example-21.webp"
+  ],
+  "h11329-q25": [
+    "/api/exam-media/hsk-1-h11329/reading-example-21.webp"
+  ],
+  "h11329-q26": [
+    "/api/exam-media/hsk-1-h11329/reading-example-26.webp"
+  ],
+  "h11329-q27": [
+    "/api/exam-media/hsk-1-h11329/reading-example-26.webp"
+  ],
+  "h11329-q28": [
+    "/api/exam-media/hsk-1-h11329/reading-example-26.webp"
+  ],
+  "h11329-q29": [
+    "/api/exam-media/hsk-1-h11329/reading-example-26.webp"
+  ],
+  "h11329-q30": [
+    "/api/exam-media/hsk-1-h11329/reading-example-26.webp"
+  ],
+  "h11329-q31": [
+    "/api/exam-media/hsk-1-h11329/reading-example-31.webp"
+  ],
+  "h11329-q32": [
+    "/api/exam-media/hsk-1-h11329/reading-example-31.webp"
+  ],
+  "h11329-q33": [
+    "/api/exam-media/hsk-1-h11329/reading-example-31.webp"
+  ],
+  "h11329-q34": [
+    "/api/exam-media/hsk-1-h11329/reading-example-31.webp"
+  ],
+  "h11329-q35": [
+    "/api/exam-media/hsk-1-h11329/reading-example-31.webp"
+  ],
+  "h11329-q36": [
+    "/api/exam-media/hsk-1-h11329/reading-example-36.webp"
+  ],
+  "h11329-q37": [
+    "/api/exam-media/hsk-1-h11329/reading-example-36.webp"
+  ],
+  "h11329-q38": [
+    "/api/exam-media/hsk-1-h11329/reading-example-36.webp"
+  ],
+  "h11329-q39": [
+    "/api/exam-media/hsk-1-h11329/reading-example-36.webp"
+  ],
+  "h11329-q40": [
+    "/api/exam-media/hsk-1-h11329/reading-example-36.webp"
+  ],
+  "h11330-q01": [
+    "/api/exam-media/hsk-1-h11330/listening-example-1.webp"
+  ],
+  "h11330-q02": [
+    "/api/exam-media/hsk-1-h11330/listening-example-1.webp"
+  ],
+  "h11330-q03": [
+    "/api/exam-media/hsk-1-h11330/listening-example-1.webp"
+  ],
+  "h11330-q04": [
+    "/api/exam-media/hsk-1-h11330/listening-example-1.webp"
+  ],
+  "h11330-q05": [
+    "/api/exam-media/hsk-1-h11330/listening-example-1.webp"
+  ],
+  "h11330-q06": [
+    "/api/exam-media/hsk-1-h11330/listening-example-6.webp"
+  ],
+  "h11330-q07": [
+    "/api/exam-media/hsk-1-h11330/listening-example-6.webp"
+  ],
+  "h11330-q08": [
+    "/api/exam-media/hsk-1-h11330/listening-example-6.webp"
+  ],
+  "h11330-q09": [
+    "/api/exam-media/hsk-1-h11330/listening-example-6.webp"
+  ],
+  "h11330-q10": [
+    "/api/exam-media/hsk-1-h11330/listening-example-6.webp"
+  ],
+  "h11330-q11": [
+    "/api/exam-media/hsk-1-h11330/listening-example-11.webp"
+  ],
+  "h11330-q12": [
+    "/api/exam-media/hsk-1-h11330/listening-example-11.webp"
+  ],
+  "h11330-q13": [
+    "/api/exam-media/hsk-1-h11330/listening-example-11.webp"
+  ],
+  "h11330-q14": [
+    "/api/exam-media/hsk-1-h11330/listening-example-11.webp"
+  ],
+  "h11330-q15": [
+    "/api/exam-media/hsk-1-h11330/listening-example-11.webp"
+  ],
+  "h11330-q16": [
+    "/api/exam-media/hsk-1-h11330/listening-example-16.webp"
+  ],
+  "h11330-q17": [
+    "/api/exam-media/hsk-1-h11330/listening-example-16.webp"
+  ],
+  "h11330-q18": [
+    "/api/exam-media/hsk-1-h11330/listening-example-16.webp"
+  ],
+  "h11330-q19": [
+    "/api/exam-media/hsk-1-h11330/listening-example-16.webp"
+  ],
+  "h11330-q20": [
+    "/api/exam-media/hsk-1-h11330/listening-example-16.webp"
+  ],
+  "h11330-q21": [
+    "/api/exam-media/hsk-1-h11330/reading-example-21.webp"
+  ],
+  "h11330-q22": [
+    "/api/exam-media/hsk-1-h11330/reading-example-21.webp"
+  ],
+  "h11330-q23": [
+    "/api/exam-media/hsk-1-h11330/reading-example-21.webp"
+  ],
+  "h11330-q24": [
+    "/api/exam-media/hsk-1-h11330/reading-example-21.webp"
+  ],
+  "h11330-q25": [
+    "/api/exam-media/hsk-1-h11330/reading-example-21.webp"
+  ],
+  "h11330-q26": [
+    "/api/exam-media/hsk-1-h11330/reading-example-26.webp"
+  ],
+  "h11330-q27": [
+    "/api/exam-media/hsk-1-h11330/reading-example-26.webp"
+  ],
+  "h11330-q28": [
+    "/api/exam-media/hsk-1-h11330/reading-example-26.webp"
+  ],
+  "h11330-q29": [
+    "/api/exam-media/hsk-1-h11330/reading-example-26.webp"
+  ],
+  "h11330-q30": [
+    "/api/exam-media/hsk-1-h11330/reading-example-26.webp"
+  ],
+  "h11330-q31": [
+    "/api/exam-media/hsk-1-h11330/reading-example-31.webp"
+  ],
+  "h11330-q32": [
+    "/api/exam-media/hsk-1-h11330/reading-example-31.webp"
+  ],
+  "h11330-q33": [
+    "/api/exam-media/hsk-1-h11330/reading-example-31.webp"
+  ],
+  "h11330-q34": [
+    "/api/exam-media/hsk-1-h11330/reading-example-31.webp"
+  ],
+  "h11330-q35": [
+    "/api/exam-media/hsk-1-h11330/reading-example-31.webp"
+  ],
+  "h11330-q36": [
+    "/api/exam-media/hsk-1-h11330/reading-example-36.webp"
+  ],
+  "h11330-q37": [
+    "/api/exam-media/hsk-1-h11330/reading-example-36.webp"
+  ],
+  "h11330-q38": [
+    "/api/exam-media/hsk-1-h11330/reading-example-36.webp"
+  ],
+  "h11330-q39": [
+    "/api/exam-media/hsk-1-h11330/reading-example-36.webp"
+  ],
+  "h11330-q40": [
+    "/api/exam-media/hsk-1-h11330/reading-example-36.webp"
+  ],
+  "h11331-q01": [
+    "/api/exam-media/hsk-1-h11331/listening-example-1.webp"
+  ],
+  "h11331-q02": [
+    "/api/exam-media/hsk-1-h11331/listening-example-1.webp"
+  ],
+  "h11331-q03": [
+    "/api/exam-media/hsk-1-h11331/listening-example-1.webp"
+  ],
+  "h11331-q04": [
+    "/api/exam-media/hsk-1-h11331/listening-example-1.webp"
+  ],
+  "h11331-q05": [
+    "/api/exam-media/hsk-1-h11331/listening-example-1.webp"
+  ],
+  "h11331-q06": [
+    "/api/exam-media/hsk-1-h11331/listening-example-6.webp"
+  ],
+  "h11331-q07": [
+    "/api/exam-media/hsk-1-h11331/listening-example-6.webp"
+  ],
+  "h11331-q08": [
+    "/api/exam-media/hsk-1-h11331/listening-example-6.webp"
+  ],
+  "h11331-q09": [
+    "/api/exam-media/hsk-1-h11331/listening-example-6.webp"
+  ],
+  "h11331-q10": [
+    "/api/exam-media/hsk-1-h11331/listening-example-6.webp"
+  ],
+  "h11331-q11": [
+    "/api/exam-media/hsk-1-h11331/listening-example-11.webp"
+  ],
+  "h11331-q12": [
+    "/api/exam-media/hsk-1-h11331/listening-example-11.webp"
+  ],
+  "h11331-q13": [
+    "/api/exam-media/hsk-1-h11331/listening-example-11.webp"
+  ],
+  "h11331-q14": [
+    "/api/exam-media/hsk-1-h11331/listening-example-11.webp"
+  ],
+  "h11331-q15": [
+    "/api/exam-media/hsk-1-h11331/listening-example-11.webp"
+  ],
+  "h11331-q16": [
+    "/api/exam-media/hsk-1-h11331/listening-example-16.webp"
+  ],
+  "h11331-q17": [
+    "/api/exam-media/hsk-1-h11331/listening-example-16.webp"
+  ],
+  "h11331-q18": [
+    "/api/exam-media/hsk-1-h11331/listening-example-16.webp"
+  ],
+  "h11331-q19": [
+    "/api/exam-media/hsk-1-h11331/listening-example-16.webp"
+  ],
+  "h11331-q20": [
+    "/api/exam-media/hsk-1-h11331/listening-example-16.webp"
+  ],
+  "h11331-q21": [
+    "/api/exam-media/hsk-1-h11331/reading-example-21.webp"
+  ],
+  "h11331-q22": [
+    "/api/exam-media/hsk-1-h11331/reading-example-21.webp"
+  ],
+  "h11331-q23": [
+    "/api/exam-media/hsk-1-h11331/reading-example-21.webp"
+  ],
+  "h11331-q24": [
+    "/api/exam-media/hsk-1-h11331/reading-example-21.webp"
+  ],
+  "h11331-q25": [
+    "/api/exam-media/hsk-1-h11331/reading-example-21.webp"
+  ],
+  "h11331-q26": [
+    "/api/exam-media/hsk-1-h11331/reading-example-26.webp"
+  ],
+  "h11331-q27": [
+    "/api/exam-media/hsk-1-h11331/reading-example-26.webp"
+  ],
+  "h11331-q28": [
+    "/api/exam-media/hsk-1-h11331/reading-example-26.webp"
+  ],
+  "h11331-q29": [
+    "/api/exam-media/hsk-1-h11331/reading-example-26.webp"
+  ],
+  "h11331-q30": [
+    "/api/exam-media/hsk-1-h11331/reading-example-26.webp"
+  ],
+  "h11331-q31": [
+    "/api/exam-media/hsk-1-h11331/reading-example-31.webp"
+  ],
+  "h11331-q32": [
+    "/api/exam-media/hsk-1-h11331/reading-example-31.webp"
+  ],
+  "h11331-q33": [
+    "/api/exam-media/hsk-1-h11331/reading-example-31.webp"
+  ],
+  "h11331-q34": [
+    "/api/exam-media/hsk-1-h11331/reading-example-31.webp"
+  ],
+  "h11331-q35": [
+    "/api/exam-media/hsk-1-h11331/reading-example-31.webp"
+  ],
+  "h11331-q36": [
+    "/api/exam-media/hsk-1-h11331/reading-example-36.webp"
+  ],
+  "h11331-q37": [
+    "/api/exam-media/hsk-1-h11331/reading-example-36.webp"
+  ],
+  "h11331-q38": [
+    "/api/exam-media/hsk-1-h11331/reading-example-36.webp"
+  ],
+  "h11331-q39": [
+    "/api/exam-media/hsk-1-h11331/reading-example-36.webp"
+  ],
+  "h11331-q40": [
+    "/api/exam-media/hsk-1-h11331/reading-example-36.webp"
+  ],
+  "h11332-q01": [
+    "/api/exam-media/hsk-1-h11332/listening-example-1.webp"
+  ],
+  "h11332-q02": [
+    "/api/exam-media/hsk-1-h11332/listening-example-1.webp"
+  ],
+  "h11332-q03": [
+    "/api/exam-media/hsk-1-h11332/listening-example-1.webp"
+  ],
+  "h11332-q04": [
+    "/api/exam-media/hsk-1-h11332/listening-example-1.webp"
+  ],
+  "h11332-q05": [
+    "/api/exam-media/hsk-1-h11332/listening-example-1.webp"
+  ],
+  "h11332-q06": [
+    "/api/exam-media/hsk-1-h11332/listening-example-6.webp"
+  ],
+  "h11332-q07": [
+    "/api/exam-media/hsk-1-h11332/listening-example-6.webp"
+  ],
+  "h11332-q08": [
+    "/api/exam-media/hsk-1-h11332/listening-example-6.webp"
+  ],
+  "h11332-q09": [
+    "/api/exam-media/hsk-1-h11332/listening-example-6.webp"
+  ],
+  "h11332-q10": [
+    "/api/exam-media/hsk-1-h11332/listening-example-6.webp"
+  ],
+  "h11332-q11": [
+    "/api/exam-media/hsk-1-h11332/listening-example-11.webp"
+  ],
+  "h11332-q12": [
+    "/api/exam-media/hsk-1-h11332/listening-example-11.webp"
+  ],
+  "h11332-q13": [
+    "/api/exam-media/hsk-1-h11332/listening-example-11.webp"
+  ],
+  "h11332-q14": [
+    "/api/exam-media/hsk-1-h11332/listening-example-11.webp"
+  ],
+  "h11332-q15": [
+    "/api/exam-media/hsk-1-h11332/listening-example-11.webp"
+  ],
+  "h11332-q16": [
+    "/api/exam-media/hsk-1-h11332/listening-example-16.webp"
+  ],
+  "h11332-q17": [
+    "/api/exam-media/hsk-1-h11332/listening-example-16.webp"
+  ],
+  "h11332-q18": [
+    "/api/exam-media/hsk-1-h11332/listening-example-16.webp"
+  ],
+  "h11332-q19": [
+    "/api/exam-media/hsk-1-h11332/listening-example-16.webp"
+  ],
+  "h11332-q20": [
+    "/api/exam-media/hsk-1-h11332/listening-example-16.webp"
+  ],
+  "h11332-q21": [
+    "/api/exam-media/hsk-1-h11332/reading-example-21.webp"
+  ],
+  "h11332-q22": [
+    "/api/exam-media/hsk-1-h11332/reading-example-21.webp"
+  ],
+  "h11332-q23": [
+    "/api/exam-media/hsk-1-h11332/reading-example-21.webp"
+  ],
+  "h11332-q24": [
+    "/api/exam-media/hsk-1-h11332/reading-example-21.webp"
+  ],
+  "h11332-q25": [
+    "/api/exam-media/hsk-1-h11332/reading-example-21.webp"
+  ],
+  "h11332-q26": [
+    "/api/exam-media/hsk-1-h11332/reading-example-26.webp"
+  ],
+  "h11332-q27": [
+    "/api/exam-media/hsk-1-h11332/reading-example-26.webp"
+  ],
+  "h11332-q28": [
+    "/api/exam-media/hsk-1-h11332/reading-example-26.webp"
+  ],
+  "h11332-q29": [
+    "/api/exam-media/hsk-1-h11332/reading-example-26.webp"
+  ],
+  "h11332-q30": [
+    "/api/exam-media/hsk-1-h11332/reading-example-26.webp"
+  ],
+  "h11332-q31": [
+    "/api/exam-media/hsk-1-h11332/reading-example-31.webp"
+  ],
+  "h11332-q32": [
+    "/api/exam-media/hsk-1-h11332/reading-example-31.webp"
+  ],
+  "h11332-q33": [
+    "/api/exam-media/hsk-1-h11332/reading-example-31.webp"
+  ],
+  "h11332-q34": [
+    "/api/exam-media/hsk-1-h11332/reading-example-31.webp"
+  ],
+  "h11332-q35": [
+    "/api/exam-media/hsk-1-h11332/reading-example-31.webp"
+  ],
+  "h11332-q36": [
+    "/api/exam-media/hsk-1-h11332/reading-example-36.webp"
+  ],
+  "h11332-q37": [
+    "/api/exam-media/hsk-1-h11332/reading-example-36.webp"
+  ],
+  "h11332-q38": [
+    "/api/exam-media/hsk-1-h11332/reading-example-36.webp"
+  ],
+  "h11332-q39": [
+    "/api/exam-media/hsk-1-h11332/reading-example-36.webp"
+  ],
+  "h11332-q40": [
+    "/api/exam-media/hsk-1-h11332/reading-example-36.webp"
+  ],
+  "h11334-q01": [
+    "/api/exam-media/hsk-1-h11334/listening-example-1.webp"
+  ],
+  "h11334-q02": [
+    "/api/exam-media/hsk-1-h11334/listening-example-1.webp"
+  ],
+  "h11334-q03": [
+    "/api/exam-media/hsk-1-h11334/listening-example-1.webp"
+  ],
+  "h11334-q04": [
+    "/api/exam-media/hsk-1-h11334/listening-example-1.webp"
+  ],
+  "h11334-q05": [
+    "/api/exam-media/hsk-1-h11334/listening-example-1.webp"
+  ],
+  "h11334-q06": [
+    "/api/exam-media/hsk-1-h11334/listening-example-6.webp"
+  ],
+  "h11334-q07": [
+    "/api/exam-media/hsk-1-h11334/listening-example-6.webp"
+  ],
+  "h11334-q08": [
+    "/api/exam-media/hsk-1-h11334/listening-example-6.webp"
+  ],
+  "h11334-q09": [
+    "/api/exam-media/hsk-1-h11334/listening-example-6.webp"
+  ],
+  "h11334-q10": [
+    "/api/exam-media/hsk-1-h11334/listening-example-6.webp"
+  ],
+  "h11334-q11": [
+    "/api/exam-media/hsk-1-h11334/listening-example-11.webp"
+  ],
+  "h11334-q12": [
+    "/api/exam-media/hsk-1-h11334/listening-example-11.webp"
+  ],
+  "h11334-q13": [
+    "/api/exam-media/hsk-1-h11334/listening-example-11.webp"
+  ],
+  "h11334-q14": [
+    "/api/exam-media/hsk-1-h11334/listening-example-11.webp"
+  ],
+  "h11334-q15": [
+    "/api/exam-media/hsk-1-h11334/listening-example-11.webp"
+  ],
+  "h11334-q16": [
+    "/api/exam-media/hsk-1-h11334/listening-example-16.webp"
+  ],
+  "h11334-q17": [
+    "/api/exam-media/hsk-1-h11334/listening-example-16.webp"
+  ],
+  "h11334-q18": [
+    "/api/exam-media/hsk-1-h11334/listening-example-16.webp"
+  ],
+  "h11334-q19": [
+    "/api/exam-media/hsk-1-h11334/listening-example-16.webp"
+  ],
+  "h11334-q20": [
+    "/api/exam-media/hsk-1-h11334/listening-example-16.webp"
+  ],
+  "h11334-q21": [
+    "/api/exam-media/hsk-1-h11334/reading-example-21.webp"
+  ],
+  "h11334-q22": [
+    "/api/exam-media/hsk-1-h11334/reading-example-21.webp"
+  ],
+  "h11334-q23": [
+    "/api/exam-media/hsk-1-h11334/reading-example-21.webp"
+  ],
+  "h11334-q24": [
+    "/api/exam-media/hsk-1-h11334/reading-example-21.webp"
+  ],
+  "h11334-q25": [
+    "/api/exam-media/hsk-1-h11334/reading-example-21.webp"
+  ],
+  "h11334-q26": [
+    "/api/exam-media/hsk-1-h11334/reading-example-26.webp"
+  ],
+  "h11334-q27": [
+    "/api/exam-media/hsk-1-h11334/reading-example-26.webp"
+  ],
+  "h11334-q28": [
+    "/api/exam-media/hsk-1-h11334/reading-example-26.webp"
+  ],
+  "h11334-q29": [
+    "/api/exam-media/hsk-1-h11334/reading-example-26.webp"
+  ],
+  "h11334-q30": [
+    "/api/exam-media/hsk-1-h11334/reading-example-26.webp"
+  ],
+  "h11334-q31": [
+    "/api/exam-media/hsk-1-h11334/reading-example-31.webp"
+  ],
+  "h11334-q32": [
+    "/api/exam-media/hsk-1-h11334/reading-example-31.webp"
+  ],
+  "h11334-q33": [
+    "/api/exam-media/hsk-1-h11334/reading-example-31.webp"
+  ],
+  "h11334-q34": [
+    "/api/exam-media/hsk-1-h11334/reading-example-31.webp"
+  ],
+  "h11334-q35": [
+    "/api/exam-media/hsk-1-h11334/reading-example-31.webp"
+  ],
+  "h11334-q36": [
+    "/api/exam-media/hsk-1-h11334/reading-example-36.webp"
+  ],
+  "h11334-q37": [
+    "/api/exam-media/hsk-1-h11334/reading-example-36.webp"
+  ],
+  "h11334-q38": [
+    "/api/exam-media/hsk-1-h11334/reading-example-36.webp"
+  ],
+  "h11334-q39": [
+    "/api/exam-media/hsk-1-h11334/reading-example-36.webp"
+  ],
+  "h11334-q40": [
+    "/api/exam-media/hsk-1-h11334/reading-example-36.webp"
+  ],
+  "h11335-q01": [
+    "/api/exam-media/hsk-1-h11335/listening-example-1.webp"
+  ],
+  "h11335-q02": [
+    "/api/exam-media/hsk-1-h11335/listening-example-1.webp"
+  ],
+  "h11335-q03": [
+    "/api/exam-media/hsk-1-h11335/listening-example-1.webp"
+  ],
+  "h11335-q04": [
+    "/api/exam-media/hsk-1-h11335/listening-example-1.webp"
+  ],
+  "h11335-q05": [
+    "/api/exam-media/hsk-1-h11335/listening-example-1.webp"
+  ],
+  "h11335-q06": [
+    "/api/exam-media/hsk-1-h11335/listening-example-6.webp"
+  ],
+  "h11335-q07": [
+    "/api/exam-media/hsk-1-h11335/listening-example-6.webp"
+  ],
+  "h11335-q08": [
+    "/api/exam-media/hsk-1-h11335/listening-example-6.webp"
+  ],
+  "h11335-q09": [
+    "/api/exam-media/hsk-1-h11335/listening-example-6.webp"
+  ],
+  "h11335-q10": [
+    "/api/exam-media/hsk-1-h11335/listening-example-6.webp"
+  ],
+  "h11335-q11": [
+    "/api/exam-media/hsk-1-h11335/listening-example-11.webp"
+  ],
+  "h11335-q12": [
+    "/api/exam-media/hsk-1-h11335/listening-example-11.webp"
+  ],
+  "h11335-q13": [
+    "/api/exam-media/hsk-1-h11335/listening-example-11.webp"
+  ],
+  "h11335-q14": [
+    "/api/exam-media/hsk-1-h11335/listening-example-11.webp"
+  ],
+  "h11335-q15": [
+    "/api/exam-media/hsk-1-h11335/listening-example-11.webp"
+  ],
+  "h11335-q16": [
+    "/api/exam-media/hsk-1-h11335/listening-example-16.webp"
+  ],
+  "h11335-q17": [
+    "/api/exam-media/hsk-1-h11335/listening-example-16.webp"
+  ],
+  "h11335-q18": [
+    "/api/exam-media/hsk-1-h11335/listening-example-16.webp"
+  ],
+  "h11335-q19": [
+    "/api/exam-media/hsk-1-h11335/listening-example-16.webp"
+  ],
+  "h11335-q20": [
+    "/api/exam-media/hsk-1-h11335/listening-example-16.webp"
+  ],
+  "h11335-q21": [
+    "/api/exam-media/hsk-1-h11335/reading-example-21.webp"
+  ],
+  "h11335-q22": [
+    "/api/exam-media/hsk-1-h11335/reading-example-21.webp"
+  ],
+  "h11335-q23": [
+    "/api/exam-media/hsk-1-h11335/reading-example-21.webp"
+  ],
+  "h11335-q24": [
+    "/api/exam-media/hsk-1-h11335/reading-example-21.webp"
+  ],
+  "h11335-q25": [
+    "/api/exam-media/hsk-1-h11335/reading-example-21.webp"
+  ],
+  "h11335-q26": [
+    "/api/exam-media/hsk-1-h11335/reading-example-26.webp"
+  ],
+  "h11335-q27": [
+    "/api/exam-media/hsk-1-h11335/reading-example-26.webp"
+  ],
+  "h11335-q28": [
+    "/api/exam-media/hsk-1-h11335/reading-example-26.webp"
+  ],
+  "h11335-q29": [
+    "/api/exam-media/hsk-1-h11335/reading-example-26.webp"
+  ],
+  "h11335-q30": [
+    "/api/exam-media/hsk-1-h11335/reading-example-26.webp"
+  ],
+  "h11335-q31": [
+    "/api/exam-media/hsk-1-h11335/reading-example-31.webp"
+  ],
+  "h11335-q32": [
+    "/api/exam-media/hsk-1-h11335/reading-example-31.webp"
+  ],
+  "h11335-q33": [
+    "/api/exam-media/hsk-1-h11335/reading-example-31.webp"
+  ],
+  "h11335-q34": [
+    "/api/exam-media/hsk-1-h11335/reading-example-31.webp"
+  ],
+  "h11335-q35": [
+    "/api/exam-media/hsk-1-h11335/reading-example-31.webp"
+  ],
+  "h11335-q36": [
+    "/api/exam-media/hsk-1-h11335/reading-example-36.webp"
+  ],
+  "h11335-q37": [
+    "/api/exam-media/hsk-1-h11335/reading-example-36.webp"
+  ],
+  "h11335-q38": [
+    "/api/exam-media/hsk-1-h11335/reading-example-36.webp"
+  ],
+  "h11335-q39": [
+    "/api/exam-media/hsk-1-h11335/reading-example-36.webp"
+  ],
+  "h11335-q40": [
+    "/api/exam-media/hsk-1-h11335/reading-example-36.webp"
+  ],
+  "h11440-q01": [
+    "/api/exam-media/hsk-1-h11440/listening-example-1.webp"
+  ],
+  "h11440-q02": [
+    "/api/exam-media/hsk-1-h11440/listening-example-1.webp"
+  ],
+  "h11440-q03": [
+    "/api/exam-media/hsk-1-h11440/listening-example-1.webp"
+  ],
+  "h11440-q04": [
+    "/api/exam-media/hsk-1-h11440/listening-example-1.webp"
+  ],
+  "h11440-q05": [
+    "/api/exam-media/hsk-1-h11440/listening-example-1.webp"
+  ],
+  "h11440-q06": [
+    "/api/exam-media/hsk-1-h11440/listening-example-6.webp"
+  ],
+  "h11440-q07": [
+    "/api/exam-media/hsk-1-h11440/listening-example-6.webp"
+  ],
+  "h11440-q08": [
+    "/api/exam-media/hsk-1-h11440/listening-example-6.webp"
+  ],
+  "h11440-q09": [
+    "/api/exam-media/hsk-1-h11440/listening-example-6.webp"
+  ],
+  "h11440-q10": [
+    "/api/exam-media/hsk-1-h11440/listening-example-6.webp"
+  ],
+  "h11440-q11": [
+    "/api/exam-media/hsk-1-h11440/listening-example-11.webp"
+  ],
+  "h11440-q12": [
+    "/api/exam-media/hsk-1-h11440/listening-example-11.webp"
+  ],
+  "h11440-q13": [
+    "/api/exam-media/hsk-1-h11440/listening-example-11.webp"
+  ],
+  "h11440-q14": [
+    "/api/exam-media/hsk-1-h11440/listening-example-11.webp"
+  ],
+  "h11440-q15": [
+    "/api/exam-media/hsk-1-h11440/listening-example-11.webp"
+  ],
+  "h11440-q16": [
+    "/api/exam-media/hsk-1-h11440/listening-example-16.webp"
+  ],
+  "h11440-q17": [
+    "/api/exam-media/hsk-1-h11440/listening-example-16.webp"
+  ],
+  "h11440-q18": [
+    "/api/exam-media/hsk-1-h11440/listening-example-16.webp"
+  ],
+  "h11440-q19": [
+    "/api/exam-media/hsk-1-h11440/listening-example-16.webp"
+  ],
+  "h11440-q20": [
+    "/api/exam-media/hsk-1-h11440/listening-example-16.webp"
+  ],
+  "h11440-q21": [
+    "/api/exam-media/hsk-1-h11440/reading-example-21.webp"
+  ],
+  "h11440-q22": [
+    "/api/exam-media/hsk-1-h11440/reading-example-21.webp"
+  ],
+  "h11440-q23": [
+    "/api/exam-media/hsk-1-h11440/reading-example-21.webp"
+  ],
+  "h11440-q24": [
+    "/api/exam-media/hsk-1-h11440/reading-example-21.webp"
+  ],
+  "h11440-q25": [
+    "/api/exam-media/hsk-1-h11440/reading-example-21.webp"
+  ],
+  "h11440-q26": [
+    "/api/exam-media/hsk-1-h11440/reading-example-26.webp"
+  ],
+  "h11440-q27": [
+    "/api/exam-media/hsk-1-h11440/reading-example-26.webp"
+  ],
+  "h11440-q28": [
+    "/api/exam-media/hsk-1-h11440/reading-example-26.webp"
+  ],
+  "h11440-q29": [
+    "/api/exam-media/hsk-1-h11440/reading-example-26.webp"
+  ],
+  "h11440-q30": [
+    "/api/exam-media/hsk-1-h11440/reading-example-26.webp"
+  ],
+  "h11440-q31": [
+    "/api/exam-media/hsk-1-h11440/reading-example-31.webp"
+  ],
+  "h11440-q32": [
+    "/api/exam-media/hsk-1-h11440/reading-example-31.webp"
+  ],
+  "h11440-q33": [
+    "/api/exam-media/hsk-1-h11440/reading-example-31.webp"
+  ],
+  "h11440-q34": [
+    "/api/exam-media/hsk-1-h11440/reading-example-31.webp"
+  ],
+  "h11440-q35": [
+    "/api/exam-media/hsk-1-h11440/reading-example-31.webp"
+  ],
+  "h11440-q36": [
+    "/api/exam-media/hsk-1-h11440/reading-example-36.webp"
+  ],
+  "h11440-q37": [
+    "/api/exam-media/hsk-1-h11440/reading-example-36.webp"
+  ],
+  "h11440-q38": [
+    "/api/exam-media/hsk-1-h11440/reading-example-36.webp"
+  ],
+  "h11440-q39": [
+    "/api/exam-media/hsk-1-h11440/reading-example-36.webp"
+  ],
+  "h11440-q40": [
+    "/api/exam-media/hsk-1-h11440/reading-example-36.webp"
+  ],
+  "h11555b-q01": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-1.webp"
+  ],
+  "h11555b-q02": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-1.webp"
+  ],
+  "h11555b-q03": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-1.webp"
+  ],
+  "h11555b-q04": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-1.webp"
+  ],
+  "h11555b-q05": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-1.webp"
+  ],
+  "h11555b-q06": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-6.webp"
+  ],
+  "h11555b-q07": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-6.webp"
+  ],
+  "h11555b-q08": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-6.webp"
+  ],
+  "h11555b-q09": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-6.webp"
+  ],
+  "h11555b-q10": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-6.webp"
+  ],
+  "h11555b-q11": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-11.webp"
+  ],
+  "h11555b-q12": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-11.webp"
+  ],
+  "h11555b-q13": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-11.webp"
+  ],
+  "h11555b-q14": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-11.webp"
+  ],
+  "h11555b-q15": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-11.webp"
+  ],
+  "h11555b-q16": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-16.webp"
+  ],
+  "h11555b-q17": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-16.webp"
+  ],
+  "h11555b-q18": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-16.webp"
+  ],
+  "h11555b-q19": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-16.webp"
+  ],
+  "h11555b-q20": [
+    "/api/exam-media/hsk-1-h11555b/listening-example-16.webp"
+  ],
+  "h11555b-q21": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-21.webp"
+  ],
+  "h11555b-q22": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-21.webp"
+  ],
+  "h11555b-q23": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-21.webp"
+  ],
+  "h11555b-q24": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-21.webp"
+  ],
+  "h11555b-q25": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-21.webp"
+  ],
+  "h11555b-q26": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-26.webp"
+  ],
+  "h11555b-q27": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-26.webp"
+  ],
+  "h11555b-q28": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-26.webp"
+  ],
+  "h11555b-q29": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-26.webp"
+  ],
+  "h11555b-q30": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-26.webp"
+  ],
+  "h11555b-q31": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-31.webp"
+  ],
+  "h11555b-q32": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-31.webp"
+  ],
+  "h11555b-q33": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-31.webp"
+  ],
+  "h11555b-q34": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-31.webp"
+  ],
+  "h11555b-q35": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-31.webp"
+  ],
+  "h11555b-q36": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-36.webp"
+  ],
+  "h11555b-q37": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-36.webp"
+  ],
+  "h11555b-q38": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-36.webp"
+  ],
+  "h11555b-q39": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-36.webp"
+  ],
+  "h11555b-q40": [
+    "/api/exam-media/hsk-1-h11555b/reading-example-36.webp"
+  ],
+  "h11555c-q01": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-1.webp"
+  ],
+  "h11555c-q02": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-1.webp"
+  ],
+  "h11555c-q03": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-1.webp"
+  ],
+  "h11555c-q04": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-1.webp"
+  ],
+  "h11555c-q05": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-1.webp"
+  ],
+  "h11555c-q06": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-6.webp"
+  ],
+  "h11555c-q07": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-6.webp"
+  ],
+  "h11555c-q08": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-6.webp"
+  ],
+  "h11555c-q09": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-6.webp"
+  ],
+  "h11555c-q10": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-6.webp"
+  ],
+  "h11555c-q11": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-11.webp"
+  ],
+  "h11555c-q12": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-11.webp"
+  ],
+  "h11555c-q13": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-11.webp"
+  ],
+  "h11555c-q14": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-11.webp"
+  ],
+  "h11555c-q15": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-11.webp"
+  ],
+  "h11555c-q16": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-16.webp"
+  ],
+  "h11555c-q17": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-16.webp"
+  ],
+  "h11555c-q18": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-16.webp"
+  ],
+  "h11555c-q19": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-16.webp"
+  ],
+  "h11555c-q20": [
+    "/api/exam-media/hsk-1-h11555c/listening-example-16.webp"
+  ],
+  "h11555c-q21": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-21.webp"
+  ],
+  "h11555c-q22": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-21.webp"
+  ],
+  "h11555c-q23": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-21.webp"
+  ],
+  "h11555c-q24": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-21.webp"
+  ],
+  "h11555c-q25": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-21.webp"
+  ],
+  "h11555c-q26": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-26.webp"
+  ],
+  "h11555c-q27": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-26.webp"
+  ],
+  "h11555c-q28": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-26.webp"
+  ],
+  "h11555c-q29": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-26.webp"
+  ],
+  "h11555c-q30": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-26.webp"
+  ],
+  "h11555c-q31": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-31.webp"
+  ],
+  "h11555c-q32": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-31.webp"
+  ],
+  "h11555c-q33": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-31.webp"
+  ],
+  "h11555c-q34": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-31.webp"
+  ],
+  "h11555c-q35": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-31.webp"
+  ],
+  "h11555c-q36": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-36.webp"
+  ],
+  "h11555c-q37": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-36.webp"
+  ],
+  "h11555c-q38": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-36.webp"
+  ],
+  "h11555c-q39": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-36.webp"
+  ],
+  "h11555c-q40": [
+    "/api/exam-media/hsk-1-h11555c/reading-example-36.webp"
+  ],
+  "h11224-q01": [
+    "/api/exam-media/hsk-1-h11224/listening-example-1.webp"
+  ],
+  "h11224-q02": [
+    "/api/exam-media/hsk-1-h11224/listening-example-1.webp"
+  ],
+  "h11224-q03": [
+    "/api/exam-media/hsk-1-h11224/listening-example-1.webp"
+  ],
+  "h11224-q04": [
+    "/api/exam-media/hsk-1-h11224/listening-example-1.webp"
+  ],
+  "h11224-q05": [
+    "/api/exam-media/hsk-1-h11224/listening-example-1.webp"
+  ],
+  "h11224-q06": [
+    "/api/exam-media/hsk-1-h11224/listening-example-6.webp"
+  ],
+  "h11224-q07": [
+    "/api/exam-media/hsk-1-h11224/listening-example-6.webp"
+  ],
+  "h11224-q08": [
+    "/api/exam-media/hsk-1-h11224/listening-example-6.webp"
+  ],
+  "h11224-q09": [
+    "/api/exam-media/hsk-1-h11224/listening-example-6.webp"
+  ],
+  "h11224-q10": [
+    "/api/exam-media/hsk-1-h11224/listening-example-6.webp"
+  ],
+  "h11224-q11": [
+    "/api/exam-media/hsk-1-h11224/listening-example-11.webp"
+  ],
+  "h11224-q12": [
+    "/api/exam-media/hsk-1-h11224/listening-example-11.webp"
+  ],
+  "h11224-q13": [
+    "/api/exam-media/hsk-1-h11224/listening-example-11.webp"
+  ],
+  "h11224-q14": [
+    "/api/exam-media/hsk-1-h11224/listening-example-11.webp"
+  ],
+  "h11224-q15": [
+    "/api/exam-media/hsk-1-h11224/listening-example-11.webp"
+  ],
+  "h11224-q16": [
+    "/api/exam-media/hsk-1-h11224/listening-example-16.webp"
+  ],
+  "h11224-q17": [
+    "/api/exam-media/hsk-1-h11224/listening-example-16.webp"
+  ],
+  "h11224-q18": [
+    "/api/exam-media/hsk-1-h11224/listening-example-16.webp"
+  ],
+  "h11224-q19": [
+    "/api/exam-media/hsk-1-h11224/listening-example-16.webp"
+  ],
+  "h11224-q20": [
+    "/api/exam-media/hsk-1-h11224/listening-example-16.webp"
+  ],
+  "h11224-q21": [
+    "/api/exam-media/hsk-1-h11224/reading-example-21.webp"
+  ],
+  "h11224-q22": [
+    "/api/exam-media/hsk-1-h11224/reading-example-21.webp"
+  ],
+  "h11224-q23": [
+    "/api/exam-media/hsk-1-h11224/reading-example-21.webp"
+  ],
+  "h11224-q24": [
+    "/api/exam-media/hsk-1-h11224/reading-example-21.webp"
+  ],
+  "h11224-q25": [
+    "/api/exam-media/hsk-1-h11224/reading-example-21.webp"
+  ],
+  "h11224-q26": [
+    "/api/exam-media/hsk-1-h11224/reading-example-26.webp"
+  ],
+  "h11224-q27": [
+    "/api/exam-media/hsk-1-h11224/reading-example-26.webp"
+  ],
+  "h11224-q28": [
+    "/api/exam-media/hsk-1-h11224/reading-example-26.webp"
+  ],
+  "h11224-q29": [
+    "/api/exam-media/hsk-1-h11224/reading-example-26.webp"
+  ],
+  "h11224-q30": [
+    "/api/exam-media/hsk-1-h11224/reading-example-26.webp"
+  ],
+  "h11224-q31": [
+    "/api/exam-media/hsk-1-h11224/reading-example-31.webp"
+  ],
+  "h11224-q32": [
+    "/api/exam-media/hsk-1-h11224/reading-example-31.webp"
+  ],
+  "h11224-q33": [
+    "/api/exam-media/hsk-1-h11224/reading-example-31.webp"
+  ],
+  "h11224-q34": [
+    "/api/exam-media/hsk-1-h11224/reading-example-31.webp"
+  ],
+  "h11224-q35": [
+    "/api/exam-media/hsk-1-h11224/reading-example-31.webp"
+  ],
+  "h11224-q36": [
+    "/api/exam-media/hsk-1-h11224/reading-example-36.webp"
+  ],
+  "h11224-q37": [
+    "/api/exam-media/hsk-1-h11224/reading-example-36.webp"
+  ],
+  "h11224-q38": [
+    "/api/exam-media/hsk-1-h11224/reading-example-36.webp"
+  ],
+  "h11224-q39": [
+    "/api/exam-media/hsk-1-h11224/reading-example-36.webp"
+  ],
+  "h11224-q40": [
+    "/api/exam-media/hsk-1-h11224/reading-example-36.webp"
+  ],
+  "h11225-q01": [
+    "/api/exam-media/hsk-1-h11225/listening-example-1.webp"
+  ],
+  "h11225-q02": [
+    "/api/exam-media/hsk-1-h11225/listening-example-1.webp"
+  ],
+  "h11225-q03": [
+    "/api/exam-media/hsk-1-h11225/listening-example-1.webp"
+  ],
+  "h11225-q04": [
+    "/api/exam-media/hsk-1-h11225/listening-example-1.webp"
+  ],
+  "h11225-q05": [
+    "/api/exam-media/hsk-1-h11225/listening-example-1.webp"
+  ],
+  "h11225-q06": [
+    "/api/exam-media/hsk-1-h11225/listening-example-6.webp"
+  ],
+  "h11225-q07": [
+    "/api/exam-media/hsk-1-h11225/listening-example-6.webp"
+  ],
+  "h11225-q08": [
+    "/api/exam-media/hsk-1-h11225/listening-example-6.webp"
+  ],
+  "h11225-q09": [
+    "/api/exam-media/hsk-1-h11225/listening-example-6.webp"
+  ],
+  "h11225-q10": [
+    "/api/exam-media/hsk-1-h11225/listening-example-6.webp"
+  ],
+  "h11225-q11": [
+    "/api/exam-media/hsk-1-h11225/listening-example-11.webp"
+  ],
+  "h11225-q12": [
+    "/api/exam-media/hsk-1-h11225/listening-example-11.webp"
+  ],
+  "h11225-q13": [
+    "/api/exam-media/hsk-1-h11225/listening-example-11.webp"
+  ],
+  "h11225-q14": [
+    "/api/exam-media/hsk-1-h11225/listening-example-11.webp"
+  ],
+  "h11225-q15": [
+    "/api/exam-media/hsk-1-h11225/listening-example-11.webp"
+  ],
+  "h11225-q16": [
+    "/api/exam-media/hsk-1-h11225/listening-example-16.webp"
+  ],
+  "h11225-q17": [
+    "/api/exam-media/hsk-1-h11225/listening-example-16.webp"
+  ],
+  "h11225-q18": [
+    "/api/exam-media/hsk-1-h11225/listening-example-16.webp"
+  ],
+  "h11225-q19": [
+    "/api/exam-media/hsk-1-h11225/listening-example-16.webp"
+  ],
+  "h11225-q20": [
+    "/api/exam-media/hsk-1-h11225/listening-example-16.webp"
+  ],
+  "h11225-q21": [
+    "/api/exam-media/hsk-1-h11225/reading-example-21.webp"
+  ],
+  "h11225-q22": [
+    "/api/exam-media/hsk-1-h11225/reading-example-21.webp"
+  ],
+  "h11225-q23": [
+    "/api/exam-media/hsk-1-h11225/reading-example-21.webp"
+  ],
+  "h11225-q24": [
+    "/api/exam-media/hsk-1-h11225/reading-example-21.webp"
+  ],
+  "h11225-q25": [
+    "/api/exam-media/hsk-1-h11225/reading-example-21.webp"
+  ],
+  "h11225-q26": [
+    "/api/exam-media/hsk-1-h11225/reading-example-26.webp"
+  ],
+  "h11225-q27": [
+    "/api/exam-media/hsk-1-h11225/reading-example-26.webp"
+  ],
+  "h11225-q28": [
+    "/api/exam-media/hsk-1-h11225/reading-example-26.webp"
+  ],
+  "h11225-q29": [
+    "/api/exam-media/hsk-1-h11225/reading-example-26.webp"
+  ],
+  "h11225-q30": [
+    "/api/exam-media/hsk-1-h11225/reading-example-26.webp"
+  ],
+  "h11225-q31": [
+    "/api/exam-media/hsk-1-h11225/reading-example-31.webp"
+  ],
+  "h11225-q32": [
+    "/api/exam-media/hsk-1-h11225/reading-example-31.webp"
+  ],
+  "h11225-q33": [
+    "/api/exam-media/hsk-1-h11225/reading-example-31.webp"
+  ],
+  "h11225-q34": [
+    "/api/exam-media/hsk-1-h11225/reading-example-31.webp"
+  ],
+  "h11225-q35": [
+    "/api/exam-media/hsk-1-h11225/reading-example-31.webp"
+  ],
+  "h11225-q36": [
+    "/api/exam-media/hsk-1-h11225/reading-example-36.webp"
+  ],
+  "h11225-q37": [
+    "/api/exam-media/hsk-1-h11225/reading-example-36.webp"
+  ],
+  "h11225-q38": [
+    "/api/exam-media/hsk-1-h11225/reading-example-36.webp"
+  ],
+  "h11225-q39": [
+    "/api/exam-media/hsk-1-h11225/reading-example-36.webp"
+  ],
+  "h11225-q40": [
+    "/api/exam-media/hsk-1-h11225/reading-example-36.webp"
+  ],
+  "h11226-q01": [
+    "/api/exam-media/hsk-1-h11226/listening-example-1.webp"
+  ],
+  "h11226-q02": [
+    "/api/exam-media/hsk-1-h11226/listening-example-1.webp"
+  ],
+  "h11226-q03": [
+    "/api/exam-media/hsk-1-h11226/listening-example-1.webp"
+  ],
+  "h11226-q04": [
+    "/api/exam-media/hsk-1-h11226/listening-example-1.webp"
+  ],
+  "h11226-q05": [
+    "/api/exam-media/hsk-1-h11226/listening-example-1.webp"
+  ],
+  "h11226-q06": [
+    "/api/exam-media/hsk-1-h11226/listening-example-6.webp"
+  ],
+  "h11226-q07": [
+    "/api/exam-media/hsk-1-h11226/listening-example-6.webp"
+  ],
+  "h11226-q08": [
+    "/api/exam-media/hsk-1-h11226/listening-example-6.webp"
+  ],
+  "h11226-q09": [
+    "/api/exam-media/hsk-1-h11226/listening-example-6.webp"
+  ],
+  "h11226-q10": [
+    "/api/exam-media/hsk-1-h11226/listening-example-6.webp"
+  ],
+  "h11226-q11": [
+    "/api/exam-media/hsk-1-h11226/listening-example-11.webp"
+  ],
+  "h11226-q12": [
+    "/api/exam-media/hsk-1-h11226/listening-example-11.webp"
+  ],
+  "h11226-q13": [
+    "/api/exam-media/hsk-1-h11226/listening-example-11.webp"
+  ],
+  "h11226-q14": [
+    "/api/exam-media/hsk-1-h11226/listening-example-11.webp"
+  ],
+  "h11226-q15": [
+    "/api/exam-media/hsk-1-h11226/listening-example-11.webp"
+  ],
+  "h11226-q16": [
+    "/api/exam-media/hsk-1-h11226/listening-example-16.webp"
+  ],
+  "h11226-q17": [
+    "/api/exam-media/hsk-1-h11226/listening-example-16.webp"
+  ],
+  "h11226-q18": [
+    "/api/exam-media/hsk-1-h11226/listening-example-16.webp"
+  ],
+  "h11226-q19": [
+    "/api/exam-media/hsk-1-h11226/listening-example-16.webp"
+  ],
+  "h11226-q20": [
+    "/api/exam-media/hsk-1-h11226/listening-example-16.webp"
+  ],
+  "h11226-q21": [
+    "/api/exam-media/hsk-1-h11226/reading-example-21.webp"
+  ],
+  "h11226-q22": [
+    "/api/exam-media/hsk-1-h11226/reading-example-21.webp"
+  ],
+  "h11226-q23": [
+    "/api/exam-media/hsk-1-h11226/reading-example-21.webp"
+  ],
+  "h11226-q24": [
+    "/api/exam-media/hsk-1-h11226/reading-example-21.webp"
+  ],
+  "h11226-q25": [
+    "/api/exam-media/hsk-1-h11226/reading-example-21.webp"
+  ],
+  "h11226-q26": [
+    "/api/exam-media/hsk-1-h11226/reading-example-26.webp"
+  ],
+  "h11226-q27": [
+    "/api/exam-media/hsk-1-h11226/reading-example-26.webp"
+  ],
+  "h11226-q28": [
+    "/api/exam-media/hsk-1-h11226/reading-example-26.webp"
+  ],
+  "h11226-q29": [
+    "/api/exam-media/hsk-1-h11226/reading-example-26.webp"
+  ],
+  "h11226-q30": [
+    "/api/exam-media/hsk-1-h11226/reading-example-26.webp"
+  ],
+  "h11226-q31": [
+    "/api/exam-media/hsk-1-h11226/reading-example-31.webp"
+  ],
+  "h11226-q32": [
+    "/api/exam-media/hsk-1-h11226/reading-example-31.webp"
+  ],
+  "h11226-q33": [
+    "/api/exam-media/hsk-1-h11226/reading-example-31.webp"
+  ],
+  "h11226-q34": [
+    "/api/exam-media/hsk-1-h11226/reading-example-31.webp"
+  ],
+  "h11226-q35": [
+    "/api/exam-media/hsk-1-h11226/reading-example-31.webp"
+  ],
+  "h11226-q36": [
+    "/api/exam-media/hsk-1-h11226/reading-example-36.webp"
+  ],
+  "h11226-q37": [
+    "/api/exam-media/hsk-1-h11226/reading-example-36.webp"
+  ],
+  "h11226-q38": [
+    "/api/exam-media/hsk-1-h11226/reading-example-36.webp"
+  ],
+  "h11226-q39": [
+    "/api/exam-media/hsk-1-h11226/reading-example-36.webp"
+  ],
+  "h11226-q40": [
+    "/api/exam-media/hsk-1-h11226/reading-example-36.webp"
+  ],
+  "h11333-q01": [
+    "/api/exam-media/hsk-1-h11333/listening-example-1.webp"
+  ],
+  "h11333-q02": [
+    "/api/exam-media/hsk-1-h11333/listening-example-1.webp"
+  ],
+  "h11333-q03": [
+    "/api/exam-media/hsk-1-h11333/listening-example-1.webp"
+  ],
+  "h11333-q04": [
+    "/api/exam-media/hsk-1-h11333/listening-example-1.webp"
+  ],
+  "h11333-q05": [
+    "/api/exam-media/hsk-1-h11333/listening-example-1.webp"
+  ],
+  "h11333-q06": [
+    "/api/exam-media/hsk-1-h11333/listening-example-6.webp"
+  ],
+  "h11333-q07": [
+    "/api/exam-media/hsk-1-h11333/listening-example-6.webp"
+  ],
+  "h11333-q08": [
+    "/api/exam-media/hsk-1-h11333/listening-example-6.webp"
+  ],
+  "h11333-q09": [
+    "/api/exam-media/hsk-1-h11333/listening-example-6.webp"
+  ],
+  "h11333-q10": [
+    "/api/exam-media/hsk-1-h11333/listening-example-6.webp"
+  ],
+  "h11333-q11": [
+    "/api/exam-media/hsk-1-h11333/listening-example-11.webp"
+  ],
+  "h11333-q12": [
+    "/api/exam-media/hsk-1-h11333/listening-example-11.webp"
+  ],
+  "h11333-q13": [
+    "/api/exam-media/hsk-1-h11333/listening-example-11.webp"
+  ],
+  "h11333-q14": [
+    "/api/exam-media/hsk-1-h11333/listening-example-11.webp"
+  ],
+  "h11333-q15": [
+    "/api/exam-media/hsk-1-h11333/listening-example-11.webp"
+  ],
+  "h11333-q16": [
+    "/api/exam-media/hsk-1-h11333/listening-example-16.webp"
+  ],
+  "h11333-q17": [
+    "/api/exam-media/hsk-1-h11333/listening-example-16.webp"
+  ],
+  "h11333-q18": [
+    "/api/exam-media/hsk-1-h11333/listening-example-16.webp"
+  ],
+  "h11333-q19": [
+    "/api/exam-media/hsk-1-h11333/listening-example-16.webp"
+  ],
+  "h11333-q20": [
+    "/api/exam-media/hsk-1-h11333/listening-example-16.webp"
+  ],
+  "h11333-q21": [
+    "/api/exam-media/hsk-1-h11333/reading-example-21.webp"
+  ],
+  "h11333-q22": [
+    "/api/exam-media/hsk-1-h11333/reading-example-21.webp"
+  ],
+  "h11333-q23": [
+    "/api/exam-media/hsk-1-h11333/reading-example-21.webp"
+  ],
+  "h11333-q24": [
+    "/api/exam-media/hsk-1-h11333/reading-example-21.webp"
+  ],
+  "h11333-q25": [
+    "/api/exam-media/hsk-1-h11333/reading-example-21.webp"
+  ],
+  "h11333-q26": [
+    "/api/exam-media/hsk-1-h11333/reading-example-26.webp"
+  ],
+  "h11333-q27": [
+    "/api/exam-media/hsk-1-h11333/reading-example-26.webp"
+  ],
+  "h11333-q28": [
+    "/api/exam-media/hsk-1-h11333/reading-example-26.webp"
+  ],
+  "h11333-q29": [
+    "/api/exam-media/hsk-1-h11333/reading-example-26.webp"
+  ],
+  "h11333-q30": [
+    "/api/exam-media/hsk-1-h11333/reading-example-26.webp"
+  ],
+  "h11333-q31": [
+    "/api/exam-media/hsk-1-h11333/reading-example-31.webp"
+  ],
+  "h11333-q32": [
+    "/api/exam-media/hsk-1-h11333/reading-example-31.webp"
+  ],
+  "h11333-q33": [
+    "/api/exam-media/hsk-1-h11333/reading-example-31.webp"
+  ],
+  "h11333-q34": [
+    "/api/exam-media/hsk-1-h11333/reading-example-31.webp"
+  ],
+  "h11333-q35": [
+    "/api/exam-media/hsk-1-h11333/reading-example-31.webp"
+  ],
+  "h11333-q36": [
+    "/api/exam-media/hsk-1-h11333/reading-example-36.webp"
+  ],
+  "h11333-q37": [
+    "/api/exam-media/hsk-1-h11333/reading-example-36.webp"
+  ],
+  "h11333-q38": [
+    "/api/exam-media/hsk-1-h11333/reading-example-36.webp"
+  ],
+  "h11333-q39": [
+    "/api/exam-media/hsk-1-h11333/reading-example-36.webp"
+  ],
+  "h11333-q40": [
+    "/api/exam-media/hsk-1-h11333/reading-example-36.webp"
+  ],
+  "h11555d-q01": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-1.webp"
+  ],
+  "h11555d-q02": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-1.webp"
+  ],
+  "h11555d-q03": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-1.webp"
+  ],
+  "h11555d-q04": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-1.webp"
+  ],
+  "h11555d-q05": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-1.webp"
+  ],
+  "h11555d-q06": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-6.webp"
+  ],
+  "h11555d-q07": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-6.webp"
+  ],
+  "h11555d-q08": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-6.webp"
+  ],
+  "h11555d-q09": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-6.webp"
+  ],
+  "h11555d-q10": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-6.webp"
+  ],
+  "h11555d-q11": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-11.webp"
+  ],
+  "h11555d-q12": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-11.webp"
+  ],
+  "h11555d-q13": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-11.webp"
+  ],
+  "h11555d-q14": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-11.webp"
+  ],
+  "h11555d-q15": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-11.webp"
+  ],
+  "h11555d-q16": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-16.webp"
+  ],
+  "h11555d-q17": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-16.webp"
+  ],
+  "h11555d-q18": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-16.webp"
+  ],
+  "h11555d-q19": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-16.webp"
+  ],
+  "h11555d-q20": [
+    "/api/exam-media/hsk-1-h11555d/listening-example-16.webp"
+  ],
+  "h11555d-q21": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-21.webp"
+  ],
+  "h11555d-q22": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-21.webp"
+  ],
+  "h11555d-q23": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-21.webp"
+  ],
+  "h11555d-q24": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-21.webp"
+  ],
+  "h11555d-q25": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-21.webp"
+  ],
+  "h11555d-q26": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-26.webp"
+  ],
+  "h11555d-q27": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-26.webp"
+  ],
+  "h11555d-q28": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-26.webp"
+  ],
+  "h11555d-q29": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-26.webp"
+  ],
+  "h11555d-q30": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-26.webp"
+  ],
+  "h11555d-q31": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-31.webp"
+  ],
+  "h11555d-q32": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-31.webp"
+  ],
+  "h11555d-q33": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-31.webp"
+  ],
+  "h11555d-q34": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-31.webp"
+  ],
+  "h11555d-q35": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-31.webp"
+  ],
+  "h11555d-q36": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-36.webp"
+  ],
+  "h11555d-q37": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-36.webp"
+  ],
+  "h11555d-q38": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-36.webp"
+  ],
+  "h11555d-q39": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-36.webp"
+  ],
+  "h11555d-q40": [
+    "/api/exam-media/hsk-1-h11555d/reading-example-36.webp"
+  ]
+}

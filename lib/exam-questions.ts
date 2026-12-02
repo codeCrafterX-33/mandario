@@ -1,3 +1,5 @@
+import { nativeHsk2ListeningChoices } from "@/lib/hsk2-native-listening-choices";
+import { focusedQuestionMedia } from "@/lib/hsk-question-media";
 import { h21004ReadingPresentation } from "@/lib/h21004-reading";
 import { h21004ListeningOptions } from "@/lib/h21004-listening-options";
 import { parseQuestionPresentation, type QuestionPresentation } from "@/lib/hsk-paper";
@@ -75,14 +77,29 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
       question.optionF ?? "",
     ];
     const correctOption = storedOptions[answerIndexes[question.correctAnswer]];
-    const options = storedOptions.filter((option) => option.trim().length > 0);
+    let options = storedOptions.filter((option) => option.trim().length > 0);
     const correctAnswer = options.indexOf(correctOption);
 
     if (correctAnswer === -1) {
       throw new Error(`Question ${question.id} has an empty correct answer.`);
     }
 
-    let presentation = parseQuestionPresentation(question.presentation);
+    const originalPresentation = parseQuestionPresentation(question.presentation);
+    let presentation = focusedQuestionMedia(question.id, originalPresentation);
+    const textChoices = nativeHsk2ListeningChoices(question.id, question.questionText, options, originalPresentation);
+    if (textChoices && presentation) {
+      options = textChoices.options;
+      const { imageUrl: _rowImage, imageUrls: _rowImages, optionImages: _optionImages, ...rest } = presentation;
+      presentation = { ...rest, optionPinyin: textChoices.pinyin };
+    }
+    // Legacy HSK 3 matching banks were imported with an extra letter. Only
+    // trim placeholder letter choices when the audited presentation specifies
+    // the source bank size and the correct-answer position remains unchanged.
+    const choiceCount = presentation?.choiceCount;
+    if (choiceCount && choiceCount < options.length && correctAnswer < choiceCount &&
+        options.every((option, i) => option === String.fromCharCode(65 + i))) {
+      options = options.slice(0, choiceCount);
+    }
     const sourceNumber = /^h21004-q(2[1-9]|3[0-5])$/.exec(question.id);
     const nativeOptions = sourceNumber ? h21004ListeningOptions[Number(sourceNumber[1])] : undefined;
     // Enrich old immutable snapshots as well as newly read rows, without changing answer indices.

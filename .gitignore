@@ -13,3 +13,6 @@ coverage
 
 # Local scratch files and audit renders
 /tmp/
+
+# Python import-tool caches
+__pycache__/

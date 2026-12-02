@@ -1,3 +1,4 @@
+import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
 import type { SectionBreakdown } from "@/lib/exam-scoring";
 
 type ResultsSummaryProps = {
@@ -28,14 +29,15 @@ export function ResultsSummary({
   practicePoints = null,
 }: ResultsSummaryProps) {
   return (
-    <section className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm sm:p-8">
+    <GlowingExamCard variant="paper">
+    <section className="rounded-3xl p-6 sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="text-xs font-bold uppercase tracking-widest text-zinc-500">
             {reviewCount ? "Objective Score" : listeningReadingPractice ? "Listening + Reading Practice Score" : "Overall Score"}
           </p>
           <div className="mt-2 flex items-baseline gap-3">
-            <span className="text-5xl font-black text-ink">{listeningReadingPractice && practicePoints !== null ? `${practicePoints.toFixed(0)} / 200` : `${percentage.toFixed(0)}%`}</span>
+            <span translate="no" className="notranslate tabular-nums text-5xl font-black text-ink">{listeningReadingPractice && practicePoints !== null ? `${practicePoints.toFixed(0)} / 200` : `${percentage.toFixed(0)}%`}</span>
             {reviewCount ? <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">Writing for self-review</span> : <span
               className={`rounded-full px-3 py-1 text-xs font-bold ${
                 isPassed
@@ -51,21 +53,21 @@ export function ResultsSummary({
         <div className="flex flex-wrap gap-6 text-sm font-semibold">
           <div>
             <p className="text-xs text-zinc-500">Total</p>
-            <p className="text-lg font-black text-ink">{totalQuestions}</p>
+            <p translate="no" className="notranslate tabular-nums text-lg font-black text-ink">{totalQuestions}</p>
           </div>
-          {reviewCount ? <div><p className="text-xs text-zinc-500">Scored questions</p><p className="text-lg font-black text-ink">{objectiveCount}</p></div> : null}
-          {reviewCount ? <div><p className="text-xs text-amber-700">Writing review</p><p className="text-lg font-black text-amber-800">{reviewCount}</p></div> : null}
+          {reviewCount ? <div><p className="text-xs text-zinc-500">Scored questions</p><p translate="no" className="notranslate tabular-nums text-lg font-black text-ink">{objectiveCount}</p></div> : null}
+          {reviewCount ? <div><p className="text-xs text-amber-700">Writing review</p><p translate="no" className="notranslate tabular-nums text-lg font-black text-amber-800">{reviewCount}</p></div> : null}
           <div>
             <p className="text-xs text-jade-600">Correct</p>
-            <p className="text-lg font-black text-jade-700">{correctCount}</p>
+            <p translate="no" className="notranslate tabular-nums text-lg font-black text-jade-700">{correctCount}</p>
           </div>
           <div>
             <p className="text-xs text-vermilion-600">Incorrect</p>
-            <p className="text-lg font-black text-vermilion-700">{incorrectCount}</p>
+            <p translate="no" className="notranslate tabular-nums text-lg font-black text-vermilion-700">{incorrectCount}</p>
           </div>
           <div>
             <p className="text-xs text-zinc-500">Unanswered</p>
-            <p className="text-lg font-black text-zinc-700">{unansweredCount}</p>
+            <p translate="no" className="notranslate tabular-nums text-lg font-black text-zinc-700">{unansweredCount}</p>
           </div>
         </div>
       </div>
@@ -82,13 +84,14 @@ export function ResultsSummary({
                 key={section.section}
               >
                 <p className="text-xs font-bold text-vermilion-700">{section.section}</p>
-                <p className="mt-1 text-2xl font-black text-ink">{section.reviewCount === section.total ? "Self-review" : listeningReadingPractice ? `${section.percentage} / 100` : `${section.percentage}%`}</p>
-                <p className="mt-1 text-xs text-zinc-600">{section.reviewCount === section.total ? `${section.total} written responses` : `${section.correct} / ${section.total - (section.reviewCount ?? 0)} correct`}</p>
+                <p translate="no" className="notranslate tabular-nums mt-1 text-2xl font-black text-ink">{section.reviewCount === section.total ? "Self-review" : listeningReadingPractice ? `${section.percentage} / 100` : `${section.percentage}%`}</p>
+                <p translate="no" className="notranslate tabular-nums mt-1 text-xs text-zinc-600">{section.reviewCount === section.total ? `${section.total} written responses` : `${section.correct} / ${section.total - (section.reviewCount ?? 0)} correct`}</p>
               </div>
             ))}
           </div>
         </div>
       ) : null}
     </section>
+    </GlowingExamCard>
   );
 }

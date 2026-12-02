@@ -1,9 +1,10 @@
 import { auth } from "@clerk/nextjs/server";
 import { open, stat } from "node:fs/promises";
+import { examCloudMediaUrl } from "@/lib/exam-cloud-media";
 import { resolveExamMedia } from "@/lib/exam-media";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
-import { getPaperPhase, snapshotPaperConfig } from "@/lib/hsk-paper";
+import { snapshotPaperConfig } from "@/lib/hsk-paper";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -20,9 +21,20 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
     orderBy: [{ createdAt: "desc" }, { id: "desc" }], select: { status: true, startedAt: true, questionSnapshot: true } });
   const paper = attempt ? snapshotPaperConfig(attempt.questionSnapshot) : null;
   // Listening audio can be prepared before the timed attempt begins.
-  // Question images remain protected by the attempt and section checks.
+  // Question images remain protected by the learner access and attempt checks.
   if ((!paper || !attempt) && file !== "listening.mp3") return new Response("Start the exam first", { status: 403 });
-  if (asset.isReading && paper && attempt && attempt.status === "IN_PROGRESS" && ["LISTENING", "TRANSFER"].includes(getPaperPhase(paper, attempt.startedAt.getTime()).phase)) return new Response("Reading has not started", { status: 403 });
+  const cloudUrl = examCloudMediaUrl(slug, file);
+  if (cloudUrl) {
+    try {
+      const upstream = await fetch(cloudUrl, { signal: AbortSignal.timeout(20000) });
+      if (!upstream.ok) return new Response("Exam media unavailable", { status: 502 });
+      return new Response(upstream.body, { headers: {
+        "Content-Type": "image/webp", "Cache-Control": "private, max-age=3600",
+        "X-Content-Type-Options": "nosniff",
+        ...(upstream.headers.get("content-length") ? { "Content-Length": upstream.headers.get("content-length")! } : {}),
+      } });
+    } catch { return new Response("Exam media unavailable", { status: 502 }); }
+  }
   const filename = asset.filename;
   const info = await stat(filename).catch(() => null);
   if (!info) return new Response("Not found", { status: 404 });

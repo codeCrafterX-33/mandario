@@ -197,3 +197,12 @@
   transform: rotate(-7deg);
 }
 @media(max-width:700px){.hsk-level-page .exam-deck-paper{padding:20px 20px 18px 37px;min-height:190px}.hsk-level-page .exam-deck-paper .exam-deck-foot{flex-wrap:wrap}.hsk-level-page .exam-deck-paper-seal{right:19px;top:78px}}
+
+.exam-deck-progress {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  color: #375b40;
+  font-size: 13px;
+  font-weight: 700;
+}

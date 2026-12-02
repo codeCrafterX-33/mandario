@@ -44,10 +44,14 @@ test("Every added HSK 2 paper has 60 source-mapped questions, its audited key, p
       assert.equal(question.correctAnswer, expected, `${code} question ${index + 1}`);
       selectedAnswers[question.id] = expected;
       const imageUrls = question.presentation?.imageUrls;
-      assert.ok(imageUrls?.length, `${code} question ${index + 1} source pages`);
-      for (const imageUrl of imageUrls) {
-        assert.match(imageUrl, /\/(?:listening|reading)-page-\d+\.webp$/);
-        assert.equal(imageUrl.includes("/reading-page-"), question.section === "READING", `${code} question ${index + 1} media phase`);
+      if (index >= 20 && index < 35) {
+        assert.equal(imageUrls, undefined, `${code} question ${index + 1}: native text choices, no scan`);
+        assert.equal(question.presentation?.optionPinyin?.length, 3);
+        assert.ok(question.options.every(option => !option.startsWith("Choice ")));
+      } else assert.ok(imageUrls?.length, `${code} question ${index + 1} source pages`);
+      for (const imageUrl of imageUrls ?? []) {
+        assert.match(imageUrl, /\/(?:listening|reading)-question-\d+-\d+\.webp$/);
+        assert.equal(imageUrl.includes("/reading-"), question.section === "READING", `${code} question ${index + 1} media phase`);
         mediaUrls.add(imageUrl);
       }
     }
@@ -57,7 +61,7 @@ test("Every added HSK 2 paper has 60 source-mapped questions, its audited key, p
       const media = resolveExamMedia(paper.slug, url.split("/").pop()!);
       assert.ok(media, `${code} registered page image ${url}`);
       assert.ok(statSync(media.filename).size > 0, `${code} page image exists`);
-      assert.equal(media.isReading, url.includes("/reading-page-"), `${code} page access phase`);
+      assert.equal(media.isReading, url.includes("/reading-"), `${code} page access phase`);
     }
     const audio = resolveExamMedia(paper.slug, "listening.mp3");
     assert.ok(audio);

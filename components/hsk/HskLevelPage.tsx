@@ -3,7 +3,9 @@ import { ExamType } from "@/generated/prisma/enums";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { prismadb } from "@/lib/prismadb";
-import { isDatabaseConfigured } from "@/lib/env-flags";
+import { auth } from "@clerk/nextjs/server";
+import { getExamCardProgress } from "@/lib/exam-card-progress";
+import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { previewCategories } from "@/lib/preview-data";
 import type { HskExamSummary } from "./HskNovuExperience";
 import { HskStudyScene } from "./HskStudyScene";
@@ -23,9 +25,20 @@ export async function HskLevelPage({ level }: { level: number }) {
       })
     : previewCategories.flatMap<HskExamSummary & { examType: ExamType }>(category => category.exams.map(exam => ({ id: exam.id, title: exam.title, slug: exam.slug, price: exam.price, duration: exam.duration, questionCount: exam.questionCount, hskLevel: exam.hskLevel, subjects: exam.subjects, examType: exam.examType }))).filter(exam => exam.hskLevel === level);
 
+  const userId = isClerkConfigured() ? (await auth()).userId : null;
+  const attempts = userId && isDatabaseConfigured() ? await prismadb.examAttempt.findMany({
+    where: { userId, examId: { in: exams.map(exam => exam.id) } },
+    orderBy: [{ createdAt: "desc" }, { id: "desc" }],
+    select: { id: true, examId: true, status: true, score: true, expiresAt: true },
+  }) : [];
+  const now = new Date();
+  const cards = exams.map(exam => ({ ...exam, price: Number(exam.price),
+    progress: getExamCardProgress(attempts.filter(attempt => attempt.examId === exam.id), now),
+  }));
+
   const hasStudyScene = level >= 1 && level <= 4;
-  const fullExams = exams.filter(exam => exam.examType === ExamType.HSK_MOCK);
-  const quizzes = exams.filter(exam => exam.examType !== ExamType.HSK_MOCK);
+  const fullExams = cards.filter(exam => exam.examType === ExamType.HSK_MOCK);
+  const quizzes = cards.filter(exam => exam.examType !== ExamType.HSK_MOCK);
 
   return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}`}>
     {!hasStudyScene ? <Link className="hsk-level-back" href="/hsk-exams#partners"><ArrowLeft size={16} /> All HSK levels</Link> : null}

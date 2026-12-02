@@ -1,3 +1,4 @@
+import "@/components/results/results-page.css";
 import { snapshotPaperConfig } from "@/lib/hsk-paper";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
@@ -8,6 +9,7 @@ import { ReviewPanel } from "@/components/results/ReviewPanel";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { storedQuestionSelect } from "@/lib/exam-questions";
+import { answerReviewFor } from "@/lib/hsk-answer-review";
 import { scoreExamAttempt } from "@/lib/exam-scoring";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
@@ -77,7 +79,7 @@ export default async function ExamResultsPage({
     : undefined;
 
   return (
-    <main className="min-h-screen bg-paper px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+    <main className="results-page min-h-screen px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <Link className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700" href="/hsk-exams">
           ← Back to HSK Exams
@@ -111,7 +113,7 @@ export default async function ExamResultsPage({
 
         <Link className="mt-8 inline-flex rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${attempt.exam.slug}/start`}>Retake Exam</Link>
 
-        <ReviewPanel initialQuestionId={initialQuestionId} questions={review.questions} />
+        <ReviewPanel initialQuestionId={initialQuestionId} questions={review.questions} answerReviews={Object.fromEntries(review.questions.flatMap(q => { const content = answerReviewFor(q); return content ? [[q.databaseId, content]] : []; }))} />
       </div>
     </main>
   );

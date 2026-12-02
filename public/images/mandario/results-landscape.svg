@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#eee8dc"/><stop offset="1" stop-color="#faf7f2"/></linearGradient>
+    <linearGradient id="mist" x2="0" y2="1080" gradientUnits="userSpaceOnUse"><stop offset=".25" stop-color="#faf7f2" stop-opacity="0"/><stop offset="1" stop-color="#faf7f2"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1920v1080H0z"/>
+  <circle cx="1570" cy="210" r="94" fill="#c46d54" opacity=".22"/>
+  <path d="M0 520 130 460 250 490 420 340 510 390 670 260 800 430 950 390 1130 540 1280 430 1430 485 1610 360 1770 430 1920 370V1080H0Z" fill="#afbeb2" opacity=".45"/>
+  <path d="M0 670 140 580 320 650 530 490 640 550 760 470 950 640 1120 590 1310 690 1470 570 1620 650 1800 510 1920 580V1080H0Z" fill="#769786" opacity=".28"/>
+  <path d="M0 790Q260 640 510 790T1040 800 1520 760 1920 800V1080H0Z" fill="#315f50" opacity=".16"/>
+  <path d="M0 890Q410 820 720 900T1400 890 1920 920" stroke="#557d6c" opacity=".18" stroke-width="2"/>
+  <path d="M0 930Q410 860 720 940T1400 930 1920 960" stroke="#557d6c" opacity=".12"/>
+  <path fill="url(#mist)" d="M0 0h1920v1080H0z"/>
+</svg>

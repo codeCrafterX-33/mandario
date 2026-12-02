@@ -9,6 +9,7 @@ import { HskLevelCard3D, type HskLevelCardData } from "./HskLevelCard3D";
 import "./hsk-novu.css";
 
 export type HskExamSummary = {
+  progress?: import("@/lib/exam-card-progress").ExamCardProgress;
   id: string;
   title: string;
   slug: string;
