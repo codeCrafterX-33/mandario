@@ -1,3 +1,4 @@
+import { hsk2NativePresentation } from "@/lib/hsk2-native-presentation";
 import { nativeHsk2ListeningChoices } from "@/lib/hsk2-native-listening-choices";
 import { focusedQuestionMedia } from "@/lib/hsk-question-media";
 import { h21004ReadingPresentation } from "@/lib/h21004-reading";
@@ -118,7 +119,7 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
       }
     }
 
-    return {
+    return hsk2NativePresentation({
       id: index + 1,
       databaseId: question.id,
       section: question.section,
@@ -130,6 +131,6 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
       correctAnswer,
       explanation: question.explanation,
       presentation,
-    };
+    });
   });
 }

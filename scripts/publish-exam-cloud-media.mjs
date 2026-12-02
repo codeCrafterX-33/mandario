@@ -10,14 +10,18 @@ const checkpointFile = 'tmp/exam-publish/cloud-upload-checkpoint.json';
 const uploaded = existsSync(checkpointFile) ? JSON.parse(readFileSync(checkpointFile, 'utf8')) : {};
 const files = new Map();
 const urls = new Map();
-for (const level of [1,2,3,4]) for (const kind of ['media','examples']) {
+const existingManifest = existsSync('content/exam-cloud-media.json') ? JSON.parse(readFileSync('content/exam-cloud-media.json','utf8')) : {};
+const requestedUrls = process.argv.includes('--native-choices')
+  ? JSON.parse(readFileSync('tmp/hsk2-native-picture-assets.json','utf8')) : [];
+if (!process.argv.includes('--native-choices')) for (const level of [1,2,3,4]) for (const kind of ['media','examples']) {
   const index = JSON.parse(readFileSync(`content/hsk${level}-question-${kind}.json`, 'utf8'));
-  for (const entry of Object.values(index)) for (const url of (Array.isArray(entry) ? entry : entry.images)) {
-    const [slug, filename] = url.split('/').slice(-2);
-    const file = `storage/exams/${slug.replace(/^hsk-[1-6]-/, '')}/${filename}`;
-    const hash = createHash('sha256').update(readFileSync(file)).digest('hex');
-    files.set(hash, file); urls.set(url, hash);
-  }
+  for (const entry of Object.values(index)) requestedUrls.push(...(Array.isArray(entry) ? entry : entry.images));
+}
+for (const url of requestedUrls) {
+  const [slug, filename] = url.split('/').slice(-2);
+  const file = `storage/exams/${slug.replace(/^hsk-[1-6]-/, '')}/${filename}`;
+  const hash = createHash('sha256').update(readFileSync(file)).digest('hex');
+  files.set(hash,file); urls.set(url,hash);
 }
 console.log(JSON.stringify({references:urls.size, uniqueFiles:files.size, alreadyUploaded:Object.keys(uploaded).length}));
 const queue = [...files].filter(([hash]) => !uploaded[hash]);
@@ -51,6 +55,6 @@ async function worker() {
 }
 await Promise.all(Array.from({length:8},worker));
 if(failed)throw new Error(`${failed} uploads failed; rerun to resume`);
-const assets=Object.fromEntries([...urls].map(([url,hash])=>[url,uploaded[hash]]));
+const assets={...existingManifest,...Object.fromEntries([...urls].map(([url,hash])=>[url,uploaded[hash]]))};
 writeFileSync('content/exam-cloud-media.json',JSON.stringify(assets,null,2)+'\n');
 console.log(JSON.stringify({complete:true, references:urls.size, uniqueAssets:Object.keys(uploaded).length}));

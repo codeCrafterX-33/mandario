@@ -1,3 +1,4 @@
+import { mediaIsPublished } from "./exam-media-availability";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync, statSync } from "node:fs";
@@ -48,6 +49,13 @@ test("Every added HSK 2 paper has 60 source-mapped questions, its audited key, p
         assert.equal(imageUrls, undefined, `${code} question ${index + 1}: native text choices, no scan`);
         assert.equal(question.presentation?.optionPinyin?.length, 3);
         assert.ok(question.options.every(option => !option.startsWith("Choice ")));
+      } else if (index >= 40) {
+        assert.ok(question.presentation?.body?.length, `${code} question ${index + 1}: native reading text`);
+        assert.equal(imageUrls, undefined);
+      } else if ((index >= 10 && index < 20) || (index >= 35 && index < 40)) {
+        assert.equal(question.presentation?.optionImages?.length, question.options.length);
+        assert.equal(imageUrls, undefined);
+        question.presentation?.optionImages?.forEach(url => mediaUrls.add(url));
       } else assert.ok(imageUrls?.length, `${code} question ${index + 1} source pages`);
       for (const imageUrl of imageUrls ?? []) {
         assert.match(imageUrl, /\/(?:listening|reading)-question-\d+-\d+\.webp$/);
@@ -60,7 +68,7 @@ test("Every added HSK 2 paper has 60 source-mapped questions, its audited key, p
     for (const url of mediaUrls) {
       const media = resolveExamMedia(paper.slug, url.split("/").pop()!);
       assert.ok(media, `${code} registered page image ${url}`);
-      assert.ok(statSync(media.filename).size > 0, `${code} page image exists`);
+      assert.ok(mediaIsPublished(url, media.filename), `${code} image published`);
       assert.equal(media.isReading, url.includes("/reading-"), `${code} page access phase`);
     }
     const audio = resolveExamMedia(paper.slug, "listening.mp3");
