@@ -168,6 +168,7 @@ function HeaderView({
     { href: isHome ? "#home" : "/", label: "Home", icon: Home },
     ...(isHome ? [{ href: "#craft", label: "Curriculum", icon: BookOpen }, { href: "#guild", label: "HSK Pathway", icon: GraduationCap }] : []),
     { href: "/hsk-exams", label: "HSK Exams", icon: ClipboardList },
+    { href: "/learn", label: "Learn Chinese", icon: BookOpen },
     { href: "/quizzes", label: "Quizzes", icon: ListChecks },
     { href: "/vocabulary", label: "Vocabulary", icon: Layers },
     ...(account ? [
@@ -187,6 +188,7 @@ function HeaderView({
         </Link>
         <div className="litho-nav-actions">
           <ul className="litho-nav-list">
+            <li className="litho-primary-link"><Link className={activePath.startsWith("/learn") ? "litho-nav-active" : undefined} href="/learn" prefetch={false}>Learn Chinese</Link></li>
             <li className="litho-primary-link">
               <Link className={activePath.startsWith("/hsk-exams") ? "litho-nav-active" : undefined} href="/hsk-exams" prefetch={false}>HSK Exams</Link>
             </li>

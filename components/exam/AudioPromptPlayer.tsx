@@ -6,6 +6,7 @@ import { Pause, Play, Volume2 } from "lucide-react";
 type AudioPromptPlayerProps = {
   audioUrl: string | null;
   speechText: string;
+  label?: string;
 };
 
 export function stopAudioElement(audioElement: HTMLAudioElement | null): void {
@@ -14,7 +15,7 @@ export function stopAudioElement(audioElement: HTMLAudioElement | null): void {
   audioElement.currentTime = 0;
 }
 
-export function AudioPromptPlayer({ audioUrl, speechText }: AudioPromptPlayerProps) {
+export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track" }: AudioPromptPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackTokenRef = useRef(0);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -132,7 +133,7 @@ export function AudioPromptPlayer({ audioUrl, speechText }: AudioPromptPlayerPro
           type="button"
         >
           {isPlaying ? <Pause size={14} /> : <Play size={14} />}
-          {isPlaying ? "Pause Audio" : "Play Listening Track"}
+          {isPlaying ? "Pause Audio" : label}
         </button>
         <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-600">
           <Volume2 size={14} />

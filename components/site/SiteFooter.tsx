@@ -20,6 +20,7 @@ export function SiteFooter() {
           <Link className="hover:text-vermilion-600" href="/hsk-exams" prefetch={false}>
             HSK Exams
           </Link>
+          <Link className="hover:text-vermilion-600" href="/learn" prefetch={false}>Learn Chinese</Link>
           <Link className="hover:text-vermilion-600" href="/quizzes" prefetch={false}>
             Quizzes
           </Link>
