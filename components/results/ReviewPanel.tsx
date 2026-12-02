@@ -2,6 +2,7 @@
 
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
 import { QuestionBody } from "@/components/exam/QuestionBody";
+import { QuestionMaterialImage } from "@/components/exam/QuestionMaterialImage";
 import { QuestionOptionText } from "@/components/exam/QuestionOptionText";
 import { useState } from "react";
 import { CheckCircle2, XCircle, MinusCircle } from "lucide-react";
@@ -91,7 +92,7 @@ export function ReviewPanel({
 
               {q.presentation?.body && <QuestionBody presentation={q.presentation} />}
               {q.presentation?.imageUrl && <img src={q.presentation.imageUrl} alt={`Original question ${q.id}`} className="mt-4 max-h-96 max-w-full object-contain" />}
-              {q.presentation?.imageUrls?.map(url => <a className="mt-4 block" href={url} key={url} rel="noopener noreferrer" target="_blank"><img src={url} alt={`Original paper page for question ${q.id}`} className="max-w-full rounded-xl border border-zinc-200" /></a>)}
+              {q.presentation?.imageUrls?.map(url => <a className="mt-4 block" href={url} key={url} rel="noopener noreferrer" target="_blank"><QuestionMaterialImage src={url} alt={`Original question material for question ${q.id}`} /></a>)}
               {q.presentation?.responseMode ? <div className="mt-4 space-y-3 rounded-2xl bg-paper p-4 text-sm text-ink">
                 <p><strong>Your answer:</strong> {typeof q.selectedAnswer === "string" ? q.selectedAnswer : "No answer entered"}</p>
                 <p><strong>{q.presentation.responseMode === "TEXT_REVIEW" ? "Source reference answer" : "Expected order"}:</strong> {q.options[q.correctAnswer]}</p>

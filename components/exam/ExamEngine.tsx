@@ -6,6 +6,7 @@ import { Clock, Flag, Eye, EyeOff, CheckCircle2, AlertTriangle, RotateCcw } from
 import { QuestionSection } from "@/generated/prisma/enums";
 import { resetAttemptForDevelopment, saveAttemptProgress, submitAttempt } from "@/app/exam/[slug]/attempt/actions";
 import { QuestionBody } from "./QuestionBody";
+import { QuestionMaterialImage } from "./QuestionMaterialImage";
 import { QuestionOptionText } from "./QuestionOptionText";
 import { PaperAudioPlayer } from "./PaperAudioPlayer";
 import { GlowingExamCard } from "./GlowingExamCard";
@@ -897,8 +898,8 @@ export function ExamEngine({
                 </a>)}
               </details> : null}
               {sourcePageImages.map((url, index) => <a href={url} target="_blank" rel="noopener noreferrer" className="block" key={url}>
-                <img src={url} alt={`Original ${paperConfig?.code ?? "HSK"} ${url.includes("-question-") ? "question material" : "paper page"} ${index + 1} of ${sourcePageImages.length} for question ${currentQuestion.id}`} loading="lazy" decoding="async" className={`${url.includes("-question-") ? "max-h-[560px] w-auto max-w-full" : "w-full"} rounded-xl border border-zinc-100 object-contain`} />
-                <span className="mt-2 inline-block text-xs font-semibold text-vermilion-700 underline">{url.includes("-question-") ? "Enlarge question material" : `Enlarge page ${url.match(/-page-(\d+)\.webp$/)?.[1]}`} to zoom</span>
+                <QuestionMaterialImage src={url} alt={`Original ${paperConfig?.code ?? "HSK"} question material ${index + 1} of ${sourcePageImages.length} for question ${currentQuestion.id}`} />
+                <span className="mt-2 inline-block text-xs font-semibold text-vermilion-700 underline">{url.includes("-page-") ? `Enlarge page ${url.match(/-page-(\d+)\.webp$/)?.[1]}` : "Enlarge question material"} to zoom</span>
               </a>)}
               {currentQuestion.presentation.imageUrl && <img src={currentQuestion.presentation.imageUrl} alt={`Original paper question ${currentQuestion.id}, including printed pinyin`} className="max-h-[420px] w-auto max-w-full rounded-xl border border-zinc-100 object-contain" />}
             </div> : null}
