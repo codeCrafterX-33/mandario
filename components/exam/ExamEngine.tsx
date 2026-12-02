@@ -112,13 +112,13 @@ export function ExamEngine({
   const startedAtMs = deadlineMs - durationSeconds * 1000;
   const paperPhase = paperConfig ? getPaperPhase(paperConfig, startedAtMs, deadlineMs - remainingSeconds * 1000) : null;
   const questionAvailable = (index: number) => !paperConfig || canEditPaperSection(questions[index]?.section, paperConfig, startedAtMs, deadlineMs - remainingSeconds * 1000);
-  const availableIndices = questions.map((_, index) => index).filter(questionAvailable);
-  const displayIndex = paperConfig && !questionAvailable(currentQuestionIndex) ? (availableIndices[0] ?? currentQuestionIndex) : currentQuestionIndex;
+  const availableIndices = questions.map((_, index) => index);
+  const displayIndex = currentQuestionIndex;
   const currentQuestion = questions[displayIndex];
   const sourcePageImages = currentQuestion?.presentation?.imageUrls ?? [];
   const sourcePageImage = sourcePageImages.length > 0;
   const binarySourceQuestion = Boolean(currentQuestion?.presentation && currentQuestion.options.length === 2);
-  const goToQuestion = (index: number) => { if (questionAvailable(index)) setCurrentQuestionIndex(index); };
+  const goToQuestion = (index: number) => { if (index >= 0 && index < questions.length) setCurrentQuestionIndex(index); };
 
   useEffect(() => {
     if (paperConfig && paperPhase?.phase !== "LISTENING") {
@@ -1007,7 +1007,7 @@ export function ExamEngine({
                           : "bg-zinc-100 text-zinc-600 hover:bg-zinc-200"
                     }`}
                     key={question.id}
-                    disabled={!questionAvailable(idx)}
+                    disabled={isSubmitting}
                     onClick={() => goToQuestion(idx)}
                     type="button"
                   >

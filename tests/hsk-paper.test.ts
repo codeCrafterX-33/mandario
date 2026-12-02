@@ -18,7 +18,7 @@ test("H21004 phase boundaries enforce listening, transfer, reading and final dea
   assert.equal(getPaperPhase(config, start, start + 1579999).phase, "LISTENING");
   assert.equal(getPaperPhase(config, start, start + 1580000).phase, "TRANSFER");
   assert.equal(canEditPaperSection(QuestionSection.LISTENING, config, start, start + 1759999), true);
-  assert.equal(canEditPaperSection(QuestionSection.READING, config, start, start + 1759999), false);
+  assert.equal(canEditPaperSection(QuestionSection.READING, config, start, start + 1759999), true);
   assert.equal(getPaperPhase(config, start, start + 1760000).phase, "READING");
   assert.equal(canEditPaperSection(QuestionSection.LISTENING, config, start, start + 1760000), false);
   assert.equal(canEditPaperSection(QuestionSection.READING, config, start, start + 1760000), true);
@@ -128,4 +128,14 @@ test("reading transition is restricted to review time including zero seconds use
   const result = startReadingAfterReview(config, start, start + config.listeningSeconds * 1000);
   assert.equal(parsePaperConfig(result.paper)?.transferSeconds, 0);
   assert.equal(getPaperPhase(result.paper, start, start + config.listeningSeconds * 1000).phase, "READING");
+});
+
+
+test("future section answers are accepted during listening and review", () => {
+  const start = 1_000_000;
+  for (const seconds of [0, config.listeningSeconds]) {
+    assert.equal(canEditPaperSection(QuestionSection.READING, config, start, start + seconds * 1000), true);
+    assert.equal(canEditPaperSection(QuestionSection.WRITING, { ...config, writingSeconds: 600 }, start, start + seconds * 1000), true);
+  }
+  assert.equal(canEditPaperSection(QuestionSection.READING, config, start, start + paperDuration(config) * 1000), false);
 });

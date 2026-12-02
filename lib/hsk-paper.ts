@@ -58,7 +58,7 @@ export function getPaperPhase(config: PaperConfig, startedAtMs: number, nowMs = 
 export function canEditPaperSection(section: QuestionSection, config: PaperConfig, startedAtMs: number, nowMs = Date.now()) {
   const { phase } = getPaperPhase(config, startedAtMs, nowMs);
   return section === QuestionSection.LISTENING ? phase === "LISTENING" || phase === "TRANSFER" :
-    section === QuestionSection.READING ? phase === "READING" : section === QuestionSection.WRITING && phase === "WRITING";
+    section === QuestionSection.READING ? ["LISTENING", "TRANSFER", "READING"].includes(phase) : section === QuestionSection.WRITING && phase !== "FINISHED";
 }
 export function snapshotPaperConfig(snapshot: unknown) {
   return snapshot && typeof snapshot === "object" && !Array.isArray(snapshot) ? parsePaperConfig((snapshot as Record<string, unknown>).paper) : null;
