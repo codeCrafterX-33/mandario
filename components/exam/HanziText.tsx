@@ -1,4 +1,4 @@
-import { Fragment } from "react";
+import React, { Fragment } from "react";
 import type { RubySegment } from "@/lib/hsk-paper";
 
 export function HanziText({ segments }: { segments: RubySegment[] }) {

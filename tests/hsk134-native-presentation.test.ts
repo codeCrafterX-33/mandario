@@ -24,7 +24,7 @@ test('all imported HSK 1, 3 and 4 formats retain answers and usable native choic
    else if(q.options.length>2&&!(level===4&&n>=56&&n<=65)){
     assert.ok(q.options.every(x=>/[\u4e00-\u9fff0-9]/.test(x)),`${q.databaseId}: ${q.options}`);
    }
-   if(level===4&&n>=56&&n<=65){assert.deepEqual(q.options,['ABC','ACB','BAC','BCA','CAB','CBA']);assert.match(p.body!.map(x=>x.text).join(''),/A.+B.+C/)}
+   if(level===4&&n>=56&&n<=65){assert.deepEqual(q.options,['ABC','ACB','BAC','BCA','CAB','CBA']);assert.match(p.body!.map(x=>x.text).join(''),/A[\s\S]+B[\s\S]+C/)}
    if(level===3&&n>=6&&n<=10||level===3&&n>=46&&n<=50)assert.equal(q.options.length,5,q.databaseId);
    for(const url of [...p.imageUrls??[],...p.optionImages??[]])assert.ok(resolveExamMedia(paper.slug,url.split('/').at(-1)!),url);
    if(level===1&&n>=21&&n<=25)assert.doesNotMatch(p.body!.map(x=>x.text).join(''),/例如|√|×|\d+[．.]/);
@@ -61,4 +61,16 @@ test('editing source question text prevents the native overlay from replacing it
  const q=mapStoredQuestions([row])[0];
  assert.deepEqual(q.options,source.options);
  assert.equal(q.presentation?.body,undefined);
+});
+test('listening statements and ordering lines reach the rendered question body',async()=>{
+ const {createElement}=await import('react');const {renderToStaticMarkup}=await import('react-dom/server');
+ const {QuestionBody}=await import('../components/exam/QuestionBody');
+ for(const [code,number] of [['h31001',11],['h41330',1],['h41330',56]] as const){
+  const paper=JSON.parse(readFileSync(`content/exams/${code}/paper.json`,'utf8'));const source=paper.questions[number-1];
+  const row={...source,pinyin:null,englishTranslation:null,audioUrl:null,...Object.fromEntries('ABCDEF'.split('').map((l,i)=>[`option${l}`,source.options[i]??'']))} as StoredQuestion;
+  const q=mapStoredQuestions([row])[0];assert.ok(q.presentation?.body?.length);
+  const html=renderToStaticMarkup(createElement(QuestionBody,{presentation:q.presentation!}));
+  const text=q.presentation!.body!.map(x=>x.text).join('');assert.ok(html.includes(text),q.databaseId);
+  if(number===56)assert.match(text,/A[^\n]+\nB[^\n]+\nC/);
+ }
 });

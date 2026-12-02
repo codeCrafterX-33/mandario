@@ -32,9 +32,12 @@ def clean(t):
     t=re.sub(r'[a-z]+(?:\.[a-z]*)?$','',t)
     return re.sub(r'\s+','',t).strip()
 def ruby(t,level):
+    if level!=1:
+        t='\n'.join(clean(line) for line in t.splitlines() if line.strip())
+        if not t:raise ValueError('Empty printed content')
+        return [{'text':t}]
     t=clean(t)
     if not t:raise ValueError('Empty printed content')
-    if level!=1:return [{'text':t}]
     tones=lazy_pinyin(t,style=Style.TONE,errors=lambda v:list(v))
     if len(tones)!=len(t):raise ValueError('Pinyin alignment')
     return [dict(text=c,**({'pinyin':p} if re.match(r'[\u4e00-\u9fff]',c) else {})) for c,p in zip(t,tones)]
@@ -147,7 +150,7 @@ for manifest in sorted((P/'content/exams').glob('*/paper.json')):
             if level==1 and 31<=n<=35 and code in corrections:passage=corrections[code]['prompts'][n-31]
             if statement:
                 statement=re.sub(r'[（(]\s*[）)]\s*$','',statement.lstrip('★ '))
-                entry['statement']=ruby(statement,level)
+                entry['body']=ruby(statement,level)
             if passage:
                 # The printed choice tail repeats the buttons. Ordering A/B/C is
                 # deliberately retained as the unsolved task, with six permutations.
