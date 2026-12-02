@@ -1,4 +1,5 @@
-import data from "@/content/hsk2-native-presentation.json";
+import hsk2 from "@/content/hsk2-native-presentation.json";
+import hsk134 from "@/content/hsk134-native-presentation.json";
 import { answerReviewSignature } from "@/lib/answer-review-signature";
 import type { ExamQuestion } from "@/lib/exam-questions";
 import type { RubySegment } from "@/lib/hsk-paper";
@@ -11,15 +12,16 @@ type NativePresentation = {
   optionRuby?: RubySegment[][];
   optionImages?: string[];
   removeImages?: string[];
+  images?: string[];
 };
-const presentations: Record<string, NativePresentation> = data;
+const presentations: Record<string, NativePresentation> = { ...hsk2, ...hsk134 };
 
-export function hsk2NativePresentation(question: ExamQuestion): ExamQuestion {
+export function nativePaperPresentation(question: ExamQuestion): ExamQuestion {
   const entry = presentations[question.databaseId];
   if (!entry || !question.presentation || entry.sourceSignature !== answerReviewSignature(question)) return question;
   if (entry.options && entry.options.length !== question.options.length) return question;
   const removed = new Set(entry.removeImages);
-  const images = question.presentation.imageUrls?.filter(url => !removed.has(url));
+  const images = entry.images ?? question.presentation.imageUrls?.filter(url => !removed.has(url));
   const { imageUrls: _oldImages, ...presentation } = question.presentation;
   return { ...question,
     options: entry.options ?? question.options,

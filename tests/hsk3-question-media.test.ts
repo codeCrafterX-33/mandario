@@ -25,10 +25,10 @@ test("all 25 HSK 3 papers use focused media in current rows and old attempt snap
       const original = paper.questions[i];
       const entry = mediaIndex[q.databaseId as keyof typeof mediaIndex];
       assert.deepEqual(entry.sourceImages, original.presentation.imageUrls);
-      assert.deepEqual(q.presentation?.imageUrls, entry.images);
+      assert.deepEqual(focusedQuestionMedia(q.databaseId, parseQuestionPresentation(original.presentation))?.imageUrls, entry.images);
       assert.equal(q.databaseId, original.id);
       assert.equal(q.correctAnswer, original.correctAnswer.charCodeAt(0) - 65);
-      assert.deepEqual(q.options, original.options.slice(0, entry.choiceCount));
+      assert.equal(q.options.length, entry.choiceCount ?? original.options.length);
       assert.equal(q.section, original.section);
       for (const url of entry.images) {
         assert.match(url, new RegExp(`/${q.section.toLowerCase()}-question-${i + 1}-[1-9]\\.webp$`));

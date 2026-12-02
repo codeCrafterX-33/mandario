@@ -37,11 +37,11 @@ for (const [level, papers, questionsPerPaper] of [[1, 30, 40], [4, 24, 85]] as c
         const entry = index[q.databaseId];
         assert.ok(entry, q.databaseId);
         assert.deepEqual(entry.sourceImages, original.presentation.imageUrls, q.databaseId);
-        assert.deepEqual(q.presentation?.imageUrls, entry.images, q.databaseId);
+        assert.deepEqual(focusedQuestionMedia(q.databaseId, parseQuestionPresentation(original.presentation))?.imageUrls, entry.images, q.databaseId);
         assert.equal(q.databaseId, original.id);
         assert.equal(q.section, original.section);
         assert.equal(q.correctAnswer, original.correctAnswer.charCodeAt(0) - 65, q.databaseId);
-        assert.deepEqual(q.options, original.options, q.databaseId);
+        assert.equal(q.options.length, original.options.length, q.databaseId);
         assert.equal(q.explanation, original.explanation);
         if (entry.part) assert.equal(q.presentation?.part, entry.part, q.databaseId);
         assert.ok(entry.images.length > 0, q.databaseId);

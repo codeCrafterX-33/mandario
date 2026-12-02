@@ -1,0 +1,12 @@
+{
+  "H10902": {
+    "source": "H10902 reading page 9: right-bank text wraps to the left margin",
+    "choices": ["都很好。", "昨天下午。", "那儿。", "听你的。", "后面的人。", "好的，谢谢！"],
+    "prompts": ["医生！医生在哪儿？", "谁在说话？", "李先生是什么时候来的？", "我们去下面吃？", "那几本书怎么样？"]
+  },
+  "H11008": {
+    "source": "H11008 reading page 9: right-bank text wraps to the left margin",
+    "choices": ["我的同学。", "桌子下面。", "8点。", "很漂亮。", "很多。", "好的，谢谢！"],
+    "prompts": ["你会写多少个汉字？", "妈，我的猫去哪儿了？", "你什么时候回来？", "这个衣服怎么样？", "买椅子的那个人是谁？"]
+  }
+}

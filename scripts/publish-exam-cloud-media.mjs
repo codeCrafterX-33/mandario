@@ -11,9 +11,10 @@ const uploaded = existsSync(checkpointFile) ? JSON.parse(readFileSync(checkpoint
 const files = new Map();
 const urls = new Map();
 const existingManifest = existsSync('content/exam-cloud-media.json') ? JSON.parse(readFileSync('content/exam-cloud-media.json','utf8')) : {};
-const requestedUrls = process.argv.includes('--native-choices')
+const assetListIndex = process.argv.indexOf('--asset-list');
+const requestedUrls = assetListIndex !== -1 ? JSON.parse(readFileSync(process.argv[assetListIndex + 1], 'utf8')) : process.argv.includes('--native-choices')
   ? JSON.parse(readFileSync('tmp/hsk2-native-picture-assets.json','utf8')) : [];
-if (!process.argv.includes('--native-choices')) for (const level of [1,2,3,4]) for (const kind of ['media','examples']) {
+if (assetListIndex === -1 && !process.argv.includes('--native-choices')) for (const level of [1,2,3,4]) for (const kind of ['media','examples']) {
   const index = JSON.parse(readFileSync(`content/hsk${level}-question-${kind}.json`, 'utf8'));
   for (const entry of Object.values(index)) requestedUrls.push(...(Array.isArray(entry) ? entry : entry.images));
 }

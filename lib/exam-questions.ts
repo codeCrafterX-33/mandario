@@ -1,4 +1,4 @@
-import { hsk2NativePresentation } from "@/lib/hsk2-native-presentation";
+import { nativePaperPresentation } from "@/lib/native-paper-presentation";
 import { nativeHsk2ListeningChoices } from "@/lib/hsk2-native-listening-choices";
 import { focusedQuestionMedia } from "@/lib/hsk-question-media";
 import { h21004ReadingPresentation } from "@/lib/h21004-reading";
@@ -79,7 +79,9 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
     ];
     const correctOption = storedOptions[answerIndexes[question.correctAnswer]];
     let options = storedOptions.filter((option) => option.trim().length > 0);
-    const correctAnswer = options.indexOf(correctOption);
+    const correctAnswer = correctOption.trim().length > 0
+      ? storedOptions.slice(0, answerIndexes[question.correctAnswer]).filter(option => option.trim().length > 0).length
+      : -1;
 
     if (correctAnswer === -1) {
       throw new Error(`Question ${question.id} has an empty correct answer.`);
@@ -119,7 +121,7 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
       }
     }
 
-    return hsk2NativePresentation({
+    return nativePaperPresentation({
       id: index + 1,
       databaseId: question.id,
       section: question.section,
