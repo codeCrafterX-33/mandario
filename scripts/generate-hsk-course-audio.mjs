@@ -1,21 +1,18 @@
 /**
- * Generate studio neural Mandarin MP3s for Mandario HSK lessons.
+ * Generate studio neural Mandarin MP3s for Mandario course tracks (`hsk-1`, `elementary-1`).
  *
- * Dual-provider workflow using the same Microsoft Neural voices:
- * - female: `zh-CN-XiaoxiaoNeural` (words, phonetics, grammar, phrases, Speaker A)
- * - male:   `zh-CN-YunxiNeural`    (Speaker B in two-person dialogues)
- *
- * Providers:
- * 1. Official Azure AI Speech REST API (`azure`, commercially licensed):
- *    Set `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION` (e.g. `eastus`).
- *    To regenerate all clips with commercially licensed audio before launch:
- *      AZURE_SPEECH_KEY=... AZURE_SPEECH_REGION=eastus node scripts/generate-hsk-course-audio.mjs --force
+ * Dual-provider workflow:
+ * 1. Official Azure AI Speech REST API (`azure`, commercially licensed DragonHD):
+ *    - female: `zh-CN-Xiaochen:DragonHDLatestNeural`
+ *    - male:   `zh-CN-Yunfan:DragonHDLatestNeural`
+ *    Set `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION` (e.g. `southeastasia`).
  * 2. Local `edge-tts` fallback (`edge`):
- *    Used automatically when Azure credentials are not set.
- *    Override binary path via `EDGE_TTS_BIN` if installed in a venv.
+ *    - female: `zh-CN-XiaoxiaoNeural`
+ *    - male:   `zh-CN-YunxiNeural`
  *
- * Outputs compact mono MP3 files to `public/audio/hsk-1/` and updates
- * `content/course/hsk-1/audio-manifest.json`.
+ * Usage:
+ *   node --env-file=.env.local scripts/generate-hsk-course-audio.mjs --provider=azure
+ *   node --env-file=.env.local scripts/generate-hsk-course-audio.mjs --track=elementary-1 --provider=azure --force
  */
 
 import { execFile } from "node:child_process";
@@ -27,9 +24,25 @@ import { promisify } from "node:util";
 const execFileAsync = promisify(execFile);
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const LESSONS_DIR = path.join(ROOT, "content", "course", "hsk-1", "lessons");
-const MANIFEST_PATH = path.join(ROOT, "content", "course", "hsk-1", "audio-manifest.json");
-const OUT_DIR = path.join(ROOT, "public", "audio", "hsk-1");
+
+const TRACK_CONFIGS = {
+  "hsk-1": {
+    lessonsDir: path.join(ROOT, "content", "course", "hsk-1", "lessons"),
+    manifestPath: path.join(ROOT, "content", "course", "hsk-1", "audio-manifest.json"),
+    outDir: path.join(ROOT, "public", "audio", "hsk-1"),
+    publicPrefix: "/audio/hsk-1/",
+    filePrefix: "hsk1-",
+    checkpointPath: path.join(ROOT, "tmp", "azure-dragonhd-hsk1-checkpoint.json"),
+  },
+  "elementary-1": {
+    lessonsDir: path.join(ROOT, "content", "course", "elementary-1", "lessons"),
+    manifestPath: path.join(ROOT, "content", "course", "elementary-1", "audio-manifest.json"),
+    outDir: path.join(ROOT, "public", "audio", "course"),
+    publicPrefix: "/audio/course/",
+    filePrefix: "",
+    checkpointPath: path.join(ROOT, "tmp", "azure-dragonhd-elementary1-checkpoint.json"),
+  },
+};
 
 const AZURE_VOICES = {
   female: "zh-CN-Xiaochen:DragonHDLatestNeural",
@@ -40,9 +53,14 @@ const EDGE_VOICES = {
   male: "zh-CN-YunxiNeural",
 };
 const EDGE_RATE = "-8%";
-const CONCURRENCY = 3;
+const CONCURRENCY = 4;
 
-export function collectHsk1Clips() {
+export function collectTrackClips(trackId = "hsk-1") {
+  const cfg = TRACK_CONFIGS[trackId];
+  if (!cfg) {
+    throw new Error(`Unknown track "${trackId}". Expected one of: ${Object.keys(TRACK_CONFIGS).join(", ")}`);
+  }
+
   const clips = new Map();
   const add = (text, role = "female") => {
     if (typeof text !== "string") return;
@@ -52,12 +70,12 @@ export function collectHsk1Clips() {
   };
 
   const lessonFiles = fs
-    .readdirSync(LESSONS_DIR)
+    .readdirSync(cfg.lessonsDir)
     .filter((f) => /^lesson-\d+\.json$/.test(f))
     .sort();
 
   for (const file of lessonFiles) {
-    const data = JSON.parse(fs.readFileSync(path.join(LESSONS_DIR, file), "utf8"));
+    const data = JSON.parse(fs.readFileSync(path.join(cfg.lessonsDir, file), "utf8"));
 
     for (const word of data.words ?? []) {
       add(word.hanzi, "female");
@@ -126,9 +144,13 @@ export function collectHsk1Clips() {
   );
 }
 
-function clipFilename(role, text) {
+export function collectHsk1Clips() {
+  return collectTrackClips("hsk-1");
+}
+
+function clipFilename(role, text, filePrefix = "hsk1-") {
   const digest = createHash("sha1").update(`${role}:${text}`, "utf8").digest("hex").slice(0, 12);
-  return `hsk1-${role === "male" ? "m" : "f"}-${digest}.mp3`;
+  return `${filePrefix}${role === "male" ? "m" : "f"}-${digest}.mp3`;
 }
 
 function escapeXml(value) {
@@ -175,7 +197,7 @@ async function withRetries(fn, label, maxAttempts = 5) {
   throw new Error(`${label} failed after ${maxAttempts} attempts: ${lastErr?.message ?? lastErr}`);
 }
 
-async function synthesizeWithAzure({ voice, text, outPath, key, region }) {
+async function synthesizeWithAzure({ voice, text, outPath, key, region, naturalMastering = false }) {
   const inner = formatSsmlText(text);
   const body = isShortIsolatedWord(text) ? `<prosody rate="-4%">${inner}</prosody>` : inner;
   const ssml = `<speak version="1.0" xml:lang="zh-CN"><voice name="${voice}">${body}</voice></speak>`;
@@ -191,6 +213,7 @@ async function synthesizeWithAzure({ voice, text, outPath, key, region }) {
         "User-Agent": "mandario-hsk-audio",
       },
       body: ssml,
+      signal: AbortSignal.timeout(60_000),
     });
     if (!res.ok) {
       const detail = await res.text().catch(() => "");
@@ -202,7 +225,7 @@ async function synthesizeWithAzure({ voice, text, outPath, key, region }) {
   const wavPath = `${outPath}.wav`;
   fs.writeFileSync(wavPath, buf);
   try {
-    await encodeCleanMp3(wavPath, outPath);
+    await encodeCleanMp3(wavPath, outPath, naturalMastering);
   } finally {
     if (fs.existsSync(wavPath)) fs.unlinkSync(wavPath);
   }
@@ -221,7 +244,7 @@ async function synthesizeWithEdge({ voice, text, outPath, edgeBin }) {
   fs.renameSync(tmpPath, outPath);
 }
 
-async function encodeCleanMp3(inputPath, outputPath) {
+async function encodeCleanMp3(inputPath, outputPath, naturalMastering = false) {
   await execFileAsync(
     "ffmpeg",
     [
@@ -231,11 +254,11 @@ async function encodeCleanMp3(inputPath, outputPath) {
       "-i",
       inputPath,
       "-af",
-      "loudnorm=I=-16:TP=-1.5:LRA=11,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=80:makeup=4dB,volume=5.5dB,alimiter=limit=0.96:attack=3:release=50",
+      naturalMastering ? "atempo=0.8,loudnorm=I=-16:TP=-2:LRA=11" : "loudnorm=I=-16:TP=-1.5:LRA=11,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=80:makeup=4dB,volume=5.5dB,alimiter=limit=0.96:attack=3:release=50",
       "-codec:a",
       "libmp3lame",
       "-b:a",
-      "128k",
+      naturalMastering ? "192k" : "128k",
       "-ar",
       "48000",
       "-ac",
@@ -248,16 +271,25 @@ async function encodeCleanMp3(inputPath, outputPath) {
 
 function parseCliArgs(argv) {
   let force = false;
+  let freshCheckpoint = false;
   let providerOverride = null;
+  let trackId = "hsk-1";
   for (const arg of argv) {
     if (arg === "--force") force = true;
+    else if (arg === "--fresh-checkpoint") freshCheckpoint = true;
     else if (arg.startsWith("--provider=")) providerOverride = arg.slice("--provider=".length);
+    else if (arg.startsWith("--track=")) trackId = arg.slice("--track=".length);
   }
-  return { force, providerOverride };
+  return { force, freshCheckpoint, providerOverride, trackId };
 }
 
 async function main() {
-  const { force, providerOverride } = parseCliArgs(process.argv.slice(2));
+  const { force, freshCheckpoint, providerOverride, trackId } = parseCliArgs(process.argv.slice(2));
+  const cfg = TRACK_CONFIGS[trackId];
+  if (!cfg) {
+    throw new Error(`Unknown track "${trackId}". Expected one of: ${Object.keys(TRACK_CONFIGS).join(", ")}`);
+  }
+
   const azureKey = process.env.AZURE_SPEECH_KEY?.trim() ?? "";
   const azureRegion = process.env.AZURE_SPEECH_REGION?.trim() ?? "";
   const hasAzure = Boolean(azureKey && azureRegion);
@@ -272,23 +304,39 @@ async function main() {
 
   const edgeBin = process.env.EDGE_TTS_BIN || "edge-tts";
 
-  fs.mkdirSync(OUT_DIR, { recursive: true });
-  const clips = collectHsk1Clips();
+  fs.mkdirSync(cfg.outDir, { recursive: true });
+  fs.mkdirSync(path.dirname(cfg.checkpointPath), { recursive: true });
+
+  const checkpoint =
+    !freshCheckpoint && fs.existsSync(cfg.checkpointPath)
+      ? JSON.parse(fs.readFileSync(cfg.checkpointPath, "utf8"))
+      : {};
+
+  // Learner-paced HD clips use a new namespace: old CDN URLs remain valid for rollback,
+  // and resumable publishing cannot accidentally reuse the previous recordings.
+  const naturalMastering = provider === "azure";
+  const generationVersion = naturalMastering ? "dragonhd-learner-v4" : "dragonhd-v2";
+  const filePrefix = naturalMastering ? `${trackId === "hsk-1" ? "hsk1" : "course"}-hd4-` : cfg.filePrefix;
+
+  const clips = collectTrackClips(trackId);
   const manifest = {};
   const toGenerate = [];
   let reused = 0;
 
   for (const clip of clips) {
-    const filename = clipFilename(clip.role, clip.text);
-    const outPath = path.join(OUT_DIR, filename);
-    const publicUrl = `/audio/hsk-1/${filename}`;
+    const filename = clipFilename(clip.role, clip.text, filePrefix);
+    const outPath = path.join(cfg.outDir, filename);
+    const publicUrl = `${cfg.publicPrefix}${filename}`;
     const key = `${clip.role}:${clip.text}`;
     manifest[key] = publicUrl;
 
-    if (!force && fs.existsSync(outPath) && fs.statSync(outPath).size > 200) {
+    const hasFile = fs.existsSync(outPath) && fs.statSync(outPath).size > 200;
+    const isUpgraded = provider === "azure" ? checkpoint[filename] === generationVersion : true;
+
+    if (hasFile && (!force || isUpgraded)) {
       reused++;
     } else {
-      toGenerate.push({ ...clip, key, outPath });
+      toGenerate.push({ ...clip, key, filename, outPath });
     }
   }
 
@@ -301,13 +349,22 @@ async function main() {
       const item = toGenerate[idx];
       const voiceMap = provider === "azure" ? AZURE_VOICES : EDGE_VOICES;
       const voice = voiceMap[item.role] ?? voiceMap.female;
-      if (provider === "azure") {
+      const previousHdFilename = clipFilename(item.role, item.text, trackId === "hsk-1" ? "hsk1-hd3-" : cfg.filePrefix);
+      const previousHdPath = path.join(cfg.outDir, previousHdFilename);
+      const hasPreviousHd = trackId === "hsk-1" || checkpoint[previousHdFilename] === "dragonhd-v2";
+      if (naturalMastering && hasPreviousHd && fs.existsSync(previousHdPath)) {
+        // Reuse the original HD voice recording; atempo slows speech without
+        // lowering pitch, preserving Mandarin tone contours and avoiding a new
+        // synthesis request solely to change teaching pace.
+        await encodeCleanMp3(previousHdPath, item.outPath, true);
+      } else if (provider === "azure") {
         await synthesizeWithAzure({
           voice,
           text: item.text,
           outPath: item.outPath,
           key: azureKey,
           region: azureRegion,
+          naturalMastering,
         });
       } else {
         await synthesizeWithEdge({
@@ -320,7 +377,16 @@ async function main() {
       if (!fs.existsSync(item.outPath) || fs.statSync(item.outPath).size <= 200) {
         throw new Error(`Generated empty audio for ${item.key}`);
       }
+      if (provider === "azure") {
+        checkpoint[item.filename] = generationVersion;
+      }
       generated++;
+      if (generated % 50 === 0 && provider === "azure") {
+        fs.writeFileSync(cfg.checkpointPath, JSON.stringify(checkpoint), "utf8");
+      }
+      if (generated % 100 === 0 || generated === toGenerate.length) {
+        console.log(`[${trackId}] Generated ${generated}/${toGenerate.length}...`);
+      }
     }
   }
 
@@ -328,12 +394,16 @@ async function main() {
     Array.from({ length: Math.min(CONCURRENCY, Math.max(1, toGenerate.length)) }, () => worker()),
   );
 
+  if (provider === "azure") {
+    fs.writeFileSync(cfg.checkpointPath, JSON.stringify(checkpoint), "utf8");
+  }
+
   const sortedManifest = Object.fromEntries(
     Object.entries(manifest).sort(([a], [b]) => a.localeCompare(b)),
   );
-  fs.writeFileSync(MANIFEST_PATH, JSON.stringify(sortedManifest, null, 2) + "\n", "utf8");
+  fs.writeFileSync(cfg.manifestPath, JSON.stringify(sortedManifest, null, 2) + "\n", "utf8");
   console.log(
-    `Done (${provider}): ${generated} generated, ${reused} reused. Manifest has ${Object.keys(sortedManifest).length} entries.`,
+    `Done (${provider}, ${trackId}): ${generated} generated, ${reused} reused. Manifest has ${Object.keys(sortedManifest).length} entries.`,
   );
 }
 

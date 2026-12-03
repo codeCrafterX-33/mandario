@@ -7,6 +7,7 @@
  */
 
 import { config } from 'dotenv';
+import { randomUUID } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { Prisma } from '../generated/prisma/client';
 import { allCourseLessons, courseTracks, type CourseTrackId } from '../lib/chinese-course';
@@ -59,7 +60,7 @@ async function syncLessons() {
 }
 
 async function syncAudio() {
-  const CHUNK_SIZE = 15;
+  const CHUNK_SIZE = 250;
 
   for (const { trackId, path } of AUDIO_MANIFESTS) {
     const manifest = JSON.parse(readFileSync(path, 'utf8')) as Record<string, string>;
@@ -67,34 +68,37 @@ async function syncAudio() {
 
     for (let i = 0; i < entries.length; i += CHUNK_SIZE) {
       const chunk = entries.slice(i, i + CHUNK_SIZE);
-      await Promise.all(
-        chunk.map(([cacheKey, audioUrl]) => {
-          const colonIdx = cacheKey.indexOf(':');
-          const voice = colonIdx >= 0 ? cacheKey.slice(0, colonIdx) : 'female';
-          const text = colonIdx >= 0 ? cacheKey.slice(colonIdx + 1) : cacheKey;
+      const ids = chunk.map(() => randomUUID());
+      const trackIds = chunk.map(() => trackId);
+      const cacheKeys = chunk.map(([cacheKey]) => cacheKey);
+      const voices = chunk.map(([cacheKey]) => {
+        const colonIdx = cacheKey.indexOf(':');
+        return colonIdx >= 0 ? cacheKey.slice(0, colonIdx) : 'female';
+      });
+      const texts = chunk.map(([cacheKey]) => {
+        const colonIdx = cacheKey.indexOf(':');
+        return colonIdx >= 0 ? cacheKey.slice(colonIdx + 1) : cacheKey;
+      });
+      const audioUrls = chunk.map(([, audioUrl]) => audioUrl);
 
-          return prismadb.courseAudio.upsert({
-            where: {
-              trackId_cacheKey: {
-                trackId,
-                cacheKey,
-              },
-            },
-            create: {
-              trackId,
-              cacheKey,
-              voice,
-              text,
-              audioUrl,
-            },
-            update: {
-              voice,
-              text,
-              audioUrl,
-            },
-          });
-        }),
-      );
+      await prismadb.$executeRaw`
+        INSERT INTO "course_audio" ("id", "trackId", "cacheKey", "voice", "text", "audioUrl", "createdAt", "updatedAt")
+        SELECT id, track_id, cache_key, voice, text_val, audio_url, NOW(), NOW()
+        FROM UNNEST(
+          ${ids}::text[],
+          ${trackIds}::text[],
+          ${cacheKeys}::text[],
+          ${voices}::text[],
+          ${texts}::text[],
+          ${audioUrls}::text[]
+        ) AS t(id, track_id, cache_key, voice, text_val, audio_url)
+        ON CONFLICT ("trackId", "cacheKey")
+        DO UPDATE SET
+          "voice" = EXCLUDED."voice",
+          "text" = EXCLUDED."text",
+          "audioUrl" = EXCLUDED."audioUrl",
+          "updatedAt" = NOW()
+      `;
     }
 
     await prismadb.courseAudio.deleteMany({

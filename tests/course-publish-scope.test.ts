@@ -1,0 +1,54 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import path from "node:path";
+import esmock from "esmock";
+
+for (const track of ["hsk-1", "elementary-1"]) {
+test(`${track} publishing reads and mutates only the requested track`, async () => {
+  const root = process.cwd();
+  const originalArgv = process.argv;
+  const manifests: string[] = [];
+  const lessonTracks: string[] = [];
+  const audioTracks: string[] = [];
+  const cleanupTracks: string[] = [];
+  let disconnected!: () => void;
+  const done = new Promise<void>(resolve => { disconnected = resolve; });
+  process.argv = [originalArgv[0], "publish-course-content-db.ts", `--track=${track}`];
+  try {
+    await esmock.strict(path.join(root, "scripts/publish-course-content-db.ts"), {
+      dotenv: { config: () => ({}) },
+      "node:fs": { readFileSync: (filename: string) => {
+        manifests.push(filename);
+        return JSON.stringify({ "female:你好": "https://example.com/hello.mp3" });
+      } },
+      [path.join(root, "lib/chinese-course.ts")]: {
+        allCourseLessons: [
+          { slug: "elementary-hello", trackId: "elementary-1", words: [], steps: [] },
+          { slug: "hsk-hello", trackId: "hsk-1", words: [], steps: [] },
+        ],
+        courseTracks: { "hsk-1": { units: [] }, "elementary-1": { units: [] } },
+      },
+      [path.join(root, "lib/prismadb.ts")]: { prismadb: {
+        courseLesson: {
+          upsert: async ({ create }: { create: { trackId: string } }) => { lessonTracks.push(create.trackId); },
+          groupBy: async () => [],
+        },
+        courseAudio: {
+          deleteMany: async ({ where }: { where: { trackId: string } }) => { cleanupTracks.push(where.trackId); },
+          groupBy: async () => [],
+        },
+        $executeRaw: async (_strings: TemplateStringsArray, _ids: string[], tracks: string[]) => { audioTracks.push(...tracks); },
+        $disconnect: async () => { disconnected(); },
+      } },
+    });
+    await done;
+    assert.deepEqual(manifests, [`content/course/${track}/audio-manifest.json`]);
+    assert.deepEqual(lessonTracks, [track]);
+    assert.deepEqual(audioTracks, [track]);
+    assert.deepEqual(cleanupTracks, [track]);
+  } finally {
+    process.argv = originalArgv;
+  }
+});
+
+}
