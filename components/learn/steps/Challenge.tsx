@@ -104,6 +104,13 @@ export function Challenge({
           >
             Play the mission again
           </button>
+          <Link
+            href={`/vocabulary?track=${lesson.trackId ?? "elementary-1"}&lesson=${lesson.number}`}
+            className="learn-secondary-btn"
+            prefetch={false}
+          >
+            Practice these words in Flashcards →
+          </Link>
           {nextLesson && (
             <Link href={`/learn/${nextLesson.slug}`} className="learn-action" prefetch={false}>
               Next: Lesson {nextLesson.number} · {nextLesson.title} →

@@ -38,11 +38,17 @@ Tracked project roadmap for Mandario's independently authored **HSK (1–6)** le
   - `hsk1-getting-around` (`坐出租车去车站`)
   - `hsk1-completed-days` (`昨天我去医院了`)
 
-- [ ] **Milestone 5 — Lesson-Ordered `/vocabulary` Decks (Idea #2)**
-  - Tag vocabulary items by HSK track/lesson and add *"Practice these words in Flashcards →"* links at the end of `/learn` lessons.
+- [x] **Milestone 5 — Lesson-Ordered `/vocabulary` Decks (Idea #2)**
+  - Extended `VocabularyItem` in `prisma/schema.prisma` (`trackId`, `lessonNumber`, `lessonSlug`, `orderIndex`) and added `lib/course-vocabulary.ts`.
+  - Synced all HSK 1 & Elementary I lesson words (with DragonHD Cloudinary audio) into Postgres via `npm run course:publish-db`.
+  - Added track & lesson-ordered filtering (`/vocabulary?track=hsk-1&lesson=1..12`) in `VocabularyStudio.tsx` and *"Practice these words in Flashcards →"* links at the end of `/learn` lessons (`Challenge.tsx`, `LessonStudio.tsx`).
 
 - [ ] **Milestone 6 — 5-Minute Workbook Checkpoints in `/quizzes` (Idea #4)**
-  - Short unit/milestone drills bridging `/learn` lessons and full timed mock papers in `/hsk-exams`.
+  - Short unit/milestone drills (10–12 HSK-style listening & reading questions per unit) built from `/learn` HSK 1 lesson vocabulary, grammar, and DragonHD audio:
+    - Unit 1 Checkpoint (Lessons 1–4)
+    - Unit 2 Checkpoint (Lessons 5–8)
+    - Unit 3 Checkpoint (Lessons 9–12)
+  - Bridges `/learn` lessons and full timed mock papers in `/hsk-exams` using the existing `/exam/[slug]` player.
 
 - [ ] **Milestone 7 — HSK 2–6 Bookshelf & HSK 5–6 Synonym / *缩写* Studio (Ideas #1 & #5)**
   - Keep `/learn` as a clean 2-card entry (**Elementary Comprehensive I** vs. **Mandario HSK**). Once HSK 2+ are added, clicking **Mandario HSK** opens the HSK 1–6 level selector (`/learn?track=hsk`) showing all HSK volumes, which then open each level's 3D bookshelf (`/learn?track=hsk-1`, `hsk-2`, etc.).
@@ -57,9 +63,13 @@ Tracked project roadmap for Mandario's independently authored **HSK (1–6)** le
 ## Commands Reference (Node `v22.23.2`)
 
 ```bash
-# Generate normalized Azure AI Speech MP3s for new/updated HSK 1 clips
+# Generate normalized Azure DragonHD MP3s for new/updated clips
 PATH="/Users/codecrafterx/.nvm/versions/node/v22.23.2/bin:$PATH" \
-  node --env-file=.env.local scripts/generate-hsk-course-audio.mjs --provider=azure
+  node --env-file=.env.local scripts/generate-hsk-course-audio.mjs --track=hsk-1 --provider=azure
+
+# Publish course audio to Cloudinary and sync lessons/audio/vocabulary to Postgres
+PATH="/Users/codecrafterx/.nvm/versions/node/v22.23.2/bin:$PATH" npm run course:publish-audio
+PATH="/Users/codecrafterx/.nvm/versions/node/v22.23.2/bin:$PATH" npm run course:publish-db
 
 # Full verification suite
 PATH="/Users/codecrafterx/.nvm/versions/node/v22.23.2/bin:$PATH" npm run db:validate

@@ -28,10 +28,14 @@ export type AggregateVocabularyItem = {
 
 export type VocabularyItemAvgAggregateOutputType = {
   hskLevel: number | null
+  lessonNumber: number | null
+  orderIndex: number | null
 }
 
 export type VocabularyItemSumAggregateOutputType = {
   hskLevel: number | null
+  lessonNumber: number | null
+  orderIndex: number | null
 }
 
 export type VocabularyItemMinAggregateOutputType = {
@@ -45,6 +49,10 @@ export type VocabularyItemMinAggregateOutputType = {
   examplePinyin: string | null
   exampleEnglish: string | null
   audioUrl: string | null
+  trackId: string | null
+  lessonNumber: number | null
+  lessonSlug: string | null
+  orderIndex: number | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -60,6 +68,10 @@ export type VocabularyItemMaxAggregateOutputType = {
   examplePinyin: string | null
   exampleEnglish: string | null
   audioUrl: string | null
+  trackId: string | null
+  lessonNumber: number | null
+  lessonSlug: string | null
+  orderIndex: number | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -75,6 +87,10 @@ export type VocabularyItemCountAggregateOutputType = {
   examplePinyin: number
   exampleEnglish: number
   audioUrl: number
+  trackId: number
+  lessonNumber: number
+  lessonSlug: number
+  orderIndex: number
   createdAt: number
   updatedAt: number
   _all: number
@@ -83,10 +99,14 @@ export type VocabularyItemCountAggregateOutputType = {
 
 export type VocabularyItemAvgAggregateInputType = {
   hskLevel?: true
+  lessonNumber?: true
+  orderIndex?: true
 }
 
 export type VocabularyItemSumAggregateInputType = {
   hskLevel?: true
+  lessonNumber?: true
+  orderIndex?: true
 }
 
 export type VocabularyItemMinAggregateInputType = {
@@ -100,6 +120,10 @@ export type VocabularyItemMinAggregateInputType = {
   examplePinyin?: true
   exampleEnglish?: true
   audioUrl?: true
+  trackId?: true
+  lessonNumber?: true
+  lessonSlug?: true
+  orderIndex?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -115,6 +139,10 @@ export type VocabularyItemMaxAggregateInputType = {
   examplePinyin?: true
   exampleEnglish?: true
   audioUrl?: true
+  trackId?: true
+  lessonNumber?: true
+  lessonSlug?: true
+  orderIndex?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -130,6 +158,10 @@ export type VocabularyItemCountAggregateInputType = {
   examplePinyin?: true
   exampleEnglish?: true
   audioUrl?: true
+  trackId?: true
+  lessonNumber?: true
+  lessonSlug?: true
+  orderIndex?: true
   createdAt?: true
   updatedAt?: true
   _all?: true
@@ -232,6 +264,10 @@ export type VocabularyItemGroupByOutputType = {
   examplePinyin: string | null
   exampleEnglish: string | null
   audioUrl: string | null
+  trackId: string | null
+  lessonNumber: number | null
+  lessonSlug: string | null
+  orderIndex: number
   createdAt: Date
   updatedAt: Date
   _count: VocabularyItemCountAggregateOutputType | null
@@ -270,6 +306,10 @@ export type VocabularyItemWhereInput = {
   examplePinyin?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
   exampleEnglish?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
   audioUrl?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
+  trackId?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
+  lessonNumber?: Prisma.IntNullableFilter<"VocabularyItem"> | number | null
+  lessonSlug?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
+  orderIndex?: Prisma.IntFilter<"VocabularyItem"> | number
   createdAt?: Prisma.DateTimeFilter<"VocabularyItem"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"VocabularyItem"> | Date | string
   progress?: Prisma.VocabularyProgressListRelationFilter
@@ -286,6 +326,10 @@ export type VocabularyItemOrderByWithRelationInput = {
   examplePinyin?: Prisma.SortOrderInput | Prisma.SortOrder
   exampleEnglish?: Prisma.SortOrderInput | Prisma.SortOrder
   audioUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  trackId?: Prisma.SortOrderInput | Prisma.SortOrder
+  lessonNumber?: Prisma.SortOrderInput | Prisma.SortOrder
+  lessonSlug?: Prisma.SortOrderInput | Prisma.SortOrder
+  orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
   progress?: Prisma.VocabularyProgressOrderByRelationAggregateInput
@@ -305,6 +349,10 @@ export type VocabularyItemWhereUniqueInput = Prisma.AtLeast<{
   examplePinyin?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
   exampleEnglish?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
   audioUrl?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
+  trackId?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
+  lessonNumber?: Prisma.IntNullableFilter<"VocabularyItem"> | number | null
+  lessonSlug?: Prisma.StringNullableFilter<"VocabularyItem"> | string | null
+  orderIndex?: Prisma.IntFilter<"VocabularyItem"> | number
   createdAt?: Prisma.DateTimeFilter<"VocabularyItem"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"VocabularyItem"> | Date | string
   progress?: Prisma.VocabularyProgressListRelationFilter
@@ -321,6 +369,10 @@ export type VocabularyItemOrderByWithAggregationInput = {
   examplePinyin?: Prisma.SortOrderInput | Prisma.SortOrder
   exampleEnglish?: Prisma.SortOrderInput | Prisma.SortOrder
   audioUrl?: Prisma.SortOrderInput | Prisma.SortOrder
+  trackId?: Prisma.SortOrderInput | Prisma.SortOrder
+  lessonNumber?: Prisma.SortOrderInput | Prisma.SortOrder
+  lessonSlug?: Prisma.SortOrderInput | Prisma.SortOrder
+  orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
   _count?: Prisma.VocabularyItemCountOrderByAggregateInput
@@ -344,6 +396,10 @@ export type VocabularyItemScalarWhereWithAggregatesInput = {
   examplePinyin?: Prisma.StringNullableWithAggregatesFilter<"VocabularyItem"> | string | null
   exampleEnglish?: Prisma.StringNullableWithAggregatesFilter<"VocabularyItem"> | string | null
   audioUrl?: Prisma.StringNullableWithAggregatesFilter<"VocabularyItem"> | string | null
+  trackId?: Prisma.StringNullableWithAggregatesFilter<"VocabularyItem"> | string | null
+  lessonNumber?: Prisma.IntNullableWithAggregatesFilter<"VocabularyItem"> | number | null
+  lessonSlug?: Prisma.StringNullableWithAggregatesFilter<"VocabularyItem"> | string | null
+  orderIndex?: Prisma.IntWithAggregatesFilter<"VocabularyItem"> | number
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"VocabularyItem"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"VocabularyItem"> | Date | string
 }
@@ -359,6 +415,10 @@ export type VocabularyItemCreateInput = {
   examplePinyin?: string | null
   exampleEnglish?: string | null
   audioUrl?: string | null
+  trackId?: string | null
+  lessonNumber?: number | null
+  lessonSlug?: string | null
+  orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
   progress?: Prisma.VocabularyProgressCreateNestedManyWithoutVocabularyInput
@@ -375,6 +435,10 @@ export type VocabularyItemUncheckedCreateInput = {
   examplePinyin?: string | null
   exampleEnglish?: string | null
   audioUrl?: string | null
+  trackId?: string | null
+  lessonNumber?: number | null
+  lessonSlug?: string | null
+  orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
   progress?: Prisma.VocabularyProgressUncheckedCreateNestedManyWithoutVocabularyInput
@@ -391,6 +455,10 @@ export type VocabularyItemUpdateInput = {
   examplePinyin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   exampleEnglish?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   audioUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  trackId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lessonNumber?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lessonSlug?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   progress?: Prisma.VocabularyProgressUpdateManyWithoutVocabularyNestedInput
@@ -407,6 +475,10 @@ export type VocabularyItemUncheckedUpdateInput = {
   examplePinyin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   exampleEnglish?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   audioUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  trackId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lessonNumber?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lessonSlug?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   progress?: Prisma.VocabularyProgressUncheckedUpdateManyWithoutVocabularyNestedInput
@@ -423,6 +495,10 @@ export type VocabularyItemCreateManyInput = {
   examplePinyin?: string | null
   exampleEnglish?: string | null
   audioUrl?: string | null
+  trackId?: string | null
+  lessonNumber?: number | null
+  lessonSlug?: string | null
+  orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
 }
@@ -438,6 +514,10 @@ export type VocabularyItemUpdateManyMutationInput = {
   examplePinyin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   exampleEnglish?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   audioUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  trackId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lessonNumber?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lessonSlug?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -453,6 +533,10 @@ export type VocabularyItemUncheckedUpdateManyInput = {
   examplePinyin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   exampleEnglish?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   audioUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  trackId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lessonNumber?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lessonSlug?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -468,12 +552,18 @@ export type VocabularyItemCountOrderByAggregateInput = {
   examplePinyin?: Prisma.SortOrder
   exampleEnglish?: Prisma.SortOrder
   audioUrl?: Prisma.SortOrder
+  trackId?: Prisma.SortOrder
+  lessonNumber?: Prisma.SortOrder
+  lessonSlug?: Prisma.SortOrder
+  orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
 
 export type VocabularyItemAvgOrderByAggregateInput = {
   hskLevel?: Prisma.SortOrder
+  lessonNumber?: Prisma.SortOrder
+  orderIndex?: Prisma.SortOrder
 }
 
 export type VocabularyItemMaxOrderByAggregateInput = {
@@ -487,6 +577,10 @@ export type VocabularyItemMaxOrderByAggregateInput = {
   examplePinyin?: Prisma.SortOrder
   exampleEnglish?: Prisma.SortOrder
   audioUrl?: Prisma.SortOrder
+  trackId?: Prisma.SortOrder
+  lessonNumber?: Prisma.SortOrder
+  lessonSlug?: Prisma.SortOrder
+  orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -502,12 +596,18 @@ export type VocabularyItemMinOrderByAggregateInput = {
   examplePinyin?: Prisma.SortOrder
   exampleEnglish?: Prisma.SortOrder
   audioUrl?: Prisma.SortOrder
+  trackId?: Prisma.SortOrder
+  lessonNumber?: Prisma.SortOrder
+  lessonSlug?: Prisma.SortOrder
+  orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
 
 export type VocabularyItemSumOrderByAggregateInput = {
   hskLevel?: Prisma.SortOrder
+  lessonNumber?: Prisma.SortOrder
+  orderIndex?: Prisma.SortOrder
 }
 
 export type VocabularyItemScalarRelationFilter = {
@@ -540,6 +640,10 @@ export type VocabularyItemCreateWithoutProgressInput = {
   examplePinyin?: string | null
   exampleEnglish?: string | null
   audioUrl?: string | null
+  trackId?: string | null
+  lessonNumber?: number | null
+  lessonSlug?: string | null
+  orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
 }
@@ -555,6 +659,10 @@ export type VocabularyItemUncheckedCreateWithoutProgressInput = {
   examplePinyin?: string | null
   exampleEnglish?: string | null
   audioUrl?: string | null
+  trackId?: string | null
+  lessonNumber?: number | null
+  lessonSlug?: string | null
+  orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
 }
@@ -586,6 +694,10 @@ export type VocabularyItemUpdateWithoutProgressInput = {
   examplePinyin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   exampleEnglish?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   audioUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  trackId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lessonNumber?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lessonSlug?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -601,6 +713,10 @@ export type VocabularyItemUncheckedUpdateWithoutProgressInput = {
   examplePinyin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   exampleEnglish?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   audioUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  trackId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lessonNumber?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lessonSlug?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -647,6 +763,10 @@ export type VocabularyItemSelect<ExtArgs extends runtime.Types.Extensions.Intern
   examplePinyin?: boolean
   exampleEnglish?: boolean
   audioUrl?: boolean
+  trackId?: boolean
+  lessonNumber?: boolean
+  lessonSlug?: boolean
+  orderIndex?: boolean
   createdAt?: boolean
   updatedAt?: boolean
   progress?: boolean | Prisma.VocabularyItem$progressArgs<ExtArgs>
@@ -664,6 +784,10 @@ export type VocabularyItemSelectCreateManyAndReturn<ExtArgs extends runtime.Type
   examplePinyin?: boolean
   exampleEnglish?: boolean
   audioUrl?: boolean
+  trackId?: boolean
+  lessonNumber?: boolean
+  lessonSlug?: boolean
+  orderIndex?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }, ExtArgs["result"]["vocabularyItem"]>
@@ -679,6 +803,10 @@ export type VocabularyItemSelectUpdateManyAndReturn<ExtArgs extends runtime.Type
   examplePinyin?: boolean
   exampleEnglish?: boolean
   audioUrl?: boolean
+  trackId?: boolean
+  lessonNumber?: boolean
+  lessonSlug?: boolean
+  orderIndex?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }, ExtArgs["result"]["vocabularyItem"]>
@@ -694,11 +822,15 @@ export type VocabularyItemSelectScalar = {
   examplePinyin?: boolean
   exampleEnglish?: boolean
   audioUrl?: boolean
+  trackId?: boolean
+  lessonNumber?: boolean
+  lessonSlug?: boolean
+  orderIndex?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }
 
-export type VocabularyItemOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "hskLevel" | "hanzi" | "pinyin" | "english" | "partOfSpeech" | "exampleHanzi" | "examplePinyin" | "exampleEnglish" | "audioUrl" | "createdAt" | "updatedAt", ExtArgs["result"]["vocabularyItem"]>
+export type VocabularyItemOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "hskLevel" | "hanzi" | "pinyin" | "english" | "partOfSpeech" | "exampleHanzi" | "examplePinyin" | "exampleEnglish" | "audioUrl" | "trackId" | "lessonNumber" | "lessonSlug" | "orderIndex" | "createdAt" | "updatedAt", ExtArgs["result"]["vocabularyItem"]>
 export type VocabularyItemInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   progress?: boolean | Prisma.VocabularyItem$progressArgs<ExtArgs>
   _count?: boolean | Prisma.VocabularyItemCountOutputTypeDefaultArgs<ExtArgs>
@@ -722,6 +854,10 @@ export type $VocabularyItemPayload<ExtArgs extends runtime.Types.Extensions.Inte
     examplePinyin: string | null
     exampleEnglish: string | null
     audioUrl: string | null
+    trackId: string | null
+    lessonNumber: number | null
+    lessonSlug: string | null
+    orderIndex: number
     createdAt: Date
     updatedAt: Date
   }, ExtArgs["result"]["vocabularyItem"]>
@@ -1158,6 +1294,10 @@ export interface VocabularyItemFieldRefs {
   readonly examplePinyin: Prisma.FieldRef<"VocabularyItem", 'String'>
   readonly exampleEnglish: Prisma.FieldRef<"VocabularyItem", 'String'>
   readonly audioUrl: Prisma.FieldRef<"VocabularyItem", 'String'>
+  readonly trackId: Prisma.FieldRef<"VocabularyItem", 'String'>
+  readonly lessonNumber: Prisma.FieldRef<"VocabularyItem", 'Int'>
+  readonly lessonSlug: Prisma.FieldRef<"VocabularyItem", 'String'>
+  readonly orderIndex: Prisma.FieldRef<"VocabularyItem", 'Int'>
   readonly createdAt: Prisma.FieldRef<"VocabularyItem", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"VocabularyItem", 'DateTime'>
 }

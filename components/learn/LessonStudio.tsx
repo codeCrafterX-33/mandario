@@ -404,7 +404,14 @@ export function LessonStudio({
         {done.length === lesson.steps.length && (
           <div className="learn-note" role="status">
             ✦ Lesson complete! All {lesson.steps.length} stamps collected. You can revisit any
-            activity{nextLesson ? ` or continue to Lesson ${nextLesson.number}.` : "."}
+            activity{nextLesson ? ` or continue to Lesson ${nextLesson.number}.` : "."}{" "}
+            <Link
+              href={`/vocabulary?track=${lesson.trackId ?? "elementary-1"}&lesson=${lesson.number}`}
+              className="font-bold underline underline-offset-4"
+              prefetch={false}
+            >
+              Practice these words in Flashcards →
+            </Link>
           </div>
         )}
 

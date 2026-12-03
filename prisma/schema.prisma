@@ -250,12 +250,17 @@ model VocabularyItem {
   examplePinyin  String?
   exampleEnglish String?
   audioUrl       String?
+  trackId        String?
+  lessonNumber   Int?
+  lessonSlug     String?
+  orderIndex     Int      @default(0)
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 
   progress VocabularyProgress[]
 
   @@index([hskLevel])
+  @@index([trackId, lessonNumber])
   @@map("vocabulary_items")
 }
 

@@ -218,13 +218,13 @@ test('tone detection, pinyin typing recall, dialogue word segmentation, and save
   assert.ok(
     helloAudio &&
       (helloAudio.startsWith('/audio/course/f-') ||
-        /^https:\/\/res\.cloudinary\.com\/.+\/course-audio\/f-[a-f0-9]+\.mp3$/.test(helloAudio)),
+        /^https:\/\/res\.cloudinary\.com\/.+\/course-audio\/(?:course-hd\d+-)?f-[a-f0-9]+\.mp3$/.test(helloAudio)),
   );
   const maleLine = resolveCourseAudioUrl('你好！', 'male');
   assert.ok(
     maleLine &&
       (maleLine.startsWith('/audio/course/m-') ||
-        /^https:\/\/res\.cloudinary\.com\/.+\/course-audio\/m-[a-f0-9]+\.mp3$/.test(maleLine)),
+        /^https:\/\/res\.cloudinary\.com\/.+\/course-audio\/(?:course-hd\d+-)?m-[a-f0-9]+\.mp3$/.test(maleLine)),
   );
   assert.equal(resolveCourseAudioUrl('不存在的测试句子xyz', 'female'), null);
 

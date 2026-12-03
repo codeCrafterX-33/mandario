@@ -1961,6 +1961,10 @@ export const VocabularyItemScalarFieldEnum = {
   examplePinyin: 'examplePinyin',
   exampleEnglish: 'exampleEnglish',
   audioUrl: 'audioUrl',
+  trackId: 'trackId',
+  lessonNumber: 'lessonNumber',
+  lessonSlug: 'lessonSlug',
+  orderIndex: 'orderIndex',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const

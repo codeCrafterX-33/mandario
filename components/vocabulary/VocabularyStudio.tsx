@@ -11,6 +11,11 @@ import {
   Search,
 } from "lucide-react";
 import {
+  filterVocabularyEntries,
+  type CourseLessonDeck,
+} from "@/lib/course-vocabulary";
+import type { CourseTrackId } from "@/lib/chinese-course";
+import {
   buildVocabularyQuizOptions,
   resolveSelectedQuizAnswer,
   type QuizAnswerSelection,
@@ -31,12 +36,20 @@ export type VocabEntry = {
   examplePinyin: string | null;
   exampleEnglish: string | null;
   audioUrl: string | null;
+  trackId?: string | null;
+  lessonNumber?: number | null;
+  lessonSlug?: string | null;
+  lessonTitle?: string | null;
+  orderIndex?: number;
 };
 
 const DECK_PAGE_SIZE = 12;
 
 type VocabularyStudioProps = {
   fixedLevel?: number;
+  initialTrack?: CourseTrackId;
+  initialLesson?: number;
+  lessonDecks?: Record<CourseTrackId, CourseLessonDeck[]>;
   items: VocabEntry[];
   initialMastery: Record<string, number>;
   isSignedIn: boolean;
@@ -75,11 +88,20 @@ function handleTiltLeave(e: React.MouseEvent<HTMLElement>) {
 
 export function VocabularyStudio({
   fixedLevel,
+  initialLesson,
   initialMastery,
+  initialTrack,
   isSignedIn,
   items,
+  lessonDecks,
 }: VocabularyStudioProps) {
   const [selectedLevel, setSelectedLevel] = useState<number | "all">(fixedLevel ?? "all");
+  const [selectedTrack, setSelectedTrack] = useState<CourseTrackId | "all">(
+    initialTrack ?? "all",
+  );
+  const [selectedLesson, setSelectedLesson] = useState<number | "all">(
+    initialLesson ?? "all",
+  );
   const [query, setQuery] = useState("");
   const [mode, setMode] = useState<"flashcards" | "quiz">("flashcards");
   const [showPinyin, setShowPinyin] = useState(true);
@@ -90,20 +112,23 @@ export function VocabularyStudio({
   const [quizIndex, setQuizIndex] = useState(0);
   const [quizSelection, setQuizSelection] = useState<QuizAnswerSelection | null>(null);
 
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return items.filter((item) => {
-      if (selectedLevel !== "all" && item.hskLevel !== selectedLevel) {
-        return false;
-      }
-      if (!q) return true;
-      return (
-        item.hanzi.toLowerCase().includes(q) ||
-        item.pinyin.toLowerCase().includes(q) ||
-        item.english.toLowerCase().includes(q)
-      );
-    });
-  }, [items, query, selectedLevel]);
+  const filtered = useMemo(
+    () =>
+      filterVocabularyEntries(items, {
+        selectedLevel,
+        selectedTrack,
+        selectedLesson,
+        query,
+      }),
+    [items, query, selectedLesson, selectedLevel, selectedTrack],
+  );
+
+  const activeTrackDecks =
+    selectedTrack !== "all" && lessonDecks ? lessonDecks[selectedTrack] : [];
+  const activeLessonMeta =
+    selectedTrack !== "all" && selectedLesson !== "all"
+      ? activeTrackDecks.find((d) => d.number === selectedLesson) ?? null
+      : null;
 
   const deckPageCount = Math.ceil(filtered.length / DECK_PAGE_SIZE);
   const currentDeckPage = Math.min(deckPage, Math.max(0, deckPageCount - 1));
@@ -207,80 +232,176 @@ export function VocabularyStudio({
   return (
     <section className="mt-10 space-y-8">
       {/* Controls */}
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm">
-        <div className="flex flex-wrap items-center gap-2">
-          {(fixedLevel ? [fixedLevel] : ["all", 1, 2, 3, 4, 5, 6] as const).map((lvl) => (
-            <button
-              className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
-                selectedLevel === lvl
-                  ? "bg-ink text-white"
-                  : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
-              }`}
-              key={lvl}
-              onClick={() => {
-                setSelectedLevel(lvl);
-                setCardIndex(0);
-                setDeckPage(0);
-                setQuizIndex(0);
-                setIsFlipped(false);
-                setQuizSelection(null);
-              }}
-              type="button"
-            >
-              {lvl === "all" ? "All Levels" : `HSK ${lvl}`}
-            </button>
-          ))}
-        </div>
-
-        <div className="flex flex-wrap items-center gap-3">
-          <div className="relative">
-            <Search className="absolute left-3 top-2.5 text-zinc-400" size={15} />
-            <input
-              className="rounded-full border border-zinc-200 bg-paper py-1.5 pl-9 pr-4 text-sm text-ink focus:border-vermilion-400 focus:outline-none"
-              onChange={(e) => {
-                setQuery(e.target.value);
-                setCardIndex(0);
-                setDeckPage(0);
-                setQuizIndex(0);
-                setQuizSelection(null);
-              }}
-              placeholder="Search hanzi, pinyin, english..."
-              value={query}
-            />
+      <div className="space-y-3 rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm">
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="flex flex-wrap items-center gap-2">
+            {(fixedLevel ? [fixedLevel] : ["all", 1, 2, 3, 4, 5, 6] as const).map((lvl) => (
+              <button
+                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
+                  selectedLevel === lvl && selectedTrack === "all"
+                    ? "bg-ink text-white"
+                    : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
+                }`}
+                key={lvl}
+                onClick={() => {
+                  setSelectedLevel(lvl);
+                  setSelectedTrack("all");
+                  setSelectedLesson("all");
+                  setCardIndex(0);
+                  setDeckPage(0);
+                  setQuizIndex(0);
+                  setIsFlipped(false);
+                  setQuizSelection(null);
+                }}
+                type="button"
+              >
+                {lvl === "all" ? "All Levels" : `HSK ${lvl}`}
+              </button>
+            ))}
           </div>
 
-          <button
-            className="rounded-full border border-zinc-200 px-3.5 py-1.5 text-xs font-bold text-zinc-700"
-            onClick={() => setShowPinyin((prev) => !prev)}
-            type="button"
-          >
-            {showPinyin ? "Pinyin: On" : "Pinyin: Off"}
-          </button>
+          <div className="flex flex-wrap items-center gap-3">
+            <div className="relative">
+              <Search className="absolute left-3 top-2.5 text-zinc-400" size={15} />
+              <input
+                className="rounded-full border border-zinc-200 bg-paper py-1.5 pl-9 pr-4 text-sm text-ink focus:border-vermilion-400 focus:outline-none"
+                onChange={(e) => {
+                  setQuery(e.target.value);
+                  setCardIndex(0);
+                  setDeckPage(0);
+                  setQuizIndex(0);
+                  setQuizSelection(null);
+                }}
+                placeholder="Search hanzi, pinyin, english..."
+                value={query}
+              />
+            </div>
 
-          <div className="flex rounded-full bg-zinc-100 p-1">
             <button
-              className={`rounded-full px-4 py-1 text-xs font-bold transition ${
-                mode === "flashcards" ? "bg-white text-ink shadow-sm" : "text-zinc-600"
-              }`}
-              onClick={() => setMode("flashcards")}
+              className="rounded-full border border-zinc-200 px-3.5 py-1.5 text-xs font-bold text-zinc-700"
+              onClick={() => setShowPinyin((prev) => !prev)}
               type="button"
             >
-              Flashcards
+              {showPinyin ? "Pinyin: On" : "Pinyin: Off"}
             </button>
-            <button
-              className={`rounded-full px-4 py-1 text-xs font-bold transition ${
-                mode === "quiz" ? "bg-white text-ink shadow-sm" : "text-zinc-600"
-              }`}
-              onClick={() => {
-                setMode("quiz");
-                setQuizSelection(null);
-              }}
-              type="button"
-            >
-              Quick Quiz
-            </button>
+
+            <div className="flex rounded-full bg-zinc-100 p-1">
+              <button
+                className={`rounded-full px-4 py-1 text-xs font-bold transition ${
+                  mode === "flashcards" ? "bg-white text-ink shadow-sm" : "text-zinc-600"
+                }`}
+                onClick={() => setMode("flashcards")}
+                type="button"
+              >
+                Flashcards
+              </button>
+              <button
+                className={`rounded-full px-4 py-1 text-xs font-bold transition ${
+                  mode === "quiz" ? "bg-white text-ink shadow-sm" : "text-zinc-600"
+                }`}
+                onClick={() => {
+                  setMode("quiz");
+                  setQuizSelection(null);
+                }}
+                type="button"
+              >
+                Quick Quiz
+              </button>
+            </div>
           </div>
         </div>
+
+        {lessonDecks && (
+          <div className="space-y-2 border-t border-zinc-100 pt-3">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                Lesson Decks
+              </span>
+              {(
+                [
+                  { id: "all", label: "All Decks" },
+                  { id: "hsk-1", label: "HSK 1 Lessons (1–12)" },
+                  { id: "elementary-1", label: "Elementary I Lessons (1–30)" },
+                ] as const
+              ).map((trackOpt) => (
+                <button
+                  className={`rounded-full px-3 py-1 text-xs font-bold transition ${
+                    selectedTrack === trackOpt.id
+                      ? "bg-vermilion-600 text-white"
+                      : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
+                  }`}
+                  key={trackOpt.id}
+                  onClick={() => {
+                    setSelectedTrack(trackOpt.id);
+                    setSelectedLesson("all");
+                    if (trackOpt.id !== "all") {
+                      setSelectedLevel(1);
+                    }
+                    setCardIndex(0);
+                    setDeckPage(0);
+                    setQuizIndex(0);
+                    setIsFlipped(false);
+                    setQuizSelection(null);
+                  }}
+                  type="button"
+                >
+                  {trackOpt.label}
+                </button>
+              ))}
+            </div>
+
+            {selectedTrack !== "all" && activeTrackDecks.length > 0 && (
+              <div className="flex flex-wrap items-center gap-1.5">
+                <button
+                  className={`rounded-full px-2.5 py-1 text-xs font-bold transition ${
+                    selectedLesson === "all"
+                      ? "bg-ink text-white"
+                      : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
+                  }`}
+                  onClick={() => {
+                    setSelectedLesson("all");
+                    setCardIndex(0);
+                    setDeckPage(0);
+                    setQuizIndex(0);
+                    setIsFlipped(false);
+                    setQuizSelection(null);
+                  }}
+                  type="button"
+                >
+                  All Lessons
+                </button>
+                {activeTrackDecks.map((deck) => (
+                  <button
+                    className={`rounded-full px-2.5 py-1 text-xs font-bold transition ${
+                      selectedLesson === deck.number
+                        ? "bg-ink text-white"
+                        : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
+                    }`}
+                    key={deck.number}
+                    onClick={() => {
+                      setSelectedLesson(deck.number);
+                      setCardIndex(0);
+                      setDeckPage(0);
+                      setQuizIndex(0);
+                      setIsFlipped(false);
+                      setQuizSelection(null);
+                    }}
+                    title={`Lesson ${deck.number}: ${deck.title} (${deck.chinese})`}
+                    type="button"
+                  >
+                    L{deck.number}
+                  </button>
+                ))}
+                {activeLessonMeta && (
+                  <span className="ml-2 text-xs font-semibold text-zinc-500">
+                    Lesson {activeLessonMeta.number} · {activeLessonMeta.title} ·{" "}
+                    {activeLessonMeta.chinese} ({filtered.length} words)
+                  </span>
+                )}
+              </div>
+            )}
+          </div>
+        )}
       </div>
 
       {filtered.length === 0 ? (

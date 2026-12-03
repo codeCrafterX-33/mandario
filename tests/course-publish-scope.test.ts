@@ -11,6 +11,7 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
   const lessonTracks: string[] = [];
   const audioTracks: string[] = [];
   const cleanupTracks: string[] = [];
+  const vocabCleanupTracks: string[] = [];
   let disconnected!: () => void;
   const done = new Promise<void>(resolve => { disconnected = resolve; });
   process.argv = [originalArgv[0], "publish-course-content-db.ts", `--track=${track}`];
@@ -26,7 +27,10 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
           { slug: "elementary-hello", trackId: "elementary-1", words: [], steps: [] },
           { slug: "hsk-hello", trackId: "hsk-1", words: [], steps: [] },
         ],
-        courseTracks: { "hsk-1": { units: [] }, "elementary-1": { units: [] } },
+        courseTracks: {
+          "hsk-1": { units: [], lessons: [] },
+          "elementary-1": { units: [], lessons: [] },
+        },
       },
       [path.join(root, "lib/prismadb.ts")]: { prismadb: {
         courseLesson: {
@@ -37,7 +41,15 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
           deleteMany: async ({ where }: { where: { trackId: string } }) => { cleanupTracks.push(where.trackId); },
           groupBy: async () => [],
         },
-        $executeRaw: async (_strings: TemplateStringsArray, _ids: string[], tracks: string[]) => { audioTracks.push(...tracks); },
+        vocabularyItem: {
+          deleteMany: async ({ where }: { where: { trackId: string } }) => { vocabCleanupTracks.push(where.trackId); },
+          groupBy: async () => [],
+        },
+        $executeRaw: async (strings: TemplateStringsArray, _first: unknown, second: unknown) => {
+          if (strings.join("").includes('"course_audio"') && Array.isArray(second)) {
+            audioTracks.push(...(second as string[]));
+          }
+        },
         $disconnect: async () => { disconnected(); },
       } },
     });
@@ -46,6 +58,7 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
     assert.deepEqual(lessonTracks, [track]);
     assert.deepEqual(audioTracks, [track]);
     assert.deepEqual(cleanupTracks, [track]);
+    assert.deepEqual(vocabCleanupTracks, [track]);
   } finally {
     process.argv = originalArgv;
   }

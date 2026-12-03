@@ -11,6 +11,7 @@ import { randomUUID } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { Prisma } from '../generated/prisma/client';
 import { allCourseLessons, courseTracks, type CourseTrackId } from '../lib/chinese-course';
+import { buildCourseVocabularyEntries } from '../lib/course-vocabulary';
 import { prismadb } from '../lib/prismadb';
 
 config({ path: ['.env.local', '.env'], quiet: true });
@@ -110,9 +111,97 @@ async function syncAudio() {
   }
 }
 
+async function syncVocabulary() {
+  const entries = buildCourseVocabularyEntries(requestedTrack ?? undefined);
+  const CHUNK_SIZE = 200;
+
+  for (let i = 0; i < entries.length; i += CHUNK_SIZE) {
+    const chunk = entries.slice(i, i + CHUNK_SIZE);
+    const ids = chunk.map((e) => e.id);
+    const hskLevels = chunk.map((e) => e.hskLevel);
+    const hanzis = chunk.map((e) => e.hanzi);
+    const pinyins = chunk.map((e) => e.pinyin);
+    const englishes = chunk.map((e) => e.english);
+    const partOfSpeeches = chunk.map((e) => e.partOfSpeech);
+    const exampleHanzis = chunk.map((e) => e.exampleHanzi);
+    const examplePinyins = chunk.map((e) => e.examplePinyin);
+    const exampleEnglishes = chunk.map((e) => e.exampleEnglish);
+    const audioUrls = chunk.map((e) => e.audioUrl);
+    const trackIds = chunk.map((e) => e.trackId);
+    const lessonNumbers = chunk.map((e) => e.lessonNumber);
+    const lessonSlugs = chunk.map((e) => e.lessonSlug);
+    const orderIndices = chunk.map((e) => e.orderIndex);
+
+    await prismadb.$executeRaw`
+      INSERT INTO "vocabulary_items" (
+        "id", "hskLevel", "hanzi", "pinyin", "english", "partOfSpeech",
+        "exampleHanzi", "examplePinyin", "exampleEnglish", "audioUrl",
+        "trackId", "lessonNumber", "lessonSlug", "orderIndex",
+        "createdAt", "updatedAt"
+      )
+      SELECT
+        id, hsk_level, hanzi, pinyin, english, part_of_speech,
+        example_hanzi, example_pinyin, example_english, audio_url,
+        track_id, lesson_number, lesson_slug, order_index,
+        NOW(), NOW()
+      FROM UNNEST(
+        ${ids}::text[],
+        ${hskLevels}::int4[],
+        ${hanzis}::text[],
+        ${pinyins}::text[],
+        ${englishes}::text[],
+        ${partOfSpeeches}::text[],
+        ${exampleHanzis}::text[],
+        ${examplePinyins}::text[],
+        ${exampleEnglishes}::text[],
+        ${audioUrls}::text[],
+        ${trackIds}::text[],
+        ${lessonNumbers}::int4[],
+        ${lessonSlugs}::text[],
+        ${orderIndices}::int4[]
+      ) AS t(
+        id, hsk_level, hanzi, pinyin, english, part_of_speech,
+        example_hanzi, example_pinyin, example_english, audio_url,
+        track_id, lesson_number, lesson_slug, order_index
+      )
+      ON CONFLICT ("id")
+      DO UPDATE SET
+        "hskLevel" = EXCLUDED."hskLevel",
+        "hanzi" = EXCLUDED."hanzi",
+        "pinyin" = EXCLUDED."pinyin",
+        "english" = EXCLUDED."english",
+        "partOfSpeech" = EXCLUDED."partOfSpeech",
+        "exampleHanzi" = EXCLUDED."exampleHanzi",
+        "examplePinyin" = EXCLUDED."examplePinyin",
+        "exampleEnglish" = EXCLUDED."exampleEnglish",
+        "audioUrl" = EXCLUDED."audioUrl",
+        "trackId" = EXCLUDED."trackId",
+        "lessonNumber" = EXCLUDED."lessonNumber",
+        "lessonSlug" = EXCLUDED."lessonSlug",
+        "orderIndex" = EXCLUDED."orderIndex",
+        "updatedAt" = NOW()
+    `;
+  }
+
+  // Prune stale course-synced vocabulary rows without touching manual seed rows (trackId IS NULL).
+  const tracksToPrune: CourseTrackId[] = requestedTrack
+    ? [requestedTrack]
+    : ['hsk-1', 'elementary-1'];
+  for (const tid of tracksToPrune) {
+    const validIds = entries.filter((e) => e.trackId === tid).map((e) => e.id);
+    await prismadb.vocabularyItem.deleteMany({
+      where: {
+        trackId: tid,
+        id: { notIn: validIds },
+      },
+    });
+  }
+}
+
 async function main() {
   await syncLessons();
   await syncAudio();
+  await syncVocabulary();
 
   const lessonsByTrack = await prismadb.courseLesson.groupBy({
     by: ['trackId'],
@@ -126,11 +215,21 @@ async function main() {
     orderBy: { trackId: 'asc' },
   });
 
+  const vocabularyByTrack = await prismadb.vocabularyItem.groupBy({
+    by: ['trackId'],
+    _count: { _all: true },
+    orderBy: { trackId: 'asc' },
+  });
+
   console.log(
     JSON.stringify({
       ok: true,
       lessonsByTrack: lessonsByTrack.map((r) => ({ trackId: r.trackId, count: r._count._all })),
       audioByTrack: audioByTrack.map((r) => ({ trackId: r.trackId, count: r._count._all })),
+      vocabularyByTrack: vocabularyByTrack.map((r) => ({
+        trackId: r.trackId ?? 'seed',
+        count: r._count._all,
+      })),
     }),
   );
 }

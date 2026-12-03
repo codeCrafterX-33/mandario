@@ -2,44 +2,140 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
-import { VocabularyStudio } from "@/components/vocabulary/VocabularyStudio";
-import { isClerkConfigured } from "@/lib/env-flags";
+import { courseTracks, type CourseTrackId } from "@/lib/chinese-course";
+import {
+  buildCourseVocabularyEntries,
+  getCourseLessonDecks,
+  parseVocabularyQuery,
+} from "@/lib/course-vocabulary";
+import { VocabularyStudio, type VocabEntry } from "@/components/vocabulary/VocabularyStudio";
+import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
 
-export default async function VocabularyPage({ searchParams }: { searchParams: Promise<{ level?: string }> }) {
-  const { level: levelParam } = await searchParams;
-  const level = /^[1-6]$/.test(levelParam ?? "") ? Number(levelParam) : undefined;
-  const returnUrl = level ? `/vocabulary?level=${level}` : "/vocabulary";
-  const userId = isClerkConfigured() ? await syncCurrentClerkUser() : null;
-  if (!userId) redirect(`/sign-in?redirect_url=${encodeURIComponent(returnUrl)}`);
-  if (!(await canAccessLearningLibrary(userId))) redirect("/profile");
+export default async function VocabularyPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ level?: string; track?: string; lesson?: string }>;
+}) {
+  const params = await searchParams;
+  const { level, track, lesson } = parseVocabularyQuery(params);
 
-  const [items, progressRows] = await Promise.all([
-    prismadb.vocabularyItem.findMany({
-      where: level ? { hskLevel: level } : undefined,
-      orderBy: [{ hskLevel: "asc" }, { createdAt: "asc" }],
-    }),
-    prismadb.vocabularyProgress.findMany({
-      where: { userId },
-      select: { vocabularyId: true, masteryLevel: true },
-    }),
-  ]);
+  const queryParts = new URLSearchParams();
+  if (level) queryParts.set("level", String(level));
+  if (track) queryParts.set("track", track);
+  if (lesson) queryParts.set("lesson", String(lesson));
+  const queryString = queryParts.toString();
+  const returnUrl = queryString ? `/vocabulary?${queryString}` : "/vocabulary";
+
+  const clerkEnabled = isClerkConfigured();
+  const userId = clerkEnabled ? await syncCurrentClerkUser() : null;
+  if (clerkEnabled && !userId) {
+    redirect(`/sign-in?redirect_url=${encodeURIComponent(returnUrl)}`);
+  }
+  if (userId && !(await canAccessLearningLibrary(userId))) {
+    redirect("/profile");
+  }
+
+  const dbEnabled = isDatabaseConfigured();
+  const [dbItems, progressRows] = dbEnabled
+    ? await Promise.all([
+        prismadb.vocabularyItem.findMany({
+          where: level && !track ? { hskLevel: level } : undefined,
+          orderBy: [
+            { hskLevel: "asc" },
+            { lessonNumber: "asc" },
+            { orderIndex: "asc" },
+            { createdAt: "asc" },
+          ],
+        }),
+        userId
+          ? prismadb.vocabularyProgress.findMany({
+              where: { userId },
+              select: { vocabularyId: true, masteryLevel: true },
+            })
+          : Promise.resolve([]),
+      ])
+    : [[], []];
+
+  const lessonTitleLookup = new Map<string, string>();
+  for (const tid of ["hsk-1", "elementary-1"] as const) {
+    for (const item of courseTracks[tid].lessons) {
+      lessonTitleLookup.set(`${tid}:${item.number}`, item.title);
+    }
+  }
+
+  const items: VocabEntry[] = dbEnabled
+    ? dbItems.map((item) => ({
+        id: item.id,
+        hskLevel: item.hskLevel,
+        hanzi: item.hanzi,
+        pinyin: item.pinyin,
+        english: item.english,
+        partOfSpeech: item.partOfSpeech,
+        exampleHanzi: item.exampleHanzi,
+        examplePinyin: item.examplePinyin,
+        exampleEnglish: item.exampleEnglish,
+        audioUrl: item.audioUrl,
+        trackId: item.trackId,
+        lessonNumber: item.lessonNumber,
+        lessonSlug: item.lessonSlug,
+        lessonTitle:
+          item.trackId && item.lessonNumber
+            ? lessonTitleLookup.get(`${item.trackId}:${item.lessonNumber}`) ?? null
+            : null,
+        orderIndex: item.orderIndex,
+      }))
+    : buildCourseVocabularyEntries();
 
   const masteryById = Object.fromEntries(
     progressRows.map((row) => [row.vocabularyId, row.masteryLevel]),
   );
 
+  const lessonDecks: Record<CourseTrackId, ReturnType<typeof getCourseLessonDecks>> = {
+    "hsk-1": getCourseLessonDecks("hsk-1"),
+    "elementary-1": getCourseLessonDecks("elementary-1"),
+  };
+
+  const activeTrack: CourseTrackId | undefined =
+    track ?? (lesson ? "hsk-1" : undefined);
+  const activeLessonDeck =
+    activeTrack && lesson
+      ? lessonDecks[activeTrack].find((d) => d.number === lesson)
+      : undefined;
+
+  const heading = activeLessonDeck
+    ? `${activeTrack === "hsk-1" ? "Mandario HSK 1" : "Elementary I"} · Lesson ${activeLessonDeck.number} Flashcards`
+    : level
+      ? `HSK ${level} Flashcards & Recall`
+      : "HSK 1–6 Flashcards & Recall";
+
   return (
     <main className="min-h-screen bg-paper px-5 py-16 sm:px-8">
       <div className="mx-auto max-w-6xl">
-        {level ? <Link className="mb-6 inline-block text-sm font-bold text-ink" href={`/hsk-exams/level-${level}`} prefetch={false}>← HSK {level}</Link> : null}
+        {activeLessonDeck ? (
+          <Link
+            className="mb-6 inline-block text-sm font-bold text-ink"
+            href={`/learn/${activeLessonDeck.slug}`}
+            prefetch={false}
+          >
+            ← Back to Lesson {activeLessonDeck.number}: {activeLessonDeck.title}
+          </Link>
+        ) : level ? (
+          <Link
+            className="mb-6 inline-block text-sm font-bold text-ink"
+            href={`/hsk-exams/level-${level}`}
+            prefetch={false}
+          >
+            ← HSK {level}
+          </Link>
+        ) : null}
         <p className="text-xs font-bold uppercase tracking-widest text-vermilion-600">
           Vocabulary Studio
         </p>
         <h1 className="mt-3 text-4xl font-black tracking-tight text-ink sm:text-5xl">
-          {level ? `HSK ${level} Flashcards & Recall` : "HSK 1–6 Flashcards & Recall"}
+          {heading}
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-600">
           Study Mandarin characters with pinyin, audio pronunciation, and real example sentences,
@@ -48,21 +144,13 @@ export default async function VocabularyPage({ searchParams }: { searchParams: P
 
         <VocabularyStudio
           fixedLevel={level}
-          key={level ?? "all"}
+          initialLesson={lesson}
+          initialTrack={activeTrack}
+          key={`${level ?? "all"}:${activeTrack ?? "all"}:${lesson ?? "all"}`}
           initialMastery={masteryById}
-          isSignedIn
-          items={items.map((item) => ({
-            id: item.id,
-            hskLevel: item.hskLevel,
-            hanzi: item.hanzi,
-            pinyin: item.pinyin,
-            english: item.english,
-            partOfSpeech: item.partOfSpeech,
-            exampleHanzi: item.exampleHanzi,
-            examplePinyin: item.examplePinyin,
-            exampleEnglish: item.exampleEnglish,
-            audioUrl: item.audioUrl,
-          }))}
+          isSignedIn={Boolean(userId)}
+          items={items}
+          lessonDecks={lessonDecks}
         />
       </div>
     </main>
