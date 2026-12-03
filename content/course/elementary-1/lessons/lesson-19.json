@@ -1,0 +1,618 @@
+{
+  "slug": "fixing-the-heater",
+  "number": 19,
+  "unitNumber": 4,
+  "title": "Fixing the heater",
+  "chinese": "暖气还没有修好",
+  "pinyin": "nuǎnqì hái méiyǒu xiūhǎo",
+  "subtitle": "Express results of actions with resultative complements (好 / 完 / 见 / 开 / 上) and 遍.",
+  "minutes": 20,
+  "color": "jade",
+  "defaultPinyin": true,
+  "goals": [
+    "Build resultative complements: 修好, 做完, 看见, 听见, 打开, 关上",
+    "Negate resultative complements properly with 没 / 还没有 (never 不)",
+    "Count whole-process repetitions with 遍 (e.g. 看了一遍)"
+  ],
+  "words": [
+    {
+      "hanzi": "暖气",
+      "pinyin": "nuǎnqì",
+      "pos": "n.",
+      "meaning": "central heating, heater",
+      "hint": "暖 (warm) + 气 (air/steam).",
+      "example": { "zh": "宿舍的暖气还没有修好。", "pinyin": "Sùshè de nuǎnqì hái méiyǒu xiūhǎo.", "en": "The dorm's heater still hasn't been fixed." }
+    },
+    {
+      "hanzi": "修",
+      "pinyin": "xiū",
+      "pos": "v.",
+      "meaning": "to repair, to fix",
+      "hint": "修好 = finish fixing properly.",
+      "example": { "zh": "师傅正在修暖气。", "pinyin": "Shīfu zhèngzài xiū nuǎnqì.", "en": "The repairman is fixing the heater right now." }
+    },
+    {
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "pos": "adj./v.",
+      "meaning": "broken, bad",
+      "hint": "坏了 = it broke!",
+      "example": { "zh": "我的空调坏了。", "pinyin": "Wǒ de kōngtiáo huài le.", "en": "My air conditioner broke." }
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "pos": "v.",
+      "meaning": "to finish (resultative complement)",
+      "hint": "做完 = finish doing; 吃完 = finish eating; 看完 = finish reading/watching.",
+      "example": { "zh": "我写完作业了。", "pinyin": "Wǒ xiěwán zuòyè le.", "en": "I finished writing my homework." }
+    },
+    {
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "pos": "v.",
+      "meaning": "to see (look + perceive)",
+      "hint": "看 is “look”; 看见 means your eyes actually spotted it!",
+      "example": { "zh": "你看见我的钥匙了吗？", "pinyin": "Nǐ kànjiàn wǒ de yàoshi le ma?", "en": "Did you see my keys?" }
+    },
+    {
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "pos": "v.",
+      "meaning": "to hear (listen + perceive)",
+      "hint": "听 is “listen”; 听见 means the sound reached your ears.",
+      "example": { "zh": "外面太吵，我没听见。", "pinyin": "Wàimian tài chǎo, wǒ méi tīngjiàn.", "en": "It's too noisy outside — I didn't hear." }
+    },
+    {
+      "hanzi": "打开",
+      "pinyin": "dǎkāi",
+      "pos": "v.",
+      "meaning": "to open; to turn on",
+      "hint": "打开窗户 = open the window; 打开电脑 = turn on the computer.",
+      "example": { "zh": "请打开窗户透透气。", "pinyin": "Qǐng dǎkāi chuānghu tòutouqì.", "en": "Please open the window for some fresh air." }
+    },
+    {
+      "hanzi": "关上",
+      "pinyin": "guānshàng",
+      "pos": "v.",
+      "meaning": "to close, to shut",
+      "hint": "关上门 = close the door; 关上窗户 = close the window.",
+      "example": { "zh": "外面很冷，快关上门吧。", "pinyin": "Wàimian hěn lěng, kuài guānshàng mén ba.", "en": "It's cold outside — hurry and close the door." }
+    },
+    {
+      "hanzi": "窗户",
+      "pinyin": "chuānghu",
+      "pos": "n.",
+      "meaning": "window",
+      "hint": "Second syllable is neutral.",
+      "example": { "zh": "我关上了窗户。", "pinyin": "Wǒ guānshàng le chuānghu.", "en": "I closed the window." }
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "pos": "adj.",
+      "meaning": "cold",
+      "hint": "冬天很冷 = winter is very cold.",
+      "example": { "zh": "今天房间里有点儿冷。", "pinyin": "Jīntiān fángjiān lǐ yǒudiǎnr lěng.", "en": "It's a bit cold in the room today." }
+    },
+    {
+      "hanzi": "暖和",
+      "pinyin": "nuǎnhuo",
+      "pos": "adj.",
+      "meaning": "warm, cozy",
+      "hint": "Used for rooms, weather, and clothing (never food/drinks — use 热 for those!).",
+      "example": { "zh": "暖气修好了，屋里真暖和！", "pinyin": "Nuǎnqì xiūhǎo le, wūlǐ zhēn nuǎnhuo!", "en": "The heater is fixed — the room is so cozy and warm!" }
+    },
+    {
+      "hanzi": "师傅",
+      "pinyin": "shīfu",
+      "pos": "n.",
+      "meaning": "master worker, technician, driver (polite address)",
+      "hint": "Warm, respectful way to address repair technicians, chefs, and taxi drivers.",
+      "example": { "zh": "师傅，麻烦您看看暖气。", "pinyin": "Shīfu, máfan nín kànkan nuǎnqì.", "en": "Technician, could you please check the heater?" }
+    },
+    {
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "pos": "m.",
+      "meaning": "time (from start to finish)",
+      "hint": "Use 遍 when you go through a whole text, song, or process from beginning to end.",
+      "example": { "zh": "这篇课文我读了三遍。", "pinyin": "Zhè piān kèwén wǒ dú le sān biàn.", "en": "I read this text three times from start to finish." }
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎnchá",
+      "pos": "v.",
+      "meaning": "to inspect, to check",
+      "hint": "检查一遍 = check through once.",
+      "example": { "zh": "师傅认真检查了一遍。", "pinyin": "Shīfu rènzhēn jiǎnchá le yí biàn.", "en": "The technician checked it thoroughly once." }
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "pos": "v.",
+      "meaning": "to prepare, get ready",
+      "hint": "准备好了 = all ready!",
+      "example": { "zh": "你准备好了吗？", "pinyin": "Nǐ zhǔnbèi hǎo le ma?", "en": "Are you all ready?" }
+    },
+    {
+      "hanzi": "钥匙",
+      "pinyin": "yàoshi",
+      "pos": "n.",
+      "meaning": "key",
+      "hint": "Second syllable is neutral.",
+      "example": { "zh": "我找到钥匙了！", "pinyin": "Wǒ zhǎodào yàoshi le!", "en": "I found the keys!" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g19-resultatives",
+      "title": "Resultative complements (V + 好 / 完 / 见 / 开 / 上)",
+      "formula": "[Action Verb] + [Result Complement] + (了) + [Object]",
+      "summary": "Attach a one-syllable result right onto a verb to show what the action achieved: 修好 (fixed properly), 写完 (finished writing), 看见 (saw), 打开 (opened), 关上 (closed shut).",
+      "examples": [
+        { "zh": "暖气修好了！", "pinyin": "Nuǎnqì xiūhǎo le!", "en": "The heater is fixed!" },
+        { "zh": "我已经做完作业了。", "pinyin": "Wǒ yǐjīng zuòwán zuòyè le.", "en": "I've already finished my homework." },
+        { "zh": "我看见林老师了。", "pinyin": "Wǒ kànjiàn Lín lǎoshī le.", "en": "I saw Teacher Lin." }
+      ]
+    },
+    {
+      "id": "g19-negate-result",
+      "title": "Negating resultatives with 没(有) / 还没有",
+      "formula": "[Subject] + (还)没(有) + [Verb + Result]  (no 了!)",
+      "summary": "Because a result hasn't happened yet, negate resultative verbs with 没 / 还没有 — and drop 了!",
+      "examples": [
+        { "zh": "暖气还没有修好。", "pinyin": "Nuǎnqì hái méiyǒu xiūhǎo.", "en": "The heater still hasn't been fixed." },
+        { "zh": "我没听见你说什么。", "pinyin": "Wǒ méi tīngjiàn nǐ shuō shénme.", "en": "I didn't hear what you said." }
+      ],
+      "watchOut": "Never keep 了 when negating with 没: say 还没有修好 (not *还没有修好了)."
+    },
+    {
+      "id": "g19-bian",
+      "title": "Whole-process repetitions with 遍 (biàn)",
+      "formula": "[Verb] + 了 + [Number] + 遍 + [Object]",
+      "summary": "While 次 (cì) counts general occurrences, 遍 specifically counts doing something all the way from beginning to end (reading a text, checking a heater, playing a recording).",
+      "examples": [
+        { "zh": "请再说一遍。", "pinyin": "Qǐng zài shuō yí biàn.", "en": "Please say that one more time." },
+        { "zh": "师傅检查了两遍。", "pinyin": "Shīfu jiǎnchá le liǎng biàn.", "en": "The technician checked it through twice." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Topic] + [Status] + [Verb + Result]",
+    "slots": [
+      {
+        "id": "topic",
+        "label": "Item",
+        "options": [
+          { "zh": "暖气", "pinyin": "Nuǎnqì", "en": "The heater" },
+          { "zh": "作业", "pinyin": "Zuòyè", "en": "The homework" },
+          { "zh": "晚饭", "pinyin": "Wǎnfàn", "en": "Dinner" }
+        ]
+      },
+      {
+        "id": "status",
+        "label": "Status",
+        "options": [
+          { "zh": "已经", "pinyin": "yǐjīng", "en": "has already been" },
+          { "zh": "还没有", "pinyin": "hái méiyǒu", "en": "still hasn't been" }
+        ]
+      },
+      {
+        "id": "action",
+        "label": "Verb + Result",
+        "options": [
+          { "zh": "修好", "pinyin": "xiūhǎo", "en": "fixed" },
+          { "zh": "做完", "pinyin": "zuòwán", "en": "finished" },
+          { "zh": "准备好", "pinyin": "zhǔnbèi hǎo", "en": "prepared" }
+        ]
+      }
+    ],
+    "zhTemplate": "{topic}{status}{action}。",
+    "pinyinTemplate": "{topic} {status} {action}.",
+    "enTemplate": "{topic} {status} {action}.",
+    "noteTitle": "Action + Result glue tightly together",
+    "noteBody": "Nothing goes between 修 and 好 in 修好 — they work as one resultative unit!"
+  },
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "房间里怎么这么冷？暖气还没有修好吗？",
+      "pinyin": "Fángjiān lǐ zěnme zhème lěng? Nuǎnqì hái méiyǒu xiūhǎo ma?",
+      "english": "Why is it so cold in the room? Still hasn't the heater been fixed?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Roommate",
+      "chinese": "师傅刚来检查了一遍，说一个小零件坏了。",
+      "pinyin": "Shīfu gāng lái jiǎnchá le yí biàn, shuō yí ge xiǎo língjiàn huài le.",
+      "english": "The technician just came and checked it through once; he said a small part broke."
+    },
+    {
+      "speaker": "You",
+      "chinese": "那我们先把窗户关上吧！他什么时候能修好？",
+      "pinyin": "Nà wǒmen xiān bǎ chuānghu guānshàng ba! Tā shénme shíhou néng xiūhǎo?",
+      "english": "Then let's close the window first! When can he finish fixing it?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Roommate",
+      "chinese": "他说下午三点以前一定能修好，晚上屋里就暖和了。",
+      "pinyin": "Tā shuō xiàwǔ sān diǎn yǐqián yídìng néng xiūhǎo, wǎnshang wūlǐ jiù nuǎnhuo le.",
+      "english": "He said he'll definitely finish fixing it before 3 PM, so the room will be cozy tonight."
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Waiting for the heater repair",
+      "setting": "Shivering in the dorm on a crisp winter morning.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "房间里怎么这么冷？暖气还没有修好吗？",
+          "pinyin": "Fángjiān lǐ zěnme zhème lěng? Nuǎnqì hái méiyǒu xiūhǎo ma?",
+          "english": "Why is it so cold in the room? Still hasn't the heater been fixed?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Roommate",
+          "chinese": "师傅刚来检查了一遍，说一个小零件坏了。",
+          "pinyin": "Shīfu gāng lái jiǎnchá le yí biàn, shuō yí ge xiǎo língjiàn huài le.",
+          "english": "The technician just came and checked it through once; he said a small part broke."
+        },
+        {
+          "speaker": "You",
+          "chinese": "那我们先把窗户关上吧！他什么时候能修好？",
+          "pinyin": "Nà wǒmen xiān bǎ chuānghu guānshàng ba! Tā shénme shíhou néng xiūhǎo?",
+          "english": "Then let's close the window first! When can he finish fixing it?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Roommate",
+          "chinese": "他说下午三点以前一定能修好，晚上屋里就暖和了。",
+          "pinyin": "Tā shuō xiàwǔ sān diǎn yǐqián yídìng néng xiūhǎo, wǎnshang wūlǐ jiù nuǎnhuo le.",
+          "english": "He said he'll definitely finish fixing it before 3 PM, so the room will be cozy tonight."
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Did you see my keys?",
+      "setting": "Getting ready to leave for class in a hurry.",
+      "lines": [
+        {
+          "speaker": "Lin",
+          "chinese": "你准备好了吗？我们要迟到了！",
+          "pinyin": "Nǐ zhǔnbèi hǎo le ma? Wǒmen yào chídào le!",
+          "english": "Are you ready? We're going to be late!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "等等，你看见我的宿舍钥匙了吗？",
+          "pinyin": "Děngdeng, nǐ kànjiàn wǒ de sùshè yàoshi le ma?",
+          "english": "Wait a second, did you see my dorm keys?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "刚才我没看见。你打开书包再找一遍吧！",
+          "pinyin": "Gāngcái wǒ méi kànjiàn. Nǐ dǎkāi shūbāo zài zhǎo yí biàn ba!",
+          "english": "I didn't see them just now. Open your backpack and check through one more time!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "哈哈，找到了！就在书包里边。",
+          "pinyin": "Hāhā, zhǎodào le! Jiù zài shūbāo lǐbian.",
+          "english": "Haha, found them! Right inside my backpack.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "meaning": "to finish, complete",
+      "focus": "Roof radical 宀 + 元",
+      "strokeNote": "Write the roof 宀 on top, then 元 underneath with its sweeping curved hook.",
+      "paths": ["M100 28 L100 50", "M44 52 L38 78", "M44 52 L156 52 L148 76", "M66 86 L134 86", "M42 114 L158 114", "M84 114 Q76 148 44 170", "M114 114 L114 156 Q114 168 142 168 L164 168 L162 150"]
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaning": "to open; to turn on",
+      "focus": "Two horizontals + left sweep + vertical",
+      "strokeNote": "Top horizontal, wider second horizontal, left curved sweep, then straight vertical down.",
+      "paths": ["M52 52 L148 52", "M32 98 L168 98", "M74 52 Q72 128 46 168", "M128 52 L128 170"]
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "meaning": "to close, turn off",
+      "focus": "Two top dots + 天",
+      "strokeNote": "Left dot, right flick, two horizontal bars, then the sweeping legs of 人.",
+      "paths": ["M66 36 L80 62", "M134 32 L116 62", "M54 78 L146 78", "M36 114 L164 114", "M100 78 Q94 134 42 168", "M100 116 Q128 148 166 168"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l19-heater-not-fixed",
+      "prompt": "Say “The heater still hasn't been fixed.”",
+      "english": "The heater still hasn't been fixed.",
+      "tokens": [
+        { "zh": "暖气", "pinyin": "nuǎnqì" },
+        { "zh": "还", "pinyin": "hái" },
+        { "zh": "没有", "pinyin": "méiyǒu" },
+        { "zh": "修好。", "pinyin": "xiūhǎo." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use 还没有 + Verb + Result (no 了 at the end)."
+    },
+    {
+      "id": "l19-finish-hw",
+      "prompt": "Say “I have already finished writing my homework.”",
+      "english": "I have already finished writing my homework.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "已经", "pinyin": "yǐjīng" },
+        { "zh": "写完", "pinyin": "xiěwán" },
+        { "zh": "作业了。", "pinyin": "zuòyè le." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "写 + 完 (finished writing) + 作业 + 了."
+    },
+    {
+      "id": "l19-close-door",
+      "prompt": "Tell someone: “Please close the door.”",
+      "english": "Please close the door.",
+      "tokens": [
+        { "zh": "请", "pinyin": "qǐng" },
+        { "zh": "关上", "pinyin": "guānshàng" },
+        { "zh": "门。", "pinyin": "mén." }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "关 + 上 means “close shut”."
+    },
+    {
+      "id": "l19-check-once",
+      "prompt": "Say “The technician checked it through once.”",
+      "english": "The technician checked it through once.",
+      "tokens": [
+        { "zh": "师傅", "pinyin": "shīfu" },
+        { "zh": "检查了", "pinyin": "jiǎnchá le" },
+        { "zh": "一遍。", "pinyin": "yí biàn." }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "遍 counts a full start-to-finish inspection."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l19-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Choose the result complement for “finish doing” homework.",
+      "sentenceBefore": "我已经做",
+      "sentenceAfter": "作业了。",
+      "englishHint": "I have already finished my homework.",
+      "options": [
+        { "text": "完", "explanation": "Correct! 做完 = finish doing." },
+        { "text": "见", "explanation": "见 is for perception (看见, 听见), not finishing tasks." },
+        { "text": "开", "explanation": "开 means “open”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Say “It's too noisy — I didn't hear.”",
+      "sentenceBefore": "外面太吵了，我没",
+      "sentenceAfter": "。",
+      "englishHint": "It's too noisy outside, I didn't hear.",
+      "options": [
+        { "text": "听见", "explanation": "Spot on! 听见 means “hear (perceive the sound)”." },
+        { "text": "听见了", "explanation": "Drop 了 when negating with 没!" },
+        { "text": "打开", "explanation": "打开 means “open / turn on”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. When will the heater be fixed?",
+      "audioText": "师傅说下午三点以前一定能修好暖气。",
+      "englishHint": "The technician said he can definitely finish fixing the heater before 3 PM.",
+      "options": [
+        { "text": "Before 3:00 PM", "explanation": "Correct! 下午三点以前 = before 3 PM." },
+        { "text": "Tomorrow morning", "explanation": "Listen for 下午三点以前." },
+        { "text": "It cannot be fixed", "explanation": "He said 一定能修好 (definitely can fix it)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How many times did the speaker read the lesson text?",
+      "audioText": "这篇课文我认真读了三遍，已经明白了。",
+      "englishHint": "I read this lesson text carefully three times from start to finish and already understand it.",
+      "options": [
+        { "text": "Once", "explanation": "Listen for 三遍." },
+        { "text": "Three times", "explanation": "Yes! 读了三遍 = read through three times." },
+        { "text": "Ten times", "explanation": "They said 三遍 (three times)." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l19-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks if you're ready to head out. Reply that you're all ready!",
+      "speakerLine": "你准备好了吗？",
+      "englishHint": "Are you all ready?",
+      "options": [
+        { "text": "准备好了，我们走吧！", "explanation": "Crisp and natural! 准备好了 = all ready." },
+        { "text": "不准备好。", "explanation": "Negate resultatives with 还没准备好, never 不准备好!" },
+        { "text": "我看见了暖气。", "explanation": "Answer whether you're ready." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your roommate can't find their keys. Suggest checking their backpack one more time!",
+      "speakerLine": "你看见我的钥匙了吗？",
+      "englishHint": "Did you see my keys?",
+      "options": [
+        { "text": "没看见，你打开书包再找一遍吧。", "explanation": "Helpful and idiomatic! Uses 没看见, 打开, and 再找一遍." },
+        { "text": "没看见了。", "explanation": "Remember to drop 了 after 没!" },
+        { "text": "暖气很暖和。", "explanation": "Help them look for their keys!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "准备好了吗？",
+      "pinyin": "Zhǔnbèi hǎo le ma?",
+      "english": "Are you all ready?",
+      "context": "Before starting or leaving"
+    },
+    {
+      "chinese": "麻烦您了！",
+      "pinyin": "Máfan nín le!",
+      "english": "Sorry to trouble you / Thanks for your help!",
+      "context": "Thanking someone for a favor"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l19-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Learn all 16 words for repairs, everyday results, and counting repetitions."
+    },
+    {
+      "id": "l19-grammar",
+      "title": "Resultatives & 遍",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "See how 好, 完, 见, 开, and 上 lock onto verbs to show clear results."
+    },
+    {
+      "id": "l19-pattern",
+      "title": "Done vs. Not yet builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Toggle between 已经 and 还没有 with resultative verbs."
+    },
+    {
+      "id": "l19-dialogue",
+      "title": "Heaters & missing keys",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Practice both everyday dialogues, inspect words, and try Role-Play mode."
+    },
+    {
+      "id": "l19-characters",
+      "title": "Finish, open, and close",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for three high-frequency complements: 完, 开, and 关."
+    },
+    {
+      "id": "l19-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Arrange four resultative complement sentences into natural order."
+    },
+    {
+      "id": "l19-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills covering resultatives, 没 negation, 遍, and listening."
+    },
+    {
+      "id": "l19-phrases",
+      "title": "Ready & thanks",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two polite everyday expressions you'll use constantly."
+    },
+    {
+      "id": "l19-challenge",
+      "title": "Your repair mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing resultative complements and 遍."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l19-q1",
+      "prompt": "How do you negate “The heater is fixed” (暖气修好了)?",
+      "options": [
+        { "text": "暖气还没有修好。", "explanation": "Correct! Use 还没有 and drop 了." },
+        { "text": "暖气还没有修好了。", "explanation": "Drop 了 when negating with 没!" },
+        { "text": "暖气不修好。", "explanation": "Negate past/completed results with 没, not 不." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-q2",
+      "prompt": "What is the difference between 看 and 看见?",
+      "options": [
+        { "text": "看 = look (action); 看见 = actually see (result)", "explanation": "Spot on! 见 marks successful perception." },
+        { "text": "看 = read; 看见 = write", "explanation": "Both involve sight — 看见 adds the result of perceiving." },
+        { "text": "They mean the exact same thing", "explanation": "You can 看 (look) for keys without 看见 (seeing) them!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-q3",
+      "prompt": "Which sentence means “I read the text from start to finish twice”?",
+      "options": [
+        { "text": "这篇课文我读了两遍。", "explanation": "Yes! 遍 counts whole start-to-finish runs." },
+        { "text": "这篇课文我读了两口。", "explanation": "口 is for counting family members." },
+        { "text": "这篇课文我读了两件。", "explanation": "件 is for clothes and gifts." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-q4",
+      "prompt": "Which word describes a cozy, warm room (not hot soup)?",
+      "options": [
+        { "text": "暖和 (nuǎnhuo)", "explanation": "Correct! 暖和 is for cozy rooms, weather, and scarves." },
+        { "text": "坏 (huài)", "explanation": "坏 means broken or bad." },
+        { "text": "冷 (lěng)", "explanation": "冷 means cold." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-q5",
+      "prompt": "Which phrase means “close the window”?",
+      "options": [
+        { "text": "关上窗户", "explanation": "Spot on! 关上 = close shut." },
+        { "text": "打开窗户", "explanation": "打开 means open." },
+        { "text": "听见窗户", "explanation": "听见 means hear." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l19-q6",
+      "prompt": "How do you politely address a repair technician or taxi driver in China?",
+      "options": [
+        { "text": "师傅 (shīfu)", "explanation": "Yes! Warm, respectful, and used everywhere." },
+        { "text": "生词 (shēngcí)", "explanation": "生词 means new vocabulary word." },
+        { "text": "作业 (zuòyè)", "explanation": "作业 means homework." }
+      ],
+      "answer": 0
+    }
+  ]
+}

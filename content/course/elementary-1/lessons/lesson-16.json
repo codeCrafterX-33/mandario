@@ -1,0 +1,628 @@
+{
+  "slug": "picking-a-gift",
+  "number": 16,
+  "unitNumber": 4,
+  "title": "Picking a gift",
+  "chinese": "我想送他一件礼物",
+  "pinyin": "wǒ xiǎng sòng tā yí jiàn lǐwù",
+  "subtitle": "Choose thoughtful gifts using double-object verbs, 要, and the adverb 还是.",
+  "minutes": 20,
+  "color": "amber",
+  "defaultPinyin": true,
+  "goals": [
+    "Build double-object sentences with 送, 给, 教, and 问",
+    "Use 要 (2) to express intention and future plans",
+    "Use adverb 还是 (“had better / still”) to make a final decision"
+  ],
+  "words": [
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "pos": "v.",
+      "meaning": "to give as a gift; to see off",
+      "hint": "Takes two objects: 送 + [person] + [gift].",
+      "example": { "zh": "我想送他一件礼物。", "pinyin": "Wǒ xiǎng sòng tā yí jiàn lǐwù.", "en": "I want to give him a gift." }
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "pos": "n.",
+      "meaning": "gift, present",
+      "hint": "Measure word is 件 (jiàn) or 份 (fèn).",
+      "example": { "zh": "这件礼物真特别！", "pinyin": "Zhè jiàn lǐwù zhēn tèbié!", "en": "This gift is really special!" }
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "pos": "v./prep.",
+      "meaning": "to give; for / to",
+      "hint": "Double-object verb: 给我一杯茶.",
+      "example": { "zh": "请给我看看那条围巾。", "pinyin": "Qǐng gěi wǒ kànkan nà tiáo wéijīn.", "en": "Please let me take a look at that scarf." }
+    },
+    {
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "pos": "v.",
+      "meaning": "to teach",
+      "hint": "1st tone when used as a verb: 教我们汉语.",
+      "example": { "zh": "王老师教我们汉语。", "pinyin": "Wáng lǎoshī jiāo wǒmen Hànyǔ.", "en": "Teacher Wang teaches us Chinese." }
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "pos": "v.",
+      "meaning": "to ask",
+      "hint": "问 + [person] + [question]: 问老师一个问题.",
+      "example": { "zh": "我想问您一个问题。", "pinyin": "Wǒ xiǎng wèn nín yí ge wèntí.", "en": "I'd like to ask you a question." }
+    },
+    {
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "pos": "n.",
+      "meaning": "question, problem",
+      "hint": "没问题 = no problem!",
+      "example": { "zh": "这个问题不太难。", "pinyin": "Zhège wèntí bú tài nán.", "en": "This question isn't too hard." }
+    },
+    {
+      "hanzi": "围巾",
+      "pinyin": "wéijīn",
+      "pos": "n.",
+      "meaning": "scarf",
+      "hint": "Uses measure word 条 (tiáo).",
+      "example": { "zh": "这条围巾很暖和。", "pinyin": "Zhè tiáo wéijīn hěn nuǎnhuo.", "en": "This scarf is very warm." }
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "pos": "n./v.",
+      "meaning": "flower; to spend (money/time)",
+      "hint": "一束花 = a bouquet of flowers.",
+      "example": { "zh": "我送妈妈一束鲜花。", "pinyin": "Wǒ sòng māma yí shù xiānhuā.", "en": "I'm giving Mom a bouquet of fresh flowers." }
+    },
+    {
+      "hanzi": "巧克力",
+      "pinyin": "qiǎokèlì",
+      "pos": "n.",
+      "meaning": "chocolate",
+      "hint": "Loanword from English “chocolate”.",
+      "example": { "zh": "她非常喜欢吃巧克力。", "pinyin": "Tā fēicháng xǐhuan chī qiǎokèlì.", "en": "She loves eating chocolate." }
+    },
+    {
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "pos": "adj./adv.",
+      "meaning": "special; especially",
+      "hint": "Works as an adjective (很特别) or adverb (特别喜欢).",
+      "example": { "zh": "他特别喜欢喝中国茶。", "pinyin": "Tā tèbié xǐhuan hē Zhōngguó chá.", "en": "He especially likes drinking Chinese tea." }
+    },
+    {
+      "hanzi": "主意",
+      "pinyin": "zhǔyi",
+      "pos": "n.",
+      "meaning": "idea, plan",
+      "hint": "好主意 = great idea!",
+      "example": { "zh": "送茶叶是个好主意！", "pinyin": "Sòng cháyè shì ge hǎo zhǔyi!", "en": "Giving tea leaves is a great idea!" }
+    },
+    {
+      "hanzi": "茶叶",
+      "pinyin": "cháyè",
+      "pos": "n.",
+      "meaning": "tea leaves",
+      "hint": "茶 (tea) + 叶 (leaf) — a classic Chinese gift.",
+      "example": { "zh": "这两盒茶叶都很香。", "pinyin": "Zhè liǎng hé cháyè dōu hěn xiāng.", "en": "Both boxes of tea leaves smell wonderful." }
+    },
+    {
+      "hanzi": "盒子",
+      "pinyin": "hézi",
+      "pos": "n.",
+      "meaning": "box",
+      "hint": "一盒 = one box (measure word).",
+      "example": { "zh": "这个礼物盒子很漂亮。", "pinyin": "Zhège lǐwù hézi hěn piàoliang.", "en": "This gift box is very pretty." }
+    },
+    {
+      "hanzi": "决定",
+      "pinyin": "juédìng",
+      "pos": "v./n.",
+      "meaning": "to decide; decision",
+      "hint": "我决定了 = I've decided!",
+      "example": { "zh": "你决定买什么了吗？", "pinyin": "Nǐ juédìng mǎi shénme le ma?", "en": "Have you decided what to buy?" }
+    },
+    {
+      "hanzi": "祝贺",
+      "pinyin": "zhùhè",
+      "pos": "v.",
+      "meaning": "to congratulate",
+      "hint": "祝贺你 = Congratulations!",
+      "example": { "zh": "祝贺你找到新工作！", "pinyin": "Zhùhè nǐ zhǎodào xīn gōngzuò!", "en": "Congratulations on finding a new job!" }
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "pos": "adv.",
+      "meaning": "had better; still (after weighing options)",
+      "hint": "In statements, 还是 expresses a settled choice: 我还是买茶吧.",
+      "example": { "zh": "我觉得还是送围巾吧。", "pinyin": "Wǒ juéde háishi sòng wéijīn ba.", "en": "I think I'd better give a scarf after all." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g16-double-obj",
+      "title": "Double-object sentences (送 / 给 / 教 / 问)",
+      "formula": "[Subject] + 送 / 给 / 教 / 问 + [Person] + [Thing]",
+      "summary": "A small group of Mandarin verbs take two objects directly with no preposition: the person always comes first, and the thing comes second.",
+      "examples": [
+        { "zh": "我送他一件礼物。", "pinyin": "Wǒ sòng tā yí jiàn lǐwù.", "en": "I give him a gift." },
+        { "zh": "林老师教我们汉语。", "pinyin": "Lín lǎoshī jiāo wǒmen Hànyǔ.", "en": "Teacher Lin teaches us Chinese." },
+        { "zh": "我问你一个问题。", "pinyin": "Wǒ wèn nǐ yí ge wèntí.", "en": "Let me ask you a question." }
+      ],
+      "watchOut": "Never swap the order to *送一件礼物他 — the person (indirect object) always sits right after the verb."
+    },
+    {
+      "id": "g16-yao",
+      "title": "Expressing plans & intent with 要 (yào)",
+      "formula": "[Subject] + 要 + [Verb Phrase]",
+      "summary": "Besides ordering (“I want coffee”), 要 before an action verb expresses a firm plan or something about to happen (“be going to / intend to”). Negate plans with 不想.",
+      "examples": [
+        { "zh": "明天我要去买礼物。", "pinyin": "Míngtiān wǒ yào qù mǎi lǐwù.", "en": "Tomorrow I'm going to buy a gift." },
+        { "zh": "周末我们要开生日晚会。", "pinyin": "Zhōumò wǒmen yào kāi shēngrì wǎnhuì.", "en": "This weekend we're going to hold a birthday party." }
+      ]
+    },
+    {
+      "id": "g16-haishi-adv",
+      "title": "Making a decision with adverb 还是 (háishi)",
+      "formula": "[Subject] + 还是 + [Chosen Action] + (吧)",
+      "summary": "In statements (not choice questions!), 还是 means “had better / after thinking it over, let's go with …”. Pairing it with 吧 makes the decision sound relaxed and natural.",
+      "examples": [
+        { "zh": "外面太冷了，我们还是在家吃饭吧。", "pinyin": "Wàimian tài lěng le, wǒmen háishi zài jiā chīfàn ba.", "en": "It's too cold outside — we'd better eat at home." },
+        { "zh": "我还是送他一盒茶叶吧。", "pinyin": "Wǒ háishi sòng tā yì hé cháyè ba.", "en": "I'd better give him a box of tea leaves after all." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Subject] + 想 + [Verb] + [Person] + [Gift]",
+    "slots": [
+      {
+        "id": "subject",
+        "label": "Giver",
+        "options": [
+          { "zh": "我", "pinyin": "Wǒ", "en": "I" },
+          { "zh": "我们", "pinyin": "Wǒmen", "en": "We" }
+        ]
+      },
+      {
+        "id": "verb",
+        "label": "Verb",
+        "options": [
+          { "zh": "想送", "pinyin": "xiǎng sòng", "en": "want to gift" },
+          { "zh": "要给", "pinyin": "yào gěi", "en": "am going to give" }
+        ]
+      },
+      {
+        "id": "person",
+        "label": "Recipient",
+        "options": [
+          { "zh": "他", "pinyin": "tā", "en": "him" },
+          { "zh": "妈妈", "pinyin": "māma", "en": "Mom" },
+          { "zh": "王老师", "pinyin": "Wáng lǎoshī", "en": "Teacher Wang" }
+        ]
+      },
+      {
+        "id": "gift",
+        "label": "Gift",
+        "options": [
+          { "zh": "一件礼物", "pinyin": "yí jiàn lǐwù", "en": "a gift" },
+          { "zh": "一条围巾", "pinyin": "yì tiáo wéijīn", "en": "a scarf" },
+          { "zh": "一盒茶叶", "pinyin": "yì hé cháyè", "en": "a box of tea leaves" }
+        ]
+      }
+    ],
+    "zhTemplate": "{subject}{verb}{person}{gift}。",
+    "pinyinTemplate": "{subject} {verb} {person} {gift}.",
+    "enTemplate": "{subject} {verb} {person} {gift}.",
+    "noteTitle": "Person first, gift second",
+    "noteBody": "Double-object verbs like 送 and 给 link directly to the person first, then the object: 送他一条围巾."
+  },
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "星期六是大卫的生日，我想送他一件礼物。",
+      "pinyin": "Xīngqīliù shì Dàwèi de shēngrì, wǒ xiǎng sòng tā yí jiàn lǐwù.",
+      "english": "Saturday is David's birthday; I want to give him a gift.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin",
+      "chinese": "你决定买什么了吗？送巧克力怎么样？",
+      "pinyin": "Nǐ juédìng mǎi shénme le ma? Sòng qiǎokèlì zěnmeyàng?",
+      "english": "Have you decided what to buy? How about chocolate?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "他不太喜欢吃甜的，可是他特别喜欢喝茶。",
+      "pinyin": "Tā bú tài xǐhuan chī tián de, kěshì tā tèbié xǐhuan hē chá.",
+      "english": "He doesn't really like sweets, but he especially loves drinking tea.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin",
+      "chinese": "那你还是送他一盒中国茶叶吧！",
+      "pinyin": "Nà nǐ háishi sòng tā yì hé Zhōngguó cháyè ba!",
+      "english": "Then you'd better give him a box of Chinese tea leaves!"
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Choosing David's birthday gift",
+      "setting": "Brainstorming a thoughtful gift at a campus gift shop.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "星期六是大卫的生日，我想送他一件礼物。",
+          "pinyin": "Xīngqīliù shì Dàwèi de shēngrì, wǒ xiǎng sòng tā yí jiàn lǐwù.",
+          "english": "Saturday is David's birthday; I want to give him a gift.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "你决定买什么了吗？送巧克力怎么样？",
+          "pinyin": "Nǐ juédìng mǎi shénme le ma? Sòng qiǎokèlì zěnmeyàng?",
+          "english": "Have you decided what to buy? How about chocolate?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "他不太喜欢吃甜的，可是他特别喜欢喝茶。",
+          "pinyin": "Tā bú tài xǐhuan chī tián de, kěshì tā tèbié xǐhuan hē chá.",
+          "english": "He doesn't really like sweets, but he especially loves drinking tea.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "那你还是送他一盒中国茶叶吧！",
+          "pinyin": "Nà nǐ háishi sòng tā yì hé Zhōngguó cháyè ba!",
+          "english": "Then you'd better give him a box of Chinese tea leaves!"
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · A warm gift for Mom",
+      "setting": "Picking out a winter scarf at a boutique.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "chinese": "您好！请问您要买什么礼物？",
+          "pinyin": "Nín hǎo! Qǐngwèn nín yào mǎi shénme lǐwù?",
+          "english": "Hello! What kind of gift are you looking to buy?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我要送妈妈一条围巾。请给我看看那条红色的。",
+          "pinyin": "Wǒ yào sòng māma yì tiáo wéijīn. Qǐng gěi wǒ kànkan nà tiáo hóngsè de.",
+          "english": "I'm going to give Mom a scarf. Please let me see that red one.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Clerk",
+          "chinese": "这条围巾非常暖和，颜色也很漂亮。",
+          "pinyin": "Zhè tiáo wéijīn fēicháng nuǎnhuo, yánsè yě hěn piàoliang.",
+          "english": "This scarf is super warm, and the color is gorgeous too."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好，我决定了，就要这条！请问有礼物盒子吗？",
+          "pinyin": "Hǎo, wǒ juédìng le, jiù yào zhè tiáo! Qǐngwèn yǒu lǐwù hézi ma?",
+          "english": "Great, I've decided — I'll take this one! Do you have a gift box?",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "meaning": "to give (a gift); to see off",
+      "focus": "Walking radical 辶 goes last",
+      "strokeNote": "Write the inner 关 first, then wrap the sweeping walking radical 辶 around the left and bottom.",
+      "paths": ["M76 42 L86 62", "M126 38 L112 62", "M66 76 L138 76", "M58 106 L146 106", "M102 76 Q96 120 64 146", "M102 108 L138 144", "M36 44 L48 56", "M28 96 L48 96 L44 134", "M24 144 Q64 136 102 154 L168 156"]
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "meaning": "to give; for",
+      "focus": "Silk radical 纟 + 合",
+      "strokeNote": "Write the narrow left silk radical 纟 first, then 合 (人 + 一 + 口) on the right.",
+      "paths": ["M52 38 L34 78 L58 76", "M58 64 L36 108 L60 104", "M32 136 L62 128", "M118 36 L78 92", "M118 36 L164 92", "M94 94 L144 94", "M92 118 L92 160", "M92 118 L146 118 L146 160", "M92 160 L146 160"]
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "meaning": "to ask",
+      "focus": "Door 门 + mouth 口 inside",
+      "strokeNote": "Think of a mouth (口) asking a question at a doorway (门). Write 门 first, then 口 inside.",
+      "paths": ["M46 36 L56 54", "M38 56 L38 168", "M72 40 L158 40 L158 166 L138 154", "M76 92 L76 138", "M76 92 L124 92 L124 138", "M76 138 L124 138"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l16-gift-him",
+      "prompt": "Say “I want to give him a gift.”",
+      "english": "I want to give him a gift.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "想送", "pinyin": "xiǎng sòng" },
+        { "zh": "他", "pinyin": "tā" },
+        { "zh": "一件礼物。", "pinyin": "yí jiàn lǐwù." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Double-object order: 送 + person (他) + gift (一件礼物)."
+    },
+    {
+      "id": "l16-teach-us",
+      "prompt": "Say “Teacher Wang teaches us Chinese.”",
+      "english": "Teacher Wang teaches us Chinese.",
+      "tokens": [
+        { "zh": "王老师", "pinyin": "Wáng lǎoshī" },
+        { "zh": "教", "pinyin": "jiāo" },
+        { "zh": "我们", "pinyin": "wǒmen" },
+        { "zh": "汉语。", "pinyin": "Hànyǔ." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "教 takes two objects: person (我们) first, subject (汉语) second."
+    },
+    {
+      "id": "l16-haishi-tea",
+      "prompt": "Decide: “I'd better give him a box of tea leaves.”",
+      "english": "I'd better give him a box of tea leaves.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "还是", "pinyin": "háishi" },
+        { "zh": "送他", "pinyin": "sòng tā" },
+        { "zh": "一盒茶叶吧。", "pinyin": "yì hé cháyè ba." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "还是 before the verb + 吧 expresses a settled preference."
+    },
+    {
+      "id": "l16-ask-question",
+      "prompt": "Say “I'd like to ask you a question.”",
+      "english": "I'd like to ask you a question.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "想问", "pinyin": "xiǎng wèn" },
+        { "zh": "您", "pinyin": "nín" },
+        { "zh": "一个问题。", "pinyin": "yí ge wèntí." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "问 + person (您) + thing (一个问题)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l16-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the double-object sentence: “I want to gift Mom a scarf.”",
+      "sentenceBefore": "我想",
+      "sentenceAfter": "妈妈一条围巾。",
+      "englishHint": "I want to give Mom a scarf as a gift.",
+      "options": [
+        { "text": "送", "explanation": "Correct! 送 + person + gift means “to give someone a gift”." },
+        { "text": "问", "explanation": "问 means “to ask”, not “to gift”." },
+        { "text": "离", "explanation": "离 measures distance." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l16-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Choose the adverb meaning “had better / after all” to settle on a choice.",
+      "sentenceBefore": "外面下雨了，我们",
+      "sentenceAfter": "在宿舍吃饭吧。",
+      "englishHint": "It's raining outside — we'd better eat in the dorm.",
+      "options": [
+        { "text": "还是", "explanation": "Spot on! 还是 + [action] + 吧 settles on the better option." },
+        { "text": "多少", "explanation": "多少 asks “how many”." },
+        { "text": "什么", "explanation": "什么 means “what”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l16-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. What gift did they decide to buy?",
+      "audioText": "他特别喜欢喝茶，我还是送他一盒中国茶叶吧！",
+      "englishHint": "He especially loves tea — I'd better give him a box of Chinese tea leaves!",
+      "options": [
+        { "text": "A box of Chinese tea leaves", "explanation": "Correct! 一盒中国茶叶." },
+        { "text": "A red scarf", "explanation": "Listen for 中国茶叶 (Chinese tea leaves)." },
+        { "text": "A box of chocolate", "explanation": "They chose 茶叶, not 巧克力." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l16-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. Who teaches them Chinese?",
+      "audioText": "王老师教我们汉语，她教得非常好。",
+      "englishHint": "Teacher Wang teaches us Chinese, and she teaches really well.",
+      "options": [
+        { "text": "Teacher Li", "explanation": "Listen for the surname right at the start." },
+        { "text": "Teacher Wang", "explanation": "Yes! 王老师教我们汉语." },
+        { "text": "David", "explanation": "It is 王老师 (Teacher Wang)." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l16-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend suggests giving tea leaves for David's birthday. Agree enthusiastically!",
+      "speakerLine": "大卫很喜欢喝茶，送他一盒绿茶怎么样？",
+      "englishHint": "David really likes tea — how about giving him a box of green tea?",
+      "options": [
+        { "text": "好主意！我决定就买绿茶。", "explanation": "Natural! “Great idea! I've decided I'll buy green tea.”" },
+        { "text": "我教他绿茶。", "explanation": "教 means “teach”, not “give a gift”." },
+        { "text": "请问，您贵姓？", "explanation": "Respond to their gift suggestion!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l16-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend just got a new job! What warm phrase do you say?",
+      "speakerLine": "我找到新工作了！",
+      "englishHint": "I found a new job!",
+      "options": [
+        { "text": "太好了！祝贺你！", "explanation": "Spot on! 祝贺你 = Congratulations!" },
+        { "text": "没关系！", "explanation": "没关系 answers an apology, not good news!" },
+        { "text": "慢走！", "explanation": "慢走 is a farewell to a guest." }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "好主意！",
+      "pinyin": "Hǎo zhǔyi!",
+      "english": "Great idea!",
+      "context": "Making plans together"
+    },
+    {
+      "chinese": "祝贺你！",
+      "pinyin": "Zhùhè nǐ!",
+      "english": "Congratulations!",
+      "context": "Celebrating good news"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l16-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Learn all 16 words for picking gifts, asking questions, and making decisions."
+    },
+    {
+      "id": "l16-grammar",
+      "title": "Double objects, 要 & 还是",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Master 送/给/教/问 double-object order, future plans with 要, and adverb 还是."
+    },
+    {
+      "id": "l16-pattern",
+      "title": "Gift-giving builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Combine givers, recipients, and gifts to lock in person-first double-object order."
+    },
+    {
+      "id": "l16-dialogue",
+      "title": "Shopping for a gift",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both gift-shopping dialogues, tap underlined words to save them, and try Role-Play."
+    },
+    {
+      "id": "l16-characters",
+      "title": "Three gifting verbs",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 送, 给, and 问 in the guided quiz or trace pad."
+    },
+    {
+      "id": "l16-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Arrange four double-object and 还是 sentences into natural Mandarin order."
+    },
+    {
+      "id": "l16-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l16-phrases",
+      "title": "Great idea & congrats",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two upbeat phrases you will use constantly with friends."
+    },
+    {
+      "id": "l16-challenge",
+      "title": "Your gift mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing double objects, 要, and adverb 还是."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l16-q1",
+      "prompt": "Which sentence has the right double-object word order?",
+      "options": [
+        { "text": "我送他一件礼物。", "explanation": "Correct! Verb (送) + Person (他) + Gift (一件礼物)." },
+        { "text": "我送一件礼物他。", "explanation": "Put the person right after 送, before the gift." },
+        { "text": "我他送一件礼物。", "explanation": "Keep the verb 送 right after the subject 我." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l16-q2",
+      "prompt": "What does 还是 mean in “外面太冷了，我们还是在家吃饭吧”?",
+      "options": [
+        { "text": "Or (choice question)", "explanation": "This is a statement with 吧, not a choice question." },
+        { "text": "Had better / let's go with … after all", "explanation": "Spot on! Adverb 还是 expresses a settled preference." },
+        { "text": "Already", "explanation": "Already is 已经." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l16-q3",
+      "prompt": "Which measure word pairs naturally with 围巾 (scarf)?",
+      "options": [
+        { "text": "一条围巾", "explanation": "Yes! 条 is used for long, flexible items like scarves and pants." },
+        { "text": "一口围巾", "explanation": "口 is for counting family members." },
+        { "text": "一杯围巾", "explanation": "杯 is for cups of drinks." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l16-q4",
+      "prompt": "How do you say “I'd like to ask the teacher a question”?",
+      "options": [
+        { "text": "我想问老师一个问题。", "explanation": "Exactly right: 问 + person + question." },
+        { "text": "我想问一个问题老师。", "explanation": "Put 老师 right after 问." },
+        { "text": "我想送老师一个问题。", "explanation": "送 is for gifts; use 问 to ask a question." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l16-q5",
+      "prompt": "What does 特别 mean in “她特别喜欢喝绿茶”?",
+      "options": [
+        { "text": "Especially / really", "explanation": "Correct! Before a verb or adjective, 特别 means “especially”." },
+        { "text": "Almost never", "explanation": "特别 emphasizes how much she likes it!" },
+        { "text": "Not until", "explanation": "That is 才." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l16-q6",
+      "prompt": "Which verb is NOT a double-object verb in this chapter?",
+      "options": [
+        { "text": "送 (to gift)", "explanation": "送 takes person + gift." },
+        { "text": "教 (to teach)", "explanation": "教 takes student + subject." },
+        { "text": "睡 (to sleep)", "explanation": "Correct! 睡 does not take two objects." }
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -10,6 +10,7 @@ const isProtectedRoute = createRouteMatcher([
   "/profile(.*)",
   "/vocabulary(.*)",
   "/admin(.*)",
+  "/api/exam-media(.*)",
   "/api/profile(.*)",
   "/api/vocabulary/progress(.*)",
 ]);

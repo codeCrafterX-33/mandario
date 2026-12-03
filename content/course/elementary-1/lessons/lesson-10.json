@@ -1,0 +1,944 @@
+{
+  "slug": "weekend-plans",
+  "number": 10,
+  "unitNumber": 2,
+  "title": "Weekend plans",
+  "chinese": "这个星期天你忙不忙",
+  "pinyin": "zhège xīngqītiān nǐ máng bu máng",
+  "subtitle": "Ask A-not-A questions, describe scenic parks, and soften requests with 一下.",
+  "minutes": 20,
+  "color": "coral",
+  "defaultPinyin": true,
+  "goals": [
+    "Build adjective-predicate sentences with 很 and 非常",
+    "Ask A-not-A questions (忙不忙, 去不去) without 吗",
+    "Soften verbs with 一下 and quantify with 一点儿"
+  ],
+  "words": [
+    {
+      "hanzi": "星期天",
+      "pinyin": "xīngqītiān",
+      "pos": "n.",
+      "meaning": "Sunday",
+      "hint": "这个星期天 = this Sunday.",
+      "example": {
+        "zh": "这个星期天我不忙。",
+        "pinyin": "Zhège xīngqītiān wǒ bù máng.",
+        "en": "I'm not busy this Sunday."
+      }
+    },
+    {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "pos": "adj.",
+      "meaning": "busy",
+      "hint": "Pair with 不忙 to make 忙不忙 (busy or not?).",
+      "example": {
+        "zh": "你最近忙不忙？",
+        "pinyin": "Nǐ zuìjìn máng bu máng?",
+        "en": "Have you been busy lately?"
+      }
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "pos": "n.",
+      "meaning": "park",
+      "hint": "西山公园 = West Mountain Park.",
+      "example": {
+        "zh": "这个城市西边有一个公园。",
+        "pinyin": "Zhège chéngshì xībian yǒu yí ge gōngyuán.",
+        "en": "There is a park on the west side of this city."
+      }
+    },
+    {
+      "hanzi": "风景",
+      "pinyin": "fēngjǐng",
+      "pos": "n.",
+      "meaning": "scenery, landscape",
+      "hint": "Literally “wind + view”.",
+      "example": {
+        "zh": "那里的风景非常漂亮。",
+        "pinyin": "Nàlǐ de fēngjǐng fēicháng piàoliang.",
+        "en": "The scenery there is extraordinarily beautiful."
+      }
+    },
+    {
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "pos": "adj.",
+      "meaning": "beautiful, pretty",
+      "hint": "Second syllable liang is a light neutral tone.",
+      "example": {
+        "zh": "公园里的花很漂亮。",
+        "pinyin": "Gōngyuán lǐ de huā hěn piàoliang.",
+        "en": "The flowers in the park are very pretty."
+      }
+    },
+    {
+      "hanzi": "空气",
+      "pinyin": "kōngqì",
+      "pos": "n.",
+      "meaning": "air, atmosphere",
+      "hint": "呼吸新鲜空气 = breathe fresh air.",
+      "example": {
+        "zh": "山上的空气很新鲜。",
+        "pinyin": "Shān shàng de kōngqì hěn xīnxiān.",
+        "en": "The air on the mountain is very fresh."
+      }
+    },
+    {
+      "hanzi": "新鲜",
+      "pinyin": "xīnxiān",
+      "pos": "adj.",
+      "meaning": "fresh",
+      "hint": "Works for both air (新鲜空气) and fruit (新鲜水果).",
+      "example": {
+        "zh": "这里的水果很新鲜。",
+        "pinyin": "Zhèlǐ de shuǐguǒ hěn xīnxiān.",
+        "en": "The fruit here is very fresh."
+      }
+    },
+    {
+      "hanzi": "爬山",
+      "pinyin": "páshān",
+      "pos": "v.",
+      "meaning": "to hike / climb a mountain",
+      "hint": "爬 (climb) + 山 (mountain).",
+      "example": {
+        "zh": "这个星期天我们去爬山。",
+        "pinyin": "Zhège xīngqītiān wǒmen qù páshān.",
+        "en": "This Sunday we're going hiking."
+      }
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "pos": "adv.",
+      "meaning": "extremely, very much",
+      "hint": "Stronger than 很.",
+      "example": {
+        "zh": "我非常喜欢爬山。",
+        "pinyin": "Wǒ fēicháng xǐhuan páshān.",
+        "en": "I really love hiking."
+      }
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "pos": "m.",
+      "meaning": "briefly, give it a try",
+      "hint": "Goes right after a verb to make it casual and polite: 看一下, 休息一下.",
+      "example": {
+        "zh": "我们休息一下吧。",
+        "pinyin": "Wǒmen xiūxi yíxià ba.",
+        "en": "Let's take a quick rest."
+      }
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "pos": "num.",
+      "meaning": "a little, some",
+      "hint": "Placed before an uncountable noun: 喝一点儿水.",
+      "example": {
+        "zh": "我想喝一点儿水。",
+        "pinyin": "Wǒ xiǎng hē yìdiǎnr shuǐ.",
+        "en": "I'd like to drink a little water."
+      }
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "pos": "adv.",
+      "meaning": "together",
+      "hint": "Placed right before the verb: 一起去.",
+      "example": {
+        "zh": "你和我们一起去吧！",
+        "pinyin": "Nǐ hé wǒmen yìqǐ qù ba!",
+        "en": "Come with us!"
+      }
+    },
+    {
+      "hanzi": "周末",
+      "pinyin": "zhōumò",
+      "pos": "n.",
+      "meaning": "weekend",
+      "hint": "周 (week) + 末 (end).",
+      "example": {
+        "zh": "周末你有什么计划？",
+        "pinyin": "Zhōumò nǐ yǒu shénme jìhuà?",
+        "en": "What plans do you have for the weekend?"
+      }
+    },
+    {
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "pos": "n.",
+      "meaning": "weather",
+      "hint": "Great topic when planning an outdoor trip.",
+      "example": {
+        "zh": "今天天气非常好。",
+        "pinyin": "Jīntiān tiānqì fēicháng hǎo.",
+        "en": "Today's weather is fantastic."
+      }
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "pos": "adj.",
+      "meaning": "tired",
+      "hint": "有点儿累 = a little tired.",
+      "example": {
+        "zh": "爬山以后我有点儿累。",
+        "pinyin": "Páshān yǐhòu wǒ yǒudiǎnr lèi.",
+        "en": "I'm a little tired after hiking."
+      }
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "pos": "v.",
+      "meaning": "to rest",
+      "hint": "休息一下 = take a short break.",
+      "example": {
+        "zh": "我们休息一下吧。",
+        "pinyin": "Wǒmen xiūxi yíxià ba.",
+        "en": "Let's take a quick rest."
+      }
+    },
+    {
+      "hanzi": "拍照",
+      "pinyin": "pāizhào",
+      "pos": "v.",
+      "meaning": "to take photos",
+      "hint": "拍 (snap) + 照 (photo).",
+      "example": {
+        "zh": "公园风景很漂亮，我们拍照吧！",
+        "pinyin": "Gōngyuán fēngjǐng hěn piàoliang, wǒmen pāizhào ba!",
+        "en": "The park scenery is gorgeous — let's take photos!"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l10-g1",
+      "title": "Adjective-predicate sentences (no 是!)",
+      "formula": "Subject + 很 / 非常 / 不 + Adjective",
+      "summary": "Adjectives act like verbs in Mandarin. Use 很 (or 非常) as a natural rhythm bridge—never put 是 before an adjective.",
+      "examples": [
+        {
+          "zh": "风景非常漂亮。",
+          "pinyin": "Fēngjǐng fēicháng piàoliang.",
+          "en": "The scenery is very beautiful."
+        },
+        {
+          "zh": "我今天不太忙。",
+          "pinyin": "Wǒ jīntiān bú tài máng.",
+          "en": "I'm not too busy today."
+        }
+      ],
+      "watchOut": "Never say 我是很忙. Just say 我很忙."
+    },
+    {
+      "id": "l10-g2",
+      "title": "A-not-A questions (忙不忙 / 去不去)",
+      "formula": "Subject + [Verb/Adj] + 不 + [Verb/Adj]？",
+      "summary": "Repeat a verb or adjective with 不 (or 没 for 有: 有没有) in between to ask a direct yes/no question.",
+      "examples": [
+        {
+          "zh": "这个星期天你忙不忙？",
+          "pinyin": "Zhège xīngqītiān nǐ máng bu máng?",
+          "en": "Are you busy this Sunday?"
+        },
+        {
+          "zh": "你去不去公园？",
+          "pinyin": "Nǐ qù bu qù gōngyuán?",
+          "en": "Are you going to the park?"
+        }
+      ],
+      "watchOut": "Never combine A-not-A with 吗! Say 你忙不忙？ or 你忙吗？—never 你忙不忙吗？"
+    },
+    {
+      "id": "l10-g3",
+      "title": "Verb + 一下 (brief, casual action)",
+      "formula": "Verb + 一下 + (Object)",
+      "summary": "Adding 一下 after a verb makes the action sound short, relaxed, or polite.",
+      "examples": [
+        {
+          "zh": "请等一下。",
+          "pinyin": "Qǐng děng yíxià.",
+          "en": "Please wait a moment."
+        },
+        {
+          "zh": "我想看一下地图。",
+          "pinyin": "Wǒ xiǎng kàn yíxià dìtú.",
+          "en": "I'd like to take a quick look at the map."
+        }
+      ]
+    },
+    {
+      "id": "l10-g4",
+      "title": "一点儿 (a little / some) before nouns",
+      "formula": "Verb + (一)点儿 + Noun",
+      "summary": "Place 一点儿 right before a noun to mean “a little bit of…”.",
+      "examples": [
+        {
+          "zh": "喝一点儿茶吧。",
+          "pinyin": "Hē yìdiǎnr chá ba.",
+          "en": "Have a little tea."
+        },
+        {
+          "zh": "我买了一点儿水果。",
+          "pinyin": "Wǒ mǎi le yìdiǎnr shuǐguǒ.",
+          "en": "I bought some fruit."
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "这个星期天 + [Subject] + [A-not-A] + [Activity]？",
+    "slots": [
+      {
+        "id": "subject",
+        "label": "Person",
+        "options": [
+          {
+            "zh": "你",
+            "pinyin": "nǐ",
+            "en": "are you"
+          },
+          {
+            "zh": "你们",
+            "pinyin": "nǐmen",
+            "en": "are you all"
+          },
+          {
+            "zh": "他",
+            "pinyin": "tā",
+            "en": "is he"
+          }
+        ]
+      },
+      {
+        "id": "question",
+        "label": "A-not-A",
+        "options": [
+          {
+            "zh": "忙不忙",
+            "pinyin": "máng bu máng",
+            "en": "busy"
+          },
+          {
+            "zh": "去不去爬山",
+            "pinyin": "qù bu qù páshān",
+            "en": "going hiking"
+          },
+          {
+            "zh": "想不想去公园",
+            "pinyin": "xiǎng bu xiǎng qù gōngyuán",
+            "en": "wanting to go to the park"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "这个星期天{subject}{question}？",
+    "pinyinTemplate": "Zhège xīngqītiān {subject} {question}?",
+    "enTemplate": "This Sunday, {subject} {question}?",
+    "noteTitle": "No 吗 at the end",
+    "noteBody": "Because the A-not-A pair already makes it a question, leave 吗 off completely."
+  },
+  "dialogue": [
+    {
+      "speaker": "Zoe",
+      "chinese": "这个星期天你忙不忙？",
+      "pinyin": "Zhège xīngqītiān nǐ máng bu máng?",
+      "english": "Are you busy this Sunday?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "不忙。你有什么打算？",
+      "pinyin": "Bù máng. Nǐ yǒu shénme dǎsuàn?",
+      "english": "Not busy. What plans do you have?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Zoe",
+      "chinese": "我们去西山公园爬山，你去不去？",
+      "pinyin": "Wǒmen qù Xīshān Gōngyuán páshān, nǐ qù bu qù?",
+      "english": "We're going hiking at West Mountain Park—are you coming?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "好啊！我买一点儿水果和水，我们一起去。",
+      "pinyin": "Hǎo a! Wǒ mǎi yìdiǎnr shuǐguǒ hé shuǐ, wǒmen yìqǐ qù.",
+      "english": "Sure! I'll buy some fruit and water and let's go together.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Sunday hiking invite",
+      "setting": "Planning a weekend trip with your classmate Zoe.",
+      "lines": [
+        {
+          "speaker": "Zoe",
+          "chinese": "这个星期天你忙不忙？",
+          "pinyin": "Zhège xīngqītiān nǐ máng bu máng?",
+          "english": "Are you busy this Sunday?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "不忙。你有什么打算？",
+          "pinyin": "Bù máng. Nǐ yǒu shénme dǎsuàn?",
+          "english": "Not busy. What plans do you have?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Zoe",
+          "chinese": "我们去西山公园爬山，你去不去？",
+          "pinyin": "Wǒmen qù Xīshān Gōngyuán páshān, nǐ qù bu qù?",
+          "english": "We're going hiking at West Mountain Park—are you coming?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "好啊！我买一点儿水果和水，我们一起去。",
+          "pinyin": "Hǎo a! Wǒ mǎi yìdiǎnr shuǐguǒ hé shuǐ, wǒmen yìqǐ qù.",
+          "english": "Sure! I'll buy some fruit and water and let's go together.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Short Reading: West Mountain Park",
+      "setting": "A short descriptive passage using your new nature vocabulary.",
+      "lines": [
+        {
+          "speaker": "Reading · Part 1",
+          "chinese": "城市西边有一个大公园，那里的风景非常漂亮。",
+          "pinyin": "Chéngshì xībian yǒu yí ge dà gōngyuán, nàlǐ de fēngjǐng fēicháng piàoliang.",
+          "english": "On the west side of the city there is a big park, and its scenery is extraordinarily beautiful."
+        },
+        {
+          "speaker": "Reading · Part 2",
+          "chinese": "公园里有山，有水，有很多树和花，空气也很新鲜。",
+          "pinyin": "Gōngyuán lǐ yǒu shān, yǒu shuǐ, yǒu hěn duō shù hé huā, kōngqì yě hěn xīnxiān.",
+          "english": "Inside the park there are hills, water, many trees and flowers, and the air is very fresh too."
+        },
+        {
+          "speaker": "Reading · Part 3",
+          "chinese": "星期天很多人去那儿爬山、看风景、休息一下。",
+          "pinyin": "Xīngqītiān hěn duō rén qù nàr páshān, kàn fēngjǐng, xiūxi yíxià.",
+          "english": "On Sundays many people go there to hike, enjoy the scenery, and relax for a bit."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "meaning": "busy",
+      "focus": "Left-right: heart radical (忄) + 亡",
+      "strokeNote": "Write the left standing-heart radical (dot, dot, vertical), then 亡 on the right (dot, bar, L-turn).",
+      "paths": [
+        "M38 74 L30 104",
+        "M68 72 L78 92",
+        "M54 32 L54 172",
+        "M124 38 L134 58",
+        "M90 76 L170 76",
+        "M108 76 L108 156 L166 156"
+      ]
+    },
+    {
+      "hanzi": "山",
+      "pinyin": "shān",
+      "meaning": "mountain",
+      "focus": "Center peak first",
+      "strokeNote": "Tall center vertical, then left-and-bottom turn, then right wall.",
+      "paths": [
+        "M100 32 L100 148",
+        "M50 75 L50 152 L150 152",
+        "M150 72 L150 156"
+      ]
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "meaning": "flower",
+      "focus": "Top grass radical (艹) + 化",
+      "strokeNote": "Top grass radical first (bar + two ticks), then left person radical (亻), then right 匕.",
+      "paths": [
+        "M36 52 L166 52",
+        "M72 32 L72 72",
+        "M130 32 L130 72",
+        "M78 82 Q60 116 36 140",
+        "M62 112 L62 172",
+        "M154 96 L112 126",
+        "M112 86 L112 156 Q112 168 144 168 L166 168 L166 146"
+      ]
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaning": "water",
+      "focus": "Center hook + balanced wings",
+      "strokeNote": "Center hooked spine, left wing, then upper-right tick and lower-right sweep.",
+      "paths": [
+        "M100 30 L100 165 L82 150",
+        "M35 82 L75 82 Q65 125 35 152",
+        "M156 58 L112 92",
+        "M106 84 Q134 128 168 156"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l10-b1",
+      "prompt": "Ask “Are you busy this Sunday?” using A-not-A.",
+      "english": "Are you busy this Sunday?",
+      "tokens": [
+        {
+          "zh": "这个星期天",
+          "pinyin": "zhège xīngqītiān"
+        },
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "忙不忙？",
+          "pinyin": "máng bu máng?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Time (这个星期天) + Subject (你) + A-not-A (忙不忙)？"
+    },
+    {
+      "id": "l10-b2",
+      "prompt": "Say “The scenery there is very beautiful.”",
+      "english": "The scenery there is very beautiful.",
+      "tokens": [
+        {
+          "zh": "那里的风景",
+          "pinyin": "nàlǐ de fēngjǐng"
+        },
+        {
+          "zh": "非常",
+          "pinyin": "fēicháng"
+        },
+        {
+          "zh": "漂亮。",
+          "pinyin": "piàoliang."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "No 是 needed before an adjective—use 非常 + 漂亮."
+    },
+    {
+      "id": "l10-b3",
+      "prompt": "Suggest “Let's rest for a bit.”",
+      "english": "Let's rest for a bit.",
+      "tokens": [
+        {
+          "zh": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "zh": "休息",
+          "pinyin": "xiūxi"
+        },
+        {
+          "zh": "一下",
+          "pinyin": "yíxià"
+        },
+        {
+          "zh": "吧。",
+          "pinyin": "ba."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Verb (休息) + 一下 + 吧 makes a relaxed suggestion."
+    },
+    {
+      "id": "l10-b4",
+      "prompt": "Say “I'd like to drink a little water.”",
+      "english": "I'd like to drink a little water.",
+      "tokens": [
+        {
+          "zh": "我想",
+          "pinyin": "wǒ xiǎng"
+        },
+        {
+          "zh": "喝",
+          "pinyin": "hē"
+        },
+        {
+          "zh": "一点儿",
+          "pinyin": "yìdiǎnr"
+        },
+        {
+          "zh": "水。",
+          "pinyin": "shuǐ."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Place 一点儿 right before the noun 水."
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "周末愉快！",
+      "pinyin": "Zhōumò yúkuài!",
+      "english": "Have a great weekend!",
+      "context": "Friday farewells"
+    },
+    {
+      "chinese": "一起去吧！",
+      "pinyin": "Yìqǐ qù ba!",
+      "english": "Let's go together!",
+      "context": "Inviting friends"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l10-words",
+      "title": "Park & weekend words",
+      "eyebrow": "1 · 17 chapter words",
+      "kind": "words",
+      "intro": "Flip each card to build your weekend and scenery vocabulary."
+    },
+    {
+      "id": "l10-grammar",
+      "title": "Unit 2 finale grammar guide",
+      "eyebrow": "2 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Adjective predicates, A-not-A questions, 一下, and 一点儿."
+    },
+    {
+      "id": "l10-pattern",
+      "title": "Build A-not-A questions",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Practice asking direct yes/no questions without 吗."
+    },
+    {
+      "id": "l10-dialogue",
+      "title": "Dialogue & park reading",
+      "eyebrow": "4 · Conversation & text",
+      "kind": "dialogue",
+      "intro": "Practice the Sunday invite, then switch to Text 2 for your first short reading passage!"
+    },
+    {
+      "id": "l10-characters",
+      "title": "Busy, mountain, flower, water",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Spot the heart radical (忄) in 忙 and the grass radical (艹) in 花."
+    },
+    {
+      "id": "l10-builder",
+      "title": "Assemble weekend lines",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Lock in A-not-A, 一下, and 一点儿 word order."
+    },
+    {
+      "id": "l10-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l10-phrases",
+      "title": "Two weekend phrases",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Wish someone a great weekend and invite friends along."
+    },
+    {
+      "id": "l10-challenge",
+      "title": "Your weekend mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six checks wrapping up Phase 1 (Lessons 1–10)!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "l10-q1",
+      "prompt": "Which A-not-A question is grammatically correct?",
+      "options": [
+        {
+          "text": "你去不去公园吗？",
+          "explanation": "Never add 吗 to an A-not-A question."
+        },
+        {
+          "text": "你去不去公园？",
+          "explanation": "Correct! 去不去 already makes it a question."
+        },
+        {
+          "text": "你去公园不去吗？",
+          "explanation": "Drop 吗 and keep 去不去 together before 公园."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l10-q2",
+      "prompt": "How do you say “The air is very fresh”?",
+      "options": [
+        {
+          "text": "空气是很新鲜。",
+          "explanation": "Don't use 是 before an adjective like 新鲜."
+        },
+        {
+          "text": "空气很新鲜。",
+          "explanation": "Spot on! Noun + 很 + Adjective."
+        },
+        {
+          "text": "空气非常是新鲜。",
+          "explanation": "Remove 是: 空气非常新鲜."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l10-q3",
+      "prompt": "Where does 一下 go in “Please wait a moment”?",
+      "options": [
+        {
+          "text": "请一下等。",
+          "explanation": "一下 goes after the verb, not before it."
+        },
+        {
+          "text": "请等一下。",
+          "explanation": "Yes! Verb (等) + 一下."
+        },
+        {
+          "text": "一下请等。",
+          "explanation": "Put 一下 right after 等."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l10-q4",
+      "prompt": "Which sentence naturally says “drink a little tea”?",
+      "options": [
+        {
+          "text": "喝一点儿茶",
+          "explanation": "Correct! Verb + 一点儿 + Noun."
+        },
+        {
+          "text": "喝茶一点儿",
+          "explanation": "Place 一点儿 before the noun 茶."
+        },
+        {
+          "text": "一点儿喝茶",
+          "explanation": "一点儿 modifies the noun 茶, not the verb 喝."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l10-q5",
+      "prompt": "What does the radical 艹 at the top of 花 (huā) hint at?",
+      "options": [
+        {
+          "text": "Water or liquid",
+          "explanation": "Water uses 氵."
+        },
+        {
+          "text": "Plants or grass",
+          "explanation": "Yes! 艹 (草字头) marks plants, flowers, and tea (茶)."
+        },
+        {
+          "text": "Emotions or heart",
+          "explanation": "Emotions use 忄 (like in 忙)."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l10-q6",
+      "prompt": "It's Friday afternoon. What do you say to wish your classmates a great weekend?",
+      "options": [
+        {
+          "text": "周末愉快！",
+          "explanation": "Yes! 周末愉快 = Have a great weekend!"
+        },
+        {
+          "text": "请问，您贵姓？",
+          "explanation": "That asks for someone's surname."
+        },
+        {
+          "text": "一共多少钱？",
+          "explanation": "That asks for the total price."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l10-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask “Are you busy this Sunday?” using an A-not-A question.",
+      "sentenceBefore": "这个星期天你",
+      "sentenceAfter": "？",
+      "englishHint": "Are you busy this Sunday?",
+      "options": [
+        {
+          "text": "忙不忙",
+          "explanation": "Correct! Adjective + 不 + Adjective forms a natural A-not-A question (with no 吗!)."
+        },
+        {
+          "text": "忙不忙吗",
+          "explanation": "Never combine A-not-A with 吗."
+        },
+        {
+          "text": "很忙",
+          "explanation": "很忙 makes it a statement, not a question."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l10-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Soften “take a rest” to mean “take a quick break”.",
+      "sentenceBefore": "我们休息",
+      "sentenceAfter": "吧。",
+      "englishHint": "Let's rest for a moment.",
+      "options": [
+        {
+          "text": "一下",
+          "explanation": "Spot on! Verb + 一下 makes an action sound brief and casual."
+        },
+        {
+          "text": "一点儿",
+          "explanation": "一点儿 goes with nouns or adjectives (喝一点儿水 / 便宜一点儿); use 一下 for “briefly”."
+        },
+        {
+          "text": "非常",
+          "explanation": "非常 goes before adjectives, not after a verb."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l10-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. Why do they want to go to the park?",
+      "audioText": "那个公园风景非常漂亮，空气也很新鲜。",
+      "englishHint": "That park's scenery is super pretty, and the air is very fresh too.",
+      "options": [
+        {
+          "text": "Pretty scenery and fresh air",
+          "explanation": "Yes! 风景非常漂亮 + 空气也很新鲜."
+        },
+        {
+          "text": "Cheap fruit and coffee",
+          "explanation": "Listen for 风景 (scenery) and 空气 (air)."
+        },
+        {
+          "text": "It is close to the bank",
+          "explanation": "No bank is mentioned here."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l10-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How does the speaker feel after hiking?",
+      "audioText": "今天爬山很开心，就是有点儿累。",
+      "englishHint": "Hiking today was super fun, just a little tiring.",
+      "options": [
+        {
+          "text": "Bored and hungry",
+          "explanation": "Listen for 开心 (happy) and 有点儿累 (a little tired)."
+        },
+        {
+          "text": "Happy, just a little tired",
+          "explanation": "Correct! 很开心，就是有点儿累."
+        },
+        {
+          "text": "Too busy to go",
+          "explanation": "They already went hiking (爬山)."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l10-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend invites you to go hiking this Sunday. Accept enthusiastically!",
+      "speakerLine": "这个星期天天气非常好，我们一起去爬山吧！",
+      "englishHint": "This Sunday's weather is great — let's go hiking together!",
+      "options": [
+        {
+          "text": "太好了！我也很想去拍照。",
+          "explanation": "Awesome! “Wonderful! I really want to go take photos too.”"
+        },
+        {
+          "text": "忙不忙吗？",
+          "explanation": "Never combine A-not-A with 吗, and they just invited you!"
+        },
+        {
+          "text": "一共二十块。",
+          "explanation": "That is a price total, not a reply to a weekend invite."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l10-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks if you're busy this weekend. You're completely free — how do you answer?",
+      "speakerLine": "你这个周末忙不忙？",
+      "englishHint": "Are you busy this weekend?",
+      "options": [
+        {
+          "text": "不忙，我很有空！",
+          "explanation": "Natural! Answer an A-not-A question directly with 忙 or 不忙."
+        },
+        {
+          "text": "是的，不忙。",
+          "explanation": "Answer directly with 不忙 instead of 是的."
+        },
+        {
+          "text": "空气很新鲜。",
+          "explanation": "That talks about the air, not your schedule."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

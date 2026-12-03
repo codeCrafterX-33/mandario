@@ -1,0 +1,930 @@
+{
+  "slug": "calendar-club",
+  "number": 8,
+  "unitNumber": 2,
+  "title": "Calendar club",
+  "chinese": "今天几号？",
+  "pinyin": "jīn tiān jǐ hào?",
+  "subtitle": "Talk about dates, birthdays, and days of the week without breaking a sweat.",
+  "minutes": 20,
+  "color": "blue",
+  "defaultPinyin": true,
+  "goals": [
+    "Read years, months, dates, and weekdays in big-to-small order",
+    "Use noun-predicate sentences without 是",
+    "Confirm plans with 对吗？ and ask opinions with 怎么样"
+  ],
+  "words": [
+    {
+      "hanzi": "今天",
+      "pinyin": "jīn tiān",
+      "pos": "n.",
+      "meaning": "today",
+      "hint": "The day you are in right now.",
+      "example": {
+        "zh": "今天五月八号。",
+        "pinyin": "Jīntiān wǔ yuè bā hào.",
+        "en": "Today is May 8."
+      }
+    },
+    {
+      "hanzi": "明天",
+      "pinyin": "míng tiān",
+      "pos": "n.",
+      "meaning": "tomorrow",
+      "hint": "One day after today.",
+      "example": {
+        "zh": "明天星期五。",
+        "pinyin": "Míngtiān xīngqīwǔ.",
+        "en": "Tomorrow is Friday."
+      }
+    },
+    {
+      "hanzi": "昨天",
+      "pinyin": "zuó tiān",
+      "pos": "n.",
+      "meaning": "yesterday",
+      "hint": "One day before today.",
+      "example": {
+        "zh": "昨天几号？",
+        "pinyin": "Zuótiān jǐ hào?",
+        "en": "What was yesterday's date?"
+      }
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "pos": "n.",
+      "meaning": "year",
+      "hint": "Read years digit by digit: 二〇二六 年.",
+      "example": {
+        "zh": "今年是二零二六年。",
+        "pinyin": "Jīnnián shì èr líng èr liù nián.",
+        "en": "This year is 2026."
+      }
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "pos": "n.",
+      "meaning": "month",
+      "hint": "1–12 + 月 gives every month of the year!",
+      "example": {
+        "zh": "十二月很冷。",
+        "pinyin": "Shí'èr yuè hěn lěng.",
+        "en": "December is very cold."
+      }
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": "n.",
+      "meaning": "day of the month (spoken)",
+      "hint": "Written dates use 日 (rì); spoken dates use 号.",
+      "example": {
+        "zh": "十月一号。",
+        "pinyin": "Shí yuè yī hào.",
+        "en": "October 1st."
+      }
+    },
+    {
+      "hanzi": "几号",
+      "pinyin": "jǐ hào",
+      "pos": "phrase",
+      "meaning": "what date?",
+      "hint": "几 asks for the missing number.",
+      "example": {
+        "zh": "你的生日是几月几号？",
+        "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+        "en": "What month and day is your birthday?"
+      }
+    },
+    {
+      "hanzi": "星期",
+      "pinyin": "xīng qī",
+      "pos": "n.",
+      "meaning": "week",
+      "hint": "星期一 (Mon) to 星期六 (Sat), and 星期天 / 星期日 (Sun).",
+      "example": {
+        "zh": "今天星期几？",
+        "pinyin": "Jīntiān xīngqī jǐ?",
+        "en": "What day of the week is today?"
+      }
+    },
+    {
+      "hanzi": "生日",
+      "pinyin": "shēng rì",
+      "pos": "n.",
+      "meaning": "birthday",
+      "hint": "Literally “birth + day”.",
+      "example": {
+        "zh": "明天是我的生日。",
+        "pinyin": "Míngtiān shì wǒ de shēngrì.",
+        "en": "Tomorrow is my birthday."
+      }
+    },
+    {
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "pos": "pron.",
+      "meaning": "how about it? / how is it?",
+      "hint": "Put it at the end of a suggestion to ask for someone's reaction.",
+      "example": {
+        "zh": "我们去吃中国菜，怎么样？",
+        "pinyin": "Wǒmen qù chī Zhōngguó cài, zěnmeyàng?",
+        "en": "Let's go eat Chinese food—how does that sound?"
+      }
+    },
+    {
+      "hanzi": "对吗",
+      "pinyin": "duì ma",
+      "pos": "phrase",
+      "meaning": "right? / is that correct?",
+      "hint": "Quick confirmation tag at the end of a sentence.",
+      "example": {
+        "zh": "明天星期六，对吗？",
+        "pinyin": "Míngtiān xīngqīliù, duì ma?",
+        "en": "Tomorrow is Saturday, right?"
+      }
+    },
+    {
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "pos": "n.",
+      "meaning": "this year",
+      "hint": "今 (current) + 年 (year).",
+      "example": {
+        "zh": "你今年多大？",
+        "pinyin": "Nǐ jīnnián duō dà?",
+        "en": "How old are you this year?"
+      }
+    },
+    {
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "pos": "n.",
+      "meaning": "last year",
+      "hint": "Contrast with 今年 (this year) and 明年 (next year).",
+      "example": {
+        "zh": "去年我去了北京。",
+        "pinyin": "Qùnián wǒ qù le Běijīng.",
+        "en": "Last year I went to Beijing."
+      }
+    },
+    {
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "pos": "n.",
+      "meaning": "next year",
+      "hint": "明 (bright/next) + 年 (year).",
+      "example": {
+        "zh": "明年我想去上海。",
+        "pinyin": "Míngnián wǒ xiǎng qù Shànghǎi.",
+        "en": "Next year I want to go to Shanghai."
+      }
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "pos": "m.",
+      "meaning": "years old (age)",
+      "hint": "No 是 needed before age: 我今年二十岁.",
+      "example": {
+        "zh": "你今年多大？我二十岁。",
+        "pinyin": "Nǐ jīntiān duō dà? Wǒ èrshí suì.",
+        "en": "How old are you? I'm twenty."
+      }
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "pos": "adj.",
+      "meaning": "happy, joyful",
+      "hint": "生日快乐 = Happy Birthday!",
+      "example": {
+        "zh": "祝你生日快乐！",
+        "pinyin": "Zhù nǐ shēngrì kuàilè!",
+        "en": "Wishing you a happy birthday!"
+      }
+    },
+    {
+      "hanzi": "祝",
+      "pinyin": "zhù",
+      "pos": "v.",
+      "meaning": "to wish (someone well)",
+      "hint": "祝你… = Wishing you …",
+      "example": {
+        "zh": "祝你周末愉快！",
+        "pinyin": "Zhù nǐ zhōumò yúkuài!",
+        "en": "Wishing you a great weekend!"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l8-g1",
+      "title": "Noun-predicate sentences (skip 是 for dates & ages)",
+      "formula": "[Subject] + [Date / Day / Age]",
+      "summary": "In affirmative sentences about dates, weekdays, or ages, Mandarin links the subject directly to the noun without 是.",
+      "examples": [
+        {
+          "zh": "今天五月八号。",
+          "pinyin": "Jīntiān wǔ yuè bā hào.",
+          "en": "Today is May 8."
+        },
+        {
+          "zh": "明天星期五。",
+          "pinyin": "Míngtiān xīngqīwǔ.",
+          "en": "Tomorrow is Friday."
+        }
+      ],
+      "watchOut": "When negating, bring back 不是: 今天不是星期五 (Today is not Friday)."
+    },
+    {
+      "id": "l8-g2",
+      "title": "Big-to-small date order",
+      "formula": "[Year]年 + [Month]月 + [Day]号 + 星期[1–6/天]",
+      "summary": "Always move from the largest time unit down to the smallest.",
+      "examples": [
+        {
+          "zh": "二零二六年五月八号",
+          "pinyin": "èr líng èr liù nián wǔ yuè bā hào",
+          "en": "May 8, 2026"
+        },
+        {
+          "zh": "十月十五号星期四",
+          "pinyin": "shí yuè shíwǔ hào xīngqīsì",
+          "en": "Thursday, October 15"
+        }
+      ]
+    },
+    {
+      "id": "l8-g3",
+      "title": "Confirming with 对吗？ & proposing with 怎么样？",
+      "formula": "[Statement]，对吗？ / [Idea]，怎么样？",
+      "summary": "Attach 对吗？ to double-check a fact, and 怎么样？ to ask what someone thinks of a plan.",
+      "examples": [
+        {
+          "zh": "你的生日是八月十号，对吗？",
+          "pinyin": "Nǐ de shēngrì shì bā yuè shí hào, duì ma?",
+          "en": "Your birthday is August 10, right?"
+        },
+        {
+          "zh": "明天晚上一起吃饭，怎么样？",
+          "pinyin": "Míngtiān wǎnshang yìqǐ chīfàn, zěnmeyàng?",
+          "en": "How about having dinner together tomorrow evening?"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "今天 + [Month]月 + [Day]号",
+    "slots": [
+      {
+        "id": "month",
+        "label": "Month",
+        "suffix": "月 →",
+        "options": [
+          {
+            "zh": "一",
+            "pinyin": "yī",
+            "en": "January"
+          },
+          {
+            "zh": "五",
+            "pinyin": "wǔ",
+            "en": "May"
+          },
+          {
+            "zh": "八",
+            "pinyin": "bā",
+            "en": "August"
+          },
+          {
+            "zh": "十二",
+            "pinyin": "shí èr",
+            "en": "December"
+          }
+        ]
+      },
+      {
+        "id": "day",
+        "label": "Day",
+        "suffix": "号",
+        "options": [
+          {
+            "zh": "三",
+            "pinyin": "sān",
+            "en": "3"
+          },
+          {
+            "zh": "八",
+            "pinyin": "bā",
+            "en": "8"
+          },
+          {
+            "zh": "十五",
+            "pinyin": "shí wǔ",
+            "en": "15"
+          },
+          {
+            "zh": "二十一",
+            "pinyin": "èr shí yī",
+            "en": "21"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "今天{month}月{day}号。",
+    "pinyinTemplate": "Jīn tiān {month} yuè {day} hào.",
+    "enTemplate": "Today is {month} {day}.",
+    "noteTitle": "Think big → small",
+    "noteBody": "Month + 月, then day + 号. Chinese dates do not need an English-style “of” or the verb 是. To ask for the missing day, swap its number for 几: 今天几号？"
+  },
+  "dialogue": [
+    {
+      "speaker": "Mina",
+      "chinese": "今天几号？",
+      "pinyin": "Jīn tiān jǐ hào?",
+      "english": "What is the date today?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "今天五月八号，星期五。",
+      "pinyin": "Jīn tiān wǔ yuè bā hào, xīng qī wǔ.",
+      "english": "Today is May 8, Friday.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Mina",
+      "chinese": "明天是你的生日，对吗？",
+      "pinyin": "Míng tiān shì nǐ de shēng rì, duì ma?",
+      "english": "Tomorrow is your birthday, right?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "对！我们明天一起吃饭，怎么样？",
+      "pinyin": "Duì! Wǒmen míngtiān yìqǐ chīfàn, zěnmeyàng?",
+      "english": "Yes! How about we have dinner together tomorrow?",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Checking the calendar",
+      "setting": "Checking dates and confirming a birthday.",
+      "lines": [
+        {
+          "speaker": "Mina",
+          "chinese": "今天几号？",
+          "pinyin": "Jīn tiān jǐ hào?",
+          "english": "What is the date today?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "今天五月八号，星期五。",
+          "pinyin": "Jīn tiān wǔ yuè bā hào, xīng qī wǔ.",
+          "english": "Today is May 8, Friday.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mina",
+          "chinese": "明天是你的生日，对吗？",
+          "pinyin": "Míng tiān shì nǐ de shēng rì, duì ma?",
+          "english": "Tomorrow is your birthday, right?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "对！我们明天一起吃饭，怎么样？",
+          "pinyin": "Duì! Wǒmen míngtiān yìqǐ chīfàn, zěnmeyàng?",
+          "english": "Yes! How about we have dinner together tomorrow?",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2 · Making weekend plans",
+      "setting": "Wrapping up the invitation.",
+      "lines": [
+        {
+          "speaker": "Mina",
+          "chinese": "太好了！祝你生日快乐！",
+          "pinyin": "Tài hǎo le! Zhù nǐ shēngrì kuàilè!",
+          "english": "Wonderful! Happy birthday!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢！明天晚上见！",
+          "pinyin": "Xièxie! Míngtiān wǎnshang jiàn!",
+          "english": "Thanks! See you tomorrow evening!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mina",
+          "chinese": "明天见！",
+          "pinyin": "Míngtiān jiàn!",
+          "english": "See you tomorrow!"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "meaning": "month, moon",
+      "focus": "Calendar building block",
+      "strokeNote": "Curved left stroke first, then top-and-right hook, then the two inner horizontal bars.",
+      "paths": [
+        "M62 35 Q62 120 42 168",
+        "M62 35 L140 35 L140 165 L124 152",
+        "M62 82 L140 82",
+        "M58 122 L140 122"
+      ]
+    },
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "meaning": "day, sun",
+      "focus": "Written dates use 日 (spoken uses 号)",
+      "strokeNote": "Left vertical, top-right corner, middle bar, then close the bottom.",
+      "paths": [
+        "M55 35 L55 165",
+        "M55 35 L145 35 L145 165",
+        "M55 98 L145 98",
+        "M55 165 L145 165"
+      ]
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "meaning": "how many / which (date)",
+      "focus": "Two-stroke question character",
+      "strokeNote": "Left-falling sweep first, then the horizontal-turn-curve-hook in one smooth motion.",
+      "paths": [
+        "M68 42 Q66 118 36 164",
+        "M68 42 L116 42 L116 146 Q116 164 146 164 L160 164 L160 142"
+      ]
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "meaning": "year",
+      "focus": "Horizontal bars + final center spine",
+      "strokeNote": "Top-left flick, upper bar, middle bar, short left vertical, wide bottom bar, then the long vertical spine last.",
+      "paths": [
+        "M68 28 Q58 58 40 78",
+        "M60 54 L156 54",
+        "M58 92 L150 92",
+        "M64 92 L64 132",
+        "M32 132 L170 132",
+        "M108 54 L108 176"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l8-may-8",
+      "prompt": "Say “Today is May 8.”",
+      "english": "Today is May 8.",
+      "tokens": [
+        {
+          "zh": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "zh": "五月",
+          "pinyin": "wǔ yuè"
+        },
+        {
+          "zh": "八号。",
+          "pinyin": "bā hào."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Time word (今天) + Month (五月) + Day (八号). No 是 required!"
+    },
+    {
+      "id": "l8-ask-weekday",
+      "prompt": "Ask “What day of the week is today?”",
+      "english": "What day of the week is today?",
+      "tokens": [
+        {
+          "zh": "今天",
+          "pinyin": "jīntiān"
+        },
+        {
+          "zh": "星期",
+          "pinyin": "xīngqī"
+        },
+        {
+          "zh": "几？",
+          "pinyin": "jǐ?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Put 几 right after 星期 to ask which day of the week."
+    },
+    {
+      "id": "l8-birthday",
+      "prompt": "Ask “What month and day is your birthday?”",
+      "english": "What month and day is your birthday?",
+      "tokens": [
+        {
+          "zh": "你的生日",
+          "pinyin": "nǐ de shēngrì"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "几月",
+          "pinyin": "jǐ yuè"
+        },
+        {
+          "zh": "几号？",
+          "pinyin": "jǐ hào?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Month (几月) always comes before day (几号)."
+    },
+    {
+      "id": "l8-confirm",
+      "prompt": "Confirm “Tomorrow is Saturday, right?”",
+      "english": "Tomorrow is Saturday, right?",
+      "tokens": [
+        {
+          "zh": "明天",
+          "pinyin": "míngtiān"
+        },
+        {
+          "zh": "星期六，",
+          "pinyin": "xīngqīliù,"
+        },
+        {
+          "zh": "对吗？",
+          "pinyin": "duì ma?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Attach 对吗？ at the end to confirm."
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "明天见！",
+      "pinyin": "Míngtiān jiàn!",
+      "english": "See you tomorrow!",
+      "context": "Making plans"
+    },
+    {
+      "chinese": "祝你生日快乐！",
+      "pinyin": "Zhù nǐ shēngrì kuàilè!",
+      "english": "Happy birthday to you!",
+      "context": "Celebrations"
+    }
+  ],
+  "steps": [
+    {
+      "id": "date-pocket",
+      "title": "Words for making plans",
+      "eyebrow": "1 · 17 chapter words",
+      "kind": "words",
+      "intro": "Tap the cards to uncover dates, weekdays, and birthday vocabulary."
+    },
+    {
+      "id": "date-grammar",
+      "title": "Calendar grammar guide",
+      "eyebrow": "2 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Learn noun-predicate sentences, big-to-small dates, 对吗？, and 怎么样？"
+    },
+    {
+      "id": "date-builder",
+      "title": "Build a date",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Chinese dates go from the bigger unit to the smaller one: month, then day."
+    },
+    {
+      "id": "date-conversation",
+      "title": "A plan with Mina",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Explore both dialogues, then try Role-Play mode to speak your part aloud."
+    },
+    {
+      "id": "date-characters",
+      "title": "Month, day, 几, and year",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice writing the four core calendar characters."
+    },
+    {
+      "id": "date-sentence-builder",
+      "title": "Order the calendar",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Put four date, birthday, and confirmation sentences into natural order."
+    },
+    {
+      "id": "l8-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "date-phrases",
+      "title": "Two planning phrases",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Wrap up plans and wish someone a happy birthday."
+    },
+    {
+      "id": "date-challenge",
+      "title": "The calendar mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick checks on dates, weekdays, and confirmations."
+    }
+  ],
+  "questions": [
+    {
+      "id": "date-order",
+      "prompt": "Which expression means May 8?",
+      "options": [
+        {
+          "text": "八月五号",
+          "explanation": "That is August 5. The month comes first."
+        },
+        {
+          "text": "五月八号",
+          "explanation": "Exactly: 五 + 月, then 八 + 号."
+        },
+        {
+          "text": "五月八月",
+          "explanation": "The day needs 号, not another 月."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ask-date",
+      "prompt": "Ask “What is the date today?”",
+      "options": [
+        {
+          "text": "今天几号？",
+          "explanation": "Yes. 今天 = today; 几号 = what date?"
+        },
+        {
+          "text": "今天星期几？",
+          "explanation": "This asks the day of the week, such as Monday, rather than the date."
+        },
+        {
+          "text": "明天见！",
+          "explanation": "This means “See you tomorrow!”"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "tomorrow",
+      "prompt": "Mina says “明天见！” When will you see each other?",
+      "chinese": "明天见！",
+      "options": [
+        {
+          "text": "Today",
+          "explanation": "今天 is today. 明天 is the following day."
+        },
+        {
+          "text": "Next month",
+          "explanation": "That would use a different expression. 明天 means tomorrow."
+        },
+        {
+          "text": "Tomorrow",
+          "explanation": "Exactly. 明天见 means “See you tomorrow!”"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "l8-q4",
+      "prompt": "How do you say “Sunday” in spoken Mandarin?",
+      "options": [
+        {
+          "text": "星期七",
+          "explanation": "Chinese never uses 七 for Sunday!"
+        },
+        {
+          "text": "星期天 (or 星期日)",
+          "explanation": "Correct! Monday–Saturday are 星期一 to 星期六, and Sunday is 星期天/星期日."
+        },
+        {
+          "text": "星期零",
+          "explanation": "Sunday uses 天 or 日, not 零."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l8-q5",
+      "prompt": "How do you negate “今天星期五” (Today is not Friday)?",
+      "options": [
+        {
+          "text": "今天不是星期五。",
+          "explanation": "Yes! Bring back 不是 to negate a noun-predicate sentence."
+        },
+        {
+          "text": "今天不星期五。",
+          "explanation": "Don't drop 是 in negative sentences—use 不是."
+        },
+        {
+          "text": "今天没有星期五。",
+          "explanation": "Use 不是, not 没有, to negate dates."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l8-q6",
+      "prompt": "Which phrase asks “How does that sound?” after proposing a plan?",
+      "options": [
+        {
+          "text": "怎么样？",
+          "explanation": "Spot on! 怎么样？ asks for the other person's opinion."
+        },
+        {
+          "text": "几号？",
+          "explanation": "几号 asks for the date."
+        },
+        {
+          "text": "昨天？",
+          "explanation": "昨天 means yesterday."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l8-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask what date today is in natural spoken Mandarin.",
+      "sentenceBefore": "今天几月",
+      "sentenceAfter": "？",
+      "englishHint": "What is today's date?",
+      "options": [
+        {
+          "text": "几号",
+          "explanation": "Correct! 几月几号 is the everyday way to ask the month and day."
+        },
+        {
+          "text": "几口",
+          "explanation": "几口 is for counting family members."
+        },
+        {
+          "text": "哪儿",
+          "explanation": "哪儿 asks “where”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l8-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask for your friend's opinion about a plan.",
+      "sentenceBefore": "明天我们去吃中国菜，",
+      "sentenceAfter": "？",
+      "englishHint": "Tomorrow let's go eat Chinese food, how does that sound?",
+      "options": [
+        {
+          "text": "怎么样",
+          "explanation": "Spot on! 怎么样 asks “How about it? / How is it?”."
+        },
+        {
+          "text": "几岁",
+          "explanation": "几岁 asks a child's age."
+        },
+        {
+          "text": "去年",
+          "explanation": "去年 means “last year”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l8-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the announcement. When is Mei's birthday?",
+      "audioText": "十月十五号是小美的生日，那天是星期六。",
+      "englishHint": "October 15 is Xiaomei's birthday; that day is Saturday.",
+      "options": [
+        {
+          "text": "October 15 (Saturday)",
+          "explanation": "Yes! 十月十五号 = Oct 15; 星期六 = Saturday."
+        },
+        {
+          "text": "November 5 (Friday)",
+          "explanation": "Listen again: 十月 (Oct) 十五号 (15th) 星期六 (Saturday)."
+        },
+        {
+          "text": "October 5 (Sunday)",
+          "explanation": "It is 十五号 (15th), not 五号 (5th)."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l8-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How old is the speaker's younger sister this year?",
+      "audioText": "我妹妹今年十九岁。",
+      "englishHint": "My younger sister is 19 years old this year.",
+      "options": [
+        {
+          "text": "16 years old",
+          "explanation": "16 is 十六; listen for 十九."
+        },
+        {
+          "text": "19 years old",
+          "explanation": "Correct! 十九岁 = 19 years old."
+        },
+        {
+          "text": "29 years old",
+          "explanation": "29 is 二十九; here it is 十九 (19)."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l8-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend confirms tomorrow's day of the week. Agree and suggest celebrating!",
+      "speakerLine": "明天星期五，是你的生日，对吗？",
+      "englishHint": "Tomorrow is Friday, your birthday, right?",
+      "options": [
+        {
+          "text": "对！明天我们一起吃饭吧。",
+          "explanation": "Warm and natural! “Right! Let's eat together tomorrow.”"
+        },
+        {
+          "text": "去年星期五。",
+          "explanation": "去年 means “last year”."
+        },
+        {
+          "text": "我不是生日。",
+          "explanation": "Confirm with 对！"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l8-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "It is your classmate's birthday today! What do you say?",
+      "speakerLine": "今天是我的生日！",
+      "englishHint": "Today is my birthday!",
+      "options": [
+        {
+          "text": "祝你生日快乐！",
+          "explanation": "Perfect! “Wishing you a happy birthday!”"
+        },
+        {
+          "text": "没关系！",
+          "explanation": "没关系 answers an apology, not a birthday!"
+        },
+        {
+          "text": "请问，您贵姓？",
+          "explanation": "Wish them happy birthday instead!"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

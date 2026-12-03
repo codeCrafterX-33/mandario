@@ -1,0 +1,214 @@
+.laoshi-mascot {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  flex-shrink: 0;
+  margin: 0 auto 14px;
+  animation: laoshi-pop-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.laoshi-mascot-xs {
+  width: 68px;
+  height: 68px;
+  margin: 0;
+}
+
+.laoshi-mascot-sm {
+  width: 96px;
+  height: 96px;
+}
+
+.laoshi-mascot-md {
+  width: 148px;
+  height: 148px;
+}
+
+.laoshi-mascot-lg {
+  width: 184px;
+  height: 184px;
+}
+
+.laoshi-mascot-shadow {
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  width: 48%;
+  height: 11px;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(40, 38, 31, 0.22) 0%,
+    rgba(40, 38, 31, 0.08) 55%,
+    transparent 75%
+  );
+  pointer-events: none;
+  animation: laoshi-shadow-pulse 0.96s ease-in-out infinite;
+}
+
+.laoshi-mascot-xs .laoshi-mascot-shadow {
+  bottom: 1px;
+  height: 6px;
+}
+
+.laoshi-mascot-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  animation: laoshi-bob 0.96s ease-in-out infinite;
+}
+
+.laoshi-tip-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  animation: laoshi-tip-nudge 1.6s ease-in-out infinite;
+}
+
+.laoshi-strict-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  animation: laoshi-strict-tilt 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.laoshi-mascot-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 70ms linear;
+}
+
+.laoshi-mascot-frame-active {
+  opacity: 1;
+}
+
+.laoshi-mascot-sparkle {
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  animation: laoshi-sparkle 1.8s ease-in-out infinite;
+}
+
+.laoshi-mascot-sparkle-1 {
+  top: 10%;
+  left: 14%;
+  width: 8px;
+  height: 8px;
+  background: #b53a2a;
+}
+
+.laoshi-mascot-sparkle-2 {
+  top: 16%;
+  right: 12%;
+  width: 7px;
+  height: 7px;
+  background: #d4a24c;
+  animation-delay: 0.45s;
+}
+
+.laoshi-mascot-sparkle-3 {
+  top: 42%;
+  left: 8%;
+  width: 5px;
+  height: 5px;
+  background: #d4a24c;
+  animation-delay: 0.9s;
+}
+
+.laoshi-mascot-sparkle-4 {
+  top: 38%;
+  right: 9%;
+  width: 6px;
+  height: 6px;
+  background: #b53a2a;
+  animation-delay: 1.3s;
+}
+
+@keyframes laoshi-pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.88);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes laoshi-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes laoshi-tip-nudge {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes laoshi-strict-tilt {
+  0% {
+    transform: rotate(-3deg) scale(0.95);
+  }
+  45% {
+    transform: rotate(2.5deg) scale(1.02);
+  }
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+@keyframes laoshi-shadow-pulse {
+  0%,
+  100% {
+    transform: translateX(-50%) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(-50%) scale(0.92);
+    opacity: 0.72;
+  }
+}
+
+@keyframes laoshi-sparkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.75) translateY(0);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.15) translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .laoshi-mascot,
+  .laoshi-mascot-stage,
+  .laoshi-tip-stage,
+  .laoshi-strict-stage,
+  .laoshi-mascot-shadow,
+  .laoshi-mascot-sparkle {
+    animation: none;
+  }
+
+  .laoshi-mascot-frame {
+    transition: none;
+  }
+}

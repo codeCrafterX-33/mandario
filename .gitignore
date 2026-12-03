@@ -16,3 +16,10 @@ coverage
 
 # Python import-tool caches
 __pycache__/
+
+# Generated local exam media (served via private Cloudinary in production)
+storage/exams/**/*.webp
+storage/exams/**/*.mp3
+
+# Generated local course audio (served via Cloudinary CDN in production)
+public/audio/

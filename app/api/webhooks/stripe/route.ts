@@ -32,18 +32,28 @@ async function syncMembershipFromSubscription(subscriptionId: string) {
   };
   const endsAt = getStripeSubscriptionPeriodEnd(subscription);
 
-  await prismadb.courseMembership.updateMany({
-    where: { stripeSubscriptionId: subscription.id },
-    data: {
-      cancelledAt: subscriptionData.cancel_at_period_end ? new Date() : null,
-      endsAt,
-      status:
-        subscriptionData.status === "active" ||
-        subscriptionData.status === "trialing"
-          ? MembershipStatus.ACTIVE
-          : MembershipStatus.EXPIRED,
-    },
-  });
+  const nextStatus =
+    subscriptionData.status === "active" ||
+    subscriptionData.status === "trialing"
+      ? MembershipStatus.ACTIVE
+      : MembershipStatus.EXPIRED;
+
+  if (subscriptionData.cancel_at_period_end) {
+    // Preserve the original cancelledAt timestamp on subsequent subscription updates.
+    await prismadb.courseMembership.updateMany({
+      where: { stripeSubscriptionId: subscription.id, cancelledAt: null },
+      data: { cancelledAt: new Date() },
+    });
+    await prismadb.courseMembership.updateMany({
+      where: { stripeSubscriptionId: subscription.id },
+      data: { endsAt, status: nextStatus },
+    });
+  } else {
+    await prismadb.courseMembership.updateMany({
+      where: { stripeSubscriptionId: subscription.id },
+      data: { cancelledAt: null, endsAt, status: nextStatus },
+    });
+  }
 }
 
 async function expireMembershipForPaymentIntent(paymentIntentId: string) {
@@ -80,8 +90,12 @@ export async function POST(request: NextRequest) {
   const signature = request.headers.get("stripe-signature");
   const webhookSecret = process.env.STRIPE_WEBHOOK_SECRET;
 
-  if (!signature || !webhookSecret) {
+  if (!webhookSecret) {
     return Response.json({ error: "Stripe webhook is not configured." }, { status: 500 });
+  }
+
+  if (!signature) {
+    return Response.json({ error: "Missing Stripe signature." }, { status: 400 });
   }
 
   const payload = await request.text();

@@ -51,10 +51,26 @@ export async function POST(request: NextRequest) {
     return new Response("Invalid webhook signature", { status: 400 });
   }
 
+  const svixId = request.headers.get("svix-id")?.trim() || null;
+  if (svixId) {
+    const alreadyProcessed = await prismadb.auditLog.findFirst({
+      where: {
+        source: AuditSource.CLERK,
+        resourceType: "ClerkEvent",
+        outcome: AuditOutcome.SUCCESS,
+        metadata: { path: ["svixId"], equals: svixId },
+      },
+      select: { id: true },
+    });
+    if (alreadyProcessed) {
+      return new Response("Webhook already processed", { status: 200 });
+    }
+  }
+
   const eventData = event.data as { id?: string; user_id?: string };
 
   try {
-    if (event.type === "user.created" || event.type === "user.updated") {
+    if (event.type === "user.created") {
       const user = event.data;
       await upsertClerkUserProfile({
         id: user.id,
@@ -65,8 +81,31 @@ export async function POST(request: NextRequest) {
       });
     }
 
+    if (event.type === "user.updated") {
+      const user = event.data;
+      const existing = await prismadb.user.findUnique({
+        where: { id: user.id },
+        select: { deletedAt: true },
+      });
+      if (!existing?.deletedAt) {
+        await upsertClerkUserProfile({
+          id: user.id,
+          email: primaryEmail(user),
+          firstName: user.first_name,
+          lastName: user.last_name,
+          imageUrl: user.image_url,
+        });
+      }
+    }
+
     if (event.type === "session.created" && event.data.user_id) {
-      await syncUserById(event.data.user_id);
+      const existing = await prismadb.user.findUnique({
+        where: { id: event.data.user_id },
+        select: { deletedAt: true },
+      });
+      if (!existing?.deletedAt) {
+        await syncUserById(event.data.user_id);
+      }
     }
 
     if (event.type === "user.deleted" && event.data.id) {
@@ -86,7 +125,7 @@ export async function POST(request: NextRequest) {
 
     await writeAuditLog({
       action: `CLERK_${event.type.replaceAll(".", "_").toUpperCase()}`,
-      metadata: { eventType: event.type },
+      metadata: { eventType: event.type, ...(svixId ? { svixId } : {}) },
       outcome: AuditOutcome.SUCCESS,
       requestContext: getAuditRequestContext(request),
       resourceId: eventData.id ?? eventData.user_id ?? null,

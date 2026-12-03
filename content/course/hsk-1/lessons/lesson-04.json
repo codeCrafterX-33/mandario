@@ -1,0 +1,618 @@
+{
+  "trackId": "hsk-1",
+  "slug": "hsk1-dates-and-time",
+  "number": 4,
+  "unitNumber": 1,
+  "title": "Clock times & meetup days",
+  "chinese": "几点见面",
+  "pinyin": "jǐ diǎn jiànmiàn",
+  "subtitle": "Tell clock times with 点 and 分, use big-to-small dates, and set plans with 林安 and 高明.",
+  "minutes": 20,
+  "color": "coral",
+  "defaultPinyin": true,
+  "goals": [
+    "Tell clock times with 现在几点, 两点 (never 二点), and 分",
+    "Order dates from largest unit to smallest (年 → 月 → 号 → 星期)",
+    "Place time expressions naturally before the verb with 去, 来, and 见面"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "hsk1-l4-j-q",
+        "label": "j vs. q",
+        "badge": "Unaspirated vs. puff",
+        "chinese": "见 / 七",
+        "pinyin": "jiàn / qī",
+        "meaning": "to meet / seven",
+        "hint": "见 (jiàn) releases smoothly with zero breath puff; 七 (qī) pushes a crisp burst of air."
+      },
+      {
+        "id": "hsk1-l4-x-sh",
+        "label": "x vs. sh",
+        "badge": "Flat smile vs. curled",
+        "chinese": "星 / 十",
+        "pinyin": "xīng / shí",
+        "meaning": "star (week) / ten",
+        "hint": "星 (xīng) spreads the tongue flat near the front teeth; 十 (shí) curls the tongue back."
+      },
+      {
+        "id": "hsk1-l4-liangdian",
+        "label": "3rd + 3rd sandhi",
+        "badge": "Two 3rd tones",
+        "chinese": "两点",
+        "pinyin": "liǎng diǎn (spoken liáng diǎn)",
+        "meaning": "two o'clock",
+        "hint": "Just like 你好, two 3rd tones in a row turn 两 into a rising 2nd tone: liáng diǎn."
+      },
+      {
+        "id": "hsk1-l4-yidian",
+        "label": "一 + 3rd tone",
+        "badge": "一 sandhi",
+        "chinese": "一点",
+        "pinyin": "yīdiǎn / yìdiǎn",
+        "meaning": "one o'clock",
+        "hint": "Before 3rd-tone 点 (diǎn), 一 shifts to a falling 4th tone: yì diǎn."
+      }
+    ],
+    "tipTitle": "Time words: 两点 not 二点",
+    "tipBody": "When telling clock time, always say 两点 (liǎng diǎn, spoken liáng diǎn) for 2:00—never 二点. And when two 3rd tones meet, like 几点 (jǐ diǎn) or 两点 (liǎng diǎn), the first rises smoothly into 2nd tone.",
+    "tipAudioText": "现在两点十分，我们星期六见面。"
+  },
+  "words": [
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "pos": "n.",
+      "meaning": "now",
+      "hint": "Time word placed before the subject or verb.",
+      "example": { "zh": "现在几点？", "pinyin": "Xiànzài jǐ diǎn?", "en": "What time is it now?" }
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "n.",
+      "meaning": "o'clock",
+      "hint": "Follows a number: 三点 = 3:00; 两点 = 2:00.",
+      "example": { "zh": "现在八点。", "pinyin": "Xiànzài bā diǎn.", "en": "It is eight o'clock now." }
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "pos": "n.",
+      "meaning": "minute",
+      "hint": "Follows 点: 九点十分 = 9:10.",
+      "example": { "zh": "现在九点十分。", "pinyin": "Xiànzài jiǔ diǎn shí fēn.", "en": "It is 9:10 now." }
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "pos": "n.",
+      "meaning": "year",
+      "hint": "Read years digit by digit: 二〇二六年.",
+      "example": { "zh": "今年。", "pinyin": "Jīnnián.", "en": "This year." }
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "pos": "n.",
+      "meaning": "month",
+      "hint": "Number + 月 names every month: 一月 (Jan) to 十二月 (Dec).",
+      "example": { "zh": "五月十号。", "pinyin": "Wǔ yuè shí hào.", "en": "May 10th." }
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": "n.",
+      "meaning": "day of the month",
+      "hint": "Spoken everyday word for dates: 八号 = the 8th.",
+      "example": { "zh": "今天几号？", "pinyin": "Jīntiān jǐ hào?", "en": "What is today's date?" }
+    },
+    {
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "pos": "n.",
+      "meaning": "week",
+      "hint": "星期一 (Mon) to 星期六 (Sat); Sunday is 星期天.",
+      "example": { "zh": "今天星期三。", "pinyin": "Jīntiān xīngqī sān.", "en": "Today is Wednesday." }
+    },
+    {
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "pos": "n.",
+      "meaning": "yesterday",
+      "hint": "2nd + 1st tone. Goes before the verb.",
+      "example": { "zh": "昨天星期二。", "pinyin": "Zuótiān xīngqī èr.", "en": "Yesterday was Tuesday." }
+    },
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "acceptedPinyin": ["shíhòu"],
+      "pos": "n.",
+      "meaning": "time, moment",
+      "hint": "什么时候？ = When?",
+      "example": { "zh": "你什么时候来？", "pinyin": "Nǐ shénme shíhou lái?", "en": "When are you coming?" }
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "pos": "v.",
+      "meaning": "to go",
+      "hint": "4th tone with crisp q- puff.",
+      "example": { "zh": "明天我去。", "pinyin": "Míngtiān wǒ qù.", "en": "I will go tomorrow." }
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "pos": "v.",
+      "meaning": "to come",
+      "hint": "2nd tone, opposite of 去.",
+      "example": { "zh": "他三点来。", "pinyin": "Tā sān diǎn lái.", "en": "He is coming at three o'clock." }
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "pos": "v.",
+      "meaning": "to meet up",
+      "hint": "我们几点见面？ = What time shall we meet?",
+      "example": { "zh": "我们两点见面。", "pinyin": "Wǒmen liǎng diǎn jiànmiàn.", "en": "Let's meet at two o'clock." }
+    },
+    {
+      "hanzi": "六",
+      "pinyin": "liù",
+      "pos": "num.",
+      "meaning": "six",
+      "hint": "4th tone: liù. 星期六 = Saturday.",
+      "example": { "zh": "六点十分。", "pinyin": "Liù diǎn shí fēn.", "en": "6:10." }
+    },
+    {
+      "hanzi": "七",
+      "pinyin": "qī",
+      "pos": "num.",
+      "meaning": "seven",
+      "hint": "1st tone with crisp q-: qī.",
+      "example": { "zh": "七月八号。", "pinyin": "Qī yuè bā hào.", "en": "July 8th." }
+    },
+    {
+      "hanzi": "八",
+      "pinyin": "bā",
+      "pos": "num.",
+      "meaning": "eight",
+      "hint": "1st tone: bā.",
+      "example": { "zh": "八月。", "pinyin": "Bā yuè.", "en": "August." }
+    },
+    {
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "pos": "num.",
+      "meaning": "nine",
+      "hint": "3rd tone: jiǔ.",
+      "example": { "zh": "九点。", "pinyin": "Jiǔ diǎn.", "en": "Nine o'clock." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-l4-g1",
+      "title": "Clock time: 现在几点？",
+      "formula": "[Number] + 点 + ([Number] + 分)",
+      "summary": "State the hour with [Number] + 点, and add [Number] + 分 for minutes. Use 两点 for 2:00.",
+      "examples": [
+        { "zh": "现在几点？", "pinyin": "Xiànzài jǐ diǎn?", "en": "What time is it now?" },
+        { "zh": "现在两点十分。", "pinyin": "Xiànzài liǎng diǎn shí fēn.", "en": "It is 2:10 now." }
+      ],
+      "watchOut": "Say 两点 (liǎng diǎn), never *二点."
+    },
+    {
+      "id": "hsk1-l4-g2",
+      "title": "Dates go largest → smallest",
+      "formula": "[Number] 年 + [Number] 月 + [Number] 号 + 星期 [Number]",
+      "summary": "Mandarin always orders calendar units from widest to narrowest: 年 (year) → 月 (month) → 号 (day) → 星期 (weekday).",
+      "examples": [
+        { "zh": "今天八月九号，星期六。", "pinyin": "Jīntiān bā yuè jiǔ hào, xīngqī liù.", "en": "Today is August 9th, Saturday." },
+        { "zh": "明天几月几号？", "pinyin": "Míngtiān jǐ yuè jǐ hào?", "en": "What is tomorrow's date?" }
+      ]
+    },
+    {
+      "id": "hsk1-l4-g3",
+      "title": "Time words come before the verb",
+      "formula": "[Time] + Subject + Verb  |  Subject + [Time] + Verb",
+      "summary": "Place 昨天, 明天, 星期六, or 两点 either before the subject or right after the subject—never after the verb.",
+      "examples": [
+        { "zh": "明天两点我们见面。", "pinyin": "Míngtiān liǎng diǎn wǒmen jiànmiàn.", "en": "Tomorrow at 2:00 we will meet." },
+        { "zh": "你什么时候来？", "pinyin": "Nǐ shénme shíhou lái?", "en": "When are you coming?" }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "{day}{time}{subject}{verb}。",
+    "slots": [
+      {
+        "id": "day",
+        "label": "Day",
+        "options": [
+          { "zh": "今天", "pinyin": "Jīntiān", "en": "Today" },
+          { "zh": "明天", "pinyin": "Míngtiān", "en": "Tomorrow" },
+          { "zh": "星期六", "pinyin": "Xīngqī liù", "en": "On Saturday" }
+        ]
+      },
+      {
+        "id": "time",
+        "label": "Clock time",
+        "options": [
+          { "zh": "两点", "pinyin": "liǎng diǎn", "en": "at 2:00" },
+          { "zh": "六点十分", "pinyin": "liù diǎn shí fēn", "en": "at 6:10" },
+          { "zh": "九点", "pinyin": "jiǔ diǎn", "en": "at 9:00" }
+        ]
+      },
+      {
+        "id": "subject",
+        "label": "Subject",
+        "options": [
+          { "zh": "我们", "pinyin": "wǒmen", "en": "we" },
+          { "zh": "林安", "pinyin": "Lín Ān", "en": "Lin An" }
+        ]
+      },
+      {
+        "id": "verb",
+        "label": "Action",
+        "options": [
+          { "zh": "见面", "pinyin": "jiànmiàn", "en": "meet up" },
+          { "zh": "去喝茶", "pinyin": "qù hē chá", "en": "go drink tea" }
+        ]
+      }
+    ],
+    "zhTemplate": "{day}{time}{subject}{verb}。",
+    "pinyinTemplate": "{day} {time} {subject} {verb}.",
+    "enTemplate": "{day} {time}, {subject} {verb}.",
+    "noteTitle": "Big-to-small time order",
+    "noteBody": "When stacking a day and a clock time (明天两点), put the broader unit (明天) before the narrower unit (两点)."
+  },
+  "dialogue": [
+    { "speaker": "林安", "chinese": "请问，现在几点？", "pinyin": "Qǐngwèn, xiànzài jǐ diǎn?", "english": "Excuse me, what time is it now?" },
+    { "speaker": "高明", "chinese": "现在八点十分。", "pinyin": "Xiànzài bā diǎn shí fēn.", "english": "It is 8:10 now." },
+    { "speaker": "林安", "chinese": "我们明天两点见面。", "pinyin": "Wǒmen míngtiān liǎng diǎn jiànmiàn.", "english": "Let's meet tomorrow at 2:00." }
+  ],
+  "texts": [
+    {
+      "title": "Scene 1 · Checking the clock",
+      "setting": "Checking the time and date before heading out",
+      "lines": [
+        { "speaker": "林安", "chinese": "请问，现在几点？", "pinyin": "Qǐngwèn, xiànzài jǐ diǎn?", "english": "Excuse me, what time is it now?" },
+        { "speaker": "高明", "chinese": "现在八点十分。", "pinyin": "Xiànzài bā diǎn shí fēn.", "english": "It is 8:10 now." },
+        { "speaker": "林安", "chinese": "今天几月几号？星期几？", "pinyin": "Jīntiān jǐ yuè jǐ hào? Xīngqī jǐ?", "english": "What is today's date and day of the week?" },
+        { "speaker": "高明", "chinese": "今天九月六号，星期五。", "pinyin": "Jīntiān jiǔ yuè liù hào, xīngqī wǔ.", "english": "Today is September 6th, Friday." }
+      ]
+    },
+    {
+      "title": "Scene 2 · Setting a meetup",
+      "setting": "Confirming tomorrow's tea plan",
+      "lines": [
+        { "speaker": "林安", "chinese": "高明，你明天什么时候去喝茶？", "pinyin": "Gāo Míng, nǐ míngtiān shénme shíhou qù hē chá?", "english": "Gao Ming, when are you going for tea tomorrow?" },
+        { "speaker": "高明", "chinese": "我明天两点去。你来吗？", "pinyin": "Wǒ míngtiān liǎng diǎn qù. Nǐ lái ma?", "english": "I'm going tomorrow at 2:00. Are you coming?" },
+        { "speaker": "林安", "chinese": "好！我们两点见面。", "pinyin": "Hǎo! Wǒmen liǎng diǎn jiànmiàn.", "english": "Great! Let's meet at two o'clock." },
+        { "speaker": "高明", "chinese": "好，明天见！", "pinyin": "Hǎo, míngtiān jiàn!", "english": "Okay, see you tomorrow!" }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "meaning": "year",
+      "focus": "Top slant, horizontals, and final vertical spine",
+      "strokeNote": "Top left slant, two horizontals, short vertical, long bottom horizontal, then final vertical stem.",
+      "paths": [
+        "M64 28 L40 68",
+        "M58 48 L156 48",
+        "M52 84 L148 84",
+        "M56 84 L56 124",
+        "M28 124 L172 124",
+        "M108 48 L108 180"
+      ]
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "meaning": "month, moon",
+      "focus": "Outer frame first, then two inner horizontals",
+      "strokeNote": "Left curve downward, top-right hook down, then two short inner bars.",
+      "paths": [
+        "M64 32 Q60 124 36 172",
+        "M64 36 L144 36 L144 168 L124 152",
+        "M64 84 L140 84",
+        "M60 120 L140 120"
+      ]
+    },
+    {
+      "hanzi": "六",
+      "pinyin": "liù",
+      "meaning": "six",
+      "focus": "Top dot + wide horizontal + two balanced legs",
+      "strokeNote": "Top dot, wide horizontal, left falling dot, right falling dot.",
+      "paths": [
+        "M100 28 L104 52",
+        "M32 68 L168 68",
+        "M72 96 L40 164",
+        "M128 96 L160 164"
+      ]
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "meaning": "to go",
+      "focus": "Top 土 first, then bottom fold + dot",
+      "strokeNote": "Top 土 (cross + base) first, then angled bottom fold and closing dot.",
+      "paths": [
+        "M56 56 L144 56",
+        "M100 24 L100 100",
+        "M32 100 L168 100",
+        "M92 100 L48 160 L148 148",
+        "M132 128 L160 168"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk1-l4-b1",
+      "prompt": "Ask what time it is right now.",
+      "english": "What time is it now?",
+      "tokens": [
+        { "zh": "现在", "pinyin": "xiànzài" },
+        { "zh": "几", "pinyin": "jǐ" },
+        { "zh": "点？", "pinyin": "diǎn?" }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "Put 现在 before 几点？"
+    },
+    {
+      "id": "hsk1-l4-b2",
+      "prompt": "Say today is August 9th.",
+      "english": "Today is August 9th.",
+      "tokens": [
+        { "zh": "今天", "pinyin": "jīntiān" },
+        { "zh": "八月", "pinyin": "bā yuè" },
+        { "zh": "九号。", "pinyin": "jiǔ hào." }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "Dates go month (八月) before day (九号)."
+    },
+    {
+      "id": "hsk1-l4-b3",
+      "prompt": "Say we will meet at two o'clock tomorrow.",
+      "english": "Tomorrow at 2:00 we will meet.",
+      "tokens": [
+        { "zh": "明天", "pinyin": "míngtiān" },
+        { "zh": "两点", "pinyin": "liǎng diǎn" },
+        { "zh": "我们", "pinyin": "wǒmen" },
+        { "zh": "见面。", "pinyin": "jiànmiàn." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "acceptedOrders": [[2, 0, 1, 3]],
+      "acceptedTexts": ["我们明天两点见面。"],
+      "explanation": "Both 明天两点我们见面。 and 我们明天两点见面。 are natural!"
+    },
+    {
+      "id": "hsk1-l4-b4",
+      "prompt": "Ask when your friend is coming.",
+      "english": "When are you coming?",
+      "tokens": [
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "什么时候", "pinyin": "shénme shíhou" },
+        { "zh": "来？", "pinyin": "lái?" }
+      ],
+      "answerOrder": [0, 1, 2],
+      "acceptedOrders": [[1, 0, 2]],
+      "acceptedTexts": ["什么时候你来？"],
+      "explanation": "Place 什么时候 before the verb 来."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk1-l4-e1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Pick the natural word for 2:00:",
+      "sentenceBefore": "现在",
+      "sentenceAfter": "十分。",
+      "options": [
+        { "text": "两点", "pinyin": "liǎng diǎn", "explanation": "Correct! Always use 两点 for 2:00." },
+        { "text": "二点", "pinyin": "èr diǎn", "explanation": "Clock hours use 两点, never 二点." },
+        { "text": "两月", "pinyin": "liǎng yuè", "explanation": "Months use 二月 (February), not 两月." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l4-e2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the big-to-small date:",
+      "sentenceBefore": "今天七月",
+      "sentenceAfter": "。",
+      "options": [
+        { "text": "八号", "pinyin": "bā hào", "explanation": "Yes! Month (七月) is followed by day (八号)." },
+        { "text": "八年", "pinyin": "bā nián", "explanation": "年 (year) comes before 月 (month), never after." },
+        { "text": "八点", "pinyin": "bā diǎn", "explanation": "点 is for clock hours, not calendar days." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l4-e3",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and choose the exact time mentioned:",
+      "audioText": "现在九点十分。",
+      "options": [
+        { "text": "9:10", "pinyin": "jiǔ diǎn shí fēn", "explanation": "Spot on! 九点十分 = 9:10." },
+        { "text": "10:09", "pinyin": "shí diǎn jiǔ fēn", "explanation": "Listen to the order: 九点 (9) comes before 十分 (10 minutes)." },
+        { "text": "7:10", "pinyin": "qī diǎn shí fēn", "explanation": "The hour is 九 (9), not 七 (7)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l4-e4",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and pick the meetup day:",
+      "audioText": "我们星期六见面。",
+      "options": [
+        { "text": "Friday", "pinyin": "xīngqī wǔ", "explanation": "星期五 is Friday; the audio said 星期六." },
+        { "text": "Saturday", "pinyin": "xīngqī liù", "explanation": "Correct! 星期六 is Saturday." },
+        { "text": "Wednesday", "pinyin": "xīngqī sān", "explanation": "星期三 is Wednesday." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l4-e5",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Reply naturally when 林安 asks:",
+      "speakerLine": "你明天什么时候去喝茶？",
+      "options": [
+        { "text": "我明天三点去。", "pinyin": "Wǒ míngtiān sān diǎn qù.", "explanation": "Great! Answers 什么时候 with a clear time before 去." },
+        { "text": "我去喝茶明天。", "pinyin": "Wǒ qù hē chá míngtiān.", "explanation": "Time words like 明天 belong before the verb, not at the end." },
+        { "text": "今天星期六。", "pinyin": "Jīntiān xīngqī liù.", "explanation": "This tells today's weekday, not when you're going tomorrow." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l4-e6",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Reply when 高明 asks for today's date:",
+      "speakerLine": "今天几月几号？",
+      "options": [
+        { "text": "今天八月十号。", "pinyin": "Jīntiān bā yuè shí hào.", "explanation": "Spot on! Month first (八月), then day (十号)." },
+        { "text": "今天十号八月。", "pinyin": "Jīntiān shí hào bā yuè.", "explanation": "Mandarin dates always put the month before the day." },
+        { "text": "现在八点。", "pinyin": "Xiànzài bā diǎn.", "explanation": "That gives the clock time, not the date." }
+      ],
+      "answer": 0
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk1-l4-phonetics",
+      "title": "Sounds & tone shifts",
+      "eyebrow": "1 · Sound lab",
+      "kind": "phonetics",
+      "intro": "Contrast j/q and x/sh, and hear why 两点 sounds like liáng diǎn."
+    },
+    {
+      "id": "hsk1-l4-words",
+      "title": "Time & calendar words",
+      "eyebrow": "2 · Core vocabulary",
+      "kind": "words",
+      "intro": "Master 16 essential clock, date, and meetup words."
+    },
+    {
+      "id": "hsk1-l4-grammar",
+      "title": "Telling time & dates",
+      "eyebrow": "3 · Grammar lens",
+      "kind": "grammar",
+      "intro": "Learn big-to-small date order and where time words sit in a sentence."
+    },
+    {
+      "id": "hsk1-l4-pattern",
+      "title": "Schedule builder",
+      "eyebrow": "4 · Pattern slot",
+      "kind": "pattern",
+      "intro": "Combine day, clock time, and action into clean meetup plans."
+    },
+    {
+      "id": "hsk1-l4-dialogue",
+      "title": "Real-life conversations",
+      "eyebrow": "5 · Context dialogues",
+      "kind": "dialogue",
+      "intro": "Check the clock and set tomorrow's tea plan with 林安 and 高明."
+    },
+    {
+      "id": "hsk1-l4-characters",
+      "title": "Character studio",
+      "eyebrow": "6 · Stroke order",
+      "kind": "characters",
+      "intro": "Practice writing 年, 月, 六, and 去 stroke by stroke."
+    },
+    {
+      "id": "hsk1-l4-builder",
+      "title": "Sentence builder",
+      "eyebrow": "7 · Word order",
+      "kind": "builder",
+      "intro": "Assemble time questions and meetup plans with natural word order."
+    },
+    {
+      "id": "hsk1-l4-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Practice drills",
+      "kind": "exercises",
+      "intro": "Test clock times, date order, and natural schedule replies."
+    },
+    {
+      "id": "hsk1-l4-challenge",
+      "title": "Lesson 4 checkpoint",
+      "eyebrow": "9 · Short checkpoint",
+      "kind": "challenge",
+      "intro": "Six quick checks to complete Unit 1!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk1-l4-q1",
+      "prompt": "How do you say “It is 2:00 now”?",
+      "options": [
+        { "text": "现在两点。", "explanation": "Correct! Clock time always uses 两点." },
+        { "text": "现在二点。", "explanation": "Never use 二点 for 2 o'clock." },
+        { "text": "现在两号。", "explanation": "号 is for calendar dates, not clock hours." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l4-q2",
+      "prompt": "Which date is in accurate Mandarin order (July 6th)?",
+      "options": [
+        { "text": "六号七月", "explanation": "Day before month is backwards in Mandarin." },
+        { "text": "七月六号", "explanation": "Yes! Month (七月) comes before day (六号)." },
+        { "text": "七号六月", "explanation": "七号六月 would be June 7th in reverse." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l4-q3",
+      "prompt": "Which weekday is 星期六?",
+      "options": [
+        { "text": "Saturday", "explanation": "Spot on! 星期一 is Monday, so 星期六 is Saturday." },
+        { "text": "Sunday", "explanation": "Sunday is 星期天 (or 星期日), not 星期七." },
+        { "text": "Friday", "explanation": "Friday is 星期五." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l4-q4",
+      "prompt": "Where does 明天 go in “We are meeting tomorrow at 8:00”?",
+      "options": [
+        { "text": "我们见面明天八点。", "explanation": "Time words never go after the verb 见面." },
+        { "text": "我们明天八点见面。", "explanation": "Correct! Subject + time + verb." },
+        { "text": "我们八点见面明天。", "explanation": "Keep all time expressions together before the verb." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l4-q5",
+      "prompt": "How is 两 pronounced in 两点?",
+      "options": [
+        { "text": "liáng (2nd tone)", "explanation": "Yes! Two 3rd tones turn the first into a rising 2nd tone." },
+        { "text": "liǎng (4th tone)", "explanation": "2nd tone rises; 4th tone falls." },
+        { "text": "èr (4th tone)", "explanation": "二 is not used for 两点." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l4-q6",
+      "prompt": "Which character means “to go”?",
+      "options": [
+        { "text": "来", "explanation": "来 means “to come”." },
+        { "text": "年", "explanation": "年 means “year”." },
+        { "text": "去", "explanation": "Yes! 去 (qù) means “to go”." }
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "slug": "right-in-the-middle",
+  "number": 27,
+  "unitNumber": 6,
+  "title": "Right in the middle",
+  "chinese": "我正在看电视呢",
+  "pinyin": "wǒ zhèngzài kàn diànshì ne",
+  "subtitle": "Describe actions happening right now with 正在…呢 and multitasking with 一边…一边….",
+  "minutes": 20,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Describe ongoing actions in progress with (正)在 + Verb + (呢)",
+    "Negate ongoing actions with 没(有)在 + Verb (never 不在!)",
+    "Combine two simultaneous actions with 一边…一边…"
+  ],
+  "words": [
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "pos": "adv.",
+      "meaning": "in the middle of (doing something)",
+      "hint": "Often pairs with 呢 at the end: 我正在看电视呢.",
+      "example": { "zh": "我正在看电视呢。", "pinyin": "Wǒ zhèngzài kàn diànshì ne.", "en": "I'm right in the middle of watching TV." }
+    },
+    {
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "pos": "n.",
+      "meaning": "television, TV",
+      "hint": "看电视 = watch TV; 电视剧 = TV drama series.",
+      "example": { "zh": "我喜欢看中文电视剧练听力。", "pinyin": "Wǒ xǐhuan kàn Zhōngwén diànshìjù liàn tīnglì.", "en": "I like watching Chinese TV dramas to practice listening." }
+    },
+    {
+      "hanzi": "一边",
+      "pinyin": "yìbiān",
+      "pos": "adv.",
+      "meaning": "at the same time (一边…一边…)",
+      "hint": "Links two actions done simultaneously by the same person.",
+      "example": { "zh": "她一边喝茶，一边看书。", "pinyin": "Tā yìbiān hē chá, yìbiān kànshū.", "en": "She drinks tea while reading." }
+    },
+    {
+      "hanzi": "做饭",
+      "pinyin": "zuòfàn",
+      "pos": "v.",
+      "meaning": "to cook a meal",
+      "hint": "Separable verb (做 + 饭).",
+      "example": { "zh": "妈妈正在厨房做饭呢。", "pinyin": "Māma zhèngzài chúfáng zuòfàn ne.", "en": "Mom is cooking in the kitchen right now." }
+    },
+    {
+      "hanzi": "开会",
+      "pinyin": "kāihuì",
+      "pos": "v.",
+      "meaning": "to have / hold a meeting",
+      "hint": "Separable verb: 正在开会呢 = in a meeting right now.",
+      "example": { "zh": "经理正在开会，请稍等。", "pinyin": "Jīnglǐ zhèngzài kāihuì, qǐng shāoděng.", "en": "The manager is in a meeting — please wait a moment." }
+    },
+    {
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "pos": "v.",
+      "meaning": "to make a phone call",
+      "hint": "给 + person + 打电话 = call someone.",
+      "example": { "zh": "我刚才给你打电话，你没接。", "pinyin": "Wǒ gāngcái gěi nǐ dǎ diànhuà, nǐ méi jiē.", "en": "I called you just now and you didn't pick up." }
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": "v.",
+      "meaning": "to answer (a call); to pick up (someone)",
+      "hint": "接电话 = answer the phone; 去机场接朋友 = pick up a friend at the airport.",
+      "example": { "zh": "对不起，刚才没接到你的电话。", "pinyin": "Duìbuqǐ, gāngcái méi jiēdào nǐ de diànhuà.", "en": "Sorry I missed your call just now." }
+    },
+    {
+      "hanzi": "节目",
+      "pinyin": "jiémù",
+      "pos": "n.",
+      "meaning": "TV/radio program, show",
+      "hint": "这个节目很有意思 = this show is really interesting.",
+      "example": { "zh": "你在看什么电视节目？", "pinyin": "Nǐ zài kàn shénme diànshì jiémù?", "en": "What TV show are you watching?" }
+    },
+    {
+      "hanzi": "比赛",
+      "pinyin": "bǐsài",
+      "pos": "n./v.",
+      "meaning": "match, game, competition; to compete",
+      "hint": "足球比赛 = soccer match; 篮球比赛 = basketball game.",
+      "example": { "zh": "我们正在看足球比赛呢！", "pinyin": "Wǒmen zhèngzài kàn zúqiú bǐsài ne!", "en": "We're watching a soccer match right now!" }
+    },
+    {
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "pos": "v.",
+      "meaning": "to jog, go running",
+      "hint": "Separable verb: 跑了半个小时的步.",
+      "example": { "zh": "我喜欢一边跑步，一边听播客。", "pinyin": "Wǒ xǐhuan yìbiān pǎobù, yìbiān tīng bōkè.", "en": "I like listening to podcasts while jogging." }
+    },
+    {
+      "hanzi": "唱歌",
+      "pinyin": "chànggē",
+      "pos": "v.",
+      "meaning": "to sing",
+      "hint": "Separable verb (唱 + 歌).",
+      "example": { "zh": "她一边做饭，一边唱歌。", "pinyin": "Tā yìbiān zuòfàn, yìbiān chànggē.", "en": "She sings while cooking." }
+    },
+    {
+      "hanzi": "吵",
+      "pinyin": "chǎo",
+      "pos": "adj./v.",
+      "meaning": "noisy; to disturb / argue",
+      "hint": "太吵了 = too noisy!",
+      "example": { "zh": "对不起，吵到你休息了吗？", "pinyin": "Duìbuqǐ, chǎodào nǐ xiūxi le ma?", "en": "Sorry, did I disturb your rest?" }
+    },
+    {
+      "hanzi": "打扰",
+      "pinyin": "dǎrǎo",
+      "pos": "v.",
+      "meaning": "to disturb, bother",
+      "hint": "打扰一下 = Excuse me / Sorry to bother you.",
+      "example": { "zh": "不好意思，打扰您一下！", "pinyin": "Bù hǎoyìsi, dǎrǎo nín yíxià!", "en": "Excuse me, sorry to bother you for a moment!" }
+    },
+    {
+      "hanzi": "字幕",
+      "pinyin": "zìmù",
+      "pos": "n.",
+      "meaning": "subtitles, captions",
+      "hint": "中文字幕 = Chinese subtitles.",
+      "example": { "zh": "看剧时我喜欢开中文字幕。", "pinyin": "Kànjù shí wǒ xǐhuan kāi Zhōngwén zìmù.", "en": "When watching shows I like turning on Chinese subtitles." }
+    },
+    {
+      "hanzi": "笔记",
+      "pinyin": "bǐjì",
+      "pos": "n.",
+      "meaning": "notes",
+      "hint": "记笔记 = take notes.",
+      "example": { "zh": "他一边听课，一边记笔记。", "pinyin": "Tā yìbiān tīngkè, yìbiān jì bǐjì.", "en": "He takes notes while listening to the lecture." }
+    },
+    {
+      "hanzi": "精彩",
+      "pinyin": "jīngcǎi",
+      "pos": "adj.",
+      "meaning": "wonderful, exciting, brilliant (for shows/matches)",
+      "hint": "比赛非常精彩 = the match is super exciting!",
+      "example": { "zh": "今天的比赛真精彩！", "pinyin": "Jīntiān de bǐsài zhēn jīngcǎi!", "en": "Today's match is really exciting!" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g27-zhengzai",
+      "title": "Actions in progress: (正)在 + Verb + (呢)",
+      "formula": "[Subject] + 正在 / 在 + [Action Verb] + (呢)",
+      "summary": "正在…呢 highlights that an action is happening right this second. You can shorten it to 在…呢 or just 正在…, and you NEVER add 了 at the end of an ongoing action!",
+      "examples": [
+        { "zh": "我正在看电视呢。", "pinyin": "Wǒ zhèngzài kàn diànshì ne.", "en": "I'm watching TV right now." },
+        { "zh": "妈妈正在厨房做饭呢。", "pinyin": "Māma zhèngzài chúfáng zuòfàn ne.", "en": "Mom is cooking in the kitchen right now." }
+      ],
+      "watchOut": "Negate ongoing actions with 没(有)在 + Verb (我没在看电视), and never use 正在 with state verbs like 是 or 知道."
+    },
+    {
+      "id": "g27-yibian",
+      "title": "Multitasking with 一边…一边…",
+      "formula": "[Subject] + 一边 + [Verb 1]，一边 + [Verb 2]",
+      "summary": "Show one person doing two actions at the exact same time. Both actions must be things you can genuinely do simultaneously (like listening and taking notes, or running and listening to music).",
+      "examples": [
+        { "zh": "我一边听课，一边记笔记。", "pinyin": "Wǒ yìbiān tīngkè, yìbiān jì bǐjì.", "en": "I take notes while listening to class." },
+        { "zh": "她一边喝咖啡，一边看新闻。", "pinyin": "Tā yìbiān hē kāfēi, yìbiān kàn xīnwén.", "en": "She reads the news while drinking coffee." }
+      ]
+    },
+    {
+      "id": "g27-gei-call",
+      "title": "Calling someone: 给 + [Person] + 打电话",
+      "formula": "[Caller] + 给 + [Recipient] + 打电话",
+      "summary": "Place 给 + the person you're calling BEFORE 打电话 — never say *打电话他.",
+      "examples": [
+        { "zh": "我刚才给你打电话，你没接。", "pinyin": "Wǒ gāngcái gěi nǐ dǎ diànhuà, nǐ méi jiē.", "en": "I called you just now and you didn't answer." },
+        { "zh": "晚上我再给你打电话吧。", "pinyin": "Wǎnshang wǒ zài gěi nǐ dǎ diànhuà ba.", "en": "I'll call you again tonight." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Subject] + 一边 + [Action 1]，一边 + [Action 2]",
+    "slots": [
+      {
+        "id": "subject",
+        "label": "Person",
+        "options": [
+          { "zh": "我", "pinyin": "Wǒ", "en": "I" },
+          { "zh": "她", "pinyin": "Tā", "en": "She" },
+          { "zh": "我们", "pinyin": "Wǒmen", "en": "We" }
+        ]
+      },
+      {
+        "id": "act1",
+        "label": "Action 1",
+        "options": [
+          { "zh": "听音乐", "pinyin": "tīng yīnyuè", "en": "listen to music" },
+          { "zh": "喝茶", "pinyin": "hē chá", "en": "drink tea" },
+          { "zh": "听课", "pinyin": "tīngkè", "en": "listen to class" }
+        ]
+      },
+      {
+        "id": "act2",
+        "label": "Action 2",
+        "options": [
+          { "zh": "跑步", "pinyin": "pǎobù", "en": "jog" },
+          { "zh": "聊天", "pinyin": "liáotiān", "en": "chat" },
+          { "zh": "记笔记", "pinyin": "jì bǐjì", "en": "take notes" }
+        ]
+      }
+    ],
+    "zhTemplate": "{subject}一边{act1}，一边{act2}。",
+    "pinyinTemplate": "{subject} yìbiān {act1}, yìbiān {act2}.",
+    "enTemplate": "{subject} {act1} while {act2}.",
+    "noteTitle": "Same subject, two simultaneous actions",
+    "noteBody": "Put the subject once at the start, then pair 一边 + Verb 1 with 一边 + Verb 2."
+  },
+  "dialogue": [
+    {
+      "speaker": "Hao",
+      "chinese": "喂，我刚才给你打电话，你怎么没接？在忙什么呢？",
+      "pinyin": "Wéi, wǒ gāngcái gěi nǐ dǎ diànhuà, nǐ zěnme méi jiē? Zài máng shénme ne?",
+      "english": "Hey, I called you just now — why didn't you pick up? What are you up to?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "不好意思，我正在看电视呢，声音有点儿大，没听见！",
+      "pinyin": "Bù hǎoyìsi, wǒ zhèngzài kàn diànshì ne, shēngyīn yǒudiǎnr dà, méi tīngjiàn!",
+      "english": "Sorry, I'm right in the middle of watching TV — the volume was a bit loud so I didn't hear!",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Hao",
+      "chinese": "哈哈，你在看什么精彩节目？",
+      "pinyin": "Hāhā, nǐ zài kàn shénme jīngcǎi jiémù?",
+      "english": "Haha, what exciting show are you watching?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我在看中文电视剧，一边看中文字幕，一边记新词笔记呢！",
+      "pinyin": "Wǒ zài kàn Zhōngwén diànshìjù, yìbiān kàn Zhōngwén zìmù, yìbiān jì xīncí bǐjì ne!",
+      "english": "I'm watching a Chinese TV drama — reading Chinese subtitles while jotting down new-word notes!",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Missed phone call",
+      "setting": "Calling your friend back while watching a Chinese drama.",
+      "lines": [
+        {
+          "speaker": "Hao",
+          "chinese": "喂，我刚才给你打电话，你怎么没接？在忙什么呢？",
+          "pinyin": "Wéi, wǒ gāngcái gěi nǐ dǎ diànhuà, nǐ zěnme méi jiē? Zài máng shénme ne?",
+          "english": "Hey, I called you just now — why didn't you pick up? What are you up to?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "不好意思，我正在看电视呢，声音有点儿大，没听见！",
+          "pinyin": "Bù hǎoyìsi, wǒ zhèngzài kàn diànshì ne, shēngyīn yǒudiǎnr dà, méi tīngjiàn!",
+          "english": "Sorry, I'm right in the middle of watching TV — the volume was a bit loud so I didn't hear!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "哈哈，你在看什么精彩节目？",
+          "pinyin": "Hāhā, nǐ zài kàn shénme jīngcǎi jiémù?",
+          "english": "Haha, what exciting show are you watching?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我在看中文电视剧，一边看中文字幕，一边记新词笔记呢！",
+          "pinyin": "Wǒ zài kàn Zhōngwén diànshìjù, yìbiān kàn Zhōngwén zìmù, yìbiān jì xīncí bǐjì ne!",
+          "english": "I'm watching a Chinese TV drama — reading Chinese subtitles while jotting down new-word notes!",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Busy Sunday evening",
+      "setting": "Everyone in the apartment is doing something different.",
+      "lines": [
+        {
+          "speaker": "Mei",
+          "chinese": "打扰一下，林林在家吗？",
+          "pinyin": "Dǎrǎo yíxià, Línlin zài jiā ma?",
+          "english": "Excuse me, is Lin home?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "在呢！她正在厨房一边做饭，一边唱歌呢。",
+          "pinyin": "Zài ne! Tā zhèngzài chúfáng yìbiān zuòfàn, yìbiān chànggē ne.",
+          "english": "Yes! She's in the kitchen right now singing while cooking.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mei",
+          "chinese": "大卫呢？他在开会吗？",
+          "pinyin": "Dàwèi ne? Tā zài kāihuì ma?",
+          "english": "What about David? Is he in a meeting?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "他没在开会，他在公园一边跑步，一边听音乐呢。",
+          "pinyin": "Tā méi zài kāihuì, tā zài gōngyuán yìbiān pǎobù, yìbiān tīng yīnyuè ne.",
+          "english": "He's not in a meeting — he's at the park listening to music while jogging.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "meaning": "right in the middle of; upright",
+      "focus": "5 crisp straight strokes",
+      "strokeNote": "Top bar, center vertical, right tick, left short vertical, and wide base bar.",
+      "paths": ["M42 40 L158 40", "M100 40 L100 162", "M100 96 L148 96", "M58 88 L58 162", "M28 162 L172 162"]
+    },
+    {
+      "hanzi": "边",
+      "pinyin": "biān",
+      "meaning": "side, edge (一边)",
+      "focus": "力 first, then walking radical 辶",
+      "strokeNote": "Write 力 inside first, then wrap 辶 around the left and bottom.",
+      "paths": ["M76 62 L152 62 Q144 128 124 140 L106 128", "M112 34 Q102 98 68 138", "M36 44 L48 58", "M28 96 L48 96 L44 134", "M24 144 Q64 136 102 154 L168 156"]
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "meaning": "to answer (call); to receive/pick up",
+      "focus": "Hand radical 扌 + 妾 (立 + 女)",
+      "strokeNote": "Hand radical 扌 on the left, then 立 over 女 on the right.",
+      "paths": ["M30 66 L70 66", "M52 28 L52 168 L36 152", "M26 118 L72 96", "M118 28 L124 44", "M84 52 L162 52", "M100 54 L108 78", "M142 54 L132 78", "M76 86 L168 86", "M118 88 L98 134 L152 166", "M144 106 Q128 148 80 168", "M76 116 L168 116"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l27-watching-tv",
+      "prompt": "Say “I'm watching TV right now.”",
+      "english": "I'm watching TV right now.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "正在", "pinyin": "zhèngzài" },
+        { "zh": "看电视", "pinyin": "kàn diànshì" },
+        { "zh": "呢。", "pinyin": "ne." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Subject + 正在 + Verb + 呢."
+    },
+    {
+      "id": "l27-yibian-notes",
+      "prompt": "Say “He takes notes while listening to class.”",
+      "english": "He takes notes while listening to class.",
+      "tokens": [
+        { "zh": "他", "pinyin": "tā" },
+        { "zh": "一边听课，", "pinyin": "yìbiān tīngkè," },
+        { "zh": "一边", "pinyin": "yìbiān" },
+        { "zh": "记笔记。", "pinyin": "jì bǐjì." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "一边 + Action 1，一边 + Action 2."
+    },
+    {
+      "id": "l27-call-you",
+      "prompt": "Say “I called you just now.”",
+      "english": "I called you just now.",
+      "tokens": [
+        { "zh": "我刚才", "pinyin": "wǒ gāngcái" },
+        { "zh": "给你", "pinyin": "gěi nǐ" },
+        { "zh": "打了", "pinyin": "dǎ le" },
+        { "zh": "电话。", "pinyin": "diànhuà." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Put 给 + recipient BEFORE 打电话."
+    },
+    {
+      "id": "l27-not-meeting",
+      "prompt": "Say “He is not in a meeting.”",
+      "english": "He is not in a meeting.",
+      "tokens": [
+        { "zh": "他", "pinyin": "tā" },
+        { "zh": "没在", "pinyin": "méi zài" },
+        { "zh": "开会", "pinyin": "kāihuì" },
+        { "zh": "。", "pinyin": "" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Negate ongoing actions with 没在, never 不正在."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l27-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Describe an action happening right this moment.",
+      "sentenceBefore": "妈妈",
+      "sentenceAfter": "厨房做饭呢。",
+      "englishHint": "Mom is cooking in the kitchen right now.",
+      "options": [
+        { "text": "正在", "explanation": "Correct! 正在…呢 marks an action in progress." },
+        { "text": "快要", "explanation": "快要…了 means “about to”, not “right now”." },
+        { "text": "虽然", "explanation": "虽然 means “although”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the multitasking sentence: “She sings while cooking.”",
+      "sentenceBefore": "她一边做饭，",
+      "sentenceAfter": "唱歌。",
+      "englishHint": "She sings while cooking.",
+      "options": [
+        { "text": "一边", "explanation": "Spot on! 一边…一边… links two simultaneous actions." },
+        { "text": "但是", "explanation": "但是 shows contrast, not simultaneous action." },
+        { "text": "然后", "explanation": "然后 means “then” (one after another, not at the same time)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. What is David doing right now?",
+      "audioText": "大卫没在开会，他在公园一边跑步一边听音乐呢。",
+      "englishHint": "David isn't in a meeting — he's jogging while listening to music in the park.",
+      "options": [
+        { "text": "Jogging and listening to music in the park", "explanation": "Correct! 在公园一边跑步一边听音乐呢." },
+        { "text": "Holding a meeting in the office", "explanation": "They said 他没在开会 (he's NOT in a meeting)." },
+        { "text": "Watching a soccer match", "explanation": "He is jogging and listening to music." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How does the speaker use TV dramas to study Chinese?",
+      "audioText": "我喜欢一边看中文字幕，一边记生词笔记。",
+      "englishHint": "I like reading Chinese subtitles while taking vocabulary notes.",
+      "options": [
+        { "text": "Reading Chinese subtitles while taking notes", "explanation": "Yes! 一边看中文字幕，一边记生词笔记." },
+        { "text": "Turning off the sound completely", "explanation": "Listen for 中文字幕 and 记生词笔记." },
+        { "text": "Only watching English movies", "explanation": "They watch with Chinese subtitles (中文字幕)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend calls to ask what you're doing right now. Tell them you're watching a match!",
+      "speakerLine": "喂，你在干什么呢？",
+      "englishHint": "Hey, what are you doing right now?",
+      "options": [
+        { "text": "我正在看足球比赛呢，非常精彩！", "explanation": "Natural and lively! Uses 正在…呢 cleanly." },
+        { "text": "我正在看足球比赛了。", "explanation": "Never combine 正在 with sentence-final 了!" },
+        { "text": "我昨天看比赛。", "explanation": "They asked what you're doing right now." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Someone knocks on your office door politely with 打扰一下. Invite them in!",
+      "speakerLine": "不好意思，打扰您一下！您在忙吗？",
+      "englishHint": "Excuse me, sorry to bother you! Are you busy?",
+      "options": [
+        { "text": "没关系，没在忙，请进！", "explanation": "Warm and natural! Uses 没在忙 + 请进." },
+        { "text": "我不正在忙。", "explanation": "Negate 正在 with 没在, never 不正在!" },
+        { "text": "祝贺你！", "explanation": "Welcome them in warmly!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "打扰一下！",
+      "pinyin": "Dǎrǎo yíxià!",
+      "english": "Excuse me / Sorry to bother you!",
+      "context": "Politely getting someone's attention"
+    },
+    {
+      "chinese": "真精彩！",
+      "pinyin": "Zhēn jīngcǎi!",
+      "english": "So exciting / Brilliant!",
+      "context": "Praising a show, game, or talk"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l27-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Master all 16 words for ongoing activities, phone calls, and multitasking."
+    },
+    {
+      "id": "l27-grammar",
+      "title": "正在…呢 & 一边…一边…",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Learn how to express “right in the middle of doing” and “doing two things at once”."
+    },
+    {
+      "id": "l27-pattern",
+      "title": "Multitasking builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Pair simultaneous actions smoothly with 一边…一边…."
+    },
+    {
+      "id": "l27-dialogue",
+      "title": "Phone calls & busy evenings",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, tap words to inspect them, and try Role-Play."
+    },
+    {
+      "id": "l27-characters",
+      "title": "Right now, side, and answer",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 正, 边, and 接."
+    },
+    {
+      "id": "l27-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four ongoing-action and multitasking sentences."
+    },
+    {
+      "id": "l27-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 正在…呢, 一边…一边…, and listening."
+    },
+    {
+      "id": "l27-phrases",
+      "title": "Polite interruptions",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two everyday phrases for polite check-ins and praise."
+    },
+    {
+      "id": "l27-challenge",
+      "title": "Your live-action mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 正在…呢, 没在, and 一边…一边…."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l27-q1",
+      "prompt": "Which sentence correctly negates “He is watching TV”?",
+      "options": [
+        { "text": "他没在看电视。", "explanation": "Correct! Negate ongoing actions with 没(有)在." },
+        { "text": "他不正在看电视。", "explanation": "Never say 不正在 in Mandarin." },
+        { "text": "他正在不看电视。", "explanation": "Use 没在 before the verb." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-q2",
+      "prompt": "Which particle naturally closes a 正在 ongoing-action sentence?",
+      "options": [
+        { "text": "呢 (我正在做饭呢。)", "explanation": "Spot on! 呢 adds a warm, live “right now” feel." },
+        { "text": "了 (我正在做饭了。)", "explanation": "Avoid combining 正在 with sentence-final 了." },
+        { "text": "吗 (我正在做饭吗。)", "explanation": "吗 is for questions, not statements." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-q3",
+      "prompt": "Which pair of actions makes logical sense with 一边…一边…?",
+      "options": [
+        { "text": "一边听音乐，一边跑步", "explanation": "Yes! You can jog and listen to music at the exact same time." },
+        { "text": "一边睡觉，一边跑步", "explanation": "Hard to jog while fast asleep!" },
+        { "text": "一边下课，一边明天", "explanation": "明天 is a time noun, not an action verb." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-q4",
+      "prompt": "How do you say “I'll call Mom tonight”?",
+      "options": [
+        { "text": "我晚上给妈妈打电话。", "explanation": "Correct! 给 + person + 打电话." },
+        { "text": "我晚上打电话妈妈。", "explanation": "Put 给妈妈 before 打电话." },
+        { "text": "我晚上接妈妈电话。", "explanation": "接电话 means answering a call, not making one." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-q5",
+      "prompt": "What does 中文字幕 mean?",
+      "options": [
+        { "text": "Chinese subtitles", "explanation": "Spot on! One of the best tools for improving reading and listening." },
+        { "text": "Chinese soccer match", "explanation": "That is 足球比赛." },
+        { "text": "Chinese meeting", "explanation": "That is 开会." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l27-q6",
+      "prompt": "When do you say 打扰一下?",
+      "options": [
+        { "text": "When politely interrupting someone to ask something", "explanation": "Correct! “Excuse me / Sorry to bother you.”" },
+        { "text": "When cheering at a game", "explanation": "Use 加油 or 真精彩 at a game." },
+        { "text": "When wishing Happy New Year", "explanation": "Use 新年快乐." }
+      ],
+      "answer": 0
+    }
+  ]
+}

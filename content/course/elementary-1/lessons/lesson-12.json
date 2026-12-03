@@ -1,0 +1,942 @@
+{
+  "slug": "tea-or-coffee",
+  "number": 12,
+  "unitNumber": 3,
+  "title": "Tea or coffee?",
+  "chinese": "你要茶还是咖啡",
+  "pinyin": "nǐ yào chá háishi kāfēi",
+  "subtitle": "Offer choices with 还是, talk about what is good for you with 对, and order drinks.",
+  "minutes": 20,
+  "color": "blue",
+  "defaultPinyin": true,
+  "goals": [
+    "Ask choice questions using A 还是 B (without 吗)",
+    "Use 对 + person/thing + Adj/Verb (e.g. 对身体很好)",
+    "Use 呢 (2) to ask where something is"
+  ],
+  "words": [
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": "v.",
+      "meaning": "to want, to order",
+      "hint": "Standard verb when ordering food or drinks.",
+      "example": {
+        "zh": "我要一杯绿茶。",
+        "pinyin": "Wǒ yào yì bēi lǜchá.",
+        "en": "I'll have a cup of green tea."
+      }
+    },
+    {
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "pos": "n.",
+      "meaning": "tea",
+      "hint": "绿茶 (green tea), 红茶 (black tea).",
+      "example": {
+        "zh": "我喜欢喝中国茶。",
+        "pinyin": "Wǒ xǐhuan hē Zhōngguó chá.",
+        "en": "I like drinking Chinese tea."
+      }
+    },
+    {
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "pos": "n.",
+      "meaning": "coffee",
+      "hint": "Loanword with two high 1st-tone syllables.",
+      "example": {
+        "zh": "你要热咖啡还是冰咖啡？",
+        "pinyin": "Nǐ yào rè kāfēi háishi bīng kāfēi?",
+        "en": "Do you want hot coffee or iced coffee?"
+      }
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "pos": "conj.",
+      "meaning": "or (in questions)",
+      "hint": "Use 还是 ONLY in questions (statements use 或者).",
+      "example": {
+        "zh": "你喝茶还是喝咖啡？",
+        "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+        "en": "Do you drink tea or coffee?"
+      }
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "pos": "n.",
+      "meaning": "milk",
+      "hint": "牛 (cow) + 奶 (milk).",
+      "example": {
+        "zh": "喝牛奶对身体很好。",
+        "pinyin": "Hē niúnǎi duì shēntǐ hěn hǎo.",
+        "en": "Drinking milk is very good for your health."
+      }
+    },
+    {
+      "hanzi": "果汁",
+      "pinyin": "guǒzhī",
+      "pos": "n.",
+      "meaning": "fruit juice",
+      "hint": "果 (fruit) + 汁 (juice).",
+      "example": {
+        "zh": "我要一杯苹果果汁。",
+        "pinyin": "Wǒ yào yì bēi píngguǒ guǒzhī.",
+        "en": "I'd like a glass of apple juice."
+      }
+    },
+    {
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "pos": "m.",
+      "meaning": "cup, glass",
+      "hint": "Measure word for drinks in a cup: 一杯茶.",
+      "example": {
+        "zh": "两杯咖啡，谢谢。",
+        "pinyin": "Liǎng bēi kāfēi, xièxie.",
+        "en": "Two cups of coffee, thanks."
+      }
+    },
+    {
+      "hanzi": "瓶",
+      "pinyin": "píng",
+      "pos": "m.",
+      "meaning": "bottle",
+      "hint": "一瓶水 = a bottle of water.",
+      "example": {
+        "zh": "我想买一瓶矿泉水。",
+        "pinyin": "Wǒ xiǎng mǎi yì píng kuàngquánshuǐ.",
+        "en": "I want to buy a bottle of mineral water."
+      }
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "pos": "prep.",
+      "meaning": "toward, for, to",
+      "hint": "对身体很好 = good for the body/health.",
+      "example": {
+        "zh": "老师对学生很热情。",
+        "pinyin": "Lǎoshī duì xuésheng hěn rèqíng.",
+        "en": "The teacher is very warm toward students."
+      }
+    },
+    {
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "pos": "n.",
+      "meaning": "body, health",
+      "hint": "身体健康 = good health.",
+      "example": {
+        "zh": "运动对身体有好处。",
+        "pinyin": "Yùndòng duì shēntǐ yǒu hǎochu.",
+        "en": "Exercise is beneficial for your health."
+      }
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "pos": "v.",
+      "meaning": "to drink",
+      "hint": "Mouth radical (口) on the left.",
+      "example": {
+        "zh": "你想喝点儿什么？",
+        "pinyin": "Nǐ xiǎng hē diǎnr shénme?",
+        "en": "What would you like to drink?"
+      }
+    },
+    {
+      "hanzi": "热",
+      "pinyin": "rè",
+      "pos": "adj.",
+      "meaning": "hot, warm",
+      "hint": "Opposite is 冰 (iced) or 冷 (cold).",
+      "example": {
+        "zh": "请给我一杯热水。",
+        "pinyin": "Qǐng gěi wǒ yì bēi rèshuǐ.",
+        "en": "Please give me a cup of hot water."
+      }
+    },
+    {
+      "hanzi": "冰",
+      "pinyin": "bīng",
+      "pos": "adj./n.",
+      "meaning": "iced; ice",
+      "hint": "冰咖啡 = iced coffee; opposite of 热 (hot).",
+      "example": {
+        "zh": "我要一杯冰咖啡。",
+        "pinyin": "Wǒ yào yì bēi bīng kāfēi.",
+        "en": "I'd like an iced coffee."
+      }
+    },
+    {
+      "hanzi": "绿茶",
+      "pinyin": "lǜchá",
+      "pos": "n.",
+      "meaning": "green tea",
+      "hint": "绿 (green) + 茶 (tea).",
+      "example": {
+        "zh": "喝绿茶对身体很好。",
+        "pinyin": "Hē lǜchá duì shēntǐ hěn hǎo.",
+        "en": "Drinking green tea is great for your health."
+      }
+    },
+    {
+      "hanzi": "红茶",
+      "pinyin": "hóngchá",
+      "pos": "n.",
+      "meaning": "black tea (lit. red tea)",
+      "hint": "Called “red tea” in Chinese for the rich amber-red color of the brew.",
+      "example": {
+        "zh": "你喜欢绿茶还是红茶？",
+        "pinyin": "Nǐ xǐhuan lǜchá háishi hóngchá?",
+        "en": "Do you prefer green tea or black tea?"
+      }
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "pos": "n./v.",
+      "meaning": "habit; to be used to",
+      "hint": "好习惯 = a good habit.",
+      "example": {
+        "zh": "早睡早起是一个好习惯。",
+        "pinyin": "Zǎoshuì zǎoqǐ shì yí ge hǎo xíguàn.",
+        "en": "Early to bed, early to rise is a good habit."
+      }
+    },
+    {
+      "hanzi": "菜单",
+      "pinyin": "càidān",
+      "pos": "n.",
+      "meaning": "menu",
+      "hint": "看菜单 = look at the menu.",
+      "example": {
+        "zh": "请问，可以看一下菜单吗？",
+        "pinyin": "Qǐngwèn, kěyǐ kàn yíxià càidān ma?",
+        "en": "Excuse me, could I take a look at the menu?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l12-g1",
+      "title": "Choice questions: A 还是 B?",
+      "formula": "Subject + Verb + [Option A] + 还是 + [Option B]？",
+      "summary": "Use 还是 between two alternatives in a question. Answer by picking one option directly.",
+      "examples": [
+        {
+          "zh": "你要茶还是咖啡？",
+          "pinyin": "Nǐ yào chá háishi kāfēi?",
+          "en": "Do you want tea or coffee?"
+        },
+        {
+          "zh": "我们今天去还是明天去？",
+          "pinyin": "Wǒmen jīntiān qù háishi míngtiān qù?",
+          "en": "Are we going today or tomorrow?"
+        }
+      ],
+      "watchOut": "Never add 吗 at the end of a 还是 question!"
+    },
+    {
+      "id": "l12-g2",
+      "title": "Preposition 对 + Object + Adj / Verb",
+      "formula": "A + 对 + B + 很 + Adjective / Verb",
+      "summary": "Introduces the target affected by an attitude, effect, or action.",
+      "examples": [
+        {
+          "zh": "喝绿茶对身体很好。",
+          "pinyin": "Hē lǜchá duì shēntǐ hěn hǎo.",
+          "en": "Drinking green tea is very good for your health."
+        },
+        {
+          "zh": "我对中国文化很感兴趣。",
+          "pinyin": "Wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+          "en": "I'm very interested in Chinese culture."
+        }
+      ]
+    },
+    {
+      "id": "l12-g3",
+      "title": "Particle 呢 (2) — asking “Where is…?”",
+      "formula": "[Person / Thing] + 呢？",
+      "summary": "When looking for someone or something, simply name it and add 呢？",
+      "examples": [
+        {
+          "zh": "我的手机呢？",
+          "pinyin": "Wǒ de shǒujī ne?",
+          "en": "Where is my phone?"
+        },
+        {
+          "zh": "王老师呢？他在办公室吗？",
+          "pinyin": "Wáng lǎoshī ne? Tā zài bàngōngshì ma?",
+          "en": "Where is Teacher Wang? Is he in the office?"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "你要 + [Option A] + 还是 + [Option B]？",
+    "slots": [
+      {
+        "id": "drinkA",
+        "label": "Option A",
+        "suffix": "还是",
+        "options": [
+          {
+            "zh": "茶",
+            "pinyin": "chá",
+            "en": "tea"
+          },
+          {
+            "zh": "热咖啡",
+            "pinyin": "rè kāfēi",
+            "en": "hot coffee"
+          },
+          {
+            "zh": "米饭",
+            "pinyin": "mǐfàn",
+            "en": "rice"
+          }
+        ]
+      },
+      {
+        "id": "drinkB",
+        "label": "Option B",
+        "options": [
+          {
+            "zh": "咖啡",
+            "pinyin": "kāfēi",
+            "en": "coffee"
+          },
+          {
+            "zh": "冰果汁",
+            "pinyin": "bīng guǒzhī",
+            "en": "iced juice"
+          },
+          {
+            "zh": "面条",
+            "pinyin": "miàntiáo",
+            "en": "noodles"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "你要{drinkA}还是{drinkB}？",
+    "pinyinTemplate": "Nǐ yào {drinkA} háishi {drinkB}?",
+    "enTemplate": "Would you like {drinkA} or {drinkB}?",
+    "noteTitle": "还是 is for questions only",
+    "noteBody": "Whenever you offer a choice between A and B, put 还是 in the middle and leave 吗 off the end."
+  },
+  "dialogue": [
+    {
+      "speaker": "Barista",
+      "chinese": "欢迎光临！请问您喝茶还是咖啡？",
+      "pinyin": "Huānyíng guānglín! Qǐngwèn nín hē chá háishi kāfēi?",
+      "english": "Welcome! Would you like tea or coffee?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我要一杯热绿茶。",
+      "pinyin": "Wǒ yào yì bēi rè lǜchá.",
+      "english": "I'll have a cup of hot green tea.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Barista",
+      "chinese": "好的。您朋友呢？他要什么？",
+      "pinyin": "Hǎo de. Nín péngyou ne? Tā yào shénme?",
+      "english": "Sure. What about your friend? What would he like?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "他要一杯冰咖啡，再来一瓶水。",
+      "pinyin": "Tā yào yì bēi bīng kāfēi, zài lái yì píng shuǐ.",
+      "english": "He'll have an iced coffee, plus a bottle of water.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · At the café counter",
+      "setting": "Ordering drinks for yourself and a classmate.",
+      "lines": [
+        {
+          "speaker": "Barista",
+          "chinese": "欢迎光临！请问您喝茶还是咖啡？",
+          "pinyin": "Huānyíng guānglín! Qǐngwèn nín hē chá háishi kāfēi?",
+          "english": "Welcome! Would you like tea or coffee?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我要一杯热绿茶。",
+          "pinyin": "Wǒ yào yì bēi rè lǜchá.",
+          "english": "I'll have a cup of hot green tea.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Barista",
+          "chinese": "好的。您朋友呢？他要什么？",
+          "pinyin": "Hǎo de. Nín péngyou ne? Tā yào shénme?",
+          "english": "Sure. What about your friend? What would he like?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "他要一杯冰咖啡，再来一瓶水。",
+          "pinyin": "Tā yào yì bēi bīng kāfēi, zài lái yì píng shuǐ.",
+          "english": "He'll have an iced coffee, plus a bottle of water.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2 · Good for your health",
+      "setting": "Talking about favorite drinks while sitting by the window.",
+      "lines": [
+        {
+          "speaker": "Maya",
+          "chinese": "你平时常喝茶吗？",
+          "pinyin": "Nǐ píngshí cháng hē chá ma?",
+          "english": "Do you usually drink tea often?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "常喝。我觉得喝茶对身体很好。",
+          "pinyin": "Cháng hē. Wǒ juéde hē chá duì shēntǐ hěn hǎo.",
+          "english": "Yes, often. I think drinking tea is very good for your health.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Maya",
+          "chinese": "对，我也喜欢喝热茶。对了，我的杯子呢？",
+          "pinyin": "Duì, wǒ yě xǐhuan hē rèchá. Duì le, wǒ de bēizi ne?",
+          "english": "Right, I like hot tea too. By the way, where is my cup?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "就在你包旁边！",
+          "pinyin": "Jiù zài nǐ bāo pángbiān!",
+          "english": "Right next to your bag!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "meaning": "tea",
+      "focus": "Grass radical (艹) + 人 + 木",
+      "strokeNote": "A person (人) among plants (艹) and trees (木)—that's tea!",
+      "paths": [
+        "M36 46 L166 46",
+        "M72 26 L72 64",
+        "M128 26 L128 64",
+        "M100 66 Q70 100 32 122",
+        "M100 66 Q132 100 170 122",
+        "M54 126 L148 126",
+        "M100 104 L100 174",
+        "M74 144 L48 166",
+        "M126 144 L154 166"
+      ]
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "meaning": "to drink",
+      "focus": "Mouth radical (口) + 曷",
+      "strokeNote": "Write small 口 on the left first, then top 日 and lower wrap on the right.",
+      "paths": [
+        "M28 60 L32 124",
+        "M28 60 L66 60 L62 118",
+        "M32 118 L62 118",
+        "M92 34 L92 84",
+        "M92 34 L154 34 L154 84",
+        "M92 58 L154 58",
+        "M92 84 L154 84",
+        "M106 88 Q92 108 76 122",
+        "M98 106 L166 106 L158 170 L138 158",
+        "M118 118 L100 144 L142 144",
+        "M130 132 L144 152"
+      ]
+    },
+    {
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "meaning": "cup, glass",
+      "focus": "Wood radical (木) + 不",
+      "strokeNote": "Left 木 (slender), then 不 on the right.",
+      "paths": [
+        "M26 72 L82 72",
+        "M56 30 L56 172",
+        "M56 76 Q42 118 24 146",
+        "M58 92 L78 116",
+        "M94 56 L172 56",
+        "M134 56 Q116 104 86 138",
+        "M128 84 L128 172",
+        "M136 96 L170 132"
+      ]
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "meaning": "correct, toward",
+      "focus": "Left 又 + right 寸",
+      "strokeNote": "Write 又 on the left, then 寸 (horizontal, hooked vertical, dot) on the right.",
+      "paths": [
+        "M30 62 L84 62 Q68 116 28 152",
+        "M40 82 Q64 114 88 144",
+        "M96 72 L172 72",
+        "M144 30 L144 170 L124 154",
+        "M106 102 L124 124"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l12-b1",
+      "prompt": "Ask “Do you want tea or coffee?”",
+      "english": "Do you want tea or coffee?",
+      "tokens": [
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "要茶",
+          "pinyin": "yào chá"
+        },
+        {
+          "zh": "还是",
+          "pinyin": "háishi"
+        },
+        {
+          "zh": "咖啡？",
+          "pinyin": "kāfēi?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "A 还是 B forms a choice question without 吗."
+    },
+    {
+      "id": "l12-b2",
+      "prompt": "Say “Drinking green tea is very good for your health.”",
+      "english": "Drinking green tea is very good for your health.",
+      "tokens": [
+        {
+          "zh": "喝绿茶",
+          "pinyin": "hē lǜchá"
+        },
+        {
+          "zh": "对身体",
+          "pinyin": "duì shēntǐ"
+        },
+        {
+          "zh": "很好。",
+          "pinyin": "hěn hǎo."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Topic (喝绿茶) + 对身体 + 很好."
+    },
+    {
+      "id": "l12-b3",
+      "prompt": "Order “I would like two cups of hot coffee.”",
+      "english": "I would like two cups of hot coffee.",
+      "tokens": [
+        {
+          "zh": "我要",
+          "pinyin": "wǒ yào"
+        },
+        {
+          "zh": "两杯",
+          "pinyin": "liǎng bēi"
+        },
+        {
+          "zh": "热咖啡。",
+          "pinyin": "rè kāfēi."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Use 两 before measure word 杯."
+    },
+    {
+      "id": "l12-b4",
+      "prompt": "Ask “Where is my phone?” using 呢.",
+      "english": "Where is my phone?",
+      "tokens": [
+        {
+          "zh": "我的",
+          "pinyin": "wǒ de"
+        },
+        {
+          "zh": "手机",
+          "pinyin": "shǒujī"
+        },
+        {
+          "zh": "呢？",
+          "pinyin": "ne?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Noun + 呢？ asks where that person or item is."
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "请稍等！",
+      "pinyin": "Qǐng shāoděng!",
+      "english": "Please wait just a moment!",
+      "context": "Cafés & service"
+    },
+    {
+      "chinese": "再来一杯。",
+      "pinyin": "Zài lái yì bēi.",
+      "english": "One more cup, please.",
+      "context": "Ordering another drink"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l12-words",
+      "title": "Café & drink words",
+      "eyebrow": "1 · 17 chapter words",
+      "kind": "words",
+      "intro": "Flip each card to learn drinks, measure words, and 对."
+    },
+    {
+      "id": "l12-grammar",
+      "title": "Choices & 对 grammar guide",
+      "eyebrow": "2 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Master 还是 questions, 对 + target + adj, and whereabouts 呢."
+    },
+    {
+      "id": "l12-pattern",
+      "title": "Offer a choice",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Mix and match drink and food options with 还是."
+    },
+    {
+      "id": "l12-dialogue",
+      "title": "Two café conversations",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Order at the counter and chat about healthy drinks."
+    },
+    {
+      "id": "l12-characters",
+      "title": "Tea, drink, cup, and 对",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Spot the grass radical in 茶 and the wood radical in 杯."
+    },
+    {
+      "id": "l12-builder",
+      "title": "Assemble café lines",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four natural ordering and health sentences."
+    },
+    {
+      "id": "l12-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l12-phrases",
+      "title": "Two café expressions",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Order another round and understand polite service phrases."
+    },
+    {
+      "id": "l12-challenge",
+      "title": "Your café mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick checks on 还是, 对, 呢, and drink measure words."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l12-q1",
+      "prompt": "Which choice question is grammatically correct?",
+      "options": [
+        {
+          "text": "你喝茶还是咖啡吗？",
+          "explanation": "Never put 吗 at the end of a 还是 question."
+        },
+        {
+          "text": "你喝茶还是咖啡？",
+          "explanation": "Correct! 还是 already makes it a question."
+        },
+        {
+          "text": "你喝茶和咖啡吗？",
+          "explanation": "和 means “and”, not “or”."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l12-q2",
+      "prompt": "How do you say “Drinking milk is good for your health”?",
+      "options": [
+        {
+          "text": "喝牛奶对身体很好。",
+          "explanation": "Yes! 对身体很好 = very good for the body/health."
+        },
+        {
+          "text": "喝牛奶在身体很好。",
+          "explanation": "Use 对 (toward/for), not 在."
+        },
+        {
+          "text": "喝牛奶很好对身体。",
+          "explanation": "Place 对身体 before 很好."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-q3",
+      "prompt": "You can't find your cup. How do you ask “Where is my cup?”",
+      "options": [
+        {
+          "text": "我的杯子呢？",
+          "explanation": "Spot on! Noun + 呢？ asks where it is."
+        },
+        {
+          "text": "我的杯子吗？",
+          "explanation": "吗 turns a statement into a yes/no question, not “where?”"
+        },
+        {
+          "text": "我的杯子还是？",
+          "explanation": "还是 is for choices between two items."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-q4",
+      "prompt": "Which measure word fits “a bottle of water”?",
+      "options": [
+        {
+          "text": "一瓶水",
+          "explanation": "Correct! 瓶 (píng) means bottle."
+        },
+        {
+          "text": "一口水",
+          "explanation": "口 is a mouthful (or family member), not a bottle."
+        },
+        {
+          "text": "一件水",
+          "explanation": "件 is for shirts/coats/matters."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-q5",
+      "prompt": "How do you ask the server for “one more cup”?",
+      "options": [
+        {
+          "text": "再来一杯。",
+          "explanation": "Yes! 再来一杯 is the natural way to order one more cup."
+        },
+        {
+          "text": "请稍等。",
+          "explanation": "请稍等 means “Please wait a moment.”"
+        },
+        {
+          "text": "慢走。",
+          "explanation": "慢走 means “Safe travels / Take care.”"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-q6",
+      "prompt": "How do you say “Are we going today or tomorrow?”",
+      "options": [
+        {
+          "text": "我们今天去还是明天去？",
+          "explanation": "Spot on! 今天去 还是 明天去."
+        },
+        {
+          "text": "我们今天还是明天去吗？",
+          "explanation": "Drop 吗 from 还是 questions."
+        },
+        {
+          "text": "我们今天和明天去？",
+          "explanation": "和 means “and”, not “or”."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l12-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask a choice question: “Would you like tea or coffee?”",
+      "sentenceBefore": "你要茶",
+      "sentenceAfter": "咖啡？",
+      "englishHint": "Do you want tea or coffee?",
+      "options": [
+        {
+          "text": "还是",
+          "explanation": "Correct! Use 还是 for “or” in choice questions (never add 吗!)."
+        },
+        {
+          "text": "或者",
+          "explanation": "或者 is for statements (“either A or B”), not direct questions."
+        },
+        {
+          "text": "和",
+          "explanation": "和 means “and”, not “or”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Say “Drinking green tea is good for your health.”",
+      "sentenceBefore": "喝绿茶",
+      "sentenceAfter": "身体很好。",
+      "englishHint": "Drinking green tea is very good for your health.",
+      "options": [
+        {
+          "text": "对",
+          "explanation": "Spot on! 对 + [target] + 好/不好 = good/bad for …"
+        },
+        {
+          "text": "在",
+          "explanation": "在 marks location, not “for someone's health”."
+        },
+        {
+          "text": "从",
+          "explanation": "从 means “from”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the café order. What does the customer order?",
+      "audioText": "你好，我要一杯热红茶和一瓶矿泉水。",
+      "englishHint": "Hello, I'd like a cup of hot black tea and a bottle of mineral water.",
+      "options": [
+        {
+          "text": "Hot black tea and bottled water",
+          "explanation": "Correct! 一杯热红茶 + 一瓶矿泉水."
+        },
+        {
+          "text": "Iced coffee and orange juice",
+          "explanation": "Listen for 热红茶 (hot black tea) and 矿泉水 (water)."
+        },
+        {
+          "text": "Two cups of milk",
+          "explanation": "They ordered 热红茶 and 矿泉水."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. What is the speaker's opinion about drinking too much coffee?",
+      "audioText": "晚上喝太多咖啡对身体不好。",
+      "englishHint": "Drinking too much coffee at night is bad for your health.",
+      "options": [
+        {
+          "text": "It is bad for your health at night",
+          "explanation": "Yes! 对身体不好 = bad for your health."
+        },
+        {
+          "text": "It is cheaper at night",
+          "explanation": "Listen for 对身体不好."
+        },
+        {
+          "text": "It helps you wake up early",
+          "explanation": "They said it is bad for your health at night."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "The barista asks if you want hot or iced coffee. Pick a clear reply.",
+      "speakerLine": "您要热咖啡还是冰咖啡？",
+      "englishHint": "Would you like hot coffee or iced coffee?",
+      "options": [
+        {
+          "text": "我要一杯冰咖啡，谢谢。",
+          "explanation": "Spot on! Picks one of the two choices cleanly."
+        },
+        {
+          "text": "是的，我要。",
+          "explanation": "With a 还是 question, pick one option rather than saying “yes”!"
+        },
+        {
+          "text": "咖啡在书店对面。",
+          "explanation": "Tell the barista which coffee you want."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l12-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend can't find the menu and asks where it is using 呢. Point it out!",
+      "speakerLine": "菜单呢？",
+      "englishHint": "Where is the menu?",
+      "options": [
+        {
+          "text": "菜单在这儿，给你！",
+          "explanation": "Natural! “The menu is right here — here you go!”"
+        },
+        {
+          "text": "菜单很好喝。",
+          "explanation": "You don't drink the menu!"
+        },
+        {
+          "text": "菜单还是咖啡？",
+          "explanation": "Tell them where the menu is."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

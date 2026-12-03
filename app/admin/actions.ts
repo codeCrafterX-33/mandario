@@ -185,6 +185,13 @@ export async function createQuestionAction(examId: string, formData: FormData) {
   const pinyin = optionalText(formData, "pinyin", 2000);
   const englishTranslation = optionalText(formData, "englishTranslation", 2000);
   const audioUrl = optionalText(formData, "audioUrl", 2000);
+  if (
+    audioUrl &&
+    !audioUrl.startsWith("/api/exam-media/") &&
+    !/^https:\/\//i.test(audioUrl)
+  ) {
+    throw new Error("Audio URL must be an https:// URL or /api/exam-media/ path.");
+  }
   const explanation = requiredText(formData, "explanation", 8000);
 
   const question = await runPrismaExamQuestionMutation(examId, (tx) =>
@@ -279,7 +286,10 @@ export async function createVocabularyItemAction(formData: FormData) {
 
 export async function deleteVocabularyItemAction(itemId: string) {
   const admin = await requireAdmin();
-  await prismadb.vocabularyItem.delete({ where: { id: itemId } });
+  const deleted = await prismadb.vocabularyItem.deleteMany({ where: { id: itemId } });
+  if (deleted.count === 0) {
+    throw new Error("Vocabulary item not found.");
+  }
 
   await writeAuditLog({
     action: "VOCABULARY_DELETED",

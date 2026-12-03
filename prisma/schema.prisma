@@ -78,10 +78,12 @@ model User {
   updatedAt DateTime  @updatedAt
   deletedAt DateTime?
 
-  attempts           ExamAttempt[]
-  memberships        CourseMembership[]
-  examGrants         ExamAccessGrant[]
-  vocabularyProgress VocabularyProgress[]
+  attempts             ExamAttempt[]
+  memberships          CourseMembership[]
+  examGrants           ExamAccessGrant[]
+  vocabularyProgress   VocabularyProgress[]
+  courseLessonProgress CourseLessonProgress[]
+  savedCourseWords     SavedCourseWord[]
 
   @@index([email])
   @@map("users")
@@ -338,4 +340,72 @@ model ExamAccessGrant {
   @@unique([userId, examId])
   @@index([examId])
   @@map("exam_access_grants")
+}
+
+model CourseLessonProgress {
+  id             String   @id @default(cuid())
+  userId         String
+  lessonSlug     String
+  completedSteps String[] @default([])
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonSlug])
+  @@index([userId])
+  @@map("course_lesson_progress")
+}
+
+model SavedCourseWord {
+  id        String   @id @default(cuid())
+  userId    String
+  hanzi     String
+  pinyin    String
+  meaning   String
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, hanzi])
+  @@index([userId])
+  @@map("saved_course_words")
+}
+
+model CourseLesson {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  trackId      String
+  lessonNumber Int
+  unitNumber   Int
+  unitTitle    String
+  title        String
+  chineseTitle String
+  pinyinTitle  String
+  subtitle     String
+  status       String   @default("ready")
+  wordCount    Int      @default(0)
+  stepCount    Int      @default(0)
+  content      Json
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([trackId, lessonNumber])
+  @@index([trackId, unitNumber])
+  @@map("course_lessons")
+}
+
+model CourseAudio {
+  id        String   @id @default(cuid())
+  trackId   String
+  cacheKey  String
+  voice     String
+  text      String
+  audioUrl  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([trackId, cacheKey])
+  @@index([trackId])
+  @@map("course_audio")
 }

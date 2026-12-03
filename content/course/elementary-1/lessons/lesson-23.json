@@ -1,0 +1,610 @@
+{
+  "slug": "winter-is-here",
+  "number": 23,
+  "unitNumber": 5,
+  "title": "Winter is here",
+  "chinese": "今年冬天变冷了",
+  "pinyin": "jīnnián dōngtiān biàn lěng le",
+  "subtitle": "Talk about seasons, weather changes with 了 (3), approximate numbers, and 差不多.",
+  "minutes": 20,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Express changes in weather and situations with 变…了 and sentence-final 了 (3)",
+    "Give natural rough estimates with adjacent numbers (三四个), 多, and 左右",
+    "Use 差不多 (“almost / about the same”) as both an adverb and predicate"
+  ],
+  "words": [
+    {
+      "hanzi": "冬天",
+      "pinyin": "dōngtiān",
+      "pos": "n.",
+      "meaning": "winter",
+      "hint": "Four seasons: 春天 (spring), 夏天 (summer), 秋天 (autumn), 冬天 (winter).",
+      "example": { "zh": "今年冬天变冷了。", "pinyin": "Jīnnián dōngtiān biàn lěng le.", "en": "This winter has turned cold." }
+    },
+    {
+      "hanzi": "春天",
+      "pinyin": "chūntiān",
+      "pos": "n.",
+      "meaning": "spring",
+      "hint": "Spring weather is 暖和 (warm).",
+      "example": { "zh": "春天花开了，真漂亮！", "pinyin": "Chūntiān huā kāi le, zhēn piàoliang!", "en": "In spring the flowers bloom — so pretty!" }
+    },
+    {
+      "hanzi": "夏天",
+      "pinyin": "xiàtiān",
+      "pos": "n.",
+      "meaning": "summer",
+      "hint": "夏天很热 = summer is very hot.",
+      "example": { "zh": "这里夏天常常下雨。", "pinyin": "Zhèlǐ xiàtiān chángcháng xiàyǔ.", "en": "It often rains here in summer." }
+    },
+    {
+      "hanzi": "秋天",
+      "pinyin": "qiūtiān",
+      "pos": "n.",
+      "meaning": "autumn, fall",
+      "hint": "秋天凉快 = autumn is cool and pleasant.",
+      "example": { "zh": "北京的秋天最舒服。", "pinyin": "Běijīng de qiūtiān zuì shūfu.", "en": "Beijing's autumn is the most comfortable." }
+    },
+    {
+      "hanzi": "变",
+      "pinyin": "biàn",
+      "pos": "v.",
+      "meaning": "to become, to change",
+      "hint": "变冷了 = turned cold; 变暖和了 = warmed up.",
+      "example": { "zh": "天气突然变冷了。", "pinyin": "Tiānqì tūrán biàn lěng le.", "en": "The weather suddenly turned cold." }
+    },
+    {
+      "hanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "pos": "adv./adj.",
+      "meaning": "almost, roughly; about the same",
+      "hint": "Literally “differs not much”.",
+      "example": { "zh": "现在差不多零下五度了。", "pinyin": "Xiànzài chàbuduō língxià wǔ dù le.", "en": "It's almost minus five degrees now." }
+    },
+    {
+      "hanzi": "左右",
+      "pinyin": "zuǒyòu",
+      "pos": "n.",
+      "meaning": "about, approximately (after a number)",
+      "hint": "Literally “left-right”: 十度左右 = around 10 degrees.",
+      "example": { "zh": "明天最高气温十度左右。", "pinyin": "Míngtiān zuìgāo qìwēn shí dù zuǒyòu.", "en": "Tomorrow's high is around 10 degrees." }
+    },
+    {
+      "hanzi": "下雪",
+      "pinyin": "xiàxuě",
+      "pos": "v.",
+      "meaning": "to snow",
+      "hint": "下 (fall) + 雪 (snow). Contrast with 下雨 (rain).",
+      "example": { "zh": "外面开始下雪了！", "pinyin": "Wàimian kāishǐ xiàxuě le!", "en": "It's starting to snow outside!" }
+    },
+    {
+      "hanzi": "刮风",
+      "pinyin": "guāfēng",
+      "pos": "v.",
+      "meaning": "to be windy, wind blows",
+      "hint": "风很大 = the wind is very strong.",
+      "example": { "zh": "今天又刮风又下雪。", "pinyin": "Jīntiān yòu guāfēng yòu xiàxuě.", "en": "Today it's both windy and snowing." }
+    },
+    {
+      "hanzi": "度",
+      "pinyin": "dù",
+      "pos": "m.",
+      "meaning": "degree (temperature)",
+      "hint": "零下三度 = -3°C; 二十度 = 20°C.",
+      "example": { "zh": "今天零下三度。", "pinyin": "Jīntiān língxià sān dù.", "en": "Today is minus three degrees." }
+    },
+    {
+      "hanzi": "零下",
+      "pinyin": "língxià",
+      "pos": "n.",
+      "meaning": "below zero",
+      "hint": "零 (zero) + 下 (below).",
+      "example": { "zh": "北方冬天常常零下十度。", "pinyin": "Běifāng dōngtiān chángcháng língxià shí dù.", "en": "Northern winters are often minus 10 degrees." }
+    },
+    {
+      "hanzi": "天气预报",
+      "pinyin": "tiānqì yùbào",
+      "pos": "n.",
+      "meaning": "weather forecast",
+      "hint": "预报 = forecast / predict.",
+      "example": { "zh": "天气预报说明天会下雪。", "pinyin": "Tiānqì yùbào shuō míngtiān huì xiàxuě.", "en": "The weather forecast says it will snow tomorrow." }
+    },
+    {
+      "hanzi": "凉快",
+      "pinyin": "liángkuai",
+      "pos": "adj.",
+      "meaning": "pleasantly cool",
+      "hint": "Neutral tone on kuai; positive word for autumn or breezy evenings.",
+      "example": { "zh": "晚上比白天凉快多了。", "pinyin": "Wǎnshang bǐ báitiān liángkuai duō le.", "en": "Evening is much cooler than daytime." }
+    },
+    {
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "pos": "adj.",
+      "meaning": "comfortable",
+      "hint": "Neutral tone on fu.",
+      "example": { "zh": "秋天的天气真舒服。", "pinyin": "Qiūtiān de tiānqì zhēn shūfu.", "en": "Autumn weather is really comfortable." }
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "pos": "v.",
+      "meaning": "to wear, put on (clothes/shoes)",
+      "hint": "多穿一点儿 = dress warmly!",
+      "example": { "zh": "外面冷，多穿一件大衣吧。", "pinyin": "Wàimian lěng, duō chuān yí jiàn dàyī ba.", "en": "It's cold outside — put on an extra coat." }
+    },
+    {
+      "hanzi": "大衣",
+      "pinyin": "dàyī",
+      "pos": "n.",
+      "meaning": "overcoat, winter coat",
+      "hint": "Measure word: 件 (jiàn).",
+      "example": { "zh": "这件大衣又暖和又轻。", "pinyin": "Zhè jiàn dàyī yòu nuǎnhuo yòu qīng.", "en": "This overcoat is both warm and light." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g23-le-change",
+      "title": "Change of state with 了 (3) & 变…了",
+      "formula": "[Subject] + (变) + [Adjective / New State] + 了",
+      "summary": "Sentence-final 了 signals a brand-new situation that wasn't true before: 下雪了 (it's started snowing!), 天气变冷了 (the weather has turned cold!), 我会骑车了 (I know how to bike now!).",
+      "examples": [
+        { "zh": "今年冬天变冷了。", "pinyin": "Jīnnián dōngtiān biàn lěng le.", "en": "This winter has turned cold." },
+        { "zh": "外面下雪了！", "pinyin": "Wàimian xiàxuě le!", "en": "It's snowing outside now!" }
+      ]
+    },
+    {
+      "id": "g23-approx",
+      "title": "Approximate numbers (三四个 / 十多 / 左右)",
+      "formula": "Adjacent digits: 三四个 (3 or 4) · [Round #] + 多 (more than …) · [Number + MW] + 左右 (about …)",
+      "summary": "Mandarin has three effortless ways to estimate without sounding robotic: pair two neighboring digits (三四天 = 3 or 4 days), add 多 after a round number (二十多度 = over 20°C), or attach 左右 at the end (十度左右 = around 10°C).",
+      "examples": [
+        { "zh": "这场雪下了三四个小时。", "pinyin": "Zhè chǎng xuě xià le sān sì ge xiǎoshí.", "en": "This snowfall lasted three or four hours." },
+        { "zh": "明天大概十度左右。", "pinyin": "Míngtiān dàgài shí dù zuǒyòu.", "en": "Tomorrow will be around 10 degrees." }
+      ]
+    },
+    {
+      "id": "g23-chabuduo",
+      "title": "“Almost / about the same” with 差不多 (chàbuduō)",
+      "formula": "A 跟 B 差不多 (predicate)  ·  差不多 + [Number / Verb] (adverb)",
+      "summary": "As an adjective, 差不多 means “about the same”. Before a number or verb, it means “almost / nearly”.",
+      "examples": [
+        { "zh": "今年跟去年差不多冷。", "pinyin": "Jīnnián gēn qùnián chàbuduō lěng.", "en": "This year is about as cold as last year." },
+        { "zh": "我差不多每天都看天气预报。", "pinyin": "Wǒ chàbuduō měitiān dōu kàn tiānqì yùbào.", "en": "I check the weather forecast almost every day." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Season / Time] + [Weather] + [Change 了]",
+    "slots": [
+      {
+        "id": "time",
+        "label": "Time",
+        "options": [
+          { "zh": "今年冬天", "pinyin": "Jīnnián dōngtiān", "en": "This winter" },
+          { "zh": "今天晚上", "pinyin": "Jīntiān wǎnshang", "en": "Tonight" },
+          { "zh": "十月以后", "pinyin": "Shíyuè yǐhòu", "en": "After October" }
+        ]
+      },
+      {
+        "id": "change",
+        "label": "New Weather State",
+        "options": [
+          { "zh": "变冷了", "pinyin": "biàn lěng le", "en": "has turned cold" },
+          { "zh": "开始下雪了", "pinyin": "kāishǐ xiàxuě le", "en": "has started snowing" },
+          { "zh": "变凉快了", "pinyin": "biàn liángkuai le", "en": "has turned pleasantly cool" }
+        ]
+      }
+    ],
+    "zhTemplate": "{time}{change}。",
+    "pinyinTemplate": "{time} {change}.",
+    "enTemplate": "{time} {change}.",
+    "noteTitle": "了 signals “now, compared to before”",
+    "noteBody": "Adding 了 at the end of a weather sentence announces a fresh change you're noticing right now."
+  },
+  "dialogue": [
+    {
+      "speaker": "Lin",
+      "chinese": "哎呀，今天风好大，今年冬天变冷了！",
+      "pinyin": "Āiyā, jīntiān fēng hǎo dà, jīnnián dōngtiān biàn lěng le!",
+      "english": "Whoa, the wind is so strong today — this winter has turned cold!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "是啊，我看了天气预报，今天差不多零下五度左右。",
+      "pinyin": "Shì a, wǒ kàn le tiānqì yùbào, jīntiān chàbuduō língxià wǔ dù zuǒyòu.",
+      "english": "Yeah, I checked the weather forecast — today is around minus five degrees.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin",
+      "chinese": "听说晚上还会下雪！你多穿一件大衣吧。",
+      "pinyin": "Tīngshuō wǎnshang hái huì xiàxuě! Nǐ duō chuān yí jiàn dàyī ba.",
+      "english": "I heard it'll even snow tonight! Put on an extra winter coat."
+    },
+    {
+      "speaker": "You",
+      "chinese": "好，谢谢提醒！其实我挺喜欢下雪的，校园雪景非常漂亮。",
+      "pinyin": "Hǎo, xièxie tíxǐng! Qíshí wǒ tǐng xǐhuan xiàxuě de, xiàoyuán xuějǐng fēicháng piàoliang.",
+      "english": "Okay, thanks for the reminder! Actually I quite like snow — the campus looks gorgeous in snow.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · First freeze of winter",
+      "setting": "Stepping outside the dorm into a brisk northern wind.",
+      "lines": [
+        {
+          "speaker": "Lin",
+          "chinese": "哎呀，今天风好大，今年冬天变冷了！",
+          "pinyin": "Āiyā, jīntiān fēng hǎo dà, jīnnián dōngtiān biàn lěng le!",
+          "english": "Whoa, the wind is so strong today — this winter has turned cold!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "是啊，我看了天气预报，今天差不多零下五度左右。",
+          "pinyin": "Shì a, wǒ kàn le tiānqì yùbào, jīntiān chàbuduō língxià wǔ dù zuǒyòu.",
+          "english": "Yeah, I checked the weather forecast — today is around minus five degrees.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "听说晚上还会下雪！你多穿一件大衣吧。",
+          "pinyin": "Tīngshuō wǎnshang hái huì xiàxuě! Nǐ duō chuān yí jiàn dàyī ba.",
+          "english": "I heard it'll even snow tonight! Put on an extra winter coat."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好，谢谢提醒！其实我挺喜欢下雪的，校园雪景非常漂亮。",
+          "pinyin": "Hǎo, xièxie tíxǐng! Qíshí wǒ tǐng xǐhuan xiàxuě de, xiàoyuán xuějǐng fēicháng piàoliang.",
+          "english": "Okay, thanks for the reminder! Actually I quite like snow — the campus looks gorgeous in snow.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Comparing the four seasons",
+      "setting": "Chatting about favorite seasons over hot tea.",
+      "lines": [
+        {
+          "speaker": "David",
+          "chinese": "你最喜欢北京的哪个季节？",
+          "pinyin": "Nǐ zuì xǐhuan Běijīng de nǎge jìjié?",
+          "english": "Which season in Beijing do you like best?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我最喜欢秋天，不冷不热，天气非常舒服。",
+          "pinyin": "Wǒ zuì xǐhuan qiūtiān, bù lěng bú rè, tiānqì fēicháng shūfu.",
+          "english": "I like autumn best — neither cold nor hot, the weather is super comfortable.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "David",
+          "chinese": "你们家乡的冬天跟这里差不多吗？",
+          "pinyin": "Nǐmen jiāxiāng de dōngtiān gēn zhèlǐ chàbuduō ma?",
+          "english": "Is winter in your hometown about the same as here?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "不一样，我们那儿冬天暖和多了，一般十度左右，很少下雪。",
+          "pinyin": "Bù yíyàng, wǒmen nàr dōngtiān nuǎnhuo duō le, yìbān shí dù zuǒyòu, hěn shǎo xiàxuě.",
+          "english": "Different — winter back home is much warmer, usually around 10 degrees, and it rarely snows.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "冬",
+      "pinyin": "dōng",
+      "meaning": "winter",
+      "focus": "夂 on top + two ice drops below",
+      "strokeNote": "Write the crossing sweeps on top, then two crisp dots underneath like falling snow.",
+      "paths": ["M82 28 Q68 62 46 86", "M78 46 L132 46 Q104 100 36 124", "M68 68 Q108 100 166 120", "M92 126 L112 140", "M84 150 L118 168"]
+    },
+    {
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "meaning": "snow",
+      "focus": "Rain radical 雨 on top + 彐 below",
+      "strokeNote": "Write the rain radical 雨 on top first, then the 3-stroke 彐 neatly below.",
+      "paths": ["M46 34 L154 34", "M36 56 L32 90", "M36 56 L164 56 L158 88", "M100 34 L100 94", "M56 68 L74 78", "M56 86 L74 94", "M124 68 L142 78", "M124 86 L142 94", "M52 114 L148 114 L144 166", "M54 140 L146 140", "M48 166 L144 166"]
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "meaning": "cold",
+      "focus": "Two-drop ice radical 冫 + 令",
+      "strokeNote": "Two crisp ice strokes on the left (not three water drops!), then 令 on the right.",
+      "paths": ["M36 52 L54 70", "M32 144 L58 106", "M116 30 L74 88", "M116 30 L166 88", "M108 72 L124 86", "M82 104 L148 104 L132 144 L118 134", "M98 130 L128 164"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l23-winter-cold",
+      "prompt": "Say “This winter has turned cold.”",
+      "english": "This winter has turned cold.",
+      "tokens": [
+        { "zh": "今年", "pinyin": "jīnnián" },
+        { "zh": "冬天", "pinyin": "dōngtiān" },
+        { "zh": "变冷", "pinyin": "biàn lěng" },
+        { "zh": "了。", "pinyin": "le." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "变 + Adj + 了 expresses a change of state."
+    },
+    {
+      "id": "l23-approx-temp",
+      "prompt": "Say “Tomorrow will be around 10 degrees.”",
+      "english": "Tomorrow will be around 10 degrees.",
+      "tokens": [
+        { "zh": "明天", "pinyin": "míngtiān" },
+        { "zh": "大概", "pinyin": "dàgài" },
+        { "zh": "十度", "pinyin": "shí dù" },
+        { "zh": "左右。", "pinyin": "zuǒyòu." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "左右 always comes AFTER the number + measure word."
+    },
+    {
+      "id": "l23-wear-coat",
+      "prompt": "Tell a friend: “Put on an extra winter coat!”",
+      "english": "Put on an extra winter coat!",
+      "tokens": [
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "多穿", "pinyin": "duō chuān" },
+        { "zh": "一件大衣", "pinyin": "yí jiàn dàyī" },
+        { "zh": "吧。", "pinyin": "ba." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "多 + Verb means “do more of …” (多穿 = wear more)."
+    },
+    {
+      "id": "l23-chabuduo-same",
+      "prompt": "Say “This year is about as cold as last year.”",
+      "english": "This year is about as cold as last year.",
+      "tokens": [
+        { "zh": "今年", "pinyin": "jīnnián" },
+        { "zh": "跟去年", "pinyin": "gēn qùnián" },
+        { "zh": "差不多", "pinyin": "chàbuduō" },
+        { "zh": "冷。", "pinyin": "lěng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "A + 跟 + B + 差不多 + Adj."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l23-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Give a rough estimate: “Around 15 degrees.”",
+      "sentenceBefore": "今天十五度",
+      "sentenceAfter": "。",
+      "englishHint": "Today is around 15 degrees.",
+      "options": [
+        { "text": "左右", "explanation": "Correct! 左右 goes right after the number + measure word." },
+        { "text": "有点儿", "explanation": "有点儿 goes before adjectives, not after numbers." },
+        { "text": "把", "explanation": "把 is a disposal marker." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Say “It is almost minus five degrees.”",
+      "sentenceBefore": "现在",
+      "sentenceAfter": "零下五度了。",
+      "englishHint": "It's almost minus five degrees now.",
+      "options": [
+        { "text": "差不多", "explanation": "Spot on! 差不多 before a number means “almost / roughly”." },
+        { "text": "算了", "explanation": "算了 means “forget it”." },
+        { "text": "遍", "explanation": "遍 counts repetitions." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the forecast. What is the temperature today?",
+      "audioText": "天气预报说今天差不多零下五度左右，晚上还会下雪。",
+      "englishHint": "The weather forecast says today is around -5°C, and it will snow tonight too.",
+      "options": [
+        { "text": "Around -5°C with snow tonight", "explanation": "Correct! 零下五度左右 + 晚上还会下雪." },
+        { "text": "Around 25°C and sunny", "explanation": "Listen for 零下五度 (minus 5 degrees)." },
+        { "text": "Around 10°C with rain", "explanation": "It says 零下五度 and 下雪 (snow)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. Which season does the speaker like best?",
+      "audioText": "我最喜欢秋天，不冷不热，天气非常舒服。",
+      "englishHint": "I like autumn best — neither cold nor hot, the weather is super comfortable.",
+      "options": [
+        { "text": "Autumn (秋天)", "explanation": "Yes! 最喜欢秋天." },
+        { "text": "Winter (冬天)", "explanation": "Listen for 秋天 (autumn)." },
+        { "text": "Summer (夏天)", "explanation": "They said 秋天 (autumn)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend notices it's freezing and windy outside. Give a warm reminder!",
+      "speakerLine": "外面又刮风又下雪，好冷啊！",
+      "englishHint": "It's both windy and snowing outside — so cold!",
+      "options": [
+        { "text": "你多穿一件大衣，戴上围巾吧！", "explanation": "Warm and caring! “Wear an extra coat and put on a scarf!”" },
+        { "text": "夏天很热。", "explanation": "Respond to today's snowy weather." },
+        { "text": "我已经吃饱了。", "explanation": "Remind them to dress warmly!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Someone asks how long it snowed last night. Give a rough estimate of 3 or 4 hours!",
+      "speakerLine": "昨天晚上雪下了多久？",
+      "englishHint": "How long did it snow last night?",
+      "options": [
+        { "text": "下了三四个小时左右。", "explanation": "Spot on! Uses adjacent digits 三四个小时 + 左右." },
+        { "text": "下了零下五度。", "explanation": "零下五度 is temperature, not duration!" },
+        { "text": "春天很暖和。", "explanation": "Answer how long it snowed." }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "多穿一点儿！",
+      "pinyin": "Duō chuān yìdiǎnr!",
+      "english": "Dress warmly! (Put on more layers!)",
+      "context": "Winter care"
+    },
+    {
+      "chinese": "不冷不热，真舒服！",
+      "pinyin": "Bù lěng bú rè, zhēn shūfu!",
+      "english": "Not cold, not hot — so comfortable!",
+      "context": "Praising great weather"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l23-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Learn all 16 words for the four seasons, temperatures, and winter weather."
+    },
+    {
+      "id": "l23-grammar",
+      "title": "Approximate numbers, 差不多 & 了 (3)",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Master change-of-state 了, natural rough estimates, and 差不多."
+    },
+    {
+      "id": "l23-pattern",
+      "title": "Weather-shift builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Mix seasons and weather shifts with change-of-state 了."
+    },
+    {
+      "id": "l23-dialogue",
+      "title": "Snowy forecast & seasons",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, tap underlined words to save them, and try Role-Play."
+    },
+    {
+      "id": "l23-characters",
+      "title": "Winter, snow, and cold",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 冬, 雪, and 冷."
+    },
+    {
+      "id": "l23-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four weather, estimate, and 差不多 sentences."
+    },
+    {
+      "id": "l23-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 左右, 差不多, listening, and seasonal replies."
+    },
+    {
+      "id": "l23-phrases",
+      "title": "Weather expressions",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two warm, everyday phrases for talking about weather."
+    },
+    {
+      "id": "l23-challenge",
+      "title": "Your winter mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 了 (3), approximate numbers, and 差不多."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l23-q1",
+      "prompt": "How do you say “3 or 4 hours” naturally in Mandarin?",
+      "options": [
+        { "text": "三四个小时", "explanation": "Correct! Adjacent digits express a natural rough range." },
+        { "text": "三还是四个小时", "explanation": "No 还是 needed — just place 三 and 四 side by side!" },
+        { "text": "三四点", "explanation": "点 is clock time, not duration." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-q2",
+      "prompt": "Where does 左右 (“around / about”) go in “around 20 degrees”?",
+      "options": [
+        { "text": "二十度左右", "explanation": "Spot on! 左右 always follows the number + measure word." },
+        { "text": "左右二十度", "explanation": "Put 左右 at the end, not the beginning." },
+        { "text": "二十左右度", "explanation": "Keep 二十度 together before 左右." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-q3",
+      "prompt": "What does 零下三度 mean?",
+      "options": [
+        { "text": "-3°C (three degrees below zero)", "explanation": "Yes! 零下 = below zero." },
+        { "text": "30°C", "explanation": "30°C is 三十度." },
+        { "text": "3:00 PM", "explanation": "度 is degrees, not clock time." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-q4",
+      "prompt": "What does sentence-final 了 signal in “外面下雪了！”?",
+      "options": [
+        { "text": "A new change — it has started snowing now!", "explanation": "Correct! Change-of-state 了." },
+        { "text": "It never snows here", "explanation": "了 announces that it's snowing right now." },
+        { "text": "A question", "explanation": "Questions use 吗, not 了." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-q5",
+      "prompt": "Which radical appears on the left side of 冷 (cold)?",
+      "options": [
+        { "text": "Ice radical 冫 (two drops)", "explanation": "Yes! Two drops = ice/cold (冷, 冰); three drops = water (洗, 河)." },
+        { "text": "Water radical 氵 (three drops)", "explanation": "冷 has two ice drops 冫, not three water drops!" },
+        { "text": "Fire radical 火", "explanation": "Fire is for heat, not cold." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l23-q6",
+      "prompt": "What does 凉快 describe?",
+      "options": [
+        { "text": "Pleasantly cool weather (like autumn)", "explanation": "Spot on! Positive and refreshing." },
+        { "text": "Freezing snowstorms", "explanation": "Use 冷 for freezing cold." },
+        { "text": "Humid summer heat", "explanation": "Use 热 for heat." }
+      ],
+      "answer": 0
+    }
+  ]
+}

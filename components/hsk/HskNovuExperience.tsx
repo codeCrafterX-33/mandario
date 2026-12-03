@@ -2,10 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { HskDepthExplorer } from "./HskDepthExplorer";
 import { HskExamDeckCard } from "./HskExamDeckCard";
-import { HskLevelCard3D, type HskLevelCardData } from "./HskLevelCard3D";
 import "./hsk-novu.css";
 
 export type HskExamSummary = {
@@ -35,13 +33,6 @@ type HskNovuExperienceProps = {
   activeCategorySlug?: string;
 };
 
-type HskLevelCard = {
-  name: string;
-  code: string;
-  tag: string;
-  href: string;
-  imageUrl: string;
-};
 
 type CachedFrame = {
   blob: Blob;
@@ -94,100 +85,13 @@ type Mp4BoxFile = {
   };
 };
 
-declare global {
-  interface Window {
-    MP4Box?: {
-      createFile: () => Mp4BoxFile;
-    };
-    DataStream?: {
-      new (buffer?: ArrayBuffer, byteOffset?: number, endianness?: boolean): {
-        buffer: ArrayBuffer;
-      };
-      BIG_ENDIAN: boolean;
-    };
-    Lenis?: new (opts: {
-      lerp: number;
-      smoothWheel: boolean;
-      wheelMultiplier: number;
-      anchors: boolean;
-    }) => LenisInstance;
-  }
-}
-
 const CUSTOM_VIDEO_URL =
   process.env.NEXT_PUBLIC_MANDARIO_HSK_VIDEO_URL || "/videos/mandario-hsk-orbit.mp4?v=3";
 const HERO_STILL_URL = "/images/mandario/hsk-hero.png";
 const STORY_STILL_URL = "/images/mandario/hsk-story.png";
-const MP4BOX_CDN = "https://cdn.jsdelivr.net/npm/mp4box@0.5.2/dist/mp4box.all.min.js";
-const LENIS_CDN = "https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js";
 
 const TOTAL_FRAMES = 241;
 const MAX_FRAME_INDEX = TOTAL_FRAMES - 1;
-
-const HSK_SHOWCASE_BASE: HskLevelCardData[] = [
-  {
-    level: 1,
-    name: "HSK 1",
-    hanzi: "一级",
-    tier: "FOUNDATION",
-    code: "01",
-    words: "150 WORDS",
-    cefr: "CEFR A1",
-    href: "/exam/free-hsk-1-mock",
-  },
-  {
-    level: 2,
-    name: "HSK 2",
-    hanzi: "二级",
-    tier: "ELEMENTARY",
-    code: "02",
-    words: "300 WORDS",
-    cefr: "CEFR A2",
-    href: "/hsk-exams/hsk-1-2",
-  },
-  {
-    level: 3,
-    name: "HSK 3",
-    hanzi: "三级",
-    tier: "INTERMEDIATE",
-    code: "03",
-    words: "600 WORDS",
-    cefr: "CEFR B1",
-    href: "/hsk-exams/hsk-3-4",
-  },
-  {
-    level: 4,
-    name: "HSK 4",
-    hanzi: "四级",
-    tier: "UPPER-INT",
-    code: "04",
-    words: "1,200 WORDS",
-    cefr: "CEFR B2",
-    href: "/hsk-exams/hsk-3-4",
-  },
-  {
-    level: 5,
-    name: "HSK 5",
-    hanzi: "五级",
-    tier: "ADVANCED",
-    code: "05",
-    words: "2,500 WORDS",
-    cefr: "CEFR C1",
-    href: "/hsk-exams",
-  },
-  {
-    level: 6,
-    name: "HSK 6",
-    hanzi: "六级",
-    tier: "MASTERY",
-    code: "06",
-    words: "5,000+ WORDS",
-    cefr: "CEFR C2",
-    href: "/hsk-exams",
-  },
-];
-
-const HSK_SHOWCASE_CARDS = [...HSK_SHOWCASE_BASE, ...HSK_SHOWCASE_BASE];
 
 function clamp(v: number, min = 0, max = 1) {
   return Math.max(min, Math.min(max, v));
@@ -195,39 +99,6 @@ function clamp(v: number, min = 0, max = 1) {
 
 function easeInOutCubic(t: number) {
   return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-}
-
-function loadScriptOnce(src: string): Promise<void> {
-  return new Promise((resolve, reject) => {
-    const existing = document.querySelector<HTMLScriptElement>(`script[src="${src}"]`);
-    if (existing) {
-      if (existing.dataset.loaded === "true") {
-        resolve();
-        return;
-      }
-      existing.addEventListener("load", () => resolve(), { once: true });
-      existing.addEventListener("error", () => reject(new Error(`Failed to load ${src}`)), {
-        once: true,
-      });
-      return;
-    }
-    const script = document.createElement("script");
-    script.src = src;
-    script.async = true;
-    script.crossOrigin = "anonymous";
-    script.addEventListener(
-      "load",
-      () => {
-        script.dataset.loaded = "true";
-        resolve();
-      },
-      { once: true },
-    );
-    script.addEventListener("error", () => reject(new Error(`Failed to load ${src}`)), {
-      once: true,
-    });
-    document.head.appendChild(script);
-  });
 }
 
 function createFrameEncoderWorkerScript(): string {
@@ -301,12 +172,9 @@ export function HskNovuExperience({
   const dash1FillRef = useRef<HTMLSpanElement | null>(null);
   const dash2FillRef = useRef<HTMLSpanElement | null>(null);
   const partnersRef = useRef<HTMLElement | null>(null);
-  const trackRef = useRef<HTMLDivElement | null>(null);
-  const trackFillRef = useRef<HTMLDivElement | null>(null);
   const exambarBtnRef = useRef<HTMLButtonElement | null>(null);
   const lenisRef = useRef<LenisInstance | null>(null);
   const stopIndexRef = useRef(0);
-  const wasDraggedRef = useRef(false);
 
   const [selectedLevel, setSelectedLevel] = useState(() => Math.max(0, (categories.flatMap(category => category.exams).find(exam => exam.hskLevel)?.hskLevel ?? 1) - 1));
   const levelExams = categories.flatMap(category => category.exams).filter(exam => exam.hskLevel === selectedLevel + 1);
@@ -357,17 +225,10 @@ export function HskNovuExperience({
   };
 
   const handleRandomShowcase = () => {
-    const track = trackRef.current;
     scrollToTarget("#partners");
     const levels = document.querySelectorAll<HTMLButtonElement>(".hsk-depth-tabs button");
     if (levels.length) {
       levels[Math.floor(Math.random() * levels.length)].click();
-      return;
-    }
-    if (track) {
-      const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
-      const randomX = Math.random() * maxScroll * 0.7;
-      track.scrollTo({ left: randomX, behavior: "smooth" });
     }
   };
 
@@ -542,14 +403,13 @@ export function HskNovuExperience({
 
     // Smooth scrolling (Lenis) when motion is allowed
     if (!prefersReducedMotion) {
-      void loadScriptOnce(LENIS_CDN)
-        .then(() => {
-          if (destroyed || !window.Lenis) return;
-          lenisRef.current = new window.Lenis({
+      void import("lenis")
+        .then(({ default: Lenis }) => {
+          if (destroyed) return;
+          lenisRef.current = new Lenis({
             lerp: 0.085,
             smoothWheel: true,
             wheelMultiplier: 1,
-            anchors: true,
           });
         })
         .catch(() => {});
@@ -575,7 +435,7 @@ export function HskNovuExperience({
     let imageBlendMode = false;
     let heroImg: HTMLImageElement | null = null;
     let storyImg: HTMLImageElement | null = null;
-    let workers: Worker[] = [];
+    const workers: Worker[] = [];
     let decoder: VideoDecoder | null = null;
     let fallbackVideo: HTMLVideoElement | null = null;
     let abortController: AbortController | null = null;
@@ -961,8 +821,8 @@ export function HskNovuExperience({
       }
 
       try {
-        await loadScriptOnce(MP4BOX_CDN);
-        if (destroyed || !window.MP4Box || !window.DataStream) {
+        const { createFile, DataStream } = await import("mp4box");
+        if (destroyed) {
           startFallbackCapture();
           return;
         }
@@ -995,7 +855,7 @@ export function HskNovuExperience({
         }
         URL.revokeObjectURL(workerUrl);
 
-        const mp4 = window.MP4Box.createFile();
+        const mp4 = createFile() as unknown as Mp4BoxFile;
         const chunkQueue: EncodedVideoChunk[] = [];
         let streamDone = false;
         let flushed = false;
@@ -1050,8 +910,8 @@ export function HskNovuExperience({
           let description: Uint8Array | undefined;
           const trackInfo = mp4.getTrackById(track.id);
           const entry = trackInfo.mdia?.minf?.stbl?.stsd?.entries?.[0];
-          if (entry?.avcC && window.DataStream) {
-            const ds = new window.DataStream(undefined, 0, window.DataStream.BIG_ENDIAN);
+          if (entry?.avcC) {
+            const ds = new DataStream(undefined, 0, DataStream.BIG_ENDIAN);
             entry.avcC.write(ds);
             description = new Uint8Array(ds.buffer, 8);
           }
@@ -1260,141 +1120,12 @@ export function HskNovuExperience({
     };
     rafId = window.requestAnimationFrame(tick);
 
-    // Partners track: drag-to-scroll, viewport-gated auto-drift, passive progress bar
-    const track = trackRef.current;
-    const trackFill = trackFillRef.current;
-    let driftActive = !prefersReducedMotion;
-    let trackVisible = false;
-    let lastDriftTime = performance.now();
-    let driftRaf = 0;
-    let isPointerDown = false;
-    let startX = 0;
-    let startScroll = 0;
-
-    const updateTrackBar = () => {
-      if (!track || !trackFill) return;
-      const maxScroll = Math.max(1, track.scrollWidth - track.clientWidth);
-      const visibleFrac = clamp(track.clientWidth / Math.max(1, track.scrollWidth), 0.1, 1);
-      const scrollFrac = clamp(track.scrollLeft / maxScroll, 0, 1);
-      const widthFrac = visibleFrac + (1 - visibleFrac) * scrollFrac;
-      trackFill.style.width = `${(widthFrac * 100).toFixed(2)}%`;
-    };
-    updateTrackBar();
-
-    const stopDrift = () => {
-      driftActive = false;
-      if (driftRaf) {
-        window.cancelAnimationFrame(driftRaf);
-        driftRaf = 0;
-      }
-    };
-
-    const driftLoop = (now: number) => {
-      if (destroyed || !driftActive || !trackVisible) {
-        driftRaf = 0;
-        return;
-      }
-      const dt = Math.min(48, now - lastDriftTime);
-      lastDriftTime = now;
-      if (track && !isPointerDown && !document.hidden) {
-        const half = track.scrollWidth / 2;
-        if (half > 0) {
-          track.scrollLeft = (track.scrollLeft + dt * 0.03) % half;
-        }
-      }
-      driftRaf = window.requestAnimationFrame(driftLoop);
-    };
-
-    const startDriftIfNeeded = () => {
-      if (destroyed || !driftActive || !trackVisible || driftRaf) return;
-      lastDriftTime = performance.now();
-      driftRaf = window.requestAnimationFrame(driftLoop);
-    };
-
-    const trackObserver =
-      track && typeof IntersectionObserver !== "undefined"
-        ? new IntersectionObserver(
-            (entries) => {
-              trackVisible = Boolean(entries[0]?.isIntersecting);
-              if (trackVisible) {
-                startDriftIfNeeded();
-              } else if (driftRaf) {
-                window.cancelAnimationFrame(driftRaf);
-                driftRaf = 0;
-              }
-            },
-            { threshold: 0.05 },
-          )
-        : null;
-    if (track && trackObserver) {
-      trackObserver.observe(track);
-    }
-
-    const onTrackScroll = () => {
-      updateTrackBar();
-    };
-    track?.addEventListener("scroll", onTrackScroll, { passive: true });
-
-    const onTrackPointerDown = (e: PointerEvent) => {
-      if (!track) return;
-      stopDrift();
-      isPointerDown = true;
-      wasDraggedRef.current = false;
-      startX = e.clientX;
-      startScroll = track.scrollLeft;
-      track.classList.add("is-dragging");
-    };
-
-    const onWindowPointerMove = (e: PointerEvent) => {
-      if (!isPointerDown || !track) return;
-      const dx = e.clientX - startX;
-      if (Math.abs(dx) > 6) {
-        wasDraggedRef.current = true;
-      }
-      track.scrollLeft = startScroll - dx;
-    };
-
-    const onWindowPointerUp = () => {
-      if (!isPointerDown || !track) return;
-      isPointerDown = false;
-      track.classList.remove("is-dragging");
-      window.setTimeout(() => {
-        wasDraggedRef.current = false;
-      }, 50);
-    };
-
-    track?.addEventListener("pointerdown", onTrackPointerDown);
-    track?.addEventListener("wheel", stopDrift, { passive: true });
-    track?.addEventListener("touchstart", stopDrift, { passive: true });
-    window.addEventListener("pointermove", onWindowPointerMove);
-    window.addEventListener("pointerup", onWindowPointerUp);
-
-    // Spacebar triggers Exambar jump
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.code === "Space") {
-        const active = document.activeElement?.tagName;
-        if (
-          active === "INPUT" ||
-          active === "TEXTAREA" ||
-          active === "SELECT" ||
-          active === "BUTTON" ||
-          active === "A"
-        ) {
-          return;
-        }
-        e.preventDefault();
-        triggerExambarJump();
-      }
-    };
-    window.addEventListener("keydown", onKeyDown);
-
     const onResize = () => {
       lastSyncedScrollY = -1;
       updateVw();
       fitWordmark();
       resizeCanvas();
       loadStillsIfNeeded();
-      updateTrackBar();
       if (imageBlendMode && sceneEnabled) {
         lastDrawKey = "";
         drawImageBlendFrame(blendProgress);
@@ -1406,16 +1137,7 @@ export function HskNovuExperience({
       destroyed = true;
       clearOpeningTimers();
       window.cancelAnimationFrame(rafId);
-      window.cancelAnimationFrame(driftRaf);
       window.removeEventListener("resize", onResize);
-      window.removeEventListener("keydown", onKeyDown);
-      window.removeEventListener("pointermove", onWindowPointerMove);
-      window.removeEventListener("pointerup", onWindowPointerUp);
-      track?.removeEventListener("scroll", onTrackScroll);
-      track?.removeEventListener("pointerdown", onTrackPointerDown);
-      track?.removeEventListener("wheel", stopDrift);
-      track?.removeEventListener("touchstart", stopDrift);
-      trackObserver?.disconnect();
       abortController?.abort();
       workers.forEach((w) => w.terminate());
       try {
@@ -1634,7 +1356,7 @@ export function HskNovuExperience({
               </div>
 
               <article className="novu-panel novu-panel-1" ref={panel1Ref}>
-                <div className="novu-panel-label">01 /</div>
+                <div className="novu-panel-label">1 /</div>
                 <h2 className="novu-panel-heading">
                   <span className="novu-line">
                     <span>TIMED MOCKS, BUT</span>
@@ -1651,7 +1373,7 @@ export function HskNovuExperience({
               </article>
 
               <article className="novu-panel novu-panel-2" ref={panel2Ref}>
-                <div className="novu-panel-label">02 /</div>
+                <div className="novu-panel-label">2 /</div>
                 <h2 className="novu-panel-heading">
                   <span className="novu-line">
                     <span>MASTER THE</span>
@@ -1683,7 +1405,7 @@ export function HskNovuExperience({
       {/* Section 3: HSK Level Showcase Carousel + Live Exam Catalog + Footer */}
       <section className="novu-partners" id="partners" ref={partnersRef}>
         <div className="novu-partners-head">
-          <div className="novu-sec-label">03 /</div>
+          <div className="novu-sec-label">3 /</div>
           <h2 className="novu-sec-title">
             HSK
             <br />
@@ -1697,7 +1419,7 @@ export function HskNovuExperience({
         {mode === "category" ? <div className="novu-catalog" id="exam-catalog">
           <div className="novu-catalog-top">
             <div>
-              <div className="novu-sec-label">04 / EXAM DIRECTORY</div>
+              <div className="novu-sec-label">4 / EXAM DIRECTORY</div>
               <h2 className="novu-sec-title">
                 {mode === "category" && activeCategory ? activeCategory.name : `HSK ${selectedLevel + 1} EXAMS`}
               </h2>

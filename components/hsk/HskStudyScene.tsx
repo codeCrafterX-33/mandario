@@ -3,10 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
 
-export function HskStudyScene({ level = 2 }: { level?: 1 | 2 | 3 | 4 }) {
+export function HskStudyScene({ level = 2 }: { level?: 1 | 2 | 3 | 4 | 5 }) {
   const hasWideArt = level !== 2;
-  const poster = level === 4 ? "/images/mandario/hsk-4-garden-poster.webp" : level === 3 ? "/images/mandario/hsk-3-library-poster.webp" : "/images/mandario/hsk-1-coffee-poster.webp";
-  const videoSrc = level === 1 ? "/videos/hsk-1-coffee-loop.mp4" : level === 3 ? "/videos/hsk-3-library-loop.mp4" : level === 4 ? "/videos/hsk-4-garden-loop.mp4" : undefined;
+  const poster = level === 5 ? "/images/mandario/hsk-5-calligraphy-poster.webp" : level === 4 ? "/images/mandario/hsk-4-garden-poster.webp" : level === 3 ? "/images/mandario/hsk-3-library-poster.webp" : "/images/mandario/hsk-1-coffee-poster.webp";
+  const videoSrc = level === 1 ? "/videos/hsk-1-coffee-loop.mp4" : level === 3 ? "/videos/hsk-3-library-loop.mp4" : level === 4 ? "/videos/hsk-4-garden-loop.mp4" : level === 5 ? "/videos/hsk-5-calligraphy-loop.mp4" : undefined;
   const [paused, setPaused] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(true);
   const [videoFailed, setVideoFailed] = useState(false);
@@ -40,8 +40,8 @@ export function HskStudyScene({ level = 2 }: { level?: 1 | 2 | 3 | 4 }) {
   }, [level, videoSrc, paused, reducedMotion, videoFailed]);
 
   return <div className={`hsk-study-scene${paused ? " is-paused" : ""}`}>
-    <div className={`hsk-study-art${level === 4 ? " hsk-garden-art" : hasWideArt ? " hsk-video-art" : ""}`} aria-hidden="true">
-      <img src={hasWideArt ? poster : "/images/mandario/hsk-2-study-scene.webp"} alt="" width={level === 4 ? 1672 : 1536} height={level === 4 ? 940 : 1024} fetchPriority="high" />
+    <div className={`hsk-study-art${level === 4 ? " hsk-garden-art" : level === 5 ? " hsk-calligraphy-art" : hasWideArt ? " hsk-video-art" : ""}`} aria-hidden="true">
+      <img src={hasWideArt ? poster : "/images/mandario/hsk-2-study-scene.webp"} alt="" width={level === 4 || level === 5 ? 1672 : 1536} height={level === 4 || level === 5 ? 940 : 1024} fetchPriority="high" />
       {level === 4 ? <><span className="hsk-garden-light" /><span className="hsk-garden-petal petal-one" /><span className="hsk-garden-petal petal-two" /><span className="hsk-garden-petal petal-three" /></> : null}
       {videoSrc && !reducedMotion && !videoFailed ? <video
         ref={videoRef}
@@ -65,7 +65,7 @@ export function HskStudyScene({ level = 2 }: { level?: 1 | 2 | 3 | 4 }) {
       </svg> : null}
       <span className="hsk-study-mote mote-one" /><span className="hsk-study-mote mote-two" /><span className="hsk-study-mote mote-three" />
     </div>
-    {!reducedMotion && (level === 2 || level === 4 || (Boolean(videoSrc) && !videoFailed)) ? <button type="button" className="hsk-study-motion" aria-label={paused ? "Play background animation" : "Pause background animation"} onClick={() => setPaused(value => !value)}>
+    {!reducedMotion && (level === 2 || level === 4 || level === 5 || (Boolean(videoSrc) && !videoFailed)) ? <button type="button" className="hsk-study-motion" aria-label={paused ? "Play background animation" : "Pause background animation"} onClick={() => setPaused(value => !value)}>
       {paused ? <Play size={13} /> : <Pause size={13} />}<span>{paused ? "Play motion" : "Pause motion"}</span>
     </button> : null}
   </div>;

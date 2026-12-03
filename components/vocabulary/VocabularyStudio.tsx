@@ -1,12 +1,23 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Volume2, RotateCw, CheckCircle2, Sparkles, Search, BookOpen } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Volume2,
+  RotateCw,
+  CheckCircle2,
+  Sparkles,
+  Search,
+} from "lucide-react";
 import {
   buildVocabularyQuizOptions,
   resolveSelectedQuizAnswer,
   type QuizAnswerSelection,
 } from "@/lib/vocabulary-quiz";
+import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
+import { VocabularyFlashcardCarousel } from "./VocabularyFlashcardCarousel";
+import { themeForLevel } from "./vocabulary-theme";
 import "./vocab-deck.css";
 
 export type VocabEntry = {
@@ -22,48 +33,14 @@ export type VocabEntry = {
   audioUrl: string | null;
 };
 
+const DECK_PAGE_SIZE = 12;
+
 type VocabularyStudioProps = {
   fixedLevel?: number;
   items: VocabEntry[];
   initialMastery: Record<string, number>;
   isSignedIn: boolean;
 };
-
-type LevelTheme = {
-  bg: string;
-  accent: string;
-};
-
-function themeForLevel(hskLevel: number): LevelTheme {
-  if (hskLevel === 1) {
-    return {
-      bg: "radial-gradient(circle at 86% 16%, rgba(52, 211, 153, 0.34), transparent 54%), linear-gradient(135deg, #0d3a2f 0%, #0f1822 100%)",
-      accent: "#34d399",
-    };
-  }
-  if (hskLevel === 2) {
-    return {
-      bg: "radial-gradient(circle at 86% 16%, rgba(251, 191, 36, 0.36), transparent 54%), linear-gradient(135deg, #3f290b 0%, #1a1714 100%)",
-      accent: "#fbbf24",
-    };
-  }
-  if (hskLevel === 3) {
-    return {
-      bg: "radial-gradient(circle at 86% 16%, rgba(96, 165, 250, 0.36), transparent 54%), linear-gradient(135deg, #132c52 0%, #0f172a 100%)",
-      accent: "#60a5fa",
-    };
-  }
-  if (hskLevel === 4) {
-    return {
-      bg: "radial-gradient(circle at 86% 16%, rgba(244, 114, 182, 0.34), transparent 54%), linear-gradient(135deg, #321847 0%, #151828 100%)",
-      accent: "#f472b6",
-    };
-  }
-  return {
-    bg: "radial-gradient(circle at 86% 16%, rgba(94, 234, 212, 0.3), transparent 54%), linear-gradient(135deg, #134e4a 0%, #162235 100%)",
-    accent: "#5eead4",
-  };
-}
 
 function handleTiltMove(e: React.MouseEvent<HTMLElement>, applyTilt = true) {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -107,6 +84,7 @@ export function VocabularyStudio({
   const [mode, setMode] = useState<"flashcards" | "quiz">("flashcards");
   const [showPinyin, setShowPinyin] = useState(true);
   const [cardIndex, setCardIndex] = useState(0);
+  const [deckPage, setDeckPage] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [mastery, setMastery] = useState<Record<string, number>>(initialMastery);
   const [quizIndex, setQuizIndex] = useState(0);
@@ -126,6 +104,14 @@ export function VocabularyStudio({
       );
     });
   }, [items, query, selectedLevel]);
+
+  const deckPageCount = Math.ceil(filtered.length / DECK_PAGE_SIZE);
+  const currentDeckPage = Math.min(deckPage, Math.max(0, deckPageCount - 1));
+  const deckStart = currentDeckPage * DECK_PAGE_SIZE;
+
+  useEffect(() => {
+    setDeckPage(Math.floor(cardIndex / DECK_PAGE_SIZE));
+  }, [cardIndex]);
 
   const currentCard = filtered[cardIndex] ?? filtered[0] ?? null;
   const activeCardTheme = currentCard ? themeForLevel(currentCard.hskLevel) : themeForLevel(1);
@@ -234,6 +220,7 @@ export function VocabularyStudio({
               onClick={() => {
                 setSelectedLevel(lvl);
                 setCardIndex(0);
+                setDeckPage(0);
                 setQuizIndex(0);
                 setIsFlipped(false);
                 setQuizSelection(null);
@@ -253,6 +240,7 @@ export function VocabularyStudio({
               onChange={(e) => {
                 setQuery(e.target.value);
                 setCardIndex(0);
+                setDeckPage(0);
                 setQuizIndex(0);
                 setQuizSelection(null);
               }}
@@ -301,206 +289,162 @@ export function VocabularyStudio({
         </div>
       ) : mode === "flashcards" && currentCard ? (
         <div className="space-y-10">
-          {/* Active Flashcard Hero */}
-          <div
-            className="vocab-deck-hero mx-auto max-w-2xl p-8 sm:p-12"
-            onMouseLeave={handleTiltLeave}
-            onMouseMove={(e) => handleTiltMove(e, false)}
-            style={{ backgroundImage: activeCardTheme.bg }}
-          >
-            <span aria-hidden="true" className="vocab-deck-sheen" />
+          <div className="vocab-carousel-study space-y-5">
+            <VocabularyFlashcardCarousel
+              activeIndex={cardIndex}
+              isFlipped={isFlipped}
+              items={filtered}
+              onFlip={() => setIsFlipped((prev) => !prev)}
+              onSelect={(index) => {
+                setCardIndex(index);
+                setIsFlipped(false);
+              }}
+              showPinyin={showPinyin}
+            />
 
-            <div className="vocab-deck-top">
-              <span
-                className="vocab-deck-meta-pill"
-                style={{
-                  borderColor: `${activeCardTheme.accent}55`,
-                  color: activeCardTheme.accent,
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div className="flex items-center gap-2">
+                <button
+                  aria-label="Previous flashcard"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-200 bg-white text-ink transition hover:bg-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermilion-500"
+                  onClick={() => {
+                    setIsFlipped(false);
+                    setCardIndex((prev) => (prev - 1 + filtered.length) % filtered.length);
+                  }}
+                  type="button"
+                >
+                  <ArrowLeft size={17} />
+                </button>
+                <span aria-live="polite" className="min-w-28 text-center text-xs font-bold text-zinc-600" role="status">
+                  Card {cardIndex + 1} / {filtered.length}
+                  {(mastery[currentCard.id] ?? 0) > 0 ? " · Mastered" : ""}
+                </span>
+                <button
+                  aria-label="Next flashcard"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-200 bg-white text-ink transition hover:bg-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermilion-500"
+                  onClick={() => {
+                    setIsFlipped(false);
+                    setCardIndex((prev) => (prev + 1) % filtered.length);
+                  }}
+                  type="button"
+                >
+                  <ArrowRight size={17} />
+                </button>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-ink transition hover:bg-zinc-100"
+                  onClick={() => speakChinese(currentCard.hanzi, currentCard.audioUrl)}
+                  type="button"
+                >
+                  <Volume2 size={15} />
+                  Listen
+                </button>
+                <button
+                  className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-ink transition hover:bg-zinc-100"
+                  onClick={() => setIsFlipped((prev) => !prev)}
+                  type="button"
+                >
+                  <RotateCw size={15} />
+                  {isFlipped ? "Hide Meaning" : "Reveal Meaning"}
+                </button>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-4">
+              <button
+                className="rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-zinc-700 transition hover:bg-zinc-100"
+                onClick={() => {
+                  void recordProgress(currentCard.id, false);
+                  setIsFlipped(false);
+                  setCardIndex((prev) => (prev + 1) % filtered.length);
                 }}
-              >
-                HSK {currentCard.hskLevel}
-                {currentCard.partOfSpeech ? ` · ${currentCard.partOfSpeech}` : ""}
-              </span>
-              <span className="text-xs font-bold text-white/75">
-                Card {cardIndex + 1} / {filtered.length}
-                {(mastery[currentCard.id] ?? 0) > 0 ? " · Mastered" : ""}
-              </span>
-            </div>
-
-            <div className="vocab-deck-main my-10 text-center">
-              <p className="text-6xl font-black tracking-tight text-white sm:text-7xl">
-                {currentCard.hanzi}
-              </p>
-              {showPinyin ? (
-                <p
-                  className="mt-3 text-xl font-semibold"
-                  style={{ color: activeCardTheme.accent }}
-                >
-                  {currentCard.pinyin}
-                </p>
-              ) : null}
-
-              <button
-                className="mt-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-bold text-white transition hover:bg-white/20"
-                onClick={() => speakChinese(currentCard.hanzi, currentCard.audioUrl)}
                 type="button"
               >
-                <Volume2 size={15} />
-                Listen
+                Still Learning
               </button>
-            </div>
-
-            {isFlipped ? (
-              <div className="vocab-deck-main rounded-2xl border border-white/15 bg-black/30 p-5 text-center">
-                <p className="text-xl font-bold text-white">{currentCard.english}</p>
-                {currentCard.exampleHanzi ? (
-                  <div className="mt-4 border-t border-white/15 pt-4 text-sm">
-                    <p className="font-bold text-white">{currentCard.exampleHanzi}</p>
-                    {currentCard.examplePinyin ? (
-                      <p className="mt-0.5" style={{ color: activeCardTheme.accent }}>
-                        {currentCard.examplePinyin}
-                      </p>
-                    ) : null}
-                    {currentCard.exampleEnglish ? (
-                      <p className="mt-1 text-white/75">{currentCard.exampleEnglish}</p>
-                    ) : null}
-                  </div>
-                ) : null}
-              </div>
-            ) : null}
-
-            <div className="vocab-deck-foot mt-8 flex-wrap gap-3">
               <button
-                className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white/20"
-                onClick={() => setIsFlipped((prev) => !prev)}
+                className="inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
+                onClick={() => {
+                  void recordProgress(currentCard.id, true);
+                  setIsFlipped(false);
+                  setCardIndex((prev) => (prev + 1) % filtered.length);
+                }}
+                style={{ backgroundColor: activeCardTheme.accent }}
                 type="button"
               >
-                <RotateCw size={15} />
-                {isFlipped ? "Hide Meaning" : "Reveal Meaning"}
+                <CheckCircle2 size={15} />
+                Mastered
               </button>
-
-              <div className="flex gap-2">
-                <button
-                  className="rounded-full border border-white/15 bg-black/30 px-4 py-2.5 text-sm font-bold text-white/85 transition hover:bg-black/45"
-                  onClick={() => {
-                    void recordProgress(currentCard.id, false);
-                    setIsFlipped(false);
-                    setCardIndex((prev) => (prev + 1) % filtered.length);
-                  }}
-                  type="button"
-                >
-                  Still Learning
-                </button>
-                <button
-                  className="inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
-                  onClick={() => {
-                    void recordProgress(currentCard.id, true);
-                    setIsFlipped(false);
-                    setCardIndex((prev) => (prev + 1) % filtered.length);
-                  }}
-                  style={{ backgroundColor: activeCardTheme.accent }}
-                  type="button"
-                >
-                  <CheckCircle2 size={15} />
-                  Mastered
-                </button>
-              </div>
             </div>
           </div>
 
-          {/* Interactive Word Deck Grid */}
-          <div>
-            <div className="mb-4 flex items-center justify-between">
-              <h2 className="text-lg font-black tracking-tight text-ink">
-                Vocabulary Deck ({filtered.length})
-              </h2>
-              <span className="text-xs font-semibold text-zinc-500">
-                Click any card to practice above
-              </span>
+          <div className="vocab-library">
+            <div className="vocab-library-heading">
+              <div>
+                <p className="vocab-library-eyebrow">YOUR WORD COLLECTION</p>
+                <h2>Vocabulary deck <span>{filtered.length}</span></h2>
+              </div>
+              <p>{filtered.filter((item) => (mastery[item.id] ?? 0) > 0).length} practiced · Select a word to study</p>
             </div>
-
-            <div className="vocab-deck-grid">
-              {filtered.map((item, idx) => {
-                const theme = themeForLevel(item.hskLevel);
-                const isSelected = item.id === currentCard.id;
-                const isMastered = (mastery[item.id] ?? 0) > 0;
-
+            <div className="vocab-library-list">
+              {filtered.slice(deckStart, deckStart + DECK_PAGE_SIZE).map((item, pageIndex) => {
+                const index = deckStart + pageIndex;
+                const selected = item.id === currentCard.id;
+                const progress = mastery[item.id] ?? 0;
                 return (
                   <button
-                    className="vocab-deck-card"
+                    aria-current={selected ? "true" : undefined}
+                    className={"vocab-library-word" + (selected ? " is-active" : "")}
                     key={item.id}
                     onClick={() => {
-                      setCardIndex(idx);
+                      setCardIndex(index);
                       setIsFlipped(false);
-                    }}
-                    onMouseLeave={handleTiltLeave}
-                    onMouseMove={(e) => handleTiltMove(e, true)}
-                    style={{
-                      backgroundImage: theme.bg,
-                      borderColor: isSelected ? theme.accent : "rgba(255, 255, 255, 0.14)",
-                      boxShadow: isSelected
-                        ? `0 12px 26px rgba(15, 23, 42, 0.22), 0 0 0 2px ${theme.accent}`
-                        : undefined,
+                      document.querySelector(".vocab-carousel-study")?.scrollIntoView({
+                        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+                        block: "start",
+                      });
                     }}
                     type="button"
                   >
-                    <span aria-hidden="true" className="vocab-deck-sheen" />
-
-                    <div className="vocab-deck-top">
-                      <span
-                        className="vocab-deck-meta-pill"
-                        style={{
-                          borderColor: `${theme.accent}55`,
-                          color: theme.accent,
-                        }}
-                      >
-                        HSK {item.hskLevel}
-                        {item.partOfSpeech ? ` · ${item.partOfSpeech}` : ""}
-                      </span>
-
-                      {isSelected ? (
-                        <span
-                          className="vocab-deck-status-pill"
-                          style={{ backgroundColor: theme.accent }}
-                        >
-                          <CheckCircle2 size={12} />
-                          Active
-                        </span>
-                      ) : isMastered ? (
-                        <span
-                          className="vocab-deck-status-pill"
-                          style={{ backgroundColor: theme.accent }}
-                        >
-                          <CheckCircle2 size={12} />
-                          Mastered
-                        </span>
-                      ) : (
-                        <span aria-hidden="true" className="vocab-deck-icon-dot">
-                          <BookOpen size={14} />
-                        </span>
-                      )}
-                    </div>
-
-                    <div className="vocab-deck-main">
-                      <div className="vocab-deck-hanzi">{item.hanzi}</div>
-                      {showPinyin ? (
-                        <div className="vocab-deck-pinyin" style={{ color: theme.accent }}>
-                          {item.pinyin}
-                        </div>
-                      ) : null}
-                      <div className="vocab-deck-english">{item.english}</div>
-                    </div>
-
-                    <div className="vocab-deck-foot">
-                      <span className="vocab-deck-formula">
-                        HSK {item.hskLevel} · CARD {idx + 1}
-                      </span>
-                      <span className="vocab-deck-cue">Practice →</span>
-                    </div>
+                    <span className="vocab-library-number">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="vocab-library-character">{item.hanzi}</span>
+                    <span className="vocab-library-translation">
+                      {showPinyin ? <span className="vocab-library-pronunciation">{item.pinyin}</span> : null}
+                      <span>{item.english}</span>
+                    </span>
+                    <span className="vocab-library-level">HSK {item.hskLevel}</span>
+                    <span aria-label={"Mastery " + progress + " of 5"} className="vocab-library-progress">
+                      {[1, 2, 3, 4, 5].map((step) => <i className={progress >= step ? "is-filled" : ""} key={step} />)}
+                    </span>
+                    <ArrowRight aria-hidden="true" className="vocab-library-arrow" size={16} />
                   </button>
                 );
               })}
             </div>
+            <nav aria-label="Vocabulary deck pages" className="vocab-library-pagination">
+              <p aria-live="polite" role="status">
+                Showing {deckStart + 1}–{Math.min(deckStart + DECK_PAGE_SIZE, filtered.length)} of {filtered.length} words
+              </p>
+              <div>
+                <button
+                  disabled={currentDeckPage === 0}
+                  onClick={() => setDeckPage(currentDeckPage - 1)}
+                  type="button"
+                >
+                  <ArrowLeft aria-hidden="true" size={15} /> Previous
+                </button>
+                <span>Page {currentDeckPage + 1} of {deckPageCount}</span>
+                <button
+                  disabled={currentDeckPage + 1 >= deckPageCount}
+                  onClick={() => setDeckPage(currentDeckPage + 1)}
+                  type="button"
+                >
+                  Next <ArrowRight aria-hidden="true" size={15} />
+                </button>
+              </div>
+            </nav>
           </div>
         </div>
       ) : quizPrompt ? (
@@ -572,7 +516,24 @@ export function VocabularyStudio({
           )}
 
           {selectedQuizAnswer !== null ? (
-            <div className="vocab-deck-foot mt-6 justify-end">
+            <div className="vocab-deck-foot mt-6 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex items-center gap-3">
+                <LaoshiMascot
+                  mood={selectedQuizAnswer === quizPrompt.english ? "clap" : "strict"}
+                  size="xs"
+                />
+                <span
+                  className={`text-sm font-bold ${
+                    selectedQuizAnswer === quizPrompt.english
+                      ? "text-emerald-200"
+                      : "text-orange-200"
+                  }`}
+                >
+                  {selectedQuizAnswer === quizPrompt.english
+                    ? "Spot on!"
+                    : "Not quite — check the answer above!"}
+                </span>
+              </div>
               <button
                 className="rounded-full px-6 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
                 onClick={() => {

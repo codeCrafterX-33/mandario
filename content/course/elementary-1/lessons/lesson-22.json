@@ -1,0 +1,612 @@
+{
+  "slug": "the-red-bicycle",
+  "number": 22,
+  "unitNumber": 5,
+  "title": "The red bicycle",
+  "chinese": "我的自行车是红色的",
+  "pinyin": "wǒ de zìxíngchē shì hóngsè de",
+  "subtitle": "Identify things with 的-phrases, master 有点儿 vs. 一点儿, and let go with 算了.",
+  "minutes": 20,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Use noun-less 的-phrases (红色的, 我的, 新买的) naturally",
+    "Distinguish 有点儿 + Adj (complaint) from Adj + 一点儿 (comparison/request)",
+    "Use 算了 (“forget it / never mind”) to wrap up a hassle gracefully"
+  ],
+  "words": [
+    {
+      "hanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "pos": "n.",
+      "meaning": "bicycle",
+      "hint": "Literally “self-moving vehicle”. Measure word: 辆 (liàng).",
+      "example": { "zh": "我的自行车是红色的。", "pinyin": "Wǒ de zìxíngchē shì hóngsè de.", "en": "My bicycle is red." }
+    },
+    {
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "pos": "m.",
+      "meaning": "measure word for wheeled vehicles",
+      "hint": "一辆自行车, 一辆汽车.",
+      "example": { "zh": "楼下停着很多辆自行车。", "pinyin": "Lóuxià tíngzhe hěn duō liàng zìxíngchē.", "en": "Many bicycles are parked downstairs." }
+    },
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "pos": "v.",
+      "meaning": "to ride (a bike, horse, scooter)",
+      "hint": "骑自行车 = ride a bicycle.",
+      "example": { "zh": "我每天骑自行车去上课。", "pinyin": "Wǒ měitiān qí zìxíngchē qù shàngkè.", "en": "I ride my bike to class every day." }
+    },
+    {
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "pos": "v.",
+      "meaning": "to lose, to misplace",
+      "hint": "丢了 = got lost / went missing.",
+      "example": { "zh": "我的自行车钥匙丢了。", "pinyin": "Wǒ de zìxíngchē yàoshi diū le.", "en": "My bike key got lost." }
+    },
+    {
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "pos": "adj.",
+      "meaning": "old, used (for things)",
+      "hint": "Opposite of 新 (new). Never use 旧 for people's age (use 老 for people)!",
+      "example": { "zh": "这辆旧自行车很好骑。", "pinyin": "Zhè liàng jiù zìxíngchē hěn hǎoqí.", "en": "This old bicycle rides really smoothly." }
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "pos": "adj.",
+      "meaning": "new",
+      "hint": "新买的 = newly bought (的-phrase!).",
+      "example": { "zh": "那辆蓝的是他新买的。", "pinyin": "Nà liàng lán de shì tā xīn mǎi de.", "en": "That blue one is the one he newly bought." }
+    },
+    {
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "pos": "adv.",
+      "meaning": "a little (usually undesirable)",
+      "hint": "Always goes BEFORE an adjective: 有点儿贵, 有点儿旧.",
+      "example": { "zh": "这辆车有点儿旧了。", "pinyin": "Zhè liàng chē yǒudiǎnr jiù le.", "en": "This bike is a little old now." }
+    },
+    {
+      "hanzi": "算了",
+      "pinyin": "suànle",
+      "pos": "phrase",
+      "meaning": "forget it, never mind, let it go",
+      "hint": "Super common conversational phrase when you decide not to bother.",
+      "example": { "zh": "找不到就算了，明天再说吧。", "pinyin": "Zhǎobudào jiù suànle, míngtiān zài shuō ba.", "en": "If we can't find it, forget it — we'll deal with it tomorrow." }
+    },
+    {
+      "hanzi": "共享单车",
+      "pinyin": "gòngxiǎng dānchē",
+      "pos": "n.",
+      "meaning": "shared bike, bike-share",
+      "hint": "Everywhere on Chinese campuses and streets!",
+      "example": { "zh": "我们可以扫码骑共享单车。", "pinyin": "Wǒmen kěyǐ sǎomǎ qí gòngxiǎng dānchē.", "en": "We can scan a QR code to ride shared bikes." }
+    },
+    {
+      "hanzi": "停",
+      "pinyin": "tíng",
+      "pos": "v.",
+      "meaning": "to stop; to park",
+      "hint": "停在门口 = parked at the entrance.",
+      "example": { "zh": "你的车停在哪儿了？", "pinyin": "Nǐ de chē tíng zài nǎr le?", "en": "Where did you park your bike?" }
+    },
+    {
+      "hanzi": "锁",
+      "pinyin": "suǒ",
+      "pos": "v./n.",
+      "meaning": "to lock; a lock",
+      "hint": "锁好 = lock securely.",
+      "example": { "zh": "停完车别忘了把车锁好。", "pinyin": "Tíngwán chē bié wàng le bǎ chē suǒhǎo.", "en": "After parking, don't forget to lock the bike." }
+    },
+    {
+      "hanzi": "保安",
+      "pinyin": "bǎo'ān",
+      "pos": "n.",
+      "meaning": "security guard",
+      "hint": "保 (protect) + 安 (safety).",
+      "example": { "zh": "我们去问问门口的保安吧。", "pinyin": "Wǒmen qù wènwen ménkǒu de bǎo'ān ba.", "en": "Let's go ask the security guard at the gate." }
+    },
+    {
+      "hanzi": "楼下",
+      "pinyin": "lóuxià",
+      "pos": "n.",
+      "meaning": "downstairs",
+      "hint": "Opposite of 楼上 (upstairs).",
+      "example": { "zh": "我在宿舍楼下等你。", "pinyin": "Wǒ zài sùshè lóuxià děng nǐ.", "en": "I'm waiting for you downstairs at the dorm." }
+    },
+    {
+      "hanzi": "黄",
+      "pinyin": "huáng",
+      "pos": "adj.",
+      "meaning": "yellow",
+      "hint": "黄色的 = the yellow one.",
+      "example": { "zh": "那辆黄色的是共享单车。", "pinyin": "Nà liàng huángsè de shì gòngxiǎng dānchē.", "en": "That yellow one is a shared bike." }
+    },
+    {
+      "hanzi": "绿",
+      "pinyin": "lǜ",
+      "pos": "adj.",
+      "meaning": "green",
+      "hint": "Notice the ü vowel in lǜ!",
+      "example": { "zh": "我喜欢绿色的书包。", "pinyin": "Wǒ xǐhuan lǜsè de shūbāo.", "en": "I like the green backpack." }
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "pos": "v.",
+      "meaning": "to help",
+      "hint": "帮我找找 = help me look for it.",
+      "example": { "zh": "谢谢你帮我找自行车！", "pinyin": "Xièxie nǐ bāng wǒ zhǎo zìxíngchē!", "en": "Thanks for helping me look for my bike!" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g22-de-phrase",
+      "title": "Noun-less 的-phrases (红色的 / 我的 / 新买的)",
+      "formula": "[Adj / Pronoun / Verb Phrase] + 的  (= “the … one”)",
+      "summary": "When everyone already knows what noun you're talking about (like bikes or sweaters), drop the noun after 的! 红色的 means “the red one”; 我买的 means “the one I bought”.",
+      "examples": [
+        { "zh": "我的自行车是红色的。", "pinyin": "Wǒ de zìxíngchē shì hóngsè de.", "en": "My bicycle is the red one / is red." },
+        { "zh": "这辆是旧的，那辆是新的。", "pinyin": "Zhè liàng shì jiù de, nà liàng shì xīn de.", "en": "This one is old; that one is new." },
+        { "zh": "那本书是老师送我的。", "pinyin": "Nà běn shū shì lǎoshī sòng wǒ de.", "en": "That book is the one the teacher gave me." }
+      ]
+    },
+    {
+      "id": "g22-youdianr-yidianr",
+      "title": "有点儿 vs. 一点儿 (a classic HSK trap!)",
+      "formula": "有点儿 + [Adj] (mild complaint)  vs.  [Adj] + 一点儿 (request / comparison)",
+      "summary": "有点儿 goes BEFORE an adjective to express something slightly undesirable (有点儿贵, 有点儿旧). 一点儿 goes AFTER an adjective to ask for a bit more/less (便宜一点儿, 快一点儿) or before a noun (喝一点儿水).",
+      "examples": [
+        { "zh": "这辆自行车有点儿旧。", "pinyin": "Zhè liàng zìxíngchē yǒudiǎnr jiù.", "en": "This bike is a little old." },
+        { "zh": "你可以骑慢一点儿吗？", "pinyin": "Nǐ kěyǐ qí màn yìdiǎnr ma?", "en": "Could you ride a little slower?" }
+      ],
+      "watchOut": "Never say *一点儿旧 or *便宜有点儿 — remember: 有点儿 BEFORE, 一点儿 AFTER!"
+    },
+    {
+      "id": "g22-suanle",
+      "title": "Letting go with 算了 (suànle)",
+      "formula": "算了，[Alternative Plan]",
+      "summary": "算了 means “forget it / never mind / let's drop it” — used when something isn't worth the hassle or you decide on an easier plan instead.",
+      "examples": [
+        { "zh": "算了，我们骑共享单车去吧。", "pinyin": "Suànle, wǒmen qí gòngxiǎng dānchē qù ba.", "en": "Never mind, let's just ride shared bikes." },
+        { "zh": "太贵了，算了吧，不买了。", "pinyin": "Tài guì le, suànle ba, bù mǎi le.", "en": "Too expensive — forget it, I won't buy it." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Item] + 是 + [Description] + 的",
+    "slots": [
+      {
+        "id": "item",
+        "label": "Item",
+        "options": [
+          { "zh": "我的自行车", "pinyin": "Wǒ de zìxíngchē", "en": "My bicycle" },
+          { "zh": "他的书包", "pinyin": "Tā de shūbāo", "en": "His backpack" },
+          { "zh": "这件毛衣", "pinyin": "Zhè jiàn máoyī", "en": "This sweater" }
+        ]
+      },
+      {
+        "id": "desc",
+        "label": "Description + 的",
+        "options": [
+          { "zh": "红色的", "pinyin": "hóngsè de", "en": "red" },
+          { "zh": "新买的", "pinyin": "xīn mǎi de", "en": "newly bought" },
+          { "zh": "妈妈送我的", "pinyin": "māma sòng wǒ de", "en": "a gift from Mom" }
+        ]
+      }
+    ],
+    "zhTemplate": "{item}是{desc}。",
+    "pinyinTemplate": "{item} shì {desc}.",
+    "enTemplate": "{item} is {desc}.",
+    "noteTitle": "的 turns any description into a noun phrase",
+    "noteBody": "Put 的 after a color, adjective, or short clause to identify which one you mean."
+  },
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "糟了，我的自行车不见了！我明明停在楼下了。",
+      "pinyin": "Zāo le, wǒ de zìxíngchē bújiàn le! Wǒ míngmíng tíng zài lóuxià le.",
+      "english": "Oh no, my bicycle is gone! I clearly parked it downstairs.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Hao",
+      "chinese": "别急，我帮你找找。你的自行车是什么颜色的？",
+      "pinyin": "Bié jí, wǒ bāng nǐ zhǎozhao. Nǐ de zìxíngchē shì shénme yánsè de?",
+      "english": "Don't panic, I'll help you look. What color is your bicycle?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我的是红色的，有点儿旧，车座是黑色的。",
+      "pinyin": "Wǒ de shì hóngsè de, yǒudiǎnr jiù, chēzuò shì hēisè de.",
+      "english": "Mine is red, a little old, with a black seat.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Hao",
+      "chinese": "你看，保安把没停好的车都移到旁边了，那辆红的是不是你的？",
+      "pinyin": "Nǐ kàn, bǎo'ān bǎ méi tínghǎo de chē dōu yí dào pángbiān le, nà liàng hóng de shì bu shì nǐ de?",
+      "english": "Look, the security guard moved the improperly parked bikes to the side — is that red one yours?"
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Where is my red bicycle?",
+      "setting": "Searching the dorm bike rack before morning class.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "糟了，我的自行车不见了！我明明停在楼下了。",
+          "pinyin": "Zāo le, wǒ de zìxíngchē bújiàn le! Wǒ míngmíng tíng zài lóuxià le.",
+          "english": "Oh no, my bicycle is gone! I clearly parked it downstairs.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "别急，我帮你找找。你的自行车是什么颜色的？",
+          "pinyin": "Bié jí, wǒ bāng nǐ zhǎozhao. Nǐ de zìxíngchē shì shénme yánsè de?",
+          "english": "Don't panic, I'll help you look. What color is your bicycle?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我的是红色的，有点儿旧，车座是黑色的。",
+          "pinyin": "Wǒ de shì hóngsè de, yǒudiǎnr jiù, chēzuò shì hēisè de.",
+          "english": "Mine is red, a little old, with a black seat.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "你看，保安把没停好的车都移到旁边了，那辆红的是不是你的？",
+          "pinyin": "Nǐ kàn, bǎo'ān bǎ méi tínghǎo de chē dōu yí dào pángbiān le, nà liàng hóng de shì bu shì nǐ de?",
+          "english": "Look, the security guard moved the improperly parked bikes to the side — is that red one yours?"
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Renting a shared bike",
+      "setting": "Deciding to take shared bikes instead of waiting for the bus.",
+      "lines": [
+        {
+          "speaker": "Mei",
+          "chinese": "公交车怎么还没来？我们快迟到了！",
+          "pinyin": "Gōngjiāochē zěnme hái méi lái? Wǒmen kuài chídào le!",
+          "english": "Why hasn't the bus come yet? We're about to be late!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "算了，不等了！门口有几辆黄色的共享单车，我们骑车去吧。",
+          "pinyin": "Suànle, bù děng le! Ménkǒu yǒu jǐ liàng huángsè de gòngxiǎng dānchē, wǒmen qíchē qù ba.",
+          "english": "Forget it, let's stop waiting! There are a few yellow shared bikes by the gate — let's bike there.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mei",
+          "chinese": "好主意！骑车比等车快一点儿。",
+          "pinyin": "Hǎo zhǔyi! Qíchē bǐ děngchē kuài yìdiǎnr.",
+          "english": "Great idea! Biking is a bit faster than waiting for the bus."
+        },
+        {
+          "speaker": "You",
+          "chinese": "走吧，到了别忘了把车锁好！",
+          "pinyin": "Zǒu ba, dào le bié wàng le bǎ chē suǒhǎo!",
+          "english": "Let's go — and don't forget to lock the bike when we arrive!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "meaning": "to ride (a bike/horse)",
+      "focus": "Horse radical 马 + 奇",
+      "strokeNote": "Write 马 on the left first, then 大 over 可 on the right.",
+      "paths": ["M34 40 L68 40 L64 88", "M44 40 L40 94 L72 94 L66 156 L50 146", "M28 122 L72 110", "M92 52 L156 52", "M124 30 Q116 68 92 84", "M124 62 L152 80", "M84 96 L168 96", "M94 114 L96 144", "M94 114 L126 114 L124 144", "M96 144 L124 144", "M148 96 L148 166 L130 154"]
+    },
+    {
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "meaning": "old, used",
+      "focus": "Vertical stroke + 日",
+      "strokeNote": "One straight vertical stroke on the left, then 日 on the right.",
+      "paths": ["M52 36 L52 166", "M92 42 L92 164", "M92 42 L154 42 L154 164", "M92 100 L154 100", "M92 164 L154 164"]
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "meaning": "to help",
+      "focus": "邦 on top + cloth 巾 below",
+      "strokeNote": "Write 邦 on top first, then 巾 centered neatly underneath.",
+      "paths": ["M42 44 L94 44", "M46 66 L90 66", "M34 88 L98 88", "M68 28 Q66 82 40 108", "M114 38 L154 38 L138 64 Q162 84 140 98 L126 90", "M114 38 L114 106", "M54 122 L54 160", "M54 122 L146 122 L146 158 L130 148", "M100 108 L100 174"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l22-red-bike",
+      "prompt": "Say “My bicycle is red.”",
+      "english": "My bicycle is red.",
+      "tokens": [
+        { "zh": "我的", "pinyin": "wǒ de" },
+        { "zh": "自行车", "pinyin": "zìxíngchē" },
+        { "zh": "是", "pinyin": "shì" },
+        { "zh": "红色的。", "pinyin": "hóngsè de." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use 是 + color + 的 to describe a characteristic."
+    },
+    {
+      "id": "l22-youdianr-old",
+      "prompt": "Say “This bike is a little old.”",
+      "english": "This bike is a little old.",
+      "tokens": [
+        { "zh": "这辆车", "pinyin": "zhè liàng chē" },
+        { "zh": "有点儿", "pinyin": "yǒudiǎnr" },
+        { "zh": "旧", "pinyin": "jiù" },
+        { "zh": "了。", "pinyin": "le." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "有点儿 goes BEFORE the adjective 旧."
+    },
+    {
+      "id": "l22-slower",
+      "prompt": "Ask someone: “Could you ride a little slower?”",
+      "english": "Could you ride a little slower?",
+      "tokens": [
+        { "zh": "你可以", "pinyin": "nǐ kěyǐ" },
+        { "zh": "骑", "pinyin": "qí" },
+        { "zh": "慢一点儿", "pinyin": "màn yìdiǎnr" },
+        { "zh": "吗？", "pinyin": "ma?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "一点儿 goes AFTER the adjective 慢."
+    },
+    {
+      "id": "l22-suanle",
+      "prompt": "Say “Forget it, let's ride shared bikes!”",
+      "english": "Forget it, let's ride shared bikes!",
+      "tokens": [
+        { "zh": "算了，", "pinyin": "suànle," },
+        { "zh": "我们", "pinyin": "wǒmen" },
+        { "zh": "骑共享单车", "pinyin": "qí gòngxiǎng dānchē" },
+        { "zh": "去吧。", "pinyin": "qù ba." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "算了 opens the suggestion smoothly."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l22-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Choose 有点儿 or 一点儿 BEFORE the adjective 贵 (“a bit expensive”).",
+      "sentenceBefore": "这辆新自行车",
+      "sentenceAfter": "贵。",
+      "englishHint": "This new bicycle is a little expensive.",
+      "options": [
+        { "text": "有点儿", "explanation": "Correct! 有点儿 goes BEFORE adjectives for mild complaints." },
+        { "text": "一点儿", "explanation": "一点儿 goes AFTER adjectives (贵一点儿), never before!" },
+        { "text": "算了", "explanation": "算了 means “forget it”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask the vendor to make the price a little cheaper (AFTER the adjective).",
+      "sentenceBefore": "可以便宜",
+      "sentenceAfter": "吗？",
+      "englishHint": "Can it be a little cheaper?",
+      "options": [
+        { "text": "一点儿", "explanation": "Spot on! Adj + 一点儿 makes a polite request or comparison." },
+        { "text": "有点儿", "explanation": "有点儿 only goes before adjectives, never after." },
+        { "text": "一辆", "explanation": "一辆 means “one vehicle”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. What color is the speaker's bicycle?",
+      "audioText": "我的自行车是红色的，车座是黑色的。",
+      "englishHint": "My bicycle is red, and the seat is black.",
+      "options": [
+        { "text": "Red with a black seat", "explanation": "Correct! 红色的 + 车座是黑色的." },
+        { "text": "Yellow with a green seat", "explanation": "Listen for 红色 and 黑色." },
+        { "text": "Blue and brand new", "explanation": "They said 红色的 (red)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. What do they decide to do instead of waiting for the bus?",
+      "audioText": "算了，不等公交车了，我们骑共享单车去吧！",
+      "englishHint": "Forget it, let's stop waiting for the bus — let's ride shared bikes!",
+      "options": [
+        { "text": "Ride shared bikes", "explanation": "Yes! 骑共享单车去吧." },
+        { "text": "Stay in the dorm", "explanation": "Listen for 共享单车 (shared bikes)." },
+        { "text": "Buy a new bike", "explanation": "They're going to ride shared bikes (共享单车)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks which bike is yours. Answer cleanly with a 的-phrase!",
+      "speakerLine": "楼下这么多自行车，哪辆是你的？",
+      "englishHint": "There are so many bikes downstairs — which one is yours?",
+      "options": [
+        { "text": "那辆绿色的是我的。", "explanation": "Spot on! Uses two 的-phrases: 绿色的 and 我的." },
+        { "text": "我的一点儿旧。", "explanation": "Remember: 有点儿 goes before 旧, not 一点儿!" },
+        { "text": "请把自行车洗干净。", "explanation": "Point out which bike is yours." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "The rain is pouring and the park is far. Suggest dropping the plan with 算了!",
+      "speakerLine": "雨下得太大了，我们还去公园吗？",
+      "englishHint": "It's raining too hard — are we still going to the park?",
+      "options": [
+        { "text": "算了吧，我们还是在宿舍看电影吧。", "explanation": "Super natural! Combines 算了吧 + 还是…吧." },
+        { "text": "我的自行车是红色的。", "explanation": "Reply to their question about going to the park." },
+        { "text": "保安在门口。", "explanation": "Suggest an alternative plan with 算了." }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "算了吧！",
+      "pinyin": "Suànle ba!",
+      "english": "Forget it / Never mind!",
+      "context": "Dropping a hassle"
+    },
+    {
+      "chinese": "别急，我帮你！",
+      "pinyin": "Bié jí, wǒ bāng nǐ!",
+      "english": "Don't panic, I'll help you!",
+      "context": "Helping a stressed friend"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l22-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Study all 16 words for campus biking, colors, and everyday problem-solving."
+    },
+    {
+      "id": "l22-grammar",
+      "title": "的-phrases, 有点儿 vs. 一点儿 & 算了",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Lock in one of the most tested HSK distinctions: 有点儿 before vs. 一点儿 after."
+    },
+    {
+      "id": "l22-pattern",
+      "title": "的-phrase spotlight",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Practice identifying items cleanly with 是…的."
+    },
+    {
+      "id": "l22-dialogue",
+      "title": "Bicycles & shared rides",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, tap words to inspect them, and try Role-Play."
+    },
+    {
+      "id": "l22-characters",
+      "title": "Ride, old, and help",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 骑, 旧, and 帮."
+    },
+    {
+      "id": "l22-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four natural sentences with 的-phrases, 有点儿/一点儿, and 算了."
+    },
+    {
+      "id": "l22-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 有点儿 vs. 一点儿, 的-phrases, and listening."
+    },
+    {
+      "id": "l22-phrases",
+      "title": "Never mind & I'll help",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two high-frequency conversational phrases."
+    },
+    {
+      "id": "l22-challenge",
+      "title": "Your bike-hunt mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 的-phrases, 有点儿 vs. 一点儿, and 算了."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l22-q1",
+      "prompt": "Which sentence uses 有点儿 correctly?",
+      "options": [
+        { "text": "这辆车有点儿旧。", "explanation": "Correct! 有点儿 goes BEFORE the adjective." },
+        { "text": "这辆车旧有点儿。", "explanation": "有点儿 never goes after an adjective." },
+        { "text": "这辆车一点儿旧。", "explanation": "Use 有点儿 (not 一点儿) before an adjective." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-q2",
+      "prompt": "Which sentence politely asks someone to walk a bit faster?",
+      "options": [
+        { "text": "我们走快一点儿吧。", "explanation": "Spot on! Adj + 一点儿." },
+        { "text": "我们有点儿走快吧。", "explanation": "Use Adj + 一点儿 for requests." },
+        { "text": "我们一点儿快走吧。", "explanation": "Put 一点儿 after 快: 快一点儿." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-q3",
+      "prompt": "What is the correct measure word for bicycles and cars?",
+      "options": [
+        { "text": "辆 (一辆自行车)", "explanation": "Yes! 辆 is the measure word for wheeled vehicles." },
+        { "text": "件 (一件自行车)", "explanation": "件 is for clothes and gifts." },
+        { "text": "条 (一条自行车)", "explanation": "条 is for long, flexible items like scarves." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-q4",
+      "prompt": "What does 那辆是新买的 mean?",
+      "options": [
+        { "text": "That one is newly bought", "explanation": "Correct! 新买的 is a noun-less 的-phrase." },
+        { "text": "That one got lost", "explanation": "Lost is 丢了." },
+        { "text": "That one is downstairs", "explanation": "Downstairs is 楼下." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-q5",
+      "prompt": "When would you say 算了?",
+      "options": [
+        { "text": "When deciding to let something go / drop a hassle", "explanation": "Spot on! “Forget it / Never mind.”" },
+        { "text": "When greeting a teacher", "explanation": "Use 老师好 to greet a teacher." },
+        { "text": "When congratulating someone", "explanation": "Use 祝贺你 to congratulate someone." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l22-q6",
+      "prompt": "Which word means “old” for objects (like a bicycle or book), NOT people?",
+      "options": [
+        { "text": "旧 (jiù)", "explanation": "Correct! Use 旧 for objects and 老 for people." },
+        { "text": "新 (xīn)", "explanation": "新 means new." },
+        { "text": "丢 (diū)", "explanation": "丢 means to lose." }
+      ],
+      "answer": 0
+    }
+  ]
+}

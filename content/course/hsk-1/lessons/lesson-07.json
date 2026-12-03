@@ -1,0 +1,620 @@
+{
+  "trackId": "hsk-1",
+  "slug": "hsk1-shopping-and-fruit",
+  "number": 7,
+  "unitNumber": 2,
+  "title": "Market & fruit shopping",
+  "chinese": "买一点儿水果",
+  "pinyin": "mǎi yìdiǎnr shuǐguǒ",
+  "subtitle": "Point to items with 这/那, soften requests with 一点儿, and react with 太…了.",
+  "minutes": 20,
+  "color": "jade",
+  "defaultPinyin": true,
+  "goals": [
+    "Specify items with 这 / 那 + Measure Word (这个苹果, 那些衣服)",
+    "Soften requests naturally using 一点儿 + Noun (买一点儿水果)",
+    "Express strong reactions with 太 + Adjective + 了 (太贵了, 太漂亮了)"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "hsk1-l7-yidianr",
+        "label": "一 + erhua",
+        "badge": "一 sandhi",
+        "chinese": "一点儿",
+        "pinyin": "yìdiǎnr",
+        "meaning": "a little bit",
+        "hint": "Before 3rd-tone 点 (diǎn), 一 falls to 4th tone (yì), and 儿 blends smoothly onto the end."
+      },
+      {
+        "id": "hsk1-l7-taiguile",
+        "label": "4th + 4th + neutral",
+        "badge": "Exclamation pattern",
+        "chinese": "太贵了",
+        "pinyin": "tài guì le",
+        "meaning": "too expensive!",
+        "hint": "Drop sharply on 太 (tài) and 贵 (guì), then let 了 (le) fall off lightly."
+      },
+      {
+        "id": "hsk1-l7-piaoliang",
+        "label": "4th + neutral",
+        "badge": "Neutral second syllable",
+        "chinese": "漂亮",
+        "pinyin": "piàoliang",
+        "meaning": "pretty, beautiful",
+        "hint": "Give piào a crisp falling tone with a puff of air, then relax liang to neutral."
+      },
+      {
+        "id": "hsk1-l7-dongxi",
+        "label": "1st + neutral",
+        "badge": "Everyday noun",
+        "chinese": "东西",
+        "pinyin": "dōngxi",
+        "meaning": "thing, stuff",
+        "hint": "When 东西 means “thing”, 西 drops to a quick neutral tone (dōngxi)."
+      }
+    ],
+    "tipTitle": "Using 一点儿 to sound warm and natural",
+    "tipBody": "Adding 一点儿 (yìdiǎnr) before a noun softens a request (“buy a little fruit”), and 太 + Adjective + 了 adds lively warmth (“too pretty!”).",
+    "tipAudioText": "这件衣服太漂亮了，我想买一点儿水果。"
+  },
+  "words": [
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "pos": "v.",
+      "meaning": "to buy",
+      "hint": "3rd tone: mǎi.",
+      "example": { "zh": "我想买苹果。", "pinyin": "Wǒ xiǎng mǎi píngguǒ.", "en": "I want to buy apples." }
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "acceptedPinyin": ["dōngxī"],
+      "pos": "n.",
+      "meaning": "thing, stuff",
+      "hint": "1st + neutral tone: 买东西 = go shopping.",
+      "example": { "zh": "我去商店买东西。", "pinyin": "Wǒ qù shāngdiàn mǎi dōngxi.", "en": "I'm going to the shop to buy things." }
+    },
+    {
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "pos": "n.",
+      "meaning": "fruit",
+      "hint": "Two 3rd tones → spoken shuíguǒ.",
+      "example": { "zh": "这儿的水果很好。", "pinyin": "Zhèr de shuǐguǒ hěn hǎo.", "en": "The fruit here is very good." }
+    },
+    {
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "pos": "n.",
+      "meaning": "apple",
+      "hint": "2nd + 3rd tone: píngguǒ.",
+      "example": { "zh": "这个苹果很大。", "pinyin": "Zhège píngguǒ hěn dà.", "en": "This apple is very big." }
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "pos": "pron.",
+      "meaning": "this",
+      "hint": "4th tone: 这个 (this one), 这些 (these).",
+      "example": { "zh": "这是我的书。", "pinyin": "Zhè shì wǒ de shū.", "en": "This is my book." }
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": "pron.",
+      "meaning": "that",
+      "hint": "4th tone: 那个 (that one), 那些 (those).",
+      "example": { "zh": "那个商店很大。", "pinyin": "Nàge shāngdiàn hěn dà.", "en": "That shop is very big." }
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "pos": "mw.",
+      "meaning": "some, a few (plural)",
+      "hint": "这些 = these; 那些 = those; 一些 = some.",
+      "example": { "zh": "这些苹果十块。", "pinyin": "Zhèxiē píngguǒ shí kuài.", "en": "These apples are ten yuan." }
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "acceptedPinyin": ["yīdiǎnr", "yìdiǎn"],
+      "pos": "n.",
+      "meaning": "a little bit",
+      "hint": "Softens requests: 买一点儿水果, 喝一点儿水.",
+      "example": { "zh": "我想买一点儿水果。", "pinyin": "Wǒ xiǎng mǎi yìdiǎnr shuǐguǒ.", "en": "I'd like to buy a little fruit." }
+    },
+    {
+      "hanzi": "太",
+      "pinyin": "tài",
+      "pos": "adv.",
+      "meaning": "too, extremely",
+      "hint": "Often paired with 了: 太…了!",
+      "example": { "zh": "太好了！", "pinyin": "Tài hǎo le!", "en": "Awesome!" }
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "pos": "part.",
+      "meaning": "emphasis / change particle",
+      "hint": "Neutral tone at the end of 太…了.",
+      "example": { "zh": "太贵了！", "pinyin": "Tài guì le!", "en": "Too expensive!" }
+    },
+    {
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "pos": "adj.",
+      "meaning": "expensive",
+      "hint": "4th tone: guì. 不太贵 = not too expensive.",
+      "example": { "zh": "这个电脑太贵了。", "pinyin": "Zhège diànnǎo tài guì le.", "en": "This computer is too expensive." }
+    },
+    {
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "acceptedPinyin": ["piàoliàng"],
+      "pos": "adj.",
+      "meaning": "pretty, beautiful",
+      "hint": "4th + neutral tone.",
+      "example": { "zh": "这件衣服很漂亮。", "pinyin": "Zhè jiàn yīfu hěn piàoliang.", "en": "This piece of clothing is very pretty." }
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "acceptedPinyin": ["yīfú"],
+      "pos": "n.",
+      "meaning": "clothes, outfit",
+      "hint": "1st + neutral tone.",
+      "example": { "zh": "我喜欢那些衣服。", "pinyin": "Wǒ xǐhuan nàxiē yīfu.", "en": "I like those clothes." }
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "pos": "adv.",
+      "meaning": "all, both",
+      "hint": "Placed before the verb or adjective: 我们都是学生.",
+      "example": { "zh": "这些水果都很好。", "pinyin": "Zhèxiē shuǐguǒ dōu hěn hǎo.", "en": "All of this fruit is very good." }
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "pos": "conj.",
+      "meaning": "and (links nouns)",
+      "hint": "Links nouns like 苹果和茶—never full clauses.",
+      "example": { "zh": "我买苹果和水。", "pinyin": "Wǒ mǎi píngguǒ hé shuǐ.", "en": "I'm buying apples and water." }
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "acceptedPinyin": ["xǐhuān"],
+      "pos": "v.",
+      "meaning": "to like",
+      "hint": "3rd + neutral tone.",
+      "example": { "zh": "我很喜欢吃苹果。", "pinyin": "Wǒ hěn xǐhuan chī píngguǒ.", "en": "I really like eating apples." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-l7-g1",
+      "title": "Pointing to items: 这 / 那 + Measure Word",
+      "formula": "[这 / 那] + [个 / 些] + Noun",
+      "summary": "Pair 这 (this) or 那 (that) with 个 for one item, or 些 for plural items (“these / those”).",
+      "examples": [
+        { "zh": "这个苹果很大。", "pinyin": "Zhège píngguǒ hěn dà.", "en": "This apple is very big." },
+        { "zh": "那些衣服都很漂亮。", "pinyin": "Nàxiē yīfu dōu hěn piàoliang.", "en": "All of those clothes are very pretty." }
+      ]
+    },
+    {
+      "id": "hsk1-l7-g2",
+      "title": "Softening requests with 一点儿",
+      "formula": "Verb + 一点儿 + Noun",
+      "summary": "Put 一点儿 right before a noun to ask for “a little” or “some” politely.",
+      "examples": [
+        { "zh": "我想买一点儿水果。", "pinyin": "Wǒ xiǎng mǎi yìdiǎnr shuǐguǒ.", "en": "I'd like to buy a little fruit." },
+        { "zh": "请喝一点儿茶。", "pinyin": "Qǐng hē yìdiǎnr chá.", "en": "Please have a little tea." }
+      ]
+    },
+    {
+      "id": "hsk1-l7-g3",
+      "title": "Strong reactions: 太 + Adjective + 了",
+      "formula": "太 + Adjective + 了！",
+      "summary": "Wrap an adjective in 太…了 to express enthusiasm or “too much”. Negate gently with 不太 + Adjective (without 了).",
+      "examples": [
+        { "zh": "太漂亮了！", "pinyin": "Tài piàoliang le!", "en": "So pretty!" },
+        { "zh": "这个不太贵。", "pinyin": "Zhège bú tài guì.", "en": "This one isn't too expensive." }
+      ],
+      "watchOut": "Drop 了 in negative 太 phrases: 不太贵 (not *不太贵了)."
+    }
+  ],
+  "pattern": {
+    "formula": "{demo}{item}{degree}{adj}！",
+    "slots": [
+      {
+        "id": "demo",
+        "label": "Pointer",
+        "options": [
+          { "zh": "这个", "pinyin": "Zhège", "en": "This" },
+          { "zh": "这些", "pinyin": "Zhèxiē", "en": "These" },
+          { "zh": "那些", "pinyin": "Nàxiē", "en": "Those" }
+        ]
+      },
+      {
+        "id": "item",
+        "label": "Item",
+        "options": [
+          { "zh": "苹果", "pinyin": "píngguǒ", "en": "apple(s)" },
+          { "zh": "衣服", "pinyin": "yīfu", "en": "clothes" },
+          { "zh": "水果", "pinyin": "shuǐguǒ", "en": "fruit" }
+        ]
+      },
+      {
+        "id": "degree",
+        "label": "Emphasis",
+        "options": [
+          { "zh": "都太", "pinyin": "dōu tài", "en": "are all so" },
+          { "zh": "不太", "pinyin": "bú tài", "en": "aren't too" }
+        ]
+      },
+      {
+        "id": "adj",
+        "label": "Description",
+        "options": [
+          { "zh": "好了", "pinyin": "hǎo le", "en": "good" },
+          { "zh": "漂亮了", "pinyin": "piàoliang le", "en": "pretty" },
+          { "zh": "贵", "pinyin": "guì", "en": "expensive" }
+        ]
+      }
+    ],
+    "zhTemplate": "{demo}{item}{degree}{adj}！",
+    "pinyinTemplate": "{demo} {item} {degree} {adj}!",
+    "enTemplate": "{demo} {item} {degree} {adj}!",
+    "noteTitle": "都 always sits before the verb/adj",
+    "noteBody": "When talking about plural items (这些苹果), place 都 before 太 or 很: 这些苹果都很好。"
+  },
+  "dialogue": [
+    { "speaker": "林安", "chinese": "我想买一点儿水果。这个苹果多少钱？", "pinyin": "Wǒ xiǎng mǎi yìdiǎnr shuǐguǒ. Zhège píngguǒ duōshao qián?", "english": "I'd like to buy a little fruit. How much is this apple?" },
+    { "speaker": "高明", "chinese": "五块。不太贵，也很好吃！", "pinyin": "Wǔ kuài. Bú tài guì, yě hěn hǎochī!", "english": "Five yuan. Not too expensive, and delicious too!" }
+  ],
+  "texts": [
+    {
+      "title": "Scene 1 · At the fruit stand",
+      "setting": "Picking out fresh apples",
+      "lines": [
+        { "speaker": "林安", "chinese": "请问，我想买一点儿水果。", "pinyin": "Qǐngwèn, wǒ xiǎng mǎi yìdiǎnr shuǐguǒ.", "english": "Excuse me, I'd like to buy a little fruit." },
+        { "speaker": "Host", "chinese": "这些苹果都很大，五块一个。", "pinyin": "Zhèxiē píngguǒ dōu hěn dà, wǔ kuài yí gè.", "english": "These apples are all big, five yuan each." },
+        { "speaker": "林安", "chinese": "不太贵！我买三个苹果。", "pinyin": "Bú tài guì! Wǒ mǎi sān gè píngguǒ.", "english": "Not too expensive! I'll buy three apples." }
+      ]
+    },
+    {
+      "title": "Scene 2 · Looking at clothes",
+      "setting": "Browsing a neighborhood shop",
+      "lines": [
+        { "speaker": "高明", "chinese": "林安，你看那些衣服，太漂亮了！", "pinyin": "Lín Ān, nǐ kàn nàxiē yīfu, tài piàoliang le!", "english": "Lin An, look at those clothes—so pretty!" },
+        { "speaker": "林安", "chinese": "我也很喜欢，但是太贵了。", "pinyin": "Wǒ yě hěn xǐhuan, dànshì tài guì le.", "english": "I like them too, but they're too expensive." },
+        { "speaker": "高明", "chinese": "我们去别的商店看看。", "pinyin": "Wǒmen qù bié de shāngdiàn kànkan.", "english": "Let's go check another shop." }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "meaning": "to buy",
+      "focus": "Top hook, two dots, wide base with sweep",
+      "strokeNote": "Horizontal hook on top, two inner dots, wide horizontal base, then sweeping legs.",
+      "paths": [
+        "M40 36 L144 36 L128 64",
+        "M80 56 L96 74",
+        "M72 84 L88 102",
+        "M28 120 L172 120",
+        "M100 68 Q94 140 36 176",
+        "M108 132 L164 174"
+      ]
+    },
+    {
+      "hanzi": "果",
+      "pinyin": "guǒ",
+      "meaning": "fruit",
+      "focus": "Top 日 (sun/fruit) first, then 木 (tree) below",
+      "strokeNote": "Draw the top box with crossbars, then the horizontal, full center stem, and side legs.",
+      "paths": [
+        "M48 28 L48 92",
+        "M48 28 L152 28 L152 92",
+        "M48 60 L152 60",
+        "M48 92 L152 92",
+        "M28 122 L172 122",
+        "M100 28 L100 176",
+        "M96 122 L40 168",
+        "M104 122 L160 168"
+      ]
+    },
+    {
+      "hanzi": "太",
+      "pinyin": "tài",
+      "meaning": "too, extremely",
+      "focus": "Draw 大 first, then add the bottom dot",
+      "strokeNote": "Horizontal, left sweep, right leg, then the extra dot tucked below.",
+      "paths": [
+        "M32 68 L168 68",
+        "M100 28 Q94 116 32 168",
+        "M100 76 L168 168",
+        "M88 140 L108 164"
+      ]
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "meaning": "particle",
+      "focus": "Top bent hook, then center vertical hook",
+      "strokeNote": "Two clean strokes: top horizontal-left angle, then vertical hook down.",
+      "paths": [
+        "M48 40 L144 40 L100 78",
+        "M100 78 L100 168 L78 148"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk1-l7-b1",
+      "prompt": "Say “I want to buy a little fruit.”",
+      "english": "I want to buy a little fruit.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "想买", "pinyin": "xiǎng mǎi" },
+        { "zh": "一点儿", "pinyin": "yìdiǎnr" },
+        { "zh": "水果。", "pinyin": "shuǐguǒ." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Place 一点儿 right before the noun 水果."
+    },
+    {
+      "id": "hsk1-l7-b2",
+      "prompt": "Say “These apples are all very big.”",
+      "english": "These apples are all very big.",
+      "tokens": [
+        { "zh": "这些", "pinyin": "zhèxiē" },
+        { "zh": "苹果", "pinyin": "píngguǒ" },
+        { "zh": "都", "pinyin": "dōu" },
+        { "zh": "很大。", "pinyin": "hěn dà." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Put 都 before 很大."
+    },
+    {
+      "id": "hsk1-l7-b3",
+      "prompt": "Say “Those clothes are so pretty!”",
+      "english": "Those clothes are so pretty!",
+      "tokens": [
+        { "zh": "那些", "pinyin": "nàxiē" },
+        { "zh": "衣服", "pinyin": "yīfu" },
+        { "zh": "太漂亮", "pinyin": "tài piàoliang" },
+        { "zh": "了！", "pinyin": "le!" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Wrap the adjective in 太…了!"
+    },
+    {
+      "id": "hsk1-l7-b4",
+      "prompt": "Say “I like eating apples and rice.”",
+      "english": "I like eating apples and rice.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "喜欢吃", "pinyin": "xǐhuan chī" },
+        { "zh": "苹果", "pinyin": "píngguǒ" },
+        { "zh": "和米饭。", "pinyin": "hé mǐfàn." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use 和 to link two nouns: 苹果和米饭."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk1-l7-e1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the gentle negative reaction:",
+      "sentenceBefore": "这个苹果",
+      "sentenceAfter": "。",
+      "options": [
+        { "text": "不太贵", "pinyin": "bú tài guì", "explanation": "Correct! Negative 太 phrases drop 了: 不太贵." },
+        { "text": "不太贵了", "pinyin": "bú tài guì le", "explanation": "Drop 了 when saying 不太 + adjective." },
+        { "text": "没有贵", "pinyin": "méiyǒu guì", "explanation": "Use 不太贵, not 没有贵." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l7-e2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask politely for a little fruit:",
+      "sentenceBefore": "我想买",
+      "sentenceAfter": "水果。",
+      "options": [
+        { "text": "一点儿", "pinyin": "yìdiǎnr", "explanation": "Yes! 一点儿 softens the request before 水果." },
+        { "text": "多少", "pinyin": "duōshao", "explanation": "多少 asks “how many/much”, not “a little”." },
+        { "text": "前面", "pinyin": "qiánmian", "explanation": "前面 is a location word (“in front”)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l7-e3",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and choose what 林安 wants to buy:",
+      "audioText": "我想买一点儿水果。",
+      "options": [
+        { "text": "A little fruit", "pinyin": "yìdiǎnr shuǐguǒ", "explanation": "Spot on! 水果 means fruit." },
+        { "text": "Some clothes", "pinyin": "yìxiē yīfu", "explanation": "Clothes is 衣服; the audio said 水果." },
+        { "text": "A computer", "pinyin": "diànnǎo", "explanation": "Computer is 电脑." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l7-e4",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and pick the reaction:",
+      "audioText": "这些衣服太漂亮了！",
+      "options": [
+        { "text": "Too expensive", "pinyin": "tài guì le", "explanation": "Expensive is 贵; the audio said 漂亮." },
+        { "text": "So pretty!", "pinyin": "tài piàoliang le", "explanation": "Correct! 漂亮 means pretty." },
+        { "text": "Too small", "pinyin": "tài xiǎo le", "explanation": "Small is 小." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l7-e5",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Reply naturally when 高明 asks what you want to buy:",
+      "speakerLine": "你想买什么东西？",
+      "options": [
+        { "text": "我想买一点儿苹果。", "pinyin": "Wǒ xiǎng mǎi yìdiǎnr píngguǒ.", "explanation": "Natural! Polite and clear." },
+        { "text": "我买在商店。", "pinyin": "Wǒ mǎi zài shāngdiàn.", "explanation": "Place words come before the verb, and this doesn't name what you want to buy." },
+        { "text": "苹果太贵了。", "pinyin": "Píngguǒ tài guì le.", "explanation": "Comments on price without answering what you want to buy." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l7-e6",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "React warmly when 林安 shows you nice clothes:",
+      "speakerLine": "你喜欢这些衣服吗？",
+      "options": [
+        { "text": "喜欢，太漂亮了！", "pinyin": "Xǐhuan, tài piàoliang le!", "explanation": "Spot on! Warm and natural." },
+        { "text": "不太漂亮了！", "pinyin": "Bú tài piàoliang le!", "explanation": "Drop 了 with 不太, and this sounds blunt." },
+        { "text": "我没有衣服。", "pinyin": "Wǒ méiyǒu yīfu.", "explanation": "Doesn't react to the clothes shown." }
+      ],
+      "answer": 0
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk1-l7-phonetics",
+      "title": "Shopping sounds",
+      "eyebrow": "1 · Sound lab",
+      "kind": "phonetics",
+      "intro": "Master 一点儿, 太…了, and light neutral syllables."
+    },
+    {
+      "id": "hsk1-l7-words",
+      "title": "Market & shopping words",
+      "eyebrow": "2 · Core vocabulary",
+      "kind": "words",
+      "intro": "Master 16 words for fruit, clothes, prices, and reactions."
+    },
+    {
+      "id": "hsk1-l7-grammar",
+      "title": "这/那, 一点儿 & 太…了",
+      "eyebrow": "3 · Grammar lens",
+      "kind": "grammar",
+      "intro": "Point to items, soften requests, and express enthusiasm."
+    },
+    {
+      "id": "hsk1-l7-pattern",
+      "title": "Reaction builder",
+      "eyebrow": "4 · Pattern slot",
+      "kind": "pattern",
+      "intro": "Combine pointers, items, and adjectives into natural reactions."
+    },
+    {
+      "id": "hsk1-l7-dialogue",
+      "title": "Real-life conversations",
+      "eyebrow": "5 · Context dialogues",
+      "kind": "dialogue",
+      "intro": "Buy apples and browse clothes with 林安 and 高明."
+    },
+    {
+      "id": "hsk1-l7-characters",
+      "title": "Character studio",
+      "eyebrow": "6 · Stroke order",
+      "kind": "characters",
+      "intro": "Practice writing 买, 果, 太, and 了 stroke by stroke."
+    },
+    {
+      "id": "hsk1-l7-builder",
+      "title": "Sentence builder",
+      "eyebrow": "7 · Word order",
+      "kind": "builder",
+      "intro": "Build shopping requests and reactions."
+    },
+    {
+      "id": "hsk1-l7-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Practice drills",
+      "kind": "exercises",
+      "intro": "Practice 一点儿, 不太, and listening comprehension."
+    },
+    {
+      "id": "hsk1-l7-challenge",
+      "title": "Lesson 7 checkpoint",
+      "eyebrow": "9 · Short checkpoint",
+      "kind": "challenge",
+      "intro": "Six quick checks on market shopping and reactions."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk1-l7-q1",
+      "prompt": "Which phrase means “not too expensive”?",
+      "options": [
+        { "text": "不太贵", "explanation": "Correct! Negative 太 phrases drop 了." },
+        { "text": "不太贵了", "explanation": "Never keep 了 in 不太 + adjective." },
+        { "text": "太不贵", "explanation": "Put 不 before 太, not after." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l7-q2",
+      "prompt": "How do you say “these apples”?",
+      "options": [
+        { "text": "这个苹果", "explanation": "这个 is singular (“this apple”)." },
+        { "text": "这些苹果", "explanation": "Yes! 这些 = these." },
+        { "text": "那些苹果", "explanation": "那些 = those." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l7-q3",
+      "prompt": "Where does 都 go in “All of us like fruit”?",
+      "options": [
+        { "text": "我们都喜欢水果。", "explanation": "Spot on! 都 sits right before the verb 喜欢." },
+        { "text": "都我们喜欢水果。", "explanation": "都 follows the plural subject, never before it." },
+        { "text": "我们喜欢水果都。", "explanation": "都 never goes at the end of a sentence." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l7-q4",
+      "prompt": "What does 一点儿 do in 买一点儿水果?",
+      "options": [
+        { "text": "Softens it to “buy a little fruit”", "explanation": "Yes! Makes the request sound natural and warm." },
+        { "text": "Makes it past tense", "explanation": "一点儿 is a quantity phrase, not a tense marker." },
+        { "text": "Asks for the price", "explanation": "Price is asked with 多少钱." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l7-q5",
+      "prompt": "What does 漂亮 mean?",
+      "options": [
+        { "text": "Expensive", "explanation": "Expensive is 贵." },
+        { "text": "Pretty / beautiful", "explanation": "Correct! 漂亮 means pretty." },
+        { "text": "Small", "explanation": "Small is 小." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l7-q6",
+      "prompt": "Which character means “to buy”?",
+      "options": [
+        { "text": "果", "explanation": "果 means fruit." },
+        { "text": "太", "explanation": "太 means too / extremely." },
+        { "text": "买", "explanation": "Yes! 买 (mǎi) means to buy." }
+      ],
+      "answer": 2
+    }
+  ]
+}

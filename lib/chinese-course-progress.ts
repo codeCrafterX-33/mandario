@@ -15,3 +15,10 @@ export function completeLessonStep(lesson:ChineseLesson,progress:CourseProgress,
   if(!lesson.steps.some(step=>step.id===stepId))return progress;
   return {...progress,[lesson.slug]:[...new Set([...completedLessonSteps(lesson,progress),stepId])]};
 }
+export function mergeCourseProgress(a:CourseProgress,b:CourseProgress):CourseProgress{
+  const merged:CourseProgress={...a};
+  for(const [slug,steps] of Object.entries(b)){
+    merged[slug]=[...new Set([...(merged[slug]??[]),...steps])];
+  }
+  return merged;
+}

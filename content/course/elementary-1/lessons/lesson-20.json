@@ -1,0 +1,618 @@
+{
+  "slug": "food-delivery",
+  "number": 20,
+  "unitNumber": 4,
+  "title": "Food delivery",
+  "chinese": "快餐可以送到家里",
+  "pinyin": "kuàicān kěyǐ sòng dào jiālǐ",
+  "subtitle": "Order delivery, talk about places actions end up with 到 / 在 / 走 / 满, and combine traits with 又…又….",
+  "minutes": 20,
+  "color": "amber",
+  "defaultPinyin": true,
+  "goals": [
+    "Use resultative complements 到, 在, 走, and 满 (送到, 放在, 拿走, 坐满)",
+    "Describe two simultaneous qualities with 又…又… (“both … and …”)",
+    "Order takeout and handle delivery addresses & timing naturally"
+  ],
+  "words": [
+    {
+      "hanzi": "快餐",
+      "pinyin": "kuàicān",
+      "pos": "n.",
+      "meaning": "fast food, quick meal",
+      "hint": "快 (fast) + 餐 (meal).",
+      "example": { "zh": "快餐可以送到家里。", "pinyin": "Kuàicān kěyǐ sòng dào jiālǐ.", "en": "Fast food can be delivered right to your home." }
+    },
+    {
+      "hanzi": "外卖",
+      "pinyin": "wàimài",
+      "pos": "n.",
+      "meaning": "food delivery, takeout",
+      "hint": "点外卖 = order food delivery (essential daily life word in China!).",
+      "example": { "zh": "今天太忙了，我们点外卖吧。", "pinyin": "Jīntiān tài máng le, wǒmen diǎn wàimài ba.", "en": "Today is too busy — let's order delivery." }
+    },
+    {
+      "hanzi": "点菜",
+      "pinyin": "diǎncài",
+      "pos": "v.",
+      "meaning": "to order food / dishes",
+      "hint": "点 (select/tap) + 菜 (dishes).",
+      "example": { "zh": "我们用手机点菜很方便。", "pinyin": "Wǒmen yòng shǒujī diǎncài hěn fāngbiàn.", "en": "Ordering food with a phone is super convenient." }
+    },
+    {
+      "hanzi": "送到",
+      "pinyin": "sòng dào",
+      "pos": "v.",
+      "meaning": "to deliver to (a destination)",
+      "hint": "送 + 到 (result: reaches the destination).",
+      "example": { "zh": "半个小时就能送到宿舍楼下。", "pinyin": "Bàn ge xiǎoshí jiù néng sòng dào sùshè lóuxià.", "en": "It can be delivered downstairs at the dorm in half an hour." }
+    },
+    {
+      "hanzi": "放在",
+      "pinyin": "fàng zài",
+      "pos": "v.",
+      "meaning": "to place/put at (a location)",
+      "hint": "放 + 在 + [Place]: 放在桌子上.",
+      "example": { "zh": "请把外卖放在门口吧。", "pinyin": "Qǐng bǎ wàimài fàng zài ménkǒu ba.", "en": "Please leave the delivery at the door." }
+    },
+    {
+      "hanzi": "拿走",
+      "pinyin": "názǒu",
+      "pos": "v.",
+      "meaning": "to take away",
+      "hint": "拿 (take) + 走 (away).",
+      "example": { "zh": "谁把我的雨伞拿走了？", "pinyin": "Shéi bǎ wǒ de yǔsǎn názǒu le?", "en": "Who took my umbrella away?" }
+    },
+    {
+      "hanzi": "满",
+      "pinyin": "mǎn",
+      "pos": "adj.",
+      "meaning": "full, packed",
+      "hint": "坐满了 = packed full of seated people; 写满了 = filled with writing.",
+      "example": { "zh": "周末饭馆里坐满了人。", "pinyin": "Zhōumò fànguǎn lǐ zuòmǎn le rén.", "en": "On weekends the restaurant is packed with people." }
+    },
+    {
+      "hanzi": "地址",
+      "pinyin": "dìzhǐ",
+      "pos": "n.",
+      "meaning": "address",
+      "hint": "写地址 = enter/write an address.",
+      "example": { "zh": "请问您的地址是什么？", "pinyin": "Qǐngwèn nín de dìzhǐ shì shénme?", "en": "May I ask what your address is?" }
+    },
+    {
+      "hanzi": "门口",
+      "pinyin": "ménkǒu",
+      "pos": "n.",
+      "meaning": "doorway, entrance",
+      "hint": "门 (door) + 口 (opening).",
+      "example": { "zh": "我在学校门口等你。", "pinyin": "Wǒ zài xuéxiào ménkǒu děng nǐ.", "en": "I'll wait for you at the school gate." }
+    },
+    {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "pos": "n.",
+      "meaning": "table, desk",
+      "hint": "桌子上 = on the table.",
+      "example": { "zh": "菜都放在桌子上了。", "pinyin": "Cài dōu fàng zài zhuōzi shàng le.", "en": "The dishes are all placed on the table." }
+    },
+    {
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "pos": "adj.",
+      "meaning": "clean, neat",
+      "hint": "又干净又便宜 = both clean and affordable.",
+      "example": { "zh": "这家小饭馆又干净又好吃。", "pinyin": "Zhè jiā xiǎo fànguǎn yòu gānjìng yòu hǎochī.", "en": "This little restaurant is both clean and delicious." }
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "pos": "adj./adv.",
+      "meaning": "fast, quick",
+      "hint": "又快又方便 = both fast and convenient.",
+      "example": { "zh": "现在送外卖非常快。", "pinyin": "Xiànzài sòng wàimài fēicháng kuài.", "en": "Food delivery is super fast nowadays." }
+    },
+    {
+      "hanzi": "饿",
+      "pinyin": "è",
+      "pos": "adj.",
+      "meaning": "hungry",
+      "hint": "我饿了 = I'm hungry!",
+      "example": { "zh": "我好饿，我们快点菜吧！", "pinyin": "Wǒ hǎo è, wǒmen kuài diǎncài ba!", "en": "I'm so hungry — let's order quickly!" }
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "pos": "adj.",
+      "meaning": "full (after eating)",
+      "hint": "吃饱了 = ate until full! (Resultative complement!)",
+      "example": { "zh": "谢谢，我已经吃饱了。", "pinyin": "Xièxie, wǒ yǐjīng chībǎo le.", "en": "Thanks, I'm already full." }
+    },
+    {
+      "hanzi": "辣",
+      "pinyin": "là",
+      "pos": "adj.",
+      "meaning": "spicy",
+      "hint": "不要太辣 = not too spicy, please.",
+      "example": { "zh": "这个菜有点儿辣，但是很香。", "pinyin": "Zhège cài yǒudiǎnr là, dànshì hěn xiāng.", "en": "This dish is a bit spicy, but super fragrant." }
+    },
+    {
+      "hanzi": "味道",
+      "pinyin": "wèidao",
+      "pos": "n.",
+      "meaning": "flavor, taste",
+      "hint": "味道不错 = tastes pretty good!",
+      "example": { "zh": "这家店的味道非常好。", "pinyin": "Zhè jiā diàn de wèidao fēicháng hǎo.", "en": "This shop's food tastes fantastic." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g20-dao-zai",
+      "title": "Location resultatives: V + 到 / 在 + [Place]",
+      "formula": "[Verb] + 到 / 在 + [Destination / Resting Place]",
+      "summary": "Use 到 when an action reaches a destination (送到家里 = delivered to home; 走到门口 = walked to the gate). Use 在 when an action leaves something resting at a place (放在桌子上 = placed on the table; 坐在旁边 = sat next to).",
+      "examples": [
+        { "zh": "快餐可以送到家里。", "pinyin": "Kuàicān kěyǐ sòng dào jiālǐ.", "en": "Fast food can be delivered to your home." },
+        { "zh": "外卖放在门口了。", "pinyin": "Wàimài fàng zài ménkǒu le.", "en": "The delivery was left at the doorway." }
+      ]
+    },
+    {
+      "id": "g20-zou-man",
+      "title": "Action results: V + 走 (away) & V + 满 (full)",
+      "formula": "拿走 (take away) · 坐满 (fill with seated people) · 吃饱 (eat until full)",
+      "summary": "走 shows an item moving away from its spot; 满 shows a space becoming completely full as a result of the verb.",
+      "examples": [
+        { "zh": "饭馆里坐满了人。", "pinyin": "Fànguǎn lǐ zuòmǎn le rén.", "en": "The restaurant is packed full of people." },
+        { "zh": "我已经吃饱了。", "pinyin": "Wǒ yǐjīng chībǎo le.", "en": "I've eaten until I'm full." }
+      ]
+    },
+    {
+      "id": "g20-you-you",
+      "title": "“Both … and …” with 又…又… (yòu…yòu…)",
+      "formula": "[Subject] + 又 + [Adj 1] + 又 + [Adj 2]",
+      "summary": "Pair two qualities that hold true at the same time — usually both positive (又快又方便) or both negative (又远又贵). Never put 很 inside 又…又….",
+      "examples": [
+        { "zh": "点外卖又快又方便。", "pinyin": "Diǎn wàimài yòu kuài yòu fāngbiàn.", "en": "Ordering delivery is both fast and convenient." },
+        { "zh": "这家店又干净又便宜。", "pinyin": "Zhè jiā diàn yòu gānjìng yòu piányi.", "en": "This shop is both clean and affordable." }
+      ],
+      "watchOut": "Avoid mixing positive and negative traits in 又…又… (for contrast, use 虽然…但是… or 可是 instead)."
+    }
+  ],
+  "pattern": {
+    "formula": "[Topic] + 又 + [Trait 1] + 又 + [Trait 2]",
+    "slots": [
+      {
+        "id": "topic",
+        "label": "Topic",
+        "options": [
+          { "zh": "点外卖", "pinyin": "Diǎn wàimài", "en": "Ordering delivery" },
+          { "zh": "这家饭馆", "pinyin": "Zhè jiā fànguǎn", "en": "This restaurant" },
+          { "zh": "这个菜", "pinyin": "Zhège cài", "en": "This dish" }
+        ]
+      },
+      {
+        "id": "trait1",
+        "label": "Quality 1",
+        "options": [
+          { "zh": "快", "pinyin": "kuài", "en": "fast" },
+          { "zh": "干净", "pinyin": "gānjìng", "en": "clean" },
+          { "zh": "香", "pinyin": "xiāng", "en": "fragrant" }
+        ]
+      },
+      {
+        "id": "trait2",
+        "label": "Quality 2",
+        "options": [
+          { "zh": "方便", "pinyin": "fāngbiàn", "en": "convenient" },
+          { "zh": "便宜", "pinyin": "piányi", "en": "affordable" },
+          { "zh": "好吃", "pinyin": "hǎochī", "en": "delicious" }
+        ]
+      }
+    ],
+    "zhTemplate": "{topic}又{trait1}又{trait2}。",
+    "pinyinTemplate": "{topic} yòu {trait1} yòu {trait2}.",
+    "enTemplate": "{topic} is both {trait1} and {trait2}.",
+    "noteTitle": "Keep both traits matching in tone",
+    "noteBody": "又…又… pairs two qualities of the same vibe without needing 很."
+  },
+  "dialogue": [
+    {
+      "speaker": "Hao",
+      "chinese": "我好饿！外面下雨了，我们点外卖吧。",
+      "pinyin": "Wǒ hǎo è! Wàimian xiàyǔ le, wǒmen diǎn wàimài ba.",
+      "english": "I'm so hungry! It's raining outside — let's order delivery."
+    },
+    {
+      "speaker": "You",
+      "chinese": "好主意！快餐可以直接送到宿舍门口，又快又方便。",
+      "pinyin": "Hǎo zhǔyi! Kuàicān kěyǐ zhíjiē sòng dào sùshè ménkǒu, yòu kuài yòu fāngbiàn.",
+      "english": "Great idea! Fast food can be delivered right to the dorm entrance — both fast and convenient.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Hao",
+      "chinese": "你想吃什么？这家店的面条又便宜又好吃。",
+      "pinyin": "Nǐ xiǎng chī shénme? Zhè jiā diàn de miàntiáo yòu piányi yòu hǎochī.",
+      "english": "What do you feel like eating? This shop's noodles are both cheap and delicious."
+    },
+    {
+      "speaker": "You",
+      "chinese": "我要一碗牛肉面，不要太辣。地址写好了吗？",
+      "pinyin": "Wǒ yào yì wǎn niúròumiàn, bú yào tài là. Dìzhǐ xiěhǎo le ma?",
+      "english": "I'd like a bowl of beef noodles, not too spicy. Have you entered the address?",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Ordering takeout on a rainy day",
+      "setting": "Using a delivery app from the dorm room.",
+      "lines": [
+        {
+          "speaker": "Hao",
+          "chinese": "我好饿！外面下雨了，我们点外卖吧。",
+          "pinyin": "Wǒ hǎo è! Wàimian xiàyǔ le, wǒmen diǎn wàimài ba.",
+          "english": "I'm so hungry! It's raining outside — let's order delivery."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好主意！快餐可以直接送到宿舍门口，又快又方便。",
+          "pinyin": "Hǎo zhǔyi! Kuàicān kěyǐ zhíjiē sòng dào sùshè ménkǒu, yòu kuài yòu fāngbiàn.",
+          "english": "Great idea! Fast food can be delivered right to the dorm entrance — both fast and convenient.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "你想吃什么？这家店的面条又便宜又好吃。",
+          "pinyin": "Nǐ xiǎng chī shénme? Zhè jiā diàn de miàntiáo yòu piányi yòu hǎochī.",
+          "english": "What do you feel like eating? This shop's noodles are both cheap and delicious."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我要一碗牛肉面，不要太辣。地址写好了吗？",
+          "pinyin": "Wǒ yào yì wǎn niúròumiàn, bú yào tài là. Dìzhǐ xiěhǎo le ma?",
+          "english": "I'd like a bowl of beef noodles, not too spicy. Have you entered the address?",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Your delivery has arrived",
+      "setting": "Answering a quick call from the delivery rider.",
+      "lines": [
+        {
+          "speaker": "Rider",
+          "chinese": "您好，您的外卖送到了！请问放在哪儿？",
+          "pinyin": "Nín hǎo, nín de wàimài sòng dào le! Qǐngwèn fàng zài nǎr?",
+          "english": "Hello, your delivery has arrived! Where should I put it?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "麻烦您放在门口的桌子上吧，我马上下来拿。",
+          "pinyin": "Máfan nín fàng zài ménkǒu de zhuōzi shàng ba, wǒ mǎshàng xiàlái ná.",
+          "english": "Please leave it on the table by the entrance — I'll come right down to grab it.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Rider",
+          "chinese": "好的，已经放好了！祝您用餐愉快！",
+          "pinyin": "Hǎo de, yǐjīng fànghǎo le! Zhù nín yòngcān yúkuài!",
+          "english": "Got it, placed safely! Enjoy your meal!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "辛苦了，谢谢师傅！",
+          "pinyin": "Xīnkǔ le, xièxie shīfu!",
+          "english": "Thanks for your hard work, thank you!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "meaning": "to arrive, to reach",
+      "focus": "Left 至 + standing knife 刂",
+      "strokeNote": "Write 至 on the left first, then the two vertical strokes of 刂 on the right.",
+      "paths": ["M36 44 L104 44", "M68 44 L44 82 L100 76", "M92 64 L106 88", "M44 114 L98 114", "M70 86 L70 144", "M34 152 L106 138", "M128 54 L128 130", "M156 30 L156 168 L136 154"]
+    },
+    {
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "meaning": "to put, place, release",
+      "focus": "方 on the left + 攵 on the right",
+      "strokeNote": "Write 方 first, then the four-stroke action radical 攵 on the right.",
+      "paths": ["M62 32 L70 50", "M32 62 L98 62", "M64 88 L90 88 Q88 148 74 164 L58 152", "M64 62 Q58 122 34 162", "M126 32 Q118 68 104 94", "M118 68 L166 68", "M148 68 Q138 130 100 166", "M114 96 Q138 138 168 166"]
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "meaning": "to walk, go, away",
+      "focus": "土 on top + sweeping base",
+      "strokeNote": "Write 土 first, then the lower center vertical, right tick, left sweep, and wide bottom stroke.",
+      "paths": ["M52 56 L148 56", "M100 28 L100 88", "M36 88 L164 88", "M100 88 L100 146", "M100 116 L146 116", "M68 110 Q60 144 38 166", "M64 134 Q108 156 168 166"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l20-deliver-home",
+      "prompt": "Say “Fast food can be delivered to your home.”",
+      "english": "Fast food can be delivered to your home.",
+      "tokens": [
+        { "zh": "快餐", "pinyin": "kuàicān" },
+        { "zh": "可以", "pinyin": "kěyǐ" },
+        { "zh": "送到", "pinyin": "sòng dào" },
+        { "zh": "家里。", "pinyin": "jiālǐ." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "送到 + destination (家里)."
+    },
+    {
+      "id": "l20-you-you",
+      "prompt": "Say “Ordering delivery is both fast and convenient.”",
+      "english": "Ordering delivery is both fast and convenient.",
+      "tokens": [
+        { "zh": "点外卖", "pinyin": "diǎn wàimài" },
+        { "zh": "又快", "pinyin": "yòu kuài" },
+        { "zh": "又", "pinyin": "yòu" },
+        { "zh": "方便。", "pinyin": "fāngbiàn." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "又 + Adj 1 + 又 + Adj 2."
+    },
+    {
+      "id": "l20-put-table",
+      "prompt": "Say “Put it on the table.”",
+      "english": "Please put it on the table.",
+      "tokens": [
+        { "zh": "请", "pinyin": "qǐng" },
+        { "zh": "放在", "pinyin": "fàng zài" },
+        { "zh": "桌子上。", "pinyin": "zhuōzi shàng." }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "放 + 在 + location (桌子上)."
+    },
+    {
+      "id": "l20-full-restaurant",
+      "prompt": "Say “The restaurant is packed full of people.”",
+      "english": "The restaurant is packed full of people.",
+      "tokens": [
+        { "zh": "饭馆里", "pinyin": "fànguǎn lǐ" },
+        { "zh": "坐满了", "pinyin": "zuòmǎn le" },
+        { "zh": "人。", "pinyin": "rén." }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "Location (饭馆里) + 坐满了 + 人."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l20-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the delivery sentence: “Fast food can be delivered to home.”",
+      "sentenceBefore": "快餐可以送",
+      "sentenceAfter": "家里。",
+      "englishHint": "Fast food can be delivered to your home.",
+      "options": [
+        { "text": "到", "explanation": "Correct! 送到 + place = deliver all the way to a destination." },
+        { "text": "完", "explanation": "完 means “finish”, not “reach a destination”." },
+        { "text": "见", "explanation": "见 is for seeing or hearing." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Combine two positive qualities: “This shop is both clean and delicious.”",
+      "sentenceBefore": "这家店又干净",
+      "sentenceAfter": "好吃。",
+      "englishHint": "This shop is both clean and delicious.",
+      "options": [
+        { "text": "又", "explanation": "Spot on! 又…又… links two simultaneous traits." },
+        { "text": "还是", "explanation": "还是 means “or / had better”." },
+        { "text": "才", "explanation": "才 means “only / not until”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. Where did the customer ask the rider to put the food?",
+      "audioText": "麻烦您把外卖放在门口的桌子上吧。",
+      "englishHint": "Please put the delivery on the table by the entrance.",
+      "options": [
+        { "text": "On the table by the entrance", "explanation": "Correct! 门口的桌子上." },
+        { "text": "Inside the classroom", "explanation": "Listen for 门口的桌子上." },
+        { "text": "At the bank", "explanation": "They said 门口的桌子上 (table by the door)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How does the speaker describe the noodles?",
+      "audioText": "这家店的面条又便宜又好吃，味道非常好。",
+      "englishHint": "This shop's noodles are both cheap and tasty — the flavor is fantastic.",
+      "options": [
+        { "text": "Both cheap and delicious", "explanation": "Yes! 又便宜又好吃." },
+        { "text": "Too spicy and expensive", "explanation": "Listen for 又便宜又好吃." },
+        { "text": "Cold and slow", "explanation": "They praised the noodles as cheap and tasty!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "The delivery rider calls to say your food has arrived. Reply politely!",
+      "speakerLine": "您好，您的外卖送到了！请问放在哪儿？",
+      "englishHint": "Hello, your delivery has arrived! Where should I place it?",
+      "options": [
+        { "text": "请放在宿舍门口吧，辛苦了！", "explanation": "Warm and super idiomatic! 辛苦了 thanks them for their hard work." },
+        { "text": "我已经吃饱了。", "explanation": "You haven't even picked up the food yet!" },
+        { "text": "暖气还没有修好。", "explanation": "Tell the rider where to leave your food!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your host offers you more food, but you're completely full. Decline warmly!",
+      "speakerLine": "再来一碗米饭吧！",
+      "englishHint": "Have another bowl of rice!",
+      "options": [
+        { "text": "谢谢，我已经吃饱了，菜太好吃了！", "explanation": "Perfect! “Thanks, I'm already full — the dishes were so delicious!”" },
+        { "text": "我好饿！", "explanation": "好饿 means “so hungry”, the opposite of full!" },
+        { "text": "请把饭拿走。", "explanation": "A bit abrupt — thank them and say 吃饱了." }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "辛苦了！",
+      "pinyin": "Xīnkǔ le!",
+      "english": "Thanks for your hard work!",
+      "context": "Thanking riders, staff & teammates"
+    },
+    {
+      "chinese": "不要太辣。",
+      "pinyin": "Bú yào tài là.",
+      "english": "Not too spicy, please.",
+      "context": "Ordering food in China"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l20-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Master all 16 words for ordering delivery, flavors, and location results."
+    },
+    {
+      "id": "l20-grammar",
+      "title": "到 / 在 / 走 / 满 & 又…又…",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Learn how 到, 在, 走, and 满 show where actions end up, plus 又…又…."
+    },
+    {
+      "id": "l20-pattern",
+      "title": "Double-trait builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Mix dishes, places, and qualities using 又…又…."
+    },
+    {
+      "id": "l20-dialogue",
+      "title": "Ordering food delivery",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Practice ordering takeout in Text 1 and answering the rider's call in Text 2."
+    },
+    {
+      "id": "l20-characters",
+      "title": "Arrive, place, and walk",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for three essential verbs: 到, 放, and 走."
+    },
+    {
+      "id": "l20-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four delivery and 又…又… sentences in natural Mandarin order."
+    },
+    {
+      "id": "l20-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 到, 在, 又…又…, listening, and polite replies."
+    },
+    {
+      "id": "l20-phrases",
+      "title": "Delivery essentials",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two phrases you will use every week in China."
+    },
+    {
+      "id": "l20-challenge",
+      "title": "Your delivery mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 到/在/走/满 and 又…又… — finishing Unit 4!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "l20-q1",
+      "prompt": "Which sentence correctly uses 放在 (“place at”)?",
+      "options": [
+        { "text": "外卖放在桌子上。", "explanation": "Correct! 放在 + resting location (桌子上)." },
+        { "text": "外卖在桌子上放。", "explanation": "Put the destination right after 放在." },
+        { "text": "外卖放桌子上在。", "explanation": "Keep 放在 together before the location." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-q2",
+      "prompt": "Which sentence uses 又…又… correctly?",
+      "options": [
+        { "text": "这家店又干净又便宜。", "explanation": "Spot on! Two matching positive traits without 很." },
+        { "text": "这家店又很干净又很便宜。", "explanation": "Drop 很 inside 又…又…!" },
+        { "text": "这家店又干净又很贵。", "explanation": "Don't mix positive and negative traits in 又…又…." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-q3",
+      "prompt": "What does 坐满了人 mean?",
+      "options": [
+        { "text": "Packed full of seated people", "explanation": "Yes! 坐 (sit) + 满 (full)." },
+        { "text": "Everyone left", "explanation": "That would use 走, not 满." },
+        { "text": "No one has arrived yet", "explanation": "满 means completely full!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-q4",
+      "prompt": "How do you say “I'm already full” after a meal?",
+      "options": [
+        { "text": "我已经吃饱了。", "explanation": "Correct! 吃 + 饱 (full) + 了." },
+        { "text": "我已经吃饿了。", "explanation": "饿 means hungry!" },
+        { "text": "我已经拿走了。", "explanation": "拿走 means take away." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-q5",
+      "prompt": "What warm phrase do you say to a delivery rider after they bring your food?",
+      "options": [
+        { "text": "辛苦了！", "explanation": "Spot on! Literally “you've worked hard!”." },
+        { "text": "不要太辣。", "explanation": "Say that when ordering, not when thanking the rider." },
+        { "text": "您贵姓？", "explanation": "Thank them with 辛苦了 / 谢谢师傅." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l20-q6",
+      "prompt": "What does 拿走 mean?",
+      "options": [
+        { "text": "To take away", "explanation": "Correct! 拿 (take) + 走 (away)." },
+        { "text": "To deliver to home", "explanation": "That is 送到家里." },
+        { "text": "To order food", "explanation": "That is 点菜 / 点外卖." }
+      ],
+      "answer": 0
+    }
+  ]
+}

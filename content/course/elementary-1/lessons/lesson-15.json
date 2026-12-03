@@ -1,0 +1,954 @@
+{
+  "slug": "student-jobs",
+  "number": 15,
+  "unitNumber": 3,
+  "title": "Student jobs",
+  "chinese": "大学生可以打工吗",
+  "pinyin": "dàxuéshēng kěyǐ dǎgōng ma",
+  "subtitle": "Master the four essential Mandarin modal verbs: 要, 可以, 能, and 会.",
+  "minutes": 22,
+  "color": "jade",
+  "defaultPinyin": true,
+  "goals": [
+    "Tell the exact difference between 可以, 能, and 会",
+    "Use 要 (1) to express strong intentions & plans",
+    "Complete Unit 3 and prepare for Milestone 1 (HSK 1)"
+  ],
+  "words": [
+    {
+      "hanzi": "大学生",
+      "pinyin": "dàxuéshēng",
+      "pos": "n.",
+      "meaning": "college / university student",
+      "hint": "大学 (university) + 生 (student).",
+      "example": {
+        "zh": "很多大学生喜欢打工。",
+        "pinyin": "Hěn duō dàxuéshēng xǐhuan dǎgōng.",
+        "en": "Many college students like working part-time."
+      }
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "pos": "aux.",
+      "meaning": "may, can (permission / possibility)",
+      "hint": "Asking permission: 我可以进去吗？",
+      "example": {
+        "zh": "大学生可以打工吗？",
+        "pinyin": "Dàxuéshēng kěyǐ dǎgōng ma?",
+        "en": "Are college students allowed to work part-time?"
+      }
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "pos": "aux.",
+      "meaning": "can, be able to (circumstance / capacity)",
+      "hint": "我明天能来 = I'm able to make it tomorrow.",
+      "example": {
+        "zh": "打工能锻炼自己。",
+        "pinyin": "Dǎgōng néng duànliàn zìjǐ.",
+        "en": "Working part-time can build up your skills."
+      }
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "pos": "aux.",
+      "meaning": "know how to (learned skill)",
+      "hint": "Use 会 for languages, cooking, driving, swimming.",
+      "example": {
+        "zh": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "en": "I can speak a little Chinese."
+      }
+    },
+    {
+      "hanzi": "打工",
+      "pinyin": "dǎgōng",
+      "pos": "v.",
+      "meaning": "to work a part-time / temporary job",
+      "hint": "Very common student word.",
+      "example": {
+        "zh": "我周末在咖啡馆打工。",
+        "pinyin": "Wǒ zhōumò zài kāfēiguǎn dǎgōng.",
+        "en": "I work part-time at a café on weekends."
+      }
+    },
+    {
+      "hanzi": "经验",
+      "pinyin": "jīngyàn",
+      "pos": "n.",
+      "meaning": "experience",
+      "hint": "工作经验 = work experience.",
+      "example": {
+        "zh": "这份工作很有经验价值。",
+        "pinyin": "Zhè fèn gōngzuò hěn yǒu jīngyàn jiàzhí.",
+        "en": "This job offers great experience."
+      }
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "pos": "v.",
+      "meaning": "to exercise; to train/build skills",
+      "hint": "锻炼身体 (work out) or 锻炼口语 (practice speaking).",
+      "example": {
+        "zh": "打工可以锻炼口语。",
+        "pinyin": "Dǎgōng kěyǐ duànliàn kǒuyǔ.",
+        "en": "Working part-time can train your spoken Chinese."
+      }
+    },
+    {
+      "hanzi": "影响",
+      "pinyin": "yǐngxiǎng",
+      "pos": "v./n.",
+      "meaning": "to affect, influence",
+      "hint": "不影响学习 = doesn't affect studying.",
+      "example": {
+        "zh": "不要影响学习。",
+        "pinyin": "Búyào yǐngxiǎng xuéxí.",
+        "en": "Don't let it affect your studies."
+      }
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "pos": "aux.",
+      "meaning": "should, ought to",
+      "hint": "Negate with 不应该.",
+      "example": {
+        "zh": "我们应该努力学习。",
+        "pinyin": "Wǒmen yīnggāi nǔlì xuéxí.",
+        "en": "We should study hard."
+      }
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "pos": "v.",
+      "meaning": "to agree",
+      "hint": "我同意你的看法 = I agree with your view.",
+      "example": {
+        "zh": "我完全同意。",
+        "pinyin": "Wǒ wánquán tóngyì.",
+        "en": "I completely agree."
+      }
+    },
+    {
+      "hanzi": "支持",
+      "pinyin": "zhīchí",
+      "pos": "v.",
+      "meaning": "to support",
+      "hint": "父母很支持我 = My parents really support me.",
+      "example": {
+        "zh": "爸爸妈妈都支持我。",
+        "pinyin": "Bàba māma dōu zhīchí wǒ.",
+        "en": "Both mom and dad support me."
+      }
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "pos": "n.",
+      "meaning": "time",
+      "hint": "有时间 = have time; 安排时间 = manage time.",
+      "example": {
+        "zh": "我周末有时间。",
+        "pinyin": "Wǒ zhōumò yǒu shíjiān.",
+        "en": "I have time on weekends."
+      }
+    },
+    {
+      "hanzi": "家教",
+      "pinyin": "jiājiào",
+      "pos": "n.",
+      "meaning": "private tutor / tutoring",
+      "hint": "做家教 = work as a tutor (very popular student part-time job).",
+      "example": {
+        "zh": "周末我做英语家教。",
+        "pinyin": "Zhōumò wǒ zuò Yīngyǔ jiājiào.",
+        "en": "On weekends I work as an English tutor."
+      }
+    },
+    {
+      "hanzi": "赚钱",
+      "pinyin": "zhuànqián",
+      "pos": "v.",
+      "meaning": "to earn money",
+      "hint": "赚 (earn) + 钱 (money).",
+      "example": {
+        "zh": "打工既能赚钱，又能积累经验。",
+        "pinyin": "Dǎgōng jì néng zhuànqián, yòu néng jīlěi jīngyàn.",
+        "en": "Working part-time both earns money and builds experience."
+      }
+    },
+    {
+      "hanzi": "社会",
+      "pinyin": "shèhuì",
+      "pos": "n.",
+      "meaning": "society",
+      "hint": "了解社会 = get to know society.",
+      "example": {
+        "zh": "打工能帮助大学生了解社会。",
+        "pinyin": "Dǎgōng néng bāngzhù dàxuéshēng liǎojiě shèhuì.",
+        "en": "Part-time jobs help college students understand society."
+      }
+    },
+    {
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "pos": "n.",
+      "meaning": "grades, academic results",
+      "hint": "影响学习成绩 = affect academic grades.",
+      "example": {
+        "zh": "不要让打工影响学习成绩。",
+        "pinyin": "Bú yào ràng dǎgōng yǐngxiǎng xuéxí chéngjì.",
+        "en": "Don't let part-time work affect your grades."
+      }
+    },
+    {
+      "hanzi": "合理",
+      "pinyin": "hélǐ",
+      "pos": "adj.",
+      "meaning": "reasonable, well-balanced",
+      "hint": "合理安排时间 = manage time wisely.",
+      "example": {
+        "zh": "大学生应该合理安排时间。",
+        "pinyin": "Dàxuéshēng yīnggāi hélǐ ānpái shíjiān.",
+        "en": "College students should manage their time wisely."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l15-g1",
+      "title": "会 (huì) — learned skills",
+      "formula": "Subject + 会 / 不会 + [Skill Verb]",
+      "summary": "Use 会 when you had to learn how to do something: speaking a language, swimming, cooking, driving.",
+      "examples": [
+        {
+          "zh": "我会说汉语和英语。",
+          "pinyin": "Wǒ huì shuō Hànyǔ hé Yīngyǔ.",
+          "en": "I know how to speak Chinese and English."
+        },
+        {
+          "zh": "他还不会做中国菜。",
+          "pinyin": "Tā hái bú huì zuò Zhōngguó cài.",
+          "en": "He doesn't know how to cook Chinese food yet."
+        }
+      ]
+    },
+    {
+      "id": "l15-g2",
+      "title": "可以 (kěyǐ) — permission & options",
+      "formula": "Subject + 可以 + Verb (+ 吗？)",
+      "summary": "Use 可以 to ask or grant permission (“may I…?”). To refuse permission politely, say 不可以 or 不能.",
+      "examples": [
+        {
+          "zh": "我可以坐这儿吗？",
+          "pinyin": "Wǒ kěyǐ zuò zhèr ma?",
+          "en": "May I sit here?"
+        },
+        {
+          "zh": "图书馆里不可以打电话。",
+          "pinyin": "Túshūguǎn lǐ bù kěyǐ dǎ diànhuà.",
+          "en": "You may not make phone calls in the library."
+        }
+      ]
+    },
+    {
+      "id": "l15-g3",
+      "title": "能 (néng) — physical / circumstantial ability",
+      "formula": "Subject + 能 / 不能 + Verb",
+      "summary": "Focuses on whether conditions or physical ability allow it (having time, being healthy, reaching a level).",
+      "examples": [
+        {
+          "zh": "明天我有时间，能去。",
+          "pinyin": "Míngtiān wǒ yǒu shíjiān, néng qù.",
+          "en": "I have time tomorrow, so I can go."
+        },
+        {
+          "zh": "今天太忙了，我不能去。",
+          "pinyin": "Jīntiān tài máng le, wǒ bù néng qù.",
+          "en": "I'm too busy today, so I can't go."
+        }
+      ]
+    },
+    {
+      "id": "l15-g4",
+      "title": "要 (1) — strong intention vs. 不想",
+      "formula": "Subject + 要 + Verb",
+      "summary": "Stronger than 想 (would like to); 要 means “am going to / intend to”. Note: 不要 means “don't!”",
+      "examples": [
+        {
+          "zh": "我周末要去打工。",
+          "pinyin": "Wǒ zhōumò yào qù dǎgōng.",
+          "en": "I'm going to work part-time this weekend."
+        },
+        {
+          "zh": "不要影响学习。",
+          "pinyin": "Búyào yǐngxiǎng xuéxí.",
+          "en": "Don't let it affect your studies."
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "我 + [Modal: 会 / 可以 / 能 / 要] + [Action]",
+    "slots": [
+      {
+        "id": "modal",
+        "label": "Modal verb",
+        "options": [
+          {
+            "zh": "会",
+            "pinyin": "huì",
+            "en": "know how to"
+          },
+          {
+            "zh": "可以",
+            "pinyin": "kěyǐ",
+            "en": "am allowed to"
+          },
+          {
+            "zh": "能",
+            "pinyin": "néng",
+            "en": "am able to"
+          },
+          {
+            "zh": "要",
+            "pinyin": "yào",
+            "en": "am going to"
+          }
+        ]
+      },
+      {
+        "id": "action",
+        "label": "Action",
+        "options": [
+          {
+            "zh": "说汉语",
+            "pinyin": "shuō Hànyǔ",
+            "en": "speak Chinese"
+          },
+          {
+            "zh": "周末去打工",
+            "pinyin": "zhōumò qù dǎgōng",
+            "en": "work part-time on weekends"
+          },
+          {
+            "zh": "安排好时间",
+            "pinyin": "ānpáihǎo shíjiān",
+            "en": "manage my time well"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我{modal}{action}。",
+    "pinyinTemplate": "Wǒ {modal} {action}.",
+    "enTemplate": "I {modal} {action}.",
+    "noteTitle": "Skill (会) · Permission (可以) · Condition (能)",
+    "noteBody": "Pick 会 for learned skills, 可以 for permission, 能 for circumstances/capacity, and 要 for firm plans."
+  },
+  "dialogue": [
+    {
+      "speaker": "Alex",
+      "chinese": "你觉得大学生可以打工吗？",
+      "pinyin": "Nǐ juéde dàxuéshēng kěyǐ dǎgōng ma?",
+      "english": "Do you think college students can work part-time?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我觉得可以。打工能增加经验，还能锻炼口语。",
+      "pinyin": "Wǒ juéde kěyǐ. Dǎgōng néng zēngjiā jīngyàn, hái néng duànliàn kǒuyǔ.",
+      "english": "I think so. Part-time work builds experience and trains spoken language.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Alex",
+      "chinese": "可是会不会影响学习？",
+      "pinyin": "Kěshì huì bu huì yǐngxiǎng xuéxí?",
+      "english": "But won't it affect studying?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "只要安排好时间，就不会影响学习。",
+      "pinyin": "Zhǐyào ānpáihǎo shíjiān, jiù bú huì yǐngxiǎng xuéxí.",
+      "english": "As long as you manage your time well, it won't affect studying.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Debating student jobs",
+      "setting": "Discussing weekend part-time jobs with Alex.",
+      "lines": [
+        {
+          "speaker": "Alex",
+          "chinese": "你觉得大学生可以打工吗？",
+          "pinyin": "Nǐ juéde dàxuéshēng kěyǐ dǎgōng ma?",
+          "english": "Do you think college students can work part-time?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我觉得可以。打工能增加经验，还能锻炼口语。",
+          "pinyin": "Wǒ juéde kěyǐ. Dǎgōng néng zēngjiā jīngyàn, hái néng duànliàn kǒuyǔ.",
+          "english": "I think so. Part-time work builds experience and trains spoken language.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Alex",
+          "chinese": "可是会不会影响学习？",
+          "pinyin": "Kěshì huì bu huì yǐngxiǎng xuéxí?",
+          "english": "But won't it affect studying?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "只要安排好时间，就不会影响学习。",
+          "pinyin": "Zhǐyào ānpáihǎo shíjiān, jiù bú huì yǐngxiǎng xuéxí.",
+          "english": "As long as you manage your time well, it won't affect studying.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Short Reading: Weekend Café Job",
+      "setting": "A Unit 3 capstone passage combining Lessons 11–15.",
+      "lines": [
+        {
+          "speaker": "Reading · Part 1",
+          "chinese": "我在学校旁边的咖啡馆找到了一份周末工作。",
+          "pinyin": "Wǒ zài xuéxiào pángbiān de kāfēiguǎn zhǎodào le yí fèn zhōumò gōngzuò.",
+          "english": "I found a weekend job at the café next to school."
+        },
+        {
+          "speaker": "Reading · Part 2",
+          "chinese": "我每个星期六上午从九点工作到下午一点。",
+          "pinyin": "Wǒ měi ge xīngqīliù shàngwǔ cóng jiǔ diǎn gōngzuò dào xiàwǔ yì diǎn.",
+          "english": "Every Saturday morning I work from 9 a.m. to 1 p.m."
+        },
+        {
+          "speaker": "Reading · Part 3",
+          "chinese": "现在我会用汉语点单，也能和客人聊天，爸爸妈妈都很支持我。",
+          "pinyin": "Xiànzài wǒ huì yòng Hànyǔ diǎndān, yě néng hé kèrén liáotiān, bàba māma dōu hěn zhīchí wǒ.",
+          "english": "Now I can take orders in Chinese and chat with guests, and my parents really support me."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "meaning": "know how to, can",
+      "focus": "Top 人 + bottom 云",
+      "strokeNote": "Wide 人 roof first, then 云 (two bars + 厶) underneath.",
+      "paths": [
+        "M100 28 Q68 74 28 102",
+        "M100 28 Q132 74 172 102",
+        "M66 86 L134 86",
+        "M44 118 L156 118",
+        "M94 118 L54 166 L146 158",
+        "M130 136 L160 172"
+      ]
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "meaning": "be able to, can",
+      "focus": "Left 厶+月, right 匕+匕",
+      "strokeNote": "Complete the left side (厶 over 月) first, then the two stacked 匕 on the right.",
+      "paths": [
+        "M62 28 L34 66 L86 60",
+        "M76 48 L92 70",
+        "M42 82 L42 170",
+        "M42 82 L82 82 L82 170 L68 158",
+        "M42 110 L82 110",
+        "M42 136 L82 136",
+        "M154 42 L116 62",
+        "M114 30 L114 82 Q114 94 146 94 L164 94 L164 76",
+        "M158 118 L116 140",
+        "M114 106 L114 158 Q114 170 148 170 L168 170 L168 148"
+      ]
+    },
+    {
+      "hanzi": "工",
+      "pinyin": "gōng",
+      "meaning": "work, craft",
+      "focus": "3-stroke symmetrical pillar",
+      "strokeNote": "Top horizontal, center vertical, wide bottom base.",
+      "paths": [
+        "M46 48 L154 48",
+        "M100 48 L100 156",
+        "M30 156 L170 156"
+      ]
+    },
+    {
+      "hanzi": "学",
+      "pinyin": "xué",
+      "meaning": "to study, learn",
+      "focus": "Three top dots + cover + 子",
+      "strokeNote": "Three dots on top, roof cover, then 子 underneath.",
+      "paths": [
+        "M54 28 L68 50",
+        "M94 24 L106 46",
+        "M148 26 L132 54",
+        "M38 62 L32 88",
+        "M38 62 L162 62 L150 86",
+        "M66 94 L132 94 L100 116",
+        "M100 116 Q108 148 98 174 L80 162",
+        "M36 134 L164 134"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l15-b1",
+      "prompt": "Say “I know how to speak Chinese.”",
+      "english": "I know how to speak Chinese.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "会",
+          "pinyin": "huì"
+        },
+        {
+          "zh": "说",
+          "pinyin": "shuō"
+        },
+        {
+          "zh": "汉语。",
+          "pinyin": "Hànyǔ."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Use 会 for learned skills like speaking a language."
+    },
+    {
+      "id": "l15-b2",
+      "prompt": "Ask “Are college students allowed to work part-time?”",
+      "english": "Are college students allowed to work part-time?",
+      "tokens": [
+        {
+          "zh": "大学生",
+          "pinyin": "dàxuéshēng"
+        },
+        {
+          "zh": "可以",
+          "pinyin": "kěyǐ"
+        },
+        {
+          "zh": "打工",
+          "pinyin": "dǎgōng"
+        },
+        {
+          "zh": "吗？",
+          "pinyin": "ma?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "可以 asks whether something is permitted."
+    },
+    {
+      "id": "l15-b3",
+      "prompt": "Say “I have time tomorrow, so I can go.”",
+      "english": "I have time tomorrow, so I can go.",
+      "tokens": [
+        {
+          "zh": "明天",
+          "pinyin": "míngtiān"
+        },
+        {
+          "zh": "我有时间，",
+          "pinyin": "wǒ yǒu shíjiān,"
+        },
+        {
+          "zh": "能去。",
+          "pinyin": "néng qù."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "能 expresses circumstantial ability (having time)."
+    },
+    {
+      "id": "l15-b4",
+      "prompt": "Say “Don't let it affect your studies.”",
+      "english": "Don't let it affect your studies.",
+      "tokens": [
+        {
+          "zh": "不要",
+          "pinyin": "búyào"
+        },
+        {
+          "zh": "影响",
+          "pinyin": "yǐngxiǎng"
+        },
+        {
+          "zh": "学习。",
+          "pinyin": "xuéxí."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "不要 + Verb means “Don't…”"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "祝你成功！",
+      "pinyin": "Zhù nǐ chénggōng!",
+      "english": "Wish you success!",
+      "context": "Encouraging friends"
+    },
+    {
+      "chinese": "加油！",
+      "pinyin": "Jiāyóu!",
+      "english": "You've got this! / Keep going!",
+      "context": "Cheering someone on"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l15-words",
+      "title": "Modal verbs & campus jobs",
+      "eyebrow": "1 · 17 chapter words",
+      "kind": "words",
+      "intro": "Flip each card to master 要, 可以, 能, 会, and work-study vocabulary."
+    },
+    {
+      "id": "l15-grammar",
+      "title": "Modal verbs grammar guide",
+      "eyebrow": "2 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Finally nail the difference between 会, 可以, 能, and 要."
+    },
+    {
+      "id": "l15-pattern",
+      "title": "Swap the modal verb",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "See how switching 会 / 可以 / 能 / 要 shifts the exact nuance."
+    },
+    {
+      "id": "l15-dialogue",
+      "title": "Debate & capstone reading",
+      "eyebrow": "4 · Conversation & text",
+      "kind": "dialogue",
+      "intro": "Practice the campus debate, then read Text 2 wrapping up Lessons 11–15."
+    },
+    {
+      "id": "l15-characters",
+      "title": "Can, able, work, and study",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Master four high-frequency HSK 1–2 characters with graded stroke quizzes."
+    },
+    {
+      "id": "l15-builder",
+      "title": "Assemble modal sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Choose the right modal verb and build four clean sentences."
+    },
+    {
+      "id": "l15-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l15-phrases",
+      "title": "Two cheering phrases",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Cheer on friends with 加油 and 祝你成功!"
+    },
+    {
+      "id": "l15-challenge",
+      "title": "Your Unit 3 capstone mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six checks wrapping up Unit 3—you're ready for HSK 1 Mock Exams!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "l15-q1",
+      "prompt": "Which modal verb best fits “I know how to cook Chinese food”?",
+      "options": [
+        {
+          "text": "会 (huì)",
+          "explanation": "Correct! Cooking is a learned skill, so use 会."
+        },
+        {
+          "text": "可以 (kěyǐ)",
+          "explanation": "可以 asks/grants permission rather than learned skill."
+        },
+        {
+          "text": "应该 (yīnggāi)",
+          "explanation": "应该 means “should”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-q2",
+      "prompt": "You want permission to sit down. Which question is most natural?",
+      "options": [
+        {
+          "text": "我可以坐这儿吗？",
+          "explanation": "Yes! 可以 is the standard modal for permission."
+        },
+        {
+          "text": "我会坐这儿吗？",
+          "explanation": "会 asks whether you know how to sit."
+        },
+        {
+          "text": "我影响坐这儿吗？",
+          "explanation": "影响 means “to affect”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-q3",
+      "prompt": "I have a fever today, so I can't go to class. Which fits best?",
+      "options": [
+        {
+          "text": "我今天不能去上课。",
+          "explanation": "Spot on! 不能 expresses circumstantial/physical inability."
+        },
+        {
+          "text": "我今天不会去上课。",
+          "explanation": "不能 fits physical circumstances better here."
+        },
+        {
+          "text": "我今天没应该去上课。",
+          "explanation": "不应该 (not 没应该) means “shouldn't”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-q4",
+      "prompt": "What does “不要影响学习” mean?",
+      "options": [
+        {
+          "text": "Don't let it affect your studies.",
+          "explanation": "Correct! 不要 + Verb = “Don't…”"
+        },
+        {
+          "text": "I want to study.",
+          "explanation": "That is 我想学习."
+        },
+        {
+          "text": "Studying is very convenient.",
+          "explanation": "Convenient is 方便."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-q5",
+      "prompt": "Which phrase literally means “add oil” and is used to cheer someone on (“You've got this!”)?",
+      "options": [
+        {
+          "text": "加油！",
+          "explanation": "Yes! 加油 (jiāyóu) is China's favorite cheering phrase."
+        },
+        {
+          "text": "慢走！",
+          "explanation": "慢走 is a farewell."
+        },
+        {
+          "text": "打折！",
+          "explanation": "打折 means discount."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-q6",
+      "prompt": "How do you say “Both my mom and dad support me”?",
+      "options": [
+        {
+          "text": "爸爸妈妈都支持我。",
+          "explanation": "Spot on! 都 (both) goes right before 支持."
+        },
+        {
+          "text": "爸爸妈妈支持都我。",
+          "explanation": "Place 都 before the verb 支持."
+        },
+        {
+          "text": "都爸爸妈妈支持我。",
+          "explanation": "Place 都 after the subject 爸爸妈妈."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l15-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Choose the modal verb for a learned skill: “She can speak three languages.”",
+      "sentenceBefore": "她",
+      "sentenceAfter": "说三种语言。",
+      "englishHint": "She can speak three languages.",
+      "options": [
+        {
+          "text": "会",
+          "explanation": "Correct! 会 (huì) expresses a learned skill like speaking a language or swimming."
+        },
+        {
+          "text": "应该",
+          "explanation": "应该 means “should”, not “know how to”."
+        },
+        {
+          "text": "支持",
+          "explanation": "支持 means “support”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Give advice: “College students should manage their time wisely.”",
+      "sentenceBefore": "大学生",
+      "sentenceAfter": "合理安排时间。",
+      "englishHint": "College students should manage their time wisely.",
+      "options": [
+        {
+          "text": "应该",
+          "explanation": "Spot on! 应该 means “should / ought to”."
+        },
+        {
+          "text": "已经",
+          "explanation": "已经 means “already”."
+        },
+        {
+          "text": "还是",
+          "explanation": "还是 means “or” in questions."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. What part-time job does the speaker do on weekends?",
+      "audioText": "我周末做英语家教，既能赚钱，又能锻炼自己。",
+      "englishHint": "I work as an English tutor on weekends — I can both earn money and challenge myself.",
+      "options": [
+        {
+          "text": "English tutoring (英语家教)",
+          "explanation": "Correct! 做英语家教 = work as an English tutor."
+        },
+        {
+          "text": "Selling fruit at the market",
+          "explanation": "Listen for 做英语家教."
+        },
+        {
+          "text": "Working at a bookstore",
+          "explanation": "They said 做英语家教 (English tutoring)."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. What is the speaker's parent worried about?",
+      "audioText": "爸爸妈妈支持我打工，可是担心会影响学习成绩。",
+      "englishHint": "Mom and dad support my working part-time, but worry it might affect my grades.",
+      "options": [
+        {
+          "text": "It might affect their grades",
+          "explanation": "Yes! 影响学习成绩 = affect academic grades."
+        },
+        {
+          "text": "The subway is too far",
+          "explanation": "Listen for 影响学习成绩."
+        },
+        {
+          "text": "They don't support part-time work at all",
+          "explanation": "They DO support it (支持), they just worry about grades."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks if college students can work part-time. Share a balanced opinion!",
+      "speakerLine": "你觉得大学生可以打工吗？",
+      "englishHint": "Do you think college students can work part-time?",
+      "options": [
+        {
+          "text": "可以，只要合理安排时间，不影响学习成绩就行。",
+          "explanation": "Thoughtful and natural! Uses 可以, 合理安排时间, and 影响学习成绩."
+        },
+        {
+          "text": "我会买一件毛衣。",
+          "explanation": "Answer their question about student part-time jobs."
+        },
+        {
+          "text": "图书馆在银行对面。",
+          "explanation": "Give your view on student jobs."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l15-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Ask politely if you may sit in an open seat at the café.",
+      "speakerLine": "你好，请问你需要什么？",
+      "englishHint": "Hello, how can I help you?",
+      "options": [
+        {
+          "text": "请问，我可以坐在这儿吗？",
+          "explanation": "Spot on! 可以 asks permission politely (“May I…?”)."
+        },
+        {
+          "text": "我会坐在这儿吗？",
+          "explanation": "Use 可以 (permission), not 会 (learned skill), to ask if you may sit somewhere."
+        },
+        {
+          "text": "我应该搬家吗？",
+          "explanation": "That asks “Should I move house?”."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,982 @@
+{
+  "slug": "lunch-on-campus",
+  "number": 11,
+  "unitNumber": 3,
+  "title": "Lunch on campus",
+  "chinese": "我在学校食堂吃饭",
+  "pinyin": "wǒ zài xuéxiào shítáng chīfàn",
+  "subtitle": "Say where actions happen, give ranges with 从…到…, and read phone numbers.",
+  "minutes": 20,
+  "color": "jade",
+  "defaultPinyin": true,
+  "goals": [
+    "Place 在 + location right before the verb",
+    "Express time and distance ranges with 从…到…",
+    "Combine Time + Place + Verb in natural Mandarin order"
+  ],
+  "words": [
+    {
+      "hanzi": "食堂",
+      "pinyin": "shítáng",
+      "pos": "n.",
+      "meaning": "canteen, dining hall",
+      "hint": "Campus cafeterias are always called 食堂.",
+      "example": {
+        "zh": "我在学校食堂吃饭。",
+        "pinyin": "Wǒ zài xuéxiào shítáng chīfàn.",
+        "en": "I eat at the school canteen."
+      }
+    },
+    {
+      "hanzi": "吃饭",
+      "pinyin": "chīfàn",
+      "pos": "v.",
+      "meaning": "to eat a meal",
+      "hint": "Literally “eat + rice/meal”.",
+      "example": {
+        "zh": "你中午在哪儿吃饭？",
+        "pinyin": "Nǐ zhōngwǔ zài nǎr chīfàn?",
+        "en": "Where do you eat lunch?"
+      }
+    },
+    {
+      "hanzi": "饭馆",
+      "pinyin": "fànguǎn",
+      "pos": "n.",
+      "meaning": "restaurant",
+      "hint": "饭 (meal) + 馆 (hall/shop).",
+      "example": {
+        "zh": "学校对面有一个饭馆。",
+        "pinyin": "Xuéxiào duìmiàn yǒu yí ge fànguǎn.",
+        "en": "There is a restaurant across from the school."
+      }
+    },
+    {
+      "hanzi": "宿舍",
+      "pinyin": "sùshè",
+      "pos": "n.",
+      "meaning": "dormitory",
+      "hint": "Both syllables are 4th tone.",
+      "example": {
+        "zh": "我晚上在宿舍复习。",
+        "pinyin": "Wǒ wǎnshang zài sùshè fùxí.",
+        "en": "I review in my dorm at night."
+      }
+    },
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "pos": "prep.",
+      "meaning": "from",
+      "hint": "Pairs with 到 (to): 从八点到十二点.",
+      "example": {
+        "zh": "从星期一到星期五我们都有课。",
+        "pinyin": "Cóng xīngqīyī dào xīngqīwǔ wǒmen dōu yǒu kè.",
+        "en": "From Monday to Friday we have classes."
+      }
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "pos": "prep./v.",
+      "meaning": "to, until, to arrive",
+      "hint": "Marks the end point of a range.",
+      "example": {
+        "zh": "从宿舍到食堂很近。",
+        "pinyin": "Cóng sùshè dào shítáng hěn jìn.",
+        "en": "It's very close from the dorm to the canteen."
+      }
+    },
+    {
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "pos": "n.",
+      "meaning": "telephone, phone call",
+      "hint": "打电话 = to make a phone call.",
+      "example": {
+        "zh": "你的电话号码是多少？",
+        "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+        "en": "What is your phone number?"
+      }
+    },
+    {
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "pos": "n.",
+      "meaning": "number (phone/room)",
+      "hint": "手机号码 = mobile number; 房间号码 = room number.",
+      "example": {
+        "zh": "请给我你的手机号码。",
+        "pinyin": "Qǐng gěi wǒ nǐ de shǒujī hàomǎ.",
+        "en": "Please give me your mobile number."
+      }
+    },
+    {
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "pos": "n.",
+      "meaning": "mobile phone",
+      "hint": "Literally “hand + machine”.",
+      "example": {
+        "zh": "我的手机在包里。",
+        "pinyin": "Wǒ de shǒujī zài bāo lǐ.",
+        "en": "My phone is in my bag."
+      }
+    },
+    {
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "pos": "n.",
+      "meaning": "steamed rice",
+      "hint": "一碗米饭 = a bowl of rice.",
+      "example": {
+        "zh": "我要一碗米饭。",
+        "pinyin": "Wǒ yào yì wǎn mǐfàn.",
+        "en": "I'd like a bowl of rice."
+      }
+    },
+    {
+      "hanzi": "面条",
+      "pinyin": "miàntiáo",
+      "pos": "n.",
+      "meaning": "noodles",
+      "hint": "Often paired with 吃: 吃面条.",
+      "example": {
+        "zh": "食堂的面条很好吃。",
+        "pinyin": "Shítáng de miàntiáo hěn hǎochī.",
+        "en": "The canteen's noodles are delicious."
+      }
+    },
+    {
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "pos": "n.",
+      "meaning": "steamed stuffed bun",
+      "hint": "Popular Chinese breakfast.",
+      "example": {
+        "zh": "我早饭吃两个包子。",
+        "pinyin": "Wǒ zǎofàn chī liǎng ge bāozi.",
+        "en": "I eat two steamed buns for breakfast."
+      }
+    },
+    {
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "pos": "n.",
+      "meaning": "dumplings",
+      "hint": "Classic campus cafeteria favorite; neutral tone on zi.",
+      "example": {
+        "zh": "食堂的饺子很好吃。",
+        "pinyin": "Shítáng de jiǎozi hěn hǎochī.",
+        "en": "The cafeteria's dumplings are delicious."
+      }
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "pos": "adj.",
+      "meaning": "delicious, tasty",
+      "hint": "好 + 吃 (good to eat).",
+      "example": {
+        "zh": "这个面条真好吃！",
+        "pinyin": "Zhège miàntiáo zhēn hǎochī!",
+        "en": "These noodles are really delicious!"
+      }
+    },
+    {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "pos": "n.",
+      "meaning": "classroom",
+      "hint": "教 (teach) + 室 (room).",
+      "example": {
+        "zh": "我们在教室学习汉语。",
+        "pinyin": "Wǒmen zài jiàoshì xuéxí Hànyǔ.",
+        "en": "We study Chinese in the classroom."
+      }
+    },
+    {
+      "hanzi": "走路",
+      "pinyin": "zǒulù",
+      "pos": "v.",
+      "meaning": "to walk, go on foot",
+      "hint": "从宿舍到食堂走路五分钟.",
+      "example": {
+        "zh": "从宿舍到教室走路只要五分钟。",
+        "pinyin": "Cóng sùshè dào jiàoshì zǒulù zhǐ yào wǔ fēnzhōng.",
+        "en": "Walking from the dorm to the classroom takes only 5 minutes."
+      }
+    },
+    {
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "pos": "v.",
+      "meaning": "to contact, stay in touch",
+      "hint": "Useful when exchanging phone numbers.",
+      "example": {
+        "zh": "我们手机联系吧！",
+        "pinyin": "Wǒmen shǒujī liánxì ba!",
+        "en": "Let's keep in touch by phone!"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l11-g1",
+      "title": "Location adverbial: 在 + Place + Verb",
+      "formula": "Subject + 在 + [Place] + Verb + (Object)",
+      "summary": "Unlike English (“I eat at the canteen”), Chinese puts the location right BEFORE the verb.",
+      "examples": [
+        {
+          "zh": "我在学校食堂吃饭。",
+          "pinyin": "Wǒ zài xuéxiào shítáng chīfàn.",
+          "en": "I eat at the school canteen."
+        },
+        {
+          "zh": "他在图书馆看书。",
+          "pinyin": "Tā zài túshūguǎn kànshū.",
+          "en": "He reads in the library."
+        }
+      ],
+      "watchOut": "Never put 在 + Place at the end: avoid 我吃饭在学校食堂."
+    },
+    {
+      "id": "l11-g2",
+      "title": "Order of Time & Place: Time comes FIRST",
+      "formula": "Subject + [Time] + [在 + Place] + Verb",
+      "summary": "When a sentence has both time and place, put time before place, and both before the verb.",
+      "examples": [
+        {
+          "zh": "我中午十二点在食堂吃饭。",
+          "pinyin": "Wǒ zhōngwǔ shí'èr diǎn zài shítáng chīfàn.",
+          "en": "I eat at the canteen at 12 noon."
+        },
+        {
+          "zh": "她晚上在宿舍学习汉语。",
+          "pinyin": "Tā wǎnshang zài sùshè xuéxí Hànyǔ.",
+          "en": "She studies Chinese in the dorm in the evening."
+        }
+      ]
+    },
+    {
+      "id": "l11-g3",
+      "title": "Ranges with 从…到… (from… to…)",
+      "formula": "从 + [Start Time/Place] + 到 + [End Time/Place]",
+      "summary": "Works identically for both time intervals and physical routes.",
+      "examples": [
+        {
+          "zh": "从八点到十二点我有课。",
+          "pinyin": "Cóng bā diǎn dào shí'èr diǎn wǒ yǒu kè.",
+          "en": "I have class from 8 to 12."
+        },
+        {
+          "zh": "从宿舍到教学楼很近。",
+          "pinyin": "Cóng sùshè dào jiàoxuélóu hěn jìn.",
+          "en": "It's very close from the dorm to the classroom building."
+        }
+      ]
+    },
+    {
+      "id": "l11-g4",
+      "title": "Reading phone & room numbers (1 = yāo)",
+      "formula": "Digit by digit, with 1 pronounced yāo (幺)",
+      "summary": "In phone numbers and room numbers, speakers pronounce 1 as yāo so it won't be confused with 7 (qī).",
+      "examples": [
+        {
+          "zh": "我的房间号是 312 (sān yāo èr)。",
+          "pinyin": "Wǒ de fángjiān hào shì sān yāo èr.",
+          "en": "My room number is 312."
+        },
+        {
+          "zh": "电话号码是多少？",
+          "pinyin": "Diànhuà hàomǎ shì duōshao?",
+          "en": "What is the phone number?"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "我 + [Time] + 在 + [Place] + [Activity]",
+    "slots": [
+      {
+        "id": "time",
+        "label": "Time",
+        "options": [
+          {
+            "zh": "上午",
+            "pinyin": "shàngwǔ",
+            "en": "in the morning"
+          },
+          {
+            "zh": "中午十二点",
+            "pinyin": "zhōngwǔ shí'èr diǎn",
+            "en": "at 12 noon"
+          },
+          {
+            "zh": "晚上",
+            "pinyin": "wǎnshang",
+            "en": "in the evening"
+          }
+        ]
+      },
+      {
+        "id": "place",
+        "label": "Place",
+        "options": [
+          {
+            "zh": "学校食堂",
+            "pinyin": "xuéxiào shítáng",
+            "en": "at the campus canteen"
+          },
+          {
+            "zh": "图书馆",
+            "pinyin": "túshūguǎn",
+            "en": "in the library"
+          },
+          {
+            "zh": "宿舍",
+            "pinyin": "sùshè",
+            "en": "in my dorm"
+          }
+        ]
+      },
+      {
+        "id": "action",
+        "label": "Activity",
+        "options": [
+          {
+            "zh": "吃饭",
+            "pinyin": "chīfàn",
+            "en": "eat a meal"
+          },
+          {
+            "zh": "学习汉语",
+            "pinyin": "xuéxí Hànyǔ",
+            "en": "study Chinese"
+          },
+          {
+            "zh": "看书",
+            "pinyin": "kànshū",
+            "en": "read"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我{time}在{place}{action}。",
+    "pinyinTemplate": "Wǒ {time} zài {place} {action}.",
+    "enTemplate": "I {action} {place} {time}.",
+    "noteTitle": "Subject → Time → Place → Verb",
+    "noteBody": "Lock this golden Mandarin word order into muscle memory—it works for almost every everyday sentence."
+  },
+  "dialogue": [
+    {
+      "speaker": "Ken",
+      "chinese": "你平时在哪儿吃午饭？",
+      "pinyin": "Nǐ píngshí zài nǎr chī wǔfàn?",
+      "english": "Where do you usually eat lunch?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我中午十二点在学校食堂吃饭。",
+      "pinyin": "Wǒ zhōngwǔ shí'èr diǎn zài xuéxiào shítáng chīfàn.",
+      "english": "I eat at the campus canteen at 12 noon.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Ken",
+      "chinese": "食堂的饭好吃吗？",
+      "pinyin": "Shítáng de fàn hǎochī ma?",
+      "english": "Is the canteen food tasty?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "很好吃，面条和包子都不错。",
+      "pinyin": "Hěn hǎochī, miàntiáo hé bāozi dōu búcuò.",
+      "english": "Very tasty—both the noodles and steamed buns are great.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Lunch at the canteen",
+      "setting": "Talking with Ken right after morning classes.",
+      "lines": [
+        {
+          "speaker": "Ken",
+          "chinese": "你平时在哪儿吃午饭？",
+          "pinyin": "Nǐ píngshí zài nǎr chī wǔfàn?",
+          "english": "Where do you usually eat lunch?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我中午十二点在学校食堂吃饭。",
+          "pinyin": "Wǒ zhōngwǔ shí'èr diǎn zài xuéxiào shítáng chīfàn.",
+          "english": "I eat at the campus canteen at 12 noon.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Ken",
+          "chinese": "食堂的饭好吃吗？",
+          "pinyin": "Shítáng de fàn hǎochī ma?",
+          "english": "Is the canteen food tasty?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "很好吃，面条和包子都不错。",
+          "pinyin": "Hěn hǎochī, miàntiáo hé bāozi dōu búcuò.",
+          "english": "Very tasty—both the noodles and steamed buns are great.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2 · Exchanging phone numbers",
+      "setting": "Saving each other's contact details before heading out.",
+      "lines": [
+        {
+          "speaker": "Ken",
+          "chinese": "你下午从几点到几点在图书馆？",
+          "pinyin": "Nǐ xiàwǔ cóng jǐ diǎn dào jǐ diǎn zài túshūguǎn?",
+          "english": "From what time to what time will you be in the library this afternoon?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "从两点到五点。我的手机号码是 138-0102。",
+          "pinyin": "Cóng liǎng diǎn dào wǔ diǎn. Wǒ de shǒujī hàomǎ shì yāo sān bā líng yāo líng èr.",
+          "english": "From 2 to 5. My phone number is 138-0102.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Ken",
+          "chinese": "谢谢，下午我给你打电话！",
+          "pinyin": "Xièxie, xiàwǔ wǒ gěi nǐ dǎ diànhuà!",
+          "english": "Thanks, I'll call you this afternoon!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "不用谢，下午见！",
+          "pinyin": "Búyòng xiè, xiàwǔ jiàn!",
+          "english": "You're welcome, see you this afternoon!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "meaning": "meal, cooked rice",
+      "focus": "Food radical (饣) + 反",
+      "strokeNote": "Write the left food radical (饣) first, then 反 on the right.",
+      "paths": [
+        "M56 32 Q42 66 26 90",
+        "M48 62 L84 62 L72 86",
+        "M54 78 L54 156 L82 134",
+        "M102 44 L164 44",
+        "M106 44 Q104 116 86 164",
+        "M108 82 L156 82 Q136 134 94 166",
+        "M110 98 Q134 138 170 168"
+      ]
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning": "to eat",
+      "focus": "Mouth radical (口) + 乞",
+      "strokeNote": "Small 口 on the left, then top-left flick, horizontal, and curve-hook on the right.",
+      "paths": [
+        "M32 62 L36 128",
+        "M32 62 L74 62 L68 122",
+        "M36 122 L68 122",
+        "M108 32 Q96 68 82 94",
+        "M100 62 L162 62",
+        "M96 96 L152 96 L108 148 Q106 166 146 166 L168 166 L168 140"
+      ]
+    },
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "meaning": "from, follow",
+      "focus": "Two 人 side by side",
+      "strokeNote": "Left person (人 with a short dot), then a taller 人 on the right.",
+      "paths": [
+        "M66 42 Q56 106 28 158",
+        "M58 96 L82 128",
+        "M130 34 Q118 108 84 166",
+        "M124 88 Q144 134 176 166"
+      ]
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "meaning": "to arrive, to",
+      "focus": "Left 至 + right knife radical (刂)",
+      "strokeNote": "Write 至 on the left, then the two vertical strokes of 刂 on the right.",
+      "paths": [
+        "M32 48 L112 48",
+        "M70 48 L44 88 L104 82",
+        "M92 68 L112 96",
+        "M36 120 L106 120",
+        "M72 92 L72 152",
+        "M30 158 L112 146",
+        "M134 52 L134 128",
+        "M160 32 L160 168 L142 154"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l11-b1",
+      "prompt": "Say “I eat at the school canteen.”",
+      "english": "I eat at the school canteen.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "在学校食堂",
+          "pinyin": "zài xuéxiào shítáng"
+        },
+        {
+          "zh": "吃饭。",
+          "pinyin": "chīfàn."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Place 在 + location right before the verb 吃饭."
+    },
+    {
+      "id": "l11-b2",
+      "prompt": "Say “I study Chinese in my dorm in the evening.”",
+      "english": "I study Chinese in my dorm in the evening.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "晚上",
+          "pinyin": "wǎnshang"
+        },
+        {
+          "zh": "在宿舍",
+          "pinyin": "zài sùshè"
+        },
+        {
+          "zh": "学习汉语。",
+          "pinyin": "xuéxí Hànyǔ."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Time (晚上) comes before Place (在宿舍), and both come before the verb."
+    },
+    {
+      "id": "l11-b3",
+      "prompt": "Say “We have class from 8 to 12.”",
+      "english": "We have class from 8 to 12.",
+      "tokens": [
+        {
+          "zh": "从八点",
+          "pinyin": "cóng bā diǎn"
+        },
+        {
+          "zh": "到十二点",
+          "pinyin": "dào shí'èr diǎn"
+        },
+        {
+          "zh": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "zh": "有课。",
+          "pinyin": "yǒu kè."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "从…到… forms a clean time range before the main clause."
+    },
+    {
+      "id": "l11-b4",
+      "prompt": "Ask “What is your phone number?”",
+      "english": "What is your phone number?",
+      "tokens": [
+        {
+          "zh": "你的",
+          "pinyin": "nǐ de"
+        },
+        {
+          "zh": "电话号码",
+          "pinyin": "diànhuà hàomǎ"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "多少？",
+          "pinyin": "duōshao?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Use 多少 (not 几) to ask for phone numbers."
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "你吃了吗？",
+      "pinyin": "Nǐ chī le ma?",
+      "english": "Have you eaten? (friendly greeting!)",
+      "context": "Classic Chinese greeting"
+    },
+    {
+      "chinese": "慢用！",
+      "pinyin": "Màn yòng!",
+      "english": "Enjoy your meal!",
+      "context": "At restaurants & cafeterias"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l11-words",
+      "title": "Campus dining & contact words",
+      "eyebrow": "1 · 17 chapter words",
+      "kind": "words",
+      "intro": "Tap cards to learn dining hall vocabulary, ranges, and phone terms."
+    },
+    {
+      "id": "l11-grammar",
+      "title": "Word-order grammar guide",
+      "eyebrow": "2 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Master 在 + place + verb, Time before Place, 从…到…, and phone numbers."
+    },
+    {
+      "id": "l11-pattern",
+      "title": "Build Time + Place sentences",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Combine when, where, and what you do in authentic Mandarin order."
+    },
+    {
+      "id": "l11-dialogue",
+      "title": "Two campus conversations",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Chat about campus food and swap phone numbers with two-speaker audio."
+    },
+    {
+      "id": "l11-characters",
+      "title": "Meal, eat, from, and arrive",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice the food radical (饣), mouth radical (口), and double-person 从."
+    },
+    {
+      "id": "l11-builder",
+      "title": "Assemble campus sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Lock Time → Place → Verb order into place."
+    },
+    {
+      "id": "l11-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l11-phrases",
+      "title": "Two mealtime expressions",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Hear the most famous food greeting in China."
+    },
+    {
+      "id": "l11-challenge",
+      "title": "Your campus mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick checks on word order, 从…到…, and reading numbers."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l11-q1",
+      "prompt": "Which sentence has natural Mandarin word order?",
+      "options": [
+        {
+          "text": "我吃饭在学校食堂。",
+          "explanation": "Place 在学校食堂 before the verb 吃饭."
+        },
+        {
+          "text": "我在学校食堂吃饭。",
+          "explanation": "Spot on! Subject + 在 + Place + Verb."
+        },
+        {
+          "text": "我学校食堂在吃饭。",
+          "explanation": "Keep 在 right before the place name."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l11-q2",
+      "prompt": "Put Time and Place in the right order: “He reads in the library in the afternoon.”",
+      "options": [
+        {
+          "text": "他在图书馆下午看书。",
+          "explanation": "Time (下午) comes before Place (在图书馆)."
+        },
+        {
+          "text": "他下午在图书馆看书。",
+          "explanation": "Yes! Subject + Time + Place + Verb."
+        },
+        {
+          "text": "他看书下午在图书馆。",
+          "explanation": "Time and Place both belong before 看书."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l11-q3",
+      "prompt": "How is the digit 1 usually pronounced in Chinese phone numbers?",
+      "options": [
+        {
+          "text": "yāo (幺)",
+          "explanation": "Correct! Using yāo avoids confusion with 7 (qī)."
+        },
+        {
+          "text": "liǎng (两)",
+          "explanation": "两 means 2, not 1."
+        },
+        {
+          "text": "líng (零)",
+          "explanation": "零 means 0."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l11-q4",
+      "prompt": "Fill in the blank: ___宿舍___食堂很近。",
+      "options": [
+        {
+          "text": "从 … 到 …",
+          "explanation": "Yes! 从宿舍到食堂 = from the dorm to the canteen."
+        },
+        {
+          "text": "在 … 的 …",
+          "explanation": "Use 从…到… for a route from A to B."
+        },
+        {
+          "text": "先 … 吗 …",
+          "explanation": "That does not express a spatial range."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l11-q5",
+      "prompt": "What does the left radical 饣 in 饭 (fàn) indicate?",
+      "options": [
+        {
+          "text": "Food or eating",
+          "explanation": "Correct! 饣 (食字旁) appears in 饭, 馆, 饿, and 饺子."
+        },
+        {
+          "text": "Water",
+          "explanation": "Water uses 氵."
+        },
+        {
+          "text": "Trees or wood",
+          "explanation": "Wood uses 木."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l11-q6",
+      "prompt": "A neighbor smiles and asks “你吃了吗？” What do they usually mean?",
+      "options": [
+        {
+          "text": "A warm everyday “How are you?”",
+          "explanation": "Yes! Asking “Have you eaten?” is a classic warm Chinese greeting."
+        },
+        {
+          "text": "Where is the canteen?",
+          "explanation": "That would be 食堂在哪儿？"
+        },
+        {
+          "text": "Please pay the bill.",
+          "explanation": "That would be 买单."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l11-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Put the location before the action: “I eat at the school cafeteria.”",
+      "sentenceBefore": "我",
+      "sentenceAfter": "学校食堂吃饭。",
+      "englishHint": "I eat at the campus cafeteria.",
+      "options": [
+        {
+          "text": "在",
+          "explanation": "Correct! Subject + 在 + Place + Verb is the golden Mandarin word order."
+        },
+        {
+          "text": "到",
+          "explanation": "到 means “to/arrive at”; use 在 for the location where an action happens."
+        },
+        {
+          "text": "从",
+          "explanation": "从 means “from”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l11-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the route: “From the dorm to the classroom takes five minutes.”",
+      "sentenceBefore": "从宿舍",
+      "sentenceAfter": "教室走路五分钟。",
+      "englishHint": "From the dorm to the classroom is a 5-minute walk.",
+      "options": [
+        {
+          "text": "到",
+          "explanation": "Spot on! 从 A 到 B = from A to B."
+        },
+        {
+          "text": "在",
+          "explanation": "从 always pairs with 到, not 在."
+        },
+        {
+          "text": "和",
+          "explanation": "和 means “and”, not “to”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l11-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. What does the speaker like eating at the cafeteria?",
+      "audioText": "我常在学校食堂吃面条和饺子，非常好吃。",
+      "englishHint": "I often eat noodles and dumplings at the campus cafeteria — super tasty.",
+      "options": [
+        {
+          "text": "Noodles and dumplings",
+          "explanation": "Correct! 面条 (noodles) and 饺子 (dumplings)."
+        },
+        {
+          "text": "Apples and bananas",
+          "explanation": "Listen for 面条 and 饺子."
+        },
+        {
+          "text": "Coffee and milk",
+          "explanation": "They are talking about 面条和饺子."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l11-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. When is the cafeteria open?",
+      "audioText": "学校食堂从上午十一点半到下午一点半开门。",
+      "englishHint": "The campus cafeteria is open from 11:30 AM to 1:30 PM.",
+      "options": [
+        {
+          "text": "11:30 AM to 1:30 PM",
+          "explanation": "Spot on! 从上午十一点半到下午一点半."
+        },
+        {
+          "text": "8:00 AM to 12:00 PM",
+          "explanation": "Listen again for 十一点半 and 一点半."
+        },
+        {
+          "text": "5:00 PM to 8:00 PM",
+          "explanation": "It opens from 11:30 AM to 1:30 PM."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l11-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "A classmate asks where you usually eat lunch. Pick the sentence with correct word order.",
+      "speakerLine": "你中午一般在哪儿吃饭？",
+      "englishHint": "Where do you usually eat lunch?",
+      "options": [
+        {
+          "text": "我中午一般在学校食堂吃饭。",
+          "explanation": "Perfect! Subject + Time + 在 + Place + Verb."
+        },
+        {
+          "text": "我吃饭在学校食堂中午。",
+          "explanation": "In Mandarin, time and place must come BEFORE the verb 吃饭."
+        },
+        {
+          "text": "从食堂到饭馆。",
+          "explanation": "That describes a route, not where you eat."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l11-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your new study partner asks for your phone number. Reply naturally.",
+      "speakerLine": "你的手机号码是多少？",
+      "englishHint": "What is your mobile phone number?",
+      "options": [
+        {
+          "text": "是一三八零零一三八零零零，我们手机联系吧！",
+          "explanation": "Great! Gives the digits and adds “let's stay in touch by phone!”."
+        },
+        {
+          "text": "我的手机在宿舍里。",
+          "explanation": "They asked for the number (号码), not where your phone is."
+        },
+        {
+          "text": "我吃米饭。",
+          "explanation": "Give your phone number instead!"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "slug": "put-it-on-the-table",
+  "number": 21,
+  "unitNumber": 5,
+  "title": "Put it on the table",
+  "chinese": "我把袋子放在桌子上了",
+  "pinyin": "wǒ bǎ dàizi fàng zài zhuōzi shàng le",
+  "subtitle": "Move objects with 把-sentences and compare things with 跟…一样 / 不一样.",
+  "minutes": 20,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Build core 把-sentences to show how an action moves or changes a specific object",
+    "Compare similarities and differences with 跟…一样 and 跟…不一样",
+    "Read Hanzi-first dialogues comfortably with Pinyin as an on-demand toggle"
+  ],
+  "words": [
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "pos": "prep.",
+      "meaning": "disposal marker (moves object before verb)",
+      "hint": "Subject + 把 + [Specific Object] + Verb + Result/Location.",
+      "example": { "zh": "我把袋子放在桌子上了。", "pinyin": "Wǒ bǎ dàizi fàng zài zhuōzi shàng le.", "en": "I put the bag on the table." }
+    },
+    {
+      "hanzi": "袋子",
+      "pinyin": "dàizi",
+      "pos": "n.",
+      "meaning": "bag, sack, pouch",
+      "hint": "购物袋 = shopping bag.",
+      "example": { "zh": "这个袋子里装着水果。", "pinyin": "Zhège dàizi lǐ zhuāngzhe shuǐguǒ.", "en": "This bag is filled with fruit." }
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "pos": "prep.",
+      "meaning": "with; compared with",
+      "hint": "A 跟 B 一样 = A is the same as B.",
+      "example": { "zh": "我的包跟你的差不多一样。", "pinyin": "Wǒ de bāo gēn nǐ de chàbuduō yíyàng.", "en": "My bag is almost the same as yours." }
+    },
+    {
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "pos": "adj.",
+      "meaning": "the same, alike",
+      "hint": "Add an adjective after 一样 to specify how: 跟他一样高 (as tall as him).",
+      "example": { "zh": "这两本书的颜色一样。", "pinyin": "Zhè liǎng běn shū de yánsè yíyàng.", "en": "These two books are the same color." }
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "pos": "v.",
+      "meaning": "to hold, take, carry in hand",
+      "hint": "拿错 = grab the wrong one!",
+      "example": { "zh": "对不起，我把你的袋子拿错了。", "pinyin": "Duìbuqǐ, wǒ bǎ nǐ de dàizi nácuò le.", "en": "Sorry, I grabbed your bag by mistake." }
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "pos": "adj.",
+      "meaning": "wrong, mistaken",
+      "hint": "Often used as a resultative complement: 拿错, 写错, 听错.",
+      "example": { "zh": "我把这个汉字写错了。", "pinyin": "Wǒ bǎ zhège Hànzì xiěcuò le.", "en": "I wrote this Chinese character wrong." }
+    },
+    {
+      "hanzi": "护照",
+      "pinyin": "hùzhào",
+      "pos": "n.",
+      "meaning": "passport",
+      "hint": "把护照放好 = keep your passport somewhere safe.",
+      "example": { "zh": "请把护照放在包里。", "pinyin": "Qǐng bǎ hùzhào fàng zài bāo lǐ.", "en": "Please put your passport inside your bag." }
+    },
+    {
+      "hanzi": "钱包",
+      "pinyin": "qiánbāo",
+      "pos": "n.",
+      "meaning": "wallet, purse",
+      "hint": "钱 (money) + 包 (bag).",
+      "example": { "zh": "我把钱包忘在宿舍了。", "pinyin": "Wǒ bǎ qiánbāo wàng zài sùshè le.", "en": "I left my wallet in the dorm." }
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "pos": "v.",
+      "meaning": "to forget",
+      "hint": "忘在 + place = accidentally leave behind at a place.",
+      "example": { "zh": "别把手机忘在教室里！", "pinyin": "Bié bǎ shǒujī wàng zài jiàoshì lǐ!", "en": "Don't leave your phone in the classroom!" }
+    },
+    {
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "pos": "v.",
+      "meaning": "to wash",
+      "hint": "洗干净 = wash clean.",
+      "example": { "zh": "我把水果洗干净了。", "pinyin": "Wǒ bǎ shuǐguǒ xǐ gānjìng le.", "en": "I washed the fruit clean." }
+    },
+    {
+      "hanzi": "收拾",
+      "pinyin": "shōushi",
+      "pos": "v.",
+      "meaning": "to tidy up, pack up",
+      "hint": "把房间收拾干净 = tidy the room clean.",
+      "example": { "zh": "他把桌子收拾得很干净。", "pinyin": "Tā bǎ zhuōzi shōushi de hěn gānjìng.", "en": "He tidied the desk up super cleanly." }
+    },
+    {
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "pos": "n.",
+      "meaning": "chair",
+      "hint": "Measure word is 把 (bǎ): 一把椅子!",
+      "example": { "zh": "大衣放在椅子上。", "pinyin": "Dàyī fàng zài yǐzi shàng.", "en": "The coat is placed on the chair." }
+    },
+    {
+      "hanzi": "书架",
+      "pinyin": "shūjià",
+      "pos": "n.",
+      "meaning": "bookshelf",
+      "hint": "书 (book) + 架 (rack/shelf).",
+      "example": { "zh": "请把词典放在书架上。", "pinyin": "Qǐng bǎ cídiǎn fàng zài shūjià shàng.", "en": "Please put the dictionary on the bookshelf." }
+    },
+    {
+      "hanzi": "词典",
+      "pinyin": "cídiǎn",
+      "pos": "n.",
+      "meaning": "dictionary",
+      "hint": "电子词典 = electronic dictionary.",
+      "example": { "zh": "这本词典跟我那本一样。", "pinyin": "Zhè běn cídiǎn gēn wǒ nà běn yíyàng.", "en": "This dictionary is the same as mine." }
+    },
+    {
+      "hanzi": "大小",
+      "pinyin": "dàxiǎo",
+      "pos": "n.",
+      "meaning": "size",
+      "hint": "大 (big) + 小 (small) together mean “size”.",
+      "example": { "zh": "这两个盒子大小一样。", "pinyin": "Zhè liǎng ge hézi dàxiǎo yíyàng.", "en": "These two boxes are the same size." }
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "pos": "adv.",
+      "meaning": "don't (imperative)",
+      "hint": "别忘了 = don't forget!",
+      "example": { "zh": "别把雨伞忘在地铁上。", "pinyin": "Bié bǎ yǔsǎn wàng zài dìtiě shàng.", "en": "Don't leave your umbrella on the subway." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g21-ba-basic",
+      "title": "把-sentences (1): moving or affecting a specific object",
+      "formula": "[Subject] + 把 + [Specific Object] + [Verb] + [Result / Location / 了]",
+      "summary": "Use 把 when you want to highlight what happens to a specific, known object — where it ends up (放在桌子上), how it changes (洗干净), or that it was finished (做完). A bare verb alone is never enough after 把.",
+      "examples": [
+        { "zh": "我把袋子放在桌子上了。", "pinyin": "Wǒ bǎ dàizi fàng zài zhuōzi shàng le.", "en": "I put the bag on the table." },
+        { "zh": "她把苹果洗干净了。", "pinyin": "Tā bǎ píngguǒ xǐ gānjìng le.", "en": "She washed the apples clean." },
+        { "zh": "请把窗户关上。", "pinyin": "Qǐng bǎ chuānghu guānshàng.", "en": "Please close the window." }
+      ],
+      "watchOut": "Negation (没 / 别) and modal verbs (想 / 可以) always go BEFORE 把: 别把护照忘了 (not *把护照别忘了)."
+    },
+    {
+      "id": "g21-gen-yiyang",
+      "title": "Comparing with 跟…一样 / 不一样",
+      "formula": "A + 跟 + B + 一样 / 不一样 + ([Adjective])",
+      "summary": "Compare two things directly with 跟…一样 (“the same as”) or 跟…不一样 (“different from”). Add an adjective at the end to say in what way they match.",
+      "examples": [
+        { "zh": "我的袋子跟你的颜色一样。", "pinyin": "Wǒ de dàizi gēn nǐ de yánsè yíyàng.", "en": "My bag is the same color as yours." },
+        { "zh": "这本词典跟那本不一样。", "pinyin": "Zhè běn cídiǎn gēn nà běn bù yíyàng.", "en": "This dictionary is different from that one." },
+        { "zh": "北京的冬天跟上海不一样冷。", "pinyin": "Běijīng de dōngtiān gēn Shànghǎi bù yíyàng lěng.", "en": "Beijing's winter is not the same level of cold as Shanghai's." }
+      ]
+    },
+    {
+      "id": "g21-bie",
+      "title": "Friendly reminders with 别 (bié)",
+      "formula": "别 + (把 + Object) + Verb + (了)",
+      "summary": "Use 别 (“don't”) for quick reminders and warnings. With 把, put 别 right before 把.",
+      "examples": [
+        { "zh": "别把手机忘在教室里！", "pinyin": "Bié bǎ shǒujī wàng zài jiàoshì lǐ!", "en": "Don't leave your phone in the classroom!" },
+        { "zh": "别拿错了，这个才是你的。", "pinyin": "Bié nácuò le, zhège cái shì nǐ de.", "en": "Don't grab the wrong one — this one is yours." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Subject] + 把 + [Object] + [Verb + Destination]",
+    "slots": [
+      {
+        "id": "subject",
+        "label": "Person",
+        "options": [
+          { "zh": "我", "pinyin": "Wǒ", "en": "I" },
+          { "zh": "请", "pinyin": "Qǐng", "en": "Please" }
+        ]
+      },
+      {
+        "id": "object",
+        "label": "Specific Object",
+        "options": [
+          { "zh": "袋子", "pinyin": "dàizi", "en": "the bag" },
+          { "zh": "护照", "pinyin": "hùzhào", "en": "the passport" },
+          { "zh": "词典", "pinyin": "cídiǎn", "en": "the dictionary" }
+        ]
+      },
+      {
+        "id": "result",
+        "label": "Action + Destination",
+        "options": [
+          { "zh": "放在桌子上了", "pinyin": "fàng zài zhuōzi shàng le", "en": "put on the table" },
+          { "zh": "放在书架上", "pinyin": "fàng zài shūjià shàng", "en": "place on the bookshelf" },
+          { "zh": "收在包里了", "pinyin": "shōu zài bāo lǐ le", "en": "tucked inside the bag" }
+        ]
+      }
+    ],
+    "zhTemplate": "{subject}把{object}{result}。",
+    "pinyinTemplate": "{subject} bǎ {object} {result}.",
+    "enTemplate": "{subject} {result} ({object}).",
+    "noteTitle": "Object moves in front of the verb",
+    "noteBody": "Whenever you move something to a specific spot, 把 + Object + 放在 + Place is the most natural Mandarin order."
+  },
+  "dialogue": [
+    {
+      "speaker": "Mei",
+      "chinese": "你看见我的购物袋了吗？",
+      "pinyin": "Nǐ kànjiàn wǒ de gòuwùdài le ma?",
+      "english": "Did you see my shopping bag?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我把袋子放在桌子上了。你的袋子是什么颜色的？",
+      "pinyin": "Wǒ bǎ dàizi fàng zài zhuōzi shàng le. Nǐ de dàizi shì shénme yánsè de?",
+      "english": "I put the bag on the table. What color is yours?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Mei",
+      "chinese": "白色的，跟你的那个大小一样，可是里面装的是词典。",
+      "pinyin": "Báisè de, gēn nǐ de nàge dàxiǎo yíyàng, kěshì lǐmian zhuāng de shì cídiǎn.",
+      "english": "White — the same size as yours, except mine has a dictionary inside."
+    },
+    {
+      "speaker": "You",
+      "chinese": "哈哈，差点儿拿错了！快把词典放在书架上吧。",
+      "pinyin": "Hāhā, chàdiǎnr nácuò le! Kuài bǎ cídiǎn fàng zài shūjià shàng ba.",
+      "english": "Haha, I almost grabbed the wrong one! Hurry and put the dictionary on the bookshelf.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Identical bags on the table",
+      "setting": "Unpacking after returning from the campus bookstore and supermarket.",
+      "lines": [
+        {
+          "speaker": "Mei",
+          "chinese": "你看见我的购物袋了吗？",
+          "pinyin": "Nǐ kànjiàn wǒ de gòuwùdài le ma?",
+          "english": "Did you see my shopping bag?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我把袋子放在桌子上了。你的袋子是什么颜色的？",
+          "pinyin": "Wǒ bǎ dàizi fàng zài zhuōzi shàng le. Nǐ de dàizi shì shénme yánsè de?",
+          "english": "I put the bag on the table. What color is yours?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mei",
+          "chinese": "白色的，跟你的那个大小一样，可是里面装的是词典。",
+          "pinyin": "Báisè de, gēn nǐ de nàge dàxiǎo yíyàng, kěshì lǐmian zhuāng de shì cídiǎn.",
+          "english": "White — the same size as yours, except mine has a dictionary inside."
+        },
+        {
+          "speaker": "You",
+          "chinese": "哈哈，差点儿拿错了！快把词典放在书架上吧。",
+          "pinyin": "Hāhā, chàdiǎnr nácuò le! Kuài bǎ cídiǎn fàng zài shūjià shàng ba.",
+          "english": "Haha, I almost grabbed the wrong one! Hurry and put the dictionary on the bookshelf.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Packing before a trip",
+      "setting": "Double-checking essentials in the dorm before leaving for the train station.",
+      "lines": [
+        {
+          "speaker": "Hao",
+          "chinese": "房间已经收拾好了吗？别把护照忘在宿舍里！",
+          "pinyin": "Fángjiān yǐjīng shōushi hǎo le ma? Bié bǎ hùzhào wàng zài sùshè lǐ!",
+          "english": "Is the room all tidied up? Don't leave your passport in the dorm!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "放心吧，我早就把护照和钱包放在包里了。",
+          "pinyin": "Fàngxīn ba, wǒ zǎojiù bǎ hùzhào hé qiánbāo fàng zài bāo lǐ le.",
+          "english": "Don't worry — I already put my passport and wallet inside my bag.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "真细心！我还把桌上的水果洗干净了，路上吃。",
+          "pinyin": "Zhēn xìxīn! Wǒ hái bǎ zhuō shàng de shuǐguǒ xǐ gānjìng le, lùshang chī.",
+          "english": "So thorough! I also washed the fruit on the table clean so we can eat it on the way."
+        },
+        {
+          "speaker": "You",
+          "chinese": "太好了！我们把灯关上就出发吧。",
+          "pinyin": "Tài hǎo le! Wǒmen bǎ dēng guānshàng jiù chūfā ba.",
+          "english": "Awesome! Let's turn off the lights and head out.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "meaning": "disposal marker; to grasp",
+      "focus": "Hand radical 扌 + 巴",
+      "strokeNote": "Write the 3-stroke hand radical 扌 on the left, then 巴 with its smooth curved hook.",
+      "paths": ["M32 66 L76 66", "M56 30 L56 168 L38 152", "M28 118 L78 96", "M94 46 L156 46 L150 96", "M124 46 L124 96", "M94 96 L150 96", "M94 46 L94 146 Q94 166 130 166 L168 166 L166 144"]
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "meaning": "with; to follow; heel",
+      "focus": "Foot radical ⻊ + 艮",
+      "strokeNote": "Write the foot radical ⻊ on the left first, then 艮 on the right.",
+      "paths": ["M32 46 L36 82", "M32 46 L72 46 L68 82", "M36 82 L68 82", "M52 82 L52 146", "M52 110 L74 110", "M34 106 L34 152", "M26 158 L78 136", "M96 42 L152 42 L148 96", "M96 68 L150 68", "M96 96 L148 96", "M96 42 L96 162 L124 146", "M158 106 L124 128", "M110 102 Q134 142 168 166"]
+    },
+    {
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "meaning": "to wash",
+      "focus": "Water radical 氵 + 先",
+      "strokeNote": "Write the three water drops 氵 on the left, then 先 on the right.",
+      "paths": ["M34 42 L50 56", "M28 84 L46 98", "M32 156 L50 120", "M84 44 Q78 70 68 90", "M78 68 L152 68", "M114 28 L114 104", "M64 104 L166 104", "M98 104 Q90 144 62 168", "M124 104 L124 152 Q124 166 146 166 L168 166 L166 148"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l21-ba-table",
+      "prompt": "Say “I put the bag on the table.”",
+      "english": "I put the bag on the table.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "把袋子", "pinyin": "bǎ dàizi" },
+        { "zh": "放在", "pinyin": "fàng zài" },
+        { "zh": "桌子上了。", "pinyin": "zhuōzi shàng le." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Subject + 把 + Object + 放在 + Location + 了."
+    },
+    {
+      "id": "l21-same-color",
+      "prompt": "Say “My bag is the same color as yours.”",
+      "english": "My bag is the same color as yours.",
+      "tokens": [
+        { "zh": "我的包", "pinyin": "wǒ de bāo" },
+        { "zh": "跟", "pinyin": "gēn" },
+        { "zh": "你的", "pinyin": "nǐ de" },
+        { "zh": "颜色一样。", "pinyin": "yánsè yíyàng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "A + 跟 + B + 一样."
+    },
+    {
+      "id": "l21-bie-forget",
+      "prompt": "Remind a friend: “Don't leave your passport in the dorm!”",
+      "english": "Don't leave your passport in the dorm!",
+      "tokens": [
+        { "zh": "别", "pinyin": "bié" },
+        { "zh": "把护照", "pinyin": "bǎ hùzhào" },
+        { "zh": "忘在", "pinyin": "wàng zài" },
+        { "zh": "宿舍里！", "pinyin": "sùshè lǐ!" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "别 always goes BEFORE 把!"
+    },
+    {
+      "id": "l21-wash-fruit",
+      "prompt": "Say “I washed the fruit clean.”",
+      "english": "I washed the fruit clean.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "把水果", "pinyin": "bǎ shuǐguǒ" },
+        { "zh": "洗干净", "pinyin": "xǐ gānjìng" },
+        { "zh": "了。", "pinyin": "le." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "把 + 水果 + 洗干净 (result complement) + 了."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l21-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Move the specific object in front of 放在 with 把.",
+      "sentenceBefore": "请",
+      "sentenceAfter": "词典放在书架上。",
+      "englishHint": "Please put the dictionary on the bookshelf.",
+      "options": [
+        { "text": "把", "explanation": "Correct! 请把词典放在书架上." },
+        { "text": "跟", "explanation": "跟 is for “with / compared with”, not moving objects." },
+        { "text": "离", "explanation": "离 measures distance." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Compare two bags: “This bag is the same size as mine.”",
+      "sentenceBefore": "这个袋子",
+      "sentenceAfter": "我那个大小一样。",
+      "englishHint": "This bag is the same size as mine.",
+      "options": [
+        { "text": "跟", "explanation": "Spot on! A + 跟 + B + 一样." },
+        { "text": "把", "explanation": "把 does not compare two things." },
+        { "text": "才", "explanation": "才 means “only / not until”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. Where did the speaker put the passport and wallet?",
+      "audioText": "我早就把护照和钱包放在包里了。",
+      "englishHint": "I already put my passport and wallet inside my bag.",
+      "options": [
+        { "text": "Inside their bag", "explanation": "Correct! 放在包里了 = put inside the bag." },
+        { "text": "On the bookshelf", "explanation": "Listen for 放在包里了." },
+        { "text": "In the classroom", "explanation": "They put them in their bag (包里)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. Why did they almost grab the wrong bag?",
+      "audioText": "你的白色袋子跟我那个大小一样，我差点儿拿错了！",
+      "englishHint": "Your white bag is the same size as mine — I almost grabbed the wrong one!",
+      "options": [
+        { "text": "It was the same size and color", "explanation": "Yes! 白色袋子跟我那个大小一样." },
+        { "text": "The lights were off", "explanation": "Listen for 大小一样 (same size)." },
+        { "text": "It was too heavy", "explanation": "They looked alike (大小一样)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks if you've already packed your passport. Reassure them!",
+      "speakerLine": "别把护照忘在宿舍里了！",
+      "englishHint": "Don't leave your passport in the dorm!",
+      "options": [
+        { "text": "放心吧，我已经把护照放在包里了。", "explanation": "Natural and reassuring! Uses 放心吧 + 把…放在…了." },
+        { "text": "我把护照没放。", "explanation": "Remember: negation goes BEFORE 把 (我没把…)." },
+        { "text": "护照跟词典一样。", "explanation": "Tell them where you put the passport!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks if your new dictionary is the same as theirs. Say it's different!",
+      "speakerLine": "你这本词典跟我那本一样吗？",
+      "englishHint": "Is your dictionary the same as mine?",
+      "options": [
+        { "text": "不一样，我这本小一点儿，方便带着。", "explanation": "Clear and natural! Uses 不一样 and explains why." },
+        { "text": "一样不一样。", "explanation": "Answer directly with 一样 or 不一样." },
+        { "text": "请把椅子洗干净。", "explanation": "Answer about the dictionary!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "放心吧！",
+      "pinyin": "Fàngxīn ba!",
+      "english": "Don't worry / Rest assured!",
+      "context": "Reassuring a friend"
+    },
+    {
+      "chinese": "差点儿拿错了！",
+      "pinyin": "Chàdiǎnr nácuò le!",
+      "english": "Almost grabbed the wrong one!",
+      "context": "Everyday close calls"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l21-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Welcome to Phase 3 (Hanzi-first)! Pinyin starts off by default — flip it on anytime at the top right."
+    },
+    {
+      "id": "l21-grammar",
+      "title": "把-sentences & 跟…一样",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Master how 把 moves a specific object before the verb and how 跟…一样 compares two items."
+    },
+    {
+      "id": "l21-pattern",
+      "title": "把-sentence builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Combine people, objects, and destinations to build natural 把-sentences."
+    },
+    {
+      "id": "l21-dialogue",
+      "title": "Bags & travel prep",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, tap any word to inspect it, and try Role-Play."
+    },
+    {
+      "id": "l21-characters",
+      "title": "Grasp, follow, and wash",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 把, 跟, and 洗."
+    },
+    {
+      "id": "l21-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Arrange four 把 and 跟…一样 sentences into natural order."
+    },
+    {
+      "id": "l21-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 把, 跟…一样, listening, and everyday replies."
+    },
+    {
+      "id": "l21-phrases",
+      "title": "Don't worry!",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two super natural everyday reactions."
+    },
+    {
+      "id": "l21-challenge",
+      "title": "Your 把-sentence mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 把-sentences and 跟…一样."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l21-q1",
+      "prompt": "Where does 别 (“don't”) belong in a 把-sentence?",
+      "options": [
+        { "text": "别把手机忘在教室里！", "explanation": "Correct! Negation (别 / 没) always goes BEFORE 把." },
+        { "text": "把手机别忘在教室里！", "explanation": "Put 别 before 把, never after." },
+        { "text": "把别手机忘在教室里！", "explanation": "Keep 把 and the object together after 别." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-q2",
+      "prompt": "Which sentence is a complete, grammatical 把-sentence?",
+      "options": [
+        { "text": "我把水果洗干净了。", "explanation": "Spot on! Has a clear result complement (干净) + 了." },
+        { "text": "我把水果洗。", "explanation": "A bare verb alone cannot end a 把-sentence — add a result or location!" },
+        { "text": "我洗把水果干净了。", "explanation": "Keep 把 + object BEFORE the verb." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-q3",
+      "prompt": "How do you say “This box is the same size as that one”?",
+      "options": [
+        { "text": "这个盒子跟那个大小一样。", "explanation": "Yes! A + 跟 + B + 一样." },
+        { "text": "这个盒子把那个大小一样。", "explanation": "Use 跟 (not 把) for comparisons." },
+        { "text": "这个盒子一样跟那个。", "explanation": "Put 一样 after B." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-q4",
+      "prompt": "What does 拿错了 mean?",
+      "options": [
+        { "text": "Grabbed the wrong one", "explanation": "Correct! 拿 (take) + 错 (wrong) + 了." },
+        { "text": "Washed clean", "explanation": "That is 洗干净了." },
+        { "text": "Put on the shelf", "explanation": "That is 放在书架上." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-q5",
+      "prompt": "What does 放心吧 mean?",
+      "options": [
+        { "text": "Don't worry / Rest assured!", "explanation": "Spot on! Literally “put down your heart”." },
+        { "text": "Put it on the table!", "explanation": "That is 放在桌子上." },
+        { "text": "I'm sorry!", "explanation": "That is 对不起." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l21-q6",
+      "prompt": "What does 大小 mean as a noun?",
+      "options": [
+        { "text": "Size", "explanation": "Correct! Opposites paired together often form an abstract noun (大小 = size, 多少 = quantity)." },
+        { "text": "Color", "explanation": "Color is 颜色." },
+        { "text": "Price", "explanation": "Price is 价格." }
+      ],
+      "answer": 0
+    }
+  ]
+}

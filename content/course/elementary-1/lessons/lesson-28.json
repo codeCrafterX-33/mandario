@@ -1,0 +1,610 @@
+{
+  "slug": "the-great-wall",
+  "number": 28,
+  "unitNumber": 6,
+  "title": "The Great Wall",
+  "chinese": "长城有八千八百五十多公里",
+  "pinyin": "Chángchéng yǒu bāqiān bābǎi wǔshí duō gōnglǐ",
+  "subtitle": "Talk about landmarks, large numbers with 多, learning through 通过, and surprises with 原来.",
+  "minutes": 20,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Read and speak thousands (千) and ten-thousands (万) with approximate 多",
+    "Explain how you achieved or learned something with 通过 (“through / by means of”)",
+    "Express sudden realization or original states with 原来 (“so it turns out / originally”)"
+  ],
+  "words": [
+    {
+      "hanzi": "长城",
+      "pinyin": "Chángchéng",
+      "pos": "n.",
+      "meaning": "the Great Wall",
+      "hint": "Literally “Long Wall”.",
+      "example": { "zh": "长城有八千八百五十多公里长。", "pinyin": "Chángchéng yǒu bāqiān bābǎi wǔshí duō gōnglǐ cháng.", "en": "The Great Wall is over 8,850 kilometers long." }
+    },
+    {
+      "hanzi": "公里",
+      "pinyin": "gōnglǐ",
+      "pos": "m.",
+      "meaning": "kilometer",
+      "hint": "1 公里 = 1 km (and 2 Chinese 里).",
+      "example": { "zh": "这里离长城有六十多公里。", "pinyin": "Zhèlǐ lí Chángchéng yǒu liùshí duō gōnglǐ.", "en": "It's over 60 kilometers from here to the Great Wall." }
+    },
+    {
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "pos": "num.",
+      "meaning": "thousand (1,000)",
+      "hint": "两千多 = over two thousand.",
+      "example": { "zh": "长城有两千多年的历史。", "pinyin": "Chángchéng yǒu liǎngqiān duō nián de lìshǐ.", "en": "The Great Wall has over 2,000 years of history." }
+    },
+    {
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "pos": "num.",
+      "meaning": "ten thousand (10,000)",
+      "hint": "Chinese groups big numbers by 4 digits: 10,000 = 一万, 20,000 = 两万.",
+      "example": { "zh": "这所大学有两万多名学生。", "pinyin": "Zhè suǒ dàxué yǒu liǎngwàn duō míng xuésheng.", "en": "This university has over 20,000 students." }
+    },
+    {
+      "hanzi": "通过",
+      "pinyin": "tōngguò",
+      "pos": "prep./v.",
+      "meaning": "through, by means of; to pass (an exam)",
+      "hint": "通过看纪录片 = through watching documentaries; 通过考试 = pass the exam!",
+      "example": { "zh": "通过这次旅行，我更了解中国历史了。", "pinyin": "Tōngguò zhè cì lǚxíng, wǒ gèng liǎojiě Zhōngguó lìshǐ le.", "en": "Through this trip, I understand Chinese history even better." }
+    },
+    {
+      "hanzi": "原来",
+      "pinyin": "yuánlái",
+      "pos": "adv./adj.",
+      "meaning": "so it turns out…; originally, formerly",
+      "hint": "Originally (原来我以为…) or “aha!” realization (原来这么长！).",
+      "example": { "zh": "原来长城有两千多年历史了！", "pinyin": "Yuánlái Chángchéng yǒu liǎngqiān duō nián lìshǐ le!", "en": "So it turns out the Great Wall is over 2,000 years old!" }
+    },
+    {
+      "hanzi": "历史",
+      "pinyin": "lìshǐ",
+      "pos": "n.",
+      "meaning": "history",
+      "hint": "历史悠久 = long, rich history.",
+      "example": { "zh": "我对中国历史非常感兴趣。", "pinyin": "Wǒ duì Zhōngguó lìshǐ fēicháng gǎn xìngqù.", "en": "I'm super interested in Chinese history." }
+    },
+    {
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "pos": "n.",
+      "meaning": "culture",
+      "hint": "中国文化 = Chinese culture.",
+      "example": { "zh": "我想多了解中国文化。", "pinyin": "Wǒ xiǎng duō liǎojiě Zhōngguó wénhuà.", "en": "I want to learn more about Chinese culture." }
+    },
+    {
+      "hanzi": "有名",
+      "pinyin": "yǒumíng",
+      "pos": "adj.",
+      "meaning": "famous, well-known",
+      "hint": "Literally “has a name”.",
+      "example": { "zh": "故宫和长城都非常有名。", "pinyin": "Gùgōng hé Chángchéng dōu fēicháng yǒumíng.", "en": "Both the Forbidden City and the Great Wall are super famous." }
+    },
+    {
+      "hanzi": "风景",
+      "pinyin": "fēngjǐng",
+      "pos": "n.",
+      "meaning": "scenery, landscape",
+      "hint": "山上的风景 = the mountain scenery.",
+      "example": { "zh": "秋天的长城风景特别美。", "pinyin": "Qiūtiān de Chángchéng fēngjǐng tèbié měi.", "en": "The Great Wall's scenery in autumn is especially beautiful." }
+    },
+    {
+      "hanzi": "导游",
+      "pinyin": "dǎoyóu",
+      "pos": "n.",
+      "meaning": "tour guide",
+      "hint": "导 (guide) + 游 (travel).",
+      "example": { "zh": "导游给我们介绍了很多历史故事。", "pinyin": "Dǎoyóu gěi wǒmen jièshào le hěn duō lìshǐ gùshi.", "en": "The tour guide told us lots of historical stories." }
+    },
+    {
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "pos": "v./n.",
+      "meaning": "to introduce, explain; introduction",
+      "hint": "自我介绍 = self-introduction.",
+      "example": { "zh": "通过导游的介绍，我们学到了很多。", "pinyin": "Tōngguò dǎoyóu de jièshào, wǒmen xuédào le hěn duō.", "en": "Through the guide's explanation, we learned a lot." }
+    },
+    {
+      "hanzi": "参观",
+      "pinyin": "cānguān",
+      "pos": "v.",
+      "meaning": "to visit (a museum, landmark, school)",
+      "hint": "Use 参观 for sights and institutions (never for visiting friends — use 看望 for people).",
+      "example": { "zh": "明天我们去参观国家博物馆。", "pinyin": "Míngtiān wǒmen qù cānguān Guójiā Bówùguǎn.", "en": "Tomorrow we're going to visit the National Museum." }
+    },
+    {
+      "hanzi": "博物馆",
+      "pinyin": "bówùguǎn",
+      "pos": "n.",
+      "meaning": "museum",
+      "hint": "博 (abundant) + 物 (objects) + 馆 (hall).",
+      "example": { "zh": "这个博物馆里有很多古老的文物。", "pinyin": "Zhège bówùguǎn lǐ yǒu hěn duō gǔlǎo de wénwù.", "en": "This museum has many ancient artifacts." }
+    },
+    {
+      "hanzi": "壮观",
+      "pinyin": "zhuàngguān",
+      "pos": "adj.",
+      "meaning": "magnificent, grand, breathtaking",
+      "hint": "Perfect adjective for the Great Wall or mountain vistas.",
+      "example": { "zh": "站在长城上看山，真是太壮观了！", "pinyin": "Zhàn zài Chángchéng shàng kàn shān, zhēn shì tài zhuàngguān le!", "en": "Standing on the Great Wall looking at the mountains is truly breathtaking!" }
+    },
+    {
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "pos": "n.",
+      "meaning": "the world",
+      "hint": "世界有名 = world-famous.",
+      "example": { "zh": "长城是世界有名的名胜古迹。", "pinyin": "Chángchéng shì shìjiè yǒumíng de míngshèng gǔjì.", "en": "The Great Wall is a world-famous historic landmark." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g28-duo-approx",
+      "title": "Approximate “more than” with 多 (duō)",
+      "formula": "Round # (10, 20, 100, 1000): [#] + 多 + [MW]  ·  Single digit (1–9): [#] + [MW] + 多",
+      "summary": "Where 多 sits depends on the number! After a round number ending in zero (二十, 一百, 八千八百五十), put 多 BEFORE the measure word (五十多公里 = 50+ km). After 1–9, put 多 AFTER the measure word (三个多小时 = 3+ hours).",
+      "examples": [
+        { "zh": "长城有八千八百五十多公里。", "pinyin": "Chángchéng yǒu bāqiān bābǎi wǔshí duō gōnglǐ.", "en": "The Great Wall is over 8,850 kilometers." },
+        { "zh": "我们在长城上爬了三个多小时。", "pinyin": "Wǒmen zài Chángchéng shàng pá le sān ge duō xiǎoshí.", "en": "We climbed on the Great Wall for over three hours." }
+      ]
+    },
+    {
+      "id": "g28-tongguo",
+      "title": "“Through / by means of” with 通过 (tōngguò)",
+      "formula": "通过 + [Method / Experience]，[Subject] + [Result]",
+      "summary": "通过 introduces the channel, experience, or effort that led to a result. As a verb, 通过 also means “to pass (an exam or proposal)”.",
+      "examples": [
+        { "zh": "通过这次参观，我更了解中国文化了。", "pinyin": "Tōngguò zhè cì cānguān, wǒ gèng liǎojiě Zhōngguó wénhuà le.", "en": "Through this visit, I understand Chinese culture even better." },
+        { "zh": "他顺利通过了HSK考试。", "pinyin": "Tā shùnlì tōngguò le HSK kǎoshì.", "en": "He smoothly passed the HSK exam." }
+      ]
+    },
+    {
+      "id": "g28-yuanlai",
+      "title": "Two meanings of 原来 (yuánlái)",
+      "formula": "1) “So it turns out…” (discovery)  ·  2) “Originally / formerly” (past state)",
+      "summary": "At the start of a reaction, 原来 marks a delightful discovery (“Oh, so it turns out…”). Before a past statement, it describes how things originally were before changing.",
+      "examples": [
+        { "zh": "原来长城有两千多年的历史！", "pinyin": "Yuánlái Chángchéng yǒu liǎngqiān duō nián de lìshǐ!", "en": "So it turns out the Great Wall has over 2,000 years of history!" },
+        { "zh": "他原来住在上海，现在搬到北京了。", "pinyin": "Tā yuánlái zhù zài Shànghǎi, xiànzài bān dào Běijīng le.", "en": "He originally lived in Shanghai; now he has moved to Beijing." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "通过 + [Channel]，我 + [Outcome]",
+    "slots": [
+      {
+        "id": "channel",
+        "label": "Through…",
+        "options": [
+          { "zh": "导游的介绍", "pinyin": "dǎoyóu de jièshào", "en": "the guide's explanation" },
+          { "zh": "参观博物馆", "pinyin": "cānguān bówùguǎn", "en": "visiting the museum" },
+          { "zh": "每天练习", "pinyin": "měitiān liànxí", "en": "daily practice" }
+        ]
+      },
+      {
+        "id": "outcome",
+        "label": "Outcome",
+        "options": [
+          { "zh": "了解了很多历史故事", "pinyin": "liǎojiě le hěn duō lìshǐ gùshi", "en": "learned many historical stories" },
+          { "zh": "爱上了中国文化", "pinyin": "àishàng le Zhōngguó wénhuà", "en": "fell in love with Chinese culture" },
+          { "zh": "顺利通过了考试", "pinyin": "shùnlì tōngguò le kǎoshì", "en": "smoothly passed the exam" }
+        ]
+      }
+    ],
+    "zhTemplate": "通过{channel}，我{outcome}。",
+    "pinyinTemplate": "Tōngguò {channel}, wǒ {outcome}.",
+    "enTemplate": "Through {channel}, I {outcome}.",
+    "noteTitle": "通过 highlights the bridge to success",
+    "noteBody": "Put 通过 + noun/verb phrase first to set up how you reached the outcome."
+  },
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "站在长城上看四周的山，真是太壮观了！长城到底有多长？",
+      "pinyin": "Zhàn zài Chángchéng shàng kàn sìzhōu de shān, zhēn shì tài zhuàngguān le! Chángchéng dàodǐ yǒu duō cháng?",
+      "english": "Standing on the Great Wall looking at the surrounding mountains is truly breathtaking! How long is the Great Wall anyway?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Guide",
+      "chinese": "明长城就有八千八百五十多公里，整个长城有两千多年的历史。",
+      "pinyin": "Míng Chángchéng jiù yǒu bāqiān bābǎi wǔshí duō gōnglǐ, zhěnggè Chángchéng yǒu liǎngqiān duō nián de lìshǐ.",
+      "english": "The Ming Great Wall alone is over 8,850 kilometers, and the entire Wall has over 2,000 years of history."
+    },
+    {
+      "speaker": "You",
+      "chinese": "哇，原来这么长！我原来以为只有几百公里呢。",
+      "pinyin": "Wā, yuánlái zhème cháng! Wǒ yuánlái yǐwéi zhǐ yǒu jǐ bǎi gōnglǐ ne.",
+      "english": "Wow, so it turns out it's that long! I originally thought it was only a few hundred kilometers.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Guide",
+      "chinese": "哈哈，通过亲眼来看一看，大家都会更喜欢中国历史和文化！",
+      "pinyin": "Hāhā, tōngguò qīnyǎn lái kàn yí kàn, dàjiā dōu huì gèng xǐhuan Zhōngguó lìshǐ hé wénhuà!",
+      "english": "Haha, through seeing it with your own eyes, everyone comes to love Chinese history and culture even more!"
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Climbing the Great Wall",
+      "setting": "Catching your breath at a watchtower along the Great Wall.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "站在长城上看四周的山，真是太壮观了！长城到底有多长？",
+          "pinyin": "Zhàn zài Chángchéng shàng kàn sìzhōu de shān, zhēn shì tài zhuàngguān le! Chángchéng dàodǐ yǒu duō cháng?",
+          "english": "Standing on the Great Wall looking at the surrounding mountains is truly breathtaking! How long is the Great Wall anyway?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Guide",
+          "chinese": "明长城就有八千八百五十多公里，整个长城有两千多年的历史。",
+          "pinyin": "Míng Chángchéng jiù yǒu bāqiān bābǎi wǔshí duō gōnglǐ, zhěnggè Chángchéng yǒu liǎngqiān duō nián de lìshǐ.",
+          "english": "The Ming Great Wall alone is over 8,850 kilometers, and the entire Wall has over 2,000 years of history."
+        },
+        {
+          "speaker": "You",
+          "chinese": "哇，原来这么长！我原来以为只有几百公里呢。",
+          "pinyin": "Wā, yuánlái zhème cháng! Wǒ yuánlái yǐwéi zhǐ yǒu jǐ bǎi gōnglǐ ne.",
+          "english": "Wow, so it turns out it's that long! I originally thought it was only a few hundred kilometers.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Guide",
+          "chinese": "哈哈，通过亲眼来看一看，大家都会更喜欢中国历史和文化！",
+          "pinyin": "Hāhā, tōngguò qīnyǎn lái kàn yí kàn, dàjiā dōu huì gèng xǐhuan Zhōngguó lìshǐ hé wénhuà!",
+          "english": "Haha, through seeing it with your own eyes, everyone comes to love Chinese history and culture even more!"
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · At the National Museum",
+      "setting": "Talking with Mei after a three-hour museum visit.",
+      "lines": [
+        {
+          "speaker": "Mei",
+          "chinese": "我们今天在博物馆参观了三个多小时，累不累？",
+          "pinyin": "Wǒmen jīntiān zài bówùguǎn cānguān le sān ge duō xiǎoshí, lèi bu lèi?",
+          "english": "We toured the museum for over three hours today — are you tired?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "一点儿也不累！通过导游的介绍，我学到了好多历史知识。",
+          "pinyin": "Yìdiǎnr yě bú lèi! Tōngguò dǎoyóu de jièshào, wǒ xuédào le hǎo duō lìshǐ zhīshi.",
+          "english": "Not tired at all! Through the guide's explanation, I learned so much history.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mei",
+          "chinese": "听说这个博物馆有超过一百万件藏品，一天根本看不完。",
+          "pinyin": "Tīngshuō zhège bówùguǎn yǒu chāoguò yìbǎiwàn jiàn cángpǐn, yì tiān gēnběn kànbuwán.",
+          "english": "I heard this museum has over a million items — you can't possibly see it all in one day."
+        },
+        {
+          "speaker": "You",
+          "chinese": "下次我们再来！中国有句老话：“不到长城非好汉”，下周去爬长城吧！",
+          "pinyin": "Xià cì wǒmen zài lái! Zhōngguó yǒu jù lǎohuà: “Bú dào Chángchéng fēi hǎohàn”, xià zhōu qù pá Chángchéng ba!",
+          "english": "Let's come again next time! There's a Chinese saying: 'He who hasn't climbed the Great Wall isn't a true hero' — let's climb the Great Wall next week!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "长",
+      "pinyin": "cháng / zhǎng",
+      "meaning": "long (cháng); to grow (zhǎng)",
+      "focus": "4 sweeping strokes",
+      "strokeNote": "Top diagonal flick, wide horizontal, straight vertical with hook, then the long right sweep.",
+      "paths": ["M136 32 Q104 60 66 78", "M32 94 L168 94", "M70 30 L70 162 L106 144", "M84 94 Q122 138 168 166"]
+    },
+    {
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "meaning": "thousand",
+      "focus": "3 clean balanced strokes",
+      "strokeNote": "Short flat flick at top, wide horizontal bar, then a straight vertical stroke right down the middle.",
+      "paths": ["M142 32 Q104 46 58 54", "M30 96 L170 96", "M100 48 L100 172"]
+    },
+    {
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "meaning": "ten thousand",
+      "focus": "3 strokes: horizontal, hook, left sweep",
+      "strokeNote": "Top horizontal first, then the angled hook on the right, and finish with the sweeping left leg.",
+      "paths": ["M32 48 L168 48", "M96 90 L152 90 Q146 154 126 168 L104 152", "M96 48 Q90 124 38 168"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l28-great-wall-len",
+      "prompt": "Say “The Great Wall is over 8,850 kilometers long.”",
+      "english": "The Great Wall is over 8,850 kilometers long.",
+      "tokens": [
+        { "zh": "长城", "pinyin": "Chángchéng" },
+        { "zh": "有", "pinyin": "yǒu" },
+        { "zh": "八千八百五十多", "pinyin": "bāqiān bābǎi wǔshí duō" },
+        { "zh": "公里。", "pinyin": "gōnglǐ." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Round number (八千八百五十) + 多 + measure word (公里)."
+    },
+    {
+      "id": "l28-three-plus-hours",
+      "prompt": "Say “We toured the museum for over three hours.”",
+      "english": "We toured the museum for over three hours.",
+      "tokens": [
+        { "zh": "我们在博物馆", "pinyin": "wǒmen zài bówùguǎn" },
+        { "zh": "参观了", "pinyin": "cānguān le" },
+        { "zh": "三个多", "pinyin": "sān ge duō" },
+        { "zh": "小时。", "pinyin": "xiǎoshí." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "After a single digit (三), put 多 AFTER the measure word 个: 三个多小时."
+    },
+    {
+      "id": "l28-tongguo-trip",
+      "prompt": "Say “Through this trip, I understand Chinese culture better.”",
+      "english": "Through this trip, I understand Chinese culture better.",
+      "tokens": [
+        { "zh": "通过", "pinyin": "tōngguò" },
+        { "zh": "这次旅行，", "pinyin": "zhè cì lǚxíng," },
+        { "zh": "我更了解", "pinyin": "wǒ gèng liǎojiě" },
+        { "zh": "中国文化了。", "pinyin": "Zhōngguó wénhuà le." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "通过 + experience sets up the outcome."
+    },
+    {
+      "id": "l28-yuanlai",
+      "prompt": "Express discovery: “So it turns out the Great Wall is over 2,000 years old!”",
+      "english": "So it turns out the Great Wall has over 2,000 years of history!",
+      "tokens": [
+        { "zh": "原来", "pinyin": "yuánlái" },
+        { "zh": "长城有", "pinyin": "Chángchéng yǒu" },
+        { "zh": "两千多年", "pinyin": "liǎngqiān duō nián" },
+        { "zh": "历史！", "pinyin": "lìshǐ!" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "原来 at the beginning expresses an “aha!” discovery."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l28-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Choose the right placement of 多 for “over three hours” (single digit 3).",
+      "sentenceBefore": "我们爬了",
+      "sentenceAfter": "小时长城。",
+      "englishHint": "We climbed the Great Wall for over three hours.",
+      "options": [
+        { "text": "三个多", "explanation": "Correct! Single digit (1–9) + Measure Word + 多: 三个多小时." },
+        { "text": "三多个", "explanation": "Put 多 AFTER 个 for single digits 1–9!" },
+        { "text": "多三个", "explanation": "多 never goes before the number." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Explain how you learned: “Through the guide's explanation, I learned a lot.”",
+      "sentenceBefore": "",
+      "sentenceAfter": "导游的介绍，我学到了很多。",
+      "englishHint": "Through the guide's explanation, I learned a lot.",
+      "options": [
+        { "text": "通过", "explanation": "Spot on! 通过 means “through / by means of”." },
+        { "text": "正在", "explanation": "正在 means “in the middle of”." },
+        { "text": "一边", "explanation": "一边 is for simultaneous actions." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. How many students does this university have?",
+      "audioText": "这所大学有两万多名学生，非常有名。",
+      "englishHint": "This university has over 20,000 students and is super famous.",
+      "options": [
+        { "text": "Over 20,000 students", "explanation": "Correct! 两万多 = over 20,000 (1 万 = 10,000)." },
+        { "text": "Over 2,000 students", "explanation": "2,000 is 两千; here it is 两万 (20,000)!" },
+        { "text": "Over 200 students", "explanation": "200 is 两百; 两万 is 20,000." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. Where did he originally live?",
+      "audioText": "他原来住在上海，后来通过工作调动搬到北京了。",
+      "englishHint": "He originally lived in Shanghai, and later moved to Beijing through a job transfer.",
+      "options": [
+        { "text": "Shanghai", "explanation": "Yes! 原来住在上海 = originally lived in Shanghai." },
+        { "text": "Beijing", "explanation": "He moved to Beijing later; originally he lived in Shanghai." },
+        { "text": "Yunnan", "explanation": "Listen for 原来住在上海." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "The guide tells you the Great Wall is over 2,000 years old. Express amazed discovery with 原来!",
+      "speakerLine": "整个长城有两千多年的历史了。",
+      "englishHint": "The entire Great Wall has over 2,000 years of history.",
+      "options": [
+        { "text": "哇，原来历史这么悠久，真是太壮观了！", "explanation": "Natural and expressive! Uses 原来 + 壮观." },
+        { "text": "我正在长城呢。", "explanation": "React to the surprising fact with 原来!" },
+        { "text": "算了吧。", "explanation": "Show your amazement instead!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks if you passed the HSK exam. Give the great news with 通过!",
+      "speakerLine": "你上次的HSK考试成绩出来了吗？",
+      "englishHint": "Did your HSK exam score from last time come out?",
+      "options": [
+        { "text": "出来了，我顺利通过了！", "explanation": "Awesome! 顺利通过了 = smoothly passed!" },
+        { "text": "我参观了考试。", "explanation": "参观 is for museums and landmarks, not exams!" },
+        { "text": "考试有两万公里。", "explanation": "Tell them you passed with 通过!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "不到长城非好汉！",
+      "pinyin": "Bú dào Chángchéng fēi hǎohàn!",
+      "english": "He who hasn't climbed the Great Wall isn't a true hero!",
+      "context": "Famous Chinese proverb"
+    },
+    {
+      "chinese": "太壮观了！",
+      "pinyin": "Tài zhuàngguān le!",
+      "english": "So breathtaking / magnificent!",
+      "context": "Sightseeing & landmarks"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l28-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Master all 16 words for landmarks, big numbers (千 / 万), history, and culture."
+    },
+    {
+      "id": "l28-grammar",
+      "title": "通过, approximate 多 & 原来",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Learn the exact placement rule for 多, how 通过 works, and the two meanings of 原来."
+    },
+    {
+      "id": "l28-pattern",
+      "title": "通过 achievement builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Connect experiences and methods to results using 通过."
+    },
+    {
+      "id": "l28-dialogue",
+      "title": "Great Wall & National Museum",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, inspect words, and try Role-Play."
+    },
+    {
+      "id": "l28-characters",
+      "title": "Long, thousand, and ten thousand",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 长, 千, and 万."
+    },
+    {
+      "id": "l28-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four landmark, 多, 通过, and 原来 sentences."
+    },
+    {
+      "id": "l28-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 多 placement, 万, 通过, and listening."
+    },
+    {
+      "id": "l28-phrases",
+      "title": "Great Wall proverb",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "One of China's most famous proverbs plus a sightseeing exclamation."
+    },
+    {
+      "id": "l28-challenge",
+      "title": "Your landmark mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 千/万, 多, 通过, and 原来."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l28-q1",
+      "prompt": "How much is 三万 (sān wàn)?",
+      "options": [
+        { "text": "30,000", "explanation": "Correct! 1 万 = 10,000, so 三万 = 30,000." },
+        { "text": "3,000", "explanation": "3,000 is 三千." },
+        { "text": "300,000", "explanation": "300,000 is 三十万." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-q2",
+      "prompt": "Which phrase correctly says “over 50 kilometers” (round number)?",
+      "options": [
+        { "text": "五十多公里", "explanation": "Spot on! Round number + 多 + measure word." },
+        { "text": "五十公里多", "explanation": "For round numbers ending in 0, put 多 BEFORE the measure word." },
+        { "text": "多五十公里", "explanation": "多 never goes before the number." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-q3",
+      "prompt": "Which phrase correctly says “over 2 hours” (single digit 2)?",
+      "options": [
+        { "text": "两个多小时", "explanation": "Correct! Single digit + Measure Word + 多." },
+        { "text": "两多个小时", "explanation": "For 1–9, put 多 AFTER the measure word 个." },
+        { "text": "二个多小时", "explanation": "Always use 两 before 个." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-q4",
+      "prompt": "What does 通过考试 mean?",
+      "options": [
+        { "text": "To pass an exam", "explanation": "Yes! As a verb, 通过 means “to pass”." },
+        { "text": "To cancel an exam", "explanation": "通过 means pass / get through." },
+        { "text": "To visit a museum", "explanation": "That is 参观博物馆." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-q5",
+      "prompt": "What does 原来 mean in “他原来住在上海，现在住在北京”?",
+      "options": [
+        { "text": "Originally / formerly", "explanation": "Spot on! Describes a past state before a change." },
+        { "text": "In order to", "explanation": "That is 为了." },
+        { "text": "Almost", "explanation": "That is 差不多." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l28-q6",
+      "prompt": "Which verb is best for visiting a museum or famous landmark?",
+      "options": [
+        { "text": "参观 (cānguān)", "explanation": "Correct! 参观博物馆 = visit a museum." },
+        { "text": "见面 (jiànmiàn)", "explanation": "见面 is for meeting people." },
+        { "text": "接 (jiē)", "explanation": "接 is for answering calls or picking up people." }
+      ],
+      "answer": 0
+    }
+  ]
+}

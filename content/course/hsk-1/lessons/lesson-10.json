@@ -1,0 +1,610 @@
+{
+  "trackId": "hsk-1",
+  "slug": "hsk1-weather-and-seasons",
+  "number": 10,
+  "unitNumber": 3,
+  "title": "Weather & comfort",
+  "chinese": "今天天气怎么样",
+  "pinyin": "jīntiān tiānqì zěnmeyàng",
+  "subtitle": "Ask about the weather with 怎么样, predict rain with 会, and give warm advice with 多/少.",
+  "minutes": 20,
+  "color": "blue",
+  "defaultPinyin": true,
+  "goals": [
+    "Ask how the weather or something feels using 怎么样",
+    "Make weather forecasts using 会 (明天会下雨)",
+    "Give friendly advice with 多 / 少 + Verb (多喝水, 多穿衣服)"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "hsk1-l10-tianqi",
+        "label": "1st + 4th tone",
+        "badge": "Weather noun",
+        "chinese": "天气",
+        "pinyin": "tiānqì",
+        "meaning": "weather",
+        "hint": "Hold tiān high and level, then drop sharply on qì with a crisp breath puff."
+      },
+      {
+        "id": "hsk1-l10-zenmeyang",
+        "label": "3rd + neutral + 4th",
+        "badge": "Question phrase",
+        "chinese": "怎么样",
+        "pinyin": "zěnmeyàng",
+        "meaning": "how is…?",
+        "hint": "Dip low on zěn, lightly brush past me, and drop decisively on yàng."
+      },
+      {
+        "id": "hsk1-l10-re-leng",
+        "label": "4th vs. 3rd tone",
+        "badge": "Temperature pair",
+        "chinese": "热 / 冷",
+        "pinyin": "rè / lěng",
+        "meaning": "hot / cold",
+        "hint": "热 (rè) drops fast; 冷 (lěng) dips low and holds."
+      },
+      {
+        "id": "hsk1-l10-shenti",
+        "label": "1st + 3rd tone",
+        "badge": "Health noun",
+        "chinese": "身体",
+        "pinyin": "shēntǐ",
+        "meaning": "body, health",
+        "hint": "Curl your tongue for shēn (1st tone), then dip low on tǐ (3rd tone)."
+      }
+    ],
+    "tipTitle": "Using 会 for weather forecasts",
+    "tipBody": "In Lesson 8, 会 meant a learned skill. For weather, 会 means “will / is likely to”: 明天会下雨 (It will rain tomorrow).",
+    "tipAudioText": "明天会下雨吗？下午不会下雨。"
+  },
+  "words": [
+    {
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "pos": "n.",
+      "meaning": "weather",
+      "hint": "1st + 4th tone.",
+      "example": { "zh": "今天天气很好。", "pinyin": "Jīntiān tiānqì hěn hǎo.", "en": "Today's weather is very nice." }
+    },
+    {
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "pos": "pron.",
+      "meaning": "how is…?, what about…?",
+      "hint": "Goes at the end of the question: 今天天气怎么样？",
+      "example": { "zh": "明天天气怎么样？", "pinyin": "Míngtiān tiānqì zěnmeyàng?", "en": "How is tomorrow's weather?" }
+    },
+    {
+      "hanzi": "热",
+      "pinyin": "rè",
+      "pos": "adj.",
+      "meaning": "hot",
+      "hint": "4th tone: 很热, 太热了.",
+      "example": { "zh": "今天太热了！", "pinyin": "Jīntiān tài rè le!", "en": "Today is too hot!" }
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "pos": "adj.",
+      "meaning": "cold",
+      "hint": "3rd tone: 很冷, 不太冷.",
+      "example": { "zh": "北京冬天很冷。", "pinyin": "Běijīng dōngtiān hěn lěng.", "en": "Beijing is very cold in winter." }
+    },
+    {
+      "hanzi": "下雨",
+      "pinyin": "xiàyǔ",
+      "pos": "v.",
+      "meaning": "to rain",
+      "hint": "4th + 3rd tone: 下 (fall) + 雨 (rain).",
+      "example": { "zh": "今天会下雨吗？", "pinyin": "Jīntiān huì xiàyǔ ma?", "en": "Will it rain today?" }
+    },
+    {
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "pos": "n.",
+      "meaning": "rain",
+      "hint": "3rd tone: 大雨 (heavy rain), 小雨 (light rain).",
+      "example": { "zh": "外面下小雨了。", "pinyin": "Wàimian xià xiǎo yǔ le.", "en": "It's drizzling outside." }
+    },
+    {
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "pos": "n.",
+      "meaning": "body, health",
+      "hint": "你身体怎么样？ = How is your health?",
+      "example": { "zh": "我身体很好。", "pinyin": "Wǒ shēntǐ hěn hǎo.", "en": "My health is very good." }
+    },
+    {
+      "hanzi": "外面",
+      "pinyin": "wàimian",
+      "acceptedPinyin": ["wàimiàn"],
+      "pos": "n.",
+      "meaning": "outside",
+      "hint": "4th + neutral tone.",
+      "example": { "zh": "外面很冷。", "pinyin": "Wàimian hěn lěng.", "en": "It is cold outside." }
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "pos": "v.",
+      "meaning": "to wear, put on",
+      "hint": "1st tone: 穿衣服 (wear clothes).",
+      "example": { "zh": "多穿衣服！", "pinyin": "Duō chuān yīfu!", "en": "Wear warm clothes!" }
+    },
+    {
+      "hanzi": "风",
+      "pinyin": "fēng",
+      "pos": "n.",
+      "meaning": "wind",
+      "hint": "1st tone: 风很大 (very windy).",
+      "example": { "zh": "外面风很大。", "pinyin": "Wàimian fēng hěn dà.", "en": "It's very windy outside." }
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "pos": "adj./adv.",
+      "meaning": "few, little, less",
+      "hint": "3rd tone. Opposite of 多.",
+      "example": { "zh": "少喝咖啡。", "pinyin": "Shǎo hē kāfēi.", "en": "Drink less coffee." }
+    },
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "pos": "v.",
+      "meaning": "to go out, exit",
+      "hint": "1st tone: 出去 (go out).",
+      "example": { "zh": "外面下雨，不出去了。", "pinyin": "Wàimian xiàyǔ, bù chūqù le.", "en": "It's raining outside, so I'm not going out." }
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "pos": "adj.",
+      "meaning": "fast, quick",
+      "hint": "4th tone: 很快.",
+      "example": { "zh": "时间过得很快。", "pinyin": "Shíjiān guò de hěn kuài.", "en": "Time flies fast." }
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "pos": "adj.",
+      "meaning": "slow",
+      "hint": "4th tone: 慢慢走 (walk safely / take care).",
+      "example": { "zh": "请慢一点儿说。", "pinyin": "Qǐng màn yìdiǎnr shuō.", "en": "Please speak a little slower." }
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "pos": "adj.",
+      "meaning": "early; good morning",
+      "hint": "3rd tone: 早！ / 早上.",
+      "example": { "zh": "早！今天天气不错。", "pinyin": "Zǎo! Jīntiān tiānqì búcuò.", "en": "Morning! Today's weather is nice." }
+    },
+    {
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "pos": "adj.",
+      "meaning": "late",
+      "hint": "3rd tone: 太晚了 (too late).",
+      "example": { "zh": "现在太晚了。", "pinyin": "Xiànzài tài wǎn le.", "en": "It's too late now." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-l10-g1",
+      "title": "Asking “how is…?” with 怎么样",
+      "formula": "[Topic] + 怎么样？",
+      "summary": "Place 怎么样 at the end of a question to ask about weather, health, or quality.",
+      "examples": [
+        { "zh": "今天天气怎么样？", "pinyin": "Jīntiān tiānqì zěnmeyàng?", "en": "How is today's weather?" },
+        { "zh": "你身体怎么样？", "pinyin": "Nǐ shēntǐ zěnmeyàng?", "en": "How is your health?" }
+      ]
+    },
+    {
+      "id": "hsk1-l10-g2",
+      "title": "Forecasting weather with 会",
+      "formula": "[Time] + 会 / 不会 + 下雨",
+      "summary": "Use 会 before a weather verb like 下雨 to predict what is likely to happen.",
+      "examples": [
+        { "zh": "明天会下雨吗？", "pinyin": "Míngtiān huì xiàyǔ ma?", "en": "Will it rain tomorrow?" },
+        { "zh": "下午不会下雨。", "pinyin": "Xiàwǔ bú huì xiàyǔ.", "en": "It won't rain this afternoon." }
+      ]
+    },
+    {
+      "id": "hsk1-l10-g3",
+      "title": "Warm advice: 多 / 少 + Verb",
+      "formula": "[多 / 少] + Verb + (Object)",
+      "summary": "Put 多 (more) or 少 (less) right before a verb to give friendly everyday advice.",
+      "examples": [
+        { "zh": "多喝水，多休息。", "pinyin": "Duō hē shuǐ, duō xiūxi.", "en": "Drink more water and rest more." },
+        { "zh": "外面冷，多穿一点儿衣服。", "pinyin": "Wàimian lěng, duō chuān yìdiǎnr yīfu.", "en": "It's cold outside—wear warmer clothes." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "{time}天气{weather}，{advice}。",
+    "slots": [
+      {
+        "id": "time",
+        "label": "When",
+        "options": [
+          { "zh": "今天", "pinyin": "Jīntiān", "en": "Today" },
+          { "zh": "明天", "pinyin": "Míngtiān", "en": "Tomorrow" }
+        ]
+      },
+      {
+        "id": "weather",
+        "label": "Weather",
+        "options": [
+          { "zh": "很冷", "pinyin": "hěn lěng", "en": "is very cold" },
+          { "zh": "太热了", "pinyin": "tài rè le", "en": "is too hot" },
+          { "zh": "会下雨", "pinyin": "huì xiàyǔ", "en": "will rain" }
+        ]
+      },
+      {
+        "id": "advice",
+        "label": "Advice",
+        "options": [
+          { "zh": "多穿衣服", "pinyin": "duō chuān yīfu", "en": "wear warmer clothes" },
+          { "zh": "多喝水", "pinyin": "duō hē shuǐ", "en": "drink more water" },
+          { "zh": "在家休息", "pinyin": "zài jiā xiūxi", "en": "rest at home" }
+        ]
+      }
+    ],
+    "zhTemplate": "{time}天气{weather}，{advice}。",
+    "pinyinTemplate": "{time} tiānqì {weather}, {advice}.",
+    "enTemplate": "{time} the weather {weather}, so {advice}.",
+    "noteTitle": "Weather adjectives skip 是",
+    "noteBody": "Say 今天天气很冷 (not *今天天气是冷), linking subject and adjective with 很 or 太…了."
+  },
+  "dialogue": [
+    { "speaker": "林安", "chinese": "今天天气怎么样？", "pinyin": "Jīntiān tiānqì zěnmeyàng?", "english": "How is today's weather?" },
+    { "speaker": "高明", "chinese": "外面很冷，下午还会下雨。多穿衣服！", "pinyin": "Wàimian hěn lěng, xiàwǔ hái huì xiàyǔ. Duō chuān yīfu!", "english": "It's cold outside, and it'll rain this afternoon. Dress warmly!" }
+  ],
+  "texts": [
+    {
+      "title": "Scene 1 · Morning weather check",
+      "setting": "Looking out the window before heading out",
+      "lines": [
+        { "speaker": "林安", "chinese": "早！今天北京天气怎么样？", "pinyin": "Zǎo! Jīntiān Běijīng tiānqì zěnmeyàng?", "english": "Morning! How is the weather in Beijing today?" },
+        { "speaker": "高明", "chinese": "今天风很大，不太热，但是很冷。", "pinyin": "Jīntiān fēng hěn dà, bú tài rè, dànshì hěn lěng.", "english": "It's very windy today—not too hot, but quite cold." },
+        { "speaker": "林安", "chinese": "下午会下雨吗？", "pinyin": "Xiàwǔ huì xiàyǔ ma?", "english": "Will it rain this afternoon?" },
+        { "speaker": "高明", "chinese": "会下雨，多穿一点儿衣服吧。", "pinyin": "Huì xiàyǔ, duō chuān yìdiǎnr yīfu ba.", "english": "It will rain—put on a bit more clothing." }
+      ]
+    },
+    {
+      "title": "Scene 2 · Staying comfortable",
+      "setting": "Checking on a friend's health",
+      "lines": [
+        { "speaker": "高明", "chinese": "你今天身体怎么样？", "pinyin": "Nǐ jīntiān shēntǐ zěnmeyàng?", "english": "How are you feeling today?" },
+        { "speaker": "林安", "chinese": "很好，谢谢！外面太冷了，我今天不出去了。", "pinyin": "Hěn hǎo, xièxie! Wàimian tài lěng le, wǒ jīntiān bù chūqù le.", "english": "Very good, thanks! It's too cold outside, so I'm not going out today." },
+        { "speaker": "高明", "chinese": "好，你在家多喝水、多休息。", "pinyin": "Hǎo, nǐ zài jiā duō hē shuǐ, duō xiūxi.", "english": "Okay, drink plenty of water and rest at home." }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "meaning": "sky, day",
+      "focus": "Top bar, wide bar, then 大 legs",
+      "strokeNote": "Short top horizontal, wider second horizontal, center-left sweep, then right leg.",
+      "paths": [
+        "M44 44 L156 44",
+        "M28 84 L172 84",
+        "M100 44 Q94 124 32 172",
+        "M102 88 L168 172"
+      ]
+    },
+    {
+      "hanzi": "气",
+      "pinyin": "qì",
+      "meaning": "air, breath",
+      "focus": "Top-left slant, two horizontals, curved hook",
+      "strokeNote": "Left slant, short top horizontal, middle horizontal, then long sweeping right hook.",
+      "paths": [
+        "M66 24 L36 74",
+        "M58 46 L148 46",
+        "M52 76 L140 76",
+        "M36 106 L132 106 Q128 168 168 172 L168 148"
+      ]
+    },
+    {
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "meaning": "rain",
+      "focus": "Top sky bar, outer frame, center spine, 4 raindrops",
+      "strokeNote": "Top bar, outer frame, vertical stem, then four falling raindrops inside.",
+      "paths": [
+        "M32 34 L168 34",
+        "M36 62 L36 168",
+        "M36 62 L164 62 L164 168 L144 152",
+        "M100 34 L100 166",
+        "M58 86 L74 102",
+        "M58 122 L74 138",
+        "M124 86 L140 102",
+        "M124 122 L140 138"
+      ]
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "meaning": "cold",
+      "focus": "Two-dot ice radical 冫 on left, 令 on right",
+      "strokeNote": "Ice dots on the left (down dot, up flick), then 人 roof and lower strokes on the right.",
+      "paths": [
+        "M34 52 L48 70",
+        "M28 136 L54 102",
+        "M120 26 Q92 68 62 96",
+        "M120 26 Q148 68 176 96",
+        "M112 80 L128 96",
+        "M80 118 L156 118 L138 156",
+        "M104 142 L124 170"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk1-l10-b1",
+      "prompt": "Ask how today's weather is.",
+      "english": "How is today's weather?",
+      "tokens": [
+        { "zh": "今天", "pinyin": "jīntiān" },
+        { "zh": "天气", "pinyin": "tiānqì" },
+        { "zh": "怎么", "pinyin": "zěnme" },
+        { "zh": "样？", "pinyin": "yàng?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Put 怎么样 at the end of the question."
+    },
+    {
+      "id": "hsk1-l10-b2",
+      "prompt": "Say “It will rain tomorrow.”",
+      "english": "It will rain tomorrow.",
+      "tokens": [
+        { "zh": "明天", "pinyin": "míngtiān" },
+        { "zh": "会", "pinyin": "huì" },
+        { "zh": "下", "pinyin": "xià" },
+        { "zh": "雨。", "pinyin": "yǔ." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use 会 before 下雨 for weather forecasts."
+    },
+    {
+      "id": "hsk1-l10-b3",
+      "prompt": "Say “Outside is too cold!”",
+      "english": "Outside is too cold!",
+      "tokens": [
+        { "zh": "外面", "pinyin": "wàimian" },
+        { "zh": "太", "pinyin": "tài" },
+        { "zh": "冷", "pinyin": "lěng" },
+        { "zh": "了！", "pinyin": "le!" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Wrap 冷 in 太…了!"
+    },
+    {
+      "id": "hsk1-l10-b4",
+      "prompt": "Say “Drink more water and rest more.”",
+      "english": "Drink more water and rest more.",
+      "tokens": [
+        { "zh": "多", "pinyin": "duō" },
+        { "zh": "喝水，", "pinyin": "hē shuǐ," },
+        { "zh": "多", "pinyin": "duō" },
+        { "zh": "休息。", "pinyin": "xiūxi." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Put 多 right before each verb to give warm advice."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk1-l10-e1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask about tomorrow's weather:",
+      "sentenceBefore": "明天天气",
+      "sentenceAfter": "？",
+      "options": [
+        { "text": "怎么样", "pinyin": "zěnmeyàng", "explanation": "Correct! 怎么样 asks “how is…?”." },
+        { "text": "多少钱", "pinyin": "duōshao qián", "explanation": "多少钱 asks the price." },
+        { "text": "几口人", "pinyin": "jǐ kǒu rén", "explanation": "几口人 asks family size." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l10-e2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Give warm advice for cold weather:",
+      "sentenceBefore": "外面很冷，",
+      "sentenceAfter": "穿衣服。",
+      "options": [
+        { "text": "多", "pinyin": "duō", "explanation": "Yes! 多穿衣服 = dress warmly / wear more clothes." },
+        { "text": "少", "pinyin": "shǎo", "explanation": "少穿 means wear less—not good in cold weather!" },
+        { "text": "几", "pinyin": "jǐ", "explanation": "几 asks “how many”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l10-e3",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and choose tomorrow's forecast:",
+      "audioText": "明天会下雨。",
+      "options": [
+        { "text": "It will rain tomorrow", "pinyin": "míngtiān huì xiàyǔ", "explanation": "Spot on! 会下雨 = will rain." },
+        { "text": "It's too hot today", "pinyin": "jīntiān tài rè le", "explanation": "Hot is 热; the audio said 下雨." },
+        { "text": "It's windy outside", "pinyin": "wàimian fēng hěn dà", "explanation": "Wind is 风." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l10-e4",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and pick the weather description:",
+      "audioText": "今天太热了。",
+      "options": [
+        { "text": "Very cold", "pinyin": "hěn lěng", "explanation": "Cold is 冷; the audio said 热." },
+        { "text": "Too hot", "pinyin": "tài rè le", "explanation": "Correct! 太热了 = too hot." },
+        { "text": "Too late", "pinyin": "tài wǎn le", "explanation": "Late is 晚." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l10-e5",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Reply naturally when 林安 asks:",
+      "speakerLine": "今天天气怎么样？",
+      "options": [
+        { "text": "今天很冷，会下雨。", "pinyin": "Jīntiān hěn lěng, huì xiàyǔ.", "explanation": "Natural! Describes the weather clearly." },
+        { "text": "今天是星期六。", "pinyin": "Jīntiān shì xīngqī liù.", "explanation": "Gives the day of the week instead of the weather." },
+        { "text": "今天我二十岁。", "pinyin": "Jīntiān wǒ èrshí suì.", "explanation": "States age instead of weather." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l10-e6",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Reply when 高明 asks about your health:",
+      "speakerLine": "你身体怎么样？",
+      "options": [
+        { "text": "我身体很好，谢谢！", "pinyin": "Wǒ shēntǐ hěn hǎo, xièxie!", "explanation": "Spot on! Warm and polite." },
+        { "text": "我住在北京。", "pinyin": "Wǒ zhù zài Běijīng.", "explanation": "Answers where you live, not how you feel." },
+        { "text": "多穿衣服。", "pinyin": "Duō chuān yīfu.", "explanation": "Doesn't answer how your health is." }
+      ],
+      "answer": 0
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk1-l10-phonetics",
+      "title": "Weather & tone contrasts",
+      "eyebrow": "1 · Sound lab",
+      "kind": "phonetics",
+      "intro": "Practice 天气, 怎么样, 热 vs. 冷, and 身体."
+    },
+    {
+      "id": "hsk1-l10-words",
+      "title": "Weather & comfort words",
+      "eyebrow": "2 · Core vocabulary",
+      "kind": "words",
+      "intro": "Master 16 words for weather, advice, and comfort."
+    },
+    {
+      "id": "hsk1-l10-grammar",
+      "title": "怎么样, 会 & 多/少",
+      "eyebrow": "3 · Grammar lens",
+      "kind": "grammar",
+      "intro": "Ask about weather, forecast rain, and give warm advice."
+    },
+    {
+      "id": "hsk1-l10-pattern",
+      "title": "Forecast & advice",
+      "eyebrow": "4 · Pattern slot",
+      "kind": "pattern",
+      "intro": "Pair weather conditions with helpful advice."
+    },
+    {
+      "id": "hsk1-l10-dialogue",
+      "title": "Real-life conversations",
+      "eyebrow": "5 · Context dialogues",
+      "kind": "dialogue",
+      "intro": "Check Beijing weather and health with 林安 and 高明."
+    },
+    {
+      "id": "hsk1-l10-characters",
+      "title": "Character studio",
+      "eyebrow": "6 · Stroke order",
+      "kind": "characters",
+      "intro": "Practice writing 天, 气, 雨, and 冷 stroke by stroke."
+    },
+    {
+      "id": "hsk1-l10-builder",
+      "title": "Sentence builder",
+      "eyebrow": "7 · Word order",
+      "kind": "builder",
+      "intro": "Build weather questions, forecasts, and advice."
+    },
+    {
+      "id": "hsk1-l10-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Practice drills",
+      "kind": "exercises",
+      "intro": "Practice 怎么样, 多/少, and weather listening."
+    },
+    {
+      "id": "hsk1-l10-challenge",
+      "title": "Lesson 10 checkpoint",
+      "eyebrow": "9 · Short checkpoint",
+      "kind": "challenge",
+      "intro": "Six quick checks on weather and advice."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk1-l10-q1",
+      "prompt": "Which sentence asks “How is today's weather?”",
+      "options": [
+        { "text": "今天天气怎么样？", "explanation": "Correct! [Topic] + 怎么样？" },
+        { "text": "今天天气什么？", "explanation": "Use 怎么样, not 什么." },
+        { "text": "今天天气多少？", "explanation": "多少 asks “how many/much”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l10-q2",
+      "prompt": "What does 明天会下雨 mean?",
+      "options": [
+        { "text": "It rained yesterday", "explanation": "Yesterday is 昨天." },
+        { "text": "It will rain tomorrow", "explanation": "Yes! 会 + 下雨 predicts rain." },
+        { "text": "It is hot today", "explanation": "Hot is 热." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l10-q3",
+      "prompt": "Which phrase gives warm advice: “Wear more clothes”?",
+      "options": [
+        { "text": "多穿衣服", "explanation": "Spot on! 多 + Verb = do more of." },
+        { "text": "穿多衣服", "explanation": "Put 多 before the verb 穿." },
+        { "text": "少穿衣服", "explanation": "少穿 means wear fewer clothes." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l10-q4",
+      "prompt": "What does 身体 mean?",
+      "options": [
+        { "text": "Weather", "explanation": "Weather is 天气." },
+        { "text": "Body / health", "explanation": "Correct! 身体 means body or health." },
+        { "text": "Outside", "explanation": "Outside is 外面." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l10-q5",
+      "prompt": "Which word means “cold”?",
+      "options": [
+        { "text": "热", "explanation": "热 means hot." },
+        { "text": "冷", "explanation": "Yes! 冷 (lěng) means cold." },
+        { "text": "风", "explanation": "风 means wind." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l10-q6",
+      "prompt": "Which character means “rain”?",
+      "options": [
+        { "text": "气", "explanation": "气 means air / breath." },
+        { "text": "天", "explanation": "天 means sky / day." },
+        { "text": "雨", "explanation": "Yes! 雨 (yǔ) means rain." }
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "courseId": "elementary-1",
+  "title": "Elementary Comprehensive Chinese I",
+  "subtitle": "30-lesson structured pathway from first tones to everyday fluency",
+  "units": [
+    {
+      "number": 1,
+      "title": "First Words & Sounds",
+      "subtitle": "Tones, greetings, names, nationalities, and counting with your first 15 characters.",
+      "phase": "Phase 1: Sounds & Survival",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 1,
+          "slug": "your-first-hello",
+          "chinese": "你好",
+          "pinyin": "nǐ hǎo",
+          "title": "Your first hello",
+          "grammarFocus": ["4 tones", "3rd-tone sandhi", "您", "Basic strokes (1)"],
+          "status": "ready"
+        },
+        {
+          "number": 2,
+          "slug": "where-are-you-from",
+          "chinese": "你是哪国人",
+          "pinyin": "nǐ shì nǎ guó rén",
+          "title": "Where are you from?",
+          "grammarFocus": ["Neutral tone", "是", "呢", "Basic strokes (2)"],
+          "status": "ready"
+        },
+        {
+          "number": 3,
+          "slug": "whats-your-name",
+          "chinese": "你叫什么名字",
+          "pinyin": "nǐ jiào shénme míngzi",
+          "title": "What's your name?",
+          "grammarFocus": ["j/q/x vs zh/ch/sh", "贵姓", "叫", "Basic strokes (3)"],
+          "status": "ready"
+        },
+        {
+          "number": 4,
+          "slug": "do-you-study-chinese",
+          "chinese": "你学习汉语吗",
+          "pinyin": "nǐ xuéxí Hànyǔ ma",
+          "title": "Do you study Chinese?",
+          "grammarFocus": ["不 tone change", "Verb predicates", "吗 questions", "Basic strokes (4)"],
+          "status": "ready"
+        },
+        {
+          "number": 5,
+          "slug": "meet-the-family",
+          "chinese": "你家有几口人",
+          "pinyin": "nǐ jiā yǒu jǐ kǒu rén",
+          "title": "Meet the family",
+          "grammarFocus": ["Numbers 1–100", "二 vs 两", "口 / 个", "几 / 多少"],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "City Life & Plans",
+      "subtitle": "Shopping, directions, dates, schedules, and weekend plans.",
+      "phase": "Phase 1: Sounds & Survival",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 6,
+          "slug": "at-the-fruit-market",
+          "chinese": "水果多少钱一斤",
+          "pinyin": "shuǐguǒ duōshao qián yì jīn",
+          "title": "At the fruit market",
+          "grammarFocus": ["一 tone change", "想", "Prices & RMB", "Numbers 100+"],
+          "status": "ready"
+        },
+        {
+          "number": 7,
+          "slug": "finding-your-way",
+          "chinese": "书店在哪儿",
+          "pinyin": "shūdiàn zài nǎr",
+          "title": "Finding your way",
+          "grammarFocus": ["儿化", "Existential 有 / 在", "Location words", "吧"],
+          "status": "ready"
+        },
+        {
+          "number": 8,
+          "slug": "calendar-club",
+          "chinese": "今天几号？",
+          "pinyin": "jīn tiān jǐ hào?",
+          "title": "Calendar club",
+          "grammarFocus": ["Dates (month & day)", "Noun predicates", "怎么样", "对吗？"],
+          "status": "ready"
+        },
+        {
+          "number": 9,
+          "slug": "todays-schedule",
+          "chinese": "你今天有什么安排",
+          "pinyin": "nǐ jīntiān yǒu shénme ānpái",
+          "title": "Today's schedule",
+          "grammarFocus": ["Telling time", "先…然后…", "来 / 去 + V", "Tone-mark rules"],
+          "status": "ready"
+        },
+        {
+          "number": 10,
+          "slug": "weekend-plans",
+          "chinese": "这个星期天你忙不忙",
+          "pinyin": "zhège xīngqītiān nǐ máng bu máng",
+          "title": "Weekend plans",
+          "grammarFocus": ["Adjective predicates", "A-not-A questions", "一下", "一点儿"],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Campus & Daily Routines",
+      "subtitle": "Locations, choices, completed actions with 了, and modal verbs.",
+      "phase": "Phase 2: Core Grammar",
+      "color": "jade",
+      "lessons": [
+        {
+          "number": 11,
+          "slug": "lunch-on-campus",
+          "chinese": "我在学校食堂吃饭",
+          "pinyin": "wǒ zài xuéxiào shítáng chīfàn",
+          "title": "Lunch on campus",
+          "grammarFocus": ["在 + place + V", "从…到…", "Time/place order"],
+          "status": "ready"
+        },
+        {
+          "number": 12,
+          "slug": "tea-or-coffee",
+          "chinese": "你要茶还是咖啡",
+          "pinyin": "nǐ yào chá háishi kāfēi",
+          "title": "Tea or coffee?",
+          "grammarFocus": ["还是 choice questions", "对…", "呢 (2)"],
+          "status": "ready"
+        },
+        {
+          "number": 13,
+          "slug": "a-new-apartment",
+          "chinese": "我已经搬家了",
+          "pinyin": "wǒ yǐjīng bānjiā le",
+          "title": "A new apartment",
+          "grammarFocus": ["了 (1)", "又", "怎么 (1)"],
+          "status": "ready"
+        },
+        {
+          "number": 14,
+          "slug": "new-sweater",
+          "chinese": "我买了一件毛衣",
+          "pinyin": "wǒ mǎi le yí jiàn máoyī",
+          "title": "A new sweater",
+          "grammarFocus": ["了 (2)", "一…就…", "就", "还 (2)"],
+          "status": "ready"
+        },
+        {
+          "number": 15,
+          "slug": "student-jobs",
+          "chinese": "大学生可以打工吗",
+          "pinyin": "dàxuéshēng kěyǐ dǎgōng ma",
+          "title": "Student jobs",
+          "grammarFocus": ["Modal verbs 要 / 可以 / 能 / 会"],
+          "status": "ready"
+        }
+      ],
+      "milestone": {
+        "title": "Milestone 1 · Language Summary I — Mastering Questions",
+        "summary": "Review yes/no, A-not-A, choice, and question-word patterns across Lessons 1–15, then test your readiness on HSK 1.",
+        "hskLinkLabel": "Try HSK 1 Mock Exams →",
+        "hskHref": "/hsk-exams"
+      }
+    },
+    {
+      "number": 4,
+      "title": "Stories & Results",
+      "subtitle": "Double objects, duration, and resultative complements.",
+      "phase": "Phase 2: Core Grammar",
+      "color": "amber",
+      "lessons": [
+        {
+          "number": 16,
+          "slug": "picking-a-gift",
+          "chinese": "我想送他一件礼物",
+          "pinyin": "wǒ xiǎng sòng tā yí jiàn lǐwù",
+          "title": "Picking a gift",
+          "grammarFocus": ["Double objects", "要 (2)", "还是 (adv)"],
+          "status": "ready"
+        },
+        {
+          "number": 17,
+          "slug": "speaking-and-listening",
+          "chinese": "我口语和听力都很好",
+          "pinyin": "wǒ kǒuyǔ hé tīnglì dōu hěn hǎo",
+          "title": "Speaking and listening",
+          "grammarFocus": ["才 (1)", "Topic-comment sentences"],
+          "status": "ready"
+        },
+        {
+          "number": 18,
+          "slug": "four-hours-online",
+          "chinese": "我上了四个小时的网",
+          "pinyin": "wǒ shàng le sì ge xiǎoshí de wǎng",
+          "title": "Four hours online",
+          "grammarFocus": ["Duration complements", "Verb/adj reduplication"],
+          "status": "ready"
+        },
+        {
+          "number": 19,
+          "slug": "fixing-the-heater",
+          "chinese": "暖气还没有修好",
+          "pinyin": "nuǎnqì hái méiyǒu xiūhǎo",
+          "title": "Fixing the heater",
+          "grammarFocus": ["Resultative complements (好/完/见/开/上/给)", "遍"],
+          "status": "ready"
+        },
+        {
+          "number": 20,
+          "slug": "food-delivery",
+          "chinese": "快餐可以送到家里",
+          "pinyin": "kuàicān kěyǐ sòng dào jiālǐ",
+          "title": "Food delivery",
+          "grammarFocus": ["Resultative complements (到/在/走/满)", "又…又…"],
+          "status": "ready"
+        }
+      ],
+      "milestone": {
+        "title": "Milestone 2 · Language Summary II — Core Sentence Patterns",
+        "summary": "Consolidate the essential sentence structures of Units 1–4. From Lesson 21 onward, Pinyin fades into a toggleable hint."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Actions & Comparisons",
+      "subtitle": "Hanzi-first reading with 把-sentences, comparisons, and directional complements.",
+      "phase": "Phase 3: Hanzi-First Fluency",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 21,
+          "slug": "put-it-on-the-table",
+          "chinese": "我把袋子放在桌子上了",
+          "pinyin": "wǒ bǎ dàizi fàng zài zhuōzi shàng le",
+          "title": "Put it on the table",
+          "grammarFocus": ["把-sentences (1)", "跟…一样 / 不一样"],
+          "status": "ready"
+        },
+        {
+          "number": 22,
+          "slug": "the-red-bicycle",
+          "chinese": "我的自行车是红色的",
+          "pinyin": "wǒ de zìxíngchē shì hóngsè de",
+          "title": "The red bicycle",
+          "grammarFocus": ["的-phrases", "有点儿 vs 一点儿", "算了"],
+          "status": "ready"
+        },
+        {
+          "number": 23,
+          "slug": "winter-is-here",
+          "chinese": "今年冬天变冷了",
+          "pinyin": "jīnnián dōngtiān biàn lěng le",
+          "title": "Winter is here",
+          "grammarFocus": ["Approximate numbers", "差不多", "了 (3)"],
+          "status": "ready"
+        },
+        {
+          "number": 24,
+          "slug": "a-parcel-from-home",
+          "chinese": "妈妈给我寄来了礼物",
+          "pinyin": "māma gěi wǒ jì lái le lǐwù",
+          "title": "A parcel from home",
+          "grammarFocus": ["Directional complements", "为了", "如果", "把 (2)"],
+          "status": "ready"
+        },
+        {
+          "number": 25,
+          "slug": "lost-in-conversation",
+          "chinese": "我听不懂他们说的话",
+          "pinyin": "wǒ tīngbudǒng tāmen shuō de huà",
+          "title": "Lost in conversation",
+          "grammarFocus": ["Potential complements", "虽然…但是…"],
+          "status": "ready"
+        }
+      ],
+      "milestone": {
+        "title": "Milestone 3 · Language Summary III — Auxiliaries & Modals",
+        "summary": "Review nuanced modal expressions, comparisons, and complex predicates across Lessons 21–25."
+      }
+    },
+    {
+      "number": 6,
+      "title": "Experiences & Fluency",
+      "subtitle": "Ongoing actions, manner complements, and past experiences with 过.",
+      "phase": "Phase 3: Hanzi-First Fluency",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 26,
+          "slug": "holidays-are-coming",
+          "chinese": "节日快到了",
+          "pinyin": "jiérì kuài dào le",
+          "title": "Holidays are coming",
+          "grammarFocus": ["快要…了", "Separable verbs (离合词)", "要是"],
+          "status": "ready"
+        },
+        {
+          "number": 27,
+          "slug": "right-in-the-middle",
+          "chinese": "我正在看电视呢",
+          "pinyin": "wǒ zhèngzài kàn diànshì ne",
+          "title": "Right in the middle",
+          "grammarFocus": ["一边…一边…", "正在…呢"],
+          "status": "ready"
+        },
+        {
+          "number": 28,
+          "slug": "the-great-wall",
+          "chinese": "长城有八千八百五十多公里",
+          "pinyin": "Chángchéng yǒu bāqiān bābǎi wǔshí duō gōnglǐ",
+          "title": "The Great Wall",
+          "grammarFocus": ["通过", "多 (approx)", "原来"],
+          "status": "ready"
+        },
+        {
+          "number": 29,
+          "slug": "a-great-evening",
+          "chinese": "晚会开得非常成功",
+          "pinyin": "wǎnhuì kāi de fēicháng chénggōng",
+          "title": "A great evening",
+          "grammarFocus": ["Manner complements (V+得+Adj)", "可能"],
+          "status": "ready"
+        },
+        {
+          "number": 30,
+          "slug": "looking-back",
+          "chinese": "我当过英语老师",
+          "pinyin": "wǒ dāng guo Yīngyǔ lǎoshī",
+          "title": "Looking back",
+          "grammarFocus": ["Experiential V+过", "极了", "当…的时候"],
+          "status": "ready"
+        }
+      ],
+      "milestone": {
+        "title": "Milestone 4 · Language Summary IV — Complements Mastery",
+        "summary": "Finish Elementary Comprehensive I with full mastery of resultative, directional, potential, and manner complements.",
+        "hskLinkLabel": "Try HSK 2 Mock Exams →",
+        "hskHref": "/hsk-exams"
+      }
+    }
+  ]
+}

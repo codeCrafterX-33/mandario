@@ -1,0 +1,610 @@
+{
+  "slug": "a-parcel-from-home",
+  "number": 24,
+  "unitNumber": 5,
+  "title": "A parcel from home",
+  "chinese": "妈妈给我寄来了礼物",
+  "pinyin": "māma gěi wǒ jì lái le lǐwù",
+  "subtitle": "Express direction toward or away from you (来 / 去), purpose with 为了, conditions with 如果, and 把 (2).",
+  "minutes": 20,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Use simple directional complements (寄来, 拿回去, 带进来, 送出去)",
+    "State purpose with 为了… and conditions with 如果…就…",
+    "Combine 把 with directional complements (把包裹搬进去)"
+  ],
+  "words": [
+    {
+      "hanzi": "寄",
+      "pinyin": "jì",
+      "pos": "v.",
+      "meaning": "to mail, to send (a parcel/letter)",
+      "hint": "寄来 = mail here (toward speaker); 寄去 = mail away.",
+      "example": { "zh": "妈妈给我寄来了礼物。", "pinyin": "Māma gěi wǒ jì lái le lǐwù.", "en": "Mom mailed me a gift." }
+    },
+    {
+      "hanzi": "包裹",
+      "pinyin": "bāoguǒ",
+      "pos": "n.",
+      "meaning": "parcel, package",
+      "hint": "取包裹 = pick up a parcel.",
+      "example": { "zh": "我去邮局取一个包裹。", "pinyin": "Wǒ qù yóujú qǔ yí ge bāoguǒ.", "en": "I'm going to the post office to pick up a parcel." }
+    },
+    {
+      "hanzi": "快递",
+      "pinyin": "kuàidì",
+      "pos": "n.",
+      "meaning": "express delivery, courier package",
+      "hint": "拿快递 / 取快递 = pick up a courier delivery.",
+      "example": { "zh": "你的快递到了，快去拿吧。", "pinyin": "Nǐ de kuàidì dào le, kuài qù ná ba.", "en": "Your delivery arrived — go grab it!" }
+    },
+    {
+      "hanzi": "为了",
+      "pinyin": "wèile",
+      "pos": "prep.",
+      "meaning": "in order to, for the sake of",
+      "hint": "Usually starts the sentence: 为了… + main clause.",
+      "example": { "zh": "为了学好汉语，我每天听录音。", "pinyin": "Wèile xuéhǎo Hànyǔ, wǒ měitiān tīng lùyīn.", "en": "In order to learn Chinese well, I listen to audio every day." }
+    },
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "pos": "conj.",
+      "meaning": "if",
+      "hint": "Pairs cleanly with 就: 如果…，就….",
+      "example": { "zh": "如果你有空，就来我家玩吧。", "pinyin": "Rúguǒ nǐ yǒukòng, jiù lái wǒ jiā wán ba.", "en": "If you're free, come hang out at my place." }
+    },
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "pos": "v.",
+      "meaning": "to move, carry (something heavy)",
+      "hint": "搬进去 = carry inside; 搬出来 = carry out.",
+      "example": { "zh": "我们一起把这个大箱子搬进去吧。", "pinyin": "Wǒmen yìqǐ bǎ zhège dà xiāngzi bān jìnqù ba.", "en": "Let's carry this big box inside together." }
+    },
+    {
+      "hanzi": "箱子",
+      "pinyin": "xiāngzi",
+      "pos": "n.",
+      "meaning": "box, suitcase, trunk",
+      "hint": "行李箱 = suitcase.",
+      "example": { "zh": "这个箱子太重了！", "pinyin": "Zhège xiāngzi tài zhòng le!", "en": "This box is too heavy!" }
+    },
+    {
+      "hanzi": "重",
+      "pinyin": "zhòng",
+      "pos": "adj.",
+      "meaning": "heavy",
+      "hint": "Opposite of 轻 (qīng, light).",
+      "example": { "zh": "里面装了什么，这么重？", "pinyin": "Lǐmian zhuāng le shénme, zhème zhòng?", "en": "What's packed inside that makes it so heavy?" }
+    },
+    {
+      "hanzi": "轻",
+      "pinyin": "qīng",
+      "pos": "adj.",
+      "meaning": "light (in weight)",
+      "hint": "Opposite of 重 (heavy).",
+      "example": { "zh": "这个小包裹很轻。", "pinyin": "Zhège xiǎo bāoguǒ hěn qīng.", "en": "This small parcel is very light." }
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "pos": "v.",
+      "meaning": "to bring, to carry along",
+      "hint": "带回 = bring back; 带来 = bring here.",
+      "example": { "zh": "我给你带来了一些家乡零食。", "pinyin": "Wǒ gěi nǐ dàilái le yìxiē jiāxiāng língshí.", "en": "I brought you some snacks from my hometown." }
+    },
+    {
+      "hanzi": "零食",
+      "pinyin": "língshí",
+      "pos": "n.",
+      "meaning": "snacks",
+      "hint": "零 (small/scattered) + 食 (food).",
+      "example": { "zh": "妈妈寄来好多我爱吃的零食。", "pinyin": "Māma jì lái hǎo duō wǒ ài chī de língshí.", "en": "Mom mailed over so many snacks I love." }
+    },
+    {
+      "hanzi": "明信片",
+      "pinyin": "míngxìnpiàn",
+      "pos": "n.",
+      "meaning": "postcard",
+      "hint": "一张明信片 = one postcard.",
+      "example": { "zh": "我想给家人寄几张明信片。", "pinyin": "Wǒ xiǎng gěi jiārén jì jǐ zhāng míngxìnpiàn.", "en": "I want to mail a few postcards to my family." }
+    },
+    {
+      "hanzi": "取",
+      "pinyin": "qǔ",
+      "pos": "v.",
+      "meaning": "to fetch, pick up, withdraw",
+      "hint": "取快递 = pick up a package; 取钱 = withdraw money.",
+      "example": { "zh": "我下课以后去取快递。", "pinyin": "Wǒ xiàkè yǐhòu qù qǔ kuàidì.", "en": "I'll go pick up my package after class." }
+    },
+    {
+      "hanzi": "家乡",
+      "pinyin": "jiāxiāng",
+      "pos": "n.",
+      "meaning": "hometown",
+      "hint": "家 (home) + 乡 (countryside/native place).",
+      "example": { "zh": "我有点儿想念家乡菜了。", "pinyin": "Wǒ yǒudiǎnr xiǎngniàn jiāxiāng cài le.", "en": "I'm missing my hometown food a little." }
+    },
+    {
+      "hanzi": "感动",
+      "pinyin": "gǎndòng",
+      "pos": "adj./v.",
+      "meaning": "touched, moved",
+      "hint": "很感动 = very touched.",
+      "example": { "zh": "收到妈妈的信，我很感动。", "pinyin": "Shōudào māma de xìn, wǒ hěn gǎndòng.", "en": "Receiving Mom's letter, I felt really touched." }
+    },
+    {
+      "hanzi": "收到",
+      "pinyin": "shōudào",
+      "pos": "v.",
+      "meaning": "to receive",
+      "hint": "收 (collect) + 到 (result: received!).",
+      "example": { "zh": "你收到我寄的礼物了吗？", "pinyin": "Nǐ shōudào wǒ jì de lǐwù le ma?", "en": "Did you receive the gift I mailed?" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g24-directional",
+      "title": "Directional complements (V + 来 / 去)",
+      "formula": "[Verb] + 来 (toward speaker)  vs.  [Verb] + 去 (away from speaker)",
+      "summary": "Attach 来 when an item or person moves TOWARD where you are (寄来 = mail here, 带来 = bring here, 进来 = come in). Attach 去 when it moves AWAY from you (寄去 = mail away, 拿回去 = take back there).",
+      "examples": [
+        { "zh": "妈妈给我寄来了礼物。", "pinyin": "Māma gěi wǒ jì lái le lǐwù.", "en": "Mom mailed a gift over to me." },
+        { "zh": "请把箱子搬进来吧。", "pinyin": "Qǐng bǎ xiāngzi bān jìnlái ba.", "en": "Please carry the box in here." }
+      ]
+    },
+    {
+      "id": "g24-weile-ruguo",
+      "title": "Purpose with 为了 & conditions with 如果…就…",
+      "formula": "为了 + [Goal]，[Action]  ·  如果 + [Condition]，[Subject] + 就 + [Result]",
+      "summary": "为了 introduces the purpose behind an action (“in order to…”). 如果 sets up an “if” condition and pairs cleanly with 就 (“then”) in the second clause.",
+      "examples": [
+        { "zh": "为了让你暖和一点儿，妈妈寄来了厚毛衣。", "pinyin": "Wèile ràng nǐ nuǎnhuo yìdiǎnr, māma jì lái le hòu máoyī.", "en": "So you'd stay warmer, Mom mailed a thick sweater." },
+        { "zh": "如果箱子太重，我就帮你搬进去。", "pinyin": "Rúguǒ xiāngzi tài zhòng, wǒ jiù bāng nǐ bān jìnqù.", "en": "If the box is too heavy, I'll help you carry it inside." }
+      ]
+    },
+    {
+      "id": "g24-ba-direction",
+      "title": "把 (2): 把 + Object + Verb + Direction",
+      "formula": "[Subject] + 把 + [Object] + [Verb] + [Directional Complement]",
+      "summary": "Combine 把 with directional complements to describe moving a specific item in, out, up, down, or back: 把包裹拿回来 (bring the parcel back), 把明信片寄出去 (mail the postcard out).",
+      "examples": [
+        { "zh": "我把快递取回来了。", "pinyin": "Wǒ bǎ kuàidì qǔ huílái le.", "en": "I picked up the package and brought it back." },
+        { "zh": "她把明信片寄出去了。", "pinyin": "Tā bǎ míngxìnpiàn jì chūqù le.", "en": "She mailed the postcard out." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "如果 + [Condition]，我就 + [Action]",
+    "slots": [
+      {
+        "id": "cond",
+        "label": "If Condition",
+        "options": [
+          { "zh": "箱子太重", "pinyin": "xiāngzi tài zhòng", "en": "the box is too heavy" },
+          { "zh": "明天不下雨", "pinyin": "míngtiān bú xiàyǔ", "en": "it doesn't rain tomorrow" },
+          { "zh": "你收到包裹", "pinyin": "nǐ shōudào bāoguǒ", "en": "you receive the parcel" }
+        ]
+      },
+      {
+        "id": "result",
+        "label": "Then Action",
+        "options": [
+          { "zh": "帮你搬进去", "pinyin": "bāng nǐ bān jìnqù", "en": "help you carry it inside" },
+          { "zh": "去邮局寄明信片", "pinyin": "qù yóujú jì míngxìnpiàn", "en": "go to the post office to mail postcards" },
+          { "zh": "给我发消息", "pinyin": "gěi wǒ fā xiāoxi", "en": "send me a message" }
+        ]
+      }
+    ],
+    "zhTemplate": "如果{cond}，我就{result}。",
+    "pinyinTemplate": "Rúguǒ {cond}, wǒ jiù {result}.",
+    "enTemplate": "If {cond}, then I'll {result}.",
+    "noteTitle": "Subject comes before 就",
+    "noteBody": "Remember: 就 always sits AFTER the subject of the second clause (我就…, never *就我…)."
+  },
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "我刚才去楼下把快递取回来了，是妈妈给我寄来的礼物！",
+      "pinyin": "Wǒ gāngcái qù lóuxià bǎ kuàidì qǔ huílái le, shì māma gěi wǒ jì lái de lǐwù!",
+      "english": "I just went downstairs and picked up my delivery — it's a gift Mom mailed to me!",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Mei",
+      "chinese": "这么大一个箱子，一定很重吧！快搬进来打开看看。",
+      "pinyin": "Zhème dà yí ge xiāngzi, yídìng hěn zhòng ba! Kuài bān jìnlái dǎkāi kànkan.",
+      "english": "Such a huge box — it must be heavy! Carry it in and open it up!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "为了让我冬天暖和一点儿，妈妈寄来了厚围巾，还有好多家乡零食！",
+      "pinyin": "Wèile ràng wǒ dōngtiān nuǎnhuo yìdiǎnr, māma jì lái le hòu wéijīn, hái yǒu hǎo duō jiāxiāng língshí!",
+      "english": "So I'd stay warmer this winter, Mom sent a thick scarf and tons of hometown snacks!",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Mei",
+      "chinese": "真让人感动！如果你给妈妈寄明信片，我也想一起寄一张。",
+      "pinyin": "Zhēn ràng rén gǎndòng! Rúguǒ nǐ gěi māma jì míngxìnpiàn, wǒ yě xiǎng yìqǐ jì yì zhāng.",
+      "english": "That's so touching! If you mail postcards to your mom, I'd love to send one too."
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · A big parcel from Mom",
+      "setting": "Unpacking a care package in the dorm hallway.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "我刚才去楼下把快递取回来了，是妈妈给我寄来的礼物！",
+          "pinyin": "Wǒ gāngcái qù lóuxià bǎ kuàidì qǔ huílái le, shì māma gěi wǒ jì lái de lǐwù!",
+          "english": "I just went downstairs and picked up my delivery — it's a gift Mom mailed to me!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mei",
+          "chinese": "这么大一个箱子，一定很重吧！快搬进来打开看看。",
+          "pinyin": "Zhème dà yí ge xiāngzi, yídìng hěn zhòng ba! Kuài bān jìnlái dǎkāi kànkan.",
+          "english": "Such a huge box — it must be heavy! Carry it in and open it up!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "为了让我冬天暖和一点儿，妈妈寄来了厚围巾，还有好多家乡零食！",
+          "pinyin": "Wèile ràng wǒ dōngtiān nuǎnhuo yìdiǎnr, māma jì lái le hòu wéijīn, hái yǒu hǎo duō jiāxiāng língshí!",
+          "english": "So I'd stay warmer this winter, Mom sent a thick scarf and tons of hometown snacks!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mei",
+          "chinese": "真让人感动！如果你给妈妈寄明信片，我也想一起寄一张。",
+          "pinyin": "Zhēn ràng rén gǎndòng! Rúguǒ nǐ gěi māma jì míngxìnpiàn, wǒ yě xiǎng yìqǐ jì yì zhāng.",
+          "english": "That's so touching! If you mail postcards to your mom, I'd love to send one too."
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Mailing postcards back home",
+      "setting": "Sending a thank-you parcel and postcards at the campus post office.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "chinese": "您好，请问您要寄什么？",
+          "pinyin": "Nín hǎo, qǐngwèn nín yào jì shénme?",
+          "english": "Hello, what would you like to mail?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我想把这些明信片和一盒茶叶寄回英国。",
+          "pinyin": "Wǒ xiǎng bǎ zhèxiē míngxìnpiàn hé yì hé cháyè jì huí Yīngguó.",
+          "english": "I'd like to mail these postcards and a box of tea leaves back to the UK.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Clerk",
+          "chinese": "好的，包裹很轻。如果寄航空，差不多十天左右就能收到。",
+          "pinyin": "Hǎo de, bāoguǒ hěn qīng. Rúguǒ jì hángkōng, chàbuduō shí tiān zuǒyòu jiù néng shōudào.",
+          "english": "Sure, the parcel is very light. If you send it airmail, it'll arrive in about ten days."
+        },
+        {
+          "speaker": "You",
+          "chinese": "太好了！为了早点儿收到，我就寄航空吧。",
+          "pinyin": "Tài hǎo le! Wèile zǎodiǎnr shōudào, wǒ jiù jì hángkōng ba.",
+          "english": "Great! So they receive it sooner, I'll send it airmail.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "寄",
+      "pinyin": "jì",
+      "meaning": "to mail, send",
+      "focus": "Roof 宀 + 奇 below",
+      "strokeNote": "Write the roof 宀 on top, then 大, then 可 underneath.",
+      "paths": ["M100 24 L100 42", "M42 44 L36 66", "M42 44 L158 44 L150 64", "M56 76 L144 76", "M100 58 Q92 88 54 102", "M100 84 L138 100", "M36 110 L164 110", "M54 128 L56 154", "M54 128 L98 128 L96 154", "M56 154 L96 154", "M136 110 L136 170 L116 156"]
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "meaning": "to bring; belt/ribbon",
+      "focus": "Top bars + roof + cloth 巾",
+      "strokeNote": "Top horizontal with three verticals, wide cover, then 巾 centered at the bottom.",
+      "paths": ["M36 56 L164 56", "M68 32 L68 78", "M100 28 L100 78", "M132 32 L132 78", "M34 94 L28 118", "M34 94 L166 94 L158 116", "M54 126 L54 162", "M54 126 L146 126 L146 160 L130 150", "M100 104 L100 174"]
+    },
+    {
+      "hanzi": "重",
+      "pinyin": "zhòng",
+      "meaning": "heavy; important",
+      "focus": "Top flick + horizontal + 里",
+      "strokeNote": "Write the short top flick, long horizontal bar, box, and finish with the center vertical and bottom bars.",
+      "paths": ["M134 26 Q102 36 62 42", "M32 62 L168 62", "M52 80 L56 122", "M52 80 L148 80 L144 122", "M54 100 L146 100", "M56 122 L144 122", "M100 36 L100 166", "M56 144 L144 144", "M34 166 L166 166"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l24-mom-sent",
+      "prompt": "Say “Mom mailed me a gift.”",
+      "english": "Mom mailed me a gift.",
+      "tokens": [
+        { "zh": "妈妈", "pinyin": "māma" },
+        { "zh": "给我", "pinyin": "gěi wǒ" },
+        { "zh": "寄来了", "pinyin": "jì lái le" },
+        { "zh": "礼物。", "pinyin": "lǐwù." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "寄来 shows the gift moved toward the speaker."
+    },
+    {
+      "id": "l24-ba-carry-in",
+      "prompt": "Say “Please carry the box inside.”",
+      "english": "Please carry the box inside.",
+      "tokens": [
+        { "zh": "请", "pinyin": "qǐng" },
+        { "zh": "把箱子", "pinyin": "bǎ xiāngzi" },
+        { "zh": "搬进来", "pinyin": "bān jìnlái" },
+        { "zh": "吧。", "pinyin": "ba." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "把 + 箱子 + 搬进来 (carry in toward speaker)."
+    },
+    {
+      "id": "l24-weile",
+      "prompt": "Say “In order to learn Chinese well, I practice every day.”",
+      "english": "In order to learn Chinese well, I practice every day.",
+      "tokens": [
+        { "zh": "为了", "pinyin": "wèile" },
+        { "zh": "学好汉语，", "pinyin": "xuéhǎo Hànyǔ," },
+        { "zh": "我每天", "pinyin": "wǒ měitiān" },
+        { "zh": "练习。", "pinyin": "liànxí." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "为了 + goal opens the sentence cleanly."
+    },
+    {
+      "id": "l24-ruguo-jiu",
+      "prompt": "Say “If you're free, come hang out at my place.”",
+      "english": "If you're free, come hang out at my place.",
+      "tokens": [
+        { "zh": "如果", "pinyin": "rúguǒ" },
+        { "zh": "你有空，", "pinyin": "nǐ yǒukòng," },
+        { "zh": "就来我家", "pinyin": "jiù lái wǒ jiā" },
+        { "zh": "玩吧。", "pinyin": "wán ba." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "如果…，就… links condition and result."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l24-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Express purpose: “In order to receive it sooner, I'll send it airmail.”",
+      "sentenceBefore": "",
+      "sentenceAfter": "早点儿收到，我就寄航空吧。",
+      "englishHint": "In order to receive it sooner, I'll send it airmail.",
+      "options": [
+        { "text": "为了", "explanation": "Correct! 为了 introduces the goal/purpose." },
+        { "text": "因为", "explanation": "因为 gives a past cause (“because”), whereas 为了 gives a future goal (“in order to”)." },
+        { "text": "虽然", "explanation": "虽然 means “although”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "You're inside the room inviting a friend to carry the box IN toward you.",
+      "sentenceBefore": "请把箱子搬",
+      "sentenceAfter": "吧！",
+      "englishHint": "Please carry the box in here!",
+      "options": [
+        { "text": "进来", "explanation": "Spot on! 来 shows movement TOWARD where the speaker is standing." },
+        { "text": "进去", "explanation": "进去 would mean moving AWAY from you (if you were standing outside)." },
+        { "text": "左右", "explanation": "左右 means “approximately”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. What did Mom send in the parcel?",
+      "audioText": "妈妈给我寄来了一条厚围巾和好多家乡零食。",
+      "englishHint": "Mom mailed me a thick scarf and lots of hometown snacks.",
+      "options": [
+        { "text": "A thick scarf and hometown snacks", "explanation": "Correct! 厚围巾 + 家乡零食." },
+        { "text": "A bicycle and a dictionary", "explanation": "Listen for 厚围巾 and 家乡零食." },
+        { "text": "Only postcards", "explanation": "She sent a scarf and snacks." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How long will airmail take?",
+      "audioText": "如果寄航空，差不多十天左右就能收到。",
+      "englishHint": "If you send it airmail, it will arrive in about ten days.",
+      "options": [
+        { "text": "About ten days", "explanation": "Yes! 差不多十天左右." },
+        { "text": "One month", "explanation": "Listen for 十天左右." },
+        { "text": "Two hours", "explanation": "It takes about ten days (十天左右)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend is carrying a super heavy package downstairs. Offer to help using 如果!",
+      "speakerLine": "这个包裹太重了，我一个人搬不动！",
+      "englishHint": "This parcel is too heavy — I can't carry it alone!",
+      "options": [
+        { "text": "别急，我马上下去帮你一起搬上来！", "explanation": "Warm and natural! Uses 搬上来 (carry up toward us)." },
+        { "text": "这个包裹很轻。", "explanation": "They just said it's too heavy!" },
+        { "text": "我把围巾洗干净了。", "explanation": "Offer to help carry the parcel!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your mom texts to ask if you received the parcel she mailed.",
+      "speakerLine": "你收到我寄的包裹了吗？",
+      "englishHint": "Did you receive the parcel I mailed?",
+      "options": [
+        { "text": "收到了！零食和围巾我都特别喜欢，谢谢妈妈！", "explanation": "Sweet and complete! Repeats 收到了 cleanly." },
+        { "text": "不收到。", "explanation": "Negate 收到 with 还没收到 (and here you got it!)." },
+        { "text": "请把包裹寄出去。", "explanation": "Confirm that you received it!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "真让人感动！",
+      "pinyin": "Zhēn ràng rén gǎndòng!",
+      "english": "That's really touching!",
+      "context": "Reacting to thoughtful gestures"
+    },
+    {
+      "chinese": "收到请告诉我！",
+      "pinyin": "Shōudào qǐng gàosu wǒ!",
+      "english": "Let me know when you get it!",
+      "context": "Sending parcels or messages"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l24-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Master all 16 words for parcels, couriers, and directional actions."
+    },
+    {
+      "id": "l24-grammar",
+      "title": "Directional 来/去, 为了, 如果 & 把 (2)",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Learn how 来/去 encode perspective, plus 为了, 如果…就…, and 把 + direction."
+    },
+    {
+      "id": "l24-pattern",
+      "title": "如果…就… builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Practice pairing conditions with results using 如果…就…."
+    },
+    {
+      "id": "l24-dialogue",
+      "title": "Care packages & postcards",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, inspect words, and try Role-Play."
+    },
+    {
+      "id": "l24-characters",
+      "title": "Mail, bring, and heavy",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 寄, 带, and 重."
+    },
+    {
+      "id": "l24-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four directional, 为了, and 如果 sentences."
+    },
+    {
+      "id": "l24-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 来 vs. 去, 为了, listening, and replies."
+    },
+    {
+      "id": "l24-phrases",
+      "title": "Touching & let me know",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two heartfelt expressions for staying in touch with family and friends."
+    },
+    {
+      "id": "l24-challenge",
+      "title": "Your parcel mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing directional complements, 为了, 如果, and 把."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l24-q1",
+      "prompt": "You are upstairs in your dorm calling a friend downstairs. Which means “bring the package up here to me”?",
+      "options": [
+        { "text": "把快递拿上来", "explanation": "Correct! 上 (up) + 来 (toward you upstairs)." },
+        { "text": "把快递拿上去", "explanation": "上去 means up and AWAY from you." },
+        { "text": "把快递拿下去", "explanation": "下去 means down and away." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-q2",
+      "prompt": "Which connector introduces a future goal (“in order to”)?",
+      "options": [
+        { "text": "为了", "explanation": "Spot on! 为了学好汉语 = in order to learn Chinese well." },
+        { "text": "差不多", "explanation": "差不多 means “almost”." },
+        { "text": "算了", "explanation": "算了 means “forget it”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-q3",
+      "prompt": "Where does 就 go in “If it's too heavy, I'll help you”?",
+      "options": [
+        { "text": "如果太重，我就帮你。", "explanation": "Yes! Subject (我) comes BEFORE 就." },
+        { "text": "如果太重，就我帮你。", "explanation": "Put 我 before 就: 我就帮你." },
+        { "text": "就如果太重，我帮你。", "explanation": "如果 starts the first clause; 就 goes in the second." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-q4",
+      "prompt": "What is the opposite of 重 (heavy)?",
+      "options": [
+        { "text": "轻 (qīng)", "explanation": "Correct! 轻 means light in weight." },
+        { "text": "冷 (lěng)", "explanation": "冷 means cold." },
+        { "text": "旧 (jiù)", "explanation": "旧 means old." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-q5",
+      "prompt": "What does 取快递 mean?",
+      "options": [
+        { "text": "Pick up a courier package", "explanation": "Spot on! Something students in China do almost every week." },
+        { "text": "Order fast food", "explanation": "Ordering fast food is 点外卖." },
+        { "text": "Ride a shared bike", "explanation": "That is 骑共享单车." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l24-q6",
+      "prompt": "How do you say “I haven't received the parcel yet”?",
+      "options": [
+        { "text": "我还没收到包裹。", "explanation": "Correct! 还没 + 收到 (no 了!)." },
+        { "text": "我还没收到包裹了。", "explanation": "Drop 了 when negating with 没!" },
+        { "text": "我不收到包裹。", "explanation": "Use 还没收到 for something that hasn't arrived yet." }
+      ],
+      "answer": 0
+    }
+  ]
+}

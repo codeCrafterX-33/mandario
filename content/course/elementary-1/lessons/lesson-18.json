@@ -1,0 +1,629 @@
+{
+  "slug": "four-hours-online",
+  "number": 18,
+  "unitNumber": 4,
+  "title": "Four hours online",
+  "chinese": "我上了四个小时的网",
+  "pinyin": "wǒ shàng le sì ge xiǎoshí de wǎng",
+  "subtitle": "Say how long actions last with duration complements and soften actions with verb reduplication.",
+  "minutes": 20,
+  "color": "blue",
+  "defaultPinyin": true,
+  "goals": [
+    "Express how long an action lasts with Verb + 了 + Duration + (的) + Object",
+    "Handle separable verbs like 上网, 吃饭, and 睡觉 with duration",
+    "Use verb reduplication (看看 / 休息休息) to sound relaxed and polite"
+  ],
+  "words": [
+    {
+      "hanzi": "上网",
+      "pinyin": "shàngwǎng",
+      "pos": "v.",
+      "meaning": "to go online, surf the internet",
+      "hint": "Separable verb (上 + 网): 上了四个小时的网.",
+      "example": { "zh": "我昨天上了四个小时的网。", "pinyin": "Wǒ zuótiān shàng le sì ge xiǎoshí de wǎng.", "en": "Yesterday I spent four hours online." }
+    },
+    {
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "pos": "n.",
+      "meaning": "hour (duration)",
+      "hint": "Always needs 个: 一个小时, 两个小时 (contrast with 点 for clock time!).",
+      "example": { "zh": "我每天学习两个小时汉语。", "pinyin": "Wǒ měitiān xuéxí liǎng ge xiǎoshí Hànyǔ.", "en": "I study Chinese for two hours every day." }
+    },
+    {
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "pos": "n.",
+      "meaning": "minute (duration)",
+      "hint": "No 个 needed: 十五分钟 (15 minutes).",
+      "example": { "zh": "我等了二十分钟。", "pinyin": "Wǒ děng le èrshí fēnzhōng.", "en": "I waited for twenty minutes." }
+    },
+    {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "pos": "n.",
+      "meaning": "computer",
+      "hint": "Literally “electric brain”.",
+      "example": { "zh": "我用电脑写作业。", "pinyin": "Wǒ yòng diànnǎo xiě zuòyè.", "en": "I use my computer to do homework." }
+    },
+    {
+      "hanzi": "作业",
+      "pinyin": "zuòyè",
+      "pos": "n.",
+      "meaning": "homework, assignment",
+      "hint": "写作业 / 做作业 = do homework.",
+      "example": { "zh": "今天作业不多。", "pinyin": "Jīntiān zuòyè bù duō.", "en": "There isn't much homework today." }
+    },
+    {
+      "hanzi": "聊天",
+      "pinyin": "liáotiān",
+      "pos": "v.",
+      "meaning": "to chat",
+      "hint": "Separable verb: 聊了一个小时的天.",
+      "example": { "zh": "我们聊了一个小时的天。", "pinyin": "Wǒmen liáo le yí ge xiǎoshí de tiān.", "en": "We chatted for an hour." }
+    },
+    {
+      "hanzi": "查",
+      "pinyin": "chá",
+      "pos": "v.",
+      "meaning": "to look up, to check",
+      "hint": "查资料 = look up information; 查词典 = check a dictionary.",
+      "example": { "zh": "我上网查了查资料。", "pinyin": "Wǒ shàngwǎng chá le chá zīliào.", "en": "I went online to look up some info." }
+    },
+    {
+      "hanzi": "资料",
+      "pinyin": "zīliào",
+      "pos": "n.",
+      "meaning": "materials, data, information",
+      "hint": "学习资料 = study materials.",
+      "example": { "zh": "网上有很多学习资料。", "pinyin": "Wǎngshàng yǒu hěn duō xuéxí zīliào.", "en": "There are lots of study materials online." }
+    },
+    {
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "pos": "n.",
+      "meaning": "movie, film",
+      "hint": "看电影 = watch a movie.",
+      "example": { "zh": "我看了一部中国电影。", "pinyin": "Wǒ kàn le yí bù Zhōngguó diànyǐng.", "en": "I watched a Chinese movie." }
+    },
+    {
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "pos": "n.",
+      "meaning": "music",
+      "hint": "Notice 乐 is pronounced yuè here (not lè!).",
+      "example": { "zh": "听听音乐可以放松一下。", "pinyin": "Tīngting yīnyuè kěyǐ fàngsōng yíxià.", "en": "Listening to music for a bit helps you relax." }
+    },
+    {
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing",
+      "pos": "n.",
+      "meaning": "eyes",
+      "hint": "Second syllable is neutral.",
+      "example": { "zh": "看太久电脑对眼睛不好。", "pinyin": "Kàn tài jiǔ diànnǎo duì yǎnjing bù hǎo.", "en": "Looking at the computer too long is bad for your eyes." }
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "pos": "adj.",
+      "meaning": "long (in time)",
+      "hint": "多久 = how long (time).",
+      "example": { "zh": "你学汉语学了多久？", "pinyin": "Nǐ xué Hànyǔ xué le duō jiǔ?", "en": "How long have you studied Chinese?" }
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "pos": "v.",
+      "meaning": "to exercise, work out",
+      "hint": "锻炼锻炼 = get a bit of exercise.",
+      "example": { "zh": "每天应该出去锻炼锻炼。", "pinyin": "Měitiān yīnggāi chūqù duànliàn duànliàn.", "en": "You should go out and get some exercise every day." }
+    },
+    {
+      "hanzi": "放松",
+      "pinyin": "fàngsōng",
+      "pos": "v.",
+      "meaning": "to relax, unwind",
+      "hint": "放松一下 / 放松放松.",
+      "example": { "zh": "周末要好好放松放松。", "pinyin": "Zhōumò yào hǎohāo fàngsōng fàngsōng.", "en": "On the weekend you should really relax." }
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "pos": "v.",
+      "meaning": "to wait",
+      "hint": "等一下 / 等了十分钟.",
+      "example": { "zh": "请你等我五分钟。", "pinyin": "Qǐng nǐ děng wǒ wǔ fēnzhōng.", "en": "Please wait five minutes for me." }
+    },
+    {
+      "hanzi": "新闻",
+      "pinyin": "xīnwén",
+      "pos": "n.",
+      "meaning": "news",
+      "hint": "看新闻 = read/watch the news.",
+      "example": { "zh": "我早上喜欢看看新闻。", "pinyin": "Wǒ zǎoshang xǐhuan kànkan xīnwén.", "en": "In the morning I like browsing the news." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g18-duration",
+      "title": "Duration complements (how long an action lasts)",
+      "formula": "[Subject] + [Verb] + 了 + [Duration] + (的) + [Object]",
+      "summary": "Place the duration RIGHT after the verb (and before the object). With separable verbs like 上网 or 睡觉, split the verb open and put the duration inside: 上了四个小时的网, 睡了八个小时的觉.",
+      "examples": [
+        { "zh": "我上了四个小时的网。", "pinyin": "Wǒ shàng le sì ge xiǎoshí de wǎng.", "en": "I spent four hours online." },
+        { "zh": "她学习了两个小时的汉语。", "pinyin": "Tā xuéxí le liǎng ge xiǎoshí de Hànyǔ.", "en": "She studied Chinese for two hours." },
+        { "zh": "我睡了八个小时。", "pinyin": "Wǒ shuì le bā ge xiǎoshí.", "en": "I slept for eight hours." }
+      ],
+      "watchOut": "Never put duration before the verb like *我四个小时上网 — duration always comes AFTER the verb!"
+    },
+    {
+      "id": "g18-redup-verb",
+      "title": "Verb reduplication (AA / ABAB) for a light, casual tone",
+      "formula": "1-syllable: V + V (看看, 听听)  ·  2-syllable: AB + AB (休息休息, 放松放松)",
+      "summary": "Repeating a verb softens it to mean “a little bit / briefly / give it a try” — much like adding 一下. In AA verbs, the second syllable becomes neutral tone (kànkan).",
+      "examples": [
+        { "zh": "你休息休息吧！", "pinyin": "Nǐ xiūxi xiūxi ba!", "en": "Take a little rest!" },
+        { "zh": "我先看看新闻，听听音乐。", "pinyin": "Wǒ xiān kànkan xīnwén, tīngting yīnyuè.", "en": "First I'll browse the news and listen to a bit of music." }
+      ]
+    },
+    {
+      "id": "g18-dian-xiaoshi",
+      "title": "Clock time (点) vs. Duration (个小时)",
+      "formula": "两点 = 2:00 (point in time)  vs.  两个小时 = 2 hours (length of time)",
+      "summary": "点 tells you what the clock says; 个小时 tells you how long something lasted.",
+      "examples": [
+        { "zh": "我两点去看电影。", "pinyin": "Wǒ liǎng diǎn qù kàn diànyǐng.", "en": "I'm going to see a movie at 2:00." },
+        { "zh": "这个电影看了两个小时。", "pinyin": "Zhège diànyǐng kàn le liǎng ge xiǎoshí.", "en": "I watched this movie for two hours." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Subject] + [Verb]了 + [Duration] + [Object]",
+    "slots": [
+      {
+        "id": "subject",
+        "label": "Person",
+        "options": [
+          { "zh": "我昨天", "pinyin": "Wǒ zuótiān", "en": "Yesterday I" },
+          { "zh": "他周末", "pinyin": "Tā zhōumò", "en": "Over the weekend he" }
+        ]
+      },
+      {
+        "id": "verb",
+        "label": "Action",
+        "options": [
+          { "zh": "上了", "pinyin": "shàng le", "en": "spent … online" },
+          { "zh": "听了", "pinyin": "tīng le", "en": "listened to" },
+          { "zh": "聊了", "pinyin": "liáo le", "en": "chatted for" }
+        ]
+      },
+      {
+        "id": "duration",
+        "label": "Duration",
+        "options": [
+          { "zh": "半个小时", "pinyin": "bàn ge xiǎoshí", "en": "half an hour" },
+          { "zh": "两个小时", "pinyin": "liǎng ge xiǎoshí", "en": "two hours" },
+          { "zh": "四个小时", "pinyin": "sì ge xiǎoshí", "en": "four hours" }
+        ]
+      },
+      {
+        "id": "object",
+        "label": "Object",
+        "options": [
+          { "zh": "的网", "pinyin": "de wǎng", "en": "(online)" },
+          { "zh": "的音乐", "pinyin": "de yīnyuè", "en": "of music" },
+          { "zh": "的天", "pinyin": "de tiān", "en": "(chatting)" }
+        ]
+      }
+    ],
+    "zhTemplate": "{subject}{verb}{duration}{object}。",
+    "pinyinTemplate": "{subject} {verb} {duration} {object}.",
+    "enTemplate": "{subject} {verb} {duration} {object}.",
+    "noteTitle": "Duration sits right after the verb",
+    "noteBody": "Put 了 + duration right after the verb, then connect the noun with 的: 上了四个小时的网."
+  },
+  "dialogue": [
+    {
+      "speaker": "Mei",
+      "chinese": "你今天怎么一直坐在电脑前面？",
+      "pinyin": "Nǐ jīntiān zěnme yìzhí zuò zài diànnǎo qiánmian?",
+      "english": "How come you've been sitting in front of the computer all day?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我上了四个小时的网，先查资料写作业，然后和朋友聊了半个小时的天。",
+      "pinyin": "Wǒ shàng le sì ge xiǎoshí de wǎng, xiān chá zīliào xiě zuòyè, ránhòu hé péngyou liáo le bàn ge xiǎoshí de tiān.",
+      "english": "I spent four hours online — first looking up materials for homework, then chatting with a friend for half an hour.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Mei",
+      "chinese": "四个小时太久了！对眼睛不好，你快休息休息吧。",
+      "pinyin": "Sì ge xiǎoshí tài jiǔ le! Duì yǎnjing bù hǎo, nǐ kuài xiūxi xiūxi ba.",
+      "english": "Four hours is too long! It's bad for your eyes — take a little rest!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "好，我听听音乐，再出去锻炼锻炼。",
+      "pinyin": "Hǎo, wǒ tīngting yīnyuè, zài chūqù duànliàn duànliàn.",
+      "english": "Okay, I'll listen to some music and then go outside to get a little exercise.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Four hours at the computer",
+      "setting": "Mei checks in on you after a long study session in the dorm.",
+      "lines": [
+        {
+          "speaker": "Mei",
+          "chinese": "你今天怎么一直坐在电脑前面？",
+          "pinyin": "Nǐ jīntiān zěnme yìzhí zuò zài diànnǎo qiánmian?",
+          "english": "How come you've been sitting in front of the computer all day?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我上了四个小时的网，先查资料写作业，然后和朋友聊了半个小时的天。",
+          "pinyin": "Wǒ shàng le sì ge xiǎoshí de wǎng, xiān chá zīliào xiě zuòyè, ránhòu hé péngyou liáo le bàn ge xiǎoshí de tiān.",
+          "english": "I spent four hours online — first looking up materials for homework, then chatting with a friend for half an hour.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mei",
+          "chinese": "四个小时太久了！对眼睛不好，你快休息休息吧。",
+          "pinyin": "Sì ge xiǎoshí tài jiǔ le! Duì yǎnjing bù hǎo, nǐ kuài xiūxi xiūxi ba.",
+          "english": "Four hours is too long! It's bad for your eyes — take a little rest!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "好，我听听音乐，再出去锻炼锻炼。",
+          "pinyin": "Hǎo, wǒ tīngting yīnyuè, zài chūqù duànliàn duànliàn.",
+          "english": "Okay, I'll listen to some music and then go outside to get a little exercise.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Unwinding after class",
+      "setting": "Comparing how long you spent on homework and movies.",
+      "lines": [
+        {
+          "speaker": "Hao",
+          "chinese": "你昨天写作业写了多久？",
+          "pinyin": "Nǐ zuótiān xiě zuòyè xiě le duō jiǔ?",
+          "english": "How long did you spend doing homework yesterday?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我写了两个小时，然后看了一部中国电影。",
+          "pinyin": "Wǒ xiě le liǎng ge xiǎoshí, ránhòu kàn le yí bù Zhōngguó diànyǐng.",
+          "english": "I wrote for two hours, then watched a Chinese movie.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "真会安排时间！我昨天等朋友等了二十分钟，我们就一起去喝咖啡了。",
+          "pinyin": "Zhēn huì ānpái shíjiān! Wǒ zuótiān děng péngyou děng le èrshí fēnzhōng, wǒmen jiù yìqǐ qù hē kāfēi le.",
+          "english": "Great time management! Yesterday I waited twenty minutes for my friend, and then we went for coffee together."
+        },
+        {
+          "speaker": "You",
+          "chinese": "学习以后应该放松放松，这样效率更高！",
+          "pinyin": "Xuéxí yǐhòu yīnggāi fàngsōng fàngsōng, zhèyàng xiàolǜ gèng gāo!",
+          "english": "After studying you should relax a bit — that way you're even more productive!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "网",
+      "pinyin": "wǎng",
+      "meaning": "net, internet",
+      "focus": "Outer frame + two crosses inside",
+      "strokeNote": "Draw the outer frame first, then fill in the two criss-crossing net knots inside.",
+      "paths": ["M42 42 L42 168", "M42 42 L158 42 L158 166 L136 154", "M84 68 L62 132", "M64 82 L88 122", "M128 68 L104 132", "M108 82 L134 122"]
+    },
+    {
+      "hanzi": "电",
+      "pinyin": "diàn",
+      "meaning": "electricity",
+      "focus": "日 box + curved sweeping hook",
+      "strokeNote": "Write the box first, then slice straight through the middle and curve out to the right with an upward hook.",
+      "paths": ["M52 58 L56 122", "M52 58 L146 58 L142 122", "M54 90 L144 90", "M56 122 L142 122", "M100 28 L100 144 Q100 166 132 166 L166 166 L164 146"]
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "meaning": "long (time)",
+      "focus": "3 sweeping strokes",
+      "strokeNote": "Top left-sweep, angled turn-sweep, then the wide right-falling leg.",
+      "paths": ["M88 30 Q74 68 48 96", "M82 54 L132 54 Q108 118 42 166", "M88 98 Q122 140 168 166"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l18-four-hours",
+      "prompt": "Say “I spent four hours online.”",
+      "english": "I spent four hours online.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "上了", "pinyin": "shàng le" },
+        { "zh": "四个小时", "pinyin": "sì ge xiǎoshí" },
+        { "zh": "的网。", "pinyin": "de wǎng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Split 上网 to insert the duration: 上了 + 四个小时 + 的网."
+    },
+    {
+      "id": "l18-wait-20",
+      "prompt": "Say “I waited for twenty minutes.”",
+      "english": "I waited for twenty minutes.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "等了", "pinyin": "děng le" },
+        { "zh": "二十", "pinyin": "èrshí" },
+        { "zh": "分钟。", "pinyin": "fēnzhōng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Verb + 了 + duration (二十分钟, no 个 needed before 分钟)."
+    },
+    {
+      "id": "l18-rest-redup",
+      "prompt": "Tell a friend: “Take a little rest!”",
+      "english": "Take a little rest!",
+      "tokens": [
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "快", "pinyin": "kuài" },
+        { "zh": "休息休息", "pinyin": "xiūxi xiūxi" },
+        { "zh": "吧！", "pinyin": "ba!" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "2-syllable verbs reduplicate as ABAB: 休息休息."
+    },
+    {
+      "id": "l18-how-long",
+      "prompt": "Ask “How long have you studied Chinese?”",
+      "english": "How long have you studied Chinese?",
+      "tokens": [
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "学汉语", "pinyin": "xué Hànyǔ" },
+        { "zh": "学了", "pinyin": "xué le" },
+        { "zh": "多久？", "pinyin": "duō jiǔ?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Repeat the verb (学汉语学了多久) when both an object and duration appear!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l18-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Say “I studied for two hours” (duration, not 2:00 o'clock).",
+      "sentenceBefore": "我学习了两个",
+      "sentenceAfter": "。",
+      "englishHint": "I studied for two hours.",
+      "options": [
+        { "text": "小时", "explanation": "Correct! 两个小时 = two hours (duration)." },
+        { "text": "点", "explanation": "两点 means 2:00 on the clock, not two hours." },
+        { "text": "号", "explanation": "号 is for calendar dates." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Choose the right ABAB reduplication for “relax a bit”.",
+      "sentenceBefore": "周末我们应该好好",
+      "sentenceAfter": "。",
+      "englishHint": "On the weekend we should really relax a bit.",
+      "options": [
+        { "text": "放松放松", "explanation": "Spot on! Two-syllable verbs reduplicate as ABAB: 放松放松." },
+        { "text": "放放松松", "explanation": "AABB is for adjectives (高高兴兴), not verbs!" },
+        { "text": "放松了放松", "explanation": "For general advice, use 放松放松 without 了." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. How long did they chat with their friend?",
+      "audioText": "我和朋友聊了半个小时的天，很开心。",
+      "englishHint": "I chatted with my friend for half an hour — so happy.",
+      "options": [
+        { "text": "Half an hour", "explanation": "Correct! 半个小时 = half an hour." },
+        { "text": "Four hours", "explanation": "Listen for 半个小时." },
+        { "text": "Ten minutes", "explanation": "They said 半个小时 (half an hour)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. Why does the speaker say to take a break?",
+      "audioText": "看太久电脑对眼睛不好，你休息休息吧。",
+      "englishHint": "Looking at the computer too long is bad for your eyes — take a little rest.",
+      "options": [
+        { "text": "It is bad for the eyes", "explanation": "Yes! 对眼睛不好 = bad for your eyes." },
+        { "text": "The computer is broken", "explanation": "Listen for 对眼睛不好." },
+        { "text": "Class is starting", "explanation": "They are worried about your eyes (眼睛)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "A friend asks how long you spent on homework yesterday. Reply with a duration complement.",
+      "speakerLine": "你昨天写作业写了多久？",
+      "englishHint": "How long did you spend doing homework yesterday?",
+      "options": [
+        { "text": "我写了两个小时，然后听听音乐放松了一下。", "explanation": "Natural and complete! Uses 写了两个小时 + 听听音乐." },
+        { "text": "我两点写作业。", "explanation": "两点 tells when you started, not how long it took!" },
+        { "text": "我买了两斤苹果。", "explanation": "Answer about how long you did homework." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your roommate has been studying nonstop for three hours. Suggest a light break!",
+      "speakerLine": "我眼睛有点儿累了。",
+      "englishHint": "My eyes are getting a bit tired.",
+      "options": [
+        { "text": "快休息休息，我们出去走走吧！", "explanation": "Warm and idiomatic! Uses both 休息休息 and 走走." },
+        { "text": "你再上四个小时的网吧！", "explanation": "Four more hours online won't help tired eyes!" },
+        { "text": "请问，图书馆在哪儿？", "explanation": "Suggest taking a break instead." }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "休息休息吧！",
+      "pinyin": "Xiūxi xiūxi ba!",
+      "english": "Take a little break!",
+      "context": "Caring for friends"
+    },
+    {
+      "chinese": "等我五分钟！",
+      "pinyin": "Děng wǒ wǔ fēnzhōng!",
+      "english": "Wait five minutes for me!",
+      "context": "Meeting up"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l18-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Learn all 16 words for digital life, durations, and taking a breather."
+    },
+    {
+      "id": "l18-grammar",
+      "title": "Duration & reduplication",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Master duration complements, 个小时 vs. 点, and casual verb reduplication."
+    },
+    {
+      "id": "l18-pattern",
+      "title": "Duration sentence mixer",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Combine actions, durations, and separable objects to lock in the rhythm."
+    },
+    {
+      "id": "l18-dialogue",
+      "title": "Screen time & breaks",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both dialogues, tap underlined words to save them, and try Role-Play."
+    },
+    {
+      "id": "l18-characters",
+      "title": "Net, electric, and long",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 网, 电, and 久."
+    },
+    {
+      "id": "l18-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Arrange four duration and reduplication sentences into natural order."
+    },
+    {
+      "id": "l18-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing duration complements, reduplication, and listening."
+    },
+    {
+      "id": "l18-phrases",
+      "title": "Take a breather",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two everyday phrases for pacing your day and meeting friends."
+    },
+    {
+      "id": "l18-challenge",
+      "title": "Your time-management mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing duration complements and verb reduplication."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l18-q1",
+      "prompt": "How do you say “I spent four hours online”?",
+      "options": [
+        { "text": "我上了四个小时的网。", "explanation": "Correct! Split 上网 and put 四个小时的 right inside." },
+        { "text": "我四个小时上网了。", "explanation": "Duration must come AFTER the verb." },
+        { "text": "我上了四点的网。", "explanation": "四点 is 4:00 o'clock, not four hours." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-q2",
+      "prompt": "Which sentence means “I waited for ten minutes”?",
+      "options": [
+        { "text": "我等了十分钟。", "explanation": "Spot on! No 个 needed before 分钟." },
+        { "text": "我等了十个分钟。", "explanation": "Omit 个 before 分钟: 十分钟." },
+        { "text": "我十分钟等了。", "explanation": "Put duration after the verb 等了." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-q3",
+      "prompt": "What is the correct reduplication of the two-syllable verb 锻炼 (to exercise)?",
+      "options": [
+        { "text": "锻炼锻炼", "explanation": "Yes! Two-syllable verbs use ABAB." },
+        { "text": "锻锻炼炼", "explanation": "AABB is for adjectives, not verbs." },
+        { "text": "锻炼炼", "explanation": "Repeat both syllables: 锻炼锻炼." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-q4",
+      "prompt": "What does 看看 mean in “我先看看新闻”?",
+      "options": [
+        { "text": "Browse / take a quick look at", "explanation": "Correct! AA reduplication makes the action light and casual." },
+        { "text": "Look twice strictly", "explanation": "It softens the tone rather than counting literally." },
+        { "text": "Stop looking", "explanation": "It means “take a quick look”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-q5",
+      "prompt": "Which phrase asks “how long (time)”?",
+      "options": [
+        { "text": "多久", "explanation": "Yes! 多久 = how long." },
+        { "text": "多少斤", "explanation": "That asks weight." },
+        { "text": "几号", "explanation": "That asks the date." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l18-q6",
+      "prompt": "Which sentence correctly distinguishes 2:00 PM from 2 hours?",
+      "options": [
+        { "text": "我下午两点看电影，看了两个小时。", "explanation": "Spot on! 两点 = 2:00; 两个小时 = 2 hours." },
+        { "text": "我下午两个小时看电影，看了两点。", "explanation": "Those two are swapped!" },
+        { "text": "我下午二点看电影，看了二小时。", "explanation": "Use 两点 and 两个小时." }
+      ],
+      "answer": 0
+    }
+  ]
+}

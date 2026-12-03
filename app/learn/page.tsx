@@ -1,7 +1,92 @@
 import Link from 'next/link';
-import { chineseLessons } from '@/lib/chinese-course';
+import {
+  courseTrackList,
+  courseTracks,
+  resolveCourseTrack,
+} from '@/lib/chinese-course';
+import { BookShelfHero } from '@/components/learn/BookShelfHero';
+import { CourseLibraryLanding } from '@/components/learn/CourseLibraryLanding';
+import { CourseRoadmap } from '@/components/learn/CourseRoadmap';
+import { HskLevelsLanding } from '@/components/learn/HskLevelsLanding';
+import '@/components/learn/course-library.css';
 import '@/components/learn/learn.css';
-export const metadata = { title: 'Learn Chinese · Mandario', description: 'Small, playful Chinese lessons with tones, conversations and hands-on challenges.' };
-export default function LearnPage() {
-  return <main className="learn-shell"><div className="learn-wrap"><header className="learn-hero"><div><p className="learn-eyebrow">THE MANDARIO LANGUAGE PLAYGROUND</p><h1>Small steps.<br /><em>Real conversations.</em></h1><p>Touch a tone. Build a sentence. Say your first hello.<br />Chinese feels better when you get to play with it.</p><Link className="learn-action" href="/learn/your-first-hello">Let’s say hello →</Link></div><svg viewBox="0 0 320 300" role="img" aria-label="Two smiling speech bubbles saying hello"><circle cx="160" cy="150" r="135" fill="#f0c669"/><path d="M45 60Q45 40 70 40H240Q265 40 265 65V145Q265 170 240 170H125L80 200V170H70Q45 170 45 145Z" fill="#fffaf0" stroke="#28261f" strokeWidth="3"/><text x="155" y="125" textAnchor="middle" fontSize="55" fill="#bd4938">你好!</text><path d="M140 200Q140 180 160 180H280Q300 180 300 200V245Q300 265 280 265H260L270 285L235 265H160Q140 265 140 245Z" fill="#84b7bd" stroke="#28261f" strokeWidth="3"/><circle cx="190" cy="215" r="5"/><circle cx="250" cy="215" r="5"/><path d="M200 235Q220 250 240 235" fill="none" stroke="#28261f" strokeWidth="4" strokeLinecap="round"/><path d="M30 225L35 210L40 225L55 230L40 235L35 250L30 235L15 230Z" fill="#bd4938"/></svg></header><div className="learn-section-heading"><div><p className="learn-eyebrow">YOUR FIRST ADVENTURES</p><h2>A little practice goes a long way.</h2></div><p>Two playable lessons to explore.<br />Start at lesson 1 or peek ahead at lesson 8.</p></div><div className="learn-course-grid">{chineseLessons.map(lesson=><Link key={lesson.slug} href={`/learn/${lesson.slug}`} className={`learn-course-card learn-${lesson.color}`}><span className="learn-eyebrow">LESSON {String(lesson.number).padStart(2,'0')} · ABOUT {lesson.minutes} MIN</span><strong lang="zh-CN">{lesson.chinese}</strong><span>{lesson.pinyin}</span><h3>{lesson.title}</h3><p>{lesson.subtitle}</p><ul>{lesson.goals.map(goal=><li key={goal}>{goal}</li>)}</ul><b>Open adventure ↗</b></Link>)}</div><aside className="learn-note"><strong>A textbook-inspired path, made for exploring.</strong><p>These original activities follow topics from Developing Chinese, Elementary Comprehensive Course I. This pilot includes lessons 1 and 8; the rest of the course is still to come. Practice audio uses your browser’s Chinese voice. Lesson stamps save on this device.</p></aside></div></main>;
+
+export const metadata = {
+  title: 'Learn Chinese · Mandario',
+  description:
+    'Structured Mandarin pathways featuring Mandario HSK 1–6 and Elementary Comprehensive I with an interactive 3D textbook shelf, tones, grammar guides, character tracing, and conversations.',
+};
+
+export default async function LearnPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ track?: string }>;
+}) {
+  const { track: requestedTrack } = await searchParams;
+
+  if (requestedTrack === 'hsk') {
+    return <HskLevelsLanding hsk1Track={courseTracks['hsk-1']} />;
+  }
+
+  const hasExplicitTrack =
+    requestedTrack === 'elementary-1' || requestedTrack === 'hsk-1';
+
+  if (!hasExplicitTrack) {
+    return <CourseLibraryLanding tracks={courseTrackList} />;
+  }
+
+  const activeTrack = resolveCourseTrack(requestedTrack);
+  const isHsk = activeTrack.id === 'hsk-1';
+
+  return (
+    <div className="learn-page">
+      <div className="lib-track-topbar">
+        <div
+          className="lib-track-topbar-inner"
+          role="navigation"
+          aria-label="Course library navigation"
+        >
+          <Link
+            href={isHsk ? '/learn?track=hsk' : '/learn'}
+            prefetch={false}
+            className="lib-back-link"
+          >
+            {isHsk ? '← All HSK Levels' : '← All Course Books'}
+          </Link>
+          <Link
+            href={isHsk ? '/learn' : '/learn?track=hsk'}
+            prefetch={false}
+            className="lib-switch-link"
+          >
+            {isHsk ? 'All Course Books →' : 'Browse Mandario HSK →'}
+          </Link>
+        </div>
+      </div>
+
+      <BookShelfHero
+        key={`shelf-${activeTrack.id}`}
+        lessons={activeTrack.lessons}
+        topBadge={activeTrack.badge}
+        brandZh={activeTrack.chineseTitle}
+      />
+
+      <main className="learn-shell">
+        <div className="learn-wrap">
+          <CourseRoadmap
+            key={`roadmap-${activeTrack.id}`}
+            units={activeTrack.units}
+            lessons={activeTrack.lessons}
+            trackId={activeTrack.id}
+            syllabusEyebrow={activeTrack.syllabusEyebrow}
+            syllabusHeading={activeTrack.syllabusHeading}
+          />
+
+          <aside className="learn-note">
+            <strong>{activeTrack.noteTitle}</strong>
+            <p>{activeTrack.noteBody}</p>
+          </aside>
+        </div>
+      </main>
+    </div>
+  );
 }

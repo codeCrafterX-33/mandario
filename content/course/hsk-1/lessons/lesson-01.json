@@ -1,0 +1,639 @@
+{
+  "trackId": "hsk-1",
+  "slug": "hsk1-first-connections",
+  "number": 1,
+  "unitNumber": 1,
+  "title": "First connections",
+  "chinese": "初次见面",
+  "pinyin": "chūcì jiànmiàn",
+  "subtitle": "Greet new friends and hosts warmly, share your name, and exchange polite replies.",
+  "minutes": 18,
+  "color": "coral",
+  "defaultPinyin": true,
+  "goals": [
+    "Hear and produce the four Mandarin tones, third-tone sandhi (你好 ní hǎo), and neutral-tone endings",
+    "Greet peers (你好) vs. elders or hosts (您好), introduce yourself (我叫…), and ask names (你叫什么名字？)",
+    "Reply naturally to thanks (谢谢 ↔ 不客气) and apologies (对不起 ↔ 没关系), and say goodbye (再见)"
+  ],
+  "phonetics": {
+    "mode": "tones",
+    "items": [
+      {
+        "id": "hsk1-l1-tone-1",
+        "label": "mā",
+        "badge": "1st tone",
+        "chinese": "妈",
+        "pinyin": "mā",
+        "meaning": "mother",
+        "hint": "High and level — hold one steady pitch without dipping.",
+        "contourPath": "M20 25 L180 25"
+      },
+      {
+        "id": "hsk1-l1-tone-2",
+        "label": "má",
+        "badge": "2nd tone",
+        "chinese": "麻",
+        "pinyin": "má",
+        "meaning": "hemp",
+        "hint": "Rising upward from mid to high, like asking “Hm?”",
+        "contourPath": "M20 80 L180 20"
+      },
+      {
+        "id": "hsk1-l1-tone-3",
+        "label": "mǎ",
+        "badge": "3rd tone",
+        "chinese": "马",
+        "pinyin": "mǎ",
+        "meaning": "horse",
+        "hint": "Low and dipping — in fast speech it stays low before other tones.",
+        "contourPath": "M20 45 Q95 125 180 30"
+      },
+      {
+        "id": "hsk1-l1-tone-4",
+        "label": "mà",
+        "badge": "4th tone",
+        "chinese": "骂",
+        "pinyin": "mà",
+        "meaning": "scold",
+        "hint": "Sharp fall from top to bottom, crisp and decisive.",
+        "contourPath": "M20 20 L180 90"
+      }
+    ],
+    "tipTitle": "Spoken tone shifts: 你好 (ní hǎo) & 不客气 (bú kèqi)",
+    "tipBody": "Two 3rd tones in a row turn the first into a rising 2nd tone in speech: 你好 sounds like ní hǎo, and 很好 sounds like hén hǎo. Also, 不 (bù) shifts to 2nd tone (bú) before a 4th tone, so 不客气 is pronounced bú kèqi.",
+    "tipAudioText": "你好！不客气。"
+  },
+  "words": [
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pos": "pron.",
+      "meaning": "I, me",
+      "hint": "3rd tone. Used for yourself in every sentence.",
+      "example": { "zh": "我叫林安。", "pinyin": "Wǒ jiào Lín Ān.", "en": "My name is Lin An." }
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "pos": "pron.",
+      "meaning": "you (everyday)",
+      "hint": "Use with peers, classmates, and friends.",
+      "example": { "zh": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "en": "What is your name?" }
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "pos": "pron.",
+      "meaning": "you (polite / respectful)",
+      "hint": "2nd tone. 你 over 心 (heart) — use for elders, teachers, and hosts.",
+      "example": { "zh": "您好！谢谢您。", "pinyin": "Nín hǎo! Xièxie nín.", "en": "Hello! Thank you." }
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "pos": "adj.",
+      "meaning": "good, well, fine",
+      "hint": "3rd tone. Pairs with 你 or 您 to form a greeting.",
+      "example": { "zh": "我很好。", "pinyin": "Wǒ hěn hǎo.", "en": "I am very well." }
+    },
+    {
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "acceptedPinyin": ["ní hǎo"],
+      "pos": "phrase",
+      "meaning": "hello",
+      "hint": "Written nǐ hǎo, spoken ní hǎo due to 3rd-tone sandhi.",
+      "example": { "zh": "你好！认识你很高兴。", "pinyin": "Nǐ hǎo! Rènshi nǐ hěn gāoxìng.", "en": "Hello! Nice to meet you." }
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "pos": "v.",
+      "meaning": "to be called",
+      "hint": "4th tone. Put your name right after 叫: 我叫…",
+      "example": { "zh": "我叫林安。", "pinyin": "Wǒ jiào Lín Ān.", "en": "I'm called Lin An." }
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "acceptedPinyin": ["shénmé"],
+      "pos": "pron.",
+      "meaning": "what",
+      "hint": "Stays in the exact spot where the answer goes.",
+      "example": { "zh": "你叫什么？", "pinyin": "Nǐ jiào shénme?", "en": "What are you called?" }
+    },
+    {
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "acceptedPinyin": ["míngzì"],
+      "pos": "n.",
+      "meaning": "name",
+      "hint": "Second syllable 字 softens to a neutral tone in speech.",
+      "example": { "zh": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "en": "What is your name?" }
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "pos": "adv.",
+      "meaning": "very",
+      "hint": "Links a subject to an adjective smoothly: 很高兴, 很好.",
+      "example": { "zh": "很高兴认识你！", "pinyin": "Hěn gāoxìng rènshi nǐ!", "en": "Very happy to meet you!" }
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "pos": "adj.",
+      "meaning": "happy, glad",
+      "hint": "1st tone + 4th tone. Key word in 认识你很高兴.",
+      "example": { "zh": "我很高兴。", "pinyin": "Wǒ hěn gāoxìng.", "en": "I am very happy." }
+    },
+    {
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "acceptedPinyin": ["rènshí"],
+      "pos": "v.",
+      "meaning": "to know, to meet (someone)",
+      "hint": "4th tone + neutral tone. Used for getting to know people.",
+      "example": { "zh": "认识你很高兴。", "pinyin": "Rènshi nǐ hěn gāoxìng.", "en": "Nice to meet you." }
+    },
+    {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "acceptedPinyin": ["xièxiè"],
+      "pos": "v.",
+      "meaning": "thank you",
+      "hint": "First syllable falls sharply (4th tone); second is light and neutral.",
+      "example": { "zh": "谢谢你！", "pinyin": "Xièxie nǐ!", "en": "Thank you!" }
+    },
+    {
+      "hanzi": "不客气",
+      "pinyin": "bú kèqi",
+      "acceptedPinyin": ["bù kèqi", "bù kèqì", "bú kèqì"],
+      "pos": "phrase",
+      "meaning": "you're welcome",
+      "hint": "Natural reply to 谢谢. 不 shifts to 2nd tone before 客 (kè).",
+      "example": { "zh": "不客气！再见。", "pinyin": "Bú kèqi! Zàijiàn.", "en": "You're welcome! Goodbye." }
+    },
+    {
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "acceptedPinyin": ["duìbùqǐ"],
+      "pos": "phrase",
+      "meaning": "sorry, excuse me",
+      "hint": "Tone mark on ui goes on i (duì); 不 is light in the middle.",
+      "example": { "zh": "对不起！", "pinyin": "Duìbuqǐ!", "en": "I'm sorry!" }
+    },
+    {
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "acceptedPinyin": ["méi guānxì"],
+      "pos": "phrase",
+      "meaning": "it's okay, no problem",
+      "hint": "Warm reply whenever someone says 对不起.",
+      "example": { "zh": "没关系，没关系。", "pinyin": "Méi guānxi, méi guānxi.", "en": "No problem at all." }
+    },
+    {
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "pos": "v.",
+      "meaning": "goodbye, see you again",
+      "hint": "Two 4th tones: 再 (again) + 见 (see).",
+      "example": { "zh": "林安，再见！", "pinyin": "Lín Ān, zàijiàn!", "en": "Goodbye, Lin An!" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-l1-g-name",
+      "title": "Sharing and asking names with 叫 (jiào)",
+      "formula": "Subject + 叫 + [Name]  /  你叫什么名字？",
+      "summary": "In Mandarin, question words stay in the exact same position as the answer. Replace 林安 in 我叫林安 with 什么名字 to ask someone's name.",
+      "examples": [
+        { "zh": "我叫林安。", "pinyin": "Wǒ jiào Lín Ān.", "en": "My name is Lin An." },
+        { "zh": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "en": "What is your name?" }
+      ],
+      "watchOut": "Never move 什么名字 to the front like English (“What name you called?”)."
+    },
+    {
+      "id": "hsk1-l1-g-polite",
+      "title": "Polite 您 vs. everyday 你 & paired replies",
+      "formula": "谢谢 → 不客气  |  对不起 → 没关系",
+      "summary": "Use 您好 when greeting elders, hosts, or café staff, and 你好 with peers. Two everyday exchanges pair up naturally: reply to 谢谢 with 不客气, and reply to 对不起 with 没关系.",
+      "examples": [
+        { "zh": "您好！谢谢您。", "pinyin": "Nín hǎo! Xièxie nín.", "en": "Hello! Thank you. (polite)" },
+        { "zh": "对不起！— 没关系。", "pinyin": "Duìbuqǐ! — Méi guānxi.", "en": "Sorry! — It's okay." }
+      ]
+    },
+    {
+      "id": "hsk1-l1-g-hen",
+      "title": "Connecting feelings with 很 (hěn)",
+      "formula": "[Subject / Action] + 很 + [Adjective]",
+      "summary": "Mandarin adjectives like 高兴 (happy) and 好 (well) usually take 很 before them so the sentence sounds complete and natural.",
+      "examples": [
+        { "zh": "认识你很高兴。", "pinyin": "Rènshi nǐ hěn gāoxìng.", "en": "Nice to meet you." },
+        { "zh": "很高兴认识你！", "pinyin": "Hěn gāoxìng rènshi nǐ!", "en": "Very glad to meet you!" }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "{greeting}！我叫 {name}，认识{person}很高兴。",
+    "slots": [
+      {
+        "id": "greeting",
+        "label": "Greeting",
+        "options": [
+          { "zh": "你好", "pinyin": "Nǐ hǎo", "en": "Hello" },
+          { "zh": "您好", "pinyin": "Nín hǎo", "en": "Hello (polite)" }
+        ]
+      },
+      {
+        "id": "name",
+        "label": "Name",
+        "options": [
+          { "zh": "林安", "pinyin": "Lín Ān", "en": "Lin An" },
+          { "zh": "高明", "pinyin": "Gāo Míng", "en": "Gao Ming" }
+        ]
+      },
+      {
+        "id": "person",
+        "label": "Person",
+        "options": [
+          { "zh": "你", "pinyin": "nǐ", "en": "you" },
+          { "zh": "您", "pinyin": "nín", "en": "you (polite)" }
+        ]
+      }
+    ],
+    "zhTemplate": "{greeting}！我叫{name}，认识{person}很高兴。",
+    "pinyinTemplate": "{greeting}! Wǒ jiào {name}, rènshi {person} hěn gāoxìng.",
+    "enTemplate": "{greeting}! My name is {name}; nice to meet {person}.",
+    "noteTitle": "Both word orders work",
+    "noteBody": "You can say 认识你很高兴 or flip it to 很高兴认识你 — both are completely natural in everyday Mandarin."
+  },
+  "dialogue": [
+    { "speaker": "You", "chinese": "对不起！", "pinyin": "Duìbuqǐ!", "english": "Excuse me / Sorry!", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "没关系！你好，我叫林安。你叫什么名字？", "pinyin": "Méi guānxi! Nǐ hǎo, wǒ jiào Lín Ān. Nǐ jiào shénme míngzi?", "english": "No problem! Hi, I'm Lin An. What's your name?" },
+    { "speaker": "You", "chinese": "你好，林安！认识你很高兴。", "pinyin": "Nǐ hǎo, Lín Ān! Rènshi nǐ hěn gāoxìng.", "english": "Hi, Lin An! Nice to meet you.", "isLearnerTurn": true }
+  ],
+  "texts": [
+    {
+      "title": "Scene 1 · Meeting a language partner",
+      "setting": "You accidentally bump a chair at a neighborhood café and introduce yourself to Lin An (林安).",
+      "lines": [
+        { "speaker": "You", "chinese": "对不起！", "pinyin": "Duìbuqǐ!", "english": "Sorry about that!", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "没关系！你好，我叫林安。你叫什么名字？", "pinyin": "Méi guānxi! Nǐ hǎo, wǒ jiào Lín Ān. Nǐ jiào shénme míngzi?", "english": "It's okay! Hi, my name is Lin An. What is your name?" },
+        { "speaker": "You", "chinese": "你好！我叫高明，认识你很高兴。", "pinyin": "Nǐ hǎo! Wǒ jiào Gāo Míng, rènshi nǐ hěn gāoxìng.", "english": "Hi! My name is Gao Ming, nice to meet you.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "认识你我也很高兴！", "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng!", "english": "Nice to meet you too!" }
+      ]
+    },
+    {
+      "title": "Scene 2 · Thanking the café host",
+      "setting": "Saying hello politely to an older café owner and thanking them before leaving.",
+      "lines": [
+        { "speaker": "You", "chinese": "您好！", "pinyin": "Nín hǎo!", "english": "Hello! (respectful)", "isLearnerTurn": true },
+        { "speaker": "Host", "chinese": "你好！", "pinyin": "Nǐ hǎo!", "english": "Hello!" },
+        { "speaker": "You", "chinese": "谢谢您！再见！", "pinyin": "Xièxie nín! Zàijiàn!", "english": "Thank you! Goodbye!", "isLearnerTurn": true },
+        { "speaker": "Host", "chinese": "不客气！再见！", "pinyin": "Bú kèqi! Zàijiàn!", "english": "You're welcome! Goodbye!" }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "person",
+      "focus": "Left-falling (撇) before right-falling (捺)",
+      "strokeNote": "Sweep down-left first, then brace outward from the middle down-right.",
+      "paths": ["M105 35 Q92 105 42 165", "M96 92 Q122 135 164 165"]
+    },
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "meaning": "you",
+      "focus": "Left radical 亻 (person) + right component 尔",
+      "strokeNote": "Write the standing-person radical on the left first, then build the right side top to bottom.",
+      "paths": [
+        "M72 34 L34 96",
+        "M58 76 L58 170",
+        "M116 32 L88 78",
+        "M106 58 L166 58 L154 78",
+        "M130 62 L130 166 L114 152",
+        "M106 106 L86 146",
+        "M150 106 L172 146"
+      ]
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "meaning": "good, well",
+      "focus": "女 (woman) on the left + 子 (child) on the right",
+      "strokeNote": "Finish the left 女 component before writing 子 on the right.",
+      "paths": [
+        "M64 36 L44 108 L86 144",
+        "M84 72 Q68 124 34 156",
+        "M26 86 L94 78",
+        "M112 48 L158 48 L134 86",
+        "M134 86 L134 166 L116 150",
+        "M98 112 L174 112"
+      ]
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning": "I, me",
+      "focus": "Short top-left stroke first, sweeping hook near the end",
+      "strokeNote": "Start with the short left-falling stroke, cross horizontally, then sweep the long diagonal hook.",
+      "paths": [
+        "M82 36 L42 54",
+        "M30 88 L168 74",
+        "M66 56 L66 164 L48 148",
+        "M32 126 L88 106",
+        "M112 30 Q124 128 168 164 L172 138",
+        "M152 104 Q126 138 96 158",
+        "M134 40 L156 54"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk1-l1-b-ask-name",
+      "prompt": "Ask someone's name politely.",
+      "english": "What is your name?",
+      "tokens": [
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "叫", "pinyin": "jiào" },
+        { "zh": "什么", "pinyin": "shénme" },
+        { "zh": "名字？", "pinyin": "míngzi?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Keep 什么名字 in the object slot right after 叫."
+    },
+    {
+      "id": "hsk1-l1-b-nice-meet",
+      "prompt": "Say “Nice to meet you.”",
+      "english": "Nice to meet you.",
+      "tokens": [
+        { "zh": "认识", "pinyin": "rènshi" },
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "很", "pinyin": "hěn" },
+        { "zh": "高兴。", "pinyin": "gāoxìng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "acceptedOrders": [[2, 3, 0, 1]],
+      "acceptedTexts": ["很高兴认识你。"],
+      "explanation": "Both 认识你很高兴。 and 很高兴认识你。 are natural Mandarin!"
+    },
+    {
+      "id": "hsk1-l1-b-sorry-reply",
+      "prompt": "Thank an elder or host respectfully and say goodbye.",
+      "english": "Thank you! Goodbye!",
+      "tokens": [
+        { "zh": "谢谢", "pinyin": "xièxie" },
+        { "zh": "您！", "pinyin": "nín!" },
+        { "zh": "再见！", "pinyin": "zàijiàn!" }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "Use 您 for elders or hosts: 谢谢您！再见！"
+    },
+    {
+      "id": "hsk1-l1-b-my-name",
+      "prompt": "Introduce yourself as Lin An.",
+      "english": "Hello! My name is Lin An.",
+      "tokens": [
+        { "zh": "你好！", "pinyin": "nǐ hǎo!" },
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "叫", "pinyin": "jiào" },
+        { "zh": "林安。", "pinyin": "Lín Ān." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Start with 你好！, then 我 + 叫 + your name."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk1-l1-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Pick the verb used to share your name.",
+      "sentenceBefore": "你好！我",
+      "sentenceAfter": "林安。",
+      "englishHint": "Hello! My name is Lin An.",
+      "options": [
+        { "text": "叫", "explanation": "Correct! 我叫… literally means “I am called…”." },
+        { "text": "好", "explanation": "好 means “good/well”, not “to be called”." },
+        { "text": "谢谢", "explanation": "谢谢 means “thank you”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l1-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the question to ask someone's name.",
+      "sentenceBefore": "你叫",
+      "sentenceAfter": "名字？",
+      "englishHint": "What is your name?",
+      "options": [
+        { "text": "很高兴", "explanation": "很高兴 means “very happy”." },
+        { "text": "什么", "explanation": "Spot on! 什么 means “what”, staying right before 名字." },
+        { "text": "再见", "explanation": "再见 means “goodbye”." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l1-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the greeting. Who is the speaker addressing?",
+      "audioText": "您好！谢谢您！",
+      "englishHint": "Hello! Thank you! (polite)",
+      "options": [
+        { "text": "An elder, teacher, or host", "explanation": "Yes! 您 (nín) is the respectful form of “you”." },
+        { "text": "Themselves", "explanation": "您 addresses another person respectfully, not oneself." },
+        { "text": "Someone they are apologizing to", "explanation": "An apology would start with 对不起." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l1-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How does the speaker feel?",
+      "audioText": "认识你很高兴！",
+      "englishHint": "Nice to meet you!",
+      "options": [
+        { "text": "Sorry for bumping into someone", "explanation": "That would be 对不起." },
+        { "text": "Happy to meet you", "explanation": "Correct! 认识你很高兴 means “Very glad to meet you”." },
+        { "text": "Ready to leave and say goodbye", "explanation": "Leaving would use 再见." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l1-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Someone accidentally bumps your coffee cup and apologizes. Pick the warm reply.",
+      "speakerLine": "对不起！",
+      "englishHint": "Sorry!",
+      "options": [
+        { "text": "没关系！", "explanation": "Natural! 没关系 means “It's okay / No problem”." },
+        { "text": "不客气！", "explanation": "不客气 replies to 谢谢 (thank you), not 对不起 (sorry)." },
+        { "text": "你叫什么名字？", "explanation": "Reply to the apology first with 没关系." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l1-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "You hold the door open and your neighbor thanks you. How do you respond?",
+      "speakerLine": "谢谢你！",
+      "englishHint": "Thank you!",
+      "options": [
+        { "text": "对不起！", "explanation": "对不起 means “sorry”." },
+        { "text": "不客气！", "explanation": "Yes! 不客气 (bú kèqi) means “You're welcome!”." },
+        { "text": "没关系！", "explanation": "没关系 replies to 对不起, whereas 不客气 replies to 谢谢." }
+      ],
+      "answer": 1
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "认识你很高兴！",
+      "pinyin": "Rènshi nǐ hěn gāoxìng!",
+      "english": "Nice to meet you!",
+      "context": "First introductions"
+    },
+    {
+      "chinese": "不客气！",
+      "pinyin": "Bú kèqi!",
+      "english": "You're welcome!",
+      "context": "Replying to thanks"
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk1-l1-tones",
+      "title": "Ride the four tones",
+      "eyebrow": "1 · Sound lab",
+      "kind": "phonetics",
+      "intro": "Hear the four Mandarin tone shapes and why 你好 sounds like ní hǎo in real speech."
+    },
+    {
+      "id": "hsk1-l1-words",
+      "title": "Core HSK 1 words",
+      "eyebrow": "2 · 16 vocabulary cards",
+      "kind": "words",
+      "intro": "Tap each card to study all 16 words, then test yourself in the Type Pinyin drill."
+    },
+    {
+      "id": "hsk1-l1-grammar",
+      "title": "Names & polite pairs",
+      "eyebrow": "3 · Grammar notes",
+      "kind": "grammar",
+      "intro": "See how 叫 asks names in-place, when to pick 您 over 你, and how 很 links adjectives."
+    },
+    {
+      "id": "hsk1-l1-pattern",
+      "title": "Mix & match greetings",
+      "eyebrow": "4 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Swap greetings, names, and polite pronouns to hear complete introductions."
+    },
+    {
+      "id": "hsk1-l1-dialogue",
+      "title": "Café first meeting",
+      "eyebrow": "5 · Real-world dialogue",
+      "kind": "dialogue",
+      "intro": "Follow two original scenes: meeting Lin An at a café and thanking the host."
+    },
+    {
+      "id": "hsk1-l1-characters",
+      "title": "Write your first characters",
+      "eyebrow": "6 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 人, 你, 好, and 我 with interactive stroke quizzes."
+    },
+    {
+      "id": "hsk1-l1-builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Sentence builder",
+      "kind": "builder",
+      "intro": "Arrange word tiles into natural Mandarin—both common orders for 认识你很高兴 are accepted."
+    },
+    {
+      "id": "hsk1-l1-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Practice drills",
+      "kind": "exercises",
+      "intro": "Six short drills mixing fill-in-the-blank, audio checks, and natural replies."
+    },
+    {
+      "id": "hsk1-l1-challenge",
+      "title": "Lesson 1 checkpoint",
+      "eyebrow": "9 · Short checkpoint",
+      "kind": "challenge",
+      "intro": "Six everyday situations to verify your tones, register, and HSK 1 vocabulary."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk1-l1-q1",
+      "prompt": "How is 你好 (nǐ hǎo) pronounced in natural spoken Mandarin?",
+      "options": [
+        { "text": "nī hǎo", "explanation": "Not 1st tone — the first 3rd tone rises before another 3rd tone." },
+        { "text": "ní hǎo", "explanation": "Yes! Two 3rd tones in a row shift to 2nd + 3rd in speech." },
+        { "text": "nì hào", "explanation": "Neither syllable is a falling 4th tone." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l1-q2",
+      "prompt": "You want to ask a new acquaintance their name. Which sentence is natural?",
+      "options": [
+        { "text": "你叫什么名字？", "explanation": "Spot on! 什么名字 stays right after 叫." },
+        { "text": "什么名字你叫？", "explanation": "Keep the question word 什么名字 after the verb 叫, not at the start." },
+        { "text": "你谢谢名字？", "explanation": "谢谢 means “thank you”. Use 叫 (to be called)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l1-q3",
+      "prompt": "You greet an older café owner warmly. Which greeting shows extra respect?",
+      "options": [
+        { "text": "您好！", "explanation": "Correct! 您好 uses polite 您." },
+        { "text": "再见！", "explanation": "再见 means “goodbye”, not “hello”." },
+        { "text": "不客气！", "explanation": "不客气 means “you're welcome”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l1-q4",
+      "prompt": "Why does 不客气 sound like bú kèqi instead of bù kèqi?",
+      "options": [
+        { "text": "不 rises to 2nd tone before a 4th-tone syllable", "explanation": "Yes! Before 4th tone 客 (kè), 不 shifts from bù to bú." },
+        { "text": "不 is always neutral tone", "explanation": "不 is normally 4th tone (bù), shifting to 2nd tone before another 4th tone." },
+        { "text": "客气 shifts to 3rd tone", "explanation": "客 stays 4th tone (kè); it triggers 不 to rise to bú." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l1-q5",
+      "prompt": "Which reply pairs naturally with 对不起 (Sorry)?",
+      "options": [
+        { "text": "不客气", "explanation": "Use 不客气 after 谢谢 (thank you), not 对不起." },
+        { "text": "没关系", "explanation": "Yes! 没关系 means “It's okay / No problem”." },
+        { "text": "很高兴", "explanation": "很高兴 means “very happy”, not “it's okay”." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l1-q6",
+      "prompt": "Choose the Hanzi that matches “Nice to meet you.”",
+      "options": [
+        { "text": "认识你很高兴。", "explanation": "Correct! 认识 (meet/know) + 你 + 很高兴." },
+        { "text": "对不起，再见。", "explanation": "That means “Sorry, goodbye.”" },
+        { "text": "我叫什么名字。", "explanation": "That means “My name is what.”" }
+      ],
+      "answer": 0
+    }
+  ]
+}

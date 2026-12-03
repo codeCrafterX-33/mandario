@@ -1,0 +1,1036 @@
+{
+  "slug": "todays-schedule",
+  "number": 9,
+  "unitNumber": 2,
+  "title": "Today's schedule",
+  "chinese": "你今天有什么安排",
+  "pinyin": "nǐ jīntiān yǒu shénme ānpái",
+  "subtitle": "Tell exact time, sequence your day with 先…然后…, and talk about plans.",
+  "minutes": 20,
+  "color": "amber",
+  "defaultPinyin": true,
+  "goals": [
+    "Tell time with 点, 分, 半, 刻, and 差",
+    "Place time words right before the verb",
+    "Connect two actions with 先…，然后… and 来/去 + Verb"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "tm-a",
+        "label": "hǎo",
+        "badge": "a always wins",
+        "chinese": "好",
+        "pinyin": "hǎo",
+        "meaning": "good",
+        "hint": "Whenever a is in a syllable, the tone mark always sits on a."
+      },
+      {
+        "id": "tm-oe",
+        "label": "xué",
+        "badge": "o / e next",
+        "chinese": "学",
+        "pinyin": "xué",
+        "meaning": "study",
+        "hint": "No a? Put the tone mark on o or e (as in xué, guó)."
+      },
+      {
+        "id": "tm-ui",
+        "label": "shuì",
+        "badge": "i / u: last vowel",
+        "chinese": "睡",
+        "pinyin": "shuì",
+        "meaning": "sleep",
+        "hint": "When i and u appear together (ui or iu), the tone mark goes on the second vowel."
+      },
+      {
+        "id": "tm-iu",
+        "label": "liù",
+        "badge": "iu → mark u",
+        "chinese": "六",
+        "pinyin": "liù",
+        "meaning": "six",
+        "hint": "In liù, u comes second, so the 4th-tone mark sits on u."
+      }
+    ],
+    "tipTitle": "The 1-line tone-mark order: a → o / e → last of i / u",
+    "tipBody": "Memorize “a, o, e, i, u, ü”: a always gets the mark; if there's no a, look for o or e; if only i and u appear together, mark whichever comes second.",
+    "tipAudioText": "八点半上课。"
+  },
+  "words": [
+    {
+      "hanzi": "安排",
+      "pinyin": "ānpái",
+      "pos": "n./v.",
+      "meaning": "plan, arrangement",
+      "hint": "你今天有什么安排？ = What are your plans today?",
+      "example": {
+        "zh": "我下午没有安排。",
+        "pinyin": "Wǒ xiàwǔ méiyǒu ānpái.",
+        "en": "I have no plans this afternoon."
+      }
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": "m.",
+      "meaning": "o'clock",
+      "hint": "Always use 两点 (2 o'clock), never 二点.",
+      "example": {
+        "zh": "现在八点。",
+        "pinyin": "Xiànzài bā diǎn.",
+        "en": "It is 8 o'clock now."
+      }
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "pos": "m.",
+      "meaning": "minute",
+      "hint": "Under 10 minutes, add 零: 八点零五分 (8:05).",
+      "example": {
+        "zh": "九点十分上课。",
+        "pinyin": "Jiǔ diǎn shí fēn shàngkè.",
+        "en": "Class starts at 9:10."
+      }
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "pos": "num.",
+      "meaning": "half (30 minutes)",
+      "hint": "八点半 = 8:30.",
+      "example": {
+        "zh": "我七点半起床。",
+        "pinyin": "Wǒ qī diǎn bàn qǐchuáng.",
+        "en": "I get up at 7:30."
+      }
+    },
+    {
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "pos": "m.",
+      "meaning": "quarter hour (15 min)",
+      "hint": "一刻 = :15, 三刻 = :45.",
+      "example": {
+        "zh": "十点一刻休息。",
+        "pinyin": "Shí diǎn yí kè xiūxi.",
+        "en": "Break is at 10:15."
+      }
+    },
+    {
+      "hanzi": "差",
+      "pinyin": "chà",
+      "pos": "v.",
+      "meaning": "to lack, to be short of",
+      "hint": "差五分九点 = five minutes to nine (8:55).",
+      "example": {
+        "zh": "差十分十二点。",
+        "pinyin": "Chà shí fēn shí'èr diǎn.",
+        "en": "It's 11:50 (ten to twelve)."
+      }
+    },
+    {
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "pos": "n.",
+      "meaning": "morning (before noon)",
+      "hint": "Pair with 下午 (afternoon) and 晚上 (evening).",
+      "example": {
+        "zh": "上午八点有汉语课。",
+        "pinyin": "Shàngwǔ bā diǎn yǒu Hànyǔ kè.",
+        "en": "There is Chinese class at 8 a.m."
+      }
+    },
+    {
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "pos": "n.",
+      "meaning": "afternoon",
+      "hint": "Goes BEFORE the clock time: 下午两点.",
+      "example": {
+        "zh": "我下午两点去图书馆。",
+        "pinyin": "Wǒ xiàwǔ liǎng diǎn qù túshūguǎn.",
+        "en": "I'm going to the library at 2 p.m."
+      }
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "pos": "adv.",
+      "meaning": "first",
+      "hint": "Pairs with 然后 (then).",
+      "example": {
+        "zh": "我先吃饭。",
+        "pinyin": "Wǒ xiān chīfàn.",
+        "en": "I'll eat first."
+      }
+    },
+    {
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "pos": "conj.",
+      "meaning": "then, afterwards",
+      "hint": "Connects the second step in a sequence.",
+      "example": {
+        "zh": "先去银行，然后去书店。",
+        "pinyin": "Xiān qù yínháng, ránhòu qù shūdiàn.",
+        "en": "First go to the bank, then go to the bookstore."
+      }
+    },
+    {
+      "hanzi": "上课",
+      "pinyin": "shàngkè",
+      "pos": "v.",
+      "meaning": "to attend class",
+      "hint": "Opposite is 下课 (finish class).",
+      "example": {
+        "zh": "我们八点上课。",
+        "pinyin": "Wǒmen bā diǎn shàngkè.",
+        "en": "We start class at 8."
+      }
+    },
+    {
+      "hanzi": "下课",
+      "pinyin": "xiàkè",
+      "pos": "v.",
+      "meaning": "to finish class",
+      "hint": "下课以后 = after class.",
+      "example": {
+        "zh": "十二点下课。",
+        "pinyin": "Shí'èr diǎn xiàkè.",
+        "en": "Class finishes at 12."
+      }
+    },
+    {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "pos": "n.",
+      "meaning": "early morning",
+      "hint": "Before 上午 (late morning).",
+      "example": {
+        "zh": "我早上七点起床。",
+        "pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng.",
+        "en": "I get up at 7:00 in the morning."
+      }
+    },
+    {
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "pos": "n.",
+      "meaning": "noon, midday",
+      "hint": "Between 上午 and 下午.",
+      "example": {
+        "zh": "中午十二点我们去吃饭。",
+        "pinyin": "Zhōngwǔ shí'èr diǎn wǒmen qù chīfàn.",
+        "en": "At 12:00 noon we'll go eat."
+      }
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "pos": "n.",
+      "meaning": "evening, night",
+      "hint": "Second syllable is neutral.",
+      "example": {
+        "zh": "晚上八点我看书。",
+        "pinyin": "Wǎnshang bā diǎn wǒ kànshū.",
+        "en": "At 8:00 PM I read."
+      }
+    },
+    {
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "pos": "v.",
+      "meaning": "to get out of bed, wake up",
+      "hint": "起 (rise) + 床 (bed).",
+      "example": {
+        "zh": "你每天几点起床？",
+        "pinyin": "Nǐ měitiān jǐ diǎn qǐchuáng?",
+        "en": "What time do you get up every day?"
+      }
+    },
+    {
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "pos": "v.",
+      "meaning": "to sleep, go to bed",
+      "hint": "Notice 觉 is pronounced jiào here.",
+      "example": {
+        "zh": "我晚上十一点睡觉。",
+        "pinyin": "Wǒ wǎnshang shíyī diǎn shuìjiào.",
+        "en": "I go to bed at 11:00 PM."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l9-g1",
+      "title": "Telling time (点 / 分 / 半 / 刻 / 差)",
+      "formula": "[Part of day] + [Hour]点 + [Minute]分 / 半 / 一刻",
+      "summary": "Go big-to-small: morning/afternoon first, then hour, then minutes. Use 差 for “minutes to the hour.”",
+      "examples": [
+        {
+          "zh": "上午八点半",
+          "pinyin": "shàngwǔ bā diǎn bàn",
+          "en": "8:30 a.m."
+        },
+        {
+          "zh": "差十分两点",
+          "pinyin": "chà shí fēn liǎng diǎn",
+          "en": "1:50 (ten to two)"
+        }
+      ],
+      "watchOut": "2:00 is always 两点 (liǎng diǎn), never 二点."
+    },
+    {
+      "id": "l9-g2",
+      "title": "Time adverbials go BEFORE the verb",
+      "formula": "Subject + [Time] + Verb + Object",
+      "summary": "Unlike English (“I go to class at 8”), Chinese puts the time right after the subject (or at the very front), never at the end.",
+      "examples": [
+        {
+          "zh": "我上午八点上课。",
+          "pinyin": "Wǒ shàngwǔ bā diǎn shàngkè.",
+          "en": "I have class at 8 a.m."
+        },
+        {
+          "zh": "下午三点我去书店。",
+          "pinyin": "Xiàwǔ sān diǎn wǒ qù shūdiàn.",
+          "en": "At 3 p.m. I'm going to the bookstore."
+        }
+      ]
+    },
+    {
+      "id": "l9-g3",
+      "title": "Sequencing with 先…，然后…",
+      "formula": "Subject + 先 + Action 1，然后 + Action 2",
+      "summary": "Use 先 before the first verb and 然后 before the second clause to describe a clear sequence.",
+      "examples": [
+        {
+          "zh": "我先去食堂吃饭，然后去图书馆。",
+          "pinyin": "Wǒ xiān qù shítáng chīfàn, ránhòu qù túshūguǎn.",
+          "en": "First I'll eat at the canteen, then go to the library."
+        },
+        {
+          "zh": "我们先学习生词，然后读课文。",
+          "pinyin": "Wǒmen xiān xuéxí shēngcí, ránhòu dú kèwén.",
+          "en": "First we study new words, then read the text."
+        }
+      ]
+    },
+    {
+      "id": "l9-g4",
+      "title": "Serial verbs: 来 / 去 + (Place) + Verb",
+      "formula": "Subject + 去 / 来 + [Place] + [Purpose Verb]",
+      "summary": "No word for “to” is needed between going somewhere and doing an action there.",
+      "examples": [
+        {
+          "zh": "我去超市买水果。",
+          "pinyin": "Wǒ qù chāoshì mǎi shuǐguǒ.",
+          "en": "I'm going to the supermarket to buy fruit."
+        },
+        {
+          "zh": "他来中国学习汉语。",
+          "pinyin": "Tā lái Zhōngguó xuéxí Hànyǔ.",
+          "en": "He came to China to study Chinese."
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "我 + [Part of day] + [Hour]点 + [Minute] + [Activity]",
+    "slots": [
+      {
+        "id": "period",
+        "label": "Part of day",
+        "options": [
+          {
+            "zh": "上午",
+            "pinyin": "shàngwǔ",
+            "en": "in the morning"
+          },
+          {
+            "zh": "下午",
+            "pinyin": "xiàwǔ",
+            "en": "in the afternoon"
+          },
+          {
+            "zh": "晚上",
+            "pinyin": "wǎnshang",
+            "en": "in the evening"
+          }
+        ]
+      },
+      {
+        "id": "hour",
+        "label": "Hour",
+        "suffix": "点",
+        "options": [
+          {
+            "zh": "八",
+            "pinyin": "bā",
+            "en": "8"
+          },
+          {
+            "zh": "两",
+            "pinyin": "liǎng",
+            "en": "2"
+          },
+          {
+            "zh": "七",
+            "pinyin": "qī",
+            "en": "7"
+          }
+        ]
+      },
+      {
+        "id": "minute",
+        "label": "Minutes",
+        "options": [
+          {
+            "zh": "半",
+            "pinyin": "bàn",
+            "en": ":30"
+          },
+          {
+            "zh": "一刻",
+            "pinyin": "yí kè",
+            "en": ":15"
+          },
+          {
+            "zh": "零五分",
+            "pinyin": "líng wǔ fēn",
+            "en": ":05"
+          }
+        ]
+      },
+      {
+        "id": "activity",
+        "label": "Activity",
+        "options": [
+          {
+            "zh": "上课",
+            "pinyin": "shàngkè",
+            "en": "start class"
+          },
+          {
+            "zh": "去图书馆看书",
+            "pinyin": "qù túshūguǎn kànshū",
+            "en": "go to the library to read"
+          },
+          {
+            "zh": "和朋友吃饭",
+            "pinyin": "hé péngyou chīfàn",
+            "en": "eat with friends"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我{period}{hour}点{minute}{activity}。",
+    "pinyinTemplate": "Wǒ {period} {hour} diǎn {minute} {activity}.",
+    "enTemplate": "I {activity} at {hour}{minute} {period}.",
+    "noteTitle": "Time always precedes the action",
+    "noteBody": "Put the part of day + clock time cleanly before the verb."
+  },
+  "dialogue": [
+    {
+      "speaker": "Chen",
+      "chinese": "你今天有什么安排？",
+      "pinyin": "Nǐ jīntiān yǒu shénme ānpái?",
+      "english": "What are your plans for today?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "上午八点上课，十二点下课。",
+      "pinyin": "Shàngwǔ bā diǎn shàngkè, shí'èr diǎn xiàkè.",
+      "english": "Class starts at 8 a.m. and finishes at 12.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Chen",
+      "chinese": "下午呢？",
+      "pinyin": "Xiàwǔ ne?",
+      "english": "What about the afternoon?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我先去银行，然后去书店买书。",
+      "pinyin": "Wǒ xiān qù yínháng, ránhòu qù shūdiàn mǎishū.",
+      "english": "First I'll go to the bank, then go to the bookstore to buy books.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Daily schedule",
+      "setting": "Chatting before morning class.",
+      "lines": [
+        {
+          "speaker": "Chen",
+          "chinese": "你今天有什么安排？",
+          "pinyin": "Nǐ jīntiān yǒu shénme ānpái?",
+          "english": "What are your plans for today?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "上午八点上课，十二点下课。",
+          "pinyin": "Shàngwǔ bā diǎn shàngkè, shí'èr diǎn xiàkè.",
+          "english": "Class starts at 8 a.m. and finishes at 12.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Chen",
+          "chinese": "下午呢？",
+          "pinyin": "Xiàwǔ ne?",
+          "english": "What about the afternoon?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我先去银行，然后去书店买书。",
+          "pinyin": "Wǒ xiān qù yínháng, ránhòu qù shūdiàn mǎishū.",
+          "english": "First I'll go to the bank, then go to the bookstore to buy books.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2 · Meeting up on time",
+      "setting": "Setting a meeting time for the evening.",
+      "lines": [
+        {
+          "speaker": "Chen",
+          "chinese": "现在几点了？",
+          "pinyin": "Xiànzài jǐ diǎn le?",
+          "english": "What time is it now?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "差一刻六点。我们六点半见面吧。",
+          "pinyin": "Chà yí kè liù diǎn. Wǒmen liù diǎn bàn jiànmiàn ba.",
+          "english": "It's 5:45. Let's meet at 6:30.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Chen",
+          "chinese": "好，六点半在学校门口见！",
+          "pinyin": "Hǎo, liù diǎn bàn zài xuéxiào ménkǒu jiàn!",
+          "english": "Great, see you at the school gate at 6:30!"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "meaning": "day, sky",
+      "focus": "Top bar above 大",
+      "strokeNote": "Short top bar, slightly wider second bar, center-left sweep, then right sweep.",
+      "paths": [
+        "M52 46 L148 46",
+        "M36 92 L164 92",
+        "M100 46 Q92 122 38 168",
+        "M100 100 Q128 138 166 168"
+      ]
+    },
+    {
+      "hanzi": "午",
+      "pinyin": "wǔ",
+      "meaning": "noon",
+      "focus": "Component in 上午 / 下午",
+      "strokeNote": "Top-left flick, upper horizontal, wider lower horizontal, then the center vertical spine last.",
+      "paths": [
+        "M74 28 Q62 60 44 82",
+        "M66 58 L152 58",
+        "M34 106 L168 106",
+        "M102 58 L102 174"
+      ]
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "meaning": "half",
+      "focus": "Symmetrical dots + double bars + spine",
+      "strokeNote": "Left dot, right flick, upper bar, wider lower bar, then slice down the center.",
+      "paths": [
+        "M56 36 L74 60",
+        "M144 34 L126 60",
+        "M54 80 L146 80",
+        "M34 120 L166 120",
+        "M100 26 L100 176"
+      ]
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "meaning": "to go",
+      "focus": "Top 土 + bottom 厶",
+      "strokeNote": "Write 土 (bar, vertical, wide bar) first, then the angled turn and final dot.",
+      "paths": [
+        "M54 56 L146 56",
+        "M100 28 L100 96",
+        "M32 96 L168 96",
+        "M96 96 L52 156 L148 148",
+        "M130 124 L162 166"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l9-b1",
+      "prompt": "Say “I start class at 8:30 in the morning.”",
+      "english": "I start class at 8:30 in the morning.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "上午",
+          "pinyin": "shàngwǔ"
+        },
+        {
+          "zh": "八点半",
+          "pinyin": "bā diǎn bàn"
+        },
+        {
+          "zh": "上课。",
+          "pinyin": "shàngkè."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Subject + big time (上午) + clock time (八点半) + verb (上课)."
+    },
+    {
+      "id": "l9-b2",
+      "prompt": "Say “First I eat, then I go to the library.”",
+      "english": "First I eat, then I go to the library.",
+      "tokens": [
+        {
+          "zh": "我先",
+          "pinyin": "wǒ xiān"
+        },
+        {
+          "zh": "吃饭，",
+          "pinyin": "chīfàn,"
+        },
+        {
+          "zh": "然后",
+          "pinyin": "ránhòu"
+        },
+        {
+          "zh": "去图书馆。",
+          "pinyin": "qù túshūguǎn."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "先 marks the first action and 然后 introduces the second."
+    },
+    {
+      "id": "l9-b3",
+      "prompt": "Say “It is 1:50 (ten minutes to two).”",
+      "english": "It is ten minutes to two.",
+      "tokens": [
+        {
+          "zh": "现在",
+          "pinyin": "xiànzài"
+        },
+        {
+          "zh": "差十分",
+          "pinyin": "chà shí fēn"
+        },
+        {
+          "zh": "两点。",
+          "pinyin": "liǎng diǎn."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "差 + minutes + upcoming hour (两点)."
+    },
+    {
+      "id": "l9-b4",
+      "prompt": "Say “I am going to the bookstore to buy books.”",
+      "english": "I am going to the bookstore to buy books.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "去书店",
+          "pinyin": "qù shūdiàn"
+        },
+        {
+          "zh": "买书。",
+          "pinyin": "mǎishū."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Serial verb: 去 + Place + Purpose verb."
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "八点集合，请大家准时。",
+      "pinyin": "Bā diǎn jíhé, qǐng dàjiā zhǔnshí.",
+      "english": "We meet at 8 o'clock—please be on time.",
+      "context": "Group trips & classes"
+    },
+    {
+      "chinese": "不用谢！",
+      "pinyin": "Búyòng xiè!",
+      "english": "No need to thank me!",
+      "context": "Everyday politeness"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l9-tonemarks",
+      "title": "Where tone marks go",
+      "eyebrow": "1 · Pinyin rules lab",
+      "kind": "phonetics",
+      "intro": "Master the vowel priority rule so you always know which letter carries the tone."
+    },
+    {
+      "id": "l9-words",
+      "title": "Time & schedule words",
+      "eyebrow": "2 · 17 chapter words",
+      "kind": "words",
+      "intro": "Flip each card to learn clock expressions, sequences, and class verbs."
+    },
+    {
+      "id": "l9-grammar",
+      "title": "Schedule grammar guide",
+      "eyebrow": "3 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Telling time, time-before-verb word order, 先…然后…, and serial verbs."
+    },
+    {
+      "id": "l9-pattern",
+      "title": "Build your daily plan",
+      "eyebrow": "4 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Combine part of day, exact clock time, and an activity."
+    },
+    {
+      "id": "l9-dialogue",
+      "title": "Two schedule conversations",
+      "eyebrow": "5 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Practice sharing your full-day plan and agreeing on a meeting time."
+    },
+    {
+      "id": "l9-characters",
+      "title": "Day, noon, half, and go",
+      "eyebrow": "6 · Character lab",
+      "kind": "characters",
+      "intro": "Watch stroke order and trace four high-frequency time & action characters."
+    },
+    {
+      "id": "l9-builder",
+      "title": "Assemble schedule lines",
+      "eyebrow": "7 · Sentence builder",
+      "kind": "builder",
+      "intro": "Practice putting time words and sequences in the right order."
+    },
+    {
+      "id": "l9-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "8 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l9-phrases",
+      "title": "Two daily expressions",
+      "eyebrow": "9 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Coordinate meetups on time and reply smoothly to thanks."
+    },
+    {
+      "id": "l9-challenge",
+      "title": "Your schedule mission",
+      "eyebrow": "10 · Put it together",
+      "kind": "challenge",
+      "intro": "Six checks on telling time, word order, and 先…然后…."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l9-q1",
+      "prompt": "How do you say “2:15 p.m.” in Mandarin?",
+      "options": [
+        {
+          "text": "下午二点一刻",
+          "explanation": "Use 两点 for 2 o'clock, not 二点."
+        },
+        {
+          "text": "下午两点一刻",
+          "explanation": "Correct! 下午 + 两点 + 一刻 (15 min)."
+        },
+        {
+          "text": "两点一刻下午",
+          "explanation": "Put the larger unit (下午) before the clock time."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l9-q2",
+      "prompt": "What time is “差五分九点”?",
+      "options": [
+        {
+          "text": "9:05",
+          "explanation": "9:05 is 九点零五分."
+        },
+        {
+          "text": "8:55",
+          "explanation": "Yes! “Short of 5 minutes to 9 o'clock” = 8:55."
+        },
+        {
+          "text": "5:09",
+          "explanation": "五分 is 5 minutes, not 5 o'clock."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l9-q3",
+      "prompt": "Which sentence has natural Mandarin word order?",
+      "options": [
+        {
+          "text": "我上课上午八点。",
+          "explanation": "Never place the time after the verb."
+        },
+        {
+          "text": "我上午八点上课。",
+          "explanation": "Spot on! Subject + Time + Verb."
+        },
+        {
+          "text": "八点上午我上课。",
+          "explanation": "Big unit (上午) comes before small unit (八点)."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l9-q4",
+      "prompt": "Which letter gets the tone mark in the syllable “shui” (4th tone)?",
+      "options": [
+        {
+          "text": "u (shùi)",
+          "explanation": "When i and u appear together, mark the second vowel."
+        },
+        {
+          "text": "i (shuì)",
+          "explanation": "Correct! i comes second in ui, so it carries the tone mark."
+        },
+        {
+          "text": "h (sĥui)",
+          "explanation": "Tone marks only go on vowels."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l9-q5",
+      "prompt": "Fill in the blank: 我先吃饭，___去图书馆。",
+      "options": [
+        {
+          "text": "然后 (ránhòu)",
+          "explanation": "Yes! 先…，然后… means “first…, then…”"
+        },
+        {
+          "text": "差 (chà)",
+          "explanation": "差 is used for time lacking to the hour."
+        },
+        {
+          "text": "吗 (ma)",
+          "explanation": "吗 ends a yes/no question."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l9-q6",
+      "prompt": "How do you say “I go to the supermarket to buy fruit”?",
+      "options": [
+        {
+          "text": "我去超市买水果。",
+          "explanation": "Spot on! 去 + Place + Verb directly."
+        },
+        {
+          "text": "我买水果去超市。",
+          "explanation": "Put the movement verb (去超市) before the purpose (买水果)."
+        },
+        {
+          "text": "我去买超市水果。",
+          "explanation": "Keep the place right after 去: 去超市."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l9-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Link two actions in sequence: “First attend class, then go to the library.”",
+      "sentenceBefore": "我先上课，",
+      "sentenceAfter": "去图书馆。",
+      "englishHint": "First I go to class, then I go to the library.",
+      "options": [
+        {
+          "text": "然后",
+          "explanation": "Correct! 先…然后… means “first … then …”."
+        },
+        {
+          "text": "但是",
+          "explanation": "但是 means “but”, not “then”."
+        },
+        {
+          "text": "或者",
+          "explanation": "或者 means “or”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l9-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Express 7:45 (“fifteen minutes short of eight o'clock”).",
+      "sentenceBefore": "",
+      "sentenceAfter": "一刻八点。",
+      "englishHint": "7:45 (a quarter to eight).",
+      "options": [
+        {
+          "text": "差",
+          "explanation": "Spot on! 差一刻八点 = 15 minutes short of 8:00 (7:45)."
+        },
+        {
+          "text": "半",
+          "explanation": "半 means “half past” (e.g. 八点半)."
+        },
+        {
+          "text": "先",
+          "explanation": "先 means “first”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l9-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the schedule. What time does class finish?",
+      "audioText": "我们上午八点半上课，十一点一刻下课。",
+      "englishHint": "We start class at 8:30 AM and finish at 11:15 AM.",
+      "options": [
+        {
+          "text": "8:30 AM",
+          "explanation": "8:30 AM (八点半) is when class starts (上课)."
+        },
+        {
+          "text": "11:15 AM",
+          "explanation": "Correct! 十一点一刻下课 = class finishes at 11:15."
+        },
+        {
+          "text": "11:45 AM",
+          "explanation": "一刻 is 15 minutes past; 11:45 would be 差一刻十二点."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l9-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. What is the speaker doing in the evening?",
+      "audioText": "我晚上先复习生词，十一点睡觉。",
+      "englishHint": "In the evening I first review new words, then go to bed at 11:00.",
+      "options": [
+        {
+          "text": "Reviewing new words, then sleeping at 11:00",
+          "explanation": "Spot on! 先复习生词，十一点睡觉."
+        },
+        {
+          "text": "Waking up at 7:00",
+          "explanation": "They said 晚上 (evening) and 睡觉 (sleep)."
+        },
+        {
+          "text": "Going to the bank",
+          "explanation": "No bank is mentioned."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l9-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks what plans you have this afternoon. Pick a clear schedule reply.",
+      "speakerLine": "你今天下午有什么安排？",
+      "englishHint": "What plans do you have this afternoon?",
+      "options": [
+        {
+          "text": "我先去图书馆看书，然后去喝咖啡。",
+          "explanation": "Natural! Uses 先…然后… and 去 + V cleanly."
+        },
+        {
+          "text": "现在八点半。",
+          "explanation": "They asked about your afternoon plans, not the current time."
+        },
+        {
+          "text": "明天是星期三。",
+          "explanation": "Answer about today's afternoon schedule."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l9-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Someone asks what time it is. Your watch says 2:30 PM. What do you say?",
+      "speakerLine": "请问，现在几点？",
+      "englishHint": "Excuse me, what time is it now?",
+      "options": [
+        {
+          "text": "现在下午两点半。",
+          "explanation": "Correct! Always use 两点 (not 二点) for 2 o'clock."
+        },
+        {
+          "text": "现在下午二点半。",
+          "explanation": "Remember: for 2:00, Mandarin always uses 两点, never 二点."
+        },
+        {
+          "text": "现在二月半。",
+          "explanation": "月 means month, not o'clock!"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

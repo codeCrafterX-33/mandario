@@ -30,7 +30,8 @@ import {
 } from "@/lib/exam-submit-state";
 import { guardExamBack } from "@/lib/exam-navigation-guard";
 import { getSubmissionSummary } from "@/lib/exam-submission";
-import { getRemainingSecondsFromDeadline, getServerNowMs } from "@/lib/exam-timer";
+import { getRemainingSecondsFromDeadline } from "@/lib/exam-timer";
+import { useExamTimer } from "./useExamTimer";
 
 export type MockQuestion = {
   id: number;
@@ -80,9 +81,21 @@ export function ExamEngine({
   const examAudio = useOptionalExamAudio();
   const pendingHistoryLeaveRef = useRef<(() => void) | null>(null);
   const leaveDialogRef = useRef<HTMLDialogElement>(null);
-  const [clockOffsetMs] = useState(() => (serverTimeMs !== undefined ? serverTimeMs - Date.now() : 0));
-  const getNowMs = useCallback(() => getServerNowMs(clockOffsetMs), [clockOffsetMs]);
+  const submitDialogRef = useRef<HTMLDialogElement>(null);
   const deadlineMs = Date.parse(initialAttempt.expiresAt);
+  const { remainingSeconds, setRemainingSeconds, getNowMs, clockOffsetMs } = useExamTimer({
+    deadlineMs,
+    serverTimeMs,
+    onTick: (remainingMs, nextRemaining) => {
+      if (remainingMs > 0 && remainingMs <= 2000 && !isFinalizedRef.current) {
+        void flushAutosaveRef.current();
+      }
+      if (nextRemaining <= 0) {
+        hasExpiredRef.current = true;
+        if (!isFinalizedRef.current) void submitRef.current("auto");
+      }
+    },
+  });
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(() =>
     Math.min(initialAttempt.currentQuestionIndex, Math.max(questions.length - 1, 0)),
   );
@@ -105,9 +118,7 @@ export function ExamEngine({
   const [expiredWithUnsavedChanges, setExpiredWithUnsavedChanges] = useState(false);
   const [recoveryConflict, setRecoveryConflict] = useState<LocalAttemptState | null>(null);
   const [saveStatus, setSaveStatus] = useState<"saved" | "saving" | "offline" | "conflict">("saved");
-  const [remainingSeconds, setRemainingSeconds] = useState(() =>
-    getRemainingSecondsFromDeadline(deadlineMs, serverTimeMs),
-  );
+
 
   const attemptStorageKey = `mandario:exam-attempt:${initialAttempt.id}`;
   const startedAtMs = deadlineMs - durationSeconds * 1000;
@@ -128,31 +139,45 @@ export function ExamEngine({
   }, [examAudio, paperConfig, paperPhase?.phase]);
 
   const preloadedMediaUrlsRef = useRef<Set<string>>(new Set());
+  const inflightPreloadImagesRef = useRef<Set<HTMLImageElement>>(new Set());
   const isExamSessionActive = !isFinalized && !isSubmitting && remainingSeconds > 0;
 
   useEffect(() => {
+    const inflight = inflightPreloadImagesRef.current;
+    return () => {
+      for (const image of inflight) {
+        image.onload = null;
+        image.onerror = null;
+      }
+      inflight.clear();
+    };
+  }, []);
+
+  useEffect(() => {
     if (!isExamSessionActive) return;
-    // Prime only the next 1-2 upcoming questions in the section the learner can currently open.
-    const now = getNowMs();
+    // Prefetch only the next question's images while the exam session is active.
+    const nextQuestion = questions[displayIndex + 1];
+    const presentation = nextQuestion?.presentation;
+    if (!presentation) return;
+
     const urls = new Set<string>();
-    for (let index = displayIndex + 1; index < Math.min(displayIndex + 3, questions.length); index++) {
-      const question = questions[index];
-      if (paperConfig && !canEditPaperSection(question.section, paperConfig, startedAtMs, now)) continue;
-      const presentation = question.presentation;
-      if (presentation?.imageUrl) urls.add(presentation.imageUrl);
-      presentation?.imageUrls?.forEach(url => urls.add(url));
-      presentation?.optionImages?.forEach(url => urls.add(url));
-    }
-    const images: HTMLImageElement[] = [];
+    if (presentation.imageUrl) urls.add(presentation.imageUrl);
+    presentation.imageUrls?.forEach((url) => urls.add(url));
+    presentation.optionImages?.forEach((url) => urls.add(url));
+    presentation.exampleImages?.forEach((url) => urls.add(url));
+
     for (const url of urls) {
       if (preloadedMediaUrlsRef.current.has(url)) continue;
       preloadedMediaUrlsRef.current.add(url);
       const image = new Image();
+      image.decoding = "async";
+      inflightPreloadImagesRef.current.add(image);
+      image.onload = image.onerror = () => {
+        inflightPreloadImagesRef.current.delete(image);
+      };
       image.src = url;
-      images.push(image);
     }
-    return () => { images.forEach(image => { image.onload = null; image.onerror = null; }); };
-  }, [isExamSessionActive, displayIndex, questions, paperConfig, startedAtMs, paperPhase?.phase, getNowMs]);
+  }, [isExamSessionActive, displayIndex, questions]);
 
   const attemptSnapshot = useMemo(
     () =>
@@ -168,6 +193,8 @@ export function ExamEngine({
   const nextProgressRevision = useRef(initialAttempt.progressRevision);
   const lastAcceptedRevision = useRef(initialAttempt.progressRevision);
   const autosaveTimerRef = useRef<number | null>(null);
+  const autosaveInFlightRef = useRef(false);
+  const autosaveQueuedRef = useRef(false);
   const isSubmittingRef = useRef(false);
   const isResettingRef = useRef(false);
   const isFinalizedRef = useRef(false);
@@ -182,6 +209,13 @@ export function ExamEngine({
     if (pendingLeaveUrl && !dialog.open) dialog.showModal();
     else if (!pendingLeaveUrl && dialog.open) dialog.close();
   }, [pendingLeaveUrl]);
+
+  useEffect(() => {
+    const dialog = submitDialogRef.current;
+    if (!dialog) return;
+    if (isSubmitModalOpen && !dialog.open) dialog.showModal();
+    else if (!isSubmitModalOpen && dialog.open) dialog.close();
+  }, [isSubmitModalOpen]);
 
   const confirmLeave = () => {
     if (!pendingLeaveUrl) return;
@@ -226,7 +260,7 @@ export function ExamEngine({
       setRemainingSeconds(0);
     }
     return !locked;
-  }, [deadlineMs, getNowMs]);
+  }, [deadlineMs, getNowMs, setRemainingSeconds]);
 
   const handleSelectAnswer = useCallback(
     (questionId: number, optionIdx: number) => {
@@ -327,7 +361,13 @@ export function ExamEngine({
     if (attemptSnapshot === lastSavedSnapshot.current) {
       return;
     }
+    if (autosaveInFlightRef.current) {
+      autosaveQueuedRef.current = true;
+      return;
+    }
 
+    autosaveInFlightRef.current = true;
+    autosaveQueuedRef.current = false;
     setSaveStatus("saving");
     const targetRevision = nextProgressRevision.current + 1;
     nextProgressRevision.current = targetRevision;
@@ -366,17 +406,24 @@ export function ExamEngine({
         lastSavedSnapshot.current = attemptSnapshot;
         lastAcceptedRevision.current = result.progressRevision;
         setSaveStatus("saved");
-      } else {
+      } else if (result.progressRevision > lastAcceptedRevision.current) {
         setSaveStatus("conflict");
       }
     } catch {
       setSaveStatus("offline");
+    } finally {
+      autosaveInFlightRef.current = false;
+      if (autosaveQueuedRef.current && !isFinalizedRef.current && !isSubmittingRef.current) {
+        autosaveQueuedRef.current = false;
+        void flushAutosaveRef.current();
+      }
     }
   }, [
     attemptSnapshot,
     attemptStorageKey,
     currentQuestionIndex,
     initialAttempt.id,
+    initialAttempt.expiresAt,
     recoveryConflict,
     reviewQuestionIds,
     router,
@@ -419,7 +466,7 @@ export function ExamEngine({
         autosaveTimerRef.current = null;
       }
     };
-  }, [attemptSnapshot, deadlineMs, flushAutosave, recoveryConflict]);
+  }, [attemptSnapshot, deadlineMs, flushAutosave, recoveryConflict, getNowMs, paperConfig, startedAtMs]);
 
   const scheduleExpiredRetry = useCallback(() => {
     if (isFinalizedRef.current || retryTimerRef.current !== null) return;
@@ -536,6 +583,7 @@ export function ExamEngine({
       attemptStorageKey,
       currentQuestionIndex,
       initialAttempt.id,
+      initialAttempt.expiresAt,
       reviewQuestionIds,
       router,
       scheduleExpiredRetry,
@@ -615,44 +663,7 @@ export function ExamEngine({
     }
   };
 
-  useEffect(() => {
-    const checkDeadline = () => {
-      const nowMs = getNowMs();
-      const remainingMs = deadlineMs - nowMs;
-      const nextRemaining = getRemainingSecondsFromDeadline(deadlineMs, nowMs);
-      setRemainingSeconds(nextRemaining);
-      if (remainingMs > 0 && remainingMs <= 2000 && !isFinalizedRef.current) {
-        void flushAutosaveRef.current();
-      }
-      if (nextRemaining <= 0) {
-        hasExpiredRef.current = true;
-        if (!isFinalizedRef.current) {
-          void submitRef.current("auto");
-        }
-        return true;
-      }
-      return false;
-    };
 
-    if (checkDeadline()) return;
-
-    const interval = window.setInterval(() => {
-      if (checkDeadline()) {
-        window.clearInterval(interval);
-      }
-    }, 1000);
-    const onVisibilityChange = () => {
-      if (document.visibilityState === "visible") {
-        checkDeadline();
-      }
-    };
-    document.addEventListener("visibilitychange", onVisibilityChange);
-
-    return () => {
-      window.clearInterval(interval);
-      document.removeEventListener("visibilitychange", onVisibilityChange);
-    };
-  }, [deadlineMs, getNowMs]);
 
   useEffect(() => {
     const isActiveExam = () =>
@@ -1032,47 +1043,54 @@ export function ExamEngine({
           <div className="mt-6 flex justify-end gap-3"><button type="button" disabled={isStartingReading} onClick={() => setIsReadingConfirmOpen(false)}>Keep reviewing</button><button type="button" disabled={isStartingReading} className="rounded-full bg-jade-600 px-5 py-2 text-white" onClick={() => void handleStartReading()}>{isStartingReading ? "Starting…" : "Start reading"}</button></div>
         </div></div> : null}
         {/* Submit Modal */}
-        {isSubmitModalOpen ? (
-          <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
-            <div className="w-full max-w-md rounded-3xl bg-white p-7 shadow-xl">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-jade-100 text-jade-700">
-                <CheckCircle2 size={24} />
-              </span>
-              <h2 className="mt-4 text-2xl font-black text-ink">Submit {title}?</h2>
-              <p className="mt-2 text-sm leading-6 text-zinc-600">
-                You have answered {summary.answeredCount} of {summary.totalQuestions} questions.
-                {summary.hasUnanswered
-                  ? ` ${summary.unansweredCount} question(s) remain unanswered.`
-                  : " All questions are answered."}
-              </p>
+        <dialog
+          ref={submitDialogRef}
+          aria-labelledby="submit-exam-title"
+          aria-describedby="submit-exam-description"
+          onCancel={(event) => {
+            event.preventDefault();
+            if (!isSubmitting) setIsSubmitModalOpen(false);
+          }}
+          className="m-auto w-[calc(100%_-_2rem)] max-w-md rounded-3xl border-0 bg-white p-7 shadow-xl backdrop:bg-black/50"
+        >
+          <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-jade-100 text-jade-700">
+            <CheckCircle2 size={24} />
+          </span>
+          <h2 id="submit-exam-title" className="mt-4 text-2xl font-black text-ink">
+            Submit {title}?
+          </h2>
+          <p id="submit-exam-description" className="mt-2 text-sm leading-6 text-zinc-600">
+            You have answered {summary.answeredCount} of {summary.totalQuestions} questions.
+            {summary.hasUnanswered
+              ? ` ${summary.unansweredCount} question(s) remain unanswered.`
+              : " All questions are answered."}
+          </p>
 
-              {submitError ? (
-                <p className="mt-3 rounded-xl bg-vermilion-50 p-3 text-xs font-semibold text-vermilion-700">
-                  {submitError}
-                </p>
-              ) : null}
+          {submitError ? (
+            <p className="mt-3 rounded-xl bg-vermilion-50 p-3 text-xs font-semibold text-vermilion-700" role="alert">
+              {submitError}
+            </p>
+          ) : null}
 
-              <div className="mt-6 flex items-center justify-end gap-3">
-                <button
-                  className="rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-bold text-ink"
-                  disabled={isSubmitting}
-                  onClick={() => setIsSubmitModalOpen(false)}
-                  type="button"
-                >
-                  Keep Working
-                </button>
-                <button
-                  className="rounded-full bg-vermilion-500 px-6 py-2.5 text-sm font-bold text-white transition hover:bg-vermilion-600 disabled:opacity-50"
-                  disabled={isSubmitting}
-                  onClick={() => void handleFinalSubmit("manual")}
-                  type="button"
-                >
-                  {isSubmitting ? "Submitting..." : "Confirm Submit"}
-                </button>
-              </div>
-            </div>
+          <div className="mt-6 flex items-center justify-end gap-3">
+            <button
+              className="rounded-full border border-zinc-300 px-5 py-2.5 text-sm font-bold text-ink"
+              disabled={isSubmitting}
+              onClick={() => setIsSubmitModalOpen(false)}
+              type="button"
+            >
+              Keep Working
+            </button>
+            <button
+              className="rounded-full bg-vermilion-500 px-6 py-2.5 text-sm font-bold text-white transition hover:bg-vermilion-600 disabled:opacity-50"
+              disabled={isSubmitting}
+              onClick={() => void handleFinalSubmit("manual")}
+              type="button"
+            >
+              {isSubmitting ? "Submitting..." : "Confirm Submit"}
+            </button>
           </div>
-        ) : null}
+        </dialog>
 
         <dialog
           ref={leaveDialogRef}

@@ -15,6 +15,29 @@ export function stopAudioElement(audioElement: HTMLAudioElement | null): void {
   audioElement.currentTime = 0;
 }
 
+function pickBestChineseVoice(): SpeechSynthesisVoice | null {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return null;
+  const voices = window.speechSynthesis.getVoices();
+  const zhVoices = voices.filter((v) =>
+    /^zh(-|_)?(cn|hans|sg)/i.test(v.lang) || v.lang.toLowerCase() === "zh",
+  );
+  if (zhVoices.length === 0) return null;
+
+  const scoreVoice = (v: SpeechSynthesisVoice): number => {
+    const name = v.name.toLowerCase();
+    let score = 0;
+    if (/zh(-|_)?cn/i.test(v.lang)) score += 10;
+    if (/natural|neural|online/i.test(name)) score += 40;
+    if (/xiaoxiao|yunxi|yunjian|xiaoyi/i.test(name)) score += 30;
+    if (/google\s*普通话|google\s*mandarin/i.test(name)) score += 28;
+    if (/enhanced|premium/i.test(name)) score += 24;
+    if (/tingting|ting-ting|meijia|sinji/i.test(name)) score += 16;
+    return score;
+  };
+
+  return [...zhVoices].sort((a, b) => scoreVoice(b) - scoreVoice(a))[0] ?? null;
+}
+
 export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track" }: AudioPromptPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackTokenRef = useRef(0);
@@ -53,7 +76,11 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
 
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(speechText);
-      utterance.lang = "zh-CN";
+      const bestVoice = pickBestChineseVoice();
+      if (bestVoice) {
+        utterance.voice = bestVoice;
+      }
+      utterance.lang = bestVoice?.lang || "zh-CN";
       utterance.rate = playbackRate;
       utterance.onend = () => {
         if (playbackTokenRef.current === token) {
@@ -113,15 +140,20 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
     startSpeechFallback(token);
   };
 
+  const resolvedSrc =
+    audioUrl && audioUrl.startsWith("/audio/") && !audioUrl.includes("?")
+      ? `${audioUrl}?v=2`
+      : audioUrl;
+
   return (
     <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-vermilion-200 bg-vermilion-50/70 px-4 py-3">
-      {audioUrl ? (
+      {resolvedSrc ? (
         <audio
           onEnded={() => setIsPlaying(false)}
           onError={() => setIsPlaying(false)}
           onPause={() => setIsPlaying(false)}
           ref={audioRef}
-          src={audioUrl}
+          src={resolvedSrc}
         />
       ) : null}
 

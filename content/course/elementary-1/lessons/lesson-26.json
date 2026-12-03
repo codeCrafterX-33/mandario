@@ -1,0 +1,612 @@
+{
+  "slug": "holidays-are-coming",
+  "number": 26,
+  "unitNumber": 6,
+  "title": "Holidays are coming",
+  "chinese": "节日快到了",
+  "pinyin": "jiérì kuài dào le",
+  "subtitle": "Talk about upcoming holidays with 快要…了, master separable verbs (离合词), and use 要是.",
+  "minutes": 20,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Announce imminent events with 快要…了 / 快…了 / 就要…了",
+    "Handle separable verbs (离合词) like 放假, 见面, 帮忙, and 游泳 properly",
+    "Use conversational 要是…，就… (“if … then …”)"
+  ],
+  "words": [
+    {
+      "hanzi": "节日",
+      "pinyin": "jiérì",
+      "pos": "n.",
+      "meaning": "holiday, festival",
+      "hint": "节日快乐 = Happy Holidays!",
+      "example": { "zh": "节日快到了，大家都很高兴。", "pinyin": "Jiérì kuài dào le, dàjiā dōu hěn gāoxìng.", "en": "The holiday is almost here — everyone is so happy." }
+    },
+    {
+      "hanzi": "春节",
+      "pinyin": "Chūnjié",
+      "pos": "n.",
+      "meaning": "Spring Festival, Lunar New Year",
+      "hint": "China's biggest traditional family holiday.",
+      "example": { "zh": "春节是中国最重要的传统节日。", "pinyin": "Chūnjié shì Zhōngguó zuì zhòngyào de chuántǒng jiérì.", "en": "Spring Festival is China's most important traditional holiday." }
+    },
+    {
+      "hanzi": "放假",
+      "pinyin": "fàngjià",
+      "pos": "v.",
+      "meaning": "to have a holiday / go on break",
+      "hint": "Separable verb: 放了一个星期的假 (had a week's break).",
+      "example": { "zh": "我们下星期就要放假了！", "pinyin": "Wǒmen xià xīngqī jiù yào fàngjià le!", "en": "We're going on holiday break next week!" }
+    },
+    {
+      "hanzi": "快要",
+      "pinyin": "kuàiyào",
+      "pos": "adv.",
+      "meaning": "about to, soon",
+      "hint": "Always pairs with 了 at the end: 快要下雨了.",
+      "example": { "zh": "学期快要结束了。", "pinyin": "Xuéqī kuàiyào jiéshù le.", "en": "The semester is about to end." }
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "pos": "conj.",
+      "meaning": "if (conversational)",
+      "hint": "Spoken twin of 如果; pairs with 就.",
+      "example": { "zh": "要是你有空，就来我家过节吧。", "pinyin": "Yàoshi nǐ yǒukòng, jiù lái wǒ jiā guòjié ba.", "en": "If you're free, come celebrate the holiday at my place." }
+    },
+    {
+      "hanzi": "过节",
+      "pinyin": "guòjié",
+      "pos": "v.",
+      "meaning": "to celebrate a festival/holiday",
+      "hint": "过 (pass/celebrate) + 节 (festival).",
+      "example": { "zh": "今年春节你怎么过？", "pinyin": "Jīnnián Chūnjié nǐ zěnme guò?", "en": "How are you celebrating Spring Festival this year?" }
+    },
+    {
+      "hanzi": "团圆",
+      "pinyin": "tuányuán",
+      "pos": "v./adj.",
+      "meaning": "to reunite (as a family)",
+      "hint": "一家人团圆 = the whole family reunites.",
+      "example": { "zh": "春节是一家人团圆的日子。", "pinyin": "Chūnjié shì yì jiā rén tuányuán de rìzi.", "en": "Spring Festival is a time for family reunion." }
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "pos": "v.",
+      "meaning": "to meet up (in person)",
+      "hint": "Separable verb! Say 跟他见面 (never *见面他).",
+      "example": { "zh": "我们好久没见面了！", "pinyin": "Wǒmen hǎojiǔ méi jiànmiàn le!", "en": "We haven't met in ages!" }
+    },
+    {
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "pos": "v.",
+      "meaning": "to help out, do a favor",
+      "hint": "Separable verb! Say 帮我的忙 or 帮个忙 (never *帮忙我).",
+      "example": { "zh": "谢谢你帮了我一个大忙！", "pinyin": "Xièxie nǐ bāng le wǒ yí ge dà máng!", "en": "Thanks for doing me such a big favor!" }
+    },
+    {
+      "hanzi": "旅游",
+      "pinyin": "lǚyóu",
+      "pos": "v./n.",
+      "meaning": "to travel, go on a trip",
+      "hint": "去南方旅游 = travel to the south.",
+      "example": { "zh": "放假以后我打算去云南旅游。", "pinyin": "Fàngjià yǐhòu wǒ dǎsuàn qù Yúnnán lǚyóu.", "en": "After break starts, I plan to travel to Yunnan." }
+    },
+    {
+      "hanzi": "打算",
+      "pinyin": "dǎsuàn",
+      "pos": "v./n.",
+      "meaning": "to plan; plan",
+      "hint": "有什么打算？ = What plans do you have?",
+      "example": { "zh": "你假期有什么打算？", "pinyin": "Nǐ jiàqī yǒu shénme dǎsuàn?", "en": "What plans do you have for the break?" }
+    },
+    {
+      "hanzi": "机票",
+      "pinyin": "jīpiào",
+      "pos": "n.",
+      "meaning": "plane ticket",
+      "hint": "订机票 = book a plane ticket.",
+      "example": { "zh": "我早就把机票订好了。", "pinyin": "Wǒ zǎojiù bǎ jīpiào dìnghǎo le.", "en": "I booked the plane ticket well in advance." }
+    },
+    {
+      "hanzi": "热闹",
+      "pinyin": "rènao",
+      "pos": "adj.",
+      "meaning": "lively, bustling, festive",
+      "hint": "Neutral tone on nao; positive word for parties and holidays.",
+      "example": { "zh": "过年的时候街上非常热闹。", "pinyin": "Guònián de shíhou jiēshàng fēicháng rènao.", "en": "During New Year the streets are super lively." }
+    },
+    {
+      "hanzi": "传统",
+      "pinyin": "chuántǒng",
+      "pos": "adj./n.",
+      "meaning": "traditional; tradition",
+      "hint": "传统文化 = traditional culture.",
+      "example": { "zh": "包饺子是北方的春节传统。", "pinyin": "Bāo jiǎozi shì běifāng de Chūnjié chuántǒng.", "en": "Making dumplings is a northern Spring Festival tradition." }
+    },
+    {
+      "hanzi": "结束",
+      "pinyin": "jiéshù",
+      "pos": "v.",
+      "meaning": "to end, conclude",
+      "hint": "考试结束了 = exams are over!",
+      "example": { "zh": "期末考试快要结束了。", "pinyin": "Qīmò kǎoshì kuàiyào jiéshù le.", "en": "Final exams are about to finish." }
+    },
+    {
+      "hanzi": "邀请",
+      "pinyin": "yāoqǐng",
+      "pos": "v./n.",
+      "meaning": "to invite; invitation",
+      "hint": "邀请你来我家 = invite you to my home.",
+      "example": { "zh": "林林邀请我去她家包饺子。", "pinyin": "Línlin yāoqǐng wǒ qù tā jiā bāo jiǎozi.", "en": "Lin invited me to her home to make dumplings." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g26-kuaiyao",
+      "title": "Imminent events with 快要…了 / 就要…了",
+      "formula": "(快)要 + [Verb/Adj] + 了  ·  [Specific Time] + 就要 + [Verb] + 了",
+      "summary": "Use 快要…了 or 快…了 when something is about to happen soon without a specific date/time. When you include a specific time like “next week” or “tomorrow”, use 就要…了 instead of 快要…了!",
+      "examples": [
+        { "zh": "节日快到了！", "pinyin": "Jiérì kuài dào le!", "en": "The holiday is almost here!" },
+        { "zh": "我们下个星期就要放假了。", "pinyin": "Wǒmen xià ge xīngqī jiù yào fàngjià le.", "en": "We are going on break next week." }
+      ],
+      "watchOut": "With a specific time like 下星期 or 明天, use 就要…了 (not *下星期快要放假了)."
+    },
+    {
+      "id": "g26-liheci",
+      "title": "Separable verbs (离合词): 见面, 帮忙, 放假",
+      "formula": "跟 + [Person] + 见面  ·  帮 + [Person] + (的)忙  ·  放 + [Duration] + 的假",
+      "summary": "Separable verbs look like two-syllable verbs, but they are actually Verb + Object pairs glued together. That means they CANNOT take a direct object after them — put the person with 跟 or insert 了 / duration / object right in the middle!",
+      "examples": [
+        { "zh": "明天我要跟老朋友见面。", "pinyin": "Míngtiān wǒ yào gēn lǎo péngyou jiànmiàn.", "en": "Tomorrow I'm meeting up with an old friend." },
+        { "zh": "谢谢你帮了我一个大忙！", "pinyin": "Xièxie nǐ bāng le wǒ yí ge dà máng!", "en": "Thank you for doing me a huge favor!" }
+      ],
+      "watchOut": "Never say *见面他 or *帮忙我 — say 跟他见面 and 帮他 / 帮他的忙."
+    },
+    {
+      "id": "g26-yaoshi",
+      "title": "Conversational “if” with 要是…，就…",
+      "formula": "要是 + [Condition]，[Subject] + 就 + [Result]",
+      "summary": "要是 works just like 如果, with a warmer, more conversational feel.",
+      "examples": [
+        { "zh": "要是你不回家，就来我家过节吧！", "pinyin": "Yàoshi nǐ bù huíjiā, jiù lái wǒ jiā guòjié ba!", "en": "If you're not going home, come celebrate at my place!" },
+        { "zh": "要是机票太贵，我们就坐高铁去。", "pinyin": "Yàoshi jīpiào tài guì, wǒmen jiù zuò gāotiě qù.", "en": "If plane tickets are too expensive, we'll take the high-speed train." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Event] + 快要 / 就要 + [Verb] + 了",
+    "slots": [
+      {
+        "id": "event",
+        "label": "Event",
+        "options": [
+          { "zh": "节日", "pinyin": "Jiérì", "en": "The holiday" },
+          { "zh": "期末考试", "pinyin": "Qīmò kǎoshì", "en": "Final exams" },
+          { "zh": "春天", "pinyin": "Chūntiān", "en": "Spring" }
+        ]
+      },
+      {
+        "id": "imminent",
+        "label": "Timing",
+        "options": [
+          { "zh": "快到了", "pinyin": "kuài dào le", "en": "is almost here" },
+          { "zh": "快要开始了", "pinyin": "kuàiyào kāishǐ le", "en": "is about to start" },
+          { "zh": "快要结束了", "pinyin": "kuàiyào jiéshù le", "en": "is about to finish" }
+        ]
+      }
+    ],
+    "zhTemplate": "{event}{imminent}。",
+    "pinyinTemplate": "{event} {imminent}.",
+    "enTemplate": "{event} {imminent}.",
+    "noteTitle": "Always close 快要 with 了",
+    "noteBody": "快要…了 works as a frame — never drop the final 了!"
+  },
+  "dialogue": [
+    {
+      "speaker": "Lin",
+      "chinese": "期末考试快要结束了，春节也快到了！你假期有什么打算？",
+      "pinyin": "Qīmò kǎoshì kuàiyào jiéshù le, Chūnjié yě kuài dào le! Nǐ jiàqī yǒu shénme dǎsuàn?",
+      "english": "Final exams are about to finish, and Spring Festival is almost here! What are your holiday plans?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我打算先去南方旅游一个星期，再跟几个老朋友见面。",
+      "pinyin": "Wǒ dǎsuàn xiān qù nánfāng lǚyóu yí ge xīngqī, zài gēn jǐ ge lǎo péngyou jiànmiàn.",
+      "english": "I plan to travel south for a week first, then meet up with a few old friends.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin",
+      "chinese": "真不错！要是你春节还在北京，就来我家一起包饺子过节吧！",
+      "pinyin": "Zhēn búcuò! Yàoshi nǐ Chūnjié hái zài Běijīng, jiù lái wǒ jiā yìqǐ bāo jiǎozi guòjié ba!",
+      "english": "Sounds great! If you're still in Beijing for Spring Festival, come to my place to make dumplings and celebrate!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "太谢谢你的邀请了！我一定会去的，一定很热闹！",
+      "pinyin": "Tài xièxie nǐ de yāoqǐng le! Wǒ yídìng huì qù de, yídìng hěn rènao!",
+      "english": "Thank you so much for the invitation! I'll definitely come — it'll be so festive!",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Spring Festival plans",
+      "setting": "Chatting outside the library right before winter break.",
+      "lines": [
+        {
+          "speaker": "Lin",
+          "chinese": "期末考试快要结束了，春节也快到了！你假期有什么打算？",
+          "pinyin": "Qīmò kǎoshì kuàiyào jiéshù le, Chūnjié yě kuài dào le! Nǐ jiàqī yǒu shénme dǎsuàn?",
+          "english": "Final exams are about to finish, and Spring Festival is almost here! What are your holiday plans?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我打算先去南方旅游一个星期，再跟几个老朋友见面。",
+          "pinyin": "Wǒ dǎsuàn xiān qù nánfāng lǚyóu yí ge xīngqī, zài gēn jǐ ge lǎo péngyou jiànmiàn.",
+          "english": "I plan to travel south for a week first, then meet up with a few old friends.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "真不错！要是你春节还在北京，就来我家一起包饺子过节吧！",
+          "pinyin": "Zhēn búcuò! Yàoshi nǐ Chūnjié hái zài Běijīng, jiù lái wǒ jiā yìqǐ bāo jiǎozi guòjié ba!",
+          "english": "Sounds great! If you're still in Beijing for Spring Festival, come to my place to make dumplings and celebrate!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "太谢谢你的邀请了！我一定会去的，一定很热闹！",
+          "pinyin": "Tài xièxie nǐ de yāoqǐng le! Wǒ yídìng huì qù de, yídìng hěn rènao!",
+          "english": "Thank you so much for the invitation! I'll definitely come — it'll be so festive!",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Booking holiday tickets",
+      "setting": "Helping a classmate book a flight before the holiday rush.",
+      "lines": [
+        {
+          "speaker": "David",
+          "chinese": "我们下个星期五就要放假了，你买好机票了吗？",
+          "pinyin": "Wǒmen xià ge xīngqīwǔ jiù yào fàngjià le, nǐ mǎihǎo jīpiào le ma?",
+          "english": "We're going on break next Friday — have you bought your plane ticket?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "还没呢，我不太会用中文网站订票，你能帮个忙吗？",
+          "pinyin": "Hái méi ne, wǒ bú tài huì yòng Zhōngwén wǎngzhàn dìngpiào, nǐ néng bāng ge máng ma?",
+          "english": "Not yet — I'm not great at using Chinese booking sites; could you lend a hand?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "David",
+          "chinese": "没问题！要是现在订，价格还比较便宜。",
+          "pinyin": "Méi wèntí! Yàoshi xiànzài dìng, jiàgé hái bǐjiào piányi.",
+          "english": "No problem! If we book right now, the price is still pretty reasonable."
+        },
+        {
+          "speaker": "You",
+          "chinese": "太好了，谢谢你帮了我一个大忙！",
+          "pinyin": "Tài hǎo le, xièxie nǐ bāng le wǒ yí ge dà máng!",
+          "english": "Awesome — thank you for doing me such a big favor!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "meaning": "festival; section",
+      "focus": "Grass radical 艹 + 卩",
+      "strokeNote": "Write 艹 on top first, then the clean hook and straight vertical of 卩 below.",
+      "paths": ["M36 52 L164 52", "M72 30 L72 72", "M128 30 L128 72", "M54 92 L146 92 L140 144 L120 132", "M84 92 L84 172"]
+    },
+    {
+      "hanzi": "假",
+      "pinyin": "jià / jiǎ",
+      "meaning": "holiday (jià); fake (jiǎ)",
+      "focus": "Person radical 亻 + 叚",
+      "strokeNote": "Write 亻 on the left, then the two halves of 叚 neatly on the right.",
+      "paths": ["M46 32 Q38 76 22 108", "M38 78 L38 170", "M68 42 L98 42 L94 74", "M68 74 L94 74", "M68 42 L68 164", "M68 106 L94 106", "M68 136 L96 136", "M112 42 L156 42 L150 74", "M112 74 L150 74", "M112 100 L156 100 Q138 140 96 168", "M114 108 Q138 144 170 168"]
+    },
+    {
+      "hanzi": "旅",
+      "pinyin": "lǚ",
+      "meaning": "to travel, journey",
+      "focus": "方 on the left + 𠂉 and lower sweep on the right",
+      "strokeNote": "Write 方 on the left first, then the right-hand component cleanly.",
+      "paths": ["M58 30 L68 48", "M28 60 L92 60", "M60 88 L86 88 Q82 146 68 164 L54 152", "M60 60 Q54 122 30 162", "M118 30 Q112 62 96 86", "M112 62 L166 62", "M144 76 Q128 96 106 110", "M124 98 L124 166 L142 152", "M162 98 L138 122", "M132 114 Q148 146 170 166"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l26-holiday-soon",
+      "prompt": "Say “The holiday is almost here!”",
+      "english": "The holiday is almost here!",
+      "tokens": [
+        { "zh": "节日", "pinyin": "jiérì" },
+        { "zh": "快", "pinyin": "kuài" },
+        { "zh": "到了", "pinyin": "dào le" },
+        { "zh": "！", "pinyin": "" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "快…了 expresses that something is right around the corner."
+    },
+    {
+      "id": "l26-meet-friend",
+      "prompt": "Say “I want to meet up with an old friend.”",
+      "english": "I want to meet up with an old friend.",
+      "tokens": [
+        { "zh": "我想", "pinyin": "wǒ xiǎng" },
+        { "zh": "跟", "pinyin": "gēn" },
+        { "zh": "老朋友", "pinyin": "lǎo péngyou" },
+        { "zh": "见面。", "pinyin": "jiànmiàn." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "见面 is separable — use 跟 + person + 见面."
+    },
+    {
+      "id": "l26-yaoshi-free",
+      "prompt": "Say “If you're free, come celebrate at my place!”",
+      "english": "If you're free, come celebrate at my place!",
+      "tokens": [
+        { "zh": "要是", "pinyin": "yàoshi" },
+        { "zh": "你有空，", "pinyin": "nǐ yǒukòng," },
+        { "zh": "就来我家", "pinyin": "jiù lái wǒ jiā" },
+        { "zh": "过节吧！", "pinyin": "guòjié ba!" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "要是…，就… is warm, conversational “if… then…”."
+    },
+    {
+      "id": "l26-big-favor",
+      "prompt": "Say “Thanks for doing me a big favor!”",
+      "english": "Thanks for doing me a big favor!",
+      "tokens": [
+        { "zh": "谢谢你", "pinyin": "xièxie nǐ" },
+        { "zh": "帮了我", "pinyin": "bāng le wǒ" },
+        { "zh": "一个", "pinyin": "yí ge" },
+        { "zh": "大忙！", "pinyin": "dà máng!" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Split 帮忙 to insert 了 + person + 一个大!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l26-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "With a specific time (“next Friday”), choose 就要 instead of 快要.",
+      "sentenceBefore": "我们下个星期五",
+      "sentenceAfter": "放假了。",
+      "englishHint": "We are going on break next Friday.",
+      "options": [
+        { "text": "就要", "explanation": "Correct! Specific time + 就要…了." },
+        { "text": "快要", "explanation": "快要…了 does not take a specific date/time like 下个星期五." },
+        { "text": "虽然", "explanation": "虽然 means “although”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Use the separable verb 见面 properly: “Meet up with Lin tomorrow.”",
+      "sentenceBefore": "明天我要",
+      "sentenceAfter": "林林见面。",
+      "englishHint": "Tomorrow I'm meeting up with Lin.",
+      "options": [
+        { "text": "跟", "explanation": "Spot on! 跟 + person + 见面." },
+        { "text": "把", "explanation": "把 is for moving/affecting objects, not meeting people." },
+        { "text": "离", "explanation": "离 measures distance." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. What does the speaker plan to do during the break?",
+      "audioText": "放假以后我打算先去云南旅游，再回家过春节。",
+      "englishHint": "After break starts, I plan to travel to Yunnan first, then go home for Spring Festival.",
+      "options": [
+        { "text": "Travel to Yunnan, then go home for Spring Festival", "explanation": "Correct! 先去云南旅游，再回家过春节." },
+        { "text": "Stay in the dorm studying", "explanation": "Listen for 云南旅游 and 回家过春节." },
+        { "text": "Fix the dorm heater", "explanation": "They are going to travel to Yunnan and then go home." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. What did Lin invite the speaker to do?",
+      "audioText": "林林邀请我去她家一起包饺子过节。",
+      "englishHint": "Lin invited me to her home to make dumplings and celebrate the holiday.",
+      "options": [
+        { "text": "Make dumplings together at her home", "explanation": "Yes! 去她家一起包饺子过节." },
+        { "text": "Go to the post office", "explanation": "Listen for 包饺子过节." },
+        { "text": "Buy a red bicycle", "explanation": "She invited them to make dumplings (包饺子)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your classmate asks if you can help them book a ticket. Accept warmly!",
+      "speakerLine": "你能帮我一个忙吗？",
+      "englishHint": "Could you do me a favor?",
+      "options": [
+        { "text": "当然可以，没问题！什么事？", "explanation": "Warm and natural! “Of course, no problem! What's up?”" },
+        { "text": "我不能帮忙你。", "explanation": "Never put 你 directly after 帮忙 — and here you're offering to help!" },
+        { "text": "节日快到了吗？", "explanation": "Accept their request warmly." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "A friend invites you to celebrate Spring Festival with their family!",
+      "speakerLine": "要是你春节不回国，就来我家一起过节吧！",
+      "englishHint": "If you're not going back home for Spring Festival, come celebrate at my place!",
+      "options": [
+        { "text": "太谢谢你的邀请了！我非常想去。", "explanation": "Warm and polite!" },
+        { "text": "算了，不去了。", "explanation": "A bit cold for a warm holiday invite!" },
+        { "text": "我听不懂。", "explanation": "Thank them for the invitation!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "节日快乐！",
+      "pinyin": "Jiérì kuàilè!",
+      "english": "Happy Holidays!",
+      "context": "Any festival or holiday"
+    },
+    {
+      "chinese": "新年快乐！",
+      "pinyin": "Xīnnián kuàilè!",
+      "english": "Happy New Year!",
+      "context": "New Year greetings"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l26-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Learn all 16 words for holidays, travel plans, and separable verbs."
+    },
+    {
+      "id": "l26-grammar",
+      "title": "快要…了, 离合词 & 要是",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Master 快要…了 vs. 就要…了, separable verbs like 见面/帮忙, and 要是."
+    },
+    {
+      "id": "l26-pattern",
+      "title": "Coming-soon builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Practice announcing upcoming events with 快要…了."
+    },
+    {
+      "id": "l26-dialogue",
+      "title": "Holiday plans & tickets",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, inspect words, and try Role-Play."
+    },
+    {
+      "id": "l26-characters",
+      "title": "Festival, break, and travel",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 节, 假, and 旅."
+    },
+    {
+      "id": "l26-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four holiday and separable-verb sentences."
+    },
+    {
+      "id": "l26-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 就要…了, 见面/帮忙, and listening."
+    },
+    {
+      "id": "l26-phrases",
+      "title": "Festival greetings",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two joyful holiday greetings."
+    },
+    {
+      "id": "l26-challenge",
+      "title": "Your holiday mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 快要…了, separable verbs, and 要是."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l26-q1",
+      "prompt": "Which sentence uses the separable verb 见面 correctly?",
+      "options": [
+        { "text": "我明天跟朋友见面。", "explanation": "Correct! Never put a person directly after 见面 — use 跟." },
+        { "text": "我明天见面朋友。", "explanation": "见面 cannot take a direct object after it." },
+        { "text": "我明天把朋友见面。", "explanation": "Use 跟 + person + 见面." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-q2",
+      "prompt": "Which sentence is grammatical when a specific date (“tomorrow”) is included?",
+      "options": [
+        { "text": "明天就要放假了。", "explanation": "Spot on! Specific time + 就要…了." },
+        { "text": "明天快要放假了。", "explanation": "Use 就要…了 (not 快要…了) with a specific time word like 明天." },
+        { "text": "明天快要放假。", "explanation": "Always include 了 and use 就要 with 明天." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-q3",
+      "prompt": "How do you say “do me a favor” using separable verb 帮忙?",
+      "options": [
+        { "text": "帮我一个忙", "explanation": "Yes! Split 帮忙 and put 我一个 right inside." },
+        { "text": "帮忙我一个", "explanation": "Never put 我 after 帮忙." },
+        { "text": "帮忙我", "explanation": "Insert 我 between 帮 and 忙." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-q4",
+      "prompt": "Which word is the conversational equivalent of 如果 (“if”)?",
+      "options": [
+        { "text": "要是", "explanation": "Correct! 要是…，就… is warm, everyday speech." },
+        { "text": "虽然", "explanation": "虽然 means “although”." },
+        { "text": "为了", "explanation": "为了 means “in order to”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-q5",
+      "prompt": "What does 热闹 describe?",
+      "options": [
+        { "text": "Lively, bustling, and festive", "explanation": "Spot on! A beloved word for holidays and gatherings." },
+        { "text": "Empty and quiet", "explanation": "That would be 安静." },
+        { "text": "Cold and snowy", "explanation": "That is 冷 / 下雪." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l26-q6",
+      "prompt": "What does 团圆 mean?",
+      "options": [
+        { "text": "Family reunion", "explanation": "Yes! The heart of Spring Festival and Mid-Autumn Festival." },
+        { "text": "Booking a plane ticket", "explanation": "That is 订机票." },
+        { "text": "Taking an exam", "explanation": "That is 考试." }
+      ],
+      "answer": 0
+    }
+  ]
+}

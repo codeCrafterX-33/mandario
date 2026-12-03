@@ -1,0 +1,612 @@
+{
+  "slug": "lost-in-conversation",
+  "number": 25,
+  "unitNumber": 5,
+  "title": "Lost in conversation",
+  "chinese": "我听不懂他们说的话",
+  "pinyin": "wǒ tīngbudǒng tāmen shuō de huà",
+  "subtitle": "Express “can / can't manage to” with potential complements (V得C / V不C) and contrast with 虽然…但是….",
+  "minutes": 20,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Build potential complements: 听得懂 / 听不懂, 看得见 / 看不见, 买得到 / 买不到",
+    "Ask potential questions with V得C + V不C (你听得懂听不懂？)",
+    "Balance contrast smoothly with 虽然…，但是… (“although … , …”)"
+  ],
+  "words": [
+    {
+      "hanzi": "听懂",
+      "pinyin": "tīngdǒng",
+      "pos": "v.",
+      "meaning": "to understand (by listening)",
+      "hint": "Potential forms: 听得懂 (can understand) / 听不懂 (cannot understand).",
+      "example": { "zh": "我听不懂他们说的话。", "pinyin": "Wǒ tīngbudǒng tāmen shuō de huà.", "en": "I can't understand what they're saying." }
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "pos": "v.",
+      "meaning": "to understand",
+      "hint": "看懂 = understand by reading; 听懂 = understand by listening.",
+      "example": { "zh": "这篇文章我看得懂。", "pinyin": "Zhè piān wénzhāng wǒ kàndedǒng.", "en": "I can understand this article." }
+    },
+    {
+      "hanzi": "话",
+      "pinyin": "huà",
+      "pos": "n.",
+      "meaning": "spoken words, speech, language",
+      "hint": "说话 = to speak; 普通话 = standard Mandarin.",
+      "example": { "zh": "他说的话太快了。", "pinyin": "Tā shuō de huà tài kuài le.", "en": "What he says is too fast." }
+    },
+    {
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "pos": "conj.",
+      "meaning": "although, even though",
+      "hint": "Always pairs with 但是 or 可是 in Mandarin!",
+      "example": { "zh": "虽然很难，但是我不想放弃。", "pinyin": "Suīrán hěn nán, dànshì wǒ bù xiǎng fàngqì.", "en": "Although it's hard, I don't want to give up." }
+    },
+    {
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "pos": "conj.",
+      "meaning": "but, however",
+      "hint": "Pairs with 虽然 in the second clause.",
+      "example": { "zh": "她虽然年轻，但是很有经验。", "pinyin": "Tā suīrán niánqīng, dànshì hěn yǒu jīngyàn.", "en": "Although she's young, she's very experienced." }
+    },
+    {
+      "hanzi": "普通话",
+      "pinyin": "Pǔtōnghuà",
+      "pos": "n.",
+      "meaning": "Standard Mandarin Chinese",
+      "hint": "普通 (common) + 话 (speech).",
+      "example": { "zh": "他说普通话说得很标准。", "pinyin": "Tā shuō Pǔtōnghuà shuō de hěn biāozhǔn.", "en": "He speaks very standard Mandarin." }
+    },
+    {
+      "hanzi": "方言",
+      "pinyin": "fāngyán",
+      "pos": "n.",
+      "meaning": "local dialect",
+      "hint": "Many regions in China have rich local dialects alongside 普通话.",
+      "example": { "zh": "当地的方言我听不懂。", "pinyin": "Dāngdì de fāngyán wǒ tīngbudǒng.", "en": "I can't understand the local dialect." }
+    },
+    {
+      "hanzi": "清楚",
+      "pinyin": "qīngchu",
+      "pos": "adj.",
+      "meaning": "clear, distinct",
+      "hint": "听得清楚 = can hear clearly; 看不清楚 = can't see clearly.",
+      "example": { "zh": "黑板上的字我看不清楚。", "pinyin": "Hēibǎn shàng de zì wǒ kànbuqīngchu.", "en": "I can't see the characters on the blackboard clearly." }
+    },
+    {
+      "hanzi": "记住",
+      "pinyin": "jìzhù",
+      "pos": "v.",
+      "meaning": "to remember firmly, memorize",
+      "hint": "Potential forms: 记得住 / 记不住.",
+      "example": { "zh": "生词太多，我记不住。", "pinyin": "Shēngcí tài duō, wǒ jìbuzhù.", "en": "There are too many new words — I can't memorize them all." }
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "pos": "adj.",
+      "meaning": "slow",
+      "hint": "说慢一点儿 = speak a little slower.",
+      "example": { "zh": "请您说慢一点儿，好吗？", "pinyin": "Qǐng nín shuō màn yìdiǎnr, hǎo ma?", "en": "Could you please speak a little slower?" }
+    },
+    {
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "pos": "n.",
+      "meaning": "meaning",
+      "hint": "这个词是什么意思？ = What does this word mean?",
+      "example": { "zh": "请问，这句话是什么意思？", "pinyin": "Qǐngwèn, zhè jù huà shì shénme yìsi?", "en": "Excuse me, what does this sentence mean?" }
+    },
+    {
+      "hanzi": "交流",
+      "pinyin": "jiāoliú",
+      "pos": "v./n.",
+      "meaning": "to communicate, exchange ideas",
+      "hint": "用汉语交流 = communicate in Chinese.",
+      "example": { "zh": "多跟中国人交流，听力会进步很快。", "pinyin": "Duō gēn Zhōngguó rén jiāoliú, tīnglì huì jìnbù hěn kuài.", "en": "Communicate more with Chinese people and your listening will improve fast." }
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "pos": "v./n.",
+      "meaning": "to get used to; habit",
+      "hint": "慢慢就习惯了 = you'll gradually get used to it!",
+      "example": { "zh": "听多了，慢慢就习惯了。", "pinyin": "Tīng duō le, mànmàn jiù xíguàn le.", "en": "Once you listen more, you'll gradually get used to it." }
+    },
+    {
+      "hanzi": "翻译",
+      "pinyin": "fānyì",
+      "pos": "v./n.",
+      "meaning": "to translate; translator",
+      "hint": "翻译成英文 = translate into English.",
+      "example": { "zh": "你可以帮我翻译一下吗？", "pinyin": "Nǐ kěyǐ bāng wǒ fānyì yíxià ma?", "en": "Could you help me translate this?" }
+    },
+    {
+      "hanzi": "信心",
+      "pinyin": "xìnxīn",
+      "pos": "n.",
+      "meaning": "confidence",
+      "hint": "有信心 = have confidence.",
+      "example": { "zh": "我现在说汉语越来越有信心了。", "pinyin": "Wǒ xiànzài shuō Hànyǔ yuèláiyuè yǒu xìnxīn le.", "en": "I'm getting more and more confident speaking Chinese now." }
+    },
+    {
+      "hanzi": "放弃",
+      "pinyin": "fàngqì",
+      "pos": "v.",
+      "meaning": "to give up",
+      "hint": "不要放弃 = don't give up!",
+      "example": { "zh": "只要不放弃，一定能学好。", "pinyin": "Zhǐyào bú fàngqì, yídìng néng xuéhǎo.", "en": "As long as you don't give up, you'll definitely master it." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g25-potential",
+      "title": "Potential complements (V + 得 / 不 + Result)",
+      "formula": "Can achieve: [Verb] + 得 + [Result]  ·  Cannot achieve: [Verb] + 不 + [Result]",
+      "summary": "Insert 得 (“can”) or 不 (“cannot”) right between a verb and its resultative complement! 听懂 (understood) becomes 听得懂 (can understand) and 听不懂 (cannot understand). Same for 看得见/看不见, 做得完/做不完, 买得到/买不到.",
+      "examples": [
+        { "zh": "我听不懂他们说的话。", "pinyin": "Wǒ tīngbudǒng tāmen shuō de huà.", "en": "I can't understand what they're saying." },
+        { "zh": "今天的作业我做得完。", "pinyin": "Jīntiān de zuòyè wǒ zuòdewán.", "en": "I can finish today's homework." },
+        { "zh": "字太小了，我看不清楚。", "pinyin": "Zì tài xiǎo le, wǒ kànbuqīngchu.", "en": "The characters are too small — I can't see them clearly." }
+      ],
+      "watchOut": "Never add 能 in front of a negative potential complement: say 我听不懂 (not *我不能听不懂)."
+    },
+    {
+      "id": "g25-suiran-danshi",
+      "title": "Balancing contrast with 虽然…，但是…",
+      "formula": "虽然 + [Clause 1]，但是 / 可是 + [Clause 2]",
+      "summary": "In English you pick either “although” OR “but”, never both. In Mandarin, you normally use BOTH together: 虽然…，但是…. Notice that 虽然 can go before OR after the subject when both clauses share the same subject.",
+      "examples": [
+        { "zh": "虽然方言很难，但是普通话我听得懂。", "pinyin": "Suīrán fāngyán hěn nán, dànshì Pǔtōnghuà wǒ tīngdedǒng.", "en": "Although dialects are hard, I can understand Standard Mandarin." },
+        { "zh": "我虽然有时候听不懂，但是我不会放弃。", "pinyin": "Wǒ suīrán yǒushíhou tīngbudǒng, dànshì wǒ bú huì fàngqì.", "en": "Although I sometimes can't understand, I won't give up." }
+      ]
+    },
+    {
+      "id": "g25-potential-q",
+      "title": "Asking potential questions (V得C + V不C / V得C吗)",
+      "formula": "你听得懂吗？  or  你听得懂听不懂？",
+      "summary": "Ask whether someone can manage a result either with 吗 at the end (你看得懂吗？) or the A-not-A style (你看得懂看不懂？).",
+      "examples": [
+        { "zh": "黑板上的字你看得清楚吗？", "pinyin": "Hēibǎn shàng de zì nǐ kàndeqīngchu ma?", "en": "Can you see the characters on the blackboard clearly?" },
+        { "zh": "这么多生词你记得住吗？", "pinyin": "Zhème duō shēngcí nǐ jìdezhù ma?", "en": "Can you memorize this many new words?" }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "虽然 + [Challenge]，但是 + [Positive Outcome]",
+    "slots": [
+      {
+        "id": "challenge",
+        "label": "Although…",
+        "options": [
+          { "zh": "他们说得很快", "pinyin": "tāmen shuō de hěn kuài", "en": "they speak very fast" },
+          { "zh": "方言我听不懂", "pinyin": "fāngyán wǒ tīngbudǒng", "en": "I can't understand the local dialect" },
+          { "zh": "汉字不太容易", "pinyin": "Hànzì bú tài róngyì", "en": "Chinese characters aren't very easy" }
+        ]
+      },
+      {
+        "id": "outcome",
+        "label": "…but",
+        "options": [
+          { "zh": "我慢慢能听懂了", "pinyin": "wǒ mànmàn néng tīngdǒng le", "en": "I'm gradually able to understand" },
+          { "zh": "普通话我听得懂", "pinyin": "Pǔtōnghuà wǒ tīngdedǒng", "en": "I can understand Standard Mandarin" },
+          { "zh": "我非常有信心", "pinyin": "wǒ fēicháng yǒu xìnxīn", "en": "I have lots of confidence" }
+        ]
+      }
+    ],
+    "zhTemplate": "虽然{challenge}，但是{outcome}。",
+    "pinyinTemplate": "Suīrán {challenge}, dànshì {outcome}.",
+    "enTemplate": "Although {challenge}, {outcome}.",
+    "noteTitle": "Use BOTH 虽然 and 但是",
+    "noteBody": "Unlike English, pairing 虽然 with 但是 (or 可是) is standard, natural Mandarin."
+  },
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "刚才在菜市场，我听不懂他们说的话！",
+      "pinyin": "Gāngcái zài càishìchǎng, wǒ tīngbudǒng tāmen shuō de huà!",
+      "english": "Just now at the food market, I couldn't understand what they were saying!",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin",
+      "chinese": "哈哈，别担心，他们刚才说的是当地的方言，连我都听不太懂。",
+      "pinyin": "Hāhā, bié dānxīn, tāmen gāngcái shuō de shì dāngdì de fāngyán, lián wǒ dōu tīng bú tài dǒng.",
+      "english": "Haha, don't worry — they were speaking the local dialect; even I can barely understand it."
+    },
+    {
+      "speaker": "You",
+      "chinese": "原来是这样！虽然方言听不懂，但是普通话我大部分都听得懂。",
+      "pinyin": "Yuánlái shì zhèyàng! Suīrán fāngyán tīngbudǒng, dànshì Pǔtōnghuà wǒ dàbùfen dōu tīngdedǒng.",
+      "english": "Oh, that's why! Although I can't understand the dialect, I can understand most Standard Mandarin.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin",
+      "chinese": "对啊！你多跟大家交流，听多了就习惯了，要有信心！",
+      "pinyin": "Duì a! Nǐ duō gēn dàjiā jiāoliú, tīng duō le jiù xíguàn le, yào yǒu xìnxīn!",
+      "english": "Exactly! Chat more with everyone — once you hear more, you'll get used to it. Have confidence!"
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Mandarin vs. local dialect",
+      "setting": "Talking with Lin after visiting a bustling neighborhood market.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "刚才在菜市场，我听不懂他们说的话！",
+          "pinyin": "Gāngcái zài càishìchǎng, wǒ tīngbudǒng tāmen shuō de huà!",
+          "english": "Just now at the food market, I couldn't understand what they were saying!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "哈哈，别担心，他们刚才说的是当地的方言，连我都听不太懂。",
+          "pinyin": "Hāhā, bié dānxīn, tāmen gāngcái shuō de shì dāngdì de fāngyán, lián wǒ dōu tīng bú tài dǒng.",
+          "english": "Haha, don't worry — they were speaking the local dialect; even I can barely understand it."
+        },
+        {
+          "speaker": "You",
+          "chinese": "原来是这样！虽然方言听不懂，但是普通话我大部分都听得懂。",
+          "pinyin": "Yuánlái shì zhèyàng! Suīrán fāngyán tīngbudǒng, dànshì Pǔtōnghuà wǒ dàbùfen dōu tīngdedǒng.",
+          "english": "Oh, that's why! Although I can't understand the dialect, I can understand most Standard Mandarin.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "对啊！你多跟大家交流，听多了就习惯了，要有信心！",
+          "pinyin": "Duì a! Nǐ duō gēn dàjiā jiāoliú, tīng duō le jiù xíguàn le, yào yǒu xìnxīn!",
+          "english": "Exactly! Chat more with everyone — once you hear more, you'll get used to it. Have confidence!"
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Reading a Chinese menu",
+      "setting": "Practicing real-world reading at a noodle shop.",
+      "lines": [
+        {
+          "speaker": "Hao",
+          "chinese": "墙上的菜单你看得清楚吗？",
+          "pinyin": "Qiáng shàng de càidān nǐ kàndeqīngchu ma?",
+          "english": "Can you see the menu on the wall clearly?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "看得清楚，可是有两个菜名我看不太懂是什么意思。",
+          "pinyin": "Kàndeqīngchu, kěshì yǒu liǎng ge càimíng wǒ kàn bú tài dǒng shì shénme yìsi.",
+          "english": "I can see it clearly, but there are two dish names whose meanings I don't quite understand.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "没关系，我帮你翻译一下！以后多吃几次你就记得住了。",
+          "pinyin": "Méi guānxi, wǒ bāng nǐ fānyì yíxià! Yǐhòu duō chī jǐ cì nǐ jiù jìdezhù le.",
+          "english": "No problem, I'll translate them for you! After eating them a few times you'll remember them."
+        },
+        {
+          "speaker": "You",
+          "chinese": "哈哈，用美食记汉字，这个办法我一定忘不了！",
+          "pinyin": "Hāhā, yòng měishí jì Hànzì, zhège bànfǎ wǒ yídìng wàngbuliǎo!",
+          "english": "Haha, memorizing characters through great food — I'll definitely never forget that method!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "meaning": "to understand",
+      "focus": "Heart radical 忄 + 董",
+      "strokeNote": "Write the vertical heart radical 忄 on the left first, then 董 (艹 + 重) on the right.",
+      "paths": ["M32 76 L26 106", "M54 68 L62 88", "M44 30 L44 170", "M72 48 L164 48", "M96 30 L96 62", "M138 30 L138 62", "M142 66 L84 76", "M70 92 L166 92", "M84 106 L88 136", "M84 106 L152 106 L148 136", "M86 120 L150 120", "M88 136 L148 136", "M118 74 L118 166", "M84 150 L152 150", "M68 166 L168 166"]
+    },
+    {
+      "hanzi": "话",
+      "pinyin": "huà",
+      "meaning": "speech, spoken words",
+      "focus": "Speech radical 讠 + 舌 (tongue)",
+      "strokeNote": "Speech 讠 on the left + tongue 舌 (千 + 口) on the right — words come from the tongue!",
+      "paths": ["M46 36 L58 54", "M30 82 L56 82 L56 156 L74 136", "M146 34 Q114 48 82 54", "M76 86 L166 86", "M120 48 L120 118", "M88 118 L92 162", "M88 118 L154 118 L150 162", "M92 162 L150 162"]
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "meaning": "slow",
+      "focus": "Heart radical 忄 + 曼",
+      "strokeNote": "Heart radical 忄 on the left, then 日, 罒, and 又 stacked neatly on the right.",
+      "paths": ["M30 76 L24 106", "M52 68 L60 86", "M42 30 L42 170", "M82 34 L86 72", "M82 34 L148 34 L144 72", "M84 52 L146 52", "M86 72 L144 72", "M74 86 L78 112", "M74 86 L158 86 L154 112", "M102 86 L102 112", "M128 86 L128 112", "M78 112 L154 112", "M82 126 L146 126 Q126 154 74 170", "M90 132 Q122 156 166 170"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l25-cant-understand",
+      "prompt": "Say “I can't understand what they're saying.”",
+      "english": "I can't understand what they're saying.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "听不懂", "pinyin": "tīngbudǒng" },
+        { "zh": "他们", "pinyin": "tāmen" },
+        { "zh": "说的话。", "pinyin": "shuō de huà." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "听 + 不 + 懂 = cannot understand by listening."
+    },
+    {
+      "id": "l25-suiran-danshi",
+      "prompt": "Say “Although it's hard, I won't give up.”",
+      "english": "Although it's hard, I won't give up.",
+      "tokens": [
+        { "zh": "虽然", "pinyin": "suīrán" },
+        { "zh": "很难，", "pinyin": "hěn nán," },
+        { "zh": "但是", "pinyin": "dànshì" },
+        { "zh": "我不放弃。", "pinyin": "wǒ bú fàngqì." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Pair 虽然 with 但是 across the two clauses."
+    },
+    {
+      "id": "l25-speak-slower",
+      "prompt": "Ask politely: “Could you please speak a little slower?”",
+      "english": "Could you please speak a little slower?",
+      "tokens": [
+        { "zh": "请您", "pinyin": "qǐng nín" },
+        { "zh": "说", "pinyin": "shuō" },
+        { "zh": "慢一点儿，", "pinyin": "màn yìdiǎnr," },
+        { "zh": "好吗？", "pinyin": "hǎo ma?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "说慢一点儿，好吗？ is the gold-standard polite lifeline in China."
+    },
+    {
+      "id": "l25-see-clearly",
+      "prompt": "Ask “Can you see the menu clearly?”",
+      "english": "Can you see the menu clearly?",
+      "tokens": [
+        { "zh": "菜单", "pinyin": "càidān" },
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "看得清楚", "pinyin": "kàndeqīngchu" },
+        { "zh": "吗？", "pinyin": "ma?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "看 + 得 + 清楚 = able to see clearly."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l25-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Say “I can't see the words on the blackboard clearly.”",
+      "sentenceBefore": "黑板上的字我看",
+      "sentenceAfter": "清楚。",
+      "englishHint": "I can't see the words on the blackboard clearly.",
+      "options": [
+        { "text": "不", "explanation": "Correct! Verb + 不 + Complement = unable to achieve the result." },
+        { "text": "得", "explanation": "看得清楚 means you CAN see clearly." },
+        { "text": "没", "explanation": "Potential complements always use 得 or 不, never 没." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the contrast pair: “Although dialects are hard, I can understand Standard Mandarin.”",
+      "sentenceBefore": "虽然方言很难，",
+      "sentenceAfter": "普通话我听得懂。",
+      "englishHint": "Although the dialect is hard, I can understand Standard Mandarin.",
+      "options": [
+        { "text": "但是", "explanation": "Spot on! 虽然 always pairs with 但是 (or 可是)." },
+        { "text": "所以", "explanation": "所以 (“therefore”) pairs with 因为 (“because”), not 虽然." },
+        { "text": "为了", "explanation": "为了 means “in order to”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. Why couldn't the speaker understand at the market?",
+      "audioText": "他们刚才说的是当地的方言，我听不懂。",
+      "englishHint": "They were speaking the local dialect just now — I couldn't understand.",
+      "options": [
+        { "text": "They were speaking a local dialect", "explanation": "Correct! 当地的方言 = local dialect." },
+        { "text": "The market was closed", "explanation": "Listen for 方言 (local dialect)." },
+        { "text": "They were speaking English", "explanation": "They were speaking 当地的方言." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. Can the speaker finish today's homework?",
+      "audioText": "今天的作业虽然有点儿多，但是我一定做得完！",
+      "englishHint": "Although today's homework is a bit much, I can definitely finish it!",
+      "options": [
+        { "text": "Yes, they can definitely finish it", "explanation": "Yes! 一定做得完 = definitely able to finish." },
+        { "text": "No, they gave up", "explanation": "Listen for 做得完 (able to finish)." },
+        { "text": "There is no homework today", "explanation": "There's a bit much, but they can finish it (做得完)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Someone is speaking Mandarin super fast and you didn't catch it. Ask politely!",
+      "speakerLine": "你先坐地铁到东门，然后左拐一直走就到了！",
+      "englishHint": "First take the subway to East Gate, then turn left and go straight and you're there!",
+      "options": [
+        { "text": "不好意思，您说得太快了，我没听懂。请说慢一点儿，好吗？", "explanation": "Polite, clear, and super practical!" },
+        { "text": "我不能听不懂。", "explanation": "Never combine 不能 with 听不懂 — just say 我听不懂 / 我没听懂." },
+        { "text": "祝贺你！", "explanation": "Ask them to slow down politely!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "A friend feels discouraged because memorizing characters is hard. Encourage them!",
+      "speakerLine": "这么多生词，我总是记不住！",
+      "englishHint": "So many new words — I always can't remember them!",
+      "options": [
+        { "text": "别放弃！虽然刚开始有点儿难，但是多练习一定记得住。", "explanation": "Awesome encouragement using 别放弃, 虽然…但是…, and 记得住!" },
+        { "text": "算了，不要学了。", "explanation": "Encourage them not to give up!" },
+        { "text": "外面下雪了。", "explanation": "Give them some encouragement!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "请说慢一点儿。",
+      "pinyin": "Qǐng shuō màn yìdiǎnr.",
+      "english": "Please speak a little slower.",
+      "context": "Real-world listening lifeline"
+    },
+    {
+      "chinese": "原来是这样！",
+      "pinyin": "Yuánlái shì zhèyàng!",
+      "english": "Oh, so that's how it is!",
+      "context": "Aha moments in conversation"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l25-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Master all 16 words for navigating real conversations, dialects, and confidence."
+    },
+    {
+      "id": "l25-grammar",
+      "title": "Potential complements & 虽然…但是…",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Learn how 得 / 不 turn resultatives into “can / can't” plus 虽然…但是…."
+    },
+    {
+      "id": "l25-pattern",
+      "title": "虽然…但是… builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Pair challenges with upbeat outcomes using 虽然…但是…."
+    },
+    {
+      "id": "l25-dialogue",
+      "title": "Dialects & Chinese menus",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, tap underlined words to save them, and try Role-Play."
+    },
+    {
+      "id": "l25-characters",
+      "title": "Understand, speech, and slow",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 懂, 话, and 慢."
+    },
+    {
+      "id": "l25-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four potential-complement and 虽然…但是… sentences."
+    },
+    {
+      "id": "l25-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing V得C / V不C, 虽然…但是…, and listening."
+    },
+    {
+      "id": "l25-phrases",
+      "title": "Conversation lifelines",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two priceless phrases for real-world Chinese conversations."
+    },
+    {
+      "id": "l25-challenge",
+      "title": "Your fluency mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing potential complements and 虽然…但是… — finishing Unit 5!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "l25-q1",
+      "prompt": "How do you say “I can't finish this homework” using a potential complement?",
+      "options": [
+        { "text": "这个作业我做不完。", "explanation": "Correct! 做 + 不 + 完 = unable to finish." },
+        { "text": "这个作业我不能做不完。", "explanation": "Never put 不能 before 做不完." },
+        { "text": "这个作业我没做不完。", "explanation": "Use 不 (not 没) inside potential complements." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-q2",
+      "prompt": "Which sentence pairs 虽然 correctly in Mandarin?",
+      "options": [
+        { "text": "虽然很难，但是我喜欢学汉语。", "explanation": "Spot on! Mandarin uses BOTH 虽然 and 但是." },
+        { "text": "虽然很难，所以我喜欢学汉语。", "explanation": "所以 pairs with 因为, not 虽然." },
+        { "text": "虽然很难，为了我喜欢学汉语。", "explanation": "Use 但是 / 可是 to contrast with 虽然." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-q3",
+      "prompt": "What does 记得住 mean?",
+      "options": [
+        { "text": "Able to remember / memorize firmly", "explanation": "Yes! 记 + 得 + 住 = can hold in memory." },
+        { "text": "Already forgot", "explanation": "That would be 忘了." },
+        { "text": "Unable to hear clearly", "explanation": "That is 听不清楚." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-q4",
+      "prompt": "What is 普通话?",
+      "options": [
+        { "text": "Standard Mandarin Chinese", "explanation": "Correct! Literally “common speech”." },
+        { "text": "A local village dialect", "explanation": "Local dialect is 方言." },
+        { "text": "A Chinese menu", "explanation": "Menu is 菜单." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-q5",
+      "prompt": "What does 原来是这样！ express?",
+      "options": [
+        { "text": "“Oh, so that's how it is!” (realization)", "explanation": "Spot on! Classic Mandarin “aha!” phrase." },
+        { "text": "“Please speak slower.”", "explanation": "That is 请说慢一点儿." },
+        { "text": "“Don't give up!”", "explanation": "That is 别放弃！" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l25-q6",
+      "prompt": "What is the affirmative potential form of 看不懂 (“can't understand by reading”)?",
+      "options": [
+        { "text": "看得懂", "explanation": "Correct! Swap 不 for 得: 看得懂 (can understand by reading)." },
+        { "text": "看懂了", "explanation": "看懂了 is completed result (“understood”), not potential (“can understand”)." },
+        { "text": "能看不懂", "explanation": "Swap 不 for 得 to make it affirmative." }
+      ],
+      "answer": 0
+    }
+  ]
+}

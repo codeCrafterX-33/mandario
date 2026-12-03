@@ -1,0 +1,1030 @@
+{
+  "slug": "finding-your-way",
+  "number": 7,
+  "unitNumber": 2,
+  "title": "Finding your way",
+  "chinese": "书店在哪儿",
+  "pinyin": "shūdiàn zài nǎr",
+  "subtitle": "Ask where places are, describe what is nearby, and navigate with confidence.",
+  "minutes": 20,
+  "color": "jade",
+  "defaultPinyin": true,
+  "goals": [
+    "Pronounce northern 儿化 (-r) endings smoothly",
+    "Distinguish location 在 from existential 有",
+    "Use location words (旁边, 对面, 前面, 后面) and particle 吧"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "er-nar",
+        "label": "nǎr",
+        "badge": "儿化 -r",
+        "chinese": "哪儿",
+        "pinyin": "nǎr",
+        "meaning": "where?",
+        "hint": "Blend the -r right into the vowel as one syllable—never say two separate beats “nǎ-ér”."
+      },
+      {
+        "id": "er-zher",
+        "label": "zhèr",
+        "badge": "儿化 -r",
+        "chinese": "这儿",
+        "pinyin": "zhèr",
+        "meaning": "here",
+        "hint": "Curl your tongue gently at the end of zhè."
+      },
+      {
+        "id": "er-nar4",
+        "label": "nàr",
+        "badge": "儿化 -r",
+        "chinese": "那儿",
+        "pinyin": "nàr",
+        "meaning": "there",
+        "hint": "4th tone nàr (there) vs. 3rd tone nǎr (where?) — the tone changes the whole meaning!"
+      },
+      {
+        "id": "er-yidianr",
+        "label": "yìdiǎnr",
+        "badge": "儿化 -r",
+        "chinese": "一点儿",
+        "pinyin": "yìdiǎnr",
+        "meaning": "a little bit",
+        "hint": "The final -n merges into the -r: yìdiǎr."
+      }
+    ],
+    "tipTitle": "哪儿 (nǎr) vs. 那儿 (nàr)",
+    "tipBody": "They look almost identical, so listen closely to the tone: dipping 3rd tone nǎr asks “where?”, while falling 4th tone nàr points “over there.”",
+    "tipAudioText": "书店在哪儿？就在那儿。"
+  },
+  "words": [
+    {
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "pos": "n.",
+      "meaning": "bookstore",
+      "hint": "书 (book) + 店 (shop).",
+      "example": {
+        "zh": "书店在学校旁边。",
+        "pinyin": "Shūdiàn zài xuéxiào pángbiān.",
+        "en": "The bookstore is next to the school."
+      }
+    },
+    {
+      "hanzi": "银行",
+      "pinyin": "yínháng",
+      "pos": "n.",
+      "meaning": "bank",
+      "hint": "行 is read háng here (not xíng).",
+      "example": {
+        "zh": "中国银行在哪儿？",
+        "pinyin": "Zhōngguó Yínháng zài nǎr?",
+        "en": "Where is the Bank of China?"
+      }
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "v.",
+      "meaning": "to be located at / in",
+      "hint": "Never use 是 for physical locations—use 在!",
+      "example": {
+        "zh": "他在教室里。",
+        "pinyin": "Tā zài jiàoshì lǐ.",
+        "en": "He is in the classroom."
+      }
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "pos": "pron.",
+      "meaning": "where",
+      "hint": "Southern equivalent is 哪里 (nǎlǐ).",
+      "example": {
+        "zh": "洗手间在哪儿？",
+        "pinyin": "Xǐshǒujiān zài nǎr?",
+        "en": "Where is the restroom?"
+      }
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "pos": "n.",
+      "meaning": "beside, next to",
+      "hint": "Goes AFTER the reference landmark: 银行旁边.",
+      "example": {
+        "zh": "咖啡馆在书店旁边。",
+        "pinyin": "Kāfēiguǎn zài shūdiàn pángbiān.",
+        "en": "The café is next to the bookstore."
+      }
+    },
+    {
+      "hanzi": "对面",
+      "pinyin": "duìmiàn",
+      "pos": "n.",
+      "meaning": "across from, opposite",
+      "hint": "学校对面 = across from the school.",
+      "example": {
+        "zh": "超市在银行对面。",
+        "pinyin": "Chāoshì zài yínháng duìmiàn.",
+        "en": "The supermarket is across from the bank."
+      }
+    },
+    {
+      "hanzi": "前面",
+      "pinyin": "qiánmiàn",
+      "pos": "n.",
+      "meaning": "in front of, ahead",
+      "hint": "Pair with 后面 (behind).",
+      "example": {
+        "zh": "邮局就在前面。",
+        "pinyin": "Yóujú jiù zài qiánmiàn.",
+        "en": "The post office is right ahead."
+      }
+    },
+    {
+      "hanzi": "后面",
+      "pinyin": "hòumiàn",
+      "pos": "n.",
+      "meaning": "behind, in back of",
+      "hint": "图书馆后面 = behind the library.",
+      "example": {
+        "zh": "宿舍在教学楼后面。",
+        "pinyin": "Sùshè zài jiàoxuélóu hòumiàn.",
+        "en": "The dorm is behind the teaching building."
+      }
+    },
+    {
+      "hanzi": "里边",
+      "pinyin": "lǐbian",
+      "pos": "n.",
+      "meaning": "inside",
+      "hint": "Often shortened to 里 after a noun: 书店里.",
+      "example": {
+        "zh": "书店里有很多中文书。",
+        "pinyin": "Shūdiàn lǐ yǒu hěn duō Zhōngwén shū.",
+        "en": "There are many Chinese books inside the bookstore."
+      }
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "pos": "adv.",
+      "meaning": "also, in addition",
+      "hint": "Adds another item to a list: 有书店，还有咖啡馆.",
+      "example": {
+        "zh": "这里有超市，还有银行。",
+        "pinyin": "Zhèlǐ yǒu chāoshì, hái yǒu yínháng.",
+        "en": "There is a supermarket here, and also a bank."
+      }
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "pos": "part.",
+      "meaning": "suggestion / softened guess",
+      "hint": "Turns a statement into a friendly suggestion: 我们走吧！",
+      "example": {
+        "zh": "我们一起去书店吧！",
+        "pinyin": "Wǒmen yìqǐ qù shūdiàn ba!",
+        "en": "Let's go to the bookstore together!"
+      }
+    },
+    {
+      "hanzi": "什么地方",
+      "pinyin": "shénme dìfang",
+      "pos": "phrase",
+      "meaning": "what place, where",
+      "hint": "Slightly more specific than 哪儿.",
+      "example": {
+        "zh": "图书馆在什么地方？",
+        "pinyin": "Túshūguǎn zài shénme dìfang?",
+        "en": "Where is the library?"
+      }
+    },
+    {
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "pos": "n.",
+      "meaning": "supermarket",
+      "hint": "Short for 超级市场 (super-market).",
+      "example": {
+        "zh": "超市在银行对面。",
+        "pinyin": "Chāoshì zài yínháng duìmiàn.",
+        "en": "The supermarket is across from the bank."
+      }
+    },
+    {
+      "hanzi": "图书馆",
+      "pinyin": "túshūguǎn",
+      "pos": "n.",
+      "meaning": "library",
+      "hint": "图书 (books) + 馆 (hall/building).",
+      "example": {
+        "zh": "图书馆在学校里边。",
+        "pinyin": "Túshūguǎn zài xuéxiào lǐbian.",
+        "en": "The library is inside the school."
+      }
+    },
+    {
+      "hanzi": "邮局",
+      "pinyin": "yóujú",
+      "pos": "n.",
+      "meaning": "post office",
+      "hint": "邮 (mail) + 局 (bureau).",
+      "example": {
+        "zh": "邮局在书店旁边。",
+        "pinyin": "Yóujú zài shūdiàn pángbiān.",
+        "en": "The post office is next to the bookstore."
+      }
+    },
+    {
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "pos": "n.",
+      "meaning": "outside",
+      "hint": "Opposite of 里边 (inside).",
+      "example": {
+        "zh": "外边有很多人。",
+        "pinyin": "Wàibian yǒu hěn duō rén.",
+        "en": "There are many people outside."
+      }
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "pos": "adv.",
+      "meaning": "straight ahead; continuously",
+      "hint": "一直走 = walk straight ahead.",
+      "example": {
+        "zh": "一直走就到了。",
+        "pinyin": "Yìzhí zǒu jiù dào le.",
+        "en": "Walk straight ahead and you'll be there."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l7-g1",
+      "title": "Existential sentences with 有 (There is…)",
+      "formula": "[Place] + 有 + [Something / Someone]",
+      "summary": "Put the location first, then 有, then what exists there. No extra 在 is needed at the start.",
+      "examples": [
+        {
+          "zh": "学校对面有一个书店。",
+          "pinyin": "Xuéxiào duìmiàn yǒu yí ge shūdiàn.",
+          "en": "Across from the school there is a bookstore."
+        },
+        {
+          "zh": "书店旁边没有银行。",
+          "pinyin": "Shūdiàn pángbiān méiyǒu yínháng.",
+          "en": "There is no bank next to the bookstore."
+        }
+      ],
+      "watchOut": "Always negate 有 with 没有, never 不有."
+    },
+    {
+      "id": "l7-g2",
+      "title": "Location words go AFTER the landmark",
+      "formula": "[Place A] + 在 + [Landmark] + [旁边 / 对面 / 前面 / 后面]",
+      "summary": "English says “next to the bank”; Chinese says “bank + next-to” (银行旁边).",
+      "examples": [
+        {
+          "zh": "银行在书店旁边。",
+          "pinyin": "Yínháng zài shūdiàn pángbiān.",
+          "en": "The bank is next to the bookstore."
+        },
+        {
+          "zh": "咖啡馆在超市对面。",
+          "pinyin": "Kāfēiguǎn zài chāoshì duìmiàn.",
+          "en": "The café is across from the supermarket."
+        }
+      ]
+    },
+    {
+      "id": "l7-g3",
+      "title": "Adverb 还 (hái) — “and also…”",
+      "formula": "Clause 1，还 + Verb + Object",
+      "summary": "Use 还 before a verb like 有 or 买 to add an extra piece of information.",
+      "examples": [
+        {
+          "zh": "这里有书店，还有咖啡馆。",
+          "pinyin": "Zhèlǐ yǒu shūdiàn, hái yǒu kāfēiguǎn.",
+          "en": "There is a bookstore here, and also a café."
+        },
+        {
+          "zh": "我想买字典，还想买地图。",
+          "pinyin": "Wǒ xiǎng mǎi zìdiǎn, hái xiǎng mǎi dìtú.",
+          "en": "I want to buy a dictionary, and also a map."
+        }
+      ]
+    },
+    {
+      "id": "l7-g4",
+      "title": "Particle 吧 (ba) — suggestions & gentle guesses",
+      "formula": "[Statement] + 吧",
+      "summary": "At the end of a sentence, 吧 either suggests an action (“let's…”) or softens an assumption (“right?”).",
+      "examples": [
+        {
+          "zh": "我们去咖啡馆吧！",
+          "pinyin": "Wǒmen qù kāfēiguǎn ba!",
+          "en": "Let's go to the café!"
+        },
+        {
+          "zh": "你是新同学吧？",
+          "pinyin": "Nǐ shì xīn tóngxué ba?",
+          "en": "You're a new classmate, right?"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Place A] + 在 + [Landmark] + [Position]",
+    "slots": [
+      {
+        "id": "target",
+        "label": "Place A",
+        "suffix": "在",
+        "options": [
+          {
+            "zh": "书店",
+            "pinyin": "Shūdiàn",
+            "en": "The bookstore"
+          },
+          {
+            "zh": "中国银行",
+            "pinyin": "Zhōngguó Yínháng",
+            "en": "The Bank of China"
+          },
+          {
+            "zh": "咖啡馆",
+            "pinyin": "Kāfēiguǎn",
+            "en": "The café"
+          }
+        ]
+      },
+      {
+        "id": "landmark",
+        "label": "Landmark",
+        "options": [
+          {
+            "zh": "学校",
+            "pinyin": "xuéxiào",
+            "en": "the school"
+          },
+          {
+            "zh": "超市",
+            "pinyin": "chāoshì",
+            "en": "the supermarket"
+          },
+          {
+            "zh": "图书馆",
+            "pinyin": "túshūguǎn",
+            "en": "the library"
+          }
+        ]
+      },
+      {
+        "id": "pos",
+        "label": "Direction",
+        "options": [
+          {
+            "zh": "旁边",
+            "pinyin": "pángbiān",
+            "en": "next to"
+          },
+          {
+            "zh": "对面",
+            "pinyin": "duìmiàn",
+            "en": "across from"
+          },
+          {
+            "zh": "前面",
+            "pinyin": "qiánmiàn",
+            "en": "in front of"
+          },
+          {
+            "zh": "后面",
+            "pinyin": "hòumiàn",
+            "en": "behind"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "{target}在{landmark}{pos}。",
+    "pinyinTemplate": "{target} zài {landmark} {pos}.",
+    "enTemplate": "{target} is {pos} {landmark}.",
+    "noteTitle": "Landmark first, direction second",
+    "noteBody": "Always place the reference landmark right before 旁边, 对面, 前面, or 后面."
+  },
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "请问，这儿附近有书店吗？",
+      "pinyin": "Qǐngwèn, zhèr fùjìn yǒu shūdiàn ma?",
+      "english": "Excuse me, is there a bookstore near here?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Local",
+      "chinese": "有。书店在学校对面。",
+      "pinyin": "Yǒu. Shūdiàn zài xuéxiào duìmiàn.",
+      "english": "Yes. The bookstore is across from the school."
+    },
+    {
+      "speaker": "You",
+      "chinese": "书店旁边有银行吗？",
+      "pinyin": "Shūdiàn pángbiān yǒu yínháng ma?",
+      "english": "Is there a bank next to the bookstore?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Local",
+      "chinese": "有中国银行，还有一个咖啡馆。",
+      "pinyin": "Yǒu Zhōngguó Yínháng, hái yǒu yí ge kāfēiguǎn.",
+      "english": "There is a Bank of China, and also a café."
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Finding the bookstore",
+      "setting": "Asking a passerby outside the campus gate.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "请问，这儿附近有书店吗？",
+          "pinyin": "Qǐngwèn, zhèr fùjìn yǒu shūdiàn ma?",
+          "english": "Excuse me, is there a bookstore near here?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Local",
+          "chinese": "有。书店在学校对面。",
+          "pinyin": "Yǒu. Shūdiàn zài xuéxiào duìmiàn.",
+          "english": "Yes. The bookstore is across from the school."
+        },
+        {
+          "speaker": "You",
+          "chinese": "书店旁边有银行吗？",
+          "pinyin": "Shūdiàn pángbiān yǒu yínháng ma?",
+          "english": "Is there a bank next to the bookstore?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Local",
+          "chinese": "有中国银行，还有一个咖啡馆。",
+          "pinyin": "Yǒu Zhōngguó Yínháng, hái yǒu yí ge kāfēiguǎn.",
+          "english": "There is a Bank of China, and also a café."
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2 · Going together",
+      "setting": "Catching up with your classmate Leo.",
+      "lines": [
+        {
+          "speaker": "Leo",
+          "chinese": "你去哪儿？",
+          "pinyin": "Nǐ qù nǎr?",
+          "english": "Where are you heading?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我去书店买词典，还想去银行。",
+          "pinyin": "Wǒ qù shūdiàn mǎi cídiǎn, hái xiǎng qù yínháng.",
+          "english": "I'm going to the bookstore to buy a dictionary, and I also want to go to the bank.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Leo",
+          "chinese": "我也想去书店。我们一起去吧！",
+          "pinyin": "Wǒ yě xiǎng qù shūdiàn. Wǒmen yìqǐ qù ba!",
+          "english": "I want to go to the bookstore too. Let's go together!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "太好了，走吧！",
+          "pinyin": "Tài hǎo le, zǒu ba!",
+          "english": "Awesome, let's go!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "meaning": "book",
+      "focus": "4-stroke character with center spine",
+      "strokeNote": "Top turn, lower turn-hook, long vertical spine straight down, then the upper-right dot.",
+      "paths": [
+        "M52 52 L134 52 L124 88",
+        "M38 88 L158 88 L146 138 L128 126",
+        "M98 28 L98 174",
+        "M128 34 L148 48"
+      ]
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "meaning": "at, in, located at",
+      "focus": "Top-left wrap around 土 (earth)",
+      "strokeNote": "Top bar, long left sweep, short vertical support, then 土 (horizontal, vertical, wide base).",
+      "paths": [
+        "M36 58 L166 58",
+        "M94 28 Q78 96 32 146",
+        "M62 104 L62 168",
+        "M84 108 L154 108",
+        "M118 76 L118 162",
+        "M72 162 L168 162"
+      ]
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "door, gate",
+      "focus": "3-stroke doorway frame",
+      "strokeNote": "Top-left dot, left vertical post, then top bar curving down the right post with a small hook.",
+      "paths": [
+        "M50 32 L68 50",
+        "M44 62 L44 168",
+        "M86 44 L156 44 L156 168 L138 154"
+      ]
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "up, on, above",
+      "focus": "Vertical + short tick + base",
+      "strokeNote": "Vertical stem first, short horizontal tick to the right, then the wide ground line.",
+      "paths": [
+        "M96 34 L96 154",
+        "M96 86 L152 86",
+        "M34 154 L168 154"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l7-b1",
+      "prompt": "Ask “Where is the Bank of China?”",
+      "english": "Where is the Bank of China?",
+      "tokens": [
+        {
+          "zh": "中国银行",
+          "pinyin": "Zhōngguó Yínháng"
+        },
+        {
+          "zh": "在",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "哪儿？",
+          "pinyin": "nǎr?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Place + 在 + 哪儿？"
+    },
+    {
+      "id": "l7-b2",
+      "prompt": "Say “The bookstore is across from the school.”",
+      "english": "The bookstore is across from the school.",
+      "tokens": [
+        {
+          "zh": "书店",
+          "pinyin": "shūdiàn"
+        },
+        {
+          "zh": "在",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "学校",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "zh": "对面。",
+          "pinyin": "duìmiàn."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "书店 + 在 + 学校对面 (landmark before direction)."
+    },
+    {
+      "id": "l7-b3",
+      "prompt": "Say “There is a café next to the bookstore.”",
+      "english": "There is a café next to the bookstore.",
+      "tokens": [
+        {
+          "zh": "书店旁边",
+          "pinyin": "shūdiàn pángbiān"
+        },
+        {
+          "zh": "有",
+          "pinyin": "yǒu"
+        },
+        {
+          "zh": "一个",
+          "pinyin": "yí ge"
+        },
+        {
+          "zh": "咖啡馆。",
+          "pinyin": "kāfēiguǎn."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Existential sentences start with the place: 书店旁边 + 有 + 一个咖啡馆."
+    },
+    {
+      "id": "l7-b4",
+      "prompt": "Suggest “Let's go together!”",
+      "english": "Let's go together!",
+      "tokens": [
+        {
+          "zh": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "zh": "一起",
+          "pinyin": "yìqǐ"
+        },
+        {
+          "zh": "去",
+          "pinyin": "qù"
+        },
+        {
+          "zh": "吧！",
+          "pinyin": "ba!"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Add 吧 at the end to make a warm suggestion."
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "请问，去银行怎么走？",
+      "pinyin": "Qǐngwèn, qù yínháng zěnme zǒu?",
+      "english": "Excuse me, how do I get to the bank?",
+      "context": "Asking for directions"
+    },
+    {
+      "chinese": "就在前面。",
+      "pinyin": "Jiù zài qiánmiàn.",
+      "english": "It's right up ahead.",
+      "context": "Giving directions"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l7-erhua",
+      "title": "Northern -r endings",
+      "eyebrow": "1 · Sound playground",
+      "kind": "phonetics",
+      "intro": "Practice blending 儿 (-r) smoothly and telling 哪儿 (nǎr) apart from 那儿 (nàr)."
+    },
+    {
+      "id": "l7-words",
+      "title": "City & direction words",
+      "eyebrow": "2 · 17 chapter words",
+      "kind": "words",
+      "intro": "Flip each card to learn landmarks, position words, and examples."
+    },
+    {
+      "id": "l7-grammar",
+      "title": "Location grammar guide",
+      "eyebrow": "3 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Master existential 有, landmark + direction order, 还, and 吧."
+    },
+    {
+      "id": "l7-pattern",
+      "title": "Place landmarks on the map",
+      "eyebrow": "4 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Build exact location descriptions using 在 and position words."
+    },
+    {
+      "id": "l7-dialogue",
+      "title": "Two street conversations",
+      "eyebrow": "5 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Switch between asking a local for directions and heading out with a friend."
+    },
+    {
+      "id": "l7-characters",
+      "title": "Book, at, gate, and up",
+      "eyebrow": "6 · Character lab",
+      "kind": "characters",
+      "intro": "Watch stroke order and practice tracing four key location characters."
+    },
+    {
+      "id": "l7-builder",
+      "title": "Assemble direction lines",
+      "eyebrow": "7 · Sentence builder",
+      "kind": "builder",
+      "intro": "Lock the landmark before the direction word in four quick drills."
+    },
+    {
+      "id": "l7-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "8 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l7-phrases",
+      "title": "Two street lifelines",
+      "eyebrow": "9 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Ask how to walk somewhere and understand “right ahead.”"
+    },
+    {
+      "id": "l7-challenge",
+      "title": "Your navigation mission",
+      "eyebrow": "10 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick checks on 在, 有, position words, and 儿化."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l7-q1",
+      "prompt": "Which sentence correctly says “The bank is next to the bookstore”?",
+      "options": [
+        {
+          "text": "银行在书店旁边。",
+          "explanation": "Yes! Landmark (书店) goes before 旁边."
+        },
+        {
+          "text": "银行在旁边书店。",
+          "explanation": "Put 旁边 after 书店, not before it."
+        },
+        {
+          "text": "银行是书店旁边。",
+          "explanation": "Use 在 (not 是) for physical locations."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l7-q2",
+      "prompt": "How do you say “There is no supermarket here”?",
+      "options": [
+        {
+          "text": "这儿不有超市。",
+          "explanation": "Never say 不有—always negate 有 with 没."
+        },
+        {
+          "text": "这儿没有超市。",
+          "explanation": "Spot on! Place + 没有 + noun."
+        },
+        {
+          "text": "超市不在这儿有。",
+          "explanation": "Keep it simple: 这儿没有超市."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l7-q3",
+      "prompt": "What is the difference between 哪儿 (nǎr) and 那儿 (nàr)?",
+      "options": [
+        {
+          "text": "哪儿 means “where?”; 那儿 means “there.”",
+          "explanation": "Correct! 3rd tone asks a question; 4th tone points over there."
+        },
+        {
+          "text": "哪儿 means “here”; 那儿 means “where?”",
+          "explanation": "“Here” is 这儿 (zhèr)."
+        },
+        {
+          "text": "They mean the exact same thing.",
+          "explanation": "Tone and character make all the difference!"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l7-q4",
+      "prompt": "What does 吧 add to “我们一起去吧！”?",
+      "options": [
+        {
+          "text": "A past-tense marker",
+          "explanation": "吧 is not a tense marker."
+        },
+        {
+          "text": "A friendly suggestion (“Let's…”)",
+          "explanation": "Exactly! 吧 softens invitations into “Let's go together!”"
+        },
+        {
+          "text": "Negation",
+          "explanation": "Negation uses 不 or 没."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l7-q5",
+      "prompt": "Fill in the blank: 学校旁边有书店，___有咖啡馆。",
+      "options": [
+        {
+          "text": "还 (hái)",
+          "explanation": "Yes! 还 adds “and also there is a café.”"
+        },
+        {
+          "text": "吗 (ma)",
+          "explanation": "吗 goes at the end of yes/no questions."
+        },
+        {
+          "text": "呢 (ne)",
+          "explanation": "呢 is a sentence-final particle, not an adverb before 有."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l7-q6",
+      "prompt": "Someone replies “就在前面。” Where is the place?",
+      "options": [
+        {
+          "text": "Right behind you",
+          "explanation": "Behind is 后面."
+        },
+        {
+          "text": "Right up ahead",
+          "explanation": "Correct! 前面 = ahead / in front."
+        },
+        {
+          "text": "Across the street",
+          "explanation": "Across the street is 对面."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l7-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "State where the bookstore is located.",
+      "sentenceBefore": "书店",
+      "sentenceAfter": "银行旁边。",
+      "englishHint": "The bookstore is next to the bank.",
+      "options": [
+        {
+          "text": "在",
+          "explanation": "Correct! [Place A] + 在 + [Place B] + [Location word]."
+        },
+        {
+          "text": "有",
+          "explanation": "Use 有 when starting with the location: 银行旁边有书店."
+        },
+        {
+          "text": "是",
+          "explanation": "Use 在 (not 是) to say where something is located."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l7-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Say “There is a library inside the school.”",
+      "sentenceBefore": "学校里边",
+      "sentenceAfter": "一个图书馆。",
+      "englishHint": "Inside the school there is a library.",
+      "options": [
+        {
+          "text": "在",
+          "explanation": "When the location comes first, use existential 有, not 在."
+        },
+        {
+          "text": "有",
+          "explanation": "Spot on! [Location] + 有 + [Thing] = “There is … at …”."
+        },
+        {
+          "text": "吧",
+          "explanation": "吧 is a sentence-ending suggestion particle."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l7-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the directions. Where is the supermarket?",
+      "audioText": "超市在银行对面，邮局旁边。",
+      "englishHint": "The supermarket is across from the bank, next to the post office.",
+      "options": [
+        {
+          "text": "Across from the bank, next to the post office",
+          "explanation": "Correct! 银行对面 = across from the bank; 邮局旁边 = next to the post office."
+        },
+        {
+          "text": "Behind the library",
+          "explanation": "Listen for 银行对面 and 邮局旁边."
+        },
+        {
+          "text": "Inside the bookstore",
+          "explanation": "The supermarket is across from the bank."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l7-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. What is the speaker suggesting?",
+      "audioText": "我们一起去书店吧！",
+      "englishHint": "Let's go to the bookstore together!",
+      "options": [
+        {
+          "text": "Asking where the bank is",
+          "explanation": "Listen for 吧 at the end — it softens a suggestion."
+        },
+        {
+          "text": "Going to the bookstore together",
+          "explanation": "Yes! 我们一起去书店吧 = Let's go to the bookstore together!"
+        },
+        {
+          "text": "Buying fruit outside",
+          "explanation": "They said 去书店 (go to the bookstore)."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l7-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "A stranger asks where the post office is. Give clear directions.",
+      "speakerLine": "请问，邮局在哪儿？",
+      "englishHint": "Excuse me, where is the post office?",
+      "options": [
+        {
+          "text": "一直走，邮局在图书馆前面。",
+          "explanation": "Clear and natural! “Walk straight ahead; the post office is in front of the library.”"
+        },
+        {
+          "text": "邮局五块钱。",
+          "explanation": "They asked where it is, not how much it costs."
+        },
+        {
+          "text": "邮局不是中国人。",
+          "explanation": "Give its location with 在."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l7-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks if there is a café near campus. Reply that there is one across from the school.",
+      "speakerLine": "学校旁边有咖啡馆吗？",
+      "englishHint": "Is there a café next to the school?",
+      "options": [
+        {
+          "text": "有，就在学校对面。",
+          "explanation": "Spot on! “Yes, right across from the school.”"
+        },
+        {
+          "text": "不有。",
+          "explanation": "Remember: 有 is never negated with 不 (and here the answer is yes!)."
+        },
+        {
+          "text": "我叫咖啡馆。",
+          "explanation": "That says “My name is Café”!"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

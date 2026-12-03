@@ -1,0 +1,621 @@
+{
+  "slug": "speaking-and-listening",
+  "number": 17,
+  "unitNumber": 4,
+  "title": "Speaking and listening",
+  "chinese": "我口语和听力都很好",
+  "pinyin": "wǒ kǒuyǔ hé tīnglì dōu hěn hǎo",
+  "subtitle": "Talk about language skills using topic-comment sentences and 才 (“only / not until”).",
+  "minutes": 20,
+  "color": "coral",
+  "defaultPinyin": true,
+  "goals": [
+    "Talk about speaking (口语), listening (听力), reading (阅读), and writing (写作)",
+    "Use 才 (1) to highlight small quantities or late timing (“only / not until”)",
+    "Build natural Chinese topic-comment (subject-predicate predicate) sentences"
+  ],
+  "words": [
+    {
+      "hanzi": "口语",
+      "pinyin": "kǒuyǔ",
+      "pos": "n.",
+      "meaning": "spoken language, speaking skill",
+      "hint": "口 (mouth) + 语 (language).",
+      "example": { "zh": "他的汉语口语很流利。", "pinyin": "Tā de Hànyǔ kǒuyǔ hěn liúlì.", "en": "His spoken Chinese is very fluent." }
+    },
+    {
+      "hanzi": "听力",
+      "pinyin": "tīnglì",
+      "pos": "n.",
+      "meaning": "listening comprehension",
+      "hint": "听 (listen) + 力 (ability).",
+      "example": { "zh": "我口语和听力都很好。", "pinyin": "Wǒ kǒuyǔ hé tīnglì dōu hěn hǎo.", "en": "Both my speaking and listening are very good." }
+    },
+    {
+      "hanzi": "阅读",
+      "pinyin": "yuèdú",
+      "pos": "n./v.",
+      "meaning": "reading comprehension; to read",
+      "hint": "One of the core HSK exam sections.",
+      "example": { "zh": "我每天练习阅读。", "pinyin": "Wǒ měitiān liànxí yuèdú.", "en": "I practice reading every day." }
+    },
+    {
+      "hanzi": "写作",
+      "pinyin": "xiězuò",
+      "pos": "n./v.",
+      "meaning": "writing; composition",
+      "hint": "写 (write) + 作 (compose).",
+      "example": { "zh": "汉语写作有点儿难。", "pinyin": "Hànyǔ xiězuò yǒudiǎnr nán.", "en": "Chinese writing is a little difficult." }
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "pos": "adv.",
+      "meaning": "only; not until (later/smaller than expected)",
+      "hint": "Contrast with 就: 才 implies “only / took a while”, and never takes 了 at the end!",
+      "example": { "zh": "我才学了三个月汉语。", "pinyin": "Wǒ cái xué le sān ge yuè Hànyǔ.", "en": "I've only studied Chinese for three months." }
+    },
+    {
+      "hanzi": "进步",
+      "pinyin": "jìnbù",
+      "pos": "v./n.",
+      "meaning": "to make progress; progress",
+      "hint": "进步很快 = make fast progress!",
+      "example": { "zh": "你最近进步非常快！", "pinyin": "Nǐ zuìjìn jìnbù fēicháng kuài!", "en": "You've been making super fast progress lately!" }
+    },
+    {
+      "hanzi": "流利",
+      "pinyin": "liúlì",
+      "pos": "adj.",
+      "meaning": "fluent",
+      "hint": "Literally “flowing smoothly”.",
+      "example": { "zh": "她中文说得很流利。", "pinyin": "Tā Zhōngwén shuō de hěn liúlì.", "en": "She speaks Chinese very fluently." }
+    },
+    {
+      "hanzi": "练习",
+      "pinyin": "liànxí",
+      "pos": "v./n.",
+      "meaning": "to practice; exercise",
+      "hint": "多练习 = practice more!",
+      "example": { "zh": "我们每天一起练习口语。", "pinyin": "Wǒmen měitiān yìqǐ liànxí kǒuyǔ.", "en": "We practice speaking together every day." }
+    },
+    {
+      "hanzi": "复习",
+      "pinyin": "fùxí",
+      "pos": "v.",
+      "meaning": "to review",
+      "hint": "复习生词 = review new vocabulary.",
+      "example": { "zh": "考前要认真复习。", "pinyin": "Kǎo qián yào rènzhēn fùxí.", "en": "Before the exam you should review carefully." }
+    },
+    {
+      "hanzi": "生词",
+      "pinyin": "shēngcí",
+      "pos": "n.",
+      "meaning": "new vocabulary word",
+      "hint": "生 (unfamiliar) + 词 (word).",
+      "example": { "zh": "这一课的生词不太难。", "pinyin": "Zhè yí kè de shēngcí bú tài nán.", "en": "This lesson's new words aren't too hard." }
+    },
+    {
+      "hanzi": "语法",
+      "pinyin": "yǔfǎ",
+      "pos": "n.",
+      "meaning": "grammar",
+      "hint": "语 (language) + 法 (rules).",
+      "example": { "zh": "汉语语法很有规律。", "pinyin": "Hànyǔ yǔfǎ hěn yǒu guīlǜ.", "en": "Chinese grammar is very systematic." }
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "pos": "n./v.",
+      "meaning": "exam, test; to take an exam",
+      "hint": "HSK考试 = the HSK exam.",
+      "example": { "zh": "下个月我要参加HSK考试。", "pinyin": "Xià ge yuè wǒ yào cānjiā HSK kǎoshì.", "en": "Next month I'm going to take the HSK exam." }
+    },
+    {
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "pos": "adj.",
+      "meaning": "serious, conscientious, diligent",
+      "hint": "认真学习 = study diligently.",
+      "example": { "zh": "她上课非常认真。", "pinyin": "Tā shàngkè fēicháng rènzhēn.", "en": "She is super attentive in class." }
+    },
+    {
+      "hanzi": "办法",
+      "pinyin": "bànfǎ",
+      "pos": "n.",
+      "meaning": "method, way",
+      "hint": "好办法 = a good method.",
+      "example": { "zh": "你有什么好办法学汉字？", "pinyin": "Nǐ yǒu shénme hǎo bànfǎ xué Hànzì?", "en": "What good methods do you have for learning characters?" }
+    },
+    {
+      "hanzi": "最近",
+      "pinyin": "zuìjìn",
+      "pos": "n.",
+      "meaning": "recently, lately",
+      "hint": "Goes at the start or right after the subject.",
+      "example": { "zh": "你最近忙不忙？", "pinyin": "Nǐ zuìjìn máng bu máng?", "en": "Have you been busy lately?" }
+    },
+    {
+      "hanzi": "水平",
+      "pinyin": "shuǐpíng",
+      "pos": "n.",
+      "meaning": "level, proficiency",
+      "hint": "汉语水平 = Chinese proficiency level (the “SP” in HSK!).",
+      "example": { "zh": "你的汉语水平提高很快。", "pinyin": "Nǐ de Hànyǔ shuǐpíng tígāo hěn kuài.", "en": "Your Chinese proficiency is improving fast." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g17-topic-comment",
+      "title": "Topic-comment sentences (Subject-Predicate predicates)",
+      "formula": "[Big Topic / Person] + [Sub-topic] + [Comment]",
+      "summary": "Mandarin loves setting a broad topic first (like “me” or “this city”) and then commenting on one aspect of it (like “speaking and listening” or “weather”) without needing 的.",
+      "examples": [
+        { "zh": "我口语和听力都很好。", "pinyin": "Wǒ kǒuyǔ hé tīnglì dōu hěn hǎo.", "en": "As for me, both speaking and listening are great." },
+        { "zh": "北京秋天天气非常舒服。", "pinyin": "Běijīng qiūtiān tiānqì fēicháng shūfu.", "en": "In Beijing, autumn weather is super comfortable." },
+        { "zh": "她学习非常认真。", "pinyin": "Tā xuéxí fēicháng rènzhēn.", "en": "She is very diligent in her studies." }
+      ]
+    },
+    {
+      "id": "g17-cai-small",
+      "title": "“Only” with 才 (cái) for small numbers",
+      "formula": "[Subject] + 才 + [Verb] + [Small Number]",
+      "summary": "Use 才 before a verb or number to emphasize that an amount or time feels surprisingly small (“only three months!”, “only 20 yuan!”).",
+      "examples": [
+        { "zh": "我才学了半年汉语。", "pinyin": "Wǒ cái xué le bàn nián Hànyǔ.", "en": "I have only studied Chinese for half a year." },
+        { "zh": "这本书才十五块钱。", "pinyin": "Zhè běn shū cái shíwǔ kuài qián.", "en": "This book is only 15 yuan." }
+      ]
+    },
+    {
+      "id": "g17-cai-late",
+      "title": "“Not until” with 才 (cái) vs. 就 (jiù)",
+      "formula": "[Time] + 才 + [Verb]  (later than expected)",
+      "summary": "When talking about when something happened, 就 means “early / right away” while 才 means “late / not until”. Unlike 就, a 才 time sentence does NOT take a sentence-final 了.",
+      "examples": [
+        { "zh": "他昨天晚上十一点才回家。", "pinyin": "Tā zuótiān wǎnshang shíyī diǎn cái huíjiā.", "en": "He didn't get home until 11 PM last night." },
+        { "zh": "我今天九点才起床。", "pinyin": "Wǒ jīntiān jiǔ diǎn cái qǐchuáng.", "en": "I didn't get up until 9 AM today." }
+      ],
+      "watchOut": "Avoid adding sentence-final 了 after a late-timing 才 clause: say 他九点才来 (not *他九点才来了)."
+    }
+  ],
+  "pattern": {
+    "formula": "[Person] + [Skill] + [Comment]",
+    "slots": [
+      {
+        "id": "person",
+        "label": "Person (Topic)",
+        "options": [
+          { "zh": "我", "pinyin": "Wǒ", "en": "My" },
+          { "zh": "她", "pinyin": "Tā", "en": "Her" },
+          { "zh": "大卫", "pinyin": "Dàwèi", "en": "David's" }
+        ]
+      },
+      {
+        "id": "skill",
+        "label": "Skill (Sub-topic)",
+        "options": [
+          { "zh": "口语和听力", "pinyin": "kǒuyǔ hé tīnglì", "en": "speaking and listening" },
+          { "zh": "发音", "pinyin": "fāyīn", "en": "pronunciation" },
+          { "zh": "阅读", "pinyin": "yuèdú", "en": "reading" }
+        ]
+      },
+      {
+        "id": "comment",
+        "label": "Comment",
+        "options": [
+          { "zh": "都很好", "pinyin": "dōu hěn hǎo", "en": "are both very good" },
+          { "zh": "进步非常快", "pinyin": "jìnbù fēicháng kuài", "en": "is improving super fast" },
+          { "zh": "很流利", "pinyin": "hěn liúlì", "en": "is very fluent" }
+        ]
+      }
+    ],
+    "zhTemplate": "{person}{skill}{comment}。",
+    "pinyinTemplate": "{person} {skill} {comment}.",
+    "enTemplate": "{person} {skill} {comment}.",
+    "noteTitle": "Big topic first, detail second",
+    "noteBody": "Notice how you don't even need 的 between 我 and 口语 — Mandarin stacks Topic → Sub-topic → Comment cleanly."
+  },
+  "dialogue": [
+    {
+      "speaker": "Teacher",
+      "chinese": "安娜，你最近汉语进步非常快！",
+      "pinyin": "Ānnà, nǐ zuìjìn Hànyǔ jìnbù fēicháng kuài!",
+      "english": "Anna, your Chinese has been improving super fast lately!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "谢谢老师！我口语和听力都很好，可是写作还有点儿难。",
+      "pinyin": "Xièxie lǎoshī! Wǒ kǒuyǔ hé tīnglì dōu hěn hǎo, kěshì xiězuò hái yǒudiǎnr nán.",
+      "english": "Thank you, teacher! My speaking and listening are both good, but writing is still a little hard.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Teacher",
+      "chinese": "你才学了半年，已经非常不错了！",
+      "pinyin": "Nǐ cái xué le bàn nián, yǐjīng fēicháng búcuò le!",
+      "english": "You've only studied for half a year — that's already really impressive!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我每天认真复习生词，希望下个月考好HSK。",
+      "pinyin": "Wǒ měitiān rènzhēn fùxí shēngcí, xīwàng xià ge yuè kǎo hǎo HSK.",
+      "english": "I review new words diligently every day and hope to do well on the HSK next month.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Checking in with your teacher",
+      "setting": "Talking after class about your strengths and next HSK goal.",
+      "lines": [
+        {
+          "speaker": "Teacher",
+          "chinese": "安娜，你最近汉语进步非常快！",
+          "pinyin": "Ānnà, nǐ zuìjìn Hànyǔ jìnbù fēicháng kuài!",
+          "english": "Anna, your Chinese has been improving super fast lately!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢老师！我口语和听力都很好，可是写作还有点儿难。",
+          "pinyin": "Xièxie lǎoshī! Wǒ kǒuyǔ hé tīnglì dōu hěn hǎo, kěshì xiězuò hái yǒudiǎnr nán.",
+          "english": "Thank you, teacher! My speaking and listening are both good, but writing is still a little hard.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Teacher",
+          "chinese": "你才学了半年，已经非常不错了！",
+          "pinyin": "Nǐ cái xué le bàn nián, yǐjīng fēicháng búcuò le!",
+          "english": "You've only studied for half a year — that's already really impressive!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我每天认真复习生词，希望下个月考好HSK。",
+          "pinyin": "Wǒ měitiān rènzhēn fùxí shēngcí, xīwàng xià ge yuè kǎo hǎo HSK.",
+          "english": "I review new words diligently every day and hope to do well on the HSK next month.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Late-night exam prep",
+      "setting": "Chatting with a classmate about study habits before exams.",
+      "lines": [
+        {
+          "speaker": "Hao",
+          "chinese": "你昨天晚上几点睡觉的？",
+          "pinyin": "Nǐ zuótiān wǎnshang jǐ diǎn shuìjiào de?",
+          "english": "What time did you go to bed last night?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我复习语法和阅读，十二点才睡觉。",
+          "pinyin": "Wǒ fùxí yǔfǎ hé yuèdú, shí'èr diǎn cái shuìjiào.",
+          "english": "I was reviewing grammar and reading, so I didn't go to bed until midnight.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "太晚了！你有什么好办法记生词？",
+          "pinyin": "Tài wǎn le! Nǐ yǒu shénme hǎo bànfǎ jì shēngcí?",
+          "english": "That's so late! What's your secret method for remembering new words?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我喜欢一边听录音，一边大声朗读，这个办法很有效！",
+          "pinyin": "Wǒ xǐhuan yìbiān tīng lùyīn, yìbiān dàshēng lǎngdú, zhège bànfǎ hěn yǒuxiào!",
+          "english": "I like listening to audio while reading aloud — this method works great!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "meaning": "only; not until; talent",
+      "focus": "3 crisp strokes with hook",
+      "strokeNote": "Horizontal first, then vertical with a left hook, then the diagonal sweep.",
+      "paths": ["M36 74 L164 74", "M114 28 L114 166 L90 150", "M114 78 Q84 122 36 154"]
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "meaning": "to listen",
+      "focus": "Mouth 口 + 斤",
+      "strokeNote": "Write the small left 口 first, then the right side 斤.",
+      "paths": ["M34 62 L38 122", "M34 62 L74 62 L70 120", "M38 120 L70 120", "M154 36 L98 52", "M98 52 Q96 112 78 164", "M98 86 L166 86", "M134 86 L134 170"]
+    },
+    {
+      "hanzi": "习",
+      "pinyin": "xí",
+      "meaning": "to practice, study",
+      "focus": "Turn-hook + dot + rising flick",
+      "strokeNote": "Draw the outer sweep with hook first, then the top dot and rising tick inside.",
+      "paths": ["M46 44 L152 44 L144 164 L118 148", "M68 78 L92 92", "M52 132 L114 106"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l17-topic-skills",
+      "prompt": "Say “Both my speaking and listening are very good.”",
+      "english": "Both my speaking and listening are very good.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "口语和听力", "pinyin": "kǒuyǔ hé tīnglì" },
+        { "zh": "都", "pinyin": "dōu" },
+        { "zh": "很好。", "pinyin": "hěn hǎo." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Topic (我) + sub-topic (口语和听力) + 都很好."
+    },
+    {
+      "id": "l17-cai-late",
+      "prompt": "Say “I didn't go to bed until 12 o'clock last night.”",
+      "english": "I didn't go to bed until 12 o'clock last night.",
+      "tokens": [
+        { "zh": "我昨晚", "pinyin": "wǒ zuówǎn" },
+        { "zh": "十二点", "pinyin": "shí'èr diǎn" },
+        { "zh": "才", "pinyin": "cái" },
+        { "zh": "睡觉。", "pinyin": "shuìjiào." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Time (十二点) + 才 + verb (睡觉) — no 了 needed at the end."
+    },
+    {
+      "id": "l17-cai-months",
+      "prompt": "Say “I have only studied Chinese for three months.”",
+      "english": "I have only studied Chinese for three months.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "才学了", "pinyin": "cái xué le" },
+        { "zh": "三个月", "pinyin": "sān ge yuè" },
+        { "zh": "汉语。", "pinyin": "Hànyǔ." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "才 before the verb emphasizes how short “three months” is."
+    },
+    {
+      "id": "l17-progress-fast",
+      "prompt": "Compliment someone: “Your Chinese is improving super fast!”",
+      "english": "Your Chinese is improving super fast!",
+      "tokens": [
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "汉语", "pinyin": "Hànyǔ" },
+        { "zh": "进步", "pinyin": "jìnbù" },
+        { "zh": "非常快！", "pinyin": "fēicháng kuài!" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Topic-comment: 你 + 汉语 + 进步非常快！"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l17-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Express that he arrived late: “He didn't come until 9:30.”",
+      "sentenceBefore": "他九点半",
+      "sentenceAfter": "来。",
+      "englishHint": "He didn't arrive until 9:30.",
+      "options": [
+        { "text": "才", "explanation": "Correct! 才 highlights that 9:30 felt late (no 了 at the end!)." },
+        { "text": "就", "explanation": "就 would mean “as early as 9:30”." },
+        { "text": "还是", "explanation": "还是 means “or / had better”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the topic-comment sentence: “Both my speaking and listening are very good.”",
+      "sentenceBefore": "我口语和听力",
+      "sentenceAfter": "很好。",
+      "englishHint": "My speaking and listening are both very good.",
+      "options": [
+        { "text": "都", "explanation": "Spot on! 都 covers both 口语 and 听力." },
+        { "text": "才", "explanation": "才 means “only / not until”." },
+        { "text": "从", "explanation": "从 means “from”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. How long has the speaker studied Chinese?",
+      "audioText": "她才学了半年汉语，口语已经非常流利了。",
+      "englishHint": "She has only studied Chinese for half a year, and her speaking is already super fluent.",
+      "options": [
+        { "text": "Half a year", "explanation": "Correct! 才学了半年 = only studied for half a year." },
+        { "text": "Three years", "explanation": "Listen for 半年 (half a year)." },
+        { "text": "Two weeks", "explanation": "They said 半年 (half a year)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. Which skill does the speaker still find a bit hard?",
+      "audioText": "我口语和听力都不错，就是写作有点儿难。",
+      "englishHint": "My speaking and listening are both pretty good, it's just writing that's a little hard.",
+      "options": [
+        { "text": "Speaking (口语)", "explanation": "They said 口语不错 (pretty good)." },
+        { "text": "Writing (写作)", "explanation": "Yes! 就是写作有点儿难 = writing is a little hard." },
+        { "text": "Listening (听力)", "explanation": "They said 听力不错 (pretty good)." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l17-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your teacher praises your fast progress. Reply warmly and mention how you study!",
+      "speakerLine": "你最近汉语进步非常快！",
+      "englishHint": "Your Chinese has been improving super fast lately!",
+      "options": [
+        { "text": "谢谢老师！我每天都认真复习生词和练习听力。", "explanation": "Warm and natural!" },
+        { "text": "我十二点才睡觉吗？", "explanation": "Thank your teacher and share your study routine." },
+        { "text": "祝贺你！", "explanation": "They complimented you, so thank them first!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "A friend asks what good method you use to study vocabulary.",
+      "speakerLine": "你有什么好办法复习生词？",
+      "englishHint": "Do you have any good way to review new words?",
+      "options": [
+        { "text": "我每天听录音，还用新词造句。", "explanation": "Great! “I listen to audio every day and make sentences with new words.”" },
+        { "text": "生词在书店旁边。", "explanation": "Share a study method, not a location!" },
+        { "text": "我送你一条围巾。", "explanation": "Answer about studying vocabulary." }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "非常不错！",
+      "pinyin": "Fēicháng búcuò!",
+      "english": "Really great / Not bad at all!",
+      "context": "Encouragement & praise"
+    },
+    {
+      "chinese": "加油！",
+      "pinyin": "Jiāyóu!",
+      "english": "You've got this! / Keep it up!",
+      "context": "Cheering someone on"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l17-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Master all 16 words for language skills, exams, and study habits."
+    },
+    {
+      "id": "l17-grammar",
+      "title": "Topic-comment & 才",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Learn how Mandarin stacks Topic → Sub-topic → Comment, and when to use 才."
+    },
+    {
+      "id": "l17-pattern",
+      "title": "Skill spotlight builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Mix people, skills, and comments to practice natural topic-comment rhythm."
+    },
+    {
+      "id": "l17-dialogue",
+      "title": "Talking about progress",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both dialogues, tap underlined words to inspect them, and try Role-Play."
+    },
+    {
+      "id": "l17-characters",
+      "title": "Three study characters",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 才, 听, and 习."
+    },
+    {
+      "id": "l17-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Put four topic-comment and 才 sentences into natural word order."
+    },
+    {
+      "id": "l17-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 才, 都, listening comprehension, and replies."
+    },
+    {
+      "id": "l17-phrases",
+      "title": "Keep it up!",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two encouraging expressions heard in every Chinese classroom."
+    },
+    {
+      "id": "l17-challenge",
+      "title": "Your skills mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 才 vs. 就 and topic-comment sentences."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l17-q1",
+      "prompt": "Which sentence naturally means “He didn't get home until 11 PM”?",
+      "options": [
+        { "text": "他晚上十一点才回家。", "explanation": "Correct! 才 highlights lateness and omits sentence-final 了." },
+        { "text": "他晚上十一点就回家了。", "explanation": "就 implies 11 PM felt surprisingly early!" },
+        { "text": "他才晚上十一点回家。", "explanation": "Put the time expression before 才." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-q2",
+      "prompt": "What does 才 emphasize in “我才学了三个月汉语”?",
+      "options": [
+        { "text": "Three months feels like a very short time", "explanation": "Spot on! 才 + small number = “only …”." },
+        { "text": "Three months feels like forever", "explanation": "Here 才 highlights how small the number is." },
+        { "text": "They stopped studying Chinese", "explanation": "It simply says they've only studied for three months." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-q3",
+      "prompt": "Which of these is a classic Mandarin topic-comment sentence?",
+      "options": [
+        { "text": "我口语和听力都很好。", "explanation": "Yes! Big topic (我) + sub-topic (口语和听力) + comment (都很好)." },
+        { "text": "我在食堂吃饭。", "explanation": "That is a location + action sentence." },
+        { "text": "我想送他一件礼物。", "explanation": "That is a double-object sentence." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-q4",
+      "prompt": "What does 汉语水平 mean?",
+      "options": [
+        { "text": "Chinese proficiency level", "explanation": "Correct! That's literally what HSK (汉语水平考试) stands for." },
+        { "text": "Chinese tea leaves", "explanation": "Tea leaves are 茶叶." },
+        { "text": "Chinese grammar book", "explanation": "水平 means level / proficiency." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-q5",
+      "prompt": "How do you cheer on a friend before an exam?",
+      "options": [
+        { "text": "加油！", "explanation": "Spot on! Literally “add oil” — “You've got this!”." },
+        { "text": "慢走！", "explanation": "慢走 is for seeing off a guest." },
+        { "text": "对不起！", "explanation": "对不起 means “I'm sorry”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l17-q6",
+      "prompt": "Which word means “reading comprehension”?",
+      "options": [
+        { "text": "口语", "explanation": "口语 is speaking." },
+        { "text": "听力", "explanation": "听力 is listening." },
+        { "text": "阅读", "explanation": "Correct! 阅读 is reading." }
+      ],
+      "answer": 2
+    }
+  ]
+}

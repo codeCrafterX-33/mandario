@@ -1,0 +1,620 @@
+{
+  "trackId": "hsk-1",
+  "slug": "hsk1-daily-routine",
+  "number": 9,
+  "unitNumber": 3,
+  "title": "Right now & daily routines",
+  "chinese": "你在做什么呢",
+  "pinyin": "nǐ zài zuò shénme ne",
+  "subtitle": "Describe what's happening right now with 在/正在…呢, talk about times of day, and share daily routines.",
+  "minutes": 20,
+  "color": "blue",
+  "defaultPinyin": true,
+  "goals": [
+    "Express ongoing actions right now using 在 / 正在 + Verb + 呢",
+    "Pair times of day (上午, 中午, 下午, 晚上) naturally with daily activities",
+    "Connect destinations and actions using 去 / 回 + Place + Verb"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "hsk1-l9-shangwu-xiawu",
+        "label": "Morning vs. afternoon",
+        "badge": "4th + 3rd tone",
+        "chinese": "上午 / 下午",
+        "pinyin": "shàngwǔ / xiàwǔ",
+        "meaning": "morning / afternoon",
+        "hint": "Drop cleanly on 上 (shàng) or 下 (xià), then dip low on 午 (wǔ)."
+      },
+      {
+        "id": "hsk1-l9-shuijiao",
+        "label": "Two 4th tones",
+        "badge": "Verb-object",
+        "chinese": "睡觉",
+        "pinyin": "shuìjiào",
+        "meaning": "to sleep",
+        "hint": "Both syllables drop sharply in 4th tone: shuì-jiào."
+      },
+      {
+        "id": "hsk1-l9-dianshi",
+        "label": "4th + 4th",
+        "badge": "Compound noun",
+        "chinese": "电视",
+        "pinyin": "diànshì",
+        "meaning": "television",
+        "hint": "Both diàn and shì drop decisively: 看电视 = watch TV."
+      },
+      {
+        "id": "hsk1-l9-beijing",
+        "label": "3rd + 1st tone",
+        "badge": "City name",
+        "chinese": "北京",
+        "pinyin": "Běijīng",
+        "meaning": "Beijing",
+        "hint": "Low dipping Běi followed by high steady jīng."
+      }
+    ],
+    "tipTitle": "Making actions feel “right now” with 在…呢",
+    "tipBody": "Put 在 (or 正在) before a verb and add a light 呢 at the end—你在做什么呢？—to ask or describe what is happening right this moment.",
+    "tipAudioText": "你在做什么呢？我在看书呢。"
+  },
+  "words": [
+    {
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "pos": "n.",
+      "meaning": "morning (before noon)",
+      "hint": "4th + 3rd tone.",
+      "example": { "zh": "我上午去学校。", "pinyin": "Wǒ shàngwǔ qù xuéxiào.", "en": "I go to school in the morning." }
+    },
+    {
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "pos": "n.",
+      "meaning": "noon, midday",
+      "hint": "1st + 3rd tone: 中午吃饭.",
+      "example": { "zh": "中午我们吃米饭。", "pinyin": "Zhōngwǔ wǒmen chī mǐfàn.", "en": "At noon we eat rice." }
+    },
+    {
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "pos": "n.",
+      "meaning": "afternoon",
+      "hint": "4th + 3rd tone.",
+      "example": { "zh": "下午两点见面。", "pinyin": "Xiàwǔ liǎng diǎn jiànmiàn.", "en": "Meet at 2:00 in the afternoon." }
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "acceptedPinyin": ["wǎnshàng"],
+      "pos": "n.",
+      "meaning": "evening, night",
+      "hint": "3rd + neutral tone.",
+      "example": { "zh": "我晚上看电视。", "pinyin": "Wǒ wǎnshang kàn diànshì.", "en": "I watch TV in the evening." }
+    },
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "pos": "adv.",
+      "meaning": "in the middle of (doing)",
+      "hint": "Stronger “right now” marker than 在 alone.",
+      "example": { "zh": "我正在学习汉语。", "pinyin": "Wǒ zhèngzài xuéxí Hànyǔ.", "en": "I am studying Chinese right now." }
+    },
+    {
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "pos": "v.",
+      "meaning": "to sleep",
+      "hint": "Two 4th tones.",
+      "example": { "zh": "小猫在睡觉。", "pinyin": "Xiǎo māo zài shuìjiào.", "en": "The little cat is sleeping." }
+    },
+    {
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "pos": "v.",
+      "meaning": "to make a phone call",
+      "hint": "给 + Person + 打电话.",
+      "example": { "zh": "我给妈妈打电话。", "pinyin": "Wǒ gěi māma dǎ diànhuà.", "en": "I am calling Mom." }
+    },
+    {
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "pos": "n.",
+      "meaning": "television, TV",
+      "hint": "看电视 = watch TV.",
+      "example": { "zh": "爸爸在看电视。", "pinyin": "Bàba zài kàn diànshì.", "en": "Dad is watching TV." }
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "pos": "v.",
+      "meaning": "to return, go back",
+      "hint": "2nd tone: 回家 (go home), 回学校 (return to school).",
+      "example": { "zh": "我晚上回家。", "pinyin": "Wǒ wǎnshang huí jiā.", "en": "I go home in the evening." }
+    },
+    {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "pos": "v.",
+      "meaning": "to live, reside",
+      "hint": "4th tone: 住在北京.",
+      "example": { "zh": "我住在北京。", "pinyin": "Wǒ zhù zài Běijīng.", "en": "I live in Beijing." }
+    },
+    {
+      "hanzi": "北京",
+      "pinyin": "Běijīng",
+      "pos": "n.",
+      "meaning": "Beijing",
+      "hint": "3rd + 1st tone.",
+      "example": { "zh": "北京很大。", "pinyin": "Běijīng hěn dà.", "en": "Beijing is very big." }
+    },
+    {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "pos": "adj.",
+      "meaning": "busy",
+      "hint": "2nd tone: 我很忙.",
+      "example": { "zh": "我上午很忙。", "pinyin": "Wǒ shàngwǔ hěn máng.", "en": "I am very busy in the morning." }
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "pos": "prep./v.",
+      "meaning": "to, for; to give",
+      "hint": "给 + Person + 打电话 = call someone.",
+      "example": { "zh": "我给朋友打电话。", "pinyin": "Wǒ gěi péngyou dǎ diànhuà.", "en": "I'm calling a friend." }
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "pos": "v.",
+      "meaning": "to wait",
+      "hint": "3rd tone: 等一下 / 等朋友.",
+      "example": { "zh": "我在饭馆等你。", "pinyin": "Wǒ zài fànguǎn děng nǐ.", "en": "I'm waiting for you at the restaurant." }
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "pos": "v.",
+      "meaning": "to sit; take (transport)",
+      "hint": "4th tone: 请坐 (Please sit).",
+      "example": { "zh": "请坐，喝茶！", "pinyin": "Qǐng zuò, hē chá!", "en": "Please have a seat and drink tea!" }
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "acceptedPinyin": ["xiūxī"],
+      "pos": "v.",
+      "meaning": "to rest",
+      "hint": "1st + neutral tone.",
+      "example": { "zh": "我回家休息。", "pinyin": "Wǒ huí jiā xiūxi.", "en": "I'm going home to rest." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-l9-g1",
+      "title": "Ongoing actions: 在 / 正在 + Verb + 呢",
+      "formula": "Subject + (正)在 + Verb + (Object) + 呢",
+      "summary": "Add 在 or 正在 before a verb (and optional 呢 at the end) to show an action happening right now.",
+      "examples": [
+        { "zh": "你在做什么呢？", "pinyin": "Nǐ zài zuò shénme ne?", "en": "What are you doing right now?" },
+        { "zh": "我正在看书呢。", "pinyin": "Wǒ zhèngzài kàn shū ne.", "en": "I am reading a book right now." }
+      ]
+    },
+    {
+      "id": "hsk1-l9-g2",
+      "title": "Purpose of going: 去 / 回 + Place + Verb",
+      "formula": "Subject + [去 / 回] + Place + Action",
+      "summary": "State the destination right after 去 or 回, followed immediately by what you will do there.",
+      "examples": [
+        { "zh": "我回家休息。", "pinyin": "Wǒ huí jiā xiūxi.", "en": "I'm going home to rest." },
+        { "zh": "他下午去商店买水果。", "pinyin": "Tā xiàwǔ qù shāngdiàn mǎi shuǐguǒ.", "en": "He's going to the shop this afternoon to buy fruit." }
+      ]
+    },
+    {
+      "id": "hsk1-l9-g3",
+      "title": "Calling someone: 给 + Person + 打电话",
+      "formula": "Subject + 给 + Person + 打电话",
+      "summary": "Put 给 + recipient before 打电话—never after.",
+      "examples": [
+        { "zh": "我晚上给妈妈打电话。", "pinyin": "Wǒ wǎnshang gěi māma dǎ diànhuà.", "en": "I'll call Mom in the evening." },
+        { "zh": "林安正在给高明打电话。", "pinyin": "Lín Ān zhèngzài gěi Gāo Míng dǎ diànhuà.", "en": "Lin An is calling Gao Ming right now." }
+      ],
+      "watchOut": "Say 我给妈妈打电话, not *我打电话妈妈."
+    }
+  ],
+  "pattern": {
+    "formula": "{time}{subject}{aspect}{verb}。",
+    "slots": [
+      {
+        "id": "time",
+        "label": "Time of day",
+        "options": [
+          { "zh": "上午", "pinyin": "Shàngwǔ", "en": "In the morning" },
+          { "zh": "下午", "pinyin": "Xiàwǔ", "en": "In the afternoon" },
+          { "zh": "晚上", "pinyin": "Wǎnshang", "en": "In the evening" }
+        ]
+      },
+      {
+        "id": "subject",
+        "label": "Subject",
+        "options": [
+          { "zh": "我", "pinyin": "wǒ", "en": "I" },
+          { "zh": "林安", "pinyin": "Lín Ān", "en": "Lin An" }
+        ]
+      },
+      {
+        "id": "aspect",
+        "label": "Mode",
+        "options": [
+          { "zh": "正在", "pinyin": "zhèngzài", "en": "am/is currently" },
+          { "zh": "回家", "pinyin": "huí jiā", "en": "go home to" }
+        ]
+      },
+      {
+        "id": "verb",
+        "label": "Activity",
+        "options": [
+          { "zh": "看书", "pinyin": "kàn shū", "en": "read" },
+          { "zh": "休息", "pinyin": "xiūxi", "en": "rest" },
+          { "zh": "看电视", "pinyin": "kàn diànshì", "en": "watch TV" }
+        ]
+      }
+    ],
+    "zhTemplate": "{time}{subject}{aspect}{verb}。",
+    "pinyinTemplate": "{time} {subject} {aspect} {verb}.",
+    "enTemplate": "{time}, {subject} {aspect} {verb}.",
+    "noteTitle": "Time of day stays at the front",
+    "noteBody": "Put 上午, 中午, 下午, or 晚上 before the verb—just like 今天 and 明天."
+  },
+  "dialogue": [
+    { "speaker": "林安", "chinese": "高明，你在做什么呢？", "pinyin": "Gāo Míng, nǐ zài zuò shénme ne?", "english": "Gao Ming, what are you doing right now?" },
+    { "speaker": "高明", "chinese": "我在家休息呢。下午我去学校看书。", "pinyin": "Wǒ zài jiā xiūxi ne. Xiàwǔ wǒ qù xuéxiào kàn shū.", "english": "I'm resting at home. In the afternoon I'm going to school to read." }
+  ],
+  "texts": [
+    {
+      "title": "Scene 1 · Checking in by phone",
+      "setting": "Catching up in the afternoon",
+      "lines": [
+        { "speaker": "林安", "chinese": "高明，你在做什么呢？", "pinyin": "Gāo Míng, nǐ zài zuò shénme ne?", "english": "Gao Ming, what are you doing right now?" },
+        { "speaker": "高明", "chinese": "我正在看书呢。你呢？", "pinyin": "Wǒ zhèngzài kàn shū ne. Nǐ ne?", "english": "I'm reading right now. What about you?" },
+        { "speaker": "林安", "chinese": "我在饭馆等你，我们中午一起吃饭！", "pinyin": "Wǒ zài fànguǎn děng nǐ, wǒmen zhōngwǔ yìqǐ chīfàn!", "english": "I'm waiting for you at the restaurant—let's eat together at noon!" }
+      ]
+    },
+    {
+      "title": "Scene 2 · Evening routine",
+      "setting": "Talking about life in Beijing",
+      "lines": [
+        { "speaker": "高明", "chinese": "你住在北京哪儿？", "pinyin": "Nǐ zhù zài Běijīng nǎr?", "english": "Where in Beijing do you live?" },
+        { "speaker": "林安", "chinese": "我住在学校前面。我晚上回家看电视、休息。", "pinyin": "Wǒ zhù zài xuéxiào qiánmian. Wǒ wǎnshang huí jiā kàn diànshì, xiūxi.", "english": "I live in front of the school. In the evening I go home to watch TV and rest." },
+        { "speaker": "高明", "chinese": "我晚上给爸爸妈妈打电话，十点睡觉。", "pinyin": "Wǒ wǎnshang gěi bàba māma dǎ diànhuà, shí diǎn shuìjiào.", "english": "In the evening I call Mom and Dad, and go to sleep at ten." }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "午",
+      "pinyin": "wǔ",
+      "meaning": "noon",
+      "focus": "Top slant, two horizontals, center vertical",
+      "strokeNote": "Left slant, short horizontal, wide lower horizontal, then center vertical down.",
+      "paths": [
+        "M72 24 L42 74",
+        "M60 54 L144 54",
+        "M28 104 L172 104",
+        "M100 54 L100 176"
+      ]
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "meaning": "to return",
+      "focus": "Outer walls → inner 口 → close bottom",
+      "strokeNote": "Draw the outer walls first, finish the inner box completely, then seal the bottom bar.",
+      "paths": [
+        "M32 34 L32 166",
+        "M32 34 L168 34 L168 166",
+        "M68 72 L68 128",
+        "M68 72 L132 72 L132 128",
+        "M68 128 L132 128",
+        "M32 166 L168 166"
+      ]
+    },
+    {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "meaning": "to live, reside",
+      "focus": "Person radical 亻 on left, 主 on right",
+      "strokeNote": "Left person radical first, then dot, three bars, and center vertical on the right.",
+      "paths": [
+        "M62 28 Q44 68 24 96",
+        "M48 68 L48 176",
+        "M108 26 L124 44",
+        "M80 58 L164 58",
+        "M84 106 L160 106",
+        "M120 58 L120 164",
+        "M70 164 L174 164"
+      ]
+    },
+    {
+      "hanzi": "电",
+      "pinyin": "diàn",
+      "meaning": "electricity",
+      "focus": "Draw 日 box first, then curved hook through center",
+      "strokeNote": "Outer 日 box with inner bar, then slice down through the center and curve right with a hook.",
+      "paths": [
+        "M46 46 L46 124",
+        "M46 46 L154 46 L154 124",
+        "M46 84 L154 84",
+        "M46 124 L154 124",
+        "M100 22 L100 156 Q100 174 148 174 L168 174 L168 150"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk1-l9-b1",
+      "prompt": "Ask what your friend is doing right now.",
+      "english": "What are you doing right now?",
+      "tokens": [
+        { "zh": "你", "pinyin": "nǐ" },
+        { "zh": "在", "pinyin": "zài" },
+        { "zh": "做什么", "pinyin": "zuò shénme" },
+        { "zh": "呢？", "pinyin": "ne?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use 在 + 做什么 + 呢？"
+    },
+    {
+      "id": "hsk1-l9-b2",
+      "prompt": "Say “I live in Beijing.”",
+      "english": "I live in Beijing.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "住", "pinyin": "zhù" },
+        { "zh": "在", "pinyin": "zài" },
+        { "zh": "北京。", "pinyin": "Běijīng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use 住在 + city/place."
+    },
+    {
+      "id": "hsk1-l9-b3",
+      "prompt": "Say “I am calling Mom in the evening.”",
+      "english": "I am calling Mom in the evening.",
+      "tokens": [
+        { "zh": "晚上", "pinyin": "wǎnshang" },
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "给妈妈", "pinyin": "gěi māma" },
+        { "zh": "打电话。", "pinyin": "dǎ diànhuà." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "acceptedOrders": [[1, 0, 2, 3]],
+      "acceptedTexts": ["我晚上给妈妈打电话。"],
+      "explanation": "Both 晚上我给妈妈打电话。 and 我晚上给妈妈打电话。 are natural!"
+    },
+    {
+      "id": "hsk1-l9-b4",
+      "prompt": "Say “I'm going home to rest.”",
+      "english": "I'm going home to rest.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "回", "pinyin": "huí" },
+        { "zh": "家", "pinyin": "jiā" },
+        { "zh": "休息。", "pinyin": "xiūxi." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Put the destination (家) right after 回, then the action (休息)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk1-l9-e1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the phone call sentence:",
+      "sentenceBefore": "我",
+      "sentenceAfter": "打电话。",
+      "options": [
+        { "text": "给妈妈", "pinyin": "gěi māma", "explanation": "Correct! Put 给 + recipient before 打电话." },
+        { "text": "在妈妈", "pinyin": "zài māma", "explanation": "Use 给 (to/for) with 打电话, not 在." },
+        { "text": "妈妈给", "pinyin": "māma gěi", "explanation": "给 goes before the recipient: 给妈妈." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l9-e2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Show an action happening right now:",
+      "sentenceBefore": "小猫",
+      "sentenceAfter": "睡觉呢。",
+      "options": [
+        { "text": "正在", "pinyin": "zhèngzài", "explanation": "Yes! 正在 + Verb + 呢 shows “right now”." },
+        { "text": "昨天", "pinyin": "zuótiān", "explanation": "昨天 means yesterday, not right now." },
+        { "text": "多少", "pinyin": "duōshao", "explanation": "多少 asks “how many/much”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l9-e3",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and choose what Dad is doing:",
+      "audioText": "爸爸在看电视。",
+      "options": [
+        { "text": "Watching TV", "pinyin": "kàn diànshì", "explanation": "Spot on! 看电视 = watching TV." },
+        { "text": "Sleeping", "pinyin": "shuìjiào", "explanation": "Sleeping is 睡觉." },
+        { "text": "Making a phone call", "pinyin": "dǎ diànhuà", "explanation": "Calling is 打电话." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l9-e4",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and pick when the person is busy:",
+      "audioText": "我上午很忙。",
+      "options": [
+        { "text": "Evening", "pinyin": "wǎnshang", "explanation": "Evening is 晚上; the audio said 上午." },
+        { "text": "Morning", "pinyin": "shàngwǔ", "explanation": "Correct! 上午 means morning." },
+        { "text": "Afternoon", "pinyin": "xiàwǔ", "explanation": "Afternoon is 下午." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l9-e5",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Reply naturally when 林安 asks:",
+      "speakerLine": "你在做什么呢？",
+      "options": [
+        { "text": "我正在看书呢。", "pinyin": "Wǒ zhèngzài kàn shū ne.", "explanation": "Natural! Answers with 正在…呢." },
+        { "text": "我昨天看书。", "pinyin": "Wǒ zuótiān kàn shū.", "explanation": "This talks about yesterday instead of right now." },
+        { "text": "我是看书。", "pinyin": "Wǒ shì kàn shū.", "explanation": "Use 在 or 正在, not 是, for ongoing actions." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l9-e6",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Reply when 高明 asks where you live:",
+      "speakerLine": "你住在北京哪儿？",
+      "options": [
+        { "text": "我住在学校前面。", "pinyin": "Wǒ zhù zài xuéxiào qiánmian.", "explanation": "Spot on! Uses 住在 + location." },
+        { "text": "我吃在学校。", "pinyin": "Wǒ chī zài xuéxiào.", "explanation": "Use 住在 for living somewhere." },
+        { "text": "我没有北京。", "pinyin": "Wǒ méiyǒu Běijīng.", "explanation": "Doesn't answer where you live." }
+      ],
+      "answer": 0
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk1-l9-phonetics",
+      "title": "Routine tone pairs",
+      "eyebrow": "1 · Sound lab",
+      "kind": "phonetics",
+      "intro": "Hear 上午/下午, 睡觉, 电视, and 北京."
+    },
+    {
+      "id": "hsk1-l9-words",
+      "title": "Daily routine words",
+      "eyebrow": "2 · Core vocabulary",
+      "kind": "words",
+      "intro": "Master 16 words for times of day, calling, resting, and Beijing."
+    },
+    {
+      "id": "hsk1-l9-grammar",
+      "title": "正在…呢 & 给…打电话",
+      "eyebrow": "3 · Grammar lens",
+      "kind": "grammar",
+      "intro": "Talk about what's happening right now and daily routines."
+    },
+    {
+      "id": "hsk1-l9-pattern",
+      "title": "Routine builder",
+      "eyebrow": "4 · Pattern slot",
+      "kind": "pattern",
+      "intro": "Combine time of day, ongoing action, and destination."
+    },
+    {
+      "id": "hsk1-l9-dialogue",
+      "title": "Real-life conversations",
+      "eyebrow": "5 · Context dialogues",
+      "kind": "dialogue",
+      "intro": "Check in by phone and share evening routines with 林安 and 高明."
+    },
+    {
+      "id": "hsk1-l9-characters",
+      "title": "Character studio",
+      "eyebrow": "6 · Stroke order",
+      "kind": "characters",
+      "intro": "Practice writing 午, 回, 住, and 电 stroke by stroke."
+    },
+    {
+      "id": "hsk1-l9-builder",
+      "title": "Sentence builder",
+      "eyebrow": "7 · Word order",
+      "kind": "builder",
+      "intro": "Build ongoing-action and phone-call sentences."
+    },
+    {
+      "id": "hsk1-l9-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Practice drills",
+      "kind": "exercises",
+      "intro": "Practice 给…打电话, 正在, and times of day."
+    },
+    {
+      "id": "hsk1-l9-challenge",
+      "title": "Lesson 9 checkpoint",
+      "eyebrow": "9 · Short checkpoint",
+      "kind": "challenge",
+      "intro": "Six quick checks on daily routines and ongoing actions."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk1-l9-q1",
+      "prompt": "Which sentence asks “What are you doing right now?”",
+      "options": [
+        { "text": "你在做什么呢？", "explanation": "Correct! 在 + Verb + 呢 expresses ongoing action." },
+        { "text": "你昨天做什么？", "explanation": "昨天 asks about yesterday." },
+        { "text": "你做什么在？", "explanation": "在 goes before the verb 做, never at the end." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l9-q2",
+      "prompt": "How do you say “I'm calling Mom”?",
+      "options": [
+        { "text": "我打电话妈妈。", "explanation": "Always introduce the person with 给 before 打电话." },
+        { "text": "我给妈妈打电话。", "explanation": "Spot on! 给 + Person + 打电话." },
+        { "text": "我妈妈打电话。", "explanation": "That means “My mom is making a call.”" }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l9-q3",
+      "prompt": "Which time word means “afternoon”?",
+      "options": [
+        { "text": "上午", "explanation": "上午 is morning." },
+        { "text": "中午", "explanation": "中午 is noon." },
+        { "text": "下午", "explanation": "Yes! 下午 (xiàwǔ) is afternoon." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk1-l9-q4",
+      "prompt": "What does 休息 mean?",
+      "options": [
+        { "text": "To rest", "explanation": "Correct! 休息 means to rest." },
+        { "text": "To sleep", "explanation": "To sleep is 睡觉." },
+        { "text": "To wait", "explanation": "To wait is 等." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l9-q5",
+      "prompt": "Which sentence means “I live in Beijing”?",
+      "options": [
+        { "text": "我住在北京。", "explanation": "Yes! 住在 + place." },
+        { "text": "我回在北京。", "explanation": "Use 住在 for living in a place." },
+        { "text": "我在北京住吗？", "explanation": "Adding 吗 turns it into a question." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l9-q6",
+      "prompt": "Which character means “to return / go back”?",
+      "options": [
+        { "text": "住", "explanation": "住 means to live / reside." },
+        { "text": "回", "explanation": "Yes! 回 (huí) means to return." },
+        { "text": "电", "explanation": "电 means electricity." }
+      ],
+      "answer": 1
+    }
+  ]
+}

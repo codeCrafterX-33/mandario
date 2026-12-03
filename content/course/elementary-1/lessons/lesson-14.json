@@ -1,0 +1,971 @@
+{
+  "slug": "new-sweater",
+  "number": 14,
+  "unitNumber": 3,
+  "title": "A new sweater",
+  "chinese": "我买了一件毛衣",
+  "pinyin": "wǒ mǎi le yí jiàn máoyī",
+  "subtitle": "Talk about shopping with Verb + 了, connect instant events with 一…就…, and try clothes on.",
+  "minutes": 20,
+  "color": "coral",
+  "defaultPinyin": true,
+  "goals": [
+    "Use Verb + 了 + Quantity + Object for completed actions",
+    "Connect instant reactions with 一…就… (as soon as…)",
+    "Use 这么 + Adj (so / this…) and 还 (2) (still)"
+  ],
+  "words": [
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "pos": "m.",
+      "meaning": "measure word for upper-body clothes",
+      "hint": "一件毛衣 = a sweater; 一件衣服 = a piece of clothing.",
+      "example": {
+        "zh": "我买了一件毛衣。",
+        "pinyin": "Wǒ mǎi le yí jiàn máoyī.",
+        "en": "I bought a sweater."
+      }
+    },
+    {
+      "hanzi": "毛衣",
+      "pinyin": "máoyī",
+      "pos": "n.",
+      "meaning": "sweater",
+      "hint": "毛 (wool) + 衣 (clothing).",
+      "example": {
+        "zh": "这件毛衣很暖和。",
+        "pinyin": "Zhè jiàn máoyī hěn nuǎnhuo.",
+        "en": "This sweater is very warm."
+      }
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "pos": "n.",
+      "meaning": "clothes",
+      "hint": "Second syllable fu is neutral.",
+      "example": {
+        "zh": "这家店的衣服很漂亮。",
+        "pinyin": "Zhè jiā diàn de yīfu hěn piàoliang.",
+        "en": "The clothes at this shop are very pretty."
+      }
+    },
+    {
+      "hanzi": "颜色",
+      "pinyin": "yánsè",
+      "pos": "n.",
+      "meaning": "color",
+      "hint": "你喜欢什么颜色？ = What color do you like?",
+      "example": {
+        "zh": "这个颜色很适合你。",
+        "pinyin": "Zhège yánsè hěn shìhé nǐ.",
+        "en": "This color suits you well."
+      }
+    },
+    {
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "pos": "adj.",
+      "meaning": "red",
+      "hint": "红色 (hóngsè) = the color red.",
+      "example": {
+        "zh": "我买了一件红色的毛衣。",
+        "pinyin": "Wǒ mǎi le yí jiàn hóngsè de máoyī.",
+        "en": "I bought a red sweater."
+      }
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "pos": "adj.",
+      "meaning": "white",
+      "hint": "白色 = white; 黑色 = black; 蓝色 = blue.",
+      "example": {
+        "zh": "这件白色的怎么样？",
+        "pinyin": "Zhè jiàn báisè de zěnmeyàng?",
+        "en": "How about this white one?"
+      }
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "pos": "v.",
+      "meaning": "to try, to try on",
+      "hint": "试一下 / 试试 = try it on.",
+      "example": {
+        "zh": "我可以试一下吗？",
+        "pinyin": "Wǒ kěyǐ shì yíxià ma?",
+        "en": "May I try it on?"
+      }
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "pos": "adj.",
+      "meaning": "suitable, fits well",
+      "hint": "不大不小，很合适 = not too big or small, fits great.",
+      "example": {
+        "zh": "这件毛衣非常合适。",
+        "pinyin": "Zhè jiàn máoyī fēicháng héshì.",
+        "en": "This sweater fits really well."
+      }
+    },
+    {
+      "hanzi": "打折",
+      "pinyin": "dǎzhé",
+      "pos": "v.",
+      "meaning": "to give a discount",
+      "hint": "打八折 = 20% off (you pay 80%)!",
+      "example": {
+        "zh": "今天毛衣打八折。",
+        "pinyin": "Jīntiān máoyī dǎ bā zhé.",
+        "en": "Today sweaters are 20% off."
+      }
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "pos": "adv.",
+      "meaning": "then, right away, just",
+      "hint": "Pairs with 一 in 一…就… (as soon as…).",
+      "example": {
+        "zh": "我一看见就喜欢上了。",
+        "pinyin": "Wǒ yí kànjiàn jiù xǐhuan shàng le.",
+        "en": "As soon as I saw it, I fell in love with it."
+      }
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "pos": "pron.",
+      "meaning": "so, this (degree)",
+      "hint": "这么便宜 = so cheap!",
+      "example": {
+        "zh": "这件毛衣怎么这么便宜？",
+        "pinyin": "Zhè jiàn máoyī zěnme zhème piányi?",
+        "en": "How is this sweater so cheap?"
+      }
+    },
+    {
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "pos": "adj.",
+      "meaning": "cheap, inexpensive",
+      "hint": "Opposite of 贵 (guì, expensive).",
+      "example": {
+        "zh": "打折以后便宜多了。",
+        "pinyin": "Dǎzhé yǐhòu piányi duō le.",
+        "en": "After the discount it's much cheaper."
+      }
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "pos": "m.",
+      "meaning": "measure word for long/flexible items (pants, skirts, scarves)",
+      "hint": "一条裤子 = a pair of pants; 一条围巾 = a scarf.",
+      "example": {
+        "zh": "我买了一条蓝色的裤子。",
+        "pinyin": "Wǒ mǎi le yì tiáo lánsè de kùzi.",
+        "en": "I bought a pair of blue pants."
+      }
+    },
+    {
+      "hanzi": "裤子",
+      "pinyin": "kùzi",
+      "pos": "n.",
+      "meaning": "pants, trousers",
+      "hint": "Pairs with measure word 条 (tiáo).",
+      "example": {
+        "zh": "这条裤子有点儿长。",
+        "pinyin": "Zhè tiáo kùzi yǒudiǎnr cháng.",
+        "en": "These pants are a bit long."
+      }
+    },
+    {
+      "hanzi": "蓝",
+      "pinyin": "lán",
+      "pos": "adj.",
+      "meaning": "blue",
+      "hint": "蓝色 = the color blue.",
+      "example": {
+        "zh": "这件蓝色的毛衣真好看。",
+        "pinyin": "Zhè jiàn lánsè de máoyī zhēn hǎokàn.",
+        "en": "This blue sweater looks really nice."
+      }
+    },
+    {
+      "hanzi": "黑",
+      "pinyin": "hēi",
+      "pos": "adj.",
+      "meaning": "black",
+      "hint": "黑色 = the color black.",
+      "example": {
+        "zh": "我喜欢穿黑色的衣服。",
+        "pinyin": "Wǒ xǐhuan chuān hēisè de yīfu.",
+        "en": "I like wearing black clothes."
+      }
+    },
+    {
+      "hanzi": "刷卡",
+      "pinyin": "shuākǎ",
+      "pos": "v.",
+      "meaning": "to pay by card (swipe a card)",
+      "hint": "刷 (swipe) + 卡 (card).",
+      "example": {
+        "zh": "请问，这里可以刷卡吗？",
+        "pinyin": "Qǐngwèn, zhèlǐ kěyǐ shuākǎ ma?",
+        "en": "Excuse me, can I pay by card here?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l14-g1",
+      "title": "Aspect particle 了 (2): Verb + 了 + Quantity + Object",
+      "formula": "Subject + Verb + 了 + [Number + Measure / Modifier] + Object",
+      "summary": "Place 了 right after the verb when the object has a specific quantity or modifier.",
+      "examples": [
+        {
+          "zh": "我买了一件毛衣。",
+          "pinyin": "Wǒ mǎi le yí jiàn máoyī.",
+          "en": "I bought a sweater."
+        },
+        {
+          "zh": "她喝了两杯咖啡。",
+          "pinyin": "Tā hē le liǎng bēi kāfēi.",
+          "en": "She drank two cups of coffee."
+        }
+      ]
+    },
+    {
+      "id": "l14-g2",
+      "title": "一…就… (as soon as A, immediately B)",
+      "formula": "Subject + 一 + Action 1 + 就 + Action 2",
+      "summary": "Shows that the second action happens immediately after the first.",
+      "examples": [
+        {
+          "zh": "我一下课就去食堂。",
+          "pinyin": "Wǒ yí xiàkè jiù qù shítáng.",
+          "en": "As soon as class ends, I go to the canteen."
+        },
+        {
+          "zh": "她一试就觉得很合适。",
+          "pinyin": "Tā yí shì jiù juéde hěn héshì.",
+          "en": "As soon as she tried it on, she felt it fit great."
+        }
+      ]
+    },
+    {
+      "id": "l14-g3",
+      "title": "这么 + Adjective (so / this…)",
+      "formula": "这么 + Adjective",
+      "summary": "Expresses surprise or emphasis about something right in front of you.",
+      "examples": [
+        {
+          "zh": "这件毛衣这么便宜！",
+          "pinyin": "Zhè jiàn máoyī zhème piányi!",
+          "en": "This sweater is so cheap!"
+        },
+        {
+          "zh": "今天怎么这么冷？",
+          "pinyin": "Jīntiān zěnme zhème lěng?",
+          "en": "Why is it so cold today?"
+        }
+      ]
+    },
+    {
+      "id": "l14-g4",
+      "title": "Chinese discounts: 打八折 = 20% off",
+      "formula": "打 + [Percent You PAY ÷ 10] + 折",
+      "summary": "Unlike English “20% off”, Chinese states the percentage you PAY: 打八折 = pay 80% (20% off), 打七折 = pay 70% (30% off).",
+      "examples": [
+        {
+          "zh": "这件毛衣打八折。",
+          "pinyin": "Zhè jiàn máoyī dǎ bā zhé.",
+          "en": "This sweater is 20% off."
+        },
+        {
+          "zh": "今天全场打七折。",
+          "pinyin": "Jīntiān quánchǎng dǎ qī zhé.",
+          "en": "Today the whole store is 30% off."
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "我买了 + [Qty] 件 + [Color] 的 + [Item]",
+    "slots": [
+      {
+        "id": "qty",
+        "label": "Quantity",
+        "suffix": "件",
+        "options": [
+          {
+            "zh": "一",
+            "pinyin": "yí",
+            "en": "one"
+          },
+          {
+            "zh": "两",
+            "pinyin": "liǎng",
+            "en": "two"
+          }
+        ]
+      },
+      {
+        "id": "color",
+        "label": "Color",
+        "suffix": "的",
+        "options": [
+          {
+            "zh": "红色",
+            "pinyin": "hóngsè",
+            "en": "red"
+          },
+          {
+            "zh": "白色",
+            "pinyin": "báisè",
+            "en": "white"
+          },
+          {
+            "zh": "蓝色",
+            "pinyin": "lánsè",
+            "en": "blue"
+          }
+        ]
+      },
+      {
+        "id": "item",
+        "label": "Clothing",
+        "options": [
+          {
+            "zh": "毛衣",
+            "pinyin": "máoyī",
+            "en": "sweater"
+          },
+          {
+            "zh": "衬衫",
+            "pinyin": "chènshān",
+            "en": "shirt"
+          },
+          {
+            "zh": "外套",
+            "pinyin": "wàitào",
+            "en": "jacket"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我买了{qty}件{color}的{item}。",
+    "pinyinTemplate": "Wǒ mǎi le {qty} jiàn {color} de {item}.",
+    "enTemplate": "I bought {qty} {color} {item}.",
+    "noteTitle": "了 sits right after 买",
+    "noteBody": "When the object has a quantity (一件, 两件), place 了 directly after the verb: 买了一件毛衣."
+  },
+  "dialogue": [
+    {
+      "speaker": "Clerk",
+      "chinese": "您好，想看看什么衣服？",
+      "pinyin": "Nín hǎo, xiǎng kànkan shénme yīfu?",
+      "english": "Hello, what kind of clothes are you looking for?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我想买一件毛衣。这件红色的我可以试一下吗？",
+      "pinyin": "Wǒ xiǎng mǎi yí jiàn máoyī. Zhè jiàn hóngsè de wǒ kěyǐ shì yíxià ma?",
+      "english": "I want to buy a sweater. May I try this red one on?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Clerk",
+      "chinese": "当然可以，试衣间在那边。",
+      "pinyin": "Dāngrán kěyǐ, shìyījiān zài nàbiān.",
+      "english": "Of course, the fitting room is over there."
+    },
+    {
+      "speaker": "You",
+      "chinese": "不大不小，非常合适！今天打折吗？",
+      "pinyin": "Bú dà bù xiǎo, fēicháng héshì! Jīntiān dǎzhé ma?",
+      "english": "Not too big or small—it fits great! Is it on sale today?",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Trying on a sweater",
+      "setting": "Shopping for warm autumn clothes.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "chinese": "您好，想看看什么衣服？",
+          "pinyin": "Nín hǎo, xiǎng kànkan shénme yīfu?",
+          "english": "Hello, what kind of clothes are you looking for?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我想买一件毛衣。这件红色的我可以试一下吗？",
+          "pinyin": "Wǒ xiǎng mǎi yí jiàn máoyī. Zhè jiàn hóngsè de wǒ kěyǐ shì yíxià ma?",
+          "english": "I want to buy a sweater. May I try this red one on?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Clerk",
+          "chinese": "当然可以，试衣间在那边。",
+          "pinyin": "Dāngrán kěyǐ, shìyījiān zài nàbiān.",
+          "english": "Of course, the fitting room is over there."
+        },
+        {
+          "speaker": "You",
+          "chinese": "不大不小，非常合适！今天打折吗？",
+          "pinyin": "Bú dà bù xiǎo, fēicháng héshì! Jīntiān dǎzhé ma?",
+          "english": "Not too big or small—it fits great! Is it on sale today?",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2 · Showing a friend",
+      "setting": "Back at the dorm showing off the bargain.",
+      "lines": [
+        {
+          "speaker": "Lina",
+          "chinese": "你的新毛衣真漂亮！在哪儿买的？",
+          "pinyin": "Nǐ de xīn máoyī zhēn piàoliang! Zài nǎr mǎi de?",
+          "english": "Your new sweater is so pretty! Where did you buy it?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "在学校旁边的商店。今天打八折，才一百二十块！",
+          "pinyin": "Zài xuéxiào pángbiān de shāngdiàn. Jīntiān dǎ bā zhé, cái yì bǎi èrshí kuài!",
+          "english": "At the shop next to school. Today it's 20% off—only 120 yuan!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lina",
+          "chinese": "这么便宜！我一下课就去看看。",
+          "pinyin": "Zhème piányi! Wǒ yí xiàkè jiù qù kànkan.",
+          "english": "So cheap! As soon as class ends, I'll go take a look."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "衣",
+      "pinyin": "yī",
+      "meaning": "clothing",
+      "focus": "Top dot + bar + bottom sweeps",
+      "strokeNote": "Top dot, wide horizontal, left sweep, vertical-hook, short right flick, then final right sweep.",
+      "paths": [
+        "M94 26 L106 46",
+        "M36 58 L164 58",
+        "M102 58 Q74 104 30 132",
+        "M74 96 L74 168 L108 144",
+        "M154 78 L116 112",
+        "M98 94 Q134 136 174 166"
+      ]
+    },
+    {
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "meaning": "red",
+      "focus": "Silk radical (纟) + 工",
+      "strokeNote": "Write the silk radical (纟) on the left first, then 工 on the right.",
+      "paths": [
+        "M58 34 L34 78 L66 74",
+        "M68 62 L38 112 L72 104",
+        "M32 146 L76 128",
+        "M94 64 L164 64",
+        "M128 64 L128 152",
+        "M84 152 L174 152"
+      ]
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "meaning": "white",
+      "focus": "Top flick + 日",
+      "strokeNote": "Short top-left flick, then write 日 (outer frame, middle bar, close bottom).",
+      "paths": [
+        "M98 24 L82 54",
+        "M50 56 L50 166",
+        "M50 56 L150 56 L150 166",
+        "M50 108 L150 108",
+        "M50 166 L150 166"
+      ]
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "meaning": "to try, test",
+      "focus": "Speech radical (讠) + 式",
+      "strokeNote": "Left speech radical (讠), then 式 on the right.",
+      "paths": [
+        "M42 36 L58 56",
+        "M28 84 L54 84 L54 152 L74 132",
+        "M80 68 L168 68",
+        "M84 104 L122 104",
+        "M102 104 L102 144",
+        "M78 152 L124 138",
+        "M124 30 Q134 128 168 168 L174 140",
+        "M144 38 L162 52"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l14-b1",
+      "prompt": "Say “I bought a red sweater.”",
+      "english": "I bought a red sweater.",
+      "tokens": [
+        {
+          "zh": "我买了",
+          "pinyin": "wǒ mǎi le"
+        },
+        {
+          "zh": "一件",
+          "pinyin": "yí jiàn"
+        },
+        {
+          "zh": "红色的",
+          "pinyin": "hóngsè de"
+        },
+        {
+          "zh": "毛衣。",
+          "pinyin": "máoyī."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Verb + 了 + Quantity (一件) + Modifier (红色的) + Noun (毛衣)."
+    },
+    {
+      "id": "l14-b2",
+      "prompt": "Say “As soon as class ends, I go to the canteen.”",
+      "english": "As soon as class ends, I go to the canteen.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "一下课",
+          "pinyin": "yí xiàkè"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "去食堂。",
+          "pinyin": "qù shítáng."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Subject + 一 + Action 1 + 就 + Action 2."
+    },
+    {
+      "id": "l14-b3",
+      "prompt": "Ask “May I try it on?”",
+      "english": "May I try it on?",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "可以",
+          "pinyin": "kěyǐ"
+        },
+        {
+          "zh": "试一下",
+          "pinyin": "shì yíxià"
+        },
+        {
+          "zh": "吗？",
+          "pinyin": "ma?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "可以 + 试一下 + 吗 is the polite way to ask to try clothes on."
+    },
+    {
+      "id": "l14-b4",
+      "prompt": "Say “Why is this sweater so cheap?”",
+      "english": "Why is this sweater so cheap?",
+      "tokens": [
+        {
+          "zh": "这件毛衣",
+          "pinyin": "zhè jiàn máoyī"
+        },
+        {
+          "zh": "怎么",
+          "pinyin": "zěnme"
+        },
+        {
+          "zh": "这么便宜？",
+          "pinyin": "zhème piányi?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "怎么 + 这么 + Adjective expresses pleasant surprise."
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我可以试一下吗？",
+      "pinyin": "Wǒ kěyǐ shì yíxià ma?",
+      "english": "May I try this on?",
+      "context": "Clothing shops"
+    },
+    {
+      "chinese": "这件很适合你！",
+      "pinyin": "Zhè jiàn hěn shìhé nǐ!",
+      "english": "This one really suits you!",
+      "context": "Complimenting a friend"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l14-words",
+      "title": "Clothing & color words",
+      "eyebrow": "1 · 17 chapter words",
+      "kind": "words",
+      "intro": "Flip each card to learn clothes, colors, discounts, and 一…就…."
+    },
+    {
+      "id": "l14-grammar",
+      "title": "Verb+了 & 一…就… guide",
+      "eyebrow": "2 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Master Verb+了+Qty+Object, 一…就…, 这么, and Chinese discount math."
+    },
+    {
+      "id": "l14-pattern",
+      "title": "Describe what you bought",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Combine 买了 with quantities, colors, and clothing items."
+    },
+    {
+      "id": "l14-dialogue",
+      "title": "Two clothing conversations",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Try on a sweater and talk about a 20%-off deal."
+    },
+    {
+      "id": "l14-characters",
+      "title": "Clothes, red, white, and try",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Spot the silk radical (纟) in 红 and speech radical (讠) in 试."
+    },
+    {
+      "id": "l14-builder",
+      "title": "Assemble shopping lines",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four natural clothing and 一…就… sentences."
+    },
+    {
+      "id": "l14-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l14-phrases",
+      "title": "Two boutique expressions",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Ask to try something on and give a warm compliment."
+    },
+    {
+      "id": "l14-challenge",
+      "title": "Your shopping mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six checks on Verb+了, 一…就…, and 打折 discounts."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l14-q1",
+      "prompt": "A sweater is ¥100 and the sign says “打八折”. How much do you pay?",
+      "options": [
+        {
+          "text": "¥80 (20% off)",
+          "explanation": "Correct! 打八折 means you pay 80% of the price."
+        },
+        {
+          "text": "¥20 (80% off)",
+          "explanation": "In Chinese, 八折 means paying 80%, not 80% off!"
+        },
+        {
+          "text": "¥88",
+          "explanation": "八折 is 80%, so ¥100 × 0.8 = ¥80."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-q2",
+      "prompt": "Which sentence says “As soon as I get home, I eat”?",
+      "options": [
+        {
+          "text": "我一回家就吃饭。",
+          "explanation": "Yes! 一 + Action 1 + 就 + Action 2."
+        },
+        {
+          "text": "我就回家一吃饭。",
+          "explanation": "一 goes before the first action, 就 before the second."
+        },
+        {
+          "text": "我回家一就吃饭。",
+          "explanation": "Place 一 before 回家: 一回家就吃饭."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-q3",
+      "prompt": "Which measure word is used for a sweater (毛衣)?",
+      "options": [
+        {
+          "text": "件 (jiàn)",
+          "explanation": "Spot on! 一件毛衣."
+        },
+        {
+          "text": "杯 (bēi)",
+          "explanation": "杯 is for cups/drinks."
+        },
+        {
+          "text": "口 (kǒu)",
+          "explanation": "口 is for family members."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-q4",
+      "prompt": "Where does 了 go in “I bought two sweaters”?",
+      "options": [
+        {
+          "text": "我买了两件毛衣。",
+          "explanation": "Correct! Verb (买) + 了 + 两件毛衣."
+        },
+        {
+          "text": "我买两件了毛衣。",
+          "explanation": "了 goes right after the verb 买."
+        },
+        {
+          "text": "我了买两件毛衣。",
+          "explanation": "了 never goes before the verb."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-q5",
+      "prompt": "What does “这件毛衣这么便宜！” express?",
+      "options": [
+        {
+          "text": "This sweater is so cheap!",
+          "explanation": "Yes! 这么 + Adj emphasizes how cheap it is."
+        },
+        {
+          "text": "This sweater is too expensive.",
+          "explanation": "Expensive is 贵."
+        },
+        {
+          "text": "This sweater is too small.",
+          "explanation": "Small is 小."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-q6",
+      "prompt": "How do you politely ask “May I try it on?”",
+      "options": [
+        {
+          "text": "我可以试一下吗？",
+          "explanation": "Spot on!"
+        },
+        {
+          "text": "我可以搬家吗？",
+          "explanation": "搬家 means to move house."
+        },
+        {
+          "text": "我打八折吗？",
+          "explanation": "The store gives the discount, not the shopper."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l14-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Place 了 right after the verb to say “I bought a sweater.”",
+      "sentenceBefore": "我买",
+      "sentenceAfter": "一件毛衣。",
+      "englishHint": "I bought a sweater.",
+      "options": [
+        {
+          "text": "了",
+          "explanation": "Correct! Verb + 了 + [Number + Measure Word + Noun] marks a completed action."
+        },
+        {
+          "text": "的",
+          "explanation": "的 does not mark a completed action here."
+        },
+        {
+          "text": "在",
+          "explanation": "在 marks location, not completion."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Express “as soon as I saw it, I liked it” with 一…就….",
+      "sentenceBefore": "我一看见这件毛衣，",
+      "sentenceAfter": "很喜欢。",
+      "englishHint": "As soon as I saw this sweater, I really liked it.",
+      "options": [
+        {
+          "text": "就",
+          "explanation": "Spot on! 一 + Action 1 + 就 + Action 2 = “as soon as …”."
+        },
+        {
+          "text": "还",
+          "explanation": "还 means “still / also”, not “as soon as”."
+        },
+        {
+          "text": "离",
+          "explanation": "离 is for distance."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the shopping clip. What color sweater did they buy?",
+      "audioText": "这件白色的毛衣打折，我一试就很合适，就买了。",
+      "englishHint": "This white sweater was on sale; as soon as I tried it on it fit great, so I bought it.",
+      "options": [
+        {
+          "text": "White (白色)",
+          "explanation": "Correct! 白色的毛衣 = white sweater."
+        },
+        {
+          "text": "Red (红色)",
+          "explanation": "Listen again for 白色 (white)."
+        },
+        {
+          "text": "Black (黑色)",
+          "explanation": "It is 白色 (white), not 黑色."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. Why didn't they buy the pants?",
+      "audioText": "那条黑色的裤子颜色很好看，可是有点儿长。",
+      "englishHint": "Those black pants have a great color, but they're a bit long.",
+      "options": [
+        {
+          "text": "Too expensive",
+          "explanation": "Listen for 有点儿长 (a little long)."
+        },
+        {
+          "text": "A bit too long",
+          "explanation": "Yes! 可是有点儿长 = but a little long."
+        },
+        {
+          "text": "Wrong color",
+          "explanation": "They liked the color (颜色很好看)."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l14-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "The shop clerk asks if you'd like to try on the blue sweater. Say yes!",
+      "speakerLine": "这件蓝色的毛衣很适合您，您要试试吗？",
+      "englishHint": "This blue sweater suits you well — would you like to try it on?",
+      "options": [
+        {
+          "text": "好啊，我试一下。请问试衣间在哪儿？",
+          "explanation": "Super natural! “Sure, I'll try it on. Where is the fitting room?”"
+        },
+        {
+          "text": "我买了二件毛衣。",
+          "explanation": "Use 两件 (not 二件), and you haven't tried it on yet!"
+        },
+        {
+          "text": "这个苹果很甜。",
+          "explanation": "You're at a clothing shop, not a fruit stand!"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l14-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "You're ready to check out and want to pay by card. What do you ask?",
+      "speakerLine": "这件毛衣打折以后一百二十块。",
+      "englishHint": "After the discount, this sweater is 120 yuan.",
+      "options": [
+        {
+          "text": "太便宜了！请问可以刷卡吗？",
+          "explanation": "Perfect! “So cheap! Excuse me, can I pay by card?”"
+        },
+        {
+          "text": "我不想搬家。",
+          "explanation": "That talks about moving apartments."
+        },
+        {
+          "text": "你贵姓？",
+          "explanation": "Ask about payment to finish checking out."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

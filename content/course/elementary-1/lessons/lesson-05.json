@@ -1,0 +1,671 @@
+{
+  "slug": "meet-the-family",
+  "number": 5,
+  "unitNumber": 1,
+  "title": "Meet the family",
+  "chinese": "你家有几口人",
+  "pinyin": "nǐ jiā yǒu jǐ kǒu rén",
+  "subtitle": "Introduce family members, count with 口 and 个, and tell 二 from 两.",
+  "minutes": 18,
+  "color": "coral",
+  "defaultPinyin": true,
+  "goals": [
+    "Know when to use 二 (èr) vs. 两 (liǎng)",
+    "Introduce family members (爸爸, 妈妈, 哥哥, 姐姐, 弟弟, 妹妹) with 和",
+    "Ask about quantities with 几 and 多少, and negate 有 with 没有"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "num-er",
+        "label": "shí èr",
+        "badge": "二 for counting",
+        "chinese": "十二",
+        "pinyin": "shí èr",
+        "meaning": "twelve",
+        "hint": "Use 二 (èr) when counting 1-2-3 or in numbers like 12 and 20."
+      },
+      {
+        "id": "num-liang-kou",
+        "label": "liǎng kǒu",
+        "badge": "两 + measure",
+        "chinese": "两口人",
+        "pinyin": "liǎng kǒu rén",
+        "meaning": "two family members",
+        "hint": "Before a measure word like 口 or 个, use 两 (liǎng), never 二."
+      },
+      {
+        "id": "num-liang-ge",
+        "label": "liǎng ge",
+        "badge": "两 + 个",
+        "chinese": "两个朋友",
+        "pinyin": "liǎng ge péngyou",
+        "meaning": "two friends",
+        "hint": "个 becomes a light neutral tone after 两: liǎng ge."
+      },
+      {
+        "id": "num-duoshao",
+        "label": "duōshao",
+        "badge": "how many",
+        "chinese": "多少",
+        "pinyin": "duōshao",
+        "meaning": "how many / how much",
+        "hint": "Use 几 for small expected numbers (under ~10) and 多少 for larger or open numbers."
+      }
+    ],
+    "tipTitle": "二 vs. 两 in one rule",
+    "tipBody": "Count with 二 (一、二、三、十二), but measure with 两 (两个人, 两口人).",
+    "tipAudioText": "我家有两口人。"
+  },
+  "words": [
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": "n.",
+      "meaning": "family, home",
+      "hint": "我家 = my family / my home.",
+      "example": { "zh": "我家有四口人。", "pinyin": "Wǒ jiā yǒu sì kǒu rén.", "en": "There are four people in my family." }
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "pos": "v.",
+      "meaning": "to have; there is/are",
+      "hint": "Always negate 有 with 没 (没有), never 不有.",
+      "example": { "zh": "我有两个姐姐。", "pinyin": "Wǒ yǒu liǎng ge jiějie.", "en": "I have two older sisters." }
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "pos": "v.",
+      "meaning": "do not have; there is not",
+      "hint": "The only way to negate 有.",
+      "example": { "zh": "我没有弟弟。", "pinyin": "Wǒ méiyǒu dìdi.", "en": "I don't have a younger brother." }
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "pos": "pron.",
+      "meaning": "how many (small number)",
+      "hint": "Always needs a measure word right after it: 几口人, 几个朋友.",
+      "example": { "zh": "你家有几口人？", "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?", "en": "How many people are in your family?" }
+    },
+    {
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "pos": "pron.",
+      "meaning": "how many, how much",
+      "hint": "Used for larger or unknown quantities; measure word is optional.",
+      "example": { "zh": "你们班有多少学生？", "pinyin": "Nǐmen bān yǒu duōshao xuésheng?", "en": "How many students are in your class?" }
+    },
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "pos": "m.",
+      "meaning": "measure word for family members",
+      "hint": "Literally “mouths” in a household.",
+      "example": { "zh": "她家有三口人。", "pinyin": "Tā jiā yǒu sān kǒu rén.", "en": "Her family has three people." }
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè / ge",
+      "pos": "m.",
+      "meaning": "general measure word",
+      "hint": "Works for friends, students, siblings, and everyday nouns.",
+      "example": { "zh": "我有一个哥哥。", "pinyin": "Wǒ yǒu yí ge gēge.", "en": "I have an older brother." }
+    },
+    {
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "pos": "num.",
+      "meaning": "two (before a measure word)",
+      "hint": "Say 两个人, never 二个人.",
+      "example": { "zh": "我有两个中国朋友。", "pinyin": "Wǒ yǒu liǎng ge Zhōngguó péngyou.", "en": "I have two Chinese friends." }
+    },
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "pos": "n.",
+      "meaning": "dad, father",
+      "hint": "Second syllable is neutral.",
+      "example": { "zh": "我爸爸是医生。", "pinyin": "Wǒ bàba shì yīshēng.", "en": "My dad is a doctor." }
+    },
+    {
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "pos": "n.",
+      "meaning": "mom, mother",
+      "hint": "1st tone + neutral tone.",
+      "example": { "zh": "我妈妈是老师。", "pinyin": "Wǒ māma shì lǎoshī.", "en": "My mom is a teacher." }
+    },
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "pos": "n.",
+      "meaning": "older brother",
+      "hint": "Chinese distinguishes older vs. younger siblings.",
+      "example": { "zh": "我哥哥在北京工作。", "pinyin": "Wǒ gēge zài Běijīng gōngzuò.", "en": "My older brother works in Beijing." }
+    },
+    {
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "pos": "n.",
+      "meaning": "older sister",
+      "hint": "3rd tone + neutral tone.",
+      "example": { "zh": "我姐姐是大学生。", "pinyin": "Wǒ jiějie shì dàxuéshēng.", "en": "My older sister is a college student." }
+    },
+    {
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "pos": "n.",
+      "meaning": "younger brother",
+      "hint": "4th tone + neutral tone.",
+      "example": { "zh": "他没有弟弟。", "pinyin": "Tā méiyǒu dìdi.", "en": "He doesn't have a younger brother." }
+    },
+    {
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "pos": "n.",
+      "meaning": "younger sister",
+      "hint": "4th tone + neutral tone.",
+      "example": { "zh": "我有一个妹妹。", "pinyin": "Wǒ yǒu yí ge mèimei.", "en": "I have a younger sister." }
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "pos": "conj.",
+      "meaning": "and (for nouns)",
+      "hint": "Links nouns like 爸爸和妈妈 — never use 和 to connect full sentences.",
+      "example": { "zh": "爸爸、妈妈和我。", "pinyin": "Bàba, māma hé wǒ.", "en": "Dad, mom, and me." }
+    },
+    {
+      "hanzi": "班",
+      "pinyin": "bān",
+      "pos": "n.",
+      "meaning": "class (group of students)",
+      "hint": "你们班 = your class.",
+      "example": { "zh": "我们班有十五个学生。", "pinyin": "Wǒmen bān yǒu shíwǔ ge xuésheng.", "en": "Our class has fifteen students." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g5-measure-words",
+      "title": "Numbers + Measure Words + Nouns",
+      "formula": "[Number] + [Measure Word: 口 / 个] + [Noun]",
+      "summary": "In Chinese, a number almost never attaches directly to a noun. Put a measure word in between: 三口人 (three family members), 两个朋友 (two friends).",
+      "examples": [
+        { "zh": "我家有四口人。", "pinyin": "Wǒ jiā yǒu sì kǒu rén.", "en": "My family has four people." },
+        { "zh": "我有两个哥哥。", "pinyin": "Wǒ yǒu liǎng ge gēge.", "en": "I have two older brothers." }
+      ],
+      "watchOut": "Use 两 (liǎng) before measure words, never 二 (èr): say 两个人, not 二个人."
+    },
+    {
+      "id": "g5-ji-duoshao",
+      "title": "Asking “how many?”: 几 vs. 多少",
+      "formula": "几 + [Measure Word] + [Noun]  vs.  多少 + ([Measure Word]) + [Noun]",
+      "summary": "Use 几 when you expect a small answer (typically 1–10) and always include a measure word. Use 多少 for larger or open-ended counts (a measure word is optional).",
+      "examples": [
+        { "zh": "你家有几口人？", "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?", "en": "How many people are in your family?" },
+        { "zh": "你们班有多少个学生？", "pinyin": "Nǐmen bān yǒu duōshao ge xuésheng?", "en": "How many students are in your class?" }
+      ]
+    },
+    {
+      "id": "g5-meiyou",
+      "title": "Negating 有 with 没有 (méiyǒu)",
+      "formula": "[Subject] + 没有 + [Object]",
+      "summary": "有 is the one verb in Mandarin that is never negated with 不. Always say 没有.",
+      "examples": [
+        { "zh": "我没有哥哥，也没有弟弟。", "pinyin": "Wǒ méiyǒu gēge, yě méiyǒu dìdi.", "en": "I have neither an older brother nor a younger brother." },
+        { "zh": "他没有妹妹。", "pinyin": "Tā méiyǒu mèimei.", "en": "He does not have a younger sister." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Person]家有 [Number] [Measure] [People]",
+    "slots": [
+      {
+        "id": "owner",
+        "label": "Family",
+        "suffix": "家有",
+        "options": [
+          { "zh": "我", "pinyin": "Wǒ", "en": "My family has" },
+          { "zh": "你", "pinyin": "Nǐ", "en": "Your family has" },
+          { "zh": "她", "pinyin": "Tā", "en": "Her family has" }
+        ]
+      },
+      {
+        "id": "count",
+        "label": "Number",
+        "options": [
+          { "zh": "两", "pinyin": "liǎng", "en": "two" },
+          { "zh": "三", "pinyin": "sān", "en": "three" },
+          { "zh": "四", "pinyin": "sì", "en": "four" },
+          { "zh": "五", "pinyin": "wǔ", "en": "five" }
+        ]
+      },
+      {
+        "id": "group",
+        "label": "Group",
+        "options": [
+          { "zh": "口人", "pinyin": "kǒu rén", "en": "family members" },
+          { "zh": "个中国朋友", "pinyin": "ge Zhōngguó péngyou", "en": "Chinese friends" }
+        ]
+      }
+    ],
+    "zhTemplate": "{owner}家有{count}{group}。",
+    "pinyinTemplate": "{owner} jiā yǒu {count} {group}.",
+    "enTemplate": "{owner} {count} {group}.",
+    "noteTitle": "Measure words are the glue",
+    "noteBody": "In Chinese, a number cannot touch a noun directly. Always place a measure word (口, 个) in between."
+  },
+  "dialogue": [
+    {
+      "speaker": "Hao",
+      "chinese": "你家有几口人？",
+      "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+      "english": "How many people are in your family?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我家有四口人：爸爸、妈妈、姐姐和我。",
+      "pinyin": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, jiějie hé wǒ.",
+      "english": "There are four people in my family: dad, mom, older sister, and me.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Hao",
+      "chinese": "你们班有多少个学生？",
+      "pinyin": "Nǐmen bān yǒu duōshao ge xuésheng?",
+      "english": "How many students are in your class?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "有十五个学生。",
+      "pinyin": "Yǒu shíwǔ ge xuésheng.",
+      "english": "There are fifteen students.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Family & class size",
+      "setting": "Showing family photos over tea with your classmate Hao.",
+      "lines": [
+        {
+          "speaker": "Hao",
+          "chinese": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "english": "How many people are in your family?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我家有四口人：爸爸、妈妈、姐姐和我。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, jiějie hé wǒ.",
+          "english": "There are four people in my family: dad, mom, older sister, and me.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "你们班有多少个学生？",
+          "pinyin": "Nǐmen bān yǒu duōshao ge xuésheng?",
+          "english": "How many students are in your class?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "有十五个学生。",
+          "pinyin": "Yǒu shíwǔ ge xuésheng.",
+          "english": "There are fifteen students.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Brothers and sisters",
+      "setting": "Asking about siblings at a welcome dinner.",
+      "lines": [
+        {
+          "speaker": "Lin",
+          "chinese": "你有哥哥或者弟弟吗？",
+          "pinyin": "Nǐ yǒu gēge huòzhě dìdi ma?",
+          "english": "Do you have an older or younger brother?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我没有哥哥，也没有弟弟。我有两个妹妹。",
+          "pinyin": "Wǒ méiyǒu gēge, yě méiyǒu dìdi. Wǒ yǒu liǎng ge mèimei.",
+          "english": "I don't have an older or younger brother. I have two younger sisters.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "你家有五口人，真热闹！",
+          "pinyin": "Nǐ jiā yǒu wǔ kǒu rén, zhēn rènao!",
+          "english": "Your family has five people — so lively!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "对，我们一家人都很喜欢一起吃饭。",
+          "pinyin": "Duì, wǒmen yì jiā rén dōu hěn xǐhuan yìqǐ chīfàn.",
+          "english": "Yes, our whole family loves eating together.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "meaning": "woman, female",
+      "focus": "Balanced base character",
+      "strokeNote": "Start with the angled turn-dot, cross it with the right sweep, then finish with the wide horizontal.",
+      "paths": ["M92 34 L62 108 L138 156", "M132 68 Q112 132 45 166", "M30 82 L170 82"]
+    },
+    {
+      "hanzi": "子",
+      "pinyin": "zǐ",
+      "meaning": "child, son",
+      "focus": "3-stroke character structure",
+      "strokeNote": "Top hook, curved vertical stem with a bottom hook, then a wide horizontal bar.",
+      "paths": ["M58 44 L138 44 L100 76", "M100 76 Q110 124 98 164 L80 150", "M34 106 L166 106"]
+    },
+    {
+      "hanzi": "中",
+      "pinyin": "zhōng",
+      "meaning": "middle, center",
+      "focus": "Box + center vertical axis",
+      "strokeNote": "Write the outer 口 box first, then slice straight down the center.",
+      "paths": ["M46 66 L54 126", "M46 66 L154 66 L146 126", "M54 126 L146 126", "M100 26 L100 174"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l5-ask-family",
+      "prompt": "Ask how many people are in someone's family.",
+      "english": "How many people are in your family?",
+      "tokens": [
+        { "zh": "你家", "pinyin": "nǐ jiā" },
+        { "zh": "有", "pinyin": "yǒu" },
+        { "zh": "几口", "pinyin": "jǐ kǒu" },
+        { "zh": "人？", "pinyin": "rén?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "你家 + 有 + 几 + 口 + 人？ Remember to include the measure word 口."
+    },
+    {
+      "id": "l5-two-friends",
+      "prompt": "Say “I have two Chinese friends.”",
+      "english": "I have two Chinese friends.",
+      "tokens": [
+        { "zh": "我有", "pinyin": "wǒ yǒu" },
+        { "zh": "两个", "pinyin": "liǎng ge" },
+        { "zh": "中国", "pinyin": "Zhōngguó" },
+        { "zh": "朋友。", "pinyin": "péngyou." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use 两 (not 二) before the measure word 个."
+    },
+    {
+      "id": "l5-no-brother",
+      "prompt": "Say “I don't have a younger brother.”",
+      "english": "I don't have a younger brother.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "没有", "pinyin": "méiyǒu" },
+        { "zh": "弟弟。", "pinyin": "dìdi." }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "Always negate 有 with 没有, never 不有."
+    },
+    {
+      "id": "l5-class-count",
+      "prompt": "Ask how many students are in their class.",
+      "english": "How many students are in your class?",
+      "tokens": [
+        { "zh": "你们班", "pinyin": "nǐmen bān" },
+        { "zh": "有", "pinyin": "yǒu" },
+        { "zh": "多少", "pinyin": "duōshao" },
+        { "zh": "学生？", "pinyin": "xuésheng?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use 多少 when asking about larger groups like a whole class."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l5-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Choose the right “two” before the measure word 个.",
+      "sentenceBefore": "我有",
+      "sentenceAfter": "个妹妹。",
+      "englishHint": "I have two younger sisters.",
+      "options": [
+        { "text": "二", "explanation": "二 is for counting (一、二、三), not before a measure word." },
+        { "text": "两", "explanation": "Correct! Always use 两 before 个, 口, or any measure word." },
+        { "text": "几", "explanation": "几 makes it a question (“how many”)." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l5-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Negate 有 to say “I don't have an older brother.”",
+      "sentenceBefore": "我",
+      "sentenceAfter": "哥哥。",
+      "englishHint": "I don't have an older brother.",
+      "options": [
+        { "text": "没有", "explanation": "Spot on! 有 is always negated with 没有." },
+        { "text": "不有", "explanation": "Never say 不有 in Mandarin — always use 没有." },
+        { "text": "不是", "explanation": "不是 means “am not”, not “do not have”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l5-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. How many people are in the speaker's family?",
+      "audioText": "我家有五口人：爸爸、妈妈、两个妹妹和我。",
+      "englishHint": "My family has five people: dad, mom, two younger sisters, and me.",
+      "options": [
+        { "text": "Three people", "explanation": "Listen for the number right before 口人." },
+        { "text": "Four people", "explanation": "Listen again: 五口人." },
+        { "text": "Five people", "explanation": "Correct! 五口人 = five family members." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "l5-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How many students are in the class?",
+      "audioText": "我们班有十五个学生。",
+      "englishHint": "Our class has fifteen students.",
+      "options": [
+        { "text": "12 students", "explanation": "12 is 十二; listen for 十五." },
+        { "text": "15 students", "explanation": "Yes! 十五个学生 = fifteen students." },
+        { "text": "50 students", "explanation": "50 is 五十; here it is 十五 (15)." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l5-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your classmate asks about your family size. Pick the natural reply.",
+      "speakerLine": "你家有几口人？",
+      "englishHint": "How many people are in your family?",
+      "options": [
+        { "text": "我家有三口人：爸爸、妈妈和我。", "explanation": "Perfect! Uses 口人 and lists the family members with 和." },
+        { "text": "我家有二口人。", "explanation": "Remember: use 两口人, never 二口人!" },
+        { "text": "我们班有十个学生。", "explanation": "That answers about your class, not your family." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l5-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "A guest is heading home after visiting your family. What warm farewell do you say?",
+      "speakerLine": "谢谢你们，我先走了！",
+      "englishHint": "Thank you all, I'll head off now!",
+      "options": [
+        { "text": "慢走！再见！", "explanation": "Spot on! 慢走 (“walk slowly / take care”) is the warm host farewell." },
+        { "text": "请进！", "explanation": "请进 is for welcoming someone in, not seeing them off." },
+        { "text": "对不起！", "explanation": "No need to apologize here." }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "没问题！",
+      "pinyin": "Méi wèntí!",
+      "english": "No problem!",
+      "context": "Everyday replies"
+    },
+    {
+      "chinese": "慢走！",
+      "pinyin": "Màn zǒu!",
+      "english": "Take care / Safe travels!",
+      "context": "Saying goodbye to a guest"
+    }
+  ],
+  "steps": [
+    {
+      "id": "er-liang-lab",
+      "title": "二 vs. 两 & counting",
+      "eyebrow": "1 · Number lab",
+      "kind": "phonetics",
+      "intro": "Hear when to use 二 and when to switch to 两 before a measure word."
+    },
+    {
+      "id": "family-pocket",
+      "title": "Pack your word pocket",
+      "eyebrow": "2 · 16 chapter words",
+      "kind": "words",
+      "intro": "Learn all 16 family, sibling, and counting words — then try the Type Pinyin drill."
+    },
+    {
+      "id": "family-grammar",
+      "title": "Measure words, 几 & 没有",
+      "eyebrow": "3 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Master 口 vs. 个, 几 vs. 多少, and why 有 always negates with 没有."
+    },
+    {
+      "id": "family-pattern",
+      "title": "Count your household",
+      "eyebrow": "4 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Swap family owners, numbers, and measure words to hear natural sentences."
+    },
+    {
+      "id": "family-dialogue",
+      "title": "Family & classmates",
+      "eyebrow": "5 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Practice both dialogues — family counts in Text 1 and siblings in Text 2."
+    },
+    {
+      "id": "family-characters",
+      "title": "Woman, child, and center",
+      "eyebrow": "6 · Character lab",
+      "kind": "characters",
+      "intro": "Trace 女, 子 (together they form 好!), and 中."
+    },
+    {
+      "id": "family-builder",
+      "title": "Build family sentences",
+      "eyebrow": "7 · Sentence builder",
+      "kind": "builder",
+      "intro": "Put four household and counting sentences into natural Mandarin word order."
+    },
+    {
+      "id": "family-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "8 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills covering 二 vs. 两, 没有, listening, and dialogues."
+    },
+    {
+      "id": "family-phrases",
+      "title": "No problem & safe travels",
+      "eyebrow": "9 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two friendly expressions you will hear everywhere in China."
+    },
+    {
+      "id": "family-challenge",
+      "title": "Your family mission",
+      "eyebrow": "10 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing 二/两, 口/个, 几/多少, and 没有."
+    }
+  ],
+  "questions": [
+    {
+      "id": "er-vs-liang",
+      "prompt": "Which sentence correctly says “I have two friends”?",
+      "options": [
+        { "text": "我有两个朋友。", "explanation": "Yes! Use 两 before a measure word like 个." },
+        { "text": "我有二个朋友。", "explanation": "Use 二 for counting, not before 个." },
+        { "text": "我有两朋友。", "explanation": "Don't forget the measure word 个 between 两 and 朋友!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "negate-you",
+      "prompt": "How do you say “I don't have an older sister”?",
+      "options": [
+        { "text": "我不有姐姐。", "explanation": "Never negate 有 with 不." },
+        { "text": "我没有姐姐。", "explanation": "Correct! 有 always pairs with 没: 没有." },
+        { "text": "我不是姐姐。", "explanation": "That means “I am not an older sister”." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ji-vs-duoshao",
+      "prompt": "You want to ask how many students are in a big university lecture hall. Which question word fits best?",
+      "options": [
+        { "text": "多少", "explanation": "Spot on! Use 多少 for larger or open-ended counts." },
+        { "text": "几口", "explanation": "几口 is for small family counts." },
+        { "text": "哪", "explanation": "哪 means “which”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "family-mw",
+      "prompt": "Which measure word is traditional for counting people in a family?",
+      "options": [
+        { "text": "口", "explanation": "Yes! 三口人, 四口人." },
+        { "text": "国", "explanation": "国 means country." },
+        { "text": "班", "explanation": "班 means a school class." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "sibling-check",
+      "prompt": "Which word means “younger sister”?",
+      "options": [
+        { "text": "姐姐 (jiějie)", "explanation": "姐姐 is older sister." },
+        { "text": "妹妹 (mèimei)", "explanation": "Correct! 妹妹 is younger sister." },
+        { "text": "弟弟 (dìdi)", "explanation": "弟弟 is younger brother." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "use-he",
+      "prompt": "Which phrase naturally lists “dad, mom, and me”?",
+      "options": [
+        { "text": "爸爸、妈妈和我", "explanation": "Spot on! 和 connects the final noun in a list." },
+        { "text": "爸爸和妈妈和我", "explanation": "Just like English, put 和 once before the last item." },
+        { "text": "爸爸、妈妈吗我", "explanation": "吗 is a question particle, not “and”." }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,967 @@
+{
+  "slug": "a-new-apartment",
+  "number": 13,
+  "unitNumber": 3,
+  "title": "A new apartment",
+  "chinese": "我已经搬家了",
+  "pinyin": "wǒ yǐjīng bānjiā le",
+  "subtitle": "Talk about changes and completed events with 了, distance with 离, and 又.",
+  "minutes": 20,
+  "color": "amber",
+  "defaultPinyin": true,
+  "goals": [
+    "Use sentence-final 了 (1) for completed actions & new situations",
+    "Negate past actions with 没(有) + Verb (and drop 了!)",
+    "Describe distance with A 离 B 很远 / 很近 and use 又"
+  ],
+  "words": [
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "pos": "adv.",
+      "meaning": "already",
+      "hint": "Often pairs with 了 at the end of the sentence.",
+      "example": {
+        "zh": "我已经搬家了。",
+        "pinyin": "Wǒ yǐjīng bānjiā le.",
+        "en": "I have already moved."
+      }
+    },
+    {
+      "hanzi": "搬家",
+      "pinyin": "bānjiā",
+      "pos": "v.",
+      "meaning": "to move house",
+      "hint": "搬 (move/carry) + 家 (home).",
+      "example": {
+        "zh": "他上个月搬家了。",
+        "pinyin": "Tā shàng ge yuè bānjiā le.",
+        "en": "He moved house last month."
+      }
+    },
+    {
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "pos": "n.",
+      "meaning": "apartment, house",
+      "hint": "一套房子 = an apartment/house.",
+      "example": {
+        "zh": "这套房子很安静。",
+        "pinyin": "Zhè tào fángzi hěn ānjìng.",
+        "en": "This apartment is very quiet."
+      }
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "pos": "prep.",
+      "meaning": "away from (distance)",
+      "hint": "A 离 B 很近 = A is very close to B.",
+      "example": {
+        "zh": "我家离学校很近。",
+        "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+        "en": "My home is very close to school."
+      }
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "pos": "adj.",
+      "meaning": "far",
+      "hint": "Opposite of 近 (jìn, near).",
+      "example": {
+        "zh": "机场离这儿很远。",
+        "pinyin": "Jīchǎng lí zhèr hěn yuǎn.",
+        "en": "The airport is far from here."
+      }
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "pos": "adj.",
+      "meaning": "near, close",
+      "hint": "离地铁站很近 = close to the subway station.",
+      "example": {
+        "zh": "超市离我家很近。",
+        "pinyin": "Chāoshì lí wǒ jiā hěn jìn.",
+        "en": "The supermarket is close to my home."
+      }
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "pos": "adj.",
+      "meaning": "convenient",
+      "hint": "买东西很方便 = shopping is very convenient.",
+      "example": {
+        "zh": "这儿交通非常方便。",
+        "pinyin": "Zhèr jiāotōng fēicháng fāngbiàn.",
+        "en": "Transportation here is very convenient."
+      }
+    },
+    {
+      "hanzi": "满意",
+      "pinyin": "mǎnyì",
+      "pos": "adj.",
+      "meaning": "satisfied, pleased",
+      "hint": "我对新房子很满意 = I'm very satisfied with the new place.",
+      "example": {
+        "zh": "我对这个房间很满意。",
+        "pinyin": "Wǒ duì zhège fángjiān hěn mǎnyì.",
+        "en": "I'm very pleased with this room."
+      }
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "pos": "adv.",
+      "meaning": "again (already happened)",
+      "hint": "Use 又 for repeated past/present events (再 is for future).",
+      "example": {
+        "zh": "他昨天没来，今天又没来。",
+        "pinyin": "Tā zuótiān méi lái, jīntiān yòu méi lái.",
+        "en": "He didn't come yesterday, and didn't come again today."
+      }
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "pos": "pron.",
+      "meaning": "how? / why?",
+      "hint": "Before a verb, 怎么 asks “how?” or “why on earth?”",
+      "example": {
+        "zh": "你怎么没去上课？",
+        "pinyin": "Nǐ zěnme méi qù shàngkè?",
+        "en": "Why didn't you go to class?"
+      }
+    },
+    {
+      "hanzi": "收拾",
+      "pinyin": "shōushi",
+      "pos": "v.",
+      "meaning": "to tidy up, to pack",
+      "hint": "收拾房间 = tidy up the room.",
+      "example": {
+        "zh": "我每天都收拾房间。",
+        "pinyin": "Wǒ měitiān dōu shōushi fángjiān.",
+        "en": "I tidy up my room every day."
+      }
+    },
+    {
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "pos": "n.",
+      "meaning": "room",
+      "hint": "我的房间很明亮 = My room is very bright.",
+      "example": {
+        "zh": "这个房间很大。",
+        "pinyin": "Zhège fángjiān hěn dà.",
+        "en": "This room is very big."
+      }
+    },
+    {
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "pos": "n.",
+      "meaning": "subway, metro",
+      "hint": "地 (ground) + 铁 (iron/rail).",
+      "example": {
+        "zh": "新房子离地铁站很近。",
+        "pinyin": "Xīn fángzi lí dìtiězhàn hěn jìn.",
+        "en": "The new apartment is very close to the subway station."
+      }
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "pos": "adj.",
+      "meaning": "quiet, peaceful",
+      "hint": "Great word to describe a neighborhood or room.",
+      "example": {
+        "zh": "这里晚上非常安静。",
+        "pinyin": "Zhèlǐ wǎnshang fēicháng ānjìng.",
+        "en": "It's super quiet here at night."
+      }
+    },
+    {
+      "hanzi": "房租",
+      "pinyin": "fángzū",
+      "pos": "n.",
+      "meaning": "rent",
+      "hint": "房 (housing) + 租 (rent).",
+      "example": {
+        "zh": "这个房子的房租不太贵。",
+        "pinyin": "Zhège fángzi de fángzū bú tài guì.",
+        "en": "The rent for this apartment isn't too expensive."
+      }
+    },
+    {
+      "hanzi": "厨房",
+      "pinyin": "chúfáng",
+      "pos": "n.",
+      "meaning": "kitchen",
+      "hint": "做饭 (cook) happens in the 厨房.",
+      "example": {
+        "zh": "新公寓有一个大厨房。",
+        "pinyin": "Xīn gōngyù yǒu yí ge dà chúfáng.",
+        "en": "The new apartment has a big kitchen."
+      }
+    },
+    {
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "pos": "adv.",
+      "meaning": "just now, just recently",
+      "hint": "我刚搬家 = I just moved.",
+      "example": {
+        "zh": "我上周刚搬进新房间。",
+        "pinyin": "Wǒ shàngzhōu gāng bān jìn xīn fángjiān.",
+        "en": "I just moved into the new room last week."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l13-g1",
+      "title": "Sentence-final 了 (1) & negating with 没",
+      "formula": "Affirmative: S + V + O + 了  |  Negative: S + 没(有) + V + O",
+      "summary": "Sentence-final 了 signals a completed event or new state. To negate it, use 没(有) before the verb and DROP 了.",
+      "examples": [
+        {
+          "zh": "我吃早饭了。",
+          "pinyin": "Wǒ chī zǎofàn le.",
+          "en": "I've eaten breakfast."
+        },
+        {
+          "zh": "我没吃早饭。",
+          "pinyin": "Wǒ méi chī zǎofàn.",
+          "en": "I haven't eaten breakfast."
+        }
+      ],
+      "watchOut": "Never keep 了 in a 没 negative sentence: say 我没去, NOT 我没去了."
+    },
+    {
+      "id": "l13-g2",
+      "title": "Distance with 离 (lí)",
+      "formula": "Place A + 离 + Place B + 很远 / 很近",
+      "summary": "Put both places around 离, then describe the distance with an adjective.",
+      "examples": [
+        {
+          "zh": "我家离学校很近。",
+          "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+          "en": "My home is very close to school."
+        },
+        {
+          "zh": "公园离这儿不远。",
+          "pinyin": "Gōngyuán lí zhèr bù yuǎn.",
+          "en": "The park is not far from here."
+        }
+      ]
+    },
+    {
+      "id": "l13-g3",
+      "title": "Adverb 又 (again — already happened)",
+      "formula": "Subject + 又 + Verb + 了",
+      "summary": "Use 又 when an action repeats in the past or right now (whereas 再 is for future repetition).",
+      "examples": [
+        {
+          "zh": "去年他去了北京，今年又去了。",
+          "pinyin": "Qùnián tā qù le Běijīng, jīnnián yòu qù le.",
+          "en": "He went to Beijing last year, and went again this year."
+        },
+        {
+          "zh": "今天又下雨了。",
+          "pinyin": "Jīntiān yòu xiàyǔ le.",
+          "en": "It's raining again today."
+        }
+      ]
+    },
+    {
+      "id": "l13-g4",
+      "title": "Asking “why / how come?” with 怎么",
+      "formula": "Subject + 怎么 + 没 / 不 + Verb？",
+      "summary": "Used when something surprises you and you want to know why.",
+      "examples": [
+        {
+          "zh": "你怎么还没搬家？",
+          "pinyin": "Nǐ zěnme hái méi bānjiā?",
+          "en": "How come you haven't moved yet?"
+        },
+        {
+          "zh": "他今天怎么没来？",
+          "pinyin": "Tā jīntiān zěnme méi lái?",
+          "en": "Why didn't he come today?"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "我家离 + [Place] + [Distance]，非常 + [Quality]",
+    "slots": [
+      {
+        "id": "place",
+        "label": "Landmark",
+        "options": [
+          {
+            "zh": "学校",
+            "pinyin": "xuéxiào",
+            "en": "school"
+          },
+          {
+            "zh": "地铁站",
+            "pinyin": "dìtiězhàn",
+            "en": "the subway station"
+          },
+          {
+            "zh": "超市",
+            "pinyin": "chāoshì",
+            "en": "the supermarket"
+          }
+        ]
+      },
+      {
+        "id": "dist",
+        "label": "Distance",
+        "options": [
+          {
+            "zh": "很近",
+            "pinyin": "hěn jìn",
+            "en": "very close"
+          },
+          {
+            "zh": "不远",
+            "pinyin": "bù yuǎn",
+            "en": "not far"
+          }
+        ]
+      },
+      {
+        "id": "quality",
+        "label": "Benefit",
+        "options": [
+          {
+            "zh": "方便",
+            "pinyin": "fāngbiàn",
+            "en": "convenient"
+          },
+          {
+            "zh": "安静",
+            "pinyin": "ānjìng",
+            "en": "quiet"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我家离{place}{dist}，非常{quality}。",
+    "pinyinTemplate": "Wǒ jiā lí {place} {dist}, fēicháng {quality}.",
+    "enTemplate": "My home is {dist} to {place}, very {quality}.",
+    "noteTitle": "A 离 B + Distance",
+    "noteBody": "Always put the two locations on either side of 离, followed by 很近, 很远, or 不远."
+  },
+  "dialogue": [
+    {
+      "speaker": "Sam",
+      "chinese": "你已经搬家了吗？",
+      "pinyin": "Nǐ yǐjīng bānjiā le ma?",
+      "english": "Have you already moved?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "搬了！新房子离学校很近，走路十分钟。",
+      "pinyin": "Bān le! Xīn fángzi lí xuéxiào hěn jìn, zǒulù shí fēnzhōng.",
+      "english": "Yes! The new place is close to school—a 10-minute walk.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Sam",
+      "chinese": "房子怎么样？你满意吗？",
+      "pinyin": "Fángzi zěnmeyàng? Nǐ mǎnyì ma?",
+      "english": "How is the apartment? Are you happy with it?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "很满意！旁边有超市，买东西非常方便。",
+      "pinyin": "Hěn mǎnyì! Pángbiān yǒu chāoshì, mǎi dōngxi fēicháng fāngbiàn.",
+      "english": "Very happy! There's a supermarket next door, so shopping is super convenient.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Moving in",
+      "setting": "Catching up with Sam about your new apartment.",
+      "lines": [
+        {
+          "speaker": "Sam",
+          "chinese": "你已经搬家了吗？",
+          "pinyin": "Nǐ yǐjīng bānjiā le ma?",
+          "english": "Have you already moved?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "搬了！新房子离学校很近，走路十分钟。",
+          "pinyin": "Bān le! Xīn fángzi lí xuéxiào hěn jìn, zǒulù shí fēnzhōng.",
+          "english": "Yes! The new place is close to school—a 10-minute walk.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Sam",
+          "chinese": "房子怎么样？你满意吗？",
+          "pinyin": "Fángzi zěnmeyàng? Nǐ mǎnyì ma?",
+          "english": "How is the apartment? Are you happy with it?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "很满意！旁边有超市，买东西非常方便。",
+          "pinyin": "Hěn mǎnyì! Pángbiān yǒu chāoshì, mǎi dōngxi fēicháng fāngbiàn.",
+          "english": "Very happy! There's a supermarket next door, so shopping is super convenient.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2 · Visiting the new place",
+      "setting": "Sam drops by after class.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "欢迎来做客！随便坐！",
+          "pinyin": "Huānyíng lái zuòkè! Suíbiàn zuò!",
+          "english": "Welcome! Make yourself at home!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Sam",
+          "chinese": "房间真干净！你今天又收拾房间了？",
+          "pinyin": "Fángjiān zhēn gānjìng! Nǐ jīntiān yòu shōushi fángjiān le?",
+          "english": "Your room is so clean! Did you tidy up again today?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "对，刚收拾好。喝点儿茶吧！",
+          "pinyin": "Duì, gāng shōushihǎo. Hē diǎnr chá ba!",
+          "english": "Yes, just finished tidying. Have some tea!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "meaning": "home, family",
+      "focus": "Roof radical (宀) + 豕",
+      "strokeNote": "Write the roof (宀) on top first, then 豕 underneath.",
+      "paths": [
+        "M96 24 L106 42",
+        "M42 46 L34 72",
+        "M42 46 L160 46 L148 70",
+        "M54 78 L146 78",
+        "M100 78 Q74 102 44 114",
+        "M88 94 Q122 132 104 174 L84 162",
+        "M96 108 Q72 132 42 146",
+        "M104 128 Q74 152 44 168",
+        "M150 96 L116 122",
+        "M114 118 Q138 148 170 166"
+      ]
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "meaning": "far",
+      "focus": "元 + walking radical (辶) LAST",
+      "strokeNote": "Always write the inner part (元) first, then the walking radical (辶) underneath last.",
+      "paths": [
+        "M78 44 L148 44",
+        "M68 78 L160 78",
+        "M100 78 Q96 118 70 138",
+        "M124 78 L124 124 Q124 136 148 136 L160 136",
+        "M38 42 L52 60",
+        "M28 92 L54 92 L46 132",
+        "M24 156 Q62 138 100 156 Q138 168 176 164"
+      ]
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "meaning": "near, close",
+      "focus": "斤 + walking radical (辶) LAST",
+      "strokeNote": "Write 斤 on the upper right first, then wrap with 辶 last.",
+      "paths": [
+        "M148 34 Q118 46 84 52",
+        "M86 52 Q86 106 72 138",
+        "M86 84 L162 84",
+        "M128 84 L128 144",
+        "M38 42 L52 60",
+        "M28 92 L54 92 L46 132",
+        "M24 156 Q62 138 100 156 Q138 168 176 164"
+      ]
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "meaning": "again",
+      "focus": "2-stroke classic component",
+      "strokeNote": "Horizontal-sweep first, then a steady right-falling stroke.",
+      "paths": [
+        "M46 52 L144 52 Q112 124 38 166",
+        "M58 76 Q104 126 166 166"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l13-b1",
+      "prompt": "Say “I have already moved house.”",
+      "english": "I have already moved house.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "已经",
+          "pinyin": "yǐjīng"
+        },
+        {
+          "zh": "搬家",
+          "pinyin": "bānjiā"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "le."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "已经 + Verb + 了 marks a completed change."
+    },
+    {
+      "id": "l13-b2",
+      "prompt": "Say “My home is very close to school.”",
+      "english": "My home is very close to school.",
+      "tokens": [
+        {
+          "zh": "我家",
+          "pinyin": "wǒ jiā"
+        },
+        {
+          "zh": "离",
+          "pinyin": "lí"
+        },
+        {
+          "zh": "学校",
+          "pinyin": "xuéxiào"
+        },
+        {
+          "zh": "很近。",
+          "pinyin": "hěn jìn."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "A 离 B 很近."
+    },
+    {
+      "id": "l13-b3",
+      "prompt": "Say “I did not eat breakfast.”",
+      "english": "I did not eat breakfast.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "没",
+          "pinyin": "méi"
+        },
+        {
+          "zh": "吃",
+          "pinyin": "chī"
+        },
+        {
+          "zh": "早饭。",
+          "pinyin": "zǎofàn."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Negate past actions with 没 and leave out 了."
+    },
+    {
+      "id": "l13-b4",
+      "prompt": "Ask “Why didn't he come today?”",
+      "english": "Why didn't he come today?",
+      "tokens": [
+        {
+          "zh": "他今天",
+          "pinyin": "tā jīntiān"
+        },
+        {
+          "zh": "怎么",
+          "pinyin": "zěnme"
+        },
+        {
+          "zh": "没来？",
+          "pinyin": "méi lái?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "怎么 + 没来 asks “How come he didn't come?”"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "欢迎来做客！",
+      "pinyin": "Huānyíng lái zuòkè!",
+      "english": "Welcome to visit my place!",
+      "context": "Hosting friends"
+    },
+    {
+      "chinese": "随便坐！",
+      "pinyin": "Suíbiàn zuò!",
+      "english": "Sit wherever you like / Make yourself at home!",
+      "context": "Hosting friends"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l13-words",
+      "title": "Apartment & moving words",
+      "eyebrow": "1 · 17 chapter words",
+      "kind": "words",
+      "intro": "Flip each card to learn moving, distance, and apartment vocabulary."
+    },
+    {
+      "id": "l13-grammar",
+      "title": "了, 离, and 又 grammar guide",
+      "eyebrow": "2 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Learn sentence-final 了, negating with 没, distance 离, and 又."
+    },
+    {
+      "id": "l13-pattern",
+      "title": "Describe your neighborhood",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Say how close your home is to landmarks using 离."
+    },
+    {
+      "id": "l13-dialogue",
+      "title": "Two apartment conversations",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Share moving news and welcome a friend over."
+    },
+    {
+      "id": "l13-characters",
+      "title": "Home, far, near, and again",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Notice the walking radical (辶) written last in 远 and 近."
+    },
+    {
+      "id": "l13-builder",
+      "title": "Assemble moving lines",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Practice 了, 没, 离, and 怎么 word order."
+    },
+    {
+      "id": "l13-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l13-phrases",
+      "title": "Two hosting phrases",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Warm ways to welcome guests into your home."
+    },
+    {
+      "id": "l13-challenge",
+      "title": "Your new-home mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six checks on 了, 没, 离, and 又."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l13-q1",
+      "prompt": "How do you negate “我昨天看电视了” (I watched TV yesterday)?",
+      "options": [
+        {
+          "text": "我昨天没看电视。",
+          "explanation": "Spot on! Use 没 before the verb and drop 了."
+        },
+        {
+          "text": "我昨天没看电视了。",
+          "explanation": "Drop 了 when negating a past action with 没."
+        },
+        {
+          "text": "我昨天不看电视了。",
+          "explanation": "Use 没 (not 不) for something that did not happen in the past."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-q2",
+      "prompt": "How do you say “The supermarket is very close to my home”?",
+      "options": [
+        {
+          "text": "超市离我家很近。",
+          "explanation": "Correct! Place A + 离 + Place B + 很近."
+        },
+        {
+          "text": "超市很近离我家。",
+          "explanation": "Put 很近 after 离我家."
+        },
+        {
+          "text": "超市和我家很近。",
+          "explanation": "Use 离 (not 和) to express distance between two places."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-q3",
+      "prompt": "Yesterday he didn't come, and today he didn't come again. Which word fits?",
+      "options": [
+        {
+          "text": "又 (yòu)",
+          "explanation": "Yes! 又 marks a repetition that already happened."
+        },
+        {
+          "text": "吗 (ma)",
+          "explanation": "吗 is a question particle."
+        },
+        {
+          "text": "离 (lí)",
+          "explanation": "离 expresses distance."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-q4",
+      "prompt": "What does “你怎么没去上课？” mean?",
+      "options": [
+        {
+          "text": "How come you didn't go to class?",
+          "explanation": "Spot on! 怎么 before a verb asks “why / how come?”"
+        },
+        {
+          "text": "When do you go to class?",
+          "explanation": "That would be 你几点去上课？"
+        },
+        {
+          "text": "Where is your classroom?",
+          "explanation": "That would be 教室在哪儿？"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-q5",
+      "prompt": "In 远 (far) and 近 (near), when do you write the walking radical 辶?",
+      "options": [
+        {
+          "text": "Last, after the inner component",
+          "explanation": "Correct! Bottom-left wraps like 辶 are always written last."
+        },
+        {
+          "text": "First, before the inner component",
+          "explanation": "Write 元 / 斤 first, then 辶 last."
+        },
+        {
+          "text": "In the middle",
+          "explanation": "Finish the inner component completely, then add 辶."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-q6",
+      "prompt": "You're very happy with your new room. Which sentence expresses that?",
+      "options": [
+        {
+          "text": "我对这个房间很满意。",
+          "explanation": "Yes! 对…很满意 = very satisfied with…"
+        },
+        {
+          "text": "这个房间很远。",
+          "explanation": "That means “This room is very far.”"
+        },
+        {
+          "text": "我还没搬家。",
+          "explanation": "That means “I haven't moved yet.”"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l13-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Mark the new situation: “I have already moved!”",
+      "sentenceBefore": "我已经搬家",
+      "sentenceAfter": "。",
+      "englishHint": "I have already moved.",
+      "options": [
+        {
+          "text": "了",
+          "explanation": "Correct! 已经…了 marks a completed change of state."
+        },
+        {
+          "text": "吗",
+          "explanation": "吗 turns it into a question, not a statement."
+        },
+        {
+          "text": "吧",
+          "explanation": "吧 makes a suggestion."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Express distance: “The new apartment is very close to the subway.”",
+      "sentenceBefore": "新房子",
+      "sentenceAfter": "地铁站很近。",
+      "englishHint": "The new apartment is very close to the subway station.",
+      "options": [
+        {
+          "text": "离",
+          "explanation": "Spot on! A + 离 + B + 很近 / 很远 measures distance between two places."
+        },
+        {
+          "text": "在",
+          "explanation": "Use 离 (not 在) with 近 (close) and 远 (far)."
+        },
+        {
+          "text": "对",
+          "explanation": "对 does not measure physical distance."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. Why is the speaker happy with the new place?",
+      "audioText": "新房子又安静又方便，离地铁站也很近。",
+      "englishHint": "The new place is both quiet and convenient, and close to the subway too.",
+      "options": [
+        {
+          "text": "It is quiet, convenient, and close to the subway",
+          "explanation": "Correct! 又安静又方便 + 离地铁站也很近."
+        },
+        {
+          "text": "It has a swimming pool",
+          "explanation": "Listen for 安静, 方便, and 地铁站."
+        },
+        {
+          "text": "It is far from campus",
+          "explanation": "They said 很近 (very close), not 远."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How did the speaker move their things?",
+      "audioText": "朋友开车帮我搬家，一个小时就收拾好了。",
+      "englishHint": "My friend drove to help me move, and we finished tidying up in one hour.",
+      "options": [
+        {
+          "text": "By subway alone",
+          "explanation": "Listen for 朋友开车帮我搬家."
+        },
+        {
+          "text": "A friend drove to help",
+          "explanation": "Yes! 朋友开车帮我搬家 = a friend drove to help me move."
+        },
+        {
+          "text": "They haven't moved yet",
+          "explanation": "They already finished packing/tidying up (收拾好了)."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l13-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks why you moved again. Explain with 房租 or 安静!",
+      "speakerLine": "你怎么又搬家了？",
+      "englishHint": "How come you moved again?",
+      "options": [
+        {
+          "text": "以前的地方太吵了，这里很安静，房租也不贵。",
+          "explanation": "Natural! Answers 怎么 (“how come”) with clear reasons."
+        },
+        {
+          "text": "我已经搬家吗？",
+          "explanation": "Answer their question instead of asking if you moved!"
+        },
+        {
+          "text": "谢谢你的茶。",
+          "explanation": "Explain why you moved."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l13-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks if you're satisfied with the new apartment.",
+      "speakerLine": "你对新房子满意吗？",
+      "englishHint": "Are you satisfied with the new apartment?",
+      "options": [
+        {
+          "text": "非常满意！还有个大厨房。",
+          "explanation": "Warm and enthusiastic! “Super satisfied! It even has a big kitchen.”"
+        },
+        {
+          "text": "离学校满意。",
+          "explanation": "离 is for distance, not 满意."
+        },
+        {
+          "text": "我没有满意。",
+          "explanation": "Negate adjectives with 不满意, not 没有."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

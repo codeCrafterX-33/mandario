@@ -18,16 +18,18 @@ Comprehensive Mandarin Chinese & HSK (1–6) exam preparation platform built wit
   - **Performance note**: Particles were intentionally optimized (~10,000 desktop / ~3,500 mobile, 220 dust points, `powerPreference: "low-power"`, CSS dot grain instead of a GPU shader pass) to avoid high GPU/fan load on laptops (e.g., M1 Max). Keep particle/shader cost low if editing.
 - **HSK Exams (`/hsk-exams`, `/hsk-exams/[category]`)**: `components/hsk/HskNovuExperience.tsx` + `components/hsk/hsk-novu.css`, `HskDepthExplorer.tsx`, `HskExamDeckCard.tsx`, `HskLevelCard3D.tsx`, `HskLevelArt.tsx`.
   - Uses `public/videos/mandario-hsk-orbit.mp4` (1080p, 24fps, H.264, `6.50s` trimmed hero video) and `public/images/mandario/` stills.
-- **Vocabulary (`/vocabulary`) & Quizzes (`/quizzes`)**: `components/vocabulary/VocabularyStudio.tsx` + `vocab-deck.css`, plus `app/quizzes/page.tsx`.
+- **Vocabulary (`/vocabulary`), Quizzes (`/quizzes`) & Beginner Course (`/learn`)**: `components/vocabulary/VocabularyStudio.tsx` + `vocab-deck.css`, `app/quizzes/page.tsx`, and `components/learn/` (`BookShelfHero.tsx`, `LessonStudio.tsx`, `CourseRoadmap.tsx`) backed by `lib/chinese-course.ts` and `lib/chinese-course-progress.ts`.
 - **Exam Engine & Attempts (`/exam/[slug]`, `/results/[attemptId]`)**:
   - `components/exam/ExamEngine.tsx`, `AudioPromptPlayer.tsx` (hosted audio with Web Speech API `zh-CN` fallback).
   - Optimistic concurrency (`progressRevision`) and local recovery in `lib/exam-attempt.ts`, `lib/exam-attempt-storage.ts`, `lib/exam-submission.ts`, `lib/exam-finalization.ts`, `lib/exam-scoring.ts`.
 - **Access, Membership & Admin (`/membership`, `/profile`, `/admin`)**:
   - Prisma models: `User`, `CourseMembership`, `StudySession`, `StudyNote`, `ExamCategory`, `Exam`, `Question`, `ExamAttempt`, `VocabularyItem`, `VocabularyProgress`, `PageView`, `AuditLog`, `StripeEvent`, `ExamAccessGrant`.
   - `/membership` includes the interactive 3D volumetric card carousel showcase alongside `Monthly`, `3-Month`, and `6-Month` plans.
-  - Note: Check `README.md` and `lib/learning-access-policy.ts` for current learning-access/grant rules (signed-in learners can take free exams; admins can grant 1/3/6-month full access or individual restricted exams in `/admin/users`; checkout/subscription resumption state is managed via `lib/membership-checkout.ts` and `lib/monthly-subscription.ts`).
+  - Note: Every signed-in learner currently receives full learning access via `canAccessLearningLibrary()` in `lib/course-membership.ts`; checkout and subscription resumption are paused while admin membership/grant controls remain available in `/admin/users` (`lib/learning-access-policy.ts`, `lib/membership-checkout.ts`, `lib/monthly-subscription.ts`).
 
 ## Conventions & Notes
 - Always preserve `isClerkConfigured()` / `isDatabaseConfigured()` graceful fallbacks so local UI preview works even without `.env.local`.
 - Do not commit `.env.local` or live Clerk/Stripe keys.
 - Run `npm run typecheck` and `npm test` after code changes.
+- All user-facing UI copy must be polished, learner-focused, and production-ready (never mention internal tools, TTS/API vendor names like Azure/Kokoro, or development/milestone phrasing).
+- **Post-Milestone Publishing**: After completing every course/content milestone, upload all newly generated audio clips to Cloudinary (`npm run course:publish-audio`) and rewrite the audio manifest to Cloudinary HTTPS URLs, then sync both the updated lessons and audio records to Postgres (`npm run course:publish-db`) before considering the milestone done (while preserving static fallbacks when `isDatabaseConfigured()` is false).

@@ -1,0 +1,1019 @@
+{
+  "slug": "at-the-fruit-market",
+  "number": 6,
+  "unitNumber": 2,
+  "title": "At the fruit market",
+  "chinese": "水果多少钱一斤",
+  "pinyin": "shuǐguǒ duōshao qián yì jīn",
+  "subtitle": "Ask prices, bargain politely, and count Chinese yuan like a local.",
+  "minutes": 20,
+  "color": "blue",
+  "defaultPinyin": true,
+  "goals": [
+    "Apply the 一 (yī) tone-change rule naturally",
+    "Use 想 + verb to express what you want to buy",
+    "Read prices in RMB (块 / 毛 / 分) and numbers above 100"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "yi-base",
+        "label": "dì yī",
+        "badge": "yī (standalone)",
+        "chinese": "第一",
+        "pinyin": "dì yī",
+        "meaning": "first",
+        "hint": "When counting or at the end of a word, 一 stays 1st tone (yī)."
+      },
+      {
+        "id": "yi-rising",
+        "label": "yí kuài",
+        "badge": "yí + 4th tone",
+        "chinese": "一块",
+        "pinyin": "yí kuài",
+        "meaning": "one yuan",
+        "hint": "Before a 4th-tone syllable (块 kuài), 一 rises to 2nd tone (yí)!"
+      },
+      {
+        "id": "yi-falling-1",
+        "label": "yì jīn",
+        "badge": "yì + 1st tone",
+        "chinese": "一斤",
+        "pinyin": "yì jīn",
+        "meaning": "500g (half kg)",
+        "hint": "Before 1st, 2nd, or 3rd tones, 一 drops to 4th tone: yì jīn."
+      },
+      {
+        "id": "yi-falling-3",
+        "label": "yì bǎi",
+        "badge": "yì + 3rd tone",
+        "chinese": "一百",
+        "pinyin": "yì bǎi",
+        "meaning": "one hundred",
+        "hint": "百 (bǎi) is 3rd tone, so 一 becomes 4th tone: yì bǎi."
+      }
+    ],
+    "tipTitle": "The 一 (yī) chameleon rule",
+    "tipBody": "Count with yī. Before a 4th tone, rise to yí (一块 yí kuài, 一个 yí gè). Before 1st/2nd/3rd tones, fall to yì (一斤 yì jīn, 一百 yì bǎi).",
+    "tipAudioText": "一块钱，一斤苹果。"
+  },
+  "words": [
+    {
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "pos": "n.",
+      "meaning": "fruit",
+      "hint": "Literally “water + fruit”.",
+      "example": {
+        "zh": "我想买水果。",
+        "pinyin": "Wǒ xiǎng mǎi shuǐguǒ.",
+        "en": "I want to buy fruit."
+      }
+    },
+    {
+      "hanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "pos": "n.",
+      "meaning": "banana",
+      "hint": "Both syllables are high 1st tone.",
+      "example": {
+        "zh": "香蕉多少钱一斤？",
+        "pinyin": "Xiāngjiāo duōshao qián yì jīn?",
+        "en": "How much are bananas per jin?"
+      }
+    },
+    {
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "pos": "n.",
+      "meaning": "apple",
+      "hint": "Very common market word.",
+      "example": {
+        "zh": "苹果很甜。",
+        "pinyin": "Píngguǒ hěn tián.",
+        "en": "The apples are very sweet."
+      }
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "pos": "aux.",
+      "meaning": "would like to, want to",
+      "hint": "Polite way to state a wish before a verb.",
+      "example": {
+        "zh": "我想买两斤苹果。",
+        "pinyin": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+        "en": "I'd like to buy two jin of apples."
+      }
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "pos": "v.",
+      "meaning": "to buy",
+      "hint": "3rd tone mǎi = buy; 4th tone mài (卖) = sell!",
+      "example": {
+        "zh": "你买什么？",
+        "pinyin": "Nǐ mǎi shénme?",
+        "en": "What are you buying?"
+      }
+    },
+    {
+      "hanzi": "多少钱",
+      "pinyin": "duōshao qián",
+      "pos": "phrase",
+      "meaning": "how much money",
+      "hint": "Put the item right before 多少钱.",
+      "example": {
+        "zh": "这个多少钱？",
+        "pinyin": "Zhège duōshao qián?",
+        "en": "How much is this?"
+      }
+    },
+    {
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "pos": "m.",
+      "meaning": "500 grams (half a kilogram)",
+      "hint": "Standard produce weight unit at Chinese markets.",
+      "example": {
+        "zh": "我要两斤。",
+        "pinyin": "Wǒ yào liǎng jīn.",
+        "en": "I'll take two jin (1 kg)."
+      }
+    },
+    {
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "pos": "m.",
+      "meaning": "yuan (spoken RMB)",
+      "hint": "Written prices use 元 (yuán); spoken prices use 块.",
+      "example": {
+        "zh": "六块五一斤。",
+        "pinyin": "Liù kuài wǔ yì jīn.",
+        "en": "6.50 yuan per jin."
+      }
+    },
+    {
+      "hanzi": "毛",
+      "pinyin": "máo",
+      "pos": "m.",
+      "meaning": "10 cents / 0.1 yuan (spoken)",
+      "hint": "Written equivalent is 角 (jiǎo).",
+      "example": {
+        "zh": "三块五毛。",
+        "pinyin": "Sān kuài wǔ máo.",
+        "en": "3.50 yuan."
+      }
+    },
+    {
+      "hanzi": "一共",
+      "pinyin": "yígòng",
+      "pos": "adv.",
+      "meaning": "altogether, in total",
+      "hint": "Notice 一 rises to yí before 4th-tone gòng.",
+      "example": {
+        "zh": "一共十五块。",
+        "pinyin": "Yígòng shíwǔ kuài.",
+        "en": "15 yuan in total."
+      }
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "pos": "v.",
+      "meaning": "to give change (money)",
+      "hint": "Also means “to look for”.",
+      "example": {
+        "zh": "找您五块。",
+        "pinyin": "Zhǎo nín wǔ kuài.",
+        "en": "Here is 5 yuan change."
+      }
+    },
+    {
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "pos": "num.",
+      "meaning": "hundred",
+      "hint": "Say 两百 (200) in spoken Chinese.",
+      "example": {
+        "zh": "一百零五。",
+        "pinyin": "Yì bǎi líng wǔ.",
+        "en": "105."
+      }
+    },
+    {
+      "hanzi": "葡萄",
+      "pinyin": "pútao",
+      "pos": "n.",
+      "meaning": "grapes",
+      "hint": "Second syllable tao is neutral tone.",
+      "example": {
+        "zh": "这些葡萄很甜。",
+        "pinyin": "Zhèxiē pútao hěn tián.",
+        "en": "These grapes are very sweet."
+      }
+    },
+    {
+      "hanzi": "西瓜",
+      "pinyin": "xīguā",
+      "pos": "n.",
+      "meaning": "watermelon",
+      "hint": "西 (west) + 瓜 (melon).",
+      "example": {
+        "zh": "夏天我最喜欢吃西瓜。",
+        "pinyin": "Xiàtiān wǒ zuì xǐhuan chī xīguā.",
+        "en": "In summer I like eating watermelon most."
+      }
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "pos": "adj.",
+      "meaning": "sweet",
+      "hint": "Great word for praising fruit at a market.",
+      "example": {
+        "zh": "这个苹果真甜！",
+        "pinyin": "Zhège píngguǒ zhēn tián!",
+        "en": "This apple is really sweet!"
+      }
+    },
+    {
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "pos": "adj.",
+      "meaning": "expensive",
+      "hint": "太贵了 = Too expensive! (Classic market bargaining opener.)",
+      "example": {
+        "zh": "太贵了，便宜一点儿吧。",
+        "pinyin": "Tài guì le, piányi yìdiǎnr ba.",
+        "en": "Too expensive — make it a little cheaper."
+      }
+    },
+    {
+      "hanzi": "别的",
+      "pinyin": "biéde",
+      "pos": "pron.",
+      "meaning": "other, else",
+      "hint": "Vendors often ask: 还要别的吗？ (Do you want anything else?)",
+      "example": {
+        "zh": "你还要别的吗？",
+        "pinyin": "Nǐ hái yào biéde ma?",
+        "en": "Do you want anything else?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l6-g1",
+      "title": "Modal verb 想 (xiǎng) — expressing wishes",
+      "formula": "Subject + 想 + Verb + Object",
+      "summary": "Place 想 directly before a verb to say you would like to do something. Negate with 不想.",
+      "examples": [
+        {
+          "zh": "我想买三斤香蕉。",
+          "pinyin": "Wǒ xiǎng mǎi sān jīn xiāngjiāo.",
+          "en": "I would like to buy 3 jin of bananas."
+        },
+        {
+          "zh": "我不想买苹果。",
+          "pinyin": "Wǒ bù xiǎng mǎi píngguǒ.",
+          "en": "I don't want to buy apples."
+        }
+      ],
+      "watchOut": "Avoid saying 我想苹果 alone when you mean buying—include the action verb 买 (我想买苹果)."
+    },
+    {
+      "id": "l6-g2",
+      "title": "Asking unit prices with …多少钱一 + Measure",
+      "formula": "[Item] + 多少钱 + 一 + [Measure Word]？",
+      "summary": "State the item first, then 多少钱, then the unit (一斤, 一个, 一杯).",
+      "examples": [
+        {
+          "zh": "苹果多少钱一斤？",
+          "pinyin": "Píngguǒ duōshao qián yì jīn?",
+          "en": "How much are apples per jin?"
+        },
+        {
+          "zh": "咖啡多少钱一杯？",
+          "pinyin": "Kāfēi duōshao qián yì bēi?",
+          "en": "How much is coffee per cup?"
+        }
+      ]
+    },
+    {
+      "id": "l6-g3",
+      "title": "Spoken RMB prices (块 / 毛 / 分)",
+      "formula": "[Yuan]块 + [Dimes]毛 + (钱)",
+      "summary": "In everyday speech, 块 replaces 元 and 毛 replaces 角. When the final unit is obvious, you can drop it (五块五 = ¥5.50).",
+      "examples": [
+        {
+          "zh": "四块五毛。",
+          "pinyin": "Sì kuài wǔ máo.",
+          "en": "4.50 yuan."
+        },
+        {
+          "zh": "一共二十八块五。",
+          "pinyin": "Yígòng èrshíbā kuài wǔ.",
+          "en": "28.50 yuan in total."
+        }
+      ],
+      "watchOut": "For ¥2.00, always say 两块 (liǎng kuài), not 二块."
+    },
+    {
+      "id": "l6-g4",
+      "title": "Numbers above 100 & reading 零 (zero)",
+      "formula": "[Hundreds]百 + (零) + [Tens]十 + [Ones]",
+      "summary": "When a middle digit is 0 (like 105), read it aloud as 零 (líng): 一百零五.",
+      "examples": [
+        {
+          "zh": "一百二十五",
+          "pinyin": "yì bǎi èrshíwǔ",
+          "en": "125"
+        },
+        {
+          "zh": "三百零八",
+          "pinyin": "sān bǎi líng bā",
+          "en": "308"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "我想买 + [Amount] + [Unit] + [Item]",
+    "slots": [
+      {
+        "id": "amount",
+        "label": "Amount",
+        "options": [
+          {
+            "zh": "一",
+            "pinyin": "yì",
+            "en": "one"
+          },
+          {
+            "zh": "两",
+            "pinyin": "liǎng",
+            "en": "two"
+          },
+          {
+            "zh": "三",
+            "pinyin": "sān",
+            "en": "three"
+          }
+        ]
+      },
+      {
+        "id": "unit",
+        "label": "Unit",
+        "options": [
+          {
+            "zh": "斤",
+            "pinyin": "jīn",
+            "en": "jin of"
+          },
+          {
+            "zh": "个",
+            "pinyin": "ge",
+            "en": ""
+          }
+        ]
+      },
+      {
+        "id": "item",
+        "label": "Fruit",
+        "options": [
+          {
+            "zh": "香蕉",
+            "pinyin": "xiāngjiāo",
+            "en": "bananas"
+          },
+          {
+            "zh": "苹果",
+            "pinyin": "píngguǒ",
+            "en": "apples"
+          },
+          {
+            "zh": "西瓜",
+            "pinyin": "xīguā",
+            "en": "watermelon"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我想买{amount}{unit}{item}。",
+    "pinyinTemplate": "Wǒ xiǎng mǎi {amount} {unit} {item}.",
+    "enTemplate": "I would like to buy {amount} {unit} {item}.",
+    "noteTitle": "Remember 两 before measure words",
+    "noteBody": "Notice how “two jin” is 两斤 (liǎng jīn), never 二斤 in standard Mandarin."
+  },
+  "dialogue": [
+    {
+      "speaker": "Vendor",
+      "chinese": "你好！你想买什么水果？",
+      "pinyin": "Nǐ hǎo! Nǐ xiǎng mǎi shénme shuǐguǒ?",
+      "english": "Hello! What fruit would you like to buy?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "请问，香蕉多少钱一斤？",
+      "pinyin": "Qǐngwèn, xiāngjiāo duōshao qián yì jīn?",
+      "english": "Excuse me, how much are bananas per jin?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Vendor",
+      "chinese": "四块五一斤，很新鲜。",
+      "pinyin": "Sì kuài wǔ yì jīn, hěn xīnxiān.",
+      "english": "4.50 yuan a jin, very fresh."
+    },
+    {
+      "speaker": "You",
+      "chinese": "我买两斤香蕉。",
+      "pinyin": "Wǒ mǎi liǎng jīn xiāngjiāo.",
+      "english": "I'll take two jin of bananas.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Dialogue 1 · Asking prices",
+      "setting": "At a neighborhood fruit stall on a sunny morning.",
+      "lines": [
+        {
+          "speaker": "Vendor",
+          "chinese": "你好！你想买什么水果？",
+          "pinyin": "Nǐ hǎo! Nǐ xiǎng mǎi shénme shuǐguǒ?",
+          "english": "Hello! What fruit would you like to buy?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "请问，香蕉多少钱一斤？",
+          "pinyin": "Qǐngwèn, xiāngjiāo duōshao qián yì jīn?",
+          "english": "Excuse me, how much are bananas per jin?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Vendor",
+          "chinese": "四块五一斤，很新鲜。",
+          "pinyin": "Sì kuài wǔ yì jīn, hěn xīnxiān.",
+          "english": "4.50 yuan a jin, very fresh."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我买两斤香蕉。",
+          "pinyin": "Wǒ mǎi liǎng jīn xiāngjiāo.",
+          "english": "I'll take two jin of bananas.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2 · Paying & change",
+      "setting": "Adding apples and settling the total.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "苹果呢？多少钱一斤？",
+          "pinyin": "Píngguǒ ne? Duōshao qián yì jīn?",
+          "english": "And the apples? How much per jin?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Vendor",
+          "chinese": "六块一斤。你要几斤？",
+          "pinyin": "Liù kuài yì jīn. Nǐ yào jǐ jīn?",
+          "english": "6 yuan a jin. How many jin would you like?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "一斤吧。一共多少钱？",
+          "pinyin": "Yì jīn ba. Yígòng duōshao qián?",
+          "english": "One jin, please. How much altogether?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Vendor",
+          "chinese": "一共十五块。给你，找您五块。",
+          "pinyin": "Yígòng shíwǔ kuài. Gěi nǐ, zhǎo nín wǔ kuài.",
+          "english": "15 yuan in total. Here you go—5 yuan change."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "meaning": "to buy",
+      "focus": "Top hook + 大-like base",
+      "strokeNote": "Draw the top horizontal hook first, then the two inner dots, then the wide horizontal and two legs.",
+      "paths": [
+        "M46 42 L152 42 L134 72",
+        "M74 62 L92 78",
+        "M68 88 L88 104",
+        "M32 114 L168 114",
+        "M102 68 Q94 134 40 168",
+        "M106 122 Q132 146 164 166"
+      ]
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "meaning": "many, much",
+      "focus": "Stacked top-bottom structure",
+      "strokeNote": "Write the top 夕 completely first, then stack the second 夕 slightly larger underneath.",
+      "paths": [
+        "M96 26 Q78 54 50 74",
+        "M92 38 L140 38 Q112 78 58 102",
+        "M84 56 L102 72",
+        "M104 92 Q82 124 44 148",
+        "M100 104 L152 104 Q118 148 54 176",
+        "M90 124 L112 142"
+      ]
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "meaning": "few, little",
+      "focus": "Center vertical + sweeping slash",
+      "strokeNote": "Center vertical first, left dot, right dot, then one long diagonal sweep from upper right to lower left.",
+      "paths": [
+        "M100 28 L100 112",
+        "M58 68 Q50 92 38 108",
+        "M138 66 L160 98",
+        "M148 92 Q108 142 36 174"
+      ]
+    },
+    {
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "meaning": "yuan (RMB currency)",
+      "focus": "Top 二 + bottom 儿",
+      "strokeNote": "Short top bar, wider second bar, left sweep, then right curve-hook.",
+      "paths": [
+        "M56 44 L144 44",
+        "M34 86 L166 86",
+        "M80 86 Q74 138 38 168",
+        "M114 86 L114 146 Q114 166 146 166 L164 166 L164 142"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l6-b1",
+      "prompt": "Ask how much apples cost per jin.",
+      "english": "How much are apples per jin?",
+      "tokens": [
+        {
+          "zh": "苹果",
+          "pinyin": "píngguǒ"
+        },
+        {
+          "zh": "多少钱",
+          "pinyin": "duōshao qián"
+        },
+        {
+          "zh": "一斤？",
+          "pinyin": "yì jīn?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Item (苹果) + 多少钱 + unit (一斤)？"
+    },
+    {
+      "id": "l6-b2",
+      "prompt": "Say “I would like to buy two jin of bananas.”",
+      "english": "I would like to buy two jin of bananas.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "想买",
+          "pinyin": "xiǎng mǎi"
+        },
+        {
+          "zh": "两斤",
+          "pinyin": "liǎng jīn"
+        },
+        {
+          "zh": "香蕉。",
+          "pinyin": "xiāngjiāo."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Subject + 想买 + 两斤 + 香蕉."
+    },
+    {
+      "id": "l6-b3",
+      "prompt": "Ask “How much is it altogether?”",
+      "english": "How much is it altogether?",
+      "tokens": [
+        {
+          "zh": "一共",
+          "pinyin": "yígòng"
+        },
+        {
+          "zh": "多少",
+          "pinyin": "duōshao"
+        },
+        {
+          "zh": "钱？",
+          "pinyin": "qián?"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "一共 (altogether) comes right before 多少钱."
+    },
+    {
+      "id": "l6-b4",
+      "prompt": "Say “Here is 5 yuan change for you.”",
+      "english": "Here is 5 yuan change for you.",
+      "tokens": [
+        {
+          "zh": "找",
+          "pinyin": "zhǎo"
+        },
+        {
+          "zh": "您",
+          "pinyin": "nín"
+        },
+        {
+          "zh": "五块",
+          "pinyin": "wǔ kuài"
+        },
+        {
+          "zh": "钱。",
+          "pinyin": "qián."
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "找 + person + amount is the standard way to hand back change."
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "太贵了，便宜一点儿吧！",
+      "pinyin": "Tài guì le, piányi yìdiǎnr ba!",
+      "english": "That's too expensive—how about a little cheaper?",
+      "context": "Friendly market bargaining"
+    },
+    {
+      "chinese": "给你钱。",
+      "pinyin": "Gěi nǐ qián.",
+      "english": "Here is the money.",
+      "context": "Paying at the counter"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l6-yi-sandhi",
+      "title": "The 一 tone shifts",
+      "eyebrow": "1 · Sound playground",
+      "kind": "phonetics",
+      "intro": "Hear how 一 shifts between yī, yí, and yì depending on the tone that follows."
+    },
+    {
+      "id": "l6-words",
+      "title": "Market vocabulary",
+      "eyebrow": "2 · 17 chapter words",
+      "kind": "words",
+      "intro": "Tap cards to reveal meanings, hints, and real market example sentences."
+    },
+    {
+      "id": "l6-grammar",
+      "title": "Shopping grammar guide",
+      "eyebrow": "3 · Comprehensive notes",
+      "kind": "grammar",
+      "intro": "Four essential language points: 想, unit prices, spoken RMB, and numbers over 100."
+    },
+    {
+      "id": "l6-pattern",
+      "title": "Build a fruit order",
+      "eyebrow": "4 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Combine 想买 with quantities, units, and fruit names."
+    },
+    {
+      "id": "l6-dialogue",
+      "title": "Two market conversations",
+      "eyebrow": "5 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Switch between Dialogue 1 (asking prices) and Dialogue 2 (paying & getting change)."
+    },
+    {
+      "id": "l6-characters",
+      "title": "Buy, many, few, yuan",
+      "eyebrow": "6 · Character lab",
+      "kind": "characters",
+      "intro": "Watch stroke order and trace four high-frequency shopping characters."
+    },
+    {
+      "id": "l6-builder",
+      "title": "Assemble shopping lines",
+      "eyebrow": "7 · Sentence builder",
+      "kind": "builder",
+      "intro": "Put four everyday market sentences into natural Mandarin order."
+    },
+    {
+      "id": "l6-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "8 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills: fill-in-the-blank, neural Mandarin listening checks, and mini-exchanges."
+    },
+    {
+      "id": "l6-phrases",
+      "title": "Two market lifelines",
+      "eyebrow": "9 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Polite bargaining and paying smoothly at the stall."
+    },
+    {
+      "id": "l6-challenge",
+      "title": "Your market mission",
+      "eyebrow": "10 · Put it together",
+      "kind": "challenge",
+      "intro": "Six real-world shopping situations to test prices, tones, and totals."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l6-q1",
+      "prompt": "How is 一 pronounced in 一块 (one yuan)?",
+      "options": [
+        {
+          "text": "yí kuài (2nd tone)",
+          "explanation": "Yes! Before 4th-tone kuài, 一 rises to 2nd tone (yí)."
+        },
+        {
+          "text": "yì kuài (4th tone)",
+          "explanation": "一 only falls to yì before 1st, 2nd, or 3rd tones."
+        },
+        {
+          "text": "yī kuài (1st tone)",
+          "explanation": "一 stays 1st tone when counting alone, not before 块."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l6-q2",
+      "prompt": "How much weight is 两斤 (liǎng jīn)?",
+      "options": [
+        {
+          "text": "500 grams",
+          "explanation": "500 grams is 一斤 (1 jin)."
+        },
+        {
+          "text": "1 kilogram",
+          "explanation": "Correct! 1 jin = 500 g, so 2 jin = 1 kg."
+        },
+        {
+          "text": "2 kilograms",
+          "explanation": "2 kilograms would be 四斤 (4 jin)."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l6-q3",
+      "prompt": "How do you say ¥105 in Mandarin?",
+      "options": [
+        {
+          "text": "一百五块",
+          "explanation": "一百五 is shorthand for 150, not 105!"
+        },
+        {
+          "text": "一百零五块",
+          "explanation": "Spot on! Read the middle zero as 零 (líng)."
+        },
+        {
+          "text": "一零五块",
+          "explanation": "For money totals, include 百: 一百零五块."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l6-q4",
+      "prompt": "The vendor says “四块五一斤.” You buy 2 jin. How much is the total?",
+      "options": [
+        {
+          "text": "八块 (¥8)",
+          "explanation": "4.50 × 2 is 9 yuan, not 8."
+        },
+        {
+          "text": "九块 (¥9)",
+          "explanation": "Exactly! ¥4.50 × 2 = ¥9 (九块)."
+        },
+        {
+          "text": "四块五 (¥4.50)",
+          "explanation": "That is the price for only 1 jin."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "l6-q5",
+      "prompt": "Which sentence naturally asks “How much are bananas per jin?”",
+      "options": [
+        {
+          "text": "香蕉多少钱一斤？",
+          "explanation": "Yes! Item + 多少钱 + 一斤."
+        },
+        {
+          "text": "多少钱香蕉一斤？",
+          "explanation": "Put the item (香蕉) at the start before 多少钱."
+        },
+        {
+          "text": "香蕉几块二斤？",
+          "explanation": "Use 多少钱一斤 to ask the unit price."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l6-q6",
+      "prompt": "You hand over ¥20 for a ¥15 purchase. What does the vendor say when returning ¥5?",
+      "options": [
+        {
+          "text": "找您五块。",
+          "explanation": "Correct! 找您五块 means “Here is 5 yuan change.”"
+        },
+        {
+          "text": "一共五块。",
+          "explanation": "一共五块 means the total is ¥5."
+        },
+        {
+          "text": "我想买五块。",
+          "explanation": "That means “I want to buy 5 yuan.”"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l6-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask how much apples cost per jin (500g).",
+      "sentenceBefore": "苹果",
+      "sentenceAfter": "一斤？",
+      "englishHint": "How much are apples per jin?",
+      "options": [
+        {
+          "text": "多少钱",
+          "explanation": "Correct! 多少钱一斤？ is the standard market price question."
+        },
+        {
+          "text": "几口",
+          "explanation": "几口 is for counting family members, not prices."
+        },
+        {
+          "text": "哪国",
+          "explanation": "哪国 asks “which country”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l6-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Complete the checkout line: “Altogether it is 18 yuan.”",
+      "sentenceBefore": "",
+      "sentenceAfter": "十八块钱。",
+      "englishHint": "Altogether 18 yuan.",
+      "options": [
+        {
+          "text": "一共",
+          "explanation": "Spot on! 一共 means “altogether / in total”."
+        },
+        {
+          "text": "别的",
+          "explanation": "别的 means “other / else”."
+        },
+        {
+          "text": "旁边",
+          "explanation": "旁边 means “next to”."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l6-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the vendor. How much are the bananas per jin?",
+      "audioText": "香蕉四块五毛一斤，很甜！",
+      "englishHint": "Bananas are 4.50 yuan per jin, very sweet!",
+      "options": [
+        {
+          "text": "4.50 yuan",
+          "explanation": "Correct! 四块五毛 = 4 yuan 5 jiao (4.50 RMB)."
+        },
+        {
+          "text": "5.40 yuan",
+          "explanation": "Listen carefully to the order: 四块五毛."
+        },
+        {
+          "text": "45 yuan",
+          "explanation": "四块五毛 is 4.50, not 45."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l6-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How much change does the vendor give back?",
+      "audioText": "一共十六块，给您二十，找您四块。",
+      "englishHint": "Total is 16 yuan; here is 20, so 4 yuan change.",
+      "options": [
+        {
+          "text": "16 yuan",
+          "explanation": "16 yuan is the total (一共十六块)."
+        },
+        {
+          "text": "20 yuan",
+          "explanation": "20 yuan is the bill handed over."
+        },
+        {
+          "text": "4 yuan",
+          "explanation": "Yes! 找您四块 = here is 4 yuan change."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "l6-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "The fruit vendor asks if you want anything else. You're all set — pick the polite reply.",
+      "speakerLine": "你还要别的水果吗？",
+      "englishHint": "Do you want any other fruit?",
+      "options": [
+        {
+          "text": "不要了，谢谢。一共多少钱？",
+          "explanation": "Natural! “No more, thanks. How much altogether?”"
+        },
+        {
+          "text": "我是中国人。",
+          "explanation": "That gives your nationality instead of finishing the purchase."
+        },
+        {
+          "text": "太甜了，再见！",
+          "explanation": "Ask for the total before walking away!"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l6-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "You want to buy two jin of apples. How do you tell the vendor?",
+      "speakerLine": "你好！你想买什么水果？",
+      "englishHint": "Hello! What fruit would you like to buy?",
+      "options": [
+        {
+          "text": "我想买两斤苹果。",
+          "explanation": "Perfect! Uses 想买 + 两斤 (not 二斤) + 苹果."
+        },
+        {
+          "text": "我想买二斤苹果。",
+          "explanation": "Use 两 before the measure word 斤: 两斤苹果."
+        },
+        {
+          "text": "找你两块钱。",
+          "explanation": "找钱 is what the vendor says when giving change."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "trackId": "hsk-1",
+  "slug": "hsk1-around-the-neighborhood",
+  "number": 6,
+  "unitNumber": 2,
+  "title": "Around the neighborhood",
+  "chinese": "这儿有商店吗",
+  "pinyin": "zhèr yǒu shāngdiàn ma",
+  "subtitle": "Ask where places and people are with 在/哪儿, and describe locations with 上, 下, 里, and 前面.",
+  "minutes": 20,
+  "color": "jade",
+  "defaultPinyin": true,
+  "goals": [
+    "Locate people and places with 在 + location and ask where with 哪儿",
+    "Describe what exists nearby using [Location] + 有 + [Object]",
+    "Place position words (上, 下, 里, 前面) after the noun (桌子上, 学校前面)"
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "id": "hsk1-l6-zher-nar",
+        "label": "这儿 vs. 那儿",
+        "badge": "Erhua (-r)",
+        "chinese": "这儿 / 那儿",
+        "pinyin": "zhèr / nàr",
+        "meaning": "here / there",
+        "hint": "Curl your tongue smoothly into -r at the end of the 4th-tone vowel: zhèr (here), nàr (there)."
+      },
+      {
+        "id": "hsk1-l6-nar-3",
+        "label": "3rd-tone 哪儿",
+        "badge": "Tone changes meaning",
+        "chinese": "哪儿",
+        "pinyin": "nǎr",
+        "meaning": "where",
+        "hint": "Low dipping 3rd-tone nǎr asks “where?”; falling 4th-tone nàr means “there”."
+      },
+      {
+        "id": "hsk1-l6-zai-zhe",
+        "label": "z vs. zh",
+        "badge": "Flat vs. curled",
+        "chinese": "在 / 这",
+        "pinyin": "zài / zhè",
+        "meaning": "at, in / this",
+        "hint": "在 (zài) keeps the tongue flat behind teeth; 这 (zhè) curls the tongue back."
+      },
+      {
+        "id": "hsk1-l6-qianmian",
+        "label": "Front / inside",
+        "badge": "Position noun",
+        "chinese": "前面",
+        "pinyin": "qiánmian",
+        "meaning": "in front",
+        "hint": "前 (qián) rises cleanly with a puff of air; 面 (mian) relaxes to neutral tone."
+      }
+    ],
+    "tipTitle": "One tone separates “where” from “there”",
+    "tipBody": "哪儿 (nǎr, 3rd tone) asks “where?”, while 那儿 (nàr, 4th tone) means “there”. Listen for the low dip vs. sharp drop.",
+    "tipAudioText": "商店在哪儿？在学校前面。"
+  },
+  "words": [
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": "v./prep.",
+      "meaning": "to be at / in / on",
+      "hint": "Subject + 在 + Place: 我在学校.",
+      "example": { "zh": "林安在学校。", "pinyin": "Lín Ān zài xuéxiào.", "en": "Lin An is at school." }
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "pos": "pron.",
+      "meaning": "where",
+      "hint": "3rd tone + erhua: 在哪儿？",
+      "example": { "zh": "你在哪儿？", "pinyin": "Nǐ zài nǎr?", "en": "Where are you?" }
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "pos": "pron.",
+      "meaning": "here",
+      "hint": "4th tone: 这儿有水.",
+      "example": { "zh": "这儿有商店吗？", "pinyin": "Zhèr yǒu shāngdiàn ma?", "en": "Is there a shop here?" }
+    },
+    {
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "pos": "pron.",
+      "meaning": "there",
+      "hint": "4th tone: 在那儿 (over there).",
+      "example": { "zh": "茶杯在那儿。", "pinyin": "Chábēi zài nàr.", "en": "The teacup is over there." }
+    },
+    {
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "pos": "n.",
+      "meaning": "shop, store",
+      "hint": "1st + 4th tone.",
+      "example": { "zh": "商店在医院前面。", "pinyin": "Shāngdiàn zài yīyuàn qiánmian.", "en": "The shop is in front of the hospital." }
+    },
+    {
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "pos": "n.",
+      "meaning": "school",
+      "hint": "2nd + 4th tone.",
+      "example": { "zh": "我去学校。", "pinyin": "Wǒ qù xuéxiào.", "en": "I am going to school." }
+    },
+    {
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "pos": "n.",
+      "meaning": "hospital",
+      "hint": "1st + 4th tone.",
+      "example": { "zh": "我爸爸在医院工作。", "pinyin": "Wǒ bàba zài yīyuàn gōngzuò.", "en": "My dad works at the hospital." }
+    },
+    {
+      "hanzi": "饭馆",
+      "pinyin": "fànguǎn",
+      "pos": "n.",
+      "meaning": "restaurant",
+      "hint": "4th + 3rd tone: 饭 (meal) + 馆 (hall).",
+      "example": { "zh": "饭馆里有很多人。", "pinyin": "Fànguǎn lǐ yǒu hěn duō rén.", "en": "There are many people inside the restaurant." }
+    },
+    {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "acceptedPinyin": ["zhuōzǐ"],
+      "pos": "n.",
+      "meaning": "table, desk",
+      "hint": "1st + neutral tone.",
+      "example": { "zh": "桌子上有一本书。", "pinyin": "Zhuōzi shàng yǒu yì běn shū.", "en": "There is a book on the table." }
+    },
+    {
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "acceptedPinyin": ["yǐzǐ"],
+      "pos": "n.",
+      "meaning": "chair",
+      "hint": "3rd + neutral tone.",
+      "example": { "zh": "小猫在椅子下。", "pinyin": "Xiǎo māo zài yǐzi xià.", "en": "The little cat is under the chair." }
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "pos": "n.",
+      "meaning": "book",
+      "hint": "1st tone with curled sh-: shū.",
+      "example": { "zh": "我的书在桌子上。", "pinyin": "Wǒ de shū zài zhuōzi shàng.", "en": "My book is on the table." }
+    },
+    {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "pos": "n.",
+      "meaning": "computer",
+      "hint": "4th + 3rd tone.",
+      "example": { "zh": "桌子上有一台电脑。", "pinyin": "Zhuōzi shàng yǒu yì tái diànnǎo.", "en": "There is a computer on the table." }
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "acceptedPinyin": ["shang"],
+      "pos": "n.",
+      "meaning": "on, above, top",
+      "hint": "Placed after the noun: 桌子上 = on the table.",
+      "example": { "zh": "茶在桌子上。", "pinyin": "Chá zài zhuōzi shàng.", "en": "The tea is on the table." }
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "acceptedPinyin": ["xia"],
+      "pos": "n.",
+      "meaning": "under, below",
+      "hint": "Placed after the noun: 椅子下 = under the chair.",
+      "example": { "zh": "猫在椅子下。", "pinyin": "Māo zài yǐzi xià.", "en": "The cat is under the chair." }
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "acceptedPinyin": ["li"],
+      "pos": "n.",
+      "meaning": "inside, in",
+      "hint": "Placed after the noun: 商店里 = inside the shop.",
+      "example": { "zh": "他在医院里。", "pinyin": "Tā zài yīyuàn lǐ.", "en": "He is inside the hospital." }
+    },
+    {
+      "hanzi": "前面",
+      "pinyin": "qiánmian",
+      "acceptedPinyin": ["qiánmiàn"],
+      "pos": "n.",
+      "meaning": "in front, ahead",
+      "hint": "Placed after the noun: 学校前面 = in front of the school.",
+      "example": { "zh": "饭馆在学校前面。", "pinyin": "Fànguǎn zài xuéxiào qiánmian.", "en": "The restaurant is in front of the school." }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk1-l6-g1",
+      "title": "Locating people & things with 在",
+      "formula": "Subject + 在 + [Place]",
+      "summary": "Use [Subject] + 在 + [Place] to say where someone or something is. Ask with 在哪儿？",
+      "examples": [
+        { "zh": "你的电脑在哪儿？", "pinyin": "Nǐ de diànnǎo zài nǎr?", "en": "Where is your computer?" },
+        { "zh": "在桌子上。", "pinyin": "Zài zhuōzi shàng.", "en": "It is on the table." }
+      ]
+    },
+    {
+      "id": "hsk1-l6-g2",
+      "title": "Existence: [Place] + 有 + [Object]",
+      "formula": "[Place] + 有 + [Object]",
+      "summary": "To say what is in a spot, put the place first: 这儿有商店吗？ / 饭馆里有很多人。",
+      "examples": [
+        { "zh": "这儿有饭馆吗？", "pinyin": "Zhèr yǒu fànguǎn ma?", "en": "Is there a restaurant around here?" },
+        { "zh": "学校前面有一个商店。", "pinyin": "Xuéxiào qiánmian yǒu yí gè shāngdiàn.", "en": "There is a shop in front of the school." }
+      ]
+    },
+    {
+      "id": "hsk1-l6-g3",
+      "title": "Position words follow the noun",
+      "formula": "[Noun] + [上 / 下 / 里 / 前面]",
+      "summary": "Unlike English (“on the table”), Mandarin puts 上, 下, 里, and 前面 after the noun: 桌子上, 椅子下, 医院里.",
+      "examples": [
+        { "zh": "书在桌子上。", "pinyin": "Shū zài zhuōzi shàng.", "en": "The book is on the table." },
+        { "zh": "小猫在椅子下。", "pinyin": "Xiǎo māo zài yǐzi xià.", "en": "The little cat is under the chair." }
+      ],
+      "watchOut": "Say 桌子上, never *上桌子."
+    }
+  ],
+  "pattern": {
+    "formula": "{item}在{place}{position}。",
+    "slots": [
+      {
+        "id": "item",
+        "label": "Object",
+        "options": [
+          { "zh": "书", "pinyin": "Shū", "en": "The book" },
+          { "zh": "电脑", "pinyin": "Diànnǎo", "en": "The computer" },
+          { "zh": "小猫", "pinyin": "Xiǎo māo", "en": "The little cat" }
+        ]
+      },
+      {
+        "id": "place",
+        "label": "Place",
+        "options": [
+          { "zh": "桌子", "pinyin": "zhuōzi", "en": "the table" },
+          { "zh": "椅子", "pinyin": "yǐzi", "en": "the chair" },
+          { "zh": "学校", "pinyin": "xuéxiào", "en": "the school" }
+        ]
+      },
+      {
+        "id": "position",
+        "label": "Position",
+        "options": [
+          { "zh": "上", "pinyin": "shàng", "en": "on" },
+          { "zh": "下", "pinyin": "xià", "en": "under" },
+          { "zh": "前面", "pinyin": "qiánmian", "en": "in front of" }
+        ]
+      }
+    ],
+    "zhTemplate": "{item}在{place}{position}。",
+    "pinyinTemplate": "{item} zài {place} {position}.",
+    "enTemplate": "{item} is {position} {place}.",
+    "noteTitle": "Position word goes last",
+    "noteBody": "Attach 上 (on), 下 (under), 里 (inside), or 前面 (in front of) right after the landmark noun."
+  },
+  "dialogue": [
+    { "speaker": "林安", "chinese": "请问，这儿有商店吗？", "pinyin": "Qǐngwèn, zhèr yǒu shāngdiàn ma?", "english": "Excuse me, is there a shop near here?" },
+    { "speaker": "高明", "chinese": "有！商店在学校前面。", "pinyin": "Yǒu! Shāngdiàn zài xuéxiào qiánmian.", "english": "Yes! The shop is in front of the school." }
+  ],
+  "texts": [
+    {
+      "title": "Scene 1 · Asking for a shop",
+      "setting": "Walking near the campus",
+      "lines": [
+        { "speaker": "林安", "chinese": "请问，这儿有商店吗？", "pinyin": "Qǐngwèn, zhèr yǒu shāngdiàn ma?", "english": "Excuse me, is there a shop near here?" },
+        { "speaker": "高明", "chinese": "有！商店在学校前面。", "pinyin": "Yǒu! Shāngdiàn zài xuéxiào qiánmian.", "english": "Yes! The shop is in front of the school." },
+        { "speaker": "林安", "chinese": "医院也在那儿吗？", "pinyin": "Yīyuàn yě zài nàr ma?", "english": "Is the hospital over there too?" },
+        { "speaker": "高明", "chinese": "不在，医院在饭馆那儿。", "pinyin": "Bú zài, yīyuàn zài fànguǎn nàr.", "english": "No, the hospital is over by the restaurant." }
+      ]
+    },
+    {
+      "title": "Scene 2 · Looking for a book & cat",
+      "setting": "In the study room",
+      "lines": [
+        { "speaker": "高明", "chinese": "林安，我的书在哪儿？", "pinyin": "Lín Ān, wǒ de shū zài nǎr?", "english": "Lin An, where is my book?" },
+        { "speaker": "林安", "chinese": "你的书和电脑都在桌子上。", "pinyin": "Nǐ de shū hé diànnǎo dōu zài zhuōzi shàng.", "english": "Both your book and computer are on the table." },
+        { "speaker": "高明", "chinese": "小猫呢？", "pinyin": "Xiǎo māo ne?", "english": "What about the little cat?" },
+        { "speaker": "林安", "chinese": "小猫在椅子下！", "pinyin": "Xiǎo māo zài yǐzi xià!", "english": "The little cat is under the chair!" }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "on, up",
+      "focus": "Vertical stem, short side bar, wide base",
+      "strokeNote": "Center vertical down, short right bar, then long bottom base.",
+      "paths": [
+        "M96 32 L96 160",
+        "M96 88 L152 88",
+        "M32 160 L168 160"
+      ]
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "meaning": "under, down",
+      "focus": "Top bar, vertical stem, right dot",
+      "strokeNote": "Top horizontal, center vertical down, then right dot.",
+      "paths": [
+        "M32 40 L168 40",
+        "M96 40 L96 172",
+        "M96 88 L148 116"
+      ]
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "meaning": "inside",
+      "focus": "Draw 日 first, then spine and bottom bars",
+      "strokeNote": "Draw 日 (outer box + middle bar + base) first, then center vertical through to the bottom bars.",
+      "paths": [
+        "M52 36 L52 104",
+        "M52 36 L148 36 L148 104",
+        "M52 70 L148 70",
+        "M52 104 L148 104",
+        "M100 36 L100 168",
+        "M56 136 L144 136",
+        "M32 168 L168 168"
+      ]
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "meaning": "book",
+      "focus": "Two bends, vertical spine, and top-right dot",
+      "strokeNote": "Top-right hook, wide bend with bottom hook, vertical spine, and top-right dot.",
+      "paths": [
+        "M56 48 L132 48 L120 88",
+        "M36 88 L160 88 L148 156 L128 144",
+        "M96 28 L96 176",
+        "M136 36 L156 56"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk1-l6-b1",
+      "prompt": "Ask where your friend's book is.",
+      "english": "Where is your book?",
+      "tokens": [
+        { "zh": "你的", "pinyin": "nǐ de" },
+        { "zh": "书", "pinyin": "shū" },
+        { "zh": "在", "pinyin": "zài" },
+        { "zh": "哪儿？", "pinyin": "nǎr?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Use [Item] + 在哪儿？"
+    },
+    {
+      "id": "hsk1-l6-b2",
+      "prompt": "Ask if there is a shop here.",
+      "english": "Is there a shop here?",
+      "tokens": [
+        { "zh": "这儿", "pinyin": "zhèr" },
+        { "zh": "有", "pinyin": "yǒu" },
+        { "zh": "商店", "pinyin": "shāngdiàn" },
+        { "zh": "吗？", "pinyin": "ma?" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Place + 有 + Object + 吗？"
+    },
+    {
+      "id": "hsk1-l6-b3",
+      "prompt": "Say “The computer is on the table.”",
+      "english": "The computer is on the table.",
+      "tokens": [
+        { "zh": "电脑", "pinyin": "diànnǎo" },
+        { "zh": "在", "pinyin": "zài" },
+        { "zh": "桌子", "pinyin": "zhuōzi" },
+        { "zh": "上。", "pinyin": "shàng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Put 上 right after 桌子."
+    },
+    {
+      "id": "hsk1-l6-b4",
+      "prompt": "Say “The restaurant is in front of the school.”",
+      "english": "The restaurant is in front of the school.",
+      "tokens": [
+        { "zh": "饭馆", "pinyin": "fànguǎn" },
+        { "zh": "在", "pinyin": "zài" },
+        { "zh": "学校", "pinyin": "xuéxiào" },
+        { "zh": "前面。", "pinyin": "qiánmian." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Put 前面 right after 学校."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk1-l6-e1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Put the position word in the right spot:",
+      "sentenceBefore": "小猫在",
+      "sentenceAfter": "。",
+      "options": [
+        { "text": "椅子下", "pinyin": "yǐzi xià", "explanation": "Correct! Noun (椅子) comes before position word (下)." },
+        { "text": "下椅子", "pinyin": "xià yǐzi", "explanation": "Mandarin puts 下 after the noun, never before." },
+        { "text": "椅子几", "pinyin": "yǐzi jǐ", "explanation": "几 asks “how many”, not location." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l6-e2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Ask where something is:",
+      "sentenceBefore": "医院在",
+      "sentenceAfter": "？",
+      "options": [
+        { "text": "哪儿", "pinyin": "nǎr", "explanation": "Yes! 在哪儿？ asks “Where is it?”." },
+        { "text": "那儿", "pinyin": "nàr", "explanation": "那儿 (4th tone) means “there”, not “where”." },
+        { "text": "这儿", "pinyin": "zhèr", "explanation": "这儿 means “here”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l6-e3",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and find where the shop is:",
+      "audioText": "商店在学校前面。",
+      "options": [
+        { "text": "In front of the school", "pinyin": "xuéxiào qiánmian", "explanation": "Spot on! 学校前面 = in front of the school." },
+        { "text": "Inside the hospital", "pinyin": "yīyuàn lǐ", "explanation": "The audio said 学校前面, not 医院里." },
+        { "text": "On the table", "pinyin": "zhuōzi shàng", "explanation": "A shop wouldn't be on a table!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l6-e4",
+      "kind": "listening",
+      "badge": "Listening",
+      "prompt": "Listen and find where the book is:",
+      "audioText": "你的书在桌子上。",
+      "options": [
+        { "text": "Under the chair", "pinyin": "yǐzi xià", "explanation": "That is 椅子下; the audio said 桌子上." },
+        { "text": "On the table", "pinyin": "zhuōzi shàng", "explanation": "Correct! 桌子上 = on the table." },
+        { "text": "At the restaurant", "pinyin": "fànguǎn", "explanation": "The audio said 桌子上." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l6-e5",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Answer when 林安 asks for a nearby shop:",
+      "speakerLine": "请问，这儿有商店吗？",
+      "options": [
+        { "text": "有，在学校前面。", "pinyin": "Yǒu, zài xuéxiào qiánmian.", "explanation": "Great! Confirms with 有 and gives the location." },
+        { "text": "是，在前面学校。", "pinyin": "Shì, zài qiánmian xuéxiào.", "explanation": "Use 有 to answer 有吗, and put 前面 after 学校." },
+        { "text": "商店哪儿。", "pinyin": "Shāngdiàn nǎr.", "explanation": "This repeats the question word instead of answering." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l6-e6",
+      "kind": "dialogue-reply",
+      "badge": "Dialogue reply",
+      "prompt": "Reply when 高明 asks where his computer is:",
+      "speakerLine": "我的电脑在哪儿？",
+      "options": [
+        { "text": "在桌子上。", "pinyin": "Zài zhuōzi shàng.", "explanation": "Spot on! Concise and natural." },
+        { "text": "在上桌子。", "pinyin": "Zài shàng zhuōzi.", "explanation": "Put 上 after 桌子: 在桌子上." },
+        { "text": "没有电脑。", "pinyin": "Méiyǒu diànnǎo.", "explanation": "Doesn't answer where his computer is." }
+      ],
+      "answer": 0
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk1-l6-phonetics",
+      "title": "Location sounds",
+      "eyebrow": "1 · Sound lab",
+      "kind": "phonetics",
+      "intro": "Contrast 哪儿 (where) vs. 那儿 (there) and z/zh."
+    },
+    {
+      "id": "hsk1-l6-words",
+      "title": "Places & positions",
+      "eyebrow": "2 · Core vocabulary",
+      "kind": "words",
+      "intro": "Master 16 words for neighborhood spots, objects, and positions."
+    },
+    {
+      "id": "hsk1-l6-grammar",
+      "title": "在, 有 & position words",
+      "eyebrow": "3 · Grammar lens",
+      "kind": "grammar",
+      "intro": "Learn why 上, 下, 里, and 前面 always follow the noun."
+    },
+    {
+      "id": "hsk1-l6-pattern",
+      "title": "Where is it?",
+      "eyebrow": "4 · Pattern slot",
+      "kind": "pattern",
+      "intro": "Place objects and pets clearly in space."
+    },
+    {
+      "id": "hsk1-l6-dialogue",
+      "title": "Real-life conversations",
+      "eyebrow": "5 · Context dialogues",
+      "kind": "dialogue",
+      "intro": "Ask directions and locate items with 林安 and 高明."
+    },
+    {
+      "id": "hsk1-l6-characters",
+      "title": "Character studio",
+      "eyebrow": "6 · Stroke order",
+      "kind": "characters",
+      "intro": "Practice writing 上, 下, 里, and 书 stroke by stroke."
+    },
+    {
+      "id": "hsk1-l6-builder",
+      "title": "Sentence builder",
+      "eyebrow": "7 · Word order",
+      "kind": "builder",
+      "intro": "Build location questions and position sentences."
+    },
+    {
+      "id": "hsk1-l6-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Practice drills",
+      "kind": "exercises",
+      "intro": "Test 哪儿 vs. 那儿 and post-noun position words."
+    },
+    {
+      "id": "hsk1-l6-challenge",
+      "title": "Lesson 6 checkpoint",
+      "eyebrow": "9 · Short checkpoint",
+      "kind": "challenge",
+      "intro": "Six quick checks on places and positions."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk1-l6-q1",
+      "prompt": "Which sentence means “The book is on the table”?",
+      "options": [
+        { "text": "书在桌子上。", "explanation": "Correct! 桌子 (table) + 上 (on)." },
+        { "text": "书在上桌子。", "explanation": "Position words always follow the noun." },
+        { "text": "书有桌子上。", "explanation": "Use 在 to locate a known item." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk1-l6-q2",
+      "prompt": "Which word asks “where?” (3rd tone)?",
+      "options": [
+        { "text": "那儿 (nàr)", "explanation": "4th-tone 那儿 means “there”." },
+        { "text": "哪儿 (nǎr)", "explanation": "Yes! 3rd-tone 哪儿 asks “where?”." },
+        { "text": "这儿 (zhèr)", "explanation": "这儿 means “here”." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l6-q3",
+      "prompt": "Which sentence asks “Is there a shop here?”",
+      "options": [
+        { "text": "这儿在商店吗？", "explanation": "Use 有 for existence (“is there…”), not 在." },
+        { "text": "这儿有商店吗？", "explanation": "Spot on! [Place] + 有 + [Object] + 吗？" },
+        { "text": "商店有这儿吗？", "explanation": "Put the place (这儿) before 有." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l6-q4",
+      "prompt": "Where is the cat in “小猫在椅子下”?",
+      "options": [
+        { "text": "On the chair", "explanation": "On is 上; 下 means under." },
+        { "text": "Inside the shop", "explanation": "Inside the shop is 商店里." },
+        { "text": "Under the chair", "explanation": "Correct! 椅子下 = under the chair." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk1-l6-q5",
+      "prompt": "What does 饭馆 mean?",
+      "options": [
+        { "text": "Hospital", "explanation": "Hospital is 医院." },
+        { "text": "Restaurant", "explanation": "Yes! 饭馆 means restaurant." },
+        { "text": "School", "explanation": "School is 学校." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk1-l6-q6",
+      "prompt": "Which character means “inside”?",
+      "options": [
+        { "text": "上", "explanation": "上 means on / above." },
+        { "text": "下", "explanation": "下 means under / below." },
+        { "text": "里", "explanation": "Yes! 里 (lǐ) means inside." }
+      ],
+      "answer": 2
+    }
+  ]
+}

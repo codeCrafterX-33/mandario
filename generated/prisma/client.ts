@@ -111,3 +111,23 @@ export type StripeEvent = Prisma.StripeEventModel
  * 
  */
 export type ExamAccessGrant = Prisma.ExamAccessGrantModel
+/**
+ * Model CourseLessonProgress
+ * 
+ */
+export type CourseLessonProgress = Prisma.CourseLessonProgressModel
+/**
+ * Model SavedCourseWord
+ * 
+ */
+export type SavedCourseWord = Prisma.SavedCourseWordModel
+/**
+ * Model CourseLesson
+ * 
+ */
+export type CourseLesson = Prisma.CourseLessonModel
+/**
+ * Model CourseAudio
+ * 
+ */
+export type CourseAudio = Prisma.CourseAudioModel

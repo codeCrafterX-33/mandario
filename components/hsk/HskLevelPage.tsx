@@ -36,16 +36,16 @@ export async function HskLevelPage({ level }: { level: number }) {
     progress: getExamCardProgress(attempts.filter(attempt => attempt.examId === exam.id), now),
   }));
 
-  const hasStudyScene = level >= 1 && level <= 4;
+  const hasStudyScene = level >= 1 && level <= 5;
   const fullExams = cards.filter(exam => exam.examType === ExamType.HSK_MOCK);
   const quizzes = cards.filter(exam => exam.examType !== ExamType.HSK_MOCK);
 
-  return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}`}>
+  return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}${level === 5 ? " has-calligraphy-header" : ""}`}>
     {!hasStudyScene ? <Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link> : null}
     <header className={`hsk-level-heading${hasStudyScene ? " has-study-scene" : ""}`}>
-      {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : level === 4 ? 4 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link></> : null}
+      {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : level === 4 ? 4 : level === 5 ? 5 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link></> : null}
       <div className="hsk-level-hero-copy">
-        <p className="hsk-level-eyebrow">MANDARIO / EXAM STUDIO / 0{level}</p>
+        <p className="hsk-level-eyebrow">MANDARIO / EXAM STUDIO / {level}</p>
         <h1>HSK {level}<span>{tiers[level - 1]}</span></h1>
         {hasStudyScene ? <p className="hsk-level-hero-description">A little practice. A little progress.<br />Find your next Mandarin challenge below.</p> : null}
       </div>

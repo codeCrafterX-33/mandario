@@ -1,0 +1,621 @@
+{
+  "slug": "a-great-evening",
+  "number": 29,
+  "unitNumber": 6,
+  "title": "A great evening",
+  "chinese": "晚会开得非常成功",
+  "pinyin": "wǎnhuì kāi de fēicháng chénggōng",
+  "subtitle": "Evaluate how well actions go using manner complements (V + 得 + Adj) and express possibility with 可能.",
+  "minutes": 20,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Build manner/degree complements with V + 得 + Adj (说得很流利, 开得非常成功)",
+    "Handle verbs with objects properly (说汉语说得很好 or 汉语说得很好)",
+    "Express likelihood and guesses with 可能 (“maybe / might”)"
+  ],
+  "words": [
+    {
+      "hanzi": "晚会",
+      "pinyin": "wǎnhuì",
+      "pos": "n.",
+      "meaning": "evening party, gala",
+      "hint": "开晚会 = hold an evening party/gala.",
+      "example": { "zh": "昨晚的晚会开得非常成功！", "pinyin": "Zuówǎn de wǎnhuì kāi de fēicháng chénggōng!", "en": "Last night's evening gala went super successfully!" }
+    },
+    {
+      "hanzi": "成功",
+      "pinyin": "chénggōng",
+      "pos": "adj./v.",
+      "meaning": "successful; to succeed",
+      "hint": "非常成功 = hugely successful.",
+      "example": { "zh": "这次活动办得很成功。", "pinyin": "Zhè cì huódòng bàn de hěn chénggōng.", "en": "This event was organized very successfully." }
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "pos": "part.",
+      "meaning": "complement particle (links verb to manner/degree)",
+      "hint": "Notice the character 得 (different from 的 and 地!): 跑得很快, 唱得很好听.",
+      "example": { "zh": "她中文歌写得非常好听。", "pinyin": "Tā Zhōngwén gē xiě de fēicháng hǎotīng.", "en": "She writes Chinese songs super melodiously." }
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "pos": "adv./aux.",
+      "meaning": "maybe, possibly, might",
+      "hint": "Goes before or after the subject: 明天可能会下雪.",
+      "example": { "zh": "今天晚上可能会下雨。", "pinyin": "Jīntiān wǎnshang kěnéng huì xiàyǔ.", "en": "It might rain tonight." }
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "pos": "v./n.",
+      "meaning": "to perform; performance",
+      "hint": "表演节目 = perform a show/act.",
+      "example": { "zh": "同学们表演得非常精彩！", "pinyin": "Tóngxuémen biǎoyǎn de fēicháng jīngcǎi!", "en": "The classmates performed brilliantly!" }
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "pos": "v.",
+      "meaning": "to dance",
+      "hint": "Separable verb! With 得: 跳舞跳得很好 (or 舞跳得很好).",
+      "example": { "zh": "她跳舞跳得真优雅。", "pinyin": "Tā tiàowǔ tiào de zhēn yōuyǎ.", "en": "She dances so gracefully." }
+    },
+    {
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "pos": "adj.",
+      "meaning": "pleasant to hear, melodious",
+      "hint": "好 + 听 (good to listen to), just like 好吃 (tasty) and 好看 (good-looking).",
+      "example": { "zh": "这首中文歌真好听！", "pinyin": "Zhè shǒu Zhōngwén gē zhēn hǎotīng!", "en": "This Chinese song sounds really lovely!" }
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "pos": "v.",
+      "meaning": "to laugh, to smile",
+      "hint": "笑得很开心 = laughed happily.",
+      "example": { "zh": "大家笑得非常开心。", "pinyin": "Dàjiā xiào de fēicháng kāixīn.", "en": "Everyone laughed so happily." }
+    },
+    {
+      "hanzi": "掌声",
+      "pinyin": "zhǎngshēng",
+      "pos": "n.",
+      "meaning": "applause",
+      "hint": "掌 (palm) + 声 (sound).",
+      "example": { "zh": "表演结束时，掌声响得很热烈。", "pinyin": "Biǎoyǎn jiéshù shí, zhǎngshēng xiǎng de hěn rèliè.", "en": "When the performance ended, the applause rang out warmly." }
+    },
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "pos": "adj.",
+      "meaning": "nervous, tense",
+      "hint": "别紧张 = don't be nervous!",
+      "example": { "zh": "上台以前我有点儿紧张。", "pinyin": "Shàngtái yǐqián wǒ yǒudiǎnr jǐnzhāng.", "en": "Before going on stage I was a little nervous." }
+    },
+    {
+      "hanzi": "主持人",
+      "pinyin": "zhǔchírén",
+      "pos": "n.",
+      "meaning": "host, MC, emcee",
+      "hint": "主持 (host) + 人 (person).",
+      "example": { "zh": "主持人说得又幽默又自然。", "pinyin": "Zhǔchírén shuō de yòu yōumò yòu zìrán.", "en": "The host spoke both humorously and naturally." }
+    },
+    {
+      "hanzi": "观众",
+      "pinyin": "guānzhòng",
+      "pos": "n.",
+      "meaning": "audience, spectators",
+      "hint": "台下的观众 = the audience below the stage.",
+      "example": { "zh": "观众们都看得很入迷。", "pinyin": "Guānzhòngmen dōu kàn de hěn rùmí.", "en": "The audience watched completely captivated." }
+    },
+    {
+      "hanzi": "排练",
+      "pinyin": "páiliàn",
+      "pos": "v.",
+      "meaning": "to rehearse",
+      "hint": "排练了两个星期 = rehearsed for two weeks.",
+      "example": { "zh": "为了这次晚会，我们认真排练了很久。", "pinyin": "Wèile zhè cì wǎnhuì, wǒmen rènzhēn páiliàn le hěn jiǔ.", "en": "For this gala, we rehearsed diligently for a long time." }
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "pos": "adj./adv.",
+      "meaning": "early",
+      "hint": "来得很早 = arrived very early.",
+      "example": { "zh": "今天他来得比平时早多了。", "pinyin": "Jīntiān tā lái de bǐ píngshí zǎo duō le.", "en": "Today he arrived much earlier than usual." }
+    },
+    {
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "pos": "adj./adv.",
+      "meaning": "late",
+      "hint": "睡得很晚 = went to bed very late.",
+      "example": { "zh": "昨天晚会结束得有点儿晚。", "pinyin": "Zuótiān wǎnhuì jiéshù de yǒudiǎnr wǎn.", "en": "Yesterday's gala ended a little late." }
+    },
+    {
+      "hanzi": "难忘",
+      "pinyin": "nánwàng",
+      "pos": "adj.",
+      "meaning": "unforgettable, memorable",
+      "hint": "难 (hard) + 忘 (forget).",
+      "example": { "zh": "这是一个非常难忘的夜晚！", "pinyin": "Zhè shì yí ge fēicháng nánwàng de yèwǎn!", "en": "This is a truly unforgettable evening!" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g29-de-complement",
+      "title": "Manner / degree complements with 得 (V + 得 + Adj)",
+      "formula": "[Subject] + [Verb] + 得 + [Adverb] + [Adjective]",
+      "summary": "To evaluate HOW an action is done (fast, well, fluently, early), attach 得 right after the verb, followed by 很 / 非常 / 真 + adjective. To negate it, put 不 AFTER 得: 唱得不好听 (not *不唱得好听)!",
+      "examples": [
+        { "zh": "晚会开得非常成功。", "pinyin": "Wǎnhuì kāi de fēicháng chénggōng.", "en": "The evening party went super successfully." },
+        { "zh": "他跑得很快。", "pinyin": "Tā pǎo de hěn kuài.", "en": "He runs very fast." },
+        { "zh": "我今天起得不早。", "pinyin": "Wǒ jīntiān qǐ de bù zǎo.", "en": "I didn't get up early today." }
+      ],
+      "watchOut": "Never put 了 inside a 得 complement (say 来得很早, never *来了很早)."
+    },
+    {
+      "id": "g29-de-with-obj",
+      "title": "Handling an object with 得 (repeat the verb or front the object!)",
+      "formula": "Option A: 说汉语说得很流利  ·  Option B: 汉语说得很流利",
+      "summary": "得 must touch the verb directly — nothing can sit between the verb and 得! When the verb has an object (like 唱歌, 跳舞, 说汉语), either repeat the verb (唱歌唱得很好听) or move the object to the front (歌写得很好听).",
+      "examples": [
+        { "zh": "她说汉语说得很流利。", "pinyin": "Tā shuō Hànyǔ shuō de hěn liúlì.", "en": "She speaks Chinese very fluently." },
+        { "zh": "她跳舞跳得真好！", "pinyin": "Tā tiàowǔ tiào de zhēn hǎo!", "en": "She dances really well!" }
+      ]
+    },
+    {
+      "id": "g29-keneng",
+      "title": "Expressing possibility with 可能 (kěnéng)",
+      "formula": "[Subject] + 可能 + [Verb/Adj]  or  可能 + [Clause]",
+      "summary": "可能 means “maybe / might / probably”. You can place it right before the verb or even at the very start of the sentence.",
+      "examples": [
+        { "zh": "他可能还在排练呢。", "pinyin": "Tā kěnéng hái zài páiliàn ne.", "en": "He might still be rehearsing." },
+        { "zh": "明天可能会下雪，多穿点儿。", "pinyin": "Míngtiān kěnéng huì xiàxuě, duō chuān diǎnr.", "en": "It might snow tomorrow — dress warmly." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Subject] + [V+O] + [V]得 + [Evaluation]",
+    "slots": [
+      {
+        "id": "subject",
+        "label": "Person",
+        "options": [
+          { "zh": "她", "pinyin": "Tā", "en": "She" },
+          { "zh": "安娜", "pinyin": "Ānnà", "en": "Anna" },
+          { "zh": "我们班同学", "pinyin": "Wǒmen bān tóngxué", "en": "Our classmates" }
+        ]
+      },
+      {
+        "id": "action",
+        "label": "Action + 得",
+        "options": [
+          { "zh": "说汉语说得", "pinyin": "shuō Hànyǔ shuō de", "en": "speaks Chinese" },
+          { "zh": "唱歌唱得", "pinyin": "chànggē chàng de", "en": "sings" },
+          { "zh": "写汉字写得", "pinyin": "xiě Hànzì xiě de", "en": "writes characters" }
+        ]
+      },
+      {
+        "id": "eval",
+        "label": "Evaluation",
+        "options": [
+          { "zh": "非常流利", "pinyin": "fēicháng liúlì", "en": "super fluently" },
+          { "zh": "特别好听", "pinyin": "tèbié hǎotīng", "en": "especially melodiously" },
+          { "zh": "又快又漂亮", "pinyin": "yòu kuài yòu piàoliang", "en": "both fast and neatly" }
+        ]
+      }
+    ],
+    "zhTemplate": "{subject}{action}{eval}。",
+    "pinyinTemplate": "{subject} {action} {eval}.",
+    "enTemplate": "{subject} {action} {eval}.",
+    "noteTitle": "得 always clings directly to the verb",
+    "noteBody": "Repeat the verb after the object (说汉语说得…) so 得 sits right beside the verb."
+  },
+  "dialogue": [
+    {
+      "speaker": "Hao",
+      "chinese": "昨晚的留学生新年晚会开得非常成功，你看了吗？",
+      "pinyin": "Zuówǎn de liúxuéshēng xīnnián wǎnhuì kāi de fēicháng chénggōng, nǐ kàn le ma?",
+      "english": "Last night's international student New Year gala went super successfully — did you watch it?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "当然看了！我坐在前排，大家表演得都特别精彩！",
+      "pinyin": "Dāngrán kàn le! Wǒ zuò zài qiánpái, dàjiā biǎoyǎn de dōu tèbié jīngcǎi!",
+      "english": "Of course I did! I sat in the front row — everyone performed so brilliantly!",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Hao",
+      "chinese": "你唱中文歌唱得那么好听，上台的时候紧张不紧张？",
+      "pinyin": "Nǐ chàng Zhōngwén gē chàng de nàme hǎotīng, shàngtái de shíhou jǐnzhāng bu jǐnzhāng?",
+      "english": "You sang that Chinese song so beautifully — were you nervous going on stage?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "刚开始有点儿紧张，后来听见观众的掌声，就不紧张了！真是难忘的一晚。",
+      "pinyin": "Gāng kāishǐ yǒudiǎnr jǐnzhāng, hòulái tīngjiàn guānzhòng de zhǎngshēng, jiù bù jǐnzhāng le! Zhēn shì nánwàng de yì wǎn.",
+      "english": "A little nervous at first, then once I heard the audience's applause I relaxed! Truly an unforgettable evening.",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · After the New Year gala",
+      "setting": "Reliving the highlights of the campus evening gala.",
+      "lines": [
+        {
+          "speaker": "Hao",
+          "chinese": "昨晚的留学生新年晚会开得非常成功，你看了吗？",
+          "pinyin": "Zuówǎn de liúxuéshēng xīnnián wǎnhuì kāi de fēicháng chénggōng, nǐ kàn le ma?",
+          "english": "Last night's international student New Year gala went super successfully — did you watch it?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "当然看了！我坐在前排，大家表演得都特别精彩！",
+          "pinyin": "Dāngrán kàn le! Wǒ zuò zài qiánpái, dàjiā biǎoyǎn de dōu tèbié jīngcǎi!",
+          "english": "Of course I did! I sat in the front row — everyone performed so brilliantly!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Hao",
+          "chinese": "你唱中文歌唱得那么好听，上台的时候紧张不紧张？",
+          "pinyin": "Nǐ chàng Zhōngwén gē chàng de nàme hǎotīng, shàngtái de shíhou jǐnzhāng bu jǐnzhāng?",
+          "english": "You sang that Chinese song so beautifully — were you nervous going on stage?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "刚开始有点儿紧张，后来听见观众的掌声，就不紧张了！真是难忘的一晚。",
+          "pinyin": "Gāng kāishǐ yǒudiǎnr jǐnzhāng, hòulái tīngjiàn guānzhòng de zhǎngshēng, jiù bù jǐnzhāng le! Zhēn shì nánwàng de yì wǎn.",
+          "english": "A little nervous at first, then once I heard the audience's applause I relaxed! Truly an unforgettable evening.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Where is the host?",
+      "setting": "Making guesses with 可能 before rehearsal starts.",
+      "lines": [
+        {
+          "speaker": "Mei",
+          "chinese": "都七点了，大卫怎么还没来排练？",
+          "pinyin": "Dōu qī diǎn le, Dàwèi zěnme hái méi lái páiliàn?",
+          "english": "It's already 7:00 — how come David hasn't arrived for rehearsal yet?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "今天下雪，路上可能堵车了，他可能晚到几分钟。",
+          "pinyin": "Jīntiān xiàxuě, lùshang kěnéng dǔchē le, tā kěnéng wǎndào jǐ fēnzhōng.",
+          "english": "It's snowing today, so there might be traffic — he might be a few minutes late.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Mei",
+          "chinese": "哦，对！对了，他作为主持人，普通话说得怎么样？",
+          "pinyin": "Ó, duì! Duìle, tā zuòwéi zhǔchírén, Pǔtōnghuà shuō de zěnmeyàng?",
+          "english": "Oh, right! By the way, as the host, how well does he speak Mandarin?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "放心吧，他说得又清楚又幽默，大家一定会笑得很开心！",
+          "pinyin": "Fàngxīn ba, tā shuō de yòu qīngchu yòu yōumò, dàjiā yídìng huì xiào de hěn kāixīn!",
+          "english": "Don't worry — he speaks both clearly and humorously; everyone will definitely laugh happily!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "得",
+      "pinyin": "de / děi",
+      "meaning": "complement particle (de); must (děi)",
+      "focus": "Step radical 彳 + 㝵",
+      "strokeNote": "Write the double-step radical 彳 on the left, then 日, 一, and 寸 stacked on the right.",
+      "paths": ["M58 32 Q44 58 28 74", "M62 66 Q46 96 26 116", "M48 94 L48 168", "M84 36 L88 78", "M84 36 L148 36 L144 78", "M86 56 L146 56", "M88 78 L144 78", "M76 96 L160 96", "M72 122 L166 122", "M138 102 L138 168 L118 154", "M92 134 L112 150"]
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "meaning": "to laugh, smile",
+      "focus": "Bamboo radical ⺮ on top + 夭 below",
+      "strokeNote": "Two bamboo leaves ⺮ on top (like smiling eyes!), then 夭 underneath.",
+      "paths": ["M66 28 Q56 54 40 72", "M58 50 L92 50", "M68 56 L78 74", "M120 28 Q112 52 100 68", "M114 48 L156 48", "M126 54 L138 72", "M134 84 Q102 96 64 100", "M38 122 L162 122", "M100 94 Q94 140 40 168", "M100 122 Q128 150 168 168"]
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "meaning": "early; morning",
+      "focus": "Sun 日 rising above 十",
+      "strokeNote": "Write 日 on top first, then the wide horizontal and straight vertical of 十 below.",
+      "paths": ["M54 32 L58 92", "M54 32 L146 32 L142 92", "M56 62 L144 62", "M58 92 L142 92", "M30 126 L170 126", "M100 92 L100 172"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l29-gala-success",
+      "prompt": "Say “The evening gala went super successfully.”",
+      "english": "The evening gala went super successfully.",
+      "tokens": [
+        { "zh": "晚会", "pinyin": "wǎnhuì" },
+        { "zh": "开得", "pinyin": "kāi de" },
+        { "zh": "非常", "pinyin": "fēicháng" },
+        { "zh": "成功。", "pinyin": "chénggōng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Verb (开) + 得 + 非常成功."
+    },
+    {
+      "id": "l29-sing-well",
+      "prompt": "Say “She sings really well.”",
+      "english": "She sings really well.",
+      "tokens": [
+        { "zh": "她", "pinyin": "tā" },
+        { "zh": "唱歌", "pinyin": "chànggē" },
+        { "zh": "唱得", "pinyin": "chàng de" },
+        { "zh": "很好听。", "pinyin": "hěn hǎotīng." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Repeat the verb 唱 right before 得: 唱歌唱得很好听."
+    },
+    {
+      "id": "l29-might-snow",
+      "prompt": "Say “It might snow tomorrow.”",
+      "english": "It might snow tomorrow.",
+      "tokens": [
+        { "zh": "明天", "pinyin": "míngtiān" },
+        { "zh": "可能", "pinyin": "kěnéng" },
+        { "zh": "会", "pinyin": "huì" },
+        { "zh": "下雪。", "pinyin": "xiàxuě." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "可能 + 会 expresses future possibility."
+    },
+    {
+      "id": "l29-negate-de",
+      "prompt": "Say “I didn't get up early today.”",
+      "english": "I didn't get up early today.",
+      "tokens": [
+        { "zh": "我今天", "pinyin": "wǒ jīntiān" },
+        { "zh": "起得", "pinyin": "qǐ de" },
+        { "zh": "不", "pinyin": "bù" },
+        { "zh": "早。", "pinyin": "zǎo." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Put 不 AFTER 得 when negating a manner complement!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l29-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Link the verb 表演 to its evaluation with the right “de” particle.",
+      "sentenceBefore": "同学们表演",
+      "sentenceAfter": "非常精彩！",
+      "englishHint": "The classmates performed super brilliantly!",
+      "options": [
+        { "text": "得", "explanation": "Correct! 得 (de) links a verb to a manner/degree complement." },
+        { "text": "的", "explanation": "的 links modifiers to nouns (我的书), not verbs to adverbs/adjectives." },
+        { "text": "了", "explanation": "Never use 了 before a degree evaluation like 非常精彩." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Make a polite guess: “There might be traffic on the road today.”",
+      "sentenceBefore": "今天下雪，路上",
+      "sentenceAfter": "堵车了。",
+      "englishHint": "It's snowing today — there might be traffic on the road.",
+      "options": [
+        { "text": "可能", "explanation": "Spot on! 可能 expresses likelihood (“maybe / might”)." },
+        { "text": "成功", "explanation": "成功 means “successful”." },
+        { "text": "原来", "explanation": "原来 means “originally / so it turns out”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. How did the host speak?",
+      "audioText": "晚会的主持人说得又清楚又幽默，大家笑得很开心。",
+      "englishHint": "The gala's host spoke both clearly and humorously — everyone laughed happily.",
+      "options": [
+        { "text": "Both clearly and humorously", "explanation": "Correct! 说得又清楚又幽默." },
+        { "text": "Too quietly and nervously", "explanation": "Listen for 又清楚又幽默." },
+        { "text": "Only in a local dialect", "explanation": "The host spoke clearly and humorously!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. How did the speaker feel at the start of their performance?",
+      "audioText": "上台以前我有点儿紧张，后来听见掌声就不紧张了。",
+      "englishHint": "Before going on stage I was a little nervous, then after hearing applause I wasn't nervous anymore.",
+      "options": [
+        { "text": "A bit nervous at first, then relaxed after applause", "explanation": "Yes! 有点儿紧张 → 听见掌声就不紧张了." },
+        { "text": "Not nervous at all from the start", "explanation": "They said 上台以前有点儿紧张." },
+        { "text": "They forgot the lyrics", "explanation": "No, they relaxed as soon as they heard applause!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your friend asks how well Anna speaks Chinese. Praise her using a 得 complement!",
+      "speakerLine": "安娜说汉语说得怎么样？",
+      "englishHint": "How well does Anna speak Chinese?",
+      "options": [
+        { "text": "她说得非常流利，发音也很标准！", "explanation": "Spot on! Uses 说得非常流利 cleanly." },
+        { "text": "她说汉语得非常流利。", "explanation": "Remember: nothing can sit between 说 and 得 — say 说得非常流利 or 说汉语说得非常流利!" },
+        { "text": "她可能去博物馆。", "explanation": "Answer how well she speaks Chinese." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your classmate is about to perform on stage and looks nervous. Encourage them!",
+      "speakerLine": "快轮到我上台表演了，我好紧张啊！",
+      "englishHint": "It's almost my turn to perform on stage — I'm so nervous!",
+      "options": [
+        { "text": "别紧张！你排练得这么认真，一定表演得非常精彩！", "explanation": "Warm and idiomatic! Uses 别紧张 + 排练得 + 表演得." },
+        { "text": "晚会结束得很晚。", "explanation": "Cheer them on before they go on stage!" },
+        { "text": "算了，不要表演了。", "explanation": "Encourage them instead!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "别紧张！",
+      "pinyin": "Bié jǐnzhāng!",
+      "english": "Don't be nervous!",
+      "context": "Before exams or performances"
+    },
+    {
+      "chinese": "真是太难忘了！",
+      "pinyin": "Zhēn shì tài nánwàng le!",
+      "english": "It's truly unforgettable!",
+      "context": "Reflecting on a great memory"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l29-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Learn all 16 words for performances, galas, and evaluating actions."
+    },
+    {
+      "id": "l29-grammar",
+      "title": "Manner 得 & 可能",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Master V + 得 + Adj, repeating the verb with objects, and expressing guesses with 可能."
+    },
+    {
+      "id": "l29-pattern",
+      "title": "Compliment builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Build natural Mandarin compliments with Verb + Object + Verb + 得."
+    },
+    {
+      "id": "l29-dialogue",
+      "title": "Gala night & rehearsal",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, inspect words, and try Role-Play."
+    },
+    {
+      "id": "l29-characters",
+      "title": "得, laugh, and early",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 得, 笑, and 早."
+    },
+    {
+      "id": "l29-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four manner-complement and 可能 sentences."
+    },
+    {
+      "id": "l29-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six workbook drills testing 得 complements, 可能, and listening."
+    },
+    {
+      "id": "l29-phrases",
+      "title": "Stage confidence",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two encouraging phrases for big moments."
+    },
+    {
+      "id": "l29-challenge",
+      "title": "Your gala mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Six quick situations testing V + 得 + Adj and 可能."
+    }
+  ],
+  "questions": [
+    {
+      "id": "l29-q1",
+      "prompt": "Which sentence correctly says “She dances very well”?",
+      "options": [
+        { "text": "她跳舞跳得很好。", "explanation": "Correct! Repeat 跳 so 得 touches the verb directly." },
+        { "text": "她跳舞得很好。", "explanation": "Never put 舞 (the object) between the verb and 得!" },
+        { "text": "她跳了得很好。", "explanation": "Never put 了 before 得." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-q2",
+      "prompt": "How do you negate “He runs very fast” (他跑得很快)?",
+      "options": [
+        { "text": "他跑得不快。", "explanation": "Spot on! Put 不 AFTER 得." },
+        { "text": "他不跑得快。", "explanation": "Negate the adjective after 得, not the verb before 得!" },
+        { "text": "他没跑得快。", "explanation": "Use 跑得不快." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-q3",
+      "prompt": "Which “de” character is used for manner complements (跑___很快)?",
+      "options": [
+        { "text": "得", "explanation": "Yes! 得 links verbs to manner/degree complements." },
+        { "text": "的", "explanation": "的 is for nouns (我的书)." },
+        { "text": "地", "explanation": "地 goes BEFORE verbs (认真地学习)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-q4",
+      "prompt": "What does 好听 mean?",
+      "options": [
+        { "text": "Pleasant to hear / sounds great (music, voice)", "explanation": "Correct! 好 + 听." },
+        { "text": "Delicious to eat", "explanation": "That is 好吃." },
+        { "text": "Good-looking", "explanation": "That is 好看." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-q5",
+      "prompt": "What does 可能 express in “他可能还在排练呢”?",
+      "options": [
+        { "text": "Possibility (“He might still be rehearsing”)", "explanation": "Spot on!" },
+        { "text": "Certainty (“He definitely finished”)", "explanation": "Certainty is 一定." },
+        { "text": "Past experience", "explanation": "Past experience uses 过." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l29-q6",
+      "prompt": "What does 难忘 mean?",
+      "options": [
+        { "text": "Unforgettable", "explanation": "Yes! Literally “hard to forget”." },
+        { "text": "Nervous", "explanation": "Nervous is 紧张." },
+        { "text": "Applause", "explanation": "Applause is 掌声." }
+      ],
+      "answer": 0
+    }
+  ]
+}

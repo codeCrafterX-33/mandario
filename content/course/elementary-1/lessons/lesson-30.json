@@ -1,0 +1,621 @@
+{
+  "slug": "looking-back",
+  "number": 30,
+  "unitNumber": 6,
+  "title": "Looking back",
+  "chinese": "我当过英语老师",
+  "pinyin": "wǒ dāng guo Yīngyǔ lǎoshī",
+  "subtitle": "Share life experiences with V + 过, intensify praise with 极了, and frame memories with 当…的时候.",
+  "minutes": 22,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Talk about past life experiences with Verb + 过 (and negate with 没 + Verb + 过)",
+    "Express superlatives vividly with Adj + 极了 (好极了, 开心极了)",
+    "Frame memories and moments with 当…的时候 — completing Elementary Comprehensive I!"
+  ],
+  "words": [
+    {
+      "hanzi": "过",
+      "pinyin": "guo",
+      "pos": "part.",
+      "meaning": "experiential marker (“have ever done”)",
+      "hint": "Always neutral tone right after the verb: 去过中国, 吃过烤鸭.",
+      "example": { "zh": "我当过英语老师。", "pinyin": "Wǒ dāng guo Yīngyǔ lǎoshī.", "en": "I have worked as an English teacher before." }
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "pos": "v./prep.",
+      "meaning": "to serve as (a role/job); when (当…的时候)",
+      "hint": "当老师 = work as a teacher; 当我刚来中国的时候 = when I first came to China.",
+      "example": { "zh": "她大学时当过志愿者。", "pinyin": "Tā dàxué shí dāng guo zhìyuànzhě.", "en": "She worked as a volunteer in college." }
+    },
+    {
+      "hanzi": "极了",
+      "pinyin": "jíle",
+      "pos": "adv.",
+      "meaning": "extremely, to the utmost (after an adjective)",
+      "hint": "好极了 = Wonderful!; 高兴极了 = Thrilled!",
+      "example": { "zh": "这里的风景美极了！", "pinyin": "Zhèlǐ de fēngjǐng měi jíle!", "en": "The scenery here is beyond gorgeous!" }
+    },
+    {
+      "hanzi": "的时候",
+      "pinyin": "de shíhou",
+      "pos": "phrase",
+      "meaning": "when, at the time of",
+      "hint": "Pairs with 当: 当我学完第三十课的时候…",
+      "example": { "zh": "当我刚来北京的时候，一句汉语也不会说。", "pinyin": "Dāng wǒ gāng lái Běijīng de shíhou, yí jù Hànyǔ yě bú huì shuō.", "en": "When I first arrived in Beijing, I couldn't speak a single sentence of Chinese." }
+    },
+    {
+      "hanzi": "经历",
+      "pinyin": "jīnglì",
+      "pos": "n./v.",
+      "meaning": "life experience; to experience",
+      "hint": "难忘的经历 = an unforgettable experience.",
+      "example": { "zh": "在中国留学是一段难忘的经历。", "pinyin": "Zài Zhōngguó liúxué shì yí duàn nánwàng de jīnglì.", "en": "Studying abroad in China is an unforgettable experience." }
+    },
+    {
+      "hanzi": "烤鸭",
+      "pinyin": "kǎoyā",
+      "pos": "n.",
+      "meaning": "roast duck (Peking duck)",
+      "hint": "北京烤鸭 = Peking duck.",
+      "example": { "zh": "你吃过北京烤鸭吗？", "pinyin": "Nǐ chī guo Běijīng kǎoyā ma?", "en": "Have you ever tried Peking duck?" }
+    },
+    {
+      "hanzi": "京剧",
+      "pinyin": "Jīngjù",
+      "pos": "n.",
+      "meaning": "Peking opera",
+      "hint": "京 (Beijing) + 剧 (opera/drama).",
+      "example": { "zh": "我看过一次京剧，精彩极了！", "pinyin": "Wǒ kàn guo yí cì Jīngjù, jīngcǎi jíle!", "en": "I've seen Peking opera once — it was extraordinarily brilliant!" }
+    },
+    {
+      "hanzi": "志愿者",
+      "pinyin": "zhìyuànzhě",
+      "pos": "n.",
+      "meaning": "volunteer",
+      "hint": "当志愿者 = serve as a volunteer.",
+      "example": { "zh": "他当过语言交流志愿者。", "pinyin": "Tā dāng guo yǔyán jiāoliú zhìyuànzhě.", "en": "He has served as a language-exchange volunteer." }
+    },
+    {
+      "hanzi": "城市",
+      "pinyin": "chéngshì",
+      "pos": "n.",
+      "meaning": "city",
+      "hint": "去过很多城市 = have visited many cities.",
+      "example": { "zh": "你去过哪些中国城市？", "pinyin": "Nǐ qù guo nǎxiē Zhōngguó chéngshì?", "en": "Which Chinese cities have you been to?" }
+    },
+    {
+      "hanzi": "回忆",
+      "pinyin": "huíyì",
+      "pos": "n./v.",
+      "meaning": "memory; to recall, look back on",
+      "hint": "美好的回忆 = fond memories.",
+      "example": { "zh": "这一年留下了很多美好的回忆。", "pinyin": "Zhè yì nián liúxià le hěn duō měihǎo de huíyì.", "en": "This year left behind so many wonderful memories." }
+    },
+    {
+      "hanzi": "收获",
+      "pinyin": "shōuhuò",
+      "pos": "n./v.",
+      "meaning": "gain, harvest, takeaway; to reap",
+      "hint": "收获很大 = gained a huge amount!",
+      "example": { "zh": "学完这三十课，我的收获真大！", "pinyin": "Xuéwán zhè sānshí kè, wǒ de shōuhuò zhēn dà!", "en": "Finishing these 30 lessons, I've gained so much!" }
+    },
+    {
+      "hanzi": "从来",
+      "pinyin": "cónglái",
+      "pos": "adv.",
+      "meaning": "from the past until now (usually with 没 / 不)",
+      "hint": "从来没 + V + 过 = have never ever done!",
+      "example": { "zh": "我从来没去过西安，很想去看看。", "pinyin": "Wǒ cónglái méi qù guo Xī'ān, hěn xiǎng qù kànkan.", "en": "I've never been to Xi'an — I really want to go see it." }
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "pos": "n.",
+      "meaning": "before, previously, in the past",
+      "hint": "以前我不会说汉语 = Before, I couldn't speak Chinese.",
+      "example": { "zh": "来中国以前，我没吃过火锅。", "pinyin": "Lái Zhōngguó yǐqián, wǒ méi chī guo huǒguō.", "en": "Before coming to China, I had never eaten hotpot." }
+    },
+    {
+      "hanzi": "火锅",
+      "pinyin": "huǒguō",
+      "pos": "n.",
+      "meaning": "hotpot",
+      "hint": "火 (fire) + 锅 (pot) — one of China's most beloved social meals.",
+      "example": { "zh": "冬天吃火锅舒服极了！", "pinyin": "Dōngtiān chī huǒguō shūfu jíle!", "en": "Eating hotpot in winter feels unbelievably cozy!" }
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiānchí",
+      "pos": "v.",
+      "meaning": "to persist, stick with it",
+      "hint": "坚持下去 = keep going!",
+      "example": { "zh": "学语言最重要的是坚持。", "pinyin": "Xué yǔyán zuì zhòngyào de shì jiānchí.", "en": "The most important thing in learning a language is persistence." }
+    },
+    {
+      "hanzi": "未来",
+      "pinyin": "wèilái",
+      "pos": "n.",
+      "meaning": "the future",
+      "hint": "未 (not yet) + 来 (come).",
+      "example": { "zh": "祝你未来越来越好！", "pinyin": "Zhù nǐ wèilái yuèláiyuè hǎo!", "en": "Wishing your future gets better and better!" }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g30-guo",
+      "title": "Past life experiences with V + 过 (guo)",
+      "formula": "Affirmative: [Subject] + [Verb] + 过 + [Object]  ·  Negative: [Subject] + (从来)没 + [Verb] + 过 + [Object]",
+      "summary": "Unlike 了 (which marks a completed event), neutral-tone 过 means “have ever experienced at least once in life” — and the experience is now over. Crucial difference: KEEP 过 when negating with 没!",
+      "examples": [
+        { "zh": "我当过英语老师。", "pinyin": "Wǒ dāng guo Yīngyǔ lǎoshī.", "en": "I have worked as an English teacher before." },
+        { "zh": "你去过长城吗？", "pinyin": "Nǐ qù guo Chángchéng ma?", "en": "Have you ever been to the Great Wall?" },
+        { "zh": "我从来没吃过北京烤鸭。", "pinyin": "Wǒ cónglái méi chī guo Běijīng kǎoyā.", "en": "I have never tried Peking duck." }
+      ],
+      "watchOut": "With 没, you DROP 了 (没去), but you KEEP 过 (没去过)!"
+    },
+    {
+      "id": "g30-jile",
+      "title": "Vivid superlatives with Adj + 极了 (jíle)",
+      "formula": "[Subject] + [Adjective] + 极了！",
+      "summary": "Attach 极了 right after an adjective to mean “extremely / couldn't be more …!”. Never put 很 in front of an adjective that ends in 极了.",
+      "examples": [
+        { "zh": "烤鸭好吃极了！", "pinyin": "Kǎoyā hǎochī jíle!", "en": "The roast duck is insanely delicious!" },
+        { "zh": "收到大家的祝福，我高兴极了！", "pinyin": "Shōudào dàjiā de zhùfú, wǒ gāoxìng jíle!", "en": "Receiving everyone's wishes, I'm thrilled beyond words!" }
+      ]
+    },
+    {
+      "id": "g30-dang-shihou",
+      "title": "Framing moments with 当…的时候",
+      "formula": "(当) + [Event / Time Clause] + 的时候，[Main Clause]",
+      "summary": "Wrap a scene or memory inside 当…的时候 (“when …”) to set the stage before telling what happened.",
+      "examples": [
+        { "zh": "当我刚学汉语的时候，连声调都分不清。", "pinyin": "Dāng wǒ gāng xué Hànyǔ de shíhou, lián shēngdiào dōu fēnbuqīng.", "en": "When I first started learning Chinese, I couldn't even tell the tones apart." },
+        { "zh": "当回忆起这一年的时候，我开心极了。", "pinyin": "Dāng huíyì qǐ zhè yì nián de shíhou, wǒ kāixīn jíle.", "en": "When I look back on this year, I feel so happy." }
+      ]
+    }
+  ],
+  "pattern": {
+    "formula": "[Person] + [Experience]过 + [Activity]",
+    "slots": [
+      {
+        "id": "person",
+        "label": "Person",
+        "options": [
+          { "zh": "我", "pinyin": "Wǒ", "en": "I" },
+          { "zh": "我从来没", "pinyin": "Wǒ cónglái méi", "en": "I have never" },
+          { "zh": "你", "pinyin": "Nǐ", "en": "You" }
+        ]
+      },
+      {
+        "id": "exp",
+        "label": "Verb + 过",
+        "options": [
+          { "zh": "当过", "pinyin": "dāng guo", "en": "worked as" },
+          { "zh": "去过", "pinyin": "qù guo", "en": "been to" },
+          { "zh": "吃过", "pinyin": "chī guo", "en": "tried" }
+        ]
+      },
+      {
+        "id": "obj",
+        "label": "Experience",
+        "options": [
+          { "zh": "英语老师", "pinyin": "Yīngyǔ lǎoshī", "en": "an English teacher" },
+          { "zh": "长城", "pinyin": "Chángchéng", "en": "the Great Wall" },
+          { "zh": "北京烤鸭", "pinyin": "Běijīng kǎoyā", "en": "Peking duck" }
+        ]
+      }
+    ],
+    "zhTemplate": "{person}{exp}{obj}。",
+    "pinyinTemplate": "{person} {exp} {obj}.",
+    "enTemplate": "{person} {exp} {obj}.",
+    "noteTitle": "Keep 过 even when negating with 没",
+    "noteBody": "Notice how both 我去过 and 我从来没去过 keep 过 right after the verb!"
+  },
+  "dialogue": [
+    {
+      "speaker": "Lin",
+      "chinese": "来中国以前，你工作过吗？",
+      "pinyin": "Lái Zhōngguó yǐqián, nǐ gōngzuò guo ma?",
+      "english": "Before coming to China, had you ever worked?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "工作过！我当过一年英语老师，也当过志愿者。",
+      "pinyin": "Gōngzuò guo! Wǒ dāng guo yì nián Yīngyǔ lǎoshī, yě dāng guo zhìyuànzhě.",
+      "english": "Yes! I worked as an English teacher for a year and also served as a volunteer.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin",
+      "chinese": "真厉害！那你在中国吃过北京烤鸭、看过京剧吗？",
+      "pinyin": "Zhēn lìhai! Nà nǐ zài Zhōngguó chī guo Běijīng kǎoyā, kàn guo Jīngjù ma?",
+      "english": "So impressive! Have you tried Peking duck or seen Peking opera in China?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "北京烤鸭吃过，好吃极了！京剧从来没看过，这周末一起去吧！",
+      "pinyin": "Běijīng kǎoyā chī guo, hǎochī jíle! Jīngjù cónglái méi kàn guo, zhè zhōumò yìqǐ qù ba!",
+      "english": "I've tried Peking duck — insanely delicious! I've never seen Peking opera — let's go together this weekend!",
+      "isLearnerTurn": true
+    }
+  ],
+  "texts": [
+    {
+      "title": "Text 1 · Sharing life experiences",
+      "setting": "Swapping stories over hotpot with Lin at the end of the term.",
+      "lines": [
+        {
+          "speaker": "Lin",
+          "chinese": "来中国以前，你工作过吗？",
+          "pinyin": "Lái Zhōngguó yǐqián, nǐ gōngzuò guo ma?",
+          "english": "Before coming to China, had you ever worked?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "工作过！我当过一年英语老师，也当过志愿者。",
+          "pinyin": "Gōngzuò guo! Wǒ dāng guo yì nián Yīngyǔ lǎoshī, yě dāng guo zhìyuànzhě.",
+          "english": "Yes! I worked as an English teacher for a year and also served as a volunteer.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin",
+          "chinese": "真厉害！那你在中国吃过北京烤鸭、看过京剧吗？",
+          "pinyin": "Zhēn lìhai! Nà nǐ zài Zhōngguó chī guo Běijīng kǎoyā, kàn guo Jīngjù ma?",
+          "english": "So impressive! Have you tried Peking duck or seen Peking opera in China?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "北京烤鸭吃过，好吃极了！京剧从来没看过，这周末一起去吧！",
+          "pinyin": "Běijīng kǎoyā chī guo, hǎochī jíle! Jīngjù cónglái méi kàn guo, zhè zhōumò yìqǐ qù ba!",
+          "english": "I've tried Peking duck — insanely delicious! I've never seen Peking opera — let's go together this weekend!",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Text 2 · Looking back on 30 lessons",
+      "setting": "Celebrating the end of Elementary Comprehensive I with your classmates.",
+      "lines": [
+        {
+          "speaker": "Teacher",
+          "chinese": "同学们，当你们刚开始第一课的时候，还记得只会说“你好”吗？",
+          "pinyin": "Tóngxuémen, dāng nǐmen gāng kāishǐ dì-yī kè de shíhou, hái jìde zhǐ huì shuō “nǐ hǎo” ma?",
+          "english": "Classmates, when you first started Lesson 1, do you remember only knowing how to say “nǐ hǎo”?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "记得！现在学完三十课，我的收获真大，开心极了！",
+          "pinyin": "Jìde! Xiànzài xuéwán sānshí kè, wǒ de shōuhuò zhēn dà, kāixīn jíle!",
+          "english": "I remember! Finishing all 30 lessons now, I've gained so much — I'm thrilled!",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Teacher",
+          "chinese": "你们坚持得非常好！这段学习经历一定会成为美好的回忆。",
+          "pinyin": "Nǐmen jiānchí de fēicháng hǎo! Zhè duàn xuéxí jīnglì yídìng huì chéngwéi měihǎo de huíyì.",
+          "english": "You all persisted wonderfully! This learning journey will surely become a fond memory."
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢老师！未来我还要继续坚持，去挑战HSK考试！",
+          "pinyin": "Xièxie lǎoshī! Wèilái wǒ hái yào jìxù jiānchí, qù tiǎozhàn HSK kǎoshì!",
+          "english": "Thank you, teacher! In the future I'll keep going and take on the HSK exams!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "过",
+      "pinyin": "guò / guo",
+      "meaning": "to pass; experiential marker",
+      "focus": "寸 inside first, then walking radical 辶",
+      "strokeNote": "Write 寸 first, then sweep the walking radical 辶 cleanly around the left and bottom.",
+      "paths": ["M72 72 L156 72", "M128 32 L128 134 L106 122", "M84 94 L104 114", "M36 44 L48 58", "M28 96 L48 96 L44 134", "M24 144 Q64 136 102 154 L168 156"]
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "meaning": "to serve as; when",
+      "focus": "Top 3 strokes + 彐 below",
+      "strokeNote": "Center vertical, left dot, right flick, then the three bars of 彐 neatly below.",
+      "paths": ["M100 28 L100 92", "M54 44 L72 72", "M148 40 L126 74", "M44 96 L154 96 L148 164", "M48 130 L150 130", "M42 164 L148 164"]
+    },
+    {
+      "hanzi": "极",
+      "pinyin": "jí",
+      "meaning": "utmost, extreme (极了)",
+      "focus": "Wood radical 木 + 及",
+      "strokeNote": "Write 木 on the left, then the 3-stroke 及 on the right.",
+      "paths": ["M28 72 L84 72", "M58 28 L58 170", "M58 72 Q46 116 26 144", "M58 94 L80 116", "M114 44 Q106 116 82 166", "M96 44 L154 44 L132 88 L160 88 Q144 136 94 168", "M110 86 Q132 134 170 168"]
+    }
+  ],
+  "builders": [
+    {
+      "id": "l30-was-teacher",
+      "prompt": "Say “I have worked as an English teacher before.”",
+      "english": "I have worked as an English teacher before.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "当过", "pinyin": "dāng guo" },
+        { "zh": "英语", "pinyin": "Yīngyǔ" },
+        { "zh": "老师。", "pinyin": "lǎoshī." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Verb (当) + 过 marks a past life experience."
+    },
+    {
+      "id": "l30-never-been",
+      "prompt": "Say “I have never been to Xi'an.”",
+      "english": "I have never been to Xi'an.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "从来", "pinyin": "cónglái" },
+        { "zh": "没去过", "pinyin": "méi qù guo" },
+        { "zh": "西安。", "pinyin": "Xī'ān." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Keep 过 after 没: 从来没去过!"
+    },
+    {
+      "id": "l30-jile",
+      "prompt": "Say “Peking duck is insanely delicious!”",
+      "english": "Peking duck is extremely delicious!",
+      "tokens": [
+        { "zh": "北京烤鸭", "pinyin": "Běijīng kǎoyā" },
+        { "zh": "好吃", "pinyin": "hǎochī" },
+        { "zh": "极了", "pinyin": "jíle" },
+        { "zh": "！", "pinyin": "" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Adjective + 极了 (no 很 needed!)."
+    },
+    {
+      "id": "l30-when-arrived",
+      "prompt": "Say “When I first arrived in China, I couldn't speak Chinese.”",
+      "english": "When I first arrived in China, I couldn't speak Chinese.",
+      "tokens": [
+        { "zh": "当我刚来中国", "pinyin": "dāng wǒ gāng lái Zhōngguó" },
+        { "zh": "的时候，", "pinyin": "de shíhou," },
+        { "zh": "我不会", "pinyin": "wǒ bú huì" },
+        { "zh": "说汉语。", "pinyin": "shuō Hànyǔ." }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "当 + clause + 的时候 sets the time frame cleanly."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l30-ex-1",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Negate a life experience: “I have never seen Peking opera.”",
+      "sentenceBefore": "我从来没看",
+      "sentenceAfter": "京剧。",
+      "englishHint": "I have never seen Peking opera.",
+      "options": [
+        { "text": "过", "explanation": "Correct! Unlike 了, you ALWAYS keep 过 after 没!" },
+        { "text": "了", "explanation": "Never keep 了 after 没 — and here you need experiential 过." },
+        { "text": "得", "explanation": "得 is for manner complements, not past experiences." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-ex-2",
+      "kind": "fill-blank",
+      "badge": "Fill in the blank",
+      "prompt": "Intensify the adjective: “Eating hotpot in winter feels unbelievably cozy!”",
+      "sentenceBefore": "冬天吃火锅舒服",
+      "sentenceAfter": "！",
+      "englishHint": "Eating hotpot in winter feels extremely cozy!",
+      "options": [
+        { "text": "极了", "explanation": "Spot on! Adj + 极了 = “extremely / beyond words!”." },
+        { "text": "可能", "explanation": "可能 means “maybe”." },
+        { "text": "左右", "explanation": "左右 means “approximately”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-ex-3",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen to the clip. What two roles has the speaker held before?",
+      "audioText": "来中国以前，我当过英语老师，也当过志愿者。",
+      "englishHint": "Before coming to China, I worked as an English teacher and also served as a volunteer.",
+      "options": [
+        { "text": "English teacher and volunteer", "explanation": "Correct! 英语老师 + 志愿者." },
+        { "text": "Tour guide and security guard", "explanation": "Listen for 英语老师 and 志愿者." },
+        { "text": "Host and delivery rider", "explanation": "They worked as an English teacher and volunteer." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-ex-4",
+      "kind": "listening",
+      "badge": "Listening check",
+      "prompt": "Listen carefully. What is the speaker's next goal after finishing all 30 lessons?",
+      "audioText": "学完这三十课，我的收获真大，未来我要继续坚持挑战HSK考试！",
+      "englishHint": "Finishing these 30 lessons, I gained so much — next I'll keep going and take on the HSK exams!",
+      "options": [
+        { "text": "Keep persisting and take on the HSK exams", "explanation": "Yes! 继续坚持挑战HSK考试！" },
+        { "text": "Stop learning Chinese forever", "explanation": "Listen for 继续坚持 (keep persisting) and HSK考试." },
+        { "text": "Move to a new apartment", "explanation": "Their next goal is the HSK exams!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-ex-5",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "A friend asks if you've ever tried Peking duck. Answer enthusiastically with 吃过 + 极了!",
+      "speakerLine": "你吃过北京烤鸭吗？",
+      "englishHint": "Have you ever tried Peking duck?",
+      "options": [
+        { "text": "吃过！味道好极了，我还想再去吃一次！", "explanation": "Spot on! Repeats 吃过 and praises it with 好极了." },
+        { "text": "吃得了。", "explanation": "Answer a 过 question with 吃过 or 没吃过!" },
+        { "text": "我当过北京烤鸭。", "explanation": "Haha, that says “I worked as a Peking duck”!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-ex-6",
+      "kind": "dialogue-reply",
+      "badge": "Complete the exchange",
+      "prompt": "Your teacher congratulates you on completing all 30 lessons of Elementary Comprehensive I!",
+      "speakerLine": "祝贺你学完了全部三十课！这一路坚持得真棒！",
+      "englishHint": "Congratulations on finishing all 30 lessons! You persisted wonderfully along the way!",
+      "options": [
+        { "text": "谢谢老师！这段经历难忘极了，未来我一定会继续加油！", "explanation": "A worthy graduation reply! Uses 难忘极了 + 未来 + 加油!" },
+        { "text": "我从来没学过汉语。", "explanation": "You just finished 30 lessons — celebrate your achievement!" },
+        { "text": "请问，图书馆在哪儿？", "explanation": "Thank your teacher and celebrate!" }
+      ],
+      "answer": 0
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "好极了！",
+      "pinyin": "Hǎo jíle!",
+      "english": "Wonderful / Fantastic!",
+      "context": "Enthusiastic praise"
+    },
+    {
+      "chinese": "未来越来越好！",
+      "pinyin": "Wèilái yuèláiyuè hǎo!",
+      "english": "May the future get better and better!",
+      "context": "Graduation & warm wishes"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l30-words",
+      "title": "Pack your word pocket",
+      "eyebrow": "1 · 16 chapter words",
+      "kind": "words",
+      "intro": "Your final 16 chapter words of Elementary Comprehensive I — covering experiences, memories, and looking ahead!"
+    },
+    {
+      "id": "l30-grammar",
+      "title": "Experiential 过, 极了 & 当…的时候",
+      "eyebrow": "2 · Grammar notes",
+      "kind": "grammar",
+      "intro": "Master V + 过 vs. 了, vivid Adj + 极了, and framing memories with 当…的时候."
+    },
+    {
+      "id": "l30-pattern",
+      "title": "Life experience builder",
+      "eyebrow": "3 · Pattern playground",
+      "kind": "pattern",
+      "intro": "Share things you've done — or never done — using 过."
+    },
+    {
+      "id": "l30-dialogue",
+      "title": "Stories & graduation",
+      "eyebrow": "4 · Conversation corner",
+      "kind": "dialogue",
+      "intro": "Read both Hanzi-first dialogues, including your 30-lesson graduation celebration in Text 2!"
+    },
+    {
+      "id": "l30-characters",
+      "title": "Pass, serve, and utmost",
+      "eyebrow": "5 · Character lab",
+      "kind": "characters",
+      "intro": "Practice stroke order for 过, 当, and 极."
+    },
+    {
+      "id": "l30-builder",
+      "title": "Assemble the sentences",
+      "eyebrow": "6 · Sentence builder",
+      "kind": "builder",
+      "intro": "Build four experiential 过, 极了, and 当…的时候 sentences."
+    },
+    {
+      "id": "l30-exercises",
+      "title": "Chapter exercises",
+      "eyebrow": "7 · Workbook practice",
+      "kind": "exercises",
+      "intro": "Six final workbook drills testing 没…过, 极了, listening, and graduation replies."
+    },
+    {
+      "id": "l30-phrases",
+      "title": "Celebrate the milestone",
+      "eyebrow": "8 · Daily survival phrases",
+      "kind": "phrases",
+      "intro": "Two joyful phrases to celebrate finishing all 30 lessons."
+    },
+    {
+      "id": "l30-challenge",
+      "title": "Your graduation mission",
+      "eyebrow": "9 · Put it together",
+      "kind": "challenge",
+      "intro": "Your final 6 situations of Elementary Comprehensive I — earn your 30th stamp!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "l30-q1",
+      "prompt": "How do you say “I have never been to China”?",
+      "options": [
+        { "text": "我从来没去过中国。", "explanation": "Correct! Keep 过 right after the verb even with 没." },
+        { "text": "我从来没去中国。", "explanation": "Without 过, it misses the “have ever” life-experience meaning." },
+        { "text": "我从来不去过中国。", "explanation": "Always negate 过 with 没, never 不!" }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-q2",
+      "prompt": "Which sentence uses 极了 correctly?",
+      "options": [
+        { "text": "这里的风景美极了！", "explanation": "Spot on! Adj + 极了 (with no 很!)." },
+        { "text": "这里的风景很美极了！", "explanation": "Never combine 很 and 极了 together." },
+        { "text": "这里的风景极了美！", "explanation": "极了 always goes AFTER the adjective." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-q3",
+      "prompt": "What is the key difference between 他去中国了 and 他去过中国?",
+      "options": [
+        { "text": "去中国了 = went (might still be there); 去过中国 = has been there before (and returned)", "explanation": "Exactly right! 过 implies a past life experience that is now complete." },
+        { "text": "去中国了 is negative; 去过中国 is positive", "explanation": "Both are affirmative — the difference is current state vs. past experience." },
+        { "text": "They mean the exact same thing", "explanation": "去过 specifically means you visited and are no longer there." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-q4",
+      "prompt": "How do you frame “When I first started learning Chinese”?",
+      "options": [
+        { "text": "当我刚学汉语的时候", "explanation": "Spot on! 当 + clause + 的时候." },
+        { "text": "的时候当我刚学汉语", "explanation": "的时候 always closes the time clause." },
+        { "text": "通过我刚学汉语的时候", "explanation": "Use 当…的时候 for “when…”." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-q5",
+      "prompt": "What does 坚持 mean?",
+      "options": [
+        { "text": "To persist / stick with it", "explanation": "Yes! The secret to mastering Mandarin." },
+        { "text": "To give up", "explanation": "Giving up is 放弃." },
+        { "text": "To rehearse", "explanation": "Rehearsing is 排练." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "l30-q6",
+      "prompt": "What does 收获 mean in “学完这三十课，我的收获真大”?",
+      "options": [
+        { "text": "Gain / harvest / takeaway", "explanation": "Correct! Congratulations on completing all 30 lessons!" },
+        { "text": "Homework", "explanation": "Homework is 作业." },
+        { "text": "Ticket", "explanation": "Ticket is 票." }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,74 +1,174 @@
 "use client";
 
-import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
-import { AudioPromptPlayer } from '@/components/exam/AudioPromptPlayer';
-import { ChineseLesson, gradeLessonAnswer } from '@/lib/chinese-course';
-import { COURSE_PROGRESS_KEY, CourseProgress, completeLessonStep, completedLessonSteps, readCourseProgress } from '@/lib/chinese-course-progress';
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 
-function Voice({ text }: { text: string }) {
-  return <div className="learn-voice"><AudioPromptPlayer audioUrl={null} speechText={text} label="Hear it in Chinese" /><small>Browser practice voice · listen, then say it yourself</small></div>;
-}
+import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
+import { ChineseLesson } from "@/lib/chinese-course";
+import {
+  COURSE_PROGRESS_KEY,
+  CourseProgress,
+  completeLessonStep,
+  completedLessonSteps,
+  mergeCourseProgress,
+  readCourseProgress,
+} from "@/lib/chinese-course-progress";
+import { PINYIN_PREF_KEY } from "@/lib/chinese-tones";
 
-const tones = [
-  { syllable: 'mā', word: '妈', meaning: 'mother', shape: 'M20 25 L180 25', hint: 'First tone · high and level. Imagine holding one steady musical note.' },
-  { syllable: 'má', word: '麻', meaning: 'hemp', shape: 'M20 80 L180 20', hint: 'Second tone · rise upward, like a curious “Really?”' },
-  { syllable: 'mǎ', word: '马', meaning: 'horse', shape: 'M20 45 Q95 125 180 30', hint: 'Third tone · go low. In careful practice it dips and rises; in conversation it often stays low.' },
-  { syllable: 'mà', word: '骂', meaning: 'scold', shape: 'M20 20 L180 90', hint: 'Fourth tone · fall sharply, like a firm “Stop!”' },
+import { PinyinProvider, RubyText } from "./steps/shared";
+import { PhoneticsLab } from "./steps/PhoneticsLab";
+import { WordPocket } from "./steps/WordPocket";
+import { GrammarNotes } from "./steps/GrammarNotes";
+import { PatternPlayground } from "./steps/PatternPlayground";
+import { Conversation } from "./steps/Conversation";
+import { CharacterLab } from "./steps/CharacterLab";
+import { SentenceBuilder } from "./steps/SentenceBuilder";
+import { ExerciseWorkbook } from "./steps/ExerciseWorkbook";
+import { DailyPhrases } from "./steps/DailyPhrases";
+import { Challenge } from "./steps/Challenge";
+
+const PINYIN_NUDGE_DISMISSED_KEY = "mandario:pinyin-nudge-dismissed:v1";
+const TEXT_SIZE_PREF_KEY = "mandario:learn-text-size:v1";
+
+type LearnTextSize = "md" | "lg" | "xl";
+
+const TEXT_SIZE_OPTIONS: { id: LearnTextSize; label: string; title: string }[] = [
+  { id: "md", label: "A", title: "Standard text size" },
+  { id: "lg", label: "A+", title: "Large text size" },
+  { id: "xl", label: "A++", title: "Extra large text size" },
 ];
-function TonePlayground() {
-  const [selected, select] = useState(0);
-  const tone = tones[selected];
-  return <><div className="learn-tones">{tones.map((item, i) => <button key={item.syllable} aria-pressed={i === selected} onClick={() => select(i)}><svg viewBox="0 0 200 120" aria-hidden="true"><path d={item.shape} fill="none" stroke="currentColor" strokeWidth="9" strokeLinecap="round" /></svg><strong>{item.syllable}</strong><span>{i + 1} · {item.meaning}</span></button>)}</div><div className="learn-note"><strong>Same syllable, a different meaning.</strong><p>{tone.hint}</p></div><Voice text={tone.word} /><p className="learn-note">Hello has a little sound trick: we write <b>nǐ hǎo</b>, but before another third tone, the first one sounds more like <b>ní</b>. Listen to 你好 as a whole phrase.</p></>;
-}
-function WordPocket({ lesson }: { lesson: ChineseLesson }) {
-  const [open, setOpen] = useState<string[]>([]);
-  const [selected, select] = useState(lesson.words[0].hanzi);
-  return <><div className="learn-words">{lesson.words.map(word => <button key={word.hanzi} aria-pressed={open.includes(word.hanzi)} onClick={() => { select(word.hanzi); setOpen(old => old.includes(word.hanzi) ? old.filter(x => x !== word.hanzi) : [...old, word.hanzi]); }}><span lang="zh-CN" className="learn-hanzi">{word.hanzi}</span><span>{word.pinyin}</span>{open.includes(word.hanzi) ? <><strong>{word.meaning}</strong><small>{word.hint}</small></> : <small>Tap to discover ↗</small>}</button>)}</div><Voice text={selected} /></>;
-}
-function Conversation({ lesson }: { lesson: ChineseLesson }) {
-  const [english, showEnglish] = useState(true);
-  const [pinyin, showPinyin] = useState(true);
-  const [line, select] = useState(0);
-  return <><div className="learn-controls"><label><input type="checkbox" checked={english} onChange={e => showEnglish(e.target.checked)} /> English hints</label><label><input type="checkbox" checked={pinyin} onChange={e => showPinyin(e.target.checked)} /> Pinyin</label></div><div className="learn-dialogue">{lesson.dialogue.map((item, i) => <button key={i} aria-pressed={line === i} onClick={() => select(i)}><small>{item.speaker}</small><strong lang="zh-CN">{item.chinese}</strong>{pinyin && <span>{item.pinyin}</span>}{english && <span>{item.english}</span>}</button>)}</div><Voice text={lesson.dialogue[line].chinese} /><p className="learn-note">Your turn: hide the hints and act out both parts. A small conversation counts!</p></>;
-}
-const characters = [
-  { hanzi: '一', meaning: 'one · yī', paths: ['M35 100 L165 100'] },
-  { hanzi: '二', meaning: 'two · èr', paths: ['M55 65 L145 65', 'M30 135 L170 135'] },
-  { hanzi: '十', meaning: 'ten · shí', paths: ['M30 85 L170 85', 'M100 30 L100 170'] },
-];
-function CharacterLab() {
-  const [selected, select] = useState(0);
-  const [strokes, setStrokes] = useState(0);
-  const character = characters[selected];
-  return <><div className="learn-controls">{characters.map((item, i) => <button aria-pressed={i === selected} key={item.hanzi} onClick={() => { select(i); setStrokes(0); }}>{item.hanzi}</button>)}</div><div className="learn-character"><svg viewBox="0 0 200 200" role="img" aria-label={`${character.hanzi}: ${strokes} of ${character.paths.length} strokes shown`}><path d="M0 100H200 M100 0V200 M0 0L200 200 M200 0L0 200" stroke="#d8cec0" strokeDasharray="5 5" fill="none" />{character.paths.slice(0, strokes).map((path, i) => <path className="learn-stroke" key={`${selected}-${i}`} d={path} stroke="#bd4938" strokeWidth="12" strokeLinecap="round" fill="none" />)}</svg><div><h3>{character.meaning}</h3><p>Horizontal strokes travel left → right. In 二, write the top line first. In 十, write the horizontal before the vertical.</p><button className="learn-action" onClick={() => setStrokes(strokes === character.paths.length ? 0 : strokes + 1)}>{strokes === character.paths.length ? 'Replay from the beginning' : `Draw stroke ${strokes + 1}`}</button><p>Trace the strokes with your finger or try them on paper.</p></div></div></>;
-}
-const months = [{n:1,zh:'一',py:'yī'},{n:5,zh:'五',py:'wǔ'},{n:8,zh:'八',py:'bā'},{n:12,zh:'十二',py:'shí èr'}];
-const days = [{n:3,zh:'三',py:'sān'},{n:8,zh:'八',py:'bā'},{n:15,zh:'十五',py:'shí wǔ'},{n:21,zh:'二十一',py:'èr shí yī'}];
-function DateBuilder() {
-  const [month, setMonth] = useState(1);
-  const [day, setDay] = useState(1);
-  const text = `今天${months[month].zh}月${days[day].zh}号。`;
-  return <><div className="learn-date"><label>Month<select value={month} onChange={e => setMonth(Number(e.target.value))}>{months.map((m,i) => <option key={m.n} value={i}>{m.n}</option>)}</select></label><span>月 →</span><label>Day<select value={day} onChange={e => setDay(Number(e.target.value))}>{days.map((d,i) => <option key={d.n} value={i}>{d.n}</option>)}</select></label><span>号</span></div><div className="learn-date-result"><strong lang="zh-CN">{text}</strong><p>jīn tiān {months[month].py} yuè {days[day].py} hào</p><small>Today is {['January','May','August','December'][month]} {days[day].n}.</small></div><Voice text={text} /><div className="learn-note"><b>Think big → small.</b><p>Month + 月, then day + 号. Chinese dates do not need an English-style “of”. To ask for the missing day, swap its number for 几: 今天几号？</p></div></>;
-}
-function Challenge({ lesson, onPass }: { lesson: ChineseLesson; onPass: () => void }) {
-  const [index, setIndex] = useState(0);
-  const [answer, setAnswer] = useState<number | null>(null);
-  const [finished, finish] = useState(false);
-  const question = lesson.questions[index];
-  const correct = answer !== null && gradeLessonAnswer(question, answer);
-  if (finished) return <div className="learn-celebrate"><span aria-hidden="true">✦</span><h3>Mission accomplished!</h3><p>You worked through every situation. Take your new Chinese into the world.</p><button className="learn-action" onClick={() => {setIndex(0);setAnswer(null);finish(false);}}>Play the mission again</button></div>;
-  return <div className="learn-challenge"><small>Situation {index + 1} / {lesson.questions.length}</small><h3>{question.prompt}</h3>{question.chinese && <p lang="zh-CN" className="learn-hanzi">{question.chinese}</p>}<div className="learn-answers">{question.options.map((option, i) => <button key={i} aria-pressed={answer === i} disabled={correct} onClick={() => setAnswer(i)}><span>{String.fromCharCode(65+i)}</span>{option.text}</button>)}</div><div aria-live="polite">{answer !== null && <p className="learn-note">{correct ? '✦ ' : 'Try another: '}{question.options[answer].explanation}</p>}</div>{correct && <button className="learn-action" onClick={() => {if(index === lesson.questions.length-1){finish(true);onPass();}else{setIndex(index+1);setAnswer(null);}}}>{index === lesson.questions.length-1 ? 'Collect your mission stamp' : 'Next situation →'}</button>}</div>;
-}
 
-export function LessonStudio({ lesson }: { lesson: ChineseLesson }) {
+export function LessonStudio({
+  lesson,
+  nextLesson = null,
+}: {
+  lesson: ChineseLesson;
+  nextLesson?: ChineseLesson | null;
+}) {
   const [progress, setProgress] = useState<CourseProgress>({});
   const headingRef = useRef<HTMLHeadingElement>(null);
   const previousIndex = useRef(0);
   const [index, setIndex] = useState(0);
   const [ready, setReady] = useState(false);
   const [storageError, setStorageError] = useState(false);
-  useEffect(() => {let saved: CourseProgress = {};try {saved=readCourseProgress(localStorage.getItem(COURSE_PROGRESS_KEY));}catch{setStorageError(true);}setProgress(saved);const done=completedLessonSteps(lesson,saved);const next=lesson.steps.findIndex(s=>!done.includes(s.id));setIndex(next<0?0:next);setReady(true);}, [lesson]);
+  const [accountSynced, setAccountSynced] = useState(false);
+  const [showPinyin, setShowPinyin] = useState<boolean>(lesson.defaultPinyin ?? true);
+  const [textSize, setTextSize] = useState<LearnTextSize>("md");
+  const [nudgeDismissed, setNudgeDismissed] = useState(false);
+  const [hardModeToast, setHardModeToast] = useState(false);
+  const [sizeToast, setSizeToast] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    let saved: CourseProgress = {};
+    try {
+      saved = readCourseProgress(localStorage.getItem(COURSE_PROGRESS_KEY));
+      const savedPinyin = localStorage.getItem(PINYIN_PREF_KEY);
+      if (savedPinyin === "0") setShowPinyin(false);
+      else if (savedPinyin === "1") setShowPinyin(true);
+      else setShowPinyin(lesson.defaultPinyin ?? true);
+      const savedSize = localStorage.getItem(TEXT_SIZE_PREF_KEY);
+      if (savedSize === "md" || savedSize === "lg" || savedSize === "xl") {
+        setTextSize(savedSize);
+      }
+      if (sessionStorage.getItem(PINYIN_NUDGE_DISMISSED_KEY) === "1") {
+        setNudgeDismissed(true);
+      }
+    } catch {
+      setStorageError(true);
+    }
+    setProgress(saved);
+    const done = completedLessonSteps(lesson, saved);
+    const next = lesson.steps.findIndex((s) => !done.includes(s.id));
+    setIndex(next < 0 ? 0 : next);
+    setReady(true);
+
+    void fetch("/api/learn/progress")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { authenticated?: boolean; progress?: CourseProgress } | null) => {
+        if (cancelled || !data?.authenticated) return;
+        setAccountSynced(true);
+        const serverProgress = data.progress ?? {};
+        const merged = mergeCourseProgress(serverProgress, saved);
+        setProgress(merged);
+        try {
+          localStorage.setItem(COURSE_PROGRESS_KEY, JSON.stringify(merged));
+        } catch {
+          // Ignore storage error
+        }
+        // Push any local guest stamps up to the signed-in account
+        const hasLocalExtras = Object.entries(saved).some(([slug, steps]) => {
+          const remote = new Set(serverProgress[slug] ?? []);
+          return steps.some((id) => !remote.has(id));
+        });
+        if (hasLocalExtras) {
+          void fetch("/api/learn/progress", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ type: "merge", progress: saved }),
+          }).catch(() => {});
+        }
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+    };
+  }, [lesson]);
+
+  function handleTogglePinyin() {
+    setShowPinyin((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem(PINYIN_PREF_KEY, next ? "1" : "0");
+      } catch {
+        // Ignore storage errors
+      }
+      if (!next) {
+        setHardModeToast(true);
+      } else {
+        setHardModeToast(false);
+      }
+      return next;
+    });
+  }
+
+  function handleTextSizeChange(next: LearnTextSize) {
+    setTextSize(next);
+    const labelMap: Record<LearnTextSize, string> = {
+      md: "Standard (A)",
+      lg: "Large (A+)",
+      xl: "Extra Large (A++)",
+    };
+    setSizeToast(`Reading size set to ${labelMap[next]} — saved across all lessons.`);
+    try {
+      localStorage.setItem(TEXT_SIZE_PREF_KEY, next);
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  useEffect(() => {
+    if (!sizeToast) return;
+    const timer = window.setTimeout(() => setSizeToast(null), 3000);
+    return () => window.clearTimeout(timer);
+  }, [sizeToast]);
+
+  function dismissPinyinNudge() {
+    setNudgeDismissed(true);
+    try {
+      sessionStorage.setItem(PINYIN_NUDGE_DISMISSED_KEY, "1");
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  useEffect(() => {
+    if (!hardModeToast) return;
+    const timer = window.setTimeout(() => setHardModeToast(false), 4000);
+    return () => window.clearTimeout(timer);
+  }, [hardModeToast]);
+
   useEffect(() => {
     if (previousIndex.current !== index) {
       headingRef.current?.focus({ preventScroll: true });
@@ -76,8 +176,306 @@ export function LessonStudio({ lesson }: { lesson: ChineseLesson }) {
       previousIndex.current = index;
     }
   }, [index]);
+
   const done = completedLessonSteps(lesson, progress);
   const step = lesson.steps[index];
-  function markComplete() {const next=completeLessonStep(lesson,progress,step.id);setProgress(next);try{localStorage.setItem(COURSE_PROGRESS_KEY,JSON.stringify(next));}catch{setStorageError(true);}}
-  return <main className={`learn-shell learn-${lesson.color}`}><div className="learn-wrap"><Link href="/learn" className="learn-back">← All adventures</Link><header className="learn-lesson-header"><div><p className="learn-eyebrow">BEGINNER CHINESE · LESSON {lesson.number}</p><h1>{lesson.title}<span lang="zh-CN">{lesson.chinese}</span></h1><p>{lesson.subtitle}</p></div><div className="learn-stamp">{done.length}<span>of {lesson.steps.length} stamps</span></div></header><p className="learn-storage" role="status">{storageError ? 'Storage unavailable: progress lasts for this visit only.' : ready ? 'Progress saved on this device' : 'Loading your trail…'}</p><nav className="learn-trail" aria-label="Lesson activities">{lesson.steps.map((item,i)=><button key={item.id} aria-current={i===index?'step':undefined} onClick={()=>setIndex(i)}><span>{done.includes(item.id)?'✓':i+1}</span>{item.title}</button>)}</nav>{done.length===lesson.steps.length && <div className="learn-note" role="status">✦ Lesson complete! All {lesson.steps.length} stamps collected. You can revisit any activity.</div>}<section className="learn-panel" key={step.id}><p className="learn-eyebrow">{step.eyebrow}</p><h2 ref={headingRef} tabIndex={-1}>{step.title}</h2><p className="learn-intro">{step.intro}</p>{step.kind==='tones' && <TonePlayground />}{step.kind==='words' && <WordPocket lesson={lesson} />}{step.kind==='dialogue' && <Conversation lesson={lesson} />}{step.kind==='characters' && <CharacterLab />}{step.kind==='pattern' && <DateBuilder />}{step.kind==='challenge' && <Challenge lesson={lesson} onPass={markComplete} />}<div className="learn-bottom"><button disabled={index===0} onClick={()=>setIndex(index-1)}>← Previous</button>{step.kind!=='challenge' && <button className="learn-action" disabled={!ready} onClick={()=>{markComplete();setIndex(Math.min(index+1,lesson.steps.length-1));}}>I practised this · collect stamp →</button>}{step.kind==='challenge' && done.includes(step.id) && <Link href="/learn" className="learn-action">Back to adventures →</Link>}</div></section></div></main>;
+
+  function markComplete() {
+    const next = completeLessonStep(lesson, progress, step.id);
+    setProgress(next);
+    try {
+      localStorage.setItem(COURSE_PROGRESS_KEY, JSON.stringify(next));
+    } catch {
+      setStorageError(true);
+    }
+    if (accountSynced) {
+      void fetch("/api/learn/progress", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          type: "step",
+          lessonSlug: lesson.slug,
+          stepId: step.id,
+        }),
+      }).catch(() => {});
+    }
+  }
+
+  const trackHref = lesson.trackId === "hsk-1" ? "/learn?track=hsk-1" : "/learn";
+
+  return (
+    <PinyinProvider showPinyin={showPinyin} trackId={lesson.trackId ?? "elementary-1"}>
+      <main
+        className={`learn-shell learn-${lesson.color} learn-size-${textSize}`}
+        data-text-size={textSize}
+      >
+        <div className="learn-wrap">
+          <div className="learn-top-bar">
+            <Link href={trackHref} className="learn-back" prefetch={false}>
+              ← {lesson.trackId === "hsk-1" ? "Mandario HSK 1" : "All adventures"}
+            </Link>
+            <div className="learn-top-controls">
+              <div
+                className="learn-size-switcher"
+                role="group"
+                aria-label="Lesson text size"
+              >
+                {TEXT_SIZE_OPTIONS.map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    title={opt.title}
+                    aria-pressed={textSize === opt.id}
+                    className={`learn-size-btn ${
+                      textSize === opt.id ? "learn-size-btn-active" : ""
+                    }`}
+                    onClick={() => handleTextSizeChange(opt.id)}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+              <div className="learn-pinyin-wrap">
+              <button
+                type="button"
+                role="switch"
+                aria-checked={showPinyin}
+                className={`learn-pinyin-toggle ${
+                  ready && showPinyin && !nudgeDismissed
+                    ? "learn-pinyin-toggle-nudged"
+                    : ""
+                }`}
+                onClick={handleTogglePinyin}
+              >
+                <span className="learn-pinyin-dot" aria-hidden="true" />
+                <span>Pinyin: {showPinyin ? "On" : "Off"}</span>
+              </button>
+              {ready && showPinyin && !nudgeDismissed && (
+                <span className="learn-tap-finger" aria-hidden="true">
+                  <span className="learn-tap-ring" />
+                  <svg
+                    viewBox="0 0 28 32"
+                    width="24"
+                    height="27"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 2.5C10.6 2.5 9.5 3.6 9.5 5V14.5L7.6 13.1C6.5 12.3 5 12.6 4.3 13.7C3.7 14.6 3.9 15.9 4.7 16.6L11.2 22.8C12.3 23.9 13.8 24.5 15.4 24.5H18.5C21.8 24.5 24.5 21.8 24.5 18.5V13.2C24.5 11.9 23.4 10.8 22.1 10.8C21.5 10.8 20.9 11 20.5 11.4C20.2 10.3 19.2 9.5 18 9.5C17.3 9.5 16.7 9.8 16.2 10.3C15.9 9.3 15 8.6 13.9 8.6C13.7 8.6 13.5 8.6 13.3 8.7V5C13.3 3.6 12.2 2.5 12 2.5Z"
+                      fill="#fff8ea"
+                      stroke="#28261f"
+                      strokeWidth="1.9"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                    <path
+                      d="M14.5 14V11.2M18 14.5V11.8M21.2 15.2V13.1"
+                      stroke="#28261f"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                    />
+                  </svg>
+                </span>
+              )}
+              </div>
+            </div>
+          </div>
+
+          <div className="learn-toast-stack" aria-live="polite">
+            {ready && showPinyin && !nudgeDismissed && (
+              <div className="learn-pinyin-nudge" role="status">
+                <div className="learn-nudge-copy">
+                  <LaoshiMascot mood="tip" size="xs" className="learn-nudge-mascot" />
+                  <span>
+                    <strong>Laoshi’s tip:</strong> Use{" "}
+                    <strong>A / A+ / A++</strong> to resize Hanzi &amp; Pinyin, or flip{" "}
+                    <strong>Pinyin Off</strong>{" "}
+                    {done.length >= 2 || step.kind === "dialogue" || step.kind === "challenge"
+                      ? "to read pure Hanzi like a local!"
+                      : "for an extra challenge — flip it back anytime."}
+                  </span>
+                </div>
+                <div className="learn-nudge-actions">
+                  <button
+                    type="button"
+                    className="learn-nudge-btn"
+                    onClick={handleTogglePinyin}
+                  >
+                    Try Pinyin Off →
+                  </button>
+                  <button
+                    type="button"
+                    className="learn-nudge-dismiss"
+                    aria-label="Dismiss study controls tip"
+                    onClick={dismissPinyinNudge}
+                  >
+                    ×
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {ready && sizeToast && (
+              <div className="learn-pinyin-nudge learn-pinyin-nudge-active" role="status">
+                <div className="learn-nudge-copy">
+                  <span className="learn-nudge-seal" lang="zh-CN">
+                    字号
+                  </span>
+                  <span>{sizeToast}</span>
+                </div>
+                <button
+                  type="button"
+                  className="learn-nudge-dismiss"
+                  aria-label="Dismiss size notification"
+                  onClick={() => setSizeToast(null)}
+                >
+                  ×
+                </button>
+              </div>
+            )}
+
+            {ready && !showPinyin && hardModeToast && (
+              <div className="learn-pinyin-nudge learn-pinyin-nudge-active" role="status">
+                <div className="learn-nudge-copy">
+                  <span className="learn-nudge-seal" lang="zh-CN">
+                    高手
+                  </span>
+                  <span>
+                    Hanzi-only mode on! Reading without training wheels — tap any word if you need a peek.
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  className="learn-nudge-dismiss"
+                  aria-label="Dismiss notification"
+                  onClick={() => setHardModeToast(false)}
+                >
+                  ×
+                </button>
+              </div>
+            )}
+          </div>
+
+          <header className="learn-lesson-header">
+            <div>
+              <p className="learn-eyebrow">
+                {lesson.trackId === "hsk-1" ? "MANDARIO HSK 1 · " : ""}UNIT {lesson.unitNumber} · LESSON {lesson.number}
+              </p>
+              <h1>
+                {lesson.title}
+                <span lang="zh-CN">
+                  <RubyText text={lesson.chinese} />
+                </span>
+              </h1>
+              <p>
+                <RubyText text={lesson.subtitle} />
+              </p>
+            </div>
+            <div className="learn-stamp">
+              {done.length}
+              <span>of {lesson.steps.length} stamps</span>
+            </div>
+          </header>
+
+        <p className="learn-storage" role="status">
+          {accountSynced
+            ? "Progress synced to your account"
+            : storageError
+              ? "Storage unavailable: progress lasts for this visit only."
+              : ready
+                ? "Progress saved on this device"
+                : "Loading your trail…"}
+        </p>
+
+        <nav className="learn-trail" aria-label="Lesson activities">
+          {lesson.steps.map((item, idx) => (
+            <button
+              key={item.id}
+              type="button"
+              aria-current={idx === index ? "step" : undefined}
+              onClick={() => setIndex(idx)}
+            >
+              <span>{done.includes(item.id) ? "✓" : idx + 1}</span>
+              <RubyText text={item.title} />
+            </button>
+          ))}
+        </nav>
+
+        {done.length === lesson.steps.length && (
+          <div className="learn-note" role="status">
+            ✦ Lesson complete! All {lesson.steps.length} stamps collected. You can revisit any
+            activity{nextLesson ? ` or continue to Lesson ${nextLesson.number}.` : "."}
+          </div>
+        )}
+
+        <section className="learn-panel" key={step.id}>
+          <p className="learn-eyebrow">{step.eyebrow}</p>
+          <h2 ref={headingRef} tabIndex={-1}>
+            <RubyText text={step.title} />
+          </h2>
+          <p className="learn-intro">
+            <RubyText text={step.intro} />
+          </p>
+
+          {step.kind === "phonetics" && lesson.phonetics && (
+            <PhoneticsLab phonetics={lesson.phonetics} />
+          )}
+          {step.kind === "words" && <WordPocket lesson={lesson} />}
+          {step.kind === "grammar" && lesson.grammar && (
+            <GrammarNotes points={lesson.grammar} />
+          )}
+          {step.kind === "pattern" && lesson.pattern && (
+            <PatternPlayground pattern={lesson.pattern} />
+          )}
+          {step.kind === "dialogue" && <Conversation lesson={lesson} />}
+          {step.kind === "characters" && lesson.characters && (
+            <CharacterLab characters={lesson.characters} />
+          )}
+          {step.kind === "builder" && lesson.builders && (
+            <SentenceBuilder items={lesson.builders} />
+          )}
+          {step.kind === "exercises" && lesson.exercises && (
+            <ExerciseWorkbook items={lesson.exercises} />
+          )}
+          {step.kind === "phrases" && lesson.phrases && (
+            <DailyPhrases phrases={lesson.phrases} />
+          )}
+          {step.kind === "challenge" && (
+            <Challenge lesson={lesson} nextLesson={nextLesson} onPass={markComplete} />
+          )}
+
+          <div className="learn-bottom">
+            <button
+              type="button"
+              disabled={index === 0}
+              onClick={() => setIndex((prev) => prev - 1)}
+            >
+              ← Previous
+            </button>
+
+            {step.kind !== "challenge" && (
+              <button
+                type="button"
+                className="learn-action"
+                disabled={!ready}
+                onClick={() => {
+                  markComplete();
+                  setIndex((prev) => Math.min(prev + 1, lesson.steps.length - 1));
+                }}
+              >
+                I practised this · collect stamp →
+              </button>
+            )}
+
+            {step.kind === "challenge" && done.includes(step.id) && (
+              <Link href={trackHref} className="learn-action" prefetch={false}>
+                {lesson.trackId === "hsk-1" ? "Back to HSK 1 →" : "Back to adventures →"}
+              </Link>
+            )}
+          </div>
+        </section>
+      </div>
+    </main>
+    </PinyinProvider>
+  );
 }

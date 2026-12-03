@@ -1,0 +1,234 @@
+"use client";
+
+import Link from "next/link";
+import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
+import type { ChineseLesson, CourseTrack } from "@/lib/chinese-course";
+import { BookShelfHero, type ShelfVolumeMeta } from "./BookShelfHero";
+import "./course-library.css";
+
+function makeVolumeBook(
+  level: number,
+  slug: string,
+  chinese: string,
+  pinyin: string,
+  title: string,
+  subtitle: string,
+  color: ChineseLesson["color"],
+  goals: string[],
+): ChineseLesson {
+  return {
+    trackId: "hsk-1",
+    slug,
+    number: level,
+    unitNumber: level,
+    title,
+    chinese,
+    pinyin,
+    subtitle,
+    minutes: 20,
+    color,
+    defaultPinyin: true,
+    goals,
+    phonetics: {
+      mode: "tones",
+      items: [],
+      tipTitle: "",
+      tipBody: "",
+    },
+    words: [],
+    dialogue: [],
+    steps: [],
+    questions: [],
+  };
+}
+
+export function HskLevelsLanding({ hsk1Track }: { hsk1Track: CourseTrack }) {
+  const hsk1Total = hsk1Track.units.reduce(
+    (sum, unit) => sum + unit.lessons.length,
+    0,
+  );
+  const hsk1Ready = hsk1Track.lessons.length;
+
+  const hskVolumeBooks: ChineseLesson[] = [
+    makeVolumeBook(
+      1,
+      "hsk-vol-1",
+      "实用汉语 一级",
+      "HSK 1 · 150 words",
+      "Mandario HSK 1",
+      "Greetings, numbers, clock times, family, neighborhood spots, and daily essentials.",
+      "coral",
+      [
+        "150 core HSK 1 words across 12 real-world missions",
+        "Studio-clear native Mandarin audio with 4-tone pronunciation labs",
+        "Interactive stroke practice, sentence builders & checkpoints",
+      ],
+    ),
+    makeVolumeBook(
+      2,
+      "hsk-vol-2",
+      "实用汉语 二级",
+      "HSK 2 · 300 words",
+      "Mandario HSK 2",
+      "Everyday comparisons, travel plans, health, hobbies, and natural compound sentences.",
+      "jade",
+      [
+        "300 cumulative HSK 2 words & everyday comparisons",
+        "Travel, shopping, health, and weekend conversations",
+        "Opening after Mandario HSK 1 completes",
+      ],
+    ),
+    makeVolumeBook(
+      3,
+      "hsk-vol-3",
+      "实用汉语 三级",
+      "HSK 3 · 600 words",
+      "Mandario HSK 3",
+      "Intermediate conversation, 把/被 structures, directional complements, and work life.",
+      "blue",
+      [
+        "600 cumulative HSK 3 words & intermediate grammar",
+        "把 / 被 sentences and directional complements",
+        "Queued in the HSK 1–6 expansion",
+      ],
+    ),
+    makeVolumeBook(
+      4,
+      "hsk-vol-4",
+      "实用汉语 四级",
+      "HSK 4 · 1,200 words",
+      "Mandario HSK 4",
+      "Fluent opinions, idiomatic connectors, workplace discussions, and longer reading.",
+      "amber",
+      [
+        "1,200 cumulative words & idiomatic connectors",
+        "Workplace, culture, and opinion discussions",
+        "Queued in the HSK 1–6 expansion",
+      ],
+    ),
+    makeVolumeBook(
+      5,
+      "hsk-vol-5",
+      "实用汉语 五级",
+      "HSK 5 · 2,500 words",
+      "Mandario HSK 5",
+      "Near-synonym nuances (词语辨析), cultural essays, news reading, and formal expression.",
+      "coral",
+      [
+        "2,500 cumulative words & 词语辨析 synonym comparisons",
+        "Long-form reading, essays, and formal register",
+        "Queued in the HSK 1–6 expansion",
+      ],
+    ),
+    makeVolumeBook(
+      6,
+      "hsk-vol-6",
+      "实用汉语 六级",
+      "HSK 6 · 5,000+ words",
+      "Mandario HSK 6",
+      "Advanced academic reading, formal style mastery, and HSK 6 缩写 summary practice.",
+      "blue",
+      [
+        "5,000+ words & advanced literary/news comprehension",
+        "Timed 缩写 (read-and-summarize) writing studio",
+        "Queued in the HSK 1–6 expansion",
+      ],
+    ),
+  ];
+
+  const volumeMeta: Record<string, ShelfVolumeMeta> = {
+    "hsk-vol-1": {
+      href: "/learn?track=hsk-1",
+      ctaLabel: "OPEN HSK 1 BOOKSHELF →",
+      badgeText: `${hsk1Ready}/${hsk1Total} LIVE`,
+      spineTag: "HSK1",
+      captionMeta: `LEVEL 1 · 150 WORDS · ${hsk1Ready} OF ${hsk1Total} LESSONS LIVE`,
+      previewLabel: "PREVIEW LEVEL / 预览",
+      isSoon: false,
+    },
+    "hsk-vol-2": {
+      ctaLabel: "COMING SOON",
+      badgeText: "COMING SOON",
+      spineTag: "HSK2",
+      captionMeta: "LEVEL 2 · 300 WORDS · QUEUED",
+      previewLabel: "PREVIEW LEVEL / 预览",
+      isSoon: true,
+    },
+    "hsk-vol-3": {
+      ctaLabel: "COMING SOON",
+      badgeText: "COMING SOON",
+      spineTag: "HSK3",
+      captionMeta: "LEVEL 3 · 600 WORDS · QUEUED",
+      previewLabel: "PREVIEW LEVEL / 预览",
+      isSoon: true,
+    },
+    "hsk-vol-4": {
+      ctaLabel: "COMING SOON",
+      badgeText: "COMING SOON",
+      spineTag: "HSK4",
+      captionMeta: "LEVEL 4 · 1,200 WORDS · QUEUED",
+      previewLabel: "PREVIEW LEVEL / 预览",
+      isSoon: true,
+    },
+    "hsk-vol-5": {
+      ctaLabel: "COMING SOON",
+      badgeText: "COMING SOON",
+      spineTag: "HSK5",
+      captionMeta: "LEVEL 5 · 2,500 WORDS · QUEUED",
+      previewLabel: "PREVIEW LEVEL / 预览",
+      isSoon: true,
+    },
+    "hsk-vol-6": {
+      ctaLabel: "COMING SOON",
+      badgeText: "COMING SOON",
+      spineTag: "HSK6",
+      captionMeta: "LEVEL 6 · 5,000+ WORDS · QUEUED",
+      previewLabel: "PREVIEW LEVEL / 预览",
+      isSoon: true,
+    },
+  };
+
+  return (
+    <div className="learn-page">
+      <div className="lib-track-topbar lib-track-topbar-dark">
+        <div
+          className="lib-track-topbar-inner"
+          role="navigation"
+          aria-label="Course library navigation"
+        >
+          <Link href="/learn" prefetch={false} className="lib-back-link">
+            ← All Course Books
+          </Link>
+          <Link
+            href="/learn?track=elementary-1"
+            prefetch={false}
+            className="lib-switch-link"
+          >
+            Switch to Elementary Comprehensive I →
+          </Link>
+        </div>
+      </div>
+
+      <BookShelfHero
+        key="shelf-hsk-series-dark"
+        theme="dark"
+        lessons={hskVolumeBooks}
+        volumeMeta={volumeMeta}
+        topBadge="MANDARIO HSK SERIES"
+        brandZh="实用汉语 · HSK 1–6"
+        liveBadge={`HSK 1 LIVE · ${hsk1Ready}/${hsk1Total} LESSONS`}
+      />
+
+      <div className="lib-dark-footer">
+        <aside className="lib-tip lib-tip-dark">
+          <LaoshiMascot mood="tip" size="xs" />
+          <div>
+            <strong>Begin with HSK 1:</strong> Select <strong>HSK 1</strong> on
+            the shelf above to start building real-world Mandarin with
+            native-speed audio, tone training, and interactive stroke practice.
+          </div>
+        </aside>
+      </div>
+    </div>
+  );
+}

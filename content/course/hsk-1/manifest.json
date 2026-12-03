@@ -1,0 +1,154 @@
+{
+  "courseId": "hsk-1",
+  "title": "Mandario HSK 1",
+  "subtitle": "12-mission real-world pathway to HSK 1 fluency",
+  "units": [
+    {
+      "number": 1,
+      "title": "Arrival & First Connections",
+      "subtitle": "Greetings, introductions, people around you, and ordering your first cup of tea.",
+      "phase": "Phase 1: Arrival & Connections",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 1,
+          "slug": "hsk1-first-connections",
+          "chinese": "初次见面",
+          "pinyin": "chūcì jiànmiàn",
+          "title": "First connections",
+          "grammarFocus": ["4 tones & sandhi", "你好 vs 您好", "叫 + 什么名字", "谢谢/不客气 · 对不起/没关系"],
+          "status": "ready"
+        },
+        {
+          "number": 2,
+          "slug": "hsk1-people-and-places",
+          "chinese": "朋友与来历",
+          "pinyin": "péngyou yǔ láilì",
+          "title": "People, places & belonging",
+          "grammarFocus": ["是 / 不是", "吗 vs 呢", "哪国人 & 谁", "Possessive 的 & 也"],
+          "status": "ready"
+        },
+        {
+          "number": 3,
+          "slug": "hsk1-cafe-and-numbers",
+          "chinese": "点单与数字",
+          "pinyin": "diǎndān yǔ shùzì",
+          "title": "Café orders & daily numbers",
+          "grammarFocus": ["Numbers & 一 sandhi", "二 vs 两", "Measure words 个 / 杯", "想 + V · 几 vs 多少"],
+          "status": "ready"
+        },
+        {
+          "number": 4,
+          "slug": "hsk1-dates-and-time",
+          "chinese": "几点见面",
+          "pinyin": "jǐ diǎn jiànmiàn",
+          "title": "Clock times & meetup days",
+          "grammarFocus": ["现在几点", "年 / 月 / 号 / 星期", "Time before verb"],
+          "status": "ready"
+        }
+      ],
+      "milestone": {
+        "title": "Milestone 1 · Arrival Check",
+        "summary": "Lock in your Unit 1 core words and tone pairs with spaced-repetition flashcards before moving into daily errands.",
+        "hskLinkLabel": "Practice HSK 1 Flashcards →",
+        "hskHref": "/vocabulary"
+      }
+    },
+    {
+      "number": 2,
+      "title": "Daily Errands & Navigation",
+      "subtitle": "Talking about family, finding nearby places, shopping, and expressing what you can do.",
+      "phase": "Phase 2: Daily Errands & Places",
+      "color": "jade",
+      "lessons": [
+        {
+          "number": 5,
+          "slug": "hsk1-family-and-age",
+          "chinese": "家里几口人",
+          "pinyin": "jiālǐ jǐ kǒu rén",
+          "title": "Family & ages",
+          "grammarFocus": ["有 / 没有", "几口人", "多大了 / 岁"],
+          "status": "ready"
+        },
+        {
+          "number": 6,
+          "slug": "hsk1-around-the-neighborhood",
+          "chinese": "这儿有商店吗",
+          "pinyin": "zhèr yǒu shāngdiàn ma",
+          "title": "Around the neighborhood",
+          "grammarFocus": ["在 + location", "这儿 / 那儿", "上 / 下 / 里"],
+          "status": "ready"
+        },
+        {
+          "number": 7,
+          "slug": "hsk1-shopping-and-fruit",
+          "chinese": "买一点儿水果",
+          "pinyin": "mǎi yìdiǎnr shuǐguǒ",
+          "title": "Market & fruit shopping",
+          "grammarFocus": ["这 / 那 + MW", "一点儿", "太…了"],
+          "status": "ready"
+        },
+        {
+          "number": 8,
+          "slug": "hsk1-skills-and-languages",
+          "chinese": "你会说汉语吗",
+          "pinyin": "nǐ huì shuō Hànyǔ ma",
+          "title": "Languages & everyday skills",
+          "grammarFocus": ["Modal 会 / 能", "说 / 读 / 写", "怎么 + verb"],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Routines, Weather & Travel",
+      "subtitle": "Ongoing actions, weather forecasts, getting across town, and past events with 了.",
+      "phase": "Phase 3: Routines, Weather & Mock Prep",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 9,
+          "slug": "hsk1-daily-routine",
+          "chinese": "你在做什么呢",
+          "pinyin": "nǐ zài zuò shénme ne",
+          "title": "Right now & daily routines",
+          "grammarFocus": ["在 / 正在…呢", "去 + place + V", "上午 / 下午"],
+          "status": "ready"
+        },
+        {
+          "number": 10,
+          "slug": "hsk1-weather-and-seasons",
+          "chinese": "今天天气怎么样",
+          "pinyin": "jīntiān tiānqì zěnmeyàng",
+          "title": "Weather & comfort",
+          "grammarFocus": ["怎么样", "热 / 冷", "会 (forecast)"],
+          "status": "ready"
+        },
+        {
+          "number": 11,
+          "slug": "hsk1-getting-around",
+          "chinese": "坐出租车去车站",
+          "pinyin": "zuò chūzūchē qù chēzhàn",
+          "title": "Getting across town",
+          "grammarFocus": ["坐 / 开 + transport", "回 / 来 / 去", "时候"],
+          "status": "ready"
+        },
+        {
+          "number": 12,
+          "slug": "hsk1-completed-days",
+          "chinese": "昨天我去医院了",
+          "pinyin": "zuótiān wǒ qù yīyuàn le",
+          "title": "Completed actions & calls",
+          "grammarFocus": ["Completed 了", "没 (past negation)", "喂 · phone calls"],
+          "status": "ready"
+        }
+      ],
+      "milestone": {
+        "title": "Milestone 2 · Ready for HSK 1 Full Papers",
+        "summary": "Put all 12 missions to the test with full timed HSK 1 listening and reading mock papers.",
+        "hskLinkLabel": "Take an HSK 1 Mock Paper →",
+        "hskHref": "/hsk-exams/level-1"
+      }
+    }
+  ]
+}

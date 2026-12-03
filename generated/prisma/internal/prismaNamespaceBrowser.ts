@@ -64,7 +64,11 @@ export const ModelName = {
   PageView: 'PageView',
   AuditLog: 'AuditLog',
   StripeEvent: 'StripeEvent',
-  ExamAccessGrant: 'ExamAccessGrant'
+  ExamAccessGrant: 'ExamAccessGrant',
+  CourseLessonProgress: 'CourseLessonProgress',
+  SavedCourseWord: 'SavedCourseWord',
+  CourseLesson: 'CourseLesson',
+  CourseAudio: 'CourseAudio'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -314,6 +318,66 @@ export const ExamAccessGrantScalarFieldEnum = {
 } as const
 
 export type ExamAccessGrantScalarFieldEnum = (typeof ExamAccessGrantScalarFieldEnum)[keyof typeof ExamAccessGrantScalarFieldEnum]
+
+
+export const CourseLessonProgressScalarFieldEnum = {
+  id: 'id',
+  userId: 'userId',
+  lessonSlug: 'lessonSlug',
+  completedSteps: 'completedSteps',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type CourseLessonProgressScalarFieldEnum = (typeof CourseLessonProgressScalarFieldEnum)[keyof typeof CourseLessonProgressScalarFieldEnum]
+
+
+export const SavedCourseWordScalarFieldEnum = {
+  id: 'id',
+  userId: 'userId',
+  hanzi: 'hanzi',
+  pinyin: 'pinyin',
+  meaning: 'meaning',
+  createdAt: 'createdAt'
+} as const
+
+export type SavedCourseWordScalarFieldEnum = (typeof SavedCourseWordScalarFieldEnum)[keyof typeof SavedCourseWordScalarFieldEnum]
+
+
+export const CourseLessonScalarFieldEnum = {
+  id: 'id',
+  slug: 'slug',
+  trackId: 'trackId',
+  lessonNumber: 'lessonNumber',
+  unitNumber: 'unitNumber',
+  unitTitle: 'unitTitle',
+  title: 'title',
+  chineseTitle: 'chineseTitle',
+  pinyinTitle: 'pinyinTitle',
+  subtitle: 'subtitle',
+  status: 'status',
+  wordCount: 'wordCount',
+  stepCount: 'stepCount',
+  content: 'content',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type CourseLessonScalarFieldEnum = (typeof CourseLessonScalarFieldEnum)[keyof typeof CourseLessonScalarFieldEnum]
+
+
+export const CourseAudioScalarFieldEnum = {
+  id: 'id',
+  trackId: 'trackId',
+  cacheKey: 'cacheKey',
+  voice: 'voice',
+  text: 'text',
+  audioUrl: 'audioUrl',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type CourseAudioScalarFieldEnum = (typeof CourseAudioScalarFieldEnum)[keyof typeof CourseAudioScalarFieldEnum]
 
 
 export const SortOrder = {
