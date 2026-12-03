@@ -12,6 +12,7 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
   const audioTracks: string[] = [];
   const cleanupTracks: string[] = [];
   const vocabCleanupTracks: string[] = [];
+  const syncedCheckpointSlugs: string[] = [];
   let disconnected!: () => void;
   const done = new Promise<void>(resolve => { disconnected = resolve; });
   process.argv = [originalArgv[0], "publish-course-content-db.ts", `--track=${track}`];
@@ -45,6 +46,19 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
           deleteMany: async ({ where }: { where: { trackId: string } }) => { vocabCleanupTracks.push(where.trackId); },
           groupBy: async () => [],
         },
+        examCategory: {
+          upsert: async () => ({ id: "cat-hsk-1-2" }),
+        },
+        exam: {
+          upsert: async ({ where }: { where: { slug: string } }) => {
+            syncedCheckpointSlugs.push(where.slug);
+            return { id: `exam-${where.slug}` };
+          },
+        },
+        question: {
+          upsert: async () => ({}),
+          deleteMany: async () => ({}),
+        },
         $executeRaw: async (strings: TemplateStringsArray, _first: unknown, second: unknown) => {
           if (strings.join("").includes('"course_audio"') && Array.isArray(second)) {
             audioTracks.push(...(second as string[]));
@@ -59,6 +73,7 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
     assert.deepEqual(audioTracks, [track]);
     assert.deepEqual(cleanupTracks, [track]);
     assert.deepEqual(vocabCleanupTracks, [track]);
+    assert.equal(syncedCheckpointSlugs.length, track === "hsk-1" ? 3 : 0);
   } finally {
     process.argv = originalArgv;
   }

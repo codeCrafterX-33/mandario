@@ -2,7 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { auth } from "@clerk/nextjs/server";
 import { ArrowRight, Clock, Layers, ShieldCheck } from "lucide-react";
+import { ExamType } from "@/generated/prisma/enums";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
+import { findHskUnitCheckpointBySlug } from "@/lib/hsk-unit-checkpoints";
 import { prismadb } from "@/lib/prismadb";
 import { ExamPaintedBackground } from "@/components/exam/ExamPaintedBackground";
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
@@ -37,15 +39,39 @@ export default async function ExamDetailPage({
       })
     : null;
 
+  const isCheckpoint = Boolean(findHskUnitCheckpointBySlug(exam.slug));
+  const isQuiz = exam.examType !== ExamType.HSK_MOCK;
+  const backHref = isQuiz
+    ? "/quizzes"
+    : exam.hskLevel
+      ? `/hsk-exams/level-${exam.hskLevel}`
+      : `/hsk-exams/${exam.category.slug}`;
+  const backLabel = isQuiz
+    ? "Focused Quizzes"
+    : exam.hskLevel
+      ? `HSK ${exam.hskLevel}`
+      : exam.category.name;
+  const startLabel = isCheckpoint
+    ? existingAttempt
+      ? "Resume Checkpoint"
+      : "Start Checkpoint"
+    : isQuiz
+      ? existingAttempt
+        ? "Resume Quiz"
+        : "Start Quiz"
+      : existingAttempt
+        ? "Resume Exam"
+        : "Start Exam";
+
   return (
     <main className="exam-detail-page relative isolate min-h-screen overflow-hidden bg-paper px-5 py-16 sm:px-8">
       <ExamPaintedBackground />
       <div className="relative z-10 mx-auto max-w-4xl">
         <Link
           className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700"
-          href={exam.hskLevel ? `/hsk-exams/level-${exam.hskLevel}` : `/hsk-exams/${exam.category.slug}`}
+          href={backHref}
         prefetch={false}>
-          ← {exam.hskLevel ? `HSK ${exam.hskLevel}` : exam.category.name}
+          ← {backLabel}
         </Link>
 
         <GlowingExamCard>
@@ -94,7 +120,7 @@ export default async function ExamDetailPage({
                 className="inline-flex items-center gap-2 rounded-full bg-vermilion-500 px-7 py-3.5 text-base font-bold text-white transition hover:bg-vermilion-600"
                 href={existingAttempt ? `/exam/${exam.slug}/attempt` : `/exam/${exam.slug}/start`}
               prefetch={false}>
-                {existingAttempt ? "Resume Exam" : "Start Exam"} <ArrowRight size={18} />
+                {startLabel} <ArrowRight size={18} />
               </Link>
             ) : (
               <Link

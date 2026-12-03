@@ -5,6 +5,7 @@ import { useState } from "react";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import { ChineseLesson, gradeLessonAnswer } from "@/lib/chinese-course";
+import { getHskUnitCheckpointForLesson } from "@/lib/hsk-unit-checkpoints";
 import { RubyText } from "./shared";
 
 export function Challenge({
@@ -22,6 +23,7 @@ export function Challenge({
 
   const question = lesson.questions[index];
   const correct = answer !== null && gradeLessonAnswer(question, answer);
+  const unitCheckpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
 
   if (finished) {
     return (
@@ -111,6 +113,15 @@ export function Challenge({
           >
             Practice these words in Flashcards →
           </Link>
+          {unitCheckpoint && (
+            <Link
+              href={`/exam/${unitCheckpoint.slug}`}
+              className="learn-action"
+              prefetch={false}
+            >
+              Take Unit {unitCheckpoint.unitNumber} Checkpoint (5 min) →
+            </Link>
+          )}
           {nextLesson && (
             <Link href={`/learn/${nextLesson.slug}`} className="learn-action" prefetch={false}>
               Next: Lesson {nextLesson.number} · {nextLesson.title} →

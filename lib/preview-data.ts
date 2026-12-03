@@ -1,5 +1,6 @@
 import { ExamType } from "@/generated/prisma/enums";
 import type { VocabEntry } from "@/components/vocabulary/VocabularyStudio";
+import { hskUnitCheckpoints } from "@/lib/hsk-unit-checkpoints";
 
 export const previewCategories = [
   {
@@ -73,6 +74,16 @@ export const previewCategories = [
 ];
 
 export const previewQuizzes = [
+  ...hskUnitCheckpoints.map((cp) => ({
+    id: cp.slug,
+    title: cp.title,
+    slug: cp.slug,
+    price: cp.price,
+    duration: cp.duration,
+    questionCount: cp.questions.length,
+    examType: cp.examType,
+    category: { name: "HSK 1–2 Foundations" },
+  })),
   {
     id: "exam-hsk1-listening",
     title: "HSK 1 Listening Drill",

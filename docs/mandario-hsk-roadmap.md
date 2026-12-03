@@ -43,12 +43,9 @@ Tracked project roadmap for Mandario's independently authored **HSK (1–6)** le
   - Synced all HSK 1 & Elementary I lesson words (with DragonHD Cloudinary audio) into Postgres via `npm run course:publish-db`.
   - Added track & lesson-ordered filtering (`/vocabulary?track=hsk-1&lesson=1..12`) in `VocabularyStudio.tsx` and *"Practice these words in Flashcards →"* links at the end of `/learn` lessons (`Challenge.tsx`, `LessonStudio.tsx`).
 
-- [ ] **Milestone 6 — 5-Minute Workbook Checkpoints in `/quizzes` (Idea #4)**
-  - Short unit/milestone drills (10–12 HSK-style listening & reading questions per unit) built from `/learn` HSK 1 lesson vocabulary, grammar, and DragonHD audio:
-    - Unit 1 Checkpoint (Lessons 1–4)
-    - Unit 2 Checkpoint (Lessons 5–8)
-    - Unit 3 Checkpoint (Lessons 9–12)
-  - Bridges `/learn` lessons and full timed mock papers in `/hsk-exams` using the existing `/exam/[slug]` player.
+- [x] **Milestone 6 — 5-Minute Workbook Checkpoints in `/quizzes` (Idea #4)**
+  - Authored 3 original 12-question (5-minute) HSK 1 unit checkpoints (`hsk-1-unit-1-checkpoint` L1–4, `hsk-1-unit-2-checkpoint` L5–8, `hsk-1-unit-3-checkpoint` L9–12) in `lib/hsk-unit-checkpoints.ts` backed by DragonHD Cloudinary audio.
+  - Synced to Postgres via `scripts/publish-course-content-db.ts` (`syncUnitCheckpoints`), featured in `/quizzes` (`app/quizzes/page.tsx`) with `preview-data.ts` offline fallback, and linked from end-of-unit `/learn` lessons (`Challenge.tsx`).
 
 - [ ] **Milestone 7 — HSK 2–6 Bookshelf & HSK 5–6 Synonym / *缩写* Studio (Ideas #1 & #5)**
   - Keep `/learn` as a clean 2-card entry (**Elementary Comprehensive I** vs. **Mandario HSK**). Once HSK 2+ are added, clicking **Mandario HSK** opens the HSK 1–6 level selector (`/learn?track=hsk`) showing all HSK volumes, which then open each level's 3D bookshelf (`/learn?track=hsk-1`, `hsk-2`, etc.).

@@ -12,6 +12,7 @@ import { readFileSync } from 'node:fs';
 import { Prisma } from '../generated/prisma/client';
 import { allCourseLessons, courseTracks, type CourseTrackId } from '../lib/chinese-course';
 import { buildCourseVocabularyEntries } from '../lib/course-vocabulary';
+import { hskUnitCheckpoints } from '../lib/hsk-unit-checkpoints';
 import { prismadb } from '../lib/prismadb';
 
 config({ path: ['.env.local', '.env'], quiet: true });
@@ -198,10 +199,113 @@ async function syncVocabulary() {
   }
 }
 
+async function syncUnitCheckpoints(): Promise<number> {
+  if (requestedTrack && requestedTrack !== 'hsk-1') {
+    return 0;
+  }
+
+  const category = await prismadb.examCategory.upsert({
+    where: { slug: 'hsk-1-2' },
+    create: {
+      name: 'HSK 1–2 Foundations',
+      slug: 'hsk-1-2',
+      description:
+        'Beginner HSK mock exams and drills covering everyday Mandarin, tones, and core 300 words.',
+      hskLevel: 1,
+    },
+    update: {},
+    select: { id: true },
+  });
+
+  for (const checkpoint of hskUnitCheckpoints) {
+    const exam = await prismadb.exam.upsert({
+      where: { slug: checkpoint.slug },
+      create: {
+        categoryId: category.id,
+        title: checkpoint.title,
+        slug: checkpoint.slug,
+        price: 0,
+        duration: checkpoint.duration,
+        questionCount: checkpoint.questions.length,
+        subjects: checkpoint.subjects,
+        hskLevel: checkpoint.hskLevel,
+        examType: checkpoint.examType,
+        allowPinyinToggle: checkpoint.allowPinyinToggle,
+      },
+      update: {
+        categoryId: category.id,
+        title: checkpoint.title,
+        price: 0,
+        duration: checkpoint.duration,
+        questionCount: checkpoint.questions.length,
+        subjects: checkpoint.subjects,
+        hskLevel: checkpoint.hskLevel,
+        examType: checkpoint.examType,
+        allowPinyinToggle: checkpoint.allowPinyinToggle,
+      },
+      select: { id: true },
+    });
+
+    const validQuestionIds: string[] = [];
+    for (let idx = 0; idx < checkpoint.questions.length; idx++) {
+      const q = checkpoint.questions[idx];
+      const qId = `${checkpoint.slug}:q${String(idx + 1).padStart(2, '0')}`;
+      validQuestionIds.push(qId);
+
+      await prismadb.question.upsert({
+        where: { id: qId },
+        create: {
+          id: qId,
+          examId: exam.id,
+          section: q.section,
+          questionText: q.questionText,
+          pinyin: q.pinyin,
+          englishTranslation: q.englishTranslation,
+          audioUrl: q.audioUrl,
+          optionA: q.optionA,
+          optionB: q.optionB,
+          optionC: q.optionC,
+          optionD: q.optionD,
+          optionE: '',
+          optionF: '',
+          correctAnswer: q.correctAnswer,
+          explanation: q.explanation,
+        },
+        update: {
+          examId: exam.id,
+          section: q.section,
+          questionText: q.questionText,
+          pinyin: q.pinyin,
+          englishTranslation: q.englishTranslation,
+          audioUrl: q.audioUrl,
+          optionA: q.optionA,
+          optionB: q.optionB,
+          optionC: q.optionC,
+          optionD: q.optionD,
+          optionE: '',
+          optionF: '',
+          correctAnswer: q.correctAnswer,
+          explanation: q.explanation,
+        },
+      });
+    }
+
+    await prismadb.question.deleteMany({
+      where: {
+        examId: exam.id,
+        id: { notIn: validQuestionIds },
+      },
+    });
+  }
+
+  return hskUnitCheckpoints.length;
+}
+
 async function main() {
   await syncLessons();
   await syncAudio();
   await syncVocabulary();
+  const unitCheckpointsCount = await syncUnitCheckpoints();
 
   const lessonsByTrack = await prismadb.courseLesson.groupBy({
     by: ['trackId'],
@@ -224,6 +328,7 @@ async function main() {
   console.log(
     JSON.stringify({
       ok: true,
+      unitCheckpointsCount,
       lessonsByTrack: lessonsByTrack.map((r) => ({ trackId: r.trackId, count: r._count._all })),
       audioByTrack: audioByTrack.map((r) => ({ trackId: r.trackId, count: r._count._all })),
       vocabularyByTrack: vocabularyByTrack.map((r) => ({
