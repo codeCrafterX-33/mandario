@@ -16,6 +16,7 @@
     "db:deploy": "prisma migrate deploy",
     "db:seed": "tsx prisma/seed.ts",
     "db:validate": "prisma validate",
+    "course:publish-images": "node scripts/publish-course-images-cloudinary.mjs",
     "course:publish-audio": "node scripts/publish-course-audio-cloudinary.mjs",
     "course:publish-db": "tsx scripts/publish-course-content-db.ts",
     "env:check": "node scripts/check-production-env.mjs",

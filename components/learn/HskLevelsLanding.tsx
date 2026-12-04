@@ -42,7 +42,7 @@ function makeVolumeBook(
   };
 }
 
-export function HskLevelsLanding({ hsk1Track }: { hsk1Track: CourseTrack }) {
+export function HskLevelsLanding({ hsk1Track, hsk2Track }: { hsk1Track: CourseTrack; hsk2Track: CourseTrack }) {
   const hsk1Total = hsk1Track.units.reduce(
     (sum, unit) => sum + unit.lessons.length,
     0,
@@ -75,7 +75,7 @@ export function HskLevelsLanding({ hsk1Track }: { hsk1Track: CourseTrack }) {
       [
         "300 cumulative HSK 2 words & everyday comparisons",
         "Travel, shopping, health, and weekend conversations",
-        "Opening after Mandario HSK 1 completes",
+        "Unit 1 ready: four guided lessons with listening and writing",
       ],
     ),
     makeVolumeBook(
@@ -147,12 +147,13 @@ export function HskLevelsLanding({ hsk1Track }: { hsk1Track: CourseTrack }) {
       isSoon: false,
     },
     "hsk-vol-2": {
-      ctaLabel: "COMING SOON",
-      badgeText: "COMING SOON",
+      href: "/learn?track=hsk-2",
+      ctaLabel: "OPEN HSK 2 BOOKSHELF →",
+      badgeText: `${hsk2Track.lessons.length}/12 LIVE`,
       spineTag: "HSK2",
-      captionMeta: "LEVEL 2 · 300 WORDS · QUEUED",
+      captionMeta: `LEVEL 2 · 300-WORD PATHWAY · ${hsk2Track.lessons.length} LESSONS LIVE`,
       previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: true,
+      isSoon: false,
     },
     "hsk-vol-3": {
       ctaLabel: "COMING SOON",
@@ -216,7 +217,7 @@ export function HskLevelsLanding({ hsk1Track }: { hsk1Track: CourseTrack }) {
         volumeMeta={volumeMeta}
         topBadge="MANDARIO HSK SERIES"
         brandZh="实用汉语 · HSK 1–6"
-        liveBadge={`HSK 1 LIVE · ${hsk1Ready}/${hsk1Total} LESSONS`}
+        liveBadge={`HSK 1 · ${hsk1Ready}/${hsk1Total} LIVE | HSK 2 · ${hsk2Track.lessons.length}/12 LIVE`}
       />
 
       <div className="lib-dark-footer">

@@ -143,6 +143,40 @@ export function checkPinyinTyping(
 }
 
 const CORE_GLOSSARY: LessonWord[] = [
+  {"hanzi":"教室","pinyin":"jiàoshì","meaning":"classroom","hint":"The room where a class takes place.","pos":"n."},
+  {"hanzi":"铅笔","pinyin":"qiānbǐ","meaning":"pencil","hint":"Use 一支铅笔 to count a pencil.","pos":"n."},
+  {"hanzi":"第一","pinyin":"dì yī","meaning":"first","hint":"第 turns a number into an ordinal.","pos":"num."},
+  {"hanzi":"早上","pinyin":"zǎoshang","meaning":"morning","hint":"Use for the early part of the day.","pos":"n."},
+  {"hanzi":"起床","pinyin":"qǐ chuáng","meaning":"get up","hint":"A separable verb: 起了床 means got up.","pos":"v."},
+  {"hanzi":"上班","pinyin":"shàng bān","meaning":"go to work; be at work","hint":"Describe a work routine, rather than a particular job.","pos":"v."},
+  {"hanzi":"时间","pinyin":"shí jiān","meaning":"time","hint":"问 有时间吗 to ask whether someone has time.","pos":"n."},
+  {"hanzi":"事情","pinyin":"shìqing","meaning":"matter; thing to do","hint":"Not a physical object; that is 东西.","pos":"n."},
+  {"hanzi":"跑步","pinyin":"pǎo bù","meaning":"run; go running","hint":"跑步 is an activity; 跑得快 describes how someone runs.","pos":"v."},
+  {"hanzi":"游泳","pinyin":"yóu yǒng","meaning":"swim","hint":"A verb-object activity: 游泳游得好 is a natural comment.","pos":"v."},
+  {"hanzi":"运动","pinyin":"yùn dòng","meaning":"exercise; sport","hint":"做运动 means to exercise.","pos":"n./v."},
+  {"hanzi":"打篮球","pinyin":"dǎ lán qiú","meaning":"play basketball","hint":"Use 打 for ball sports played mainly with the hands.","pos":"v."},
+  {"hanzi":"踢足球","pinyin":"tī zú qiú","meaning":"play football","hint":"踢 means to kick.","pos":"v."},
+  {"hanzi":"唱歌","pinyin":"chàng gē","meaning":"sing","hint":"Describe ability with 唱歌唱得好.","pos":"v."},
+  {"hanzi":"跳舞","pinyin":"tiào wǔ","meaning":"dance","hint":"Describe an activity you enjoy.","pos":"v."},
+  {"hanzi":"一起","pinyin":"yì qǐ","meaning":"together","hint":"Place before the activity.","pos":"adv."},
+  {"hanzi":"快乐","pinyin":"kuài lè","meaning":"happy; joyful","hint":"Describe a positive feeling, often in greetings.","pos":"adj."},
+  {"hanzi":"哥哥","pinyin":"gē ge","meaning":"older brother","hint":"The second syllable is light.","pos":"n."},
+  {"hanzi":"弟弟","pinyin":"dì di","meaning":"younger brother","hint":"The second syllable is light.","pos":"n."},
+  {"hanzi":"妹妹","pinyin":"mèi mei","meaning":"younger sister","hint":"Use for a sister younger than the person concerned.","pos":"n."},
+  {"hanzi":"妻子","pinyin":"qīzi","meaning":"wife","hint":"A relationship noun; 妻子 is neutral and respectful.","pos":"n."},
+  {"hanzi":"丈夫","pinyin":"zhàng fu","meaning":"husband","hint":"Do not confuse 丈夫 zhàngfu with 大夫 dàifu.","pos":"n."},
+  {"hanzi":"孩子","pinyin":"hái zi","meaning":"child; children","hint":"Context tells you whether there is one child or more.","pos":"n."},
+  {"hanzi":"女人","pinyin":"nǚ rén","meaning":"woman","hint":"Often 女 is enough as a modifier; 女人 refers to a person.","pos":"n."},
+  {"hanzi":"男人","pinyin":"nán rén","meaning":"man","hint":"Compare 男人 with the modifier 男.","pos":"n."},
+  {"hanzi":"介绍","pinyin":"jiè shào","meaning":"introduce","hint":"给你介绍 means introduce to you.","pos":"v."},
+  {"hanzi":"大家","pinyin":"dà jiā","meaning":"everyone","hint":"Use to address a group.","pos":"pron."},
+  {"hanzi":"开始","pinyin":"kāi shǐ","meaning":"start; begin","hint":"Use for a class, activity, or event beginning.","pos":"v."},
+  {"hanzi":"考试","pinyin":"kǎo shì","meaning":"exam; take an exam","hint":"An event you can prepare for.","pos":"n./v."},
+  {"hanzi":"问题","pinyin":"wèn tí","meaning":"question; problem","hint":"问一个问题 means ask a question.","pos":"n."},
+  {"hanzi":"告诉","pinyin":"gàosu","meaning":"tell","hint":"Put the person being told directly after 告诉.","pos":"v."},
+  {"hanzi":"可以","pinyin":"kě yǐ","meaning":"may; can","hint":"Use for permission or an acceptable possibility.","pos":"modal"},
+  {"hanzi":"希望","pinyin":"xī wàng","meaning":"hope; wish","hint":"Follow with what you hope will happen.","pos":"v."},
+  {"hanzi":"一下","pinyin":"yí xià","meaning":"a little; briefly","hint":"Soften a request such as 问一下.","pos":"complement"},
   { hanzi: "我们", pinyin: "wǒmen", pos: "pron.", meaning: "we, us", hint: "我 + 们 (plural for people)." },
   { hanzi: "你们", pinyin: "nǐmen", pos: "pron.", meaning: "you (plural)", hint: "你 + 们." },
   { hanzi: "他们", pinyin: "tāmen", pos: "pron.", meaning: "they, them", hint: "他 + 们." },
@@ -364,10 +398,21 @@ const STANDALONE_PARTICLE_OVERRIDES: Record<string, { pinyin: string; tone: Mand
   吧: { pinyin: "ba", tone: 5 },
 };
 
-export function annotateChineseWithPinyin(text: string): RubySegment[] {
+export function annotateChineseWithPinyin(text: string, authoredPinyin?: string): RubySegment[] {
   const entries = pinyinPro(text, { type: "all" });
+  const syllables = authoredPinyin
+    ? splitPinyinTokens(authoredPinyin)
+        .filter(token => token.tone !== null)
+        .flatMap(token => splitConcatenatedPinyinToken(token.text))
+    : [];
+  const aligned = syllables.length > 0 && syllables.length === entries.filter(entry => entry.isZh).length;
+  let syllableIndex = 0;
   return entries.map((entry, idx) => {
     if (entry.isZh && entry.pinyin) {
+      if (aligned) {
+        const pinyin = syllables[syllableIndex++];
+        return { char: entry.origin, pinyin, tone: detectPinyinTone(pinyin) };
+      }
       const isIsolated = !entries[idx - 1]?.isZh && !entries[idx + 1]?.isZh;
       const override = isIsolated ? STANDALONE_PARTICLE_OVERRIDES[entry.origin] : undefined;
       if (override) {

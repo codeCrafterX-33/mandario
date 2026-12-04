@@ -60,7 +60,7 @@ export default async function VocabularyPage({
     : [[], []];
 
   const lessonTitleLookup = new Map<string, string>();
-  for (const tid of ["hsk-1", "elementary-1"] as const) {
+  for (const tid of ["hsk-1", "hsk-2", "elementary-1"] as const) {
     for (const item of courseTracks[tid].lessons) {
       lessonTitleLookup.set(`${tid}:${item.number}`, item.title);
     }
@@ -95,6 +95,7 @@ export default async function VocabularyPage({
 
   const lessonDecks: Record<CourseTrackId, ReturnType<typeof getCourseLessonDecks>> = {
     "hsk-1": getCourseLessonDecks("hsk-1"),
+    "hsk-2": getCourseLessonDecks("hsk-2"),
     "elementary-1": getCourseLessonDecks("elementary-1"),
   };
 
@@ -106,7 +107,7 @@ export default async function VocabularyPage({
       : undefined;
 
   const heading = activeLessonDeck
-    ? `${activeTrack === "hsk-1" ? "Mandario HSK 1" : "Elementary I"} · Lesson ${activeLessonDeck.number} Flashcards`
+    ? `${activeTrack ? courseTracks[activeTrack].title : "Elementary I"} · Lesson ${activeLessonDeck.number} Flashcards`
     : level
       ? `HSK ${level} Flashcards & Recall`
       : "HSK 1–6 Flashcards & Recall";

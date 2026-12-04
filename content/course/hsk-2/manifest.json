@@ -1,0 +1,422 @@
+{
+  "courseId": "hsk-2",
+  "title": "Mandario HSK 2",
+  "subtitle": "An original 12-lesson pathway toward 300 cumulative HSK words",
+  "syllabus": "HSK 2.0 · 150 level-specific words (300 cumulative)",
+  "units": [
+    {
+      "number": 1,
+      "title": "Daily Rhythms & Connections",
+      "subtitle": "Make time, share hobbies, introduce family, and prepare for class.",
+      "phase": "Phase 1: Daily Rhythms & Connections",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 1,
+          "slug": "hsk2-routines-and-rest",
+          "title": "A day with room to breathe",
+          "chinese": "每天都有时间",
+          "pinyin": "měi tiān dōu yǒu shí jiān",
+          "grammarFocus": [
+            "每…都…",
+            "正在…呢",
+            "已经…了",
+            "就 vs 才",
+            "是不是 questions",
+            "多 + adjective questions"
+          ],
+          "vocabulary": [
+            "早上",
+            "起床",
+            "上班",
+            "时间",
+            "小时",
+            "每",
+            "忙",
+            "累",
+            "休息",
+            "事情",
+            "晚上",
+            "已经",
+            "就",
+            "正在"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 2,
+          "slug": "hsk2-hobbies-together",
+          "title": "Find your shared rhythm",
+          "chinese": "一起运动吧",
+          "pinyin": "yì qǐ yùn dòng ba",
+          "grammarFocus": [
+            "一起 + verb",
+            "Verb + 得 + degree",
+            "看看 / 休息休息",
+            "吧 suggestions",
+            "…好吗 suggestions"
+          ],
+          "vocabulary": [
+            "跑步",
+            "游泳",
+            "运动",
+            "打篮球",
+            "踢足球",
+            "唱歌",
+            "跳舞",
+            "玩",
+            "一起",
+            "快",
+            "慢",
+            "觉得",
+            "快乐"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 3,
+          "slug": "hsk2-people-in-our-lives",
+          "title": "People in our lives",
+          "chinese": "介绍我的家人",
+          "pinyin": "jiè shào wǒ de jiā rén",
+          "grammarFocus": [
+            "给 + person + verb",
+            "让 + person + verb",
+            "帮 + person + verb",
+            "每…都… review",
+            "是……的 (agent emphasis)",
+            "的 phrases",
+            "让 / 帮 / 给 pivotal sentences"
+          ],
+          "vocabulary": [
+            "哥哥",
+            "姐姐",
+            "弟弟",
+            "妹妹",
+            "妻子",
+            "丈夫",
+            "孩子",
+            "男",
+            "女人",
+            "男人",
+            "女",
+            "姓",
+            "介绍",
+            "大家",
+            "您",
+            "给",
+            "让",
+            "帮",
+            "说话"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 4,
+          "slug": "hsk2-ready-for-class",
+          "title": "A plan for the next class",
+          "chinese": "准备上课",
+          "pinyin": "zhǔn bèi shàng kè",
+          "grammarFocus": [
+            "要…了 / 快…了",
+            "可以 permission",
+            "要 vs 想",
+            "先…再…",
+            "…的时候",
+            "几 / 多 approximate numbers",
+            "要 intention",
+            "一下",
+            "再 + verb"
+          ],
+          "vocabulary": [
+            "准备",
+            "开始",
+            "考试",
+            "课",
+            "题",
+            "问题",
+            "懂",
+            "问",
+            "回答",
+            "告诉",
+            "帮助",
+            "可以",
+            "要",
+            "吧",
+            "希望",
+            "教室",
+            "铅笔",
+            "第一"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Journeys & Everyday Choices",
+      "subtitle": "Navigate, travel, compare choices, and share a meal.",
+      "phase": "Phase 2: Journeys & Everyday Choices",
+      "color": "jade",
+      "lessons": [
+        {
+          "number": 5,
+          "slug": "hsk2-across-town",
+          "title": "Find the way together",
+          "chinese": "从家到车站",
+          "pinyin": "cóng jiā dào chē zhàn",
+          "grammarFocus": [
+            "离",
+            "从…到…",
+            "往 / 向",
+            "到 result",
+            "还 (still)",
+            "呢 question review",
+            "还 (also / still)"
+          ],
+          "vocabulary": [
+            "从",
+            "到",
+            "离",
+            "近",
+            "远",
+            "路",
+            "左边",
+            "右边",
+            "旁边",
+            "走",
+            "公共汽车",
+            "公司",
+            "火车站",
+            "往",
+            "自行车"
+          ],
+          "status": "coming-soon"
+        },
+        {
+          "number": 6,
+          "slug": "hsk2-a-weekend-away",
+          "title": "A weekend away",
+          "chinese": "去年去过那里",
+          "pinyin": "qù nián qù guò nà lǐ",
+          "grammarFocus": [
+            "过 experience",
+            "没…过",
+            "…的时候",
+            "次数 with 次",
+            "不是…吗 rhetorical questions"
+          ],
+          "vocabulary": [
+            "旅游",
+            "去年",
+            "过",
+            "次",
+            "机场",
+            "票",
+            "船",
+            "宾馆",
+            "房间",
+            "门",
+            "进",
+            "出",
+            "外"
+          ],
+          "status": "coming-soon"
+        },
+        {
+          "number": 7,
+          "slug": "hsk2-choosing-at-the-market",
+          "title": "Choose what suits you",
+          "chinese": "这个比那个便宜",
+          "pinyin": "zhè ge bǐ nà ge pián yi",
+          "grammarFocus": [
+            "比",
+            "最",
+            "没有…那么…",
+            "一点儿 comparison",
+            "有点儿",
+            "的 phrases review",
+            "最 superlative",
+            "Verb phrase + 的 modifier"
+          ],
+          "vocabulary": [
+            "比",
+            "最",
+            "便宜",
+            "贵",
+            "卖",
+            "件",
+            "公斤",
+            "百",
+            "千",
+            "零",
+            "两",
+            "长",
+            "高"
+          ],
+          "status": "coming-soon"
+        },
+        {
+          "number": 8,
+          "slug": "hsk2-a-table-for-friends",
+          "title": "A table for friends",
+          "chinese": "一起吃晚饭",
+          "pinyin": "yì qǐ chī wǎn fàn",
+          "grammarFocus": [
+            "除了…以外",
+            "再 + verb",
+            "一下",
+            "好吃 / 好喝",
+            "每 + reduplicated measure word",
+            "Reduplicated measure words"
+          ],
+          "vocabulary": [
+            "服务员",
+            "欢迎",
+            "好吃",
+            "鸡蛋",
+            "牛奶",
+            "面条",
+            "羊肉",
+            "鱼",
+            "西瓜",
+            "咖啡",
+            "再",
+            "一下"
+          ],
+          "status": "coming-soon"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Care, Change & Stories",
+      "subtitle": "Explain reasons, adapt plans, celebrate, and tell your story.",
+      "phase": "Phase 3: Care, Change & Stories",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 9,
+          "slug": "hsk2-feeling-better",
+          "title": "Look after yourself",
+          "chinese": "身体好一点儿了",
+          "pinyin": "shēn tǐ hǎo yì diǎn ér le",
+          "grammarFocus": [
+            "因为…所以…",
+            "别…了",
+            "还",
+            "得 degree review",
+            "怎么 asking for a reason",
+            "对 + person"
+          ],
+          "vocabulary": [
+            "身体",
+            "生病",
+            "药",
+            "眼睛",
+            "洗",
+            "别",
+            "还",
+            "因为",
+            "为什么",
+            "得",
+            "非常",
+            "因为……所以……"
+          ],
+          "status": "coming-soon"
+        },
+        {
+          "number": 10,
+          "slug": "hsk2-changing-skies",
+          "title": "When plans change",
+          "chinese": "虽然下雪但是不冷",
+          "pinyin": "suī rán xià xuě dàn shì bù lěng",
+          "grammarFocus": [
+            "虽然…但是…",
+            "可能",
+            "会 vs 要",
+            "着 continuing state",
+            "不是…吗 review"
+          ],
+          "vocabulary": [
+            "虽然",
+            "但是",
+            "晴",
+            "阴",
+            "雪",
+            "可能",
+            "着",
+            "白",
+            "黑",
+            "红",
+            "颜色",
+            "穿",
+            "虽然……但是……"
+          ],
+          "status": "coming-soon"
+        },
+        {
+          "number": 11,
+          "slug": "hsk2-gifts-and-messages",
+          "title": "Gifts & small surprises",
+          "chinese": "送你一个新手表",
+          "pinyin": "sòng nǐ yí gè xīn shǒu biǎo",
+          "grammarFocus": [
+            "送 / 给",
+            "找 result",
+            "对 / 错",
+            "真 emphasis",
+            "给 as transfer verb",
+            "Result complements: 完 / 到 / 见 / 懂"
+          ],
+          "vocabulary": [
+            "生日",
+            "送",
+            "新",
+            "手表",
+            "手机",
+            "找",
+            "对",
+            "错",
+            "笑",
+            "真",
+            "它",
+            "报纸"
+          ],
+          "status": "coming-soon"
+        },
+        {
+          "number": 12,
+          "slug": "hsk2-tell-your-story",
+          "title": "Tell your own story",
+          "chinese": "我知道你的意思",
+          "pinyin": "wǒ zhī dào nǐ de yì sī",
+          "grammarFocus": [
+            "已经 vs 还",
+            "就 vs 才 review",
+            "第一 sequencing",
+            "Integrated HSK 2 review",
+            "都…了 emphasis",
+            "第 + number",
+            "只 limiting scope"
+          ],
+          "vocabulary": [
+            "等",
+            "知道",
+            "意思",
+            "教室",
+            "铅笔",
+            "第一",
+            "也",
+            "日",
+            "完",
+            "只",
+            "狗",
+            "猫"
+          ],
+          "status": "coming-soon"
+        }
+      ]
+    }
+  ]
+}

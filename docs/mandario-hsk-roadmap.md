@@ -9,7 +9,7 @@ Tracked project roadmap for Mandario's independently authored **HSK (1–6)** le
 - **100% Original Content**: Use HSK proficiency goals, vocabulary, grammar concepts, and everyday situations as a syllabus guide only. Never reproduce textbook pages, illustrations, dialogues, exercises, answer keys, or publisher audio.
 - **Preserve Elementary Track**: Keep `content/course/elementary-1/**` and `/audio/course/*.mp3` intact.
 - **Cumulative Character Scaffolding**: Every CJK character in `builders`, `exercises`, and `questions` must be taught in `words` or `characters` of Lessons `1..N` (plus character names `林, 安, 高, 明`), enforced by `tests/hsk-course.test.ts`.
-- **Official Neural Audio**: Generate static mono MP3s (`-8%` rate, `+6.5 dB` + `alimiter` normalized) via Azure AI Speech (`zh-CN-XiaoxiaoNeural` / `zh-CN-YunxiNeural`) using `scripts/generate-hsk-course-audio.mjs`.
+- **Official Neural Audio**: Use Azure DragonHD (`zh-CN-Xiaochen:DragonHDLatestNeural` / `zh-CN-Yunfan:DragonHDLatestNeural`) via `scripts/generate-hsk-course-audio.mjs`. Preserve learner pacing (`atempo=0.8`, normalized mono 48 kHz / 192k MP3) and explicit unstretched isolated-pronunciation overrides. Audio lives on Cloudinary; local files remain gitignored.
 - **Site Conventions**: Keep `prefetch={false}` on `<Link>` elements and preserve `isClerkConfigured()` / `isDatabaseConfigured()` local-preview fallbacks.
 
 ---
@@ -50,6 +50,19 @@ Tracked project roadmap for Mandario's independently authored **HSK (1–6)** le
 - [ ] **Milestone 7 — HSK 2–6 Bookshelf & HSK 5–6 Synonym / *缩写* Studio (Ideas #1 & #5)**
   - Keep `/learn` as a clean 2-card entry (**Elementary Comprehensive I** vs. **Mandario HSK**). Once HSK 2+ are added, clicking **Mandario HSK** opens the HSK 1–6 level selector (`/learn?track=hsk`) showing all HSK volumes, which then open each level's 3D bookshelf (`/learn?track=hsk-1`, `hsk-2`, etc.).
   - Add dedicated HSK 5–6 near-synonym (*词语辨析*) and HSK 6 summary (*缩写*) practice.
+
+### Milestone 7A — HSK 2 foundation + Unit 1
+
+- [x] Wire `hsk-2` through learning shelves, track-isolated navigation, lesson decks, audio resolution, generation, and track-scoped publishing.
+- [x] Plan 12 original lessons in 3 units. Lessons 1–4 are ready; Lessons 5–12 remain coming soon and have no playable routes.
+- [x] Author Unit 1: routines/rest, shared hobbies, family/introductions, study plans. Each lesson has 9 activities, 2 conversations, 4 stroke-practice characters, 4 builders, 6 workbook exercises, and 6 checkpoint questions.
+- [x] Check source vocabulary/grammar coverage and record provenance in `content/course/hsk-2/source-checklist.json` and `docs/hsk2-course-source-review.md`. The full **plan** assigns all 150 normalized HSK 2.0 headwords; this is not a claim that Unit 1 teaches the whole level.
+- [x] Publish 203 Unit 1 audio clips to Cloudinary and sync 4 lessons, 203 audio records, and 72 lesson-word entries to Postgres (`--track=hsk-2` only).
+- [x] Pass db:validate, typecheck, 131/131 release-snapshot tests, and production build (62/62 generated pages). Focused ESLint and whitespace checks pass. Browser check in local-preview mode confirmed HSK 2 level selection → shelf → Lesson 1 → grammar/word activities, and the audio player entered playback. All 198 local MP3s pass ffprobe. Authenticated production flows were not exercised during local verification. The release snapshot excludes unrelated HSK 1 edits.
+
+Illustrated vocabulary: all 15 HSK 2 Lesson 2 cards have pictures on their revealed sides, using 12 original illustrations (3 are reused with context examples). Optimized 640px WebPs total 651,886 bytes (98.1% smaller than the PNGs), hosted on Cloudinary and synced with the lesson. Five additional example-sentence clips bring HSK 2 audio coverage to 203. See `docs/hsk2-vocabulary-illustrations.md` for asset paths, prompts and compression settings.
+
+Stop after 7A. **7B** authors Unit 2; **7C** authors Unit 3, enforces taught 150/150 coverage plus grammar, and adds three HSK 2 unit checkpoints. HSK 1 and Elementary content remain intact.
 
 ### Intentionally Deferred / Excluded
 - **Post-Exam "Weak Spot → Exact Lesson" Links (Idea #3)**: Deferred until HSK 1–3 courses have broad coverage to link to.

@@ -3,7 +3,7 @@ import { test } from "node:test";
 import path from "node:path";
 import esmock from "esmock";
 
-for (const track of ["hsk-1", "elementary-1"]) {
+for (const track of ["hsk-1", "hsk-2", "elementary-1"]) {
 test(`${track} publishing reads and mutates only the requested track`, async () => {
   const root = process.cwd();
   const originalArgv = process.argv;
@@ -27,9 +27,11 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
         allCourseLessons: [
           { slug: "elementary-hello", trackId: "elementary-1", words: [], steps: [] },
           { slug: "hsk-hello", trackId: "hsk-1", words: [], steps: [] },
+          { slug: "hsk2-hello", trackId: "hsk-2", words: [], steps: [] },
         ],
         courseTracks: {
           "hsk-1": { units: [], lessons: [] },
+          "hsk-2": { units: [], lessons: [] },
           "elementary-1": { units: [], lessons: [] },
         },
       },

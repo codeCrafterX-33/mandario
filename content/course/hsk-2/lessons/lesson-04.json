@@ -1,0 +1,980 @@
+{
+  "trackId": "hsk-2",
+  "slug": "hsk2-ready-for-class",
+  "number": 4,
+  "unitNumber": 1,
+  "title": "A plan for the next class",
+  "chinese": "准备上课",
+  "pinyin": "zhǔn bèi shàng kè",
+  "minutes": 35,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Agree on a study plan, ask a clear question, and get ready for the next class.",
+  "goals": [
+    "Say that class or an exam is about to begin.",
+    "Ask permission with 可以 and express a plan with 要.",
+    "Sequence two actions with 先…再…."
+  ],
+  "words": [
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔn bèi",
+      "meaning": "prepare; plan",
+      "hint": "准备 + verb expresses a plan; 准备考试 means prepare for an exam.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "开始",
+      "pinyin": "kāi shǐ",
+      "meaning": "start; begin",
+      "hint": "Use for a class, activity, or event beginning.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎo shì",
+      "meaning": "exam; take an exam",
+      "hint": "An event you can prepare for.",
+      "pos": "n./v."
+    },
+    {
+      "hanzi": "课",
+      "pinyin": "kè",
+      "meaning": "class; lesson",
+      "hint": "上课 means attend class.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "题",
+      "pinyin": "tí",
+      "meaning": "test question; exercise item",
+      "hint": "Use 做题 for doing exercises.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "问题",
+      "pinyin": "wèn tí",
+      "meaning": "question; problem",
+      "hint": "问一个问题 means ask a question.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "meaning": "understand",
+      "hint": "听懂 means understand what you hear.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "meaning": "ask",
+      "hint": "Name the person or the question after this verb.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "回答",
+      "pinyin": "huí dá",
+      "meaning": "answer; reply",
+      "hint": "Use 回答问题 for answering a question.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "meaning": "tell",
+      "hint": "Put the person being told directly after 告诉.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "帮助",
+      "pinyin": "bāng zhù",
+      "meaning": "help",
+      "hint": "Compare the shorter 帮 + person + action.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kě yǐ",
+      "meaning": "may; can",
+      "hint": "Use for permission or an acceptable possibility.",
+      "pos": "modal"
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "meaning": "want; intend; be going to",
+      "hint": "State an intention or, with 了, an approaching event.",
+      "pos": "modal"
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "meaning": "suggestion particle",
+      "hint": "A soft ending for a shared plan.",
+      "pos": "part."
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xī wàng",
+      "meaning": "hope; wish",
+      "hint": "Follow with what you hope will happen.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "meaning": "first; before doing something else",
+      "hint": "Pair with 再 to sequence a plan.",
+      "pos": "adv."
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaning": "then; again",
+      "hint": "For a later action, not a past repetition.",
+      "pos": "adv."
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "meaning": "soon; fast",
+      "hint": "快…了 says that an event is approaching.",
+      "pos": "adv./adj."
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yí xià",
+      "meaning": "a little; briefly",
+      "hint": "Soften a request such as 问一下.",
+      "pos": "complement"
+    },
+    {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "meaning": "classroom",
+      "hint": "The room where a class takes place.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "铅笔",
+      "pinyin": "qiānbǐ",
+      "meaning": "pencil",
+      "hint": "Use 一支铅笔 to count a pencil.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "第一",
+      "pinyin": "dì yī",
+      "meaning": "first",
+      "hint": "第 turns a number into an ordinal.",
+      "pos": "num."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "An intention",
+        "badge": "Plan",
+        "chinese": "我要上课",
+        "meaning": "I intend to attend class",
+        "hint": "Without final 了, this can state an intention.",
+        "id": "hsk2-l4-sound1",
+        "pinyin": "wǒ yào shàng kè"
+      },
+      {
+        "label": "An approaching event",
+        "badge": "Soon",
+        "chinese": "要上课了",
+        "meaning": "class is about to start",
+        "hint": "Keep the final 了 light; it signals the new situation.",
+        "id": "hsk2-l4-sound2",
+        "pinyin": "yào shàng kè le"
+      },
+      {
+        "label": "A brief question",
+        "badge": "Polite",
+        "chinese": "问一下",
+        "meaning": "ask briefly",
+        "hint": "Keep the request gentle and connected.",
+        "id": "hsk2-l4-sound3",
+        "pinyin": "wèn yí xià"
+      }
+    ],
+    "tipTitle": "Hear the approaching change",
+    "tipBody": "要上课了。快开始了。",
+    "tipAudioText": "要上课了。快开始了。"
+  },
+  "grammar": [
+    {
+      "title": "About to happen: 要…了 / 快…了",
+      "formula": "Event + 要 / 快 + action + 了",
+      "summary": "Use 要…了 or 快…了 for an event approaching now. 了 signals the imminent change rather than a completed past event.",
+      "examples": [
+        {
+          "zh": "要上课了，我们走吧。",
+          "pinyin": "yào shàng kè le ， wǒ men zǒu ba 。",
+          "en": "Class is about to start; let’s go."
+        },
+        {
+          "zh": "考试快开始了。",
+          "pinyin": "kǎo shì kuài kāi shǐ le 。",
+          "en": "The exam is about to begin."
+        }
+      ],
+      "watchOut": "A clock time can be used with 要, but avoid a fixed time between 快 and the action.",
+      "id": "hsk2-l4-g1"
+    },
+    {
+      "title": "Permission: 可以",
+      "formula": "Subject + 可以 + action + 吗",
+      "summary": "可以 asks whether an action is allowed or acceptable. 会 asks about a learned skill; 能 often concerns circumstances or ability.",
+      "examples": [
+        {
+          "zh": "我可以问一个问题吗？",
+          "pinyin": "wǒ kě yǐ wèn yí gè wèn tí ma ？",
+          "en": "May I ask a question?"
+        },
+        {
+          "zh": "你可以帮助我吗？",
+          "pinyin": "nǐ kě yǐ bāng zhù wǒ ma ？",
+          "en": "Can you help me?"
+        }
+      ],
+      "id": "hsk2-l4-g2"
+    },
+    {
+      "title": "Intention: 要 vs 想",
+      "formula": "Subject + 要 / 想 + action",
+      "summary": "想 expresses a wish or thought. 要 often sounds more decided, though context and tone matter.",
+      "examples": [
+        {
+          "zh": "我想学汉语。",
+          "pinyin": "wǒ xiǎng xué hàn yǔ 。",
+          "en": "I would like to learn Chinese."
+        },
+        {
+          "zh": "我明天要上课。",
+          "pinyin": "wǒ míng tiān yào shàng kè 。",
+          "en": "I am going to attend class tomorrow."
+        }
+      ],
+      "watchOut": "For a polite request, 可以…吗 or 请… is usually gentler than a bare 我要.",
+      "id": "hsk2-l4-g3"
+    },
+    {
+      "title": "First, then: 先…再…",
+      "formula": "Subject + 先 + first action + 再 + next action",
+      "summary": "先 sets up the first step. 再 introduces the next action in the plan.",
+      "examples": [
+        {
+          "zh": "我们先看书，再做题。",
+          "pinyin": "wǒ men xiān kàn shū ， zài zuò tí 。",
+          "en": "Let’s read first, then do the exercises."
+        },
+        {
+          "zh": "你先问，我再回答。",
+          "pinyin": "nǐ xiān wèn ， wǒ zài huí dá 。",
+          "en": "You ask first, and then I will answer."
+        }
+      ],
+      "id": "hsk2-l4-g4"
+    },
+    {
+      "id": "hsk2-l4-g5",
+      "title": "A few or a little over: 几 / 多",
+      "formula": "几 + measure word / round number + 多",
+      "summary": "几 can mean a few rather than asking a question. 多 after a round number means a little over that number.",
+      "examples": [
+        {
+          "zh": "我有几个问题。",
+          "pinyin": "wǒ yǒu jǐ gè wèn tí 。",
+          "en": "I have a few questions."
+        },
+        {
+          "zh": "我们班有二十多个学生。",
+          "pinyin": "wǒ men bān yǒu èr shí duō gè xué shēng 。",
+          "en": "Our class has a little over twenty students."
+        }
+      ],
+      "watchOut": "二十多个 means over twenty, not exactly twenty."
+    },
+    {
+      "id": "hsk2-l4-g6",
+      "title": "When something happens: …的时候",
+      "formula": "Action / time phrase + 的时候",
+      "summary": "Place a time clause before the main action to say when it happens.",
+      "examples": [
+        {
+          "zh": "上课的时候，我听老师说汉语。",
+          "pinyin": "shàng kè de shí hòu ， wǒ tīng lǎo shī shuō hàn yǔ 。",
+          "en": "During class, I listen to the teacher speak Chinese."
+        },
+        {
+          "zh": "休息的时候，我喜欢看书。",
+          "pinyin": "xiū xi de shí hòu ， wǒ xǐ huan kàn shū 。",
+          "en": "When I rest, I like reading."
+        }
+      ],
+      "watchOut": "的时候 forms one time phrase; do not leave 的 at the end of the sentence."
+    }
+  ],
+  "pattern": {
+    "formula": "我们先 + action + 再 + action",
+    "slots": [
+      {
+        "id": "first",
+        "label": "First step",
+        "options": [
+          {
+            "zh": "看书",
+            "pinyin": "kàn shū",
+            "en": "read"
+          },
+          {
+            "zh": "休息",
+            "pinyin": "xiū xi",
+            "en": "rest"
+          }
+        ]
+      },
+      {
+        "id": "next",
+        "label": "Next step",
+        "options": [
+          {
+            "zh": "做题",
+            "pinyin": "zuò tí",
+            "en": "do the exercises"
+          },
+          {
+            "zh": "上课",
+            "pinyin": "shàng kè",
+            "en": "attend class"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我们先{first}，再{next}。",
+    "pinyinTemplate": "Wǒmen xiān {first}, zài {next}.",
+    "enTemplate": "Let’s {first} first, then {next}.",
+    "noteTitle": "One plan, two steps",
+    "noteBody": "先 and 再 make the order clear. 再 refers forward to the next action."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Before class",
+      "setting": "You and Lin An prepare a short study session.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "明天要考试了，你准备好了吗？",
+          "pinyin": "míng tiān yào kǎo shì le ， nǐ zhǔn bèi hǎo le ma ？",
+          "english": "The exam is coming tomorrow. Are you ready?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "还没有。我有一个问题不懂。",
+          "pinyin": "hái méi yǒu 。 wǒ yǒu yí gè wèn tí bù dǒng 。",
+          "english": "Not yet. There is one question I do not understand."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我可以帮助你。我们先看书，再做题。",
+          "pinyin": "wǒ kě yǐ bāng zhù nǐ 。 wǒ men xiān kàn shū ， zài zuò tí 。",
+          "english": "I can help you. Let’s read first and then do the exercises.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "好，谢谢你！",
+          "pinyin": "hǎo ， xiè xiè nǐ ！",
+          "english": "Great, thank you!"
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Ask before the bell",
+      "setting": "You ask the teacher a brief question.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "老师，我可以问一下吗？",
+          "pinyin": "lǎo shī ， wǒ kě yǐ wèn yí xià ma ？",
+          "english": "Teacher, may I ask something briefly?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Teacher",
+          "chinese": "可以。你有什么问题？",
+          "pinyin": "kě yǐ 。 nǐ yǒu shén me wèn tí ？",
+          "english": "Of course. What is your question?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我不懂这个字，您可以告诉我吗？",
+          "pinyin": "wǒ bù dǒng zhè ge zì ， nín kě yǐ gào su wǒ ma ？",
+          "english": "I do not understand this character. Could you explain it to me?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Teacher",
+          "chinese": "可以。我们先看这个字。",
+          "pinyin": "kě yǐ 。 wǒ men xiān kàn zhè ge zì 。",
+          "english": "Of course. Let’s look at this character first."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaning": "open; start",
+      "focus": "Two bars above left-falling and vertical strokes.",
+      "strokeNote": "Write both horizontal strokes first; add the left-falling stroke, then the upright on the right.",
+      "paths": [
+        "M45 40 L155 40",
+        "M25 85 L175 85",
+        "M75 40 Q80 140 40 175",
+        "M130 40 L130 180"
+      ]
+    },
+    {
+      "hanzi": "习",
+      "pinyin": "xí",
+      "meaning": "practise",
+      "focus": "Outer turn and hook, then two inner strokes.",
+      "strokeNote": "Write the top bar turning down into a hook; add the inner dot and rising stroke.",
+      "paths": [
+        "M35 35 L165 35 L155 175 L135 157",
+        "M60 65 L95 95",
+        "M45 140 L118 105"
+      ]
+    },
+    {
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "meaning": "day; sky",
+      "focus": "Two bars above an opening pair.",
+      "strokeNote": "Write the short upper bar, then the longer lower bar, followed by left-falling and right-falling strokes.",
+      "paths": [
+        "M55 35 L145 35",
+        "M30 75 L170 75",
+        "M100 35 Q102 125 25 175",
+        "M100 80 Q125 145 180 175"
+      ]
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "liǎo",
+      "meaning": "completed action particle",
+      "focus": "Two strokes, with a final hook.",
+      "strokeNote": "Turn the top stroke down-left, then write the central vertical hook.",
+      "paths": [
+        "M45 45 L150 45 L100 95",
+        "M100 95 L100 170 Q92 185 70 165"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “Let’s read first, then do the exercises.”",
+      "english": "Let’s read first, then do the exercises.",
+      "tokens": [
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "看书，",
+          "pinyin": "kàn shū ，"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "做题。",
+          "pinyin": "zuò tí 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "先 and 再 mark the two steps of the plan.",
+      "id": "hsk2-l4-b1"
+    },
+    {
+      "prompt": "Say “May I ask a question?”",
+      "english": "May I ask a question?",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "可以",
+          "pinyin": "kě yǐ"
+        },
+        {
+          "zh": "问",
+          "pinyin": "wèn"
+        },
+        {
+          "zh": "一个问题",
+          "pinyin": "yí gè wèn tí"
+        },
+        {
+          "zh": "吗？",
+          "pinyin": "ma ？"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "可以 asks permission; 吗 closes the yes/no question.",
+      "id": "hsk2-l4-b2"
+    },
+    {
+      "prompt": "Say “The exam is about to begin.”",
+      "english": "The exam is about to begin.",
+      "tokens": [
+        {
+          "zh": "考试",
+          "pinyin": "kǎo shì"
+        },
+        {
+          "zh": "快",
+          "pinyin": "kuài"
+        },
+        {
+          "zh": "开始",
+          "pinyin": "kāi shǐ"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "快…了 places the exam’s start in the near future.",
+      "id": "hsk2-l4-b3"
+    },
+    {
+      "prompt": "Say “Can you tell me?”",
+      "english": "Can you tell me?",
+      "tokens": [
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "可以",
+          "pinyin": "kě yǐ"
+        },
+        {
+          "zh": "告诉",
+          "pinyin": "gàosu"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "吗？",
+          "pinyin": "ma ？"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "The person being told follows 告诉 directly.",
+      "id": "hsk2-l4-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Signal a class that is about to start.",
+      "sentenceBefore": "要上课",
+      "sentenceAfter": "，我们走吧。",
+      "englishHint": "Class is about to start; let’s go.",
+      "options": [
+        {
+          "text": "了",
+          "explanation": "Final 了 marks the imminent change."
+        },
+        {
+          "text": "的",
+          "explanation": "的 does not complete this imminent-event pattern."
+        },
+        {
+          "text": "得",
+          "explanation": "得 needs an action description after it."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l4-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Introduce the second step.",
+      "sentenceBefore": "我们先看书，",
+      "sentenceAfter": "做题。",
+      "englishHint": "Let’s read first, then do the exercises.",
+      "options": [
+        {
+          "text": "正在",
+          "explanation": "正在 describes an action in progress rather than the next step."
+        },
+        {
+          "text": "每",
+          "explanation": "每 needs a time or counting phrase."
+        },
+        {
+          "text": "再",
+          "explanation": "再 introduces the next action."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l4-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "What does the learner ask permission to do?",
+      "audioText": "我可以问一个问题吗？",
+      "options": [
+        {
+          "text": "Go swimming",
+          "explanation": "游泳 does not appear in the clip."
+        },
+        {
+          "text": "Buy a book",
+          "explanation": "买书 does not appear in the clip."
+        },
+        {
+          "text": "Ask a question",
+          "explanation": "问一个问题 is the requested action."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l4-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "What is about to happen?",
+      "audioText": "考试快开始了。",
+      "options": [
+        {
+          "text": "The exam will start soon",
+          "explanation": "快开始了 describes an approaching start."
+        },
+        {
+          "text": "The exam ended yesterday",
+          "explanation": "Neither yesterday nor an ending is mentioned."
+        },
+        {
+          "text": "The class is cancelled",
+          "explanation": "There is no cancellation in the clip."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l4-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "You agree to answer a question.",
+      "speakerLine": "我可以问你一个问题吗？",
+      "options": [
+        {
+          "text": "我喜欢跳舞。",
+          "explanation": "A hobby does not answer the permission request."
+        },
+        {
+          "text": "可以，你问吧。",
+          "explanation": "This gives permission and invites the question."
+        },
+        {
+          "text": "我姓林。",
+          "explanation": "A surname is not permission to ask."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l4-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Suggest an ordered study plan.",
+      "speakerLine": "我们现在做什么？",
+      "options": [
+        {
+          "text": "这是我姐姐。",
+          "explanation": "A family introduction does not propose a study plan."
+        },
+        {
+          "text": "我昨天喝水了。",
+          "explanation": "A past action does not say what to do now."
+        },
+        {
+          "text": "我们先看书，再做题。",
+          "explanation": "This answers with two ordered study actions."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l4-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which sentence asks permission?",
+      "options": [
+        {
+          "text": "我可以问一下吗？",
+          "explanation": "可以…吗 politely checks whether an action is allowed."
+        },
+        {
+          "text": "我已经问了。",
+          "explanation": "This says the asking already happened."
+        },
+        {
+          "text": "我每天都问。",
+          "explanation": "This states a habit rather than asking permission."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l4-q1"
+    },
+    {
+      "prompt": "What does 了 indicate in 考试快开始了？",
+      "options": [
+        {
+          "text": "Ownership",
+          "explanation": "的, not 了, can mark ownership."
+        },
+        {
+          "text": "An approaching change",
+          "explanation": "Here 了 belongs to the 快…了 imminent-event pattern."
+        },
+        {
+          "text": "An exam completed last year",
+          "explanation": "There is no past date or completion here."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l4-q2"
+    },
+    {
+      "prompt": "Choose a natural two-step study plan.",
+      "options": [
+        {
+          "text": "再先看书做题。",
+          "explanation": "This loses the clear first/then structure."
+        },
+        {
+          "text": "看书先再题做。",
+          "explanation": "Keep each verb-object phrase intact."
+        },
+        {
+          "text": "先看书，再做题。",
+          "explanation": "先 sets up reading; 再 introduces doing exercises next."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l4-q3"
+    },
+    {
+      "prompt": "How do 题 and 问题 differ here?",
+      "options": [
+        {
+          "text": "题 is an exercise item; 问题 can be a question or problem",
+          "explanation": "做题 and 问问题 are useful contrasting combinations."
+        },
+        {
+          "text": "They both only mean a clock hour",
+          "explanation": "Neither word names time."
+        },
+        {
+          "text": "问题 can only name a person",
+          "explanation": "问题 is not a person noun."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l4-q4"
+    },
+    {
+      "prompt": "Choose the natural recipient position with 告诉.",
+      "options": [
+        {
+          "text": "告诉请我。",
+          "explanation": "请 belongs before the polite request."
+        },
+        {
+          "text": "请告诉我。",
+          "explanation": "The recipient 我 follows 告诉."
+        },
+        {
+          "text": "请我告诉。",
+          "explanation": "This means ask me to tell and lacks what I should tell."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l4-q5"
+    },
+    {
+      "prompt": "You do not understand a character. Which request fits?",
+      "options": [
+        {
+          "text": "我每天六点起床。",
+          "explanation": "A routine does not request help."
+        },
+        {
+          "text": "我们已经吃饭了。",
+          "explanation": "Eating is unrelated to the character question."
+        },
+        {
+          "text": "您可以帮助我吗？",
+          "explanation": "This politely requests help."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l4-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我可以问一下吗？",
+      "english": "May I ask something?",
+      "context": "Ask politely before raising a question.",
+      "pinyin": "wǒ kě yǐ wèn yí xià ma ？"
+    },
+    {
+      "chinese": "我们先看书，再做题。",
+      "english": "Let’s read first, then do the exercises.",
+      "context": "Agree on a short study plan.",
+      "pinyin": "wǒ men xiān kàn shū ， zài zuò tí 。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "明天要考试了，你准备好了吗？",
+      "pinyin": "míng tiān yào kǎo shì le ， nǐ zhǔn bèi hǎo le ma ？",
+      "english": "The exam is coming tomorrow. Are you ready?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "还没有。我有一个问题不懂。",
+      "pinyin": "hái méi yǒu 。 wǒ yǒu yí gè wèn tí bù dǒng 。",
+      "english": "Not yet. There is one question I do not understand."
+    },
+    {
+      "speaker": "You",
+      "chinese": "我可以帮助你。我们先看书，再做题。",
+      "pinyin": "wǒ kě yǐ bāng zhù nǐ 。 wǒ men xiān kàn shū ， zài zuò tí 。",
+      "english": "I can help you. Let’s read first and then do the exercises.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "好，谢谢你！",
+      "pinyin": "hǎo ， xiè xiè nǐ ！",
+      "english": "Great, thank you!"
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l4-phonetics",
+      "title": "Hear the approaching change",
+      "eyebrow": "1 · Guided practice",
+      "kind": "phonetics",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l4-words",
+      "title": "Study & small plans",
+      "eyebrow": "2 · 22 vocabulary cards",
+      "kind": "words",
+      "intro": "Explore all 22 words, then practise recalling their pinyin."
+    },
+    {
+      "id": "hsk2-l4-grammar",
+      "title": "要…了 / 快…了 · 可以 permission",
+      "eyebrow": "3 · Guided practice",
+      "kind": "grammar",
+      "intro": "Read the patterns and compare the examples before trying them yourself."
+    },
+    {
+      "id": "hsk2-l4-pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "kind": "pattern",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk2-l4-dialogue",
+      "title": "Scene 1 · Before class",
+      "eyebrow": "5 · Guided practice",
+      "kind": "dialogue",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l4-characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "kind": "characters",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l4-builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "kind": "builder",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l4-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "kind": "exercises",
+      "intro": "Use listening, sentence gaps, and replies to check your understanding."
+    },
+    {
+      "id": "hsk2-l4-challenge",
+      "title": "Lesson 4 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "kind": "challenge",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

@@ -201,7 +201,9 @@ export function LessonStudio({
     }
   }
 
-  const trackHref = lesson.trackId === "hsk-1" ? "/learn?track=hsk-1" : "/learn";
+  const isHsk = lesson.trackId?.startsWith("hsk-");
+  const trackLabel = lesson.trackId === "hsk-2" ? "Mandario HSK 2" : "Mandario HSK 1";
+  const trackHref = isHsk ? `/learn?track=${lesson.trackId}` : "/learn";
 
   return (
     <PinyinProvider showPinyin={showPinyin} trackId={lesson.trackId ?? "elementary-1"}>
@@ -212,7 +214,7 @@ export function LessonStudio({
         <div className="learn-wrap">
           <div className="learn-top-bar">
             <Link href={trackHref} className="learn-back" prefetch={false}>
-              ← {lesson.trackId === "hsk-1" ? "Mandario HSK 1" : "All adventures"}
+              ← {isHsk ? trackLabel : "All adventures"}
             </Link>
             <div className="learn-top-controls">
               <div
@@ -359,7 +361,7 @@ export function LessonStudio({
           <header className="learn-lesson-header">
             <div>
               <p className="learn-eyebrow">
-                {lesson.trackId === "hsk-1" ? "MANDARIO HSK 1 · " : ""}UNIT {lesson.unitNumber} · LESSON {lesson.number}
+                {isHsk ? `${trackLabel.toUpperCase()} · ` : ""}UNIT {lesson.unitNumber} · LESSON {lesson.number}
               </p>
               <h1>
                 {lesson.title}
@@ -476,7 +478,7 @@ export function LessonStudio({
 
             {step.kind === "challenge" && done.includes(step.id) && (
               <Link href={trackHref} className="learn-action" prefetch={false}>
-                {lesson.trackId === "hsk-1" ? "Back to HSK 1 →" : "Back to adventures →"}
+                {isHsk ? `Back to ${trackLabel} →` : "Back to adventures →"}
               </Link>
             )}
           </div>

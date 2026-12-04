@@ -1,0 +1,978 @@
+{
+  "trackId": "hsk-2",
+  "slug": "hsk2-hobbies-together",
+  "number": 2,
+  "unitNumber": 1,
+  "title": "Find your shared rhythm",
+  "chinese": "一起运动吧",
+  "pinyin": "yì qǐ yùn dòng ba",
+  "minutes": 35,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Invite a friend to move, sing, or simply take a relaxed break together.",
+  "goals": [
+    "Suggest an activity with 一起 and 吧.",
+    "Describe how well or how quickly someone does an activity with 得.",
+    "Soften a small action by repeating a verb."
+  ],
+  "words": [
+    {
+      "hanzi": "跑步",
+      "pinyin": "pǎo bù",
+      "meaning": "run; go running",
+      "hint": "跑步 is an activity; 跑得快 describes how someone runs.",
+      "pos": "v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354905/mandario/course-images/hsk-2/running-86cedf548755.webp",
+        "alt": "A woman jogging along a park path."
+      }
+    },
+    {
+      "hanzi": "游泳",
+      "pinyin": "yóu yǒng",
+      "meaning": "swim",
+      "hint": "A verb-object activity: 游泳游得好 is a natural comment.",
+      "pos": "v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354906/mandario/course-images/hsk-2/swimming-7672e0396b12.webp",
+        "alt": "A man swimming freestyle in a pool."
+      }
+    },
+    {
+      "hanzi": "运动",
+      "pinyin": "yùn dòng",
+      "meaning": "exercise; sport",
+      "hint": "做运动 means to exercise.",
+      "pos": "n./v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354906/mandario/course-images/hsk-2/basketball-8bcafff3b831.webp",
+        "alt": "A man dribbling a basketball beside a hoop."
+      },
+      "example": {
+        "zh": "我们一起运动吧。",
+        "pinyin": "Wǒmen yìqǐ yùndòng ba.",
+        "en": "Let’s exercise together."
+      }
+    },
+    {
+      "hanzi": "打篮球",
+      "pinyin": "dǎ lán qiú",
+      "meaning": "play basketball",
+      "hint": "Use 打 for ball sports played mainly with the hands.",
+      "pos": "v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354906/mandario/course-images/hsk-2/basketball-8bcafff3b831.webp",
+        "alt": "A man dribbling a basketball beside a hoop."
+      }
+    },
+    {
+      "hanzi": "踢足球",
+      "pinyin": "tī zú qiú",
+      "meaning": "play football",
+      "hint": "踢 means to kick.",
+      "pos": "v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354908/mandario/course-images/hsk-2/football-f82ff61c5bc0.webp",
+        "alt": "A woman kicking a football toward a goal."
+      }
+    },
+    {
+      "hanzi": "唱歌",
+      "pinyin": "chàng gē",
+      "meaning": "sing",
+      "hint": "Describe ability with 唱歌唱得好.",
+      "pos": "v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354909/mandario/course-images/hsk-2/singing-19474fd195fe.webp",
+        "alt": "A woman singing into a microphone."
+      }
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiào wǔ",
+      "meaning": "dance",
+      "hint": "Describe an activity you enjoy.",
+      "pos": "v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354909/mandario/course-images/hsk-2/dancing-b3dedf70e5bf.webp",
+        "alt": "A man dancing with an arm raised and one knee lifted."
+      }
+    },
+    {
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "meaning": "play; have fun",
+      "hint": "Do not use 玩 to replace every specific sport verb.",
+      "pos": "v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796357160/mandario/course-images/hsk-2/playing-2ca49d830b7d.webp",
+        "alt": "Two friends enjoying a board game together."
+      },
+      "example": {
+        "zh": "我们一起玩吧。",
+        "pinyin": "Wǒmen yìqǐ wán ba.",
+        "en": "Let’s have fun together."
+      }
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yì qǐ",
+      "meaning": "together",
+      "hint": "Place before the activity.",
+      "pos": "adv.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796357161/mandario/course-images/hsk-2/together-613ea3a21e8e.webp",
+        "alt": "Two friends jogging side by side at the same pace."
+      },
+      "example": {
+        "zh": "我们一起跑步吧。",
+        "pinyin": "Wǒmen yìqǐ pǎobù ba.",
+        "en": "Let’s go running together."
+      }
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "meaning": "fast",
+      "hint": "After 得, describes the speed of an action.",
+      "pos": "adj.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354905/mandario/course-images/hsk-2/running-86cedf548755.webp",
+        "alt": "A woman jogging along a park path."
+      },
+      "example": {
+        "zh": "她跑得很快。",
+        "pinyin": "Tā pǎo de hěn kuài.",
+        "en": "She runs very fast."
+      }
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "meaning": "slow",
+      "hint": "A useful word when asking someone to slow down.",
+      "pos": "adj.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796357162/mandario/course-images/hsk-2/slow-1253d7d16786.webp",
+        "alt": "A man taking small, unhurried steps beside a tortoise."
+      },
+      "example": {
+        "zh": "他走得很慢。",
+        "pinyin": "Tā zǒu de hěn màn.",
+        "en": "He walks very slowly."
+      }
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "jué de",
+      "meaning": "think; feel",
+      "hint": "Introduce your personal impression.",
+      "pos": "v.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796357163/mandario/course-images/hsk-2/opinion-4fdc22a25afb.webp",
+        "alt": "A woman thoughtfully tasting tea and considering its flavour."
+      },
+      "example": {
+        "zh": "我觉得这杯茶很好喝。",
+        "pinyin": "Wǒ juéde zhè bēi chá hěn hǎohē.",
+        "en": "I think this tea tastes very good."
+      }
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuài lè",
+      "meaning": "happy; joyful",
+      "hint": "Describe a positive feeling, often in greetings.",
+      "pos": "adj.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796357163/mandario/course-images/hsk-2/happy-08d9c832a6f5.webp",
+        "alt": "A woman laughing with a joyful smile."
+      },
+      "example": {
+        "zh": "和朋友一起玩很快乐。",
+        "pinyin": "Hé péngyou yìqǐ wán hěn kuàilè.",
+        "en": "Having fun with friends is joyful."
+      }
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "meaning": "degree complement marker",
+      "hint": "Read de, lightly, between the action and its description.",
+      "pos": "part.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796354909/mandario/course-images/hsk-2/singing-19474fd195fe.webp",
+        "alt": "A woman singing into a microphone."
+      },
+      "example": {
+        "zh": "她唱歌唱得很好。",
+        "pinyin": "Tā chànggē chàng de hěn hǎo.",
+        "en": "She sings very well."
+      }
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "meaning": "suggestion particle",
+      "hint": "Adds a friendly suggestion rather than a command.",
+      "pos": "part.",
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796357164/mandario/course-images/hsk-2/suggestion-e1e4ed27f156.webp",
+        "alt": "A woman gently inviting a friend to walk into a park together."
+      },
+      "example": {
+        "zh": "我们一起去吧。",
+        "pinyin": "Wǒmen yìqǐ qù ba.",
+        "en": "Let’s go together."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "Quick movement",
+        "badge": "快",
+        "chinese": "跑得快",
+        "meaning": "run fast",
+        "hint": "Keep 得 unstressed; 快 carries the description.",
+        "id": "hsk2-l2-sound1",
+        "pinyin": "pǎo de kuài"
+      },
+      {
+        "label": "Slow movement",
+        "badge": "慢",
+        "chinese": "跑得慢",
+        "meaning": "run slowly",
+        "hint": "慢 is a clear fourth tone.",
+        "id": "hsk2-l2-sound2",
+        "pinyin": "pǎo de màn"
+      },
+      {
+        "label": "A gentle break",
+        "badge": "Repeat",
+        "chinese": "休息休息",
+        "meaning": "rest a little",
+        "hint": "The repetition sounds relaxed, not forceful.",
+        "id": "hsk2-l2-sound3",
+        "pinyin": "xiū xi xiū xi"
+      }
+    ],
+    "tipTitle": "Keep 得 light",
+    "tipBody": "跑得快。跑得慢。休息休息。",
+    "tipAudioText": "跑得快。跑得慢。休息休息。"
+  },
+  "grammar": [
+    {
+      "title": "Do it together: 一起",
+      "formula": "Subject + 一起 + activity",
+      "summary": "一起 describes company. It comes before the verb, after the subject.",
+      "examples": [
+        {
+          "zh": "我们一起跑步吧。",
+          "pinyin": "wǒ men yì qǐ pǎo bù ba 。",
+          "en": "Let’s go running together."
+        },
+        {
+          "zh": "我喜欢和朋友一起游泳。",
+          "pinyin": "wǒ xǐ huan hé péng yǒu yì qǐ yóu yǒng 。",
+          "en": "I like swimming with friends."
+        }
+      ],
+      "id": "hsk2-l2-g1"
+    },
+    {
+      "title": "How you do it: 得",
+      "formula": "Verb + 得 + description",
+      "summary": "得 connects an action to its manner or degree. When an activity includes an object, repeating its verb is a clear beginner pattern.",
+      "examples": [
+        {
+          "zh": "他跑得很快。",
+          "pinyin": "tā pǎo de hěn kuài 。",
+          "en": "He runs very fast."
+        },
+        {
+          "zh": "她唱歌唱得很好。",
+          "pinyin": "tā chàng gē chàng de hěn hǎo 。",
+          "en": "She sings very well."
+        }
+      ],
+      "watchOut": "Do not confuse light de 得 with possessive 的.",
+      "id": "hsk2-l2-g2"
+    },
+    {
+      "title": "A little, casually: verb repetition",
+      "formula": "看看 / 休息休息",
+      "summary": "Repeat a one-syllable verb twice, or repeat a two-syllable verb as a whole, to suggest a brief or relaxed action.",
+      "examples": [
+        {
+          "zh": "我们看看吧。",
+          "pinyin": "wǒ men kàn kàn ba 。",
+          "en": "Let’s take a look."
+        },
+        {
+          "zh": "你累了，休息休息吧。",
+          "pinyin": "nǐ lèi le ， xiū xi xiū xi ba 。",
+          "en": "You are tired; take a little rest."
+        }
+      ],
+      "watchOut": "For 休息 use ABAB: 休息休息, not 休休息息.",
+      "id": "hsk2-l2-g3"
+    },
+    {
+      "title": "A friendly suggestion: 吧",
+      "formula": "Proposal + 吧",
+      "summary": "吧 softens a suggestion. It is useful when inviting someone to do something with you.",
+      "examples": [
+        {
+          "zh": "我们一起运动吧。",
+          "pinyin": "wǒ men yì qǐ yùn dòng ba 。",
+          "en": "Let’s exercise together."
+        },
+        {
+          "zh": "慢一点儿吧。",
+          "pinyin": "màn yì diǎn ér ba 。",
+          "en": "Let’s slow down a little."
+        }
+      ],
+      "id": "hsk2-l2-g4"
+    }
+  ],
+  "pattern": {
+    "formula": "我们 + 一起 + activity + 吧",
+    "slots": [
+      {
+        "id": "activity",
+        "label": "Choose an activity",
+        "options": [
+          {
+            "zh": "跑步",
+            "pinyin": "pǎo bù",
+            "en": "go running"
+          },
+          {
+            "zh": "游泳",
+            "pinyin": "yóu yǒng",
+            "en": "go swimming"
+          },
+          {
+            "zh": "打篮球",
+            "pinyin": "dǎ lán qiú",
+            "en": "play basketball"
+          },
+          {
+            "zh": "唱歌",
+            "pinyin": "chàng gē",
+            "en": "sing"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我们一起{activity}吧。",
+    "pinyinTemplate": "Wǒmen yìqǐ {activity} ba.",
+    "enTemplate": "Let’s {activity} together.",
+    "noteTitle": "Keep the activity verb",
+    "noteBody": "Say 打篮球 and 踢足球. 一起 comes before the full activity."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A park invitation",
+      "setting": "You and Lin An decide what to do after class.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "我们一起跑步吧。",
+          "pinyin": "wǒ men yì qǐ pǎo bù ba 。",
+          "english": "Let’s go running together.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "好，但是我跑得很慢。",
+          "pinyin": "hǎo ， dàn shì wǒ pǎo de hěn màn 。",
+          "english": "Sure, but I run very slowly."
+        },
+        {
+          "speaker": "You",
+          "chinese": "没关系，我们慢一点儿。",
+          "pinyin": "méi guān xì ， wǒ men màn yì diǎn ér 。",
+          "english": "That’s fine; we can go a little slower.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我觉得和朋友一起运动很快乐。",
+          "pinyin": "wǒ jué de hé péng yǒu yì qǐ yùn dòng hěn kuài lè 。",
+          "english": "I feel happy exercising with friends."
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · A music break",
+      "setting": "Gao Ming offers a different activity when you are tired.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "你喜欢唱歌还是跳舞？",
+          "pinyin": "nǐ xǐ huan chàng gē hái shì tiào wǔ ？",
+          "english": "Do you like singing or dancing?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我喜欢唱歌，但是唱得不好。",
+          "pinyin": "wǒ xǐ huan chàng gē ， dàn shì chàng de bù hǎo 。",
+          "english": "I like singing, but I do not sing well.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "没关系，我们一起唱吧。",
+          "pinyin": "méi guān xì ， wǒ men yì qǐ chàng ba 。",
+          "english": "That’s all right; let’s sing together."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好。唱歌以后，我们休息休息。",
+          "pinyin": "hǎo 。 chàng gē yǐ hòu ， wǒ men xiū xi xiū xi 。",
+          "english": "Yes. After singing, let’s take a little rest.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "休",
+      "pinyin": "xiū",
+      "meaning": "rest",
+      "focus": "Person radical beside 木, a tree.",
+      "strokeNote": "Write the left person radical, then the horizontal, vertical, and two branches of 木.",
+      "paths": [
+        "M65 28 L25 90",
+        "M45 70 L45 180",
+        "M80 75 L175 75",
+        "M125 30 L125 180",
+        "M125 75 L75 155",
+        "M125 75 L180 155"
+      ]
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "meaning": "big",
+      "focus": "A horizontal and two opening strokes.",
+      "strokeNote": "Write the bar, sweep down-left through it, and open the final right-falling stroke.",
+      "paths": [
+        "M38 75 L162 75",
+        "M105 30 Q102 125 25 175",
+        "M98 80 Q125 145 178 175"
+      ]
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "person",
+      "focus": "Left-falling then right-falling.",
+      "strokeNote": "Begin near the top and sweep left; start the second stroke below the first starting point and open right.",
+      "paths": [
+        "M105 25 Q95 120 28 175",
+        "M100 65 Q125 145 175 175"
+      ]
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "up; above",
+      "focus": "Two horizontal strokes with one upright.",
+      "strokeNote": "Write the upright, the short upper horizontal to its right, then the long baseline.",
+      "paths": [
+        "M90 28 L90 155",
+        "M90 75 L155 75",
+        "M30 155 L175 155"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “Let’s go running together.”",
+      "english": "Let’s go running together.",
+      "tokens": [
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "一起",
+          "pinyin": "yì qǐ"
+        },
+        {
+          "zh": "跑步",
+          "pinyin": "pǎo bù"
+        },
+        {
+          "zh": "吧。",
+          "pinyin": "ba 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Put 一起 before the activity and 吧 at the end.",
+      "id": "hsk2-l2-b1"
+    },
+    {
+      "prompt": "Say “He runs very fast.”",
+      "english": "He runs very fast.",
+      "tokens": [
+        {
+          "zh": "他",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "跑",
+          "pinyin": "pǎo"
+        },
+        {
+          "zh": "得",
+          "pinyin": "de"
+        },
+        {
+          "zh": "很快。",
+          "pinyin": "hěn kuài 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "得 links the action 跑 to its manner 很快.",
+      "id": "hsk2-l2-b2"
+    },
+    {
+      "prompt": "Say “She sings very well.”",
+      "english": "She sings very well.",
+      "tokens": [
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "唱歌",
+          "pinyin": "chàng gē"
+        },
+        {
+          "zh": "唱",
+          "pinyin": "chàng"
+        },
+        {
+          "zh": "得",
+          "pinyin": "de"
+        },
+        {
+          "zh": "很好。",
+          "pinyin": "hěn hǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Repeat 唱 after the activity 唱歌, then add 得 and the description.",
+      "id": "hsk2-l2-b3"
+    },
+    {
+      "prompt": "Say “Let’s take a little rest.”",
+      "english": "Let’s take a little rest.",
+      "tokens": [
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "休息休息",
+          "pinyin": "xiū xi xiū xi"
+        },
+        {
+          "zh": "吧。",
+          "pinyin": "ba 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Repeating the full verb makes a short rest sound relaxed.",
+      "id": "hsk2-l2-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Connect the action and its speed.",
+      "sentenceBefore": "他跑",
+      "sentenceAfter": "很快。",
+      "englishHint": "He runs very fast.",
+      "options": [
+        {
+          "text": "的",
+          "explanation": "的 normally links a modifier and a noun."
+        },
+        {
+          "text": "得",
+          "explanation": "得 connects the action with its manner."
+        },
+        {
+          "text": "吗",
+          "explanation": "吗 asks a yes/no question at the end."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l2-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Invite someone to join you.",
+      "sentenceBefore": "我们",
+      "sentenceAfter": "游泳吧。",
+      "englishHint": "Let’s go swimming together.",
+      "options": [
+        {
+          "text": "已经",
+          "explanation": "已经 presents something as already done."
+        },
+        {
+          "text": "一起",
+          "explanation": "一起 places you in the activity together."
+        },
+        {
+          "text": "才",
+          "explanation": "才 emphasizes late timing in the previous lesson."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l2-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Which activity is suggested?",
+      "audioText": "我们一起打篮球吧。",
+      "options": [
+        {
+          "text": "Basketball",
+          "explanation": "打篮球 means to play basketball."
+        },
+        {
+          "text": "Swimming",
+          "explanation": "Swimming would be 游泳."
+        },
+        {
+          "text": "Football",
+          "explanation": "Football would be 踢足球."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l2-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "How does the speaker describe the runner?",
+      "audioText": "他跑得很慢。",
+      "options": [
+        {
+          "text": "He runs slowly",
+          "explanation": "慢 describes a slow pace."
+        },
+        {
+          "text": "He runs fast",
+          "explanation": "快 would indicate a fast pace."
+        },
+        {
+          "text": "He is singing",
+          "explanation": "The action here is 跑, not 唱歌."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l2-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Accept an invitation to exercise.",
+      "speakerLine": "我们一起运动吧。",
+      "options": [
+        {
+          "text": "我想吃饭。",
+          "explanation": "A food preference does not answer the suggestion."
+        },
+        {
+          "text": "好，我们一起去。",
+          "explanation": "This accepts the shared activity."
+        },
+        {
+          "text": "这是我妈妈。",
+          "explanation": "Introducing your mother does not accept the invitation."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l2-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Reassure a friend who runs slowly.",
+      "speakerLine": "我跑得很慢。",
+      "options": [
+        {
+          "text": "没关系，我们慢一点儿。",
+          "explanation": "This adjusts the shared pace kindly."
+        },
+        {
+          "text": "我喝了水。",
+          "explanation": "This reports a different action rather than responding."
+        },
+        {
+          "text": "你几岁？",
+          "explanation": "An age question does not reassure the runner."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l2-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which sentence describes how someone runs?",
+      "options": [
+        {
+          "text": "他跑得很快。",
+          "explanation": "Verb + 得 + description expresses manner."
+        },
+        {
+          "text": "他跑的很快。",
+          "explanation": "Use 得 for the manner of an action."
+        },
+        {
+          "text": "他很快得跑。",
+          "explanation": "得 follows the action verb."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l2-q1"
+    },
+    {
+      "prompt": "Which is the natural short-rest repetition?",
+      "options": [
+        {
+          "text": "休息们",
+          "explanation": "们 marks groups of people, not repeated actions."
+        },
+        {
+          "text": "休息休息",
+          "explanation": "Repeat the whole two-syllable verb: ABAB."
+        },
+        {
+          "text": "休休息息",
+          "explanation": "This is not the verb-repetition pattern here."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l2-q2"
+    },
+    {
+      "prompt": "Choose “play football”.",
+      "options": [
+        {
+          "text": "打足球",
+          "explanation": "Use 踢 for this sport."
+        },
+        {
+          "text": "唱足球",
+          "explanation": "唱 means to sing."
+        },
+        {
+          "text": "踢足球",
+          "explanation": "踢 is the kicking verb used with football."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l2-q3"
+    },
+    {
+      "prompt": "Which word presents a personal impression?",
+      "options": [
+        {
+          "text": "觉得",
+          "explanation": "觉得 introduces what someone thinks or feels."
+        },
+        {
+          "text": "一起",
+          "explanation": "一起 describes doing something together."
+        },
+        {
+          "text": "每",
+          "explanation": "每 means each or every."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l2-q4"
+    },
+    {
+      "prompt": "What does 吧 do in 我们一起游泳吧？",
+      "options": [
+        {
+          "text": "Means never swim",
+          "explanation": "There is no negative in the sentence."
+        },
+        {
+          "text": "Makes a friendly suggestion",
+          "explanation": "The speaker invites the listener to swim."
+        },
+        {
+          "text": "Marks a completed action",
+          "explanation": "That would involve 了, not 吧."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l2-q5"
+    },
+    {
+      "prompt": "Choose the correct position of 一起.",
+      "options": [
+        {
+          "text": "我们唱一起歌。",
+          "explanation": "Do not split 唱歌 with 一起."
+        },
+        {
+          "text": "我们唱歌起一。",
+          "explanation": "The word is 一起 and comes before 唱歌."
+        },
+        {
+          "text": "我们一起唱歌。",
+          "explanation": "一起 belongs before the activity."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l2-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我们一起去吧。",
+      "english": "Let’s go together.",
+      "context": "Invite a friend along.",
+      "pinyin": "wǒ men yì qǐ qù ba 。"
+    },
+    {
+      "chinese": "你唱得很好。",
+      "english": "You sing very well.",
+      "context": "Encourage someone after a song.",
+      "pinyin": "nǐ chàng de hěn hǎo 。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "我们一起跑步吧。",
+      "pinyin": "wǒ men yì qǐ pǎo bù ba 。",
+      "english": "Let’s go running together.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "好，但是我跑得很慢。",
+      "pinyin": "hǎo ， dàn shì wǒ pǎo de hěn màn 。",
+      "english": "Sure, but I run very slowly."
+    },
+    {
+      "speaker": "You",
+      "chinese": "没关系，我们慢一点儿。",
+      "pinyin": "méi guān xì ， wǒ men màn yì diǎn ér 。",
+      "english": "That’s fine; we can go a little slower.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我觉得和朋友一起运动很快乐。",
+      "pinyin": "wǒ jué de hé péng yǒu yì qǐ yùn dòng hěn kuài lè 。",
+      "english": "I feel happy exercising with friends."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l2-phonetics",
+      "title": "Keep 得 light",
+      "eyebrow": "1 · Guided practice",
+      "kind": "phonetics",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l2-words",
+      "title": "Shared hobbies",
+      "eyebrow": "2 · 15 vocabulary cards",
+      "kind": "words",
+      "intro": "Explore all 15 words, then practise recalling their pinyin."
+    },
+    {
+      "id": "hsk2-l2-grammar",
+      "title": "一起 + verb · Verb + 得 + degree",
+      "eyebrow": "3 · Guided practice",
+      "kind": "grammar",
+      "intro": "Read the patterns and compare the examples before trying them yourself."
+    },
+    {
+      "id": "hsk2-l2-pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "kind": "pattern",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk2-l2-dialogue",
+      "title": "Scene 1 · A park invitation",
+      "eyebrow": "5 · Guided practice",
+      "kind": "dialogue",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l2-characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "kind": "characters",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l2-builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "kind": "builder",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l2-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "kind": "exercises",
+      "intro": "Use listening, sentence gaps, and replies to check your understanding."
+    },
+    {
+      "id": "hsk2-l2-challenge",
+      "title": "Lesson 2 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "kind": "challenge",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

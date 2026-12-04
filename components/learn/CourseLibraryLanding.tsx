@@ -32,10 +32,10 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
             const displayZh = isHsk ? "实用汉语 · HSK 1–6" : track.chineseTitle;
             const displayBadge = isHsk ? "MANDARIO HSK SERIES · NEW" : track.badge;
             const displayPill = isHsk
-              ? `HSK 1 live · ${readyLessons} of ${totalLessons} lessons`
+              ? "HSK 1 complete · HSK 2 Unit 1 ready"
               : `${readyLessons} of ${totalLessons} lessons ready`;
             const displayDesc = isHsk
-              ? "Six-level HSK 1–6 proficiency pathway. Start with HSK 1 arrival & daily-life missions now, with HSK 2–6 volumes unlocking ahead."
+              ? "Six-level HSK 1–6 proficiency pathway. Study the complete HSK 1 pathway or continue with HSK 2 Unit 1. More levels are coming soon."
               : track.subtitle;
             const ctaLabel = isHsk
               ? "Browse HSK 1–6 levels →"
@@ -75,7 +75,7 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
                       <div className="lib-book-foot">
                         <span>{isHsk ? "6 LEVELS" : `${track.units.length} UNITS`}</span>
                         <span>
-                          {isHsk ? "HSK 1 LIVE" : `${readyLessons} / ${totalLessons} LIVE`}
+                          {isHsk ? "HSK 1 + HSK 2" : `${readyLessons} / ${totalLessons} LIVE`}
                         </span>
                       </div>
                     </div>

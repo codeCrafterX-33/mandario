@@ -39,11 +39,11 @@ export function CourseRoadmap({
   syllabusHeading?: string;
 }) {
   const phaseFilters =
-    trackId === "hsk-1" ? HSK1_PHASE_FILTERS : ELEMENTARY_PHASE_FILTERS;
+    trackId !== "elementary-1" ? HSK1_PHASE_FILTERS : ELEMENTARY_PHASE_FILTERS;
   const [progress, setProgress] = useState<CourseProgress>({});
   const [ready, setReady] = useState(false);
   const [activePhase, setActivePhase] = useState<string>(
-    trackId === "hsk-1" ? "all" : "phase-1",
+    trackId !== "elementary-1" ? "all" : "phase-1",
   );
 
   useEffect(() => {

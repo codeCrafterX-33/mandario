@@ -12,6 +12,8 @@ import {
   gradeLessonAnswer,
   gradeSentenceBuilder,
   hsk1Lessons,
+  hsk2Lessons,
+  hsk2Units,
   hsk1Units,
   resolveCourseTrack,
 } from "../lib/chinese-course";
@@ -51,7 +53,7 @@ test("Mandario HSK 1 track defines 3 units, 12 syllabus lessons, and 12 complete
 
 test("Elementary track stays intact and tracks remain isolated for next-lesson navigation", () => {
   assert.ok(chineseLessons.length >= 15);
-  assert.equal(allCourseLessons.length, chineseLessons.length + hsk1Lessons.length);
+  assert.equal(allCourseLessons.length, chineseLessons.length + hsk1Lessons.length + hsk2Lessons.length);
   assert.equal(courseTracks["elementary-1"].lessons.length, chineseLessons.length);
   assert.equal(findChineseLesson("your-first-hello")?.trackId, "elementary-1");
   assert.equal(findChineseLesson("hsk1-first-connections")?.trackId, "hsk-1");
@@ -214,5 +216,102 @@ test("Every HSK 1 lesson audio clip resolves to a non-empty generated MP3 file",
         assert.ok(fs.existsSync(fullPath) && fs.statSync(fullPath).size > 200, `Missing MP3 file ${fullPath}`);
       }
     }
+  }
+});
+
+test('HSK 2 has a complete 12-lesson plan, four ready lessons, and isolated navigation', () => {
+  assert.equal(hsk2Units.length, 3);
+  const roadmap = hsk2Units.flatMap(u => u.lessons);
+  assert.equal(roadmap.length, 12);
+  assert.deepEqual(roadmap.filter(l => l.status === 'ready').map(l => l.slug), hsk2Lessons.map(l => l.slug));
+  assert.ok(roadmap.slice(4).every(l => l.status === 'coming-soon' && !findChineseLesson(l.slug)));
+  assert.equal(resolveCourseTrack('hsk-2').id, 'hsk-2');
+  assert.equal(resolveCourseTrack('not-a-track').id, 'elementary-1');
+  for (let i = 0; i < hsk2Lessons.length; i++) {
+    assert.equal(findNextChineseLesson(hsk2Lessons[i].slug)?.slug, hsk2Lessons[i + 1]?.slug);
+    assert.equal(findChineseLesson(hsk2Lessons[i].slug)?.trackId, 'hsk-2');
+  }
+  assert.equal(findNextChineseLesson(hsk1Lessons.at(-1)!.slug), undefined);
+  assert.equal(findNextChineseLesson(chineseLessons.at(-1)!.slug), undefined);
+});
+
+test('HSK 2 syllabus assigns all 150 level-specific headwords and every source grammar topic', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/course/hsk-2/manifest.json'), 'utf8'));
+  const official: string[] = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/course/hsk-2/official-vocabulary.json'), 'utf8'));
+  const planned = new Set<string>(manifest.units.flatMap((u: { lessons: { vocabulary: string[] }[] }) => u.lessons.flatMap(l => l.vocabulary)));
+  assert.equal(official.length, 150);
+  assert.equal(new Set(official).size, 150);
+  assert.deepEqual(official.filter(w => !planned.has(w)), []);
+  const checklist: { grammar: { topic: string; lessons: number[] }[]; vocabulary: string[] } = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/course/hsk-2/source-checklist.json'), 'utf8'));
+  for (const word of checklist.vocabulary) assert.ok(planned.has(word), `Unassigned source headword: ${word}`);
+  const lessons = manifest.units.flatMap((u: { lessons: { number: number; grammarFocus: string[] }[] }) => u.lessons);
+  for (const { topic, lessons: numbers } of checklist.grammar) {
+    assert.ok(numbers.length);
+    for (const number of numbers) assert.ok(lessons.find((l: { number: number; grammarFocus: string[] }) => l.number === number)?.grammarFocus.includes(topic), `Unassigned grammar: ${topic}`);
+  }
+});
+
+test('HSK 2 Unit 1 has complete original activities, valid builders, and cumulative character support', () => {
+  const taught = new Set<string>(['林', '安', '高', '明']);
+  for (const lesson of hsk1Lessons) for (const word of [...lesson.words, ...(lesson.characters ?? [])]) extractCjkChars(word.hanzi).forEach(c => taught.add(c));
+  for (const lesson of hsk2Lessons) {
+    assert.equal(lesson.steps.length, 9);
+    assert.equal(new Set(lesson.steps.map(s => s.kind)).size, 9);
+    assert.ok(lesson.goals.length >= 3 && lesson.words.length >= 15);
+    assert.ok(lesson.grammar!.length >= 3 && lesson.texts!.length >= 2);
+    assert.ok(lesson.characters!.length >= 4 && lesson.builders!.length >= 4);
+    assert.ok(lesson.exercises!.length >= 6);
+    assert.equal(lesson.questions.length, 6);
+    assert.equal(lesson.phonetics!.tipAudioText, lesson.phonetics!.tipBody);
+    assert.ok(lesson.characters!.every(c => c.paths.length > 0));
+    for (const word of [...lesson.words, ...lesson.characters!]) extractCjkChars(word.hanzi).forEach(c => taught.add(c));
+    for (const field of ['builders', 'exercises', 'questions'] as const) {
+      for (const c of extractCjkChars(JSON.stringify(lesson[field]))) assert.ok(taught.has(c), `${lesson.slug} ${field}: untaught ${c}`);
+    }
+    for (const b of lesson.builders!) {
+      assert.ok(b.answerOrder.length > 1);
+      assert.equal(new Set(b.answerOrder).size, b.answerOrder.length);
+      assert.ok(b.answerOrder.every(i => i >= 0 && i < b.tokens.length));
+      assert.equal(gradeSentenceBuilder(b, b.answerOrder), true);
+      assert.equal(gradeSentenceBuilder(b, [...b.answerOrder].reverse()), false);
+    }
+    for (const q of [...lesson.questions, ...lesson.exercises!]) {
+      assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length);
+      assert.ok(q.options.every(o => o.explanation.length > 10));
+      assert.equal(new Set(q.options.map(o => o.text)).size, q.options.length);
+    }
+  }
+});
+
+test('Every HSK 2 playback clip is published to its own Cloudinary namespace', async () => {
+  const { collectTrackClips } = await import('../scripts/generate-hsk-course-audio.mjs');
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/course/hsk-2/audio-manifest.json'), 'utf8'));
+  const clips: {role: 'female' | 'male'; text: string}[] = collectTrackClips('hsk-2');
+  assert.ok(clips.length > 150);
+  for (const {role, text} of clips) {
+    const url = manifest[`${role}:${text}`];
+    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-2\/hsk2-.*\.mp3$/);
+    assert.equal(resolveCourseAudioUrl(text, role, 'hsk-2'), url);
+  }
+});
+
+
+test('HSK 2 degree-complement pronunciation labels keep 得 neutral', () => {
+  const items = hsk2Lessons[1].phonetics!.items;
+  assert.equal(items.find(item => item.chinese === '跑得快')?.pinyin, 'pǎo de kuài');
+  assert.equal(items.find(item => item.chinese === '跑得慢')?.pinyin, 'pǎo de màn');
+});
+
+test('Authored example pinyin preserves neutral particles and compact words without shifting punctuation', () => {
+  const segments = annotateChineseWithPinyin('她唱歌唱得很好。', 'Tā chànggē chàng de hěn hǎo.');
+  assert.deepEqual(segments.find(s => s.char === '得'), { char: '得', pinyin: 'de', tone: 5 });
+  assert.deepEqual(segments.filter(s => s.pinyin).map(s => s.pinyin), ['Tā', 'chàng', 'gē', 'chàng', 'de', 'hěn', 'hǎo']);
+  assert.equal(segments.at(-1)?.char, '。');
+  assert.equal(segments.at(-1)?.pinyin, null);
+  assert.deepEqual(annotateChineseWithPinyin('了解', 'le'), annotateChineseWithPinyin('了解'));
+  for (const word of hsk2Lessons[1].words) {
+    if (!word.example) continue;
+    const ruby = annotateChineseWithPinyin(word.example.zh, word.example.pinyin);
+    for (const seg of ruby.filter(s => s.char === '得')) assert.equal(seg.pinyin, 'de');
   }
 });

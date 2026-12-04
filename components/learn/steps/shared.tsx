@@ -93,10 +93,12 @@ export function TonePinyin({
 
 export function RubyText({
   text,
+  pinyin,
   colored = true,
   forceShow = false,
 }: {
   text: string;
+  pinyin?: string;
   colored?: boolean;
   forceShow?: boolean;
 }) {
@@ -106,7 +108,7 @@ export function RubyText({
     return <>{text}</>;
   }
 
-  const segments = annotateChineseWithPinyin(text);
+  const segments = annotateChineseWithPinyin(text, pinyin);
   return (
     <>
       {segments.map((seg, i) =>

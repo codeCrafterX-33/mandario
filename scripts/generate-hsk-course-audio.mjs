@@ -26,6 +26,13 @@ const execFileAsync = promisify(execFile);
 const ROOT = path.resolve(import.meta.dirname, "..");
 
 const TRACK_CONFIGS = {
+  "hsk-2": {
+    lessonsDir: path.join(ROOT, "content", "course", "hsk-2", "lessons"),
+    manifestPath: path.join(ROOT, "content", "course", "hsk-2", "audio-manifest.json"),
+    outDir: path.join(ROOT, "public", "audio", "hsk-2"),
+    publicPrefix: "/audio/hsk-2/", filePrefix: "hsk2-",
+    checkpointPath: path.join(ROOT, "tmp", "azure-dragonhd-hsk2-checkpoint.json"),
+  },
   "hsk-1": {
     lessonsDir: path.join(ROOT, "content", "course", "hsk-1", "lessons"),
     manifestPath: path.join(ROOT, "content", "course", "hsk-1", "audio-manifest.json"),
@@ -102,6 +109,17 @@ export function collectTrackClips(trackId = "hsk-1") {
       add(phrase.chinese, "female");
     }
 
+    // The playground can speak every combination, not just its initial choice.
+    if (data.pattern?.zhTemplate) {
+      let sentences = [data.pattern.zhTemplate];
+      for (const slot of data.pattern.slots ?? []) {
+        sentences = sentences.flatMap((sentence) => slot.options.map((option) =>
+          sentence.replaceAll(`{${slot.id}}`, option.zh),
+        ));
+      }
+      sentences.forEach((sentence) => add(sentence, "female"));
+    }
+
     for (const builder of data.builders ?? []) {
       const tokens = builder.tokens ?? [];
       for (const order of [builder.answerOrder, ...(builder.acceptedOrders ?? [])]) {
@@ -174,7 +192,7 @@ function formatSsmlText(text) {
   return escapeXml(text);
 }
 
-const ISOLATED_PRONUNCIATIONS = { "你": "ni 3", "我": "wo 3" };
+const ISOLATED_PRONUNCIATIONS = { "你": "ni 3", "我": "wo 3", "得": "de 5" };
 
 export function buildAzureSsml(voice, text) {
   const pronunciation = ISOLATED_PRONUNCIATIONS[text];
@@ -323,7 +341,7 @@ async function main() {
   // and resumable publishing cannot accidentally reuse the previous recordings.
   const naturalMastering = provider === "azure";
   const generationVersion = naturalMastering ? "dragonhd-learner-v4" : "dragonhd-v2";
-  const filePrefix = naturalMastering ? `${trackId === "hsk-1" ? "hsk1" : "course"}-hd4-` : cfg.filePrefix;
+  const filePrefix = naturalMastering ? `${trackId === "elementary-1" ? "course" : trackId.replace("-", "")}-hd4-` : cfg.filePrefix;
 
   const allClips = collectTrackClips(trackId);
   for (const text of texts) {
@@ -338,7 +356,7 @@ async function main() {
   for (const clip of clips) {
     const isolatedPronunciation = naturalMastering && Boolean(ISOLATED_PRONUNCIATIONS[clip.text]);
     const clipVersion = isolatedPronunciation ? "dragonhd-phoneme-v5" : generationVersion;
-    const prefix = isolatedPronunciation ? `${trackId === "hsk-1" ? "hsk1" : "course"}-hd5-` : filePrefix;
+    const prefix = isolatedPronunciation ? `${trackId === "elementary-1" ? "course" : trackId.replace("-", "")}-hd5-` : filePrefix;
     const filename = clipFilename(clip.role, clip.text, prefix);
     const outPath = path.join(cfg.outDir, filename);
     const publicUrl = `${cfg.publicPrefix}${filename}`;

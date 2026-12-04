@@ -43,7 +43,13 @@ import hsk1Lesson10 from '@/content/course/hsk-1/lessons/lesson-10.json';
 import hsk1Lesson11 from '@/content/course/hsk-1/lessons/lesson-11.json';
 import hsk1Lesson12 from '@/content/course/hsk-1/lessons/lesson-12.json';
 
-export type CourseTrackId = 'elementary-1' | 'hsk-1';
+import hsk2ManifestData from '@/content/course/hsk-2/manifest.json';
+import hsk2Lesson01 from '@/content/course/hsk-2/lessons/lesson-01.json';
+import hsk2Lesson02 from '@/content/course/hsk-2/lessons/lesson-02.json';
+import hsk2Lesson03 from '@/content/course/hsk-2/lessons/lesson-03.json';
+import hsk2Lesson04 from '@/content/course/hsk-2/lessons/lesson-04.json';
+
+export type CourseTrackId = 'elementary-1' | 'hsk-1' | 'hsk-2';
 export type CourseColor = 'coral' | 'blue' | 'jade' | 'amber';
 
 export type LessonStepKind =
@@ -65,6 +71,7 @@ export type LessonWord = {
   meaning: string;
   hint: string;
   pos?: string;
+  image?: { src: string; alt: string };
   example?: { zh: string; pinyin: string; en: string };
 };
 
@@ -324,7 +331,22 @@ export const hsk1Lessons: ChineseLesson[] = (
   .map((lesson) => ({ ...lesson, trackId: 'hsk-1' as const }))
   .sort((a, b) => a.number - b.number);
 
+export const hsk2Units = hsk2ManifestData.units as CourseUnit[];
+export const hsk2Lessons: ChineseLesson[] = ([hsk2Lesson01, hsk2Lesson02, hsk2Lesson03, hsk2Lesson04] as ChineseLesson[])
+  .map((lesson) => ({ ...lesson, trackId: 'hsk-2' as const }))
+  .sort((a, b) => a.number - b.number);
+
 export const courseTracks: Record<CourseTrackId, CourseTrack> = {
+  'hsk-2': {
+    id: 'hsk-2', badge: 'MANDARIO HSK 2', title: 'Mandario HSK 2',
+    chineseTitle: '实用汉语 · HSK 2 级',
+    subtitle: 'Build on HSK 1 with richer everyday conversations',
+    syllabusEyebrow: '12-LESSON HSK 2 SYLLABUS',
+    syllabusHeading: 'Table of Contents · Three Units',
+    noteTitle: 'Your next step after HSK 1.',
+    noteBody: 'Explore routines, shared plans, comparisons, and journeys through original Mandarin conversations. Unit 1 is ready to study; Units 2 and 3 are coming soon. The full pathway builds toward 300 cumulative HSK words.',
+    units: hsk2Units, lessons: hsk2Lessons,
+  },
   'elementary-1': {
     id: 'elementary-1',
     badge: 'ELEMENTARY COMPREHENSIVE I',
@@ -358,15 +380,17 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
 export const courseTrackList: CourseTrack[] = [
   courseTracks['elementary-1'],
   courseTracks['hsk-1'],
+  courseTracks['hsk-2'],
 ];
 
 export const allCourseLessons: ChineseLesson[] = [
   ...chineseLessons,
   ...hsk1Lessons,
+  ...hsk2Lessons,
 ];
 
 export function resolveCourseTrack(raw?: string | null): CourseTrack {
-  return raw === 'hsk-1' ? courseTracks['hsk-1'] : courseTracks['elementary-1'];
+  return raw === 'hsk-1' || raw === 'hsk-2' ? courseTracks[raw] : courseTracks['elementary-1'];
 }
 
 export function findChineseLesson(slug: string): ChineseLesson | undefined {

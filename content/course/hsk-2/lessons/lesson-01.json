@@ -1,0 +1,936 @@
+{
+  "trackId": "hsk-2",
+  "slug": "hsk2-routines-and-rest",
+  "number": 1,
+  "unitNumber": 1,
+  "title": "A day with room to breathe",
+  "chinese": "每天都有时间",
+  "pinyin": "měi tiān dōu yǒu shí jiān",
+  "minutes": 35,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Make room for work, study, and rest in a day that feels like yours.",
+  "goals": [
+    "Describe a regular day with 每…都….",
+    "Distinguish something happening now from something already done.",
+    "Contrast earlier-than-expected 就 with later-than-expected 才."
+  ],
+  "words": [
+    {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "meaning": "morning",
+      "hint": "Use for the early part of the day.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "起床",
+      "pinyin": "qǐ chuáng",
+      "meaning": "get up",
+      "hint": "A separable verb: 起了床 means got up.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "上班",
+      "pinyin": "shàng bān",
+      "meaning": "go to work; be at work",
+      "hint": "Describe a work routine, rather than a particular job.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shí jiān",
+      "meaning": "time",
+      "hint": "问 有时间吗 to ask whether someone has time.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "小时",
+      "pinyin": "xiǎo shí",
+      "meaning": "hour",
+      "hint": "Use after a number for a duration.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "每",
+      "pinyin": "měi",
+      "meaning": "every; each",
+      "hint": "Usually paired with 都 in a general statement.",
+      "pos": "det."
+    },
+    {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "meaning": "busy",
+      "hint": "Say 很忙 without 是.",
+      "pos": "adj."
+    },
+    {
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "meaning": "tired",
+      "hint": "Say 累了 when you have become tired.",
+      "pos": "adj."
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiū xi",
+      "meaning": "rest",
+      "hint": "Repeat it as 休息休息 for a short, relaxed break.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "meaning": "matter; thing to do",
+      "hint": "Not a physical object; that is 东西.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "meaning": "evening; night",
+      "hint": "Put time expressions before the main verb.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐ jīng",
+      "meaning": "already",
+      "hint": "Often paired with 了 for a completed action.",
+      "pos": "adv."
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "meaning": "as early as; then",
+      "hint": "Before a timed action, it can suggest an early start.",
+      "pos": "adv."
+    },
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèng zài",
+      "meaning": "be doing right now",
+      "hint": "Use before an ongoing action.",
+      "pos": "adv."
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "meaning": "not until; only then",
+      "hint": "With a time, highlights a late start.",
+      "pos": "adv."
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "meaning": "all; every time",
+      "hint": "Place after the subject and before the verb.",
+      "pos": "adv."
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "meaning": "suggestion particle",
+      "pos": "part.",
+      "hint": "Add it to a gentle suggestion such as 休息一下吧."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "Early start",
+        "badge": "就",
+        "chinese": "六点就起床",
+        "meaning": "get up as early as six",
+        "hint": "Let 就 carry the sense of an early start.",
+        "id": "hsk2-l1-sound1",
+        "pinyin": "liù diǎn jiù qǐ chuáng"
+      },
+      {
+        "label": "Later start",
+        "badge": "才",
+        "chinese": "九点才起床",
+        "meaning": "not get up until nine",
+        "hint": "才 highlights the later start.",
+        "id": "hsk2-l1-sound2",
+        "pinyin": "jiǔ diǎn cái qǐ chuáng"
+      },
+      {
+        "label": "Already done",
+        "badge": "已经",
+        "chinese": "已经起床了",
+        "meaning": "have already got up",
+        "hint": "Keep sentence-final 了 light.",
+        "id": "hsk2-l1-sound3",
+        "pinyin": "yǐ jīng qǐ chuáng le"
+      }
+    ],
+    "tipTitle": "Hear the timing",
+    "tipBody": "六点就起床。九点才起床。",
+    "tipAudioText": "六点就起床。九点才起床。"
+  },
+  "grammar": [
+    {
+      "title": "Every day: 每…都…",
+      "formula": "每 + time / measure phrase + 都 + verb",
+      "summary": "每 describes each occurrence; 都 makes the repeated pattern explicit. Put the subject either before or after 每天.",
+      "examples": [
+        {
+          "zh": "我每天都上班。",
+          "pinyin": "wǒ měi tiān dōu shàng bān 。",
+          "en": "I go to work every day."
+        },
+        {
+          "zh": "每天我都学习汉语。",
+          "pinyin": "měi tiān wǒ dōu xué xí hàn yǔ 。",
+          "en": "I study Chinese every day."
+        }
+      ],
+      "watchOut": "都 comes before the verb, never after it.",
+      "id": "hsk2-l1-g1"
+    },
+    {
+      "title": "Right now: 正在…呢",
+      "formula": "Subject + 正在 + action + 呢",
+      "summary": "正在 locates an action in progress. 呢 is optional and makes the ongoing situation conversational.",
+      "examples": [
+        {
+          "zh": "我正在休息呢。",
+          "pinyin": "wǒ zhèng zài xiū xi ne 。",
+          "en": "I am resting right now."
+        },
+        {
+          "zh": "他正在做事情。",
+          "pinyin": "tā zhèng zài zuò shì qing 。",
+          "en": "He is doing something right now."
+        }
+      ],
+      "watchOut": "Use an action verb; avoid 正在是.",
+      "id": "hsk2-l1-g2"
+    },
+    {
+      "title": "Already: 已经…了",
+      "formula": "Subject + 已经 + action + 了",
+      "summary": "已经 draws attention to a change or completion by now. It does not require a specific past date.",
+      "examples": [
+        {
+          "zh": "我已经起床了。",
+          "pinyin": "wǒ yǐ jīng qǐ chuáng le 。",
+          "en": "I have already got up."
+        },
+        {
+          "zh": "他已经上班了。",
+          "pinyin": "tā yǐ jīng shàng bān le 。",
+          "en": "He has already gone to work."
+        }
+      ],
+      "id": "hsk2-l1-g3"
+    },
+    {
+      "title": "Early or late: 就 vs 才",
+      "formula": "Subject + clock time + 就 / 才 + action",
+      "summary": "就 can frame an action as early; 才 frames it as later than expected. The clock time itself does not decide which word to use.",
+      "examples": [
+        {
+          "zh": "我六点就起床。",
+          "pinyin": "wǒ liù diǎn jiù qǐ chuáng 。",
+          "en": "I get up as early as six."
+        },
+        {
+          "zh": "他九点才起床。",
+          "pinyin": "tā jiǔ diǎn cái qǐ chuáng 。",
+          "en": "He does not get up until nine."
+        }
+      ],
+      "id": "hsk2-l1-g4"
+    },
+    {
+      "id": "hsk2-l1-g5",
+      "title": "Check an impression: 是不是",
+      "formula": "Subject + 是不是 + statement",
+      "summary": "是不是 checks whether your impression is correct. It works with verbs and adjectives as well as noun predicates.",
+      "examples": [
+        {
+          "zh": "你是不是很累？",
+          "pinyin": "nǐ shì bu shì hěn lèi ？",
+          "en": "Are you tired?"
+        },
+        {
+          "zh": "他是不是正在上班？",
+          "pinyin": "tā shì bu shì zhèng zài shàng bān ？",
+          "en": "Is he at work right now?"
+        }
+      ],
+      "watchOut": "Do not add 吗 to an 是不是 question."
+    },
+    {
+      "id": "hsk2-l1-g6",
+      "title": "Ask a degree: 多 + adjective",
+      "formula": "Subject + 多 + adjective",
+      "summary": "多 before an adjective asks its degree. In 多大 it asks age or size; it is different from 多少 asking a quantity.",
+      "examples": [
+        {
+          "zh": "你女儿多大？",
+          "pinyin": "Nǐ nǚ’ér duō dà?",
+          "en": "How old is your daughter?"
+        },
+        {
+          "zh": "你今天有多少事情？",
+          "pinyin": "nǐ jīn tiān yǒu duō shǎo shì qing ？",
+          "en": "How many things do you have to do today?"
+        }
+      ],
+      "watchOut": "多大 asks age in this context, not how many people there are."
+    }
+  ],
+  "pattern": {
+    "formula": "Subject + 每天 + 都 + action",
+    "slots": [
+      {
+        "id": "person",
+        "label": "Who?",
+        "options": [
+          {
+            "zh": "我",
+            "pinyin": "wǒ",
+            "en": "I"
+          },
+          {
+            "zh": "我们",
+            "pinyin": "wǒmen",
+            "en": "We"
+          }
+        ]
+      },
+      {
+        "id": "action",
+        "label": "Daily action",
+        "options": [
+          {
+            "zh": "上班",
+            "pinyin": "shàng bān",
+            "en": "go to work"
+          },
+          {
+            "zh": "学习汉语",
+            "pinyin": "xué xí hàn yǔ",
+            "en": "study Chinese"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "{person}每天都{action}。",
+    "pinyinTemplate": "{person} měi tiān dōu {action}.",
+    "enTemplate": "{person} {action} every day.",
+    "noteTitle": "A routine, not just today",
+    "noteBody": "每天都 describes a repeated habit. 正在 describes this moment."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · An early call",
+      "setting": "Lin An calls before breakfast.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你已经起床了吗？",
+          "pinyin": "nǐ yǐ jīng qǐ chuáng le ma ？",
+          "english": "Have you got up already?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "起床了。我每天六点就起床。",
+          "pinyin": "qǐ chuáng le 。 wǒ měi tiān liù diǎn jiù qǐ chuáng 。",
+          "english": "Yes. I get up as early as six every day.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我今天九点才起床。你现在忙吗？",
+          "pinyin": "wǒ jīn tiān jiǔ diǎn cái qǐ chuáng 。 nǐ xiàn zài máng ma ？",
+          "english": "I did not get up until nine today. Are you busy now?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "不忙，我正在喝水呢。",
+          "pinyin": "bù máng ， wǒ zhèng zài hē shuǐ ne 。",
+          "english": "No, I am drinking water right now.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Make space for rest",
+      "setting": "After work, you and Gao Ming talk about the evening.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "你晚上有时间吗？",
+          "pinyin": "nǐ wǎn shang yǒu shí jiān ma ？",
+          "english": "Do you have time this evening?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "有。我今天上班八个小时，很累。",
+          "pinyin": "yǒu 。 wǒ jīn tiān shàng bān bā gè xiǎo shí ， hěn lèi 。",
+          "english": "Yes. I worked for eight hours today and am tired."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我们先休息，再学习，好吗？",
+          "pinyin": "wǒ men xiān xiū xi ， zài xué xí ， hǎo ma ？",
+          "english": "Shall we rest first and study afterwards?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "好，我也想休息。",
+          "pinyin": "hǎo ， wǒ yě xiǎng xiū xi 。",
+          "english": "Yes, I want to rest too."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "meaning": "early",
+      "focus": "Top 日 first, then 十 beneath it.",
+      "strokeNote": "Write the two side strokes of 日, its inner bar, and its closing bar before the horizontal and vertical of 十.",
+      "paths": [
+        "M60 30 L60 105",
+        "M60 30 L140 30 L140 105",
+        "M60 65 L140 65",
+        "M60 105 L140 105",
+        "M30 140 L170 140",
+        "M100 108 L100 185"
+      ]
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "up; above",
+      "focus": "Two horizontal strokes with one upright.",
+      "strokeNote": "Write the upright, the short upper horizontal to its right, then the long baseline.",
+      "paths": [
+        "M90 28 L90 155",
+        "M90 75 L155 75",
+        "M30 155 L175 155"
+      ]
+    },
+    {
+      "hanzi": "午",
+      "pinyin": "wǔ",
+      "meaning": "noon",
+      "focus": "Short left-falling stroke above two bars and a vertical.",
+      "strokeNote": "Begin with the short left-falling stroke; cross the horizontal strokes with the final vertical.",
+      "paths": [
+        "M65 28 L40 70",
+        "M58 52 L145 52",
+        "M25 105 L175 105",
+        "M100 52 L100 180"
+      ]
+    },
+    {
+      "hanzi": "休",
+      "pinyin": "xiū",
+      "meaning": "rest",
+      "focus": "Person radical beside 木, a tree.",
+      "strokeNote": "Write the left person radical, then the horizontal, vertical, and two branches of 木.",
+      "paths": [
+        "M65 28 L25 90",
+        "M45 70 L45 180",
+        "M80 75 L175 75",
+        "M125 30 L125 180",
+        "M125 75 L75 155",
+        "M125 75 L180 155"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “I go to work every day.”",
+      "english": "I go to work every day.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "每天",
+          "pinyin": "měi tiān"
+        },
+        {
+          "zh": "都",
+          "pinyin": "dōu"
+        },
+        {
+          "zh": "上班。",
+          "pinyin": "shàng bān 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "每天 is the time phrase; 都 comes directly before 上班.",
+      "id": "hsk2-l1-b1"
+    },
+    {
+      "prompt": "Say “I am resting right now.”",
+      "english": "I am resting right now.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "正在",
+          "pinyin": "zhèng zài"
+        },
+        {
+          "zh": "休息",
+          "pinyin": "xiū xi"
+        },
+        {
+          "zh": "呢。",
+          "pinyin": "ne 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "正在 precedes the action and 呢 closes the sentence.",
+      "id": "hsk2-l1-b2"
+    },
+    {
+      "prompt": "Say “He has already got up.”",
+      "english": "He has already got up.",
+      "tokens": [
+        {
+          "zh": "他",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "已经",
+          "pinyin": "yǐ jīng"
+        },
+        {
+          "zh": "起床",
+          "pinyin": "qǐ chuáng"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "已经 announces that getting up has already happened.",
+      "id": "hsk2-l1-b3"
+    },
+    {
+      "prompt": "Say “I do not get up until nine.”",
+      "english": "I do not get up until nine.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "九点",
+          "pinyin": "jiǔ diǎn"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "起床。",
+          "pinyin": "qǐ chuáng 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "才 follows the time and highlights the late start.",
+      "id": "hsk2-l1-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Complete the regular habit.",
+      "sentenceBefore": "我每天",
+      "sentenceAfter": "上班。",
+      "englishHint": "I go to work every day.",
+      "options": [
+        {
+          "text": "都",
+          "explanation": "都 makes the daily pattern explicit."
+        },
+        {
+          "text": "才",
+          "explanation": "才 would emphasize lateness, not simply a daily habit."
+        },
+        {
+          "text": "正在",
+          "explanation": "正在 describes an action happening now."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l1-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Show that the action is happening now.",
+      "sentenceBefore": "我",
+      "sentenceAfter": "休息呢。",
+      "englishHint": "I am resting right now.",
+      "options": [
+        {
+          "text": "每",
+          "explanation": "每 needs a time or counting phrase after it."
+        },
+        {
+          "text": "已经",
+          "explanation": "已经 points to something already done."
+        },
+        {
+          "text": "正在",
+          "explanation": "正在 marks the action currently in progress."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l1-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "When does the speaker get up?",
+      "audioText": "我六点就起床。",
+      "options": [
+        {
+          "text": "Not until nine",
+          "explanation": "The clip says 六点, not 九点."
+        },
+        {
+          "text": "At noon",
+          "explanation": "There is no reference to 中午."
+        },
+        {
+          "text": "As early as six",
+          "explanation": "六点 gives the time; 就 frames it as early."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l1-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "What is the speaker doing now?",
+      "audioText": "我正在休息呢。",
+      "options": [
+        {
+          "text": "Going to work",
+          "explanation": "上班 does not occur in this clip."
+        },
+        {
+          "text": "Resting",
+          "explanation": "正在休息 means resting at this moment."
+        },
+        {
+          "text": "Getting up",
+          "explanation": "起床 would mean getting up."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l1-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "You have already got up. Reply directly.",
+      "speakerLine": "你已经起床了吗？",
+      "options": [
+        {
+          "text": "九块钱。",
+          "explanation": "A price cannot answer this question."
+        },
+        {
+          "text": "起床了。",
+          "explanation": "This confirms the completed action."
+        },
+        {
+          "text": "我想喝茶。",
+          "explanation": "A drink preference does not answer whether you got up."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l1-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Your friend is tired. Suggest a rest.",
+      "speakerLine": "我今天很累。",
+      "options": [
+        {
+          "text": "我们休息，好吗？",
+          "explanation": "This suggests resting together."
+        },
+        {
+          "text": "这是我的书。",
+          "explanation": "Identifying a book does not address tiredness."
+        },
+        {
+          "text": "你叫什么名字？",
+          "explanation": "You already know your friend; this does not respond to tiredness."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l1-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Choose the natural order for “every day”.",
+      "options": [
+        {
+          "text": "我每天都学习。",
+          "explanation": "Subject + daily time + 都 + action is natural."
+        },
+        {
+          "text": "我都学习每天。",
+          "explanation": "The regular time belongs before the verb."
+        },
+        {
+          "text": "每天我学习都。",
+          "explanation": "都 cannot be left at the end."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l1-q1"
+    },
+    {
+      "prompt": "Which word frames a nine o’clock start as late?",
+      "options": [
+        {
+          "text": "都",
+          "explanation": "都 expresses all or regularity, not lateness."
+        },
+        {
+          "text": "才",
+          "explanation": "才 highlights the late timing."
+        },
+        {
+          "text": "就",
+          "explanation": "就 would frame it as early in this contrast."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l1-q2"
+    },
+    {
+      "prompt": "What does 正在休息 tell you?",
+      "options": [
+        {
+          "text": "The rest never happened",
+          "explanation": "There is no negative in the phrase."
+        },
+        {
+          "text": "The rest must happen tomorrow",
+          "explanation": "正在 does not place an action tomorrow."
+        },
+        {
+          "text": "The rest is happening now",
+          "explanation": "正在 marks an ongoing action."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l1-q3"
+    },
+    {
+      "prompt": "Complete “I have already got up.”",
+      "options": [
+        {
+          "text": "我已经起床了。",
+          "explanation": "已经 with 了 presents the action as already done."
+        },
+        {
+          "text": "我每起床。",
+          "explanation": "每 needs a time or measure phrase."
+        },
+        {
+          "text": "我起床正在。",
+          "explanation": "正在 belongs before the action."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l1-q4"
+    },
+    {
+      "prompt": "What is the difference between 小时 and 点?",
+      "options": [
+        {
+          "text": "点 means a whole day",
+          "explanation": "点 indicates an hour on a clock in this context."
+        },
+        {
+          "text": "小时 measures duration; 点 gives a clock hour",
+          "explanation": "八个小时 is eight hours; 八点 is eight o’clock."
+        },
+        {
+          "text": "They always mean the same thing",
+          "explanation": "Duration and clock time are different."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l1-q5"
+    },
+    {
+      "prompt": "Your friend says 我很累. Which reply fits?",
+      "options": [
+        {
+          "text": "我不认识这个字。",
+          "explanation": "A character-reading problem does not respond to tiredness."
+        },
+        {
+          "text": "今天是星期三。",
+          "explanation": "Naming the weekday does not respond to the need for rest."
+        },
+        {
+          "text": "休息一下吧。",
+          "explanation": "A short rest is a considerate suggestion."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l1-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "你有时间吗？",
+      "english": "Do you have time?",
+      "context": "Check before asking for company.",
+      "pinyin": "nǐ yǒu shí jiān ma ？"
+    },
+    {
+      "chinese": "我正在休息呢。",
+      "english": "I am resting right now.",
+      "context": "Explain why you are taking a break.",
+      "pinyin": "wǒ zhèng zài xiū xi ne 。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你已经起床了吗？",
+      "pinyin": "nǐ yǐ jīng qǐ chuáng le ma ？",
+      "english": "Have you got up already?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "起床了。我每天六点就起床。",
+      "pinyin": "qǐ chuáng le 。 wǒ měi tiān liù diǎn jiù qǐ chuáng 。",
+      "english": "Yes. I get up as early as six every day.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我今天九点才起床。你现在忙吗？",
+      "pinyin": "wǒ jīn tiān jiǔ diǎn cái qǐ chuáng 。 nǐ xiàn zài máng ma ？",
+      "english": "I did not get up until nine today. Are you busy now?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "不忙，我正在喝水呢。",
+      "pinyin": "bù máng ， wǒ zhèng zài hē shuǐ ne 。",
+      "english": "No, I am drinking water right now.",
+      "isLearnerTurn": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l1-phonetics",
+      "title": "Hear the timing",
+      "eyebrow": "1 · Guided practice",
+      "kind": "phonetics",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l1-words",
+      "title": "Routines & breathing room",
+      "eyebrow": "2 · 17 vocabulary cards",
+      "kind": "words",
+      "intro": "Explore all 17 words, then practise recalling their pinyin."
+    },
+    {
+      "id": "hsk2-l1-grammar",
+      "title": "每…都… · 正在…呢",
+      "eyebrow": "3 · Guided practice",
+      "kind": "grammar",
+      "intro": "Read the patterns and compare the examples before trying them yourself."
+    },
+    {
+      "id": "hsk2-l1-pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "kind": "pattern",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk2-l1-dialogue",
+      "title": "Scene 1 · An early call",
+      "eyebrow": "5 · Guided practice",
+      "kind": "dialogue",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l1-characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "kind": "characters",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l1-builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "kind": "builder",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l1-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "kind": "exercises",
+      "intro": "Use listening, sentence gaps, and replies to check your understanding."
+    },
+    {
+      "id": "hsk2-l1-challenge",
+      "title": "Lesson 1 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "kind": "challenge",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

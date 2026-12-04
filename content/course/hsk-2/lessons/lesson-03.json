@@ -1,0 +1,944 @@
+{
+  "trackId": "hsk-2",
+  "slug": "hsk2-people-in-our-lives",
+  "number": 3,
+  "unitNumber": 1,
+  "title": "People in our lives",
+  "chinese": "介绍我的家人",
+  "pinyin": "jiè shào wǒ de jiā rén",
+  "minutes": 35,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Introduce the people who matter to you, and ask for small acts of help.",
+  "goals": [
+    "Introduce family members and distinguish older and younger siblings.",
+    "Use 给 to say who receives an action.",
+    "Use 让 and 帮 to arrange a small shared task."
+  ],
+  "words": [
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gē ge",
+      "meaning": "older brother",
+      "hint": "The second syllable is light.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "姐姐",
+      "pinyin": "jiě jie",
+      "meaning": "older sister",
+      "hint": "Distinguish older 姐姐 from younger 妹妹.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "弟弟",
+      "pinyin": "dì di",
+      "meaning": "younger brother",
+      "hint": "The second syllable is light.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "妹妹",
+      "pinyin": "mèi mei",
+      "meaning": "younger sister",
+      "hint": "Use for a sister younger than the person concerned.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "妻子",
+      "pinyin": "qīzi",
+      "meaning": "wife",
+      "hint": "A relationship noun; 妻子 is neutral and respectful.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "丈夫",
+      "pinyin": "zhàng fu",
+      "meaning": "husband",
+      "hint": "Do not confuse 丈夫 zhàngfu with 大夫 dàifu.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "hái zi",
+      "meaning": "child; children",
+      "hint": "Context tells you whether there is one child or more.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "男",
+      "pinyin": "nán",
+      "meaning": "male",
+      "hint": "Use as a modifier, as in 男同学.",
+      "pos": "adj."
+    },
+    {
+      "hanzi": "女人",
+      "pinyin": "nǚ rén",
+      "meaning": "woman",
+      "hint": "Often 女 is enough as a modifier; 女人 refers to a person.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "男人",
+      "pinyin": "nán rén",
+      "meaning": "man",
+      "hint": "Compare 男人 with the modifier 男.",
+      "pos": "n."
+    },
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "meaning": "female",
+      "hint": "Use as a modifier, as in 女同学.",
+      "pos": "adj."
+    },
+    {
+      "hanzi": "姓",
+      "pinyin": "xìng",
+      "meaning": "be surnamed",
+      "hint": "我姓林 says the family name only.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "介绍",
+      "pinyin": "jiè shào",
+      "meaning": "introduce",
+      "hint": "给你介绍 means introduce to you.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dà jiā",
+      "meaning": "everyone",
+      "hint": "Use to address a group.",
+      "pos": "pron."
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "meaning": "you, respectfully",
+      "hint": "A respectful singular form used with an elder or guest.",
+      "pos": "pron."
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "meaning": "to; for; give",
+      "hint": "Before a verb, introduces its recipient.",
+      "pos": "prep./v."
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "meaning": "ask; let",
+      "hint": "Follow with the person and what they should do.",
+      "pos": "v."
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "meaning": "help",
+      "hint": "Follow with the person receiving help.",
+      "pos": "v."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "Older brother",
+        "badge": "Family",
+        "chinese": "哥哥",
+        "meaning": "older brother",
+        "hint": "The repeated syllable is light, not another full first tone.",
+        "id": "hsk2-l3-sound1",
+        "pinyin": "gē ge"
+      },
+      {
+        "label": "Younger sister",
+        "badge": "Family",
+        "chinese": "妹妹",
+        "meaning": "younger sister",
+        "hint": "Keep the second syllable short and light.",
+        "id": "hsk2-l3-sound2",
+        "pinyin": "mèi mei"
+      },
+      {
+        "label": "A respectful greeting",
+        "badge": "Polite",
+        "chinese": "您好",
+        "meaning": "hello, respectfully",
+        "hint": "您 has a rising tone; it is not nǐ.",
+        "id": "hsk2-l3-sound3",
+        "pinyin": "nín hǎo"
+      }
+    ],
+    "tipTitle": "Light family-name syllables",
+    "tipBody": "哥哥。姐姐。弟弟。妹妹。",
+    "tipAudioText": "哥哥。姐姐。弟弟。妹妹。"
+  },
+  "grammar": [
+    {
+      "title": "Introduce to someone: 给",
+      "formula": "Subject + 给 + person + verb",
+      "summary": "给 before the verb names the recipient of the action. It is not always translated as the verb “give”.",
+      "examples": [
+        {
+          "zh": "我给你介绍一下。",
+          "pinyin": "wǒ gěi nǐ jiè shào yí xià 。",
+          "en": "Let me make a brief introduction."
+        },
+        {
+          "zh": "我给姐姐打电话。",
+          "pinyin": "wǒ gěi jiě jie dǎ diàn huà 。",
+          "en": "I call my older sister."
+        }
+      ],
+      "watchOut": "Keep the recipient after 给 and before the main verb.",
+      "id": "hsk2-l3-g1"
+    },
+    {
+      "title": "Ask or let someone: 让",
+      "formula": "Subject + 让 + person + action",
+      "summary": "让 introduces the person asked or allowed to do something. The situation tells you whether it means ask or let.",
+      "examples": [
+        {
+          "zh": "妈妈让我给弟弟打电话。",
+          "pinyin": "mā ma ràng wǒ gěi dì di dǎ diàn huà 。",
+          "en": "Mum asks me to call my younger brother."
+        },
+        {
+          "zh": "老师让我们休息。",
+          "pinyin": "lǎo shī ràng wǒ men xiū xi 。",
+          "en": "The teacher lets us rest."
+        }
+      ],
+      "id": "hsk2-l3-g2"
+    },
+    {
+      "title": "Help someone do it: 帮",
+      "formula": "Subject + 帮 + person + action",
+      "summary": "帮 is a compact way to offer practical help. 帮助 is the fuller verb meaning help.",
+      "examples": [
+        {
+          "zh": "我帮妹妹写名字。",
+          "pinyin": "wǒ bāng mèi mei xiě míng zì 。",
+          "en": "I help my younger sister write her name."
+        },
+        {
+          "zh": "哥哥帮我做饭。",
+          "pinyin": "gē ge bāng wǒ zuò fàn 。",
+          "en": "My older brother helps me cook."
+        }
+      ],
+      "id": "hsk2-l3-g3"
+    },
+    {
+      "title": "Family names: 姓 vs 叫",
+      "formula": "Subject + 姓 + family name / 叫 + name",
+      "summary": "姓 names the family name. 叫 can introduce the full name or the name someone uses.",
+      "examples": [
+        {
+          "zh": "我姓林，叫林安。",
+          "pinyin": "wǒ xìng lín ， jiào lín ān 。",
+          "en": "My family name is Lin; my name is Lin An."
+        },
+        {
+          "zh": "她姓高，叫高明。",
+          "pinyin": "tā xìng gāo ， jiào gāo míng 。",
+          "en": "Her family name is Gao; her name is Gao Ming."
+        }
+      ],
+      "watchOut": "Do not put 是 between the subject and 姓.",
+      "id": "hsk2-l3-g4"
+    },
+    {
+      "id": "hsk2-l3-g5",
+      "title": "Emphasize who helped: 是……的",
+      "formula": "Subject + 是 + agent + action + 的",
+      "summary": "When an event is already known, 是……的 can focus on who did it. This is not the same as simply announcing a new past action.",
+      "examples": [
+        {
+          "zh": "这是姐姐给我买的。",
+          "pinyin": "zhè shì jiě jie gěi wǒ mǎi de 。",
+          "en": "My older sister is the one who bought this for me."
+        },
+        {
+          "zh": "饭是哥哥做的。",
+          "pinyin": "fàn shì gē ge zuò de 。",
+          "en": "My older brother is the one who cooked the meal."
+        }
+      ],
+      "watchOut": "Use this structure to focus on a detail of a known event."
+    },
+    {
+      "id": "hsk2-l3-g6",
+      "title": "Leave out a known noun: 的 phrases",
+      "formula": "Modifier + 的",
+      "summary": "When the object is understood, 的 can close a phrase without repeating its noun.",
+      "examples": [
+        {
+          "zh": "这本书是我姐姐的。",
+          "pinyin": "zhè běn shū shì wǒ jiě jie de 。",
+          "en": "This book is my older sister’s."
+        },
+        {
+          "zh": "这是我的，那是你的。",
+          "pinyin": "zhè shì wǒ de ， nà shì nǐ de 。",
+          "en": "This is mine; that is yours."
+        }
+      ],
+      "watchOut": "Keep 的 when the noun is omitted in these ownership phrases."
+    }
+  ],
+  "pattern": {
+    "formula": "Subject + 给 + person + 打电话",
+    "slots": [
+      {
+        "id": "person",
+        "label": "Who receives the call?",
+        "options": [
+          {
+            "zh": "哥哥",
+            "pinyin": "gē ge",
+            "en": "my older brother"
+          },
+          {
+            "zh": "姐姐",
+            "pinyin": "jiě jie",
+            "en": "my older sister"
+          },
+          {
+            "zh": "弟弟",
+            "pinyin": "dì di",
+            "en": "my younger brother"
+          },
+          {
+            "zh": "妹妹",
+            "pinyin": "mèi mei",
+            "en": "my younger sister"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我给{person}打电话。",
+    "pinyinTemplate": "Wǒ gěi {person} dǎ diànhuà.",
+    "enTemplate": "I call {person}.",
+    "noteTitle": "Who receives the action?",
+    "noteBody": "给 introduces the person receiving the call; 打电话 remains the main action."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Meet the family",
+      "setting": "Lin An introduces his family at a small gathering.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "大家好！我给你们介绍一下。这是我姐姐。",
+          "pinyin": "dà jiā hǎo ！ wǒ gěi nǐ men jiè shào yí xià 。 zhè shì wǒ jiě jie 。",
+          "english": "Hello, everyone! Let me introduce someone. This is my older sister."
+        },
+        {
+          "speaker": "You",
+          "chinese": "您好！您也姓林吗？",
+          "pinyin": "nín hǎo ！ nín yě xìng lín ma ？",
+          "english": "Hello! Is your family name Lin too?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Sister",
+          "chinese": "对，我姓林。这是我丈夫，也是林安的好朋友。",
+          "pinyin": "duì ， wǒ xìng lín 。 zhè shì wǒ zhàng fu ， yě shì lín ān de hǎo péng yǒu 。",
+          "english": "Yes, my family name is Lin. This is my husband; he is also Lin An’s good friend."
+        },
+        {
+          "speaker": "You",
+          "chinese": "认识您很高兴。",
+          "pinyin": "rèn shi nín hěn gāo xìng 。",
+          "english": "It is a pleasure to meet you.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · A little help",
+      "setting": "Gao Ming calls while helping at home.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "你现在忙吗？",
+          "pinyin": "nǐ xiàn zài máng ma ？",
+          "english": "Are you busy now?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "有一点儿忙。妈妈让我帮弟弟写字。",
+          "pinyin": "yǒu yì diǎn ér máng 。 mā ma ràng wǒ bāng dì di xiě zì 。",
+          "english": "A little. Mum asked me to help my younger brother write characters."
+        },
+        {
+          "speaker": "You",
+          "chinese": "你妹妹呢？",
+          "pinyin": "nǐ mèi mei ne ？",
+          "english": "What about your younger sister?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "她给姐姐打电话呢。我们晚上一起吃饭。",
+          "pinyin": "tā gěi jiě jie dǎ diàn huà ne 。 wǒ men wǎn shang yì qǐ chī fàn 。",
+          "english": "She is calling our older sister. We are eating together this evening."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "meaning": "woman; female",
+      "focus": "Three crossing strokes.",
+      "strokeNote": "Begin with the bent left-falling stroke, then the long left-falling stroke; finish with the horizontal.",
+      "paths": [
+        "M90 30 L55 115 L160 170",
+        "M145 45 Q130 140 35 175",
+        "M25 85 L180 85"
+      ]
+    },
+    {
+      "hanzi": "子",
+      "pinyin": "zǐ",
+      "meaning": "child",
+      "focus": "Top turn, central hook, then crossbar.",
+      "strokeNote": "The opening horizontal turns down-left; add the central hooked vertical and finish with the long bar.",
+      "paths": [
+        "M50 40 L145 40 L100 85",
+        "M100 85 L100 175 Q90 185 75 165",
+        "M25 110 L175 110"
+      ]
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "meaning": "big",
+      "focus": "A horizontal and two opening strokes.",
+      "strokeNote": "Write the bar, sweep down-left through it, and open the final right-falling stroke.",
+      "paths": [
+        "M38 75 L162 75",
+        "M105 30 Q102 125 25 175",
+        "M98 80 Q125 145 178 175"
+      ]
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "person",
+      "focus": "Left-falling then right-falling.",
+      "strokeNote": "Begin near the top and sweep left; start the second stroke below the first starting point and open right.",
+      "paths": [
+        "M105 25 Q95 120 28 175",
+        "M100 65 Q125 145 175 175"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “I call my older sister.”",
+      "english": "I call my older sister.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "给",
+          "pinyin": "gěi"
+        },
+        {
+          "zh": "姐姐",
+          "pinyin": "jiě jie"
+        },
+        {
+          "zh": "打电话。",
+          "pinyin": "dǎ diàn huà 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "给 introduces 姐姐 before the calling action.",
+      "id": "hsk2-l3-b1"
+    },
+    {
+      "prompt": "Say “Mum asks me to call my younger brother.”",
+      "english": "Mum asks me to call my younger brother.",
+      "tokens": [
+        {
+          "zh": "妈妈",
+          "pinyin": "mā ma"
+        },
+        {
+          "zh": "让",
+          "pinyin": "ràng"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "给",
+          "pinyin": "gěi"
+        },
+        {
+          "zh": "弟弟",
+          "pinyin": "dì di"
+        },
+        {
+          "zh": "打电话。",
+          "pinyin": "dǎ diàn huà 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "explanation": "让 names who is asked; 给 names who receives the call.",
+      "id": "hsk2-l3-b2"
+    },
+    {
+      "prompt": "Say “I help my younger sister write her name.”",
+      "english": "I help my younger sister write her name.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "帮",
+          "pinyin": "bāng"
+        },
+        {
+          "zh": "妹妹",
+          "pinyin": "mèi mei"
+        },
+        {
+          "zh": "写",
+          "pinyin": "xiě"
+        },
+        {
+          "zh": "名字。",
+          "pinyin": "míng zì 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "帮 comes before the person receiving help and the action.",
+      "id": "hsk2-l3-b3"
+    },
+    {
+      "prompt": "Say “My family name is Lin; my name is Lin An.”",
+      "english": "My family name is Lin; my name is Lin An.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "姓林，",
+          "pinyin": "xìng lín ，"
+        },
+        {
+          "zh": "叫",
+          "pinyin": "jiào"
+        },
+        {
+          "zh": "林安。",
+          "pinyin": "lín ān 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "姓 is a verb and needs no 是.",
+      "id": "hsk2-l3-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Name the recipient of a call.",
+      "sentenceBefore": "我",
+      "sentenceAfter": "哥哥打电话。",
+      "englishHint": "I call my older brother.",
+      "options": [
+        {
+          "text": "给",
+          "explanation": "给 introduces who receives the call."
+        },
+        {
+          "text": "都",
+          "explanation": "都 does not connect the caller to the recipient."
+        },
+        {
+          "text": "得",
+          "explanation": "得 introduces an action description, not a recipient."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l3-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Say your family name.",
+      "sentenceBefore": "我",
+      "sentenceAfter": "林。",
+      "englishHint": "My family name is Lin.",
+      "options": [
+        {
+          "text": "姓是",
+          "explanation": "The family name follows 姓 directly."
+        },
+        {
+          "text": "是姓",
+          "explanation": "姓 is already a verb; omit 是."
+        },
+        {
+          "text": "姓",
+          "explanation": "Subject + 姓 + family name is complete."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l3-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Who is being called?",
+      "audioText": "我给妹妹打电话。",
+      "options": [
+        {
+          "text": "The older sister",
+          "explanation": "姐姐 would mean older sister."
+        },
+        {
+          "text": "The younger brother",
+          "explanation": "弟弟 would mean younger brother."
+        },
+        {
+          "text": "The younger sister",
+          "explanation": "妹妹 is the recipient after 给."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l3-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "What help does the older brother give?",
+      "audioText": "哥哥帮我做饭。",
+      "options": [
+        {
+          "text": "He helps with cooking",
+          "explanation": "做饭 is the action he helps with."
+        },
+        {
+          "text": "He writes a name",
+          "explanation": "写名字 is not in the clip."
+        },
+        {
+          "text": "He makes a call",
+          "explanation": "打电话 is not in the clip."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l3-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Introduce your older sister.",
+      "speakerLine": "她是谁？",
+      "options": [
+        {
+          "text": "他很忙。",
+          "explanation": "This changes both the person and the topic."
+        },
+        {
+          "text": "她是我姐姐。",
+          "explanation": "This identifies the person and relationship."
+        },
+        {
+          "text": "我有三个。",
+          "explanation": "A quantity alone does not identify her."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l3-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Reply to a polite greeting.",
+      "speakerLine": "您好！您姓什么？",
+      "options": [
+        {
+          "text": "我喜欢米饭。",
+          "explanation": "A food preference is not a family name."
+        },
+        {
+          "text": "我九点起床。",
+          "explanation": "A routine does not answer 姓什么."
+        },
+        {
+          "text": "我姓高。",
+          "explanation": "This answers the family-name question politely."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l3-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which word means younger brother?",
+      "options": [
+        {
+          "text": "弟弟",
+          "explanation": "弟弟 is a brother younger than the person concerned."
+        },
+        {
+          "text": "哥哥",
+          "explanation": "哥哥 is older brother."
+        },
+        {
+          "text": "姐姐",
+          "explanation": "姐姐 is older sister."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l3-q1"
+    },
+    {
+      "prompt": "Which sentence correctly introduces a surname?",
+      "options": [
+        {
+          "text": "我林姓。",
+          "explanation": "姓 comes before the family name."
+        },
+        {
+          "text": "我姓林。",
+          "explanation": "姓 directly links the subject and family name."
+        },
+        {
+          "text": "我是姓林。",
+          "explanation": "Use 我姓林 for a neutral surname introduction."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l3-q2"
+    },
+    {
+      "prompt": "Who receives the call in 我给哥哥打电话？",
+      "options": [
+        {
+          "text": "The speaker’s younger sister",
+          "explanation": "妹妹 does not appear here."
+        },
+        {
+          "text": "The teacher",
+          "explanation": "老师 does not appear here."
+        },
+        {
+          "text": "The older brother",
+          "explanation": "哥哥 follows 给 as the recipient."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l3-q3"
+    },
+    {
+      "prompt": "Choose “Mum asks me to rest.”",
+      "options": [
+        {
+          "text": "妈妈让我休息。",
+          "explanation": "让 + person + action expresses the request."
+        },
+        {
+          "text": "妈妈我让休息。",
+          "explanation": "我 must follow 让 as the person asked."
+        },
+        {
+          "text": "妈妈休息让我。",
+          "explanation": "The action follows the person after 让."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l3-q4"
+    },
+    {
+      "prompt": "What relationship does 妻子 name?",
+      "options": [
+        {
+          "text": "Daughter",
+          "explanation": "That is 女儿."
+        },
+        {
+          "text": "Wife",
+          "explanation": "妻子 refers to a wife."
+        },
+        {
+          "text": "Younger sister",
+          "explanation": "That is 妹妹."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l3-q5"
+    },
+    {
+      "prompt": "Which reply offers useful help with a name?",
+      "options": [
+        {
+          "text": "我已经吃饭了。",
+          "explanation": "This reports eating rather than offering help."
+        },
+        {
+          "text": "今天很热。",
+          "explanation": "A weather comment does not help with writing."
+        },
+        {
+          "text": "我帮你写。",
+          "explanation": "帮你写 offers to help the listener write it."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l3-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我给你介绍一下。",
+      "english": "Let me make a brief introduction.",
+      "context": "Bring two people into a conversation.",
+      "pinyin": "wǒ gěi nǐ jiè shào yí xià 。"
+    },
+    {
+      "chinese": "我帮你吧。",
+      "english": "Let me help you.",
+      "context": "Offer help with a small task.",
+      "pinyin": "wǒ bāng nǐ ba 。"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "大家好！我给你们介绍一下。这是我姐姐。",
+      "pinyin": "dà jiā hǎo ！ wǒ gěi nǐ men jiè shào yí xià 。 zhè shì wǒ jiě jie 。",
+      "english": "Hello, everyone! Let me introduce someone. This is my older sister."
+    },
+    {
+      "speaker": "You",
+      "chinese": "您好！您也姓林吗？",
+      "pinyin": "nín hǎo ！ nín yě xìng lín ma ？",
+      "english": "Hello! Is your family name Lin too?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Sister",
+      "chinese": "对，我姓林。这是我丈夫，也是林安的好朋友。",
+      "pinyin": "duì ， wǒ xìng lín 。 zhè shì wǒ zhàng fu ， yě shì lín ān de hǎo péng yǒu 。",
+      "english": "Yes, my family name is Lin. This is my husband; he is also Lin An’s good friend."
+    },
+    {
+      "speaker": "You",
+      "chinese": "认识您很高兴。",
+      "pinyin": "rèn shi nín hěn gāo xìng 。",
+      "english": "It is a pleasure to meet you.",
+      "isLearnerTurn": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l3-phonetics",
+      "title": "Light family-name syllables",
+      "eyebrow": "1 · Guided practice",
+      "kind": "phonetics",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l3-words",
+      "title": "Family & introductions",
+      "eyebrow": "2 · 18 vocabulary cards",
+      "kind": "words",
+      "intro": "Explore all 18 words, then practise recalling their pinyin."
+    },
+    {
+      "id": "hsk2-l3-grammar",
+      "title": "给 + person + verb · 让 + person + verb",
+      "eyebrow": "3 · Guided practice",
+      "kind": "grammar",
+      "intro": "Read the patterns and compare the examples before trying them yourself."
+    },
+    {
+      "id": "hsk2-l3-pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "kind": "pattern",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk2-l3-dialogue",
+      "title": "Scene 1 · Meet the family",
+      "eyebrow": "5 · Guided practice",
+      "kind": "dialogue",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l3-characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "kind": "characters",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l3-builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "kind": "builder",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l3-exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "kind": "exercises",
+      "intro": "Use listening, sentence gaps, and replies to check your understanding."
+    },
+    {
+      "id": "hsk2-l3-challenge",
+      "title": "Lesson 3 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "kind": "challenge",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

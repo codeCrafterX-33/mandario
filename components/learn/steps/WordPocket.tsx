@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import { ChineseLesson } from "@/lib/chinese-course";
@@ -100,6 +101,20 @@ export function WordPocket({ lesson }: { lesson: ChineseLesson }) {
                     </span>
 
                     <span className="learn-word-face learn-word-face-back" aria-hidden={!isOpen}>
+                      {word.image && (
+                        <span className="learn-word-illustration">
+                          {isOpen && (
+                            <Image
+                              src={word.image.src}
+                              alt={word.image.alt}
+                              width={640}
+                              height={640}
+                              loading="lazy"
+                              unoptimized
+                            />
+                          )}
+                        </span>
+                      )}
                       {word.pos && <em className="learn-pos">{word.pos}</em>}
                       <span lang="zh-CN" className="learn-hanzi">
                         {word.hanzi}
@@ -112,7 +127,7 @@ export function WordPocket({ lesson }: { lesson: ChineseLesson }) {
                       {word.example && (
                         <span className="learn-word-example">
                           <b lang="zh-CN">
-                            <RubyText text={word.example.zh} />
+                            <RubyText text={word.example.zh} pinyin={word.example.pinyin} />
                           </b>{" "}
                           · {word.example.en}
                         </span>

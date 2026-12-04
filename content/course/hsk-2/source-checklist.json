@@ -1,0 +1,441 @@
+{
+  "referenceRoot": "/Users/codecrafterx/Desktop/HSK RESOURCES",
+  "sources": [
+    {
+      "path": "HSK 词汇 6本/HSK2 词汇.pdf",
+      "pdfPages": "8–15",
+      "use": "Headwords only, numbered entries 151–300; duplicate 对 senses retained."
+    },
+    {
+      "path": "Student books and workbooks/学生用书/课本 9本/HSK标准教程2.pdf",
+      "pdfPages": "18, 20, 22",
+      "use": "Grammar and vocabulary columns in the contents only."
+    },
+    {
+      "path": "HSK教师用书 9本/HSK2教师用书.pdf",
+      "pdfPages": "5–6",
+      "use": "Contents and lesson-1 learning objectives; syllabus concepts only."
+    }
+  ],
+  "normalization": "The local PDF has 150 numbered entries but repeats 对 for two senses and counts 因为…所以… / 虽然…但是… as paired entries. It includes 狗, 猫, 自行车, 欢迎 and 回答, while other HSK 2.0 lists differ. All local headwords plus the 150-entry cross-check list are assigned; supplementary words do not inflate the official coverage count.",
+  "crossCheck": "https://www.hanzistroke.com/course/hsk-2-0-level-2",
+  "originality": "Reference coverage only. No source examples, dialogues, exercises, illustrations, answer keys, or recordings are included.",
+  "vocabulary": [
+    "吧",
+    "白",
+    "百",
+    "帮助",
+    "报纸",
+    "比",
+    "别",
+    "长",
+    "唱歌",
+    "出",
+    "穿",
+    "次",
+    "从",
+    "错",
+    "打篮球",
+    "大家",
+    "到",
+    "得",
+    "等",
+    "弟弟",
+    "第一",
+    "懂",
+    "对",
+    "对",
+    "房间",
+    "非常",
+    "服务员",
+    "高",
+    "告诉",
+    "哥哥",
+    "给",
+    "公共汽车",
+    "公司",
+    "狗",
+    "贵",
+    "过",
+    "还",
+    "孩子",
+    "好吃",
+    "黑",
+    "红",
+    "欢迎",
+    "回答",
+    "火车站",
+    "机场",
+    "鸡蛋",
+    "件",
+    "教室",
+    "姐姐",
+    "介绍",
+    "进",
+    "近",
+    "就",
+    "觉得",
+    "咖啡",
+    "开始",
+    "考试",
+    "可能",
+    "可以",
+    "课",
+    "快",
+    "快乐",
+    "累",
+    "离",
+    "两",
+    "路",
+    "旅游",
+    "卖",
+    "慢",
+    "忙",
+    "猫",
+    "每",
+    "妹妹",
+    "门",
+    "男",
+    "您",
+    "牛奶",
+    "女",
+    "旁边",
+    "跑步",
+    "便宜",
+    "票",
+    "妻子",
+    "起床",
+    "千",
+    "铅笔",
+    "晴",
+    "去年",
+    "让",
+    "日",
+    "上班",
+    "身体",
+    "生病",
+    "生日",
+    "时间",
+    "事情",
+    "手表",
+    "手机",
+    "送",
+    "虽然……但是……",
+    "它",
+    "踢足球",
+    "题",
+    "跳舞",
+    "外",
+    "完",
+    "玩",
+    "晚上",
+    "为什么",
+    "问",
+    "问题",
+    "西瓜",
+    "希望",
+    "洗",
+    "小时",
+    "笑",
+    "新",
+    "姓",
+    "休息",
+    "雪",
+    "颜色",
+    "眼睛",
+    "羊肉",
+    "药",
+    "要",
+    "也",
+    "一下",
+    "一起",
+    "已经",
+    "意思",
+    "因为……所以……",
+    "阴",
+    "游泳",
+    "右边",
+    "鱼",
+    "远",
+    "运动",
+    "再",
+    "早上",
+    "丈夫",
+    "找",
+    "着",
+    "真",
+    "正在",
+    "知道",
+    "准备",
+    "自行车",
+    "走",
+    "最",
+    "左边"
+  ],
+  "grammar": [
+    {
+      "topic": "要 intention",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "最 superlative",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "几 / 多 approximate numbers",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "是不是 questions",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "每…都…",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "多 + adjective questions",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "的 phrases",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "topic": "一下",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "真 emphasis",
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "topic": "是……的 (agent emphasis)",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "topic": "…的时候",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "已经…了",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "就 vs 才",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "还 (also / still)",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "有点儿",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "怎么 asking for a reason",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "topic": "Reduplicated measure words",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "topic": "因为…所以…",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "topic": "离",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "呢 question review",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "…好吗 suggestions",
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "topic": "再 + verb",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "让 / 帮 / 给 pivotal sentences",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "topic": "看看 / 休息休息",
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "topic": "Result complements: 完 / 到 / 见 / 懂",
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "topic": "从…到…",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "第 + number",
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "topic": "别…了",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "topic": "对 + person",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "topic": "Verb phrase + 的 modifier",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "比",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "可能",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "topic": "Verb + 得 + degree",
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "topic": "着 continuing state",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "topic": "不是…吗 rhetorical questions",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "往 / 向",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "过 experience",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "虽然…但是…",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "topic": "次数 with 次",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "要…了 / 快…了",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "都…了 emphasis",
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "topic": "除了…以外",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "topic": "正在…呢",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "只 limiting scope",
+      "lessons": [
+        12
+      ]
+    }
+  ]
+}

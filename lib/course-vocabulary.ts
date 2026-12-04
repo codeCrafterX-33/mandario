@@ -40,7 +40,7 @@ export function buildCourseVocabularyEntries(
 ): CourseVocabularyRecord[] {
   const trackIds: CourseTrackId[] = trackId
     ? [trackId]
-    : ["hsk-1", "elementary-1"];
+    : ["hsk-1", "hsk-2", "elementary-1"];
   const entries: CourseVocabularyRecord[] = [];
 
   for (const tid of trackIds) {
@@ -55,7 +55,7 @@ export function buildCourseVocabularyEntries(
 
         entries.push({
           id: buildCourseVocabularyId(tid, lesson.number, word.hanzi),
-          hskLevel: 1,
+          hskLevel: tid === "hsk-2" ? 2 : 1,
           hanzi: word.hanzi,
           pinyin: word.pinyin,
           english: word.meaning,
@@ -103,7 +103,7 @@ export function parseVocabularyQuery(params: {
 } {
   const level = /^[1-6]$/.test(params.level ?? "") ? Number(params.level) : undefined;
   const track: CourseTrackId | undefined =
-    params.track === "hsk-1" || params.track === "elementary-1"
+    params.track === "hsk-1" || params.track === "hsk-2" || params.track === "elementary-1"
       ? params.track
       : undefined;
 
@@ -169,7 +169,7 @@ export function filterVocabularyEntries<
   // Unfiltered HSK view: deduplicate by hanzi, preferring hsk-1 and clips with audioUrl.
   const rank = (item: T) => {
     let score = 0;
-    if (item.trackId === "hsk-1") score += 4;
+    if ((item.trackId === "hsk-1" || item.trackId === "hsk-2")) score += 4;
     else if (item.trackId === "elementary-1") score += 2;
     if (item.audioUrl) score += 1;
     return score;
