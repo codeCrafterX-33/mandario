@@ -19,6 +19,10 @@ config({ path: ['.env.local', '.env'], quiet: true });
 
 const trackArg = process.argv.find((arg) => arg.startsWith('--track='));
 const requestedTrack = trackArg ? (trackArg.slice('--track='.length) as CourseTrackId) : null;
+const audioOnly = process.argv.includes('--audio-only');
+const selectedTexts = process.argv.filter((arg) => arg.startsWith('--text=')).map((arg) => arg.slice('--text='.length));
+if (selectedTexts.length && !audioOnly) throw new Error('--text requires --audio-only');
+if (requestedTrack && !['elementary-1', 'hsk-1'].includes(requestedTrack)) throw new Error('Unknown track');
 
 const AUDIO_MANIFESTS: Array<{ trackId: CourseTrackId; path: string }> = [
   { trackId: 'elementary-1', path: 'content/course/elementary-1/audio-manifest.json' },
@@ -66,7 +70,10 @@ async function syncAudio() {
 
   for (const { trackId, path } of AUDIO_MANIFESTS) {
     const manifest = JSON.parse(readFileSync(path, 'utf8')) as Record<string, string>;
-    const entries = Object.entries(manifest);
+    const entries = Object.entries(manifest).filter(([key]) => !selectedTexts.length || selectedTexts.includes(key.slice(key.indexOf(':') + 1)));
+    if (selectedTexts.some((text) => !entries.some(([key]) => key.slice(key.indexOf(':') + 1) === text))) {
+      throw new Error(`Selected audio text missing from ${trackId}`);
+    }
 
     for (let i = 0; i < entries.length; i += CHUNK_SIZE) {
       const chunk = entries.slice(i, i + CHUNK_SIZE);
@@ -103,7 +110,7 @@ async function syncAudio() {
       `;
     }
 
-    await prismadb.courseAudio.deleteMany({
+    if (!selectedTexts.length) await prismadb.courseAudio.deleteMany({
       where: {
         trackId,
         cacheKey: { notIn: Object.keys(manifest) },
@@ -302,6 +309,11 @@ async function syncUnitCheckpoints(): Promise<number> {
 }
 
 async function main() {
+  if (audioOnly) {
+    await syncAudio();
+    console.log(JSON.stringify({ ok: true, audioOnly: true, requestedTrack, selectedTexts }));
+    return;
+  }
   await syncLessons();
   await syncAudio();
   await syncVocabulary();

@@ -174,10 +174,17 @@ function formatSsmlText(text) {
   return escapeXml(text);
 }
 
-function isShortIsolatedWord(text) {
-  if (/[。！？，?!,/]/.test(text)) return false;
-  const cjk = text.match(/[\u4e00-\u9fff]/g) ?? [];
-  return cjk.length > 0 && cjk.length <= 4;
+const ISOLATED_PRONUNCIATIONS = { "你": "ni 3", "我": "wo 3" };
+
+export function buildAzureSsml(voice, text) {
+  const pronunciation = ISOLATED_PRONUNCIATIONS[text];
+  const inner = pronunciation
+    ? `<break time="120ms"/><phoneme alphabet="sapi" ph="${pronunciation}">${escapeXml(text)}</phoneme><break time="180ms"/>`
+    : formatSsmlText(text);
+  // DragonHD supports phonemes and breaks, but not <prosody>. Keep isolated
+  // pronunciation predictable rather than asking for conversational variation.
+  const parameters = pronunciation ? ' parameters="temperature=0.3"' : "";
+  return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="zh-CN"><voice name="${escapeXml(voice)}"${parameters}>${inner}</voice></speak>`;
 }
 
 async function withRetries(fn, label, maxAttempts = 5) {
@@ -198,9 +205,7 @@ async function withRetries(fn, label, maxAttempts = 5) {
 }
 
 async function synthesizeWithAzure({ voice, text, outPath, key, region, naturalMastering = false }) {
-  const inner = formatSsmlText(text);
-  const body = isShortIsolatedWord(text) ? `<prosody rate="-4%">${inner}</prosody>` : inner;
-  const ssml = `<speak version="1.0" xml:lang="zh-CN"><voice name="${voice}">${body}</voice></speak>`;
+  const ssml = buildAzureSsml(voice, text);
   const url = `https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`;
 
   const buf = await withRetries(async () => {
@@ -225,7 +230,7 @@ async function synthesizeWithAzure({ voice, text, outPath, key, region, naturalM
   const wavPath = `${outPath}.wav`;
   fs.writeFileSync(wavPath, buf);
   try {
-    await encodeCleanMp3(wavPath, outPath, naturalMastering);
+    await encodeCleanMp3(wavPath, outPath, naturalMastering, Boolean(ISOLATED_PRONUNCIATIONS[text]));
   } finally {
     if (fs.existsSync(wavPath)) fs.unlinkSync(wavPath);
   }
@@ -244,7 +249,7 @@ async function synthesizeWithEdge({ voice, text, outPath, edgeBin }) {
   fs.renameSync(tmpPath, outPath);
 }
 
-async function encodeCleanMp3(inputPath, outputPath, naturalMastering = false) {
+async function encodeCleanMp3(inputPath, outputPath, naturalMastering = false, isolatedPronunciation = false) {
   await execFileAsync(
     "ffmpeg",
     [
@@ -254,7 +259,7 @@ async function encodeCleanMp3(inputPath, outputPath, naturalMastering = false) {
       "-i",
       inputPath,
       "-af",
-      naturalMastering ? "atempo=0.8,loudnorm=I=-16:TP=-2:LRA=11" : "loudnorm=I=-16:TP=-1.5:LRA=11,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=80:makeup=4dB,volume=5.5dB,alimiter=limit=0.96:attack=3:release=50",
+      naturalMastering ? `${isolatedPronunciation ? "" : "atempo=0.8,"}loudnorm=I=-16:TP=-2:LRA=11` : "loudnorm=I=-16:TP=-1.5:LRA=11,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=80:makeup=4dB,volume=5.5dB,alimiter=limit=0.96:attack=3:release=50",
       "-codec:a",
       "libmp3lame",
       "-b:a",
@@ -274,17 +279,19 @@ function parseCliArgs(argv) {
   let freshCheckpoint = false;
   let providerOverride = null;
   let trackId = "hsk-1";
+  const texts = [];
   for (const arg of argv) {
     if (arg === "--force") force = true;
     else if (arg === "--fresh-checkpoint") freshCheckpoint = true;
     else if (arg.startsWith("--provider=")) providerOverride = arg.slice("--provider=".length);
     else if (arg.startsWith("--track=")) trackId = arg.slice("--track=".length);
+    else if (arg.startsWith("--text=")) texts.push(arg.slice("--text=".length));
   }
-  return { force, freshCheckpoint, providerOverride, trackId };
+  return { force, freshCheckpoint, providerOverride, trackId, texts };
 }
 
 async function main() {
-  const { force, freshCheckpoint, providerOverride, trackId } = parseCliArgs(process.argv.slice(2));
+  const { force, freshCheckpoint, providerOverride, trackId, texts } = parseCliArgs(process.argv.slice(2));
   const cfg = TRACK_CONFIGS[trackId];
   if (!cfg) {
     throw new Error(`Unknown track "${trackId}". Expected one of: ${Object.keys(TRACK_CONFIGS).join(", ")}`);
@@ -318,25 +325,33 @@ async function main() {
   const generationVersion = naturalMastering ? "dragonhd-learner-v4" : "dragonhd-v2";
   const filePrefix = naturalMastering ? `${trackId === "hsk-1" ? "hsk1" : "course"}-hd4-` : cfg.filePrefix;
 
-  const clips = collectTrackClips(trackId);
-  const manifest = {};
+  const allClips = collectTrackClips(trackId);
+  for (const text of texts) {
+    if (!allClips.some(clip => clip.text === text)) throw new Error(`No clip found for requested text: ${text}`);
+  }
+  const clips = texts.length ? allClips.filter(clip => texts.includes(clip.text)) : allClips;
+  const manifest = texts.length && fs.existsSync(cfg.manifestPath)
+    ? JSON.parse(fs.readFileSync(cfg.manifestPath, "utf8")) : {};
   const toGenerate = [];
   let reused = 0;
 
   for (const clip of clips) {
-    const filename = clipFilename(clip.role, clip.text, filePrefix);
+    const isolatedPronunciation = naturalMastering && Boolean(ISOLATED_PRONUNCIATIONS[clip.text]);
+    const clipVersion = isolatedPronunciation ? "dragonhd-phoneme-v5" : generationVersion;
+    const prefix = isolatedPronunciation ? `${trackId === "hsk-1" ? "hsk1" : "course"}-hd5-` : filePrefix;
+    const filename = clipFilename(clip.role, clip.text, prefix);
     const outPath = path.join(cfg.outDir, filename);
     const publicUrl = `${cfg.publicPrefix}${filename}`;
     const key = `${clip.role}:${clip.text}`;
     manifest[key] = publicUrl;
 
     const hasFile = fs.existsSync(outPath) && fs.statSync(outPath).size > 200;
-    const isUpgraded = provider === "azure" ? checkpoint[filename] === generationVersion : true;
+    const isUpgraded = provider === "azure" ? checkpoint[filename] === clipVersion : true;
 
     if (hasFile && (!force || isUpgraded)) {
       reused++;
     } else {
-      toGenerate.push({ ...clip, key, filename, outPath });
+      toGenerate.push({ ...clip, key, filename, outPath, clipVersion, isolatedPronunciation });
     }
   }
 
@@ -352,7 +367,7 @@ async function main() {
       const previousHdFilename = clipFilename(item.role, item.text, trackId === "hsk-1" ? "hsk1-hd3-" : cfg.filePrefix);
       const previousHdPath = path.join(cfg.outDir, previousHdFilename);
       const hasPreviousHd = trackId === "hsk-1" || checkpoint[previousHdFilename] === "dragonhd-v2";
-      if (naturalMastering && hasPreviousHd && fs.existsSync(previousHdPath)) {
+      if (naturalMastering && !item.isolatedPronunciation && hasPreviousHd && fs.existsSync(previousHdPath)) {
         // Reuse the original HD voice recording; atempo slows speech without
         // lowering pitch, preserving Mandarin tone contours and avoiding a new
         // synthesis request solely to change teaching pace.
@@ -378,7 +393,7 @@ async function main() {
         throw new Error(`Generated empty audio for ${item.key}`);
       }
       if (provider === "azure") {
-        checkpoint[item.filename] = generationVersion;
+        checkpoint[item.filename] = item.clipVersion;
       }
       generated++;
       if (generated % 50 === 0 && provider === "azure") {
