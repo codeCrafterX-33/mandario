@@ -193,6 +193,22 @@
       "meaning": "in front, ahead",
       "hint": "Placed after the noun: 学校前面 = in front of the school.",
       "example": { "zh": "饭馆在学校前面。", "pinyin": "Fànguǎn zài xuéxiào qiánmian.", "en": "The restaurant is in front of the school." }
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "pos": "m.",
+      "meaning": "measure word for books and notebooks",
+      "hint": "3rd tone: běn. Always used between a number and 书 (三本书).",
+      "example": { "zh": "桌子上有三本书。", "pinyin": "Zhuōzi shàng yǒu sān běn shū.", "en": "There are three books on the table." }
+    },
+    {
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "pos": "n.",
+      "meaning": "restaurant, hotel",
+      "hint": "Two 4th tones: fàndiàn. Same 店 (shop/inn) as 商店.",
+      "example": { "zh": "饭店在学校前面。", "pinyin": "Fànguǎn zài xuéxiào qiánmian.", "en": "The restaurant is in front of the school." }
     }
   ],
   "grammar": [

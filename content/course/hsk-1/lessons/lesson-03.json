@@ -238,6 +238,23 @@
       "meaning": "tomorrow",
       "hint": "2nd tone + 1st tone.",
       "example": { "zh": "我们明天吃米饭。", "pinyin": "Wǒmen míngtiān chī mǐfàn.", "en": "Tomorrow we'll eat rice." }
+    },
+    {
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "acceptedPinyin": ["bēizǐ"],
+      "pos": "n.",
+      "meaning": "cup, glass",
+      "hint": "1st tone bēi + neutral zi. Compare with measure word 杯 (a cup of).",
+      "example": { "zh": "这是一个好杯子。", "pinyin": "Zhè shì yí gè hǎo bēizi.", "en": "This is a nice cup." }
+    },
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "pos": "v.",
+      "meaning": "please; to invite, to treat",
+      "hint": "3rd tone: qǐng. Put before a verb to make a polite invitation.",
+      "example": { "zh": "请喝茶！", "pinyin": "Qǐng hē chá!", "en": "Please have some tea!" }
     }
   ],
   "grammar": [

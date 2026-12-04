@@ -187,6 +187,32 @@
       "meaning": "China",
       "hint": "1st tone + 2nd tone. Add 人 for 中国人 (Chinese person).",
       "example": { "zh": "林安是中国人。", "pinyin": "Lín Ān shì Zhōngguó rén.", "en": "Lin An is Chinese." }
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "pos": "n.",
+      "meaning": "person, people",
+      "hint": "2nd tone: rén. Combine with country names: 中国人, 美国人.",
+      "example": { "zh": "他是一个好人。", "pinyin": "Tā shì yí gè hǎo rén.", "en": "He is a good person." }
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "acceptedPinyin": ["xiānshēng"],
+      "pos": "n.",
+      "meaning": "Mr., sir, husband",
+      "hint": "1st tone + light neutral sheng. Placed after a surname: 高先生.",
+      "example": { "zh": "高先生是我的朋友。", "pinyin": "Gāo xiānsheng shì wǒ de péngyou.", "en": "Mr. Gao is my friend." }
+    },
+    {
+      "hanzi": "小姐",
+      "pinyin": "xiǎojiě",
+      "acceptedPinyin": ["xiáojiě"],
+      "pos": "n.",
+      "meaning": "Miss, young lady",
+      "hint": "Two 3rd tones — spoken xiáojiě. Placed after a surname: 林小姐.",
+      "example": { "zh": "林小姐是中国人。", "pinyin": "Lín xiǎojiě shì Zhōngguórén.", "en": "Miss Lin is Chinese." }
     }
   ],
   "grammar": [

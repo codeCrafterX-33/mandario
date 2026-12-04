@@ -294,6 +294,10 @@ const CORE_GLOSSARY: LessonWord[] = [
   { hanzi: "准备", pinyin: "zhǔnbèi", pos: "v.", meaning: "to prepare", hint: "3rd + 4th." },
   { hanzi: "觉得", pinyin: "juéde", pos: "v.", meaning: "to feel, think", hint: "2nd + neutral." },
   { hanzi: "意思", pinyin: "yìsi", pos: "n.", meaning: "meaning", hint: "4th + neutral." },
+  { hanzi: "先生", pinyin: "xiānsheng", pos: "n.", meaning: "Mr., sir", hint: "1st + neutral." },
+  { hanzi: "小姐", pinyin: "xiǎojiě", pos: "n.", meaning: "Miss, young lady", hint: "Two 3rd tones (spoken xiáojiě)." },
+  { hanzi: "杯子", pinyin: "bēizi", pos: "n.", meaning: "cup, glass", hint: "1st + neutral." },
+  { hanzi: "饭店", pinyin: "fàndiàn", pos: "n.", meaning: "restaurant, hotel", hint: "Two 4th tones." },
 ];
 
 export type DialogueToken = {

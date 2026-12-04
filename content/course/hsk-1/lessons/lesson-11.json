@@ -221,6 +221,18 @@
         { "zh": "火车站在医院旁边。", "pinyin": "Huǒchēzhàn zài yīyuàn pángbiān.", "en": "The train station is next to the hospital." },
         { "zh": "饭馆在学校后面。", "pinyin": "Fànguǎn zài xuéxiào hòumian.", "en": "The restaurant is behind the school." }
       ]
+    },
+    {
+      "id": "hsk1-l11-g4",
+      "title": "Emphasizing how, when, or where with 是……的",
+      "formula": "Subject + 是 + [How / When / Where] + Verb + 的",
+      "summary": "When an action already happened and you want to highlight the manner, time, or place (such as how you traveled here), frame the key detail between 是 and 的.",
+      "examples": [
+        { "zh": "我是坐出租车来的。", "pinyin": "Wǒ shì zuò chūzūchē lái de.", "en": "I came by taxi." },
+        { "zh": "高明是坐飞机来北京的。", "pinyin": "Gāo Míng shì zuò fēijī lái Běijīng de.", "en": "Gao Ming came to Beijing by plane." },
+        { "zh": "我们是昨天认识的。", "pinyin": "Wǒmen shì zuótiān rènshi de.", "en": "We met yesterday." }
+      ],
+      "watchOut": "是……的 focuses on the details of a completed event—not on whether the event happened. If you just want to state what happened, use 了 instead."
     }
   ],
   "pattern": {

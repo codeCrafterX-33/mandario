@@ -191,6 +191,14 @@
       "meaning": "cat",
       "hint": "1st tone: māo.",
       "example": { "zh": "我有一只小猫。", "pinyin": "Wǒ yǒu yì zhī xiǎo māo.", "en": "I have a little cat." }
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "pos": "n.",
+      "meaning": "dog",
+      "hint": "3rd tone: gǒu.",
+      "example": { "zh": "我家有一只小狗。", "pinyin": "Wǒ jiā yǒu yì zhī xiǎo gǒu.", "en": "My family has a little dog." }
     }
   ],
   "grammar": [

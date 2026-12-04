@@ -10,6 +10,7 @@ Tracked project roadmap for Mandario's independently authored **HSK (1–6)** le
 - **Preserve Elementary Track**: Keep `content/course/elementary-1/**` and `/audio/course/*.mp3` intact.
 - **Cumulative Character Scaffolding**: Every CJK character in `builders`, `exercises`, and `questions` must be taught in `words` or `characters` of Lessons `1..N` (plus character names `林, 安, 高, 明`), enforced by `tests/hsk-course.test.ts`.
 - **Official Neural Audio**: Use Azure DragonHD (`zh-CN-Xiaochen:DragonHDLatestNeural` / `zh-CN-Yunfan:DragonHDLatestNeural`) via `scripts/generate-hsk-course-audio.mjs`. Preserve learner pacing (`atempo=0.8`, normalized mono 48 kHz / 192k MP3) and explicit unstretched isolated-pronunciation overrides. Audio lives on Cloudinary; local files remain gitignored.
+- **100% Official Syllabus Coverage**: Every completed Mandario HSK level must cover 100% of that level's official vocabulary and grammar syllabus, verified by an automated test in `tests/hsk-course.test.ts`.
 - **Site Conventions**: Keep `prefetch={false}` on `<Link>` elements and preserve `isClerkConfigured()` / `isDatabaseConfigured()` local-preview fallbacks.
 
 ---
