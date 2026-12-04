@@ -30,7 +30,8 @@ let cursor=0, failed=0;
 async function worker() {
   while (cursor < queue.length) {
     const [hash,file] = queue[cursor++];
-    const publicId = `mandario/exams/question-media/${hash}`;
+    const resourceType = file.endsWith('.mp3') ? 'video' : 'image';
+    const publicId = `mandario/exams/${resourceType === 'video' ? 'audio' : 'question-media'}/${hash}`;
     for (let attempt=0; attempt<4; attempt++) {
       try {
         const timestamp = Math.floor(Date.now()/1000);
@@ -39,11 +40,11 @@ async function worker() {
         const signature=createHash('sha1').update(canonical+secret).digest('hex');
         const form=new FormData();
         for(const [k,v] of Object.entries({...params,api_key:key,signature})) form.set(k,v);
-        form.set('file',new Blob([readFileSync(file)],{type:'image/webp'}),'question.webp');
-        const res=await fetch(`https://api.cloudinary.com/v1_1/${cloud}/image/upload`,{method:'POST',body:form,signal:AbortSignal.timeout(90000)});
+        form.set('file',new Blob([readFileSync(file)],{type:resourceType === 'video' ? 'audio/mpeg' : 'image/webp'}),resourceType === 'video' ? 'listening.mp3' : 'question.webp');
+        const res=await fetch(`https://api.cloudinary.com/v1_1/${cloud}/${resourceType}/upload`,{method:'POST',body:form,signal:AbortSignal.timeout(90000)});
         const data=await res.json();
         if(!res.ok || !data.public_id) throw new Error(`Upload ${res.status}: ${data.error?.message??'no asset'}`);
-        uploaded[hash]={publicId:data.public_id,version:data.version,format:data.format,bytes:data.bytes,assetId:data.asset_id};
+        uploaded[hash]={publicId:data.public_id,version:data.version,format:data.format,bytes:data.bytes,assetId:data.asset_id,resourceType};
         writeFileSync(checkpointFile,JSON.stringify(uploaded));
         if(Object.keys(uploaded).length%100===0)console.log(`Uploaded ${Object.keys(uploaded).length}/${files.size}`);
         break;

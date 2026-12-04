@@ -1,0 +1,341 @@
+[
+  {
+    "code": "H50000",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51001",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51002",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51003",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51004",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51005",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51006",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51007",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51008",
+    "status": "blocked",
+    "questions": 90,
+    "reason": "Source recording failed full decoding"
+  },
+  {
+    "code": "H51009",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51110",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51111",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51218",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51219",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51220",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51221",
+    "status": "blocked",
+    "questions": 90,
+    "reason": "Source recording failed full decoding"
+  },
+  {
+    "code": "H51222",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51223",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51224",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51225",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51327",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51328",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51329",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51330",
+    "status": "published-ready",
+    "questions": 90
+  },
+  {
+    "code": "H51331",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51332",
+    "status": "blocked",
+    "questions": 90,
+    "reason": "No complete verified listening transcript for bilingual review"
+  },
+  {
+    "code": "H51333",
+    "status": "blocked",
+    "questions": 90,
+    "reason": "No complete verified listening transcript for bilingual review"
+  },
+  {
+    "code": "H51447",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51448",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51552",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51553",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51553B",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51553C",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H51553D",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61000",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61001",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61002",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61003",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61004",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61005",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61006",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61007",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61008",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61009",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61110",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61111",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61218",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61219",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61220",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61221",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61222",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61223",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61224",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61225",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61327",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61328",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61329",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61330",
+    "status": "published-ready",
+    "questions": 100
+  },
+  {
+    "code": "H61331",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61332",
+    "status": "blocked",
+    "reason": [
+      "Answers.pdf: ",
+      "Test.pdf: ",
+      "Answers.pdf: ",
+      "Test.pdf: "
+    ]
+  },
+  {
+    "code": "H61438",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61551",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61552",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61553B",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61553C",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  },
+  {
+    "code": "H61553D",
+    "status": "blocked",
+    "reason": "No complete machine-readable answer key"
+  }
+]

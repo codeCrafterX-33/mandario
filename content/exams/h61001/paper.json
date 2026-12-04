@@ -1,0 +1,1926 @@
+{
+  "code": "H61001",
+  "slug": "hsk-6-h61001",
+  "title": "HSK 6 · H61001 Listening and Reading Practice",
+  "level": 6,
+  "questionCount": 100,
+  "paperConfig": {
+    "code": "H61001",
+    "audioUrl": "/api/exam-media/hsk-6-h61001/listening.mp3",
+    "listeningSeconds": 2163,
+    "transferSeconds": 300,
+    "readingSeconds": 3000
+  },
+  "questions": [
+    {
+      "id": "h61001-q001",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "他们去动物园了",
+        "他们遇到了老虎",
+        "生物学家吓晕了",
+        "经济学家一直在跑"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 1.",
+      "presentation": {
+        "number": 1,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q002",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "不渴时不要喝水",
+        "运动前不要多喝水",
+        "平时多喝水很重要",
+        "每天应该喝8 杯水"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 2.",
+      "presentation": {
+        "number": 2,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q003",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "大雾影响了交通",
+        "大雾有利于农业",
+        "大雾使温度降低",
+        "所有航班都停飞了"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 3.",
+      "presentation": {
+        "number": 3,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q004",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "校长声音太小",
+        "那个同学生病了",
+        "那个同学是第一名",
+        "老师当时非常生气"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 4.",
+      "presentation": {
+        "number": 4,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q005",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "成功和漂亮没关系",
+        "我不会买很贵的衣服",
+        "穿漂亮衣服会让我自信",
+        "好身材会让人变得自信"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 5.",
+      "presentation": {
+        "number": 5,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q006",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "面试时穿着最重要",
+        "面试一般只要3 分钟",
+        "找工作的关键是谦虚",
+        "面试时第一印象很重要"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 6.",
+      "presentation": {
+        "number": 6,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q007",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "春天播种很艰辛",
+        "二十几岁是人生的春天",
+        "聪明的农夫会选择夏季",
+        "有些种子适合夏季播种"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 7.",
+      "presentation": {
+        "number": 7,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q008",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "孩子想要两块钱",
+        "妈妈批评了孩子",
+        "孩子骗老奶奶了",
+        "老奶奶是卖玩具的"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 8.",
+      "presentation": {
+        "number": 8,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q009",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "碰杯是为了照顾耳朵",
+        "饮酒讲究合适的时间",
+        "适量饮酒对身体有好处",
+        "碰杯可以增进人们的感情"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 9.",
+      "presentation": {
+        "number": 9,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q010",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "桂林的历史不长",
+        "桂林在广西南部",
+        "桂林经济比较落后",
+        "桂林是一个旅游城市"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 10.",
+      "presentation": {
+        "number": 10,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q011",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "很多人反对“晒工资”",
+        "女人的年龄不再是秘密",
+        "越来越多的人在网上购物",
+        "有人在网上公布自己的收入"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 11.",
+      "presentation": {
+        "number": 11,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q012",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "音乐可以丰富电影情节",
+        "电影院的吸引力变小了",
+        "电影比音乐更有吸引力",
+        "音乐对绘画有很大影响"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 12.",
+      "presentation": {
+        "number": 12,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q013",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "航天科技活动发展速度放缓",
+        "航天科技与日常生活关系密切",
+        "航天科技给人们生活带来不便",
+        "航天科技活动干扰了手机信号"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 13.",
+      "presentation": {
+        "number": 13,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q014",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "《西游记》想像力丰富",
+        "《西游记》是短篇小说",
+        "《西游记》是一部历史小说",
+        "《西游记》不受老年人的欢迎"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 14.",
+      "presentation": {
+        "number": 14,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q015",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "哭泣有利于健康",
+        "脾气好才能身体好",
+        "及时发脾气有利于长寿",
+        "这项研究主要针对孩子"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 15.",
+      "presentation": {
+        "number": 15,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61001-q016",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "娱乐休闲",
+        "参与体验",
+        "观赏享受",
+        "资源整合"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 16.",
+      "presentation": {
+        "number": 16,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q017",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "北京游客众多",
+        "北京是中国的首都",
+        "北京缺少时尚主题公园",
+        "北京有很多文化旅游景点"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 17.",
+      "presentation": {
+        "number": 17,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q018",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "景观",
+        "表演",
+        "主题活动",
+        "娱乐设备"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 18.",
+      "presentation": {
+        "number": 18,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q019",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "20 多",
+        "100 多",
+        "200 多",
+        "300 多"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 19.",
+      "presentation": {
+        "number": 19,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q020",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "宣传大型活动",
+        "游客能自由规划游玩路线",
+        "提醒游客地形和营业时间",
+        "游客能玩遍欢乐谷所有项目"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 20.",
+      "presentation": {
+        "number": 20,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q021",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "写作",
+        "绘画",
+        "图片摄影",
+        "电影和电视广告"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 21.",
+      "presentation": {
+        "number": 21,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q022",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "介绍平遥文化",
+        "交流摄影经验",
+        "发展地方旅游经济",
+        "向国外介绍中国摄影师"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 22.",
+      "presentation": {
+        "number": 22,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q023",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "与专家讨论",
+        "举办摄影展览",
+        "组织摄影比赛",
+        "白天拍摄，晚上上课"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 23.",
+      "presentation": {
+        "number": 23,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q024",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "非常好",
+        "还可以",
+        "缺少经验",
+        "距离生活较远"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 24.",
+      "presentation": {
+        "number": 24,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q025",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "没去过山西",
+        "刚开始从事教学工作",
+        "以前参加过平遥摄影节",
+        "觉得自己有一些艺术天分"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 25.",
+      "presentation": {
+        "number": 25,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q026",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "独立自主",
+        "自由自在",
+        "争强好胜",
+        "踏实肯干"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 26.",
+      "presentation": {
+        "number": 26,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q027",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "上高中时",
+        "初中毕业前",
+        "初中毕业后",
+        "考上大学后"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 27.",
+      "presentation": {
+        "number": 27,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q028",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "宽容",
+        "关心",
+        "指导",
+        "鼓励"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 28.",
+      "presentation": {
+        "number": 28,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q029",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "表达方式",
+        "重要工作",
+        "谋生手段",
+        "业余爱好"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 29.",
+      "presentation": {
+        "number": 29,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q030",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "自学成才",
+        "出版了15 本书",
+        "工作时间不固定",
+        "从开始画画就很认真"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 30.",
+      "presentation": {
+        "number": 30,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61001-q031",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "丈夫",
+        "妻子",
+        "母亲",
+        "女儿"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 31.",
+      "presentation": {
+        "number": 31,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q032",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "睡不着",
+        "她很调皮",
+        "起得太早了",
+        "想为爸爸做点事"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 32.",
+      "presentation": {
+        "number": 32,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q033",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "太长",
+        "太短",
+        "太旧",
+        "太脏"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 33.",
+      "presentation": {
+        "number": 33,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q034",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "要经常交流",
+        "要关心家人",
+        "有事情要早准备",
+        "不要做和别人一样的事"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 34.",
+      "presentation": {
+        "number": 34,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q035",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "油价太高",
+        "油被订完了",
+        "带的钱不够",
+        "油还没榨出来"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 35.",
+      "presentation": {
+        "number": 35,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q036",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "别的油商",
+        "当地农民",
+        "买油的顾客",
+        "卖油桶的小贩"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 36.",
+      "presentation": {
+        "number": 36,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q037",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "货源很重要",
+        "做事情要果断",
+        "商人的聪明才智",
+        "过去四川的油贸易"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 37.",
+      "presentation": {
+        "number": 37,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q038",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "崇拜",
+        "羡慕",
+        "同情",
+        "好奇"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 38.",
+      "presentation": {
+        "number": 38,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q039",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "受到尊敬的人",
+        "意志坚定的人",
+        "头脑聪明的人",
+        "好奇心强的人"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 39.",
+      "presentation": {
+        "number": 39,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q040",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "被人们忽视的",
+        "不能被重复的",
+        "从没有人做过的",
+        "不被人们认可的"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 40.",
+      "presentation": {
+        "number": 40,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q041",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "不急着回家",
+        "要去别的村子",
+        "他的船被撞翻了",
+        "天黑以后才出发"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 41.",
+      "presentation": {
+        "number": 41,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q042",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "喊救命",
+        "跳进水里",
+        "叫对方让开",
+        "躲开了那只船"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 42.",
+      "presentation": {
+        "number": 42,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q043",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "非常大",
+        "速度很快",
+        "船上有很多人",
+        "船上有很多货物"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 43.",
+      "presentation": {
+        "number": 43,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q044",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "河面很窄",
+        "当时是早上",
+        "农夫年纪大了",
+        "两只船相撞了"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 44.",
+      "presentation": {
+        "number": 44,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q045",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "超过1 岁",
+        "眼睛很大",
+        "还不会说话",
+        "不喜欢做游戏"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 45.",
+      "presentation": {
+        "number": 45,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q046",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 46.",
+      "presentation": {
+        "number": 46,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q047",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "语言表达",
+        "社交判断",
+        "帮助他人",
+        "团队合作"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 47.",
+      "presentation": {
+        "number": 47,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q048",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "天生",
+        "学习",
+        "实验",
+        "实践"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 48.",
+      "presentation": {
+        "number": 48,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q049",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "民族音乐",
+        "流行音乐",
+        "古典音乐",
+        "高雅音乐"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 49.",
+      "presentation": {
+        "number": 49,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q050",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "快餐文化不值得关注",
+        "要重视高雅音乐的作用",
+        "不能否认流行音乐的作用",
+        "流行音乐的价值超过了高雅音乐"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 50.",
+      "presentation": {
+        "number": 50,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61001-q051",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "秋天是北京一年中最美好的季节。",
+        "他是一位有着30 多年教龄的老教师。",
+        "做一件事情，只要开始行动，就算获得了一半的成功。",
+        "婺源是属于南宋著名学者朱熹的故里和中国铁路之父詹天佑的家乡。"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 51.",
+      "presentation": {
+        "number": 51,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q052",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "天凉了，你要穿多点儿衣服。",
+        "老师的鼓励，使他信心大增。",
+        "昨天睡得很晚，所以第二天9 点多我才醒来。",
+        "为防止在野外活动中迷路，你必须掌握定位和测向方法。"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 52.",
+      "presentation": {
+        "number": 52,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q053",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "在家人的照顾下，他很快恢复了健康。",
+        "保持好的心情，关键是要有一个好的心态。",
+        "商业广告显然不同于公益广告，因为它带有明显的功利色彩。",
+        "为了防止今后不再发生类似的事件，有关部门及时完善了管理措施。"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 53.",
+      "presentation": {
+        "number": 53,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q054",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "权力没有制约，必然会产生腐败。",
+        "不是每一次努力都会有收获，但是每一次收获都需要努力。",
+        "两个人在一起，遇到事至少可以商量商量一下，总比一个人好。",
+        "我是电影评论专业的一名研究生，去年一年我一共看了206 部电影。"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 54.",
+      "presentation": {
+        "number": 54,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q055",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "东西方在饮食习惯上存在着较大的差异。",
+        "18 世纪以后，世界人口的增长速度才加快明显起来。",
+        "经过几次搬迁之后，我们一家人终于在南京定居下来了。",
+        "一个十几岁的孩子能写出这样的文章来，简直令人难以相信。"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 55.",
+      "presentation": {
+        "number": 55,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q056",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "有些电脑设计得很小巧，甚至可以放一个很薄的文件袋里。",
+        "快乐有助于长寿，有助于增加食欲，有助于提高工作效率。",
+        "草原上的天气变幻莫测，刚刚还是晴空万里，转眼间便乌云密布了。",
+        "重新认识农业，开拓农业新的领域，已成为当今世界农业发展的新趋势。"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 56.",
+      "presentation": {
+        "number": 56,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q057",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "时间能抚平心灵的伤痛，因此人们常说时间是最好的医生。",
+        "能够了解社会各阶层的人物，对一个作家来说是极好的机会。",
+        "人们居住在地球上，是一块天然的大磁体，在南北两极有两个磁极。",
+        "生活就像一场旅行，不在乎目的地，而在乎沿途的风景和看风景的心情。"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 57.",
+      "presentation": {
+        "number": 57,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q058",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "大约在公元11 世纪宋朝的时候，人们开始玩一种叫做“蹴鞠”的游戏，\n    它很像现代的足球。",
+        "骆驼最耐旱，它喝一次水后，可以几天几夜不喝水，行走如常，人们称\n   之为“沙漠之舟”。",
+        "父亲经常说，美术教育的目的，是学生对每一种平凡的事物，都能有美\n   的感触，都能欣赏到美。",
+        "金子可能就埋在你的脚下，就在离你不远处闪烁着诱人的光芒，关键在\n   于，你有没有善于发现金子的眼光。"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 58.",
+      "presentation": {
+        "number": 58,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q059",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "人人都需要关爱，关爱能增近两个人的感情，拉近两个人的距离。但是，\n    这种关爱的前提是适度。",
+        "人们在财务困境中挣扎的一个原因是：他们在学校里学习多年，却没有\n   学到任何关于金钱方面的知识。",
+        "1940 年11 月27 日出生的李小龙，虽然不是最早进入好莱坞的华人，却\n   是最早成为国际巨星的功夫演员。",
+        "作为一名翻译工作者，一方面要努力学好外语，一方面要学好本民族语\n   言也是非常重要的，两者缺一不可。"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 59.",
+      "presentation": {
+        "number": 59,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q060",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "人应该善待自己，善待自己的最好方法是善待别人，善待别人的最好方\n    法是宽容别人。",
+        "读了大半辈子书，倘若有人问我怎么选择一本书，我一定会毫不犹豫地\n   回答：快乐是基本标准。",
+        "即将建成的水库，不仅能促进本地区工农业的发展，改善航运条件，而\n    且还能起到防洪供水、调节气候的作用。",
+        "大禹治水的故事家喻户晓，但人们多是把大禹看做一个治水的英雄，实\n    际上大禹最大的功能是，他是中国第一个民族国家——夏王朝的奠基人。"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 60.",
+      "presentation": {
+        "number": 60,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61001-q061",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 61.",
+      "options": [
+        "考察   预料  明显",
+        "考虑   预计  迅速",
+        "考验   预见  充分",
+        "思考   预测  显著"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 61.",
+      "presentation": {
+        "number": 61,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "高中生与初中生相比，在做出判断和决定前能更多地（　）各种事实和可能性，（　）行动的各种可能后果，决定一旦做出也能更（　）地见诸行动。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q062",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 62.",
+      "options": [
+        "魅力   放松  体会",
+        "力量   轻松  理解",
+        "特色   趣味  意识",
+        "见解   休息  反应"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 62.",
+      "presentation": {
+        "number": 62,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "电影最大的乐趣，在于营造出一个独具（　）的光影世界，在这个世界里，不仅可以使人得到（　）和娱乐，更可以有所感悟和回味，充分（　）到“电影是浓缩的人生”这一特点。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q063",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 63.",
+      "options": [
+        "支配   减少  得到",
+        "控制   加强  拥有",
+        "限制   增强  享受",
+        "掌握   减弱  充满"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 63.",
+      "presentation": {
+        "number": 63,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "我们要学会（　）自己的心情，而不是让别人决定你的心情，要（　）自己对别人坏情绪的“免疫力”，只有这样才能每天（　）一份好心情。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q064",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 64.",
+      "options": [
+        "丰富   享有  赢得  赞叹",
+        "多样   具有  招收  赞赏",
+        "繁多   形成  吸引  赞扬",
+        "丰满   达到  造成  赞美"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 64.",
+      "presentation": {
+        "number": 64,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "川菜品种（　）、味道多变，（　）“一菜一格，百菜百味”的美誉。川菜的这种独特的风格也（　）国内外人们的青睐，许多人发出“食在中国，味在四川”的（　）。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q065",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 65.",
+      "options": [
+        "作品   节目  架  因此",
+        "主题   故事  连  总之",
+        "题材   传说  搭  因而",
+        "材料   风俗  组  于是"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 65.",
+      "presentation": {
+        "number": 65,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "喜鹊是自古以来深受人们喜爱的鸟类，是好运与福气的象征。喜鹊登梅是中国画中非常常见的（　），它还经常出现在中国传统诗歌、对联中。此外，在中国的民间（　）中，每年的七夕，人间所有的喜鹊会飞上天河，（　）起一座鹊桥，让分离的牛郎和织女相会，（　）在中华文化中鹊桥常常成为男女情缘的象征。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q066",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 66.",
+      "options": [
+        "愿意   希望  而且  等待",
+        "喜欢   要求  宁可  往往",
+        "热爱   需要  甚至  习惯",
+        "追求   需求  并且  频繁"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 66.",
+      "presentation": {
+        "number": 66,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "有这样一群人，他们（　）工作，只要工作（　），他们就会变换住处，变换生活的城市，所以他们（　）搬家。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q067",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 67.",
+      "options": [
+        "能力   良好  权力  那么",
+        "运气   健康  成功  不如",
+        "感情   愉快  胜利  但是",
+        "背景   自然  命运  或者"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 67.",
+      "presentation": {
+        "number": 67,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "大多数人失败并非由于他们才智平庸，也不是因为（　）不好，而是由于没有保持一种（　）的心态，才使得自己最终无法触摸到（　）的终点线。与其说他们是在与别人的竞争中失利，（　）说他们败给自己不成熟的心态。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q068",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 68.",
+      "options": [
+        "兴建   发挥  都  借助",
+        "成立   发掘  就  反映",
+        "起源   发行  还  吸收",
+        "兴起   发扬  均  借鉴"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 68.",
+      "presentation": {
+        "number": 68,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "天津剪纸可谓历史悠久，（　）于清朝光绪末年，后在不断汲取和（　）中国传统剪纸工艺的基础上发展到今天。天津剪纸的艺术风格、制作方法有独到之处。它（　）了年画、瓷器、木雕等图案的设计，注意外形刻画，具有很高的艺术价值。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q069",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 69.",
+      "options": [
+        "主观   刺激  兴奋  遵照   诞生",
+        "客观   袭击  异常  采取   产生",
+        "自身   打扰  快乐  贯彻   发生",
+        "自我   麻烦  激动  服从   出生"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 69.",
+      "presentation": {
+        "number": 69,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "打哈欠是人类的一种本能行为，非（　）意志所能控制。当一个人受到劳累、睡意等因素的（　）时，会引起相关分子大量分泌，进而引起“哈欠中枢”（　），随即向人体肌肉发出“指令”，有关的肌肉严格（　）“指令”运动，于是，一个哈欠（　）了。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q070",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 70.",
+      "options": [
+        "担忧   漠不关心  维持  平静",
+        "忧虑   无所作为  坚持  慌张",
+        "害怕   不言而喻  支持  谨慎",
+        "担心   不以为然  保持  紧张"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 70.",
+      "presentation": {
+        "number": 70,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "孩子一旦做错了事，总是会（　）父母责备他，如果正如他所想的那样，父母责备了他，孩子反而会有一种“如释重负”的感觉，对批评和自己所犯的过错也就（　）了。相反，如果父母（　）沉默，孩子的心里反而会（　），会感到“不自在”，进而反思自己的错误。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q071",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 71.",
+      "options": [
+        "地球重力的地区差异",
+        "比一般城市远离地心1500 米",
+        "原来是地球的重力“偷”走了鱼",
+        "归途中平平安安",
+        "地球的重力值也随之减少"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 71.",
+      "presentation": {
+        "number": 71,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "1911 年4 月，利比里亚商人哈桑在挪威买了12000 吨鲜鱼，运回利比里亚首府后，一过秤，鱼竟一下子少了47 吨。哈桑回想购鱼时他是亲眼看着过秤的，一点儿也没少啊，（71）      ，无人动过鱼。那么这47 吨鱼上哪儿去了呢？哈桑百思不得其解。后来，这桩奇案终于大白于天下，（72）     。地球重力是指地球引力与地球离心力的合力。地球的重力值会随地球纬度的增加而增加，赤道处最小，两极最大。同一个物体若在两极重190 公斤，拿到赤道，就会减少1 公斤。挪威所处纬度高，靠近北极；利比里亚的纬度低，靠近赤道，（73）      。哈桑的鱼丢失了分量，就是因为不同地区的重力差异造成的。（74）       ，也为1980 年墨西哥奥运会连破多项世界纪录这一奇迹找到了答案。墨西哥城在北纬不到  20 度、海拔  2240 米处，（75）     ，正因为地心引力相对较小，运动健儿们奇迹般地一举打破了男子100 米、200 米、400 米、4×400 接力赛、男子跳远和三级跳远等多项世界纪录，1980 年也因此成为奥运会历史上最辉煌的年代之一。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q072",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 72.",
+      "options": [
+        "地球重力的地区差异",
+        "比一般城市远离地心1500 米",
+        "原来是地球的重力“偷”走了鱼",
+        "归途中平平安安",
+        "地球的重力值也随之减少"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 72.",
+      "presentation": {
+        "number": 72,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "1911 年4 月，利比里亚商人哈桑在挪威买了12000 吨鲜鱼，运回利比里亚首府后，一过秤，鱼竟一下子少了47 吨。哈桑回想购鱼时他是亲眼看着过秤的，一点儿也没少啊，（71）      ，无人动过鱼。那么这47 吨鱼上哪儿去了呢？哈桑百思不得其解。后来，这桩奇案终于大白于天下，（72）     。地球重力是指地球引力与地球离心力的合力。地球的重力值会随地球纬度的增加而增加，赤道处最小，两极最大。同一个物体若在两极重190 公斤，拿到赤道，就会减少1 公斤。挪威所处纬度高，靠近北极；利比里亚的纬度低，靠近赤道，（73）      。哈桑的鱼丢失了分量，就是因为不同地区的重力差异造成的。（74）       ，也为1980 年墨西哥奥运会连破多项世界纪录这一奇迹找到了答案。墨西哥城在北纬不到  20 度、海拔  2240 米处，（75）     ，正因为地心引力相对较小，运动健儿们奇迹般地一举打破了男子100 米、200 米、400 米、4×400 接力赛、男子跳远和三级跳远等多项世界纪录，1980 年也因此成为奥运会历史上最辉煌的年代之一。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q073",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 73.",
+      "options": [
+        "地球重力的地区差异",
+        "比一般城市远离地心1500 米",
+        "原来是地球的重力“偷”走了鱼",
+        "归途中平平安安",
+        "地球的重力值也随之减少"
+      ],
+      "correctAnswer": "E",
+      "explanation": "The source answer key gives E for question 73.",
+      "presentation": {
+        "number": 73,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "1911 年4 月，利比里亚商人哈桑在挪威买了12000 吨鲜鱼，运回利比里亚首府后，一过秤，鱼竟一下子少了47 吨。哈桑回想购鱼时他是亲眼看着过秤的，一点儿也没少啊，（71）      ，无人动过鱼。那么这47 吨鱼上哪儿去了呢？哈桑百思不得其解。后来，这桩奇案终于大白于天下，（72）     。地球重力是指地球引力与地球离心力的合力。地球的重力值会随地球纬度的增加而增加，赤道处最小，两极最大。同一个物体若在两极重190 公斤，拿到赤道，就会减少1 公斤。挪威所处纬度高，靠近北极；利比里亚的纬度低，靠近赤道，（73）      。哈桑的鱼丢失了分量，就是因为不同地区的重力差异造成的。（74）       ，也为1980 年墨西哥奥运会连破多项世界纪录这一奇迹找到了答案。墨西哥城在北纬不到  20 度、海拔  2240 米处，（75）     ，正因为地心引力相对较小，运动健儿们奇迹般地一举打破了男子100 米、200 米、400 米、4×400 接力赛、男子跳远和三级跳远等多项世界纪录，1980 年也因此成为奥运会历史上最辉煌的年代之一。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q074",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 74.",
+      "options": [
+        "地球重力的地区差异",
+        "比一般城市远离地心1500 米",
+        "原来是地球的重力“偷”走了鱼",
+        "归途中平平安安",
+        "地球的重力值也随之减少"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 74.",
+      "presentation": {
+        "number": 74,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "1911 年4 月，利比里亚商人哈桑在挪威买了12000 吨鲜鱼，运回利比里亚首府后，一过秤，鱼竟一下子少了47 吨。哈桑回想购鱼时他是亲眼看着过秤的，一点儿也没少啊，（71）      ，无人动过鱼。那么这47 吨鱼上哪儿去了呢？哈桑百思不得其解。后来，这桩奇案终于大白于天下，（72）     。地球重力是指地球引力与地球离心力的合力。地球的重力值会随地球纬度的增加而增加，赤道处最小，两极最大。同一个物体若在两极重190 公斤，拿到赤道，就会减少1 公斤。挪威所处纬度高，靠近北极；利比里亚的纬度低，靠近赤道，（73）      。哈桑的鱼丢失了分量，就是因为不同地区的重力差异造成的。（74）       ，也为1980 年墨西哥奥运会连破多项世界纪录这一奇迹找到了答案。墨西哥城在北纬不到  20 度、海拔  2240 米处，（75）     ，正因为地心引力相对较小，运动健儿们奇迹般地一举打破了男子100 米、200 米、400 米、4×400 接力赛、男子跳远和三级跳远等多项世界纪录，1980 年也因此成为奥运会历史上最辉煌的年代之一。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q075",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 75.",
+      "options": [
+        "地球重力的地区差异",
+        "比一般城市远离地心1500 米",
+        "原来是地球的重力“偷”走了鱼",
+        "归途中平平安安",
+        "地球的重力值也随之减少"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 75.",
+      "presentation": {
+        "number": 75,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "1911 年4 月，利比里亚商人哈桑在挪威买了12000 吨鲜鱼，运回利比里亚首府后，一过秤，鱼竟一下子少了47 吨。哈桑回想购鱼时他是亲眼看着过秤的，一点儿也没少啊，（71）      ，无人动过鱼。那么这47 吨鱼上哪儿去了呢？哈桑百思不得其解。后来，这桩奇案终于大白于天下，（72）     。地球重力是指地球引力与地球离心力的合力。地球的重力值会随地球纬度的增加而增加，赤道处最小，两极最大。同一个物体若在两极重190 公斤，拿到赤道，就会减少1 公斤。挪威所处纬度高，靠近北极；利比里亚的纬度低，靠近赤道，（73）      。哈桑的鱼丢失了分量，就是因为不同地区的重力差异造成的。（74）       ，也为1980 年墨西哥奥运会连破多项世界纪录这一奇迹找到了答案。墨西哥城在北纬不到  20 度、海拔  2240 米处，（75）     ，正因为地心引力相对较小，运动健儿们奇迹般地一举打破了男子100 米、200 米、400 米、4×400 接力赛、男子跳远和三级跳远等多项世界纪录，1980 年也因此成为奥运会历史上最辉煌的年代之一。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q076",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 76.",
+      "options": [
+        "造纸术和印刷术是中国古代的两项重要发明",
+        "改进造纸工艺",
+        "纸终于成为主要的书写材料",
+        "中国很早就已发现并使用墨",
+        "带来了书写材料的根本性变革"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 76.",
+      "presentation": {
+        "number": 76,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "（76）      。造纸术，为文明传承带来了新的载体；印刷术，造就了文明传播的新媒介。它们对人类政治、经济、文化等诸多方面产生了重要影响，为世界文明的传播与发展做出了巨大贡献。中国发明印刷术有着得天独厚的物质基础与技术条件。纸和墨的应用是印刷术发明的基本前提。（77）     。秦晚期已有调制成型的墨丸；汉代已使用松烟中的炭黑制墨；南北朝时期，中国已掌握了成熟的制墨技术。作为纸的发明国，早在印刷术发明以前，中国的造纸术就经历了辉煌的发展历程。西汉时期，中国已发明了纸。公元105 年，东汉蔡伦总结前人经验，（78）      ，使用废旧麻料、树皮等作为造纸原料，开辟了后代皮纸制造技术的先河，实现了造纸技术史上的重要突破。随着造纸技术的发展，纸逐渐普及到人类生活中。魏晋南北朝时期，中国纸张的使用进入转折时期。公元404 年，东晋豪族桓玄颁布“以纸代简”令，终止了简牍书写的历史，（79）      。人们选用麻、藤、树皮、竹等作为造纸原料，并运用施胶、涂布、染色等造纸加工技术，使纸张变得物美价廉。造纸术的发明，（80）      ，更为印刷术的发明提供了重要的承印材料。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q077",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 77.",
+      "options": [
+        "造纸术和印刷术是中国古代的两项重要发明",
+        "改进造纸工艺",
+        "纸终于成为主要的书写材料",
+        "中国很早就已发现并使用墨",
+        "带来了书写材料的根本性变革"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 77.",
+      "presentation": {
+        "number": 77,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "（76）      。造纸术，为文明传承带来了新的载体；印刷术，造就了文明传播的新媒介。它们对人类政治、经济、文化等诸多方面产生了重要影响，为世界文明的传播与发展做出了巨大贡献。中国发明印刷术有着得天独厚的物质基础与技术条件。纸和墨的应用是印刷术发明的基本前提。（77）     。秦晚期已有调制成型的墨丸；汉代已使用松烟中的炭黑制墨；南北朝时期，中国已掌握了成熟的制墨技术。作为纸的发明国，早在印刷术发明以前，中国的造纸术就经历了辉煌的发展历程。西汉时期，中国已发明了纸。公元105 年，东汉蔡伦总结前人经验，（78）      ，使用废旧麻料、树皮等作为造纸原料，开辟了后代皮纸制造技术的先河，实现了造纸技术史上的重要突破。随着造纸技术的发展，纸逐渐普及到人类生活中。魏晋南北朝时期，中国纸张的使用进入转折时期。公元404 年，东晋豪族桓玄颁布“以纸代简”令，终止了简牍书写的历史，（79）      。人们选用麻、藤、树皮、竹等作为造纸原料，并运用施胶、涂布、染色等造纸加工技术，使纸张变得物美价廉。造纸术的发明，（80）      ，更为印刷术的发明提供了重要的承印材料。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q078",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 78.",
+      "options": [
+        "造纸术和印刷术是中国古代的两项重要发明",
+        "改进造纸工艺",
+        "纸终于成为主要的书写材料",
+        "中国很早就已发现并使用墨",
+        "带来了书写材料的根本性变革"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 78.",
+      "presentation": {
+        "number": 78,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "（76）      。造纸术，为文明传承带来了新的载体；印刷术，造就了文明传播的新媒介。它们对人类政治、经济、文化等诸多方面产生了重要影响，为世界文明的传播与发展做出了巨大贡献。中国发明印刷术有着得天独厚的物质基础与技术条件。纸和墨的应用是印刷术发明的基本前提。（77）     。秦晚期已有调制成型的墨丸；汉代已使用松烟中的炭黑制墨；南北朝时期，中国已掌握了成熟的制墨技术。作为纸的发明国，早在印刷术发明以前，中国的造纸术就经历了辉煌的发展历程。西汉时期，中国已发明了纸。公元105 年，东汉蔡伦总结前人经验，（78）      ，使用废旧麻料、树皮等作为造纸原料，开辟了后代皮纸制造技术的先河，实现了造纸技术史上的重要突破。随着造纸技术的发展，纸逐渐普及到人类生活中。魏晋南北朝时期，中国纸张的使用进入转折时期。公元404 年，东晋豪族桓玄颁布“以纸代简”令，终止了简牍书写的历史，（79）      。人们选用麻、藤、树皮、竹等作为造纸原料，并运用施胶、涂布、染色等造纸加工技术，使纸张变得物美价廉。造纸术的发明，（80）      ，更为印刷术的发明提供了重要的承印材料。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q079",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 79.",
+      "options": [
+        "造纸术和印刷术是中国古代的两项重要发明",
+        "改进造纸工艺",
+        "纸终于成为主要的书写材料",
+        "中国很早就已发现并使用墨",
+        "带来了书写材料的根本性变革"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 79.",
+      "presentation": {
+        "number": 79,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "（76）      。造纸术，为文明传承带来了新的载体；印刷术，造就了文明传播的新媒介。它们对人类政治、经济、文化等诸多方面产生了重要影响，为世界文明的传播与发展做出了巨大贡献。中国发明印刷术有着得天独厚的物质基础与技术条件。纸和墨的应用是印刷术发明的基本前提。（77）     。秦晚期已有调制成型的墨丸；汉代已使用松烟中的炭黑制墨；南北朝时期，中国已掌握了成熟的制墨技术。作为纸的发明国，早在印刷术发明以前，中国的造纸术就经历了辉煌的发展历程。西汉时期，中国已发明了纸。公元105 年，东汉蔡伦总结前人经验，（78）      ，使用废旧麻料、树皮等作为造纸原料，开辟了后代皮纸制造技术的先河，实现了造纸技术史上的重要突破。随着造纸技术的发展，纸逐渐普及到人类生活中。魏晋南北朝时期，中国纸张的使用进入转折时期。公元404 年，东晋豪族桓玄颁布“以纸代简”令，终止了简牍书写的历史，（79）      。人们选用麻、藤、树皮、竹等作为造纸原料，并运用施胶、涂布、染色等造纸加工技术，使纸张变得物美价廉。造纸术的发明，（80）      ，更为印刷术的发明提供了重要的承印材料。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q080",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 80.",
+      "options": [
+        "造纸术和印刷术是中国古代的两项重要发明",
+        "改进造纸工艺",
+        "纸终于成为主要的书写材料",
+        "中国很早就已发现并使用墨",
+        "带来了书写材料的根本性变革"
+      ],
+      "correctAnswer": "E",
+      "explanation": "The source answer key gives E for question 80.",
+      "presentation": {
+        "number": 80,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "（76）      。造纸术，为文明传承带来了新的载体；印刷术，造就了文明传播的新媒介。它们对人类政治、经济、文化等诸多方面产生了重要影响，为世界文明的传播与发展做出了巨大贡献。中国发明印刷术有着得天独厚的物质基础与技术条件。纸和墨的应用是印刷术发明的基本前提。（77）     。秦晚期已有调制成型的墨丸；汉代已使用松烟中的炭黑制墨；南北朝时期，中国已掌握了成熟的制墨技术。作为纸的发明国，早在印刷术发明以前，中国的造纸术就经历了辉煌的发展历程。西汉时期，中国已发明了纸。公元105 年，东汉蔡伦总结前人经验，（78）      ，使用废旧麻料、树皮等作为造纸原料，开辟了后代皮纸制造技术的先河，实现了造纸技术史上的重要突破。随着造纸技术的发展，纸逐渐普及到人类生活中。魏晋南北朝时期，中国纸张的使用进入转折时期。公元404 年，东晋豪族桓玄颁布“以纸代简”令，终止了简牍书写的历史，（79）      。人们选用麻、藤、树皮、竹等作为造纸原料，并运用施胶、涂布、染色等造纸加工技术，使纸张变得物美价廉。造纸术的发明，（80）      ，更为印刷术的发明提供了重要的承印材料。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q081",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 81.",
+      "options": [
+        "车里太挤",
+        "车上没有美女",
+        "不想坐长途汽车",
+        "没有和美女坐一起"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 81.",
+      "presentation": {
+        "number": 81,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "每次坐长途汽车，我总是希望和美女同座，但是，每次都会失望，这次也一样，一个提着大包小包的老太太坐在了我的旁边。她要去上海，儿子请她过去帮忙做饭。她不会讲普通话，可十分健谈，不断地问我“十万个为什么”，我也尽可能陪她聊天。快到上海了，老太太不安地问我：“我在北站下车，你到哪个站？”我安慰她，我跟她在同一站下车，我会带她下车的。我突然想，下车后，她怎么与她儿子联系？我再次关切地问她：“您有您儿子的电话吗？”她赶紧拿出她儿子的手机号码，我拨通了他儿子的电话。让我惊奇的是，我手机上马上显示出一个前几天刚加上的名字：某工程的项目经理。这真是太奇妙了，老太太的儿子居然就是我要找的人，而且是我需要他帮忙的人！下车的时候，老太太拖住我，一定要她儿子感谢我这个好心人。几天后，我去找这个项目经理。在他办公室，他抬头一看是我，愣了一下，发现我就是一路照顾他妈妈的“好心人”。在感慨“世界真小”之后，他爽快地在工程合作单子上签了字。原来，我的运气一点也不坏。这个老太太虽然不是美人，但却是我的“幸运女神”。\n\n根据第1 段，我经常失望是因为："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q082",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 82.",
+      "options": [
+        "有趣",
+        "礼貌",
+        "喜欢说话",
+        "喜欢帮助别人"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 82.",
+      "presentation": {
+        "number": 82,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "每次坐长途汽车，我总是希望和美女同座，但是，每次都会失望，这次也一样，一个提着大包小包的老太太坐在了我的旁边。她要去上海，儿子请她过去帮忙做饭。她不会讲普通话，可十分健谈，不断地问我“十万个为什么”，我也尽可能陪她聊天。快到上海了，老太太不安地问我：“我在北站下车，你到哪个站？”我安慰她，我跟她在同一站下车，我会带她下车的。我突然想，下车后，她怎么与她儿子联系？我再次关切地问她：“您有您儿子的电话吗？”她赶紧拿出她儿子的手机号码，我拨通了他儿子的电话。让我惊奇的是，我手机上马上显示出一个前几天刚加上的名字：某工程的项目经理。这真是太奇妙了，老太太的儿子居然就是我要找的人，而且是我需要他帮忙的人！下车的时候，老太太拖住我，一定要她儿子感谢我这个好心人。几天后，我去找这个项目经理。在他办公室，他抬头一看是我，愣了一下，发现我就是一路照顾他妈妈的“好心人”。在感慨“世界真小”之后，他爽快地在工程合作单子上签了字。原来，我的运气一点也不坏。这个老太太虽然不是美人，但却是我的“幸运女神”。\n\n第2 段中，画线词语“健谈”的意思最可能是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q083",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 83.",
+      "options": [
+        "老太太找到了她的儿子",
+        "老太太有我的手机号码",
+        "我和老太太在同一个站下车",
+        "老太太的儿子是我要找的人"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 83.",
+      "presentation": {
+        "number": 83,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "每次坐长途汽车，我总是希望和美女同座，但是，每次都会失望，这次也一样，一个提着大包小包的老太太坐在了我的旁边。她要去上海，儿子请她过去帮忙做饭。她不会讲普通话，可十分健谈，不断地问我“十万个为什么”，我也尽可能陪她聊天。快到上海了，老太太不安地问我：“我在北站下车，你到哪个站？”我安慰她，我跟她在同一站下车，我会带她下车的。我突然想，下车后，她怎么与她儿子联系？我再次关切地问她：“您有您儿子的电话吗？”她赶紧拿出她儿子的手机号码，我拨通了他儿子的电话。让我惊奇的是，我手机上马上显示出一个前几天刚加上的名字：某工程的项目经理。这真是太奇妙了，老太太的儿子居然就是我要找的人，而且是我需要他帮忙的人！下车的时候，老太太拖住我，一定要她儿子感谢我这个好心人。几天后，我去找这个项目经理。在他办公室，他抬头一看是我，愣了一下，发现我就是一路照顾他妈妈的“好心人”。在感慨“世界真小”之后，他爽快地在工程合作单子上签了字。原来，我的运气一点也不坏。这个老太太虽然不是美人，但却是我的“幸运女神”。\n\n在车上，我对什么感到惊奇？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q084",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 84.",
+      "options": [
+        "项目经理认识我",
+        "项目经理是个好心人",
+        "我多次向项目经理咨询",
+        "我帮助了项目经理的妈妈"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 84.",
+      "presentation": {
+        "number": 84,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "每次坐长途汽车，我总是希望和美女同座，但是，每次都会失望，这次也一样，一个提着大包小包的老太太坐在了我的旁边。她要去上海，儿子请她过去帮忙做饭。她不会讲普通话，可十分健谈，不断地问我“十万个为什么”，我也尽可能陪她聊天。快到上海了，老太太不安地问我：“我在北站下车，你到哪个站？”我安慰她，我跟她在同一站下车，我会带她下车的。我突然想，下车后，她怎么与她儿子联系？我再次关切地问她：“您有您儿子的电话吗？”她赶紧拿出她儿子的手机号码，我拨通了他儿子的电话。让我惊奇的是，我手机上马上显示出一个前几天刚加上的名字：某工程的项目经理。这真是太奇妙了，老太太的儿子居然就是我要找的人，而且是我需要他帮忙的人！下车的时候，老太太拖住我，一定要她儿子感谢我这个好心人。几天后，我去找这个项目经理。在他办公室，他抬头一看是我，愣了一下，发现我就是一路照顾他妈妈的“好心人”。在感慨“世界真小”之后，他爽快地在工程合作单子上签了字。原来，我的运气一点也不坏。这个老太太虽然不是美人，但却是我的“幸运女神”。\n\n我得到了那个工程，主要是因为："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q085",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 85.",
+      "options": [
+        "觉得葡萄酸",
+        "以前没吃过葡萄",
+        "吃过很多种葡萄",
+        "吃过这个园子里的葡萄"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 85.",
+      "presentation": {
+        "number": 85,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天，一只老狐狸无意间经过一个被围墙围住的葡萄园。凭着经验，它闻出了这个园子里的葡萄是自己从未吃过的极品。这只老狐狸曾吃过无数种好葡萄，它曾向自己的同伴吹嘘过：“这世上还不曾有我没吃过的葡萄呢!”面对这一园自己没有品尝过的葡萄，它的食欲和好胜心都被挑逗起来了。它对自己说：“吃不到葡萄说葡萄酸的狐狸，就像不想当元帅的士兵，是最没出息的。”于是，它发誓一定要吃到这里的葡萄。可当它在四周转了两圈之后才发现：围墙太高，它跳不上去。又经过一番搜寻，它终于找到了一个可以进入葡萄园的小洞。可是，这个洞口太小，它无法通过。思索片刻，它做出一个决定：绝食减肥。经过三天绝食，这只老狐狸真的瘦了下来，它可以进入葡萄园了。如它所料，这里的葡萄是迄今为止它所吃过的最好的。于是，它放开肚子，整整吃了三天。这时，问题出现了：由于吃了太多葡萄，它又胖了，无法再从那个小洞出去。无奈，它只好再次绝食，这次比上次花的时间还多了一天。等身体终于变得和刚进来时一样瘦小，它又从那个小洞钻了出去。回来后，它把这次经历告诉了另外两只老狐狸，并问它们：“这事儿做得值不值？”其中一只说：“你胖了多少又瘦了多少，等于什么都没吃，还冒着性命之忧，当然不值。”另一只则说：“虽然你担了不少风险，但你吃到了从未吃过的葡萄，当然值。”\n\n根据前3 段可以知道，老狐狸："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q086",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 86.",
+      "options": [
+        "找到一条小路",
+        "从围墙上爬过去",
+        "从小洞里钻进去",
+        "和另外两只狐狸一起进去"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 86.",
+      "presentation": {
+        "number": 86,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天，一只老狐狸无意间经过一个被围墙围住的葡萄园。凭着经验，它闻出了这个园子里的葡萄是自己从未吃过的极品。这只老狐狸曾吃过无数种好葡萄，它曾向自己的同伴吹嘘过：“这世上还不曾有我没吃过的葡萄呢!”面对这一园自己没有品尝过的葡萄，它的食欲和好胜心都被挑逗起来了。它对自己说：“吃不到葡萄说葡萄酸的狐狸，就像不想当元帅的士兵，是最没出息的。”于是，它发誓一定要吃到这里的葡萄。可当它在四周转了两圈之后才发现：围墙太高，它跳不上去。又经过一番搜寻，它终于找到了一个可以进入葡萄园的小洞。可是，这个洞口太小，它无法通过。思索片刻，它做出一个决定：绝食减肥。经过三天绝食，这只老狐狸真的瘦了下来，它可以进入葡萄园了。如它所料，这里的葡萄是迄今为止它所吃过的最好的。于是，它放开肚子，整整吃了三天。这时，问题出现了：由于吃了太多葡萄，它又胖了，无法再从那个小洞出去。无奈，它只好再次绝食，这次比上次花的时间还多了一天。等身体终于变得和刚进来时一样瘦小，它又从那个小洞钻了出去。回来后，它把这次经历告诉了另外两只老狐狸，并问它们：“这事儿做得值不值？”其中一只说：“你胖了多少又瘦了多少，等于什么都没吃，还冒着性命之忧，当然不值。”另一只则说：“虽然你担了不少风险，但你吃到了从未吃过的葡萄，当然值。”\n\n那只老狐狸是怎么进入葡萄园的？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q087",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 87.",
+      "options": [
+        "很胖",
+        "很瘦",
+        "不想吃东西",
+        "带了一些葡萄"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 87.",
+      "presentation": {
+        "number": 87,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天，一只老狐狸无意间经过一个被围墙围住的葡萄园。凭着经验，它闻出了这个园子里的葡萄是自己从未吃过的极品。这只老狐狸曾吃过无数种好葡萄，它曾向自己的同伴吹嘘过：“这世上还不曾有我没吃过的葡萄呢!”面对这一园自己没有品尝过的葡萄，它的食欲和好胜心都被挑逗起来了。它对自己说：“吃不到葡萄说葡萄酸的狐狸，就像不想当元帅的士兵，是最没出息的。”于是，它发誓一定要吃到这里的葡萄。可当它在四周转了两圈之后才发现：围墙太高，它跳不上去。又经过一番搜寻，它终于找到了一个可以进入葡萄园的小洞。可是，这个洞口太小，它无法通过。思索片刻，它做出一个决定：绝食减肥。经过三天绝食，这只老狐狸真的瘦了下来，它可以进入葡萄园了。如它所料，这里的葡萄是迄今为止它所吃过的最好的。于是，它放开肚子，整整吃了三天。这时，问题出现了：由于吃了太多葡萄，它又胖了，无法再从那个小洞出去。无奈，它只好再次绝食，这次比上次花的时间还多了一天。等身体终于变得和刚进来时一样瘦小，它又从那个小洞钻了出去。回来后，它把这次经历告诉了另外两只老狐狸，并问它们：“这事儿做得值不值？”其中一只说：“你胖了多少又瘦了多少，等于什么都没吃，还冒着性命之忧，当然不值。”另一只则说：“虽然你担了不少风险，但你吃到了从未吃过的葡萄，当然值。”\n\n那只老狐狸回来时："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q088",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 88.",
+      "options": [
+        "意见一致",
+        "喜欢冒险",
+        "有不同的看法",
+        "赞同那只狐狸的做法"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 88.",
+      "presentation": {
+        "number": 88,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天，一只老狐狸无意间经过一个被围墙围住的葡萄园。凭着经验，它闻出了这个园子里的葡萄是自己从未吃过的极品。这只老狐狸曾吃过无数种好葡萄，它曾向自己的同伴吹嘘过：“这世上还不曾有我没吃过的葡萄呢!”面对这一园自己没有品尝过的葡萄，它的食欲和好胜心都被挑逗起来了。它对自己说：“吃不到葡萄说葡萄酸的狐狸，就像不想当元帅的士兵，是最没出息的。”于是，它发誓一定要吃到这里的葡萄。可当它在四周转了两圈之后才发现：围墙太高，它跳不上去。又经过一番搜寻，它终于找到了一个可以进入葡萄园的小洞。可是，这个洞口太小，它无法通过。思索片刻，它做出一个决定：绝食减肥。经过三天绝食，这只老狐狸真的瘦了下来，它可以进入葡萄园了。如它所料，这里的葡萄是迄今为止它所吃过的最好的。于是，它放开肚子，整整吃了三天。这时，问题出现了：由于吃了太多葡萄，它又胖了，无法再从那个小洞出去。无奈，它只好再次绝食，这次比上次花的时间还多了一天。等身体终于变得和刚进来时一样瘦小，它又从那个小洞钻了出去。回来后，它把这次经历告诉了另外两只老狐狸，并问它们：“这事儿做得值不值？”其中一只说：“你胖了多少又瘦了多少，等于什么都没吃，还冒着性命之忧，当然不值。”另一只则说：“虽然你担了不少风险，但你吃到了从未吃过的葡萄，当然值。”\n\n另外两只老狐狸："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q089",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 89.",
+      "options": [
+        "支撑物较少",
+        "建在悬崖上",
+        "殿阁层层叠叠",
+        "给人感觉很危险"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 89.",
+      "presentation": {
+        "number": 89,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "悬空寺位于北岳恒山脚下的金龙峡，距大同市约80 公里，据说是北魏时一位叫了然的和尚所建，距今已有1400 多年的历史。这里山势陡峻，两边是直立百米、如同斧劈刀削一般的悬崖，悬空寺就建在这悬崖上，或者说像是粘贴在悬崖上似的，给人一种可望而不可即的感觉。抬头望上去，但见层层叠叠的殿阁，只有十数根像筷子似的木柱子把它撑住。俗语说：“平地起高楼。”可是，悬空寺却反其道而行之。虽然悬空寺给人的第一个印象是一栋危楼，但出于好奇和探险的冲动，谁都愿意鼓起勇气踏进寺门。踏上那连接殿宇的走廊，人们会不约而同地提起脚跟，屏住呼吸，小心翼翼地踩在木板上，好像走在刚结了冰的河面上，生怕脚重，寺塌下来。侧身探头向外仰望，但见凌空的走廊只有数条立木和横木支撑着。这些横木又叫做“铁扁担”，是用当地的特产铁杉木加工成为方形的木梁，深深插进岩石里去的。据说，木梁用桐油浸过，所以不怕被白蚁咬，还有防腐作用。其实，悬空寺之所以能够悬空，除了借助“铁扁担”之力外，柱子也立下了汗马功劳。这些柱子，每个落点都经过精心计算，以保证能把整座悬空寺支撑起来。据说，有的木柱起承重作用；有的是用来平衡楼阁的高低；有的要有一定重量加在上面，才能够发挥它的支撑作用，如果空无一物，它就无所借力而身不由己了。悬空寺在建寺时因地制宜，充分利用峭壁的自然状态来布置和建造寺庙的各部分建筑，设计非常精巧。比如，寺中两座最大的建筑物之一的三官殿，就应用了向岩壁要空间的道理，殿前面是木制的房子，后面则在岩壁上挖了很多石窟，使殿堂变得非常开阔。悬空寺的其它殿堂大都小巧玲珑，进深都较小，殿内的塑像形体也相对缩小。\n\n第2 段中的“反其道而行之”是指悬空寺："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q090",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 90.",
+      "options": [
+        "怕被白蚁咬",
+        "独立支撑起悬空寺",
+        "指支撑走廊的立木",
+        "是用铁杉木加工而成"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 90.",
+      "presentation": {
+        "number": 90,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "悬空寺位于北岳恒山脚下的金龙峡，距大同市约80 公里，据说是北魏时一位叫了然的和尚所建，距今已有1400 多年的历史。这里山势陡峻，两边是直立百米、如同斧劈刀削一般的悬崖，悬空寺就建在这悬崖上，或者说像是粘贴在悬崖上似的，给人一种可望而不可即的感觉。抬头望上去，但见层层叠叠的殿阁，只有十数根像筷子似的木柱子把它撑住。俗语说：“平地起高楼。”可是，悬空寺却反其道而行之。虽然悬空寺给人的第一个印象是一栋危楼，但出于好奇和探险的冲动，谁都愿意鼓起勇气踏进寺门。踏上那连接殿宇的走廊，人们会不约而同地提起脚跟，屏住呼吸，小心翼翼地踩在木板上，好像走在刚结了冰的河面上，生怕脚重，寺塌下来。侧身探头向外仰望，但见凌空的走廊只有数条立木和横木支撑着。这些横木又叫做“铁扁担”，是用当地的特产铁杉木加工成为方形的木梁，深深插进岩石里去的。据说，木梁用桐油浸过，所以不怕被白蚁咬，还有防腐作用。其实，悬空寺之所以能够悬空，除了借助“铁扁担”之力外，柱子也立下了汗马功劳。这些柱子，每个落点都经过精心计算，以保证能把整座悬空寺支撑起来。据说，有的木柱起承重作用；有的是用来平衡楼阁的高低；有的要有一定重量加在上面，才能够发挥它的支撑作用，如果空无一物，它就无所借力而身不由己了。悬空寺在建寺时因地制宜，充分利用峭壁的自然状态来布置和建造寺庙的各部分建筑，设计非常精巧。比如，寺中两座最大的建筑物之一的三官殿，就应用了向岩壁要空间的道理，殿前面是木制的房子，后面则在岩壁上挖了很多石窟，使殿堂变得非常开阔。悬空寺的其它殿堂大都小巧玲珑，进深都较小，殿内的塑像形体也相对缩小。\n\n根据上文，“铁扁担”："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q091",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 91.",
+      "options": [
+        "部分建于岩壁内",
+        "建于北岳恒山山腰",
+        "木柱起的是承重作用",
+        "大部分殿堂都很开阔"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 91.",
+      "presentation": {
+        "number": 91,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "悬空寺位于北岳恒山脚下的金龙峡，距大同市约80 公里，据说是北魏时一位叫了然的和尚所建，距今已有1400 多年的历史。这里山势陡峻，两边是直立百米、如同斧劈刀削一般的悬崖，悬空寺就建在这悬崖上，或者说像是粘贴在悬崖上似的，给人一种可望而不可即的感觉。抬头望上去，但见层层叠叠的殿阁，只有十数根像筷子似的木柱子把它撑住。俗语说：“平地起高楼。”可是，悬空寺却反其道而行之。虽然悬空寺给人的第一个印象是一栋危楼，但出于好奇和探险的冲动，谁都愿意鼓起勇气踏进寺门。踏上那连接殿宇的走廊，人们会不约而同地提起脚跟，屏住呼吸，小心翼翼地踩在木板上，好像走在刚结了冰的河面上，生怕脚重，寺塌下来。侧身探头向外仰望，但见凌空的走廊只有数条立木和横木支撑着。这些横木又叫做“铁扁担”，是用当地的特产铁杉木加工成为方形的木梁，深深插进岩石里去的。据说，木梁用桐油浸过，所以不怕被白蚁咬，还有防腐作用。其实，悬空寺之所以能够悬空，除了借助“铁扁担”之力外，柱子也立下了汗马功劳。这些柱子，每个落点都经过精心计算，以保证能把整座悬空寺支撑起来。据说，有的木柱起承重作用；有的是用来平衡楼阁的高低；有的要有一定重量加在上面，才能够发挥它的支撑作用，如果空无一物，它就无所借力而身不由己了。悬空寺在建寺时因地制宜，充分利用峭壁的自然状态来布置和建造寺庙的各部分建筑，设计非常精巧。比如，寺中两座最大的建筑物之一的三官殿，就应用了向岩壁要空间的道理，殿前面是木制的房子，后面则在岩壁上挖了很多石窟，使殿堂变得非常开阔。悬空寺的其它殿堂大都小巧玲珑，进深都较小，殿内的塑像形体也相对缩小。\n\n关于悬空寺，下列哪项正确？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q092",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 92.",
+      "options": [
+        "建筑特点",
+        "历史价值",
+        "地理优势",
+        "文化内涵"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 92.",
+      "presentation": {
+        "number": 92,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "悬空寺位于北岳恒山脚下的金龙峡，距大同市约80 公里，据说是北魏时一位叫了然的和尚所建，距今已有1400 多年的历史。这里山势陡峻，两边是直立百米、如同斧劈刀削一般的悬崖，悬空寺就建在这悬崖上，或者说像是粘贴在悬崖上似的，给人一种可望而不可即的感觉。抬头望上去，但见层层叠叠的殿阁，只有十数根像筷子似的木柱子把它撑住。俗语说：“平地起高楼。”可是，悬空寺却反其道而行之。虽然悬空寺给人的第一个印象是一栋危楼，但出于好奇和探险的冲动，谁都愿意鼓起勇气踏进寺门。踏上那连接殿宇的走廊，人们会不约而同地提起脚跟，屏住呼吸，小心翼翼地踩在木板上，好像走在刚结了冰的河面上，生怕脚重，寺塌下来。侧身探头向外仰望，但见凌空的走廊只有数条立木和横木支撑着。这些横木又叫做“铁扁担”，是用当地的特产铁杉木加工成为方形的木梁，深深插进岩石里去的。据说，木梁用桐油浸过，所以不怕被白蚁咬，还有防腐作用。其实，悬空寺之所以能够悬空，除了借助“铁扁担”之力外，柱子也立下了汗马功劳。这些柱子，每个落点都经过精心计算，以保证能把整座悬空寺支撑起来。据说，有的木柱起承重作用；有的是用来平衡楼阁的高低；有的要有一定重量加在上面，才能够发挥它的支撑作用，如果空无一物，它就无所借力而身不由己了。悬空寺在建寺时因地制宜，充分利用峭壁的自然状态来布置和建造寺庙的各部分建筑，设计非常精巧。比如，寺中两座最大的建筑物之一的三官殿，就应用了向岩壁要空间的道理，殿前面是木制的房子，后面则在岩壁上挖了很多石窟，使殿堂变得非常开阔。悬空寺的其它殿堂大都小巧玲珑，进深都较小，殿内的塑像形体也相对缩小。\n\n上文主要讲了悬空寺的："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q093",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 93.",
+      "options": [
+        "品尝点心",
+        "打发时光",
+        "调解纠纷",
+        "洽谈生意"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 93.",
+      "presentation": {
+        "number": 93,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "中国最早的点心已不可考，但至迟在2500 年前的《楚辞》里已有记载。《楚辞·招魂》中记录了从主食到菜肴，以及精美点心、酒水饮料等20 多个品种的楚地名食。从一些诗歌或历代生活纪录中得知，今日的点心，大部分是由古时的小吃渐渐演变，不断改进而来的，不过当时所用的名称并不是现代人所熟悉的一套。点心的蓬勃发展时期则是从上世纪20 年代初才真正开始的。当时满清后人不用工作，终日在饮食场所打发时光，致使酒楼、茶馆数目激增。各大茶馆、酒楼纷纷争奇斗巧，推出不同花样的点心吸引顾客，使得当时的饮食极其繁复精致。点心虽然不是广东人发明的，却是由广东人发扬光大并传往世界各地的。从清代同治年间开始，广东商人便喜欢聚到茶楼，一边谈生意，一边品尝“一盅两件”（一碗茶和两样点心），这被称为“饮茶”。广州的“二厘馆”（即每位二厘钱）茶楼清末就已存在，这种茶馆一般用粗制绿釉壶泡茶，还供应松糕等价廉物美的“茶点”。广东人对点心有着特殊的感情，就算是到大酒楼吃盛宴，最后都会用几种点心作为漂亮的“闭幕曲”。四川人也讲究饮茶，多以吃清茶为主，茶食不多，喜欢在茶馆东拉西扯地“摆龙门阵”。在人来人往的茶馆中一边品饮盖碗茶，一边随心所欲地闲聊，同时吃着茶点、看着曲艺表演，享受那份悠然、闲散和漫不经心，实在是人生乐事。江南人也有上茶楼吃点心、和朋友小聚的风俗。汪曾祺在《故人往事》中说：“摆酒请客，过于隆重。吃早茶则较为简便，所费不多，朋友小聚，洽谈生意，大都是上茶馆；间或也有为了房地纠纷到茶馆来‘说事’的，有人居中调解，有人明辨是非，被称为‘吃讲茶’。”如此看来，江南的这一习俗与广东人的“饮茶”实在非常接近。\n\n四川人去茶馆主要做什么？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q094",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 94.",
+      "options": [
+        "点心至少已有2500 年历史",
+        "江南的饮茶风俗来源于广东",
+        "四川茶馆供应的点心很精致",
+        "“二厘馆”得名于供应两样点心"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 94.",
+      "presentation": {
+        "number": 94,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "中国最早的点心已不可考，但至迟在2500 年前的《楚辞》里已有记载。《楚辞·招魂》中记录了从主食到菜肴，以及精美点心、酒水饮料等20 多个品种的楚地名食。从一些诗歌或历代生活纪录中得知，今日的点心，大部分是由古时的小吃渐渐演变，不断改进而来的，不过当时所用的名称并不是现代人所熟悉的一套。点心的蓬勃发展时期则是从上世纪20 年代初才真正开始的。当时满清后人不用工作，终日在饮食场所打发时光，致使酒楼、茶馆数目激增。各大茶馆、酒楼纷纷争奇斗巧，推出不同花样的点心吸引顾客，使得当时的饮食极其繁复精致。点心虽然不是广东人发明的，却是由广东人发扬光大并传往世界各地的。从清代同治年间开始，广东商人便喜欢聚到茶楼，一边谈生意，一边品尝“一盅两件”（一碗茶和两样点心），这被称为“饮茶”。广州的“二厘馆”（即每位二厘钱）茶楼清末就已存在，这种茶馆一般用粗制绿釉壶泡茶，还供应松糕等价廉物美的“茶点”。广东人对点心有着特殊的感情，就算是到大酒楼吃盛宴，最后都会用几种点心作为漂亮的“闭幕曲”。四川人也讲究饮茶，多以吃清茶为主，茶食不多，喜欢在茶馆东拉西扯地“摆龙门阵”。在人来人往的茶馆中一边品饮盖碗茶，一边随心所欲地闲聊，同时吃着茶点、看着曲艺表演，享受那份悠然、闲散和漫不经心，实在是人生乐事。江南人也有上茶楼吃点心、和朋友小聚的风俗。汪曾祺在《故人往事》中说：“摆酒请客，过于隆重。吃早茶则较为简便，所费不多，朋友小聚，洽谈生意，大都是上茶馆；间或也有为了房地纠纷到茶馆来‘说事’的，有人居中调解，有人明辨是非，被称为‘吃讲茶’。”如此看来，江南的这一习俗与广东人的“饮茶”实在非常接近。\n\n根据上文，下列说法正确的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q095",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 95.",
+      "options": [
+        "满清人",
+        "广东人",
+        "四川人",
+        "江南人"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 95.",
+      "presentation": {
+        "number": 95,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "中国最早的点心已不可考，但至迟在2500 年前的《楚辞》里已有记载。《楚辞·招魂》中记录了从主食到菜肴，以及精美点心、酒水饮料等20 多个品种的楚地名食。从一些诗歌或历代生活纪录中得知，今日的点心，大部分是由古时的小吃渐渐演变，不断改进而来的，不过当时所用的名称并不是现代人所熟悉的一套。点心的蓬勃发展时期则是从上世纪20 年代初才真正开始的。当时满清后人不用工作，终日在饮食场所打发时光，致使酒楼、茶馆数目激增。各大茶馆、酒楼纷纷争奇斗巧，推出不同花样的点心吸引顾客，使得当时的饮食极其繁复精致。点心虽然不是广东人发明的，却是由广东人发扬光大并传往世界各地的。从清代同治年间开始，广东商人便喜欢聚到茶楼，一边谈生意，一边品尝“一盅两件”（一碗茶和两样点心），这被称为“饮茶”。广州的“二厘馆”（即每位二厘钱）茶楼清末就已存在，这种茶馆一般用粗制绿釉壶泡茶，还供应松糕等价廉物美的“茶点”。广东人对点心有着特殊的感情，就算是到大酒楼吃盛宴，最后都会用几种点心作为漂亮的“闭幕曲”。四川人也讲究饮茶，多以吃清茶为主，茶食不多，喜欢在茶馆东拉西扯地“摆龙门阵”。在人来人往的茶馆中一边品饮盖碗茶，一边随心所欲地闲聊，同时吃着茶点、看着曲艺表演，享受那份悠然、闲散和漫不经心，实在是人生乐事。江南人也有上茶楼吃点心、和朋友小聚的风俗。汪曾祺在《故人往事》中说：“摆酒请客，过于隆重。吃早茶则较为简便，所费不多，朋友小聚，洽谈生意，大都是上茶馆；间或也有为了房地纠纷到茶馆来‘说事’的，有人居中调解，有人明辨是非，被称为‘吃讲茶’。”如此看来，江南的这一习俗与广东人的“饮茶”实在非常接近。\n\n喜欢在宴席最后安排些点心的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q096",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 96.",
+      "options": [
+        "茶馆里的众生象",
+        "小小点心大用途",
+        "点心点缀的多彩人生",
+        "花样繁多的点心习俗"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 96.",
+      "presentation": {
+        "number": 96,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "中国最早的点心已不可考，但至迟在2500 年前的《楚辞》里已有记载。《楚辞·招魂》中记录了从主食到菜肴，以及精美点心、酒水饮料等20 多个品种的楚地名食。从一些诗歌或历代生活纪录中得知，今日的点心，大部分是由古时的小吃渐渐演变，不断改进而来的，不过当时所用的名称并不是现代人所熟悉的一套。点心的蓬勃发展时期则是从上世纪20 年代初才真正开始的。当时满清后人不用工作，终日在饮食场所打发时光，致使酒楼、茶馆数目激增。各大茶馆、酒楼纷纷争奇斗巧，推出不同花样的点心吸引顾客，使得当时的饮食极其繁复精致。点心虽然不是广东人发明的，却是由广东人发扬光大并传往世界各地的。从清代同治年间开始，广东商人便喜欢聚到茶楼，一边谈生意，一边品尝“一盅两件”（一碗茶和两样点心），这被称为“饮茶”。广州的“二厘馆”（即每位二厘钱）茶楼清末就已存在，这种茶馆一般用粗制绿釉壶泡茶，还供应松糕等价廉物美的“茶点”。广东人对点心有着特殊的感情，就算是到大酒楼吃盛宴，最后都会用几种点心作为漂亮的“闭幕曲”。四川人也讲究饮茶，多以吃清茶为主，茶食不多，喜欢在茶馆东拉西扯地“摆龙门阵”。在人来人往的茶馆中一边品饮盖碗茶，一边随心所欲地闲聊，同时吃着茶点、看着曲艺表演，享受那份悠然、闲散和漫不经心，实在是人生乐事。江南人也有上茶楼吃点心、和朋友小聚的风俗。汪曾祺在《故人往事》中说：“摆酒请客，过于隆重。吃早茶则较为简便，所费不多，朋友小聚，洽谈生意，大都是上茶馆；间或也有为了房地纠纷到茶馆来‘说事’的，有人居中调解，有人明辨是非，被称为‘吃讲茶’。”如此看来，江南的这一习俗与广东人的“饮茶”实在非常接近。\n\n最适合做上文标题的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q097",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 97.",
+      "options": [
+        "形似而神不足",
+        "虾的眼睛只是两点",
+        "将虾的后腿变为4 只",
+        "头、胸加了一笔浓墨"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 97.",
+      "presentation": {
+        "number": 97,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "齐白石是中国近代杰出的画家。白石老人以画虾闻名。他画的虾，通体透明，富有动感。在他的笔下，一只只空灵通透的虾跃然于纸上。虾是在水中浮游的活泼玲珑的小生灵，白石老人却只用寥寥数笔赋予了它们无尽的朝气与生命力。据说，齐白石一开始画的虾太重写真，形似而神不足。后来他意识到了“删繁就简三秋树”，画的虾越来越简练，以简练的笔墨表现最丰富的内容，却越发有神，以少胜多，获得了成功。这其中，将虾的后腿由开始的10 只减为8 只，再到后来的6 只，虾眼也由原来的两点变成两横笔。关键的一点是，在对头、胸部位的处理上，又加了一笔浓墨，更显出虾躯干的透明。由此，我们看到，齐白石并不是以非常精确的手法描绘具体物象，他的观察点和绘画手法是介于似与不似之间，这就是艺术的魅力所在。细细数来，我们可以发现，从旧石器时代出现的洞窟壁画、彩陶纹等以来，艺术形式往往多以纯感性的形象出现，模糊而又简单是这一时期艺术的特点。随着生产力的逐渐提高，绘画渐渐从生产劳动中分离开来，人们开始有了理性的认识，有了独立的理论，在审美标准上要求做到形似，逐渐要求描绘形象“逼真、明晰”，也就是说要“精确”不要“模糊”。古人说：“狗马最难，鬼魅最易。”因为狗马是人们常见的，一定要画“像”了，不“像”就不好，而鬼魅没有形，当然最容易了，这其实反映出的是当时人们崇尚“精确”的审美观。而东晋的顾恺之也曾提出“以形写神”的理论。到了宋徽宗时代，因宋徽宗崇尚形似，追求细节的真实，所谓院体画的状形之风甚盛，如崔白的《寒雀图》、李嵩的《花篮图》等都体现了“精确”的审美观，反映了当时绘画创作上的一种时尚。而从南宋开始，这种时尚渐渐退去，取而代之的是一种诗情画意的描绘，画幅虽小却富有诗意，如南宋四大家之一马远的作品《寒江独钓图》，把“千山鸟飞绝，万径人踪灭，孤舟蓑笠翁，独钓寒江雪”的意境描绘得淋漓尽致。一叶扁舟，一个老翁坐在小舟上垂钓，画上除了这一处笔墨，其余都是空白，这些留白不是真正的空白，而是水，或是水天相接，计白以当黑，这就是画的妙处。\n\n齐白石后期画的虾："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q098",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 98.",
+      "options": [
+        "注重写真",
+        "笔墨繁复",
+        "描绘手法精确",
+        "介于似与不似之间"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 98.",
+      "presentation": {
+        "number": 98,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "齐白石是中国近代杰出的画家。白石老人以画虾闻名。他画的虾，通体透明，富有动感。在他的笔下，一只只空灵通透的虾跃然于纸上。虾是在水中浮游的活泼玲珑的小生灵，白石老人却只用寥寥数笔赋予了它们无尽的朝气与生命力。据说，齐白石一开始画的虾太重写真，形似而神不足。后来他意识到了“删繁就简三秋树”，画的虾越来越简练，以简练的笔墨表现最丰富的内容，却越发有神，以少胜多，获得了成功。这其中，将虾的后腿由开始的10 只减为8 只，再到后来的6 只，虾眼也由原来的两点变成两横笔。关键的一点是，在对头、胸部位的处理上，又加了一笔浓墨，更显出虾躯干的透明。由此，我们看到，齐白石并不是以非常精确的手法描绘具体物象，他的观察点和绘画手法是介于似与不似之间，这就是艺术的魅力所在。细细数来，我们可以发现，从旧石器时代出现的洞窟壁画、彩陶纹等以来，艺术形式往往多以纯感性的形象出现，模糊而又简单是这一时期艺术的特点。随着生产力的逐渐提高，绘画渐渐从生产劳动中分离开来，人们开始有了理性的认识，有了独立的理论，在审美标准上要求做到形似，逐渐要求描绘形象“逼真、明晰”，也就是说要“精确”不要“模糊”。古人说：“狗马最难，鬼魅最易。”因为狗马是人们常见的，一定要画“像”了，不“像”就不好，而鬼魅没有形，当然最容易了，这其实反映出的是当时人们崇尚“精确”的审美观。而东晋的顾恺之也曾提出“以形写神”的理论。到了宋徽宗时代，因宋徽宗崇尚形似，追求细节的真实，所谓院体画的状形之风甚盛，如崔白的《寒雀图》、李嵩的《花篮图》等都体现了“精确”的审美观，反映了当时绘画创作上的一种时尚。而从南宋开始，这种时尚渐渐退去，取而代之的是一种诗情画意的描绘，画幅虽小却富有诗意，如南宋四大家之一马远的作品《寒江独钓图》，把“千山鸟飞绝，万径人踪灭，孤舟蓑笠翁，独钓寒江雪”的意境描绘得淋漓尽致。一叶扁舟，一个老翁坐在小舟上垂钓，画上除了这一处笔墨，其余都是空白，这些留白不是真正的空白，而是水，或是水天相接，计白以当黑，这就是画的妙处。\n\n齐白石后期作品的特点是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q099",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 99.",
+      "options": [
+        "绘画从一开始就要求精确",
+        "狗马难画是因为要求形似",
+        "南宋后绘画开始追求形似",
+        "宋徽宗时模糊是绘画的时尚"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 99.",
+      "presentation": {
+        "number": 99,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "齐白石是中国近代杰出的画家。白石老人以画虾闻名。他画的虾，通体透明，富有动感。在他的笔下，一只只空灵通透的虾跃然于纸上。虾是在水中浮游的活泼玲珑的小生灵，白石老人却只用寥寥数笔赋予了它们无尽的朝气与生命力。据说，齐白石一开始画的虾太重写真，形似而神不足。后来他意识到了“删繁就简三秋树”，画的虾越来越简练，以简练的笔墨表现最丰富的内容，却越发有神，以少胜多，获得了成功。这其中，将虾的后腿由开始的10 只减为8 只，再到后来的6 只，虾眼也由原来的两点变成两横笔。关键的一点是，在对头、胸部位的处理上，又加了一笔浓墨，更显出虾躯干的透明。由此，我们看到，齐白石并不是以非常精确的手法描绘具体物象，他的观察点和绘画手法是介于似与不似之间，这就是艺术的魅力所在。细细数来，我们可以发现，从旧石器时代出现的洞窟壁画、彩陶纹等以来，艺术形式往往多以纯感性的形象出现，模糊而又简单是这一时期艺术的特点。随着生产力的逐渐提高，绘画渐渐从生产劳动中分离开来，人们开始有了理性的认识，有了独立的理论，在审美标准上要求做到形似，逐渐要求描绘形象“逼真、明晰”，也就是说要“精确”不要“模糊”。古人说：“狗马最难，鬼魅最易。”因为狗马是人们常见的，一定要画“像”了，不“像”就不好，而鬼魅没有形，当然最容易了，这其实反映出的是当时人们崇尚“精确”的审美观。而东晋的顾恺之也曾提出“以形写神”的理论。到了宋徽宗时代，因宋徽宗崇尚形似，追求细节的真实，所谓院体画的状形之风甚盛，如崔白的《寒雀图》、李嵩的《花篮图》等都体现了“精确”的审美观，反映了当时绘画创作上的一种时尚。而从南宋开始，这种时尚渐渐退去，取而代之的是一种诗情画意的描绘，画幅虽小却富有诗意，如南宋四大家之一马远的作品《寒江独钓图》，把“千山鸟飞绝，万径人踪灭，孤舟蓑笠翁，独钓寒江雪”的意境描绘得淋漓尽致。一叶扁舟，一个老翁坐在小舟上垂钓，画上除了这一处笔墨，其余都是空白，这些留白不是真正的空白，而是水，或是水天相接，计白以当黑，这就是画的妙处。\n\n根据上文，下列哪项正确？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61001-q100",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 100.",
+      "options": [
+        "没有留白",
+        "没有人物",
+        "有诗情画意",
+        "有对水的写真描绘"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 100.",
+      "presentation": {
+        "number": 100,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "齐白石是中国近代杰出的画家。白石老人以画虾闻名。他画的虾，通体透明，富有动感。在他的笔下，一只只空灵通透的虾跃然于纸上。虾是在水中浮游的活泼玲珑的小生灵，白石老人却只用寥寥数笔赋予了它们无尽的朝气与生命力。据说，齐白石一开始画的虾太重写真，形似而神不足。后来他意识到了“删繁就简三秋树”，画的虾越来越简练，以简练的笔墨表现最丰富的内容，却越发有神，以少胜多，获得了成功。这其中，将虾的后腿由开始的10 只减为8 只，再到后来的6 只，虾眼也由原来的两点变成两横笔。关键的一点是，在对头、胸部位的处理上，又加了一笔浓墨，更显出虾躯干的透明。由此，我们看到，齐白石并不是以非常精确的手法描绘具体物象，他的观察点和绘画手法是介于似与不似之间，这就是艺术的魅力所在。细细数来，我们可以发现，从旧石器时代出现的洞窟壁画、彩陶纹等以来，艺术形式往往多以纯感性的形象出现，模糊而又简单是这一时期艺术的特点。随着生产力的逐渐提高，绘画渐渐从生产劳动中分离开来，人们开始有了理性的认识，有了独立的理论，在审美标准上要求做到形似，逐渐要求描绘形象“逼真、明晰”，也就是说要“精确”不要“模糊”。古人说：“狗马最难，鬼魅最易。”因为狗马是人们常见的，一定要画“像”了，不“像”就不好，而鬼魅没有形，当然最容易了，这其实反映出的是当时人们崇尚“精确”的审美观。而东晋的顾恺之也曾提出“以形写神”的理论。到了宋徽宗时代，因宋徽宗崇尚形似，追求细节的真实，所谓院体画的状形之风甚盛，如崔白的《寒雀图》、李嵩的《花篮图》等都体现了“精确”的审美观，反映了当时绘画创作上的一种时尚。而从南宋开始，这种时尚渐渐退去，取而代之的是一种诗情画意的描绘，画幅虽小却富有诗意，如南宋四大家之一马远的作品《寒江独钓图》，把“千山鸟飞绝，万径人踪灭，孤舟蓑笠翁，独钓寒江雪”的意境描绘得淋漓尽致。一叶扁舟，一个老翁坐在小舟上垂钓，画上除了这一处笔墨，其余都是空白，这些留白不是真正的空白，而是水，或是水天相接，计白以当黑，这就是画的妙处。\n\n关于《寒江独钓图》，下列哪项正确？"
+          }
+        ]
+      }
+    }
+  ]
+}

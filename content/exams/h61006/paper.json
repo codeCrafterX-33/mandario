@@ -1,0 +1,1926 @@
+{
+  "code": "H61006",
+  "slug": "hsk-6-h61006",
+  "title": "HSK 6 · H61006 Listening and Reading Practice",
+  "level": 6,
+  "questionCount": 100,
+  "paperConfig": {
+    "code": "H61006",
+    "audioUrl": "/api/exam-media/hsk-6-h61006/listening.mp3",
+    "listeningSeconds": 2166,
+    "transferSeconds": 300,
+    "readingSeconds": 3000
+  },
+  "questions": [
+    {
+      "id": "h61006-q001",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "朋友很体贴父母",
+        "朋友的父亲住院了",
+        "朋友的父母经常不在家",
+        "朋友每天给父母打两个电话"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 1.",
+      "presentation": {
+        "number": 1,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q002",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "吃鱼对身体好",
+        "钓鱼需要耐心",
+        "学习方法更重要",
+        "制定目标要现实一些"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 2.",
+      "presentation": {
+        "number": 2,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q003",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "游泳前要热身",
+        "游泳并不适合所有人",
+        "游泳会用到全身肌肉",
+        "游泳的健身效果比跑步好"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 3.",
+      "presentation": {
+        "number": 3,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q004",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "虚心使人进步",
+        "后退意味着懦弱",
+        "做事情应该勇往直前",
+        "退一步是为了继续前进"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 4.",
+      "presentation": {
+        "number": 4,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q005",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "宝宝不喜欢喝奶粉",
+        "小孩子喜欢尝试新食物",
+        "宝宝对新食物有陌生感",
+        "小孩子没有自我保护意识"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 5.",
+      "presentation": {
+        "number": 5,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q006",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "女性比男性更谦逊",
+        "谦逊的男性更受欢迎",
+        "谦逊说明这个人更自信",
+        "女性不喜欢谦逊的男性"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 6.",
+      "presentation": {
+        "number": 6,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q007",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "每个人都希望被赏识",
+        "要善于发现别人的优点",
+        "地位高的人不需要赞扬",
+        "老年人要多肯定年轻人"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 7.",
+      "presentation": {
+        "number": 7,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q008",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "成功贵在坚持",
+        "人生十分短暂",
+        "时间可以改变一切",
+        "不同的选择带来不同的人生"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 8.",
+      "presentation": {
+        "number": 8,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q009",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "妻子一晚上没睡觉",
+        "妻子把闹钟摔坏了",
+        "丈夫写了一张纸条",
+        "丈夫让妻子早点起床"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 9.",
+      "presentation": {
+        "number": 9,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q010",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "小孩子不应该说谎",
+        "要培养孩子的创造力",
+        "孩子说谎和父母有关系",
+        "小孩子说谎不一定是故意的"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 10.",
+      "presentation": {
+        "number": 10,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q011",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "熟能生巧",
+        "社会需要全才",
+        "找工作要选自己擅长的",
+        "选工作时要多听别人的意见"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 11.",
+      "presentation": {
+        "number": 11,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q012",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "凡事要追求完美",
+        "不要做多余的事",
+        "画画要发挥想象力",
+        "现实与理想是有差距的"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 12.",
+      "presentation": {
+        "number": 12,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q013",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "言谈决定成败",
+        "有个性的人容易成功",
+        "人们更喜欢帮助整洁的人",
+        "成功人士大多不注重外表"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 13.",
+      "presentation": {
+        "number": 13,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q014",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "学历不代表能力",
+        "想成为伟人很困难",
+        "伟人有丰富的知识",
+        "伟大的人不一定都出名"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 14.",
+      "presentation": {
+        "number": 14,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q015",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "科幻小说属于通俗读物",
+        "科幻小说跟科技发展无关",
+        "科幻小说受到科学家的批评",
+        "创作科幻小说的人越来越多"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 15.",
+      "presentation": {
+        "number": 15,
+        "part": "Listening · Part 1 · Match the statement"
+      }
+    },
+    {
+      "id": "h61006-q016",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "最愉快",
+        "比较轻松",
+        "控制欲强",
+        "没有新鲜感"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 16.",
+      "presentation": {
+        "number": 16,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q017",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "编剧",
+        "摄像",
+        "演员",
+        "化妆师"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 17.",
+      "presentation": {
+        "number": 17,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q018",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "题材多变",
+        "制作成本低",
+        "追求视觉效果",
+        "科幻色彩浓厚"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 18.",
+      "presentation": {
+        "number": 18,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q019",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "电影需要宣传",
+        "讲什么更重要",
+        "要有充足的资金",
+        "要重视电影技术"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 19.",
+      "presentation": {
+        "number": 19,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q020",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "失败过很多次",
+        "做事不拘小节",
+        "对拍电影失去了兴趣",
+        "认为导演应该充实自己的文化"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 20.",
+      "presentation": {
+        "number": 20,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q021",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "很枯燥",
+        "比较单纯",
+        "烦心事比较多",
+        "受关注程度高"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 21.",
+      "presentation": {
+        "number": 21,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q022",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "广告商",
+        "教练员",
+        "经营者",
+        "人力资源总监"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 22.",
+      "presentation": {
+        "number": 22,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q023",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "人才",
+        "品牌",
+        "管理模式",
+        "有共同的目标"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 23.",
+      "presentation": {
+        "number": 23,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q024",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "关心员工的生活",
+        "放手让他们去做",
+        "为他们提供培训机会",
+        "招聘优秀的管理人员"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 24.",
+      "presentation": {
+        "number": 24,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q025",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "一帆风顺",
+        "喜欢挑战",
+        "身体不太好",
+        "收购了一个足球队"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 25.",
+      "presentation": {
+        "number": 25,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q026",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "摆脱贫困",
+        "提高生活质量",
+        "获得别人的尊重",
+        "可以做自己喜欢做的事"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 26.",
+      "presentation": {
+        "number": 26,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q027",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "个人爱好",
+        "提高社会地位",
+        "改善经济状况",
+        "证明自己的实力"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 27.",
+      "presentation": {
+        "number": 27,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q028",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "顺其自然",
+        "多多益善",
+        "要保守一些",
+        "一定要明确"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 28.",
+      "presentation": {
+        "number": 28,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q029",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "容易满足",
+        "协调能力比较弱",
+        "坚韧、细致入微",
+        "更容易获得别人的认可"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 29.",
+      "presentation": {
+        "number": 29,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q030",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "就业率比西方国家高",
+        "年轻女性更有竞争力",
+        "喜欢选择稳定的工作",
+        "在管理层所占比例很大"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 30.",
+      "presentation": {
+        "number": 30,
+        "part": "Listening · Part 2 · Interviews"
+      }
+    },
+    {
+      "id": "h61006-q031",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "热情好客",
+        "会帮太太做家务",
+        "事业上非常成功",
+        "为家庭付出最多"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 31.",
+      "presentation": {
+        "number": 31,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q032",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "喜欢打扮",
+        "经常赞美丈夫",
+        "看什么都不顺眼",
+        "付出再多也觉得幸福"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 32.",
+      "presentation": {
+        "number": 32,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q033",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "缺少信任",
+        "夫妻性格不合",
+        "妻子忙于工作",
+        "丈夫不能体谅太太的辛劳"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 33.",
+      "presentation": {
+        "number": 33,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q034",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "年龄小",
+        "比较胆小",
+        "缺乏耐心",
+        "好奇心强"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 34.",
+      "presentation": {
+        "number": 34,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q035",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "20 分钟",
+        "一个学期",
+        "十几年",
+        "几十年"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 35.",
+      "presentation": {
+        "number": 35,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q036",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "观察力",
+        "合作精神",
+        "竞争意识",
+        "自控能力"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 36.",
+      "presentation": {
+        "number": 36,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q037",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "结果",
+        "过程",
+        "经验",
+        "能力"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 37.",
+      "presentation": {
+        "number": 37,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q038",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "工作的过程",
+        "人生的总过程",
+        "没有结果的过程",
+        "丰富经历的过程"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 38.",
+      "presentation": {
+        "number": 38,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q039",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "经验与能力",
+        "索取与奉献",
+        "过程和结果",
+        "学习和生活"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 39.",
+      "presentation": {
+        "number": 39,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q040",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "受伤了",
+        "一无所获",
+        "捉到一只兔子",
+        "救了一只梅花鹿"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 40.",
+      "presentation": {
+        "number": 40,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q041",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "不要贪玩儿",
+        "要学会思考",
+        "不要轻易放弃",
+        "要理论与实践相结合"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 41.",
+      "presentation": {
+        "number": 41,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q042",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "机会",
+        "财富",
+        "各种诱惑",
+        "家人与朋友"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 42.",
+      "presentation": {
+        "number": 42,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q043",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "要乐于助人",
+        "不能骄傲自满",
+        "要勇于表达自己的想法",
+        "不要偏离了前进的方向"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 43.",
+      "presentation": {
+        "number": 43,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q044",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "热水",
+        "冷饮",
+        "淡盐水",
+        "矿泉水"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 44.",
+      "presentation": {
+        "number": 44,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q045",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "口渴时再喝",
+        "半小时喝一次",
+        "减少喝水的次数",
+        "吃饭时要多喝水"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 45.",
+      "presentation": {
+        "number": 45,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q046",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "-5℃",
+        "5℃左右",
+        "10℃左右",
+        "15℃以上"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 46.",
+      "presentation": {
+        "number": 46,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q047",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "夏季怎样防暑",
+        "夏天宜喝什么茶",
+        "夏天游泳时要注意什么",
+        "夏天旅行时喝水的注意事项"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 47.",
+      "presentation": {
+        "number": 47,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q048",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "十分赞同",
+        "不符合实际",
+        "与人的努力无关",
+        "有益于身体健康"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 48.",
+      "presentation": {
+        "number": 48,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q049",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "经过一段时间",
+        "通过帮助别人",
+        "接受别人的批评",
+        "换一种思维方式"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 49.",
+      "presentation": {
+        "number": 49,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q050",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "每个人都需要友情",
+        "脾气是改变不了的",
+        "生气是可以避免的",
+        "生气时不要压抑自己"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 50.",
+      "presentation": {
+        "number": 50,
+        "part": "Listening · Part 3 · Passages"
+      }
+    },
+    {
+      "id": "h61006-q051",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "创新并不拒绝模仿，模仿是创新的基础。",
+        "不管大家强烈反对，他仍然坚持自己的意见。",
+        "镜子只能照出你的外貌，而生活却能照出你的心灵。",
+        "他去年刚从学校毕业，所以应该说不如其他设计师经验丰富。"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 51.",
+      "presentation": {
+        "number": 51,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q052",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "即使是天才，缺少了勤奋的汗水也难以取得成功。",
+        "你不努力学习，那怎么可能有好的成绩是可想而知的。",
+        "大多数人想要改造这个世界，但却很少有人想改造自己。",
+        "世界杯期间，一些公司采取了人性化的措施，将上班时间延后一小时。"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 52.",
+      "presentation": {
+        "number": 52,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q053",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "有没有坚定的意志，是一个人在事业上能够取得成功的关键。",
+        "作为倾诉对象，我们不需要发表自己的观点，认真倾听就够了。",
+        "有一位哲学家曾经说过：“金钱是最好的仆人，也是最坏的主人。”",
+        "人们追逐时尚，不是因为它符合自己的气质，而只是因为大家都是如此。"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 53.",
+      "presentation": {
+        "number": 53,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q054",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "只有在春天，才能看到这种鲜花。",
+        "你不能左右天气，但你可以尝试改变心情。",
+        "不但他喜欢京剧脸谱，而且喜欢京剧的各种服饰。",
+        "羊的胆子很小，遇到点儿响动就会惊慌失措，四下奔逃。"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 54.",
+      "presentation": {
+        "number": 54,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q055",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "许多取得伟大成就的人，都具有刻苦勤奋的精神。",
+        "到中国旅游的外国游客通常都会将西安列入他们的行程表。",
+        "这个地区的粮食总产量，除了供给本地区外，还运送给其他地区。",
+        "参加活动的读者请在2010 年9 月1 日之前，将《读者调查表》寄回本社。"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 55.",
+      "presentation": {
+        "number": 55,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q056",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "你知道，以前我做过推销员三年。",
+        "创造力与一般能力的区别在于它的新颖性和独创性。",
+        "蘑菇中有丰富的营养成分，而且热量很低，常吃也不会发胖。",
+        "真诚不意味着一定要指责别人的缺点，但意味着一定不恭维别人的缺点。"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 56.",
+      "presentation": {
+        "number": 56,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q057",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "世界上第一台监测地震的地动仪是张衡发明的。",
+        "关于语言方面的能力，我有自信肯定能满意贵方。",
+        "今天夜间到明天白天，北京大部分地区将会出现大到暴雨。",
+        "不要轻易去否定一个人的作用和价值，永远不要轻视身边的“小人物”。"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 57.",
+      "presentation": {
+        "number": 57,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q058",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "人生就是这样，没有人为你等待，没有机会为你停留，只有与时间赛跑，\n    你才有可能会赢。",
+        "今天，我们去了北京郊区的地方，游览了很多著名的景点，如十三陵、\n   青龙峡、黑龙潭等。",
+        "王永民发明的“五笔字型”汉字输入法，在古老的汉字和现代化电子计\n   算机之间，架起了一座畅通无阻的桥梁。",
+        "自由职业带来的“自由”是相对而言的，自由职业者虽然可以自主选择\n   工作内容、方式等，却不等于可以随心所欲。"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 58.",
+      "presentation": {
+        "number": 58,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q059",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "互联网的应用给我们的生活带来了巨大的变化，这些变化既有正面的也\n    是负面的。",
+        "臭氧层好比是地球的“保护伞”，阻挡了99%的紫外线辐射，保护着地球\n   上的生物。",
+        "李嘉诚从小受到家庭环境的熏陶，3 岁就开始读唐诗，到小学毕业时，已\n    经能读《红楼梦》《老残游记》《资治通鉴》了。",
+        "喀纳斯被誉为天山以北最美的地方，其实北国边疆处处是美景，作为单\n   身的背包客，我不时会闯入人们还未曾涉足的人间仙境。"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 59.",
+      "presentation": {
+        "number": 59,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q060",
+      "section": "READING",
+      "questionText": "Choose the sentence with an error.",
+      "options": [
+        "杯水车薪，是说用一杯水去救一车着了火的柴草，比喻力量太小，解决\n    不了问题。",
+        "人可以不美丽，但要健康；人可以不伟大，但要快乐；人可以不完美，\n    但要有追求。",
+        "昨天下午，温州市瓦市小学的1000 多名学生十分兴高采烈地参加了学校\n    举行的“包粽子——感受端午节民族传统文化”实践活动。",
+        "有些儿童文学作品偏重于理性教育，过多地注入了成人的思想，孩子天\n    性中爱游戏、爱求知、爱趣味、爱幻想的成分却被忽略了。"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 60.",
+      "presentation": {
+        "number": 60,
+        "part": "Reading · Part 1 · Find the faulty sentence"
+      }
+    },
+    {
+      "id": "h61006-q061",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 61.",
+      "options": [
+        "期望   设想  发表",
+        "渴望  假使  演变",
+        "期待  假设   表现",
+        "指望  一旦  表明"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 61.",
+      "presentation": {
+        "number": 61,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "人都有一种倾向：按照别人对自己的（　）去生活。（　）有人像对待成功人士那样对待一个人，那么这个人也会（　）出与成功者一样的能力。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q062",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 62.",
+      "options": [
+        "扩散   液体  馋",
+        "排放   密度  晕",
+        "渗透   能量  痒",
+        "循环   浓度  醉"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 62.",
+      "presentation": {
+        "number": 62,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "饮酒后，酒精一般在胃里就会被血液带进（　）系统，当肝脏解酒速度低于酒精摄入速度的时候，血液中的酒精（　）增加，人就（　）了，这时候，肝脏也会受损。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q063",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 63.",
+      "options": [
+        "基地  改进  天生",
+        "核心  致使  自然",
+        "重心  促进  天真",
+        "中心   促使  天然"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 63.",
+      "presentation": {
+        "number": 63,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "中国花茶的生产始于南宋，最早的加工（　）在福州。花茶是把精制茶与具有香气的鲜花搅拌在一起，通过一定的加工方法，（　）茶叶吸附鲜花的芬芳香气。花茶适合清饮，不加奶、糖，以保持（　）香味。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q064",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 64.",
+      "options": [
+        "打击   题目  挑战  哪怕",
+        "抛弃   话题  尝试  或许",
+        "流浪   课题  试图  仿佛",
+        "淘汰   题材  体验  难怪"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 64.",
+      "presentation": {
+        "number": 64,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "我们在年轻的时候都喜欢流行音乐，但随着年龄的增长，我们似乎被这个世界（　）了。不懂得如今流行什么音乐，和年轻人没有共同的（　），这些都是困扰父母的难题。如果你不想让自己老得更快，何不去（　）听听当今的流行音乐？（　）在聆听中你会发现自己变得年轻了。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q065",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 65.",
+      "options": [
+        "充满   悲观  报到  则",
+        "盛行   愤怒  报名  皆",
+        "存在   急躁  预报  颇",
+        "充当   悲哀  报答  勿"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 65.",
+      "presentation": {
+        "number": 65,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "当你身心愉悦，对这个世界（　）善意时，美好的东西就被你所吸引。相反，当你（　）、郁闷、觉得什么都不对劲儿时，负面的一切也就相继来了。因为你是一块磁铁，吸引的是你相信的东西，所以快乐的你会吸引让你快乐的人和事，烦恼的你（　）吸引让你烦恼的人和事。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q066",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 66.",
+      "options": [
+        "特殊   循序渐进  思想  心灵",
+        "特定   兴致勃勃  思念  气魄",
+        "独特   喜闻乐见  思维  胸怀",
+        "神奇   一丝不苟  思考  视野"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 66.",
+      "presentation": {
+        "number": 66,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "所谓幽默，是智者在洞悉人情冷暖之后，传达出一种认识（　）、角度别致、形式上（　）的信息，从而引起众人会心一笑。可见，幽默是一种乐观的人生态度、机智的（　）方式、轻松的心态和宽容的（　）。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q067",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 67.",
+      "options": [
+        "情绪   理论  表情  抗议",
+        "神色   理由  节奏  对抗",
+        "气势   借口  口气  抵抗",
+        "语气   道理  声调  反抗"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 67.",
+      "presentation": {
+        "number": 67,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "争吵时，你最应该做的并不是用（　）或态度上的强硬来压倒对方，使争吵继续下去。你需要的是冷静和克制，冷静地把对方的话听完。即使（　）都在你这边，你也不要用比对方更高的（　）来征服对方，你越想征服对方，对方（　）越大。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q068",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 68.",
+      "options": [
+        "忧郁   自觉  慰问  雪上加霜",
+        "沮丧   自卑  安慰  锦上添花",
+        "寂寞   自私  辜负  知足常乐",
+        "惭愧   自满  嘱咐  家喻户晓"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 68.",
+      "presentation": {
+        "number": 68,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "我们要为受窘的人说一句解围的话，为（　）的人说一句鼓励的话，为疑惑的人说一句提醒的话，为（　）的人说一句增添信心的话，为痛苦失意的人说一句（　）同情的话，许多时候，雪中送炭比（　）好。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q069",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 69.",
+      "options": [
+        "美妙   统计  丧失  勇于",
+        "奇妙  计算  损失  鉴于",
+        "巧妙   较量   危害  擅长",
+        "微妙  计较   失去  善于"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 69.",
+      "presentation": {
+        "number": 69,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "礼仪是一种（　）的东西，它既是不可或缺的，又是不可过于（　）的，如果把礼仪看得高于一切，就会（　）人与人之间真诚的信任。因此在交际中要（　）把握分寸，使之既直爽又不失礼，这是最难又是最好的。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q070",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 70.",
+      "options": [
+        "发挥   奖赏  豪华  气氛   取消",
+        "放松   犒劳  华丽  脾气   消除",
+        "解放   奖励  繁华  胃口   消灭",
+        "释放   欣赏  完美  运气   消失"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 70.",
+      "presentation": {
+        "number": 70,
+        "part": "Reading · Part 2 · Fill in the blanks",
+        "body": [
+          {
+            "text": "甜食是治疗抑郁、（　）心情的灵丹妙药。大多数人在（　）自己的时候喜欢来一点儿甜的，忘记减肥、忘记塑身、忘记那些紧身的（　）衣服。一般来说，喜欢吃甜食的人，（　）都不坏，他们的坏心情可以用巧克力、蛋糕、布丁、奶酪等甜美的食物来（　）。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q071",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 71.",
+      "options": [
+        "再也不敢有丝毫马虎",
+        "在判断你的答案是否正确之前",
+        "谁更有可能把握机会呢",
+        "可他训练起来总是漫不经心",
+        "有人最终失去了全部"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 71.",
+      "presentation": {
+        "number": 71,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "如果给甲一个机会，给乙300 个机会，那么，（71）      ？如果要你选，我想，你一定会选乙，因为乙拥有比甲多得多的机会，所以乙也就更有可能把握机会了。（72）     ，我们先来读读下面的故事吧。有一位射击运动员，开始时，教练每天给他300发子弹进行训练，（73）     ，还没对准靶心就随意地发射，结果射击成绩一直得不到提高。后来，教练改变了训练方法，每天仅给他一发子弹，因为只有一发子弹可以发射，只有一次机会，所以他训练起来变得格外认真，（74）     。经过一段时间的训练后，他的射击成绩突飞猛进。“1”为什么大于“300”？就是因为“1”是“唯一”，失去了这“唯一”，就什么也没有了，所以人们对这个“1”就看得格外珍重。而如果换上“300”，失去了其中一个“1”，还有许多个“1”，所以人们对失去其中的一个又一个“1”，也就漠然视之，正因为这种漠然视之的态度，（75）      。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q072",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 72.",
+      "options": [
+        "再也不敢有丝毫马虎",
+        "在判断你的答案是否正确之前",
+        "谁更有可能把握机会呢",
+        "可他训练起来总是漫不经心",
+        "有人最终失去了全部"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 72.",
+      "presentation": {
+        "number": 72,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "如果给甲一个机会，给乙300 个机会，那么，（71）      ？如果要你选，我想，你一定会选乙，因为乙拥有比甲多得多的机会，所以乙也就更有可能把握机会了。（72）     ，我们先来读读下面的故事吧。有一位射击运动员，开始时，教练每天给他300发子弹进行训练，（73）     ，还没对准靶心就随意地发射，结果射击成绩一直得不到提高。后来，教练改变了训练方法，每天仅给他一发子弹，因为只有一发子弹可以发射，只有一次机会，所以他训练起来变得格外认真，（74）     。经过一段时间的训练后，他的射击成绩突飞猛进。“1”为什么大于“300”？就是因为“1”是“唯一”，失去了这“唯一”，就什么也没有了，所以人们对这个“1”就看得格外珍重。而如果换上“300”，失去了其中一个“1”，还有许多个“1”，所以人们对失去其中的一个又一个“1”，也就漠然视之，正因为这种漠然视之的态度，（75）      。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q073",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 73.",
+      "options": [
+        "再也不敢有丝毫马虎",
+        "在判断你的答案是否正确之前",
+        "谁更有可能把握机会呢",
+        "可他训练起来总是漫不经心",
+        "有人最终失去了全部"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 73.",
+      "presentation": {
+        "number": 73,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "如果给甲一个机会，给乙300 个机会，那么，（71）      ？如果要你选，我想，你一定会选乙，因为乙拥有比甲多得多的机会，所以乙也就更有可能把握机会了。（72）     ，我们先来读读下面的故事吧。有一位射击运动员，开始时，教练每天给他300发子弹进行训练，（73）     ，还没对准靶心就随意地发射，结果射击成绩一直得不到提高。后来，教练改变了训练方法，每天仅给他一发子弹，因为只有一发子弹可以发射，只有一次机会，所以他训练起来变得格外认真，（74）     。经过一段时间的训练后，他的射击成绩突飞猛进。“1”为什么大于“300”？就是因为“1”是“唯一”，失去了这“唯一”，就什么也没有了，所以人们对这个“1”就看得格外珍重。而如果换上“300”，失去了其中一个“1”，还有许多个“1”，所以人们对失去其中的一个又一个“1”，也就漠然视之，正因为这种漠然视之的态度，（75）      。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q074",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 74.",
+      "options": [
+        "再也不敢有丝毫马虎",
+        "在判断你的答案是否正确之前",
+        "谁更有可能把握机会呢",
+        "可他训练起来总是漫不经心",
+        "有人最终失去了全部"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 74.",
+      "presentation": {
+        "number": 74,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "如果给甲一个机会，给乙300 个机会，那么，（71）      ？如果要你选，我想，你一定会选乙，因为乙拥有比甲多得多的机会，所以乙也就更有可能把握机会了。（72）     ，我们先来读读下面的故事吧。有一位射击运动员，开始时，教练每天给他300发子弹进行训练，（73）     ，还没对准靶心就随意地发射，结果射击成绩一直得不到提高。后来，教练改变了训练方法，每天仅给他一发子弹，因为只有一发子弹可以发射，只有一次机会，所以他训练起来变得格外认真，（74）     。经过一段时间的训练后，他的射击成绩突飞猛进。“1”为什么大于“300”？就是因为“1”是“唯一”，失去了这“唯一”，就什么也没有了，所以人们对这个“1”就看得格外珍重。而如果换上“300”，失去了其中一个“1”，还有许多个“1”，所以人们对失去其中的一个又一个“1”，也就漠然视之，正因为这种漠然视之的态度，（75）      。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q075",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 75.",
+      "options": [
+        "再也不敢有丝毫马虎",
+        "在判断你的答案是否正确之前",
+        "谁更有可能把握机会呢",
+        "可他训练起来总是漫不经心",
+        "有人最终失去了全部"
+      ],
+      "correctAnswer": "E",
+      "explanation": "The source answer key gives E for question 75.",
+      "presentation": {
+        "number": 75,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "如果给甲一个机会，给乙300 个机会，那么，（71）      ？如果要你选，我想，你一定会选乙，因为乙拥有比甲多得多的机会，所以乙也就更有可能把握机会了。（72）     ，我们先来读读下面的故事吧。有一位射击运动员，开始时，教练每天给他300发子弹进行训练，（73）     ，还没对准靶心就随意地发射，结果射击成绩一直得不到提高。后来，教练改变了训练方法，每天仅给他一发子弹，因为只有一发子弹可以发射，只有一次机会，所以他训练起来变得格外认真，（74）     。经过一段时间的训练后，他的射击成绩突飞猛进。“1”为什么大于“300”？就是因为“1”是“唯一”，失去了这“唯一”，就什么也没有了，所以人们对这个“1”就看得格外珍重。而如果换上“300”，失去了其中一个“1”，还有许多个“1”，所以人们对失去其中的一个又一个“1”，也就漠然视之，正因为这种漠然视之的态度，（75）      。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q076",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 76.",
+      "options": [
+        "总之在沙漠动物群当中一切具有代表性的动物身上",
+        "而随着冬季的来临",
+        "在生存竞争中保存自己",
+        "银鼠如果不随着雪的融化而改变自己毛皮的颜色",
+        "它们的保护色是完全无色透明的"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 76.",
+      "presentation": {
+        "number": 76,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "有的动物外表颜色与周围环境相类似，这种颜色叫保护色。自然界有许多生物靠保护色避过敌人，（76）      。这种保护色的例子在动物界可以举出许多。沙漠里的动物，大都以微黄的“沙漠色”作为它们的特征，那里的狮子、鸟、蜥蜴、蜘蛛、蠕虫等等，（77）      ，都可以找到这种颜色。而北方雪地上的动物，北极熊也好，海燕也好，却都披上了一层白色，它们在雪的背景下简直看不出来。水生动物也是这样，银色的鱼鳞同样具有保护性，它既可以使鱼类不受水面上飞鸟的伤害，又可以使小型鱼类不受水下大型鱼类的袭击。至于水母和水里的其他透明动物，（78）      ，使敌人在无色透明的自然环境里看不见它们。许多动物都能按照周围条件的变化来改变保护色。（79）      ，那它的保护色就失去了作用。因此在春天，这种白色小动物会换上一身红褐色的新毛皮，使自己的颜色跟新从雪里裸露出来的土壤的颜色打成一片。（80）      ，它们又穿上了雪白的冬衣，重新变成白色。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q077",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 77.",
+      "options": [
+        "总之在沙漠动物群当中一切具有代表性的动物身上",
+        "而随着冬季的来临",
+        "在生存竞争中保存自己",
+        "银鼠如果不随着雪的融化而改变自己毛皮的颜色",
+        "它们的保护色是完全无色透明的"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 77.",
+      "presentation": {
+        "number": 77,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "有的动物外表颜色与周围环境相类似，这种颜色叫保护色。自然界有许多生物靠保护色避过敌人，（76）      。这种保护色的例子在动物界可以举出许多。沙漠里的动物，大都以微黄的“沙漠色”作为它们的特征，那里的狮子、鸟、蜥蜴、蜘蛛、蠕虫等等，（77）      ，都可以找到这种颜色。而北方雪地上的动物，北极熊也好，海燕也好，却都披上了一层白色，它们在雪的背景下简直看不出来。水生动物也是这样，银色的鱼鳞同样具有保护性，它既可以使鱼类不受水面上飞鸟的伤害，又可以使小型鱼类不受水下大型鱼类的袭击。至于水母和水里的其他透明动物，（78）      ，使敌人在无色透明的自然环境里看不见它们。许多动物都能按照周围条件的变化来改变保护色。（79）      ，那它的保护色就失去了作用。因此在春天，这种白色小动物会换上一身红褐色的新毛皮，使自己的颜色跟新从雪里裸露出来的土壤的颜色打成一片。（80）      ，它们又穿上了雪白的冬衣，重新变成白色。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q078",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 78.",
+      "options": [
+        "总之在沙漠动物群当中一切具有代表性的动物身上",
+        "而随着冬季的来临",
+        "在生存竞争中保存自己",
+        "银鼠如果不随着雪的融化而改变自己毛皮的颜色",
+        "它们的保护色是完全无色透明的"
+      ],
+      "correctAnswer": "E",
+      "explanation": "The source answer key gives E for question 78.",
+      "presentation": {
+        "number": 78,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "有的动物外表颜色与周围环境相类似，这种颜色叫保护色。自然界有许多生物靠保护色避过敌人，（76）      。这种保护色的例子在动物界可以举出许多。沙漠里的动物，大都以微黄的“沙漠色”作为它们的特征，那里的狮子、鸟、蜥蜴、蜘蛛、蠕虫等等，（77）      ，都可以找到这种颜色。而北方雪地上的动物，北极熊也好，海燕也好，却都披上了一层白色，它们在雪的背景下简直看不出来。水生动物也是这样，银色的鱼鳞同样具有保护性，它既可以使鱼类不受水面上飞鸟的伤害，又可以使小型鱼类不受水下大型鱼类的袭击。至于水母和水里的其他透明动物，（78）      ，使敌人在无色透明的自然环境里看不见它们。许多动物都能按照周围条件的变化来改变保护色。（79）      ，那它的保护色就失去了作用。因此在春天，这种白色小动物会换上一身红褐色的新毛皮，使自己的颜色跟新从雪里裸露出来的土壤的颜色打成一片。（80）      ，它们又穿上了雪白的冬衣，重新变成白色。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q079",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 79.",
+      "options": [
+        "总之在沙漠动物群当中一切具有代表性的动物身上",
+        "而随着冬季的来临",
+        "在生存竞争中保存自己",
+        "银鼠如果不随着雪的融化而改变自己毛皮的颜色",
+        "它们的保护色是完全无色透明的"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 79.",
+      "presentation": {
+        "number": 79,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "有的动物外表颜色与周围环境相类似，这种颜色叫保护色。自然界有许多生物靠保护色避过敌人，（76）      。这种保护色的例子在动物界可以举出许多。沙漠里的动物，大都以微黄的“沙漠色”作为它们的特征，那里的狮子、鸟、蜥蜴、蜘蛛、蠕虫等等，（77）      ，都可以找到这种颜色。而北方雪地上的动物，北极熊也好，海燕也好，却都披上了一层白色，它们在雪的背景下简直看不出来。水生动物也是这样，银色的鱼鳞同样具有保护性，它既可以使鱼类不受水面上飞鸟的伤害，又可以使小型鱼类不受水下大型鱼类的袭击。至于水母和水里的其他透明动物，（78）      ，使敌人在无色透明的自然环境里看不见它们。许多动物都能按照周围条件的变化来改变保护色。（79）      ，那它的保护色就失去了作用。因此在春天，这种白色小动物会换上一身红褐色的新毛皮，使自己的颜色跟新从雪里裸露出来的土壤的颜色打成一片。（80）      ，它们又穿上了雪白的冬衣，重新变成白色。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q080",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 80.",
+      "options": [
+        "总之在沙漠动物群当中一切具有代表性的动物身上",
+        "而随着冬季的来临",
+        "在生存竞争中保存自己",
+        "银鼠如果不随着雪的融化而改变自己毛皮的颜色",
+        "它们的保护色是完全无色透明的"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 80.",
+      "presentation": {
+        "number": 80,
+        "part": "Reading · Part 3 · Sentence completion",
+        "body": [
+          {
+            "text": "有的动物外表颜色与周围环境相类似，这种颜色叫保护色。自然界有许多生物靠保护色避过敌人，（76）      。这种保护色的例子在动物界可以举出许多。沙漠里的动物，大都以微黄的“沙漠色”作为它们的特征，那里的狮子、鸟、蜥蜴、蜘蛛、蠕虫等等，（77）      ，都可以找到这种颜色。而北方雪地上的动物，北极熊也好，海燕也好，却都披上了一层白色，它们在雪的背景下简直看不出来。水生动物也是这样，银色的鱼鳞同样具有保护性，它既可以使鱼类不受水面上飞鸟的伤害，又可以使小型鱼类不受水下大型鱼类的袭击。至于水母和水里的其他透明动物，（78）      ，使敌人在无色透明的自然环境里看不见它们。许多动物都能按照周围条件的变化来改变保护色。（79）      ，那它的保护色就失去了作用。因此在春天，这种白色小动物会换上一身红褐色的新毛皮，使自己的颜色跟新从雪里裸露出来的土壤的颜色打成一片。（80）      ，它们又穿上了雪白的冬衣，重新变成白色。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q081",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 81.",
+      "options": [
+        "大为赞叹",
+        "十分感动",
+        "不太满意",
+        "难以理解"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 81.",
+      "presentation": {
+        "number": 81,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "有一位成功的女教师讲了这样一个故事：10 多年以前，她的女儿正在上幼儿园。有一天，她看到了女儿的一幅绘画作品。当时，她一下子就愣住了。孩子总是充满了想象，孩子的世界也应该是一个充满了想象的世界。可是，在她女儿的一幅名为《陪妈妈逛街》的画中，既没有高楼大厦，也没有马路上的车辆，更没有各种各样的商品，有的只是数不清的大人们的腿。奇怪！她拿着女儿的画沉思了很久，终于解开了疑惑。原来，孩子只有几岁，身高只能达到大人的腰部，走在大街上，川流不息的人群将孩子遮掩着，孩子除了能看到大人们的腿，还能看到什么呢？女教师如梦初醒。是啊，孩子们上街看到的不是高楼大厦和来往的车辆，而是大人们的腿，这是由他们的身高决定的；学生对很多问题疑惑不解，这是由他们的年龄、智力和见识决定的；企业的员工看到的只是自己的工资待遇和发展前途，而不是公司的整体运行和未来发展，这是由他们所处的位置决定的„„并不是每个孩子都能用和大人一样的视角来看待社会；并不是每个学生都能有和老师一样的接受能力和认知能力；并不是每个员工都能和总裁一样站在公司的全局看待问题、分析问题和处理问题。女教师说，要正确看待别人的“高度”，不要指望别人和你的见识一样。教子、教学、管理一方、为人处世，其实就是这么简单。\n\n刚看到女儿的画时，女教师："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q082",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 82.",
+      "options": [
+        "忽然明白了",
+        "心中有很多疑惑",
+        "想出了一个好办法",
+        "意识到了自己的问题"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 82.",
+      "presentation": {
+        "number": 82,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "有一位成功的女教师讲了这样一个故事：10 多年以前，她的女儿正在上幼儿园。有一天，她看到了女儿的一幅绘画作品。当时，她一下子就愣住了。孩子总是充满了想象，孩子的世界也应该是一个充满了想象的世界。可是，在她女儿的一幅名为《陪妈妈逛街》的画中，既没有高楼大厦，也没有马路上的车辆，更没有各种各样的商品，有的只是数不清的大人们的腿。奇怪！她拿着女儿的画沉思了很久，终于解开了疑惑。原来，孩子只有几岁，身高只能达到大人的腰部，走在大街上，川流不息的人群将孩子遮掩着，孩子除了能看到大人们的腿，还能看到什么呢？女教师如梦初醒。是啊，孩子们上街看到的不是高楼大厦和来往的车辆，而是大人们的腿，这是由他们的身高决定的；学生对很多问题疑惑不解，这是由他们的年龄、智力和见识决定的；企业的员工看到的只是自己的工资待遇和发展前途，而不是公司的整体运行和未来发展，这是由他们所处的位置决定的„„并不是每个孩子都能用和大人一样的视角来看待社会；并不是每个学生都能有和老师一样的接受能力和认知能力；并不是每个员工都能和总裁一样站在公司的全局看待问题、分析问题和处理问题。女教师说，要正确看待别人的“高度”，不要指望别人和你的见识一样。教子、教学、管理一方、为人处世，其实就是这么简单。\n\n第3 段中“如梦初醒”的意思是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q083",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 83.",
+      "options": [
+        "女儿缺乏想象力",
+        "员工一般只关心工资待遇",
+        "社会没有关心孩子的成长",
+        "总裁应该多考虑员工的利益"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 83.",
+      "presentation": {
+        "number": 83,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "有一位成功的女教师讲了这样一个故事：10 多年以前，她的女儿正在上幼儿园。有一天，她看到了女儿的一幅绘画作品。当时，她一下子就愣住了。孩子总是充满了想象，孩子的世界也应该是一个充满了想象的世界。可是，在她女儿的一幅名为《陪妈妈逛街》的画中，既没有高楼大厦，也没有马路上的车辆，更没有各种各样的商品，有的只是数不清的大人们的腿。奇怪！她拿着女儿的画沉思了很久，终于解开了疑惑。原来，孩子只有几岁，身高只能达到大人的腰部，走在大街上，川流不息的人群将孩子遮掩着，孩子除了能看到大人们的腿，还能看到什么呢？女教师如梦初醒。是啊，孩子们上街看到的不是高楼大厦和来往的车辆，而是大人们的腿，这是由他们的身高决定的；学生对很多问题疑惑不解，这是由他们的年龄、智力和见识决定的；企业的员工看到的只是自己的工资待遇和发展前途，而不是公司的整体运行和未来发展，这是由他们所处的位置决定的„„并不是每个孩子都能用和大人一样的视角来看待社会；并不是每个学生都能有和老师一样的接受能力和认知能力；并不是每个员工都能和总裁一样站在公司的全局看待问题、分析问题和处理问题。女教师说，要正确看待别人的“高度”，不要指望别人和你的见识一样。教子、教学、管理一方、为人处世，其实就是这么简单。\n\n根据上文，女教师认为："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q084",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 84.",
+      "options": [
+        "如何培养孩子",
+        "女教师的成功之路",
+        "每个人都有自己的特长",
+        "每个人的“高度”是不一样的"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 84.",
+      "presentation": {
+        "number": 84,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "有一位成功的女教师讲了这样一个故事：10 多年以前，她的女儿正在上幼儿园。有一天，她看到了女儿的一幅绘画作品。当时，她一下子就愣住了。孩子总是充满了想象，孩子的世界也应该是一个充满了想象的世界。可是，在她女儿的一幅名为《陪妈妈逛街》的画中，既没有高楼大厦，也没有马路上的车辆，更没有各种各样的商品，有的只是数不清的大人们的腿。奇怪！她拿着女儿的画沉思了很久，终于解开了疑惑。原来，孩子只有几岁，身高只能达到大人的腰部，走在大街上，川流不息的人群将孩子遮掩着，孩子除了能看到大人们的腿，还能看到什么呢？女教师如梦初醒。是啊，孩子们上街看到的不是高楼大厦和来往的车辆，而是大人们的腿，这是由他们的身高决定的；学生对很多问题疑惑不解，这是由他们的年龄、智力和见识决定的；企业的员工看到的只是自己的工资待遇和发展前途，而不是公司的整体运行和未来发展，这是由他们所处的位置决定的„„并不是每个孩子都能用和大人一样的视角来看待社会；并不是每个学生都能有和老师一样的接受能力和认知能力；并不是每个员工都能和总裁一样站在公司的全局看待问题、分析问题和处理问题。女教师说，要正确看待别人的“高度”，不要指望别人和你的见识一样。教子、教学、管理一方、为人处世，其实就是这么简单。\n\n上文主要谈的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q085",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 85.",
+      "options": [
+        "早睡的重要性",
+        "什么是生长激素",
+        "怎样改善睡眠质量",
+        "儿童应该睡多长时间"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 85.",
+      "presentation": {
+        "number": 85,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "睡眠关系到儿童的健康，影响着他们身体的发育。对儿童至关重要的生长激素，就是在睡眠时分泌的。宝宝睡得够不够、好不好，直接关系到生长激素分泌的多少，进而影响着宝宝的发育。儿童身高与生长激素的分泌有重要关系。生长激素是一种蛋白质，能促进骨骼、肌肉、结缔组织和内脏的生长发育，分泌过少会造成身材矮小。生长激素在睡眠时分泌，深睡一小时后逐渐进入高峰，一般晚22 点至凌晨1 点为分泌的高峰期。如果睡得太晚，对于正在长身体的儿童来说，身高就会受到影响。因此，孩子睡觉最迟不能超过21 点。独睡可以培养儿童良好的睡眠习惯。如果睡在大人中间，睡眠的小环境中充满所有人呼出的气体，空气浑浊，儿童整夜处于缺氧状态，会出现睡眠不安、做恶梦，影响睡眠质量。可以将小床安置在大床的旁边，以随时照顾孩子。开始他可能不习惯单独睡，有时又爬到大人床上来，这时不要训斥他。如果他单独睡了，第二天要表扬或给予鼓励，增强他独睡的信心。应该让孩子觉得睡眠是件幸福的事。到了睡觉时间，父母抱他上床，带着愉快、轻松的感觉入眠。不要让孩子有被逼或催促上床睡觉的感觉，让他对睡眠有抵触情绪。睡觉前应该有一小段亲子时间作为睡前准备，例如放一段柔和的音乐，讲一个睡前故事，一起上床，父母帮孩子盖好被子，抱上心爱的玩具，说几句温柔的话，使孩子安心入睡。\n\n第2 段主要谈的是什么？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q086",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 86.",
+      "options": [
+        "孩子游戏的时间",
+        "孩子洗漱的时间",
+        "父母不在的时间",
+        "父母和孩子情感交流的时间"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 86.",
+      "presentation": {
+        "number": 86,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "睡眠关系到儿童的健康，影响着他们身体的发育。对儿童至关重要的生长激素，就是在睡眠时分泌的。宝宝睡得够不够、好不好，直接关系到生长激素分泌的多少，进而影响着宝宝的发育。儿童身高与生长激素的分泌有重要关系。生长激素是一种蛋白质，能促进骨骼、肌肉、结缔组织和内脏的生长发育，分泌过少会造成身材矮小。生长激素在睡眠时分泌，深睡一小时后逐渐进入高峰，一般晚22 点至凌晨1 点为分泌的高峰期。如果睡得太晚，对于正在长身体的儿童来说，身高就会受到影响。因此，孩子睡觉最迟不能超过21 点。独睡可以培养儿童良好的睡眠习惯。如果睡在大人中间，睡眠的小环境中充满所有人呼出的气体，空气浑浊，儿童整夜处于缺氧状态，会出现睡眠不安、做恶梦，影响睡眠质量。可以将小床安置在大床的旁边，以随时照顾孩子。开始他可能不习惯单独睡，有时又爬到大人床上来，这时不要训斥他。如果他单独睡了，第二天要表扬或给予鼓励，增强他独睡的信心。应该让孩子觉得睡眠是件幸福的事。到了睡觉时间，父母抱他上床，带着愉快、轻松的感觉入眠。不要让孩子有被逼或催促上床睡觉的感觉，让他对睡眠有抵触情绪。睡觉前应该有一小段亲子时间作为睡前准备，例如放一段柔和的音乐，讲一个睡前故事，一起上床，父母帮孩子盖好被子，抱上心爱的玩具，说几句温柔的话，使孩子安心入睡。\n\n第5 段中的“亲子时间”指的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q087",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 87.",
+      "options": [
+        "孩子对睡眠有抵触情绪",
+        "睡前可以放一会儿柔和的音乐",
+        "睡眠充足能增强孩子的好奇心",
+        "21 点是生长激素分泌的高峰期"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 87.",
+      "presentation": {
+        "number": 87,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "睡眠关系到儿童的健康，影响着他们身体的发育。对儿童至关重要的生长激素，就是在睡眠时分泌的。宝宝睡得够不够、好不好，直接关系到生长激素分泌的多少，进而影响着宝宝的发育。儿童身高与生长激素的分泌有重要关系。生长激素是一种蛋白质，能促进骨骼、肌肉、结缔组织和内脏的生长发育，分泌过少会造成身材矮小。生长激素在睡眠时分泌，深睡一小时后逐渐进入高峰，一般晚22 点至凌晨1 点为分泌的高峰期。如果睡得太晚，对于正在长身体的儿童来说，身高就会受到影响。因此，孩子睡觉最迟不能超过21 点。独睡可以培养儿童良好的睡眠习惯。如果睡在大人中间，睡眠的小环境中充满所有人呼出的气体，空气浑浊，儿童整夜处于缺氧状态，会出现睡眠不安、做恶梦，影响睡眠质量。可以将小床安置在大床的旁边，以随时照顾孩子。开始他可能不习惯单独睡，有时又爬到大人床上来，这时不要训斥他。如果他单独睡了，第二天要表扬或给予鼓励，增强他独睡的信心。应该让孩子觉得睡眠是件幸福的事。到了睡觉时间，父母抱他上床，带着愉快、轻松的感觉入眠。不要让孩子有被逼或催促上床睡觉的感觉，让他对睡眠有抵触情绪。睡觉前应该有一小段亲子时间作为睡前准备，例如放一段柔和的音乐，讲一个睡前故事，一起上床，父母帮孩子盖好被子，抱上心爱的玩具，说几句温柔的话，使孩子安心入睡。\n\n根据上文，下列哪项正确？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q088",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 88.",
+      "options": [
+        "独睡的好处",
+        "睡眠对儿童的影响",
+        "儿童的生长发育过程",
+        "父母对儿童成长的影响"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 88.",
+      "presentation": {
+        "number": 88,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "睡眠关系到儿童的健康，影响着他们身体的发育。对儿童至关重要的生长激素，就是在睡眠时分泌的。宝宝睡得够不够、好不好，直接关系到生长激素分泌的多少，进而影响着宝宝的发育。儿童身高与生长激素的分泌有重要关系。生长激素是一种蛋白质，能促进骨骼、肌肉、结缔组织和内脏的生长发育，分泌过少会造成身材矮小。生长激素在睡眠时分泌，深睡一小时后逐渐进入高峰，一般晚22 点至凌晨1 点为分泌的高峰期。如果睡得太晚，对于正在长身体的儿童来说，身高就会受到影响。因此，孩子睡觉最迟不能超过21 点。独睡可以培养儿童良好的睡眠习惯。如果睡在大人中间，睡眠的小环境中充满所有人呼出的气体，空气浑浊，儿童整夜处于缺氧状态，会出现睡眠不安、做恶梦，影响睡眠质量。可以将小床安置在大床的旁边，以随时照顾孩子。开始他可能不习惯单独睡，有时又爬到大人床上来，这时不要训斥他。如果他单独睡了，第二天要表扬或给予鼓励，增强他独睡的信心。应该让孩子觉得睡眠是件幸福的事。到了睡觉时间，父母抱他上床，带着愉快、轻松的感觉入眠。不要让孩子有被逼或催促上床睡觉的感觉，让他对睡眠有抵触情绪。睡觉前应该有一小段亲子时间作为睡前准备，例如放一段柔和的音乐，讲一个睡前故事，一起上床，父母帮孩子盖好被子，抱上心爱的玩具，说几句温柔的话，使孩子安心入睡。\n\n上文主要谈的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q089",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 89.",
+      "options": [
+        "谁是科学普及的对象",
+        "流行文化流行的规律",
+        "科普作品与科学著作的差别",
+        "怎样使科普作品更容易被接受"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 89.",
+      "presentation": {
+        "number": 89,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "科普与流行文化之间就真的那么水火不容吗？当然不是。科普作品与严格的科学研究著作之间的主要差别，在于前者的受众主要是科学界之外的公众，而后者则是科学领域中的专家。对于专家，当然不必更多地考虑通俗、普及和喜闻乐见的形式问题，但当面向公众时，这些问题却是不可回避的。当科普作品本身并不流行普及时，我们首先应该从自身找原因，而不只是一味地责备受众缺少什么科学素养和人文品位之类的东西。即使受众真是因为缺少这些东西而使得科普作品难以流行，那也只能说是科普作品的作者工作没有做到位，没有很好地履行其宣传普及的职责而已。流行文化之所以会变得流行，肯定有其道理，有其规律。其实，流行文化也并非只顾流行而不负载任何理念。相对来说，在人文社会科学领域中，情况要稍好一些，至少我们还可以看到像蔡志忠对古典人文作品的漫画演绎，看到对艰深的哲学的图说等。在科普工作以及在范围更广的教育领域中，我们经常听到的一种说法，就是寓教于乐。或许这也正是科普作品不能流行的重要原因之一。在这里，认为只有教以及相关的学习，才是最终的目的，而只将乐作为达到这一目的的一种手段，实际上，这样做恰恰是把目的和手段相混淆了。如果反过来，以一种新的方式来思考和工作，也许效果会大大不同。那些理想而有益的流行文化的特征，恰恰就是乐字当头，教也就在其中。对于科普，也是同样的道理。因此，我们既需要研究流行文化与科普工作的关系，也需要在实践中努力将科普作品做成流行文化的样式，并最终使科普也成为流行文化的一部分。\n\n第1 段中的“这些问题”指的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q090",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 90.",
+      "options": [
+        "科普作品难以流行",
+        "流行文化不负载任何理念",
+        "人文社科领域有成功的案例",
+        "科普作品作者的工作没做到位"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 90.",
+      "presentation": {
+        "number": 90,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "科普与流行文化之间就真的那么水火不容吗？当然不是。科普作品与严格的科学研究著作之间的主要差别，在于前者的受众主要是科学界之外的公众，而后者则是科学领域中的专家。对于专家，当然不必更多地考虑通俗、普及和喜闻乐见的形式问题，但当面向公众时，这些问题却是不可回避的。当科普作品本身并不流行普及时，我们首先应该从自身找原因，而不只是一味地责备受众缺少什么科学素养和人文品位之类的东西。即使受众真是因为缺少这些东西而使得科普作品难以流行，那也只能说是科普作品的作者工作没有做到位，没有很好地履行其宣传普及的职责而已。流行文化之所以会变得流行，肯定有其道理，有其规律。其实，流行文化也并非只顾流行而不负载任何理念。相对来说，在人文社会科学领域中，情况要稍好一些，至少我们还可以看到像蔡志忠对古典人文作品的漫画演绎，看到对艰深的哲学的图说等。在科普工作以及在范围更广的教育领域中，我们经常听到的一种说法，就是寓教于乐。或许这也正是科普作品不能流行的重要原因之一。在这里，认为只有教以及相关的学习，才是最终的目的，而只将乐作为达到这一目的的一种手段，实际上，这样做恰恰是把目的和手段相混淆了。如果反过来，以一种新的方式来思考和工作，也许效果会大大不同。那些理想而有益的流行文化的特征，恰恰就是乐字当头，教也就在其中。对于科普，也是同样的道理。因此，我们既需要研究流行文化与科普工作的关系，也需要在实践中努力将科普作品做成流行文化的样式，并最终使科普也成为流行文化的一部分。\n\n作者举蔡志忠的例子主要是为了说明："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q091",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 91.",
+      "options": [
+        "将乐作为目的",
+        "远离流行文化",
+        "坚持“寓教于乐”",
+        "提高受众的科学素养"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 91.",
+      "presentation": {
+        "number": 91,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "科普与流行文化之间就真的那么水火不容吗？当然不是。科普作品与严格的科学研究著作之间的主要差别，在于前者的受众主要是科学界之外的公众，而后者则是科学领域中的专家。对于专家，当然不必更多地考虑通俗、普及和喜闻乐见的形式问题，但当面向公众时，这些问题却是不可回避的。当科普作品本身并不流行普及时，我们首先应该从自身找原因，而不只是一味地责备受众缺少什么科学素养和人文品位之类的东西。即使受众真是因为缺少这些东西而使得科普作品难以流行，那也只能说是科普作品的作者工作没有做到位，没有很好地履行其宣传普及的职责而已。流行文化之所以会变得流行，肯定有其道理，有其规律。其实，流行文化也并非只顾流行而不负载任何理念。相对来说，在人文社会科学领域中，情况要稍好一些，至少我们还可以看到像蔡志忠对古典人文作品的漫画演绎，看到对艰深的哲学的图说等。在科普工作以及在范围更广的教育领域中，我们经常听到的一种说法，就是寓教于乐。或许这也正是科普作品不能流行的重要原因之一。在这里，认为只有教以及相关的学习，才是最终的目的，而只将乐作为达到这一目的的一种手段，实际上，这样做恰恰是把目的和手段相混淆了。如果反过来，以一种新的方式来思考和工作，也许效果会大大不同。那些理想而有益的流行文化的特征，恰恰就是乐字当头，教也就在其中。对于科普，也是同样的道理。因此，我们既需要研究流行文化与科普工作的关系，也需要在实践中努力将科普作品做成流行文化的样式，并最终使科普也成为流行文化的一部分。\n\n关于科普工作，作者的建议是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q092",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 92.",
+      "options": [
+        "科普为谁服务",
+        "让科普也流行起来",
+        "流行文化的发展之路",
+        "流行文化中的科普元素"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 92.",
+      "presentation": {
+        "number": 92,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "科普与流行文化之间就真的那么水火不容吗？当然不是。科普作品与严格的科学研究著作之间的主要差别，在于前者的受众主要是科学界之外的公众，而后者则是科学领域中的专家。对于专家，当然不必更多地考虑通俗、普及和喜闻乐见的形式问题，但当面向公众时，这些问题却是不可回避的。当科普作品本身并不流行普及时，我们首先应该从自身找原因，而不只是一味地责备受众缺少什么科学素养和人文品位之类的东西。即使受众真是因为缺少这些东西而使得科普作品难以流行，那也只能说是科普作品的作者工作没有做到位，没有很好地履行其宣传普及的职责而已。流行文化之所以会变得流行，肯定有其道理，有其规律。其实，流行文化也并非只顾流行而不负载任何理念。相对来说，在人文社会科学领域中，情况要稍好一些，至少我们还可以看到像蔡志忠对古典人文作品的漫画演绎，看到对艰深的哲学的图说等。在科普工作以及在范围更广的教育领域中，我们经常听到的一种说法，就是寓教于乐。或许这也正是科普作品不能流行的重要原因之一。在这里，认为只有教以及相关的学习，才是最终的目的，而只将乐作为达到这一目的的一种手段，实际上，这样做恰恰是把目的和手段相混淆了。如果反过来，以一种新的方式来思考和工作，也许效果会大大不同。那些理想而有益的流行文化的特征，恰恰就是乐字当头，教也就在其中。对于科普，也是同样的道理。因此，我们既需要研究流行文化与科普工作的关系，也需要在实践中努力将科普作品做成流行文化的样式，并最终使科普也成为流行文化的一部分。\n\n最适合做上文标题的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q093",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 93.",
+      "options": [
+        "想向虞国借路",
+        "想与虞公交朋友",
+        "为了向虞公表示感谢",
+        "想联合虞国攻打虢国"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 93.",
+      "presentation": {
+        "number": 93,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "春秋时候，晋献公想要扩充自己的实力和地盘，就找借口说邻近的虢国经常侵犯晋国的边境，要派兵灭了虢国。可是在晋国和虢国之间隔着一个虞国，讨伐虢国必须经过虞地。“怎样才能顺利通过虞国呢？”晋献公问手下的大臣。大夫荀息说：“虞国国君是个目光短浅、贪图小利的人，只要我们送他价值连城的美玉和宝马，他不会不答应借道的。”晋献公一听有点儿舍不得，荀息看出了晋献公的心思，就说：“虞虢两国是唇齿相依的近邻，虢国灭了，虞国也不能独存，您的美玉、宝马不过是暂时存放在虞公那里罢了。”晋献公采纳了荀息的计策。虞国国君见到这两件珍贵的礼物，顿时心花怒放，听到荀息说要借道虞国之事时，就满口答应下来。虞国大夫宫之奇听说后，立即阻止道：“不行，不行，虞国和虢国是唇齿相依的近邻，我们两个小国相互依存，有事可以彼此帮助，一旦虢国灭了，我们虞国也就难保了。俗话说：‘唇亡齿寒’，没有嘴唇，牙齿也保不住啊！借道给晋国万万使不得。”虞公说：“人家晋国是大国，现在特意送来美玉、宝马和咱们交朋友，难道咱们借条道路让他们走走都不行吗？”宫之奇连声叹气，知道虞国离灭亡的日子不远了，于是就带着一家老小离开了虞国。果然，晋国军队借道虞国，消灭了虢国，随后又把亲自迎接晋军的虞公抓住，灭了虞国。这个故事出自《左传•僖公五年》。成语“唇亡齿寒”，比喻双方关系密切，相互依存。\n\n晋献公为什么要送虞公礼物？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q094",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 94.",
+      "options": [
+        "虞公",
+        "荀息",
+        "宫之奇",
+        "虢国国君"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 94.",
+      "presentation": {
+        "number": 94,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "春秋时候，晋献公想要扩充自己的实力和地盘，就找借口说邻近的虢国经常侵犯晋国的边境，要派兵灭了虢国。可是在晋国和虢国之间隔着一个虞国，讨伐虢国必须经过虞地。“怎样才能顺利通过虞国呢？”晋献公问手下的大臣。大夫荀息说：“虞国国君是个目光短浅、贪图小利的人，只要我们送他价值连城的美玉和宝马，他不会不答应借道的。”晋献公一听有点儿舍不得，荀息看出了晋献公的心思，就说：“虞虢两国是唇齿相依的近邻，虢国灭了，虞国也不能独存，您的美玉、宝马不过是暂时存放在虞公那里罢了。”晋献公采纳了荀息的计策。虞国国君见到这两件珍贵的礼物，顿时心花怒放，听到荀息说要借道虞国之事时，就满口答应下来。虞国大夫宫之奇听说后，立即阻止道：“不行，不行，虞国和虢国是唇齿相依的近邻，我们两个小国相互依存，有事可以彼此帮助，一旦虢国灭了，我们虞国也就难保了。俗话说：‘唇亡齿寒’，没有嘴唇，牙齿也保不住啊！借道给晋国万万使不得。”虞公说：“人家晋国是大国，现在特意送来美玉、宝马和咱们交朋友，难道咱们借条道路让他们走走都不行吗？”宫之奇连声叹气，知道虞国离灭亡的日子不远了，于是就带着一家老小离开了虞国。果然，晋国军队借道虞国，消灭了虢国，随后又把亲自迎接晋军的虞公抓住，灭了虞国。这个故事出自《左传•僖公五年》。成语“唇亡齿寒”，比喻双方关系密切，相互依存。\n\n谁识破了晋国的阴谋？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q095",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 95.",
+      "options": [
+        "愚蠢",
+        "豪爽",
+        "有远见",
+        "不守信用"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 95.",
+      "presentation": {
+        "number": 95,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "春秋时候，晋献公想要扩充自己的实力和地盘，就找借口说邻近的虢国经常侵犯晋国的边境，要派兵灭了虢国。可是在晋国和虢国之间隔着一个虞国，讨伐虢国必须经过虞地。“怎样才能顺利通过虞国呢？”晋献公问手下的大臣。大夫荀息说：“虞国国君是个目光短浅、贪图小利的人，只要我们送他价值连城的美玉和宝马，他不会不答应借道的。”晋献公一听有点儿舍不得，荀息看出了晋献公的心思，就说：“虞虢两国是唇齿相依的近邻，虢国灭了，虞国也不能独存，您的美玉、宝马不过是暂时存放在虞公那里罢了。”晋献公采纳了荀息的计策。虞国国君见到这两件珍贵的礼物，顿时心花怒放，听到荀息说要借道虞国之事时，就满口答应下来。虞国大夫宫之奇听说后，立即阻止道：“不行，不行，虞国和虢国是唇齿相依的近邻，我们两个小国相互依存，有事可以彼此帮助，一旦虢国灭了，我们虞国也就难保了。俗话说：‘唇亡齿寒’，没有嘴唇，牙齿也保不住啊！借道给晋国万万使不得。”虞公说：“人家晋国是大国，现在特意送来美玉、宝马和咱们交朋友，难道咱们借条道路让他们走走都不行吗？”宫之奇连声叹气，知道虞国离灭亡的日子不远了，于是就带着一家老小离开了虞国。果然，晋国军队借道虞国，消灭了虢国，随后又把亲自迎接晋军的虞公抓住，灭了虞国。这个故事出自《左传•僖公五年》。成语“唇亡齿寒”，比喻双方关系密切，相互依存。\n\n根据上文，可以知道虞公是个什么样的人？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q096",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 96.",
+      "options": [
+        "虞国灭了晋国",
+        "虢国灭了晋国",
+        "晋国灭了虞、虢两国",
+        "虞、虢两国灭了晋国"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 96.",
+      "presentation": {
+        "number": 96,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "春秋时候，晋献公想要扩充自己的实力和地盘，就找借口说邻近的虢国经常侵犯晋国的边境，要派兵灭了虢国。可是在晋国和虢国之间隔着一个虞国，讨伐虢国必须经过虞地。“怎样才能顺利通过虞国呢？”晋献公问手下的大臣。大夫荀息说：“虞国国君是个目光短浅、贪图小利的人，只要我们送他价值连城的美玉和宝马，他不会不答应借道的。”晋献公一听有点儿舍不得，荀息看出了晋献公的心思，就说：“虞虢两国是唇齿相依的近邻，虢国灭了，虞国也不能独存，您的美玉、宝马不过是暂时存放在虞公那里罢了。”晋献公采纳了荀息的计策。虞国国君见到这两件珍贵的礼物，顿时心花怒放，听到荀息说要借道虞国之事时，就满口答应下来。虞国大夫宫之奇听说后，立即阻止道：“不行，不行，虞国和虢国是唇齿相依的近邻，我们两个小国相互依存，有事可以彼此帮助，一旦虢国灭了，我们虞国也就难保了。俗话说：‘唇亡齿寒’，没有嘴唇，牙齿也保不住啊！借道给晋国万万使不得。”虞公说：“人家晋国是大国，现在特意送来美玉、宝马和咱们交朋友，难道咱们借条道路让他们走走都不行吗？”宫之奇连声叹气，知道虞国离灭亡的日子不远了，于是就带着一家老小离开了虞国。果然，晋国军队借道虞国，消灭了虢国，随后又把亲自迎接晋军的虞公抓住，灭了虞国。这个故事出自《左传•僖公五年》。成语“唇亡齿寒”，比喻双方关系密切，相互依存。\n\n根据上文，可以知道："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q097",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 97.",
+      "options": [
+        "消遣性较强",
+        "拍摄周期较长",
+        "有80 多年的历史",
+        "是从好莱坞引进中国的"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 97.",
+      "presentation": {
+        "number": 97,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "“贺岁片”这一说法是由素有“东方好莱坞”之称的香港传入内地的。所谓贺岁片，是指在元旦、春节期间上映的电影。寻求欢乐和放松，是观众在逢年过节尤其是春节期间普遍的心理需求，这就决定了贺岁片的风格：轻松，幽默，具有强烈的观赏性和娱乐性，因此其题材多与百姓节日期间喜庆、祝福的生活与习俗相关，形式多是娱乐性、消遣性较强的喜剧片和动作片。贺岁片最早起源并流行于香港。从上世纪80 年代开始，每到岁末，香港演艺圈内的一些明星都会自发地凑到一起，不计片酬地拍几部热热闹闹、喜气洋洋的影片献给观众。这些影片大多以“恭喜发财”“家有喜事”“福禄寿喜”等象征吉祥如意的词来命名，内容上也基本满足以下两点：首先是喜剧，其次有一个相对圆满的大团圆结局。1995 年成龙主演的《红番区》是第一部以“贺岁片”的名义引进内地的影片，当年的全国票房收入排名第二。1997 年著名导演冯小刚拍出了中国内地第一部贺岁片《甲方乙方》，开启了中国内地的贺岁片市场。该片获得当年“百花奖”最佳男、女主角和最佳故事片3 项大奖。《甲方乙方》在票房上的成功引出此后几年的贺岁片大战：投拍的贺岁电影一年多过一年，越来越多的知名导演加入执导贺岁片的行列。其中影响最大、票房最高的要属1999年北京紫禁城影业公司特邀冯小刚赴美拍摄的《不见不散》。随着时间的推移，贺岁片已经慢慢淡化了其“贺岁”的成分，而更像一个电影营销概念，各种类型、各种风格的电影都愿意选择在过年期间上映，尤其是那些大手笔投资、具有超强明星阵容的电影。如今，贺岁档似乎已成为中国电影市场中最成熟、最具含金量的电影播出档期。业内人士表示，贺岁片的形成是中国电影史上的一次“里程碑”，不仅培养了观众在岁末进行文化消费的习惯，还推动了其他档期的形成，树立了中国电影人档期运作的意识和理念。\n\n关于贺岁片，下列哪项正确？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q098",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 98.",
+      "options": [
+        "影响最大",
+        "耗资巨大",
+        "是与美国公司合拍的",
+        "是中国内地第一部贺岁片"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 98.",
+      "presentation": {
+        "number": 98,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "“贺岁片”这一说法是由素有“东方好莱坞”之称的香港传入内地的。所谓贺岁片，是指在元旦、春节期间上映的电影。寻求欢乐和放松，是观众在逢年过节尤其是春节期间普遍的心理需求，这就决定了贺岁片的风格：轻松，幽默，具有强烈的观赏性和娱乐性，因此其题材多与百姓节日期间喜庆、祝福的生活与习俗相关，形式多是娱乐性、消遣性较强的喜剧片和动作片。贺岁片最早起源并流行于香港。从上世纪80 年代开始，每到岁末，香港演艺圈内的一些明星都会自发地凑到一起，不计片酬地拍几部热热闹闹、喜气洋洋的影片献给观众。这些影片大多以“恭喜发财”“家有喜事”“福禄寿喜”等象征吉祥如意的词来命名，内容上也基本满足以下两点：首先是喜剧，其次有一个相对圆满的大团圆结局。1995 年成龙主演的《红番区》是第一部以“贺岁片”的名义引进内地的影片，当年的全国票房收入排名第二。1997 年著名导演冯小刚拍出了中国内地第一部贺岁片《甲方乙方》，开启了中国内地的贺岁片市场。该片获得当年“百花奖”最佳男、女主角和最佳故事片3 项大奖。《甲方乙方》在票房上的成功引出此后几年的贺岁片大战：投拍的贺岁电影一年多过一年，越来越多的知名导演加入执导贺岁片的行列。其中影响最大、票房最高的要属1999年北京紫禁城影业公司特邀冯小刚赴美拍摄的《不见不散》。随着时间的推移，贺岁片已经慢慢淡化了其“贺岁”的成分，而更像一个电影营销概念，各种类型、各种风格的电影都愿意选择在过年期间上映，尤其是那些大手笔投资、具有超强明星阵容的电影。如今，贺岁档似乎已成为中国电影市场中最成熟、最具含金量的电影播出档期。业内人士表示，贺岁片的形成是中国电影史上的一次“里程碑”，不仅培养了观众在岁末进行文化消费的习惯，还推动了其他档期的形成，树立了中国电影人档期运作的意识和理念。\n\n关于《不见不散》，下列哪项正确？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q099",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 99.",
+      "options": [
+        "贺岁片已不具有喜剧成分",
+        "参演贺岁片的明星在减少",
+        "贺岁片不一定在贺岁档上映",
+        "中国的档期意识始于贺岁片"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 99.",
+      "presentation": {
+        "number": 99,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "“贺岁片”这一说法是由素有“东方好莱坞”之称的香港传入内地的。所谓贺岁片，是指在元旦、春节期间上映的电影。寻求欢乐和放松，是观众在逢年过节尤其是春节期间普遍的心理需求，这就决定了贺岁片的风格：轻松，幽默，具有强烈的观赏性和娱乐性，因此其题材多与百姓节日期间喜庆、祝福的生活与习俗相关，形式多是娱乐性、消遣性较强的喜剧片和动作片。贺岁片最早起源并流行于香港。从上世纪80 年代开始，每到岁末，香港演艺圈内的一些明星都会自发地凑到一起，不计片酬地拍几部热热闹闹、喜气洋洋的影片献给观众。这些影片大多以“恭喜发财”“家有喜事”“福禄寿喜”等象征吉祥如意的词来命名，内容上也基本满足以下两点：首先是喜剧，其次有一个相对圆满的大团圆结局。1995 年成龙主演的《红番区》是第一部以“贺岁片”的名义引进内地的影片，当年的全国票房收入排名第二。1997 年著名导演冯小刚拍出了中国内地第一部贺岁片《甲方乙方》，开启了中国内地的贺岁片市场。该片获得当年“百花奖”最佳男、女主角和最佳故事片3 项大奖。《甲方乙方》在票房上的成功引出此后几年的贺岁片大战：投拍的贺岁电影一年多过一年，越来越多的知名导演加入执导贺岁片的行列。其中影响最大、票房最高的要属1999年北京紫禁城影业公司特邀冯小刚赴美拍摄的《不见不散》。随着时间的推移，贺岁片已经慢慢淡化了其“贺岁”的成分，而更像一个电影营销概念，各种类型、各种风格的电影都愿意选择在过年期间上映，尤其是那些大手笔投资、具有超强明星阵容的电影。如今，贺岁档似乎已成为中国电影市场中最成熟、最具含金量的电影播出档期。业内人士表示，贺岁片的形成是中国电影史上的一次“里程碑”，不仅培养了观众在岁末进行文化消费的习惯，还推动了其他档期的形成，树立了中国电影人档期运作的意识和理念。\n\n根据第3 段，下列哪项正确？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h61006-q100",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 100.",
+      "options": [
+        "贺岁片的特点",
+        "贺岁片的发展过程",
+        "对贺岁片未来的展望",
+        "贺岁片为什么为中国所独有"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 100.",
+      "presentation": {
+        "number": 100,
+        "part": "Reading · Part 4 · Passage comprehension",
+        "body": [
+          {
+            "text": "“贺岁片”这一说法是由素有“东方好莱坞”之称的香港传入内地的。所谓贺岁片，是指在元旦、春节期间上映的电影。寻求欢乐和放松，是观众在逢年过节尤其是春节期间普遍的心理需求，这就决定了贺岁片的风格：轻松，幽默，具有强烈的观赏性和娱乐性，因此其题材多与百姓节日期间喜庆、祝福的生活与习俗相关，形式多是娱乐性、消遣性较强的喜剧片和动作片。贺岁片最早起源并流行于香港。从上世纪80 年代开始，每到岁末，香港演艺圈内的一些明星都会自发地凑到一起，不计片酬地拍几部热热闹闹、喜气洋洋的影片献给观众。这些影片大多以“恭喜发财”“家有喜事”“福禄寿喜”等象征吉祥如意的词来命名，内容上也基本满足以下两点：首先是喜剧，其次有一个相对圆满的大团圆结局。1995 年成龙主演的《红番区》是第一部以“贺岁片”的名义引进内地的影片，当年的全国票房收入排名第二。1997 年著名导演冯小刚拍出了中国内地第一部贺岁片《甲方乙方》，开启了中国内地的贺岁片市场。该片获得当年“百花奖”最佳男、女主角和最佳故事片3 项大奖。《甲方乙方》在票房上的成功引出此后几年的贺岁片大战：投拍的贺岁电影一年多过一年，越来越多的知名导演加入执导贺岁片的行列。其中影响最大、票房最高的要属1999年北京紫禁城影业公司特邀冯小刚赴美拍摄的《不见不散》。随着时间的推移，贺岁片已经慢慢淡化了其“贺岁”的成分，而更像一个电影营销概念，各种类型、各种风格的电影都愿意选择在过年期间上映，尤其是那些大手笔投资、具有超强明星阵容的电影。如今，贺岁档似乎已成为中国电影市场中最成熟、最具含金量的电影播出档期。业内人士表示，贺岁片的形成是中国电影史上的一次“里程碑”，不仅培养了观众在岁末进行文化消费的习惯，还推动了其他档期的形成，树立了中国电影人档期运作的意识和理念。\n\n上文主要谈的是："
+          }
+        ]
+      }
+    }
+  ]
+}

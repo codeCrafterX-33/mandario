@@ -1,0 +1,1771 @@
+{
+  "code": "H50000",
+  "slug": "hsk-5-h50000",
+  "title": "HSK 5 · H50000 Listening and Reading Practice",
+  "level": 5,
+  "questionCount": 90,
+  "paperConfig": {
+    "code": "H50000",
+    "audioUrl": "/api/exam-media/hsk-5-h50000/listening.mp3",
+    "listeningSeconds": 1786,
+    "transferSeconds": 300,
+    "readingSeconds": 2700
+  },
+  "questions": [
+    {
+      "id": "h50000-q001",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "9 点太早了",
+        "他不会迟到",
+        "可能不参加",
+        "应该早点儿来"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 1.",
+      "presentation": {
+        "number": 1,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q002",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "吃惊",
+        "遗憾",
+        "兴奋",
+        "难过"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 2.",
+      "presentation": {
+        "number": 2,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q003",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "不成功",
+        "对方很满意",
+        "价格已经谈好",
+        "需要降低价格"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 3.",
+      "presentation": {
+        "number": 3,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q004",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "下个星期",
+        "月底",
+        "下个月",
+        "明年"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 4.",
+      "presentation": {
+        "number": 4,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q005",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "怕冷",
+        "没吃饭",
+        "不想出去",
+        "要去散步"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 5.",
+      "presentation": {
+        "number": 5,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q006",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "去送她妈妈",
+        "继续找项链",
+        "送妈妈项链",
+        "出去买项链"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 6.",
+      "presentation": {
+        "number": 6,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q007",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "很有收获",
+        "来的专家很少",
+        "希望能去听讲座",
+        "希望能学到一些东西"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 7.",
+      "presentation": {
+        "number": 7,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q008",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "开车很熟练了",
+        "买了一辆新车",
+        "想多练习倒车",
+        "还没拿到驾照"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 8.",
+      "presentation": {
+        "number": 8,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q009",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "睡眠不好",
+        "身体很好",
+        "是位大夫",
+        "不相信中医"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 9.",
+      "presentation": {
+        "number": 9,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q010",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "我",
+        "领导",
+        "小张",
+        "小张和我"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 10.",
+      "presentation": {
+        "number": 10,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q011",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "他们在找人",
+        "他们来晚了",
+        "男的记错时间了",
+        "看比赛的人很多"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 11.",
+      "presentation": {
+        "number": 11,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q012",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "亲戚",
+        "邻居",
+        "朋友",
+        "同事"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 12.",
+      "presentation": {
+        "number": 12,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q013",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "9 月30 号",
+        "10 月1 号",
+        "10 月2 号",
+        "10 月3 号"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 13.",
+      "presentation": {
+        "number": 13,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q014",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "车站",
+        "学校",
+        "医院",
+        "机场"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 14.",
+      "presentation": {
+        "number": 14,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q015",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "缺水",
+        "缺阳光",
+        "阳光太多",
+        "没人照顾"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 15.",
+      "presentation": {
+        "number": 15,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q016",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "结账",
+        "见律师",
+        "谈合同",
+        "打电话"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 16.",
+      "presentation": {
+        "number": 16,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q017",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "没人解决问题",
+        "没什么大问题",
+        "问题很难解决",
+        "希望得到帮助"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 17.",
+      "presentation": {
+        "number": 17,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q018",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "不饿",
+        "不想换地方",
+        "对海鲜过敏",
+        "在讽刺男的"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 18.",
+      "presentation": {
+        "number": 18,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q019",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "记者",
+        "教练",
+        "学生",
+        "画家"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 19.",
+      "presentation": {
+        "number": 19,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q020",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "早上",
+        "中午",
+        "下午",
+        "晚上"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 20.",
+      "presentation": {
+        "number": 20,
+        "part": "Listening · Part 1 · Short conversations"
+      }
+    },
+    {
+      "id": "h50000-q021",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "他们在饭店",
+        "现在是下午",
+        "他们在开会",
+        "男的想买桌子"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 21.",
+      "presentation": {
+        "number": 21,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q022",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "步行",
+        "开车",
+        "坐地铁",
+        "坐公共汽车"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 22.",
+      "presentation": {
+        "number": 22,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q023",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "下班晚了",
+        "在帮男的装修",
+        "自己设计了装修方案",
+        "不满意现在的装修效果"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 23.",
+      "presentation": {
+        "number": 23,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q024",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "很后悔",
+        "脖子不舒服",
+        "开始锻炼身体了",
+        "觉得自己变老了"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 24.",
+      "presentation": {
+        "number": 24,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q025",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "去旅游",
+        "获得国际大奖",
+        "成为专业摄影师",
+        "把五大名山都拍下来"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 25.",
+      "presentation": {
+        "number": 25,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q026",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "美术编辑",
+        "项目管理",
+        "产品推广",
+        "市场销售"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 26.",
+      "presentation": {
+        "number": 26,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q027",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "年纪不大",
+        "不会下象棋",
+        "他父亲爱下象棋",
+        "60 岁开始下象棋"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 27.",
+      "presentation": {
+        "number": 27,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q028",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "海边",
+        "沙漠",
+        "雪山",
+        "动物园"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 28.",
+      "presentation": {
+        "number": 28,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q029",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "去接她",
+        "收衣服",
+        "打车回家",
+        "打扫阳台"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 29.",
+      "presentation": {
+        "number": 29,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q030",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "电脑坏了",
+        "麦克风坏了",
+        "麦克风没打开",
+        "软件不能下载了"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 30.",
+      "presentation": {
+        "number": 30,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q031",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "考试",
+        "写作业",
+        "踢足球",
+        "看球赛"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 31.",
+      "presentation": {
+        "number": 31,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q032",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "妈妈同意了",
+        "儿子考得不好",
+        "儿子没看球赛",
+        "妈妈想看电视"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 32.",
+      "presentation": {
+        "number": 32,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q033",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "法院",
+        "海关",
+        "公司",
+        "商店"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 33.",
+      "presentation": {
+        "number": 33,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q034",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "换个工作",
+        "继续合作",
+        "身体健康",
+        "提高质量"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 34.",
+      "presentation": {
+        "number": 34,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q035",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "让他补票",
+        "帮他找车票",
+        "表示没关系",
+        "让他一定找到"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 35.",
+      "presentation": {
+        "number": 35,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q036",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "车票很贵",
+        "不想麻烦别人",
+        "他知道车票在哪儿",
+        "想知道自己要去哪儿"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 36.",
+      "presentation": {
+        "number": 36,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q037",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "香港",
+        "上海",
+        "广州",
+        "北京"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 37.",
+      "presentation": {
+        "number": 37,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q038",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "飞机正在降落",
+        "飞机已经降落",
+        "飞机还没起飞",
+        "飞机已经起飞了"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 38.",
+      "presentation": {
+        "number": 38,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q039",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "他有很多马",
+        "他知道马会回来",
+        "儿子会把马找回来",
+        "他认为马丢了不一定是坏事"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 39.",
+      "presentation": {
+        "number": 39,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q040",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "受伤了",
+        "独自回来了",
+        "跑到国外去了",
+        "带着另一匹马回来了"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 40.",
+      "presentation": {
+        "number": 40,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q041",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "摔断了腿",
+        "不会骑马",
+        "还没有成年",
+        "要照顾老人"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 41.",
+      "presentation": {
+        "number": 41,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q042",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "充满智慧",
+        "十分天真",
+        "有点糊涂",
+        "热爱和平"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 42.",
+      "presentation": {
+        "number": 42,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q043",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "4 万",
+        "8 万",
+        "10 万",
+        "12 万"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 43.",
+      "presentation": {
+        "number": 43,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q044",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "比赛减少了",
+        "观众更少了",
+        "球场内不安全",
+        "可能导致交通事故"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 44.",
+      "presentation": {
+        "number": 44,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q045",
+      "section": "LISTENING",
+      "questionText": "Listen and choose the correct answer.",
+      "options": [
+        "加宽道路",
+        "修一条新路",
+        "增加一些演出",
+        "减少比赛次数"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 45.",
+      "presentation": {
+        "number": 45,
+        "part": "Listening · Part 2 · Conversations and passages"
+      }
+    },
+    {
+      "id": "h50000-q046",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 46.",
+      "options": [
+        "浪费",
+        "伤心",
+        "可惜",
+        "痛苦"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 46.",
+      "presentation": {
+        "number": 46,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "在高速行驶的火车上，有一位老人不小心把刚买的新鞋从窗口掉下去一只，周围的人都觉得很 46 。没想到老人把另一只鞋也从窗口扔了出去。他的行为让周围的人感到很吃惊。这时候，老人笑着 47 说：“剩下的那只鞋无论多么好，多么贵，多么适合我穿，可对我来说已经没有一点儿用处了。我把它扔了出去，就有人可能 48 到一双鞋子，说不定他还可以穿呢。”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q047",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 47.",
+      "options": [
+        "解释",
+        "理解",
+        "建议",
+        "思考"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 47.",
+      "presentation": {
+        "number": 47,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "在高速行驶的火车上，有一位老人不小心把刚买的新鞋从窗口掉下去一只，周围的人都觉得很 46 。没想到老人把另一只鞋也从窗口扔了出去。他的行为让周围的人感到很吃惊。这时候，老人笑着 47 说：“剩下的那只鞋无论多么好，多么贵，多么适合我穿，可对我来说已经没有一点儿用处了。我把它扔了出去，就有人可能 48 到一双鞋子，说不定他还可以穿呢。”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q048",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 48.",
+      "options": [
+        "捡",
+        "选",
+        "买",
+        "换"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 48.",
+      "presentation": {
+        "number": 48,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "在高速行驶的火车上，有一位老人不小心把刚买的新鞋从窗口掉下去一只，周围的人都觉得很 46 。没想到老人把另一只鞋也从窗口扔了出去。他的行为让周围的人感到很吃惊。这时候，老人笑着 47 说：“剩下的那只鞋无论多么好，多么贵，多么适合我穿，可对我来说已经没有一点儿用处了。我把它扔了出去，就有人可能 48 到一双鞋子，说不定他还可以穿呢。”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q049",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 49.",
+      "options": [
+        "了解",
+        "讨论",
+        "认为",
+        "认识"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 49.",
+      "presentation": {
+        "number": 49,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "孔子是中国古代很有学问的人。有一次路上遇到两个小孩在争论，就走上前去问他们原因。一个小孩说：“我 49 太阳刚出来时离我们比较近，而到了中午，太阳就离我们远了。但是他觉得不对。”孔子很有兴趣地问道：“你们能说说自己的 50 吗？”那个小孩说：“太阳刚出来的时候很大；到了中午，它就变小了。这说明太阳刚出来时离我们近，中午离我们远。”另一个小孩说：“太阳刚出来时， 51 不热；到了中午，就很热了。这说明太阳刚出来时离我们远，中午离我们近。”孔子听了他们的话，一时也不知道该怎么回答。两个小孩笑着说：“ 52 ？”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q050",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 50.",
+      "options": [
+        "态度",
+        "理由",
+        "机会",
+        "思想"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 50.",
+      "presentation": {
+        "number": 50,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "孔子是中国古代很有学问的人。有一次路上遇到两个小孩在争论，就走上前去问他们原因。一个小孩说：“我 49 太阳刚出来时离我们比较近，而到了中午，太阳就离我们远了。但是他觉得不对。”孔子很有兴趣地问道：“你们能说说自己的 50 吗？”那个小孩说：“太阳刚出来的时候很大；到了中午，它就变小了。这说明太阳刚出来时离我们近，中午离我们远。”另一个小孩说：“太阳刚出来时， 51 不热；到了中午，就很热了。这说明太阳刚出来时离我们远，中午离我们近。”孔子听了他们的话，一时也不知道该怎么回答。两个小孩笑着说：“ 52 ？”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q051",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 51.",
+      "options": [
+        "天气",
+        "气候",
+        "温度",
+        "气温"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 51.",
+      "presentation": {
+        "number": 51,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "孔子是中国古代很有学问的人。有一次路上遇到两个小孩在争论，就走上前去问他们原因。一个小孩说：“我 49 太阳刚出来时离我们比较近，而到了中午，太阳就离我们远了。但是他觉得不对。”孔子很有兴趣地问道：“你们能说说自己的 50 吗？”那个小孩说：“太阳刚出来的时候很大；到了中午，它就变小了。这说明太阳刚出来时离我们近，中午离我们远。”另一个小孩说：“太阳刚出来时， 51 不热；到了中午，就很热了。这说明太阳刚出来时离我们远，中午离我们近。”孔子听了他们的话，一时也不知道该怎么回答。两个小孩笑着说：“ 52 ？”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q052",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 52.",
+      "options": [
+        "你说的对吗",
+        "太阳离我们有多远",
+        "为什么你这么聪明呢",
+        "谁说你的知识很丰富呢\n\n                                                                  - 11 -"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 52.",
+      "presentation": {
+        "number": 52,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "孔子是中国古代很有学问的人。有一次路上遇到两个小孩在争论，就走上前去问他们原因。一个小孩说：“我 49 太阳刚出来时离我们比较近，而到了中午，太阳就离我们远了。但是他觉得不对。”孔子很有兴趣地问道：“你们能说说自己的 50 吗？”那个小孩说：“太阳刚出来的时候很大；到了中午，它就变小了。这说明太阳刚出来时离我们近，中午离我们远。”另一个小孩说：“太阳刚出来时， 51 不热；到了中午，就很热了。这说明太阳刚出来时离我们远，中午离我们近。”孔子听了他们的话，一时也不知道该怎么回答。两个小孩笑着说：“ 52 ？”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q053",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 53.",
+      "options": [
+        "消息",
+        "东西",
+        "办法",
+        "原料"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 53.",
+      "presentation": {
+        "number": 53,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "一天晚上，大老鼠带着一群小老鼠出去找 53 吃。在一家人的厨房里，它们在垃圾桶里找到了吃剩的饭菜。当老鼠们准备 54 美食的时候，传来了让它们非常害怕的声音，那是一只大花猫的叫声。老鼠们四处逃跑，大花猫紧追不放。有一只小老鼠跑得太慢，被大花猫捉住了。大花猫刚想吃掉小老鼠，突然听到了狗的叫声，大花猫立刻丢下那只小老鼠逃跑了。这时，大老鼠从垃圾桶后走了出来，对小老鼠们说：“我早就对你们说， 55 一门外语非常重要。这次， 56 。”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q054",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 54.",
+      "options": [
+        "享受",
+        "消费",
+        "吸收",
+        "保存"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 54.",
+      "presentation": {
+        "number": 54,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "一天晚上，大老鼠带着一群小老鼠出去找 53 吃。在一家人的厨房里，它们在垃圾桶里找到了吃剩的饭菜。当老鼠们准备 54 美食的时候，传来了让它们非常害怕的声音，那是一只大花猫的叫声。老鼠们四处逃跑，大花猫紧追不放。有一只小老鼠跑得太慢，被大花猫捉住了。大花猫刚想吃掉小老鼠，突然听到了狗的叫声，大花猫立刻丢下那只小老鼠逃跑了。这时，大老鼠从垃圾桶后走了出来，对小老鼠们说：“我早就对你们说， 55 一门外语非常重要。这次， 56 。”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q055",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 55.",
+      "options": [
+        "珍惜",
+        "掌握",
+        "寻找",
+        "相信"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 55.",
+      "presentation": {
+        "number": 55,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "一天晚上，大老鼠带着一群小老鼠出去找 53 吃。在一家人的厨房里，它们在垃圾桶里找到了吃剩的饭菜。当老鼠们准备 54 美食的时候，传来了让它们非常害怕的声音，那是一只大花猫的叫声。老鼠们四处逃跑，大花猫紧追不放。有一只小老鼠跑得太慢，被大花猫捉住了。大花猫刚想吃掉小老鼠，突然听到了狗的叫声，大花猫立刻丢下那只小老鼠逃跑了。这时，大老鼠从垃圾桶后走了出来，对小老鼠们说：“我早就对你们说， 55 一门外语非常重要。这次， 56 。”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q056",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 56.",
+      "options": [
+        "外语救了你们的命",
+        "食物对我们更重要",
+        "要有勇气面对困难",
+        "出门一定要注意安全"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 56.",
+      "presentation": {
+        "number": 56,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "一天晚上，大老鼠带着一群小老鼠出去找 53 吃。在一家人的厨房里，它们在垃圾桶里找到了吃剩的饭菜。当老鼠们准备 54 美食的时候，传来了让它们非常害怕的声音，那是一只大花猫的叫声。老鼠们四处逃跑，大花猫紧追不放。有一只小老鼠跑得太慢，被大花猫捉住了。大花猫刚想吃掉小老鼠，突然听到了狗的叫声，大花猫立刻丢下那只小老鼠逃跑了。这时，大老鼠从垃圾桶后走了出来，对小老鼠们说：“我早就对你们说， 55 一门外语非常重要。这次， 56 。”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q057",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 57.",
+      "options": [
+        "发生",
+        "达到",
+        "构成",
+        "实现"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 57.",
+      "presentation": {
+        "number": 57,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "很多人都喜欢打篮球，但很少有人会想一想为什么篮球架是现在的高度——"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q058",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 58.",
+      "options": [
+        "重要",
+        "精彩",
+        "容易",
+        "普遍"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 58.",
+      "presentation": {
+        "number": 58,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "很多人都喜欢打篮球，但很少有人会想一想为什么篮球架是现在的高度——"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q059",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 59.",
+      "options": [
+        "篮球场太大",
+        "如果喜欢打篮球",
+        "假如不会打篮球",
+        "如果篮球架太高"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 59.",
+      "presentation": {
+        "number": 59,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "很多人都喜欢打篮球，但很少有人会想一想为什么篮球架是现在的高度——"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q060",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 60.",
+      "options": [
+        "成为",
+        "作为",
+        "属于",
+        "具有\n\n                                                                  - 12 -"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 60.",
+      "presentation": {
+        "number": 60,
+        "part": "Reading · Part 1 · Fill in the blanks",
+        "body": [
+          {
+            "text": "很多人都喜欢打篮球，但很少有人会想一想为什么篮球架是现在的高度——"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q061",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 61.",
+      "options": [
+        "比赛安排在周六下午",
+        "我每年都参加这个比赛",
+        "我对这次比赛很有信心",
+        "这场比赛的水平不是很高"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 61.",
+      "presentation": {
+        "number": 61,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "从1995 年开始，学校每年举行一次演讲比赛，到现在已经是第15 届了。今年的比赛定在下周六，对于这场比赛，我非常有把握，我要争取发挥出最好水平，你们就等我的好消息吧。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q062",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 62.",
+      "options": [
+        "环境破坏得到缓解",
+        "煤、石油对环境的影响不大",
+        "人类已经找到了新的绿色能源",
+        "煤、石油目前对人类仍然很重要"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 62.",
+      "presentation": {
+        "number": 62,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "煤和石油目前仍然是人类使用的最重要的能源，然而煤和石油的大量使用，也对地球环境造成了严重的破坏。为了改善我们的环境，寻找新的绿色能源已经成为我们面对的新问题。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q063",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 63.",
+      "options": [
+        "西红柿不好吃",
+        "西红柿熟吃更有营养",
+        "老人应该多吃西红柿",
+        "专家主张生吃西红柿"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 63.",
+      "presentation": {
+        "number": 63,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "鲜嫩的瓜果蔬菜，生着吃比煮熟了吃更有营养，不少人可能都这么想。但专家的最新研究结果却对此观点提出了挑战。他们发现，至少对西红柿来说，熟吃比生吃总体营养价值要高。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q064",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 64.",
+      "options": [
+        "鼠标带有病毒",
+        "电脑对人体有害",
+        "上网要小心病毒",
+        "杀毒软件破坏了电脑系统\n\n                                                                  - 13 -"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 64.",
+      "presentation": {
+        "number": 64,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "打开电脑，浏览网站，每天人们都在享受信息时代的好处。但是小心，在你轻轻点击鼠标的过程中，无处不在的网络病毒可能已经悄悄进入你的电脑系统中了，有些病毒甚至连杀毒软件都无法将他们删除。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q065",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 65.",
+      "options": [
+        "志愿者是中国大学生",
+        "大熊猫受到了当地人的欢迎",
+        "一些家庭想买竹子给熊猫吃",
+        "大熊猫在澳大利亚生活了11 个月"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 65.",
+      "presentation": {
+        "number": 65,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "11 月，两只中国大熊猫开始了在澳大利亚的新生活。当地居民对它们表现出了极大的兴趣，175 个家庭表示愿意免费拿出自己种的竹子，供大熊猫食用。据了解，动物园所需的135 名照顾大熊猫的志愿者将全部从当地大学生中选出。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q066",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 66.",
+      "options": [
+        "北方人喜欢吃米饭",
+        "饺子是用大米做成的",
+        "南北方的风俗差不多",
+        "南北方食物各有特点"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 66.",
+      "presentation": {
+        "number": 66,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "在衣食住行中，“食”和人们的生活关系最密切。各地气候不同，生长的植物不同，做食物的材料当然也不同，风俗、习惯也大不一样。中国的南方产大米，所以南方人喜欢吃米饭。与此相反，北方产麦子，所以北方人喜欢吃饺子、面条。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q067",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 67.",
+      "options": [
+        "买手机的人越来越少",
+        "人们在春节时才发短信",
+        "人们过年喜欢用短信表达祝福",
+        "2008 年短信发送量是152 亿条"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 67.",
+      "presentation": {
+        "number": 67,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "从2003 年开始，中国大陆的手机用户发送的春节祝福短信数量逐年增加。据统计，2009 年春节假期，全国手机短信发送量已超过180 亿条，而在2008年、2007 年，这一数字分别为170 亿条、152 亿条。短信已经成为人们运用最为广泛的新春祝福方式。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q068",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 68.",
+      "options": [
+        "京剧只在北方演出",
+        "京剧是中国最古老的戏剧",
+        "地方戏吸收了很多京剧的成分",
+        "地方戏对京剧的形成产生过影响\n\n                                                                  - 14 -"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 68.",
+      "presentation": {
+        "number": 68,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "京剧有近200 年的历史。京剧在形成过程中，吸收了许多地方戏好的成分，又受到北京方言和风俗习惯的影响。京剧形成于北京，但不仅仅是北京的地方戏，中国各地都有演出京剧的剧团。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q069",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 69.",
+      "options": [
+        "卖关子可以吸引听众",
+        "讲故事的人没有好奇心",
+        "讲故事时不应该停下来",
+        "听故事的人喜欢卖关子"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 69.",
+      "presentation": {
+        "number": 69,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "讲故事的人，往往在最吸引人的地方故意停下来。他这样做的目的，是为了引起大家的好奇心，让人有更大的兴趣听下去。讲故事的人，也可以利用这个机会观察一下大家的态度，以便接下来讲得更好。这种做法，中国人把它叫做“卖关子”。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q070",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 70.",
+      "options": [
+        "牌子两面都写着字",
+        "“此路不通”是假的",
+        "那条路堵车堵得很厉害",
+        "那个人在路上看到两块牌子\n\n                                                                  - 15 -"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 70.",
+      "presentation": {
+        "number": 70,
+        "part": "Reading · Part 2 · Match the meaning",
+        "body": [
+          {
+            "text": "一个人走在路上，看到前面立着一块牌子，上面写着：“此路不通。”可是那条路看起来好像没什么问题，而且前面的风景又非常美，于是那人决定继续往前走。拐了一个弯儿，他发现道路被一堆土堵住了，他不得不往回走。走到刚才的路口时，看见那块牌子背后写着另一句话：“相信了吗？”"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q071",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 71.",
+      "options": [
+        "车开得太快了",
+        "车停不下来了",
+        "车撞到了前面的车",
+        "车没能很快地停下来"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 71.",
+      "presentation": {
+        "number": 71,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "朋友买了一辆新车。周末，我和他一起去试车。为了试车的性能，我们把车开得很快。“我这辆车虽然不怎么有名，但速度也和那些好车差不多了吧。”朋友高兴地说。这时，前面的车突然停了，朋友急忙刹车，可是车滑行了好长的一段路才停下来，差一点儿撞到那辆车。我和朋友都吓出了一身冷汗。“现在，我终于明白一般车和好车的区别了！”朋友说。其实，好车和一般车都可以开得很快，但它们在停车速度上却有很大的差别，好车可以更快地停下来。人生不也是这样吗？优秀的人不仅工作起来很有效率，他们也更懂得如何迅速地停下来。对于一件没有前途的事情，尽快地停下来才是最好的选择。\n\n作者和朋友为什么会很害怕?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q072",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 72.",
+      "options": [
+        "更省油",
+        "能开得更快",
+        "能停得更快",
+        "能开得更稳"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 72.",
+      "presentation": {
+        "number": 72,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "朋友买了一辆新车。周末，我和他一起去试车。为了试车的性能，我们把车开得很快。“我这辆车虽然不怎么有名，但速度也和那些好车差不多了吧。”朋友高兴地说。这时，前面的车突然停了，朋友急忙刹车，可是车滑行了好长的一段路才停下来，差一点儿撞到那辆车。我和朋友都吓出了一身冷汗。“现在，我终于明白一般车和好车的区别了！”朋友说。其实，好车和一般车都可以开得很快，但它们在停车速度上却有很大的差别，好车可以更快地停下来。人生不也是这样吗？优秀的人不仅工作起来很有效率，他们也更懂得如何迅速地停下来。对于一件没有前途的事情，尽快地停下来才是最好的选择。\n\n作者的朋友明白了好车："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q073",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 73.",
+      "options": [
+        "有更好的前途",
+        "有更好的工作",
+        "工作的效果更好",
+        "更明白如何迅速放弃\n\n                                                                  - 16 -"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 73.",
+      "presentation": {
+        "number": 73,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "朋友买了一辆新车。周末，我和他一起去试车。为了试车的性能，我们把车开得很快。“我这辆车虽然不怎么有名，但速度也和那些好车差不多了吧。”朋友高兴地说。这时，前面的车突然停了，朋友急忙刹车，可是车滑行了好长的一段路才停下来，差一点儿撞到那辆车。我和朋友都吓出了一身冷汗。“现在，我终于明白一般车和好车的区别了！”朋友说。其实，好车和一般车都可以开得很快，但它们在停车速度上却有很大的差别，好车可以更快地停下来。人生不也是这样吗？优秀的人不仅工作起来很有效率，他们也更懂得如何迅速地停下来。对于一件没有前途的事情，尽快地停下来才是最好的选择。\n\n作者认为优秀的人："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q074",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 74.",
+      "options": [
+        "常给妻子买新衣服",
+        "很少注意到妻子的衣服",
+        "不太喜欢妻子穿新衣服",
+        "对妻子的衣服有很多要求"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 74.",
+      "presentation": {
+        "number": 74,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "世界上有三种丈夫：第一种是不闻不问的丈夫。在你把一件衣服穿了两年之后，他总算注意到了：“亲爱的，这是件新衣服吧？”讨论这种丈夫没有什么意义，我们就随便他吧。至少他有一个优点：能够让你自由地打扮。第二种是理想的丈夫。对你穿的衣服真正地感兴趣，并会提出建议。他能理解时尚，领会时尚，喜欢谈论时尚，知道什么最适合你，以及你最需要什么，他赞美你胜过赞美其他女人。如果你碰到这样一个男人，一定要把他抓住——他可是极为稀有的，很难遇到。第三种是管得太多的丈夫。他比你自己还清楚你适合穿什么，他决定你现在穿的衣服样式是好还是不好，他决定你应该去哪家商店买衣服。有时候，这种男人的选择会跟上目前的时代，不过大多数时候，他都受他母亲衣着的影响，所以他的眼光——说得客气一点——至少停留在20 年以前。\n\n第一种丈夫："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q075",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 75.",
+      "options": [
+        "适合",
+        "真实",
+        "非常少",
+        "容易找到"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 75.",
+      "presentation": {
+        "number": 75,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "世界上有三种丈夫：第一种是不闻不问的丈夫。在你把一件衣服穿了两年之后，他总算注意到了：“亲爱的，这是件新衣服吧？”讨论这种丈夫没有什么意义，我们就随便他吧。至少他有一个优点：能够让你自由地打扮。第二种是理想的丈夫。对你穿的衣服真正地感兴趣，并会提出建议。他能理解时尚，领会时尚，喜欢谈论时尚，知道什么最适合你，以及你最需要什么，他赞美你胜过赞美其他女人。如果你碰到这样一个男人，一定要把他抓住——他可是极为稀有的，很难遇到。第三种是管得太多的丈夫。他比你自己还清楚你适合穿什么，他决定你现在穿的衣服样式是好还是不好，他决定你应该去哪家商店买衣服。有时候，这种男人的选择会跟上目前的时代，不过大多数时候，他都受他母亲衣着的影响，所以他的眼光——说得客气一点——至少停留在20 年以前。\n\n第3 段中画线词语“稀有”最可能是什么意思？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q076",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 76.",
+      "options": [
+        "喜欢赞美妻子",
+        "常和妻子去商店",
+        "很受女人的欢迎",
+        "他的选择经常跟不上时代"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 76.",
+      "presentation": {
+        "number": 76,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "世界上有三种丈夫：第一种是不闻不问的丈夫。在你把一件衣服穿了两年之后，他总算注意到了：“亲爱的，这是件新衣服吧？”讨论这种丈夫没有什么意义，我们就随便他吧。至少他有一个优点：能够让你自由地打扮。第二种是理想的丈夫。对你穿的衣服真正地感兴趣，并会提出建议。他能理解时尚，领会时尚，喜欢谈论时尚，知道什么最适合你，以及你最需要什么，他赞美你胜过赞美其他女人。如果你碰到这样一个男人，一定要把他抓住——他可是极为稀有的，很难遇到。第三种是管得太多的丈夫。他比你自己还清楚你适合穿什么，他决定你现在穿的衣服样式是好还是不好，他决定你应该去哪家商店买衣服。有时候，这种男人的选择会跟上目前的时代，不过大多数时候，他都受他母亲衣着的影响，所以他的眼光——说得客气一点——至少停留在20 年以前。\n\n关于第三种丈夫，下列哪项正确？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q077",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 77.",
+      "options": [
+        "性格",
+        "穿衣打扮",
+        "交际方式",
+        "处理问题的方式\n\n                                                                  - 17 -"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 77.",
+      "presentation": {
+        "number": 77,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "世界上有三种丈夫：第一种是不闻不问的丈夫。在你把一件衣服穿了两年之后，他总算注意到了：“亲爱的，这是件新衣服吧？”讨论这种丈夫没有什么意义，我们就随便他吧。至少他有一个优点：能够让你自由地打扮。第二种是理想的丈夫。对你穿的衣服真正地感兴趣，并会提出建议。他能理解时尚，领会时尚，喜欢谈论时尚，知道什么最适合你，以及你最需要什么，他赞美你胜过赞美其他女人。如果你碰到这样一个男人，一定要把他抓住——他可是极为稀有的，很难遇到。第三种是管得太多的丈夫。他比你自己还清楚你适合穿什么，他决定你现在穿的衣服样式是好还是不好，他决定你应该去哪家商店买衣服。有时候，这种男人的选择会跟上目前的时代，不过大多数时候，他都受他母亲衣着的影响，所以他的眼光——说得客气一点——至少停留在20 年以前。\n\n第三种丈夫在哪方面受到母亲的影响？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q078",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 78.",
+      "options": [
+        "有同情心",
+        "工作很轻松",
+        "开始时态度不好",
+        "忘了还有一间房"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 78.",
+      "presentation": {
+        "number": 78,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天夜里，已经很晚了，一对年老的夫妻走进一家旅馆，他们想要一个房间。服务员回答说：“对不起，我们旅馆已经客满了，一间空房也没有剩下。”看着这对老人很累的样子，服务员又说：“让我来想想办法。”好心的服务员将这对老人带到一个房间，说：“也许它不是最好的，但现在我只能做到这样了。”老人见眼前其实是一间整洁又干净的屋子，就愉快地住了下来。第二天，当他们来交钱的时候，服务员却对他们说：“不用了，因为我只不过是把自己的屋子借给你们住了一晚。祝你们旅途愉快！”原来服务员自己一晚没睡。两位老人十分感动，老头儿说：“孩子，你是我见到过的最好的旅店经营人，我们会感谢你的。”服务员笑了笑说：“这算不了什么。”他送老人出了门，转身接着忙自己的事，把这件事情忘了个一干二净。没想到过了几天，服务员接到了一封信，里面有一张去另外一个城市的机票并有一段简单的留言，请他去做另一份工作。他到了那个城市，按信中所说的路线来到一个地方，抬头一看，一座高级大酒店出现在他的眼前。原来，几个月前的那个深夜，他接待的是这个高级大酒店的老板和他的妻子。老人请他来做这个大酒店的经理，相信他会管理好这个大酒店。\n\n根据上文，可以知道服务员："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q079",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 79.",
+      "options": [
+        "很大",
+        "是最好的",
+        "费用很高",
+        "是服务员的"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The source answer key gives D for question 79.",
+      "presentation": {
+        "number": 79,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天夜里，已经很晚了，一对年老的夫妻走进一家旅馆，他们想要一个房间。服务员回答说：“对不起，我们旅馆已经客满了，一间空房也没有剩下。”看着这对老人很累的样子，服务员又说：“让我来想想办法。”好心的服务员将这对老人带到一个房间，说：“也许它不是最好的，但现在我只能做到这样了。”老人见眼前其实是一间整洁又干净的屋子，就愉快地住了下来。第二天，当他们来交钱的时候，服务员却对他们说：“不用了，因为我只不过是把自己的屋子借给你们住了一晚。祝你们旅途愉快！”原来服务员自己一晚没睡。两位老人十分感动，老头儿说：“孩子，你是我见到过的最好的旅店经营人，我们会感谢你的。”服务员笑了笑说：“这算不了什么。”他送老人出了门，转身接着忙自己的事，把这件事情忘了个一干二净。没想到过了几天，服务员接到了一封信，里面有一张去另外一个城市的机票并有一段简单的留言，请他去做另一份工作。他到了那个城市，按信中所说的路线来到一个地方，抬头一看，一座高级大酒店出现在他的眼前。原来，几个月前的那个深夜，他接待的是这个高级大酒店的老板和他的妻子。老人请他来做这个大酒店的经理，相信他会管理好这个大酒店。\n\n两位老人住的房间："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q080",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 80.",
+      "options": [
+        "没有睡觉",
+        "睡得很好",
+        "一直陪着老人",
+        "去给老人买机票"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 80.",
+      "presentation": {
+        "number": 80,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天夜里，已经很晚了，一对年老的夫妻走进一家旅馆，他们想要一个房间。服务员回答说：“对不起，我们旅馆已经客满了，一间空房也没有剩下。”看着这对老人很累的样子，服务员又说：“让我来想想办法。”好心的服务员将这对老人带到一个房间，说：“也许它不是最好的，但现在我只能做到这样了。”老人见眼前其实是一间整洁又干净的屋子，就愉快地住了下来。第二天，当他们来交钱的时候，服务员却对他们说：“不用了，因为我只不过是把自己的屋子借给你们住了一晚。祝你们旅途愉快！”原来服务员自己一晚没睡。两位老人十分感动，老头儿说：“孩子，你是我见到过的最好的旅店经营人，我们会感谢你的。”服务员笑了笑说：“这算不了什么。”他送老人出了门，转身接着忙自己的事，把这件事情忘了个一干二净。没想到过了几天，服务员接到了一封信，里面有一张去另外一个城市的机票并有一段简单的留言，请他去做另一份工作。他到了那个城市，按信中所说的路线来到一个地方，抬头一看，一座高级大酒店出现在他的眼前。原来，几个月前的那个深夜，他接待的是这个高级大酒店的老板和他的妻子。老人请他来做这个大酒店的经理，相信他会管理好这个大酒店。\n\n那天晚上，服务员："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q081",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 81.",
+      "options": [
+        "几天",
+        "几个月",
+        "一个晚上",
+        "一个多星期"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 81.",
+      "presentation": {
+        "number": 81,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天夜里，已经很晚了，一对年老的夫妻走进一家旅馆，他们想要一个房间。服务员回答说：“对不起，我们旅馆已经客满了，一间空房也没有剩下。”看着这对老人很累的样子，服务员又说：“让我来想想办法。”好心的服务员将这对老人带到一个房间，说：“也许它不是最好的，但现在我只能做到这样了。”老人见眼前其实是一间整洁又干净的屋子，就愉快地住了下来。第二天，当他们来交钱的时候，服务员却对他们说：“不用了，因为我只不过是把自己的屋子借给你们住了一晚。祝你们旅途愉快！”原来服务员自己一晚没睡。两位老人十分感动，老头儿说：“孩子，你是我见到过的最好的旅店经营人，我们会感谢你的。”服务员笑了笑说：“这算不了什么。”他送老人出了门，转身接着忙自己的事，把这件事情忘了个一干二净。没想到过了几天，服务员接到了一封信，里面有一张去另外一个城市的机票并有一段简单的留言，请他去做另一份工作。他到了那个城市，按信中所说的路线来到一个地方，抬头一看，一座高级大酒店出现在他的眼前。原来，几个月前的那个深夜，他接待的是这个高级大酒店的老板和他的妻子。老人请他来做这个大酒店的经理，相信他会管理好这个大酒店。\n\n两位老人在旅馆住了多长时间？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q082",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 82.",
+      "options": [
+        "送给他一个酒店",
+        "让他去别的城市旅行",
+        "请他管理自己的酒店",
+        "请他来自己的酒店参观\n\n                                                                  - 18 -"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The source answer key gives C for question 82.",
+      "presentation": {
+        "number": 82,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "一天夜里，已经很晚了，一对年老的夫妻走进一家旅馆，他们想要一个房间。服务员回答说：“对不起，我们旅馆已经客满了，一间空房也没有剩下。”看着这对老人很累的样子，服务员又说：“让我来想想办法。”好心的服务员将这对老人带到一个房间，说：“也许它不是最好的，但现在我只能做到这样了。”老人见眼前其实是一间整洁又干净的屋子，就愉快地住了下来。第二天，当他们来交钱的时候，服务员却对他们说：“不用了，因为我只不过是把自己的屋子借给你们住了一晚。祝你们旅途愉快！”原来服务员自己一晚没睡。两位老人十分感动，老头儿说：“孩子，你是我见到过的最好的旅店经营人，我们会感谢你的。”服务员笑了笑说：“这算不了什么。”他送老人出了门，转身接着忙自己的事，把这件事情忘了个一干二净。没想到过了几天，服务员接到了一封信，里面有一张去另外一个城市的机票并有一段简单的留言，请他去做另一份工作。他到了那个城市，按信中所说的路线来到一个地方，抬头一看，一座高级大酒店出现在他的眼前。原来，几个月前的那个深夜，他接待的是这个高级大酒店的老板和他的妻子。老人请他来做这个大酒店的经理，相信他会管理好这个大酒店。\n\n两位老人是怎么感谢服务员的？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q083",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 83.",
+      "options": [
+        "很难读懂的法律书",
+        "很难读懂的历史书",
+        "给中学生读的历史书",
+        "给大学生读的法律书"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 83.",
+      "presentation": {
+        "number": 83,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "他今年30 岁，很年轻，在大学学的是法律，却对历史充满了兴趣。5 岁时跟爸爸去逛书店，一本叫《上下五千年》的书吸引了他。那本书定价5.6 元，而当时爸爸每月的工资才30 元，但爸爸还是给他买了那本书。在以后的7 年里，他把这本书看了11 遍。从此，看历史书成了他的业余爱好。上中学的时候他就读了《二十四史》和《资治通鉴》，这两本书连大学历史系的学生读起来都感到困难，他却一遍又一遍地读。大学毕业后，他顺利地找到了工作。工作几年后，他突然产生了一个奇怪的想法——重写历史！写历史书从来都是历史学家的事情，而他居然有了这个念头，所以妻子不同意，朋友没有人不反对，就连一直支持他的父母也批评他不好好工作。但他不管别人怎么看，开始动手写自己心中的历史。2006 年，他在一个网站论坛上用“当年明月”的名字发表了第一篇文章后，便获得了很多人的支持。在大家的支持下，他写出了140 多万字、共7 本的《明朝那些事儿》。这些书深受大家欢迎，证明了“当年明月”的那句话：“历史应该可以写得很好看。”\n\n根据上文，《资治通鉴》是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q084",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 84.",
+      "options": [
+        "明年出版",
+        "读者很喜欢",
+        "写的是作者自己的经历",
+        "作者的真名是“当年明月”"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 84.",
+      "presentation": {
+        "number": 84,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "他今年30 岁，很年轻，在大学学的是法律，却对历史充满了兴趣。5 岁时跟爸爸去逛书店，一本叫《上下五千年》的书吸引了他。那本书定价5.6 元，而当时爸爸每月的工资才30 元，但爸爸还是给他买了那本书。在以后的7 年里，他把这本书看了11 遍。从此，看历史书成了他的业余爱好。上中学的时候他就读了《二十四史》和《资治通鉴》，这两本书连大学历史系的学生读起来都感到困难，他却一遍又一遍地读。大学毕业后，他顺利地找到了工作。工作几年后，他突然产生了一个奇怪的想法——重写历史！写历史书从来都是历史学家的事情，而他居然有了这个念头，所以妻子不同意，朋友没有人不反对，就连一直支持他的父母也批评他不好好工作。但他不管别人怎么看，开始动手写自己心中的历史。2006 年，他在一个网站论坛上用“当年明月”的名字发表了第一篇文章后，便获得了很多人的支持。在大家的支持下，他写出了140 多万字、共7 本的《明朝那些事儿》。这些书深受大家欢迎，证明了“当年明月”的那句话：“历史应该可以写得很好看。”\n\n关于《明朝那些事儿》，下列正确的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q085",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 85.",
+      "options": [
+        "对法律没兴趣",
+        "对历史很感兴趣",
+        "根本不了解历史",
+        "是从历史系毕业的"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 85.",
+      "presentation": {
+        "number": 85,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "他今年30 岁，很年轻，在大学学的是法律，却对历史充满了兴趣。5 岁时跟爸爸去逛书店，一本叫《上下五千年》的书吸引了他。那本书定价5.6 元，而当时爸爸每月的工资才30 元，但爸爸还是给他买了那本书。在以后的7 年里，他把这本书看了11 遍。从此，看历史书成了他的业余爱好。上中学的时候他就读了《二十四史》和《资治通鉴》，这两本书连大学历史系的学生读起来都感到困难，他却一遍又一遍地读。大学毕业后，他顺利地找到了工作。工作几年后，他突然产生了一个奇怪的想法——重写历史！写历史书从来都是历史学家的事情，而他居然有了这个念头，所以妻子不同意，朋友没有人不反对，就连一直支持他的父母也批评他不好好工作。但他不管别人怎么看，开始动手写自己心中的历史。2006 年，他在一个网站论坛上用“当年明月”的名字发表了第一篇文章后，便获得了很多人的支持。在大家的支持下，他写出了140 多万字、共7 本的《明朝那些事儿》。这些书深受大家欢迎，证明了“当年明月”的那句话：“历史应该可以写得很好看。”\n\n根据上文，“当年明月”："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q086",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 86.",
+      "options": [
+        "“当年明月”",
+        "《明朝那些事儿》",
+        "《上下五千年》",
+        "《二十四史》和《资治通鉴》\n\n                                                                  - 19 -"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 86.",
+      "presentation": {
+        "number": 86,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "他今年30 岁，很年轻，在大学学的是法律，却对历史充满了兴趣。5 岁时跟爸爸去逛书店，一本叫《上下五千年》的书吸引了他。那本书定价5.6 元，而当时爸爸每月的工资才30 元，但爸爸还是给他买了那本书。在以后的7 年里，他把这本书看了11 遍。从此，看历史书成了他的业余爱好。上中学的时候他就读了《二十四史》和《资治通鉴》，这两本书连大学历史系的学生读起来都感到困难，他却一遍又一遍地读。大学毕业后，他顺利地找到了工作。工作几年后，他突然产生了一个奇怪的想法——重写历史！写历史书从来都是历史学家的事情，而他居然有了这个念头，所以妻子不同意，朋友没有人不反对，就连一直支持他的父母也批评他不好好工作。但他不管别人怎么看，开始动手写自己心中的历史。2006 年，他在一个网站论坛上用“当年明月”的名字发表了第一篇文章后，便获得了很多人的支持。在大家的支持下，他写出了140 多万字、共7 本的《明朝那些事儿》。这些书深受大家欢迎，证明了“当年明月”的那句话：“历史应该可以写得很好看。”\n\n上文主要谈的是："
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q087",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 87.",
+      "options": [
+        "穷人都喜欢工作",
+        "越有钱越没时间",
+        "人们生活越来越闲",
+        "有时间的人最有钱"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 87.",
+      "presentation": {
+        "number": 87,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "大多数的人永远都嫌自己不够有钱。然而社会学家发现，当人们真正有钱之后，又会抱怨自己没有足够的时间。从很多例子可以看出，越是有钱的人越没有时间，而穷人和那些失业的人，每天闲得难受。人们追求财富，目的是为了让生活过得更好，可奇怪的是，人们一旦有了钱，反而更忙碌，更无法舒舒服服地过日子。当生活不富裕的时候，很多人都想过“等我有了钱以后就可以怎么样怎么样”。在人们的想象中，“有钱”代表自由、独立、随心所欲——夏天可以到海边度假；冬天可以到山上去滑雪。然而，当人们果真富有了，却发现自己根本无法去实现这些梦想——理由永远只有一个：“没时间！”不少高收入的人，几乎都是工作狂。看来，“有钱”和“有闲”永远难以两全。难怪有人说：“当你年轻、没钱时，希望能用时间去换金钱；当你有钱后，却很难再用金钱买回时间。”\n\n社会学家有什么发现？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q088",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 88.",
+      "options": [
+        "有了钱怎么用",
+        "用金钱买回时间",
+        "怎样得到更多的钱",
+        "忙的日子是什么样的"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The source answer key gives A for question 88.",
+      "presentation": {
+        "number": 88,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "大多数的人永远都嫌自己不够有钱。然而社会学家发现，当人们真正有钱之后，又会抱怨自己没有足够的时间。从很多例子可以看出，越是有钱的人越没有时间，而穷人和那些失业的人，每天闲得难受。人们追求财富，目的是为了让生活过得更好，可奇怪的是，人们一旦有了钱，反而更忙碌，更无法舒舒服服地过日子。当生活不富裕的时候，很多人都想过“等我有了钱以后就可以怎么样怎么样”。在人们的想象中，“有钱”代表自由、独立、随心所欲——夏天可以到海边度假；冬天可以到山上去滑雪。然而，当人们果真富有了，却发现自己根本无法去实现这些梦想——理由永远只有一个：“没时间！”不少高收入的人，几乎都是工作狂。看来，“有钱”和“有闲”永远难以两全。难怪有人说：“当你年轻、没钱时，希望能用时间去换金钱；当你有钱后，却很难再用金钱买回时间。”\n\n人们在没钱的时候想的是什么？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q089",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 89.",
+      "options": [
+        "不愿工作了",
+        "时间太紧张",
+        "身体不好了",
+        "不再年轻了"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 89.",
+      "presentation": {
+        "number": 89,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "大多数的人永远都嫌自己不够有钱。然而社会学家发现，当人们真正有钱之后，又会抱怨自己没有足够的时间。从很多例子可以看出，越是有钱的人越没有时间，而穷人和那些失业的人，每天闲得难受。人们追求财富，目的是为了让生活过得更好，可奇怪的是，人们一旦有了钱，反而更忙碌，更无法舒舒服服地过日子。当生活不富裕的时候，很多人都想过“等我有了钱以后就可以怎么样怎么样”。在人们的想象中，“有钱”代表自由、独立、随心所欲——夏天可以到海边度假；冬天可以到山上去滑雪。然而，当人们果真富有了，却发现自己根本无法去实现这些梦想——理由永远只有一个：“没时间！”不少高收入的人，几乎都是工作狂。看来，“有钱”和“有闲”永远难以两全。难怪有人说：“当你年轻、没钱时，希望能用时间去换金钱；当你有钱后，却很难再用金钱买回时间。”\n\n为什么人们富裕后却不能实现梦想？"
+          }
+        ]
+      }
+    },
+    {
+      "id": "h50000-q090",
+      "section": "READING",
+      "questionText": "Choose the best answer for question 90.",
+      "options": [
+        "穷人和富人",
+        "时间和金钱",
+        "理想和现实",
+        "闲人和忙人\n\n                                                                  - 20 -"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The source answer key gives B for question 90.",
+      "presentation": {
+        "number": 90,
+        "part": "Reading · Part 3 · Passage comprehension",
+        "body": [
+          {
+            "text": "大多数的人永远都嫌自己不够有钱。然而社会学家发现，当人们真正有钱之后，又会抱怨自己没有足够的时间。从很多例子可以看出，越是有钱的人越没有时间，而穷人和那些失业的人，每天闲得难受。人们追求财富，目的是为了让生活过得更好，可奇怪的是，人们一旦有了钱，反而更忙碌，更无法舒舒服服地过日子。当生活不富裕的时候，很多人都想过“等我有了钱以后就可以怎么样怎么样”。在人们的想象中，“有钱”代表自由、独立、随心所欲——夏天可以到海边度假；冬天可以到山上去滑雪。然而，当人们果真富有了，却发现自己根本无法去实现这些梦想——理由永远只有一个：“没时间！”不少高收入的人，几乎都是工作狂。看来，“有钱”和“有闲”永远难以两全。难怪有人说：“当你年轻、没钱时，希望能用时间去换金钱；当你有钱后，却很难再用金钱买回时间。”\n\n上文主要谈什么？"
+          }
+        ]
+      }
+    }
+  ]
+}

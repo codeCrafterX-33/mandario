@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync, readdirSync } from "node:fs";
+import { HSK56_PAPER_CODES } from "../lib/hsk56-paper-codes";
 import { answerReviewFor } from "../lib/hsk-answer-review";
 import { mapStoredQuestions, type StoredQuestion } from "../lib/exam-questions";
 import { scoreExamAttempt } from "../lib/exam-scoring";
@@ -35,7 +36,9 @@ test("every imported question has bilingual post-submission review", () => {
       }
     }
   }
-  assert.deepEqual({questions, listening, reading, machine}, {questions:6430, listening:3520, reading:2910, machine:105});
+  const advanced5=HSK56_PAPER_CODES.filter(code=>code[1]==="5").length;
+  const advanced6=HSK56_PAPER_CODES.filter(code=>code[1]==="6").length;
+  assert.deepEqual({questions, listening, reading, machine}, {questions:6430+90*advanced5+100*advanced6, listening:3520+45*advanced5+50*advanced6, reading:2910+45*advanced5+50*advanced6, machine:105});
 });
 
 test("review dataset is connected only after result ownership and completion checks", () => {

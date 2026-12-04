@@ -36,15 +36,24 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
 
   if (cloudUrl) {
     try {
-      const upstream = await fetch(cloudUrl, { signal: AbortSignal.timeout(20000) });
+      const range = file.endsWith(".mp3") ? request.headers.get("range") : null;
+      const upstream = await fetch(cloudUrl, {
+        signal: AbortSignal.timeout(20000),
+        ...(range ? { headers: { Range: range } } : {}),
+      });
+      if (upstream.status === 416) return new Response(null, { status: 416,
+        headers: upstream.headers.has("content-range") ? { "Content-Range": upstream.headers.get("content-range")! } : {},
+      });
       if (!upstream.ok) return new Response("Exam media unavailable", { status: 502 });
       const contentType = file.endsWith(".mp3")
         ? "audio/mpeg"
         : upstream.headers.get("content-type") || "image/webp";
-      return new Response(upstream.body, { headers: {
+      return new Response(upstream.body, { status: upstream.status === 206 ? 206 : 200, headers: {
         "Content-Type": contentType,
         "Cache-Control": file.endsWith(".webp") ? "private, max-age=3600" : "private, max-age=300",
         "X-Content-Type-Options": "nosniff",
+        ...(upstream.headers.get("content-range") ? { "Content-Range": upstream.headers.get("content-range")! } : {}),
+        ...(upstream.headers.get("accept-ranges") ? { "Accept-Ranges": upstream.headers.get("accept-ranges")! } : {}),
         ...(upstream.headers.get("content-length") ? { "Content-Length": upstream.headers.get("content-length")! } : {}),
       } });
     } catch { return new Response("Exam media unavailable", { status: 502 }); }

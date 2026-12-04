@@ -106,3 +106,19 @@ test("exam media middleware returns 503 without Clerk while preserving public lo
   const preview = middleware.default(new NextRequest("http://localhost/learn"), {});
   assert.equal(preview.headers.get("x-middleware-next"), "1");
 });
+
+test('cloud listening audio preserves seeking ranges and unsatisfiable-range responses', async () => {
+  const originalFetch=globalThis.fetch;
+  try {
+    const {get}=await handler({cloudUrl:'https://media.example/audio.mp3',attempt:false});
+    globalThis.fetch=async (_input,init)=>{
+      assert.equal(new Headers(init?.headers).get('range'),'bytes=2-5');
+      return new Response('2345',{status:206,headers:{'content-range':'bytes 2-5/10','accept-ranges':'bytes','content-length':'4'}});
+    };
+    const audioParams=Promise.resolve({slug:'hsk-6-h61001',file:'listening.mp3'});
+    const response=await get(request('bytes=2-5'),{params:audioParams});
+    assert.equal(response.status,206);assert.equal(response.headers.get('content-range'),'bytes 2-5/10');assert.equal(response.headers.get('content-type'),'audio/mpeg');assert.equal(await response.text(),'2345');
+    globalThis.fetch=async ()=>new Response(null,{status:416,headers:{'content-range':'bytes */10'}});
+    const rejected=await get(request('bytes=100-'),{params:audioParams});assert.equal(rejected.status,416);assert.equal(rejected.headers.get('content-range'),'bytes */10');
+  }finally{globalThis.fetch=originalFetch;}
+});

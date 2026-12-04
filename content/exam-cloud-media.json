@@ -74667,5 +74667,301 @@
     "format": "webp",
     "bytes": 4126,
     "assetId": "b5a16666b645d021006078b3b002c246"
+  },
+  "/api/exam-media/hsk-5-h50000/listening.mp3": {
+    "publicId": "mandario/exams/audio/7c99f05f3c548844e13abd5b0c3edf6cba0019d40c621811f570ca581deea199",
+    "version": 1796417864,
+    "format": "mp3",
+    "bytes": 14283589,
+    "assetId": "dba3c8a73478ba444fc0d523d20be815",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51001/listening.mp3": {
+    "publicId": "mandario/exams/audio/16c651f718242bbac4aea1afc6a6ba35c537400832fe0c0cb37c98c63817323c",
+    "version": 1796417863,
+    "format": "mp3",
+    "bytes": 14527971,
+    "assetId": "d836ffda55c9e747bf08808a6b8242dc",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51002/listening.mp3": {
+    "publicId": "mandario/exams/audio/a5707ae5da4d23860f33d51561119ef0be2fa3d5ff59966554047704fef7ad10",
+    "version": 1796417866,
+    "format": "mp3",
+    "bytes": 14865266,
+    "assetId": "68f3b553695529c9e78a48ac3a328dba",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51003/listening.mp3": {
+    "publicId": "mandario/exams/audio/eb65446819887b8972669553c28f1cb8da82e95335a1961b2cb2f38f7ae9ac63",
+    "version": 1796417865,
+    "format": "mp3",
+    "bytes": 14947813,
+    "assetId": "b361e6e85713f37c59508569082c814a",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51004/listening.mp3": {
+    "publicId": "mandario/exams/audio/2777804134b50c36edc5fbea7a3450ab1cc2dc7f967e511e0418c8383a2ba7c9",
+    "version": 1796417866,
+    "format": "mp3",
+    "bytes": 14801318,
+    "assetId": "0445dcbc3ea3b1de49957d28b0e527b4",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51005/listening.mp3": {
+    "publicId": "mandario/exams/audio/0fc828023b5ad44c7c5d0b56f0ed9c7fe6ad493d722fe64dce55bd34603cff36",
+    "version": 1796417865,
+    "format": "mp3",
+    "bytes": 14831202,
+    "assetId": "c92c37426dda6dad5513749100760df2",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51007/listening.mp3": {
+    "publicId": "mandario/exams/audio/ee6d67c2578277de06f12344c2972f32f91956e533738a7cf87663d221e7f4ec",
+    "version": 1796417865,
+    "format": "mp3",
+    "bytes": 14807709,
+    "assetId": "7d2debfe76e841975d3630d21a55c336",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51009/listening.mp3": {
+    "publicId": "mandario/exams/audio/f4f27cab3094de1060bfad56b98d6256aa47bbab0817dbc6fddf3149e1dfcee5",
+    "version": 1796417865,
+    "format": "mp3",
+    "bytes": 14883642,
+    "assetId": "1a4fb6895217c557c23eba7590d8e93b",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51110/listening.mp3": {
+    "publicId": "mandario/exams/audio/9056e6cea9900f21073cbc7753100ba0158be2bf1887ad4788ebdec78e6a3aae",
+    "version": 1796417886,
+    "format": "mp3",
+    "bytes": 14475301,
+    "assetId": "f3d4eceddb461319a1e6c7fed948ebe7",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51111/listening.mp3": {
+    "publicId": "mandario/exams/audio/6086ee62081e0532b86f1d8479e11930763c523e75ea752cba28f844d55dbca3",
+    "version": 1796417878,
+    "format": "mp3",
+    "bytes": 14819072,
+    "assetId": "9c6c2e5af8f68864ba38168690f80ad8",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51218/listening.mp3": {
+    "publicId": "mandario/exams/audio/ad5625c772bc20083c6a037027b2a03e5736114ce497808ebe3bfcd7343bfd1b",
+    "version": 1796417884,
+    "format": "mp3",
+    "bytes": 14584937,
+    "assetId": "613743d09bba5733fd085b0f3b7f12cb",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51219/listening.mp3": {
+    "publicId": "mandario/exams/audio/e0c91da92ac79a4a97658fe81c3e93d914008b2b69cfdf9a549f2cd07b911f16",
+    "version": 1796417881,
+    "format": "mp3",
+    "bytes": 14670410,
+    "assetId": "72085c6358f2e5c26f8cd78c65210591",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51220/listening.mp3": {
+    "publicId": "mandario/exams/audio/06b221005fab8c6ed53e8bf370082441d1cd5f9b12c51f8fc5a238177949f48d",
+    "version": 1796417887,
+    "format": "mp3",
+    "bytes": 14731675,
+    "assetId": "1e4747e81615269c3dcf1737d53ada21",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51327/listening.mp3": {
+    "publicId": "mandario/exams/audio/19d5d362b7a96769c297aefa53606093c007d1c04cfe0be5997b44dc11e5694b",
+    "version": 1796417884,
+    "format": "mp3",
+    "bytes": 14373259,
+    "assetId": "73ed0f45222c2a66db7d2a6057ff7a43",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51328/listening.mp3": {
+    "publicId": "mandario/exams/audio/8f942c9c06a21c9f91ae43eb8248a86619790542d2d145008dbf5dc17e0b63f2",
+    "version": 1796417887,
+    "format": "mp3",
+    "bytes": 14324758,
+    "assetId": "79a0b75177c0fab4c9e957f2f89dfdc2",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51329/listening.mp3": {
+    "publicId": "mandario/exams/audio/ae5590904c44281b29ee2dbfd71384befda1adf816278e668992ac13f75e5bec",
+    "version": 1796417888,
+    "format": "mp3",
+    "bytes": 14387660,
+    "assetId": "2daae864137b823bea13398cb13485e8",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-5-h51330/listening.mp3": {
+    "publicId": "mandario/exams/audio/f9d564c8776e5ad391711186e1d981ac3adc4b704407fb66b13666eceb69cfa1",
+    "version": 1796417897,
+    "format": "mp3",
+    "bytes": 14318906,
+    "assetId": "a75f737d999c89c00ab6485d829d5a1a",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61000/listening.mp3": {
+    "publicId": "mandario/exams/audio/ff1adc7a69d315c1e2b0b97946e8f72d9ea2783a8400735ed23b7956ab4e8224",
+    "version": 1796417908,
+    "format": "mp3",
+    "bytes": 17366456,
+    "assetId": "30b63d82728428ee84d0cc32cb08e8a3",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61001/listening.mp3": {
+    "publicId": "mandario/exams/audio/b76c72319431fdfe521f485572b750a3ff622e7ca5e5b6746ea44ecdb5616904",
+    "version": 1796417914,
+    "format": "mp3",
+    "bytes": 17304389,
+    "assetId": "7e8adac74470a1768121463989ddfb0e",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61002/listening.mp3": {
+    "publicId": "mandario/exams/audio/90ec104dd48c99b4bf0cab133e1164eafdc52ea11a9befd7e0038bd5a326f343",
+    "version": 1796417914,
+    "format": "mp3",
+    "bytes": 17438553,
+    "assetId": "51d71eae17417a2f34cf1bc31aec0565",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61003/listening.mp3": {
+    "publicId": "mandario/exams/audio/03cae3ea25d6ffb2e63c2f57b742e37bf6d2b63ecfe0baeabced432ba91a84c1",
+    "version": 1796417918,
+    "format": "mp3",
+    "bytes": 17337616,
+    "assetId": "5664d30fed6d3bb0ce4e9639b1cd8d98",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61004/listening.mp3": {
+    "publicId": "mandario/exams/audio/c39620fd87069ae9b44bce15cb11bca22c6ec0ea05ac2855c508e544e1e10206",
+    "version": 1796417928,
+    "format": "mp3",
+    "bytes": 17421157,
+    "assetId": "36e99c8b65299ade4a152e56086ef64a",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61005/listening.mp3": {
+    "publicId": "mandario/exams/audio/a63046a503f60fa2d289053c1b17c4a606a726cd995ed3b9ed9accf541c85c04",
+    "version": 1796417919,
+    "format": "mp3",
+    "bytes": 17439756,
+    "assetId": "92a386934bdbcdf48035e5b37200f9ef",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61006/listening.mp3": {
+    "publicId": "mandario/exams/audio/b659bba6e4c4e123c70801a8a5c96f607ef6396c102bc2befdd89266b7dc2fe7",
+    "version": 1796417929,
+    "format": "mp3",
+    "bytes": 17327376,
+    "assetId": "2f403b47792b2a8dc4a95766cf3e6096",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61007/listening.mp3": {
+    "publicId": "mandario/exams/audio/0cf52888f7b867ce5aafc2b1dfe56ffa1fc2105a350a7d35c1d6e498757dcaaf",
+    "version": 1796417938,
+    "format": "mp3",
+    "bytes": 17271579,
+    "assetId": "51683bb9246931020f707893ec585a1e",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61008/listening.mp3": {
+    "publicId": "mandario/exams/audio/3e782503e9f1691bd9443890812218a32e03fae2e823f3b86b585db83d7b3216",
+    "version": 1796417953,
+    "format": "mp3",
+    "bytes": 17363961,
+    "assetId": "5fa7aaac52f7f918b89ec32ea2703351",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61009/listening.mp3": {
+    "publicId": "mandario/exams/audio/bf91c25ff9b3e986c60b5acd27aad9d6f2064dead11565482ed2d9bba902f524",
+    "version": 1796417954,
+    "format": "mp3",
+    "bytes": 17358736,
+    "assetId": "a00ce0b5b7a16cb4fac6e3edb123de15",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61110/listening.mp3": {
+    "publicId": "mandario/exams/audio/afa96543161223cbfaeee3775551a37c21e28b6183768f2a7f4bb1de81829a6b",
+    "version": 1796417952,
+    "format": "mp3",
+    "bytes": 17248042,
+    "assetId": "a720f2ba4a4b87628fbe0fdfb3b6a783",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61111/listening.mp3": {
+    "publicId": "mandario/exams/audio/171ec09a21a22afb9d9a112f656f954d414b259acf50c5f83355c10d79398029",
+    "version": 1796417956,
+    "format": "mp3",
+    "bytes": 17367996,
+    "assetId": "88e556ac29e3040518b023b75bda9b44",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61218/listening.mp3": {
+    "publicId": "mandario/exams/audio/aaca75b39a5a5fae4cdab28e95dad23e5d649c797ad184d6ea04abf0db9ce803",
+    "version": 1796417955,
+    "format": "mp3",
+    "bytes": 17350782,
+    "assetId": "cd910311a2027a4de23975d61cae5832",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61219/listening.mp3": {
+    "publicId": "mandario/exams/audio/cc17f9cc6588f033f1e1792a1063e6b57f97f6e05c76c1a88490f745cf62d1c2",
+    "version": 1796417958,
+    "format": "mp3",
+    "bytes": 17340542,
+    "assetId": "5629c0aae0bad3b9c8e3959745d6070e",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61220/listening.mp3": {
+    "publicId": "mandario/exams/audio/3b26978f67ae7a5a9e176b7be66da3ae5b814481cc97e1506f1957f90e684b85",
+    "version": 1796417961,
+    "format": "mp3",
+    "bytes": 17117561,
+    "assetId": "c3f2f301b12c635204313cfb1c829b5c",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61221/listening.mp3": {
+    "publicId": "mandario/exams/audio/1f1ce673e536e51b526f3c5a4b435f9d67bd5e673bd7b32899702cfc39fcda6d",
+    "version": 1796417976,
+    "format": "mp3",
+    "bytes": 17080780,
+    "assetId": "0032dad0eb80011dc6193bf33f6f4403",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61327/listening.mp3": {
+    "publicId": "mandario/exams/audio/1bd4a729a0af51e4c761d7211aef021125a625d8f7755556d094fefc9744ee04",
+    "version": 1796417988,
+    "format": "mp3",
+    "bytes": 16801584,
+    "assetId": "0ec78c776c8c0f66de1924b9332da49e",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61328/listening.mp3": {
+    "publicId": "mandario/exams/audio/ed86b259132aea24f1883fa89be039e290ba8da4644a05ed5fd3c2a6357e0ba9",
+    "version": 1796417989,
+    "format": "mp3",
+    "bytes": 17016415,
+    "assetId": "70d14ac50c43c772feb88382dbfb9aff",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61329/listening.mp3": {
+    "publicId": "mandario/exams/audio/deabc909e3992b1c4f7c6e9214094ec8af6a7d3b4eaf334dd0ec2086f83a7b91",
+    "version": 1796418016,
+    "format": "mp3",
+    "bytes": 16981825,
+    "assetId": "04bfbd1a7a71c4bba6eb085ea8cfc27b",
+    "resourceType": "video"
+  },
+  "/api/exam-media/hsk-6-h61330/listening.mp3": {
+    "publicId": "mandario/exams/audio/0db384c2a80c1eabccc1a0887081f634df14260be9789d444475f3ad7cba8812",
+    "version": 1796417990,
+    "format": "mp3",
+    "bytes": 17009100,
+    "assetId": "7e6400d5a315e18ee83267d1eb2e1024",
+    "resourceType": "video"
   }
 }
