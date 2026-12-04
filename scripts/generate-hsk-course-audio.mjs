@@ -157,6 +157,13 @@ export function collectTrackClips(trackId = "hsk-1") {
     }
   }
 
+  const unitCheckpointsPath = path.join(cfg.lessonsDir, "..", "unit-checkpoints.json");
+  if (fs.existsSync(unitCheckpointsPath)) {
+    for (const checkpoint of JSON.parse(fs.readFileSync(unitCheckpointsPath, "utf8"))) {
+      for (const question of checkpoint.questions) add(question.audioText, "female");
+    }
+  }
+
   return Array.from(clips.values()).sort((a, b) =>
     `${a.role}:${a.text}`.localeCompare(`${b.role}:${b.text}`),
   );
@@ -192,7 +199,7 @@ function formatSsmlText(text) {
   return escapeXml(text);
 }
 
-const ISOLATED_PRONUNCIATIONS = { "你": "ni 3", "我": "wo 3", "得": "de 5" };
+const ISOLATED_PRONUNCIATIONS = { "你": "ni 3", "我": "wo 3", "得": "de 5", "过": "guo 5", "长": "chang 2", "着": "zhe 5", "只": "zhi 3" };
 
 export function buildAzureSsml(voice, text) {
   const pronunciation = ISOLATED_PRONUNCIATIONS[text];

@@ -1,0 +1,1033 @@
+{
+  "number": 10,
+  "subtitle": "Describe changing weather, choose what to wear, and adapt a plan without losing the good part.",
+  "goals": [
+    "Connect an unexpected contrast with 虽然…但是….",
+    "Distinguish an ongoing action from a continuing state with 着.",
+    "Discuss a possibility with 可能 and a prediction with 会."
+  ],
+  "words": [
+    {
+      "hanzi": "虽然",
+      "pinyin": "suī rán",
+      "meaning": "although",
+      "pos": "conj.",
+      "hint": "Introduce the situation that makes the result surprising.",
+      "example": {
+        "zh": "虽然下雪，但是不冷。",
+        "pinyin": "suī rán xià xuě ， dàn shì bù lěng 。",
+        "en": "Although it is snowing, it is not cold."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "但是",
+      "pinyin": "dàn shì",
+      "meaning": "but",
+      "pos": "conj.",
+      "hint": "Introduce a contrasting result.",
+      "example": {
+        "zh": "今天很冷，但是我想出去。",
+        "pinyin": "jīn tiān hěn lěng ， dàn shì wǒ xiǎng chū qù 。",
+        "en": "It is cold today, but I want to go out."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "meaning": "sunny; clear",
+      "pos": "adj.",
+      "hint": "晴天 means a clear day.",
+      "example": {
+        "zh": "明天是晴天。",
+        "pinyin": "míng tiān shì qíng tiān 。",
+        "en": "Tomorrow will be sunny."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "阴",
+      "pinyin": "yīn",
+      "meaning": "overcast",
+      "pos": "adj.",
+      "hint": "阴天 is cloudy without necessarily raining.",
+      "example": {
+        "zh": "今天是阴天。",
+        "pinyin": "jīn tiān shì yīn tiān 。",
+        "en": "Today is overcast."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "meaning": "snow",
+      "pos": "n.",
+      "hint": "下雪 means to snow.",
+      "example": {
+        "zh": "外面下雪了。",
+        "pinyin": "wài miàn xià xuě le 。",
+        "en": "It has started snowing outside."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kě néng",
+      "meaning": "possibly; may",
+      "pos": "adv.",
+      "hint": "Place before the predicted action.",
+      "example": {
+        "zh": "下午可能下雪。",
+        "pinyin": "xià wǔ kě néng xià xuě 。",
+        "en": "It may snow this afternoon."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "meaning": "continuing-state marker",
+      "pos": "part.",
+      "hint": "Read zhe lightly after the verb.",
+      "example": {
+        "zh": "她穿着红衣服。",
+        "pinyin": "tā chuān zhe hóng yī fu 。",
+        "en": "She is wearing red clothes."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "meaning": "white",
+      "pos": "adj.",
+      "hint": "白色 names the colour white.",
+      "example": {
+        "zh": "雪是白的。",
+        "pinyin": "xuě shì bái de 。",
+        "en": "Snow is white."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "黑",
+      "pinyin": "hēi",
+      "meaning": "black",
+      "pos": "adj.",
+      "hint": "黑色 names the colour black.",
+      "example": {
+        "zh": "他穿着黑衣服。",
+        "pinyin": "tā chuān zhe hēi yī fu 。",
+        "en": "He is wearing black clothes."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "meaning": "red",
+      "pos": "adj.",
+      "hint": "红色 names the colour red.",
+      "example": {
+        "zh": "我喜欢红色。",
+        "pinyin": "wǒ xǐ huan hóng sè 。",
+        "en": "I like red."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "颜色",
+      "pinyin": "yán sè",
+      "meaning": "colour",
+      "pos": "n.",
+      "hint": "Review a choice using 什么颜色.",
+      "example": {
+        "zh": "你穿什么颜色的衣服？",
+        "pinyin": "nǐ chuān shén me yán sè de yī fu ？",
+        "en": "What colour clothes are you wearing?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "meaning": "wear; put on",
+      "pos": "v.",
+      "hint": "穿着 describes the resulting state of wearing.",
+      "example": {
+        "zh": "今天多穿一点儿。",
+        "pinyin": "jīn tiān duō chuān yì diǎn ér 。",
+        "en": "Wear a little more today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "虽然……但是……",
+      "pinyin": "suī rán … … dàn shì … …",
+      "meaning": "although…but…",
+      "pos": "pattern",
+      "hint": "Both parts can appear together naturally in Chinese.",
+      "example": {
+        "zh": "虽然天气不好，但是我们很高兴。",
+        "pinyin": "suī rán tiān qì bù hǎo ， dàn shì wǒ men hěn gāo xìng 。",
+        "en": "Although the weather is poor, we are happy."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "风",
+      "pinyin": "fēng",
+      "meaning": "wind",
+      "pos": "n.",
+      "hint": "有风 describes windy weather.",
+      "example": {
+        "zh": "今天有风。",
+        "pinyin": "jīn tiān yǒu fēng 。",
+        "en": "It is windy today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "雨伞",
+      "pinyin": "yǔ sǎn",
+      "meaning": "umbrella",
+      "pos": "n.",
+      "hint": "雨 is rain; 伞 is umbrella.",
+      "example": {
+        "zh": "我的雨伞在门旁边。",
+        "pinyin": "wǒ de yǔ sǎn zài mén páng biān 。",
+        "en": "My umbrella is beside the door."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yí dìng",
+      "meaning": "certainly; definitely",
+      "pos": "adv.",
+      "hint": "Compare certainty with possibility expressed by 可能.",
+      "example": {
+        "zh": "他明天一定来。",
+        "pinyin": "tā míng tiān yí dìng lái 。",
+        "en": "He will definitely come tomorrow."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418802/mandario/course-images/hsk-2/weather-119c2a90ede9.webp",
+        "alt": "Friends in warm clothes looking at snow through a window."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "Clear weather",
+        "badge": "Second tone",
+        "chinese": "晴",
+        "meaning": "sunny",
+        "hint": "晴 rises; the 日 component connects it to daylight.",
+        "id": "hsk2-l10-sound1",
+        "pinyin": "qíng"
+      },
+      {
+        "label": "An eye",
+        "badge": "Neutral ending",
+        "chinese": "眼睛",
+        "meaning": "eyes",
+        "hint": "睛 is light in 眼睛; compare the left-hand component.",
+        "id": "hsk2-l10-sound2",
+        "pinyin": "yǎn jing"
+      },
+      {
+        "label": "Wearing",
+        "badge": "Light marker",
+        "chinese": "穿着",
+        "meaning": "be wearing",
+        "hint": "着 is a light zhe after 穿.",
+        "id": "hsk2-l10-sound3",
+        "pinyin": "chuān zhe"
+      }
+    ],
+    "tipTitle": "Hear a continuing state",
+    "tipBody": "她穿着红衣服。虽然下雪，但是不冷。",
+    "tipAudioText": "她穿着红衣服。虽然下雪，但是不冷。"
+  },
+  "grammar": [
+    {
+      "title": "虽然…但是…",
+      "formula": "虽然 + situation，但是 + contrast",
+      "summary": "State a situation, then a result that goes against the expectation. Chinese can use both markers together.",
+      "examples": [
+        {
+          "zh": "虽然下雪，但是不冷。",
+          "pinyin": "suī rán xià xuě ， dàn shì bù lěng 。",
+          "en": "Although it is snowing, it is not cold."
+        },
+        {
+          "zh": "虽然他很忙，但是每天都运动。",
+          "pinyin": "suī rán tā hěn máng ， dàn shì měi tiān dōu yùn dòng 。",
+          "en": "Although he is busy, he exercises every day."
+        }
+      ],
+      "watchOut": "Use 因为…所以… for cause and result; use 虽然…但是… for contrast.",
+      "id": "hsk2-l10-g1"
+    },
+    {
+      "title": "着 continuing state",
+      "formula": "Verb + 着 + object",
+      "summary": "着 describes a state that continues after or alongside an action. 穿着衣服 describes wearing clothes; 正在穿衣服 describes putting them on.",
+      "examples": [
+        {
+          "zh": "她穿着红衣服。",
+          "pinyin": "tā chuān zhe hóng yī fu 。",
+          "en": "She is wearing red clothes."
+        },
+        {
+          "zh": "门开着。",
+          "pinyin": "mén kāi zhe 。",
+          "en": "The door is open."
+        }
+      ],
+      "watchOut": "Do not use 着 as a general replacement for 正在.",
+      "id": "hsk2-l10-g2"
+    },
+    {
+      "title": "可能",
+      "formula": "Subject / time + 可能 + action",
+      "summary": "可能 presents a possibility without certainty.",
+      "examples": [
+        {
+          "zh": "下午可能下雪。",
+          "pinyin": "xià wǔ kě néng xià xuě 。",
+          "en": "It may snow this afternoon."
+        },
+        {
+          "zh": "他可能在家。",
+          "pinyin": "tā kě néng zài jiā 。",
+          "en": "He may be at home."
+        }
+      ],
+      "watchOut": "可能 is not a promise that the event will happen.",
+      "id": "hsk2-l10-g3"
+    },
+    {
+      "title": "会 vs 要",
+      "formula": "会 + prediction / 要 + intention or approaching change",
+      "summary": "会 can predict an event; 要 can express an intention or an approaching change when paired with 了.",
+      "examples": [
+        {
+          "zh": "明天会很冷。",
+          "pinyin": "míng tiān huì hěn lěng 。",
+          "en": "It will be cold tomorrow."
+        },
+        {
+          "zh": "要下雪了。",
+          "pinyin": "yào xià xuě le 。",
+          "en": "It is about to snow."
+        }
+      ],
+      "watchOut": "会 also describes learned ability in other contexts. Choose the meaning from the sentence.",
+      "id": "hsk2-l10-g4"
+    },
+    {
+      "title": "不是…吗 review",
+      "formula": "不是 + remembered statement + 吗？",
+      "summary": "Check something you thought was true before adapting a plan.",
+      "examples": [
+        {
+          "zh": "你不是说今天是晴天吗？",
+          "pinyin": "nǐ bú shì shuō jīn tiān shì qíng tiān ma ？",
+          "en": "Didn’t you say today would be sunny?"
+        },
+        {
+          "zh": "你不是有雨伞吗？",
+          "pinyin": "nǐ bú shì yǒu yǔ sǎn ma ？",
+          "en": "Don’t you have an umbrella?"
+        }
+      ],
+      "watchOut": "A neutral first question is 你有雨伞吗, without the reminder.",
+      "id": "hsk2-l10-g5"
+    }
+  ],
+  "pattern": {
+    "formula": "虽然 + situation，但是 + contrast",
+    "slots": [
+      {
+        "id": "weather",
+        "label": "Weather",
+        "options": [
+          {
+            "zh": "今天很冷",
+            "pinyin": "jīn tiān hěn lěng",
+            "en": "it is cold today"
+          },
+          {
+            "zh": "今天下雪",
+            "pinyin": "jīn tiān xià xuě",
+            "en": "it is snowing today"
+          }
+        ]
+      },
+      {
+        "id": "plan",
+        "label": "Your choice",
+        "options": [
+          {
+            "zh": "我想出去走走",
+            "pinyin": "wǒ xiǎng chū qù zǒu zǒu",
+            "en": "I want to go for a walk"
+          },
+          {
+            "zh": "我还想去学校",
+            "pinyin": "wǒ hái xiǎng qù xué xiào",
+            "en": "I still want to go to school"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "虽然{weather}，但是{plan}。",
+    "pinyinTemplate": "Suīrán {weather}, dànshì {plan}.",
+    "enTemplate": "Although {weather}, {plan}.",
+    "noteTitle": "Name the surprising choice",
+    "noteBody": "The second part contrasts with what someone might expect from the weather."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A different forecast",
+      "setting": "You and Lin An look out of the window.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "你不是说今天是晴天吗？怎么下雪了？",
+          "pinyin": "nǐ bú shì shuō jīn tiān shì qíng tiān ma ？ zěn me xià xuě le ？",
+          "english": "Didn’t you say today would be sunny? How come it is snowing?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "是啊，天气变了。下午可能还会下雪。",
+          "pinyin": "shì a ， tiān qì biàn le 。 xià wǔ kě néng hái huì xià xuě 。",
+          "english": "Yes, the weather has changed. It may keep snowing this afternoon."
+        },
+        {
+          "speaker": "You",
+          "chinese": "虽然下雪，但是不冷。我们出去走走吧。",
+          "pinyin": "suī rán xià xuě ， dàn shì bù lěng 。 wǒ men chū qù zǒu zǒu ba 。",
+          "english": "Although it is snowing, it is not cold. Let’s go for a walk.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "好，多穿一点儿。",
+          "pinyin": "hǎo ， duō chuān yì diǎn ér 。",
+          "english": "Okay, wear a little more."
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Find a friend",
+      "setting": "You look for Gao Ming outside the station.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "我已经到了。你在哪儿？",
+          "pinyin": "wǒ yǐ jīng dào le 。 nǐ zài nǎ ér ？",
+          "english": "I have arrived. Where are you?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我在门旁边，穿着红衣服。",
+          "pinyin": "wǒ zài mén páng biān ， chuān zhe hóng yī fu 。",
+          "english": "I am beside the door, wearing red clothes.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "看见你了！你的雨伞是什么颜色的？",
+          "pinyin": "kàn jiàn nǐ le ！ nǐ de yǔ sǎn shì shén me yán sè de ？",
+          "english": "I can see you! What colour is your umbrella?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "是黑的。虽然有点儿小，但是我们两个人可以一起用。",
+          "pinyin": "shì hēi de 。 suī rán yǒu diǎn er xiǎo ， dàn shì wǒ men liǎng gè rén kě yǐ yì qǐ yòng 。",
+          "english": "It is black. Although it is a little small, the two of us can use it together.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "meaning": "white",
+      "focus": "A short falling stroke above a framed interior.",
+      "strokeNote": "Write the short top stroke, left side, top-right frame, inner bar, then the bottom.",
+      "paths": [
+        "M100 25 L80 50",
+        "M55 50 L55 175",
+        "M55 50 L150 50 L150 175",
+        "M55 110 L150 110",
+        "M55 175 L150 175"
+      ]
+    },
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "meaning": "sun; day",
+      "focus": "Frame before the inner bar and baseline.",
+      "strokeNote": "Keep the frame slightly wider than 目.",
+      "paths": [
+        "M55 30 L55 175",
+        "M55 30 L150 30 L150 175",
+        "M55 100 L150 100",
+        "M55 175 L150 175"
+      ]
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaning": "open",
+      "focus": "Two bars before the left falling and right vertical.",
+      "strokeNote": "The lower horizontal crosses both final strokes.",
+      "paths": [
+        "M45 40 L155 40",
+        "M25 95 L175 95",
+        "M75 40 Q75 135 40 175",
+        "M130 40 L130 180"
+      ]
+    },
+    {
+      "hanzi": "衣",
+      "pinyin": "yī",
+      "meaning": "clothes",
+      "focus": "Dot and horizontal before the lower strokes.",
+      "strokeNote": "Write the left falling stroke, vertical-rising stroke, short falling stroke and long right fall.",
+      "paths": [
+        "M95 20 L110 40",
+        "M30 60 L170 60",
+        "M100 60 Q75 115 25 145",
+        "M75 105 L75 180 L115 150",
+        "M165 85 L120 120",
+        "M105 90 Q130 145 180 175"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “Although it is snowing, it is not cold.”",
+      "english": "Although it is snowing, it is not cold.",
+      "tokens": [
+        {
+          "zh": "虽然",
+          "pinyin": "suī rán"
+        },
+        {
+          "zh": "下雪，",
+          "pinyin": "xià xuě ，"
+        },
+        {
+          "zh": "但是",
+          "pinyin": "dàn shì"
+        },
+        {
+          "zh": "不冷。",
+          "pinyin": "bù lěng 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "虽然 introduces the situation and 但是 introduces the contrast.",
+      "id": "hsk2-l10-b1"
+    },
+    {
+      "prompt": "Say “She is wearing red clothes.”",
+      "english": "She is wearing red clothes.",
+      "tokens": [
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "穿着",
+          "pinyin": "chuān zhe"
+        },
+        {
+          "zh": "红衣服。",
+          "pinyin": "hóng yī fu 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "着 describes the continuing state of wearing clothes.",
+      "id": "hsk2-l10-b2"
+    },
+    {
+      "prompt": "Say “It may snow this afternoon.”",
+      "english": "It may snow this afternoon.",
+      "tokens": [
+        {
+          "zh": "下午",
+          "pinyin": "xià wǔ"
+        },
+        {
+          "zh": "可能",
+          "pinyin": "kě néng"
+        },
+        {
+          "zh": "下雪。",
+          "pinyin": "xià xuě 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The time comes before the possibility and event.",
+      "id": "hsk2-l10-b3"
+    },
+    {
+      "prompt": "Say “The door is open.”",
+      "english": "The door is open.",
+      "tokens": [
+        {
+          "zh": "门",
+          "pinyin": "mén"
+        },
+        {
+          "zh": "开",
+          "pinyin": "kāi"
+        },
+        {
+          "zh": "着。",
+          "pinyin": "zhe 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "着 follows the verb to describe an ongoing state.",
+      "id": "hsk2-l10-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Express a contrast.",
+      "sentenceBefore": "虽然下雪，",
+      "sentenceAfter": "不冷。",
+      "options": [
+        {
+          "text": "但是",
+          "explanation": "但是 introduces the unexpected contrast."
+        },
+        {
+          "text": "所以",
+          "explanation": "所以 would introduce a result rather than a contrast."
+        },
+        {
+          "text": "因为",
+          "explanation": "因为 introduces a reason."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l10-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Describe the state of wearing clothes.",
+      "sentenceBefore": "她穿",
+      "sentenceAfter": "红衣服。",
+      "options": [
+        {
+          "text": "得",
+          "explanation": "得 introduces a degree complement instead."
+        },
+        {
+          "text": "比",
+          "explanation": "比 introduces a comparison reference."
+        },
+        {
+          "text": "着",
+          "explanation": "着 describes the continuing state."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l10-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "What colour are the clothes?",
+      "audioText": "她穿着红衣服。",
+      "options": [
+        {
+          "text": "White",
+          "explanation": "白 names white, not the colour heard."
+        },
+        {
+          "text": "Red",
+          "explanation": "红 names the colour red."
+        },
+        {
+          "text": "Black",
+          "explanation": "黑 names black, not the colour heard."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l10-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "How certain is the forecast?",
+      "audioText": "下午可能下雪。",
+      "options": [
+        {
+          "text": "Snow is possible",
+          "explanation": "可能 leaves the prediction uncertain."
+        },
+        {
+          "text": "Snow is impossible",
+          "explanation": "The speaker does not deny the possibility."
+        },
+        {
+          "text": "It snowed last year",
+          "explanation": "This is about this afternoon."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l10-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Agree to a walk despite the cold.",
+      "speakerLine": "今天很冷，你还想出去吗？",
+      "options": [
+        {
+          "text": "我的生日是明天。",
+          "explanation": "A birthday does not answer the proposed walk."
+        },
+        {
+          "text": "我姓林。",
+          "explanation": "A surname does not answer the proposed walk."
+        },
+        {
+          "text": "虽然很冷，但是我想走走。",
+          "explanation": "This acknowledges the cold and gives a contrasting choice."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l10-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Identify yourself by your clothes.",
+      "speakerLine": "你穿着什么颜色的衣服？",
+      "options": [
+        {
+          "text": "我想喝咖啡。",
+          "explanation": "A drink order does not identify clothing."
+        },
+        {
+          "text": "我穿着红衣服。",
+          "explanation": "This describes the clothing colour directly."
+        },
+        {
+          "text": "我没坐过船。",
+          "explanation": "An experience does not identify clothing."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l10-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which pair expresses contrast?",
+      "options": [
+        {
+          "text": "虽然 / 但是",
+          "explanation": "This pair links an unexpected contrast."
+        },
+        {
+          "text": "因为 / 所以",
+          "explanation": "This pair links cause and result."
+        },
+        {
+          "text": "从 / 到",
+          "explanation": "This pair marks a route."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l10-q1"
+    },
+    {
+      "prompt": "What does 穿着 describe?",
+      "options": [
+        {
+          "text": "Only putting clothes on right now",
+          "explanation": "正在穿衣服 focuses on that action."
+        },
+        {
+          "text": "Having worn something once",
+          "explanation": "That experience would use 过."
+        },
+        {
+          "text": "The state of wearing",
+          "explanation": "着 presents the continuing state."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l10-q2"
+    },
+    {
+      "prompt": "Which sentence leaves the forecast uncertain?",
+      "options": [
+        {
+          "text": "昨天下雪了。",
+          "explanation": "This reports a past event."
+        },
+        {
+          "text": "明天可能下雪。",
+          "explanation": "可能 marks a possibility."
+        },
+        {
+          "text": "明天一定下雪。",
+          "explanation": "一定 states certainty rather than possibility."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l10-q3"
+    },
+    {
+      "prompt": "Which word means overcast?",
+      "options": [
+        {
+          "text": "阴",
+          "explanation": "阴 describes an overcast sky."
+        },
+        {
+          "text": "晴",
+          "explanation": "晴 describes clear weather."
+        },
+        {
+          "text": "红",
+          "explanation": "红 is a colour."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l10-q4"
+    },
+    {
+      "prompt": "Which sentence describes an open door?",
+      "options": [
+        {
+          "text": "门正在开。",
+          "explanation": "This focuses on the opening action."
+        },
+        {
+          "text": "门很贵。",
+          "explanation": "This describes price, not openness."
+        },
+        {
+          "text": "门开着。",
+          "explanation": "开着 describes the continuing open state."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l10-q5"
+    },
+    {
+      "prompt": "What does 要下雪了 mean?",
+      "options": [
+        {
+          "text": "It snowed twice",
+          "explanation": "No experience count appears."
+        },
+        {
+          "text": "Snow is about to start",
+          "explanation": "要…了 signals an approaching change."
+        },
+        {
+          "text": "It never snows",
+          "explanation": "There is no negative here."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l10-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "下午可能下雪。",
+      "pinyin": "xià wǔ kě néng xià xuě 。",
+      "english": "It may snow this afternoon.",
+      "context": "Sharing an uncertain forecast."
+    }
+  ],
+  "trackId": "hsk-2",
+  "unitNumber": 3,
+  "slug": "hsk2-changing-skies",
+  "title": "When plans change",
+  "chinese": "虽然下雪但是不冷",
+  "pinyin": "suī rán xià xuě dàn shì bù lěng",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": true,
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "你不是说今天是晴天吗？怎么下雪了？",
+      "pinyin": "nǐ bú shì shuō jīn tiān shì qíng tiān ma ？ zěn me xià xuě le ？",
+      "english": "Didn’t you say today would be sunny? How come it is snowing?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "是啊，天气变了。下午可能还会下雪。",
+      "pinyin": "shì a ， tiān qì biàn le 。 xià wǔ kě néng hái huì xià xuě 。",
+      "english": "Yes, the weather has changed. It may keep snowing this afternoon."
+    },
+    {
+      "speaker": "You",
+      "chinese": "虽然下雪，但是不冷。我们出去走走吧。",
+      "pinyin": "suī rán xià xuě ， dàn shì bù lěng 。 wǒ men chū qù zǒu zǒu ba 。",
+      "english": "Although it is snowing, it is not cold. Let’s go for a walk.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "好，多穿一点儿。",
+      "pinyin": "hǎo ， duō chuān yì diǎn ér 。",
+      "english": "Okay, wear a little more."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l10-phonetics",
+      "kind": "phonetics",
+      "title": "Hear a continuing state",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l10-words",
+      "kind": "words",
+      "title": "Words for everyday life",
+      "eyebrow": "2 · 16 vocabulary cards",
+      "intro": "Explore each word, then practise recalling its pinyin."
+    },
+    {
+      "id": "hsk2-l10-grammar",
+      "kind": "grammar",
+      "title": "Patterns in context",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Read the patterns and compare the examples."
+    },
+    {
+      "id": "hsk2-l10-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each sentence aloud."
+    },
+    {
+      "id": "hsk2-l10-dialogue",
+      "kind": "dialogue",
+      "title": "Scene 1 · A different forecast",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l10-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l10-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l10-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Practise listening, sentence gaps, and replies."
+    },
+    {
+      "id": "hsk2-l10-challenge",
+      "kind": "challenge",
+      "title": "Lesson 10 checkpoint",
+      "eyebrow": "9 · Guided practice",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

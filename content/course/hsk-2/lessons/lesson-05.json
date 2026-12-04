@@ -1,0 +1,1051 @@
+{
+  "number": 5,
+  "subtitle": "Find a familiar landmark, compare distances, and agree on a route together.",
+  "goals": [
+    "Ask how far one place is from another with 离.",
+    "Describe a route with 从…到… and 往.",
+    "Use 还 to distinguish still waiting from doing something else as well."
+  ],
+  "words": [
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "meaning": "from",
+      "pos": "prep.",
+      "hint": "Put the starting point after 从.",
+      "example": {
+        "zh": "我从家走到学校。",
+        "pinyin": "wǒ cóng jiā zǒu dào xué xiào 。",
+        "en": "I walk from home to school."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "meaning": "arrive; reach; to",
+      "pos": "v./prep.",
+      "hint": "到 names a destination; after a verb it can show that you reached it.",
+      "example": {
+        "zh": "我已经到火车站了。",
+        "pinyin": "wǒ yǐ jīng dào huǒ chē zhàn le 。",
+        "en": "I have already reached the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "meaning": "away from",
+      "pos": "prep.",
+      "hint": "Pattern: A + 离 + B + distance.",
+      "example": {
+        "zh": "公司离火车站很近。",
+        "pinyin": "gōng sī lí huǒ chē zhàn hěn jìn 。",
+        "en": "The office is near the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "meaning": "near",
+      "pos": "adj.",
+      "hint": "Describe a short distance with 很近.",
+      "example": {
+        "zh": "我家离学校很近。",
+        "pinyin": "wǒ jiā lí xué xiào hěn jìn 。",
+        "en": "My home is near school."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "meaning": "far",
+      "pos": "adj.",
+      "hint": "Use 多远 to ask about distance.",
+      "example": {
+        "zh": "火车站离你家远吗？",
+        "pinyin": "huǒ chē zhàn lí nǐ jiā yuǎn ma ？",
+        "en": "Is the railway station far from your home?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "路",
+      "pinyin": "lù",
+      "meaning": "road; route",
+      "pos": "n.",
+      "hint": "走路 means to go on foot.",
+      "example": {
+        "zh": "从这条路可以走到学校。",
+        "pinyin": "cóng zhè tiáo lù kě yǐ zǒu dào xué xiào 。",
+        "en": "You can walk to school along this road."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "左边",
+      "pinyin": "zuǒ biān",
+      "meaning": "left side",
+      "pos": "n.",
+      "hint": "Choose a clear reference point when describing left and right.",
+      "example": {
+        "zh": "公共汽车在火车站左边。",
+        "pinyin": "gōng gòng qì chē zài huǒ chē zhàn zuǒ biān 。",
+        "en": "The bus is to the left of the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "右边",
+      "pinyin": "yòu biān",
+      "meaning": "right side",
+      "pos": "n.",
+      "hint": "右边 is the opposite of 左边.",
+      "example": {
+        "zh": "自行车在火车站右边。",
+        "pinyin": "zì xíng chē zài huǒ chē zhàn yòu biān 。",
+        "en": "The bicycle is to the right of the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "páng biān",
+      "meaning": "beside; next to",
+      "pos": "n.",
+      "hint": "Name the landmark before 旁边.",
+      "example": {
+        "zh": "公司在火车站旁边。",
+        "pinyin": "gōng sī zài huǒ chē zhàn páng biān 。",
+        "en": "The office is beside the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "meaning": "walk; go on foot",
+      "pos": "v.",
+      "hint": "走到 connects walking with reaching a place.",
+      "example": {
+        "zh": "我们走到火车站。",
+        "pinyin": "wǒ men zǒu dào huǒ chē zhàn 。",
+        "en": "We walk to the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "公共汽车",
+      "pinyin": "gōng gòng qì chē",
+      "meaning": "bus",
+      "pos": "n.",
+      "hint": "Use 坐 for travelling by bus.",
+      "example": {
+        "zh": "我们坐公共汽车去公司。",
+        "pinyin": "wǒ men zuò gōng gòng qì chē qù gōng sī 。",
+        "en": "We take the bus to the office."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "公司",
+      "pinyin": "gōng sī",
+      "meaning": "company; office",
+      "pos": "n.",
+      "hint": "A workplace destination: 去公司.",
+      "example": {
+        "zh": "我在这家公司上班。",
+        "pinyin": "wǒ zài zhè jiā gōng sī shàng bān 。",
+        "en": "I work at this company."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "火车站",
+      "pinyin": "huǒ chē zhàn",
+      "meaning": "railway station",
+      "pos": "n.",
+      "hint": "火车 is train; 站 is station.",
+      "example": {
+        "zh": "我在火车站等你。",
+        "pinyin": "wǒ zài huǒ chē zhàn děng nǐ 。",
+        "en": "I am waiting for you at the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "meaning": "towards",
+      "pos": "prep.",
+      "hint": "往 gives a direction without claiming arrival.",
+      "example": {
+        "zh": "往右边走。",
+        "pinyin": "wǎng yòu biān zǒu 。",
+        "en": "Walk towards the right."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "自行车",
+      "pinyin": "zì xíng chē",
+      "meaning": "bicycle",
+      "pos": "n.",
+      "hint": "自行车 is the vehicle; 骑自行车 means to ride it.",
+      "example": {
+        "zh": "我的自行车在那儿。",
+        "pinyin": "wǒ de zì xíng chē zài nà ér 。",
+        "en": "My bicycle is over there."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "meaning": "still; also",
+      "pos": "adv.",
+      "hint": "Context distinguishes continuing an action from adding another one.",
+      "example": {
+        "zh": "他还在火车站呢。",
+        "pinyin": "tā hái zài huǒ chē zhàn ne 。",
+        "en": "He is still at the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413942/mandario/course-images/hsk-2/transit-15d3a780b5b7.webp",
+        "alt": "A town street with a bus, a railway station, an office building and a bicycle."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "Near",
+        "badge": "Distance",
+        "chinese": "很近",
+        "meaning": "very near",
+        "hint": "近 is a falling fourth tone.",
+        "id": "hsk2-l5-sound1",
+        "pinyin": "hěn jìn"
+      },
+      {
+        "label": "Far",
+        "badge": "Distance",
+        "chinese": "很远",
+        "meaning": "very far",
+        "hint": "Keep 远 distinct from the sharper final in 近.",
+        "id": "hsk2-l5-sound2",
+        "pinyin": "hěn yuǎn"
+      },
+      {
+        "label": "Towards the right",
+        "badge": "Direction",
+        "chinese": "往右边走",
+        "meaning": "walk towards the right",
+        "hint": "Group 往右边 before the action 走.",
+        "id": "hsk2-l5-sound3",
+        "pinyin": "wǎng yòu biān zǒu"
+      }
+    ],
+    "tipTitle": "Hear the distance, then the direction",
+    "tipBody": "公司离火车站很近。往右边走。",
+    "tipAudioText": "公司离火车站很近。往右边走。"
+  },
+  "grammar": [
+    {
+      "title": "Distance: A 离 B",
+      "formula": "A + 离 + B + 很近 / 很远",
+      "summary": "离 introduces the reference place. Describe the distance afterwards; it is not the main verb for leaving.",
+      "examples": [
+        {
+          "zh": "公司离火车站很近。",
+          "pinyin": "gōng sī lí huǒ chē zhàn hěn jìn 。",
+          "en": "The office is near the railway station."
+        },
+        {
+          "zh": "你家离学校多远？",
+          "pinyin": "nǐ jiā lí xué xiào duō yuǎn ？",
+          "en": "How far is your home from school?"
+        }
+      ],
+      "watchOut": "Keep both places before the distance description.",
+      "id": "hsk2-l5-g1"
+    },
+    {
+      "title": "A route: 从…到…",
+      "formula": "从 + starting point + 到 + destination",
+      "summary": "从 marks the starting point and 到 the endpoint. Place this route before a travel action, or use 走到 to say you reach the destination on foot.",
+      "examples": [
+        {
+          "zh": "从我家到学校很近。",
+          "pinyin": "cóng wǒ jiā dào xué xiào hěn jìn 。",
+          "en": "It is a short distance from my home to school."
+        },
+        {
+          "zh": "我从家走到火车站。",
+          "pinyin": "wǒ cóng jiā zǒu dào huǒ chē zhàn 。",
+          "en": "I walk from home to the railway station."
+        }
+      ],
+      "watchOut": "从 does not replace 离 when you simply compare two places.",
+      "id": "hsk2-l5-g2"
+    },
+    {
+      "title": "Direction and arrival: 往 / 到",
+      "formula": "往 + direction + action / action + 到 + place",
+      "summary": "往 points the way; 到 can identify a reached destination. Both 向 and 往 can indicate direction in suitable contexts, but 往 is common in spoken directions.",
+      "examples": [
+        {
+          "zh": "往左边走。",
+          "pinyin": "wǎng zuǒ biān zǒu 。",
+          "en": "Walk towards the left."
+        },
+        {
+          "zh": "我们已经走到公司了。",
+          "pinyin": "wǒ men yǐ jīng zǒu dào gōng sī le 。",
+          "en": "We have already walked to the office."
+        }
+      ],
+      "watchOut": "往火车站走 does not by itself say that you have arrived.",
+      "id": "hsk2-l5-g3"
+    },
+    {
+      "title": "Still or also: 还",
+      "formula": "Subject + 还 + action / 在…呢",
+      "summary": "还 can describe an unchanged situation or add another action. Listen to the rest of the sentence to choose the meaning.",
+      "examples": [
+        {
+          "zh": "我还在火车站呢。",
+          "pinyin": "wǒ hái zài huǒ chē zhàn ne 。",
+          "en": "I am still at the railway station."
+        },
+        {
+          "zh": "我去学校，还去公司。",
+          "pinyin": "wǒ qù xué xiào ， hái qù gōng sī 。",
+          "en": "I go to school and also to the office."
+        }
+      ],
+      "watchOut": "Place 还 before the verb, not at the end.",
+      "id": "hsk2-l5-g4"
+    },
+    {
+      "title": "Ask briefly with 呢",
+      "formula": "Person / topic + 呢？",
+      "summary": "After one location is established, 呢 can ask for the corresponding information about another person or place.",
+      "examples": [
+        {
+          "zh": "我在公司。你呢？",
+          "pinyin": "wǒ zài gōng sī 。 nǐ ne ？",
+          "en": "I am at the office. What about you?"
+        },
+        {
+          "zh": "公共汽车在左边，自行车呢？",
+          "pinyin": "gōng gòng qì chē zài zuǒ biān ， zì xíng chē ne ？",
+          "en": "The bus is on the left. What about the bicycle?"
+        }
+      ],
+      "watchOut": "Use a complete question when the shared topic is not clear.",
+      "id": "hsk2-l5-g5"
+    }
+  ],
+  "pattern": {
+    "formula": "Place + 离 + landmark + distance",
+    "slots": [
+      {
+        "id": "place",
+        "label": "Starting place",
+        "options": [
+          {
+            "zh": "我家",
+            "pinyin": "wǒ jiā",
+            "en": "My home"
+          },
+          {
+            "zh": "公司",
+            "pinyin": "gōng sī",
+            "en": "The office"
+          }
+        ]
+      },
+      {
+        "id": "distance",
+        "label": "Distance",
+        "options": [
+          {
+            "zh": "很近",
+            "pinyin": "hěn jìn",
+            "en": "near"
+          },
+          {
+            "zh": "很远",
+            "pinyin": "hěn yuǎn",
+            "en": "far"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "{place}离火车站{distance}。",
+    "pinyinTemplate": "{place} lí huǒchēzhàn {distance}.",
+    "enTemplate": "{place} is {distance} from the railway station.",
+    "noteTitle": "Keep the landmark after 离",
+    "noteBody": "A 离 B 很近 compares two places; it does not describe travelling between them."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Meet at the station",
+      "setting": "You call Lin An after reaching the station.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "我已经到火车站了。你在哪儿？",
+          "pinyin": "wǒ yǐ jīng dào huǒ chē zhàn le 。 nǐ zài nǎ ér ？",
+          "english": "I have reached the railway station. Where are you?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我还在公司呢。公司离火车站很近。",
+          "pinyin": "wǒ hái zài gōng sī ne 。 gōng sī lí huǒ chē zhàn hěn jìn 。",
+          "english": "I am still at the office. It is near the station."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我往哪边走？",
+          "pinyin": "wǒ wǎng nǎ biān zǒu ？",
+          "english": "Which way should I walk?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "往左边走，公司就在火车站旁边。",
+          "pinyin": "wǎng zuǒ biān zǒu ， gōng sī jiù zài huǒ chē zhàn páng biān 。",
+          "english": "Walk left; the office is right beside the station."
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Choose a route",
+      "setting": "You and Gao Ming plan a visit to a friend.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "从你家到学校远吗？",
+          "pinyin": "cóng nǐ jiā dào xué xiào yuǎn ma ？",
+          "english": "Is it far from your home to school?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "不远。我每天走路去学校。",
+          "pinyin": "bù yuǎn 。 wǒ měi tiān zǒu lù qù xué xiào 。",
+          "english": "No. I walk to school every day.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "我们今天走到学校，再坐公共汽车去公司，好吗？",
+          "pinyin": "wǒ men jīn tiān zǒu dào xué xiào ， zài zuò gōng gòng qì chē qù gōng sī ， hǎo ma ？",
+          "english": "Shall we walk to school today and then take the bus to the office?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "好。我的自行车今天在家。",
+          "pinyin": "hǎo 。 wǒ de zì xíng chē jīn tiān zài jiā 。",
+          "english": "Sure. My bicycle is at home today.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "meaning": "from",
+      "focus": "Two person forms, left before right.",
+      "strokeNote": "Complete the narrow left person, then the larger right person.",
+      "paths": [
+        "M70 35 Q65 115 25 160",
+        "M62 85 L95 130",
+        "M135 30 Q130 125 85 175",
+        "M128 90 Q145 145 178 175"
+      ]
+    },
+    {
+      "hanzi": "工",
+      "pinyin": "gōng",
+      "meaning": "work",
+      "focus": "Top bar, upright, baseline.",
+      "strokeNote": "The middle vertical meets both horizontal strokes.",
+      "paths": [
+        "M45 45 L155 45",
+        "M100 45 L100 160",
+        "M25 160 L175 160"
+      ]
+    },
+    {
+      "hanzi": "车",
+      "pinyin": "chē",
+      "meaning": "vehicle",
+      "focus": "Four strokes with the vertical last.",
+      "strokeNote": "Draw the upper horizontal, bent stroke, lower horizontal, then the long vertical.",
+      "paths": [
+        "M35 50 L165 50",
+        "M82 30 L50 110 L155 110",
+        "M25 145 L175 145",
+        "M105 65 L105 185"
+      ]
+    },
+    {
+      "hanzi": "右",
+      "pinyin": "yòu",
+      "meaning": "right",
+      "focus": "Write the crossing strokes before 口.",
+      "strokeNote": "Begin with the horizontal and left-falling stroke, then write the three-stroke mouth.",
+      "paths": [
+        "M35 55 L170 55",
+        "M100 25 Q80 110 25 150",
+        "M75 100 L75 170",
+        "M75 100 L160 100 L160 170",
+        "M75 170 L160 170"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “The office is near the railway station.”",
+      "english": "The office is near the railway station.",
+      "tokens": [
+        {
+          "zh": "公司",
+          "pinyin": "gōng sī"
+        },
+        {
+          "zh": "离",
+          "pinyin": "lí"
+        },
+        {
+          "zh": "火车站",
+          "pinyin": "huǒ chē zhàn"
+        },
+        {
+          "zh": "很近。",
+          "pinyin": "hěn jìn 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "离 introduces the reference place before the distance.",
+      "id": "hsk2-l5-b1"
+    },
+    {
+      "prompt": "Say “I walk from home to school.”",
+      "english": "I walk from home to school.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "从家",
+          "pinyin": "cóng jiā"
+        },
+        {
+          "zh": "走到",
+          "pinyin": "zǒu dào"
+        },
+        {
+          "zh": "学校。",
+          "pinyin": "xué xiào 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "从家 supplies the starting point; 走到学校 supplies the action and endpoint.",
+      "id": "hsk2-l5-b2"
+    },
+    {
+      "prompt": "Say “Walk towards the right.”",
+      "english": "Walk towards the right.",
+      "tokens": [
+        {
+          "zh": "往",
+          "pinyin": "wǎng"
+        },
+        {
+          "zh": "右边",
+          "pinyin": "yòu biān"
+        },
+        {
+          "zh": "走。",
+          "pinyin": "zǒu 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Direction with 往 comes before the action.",
+      "id": "hsk2-l5-b3"
+    },
+    {
+      "prompt": "Say “I am still at the office.”",
+      "english": "I am still at the office.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "还",
+          "pinyin": "hái"
+        },
+        {
+          "zh": "在",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "公司",
+          "pinyin": "gōng sī"
+        },
+        {
+          "zh": "呢。",
+          "pinyin": "ne 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "还 precedes 在, and 呢 emphasizes the continuing situation.",
+      "id": "hsk2-l5-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Compare the office with the station.",
+      "sentenceBefore": "公司",
+      "sentenceAfter": "火车站很近。",
+      "options": [
+        {
+          "text": "离",
+          "explanation": "离 relates two places by their distance."
+        },
+        {
+          "text": "往",
+          "explanation": "往 indicates a direction of movement."
+        },
+        {
+          "text": "从",
+          "explanation": "从 introduces a starting point rather than a distance comparison."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l5-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Mark the route’s starting point.",
+      "sentenceBefore": "我",
+      "sentenceAfter": "家走到学校。",
+      "options": [
+        {
+          "text": "到",
+          "explanation": "到家 would name the destination instead."
+        },
+        {
+          "text": "离",
+          "explanation": "离家 describes distance rather than this route."
+        },
+        {
+          "text": "从",
+          "explanation": "从家 names the starting point."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l5-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Where is the office?",
+      "audioText": "公司在火车站旁边。",
+      "options": [
+        {
+          "text": "Inside the bus",
+          "explanation": "公共汽车 does not appear in this location."
+        },
+        {
+          "text": "Beside the railway station",
+          "explanation": "旁边 means beside the named landmark."
+        },
+        {
+          "text": "Far from the railway station",
+          "explanation": "The clip says 旁边, not 很远."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l5-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Which direction is given?",
+      "audioText": "往右边走。",
+      "options": [
+        {
+          "text": "To the right",
+          "explanation": "右边 gives the direction."
+        },
+        {
+          "text": "To the left",
+          "explanation": "Left would be 左边."
+        },
+        {
+          "text": "Stay at home",
+          "explanation": "The speaker asks you to walk, not stay."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l5-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "You are still at the office. Reply to the call.",
+      "speakerLine": "你到火车站了吗？",
+      "options": [
+        {
+          "text": "我每天六点起床。",
+          "explanation": "A daily routine does not answer whether you arrived."
+        },
+        {
+          "text": "我是学生。",
+          "explanation": "Your role does not answer the location question."
+        },
+        {
+          "text": "还没有，我还在公司呢。",
+          "explanation": "This clearly says you have not arrived and are still at work."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l5-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Answer a question about distance.",
+      "speakerLine": "你家离学校远吗？",
+      "options": [
+        {
+          "text": "我有两本书。",
+          "explanation": "A book count does not describe distance."
+        },
+        {
+          "text": "不远，很近。",
+          "explanation": "This directly describes the distance."
+        },
+        {
+          "text": "我姓林。",
+          "explanation": "A surname does not describe distance."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l5-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which sentence compares distance?",
+      "options": [
+        {
+          "text": "公司离火车站很近。",
+          "explanation": "离 connects the two places with a distance description."
+        },
+        {
+          "text": "公司往火车站很近。",
+          "explanation": "往 needs a movement expression, not this distance pattern."
+        },
+        {
+          "text": "公司很近离火车站。",
+          "explanation": "Put the reference place after 离 and before 很近."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l5-q1"
+    },
+    {
+      "prompt": "What does 往右边走 ask you to do?",
+      "options": [
+        {
+          "text": "Walk towards the left",
+          "explanation": "That would use 左边."
+        },
+        {
+          "text": "Say you have arrived",
+          "explanation": "往 describes direction, not completed arrival."
+        },
+        {
+          "text": "Walk towards the right",
+          "explanation": "往 introduces the direction."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l5-q2"
+    },
+    {
+      "prompt": "Complete “from home to school”.",
+      "options": [
+        {
+          "text": "离家往学校近",
+          "explanation": "This mixes different constructions."
+        },
+        {
+          "text": "从家到学校",
+          "explanation": "从 marks the start; 到 marks the endpoint."
+        },
+        {
+          "text": "到家从学校",
+          "explanation": "This reverses the starting and ending markers."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l5-q3"
+    },
+    {
+      "prompt": "What does 还 mean in 我还在公司呢？",
+      "options": [
+        {
+          "text": "Still",
+          "explanation": "The location remains unchanged."
+        },
+        {
+          "text": "Return something",
+          "explanation": "Here 还 is hái, not the verb huán."
+        },
+        {
+          "text": "Already left",
+          "explanation": "There is no statement of leaving."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l5-q4"
+    },
+    {
+      "prompt": "Which word names a bus?",
+      "options": [
+        {
+          "text": "自行车",
+          "explanation": "This means bicycle."
+        },
+        {
+          "text": "火车站",
+          "explanation": "This means railway station."
+        },
+        {
+          "text": "公共汽车",
+          "explanation": "This is the full word for a bus."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l5-q5"
+    },
+    {
+      "prompt": "Which sentence says the walking has reached its destination?",
+      "options": [
+        {
+          "text": "我想去学校。",
+          "explanation": "This only states a wish."
+        },
+        {
+          "text": "我已经走到学校了。",
+          "explanation": "走到 indicates reaching school on foot."
+        },
+        {
+          "text": "我往学校走。",
+          "explanation": "This indicates a direction without confirming arrival."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l5-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "往右边走。",
+      "pinyin": "Wǎng yòubian zǒu.",
+      "english": "Walk towards the right.",
+      "context": "Giving a simple direction."
+    },
+    {
+      "chinese": "你到哪儿了？",
+      "pinyin": "Nǐ dào nǎr le?",
+      "english": "Where have you reached?",
+      "context": "Checking on a friend’s journey."
+    }
+  ],
+  "trackId": "hsk-2",
+  "unitNumber": 2,
+  "slug": "hsk2-across-town",
+  "title": "Find the way together",
+  "chinese": "从家到车站",
+  "pinyin": "cóng jiā dào chē zhàn",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": true,
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "我已经到火车站了。你在哪儿？",
+      "pinyin": "wǒ yǐ jīng dào huǒ chē zhàn le 。 nǐ zài nǎ ér ？",
+      "english": "I have reached the railway station. Where are you?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我还在公司呢。公司离火车站很近。",
+      "pinyin": "wǒ hái zài gōng sī ne 。 gōng sī lí huǒ chē zhàn hěn jìn 。",
+      "english": "I am still at the office. It is near the station."
+    },
+    {
+      "speaker": "You",
+      "chinese": "我往哪边走？",
+      "pinyin": "wǒ wǎng nǎ biān zǒu ？",
+      "english": "Which way should I walk?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "往左边走，公司就在火车站旁边。",
+      "pinyin": "wǎng zuǒ biān zǒu ， gōng sī jiù zài huǒ chē zhàn páng biān 。",
+      "english": "Walk left; the office is right beside the station."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l5-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the distance, then the direction",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l5-words",
+      "kind": "words",
+      "title": "Words for everyday life",
+      "eyebrow": "2 · 16 vocabulary cards",
+      "intro": "Explore each word, then practise recalling its pinyin."
+    },
+    {
+      "id": "hsk2-l5-grammar",
+      "kind": "grammar",
+      "title": "Patterns in context",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Read the patterns and compare the examples."
+    },
+    {
+      "id": "hsk2-l5-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each sentence aloud."
+    },
+    {
+      "id": "hsk2-l5-dialogue",
+      "kind": "dialogue",
+      "title": "Scene 1 · Meet at the station",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l5-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l5-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l5-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Practise listening, sentence gaps, and replies."
+    },
+    {
+      "id": "hsk2-l5-challenge",
+      "kind": "challenge",
+      "title": "Lesson 5 checkpoint",
+      "eyebrow": "9 · Guided practice",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

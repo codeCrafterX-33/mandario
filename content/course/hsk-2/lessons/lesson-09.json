@@ -1,0 +1,1031 @@
+{
+  "number": 9,
+  "subtitle": "Explain how you feel, connect a reason to its result, and respond with care.",
+  "goals": [
+    "Give a reason and result with 因为…所以….",
+    "Tell someone gently to stop an action with 别…了.",
+    "Use 怎么 to ask about an unexpected situation and 对 to express care."
+  ],
+  "words": [
+    {
+      "hanzi": "身体",
+      "pinyin": "shēn tǐ",
+      "meaning": "body; health",
+      "pos": "n.",
+      "hint": "身体好 describes good health.",
+      "example": {
+        "zh": "你的身体怎么样？",
+        "pinyin": "nǐ de shēn tǐ zěn me yàng ？",
+        "en": "How is your health?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "生病",
+      "pinyin": "shēng bìng",
+      "meaning": "be ill",
+      "pos": "v.",
+      "hint": "生病了 describes becoming ill.",
+      "example": {
+        "zh": "我今天生病了。",
+        "pinyin": "wǒ jīn tiān shēng bìng le 。",
+        "en": "I am ill today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "meaning": "medicine",
+      "pos": "n.",
+      "hint": "吃药 means take medicine.",
+      "example": {
+        "zh": "医生说我需要吃药。",
+        "pinyin": "yī shēng shuō wǒ xū yào chī yào 。",
+        "en": "The doctor says I need to take medicine."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "眼睛",
+      "pinyin": "yǎn jing",
+      "meaning": "eyes",
+      "pos": "n.",
+      "hint": "Keep 睛 distinct from 晴, which describes weather.",
+      "example": {
+        "zh": "我的眼睛有点儿累。",
+        "pinyin": "wǒ de yǎn jing yǒu diǎn er lèi 。",
+        "en": "My eyes feel a little tired."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "meaning": "wash",
+      "pos": "v.",
+      "hint": "洗手 means wash your hands.",
+      "example": {
+        "zh": "吃饭前请洗手。",
+        "pinyin": "chī fàn qián qǐng xǐ shǒu 。",
+        "en": "Please wash your hands before eating."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "meaning": "do not",
+      "pos": "adv.",
+      "hint": "Use 别 before the action you want someone to stop.",
+      "example": {
+        "zh": "别看手机了。",
+        "pinyin": "bié kàn shǒu jī le 。",
+        "en": "Stop looking at your phone."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "meaning": "still; also",
+      "pos": "adv.",
+      "hint": "Review an action or state that continues.",
+      "example": {
+        "zh": "我还想休息一下。",
+        "pinyin": "wǒ hái xiǎng xiū xi yí xià 。",
+        "en": "I still want to rest a little."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīn wèi",
+      "meaning": "because",
+      "pos": "conj.",
+      "hint": "Introduce the reason first.",
+      "example": {
+        "zh": "因为生病，我今天不去上班。",
+        "pinyin": "yīn wéi shēng bìng ， wǒ jīn tiān bú qù shàng bān 。",
+        "en": "Because I am ill, I am not going to work today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shén me",
+      "meaning": "why",
+      "pos": "pron.",
+      "hint": "A neutral question about a reason.",
+      "example": {
+        "zh": "你为什么不喝水？",
+        "pinyin": "nǐ wèi shén me bù hē shuǐ ？",
+        "en": "Why are you not drinking water?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "dé",
+      "meaning": "degree-complement marker",
+      "pos": "part.",
+      "hint": "Read de lightly between the action and its description.",
+      "example": {
+        "zh": "你睡得好吗？",
+        "pinyin": "nǐ shuì dé hǎo ma ？",
+        "en": "Did you sleep well?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēi cháng",
+      "meaning": "very; extremely",
+      "pos": "adv.",
+      "hint": "A stronger degree than 很.",
+      "example": {
+        "zh": "我今天非常累。",
+        "pinyin": "wǒ jīn tiān fēi cháng lèi 。",
+        "en": "I am very tired today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "所以",
+      "pinyin": "suǒ yǐ",
+      "meaning": "so; therefore",
+      "pos": "conj.",
+      "hint": "Introduce the result after the reason.",
+      "example": {
+        "zh": "我生病了，所以想休息。",
+        "pinyin": "wǒ shēng bìng le ， suǒ yǐ xiǎng xiū xi 。",
+        "en": "I am ill, so I want to rest."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuō huà",
+      "meaning": "speak; talk",
+      "pos": "v.",
+      "hint": "说话 can name the activity of speaking.",
+      "example": {
+        "zh": "别说话了，休息一下吧。",
+        "pinyin": "bié shuō huà le ， xiū xi yí xià ba 。",
+        "en": "Stop talking and rest a little."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "meaning": "towards; to",
+      "pos": "prep.",
+      "hint": "对 + person can describe an attitude towards someone.",
+      "example": {
+        "zh": "她对我很好。",
+        "pinyin": "tā duì wǒ hěn hǎo 。",
+        "en": "She treats me very well."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    },
+    {
+      "hanzi": "因为……所以……",
+      "pinyin": "yīn wèi … … suǒ yǐ … …",
+      "meaning": "because…so…",
+      "pos": "pattern",
+      "hint": "Chinese can use both parts together.",
+      "example": {
+        "zh": "因为昨天睡得不好，所以今天很累。",
+        "pinyin": "yīn wèi zuó tiān shuì dé bù hǎo ， suǒ yǐ jīn tiān hěn lèi 。",
+        "en": "Because I did not sleep well yesterday, I am tired today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418801/mandario/course-images/hsk-2/health-ee6fc6ceb6c1.webp",
+        "alt": "A learner resting with water and medicine while a friend checks on them."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "A reason",
+        "badge": "Connect",
+        "chinese": "因为",
+        "meaning": "because",
+        "hint": "Let the two syllables form one reason marker.",
+        "id": "hsk2-l9-sound1",
+        "pinyin": "yīn wèi"
+      },
+      {
+        "label": "A result",
+        "badge": "Connect",
+        "chinese": "所以",
+        "meaning": "so",
+        "hint": "Pause naturally before the result.",
+        "id": "hsk2-l9-sound2",
+        "pinyin": "suǒ yǐ"
+      },
+      {
+        "label": "How you slept",
+        "badge": "Light syllable",
+        "chinese": "睡得好",
+        "meaning": "sleep well",
+        "hint": "得 stays light between the action and description.",
+        "id": "hsk2-l9-sound3",
+        "pinyin": "shuì dé hǎo"
+      }
+    ],
+    "tipTitle": "Link the reason and result",
+    "tipBody": "因为昨天睡得不好，所以今天很累。",
+    "tipAudioText": "因为昨天睡得不好，所以今天很累。"
+  },
+  "grammar": [
+    {
+      "title": "因为…所以…",
+      "formula": "因为 + reason，所以 + result",
+      "summary": "Chinese commonly uses both markers together. In context either part may be omitted when the connection remains clear.",
+      "examples": [
+        {
+          "zh": "因为我生病了，所以今天不去公司。",
+          "pinyin": "yīn wèi wǒ shēng bìng le ， suǒ yǐ jīn tiān bú qù gōng sī 。",
+          "en": "Because I am ill, I am not going to the office today."
+        },
+        {
+          "zh": "昨天睡得很好，所以今天不累。",
+          "pinyin": "zuó tiān shuì dé hěn hǎo ， suǒ yǐ jīn tiān bú lèi 。",
+          "en": "I slept well yesterday, so I am not tired today."
+        }
+      ],
+      "watchOut": "Do not reverse the reason and result.",
+      "id": "hsk2-l9-g1"
+    },
+    {
+      "title": "别…了",
+      "formula": "别 + action + 了",
+      "summary": "Ask someone to stop an ongoing action or avoid continuing it. A gentle tone and a suggestion can make the request more caring.",
+      "examples": [
+        {
+          "zh": "别看手机了，休息一下吧。",
+          "pinyin": "bié kàn shǒu jī le ， xiū xi yí xià ba 。",
+          "en": "Stop looking at your phone and rest a little."
+        },
+        {
+          "zh": "别说话了。",
+          "pinyin": "bié shuō huà le 。",
+          "en": "Stop talking."
+        }
+      ],
+      "watchOut": "别看手机 asks someone not to look; 别看手机了 emphasizes stopping or changing the current situation.",
+      "id": "hsk2-l9-g2"
+    },
+    {
+      "title": "怎么 asking for a reason",
+      "formula": "Subject + 怎么 + situation？",
+      "summary": "怎么 can ask why something unexpected is happening. 为什么 is a more direct, neutral reason question.",
+      "examples": [
+        {
+          "zh": "你怎么不吃饭？",
+          "pinyin": "nǐ zěn me bù chī fàn ？",
+          "en": "How come you are not eating?"
+        },
+        {
+          "zh": "你为什么不去上班？",
+          "pinyin": "nǐ wèi shén me bú qù shàng bān ？",
+          "en": "Why are you not going to work?"
+        }
+      ],
+      "watchOut": "怎么 can also ask how to do something; interpret it from context.",
+      "id": "hsk2-l9-g3"
+    },
+    {
+      "title": "对 + person",
+      "formula": "Subject + 对 + person + description",
+      "summary": "对 introduces the person towards whom an attitude or behaviour is directed.",
+      "examples": [
+        {
+          "zh": "朋友对我很好。",
+          "pinyin": "péng yǒu duì wǒ hěn hǎo 。",
+          "en": "My friend treats me very well."
+        },
+        {
+          "zh": "老师对我们非常好。",
+          "pinyin": "lǎo shī duì wǒ men fēi cháng hǎo 。",
+          "en": "The teacher treats us very well."
+        }
+      ],
+      "watchOut": "This is a different use from 对 meaning correct.",
+      "id": "hsk2-l9-g4"
+    },
+    {
+      "title": "得 degree review",
+      "formula": "Verb + 得 + description",
+      "summary": "得 introduces how an action is done. With an object, a repeated verb can carry the complement.",
+      "examples": [
+        {
+          "zh": "你睡得好吗？",
+          "pinyin": "nǐ shuì dé hǎo ma ？",
+          "en": "Did you sleep well?"
+        },
+        {
+          "zh": "她说话说得很慢。",
+          "pinyin": "tā shuō huà shuō dé hěn màn 。",
+          "en": "She speaks very slowly."
+        }
+      ],
+      "watchOut": "得 is not the adjective 的 or the experience marker 过.",
+      "id": "hsk2-l9-g5"
+    }
+  ],
+  "pattern": {
+    "formula": "因为 + reason，所以 + result",
+    "slots": [
+      {
+        "id": "reason",
+        "label": "Reason",
+        "options": [
+          {
+            "zh": "我生病了",
+            "pinyin": "wǒ shēng bìng le",
+            "en": "I am ill"
+          },
+          {
+            "zh": "我很累",
+            "pinyin": "wǒ hěn lèi",
+            "en": "I am tired"
+          }
+        ]
+      },
+      {
+        "id": "result",
+        "label": "Result",
+        "options": [
+          {
+            "zh": "我想休息",
+            "pinyin": "wǒ xiǎng xiū xi",
+            "en": "I want to rest"
+          },
+          {
+            "zh": "我今天不去公司",
+            "pinyin": "wǒ jīn tiān bú qù gōng sī",
+            "en": "I am not going to the office today"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "因为{reason}，所以{result}。",
+    "pinyinTemplate": "Yīnwèi {reason}, suǒyǐ {result}.",
+    "enTemplate": "Because {reason}, {result}.",
+    "noteTitle": "Explain the connection",
+    "noteBody": "The reason follows 因为; the resulting choice follows 所以."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A quiet morning",
+      "setting": "Lin An checks on you before work.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你怎么还在家？身体不舒服吗？",
+          "pinyin": "nǐ zěn me hái zài jiā ？ shēn tǐ bù shū fú ma ？",
+          "english": "How come you are still at home? Are you feeling unwell?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "因为昨天没睡好，所以今天非常累。",
+          "pinyin": "yīn wèi zuó tiān méi shuì hǎo ， suǒ yǐ jīn tiān fēi cháng lèi 。",
+          "english": "Because I did not sleep well yesterday, I am very tired today.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "别看手机了，先休息一下吧。",
+          "pinyin": "bié kàn shǒu jī le ， xiān xiū xi yí xià ba 。",
+          "english": "Stop looking at your phone and rest first."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好，谢谢你。你对我真好。",
+          "pinyin": "hǎo ， xiè xiè nǐ 。 nǐ duì wǒ zhēn hǎo 。",
+          "english": "Okay, thank you. You are so kind to me.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Feeling a little better",
+      "setting": "You tell Gao Ming about your day.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "你的身体好一点儿了吗？",
+          "pinyin": "nǐ de shēn tǐ hǎo yì diǎn ér le ma ？",
+          "english": "Are you feeling a little better?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "好一点儿了，但是眼睛还有点儿累。",
+          "pinyin": "hǎo yì diǎn ér le ， dàn shì yǎn jing hái yǒu diǎn er lèi 。",
+          "english": "A little better, but my eyes are still tired.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "那今天别看书了。吃饭前洗手，多喝水。",
+          "pinyin": "nà jīn tiān bié kàn shū le 。 chī fàn qián xǐ shǒu ， duō hē shuǐ 。",
+          "english": "Then stop reading for today. Wash your hands before eating and drink more water."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好。我今天想早点儿睡觉。",
+          "pinyin": "hǎo 。 wǒ jīn tiān xiǎng zǎo diǎn ér shuì jiào 。",
+          "english": "Okay. I want to go to bed earlier today.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "meaning": "life",
+      "focus": "Five balanced strokes.",
+      "strokeNote": "Write the short falling stroke, upper bar, long middle bar, vertical, then the baseline.",
+      "paths": [
+        "M65 30 L40 80",
+        "M60 60 L155 60",
+        "M35 110 L165 110",
+        "M100 30 L100 170",
+        "M25 170 L175 170"
+      ]
+    },
+    {
+      "hanzi": "目",
+      "pinyin": "mù",
+      "meaning": "eye",
+      "focus": "A tall frame enclosing two bars.",
+      "strokeNote": "Write the left upright, top-right frame, two inner bars, then the bottom.",
+      "paths": [
+        "M55 25 L55 180",
+        "M55 25 L145 25 L145 180",
+        "M55 75 L145 75",
+        "M55 125 L145 125",
+        "M55 180 L145 180"
+      ]
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaning": "water",
+      "focus": "Central hook before the side strokes.",
+      "strokeNote": "Begin with the central vertical hook; write the bent left stroke and the two right strokes.",
+      "paths": [
+        "M100 25 L100 175 L80 155",
+        "M25 80 L70 80 Q60 130 20 155",
+        "M170 55 L115 105",
+        "M110 85 Q140 140 180 165"
+      ]
+    },
+    {
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "meaning": "hand",
+      "focus": "Short falling stroke, two bars, vertical hook.",
+      "strokeNote": "The vertical hook runs through both horizontal strokes.",
+      "paths": [
+        "M145 25 L60 45",
+        "M40 85 L160 85",
+        "M25 125 L175 125",
+        "M100 40 L100 180 L80 165"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “Because I am ill, I want to rest.”",
+      "english": "Because I am ill, I want to rest.",
+      "tokens": [
+        {
+          "zh": "因为",
+          "pinyin": "yīn wèi"
+        },
+        {
+          "zh": "我生病了，",
+          "pinyin": "wǒ shēng bìng le ，"
+        },
+        {
+          "zh": "所以",
+          "pinyin": "suǒ yǐ"
+        },
+        {
+          "zh": "我想休息。",
+          "pinyin": "wǒ xiǎng xiū xi 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The cause comes before the resulting choice.",
+      "id": "hsk2-l9-b1"
+    },
+    {
+      "prompt": "Say “Stop looking at your phone.”",
+      "english": "Stop looking at your phone.",
+      "tokens": [
+        {
+          "zh": "别",
+          "pinyin": "bié"
+        },
+        {
+          "zh": "看",
+          "pinyin": "kàn"
+        },
+        {
+          "zh": "手机",
+          "pinyin": "shǒu jī"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "别…了 asks someone to stop the current action.",
+      "id": "hsk2-l9-b2"
+    },
+    {
+      "prompt": "Say “My friend treats me very well.”",
+      "english": "My friend treats me very well.",
+      "tokens": [
+        {
+          "zh": "朋友",
+          "pinyin": "péng yǒu"
+        },
+        {
+          "zh": "对我",
+          "pinyin": "duì wǒ"
+        },
+        {
+          "zh": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "zh": "好。",
+          "pinyin": "hǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "对我 identifies who receives the kind treatment.",
+      "id": "hsk2-l9-b3"
+    },
+    {
+      "prompt": "Say “She speaks very slowly.”",
+      "english": "She speaks very slowly.",
+      "tokens": [
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "说话",
+          "pinyin": "shuō huà"
+        },
+        {
+          "zh": "说得",
+          "pinyin": "shuō dé"
+        },
+        {
+          "zh": "很慢。",
+          "pinyin": "hěn màn 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The repeated verb carries 得 and the description.",
+      "id": "hsk2-l9-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Introduce the result.",
+      "sentenceBefore": "因为我生病了，",
+      "sentenceAfter": "今天不去公司。",
+      "options": [
+        {
+          "text": "所以",
+          "explanation": "所以 introduces the result."
+        },
+        {
+          "text": "因为",
+          "explanation": "因为 introduces a reason, which is already given."
+        },
+        {
+          "text": "比",
+          "explanation": "比 compares two things."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l9-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Ask someone to stop talking.",
+      "sentenceBefore": "",
+      "sentenceAfter": "说话了。",
+      "options": [
+        {
+          "text": "最",
+          "explanation": "最 marks the highest degree, not a request."
+        },
+        {
+          "text": "从",
+          "explanation": "从 introduces a starting point."
+        },
+        {
+          "text": "别",
+          "explanation": "别…了 asks someone to stop."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l9-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Why is the speaker tired?",
+      "audioText": "因为昨天没睡好，所以今天很累。",
+      "options": [
+        {
+          "text": "They bought medicine",
+          "explanation": "No purchase is mentioned."
+        },
+        {
+          "text": "They did not sleep well",
+          "explanation": "The reason is 昨天没睡好."
+        },
+        {
+          "text": "They walked to the station",
+          "explanation": "No journey is mentioned."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l9-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "How does the friend treat the speaker?",
+      "audioText": "我的朋友对我非常好。",
+      "options": [
+        {
+          "text": "Very kindly",
+          "explanation": "对我非常好 describes kind treatment."
+        },
+        {
+          "text": "Very impatiently",
+          "explanation": "No negative attitude is described."
+        },
+        {
+          "text": "They do not know each other",
+          "explanation": "The speaker calls this person a friend."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l9-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why you are not going to work.",
+      "speakerLine": "你怎么不去上班？",
+      "options": [
+        {
+          "text": "我有两件衣服。",
+          "explanation": "Clothing does not explain the absence."
+        },
+        {
+          "text": "火车站在右边。",
+          "explanation": "A direction does not explain the absence."
+        },
+        {
+          "text": "因为我生病了。",
+          "explanation": "This gives a reason for staying home."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l9-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Answer a question about sleep.",
+      "speakerLine": "昨天睡得怎么样？",
+      "options": [
+        {
+          "text": "我姓高。",
+          "explanation": "A surname does not describe sleep."
+        },
+        {
+          "text": "睡得很好。",
+          "explanation": "This uses 得 to describe the sleep."
+        },
+        {
+          "text": "这件很贵。",
+          "explanation": "A price does not describe sleep."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l9-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which word introduces the reason?",
+      "options": [
+        {
+          "text": "因为",
+          "explanation": "因为 introduces a cause."
+        },
+        {
+          "text": "所以",
+          "explanation": "所以 introduces a result."
+        },
+        {
+          "text": "还",
+          "explanation": "还 can add another item or describe a continuing state."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l9-q1"
+    },
+    {
+      "prompt": "Which sentence asks someone to stop?",
+      "options": [
+        {
+          "text": "我正在说话。",
+          "explanation": "This describes an ongoing action."
+        },
+        {
+          "text": "我说过了。",
+          "explanation": "This reports an earlier action."
+        },
+        {
+          "text": "别说话了。",
+          "explanation": "别…了 tells someone to stop speaking."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l9-q2"
+    },
+    {
+      "prompt": "What does 对 mean in 她对我很好？",
+      "options": [
+        {
+          "text": "A pair",
+          "explanation": "This is not a counting expression."
+        },
+        {
+          "text": "Towards; in her treatment of",
+          "explanation": "对我 introduces the person she treats kindly."
+        },
+        {
+          "text": "Correct",
+          "explanation": "That is another use of 对, not this one."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l9-q3"
+    },
+    {
+      "prompt": "Choose a natural degree complement.",
+      "options": [
+        {
+          "text": "她说话说得很慢。",
+          "explanation": "The repeated verb carries 得."
+        },
+        {
+          "text": "她说话得很慢。",
+          "explanation": "With this object pattern, repeat 说 before 得."
+        },
+        {
+          "text": "她很慢得说话。",
+          "explanation": "得 does not precede the action this way."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l9-q4"
+    },
+    {
+      "prompt": "What can 怎么 ask in 你怎么不吃饭？",
+      "options": [
+        {
+          "text": "How many bowls there are",
+          "explanation": "The question has no quantity phrase."
+        },
+        {
+          "text": "What colour the food is",
+          "explanation": "No colour question appears."
+        },
+        {
+          "text": "Why this unexpected situation is happening",
+          "explanation": "Here 怎么 asks for the reason for not eating."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l9-q5"
+    },
+    {
+      "prompt": "Which expression names taking medicine?",
+      "options": [
+        {
+          "text": "说话",
+          "explanation": "说话 means speak."
+        },
+        {
+          "text": "吃药",
+          "explanation": "吃药 means take medicine."
+        },
+        {
+          "text": "洗手",
+          "explanation": "洗手 means wash hands."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l9-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "身体好一点儿了吗？",
+      "pinyin": "shēn tǐ hǎo yì diǎn ér le ma ？",
+      "english": "Are you feeling a little better?",
+      "context": "Checking on someone with care."
+    }
+  ],
+  "trackId": "hsk-2",
+  "unitNumber": 3,
+  "slug": "hsk2-feeling-better",
+  "title": "Look after yourself",
+  "chinese": "身体好一点儿了",
+  "pinyin": "shēn tǐ hǎo yì diǎn ér le",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": true,
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你怎么还在家？身体不舒服吗？",
+      "pinyin": "nǐ zěn me hái zài jiā ？ shēn tǐ bù shū fú ma ？",
+      "english": "How come you are still at home? Are you feeling unwell?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "因为昨天没睡好，所以今天非常累。",
+      "pinyin": "yīn wèi zuó tiān méi shuì hǎo ， suǒ yǐ jīn tiān fēi cháng lèi 。",
+      "english": "Because I did not sleep well yesterday, I am very tired today.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "别看手机了，先休息一下吧。",
+      "pinyin": "bié kàn shǒu jī le ， xiān xiū xi yí xià ba 。",
+      "english": "Stop looking at your phone and rest first."
+    },
+    {
+      "speaker": "You",
+      "chinese": "好，谢谢你。你对我真好。",
+      "pinyin": "hǎo ， xiè xiè nǐ 。 nǐ duì wǒ zhēn hǎo 。",
+      "english": "Okay, thank you. You are so kind to me.",
+      "isLearnerTurn": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l9-phonetics",
+      "kind": "phonetics",
+      "title": "Link the reason and result",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l9-words",
+      "kind": "words",
+      "title": "Words for everyday life",
+      "eyebrow": "2 · 15 vocabulary cards",
+      "intro": "Explore each word, then practise recalling its pinyin."
+    },
+    {
+      "id": "hsk2-l9-grammar",
+      "kind": "grammar",
+      "title": "Patterns in context",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Read the patterns and compare the examples."
+    },
+    {
+      "id": "hsk2-l9-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each sentence aloud."
+    },
+    {
+      "id": "hsk2-l9-dialogue",
+      "kind": "dialogue",
+      "title": "Scene 1 · A quiet morning",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l9-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l9-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l9-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Practise listening, sentence gaps, and replies."
+    },
+    {
+      "id": "hsk2-l9-challenge",
+      "kind": "challenge",
+      "title": "Lesson 9 checkpoint",
+      "eyebrow": "9 · Guided practice",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

@@ -9,7 +9,7 @@ import {
 
 test("HSK 1 Unit 1–3 checkpoints have valid structure, answers, and Cloudinary DragonHD audio", () => {
   assert.deepEqual(
-    hskUnitCheckpoints.map((cp) => cp.slug),
+    hskUnitCheckpoints.filter(cp => cp.hskLevel === 1).map((cp) => cp.slug),
     [
       "hsk-1-unit-1-checkpoint",
       "hsk-1-unit-2-checkpoint",
@@ -17,7 +17,7 @@ test("HSK 1 Unit 1–3 checkpoints have valid structure, answers, and Cloudinary
     ],
   );
 
-  for (const cp of hskUnitCheckpoints) {
+  for (const cp of hskUnitCheckpoints.filter(cp => cp.hskLevel === 1)) {
     assert.equal(cp.hskLevel, 1);
     assert.equal(cp.duration, 5);
     assert.equal(cp.price, 0);
@@ -69,4 +69,37 @@ test("checkpoint lookup helpers map end-of-unit HSK 1 lessons accurately", () =>
     findHskUnitCheckpointBySlug("hsk-1-unit-2-checkpoint")?.unitNumber,
     2,
   );
+});
+
+test('HSK 2 checkpoints are complete, cumulative, published, and isolated from HSK 1', async () => {
+  const { hsk1Lessons, hsk2Lessons } = await import('../lib/chinese-course');
+  const { resolveCourseAudioUrl } = await import('../lib/course-audio');
+  const checkpoints = hskUnitCheckpoints.filter(cp => cp.hskLevel === 2);
+  assert.equal(checkpoints.length, 3);
+  for (const cp of checkpoints) {
+    assert.equal(cp.slug, `hsk-2-unit-${cp.unitNumber}-checkpoint`);
+    assert.equal(cp.duration, 5);
+    assert.equal(cp.price, 0);
+    assert.equal(cp.questions.length, 12);
+    assert.equal(cp.allowPinyinToggle, true);
+    assert.equal(getHskUnitCheckpointForLesson('hsk-2', cp.endLessonNumber)?.slug, cp.slug);
+    assert.notEqual(getHskUnitCheckpointForLesson('hsk-1', cp.endLessonNumber)?.slug, cp.slug);
+    for (const section of [QuestionSection.LISTENING, QuestionSection.READING, QuestionSection.GRAMMAR]) assert.equal(cp.questions.filter(q => q.section === section).length, 4);
+    const taught = new Set(['林','安','高','明']);
+    for (const lesson of [...hsk1Lessons, ...hsk2Lessons.filter(l => l.number <= cp.endLessonNumber)]) for (const word of [...lesson.words, ...(lesson.characters ?? [])]) for (const char of word.hanzi) taught.add(char);
+    assert.equal(new Set(cp.questions.map(q => q.questionText)).size, 12);
+    for (const q of cp.questions) {
+      const choices = [q.optionA,q.optionB,q.optionC,q.optionD];
+      assert.equal(new Set(choices).size, 4);
+      assert.ok(['A','B','C','D'].includes(q.correctAnswer));
+      assert.ok(q.explanation.length > 25 && q.pinyin.length > 0);
+      for (const char of JSON.stringify(q).match(/[\u4e00-\u9fff]/g) ?? []) assert.ok(taught.has(char), `${cp.slug}: untaught ${char}`);
+      if (q.section === QuestionSection.LISTENING) {
+        assert.ok(q.audioText);
+        assert.match(q.audioUrl ?? '', /res\.cloudinary\.com\/.*\/course-audio\/hsk-2\//);
+        assert.equal(q.audioUrl, resolveCourseAudioUrl(q.audioText, 'female', 'hsk-2'));
+      } else assert.equal(q.audioUrl, null);
+    }
+  }
+  assert.equal(getHskUnitCheckpointForLesson('hsk-2', 9), null);
 });

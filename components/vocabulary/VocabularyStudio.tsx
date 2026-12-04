@@ -321,7 +321,7 @@ export function VocabularyStudio({
                 [
                   { id: "all", label: "All Decks" },
                   { id: "hsk-1", label: "HSK 1 Lessons (1–12)" },
-                  { id: "hsk-2", label: "HSK 2 Lessons (1–4)" },
+                  { id: "hsk-2", label: "HSK 2 Lessons (1–12)" },
                   { id: "elementary-1", label: "Elementary I Lessons (1–30)" },
                 ] as const
               ).map((trackOpt) => (

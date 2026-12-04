@@ -1,0 +1,1054 @@
+{
+  "number": 8,
+  "subtitle": "Welcome friends, choose a shared meal, and ask for one more thing politely.",
+  "goals": [
+    "Order familiar food and drinks with a clear quantity.",
+    "Add another action with 再 and soften a request with 一下.",
+    "Distinguish addition and exclusion with 除了…以外."
+  ],
+  "words": [
+    {
+      "hanzi": "服务员",
+      "pinyin": "fú wù yuán",
+      "meaning": "waiter; server",
+      "pos": "n.",
+      "hint": "Address a server politely before your request.",
+      "example": {
+        "zh": "服务员，请给我一杯水。",
+        "pinyin": "fú wù yuán ， qǐng gěi wǒ yì bēi shuǐ 。",
+        "en": "Excuse me, please bring me a glass of water."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413949/mandario/course-images/hsk-2/dining-adfd43ce7694.webp",
+        "alt": "A waiter welcoming two friends to a table at a restaurant."
+      }
+    },
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huān yíng",
+      "meaning": "welcome",
+      "pos": "v.",
+      "hint": "A friendly greeting for guests.",
+      "example": {
+        "zh": "欢迎你们来。",
+        "pinyin": "huān yíng nǐ men lái 。",
+        "en": "Welcome; we are glad you came."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413949/mandario/course-images/hsk-2/dining-adfd43ce7694.webp",
+        "alt": "A waiter welcoming two friends to a table at a restaurant."
+      }
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎo chī",
+      "meaning": "delicious (food)",
+      "pos": "adj.",
+      "hint": "Use for food; 好喝 describes drinks.",
+      "example": {
+        "zh": "面条很好吃。",
+        "pinyin": "miàn tiáo hěn hǎo chī 。",
+        "en": "The noodles are delicious."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413949/mandario/course-images/hsk-2/noodles-0c3c9ae82866.webp",
+        "alt": "A bowl of noodles with chopsticks resting beside it."
+      }
+    },
+    {
+      "hanzi": "鸡蛋",
+      "pinyin": "jī dàn",
+      "meaning": "egg",
+      "pos": "n.",
+      "hint": "个 can count eggs.",
+      "example": {
+        "zh": "我想吃一个鸡蛋。",
+        "pinyin": "wǒ xiǎng chī yí gè jī dàn 。",
+        "en": "I would like an egg."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413950/mandario/course-images/hsk-2/egg-f45f70e1fef0.webp",
+        "alt": "A fresh egg beside a neatly halved boiled egg."
+      }
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niú nǎi",
+      "meaning": "milk",
+      "pos": "n.",
+      "hint": "Use 杯 for a glass or cup of milk.",
+      "example": {
+        "zh": "我早上喝牛奶。",
+        "pinyin": "wǒ zǎo shàng hē niú nǎi 。",
+        "en": "I drink milk in the morning."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413951/mandario/course-images/hsk-2/milk-02c4d43bced2.webp",
+        "alt": "A glass of milk beside a simple unlabelled bottle."
+      }
+    },
+    {
+      "hanzi": "面条",
+      "pinyin": "miàn tiáo",
+      "meaning": "noodles",
+      "pos": "n.",
+      "hint": "碗 counts a bowl of noodles.",
+      "example": {
+        "zh": "我要一碗面条。",
+        "pinyin": "wǒ yào yì wǎn miàn tiáo 。",
+        "en": "I would like a bowl of noodles."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413949/mandario/course-images/hsk-2/noodles-0c3c9ae82866.webp",
+        "alt": "A bowl of noodles with chopsticks resting beside it."
+      }
+    },
+    {
+      "hanzi": "羊肉",
+      "pinyin": "yáng ròu",
+      "meaning": "lamb; mutton",
+      "pos": "n.",
+      "hint": "羊 is sheep; 肉 is meat.",
+      "example": {
+        "zh": "我们今天吃羊肉。",
+        "pinyin": "wǒ men jīn tiān chī yáng ròu 。",
+        "en": "We are eating lamb today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413951/mandario/course-images/hsk-2/lamb-3db45a105599.webp",
+        "alt": "A bowl of cooked lamb with simple herbs."
+      }
+    },
+    {
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "meaning": "fish",
+      "pos": "n.",
+      "hint": "条 counts a whole fish.",
+      "example": {
+        "zh": "这条鱼很好吃。",
+        "pinyin": "zhè tiáo yú hěn hǎo chī 。",
+        "en": "This fish is delicious."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413952/mandario/course-images/hsk-2/fish-7b7dec7eee83.webp",
+        "alt": "A cooked fish presented whole on an oval serving plate."
+      }
+    },
+    {
+      "hanzi": "西瓜",
+      "pinyin": "xī guā",
+      "meaning": "watermelon",
+      "pos": "n.",
+      "hint": "块 counts a cut piece.",
+      "example": {
+        "zh": "我再吃一块西瓜。",
+        "pinyin": "wǒ zài chī yí kuài xī guā 。",
+        "en": "I will have another piece of watermelon."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413948/mandario/course-images/hsk-2/watermelon-4816422c0424.webp",
+        "alt": "A ripe watermelon with a red triangular slice."
+      }
+    },
+    {
+      "hanzi": "咖啡",
+      "pinyin": "kā fēi",
+      "meaning": "coffee",
+      "pos": "n.",
+      "hint": "杯 counts a cup of coffee.",
+      "example": {
+        "zh": "我要一杯咖啡。",
+        "pinyin": "wǒ yào yì bēi kā fēi 。",
+        "en": "I would like a cup of coffee."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413953/mandario/course-images/hsk-2/coffee-4c8eaf25f59e.webp",
+        "alt": "A cup of coffee on a saucer with a few roasted beans."
+      }
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaning": "again; then",
+      "pos": "adv.",
+      "hint": "Use for a further action, usually not yet completed.",
+      "example": {
+        "zh": "我想再喝一杯。",
+        "pinyin": "wǒ xiǎng zài hē yì bēi 。",
+        "en": "I would like another cup."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413953/mandario/course-images/hsk-2/coffee-4c8eaf25f59e.webp",
+        "alt": "A cup of coffee on a saucer with a few roasted beans."
+      }
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yí xià",
+      "meaning": "a little; briefly",
+      "pos": "quantity",
+      "hint": "After a verb, makes a short action or request gentler.",
+      "example": {
+        "zh": "请等一下。",
+        "pinyin": "qǐng děng yí xià 。",
+        "en": "Please wait a moment."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413949/mandario/course-images/hsk-2/dining-adfd43ce7694.webp",
+        "alt": "A waiter welcoming two friends to a table at a restaurant."
+      }
+    },
+    {
+      "hanzi": "好喝",
+      "pinyin": "hǎo hē",
+      "meaning": "tasty (drink)",
+      "pos": "adj.",
+      "hint": "Use for drinks rather than solid food.",
+      "example": {
+        "zh": "牛奶很好喝。",
+        "pinyin": "niú nǎi hěn hǎo hē 。",
+        "en": "The milk tastes good."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413951/mandario/course-images/hsk-2/milk-02c4d43bced2.webp",
+        "alt": "A glass of milk beside a simple unlabelled bottle."
+      }
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chú le",
+      "meaning": "apart from; except",
+      "pos": "prep.",
+      "hint": "The rest of the sentence tells you whether something is added or excluded.",
+      "example": {
+        "zh": "除了面条，我还想吃鱼。",
+        "pinyin": "chú le miàn tiáo ， wǒ hái xiǎng chī yú 。",
+        "en": "Besides noodles, I would also like fish."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413949/mandario/course-images/hsk-2/dining-adfd43ce7694.webp",
+        "alt": "A waiter welcoming two friends to a table at a restaurant."
+      }
+    },
+    {
+      "hanzi": "以外",
+      "pinyin": "yǐ wài",
+      "meaning": "outside; beyond",
+      "pos": "location",
+      "hint": "Often follows the item introduced by 除了.",
+      "example": {
+        "zh": "除了咖啡以外，我都喜欢。",
+        "pinyin": "chú le kā fēi yǐ wài ， wǒ dōu xǐ huan 。",
+        "en": "I like everything except coffee."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413949/mandario/course-images/hsk-2/dining-adfd43ce7694.webp",
+        "alt": "A waiter welcoming two friends to a table at a restaurant."
+      }
+    },
+    {
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "meaning": "bowl; bowlful",
+      "pos": "measure/n.",
+      "hint": "一碗面条 is one bowl of noodles.",
+      "example": {
+        "zh": "请给我一个碗。",
+        "pinyin": "qǐng gěi wǒ yí gè wǎn 。",
+        "en": "Please give me a bowl."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413949/mandario/course-images/hsk-2/noodles-0c3c9ae82866.webp",
+        "alt": "A bowl of noodles with chopsticks resting beside it."
+      }
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "meaning": "measure for long objects",
+      "pos": "measure",
+      "hint": "Use for a fish, a road, or long clothing.",
+      "example": {
+        "zh": "我们要一条鱼。",
+        "pinyin": "wǒ men yào yì tiáo yú 。",
+        "en": "We would like one fish."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413952/mandario/course-images/hsk-2/fish-7b7dec7eee83.webp",
+        "alt": "A cooked fish presented whole on an oval serving plate."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "Food",
+        "badge": "Description",
+        "chinese": "好吃",
+        "meaning": "delicious",
+        "hint": "吃 describes food.",
+        "id": "hsk2-l8-sound1",
+        "pinyin": "hǎo chī"
+      },
+      {
+        "label": "Drink",
+        "badge": "Description",
+        "chinese": "好喝",
+        "meaning": "tasty to drink",
+        "hint": "喝 describes drinks.",
+        "id": "hsk2-l8-sound2",
+        "pinyin": "hǎo hē"
+      },
+      {
+        "label": "One more cup",
+        "badge": "Another action",
+        "chinese": "再喝一杯",
+        "meaning": "have another cup",
+        "hint": "再 comes before the action.",
+        "id": "hsk2-l8-sound3",
+        "pinyin": "zài hē yì bēi"
+      }
+    ],
+    "tipTitle": "Keep a request gentle",
+    "tipBody": "请等一下。我想再喝一杯。",
+    "tipAudioText": "请等一下。我想再喝一杯。"
+  },
+  "grammar": [
+    {
+      "title": "One more action: 再",
+      "formula": "再 + verb + quantity",
+      "summary": "再 introduces another action that is usually still to come. It can also place a second action after the first.",
+      "examples": [
+        {
+          "zh": "我再吃一块西瓜。",
+          "pinyin": "wǒ zài chī yí kuài xī guā 。",
+          "en": "I will eat another piece of watermelon."
+        },
+        {
+          "zh": "我们先吃饭，再喝咖啡。",
+          "pinyin": "wǒ men xiān chī fàn ， zài hē kā fēi 。",
+          "en": "We will eat first, then drink coffee."
+        }
+      ],
+      "watchOut": "Do not use 再 to report a repeated event that has already happened; that commonly needs 又.",
+      "id": "hsk2-l8-g1"
+    },
+    {
+      "title": "A brief, gentle request: 一下",
+      "formula": "Verb + 一下",
+      "summary": "一下 makes an action brief or softens a request. It follows the verb.",
+      "examples": [
+        {
+          "zh": "请等一下。",
+          "pinyin": "qǐng děng yí xià 。",
+          "en": "Please wait a moment."
+        },
+        {
+          "zh": "我看一下。",
+          "pinyin": "wǒ kàn yí xià 。",
+          "en": "Let me have a quick look."
+        }
+      ],
+      "watchOut": "一下 does not give a precise duration.",
+      "id": "hsk2-l8-g2"
+    },
+    {
+      "title": "Besides or except: 除了…以外",
+      "formula": "除了 + item + 以外，还… / 都…",
+      "summary": "还 adds something to the named item. 都 can describe everyone or everything remaining after an exception. 以外 can be omitted when the meaning stays clear.",
+      "examples": [
+        {
+          "zh": "除了面条以外，我还想吃鱼。",
+          "pinyin": "chú le miàn tiáo yǐ wài ， wǒ hái xiǎng chī yú 。",
+          "en": "Besides noodles, I would also like fish."
+        },
+        {
+          "zh": "除了咖啡以外，我都喜欢。",
+          "pinyin": "chú le kā fēi yǐ wài ， wǒ dōu xǐ huan 。",
+          "en": "I like everything except coffee."
+        }
+      ],
+      "watchOut": "Look at 还 or 都 and the context; 除了 alone does not tell you whether the item is included.",
+      "id": "hsk2-l8-g3"
+    },
+    {
+      "title": "Every one: repeated measure words",
+      "formula": "个个 / 人人 + 都 + description",
+      "summary": "Repeating certain measures or nouns can emphasize every member of a group. 每个…都… is a useful alternative.",
+      "examples": [
+        {
+          "zh": "这些鸡蛋个个都很大。",
+          "pinyin": "zhè xiē jī dàn gè gè dōu hěn dà 。",
+          "en": "Every one of these eggs is large."
+        },
+        {
+          "zh": "每个人都喜欢这家饭馆。",
+          "pinyin": "měi gè rén dōu xǐ huan zhè jiā fàn guǎn 。",
+          "en": "Everyone likes this restaurant."
+        }
+      ],
+      "watchOut": "Not every measure word repeats naturally; practise established phrases such as 个个 and 人人.",
+      "id": "hsk2-l8-g4"
+    },
+    {
+      "title": "Try a little: repeated verbs",
+      "formula": "看看 / 等等 / 休息休息",
+      "summary": "Repeating an action verb can make an action sound brief and relaxed. It is an alternative to a brief-action expression with 一下.",
+      "examples": [
+        {
+          "zh": "你先看看。",
+          "pinyin": "nǐ xiān kàn kàn 。",
+          "en": "Have a look first."
+        },
+        {
+          "zh": "我们休息休息，再走。",
+          "pinyin": "wǒ men xiū xi xiū xi ， zài zǒu 。",
+          "en": "Let’s rest a little, then go."
+        }
+      ],
+      "watchOut": "Use 看看 or 看一下, rather than combining both in this introductory pattern.",
+      "id": "hsk2-l8-g5"
+    }
+  ],
+  "pattern": {
+    "formula": "我想再 + action + quantity",
+    "slots": [
+      {
+        "id": "order",
+        "label": "Choose another serving",
+        "options": [
+          {
+            "zh": "喝一杯牛奶",
+            "pinyin": "hē yì bēi niú nǎi",
+            "en": "drink another glass of milk"
+          },
+          {
+            "zh": "吃一块西瓜",
+            "pinyin": "chī yí kuài xī guā",
+            "en": "eat another piece of watermelon"
+          },
+          {
+            "zh": "吃一个鸡蛋",
+            "pinyin": "chī yí gè jī dàn",
+            "en": "eat another egg"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我想再{order}。",
+    "pinyinTemplate": "Wǒ xiǎng zài {order}.",
+    "enTemplate": "I would like to {order}.",
+    "noteTitle": "Put 再 before the action",
+    "noteBody": "The serving follows the verb: 再喝一杯, 再吃一块."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A shared table",
+      "setting": "You and Lin An order a simple dinner.",
+      "lines": [
+        {
+          "speaker": "Server",
+          "chinese": "欢迎！你们想吃什么？",
+          "pinyin": "huān yíng ！ nǐ men xiǎng chī shén me ？",
+          "english": "Welcome! What would you like to eat?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我要一碗面条。除了面条以外，我还想吃鱼。",
+          "pinyin": "wǒ yào yì wǎn miàn tiáo 。 chú le miàn tiáo yǐ wài ， wǒ hái xiǎng chī yú 。",
+          "english": "I would like a bowl of noodles. Besides noodles, I would also like fish.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我想吃羊肉，再来一个鸡蛋。",
+          "pinyin": "wǒ xiǎng chī yáng ròu ， zài lái yí gè jī dàn 。",
+          "english": "I would like lamb, and an egg as well."
+        },
+        {
+          "speaker": "Server",
+          "chinese": "好，请等一下。",
+          "pinyin": "hǎo ， qǐng děng yí xià 。",
+          "english": "Of course. Please wait a moment."
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Something to drink",
+      "setting": "Friends choose drinks after their meal.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "这家饭馆的咖啡很好喝，你想喝吗？",
+          "pinyin": "zhè jiā fàn guǎn de kā fēi hěn hǎo hē ， nǐ xiǎng hē ma ？",
+          "english": "The coffee here is good. Would you like some?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "除了咖啡以外，我都喜欢。我想喝牛奶。",
+          "pinyin": "chú le kā fēi yǐ wài ， wǒ dōu xǐ huan 。 wǒ xiǎng hē niú nǎi 。",
+          "english": "I like everything except coffee. I would like milk.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "好。我再吃一块西瓜。",
+          "pinyin": "hǎo 。 wǒ zài chī yí kuài xī guā 。",
+          "english": "Sure. I will have another piece of watermelon."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我也想吃。今天的鱼和面条都很好吃。",
+          "pinyin": "wǒ yě xiǎng chī 。 jīn tiān de yú hé miàn tiáo dōu hěn hǎo chī 。",
+          "english": "I would like some too. The fish and noodles today were both delicious.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "羊",
+      "pinyin": "yáng",
+      "meaning": "sheep",
+      "focus": "Two upper dots, three bars, then a vertical.",
+      "strokeNote": "Keep the bars balanced around the final central vertical.",
+      "paths": [
+        "M65 25 L80 45",
+        "M135 25 L120 45",
+        "M45 65 L155 65",
+        "M50 100 L150 100",
+        "M30 135 L170 135",
+        "M100 65 L100 185"
+      ]
+    },
+    {
+      "hanzi": "牛",
+      "pinyin": "niú",
+      "meaning": "cow",
+      "focus": "Left-falling stroke before two bars and a vertical.",
+      "strokeNote": "The central upright passes through the two horizontal strokes.",
+      "paths": [
+        "M65 30 L40 80",
+        "M60 60 L155 60",
+        "M25 115 L175 115",
+        "M100 25 L100 185"
+      ]
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaning": "again",
+      "focus": "Top bar, left side, frame, central vertical, inner bar, baseline.",
+      "strokeNote": "Finish with the long horizontal that crosses the lower frame.",
+      "paths": [
+        "M30 30 L170 30",
+        "M55 65 L55 180",
+        "M55 65 L145 65 L145 180 L130 168",
+        "M100 30 L100 145",
+        "M55 105 L145 105",
+        "M25 145 L175 145"
+      ]
+    },
+    {
+      "hanzi": "瓜",
+      "pinyin": "guā",
+      "meaning": "melon",
+      "focus": "Two falling strokes before the inner bent stroke and dot.",
+      "strokeNote": "Finish with the long right-falling stroke around the centre.",
+      "paths": [
+        "M145 25 L65 50",
+        "M65 50 Q60 125 25 180",
+        "M100 50 L80 150 L125 140",
+        "M110 120 L130 160",
+        "M135 50 Q140 130 180 180"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “I would like another cup of coffee.”",
+      "english": "I would like another cup of coffee.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "想",
+          "pinyin": "xiǎng"
+        },
+        {
+          "zh": "再喝",
+          "pinyin": "zài hē"
+        },
+        {
+          "zh": "一杯咖啡。",
+          "pinyin": "yì bēi kā fēi 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "再 comes before 喝.",
+      "id": "hsk2-l8-b1"
+    },
+    {
+      "prompt": "Say “Please wait a moment.”",
+      "english": "Please wait a moment.",
+      "tokens": [
+        {
+          "zh": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "zh": "等",
+          "pinyin": "děng"
+        },
+        {
+          "zh": "一下。",
+          "pinyin": "yí xià 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "一下 follows the action to soften the request.",
+      "id": "hsk2-l8-b2"
+    },
+    {
+      "prompt": "Say “Besides noodles, I would also like fish.”",
+      "english": "Besides noodles, I would also like fish.",
+      "tokens": [
+        {
+          "zh": "除了面条以外，",
+          "pinyin": "chú le miàn tiáo yǐ wài ，"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "还想",
+          "pinyin": "hái xiǎng"
+        },
+        {
+          "zh": "吃鱼。",
+          "pinyin": "chī yú 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "还 signals addition, so noodles are included.",
+      "id": "hsk2-l8-b3"
+    },
+    {
+      "prompt": "Say “Every one of these eggs is large.”",
+      "english": "Every one of these eggs is large.",
+      "tokens": [
+        {
+          "zh": "这些鸡蛋",
+          "pinyin": "zhè xiē jī dàn"
+        },
+        {
+          "zh": "个个",
+          "pinyin": "gè gè"
+        },
+        {
+          "zh": "都",
+          "pinyin": "dōu"
+        },
+        {
+          "zh": "很大。",
+          "pinyin": "hěn dà 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "个个都 emphasizes each member of the group.",
+      "id": "hsk2-l8-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Ask for another serving.",
+      "sentenceBefore": "我想",
+      "sentenceAfter": "喝一杯牛奶。",
+      "options": [
+        {
+          "text": "再",
+          "explanation": "再 goes before the action for another serving."
+        },
+        {
+          "text": "最",
+          "explanation": "最 marks a superlative rather than another action."
+        },
+        {
+          "text": "离",
+          "explanation": "离 describes distance."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l8-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Make a brief request.",
+      "sentenceBefore": "请等",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "以外",
+          "explanation": "以外 belongs to a location or exception phrase."
+        },
+        {
+          "text": "比",
+          "explanation": "比 needs a reference item and description."
+        },
+        {
+          "text": "一下",
+          "explanation": "等一下 politely asks someone to wait briefly."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l8-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "What would the speaker like?",
+      "audioText": "我要一碗面条。",
+      "options": [
+        {
+          "text": "A cup of coffee",
+          "explanation": "Coffee would be 咖啡."
+        },
+        {
+          "text": "A bowl of noodles",
+          "explanation": "一碗面条 names the serving."
+        },
+        {
+          "text": "A glass of milk",
+          "explanation": "Milk would be 牛奶."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l8-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Which item is excluded?",
+      "audioText": "除了咖啡以外，我都喜欢。",
+      "options": [
+        {
+          "text": "Coffee",
+          "explanation": "咖啡 is the exception to what the speaker likes."
+        },
+        {
+          "text": "Noodles",
+          "explanation": "面条 is not the named exception."
+        },
+        {
+          "text": "Milk",
+          "explanation": "牛奶 is not the named exception."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l8-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Order fish as well as noodles.",
+      "speakerLine": "除了面条，你还想吃什么？",
+      "options": [
+        {
+          "text": "公司离家很近。",
+          "explanation": "A distance statement does not order food."
+        },
+        {
+          "text": "我没去过北京。",
+          "explanation": "A travel experience does not answer the order."
+        },
+        {
+          "text": "我还想吃鱼。",
+          "explanation": "还 adds fish to the noodles."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l8-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Praise the food after dinner.",
+      "speakerLine": "今天的面条怎么样？",
+      "options": [
+        {
+          "text": "我再去机场。",
+          "explanation": "A travel plan does not evaluate the meal."
+        },
+        {
+          "text": "很好吃，谢谢！",
+          "explanation": "好吃 describes food positively."
+        },
+        {
+          "text": "很高。",
+          "explanation": "Height does not describe the taste."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l8-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which word describes a tasty drink?",
+      "options": [
+        {
+          "text": "好喝",
+          "explanation": "喝 describes drinking."
+        },
+        {
+          "text": "好吃",
+          "explanation": "吃 describes food."
+        },
+        {
+          "text": "好玩",
+          "explanation": "玩 describes an enjoyable activity."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l8-q1"
+    },
+    {
+      "prompt": "Which order asks for another cup?",
+      "options": [
+        {
+          "text": "喝再一杯",
+          "explanation": "再 belongs before 喝."
+        },
+        {
+          "text": "一杯再喝想",
+          "explanation": "This does not form the requested order."
+        },
+        {
+          "text": "再喝一杯",
+          "explanation": "再 precedes the action."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l8-q2"
+    },
+    {
+      "prompt": "What does 等一下 mean?",
+      "options": [
+        {
+          "text": "Never wait",
+          "explanation": "There is no negative in the phrase."
+        },
+        {
+          "text": "Wait briefly",
+          "explanation": "一下 makes the action brief and gentle."
+        },
+        {
+          "text": "Wait for a year",
+          "explanation": "No year-long duration is stated."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l8-q3"
+    },
+    {
+      "prompt": "Which marker signals addition in 除了面条，我还想吃鱼？",
+      "options": [
+        {
+          "text": "还",
+          "explanation": "还 adds fish to the noodles."
+        },
+        {
+          "text": "离",
+          "explanation": "离 expresses distance."
+        },
+        {
+          "text": "比",
+          "explanation": "比 sets up a comparison."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l8-q4"
+    },
+    {
+      "prompt": "What does 个个都很大 emphasize?",
+      "options": [
+        {
+          "text": "Only one is large",
+          "explanation": "个个 does not single out one item."
+        },
+        {
+          "text": "None are large",
+          "explanation": "There is no negative here."
+        },
+        {
+          "text": "Every one is large",
+          "explanation": "The repetition covers each member of the group."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l8-q5"
+    },
+    {
+      "prompt": "Which request is natural?",
+      "options": [
+        {
+          "text": "请给我一件面条。",
+          "explanation": "件 counts clothing and certain other items, not a serving of noodles."
+        },
+        {
+          "text": "请给我一碗面条。",
+          "explanation": "碗 counts a bowl of noodles."
+        },
+        {
+          "text": "请给我一杯面条。",
+          "explanation": "杯 normally counts drinks rather than noodles."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l8-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "请等一下。",
+      "pinyin": "Qǐng děng yíxià.",
+      "english": "Please wait a moment.",
+      "context": "A gentle request."
+    },
+    {
+      "chinese": "我再看看。",
+      "pinyin": "Wǒ zài kànkan.",
+      "english": "I will have another look.",
+      "context": "Taking time to decide."
+    }
+  ],
+  "trackId": "hsk-2",
+  "unitNumber": 2,
+  "slug": "hsk2-a-table-for-friends",
+  "title": "A table for friends",
+  "chinese": "一起吃晚饭",
+  "pinyin": "yì qǐ chī wǎn fàn",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": true,
+  "dialogue": [
+    {
+      "speaker": "Server",
+      "chinese": "欢迎！你们想吃什么？",
+      "pinyin": "huān yíng ！ nǐ men xiǎng chī shén me ？",
+      "english": "Welcome! What would you like to eat?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我要一碗面条。除了面条以外，我还想吃鱼。",
+      "pinyin": "wǒ yào yì wǎn miàn tiáo 。 chú le miàn tiáo yǐ wài ， wǒ hái xiǎng chī yú 。",
+      "english": "I would like a bowl of noodles. Besides noodles, I would also like fish.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我想吃羊肉，再来一个鸡蛋。",
+      "pinyin": "wǒ xiǎng chī yáng ròu ， zài lái yí gè jī dàn 。",
+      "english": "I would like lamb, and an egg as well."
+    },
+    {
+      "speaker": "Server",
+      "chinese": "好，请等一下。",
+      "pinyin": "hǎo ， qǐng děng yí xià 。",
+      "english": "Of course. Please wait a moment."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l8-phonetics",
+      "kind": "phonetics",
+      "title": "Keep a request gentle",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l8-words",
+      "kind": "words",
+      "title": "Words for everyday life",
+      "eyebrow": "2 · 17 vocabulary cards",
+      "intro": "Explore each word, then practise recalling its pinyin."
+    },
+    {
+      "id": "hsk2-l8-grammar",
+      "kind": "grammar",
+      "title": "Patterns in context",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Read the patterns and compare the examples."
+    },
+    {
+      "id": "hsk2-l8-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each sentence aloud."
+    },
+    {
+      "id": "hsk2-l8-dialogue",
+      "kind": "dialogue",
+      "title": "Scene 1 · A shared table",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l8-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l8-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l8-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Practise listening, sentence gaps, and replies."
+    },
+    {
+      "id": "hsk2-l8-challenge",
+      "kind": "challenge",
+      "title": "Lesson 8 checkpoint",
+      "eyebrow": "9 · Guided practice",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

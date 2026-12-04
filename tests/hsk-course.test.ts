@@ -239,12 +239,12 @@ test("Mandario HSK 1 covers 100% of the official 150-word HSK 1 syllabus and cor
   );
 });
 
-test('HSK 2 has a complete 12-lesson plan, four ready lessons, and isolated navigation', () => {
+test('HSK 2 has a complete 12-lesson plan, twelve ready lessons, and isolated navigation', () => {
   assert.equal(hsk2Units.length, 3);
   const roadmap = hsk2Units.flatMap(u => u.lessons);
   assert.equal(roadmap.length, 12);
   assert.deepEqual(roadmap.filter(l => l.status === 'ready').map(l => l.slug), hsk2Lessons.map(l => l.slug));
-  assert.ok(roadmap.slice(4).every(l => l.status === 'coming-soon' && !findChineseLesson(l.slug)));
+  assert.ok(roadmap.slice(12).every(l => l.status === 'coming-soon' && !findChineseLesson(l.slug)));
   assert.equal(resolveCourseTrack('hsk-2').id, 'hsk-2');
   assert.equal(resolveCourseTrack('not-a-track').id, 'elementary-1');
   for (let i = 0; i < hsk2Lessons.length; i++) {
@@ -271,7 +271,7 @@ test('HSK 2 syllabus assigns all 150 level-specific headwords and every source g
   }
 });
 
-test('HSK 2 Unit 1 has complete original activities, valid builders, and cumulative character support', () => {
+test('HSK 2 lessons have complete original activities, valid builders, and cumulative character support', () => {
   const taught = new Set<string>(['林', '安', '高', '明']);
   for (const lesson of hsk1Lessons) for (const word of [...lesson.words, ...(lesson.characters ?? [])]) extractCjkChars(word.hanzi).forEach(c => taught.add(c));
   for (const lesson of hsk2Lessons) {
@@ -334,4 +334,39 @@ test('Authored example pinyin preserves neutral particles and compact words with
     const ruby = annotateChineseWithPinyin(word.example.zh, word.example.pinyin);
     for (const seg of ruby.filter(s => s.char === '得')) assert.equal(seg.pinyin, 'de');
   }
+});
+
+test('Completed HSK 2 teaches all 150 official headwords and the complete source vocabulary checklist', () => {
+  assert.equal(hsk2Lessons.length, 12);
+  const taught = new Set(hsk2Lessons.flatMap(lesson => lesson.words.map(word => word.hanzi)));
+  const official: string[] = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/course/hsk-2/official-vocabulary.json'), 'utf8'));
+  const source: { vocabulary: string[] } = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/course/hsk-2/source-checklist.json'), 'utf8'));
+  assert.equal(official.length, 150);
+  assert.deepEqual(official.filter(word => !taught.has(word)), []);
+  assert.deepEqual(source.vocabulary.filter(word => !taught.has(word)), []);
+  assert.ok(hsk2Units.flatMap(unit => unit.lessons).every(lesson => lesson.status === 'ready'));
+});
+
+test('Completed HSK 2 teaches the source grammar through explanations and multiple original examples', () => {
+  const patterns = [
+    /要 vs 想/, /最/, /几 \/ 多/, /是不是/, /每…都…/, /多 \+ adjective/, /的 phrases/,
+    /一下/, /真 emphasis/, /是……的/, /…的时候/, /已经…了/, /就 vs 才/, /Still or also: 还/,
+    /有点儿/, /怎么 asking for a reason/, /repeated measure words/, /因为…所以…/, /离/,
+    /Ask briefly with 呢/, /friendly suggestion/, /先…再…/, /给/, /让/, /帮/, /verb repetition/,
+    /完 \/ 到 \/ 见 \/ 懂/, /从…到…/, /第 \+ number/, /别…了/, /对 \+ person/,
+    /Describe a known item/, /比/, /可能/, /How you do it: 得/, /着 continuing state/,
+    /不是…吗/, /往/, /verb \+ 过/, /虽然…但是…/, /Counting visits: 次/,
+    /要…了 \/ 快…了/, /都…了 emphasis/, /除了…以外/, /正在…呢/, /只 limiting scope/,
+  ];
+  const grammar = hsk2Lessons.flatMap(lesson => lesson.grammar ?? []);
+  for (const pattern of patterns) assert.ok(grammar.some(point => pattern.test(point.title) && point.summary.length > 30 && point.examples.length >= 2), `Missing taught grammar: ${pattern}`);
+});
+
+test('HSK 2 final-unit pinyin distinguishes only from animal counting and preserves neutral endings', () => {
+  const final = hsk2Lessons[11];
+  assert.equal(final.words.find(word => word.hanzi === '只')?.pinyin, 'zhǐ');
+  assert.match(final.words.find(word => word.hanzi === '只')?.example?.pinyin ?? '', /zhǐ/);
+  assert.match(final.words.find(word => word.hanzi === '狗')?.example?.pinyin ?? '', /zhī/);
+  assert.equal(final.words.find(word => word.hanzi === '意思')?.pinyin, 'yì si');
+  assert.equal(hsk2Lessons[8].words.find(word => word.hanzi === '眼睛')?.pinyin, 'yǎn jing');
 });

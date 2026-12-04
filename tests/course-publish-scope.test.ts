@@ -75,7 +75,8 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
     assert.deepEqual(audioTracks, [track]);
     assert.deepEqual(cleanupTracks, [track]);
     assert.deepEqual(vocabCleanupTracks, [track]);
-    assert.equal(syncedCheckpointSlugs.length, track === "hsk-1" ? 3 : 0);
+    assert.ok(syncedCheckpointSlugs.every(slug => slug.startsWith(`${track}-unit-`)));
+    assert.equal(syncedCheckpointSlugs.length, track === "hsk-1" || track === "hsk-2" ? 3 : 0);
   } finally {
     process.argv = originalArgv;
   }

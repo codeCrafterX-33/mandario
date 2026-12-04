@@ -1,0 +1,1039 @@
+{
+  "number": 6,
+  "subtitle": "Talk about places you have visited and make a thoughtful plan for your next short trip.",
+  "goals": [
+    "Ask about experiences with 过 and negate them with 没…过.",
+    "Count visits using 次 without confusing frequency with duration.",
+    "Use 不是…吗 to check a remembered detail politely."
+  ],
+  "words": [
+    {
+      "hanzi": "旅游",
+      "pinyin": "lǚ yóu",
+      "meaning": "travel; go sightseeing",
+      "pos": "v.",
+      "hint": "Use 去旅游 for taking a trip.",
+      "example": {
+        "zh": "我们准备去旅游。",
+        "pinyin": "wǒ men zhǔn bèi qù lǚ yóu 。",
+        "en": "We are planning a trip."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413943/mandario/course-images/hsk-2/ferry-e0937cd79865.webp",
+        "alt": "A small passenger boat carrying travellers across calm water."
+      }
+    },
+    {
+      "hanzi": "去年",
+      "pinyin": "qù nián",
+      "meaning": "last year",
+      "pos": "n.",
+      "hint": "Put the past time before the action.",
+      "example": {
+        "zh": "我去年去过北京。",
+        "pinyin": "wǒ qù nián qù guò běi jīng 。",
+        "en": "I visited Beijing last year."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413943/mandario/course-images/hsk-2/ferry-e0937cd79865.webp",
+        "alt": "A small passenger boat carrying travellers across calm water."
+      }
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guo",
+      "meaning": "experience marker",
+      "pos": "part.",
+      "hint": "After a verb, lightly pronounced guo asks whether an experience has happened before.",
+      "example": {
+        "zh": "你住过这家宾馆吗？",
+        "pinyin": "nǐ zhù guò zhè jiā bīn guǎn ma ？",
+        "en": "Have you stayed at this hotel before?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413945/mandario/course-images/hsk-2/hotel-906733951b68.webp",
+        "alt": "A traveller entering a welcoming hotel room with a suitcase."
+      }
+    },
+    {
+      "hanzi": "次",
+      "pinyin": "cì",
+      "meaning": "time; occurrence",
+      "pos": "measure",
+      "hint": "Use a number before 次 to count how often something happens.",
+      "example": {
+        "zh": "我去过北京两次。",
+        "pinyin": "wǒ qù guò běi jīng liǎng cì 。",
+        "en": "I have been to Beijing twice."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413943/mandario/course-images/hsk-2/ferry-e0937cd79865.webp",
+        "alt": "A small passenger boat carrying travellers across calm water."
+      }
+    },
+    {
+      "hanzi": "机场",
+      "pinyin": "jī chǎng",
+      "meaning": "airport",
+      "pos": "n.",
+      "hint": "A place for flights, not a railway station.",
+      "example": {
+        "zh": "我们明天去机场。",
+        "pinyin": "wǒ men míng tiān qù jī chǎng 。",
+        "en": "We are going to the airport tomorrow."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413946/mandario/course-images/hsk-2/airport-583ef58c388d.webp",
+        "alt": "A traveller holding a ticket at an airport with an aeroplane visible outside."
+      }
+    },
+    {
+      "hanzi": "票",
+      "pinyin": "piào",
+      "meaning": "ticket",
+      "pos": "n.",
+      "hint": "Use 张 to count a ticket.",
+      "example": {
+        "zh": "我已经买票了。",
+        "pinyin": "wǒ yǐ jīng mǎi piào le 。",
+        "en": "I have already bought a ticket."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413946/mandario/course-images/hsk-2/airport-583ef58c388d.webp",
+        "alt": "A traveller holding a ticket at an airport with an aeroplane visible outside."
+      }
+    },
+    {
+      "hanzi": "船",
+      "pinyin": "chuán",
+      "meaning": "boat; ship",
+      "pos": "n.",
+      "hint": "Travel by boat is 坐船.",
+      "example": {
+        "zh": "我想坐船去。",
+        "pinyin": "wǒ xiǎng zuò chuán qù 。",
+        "en": "I would like to go by boat."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413943/mandario/course-images/hsk-2/ferry-e0937cd79865.webp",
+        "alt": "A small passenger boat carrying travellers across calm water."
+      }
+    },
+    {
+      "hanzi": "宾馆",
+      "pinyin": "bīn guǎn",
+      "meaning": "hotel",
+      "pos": "n.",
+      "hint": "Use 家 as a measure word for a hotel.",
+      "example": {
+        "zh": "这家宾馆离火车站很近。",
+        "pinyin": "zhè jiā bīn guǎn lí huǒ chē zhàn hěn jìn 。",
+        "en": "This hotel is near the railway station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413945/mandario/course-images/hsk-2/hotel-906733951b68.webp",
+        "alt": "A traveller entering a welcoming hotel room with a suitcase."
+      }
+    },
+    {
+      "hanzi": "房间",
+      "pinyin": "fáng jiān",
+      "meaning": "room",
+      "pos": "n.",
+      "hint": "A room is a place; a door is 门.",
+      "example": {
+        "zh": "这个房间很大。",
+        "pinyin": "zhè ge fáng jiān hěn dà 。",
+        "en": "This room is spacious."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413945/mandario/course-images/hsk-2/hotel-906733951b68.webp",
+        "alt": "A traveller entering a welcoming hotel room with a suitcase."
+      }
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "door; gate",
+      "pos": "n.",
+      "hint": "门外 means outside the door.",
+      "example": {
+        "zh": "我在门外等你。",
+        "pinyin": "wǒ zài mén wài děng nǐ 。",
+        "en": "I am waiting for you outside the door."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413945/mandario/course-images/hsk-2/hotel-906733951b68.webp",
+        "alt": "A traveller entering a welcoming hotel room with a suitcase."
+      }
+    },
+    {
+      "hanzi": "进",
+      "pinyin": "jìn",
+      "meaning": "enter; go in",
+      "pos": "v.",
+      "hint": "Opposite of 出.",
+      "example": {
+        "zh": "请进。",
+        "pinyin": "qǐng jìn 。",
+        "en": "Please come in."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413945/mandario/course-images/hsk-2/hotel-906733951b68.webp",
+        "alt": "A traveller entering a welcoming hotel room with a suitcase."
+      }
+    },
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "meaning": "go out; exit",
+      "pos": "v.",
+      "hint": "出去 means go out; 出门 means leave home or go out.",
+      "example": {
+        "zh": "我们现在出去吧。",
+        "pinyin": "wǒ men xiàn zài chū qù ba 。",
+        "en": "Let’s go out now."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413945/mandario/course-images/hsk-2/hotel-906733951b68.webp",
+        "alt": "A traveller entering a welcoming hotel room with a suitcase."
+      }
+    },
+    {
+      "hanzi": "外",
+      "pinyin": "wài",
+      "meaning": "outside; outer",
+      "pos": "location",
+      "hint": "Use after a place, as in 门外.",
+      "example": {
+        "zh": "他在房间外。",
+        "pinyin": "tā zài fáng jiān wài 。",
+        "en": "He is outside the room."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413945/mandario/course-images/hsk-2/hotel-906733951b68.webp",
+        "alt": "A traveller entering a welcoming hotel room with a suitcase."
+      }
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔn bèi",
+      "meaning": "prepare; plan",
+      "pos": "v.",
+      "hint": "Review: 准备 + action describes an intended activity.",
+      "example": {
+        "zh": "我准备明天坐船。",
+        "pinyin": "wǒ zhǔn bèi míng tiān zuò chuán 。",
+        "en": "I plan to take a boat tomorrow."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413943/mandario/course-images/hsk-2/ferry-e0937cd79865.webp",
+        "alt": "A small passenger boat carrying travellers across calm water."
+      }
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐ jīng",
+      "meaning": "already",
+      "pos": "adv.",
+      "hint": "Review: before an action, often paired with 了.",
+      "example": {
+        "zh": "我们已经到宾馆了。",
+        "pinyin": "wǒ men yǐ jīng dào bīn guǎn le 。",
+        "en": "We have already reached the hotel."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413945/mandario/course-images/hsk-2/hotel-906733951b68.webp",
+        "alt": "A traveller entering a welcoming hotel room with a suitcase."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "An experience",
+        "badge": "Light syllable",
+        "chinese": "去过",
+        "meaning": "have been before",
+        "hint": "Keep 过 short and light after the verb.",
+        "id": "hsk2-l6-sound1",
+        "pinyin": "qù guò"
+      },
+      {
+        "label": "No experience yet",
+        "badge": "Negative",
+        "chinese": "没去过",
+        "meaning": "have never been",
+        "hint": "没 negates the experience; do not use 不 here.",
+        "id": "hsk2-l6-sound2",
+        "pinyin": "méi qù guò"
+      },
+      {
+        "label": "Two visits",
+        "badge": "Count",
+        "chinese": "去过两次",
+        "meaning": "have been twice",
+        "hint": "两次 counts visits, not days.",
+        "id": "hsk2-l6-sound3",
+        "pinyin": "qù guò liǎng cì"
+      }
+    ],
+    "tipTitle": "Keep the experience marker light",
+    "tipBody": "去过。没去过。去过两次。",
+    "tipAudioText": "去过。没去过。去过两次。"
+  },
+  "grammar": [
+    {
+      "title": "Experience: verb + 过",
+      "formula": "Subject + verb + 过 + object",
+      "summary": "过 says that an experience has happened before. It does not by itself describe what is happening now or the exact time it happened.",
+      "examples": [
+        {
+          "zh": "你去过北京吗？",
+          "pinyin": "nǐ qù guò běi jīng ma ？",
+          "en": "Have you been to Beijing?"
+        },
+        {
+          "zh": "我住过这家宾馆。",
+          "pinyin": "wǒ zhù guò zhè jiā bīn guǎn 。",
+          "en": "I have stayed at this hotel before."
+        }
+      ],
+      "watchOut": "Pronounce grammatical 过 lightly after the verb.",
+      "id": "hsk2-l6-g1"
+    },
+    {
+      "title": "Never before: 没…过",
+      "formula": "Subject + 没 + verb + 过",
+      "summary": "没 negates an experience. You can add 还 to mean that it has not happened yet.",
+      "examples": [
+        {
+          "zh": "我没坐过船。",
+          "pinyin": "wǒ méi zuò guò chuán 。",
+          "en": "I have never taken a boat."
+        },
+        {
+          "zh": "我还没去过北京。",
+          "pinyin": "wǒ hái méi qù guò běi jīng 。",
+          "en": "I have not been to Beijing yet."
+        }
+      ],
+      "watchOut": "Use 没, not 不, to negate this experience pattern.",
+      "id": "hsk2-l6-g2"
+    },
+    {
+      "title": "Counting visits: 次",
+      "formula": "Verb + 过 + object + number + 次",
+      "summary": "次 counts occurrences. A duration such as 两天 tells you how long, while 两次 tells you how often.",
+      "examples": [
+        {
+          "zh": "我去过北京两次。",
+          "pinyin": "wǒ qù guò běi jīng liǎng cì 。",
+          "en": "I have been to Beijing twice."
+        },
+        {
+          "zh": "我坐过三次船。",
+          "pinyin": "wǒ zuò guò sān cì chuán 。",
+          "en": "I have taken a boat three times."
+        }
+      ],
+      "watchOut": "Both placements can be possible with different objects; practise these complete patterns first.",
+      "id": "hsk2-l6-g3"
+    },
+    {
+      "title": "When something happens: …的时候",
+      "formula": "Time / activity + 的时候 + main action",
+      "summary": "Use a time clause to connect a remembered situation to another action.",
+      "examples": [
+        {
+          "zh": "旅游的时候，我喜欢走路。",
+          "pinyin": "lǚ yóu de shí hòu ， wǒ xǐ huan zǒu lù 。",
+          "en": "When travelling, I like walking."
+        },
+        {
+          "zh": "我去年去北京的时候，住在这家宾馆。",
+          "pinyin": "wǒ qù nián qù běi jīng de shí hòu ， zhù zài zhè jiā bīn guǎn 。",
+          "en": "When I went to Beijing last year, I stayed at this hotel."
+        }
+      ],
+      "watchOut": "The time clause gives context; it does not replace the experience marker.",
+      "id": "hsk2-l6-g4"
+    },
+    {
+      "title": "Check what you remember: 不是…吗",
+      "formula": "不是 + remembered statement + 吗？",
+      "summary": "This question expects confirmation or points out something the speaker thought was true. Use it gently; context can make it sound surprised or challenging.",
+      "examples": [
+        {
+          "zh": "你不是去过北京吗？",
+          "pinyin": "nǐ bú shì qù guò běi jīng ma ？",
+          "en": "Haven’t you been to Beijing before?"
+        },
+        {
+          "zh": "你不是已经买票了吗？",
+          "pinyin": "nǐ bú shì yǐ jīng mǎi piào le ma ？",
+          "en": "Haven’t you already bought a ticket?"
+        }
+      ],
+      "watchOut": "This is not a neutral first-time question; use 你去过北京吗 when you do not know.",
+      "id": "hsk2-l6-g5"
+    }
+  ],
+  "pattern": {
+    "formula": "Subject + 去过 / 没去过 + place",
+    "slots": [
+      {
+        "id": "experience",
+        "label": "Experience",
+        "options": [
+          {
+            "zh": "去过",
+            "pinyin": "qù guò",
+            "en": "have been to"
+          },
+          {
+            "zh": "没去过",
+            "pinyin": "méi qù guò",
+            "en": "have never been to"
+          }
+        ]
+      },
+      {
+        "id": "place",
+        "label": "Destination",
+        "options": [
+          {
+            "zh": "北京",
+            "pinyin": "běi jīng",
+            "en": "Beijing"
+          },
+          {
+            "zh": "中国",
+            "pinyin": "zhōng guó",
+            "en": "China"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我{experience}{place}。",
+    "pinyinTemplate": "Wǒ {experience} {place}.",
+    "enTemplate": "I {experience} {place}.",
+    "noteTitle": "A past experience, not a future plan",
+    "noteBody": "Use 准备去 for the next trip. Use 去过 for somewhere you have visited before."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A different kind of journey",
+      "setting": "Lin An suggests a short boat trip.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你坐过船吗？",
+          "pinyin": "nǐ zuò guò chuán ma ？",
+          "english": "Have you taken a boat before?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "没有，我没坐过船。你呢？",
+          "pinyin": "méi yǒu ， wǒ méi zuò guò chuán 。 nǐ ne ？",
+          "english": "No, I have never taken a boat. What about you?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我坐过两次船。我觉得很好玩。",
+          "pinyin": "wǒ zuò guò liǎng cì chuán 。 wǒ jué de hěn hǎo wán 。",
+          "english": "I have taken a boat twice. I think it is fun."
+        },
+        {
+          "speaker": "You",
+          "chinese": "那我们明天一起坐船去旅游吧。",
+          "pinyin": "nà wǒ men míng tiān yì qǐ zuò chuán qù lǚ yóu ba 。",
+          "english": "Then let’s take a boat trip together tomorrow.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Remembering a hotel",
+      "setting": "You compare a hotel with one from a previous trip.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "这家宾馆怎么样？你住过吗？",
+          "pinyin": "zhè jiā bīn guǎn zěn me yàng ？ nǐ zhù guò ma ？",
+          "english": "What is this hotel like? Have you stayed here?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "住过。我去年去北京的时候，住过一次。",
+          "pinyin": "zhù guò 。 wǒ qù nián qù běi jīng de shí hòu ， zhù guò yí cì 。",
+          "english": "Yes. I stayed here once when I went to Beijing last year."
+        },
+        {
+          "speaker": "You",
+          "chinese": "你不是说房间很小吗？",
+          "pinyin": "nǐ bú shì shuō fáng jiān hěn xiǎo ma ？",
+          "english": "Didn’t you say the room was small?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "对，房间不大，但是离火车站很近。",
+          "pinyin": "duì ， fáng jiān bú dà ， dàn shì lí huǒ chē zhàn hěn jìn 。",
+          "english": "Yes, the room is not large, but it is near the railway station."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "door",
+      "focus": "Dot, left upright, then outer frame.",
+      "strokeNote": "The last stroke makes the top-right corner and finishes with a hook.",
+      "paths": [
+        "M80 30 L95 47",
+        "M55 60 L55 175",
+        "M107 45 L160 45 L160 175 L142 158"
+      ]
+    },
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "meaning": "go out",
+      "focus": "Two stacked open boxes crossed by a vertical.",
+      "strokeNote": "Write the upper left turn and right upright, then the central vertical, followed by the lower left turn and right upright.",
+      "paths": [
+        "M45 45 L45 95 L155 95",
+        "M155 45 L155 95",
+        "M100 25 L100 170",
+        "M30 120 L30 170 L170 170",
+        "M170 120 L170 170"
+      ]
+    },
+    {
+      "hanzi": "入",
+      "pinyin": "rù",
+      "meaning": "enter",
+      "focus": "Two falling strokes meeting near the top.",
+      "strokeNote": "A short left-falling stroke meets the longer right-falling stroke.",
+      "paths": [
+        "M100 45 Q80 120 30 170",
+        "M85 25 Q110 115 175 175"
+      ]
+    },
+    {
+      "hanzi": "外",
+      "pinyin": "wài",
+      "meaning": "outside",
+      "focus": "夕 beside 卜.",
+      "strokeNote": "Write the three strokes of 夕 before the vertical and dot of 卜.",
+      "paths": [
+        "M78 30 L35 100",
+        "M65 60 L105 60 Q95 130 35 175",
+        "M58 100 L78 120",
+        "M138 30 L138 180",
+        "M140 85 L175 115"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “Have you been to Beijing?”",
+      "english": "Have you been to Beijing?",
+      "tokens": [
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "去过",
+          "pinyin": "qù guò"
+        },
+        {
+          "zh": "北京",
+          "pinyin": "běi jīng"
+        },
+        {
+          "zh": "吗？",
+          "pinyin": "ma ？"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "过 follows 去 and 吗 closes the question.",
+      "id": "hsk2-l6-b1"
+    },
+    {
+      "prompt": "Say “I have never taken a boat.”",
+      "english": "I have never taken a boat.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "没",
+          "pinyin": "méi"
+        },
+        {
+          "zh": "坐过",
+          "pinyin": "zuò guò"
+        },
+        {
+          "zh": "船。",
+          "pinyin": "chuán 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "没 negates the experience; do not use 不.",
+      "id": "hsk2-l6-b2"
+    },
+    {
+      "prompt": "Say “I have been to Beijing twice.”",
+      "english": "I have been to Beijing twice.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "去过",
+          "pinyin": "qù guò"
+        },
+        {
+          "zh": "北京",
+          "pinyin": "běi jīng"
+        },
+        {
+          "zh": "两次。",
+          "pinyin": "liǎng cì 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Place the visit count after the destination in this pattern.",
+      "id": "hsk2-l6-b3"
+    },
+    {
+      "prompt": "Say “We have already reached the hotel.”",
+      "english": "We have already reached the hotel.",
+      "tokens": [
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "已经",
+          "pinyin": "yǐ jīng"
+        },
+        {
+          "zh": "到",
+          "pinyin": "dào"
+        },
+        {
+          "zh": "宾馆",
+          "pinyin": "bīn guǎn"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "已经 and 了 present arrival as already accomplished.",
+      "id": "hsk2-l6-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Ask about a previous experience.",
+      "sentenceBefore": "你去",
+      "sentenceAfter": "北京吗？",
+      "options": [
+        {
+          "text": "过",
+          "explanation": "过 marks a previous experience."
+        },
+        {
+          "text": "得",
+          "explanation": "得 introduces a description of how an action is done."
+        },
+        {
+          "text": "从",
+          "explanation": "从 introduces a starting place."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l6-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Say that you have never taken a boat.",
+      "sentenceBefore": "我",
+      "sentenceAfter": "坐过船。",
+      "options": [
+        {
+          "text": "不",
+          "explanation": "不 is not the negative used for this experience pattern."
+        },
+        {
+          "text": "往",
+          "explanation": "往 indicates direction, not negation."
+        },
+        {
+          "text": "没",
+          "explanation": "没 negates an experience with 过."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l6-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "How often has the speaker visited?",
+      "audioText": "我去过北京两次。",
+      "options": [
+        {
+          "text": "Never",
+          "explanation": "The speaker confirms experience with 去过."
+        },
+        {
+          "text": "Twice",
+          "explanation": "两次 counts two visits."
+        },
+        {
+          "text": "For two days",
+          "explanation": "Two days would be 两天."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l6-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Which experience is new to the speaker?",
+      "audioText": "我没坐过船。",
+      "options": [
+        {
+          "text": "Travelling by boat",
+          "explanation": "没坐过船 says the speaker has never done this."
+        },
+        {
+          "text": "Staying in a hotel",
+          "explanation": "住宾馆 is not mentioned."
+        },
+        {
+          "text": "Taking a bus",
+          "explanation": "公共汽车 is not mentioned."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l6-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "You have stayed at this hotel once.",
+      "speakerLine": "你住过这家宾馆吗？",
+      "options": [
+        {
+          "text": "明天有时间。",
+          "explanation": "Tomorrow’s availability does not answer the experience question."
+        },
+        {
+          "text": "我每天上班。",
+          "explanation": "A work routine does not answer the hotel question."
+        },
+        {
+          "text": "住过，住过一次。",
+          "explanation": "This confirms the experience and gives its frequency."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l6-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Your friend remembers you already bought a ticket. Confirm it.",
+      "speakerLine": "你不是已经买票了吗？",
+      "options": [
+        {
+          "text": "公司离家很近。",
+          "explanation": "A distance statement does not answer the reminder."
+        },
+        {
+          "text": "对，已经买了。",
+          "explanation": "This confirms the remembered purchase."
+        },
+        {
+          "text": "我姓高。",
+          "explanation": "A surname does not address the ticket."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l6-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which question asks about experience?",
+      "options": [
+        {
+          "text": "你去过北京吗？",
+          "explanation": "过 checks whether a visit has ever happened."
+        },
+        {
+          "text": "你准备去北京吗？",
+          "explanation": "准备 asks about a plan instead."
+        },
+        {
+          "text": "你正在去北京吗？",
+          "explanation": "正在 focuses on a current journey."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l6-q1"
+    },
+    {
+      "prompt": "Choose the correct experience negative.",
+      "options": [
+        {
+          "text": "我不去过。",
+          "explanation": "Use 没 with the experience marker."
+        },
+        {
+          "text": "我去没过。",
+          "explanation": "没 belongs before the verb."
+        },
+        {
+          "text": "我没去过。",
+          "explanation": "没 + verb + 过 negates experience."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l6-q2"
+    },
+    {
+      "prompt": "What does 两次 measure?",
+      "options": [
+        {
+          "text": "Two people",
+          "explanation": "个人 counts people."
+        },
+        {
+          "text": "Two occurrences",
+          "explanation": "次 counts how often an event happens."
+        },
+        {
+          "text": "Two hours",
+          "explanation": "小时 measures hours."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l6-q3"
+    },
+    {
+      "prompt": "Which word means hotel?",
+      "options": [
+        {
+          "text": "宾馆",
+          "explanation": "A 宾馆 provides accommodation."
+        },
+        {
+          "text": "机场",
+          "explanation": "An 机场 is an airport."
+        },
+        {
+          "text": "门",
+          "explanation": "门 means a door or gate."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l6-q4"
+    },
+    {
+      "prompt": "What does 你不是已经买票了吗 suggest?",
+      "options": [
+        {
+          "text": "The speaker has no prior idea about a ticket",
+          "explanation": "This construction usually refers to an expectation."
+        },
+        {
+          "text": "The ticket must be bought next year",
+          "explanation": "There is no next-year time expression."
+        },
+        {
+          "text": "The speaker expects the ticket is already bought",
+          "explanation": "不是…吗 checks a remembered assumption."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l6-q5"
+    },
+    {
+      "prompt": "Which pair are opposites?",
+      "options": [
+        {
+          "text": "去年 / 次",
+          "explanation": "A time expression and a frequency measure are different categories."
+        },
+        {
+          "text": "进 / 出",
+          "explanation": "进 means enter and 出 means go out."
+        },
+        {
+          "text": "票 / 船",
+          "explanation": "A ticket and a boat are related, not opposites."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l6-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "你去过吗？",
+      "pinyin": "Nǐ qù guo ma?",
+      "english": "Have you been before?",
+      "context": "Asking about experience."
+    },
+    {
+      "chinese": "请进。",
+      "pinyin": "Qǐng jìn.",
+      "english": "Please come in.",
+      "context": "Welcoming someone through a doorway."
+    }
+  ],
+  "trackId": "hsk-2",
+  "unitNumber": 2,
+  "slug": "hsk2-a-weekend-away",
+  "title": "A weekend away",
+  "chinese": "去年去过那里",
+  "pinyin": "qù nián qù guò nà lǐ",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": true,
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你坐过船吗？",
+      "pinyin": "nǐ zuò guò chuán ma ？",
+      "english": "Have you taken a boat before?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "没有，我没坐过船。你呢？",
+      "pinyin": "méi yǒu ， wǒ méi zuò guò chuán 。 nǐ ne ？",
+      "english": "No, I have never taken a boat. What about you?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我坐过两次船。我觉得很好玩。",
+      "pinyin": "wǒ zuò guò liǎng cì chuán 。 wǒ jué de hěn hǎo wán 。",
+      "english": "I have taken a boat twice. I think it is fun."
+    },
+    {
+      "speaker": "You",
+      "chinese": "那我们明天一起坐船去旅游吧。",
+      "pinyin": "nà wǒ men míng tiān yì qǐ zuò chuán qù lǚ yóu ba 。",
+      "english": "Then let’s take a boat trip together tomorrow.",
+      "isLearnerTurn": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l6-phonetics",
+      "kind": "phonetics",
+      "title": "Keep the experience marker light",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l6-words",
+      "kind": "words",
+      "title": "Words for everyday life",
+      "eyebrow": "2 · 15 vocabulary cards",
+      "intro": "Explore each word, then practise recalling its pinyin."
+    },
+    {
+      "id": "hsk2-l6-grammar",
+      "kind": "grammar",
+      "title": "Patterns in context",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Read the patterns and compare the examples."
+    },
+    {
+      "id": "hsk2-l6-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each sentence aloud."
+    },
+    {
+      "id": "hsk2-l6-dialogue",
+      "kind": "dialogue",
+      "title": "Scene 1 · A different kind of journey",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l6-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l6-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l6-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Practise listening, sentence gaps, and replies."
+    },
+    {
+      "id": "hsk2-l6-challenge",
+      "kind": "challenge",
+      "title": "Lesson 6 checkpoint",
+      "eyebrow": "9 · Guided practice",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

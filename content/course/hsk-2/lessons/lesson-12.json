@@ -1,0 +1,1071 @@
+{
+  "number": 12,
+  "subtitle": "Tell a short learning story, explain a message, and look back at how far you have come.",
+  "goals": [
+    "Sequence experiences with 第一 and 第 + number.",
+    "Contrast 已经 with 还 and early 就 with late 才.",
+    "Use 只 to limit a statement and 都…了 to react to a later-than-expected time."
+  ],
+  "words": [
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "meaning": "wait; wait for",
+      "pos": "v.",
+      "hint": "Name the person or thing after 等.",
+      "example": {
+        "zh": "我在教室等你。",
+        "pinyin": "wǒ zài jiào shì děng nǐ 。",
+        "en": "I am waiting for you in the classroom."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "知道",
+      "pinyin": "zhī dào",
+      "meaning": "know (a fact)",
+      "pos": "v.",
+      "hint": "知道 can introduce information, not just recognition of a person.",
+      "example": {
+        "zh": "我知道你的意思。",
+        "pinyin": "wǒ zhī dào nǐ de yì si 。",
+        "en": "I know what you mean."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "意思",
+      "pinyin": "yì si",
+      "meaning": "meaning; intention",
+      "pos": "n.",
+      "hint": "Use 什么意思 to ask about meaning.",
+      "example": {
+        "zh": "这个字是什么意思？",
+        "pinyin": "zhè ge zì shì shén me yì si ？",
+        "en": "What does this character mean?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "教室",
+      "pinyin": "jiào shì",
+      "meaning": "classroom",
+      "pos": "n.",
+      "hint": "Use 间 to count rooms.",
+      "example": {
+        "zh": "我们在教室学习。",
+        "pinyin": "wǒ men zài jiào shì xué xí 。",
+        "en": "We study in the classroom."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "铅笔",
+      "pinyin": "qiān bǐ",
+      "meaning": "pencil",
+      "pos": "n.",
+      "hint": "一支铅笔 is a pencil.",
+      "example": {
+        "zh": "我用铅笔写字。",
+        "pinyin": "wǒ yòng qiān bǐ xiě zì 。",
+        "en": "I write characters with a pencil."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "第一",
+      "pinyin": "dì yī",
+      "meaning": "first",
+      "pos": "ordinal",
+      "hint": "第 before the number marks order.",
+      "example": {
+        "zh": "这是我的第一本汉语书。",
+        "pinyin": "zhè shì wǒ de dì yī běn hàn yǔ shū 。",
+        "en": "This is my first Chinese book."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "meaning": "also; too",
+      "pos": "adv.",
+      "hint": "Place 也 before the verb.",
+      "example": {
+        "zh": "我也喜欢学习汉语。",
+        "pinyin": "wǒ yě xǐ huan xué xí hàn yǔ 。",
+        "en": "I also like studying Chinese."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "meaning": "day; date",
+      "pos": "n.",
+      "hint": "Written dates can use 日 where speech often uses 号.",
+      "example": {
+        "zh": "我的生日是六月十日。",
+        "pinyin": "wǒ de shēng rì shì liù yuè shí rì 。",
+        "en": "My birthday is June tenth."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "meaning": "finish; completion marker",
+      "pos": "v./comp.",
+      "hint": "Review a completed action with verb + 完.",
+      "example": {
+        "zh": "我看完报纸了。",
+        "pinyin": "wǒ kàn wán bào zhǐ le 。",
+        "en": "I have finished reading the newspaper."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhǐ",
+      "meaning": "only",
+      "pos": "adv.",
+      "hint": "只 limits what follows it.",
+      "example": {
+        "zh": "我只想休息一下。",
+        "pinyin": "wǒ zhǐ xiǎng xiū xi yí xià 。",
+        "en": "I only want to rest a little."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "meaning": "dog",
+      "pos": "n.",
+      "hint": "Review: 只 can count animals when used as a measure word.",
+      "example": {
+        "zh": "我家有一只狗。",
+        "pinyin": "wǒ jiā yǒu yì zhī gǒu 。",
+        "en": "We have a dog at home."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418805/mandario/course-images/hsk-2/animals-ed15132277d8.webp",
+        "alt": "A small ginger cat sitting beside a larger cream dog on a jade rug."
+      }
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "meaning": "cat",
+      "pos": "n.",
+      "hint": "A familiar animal for a simple comparison.",
+      "example": {
+        "zh": "这只猫比那只狗小。",
+        "pinyin": "zhè zhī māo bǐ nà zhī gǒu xiǎo 。",
+        "en": "This cat is smaller than that dog."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418805/mandario/course-images/hsk-2/animals-ed15132277d8.webp",
+        "alt": "A small ginger cat sitting beside a larger cream dog on a jade rug."
+      }
+    },
+    {
+      "hanzi": "故事",
+      "pinyin": "gù shì",
+      "meaning": "story",
+      "pos": "n.",
+      "hint": "一个故事 is a story.",
+      "example": {
+        "zh": "我想说一个小故事。",
+        "pinyin": "wǒ xiǎng shuō yí gè xiǎo gù shì 。",
+        "en": "I would like to tell a short story."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally",
+      "pos": "adv.",
+      "hint": "Express a result reached after waiting or effort.",
+      "example": {
+        "zh": "我终于听懂了。",
+        "pinyin": "wǒ zhōng yú tīng dǒng le 。",
+        "en": "I finally understood it."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "第二",
+      "pinyin": "dì èr",
+      "meaning": "second",
+      "pos": "ordinal",
+      "hint": "Use 二 in ordinals, not 两.",
+      "example": {
+        "zh": "这是第二个问题。",
+        "pinyin": "zhè shì dì èr gè wèn tí 。",
+        "en": "This is the second question."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    },
+    {
+      "hanzi": "支",
+      "pinyin": "zhī",
+      "meaning": "measure for pencils and similar objects",
+      "pos": "measure",
+      "hint": "Use 一支铅笔 for a pencil.",
+      "example": {
+        "zh": "请给我一支铅笔。",
+        "pinyin": "qǐng gěi wǒ yì zhī qiān bǐ 。",
+        "en": "Please give me a pencil."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418804/mandario/course-images/hsk-2/classroom-50552bb4aaaf.webp",
+        "alt": "Learners sharing a story at a classroom desk with pencils and a calendar."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "Meaning",
+        "badge": "Light ending",
+        "chinese": "意思",
+        "meaning": "meaning",
+        "hint": "The second syllable is light in everyday speech.",
+        "id": "hsk2-l12-sound1",
+        "pinyin": "yì si"
+      },
+      {
+        "label": "Only",
+        "badge": "Third tone",
+        "chinese": "只",
+        "meaning": "only",
+        "hint": "Read zhǐ for only; the animal measure is zhī.",
+        "id": "hsk2-l12-sound2",
+        "pinyin": "zhǐ"
+      },
+      {
+        "label": "First",
+        "badge": "Order",
+        "chinese": "第一",
+        "meaning": "first",
+        "hint": "第 turns a number into an ordinal.",
+        "id": "hsk2-l12-sound3",
+        "pinyin": "dì yī"
+      }
+    ],
+    "tipTitle": "Hear a small learning story",
+    "tipBody": "我第一次没听懂，第二次终于听懂了。",
+    "tipAudioText": "我第一次没听懂，第二次终于听懂了。"
+  },
+  "grammar": [
+    {
+      "title": "第 + number",
+      "formula": "第 + number + measure word + noun",
+      "summary": "第 turns a number into an order: 第一 first, 第二 second. Keep the measure word that the noun needs.",
+      "examples": [
+        {
+          "zh": "这是我的第一本汉语书。",
+          "pinyin": "zhè shì wǒ de dì yī běn hàn yǔ shū 。",
+          "en": "This is my first Chinese book."
+        },
+        {
+          "zh": "请看第二个问题。",
+          "pinyin": "qǐng kàn dì èr gè wèn tí 。",
+          "en": "Please look at the second question."
+        }
+      ],
+      "watchOut": "Use 第二, not 第两. 第一 can stand alone when the ordered item is clear.",
+      "id": "hsk2-l12-g1"
+    },
+    {
+      "title": "已经 vs 还",
+      "formula": "已经 + completed situation / 还 + continuing situation",
+      "summary": "已经 highlights a change already achieved. 还 highlights what continues; 还没 means not yet.",
+      "examples": [
+        {
+          "zh": "我已经看完了，他还在看。",
+          "pinyin": "wǒ yǐ jīng kàn wán le ， tā hái zài kàn 。",
+          "en": "I have finished reading; he is still reading."
+        },
+        {
+          "zh": "我还没听懂。",
+          "pinyin": "wǒ hái méi tīng dǒng 。",
+          "en": "I have not understood yet."
+        }
+      ],
+      "watchOut": "还 can also mean also in an additive context.",
+      "id": "hsk2-l12-g2"
+    },
+    {
+      "title": "就 vs 才 review",
+      "formula": "Early / easy + 就 / late / only then + 才",
+      "summary": "就 can frame an event as early or easy; 才 can frame it as late or only then. The expectation comes from context.",
+      "examples": [
+        {
+          "zh": "我七点就到了。",
+          "pinyin": "wǒ qī diǎn jiù dào le 。",
+          "en": "I arrived as early as seven."
+        },
+        {
+          "zh": "他九点才到。",
+          "pinyin": "tā jiǔ diǎn cái dào 。",
+          "en": "He did not arrive until nine."
+        }
+      ],
+      "watchOut": "The clock time alone does not choose the marker; the speaker’s expectation matters.",
+      "id": "hsk2-l12-g3"
+    },
+    {
+      "title": "都…了 emphasis",
+      "formula": "都 + time / situation + 了",
+      "summary": "都…了 can emphasize that a situation has reached a surprisingly late or advanced point. It often supports a reminder.",
+      "examples": [
+        {
+          "zh": "都十点了，我们走吧。",
+          "pinyin": "dōu shí diǎn le ， wǒ men zǒu ba 。",
+          "en": "It is already ten; let’s go."
+        },
+        {
+          "zh": "都十二月了，今年快完了。",
+          "pinyin": "dōu shí èr yuè le ， jīn nián kuài wán le 。",
+          "en": "It is December already; the year is nearly over."
+        }
+      ],
+      "watchOut": "This 都 emphasizes the whole situation; it does not count all members of a group.",
+      "id": "hsk2-l12-g4"
+    },
+    {
+      "title": "只 limiting scope",
+      "formula": "Subject + 只 + action / quantity",
+      "summary": "只 means only and limits the following statement. Read zhǐ as an adverb, unlike zhī when counting animals.",
+      "examples": [
+        {
+          "zh": "我只买了一本书。",
+          "pinyin": "wǒ zhǐ mǎi le yì běn shū 。",
+          "en": "I bought only one book."
+        },
+        {
+          "zh": "我只想知道这个字的意思。",
+          "pinyin": "wǒ zhǐ xiǎng zhǐ dào zhè ge zì de yì si 。",
+          "en": "I only want to know what this character means."
+        }
+      ],
+      "watchOut": "Notice the different readings in 只想 zhǐ xiǎng and 一只猫 yì zhī māo.",
+      "id": "hsk2-l12-g5"
+    },
+    {
+      "title": "Integrated HSK 2 review",
+      "formula": "Experience + reason + contrast + result",
+      "summary": "Combine familiar structures to explain a small learning experience without adding unnecessary complexity.",
+      "examples": [
+        {
+          "zh": "虽然第一次没听懂，但是第二次听懂了。",
+          "pinyin": "suī rán dì yī cì méi tīng dǒng ， dàn shì dì èr cì tīng dǒng le 。",
+          "en": "Although I did not understand the first time, I understood the second time."
+        },
+        {
+          "zh": "因为我每天都练习，所以现在说得更好了。",
+          "pinyin": "yīn wèi wǒ měi tiān dōu liàn xí ， suǒ yǐ xiàn zài shuō dé gèng hǎo le 。",
+          "en": "Because I practise every day, I speak better now."
+        }
+      ],
+      "watchOut": "Keep each clause short and make the connection clear.",
+      "id": "hsk2-l12-g6"
+    }
+  ],
+  "pattern": {
+    "formula": "我 + order + result",
+    "slots": [
+      {
+        "id": "order",
+        "label": "Which time?",
+        "options": [
+          {
+            "zh": "第一次",
+            "pinyin": "dì yī cì",
+            "en": "the first time"
+          },
+          {
+            "zh": "第二次",
+            "pinyin": "dì èr cì",
+            "en": "the second time"
+          }
+        ]
+      },
+      {
+        "id": "result",
+        "label": "Result",
+        "options": [
+          {
+            "zh": "听懂了",
+            "pinyin": "tīng dǒng le",
+            "en": "understood"
+          },
+          {
+            "zh": "没听懂",
+            "pinyin": "méi tīng dǒng",
+            "en": "did not understand"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我{order}{result}。",
+    "pinyinTemplate": "Wǒ {order} {result}.",
+    "enTemplate": "I {result} {order}.",
+    "noteTitle": "Put the time before the action",
+    "noteBody": "第一次 and 第二次 tell you which occasion the result belongs to."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A story from class",
+      "setting": "You and Lin An compare a short listening activity.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "这句话是什么意思？你听懂了吗？",
+          "pinyin": "zhè jù huà shì shén me yì si ？ nǐ tīng dǒng le ma ？",
+          "english": "What does this sentence mean? Did you understand it?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "第一次没听懂，第二次终于听懂了。",
+          "pinyin": "dì yī cì méi tīng dǒng ， dì èr cì zhōng yú tīng dǒng le 。",
+          "english": "I did not understand the first time, but finally understood the second time.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我还没听懂。我只知道第一句话的意思。",
+          "pinyin": "wǒ hái méi tīng dǒng 。 wǒ zhǐ zhǐ dào dì yī jù huà de yì si 。",
+          "english": "I have not understood yet. I only know the meaning of the first sentence."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我们再听一次吧。我也想再听听。",
+          "pinyin": "wǒ men zài tīng yí cì ba 。 wǒ yě xiǎng zài tīng tīng 。",
+          "english": "Let’s listen once more. I would like to hear it again too.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Look back and go forward",
+      "setting": "Gao Ming meets you after class.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "都十点了！你已经看完这本书了吗？",
+          "pinyin": "dōu shí diǎn le ！ nǐ yǐ jīng kàn wán zhè běn shū le ma ？",
+          "english": "It is ten already! Have you finished this book?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "看完了。我七点就来教室了。你呢？",
+          "pinyin": "kàn wán le 。 wǒ qī diǎn jiù lái jiào shì le 。 nǐ ne ？",
+          "english": "Yes. I came to the classroom as early as seven. What about you?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "我九点才来。虽然时间不多，但是我学了很多。",
+          "pinyin": "wǒ jiǔ diǎn cái lái 。 suī rán shí jiān bù duō ， dàn shì wǒ xué le hěn duō 。",
+          "english": "I did not come until nine. Although there was not much time, I learned a lot."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我也是。我们明天还来吧。",
+          "pinyin": "wǒ yě shì 。 wǒ men míng tiān hái lái ba 。",
+          "english": "Me too. Let’s come again tomorrow.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "meaning": "also",
+      "focus": "Bent horizontal hook, vertical, bent hook.",
+      "strokeNote": "Write the top bent stroke, central upright, then the long lower bent hook.",
+      "paths": [
+        "M30 80 L155 55 L155 110 L140 95",
+        "M95 25 L95 145",
+        "M55 45 L55 160 Q110 190 180 155"
+      ]
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhǐ",
+      "meaning": "only; animal measure",
+      "focus": "Mouth above two spreading strokes.",
+      "strokeNote": "Complete 口 before the left fall and right dot.",
+      "paths": [
+        "M55 30 L55 105",
+        "M55 30 L145 30 L145 105",
+        "M55 105 L145 105",
+        "M75 135 L35 180",
+        "M125 135 L170 180"
+      ]
+    },
+    {
+      "hanzi": "知",
+      "pinyin": "zhī",
+      "meaning": "know",
+      "focus": "矢 beside 口.",
+      "strokeNote": "Complete the five left strokes, then the mouth on the right.",
+      "paths": [
+        "M55 25 L30 65",
+        "M45 50 L95 50",
+        "M25 95 L105 95",
+        "M65 50 Q65 140 25 180",
+        "M65 110 L105 165",
+        "M125 60 L125 165",
+        "M125 60 L175 60 L175 165",
+        "M125 165 L175 165"
+      ]
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "meaning": "finish",
+      "focus": "Roof above 元.",
+      "strokeNote": "Write the roof, two bars, then the lower spreading strokes.",
+      "paths": [
+        "M95 20 L110 40",
+        "M45 55 L35 85",
+        "M45 55 L170 55 L155 85",
+        "M60 95 L140 95",
+        "M40 125 L160 125",
+        "M80 125 Q75 160 35 185",
+        "M120 125 L120 175 Q145 190 175 165"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “I only want to know what this character means.”",
+      "english": "I only want to know what this character means.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "只想知道",
+          "pinyin": "zhǐ xiǎng zhǐ dào"
+        },
+        {
+          "zh": "这个字",
+          "pinyin": "zhè ge zì"
+        },
+        {
+          "zh": "的意思。",
+          "pinyin": "de yì si 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "只 limits the following wish.",
+      "id": "hsk2-l12-b1"
+    },
+    {
+      "prompt": "Say “I have finished reading; he is still reading.”",
+      "english": "I have finished reading; he is still reading.",
+      "tokens": [
+        {
+          "zh": "我已经",
+          "pinyin": "wǒ yǐ jīng"
+        },
+        {
+          "zh": "看完了，",
+          "pinyin": "kàn wán le ，"
+        },
+        {
+          "zh": "他还",
+          "pinyin": "tā hái"
+        },
+        {
+          "zh": "在看。",
+          "pinyin": "zài kàn 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "已经 marks the achieved change and 还 the continuing action.",
+      "id": "hsk2-l12-b2"
+    },
+    {
+      "prompt": "Say “This is my first Chinese book.”",
+      "english": "This is my first Chinese book.",
+      "tokens": [
+        {
+          "zh": "这是",
+          "pinyin": "zhè shì"
+        },
+        {
+          "zh": "我的",
+          "pinyin": "wǒ de"
+        },
+        {
+          "zh": "第一本",
+          "pinyin": "dì yī běn"
+        },
+        {
+          "zh": "汉语书。",
+          "pinyin": "hàn yǔ shū 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "第 makes 一 an ordinal before the book measure 本.",
+      "id": "hsk2-l12-b3"
+    },
+    {
+      "prompt": "Say “It is ten already; let’s go.”",
+      "english": "It is ten already; let’s go.",
+      "tokens": [
+        {
+          "zh": "都",
+          "pinyin": "dōu"
+        },
+        {
+          "zh": "十点了，",
+          "pinyin": "shí diǎn le ，"
+        },
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "走吧。",
+          "pinyin": "zǒu ba 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "都…了 emphasizes the unexpectedly late time.",
+      "id": "hsk2-l12-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Limit the wish to one thing.",
+      "sentenceBefore": "我",
+      "sentenceAfter": "想知道这个字的意思。",
+      "options": [
+        {
+          "text": "只",
+          "explanation": "只 limits what the speaker wants."
+        },
+        {
+          "text": "比",
+          "explanation": "比 requires a comparison reference."
+        },
+        {
+          "text": "从",
+          "explanation": "从 introduces a starting point."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l12-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Mark the second question.",
+      "sentenceBefore": "请看",
+      "sentenceAfter": "二个问题。",
+      "options": [
+        {
+          "text": "每",
+          "explanation": "每 means every, not second."
+        },
+        {
+          "text": "最",
+          "explanation": "最 marks a superlative."
+        },
+        {
+          "text": "第",
+          "explanation": "第 turns 二 into an ordinal."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l12-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "When did the speaker arrive?",
+      "audioText": "我七点就来教室了。",
+      "options": [
+        {
+          "text": "They have not arrived",
+          "explanation": "The speaker reports arrival."
+        },
+        {
+          "text": "Seven, considered early",
+          "explanation": "七点 gives the time; 就 frames it as early."
+        },
+        {
+          "text": "Nine, considered late",
+          "explanation": "That would use 九点才."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l12-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "How much does the speaker understand?",
+      "audioText": "我只知道第一句话的意思。",
+      "options": [
+        {
+          "text": "Only the first sentence",
+          "explanation": "只 limits knowledge to the first sentence."
+        },
+        {
+          "text": "Every sentence",
+          "explanation": "The speaker does not say 都知道."
+        },
+        {
+          "text": "No sentences",
+          "explanation": "The speaker knows at least the first."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l12-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Suggest another try to a friend who has not understood.",
+      "speakerLine": "我还没听懂。",
+      "options": [
+        {
+          "text": "这只猫很小。",
+          "explanation": "An animal description does not help with the task."
+        },
+        {
+          "text": "我想买羊肉。",
+          "explanation": "A food purchase does not address understanding."
+        },
+        {
+          "text": "我们再听一次吧。",
+          "explanation": "This suggests another listening attempt."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l12-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Confirm completion of the book.",
+      "speakerLine": "你看完了吗？",
+      "options": [
+        {
+          "text": "我家离学校很近。",
+          "explanation": "Distance does not answer the reading question."
+        },
+        {
+          "text": "已经看完了。",
+          "explanation": "已经 and 完 confirm completion."
+        },
+        {
+          "text": "我还没来。",
+          "explanation": "Arrival does not answer the reading question."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l12-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which phrase means the second question?",
+      "options": [
+        {
+          "text": "第二个问题",
+          "explanation": "第 + 二 marks the second item."
+        },
+        {
+          "text": "第两个问题",
+          "explanation": "Use 二, not 两, in an ordinal."
+        },
+        {
+          "text": "两个第问题",
+          "explanation": "第 belongs before the number."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l12-q1"
+    },
+    {
+      "prompt": "What does 还没 mean?",
+      "options": [
+        {
+          "text": "Already",
+          "explanation": "已经 highlights an achieved change."
+        },
+        {
+          "text": "Only",
+          "explanation": "只 limits a statement."
+        },
+        {
+          "text": "Not yet",
+          "explanation": "还没 describes a result not reached yet."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l12-q2"
+    },
+    {
+      "prompt": "What does 才 suggest in 他九点才来？",
+      "options": [
+        {
+          "text": "He never arrived",
+          "explanation": "The sentence reports arrival."
+        },
+        {
+          "text": "Arrival was later than expected",
+          "explanation": "才 frames the time as late or only then."
+        },
+        {
+          "text": "Arrival was early",
+          "explanation": "就 can frame an early arrival."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l12-q3"
+    },
+    {
+      "prompt": "Which sentence expresses surprise at the time?",
+      "options": [
+        {
+          "text": "都十点了！",
+          "explanation": "都…了 emphasizes the advanced time."
+        },
+        {
+          "text": "现在是十点。",
+          "explanation": "This states the time neutrally."
+        },
+        {
+          "text": "十点来。",
+          "explanation": "This gives an arrival time."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l12-q4"
+    },
+    {
+      "prompt": "How is 只 read when it means only?",
+      "options": [
+        {
+          "text": "zhī",
+          "explanation": "The animal measure word has first tone."
+        },
+        {
+          "text": "zhì",
+          "explanation": "That is not this word’s reading."
+        },
+        {
+          "text": "zhǐ",
+          "explanation": "The limiting adverb has third tone."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l12-q5"
+    },
+    {
+      "prompt": "Which sentence limits the purchase to one book?",
+      "options": [
+        {
+          "text": "我买过这本书。",
+          "explanation": "过 describes a prior experience."
+        },
+        {
+          "text": "我只买了一本书。",
+          "explanation": "只 limits the book purchase."
+        },
+        {
+          "text": "我也买了一本书。",
+          "explanation": "也 adds the purchase to another activity or person."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l12-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我知道你的意思。",
+      "pinyin": "wǒ zhī dào nǐ de yì si 。",
+      "english": "I know what you mean.",
+      "context": "Confirming understanding."
+    }
+  ],
+  "trackId": "hsk-2",
+  "unitNumber": 3,
+  "slug": "hsk2-tell-your-story",
+  "title": "Tell your own story",
+  "chinese": "我知道你的意思",
+  "pinyin": "wǒ zhī dào nǐ de yì si",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": true,
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "这句话是什么意思？你听懂了吗？",
+      "pinyin": "zhè jù huà shì shén me yì si ？ nǐ tīng dǒng le ma ？",
+      "english": "What does this sentence mean? Did you understand it?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "第一次没听懂，第二次终于听懂了。",
+      "pinyin": "dì yī cì méi tīng dǒng ， dì èr cì zhōng yú tīng dǒng le 。",
+      "english": "I did not understand the first time, but finally understood the second time.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我还没听懂。我只知道第一句话的意思。",
+      "pinyin": "wǒ hái méi tīng dǒng 。 wǒ zhǐ zhǐ dào dì yī jù huà de yì si 。",
+      "english": "I have not understood yet. I only know the meaning of the first sentence."
+    },
+    {
+      "speaker": "You",
+      "chinese": "我们再听一次吧。我也想再听听。",
+      "pinyin": "wǒ men zài tīng yí cì ba 。 wǒ yě xiǎng zài tīng tīng 。",
+      "english": "Let’s listen once more. I would like to hear it again too.",
+      "isLearnerTurn": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l12-phonetics",
+      "kind": "phonetics",
+      "title": "Hear a small learning story",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l12-words",
+      "kind": "words",
+      "title": "Words for everyday life",
+      "eyebrow": "2 · 16 vocabulary cards",
+      "intro": "Explore each word, then practise recalling its pinyin."
+    },
+    {
+      "id": "hsk2-l12-grammar",
+      "kind": "grammar",
+      "title": "Patterns in context",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Read the patterns and compare the examples."
+    },
+    {
+      "id": "hsk2-l12-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each sentence aloud."
+    },
+    {
+      "id": "hsk2-l12-dialogue",
+      "kind": "dialogue",
+      "title": "Scene 1 · A story from class",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l12-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l12-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l12-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Practise listening, sentence gaps, and replies."
+    },
+    {
+      "id": "hsk2-l12-challenge",
+      "kind": "challenge",
+      "title": "Lesson 12 checkpoint",
+      "eyebrow": "9 · Guided practice",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

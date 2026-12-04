@@ -63,7 +63,32 @@ Tracked project roadmap for Mandario's independently authored **HSK (1–6)** le
 
 Illustrated vocabulary: all 15 HSK 2 Lesson 2 cards have pictures on their revealed sides, using 12 original illustrations (3 are reused with context examples). Optimized 640px WebPs total 651,886 bytes (98.1% smaller than the PNGs), hosted on Cloudinary and synced with the lesson. Five additional example-sentence clips bring HSK 2 audio coverage to 203. See `docs/hsk2-vocabulary-illustrations.md` for asset paths, prompts and compression settings.
 
-Stop after 7A. **7B** authors Unit 2; **7C** authors Unit 3, enforces taught 150/150 coverage plus grammar, and adds three HSK 2 unit checkpoints. HSK 1 and Elementary content remain intact.
+7A is complete. The next completed slice is recorded below; HSK 1 and Elementary content remain intact.
+
+### Milestone 7B — HSK 2 Unit 2 (completed 2026-12-05)
+
+- [x] Publish Lessons 5–8: Find the way together (`从家到车站`), A weekend away (`去年去过那里`), Choose what suits you (`这个比那个便宜`), and A table for friends (`一起吃晚饭`). Lessons 1–8 are ready; 9–12 remain coming soon.
+- [x] Author 65 lesson-word cards, 21 grammar notes, 8 original conversations, 16 stroke-practice characters, 16 builders, 24 workbook exercises and 24 lesson-checkpoint questions. Each lesson has all nine activities. Phonetics tip text matches its recording text exactly.
+- [x] Cover directions/distance, experiences/frequency, comparisons/prices, polite ordering, 除了…以外, and repeated measure words/verbs. Validate cumulative HSK 1 + HSK 2 character support in all builders, exercises and checkpoint payloads.
+- [x] Illustrate every Unit 2 word card with an example sentence: 13 new original scenes/food studies plus one reused Unit 1 scene. The new 640px quality-84 WebPs total **857,588 bytes**, down **97.73%** from 37,745,914 PNG bytes; each is under 90KB. Cards reveal images on the answer side; recall drills retain their existing behavior.
+- [x] Generate learner-paced recordings with isolated 过 / 长 pronunciation overrides; publish all active audio and images to Cloudinary. HSK 2 now has **442** active audio entries (203 retained + 239 new).
+- [x] Sync only `hsk-2`: exact database readback matches **8 lessons, 442 audio records, 137 lesson-word entries**. Other tracks retain their existing counts.
+- [x] Verify db:validate, typecheck, **134/134 tests**, production build (**66/66** generated pages), focused ESLint and whitespace checks. All 25 HSK 2 illustration URLs and all 442 audio URLs returned HTTP 200 with the expected media types; all 442 active MP3s decoded without errors. Browser/authenticated production flows were not re-exercised for this content-only slice.
+
+7B is complete. Unit 3 and final HSK 2 acceptance checks are recorded below. Deployment remains handled by the existing automatic workflow.
+
+### Milestone 7C — HSK 2 Unit 3 and complete-level checks (completed 2026-12-05)
+
+- [x] Author Lessons 9–12: Look after yourself, When plans change, Gifts & small surprises, and Tell your own story. All **12 lessons** are ready, with track-isolated navigation and lesson-ordered vocabulary decks.
+- [x] Add 63 illustrated lesson-word cards with context examples, 21 grammar notes, 8 original conversations, 16 stroke-practice characters, 16 builders, 24 workbook exercises and 24 lesson-checkpoint questions. Each lesson retains all nine activities.
+- [x] Enforce **150/150 official HSK 2 headwords** in the taught word cards, the full local vocabulary checklist, and taught grammar explanations with multiple examples. Cumulative character tests cover every builder, exercise, lesson checkpoint and unit-checkpoint payload.
+- [x] Add three original **12-question, five-minute HSK 2 unit checkpoints**, each with four listening, four reading and four grammar questions. They appear in `/quizzes` and at the end of Lessons 4, 8 and 12, with independent HSK 2 audio and track-scoped publishing.
+- [x] Generate five original illustrations, compressed from 15,800,188 PNG bytes to **410,198 WebP bytes (97.4% smaller)**. All are 640px and under 100KB. Four use quality 84; the classroom uses quality 82 to stay within budget.
+- [x] Publish 237 additional learner-paced audio clips and all new images to Cloudinary. HSK 2 now has **679 active audio records**, **12 lessons**, **200 lesson-word entries**, and **3 unit checkpoints / 36 questions** synced to Postgres. Exact readback matches the authored content and published URLs. Other tracks retain their existing counts.
+- [x] Correct pronunciation labels for 只 (zhǐ “only” versus zhī for animal counts), neutral 意思 / 眼睛, and isolated 着. Sentence synthesis remains free to apply natural tone changes.
+- [x] Pass db:validate, typecheck, **141/141 tests**, focused ESLint, whitespace checks and production build (**70/70** generated pages). All **30** HSK 2 illustration URLs and **679** audio URLs return HTTP 200 with expected media types; all 679 MP3s decode without errors.
+
+HSK 2 is complete. No commit, push or deployment configuration change was made. Authenticated browser flows were not re-exercised; local production-preview startup found no production build ID in the shared `.next` directory. Existing development servers were left untouched. The build itself passed. Next roadmap work is HSK 3; HSK 5–6 specialist studios remain deferred.
 
 ### Intentionally Deferred / Excluded
 - **Post-Exam "Weak Spot → Exact Lesson" Links (Idea #3)**: Deferred until HSK 1–3 courses have broad coverage to link to.

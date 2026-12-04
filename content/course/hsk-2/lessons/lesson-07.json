@@ -1,0 +1,1071 @@
+{
+  "number": 7,
+  "subtitle": "Compare two choices, read a price, and explain which item suits you best.",
+  "goals": [
+    "Compare two people or things using 比.",
+    "Use 一点儿 after an adjective and 有点儿 before one.",
+    "Recognize 百, 千, 零 and clothing quantities without mixing 二 and 两."
+  ],
+  "words": [
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "meaning": "than; comparison marker",
+      "pos": "prep.",
+      "hint": "Name both things before describing the difference.",
+      "example": {
+        "zh": "这件衣服比那件便宜。",
+        "pinyin": "zhè jiàn yī fu bǐ nà jiàn pián yi 。",
+        "en": "This item of clothing is cheaper than that one."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "meaning": "most; -est",
+      "pos": "adv.",
+      "hint": "Place before the description to identify the top choice in a group.",
+      "example": {
+        "zh": "这件最便宜。",
+        "pinyin": "zhè jiàn zuì pián yi 。",
+        "en": "This one is the cheapest."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "便宜",
+      "pinyin": "pián yi",
+      "meaning": "inexpensive; cheap",
+      "pos": "adj.",
+      "hint": "The second syllable is usually neutral: piányi.",
+      "example": {
+        "zh": "这件衣服很便宜。",
+        "pinyin": "zhè jiàn yī fu hěn pián yi 。",
+        "en": "This item of clothing is inexpensive."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "meaning": "expensive",
+      "pos": "adj.",
+      "hint": "Opposite of 便宜.",
+      "example": {
+        "zh": "那件有点儿贵。",
+        "pinyin": "nà jiàn yǒu diǎn er guì 。",
+        "en": "That one is a little expensive."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "meaning": "sell",
+      "pos": "v.",
+      "hint": "Compare 卖 mài with 买 mǎi.",
+      "example": {
+        "zh": "这家商店卖衣服。",
+        "pinyin": "zhè jiā shāng diàn mài yī fu 。",
+        "en": "This shop sells clothes."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "meaning": "measure word for clothing",
+      "pos": "measure",
+      "hint": "Use 一件衣服 for one item of clothing.",
+      "example": {
+        "zh": "我想买两件衣服。",
+        "pinyin": "wǒ xiǎng mǎi liǎng jiàn yī fu 。",
+        "en": "I would like to buy two items of clothing."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "公斤",
+      "pinyin": "gōng jīn",
+      "meaning": "kilogram",
+      "pos": "measure",
+      "hint": "A 公斤 is a kilogram; 半公斤 is half a kilogram.",
+      "example": {
+        "zh": "这些西瓜一公斤十块钱。",
+        "pinyin": "zhè xiē xī guā yì gōng jīn shí kuài qián 。",
+        "en": "These watermelons cost ten yuan per kilogram."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413948/mandario/course-images/hsk-2/watermelon-4816422c0424.webp",
+        "alt": "A ripe watermelon with a red triangular slice."
+      }
+    },
+    {
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "meaning": "hundred",
+      "pos": "num.",
+      "hint": "一百 is one hundred; do not omit 一.",
+      "example": {
+        "zh": "这件衣服一百块。",
+        "pinyin": "zhè jiàn yī fu yì bǎi kuài 。",
+        "en": "This item of clothing costs one hundred yuan."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "meaning": "thousand",
+      "pos": "num.",
+      "hint": "一千 is one thousand.",
+      "example": {
+        "zh": "这件衣服一千块。",
+        "pinyin": "zhè jiàn yī fu yì qiān kuài 。",
+        "en": "This item of clothing costs one thousand yuan."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "零",
+      "pinyin": "líng",
+      "meaning": "zero",
+      "pos": "num.",
+      "hint": "零 fills a gap in a multi-digit number, such as 一百零五.",
+      "example": {
+        "zh": "这件衣服一百零五块。",
+        "pinyin": "zhè jiàn yī fu yì bǎi líng wǔ kuài 。",
+        "en": "This item of clothing costs one hundred and five yuan."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "meaning": "two before most measure words",
+      "pos": "num.",
+      "hint": "Use 两件 for two clothing items; use 二十 for twenty.",
+      "example": {
+        "zh": "我要两件。",
+        "pinyin": "wǒ yào liǎng jiàn 。",
+        "en": "I would like two items."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "meaning": "long",
+      "pos": "adj.",
+      "hint": "Read cháng here, not zhǎng.",
+      "example": {
+        "zh": "这件衣服比那件长。",
+        "pinyin": "zhè jiàn yī fu bǐ nà jiàn cháng 。",
+        "en": "This item of clothing is longer than that one."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "短",
+      "pinyin": "duǎn",
+      "meaning": "short (length)",
+      "pos": "adj.",
+      "hint": "Opposite of 长.",
+      "example": {
+        "zh": "这件比那件短。",
+        "pinyin": "zhè jiàn bǐ nà jiàn duǎn 。",
+        "en": "This one is shorter than that one."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "meaning": "tall; high",
+      "pos": "adj.",
+      "hint": "For a person, 比…高 compares height.",
+      "example": {
+        "zh": "哥哥比我高。",
+        "pinyin": "gē ge bǐ wǒ gāo 。",
+        "en": "My older brother is taller than me."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796357161/mandario/course-images/hsk-2/together-613ea3a21e8e.webp",
+        "alt": "Two friends jogging side by side at the same pace."
+      }
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yì diǎn ér",
+      "meaning": "a little",
+      "pos": "quantity",
+      "hint": "Place after the comparison adjective for a small difference.",
+      "example": {
+        "zh": "这件便宜一点儿。",
+        "pinyin": "zhè jiàn pián yi yì diǎn ér 。",
+        "en": "This one is a little cheaper."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "有点儿",
+      "pinyin": "yǒu diǎn er",
+      "meaning": "a little; somewhat",
+      "pos": "adv.",
+      "hint": "Before an adjective, often describes something less than ideal.",
+      "example": {
+        "zh": "那件有点儿长。",
+        "pinyin": "nà jiàn yǒu diǎn er cháng 。",
+        "en": "That one is a little too long."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    },
+    {
+      "hanzi": "颜色",
+      "pinyin": "yán sè",
+      "meaning": "colour",
+      "pos": "n.",
+      "hint": "Use 什么颜色 to ask which colour something is.",
+      "example": {
+        "zh": "你喜欢什么颜色？",
+        "pinyin": "nǐ xǐ huan shén me yán sè ？",
+        "en": "What colour do you like?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796413947/mandario/course-images/hsk-2/market-bcbb0fe1dbf3.webp",
+        "alt": "A shopper comparing a long coat and a short jacket with a market seller."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "Buy",
+        "badge": "Third tone",
+        "chinese": "买",
+        "meaning": "buy",
+        "hint": "The third tone stays lower and dips.",
+        "id": "hsk2-l7-sound1",
+        "pinyin": "mǎi"
+      },
+      {
+        "label": "Sell",
+        "badge": "Fourth tone",
+        "chinese": "卖",
+        "meaning": "sell",
+        "hint": "The fourth tone falls decisively.",
+        "id": "hsk2-l7-sound2",
+        "pinyin": "mài"
+      },
+      {
+        "label": "Inexpensive",
+        "badge": "Neutral ending",
+        "chinese": "便宜",
+        "meaning": "inexpensive",
+        "hint": "Read this word piányi, with a light second syllable.",
+        "id": "hsk2-l7-sound3",
+        "pinyin": "pián yi"
+      }
+    ],
+    "tipTitle": "Hear buying and selling",
+    "tipBody": "买衣服。卖衣服。便宜一点儿。",
+    "tipAudioText": "买衣服。卖衣服。便宜一点儿。"
+  },
+  "grammar": [
+    {
+      "title": "Compare two things: 比",
+      "formula": "A + 比 + B + adjective",
+      "summary": "比 sets up the second item as a reference. The adjective follows both items. A specific difference can follow the adjective, as in 贵五块.",
+      "examples": [
+        {
+          "zh": "这件衣服比那件便宜。",
+          "pinyin": "zhè jiàn yī fu bǐ nà jiàn pián yi 。",
+          "en": "This item of clothing is cheaper than that one."
+        },
+        {
+          "zh": "我哥哥比我高。",
+          "pinyin": "wǒ gē ge bǐ wǒ gāo 。",
+          "en": "My older brother is taller than me."
+        },
+        {
+          "zh": "那件比这件贵五块。",
+          "pinyin": "nà jiàn bǐ zhè jiàn guì wǔ kuài 。",
+          "en": "That one costs five yuan more than this one."
+        }
+      ],
+      "watchOut": "Do not insert 很 immediately before the adjective in this basic 比 pattern.",
+      "id": "hsk2-l7-g1"
+    },
+    {
+      "title": "A small difference: 一点儿",
+      "formula": "A + 比 + B + adjective + 一点儿",
+      "summary": "Add 一点儿 after the adjective to describe a small difference rather than a large one.",
+      "examples": [
+        {
+          "zh": "这件比那件长一点儿。",
+          "pinyin": "zhè jiàn bǐ nà jiàn cháng yì diǎn ér 。",
+          "en": "This one is a little longer than that one."
+        },
+        {
+          "zh": "那件便宜一点儿。",
+          "pinyin": "nà jiàn pián yi yì diǎn ér 。",
+          "en": "That one is a little cheaper."
+        }
+      ],
+      "watchOut": "一点儿 follows the adjective in this comparison.",
+      "id": "hsk2-l7-g2"
+    },
+    {
+      "title": "Not quite ideal: 有点儿",
+      "formula": "Subject + 有点儿 + adjective",
+      "summary": "有点儿 commonly introduces a mild complaint or a small undesirable degree. It comes before the adjective, unlike comparative 一点儿.",
+      "examples": [
+        {
+          "zh": "这件有点儿贵。",
+          "pinyin": "zhè jiàn yǒu diǎn er guì 。",
+          "en": "This one is a little expensive."
+        },
+        {
+          "zh": "那件有点儿长。",
+          "pinyin": "nà jiàn yǒu diǎn er cháng 。",
+          "en": "That one is a little too long."
+        }
+      ],
+      "watchOut": "Use 便宜一点儿 for a cheaper alternative; 有点儿便宜 is not the usual mild-complaint pattern.",
+      "id": "hsk2-l7-g3"
+    },
+    {
+      "title": "The most: 最",
+      "formula": "Subject + 最 + adjective",
+      "summary": "最 selects the highest degree within a group understood from context.",
+      "examples": [
+        {
+          "zh": "这三件衣服，这件最便宜。",
+          "pinyin": "zhè sān jiàn yī fu ， zhè jiàn zuì pián yi 。",
+          "en": "Of these three items, this one is the cheapest."
+        },
+        {
+          "zh": "我们家，哥哥最高。",
+          "pinyin": "wǒ men jiā ， gē ge zuì gāo 。",
+          "en": "In our family, my older brother is the tallest."
+        }
+      ],
+      "watchOut": "A superlative needs a comparison group, even if it is understood.",
+      "id": "hsk2-l7-g4"
+    },
+    {
+      "title": "Less than: 没有…那么…",
+      "formula": "A + 没有 + B + 那么 + adjective",
+      "summary": "This pattern says A does not reach B’s degree of a quality. 那么 may be omitted when the structure is clear.",
+      "examples": [
+        {
+          "zh": "这件没有那件那么贵。",
+          "pinyin": "zhè jiàn méi yǒu nà jiàn nà me guì 。",
+          "en": "This one is not as expensive as that one."
+        },
+        {
+          "zh": "我没有哥哥那么高。",
+          "pinyin": "wǒ méi yǒu gē ge nà me gāo 。",
+          "en": "I am not as tall as my older brother."
+        }
+      ],
+      "watchOut": "Do not use 比…不高 to mean not as tall in this basic comparison.",
+      "id": "hsk2-l7-g5"
+    },
+    {
+      "title": "Describe a known item: 的 phrases",
+      "formula": "Modifier + 的 + noun / understood noun",
+      "summary": "An action phrase can describe a noun using 的. Omit the noun when everyone knows which object is meant.",
+      "examples": [
+        {
+          "zh": "我买的衣服很便宜。",
+          "pinyin": "wǒ mǎi de yī fu hěn pián yi 。",
+          "en": "The clothes I bought are inexpensive."
+        },
+        {
+          "zh": "我想买便宜一点儿的。",
+          "pinyin": "wǒ xiǎng mǎi pián yi yì diǎn ér de 。",
+          "en": "I want to buy a slightly cheaper one."
+        }
+      ],
+      "watchOut": "Keep 的 when the understood noun is left out.",
+      "id": "hsk2-l7-g6"
+    }
+  ],
+  "pattern": {
+    "formula": "这件 + 比那件 + description",
+    "slots": [
+      {
+        "id": "quality",
+        "label": "Compare a quality",
+        "options": [
+          {
+            "zh": "便宜",
+            "pinyin": "pián yi",
+            "en": "cheaper"
+          },
+          {
+            "zh": "贵",
+            "pinyin": "guì",
+            "en": "more expensive"
+          },
+          {
+            "zh": "长",
+            "pinyin": "cháng",
+            "en": "longer"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "这件比那件{quality}一点儿。",
+    "pinyinTemplate": "Zhè jiàn bǐ nà jiàn {quality} yìdiǎnr.",
+    "enTemplate": "This one is a little {quality} than that one.",
+    "noteTitle": "The small difference comes last",
+    "noteBody": "一点儿 follows the adjective. 有点儿 comes before it and usually expresses a mild complaint."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Choose a jacket",
+      "setting": "You and Lin An compare two items at a shop.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "这件比那件便宜，但是有点儿长。",
+          "pinyin": "zhè jiàn bǐ nà jiàn pián yi ， dàn shì yǒu diǎn er cháng 。",
+          "english": "This one is cheaper than that one, but it is a little too long.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "那件短一点儿，你看看。",
+          "pinyin": "nà jiàn duǎn yì diǎn ér ， nǐ kàn kàn 。",
+          "english": "That one is a little shorter; take a look."
+        },
+        {
+          "speaker": "You",
+          "chinese": "那件多少钱？",
+          "pinyin": "nà jiàn duō shǎo qián ？",
+          "english": "How much is that one?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "一百零五块。比这件贵五块。",
+          "pinyin": "yì bǎi líng wǔ kuài 。 bǐ zhè jiàn guì wǔ kuài 。",
+          "english": "One hundred and five yuan. It is five yuan more than this one."
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · At the counter",
+      "setting": "You ask the seller for another option.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "您这儿卖便宜一点儿的衣服吗？",
+          "pinyin": "nín zhè ér mài pián yi yì diǎn ér de yī fu ma ？",
+          "english": "Do you sell slightly cheaper clothes here?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Seller",
+          "chinese": "卖。你看，这三件里，这件最便宜。",
+          "pinyin": "mài 。 nǐ kàn ， zhè sān jiàn lǐ ， zhè jiàn zuì pián yi 。",
+          "english": "Yes. Look: of these three, this one is the cheapest."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好，我买这件。我哥哥比我高，有长一点儿的吗？",
+          "pinyin": "hǎo ， wǒ mǎi zhè jiàn 。 wǒ gē ge bǐ wǒ gāo ， yǒu cháng yì diǎn ér de ma ？",
+          "english": "Good, I will buy this one. My older brother is taller than me; do you have a longer one?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Seller",
+          "chinese": "有，那边有。你想买两件吗？",
+          "pinyin": "yǒu ， nà biān yǒu 。 nǐ xiǎng mǎi liǎng jiàn ma ？",
+          "english": "Yes, over there. Would you like to buy two?"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "meaning": "compare",
+      "focus": "Left component before the right.",
+      "strokeNote": "Write the left horizontal and vertical-rising stroke, then the right left-falling and bent hook.",
+      "paths": [
+        "M30 75 L82 75",
+        "M45 35 L45 165 L90 135",
+        "M155 45 L115 95",
+        "M112 35 L112 155 Q140 180 175 145"
+      ]
+    },
+    {
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "meaning": "half-kilogram unit",
+      "focus": "Two left-falling strokes, a horizontal and a vertical.",
+      "strokeNote": "Sweep the upper stroke left, write the longer descending stroke, then the crossbar and right upright.",
+      "paths": [
+        "M145 30 L65 55",
+        "M65 55 Q65 125 30 175",
+        "M65 95 L170 95",
+        "M125 95 L125 180"
+      ]
+    },
+    {
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "meaning": "thousand",
+      "focus": "Short left-falling, horizontal, vertical.",
+      "strokeNote": "The first stroke slopes gently down-left; finish with the vertical through the long bar.",
+      "paths": [
+        "M140 30 L65 50",
+        "M25 95 L175 95",
+        "M100 45 L100 180"
+      ]
+    },
+    {
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "meaning": "hundred",
+      "focus": "A top bar over 白.",
+      "strokeNote": "Write the top bar and short falling stroke, then the enclosing sides, inner bar, and bottom.",
+      "paths": [
+        "M25 35 L175 35",
+        "M100 35 L80 65",
+        "M55 65 L55 175",
+        "M55 65 L150 65 L150 175",
+        "M55 115 L150 115",
+        "M55 175 L150 175"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “This one is cheaper than that one.”",
+      "english": "This one is cheaper than that one.",
+      "tokens": [
+        {
+          "zh": "这件",
+          "pinyin": "zhè jiàn"
+        },
+        {
+          "zh": "比",
+          "pinyin": "bǐ"
+        },
+        {
+          "zh": "那件",
+          "pinyin": "nà jiàn"
+        },
+        {
+          "zh": "便宜。",
+          "pinyin": "pián yi 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Both compared items come before the adjective.",
+      "id": "hsk2-l7-b1"
+    },
+    {
+      "prompt": "Say “That one is a little too long.”",
+      "english": "That one is a little too long.",
+      "tokens": [
+        {
+          "zh": "那件",
+          "pinyin": "nà jiàn"
+        },
+        {
+          "zh": "有点儿",
+          "pinyin": "yǒu diǎn er"
+        },
+        {
+          "zh": "长。",
+          "pinyin": "cháng 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "有点儿 precedes the adjective for a mild complaint.",
+      "id": "hsk2-l7-b2"
+    },
+    {
+      "prompt": "Say “This one is a little cheaper.”",
+      "english": "This one is a little cheaper.",
+      "tokens": [
+        {
+          "zh": "这件",
+          "pinyin": "zhè jiàn"
+        },
+        {
+          "zh": "便宜",
+          "pinyin": "pián yi"
+        },
+        {
+          "zh": "一点儿。",
+          "pinyin": "yì diǎn ér 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The small difference 一点儿 follows the adjective.",
+      "id": "hsk2-l7-b3"
+    },
+    {
+      "prompt": "Say “My older brother is taller than me.”",
+      "english": "My older brother is taller than me.",
+      "tokens": [
+        {
+          "zh": "我哥哥",
+          "pinyin": "wǒ gē ge"
+        },
+        {
+          "zh": "比",
+          "pinyin": "bǐ"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "高。",
+          "pinyin": "gāo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "比 introduces the reference person before 高.",
+      "id": "hsk2-l7-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Compare the prices of two items.",
+      "sentenceBefore": "这件",
+      "sentenceAfter": "那件便宜。",
+      "options": [
+        {
+          "text": "比",
+          "explanation": "比 introduces the reference item."
+        },
+        {
+          "text": "最",
+          "explanation": "最 needs a single description, not a second item here."
+        },
+        {
+          "text": "往",
+          "explanation": "往 describes direction rather than comparison."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l7-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Make a mild complaint about the price.",
+      "sentenceBefore": "这件",
+      "sentenceAfter": "贵。",
+      "options": [
+        {
+          "text": "一点儿",
+          "explanation": "Comparative 一点儿 normally follows the adjective."
+        },
+        {
+          "text": "得",
+          "explanation": "得 connects a verb to an action description."
+        },
+        {
+          "text": "有点儿",
+          "explanation": "有点儿 comes before the adjective."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l7-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "How much does this item cost?",
+      "audioText": "这件衣服一百零五块。",
+      "options": [
+        {
+          "text": "1,005 yuan",
+          "explanation": "One thousand and five starts 一千零五."
+        },
+        {
+          "text": "105 yuan",
+          "explanation": "一百零五 is one hundred and five."
+        },
+        {
+          "text": "150 yuan",
+          "explanation": "One hundred and fifty is 一百五十."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l7-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Which item is cheaper?",
+      "audioText": "这件比那件便宜。",
+      "options": [
+        {
+          "text": "This one",
+          "explanation": "这件 is the item described as cheaper."
+        },
+        {
+          "text": "That one",
+          "explanation": "那件 is the reference item, not the cheaper one."
+        },
+        {
+          "text": "They cost the same",
+          "explanation": "The speaker makes a price difference explicit."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l7-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Ask for a cheaper alternative.",
+      "speakerLine": "这件一千块。",
+      "options": [
+        {
+          "text": "你去过北京吗？",
+          "explanation": "A travel-experience question does not request a cheaper item."
+        },
+        {
+          "text": "我每天跑步。",
+          "explanation": "A routine does not address the price."
+        },
+        {
+          "text": "有便宜一点儿的吗？",
+          "explanation": "This asks for a less expensive option politely."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l7-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "You want two items. Reply clearly.",
+      "speakerLine": "你想买几件？",
+      "options": [
+        {
+          "text": "我哥哥很高。",
+          "explanation": "Height does not answer how many items you want."
+        },
+        {
+          "text": "两件。",
+          "explanation": "两 is used before 件 to count the items."
+        },
+        {
+          "text": "二十块。",
+          "explanation": "This is a price, not an item count."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l7-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which is the basic comparison order?",
+      "options": [
+        {
+          "text": "这件比那件贵。",
+          "explanation": "A + 比 + B + adjective is the core pattern."
+        },
+        {
+          "text": "这件贵比那件。",
+          "explanation": "Put both items before the adjective."
+        },
+        {
+          "text": "比这件那件贵。",
+          "explanation": "State the first item before 比."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l7-q1"
+    },
+    {
+      "prompt": "Where does 一点儿 go for a small comparative difference?",
+      "options": [
+        {
+          "text": "Before 比",
+          "explanation": "It follows the quality, not the comparison marker."
+        },
+        {
+          "text": "Before the subject",
+          "explanation": "It does not normally open this comparison."
+        },
+        {
+          "text": "After the adjective",
+          "explanation": "便宜一点儿 means a little cheaper."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l7-q2"
+    },
+    {
+      "prompt": "Which number is 一百零五?",
+      "options": [
+        {
+          "text": "1,005",
+          "explanation": "1,005 begins with 一千."
+        },
+        {
+          "text": "105",
+          "explanation": "零 fills the missing tens place."
+        },
+        {
+          "text": "150",
+          "explanation": "150 is 一百五十."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l7-q3"
+    },
+    {
+      "prompt": "Choose “two items of clothing”.",
+      "options": [
+        {
+          "text": "两件衣服",
+          "explanation": "两 naturally precedes the measure word 件."
+        },
+        {
+          "text": "二衣服",
+          "explanation": "Use a measure word between the number and clothing."
+        },
+        {
+          "text": "件两衣服",
+          "explanation": "The number comes before the measure word."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l7-q4"
+    },
+    {
+      "prompt": "What does 这件最便宜 mean?",
+      "options": [
+        {
+          "text": "This one is slightly expensive",
+          "explanation": "That would use 有点儿贵."
+        },
+        {
+          "text": "This one is the longest",
+          "explanation": "The quality here is price, not length."
+        },
+        {
+          "text": "This one is the cheapest in the group",
+          "explanation": "最 expresses the highest degree within a group."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l7-q5"
+    },
+    {
+      "prompt": "Which sentence means “I am not as tall as my older brother”?",
+      "options": [
+        {
+          "text": "我最高哥哥。",
+          "explanation": "最 does not take a reference person after the adjective."
+        },
+        {
+          "text": "我没有哥哥那么高。",
+          "explanation": "没有…那么… compares the lower degree."
+        },
+        {
+          "text": "我比哥哥很高。",
+          "explanation": "This is not the lower-degree pattern."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l7-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "有便宜一点儿的吗？",
+      "pinyin": "Yǒu piányi yìdiǎnr de ma?",
+      "english": "Do you have a slightly cheaper one?",
+      "context": "Asking for another price option."
+    },
+    {
+      "chinese": "我再看看。",
+      "pinyin": "Wǒ zài kànkan.",
+      "english": "I will look around a little more.",
+      "context": "Taking time to choose."
+    }
+  ],
+  "trackId": "hsk-2",
+  "unitNumber": 2,
+  "slug": "hsk2-choosing-at-the-market",
+  "title": "Choose what suits you",
+  "chinese": "这个比那个便宜",
+  "pinyin": "zhè ge bǐ nà ge pián yi",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": true,
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "这件比那件便宜，但是有点儿长。",
+      "pinyin": "zhè jiàn bǐ nà jiàn pián yi ， dàn shì yǒu diǎn er cháng 。",
+      "english": "This one is cheaper than that one, but it is a little too long.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "那件短一点儿，你看看。",
+      "pinyin": "nà jiàn duǎn yì diǎn ér ， nǐ kàn kàn 。",
+      "english": "That one is a little shorter; take a look."
+    },
+    {
+      "speaker": "You",
+      "chinese": "那件多少钱？",
+      "pinyin": "nà jiàn duō shǎo qián ？",
+      "english": "How much is that one?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "一百零五块。比这件贵五块。",
+      "pinyin": "yì bǎi líng wǔ kuài 。 bǐ zhè jiàn guì wǔ kuài 。",
+      "english": "One hundred and five yuan. It is five yuan more than this one."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l7-phonetics",
+      "kind": "phonetics",
+      "title": "Hear buying and selling",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l7-words",
+      "kind": "words",
+      "title": "Words for everyday life",
+      "eyebrow": "2 · 17 vocabulary cards",
+      "intro": "Explore each word, then practise recalling its pinyin."
+    },
+    {
+      "id": "hsk2-l7-grammar",
+      "kind": "grammar",
+      "title": "Patterns in context",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Read the patterns and compare the examples."
+    },
+    {
+      "id": "hsk2-l7-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each sentence aloud."
+    },
+    {
+      "id": "hsk2-l7-dialogue",
+      "kind": "dialogue",
+      "title": "Scene 1 · Choose a jacket",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l7-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l7-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l7-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Practise listening, sentence gaps, and replies."
+    },
+    {
+      "id": "hsk2-l7-challenge",
+      "kind": "challenge",
+      "title": "Lesson 7 checkpoint",
+      "eyebrow": "9 · Guided practice",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

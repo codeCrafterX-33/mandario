@@ -78,11 +78,11 @@ test("parseVocabularyQuery validates level, track, and lesson query params", () 
 
 test('HSK 2 decks use level 2, taught lessons only, stable IDs, and published audio', () => {
   const entries = buildCourseVocabularyEntries('hsk-2');
-  assert.deepEqual(getCourseLessonDecks('hsk-2').map(d => d.number), [1, 2, 3, 4]);
+  assert.deepEqual(getCourseLessonDecks('hsk-2').map(d => d.number), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
   assert.ok(entries.length >= 60);
   assert.ok(entries.every(e => e.hskLevel === 2 && e.trackId === 'hsk-2' && e.id.startsWith('course:hsk-2:') && e.audioUrl?.includes('/hsk-2/')));
   const deck = filterVocabularyEntries(buildCourseVocabularyEntries(), {selectedLevel: 'all', selectedTrack: 'hsk-2', selectedLesson: 2, query: ''});
   assert.deepEqual(deck.map(e => e.hanzi), entries.filter(e => e.lessonNumber === 2).map(e => e.hanzi));
   assert.deepEqual(parseVocabularyQuery({track: 'hsk-2', lesson: '4'}), {track: 'hsk-2', lesson: 4, level: undefined});
-  assert.equal(parseVocabularyQuery({track: 'hsk-2', lesson: '5'}).lesson, undefined);
+  assert.equal(parseVocabularyQuery({track: 'hsk-2', lesson: '13'}).lesson, undefined);
 });

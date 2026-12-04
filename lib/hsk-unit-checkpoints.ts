@@ -1,3 +1,4 @@
+import hsk2CheckpointData from "@/content/course/hsk-2/unit-checkpoints.json";
 import { AnswerOption, ExamType, QuestionSection } from "@/generated/prisma/enums";
 import { resolveCourseAudioUrl } from "./course-audio";
 
@@ -24,7 +25,7 @@ export type HskUnitCheckpoint = {
   lessonRange: string;
   endLessonNumber: 4 | 8 | 12;
   categorySlug: string;
-  hskLevel: 1;
+  hskLevel: 1 | 2;
   examType: ExamType;
   price: 0;
   duration: 5;
@@ -37,11 +38,12 @@ type RawCheckpointQuestion = Omit<HskUnitCheckpointQuestion, "audioUrl">;
 
 function withResolvedAudio(
   questions: RawCheckpointQuestion[],
+  trackId: "hsk-1" | "hsk-2" = "hsk-1",
 ): HskUnitCheckpointQuestion[] {
   return questions.map((q) => ({
     ...q,
     audioUrl: q.audioText
-      ? resolveCourseAudioUrl(q.audioText, "female", "hsk-1")
+      ? resolveCourseAudioUrl(q.audioText, "female", trackId)
       : null,
   }));
 }
@@ -560,6 +562,10 @@ export const hskUnitCheckpoints: HskUnitCheckpoint[] = [
       },
     ]),
   },
+  ...hsk2CheckpointData.map((checkpoint) => ({
+    ...checkpoint,
+    questions: withResolvedAudio(checkpoint.questions as RawCheckpointQuestion[], "hsk-2"),
+  } as HskUnitCheckpoint)),
 ];
 
 export function findHskUnitCheckpointBySlug(
@@ -572,8 +578,9 @@ export function getHskUnitCheckpointForLesson(
   trackId: string | undefined,
   lessonNumber: number,
 ): HskUnitCheckpoint | null {
-  if (trackId !== "hsk-1") return null;
+  if (trackId !== "hsk-1" && trackId !== "hsk-2") return null;
+  const hskLevel = trackId === "hsk-2" ? 2 : 1;
   return (
-    hskUnitCheckpoints.find((cp) => cp.endLessonNumber === lessonNumber) ?? null
+    hskUnitCheckpoints.find((cp) => cp.hskLevel === hskLevel && cp.endLessonNumber === lessonNumber) ?? null
   );
 }

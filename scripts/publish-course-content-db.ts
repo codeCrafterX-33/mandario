@@ -208,7 +208,7 @@ async function syncVocabulary() {
 }
 
 async function syncUnitCheckpoints(): Promise<number> {
-  if (requestedTrack && requestedTrack !== 'hsk-1') {
+  if (requestedTrack && !['hsk-1', 'hsk-2'].includes(requestedTrack)) {
     return 0;
   }
 
@@ -225,7 +225,8 @@ async function syncUnitCheckpoints(): Promise<number> {
     select: { id: true },
   });
 
-  for (const checkpoint of hskUnitCheckpoints) {
+  const checkpoints = hskUnitCheckpoints.filter(checkpoint => !requestedTrack || `hsk-${checkpoint.hskLevel}` === requestedTrack);
+  for (const checkpoint of checkpoints) {
     const exam = await prismadb.exam.upsert({
       where: { slug: checkpoint.slug },
       create: {
@@ -306,7 +307,7 @@ async function syncUnitCheckpoints(): Promise<number> {
     });
   }
 
-  return hskUnitCheckpoints.length;
+  return checkpoints.length;
 }
 
 async function main() {

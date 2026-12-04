@@ -75,7 +75,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track }: { hsk1Track: CourseTr
       [
         "300 cumulative HSK 2 words & everyday comparisons",
         "Travel, shopping, health, and weekend conversations",
-        "Unit 1 ready: four guided lessons with listening and writing",
+        "All 12 lessons ready, with listening, writing and unit checkpoints",
       ],
     ),
     makeVolumeBook(

@@ -1,0 +1,1060 @@
+{
+  "number": 11,
+  "subtitle": "Choose a thoughtful gift, find a missing item, and say clearly what an action achieved.",
+  "goals": [
+    "Give something to someone with 送 and 给.",
+    "Use 完, 到, 见 and 懂 to describe an action’s result.",
+    "Respond to a small surprise with 真 and a sincere thank-you."
+  ],
+  "words": [
+    {
+      "hanzi": "生日",
+      "pinyin": "shēng rì",
+      "meaning": "birthday",
+      "pos": "n.",
+      "hint": "Ask a date with 生日是几月几号.",
+      "example": {
+        "zh": "今天是她的生日。",
+        "pinyin": "jīn tiān shì tā de shēng rì 。",
+        "en": "Today is her birthday."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "meaning": "give as a gift; see off",
+      "pos": "v.",
+      "hint": "Place the person before the gift.",
+      "example": {
+        "zh": "我送你一本书。",
+        "pinyin": "wǒ sòng nǐ yì běn shū 。",
+        "en": "I am giving you a book."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "meaning": "new",
+      "pos": "adj.",
+      "hint": "Opposite of 旧, old or used.",
+      "example": {
+        "zh": "这是我的新手表。",
+        "pinyin": "zhè shì wǒ de xīn shǒu biǎo 。",
+        "en": "This is my new watch."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "手表",
+      "pinyin": "shǒu biǎo",
+      "meaning": "wristwatch",
+      "pos": "n.",
+      "hint": "手 refers to the hand or wrist.",
+      "example": {
+        "zh": "这个手表很漂亮。",
+        "pinyin": "zhè ge shǒu biǎo hěn piào liang 。",
+        "en": "This watch is beautiful."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "手机",
+      "pinyin": "shǒu jī",
+      "meaning": "mobile phone",
+      "pos": "n.",
+      "hint": "手表 and 手机 begin with the same character.",
+      "example": {
+        "zh": "我的手机在哪儿？",
+        "pinyin": "wǒ de shǒu jī zài nǎ ér ？",
+        "en": "Where is my phone?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "meaning": "look for",
+      "pos": "v.",
+      "hint": "找 is the search; 找到 is finding successfully.",
+      "example": {
+        "zh": "我在找手机。",
+        "pinyin": "wǒ zài zhǎo shǒu jī 。",
+        "en": "I am looking for my phone."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "meaning": "correct; right",
+      "pos": "adj.",
+      "hint": "Review: 对 can also introduce treatment towards a person.",
+      "example": {
+        "zh": "这个名字写对了。",
+        "pinyin": "zhè ge míng zì xiě duì le 。",
+        "en": "This name has been written correctly."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "meaning": "wrong; mistaken",
+      "pos": "adj.",
+      "hint": "写错 means write incorrectly.",
+      "example": {
+        "zh": "我写错了。",
+        "pinyin": "wǒ xiě cuò le 。",
+        "en": "I wrote it incorrectly."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "meaning": "smile; laugh",
+      "pos": "v.",
+      "hint": "A visible expression of happiness or amusement.",
+      "example": {
+        "zh": "她看见朋友就笑了。",
+        "pinyin": "tā kàn jiàn péng yǒu jiù xiào le 。",
+        "en": "She smiled as soon as she saw her friend."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "meaning": "really; truly",
+      "pos": "adv.",
+      "hint": "Before an adjective, adds warm emphasis.",
+      "example": {
+        "zh": "这个手表真好看！",
+        "pinyin": "zhè ge shǒu biǎo zhēn hǎo kàn ！",
+        "en": "This watch looks lovely!"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "meaning": "it",
+      "pos": "pron.",
+      "hint": "Used for an object or animal in writing.",
+      "example": {
+        "zh": "它是我的新手表。",
+        "pinyin": "tā shì wǒ de xīn shǒu biǎo 。",
+        "en": "It is my new watch."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "报纸",
+      "pinyin": "bào zhǐ",
+      "meaning": "newspaper",
+      "pos": "n.",
+      "hint": "一张报纸 is a newspaper.",
+      "example": {
+        "zh": "手机在报纸下面。",
+        "pinyin": "shǒu jī zài bào zhǐ xià miàn 。",
+        "en": "The phone is under the newspaper."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "meaning": "understand",
+      "pos": "v.",
+      "hint": "听懂 means successfully understand what you hear.",
+      "example": {
+        "zh": "这句话我听懂了。",
+        "pinyin": "zhè jù huà wǒ tīng dǒng le 。",
+        "en": "I understood this sentence when I heard it."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "meaning": "reach; result marker",
+      "pos": "v./comp.",
+      "hint": "找到 marks the successful result of a search.",
+      "example": {
+        "zh": "我找到手机了。",
+        "pinyin": "wǒ zhǎo dào shǒu jī le 。",
+        "en": "I found my phone."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "meaning": "perceive; result marker",
+      "pos": "comp.",
+      "hint": "看见 and 听见 describe successful perception.",
+      "example": {
+        "zh": "我听见你说话了。",
+        "pinyin": "wǒ tīng jiàn nǐ shuō huà le 。",
+        "en": "I heard you speaking."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a wrapped birthday present beside a watch and a phone."
+      }
+    },
+    {
+      "hanzi": "句",
+      "pinyin": "jù",
+      "meaning": "measure word for sentences",
+      "pos": "measure",
+      "hint": "一句话 is a sentence or an utterance.",
+      "example": {
+        "zh": "这句话我听懂了。",
+        "pinyin": "zhè jù huà wǒ tīng dǒng le 。",
+        "en": "I understood this sentence when I heard it."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796418803/mandario/course-images/hsk-2/gifts-d3342baed820.webp",
+        "alt": "Friends exchanging a birthday gift and sharing a friendly message."
+      }
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "items": [
+      {
+        "label": "A search",
+        "badge": "Action",
+        "chinese": "找",
+        "meaning": "look for",
+        "hint": "找 alone does not guarantee success.",
+        "id": "hsk2-l11-sound1",
+        "pinyin": "zhǎo"
+      },
+      {
+        "label": "A successful search",
+        "badge": "Result",
+        "chinese": "找到",
+        "meaning": "find",
+        "hint": "到 marks the achieved result.",
+        "id": "hsk2-l11-sound2",
+        "pinyin": "zhǎo dào"
+      },
+      {
+        "label": "Understand what you hear",
+        "badge": "Result",
+        "chinese": "听懂",
+        "meaning": "understand by listening",
+        "hint": "Keep the result 懂 connected to 听.",
+        "id": "hsk2-l11-sound3",
+        "pinyin": "tīng dǒng"
+      }
+    ],
+    "tipTitle": "Hear the result",
+    "tipBody": "我找到了。我看见了。我听懂了。",
+    "tipAudioText": "我找到了。我看见了。我听懂了。"
+  },
+  "grammar": [
+    {
+      "title": "送 / 给",
+      "formula": "送 / 给 + person + thing",
+      "summary": "送 emphasizes giving as a gift; 给 can describe an ordinary transfer. Both can take a recipient followed by the thing.",
+      "examples": [
+        {
+          "zh": "我送你一个手表。",
+          "pinyin": "wǒ sòng nǐ yí gè shǒu biǎo 。",
+          "en": "I am giving you a watch as a gift."
+        },
+        {
+          "zh": "请给我那张报纸。",
+          "pinyin": "qǐng gěi wǒ nà zhāng bào zhǐ 。",
+          "en": "Please give me that newspaper."
+        }
+      ],
+      "watchOut": "给 also introduces a recipient before another action, as in 给你买书.",
+      "id": "hsk2-l11-g1"
+    },
+    {
+      "title": "Result complements: 完 / 到 / 见 / 懂",
+      "formula": "Action + result + object + 了",
+      "summary": "A result complement states what the action achieved: 完 completion, 到 reaching/finding, 见 perception, 懂 understanding.",
+      "examples": [
+        {
+          "zh": "我看完这本书了。",
+          "pinyin": "wǒ kàn wán zhè běn shū le 。",
+          "en": "I have finished reading this book."
+        },
+        {
+          "zh": "我找到手机了。",
+          "pinyin": "wǒ zhǎo dào shǒu jī le 。",
+          "en": "I found the phone."
+        },
+        {
+          "zh": "我看见你了。",
+          "pinyin": "wǒ kàn jiàn nǐ le 。",
+          "en": "I can see you."
+        },
+        {
+          "zh": "这句话我听懂了。",
+          "pinyin": "zhè jù huà wǒ tīng dǒng le 。",
+          "en": "I understood this sentence when I heard it."
+        }
+      ],
+      "watchOut": "An action alone does not necessarily imply a successful result.",
+      "id": "hsk2-l11-g2"
+    },
+    {
+      "title": "Negate a result",
+      "formula": "没 + action + result",
+      "summary": "没 negates an achieved result. Do not add completed-action 了 to this negative pattern.",
+      "examples": [
+        {
+          "zh": "我没找到手机。",
+          "pinyin": "wǒ méi zhǎo dào shǒu jī 。",
+          "en": "I did not find the phone."
+        },
+        {
+          "zh": "这句话我没听懂。",
+          "pinyin": "zhè jù huà wǒ méi tīng dǒng 。",
+          "en": "I did not understand this sentence when I heard it."
+        }
+      ],
+      "watchOut": "找了 can report searching without implying that you found anything.",
+      "id": "hsk2-l11-g3"
+    },
+    {
+      "title": "对 / 错 results",
+      "formula": "Action + 对 / 错 + 了",
+      "summary": "These complements show whether an action was done correctly or incorrectly.",
+      "examples": [
+        {
+          "zh": "这个字我写对了。",
+          "pinyin": "zhè ge zì wǒ xiě duì le 。",
+          "en": "I wrote this character correctly."
+        },
+        {
+          "zh": "你的名字我写错了。",
+          "pinyin": "nǐ de míng zì wǒ xiě cuò le 。",
+          "en": "I wrote your name incorrectly."
+        }
+      ],
+      "watchOut": "Use 对 / 错 after the action, not before it in these patterns.",
+      "id": "hsk2-l11-g4"
+    },
+    {
+      "title": "真 emphasis",
+      "formula": "真 + adjective",
+      "summary": "真 adds a personal reaction such as delight or surprise.",
+      "examples": [
+        {
+          "zh": "你送的书真好看！",
+          "pinyin": "nǐ sòng de shū zhēn hǎo kàn ！",
+          "en": "The book you gave me is really good!"
+        },
+        {
+          "zh": "你真好！",
+          "pinyin": "nǐ zhēn hǎo ！",
+          "en": "You are so kind!"
+        }
+      ],
+      "watchOut": "This emphasis is a reaction, not a comparison between objects.",
+      "id": "hsk2-l11-g5"
+    }
+  ],
+  "pattern": {
+    "formula": "我 + action + result + 了",
+    "slots": [
+      {
+        "id": "result",
+        "label": "An achieved result",
+        "options": [
+          {
+            "zh": "找到手机",
+            "pinyin": "zhǎo dào shǒu jī",
+            "en": "found the phone"
+          },
+          {
+            "zh": "看完报纸",
+            "pinyin": "kàn wán bào zhǐ",
+            "en": "finished reading the newspaper"
+          },
+          {
+            "zh": "听懂这句话",
+            "pinyin": "tīng dǒng zhè jù huà",
+            "en": "understood this sentence"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我{result}了。",
+    "pinyinTemplate": "Wǒ {result} le.",
+    "enTemplate": "I {result}.",
+    "noteTitle": "Name what the action achieved",
+    "noteBody": "Keep the result next to the action: 找到, 看完, 听懂."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A small birthday surprise",
+      "setting": "You give Lin An a thoughtful gift.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "生日快乐！这个手表送给你。",
+          "pinyin": "shēng rì kuài lè ！ zhè ge shǒu biǎo sòng gěi nǐ 。",
+          "english": "Happy birthday! This watch is for you.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "真漂亮！谢谢你。我可以现在看看吗？",
+          "pinyin": "zhēn piào liang ！ xiè xiè nǐ 。 wǒ kě yǐ xiàn zài kàn kàn ma ？",
+          "english": "It is lovely! Thank you. May I look at it now?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "当然可以。你的名字在这儿，我写对了吗？",
+          "pinyin": "dāng rán kě yǐ 。 nǐ de míng zì zài zhè ér ， wǒ xiě duì le ma ？",
+          "english": "Of course. Your name is here; did I write it correctly?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "写对了！我非常喜欢它。",
+          "pinyin": "xiě duì le ！ wǒ fēi cháng xǐ huan tā 。",
+          "english": "Yes! I really like it."
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · The missing phone",
+      "setting": "Gao Ming helps you search before leaving.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "我还没找到手机。你看见了吗？",
+          "pinyin": "wǒ hái méi zhǎo dào shǒu jī 。 nǐ kàn jiàn le ma ？",
+          "english": "I have not found my phone yet. Have you seen it?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "你看报纸的时候，手机在哪儿？",
+          "pinyin": "nǐ kàn bào zhǐ de shí hòu ， shǒu jī zài nǎ ér ？",
+          "english": "Where was your phone while you were reading the newspaper?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "报纸下面有东西。我看看。",
+          "pinyin": "bào zhǐ xià miàn yǒu dōng xī 。 wǒ kàn kàn 。",
+          "english": "There is something under the newspaper. Let me look.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "找到了！我们可以走了。",
+          "pinyin": "zhǎo dào le ！ wǒ men kě yǐ zǒu le 。",
+          "english": "Found it! We can go now."
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "meaning": "see",
+      "focus": "Outer frame before the lower legs.",
+      "strokeNote": "Write the left side, top-right bent stroke, left fall, then the bent hook.",
+      "paths": [
+        "M55 30 L55 110",
+        "M55 30 L145 30 L145 110",
+        "M100 70 Q95 145 30 180",
+        "M115 90 L115 165 Q140 185 175 150"
+      ]
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "meaning": "it",
+      "focus": "Roof above 匕.",
+      "strokeNote": "Write the dot, left roof dot and hooked roof, then the short fall and bent hook.",
+      "paths": [
+        "M95 20 L110 40",
+        "M45 55 L35 85",
+        "M45 55 L170 55 L155 85",
+        "M145 100 L80 130",
+        "M75 95 L75 170 Q115 185 165 160"
+      ]
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "meaning": "new",
+      "focus": "亲 beside 斤.",
+      "strokeNote": "Complete the left component before the four strokes on the right.",
+      "paths": [
+        "M60 20 L70 35",
+        "M25 50 L105 50",
+        "M40 65 L50 85",
+        "M90 65 L80 85",
+        "M25 100 L105 100",
+        "M25 130 L105 130",
+        "M65 110 L65 185",
+        "M45 145 L25 175",
+        "M85 145 L105 165",
+        "M175 35 L130 55",
+        "M130 55 Q130 130 110 180",
+        "M130 95 L185 95",
+        "M160 95 L160 185"
+      ]
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "meaning": "smile",
+      "focus": "Bamboo top above 夭.",
+      "strokeNote": "Write the six-stroke bamboo top, then the short fall, bar and two spreading strokes.",
+      "paths": [
+        "M55 20 L30 55",
+        "M45 40 L85 40",
+        "M60 45 L65 65",
+        "M135 20 L110 55",
+        "M125 40 L175 40",
+        "M145 45 L150 65",
+        "M145 85 L60 100",
+        "M35 125 L175 125",
+        "M100 95 Q95 155 30 185",
+        "M105 125 Q140 170 180 185"
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "prompt": "Say “I found the phone.”",
+      "english": "I found the phone.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "找到",
+          "pinyin": "zhǎo dào"
+        },
+        {
+          "zh": "手机",
+          "pinyin": "shǒu jī"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "到 marks the successful search.",
+      "id": "hsk2-l11-b1"
+    },
+    {
+      "prompt": "Say “I did not understand this sentence.”",
+      "english": "I did not understand this sentence.",
+      "tokens": [
+        {
+          "zh": "这句话",
+          "pinyin": "zhè jù huà"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "没",
+          "pinyin": "méi"
+        },
+        {
+          "zh": "听懂。",
+          "pinyin": "tīng dǒng 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "没 negates the successful result without completed-action 了.",
+      "id": "hsk2-l11-b2"
+    },
+    {
+      "prompt": "Say “I am giving you a watch.”",
+      "english": "I am giving you a watch.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "送你",
+          "pinyin": "sòng nǐ"
+        },
+        {
+          "zh": "一个",
+          "pinyin": "yí gè"
+        },
+        {
+          "zh": "手表。",
+          "pinyin": "shǒu biǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The recipient comes before the gift.",
+      "id": "hsk2-l11-b3"
+    },
+    {
+      "prompt": "Say “I wrote your name incorrectly.”",
+      "english": "I wrote your name incorrectly.",
+      "tokens": [
+        {
+          "zh": "你的名字",
+          "pinyin": "nǐ de míng zì"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "写错",
+          "pinyin": "xiě cuò"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo 。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "错 follows 写 to describe the incorrect result.",
+      "id": "hsk2-l11-b4"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "State the successful search result.",
+      "sentenceBefore": "我找",
+      "sentenceAfter": "手机了。",
+      "options": [
+        {
+          "text": "到",
+          "explanation": "找到 marks a successful search."
+        },
+        {
+          "text": "得",
+          "explanation": "得 introduces a degree description."
+        },
+        {
+          "text": "着",
+          "explanation": "着 describes a continuing state."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l11-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Complete the sentence",
+      "prompt": "Negate a result.",
+      "sentenceBefore": "我",
+      "sentenceAfter": "听懂这句话。",
+      "options": [
+        {
+          "text": "再",
+          "explanation": "再 introduces another action."
+        },
+        {
+          "text": "最",
+          "explanation": "最 marks the highest degree."
+        },
+        {
+          "text": "没",
+          "explanation": "没 negates the achieved result."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l11-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "Where is the phone?",
+      "audioText": "手机在报纸下面。",
+      "options": [
+        {
+          "text": "Inside a boat",
+          "explanation": "No boat is mentioned."
+        },
+        {
+          "text": "Under the newspaper",
+          "explanation": "报纸下面 is under the newspaper."
+        },
+        {
+          "text": "Beside the door",
+          "explanation": "门旁边 is not the location heard."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l11-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen & choose",
+      "prompt": "What has been completed?",
+      "audioText": "我已经看完这本书了。",
+      "options": [
+        {
+          "text": "Reading the book",
+          "explanation": "看完 marks completion of reading."
+        },
+        {
+          "text": "Buying a watch",
+          "explanation": "There is no watch purchase."
+        },
+        {
+          "text": "Finding the phone",
+          "explanation": "The result is reading, not searching."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l11-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Thank a friend for a birthday gift.",
+      "speakerLine": "生日快乐！这个手表送给你。",
+      "options": [
+        {
+          "text": "我没找到药。",
+          "explanation": "A search for medicine does not acknowledge the gift."
+        },
+        {
+          "text": "往左边走。",
+          "explanation": "A direction does not respond to the gift."
+        },
+        {
+          "text": "真漂亮，谢谢你！",
+          "explanation": "This warmly acknowledges the gift."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l11-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Say you wrote the name correctly.",
+      "speakerLine": "我的名字写对了吗？",
+      "options": [
+        {
+          "text": "今天是阴天。",
+          "explanation": "Weather does not address the writing."
+        },
+        {
+          "text": "写对了。",
+          "explanation": "This confirms the correct result."
+        },
+        {
+          "text": "我想坐船。",
+          "explanation": "A travel wish does not address the writing."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l11-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which expression guarantees a successful search?",
+      "options": [
+        {
+          "text": "找到",
+          "explanation": "到 marks finding successfully."
+        },
+        {
+          "text": "找",
+          "explanation": "找 alone only names the search."
+        },
+        {
+          "text": "正在找",
+          "explanation": "正在找 says the search is ongoing."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l11-q1"
+    },
+    {
+      "prompt": "Which complement marks finishing?",
+      "options": [
+        {
+          "text": "着",
+          "explanation": "着 marks a continuing state."
+        },
+        {
+          "text": "比",
+          "explanation": "比 introduces comparison."
+        },
+        {
+          "text": "完",
+          "explanation": "完 marks completion of an action."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l11-q2"
+    },
+    {
+      "prompt": "Which sentence correctly negates understanding?",
+      "options": [
+        {
+          "text": "我听没懂了。",
+          "explanation": "没 belongs before the action."
+        },
+        {
+          "text": "我没听懂。",
+          "explanation": "没 negates the successful result."
+        },
+        {
+          "text": "我不听懂了。",
+          "explanation": "This is not the standard result-negative pattern."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l11-q3"
+    },
+    {
+      "prompt": "Which sentence gives someone a watch?",
+      "options": [
+        {
+          "text": "我送你一个手表。",
+          "explanation": "The recipient precedes the gift."
+        },
+        {
+          "text": "我找你一个手表。",
+          "explanation": "找 does not describe this transfer."
+        },
+        {
+          "text": "我手表送一个你。",
+          "explanation": "The recipient and object are misplaced."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk2-l11-q4"
+    },
+    {
+      "prompt": "What does 写错 mean?",
+      "options": [
+        {
+          "text": "Stop writing",
+          "explanation": "There is no stop request."
+        },
+        {
+          "text": "Write very slowly",
+          "explanation": "A speed description uses a different pattern."
+        },
+        {
+          "text": "Write incorrectly",
+          "explanation": "错 describes the result of writing."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk2-l11-q5"
+    },
+    {
+      "prompt": "Which reaction expresses delight?",
+      "options": [
+        {
+          "text": "离家很远。",
+          "explanation": "This reports a distance."
+        },
+        {
+          "text": "真漂亮！",
+          "explanation": "真 emphasizes the positive reaction."
+        },
+        {
+          "text": "没看见。",
+          "explanation": "This reports not seeing something."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk2-l11-q6"
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "生日快乐！",
+      "pinyin": "shēng rì kuài lè ！",
+      "english": "Happy birthday!",
+      "context": "Giving a warm birthday wish."
+    }
+  ],
+  "trackId": "hsk-2",
+  "unitNumber": 3,
+  "slug": "hsk2-gifts-and-messages",
+  "title": "Gifts & small surprises",
+  "chinese": "送你一个新手表",
+  "pinyin": "sòng nǐ yí gè xīn shǒu biǎo",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": true,
+  "dialogue": [
+    {
+      "speaker": "You",
+      "chinese": "生日快乐！这个手表送给你。",
+      "pinyin": "shēng rì kuài lè ！ zhè ge shǒu biǎo sòng gěi nǐ 。",
+      "english": "Happy birthday! This watch is for you.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "真漂亮！谢谢你。我可以现在看看吗？",
+      "pinyin": "zhēn piào liang ！ xiè xiè nǐ 。 wǒ kě yǐ xiàn zài kàn kàn ma ？",
+      "english": "It is lovely! Thank you. May I look at it now?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "当然可以。你的名字在这儿，我写对了吗？",
+      "pinyin": "dāng rán kě yǐ 。 nǐ de míng zì zài zhè ér ， wǒ xiě duì le ma ？",
+      "english": "Of course. Your name is here; did I write it correctly?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "写对了！我非常喜欢它。",
+      "pinyin": "xiě duì le ！ wǒ fēi cháng xǐ huan tā 。",
+      "english": "Yes! I really like it."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk2-l11-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the result",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen closely, then echo each phrase aloud."
+    },
+    {
+      "id": "hsk2-l11-words",
+      "kind": "words",
+      "title": "Words for everyday life",
+      "eyebrow": "2 · 16 vocabulary cards",
+      "intro": "Explore each word, then practise recalling its pinyin."
+    },
+    {
+      "id": "hsk2-l11-grammar",
+      "kind": "grammar",
+      "title": "Patterns in context",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Read the patterns and compare the examples."
+    },
+    {
+      "id": "hsk2-l11-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each sentence aloud."
+    },
+    {
+      "id": "hsk2-l11-dialogue",
+      "kind": "dialogue",
+      "title": "Scene 1 · A small birthday surprise",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Read both conversations and take the learner’s part."
+    },
+    {
+      "id": "hsk2-l11-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Trace each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk2-l11-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Put the tiles in order to express each message."
+    },
+    {
+      "id": "hsk2-l11-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Practise listening, sentence gaps, and replies."
+    },
+    {
+      "id": "hsk2-l11-challenge",
+      "kind": "challenge",
+      "title": "Lesson 11 checkpoint",
+      "eyebrow": "9 · Guided practice",
+      "intro": "Apply what you have learned to six short situations."
+    }
+  ]
+}

@@ -73,3 +73,65 @@ All 12 unique WebPs total **651,886 bytes (about 637 KiB)**. The PNG originals t
 运动 reuses the basketball scene, 快 reuses the runner, and 得 reuses the singer. Each has an appropriate example sentence, so there are 15 illustrated cards but only 12 unique files to store and download. The other missing cards receive new scenes and example sentences. Five new sentence recordings are generated and published; existing recordings are reused for the other examples. No UI component or drill behavior needed changing for the expansion.
 
 Final expansion verification: all 15 cards have illustrations, all 12 unique CDN images returned HTTP 200 as WebP, and database readback matched the complete 15-word lesson. Browser checks confirmed all 15 images loaded after reveal and none appeared in the pinyin drill. Authored example pinyin is now passed to the ruby renderer to preserve neutral 得 rather than guessing its pronunciation. Typecheck, 132 tests and production build pass.
+
+## Unit 2 — 2026-12-05
+
+All 65 word cards in Lessons 5–8 now have illustrations and word-specific Chinese/pinyin/English examples. Shared scenes support related abstract words; individual food studies support concrete food nouns. The existing `together.webp` is reused for 高. Images stay on revealed card backs and do not add clues to the pinyin drill.
+
+New prompts use square warm editorial gouache and coloured pencil on textured ivory paper, muted jade and dusty coral, clear adult-friendly forms and generous margins, without text, logos or watermarks:
+
+- `transit`: station in the centre, adjacent office on its left, bus farther left, bicycle on its right; positions match the lesson examples.
+- `airport`: traveller holding a boarding ticket, suitcase, aeroplane outside the airport window.
+- `hotel`: traveller stepping through an open hotel-room door, suitcase, bed and lamp.
+- `ferry`: small passenger boat with adult travellers on calm water.
+- `market`: shopper and seller comparing a long jade coat with a shorter coral jacket.
+- `dining`: waiter welcoming two adult friends to a restaurant table.
+- `egg`: whole egg and halved boiled egg with visible yolk.
+- `milk`: glass of milk beside an unlabelled glass bottle.
+- `noodles`: bowl of wheat noodles, light broth, chopsticks.
+- `lamb`: cooked lamb pieces and a recognizable rib chop in a small bowl.
+- `fish`: cooked whole fish on an oval plate with ginger and scallions.
+- `watermelon`: whole striped watermelon with a red triangular cut slice.
+- `coffee`: black coffee in a ceramic cup, saucer, roasted beans.
+
+Compression: Sharp resize to 640×640, WebP quality 84, effort 6, smartSubsample true. Source PNGs remain under `/Users/codecrafterx/.codex/generated_images/01a239f8-4362-7692-8231-344d068edf60/`. Project WebPs are in `public/images/mandario/course/hsk-2/`; lesson JSONs use immutable content-hash Cloudinary HTTPS URLs.
+
+| Asset | Source PNG | Published WebP |
+| --- | ---: | ---: |
+| transit | 2,839,963 | 52,140 |
+| airport | 3,329,496 | 88,826 |
+| hotel | 3,107,668 | 74,710 |
+| ferry | 3,077,163 | 89,682 |
+| market | 3,230,134 | 85,652 |
+| dining | 3,168,161 | 82,272 |
+| egg | 2,415,992 | 37,328 |
+| milk | 2,612,357 | 46,340 |
+| noodles | 2,635,380 | 46,886 |
+| lamb | 2,920,949 | 70,164 |
+| fish | 2,798,845 | 68,914 |
+| watermelon | 2,934,852 | 67,788 |
+| coffee | 2,674,954 | 46,886 |
+
+Total: **37,745,914 → 857,588 bytes**, saving **97.73%** before upload. Every new image is under 90KB. Automated checks enforce dimensions, format, content hashes, accessible alt text, complete examples, and the per-image/combined budgets.
+
+## Unit 3 — 2026-12-05
+
+Every one of the 63 word cards in Lessons 9–12 has a contextual illustration and original example. Five new assets retain the established square gouache / coloured-pencil ivory, jade and coral style, without labels, logos or watermarks:
+
+- `health`: resting learner, water and unlabelled medicine, with a caring friend.
+- `weather`: friends wearing distinct red and black clothes, white snow outside and an umbrella beside the door.
+- `gifts`: friends exchanging a birthday watch, with a phone and newspaper on the table.
+- `classroom`: learners sharing a story, pencils, notebook and blank calendar.
+- `animals`: small ginger cat beside a larger cream dog, matching the size-comparison example.
+
+Assets are stored in `public/images/mandario/course/hsk-2/`; lesson references use content-hash Cloudinary HTTPS URLs. Generated PNG originals remain in the existing generated-images session directory. Sharp settings: 640×640, WebP effort 6, smartSubsample true, quality 84 (classroom quality 82).
+
+| Asset | Original PNG | Published WebP |
+| --- | ---: | ---: |
+| health | 3,239,441 | 90,166 |
+| weather | 3,257,144 | 89,750 |
+| gifts | 3,209,197 | 87,980 |
+| classroom | 3,299,689 | 90,494 |
+| animals | 2,794,717 | 51,808 |
+
+Total: **15,800,188 → 410,198 bytes (97.4% saved)**. All images remain below 100KB. Complete media verification: all 30 HSK 2 image URLs return HTTP 200 as WebP. Revealed-card and recall-drill behavior is unchanged.
