@@ -49,6 +49,7 @@ export function LessonStudio({
   const headingRef = useRef<HTMLHeadingElement>(null);
   const previousIndex = useRef(0);
   const [index, setIndex] = useState(0);
+  const [practiceRound, setPracticeRound] = useState(0);
   const [ready, setReady] = useState(false);
   const [storageError, setStorageError] = useState(false);
   const [accountSynced, setAccountSynced] = useState(false);
@@ -179,6 +180,7 @@ export function LessonStudio({
 
   const done = completedLessonSteps(lesson, progress);
   const step = lesson.steps[index];
+  const lessonCompleted = ready && lesson.steps.length > 0 && done.length === lesson.steps.length;
 
   function markComplete() {
     const next = completeLessonStep(lesson, progress, step.id);
@@ -289,7 +291,7 @@ export function LessonStudio({
                 <div className="learn-nudge-copy">
                   <LaoshiMascot mood="tip" size="xs" className="learn-nudge-mascot" />
                   <span>
-                    <strong>Laoshi’s tip:</strong> Use{" "}
+                    <strong>Logan Laoshi’s tip:</strong> Use{" "}
                     <strong>A / A+ / A++</strong> to resize Hanzi &amp; Pinyin, or flip{" "}
                     <strong>Pinyin Off</strong>{" "}
                     {done.length >= 2 || step.kind === "dialogue" || step.kind === "challenge"
@@ -375,7 +377,7 @@ export function LessonStudio({
             </div>
             <div className="learn-stamp">
               {done.length}
-              <span>of {lesson.steps.length} stamps</span>
+              <span>{lessonCompleted ? "✓ Completed" : `of ${lesson.steps.length} stamps`}</span>
             </div>
           </header>
 
@@ -403,21 +405,50 @@ export function LessonStudio({
           ))}
         </nav>
 
-        {done.length === lesson.steps.length && (
-          <div className="learn-note" role="status">
-            ✦ Lesson complete! All {lesson.steps.length} stamps collected. You can revisit any
-            activity{nextLesson ? ` or continue to Lesson ${nextLesson.number}.` : "."}{" "}
-            <Link
-              href={`/vocabulary?track=${lesson.trackId ?? "elementary-1"}&lesson=${lesson.number}`}
-              className="font-bold underline underline-offset-4"
-              prefetch={false}
-            >
-              Practice these words in Flashcards →
-            </Link>
-          </div>
+        {lessonCompleted && (
+          <aside className="learn-completion" aria-labelledby="lesson-completion-title">
+            <LaoshiMascot mood="clap" size="sm" />
+            <div className="learn-completion-copy">
+              <p className="learn-completion-label">✓ COMPLETED · ALL {lesson.steps.length} STAMPS COLLECTED</p>
+              <h2 id="lesson-completion-title">Well done! You’ve completed this lesson.</h2>
+              <p>Logan Laoshi is cheering you on. Try another lesson, or practise this one again to build your confidence.</p>
+              <div className="learn-completion-actions">
+                {nextLesson ? (
+                  <Link href={`/learn/${nextLesson.slug}`} className="learn-action" prefetch={false}>
+                    Next lesson: {nextLesson.title} →
+                  </Link>
+                ) : (
+                  <Link href={trackHref} className="learn-action" prefetch={false}>Explore more lessons →</Link>
+                )}
+                <button
+                  type="button"
+                  className="learn-secondary-btn"
+                  onClick={() => {
+                    setIndex(0);
+                    setPracticeRound((round) => round + 1);
+                    requestAnimationFrame(() => {
+                      headingRef.current?.focus({ preventScroll: true });
+                      headingRef.current?.scrollIntoView({ block: "start" });
+                    });
+                  }}
+                >
+                  Practise this lesson again
+                </button>
+                {nextLesson && <Link href={trackHref} className="learn-completion-link" prefetch={false}>Choose another lesson</Link>}
+              </div>
+              <p className="learn-completion-saved">Your completion stamps stay saved when you practise again.</p>
+              <Link
+                href={`/vocabulary?track=${lesson.trackId ?? "elementary-1"}&lesson=${lesson.number}`}
+                className="learn-completion-link"
+                prefetch={false}
+              >
+                Review this lesson’s flashcards →
+              </Link>
+            </div>
+          </aside>
         )}
 
-        <section className="learn-panel" key={step.id}>
+        <section className="learn-panel" key={`${step.id}-${practiceRound}`}>
           <p className="learn-eyebrow">{step.eyebrow}</p>
           <h2 ref={headingRef} tabIndex={-1}>
             <RubyText text={step.title} />

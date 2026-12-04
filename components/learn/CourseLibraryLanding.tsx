@@ -99,7 +99,7 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
         <aside className="lib-tip">
           <LaoshiMascot mood="tip" size="xs" />
           <div>
-            <strong>Not sure where to start?</strong> Pick{" "}
+            <strong>Logan Laoshi, your Mandarin teacher:</strong> Pick{" "}
             <strong>Mandario HSK</strong> for real-world HSK 1–6 proficiency
             missions, or <strong>Elementary Comprehensive I</strong> for the
             30-lesson university classroom progression.

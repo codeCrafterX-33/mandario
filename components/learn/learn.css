@@ -2736,3 +2736,29 @@
     flex: 1 1 auto;
   }
 }
+
+.learn-completion {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 28px 0;
+  padding: clamp(22px, 4vw, 38px);
+  border: 1px solid #b5c5af;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #edf2e5, #fcf9ef);
+  box-shadow: 0 8px 26px rgb(49 69 40 / 6%);
+}
+.learn-completion > .laoshi-mascot { flex-shrink: 0; }
+.learn-completion-copy { min-width: 0; }
+.learn-completion-label { color: #41644b; font-size: .7rem; font-weight: 800; letter-spacing: .12em; }
+.learn-completion h2 { margin: 10px 0; font-family: Georgia, serif; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; color: #283d2e; }
+.learn-completion-copy > p:not(.learn-completion-label) { color: #5e6759; line-height: 1.65; }
+.learn-completion-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 20px 0 12px; }
+.learn-completion-link { display: inline-block; text-decoration: underline; text-underline-offset: 4px; font-size: .85rem; font-weight: 700; color: #365840; }
+.learn-completion-saved { font-size: .8rem; margin-bottom: 8px; }
+@media (max-width: 640px) {
+  .learn-completion { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .learn-completion > .laoshi-mascot { align-self: center; }
+  .learn-completion-actions { align-items: stretch; flex-direction: column; }
+  .learn-completion-actions > a, .learn-completion-actions > button { text-align: center; }
+}
