@@ -68,9 +68,11 @@
       "sharp": "0.35.5"
     },
     "prisma": {
-      "mysql2": "3.25.0"
+      "mysql2": "3.26.0"
     },
     "browserslist": "4.28.7",
-    "deepmerge-ts": "8.0.0"
+    "deepmerge-ts": "8.0.0",
+    "cross-spawn": "7.1.1",
+    "effect": "3.22.6"
   }
 }

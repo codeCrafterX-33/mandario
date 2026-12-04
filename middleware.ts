@@ -36,7 +36,7 @@ export default function middleware(req: Parameters<typeof handler>[0], event: Pa
 
 export const config = {
   matcher: [
-    "/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)",
+    "/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest|mp4|mp3|wav|webm|ogg|avif|m4a)).*)",
     "/(api|trpc)(.*)",
     "/__clerk/:path*",
   ],
