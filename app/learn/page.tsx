@@ -25,14 +25,14 @@ export default async function LearnPage({
   const { track: requestedTrack } = await searchParams;
 
   if (requestedTrack === 'hsk') {
-    return <HskLevelsLanding hsk1Track={courseTracks['hsk-1']} hsk2Track={courseTracks['hsk-2']} />;
+    return <HskLevelsLanding hsk1Track={courseTracks['hsk-1']} hsk2Track={courseTracks['hsk-2']} hsk3Track={courseTracks['hsk-3']} />;
   }
 
   const hasExplicitTrack =
-    requestedTrack === 'elementary-1' || requestedTrack === 'hsk-1' || requestedTrack === 'hsk-2';
+    requestedTrack === 'elementary-1' || requestedTrack === 'hsk-1' || requestedTrack === 'hsk-2' || requestedTrack === 'hsk-3';
 
   if (!hasExplicitTrack) {
-    return <CourseLibraryLanding tracks={courseTrackList.filter((track) => track.id !== 'hsk-2')} />;
+    return <CourseLibraryLanding tracks={courseTrackList.filter((track) => track.id === 'elementary-1' || track.id === 'hsk-1')} />;
   }
 
   const activeTrack = resolveCourseTrack(requestedTrack);

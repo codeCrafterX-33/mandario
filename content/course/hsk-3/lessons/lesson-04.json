@@ -1,0 +1,1195 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-make-time-for-what-you-love",
+  "number": 4,
+  "unitNumber": 1,
+  "title": "Make time for what you love",
+  "chinese": "一边听音乐一边画画",
+  "pinyin": "yì biān tīng yīn yuè yì biān huà huà",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": true,
+  "subtitle": "Share an interest, describe a way of doing something, and notice your progress.",
+  "goals": [
+    "Combine two qualities with 又…又….",
+    "Distinguish an accompanying state from two simultaneous actions.",
+    "Describe gradual change and how an action is performed."
+  ],
+  "words": [
+    {
+      "hanzi": "爱好",
+      "pinyin": "ài hào",
+      "meaning": "hobby; interest",
+      "hint": "An activity you enjoy regularly.",
+      "pos": "",
+      "example": {
+        "zh": "我的爱好是画画。",
+        "pinyin": "wǒ de ài hào shì huà huà。",
+        "en": "My hobby is drawing."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "感兴趣",
+      "pinyin": "gǎn xìng qù",
+      "meaning": "be interested",
+      "hint": "Use 对 to name what interests you.",
+      "pos": "",
+      "example": {
+        "zh": "我对音乐很感兴趣。",
+        "pinyin": "wǒ duì yīn yuè hěn gǎn xìng qù。",
+        "en": "I am very interested in music."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "音乐",
+      "pinyin": "yīn yuè",
+      "meaning": "music",
+      "hint": "乐 is yuè in this word.",
+      "pos": "",
+      "example": {
+        "zh": "我喜欢一边听音乐一边画画。",
+        "pinyin": "wǒ xǐ huan yì biān tīng yīn yuè yì biān huà huà。",
+        "en": "I like listening to music while I draw."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "游戏",
+      "pinyin": "yóu xì",
+      "meaning": "game",
+      "hint": "Use 玩 for playing games.",
+      "pos": "",
+      "example": {
+        "zh": "这个游戏又简单又好玩。",
+        "pinyin": "zhè ge yóu xì yòu jiǎn dān yòu hǎo wán。",
+        "en": "This game is both simple and fun."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "照片",
+      "pinyin": "zhào piàn",
+      "meaning": "photograph",
+      "hint": "A finished photo rather than the camera.",
+      "pos": "",
+      "example": {
+        "zh": "这张照片是我朋友的。",
+        "pinyin": "zhè zhāng zhào piàn shì wǒ péng yǒu de。",
+        "en": "This photo belongs to my friend."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "照相机",
+      "pinyin": "zhào xiàng jī",
+      "meaning": "camera",
+      "hint": "照相 means take photographs.",
+      "pos": "",
+      "example": {
+        "zh": "他拿着照相机看我们画画。",
+        "pinyin": "tā ná zhe zhào xiàng jī kàn wǒ men huà huà。",
+        "en": "He watches us draw while holding a camera."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "画",
+      "pinyin": "huà",
+      "meaning": "draw; painting",
+      "hint": "Can be an action or the finished picture.",
+      "pos": "",
+      "example": {
+        "zh": "我正在画一只猫。",
+        "pinyin": "wǒ zhèng zài huà yì zhī māo。",
+        "en": "I am drawing a cat."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ān jìng",
+      "meaning": "quiet",
+      "hint": "Describe a place or someone’s manner.",
+      "pos": "",
+      "example": {
+        "zh": "这里很安静，我想在这儿练习。",
+        "pinyin": "zhè lǐ hěn ān jìng， wǒ xiǎng zài zhè ér liàn xí。",
+        "en": "It is quiet here; I want to practise here."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "聪明",
+      "pinyin": "cōng ming",
+      "meaning": "clever; bright",
+      "hint": "明 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "这个孩子很聪明。",
+        "pinyin": "zhè ge hái zi hěn cōng ming。",
+        "en": "This child is very bright."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "认真",
+      "pinyin": "rèn zhēn",
+      "meaning": "serious; conscientious",
+      "hint": "Describe care and attention in work.",
+      "pos": "",
+      "example": {
+        "zh": "她认真地画画。",
+        "pinyin": "tā rèn zhēn de huà huà。",
+        "en": "She draws carefully."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "努力",
+      "pinyin": "nǔ lì",
+      "meaning": "work hard; make an effort",
+      "hint": "Can describe effort before an action.",
+      "pos": "",
+      "example": {
+        "zh": "他每天都努力学习。",
+        "pinyin": "tā měi tiān dōu nǔ lì xué xí。",
+        "en": "He studies hard every day."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "练习",
+      "pinyin": "liàn xí",
+      "meaning": "practise; practice",
+      "hint": "Use with the skill you are working on.",
+      "pos": "",
+      "example": {
+        "zh": "我们一起练习说汉语。",
+        "pinyin": "wǒ men yì qǐ liàn xí shuō hàn yǔ。",
+        "en": "We practise speaking Chinese together."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "水平",
+      "pinyin": "shuǐ píng",
+      "meaning": "level; standard",
+      "hint": "Describe a level of skill or ability.",
+      "pos": "",
+      "example": {
+        "zh": "你的汉语水平越来越高了。",
+        "pinyin": "nǐ de hàn yǔ shuǐ píng yuè lái yuè gāo le。",
+        "en": "Your Chinese level is getting higher and higher."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "提高",
+      "pinyin": "tí gāo",
+      "meaning": "improve; raise",
+      "hint": "Use with a level, skill, or standard.",
+      "pos": "",
+      "example": {
+        "zh": "我想提高汉语水平。",
+        "pinyin": "wǒ xiǎng tí gāo hàn yǔ shuǐ píng。",
+        "en": "I want to improve my Chinese level."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "讲",
+      "pinyin": "jiǎng",
+      "meaning": "tell; explain; speak",
+      "hint": "Use with stories or explanations.",
+      "pos": "",
+      "example": {
+        "zh": "请你给我们讲一个故事。",
+        "pinyin": "qǐng nǐ gěi wǒ men jiǎng yí gè gù shì。",
+        "en": "Please tell us a story."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "meaning": "teach",
+      "hint": "Use jiāo for teaching someone a skill.",
+      "pos": "",
+      "example": {
+        "zh": "我朋友教我画画。",
+        "pinyin": "wǒ péng yǒu jiào wǒ huà huà。",
+        "en": "My friend teaches me to draw."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "聊天",
+      "pinyin": "liáo tiān",
+      "meaning": "chat",
+      "hint": "Often used with 跟 or 和.",
+      "pos": "",
+      "example": {
+        "zh": "我们一边喝茶一边聊天。",
+        "pinyin": "wǒ men yì biān hē chá yì biān liáo tiān。",
+        "en": "We chat while drinking tea."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "了解",
+      "pinyin": "liǎo jiě",
+      "meaning": "understand; know about",
+      "hint": "了 is liǎo in this word.",
+      "pos": "",
+      "example": {
+        "zh": "我想了解你的爱好。",
+        "pinyin": "wǒ xiǎng liǎo jiě nǐ de ài hào。",
+        "en": "I would like to know about your hobbies."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "比较",
+      "pinyin": "bǐ jiào",
+      "meaning": "relatively; compare",
+      "hint": "Before an adjective, means relatively or rather.",
+      "pos": "",
+      "example": {
+        "zh": "这个地方比较安静。",
+        "pinyin": "zhè ge dì fāng bǐ jiào ān jìng。",
+        "en": "This place is relatively quiet."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "meaning": "again; both in 又…又…",
+      "hint": "Links two qualities in this lesson.",
+      "pos": "",
+      "example": {
+        "zh": "她又聪明又认真。",
+        "pinyin": "tā yòu cōng ming yòu rèn zhēn。",
+        "en": "She is both clever and conscientious."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "一边",
+      "pinyin": "yì biān",
+      "meaning": "one side; while",
+      "hint": "Use twice to connect simultaneous actions.",
+      "pos": "",
+      "example": {
+        "zh": "我们一边走一边说。",
+        "pinyin": "wǒ men yì biān zǒu yì biān shuō。",
+        "en": "We talk as we walk."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒng shì",
+      "meaning": "always",
+      "hint": "Put before the action or state.",
+      "pos": "",
+      "example": {
+        "zh": "他总是认真地听。",
+        "pinyin": "tā zǒng shì rèn zhēn de tīng。",
+        "en": "He always listens carefully."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "de",
+      "meaning": "marker before an action",
+      "hint": "Connects a description of manner to the action.",
+      "pos": "",
+      "example": {
+        "zh": "她高兴地笑了。",
+        "pinyin": "tā gāo xìng de xiào le。",
+        "en": "She smiled happily."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "简单",
+      "pinyin": "jiǎn dān",
+      "meaning": "simple",
+      "hint": "Describe something easy to understand or do.",
+      "pos": "",
+      "example": {
+        "zh": "这个练习很简单。",
+        "pinyin": "zhè ge liàn xí hěn jiǎn dān。",
+        "en": "This exercise is simple."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    },
+    {
+      "hanzi": "越",
+      "pinyin": "yuè",
+      "meaning": "increasingly; the more",
+      "hint": "Use 越来越 for gradual change.",
+      "pos": "",
+      "example": {
+        "zh": "天气越来越冷了。",
+        "pinyin": "tiān qì yuè lái yuè lěng le。",
+        "en": "The weather is getting colder and colder."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/practice-1810820ff7b1.webp",
+        "alt": "Two friends practising music and drawing quietly at a shared table."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l4-g1",
+      "title": "Two qualities: 又…又…",
+      "formula": "subject + 又 + adjective + 又 + adjective",
+      "summary": "又…又… joins two qualities that hold at the same time. Both descriptions apply to the same person or thing; they can be positive or negative.",
+      "examples": [
+        {
+          "zh": "这个游戏又简单又好玩。",
+          "pinyin": "zhè ge yóu xì yòu jiǎn dān yòu hǎo wán。",
+          "en": "This game is both simple and fun."
+        },
+        {
+          "zh": "她又聪明又认真。",
+          "pinyin": "tā yòu cōng ming yòu rèn zhēn。",
+          "en": "She is both clever and conscientious."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l4-g2",
+      "title": "An accompanying state: verb + 着 + verb",
+      "formula": "verb + 着 + second action",
+      "summary": "The first action describes the state or manner accompanying the main action. Holding a camera can be the state in which someone watches a scene.",
+      "examples": [
+        {
+          "zh": "他拿着照相机看我们画画。",
+          "pinyin": "tā ná zhe zhào xiàng jī kàn wǒ men huà huà。",
+          "en": "He watches us draw while holding a camera."
+        },
+        {
+          "zh": "她笑着跟我说话。",
+          "pinyin": "tā xiào zhe gēn wǒ shuō huà。",
+          "en": "She speaks to me with a smile."
+        }
+      ],
+      "watchOut": "着 is light here. The first verb supplies the accompanying state rather than a separate step in a sequence."
+    },
+    {
+      "id": "hsk3-l4-g3",
+      "title": "Two actions together: 一边…一边…",
+      "formula": "subject + 一边 + action A + 一边 + action B",
+      "summary": "Use 一边 twice when the same person does two activities during the same stretch of time. Choose activities that can realistically happen together.",
+      "examples": [
+        {
+          "zh": "我一边听音乐一边画画。",
+          "pinyin": "wǒ yì biān tīng yīn yuè yì biān huà huà。",
+          "en": "I listen to music while drawing."
+        },
+        {
+          "zh": "我们一边喝茶一边聊天。",
+          "pinyin": "wǒ men yì biān hē chá yì biān liáo tiān。",
+          "en": "We chat while drinking tea."
+        }
+      ],
+      "watchOut": "For actions done one after the other, use 先…再… instead."
+    },
+    {
+      "id": "hsk3-l4-g4",
+      "title": "Change over time: 越来越…",
+      "formula": "subject + 越来越 + adjective / mental verb",
+      "summary": "越来越 describes a gradual trend. Sentence-final 了 often highlights the new situation. Do not insert 很 before the adjective in this pattern.",
+      "examples": [
+        {
+          "zh": "你的汉语水平越来越高了。",
+          "pinyin": "nǐ de hàn yǔ shuǐ píng yuè lái yuè gāo le。",
+          "en": "Your Chinese level is getting higher and higher."
+        },
+        {
+          "zh": "我越来越喜欢画画了。",
+          "pinyin": "wǒ yuè lái yuè xǐ huan huà huà le。",
+          "en": "I am enjoying drawing more and more."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l4-g5",
+      "title": "How an action is done: 地",
+      "formula": "manner description + 地 + verb",
+      "summary": "地 links a description of manner to the action that follows. Compare 得 after a verb, which introduces an assessment of how the action is performed.",
+      "examples": [
+        {
+          "zh": "她认真地画画。",
+          "pinyin": "tā rèn zhēn de huà huà。",
+          "en": "She draws carefully."
+        },
+        {
+          "zh": "他高兴地给我们讲故事。",
+          "pinyin": "tā gāo xìng de gěi wǒ men jiǎng gù shì。",
+          "en": "He happily tells us a story."
+        }
+      ],
+      "watchOut": "地 is de here, while the first character of 地图 is dì. 得 belongs after a verb in degree descriptions such as 画得好."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Keep the small syllables light",
+    "tipBody": "认真地画。画得好。",
+    "tipAudioText": "认真地画。画得好。",
+    "items": [
+      {
+        "id": "hsk3-l4-sound1",
+        "label": "draw carefully",
+        "badge": "1",
+        "chinese": "认真地画",
+        "pinyin": "rèn zhēn de huà",
+        "meaning": "draw carefully",
+        "hint": "地 before the verb is a light de."
+      },
+      {
+        "id": "hsk3-l4-sound2",
+        "label": "draw well",
+        "badge": "2",
+        "chinese": "画得好",
+        "pinyin": "huà dé hǎo",
+        "meaning": "draw well",
+        "hint": "得 after the verb is also a light de."
+      },
+      {
+        "id": "hsk3-l4-sound3",
+        "label": "music",
+        "badge": "3",
+        "chinese": "音乐",
+        "pinyin": "yīn yuè",
+        "meaning": "music",
+        "hint": "乐 is yuè in music, not lè."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "一边 + action A + 一边 + action B",
+    "slots": [
+      {
+        "id": "first",
+        "label": "First activity",
+        "options": [
+          {
+            "zh": "听音乐",
+            "pinyin": "tīng yīn yuè",
+            "en": "listen to music"
+          },
+          {
+            "zh": "喝茶",
+            "pinyin": "hē chá",
+            "en": "drink tea"
+          }
+        ]
+      },
+      {
+        "id": "second",
+        "label": "Alongside it",
+        "options": [
+          {
+            "zh": "画画",
+            "pinyin": "huà huà",
+            "en": "draw"
+          },
+          {
+            "zh": "聊天",
+            "pinyin": "liáo tiān",
+            "en": "chat"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我一边{first}一边{second}。",
+    "pinyinTemplate": "wǒ yì biān {first} yì biān {second}.",
+    "enTemplate": "I {first} while I {second}.",
+    "noteTitle": "Try every combination",
+    "noteBody": "Both actions happen during the same stretch of time. Try a combination you could actually enjoy at home."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A quiet afternoon",
+      "setting": "Two friends share a table for their hobbies.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你周末有什么爱好？",
+          "pinyin": "nǐ zhōu mò yǒu shén me ài hào？",
+          "english": "What hobbies do you enjoy at weekends?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我喜欢画画，也对音乐感兴趣。",
+          "pinyin": "wǒ xǐ huan huà huà， yě duì yīn yuè gǎn xìng qù。",
+          "english": "I like drawing and am interested in music too.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "那你可以一边听音乐一边画画。",
+          "pinyin": "nà nǐ kě yǐ yì biān tīng yīn yuè yì biān huà huà。",
+          "english": "Then you could listen to music while drawing."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好啊。这里又安静又舒服。",
+          "pinyin": "hǎo a。 zhè lǐ yòu ān jìng yòu shū fú。",
+          "english": "Good idea. It is both quiet and comfortable here.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Noticing progress",
+      "setting": "A friend looks at your latest picture.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "这张画是你自己画的吗？",
+          "pinyin": "zhè zhāng huà shì nǐ zì jǐ huà de ma？",
+          "english": "Did you draw this picture yourself?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "是。我每天都认真地练习。",
+          "pinyin": "shì。 wǒ měi tiān dōu rèn zhēn de liàn xí。",
+          "english": "Yes. I practise carefully every day.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "你画得越来越好了！",
+          "pinyin": "nǐ huà dé yuè lái yuè hǎo le！",
+          "english": "Your drawing is getting better and better!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢。我的朋友教我画画，我们也常常一起聊天。",
+          "pinyin": "xiè xiè。 wǒ de péng yǒu jiào wǒ huà huà， wǒ men yě cháng cháng yì qǐ liáo tiān。",
+          "english": "Thank you. My friend teaches me to draw, and we often chat together too.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你周末有什么爱好？",
+      "pinyin": "nǐ zhōu mò yǒu shén me ài hào？",
+      "english": "What hobbies do you enjoy at weekends?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我喜欢画画，也对音乐感兴趣。",
+      "pinyin": "wǒ xǐ huan huà huà， yě duì yīn yuè gǎn xìng qù。",
+      "english": "I like drawing and am interested in music too.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "那你可以一边听音乐一边画画。",
+      "pinyin": "nà nǐ kě yǐ yì biān tīng yīn yuè yì biān huà huà。",
+      "english": "Then you could listen to music while drawing."
+    },
+    {
+      "speaker": "You",
+      "chinese": "好啊。这里又安静又舒服。",
+      "pinyin": "hǎo a。 zhè lǐ yòu ān jìng yòu shū fú。",
+      "english": "Good idea. It is both quiet and comfortable here.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l4-b1",
+      "prompt": "Build: “She is both clever and conscientious.”",
+      "english": "She is both clever and conscientious.",
+      "tokens": [
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "又聪明",
+          "pinyin": "yòu cōng ming"
+        },
+        {
+          "zh": "又",
+          "pinyin": "yòu"
+        },
+        {
+          "zh": "认真。",
+          "pinyin": "rèn zhēn。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "又 introduces each of the two qualities."
+    },
+    {
+      "id": "hsk3-l4-b2",
+      "prompt": "Build: “I listen to music while drawing.”",
+      "english": "I listen to music while drawing.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "一边听音乐",
+          "pinyin": "yì biān tīng yīn yuè"
+        },
+        {
+          "zh": "一边",
+          "pinyin": "yì biān"
+        },
+        {
+          "zh": "画画。",
+          "pinyin": "huà huà。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "一边…一边… connects the two simultaneous activities."
+    },
+    {
+      "id": "hsk3-l4-b3",
+      "prompt": "Build: “She speaks with a smile.”",
+      "english": "She speaks with a smile.",
+      "tokens": [
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "笑着",
+          "pinyin": "xiào zhe"
+        },
+        {
+          "zh": "跟我",
+          "pinyin": "gēn wǒ"
+        },
+        {
+          "zh": "说话。",
+          "pinyin": "shuō huà。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "笑着 gives the state accompanying the act of speaking."
+    },
+    {
+      "id": "hsk3-l4-b4",
+      "prompt": "Build: “She draws carefully.”",
+      "english": "She draws carefully.",
+      "tokens": [
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "认真地",
+          "pinyin": "rèn zhēn de"
+        },
+        {
+          "zh": "画画。",
+          "pinyin": "huà huà。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The manner description plus 地 precedes the action."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Two qualities",
+      "prompt": "Describe both qualities of the game.",
+      "sentenceBefore": "这个游戏又简单",
+      "sentenceAfter": "好玩。",
+      "options": [
+        {
+          "text": "又",
+          "explanation": "The second 又 introduces the second quality."
+        },
+        {
+          "text": "再",
+          "explanation": "再 introduces a later repetition, not the second quality."
+        },
+        {
+          "text": "先",
+          "explanation": "先 would mark a first action in a sequence."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l4-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Manner",
+      "prompt": "Connect “carefully” to the following action.",
+      "sentenceBefore": "她认真",
+      "sentenceAfter": "画画。",
+      "options": [
+        {
+          "text": "得",
+          "explanation": "得 belongs after a verb for a degree description."
+        },
+        {
+          "text": "地",
+          "explanation": "地 links the manner description to the following action."
+        },
+        {
+          "text": "了",
+          "explanation": "了 does not link manner to an action."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l4-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Together in time",
+      "prompt": "Which activities happen together?",
+      "audioText": "她一边喝茶一边聊天。",
+      "options": [
+        {
+          "text": "喝茶和聊天",
+          "explanation": "Both activities are connected by 一边…一边…."
+        },
+        {
+          "text": "喝茶和画画",
+          "explanation": "Drawing is not mentioned in the recording."
+        },
+        {
+          "text": "听音乐和聊天",
+          "explanation": "Music is not mentioned in the recording."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l4-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Change over time",
+      "prompt": "What is improving?",
+      "audioText": "他每天都练习，汉语水平越来越高了。",
+      "options": [
+        {
+          "text": "汉语水平",
+          "explanation": "The recording says his Chinese level is rising."
+        },
+        {
+          "text": "天气",
+          "explanation": "Weather is not the changing subject here."
+        },
+        {
+          "text": "音乐",
+          "explanation": "Music is not mentioned in the recording."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l4-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Share an interest",
+      "prompt": "Say you are interested in music.",
+      "speakerLine": "你对什么感兴趣？",
+      "options": [
+        {
+          "text": "我对音乐很感兴趣。",
+          "explanation": "对 names what you are interested in."
+        },
+        {
+          "text": "音乐在冰箱里。",
+          "explanation": "This gives an implausible location instead of an interest."
+        },
+        {
+          "text": "我们三点一刻见面。",
+          "explanation": "A meeting time does not answer the question."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l4-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Encourage progress",
+      "prompt": "Your friend practises drawing every day. Encourage them.",
+      "speakerLine": "我每天都认真地练习画画。",
+      "options": [
+        {
+          "text": "你画得越来越好了。",
+          "explanation": "This recognizes a gradual improvement in drawing."
+        },
+        {
+          "text": "你一张地图也没带。",
+          "explanation": "A missing map is unrelated to drawing practice."
+        },
+        {
+          "text": "客人在门口等你。",
+          "explanation": "A waiting guest does not recognize the progress."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l4-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l4-q1",
+      "prompt": "Choose the natural way to describe two qualities.",
+      "options": [
+        {
+          "text": "她又聪明又认真。",
+          "explanation": "又…又… joins two qualities of the same person."
+        },
+        {
+          "text": "她又聪明再认真。",
+          "explanation": "再 marks a later action, not a second simultaneous quality."
+        },
+        {
+          "text": "她聪明又又认真。",
+          "explanation": "Place one 又 before each quality."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l4-q2",
+      "prompt": "Which sentence describes two simultaneous activities?",
+      "options": [
+        {
+          "text": "我先听音乐，再画画。",
+          "explanation": "先…再… describes actions in sequence."
+        },
+        {
+          "text": "我一边听音乐一边画画。",
+          "explanation": "一边…一边… presents activities happening together."
+        },
+        {
+          "text": "我听完音乐才画画。",
+          "explanation": "才 makes drawing happen after listening is finished."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l4-q3",
+      "prompt": "What does 笑着 add in 她笑着跟我说话？",
+      "options": [
+        {
+          "text": "She is smiling as she speaks.",
+          "explanation": "笑着 is the accompanying state."
+        },
+        {
+          "text": "She smiled and only then spoke.",
+          "explanation": "着 does not mark a later step in a sequence."
+        },
+        {
+          "text": "She cannot speak.",
+          "explanation": "No inability or negation appears in the sentence."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l4-q4",
+      "prompt": "Choose the natural expression for a gradual rise in skill.",
+      "options": [
+        {
+          "text": "汉语水平越来越高了。",
+          "explanation": "越来越 presents a gradual upward trend."
+        },
+        {
+          "text": "汉语水平越来越很高了。",
+          "explanation": "Do not add 很 inside this 越来越 pattern."
+        },
+        {
+          "text": "汉语水平高越来。",
+          "explanation": "The fixed sequence is 越来越 before the description."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l4-q5",
+      "prompt": "Choose the correct position for the manner marker 地.",
+      "options": [
+        {
+          "text": "她地认真画画。",
+          "explanation": "地 follows the manner description, not the subject."
+        },
+        {
+          "text": "她认真地画画。",
+          "explanation": "认真地 precedes the action it describes."
+        },
+        {
+          "text": "她画画地认真。",
+          "explanation": "A following degree description would use 得, not 地."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l4-q6",
+      "prompt": "What does 对 name in 我对音乐感兴趣？",
+      "options": [
+        {
+          "text": "The focus of my interest",
+          "explanation": "对 introduces what interests the speaker."
+        },
+        {
+          "text": "The order of two actions",
+          "explanation": "A sequence would use words such as 先 and 再."
+        },
+        {
+          "text": "The place where I live",
+          "explanation": "There is no location claim in this sentence."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "meaning": "again",
+      "focus": "2-stroke classic component",
+      "strokeNote": "Horizontal-sweep first, then a steady right-falling stroke.",
+      "paths": [
+        "M46 52 L144 52 Q112 124 38 166",
+        "M58 76 Q104 126 166 166"
+      ]
+    },
+    {
+      "hanzi": "边",
+      "pinyin": "biān",
+      "meaning": "side, edge (一边)",
+      "focus": "力 first, then walking radical 辶",
+      "strokeNote": "Write 力 inside first, then wrap 辶 around the left and bottom.",
+      "paths": [
+        "M76 62 L152 62 Q144 128 124 140 L106 128",
+        "M112 34 Q102 98 68 138",
+        "M36 44 L48 58",
+        "M28 96 L48 96 L44 134",
+        "M24 144 Q64 136 102 154 L168 156"
+      ]
+    },
+    {
+      "hanzi": "工",
+      "pinyin": "gōng",
+      "meaning": "work",
+      "focus": "Top bar, upright, baseline.",
+      "strokeNote": "The middle vertical meets both horizontal strokes.",
+      "paths": [
+        "M45 45 L155 45",
+        "M100 45 L100 160",
+        "M25 160 L175 160"
+      ]
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "meaning": "new",
+      "focus": "亲 beside 斤.",
+      "strokeNote": "Complete the left component before the four strokes on the right.",
+      "paths": [
+        "M60 20 L70 35",
+        "M25 50 L105 50",
+        "M40 65 L50 85",
+        "M90 65 L80 85",
+        "M25 100 L105 100",
+        "M25 130 L105 130",
+        "M65 110 L65 185",
+        "M45 145 L25 175",
+        "M85 145 L105 165",
+        "M175 35 L130 55",
+        "M130 55 Q130 130 110 180",
+        "M130 95 L185 95",
+        "M160 95 L160 185"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我对音乐很感兴趣。",
+      "pinyin": "wǒ duì yīn yuè hěn gǎn xìng qù。",
+      "english": "I am very interested in music.",
+      "context": "Find a shared interest."
+    },
+    {
+      "chinese": "你画得越来越好了。",
+      "pinyin": "nǐ huà dé yuè lái yuè hǎo le。",
+      "english": "Your drawing is getting better and better.",
+      "context": "Encourage someone’s progress."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l4-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l4-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 25 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l4-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l4-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l4-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l4-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l4-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l4-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l4-challenge",
+      "kind": "challenge",
+      "title": "Lesson 4 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

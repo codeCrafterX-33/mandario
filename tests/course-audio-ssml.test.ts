@@ -20,11 +20,14 @@ test("isolated tone overrides do not force third tones inside sentences or tone-
   assert.ok(buildAzureSsml(voice, "< & >").includes("&lt; &amp; &gt;"));
 });
 
-test('HSK 2 isolated experience and length words keep their intended readings', () => {
+test('HSK isolated words keep their intended readings without overriding whole sentences', () => {
   assert.ok(buildAzureSsml(voice, '过').includes('ph="guo 5"'));
   assert.ok(buildAzureSsml(voice, '长').includes('ph="chang 2"'));
   assert.ok(buildAzureSsml(voice, '着').includes('ph="zhe 5"'));
   assert.ok(buildAzureSsml(voice, '只').includes('ph="zhi 3"'));
-  for (const text of ['我去过北京。', '这件衣服比那件长。'])
+  assert.ok(buildAzureSsml(voice, '地').includes('ph="de 5"'));
+  assert.ok(buildAzureSsml(voice, '教').includes('ph="jiao 1"'));
+  assert.ok(buildAzureSsml(voice, '啊').includes('ph="a 5"'));
+  for (const text of ['我去过北京。', '这件衣服比那件长。', '她认真地画画。', '他教我画画。', '地图在包里。'])
     assert.ok(!buildAzureSsml(voice, text).includes('<phoneme'));
 });

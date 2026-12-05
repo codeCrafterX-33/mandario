@@ -1,6 +1,7 @@
 import elementaryAudioManifest from "@/content/course/elementary-1/audio-manifest.json";
 import hsk1AudioManifest from "@/content/course/hsk-1/audio-manifest.json";
 import hsk2AudioManifest from "@/content/course/hsk-2/audio-manifest.json";
+import hsk3AudioManifest from "@/content/course/hsk-3/audio-manifest.json";
 import type { CourseTrackId } from "./chinese-course";
 
 export type CourseVoiceRole = "female" | "male";
@@ -18,7 +19,9 @@ export function resolveCourseAudioUrl(
   if (!clean) return null;
   const roleKey = `${role}:${clean}`;
   const manifests =
-    trackId === "hsk-2"
+    trackId === "hsk-3"
+      ? [hsk3AudioManifest as Record<string, string>, hsk2Manifest, hsk1Manifest, elementaryManifest]
+      : trackId === "hsk-2"
       ? [hsk2Manifest, hsk1Manifest, elementaryManifest]
       : trackId === "hsk-1"
       ? [hsk1Manifest, elementaryManifest]

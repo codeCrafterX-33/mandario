@@ -1,0 +1,1144 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-a-table-that-welcomes",
+  "number": 3,
+  "unitNumber": 1,
+  "title": "A table that welcomes",
+  "chinese": "请进来喝点儿水",
+  "pinyin": "qǐng jìn lái hē diǎn ér shuǐ",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": true,
+  "subtitle": "Welcome a friend, offer a choice, and describe what is waiting on the table.",
+  "goals": [
+    "Distinguish a spoken choice question with 还是 from possibilities with 或者.",
+    "Describe an existing scene with location + verb + 着.",
+    "Use 会 to predict a likely situation."
+  ],
+  "words": [
+    {
+      "hanzi": "客人",
+      "pinyin": "kè rén",
+      "meaning": "guest; customer",
+      "hint": "A person being welcomed or served.",
+      "pos": "",
+      "example": {
+        "zh": "今天有客人来我家。",
+        "pinyin": "jīn tiān yǒu kè rén lái wǒ jiā。",
+        "en": "Guests are coming to my home today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "饮料",
+      "pinyin": "yǐn liào",
+      "meaning": "drink; beverage",
+      "hint": "A general word for drinks.",
+      "pos": "",
+      "example": {
+        "zh": "你想喝什么饮料？",
+        "pinyin": "nǐ xiǎng hē shén me yǐn liào？",
+        "en": "What drink would you like?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "面包",
+      "pinyin": "miàn bāo",
+      "meaning": "bread",
+      "hint": "Use 一块 for a piece of bread.",
+      "pos": "",
+      "example": {
+        "zh": "桌上有两块面包。",
+        "pinyin": "zhuō shàng yǒu liǎng kuài miàn bāo。",
+        "en": "There are two pieces of bread on the table."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "盘子",
+      "pinyin": "pán zi",
+      "meaning": "plate",
+      "hint": "A flat dish for serving food.",
+      "pos": "",
+      "example": {
+        "zh": "面包在盘子里。",
+        "pinyin": "miàn bāo zài pán zi lǐ。",
+        "en": "The bread is on the plate."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "meaning": "bowl",
+      "hint": "Can also count a bowlful of food.",
+      "pos": "",
+      "example": {
+        "zh": "我给你拿一个碗。",
+        "pinyin": "wǒ gěi nǐ ná yí gè wǎn。",
+        "en": "I will get you a bowl."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "筷子",
+      "pinyin": "kuài zi",
+      "meaning": "chopsticks",
+      "hint": "A pair is 一双筷子.",
+      "pos": "",
+      "example": {
+        "zh": "桌上放着两双筷子。",
+        "pinyin": "zhuō shàng fàng zhe liǎng shuāng kuài zi。",
+        "en": "Two pairs of chopsticks are set on the table."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "瓶子",
+      "pinyin": "píng zi",
+      "meaning": "bottle",
+      "hint": "Compare a bottle with 瓶, its measure word.",
+      "pos": "",
+      "example": {
+        "zh": "这个瓶子里是水。",
+        "pinyin": "zhè ge píng zi lǐ shì shuǐ。",
+        "en": "This bottle contains water."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "冰箱",
+      "pinyin": "bīng xiāng",
+      "meaning": "fridge; refrigerator",
+      "hint": "A place for keeping food cool.",
+      "pos": "",
+      "example": {
+        "zh": "饮料在冰箱里。",
+        "pinyin": "yǐn liào zài bīng xiāng lǐ。",
+        "en": "The drinks are in the fridge."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "渴",
+      "pinyin": "kě",
+      "meaning": "thirsty",
+      "hint": "A feeling that you need a drink.",
+      "pos": "",
+      "example": {
+        "zh": "我有点儿渴，想喝水。",
+        "pinyin": "wǒ yǒu diǎn er kě， xiǎng hē shuǐ。",
+        "en": "I am a little thirsty and would like some water."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "饿",
+      "pinyin": "è",
+      "meaning": "hungry",
+      "hint": "A feeling that you need food.",
+      "pos": "",
+      "example": {
+        "zh": "你饿不饿？",
+        "pinyin": "nǐ è bu è？",
+        "en": "Are you hungry?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "meaning": "full after eating",
+      "hint": "Use 吃饱 for the result of eating enough.",
+      "pos": "",
+      "example": {
+        "zh": "谢谢，我已经吃饱了。",
+        "pinyin": "xiè xiè， wǒ yǐ jīng chī bǎo le。",
+        "en": "Thank you. I have already eaten enough."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "meaning": "sweet",
+      "hint": "Use to describe a sweet taste.",
+      "pos": "",
+      "example": {
+        "zh": "这个面包有点儿甜。",
+        "pinyin": "zhè ge miàn bāo yǒu diǎn er tián。",
+        "en": "This bread is a little sweet."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "新鲜",
+      "pinyin": "xīn xiān",
+      "meaning": "fresh",
+      "hint": "Describe food that is fresh.",
+      "pos": "",
+      "example": {
+        "zh": "今天的水果很新鲜。",
+        "pinyin": "jīn tiān de shuǐ guǒ hěn xīn xiān。",
+        "en": "Today’s fruit is fresh."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "干净",
+      "pinyin": "gān jìng",
+      "meaning": "clean",
+      "hint": "净 is a full fourth tone.",
+      "pos": "",
+      "example": {
+        "zh": "这个碗很干净。",
+        "pinyin": "zhè ge wǎn hěn gān jìng。",
+        "en": "This bowl is clean."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "热情",
+      "pinyin": "rè qíng",
+      "meaning": "warm; welcoming; enthusiastic",
+      "hint": "Describe a welcoming attitude.",
+      "pos": "",
+      "example": {
+        "zh": "我的朋友很热情。",
+        "pinyin": "wǒ de péng yǒu hěn rè qíng。",
+        "en": "My friend is very welcoming."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "hái shi",
+      "meaning": "or in a choice question",
+      "hint": "Ask a listener to choose between options.",
+      "pos": "",
+      "example": {
+        "zh": "你喝水还是喝茶？",
+        "pinyin": "nǐ hē shuǐ hái shì hē chá？",
+        "en": "Will you have water or tea?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "或者",
+      "pinyin": "huò zhě",
+      "meaning": "or; alternatively",
+      "hint": "Name possible options in a statement.",
+      "pos": "",
+      "example": {
+        "zh": "我们可以喝水或者喝茶。",
+        "pinyin": "wǒ men kě yǐ hē shuǐ huò zhě hē chá。",
+        "en": "We can have water or tea."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "一共",
+      "pinyin": "yí gòng",
+      "meaning": "altogether; in total",
+      "hint": "Put before a total amount.",
+      "pos": "",
+      "example": {
+        "zh": "一共有三个客人。",
+        "pinyin": "yí gòng yǒu sān gè kè rén。",
+        "en": "There are three guests altogether."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāng biàn",
+      "meaning": "convenient",
+      "hint": "Describe something easy to arrange or use.",
+      "pos": "",
+      "example": {
+        "zh": "在这里吃饭很方便。",
+        "pinyin": "zài zhè lǐ chī fàn hěn fāng biàn。",
+        "en": "It is convenient to eat here."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "meaning": "stand; station",
+      "hint": "Here it describes someone’s position.",
+      "pos": "",
+      "example": {
+        "zh": "门口站着一个人。",
+        "pinyin": "mén kǒu zhàn zhe yí gè rén。",
+        "en": "Someone is standing at the entrance."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "meaning": "pair",
+      "hint": "Count paired items such as chopsticks.",
+      "pos": "",
+      "example": {
+        "zh": "我拿了两双筷子。",
+        "pinyin": "wǒ ná le liǎng shuāng kuài zi。",
+        "en": "I brought two pairs of chopsticks."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "meaning": "measure word for flat objects",
+      "hint": "Use for tables, maps, and sheets.",
+      "pos": "",
+      "example": {
+        "zh": "房间里有一张桌子。",
+        "pinyin": "fáng jiān lǐ yǒu yì zhāng zhuō zi。",
+        "en": "There is a table in the room."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "meaning": "take; hold; fetch",
+      "hint": "Use when you pick up or fetch an object.",
+      "example": {
+        "zh": "我给你拿一个碗。",
+        "pinyin": "wǒ gěi nǐ ná yí gè wǎn。",
+        "en": "I will get you a bowl."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494813/mandario/course-images/hsk-3/hosting-09559c1db1dd.webp",
+        "alt": "A host welcoming a friend to a table with bread, drinks, bowls and chopsticks."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l3-g1",
+      "title": "Offer a choice: 还是 or 或者",
+      "formula": "question: A 还是 B？ / statement: A 或者 B",
+      "summary": "Use 还是 in a direct choice question asking the listener to select an option. Use 或者 to list alternatives without asking that direct choice question.",
+      "examples": [
+        {
+          "zh": "你喝水还是喝茶？",
+          "pinyin": "nǐ hē shuǐ hái shì hē chá？",
+          "en": "Will you have water or tea?"
+        },
+        {
+          "zh": "我们可以喝水或者喝茶。",
+          "pinyin": "wǒ men kě yǐ hē shuǐ huò zhě hē chá。",
+          "en": "We can have water or tea."
+        }
+      ],
+      "watchOut": "Do not add 吗 to the ordinary A 还是 B choice question."
+    },
+    {
+      "id": "hsk3-l3-g2",
+      "title": "A scene that is already there: location + verb + 着",
+      "formula": "location + verb + 着 + number / measure + noun",
+      "summary": "Start with a place, then describe the person or object present there. 着 presents a continuing state; it does not say someone is putting the item there right now.",
+      "examples": [
+        {
+          "zh": "桌上放着两个碗。",
+          "pinyin": "zhuō shàng fàng zhe liǎng gè wǎn。",
+          "en": "Two bowls are set on the table."
+        },
+        {
+          "zh": "门口站着一个客人。",
+          "pinyin": "mén kǒu zhàn zhe yí gè kè rén。",
+          "en": "A guest is standing at the entrance."
+        }
+      ],
+      "watchOut": "Compare 桌上有两个碗, which states existence without describing the position or state."
+    },
+    {
+      "id": "hsk3-l3-g3",
+      "title": "Predict a likely situation: 会",
+      "formula": "subject + 会 + verb / adjective",
+      "summary": "会 can express a prediction based on the situation. Here it does not mean a skill you have learned. Context tells the listener whether the meaning is ability or likelihood.",
+      "examples": [
+        {
+          "zh": "客人会喜欢这个面包的。",
+          "pinyin": "kè rén huì xǐ huan zhè ge miàn bāo de。",
+          "en": "The guests will like this bread."
+        },
+        {
+          "zh": "明天下雨，在家吃饭会更方便。",
+          "pinyin": "míng tiān xià yǔ， zài jiā chī fàn huì gèng fāng biàn。",
+          "en": "It will rain tomorrow; eating at home will be more convenient."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l3-g4",
+      "title": "Count the whole group: 一共",
+      "formula": "subject / location + 一共 + amount",
+      "summary": "一共 frames an amount as the total. It can come before 有 for a total count or before a price and other amounts.",
+      "examples": [
+        {
+          "zh": "我们一共有三个客人。",
+          "pinyin": "wǒ men yí gòng yǒu sān gè kè rén。",
+          "en": "We have three guests altogether."
+        },
+        {
+          "zh": "这些面包一共二十元。",
+          "pinyin": "zhè xiē miàn bāo yí gòng èr shí yuán。",
+          "en": "This bread costs twenty yuan altogether."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Hear a question and an alternative",
+    "tipBody": "喝水还是喝茶？喝水或者喝茶。",
+    "tipAudioText": "喝水还是喝茶？喝水或者喝茶。",
+    "items": [
+      {
+        "id": "hsk3-l3-sound1",
+        "label": "water or tea?",
+        "badge": "1",
+        "chinese": "喝水还是喝茶",
+        "pinyin": "hē shuǐ hái shì hē chá",
+        "meaning": "water or tea?",
+        "hint": "Raise your voice slightly for the choice, then finish the question."
+      },
+      {
+        "id": "hsk3-l3-sound2",
+        "label": "water or tea as possibilities",
+        "badge": "2",
+        "chinese": "喝水或者喝茶",
+        "pinyin": "hē shuǐ huò zhě hē chá",
+        "meaning": "water or tea as possibilities",
+        "hint": "Present two possibilities without asking the listener to choose."
+      },
+      {
+        "id": "hsk3-l3-sound3",
+        "label": "set on the table",
+        "badge": "3",
+        "chinese": "桌上放着",
+        "pinyin": "zhuō shàng fàng zhe",
+        "meaning": "set on the table",
+        "hint": "Keep the state particle 着 light."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "Location + 放着 + quantity + object",
+    "slots": [
+      {
+        "id": "place",
+        "label": "Where?",
+        "options": [
+          {
+            "zh": "桌上",
+            "pinyin": "zhuō shàng",
+            "en": "on the table"
+          },
+          {
+            "zh": "冰箱里",
+            "pinyin": "bīng xiāng lǐ",
+            "en": "in the fridge"
+          }
+        ]
+      },
+      {
+        "id": "item",
+        "label": "What is there?",
+        "options": [
+          {
+            "zh": "两个碗",
+            "pinyin": "liǎng gè wǎn",
+            "en": "two bowls"
+          },
+          {
+            "zh": "三瓶水",
+            "pinyin": "sān píng shuǐ",
+            "en": "three bottles of water"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "{place}放着{item}。",
+    "pinyinTemplate": "{place} fàng zhe {item}.",
+    "enTemplate": "There are {item} {place}.",
+    "noteTitle": "Try every combination",
+    "noteBody": "Begin with the location. 放着 describes what is already sitting there, not an action of putting it down now."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Something to drink",
+      "setting": "A host welcomes a friend after a walk.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "请进来吧！你渴不渴？",
+          "pinyin": "qǐng jìn lái ba！ nǐ kě bu kě？",
+          "english": "Come in! Are you thirsty?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "有点儿渴。你这儿有什么饮料？",
+          "pinyin": "yǒu diǎn er kě。 nǐ zhè ér yǒu shén me yǐn liào？",
+          "english": "A little. What drinks do you have?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "有水和茶。你喝水还是喝茶？",
+          "pinyin": "yǒu shuǐ hé chá。 nǐ hē shuǐ hái shì hē chá？",
+          "english": "Water and tea. Will you have water or tea?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我喝水，谢谢你。",
+          "pinyin": "wǒ hē shuǐ， xiè xiè nǐ。",
+          "english": "I will have water. Thank you.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Ready for guests",
+      "setting": "Two friends check the table before dinner.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "桌上放着几个碗？",
+          "pinyin": "zhuō shàng fàng zhe jǐ gè wǎn？",
+          "english": "How many bowls are set on the table?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "四个。盘子里还有面包。",
+          "pinyin": "sì gè。 pán zi lǐ hái yǒu miàn bāo。",
+          "english": "Four. There is bread on the plate too.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "今天一共有三个客人，这些够吗？",
+          "pinyin": "jīn tiān yí gòng yǒu sān gè kè rén， zhè xiē gòu ma？",
+          "english": "We have three guests altogether today. Is this enough?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "够了。饮料在冰箱里，客人会喜欢的。",
+          "pinyin": "gòu le。 yǐn liào zài bīng xiāng lǐ， kè rén huì xǐ huan de。",
+          "english": "Yes. The drinks are in the fridge. The guests will like them.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "请进来吧！你渴不渴？",
+      "pinyin": "qǐng jìn lái ba！ nǐ kě bu kě？",
+      "english": "Come in! Are you thirsty?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "有点儿渴。你这儿有什么饮料？",
+      "pinyin": "yǒu diǎn er kě。 nǐ zhè ér yǒu shén me yǐn liào？",
+      "english": "A little. What drinks do you have?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "有水和茶。你喝水还是喝茶？",
+      "pinyin": "yǒu shuǐ hé chá。 nǐ hē shuǐ hái shì hē chá？",
+      "english": "Water and tea. Will you have water or tea?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我喝水，谢谢你。",
+      "pinyin": "wǒ hē shuǐ， xiè xiè nǐ。",
+      "english": "I will have water. Thank you.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l3-b1",
+      "prompt": "Build: “Will you have water or tea?”",
+      "english": "Will you have water or tea?",
+      "tokens": [
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "喝水",
+          "pinyin": "hē shuǐ"
+        },
+        {
+          "zh": "还是",
+          "pinyin": "hái shì"
+        },
+        {
+          "zh": "喝茶？",
+          "pinyin": "hē chá？"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "还是 links the alternatives in a direct choice question."
+    },
+    {
+      "id": "hsk3-l3-b2",
+      "prompt": "Build: “We can have bread or fruit.”",
+      "english": "We can have bread or fruit.",
+      "tokens": [
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "可以吃",
+          "pinyin": "kě yǐ chī"
+        },
+        {
+          "zh": "面包",
+          "pinyin": "miàn bāo"
+        },
+        {
+          "zh": "或者水果。",
+          "pinyin": "huò zhě shuǐ guǒ。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "或者 lists possible foods in a statement."
+    },
+    {
+      "id": "hsk3-l3-b3",
+      "prompt": "Build: “Two bowls are set on the table.”",
+      "english": "Two bowls are set on the table.",
+      "tokens": [
+        {
+          "zh": "桌上",
+          "pinyin": "zhuō shàng"
+        },
+        {
+          "zh": "放着",
+          "pinyin": "fàng zhe"
+        },
+        {
+          "zh": "两个",
+          "pinyin": "liǎng gè"
+        },
+        {
+          "zh": "碗。",
+          "pinyin": "wǎn。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Location comes first, then the continuing state and a new object."
+    },
+    {
+      "id": "hsk3-l3-b4",
+      "prompt": "Build: “There are three guests altogether.”",
+      "english": "There are three guests altogether.",
+      "tokens": [
+        {
+          "zh": "一共",
+          "pinyin": "yí gòng"
+        },
+        {
+          "zh": "有",
+          "pinyin": "yǒu"
+        },
+        {
+          "zh": "三个",
+          "pinyin": "sān gè"
+        },
+        {
+          "zh": "客人。",
+          "pinyin": "kè rén。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "一共 marks the number as a total."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Offer a choice",
+      "prompt": "Ask which drink your friend would like.",
+      "sentenceBefore": "你喝水",
+      "sentenceAfter": "喝茶？",
+      "options": [
+        {
+          "text": "或者",
+          "explanation": "或者 lists possible alternatives in a statement."
+        },
+        {
+          "text": "还是",
+          "explanation": "还是 asks the listener to choose between the drinks."
+        },
+        {
+          "text": "然后",
+          "explanation": "然后 would describe a sequence rather than a choice."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l3-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Describe a scene",
+      "prompt": "The bowls are already sitting there.",
+      "sentenceBefore": "桌上放",
+      "sentenceAfter": "两个碗。",
+      "options": [
+        {
+          "text": "着",
+          "explanation": "着 describes the continuing state of the bowls."
+        },
+        {
+          "text": "得",
+          "explanation": "得 introduces a degree or manner complement."
+        },
+        {
+          "text": "吗",
+          "explanation": "吗 belongs at the end of a yes/no question."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l3-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Where is the drink?",
+      "prompt": "Where is the water?",
+      "audioText": "面包在桌上，水在冰箱里。",
+      "options": [
+        {
+          "text": "桌上",
+          "explanation": "That is where the bread is, not the water."
+        },
+        {
+          "text": "门口",
+          "explanation": "The entrance is not mentioned."
+        },
+        {
+          "text": "冰箱里",
+          "explanation": "The recording places the water in the fridge."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l3-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Count the guests",
+      "prompt": "How many guests are there altogether?",
+      "audioText": "今天一共有三个客人。",
+      "options": [
+        {
+          "text": "三个",
+          "explanation": "The total is three guests."
+        },
+        {
+          "text": "两个",
+          "explanation": "The recording does not say two."
+        },
+        {
+          "text": "四个",
+          "explanation": "The recording does not say four."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l3-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Choose a drink",
+      "prompt": "Choose tea politely.",
+      "speakerLine": "你喝水还是喝茶？",
+      "options": [
+        {
+          "text": "我喝茶，谢谢。",
+          "explanation": "This selects one of the offered drinks politely."
+        },
+        {
+          "text": "有三个客人。",
+          "explanation": "A guest count does not choose a drink."
+        },
+        {
+          "text": "桌上放着碗。",
+          "explanation": "A table description does not answer the choice."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l3-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "A likely reaction",
+      "prompt": "Predict that the guests will enjoy the fresh bread.",
+      "speakerLine": "今天的面包很新鲜。",
+      "options": [
+        {
+          "text": "他们会喜欢的。",
+          "explanation": "会 predicts the guests’ likely reaction."
+        },
+        {
+          "text": "我一张地图也没带。",
+          "explanation": "A missing map is unrelated to the bread."
+        },
+        {
+          "text": "你上楼去吧。",
+          "explanation": "A direction does not express their likely reaction."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l3-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l3-q1",
+      "prompt": "Ask your friend to choose between bread and fruit.",
+      "options": [
+        {
+          "text": "你吃面包还是吃水果？",
+          "explanation": "还是 is the direct choice-question connector."
+        },
+        {
+          "text": "你吃面包或者吃水果？",
+          "explanation": "或者 usually lists possibilities rather than asking this direct choice."
+        },
+        {
+          "text": "你吃面包还是吃水果吗？",
+          "explanation": "The usual choice question does not add 吗."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l3-q2",
+      "prompt": "Which sentence lists alternatives without asking for a choice?",
+      "options": [
+        {
+          "text": "我们可以喝水或者喝茶。",
+          "explanation": "或者 lists two possible drinks in a statement."
+        },
+        {
+          "text": "你喝水还是喝茶？",
+          "explanation": "This directly asks a choice question."
+        },
+        {
+          "text": "你喝不喝水？",
+          "explanation": "This is a yes/no question about water."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l3-q3",
+      "prompt": "Which sentence describes bowls already set on the table?",
+      "options": [
+        {
+          "text": "桌上放着两个碗。",
+          "explanation": "着 presents the existing state of the bowls."
+        },
+        {
+          "text": "我正在放碗。",
+          "explanation": "This describes the action of putting bowls down."
+        },
+        {
+          "text": "我想买两个碗。",
+          "explanation": "This expresses an intention to buy bowls."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l3-q4",
+      "prompt": "What does 会 express in 客人会喜欢这个面包的？",
+      "options": [
+        {
+          "text": "A prediction",
+          "explanation": "The speaker expects the guests to like the bread."
+        },
+        {
+          "text": "A learned skill",
+          "explanation": "Liking bread is not a learned ability here."
+        },
+        {
+          "text": "A completed action",
+          "explanation": "会 does not mark a completed action."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l3-q5",
+      "prompt": "Choose the total count.",
+      "options": [
+        {
+          "text": "一共有三个客人。",
+          "explanation": "一共 frames three as the total guest count."
+        },
+        {
+          "text": "三个客人每个。",
+          "explanation": "This word order does not state a total."
+        },
+        {
+          "text": "客人一共个三。",
+          "explanation": "The number must precede its measure word."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l3-q6",
+      "prompt": "Your friend says they are thirsty. Choose a helpful reply.",
+      "options": [
+        {
+          "text": "我给你拿点儿水。",
+          "explanation": "Offering water responds to thirst."
+        },
+        {
+          "text": "我给你拿一张地图。",
+          "explanation": "A map does not meet the immediate need for a drink."
+        },
+        {
+          "text": "你已经吃饱了。",
+          "explanation": "Being full after food does not answer thirst."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "meaning": "mouth",
+      "focus": "Three-stroke box: left vertical, top-right turn, close bottom",
+      "strokeNote": "Always close the bottom horizontal stroke last.",
+      "paths": [
+        "M48 52 L48 152",
+        "M48 52 L152 52 L152 152",
+        "M48 148 L152 148"
+      ]
+    },
+    {
+      "hanzi": "中",
+      "pinyin": "zhōng",
+      "meaning": "middle, center",
+      "focus": "Box + center vertical axis",
+      "strokeNote": "Write the outer 口 box first, then slice straight down the center.",
+      "paths": [
+        "M46 66 L54 126",
+        "M46 66 L154 66 L146 126",
+        "M54 126 L146 126",
+        "M100 26 L100 174"
+      ]
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaning": "water",
+      "focus": "Central hook before the side strokes.",
+      "strokeNote": "Begin with the central vertical hook; write the bent left stroke and the two right strokes.",
+      "paths": [
+        "M100 25 L100 175 L80 155",
+        "M25 80 L70 80 Q60 130 20 155",
+        "M170 55 L115 105",
+        "M110 85 Q140 140 180 165"
+      ]
+    },
+    {
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "meaning": "cup, glass",
+      "focus": "Wood radical (木) + 不",
+      "strokeNote": "Left 木 (slender), then 不 on the right.",
+      "paths": [
+        "M26 72 L82 72",
+        "M56 30 L56 172",
+        "M56 76 Q42 118 24 146",
+        "M58 92 L78 116",
+        "M94 56 L172 56",
+        "M134 56 Q116 104 86 138",
+        "M128 84 L128 172",
+        "M136 96 L170 132"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "你喝水还是喝茶？",
+      "pinyin": "nǐ hē shuǐ hái shì hē chá？",
+      "english": "Will you have water or tea?",
+      "context": "Offer a guest a clear choice."
+    },
+    {
+      "chinese": "请进来坐吧。",
+      "pinyin": "qǐng jìn lái zuò ba。",
+      "english": "Please come in and sit down.",
+      "context": "Welcome a friend warmly."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l3-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l3-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 23 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l3-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l3-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l3-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l3-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l3-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l3-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l3-challenge",
+      "kind": "challenge",
+      "title": "Lesson 3 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

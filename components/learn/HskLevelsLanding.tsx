@@ -42,7 +42,7 @@ function makeVolumeBook(
   };
 }
 
-export function HskLevelsLanding({ hsk1Track, hsk2Track }: { hsk1Track: CourseTrack; hsk2Track: CourseTrack }) {
+export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track }: { hsk1Track: CourseTrack; hsk2Track: CourseTrack; hsk3Track: CourseTrack }) {
   const hsk1Total = hsk1Track.units.reduce(
     (sum, unit) => sum + unit.lessons.length,
     0,
@@ -89,7 +89,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track }: { hsk1Track: CourseTr
       [
         "600 cumulative HSK 3 words & intermediate grammar",
         "把 / 被 sentences and directional complements",
-        "Queued in the HSK 1–6 expansion",
+        "Eight lessons ready, with listening, writing, and guided conversations",
       ],
     ),
     makeVolumeBook(
@@ -156,12 +156,13 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track }: { hsk1Track: CourseTr
       isSoon: false,
     },
     "hsk-vol-3": {
-      ctaLabel: "COMING SOON",
-      badgeText: "COMING SOON",
+      href: "/learn?track=hsk-3",
+      ctaLabel: "OPEN HSK 3 BOOKSHELF →",
+      badgeText: `${hsk3Track.lessons.length}/12 LIVE`,
       spineTag: "HSK3",
-      captionMeta: "LEVEL 3 · 600 WORDS · QUEUED",
+      captionMeta: `LEVEL 3 · 600-WORD PATHWAY · ${hsk3Track.lessons.length} LESSONS LIVE`,
       previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: true,
+      isSoon: false,
     },
     "hsk-vol-4": {
       ctaLabel: "COMING SOON",
@@ -217,7 +218,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track }: { hsk1Track: CourseTr
         volumeMeta={volumeMeta}
         topBadge="MANDARIO HSK SERIES"
         brandZh="实用汉语 · HSK 1–6"
-        liveBadge={`HSK 1 · ${hsk1Ready}/${hsk1Total} LIVE | HSK 2 · ${hsk2Track.lessons.length}/12 LIVE`}
+        liveBadge={`HSK 1 · ${hsk1Ready}/${hsk1Total} LIVE | HSK 2 · ${hsk2Track.lessons.length}/12 LIVE | HSK 3 · ${hsk3Track.lessons.length}/12 LIVE`}
       />
 
       <div className="lib-dark-footer">

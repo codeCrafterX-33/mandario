@@ -1,0 +1,669 @@
+{
+  "referenceRoot": "/Users/codecrafterx/Desktop/HSK RESOURCES",
+  "sources": [
+    {
+      "path": "HSK 词汇 6本/HSK3 词汇.pdf",
+      "use": "Vocabulary headwords and scope only; not source examples. Text extraction has a broken CJK font map, so do not treat extracted text as authored Chinese."
+    },
+    {
+      "path": "Student books and workbooks/学生用书/课本 9本/HSK标准教程3.pdf",
+      "pdfPages": "12, 14, 16, 18",
+      "use": "Contents vocabulary and grammar columns only; regrouped into twelve independent Mandario lessons."
+    }
+  ],
+  "crossCheck": "https://www.hanzistroke.com/course/hsk-2-0-level-3",
+  "normalization": "The cross-check has 300 numbered entries but repeats 花 for noun/verb senses and combines 黄河 in the headword preview. Normalize to one 花 headword and separate 黄 / 河, for 300 distinct planned headwords. Paired connectors use the … punctuation. Supplemental words do not increase official coverage.",
+  "originality": "All examples, dialogues, explanations, exercises and images are independently authored. The complete plan is not a claim of complete taught coverage.",
+  "vocabulary": [
+    "阿姨",
+    "啊",
+    "矮",
+    "爱好",
+    "安静",
+    "把",
+    "搬",
+    "班",
+    "半",
+    "办法",
+    "办公室",
+    "帮忙",
+    "包",
+    "饱",
+    "北方",
+    "被",
+    "鼻子",
+    "笔记本",
+    "比较",
+    "比赛",
+    "必须",
+    "变化",
+    "别人",
+    "冰箱",
+    "不但…而且…",
+    "菜单",
+    "参加",
+    "草",
+    "层",
+    "差",
+    "尝",
+    "超市",
+    "衬衫",
+    "成绩",
+    "城市",
+    "迟到",
+    "除了",
+    "船",
+    "春",
+    "词典",
+    "聪明",
+    "打扫",
+    "打算",
+    "带",
+    "担心",
+    "蛋糕",
+    "当然",
+    "地",
+    "灯",
+    "地方",
+    "地铁",
+    "地图",
+    "电梯",
+    "电子邮件",
+    "东",
+    "冬",
+    "动物",
+    "短",
+    "段",
+    "锻炼",
+    "多么",
+    "饿",
+    "耳朵",
+    "发",
+    "发烧",
+    "发现",
+    "方便",
+    "放",
+    "放心",
+    "分",
+    "附近",
+    "复习",
+    "干净",
+    "感冒",
+    "感兴趣",
+    "刚才",
+    "个子",
+    "跟",
+    "根据",
+    "更",
+    "公斤",
+    "公园",
+    "故事",
+    "刮风",
+    "关",
+    "关系",
+    "关心",
+    "关于",
+    "国家",
+    "过",
+    "过去",
+    "还是",
+    "害怕",
+    "黑板",
+    "后来",
+    "护照",
+    "花",
+    "画",
+    "坏",
+    "欢迎",
+    "还",
+    "环境",
+    "换",
+    "回答",
+    "会议",
+    "或者",
+    "几乎",
+    "机会",
+    "极",
+    "记得",
+    "季节",
+    "检查",
+    "简单",
+    "健康",
+    "见面",
+    "讲",
+    "教",
+    "脚",
+    "角",
+    "接",
+    "街道",
+    "结婚",
+    "节目",
+    "节日",
+    "结束",
+    "解决",
+    "借",
+    "经常",
+    "经过",
+    "经理",
+    "久",
+    "旧",
+    "句子",
+    "决定",
+    "渴",
+    "可爱",
+    "刻",
+    "客人",
+    "空调",
+    "口",
+    "哭",
+    "裤子",
+    "筷子",
+    "蓝",
+    "老",
+    "离开",
+    "礼物",
+    "历史",
+    "脸",
+    "练习",
+    "辆",
+    "聊天",
+    "了解",
+    "邻居",
+    "留学",
+    "楼",
+    "绿",
+    "马",
+    "马上",
+    "满意",
+    "帽子",
+    "米",
+    "面包",
+    "明白",
+    "拿",
+    "奶奶",
+    "难",
+    "南",
+    "难过",
+    "年级",
+    "年轻",
+    "鸟",
+    "努力",
+    "爬山",
+    "盘子",
+    "胖",
+    "啤酒",
+    "皮鞋",
+    "瓶子",
+    "骑",
+    "奇怪",
+    "其实",
+    "其他",
+    "起飞",
+    "起来",
+    "清楚",
+    "请假",
+    "秋",
+    "裙子",
+    "然后",
+    "热情",
+    "认为",
+    "认真",
+    "容易",
+    "如果",
+    "伞",
+    "上网",
+    "生气",
+    "声音",
+    "试",
+    "世界",
+    "瘦",
+    "舒服",
+    "叔叔",
+    "树",
+    "数学",
+    "刷牙",
+    "双",
+    "水平",
+    "司机",
+    "太阳",
+    "特别",
+    "疼",
+    "提高",
+    "体育",
+    "甜",
+    "条",
+    "同事",
+    "同意",
+    "头发",
+    "突然",
+    "图书馆",
+    "腿",
+    "完成",
+    "碗",
+    "万",
+    "忘记",
+    "位",
+    "为",
+    "为了",
+    "文化",
+    "西",
+    "习惯",
+    "洗手间",
+    "洗澡",
+    "夏",
+    "先",
+    "香蕉",
+    "相信",
+    "像",
+    "向",
+    "小心",
+    "校长",
+    "新闻",
+    "新鲜",
+    "信用卡",
+    "行李箱",
+    "熊猫",
+    "需要",
+    "选择",
+    "越",
+    "要求",
+    "爷爷",
+    "一般",
+    "一边",
+    "一定",
+    "一共",
+    "一会儿",
+    "一样",
+    "一直",
+    "以前",
+    "音乐",
+    "银行",
+    "饮料",
+    "应该",
+    "影响",
+    "用",
+    "游戏",
+    "有名",
+    "又",
+    "遇到",
+    "元",
+    "愿意",
+    "月亮",
+    "站",
+    "张",
+    "长",
+    "着急",
+    "照顾",
+    "照片",
+    "照相机",
+    "只",
+    "只有…才…",
+    "中间",
+    "中文",
+    "终于",
+    "种",
+    "重要",
+    "周末",
+    "主要",
+    "注意",
+    "自己",
+    "自行车",
+    "总是",
+    "嘴",
+    "最后",
+    "最近",
+    "作业",
+    "黄",
+    "河"
+  ],
+  "grammar": [
+    {
+      "topic": "Ready for use: verb + 好",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "Not even one: 一…也没 / 不…",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "Then, in that case: 那",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "Before setting off: action + 以前",
+      "lessons": [
+        1
+      ]
+    },
+    {
+      "topic": "Direction from your viewpoint: 来 / 去",
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "topic": "A clear route: 先…再…然后…",
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "topic": "A quarter past: 点 + 一刻 / 三刻",
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "topic": "A rhetorical question: 能不…吗？",
+      "lessons": [
+        2
+      ]
+    },
+    {
+      "topic": "Offer a choice: 还是 or 或者",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "topic": "A scene that is already there: location + verb + 着",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "topic": "Predict a likely situation: 会",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "topic": "Count the whole group: 一共",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "topic": "Two qualities: 又…又…",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "An accompanying state: verb + 着 + verb",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "Two actions together: 一边…一边…",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "Change over time: 越来越…",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "How an action is done: 地",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "topic": "把 + verb + other element",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "topic": "把 + verb + 在 / 到 / 给",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "topic": "把 + result / directional complement",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "topic": "先…再 / 又…然后… review",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "topic": "complex state complements",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "topic": "disyllabic verb reduplication",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "topic": "只要…就…",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "topic": "不但…而且…",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "topic": "关于 prepositional phrases",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "topic": "被 passive sentences",
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "topic": "让 / 叫 causative vs passive",
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "topic": "只有…才…",
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "topic": "除了…以外 cumulative / exclusive",
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "topic": "generalized question pronouns review",
+      "lessons": [
+        11
+      ]
+    },
+    {
+      "topic": "duration and continuing state review",
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "topic": "duration with object repetition",
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "topic": "半 / 刻 / 差 clock-time forms",
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "topic": "result / direction / potential review",
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "topic": "把 / 被 contextual review",
+      "lessons": [
+        12
+      ]
+    },
+    {
+      "topic": "A new situation: sentence-final 了",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "The more… the more…: 越…越…",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "How long an activity lasts: duration complements",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "Again: 又 or 再",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "How much more: 比 + adjective + degree",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "topic": "Is the result possible? Verb + 得 / 不 + result",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "A recent event: 刚 vs 刚才",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "Where is it? Noun + 呢？",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "Bring it out: compound directional complements",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "Beyond movement: 出来 / 起来 / 下去",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "A condition and a necessary condition: 如果 / 只有",
+      "lessons": [
+        6
+      ]
+    },
+    {
+      "topic": "Similar in a particular way: 像…一样",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "The same degree: 跟…一样",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "A less favourable comparison: 不如 / 没有",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "A rough count: adjacent numbers",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "About that amount: quantity + 左右",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "topic": "Whoever chooses: 谁…谁就…",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "topic": "Anything in a set: 什么…都…",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "topic": "A free choice: 想…就…",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "topic": "Strong emphasis: adjective + 极了",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "topic": "A vivid description: adjective repetition",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "topic": "From an earlier time to later: 以前…后来…",
+      "lessons": [
+        8
+      ]
+    }
+  ]
+}

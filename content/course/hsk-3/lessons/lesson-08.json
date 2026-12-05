@@ -1,0 +1,1283 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-share-a-neighborhood-story",
+  "number": 8,
+  "unitNumber": 2,
+  "title": "People who make a place",
+  "chinese": "听邻居讲故事",
+  "pinyin": "tīng lín jū jiǎng gù shi",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": true,
+  "subtitle": "Get to know the people around you, tell a small story, and make room for different choices.",
+  "goals": [
+    "Use familiar question words to express anyone, anything, or a free choice.",
+    "Emphasize a description with 极了.",
+    "Recognize adjective repetition and connect parts of a story."
+  ],
+  "words": [
+    {
+      "hanzi": "邻居",
+      "pinyin": "lín jū",
+      "meaning": "neighbour",
+      "hint": "Someone who lives near you.",
+      "pos": "",
+      "example": {
+        "zh": "我的邻居很热情。",
+        "pinyin": "wǒ de lín jū hěn rè qíng。",
+        "en": "My neighbour is very welcoming."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "阿姨",
+      "pinyin": "ā yí",
+      "meaning": "aunt; auntie",
+      "hint": "Can name a relative or a familiar older woman.",
+      "pos": "",
+      "example": {
+        "zh": "阿姨正在给孩子讲故事。",
+        "pinyin": "ā yí zhèng zài gěi hái zi jiǎng gù shi。",
+        "en": "Auntie is telling the children a story."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "叔叔",
+      "pinyin": "shū shu",
+      "meaning": "uncle",
+      "hint": "Can name a relative or a familiar older man.",
+      "pos": "",
+      "example": {
+        "zh": "叔叔住在我们家附近。",
+        "pinyin": "shū shu zhù zài wǒ men jiā fù jìn。",
+        "en": "Uncle lives near our home."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "爷爷",
+      "pinyin": "yé ye",
+      "meaning": "paternal grandfather; grandpa",
+      "hint": "The second syllable is light.",
+      "pos": "",
+      "example": {
+        "zh": "我爷爷喜欢跟邻居聊天。",
+        "pinyin": "wǒ yé ye xǐ huan gēn lín jū liáo tiān。",
+        "en": "My grandpa likes chatting with the neighbours."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "奶奶",
+      "pinyin": "nǎi nai",
+      "meaning": "paternal grandmother; grandma",
+      "hint": "The second syllable is light.",
+      "pos": "",
+      "example": {
+        "zh": "奶奶每天早上都去走路。",
+        "pinyin": "nǎi nai měi tiān zǎo shàng dōu qù zǒu lù。",
+        "en": "Grandma goes for a walk every morning."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "年轻",
+      "pinyin": "nián qīng",
+      "meaning": "young",
+      "hint": "Can describe a person’s age or appearance.",
+      "pos": "",
+      "example": {
+        "zh": "这位老师很年轻。",
+        "pinyin": "zhè wèi lǎo shī hěn nián qīng。",
+        "en": "This teacher is young."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "meaning": "old; elderly",
+      "hint": "Here it describes age rather than a used object.",
+      "pos": "",
+      "example": {
+        "zh": "爷爷老了，但是还喜欢学习。",
+        "pinyin": "yé ye lǎo le， dàn shì hái xǐ huan xué xí。",
+        "en": "Grandpa is older now, but still enjoys learning."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "结婚",
+      "pinyin": "jié hūn",
+      "meaning": "get married; be married",
+      "hint": "Use 跟 or 和 to introduce the other person.",
+      "pos": "",
+      "example": {
+        "zh": "我哥哥去年结婚了。",
+        "pinyin": "wǒ gē ge qù nián jié hūn le。",
+        "en": "My older brother got married last year."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "关系",
+      "pinyin": "guān xi",
+      "meaning": "relationship; connection",
+      "hint": "系 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "我跟邻居的关系很好。",
+        "pinyin": "wǒ gēn lín jū de guān xi hěn hǎo。",
+        "en": "I have a good relationship with my neighbour."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "关心",
+      "pinyin": "guān xīn",
+      "meaning": "care about; be concerned for",
+      "hint": "Use for showing concern about a person or issue.",
+      "pos": "",
+      "example": {
+        "zh": "朋友们都很关心他。",
+        "pinyin": "péng yǒu men dōu hěn guān xīn tā。",
+        "en": "His friends all care about him."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "bié ren",
+      "meaning": "other people; someone else",
+      "hint": "Refers to people other than the current person.",
+      "pos": "",
+      "example": {
+        "zh": "我想先听听别人的办法。",
+        "pinyin": "wǒ xiǎng xiān tīng tīng bié ren de bàn fǎ。",
+        "en": "I would like to hear other people’s ideas first."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "可爱",
+      "pinyin": "kě ài",
+      "meaning": "lovely; cute",
+      "hint": "Describe something endearing.",
+      "pos": "",
+      "example": {
+        "zh": "这只小猫可爱极了。",
+        "pinyin": "zhè zhī xiǎo māo kě ài jí le。",
+        "en": "This little cat is extremely cute."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "害怕",
+      "pinyin": "hài pà",
+      "meaning": "be afraid",
+      "hint": "Can stand alone or take what frightens you.",
+      "pos": "",
+      "example": {
+        "zh": "孩子一个人在家，有点儿害怕。",
+        "pinyin": "hái zi yí gè rén zài jiā， yǒu diǎn er hài pà。",
+        "en": "The child is a little afraid at home alone."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēng qì",
+      "meaning": "be angry",
+      "hint": "Use 别生气 to ask someone not to be upset.",
+      "pos": "",
+      "example": {
+        "zh": "别生气，我们慢慢说。",
+        "pinyin": "bié shēng qì， wǒ men màn màn shuō。",
+        "en": "Do not be upset; let us talk calmly."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "难过",
+      "pinyin": "nán guò",
+      "meaning": "sad; feel upset",
+      "hint": "Describes an unhappy feeling.",
+      "pos": "",
+      "example": {
+        "zh": "朋友要离开，我有点儿难过。",
+        "pinyin": "péng yǒu yào lí kāi， wǒ yǒu diǎn er nán guò。",
+        "en": "My friend is leaving, and I feel a little sad."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "meaning": "cry",
+      "hint": "Contrast with 笑, smile or laugh.",
+      "pos": "",
+      "example": {
+        "zh": "孩子哭了，妈妈在照顾他。",
+        "pinyin": "hái zi kū le， mā ma zài zhào gù tā。",
+        "en": "The child is crying, and his mother is looking after him."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501720/mandario/course-images/hsk-3/neighbors-eec574485545.webp",
+        "alt": "Two neighbours chatting warmly over tea in a quiet shared courtyard."
+      }
+    },
+    {
+      "hanzi": "故事",
+      "pinyin": "gù shi",
+      "meaning": "story",
+      "hint": "事 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "你愿意听一个故事吗？",
+        "pinyin": "nǐ yuàn yì tīng yí gè gù shi ma？",
+        "en": "Would you like to hear a story?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "后来",
+      "pinyin": "hòu lái",
+      "meaning": "later; afterwards",
+      "hint": "Use to move on within a past story.",
+      "pos": "",
+      "example": {
+        "zh": "后来，我们成了朋友。",
+        "pinyin": "hòu lái， wǒ men chéng le péng yǒu。",
+        "en": "Later, we became friends."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐ qián",
+      "meaning": "before; formerly",
+      "hint": "Set an earlier period in a story.",
+      "pos": "",
+      "example": {
+        "zh": "以前，我不认识这里的邻居。",
+        "pinyin": "yǐ qián， wǒ bú rèn shi zhè lǐ de lín jū。",
+        "en": "Before, I did not know the neighbours here."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guò qù",
+      "meaning": "the past; go over",
+      "hint": "In this example it names an earlier time.",
+      "pos": "",
+      "example": {
+        "zh": "过去，我住在学校附近。",
+        "pinyin": "guò qù， wǒ zhù zài xué xiào fù jìn。",
+        "en": "In the past, I lived near the school."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēng huó",
+      "meaning": "life; live",
+      "hint": "Can name everyday life or the act of living.",
+      "pos": "",
+      "example": {
+        "zh": "我喜欢这里的生活。",
+        "pinyin": "wǒ xǐ huan zhè lǐ de shēng huó。",
+        "en": "I like life here."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "热情",
+      "pinyin": "rè qíng",
+      "meaning": "warm; welcoming",
+      "hint": "Use for an open, friendly attitude.",
+      "pos": "",
+      "example": {
+        "zh": "邻居们对我很热情。",
+        "pinyin": "lín jū men duì wǒ hěn rè qíng。",
+        "en": "The neighbours are very welcoming to me."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "几乎",
+      "pinyin": "jī hū",
+      "meaning": "almost; nearly",
+      "hint": "Often describes something that is very close to complete.",
+      "pos": "",
+      "example": {
+        "zh": "我们几乎每天都见面。",
+        "pinyin": "wǒ men jī hū měi tiān dōu jiàn miàn。",
+        "en": "We see each other almost every day."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "一般",
+      "pinyin": "yì bān",
+      "meaning": "usually; ordinary",
+      "hint": "Here it describes what normally happens.",
+      "pos": "",
+      "example": {
+        "zh": "我一般八点去上班。",
+        "pinyin": "wǒ yì bān bā diǎn qù shàng bān。",
+        "en": "I usually leave for work at eight."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "meaning": "a conversational particle",
+      "hint": "A light particle that can warm a response.",
+      "pos": "",
+      "example": {
+        "zh": "好啊，我们一起去吧。",
+        "pinyin": "hǎo a， wǒ men yì qǐ qù ba。",
+        "en": "Sure, let us go together."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "遇到",
+      "pinyin": "yù dào",
+      "meaning": "meet; encounter",
+      "hint": "Often an unplanned encounter.",
+      "pos": "",
+      "example": {
+        "zh": "我今天在路上遇到邻居了。",
+        "pinyin": "wǒ jīn tiān zài lù shang yù dào lín jū le。",
+        "en": "I ran into my neighbour on the way today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "愿意",
+      "pinyin": "yuàn yì",
+      "meaning": "be willing; would like",
+      "hint": "Often responds to an invitation or offer.",
+      "pos": "",
+      "example": {
+        "zh": "谁愿意来，谁就来。",
+        "pinyin": "shéi yuàn yì lái， shéi jiù lái。",
+        "en": "Whoever would like to come can come."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "极",
+      "pinyin": "jí",
+      "meaning": "extremely; utmost",
+      "hint": "After a description, 极了 gives strong emphasis.",
+      "pos": "",
+      "example": {
+        "zh": "这里安静极了。",
+        "pinyin": "zhè lǐ ān jìng jí le。",
+        "en": "It is extremely quiet here."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "当然",
+      "pinyin": "dāng rán",
+      "meaning": "of course",
+      "hint": "Use for a confident, natural confirmation.",
+      "pos": "",
+      "example": {
+        "zh": "当然可以，请坐吧。",
+        "pinyin": "dāng rán kě yǐ， qǐng zuò ba。",
+        "en": "Of course; please sit down."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "成",
+      "pinyin": "chéng",
+      "meaning": "become; succeed",
+      "hint": "Use 成了 to describe becoming something.",
+      "pos": "",
+      "example": {
+        "zh": "后来，我们成了朋友。",
+        "pinyin": "hòu lái， wǒ men chéng le péng yǒu。",
+        "en": "Later, we became friends."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    },
+    {
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "meaning": "polite measure word for people",
+      "hint": "A respectful alternative to 个 for a person.",
+      "pos": "",
+      "example": {
+        "zh": "这位是我的邻居。",
+        "pinyin": "zhè wèi shì wǒ de lín jū。",
+        "en": "This is my neighbour."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502428/mandario/course-images/hsk-3/courtyard-261f255cdacd.webp",
+        "alt": "Two neighbours sharing a story over tea in a leafy courtyard, with a small cat beside their bench."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l8-g1",
+      "title": "Whoever chooses: 谁…谁就…",
+      "formula": "谁 + condition，谁 + 就 + action",
+      "summary": "A familiar question word can refer to an unspecified person rather than ask a question. Repeating 谁 keeps the same person linked across the two parts.",
+      "examples": [
+        {
+          "zh": "谁愿意来，谁就来。",
+          "pinyin": "shéi yuàn yì lái， shéi jiù lái。",
+          "en": "Whoever would like to come can come."
+        },
+        {
+          "zh": "谁先到，谁就先坐。",
+          "pinyin": "shéi xiān dào， shéi jiù xiān zuò。",
+          "en": "Whoever arrives first can sit down first."
+        }
+      ],
+      "watchOut": "Do not read every 谁 sentence as a request for someone’s name. Context and the repeated structure matter."
+    },
+    {
+      "id": "hsk3-l8-g2",
+      "title": "Anything in a set: 什么…都…",
+      "formula": "什么 + noun + 都 + predicate",
+      "summary": "A question word with 都 can cover every member of a set rather than ask which one. Negation can express none at all, depending on its position and context.",
+      "examples": [
+        {
+          "zh": "这里什么饮料都有。",
+          "pinyin": "zhè lǐ shén me yǐn liào dōu yǒu。",
+          "en": "They have every kind of drink here."
+        },
+        {
+          "zh": "这些故事，我什么都想听。",
+          "pinyin": "zhè xiē gù shi， wǒ shén me dōu xiǎng tīng。",
+          "en": "I would like to hear all these stories."
+        }
+      ],
+      "watchOut": "Compare 你想喝什么？, which is a real question asking for a choice."
+    },
+    {
+      "id": "hsk3-l8-g3",
+      "title": "A free choice: 想…就…",
+      "formula": "想 + question-word phrase， 就 + matching action",
+      "summary": "Repeat a question word across the two parts to let someone choose freely: what to drink, where to go, or whom to invite. The second part carries out that choice.",
+      "examples": [
+        {
+          "zh": "你想喝什么，就喝什么。",
+          "pinyin": "nǐ xiǎng hē shén me， jiù hē shén me。",
+          "en": "Have whatever you would like to drink."
+        },
+        {
+          "zh": "你想去哪儿，就去哪儿。",
+          "pinyin": "nǐ xiǎng qù nǎ ér， jiù qù nǎ ér。",
+          "en": "Go wherever you would like to go."
+        }
+      ],
+      "watchOut": "These are permissions or invitations within the situation, not literal rules for every context."
+    },
+    {
+      "id": "hsk3-l8-g4",
+      "title": "Strong emphasis: adjective + 极了",
+      "formula": "description + 极了",
+      "summary": "极了 follows a description and emphasizes a very high degree. Use it instead of adding another degree word such as 很 before the same description.",
+      "examples": [
+        {
+          "zh": "这只小猫可爱极了。",
+          "pinyin": "zhè zhī xiǎo māo kě ài jí le。",
+          "en": "This little cat is extremely cute."
+        },
+        {
+          "zh": "这里安静极了。",
+          "pinyin": "zhè lǐ ān jìng jí le。",
+          "en": "It is extremely quiet here."
+        }
+      ],
+      "watchOut": "Keep 了 as part of this fixed emphasis pattern; it does not make the description past tense."
+    },
+    {
+      "id": "hsk3-l8-g5",
+      "title": "A vivid description: adjective repetition",
+      "formula": "AA + 的 + noun / AA + 地 + verb",
+      "summary": "Repeating a simple adjective can make a description vivid or convey a gentle manner. 的 links a description to a noun; 地 links it to an action.",
+      "examples": [
+        {
+          "zh": "门口有一只小小的猫。",
+          "pinyin": "mén kǒu yǒu yì zhī xiǎo xiǎo de māo。",
+          "en": "There is a tiny little cat at the entrance."
+        },
+        {
+          "zh": "我们慢慢地走，慢慢地聊。",
+          "pinyin": "wǒ men màn màn de zǒu， màn màn de liáo。",
+          "en": "We walk slowly and chat at an easy pace."
+        }
+      ],
+      "watchOut": "Use established combinations rather than repeating every adjective automatically."
+    },
+    {
+      "id": "hsk3-l8-g6",
+      "title": "From an earlier time to later: 以前…后来…",
+      "formula": "以前 + earlier situation，后来 + later event",
+      "summary": "以前 sets the earlier background of a story. 后来 moves forward to a later event within that story; it is not normally a promise about tomorrow.",
+      "examples": [
+        {
+          "zh": "以前我不认识他，后来我们成了朋友。",
+          "pinyin": "yǐ qián wǒ bú rèn shi tā， hòu lái wǒ men chéng le péng yǒu。",
+          "en": "I did not know him before; later we became friends."
+        },
+        {
+          "zh": "以前我住在学校附近，后来搬到这里了。",
+          "pinyin": "yǐ qián wǒ zhù zài xué xiào fù jìn， hòu lái bān dào zhè lǐ le。",
+          "en": "I used to live near the school; later I moved here."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "A question or an open choice?",
+    "tipBody": "你想喝什么？想喝什么就喝什么。",
+    "tipAudioText": "你想喝什么？想喝什么就喝什么。",
+    "items": [
+      {
+        "id": "hsk3-l8-sound1",
+        "label": "what would you like to drink?",
+        "badge": "1",
+        "chinese": "你想喝什么",
+        "pinyin": "nǐ xiǎng hē shén me",
+        "meaning": "what would you like to drink?",
+        "hint": "This is a real question asking for a choice."
+      },
+      {
+        "id": "hsk3-l8-sound2",
+        "label": "have whatever you like",
+        "badge": "2",
+        "chinese": "想喝什么就喝什么",
+        "pinyin": "xiǎng hē shén me jiù hē shén me",
+        "meaning": "have whatever you like",
+        "hint": "Repeated 什么 leaves the choice open."
+      },
+      {
+        "id": "hsk3-l8-sound3",
+        "label": "extremely quiet",
+        "badge": "3",
+        "chinese": "安静极了",
+        "pinyin": "ān jìng jí le",
+        "meaning": "extremely quiet",
+        "hint": "Keep 了 light after 极."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "想 + choice + 就 + repeated choice",
+    "slots": [
+      {
+        "id": "action",
+        "label": "What may your guest choose?",
+        "options": [
+          {
+            "zh": "喝什么",
+            "pinyin": "hē shén me",
+            "en": "drink whatever you like"
+          },
+          {
+            "zh": "吃什么",
+            "pinyin": "chī shén me",
+            "en": "eat whatever you like"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "你想{action}，就{action}。",
+    "pinyinTemplate": "nǐ xiǎng {action}, jiù {action}.",
+    "enTemplate": "You may {action}.",
+    "noteTitle": "Try every combination",
+    "noteBody": "The same choice is repeated in both halves. This is an invitation, not a request for a specific answer."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A welcome in the courtyard",
+      "setting": "You stop to chat with a neighbour.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你今天怎么这么高兴？",
+          "pinyin": "nǐ jīn tiān zěn me zhè me gāo xìng？",
+          "english": "Why are you so happy today?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我在路上遇到邻居了，他请我喝茶。",
+          "pinyin": "wǒ zài lù shang yù dào lín jū le， tā qǐng wǒ hē chá。",
+          "english": "I ran into my neighbour on the way, and he invited me for tea.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "他人怎么样？",
+          "pinyin": "tā rén zěn me yàng？",
+          "english": "What is he like?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "热情极了！他说想喝什么就喝什么。",
+          "pinyin": "rè qíng jí le！ tā shuō xiǎng hē shén me jiù hē shén me。",
+          "english": "Extremely welcoming! He said I could have whatever I wanted to drink.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · How a friendship began",
+      "setting": "A friend asks about the people around you.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你跟邻居认识很久了吗？",
+          "pinyin": "nǐ gēn lín jū rèn shi hěn jiǔ le ma？",
+          "english": "Have you known your neighbour for a long time?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "以前不认识，后来我们经常一起聊天。",
+          "pinyin": "yǐ qián bú rèn shi， hòu lái wǒ men jīng cháng yì qǐ liáo tiān。",
+          "english": "We did not know each other before; later we often chatted together.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "那你们现在关系很好吧？",
+          "pinyin": "nà nǐ men xiàn zài guān xi hěn hǎo ba？",
+          "english": "Then you must get along well now?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "对，几乎每天都见面。谁愿意来，谁就来，一起喝茶。",
+          "pinyin": "duì， jī hū měi tiān dōu jiàn miàn。 shéi yuàn yì lái， shéi jiù lái， yì qǐ hē chá。",
+          "english": "Yes. We see each other almost every day. Whoever would like to come is welcome to join us for tea.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你今天怎么这么高兴？",
+      "pinyin": "nǐ jīn tiān zěn me zhè me gāo xìng？",
+      "english": "Why are you so happy today?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我在路上遇到邻居了，他请我喝茶。",
+      "pinyin": "wǒ zài lù shang yù dào lín jū le， tā qǐng wǒ hē chá。",
+      "english": "I ran into my neighbour on the way, and he invited me for tea.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "他人怎么样？",
+      "pinyin": "tā rén zěn me yàng？",
+      "english": "What is he like?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "热情极了！他说想喝什么就喝什么。",
+      "pinyin": "rè qíng jí le！ tā shuō xiǎng hē shén me jiù hē shén me。",
+      "english": "Extremely welcoming! He said I could have whatever I wanted to drink.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l8-b1",
+      "prompt": "Build: “Whoever would like to come can come.”",
+      "english": "Whoever would like to come can come.",
+      "tokens": [
+        {
+          "zh": "谁愿意来，",
+          "pinyin": "shéi yuàn yì lái，"
+        },
+        {
+          "zh": "谁",
+          "pinyin": "shéi"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "来。",
+          "pinyin": "lái。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Repeating 谁 links the same unspecified person in both parts."
+    },
+    {
+      "id": "hsk3-l8-b2",
+      "prompt": "Build: “Have whatever you would like to drink.”",
+      "english": "Have whatever you would like to drink.",
+      "tokens": [
+        {
+          "zh": "你想",
+          "pinyin": "nǐ xiǎng"
+        },
+        {
+          "zh": "喝什么，",
+          "pinyin": "hē shén me，"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "喝什么。",
+          "pinyin": "hē shén me。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Repeating 什么 lets the guest choose freely."
+    },
+    {
+      "id": "hsk3-l8-b3",
+      "prompt": "Build: “It is extremely quiet here.”",
+      "english": "It is extremely quiet here.",
+      "tokens": [
+        {
+          "zh": "这里",
+          "pinyin": "zhè lǐ"
+        },
+        {
+          "zh": "安静",
+          "pinyin": "ān jìng"
+        },
+        {
+          "zh": "极了。",
+          "pinyin": "jí le。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "极了 follows the description it emphasizes."
+    },
+    {
+      "id": "hsk3-l8-b4",
+      "prompt": "Build: “Later, we became friends.”",
+      "english": "Later, we became friends.",
+      "tokens": [
+        {
+          "zh": "后来，",
+          "pinyin": "hòu lái，"
+        },
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "成了",
+          "pinyin": "chéng le"
+        },
+        {
+          "zh": "朋友。",
+          "pinyin": "péng yǒu。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "后来 advances the story to a later event."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Whoever would like to join",
+      "prompt": "Complete an open invitation.",
+      "sentenceBefore": "谁愿意来，谁",
+      "sentenceAfter": "来。",
+      "options": [
+        {
+          "text": "以前",
+          "explanation": "以前 names an earlier time rather than linking this condition."
+        },
+        {
+          "text": "左右",
+          "explanation": "左右 approximates a quantity, not this invitation."
+        },
+        {
+          "text": "就",
+          "explanation": "就 links the choice with the action that follows."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l8-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Emphasis",
+      "prompt": "Say the little cat is extremely cute.",
+      "sentenceBefore": "这只小猫可爱",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "极了",
+          "explanation": "极了 follows the description to emphasize it."
+        },
+        {
+          "text": "刚才",
+          "explanation": "刚才 names a recent time rather than a degree."
+        },
+        {
+          "text": "很",
+          "explanation": "很 normally comes before the adjective."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l8-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "How they met",
+      "prompt": "How often do the neighbours meet now?",
+      "audioText": "以前我们不认识，后来成了朋友，现在几乎每天都见面。",
+      "options": [
+        {
+          "text": "从来不见面",
+          "explanation": "The recording describes frequent meetings, not none."
+        },
+        {
+          "text": "几乎每天",
+          "explanation": "They now meet almost every day."
+        },
+        {
+          "text": "一年一次",
+          "explanation": "The recording does not say once a year."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l8-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "An open choice",
+      "prompt": "What can the guest choose?",
+      "audioText": "这里有水和茶，你想喝什么就喝什么。",
+      "options": [
+        {
+          "text": "什么也不能喝",
+          "explanation": "The host offers drinks rather than refusing them."
+        },
+        {
+          "text": "只能喝水",
+          "explanation": "The guest is not restricted to water."
+        },
+        {
+          "text": "可以自己选择喝什么",
+          "explanation": "The repeated 什么 leaves the drink choice to the guest."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l8-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Accept warmly",
+      "prompt": "Accept the invitation to hear a story.",
+      "speakerLine": "你愿意听一个故事吗？",
+      "options": [
+        {
+          "text": "当然愿意，请讲吧。",
+          "explanation": "This warmly accepts and invites the speaker to begin."
+        },
+        {
+          "text": "我的裤子有点儿长。",
+          "explanation": "A clothing comment does not answer the invitation."
+        },
+        {
+          "text": "我在桌上找到了钥匙。",
+          "explanation": "A found key does not accept the invitation."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l8-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Tell the sequence",
+      "prompt": "Explain that you became friends later.",
+      "speakerLine": "你以前就认识这位邻居吗？",
+      "options": [
+        {
+          "text": "他比我高一点儿。",
+          "explanation": "A height comparison does not explain when you met."
+        },
+        {
+          "text": "以前不认识，后来成了朋友。",
+          "explanation": "This clearly separates the earlier situation from the later event."
+        },
+        {
+          "text": "明天后来去喝茶。",
+          "explanation": "后来 is not normally used this way for a future plan."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l8-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l8-q1",
+      "prompt": "In 谁愿意来，谁就来, what does 谁 mean?",
+      "options": [
+        {
+          "text": "Nobody may come",
+          "explanation": "There is no negative restriction in the sentence."
+        },
+        {
+          "text": "Whoever would like to come",
+          "explanation": "The repeated word refers to an unspecified person who chooses to join."
+        },
+        {
+          "text": "A request to name one person",
+          "explanation": "This structure leaves the invitation open rather than asking for a name."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l8-q2",
+      "prompt": "Which sentence leaves a drink choice open?",
+      "options": [
+        {
+          "text": "你想喝什么？",
+          "explanation": "This asks for a specific answer."
+        },
+        {
+          "text": "你只能喝水。",
+          "explanation": "This restricts the listener to water."
+        },
+        {
+          "text": "你想喝什么，就喝什么。",
+          "explanation": "The repeated 什么 lets the listener choose."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l8-q3",
+      "prompt": "Choose the natural strong emphasis.",
+      "options": [
+        {
+          "text": "这里安静极了。",
+          "explanation": "极了 follows and strongly emphasizes 安静."
+        },
+        {
+          "text": "这里极安静了很。",
+          "explanation": "The fixed degree pattern is adjective + 极了."
+        },
+        {
+          "text": "这里很安静极了。",
+          "explanation": "Do not stack 很 with 极了 around the same description."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l8-q4",
+      "prompt": "Which phrase describes a tiny little cat?",
+      "options": [
+        {
+          "text": "一只小极了猫",
+          "explanation": "极了 cannot sit here as a noun modifier."
+        },
+        {
+          "text": "一只小小的猫",
+          "explanation": "Repeated 小 vividly describes the cat, with 的 before the noun."
+        },
+        {
+          "text": "一只小地猫",
+          "explanation": "地 links manner to an action, not this noun."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l8-q5",
+      "prompt": "Which word naturally advances a past story?",
+      "options": [
+        {
+          "text": "明天",
+          "explanation": "明天 refers to tomorrow rather than a later past event."
+        },
+        {
+          "text": "左右",
+          "explanation": "左右 approximates an amount."
+        },
+        {
+          "text": "后来",
+          "explanation": "后来 introduces a later event within the story."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l8-q6",
+      "prompt": "Choose the meaning of 这里什么饮料都有。",
+      "options": [
+        {
+          "text": "Every kind of drink is available here.",
+          "explanation": "什么…都… covers the whole relevant set of drinks."
+        },
+        {
+          "text": "Which drink is available here?",
+          "explanation": "This is a statement, not a question asking which drink."
+        },
+        {
+          "text": "There are no drinks here.",
+          "explanation": "No negative word removes the drinks in this sentence."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "person",
+      "focus": "Left-falling then right-falling.",
+      "strokeNote": "Begin near the top and sweep left; start the second stroke below the first starting point and open right.",
+      "paths": [
+        "M105 25 Q95 120 28 175",
+        "M100 65 Q125 145 175 175"
+      ]
+    },
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "meaning": "woman; female",
+      "focus": "Three crossing strokes.",
+      "strokeNote": "Begin with the bent left-falling stroke, then the long left-falling stroke; finish with the horizontal.",
+      "paths": [
+        "M90 30 L55 115 L160 170",
+        "M145 45 Q130 140 35 175",
+        "M25 85 L180 85"
+      ]
+    },
+    {
+      "hanzi": "子",
+      "pinyin": "zǐ",
+      "meaning": "child",
+      "focus": "Top turn, central hook, then crossbar.",
+      "strokeNote": "The opening horizontal turns down-left; add the central hooked vertical and finish with the long bar.",
+      "paths": [
+        "M50 40 L145 40 L100 85",
+        "M100 85 L100 175 Q90 185 75 165",
+        "M25 110 L175 110"
+      ]
+    },
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "meaning": "mouth",
+      "focus": "Three-stroke box: left vertical, top-right turn, close bottom",
+      "strokeNote": "Always close the bottom horizontal stroke last.",
+      "paths": [
+        "M48 52 L48 152",
+        "M48 52 L152 52 L152 152",
+        "M48 148 L152 148"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "当然愿意，请讲吧。",
+      "pinyin": "dāng rán yuàn yì， qǐng jiǎng ba。",
+      "english": "Of course; please go ahead.",
+      "context": "Accept an invitation to hear a story."
+    },
+    {
+      "chinese": "别生气，我们慢慢说。",
+      "pinyin": "bié shēng qì， wǒ men màn màn shuō。",
+      "english": "Do not be upset; let us talk calmly.",
+      "context": "Keep a difficult conversation gentle."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l8-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l8-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 31 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l8-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l8-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l8-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l8-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l8-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l8-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l8-challenge",
+      "kind": "challenge",
+      "title": "Lesson 8 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

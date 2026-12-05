@@ -1,0 +1,1271 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-choose-something-that-fits",
+  "number": 7,
+  "unitNumber": 2,
+  "title": "Choose something that fits",
+  "chinese": "这件更合适",
+  "pinyin": "zhè jiàn gèng hé shì",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": true,
+  "subtitle": "Compare clothes, describe a good fit, and talk about approximate amounts without losing the detail.",
+  "goals": [
+    "Compare similarities with 像…一样 and 跟…一样.",
+    "Express a less favourable comparison politely.",
+    "Use adjacent numbers and 左右 for approximate amounts."
+  ],
+  "words": [
+    {
+      "hanzi": "衬衫",
+      "pinyin": "chèn shān",
+      "meaning": "shirt",
+      "hint": "Use 件 to count shirts.",
+      "pos": "",
+      "example": {
+        "zh": "这件衬衫比那件长一点儿。",
+        "pinyin": "zhè jiàn chèn shān bǐ nà jiàn cháng yì diǎn ér。",
+        "en": "This shirt is a little longer than that one."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "裤子",
+      "pinyin": "kù zi",
+      "meaning": "trousers; pants",
+      "hint": "Use 条 for a pair of trousers.",
+      "pos": "",
+      "example": {
+        "zh": "这条裤子很合适。",
+        "pinyin": "zhè tiáo kù zi hěn hé shì。",
+        "en": "These trousers fit well."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "裙子",
+      "pinyin": "qún zi",
+      "meaning": "skirt; dress",
+      "hint": "Use 条 to count a skirt or dress.",
+      "pos": "",
+      "example": {
+        "zh": "这条裙子跟那条一样长。",
+        "pinyin": "zhè tiáo qún zi gēn nà tiáo yí yàng cháng。",
+        "en": "This skirt is the same length as that one."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "帽子",
+      "pinyin": "mào zi",
+      "meaning": "hat",
+      "hint": "Use 顶 to count a hat.",
+      "pos": "",
+      "example": {
+        "zh": "我想买一顶帽子。",
+        "pinyin": "wǒ xiǎng mǎi yì dǐng mào zi。",
+        "en": "I would like to buy a hat."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "皮鞋",
+      "pinyin": "pí xié",
+      "meaning": "leather shoes",
+      "hint": "Use 双 for a pair.",
+      "pos": "",
+      "example": {
+        "zh": "这双皮鞋是黑色的。",
+        "pinyin": "zhè shuāng pí xié shì hēi sè de。",
+        "en": "This pair of leather shoes is black."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "伞",
+      "pinyin": "sǎn",
+      "meaning": "umbrella",
+      "hint": "Use 把 to count an umbrella.",
+      "pos": "",
+      "example": {
+        "zh": "下雨了，别忘了带伞。",
+        "pinyin": "xià yǔ le， bié wàng le dài sǎn。",
+        "en": "It is raining; do not forget your umbrella."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "meaning": "long",
+      "hint": "Use cháng for length; compare zhǎng in 长大.",
+      "pos": "",
+      "example": {
+        "zh": "这件衬衫有点儿长。",
+        "pinyin": "zhè jiàn chèn shān yǒu diǎn er cháng。",
+        "en": "This shirt is a little long."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "短",
+      "pinyin": "duǎn",
+      "meaning": "short in length",
+      "hint": "Contrast with 长 cháng.",
+      "pos": "",
+      "example": {
+        "zh": "那件衬衫比较短。",
+        "pinyin": "nà jiàn chèn shān bǐ jiào duǎn。",
+        "en": "That shirt is relatively short."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "meaning": "old; used",
+      "hint": "Describe an object that is not new.",
+      "pos": "",
+      "example": {
+        "zh": "这件衬衫是旧的，但是很干净。",
+        "pinyin": "zhè jiàn chèn shān shì jiù de， dàn shì hěn gān jìng。",
+        "en": "This shirt is old, but it is clean."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "meaning": "even more; more",
+      "hint": "Put before the adjective being compared.",
+      "pos": "",
+      "example": {
+        "zh": "我觉得这件更合适。",
+        "pinyin": "wǒ jué de zhè jiàn gèng hé shì。",
+        "en": "I think this one fits better."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "一样",
+      "pinyin": "yí yàng",
+      "meaning": "the same",
+      "hint": "Use 跟…一样 to compare.",
+      "pos": "",
+      "example": {
+        "zh": "这两件衬衫一样大。",
+        "pinyin": "zhè liǎng jiàn chèn shān yí yàng dà。",
+        "en": "These two shirts are the same size."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "meaning": "change; exchange",
+      "hint": "Use when replacing one choice with another.",
+      "pos": "",
+      "example": {
+        "zh": "我想换一件小一点儿的。",
+        "pinyin": "wǒ xiǎng huàn yí jiàn xiǎo yì diǎn ér de。",
+        "en": "I would like to change it for a slightly smaller one."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎn zé",
+      "meaning": "choose; choice",
+      "hint": "Use for selecting from possibilities.",
+      "pos": "",
+      "example": {
+        "zh": "你想选择哪一件？",
+        "pinyin": "nǐ xiǎng xuǎn zé nǎ yí jiàn？",
+        "en": "Which one would you like to choose?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "meaning": "try; test",
+      "hint": "试一下 is a brief, polite attempt.",
+      "pos": "",
+      "example": {
+        "zh": "我可以试一下吗？",
+        "pinyin": "wǒ kě yǐ shì yí xià ma？",
+        "en": "May I try it?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "满意",
+      "pinyin": "mǎn yì",
+      "meaning": "satisfied",
+      "hint": "Use 对 to introduce what satisfies you.",
+      "pos": "",
+      "example": {
+        "zh": "我对这件衬衫很满意。",
+        "pinyin": "wǒ duì zhè jiàn chèn shān hěn mǎn yì。",
+        "en": "I am very satisfied with this shirt."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "蓝",
+      "pinyin": "lán",
+      "meaning": "blue",
+      "hint": "蓝色 is the colour blue.",
+      "pos": "",
+      "example": {
+        "zh": "我喜欢蓝色的裤子。",
+        "pinyin": "wǒ xǐ huan lán sè de kù zi。",
+        "en": "I like blue trousers."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "绿",
+      "pinyin": "lǜ",
+      "meaning": "green",
+      "hint": "Keep the rounded ü vowel clear.",
+      "pos": "",
+      "example": {
+        "zh": "这件衬衫是绿色的。",
+        "pinyin": "zhè jiàn chèn shān shì lǜ sè de。",
+        "en": "This shirt is green."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "黄",
+      "pinyin": "huáng",
+      "meaning": "yellow",
+      "hint": "黄色 is the colour yellow.",
+      "pos": "",
+      "example": {
+        "zh": "那顶帽子是黄色的。",
+        "pinyin": "nà dǐng mào zi shì huáng sè de。",
+        "en": "That hat is yellow."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "meaning": "metre",
+      "hint": "Here 米 measures length rather than naming rice.",
+      "pos": "",
+      "example": {
+        "zh": "这张桌子一米左右长。",
+        "pinyin": "zhè zhāng zhuō zi yì mǐ zuǒ yòu cháng。",
+        "en": "This table is about a metre long."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "公斤",
+      "pinyin": "gōng jīn",
+      "meaning": "kilogram",
+      "hint": "A unit of weight.",
+      "pos": "",
+      "example": {
+        "zh": "这些苹果一共两公斤。",
+        "pinyin": "zhè xiē píng guǒ yí gòng liǎng gōng jīn。",
+        "en": "These apples weigh two kilograms altogether."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "角",
+      "pinyin": "jiǎo",
+      "meaning": "one tenth of a yuan",
+      "hint": "Ten 角 make one 元.",
+      "pos": "",
+      "example": {
+        "zh": "这个小东西一元五角。",
+        "pinyin": "zhè ge xiǎo dōng xī yì yuán wǔ jiǎo。",
+        "en": "This little item costs one yuan and five jiao."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "meaning": "yuan",
+      "hint": "The currency unit; 块 is common in speech.",
+      "pos": "",
+      "example": {
+        "zh": "这件衬衫八十元。",
+        "pinyin": "zhè jiàn chèn shān bā shí yuán。",
+        "en": "This shirt costs eighty yuan."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "meaning": "ten thousand",
+      "hint": "Chinese groups large amounts by 万.",
+      "pos": "",
+      "example": {
+        "zh": "一万是十个一千。",
+        "pinyin": "yí wàn shì shí gè yì qiān。",
+        "en": "Ten thousand is ten groups of one thousand."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "信用卡",
+      "pinyin": "xìn yòng kǎ",
+      "meaning": "credit card",
+      "hint": "Use 信用卡 for this kind of payment card.",
+      "pos": "",
+      "example": {
+        "zh": "这里可以用信用卡吗？",
+        "pinyin": "zhè lǐ kě yǐ yòng xìn yòng kǎ ma？",
+        "en": "Can I use a credit card here?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "超市",
+      "pinyin": "chāo shì",
+      "meaning": "supermarket",
+      "hint": "A place to buy everyday goods.",
+      "pos": "",
+      "example": {
+        "zh": "超市里也有雨伞。",
+        "pinyin": "chāo shì lǐ yě yǒu yǔ sǎn。",
+        "en": "There are umbrellas in the supermarket too."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "像",
+      "pinyin": "xiàng",
+      "meaning": "resemble; be like",
+      "hint": "Compare a person or object with another.",
+      "pos": "",
+      "example": {
+        "zh": "这只小猫像那只大猫一样可爱。",
+        "pinyin": "zhè zhī xiǎo māo xiàng nà zhī dà māo yí yàng kě ài。",
+        "en": "This kitten is as cute as that bigger cat."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "hé shì",
+      "meaning": "suitable; fit well",
+      "hint": "Use for a choice that suits the situation.",
+      "pos": "",
+      "example": {
+        "zh": "这条裤子很合适。",
+        "pinyin": "zhè tiáo kù zi hěn hé shì。",
+        "en": "These trousers fit well."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "左右",
+      "pinyin": "zuǒ yòu",
+      "meaning": "about; approximately; left and right",
+      "hint": "After a quantity, it means approximately.",
+      "pos": "",
+      "example": {
+        "zh": "这件衬衫八十元左右。",
+        "pinyin": "zhè jiàn chèn shān bā shí yuán zuǒ yòu。",
+        "en": "This shirt costs about eighty yuan."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "顶",
+      "pinyin": "dǐng",
+      "meaning": "measure word for hats",
+      "hint": "Use before 帽子.",
+      "pos": "",
+      "example": {
+        "zh": "这顶帽子是新的。",
+        "pinyin": "zhè dǐng mào zi shì xīn de。",
+        "en": "This hat is new."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    },
+    {
+      "hanzi": "长大",
+      "pinyin": "zhǎng dà",
+      "meaning": "grow up",
+      "hint": "长 is zhǎng when it means grow.",
+      "pos": "",
+      "example": {
+        "zh": "孩子慢慢长大了。",
+        "pinyin": "hái zi màn màn zhǎng dà le。",
+        "en": "The child has gradually grown up."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501718/mandario/course-images/hsk-3/shopping-f95bd41f4a21.webp",
+        "alt": "Two friends comparing a long jade shirt and a shorter coral shirt in a clothes shop."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l7-g1",
+      "title": "Similar in a particular way: 像…一样",
+      "formula": "A + 像 + B + 一样 + description",
+      "summary": "像…一样 highlights a resemblance. State the quality after 一样 when you want to say in what way the two are alike.",
+      "examples": [
+        {
+          "zh": "这只小猫像那只大猫一样可爱。",
+          "pinyin": "zhè zhī xiǎo māo xiàng nà zhī dà māo yí yàng kě ài。",
+          "en": "This kitten is as cute as that bigger cat."
+        },
+        {
+          "zh": "这里像家里一样舒服。",
+          "pinyin": "zhè lǐ xiàng jiā lǐ yí yàng shū fu。",
+          "en": "It is as comfortable here as at home."
+        }
+      ],
+      "watchOut": "A resemblance does not mean the two people or things are identical in every way."
+    },
+    {
+      "id": "hsk3-l7-g2",
+      "title": "The same degree: 跟…一样",
+      "formula": "A + 跟 + B + 一样 + adjective",
+      "summary": "跟…一样 compares the same quality or degree. 不一样 says that things differ without specifying which one has more of that quality.",
+      "examples": [
+        {
+          "zh": "这条裙子跟那条一样长。",
+          "pinyin": "zhè tiáo qún zi gēn nà tiáo yí yàng cháng。",
+          "en": "This skirt is the same length as that one."
+        },
+        {
+          "zh": "这两件衬衫不一样大。",
+          "pinyin": "zhè liǎng jiàn chèn shān bù yí yàng dà。",
+          "en": "These two shirts are not the same size."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l7-g3",
+      "title": "A less favourable comparison: 不如 / 没有",
+      "formula": "A + 不如 + B + adjective / A + 没有 + B + adjective",
+      "summary": "Both patterns can compare A as having less of a quality than B. 不如 can convey a judgment about which choice is preferable; 没有 focuses on the degree.",
+      "examples": [
+        {
+          "zh": "这件不如那件合适。",
+          "pinyin": "zhè jiàn bù rú nà jiàn hé shì。",
+          "en": "This one does not fit as well as that one."
+        },
+        {
+          "zh": "这件衬衫没有那件长。",
+          "pinyin": "zhè jiàn chèn shān méi yǒu nà jiàn cháng。",
+          "en": "This shirt is not as long as that one."
+        }
+      ],
+      "watchOut": "Use 不如 for a less favourable comparison; use 一样 when the quality is equal."
+    },
+    {
+      "id": "hsk3-l7-g4",
+      "title": "A rough count: adjacent numbers",
+      "formula": "two neighbouring numbers + measure word + noun",
+      "summary": "Adjacent numbers give an approximate small range: 两三件 means two or three items. Use 两 rather than 二 before an ordinary measure word here.",
+      "examples": [
+        {
+          "zh": "我想试两三件衬衫。",
+          "pinyin": "wǒ xiǎng shì liǎng sān jiàn chèn shān。",
+          "en": "I would like to try two or three shirts."
+        },
+        {
+          "zh": "我们等了五六分钟。",
+          "pinyin": "wǒ men děng le wǔ liù fēn zhōng。",
+          "en": "We waited for five or six minutes."
+        }
+      ],
+      "watchOut": "Keep the sequence natural: 两三, 三四, 五六. Do not combine an exact count with an approximate range unintentionally."
+    },
+    {
+      "id": "hsk3-l7-g5",
+      "title": "About that amount: quantity + 左右",
+      "formula": "number + measure / unit + 左右",
+      "summary": "左右 after a quantity makes the amount approximate. It can describe a price, time or measurement. It does not mean left and right in this position.",
+      "examples": [
+        {
+          "zh": "这件衬衫八十元左右。",
+          "pinyin": "zhè jiàn chèn shān bā shí yuán zuǒ yòu。",
+          "en": "This shirt costs about eighty yuan."
+        },
+        {
+          "zh": "我们要等十分钟左右。",
+          "pinyin": "wǒ men yào děng shí fēn zhōng zuǒ yòu。",
+          "en": "We need to wait about ten minutes."
+        }
+      ],
+      "watchOut": "Do not place 左右 before the quantity it approximates."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "One character, two useful readings",
+    "tipBody": "长短。长大。绿色。",
+    "tipAudioText": "长短。长大。绿色。",
+    "items": [
+      {
+        "id": "hsk3-l7-sound1",
+        "label": "length; long and short",
+        "badge": "1",
+        "chinese": "长短",
+        "pinyin": "cháng duǎn",
+        "meaning": "length; long and short",
+        "hint": "Use cháng for length."
+      },
+      {
+        "id": "hsk3-l7-sound2",
+        "label": "grow up",
+        "badge": "2",
+        "chinese": "长大",
+        "pinyin": "zhǎng dà",
+        "meaning": "grow up",
+        "hint": "Use zhǎng for growing."
+      },
+      {
+        "id": "hsk3-l7-sound3",
+        "label": "green",
+        "badge": "3",
+        "chinese": "绿色",
+        "pinyin": "lǜ sè",
+        "meaning": "green",
+        "hint": "Keep the rounded ü vowel in lǜ."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "Item A + 跟 + item B + 一样 + quality",
+    "slots": [
+      {
+        "id": "item",
+        "label": "What are you comparing?",
+        "options": [
+          {
+            "zh": "这件衬衫",
+            "pinyin": "zhè jiàn chèn shān",
+            "en": "This shirt"
+          },
+          {
+            "zh": "这条裙子",
+            "pinyin": "zhè tiáo qún zi",
+            "en": "This skirt"
+          }
+        ]
+      },
+      {
+        "id": "quality",
+        "label": "Which quality?",
+        "options": [
+          {
+            "zh": "长",
+            "pinyin": "cháng",
+            "en": "length"
+          },
+          {
+            "zh": "大",
+            "pinyin": "dà",
+            "en": "size"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "{item}跟那件衣服一样{quality}。",
+    "pinyinTemplate": "{item} gēn nà jiàn yī fu yí yàng {quality}.",
+    "enTemplate": "{item} is the same {quality} as that other garment.",
+    "noteTitle": "Try every combination",
+    "noteBody": "Focus on one quality at a time. Matching length does not imply the same colour or style."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Two shirts, one good choice",
+      "setting": "Friends compare a longer and a shorter shirt.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "这两件衬衫，你觉得哪件合适？",
+          "pinyin": "zhè liǎng jiàn chèn shān， nǐ jué de nǎ jiàn hé shì？",
+          "english": "Which of these two shirts do you think fits well?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "绿色的比那件长一点儿，我想试一下。",
+          "pinyin": "lǜ sè de bǐ nà jiàn cháng yì diǎn ér， wǒ xiǎng shì yí xià。",
+          "english": "The green one is a little longer. I would like to try it.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "可以。这件八十元左右。",
+          "pinyin": "kě yǐ。 zhè jiàn bā shí yuán zuǒ yòu。",
+          "english": "Of course. This one is about eighty yuan."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我先试两三件，再决定买哪件。",
+          "pinyin": "wǒ xiān shì liǎng sān jiàn， zài jué dìng mǎi nǎ jiàn。",
+          "english": "I will try two or three first, then decide which to buy.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · A comfortable fit",
+      "setting": "You ask to exchange a shirt for a better size.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "这件你满意吗？",
+          "pinyin": "zhè jiàn nǐ mǎn yì ma？",
+          "english": "Are you satisfied with this one?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "有点儿大。我想换一件小一点儿的。",
+          "pinyin": "yǒu diǎn er dà。 wǒ xiǎng huàn yí jiàn xiǎo yì diǎn ér de。",
+          "english": "It is a little big. I would like a slightly smaller one.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "试试这件吧，跟你那件一样大。",
+          "pinyin": "shì shì zhè jiàn ba， gēn nǐ nà jiàn yí yàng dà。",
+          "english": "Try this one. It is the same size as the one you have."
+        },
+        {
+          "speaker": "You",
+          "chinese": "这件更合适。我可以用信用卡吗？",
+          "pinyin": "zhè jiàn gèng hé shì。 wǒ kě yǐ yòng xìn yòng kǎ ma？",
+          "english": "This one fits better. May I use a credit card?",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "这两件衬衫，你觉得哪件合适？",
+      "pinyin": "zhè liǎng jiàn chèn shān， nǐ jué de nǎ jiàn hé shì？",
+      "english": "Which of these two shirts do you think fits well?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "绿色的比那件长一点儿，我想试一下。",
+      "pinyin": "lǜ sè de bǐ nà jiàn cháng yì diǎn ér， wǒ xiǎng shì yí xià。",
+      "english": "The green one is a little longer. I would like to try it.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "可以。这件八十元左右。",
+      "pinyin": "kě yǐ。 zhè jiàn bā shí yuán zuǒ yòu。",
+      "english": "Of course. This one is about eighty yuan."
+    },
+    {
+      "speaker": "You",
+      "chinese": "我先试两三件，再决定买哪件。",
+      "pinyin": "wǒ xiān shì liǎng sān jiàn， zài jué dìng mǎi nǎ jiàn。",
+      "english": "I will try two or three first, then decide which to buy.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l7-b1",
+      "prompt": "Build: “This skirt is the same length as that one.”",
+      "english": "This skirt is the same length as that one.",
+      "tokens": [
+        {
+          "zh": "这条裙子",
+          "pinyin": "zhè tiáo qún zi"
+        },
+        {
+          "zh": "跟那条",
+          "pinyin": "gēn nà tiáo"
+        },
+        {
+          "zh": "一样",
+          "pinyin": "yí yàng"
+        },
+        {
+          "zh": "长。",
+          "pinyin": "cháng。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Name the comparison partner before 一样 and its quality."
+    },
+    {
+      "id": "hsk3-l7-b2",
+      "prompt": "Build: “This shirt costs about eighty yuan.”",
+      "english": "This shirt costs about eighty yuan.",
+      "tokens": [
+        {
+          "zh": "这件衬衫",
+          "pinyin": "zhè jiàn chèn shān"
+        },
+        {
+          "zh": "八十元",
+          "pinyin": "bā shí yuán"
+        },
+        {
+          "zh": "左右。",
+          "pinyin": "zuǒ yòu。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "左右 follows the approximate amount."
+    },
+    {
+      "id": "hsk3-l7-b3",
+      "prompt": "Build: “I would like to try two or three shirts.”",
+      "english": "I would like to try two or three shirts.",
+      "tokens": [
+        {
+          "zh": "我想",
+          "pinyin": "wǒ xiǎng"
+        },
+        {
+          "zh": "试",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "两三件",
+          "pinyin": "liǎng sān jiàn"
+        },
+        {
+          "zh": "衬衫。",
+          "pinyin": "chèn shān。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The neighbouring numbers form an approximate range."
+    },
+    {
+      "id": "hsk3-l7-b4",
+      "prompt": "Build: “This one does not fit as well as that one.”",
+      "english": "This one does not fit as well as that one.",
+      "tokens": [
+        {
+          "zh": "这件",
+          "pinyin": "zhè jiàn"
+        },
+        {
+          "zh": "不如",
+          "pinyin": "bù rú"
+        },
+        {
+          "zh": "那件",
+          "pinyin": "nà jiàn"
+        },
+        {
+          "zh": "合适。",
+          "pinyin": "hé shì。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "不如 compares the two choices on the stated quality."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Same length",
+      "prompt": "Compare the skirts as equally long.",
+      "sentenceBefore": "这条裙子跟那条",
+      "sentenceAfter": "长。",
+      "options": [
+        {
+          "text": "比",
+          "explanation": "比 needs a different comparison structure."
+        },
+        {
+          "text": "左右",
+          "explanation": "左右 approximates a quantity, not this quality."
+        },
+        {
+          "text": "一样",
+          "explanation": "一样 makes the degree of length equal."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l7-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Approximate price",
+      "prompt": "Say the shirt costs about eighty yuan.",
+      "sentenceBefore": "这件衬衫八十元",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "左右",
+          "explanation": "左右 follows a quantity to make it approximate."
+        },
+        {
+          "text": "刚才",
+          "explanation": "刚才 names a recent time."
+        },
+        {
+          "text": "以前",
+          "explanation": "以前 refers to a time before something."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l7-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Choose the length",
+      "prompt": "Which shirt is a little longer?",
+      "audioText": "绿色的衬衫比蓝色的长一点儿。",
+      "options": [
+        {
+          "text": "蓝色的",
+          "explanation": "The blue shirt is the shorter comparison item."
+        },
+        {
+          "text": "绿色的",
+          "explanation": "The green shirt is a little longer."
+        },
+        {
+          "text": "一样长",
+          "explanation": "The recording describes a difference, not equality."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l7-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "How many to try?",
+      "prompt": "How many shirts does the speaker want to try?",
+      "audioText": "我想试两三件衬衫，再决定。",
+      "options": [
+        {
+          "text": "三十件",
+          "explanation": "The recording does not say thirty."
+        },
+        {
+          "text": "一件也不试",
+          "explanation": "The speaker does want to try some shirts."
+        },
+        {
+          "text": "两三件",
+          "explanation": "The speaker gives a range of two or three."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l7-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Find a better fit",
+      "prompt": "The shirt is too large. Ask for a smaller one.",
+      "speakerLine": "这件衬衫怎么样？",
+      "options": [
+        {
+          "text": "有点儿大，我想换一件小一点儿的。",
+          "explanation": "This explains the problem and requests a better size."
+        },
+        {
+          "text": "我想换一张地图。",
+          "explanation": "A map does not address the shirt’s size."
+        },
+        {
+          "text": "我昨天又去游泳了。",
+          "explanation": "A past swim does not compare the shirt."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l7-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Payment",
+      "prompt": "Ask whether you can pay by credit card.",
+      "speakerLine": "你决定买这件了吗？",
+      "options": [
+        {
+          "text": "我刚才找不到钥匙。",
+          "explanation": "A missing key does not ask about paying."
+        },
+        {
+          "text": "决定了，可以用信用卡吗？",
+          "explanation": "This confirms the choice and asks about payment."
+        },
+        {
+          "text": "我的耳朵不疼了。",
+          "explanation": "A health update does not ask about payment."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l7-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l7-q1",
+      "prompt": "Which sentence compares equal length?",
+      "options": [
+        {
+          "text": "这条裙子不如那条长。",
+          "explanation": "不如 says one is not as long."
+        },
+        {
+          "text": "这条裙子跟那条一样长。",
+          "explanation": "跟…一样… states equality in the given quality."
+        },
+        {
+          "text": "这条裙子比那条长。",
+          "explanation": "比 says that one is longer."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l7-q2",
+      "prompt": "Say “about eighty yuan.”",
+      "options": [
+        {
+          "text": "八十左右元",
+          "explanation": "Keep the amount and unit together before 左右."
+        },
+        {
+          "text": "左右八十元",
+          "explanation": "左右 follows the amount in this pattern."
+        },
+        {
+          "text": "八十元左右",
+          "explanation": "The approximate marker follows the amount and unit."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l7-q3",
+      "prompt": "What does 两三件 mean?",
+      "options": [
+        {
+          "text": "Two or three items",
+          "explanation": "Neighbouring numbers give an approximate small range."
+        },
+        {
+          "text": "Twenty-three items",
+          "explanation": "二十三, not 两三, would mean twenty-three."
+        },
+        {
+          "text": "Exactly three items",
+          "explanation": "The range is approximate, not an exact count."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l7-q4",
+      "prompt": "Which reading of 长 means “grow” in 长大?",
+      "options": [
+        {
+          "text": "chǎng",
+          "explanation": "This is not the reading used in 长大."
+        },
+        {
+          "text": "zhǎng",
+          "explanation": "长 is third tone when it means to grow."
+        },
+        {
+          "text": "cháng",
+          "explanation": "cháng describes length."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l7-q5",
+      "prompt": "Choose a natural less-favourable comparison.",
+      "options": [
+        {
+          "text": "这件不如合适那件。",
+          "explanation": "The comparison item belongs before the adjective."
+        },
+        {
+          "text": "这件一样不如长。",
+          "explanation": "This mixes equality and inequality patterns."
+        },
+        {
+          "text": "这件不如那件合适。",
+          "explanation": "不如 compares the fit of the two choices."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l7-q6",
+      "prompt": "Which sentence asks to try a garment?",
+      "options": [
+        {
+          "text": "我可以试一下吗？",
+          "explanation": "试一下 politely asks for a brief try."
+        },
+        {
+          "text": "我可以洗澡吗？",
+          "explanation": "洗澡 asks about taking a shower."
+        },
+        {
+          "text": "我可以请假吗？",
+          "explanation": "请假 asks about taking leave."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "长",
+      "pinyin": "cháng / zhǎng",
+      "meaning": "long (cháng); to grow (zhǎng)",
+      "focus": "4 sweeping strokes",
+      "strokeNote": "Top diagonal flick, wide horizontal, straight vertical with hook, then the long right sweep.",
+      "paths": [
+        "M136 32 Q104 60 66 78",
+        "M32 94 L168 94",
+        "M70 30 L70 162 L106 144",
+        "M84 94 Q122 138 168 166"
+      ]
+    },
+    {
+      "hanzi": "衣",
+      "pinyin": "yī",
+      "meaning": "clothes",
+      "focus": "Dot and horizontal before the lower strokes.",
+      "strokeNote": "Write the left falling stroke, vertical-rising stroke, short falling stroke and long right fall.",
+      "paths": [
+        "M95 20 L110 40",
+        "M30 60 L170 60",
+        "M100 60 Q75 115 25 145",
+        "M75 105 L75 180 L115 150",
+        "M165 85 L120 120",
+        "M105 90 Q130 145 180 175"
+      ]
+    },
+    {
+      "hanzi": "斤",
+      "pinyin": "jīn",
+      "meaning": "half-kilogram unit",
+      "focus": "Two left-falling strokes, a horizontal and a vertical.",
+      "strokeNote": "Sweep the upper stroke left, write the longer descending stroke, then the crossbar and right upright.",
+      "paths": [
+        "M145 30 L65 55",
+        "M65 55 Q65 125 30 175",
+        "M65 95 L170 95",
+        "M125 95 L125 180"
+      ]
+    },
+    {
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "meaning": "yuan (RMB currency)",
+      "focus": "Top 二 + bottom 儿",
+      "strokeNote": "Short top bar, wider second bar, left sweep, then right curve-hook.",
+      "paths": [
+        "M56 44 L144 44",
+        "M34 86 L166 86",
+        "M80 86 Q74 138 38 168",
+        "M114 86 L114 146 Q114 166 146 166 L164 166 L164 142"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我想换一件小一点儿的。",
+      "pinyin": "wǒ xiǎng huàn yí jiàn xiǎo yì diǎn ér de。",
+      "english": "I would like a slightly smaller one.",
+      "context": "Ask for a better fit."
+    },
+    {
+      "chinese": "这件更合适。",
+      "pinyin": "zhè jiàn gèng hé shì。",
+      "english": "This one fits better.",
+      "context": "Explain your choice."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l7-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l7-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 30 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l7-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l7-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l7-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l7-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l7-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l7-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l7-challenge",
+      "kind": "challenge",
+      "title": "Lesson 7 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

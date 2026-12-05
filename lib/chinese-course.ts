@@ -57,7 +57,17 @@ import hsk2Lesson10 from '@/content/course/hsk-2/lessons/lesson-10.json';
 import hsk2Lesson11 from '@/content/course/hsk-2/lessons/lesson-11.json';
 import hsk2Lesson12 from '@/content/course/hsk-2/lessons/lesson-12.json';
 
-export type CourseTrackId = 'elementary-1' | 'hsk-1' | 'hsk-2';
+import hsk3ManifestData from '@/content/course/hsk-3/manifest.json';
+import hsk3Lesson01 from '@/content/course/hsk-3/lessons/lesson-01.json';
+import hsk3Lesson02 from '@/content/course/hsk-3/lessons/lesson-02.json';
+import hsk3Lesson03 from '@/content/course/hsk-3/lessons/lesson-03.json';
+import hsk3Lesson04 from '@/content/course/hsk-3/lessons/lesson-04.json';
+import hsk3Lesson05 from '@/content/course/hsk-3/lessons/lesson-05.json';
+import hsk3Lesson06 from '@/content/course/hsk-3/lessons/lesson-06.json';
+import hsk3Lesson07 from '@/content/course/hsk-3/lessons/lesson-07.json';
+import hsk3Lesson08 from '@/content/course/hsk-3/lessons/lesson-08.json';
+
+export type CourseTrackId = 'elementary-1' | 'hsk-1' | 'hsk-2' | 'hsk-3';
 export type CourseColor = 'coral' | 'blue' | 'jade' | 'amber';
 
 export type LessonStepKind =
@@ -344,7 +354,22 @@ export const hsk2Lessons: ChineseLesson[] = ([hsk2Lesson01, hsk2Lesson02, hsk2Le
   .map((lesson) => ({ ...lesson, trackId: 'hsk-2' as const }))
   .sort((a, b) => a.number - b.number);
 
+export const hsk3Units = hsk3ManifestData.units as CourseUnit[];
+export const hsk3Lessons: ChineseLesson[] = ([hsk3Lesson01, hsk3Lesson02, hsk3Lesson03, hsk3Lesson04, hsk3Lesson05, hsk3Lesson06, hsk3Lesson07, hsk3Lesson08] as ChineseLesson[])
+  .map((lesson) => ({ ...lesson, trackId: 'hsk-3' as const }))
+  .sort((a, b) => a.number - b.number);
+
 export const courseTracks: Record<CourseTrackId, CourseTrack> = {
+  'hsk-3': {
+    id: 'hsk-3', badge: 'MANDARIO HSK 3', title: 'Mandario HSK 3',
+    chineseTitle: '实用汉语 · HSK 3 级',
+    subtitle: 'Connect ideas and handle everyday life with confidence',
+    syllabusEyebrow: '12-LESSON HSK 3 SYLLABUS',
+    syllabusHeading: 'Table of Contents · Three Units',
+    noteTitle: 'Build on everything you know.',
+    noteBody: 'Explore eight original lessons on plans, places, friendships, health, everyday problems, and thoughtful choices. Lessons 9–12 are coming soon. The full pathway builds toward 600 cumulative HSK words.',
+    units: hsk3Units, lessons: hsk3Lessons,
+  },
   'hsk-2': {
     id: 'hsk-2', badge: 'MANDARIO HSK 2', title: 'Mandario HSK 2',
     chineseTitle: '实用汉语 · HSK 2 级',
@@ -389,16 +414,18 @@ export const courseTrackList: CourseTrack[] = [
   courseTracks['elementary-1'],
   courseTracks['hsk-1'],
   courseTracks['hsk-2'],
+  courseTracks['hsk-3'],
 ];
 
 export const allCourseLessons: ChineseLesson[] = [
   ...chineseLessons,
   ...hsk1Lessons,
   ...hsk2Lessons,
+  ...hsk3Lessons,
 ];
 
 export function resolveCourseTrack(raw?: string | null): CourseTrack {
-  return raw === 'hsk-1' || raw === 'hsk-2' ? courseTracks[raw] : courseTracks['elementary-1'];
+  return raw === 'hsk-1' || raw === 'hsk-2' || raw === 'hsk-3' ? courseTracks[raw] : courseTracks['elementary-1'];
 }
 
 export function findChineseLesson(slug: string): ChineseLesson | undefined {

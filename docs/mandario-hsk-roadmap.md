@@ -90,6 +90,27 @@ Illustrated vocabulary: all 15 HSK 2 Lesson 2 cards have pictures on their revea
 
 HSK 2 is complete. No commit, push or deployment configuration change was made. Authenticated browser flows were not re-exercised; local production-preview startup found no production build ID in the shared `.next` directory. Existing development servers were left untouched. The build itself passed. Next roadmap work is HSK 3; HSK 5–6 specialist studios remain deferred.
 
+### Milestone 7D — HSK 3 foundation and Unit 1 (completed 2026-12-06)
+
+- [x] Add `hsk-3` to the HSK level selector, bookshelf, track-isolated lesson navigation, vocabulary decks, audio resolution/generation and scoped publishing.
+- [x] Plan twelve original lessons across three units, assigning 300 normalized level-specific headwords and the reviewed grammar topics. Lessons 1–4 are ready; Lessons 5–12 remain coming soon with no playable routes. Planned coverage is not a full-level completion claim.
+- [x] Author A plan worth making, Meet me by the library, A table that welcomes, and Make time for what you love: **97 lesson-word cards**, 17 grammar explanations, eight conversations, 16 writing-character entries, 16 builders, 24 workbook exercises and 24 checkpoint questions, with nine activities per lesson.
+- [x] Illustrate all cards with four original contextual scenes and example sentences. Optimized WebPs total **361,708 bytes** (97.2% smaller than PNG originals); each is 640px and below 100KB. See `docs/hsk3-vocabulary-illustrations.md` for prompts and files.
+- [x] Generate and publish **316** learner-paced HD audio clips and all four images to Cloudinary; sync four lessons, 316 audio records and 97 vocabulary records to Postgres using only `--track=hsk-3`. Exact content readback matches local files. All 320 unique media URLs return HTTP 200 with expected types; all 316 MP3s decode at 48kHz mono.
+- [x] Pass Prisma validation, typecheck, **153/153 tests**, focused ESLint and whitespace checks. An isolated production build generated **73/73** pages without touching the active development cache.
+
+Source provenance and acceptance details: `docs/hsk3-course-source-review.md`. Authenticated browser flows were not re-exercised. No commit, push or deployment configuration change was made; hosted application routes need the normal code release. Next slice: **HSK 3 Unit 2, Lessons 5–8**. HSK 5–6 specialist studios remain deferred.
+
+### Milestone 7E — HSK 3 Unit 2, Lessons 5–8 (completed 2026-12-06)
+
+- [x] Author Feel better day by day, Find a way through, Choose something that fits, and People who make a place. Lessons 1–8 are ready; Lessons 9–12 remain coming soon with no playable routes. Shelves, next-lesson links and vocabulary decks reflect the eight ready lessons.
+- [x] Add **116 illustrated word cards**, 22 grammar explanations, eight original conversations, 16 writing entries, 16 builders, 24 workbook exercises and 24 lesson-checkpoint questions. All four lessons have nine activities; assessment characters are cumulatively taught and correct answer positions vary.
+- [x] Generate six original friend-based scenes, including two new compositions explicitly using the existing HSK 3 and HSK 4 header faces where they fit. Header stills/videos are unchanged. The six 640px WebPs total **533,020 bytes**, down **97.33%** from PNG originals; every file is below 100KB. References stay in the private Git-excluded folder.
+- [x] Publish **357 new recordings** and all six scenes to Cloudinary. Sync only `hsk-3`: **8 lessons, 213 vocabulary records and 673 audio records**. Exact readback matches final local content. All **683 unique media URLs** return HTTP 200 with expected types; all 673 local MP3s decode at 48kHz mono.
+- [x] Pass Prisma validation, typecheck, **154/154 tests**, focused ESLint, whitespace checks and an isolated production build (**77/77** pages). The Unit 1 lesson files match the preceding release snapshot byte for byte.
+
+[Release evidence](hsk3-unit2-release.md) and [artwork / exact prompts](hsk3-unit2-illustrations.md) record the details. Authenticated browser flows were not re-exercised. No commit, push or application deployment was performed. Next: **HSK 3 Unit 3, Lessons 9–12**, full-level taught vocabulary/grammar acceptance, and unit checkpoints.
+
 ### Intentionally Deferred / Excluded
 - **Post-Exam "Weak Spot → Exact Lesson" Links (Idea #3)**: Deferred until HSK 1–3 courses have broad coverage to link to.
 - **Bulk PDF/DOCX Textbook Extraction (Idea #6)**: Excluded so all Mandario HSK lessons remain 100% independently authored.

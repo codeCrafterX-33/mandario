@@ -204,7 +204,7 @@ export function LessonStudio({
   }
 
   const isHsk = lesson.trackId?.startsWith("hsk-");
-  const trackLabel = lesson.trackId === "hsk-2" ? "Mandario HSK 2" : "Mandario HSK 1";
+  const trackLabel = isHsk ? `Mandario HSK ${lesson.trackId!.slice(4)}` : "Elementary Comprehensive I";
   const trackHref = isHsk ? `/learn?track=${lesson.trackId}` : "/learn";
 
   return (

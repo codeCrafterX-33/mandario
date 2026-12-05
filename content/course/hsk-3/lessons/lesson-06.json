@@ -1,0 +1,1261 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-solve-a-small-problem",
+  "number": 6,
+  "unitNumber": 2,
+  "title": "Find a way through",
+  "chinese": "想办法解决问题",
+  "pinyin": "xiǎng bàn fǎ jiě jué wèn tí",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": true,
+  "subtitle": "Ask for help, describe what you can manage, and work out where a missing object has gone.",
+  "goals": [
+    "Express whether a result is possible with 得 or 不.",
+    "Use 刚 and 刚才 from the right time perspective.",
+    "Describe movement and recall with directional complements."
+  ],
+  "words": [
+    {
+      "hanzi": "办法",
+      "pinyin": "bàn fǎ",
+      "meaning": "way; method",
+      "hint": "Use 想办法 for finding a way to do something.",
+      "pos": "",
+      "example": {
+        "zh": "我们一起想办法。",
+        "pinyin": "wǒ men yì qǐ xiǎng bàn fǎ。",
+        "en": "Let us find a way together."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "解决",
+      "pinyin": "jiě jué",
+      "meaning": "solve; resolve",
+      "hint": "Name the problem after 解决.",
+      "pos": "",
+      "example": {
+        "zh": "这个问题可以解决。",
+        "pinyin": "zhè ge wèn tí kě yǐ jiě jué。",
+        "en": "This problem can be solved."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "发现",
+      "pinyin": "fā xiàn",
+      "meaning": "discover; notice",
+      "hint": "Something comes to your attention.",
+      "pos": "",
+      "example": {
+        "zh": "我发现钥匙在桌上。",
+        "pinyin": "wǒ fā xiàn yào shi zài zhuō shàng。",
+        "en": "I noticed the key was on the table."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "清楚",
+      "pinyin": "qīng chu",
+      "meaning": "clear; clearly",
+      "hint": "楚 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "这里太暗，我看不清楚。",
+        "pinyin": "zhè lǐ tài àn， wǒ kàn bù qīng chu。",
+        "en": "It is too dark here; I cannot see clearly."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "明白",
+      "pinyin": "míng bai",
+      "meaning": "understand; clear",
+      "hint": "白 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "现在我明白你的意思了。",
+        "pinyin": "xiàn zài wǒ míng bai nǐ de yì si le。",
+        "en": "Now I understand what you mean."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎn chá",
+      "meaning": "check; inspect",
+      "hint": "Look carefully for a problem or missing item.",
+      "pos": "",
+      "example": {
+        "zh": "出门以前，我先检查包。",
+        "pinyin": "chū mén yǐ qián， wǒ xiān jiǎn chá bāo。",
+        "en": "I check my bag before going out."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāng cái",
+      "meaning": "just now; a moment ago",
+      "hint": "Names a recent time.",
+      "pos": "",
+      "example": {
+        "zh": "刚才我看见你的手机了。",
+        "pinyin": "gāng cái wǒ kàn jiàn nǐ de shǒu jī le。",
+        "en": "I saw your phone a moment ago."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "突然",
+      "pinyin": "tū rán",
+      "meaning": "suddenly",
+      "hint": "Use before an unexpected change or event.",
+      "pos": "",
+      "example": {
+        "zh": "我突然想起来，钥匙在家里。",
+        "pinyin": "wǒ tū rán xiǎng qǐ lái， yào shi zài jiā lǐ。",
+        "en": "I suddenly remembered that the key was at home."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "其实",
+      "pinyin": "qí shí",
+      "meaning": "actually; in fact",
+      "hint": "Introduce what is really true.",
+      "pos": "",
+      "example": {
+        "zh": "其实这个问题不难。",
+        "pinyin": "qí shí zhè ge wèn tí bù nán。",
+        "en": "Actually, this problem is not difficult."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "奇怪",
+      "pinyin": "qí guài",
+      "meaning": "strange; odd",
+      "hint": "Describe something unexpected or puzzling.",
+      "pos": "",
+      "example": {
+        "zh": "真奇怪，包里没有钥匙。",
+        "pinyin": "zhēn qí guài， bāo lǐ méi yǒu yào shi。",
+        "en": "How strange—there is no key in the bag."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "问题",
+      "pinyin": "wèn tí",
+      "meaning": "question; problem",
+      "hint": "Can mean a question or a difficulty.",
+      "pos": "",
+      "example": {
+        "zh": "我有一个问题想问你。",
+        "pinyin": "wǒ yǒu yí gè wèn tí xiǎng wèn nǐ。",
+        "en": "I have a question to ask you."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róng yì",
+      "meaning": "easy",
+      "hint": "Can describe an action that is easy to do.",
+      "pos": "",
+      "example": {
+        "zh": "这个字很容易写。",
+        "pinyin": "zhè ge zì hěn róng yì xiě。",
+        "en": "This character is easy to write."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "难",
+      "pinyin": "nán",
+      "meaning": "difficult",
+      "hint": "Contrast with 容易.",
+      "pos": "",
+      "example": {
+        "zh": "这个字不难，我教你写。",
+        "pinyin": "zhè ge zì bù nán， wǒ jiào nǐ xiě。",
+        "en": "This character is not difficult; I will show you how to write it."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yí dìng",
+      "meaning": "certainly; definitely",
+      "hint": "Express confidence or a firm requirement.",
+      "pos": "",
+      "example": {
+        "zh": "我明天一定带地图。",
+        "pinyin": "wǒ míng tiān yí dìng dài dì tú。",
+        "en": "I will definitely bring a map tomorrow."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "终于",
+      "pinyin": "zhōng yú",
+      "meaning": "finally; at last",
+      "hint": "Often follows waiting or effort.",
+      "pos": "",
+      "example": {
+        "zh": "我终于找到钥匙了。",
+        "pinyin": "wǒ zhōng yú zhǎo dào yào shi le。",
+        "en": "I finally found the key."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "机会",
+      "pinyin": "jī huì",
+      "meaning": "opportunity; chance",
+      "hint": "Use 次 or 个 to count an opportunity.",
+      "pos": "",
+      "example": {
+        "zh": "这是一次练习汉语的机会。",
+        "pinyin": "zhè shì yí cì liàn xí hàn yǔ de jī huì。",
+        "en": "This is a chance to practise Chinese."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "相信",
+      "pinyin": "xiāng xìn",
+      "meaning": "believe; trust",
+      "hint": "Name a person or statement you believe.",
+      "pos": "",
+      "example": {
+        "zh": "我相信你能解决这个问题。",
+        "pinyin": "wǒ xiāng xìn nǐ néng jiě jué zhè ge wèn tí。",
+        "en": "I believe you can solve this problem."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "根据",
+      "pinyin": "gēn jù",
+      "meaning": "according to; based on",
+      "hint": "Introduce the information you use.",
+      "pos": "",
+      "example": {
+        "zh": "根据地图，我们应该往左走。",
+        "pinyin": "gēn jù dì tú， wǒ men yīng gāi wǎng zuǒ zǒu。",
+        "en": "According to the map, we should turn left."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "认为",
+      "pinyin": "rèn wéi",
+      "meaning": "think; consider",
+      "hint": "Introduce an opinion or judgment.",
+      "pos": "",
+      "example": {
+        "zh": "我认为这个办法很好。",
+        "pinyin": "wǒ rèn wéi zhè ge bàn fǎ hěn hǎo。",
+        "en": "I think this method is good."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóng yì",
+      "meaning": "agree",
+      "hint": "Can take a person’s idea or suggestion as its object.",
+      "pos": "",
+      "example": {
+        "zh": "我同意你的办法。",
+        "pinyin": "wǒ tóng yì nǐ de bàn fǎ。",
+        "en": "I agree with your approach."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "如果",
+      "pinyin": "rú guǒ",
+      "meaning": "if",
+      "hint": "Often pairs with 就 for a condition and its result.",
+      "pos": "",
+      "example": {
+        "zh": "如果找不到，我们就再检查一次。",
+        "pinyin": "rú guǒ zhǎo bú dào， wǒ men jiù zài jiǎn chá yí cì。",
+        "en": "If we cannot find it, we will check once more."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "只有…才…",
+      "pinyin": "zhǐ yǒu … cái …",
+      "meaning": "only if… then…",
+      "hint": "State a necessary condition for a result.",
+      "pos": "",
+      "example": {
+        "zh": "只有看清楚，才能写对。",
+        "pinyin": "zhǐ yǒu kàn qīng chu， cái néng xiě duì。",
+        "en": "Only if you see it clearly can you write it correctly."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "meaning": "use",
+      "hint": "Name the tool or method being used.",
+      "pos": "",
+      "example": {
+        "zh": "我们用手机看地图。",
+        "pinyin": "wǒ men yòng shǒu jī kàn dì tú。",
+        "en": "We use a phone to look at the map."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    },
+    {
+      "hanzi": "担心",
+      "pinyin": "dān xīn",
+      "meaning": "worry; be concerned",
+      "hint": "Use for concern about someone or something.",
+      "pos": "",
+      "example": {
+        "zh": "别担心，我会帮你找。",
+        "pinyin": "bié dān xīn， wǒ huì bāng nǐ zhǎo。",
+        "en": "Do not worry; I will help you look."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "meaning": "broken; bad",
+      "hint": "A device can be 坏了 when it stops working.",
+      "pos": "",
+      "example": {
+        "zh": "我的手机坏了。",
+        "pinyin": "wǒ de shǒu jī huài le。",
+        "en": "My phone is broken."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "最后",
+      "pinyin": "zuì hòu",
+      "meaning": "last; finally",
+      "hint": "Indicates the final part of a sequence.",
+      "pos": "",
+      "example": {
+        "zh": "我们最后在桌上找到了钥匙。",
+        "pinyin": "wǒ men zuì hòu zài zhuō shàng zhǎo dào le yào shi。",
+        "en": "In the end, we found the key on the table."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "钥匙",
+      "pinyin": "yào shi",
+      "meaning": "key",
+      "hint": "匙 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "你的钥匙在这里。",
+        "pinyin": "nǐ de yào shi zài zhè lǐ。",
+        "en": "Your key is here."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "盒子",
+      "pinyin": "hé zi",
+      "meaning": "box",
+      "hint": "子 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "钥匙在这个盒子里。",
+        "pinyin": "yào shi zài zhè ge hé zi lǐ。",
+        "en": "The key is in this box."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501717/mandario/course-images/hsk-3/solving-ae784ecab151.webp",
+        "alt": "Two friends checking a bag and finding a small key beside a notebook."
+      }
+    },
+    {
+      "hanzi": "暗",
+      "pinyin": "àn",
+      "meaning": "dark; dim",
+      "hint": "Describe a place with little light.",
+      "example": {
+        "zh": "这里太暗，我看不清楚。",
+        "pinyin": "zhè lǐ tài àn， wǒ kàn bù qīng chu。",
+        "en": "It is too dark here; I cannot see clearly."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796502427/mandario/course-images/hsk-3/understanding-ecb7b3b4e994.webp",
+        "alt": "Two friends studying a simple map together, with a notebook, key and open bag on the table."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l6-g1",
+      "title": "Is the result possible? Verb + 得 / 不 + result",
+      "formula": "verb + 得 + result / verb + 不 + result",
+      "summary": "A potential complement says whether a result can be achieved in the circumstances. 得 and 不 sit between the action and its result. This is different from saying that the action has already succeeded.",
+      "examples": [
+        {
+          "zh": "这里太暗，我看不清楚。",
+          "pinyin": "zhè lǐ tài àn， wǒ kàn bù qīng chu。",
+          "en": "It is too dark here; I cannot see clearly."
+        },
+        {
+          "zh": "我看得清楚，你可以开始写了。",
+          "pinyin": "wǒ kàn de qīng chu， nǐ kě yǐ kāi shǐ xiě le。",
+          "en": "I can see clearly; you can start writing."
+        }
+      ],
+      "watchOut": "A yes/no form repeats the possible and impossible versions: 看得清楚看不清楚？"
+    },
+    {
+      "id": "hsk3-l6-g2",
+      "title": "A recent event: 刚 vs 刚才",
+      "formula": "刚 + verb / 刚才 + clause",
+      "summary": "刚 is an adverb directly before a recent action. 刚才 names the recent time and can stand before or after the subject. The exact length of “recent” depends on context.",
+      "examples": [
+        {
+          "zh": "我刚到家。",
+          "pinyin": "wǒ gāng dào jiā。",
+          "en": "I have just arrived home."
+        },
+        {
+          "zh": "刚才我看见你的钥匙了。",
+          "pinyin": "gāng cái wǒ kàn jiàn nǐ de yào shi le。",
+          "en": "I saw your key a moment ago."
+        }
+      ],
+      "watchOut": "Use 刚才, rather than 刚 by itself, when naming a time as the topic: 刚才你在哪儿？"
+    },
+    {
+      "id": "hsk3-l6-g3",
+      "title": "Where is it? Noun + 呢？",
+      "formula": "known person or object + 呢？",
+      "summary": "With a clear context, 呢 can ask where a known person or object is. The short question relies on a shared topic; it does not identify a new object.",
+      "examples": [
+        {
+          "zh": "我的钥匙呢？",
+          "pinyin": "wǒ de yào shi ne？",
+          "en": "Where is my key?"
+        },
+        {
+          "zh": "你的手机呢？",
+          "pinyin": "nǐ de shǒu jī ne？",
+          "en": "Where is your phone?"
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l6-g4",
+      "title": "Bring it out: compound directional complements",
+      "formula": "verb + direction + 来 / 去",
+      "summary": "A direction word such as 出 or 进 describes the movement; 来 or 去 adds the viewpoint. 出来 moves out toward the reference point, while 进去 moves in away from it.",
+      "examples": [
+        {
+          "zh": "请把钥匙拿出来。",
+          "pinyin": "qǐng bǎ yào shi ná chū lái。",
+          "en": "Please take the key out."
+        },
+        {
+          "zh": "他走进去了，我在门口等他。",
+          "pinyin": "tā zǒu jìn qù le， wǒ zài mén kǒu děng tā。",
+          "en": "He went inside; I am waiting at the entrance."
+        }
+      ],
+      "watchOut": "With a place object, it normally goes before 来 / 去: 走进房间来. Keep person and object word order consistent."
+    },
+    {
+      "id": "hsk3-l6-g5",
+      "title": "Beyond movement: 出来 / 起来 / 下去",
+      "formula": "verb + directional extension",
+      "summary": "Some directional complements extend to ideas: 看出来 means to recognize or infer, 想起来 means to recall, and 说下去 means to continue speaking. Learn each combination in context.",
+      "examples": [
+        {
+          "zh": "我想起来了，钥匙在盒子里。",
+          "pinyin": "wǒ xiǎng qǐ lái le， yào shi zài hé zi lǐ。",
+          "en": "I remember now—the key is in the box."
+        },
+        {
+          "zh": "我听得懂，请你说下去。",
+          "pinyin": "wǒ tīng de dǒng， qǐng nǐ shuō xià qù。",
+          "en": "I can understand; please continue speaking."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l6-g6",
+      "title": "A condition and a necessary condition: 如果 / 只有",
+      "formula": "如果…就… / 只有…才…",
+      "summary": "如果 presents a condition and its outcome. 只有 states that a condition is necessary for the result. It does not promise that the condition alone will guarantee success.",
+      "examples": [
+        {
+          "zh": "如果找不到，我们就再检查一次。",
+          "pinyin": "rú guǒ zhǎo bú dào， wǒ men jiù zài jiǎn chá yí cì。",
+          "en": "If we cannot find it, we will check once more."
+        },
+        {
+          "zh": "只有看清楚，才能写对。",
+          "pinyin": "zhǐ yǒu kàn qīng chu， cái néng xiě duì。",
+          "en": "Only if you see it clearly can you write it correctly."
+        }
+      ],
+      "watchOut": "Keep the pairings clear: 如果…就… and 只有…才…."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Hear whether the result is possible",
+    "tipBody": "找得到。找不到。找到。",
+    "tipAudioText": "找得到。找不到。找到。",
+    "items": [
+      {
+        "id": "hsk3-l6-sound1",
+        "label": "can find it",
+        "badge": "1",
+        "chinese": "找得到",
+        "pinyin": "zhǎo de dào",
+        "meaning": "can find it",
+        "hint": "The light 得 sits between the action and result."
+      },
+      {
+        "id": "hsk3-l6-sound2",
+        "label": "cannot find it",
+        "badge": "2",
+        "chinese": "找不到",
+        "pinyin": "zhǎo bú dào",
+        "meaning": "cannot find it",
+        "hint": "不 negates the possible result in this pattern."
+      },
+      {
+        "id": "hsk3-l6-sound3",
+        "label": "have found it",
+        "badge": "3",
+        "chinese": "找到了",
+        "pinyin": "zhǎo dào le",
+        "meaning": "have found it",
+        "hint": "There is no potential 得: the result has happened."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "Object + location + result",
+    "slots": [
+      {
+        "id": "item",
+        "label": "What?",
+        "options": [
+          {
+            "zh": "钥匙",
+            "pinyin": "yào shi",
+            "en": "The key"
+          },
+          {
+            "zh": "手机",
+            "pinyin": "shǒu jī",
+            "en": "The phone"
+          }
+        ]
+      },
+      {
+        "id": "place",
+        "label": "Where?",
+        "options": [
+          {
+            "zh": "包里",
+            "pinyin": "bāo lǐ",
+            "en": "in the bag"
+          },
+          {
+            "zh": "盒子里",
+            "pinyin": "hé zi lǐ",
+            "en": "in the box"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "{item}在{place}，我找到了。",
+    "pinyinTemplate": "{item} zài {place}, wǒ zhǎo dào le.",
+    "enTemplate": "{item} is {place}; I found it.",
+    "noteTitle": "Try every combination",
+    "noteBody": "Name where the item is, then report the successful result. Compare 找到了 with 找得到."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Just before leaving",
+      "setting": "You cannot find the key you need.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "我的钥匙呢？我刚才还看见了。",
+          "pinyin": "wǒ de yào shi ne？ wǒ gāng cái hái kàn jiàn le。",
+          "english": "Where is my key? I saw it just a moment ago."
+        },
+        {
+          "speaker": "You",
+          "chinese": "别着急，你先检查一下包。",
+          "pinyin": "bié zháo jí， nǐ xiān jiǎn chá yí xià bāo。",
+          "english": "Do not rush. Check your bag first.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我已经检查过了，找不到。",
+          "pinyin": "wǒ yǐ jīng jiǎn chá guò le， zhǎo bú dào。",
+          "english": "I have checked already. I cannot find it."
+        },
+        {
+          "speaker": "You",
+          "chinese": "那我们看看桌上，可能在书旁边。",
+          "pinyin": "nà wǒ men kàn kàn zhuō shàng， kě néng zài shū páng biān。",
+          "english": "Then let us look on the table. It might be beside the book.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · A small problem solved",
+      "setting": "A friend remembers another place to look.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "我想起来了，你刚才用了那个盒子。",
+          "pinyin": "wǒ xiǎng qǐ lái le， nǐ gāng cái yòng le nà ge hé zi。",
+          "english": "I remember now—you used that box a moment ago."
+        },
+        {
+          "speaker": "You",
+          "chinese": "对！请你帮我拿出来。",
+          "pinyin": "duì！ qǐng nǐ bāng wǒ ná chū lái。",
+          "english": "Right! Please help me take it out.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "找到了，钥匙就在这里。",
+          "pinyin": "zhǎo dào le， yào shi jiù zài zhè lǐ。",
+          "english": "Found it! The key is right here."
+        },
+        {
+          "speaker": "You",
+          "chinese": "终于找到了，谢谢你。这个办法真好。",
+          "pinyin": "zhōng yú zhǎo dào le， xiè xiè nǐ。 zhè ge bàn fǎ zhēn hǎo。",
+          "english": "Found it at last. Thank you. That was a good approach.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "我的钥匙呢？我刚才还看见了。",
+      "pinyin": "wǒ de yào shi ne？ wǒ gāng cái hái kàn jiàn le。",
+      "english": "Where is my key? I saw it just a moment ago."
+    },
+    {
+      "speaker": "You",
+      "chinese": "别着急，你先检查一下包。",
+      "pinyin": "bié zháo jí， nǐ xiān jiǎn chá yí xià bāo。",
+      "english": "Do not rush. Check your bag first.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我已经检查过了，找不到。",
+      "pinyin": "wǒ yǐ jīng jiǎn chá guò le， zhǎo bú dào。",
+      "english": "I have checked already. I cannot find it."
+    },
+    {
+      "speaker": "You",
+      "chinese": "那我们看看桌上，可能在书旁边。",
+      "pinyin": "nà wǒ men kàn kàn zhuō shàng， kě néng zài shū páng biān。",
+      "english": "Then let us look on the table. It might be beside the book.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l6-b1",
+      "prompt": "Build: “I cannot find the key.”",
+      "english": "I cannot find the key.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "找不到",
+          "pinyin": "zhǎo bú dào"
+        },
+        {
+          "zh": "钥匙。",
+          "pinyin": "yào shi。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "不 sits between 找 and the result 到."
+    },
+    {
+      "id": "hsk3-l6-b2",
+      "prompt": "Build: “I have just arrived home.”",
+      "english": "I have just arrived home.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "刚",
+          "pinyin": "gāng"
+        },
+        {
+          "zh": "到家。",
+          "pinyin": "dào jiā。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "刚 belongs before the recent action."
+    },
+    {
+      "id": "hsk3-l6-b3",
+      "prompt": "Build: “Where is my key?”",
+      "english": "Where is my key?",
+      "tokens": [
+        {
+          "zh": "我的",
+          "pinyin": "wǒ de"
+        },
+        {
+          "zh": "钥匙",
+          "pinyin": "yào shi"
+        },
+        {
+          "zh": "呢？",
+          "pinyin": "ne？"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "呢 asks about a known object’s whereabouts."
+    },
+    {
+      "id": "hsk3-l6-b4",
+      "prompt": "Build: “I remember now; the key is in the box.”",
+      "english": "I remember now; the key is in the box.",
+      "tokens": [
+        {
+          "zh": "我想起来了，",
+          "pinyin": "wǒ xiǎng qǐ lái le，"
+        },
+        {
+          "zh": "钥匙",
+          "pinyin": "yào shi"
+        },
+        {
+          "zh": "在",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "盒子里。",
+          "pinyin": "hé zi lǐ。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "想起来 is an extension meaning to recall."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Possible result",
+      "prompt": "There is not enough light to see clearly.",
+      "sentenceBefore": "这里太暗，我看",
+      "sentenceAfter": "清楚。",
+      "options": [
+        {
+          "text": "没",
+          "explanation": "没 would negate an event rather than form this potential complement."
+        },
+        {
+          "text": "了",
+          "explanation": "了 does not express an impossible result."
+        },
+        {
+          "text": "不",
+          "explanation": "不 sits between the action and the unattainable result."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l6-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "A recent action",
+      "prompt": "Say you have just arrived home.",
+      "sentenceBefore": "我",
+      "sentenceAfter": "到家。",
+      "options": [
+        {
+          "text": "刚",
+          "explanation": "刚 directly precedes the recent action."
+        },
+        {
+          "text": "一直",
+          "explanation": "一直 means continuously, not just now."
+        },
+        {
+          "text": "最后",
+          "explanation": "最后 marks the last step of a sequence."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l6-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Find the key",
+      "prompt": "Where did the speaker find the key?",
+      "audioText": "我检查了包，最后在桌上的盒子里找到了钥匙。",
+      "options": [
+        {
+          "text": "包里",
+          "explanation": "The bag was checked, but the key was found elsewhere."
+        },
+        {
+          "text": "盒子里",
+          "explanation": "The key was found in the box on the table."
+        },
+        {
+          "text": "门口",
+          "explanation": "The entrance is not where it was found."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l6-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Possible or achieved?",
+      "prompt": "Has the speaker already found the item?",
+      "audioText": "我终于找到了，就在这里。",
+      "options": [
+        {
+          "text": "还没找到",
+          "explanation": "The recording reports success, not continued searching."
+        },
+        {
+          "text": "一定找不到",
+          "explanation": "The recording does not say finding it is impossible."
+        },
+        {
+          "text": "已经找到了",
+          "explanation": "找到了 reports the achieved result."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l6-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "A short location question",
+      "prompt": "Answer where the phone is.",
+      "speakerLine": "你的手机呢？",
+      "options": [
+        {
+          "text": "在包里。",
+          "explanation": "This supplies the location requested by 呢."
+        },
+        {
+          "text": "我认为很好。",
+          "explanation": "An opinion does not locate the phone."
+        },
+        {
+          "text": "我刚到家。",
+          "explanation": "Arrival time does not say where the phone is."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l6-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Keep going",
+      "prompt": "You understand and want your friend to continue speaking.",
+      "speakerLine": "你听得懂吗？",
+      "options": [
+        {
+          "text": "钥匙在包里。",
+          "explanation": "The key’s location does not respond to comprehension."
+        },
+        {
+          "text": "听得懂，请你说下去。",
+          "explanation": "说下去 asks the speaker to continue."
+        },
+        {
+          "text": "听不懂，你说完了。",
+          "explanation": "This denies understanding and says the speech has ended."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l6-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l6-q1",
+      "prompt": "Which sentence says the result is not possible?",
+      "options": [
+        {
+          "text": "我正在找钥匙。",
+          "explanation": "This says the search is in progress."
+        },
+        {
+          "text": "我找不到钥匙。",
+          "explanation": "找不到 is a negative potential complement."
+        },
+        {
+          "text": "我找到钥匙了。",
+          "explanation": "This reports an achieved result."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l6-q2",
+      "prompt": "Which sentence uses 刚 naturally?",
+      "options": [
+        {
+          "text": "我到家刚。",
+          "explanation": "刚 does not follow the action here."
+        },
+        {
+          "text": "我到刚家。",
+          "explanation": "刚 cannot split 到家 this way."
+        },
+        {
+          "text": "我刚到家。",
+          "explanation": "刚 directly precedes the recent action."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l6-q3",
+      "prompt": "What does 我的钥匙呢？ ask in this context?",
+      "options": [
+        {
+          "text": "Where is my key?",
+          "explanation": "呢 asks the location of the known key."
+        },
+        {
+          "text": "How much does a key cost?",
+          "explanation": "There is no price question here."
+        },
+        {
+          "text": "Have you arrived home?",
+          "explanation": "The topic is the key rather than arrival."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l6-q4",
+      "prompt": "Which phrase means to recall something?",
+      "options": [
+        {
+          "text": "拿出来",
+          "explanation": "This is taking an object out."
+        },
+        {
+          "text": "想起来",
+          "explanation": "起来 extends 想 to remembering something."
+        },
+        {
+          "text": "走进去",
+          "explanation": "This is physical movement into a place."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l6-q5",
+      "prompt": "You understand and want to hear more. Choose the useful reply.",
+      "options": [
+        {
+          "text": "请你说出来进去。",
+          "explanation": "This combines incompatible directional forms."
+        },
+        {
+          "text": "请你没说下。",
+          "explanation": "This does not form the requested continuation."
+        },
+        {
+          "text": "请你说下去。",
+          "explanation": "下去 extends the action to continuing."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l6-q6",
+      "prompt": "Choose a natural necessary-condition sentence.",
+      "options": [
+        {
+          "text": "只有看清楚，才能写对。",
+          "explanation": "只有…才… presents a necessary condition."
+        },
+        {
+          "text": "只有看清楚，就能写对。",
+          "explanation": "Use 才 with 只有 to express this necessary condition."
+        },
+        {
+          "text": "如果看清楚，才看。",
+          "explanation": "This does not express the requested condition and result."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "meaning": "see",
+      "focus": "Outer frame before the lower legs.",
+      "strokeNote": "Write the left side, top-right bent stroke, left fall, then the bent hook.",
+      "paths": [
+        "M55 30 L55 110",
+        "M55 30 L145 30 L145 110",
+        "M100 70 Q95 145 30 180",
+        "M115 90 L115 165 Q140 185 175 150"
+      ]
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "door",
+      "focus": "Dot, left upright, then outer frame.",
+      "strokeNote": "The last stroke makes the top-right corner and finishes with a hook.",
+      "paths": [
+        "M80 30 L95 47",
+        "M55 60 L55 175",
+        "M107 45 L160 45 L160 175 L142 158"
+      ]
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaning": "open",
+      "focus": "Two bars before the left falling and right vertical.",
+      "strokeNote": "The lower horizontal crosses both final strokes.",
+      "paths": [
+        "M45 40 L155 40",
+        "M25 95 L175 95",
+        "M75 40 Q75 135 40 175",
+        "M130 40 L130 180"
+      ]
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "meaning": "to close, turn off",
+      "focus": "Two top dots + 天",
+      "strokeNote": "Left dot, right flick, two horizontal bars, then the sweeping legs of 人.",
+      "paths": [
+        "M66 36 L80 62",
+        "M134 32 L116 62",
+        "M54 78 L146 78",
+        "M36 114 L164 114",
+        "M100 78 Q94 134 42 168",
+        "M100 116 Q128 148 166 168"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "别担心，我们一起想办法。",
+      "pinyin": "bié dān xīn， wǒ men yì qǐ xiǎng bàn fǎ。",
+      "english": "Do not worry; let us find a way together.",
+      "context": "Reassure a friend while helping."
+    },
+    {
+      "chinese": "我想起来了。",
+      "pinyin": "wǒ xiǎng qǐ lái le。",
+      "english": "I remember now.",
+      "context": "Announce that you have recalled something."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l6-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l6-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 29 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l6-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l6-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l6-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l6-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l6-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l6-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l6-challenge",
+      "kind": "challenge",
+      "title": "Lesson 6 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

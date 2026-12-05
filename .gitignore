@@ -23,3 +23,6 @@ storage/exams/**/*.mp3
 
 # Generated local course audio (served via Cloudinary CDN in production)
 public/audio/
+
+# Personal photo references for lesson illustrations
+/reference-assets/people/

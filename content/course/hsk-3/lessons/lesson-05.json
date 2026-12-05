@@ -1,0 +1,1230 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-feel-better-day-by-day",
+  "number": 5,
+  "unitNumber": 2,
+  "title": "Feel better day by day",
+  "chinese": "一天比一天健康",
+  "pinyin": "yì tiān bǐ yì tiān jiàn kāng",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Talk about how you feel, build a gentler routine, and notice small changes over time.",
+  "goals": [
+    "Describe a new state and distinguish 又 from 再.",
+    "Say how long an activity lasts.",
+    "Compare changes with 越…越… and 比."
+  ],
+  "words": [
+    {
+      "hanzi": "健康",
+      "pinyin": "jiàn kāng",
+      "meaning": "healthy; health",
+      "hint": "A condition you can describe or look after.",
+      "pos": "",
+      "example": {
+        "zh": "我希望家人都健康。",
+        "pinyin": "wǒ xī wàng jiā rén dōu jiàn kāng。",
+        "en": "I hope everyone in my family stays healthy."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duàn liàn",
+      "meaning": "exercise",
+      "hint": "Use for physical training or exercise.",
+      "pos": "",
+      "example": {
+        "zh": "我每天早上锻炼半个小时。",
+        "pinyin": "wǒ měi tiān zǎo shàng duàn liàn bàn gè xiǎo shí。",
+        "en": "I exercise for half an hour every morning."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "身体",
+      "pinyin": "shēn tǐ",
+      "meaning": "body; health",
+      "hint": "身体好 can describe good health.",
+      "pos": "",
+      "example": {
+        "zh": "休息以后，我的身体好多了。",
+        "pinyin": "xiū xi yǐ hòu， wǒ de shēn tǐ hǎo duō le。",
+        "en": "After resting, I feel much better."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "感冒",
+      "pinyin": "gǎn mào",
+      "meaning": "have a cold; a cold",
+      "hint": "Use 感冒了 for a new cold.",
+      "pos": "",
+      "example": {
+        "zh": "我感冒了，今天想在家休息。",
+        "pinyin": "wǒ gǎn mào le， jīn tiān xiǎng zài jiā xiū xi。",
+        "en": "I have caught a cold and want to rest at home today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "发烧",
+      "pinyin": "fā shāo",
+      "meaning": "have a fever",
+      "hint": "Use 发烧了 when someone develops a fever.",
+      "pos": "",
+      "example": {
+        "zh": "他发烧了，要去看医生。",
+        "pinyin": "tā fā shāo le， yào qù kàn yī shēng。",
+        "en": "He has a fever and is going to see a doctor."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "meaning": "hurt; painful",
+      "hint": "Put the body part before 疼.",
+      "pos": "",
+      "example": {
+        "zh": "我的脚有点儿疼。",
+        "pinyin": "wǒ de jiǎo yǒu diǎn er téng。",
+        "en": "My foot hurts a little."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "腿",
+      "pinyin": "tuǐ",
+      "meaning": "leg",
+      "hint": "Use 条 to count legs.",
+      "pos": "",
+      "example": {
+        "zh": "运动以后，我的腿有点儿累。",
+        "pinyin": "yùn dòng yǐ hòu， wǒ de tuǐ yǒu diǎn er lèi。",
+        "en": "My legs feel a little tired after exercise."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "脚",
+      "pinyin": "jiǎo",
+      "meaning": "foot",
+      "hint": "Use 只 for one foot.",
+      "pos": "",
+      "example": {
+        "zh": "我的脚不疼了。",
+        "pinyin": "wǒ de jiǎo bù téng le。",
+        "en": "My foot no longer hurts."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "鼻子",
+      "pinyin": "bí zi",
+      "meaning": "nose",
+      "hint": "子 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "我的鼻子有点儿不舒服。",
+        "pinyin": "wǒ de bí zi yǒu diǎn er bù shū fu。",
+        "en": "My nose feels a little uncomfortable."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "耳朵",
+      "pinyin": "ěr duo",
+      "meaning": "ear",
+      "hint": "朵 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "孩子有两只耳朵。",
+        "pinyin": "hái zi yǒu liǎng zhī ěr duo。",
+        "en": "The child has two ears."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "meaning": "face",
+      "hint": "Use 洗脸 for washing your face.",
+      "pos": "",
+      "example": {
+        "zh": "我每天早上洗脸。",
+        "pinyin": "wǒ měi tiān zǎo shàng xǐ liǎn。",
+        "en": "I wash my face every morning."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "嘴",
+      "pinyin": "zuǐ",
+      "meaning": "mouth",
+      "hint": "Use 张 for one mouth.",
+      "pos": "",
+      "example": {
+        "zh": "他说话的时候，嘴一直在动。",
+        "pinyin": "tā shuō huà de shí hòu， zuǐ yì zhí zài dòng。",
+        "en": "His mouth keeps moving as he speaks."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "头发",
+      "pinyin": "tóu fa",
+      "meaning": "hair",
+      "hint": "发 is light here, unlike 发烧 fāshāo.",
+      "pos": "",
+      "example": {
+        "zh": "他的头发比我的长一点儿。",
+        "pinyin": "tā de tóu fa bǐ wǒ de cháng yì diǎn ér。",
+        "en": "His hair is a little longer than mine."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "meaning": "fat; plump",
+      "hint": "Compare with 瘦 when describing body shape.",
+      "pos": "",
+      "example": {
+        "zh": "这只猫比那只猫胖一点儿。",
+        "pinyin": "zhè zhī māo bǐ nà zhī māo pàng yì diǎn ér。",
+        "en": "This cat is a little plumper than that one."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "瘦",
+      "pinyin": "shòu",
+      "meaning": "thin; slim",
+      "hint": "Contrast with 胖 when describing body shape.",
+      "pos": "",
+      "example": {
+        "zh": "这只猫比较瘦。",
+        "pinyin": "zhè zhī māo bǐ jiào shòu。",
+        "en": "This cat is relatively thin."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "矮",
+      "pinyin": "ǎi",
+      "meaning": "short in height",
+      "hint": "Use for people, animals or objects with low height.",
+      "pos": "",
+      "example": {
+        "zh": "这张桌子比那张矮。",
+        "pinyin": "zhè zhāng zhuō zi bǐ nà zhāng ǎi。",
+        "en": "This table is lower than that one."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "个子",
+      "pinyin": "gè zi",
+      "meaning": "height; build",
+      "hint": "Often used with 高 or 矮.",
+      "pos": "",
+      "example": {
+        "zh": "他们两个个子一样高。",
+        "pinyin": "tā men liǎng gè gè zi yí yàng gāo。",
+        "en": "The two of them are the same height."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "刷牙",
+      "pinyin": "shuā yá",
+      "meaning": "brush one’s teeth",
+      "hint": "刷 names the brushing action.",
+      "pos": "",
+      "example": {
+        "zh": "我睡觉以前先刷牙。",
+        "pinyin": "wǒ shuì jiào yǐ qián xiān shuā yá。",
+        "en": "I brush my teeth before going to bed."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "洗澡",
+      "pinyin": "xǐ zǎo",
+      "meaning": "take a bath; shower",
+      "hint": "The time duration can go between 洗 and 澡.",
+      "pos": "",
+      "example": {
+        "zh": "我运动以后洗澡。",
+        "pinyin": "wǒ yùn dòng yǐ hòu xǐ zǎo。",
+        "en": "I take a shower after exercising."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "舒服",
+      "pinyin": "shū fu",
+      "meaning": "comfortable; feel well",
+      "hint": "服 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "今天我觉得舒服多了。",
+        "pinyin": "jīn tiān wǒ jué de shū fu duō le。",
+        "en": "I feel much better today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "照顾",
+      "pinyin": "zhào gù",
+      "meaning": "look after; take care of",
+      "hint": "Name the person being cared for after the verb.",
+      "pos": "",
+      "example": {
+        "zh": "谢谢你照顾我。",
+        "pinyin": "xiè xiè nǐ zhào gù wǒ。",
+        "en": "Thank you for looking after me."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīng gāi",
+      "meaning": "should; ought to",
+      "hint": "Use for an appropriate action or expectation.",
+      "pos": "",
+      "example": {
+        "zh": "你应该休息一下。",
+        "pinyin": "nǐ yīng gāi xiū xi yí xià。",
+        "en": "You should take a rest."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "请假",
+      "pinyin": "qǐng jià",
+      "meaning": "ask for leave",
+      "hint": "假 is jià in this word.",
+      "pos": "",
+      "example": {
+        "zh": "我想请一天假去看医生。",
+        "pinyin": "wǒ xiǎng qǐng yì tiān jià qù kàn yī shēng。",
+        "en": "I would like to take a day off to see a doctor."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xí guàn",
+      "meaning": "habit; be used to",
+      "hint": "Can name a routine or describe adapting to it.",
+      "pos": "",
+      "example": {
+        "zh": "我已经习惯早起了。",
+        "pinyin": "wǒ yǐ jīng xí guàn zǎo qǐ le。",
+        "en": "I am already used to getting up early."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "经常",
+      "pinyin": "jīng cháng",
+      "meaning": "often",
+      "hint": "Put before a repeated action.",
+      "pos": "",
+      "example": {
+        "zh": "我经常跟朋友一起走路。",
+        "pinyin": "wǒ jīng cháng gēn péng yǒu yì qǐ zǒu lù。",
+        "en": "I often go walking with friends."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    },
+    {
+      "hanzi": "特别",
+      "pinyin": "tè bié",
+      "meaning": "especially; special",
+      "hint": "Before an adjective, it can mean particularly.",
+      "pos": "",
+      "example": {
+        "zh": "今天的天气特别好。",
+        "pinyin": "jīn tiān de tiān qì tè bié hǎo。",
+        "en": "The weather is especially nice today."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796501716/mandario/course-images/hsk-3/wellness-9c26be7ba5ff.webp",
+        "alt": "Two friends in comfortable clothes stretching gently beside a park path."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l5-g1",
+      "title": "A new situation: sentence-final 了",
+      "formula": "new state + 了 / 不 + state + 了",
+      "summary": "了 at the end can mark a change in the situation. With 不…了, it can show that an earlier condition no longer holds; it is not simply a past-tense ending.",
+      "examples": [
+        {
+          "zh": "我感冒了。",
+          "pinyin": "wǒ gǎn mào le。",
+          "en": "I have caught a cold."
+        },
+        {
+          "zh": "我的脚不疼了。",
+          "pinyin": "wǒ de jiǎo bù téng le。",
+          "en": "My foot no longer hurts."
+        }
+      ],
+      "watchOut": "Compare a completed action with an updated state. Context determines what has changed."
+    },
+    {
+      "id": "hsk3-l5-g2",
+      "title": "The more… the more…: 越…越…",
+      "formula": "越 + action / description A，越 + description B",
+      "summary": "This pattern connects two changes: as one increases, the other changes along with it. It is different from 越来越, which describes one trend over time.",
+      "examples": [
+        {
+          "zh": "这个故事越听越有意思。",
+          "pinyin": "zhè ge gù shi yuè tīng yuè yǒu yì si。",
+          "en": "The more I listen to this story, the more interesting it becomes."
+        },
+        {
+          "zh": "我越了解他，越喜欢跟他聊天。",
+          "pinyin": "wǒ yuè liǎo jiě tā， yuè xǐ huan gēn tā liáo tiān。",
+          "en": "The better I get to know him, the more I enjoy chatting with him."
+        }
+      ],
+      "watchOut": "Each 越 introduces one part of the relationship. The second part describes the corresponding change."
+    },
+    {
+      "id": "hsk3-l5-g3",
+      "title": "How long an activity lasts: duration complements",
+      "formula": "verb + duration / verb + object + verb + duration",
+      "summary": "A duration follows the verb whose length it describes. With an object, one natural option is to repeat the verb before the duration; some verb-object phrases also allow the duration between their two parts.",
+      "examples": [
+        {
+          "zh": "我锻炼了半个小时。",
+          "pinyin": "wǒ duàn liàn le bàn gè xiǎo shí。",
+          "en": "I exercised for half an hour."
+        },
+        {
+          "zh": "他游泳游了一个小时。",
+          "pinyin": "tā yóu yǒng yóu le yí gè xiǎo shí。",
+          "en": "He swam for an hour."
+        }
+      ],
+      "watchOut": "A clock time tells when: 八点锻炼. A duration tells how long: 锻炼半个小时."
+    },
+    {
+      "id": "hsk3-l5-g4",
+      "title": "Again: 又 or 再",
+      "formula": "又 + repeated event / 再 + future repetition",
+      "summary": "又 often describes a repetition that has already happened. 再 usually points to a repetition that is planned or requested. Choose according to the time perspective, not the English word “again” alone.",
+      "examples": [
+        {
+          "zh": "他昨天又去游泳了。",
+          "pinyin": "tā zuó tiān yòu qù yóu yǒng le。",
+          "en": "He went swimming again yesterday."
+        },
+        {
+          "zh": "我们明天再去游泳吧。",
+          "pinyin": "wǒ men míng tiān zài qù yóu yǒng ba。",
+          "en": "Let us go swimming again tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l5-g5",
+      "title": "How much more: 比 + adjective + degree",
+      "formula": "A + 比 + B + adjective + 一点儿 / 一些 / 得多",
+      "summary": "A difference can be small or large. Put the degree phrase after the adjective, not before it. 一点儿 gives a small difference, while 得多 gives a much larger one.",
+      "examples": [
+        {
+          "zh": "这张桌子比那张矮一点儿。",
+          "pinyin": "zhè zhāng zhuō zi bǐ nà zhāng ǎi yì diǎn ér。",
+          "en": "This table is a little lower than that one."
+        },
+        {
+          "zh": "今天比昨天舒服得多。",
+          "pinyin": "jīn tiān bǐ zuó tiān shū fu de duō。",
+          "en": "I feel much better today than yesterday."
+        }
+      ],
+      "watchOut": "Do not put 很 immediately before the adjective in an ordinary 比 comparison."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Hear the time of “again”",
+    "tipBody": "昨天又去了。明天再去。",
+    "tipAudioText": "昨天又去了。明天再去。",
+    "items": [
+      {
+        "id": "hsk3-l5-sound1",
+        "label": "went again yesterday",
+        "badge": "1",
+        "chinese": "昨天又去了",
+        "pinyin": "zuó tiān yòu qù le",
+        "meaning": "went again yesterday",
+        "hint": "又 points to a repetition that already happened."
+      },
+      {
+        "id": "hsk3-l5-sound2",
+        "label": "go again tomorrow",
+        "badge": "2",
+        "chinese": "明天再去",
+        "pinyin": "míng tiān zài qù",
+        "meaning": "go again tomorrow",
+        "hint": "再 points to a future repetition."
+      },
+      {
+        "id": "hsk3-l5-sound3",
+        "label": "hair; have a fever",
+        "badge": "3",
+        "chinese": "头发，发烧",
+        "pinyin": "tóu fa， fā shāo",
+        "meaning": "hair; have a fever",
+        "hint": "Keep 发 light in 头发 and first tone in 发烧."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "Person + activity + duration",
+    "slots": [
+      {
+        "id": "person",
+        "label": "Who?",
+        "options": [
+          {
+            "zh": "我",
+            "pinyin": "wǒ",
+            "en": "I"
+          },
+          {
+            "zh": "我们",
+            "pinyin": "wǒ men",
+            "en": "We"
+          }
+        ]
+      },
+      {
+        "id": "activity",
+        "label": "Activity",
+        "options": [
+          {
+            "zh": "锻炼",
+            "pinyin": "duàn liàn",
+            "en": "exercise"
+          },
+          {
+            "zh": "休息",
+            "pinyin": "xiū xi",
+            "en": "rest"
+          }
+        ]
+      },
+      {
+        "id": "duration",
+        "label": "How long?",
+        "options": [
+          {
+            "zh": "半个小时",
+            "pinyin": "bàn gè xiǎo shí",
+            "en": "half an hour"
+          },
+          {
+            "zh": "一个小时",
+            "pinyin": "yí gè xiǎo shí",
+            "en": "an hour"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "{person}{activity}{duration}。",
+    "pinyinTemplate": "{person} {activity} {duration}.",
+    "enTemplate": "{person} {activity} for {duration}.",
+    "noteTitle": "Try every combination",
+    "noteBody": "Keep the duration after the activity. Use a realistic example from your day."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Taking a quieter day",
+      "setting": "A friend checks how you feel.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你今天怎么没去上班？",
+          "pinyin": "nǐ jīn tiān zěn me méi qù shàng bān？",
+          "english": "Why did you not go to work today?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我感冒了，想请一天假。",
+          "pinyin": "wǒ gǎn mào le， xiǎng qǐng yì tiān jià。",
+          "english": "I have caught a cold and would like a day off.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "你发烧了吗？要不要去看医生？",
+          "pinyin": "nǐ fā shāo le ma？ yào bu yào qù kàn yī shēng？",
+          "english": "Do you have a fever? Would you like to see a doctor?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "没有发烧。我先休息一下，不舒服就去看医生。",
+          "pinyin": "méi yǒu fā shāo。 wǒ xiān xiū xi yí xià， bù shū fu jiù qù kàn yī shēng。",
+          "english": "I do not have a fever. I will rest first and see a doctor if I feel unwell.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · A gentler afternoon",
+      "setting": "Two friends talk beside a park path.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你的脚还疼吗？",
+          "pinyin": "nǐ de jiǎo hái téng ma？",
+          "english": "Does your foot still hurt?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "不疼了，今天比昨天舒服多了。",
+          "pinyin": "bù téng le， jīn tiān bǐ zuó tiān shū fu duō le。",
+          "english": "No. I feel much better today than yesterday.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "那我们走半个小时，好吗？",
+          "pinyin": "nà wǒ men zǒu bàn gè xiǎo shí， hǎo ma？",
+          "english": "Then shall we walk for half an hour?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "好。昨天已经走过了，今天再慢慢走一会儿。",
+          "pinyin": "hǎo。 zuó tiān yǐ jīng zǒu guò le， jīn tiān zài màn màn zǒu yí huì er。",
+          "english": "All right. We walked yesterday; let us take another gentle walk today.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你今天怎么没去上班？",
+      "pinyin": "nǐ jīn tiān zěn me méi qù shàng bān？",
+      "english": "Why did you not go to work today?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我感冒了，想请一天假。",
+      "pinyin": "wǒ gǎn mào le， xiǎng qǐng yì tiān jià。",
+      "english": "I have caught a cold and would like a day off.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "你发烧了吗？要不要去看医生？",
+      "pinyin": "nǐ fā shāo le ma？ yào bu yào qù kàn yī shēng？",
+      "english": "Do you have a fever? Would you like to see a doctor?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "没有发烧。我先休息一下，不舒服就去看医生。",
+      "pinyin": "méi yǒu fā shāo。 wǒ xiān xiū xi yí xià， bù shū fu jiù qù kàn yī shēng。",
+      "english": "I do not have a fever. I will rest first and see a doctor if I feel unwell.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l5-b1",
+      "prompt": "Build: “My foot no longer hurts.”",
+      "english": "My foot no longer hurts.",
+      "tokens": [
+        {
+          "zh": "我的脚",
+          "pinyin": "wǒ de jiǎo"
+        },
+        {
+          "zh": "不",
+          "pinyin": "bù"
+        },
+        {
+          "zh": "疼",
+          "pinyin": "téng"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Sentence-final 了 makes the changed condition clear."
+    },
+    {
+      "id": "hsk3-l5-b2",
+      "prompt": "Build: “I exercised for half an hour.”",
+      "english": "I exercised for half an hour.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "锻炼了",
+          "pinyin": "duàn liàn le"
+        },
+        {
+          "zh": "半个",
+          "pinyin": "bàn gè"
+        },
+        {
+          "zh": "小时。",
+          "pinyin": "xiǎo shí。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The duration follows the action it measures."
+    },
+    {
+      "id": "hsk3-l5-b3",
+      "prompt": "Build: “He went swimming again yesterday.”",
+      "english": "He went swimming again yesterday.",
+      "tokens": [
+        {
+          "zh": "他",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "昨天",
+          "pinyin": "zuó tiān"
+        },
+        {
+          "zh": "又去",
+          "pinyin": "yòu qù"
+        },
+        {
+          "zh": "游泳了。",
+          "pinyin": "yóu yǒng le。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "又 refers to the repetition that already happened."
+    },
+    {
+      "id": "hsk3-l5-b4",
+      "prompt": "Build: “This table is a little lower than that one.”",
+      "english": "This table is a little lower than that one.",
+      "tokens": [
+        {
+          "zh": "这张桌子",
+          "pinyin": "zhè zhāng zhuō zi"
+        },
+        {
+          "zh": "比那张",
+          "pinyin": "bǐ nà zhāng"
+        },
+        {
+          "zh": "矮",
+          "pinyin": "ǎi"
+        },
+        {
+          "zh": "一点儿。",
+          "pinyin": "yì diǎn ér。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The degree of difference comes after the adjective."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "A changed state",
+      "prompt": "Your foot used to hurt, but it does not now.",
+      "sentenceBefore": "我的脚不疼",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "过",
+          "explanation": "过 marks experience rather than the end of this state."
+        },
+        {
+          "text": "得",
+          "explanation": "得 introduces a complement, not a changed situation."
+        },
+        {
+          "text": "了",
+          "explanation": "Sentence-final 了 marks the changed situation."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l5-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Future repetition",
+      "prompt": "Suggest another swim tomorrow.",
+      "sentenceBefore": "我们明天",
+      "sentenceAfter": "去游泳吧。",
+      "options": [
+        {
+          "text": "再",
+          "explanation": "再 introduces the proposed future repetition."
+        },
+        {
+          "text": "才",
+          "explanation": "才 would emphasize that the action happens only then."
+        },
+        {
+          "text": "又",
+          "explanation": "又 normally looks back at an already repeated event here."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l5-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "How long?",
+      "prompt": "How long did the speaker exercise?",
+      "audioText": "我早上锻炼了半个小时，然后回家洗澡。",
+      "options": [
+        {
+          "text": "一个小时",
+          "explanation": "The recording does not say a full hour."
+        },
+        {
+          "text": "半个小时",
+          "explanation": "The stated duration is half an hour."
+        },
+        {
+          "text": "两个小时",
+          "explanation": "The recording does not say two hours."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l5-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Listen for change",
+      "prompt": "How does the speaker feel today?",
+      "audioText": "昨天我的脚有点儿疼，今天不疼了。",
+      "options": [
+        {
+          "text": "今天又发烧了",
+          "explanation": "A fever is not mentioned in the recording."
+        },
+        {
+          "text": "今天比昨天疼",
+          "explanation": "The recording says the pain has stopped."
+        },
+        {
+          "text": "今天不疼了",
+          "explanation": "The foot no longer hurts today."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l5-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Look after a friend",
+      "prompt": "Suggest a sensible next step for a friend with a fever.",
+      "speakerLine": "我发烧了，有点儿不舒服。",
+      "options": [
+        {
+          "text": "你应该去看医生。",
+          "explanation": "This responds to the reported fever and discomfort."
+        },
+        {
+          "text": "你应该再跑一个小时。",
+          "explanation": "More running does not respond appropriately to the situation."
+        },
+        {
+          "text": "这张桌子比那张矮。",
+          "explanation": "A table comparison does not help your friend."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l5-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "A small improvement",
+      "prompt": "Say that you feel a little better than yesterday.",
+      "speakerLine": "你今天觉得怎么样？",
+      "options": [
+        {
+          "text": "今天很比昨天舒服。",
+          "explanation": "很 does not precede 比 in this comparison."
+        },
+        {
+          "text": "今天比昨天舒服一点儿。",
+          "explanation": "The degree after the adjective marks a small improvement."
+        },
+        {
+          "text": "今天比昨天一点儿舒服。",
+          "explanation": "The degree phrase belongs after 舒服."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l5-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l5-q1",
+      "prompt": "What has changed in 我的脚不疼了？",
+      "options": [
+        {
+          "text": "The speaker plans to walk tomorrow.",
+          "explanation": "No future walking plan is expressed."
+        },
+        {
+          "text": "The foot no longer hurts.",
+          "explanation": "不疼了 updates the earlier state of pain."
+        },
+        {
+          "text": "The foot has never hurt.",
+          "explanation": "The change marker does not mean never."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l5-q2",
+      "prompt": "Say “I exercised for an hour.”",
+      "options": [
+        {
+          "text": "我锻炼一个了小时。",
+          "explanation": "了 cannot split the number-measure phrase."
+        },
+        {
+          "text": "我一个小时锻炼了。",
+          "explanation": "This places the duration where a time frame would go."
+        },
+        {
+          "text": "我锻炼了一个小时。",
+          "explanation": "The duration follows the action it measures."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l5-q3",
+      "prompt": "Choose “went again yesterday.”",
+      "options": [
+        {
+          "text": "昨天又去了。",
+          "explanation": "又 looks back at an already repeated event."
+        },
+        {
+          "text": "明天再去。",
+          "explanation": "This is a future plan, not yesterday’s repetition."
+        },
+        {
+          "text": "昨天才去。",
+          "explanation": "才 emphasizes timing rather than repetition."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l5-q4",
+      "prompt": "Complete a natural small-difference comparison.",
+      "options": [
+        {
+          "text": "这张桌子一点儿比那张矮。",
+          "explanation": "The degree phrase belongs after the adjective."
+        },
+        {
+          "text": "这张桌子比那张矮一点儿。",
+          "explanation": "一点儿 follows the adjective for a small difference."
+        },
+        {
+          "text": "这张桌子比那张很矮。",
+          "explanation": "Do not use 很 in this ordinary 比 comparison."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l5-q5",
+      "prompt": "What does 越听越有意思 express?",
+      "options": [
+        {
+          "text": "It is not interesting at all.",
+          "explanation": "No negative meaning appears here."
+        },
+        {
+          "text": "I listened once yesterday.",
+          "explanation": "The pattern does not count one past event."
+        },
+        {
+          "text": "It becomes more interesting the more I listen.",
+          "explanation": "The two 越 phrases connect listening and interest."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l5-q6",
+      "prompt": "Choose the natural future suggestion.",
+      "options": [
+        {
+          "text": "明天我们再去吧。",
+          "explanation": "再 fits the suggested future repetition."
+        },
+        {
+          "text": "明天我们去了吧再。",
+          "explanation": "再 belongs before the action."
+        },
+        {
+          "text": "明天我们又去吧。",
+          "explanation": "又 normally points back to a repetition already realized here."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "meaning": "month, moon",
+      "focus": "Outer frame first, then two inner horizontals",
+      "strokeNote": "Left curve downward, top-right hook down, then two short inner bars.",
+      "paths": [
+        "M64 32 Q60 124 36 172",
+        "M64 36 L144 36 L144 168 L124 152",
+        "M64 84 L140 84",
+        "M60 120 L140 120"
+      ]
+    },
+    {
+      "hanzi": "目",
+      "pinyin": "mù",
+      "meaning": "eye",
+      "focus": "A tall frame enclosing two bars.",
+      "strokeNote": "Write the left upright, top-right frame, two inner bars, then the bottom.",
+      "paths": [
+        "M55 25 L55 180",
+        "M55 25 L145 25 L145 180",
+        "M55 75 L145 75",
+        "M55 125 L145 125",
+        "M55 180 L145 180"
+      ]
+    },
+    {
+      "hanzi": "休",
+      "pinyin": "xiū",
+      "meaning": "rest",
+      "focus": "Person radical beside 木, a tree.",
+      "strokeNote": "Write the left person radical, then the horizontal, vertical, and two branches of 木.",
+      "paths": [
+        "M65 28 L25 90",
+        "M45 70 L45 180",
+        "M80 75 L175 75",
+        "M125 30 L125 180",
+        "M125 75 L75 155",
+        "M125 75 L180 155"
+      ]
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "meaning": "white",
+      "focus": "A short falling stroke above a framed interior.",
+      "strokeNote": "Write the short top stroke, left side, top-right frame, inner bar, then the bottom.",
+      "paths": [
+        "M100 25 L80 50",
+        "M55 50 L55 175",
+        "M55 50 L150 50 L150 175",
+        "M55 110 L150 110",
+        "M55 175 L150 175"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "你应该休息一下。",
+      "pinyin": "nǐ yīng gāi xiū xi yí xià。",
+      "english": "You should take a rest.",
+      "context": "Offer a gentle suggestion."
+    },
+    {
+      "chinese": "今天比昨天舒服多了。",
+      "pinyin": "jīn tiān bǐ zuó tiān shū fu duō le。",
+      "english": "I feel much better today than yesterday.",
+      "context": "Describe an improvement."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l5-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l5-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 26 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l5-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l5-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l5-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l5-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l5-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l5-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l5-challenge",
+      "kind": "challenge",
+      "title": "Lesson 5 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

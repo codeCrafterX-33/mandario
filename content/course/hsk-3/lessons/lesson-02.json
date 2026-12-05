@@ -1,0 +1,1147 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-meet-me-by-the-library",
+  "number": 2,
+  "unitNumber": 1,
+  "title": "Meet me by the library",
+  "chinese": "在图书馆见面",
+  "pinyin": "zài tú shū guǎn jiàn miàn",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": true,
+  "subtitle": "Follow a route, find someone in a building, and explain the order of a busy afternoon.",
+  "goals": [
+    "Choose 来 or 去 from the speaker’s viewpoint.",
+    "Connect actions with 先…再…然后….",
+    "Tell someone when and where to meet."
+  ],
+  "words": [
+    {
+      "hanzi": "办公室",
+      "pinyin": "bàn gōng shì",
+      "meaning": "office",
+      "hint": "A room used for work.",
+      "pos": "",
+      "example": {
+        "zh": "他的办公室在三楼。",
+        "pinyin": "tā de bàn gōng shì zài sān lóu。",
+        "en": "His office is on the third floor."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "经理",
+      "pinyin": "jīng lǐ",
+      "meaning": "manager",
+      "hint": "A workplace role.",
+      "pos": "",
+      "example": {
+        "zh": "经理在办公室等你。",
+        "pinyin": "jīng lǐ zài bàn gōng shì děng nǐ。",
+        "en": "The manager is waiting for you in the office."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "同事",
+      "pinyin": "tóng shì",
+      "meaning": "colleague",
+      "hint": "Someone you work with.",
+      "pos": "",
+      "example": {
+        "zh": "我的同事也喜欢看书。",
+        "pinyin": "wǒ de tóng shì yě xǐ huan kàn shū。",
+        "en": "My colleague also enjoys reading."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "层",
+      "pinyin": "céng",
+      "meaning": "floor; storey; layer",
+      "hint": "Use with a number for a building floor.",
+      "pos": "",
+      "example": {
+        "zh": "图书馆一共有三层。",
+        "pinyin": "tú shū guǎn yí gòng yǒu sān céng。",
+        "en": "The library has three floors in total."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "楼",
+      "pinyin": "lóu",
+      "meaning": "building; floor",
+      "hint": "三楼 means the third floor.",
+      "pos": "",
+      "example": {
+        "zh": "我们上楼去吧。",
+        "pinyin": "wǒ men shàng lóu qù ba。",
+        "en": "Let us go upstairs."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "电梯",
+      "pinyin": "diàn tī",
+      "meaning": "lift; elevator",
+      "hint": "Use 坐 to say you take it.",
+      "pos": "",
+      "example": {
+        "zh": "我们坐电梯上楼。",
+        "pinyin": "wǒ men zuò diàn tī shàng lóu。",
+        "en": "We take the lift upstairs."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "地铁",
+      "pinyin": "dì tiě",
+      "meaning": "metro; subway",
+      "hint": "Use 坐 for travelling by metro.",
+      "pos": "",
+      "example": {
+        "zh": "我坐地铁去图书馆。",
+        "pinyin": "wǒ zuò dì tiě qù tú shū guǎn。",
+        "en": "I take the metro to the library."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "附近",
+      "pinyin": "fù jìn",
+      "meaning": "nearby; vicinity",
+      "hint": "Place it after a place name.",
+      "pos": "",
+      "example": {
+        "zh": "图书馆附近有银行。",
+        "pinyin": "tú shū guǎn fù jìn yǒu yín háng。",
+        "en": "There is a bank near the library."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "街道",
+      "pinyin": "jiē dào",
+      "meaning": "street",
+      "hint": "A street in a town or city.",
+      "pos": "",
+      "example": {
+        "zh": "这条街道很安静。",
+        "pinyin": "zhè tiáo jiē dào hěn ān jìng。",
+        "en": "This street is quiet."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "银行",
+      "pinyin": "yín háng",
+      "meaning": "bank",
+      "hint": "行 is háng in 银行.",
+      "pos": "",
+      "example": {
+        "zh": "银行在图书馆左边。",
+        "pinyin": "yín háng zài tú shū guǎn zuǒ biān。",
+        "en": "The bank is to the left of the library."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "图书馆",
+      "pinyin": "tú shū guǎn",
+      "meaning": "library",
+      "hint": "A place to borrow and read books.",
+      "pos": "",
+      "example": {
+        "zh": "我们在图书馆门口见面。",
+        "pinyin": "wǒ men zài tú shū guǎn mén kǒu jiàn miàn。",
+        "en": "We meet at the library entrance."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "meaning": "meet; pick up",
+      "hint": "Use for meeting someone arriving.",
+      "pos": "",
+      "example": {
+        "zh": "我去地铁站接你。",
+        "pinyin": "wǒ qù dì tiě zhàn jiē nǐ。",
+        "en": "I will meet you at the metro station."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "经过",
+      "pinyin": "jīng guò",
+      "meaning": "pass through; go past",
+      "hint": "Name a place along the route.",
+      "pos": "",
+      "example": {
+        "zh": "去图书馆要经过银行。",
+        "pinyin": "qù tú shū guǎn yào jīng guò yín háng。",
+        "en": "You pass the bank on the way to the library."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "然后",
+      "pinyin": "rán hòu",
+      "meaning": "then; after that",
+      "hint": "Connect the next action.",
+      "pos": "",
+      "example": {
+        "zh": "先去银行，然后去图书馆。",
+        "pinyin": "xiān qù yín háng， rán hòu qù tú shū guǎn。",
+        "en": "Go to the bank first, then the library."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "meaning": "first",
+      "hint": "Put before the first action.",
+      "pos": "",
+      "example": {
+        "zh": "我们先在门口等一下。",
+        "pinyin": "wǒ men xiān zài mén kǒu děng yí xià。",
+        "en": "Let us wait at the entrance first."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "离开",
+      "pinyin": "lí kāi",
+      "meaning": "leave",
+      "hint": "Use with the place being left.",
+      "pos": "",
+      "example": {
+        "zh": "我三点离开办公室。",
+        "pinyin": "wǒ sān diǎn lí kāi bàn gōng shì。",
+        "en": "I leave the office at three."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "meaning": "long time",
+      "hint": "Use 多久 to ask about duration.",
+      "pos": "",
+      "example": {
+        "zh": "你等了多久？",
+        "pinyin": "nǐ děng le duō jiǔ？",
+        "en": "How long have you waited?"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "meaning": "quarter of an hour",
+      "hint": "一刻 is fifteen minutes in clock time.",
+      "pos": "",
+      "example": {
+        "zh": "我们三点一刻见面。",
+        "pinyin": "wǒ men sān diǎn yí kè jiàn miàn。",
+        "en": "We meet at a quarter past three."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "接着",
+      "pinyin": "jiē zhe",
+      "meaning": "next; carry on",
+      "hint": "着 is light in this sequence word.",
+      "pos": "",
+      "example": {
+        "zh": "他先上楼，接着走进办公室。",
+        "pinyin": "tā xiān shàng lóu， jiē zhe zǒu jìn bàn gōng shì。",
+        "en": "He goes upstairs first, then walks into the office."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "马上",
+      "pinyin": "mǎ shàng",
+      "meaning": "right away; very soon",
+      "hint": "Indicates little waiting time.",
+      "pos": "",
+      "example": {
+        "zh": "我马上下来。",
+        "pinyin": "wǒ mǎ shàng xià lái。",
+        "en": "I will come down right away."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiàn miàn",
+      "meaning": "meet",
+      "hint": "Use 跟 or 和 to name who you meet.",
+      "pos": "",
+      "example": {
+        "zh": "下午我跟同事见面。",
+        "pinyin": "xià wǔ wǒ gēn tóng shì jiàn miàn。",
+        "en": "I am meeting a colleague this afternoon."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "会议",
+      "pinyin": "huì yì",
+      "meaning": "meeting; conference",
+      "hint": "An organized discussion at work.",
+      "pos": "",
+      "example": {
+        "zh": "会议三点结束。",
+        "pinyin": "huì yì sān diǎn jié shù。",
+        "en": "The meeting ends at three."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "门口",
+      "pinyin": "mén kǒu",
+      "meaning": "entrance; doorway",
+      "hint": "A useful place to arrange a meeting.",
+      "pos": "",
+      "example": {
+        "zh": "我在门口等你。",
+        "pinyin": "wǒ zài mén kǒu děng nǐ。",
+        "en": "I am waiting for you at the entrance."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "meaning": "with; follow",
+      "hint": "Use to name the person you do something with.",
+      "example": {
+        "zh": "我跟朋友在门口见面。",
+        "pinyin": "wǒ gēn péng yǒu zài mén kǒu jiàn miàn。",
+        "en": "I meet my friend at the entrance."
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dt4lwkxz4/image/upload/v1796494812/mandario/course-images/hsk-3/meeting-b45ddcf579ee.webp",
+        "alt": "Two friends meeting outside a library beside a city street."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l2-g1",
+      "title": "Direction from your viewpoint: 来 / 去",
+      "formula": "verb of movement + 来 / 去",
+      "summary": "来 moves toward the speaker or the reference point adopted in the conversation. 去 moves away from it. Keep the viewpoint consistent when telling someone to come up or go down.",
+      "examples": [
+        {
+          "zh": "我在楼上，你上来吧。",
+          "pinyin": "wǒ zài lóu shàng， nǐ shàng lái ba。",
+          "en": "I am upstairs. Come up."
+        },
+        {
+          "zh": "同事在楼下，我下去接他。",
+          "pinyin": "tóng shì zài lóu xià， wǒ xià qù jiē tā。",
+          "en": "My colleague is downstairs. I will go down to meet him."
+        }
+      ],
+      "watchOut": "With a destination object, place it before 来 or 去: 进办公室来。"
+    },
+    {
+      "id": "hsk3-l2-g2",
+      "title": "A clear route: 先…再…然后…",
+      "formula": "先 + action， 再 + action， 然后 + action",
+      "summary": "Use these words to make a planned order clear. 再 introduces the next action, while 然后 can introduce a further step or simply connect two actions.",
+      "examples": [
+        {
+          "zh": "先坐地铁，再走到银行，然后去图书馆。",
+          "pinyin": "xiān zuò dì tiě， zài zǒu dào yín háng， rán hòu qù tú shū guǎn。",
+          "en": "First take the metro, then walk to the bank, and then go to the library."
+        },
+        {
+          "zh": "我先去接同事，然后回办公室。",
+          "pinyin": "wǒ xiān qù jiē tóng shì， rán hòu huí bàn gōng shì。",
+          "en": "I will pick up my colleague first and then return to the office."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l2-g3",
+      "title": "A quarter past: 点 + 一刻 / 三刻",
+      "formula": "hour + 点 + 一刻 / 三刻",
+      "summary": "一刻 is fifteen minutes and 三刻 is forty-five minutes after the named hour. For thirty minutes, use 半. Keep clock time separate from duration.",
+      "examples": [
+        {
+          "zh": "我们三点一刻在门口见面。",
+          "pinyin": "wǒ men sān diǎn yí kè zài mén kǒu jiàn miàn。",
+          "en": "We meet at the entrance at a quarter past three."
+        },
+        {
+          "zh": "会议三点三刻结束。",
+          "pinyin": "huì yì sān diǎn sān kè jié shù。",
+          "en": "The meeting ends at a quarter to four."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l2-g4",
+      "title": "A rhetorical question: 能不…吗？",
+      "formula": "能 + 不 + verb phrase + 吗？",
+      "summary": "A question with 能不 often expects agreement with the opposite of its negative form. The situation makes the implied answer clear; it is not a neutral request for information.",
+      "examples": [
+        {
+          "zh": "你一直在等我，我能不着急吗？",
+          "pinyin": "nǐ yì zhí zài děng wǒ， wǒ néng bù zháo jí ma？",
+          "en": "You have been waiting for me. How could I not be anxious?"
+        },
+        {
+          "zh": "同事帮了我这么多，我能不谢谢他吗？",
+          "pinyin": "tóng shì bāng le wǒ zhè me duō， wǒ néng bú xiè xiè tā ma？",
+          "en": "My colleague helped me so much. How could I not thank him?"
+        }
+      ],
+      "watchOut": "This pattern can sound emphatic. Use an ordinary question when you genuinely do not know the answer."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Hear the point of view",
+    "tipBody": "上来。上去。下来。下去。",
+    "tipAudioText": "上来。上去。下来。下去。",
+    "items": [
+      {
+        "id": "hsk3-l2-sound1",
+        "label": "come up",
+        "badge": "1",
+        "chinese": "上来",
+        "pinyin": "shàng lái",
+        "meaning": "come up",
+        "hint": "来 points toward the speaker upstairs."
+      },
+      {
+        "id": "hsk3-l2-sound2",
+        "label": "go up",
+        "badge": "2",
+        "chinese": "上去",
+        "pinyin": "shàng qù",
+        "meaning": "go up",
+        "hint": "去 points away from the speaker downstairs."
+      },
+      {
+        "id": "hsk3-l2-sound3",
+        "label": "a quarter past three",
+        "badge": "3",
+        "chinese": "三点一刻",
+        "pinyin": "sān diǎn yí kè",
+        "meaning": "a quarter past three",
+        "hint": "Keep 一刻 together as fifteen minutes."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "先 + action + 然后 + action",
+    "slots": [
+      {
+        "id": "first",
+        "label": "First stop",
+        "options": [
+          {
+            "zh": "去银行",
+            "pinyin": "qù yín háng",
+            "en": "go to the bank"
+          },
+          {
+            "zh": "去图书馆",
+            "pinyin": "qù tú shū guǎn",
+            "en": "go to the library"
+          }
+        ]
+      },
+      {
+        "id": "next",
+        "label": "Next action",
+        "options": [
+          {
+            "zh": "回家",
+            "pinyin": "huí jiā",
+            "en": "return home"
+          },
+          {
+            "zh": "去办公室",
+            "pinyin": "qù bàn gōng shì",
+            "en": "go to the office"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我们先{first}，然后{next}。",
+    "pinyinTemplate": "wǒ men xiān {first}, rán hòu {next}.",
+    "enTemplate": "First we {first}, then we {next}.",
+    "noteTitle": "Try every combination",
+    "noteBody": "先 introduces your first stop. 然后 connects the next part of your route."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A message from downstairs",
+      "setting": "You arrive at a colleague’s building.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你到哪儿了？",
+          "pinyin": "nǐ dào nǎ ér le？",
+          "english": "Where have you got to?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我在楼下，你的办公室在几楼？",
+          "pinyin": "wǒ zài lóu xià， nǐ de bàn gōng shì zài jǐ lóu？",
+          "english": "I am downstairs. What floor is your office on?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "三楼。你坐电梯上来吧。",
+          "pinyin": "sān lóu。 nǐ zuò diàn tī shàng lái ba。",
+          "english": "The third floor. Come up in the lift."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好，我马上上来。",
+          "pinyin": "hǎo， wǒ mǎ shàng shàng lái。",
+          "english": "All right. I will come up right away.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · An afternoon route",
+      "setting": "Two friends arrange a meeting after work.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "会议几点结束？",
+          "pinyin": "huì yì jǐ diǎn jié shù？",
+          "english": "What time does the meeting end?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "三点。我先去银行，然后去图书馆。",
+          "pinyin": "sān diǎn。 wǒ xiān qù yín háng， rán hòu qù tú shū guǎn。",
+          "english": "At three. I will go to the bank first and then to the library.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "那我们三点一刻在图书馆门口见面吧。",
+          "pinyin": "nà wǒ men sān diǎn yí kè zài tú shū guǎn mén kǒu jiàn miàn ba。",
+          "english": "Then let us meet at the library entrance at a quarter past three."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好。我会在门口等你。",
+          "pinyin": "hǎo。 wǒ huì zài mén kǒu děng nǐ。",
+          "english": "All right. I will wait for you at the entrance.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你到哪儿了？",
+      "pinyin": "nǐ dào nǎ ér le？",
+      "english": "Where have you got to?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我在楼下，你的办公室在几楼？",
+      "pinyin": "wǒ zài lóu xià， nǐ de bàn gōng shì zài jǐ lóu？",
+      "english": "I am downstairs. What floor is your office on?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "三楼。你坐电梯上来吧。",
+      "pinyin": "sān lóu。 nǐ zuò diàn tī shàng lái ba。",
+      "english": "The third floor. Come up in the lift."
+    },
+    {
+      "speaker": "You",
+      "chinese": "好，我马上上来。",
+      "pinyin": "hǎo， wǒ mǎ shàng shàng lái。",
+      "english": "All right. I will come up right away.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l2-b1",
+      "prompt": "Build: “I am upstairs. Come up.”",
+      "english": "I am upstairs. Come up.",
+      "tokens": [
+        {
+          "zh": "我在楼上，",
+          "pinyin": "wǒ zài lóu shàng，"
+        },
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "上来",
+          "pinyin": "shàng lái"
+        },
+        {
+          "zh": "吧。",
+          "pinyin": "ba。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "来 points toward the speaker upstairs."
+    },
+    {
+      "id": "hsk3-l2-b2",
+      "prompt": "Build: “I will go down to meet you.”",
+      "english": "I will go down to meet you.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "下去",
+          "pinyin": "xià qù"
+        },
+        {
+          "zh": "接",
+          "pinyin": "jiē"
+        },
+        {
+          "zh": "你。",
+          "pinyin": "nǐ。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "下去 moves away from the speaker’s current upstairs position."
+    },
+    {
+      "id": "hsk3-l2-b3",
+      "prompt": "Build: “Go to the bank first, then the library.”",
+      "english": "Go to the bank first, then the library.",
+      "tokens": [
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "去银行，",
+          "pinyin": "qù yín háng，"
+        },
+        {
+          "zh": "然后",
+          "pinyin": "rán hòu"
+        },
+        {
+          "zh": "去图书馆。",
+          "pinyin": "qù tú shū guǎn。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "先 and 然后 connect the two stops."
+    },
+    {
+      "id": "hsk3-l2-b4",
+      "prompt": "Build: “We meet at a quarter past three.”",
+      "english": "We meet at a quarter past three.",
+      "tokens": [
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "三点一刻",
+          "pinyin": "sān diǎn yí kè"
+        },
+        {
+          "zh": "见面。",
+          "pinyin": "jiàn miàn。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Place clock time before the action."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Direction",
+      "prompt": "You are upstairs, calling a friend below.",
+      "sentenceBefore": "我在楼上，你上",
+      "sentenceAfter": "吧。",
+      "options": [
+        {
+          "text": "来",
+          "explanation": "来 brings the friend toward your upstairs position."
+        },
+        {
+          "text": "去",
+          "explanation": "去 would point away from the speaker."
+        },
+        {
+          "text": "过",
+          "explanation": "过 does not express movement toward you."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l2-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Sequence",
+      "prompt": "Connect the second stop.",
+      "sentenceBefore": "我们先去银行，",
+      "sentenceAfter": "去图书馆。",
+      "options": [
+        {
+          "text": "附近",
+          "explanation": "附近 names a nearby area, not a sequence."
+        },
+        {
+          "text": "然后",
+          "explanation": "然后 connects the next action in order."
+        },
+        {
+          "text": "多久",
+          "explanation": "多久 asks about duration, not the next action."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l2-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Find the floor",
+      "prompt": "Which floor is the office on?",
+      "audioText": "经理的办公室在三楼，你可以坐电梯上去。",
+      "options": [
+        {
+          "text": "一楼",
+          "explanation": "The speaker does not name the first floor."
+        },
+        {
+          "text": "三楼",
+          "explanation": "The office is on the third floor."
+        },
+        {
+          "text": "楼下",
+          "explanation": "The route goes upstairs rather than downstairs."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l2-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Meeting time",
+      "prompt": "Choose the agreed time.",
+      "audioText": "我们三点一刻在图书馆门口见面。",
+      "options": [
+        {
+          "text": "三点",
+          "explanation": "This omits the extra fifteen minutes."
+        },
+        {
+          "text": "三点半",
+          "explanation": "半 is thirty minutes, not fifteen."
+        },
+        {
+          "text": "三点一刻",
+          "explanation": "一刻 means fifteen minutes after three."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l2-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Pick someone up",
+      "prompt": "You are upstairs. Offer to meet your friend below.",
+      "speakerLine": "我已经到楼下了。",
+      "options": [
+        {
+          "text": "我马上下去接你。",
+          "explanation": "You go down from your current position to meet them."
+        },
+        {
+          "text": "你在三楼等我。",
+          "explanation": "The friend has just said they are downstairs."
+        },
+        {
+          "text": "我昨天见过经理。",
+          "explanation": "A past meeting does not respond to their arrival."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l2-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Find a nearby place",
+      "prompt": "Point your friend toward the bank.",
+      "speakerLine": "附近有银行吗？",
+      "options": [
+        {
+          "text": "有，在图书馆左边。",
+          "explanation": "This confirms the bank and gives its location."
+        },
+        {
+          "text": "我等了很久。",
+          "explanation": "Waiting time does not answer where the bank is."
+        },
+        {
+          "text": "三点一刻见。",
+          "explanation": "A meeting time does not locate the bank."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l2-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l2-q1",
+      "prompt": "You are upstairs. Invite a friend downstairs to your floor.",
+      "options": [
+        {
+          "text": "你上来吧。",
+          "explanation": "来 points toward your upstairs position."
+        },
+        {
+          "text": "你上去吧。",
+          "explanation": "去 points away from the speaker."
+        },
+        {
+          "text": "你下来吧。",
+          "explanation": "下 would bring the friend downward rather than upward."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l2-q2",
+      "prompt": "You are upstairs and will meet a friend at the entrance below.",
+      "options": [
+        {
+          "text": "我上去接你。",
+          "explanation": "上 moves in the wrong direction."
+        },
+        {
+          "text": "我下去接你。",
+          "explanation": "下去 moves down away from your current position."
+        },
+        {
+          "text": "我下来上楼。",
+          "explanation": "This combines contradictory movements for this situation."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l2-q3",
+      "prompt": "Which time is 三点三刻？",
+      "options": [
+        {
+          "text": "三点半",
+          "explanation": "Half past three is thirty minutes after three."
+        },
+        {
+          "text": "三点一刻",
+          "explanation": "A quarter past three is fifteen minutes after three."
+        },
+        {
+          "text": "三点四十五分",
+          "explanation": "三刻 is forty-five minutes after the hour."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l2-q4",
+      "prompt": "Choose a clear two-stop route.",
+      "options": [
+        {
+          "text": "先去银行，然后去图书馆。",
+          "explanation": "先 introduces the first stop and 然后 the next."
+        },
+        {
+          "text": "然后先银行去图书馆。",
+          "explanation": "The place and action order is incomplete."
+        },
+        {
+          "text": "去然后银行先图书馆。",
+          "explanation": "Sequence words belong before complete actions."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l2-q5",
+      "prompt": "In 我能不谢谢他吗？, the speaker most likely means…",
+      "options": [
+        {
+          "text": "I should thank him.",
+          "explanation": "The rhetorical question implies that thanks are clearly due."
+        },
+        {
+          "text": "I cannot say thank you in Chinese.",
+          "explanation": "The question is not about language ability."
+        },
+        {
+          "text": "He should wait downstairs.",
+          "explanation": "No waiting location is expressed."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l2-q6",
+      "prompt": "Your friend asks where to meet. Choose the useful answer.",
+      "options": [
+        {
+          "text": "在图书馆门口。",
+          "explanation": "This names a specific meeting place."
+        },
+        {
+          "text": "我很喜欢看书。",
+          "explanation": "A reading preference does not identify a meeting place."
+        },
+        {
+          "text": "他等了半个小时。",
+          "explanation": "A waiting duration does not answer where."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "door",
+      "focus": "Dot, left upright, then outer frame.",
+      "strokeNote": "The last stroke makes the top-right corner and finishes with a hook.",
+      "paths": [
+        "M80 30 L95 47",
+        "M55 60 L55 175",
+        "M107 45 L160 45 L160 175 L142 158"
+      ]
+    },
+    {
+      "hanzi": "入",
+      "pinyin": "rù",
+      "meaning": "enter",
+      "focus": "Two falling strokes meeting near the top.",
+      "strokeNote": "A short left-falling stroke meets the longer right-falling stroke.",
+      "paths": [
+        "M100 45 Q80 120 30 170",
+        "M85 25 Q110 115 175 175"
+      ]
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "up; above",
+      "focus": "Two horizontal strokes with one upright.",
+      "strokeNote": "Write the upright, the short upper horizontal to its right, then the long baseline.",
+      "paths": [
+        "M90 28 L90 155",
+        "M90 75 L155 75",
+        "M30 155 L175 155"
+      ]
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "meaning": "under, down",
+      "focus": "Top bar, vertical stem, right dot",
+      "strokeNote": "Top horizontal, center vertical down, then right dot.",
+      "paths": [
+        "M32 40 L168 40",
+        "M96 40 L96 172",
+        "M96 88 L148 116"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我马上下去接你。",
+      "pinyin": "wǒ mǎ shàng xià qù jiē nǐ。",
+      "english": "I will come down to meet you right away.",
+      "context": "Respond to an arriving friend."
+    },
+    {
+      "chinese": "我们在门口见面吧。",
+      "pinyin": "wǒ men zài mén kǒu jiàn miàn ba。",
+      "english": "Let us meet at the entrance.",
+      "context": "Choose a clear meeting point."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l2-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l2-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 24 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l2-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l2-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l2-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l2-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l2-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l2-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l2-challenge",
+      "kind": "challenge",
+      "title": "Lesson 2 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

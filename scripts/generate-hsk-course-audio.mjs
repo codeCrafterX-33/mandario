@@ -26,6 +26,13 @@ const execFileAsync = promisify(execFile);
 const ROOT = path.resolve(import.meta.dirname, "..");
 
 const TRACK_CONFIGS = {
+  "hsk-3": {
+    lessonsDir: path.join(ROOT, "content", "course", "hsk-3", "lessons"),
+    manifestPath: path.join(ROOT, "content", "course", "hsk-3", "audio-manifest.json"),
+    outDir: path.join(ROOT, "public", "audio", "hsk-3"),
+    publicPrefix: "/audio/hsk-3/", filePrefix: "hsk3-",
+    checkpointPath: path.join(ROOT, "tmp", "azure-dragonhd-hsk3-checkpoint.json"),
+  },
   "hsk-2": {
     lessonsDir: path.join(ROOT, "content", "course", "hsk-2", "lessons"),
     manifestPath: path.join(ROOT, "content", "course", "hsk-2", "audio-manifest.json"),
@@ -199,7 +206,7 @@ function formatSsmlText(text) {
   return escapeXml(text);
 }
 
-const ISOLATED_PRONUNCIATIONS = { "你": "ni 3", "我": "wo 3", "得": "de 5", "过": "guo 5", "长": "chang 2", "着": "zhe 5", "只": "zhi 3" };
+const ISOLATED_PRONUNCIATIONS = { "你": "ni 3", "我": "wo 3", "得": "de 5", "过": "guo 5", "长": "chang 2", "着": "zhe 5", "只": "zhi 3", "地": "de 5", "教": "jiao 1", "啊": "a 5" };
 
 export function buildAzureSsml(voice, text) {
   const pronunciation = ISOLATED_PRONUNCIATIONS[text];

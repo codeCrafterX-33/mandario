@@ -10,7 +10,7 @@ import sharp from 'sharp';
 
 config({ path: ['.env.local', '.env'], quiet: true });
 const track = process.argv.find(arg => arg.startsWith('--track='))?.slice(8);
-if (!['elementary-1', 'hsk-1', 'hsk-2'].includes(track)) throw new Error('Pass a supported --track');
+if (!['elementary-1', 'hsk-1', 'hsk-2', 'hsk-3'].includes(track)) throw new Error('Pass a supported --track');
 const cloud = process.env.CLOUDINARY_CLOUD_NAME;
 const key = process.env.CLOUDINARY_API_KEY;
 const secret = process.env.CLOUDINARY_API_SECRET;
