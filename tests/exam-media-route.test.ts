@@ -103,7 +103,7 @@ test("exam media middleware returns 503 without Clerk while preserving public lo
   const response = middleware.default(new NextRequest("http://localhost/api/exam-media/h10901/q1.webp"), {});
   assert.equal(response.status, 503);
   assert.deepEqual(await response.json(), { error: "Account access is unavailable." });
-  const preview = middleware.default(new NextRequest("http://localhost/learn"), {});
+  const preview = middleware.default(new NextRequest("http://localhost/hsk-exams"), {});
   assert.equal(preview.headers.get("x-middleware-next"), "1");
 });
 

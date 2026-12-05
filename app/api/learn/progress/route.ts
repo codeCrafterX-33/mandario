@@ -9,20 +9,12 @@ export const runtime = "nodejs";
 
 export async function GET() {
   if (!isDatabaseConfigured() || !isClerkConfigured()) {
-    return NextResponse.json({
-      authenticated: false,
-      progress: {},
-      savedWords: [],
-    });
+    return NextResponse.json({ error: "Account access is unavailable." }, { status: 503 });
   }
 
   const userId = await syncCurrentClerkUser();
   if (!userId) {
-    return NextResponse.json({
-      authenticated: false,
-      progress: {},
-      savedWords: [],
-    });
+    return NextResponse.json({ error: "Sign in required." }, { status: 401 });
   }
 
   const [rows, savedRows] = await Promise.all([
@@ -51,7 +43,7 @@ export async function GET() {
 
 export async function POST(request: Request) {
   if (!isDatabaseConfigured() || !isClerkConfigured()) {
-    return NextResponse.json({ synced: false }, { status: 200 });
+    return NextResponse.json({ error: "Account access is unavailable." }, { status: 503 });
   }
 
   const userId = await syncCurrentClerkUser();

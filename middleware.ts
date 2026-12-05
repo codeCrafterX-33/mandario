@@ -7,6 +7,8 @@ const isProtectedRoute = createRouteMatcher([
   "/exam/:slug/attempt(.*)",
   "/exam/:slug/questions(.*)",
   "/results(.*)",
+  "/learn(.*)",
+  "/api/learn/progress(.*)",
   "/profile(.*)",
   "/vocabulary(.*)",
   "/admin(.*)",
@@ -17,6 +19,10 @@ const isProtectedRoute = createRouteMatcher([
 
 const handler = clerkMiddleware(async (auth, req) => {
   if (isProtectedRoute(req)) {
+    if (req.nextUrl.pathname.startsWith("/api/")) {
+      const { userId } = await auth();
+      if (!userId) return NextResponse.json({ error: "Sign in required." }, { status: 401 });
+    }
     await auth.protect();
   }
 });
