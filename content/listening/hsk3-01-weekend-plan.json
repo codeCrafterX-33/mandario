@@ -1,0 +1,216 @@
+{
+  "title": "Ready for the mountain",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-a-plan-worth-making",
+  "audioKey": "dialogue:hsk3-01-weekend-plan",
+  "targetSeconds": 100,
+  "lines": [
+    [
+      "Lin",
+      "周末你打算做什么？我想和你一起去爬山，听说从这儿坐车一个小时就到了。",
+      "zhōu mò nǐ dǎ suàn zuò shén me ？ wǒ xiǎng hé nǐ yì qǐ qù pá shān ， tīng shuō cóng zhè ér zuò chē yí gè xiǎo shí jiù dào le 。",
+      "What are you planning to do this weekend? I want to go hiking with you. I hear it is only an hour from here by bus."
+    ],
+    [
+      "Chen",
+      "我也想去，可是作业还没写好，星期六要在家看书。星期天去可以吗？",
+      "Wǒ yě xiǎng qù, kěshì zuòyè hái méi xiě hǎo, xīngqīliù yào zài jiā kàn shū. Xīngqītiān qù kěyǐ ma?",
+      "I would like to go too, but I have not finished my homework and need to study at home on Saturday. Could we go on Sunday?"
+    ],
+    [
+      "Lin",
+      "可以。星期天早上八点出发怎么样？那时候不太热，爬山会舒服一点儿。",
+      "kě yǐ 。 xīng qī tiān zǎo shàng bā diǎn chū fā zěn me yàng ？ nà shí hòu bú tài rè ， pá shān huì shū fu yì diǎn ér 。",
+      "Sure. How about leaving at eight on Sunday morning? It will not be too hot then, so hiking will be more comfortable."
+    ],
+    [
+      "Chen",
+      "八点有点儿早。我得先去商店买水，八点半出发会不会太晚？",
+      "bā diǎn yǒu diǎn ér zǎo 。 wǒ děi xiān qù shāng diàn mǎi shuǐ ， bā diǎn bàn chū fā huì bu huì tài wǎn ？",
+      "Eight is a little early. I need to go to the shop to buy water first. Would leaving at half past eight be too late?"
+    ],
+    [
+      "Lin",
+      "不会太晚，不过你不用去买。我已经准备好四瓶水了，我们每人带两瓶。",
+      "bú huì tài wǎn ， bú guò nǐ bú yòng qù mǎi 。 wǒ yǐ jīng zhǔn bèi hǎo sì píng shuǐ le ， wǒ men měi rén dài liǎng píng 。",
+      "It would not be too late, but you do not need to buy any. I have already got four bottles ready; we can take two each."
+    ],
+    [
+      "Chen",
+      "那我就放心了。我带这个小包可以吗？爬山的时候，我一点儿也不想带行李箱。",
+      "nà wǒ jiù fàng xīn le 。 wǒ dài zhè gè xiǎo bāo kě yǐ ma ？ pá shān de shí hòu ， wǒ yì diǎn ér yě bù xiǎng dài xíng li xiāng 。",
+      "That is a relief. Can I take this small bag? I really do not want to take a suitcase on a hike."
+    ],
+    [
+      "Lin",
+      "可以。水和吃的放在包里就好。还有，出门以前，先看看天气。",
+      "kě yǐ 。 shuǐ hé chī de fàng zài bāo lǐ jiù hǎo 。 hái yǒu ， chū mén yǐ qián ， xiān kàn kàn tiān qì 。",
+      "Of course. Just put the water and food in the bag. Also, check the weather before going out."
+    ],
+    [
+      "Chen",
+      "我看过了，星期六一直下雨，星期天上午是晴天，下午可能下雨。",
+      "wǒ kàn guò le ， xīng qī liù yì zhí xià yǔ ， xīng qī tiān shàng wǔ shì qíng tiān ， xià wǔ kě néng xià yǔ 。",
+      "I have checked. It will rain all day on Saturday. Sunday morning will be sunny, but it may rain in the afternoon."
+    ],
+    [
+      "Lin",
+      "那我们中午就回来，在家吃午饭。你觉得怎么样？",
+      "Nà wǒmen zhōngwǔ jiù huílái, zài jiā chī wǔfàn. Nǐ juéde zěnmeyàng?",
+      "Then let us come back at noon and have lunch at home. What do you think?"
+    ],
+    [
+      "Chen",
+      "好，你带地图了吗？上次我自己去的时候，一张地图也没带，走了很长时间。",
+      "Hǎo, nǐ dài dìtú le ma? Shàng cì wǒ zìjǐ qù de shíhou, yì zhāng dìtú yě méi dài, zǒu le hěn cháng shíjiān.",
+      "Okay. Have you brought a map? Last time I went by myself, I did not bring a single map and spent a long time walking."
+    ],
+    [
+      "Lin",
+      "地图已经放在我的包里了。这次你和我一起走，别着急，也要小心。",
+      "dì tú yǐ jīng fàng zài wǒ de bāo lǐ le 。 zhè cì nǐ hé wǒ yì qǐ zǒu ， bié zháo jí ， yě yào xiǎo xīn 。",
+      "The map is already in my bag. Come with me this time. Do not rush, and take care."
+    ],
+    [
+      "Chen",
+      "好，我们在哪儿见面？在你家前面，还是在车站？",
+      "hǎo ， wǒ men zài nǎ ér jiàn miàn ？ zài nǐ jiā qián miàn ， hái shì zài chē zhàn ？",
+      "Okay. Where shall we meet: in front of your home or at the bus stop?"
+    ],
+    [
+      "Lin",
+      "在车站吧。你八点二十分到，我们八点半坐车出发。",
+      "zài chē zhàn ba 。 nǐ bā diǎn èr shí fēn dào ， wǒ men bā diǎn bàn zuò chē chū fā 。",
+      "At the bus stop. Get there at twenty past eight, and we will leave on the bus at half past eight."
+    ],
+    [
+      "Chen",
+      "好的，我走路去车站，十分钟就到。那我八点十分出门。",
+      "hǎo de ， wǒ zǒu lù qù chē zhàn ， shí fēn zhōng jiù dào 。 nà wǒ bā diǎn shí fēn chū mén 。",
+      "Got it. It only takes me ten minutes to walk to the bus stop, so I will leave home at ten past eight."
+    ],
+    [
+      "Lin",
+      "对，手机也要带。晚上你写好作业以后，给我打个电话，我们再看看天气。",
+      "duì ， shǒu jī yě yào dài 。 wǎn shàng nǐ xiě hǎo zuò yè yǐ hòu ， gěi wǒ dǎ gè diàn huà ， wǒ men zài kàn kàn tiān qì 。",
+      "Right. Bring your phone too. Call me tonight after you have finished your homework, and we will check the weather again."
+    ],
+    [
+      "Chen",
+      "没问题。现在我先写作业，再准备好包。星期天车站见！",
+      "méi wèn tí 。 xiàn zài wǒ xiān xiě zuò yè ， zài zhǔn bèi hǎo bāo 。 xīng qī tiān chē zhàn jiàn ！",
+      "No problem. I will do my homework first, then get my bag ready. See you at the bus stop on Sunday!"
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Why do they choose Sunday instead of Saturday?",
+      "options": [
+        "Chen has homework and studying to do.",
+        "Lin has to buy a new bag on Saturday.",
+        "The bus does not run on Saturday."
+      ],
+      "answer": 0,
+      "cue": "Chen explains what still needs to be done before the trip.",
+      "line": 1
+    },
+    {
+      "prompt": "What is the final plan for water?",
+      "options": [
+        "Chen will buy two bottles at the shop.",
+        "Lin will provide four bottles, two for each person.",
+        "They will buy all their water on the mountain."
+      ],
+      "answer": 1,
+      "cue": "Lin changes the shopping plan after explaining what is already prepared.",
+      "line": 4
+    },
+    {
+      "prompt": "Why will they return at noon?",
+      "options": [
+        "Chen has to work in the afternoon.",
+        "They cannot find a place to eat.",
+        "Rain is possible later on Sunday."
+      ],
+      "answer": 2,
+      "cue": "Connect the forecast with Lin’s proposed change to the return plan.",
+      "line": 8
+    },
+    {
+      "prompt": "他们最后决定几点、在哪儿见面？",
+      "options": [
+        "八点半，在Lin家前面。",
+        "八点二十分，在车站。",
+        "八点十分，在车站。"
+      ],
+      "answer": 1,
+      "cue": "Separate Chen’s time for leaving home from the meeting time and bus departure.",
+      "line": 12
+    },
+    {
+      "prompt": "What should Chen do before calling Lin tonight?",
+      "options": [
+        "Finish the homework.",
+        "Buy four bottles of water.",
+        "Walk to the bus stop."
+      ],
+      "answer": 0,
+      "cue": "Listen for the action placed before 以后 in Lin’s final reminder.",
+      "line": 14
+    }
+  ],
+  "starts": [
+    0,
+    6.823,
+    14.419,
+    20.914,
+    27.358,
+    33.414,
+    40.203,
+    47.022,
+    53.495,
+    57.827,
+    64.938,
+    71.149,
+    76.276,
+    81.282,
+    87.037,
+    93.201
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-01-weekend-plan-line-01",
+    "dialogue:hsk3-01-weekend-plan-line-02",
+    "dialogue:hsk3-01-weekend-plan-line-03",
+    "dialogue:hsk3-01-weekend-plan-line-04",
+    "dialogue:hsk3-01-weekend-plan-line-05",
+    "dialogue:hsk3-01-weekend-plan-line-06",
+    "dialogue:hsk3-01-weekend-plan-line-07",
+    "dialogue:hsk3-01-weekend-plan-line-08",
+    "dialogue:hsk3-01-weekend-plan-line-09",
+    "dialogue:hsk3-01-weekend-plan-line-10",
+    "dialogue:hsk3-01-weekend-plan-line-11",
+    "dialogue:hsk3-01-weekend-plan-line-12",
+    "dialogue:hsk3-01-weekend-plan-line-13",
+    "dialogue:hsk3-01-weekend-plan-line-14",
+    "dialogue:hsk3-01-weekend-plan-line-15",
+    "dialogue:hsk3-01-weekend-plan-line-16"
+  ],
+  "intentCues": [
+    "Ask about the weekend and suggest a hike an hour away by bus.",
+    "Explain your unfinished work and suggest Sunday instead.",
+    "Suggest leaving at eight and explain why an early start helps.",
+    "Explain why you need a later start and propose half past eight.",
+    "Accept the time and explain that there is already enough water for both of you.",
+    "Check whether a small bag is suitable and rule out a suitcase.",
+    "Say what to pack and remind your friend to check the weather.",
+    "Distinguish Saturday’s weather from Sunday morning and afternoon.",
+    "Suggest returning at noon and having lunch at home because of the afternoon forecast.",
+    "Check that your friend has a map and explain what went wrong on your last trip.",
+    "Reassure your friend that the map is ready and encourage careful walking.",
+    "Ask which of two meeting places to use.",
+    "Choose the bus stop and distinguish the meeting time from departure.",
+    "Work out when to leave home for the ten-minute walk.",
+    "Remind your friend about a phone and arrange an evening weather check.",
+    "Confirm the preparation order and the Sunday meeting."
+  ]
+}

@@ -5,6 +5,7 @@ import { listeningClipFilter, listeningLineRanges } from '../scripts/split-liste
 import { listeningEpisodes } from '../lib/listening-curriculum';
 import hsk1 from '../content/course/hsk-1/audio-manifest.json';
 import hsk2 from '../content/course/hsk-2/audio-manifest.json';
+import hsk3 from '../content/course/hsk-3/audio-manifest.json';
 
 test('cuts later in a recording remain audible after their fades', {
   skip: spawnSync('ffmpeg', ['-version']).status !== 0,
@@ -35,7 +36,7 @@ test('splitting rejects incomplete or invalid timestamps before cutting audio', 
 });
 
 test('every listening episode maps its spoken turns to unique hosted clips and retains its full recording', () => {
-  const manifests: Record<string, Record<string, string>> = { 'hsk-1': hsk1, 'hsk-2': hsk2 };
+  const manifests: Record<string, Record<string, string>> = { 'hsk-1': hsk1, 'hsk-2': hsk2, 'hsk-3': hsk3 };
   const keys = new Set<string>();
   for (const episode of listeningEpisodes) {
     const urls = manifests[episode.trackId];

@@ -7,6 +7,7 @@ import { isDatabaseConfigured, isClerkConfigured } from '@/lib/env-flags';
 import { prismadb } from '@/lib/prismadb';
 import hsk1AudioManifest from '@/content/course/hsk-1/audio-manifest.json';
 import hsk2AudioManifest from '@/content/course/hsk-2/audio-manifest.json';
+import hsk3AudioManifest from '@/content/course/hsk-3/audio-manifest.json';
 import { allCourseLessons, findChineseLesson } from '@/lib/chinese-course';
 import type { ListeningMeta, AssistanceMeta, SpeakingMeta } from '@/lib/listening-measurement';
 import { ListeningPractice } from './practice';
@@ -20,15 +21,16 @@ export default async function ListeningPage({ searchParams }: {
   searchParams: Promise<{ episode?: string; track?: string }>;
 }) {
   const query = await searchParams;
-  const availableTracks = (['hsk-1', 'hsk-2'] as const).filter(track =>
+  const manifests = { 'hsk-1': hsk1AudioManifest, 'hsk-2': hsk2AudioManifest, 'hsk-3': hsk3AudioManifest };
+  const availableTracks = (Object.keys(manifests) as Array<keyof typeof manifests>).filter(track =>
     listeningEpisodes.some(episode => episode.trackId === track),
   );
-  const trackId = query.track === 'hsk-2' && availableTracks.includes('hsk-2') ? 'hsk-2' : 'hsk-1';
+  const trackId = availableTracks.find(track => track === query.track) ?? 'hsk-1';
   const episodes = listeningEpisodes.filter(episode => episode.trackId === trackId);
   const episode = episodes[Number(query.episode ?? 1) - 1] ?? episodes[0];
   if (!episode) notFound();
   const levelLabel = 'HSK ' + trackId.slice(-1);
-  const manifest: Record<string, string> = trackId === 'hsk-2' ? hsk2AudioManifest : hsk1AudioManifest;
+  const manifest: Record<string, string> = manifests[trackId];
   const contentVersion = listeningContentVersion(episode);
   const { userId } = isClerkConfigured() ? await auth() : { userId: null };
   const canSave = Boolean(userId && isDatabaseConfigured());

@@ -86,7 +86,7 @@ test('All HSK 3 playback combinations have independent published recordings and 
   const manifest: Record<string, string> = read('audio-manifest.json');
   const clips: {role: 'female' | 'male'; text: string}[] = collectTrackClips('hsk-3');
   assert.ok(clips.length > 250);
-  assert.equal(Object.keys(manifest).length, clips.length);
+  assert.equal(Object.keys(manifest).filter(key => !key.startsWith('dialogue:')).length, clips.length);
   for (const {role, text} of clips) {
     const url = manifest[`${role}:${text}`];
     assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-3\/hsk3-.*\.mp3$/);

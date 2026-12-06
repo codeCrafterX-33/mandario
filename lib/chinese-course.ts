@@ -372,7 +372,10 @@ export const hsk2Lessons: ChineseLesson[] = ([hsk2Lesson01, hsk2Lesson02, hsk2Le
 
 export const hsk3Units = hsk3ManifestData.units as CourseUnit[];
 export const hsk3Lessons: ChineseLesson[] = ([hsk3Lesson01, hsk3Lesson02, hsk3Lesson03, hsk3Lesson04, hsk3Lesson05, hsk3Lesson06, hsk3Lesson07, hsk3Lesson08, hsk3Lesson09, hsk3Lesson10, hsk3Lesson11, hsk3Lesson12] as ChineseLesson[])
-  .map((lesson) => ({ ...lesson, trackId: 'hsk-3' as const }))
+  .map((lesson) => {
+    const episodes = readyListeningEpisodes.filter(episode => episode.trackId === 'hsk-3' && episode.prerequisite === lesson.slug);
+    return { ...lesson, trackId: 'hsk-3' as const, ...(episodes.length ? { listening: episodes[0], listeningEpisodes: episodes } : {}) };
+  })
   .sort((a, b) => a.number - b.number);
 
 export const courseTracks: Record<CourseTrackId, CourseTrack> = {

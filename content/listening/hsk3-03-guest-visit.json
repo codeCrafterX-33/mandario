@@ -1,0 +1,216 @@
+{
+  "title": "Getting ready for guests",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-a-table-that-welcomes",
+  "audioKey": "dialogue:hsk3-03-guest-visit",
+  "targetSeconds": 100,
+  "lines": [
+    [
+      "Lin",
+      "你来了，快进来吧！外面很热，你想先喝水还是喝茶？",
+      "Nǐ lái le, kuài jìnlái ba! Wàimiàn hěn rè, nǐ xiǎng xiān hē shuǐ háishi hē chá?",
+      "You are here. Come in! It is hot outside. Would you like water or tea first?"
+    ],
+    [
+      "Chen",
+      "我想喝水。我走了二十分钟，现在有点儿渴。冰箱里有水吗？",
+      "Wǒ xiǎng hē shuǐ. Wǒ zǒu le èrshí fēnzhōng, xiànzài yǒudiǎnr kě. Bīngxiāng lǐ yǒu shuǐ ma?",
+      "I would like water. I walked for twenty minutes and am a little thirsty now. Is there any water in the fridge?"
+    ],
+    [
+      "Lin",
+      "有，不过那瓶水是给我妹妹的。桌上放着一瓶水，你喝这瓶吧。",
+      "Yǒu, búguò nà píng shuǐ shì gěi wǒ mèimei de. Zhuō shàng fàngzhe yì píng shuǐ, nǐ hē zhè píng ba.",
+      "Yes, but that bottle is for my younger sister. There is a bottle on the table; have this one."
+    ],
+    [
+      "Chen",
+      "好，谢谢。桌子上还有这么多面包，今天一共有几个客人来？",
+      "Hǎo, xièxie. Zhuōzi shàng hái yǒu zhème duō miànbāo, jīntiān yí gòng yǒu jǐ ge kèrén lái?",
+      "Okay, thank you. There is so much bread on the table too. How many guests are coming today altogether?"
+    ],
+    [
+      "Lin",
+      "我请了你和两个同事。不过一个同事今天要工作，不能来了。",
+      "Wǒ qǐng le nǐ hé liǎng ge tóngshì. Búguò yí ge tóngshì jīntiān yào gōngzuò, bù néng lái le.",
+      "I invited you and two colleagues. But one colleague has to work today and cannot come."
+    ],
+    [
+      "Chen",
+      "那客人一共是两个人，对吧？你妹妹也跟我们一起吃饭吗？",
+      "Nà kèrén yí gòng shì liǎng ge rén, duì ba? Nǐ mèimei yě gēn wǒmen yìqǐ chī fàn ma?",
+      "So there are two guests altogether, right? Will your sister eat with us too?"
+    ],
+    [
+      "Lin",
+      "对，她下课以后就回来。我们可以先吃面包，或者等她回来再吃饭。",
+      "Duì, tā xià kè yǐhòu jiù huílái. Wǒmen kěyǐ xiān chī miànbāo, huòzhě děng tā huílái zài chī fàn.",
+      "Yes, she will come back after class. We can have bread first, or wait for her to return before eating a meal."
+    ],
+    [
+      "Chen",
+      "我还不饿，等她吧。可是桌上只有三双筷子，我们不是四个人吗？",
+      "Wǒ hái bú è, děng tā ba. Kěshì zhuō shàng zhǐ yǒu sān shuāng kuàizi, wǒmen bú shì sì ge rén ma?",
+      "I am not hungry yet. Let us wait for her. But there are only three pairs of chopsticks on the table. Aren’t there four of us?"
+    ],
+    [
+      "Lin",
+      "你说得对，我再拿一双。你先坐吧，门口站着的人是不是我同事？",
+      "Nǐ shuō de duì, wǒ zài ná yì shuāng. Nǐ xiān zuò ba, ménkǒu zhànzhe de rén shì bu shì wǒ tóngshì?",
+      "You are right. I will get another pair. Sit down first. Is the person standing at the entrance my colleague?"
+    ],
+    [
+      "Chen",
+      "不是，是送水果的人。他手里拿着很多水果，要你出去看一下。",
+      "Bú shì, shì sòng shuǐguǒ de rén. Tā shǒu lǐ názhe hěn duō shuǐguǒ, yào nǐ chūqu kàn yíxià.",
+      "No, it is the person delivering fruit. He is holding lots of fruit and wants you to go out and have a look."
+    ],
+    [
+      "Lin",
+      "好，我去看看。你想吃苹果还是面包？今天的水果都很新鲜。",
+      "Hǎo, wǒ qù kànkan. Nǐ xiǎng chī píngguǒ háishi miànbāo? Jīntiān de shuǐguǒ dōu hěn xīnxiān.",
+      "Okay, I will have a look. Would you like an apple or some bread? The fruit is all fresh today."
+    ],
+    [
+      "Chen",
+      "吃一点儿面包吧。苹果先放着，等大家到了再洗，我们一起吃。",
+      "Chī yìdiǎnr miànbāo ba. Píngguǒ xiān fàngzhe, děng dàjiā dào le zài xǐ, wǒmen yìqǐ chī.",
+      "I will have a little bread. Leave the apples for now and wash them when everyone arrives, so we can eat them together."
+    ],
+    [
+      "Lin",
+      "没问题。盘子已经洗干净了，在后面的桌上。我拿一个来放面包。",
+      "Méi wèntí. Pánzi yǐjīng xǐ gānjìng le, zài hòumiàn de zhuō shàng. Wǒ ná yí ge lái fàng miànbāo.",
+      "No problem. The plates are already washed and are on the table at the back. I will bring one for the bread."
+    ],
+    [
+      "Chen",
+      "你准备了这么多东西，大家会很高兴的。我能帮你做什么？",
+      "Nǐ zhǔnbèi le zhème duō dōngxi, dàjiā huì hěn gāoxìng de. Wǒ néng bāng nǐ zuò shénme?",
+      "You have prepared so much. Everyone will be happy. What can I help you with?"
+    ],
+    [
+      "Lin",
+      "帮我开一下门吧，我拿着水果，不方便。你的水还在桌上，先喝吧。",
+      "Bāng wǒ kāi yíxià mén ba, wǒ názhe shuǐguǒ, bù fāngbiàn. Nǐ de shuǐ hái zài zhuō shàng, xiān hē ba.",
+      "Please open the door for me. I am holding the fruit, so it is awkward. Your water is still on the table; have a drink first."
+    ],
+    [
+      "Chen",
+      "好，我来开门。等你同事和妹妹到了，我们四个人再一起吃饭。",
+      "Hǎo, wǒ lái kāi mén. Děng nǐ tóngshì hé mèimei dào le, wǒmen sì ge rén zài yìqǐ chī fàn.",
+      "Okay, I will open the door. When your colleague and sister arrive, the four of us will eat together."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Which water should Chen drink?",
+      "options": [
+        "The bottle on the table.",
+        "The bottle in the fridge.",
+        "Water brought by the colleague."
+      ],
+      "answer": 0,
+      "cue": "Lin explains that one bottle is reserved for someone else.",
+      "line": 2
+    },
+    {
+      "prompt": "Why is one invited guest not coming?",
+      "options": [
+        "The guest has a class.",
+        "The guest has to work.",
+        "The guest is not hungry."
+      ],
+      "answer": 1,
+      "cue": "Lin explains the change after describing the original invitations.",
+      "line": 4
+    },
+    {
+      "prompt": "How many pairs of chopsticks must Lin add?",
+      "options": [
+        "Three pairs.",
+        "Two pairs.",
+        "One pair."
+      ],
+      "answer": 2,
+      "cue": "Compare the three pairs on the table with the four people eating.",
+      "line": 8
+    },
+    {
+      "prompt": "门口站着的人是谁？",
+      "options": [
+        "林的妹妹。",
+        "送水果的人。",
+        "林的同事。"
+      ],
+      "answer": 1,
+      "cue": "Chen corrects Lin’s guess about the visitor.",
+      "line": 9
+    },
+    {
+      "prompt": "When will they eat the meal?",
+      "options": [
+        "After the colleague and sister arrive.",
+        "As soon as the fruit arrives.",
+        "Before the sister finishes class."
+      ],
+      "answer": 0,
+      "cue": "The final turn confirms who they are waiting for.",
+      "line": 15
+    }
+  ],
+  "starts": [
+    0,
+    6.448,
+    12.799,
+    19.366,
+    26.169,
+    32.41,
+    37.813,
+    45.441,
+    51.995,
+    58.883,
+    64.655,
+    71.09,
+    76.826,
+    82.38,
+    87.857,
+    93.112
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-03-guest-visit-line-01",
+    "dialogue:hsk3-03-guest-visit-line-02",
+    "dialogue:hsk3-03-guest-visit-line-03",
+    "dialogue:hsk3-03-guest-visit-line-04",
+    "dialogue:hsk3-03-guest-visit-line-05",
+    "dialogue:hsk3-03-guest-visit-line-06",
+    "dialogue:hsk3-03-guest-visit-line-07",
+    "dialogue:hsk3-03-guest-visit-line-08",
+    "dialogue:hsk3-03-guest-visit-line-09",
+    "dialogue:hsk3-03-guest-visit-line-10",
+    "dialogue:hsk3-03-guest-visit-line-11",
+    "dialogue:hsk3-03-guest-visit-line-12",
+    "dialogue:hsk3-03-guest-visit-line-13",
+    "dialogue:hsk3-03-guest-visit-line-14",
+    "dialogue:hsk3-03-guest-visit-line-15",
+    "dialogue:hsk3-03-guest-visit-line-16"
+  ],
+  "intentCues": [
+    "Welcome your friend and offer a choice of drinks.",
+    "Choose water and explain why you are thirsty.",
+    "Distinguish the reserved bottle from the one your guest can drink.",
+    "Notice the food and ask how many guests are expected.",
+    "Explain the original invitations and one cancellation.",
+    "Confirm the guest count and ask about the host’s sister.",
+    "Offer two possible plans while waiting for your sister.",
+    "Choose to wait and point out the missing place setting.",
+    "Correct the chopstick count and check who is at the door.",
+    "Identify the visitor and explain what he needs.",
+    "Offer a choice between fruit and bread.",
+    "Choose a small snack and suggest saving the apples for everyone.",
+    "Say where the clean plates are and what you will bring.",
+    "Predict how the guests will feel and offer to help.",
+    "Ask for help with the door while carrying fruit.",
+    "Agree to help and confirm the final meal plan."
+  ]
+}

@@ -38,3 +38,20 @@ These scenes use an internal cumulative vocabulary ceiling and do not require a 
 | hsk1-everyday-before-home | Before going home | 14 | 51.82s | Full HSK 1 (through lesson 12) |
 
 These are episodes 11–13 within HSK 1; existing episode positions remain unchanged. Every scene has four questions and custom role-play intent cues. Request accounting used three free-tier generation requests for this batch, with no billing changes. A short natural interjection before the apple suggestion in the meal scene is harmless and is not tested as curriculum content.
+
+## HSK 3 recordings
+
+| Episode ID | Title | Turns | Measured full duration | Lesson |
+| --- | --- | ---: | ---: | --- |
+| hsk3-01-weekend-plan | Ready for the mountain | 16 | 100.63s | HSK 3 lesson 1: A plan worth making |
+| hsk3-02-library-meeting | A change of meeting place | 16 | 96.8s | HSK 3 lesson 2: Meet me by the library |
+| hsk3-03-guest-visit | Getting ready for guests | 16 | 99.72s | HSK 3 lesson 3: A table that welcomes |
+| hsk3-03-quiet-practice | Practising with a friend | 16 | 102.97s | HSK 3 lesson 4: Make time for what you love |
+
+Selected source: `tmp/listening/takes/hsk3-01-weekend-plan/hsk3-pilot-v3.wav`. The full recording and 16 line replays are hosted in the dedicated listening account and verified in Postgres. Earlier takes and audit evidence are preserved locally. See `docs/listening-hsk3-pilot.md` for content review and release limits.
+
+Episode 2 source: `tmp/listening/takes/hsk3-02-library-meeting/hsk3-library-v1.wav`. Its full recording and 16 line clips are hosted and verified in Postgres. See `docs/listening-hsk3-library.md`.
+
+Episode 3 source: `tmp/listening/takes/hsk3-03-guest-visit/hsk3-guests-v2.wav`. Full/line assets and linked lesson are hosted and verified. See `docs/listening-hsk3-guests.md`.
+
+Episode 4 source: `tmp/listening/takes/hsk3-03-quiet-practice/hsk3-practice-v2.wav`. Full/line assets and the linked lesson are published and verified. The earlier take remains preserved. See `docs/listening-hsk3-practice.md`.

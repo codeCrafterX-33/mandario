@@ -81,3 +81,19 @@ Phase 2: fill lesson coverage gaps, author longer level-appropriate dialogues an
 After Phase 1, the user authorized three new everyday conversations. They are ready HSK 1 episodes 11–13, preserving the original ten positions: Meeting someone new (30.75s), Before a meal (49.66s), and Before going home (51.82s). They each contain four questions and custom role-play intent prompts. All three sources are preserved as `tmp/listening/takes/<episode>/everyday-v1.wav`, with request sidecars and automated audit/alignment/cut evidence. The batch consumed three free-tier requests.
 
 The 3 full recordings and 36 line recordings are in the dedicated listening Cloudinary account; all URLs were checked and the 39 scoped audio rows were verified in Postgres. Standalone episode text remains in the ready JSON/registry, which the Listening Lab and scoring API both use. There is no course lesson to attach these scenes to; `vocabularyThrough` supplies an internal level ceiling while `prerequisite` remains optional. See `docs/listening-everyday-expansion.md` for authoring and release evidence. This did not deploy the application or create the final backup ZIP.
+
+## First HSK 3 pilot
+
+`hsk3-01-weekend-plan` is registered as the first HSK 3 episode: 16 turns, 399 hanzi, 100.63 seconds, five questions and custom role-play intent cues. The final take uses the approved Flash Lite TTS model; the original WAV, request sidecar and local Whisper/cut evidence are in `tmp/listening/takes/hsk3-01-weekend-plan/hsk3-pilot-v3.*`. All 17 full/line audio assets are hosted in the listening Cloudinary account and verified in Postgres, including the linked lesson content. The other nine drafts remain unpublished; this is not completion of the HSK 3 curriculum. See `docs/listening-hsk3-pilot.md` for verification and audio-review limits. The application code is local, not deployed.
+
+## Second HSK 3 scene
+
+`hsk3-02-library-meeting`, **A change of meeting place**, is registered as episode 2 and linked to lesson 2: 16 turns, 397 hanzi, 96.8 seconds, five questions and 16 custom intent cues. One approved free-tier Flash Lite TTS request produced the retained `hsk3-library-v1.wav` source. All 17 audio URLs were uploaded and checked; scoped Postgres readback confirmed audio rows and the lesson attachment. Typecheck and all 200 tests passed. Eight original drafts remain, plus dedicated lesson 3 and lesson 10 scenes. Application code remains local and uncommitted, with no deployment or final curriculum ZIP. See `docs/listening-hsk3-library.md` for evidence.
+
+## Dedicated HSK 3 lesson 3 scene
+
+`hsk3-03-guest-visit`, **Getting ready for guests**, fills the lesson 3 gap and is episode 3: 16 turns, 381 hanzi, 99.72 seconds, five questions and 16 intent cues. Its source is `tmp/listening/takes/hsk3-03-guest-visit/hsk3-guests-v2.wav`; v1 remains preserved after vocabulary revision. All 17 assets and the linked lesson were published and verified. Typecheck and all 201 tests passed. The lesson 4 draft retains its existing `hsk3-03-quiet-practice` identity. Eight original drafts and dedicated lesson 10 coverage remain. See `docs/listening-hsk3-guests.md`. Application code remains local and uncommitted.
+
+## HSK 3 lesson 4 expansion
+
+`hsk3-03-quiet-practice` is now episode 4, **Practising with a friend**: 16 turns, 399 hanzi, 102.97 seconds, five questions and 16 intent cues. 公园 and 手机 have explicit pre-listening glosses. The selected `hsk3-practice-v2.wav` source and superseded first take are preserved. All 17 selected assets and only the linked lesson were published and read back successfully. Typecheck and all 202 tests passed. Seven original drafts and the dedicated lesson 10 gap remain. See `docs/listening-hsk3-practice.md`. Application changes remain local and uncommitted.

@@ -26,6 +26,10 @@ import hsk2AfterTheLesson from '@/content/listening/hsk2-10-after-the-lesson.jso
 import hsk2EverydayWeekendRain from '@/content/listening/hsk2-everyday-weekend-rain.json';
 import hsk2EverydayBirthdayGift from '@/content/listening/hsk2-everyday-birthday-gift.json';
 import hsk2EverydayTripBack from '@/content/listening/hsk2-everyday-trip-back.json';
+import hsk3WeekendPlan from '@/content/listening/hsk3-01-weekend-plan.json';
+import hsk3LibraryMeeting from '@/content/listening/hsk3-02-library-meeting.json';
+import hsk3GuestVisit from '@/content/listening/hsk3-03-guest-visit.json';
+import hsk3QuietPractice from '@/content/listening/hsk3-03-quiet-practice.json';
 
 export type ListeningEpisode = Omit<typeof hsk1Cafe, 'prerequisite'> & {
   /** Optional course link; standalone scenes have an authoring vocabulary ceiling instead. */
@@ -65,6 +69,10 @@ export const listeningEpisodes: ListeningEpisode[] = [
   { ...hsk2EverydayWeekendRain, id: 'hsk2-everyday-weekend-rain', trackId: 'hsk-2' },
   { ...hsk2EverydayBirthdayGift, id: 'hsk2-everyday-birthday-gift', trackId: 'hsk-2' },
   { ...hsk2EverydayTripBack, id: 'hsk2-everyday-trip-back', trackId: 'hsk-2' },
+  { ...hsk3WeekendPlan, id: 'hsk3-01-weekend-plan', trackId: 'hsk-3' },
+  { ...hsk3LibraryMeeting, id: 'hsk3-02-library-meeting', trackId: 'hsk-3' },
+  { ...hsk3GuestVisit, id: 'hsk3-03-guest-visit', trackId: 'hsk-3' },
+  { ...hsk3QuietPractice, id: 'hsk3-03-quiet-practice', trackId: 'hsk-3' },
 ];
 
 export function findListeningEpisode(id: string) {

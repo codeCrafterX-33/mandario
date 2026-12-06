@@ -1,6 +1,6 @@
 # HSK 3 Listening Lab draft review
 
-These ten content drafts are preparation only. They are not registered as playable episodes, and no audio requests, uploads, or database changes have been made. Complete HSK 1 publishing first, then the authorized HSK 2 generation queue. HSK 3 generation requires a later place in that queue; these files consume no quota.
+This document records the original ten short HSK 3 drafts. The first three original scenes have since been expanded into 16-turn recordings; see [episode 1](listening-hsk3-pilot.md), [episode 2](listening-hsk3-library.md), and [the lesson 4 scene](listening-hsk3-practice.md) for current evidence. A dedicated [lesson 3 scene](listening-hsk3-guests.md) has also been added. Seven original files remain unpublished preparation drafts, and dedicated lesson 10 coverage is still needed. The eight-turn counts and 40–75-second estimates below describe the original review.
 
 | Draft | Prerequisite | Main listening task | Cumulative grammar focus |
 | --- | --- | --- | --- |

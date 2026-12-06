@@ -1,0 +1,216 @@
+{
+  "title": "A change of meeting place",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-meet-me-by-the-library",
+  "audioKey": "dialogue:hsk3-02-library-meeting",
+  "targetSeconds": 100,
+  "lines": [
+    [
+      "Lin",
+      "我到银行门口了。你不是说两点一刻来接我吗？",
+      "Wǒ dào yínháng ménkǒu le. Nǐ bú shì shuō liǎng diǎn yí kè lái jiē wǒ ma?",
+      "I am at the bank entrance. Didn’t you say you would meet me at quarter past two?"
+    ],
+    [
+      "Chen",
+      "对不起，会议结束了。我还在四楼的办公室，经理有一个问题要问我。",
+      "Duìbuqǐ, huìyì jiéshù le. Wǒ hái zài sì lóu de bàngōngshì, jīnglǐ yǒu yí ge wèntí yào wèn wǒ.",
+      "Sorry, the meeting has ended. I am still in the office on the fourth floor, and the manager has a question for me."
+    ],
+    [
+      "Lin",
+      "那我上去等你吧。银行旁边的楼，是不是你的办公室？",
+      "Nà wǒ shàngqu děng nǐ ba. Yínháng pángbiān de lóu, shì bu shì nǐ de bàngōngshì?",
+      "Then I could go up and wait for you. Is your office in the building next to the bank?"
+    ],
+    [
+      "Chen",
+      "不是，我的办公室在银行后面。你不用上来，先去附近的图书馆吧。",
+      "Bú shì, wǒ de bàngōngshì zài yínháng hòumiàn. Nǐ bú yòng shànglái, xiān qù fùjìn de túshūguǎn ba.",
+      "No, my office is behind the bank. You do not need to come up. Go to the nearby library first."
+    ],
+    [
+      "Lin",
+      "我第一次来这里。图书馆离银行远不远？坐地铁会不会快一点儿？",
+      "Wǒ dì yī cì lái zhèlǐ. Túshūguǎn lí yínháng yuǎn bu yuǎn? Zuò dìtiě huì bu huì kuài yìdiǎnr?",
+      "It is my first time here. Is the library far from the bank? Would taking the subway be faster?"
+    ],
+    [
+      "Chen",
+      "很近，走路五分钟就到。先往右走，再经过一家商店，然后就看见图书馆了。",
+      "Hěn jìn, zǒulù wǔ fēnzhōng jiù dào. Xiān wǎng yòu zǒu, zài jīngguò yì jiā shāngdiàn, ránhòu jiù kànjiàn túshūguǎn le.",
+      "It is close, only a five-minute walk. First go right, then pass a shop, and then you will see the library."
+    ],
+    [
+      "Lin",
+      "是商店左边的楼吗？门口有很多人，还有一个卖水的小商店。",
+      "Shì shāngdiàn zuǒbiān de lóu ma? Ménkǒu yǒu hěn duō rén, hái yǒu yí ge mài shuǐ de xiǎo shāngdiàn.",
+      "Is it the building to the left of the shop? There are lots of people at the entrance, and a small shop selling water."
+    ],
+    [
+      "Chen",
+      "对，就是那里。我等一会儿坐电梯下去，先接同事，再跟他一起去找你。",
+      "Duì, jiù shì nàlǐ. Wǒ děng yíhuìr zuò diàntī xiàqù, xiān jiē tóngshì, zài gēn tā yìqǐ qù zhǎo nǐ.",
+      "Yes, that is it. In a moment I will take the lift down, meet my colleague first, and then come and find you with him."
+    ],
+    [
+      "Lin",
+      "你的同事也喜欢看书吗？他今天为什么跟我们一起去？",
+      "Nǐ de tóngshì yě xǐhuan kàn shū ma? Tā jīntiān wèishénme gēn wǒmen yìqǐ qù?",
+      "Does your colleague like reading too? Why is he coming with us today?"
+    ],
+    [
+      "Chen",
+      "他想找一本中文书，我带他来看看。他帮我学中文，我能不帮他吗？",
+      "Tā xiǎng zhǎo yì běn Zhōngwén shū, wǒ dài tā lái kànkan. Tā bāng wǒ xué Zhōngwén, wǒ néng bù bāng tā ma?",
+      "He wants to find a Chinese book, so I am bringing him to have a look. He helps me learn Chinese; how could I not help him?"
+    ],
+    [
+      "Lin",
+      "那我们一起帮他找吧。我先进去看书，你们到了给我打电话，好不好？",
+      "Nà wǒmen yìqǐ bāng tā zhǎo ba. Wǒ xiān jìnqu kàn shū, nǐmen dào le gěi wǒ dǎ diànhuà, hǎo bu hǎo?",
+      "Then let us help him find it together. I will go inside and read first. Could you call me when you arrive?"
+    ],
+    [
+      "Chen",
+      "还是在门口等吧，里面不好打电话。我们两点半到，不会让你等很久。",
+      "Háishi zài ménkǒu děng ba, lǐmiàn bù hǎo dǎ diànhuà. Wǒmen liǎng diǎn bàn dào, bú huì ràng nǐ děng hěn jiǔ.",
+      "It would be better to wait at the entrance; inside is not a good place to make a phone call. We will arrive at half past two and will not keep you waiting long."
+    ],
+    [
+      "Lin",
+      "好，现在两点一刻，我走过去五分钟，到了以后还能等你们十分钟。",
+      "Hǎo, xiànzài liǎng diǎn yí kè, wǒ zǒu guòqu wǔ fēnzhōng, dào le yǐhòu hái néng děng nǐmen shí fēnzhōng.",
+      "Okay, it is quarter past two now. I will walk over in five minutes, then I can wait another ten minutes for you."
+    ],
+    [
+      "Chen",
+      "没问题。我离开办公室的时候就给你打电话。你想喝水吗？我可以带一瓶。",
+      "Méi wèntí. Wǒ líkāi bàngōngshì de shíhou jiù gěi nǐ dǎ diànhuà. Nǐ xiǎng hē shuǐ ma? Wǒ kěyǐ dài yì píng.",
+      "No problem. I will call when I leave the office. Would you like some water? I can bring a bottle."
+    ],
+    [
+      "Lin",
+      "谢谢，不用了，我包里有水。你慢慢来，别着急。",
+      "Xièxie, bú yòng le, wǒ bāo lǐ yǒu shuǐ. Nǐ mànmàn lái, bié zháojí.",
+      "Thanks, there is no need; I have water in my bag. Take your time, and do not rush."
+    ],
+    [
+      "Chen",
+      "好，两点半在图书馆门口见。我和同事一起到，你不用回银行。",
+      "Hǎo, liǎng diǎn bàn zài túshūguǎn ménkǒu jiàn. Wǒ hé tóngshì yìqǐ dào, nǐ bú yòng huí yínháng.",
+      "Okay, see you at the library entrance at half past two. My colleague and I will arrive together; you do not need to return to the bank."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Why is Chen still in the office?",
+      "options": [
+        "The manager has another question.",
+        "The lift is broken.",
+        "Lin asked him to stay upstairs."
+      ],
+      "answer": 0,
+      "cue": "The meeting has ended, but Chen still needs to speak to someone.",
+      "line": 1
+    },
+    {
+      "prompt": "How should Lin get there from the bank?",
+      "options": [
+        "Take the subway for five minutes.",
+        "Walk right and pass a shop.",
+        "Wait for Chen to drive over."
+      ],
+      "answer": 1,
+      "cue": "Chen gives walking directions using 先, 再 and 然后.",
+      "line": 5
+    },
+    {
+      "prompt": "Why does Chen want to help his colleague?",
+      "options": [
+        "The manager told him to.",
+        "The colleague will buy him lunch.",
+        "The colleague helps him learn Chinese."
+      ],
+      "answer": 2,
+      "cue": "Chen’s 能不…吗 question explains why he feels he should help.",
+      "line": 9
+    },
+    {
+      "prompt": "他们为什么决定在门口等？",
+      "options": [
+        "里面不能看书。",
+        "里面不好打电话。",
+        "里面没有水。"
+      ],
+      "answer": 1,
+      "cue": "Chen explains the change to Lin’s suggestion of waiting inside.",
+      "line": 11
+    },
+    {
+      "prompt": "If Lin follows the plan, how long will Lin wait after arriving?",
+      "options": [
+        "Ten minutes.",
+        "Five minutes.",
+        "Fifteen minutes."
+      ],
+      "answer": 0,
+      "cue": "Separate the walk from the wait: it is 2:15 now and the agreed meeting time is 2:30.",
+      "line": 12
+    }
+  ],
+  "starts": [
+    0,
+    4.391,
+    10.524,
+    15.408,
+    21.64,
+    27.484,
+    35.473,
+    41.713,
+    48.33,
+    53.17,
+    59.314,
+    64.904,
+    71.705,
+    78.723,
+    85.246,
+    89.996
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-02-library-meeting-line-01",
+    "dialogue:hsk3-02-library-meeting-line-02",
+    "dialogue:hsk3-02-library-meeting-line-03",
+    "dialogue:hsk3-02-library-meeting-line-04",
+    "dialogue:hsk3-02-library-meeting-line-05",
+    "dialogue:hsk3-02-library-meeting-line-06",
+    "dialogue:hsk3-02-library-meeting-line-07",
+    "dialogue:hsk3-02-library-meeting-line-08",
+    "dialogue:hsk3-02-library-meeting-line-09",
+    "dialogue:hsk3-02-library-meeting-line-10",
+    "dialogue:hsk3-02-library-meeting-line-11",
+    "dialogue:hsk3-02-library-meeting-line-12",
+    "dialogue:hsk3-02-library-meeting-line-13",
+    "dialogue:hsk3-02-library-meeting-line-14",
+    "dialogue:hsk3-02-library-meeting-line-15",
+    "dialogue:hsk3-02-library-meeting-line-16"
+  ],
+  "intentCues": [
+    "Say where you are and ask about the original meeting time.",
+    "Explain why you are still upstairs after the meeting.",
+    "Offer to come upstairs and check which building is the office.",
+    "Correct the office location and send your friend ahead.",
+    "Ask about the distance and whether the subway would help.",
+    "Give a walking time and a route in three steps.",
+    "Check a landmark using the people and small shop you can see.",
+    "Confirm the landmark and explain your next two actions.",
+    "Ask why the colleague is joining your visit.",
+    "Explain what your colleague needs and why you want to help.",
+    "Offer to help find the book and suggest waiting inside.",
+    "Revise the waiting place, give a reason and confirm arrival time.",
+    "Separate the five-minute walk from the ten-minute wait.",
+    "Arrange a call before leaving and offer to bring water.",
+    "Decline water politely and reassure your friend.",
+    "Confirm the final time, place and who will arrive together."
+  ]
+}
