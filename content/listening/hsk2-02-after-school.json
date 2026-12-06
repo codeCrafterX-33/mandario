@@ -1,0 +1,119 @@
+{
+  "title": "After school",
+  "prerequisite": "hsk2-hobbies-together",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-02-after-school",
+  "targetSeconds": 38,
+  "lines": [
+    [
+      "Lin",
+      "今天下午你有时间吗？我们一起去运动吧。你想打篮球还是跑步？",
+      "Jīntiān xiàwǔ nǐ yǒu shíjiān ma? Wǒmen yìqǐ qù yùndòng ba. Nǐ xiǎng dǎ lánqiú háishi pǎobù?",
+      "Are you free this afternoon? Let's exercise together. Would you like to play basketball or go running?"
+    ],
+    [
+      "Chen",
+      "我不会打篮球。我想跑跑步，但是我跑得很慢。",
+      "Wǒ bú huì dǎ lánqiú. Wǒ xiǎng pǎo pao bù, dànshì wǒ pǎo de hěn màn.",
+      "I can't play basketball. I'd like to go for a run, but I run very slowly."
+    ],
+    [
+      "Lin",
+      "没关系。我们慢一点儿，跑半个小时，怎么样？",
+      "Méi guānxi. Wǒmen màn yìdiǎnr, pǎo bàn ge xiǎoshí, zěnmeyàng?",
+      "That's fine. Let's take it slowly and run for half an hour. How does that sound?"
+    ],
+    [
+      "Chen",
+      "半个小时太多了吧。我今天有点儿累，想跑十分钟。",
+      "Bàn ge xiǎoshí tài duō le ba. Wǒ jīntiān yǒudiǎnr lèi, xiǎng pǎo shí fēnzhōng.",
+      "Half an hour seems too much. I'm a little tired today and would like to run for ten minutes."
+    ],
+    [
+      "Lin",
+      "好，那我们跑十分钟，也走走。你想几点去？",
+      "Hǎo, nà wǒmen pǎo shí fēnzhōng, yě zǒu zou. Nǐ xiǎng jǐ diǎn qù?",
+      "Okay, then we will run for ten minutes and do some walking too. What time would you like to go?"
+    ],
+    [
+      "Chen",
+      "我四点在学校，五点有时间。你呢？",
+      "Wǒ sì diǎn zài xuéxiào, wǔ diǎn yǒu shíjiān. Nǐ ne?",
+      "I will be at school at four. I am free at five. What about you?"
+    ],
+    [
+      "Lin",
+      "五点好。我们在学校前面见面。我买水。",
+      "Wǔ diǎn hǎo. Wǒmen zài xuéxiào qiánmian jiànmiàn. Wǒ mǎi shuǐ.",
+      "Five is good. Let us meet in front of the school. I will buy water."
+    ],
+    [
+      "Chen",
+      "谢谢！和朋友一起运动，我觉得很快乐。五点见。",
+      "Xièxie! Hé péngyou yìqǐ yùndòng, wǒ juéde hěn kuàilè. Wǔ diǎn jiàn.",
+      "Thank you! I enjoy exercising with friends. See you at five."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What do they decide to do together?",
+      "options": [
+        "Play basketball",
+        "Go swimming",
+        "Go for a short run"
+      ],
+      "answer": 2,
+      "cue": "Listen to the activity they agree on after Chen says he is tired.",
+      "line": 4
+    },
+    {
+      "prompt": "How long will they run?",
+      "options": [
+        "Ten minutes",
+        "Half an hour",
+        "One hour"
+      ],
+      "answer": 0,
+      "cue": "Lin first suggests a longer run. Listen to Chen's request and Lin's reply.",
+      "line": 4
+    },
+    {
+      "prompt": "Why does Chen ask for a shorter run?",
+      "options": [
+        "He has no water.",
+        "He is a little tired.",
+        "He has to play basketball first."
+      ],
+      "answer": 1,
+      "cue": "Listen to how Chen describes himself before saying 十分钟.",
+      "line": 3
+    }
+  ],
+  "starts": [
+    0,
+    6.53,
+    12.54,
+    16.68,
+    23.19,
+    28.05,
+    32.3,
+    36.88
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-02-after-school-line-01",
+    "dialogue:hsk2-02-after-school-line-02",
+    "dialogue:hsk2-02-after-school-line-03",
+    "dialogue:hsk2-02-after-school-line-04",
+    "dialogue:hsk2-02-after-school-line-05",
+    "dialogue:hsk2-02-after-school-line-06",
+    "dialogue:hsk2-02-after-school-line-07",
+    "dialogue:hsk2-02-after-school-line-08"
+  ],
+  "preListen": [
+    {
+      "chinese": "半",
+      "pinyin": "bàn",
+      "english": "Half. 半个小时 is half an hour; after a clock hour, 半 means half past."
+    }
+  ]
+}

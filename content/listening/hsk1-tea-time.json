@@ -1,0 +1,83 @@
+{
+  "title": "When shall we meet?",
+  "prerequisite": "hsk1-dates-and-time",
+  "audioKey": "dialogue:hsk1-tea-time",
+  "lines": [
+    [
+      "Lin",
+      "你好！我们星期六去喝茶，好吗？",
+      "Nǐ hǎo! Wǒmen xīngqīliù qù hē chá, hǎo ma?",
+      "Hi! Shall we go for tea on Saturday?"
+    ],
+    [
+      "Chen",
+      "我星期六不去。我们星期天去，好吗？",
+      "Wǒ xīngqīliù bú qù. Wǒmen xīngqītiān qù, hǎo ma?",
+      "I won't go on Saturday. Shall we go on Sunday?"
+    ],
+    [
+      "Lin",
+      "好，星期天去。我们三点见面，好吗？",
+      "Hǎo, xīngqītiān qù. Wǒmen sān diǎn jiànmiàn, hǎo ma?",
+      "Okay, Sunday. Shall we meet at three?"
+    ],
+    [
+      "Chen",
+      "三点十分，好吗？",
+      "Sān diǎn shí fēn, hǎo ma?",
+      "How about three ten?"
+    ],
+    [
+      "Lin",
+      "好，星期天三点十分见面。",
+      "Hǎo, xīngqītiān sān diǎn shí fēn jiànmiàn.",
+      "Okay, let's meet on Sunday at three ten."
+    ],
+    [
+      "Chen",
+      "好的，星期天见！",
+      "Hǎo de, xīngqītiān jiàn!",
+      "Okay, see you on Sunday!"
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Which day do they finally agree on?",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Friday"
+      ],
+      "answer": 1,
+      "cue": "Listen for the day repeated in the final agreement.",
+      "line": 4
+    },
+    {
+      "prompt": "What time will they meet?",
+      "options": [
+        "Three o’clock",
+        "Ten past two",
+        "Ten past three"
+      ],
+      "answer": 2,
+      "cue": "Listen to the words after 三点 (three o’clock) in the final agreement.",
+      "line": 4
+    }
+  ],
+  "starts": [
+    0,
+    4.3,
+    9.3,
+    14.03,
+    16.9,
+    20.48
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-tea-time-line-01",
+    "dialogue:hsk1-tea-time-line-02",
+    "dialogue:hsk1-tea-time-line-03",
+    "dialogue:hsk1-tea-time-line-04",
+    "dialogue:hsk1-tea-time-line-05",
+    "dialogue:hsk1-tea-time-line-06"
+  ]
+}

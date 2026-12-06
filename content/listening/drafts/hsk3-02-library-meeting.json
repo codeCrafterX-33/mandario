@@ -1,0 +1,94 @@
+{
+  "title": "Meet at the library door",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-meet-me-by-the-library",
+  "audioKey": "dialogue:hsk3-02-library-meeting",
+  "targetSeconds": 45,
+  "lines": [
+    [
+      "Lin",
+      "我到银行门口了，你在哪儿？",
+      "Wǒ dào yínháng ménkǒu le, nǐ zài nǎr?",
+      "I've reached the bank entrance. Where are you?"
+    ],
+    [
+      "Chen",
+      "我还在办公室，马上下去。你先去图书馆吧。",
+      "Wǒ hái zài bàngōngshì, mǎshàng xiàqù. Nǐ xiān qù túshūguǎn ba.",
+      "I'm still in the office. I'll come down soon. Go to the library first."
+    ],
+    [
+      "Lin",
+      "图书馆离这里远吗？我要坐地铁吗？",
+      "Túshūguǎn lí zhèlǐ yuǎn ma? Wǒ yào zuò dìtiě ma?",
+      "Is the library far from here? Do I need to take the subway?"
+    ],
+    [
+      "Chen",
+      "不坐地铁。你先经过前面的商店，然后走到左边的图书馆。",
+      "Bú zuò dìtiě. Nǐ xiān jīngguò qiánmiàn de shāngdiàn, ránhòu zǒu dào zuǒbiān de túshūguǎn.",
+      "No subway. First go past the shop ahead, then walk to the library on the left."
+    ],
+    [
+      "Lin",
+      "好，我们在图书馆里面见面吗？",
+      "Hǎo, wǒmen zài túshūguǎn lǐmiàn jiànmiàn ma?",
+      "Okay. Shall we meet inside the library?"
+    ],
+    [
+      "Chen",
+      "不，在门口。我还要接一个同事。",
+      "Bù, zài ménkǒu. Wǒ hái yào jiē yí ge tóngshì.",
+      "No, at the entrance. I also need to meet a colleague."
+    ],
+    [
+      "Lin",
+      "现在两点一刻，我等你十五分钟，可以吗？",
+      "Xiànzài liǎng diǎn yí kè, wǒ děng nǐ shíwǔ fēnzhōng, kěyǐ ma?",
+      "It's quarter past two. Can I wait fifteen minutes for you?"
+    ],
+    [
+      "Chen",
+      "可以，两点半见。我离开办公室就给你打电话。",
+      "Kěyǐ, liǎng diǎn bàn jiàn. Wǒ líkāi bàngōngshì jiù gěi nǐ dǎ diànhuà.",
+      "Yes, see you at half past two. I'll call when I leave the office."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Where is Lin at the start?",
+      "options": [
+        "At the bank entrance",
+        "Inside the library",
+        "In the office"
+      ],
+      "answer": 0,
+      "cue": "Lin names the place immediately after 我到.",
+      "line": 0
+    },
+    {
+      "prompt": "Where will they meet?",
+      "options": [
+        "Inside the shop",
+        "At the library entrance",
+        "At the subway station"
+      ],
+      "answer": 1,
+      "cue": "Chen corrects 里面 to 门口.",
+      "line": 5
+    },
+    {
+      "prompt": "What time do they agree to meet?",
+      "options": [
+        "Two fifteen",
+        "Two forty-five",
+        "Two thirty"
+      ],
+      "answer": 2,
+      "cue": "Listen for the final time in Chen’s answer.",
+      "line": 7
+    }
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

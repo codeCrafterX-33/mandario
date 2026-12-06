@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LearningProgressSummary } from "@/components/profile/LearningProgressSummary";
 import { HistoryFilterSelect } from "@/components/profile/HistoryFilterSelect";
 import { ArrowLeft, ArrowUpRight, BookOpen, Check, Clock3 } from "lucide-react";
 import { EXAM_HISTORY_PAGE_SIZE, examHistoryWhere, parseExamHistoryQuery } from "@/lib/exam-history";
@@ -52,15 +53,17 @@ export default async function ProfileProgressPage({ searchParams }: {
         <header className={styles.header}>
           <div>
             <p className={styles.eyebrow}>YOUR LEARNING JOURNEY / 学习足迹</p>
-            <h1>Exam <em>Progress</em></h1>
-            <p className={styles.intro}>Every practice is a step forward. Pick up where you left off, or look back at what you’ve learned.</p>
+            <h1>Your <em>Progress</em></h1>
+            <p className={styles.intro}>Follow your course lessons, strengthen vocabulary, and review quiz and exam results.</p>
           </div>
           <Link className={styles.browse} href="/hsk-exams" prefetch={false}>
             Explore HSK exams <ArrowUpRight size={16} aria-hidden="true" />
           </Link>
         </header>
 
-        <section className={styles.summary} aria-label="Exam progress summary">
+        <LearningProgressSummary userId={userId} />
+
+        <section className={styles.summary} aria-label="Quiz and exam attempt summary">
           {[
             { label: "Completed", value: summary.completed, icon: Check },
             { label: "In progress", value: summary.active, icon: BookOpen },
@@ -76,7 +79,7 @@ export default async function ProfileProgressPage({ searchParams }: {
 
         <section aria-labelledby="exam-history-heading">
           <div className={styles.listHeading}>
-            <h2 id="exam-history-heading" className={styles.historyTitle}>Your exam history</h2>
+            <h2 id="exam-history-heading" className={styles.historyTitle}>Your quiz &amp; exam history</h2>
             <span>RECENTLY UPDATED</span>
           </div>
           <form className={styles.filters} action="/profile/progress">

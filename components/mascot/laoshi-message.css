@@ -1,0 +1,7 @@
+.laoshi-message {display:flex;align-items:flex-start;gap:1rem;margin:1rem 0;min-width:0}
+.laoshi-message > .laoshi-mascot {margin:.5rem 0 0;flex-shrink:0}
+.laoshi-message-bubble {position:relative;flex:1;min-width:0;border:1px solid #b5cbb8;border-radius:1rem;background:#f0f5eb;padding:.9rem 1rem;color:#334438}
+.laoshi-message-bubble::before {content:"";position:absolute;top:1.35rem;left:-.4rem;width:.75rem;height:.75rem;background:#f0f5eb;border-left:1px solid #b5cbb8;border-bottom:1px solid #b5cbb8;transform:rotate(45deg)}
+.laoshi-message-name {display:block;font-size:.8rem;font-weight:700;color:#254e41;margin-bottom:.3rem}
+.laoshi-message-copy {font-size:.95rem;line-height:1.6;overflow-wrap:anywhere}
+@media(max-width:420px){.laoshi-message {gap:.6rem}.laoshi-message > .laoshi-mascot {width:54px;height:54px}.laoshi-message-bubble {padding:.75rem}}

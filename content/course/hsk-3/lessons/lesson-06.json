@@ -627,7 +627,9 @@
         "meaning": "have found it",
         "hint": "There is no potential 得: the result has happened."
       }
-    ]
+    ],
+    "tipAudioPinyin": "Zhǎo de dào. Zhǎo bú dào. Zhǎodào.",
+    "tipAudioEnglish": "Can find it. Can’t find it. Found it."
   },
   "pattern": {
     "formula": "Object + location + result",

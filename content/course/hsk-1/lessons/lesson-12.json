@@ -57,35 +57,55 @@
     ],
     "tipTitle": "Never keep 了 with past 没",
     "tipBody": "Use 了 to say something happened (昨天我去医院了). When negating a past action, use 没 (or 没有) before the verb and drop 了: 昨天我没去学校.",
-    "tipAudioText": "昨天我去医院了。昨天我没去学校。"
+    "tipAudioText": "昨天我去医院了。昨天我没去学校。",
+    "tipAudioPinyin": "Zuótiān wǒ qù yīyuàn le. Zuótiān wǒ méi qù xuéxiào.",
+    "tipAudioEnglish": "Yesterday I went to the hospital. Yesterday I didn’t go to school."
   },
   "words": [
     {
       "hanzi": "喂",
       "pinyin": "wéi",
-      "acceptedPinyin": ["wèi"],
+      "acceptedPinyin": [
+        "wèi"
+      ],
       "pos": "interj.",
       "meaning": "hello (on the phone)",
       "hint": "Used exclusively when answering or starting a phone call.",
-      "example": { "zh": "喂，请问是林安吗？", "pinyin": "Wéi, qǐngwèn shì Lín Ān ma?", "en": "Hello, may I ask if this is Lin An?" }
+      "example": {
+        "zh": "喂，请问是林安吗？",
+        "pinyin": "Wéi, qǐngwèn shì Lín Ān ma?",
+        "en": "Hello, may I ask if this is Lin An?"
+      }
     },
     {
       "hanzi": "看见",
       "pinyin": "kànjian",
-      "acceptedPinyin": ["kànjiàn"],
+      "acceptedPinyin": [
+        "kànjiàn"
+      ],
       "pos": "v.",
       "meaning": "to see, catch sight of",
       "hint": "看 (look) + 见 (result: actually see).",
-      "example": { "zh": "我看见他了。", "pinyin": "Wǒ kànjian tā le.", "en": "I saw him." }
+      "example": {
+        "zh": "我看见他了。",
+        "pinyin": "Wǒ kànjian tā le.",
+        "en": "I saw him."
+      }
     },
     {
       "hanzi": "听见",
       "pinyin": "tīngjian",
-      "acceptedPinyin": ["tīngjiàn"],
+      "acceptedPinyin": [
+        "tīngjiàn"
+      ],
       "pos": "v.",
       "meaning": "to hear",
       "hint": "听 (listen) + 见 (result: actually hear).",
-      "example": { "zh": "你听见了吗？", "pinyin": "Nǐ tīngjian le ma?", "en": "Did you hear that?" }
+      "example": {
+        "zh": "你听见了吗？",
+        "pinyin": "Nǐ tīngjian le ma?",
+        "en": "Did you hear that?"
+      }
     },
     {
       "hanzi": "生病",
@@ -93,7 +113,11 @@
       "pos": "v.",
       "meaning": "to fall ill, get sick",
       "hint": "1st + 4th tone.",
-      "example": { "zh": "昨天我生病了。", "pinyin": "Zuótiān wǒ shēngbìng le.", "en": "Yesterday I got sick." }
+      "example": {
+        "zh": "昨天我生病了。",
+        "pinyin": "Zuótiān wǒ shēngbìng le.",
+        "en": "Yesterday I got sick."
+      }
     },
     {
       "hanzi": "吃药",
@@ -101,7 +125,11 @@
       "pos": "v.",
       "meaning": "to take medicine",
       "hint": "Literally “eat medicine”.",
-      "example": { "zh": "我已经吃药了。", "pinyin": "Wǒ yǐjīng chī yào le.", "en": "I already took my medicine." }
+      "example": {
+        "zh": "我已经吃药了。",
+        "pinyin": "Wǒ yǐjīng chī yào le.",
+        "en": "I already took my medicine."
+      }
     },
     {
       "hanzi": "药",
@@ -109,7 +137,11 @@
       "pos": "n.",
       "meaning": "medicine",
       "hint": "4th tone: yào.",
-      "example": { "zh": "我去买药。", "pinyin": "Wǒ qù mǎi yào.", "en": "I'm going to buy medicine." }
+      "example": {
+        "zh": "我去买药。",
+        "pinyin": "Wǒ qù mǎi yào.",
+        "en": "I'm going to buy medicine."
+      }
     },
     {
       "hanzi": "问",
@@ -117,7 +149,11 @@
       "pos": "v.",
       "meaning": "to ask",
       "hint": "4th tone: 问老师, 请问.",
-      "example": { "zh": "我问医生了。", "pinyin": "Wǒ wèn yīshēng le.", "en": "I asked the doctor." }
+      "example": {
+        "zh": "我问医生了。",
+        "pinyin": "Wǒ wèn yīshēng le.",
+        "en": "I asked the doctor."
+      }
     },
     {
       "hanzi": "回答",
@@ -125,16 +161,26 @@
       "pos": "v.",
       "meaning": "to answer, reply",
       "hint": "Two 2nd tones: huídá.",
-      "example": { "zh": "他回答了我的问题。", "pinyin": "Tā huídá le wǒ de wèntí.", "en": "He answered my question." }
+      "example": {
+        "zh": "他回答了我的问题。",
+        "pinyin": "Tā huídá le wǒ de wèntí.",
+        "en": "He answered my question."
+      }
     },
     {
       "hanzi": "知道",
       "pinyin": "zhīdao",
-      "acceptedPinyin": ["zhīdào"],
+      "acceptedPinyin": [
+        "zhīdào"
+      ],
       "pos": "v.",
       "meaning": "to know (a fact)",
       "hint": "1st + neutral tone. Negate with 不知道.",
-      "example": { "zh": "我知道了，谢谢！", "pinyin": "Wǒ zhīdao le, xièxie!", "en": "Got it, thanks!" }
+      "example": {
+        "zh": "我知道了，谢谢！",
+        "pinyin": "Wǒ zhīdao le, xièxie!",
+        "en": "Got it, thanks!"
+      }
     },
     {
       "hanzi": "帮助",
@@ -142,7 +188,11 @@
       "pos": "v./n.",
       "meaning": "to help; assistance",
       "hint": "1st + 4th tone.",
-      "example": { "zh": "谢谢你的帮助！", "pinyin": "Xièxie nǐ de bāngzhù!", "en": "Thank you for your help!" }
+      "example": {
+        "zh": "谢谢你的帮助！",
+        "pinyin": "Xièxie nǐ de bāngzhù!",
+        "en": "Thank you for your help!"
+      }
     },
     {
       "hanzi": "完",
@@ -150,7 +200,11 @@
       "pos": "v.",
       "meaning": "to finish",
       "hint": "Resultative ending: 吃完了 (finished eating), 做完了 (finished doing).",
-      "example": { "zh": "我已经做完了。", "pinyin": "Wǒ yǐjīng zuò wán le.", "en": "I already finished it." }
+      "example": {
+        "zh": "我已经做完了。",
+        "pinyin": "Wǒ yǐjīng zuò wán le.",
+        "en": "I already finished it."
+      }
     },
     {
       "hanzi": "没",
@@ -158,7 +212,11 @@
       "pos": "adv.",
       "meaning": "did not (past negation)",
       "hint": "2nd tone. Negates past actions without 了.",
-      "example": { "zh": "昨天我没去学校。", "pinyin": "Zuótiān wǒ méi qù xuéxiào.", "en": "Yesterday I didn't go to school." }
+      "example": {
+        "zh": "昨天我没去学校。",
+        "pinyin": "Zuótiān wǒ méi qù xuéxiào.",
+        "en": "Yesterday I didn't go to school."
+      }
     },
     {
       "hanzi": "已经",
@@ -166,7 +224,11 @@
       "pos": "adv.",
       "meaning": "already",
       "hint": "Placed before the verb, often paired with 了.",
-      "example": { "zh": "我已经回家了。", "pinyin": "Wǒ yǐjīng huí jiā le.", "en": "I have already returned home." }
+      "example": {
+        "zh": "我已经回家了。",
+        "pinyin": "Wǒ yǐjīng huí jiā le.",
+        "en": "I have already returned home."
+      }
     },
     {
       "hanzi": "准备",
@@ -174,7 +236,11 @@
       "pos": "v.",
       "meaning": "to prepare, get ready",
       "hint": "3rd + 4th tone: 准备好了.",
-      "example": { "zh": "我准备好了！", "pinyin": "Wǒ zhǔnbèi hǎo le!", "en": "I'm ready!" }
+      "example": {
+        "zh": "我准备好了！",
+        "pinyin": "Wǒ zhǔnbèi hǎo le!",
+        "en": "I'm ready!"
+      }
     },
     {
       "hanzi": "觉得",
@@ -182,7 +248,11 @@
       "pos": "v.",
       "meaning": "to feel, think",
       "hint": "2nd + neutral tone.",
-      "example": { "zh": "我觉得今天很冷。", "pinyin": "Wǒ juéde jīntiān hěn lěng.", "en": "I think today is very cold." }
+      "example": {
+        "zh": "我觉得今天很冷。",
+        "pinyin": "Wǒ juéde jīntiān hěn lěng.",
+        "en": "I think today is very cold."
+      }
     },
     {
       "hanzi": "意思",
@@ -190,7 +260,11 @@
       "pos": "n.",
       "meaning": "meaning",
       "hint": "4th + neutral tone: 什么意思？ = What does it mean?",
-      "example": { "zh": "这个字是什么意思？", "pinyin": "Zhège zì shì shénme yìsi?", "en": "What does this character mean?" }
+      "example": {
+        "zh": "这个字是什么意思？",
+        "pinyin": "Zhège zì shì shénme yìsi?",
+        "en": "What does this character mean?"
+      }
     }
   ],
   "grammar": [
@@ -200,8 +274,16 @@
       "formula": "Subject + (已经) + Verb + (Object) + 了",
       "summary": "Add 了 to show an action has been completed or a new situation has happened.",
       "examples": [
-        { "zh": "昨天我去医院了。", "pinyin": "Zuótiān wǒ qù yīyuàn le.", "en": "Yesterday I went to the hospital." },
-        { "zh": "我已经吃药了。", "pinyin": "Wǒ yǐjīng chī yào le.", "en": "I already took the medicine." }
+        {
+          "zh": "昨天我去医院了。",
+          "pinyin": "Zuótiān wǒ qù yīyuàn le.",
+          "en": "Yesterday I went to the hospital."
+        },
+        {
+          "zh": "我已经吃药了。",
+          "pinyin": "Wǒ yǐjīng chī yào le.",
+          "en": "I already took the medicine."
+        }
       ]
     },
     {
@@ -210,8 +292,16 @@
       "formula": "Subject + 没(有) + Verb + (Object)",
       "summary": "To say something did NOT happen, put 没 (or 没有) before the verb and never include 了.",
       "examples": [
-        { "zh": "昨天我没去学校。", "pinyin": "Zuótiān wǒ méi qù xuéxiào.", "en": "Yesterday I didn't go to school." },
-        { "zh": "我没看见他。", "pinyin": "Wǒ méi kànjian tā.", "en": "I didn't see him." }
+        {
+          "zh": "昨天我没去学校。",
+          "pinyin": "Zuótiān wǒ méi qù xuéxiào.",
+          "en": "Yesterday I didn't go to school."
+        },
+        {
+          "zh": "我没看见他。",
+          "pinyin": "Wǒ méi kànjian tā.",
+          "en": "I didn't see him."
+        }
       ],
       "watchOut": "Never keep 了 after 没: say 没去学校, not *没去学校了."
     },
@@ -221,8 +311,16 @@
       "formula": "Verb + [见 / 完] + 了",
       "summary": "Attach 见 to 看/听 to mean you actually saw or heard something, and 完 to show you finished an activity.",
       "examples": [
-        { "zh": "你看见我的书了吗？", "pinyin": "Nǐ kànjian wǒ de shū le ma?", "en": "Did you see my book?" },
-        { "zh": "我做完了！", "pinyin": "Wǒ zuò wán le!", "en": "I finished it!" }
+        {
+          "zh": "你看见我的书了吗？",
+          "pinyin": "Nǐ kànjian wǒ de shū le ma?",
+          "en": "Did you see my book?"
+        },
+        {
+          "zh": "我做完了！",
+          "pinyin": "Wǒ zuò wán le!",
+          "en": "I finished it!"
+        }
       ]
     }
   ],
@@ -233,25 +331,53 @@
         "id": "when",
         "label": "When",
         "options": [
-          { "zh": "昨天", "pinyin": "Zuótiān", "en": "Yesterday" },
-          { "zh": "上午", "pinyin": "Shàngwǔ", "en": "This morning" }
+          {
+            "zh": "昨天",
+            "pinyin": "Zuótiān",
+            "en": "Yesterday"
+          },
+          {
+            "zh": "上午",
+            "pinyin": "Shàngwǔ",
+            "en": "This morning"
+          }
         ]
       },
       {
         "id": "who",
         "label": "Who",
         "options": [
-          { "zh": "我", "pinyin": "wǒ", "en": "I" },
-          { "zh": "林安", "pinyin": "Lín Ān", "en": "Lin An" }
+          {
+            "zh": "我",
+            "pinyin": "wǒ",
+            "en": "I"
+          },
+          {
+            "zh": "林安",
+            "pinyin": "Lín Ān",
+            "en": "Lin An"
+          }
         ]
       },
       {
         "id": "action",
         "label": "Completed / Negated",
         "options": [
-          { "zh": "去医院了", "pinyin": "qù yīyuàn le", "en": "went to the hospital" },
-          { "zh": "已经吃药了", "pinyin": "yǐjīng chī yào le", "en": "already took medicine" },
-          { "zh": "没去学校", "pinyin": "méi qù xuéxiào", "en": "didn't go to school" }
+          {
+            "zh": "去医院了",
+            "pinyin": "qù yīyuàn le",
+            "en": "went to the hospital"
+          },
+          {
+            "zh": "已经吃药了",
+            "pinyin": "yǐjīng chī yào le",
+            "en": "already took medicine"
+          },
+          {
+            "zh": "没去学校",
+            "pinyin": "méi qù xuéxiào",
+            "en": "didn't go to school"
+          }
         ]
       }
     ],
@@ -262,27 +388,72 @@
     "noteBody": "Use 了 for completed actions, and 没 (without 了) when the action didn't happen."
   },
   "dialogue": [
-    { "speaker": "林安", "chinese": "喂，高明！昨天我没看见你。", "pinyin": "Wéi, Gāo Míng! Zuótiān wǒ méi kànjian nǐ.", "english": "Hello, Gao Ming! I didn't see you yesterday." },
-    { "speaker": "高明", "chinese": "昨天我生病了，我去医院了。现在好多了！", "pinyin": "Zuótiān wǒ shēngbìng le, wǒ qù yīyuàn le. Xiànzài hǎo duō le!", "english": "I fell ill yesterday and went to the hospital. I feel much better now!" }
+    {
+      "speaker": "林安",
+      "chinese": "喂，高明！昨天我没看见你。",
+      "pinyin": "Wéi, Gāo Míng! Zuótiān wǒ méi kànjian nǐ.",
+      "english": "Hello, Gao Ming! I didn't see you yesterday."
+    },
+    {
+      "speaker": "高明",
+      "chinese": "昨天我生病了，我去医院了。现在好多了！",
+      "pinyin": "Zuótiān wǒ shēngbìng le, wǒ qù yīyuàn le. Xiànzài hǎo duō le!",
+      "english": "I fell ill yesterday and went to the hospital. I feel much better now!"
+    }
   ],
   "texts": [
     {
       "title": "Scene 1 · A phone check-in",
       "setting": "Calling a friend who missed class",
       "lines": [
-        { "speaker": "林安", "chinese": "喂，高明！昨天你去学校了吗？", "pinyin": "Wéi, Gāo Míng! Zuótiān nǐ qù xuéxiào le ma?", "english": "Hello, Gao Ming! Did you go to school yesterday?" },
-        { "speaker": "高明", "chinese": "我生病了，昨天没去学校，我去医院了。", "pinyin": "Wǒ shēngbìng le, zuótiān méi qù xuéxiào, wǒ qù yīyuàn le.", "english": "I got sick—I didn't go to school yesterday, I went to the hospital." },
-        { "speaker": "林安", "chinese": "你吃药了吗？", "pinyin": "Nǐ chī yào le ma?", "english": "Did you take medicine?" },
-        { "speaker": "高明", "chinese": "已经吃药了，谢谢你的帮助！", "pinyin": "Yǐjīng chī yào le, xièxie nǐ de bāngzhù!", "english": "I already took medicine—thank you for your help!" }
+        {
+          "speaker": "林安",
+          "chinese": "喂，高明！昨天你去学校了吗？",
+          "pinyin": "Wéi, Gāo Míng! Zuótiān nǐ qù xuéxiào le ma?",
+          "english": "Hello, Gao Ming! Did you go to school yesterday?"
+        },
+        {
+          "speaker": "高明",
+          "chinese": "我生病了，昨天没去学校，我去医院了。",
+          "pinyin": "Wǒ shēngbìng le, zuótiān méi qù xuéxiào, wǒ qù yīyuàn le.",
+          "english": "I got sick—I didn't go to school yesterday, I went to the hospital."
+        },
+        {
+          "speaker": "林安",
+          "chinese": "你吃药了吗？",
+          "pinyin": "Nǐ chī yào le ma?",
+          "english": "Did you take medicine?"
+        },
+        {
+          "speaker": "高明",
+          "chinese": "已经吃药了，谢谢你的帮助！",
+          "pinyin": "Yǐjīng chī yào le, xièxie nǐ de bāngzhù!",
+          "english": "I already took medicine—thank you for your help!"
+        }
       ]
     },
     {
       "title": "Scene 2 · Ready for the next step",
       "setting": "Wrapping up all 12 HSK 1 missions",
       "lines": [
-        { "speaker": "高明", "chinese": "林安，你已经学完了吗？", "pinyin": "Lín Ān, nǐ yǐjīng xué wán le ma?", "english": "Lin An, have you finished studying?" },
-        { "speaker": "林安", "chinese": "我做完了！我觉得很有意思。", "pinyin": "Wǒ zuò wán le! Wǒ juéde hěn yǒu yìsi.", "english": "I finished! I think it's really interesting." },
-        { "speaker": "高明", "chinese": "太好了，我们准备好了！", "pinyin": "Tài hǎo le, wǒmen zhǔnbèi hǎo le!", "english": "Awesome—we're ready!" }
+        {
+          "speaker": "高明",
+          "chinese": "林安，你已经学完了吗？",
+          "pinyin": "Lín Ān, nǐ yǐjīng xué wán le ma?",
+          "english": "Lin An, have you finished studying?"
+        },
+        {
+          "speaker": "林安",
+          "chinese": "我做完了！我觉得很有意思。",
+          "pinyin": "Wǒ zuò wán le! Wǒ juéde hěn yǒu yìsi.",
+          "english": "I finished! I think it's really interesting."
+        },
+        {
+          "speaker": "高明",
+          "chinese": "太好了，我们准备好了！",
+          "pinyin": "Tài hǎo le, wǒmen zhǔnbèi hǎo le!",
+          "english": "Awesome—we're ready!"
+        }
       ]
     }
   ],
@@ -354,14 +525,40 @@
       "prompt": "Say “Yesterday I went to the hospital.”",
       "english": "Yesterday I went to the hospital.",
       "tokens": [
-        { "zh": "昨天", "pinyin": "zuótiān" },
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "去医院", "pinyin": "qù yīyuàn" },
-        { "zh": "了。", "pinyin": "le." }
+        {
+          "zh": "昨天",
+          "pinyin": "zuótiān"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "去医院",
+          "pinyin": "qù yīyuàn"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "le."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
-      "acceptedOrders": [[1, 0, 2, 3]],
-      "acceptedTexts": ["我昨天去医院了。"],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "acceptedOrders": [
+        [
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "acceptedTexts": [
+        "我昨天去医院了。"
+      ],
       "explanation": "Both 昨天我去医院了。 and 我昨天去医院了。 are natural!"
     },
     {
@@ -369,14 +566,40 @@
       "prompt": "Say “Yesterday I didn't go to school.”",
       "english": "Yesterday I didn't go to school.",
       "tokens": [
-        { "zh": "昨天", "pinyin": "zuótiān" },
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "没", "pinyin": "méi" },
-        { "zh": "去学校。", "pinyin": "qù xuéxiào." }
+        {
+          "zh": "昨天",
+          "pinyin": "zuótiān"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "没",
+          "pinyin": "méi"
+        },
+        {
+          "zh": "去学校。",
+          "pinyin": "qù xuéxiào."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
-      "acceptedOrders": [[1, 0, 2, 3]],
-      "acceptedTexts": ["我昨天没去学校。"],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "acceptedOrders": [
+        [
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "acceptedTexts": [
+        "我昨天没去学校。"
+      ],
       "explanation": "Use 没 before the verb and drop 了!"
     },
     {
@@ -384,12 +607,29 @@
       "prompt": "Say “I already took my medicine.”",
       "english": "I already took my medicine.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "已经", "pinyin": "yǐjīng" },
-        { "zh": "吃药", "pinyin": "chī yào" },
-        { "zh": "了。", "pinyin": "le." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "已经",
+          "pinyin": "yǐjīng"
+        },
+        {
+          "zh": "吃药",
+          "pinyin": "chī yào"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "le."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Pair 已经 before the verb with 了 at the end."
     },
     {
@@ -397,12 +637,29 @@
       "prompt": "Say “Thank you for your help!”",
       "english": "Thank you for your help!",
       "tokens": [
-        { "zh": "谢谢", "pinyin": "xièxie" },
-        { "zh": "你的", "pinyin": "nǐ de" },
-        { "zh": "帮助", "pinyin": "bāngzhù" },
-        { "zh": "！", "pinyin": "" }
+        {
+          "zh": "谢谢",
+          "pinyin": "xièxie"
+        },
+        {
+          "zh": "你的",
+          "pinyin": "nǐ de"
+        },
+        {
+          "zh": "帮助",
+          "pinyin": "bāngzhù"
+        },
+        {
+          "zh": "！",
+          "pinyin": ""
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Use 谢谢 + 你的帮助！"
     }
   ],
@@ -415,9 +672,21 @@
       "sentenceBefore": "昨天我",
       "sentenceAfter": "去学校。",
       "options": [
-        { "text": "没", "pinyin": "méi", "explanation": "Correct! Past negation uses 没 without 了." },
-        { "text": "不了", "pinyin": "bù le", "explanation": "Never negate past events with 不了." },
-        { "text": "已经", "pinyin": "yǐjīng", "explanation": "已经 means “already” (affirmative)." }
+        {
+          "text": "没",
+          "pinyin": "méi",
+          "explanation": "Correct! Past negation uses 没 without 了."
+        },
+        {
+          "text": "不了",
+          "pinyin": "bù le",
+          "explanation": "Never negate past events with 不了."
+        },
+        {
+          "text": "已经",
+          "pinyin": "yǐjīng",
+          "explanation": "已经 means “already” (affirmative)."
+        }
       ],
       "answer": 0
     },
@@ -429,9 +698,21 @@
       "sentenceBefore": "",
       "sentenceAfter": "，请问是林安吗？",
       "options": [
-        { "text": "喂", "pinyin": "wéi", "explanation": "Yes! 喂 is the natural way to open a phone call." },
-        { "text": "再见", "pinyin": "zàijiàn", "explanation": "再见 means goodbye." },
-        { "text": "完", "pinyin": "wán", "explanation": "完 means to finish." }
+        {
+          "text": "喂",
+          "pinyin": "wéi",
+          "explanation": "Yes! 喂 is the natural way to open a phone call."
+        },
+        {
+          "text": "再见",
+          "pinyin": "zàijiàn",
+          "explanation": "再见 means goodbye."
+        },
+        {
+          "text": "完",
+          "pinyin": "wán",
+          "explanation": "完 means to finish."
+        }
       ],
       "answer": 0
     },
@@ -442,9 +723,21 @@
       "prompt": "Listen and choose what happened:",
       "audioText": "我已经吃药了。",
       "options": [
-        { "text": "Already took medicine", "pinyin": "yǐjīng chī yào le", "explanation": "Spot on! 已经吃药了 = already took medicine." },
-        { "text": "Didn't go to school", "pinyin": "méi qù xuéxiào", "explanation": "The audio said 已经吃药了." },
-        { "text": "Bought apples", "pinyin": "mǎi píngguǒ le", "explanation": "The audio said 已经吃药了." }
+        {
+          "text": "Already took medicine",
+          "pinyin": "yǐjīng chī yào le",
+          "explanation": "Spot on! 已经吃药了 = already took medicine."
+        },
+        {
+          "text": "Didn't go to school",
+          "pinyin": "méi qù xuéxiào",
+          "explanation": "The audio said 已经吃药了."
+        },
+        {
+          "text": "Bought apples",
+          "pinyin": "mǎi píngguǒ le",
+          "explanation": "The audio said 已经吃药了."
+        }
       ],
       "answer": 0
     },
@@ -455,9 +748,21 @@
       "prompt": "Listen and pick what the speaker saw:",
       "audioText": "我看见林安了。",
       "options": [
-        { "text": "Called Lin An", "pinyin": "gěi Lín Ān dǎ diànhuà", "explanation": "The audio said 看见 (saw)." },
-        { "text": "Saw Lin An", "pinyin": "kànjian Lín Ān le", "explanation": "Correct! 看见 = saw / caught sight of." },
-        { "text": "Helped Lin An", "pinyin": "bāngzhù Lín Ān", "explanation": "Help is 帮助." }
+        {
+          "text": "Called Lin An",
+          "pinyin": "gěi Lín Ān dǎ diànhuà",
+          "explanation": "The audio said 看见 (saw)."
+        },
+        {
+          "text": "Saw Lin An",
+          "pinyin": "kànjian Lín Ān le",
+          "explanation": "Correct! 看见 = saw / caught sight of."
+        },
+        {
+          "text": "Helped Lin An",
+          "pinyin": "bāngzhù Lín Ān",
+          "explanation": "Help is 帮助."
+        }
       ],
       "answer": 1
     },
@@ -468,9 +773,21 @@
       "prompt": "Reply naturally when 林安 asks:",
       "speakerLine": "昨天你去学校了吗？",
       "options": [
-        { "text": "我没去，我去医院了。", "pinyin": "Wǒ méi qù, wǒ qù yīyuàn le.", "explanation": "Natural! Uses 没去 (no 了) and 去医院了." },
-        { "text": "我没去了。", "pinyin": "Wǒ méi qù le.", "explanation": "Drop 了 when negating with 没!" },
-        { "text": "我不知道了。", "pinyin": "Wǒ bù zhīdao le.", "explanation": "Doesn't answer whether you went." }
+        {
+          "text": "我没去，我去医院了。",
+          "pinyin": "Wǒ méi qù, wǒ qù yīyuàn le.",
+          "explanation": "Natural! Uses 没去 (no 了) and 去医院了."
+        },
+        {
+          "text": "我没去了。",
+          "pinyin": "Wǒ méi qù le.",
+          "explanation": "Drop 了 when negating with 没!"
+        },
+        {
+          "text": "我不知道了。",
+          "pinyin": "Wǒ bù zhīdao le.",
+          "explanation": "Doesn't answer whether you went."
+        }
       ],
       "answer": 0
     },
@@ -481,9 +798,21 @@
       "prompt": "Reply when 高明 asks if you're ready:",
       "speakerLine": "你准备好了吗？",
       "options": [
-        { "text": "准备好了！", "pinyin": "Zhǔnbèi hǎo le!", "explanation": "Spot on! Crisp and confident." },
-        { "text": "我吃药。", "pinyin": "Wǒ chī yào.", "explanation": "Doesn't answer if you're ready." },
-        { "text": "喂！", "pinyin": "Wéi!", "explanation": "喂 is only for answering a phone call." }
+        {
+          "text": "准备好了！",
+          "pinyin": "Zhǔnbèi hǎo le!",
+          "explanation": "Spot on! Crisp and confident."
+        },
+        {
+          "text": "我吃药。",
+          "pinyin": "Wǒ chī yào.",
+          "explanation": "Doesn't answer if you're ready."
+        },
+        {
+          "text": "喂！",
+          "pinyin": "Wéi!",
+          "explanation": "喂 is only for answering a phone call."
+        }
       ],
       "answer": 0
     }
@@ -558,9 +887,18 @@
       "id": "hsk1-l12-q1",
       "prompt": "Which sentence accurately says “Yesterday I didn't go to school”?",
       "options": [
-        { "text": "昨天我没去学校了。", "explanation": "Never keep 了 when negating with 没." },
-        { "text": "昨天我没去学校。", "explanation": "Correct! 没 + Verb (no 了)." },
-        { "text": "昨天我不去学校了。", "explanation": "Use 没 for past actions that didn't happen." }
+        {
+          "text": "昨天我没去学校了。",
+          "explanation": "Never keep 了 when negating with 没."
+        },
+        {
+          "text": "昨天我没去学校。",
+          "explanation": "Correct! 没 + Verb (no 了)."
+        },
+        {
+          "text": "昨天我不去学校了。",
+          "explanation": "Use 没 for past actions that didn't happen."
+        }
       ],
       "answer": 1
     },
@@ -568,9 +906,18 @@
       "id": "hsk1-l12-q2",
       "prompt": "Which word opens a phone call in Mandarin?",
       "options": [
-        { "text": "喂 (wéi)", "explanation": "Spot on! 喂 is the standard phone greeting." },
-        { "text": "药 (yào)", "explanation": "药 means medicine." },
-        { "text": "完 (wán)", "explanation": "完 means to finish." }
+        {
+          "text": "喂 (wéi)",
+          "explanation": "Spot on! 喂 is the standard phone greeting."
+        },
+        {
+          "text": "药 (yào)",
+          "explanation": "药 means medicine."
+        },
+        {
+          "text": "完 (wán)",
+          "explanation": "完 means to finish."
+        }
       ],
       "answer": 0
     },
@@ -578,9 +925,18 @@
       "id": "hsk1-l12-q3",
       "prompt": "What does 吃药 mean?",
       "options": [
-        { "text": "To buy fruit", "explanation": "Buy fruit is 买水果." },
-        { "text": "To take medicine", "explanation": "Yes! Literally “eat medicine”." },
-        { "text": "To ask a doctor", "explanation": "Ask a doctor is 问医生." }
+        {
+          "text": "To buy fruit",
+          "explanation": "Buy fruit is 买水果."
+        },
+        {
+          "text": "To take medicine",
+          "explanation": "Yes! Literally “eat medicine”."
+        },
+        {
+          "text": "To ask a doctor",
+          "explanation": "Ask a doctor is 问医生."
+        }
       ],
       "answer": 1
     },
@@ -588,9 +944,18 @@
       "id": "hsk1-l12-q4",
       "prompt": "What does 看见 mean?",
       "options": [
-        { "text": "To see / catch sight of", "explanation": "Correct! 看 + result 见 = see." },
-        { "text": "To hear", "explanation": "To hear is 听见." },
-        { "text": "To answer", "explanation": "To answer is 回答." }
+        {
+          "text": "To see / catch sight of",
+          "explanation": "Correct! 看 + result 见 = see."
+        },
+        {
+          "text": "To hear",
+          "explanation": "To hear is 听见."
+        },
+        {
+          "text": "To answer",
+          "explanation": "To answer is 回答."
+        }
       ],
       "answer": 0
     },
@@ -598,9 +963,18 @@
       "id": "hsk1-l12-q5",
       "prompt": "What does 什么意思 mean?",
       "options": [
-        { "text": "What time is it?", "explanation": "What time is 几点." },
-        { "text": "What does it mean?", "explanation": "Yes! 意思 means meaning." },
-        { "text": "How much is it?", "explanation": "How much is 多少钱." }
+        {
+          "text": "What time is it?",
+          "explanation": "What time is 几点."
+        },
+        {
+          "text": "What does it mean?",
+          "explanation": "Yes! 意思 means meaning."
+        },
+        {
+          "text": "How much is it?",
+          "explanation": "How much is 多少钱."
+        }
       ],
       "answer": 1
     },
@@ -608,9 +982,18 @@
       "id": "hsk1-l12-q6",
       "prompt": "Which character means “to finish”?",
       "options": [
-        { "text": "问", "explanation": "问 means to ask." },
-        { "text": "没", "explanation": "没 means not (past/have)." },
-        { "text": "完", "explanation": "Yes! 完 (wán) means to finish." }
+        {
+          "text": "问",
+          "explanation": "问 means to ask."
+        },
+        {
+          "text": "没",
+          "explanation": "没 means not (past/have)."
+        },
+        {
+          "text": "完",
+          "explanation": "Yes! 完 (wán) means to finish."
+        }
       ],
       "answer": 2
     }

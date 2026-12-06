@@ -1,0 +1,1396 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-learning-that-travels",
+  "number": 11,
+  "unitNumber": 3,
+  "title": "Make learning part of life",
+  "chinese": "认真完成作业",
+  "pinyin": "rèn zhēn wán chéng zuò yè",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": true,
+  "subtitle": "Borrow a book, keep track of a task, and explain what happened when plans changed.",
+  "goals": [
+    "Describe an affected object with 被.",
+    "Distinguish making something happen from asking someone to act.",
+    "Explain requirements, exceptions, and completed tasks."
+  ],
+  "words": [
+    {
+      "hanzi": "班",
+      "pinyin": "bān",
+      "meaning": "class; group",
+      "hint": "Use 个 to count a class.",
+      "pos": "",
+      "example": {
+        "zh": "我们班有很多同学。",
+        "pinyin": "wǒ men bān yǒu hěn duō tóng xué。",
+        "en": "There are many students in our class."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "年级",
+      "pinyin": "nián jí",
+      "meaning": "grade; year in school",
+      "hint": "Use after a year number.",
+      "pos": "",
+      "example": {
+        "zh": "我在大学一年级。",
+        "pinyin": "wǒ zài dà xué yī nián jí。",
+        "en": "I am in my first year at university."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "校长",
+      "pinyin": "xiào zhǎng",
+      "meaning": "headteacher; school principal",
+      "hint": "长 is zhǎng in this role.",
+      "pos": "",
+      "example": {
+        "zh": "校长今天来我们班了。",
+        "pinyin": "xiào zhǎng jīn tiān lái wǒ men bān le。",
+        "en": "The principal visited our class today."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "数学",
+      "pinyin": "shù xué",
+      "meaning": "mathematics",
+      "hint": "A school subject.",
+      "pos": "",
+      "example": {
+        "zh": "我对数学很感兴趣。",
+        "pinyin": "wǒ duì shù xué hěn gǎn xìng qù。",
+        "en": "I am very interested in mathematics."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "体育",
+      "pinyin": "tǐ yù",
+      "meaning": "physical education; sport",
+      "hint": "Use for the subject or sporting activity.",
+      "pos": "",
+      "example": {
+        "zh": "今天下午我们有体育课。",
+        "pinyin": "jīn tiān xià wǔ wǒ men yǒu tǐ yù kè。",
+        "en": "We have physical education this afternoon."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "词典",
+      "pinyin": "cí diǎn",
+      "meaning": "dictionary",
+      "hint": "Use 本 to count a dictionary.",
+      "pos": "",
+      "example": {
+        "zh": "我想借一本词典。",
+        "pinyin": "wǒ xiǎng jiè yì běn cí diǎn。",
+        "en": "I would like to borrow a dictionary."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "词语",
+      "pinyin": "cí yǔ",
+      "meaning": "word; expression",
+      "hint": "Use 个 to count a word or expression.",
+      "pos": "",
+      "example": {
+        "zh": "这个词语是什么意思？",
+        "pinyin": "zhè ge cí yǔ shì shén me yì si？",
+        "en": "What does this expression mean?"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "句子",
+      "pinyin": "jù zi",
+      "meaning": "sentence",
+      "hint": "子 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "请你读一下这个句子。",
+        "pinyin": "qǐng nǐ dú yí xià zhè ge jù zi。",
+        "en": "Please read this sentence."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "笔记本",
+      "pinyin": "bǐ jì běn",
+      "meaning": "notebook",
+      "hint": "Here it means a paper notebook.",
+      "pos": "",
+      "example": {
+        "zh": "我把新词写在笔记本上。",
+        "pinyin": "wǒ bǎ xīn cí xiě zài bǐ jì běn shàng。",
+        "en": "I write the new words in my notebook."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "黑板",
+      "pinyin": "hēi bǎn",
+      "meaning": "blackboard",
+      "hint": "A board used for writing in class.",
+      "pos": "",
+      "example": {
+        "zh": "老师把句子写在黑板上。",
+        "pinyin": "lǎo shī bǎ jù zi xiě zài hēi bǎn shàng。",
+        "en": "The teacher writes the sentence on the blackboard."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "电子邮件",
+      "pinyin": "diàn zǐ yóu jiàn",
+      "meaning": "email",
+      "hint": "Use 发 to send an email.",
+      "pos": "",
+      "example": {
+        "zh": "我给老师发了一封电子邮件。",
+        "pinyin": "wǒ gěi lǎo shī fā le yì fēng diàn zǐ yóu jiàn。",
+        "en": "I sent the teacher an email."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "成绩",
+      "pinyin": "chéng jì",
+      "meaning": "result; grade",
+      "hint": "A result of study or assessment.",
+      "pos": "",
+      "example": {
+        "zh": "这次我的成绩比上次好。",
+        "pinyin": "zhè cì wǒ de chéng jì bǐ shàng cì hǎo。",
+        "en": "My result is better this time than last time."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòng yào",
+      "meaning": "important",
+      "hint": "Describe something that matters to a goal.",
+      "pos": "",
+      "example": {
+        "zh": "每天练习很重要。",
+        "pinyin": "měi tiān liàn xí hěn zhòng yào。",
+        "en": "Daily practice is important."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "主要",
+      "pinyin": "zhǔ yào",
+      "meaning": "main; principal",
+      "hint": "Identify the most central part.",
+      "pos": "",
+      "example": {
+        "zh": "我们今天主要练习听力。",
+        "pinyin": "wǒ men jīn tiān zhǔ yào liàn xí tīng lì。",
+        "en": "We are mainly practising listening today."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "要求",
+      "pinyin": "yāo qiú",
+      "meaning": "require; requirement",
+      "hint": "Use before a person and requested action.",
+      "pos": "",
+      "example": {
+        "zh": "老师要求我们认真练习。",
+        "pinyin": "lǎo shī yāo qiú wǒ men rèn zhēn liàn xí。",
+        "en": "The teacher asks us to practise carefully."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "必须",
+      "pinyin": "bì xū",
+      "meaning": "must; have to",
+      "hint": "A stronger requirement than 应该.",
+      "pos": "",
+      "example": {
+        "zh": "今天必须完成作业。",
+        "pinyin": "jīn tiān bì xū wán chéng zuò yè。",
+        "en": "The homework must be finished today."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "完成",
+      "pinyin": "wán chéng",
+      "meaning": "complete; accomplish",
+      "hint": "Name the task being finished.",
+      "pos": "",
+      "example": {
+        "zh": "我已经完成作业了。",
+        "pinyin": "wǒ yǐ jīng wán chéng zuò yè le。",
+        "en": "I have already completed the homework."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "结束",
+      "pinyin": "jié shù",
+      "meaning": "end; finish",
+      "hint": "Use for an event or a stretch of activity coming to an end.",
+      "pos": "",
+      "example": {
+        "zh": "会议三点结束。",
+        "pinyin": "huì yì sān diǎn jié shù。",
+        "en": "The meeting ends at three."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "影响",
+      "pinyin": "yǐng xiǎng",
+      "meaning": "affect; influence",
+      "hint": "Can name an influence or describe its effect.",
+      "pos": "",
+      "example": {
+        "zh": "声音太大，影响我学习。",
+        "pinyin": "shēng yīn tài dà， yǐng xiǎng wǒ xué xí。",
+        "en": "The sound is too loud and affects my studying."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "上网",
+      "pinyin": "shàng wǎng",
+      "meaning": "go online; use the internet",
+      "hint": "Use for accessing online activities.",
+      "pos": "",
+      "example": {
+        "zh": "我上网查了这个词语。",
+        "pinyin": "wǒ shàng wǎng chá le zhè ge cí yǔ。",
+        "en": "I looked up this expression online."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "忘记",
+      "pinyin": "wàng jì",
+      "meaning": "forget",
+      "hint": "Name what you forgot after the verb.",
+      "pos": "",
+      "example": {
+        "zh": "我忘记带笔记本了。",
+        "pinyin": "wǒ wàng jì dài bǐ jì běn le。",
+        "en": "I forgot to bring my notebook."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "记得",
+      "pinyin": "jì de",
+      "meaning": "remember",
+      "hint": "得 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "我记得今天有数学课。",
+        "pinyin": "wǒ jì de jīn tiān yǒu shù xué kè。",
+        "en": "I remember that we have mathematics today."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "中间",
+      "pinyin": "zhōng jiān",
+      "meaning": "middle; between",
+      "hint": "Place after the surrounding people or things.",
+      "pos": "",
+      "example": {
+        "zh": "词典在两本书中间。",
+        "pinyin": "cí diǎn zài liǎng běn shū zhōng jiān。",
+        "en": "The dictionary is between the two books."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "中文",
+      "pinyin": "zhōng wén",
+      "meaning": "Chinese language",
+      "hint": "Another common name for the Chinese language.",
+      "pos": "",
+      "example": {
+        "zh": "我想学好中文。",
+        "pinyin": "wǒ xiǎng xué hǎo zhōng wén。",
+        "en": "I want to learn Chinese well."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "差",
+      "pinyin": "chà",
+      "meaning": "poor; be short of",
+      "hint": "Use chà for a poor result or a shortfall.",
+      "pos": "",
+      "example": {
+        "zh": "这次的成绩不差。",
+        "pinyin": "zhè cì de chéng jì bú chà。",
+        "en": "The result is not bad this time."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "段",
+      "pinyin": "duàn",
+      "meaning": "section; passage; stretch",
+      "hint": "Use for a passage of speech or a period of time.",
+      "pos": "",
+      "example": {
+        "zh": "这段话我听得懂。",
+        "pinyin": "zhè duàn huà wǒ tīng de dǒng。",
+        "en": "I can understand this passage."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "迟到",
+      "pinyin": "chí dào",
+      "meaning": "arrive late",
+      "hint": "Use for being late to a scheduled event.",
+      "pos": "",
+      "example": {
+        "zh": "今天我上课没有迟到。",
+        "pinyin": "jīn tiān wǒ shàng kè méi yǒu chí dào。",
+        "en": "I was not late for class today."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "meaning": "point; minute; divide",
+      "hint": "Here 分 counts points in a score.",
+      "pos": "",
+      "example": {
+        "zh": "这次我考了八十分。",
+        "pinyin": "zhè cì wǒ kǎo le bā shí fēn。",
+        "en": "I scored eighty points this time."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "meaning": "borrow; lend",
+      "hint": "The direction is made clear by the surrounding phrase.",
+      "pos": "",
+      "example": {
+        "zh": "你可以把这本词典借给我吗？",
+        "pinyin": "nǐ kě yǐ bǎ zhè běn cí diǎn jiè gěi wǒ ma？",
+        "en": "Could you lend me this dictionary?"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "meaning": "passive marker",
+      "hint": "Puts the affected person or object at the front.",
+      "pos": "",
+      "example": {
+        "zh": "我的词典被弟弟拿走了。",
+        "pinyin": "wǒ de cí diǎn bèi dì di ná zǒu le。",
+        "en": "My dictionary was taken away by my younger brother."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chú le",
+      "meaning": "except; besides",
+      "hint": "The following clause determines whether something is excluded or added.",
+      "pos": "",
+      "example": {
+        "zh": "除了数学，我还喜欢历史。",
+        "pinyin": "chú le shù xué， wǒ hái xǐ huan lì shǐ。",
+        "en": "Besides mathematics, I also like history."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "使",
+      "pinyin": "shǐ",
+      "meaning": "cause; make",
+      "hint": "Often introduces the effect of an event or situation.",
+      "pos": "",
+      "example": {
+        "zh": "这个节目使大家很高兴。",
+        "pinyin": "zhè ge jié mù shǐ dà jiā hěn gāo xìng。",
+        "en": "This performance makes everyone happy."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "封",
+      "pinyin": "fēng",
+      "meaning": "measure word for letters and emails",
+      "hint": "Use before a letter or email.",
+      "pos": "",
+      "example": {
+        "zh": "我收到了一封电子邮件。",
+        "pinyin": "wǒ shōu dào le yì fēng diàn zǐ yóu jiàn。",
+        "en": "I received an email."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "查",
+      "pinyin": "chá",
+      "meaning": "look up; check",
+      "hint": "Use when looking for information.",
+      "pos": "",
+      "example": {
+        "zh": "我用词典查这个词语。",
+        "pinyin": "wǒ yòng cí diǎn chá zhè ge cí yǔ。",
+        "en": "I use a dictionary to look up this expression."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "meaning": "receive; collect",
+      "hint": "收到 indicates that something has been received.",
+      "pos": "",
+      "example": {
+        "zh": "我收到了老师的电子邮件。",
+        "pinyin": "wǒ shōu dào le lǎo shī de diàn zǐ yóu jiàn。",
+        "en": "I received the teacher’s email."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l11-g1",
+      "title": "The affected object first: 被",
+      "formula": "affected object + 被 + agent + verb + detail",
+      "summary": "被 shifts attention to the person or object affected by an action. A result or other detail usually helps make the event complete.",
+      "examples": [
+        {
+          "zh": "我的词典被弟弟拿走了。",
+          "pinyin": "wǒ de cí diǎn bèi dì di ná zǒu le。",
+          "en": "My dictionary was taken away by my younger brother."
+        },
+        {
+          "zh": "这本书被我放在包里了。",
+          "pinyin": "zhè běn shū bèi wǒ fàng zài bāo lǐ le。",
+          "en": "This book was put in my bag by me."
+        }
+      ],
+      "watchOut": "被 sentences describe what happened to the topic. Put 没 before 被 to negate the event."
+    },
+    {
+      "id": "hsk3-l11-g2",
+      "title": "Two readings of 让 / 叫: request or passive",
+      "formula": "person + 让 / 叫 + person + action / affected object + 让 / 叫 + agent + action",
+      "summary": "让 and 叫 can ask or cause someone to act. In colloquial speech they can also act like 被, with the affected object first and an agent named after them.",
+      "examples": [
+        {
+          "zh": "老师让我把句子读出来。",
+          "pinyin": "lǎo shī ràng wǒ bǎ jù zi dú chū lái。",
+          "en": "The teacher asks me to read the sentence aloud."
+        },
+        {
+          "zh": "我的词典让弟弟拿走了。",
+          "pinyin": "wǒ de cí diǎn ràng dì di ná zǒu le。",
+          "en": "My dictionary was taken away by my younger brother."
+        }
+      ],
+      "watchOut": "Use context and the role of the first noun to distinguish an instruction from a passive event."
+    },
+    {
+      "id": "hsk3-l11-g3",
+      "title": "A situation causes a feeling: 使 / 让",
+      "formula": "event / situation + 使 / 让 + person + result",
+      "summary": "使 is common in more formal explanations of an effect. 让 can express the same causative relationship in everyday speech, and can also introduce a request to act.",
+      "examples": [
+        {
+          "zh": "这个节目使大家很高兴。",
+          "pinyin": "zhè ge jié mù shǐ dà jiā hěn gāo xìng。",
+          "en": "This performance makes everyone happy."
+        },
+        {
+          "zh": "这个故事让我想起了家人。",
+          "pinyin": "zhè ge gù shi ràng wǒ xiǎng qǐ le jiā rén。",
+          "en": "This story makes me think of my family."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l11-g4",
+      "title": "Necessary or enough? 只有…才… / 只要…就…",
+      "formula": "只有 + necessary condition，才 + result / 只要 + sufficient condition，就 + result",
+      "summary": "只有 marks a requirement that must be met for the result. 只要 presents a condition as enough for that result in the current situation.",
+      "examples": [
+        {
+          "zh": "只有完成练习，才能参加这次比赛。",
+          "pinyin": "zhǐ yǒu wán chéng liàn xí， cái néng cān jiā zhè cì bǐ sài。",
+          "en": "Only after completing the practice can you take part in this competition."
+        },
+        {
+          "zh": "只要你有时间，就可以来练习。",
+          "pinyin": "zhǐ yào nǐ yǒu shí jiān， jiù kě yǐ lái liàn xí。",
+          "en": "As long as you have time, you can come and practise."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l11-g5",
+      "title": "Add or exclude: 除了…以外…",
+      "formula": "除了 + item + 以外，还 / 也… or 都…",
+      "summary": "The next clause determines the meaning. 还 or 也 adds another item; a clause with 都 can describe all the remaining members and exclude the named one.",
+      "examples": [
+        {
+          "zh": "除了数学以外，我还喜欢历史。",
+          "pinyin": "chú le shù xué yǐ wài， wǒ hái xǐ huan lì shǐ。",
+          "en": "Besides mathematics, I also like history."
+        },
+        {
+          "zh": "除了我以外，大家都到了。",
+          "pinyin": "chú le wǒ yǐ wài， dà jiā dōu dào le。",
+          "en": "Everyone except me has arrived."
+        }
+      ],
+      "watchOut": "Read the whole sentence to decide whether the named item is being added or excluded."
+    },
+    {
+      "id": "hsk3-l11-g6",
+      "title": "Complete a task, end an event: 完成 / 结束",
+      "formula": "完成 + task / event + 结束",
+      "summary": "完成 focuses on accomplishing a task or goal. 结束 focuses on an event or activity reaching its end, without itself judging how well a task was done.",
+      "examples": [
+        {
+          "zh": "我完成作业以后就回家。",
+          "pinyin": "wǒ wán chéng zuò yè yǐ hòu jiù huí jiā。",
+          "en": "I will go home after finishing the homework."
+        },
+        {
+          "zh": "会议结束以后，我们去图书馆。",
+          "pinyin": "huì yì jié shù yǐ hòu， wǒ men qù tú shū guǎn。",
+          "en": "We will go to the library after the meeting ends."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l11-g7",
+      "title": "Borrow from or lend to: 向…借 / 借给…",
+      "formula": "向 + person + 借 + object / 把 + object + 借给 + person",
+      "summary": "The same verb 借 can describe either side of a loan. 向 names the source when you borrow; 给 names the recipient when you lend.",
+      "examples": [
+        {
+          "zh": "我向同学借了一本词典。",
+          "pinyin": "wǒ xiàng tóng xué jiè le yì běn cí diǎn。",
+          "en": "I borrowed a dictionary from a classmate."
+        },
+        {
+          "zh": "我把词典借给同学了。",
+          "pinyin": "wǒ bǎ cí diǎn jiè gěi tóng xué le。",
+          "en": "I lent the dictionary to a classmate."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Hear the roles in the sentence",
+    "tipBody": "老师让我读。词典被拿走了。",
+    "tipAudioText": "老师让我读。词典被拿走了。",
+    "items": [
+      {
+        "id": "hsk3-l11-sound1",
+        "label": "the teacher asks me to read",
+        "badge": "1",
+        "chinese": "老师让我读",
+        "pinyin": "lǎo shī ràng wǒ dú",
+        "meaning": "the teacher asks me to read",
+        "hint": "The teacher initiates a request."
+      },
+      {
+        "id": "hsk3-l11-sound2",
+        "label": "the dictionary was taken away",
+        "badge": "2",
+        "chinese": "词典被拿走了",
+        "pinyin": "cí diǎn bèi ná zǒu le",
+        "meaning": "the dictionary was taken away",
+        "hint": "The topic receives the action."
+      },
+      {
+        "id": "hsk3-l11-sound3",
+        "label": "school principal",
+        "badge": "3",
+        "chinese": "校长",
+        "pinyin": "xiào zhǎng",
+        "meaning": "school principal",
+        "hint": "长 is zhǎng in this role."
+      }
+    ],
+    "tipAudioPinyin": "Lǎoshī ràng wǒ dú. Cídiǎn bèi ná zǒu le.",
+    "tipAudioEnglish": "The teacher asked me to read. The dictionary was taken away."
+  },
+  "pattern": {
+    "formula": "Known object + 被 + person + action",
+    "slots": [
+      {
+        "id": "item",
+        "label": "What was affected?",
+        "options": [
+          {
+            "zh": "词典",
+            "pinyin": "cí diǎn",
+            "en": "The dictionary"
+          },
+          {
+            "zh": "笔记本",
+            "pinyin": "bǐ jì běn",
+            "en": "The notebook"
+          }
+        ]
+      },
+      {
+        "id": "person",
+        "label": "By whom?",
+        "options": [
+          {
+            "zh": "弟弟",
+            "pinyin": "dì di",
+            "en": "my younger brother"
+          },
+          {
+            "zh": "同学",
+            "pinyin": "tóng xué",
+            "en": "a classmate"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "{item}被{person}拿走了。",
+    "pinyinTemplate": "{item} bèi {person} ná zǒu le.",
+    "enTemplate": "{item} was taken away by {person}.",
+    "noteTitle": "Try every combination",
+    "noteBody": "The object receiving the action is the topic. The named person comes after 被."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A notebook and a dictionary",
+      "setting": "Friends prepare for class at a study table.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你把作业完成了吗？",
+          "pinyin": "nǐ bǎ zuò yè wán chéng le ma？",
+          "english": "Have you finished the homework?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "完成了，可是我忘记带笔记本了。",
+          "pinyin": "wán chéng le， kě shì wǒ wàng jì dài bǐ jì běn le。",
+          "english": "Yes, but I forgot to bring my notebook.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "没关系，你可以先用我的。词典呢？",
+          "pinyin": "méi guān xi， nǐ kě yǐ xiān yòng wǒ de。 cí diǎn ne？",
+          "english": "That is all right. You can use mine first. What about the dictionary?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我的词典被弟弟拿走了。我想向你借一本。",
+          "pinyin": "wǒ de cí diǎn bèi dì di ná zǒu le。 wǒ xiǎng xiàng nǐ jiè yì běn。",
+          "english": "My younger brother took mine away. I would like to borrow one from you.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · After a lesson",
+      "setting": "Two learners make a plan to keep practising.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "今天的课结束了，你觉得怎么样？",
+          "pinyin": "jīn tiān de kè jié shù le， nǐ jué de zěn me yàng？",
+          "english": "The lesson has ended. What did you think of it?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "很好。除了语法，我还想多练习听力。",
+          "pinyin": "hěn hǎo。 chú le yǔ fǎ， wǒ hái xiǎng duō liàn xí tīng lì。",
+          "english": "It was good. Besides grammar, I would like more listening practice.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "只要你有时间，我们就一起练习。",
+          "pinyin": "zhǐ yào nǐ yǒu shí jiān， wǒ men jiù yì qǐ liàn xí。",
+          "english": "As long as you have time, we can practise together."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好。我要先完成作业，再给老师发电子邮件。",
+          "pinyin": "hǎo。 wǒ yào xiān wán chéng zuò yè， zài gěi lǎo shī fā diàn zǐ yóu jiàn。",
+          "english": "All right. I will finish the homework first and then email the teacher.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你把作业完成了吗？",
+      "pinyin": "nǐ bǎ zuò yè wán chéng le ma？",
+      "english": "Have you finished the homework?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "完成了，可是我忘记带笔记本了。",
+      "pinyin": "wán chéng le， kě shì wǒ wàng jì dài bǐ jì běn le。",
+      "english": "Yes, but I forgot to bring my notebook.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "没关系，你可以先用我的。词典呢？",
+      "pinyin": "méi guān xi， nǐ kě yǐ xiān yòng wǒ de。 cí diǎn ne？",
+      "english": "That is all right. You can use mine first. What about the dictionary?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我的词典被弟弟拿走了。我想向你借一本。",
+      "pinyin": "wǒ de cí diǎn bèi dì di ná zǒu le。 wǒ xiǎng xiàng nǐ jiè yì běn。",
+      "english": "My younger brother took mine away. I would like to borrow one from you.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l11-b1",
+      "prompt": "Build: “My dictionary was taken away by my younger brother.”",
+      "english": "My dictionary was taken away by my younger brother.",
+      "tokens": [
+        {
+          "zh": "我的词典",
+          "pinyin": "wǒ de cí diǎn"
+        },
+        {
+          "zh": "被弟弟",
+          "pinyin": "bèi dì di"
+        },
+        {
+          "zh": "拿走",
+          "pinyin": "ná zǒu"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "被 puts the affected dictionary before the agent and action."
+    },
+    {
+      "id": "hsk3-l11-b2",
+      "prompt": "Build: “The teacher asks me to read the sentence aloud.”",
+      "english": "The teacher asks me to read the sentence aloud.",
+      "tokens": [
+        {
+          "zh": "老师",
+          "pinyin": "lǎo shī"
+        },
+        {
+          "zh": "让我",
+          "pinyin": "ràng wǒ"
+        },
+        {
+          "zh": "把句子",
+          "pinyin": "bǎ jù zi"
+        },
+        {
+          "zh": "读出来。",
+          "pinyin": "dú chū lái。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "让我 introduces the person asked to carry out the action."
+    },
+    {
+      "id": "hsk3-l11-b3",
+      "prompt": "Build: “Besides mathematics, I also like history.”",
+      "english": "Besides mathematics, I also like history.",
+      "tokens": [
+        {
+          "zh": "除了数学以外，",
+          "pinyin": "chú le shù xué yǐ wài，"
+        },
+        {
+          "zh": "我还",
+          "pinyin": "wǒ hái"
+        },
+        {
+          "zh": "喜欢",
+          "pinyin": "xǐ huan"
+        },
+        {
+          "zh": "历史。",
+          "pinyin": "lì shǐ。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "还 adds another liked subject to mathematics."
+    },
+    {
+      "id": "hsk3-l11-b4",
+      "prompt": "Build: “I lent the dictionary to a classmate.”",
+      "english": "I lent the dictionary to a classmate.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "把词典",
+          "pinyin": "bǎ cí diǎn"
+        },
+        {
+          "zh": "借给",
+          "pinyin": "jiè gěi"
+        },
+        {
+          "zh": "同学了。",
+          "pinyin": "tóng xué le。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "给 identifies the recipient of the loan."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "An affected object",
+      "prompt": "Say who took the dictionary away.",
+      "sentenceBefore": "我的词典",
+      "sentenceAfter": "弟弟拿走了。",
+      "options": [
+        {
+          "text": "比",
+          "explanation": "比 introduces a comparison rather than a passive event."
+        },
+        {
+          "text": "向",
+          "explanation": "向 would need a different action structure here."
+        },
+        {
+          "text": "被",
+          "explanation": "被 introduces the agent after the affected object."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l11-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "An additional interest",
+      "prompt": "Add history to a liking for mathematics.",
+      "sentenceBefore": "除了数学以外，我",
+      "sentenceAfter": "喜欢历史。",
+      "options": [
+        {
+          "text": "还",
+          "explanation": "还 adds another liked subject."
+        },
+        {
+          "text": "才",
+          "explanation": "才 marks timing or a necessary-condition result."
+        },
+        {
+          "text": "都",
+          "explanation": "都 usually refers to all members of a set."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l11-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "A completed task",
+      "prompt": "What has the speaker already completed?",
+      "audioText": "我已经完成作业了，等会议结束就回家。",
+      "options": [
+        {
+          "text": "比赛",
+          "explanation": "No competition is mentioned."
+        },
+        {
+          "text": "作业",
+          "explanation": "The homework has already been completed."
+        },
+        {
+          "text": "会议",
+          "explanation": "The speaker is still waiting for the meeting to end."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l11-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "Who has the notebook?",
+      "prompt": "Who took the notebook away?",
+      "audioText": "我的笔记本被同学拿走了，词典还在桌上。",
+      "options": [
+        {
+          "text": "老师",
+          "explanation": "The teacher is not named as taking it."
+        },
+        {
+          "text": "弟弟",
+          "explanation": "The younger brother is not the agent in this recording."
+        },
+        {
+          "text": "同学",
+          "explanation": "The classmate is named after 被 as the agent."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l11-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Borrow a book",
+      "prompt": "Ask a classmate to lend you a dictionary.",
+      "speakerLine": "你想查什么？",
+      "options": [
+        {
+          "text": "我想查这个词语，可以向你借一本词典吗？",
+          "explanation": "This explains the purpose and asks to borrow from the classmate."
+        },
+        {
+          "text": "我把词典借给你了。",
+          "explanation": "This says you lent a dictionary rather than asking to borrow one."
+        },
+        {
+          "text": "这次的成绩不差。",
+          "explanation": "A comment on results does not request a dictionary."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l11-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Explain a requirement",
+      "prompt": "Say the practice must be completed first.",
+      "speakerLine": "我现在可以参加比赛吗？",
+      "options": [
+        {
+          "text": "这本书在桌子中间。",
+          "explanation": "A book location does not answer the requirement question."
+        },
+        {
+          "text": "只有完成练习，才能参加。",
+          "explanation": "This gives the necessary condition for participation."
+        },
+        {
+          "text": "我昨天收到一封电子邮件。",
+          "explanation": "A past email does not state the participation requirement."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l11-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l11-q1",
+      "prompt": "Which sentence puts the affected object first?",
+      "options": [
+        {
+          "text": "我想借一本词典。",
+          "explanation": "This expresses a wish to borrow, not a passive event."
+        },
+        {
+          "text": "我的词典被弟弟拿走了。",
+          "explanation": "The dictionary is the topic receiving the action."
+        },
+        {
+          "text": "弟弟拿走了我的词典。",
+          "explanation": "This starts with the person performing the action."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l11-q2",
+      "prompt": "What does 让 mean in 老师让我读出来？",
+      "options": [
+        {
+          "text": "The teacher was taken away",
+          "explanation": "The teacher is not an affected object here."
+        },
+        {
+          "text": "The sentence is a comparison",
+          "explanation": "There is no comparison marker in this sentence."
+        },
+        {
+          "text": "Asks or causes me to read aloud",
+          "explanation": "The teacher initiates an action carried out by me."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l11-q3",
+      "prompt": "Which pair marks a necessary condition?",
+      "options": [
+        {
+          "text": "只有…才…",
+          "explanation": "This pair says that the condition must be met."
+        },
+        {
+          "text": "只要…就…",
+          "explanation": "This pair presents a condition as enough for the stated result."
+        },
+        {
+          "text": "不但…而且…",
+          "explanation": "This pair adds another related point."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l11-q4",
+      "prompt": "What does 除了我以外，大家都到了 mean?",
+      "options": [
+        {
+          "text": "Nobody has arrived.",
+          "explanation": "The affirmative 都到了 says the others have arrived."
+        },
+        {
+          "text": "Everyone except me has arrived.",
+          "explanation": "都 covers the remaining people, excluding me."
+        },
+        {
+          "text": "Only I have arrived.",
+          "explanation": "The sentence says everyone else has arrived."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l11-q5",
+      "prompt": "Which verb focuses on accomplishing homework?",
+      "options": [
+        {
+          "text": "结束",
+          "explanation": "结束 focuses on an event or activity ending."
+        },
+        {
+          "text": "影响",
+          "explanation": "影响 describes an effect rather than completion."
+        },
+        {
+          "text": "完成",
+          "explanation": "完成 focuses on a task being accomplished."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l11-q6",
+      "prompt": "Who receives the dictionary in 我把词典借给同学了？",
+      "options": [
+        {
+          "text": "同学",
+          "explanation": "给 introduces the classmate as the recipient."
+        },
+        {
+          "text": "我",
+          "explanation": "I am the lender, not the recipient in this sentence."
+        },
+        {
+          "text": "老师",
+          "explanation": "The teacher is not mentioned in this loan."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "meaning": "book",
+      "focus": "Two bends, vertical spine, and top-right dot",
+      "strokeNote": "Top-right hook, wide bend with bottom hook, vertical spine, and top-right dot.",
+      "paths": [
+        "M56 48 L132 48 L120 88",
+        "M36 88 L160 88 L148 156 L128 144",
+        "M96 28 L96 176",
+        "M136 36 L156 56"
+      ]
+    },
+    {
+      "hanzi": "学",
+      "pinyin": "xué",
+      "meaning": "to study, learn",
+      "focus": "Three top dots + cover + 子",
+      "strokeNote": "Three dots on top, roof cover, then 子 underneath.",
+      "paths": [
+        "M54 28 L68 50",
+        "M94 24 L106 46",
+        "M148 26 L132 54",
+        "M38 62 L32 88",
+        "M38 62 L162 62 L150 86",
+        "M66 94 L132 94 L100 116",
+        "M100 116 Q108 148 98 174 L80 162",
+        "M36 134 L164 134"
+      ]
+    },
+    {
+      "hanzi": "习",
+      "pinyin": "xí",
+      "meaning": "practise",
+      "focus": "Outer turn and hook, then two inner strokes.",
+      "strokeNote": "Write the top bar turning down into a hook; add the inner dot and rising stroke.",
+      "paths": [
+        "M35 35 L165 35 L155 175 L135 157",
+        "M60 65 L95 95",
+        "M45 140 L118 105"
+      ]
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "meaning": "can (skill)",
+      "focus": "Top 人 roof, two horizontals, bottom fold + dot",
+      "strokeNote": "Sweep left and right on top like 人, then two bars and the bottom 厶.",
+      "paths": [
+        "M100 24 Q68 64 28 92",
+        "M100 24 Q132 64 172 92",
+        "M64 88 L136 88",
+        "M40 116 L160 116",
+        "M96 116 L54 166 L146 154",
+        "M130 134 L156 168"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "我想向你借一本词典。",
+      "pinyin": "wǒ xiǎng xiàng nǐ jiè yì běn cí diǎn。",
+      "english": "I would like to borrow a dictionary from you.",
+      "context": "Ask a classmate for help."
+    },
+    {
+      "chinese": "我已经完成了。",
+      "pinyin": "wǒ yǐ jīng wán chéng le。",
+      "english": "I have already finished it.",
+      "context": "Report that a task is complete."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l11-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l11-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 35 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l11-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l11-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l11-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l11-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l11-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l11-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l11-challenge",
+      "kind": "challenge",
+      "title": "Lesson 11 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

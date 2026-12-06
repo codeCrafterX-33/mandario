@@ -512,8 +512,8 @@
     {
       "id": "hsk3-l5-g5",
       "title": "How much more: 比 + adjective + degree",
-      "formula": "A + 比 + B + adjective + 一点儿 / 一些 / 得多",
-      "summary": "A difference can be small or large. Put the degree phrase after the adjective, not before it. 一点儿 gives a small difference, while 得多 gives a much larger one.",
+      "formula": "A + 比 + B + adjective + 一点儿 / 一些 / 得多 / 多了",
+      "summary": "A difference can be small or large. Put the degree phrase after the adjective. 一点儿 and 一些 give a modest difference; 得多 and 多了 describe a much larger one.",
       "examples": [
         {
           "zh": "这张桌子比那张矮一点儿。",
@@ -523,6 +523,16 @@
         {
           "zh": "今天比昨天舒服得多。",
           "pinyin": "jīn tiān bǐ zuó tiān shū fu de duō。",
+          "en": "I feel much better today than yesterday."
+        },
+        {
+          "zh": "这张桌子比那张矮一些。",
+          "pinyin": "zhè zhāng zhuō zi bǐ nà zhāng ǎi yì xiē。",
+          "en": "This table is somewhat lower than that one."
+        },
+        {
+          "zh": "今天比昨天舒服多了。",
+          "pinyin": "jīn tiān bǐ zuó tiān shū fu duō le。",
           "en": "I feel much better today than yesterday."
         }
       ],
@@ -562,7 +572,9 @@
         "meaning": "hair; have a fever",
         "hint": "Keep 发 light in 头发 and first tone in 发烧."
       }
-    ]
+    ],
+    "tipAudioPinyin": "Zuótiān yòu qù le. Míngtiān zài qù.",
+    "tipAudioEnglish": "Went again yesterday. Will go again tomorrow."
   },
   "pattern": {
     "formula": "Person + activity + duration",

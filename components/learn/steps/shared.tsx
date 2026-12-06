@@ -96,14 +96,16 @@ export function RubyText({
   pinyin,
   colored = true,
   forceShow = false,
+  showPinyin,
 }: {
   text: string;
   pinyin?: string;
   colored?: boolean;
   forceShow?: boolean;
+  showPinyin?: boolean;
 }) {
   const globalShow = useShowPinyin();
-  const show = forceShow || globalShow;
+  const show = showPinyin ?? (forceShow || globalShow);
   if (!show || !/[\u4e00-\u9fff]/.test(text)) {
     return <>{text}</>;
   }

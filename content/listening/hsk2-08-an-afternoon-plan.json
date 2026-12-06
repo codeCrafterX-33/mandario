@@ -1,0 +1,112 @@
+{
+  "title": "An afternoon plan",
+  "prerequisite": "hsk2-changing-skies",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-08-an-afternoon-plan",
+  "targetSeconds": 56,
+  "lines": [
+    [
+      "Lin",
+      "你不是说下午想出去跑步吗？我看外面阴了，可能要下雨。",
+      "Nǐ bú shì shuō xiàwǔ xiǎng chūqù pǎobù ma? Wǒ kàn wàimian yīn le, kěnéng yào xià yǔ.",
+      "Didn't you say you wanted to go running this afternoon? It looks cloudy outside, and it may rain."
+    ],
+    [
+      "Chen",
+      "是啊，我已经穿好衣服了。虽然有点儿风，但是现在还没有下雨。",
+      "Shì a, wǒ yǐjīng chuān hǎo yīfu le. Suīrán yǒudiǎnr fēng, dànshì xiànzài hái méiyǒu xià yǔ.",
+      "Yes, I've already got dressed. Although it's a little windy, it isn't raining yet."
+    ],
+    [
+      "Lin",
+      "你昨天不是说身体不舒服吗？今天跑步可以吗？",
+      "Nǐ zuótiān bú shì shuō shēntǐ bù shūfu ma? Jīntiān pǎobù kěyǐ ma?",
+      "Didn't you say you weren't feeling well yesterday? Is it okay for you to run today?"
+    ],
+    [
+      "Chen",
+      "昨天因为睡得少，所以很累。今天已经休息好了，也不累了。",
+      "Zuótiān yīnwèi shuì de shǎo, suǒyǐ hěn lèi. Jīntiān yǐjīng xiūxi hǎo le, yě bú lèi le.",
+      "I was tired yesterday because I hadn't slept much. I've had a good rest today and I'm not tired now."
+    ],
+    [
+      "Lin",
+      "那就好。你看，已经下雨了！别出去跑了，我们在家看看电影吧。",
+      "Nà jiù hǎo. Nǐ kàn, yǐjīng xià yǔ le! Bié chūqù pǎo le, wǒmen zài jiā kàn kan diànyǐng ba.",
+      "That's good. Look, it's raining now! Let's not go out running. Let's watch a film at home."
+    ],
+    [
+      "Chen",
+      "也好。我还想买点儿牛奶，但是家里没有了。",
+      "Yě hǎo. Wǒ hái xiǎng mǎi diǎnr niúnǎi, dànshì jiā lǐ méiyǒu le.",
+      "That sounds good too. I'd also like to buy some milk; we've run out at home."
+    ],
+    [
+      "Lin",
+      "商店离这儿很近。你先看看雨伞在哪儿，再去商店吧。",
+      "Shāngdiàn lí zhèr hěn jìn. Nǐ xiān kàn kan yǔsǎn zài nǎr, zài qù shāngdiàn ba.",
+      "The shop is very close. First check where the umbrella is, then go to the shop."
+    ],
+    [
+      "Chen",
+      "好，雨伞在门旁边。你先在家休息，我去商店，十分钟就回来。",
+      "Hǎo, yǔsǎn zài mén pángbiān. Nǐ xiān zài jiā xiūxi, wǒ qù shāngdiàn, shí fēnzhōng jiù huílái.",
+      "Okay, the umbrella is beside the door. You rest at home first. I will go to the shop and be back in ten minutes."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What will they do together this afternoon?",
+      "options": [
+        "Watch a film at home",
+        "Run outside in the rain",
+        "Travel to another city"
+      ],
+      "answer": 0,
+      "cue": "Listen to the suggestion Lin makes once the rain starts.",
+      "line": 4
+    },
+    {
+      "prompt": "What does Chen need to buy?",
+      "options": [
+        "A new umbrella",
+        "Milk",
+        "Medicine"
+      ],
+      "answer": 1,
+      "cue": "Listen to what Chen says they no longer have at home.",
+      "line": 5
+    },
+    {
+      "prompt": "Why do they change their original plan?",
+      "options": [
+        "Chen still feels very tired.",
+        "The shop is closing.",
+        "It has started raining."
+      ],
+      "answer": 2,
+      "cue": "Distinguish yesterday's tiredness from the weather Lin notices now.",
+      "line": 4
+    }
+  ],
+  "starts": [
+    0,
+    5.07,
+    10.89,
+    15.36,
+    21.08,
+    27.68,
+    32.69,
+    37.54
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-08-an-afternoon-plan-line-01",
+    "dialogue:hsk2-08-an-afternoon-plan-line-02",
+    "dialogue:hsk2-08-an-afternoon-plan-line-03",
+    "dialogue:hsk2-08-an-afternoon-plan-line-04",
+    "dialogue:hsk2-08-an-afternoon-plan-line-05",
+    "dialogue:hsk2-08-an-afternoon-plan-line-06",
+    "dialogue:hsk2-08-an-afternoon-plan-line-07",
+    "dialogue:hsk2-08-an-afternoon-plan-line-08"
+  ]
+}

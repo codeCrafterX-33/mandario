@@ -1,12 +1,18 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
-import { ChineseLesson } from "@/lib/chinese-course";
+import { ChineseLesson, LessonWord } from "@/lib/chinese-course";
 
-import { checkPinyinTyping } from "@/lib/chinese-tones";
+import {
+  SAVED_WORDS_KEY,
+  SavedWordEntry,
+  checkPinyinTyping,
+  readSavedWords,
+  toggleSavedWord,
+} from "@/lib/chinese-tones";
 
 import { Voice, TonePinyin, ToneLegend, RubyText } from "./shared";
 
@@ -14,7 +20,65 @@ export function WordPocket({ lesson }: { lesson: ChineseLesson }) {
   const [tab, setTab] = useState<"explore" | "type">("explore");
   const [open, setOpen] = useState<string[]>([]);
   const [selected, setSelected] = useState(lesson.words[0]?.hanzi ?? "");
+  const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
   const allOpen = open.length === lesson.words.length;
+
+  useEffect(() => {
+    let cancelled = false;
+    let local: SavedWordEntry[] = [];
+    try {
+      local = readSavedWords(localStorage.getItem(SAVED_WORDS_KEY));
+      setSavedWords(local);
+    } catch {
+      setSavedWords([]);
+    }
+
+    void fetch("/api/learn/progress")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { authenticated?: boolean; savedWords?: SavedWordEntry[] } | null) => {
+        if (cancelled || !data?.authenticated || !Array.isArray(data.savedWords)) return;
+        const byHanzi = new Map<string, SavedWordEntry>();
+        for (const w of data.savedWords) byHanzi.set(w.hanzi, w);
+        for (const w of local) if (!byHanzi.has(w.hanzi)) byHanzi.set(w.hanzi, w);
+        const merged = Array.from(byHanzi.values());
+        setSavedWords(merged);
+        try {
+          localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(merged));
+        } catch {
+          // Ignore storage error
+        }
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const handleToggleSave = (word: LessonWord) => {
+    const alreadySaved = savedWords.some((item) => item.hanzi === word.hanzi);
+    const entry: SavedWordEntry = {
+      hanzi: word.hanzi,
+      pinyin: word.pinyin,
+      meaning: word.meaning,
+    };
+    const next = toggleSavedWord(savedWords, entry);
+    setSavedWords(next);
+    try {
+      localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(next));
+    } catch {
+      // Ignore storage error
+    }
+    void fetch("/api/learn/progress", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        type: "word",
+        action: alreadySaved ? "remove" : "save",
+        word: entry,
+      }),
+    }).catch(() => {});
+  };
 
   // Active Pinyin typing recall state
   const [typeIdx, setTypeIdx] = useState(0);
@@ -75,66 +139,83 @@ export function WordPocket({ lesson }: { lesson: ChineseLesson }) {
           <div className="learn-words">
             {lesson.words.map((word) => {
               const isOpen = open.includes(word.hanzi);
+              const isSaved = savedWords.some((w) => w.hanzi === word.hanzi);
               return (
-                <button
-                  key={word.hanzi}
-                  type="button"
-                  className={`learn-word-card ${isOpen ? "learn-word-card-flipped" : ""}`}
-                  aria-pressed={isOpen}
-                  onClick={() => {
-                    setSelected(word.hanzi);
-                    setOpen((prev) =>
-                      prev.includes(word.hanzi)
-                        ? prev.filter((item) => item !== word.hanzi)
-                        : [...prev, word.hanzi],
-                    );
-                  }}
-                >
-                  <span className="learn-word-card-inner">
-                    <span className="learn-word-face learn-word-face-front" aria-hidden={isOpen}>
-                      {word.pos && <em className="learn-pos">{word.pos}</em>}
-                      <span lang="zh-CN" className="learn-hanzi">
-                        {word.hanzi}
+                <div key={word.hanzi} className="learn-word-slot">
+                  <button
+                    type="button"
+                    className={`learn-word-card ${isOpen ? "learn-word-card-flipped" : ""}`}
+                    aria-pressed={isOpen}
+                    onClick={() => {
+                      setSelected(word.hanzi);
+                      setOpen((prev) =>
+                        prev.includes(word.hanzi)
+                          ? prev.filter((item) => item !== word.hanzi)
+                          : [...prev, word.hanzi],
+                      );
+                    }}
+                  >
+                    <span className="learn-word-card-inner">
+                      <span className="learn-word-face learn-word-face-front" aria-hidden={isOpen}>
+                        {word.pos && <em className="learn-pos">{word.pos}</em>}
+                        <span lang="zh-CN" className="learn-hanzi">
+                          {word.hanzi}
+                        </span>
+                        <TonePinyin text={word.pinyin} />
+                        <small className="learn-flip-cue">Tap to turn ↻</small>
                       </span>
-                      <TonePinyin text={word.pinyin} />
-                      <small className="learn-flip-cue">Tap to turn ↻</small>
-                    </span>
 
-                    <span className="learn-word-face learn-word-face-back" aria-hidden={!isOpen}>
-                      {word.image && (
-                        <span className="learn-word-illustration">
-                          {isOpen && (
-                            <Image
-                              src={word.image.src}
-                              alt={word.image.alt}
-                              width={640}
-                              height={640}
-                              loading="lazy"
-                              unoptimized
-                            />
-                          )}
+                      <span className="learn-word-face learn-word-face-back" aria-hidden={!isOpen}>
+                        {word.image && (
+                          <span className="learn-word-illustration">
+                            {isOpen && (
+                              <Image
+                                src={word.image.src}
+                                alt={word.image.alt}
+                                width={640}
+                                height={640}
+                                loading="lazy"
+                                unoptimized
+                              />
+                            )}
+                          </span>
+                        )}
+                        {word.pos && <em className="learn-pos">{word.pos}</em>}
+                        <span lang="zh-CN" className="learn-hanzi">
+                          {word.hanzi}
                         </span>
-                      )}
-                      {word.pos && <em className="learn-pos">{word.pos}</em>}
-                      <span lang="zh-CN" className="learn-hanzi">
-                        {word.hanzi}
+                        <TonePinyin text={word.pinyin} />
+                        <strong>{word.meaning}</strong>
+                        <small>
+                          <RubyText text={word.hint} />
+                        </small>
+                        {word.example && (
+                          <span className="learn-word-example">
+                            <b lang="zh-CN">
+                              <RubyText text={word.example.zh} pinyin={word.example.pinyin} />
+                            </b>{" "}
+                            · {word.example.en}
+                          </span>
+                        )}
                       </span>
-                      <TonePinyin text={word.pinyin} />
-                      <strong>{word.meaning}</strong>
-                      <small>
-                        <RubyText text={word.hint} />
-                      </small>
-                      {word.example && (
-                        <span className="learn-word-example">
-                          <b lang="zh-CN">
-                            <RubyText text={word.example.zh} pinyin={word.example.pinyin} />
-                          </b>{" "}
-                          · {word.example.en}
-                        </span>
-                      )}
                     </span>
-                  </span>
-                </button>
+                  </button>
+                  <button
+                    type="button"
+                    className={`learn-word-save-btn ${isSaved ? "learn-word-save-btn-saved" : ""}`}
+                    aria-pressed={isSaved}
+                    aria-label={
+                      isSaved
+                        ? `Remove ${word.hanzi} from My Word Bank`
+                        : `Save ${word.hanzi} to My Word Bank`
+                    }
+                    title={isSaved ? "Saved in My Word Bank" : "Save to My Word Bank"}
+                    onClick={() => handleToggleSave(word)}
+                  >
+                    <span aria-hidden="true">{isSaved ? "★" : "☆"}</span>
+                    <span>{isSaved ? "Saved" : "Save"}</span>
+                  </button>
+                </div>
               );
             })}
           </div>

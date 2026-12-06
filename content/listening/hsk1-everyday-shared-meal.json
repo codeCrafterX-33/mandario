@@ -1,0 +1,169 @@
+{
+  "title": "Before a meal",
+  "trackId": "hsk-1",
+  "vocabularyThrough": "hsk1-skills-and-languages",
+  "audioKey": "dialogue:hsk1-everyday-shared-meal",
+  "targetSeconds": 55,
+  "lines": [
+    [
+      "Lin",
+      "今天来我家吃饭，好吗？我想做菜。",
+      "jīn tiān lái wǒ jiā chī fàn ， hǎo ma ？ wǒ xiǎng zuò cài 。",
+      "Would you like to eat at my home today? I would like to cook."
+    ],
+    [
+      "Chen",
+      "好。我会做米饭，也会做一点儿菜。",
+      "hǎo 。 wǒ huì zuò mǐ fàn ， yě huì zuò yìdiǎnr cài 。",
+      "Yes. I can cook rice and a few dishes too."
+    ],
+    [
+      "Lin",
+      "家里有米饭，没有水果。买什么？",
+      "jiā lǐ yǒu mǐ fàn ， méi yǒu shuǐ guǒ 。 mǎi shén me ？",
+      "There is rice at home, but no fruit. What should we buy?"
+    ],
+    [
+      "Chen",
+      "我喜欢苹果。商店在哪儿？",
+      "wǒ xǐ huan píng guǒ 。 shāng diàn zài nǎr ？",
+      "I like apples. Where is the shop?"
+    ],
+    [
+      "Lin",
+      "在学校前面。买六个苹果，好吗？",
+      "zài xué xiào qián miàn 。 mǎi liù gè píng guǒ ， hǎo ma ？",
+      "In front of the school. Shall we buy six apples?"
+    ],
+    [
+      "Chen",
+      "六个太多了。你家有几口人？",
+      "liù gè tài duō le 。 nǐ jiā yǒu jǐ kǒu rén ？",
+      "Six is too many. How many people are in your family?"
+    ],
+    [
+      "Lin",
+      "三口人。你也来，四个人。",
+      "sān kǒu rén 。 nǐ yě lái ， sì gè rén 。",
+      "Three. With you coming too, there will be four people."
+    ],
+    [
+      "Chen",
+      "那买四个吧。一个苹果三块钱。",
+      "nà mǎi sì gè ba 。 yí gè píng guǒ sān kuài qián 。",
+      "Then let us buy four. Each apple costs three yuan."
+    ],
+    [
+      "Lin",
+      "四个十二块。好。你想喝茶吗？",
+      "sì gè shí èr kuài 。 hǎo 。 nǐ xiǎng hē chá ma ？",
+      "Four will cost twelve yuan. Okay. Would you like tea?"
+    ],
+    [
+      "Chen",
+      "我想喝水。我做菜，你做米饭，好吗？",
+      "wǒ xiǎng hē shuǐ 。 wǒ zuò cài ， nǐ zuò mǐ fàn ， hǎo ma ？",
+      "I would like water. Shall I cook the dishes and you cook the rice?"
+    ],
+    [
+      "Lin",
+      "好。现在去商店，五点吃饭。",
+      "hǎo 。 xiàn zài qù shāng diàn ， wǔ diǎn chī fàn 。",
+      "Okay. We will go to the shop now and eat at five."
+    ],
+    [
+      "Chen",
+      "好，买四个苹果。五点我来。",
+      "hǎo ， mǎi sì gè píng guǒ 。 wǔ diǎn wǒ lái 。",
+      "Okay, four apples. I will come at five."
+    ]
+  ],
+  "intentCues": [
+    "Invite your friend to eat at your home today.",
+    "Accept and say what you can cook.",
+    "Explain what is already at home and what is missing.",
+    "Suggest apples and ask where the shop is.",
+    "Give the location and suggest buying six apples.",
+    "Question the quantity and ask how many people are in the family.",
+    "Explain how many people will eat, including your guest.",
+    "Suggest four apples and give the price for one.",
+    "Confirm the total cost and ask about a drink.",
+    "Choose water and suggest how to share the cooking.",
+    "Agree, then say when to shop and when to eat.",
+    "Confirm the final quantity and when you will arrive."
+  ],
+  "questions": [
+    {
+      "prompt": "What do they need to buy?",
+      "options": [
+        "Rice",
+        "Tea",
+        "Fruit"
+      ],
+      "answer": 2,
+      "cue": "Listen to what is missing at home.",
+      "line": 2
+    },
+    {
+      "prompt": "Why do they reduce the number of apples?",
+      "options": [
+        "Only four people will eat.",
+        "The shop has only four left.",
+        "Chen does not like apples."
+      ],
+      "answer": 0,
+      "cue": "Listen to the family count and include the guest.",
+      "line": 6
+    },
+    {
+      "prompt": "What is the final cost of the apples?",
+      "options": [
+        "Eighteen yuan",
+        "Twelve yuan",
+        "Three yuan"
+      ],
+      "answer": 1,
+      "cue": "Use the final quantity, rather than the first suggestion.",
+      "line": 8
+    },
+    {
+      "prompt": "Who will cook the rice?",
+      "options": [
+        "Lin",
+        "Chen",
+        "Lin’s mother"
+      ],
+      "answer": 0,
+      "cue": "Listen to Chen’s suggestion and Lin’s agreement.",
+      "line": 9
+    }
+  ],
+  "starts": [
+    0,
+    3.64,
+    8.147,
+    12.611,
+    16.539,
+    20.706,
+    24.378,
+    27.792,
+    32.171,
+    37.682,
+    42.678,
+    46.346
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-everyday-shared-meal-line-01",
+    "dialogue:hsk1-everyday-shared-meal-line-02",
+    "dialogue:hsk1-everyday-shared-meal-line-03",
+    "dialogue:hsk1-everyday-shared-meal-line-04",
+    "dialogue:hsk1-everyday-shared-meal-line-05",
+    "dialogue:hsk1-everyday-shared-meal-line-06",
+    "dialogue:hsk1-everyday-shared-meal-line-07",
+    "dialogue:hsk1-everyday-shared-meal-line-08",
+    "dialogue:hsk1-everyday-shared-meal-line-09",
+    "dialogue:hsk1-everyday-shared-meal-line-10",
+    "dialogue:hsk1-everyday-shared-meal-line-11",
+    "dialogue:hsk1-everyday-shared-meal-line-12"
+  ]
+}

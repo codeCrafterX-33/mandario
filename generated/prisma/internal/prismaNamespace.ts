@@ -414,7 +414,9 @@ export const ModelName = {
   CourseLessonProgress: 'CourseLessonProgress',
   SavedCourseWord: 'SavedCourseWord',
   CourseLesson: 'CourseLesson',
-  CourseAudio: 'CourseAudio'
+  CourseAudio: 'CourseAudio',
+  LearningGoal: 'LearningGoal',
+  ListeningAttempt: 'ListeningAttempt'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -430,7 +432,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "courseMembership" | "studySession" | "studyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseAudio"
+    modelProps: "user" | "courseMembership" | "studySession" | "studyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseAudio" | "learningGoal" | "listeningAttempt"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -1766,6 +1768,154 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    LearningGoal: {
+      payload: Prisma.$LearningGoalPayload<ExtArgs>
+      fields: Prisma.LearningGoalFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.LearningGoalFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.LearningGoalFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>
+        }
+        findFirst: {
+          args: Prisma.LearningGoalFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.LearningGoalFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>
+        }
+        findMany: {
+          args: Prisma.LearningGoalFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>[]
+        }
+        create: {
+          args: Prisma.LearningGoalCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>
+        }
+        createMany: {
+          args: Prisma.LearningGoalCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.LearningGoalCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>[]
+        }
+        delete: {
+          args: Prisma.LearningGoalDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>
+        }
+        update: {
+          args: Prisma.LearningGoalUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>
+        }
+        deleteMany: {
+          args: Prisma.LearningGoalDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.LearningGoalUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.LearningGoalUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>[]
+        }
+        upsert: {
+          args: Prisma.LearningGoalUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LearningGoalPayload>
+        }
+        aggregate: {
+          args: Prisma.LearningGoalAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateLearningGoal>
+        }
+        groupBy: {
+          args: Prisma.LearningGoalGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.LearningGoalGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.LearningGoalCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.LearningGoalCountAggregateOutputType> | number
+        }
+      }
+    }
+    ListeningAttempt: {
+      payload: Prisma.$ListeningAttemptPayload<ExtArgs>
+      fields: Prisma.ListeningAttemptFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.ListeningAttemptFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.ListeningAttemptFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>
+        }
+        findFirst: {
+          args: Prisma.ListeningAttemptFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.ListeningAttemptFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>
+        }
+        findMany: {
+          args: Prisma.ListeningAttemptFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>[]
+        }
+        create: {
+          args: Prisma.ListeningAttemptCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>
+        }
+        createMany: {
+          args: Prisma.ListeningAttemptCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.ListeningAttemptCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>[]
+        }
+        delete: {
+          args: Prisma.ListeningAttemptDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>
+        }
+        update: {
+          args: Prisma.ListeningAttemptUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>
+        }
+        deleteMany: {
+          args: Prisma.ListeningAttemptDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.ListeningAttemptUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.ListeningAttemptUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>[]
+        }
+        upsert: {
+          args: Prisma.ListeningAttemptUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ListeningAttemptPayload>
+        }
+        aggregate: {
+          args: Prisma.ListeningAttemptAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateListeningAttempt>
+        }
+        groupBy: {
+          args: Prisma.ListeningAttemptGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ListeningAttemptGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.ListeningAttemptCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ListeningAttemptCountAggregateOutputType> | number
+        }
+      }
+    }
   }
 } & {
   other: {
@@ -2100,6 +2250,39 @@ export const CourseAudioScalarFieldEnum = {
 } as const
 
 export type CourseAudioScalarFieldEnum = (typeof CourseAudioScalarFieldEnum)[keyof typeof CourseAudioScalarFieldEnum]
+
+
+export const LearningGoalScalarFieldEnum = {
+  userId: 'userId',
+  trackId: 'trackId',
+  targetDate: 'targetDate',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type LearningGoalScalarFieldEnum = (typeof LearningGoalScalarFieldEnum)[keyof typeof LearningGoalScalarFieldEnum]
+
+
+export const ListeningAttemptScalarFieldEnum = {
+  measurementVersion: 'measurementVersion',
+  independentScore: 'independentScore',
+  listeningMeta: 'listeningMeta',
+  assistanceMeta: 'assistanceMeta',
+  speakingMeta: 'speakingMeta',
+  id: 'id',
+  userId: 'userId',
+  episodeId: 'episodeId',
+  contentVersion: 'contentVersion',
+  firstAnswers: 'firstAnswers',
+  nextQuestion: 'nextQuestion',
+  correctCount: 'correctCount',
+  questionCount: 'questionCount',
+  completedAt: 'completedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ListeningAttemptScalarFieldEnum = (typeof ListeningAttemptScalarFieldEnum)[keyof typeof ListeningAttemptScalarFieldEnum]
 
 
 export const SortOrder = {
@@ -2541,6 +2724,8 @@ export type GlobalOmitConfig = {
   savedCourseWord?: Prisma.SavedCourseWordOmit
   courseLesson?: Prisma.CourseLessonOmit
   courseAudio?: Prisma.CourseAudioOmit
+  learningGoal?: Prisma.LearningGoalOmit
+  listeningAttempt?: Prisma.ListeningAttemptOmit
 }
 
 /* Types for Logging */

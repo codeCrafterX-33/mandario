@@ -56,7 +56,9 @@
     ],
     "tipTitle": "The 不 (bù) chameleon rule",
     "tipBody": "不 is normally 4th tone (bù), but right before another 4th-tone syllable it jumps to 2nd tone (bú): 不是 (bú shì), 不去 (bú qù).",
-    "tipAudioText": "不是，我不去。"
+    "tipAudioText": "不是，我不去。",
+    "tipAudioPinyin": "Bú shì, wǒ bú qù.",
+    "tipAudioEnglish": "No, I am not going."
   },
   "words": [
     {
@@ -65,7 +67,11 @@
       "pos": "v.",
       "meaning": "to study, to learn",
       "hint": "Use it directly before a subject like 汉语 or 英语.",
-      "example": { "zh": "我学习汉语。", "pinyin": "Wǒ xuéxí Hànyǔ.", "en": "I study Chinese." }
+      "example": {
+        "zh": "我学习汉语。",
+        "pinyin": "Wǒ xuéxí Hànyǔ.",
+        "en": "I study Chinese."
+      }
     },
     {
       "hanzi": "汉语",
@@ -73,7 +79,11 @@
       "pos": "n.",
       "meaning": "Chinese language",
       "hint": "Hàn (4th) + yǔ (3rd).",
-      "example": { "zh": "汉语很有意思。", "pinyin": "Hànyǔ hěn yǒu yìsi.", "en": "Chinese is very interesting." }
+      "example": {
+        "zh": "汉语很有意思。",
+        "pinyin": "Hànyǔ hěn yǒu yìsi.",
+        "en": "Chinese is very interesting."
+      }
     },
     {
       "hanzi": "英语",
@@ -81,7 +91,11 @@
       "pos": "n.",
       "meaning": "English language",
       "hint": "英国 (UK) + 语 (language) → 英语.",
-      "example": { "zh": "你也学习英语吗？", "pinyin": "Nǐ yě xuéxí Yīngyǔ ma?", "en": "Do you also study English?" }
+      "example": {
+        "zh": "你也学习英语吗？",
+        "pinyin": "Nǐ yě xuéxí Yīngyǔ ma?",
+        "en": "Do you also study English?"
+      }
     },
     {
       "hanzi": "吗",
@@ -89,7 +103,11 @@
       "pos": "part.",
       "meaning": "yes/no question marker",
       "hint": "Drop it at the very end of any statement to make a question.",
-      "example": { "zh": "你忙吗？", "pinyin": "Nǐ máng ma?", "en": "Are you busy?" }
+      "example": {
+        "zh": "你忙吗？",
+        "pinyin": "Nǐ máng ma?",
+        "en": "Are you busy?"
+      }
     },
     {
       "hanzi": "不",
@@ -97,7 +115,11 @@
       "pos": "adv.",
       "meaning": "not, no",
       "hint": "Goes right before the verb or adjective: 不学习, 不难.",
-      "example": { "zh": "我不学习法语。", "pinyin": "Wǒ bù xuéxí Fǎyǔ.", "en": "I don't study French." }
+      "example": {
+        "zh": "我不学习法语。",
+        "pinyin": "Wǒ bù xuéxí Fǎyǔ.",
+        "en": "I don't study French."
+      }
     },
     {
       "hanzi": "太",
@@ -105,7 +127,11 @@
       "pos": "adv.",
       "meaning": "too, very",
       "hint": "不太 + adj = not too …; 太 + adj + 了 = so/too …!",
-      "example": { "zh": "不太难。", "pinyin": "Bú tài nán.", "en": "Not too hard." }
+      "example": {
+        "zh": "不太难。",
+        "pinyin": "Bú tài nán.",
+        "en": "Not too hard."
+      }
     },
     {
       "hanzi": "难",
@@ -113,7 +139,11 @@
       "pos": "adj.",
       "meaning": "difficult, hard",
       "hint": "Opposite of 容易 (róngyì).",
-      "example": { "zh": "汉字有点儿难。", "pinyin": "Hànzì yǒudiǎnr nán.", "en": "Chinese characters are a little hard." }
+      "example": {
+        "zh": "汉字有点儿难。",
+        "pinyin": "Hànzì yǒudiǎnr nán.",
+        "en": "Chinese characters are a little hard."
+      }
     },
     {
       "hanzi": "容易",
@@ -121,7 +151,11 @@
       "pos": "adj.",
       "meaning": "easy",
       "hint": "Great contrast with 难.",
-      "example": { "zh": "发音不太容易。", "pinyin": "Fāyīn bú tài róngyì.", "en": "Pronunciation is not too easy." }
+      "example": {
+        "zh": "发音不太容易。",
+        "pinyin": "Fāyīn bú tài róngyì.",
+        "en": "Pronunciation is not too easy."
+      }
     },
     {
       "hanzi": "汉字",
@@ -129,7 +163,11 @@
       "pos": "n.",
       "meaning": "Chinese characters",
       "hint": "汉 (Chinese) + 字 (character).",
-      "example": { "zh": "我喜欢写汉字。", "pinyin": "Wǒ xǐhuan xiě Hànzì.", "en": "I like writing Chinese characters." }
+      "example": {
+        "zh": "我喜欢写汉字。",
+        "pinyin": "Wǒ xǐhuan xiě Hànzì.",
+        "en": "I like writing Chinese characters."
+      }
     },
     {
       "hanzi": "发音",
@@ -137,7 +175,11 @@
       "pos": "n.",
       "meaning": "pronunciation",
       "hint": "发 (emit) + 音 (sound).",
-      "example": { "zh": "你的发音很好！", "pinyin": "Nǐ de fāyīn hěn hǎo!", "en": "Your pronunciation is great!" }
+      "example": {
+        "zh": "你的发音很好！",
+        "pinyin": "Nǐ de fāyīn hěn hǎo!",
+        "en": "Your pronunciation is great!"
+      }
     },
     {
       "hanzi": "说",
@@ -145,7 +187,11 @@
       "pos": "v.",
       "meaning": "to speak, to say",
       "hint": "说汉语 = speak Chinese.",
-      "example": { "zh": "他会说汉语。", "pinyin": "Tā huì shuō Hànyǔ.", "en": "He can speak Chinese." }
+      "example": {
+        "zh": "他会说汉语。",
+        "pinyin": "Tā huì shuō Hànyǔ.",
+        "en": "He can speak Chinese."
+      }
     },
     {
       "hanzi": "写",
@@ -153,7 +199,11 @@
       "pos": "v.",
       "meaning": "to write",
       "hint": "写汉字 = write Chinese characters.",
-      "example": { "zh": "我每天写汉字。", "pinyin": "Wǒ měitiān xiě Hànzì.", "en": "I write Chinese characters every day." }
+      "example": {
+        "zh": "我每天写汉字。",
+        "pinyin": "Wǒ měitiān xiě Hànzì.",
+        "en": "I write Chinese characters every day."
+      }
     },
     {
       "hanzi": "听",
@@ -161,7 +211,11 @@
       "pos": "v.",
       "meaning": "to listen",
       "hint": "听录音 = listen to recordings; 听音乐 = listen to music.",
-      "example": { "zh": "我喜欢听中文歌。", "pinyin": "Wǒ xǐhuan tīng Zhōngwén gē.", "en": "I like listening to Chinese songs." }
+      "example": {
+        "zh": "我喜欢听中文歌。",
+        "pinyin": "Wǒ xǐhuan tīng Zhōngwén gē.",
+        "en": "I like listening to Chinese songs."
+      }
     },
     {
       "hanzi": "有意思",
@@ -169,7 +223,11 @@
       "pos": "adj.",
       "meaning": "interesting, fun",
       "hint": "Literally “has meaning”.",
-      "example": { "zh": "汉语课很有意思。", "pinyin": "Hànyǔ kè hěn yǒu yìsi.", "en": "Chinese class is very interesting." }
+      "example": {
+        "zh": "汉语课很有意思。",
+        "pinyin": "Hànyǔ kè hěn yǒu yìsi.",
+        "en": "Chinese class is very interesting."
+      }
     },
     {
       "hanzi": "课",
@@ -177,7 +235,11 @@
       "pos": "n.",
       "meaning": "class, lesson",
       "hint": "汉语课 = Chinese class; 上课 = attend class.",
-      "example": { "zh": "今天有汉语课吗？", "pinyin": "Jīntiān yǒu Hànyǔ kè ma?", "en": "Is there Chinese class today?" }
+      "example": {
+        "zh": "今天有汉语课吗？",
+        "pinyin": "Jīntiān yǒu Hànyǔ kè ma?",
+        "en": "Is there Chinese class today?"
+      }
     }
   ],
   "grammar": [
@@ -187,8 +249,16 @@
       "formula": "[Subject] + (不) + [Verb] + [Object]",
       "summary": "Mandarin uses Subject + Verb + Object, just like English, with no verb conjugation for I / you / he. Put 不 directly before the verb to negate it.",
       "examples": [
-        { "zh": "我学习汉语。", "pinyin": "Wǒ xuéxí Hànyǔ.", "en": "I study Chinese." },
-        { "zh": "他不写汉字。", "pinyin": "Tā bù xiě Hànzì.", "en": "He does not write Chinese characters." }
+        {
+          "zh": "我学习汉语。",
+          "pinyin": "Wǒ xuéxí Hànyǔ.",
+          "en": "I study Chinese."
+        },
+        {
+          "zh": "他不写汉字。",
+          "pinyin": "Tā bù xiě Hànzì.",
+          "en": "He does not write Chinese characters."
+        }
       ]
     },
     {
@@ -197,8 +267,16 @@
       "formula": "[Statement] + 吗？",
       "summary": "Never rearrange the words to ask a yes/no question. Take any statement and simply attach neutral-tone 吗 at the end.",
       "examples": [
-        { "zh": "你学习汉语吗？", "pinyin": "Nǐ xuéxí Hànyǔ ma?", "en": "Do you study Chinese?" },
-        { "zh": "汉字难吗？", "pinyin": "Hànzì nán ma?", "en": "Are Chinese characters hard?" }
+        {
+          "zh": "你学习汉语吗？",
+          "pinyin": "Nǐ xuéxí Hànyǔ ma?",
+          "en": "Do you study Chinese?"
+        },
+        {
+          "zh": "汉字难吗？",
+          "pinyin": "Hànzì nán ma?",
+          "en": "Are Chinese characters hard?"
+        }
       ],
       "watchOut": "Answer 吗 questions by repeating the main verb or adjective (学习 / 不学习; 难 / 不太难), rather than always saying 是."
     },
@@ -208,8 +286,16 @@
       "formula": "[Topic] + 不太 + [Adjective]",
       "summary": "不太 (“not too / not very”) is a polite, natural way to soften negative descriptions. Because 太 is 4th tone, 不 shifts to 2nd tone (bú tài).",
       "examples": [
-        { "zh": "汉语不太难。", "pinyin": "Hànyǔ bú tài nán.", "en": "Chinese is not too difficult." },
-        { "zh": "发音不太容易。", "pinyin": "Fāyīn bú tài róngyì.", "en": "Pronunciation is not very easy." }
+        {
+          "zh": "汉语不太难。",
+          "pinyin": "Hànyǔ bú tài nán.",
+          "en": "Chinese is not too difficult."
+        },
+        {
+          "zh": "发音不太容易。",
+          "pinyin": "Fāyīn bú tài róngyì.",
+          "en": "Pronunciation is not very easy."
+        }
       ]
     }
   ],
@@ -220,34 +306,74 @@
         "id": "subject",
         "label": "Subject",
         "options": [
-          { "zh": "你", "pinyin": "Nǐ", "en": "You" },
-          { "zh": "我", "pinyin": "Wǒ", "en": "I" },
-          { "zh": "他", "pinyin": "Tā", "en": "He" }
+          {
+            "zh": "你",
+            "pinyin": "Nǐ",
+            "en": "You"
+          },
+          {
+            "zh": "我",
+            "pinyin": "Wǒ",
+            "en": "I"
+          },
+          {
+            "zh": "他",
+            "pinyin": "Tā",
+            "en": "He"
+          }
         ]
       },
       {
         "id": "verb",
         "label": "Affirm / Negate",
         "options": [
-          { "zh": "学习", "pinyin": "xuéxí", "en": "study" },
-          { "zh": "不学习", "pinyin": "bù xuéxí", "en": "do not study" }
+          {
+            "zh": "学习",
+            "pinyin": "xuéxí",
+            "en": "study"
+          },
+          {
+            "zh": "不学习",
+            "pinyin": "bù xuéxí",
+            "en": "do not study"
+          }
         ]
       },
       {
         "id": "language",
         "label": "Language",
         "options": [
-          { "zh": "汉语", "pinyin": "Hànyǔ", "en": "Chinese" },
-          { "zh": "英语", "pinyin": "Yīngyǔ", "en": "English" },
-          { "zh": "法语", "pinyin": "Fǎyǔ", "en": "French" }
+          {
+            "zh": "汉语",
+            "pinyin": "Hànyǔ",
+            "en": "Chinese"
+          },
+          {
+            "zh": "英语",
+            "pinyin": "Yīngyǔ",
+            "en": "English"
+          },
+          {
+            "zh": "法语",
+            "pinyin": "Fǎyǔ",
+            "en": "French"
+          }
         ]
       },
       {
         "id": "ending",
         "label": "Sentence type",
         "options": [
-          { "zh": "。", "pinyin": ".", "en": "(statement)" },
-          { "zh": "吗？", "pinyin": " ma?", "en": "(yes/no question)" }
+          {
+            "zh": "。",
+            "pinyin": ".",
+            "en": "(statement)"
+          },
+          {
+            "zh": "吗？",
+            "pinyin": " ma?",
+            "en": "(yes/no question)"
+          }
         ]
       }
     ],
@@ -358,7 +484,12 @@
       "meaning": "tree, wood",
       "focus": "Cross + two sweeping legs",
       "strokeNote": "Horizontal first, then vertical straight down, then left sweep, then right sweep.",
-      "paths": ["M35 76 L165 76", "M100 28 L100 172", "M100 76 Q75 125 36 160", "M100 76 Q128 125 164 160"]
+      "paths": [
+        "M35 76 L165 76",
+        "M100 28 L100 172",
+        "M100 76 Q75 125 36 160",
+        "M100 76 Q128 125 164 160"
+      ]
     },
     {
       "hanzi": "水",
@@ -366,7 +497,12 @@
       "meaning": "water",
       "focus": "Center hook first, then left and right",
       "strokeNote": "Draw the central hooked stem first, then the left wing, then the two-part right wing.",
-      "paths": ["M100 30 L100 165 L82 150", "M35 82 L75 82 Q65 125 35 152", "M156 58 L112 92", "M106 84 Q134 128 168 156"]
+      "paths": [
+        "M100 30 L100 165 L82 150",
+        "M35 82 L75 82 Q65 125 35 152",
+        "M156 58 L112 92",
+        "M106 84 Q134 128 168 156"
+      ]
     },
     {
       "hanzi": "火",
@@ -374,7 +510,12 @@
       "meaning": "fire",
       "focus": "Side dots before center 人",
       "strokeNote": "Left dot, right short flick, then the tall center sweep and right leg.",
-      "paths": ["M46 78 L58 106", "M152 68 L130 98", "M100 32 Q96 115 42 168", "M100 96 Q128 136 166 166"]
+      "paths": [
+        "M46 78 L58 106",
+        "M152 68 L130 98",
+        "M100 32 Q96 115 42 168",
+        "M100 96 Q128 136 166 166"
+      ]
     }
   ],
   "builders": [
@@ -383,12 +524,29 @@
       "prompt": "Ask a friend if they study Chinese.",
       "english": "Do you study Chinese?",
       "tokens": [
-        { "zh": "你", "pinyin": "nǐ" },
-        { "zh": "学习", "pinyin": "xuéxí" },
-        { "zh": "汉语", "pinyin": "Hànyǔ" },
-        { "zh": "吗？", "pinyin": "ma?" }
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "学习",
+          "pinyin": "xuéxí"
+        },
+        {
+          "zh": "汉语",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "zh": "吗？",
+          "pinyin": "ma?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Keep Subject + Verb + Object and attach 吗 at the end."
     },
     {
@@ -396,12 +554,29 @@
       "prompt": "Say “Chinese is not too hard.”",
       "english": "Chinese is not too hard.",
       "tokens": [
-        { "zh": "汉语", "pinyin": "Hànyǔ" },
-        { "zh": "不", "pinyin": "bú" },
-        { "zh": "太", "pinyin": "tài" },
-        { "zh": "难。", "pinyin": "nán." }
+        {
+          "zh": "汉语",
+          "pinyin": "Hànyǔ"
+        },
+        {
+          "zh": "不",
+          "pinyin": "bú"
+        },
+        {
+          "zh": "太",
+          "pinyin": "tài"
+        },
+        {
+          "zh": "难。",
+          "pinyin": "nán."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Subject (汉语) + 不太 + adjective (难). Notice 不 sounds like bú before 4th-tone tài."
     },
     {
@@ -409,11 +584,24 @@
       "prompt": "Say “Chinese class is very interesting.”",
       "english": "Chinese class is very interesting.",
       "tokens": [
-        { "zh": "汉语课", "pinyin": "Hànyǔ kè" },
-        { "zh": "很", "pinyin": "hěn" },
-        { "zh": "有意思。", "pinyin": "yǒu yìsi." }
+        {
+          "zh": "汉语课",
+          "pinyin": "Hànyǔ kè"
+        },
+        {
+          "zh": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "zh": "有意思。",
+          "pinyin": "yǒu yìsi."
+        }
       ],
-      "answerOrder": [0, 1, 2],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Topic (汉语课) + 很 + 有意思."
     },
     {
@@ -421,12 +609,29 @@
       "prompt": "Say “Writing Chinese characters is not very easy.”",
       "english": "Writing Chinese characters is not very easy.",
       "tokens": [
-        { "zh": "写", "pinyin": "xiě" },
-        { "zh": "汉字", "pinyin": "Hànzì" },
-        { "zh": "不太", "pinyin": "bú tài" },
-        { "zh": "容易。", "pinyin": "róngyì." }
+        {
+          "zh": "写",
+          "pinyin": "xiě"
+        },
+        {
+          "zh": "汉字",
+          "pinyin": "Hànzì"
+        },
+        {
+          "zh": "不太",
+          "pinyin": "bú tài"
+        },
+        {
+          "zh": "容易。",
+          "pinyin": "róngyì."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Verb phrase (写汉字) acts as the topic, followed by 不太容易."
     }
   ],
@@ -440,9 +645,18 @@
       "sentenceAfter": "？",
       "englishHint": "Do you study English?",
       "options": [
-        { "text": "吗", "explanation": "Correct! Attach 吗 at the end without changing word order." },
-        { "text": "谁", "explanation": "谁 means “who”." },
-        { "text": "什么", "explanation": "什么 means “what”." }
+        {
+          "text": "吗",
+          "explanation": "Correct! Attach 吗 at the end without changing word order."
+        },
+        {
+          "text": "谁",
+          "explanation": "谁 means “who”."
+        },
+        {
+          "text": "什么",
+          "explanation": "什么 means “what”."
+        }
       ],
       "answer": 0
     },
@@ -455,9 +669,18 @@
       "sentenceAfter": "难。",
       "englishHint": "Pronunciation is not too hard.",
       "options": [
-        { "text": "很太", "explanation": "Do not combine 很 and 太 together." },
-        { "text": "不太", "explanation": "Yes! 不太 + adjective softens it to “not too …”." },
-        { "text": "都吗", "explanation": "吗 only goes at the end of a question." }
+        {
+          "text": "很太",
+          "explanation": "Do not combine 很 and 太 together."
+        },
+        {
+          "text": "不太",
+          "explanation": "Yes! 不太 + adjective softens it to “not too …”."
+        },
+        {
+          "text": "都吗",
+          "explanation": "吗 only goes at the end of a question."
+        }
       ],
       "answer": 1
     },
@@ -469,9 +692,18 @@
       "audioText": "我们的汉语课很有意思。",
       "englishHint": "Our Chinese class is very interesting.",
       "options": [
-        { "text": "It is very interesting", "explanation": "Correct! 很有意思 = very interesting." },
-        { "text": "It is too hard", "explanation": "They said 很有意思, not 太难." },
-        { "text": "There is no class today", "explanation": "Listen for 汉语课很有意思." }
+        {
+          "text": "It is very interesting",
+          "explanation": "Correct! 很有意思 = very interesting."
+        },
+        {
+          "text": "It is too hard",
+          "explanation": "They said 很有意思, not 太难."
+        },
+        {
+          "text": "There is no class today",
+          "explanation": "Listen for 汉语课很有意思."
+        }
       ],
       "answer": 0
     },
@@ -483,9 +715,18 @@
       "audioText": "我觉得写汉字不太容易。",
       "englishHint": "I think writing Chinese characters is not very easy.",
       "options": [
-        { "text": "Listening to English", "explanation": "Listen for 写汉字 (writing Chinese characters)." },
-        { "text": "Writing Chinese characters", "explanation": "Spot on! 写汉字不太容易 = writing Chinese characters is not very easy." },
-        { "text": "Speaking French", "explanation": "They are talking about 写汉字." }
+        {
+          "text": "Listening to English",
+          "explanation": "Listen for 写汉字 (writing Chinese characters)."
+        },
+        {
+          "text": "Writing Chinese characters",
+          "explanation": "Spot on! 写汉字不太容易 = writing Chinese characters is not very easy."
+        },
+        {
+          "text": "Speaking French",
+          "explanation": "They are talking about 写汉字."
+        }
       ],
       "answer": 1
     },
@@ -497,9 +738,18 @@
       "speakerLine": "你学习汉语吗？",
       "englishHint": "Do you study Chinese?",
       "options": [
-        { "text": "学习，我也学习英语。", "explanation": "Natural! Repeating the verb (学习) is the most idiomatic way to answer “yes”." },
-        { "text": "请坐！", "explanation": "请坐 means “please sit down”." },
-        { "text": "我姓李。", "explanation": "That gives your surname instead of answering the question." }
+        {
+          "text": "学习，我也学习英语。",
+          "explanation": "Natural! Repeating the verb (学习) is the most idiomatic way to answer “yes”."
+        },
+        {
+          "text": "请坐！",
+          "explanation": "请坐 means “please sit down”."
+        },
+        {
+          "text": "我姓李。",
+          "explanation": "That gives your surname instead of answering the question."
+        }
       ],
       "answer": 0
     },
@@ -511,9 +761,18 @@
       "speakerLine": "你的汉语发音很好！",
       "englishHint": "Your Chinese pronunciation is really good!",
       "options": [
-        { "text": "对不起！", "explanation": "No need to apologize for a compliment!" },
-        { "text": "谢谢！我每天听录音。", "explanation": "Warm and natural! “Thanks! I listen to recordings every day.”" },
-        { "text": "老师，再见！", "explanation": "That says goodbye." }
+        {
+          "text": "对不起！",
+          "explanation": "No need to apologize for a compliment!"
+        },
+        {
+          "text": "谢谢！我每天听录音。",
+          "explanation": "Warm and natural! “Thanks! I listen to recordings every day.”"
+        },
+        {
+          "text": "老师，再见！",
+          "explanation": "That says goodbye."
+        }
       ],
       "answer": 1
     }
@@ -609,9 +868,18 @@
       "id": "bu-tone-change",
       "prompt": "In which phrase does 不 shift from 4th tone (bù) to 2nd tone (bú)?",
       "options": [
-        { "text": "不忙 (bù máng)", "explanation": "忙 is 2nd tone, so 不 stays 4th tone." },
-        { "text": "不是 (bú shì)", "explanation": "Correct! 是 is 4th tone, so 不 rises to 2nd tone: bú shì." },
-        { "text": "不喝 (bù hē)", "explanation": "喝 is 1st tone, so 不 stays 4th tone." }
+        {
+          "text": "不忙 (bù máng)",
+          "explanation": "忙 is 2nd tone, so 不 stays 4th tone."
+        },
+        {
+          "text": "不是 (bú shì)",
+          "explanation": "Correct! 是 is 4th tone, so 不 rises to 2nd tone: bú shì."
+        },
+        {
+          "text": "不喝 (bù hē)",
+          "explanation": "喝 is 1st tone, so 不 stays 4th tone."
+        }
       ],
       "answer": 1
     },
@@ -619,9 +887,18 @@
       "id": "make-ma-question",
       "prompt": "How do you turn “他学习汉语。” into “Does he study Chinese?”",
       "options": [
-        { "text": "他学习汉语吗？", "explanation": "Spot on! Just add 吗 at the end." },
-        { "text": "吗他学习汉语？", "explanation": "吗 always goes at the very end of the sentence." },
-        { "text": "学习他汉语吗？", "explanation": "Never flip Subject and Verb in Mandarin." }
+        {
+          "text": "他学习汉语吗？",
+          "explanation": "Spot on! Just add 吗 at the end."
+        },
+        {
+          "text": "吗他学习汉语？",
+          "explanation": "吗 always goes at the very end of the sentence."
+        },
+        {
+          "text": "学习他汉语吗？",
+          "explanation": "Never flip Subject and Verb in Mandarin."
+        }
       ],
       "answer": 0
     },
@@ -629,9 +906,18 @@
       "id": "say-interesting",
       "prompt": "What does 很有意思 mean?",
       "options": [
-        { "text": "Very interesting", "explanation": "Yes! 有意思 means interesting or fun." },
-        { "text": "Very difficult", "explanation": "Very difficult is 很难." },
-        { "text": "Very easy", "explanation": "Very easy is 很容易." }
+        {
+          "text": "Very interesting",
+          "explanation": "Yes! 有意思 means interesting or fun."
+        },
+        {
+          "text": "Very difficult",
+          "explanation": "Very difficult is 很难."
+        },
+        {
+          "text": "Very easy",
+          "explanation": "Very easy is 很容易."
+        }
       ],
       "answer": 0
     },
@@ -639,9 +925,18 @@
       "id": "negate-verb",
       "prompt": "How do you say “I don't study English”?",
       "options": [
-        { "text": "我不学习英语。", "explanation": "Correct! Put 不 right before the verb 学习." },
-        { "text": "我学习不英语。", "explanation": "不 goes before the verb, not between the verb and object." },
-        { "text": "不我学习英语。", "explanation": "Keep the subject 我 first." }
+        {
+          "text": "我不学习英语。",
+          "explanation": "Correct! Put 不 right before the verb 学习."
+        },
+        {
+          "text": "我学习不英语。",
+          "explanation": "不 goes before the verb, not between the verb and object."
+        },
+        {
+          "text": "不我学习英语。",
+          "explanation": "Keep the subject 我 first."
+        }
       ],
       "answer": 0
     },
@@ -649,9 +944,18 @@
       "id": "hanzi-meaning",
       "prompt": "What does 写汉字 mean?",
       "options": [
-        { "text": "To speak Chinese", "explanation": "Speaking Chinese is 说汉语." },
-        { "text": "To write Chinese characters", "explanation": "Yes! 写 (write) + 汉字 (Chinese characters)." },
-        { "text": "To listen to music", "explanation": "Listening is 听." }
+        {
+          "text": "To speak Chinese",
+          "explanation": "Speaking Chinese is 说汉语."
+        },
+        {
+          "text": "To write Chinese characters",
+          "explanation": "Yes! 写 (write) + 汉字 (Chinese characters)."
+        },
+        {
+          "text": "To listen to music",
+          "explanation": "Listening is 听."
+        }
       ],
       "answer": 1
     },
@@ -659,9 +963,18 @@
       "id": "classroom-repeat",
       "prompt": "You missed what your teacher said. Which phrase asks them to repeat it?",
       "options": [
-        { "text": "请再说一遍。", "explanation": "Spot on! Literally: “Please say it one more time.”" },
-        { "text": "我明白了。", "explanation": "我明白了 means “I understand now.”" },
-        { "text": "不客气。", "explanation": "不客气 means “You're welcome.”" }
+        {
+          "text": "请再说一遍。",
+          "explanation": "Spot on! Literally: “Please say it one more time.”"
+        },
+        {
+          "text": "我明白了。",
+          "explanation": "我明白了 means “I understand now.”"
+        },
+        {
+          "text": "不客气。",
+          "explanation": "不客气 means “You're welcome.”"
+        }
       ],
       "answer": 0
     }

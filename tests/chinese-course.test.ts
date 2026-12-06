@@ -235,4 +235,18 @@ test('tone detection, pinyin typing recall, dialogue word segmentation, and save
   assert.equal(ruby[1]?.char, '好');
   assert.equal(ruby[1]?.pinyin, 'hǎo');
   assert.equal(ruby[2]?.pinyin, null);
+
+  const erhua = annotateChineseWithPinyin('Using 一点儿 to sound warm');
+  const erChar = erhua.find(seg => seg.char === '儿');
+  assert.equal(erChar?.pinyin, 'r');
+  assert.equal(erChar?.tone, 5);
+
+  const authoredErhua = annotateChineseWithPinyin('我想买一点儿水果。', 'Wǒ xiǎng mǎi yìdiǎnr shuǐguǒ.');
+  assert.equal(authoredErhua.find(seg => seg.char === '点')?.pinyin, 'diǎn');
+  assert.equal(authoredErhua.find(seg => seg.char === '儿')?.pinyin, 'r');
+  assert.equal(authoredErhua.find(seg => seg.char === '儿')?.tone, 5);
+
+  const son = annotateChineseWithPinyin('儿子');
+  assert.equal(son[0]?.pinyin, 'ér');
+  assert.equal(son[0]?.tone, 2);
 });

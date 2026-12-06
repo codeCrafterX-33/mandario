@@ -1,0 +1,120 @@
+{
+  "title": "Learning together",
+  "trackId": "hsk-1",
+  "prerequisite": "hsk1-skills-and-languages",
+  "audioKey": "dialogue:hsk1-study-together",
+  "targetSeconds": 40,
+  "lines": [
+    [
+      "Lin",
+      "你会说汉语吗？",
+      "Nǐ huì shuō Hànyǔ ma?",
+      "Can you speak Chinese?"
+    ],
+    [
+      "Chen",
+      "会一点儿。我会说，但是不太会写汉字。",
+      "Huì yìdiǎnr. Wǒ huì shuō, dànshì bú tài huì xiě Hànzì.",
+      "A little. I can speak, but I cannot write Chinese characters very well."
+    ],
+    [
+      "Lin",
+      "我会写一些汉字。我也想多说汉语。",
+      "Wǒ huì xiě yìxiē Hànzì. Wǒ yě xiǎng duō shuō Hànyǔ.",
+      "I can write some characters. I would also like to speak more Chinese."
+    ],
+    [
+      "Chen",
+      "我们星期六去学校学习，好吗？",
+      "Wǒmen xīngqīliù qù xuéxiào xuéxí, hǎo ma?",
+      "Shall we go to school to study on Saturday?"
+    ],
+    [
+      "Lin",
+      "好。你读书，我写字。我们也可以说汉语。",
+      "Hǎo. Nǐ dú shū, wǒ xiě zì. Wǒmen yě kěyǐ shuō Hànyǔ.",
+      "Okay. You read and I will write. We can speak Chinese too."
+    ],
+    [
+      "Chen",
+      "你有汉语书吗？",
+      "Nǐ yǒu Hànyǔ shū ma?",
+      "Do you have a Chinese book?"
+    ],
+    [
+      "Lin",
+      "有，两本。一本是我的，一本是我同学的。",
+      "Yǒu, liǎng běn. Yì běn shì wǒ de, yì běn shì wǒ tóngxué de.",
+      "Yes, two. One is mine and one is my classmate’s."
+    ],
+    [
+      "Chen",
+      "太好了。我们几点见面？",
+      "Tài hǎo le. Wǒmen jǐ diǎn jiànmiàn?",
+      "Great. What time shall we meet?"
+    ],
+    [
+      "Lin",
+      "星期六十点，在学校前面见。",
+      "Xīngqīliù shí diǎn, zài xuéxiào qiánmian jiàn.",
+      "Saturday at ten, in front of the school."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What does Chen find difficult?",
+      "options": [
+        "Speaking Chinese",
+        "Reading English",
+        "Writing Chinese characters"
+      ],
+      "answer": 2,
+      "cue": "Listen to the skill after 不太会 (cannot very well).",
+      "line": 1
+    },
+    {
+      "prompt": "How many Chinese books does Lin have?",
+      "options": [
+        "Two",
+        "One",
+        "Three"
+      ],
+      "answer": 0,
+      "cue": "Listen for the number before 本, the measure word for books.",
+      "line": 6
+    },
+    {
+      "prompt": "Where will they meet?",
+      "options": [
+        "Inside the shop",
+        "In front of the school",
+        "At Chen’s home"
+      ],
+      "answer": 1,
+      "cue": "Listen to the final meeting arrangement.",
+      "line": 8
+    }
+  ],
+  "starts": [
+    0,
+    1.71,
+    7.36,
+    11.75,
+    15.59,
+    20.64,
+    22.9,
+    27.78,
+    30.3
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-study-together-line-01",
+    "dialogue:hsk1-study-together-line-02",
+    "dialogue:hsk1-study-together-line-03",
+    "dialogue:hsk1-study-together-line-04",
+    "dialogue:hsk1-study-together-line-05",
+    "dialogue:hsk1-study-together-line-06",
+    "dialogue:hsk1-study-together-line-07",
+    "dialogue:hsk1-study-together-line-08",
+    "dialogue:hsk1-study-together-line-09"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "title": "Before going home",
+  "trackId": "hsk-1",
+  "vocabularyThrough": "hsk1-completed-days",
+  "audioKey": "dialogue:hsk1-everyday-before-home",
+  "targetSeconds": 65,
+  "lines": [
+    [
+      "Lin",
+      "你在学校吗？我已经到家了。",
+      "nǐ zài xué xiào ma ？ wǒ yǐ jīng dào jiā le 。",
+      "Are you at school? I am already home."
+    ],
+    [
+      "Chen",
+      "在。我没看见我的书，不能回家。",
+      "zài 。 wǒ méi kàn jiàn wǒ de shū ， bù néng huí jiā 。",
+      "Yes. I cannot find my book, so I cannot go home yet."
+    ],
+    [
+      "Lin",
+      "你上午在哪儿读书？在电脑前面吗？",
+      "nǐ shàng wǔ zài nǎr dú shū ？ zài diàn nǎo qián miàn ma ？",
+      "Where did you read this morning? In front of the computer?"
+    ],
+    [
+      "Chen",
+      "不是。上午我在那儿写字，中午在饭馆看书。",
+      "bú shì 。 shàng wǔ wǒ zài nàr xiě zì ， zhōng wǔ zài fàn guǎn kàn shū 。",
+      "No. I wrote there in the morning and read at the restaurant at noon."
+    ],
+    [
+      "Lin",
+      "你问饭馆的人了吗？书在那儿吗？",
+      "nǐ wèn fàn guǎn de rén le ma ？ shū zài nàr ma ？",
+      "Have you asked the people at the restaurant? Is the book there?"
+    ],
+    [
+      "Chen",
+      "问了，没有。朋友下午在学校看见我的书了。",
+      "wèn le ， méi yǒu 。 péng you xià wǔ zài xué xiào kàn jiàn wǒ de shū le 。",
+      "I asked; it is not there. A friend saw my book at school this afternoon."
+    ],
+    [
+      "Lin",
+      "他在哪儿看见的？",
+      "tā zài nǎr kàn jiàn de ？",
+      "Where did he see it?"
+    ],
+    [
+      "Chen",
+      "电脑旁边。我没看见。",
+      "diàn nǎo páng biān 。 wǒ méi kàn jiàn 。",
+      "Beside the computer. I have not seen it."
+    ],
+    [
+      "Lin",
+      "电脑旁边有椅子。看下面了吗？",
+      "diàn nǎo páng biān yǒu yǐ zi 。 kàn xià miàn le ma ？",
+      "There is a chair beside the computer. Have you looked underneath?"
+    ],
+    [
+      "Chen",
+      "我看看。看见了！书在椅子下面。",
+      "wǒ kàn kàn 。 kàn jiàn le ！ shū zài yǐ zi xià miàn 。",
+      "Let me look. I see it! The book is under the chair."
+    ],
+    [
+      "Lin",
+      "外面下雨了，你怎么回家？",
+      "wài miàn xià yǔ le ， nǐ zěn me huí jiā ？",
+      "It is raining outside. How will you get home?"
+    ],
+    [
+      "Chen",
+      "我家有一点儿远，我坐出租车吧。",
+      "wǒ jiā yǒu yìdiǎnr yuǎn ， wǒ zuò chū zū chē ba 。",
+      "My home is rather far away. I will take a taxi."
+    ],
+    [
+      "Lin",
+      "好。到家给我打电话。",
+      "hǎo 。 dào jiā gěi wǒ dǎ diàn huà 。",
+      "Okay. Call me when you get home."
+    ],
+    [
+      "Chen",
+      "谢谢你帮助我！我现在去坐车。",
+      "xiè xiè nǐ bāng zhù wǒ ！ wǒ xiàn zài qù zuò chē 。",
+      "Thank you for helping me! I will go and get a ride now."
+    ]
+  ],
+  "intentCues": [
+    "Ask whether your friend is still at school and say you are home.",
+    "Explain why you have not gone home.",
+    "Ask where your friend read earlier and suggest a place.",
+    "Correct the guess and distinguish your morning and noon activities.",
+    "Suggest checking with the restaurant.",
+    "Say you already checked and share a more recent clue.",
+    "Ask for the precise location.",
+    "Give the location from the clue and explain that the book is not there.",
+    "Suggest a nearby place your friend may not have checked.",
+    "Say you have found the book and give its exact location.",
+    "Mention the weather and ask about the journey home.",
+    "Choose a way to get home and give a reason.",
+    "Ask your friend to call after arriving home.",
+    "Thank your friend and say you are leaving now."
+  ],
+  "questions": [
+    {
+      "prompt": "Why is Chen still at school?",
+      "options": [
+        "He has not finished his work.",
+        "He cannot find his book.",
+        "He is waiting for a teacher."
+      ],
+      "answer": 1,
+      "cue": "Listen to Chen’s reason at the start.",
+      "line": 1
+    },
+    {
+      "prompt": "Where did Chen read at noon?",
+      "options": [
+        "At home",
+        "In front of the computer",
+        "At a restaurant"
+      ],
+      "answer": 2,
+      "cue": "Distinguish reading at noon from writing in the morning.",
+      "line": 3
+    },
+    {
+      "prompt": "Where does Chen finally find the book?",
+      "options": [
+        "Under a chair",
+        "Beside the computer",
+        "On a restaurant table"
+      ],
+      "answer": 0,
+      "cue": "Follow the search through to the final discovery.",
+      "line": 9
+    },
+    {
+      "prompt": "What should Chen do after getting home?",
+      "options": [
+        "Return to school",
+        "Buy another book",
+        "Call Lin"
+      ],
+      "answer": 2,
+      "cue": "Listen to Lin’s final request.",
+      "line": 12
+    }
+  ],
+  "starts": [
+    0,
+    2.78,
+    7.345,
+    11.604,
+    16.54,
+    19.797,
+    24.944,
+    26.846,
+    29.972,
+    34.04,
+    38.916,
+    42.16,
+    46.107,
+    48.595
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-everyday-before-home-line-01",
+    "dialogue:hsk1-everyday-before-home-line-02",
+    "dialogue:hsk1-everyday-before-home-line-03",
+    "dialogue:hsk1-everyday-before-home-line-04",
+    "dialogue:hsk1-everyday-before-home-line-05",
+    "dialogue:hsk1-everyday-before-home-line-06",
+    "dialogue:hsk1-everyday-before-home-line-07",
+    "dialogue:hsk1-everyday-before-home-line-08",
+    "dialogue:hsk1-everyday-before-home-line-09",
+    "dialogue:hsk1-everyday-before-home-line-10",
+    "dialogue:hsk1-everyday-before-home-line-11",
+    "dialogue:hsk1-everyday-before-home-line-12",
+    "dialogue:hsk1-everyday-before-home-line-13",
+    "dialogue:hsk1-everyday-before-home-line-14"
+  ]
+}

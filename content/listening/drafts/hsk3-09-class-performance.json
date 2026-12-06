@@ -1,0 +1,94 @@
+{
+  "title": "A performance after class",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-learning-that-travels",
+  "audioKey": "dialogue:hsk3-09-class-performance",
+  "targetSeconds": 70,
+  "lines": [
+    [
+      "Lin",
+      "星期五的班级聚会，你准备好表演了吗？",
+      "Xīngqīwǔ de bānjí jùhuì, nǐ zhǔnbèi hǎo biǎoyǎn le ma?",
+      "Are you ready to perform at Friday's class gathering?"
+    ],
+    [
+      "Chen",
+      "还没有。我的笔记本被弟弟拿走了，歌的词语都在里面。",
+      "Hái méiyǒu. Wǒ de bǐjìběn bèi dìdi ná zǒu le, gē de cíyǔ dōu zài lǐmiàn.",
+      "Not yet. My younger brother took my notebook, and all the lyrics are in it."
+    ],
+    [
+      "Lin",
+      "你不是发过一封电子邮件给我吗？我可以查查。",
+      "Nǐ bú shì fā guo yì fēng diànzǐ yóujiàn gěi wǒ ma? Wǒ kěyǐ cháchá.",
+      "Didn't you send me an email? I can check it."
+    ],
+    [
+      "Chen",
+      "对，我忘记了！那封邮件不但有歌的词语，而且有音乐。",
+      "Duì, wǒ wàngjì le! Nà fēng yóujiàn búdàn yǒu gē de cíyǔ, érqiě yǒu yīnyuè.",
+      "Right, I forgot! That email has both the lyrics and the music."
+    ],
+    [
+      "Lin",
+      "找到了。我现在发给你。老师要求几点到？",
+      "Zhǎodào le. Wǒ xiànzài fā gěi nǐ. Lǎoshī yāoqiú jǐ diǎn dào?",
+      "Found it. I'll send it to you now. What time does the teacher require us to arrive?"
+    ],
+    [
+      "Chen",
+      "聚会三点开始，我们必须两点半到，先练习半个小时。",
+      "Jùhuì sān diǎn kāishǐ, wǒmen bìxū liǎng diǎn bàn dào, xiān liànxí bàn ge xiǎoshí.",
+      "The gathering starts at three. We must arrive at half past two to practise for half an hour first."
+    ],
+    [
+      "Lin",
+      "好。除了唱歌，我们还要帮忙准备什么？",
+      "Hǎo. Chúle chànggē, wǒmen hái yào bāngmáng zhǔnbèi shénme?",
+      "Okay. Besides singing, what else should we help prepare?"
+    ],
+    [
+      "Chen",
+      "把蛋糕和饮料放好就行。只要我们早点儿到，就有时间。",
+      "Bǎ dàngāo hé yǐnliào fàng hǎo jiù xíng. Zhǐyào wǒmen zǎo diǎnr dào, jiù yǒu shíjiān.",
+      "Just put out the cake and drinks. As long as we arrive early, we'll have time."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Why does Chen need help at first?",
+      "options": [
+        "The gathering is cancelled.",
+        "The notebook with the lyrics was taken.",
+        "The teacher lost the music."
+      ],
+      "answer": 1,
+      "cue": "Chen explains what happened to the notebook.",
+      "line": 1
+    },
+    {
+      "prompt": "How do they recover the material?",
+      "options": [
+        "From an earlier email",
+        "From the younger brother’s phone",
+        "From a new notebook"
+      ],
+      "answer": 0,
+      "cue": "Lin checks a message Chen sent earlier.",
+      "line": 4
+    },
+    {
+      "prompt": "When must they arrive?",
+      "options": [
+        "Three o’clock",
+        "Three thirty",
+        "Two thirty"
+      ],
+      "answer": 2,
+      "cue": "Distinguish the event start from the required arrival time.",
+      "line": 5
+    }
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

@@ -109,12 +109,38 @@ export function PhoneticsLab({ phonetics }: { phonetics: LessonPhonetics }) {
             <p>
               <RubyText text={phonetics.tipBody} />
             </p>
-            {phonetics.tipAudioText && (
+            {phonetics.tipExamples?.length ? (
               <div className="learn-inline-voice">
+                {phonetics.tipExamples.map((example) => (
+                  <div key={example.zh} className="learn-tip-example">
+                    <p className="learn-tip-example-zh" lang="zh-Hans">
+                      <RubyText text={example.zh} pinyin={example.pinyin} />
+                    </p>
+                    <p className="learn-tip-example-en">{example.en}</p>
+                    <div className="mt-2">
+                      <AudioPromptPlayer
+                        audioUrl={resolveCourseAudioUrl(example.zh, "female", trackId)}
+                        speechText={example.zh}
+                        label="Hear example"
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : phonetics.tipAudioText && (
+              <div className="learn-inline-voice">
+                <div className="learn-tip-example">
+                  <p className="learn-tip-example-zh" lang="zh-Hans">
+                    <RubyText text={phonetics.tipAudioText} pinyin={phonetics.tipAudioPinyin} />
+                  </p>
+                  {phonetics.tipAudioEnglish && (
+                    <p className="learn-tip-example-en">{phonetics.tipAudioEnglish}</p>
+                  )}
+                </div>
                 <AudioPromptPlayer
                   audioUrl={resolveCourseAudioUrl(phonetics.tipAudioText, "female", trackId)}
                   speechText={phonetics.tipAudioText}
-                  label={`Hear “${phonetics.tipAudioText}”`}
+                  label="Hear example"
                 />
               </div>
             )}

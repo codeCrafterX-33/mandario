@@ -1,0 +1,67 @@
+{
+  "title": "At the café",
+  "prerequisite": "hsk1-cafe-and-numbers",
+  "lines": [
+    [
+      "Lin",
+      "您好！您想喝什么？",
+      "Nín hǎo! Nín xiǎng hē shénme?",
+      "Hello! What would you like to drink?"
+    ],
+    [
+      "Chen",
+      "我想喝茶。多少钱？",
+      "Wǒ xiǎng hē chá. Duōshao qián?",
+      "I'd like tea. How much is it?"
+    ],
+    [
+      "Lin",
+      "十二块。",
+      "Shí'èr kuài.",
+      "Twelve yuan."
+    ],
+    [
+      "Chen",
+      "好，谢谢！",
+      "Hǎo, xièxie!",
+      "Okay, thank you!"
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Which drink does the customer order?",
+      "options": [
+        "Tea",
+        "Coffee",
+        "Water"
+      ],
+      "answer": 0,
+      "cue": "Listen for the word after 喝 (drink).",
+      "line": 1
+    },
+    {
+      "prompt": "How much does the drink cost?",
+      "options": [
+        "Two yuan",
+        "Twenty yuan",
+        "Twelve yuan"
+      ],
+      "answer": 2,
+      "cue": "Listen for the number just before 块 (yuan).",
+      "line": 2
+    }
+  ],
+  "starts": [
+    0,
+    2.28,
+    5.37,
+    6.72
+  ],
+  "audioKey": "dialogue:hsk1-cafe-listening",
+  "lineAudioKeys": [
+    "dialogue:hsk1-cafe-line-01",
+    "dialogue:hsk1-cafe-line-02",
+    "dialogue:hsk1-cafe-line-03",
+    "dialogue:hsk1-cafe-line-04"
+  ]
+}

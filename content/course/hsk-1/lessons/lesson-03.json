@@ -57,17 +57,26 @@
     ],
     "tipTitle": "How 一 (yī) changes tone in real orders",
     "tipBody": "Alone or when counting (一, 二, 三), 一 is 1st tone (yī). Before a 4th tone like 个 (gè) or 块 (kuài), it rises to yí (一个, 一块). Before 1st/2nd/3rd tones like 杯 (bēi), it falls to yì (一杯茶).",
-    "tipAudioText": "一杯茶，一个朋友，十四块。"
+    "tipAudioText": "一杯茶，一个朋友，十四块。",
+    "tipAudioPinyin": "Yì bēi chá, yí gè péngyou, shísì kuài.",
+    "tipAudioEnglish": "A cup of tea, a friend, fourteen yuan."
   },
   "words": [
     {
       "hanzi": "一",
       "pinyin": "yī",
-      "acceptedPinyin": ["yí", "yì"],
+      "acceptedPinyin": [
+        "yí",
+        "yì"
+      ],
       "pos": "num.",
       "meaning": "one",
       "hint": "1st tone when counting; shifts to yí or yì before measure words.",
-      "example": { "zh": "我想喝一杯茶。", "pinyin": "Wǒ xiǎng hē yì bēi chá.", "en": "I would like a cup of tea." }
+      "example": {
+        "zh": "我想喝一杯茶。",
+        "pinyin": "Wǒ xiǎng hē yì bēi chá.",
+        "en": "I would like a cup of tea."
+      }
     },
     {
       "hanzi": "二",
@@ -75,7 +84,11 @@
       "pos": "num.",
       "meaning": "two (counting & tens)",
       "hint": "Use 二 when counting (一、二、三) or in numbers like 十二 (12), 二十 (20).",
-      "example": { "zh": "十二块。", "pinyin": "Shí'èr kuài.", "en": "Twelve yuan." }
+      "example": {
+        "zh": "十二块。",
+        "pinyin": "Shí'èr kuài.",
+        "en": "Twelve yuan."
+      }
     },
     {
       "hanzi": "两",
@@ -83,7 +96,11 @@
       "pos": "num.",
       "meaning": "two (with measure words)",
       "hint": "Always use 两—never 二—right before a measure word like 杯 or 个.",
-      "example": { "zh": "两杯水。", "pinyin": "Liǎng bēi shuǐ.", "en": "Two cups of water." }
+      "example": {
+        "zh": "两杯水。",
+        "pinyin": "Liǎng bēi shuǐ.",
+        "en": "Two cups of water."
+      }
     },
     {
       "hanzi": "三",
@@ -91,7 +108,11 @@
       "pos": "num.",
       "meaning": "three",
       "hint": "1st tone. Three horizontal strokes.",
-      "example": { "zh": "三个朋友。", "pinyin": "Sān ge péngyou.", "en": "Three friends." }
+      "example": {
+        "zh": "三个朋友。",
+        "pinyin": "Sān ge péngyou.",
+        "en": "Three friends."
+      }
     },
     {
       "hanzi": "四",
@@ -99,7 +120,11 @@
       "pos": "num.",
       "meaning": "four",
       "hint": "4th tone with flat s- sound: sì.",
-      "example": { "zh": "四杯茶。", "pinyin": "Sì bēi chá.", "en": "Four cups of tea." }
+      "example": {
+        "zh": "四杯茶。",
+        "pinyin": "Sì bēi chá.",
+        "en": "Four cups of tea."
+      }
     },
     {
       "hanzi": "五",
@@ -107,7 +132,11 @@
       "pos": "num.",
       "meaning": "five",
       "hint": "3rd tone: wǔ.",
-      "example": { "zh": "十五块。", "pinyin": "Shíwǔ kuài.", "en": "Fifteen yuan." }
+      "example": {
+        "zh": "十五块。",
+        "pinyin": "Shíwǔ kuài.",
+        "en": "Fifteen yuan."
+      }
     },
     {
       "hanzi": "十",
@@ -115,16 +144,26 @@
       "pos": "num.",
       "meaning": "ten",
       "hint": "2nd tone with curled sh- sound: shí. Combine with 1–9 for 11–99.",
-      "example": { "zh": "十块。", "pinyin": "Shí kuài.", "en": "Ten yuan." }
+      "example": {
+        "zh": "十块。",
+        "pinyin": "Shí kuài.",
+        "en": "Ten yuan."
+      }
     },
     {
       "hanzi": "个",
       "pinyin": "gè",
-      "acceptedPinyin": ["ge"],
+      "acceptedPinyin": [
+        "ge"
+      ],
       "pos": "m.",
       "meaning": "general measure word",
       "hint": "Most common measure word for people and general items.",
-      "example": { "zh": "一个好朋友。", "pinyin": "Yí gè hǎo péngyou.", "en": "A good friend." }
+      "example": {
+        "zh": "一个好朋友。",
+        "pinyin": "Yí gè hǎo péngyou.",
+        "en": "A good friend."
+      }
     },
     {
       "hanzi": "杯",
@@ -132,7 +171,11 @@
       "pos": "m. / n.",
       "meaning": "cup, glass (measure word)",
       "hint": "1st tone. Goes between a number and 水 or 茶.",
-      "example": { "zh": "两杯茶。", "pinyin": "Liǎng bēi chá.", "en": "Two cups of tea." }
+      "example": {
+        "zh": "两杯茶。",
+        "pinyin": "Liǎng bēi chá.",
+        "en": "Two cups of tea."
+      }
     },
     {
       "hanzi": "水",
@@ -140,7 +183,11 @@
       "pos": "n.",
       "meaning": "water",
       "hint": "3rd tone.",
-      "example": { "zh": "我想喝水。", "pinyin": "Wǒ xiǎng hē shuǐ.", "en": "I want to drink water." }
+      "example": {
+        "zh": "我想喝水。",
+        "pinyin": "Wǒ xiǎng hē shuǐ.",
+        "en": "I want to drink water."
+      }
     },
     {
       "hanzi": "茶",
@@ -148,7 +195,11 @@
       "pos": "n.",
       "meaning": "tea",
       "hint": "2nd tone. 中国茶 = Chinese tea.",
-      "example": { "zh": "一杯中国茶。", "pinyin": "Yì bēi Zhōngguó chá.", "en": "A cup of Chinese tea." }
+      "example": {
+        "zh": "一杯中国茶。",
+        "pinyin": "Yì bēi Zhōngguó chá.",
+        "en": "A cup of Chinese tea."
+      }
     },
     {
       "hanzi": "米饭",
@@ -156,7 +207,11 @@
       "pos": "n.",
       "meaning": "cooked rice",
       "hint": "3rd tone + 4th tone.",
-      "example": { "zh": "我想吃米饭。", "pinyin": "Wǒ xiǎng chī mǐfàn.", "en": "I want to eat rice." }
+      "example": {
+        "zh": "我想吃米饭。",
+        "pinyin": "Wǒ xiǎng chī mǐfàn.",
+        "en": "I want to eat rice."
+      }
     },
     {
       "hanzi": "吃",
@@ -164,7 +219,11 @@
       "pos": "v.",
       "meaning": "to eat",
       "hint": "1st tone. Left radical 口 (mouth).",
-      "example": { "zh": "你想吃什么？", "pinyin": "Nǐ xiǎng chī shénme?", "en": "What do you want to eat?" }
+      "example": {
+        "zh": "你想吃什么？",
+        "pinyin": "Nǐ xiǎng chī shénme?",
+        "en": "What do you want to eat?"
+      }
     },
     {
       "hanzi": "喝",
@@ -172,7 +231,11 @@
       "pos": "v.",
       "meaning": "to drink",
       "hint": "1st tone. Also uses the 口 (mouth) radical.",
-      "example": { "zh": "你想喝茶吗？", "pinyin": "Nǐ xiǎng hē chá ma?", "en": "Would you like to drink tea?" }
+      "example": {
+        "zh": "你想喝茶吗？",
+        "pinyin": "Nǐ xiǎng hē chá ma?",
+        "en": "Would you like to drink tea?"
+      }
     },
     {
       "hanzi": "想",
@@ -180,7 +243,11 @@
       "pos": "v.",
       "meaning": "would like to, want to",
       "hint": "3rd tone. Softens orders politely: 我想喝…",
-      "example": { "zh": "我想喝一杯水。", "pinyin": "Wǒ xiǎng hē yì bēi shuǐ.", "en": "I'd like a glass of water." }
+      "example": {
+        "zh": "我想喝一杯水。",
+        "pinyin": "Wǒ xiǎng hē yì bēi shuǐ.",
+        "en": "I'd like a glass of water."
+      }
     },
     {
       "hanzi": "几",
@@ -188,16 +255,26 @@
       "pos": "pron.",
       "meaning": "how many (small count, ~1–10)",
       "hint": "3rd tone. Needs a measure word right after it: 几个朋友？",
-      "example": { "zh": "你想喝几杯茶？", "pinyin": "Nǐ xiǎng hē jǐ bēi chá?", "en": "How many cups of tea would you like?" }
+      "example": {
+        "zh": "你想喝几杯茶？",
+        "pinyin": "Nǐ xiǎng hē jǐ bēi chá?",
+        "en": "How many cups of tea would you like?"
+      }
     },
     {
       "hanzi": "多少",
       "pinyin": "duōshao",
-      "acceptedPinyin": ["duōshǎo"],
+      "acceptedPinyin": [
+        "duōshǎo"
+      ],
       "pos": "pron.",
       "meaning": "how many, how much",
       "hint": "Used for larger or unknown amounts and always for prices: 多少钱？",
-      "example": { "zh": "请问，多少钱？", "pinyin": "Qǐngwèn, duōshao qián?", "en": "Excuse me, how much is it?" }
+      "example": {
+        "zh": "请问，多少钱？",
+        "pinyin": "Qǐngwèn, duōshao qián?",
+        "en": "Excuse me, how much is it?"
+      }
     },
     {
       "hanzi": "钱",
@@ -205,7 +282,11 @@
       "pos": "n.",
       "meaning": "money",
       "hint": "2nd tone. 多少钱 = how much money.",
-      "example": { "zh": "一杯茶多少钱？", "pinyin": "Yì bēi chá duōshao qián?", "en": "How much is a cup of tea?" }
+      "example": {
+        "zh": "一杯茶多少钱？",
+        "pinyin": "Yì bēi chá duōshao qián?",
+        "en": "How much is a cup of tea?"
+      }
     },
     {
       "hanzi": "块",
@@ -213,7 +294,11 @@
       "pos": "m.",
       "meaning": "RMB yuan (spoken unit)",
       "hint": "4th tone. Everyday spoken unit for prices: 十五块 (15 yuan).",
-      "example": { "zh": "一杯茶十块。", "pinyin": "Yì bēi chá shí kuài.", "en": "One cup of tea is ten yuan." }
+      "example": {
+        "zh": "一杯茶十块。",
+        "pinyin": "Yì bēi chá shí kuài.",
+        "en": "One cup of tea is ten yuan."
+      }
     },
     {
       "hanzi": "请问",
@@ -221,7 +306,11 @@
       "pos": "v.",
       "meaning": "excuse me, may I ask",
       "hint": "Polite opener before asking a price or question.",
-      "example": { "zh": "请问，一杯水多少钱？", "pinyin": "Qǐngwèn, yì bēi shuǐ duōshao qián?", "en": "Excuse me, how much is a glass of water?" }
+      "example": {
+        "zh": "请问，一杯水多少钱？",
+        "pinyin": "Qǐngwèn, yì bēi shuǐ duōshao qián?",
+        "en": "Excuse me, how much is a glass of water?"
+      }
     },
     {
       "hanzi": "今天",
@@ -229,7 +318,11 @@
       "pos": "n.",
       "meaning": "today",
       "hint": "Two 1st tones. Goes before or right after the subject.",
-      "example": { "zh": "今天我想喝茶。", "pinyin": "Jīntiān wǒ xiǎng hē chá.", "en": "Today I feel like drinking tea." }
+      "example": {
+        "zh": "今天我想喝茶。",
+        "pinyin": "Jīntiān wǒ xiǎng hē chá.",
+        "en": "Today I feel like drinking tea."
+      }
     },
     {
       "hanzi": "明天",
@@ -237,16 +330,26 @@
       "pos": "n.",
       "meaning": "tomorrow",
       "hint": "2nd tone + 1st tone.",
-      "example": { "zh": "我们明天吃米饭。", "pinyin": "Wǒmen míngtiān chī mǐfàn.", "en": "Tomorrow we'll eat rice." }
+      "example": {
+        "zh": "我们明天吃米饭。",
+        "pinyin": "Wǒmen míngtiān chī mǐfàn.",
+        "en": "Tomorrow we'll eat rice."
+      }
     },
     {
       "hanzi": "杯子",
       "pinyin": "bēizi",
-      "acceptedPinyin": ["bēizǐ"],
+      "acceptedPinyin": [
+        "bēizǐ"
+      ],
       "pos": "n.",
       "meaning": "cup, glass",
       "hint": "1st tone bēi + neutral zi. Compare with measure word 杯 (a cup of).",
-      "example": { "zh": "这是一个好杯子。", "pinyin": "Zhè shì yí gè hǎo bēizi.", "en": "This is a nice cup." }
+      "example": {
+        "zh": "这是一个好杯子。",
+        "pinyin": "Zhè shì yí gè hǎo bēizi.",
+        "en": "This is a nice cup."
+      }
     },
     {
       "hanzi": "请",
@@ -254,7 +357,11 @@
       "pos": "v.",
       "meaning": "please; to invite, to treat",
       "hint": "3rd tone: qǐng. Put before a verb to make a polite invitation.",
-      "example": { "zh": "请喝茶！", "pinyin": "Qǐng hē chá!", "en": "Please have some tea!" }
+      "example": {
+        "zh": "请喝茶！",
+        "pinyin": "Qǐng hē chá!",
+        "en": "Please have some tea!"
+      }
     }
   ],
   "grammar": [
@@ -264,8 +371,16 @@
       "formula": "[Number] + [Measure Word] + [Noun]",
       "summary": "Mandarin numbers cannot attach directly to nouns—insert a measure word like 个 (general) or 杯 (cup). Use 两 (liǎng) right before a measure word, and 二 (èr) in counting or multi-digit numbers.",
       "examples": [
-        { "zh": "两杯茶", "pinyin": "liǎng bēi chá", "en": "two cups of tea" },
-        { "zh": "十二块", "pinyin": "shí'èr kuài", "en": "twelve yuan" }
+        {
+          "zh": "两杯茶",
+          "pinyin": "liǎng bēi chá",
+          "en": "two cups of tea"
+        },
+        {
+          "zh": "十二块",
+          "pinyin": "shí'èr kuài",
+          "en": "twelve yuan"
+        }
       ],
       "watchOut": "Say 两杯水 (liǎng bēi shuǐ), not *二杯水 or *两水."
     },
@@ -275,8 +390,16 @@
       "formula": "Subject + 想 + [吃 / 喝] + [Item]",
       "summary": "Put 想 before 吃 (eat) or 喝 (drink) to say what you would like without sounding blunt.",
       "examples": [
-        { "zh": "我想喝一杯中国茶。", "pinyin": "Wǒ xiǎng hē yì bēi Zhōngguó chá.", "en": "I'd like a cup of Chinese tea." },
-        { "zh": "你想吃什么？", "pinyin": "Nǐ xiǎng chī shénme?", "en": "What would you like to eat?" }
+        {
+          "zh": "我想喝一杯中国茶。",
+          "pinyin": "Wǒ xiǎng hē yì bēi Zhōngguó chá.",
+          "en": "I'd like a cup of Chinese tea."
+        },
+        {
+          "zh": "你想吃什么？",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "en": "What would you like to eat?"
+        }
       ]
     },
     {
@@ -285,8 +408,16 @@
       "formula": "几 + [MW] + [Noun]  |  多少钱？",
       "summary": "Use 几 for expected small counts (usually 1–10) with a measure word right after it. Use 多少 for larger or open amounts, especially prices (多少钱？).",
       "examples": [
-        { "zh": "几个朋友？", "pinyin": "Jǐ ge péngyou?", "en": "How many friends?" },
-        { "zh": "请问，多少钱？", "pinyin": "Qǐngwèn, duōshao qián?", "en": "Excuse me, how much is it?" }
+        {
+          "zh": "几个朋友？",
+          "pinyin": "Jǐ ge péngyou?",
+          "en": "How many friends?"
+        },
+        {
+          "zh": "请问，多少钱？",
+          "pinyin": "Qǐngwèn, duōshao qián?",
+          "en": "Excuse me, how much is it?"
+        }
       ]
     }
   ],
@@ -297,25 +428,53 @@
         "id": "time",
         "label": "Day",
         "options": [
-          { "zh": "今天", "pinyin": "Jīntiān", "en": "Today" },
-          { "zh": "明天", "pinyin": "Míngtiān", "en": "Tomorrow" }
+          {
+            "zh": "今天",
+            "pinyin": "Jīntiān",
+            "en": "Today"
+          },
+          {
+            "zh": "明天",
+            "pinyin": "Míngtiān",
+            "en": "Tomorrow"
+          }
         ]
       },
       {
         "id": "verb",
         "label": "Action",
         "options": [
-          { "zh": "喝", "pinyin": "hē", "en": "drink" },
-          { "zh": "吃", "pinyin": "chī", "en": "eat" }
+          {
+            "zh": "喝",
+            "pinyin": "hē",
+            "en": "drink"
+          },
+          {
+            "zh": "吃",
+            "pinyin": "chī",
+            "en": "eat"
+          }
         ]
       },
       {
         "id": "item",
         "label": "Order",
         "options": [
-          { "zh": "一杯中国茶", "pinyin": "yì bēi Zhōngguó chá", "en": "one cup of Chinese tea" },
-          { "zh": "两杯水", "pinyin": "liǎng bēi shuǐ", "en": "two cups of water" },
-          { "zh": "米饭", "pinyin": "mǐfàn", "en": "rice" }
+          {
+            "zh": "一杯中国茶",
+            "pinyin": "yì bēi Zhōngguó chá",
+            "en": "one cup of Chinese tea"
+          },
+          {
+            "zh": "两杯水",
+            "pinyin": "liǎng bēi shuǐ",
+            "en": "two cups of water"
+          },
+          {
+            "zh": "米饭",
+            "pinyin": "mǐfàn",
+            "en": "rice"
+          }
         ]
       }
     ],
@@ -326,28 +485,82 @@
     "noteBody": "今天 and 明天 can sit right before the subject (今天我想…) or right after it (我今天想…)—never at the end."
   },
   "dialogue": [
-    { "speaker": "Host", "chinese": "您好！您想喝什么？", "pinyin": "Nín hǎo! Nín xiǎng hē shénme?", "english": "Hello! What would you like to drink?" },
-    { "speaker": "You", "chinese": "我想喝一杯中国茶，两杯水。请问多少钱？", "pinyin": "Wǒ xiǎng hē yì bēi Zhōngguó chá, liǎng bēi shuǐ. Qǐngwèn duōshao qián?", "english": "I'd like one cup of Chinese tea and two glasses of water. How much is it?", "isLearnerTurn": true },
-    { "speaker": "Host", "chinese": "十五块。", "pinyin": "Shíwǔ kuài.", "english": "Fifteen yuan." }
+    {
+      "speaker": "Host",
+      "chinese": "您好！您想喝什么？",
+      "pinyin": "Nín hǎo! Nín xiǎng hē shénme?",
+      "english": "Hello! What would you like to drink?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我想喝一杯中国茶，两杯水。请问多少钱？",
+      "pinyin": "Wǒ xiǎng hē yì bēi Zhōngguó chá, liǎng bēi shuǐ. Qǐngwèn duōshao qián?",
+      "english": "I'd like one cup of Chinese tea and two glasses of water. How much is it?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Host",
+      "chinese": "十五块。",
+      "pinyin": "Shíwǔ kuài.",
+      "english": "Fifteen yuan."
+    }
   ],
   "texts": [
     {
       "title": "Scene 1 · At the tea counter",
       "setting": "Ordering drinks for yourself and two friends at a neighborhood tea shop.",
       "lines": [
-        { "speaker": "Host", "chinese": "您好！您想喝什么？", "pinyin": "Nín hǎo! Nín xiǎng hē shénme?", "english": "Hello! What would you like to drink?" },
-        { "speaker": "You", "chinese": "我想喝一杯中国茶，两杯水。请问，多少钱？", "pinyin": "Wǒ xiǎng hē yì bēi Zhōngguó chá, liǎng bēi shuǐ. Qǐngwèn, duōshao qián?", "english": "I'd like a cup of Chinese tea and two glasses of water. Excuse me, how much is it?", "isLearnerTurn": true },
-        { "speaker": "Host", "chinese": "十五块。", "pinyin": "Shíwǔ kuài.", "english": "Fifteen yuan." },
-        { "speaker": "You", "chinese": "谢谢您！", "pinyin": "Xièxie nín!", "english": "Thank you!", "isLearnerTurn": true }
+        {
+          "speaker": "Host",
+          "chinese": "您好！您想喝什么？",
+          "pinyin": "Nín hǎo! Nín xiǎng hē shénme?",
+          "english": "Hello! What would you like to drink?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我想喝一杯中国茶，两杯水。请问，多少钱？",
+          "pinyin": "Wǒ xiǎng hē yì bēi Zhōngguó chá, liǎng bēi shuǐ. Qǐngwèn, duōshao qián?",
+          "english": "I'd like a cup of Chinese tea and two glasses of water. Excuse me, how much is it?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Host",
+          "chinese": "十五块。",
+          "pinyin": "Shíwǔ kuài.",
+          "english": "Fifteen yuan."
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢您！",
+          "pinyin": "Xièxie nín!",
+          "english": "Thank you!",
+          "isLearnerTurn": true
+        }
       ]
     },
     {
       "title": "Scene 2 · Tomorrow's lunch plan",
       "setting": "Planning tomorrow's meal with Lin An and Gao Ming.",
       "lines": [
-        { "speaker": "Lin An", "chinese": "明天你想吃什么？", "pinyin": "Míngtiān nǐ xiǎng chī shénme?", "english": "What do you want to eat tomorrow?" },
-        { "speaker": "You", "chinese": "明天我想吃米饭。几个朋友吃？", "pinyin": "Míngtiān wǒ xiǎng chī mǐfàn. Jǐ ge péngyou chī?", "english": "Tomorrow I'd like to eat rice. How many friends are eating?", "isLearnerTurn": true },
-        { "speaker": "Lin An", "chinese": "三个朋友，我、你和高明。", "pinyin": "Sān ge péngyou, wǒ, nǐ, Gāo Míng.", "english": "Three friends: me, you, and Gao Ming." }
+        {
+          "speaker": "Lin An",
+          "chinese": "明天你想吃什么？",
+          "pinyin": "Míngtiān nǐ xiǎng chī shénme?",
+          "english": "What do you want to eat tomorrow?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "明天我想吃米饭。几个朋友吃？",
+          "pinyin": "Míngtiān wǒ xiǎng chī mǐfàn. Jǐ ge péngyou chī?",
+          "english": "Tomorrow I'd like to eat rice. How many friends are eating?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "三个朋友，我、你和高明。",
+          "pinyin": "Sān ge péngyou, wǒ, nǐ, Gāo Míng.",
+          "english": "Three friends: me, you, and Gao Ming."
+        }
       ]
     }
   ],
@@ -358,7 +571,10 @@
       "meaning": "ten",
       "focus": "Horizontal stroke first, then vertical stroke",
       "strokeNote": "Cross left-to-right first, then slice straight down through the center.",
-      "paths": ["M28 96 L172 96", "M100 28 L100 172"]
+      "paths": [
+        "M28 96 L172 96",
+        "M100 28 L100 172"
+      ]
     },
     {
       "hanzi": "四",
@@ -412,13 +628,34 @@
       "prompt": "Order two cups of tea politely.",
       "english": "I would like to drink two cups of tea.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "想", "pinyin": "xiǎng" },
-        { "zh": "喝", "pinyin": "hē" },
-        { "zh": "两杯", "pinyin": "liǎng bēi" },
-        { "zh": "茶。", "pinyin": "chá." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "想",
+          "pinyin": "xiǎng"
+        },
+        {
+          "zh": "喝",
+          "pinyin": "hē"
+        },
+        {
+          "zh": "两杯",
+          "pinyin": "liǎng bēi"
+        },
+        {
+          "zh": "茶。",
+          "pinyin": "chá."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3, 4],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "Use 想 + 喝 + 两杯茶 (with 两 before measure word 杯)."
     },
     {
@@ -426,12 +663,29 @@
       "prompt": "Ask politely how much a glass of water costs.",
       "english": "Excuse me, how much is a glass of water?",
       "tokens": [
-        { "zh": "请问，", "pinyin": "qǐngwèn," },
-        { "zh": "一杯水", "pinyin": "yì bēi shuǐ" },
-        { "zh": "多少", "pinyin": "duōshao" },
-        { "zh": "钱？", "pinyin": "qián?" }
+        {
+          "zh": "请问，",
+          "pinyin": "qǐngwèn,"
+        },
+        {
+          "zh": "一杯水",
+          "pinyin": "yì bēi shuǐ"
+        },
+        {
+          "zh": "多少",
+          "pinyin": "duōshao"
+        },
+        {
+          "zh": "钱？",
+          "pinyin": "qián?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Start politely with 请问， then topic (一杯水) + 多少钱？"
     },
     {
@@ -439,14 +693,40 @@
       "prompt": "Say “Tomorrow we want to eat rice.”",
       "english": "Tomorrow we would like to eat rice.",
       "tokens": [
-        { "zh": "明天", "pinyin": "míngtiān" },
-        { "zh": "我们", "pinyin": "wǒmen" },
-        { "zh": "想吃", "pinyin": "xiǎng chī" },
-        { "zh": "米饭。", "pinyin": "mǐfàn." }
+        {
+          "zh": "明天",
+          "pinyin": "míngtiān"
+        },
+        {
+          "zh": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "zh": "想吃",
+          "pinyin": "xiǎng chī"
+        },
+        {
+          "zh": "米饭。",
+          "pinyin": "mǐfàn."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
-      "acceptedOrders": [[1, 0, 2, 3]],
-      "acceptedTexts": ["我们明天想吃米饭。"],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "acceptedOrders": [
+        [
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "acceptedTexts": [
+        "我们明天想吃米饭。"
+      ],
       "explanation": "Both 明天我们想吃米饭。 and 我们明天想吃米饭。 are natural!"
     },
     {
@@ -454,11 +734,24 @@
       "prompt": "Ask how many friends are coming.",
       "english": "How many friends?",
       "tokens": [
-        { "zh": "几", "pinyin": "jǐ" },
-        { "zh": "个", "pinyin": "gè" },
-        { "zh": "朋友？", "pinyin": "péngyou?" }
+        {
+          "zh": "几",
+          "pinyin": "jǐ"
+        },
+        {
+          "zh": "个",
+          "pinyin": "gè"
+        },
+        {
+          "zh": "朋友？",
+          "pinyin": "péngyou?"
+        }
       ],
-      "answerOrder": [0, 1, 2],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Always put measure word 个 between 几 and 朋友: 几个朋友？"
     }
   ],
@@ -472,9 +765,18 @@
       "sentenceAfter": "杯水。",
       "englishHint": "I would like two glasses of water.",
       "options": [
-        { "text": "两", "explanation": "Correct! Always use 两 right before a measure word like 杯 or 个." },
-        { "text": "二", "explanation": "Use 二 for counting or numbers like 十二, not before a measure word." },
-        { "text": "几", "explanation": "几 turns it into a question (“how many cups”), not “two cups”." }
+        {
+          "text": "两",
+          "explanation": "Correct! Always use 两 right before a measure word like 杯 or 个."
+        },
+        {
+          "text": "二",
+          "explanation": "Use 二 for counting or numbers like 十二, not before a measure word."
+        },
+        {
+          "text": "几",
+          "explanation": "几 turns it into a question (“how many cups”), not “two cups”."
+        }
       ],
       "answer": 0
     },
@@ -487,9 +789,18 @@
       "sentenceAfter": "钱？",
       "englishHint": "Excuse me, how much is it?",
       "options": [
-        { "text": "几", "explanation": "Prices always use 多少钱, not 几钱." },
-        { "text": "多少", "explanation": "Yes! 多少钱？ is the standard phrase for “How much money?”." },
-        { "text": "什么", "explanation": "什么钱 means “what kind of money”, not “how much”." }
+        {
+          "text": "几",
+          "explanation": "Prices always use 多少钱, not 几钱."
+        },
+        {
+          "text": "多少",
+          "explanation": "Yes! 多少钱？ is the standard phrase for “How much money?”."
+        },
+        {
+          "text": "什么",
+          "explanation": "什么钱 means “what kind of money”, not “how much”."
+        }
       ],
       "answer": 1
     },
@@ -501,9 +812,18 @@
       "audioText": "十四块。",
       "englishHint": "Fourteen yuan.",
       "options": [
-        { "text": "14 yuan", "explanation": "Correct! 十四 (shísì) = 10 + 4 = 14." },
-        { "text": "40 yuan", "explanation": "40 is 四十 (sìshí), starting with 四." },
-        { "text": "4 yuan", "explanation": "4 alone is 四块, without 十." }
+        {
+          "text": "14 yuan",
+          "explanation": "Correct! 十四 (shísì) = 10 + 4 = 14."
+        },
+        {
+          "text": "40 yuan",
+          "explanation": "40 is 四十 (sìshí), starting with 四."
+        },
+        {
+          "text": "4 yuan",
+          "explanation": "4 alone is 四块, without 十."
+        }
       ],
       "answer": 0
     },
@@ -515,9 +835,18 @@
       "audioText": "今天我想喝一杯茶，吃米饭。",
       "englishHint": "Today I want to drink a cup of tea and eat rice.",
       "options": [
-        { "text": "Two glasses of water", "explanation": "Listen for 一杯茶 (one cup of tea) and 米饭 (rice)." },
-        { "text": "One cup of tea and rice", "explanation": "Spot on! 一杯茶 + 吃米饭." },
-        { "text": "Four cups of tea tomorrow", "explanation": "The day is 今天 (today), and the count is 一杯 (one cup)." }
+        {
+          "text": "Two glasses of water",
+          "explanation": "Listen for 一杯茶 (one cup of tea) and 米饭 (rice)."
+        },
+        {
+          "text": "One cup of tea and rice",
+          "explanation": "Spot on! 一杯茶 + 吃米饭."
+        },
+        {
+          "text": "Four cups of tea tomorrow",
+          "explanation": "The day is 今天 (today), and the count is 一杯 (one cup)."
+        }
       ],
       "answer": 1
     },
@@ -529,9 +858,18 @@
       "speakerLine": "您想喝什么？",
       "englishHint": "What would you like to drink?",
       "options": [
-        { "text": "我想喝一杯中国茶。", "explanation": "Natural and polite! Uses 想 + 喝 + 一杯中国茶." },
-        { "text": "我想吃米饭。", "explanation": "米饭 is food (吃), not a drink (喝)." },
-        { "text": "十五块。", "explanation": "That gives a price instead of ordering a drink." }
+        {
+          "text": "我想喝一杯中国茶。",
+          "explanation": "Natural and polite! Uses 想 + 喝 + 一杯中国茶."
+        },
+        {
+          "text": "我想吃米饭。",
+          "explanation": "米饭 is food (吃), not a drink (喝)."
+        },
+        {
+          "text": "十五块。",
+          "explanation": "That gives a price instead of ordering a drink."
+        }
       ],
       "answer": 0
     },
@@ -543,9 +881,18 @@
       "speakerLine": "明天几个朋友吃米饭？",
       "englishHint": "How many friends are eating rice tomorrow?",
       "options": [
-        { "text": "三个朋友。", "explanation": "Yes! Answers 几个朋友 with 三 + 个 + 朋友." },
-        { "text": "十块。", "explanation": "块 is for money, not people." },
-        { "text": "二朋友。", "explanation": "Two errors: use 两 (not 二) and include measure word 个." }
+        {
+          "text": "三个朋友。",
+          "explanation": "Yes! Answers 几个朋友 with 三 + 个 + 朋友."
+        },
+        {
+          "text": "十块。",
+          "explanation": "块 is for money, not people."
+        },
+        {
+          "text": "二朋友。",
+          "explanation": "Two errors: use 两 (not 二) and include measure word 个."
+        }
       ],
       "answer": 0
     }
@@ -634,9 +981,18 @@
       "id": "hsk1-l3-q1",
       "prompt": "Which sentence orders two cups of tea accurately?",
       "options": [
-        { "text": "我想喝两杯茶。", "explanation": "Correct! Use 两 + measure word 杯 + 茶." },
-        { "text": "我想喝二杯茶。", "explanation": "Before a measure word like 杯, always use 两, not 二." },
-        { "text": "我想喝一茶。", "explanation": "Never drop the measure word between a number and a noun." }
+        {
+          "text": "我想喝两杯茶。",
+          "explanation": "Correct! Use 两 + measure word 杯 + 茶."
+        },
+        {
+          "text": "我想喝二杯茶。",
+          "explanation": "Before a measure word like 杯, always use 两, not 二."
+        },
+        {
+          "text": "我想喝一茶。",
+          "explanation": "Never drop the measure word between a number and a noun."
+        }
       ],
       "answer": 0
     },
@@ -644,9 +1000,18 @@
       "id": "hsk1-l3-q2",
       "prompt": "You hear “四十块。” How much is the bill?",
       "options": [
-        { "text": "14 yuan", "explanation": "14 is 十四 (shísì), starting with 十." },
-        { "text": "40 yuan", "explanation": "Yes! 四十 (sìshí) = 4 × 10 = 40." },
-        { "text": "4 yuan", "explanation": "4 yuan is 四块." }
+        {
+          "text": "14 yuan",
+          "explanation": "14 is 十四 (shísì), starting with 十."
+        },
+        {
+          "text": "40 yuan",
+          "explanation": "Yes! 四十 (sìshí) = 4 × 10 = 40."
+        },
+        {
+          "text": "4 yuan",
+          "explanation": "4 yuan is 四块."
+        }
       ],
       "answer": 1
     },
@@ -654,9 +1019,18 @@
       "id": "hsk1-l3-q3",
       "prompt": "How is 一 pronounced in 一个朋友?",
       "options": [
-        { "text": "yí (2nd tone)", "explanation": "Yes! Before 4th-tone 个 (gè), 一 rises to yí." },
-        { "text": "yì (4th tone)", "explanation": "一 falls to yì before 1st/2nd/3rd tones (like 一杯), not before 4th-tone 个." },
-        { "text": "yī (1st tone)", "explanation": "一 only stays 1st tone when counting or alone." }
+        {
+          "text": "yí (2nd tone)",
+          "explanation": "Yes! Before 4th-tone 个 (gè), 一 rises to yí."
+        },
+        {
+          "text": "yì (4th tone)",
+          "explanation": "一 falls to yì before 1st/2nd/3rd tones (like 一杯), not before 4th-tone 个."
+        },
+        {
+          "text": "yī (1st tone)",
+          "explanation": "一 only stays 1st tone when counting or alone."
+        }
       ],
       "answer": 0
     },
@@ -664,9 +1038,18 @@
       "id": "hsk1-l3-q4",
       "prompt": "Which phrase asks the price of something?",
       "options": [
-        { "text": "多少钱？", "explanation": "Spot on! 多少钱？ is the standard way to ask “How much?”." },
-        { "text": "几块？", "explanation": "几块 is only used for very small known guesses; 多少钱？ is standard." },
-        { "text": "什么钱？", "explanation": "什么钱 means “what money”, not “how much”." }
+        {
+          "text": "多少钱？",
+          "explanation": "Spot on! 多少钱？ is the standard way to ask “How much?”."
+        },
+        {
+          "text": "几块？",
+          "explanation": "几块 is only used for very small known guesses; 多少钱？ is standard."
+        },
+        {
+          "text": "什么钱？",
+          "explanation": "什么钱 means “what money”, not “how much”."
+        }
       ],
       "answer": 0
     },
@@ -674,9 +1057,18 @@
       "id": "hsk1-l3-q5",
       "prompt": "Which sentence has natural Mandarin placement for 明天 (tomorrow)?",
       "options": [
-        { "text": "我们吃米饭明天。", "explanation": "Time words never go at the very end of a Mandarin sentence." },
-        { "text": "明天我们想吃米饭。", "explanation": "Correct! Put 明天 before the subject (or right after 我们)." },
-        { "text": "我们想吃明天米饭。", "explanation": "Time words go before the verb, not between the verb and object." }
+        {
+          "text": "我们吃米饭明天。",
+          "explanation": "Time words never go at the very end of a Mandarin sentence."
+        },
+        {
+          "text": "明天我们想吃米饭。",
+          "explanation": "Correct! Put 明天 before the subject (or right after 我们)."
+        },
+        {
+          "text": "我们想吃明天米饭。",
+          "explanation": "Time words go before the verb, not between the verb and object."
+        }
       ],
       "answer": 1
     },
@@ -684,9 +1076,18 @@
       "id": "hsk1-l3-q6",
       "prompt": "Which character means “tea”?",
       "options": [
-        { "text": "水", "explanation": "水 means “water”." },
-        { "text": "茶", "explanation": "Yes! 茶 (chá) means “tea”." },
-        { "text": "四", "explanation": "四 (sì) is the number “four”." }
+        {
+          "text": "水",
+          "explanation": "水 means “water”."
+        },
+        {
+          "text": "茶",
+          "explanation": "Yes! 茶 (chá) means “tea”."
+        },
+        {
+          "text": "四",
+          "explanation": "四 (sì) is the number “four”."
+        }
       ],
       "answer": 1
     }

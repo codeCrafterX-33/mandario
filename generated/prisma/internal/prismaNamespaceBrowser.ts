@@ -68,7 +68,9 @@ export const ModelName = {
   CourseLessonProgress: 'CourseLessonProgress',
   SavedCourseWord: 'SavedCourseWord',
   CourseLesson: 'CourseLesson',
-  CourseAudio: 'CourseAudio'
+  CourseAudio: 'CourseAudio',
+  LearningGoal: 'LearningGoal',
+  ListeningAttempt: 'ListeningAttempt'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -382,6 +384,39 @@ export const CourseAudioScalarFieldEnum = {
 } as const
 
 export type CourseAudioScalarFieldEnum = (typeof CourseAudioScalarFieldEnum)[keyof typeof CourseAudioScalarFieldEnum]
+
+
+export const LearningGoalScalarFieldEnum = {
+  userId: 'userId',
+  trackId: 'trackId',
+  targetDate: 'targetDate',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type LearningGoalScalarFieldEnum = (typeof LearningGoalScalarFieldEnum)[keyof typeof LearningGoalScalarFieldEnum]
+
+
+export const ListeningAttemptScalarFieldEnum = {
+  measurementVersion: 'measurementVersion',
+  independentScore: 'independentScore',
+  listeningMeta: 'listeningMeta',
+  assistanceMeta: 'assistanceMeta',
+  speakingMeta: 'speakingMeta',
+  id: 'id',
+  userId: 'userId',
+  episodeId: 'episodeId',
+  contentVersion: 'contentVersion',
+  firstAnswers: 'firstAnswers',
+  nextQuestion: 'nextQuestion',
+  correctCount: 'correctCount',
+  questionCount: 'questionCount',
+  completedAt: 'completedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ListeningAttemptScalarFieldEnum = (typeof ListeningAttemptScalarFieldEnum)[keyof typeof ListeningAttemptScalarFieldEnum]
 
 
 export const SortOrder = {

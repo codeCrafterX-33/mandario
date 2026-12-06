@@ -1,0 +1,106 @@
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { auth } from '@clerk/nextjs/server';
+import { listeningEpisodes } from '@/lib/listening-curriculum';
+import { listeningContentVersion } from '@/lib/listening-progress';
+import { isDatabaseConfigured, isClerkConfigured } from '@/lib/env-flags';
+import { prismadb } from '@/lib/prismadb';
+import hsk1AudioManifest from '@/content/course/hsk-1/audio-manifest.json';
+import hsk2AudioManifest from '@/content/course/hsk-2/audio-manifest.json';
+import { allCourseLessons, findChineseLesson } from '@/lib/chinese-course';
+import type { ListeningMeta, AssistanceMeta, SpeakingMeta } from '@/lib/listening-measurement';
+import { ListeningPractice } from './practice';
+import { EpisodeNav } from './episode-nav';
+import { LaoshiToastViewport } from '@/components/mascot/LaoshiToast';
+import './listening.css';
+
+export const metadata = { title: 'HSK Listening Lab · Mandario' };
+
+export default async function ListeningPage({ searchParams }: {
+  searchParams: Promise<{ episode?: string; track?: string }>;
+}) {
+  const query = await searchParams;
+  const availableTracks = (['hsk-1', 'hsk-2'] as const).filter(track =>
+    listeningEpisodes.some(episode => episode.trackId === track),
+  );
+  const trackId = query.track === 'hsk-2' && availableTracks.includes('hsk-2') ? 'hsk-2' : 'hsk-1';
+  const episodes = listeningEpisodes.filter(episode => episode.trackId === trackId);
+  const episode = episodes[Number(query.episode ?? 1) - 1] ?? episodes[0];
+  if (!episode) notFound();
+  const levelLabel = 'HSK ' + trackId.slice(-1);
+  const manifest: Record<string, string> = trackId === 'hsk-2' ? hsk2AudioManifest : hsk1AudioManifest;
+  const contentVersion = listeningContentVersion(episode);
+  const { userId } = isClerkConfigured() ? await auth() : { userId: null };
+  const canSave = Boolean(userId && isDatabaseConfigured());
+  const initialAttempt = canSave ? await prismadb.listeningAttempt.findFirst({
+    where: { userId: userId!, episodeId: episode.id, contentVersion },
+    orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
+    select: { id: true, firstAnswers: true, nextQuestion: true, measurementVersion: true, independentScore: true, listeningMeta: true, assistanceMeta: true, speakingMeta: true },
+  }) : null;
+  const prior = canSave ? await prismadb.listeningAttempt.findFirst({ where: { userId: userId!, episodeId: episode.id }, select: { id: true } }) : null;
+  const completedAttempts = canSave ? await prismadb.listeningAttempt.findMany({
+    where: { userId: userId!, episodeId: { in: episodes.map(item => item.id) }, completedAt: { not: null } },
+    select: { episodeId: true },
+    distinct: ['episodeId'],
+  }) : [];
+  const completedIds = completedAttempts.map(item => item.episodeId);
+  const episodeNavItems = episodes.map((item, i) => ({
+    id: item.id,
+    audioKey: item.audioKey,
+    href: `/learn/hsk/listening?track=${trackId}&episode=${i + 1}`,
+    metaLabel: `Episode ${i + 1} · ${item.prerequisite ? `Lesson ${findChineseLesson(item.prerequisite)?.number}` : 'Everyday conversation'}`,
+    title: item.title,
+    isCurrent: episode === item,
+  }));
+  const lesson = episode.prerequisite ? findChineseLesson(episode.prerequisite) : undefined;
+  const vocabularyLesson = episode.vocabularyThrough ? findChineseLesson(episode.vocabularyThrough) : lesson;
+  const level = Number(trackId.slice(-1));
+  const cumulative = allCourseLessons.filter(item => {
+    if (!item.trackId?.startsWith('hsk-')) return false;
+    const itemLevel = Number(item.trackId.slice(-1));
+    return itemLevel < level || (itemLevel === level && item.number <= (vocabularyLesson?.number ?? 0));
+  });
+  const text = episode.lines.map(line => line[1]).join('');
+  const words = Array.from(new Map(cumulative.flatMap(item => item.words).filter(word => text.includes(word.hanzi)).map(word => [word.hanzi, word])).values());
+  const resume = initialAttempt ? { ...initialAttempt, listeningMeta: initialAttempt.listeningMeta as ListeningMeta | null, assistanceMeta: initialAttempt.assistanceMeta as AssistanceMeta | null, speakingMeta: initialAttempt.speakingMeta as SpeakingMeta | null } : null;
+  return (
+    <main className="listening-lab">
+      <div className="listening-shell">
+        <Link className="listening-back" href="/learn?track=hsk">← Mandario HSK</Link>
+        <nav aria-label="Listening levels" className="listening-track-nav">
+          {availableTracks.map(track => (
+            <Link
+              key={track}
+              href={'/learn/hsk/listening?track=' + track}
+              aria-current={trackId === track ? 'page' : undefined}
+              className="listening-track-tab"
+            >
+              HSK {track.slice(-1)}
+            </Link>
+          ))}
+        </nav>
+        <header className="listening-scene">
+          <div className="listening-scene-meta">
+            <p className="listening-level">{levelLabel} · Listening Lab</p>
+            {completedIds.includes(episode.id) && (
+              <span className="listening-scene-sticker"><span aria-hidden="true">✓</span> Completed</span>
+            )}
+          </div>
+          <h1>{episode.title}</h1>
+          <p>{lesson ? `Lesson ${lesson.number} · ${lesson.title}` : 'Everyday conversations'}</p>
+        </header>
+        <div className="listening-layout">
+          <EpisodeNav items={episodeNavItems} initialCompletedIds={completedIds} />
+          <div className="listening-workspace">
+            <ListeningPractice key={episode.audioKey} episode={episode}
+              initialAttempt={resume} canSave={canSave} contentVersion={contentVersion} words={words} previouslyPractised={Boolean(prior)}
+              audioUrl={manifest[episode.audioKey]}
+              lineAudioUrls={episode.lineAudioKeys.map(key => manifest[key])} />
+            {episode.prerequisite && <Link className="listening-related" href={'/learn/' + episode.prerequisite}>Practise the lesson vocabulary →</Link>}
+          </div>
+        </div>
+      </div>
+      <LaoshiToastViewport />
+    </main>
+  );
+}

@@ -89,7 +89,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track }: { hsk1Trac
       [
         "600 cumulative HSK 3 words & intermediate grammar",
         "把 / 被 sentences and directional complements",
-        "Eight lessons ready, with listening, writing, and guided conversations",
+        "All 12 lessons ready, with listening, writing, and unit checkpoints",
       ],
     ),
     makeVolumeBook(
@@ -222,6 +222,9 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track }: { hsk1Trac
       />
 
       <div className="lib-dark-footer">
+        <Link href="/learn/hsk/listening" className="lib-tip lib-tip-dark">
+          <div><strong>HSK Listening Lab →</strong><p>Choose your level and practise understanding everyday conversations, with guided replays and transcript review.</p></div>
+        </Link>
         <aside className="lib-tip lib-tip-dark">
           <LaoshiMascot mood="tip" size="xs" />
           <div>

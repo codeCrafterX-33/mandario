@@ -452,20 +452,50 @@ const STANDALONE_PARTICLE_OVERRIDES: Record<string, { pinyin: string; tone: Mand
   吧: { pinyin: "ba", tone: 5 },
 };
 
+const ERHUA_PRECEDERS = new Set([
+  "点", "哪", "这", "那", "会", "玩", "块", "事", "花", "画",
+  "边", "空", "馆", "味", "劲", "头", "伴", "天", "半", "弯", "阵",
+]);
+const ER_COMPOUND_FOLLOWERS = new Set(["子", "童", "女", "科", "化", "歌", "媳"]);
+
+function isErhuaSuffix(entries: { origin: string; isZh: boolean }[], idx: number): boolean {
+  const entry = entries[idx];
+  if (!entry?.isZh || entry.origin !== "儿") return false;
+  const prev = entries[idx - 1];
+  const next = entries[idx + 1];
+  if (!prev?.isZh || !ERHUA_PRECEDERS.has(prev.origin)) return false;
+  if (next?.isZh && ER_COMPOUND_FOLLOWERS.has(next.origin)) return false;
+  return true;
+}
+
 export function annotateChineseWithPinyin(text: string, authoredPinyin?: string): RubySegment[] {
   const entries = pinyinPro(text, { type: "all" });
-  const syllables = authoredPinyin
+  const zhCount = entries.filter(entry => entry.isZh).length;
+  let syllables = authoredPinyin
     ? splitPinyinTokens(authoredPinyin)
         .filter(token => token.tone !== null)
         .flatMap(token => splitConcatenatedPinyinToken(token.text))
     : [];
-  const aligned = syllables.length > 0 && syllables.length === entries.filter(entry => entry.isZh).length;
+  if (syllables.length > 0 && syllables.length < zhCount) {
+    const expanded = syllables.flatMap(syl =>
+      /^[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+r$/i.test(syl) && !/^[eēéěè]r$/i.test(syl)
+        ? [syl.slice(0, -1), "r"]
+        : [syl],
+    );
+    if (expanded.length === zhCount) {
+      syllables = expanded;
+    }
+  }
+  const aligned = syllables.length > 0 && syllables.length === zhCount;
   let syllableIndex = 0;
   return entries.map((entry, idx) => {
     if (entry.isZh && entry.pinyin) {
       if (aligned) {
         const pinyin = syllables[syllableIndex++];
         return { char: entry.origin, pinyin, tone: detectPinyinTone(pinyin) };
+      }
+      if (isErhuaSuffix(entries, idx)) {
+        return { char: entry.origin, pinyin: "r", tone: 5 };
       }
       const isIsolated = !entries[idx - 1]?.isZh && !entries[idx + 1]?.isZh;
       const override = isIsolated ? STANDALONE_PARTICLE_OVERRIDES[entry.origin] : undefined;

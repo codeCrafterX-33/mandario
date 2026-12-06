@@ -509,7 +509,9 @@
         "meaning": "a quarter past three",
         "hint": "Keep 一刻 together as fifteen minutes."
       }
-    ]
+    ],
+    "tipAudioPinyin": "Shànglai. Shàngqu. Xiàlai. Xiàqu.",
+    "tipAudioEnglish": "Come up. Go up. Come down. Go down."
   },
   "pattern": {
     "formula": "先 + action + 然后 + action",

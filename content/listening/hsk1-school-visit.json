@@ -1,0 +1,120 @@
+{
+  "title": "Where shall we go?",
+  "trackId": "hsk-1",
+  "prerequisite": "hsk1-around-the-neighborhood",
+  "audioKey": "dialogue:hsk1-school-visit",
+  "targetSeconds": 35,
+  "lines": [
+    [
+      "Lin",
+      "你好，请问，学校在哪儿？",
+      "Nǐ hǎo, qǐngwèn, xuéxiào zài nǎr?",
+      "Hello, excuse me, where is the school?"
+    ],
+    [
+      "Chen",
+      "学校在那儿，商店前面。",
+      "Xuéxiào zài nàr, shāngdiàn qiánmian.",
+      "The school is over there, in front of the shop."
+    ],
+    [
+      "Lin",
+      "商店前面？我朋友是那儿的老师。",
+      "Shāngdiàn qiánmian? Wǒ péngyou shì nàr de lǎoshī.",
+      "In front of the shop? My friend is a teacher there."
+    ],
+    [
+      "Chen",
+      "你们今天在学校见面吗？",
+      "Nǐmen jīntiān zài xuéxiào jiànmiàn ma?",
+      "Are you meeting at the school today?"
+    ],
+    [
+      "Lin",
+      "不是，我们在饭馆见面。饭馆也在这儿吗？",
+      "Bú shì, wǒmen zài fànguǎn jiànmiàn. Fànguǎn yě zài zhèr ma?",
+      "No, we are meeting at a restaurant. Is the restaurant here too?"
+    ],
+    [
+      "Chen",
+      "在，饭馆在学校前面。",
+      "Zài, fànguǎn zài xuéxiào qiánmian.",
+      "Yes. The restaurant is in front of the school."
+    ],
+    [
+      "Lin",
+      "好。现在十一点，我们十二点见面。",
+      "Hǎo. Xiànzài shíyī diǎn, wǒmen shí’èr diǎn jiànmiàn.",
+      "Okay. It is eleven now. We are meeting at twelve."
+    ],
+    [
+      "Chen",
+      "你现在去饭馆吗？",
+      "Nǐ xiànzài qù fànguǎn ma?",
+      "Are you going to the restaurant now?"
+    ],
+    [
+      "Lin",
+      "我现在去学校，十二点去饭馆。谢谢你！",
+      "Wǒ xiànzài qù xuéxiào, shí’èr diǎn qù fànguǎn. Xièxie nǐ!",
+      "I am going to the school now and to the restaurant at twelve. Thank you!"
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Where will Lin meet the friend?",
+      "options": [
+        "At a shop",
+        "At the school",
+        "At a restaurant"
+      ],
+      "answer": 2,
+      "cue": "The first question asks about the school. Listen for the later meeting place.",
+      "line": 4
+    },
+    {
+      "prompt": "Where is the restaurant?",
+      "options": [
+        "In front of the school",
+        "Inside the school",
+        "In front of the shop"
+      ],
+      "answer": 0,
+      "cue": "Listen to the place just before 前面 (in front).",
+      "line": 5
+    },
+    {
+      "prompt": "When are they meeting?",
+      "options": [
+        "At eleven",
+        "At twelve",
+        "At two"
+      ],
+      "answer": 1,
+      "cue": "Lin names the current time first, then the meeting time.",
+      "line": 6
+    }
+  ],
+  "starts": [
+    0,
+    3.63,
+    6.6,
+    11.55,
+    14.34,
+    19.53,
+    22.56,
+    27.66,
+    30.16
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-school-visit-line-01",
+    "dialogue:hsk1-school-visit-line-02",
+    "dialogue:hsk1-school-visit-line-03",
+    "dialogue:hsk1-school-visit-line-04",
+    "dialogue:hsk1-school-visit-line-05",
+    "dialogue:hsk1-school-visit-line-06",
+    "dialogue:hsk1-school-visit-line-07",
+    "dialogue:hsk1-school-visit-line-08",
+    "dialogue:hsk1-school-visit-line-09"
+  ]
+}

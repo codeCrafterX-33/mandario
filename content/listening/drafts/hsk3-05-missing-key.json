@@ -1,0 +1,94 @@
+{
+  "title": "The key in the box",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-solve-a-small-problem",
+  "audioKey": "dialogue:hsk3-05-missing-key",
+  "targetSeconds": 55,
+  "lines": [
+    [
+      "Lin",
+      "你怎么还没出发？我们没有多少时间了。",
+      "Nǐ zěnme hái méi chūfā? Wǒmen méiyǒu duōshao shíjiān le.",
+      "Why haven't you left yet? We're going to be late."
+    ],
+    [
+      "Chen",
+      "我找不到钥匙了。刚才还在桌子上。",
+      "Wǒ zhǎo bu dào yàoshi le. Gāngcái hái zài zhuōzi shàng.",
+      "I can't find my key. It was on the table just now."
+    ],
+    [
+      "Lin",
+      "别着急。你检查过包了吗？",
+      "Bié zháojí. Nǐ jiǎnchá guo bāo le ma?",
+      "Don't panic. Have you checked your bag?"
+    ],
+    [
+      "Chen",
+      "检查过了，包里没有。这里太暗，我看不清楚。",
+      "Jiǎnchá guo le, bāo lǐ méiyǒu. Zhèlǐ tài àn, wǒ kàn bu qīngchu.",
+      "Yes, it isn't in the bag. It's too dark here; I can't see clearly."
+    ],
+    [
+      "Lin",
+      "桌子上那个小盒子呢？你以前常常放在那里。",
+      "Zhuōzi shàng nà ge xiǎo hézi ne? Nǐ yǐqián chángcháng fàng zài nàlǐ.",
+      "What about the little box on the table? You often used to put it there."
+    ],
+    [
+      "Chen",
+      "我想起来了！昨天我放进去了，可是盒子打不开。",
+      "Wǒ xiǎng qǐlái le! Zuótiān wǒ fàng jìnqu le, kěshì hézi dǎ bu kāi.",
+      "I remember now! I put it inside yesterday, but I can't open the box."
+    ],
+    [
+      "Lin",
+      "你从下面打开，不要太着急。",
+      "Nǐ cóng xiàmiàn dǎkāi, bú yào tài zháojí.",
+      "Try opening it from underneath. Don't rush."
+    ],
+    [
+      "Chen",
+      "打开了，终于找到了！我现在就出发。",
+      "Dǎkāi le, zhōngyú zhǎodào le! Wǒ xiànzài jiù chūfā.",
+      "It's open. I finally found it! I'll leave right now."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Why has Chen not left?",
+      "options": [
+        "The key is missing.",
+        "The bag is broken.",
+        "There is no bus."
+      ],
+      "answer": 0,
+      "cue": "Chen explains the delay in the first reply.",
+      "line": 1
+    },
+    {
+      "prompt": "Where is the key found?",
+      "options": [
+        "In the bag",
+        "Under the table",
+        "In a little box"
+      ],
+      "answer": 2,
+      "cue": "Follow Lin’s suggestion and Chen’s recollection.",
+      "line": 5
+    },
+    {
+      "prompt": "What solves the final problem?",
+      "options": [
+        "Checking another room",
+        "Opening the box from underneath",
+        "Waiting until tomorrow"
+      ],
+      "answer": 1,
+      "cue": "Listen to the action Lin suggests before Chen succeeds.",
+      "line": 6
+    }
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

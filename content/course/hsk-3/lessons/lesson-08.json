@@ -661,7 +661,9 @@
         "meaning": "extremely quiet",
         "hint": "Keep 了 light after 极."
       }
-    ]
+    ],
+    "tipAudioPinyin": "Nǐ xiǎng hē shénme? Xiǎng hē shénme jiù hē shénme.",
+    "tipAudioEnglish": "What do you want to drink? Drink whatever you feel like."
   },
   "pattern": {
     "formula": "想 + choice + 就 + repeated choice",

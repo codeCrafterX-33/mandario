@@ -1,16 +1,22 @@
 /**
  * Generate studio neural Mandarin MP3s for Mandario course tracks (`hsk-1`, `elementary-1`).
  *
- * Dual-provider workflow:
- * 1. Official Azure AI Speech REST API (`azure`, commercially licensed DragonHD):
+ * Multi-provider workflow:
+ * 1. Gemini 3.8 TTS via Google AI Studio / Gemini API (`gemini`, Free or Paid tier):
+ *    - female: `Fola` (override with `GEMINI_TTS_FEMALE_VOICE`)
+ *    - male:   `Puck` (override with `GEMINI_TTS_MALE_VOICE`)
+ *    - model:  `gemini-3.8-flash-tts` (override with `GEMINI_TTS_MODEL`)
+ *    Set `GEMINI_API_KEY`.
+ * 2. Official Azure AI Speech REST API (`azure`, commercially licensed DragonHD):
  *    - female: `zh-CN-Xiaochen:DragonHDLatestNeural`
  *    - male:   `zh-CN-Yunfan:DragonHDLatestNeural`
  *    Set `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION` (e.g. `southeastasia`).
- * 2. Local `edge-tts` fallback (`edge`):
+ * 3. Local `edge-tts` fallback (`edge`):
  *    - female: `zh-CN-XiaoxiaoNeural`
  *    - male:   `zh-CN-YunxiNeural`
  *
  * Usage:
+ *   node --env-file=.env.local scripts/generate-hsk-course-audio.mjs --track=hsk-3 --provider=gemini
  *   node --env-file=.env.local scripts/generate-hsk-course-audio.mjs --provider=azure
  *   node --env-file=.env.local scripts/generate-hsk-course-audio.mjs --track=elementary-1 --provider=azure --force
  */
@@ -27,6 +33,7 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 
 const TRACK_CONFIGS = {
   "hsk-3": {
+    isolatedPronunciations: { "过": "guo 4", "还": "huan 2", "为": "wei 4", "种": "zhong 3", "发": "fa 1", "差": "cha 4" },
     lessonsDir: path.join(ROOT, "content", "course", "hsk-3", "lessons"),
     manifestPath: path.join(ROOT, "content", "course", "hsk-3", "audio-manifest.json"),
     outDir: path.join(ROOT, "public", "audio", "hsk-3"),
@@ -62,6 +69,14 @@ const AZURE_VOICES = {
   female: "zh-CN-Xiaochen:DragonHDLatestNeural",
   male: "zh-CN-Yunfan:DragonHDLatestNeural",
 };
+const GEMINI_VOICES = {
+  female: process.env.GEMINI_TTS_FEMALE_VOICE || "Fola",
+  male: process.env.GEMINI_TTS_MALE_VOICE || "Puck",
+};
+const GEMINI_TTS_MODEL = process.env.GEMINI_TTS_MODEL || "gemini-3.8-flash-tts";
+const GEMINI_TTS_STYLE =
+  process.env.GEMINI_TTS_STYLE ||
+  "Speak clearly in standard Mandarin Chinese at a calm, learner-friendly teaching pace.";
 const EDGE_VOICES = {
   female: "zh-CN-XiaoxiaoNeural",
   male: "zh-CN-YunxiNeural",
@@ -208,8 +223,12 @@ function formatSsmlText(text) {
 
 const ISOLATED_PRONUNCIATIONS = { "你": "ni 3", "我": "wo 3", "得": "de 5", "过": "guo 5", "长": "chang 2", "着": "zhe 5", "只": "zhi 3", "地": "de 5", "教": "jiao 1", "啊": "a 5" };
 
-export function buildAzureSsml(voice, text) {
-  const pronunciation = ISOLATED_PRONUNCIATIONS[text];
+function getIsolatedPronunciation(text, trackId) {
+  return TRACK_CONFIGS[trackId]?.isolatedPronunciations?.[text] ?? ISOLATED_PRONUNCIATIONS[text];
+}
+
+export function buildAzureSsml(voice, text, trackId = "hsk-1") {
+  const pronunciation = getIsolatedPronunciation(text, trackId);
   const inner = pronunciation
     ? `<break time="120ms"/><phoneme alphabet="sapi" ph="${pronunciation}">${escapeXml(text)}</phoneme><break time="180ms"/>`
     : formatSsmlText(text);
@@ -236,8 +255,8 @@ async function withRetries(fn, label, maxAttempts = 5) {
   throw new Error(`${label} failed after ${maxAttempts} attempts: ${lastErr?.message ?? lastErr}`);
 }
 
-async function synthesizeWithAzure({ voice, text, outPath, key, region, naturalMastering = false }) {
-  const ssml = buildAzureSsml(voice, text);
+async function synthesizeWithAzure({ voice, text, outPath, key, region, trackId, naturalMastering = false }) {
+  const ssml = buildAzureSsml(voice, text, trackId);
   const url = `https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`;
 
   const buf = await withRetries(async () => {
@@ -262,7 +281,94 @@ async function synthesizeWithAzure({ voice, text, outPath, key, region, naturalM
   const wavPath = `${outPath}.wav`;
   fs.writeFileSync(wavPath, buf);
   try {
-    await encodeCleanMp3(wavPath, outPath, naturalMastering, Boolean(ISOLATED_PRONUNCIATIONS[text]));
+    await encodeCleanMp3(wavPath, outPath, naturalMastering, Boolean(getIsolatedPronunciation(text, trackId)));
+  } finally {
+    if (fs.existsSync(wavPath)) fs.unlinkSync(wavPath);
+  }
+}
+
+export function buildGeminiTtsRequest({
+  voice = GEMINI_VOICES.female,
+  turns,
+  text,
+  model = GEMINI_TTS_MODEL,
+  style = GEMINI_TTS_STYLE,
+}) {
+  return {
+    model,
+    input: [
+      {
+        type: "user_input",
+        content: turns ? turns.map(([speaker, line]) => ({
+          type: "text", text: line, annotations: [{ type: "speech_metadata", speaker, style }],
+        })) : [
+          {
+            type: "text",
+            text,
+            annotations: [
+              {
+                type: "speech_metadata",
+                style,
+              },
+            ],
+          },
+        ],
+      },
+    ],
+    response_format: { type: "audio" },
+    generation_config: {
+      speech_config: turns ? voice : [{ voice }],
+    },
+    store: false,
+  };
+}
+
+export function extractGeminiAudioBase64(interaction) {
+  const steps = Array.isArray(interaction?.steps) ? interaction.steps : [];
+  let audioData = null;
+  for (const step of steps) {
+    if (step?.type !== "model_output" || !Array.isArray(step.content)) continue;
+    for (const part of step.content) {
+      if (part?.type === "audio" && typeof part.data === "string" && part.data.length > 0) {
+        audioData = part.data;
+      }
+    }
+  }
+  return audioData;
+}
+
+async function synthesizeWithGemini({ voice, text, outPath, apiKey, model = GEMINI_TTS_MODEL }) {
+  const payload = buildGeminiTtsRequest({ voice, text, model });
+  const url = "https://generativelanguage.googleapis.com/v1beta/interactions";
+
+  const audioBase64 = await withRetries(async () => {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: {
+        "x-goog-api-key": apiKey,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(60_000),
+    });
+    if (!res.ok) {
+      const detail = await res.text().catch(() => "");
+      throw new Error(`HTTP ${res.status}: ${detail.slice(0, 200)}`);
+    }
+    const json = await res.json();
+    const b64 = extractGeminiAudioBase64(json);
+    if (!b64) {
+      throw new Error(`Gemini TTS response contained no audio payload for "${text}"`);
+    }
+    return b64;
+  }, `gemini(${text})`);
+
+  const wavPath = `${outPath}.wav`;
+  fs.writeFileSync(wavPath, Buffer.from(audioBase64, "base64"));
+  try {
+    // Gemini 3.8 TTS already follows the learner-friendly teaching pace style
+    // instruction, so keep natural tempo while matching 48 kHz mono 192k MP3 loudness.
+    await encodeCleanMp3(wavPath, outPath, true, true);
   } finally {
     if (fs.existsSync(wavPath)) fs.unlinkSync(wavPath);
   }
@@ -332,13 +438,18 @@ async function main() {
   const azureKey = process.env.AZURE_SPEECH_KEY?.trim() ?? "";
   const azureRegion = process.env.AZURE_SPEECH_REGION?.trim() ?? "";
   const hasAzure = Boolean(azureKey && azureRegion);
+  const geminiKey = process.env.GEMINI_API_KEY?.trim() ?? "";
+  const hasGemini = Boolean(geminiKey);
 
-  const provider = providerOverride ?? (hasAzure ? "azure" : "edge");
-  if (provider !== "azure" && provider !== "edge") {
-    throw new Error(`Unsupported provider "${provider}". Use --provider=azure or --provider=edge.`);
+  const provider = providerOverride ?? (hasAzure ? "azure" : hasGemini ? "gemini" : "edge");
+  if (provider !== "azure" && provider !== "gemini" && provider !== "edge") {
+    throw new Error(`Unsupported provider "${provider}". Use --provider=gemini, --provider=azure, or --provider=edge.`);
   }
   if (provider === "azure" && !hasAzure) {
     throw new Error("Azure provider requested, but AZURE_SPEECH_KEY and AZURE_SPEECH_REGION are not set.");
+  }
+  if (provider === "gemini" && !hasGemini) {
+    throw new Error("Gemini provider requested, but GEMINI_API_KEY is not set.");
   }
 
   const edgeBin = process.env.EDGE_TTS_BIN || "edge-tts";
@@ -354,8 +465,19 @@ async function main() {
   // Learner-paced HD clips use a new namespace: old CDN URLs remain valid for rollback,
   // and resumable publishing cannot accidentally reuse the previous recordings.
   const naturalMastering = provider === "azure";
-  const generationVersion = naturalMastering ? "dragonhd-learner-v4" : "dragonhd-v2";
-  const filePrefix = naturalMastering ? `${trackId === "elementary-1" ? "course" : trackId.replace("-", "")}-hd4-` : cfg.filePrefix;
+  const trackSlug = trackId === "elementary-1" ? "course" : trackId.replace("-", "");
+  const generationVersion =
+    provider === "gemini"
+      ? `gemini-tts-v1:${GEMINI_TTS_MODEL}`
+      : naturalMastering
+        ? "dragonhd-learner-v4"
+        : "dragonhd-v2";
+  const filePrefix =
+    provider === "gemini"
+      ? `${trackSlug}-gem1-`
+      : naturalMastering
+        ? `${trackSlug}-hd4-`
+        : cfg.filePrefix;
 
   const allClips = collectTrackClips(trackId);
   for (const text of texts) {
@@ -368,7 +490,7 @@ async function main() {
   let reused = 0;
 
   for (const clip of clips) {
-    const isolatedPronunciation = naturalMastering && Boolean(ISOLATED_PRONUNCIATIONS[clip.text]);
+    const isolatedPronunciation = naturalMastering && Boolean(getIsolatedPronunciation(clip.text, trackId));
     const clipVersion = isolatedPronunciation ? "dragonhd-phoneme-v5" : generationVersion;
     const prefix = isolatedPronunciation ? `${trackId === "elementary-1" ? "course" : trackId.replace("-", "")}-hd5-` : filePrefix;
     const filename = clipFilename(clip.role, clip.text, prefix);
@@ -378,7 +500,7 @@ async function main() {
     manifest[key] = publicUrl;
 
     const hasFile = fs.existsSync(outPath) && fs.statSync(outPath).size > 200;
-    const isUpgraded = provider === "azure" ? checkpoint[filename] === clipVersion : true;
+    const isUpgraded = provider === "azure" || provider === "gemini" ? checkpoint[filename] === clipVersion : true;
 
     if (hasFile && (!force || isUpgraded)) {
       reused++;
@@ -394,12 +516,20 @@ async function main() {
     while (cursor < toGenerate.length) {
       const idx = cursor++;
       const item = toGenerate[idx];
-      const voiceMap = provider === "azure" ? AZURE_VOICES : EDGE_VOICES;
+      const voiceMap = provider === "gemini" ? GEMINI_VOICES : provider === "azure" ? AZURE_VOICES : EDGE_VOICES;
       const voice = voiceMap[item.role] ?? voiceMap.female;
       const previousHdFilename = clipFilename(item.role, item.text, trackId === "hsk-1" ? "hsk1-hd3-" : cfg.filePrefix);
       const previousHdPath = path.join(cfg.outDir, previousHdFilename);
       const hasPreviousHd = trackId === "hsk-1" || checkpoint[previousHdFilename] === "dragonhd-v2";
-      if (naturalMastering && !item.isolatedPronunciation && hasPreviousHd && fs.existsSync(previousHdPath)) {
+      if (provider === "gemini") {
+        await synthesizeWithGemini({
+          voice,
+          text: item.text,
+          outPath: item.outPath,
+          apiKey: geminiKey,
+          model: GEMINI_TTS_MODEL,
+        });
+      } else if (naturalMastering && !item.isolatedPronunciation && hasPreviousHd && fs.existsSync(previousHdPath)) {
         // Reuse the original HD voice recording; atempo slows speech without
         // lowering pitch, preserving Mandarin tone contours and avoiding a new
         // synthesis request solely to change teaching pace.
@@ -411,6 +541,7 @@ async function main() {
           outPath: item.outPath,
           key: azureKey,
           region: azureRegion,
+          trackId,
           naturalMastering,
         });
       } else {
@@ -424,11 +555,11 @@ async function main() {
       if (!fs.existsSync(item.outPath) || fs.statSync(item.outPath).size <= 200) {
         throw new Error(`Generated empty audio for ${item.key}`);
       }
-      if (provider === "azure") {
+      if (provider === "azure" || provider === "gemini") {
         checkpoint[item.filename] = item.clipVersion;
       }
       generated++;
-      if (generated % 50 === 0 && provider === "azure") {
+      if (generated % 50 === 0 && (provider === "azure" || provider === "gemini")) {
         fs.writeFileSync(cfg.checkpointPath, JSON.stringify(checkpoint), "utf8");
       }
       if (generated % 100 === 0 || generated === toGenerate.length) {
@@ -441,7 +572,7 @@ async function main() {
     Array.from({ length: Math.min(CONCURRENCY, Math.max(1, toGenerate.length)) }, () => worker()),
   );
 
-  if (provider === "azure") {
+  if (provider === "azure" || provider === "gemini") {
     fs.writeFileSync(cfg.checkpointPath, JSON.stringify(checkpoint), "utf8");
   }
 

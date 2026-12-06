@@ -107,3 +107,13 @@ export type CourseLesson = Prisma.CourseLessonModel
  * 
  */
 export type CourseAudio = Prisma.CourseAudioModel
+/**
+ * Model LearningGoal
+ * 
+ */
+export type LearningGoal = Prisma.LearningGoalModel
+/**
+ * Model ListeningAttempt
+ * 
+ */
+export type ListeningAttempt = Prisma.ListeningAttemptModel

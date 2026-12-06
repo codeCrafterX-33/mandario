@@ -1,0 +1,112 @@
+{
+  "title": "A visit to Lin’s home",
+  "prerequisite": "hsk2-people-in-our-lives",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-03-introductions",
+  "targetSeconds": 40,
+  "lines": [
+    [
+      "Lin",
+      "你到我家了吗？今天家里人很多，有我姐姐和她的丈夫，还有两个孩子。",
+      "Nǐ dào wǒ jiā le ma? Jīntiān jiā lǐ rén hěn duō, yǒu wǒ jiějie hé tā de zhàngfu, hái yǒu liǎng ge háizi.",
+      "Have you arrived at my home? There are lots of people here today: my older sister and her husband, and two children."
+    ],
+    [
+      "Chen",
+      "到了。我看见一个男人在门前，他是你哥哥吗？",
+      "Dào le. Wǒ kànjiàn yí ge nánrén zài mén qián, tā shì nǐ gēge ma?",
+      "Yes. I can see a man in front of the door. Is he your older brother?"
+    ],
+    [
+      "Lin",
+      "不是，那是我姐姐的丈夫。我哥哥正在上班呢。",
+      "Bú shì, nà shì wǒ jiějie de zhàngfu. Wǒ gēge zhèngzài shàngbān ne.",
+      "No, that's my older sister's husband. My older brother is at work."
+    ],
+    [
+      "Chen",
+      "我看见一个女人在和孩子说汉语。那是你姐姐吗？",
+      "Wǒ kànjiàn yí ge nǚrén zài hé háizi shuō Hànyǔ. Nà shì nǐ jiějie ma?",
+      "I can see a woman speaking Chinese with the children. Is that your older sister?"
+    ],
+    [
+      "Lin",
+      "是的。她姓林，也是个老师。我给你们介绍一下。",
+      "Shì de. Tā xìng Lín, yě shì ge lǎoshī. Wǒ gěi nǐmen jièshào yíxià.",
+      "Yes. Her family name is Lin, and she is a teacher too. Let me introduce you."
+    ],
+    [
+      "Chen",
+      "好。我女儿也想学汉语，你姐姐能帮她学习吗？她很喜欢和老师说汉语。",
+      "Hǎo. Wǒ nǚ’ér yě xiǎng xué Hànyǔ, nǐ jiějie néng bāng tā xuéxí ma? Tā hěn xǐhuan hé lǎoshī shuō Hànyǔ.",
+      "Great. My daughter would like to learn Chinese too. Could your sister help her learn? She really likes speaking Chinese with teachers."
+    ],
+    [
+      "Lin",
+      "能。我姐姐很喜欢孩子。你女儿今年几岁？",
+      "Néng. Wǒ jiějie hěn xǐhuan háizi. Nǐ nǚ’ér jīnnián jǐ suì?",
+      "Yes. My sister really likes children. How old is your daughter this year?"
+    ],
+    [
+      "Chen",
+      "八岁。她会说一点儿汉语。她在我旁边，我让她也和你姐姐说说汉语。",
+      "Bā suì. Tā huì shuō yìdiǎnr Hànyǔ. Tā zài wǒ pángbiān, wǒ ràng tā yě hé nǐ jiějie shuō shuo Hànyǔ.",
+      "Eight. She can speak a little Chinese. She is beside me, and I will have her speak some Chinese with your sister too."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "How old is Chen’s daughter?",
+      "options": [
+        "Six years old",
+        "Eight years old",
+        "Ten years old"
+      ],
+      "answer": 1,
+      "cue": "Listen to Chen’s answer after Lin asks his daughter’s age.",
+      "line": 7
+    },
+    {
+      "prompt": "Who is the man in front of the door?",
+      "options": [
+        "Lin's older brother",
+        "Lin's older sister's husband",
+        "Chen's Chinese teacher"
+      ],
+      "answer": 1,
+      "cue": "Chen guesses that the man is Lin's brother. Listen to Lin's correction.",
+      "line": 2
+    },
+    {
+      "prompt": "Why does Chen want his daughter to talk with Lin's sister?",
+      "options": [
+        "She needs help buying a book.",
+        "She wants to find Lin's brother.",
+        "She would like help learning Chinese."
+      ],
+      "answer": 2,
+      "cue": "Listen to what Chen says his daughter wants to learn.",
+      "line": 5
+    }
+  ],
+  "starts": [
+    0,
+    7.12,
+    12.32,
+    17.32,
+    22.59,
+    26.98,
+    37.35,
+    42.04
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-03-introductions-line-01",
+    "dialogue:hsk2-03-introductions-line-02",
+    "dialogue:hsk2-03-introductions-line-03",
+    "dialogue:hsk2-03-introductions-line-04",
+    "dialogue:hsk2-03-introductions-line-05",
+    "dialogue:hsk2-03-introductions-line-06",
+    "dialogue:hsk2-03-introductions-line-07",
+    "dialogue:hsk2-03-introductions-line-08"
+  ]
+}

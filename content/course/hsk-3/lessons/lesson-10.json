@@ -1,0 +1,1395 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-remember-a-day-together",
+  "number": 10,
+  "unitNumber": 3,
+  "title": "Keep a day worth remembering",
+  "chinese": "把照片发给你",
+  "pinyin": "bǎ zhào piàn fā gěi nǐ",
+  "minutes": 45,
+  "color": "blue",
+  "defaultPinyin": true,
+  "subtitle": "Plan a small celebration, describe a strong reaction, and share what made the day special.",
+  "goals": [
+    "Describe a reaction with a full clause after 得.",
+    "Try an action briefly with a repeated two-syllable verb.",
+    "Connect ideas with 只要…就… and 不但…而且…."
+  ],
+  "words": [
+    {
+      "hanzi": "节日",
+      "pinyin": "jié rì",
+      "meaning": "festival; holiday",
+      "hint": "A special day shared by a community or tradition.",
+      "pos": "",
+      "example": {
+        "zh": "今天是一个重要的节日。",
+        "pinyin": "jīn tiān shì yí gè zhòng yào de jié rì。",
+        "en": "Today is an important festival."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "节目",
+      "pinyin": "jié mù",
+      "meaning": "programme; performance item",
+      "hint": "A part of an event or broadcast.",
+      "pos": "",
+      "example": {
+        "zh": "今天的节目有唱歌和跳舞。",
+        "pinyin": "jīn tiān de jié mù yǒu chàng gē hé tiào wǔ。",
+        "en": "Today’s programme includes singing and dancing."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "参加",
+      "pinyin": "cān jiā",
+      "meaning": "take part; attend",
+      "hint": "Use before the event you join.",
+      "pos": "",
+      "example": {
+        "zh": "你愿意参加我们的聚会吗？",
+        "pinyin": "nǐ yuàn yì cān jiā wǒ men de jù huì ma？",
+        "en": "Would you like to join our gathering?"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "比赛",
+      "pinyin": "bǐ sài",
+      "meaning": "competition; match",
+      "hint": "Can name a contest or the act of competing.",
+      "pos": "",
+      "example": {
+        "zh": "明天学校有篮球比赛。",
+        "pinyin": "míng tiān xué xiào yǒu lán qiú bǐ sài。",
+        "en": "There is a basketball match at school tomorrow."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎo yǎn",
+      "meaning": "perform; performance",
+      "hint": "Use for presenting music, acting or another skill.",
+      "pos": "",
+      "example": {
+        "zh": "朋友们一起表演了一个节目。",
+        "pinyin": "péng yǒu men yì qǐ biǎo yǎn le yí gè jié mù。",
+        "en": "The friends performed an item together."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "生日",
+      "pinyin": "shēng rì",
+      "meaning": "birthday",
+      "hint": "Review a useful occasion for meeting friends.",
+      "pos": "",
+      "example": {
+        "zh": "今天是我朋友的生日。",
+        "pinyin": "jīn tiān shì wǒ péng yǒu de shēng rì。",
+        "en": "Today is my friend’s birthday."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐ wù",
+      "meaning": "gift",
+      "hint": "Use 件 or 份 to count a gift.",
+      "pos": "",
+      "example": {
+        "zh": "我给朋友准备了一件礼物。",
+        "pinyin": "wǒ gěi péng yǒu zhǔn bèi le yí jiàn lǐ wù。",
+        "en": "I prepared a gift for my friend."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàn gāo",
+      "meaning": "cake",
+      "hint": "Use 块 for a piece of cake.",
+      "pos": "",
+      "example": {
+        "zh": "桌上有一个小蛋糕。",
+        "pinyin": "zhuō shàng yǒu yí gè xiǎo dàn gāo。",
+        "en": "There is a small cake on the table."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "啤酒",
+      "pinyin": "pí jiǔ",
+      "meaning": "beer",
+      "hint": "Use 瓶 for a bottle or 杯 for a glass.",
+      "pos": "",
+      "example": {
+        "zh": "他选了茶，没有喝啤酒。",
+        "pinyin": "tā xuǎn le chá， méi yǒu hē pí jiǔ。",
+        "en": "He chose tea and did not drink beer."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "香蕉",
+      "pinyin": "xiāng jiāo",
+      "meaning": "banana",
+      "hint": "Use 根 or 个 to count a banana.",
+      "pos": "",
+      "example": {
+        "zh": "盘子里有三根香蕉。",
+        "pinyin": "pán zi lǐ yǒu sān gēn xiāng jiāo。",
+        "en": "There are three bananas on the plate."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "meaning": "sweet",
+      "hint": "Review a taste description.",
+      "pos": "",
+      "example": {
+        "zh": "这个蛋糕不太甜。",
+        "pinyin": "zhè ge dàn gāo bú tài tián。",
+        "en": "This cake is not very sweet."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "新鲜",
+      "pinyin": "xīn xiān",
+      "meaning": "fresh",
+      "hint": "Describe recently prepared or fresh food.",
+      "pos": "",
+      "example": {
+        "zh": "这些水果很新鲜。",
+        "pinyin": "zhè xiē shuǐ guǒ hěn xīn xiān。",
+        "en": "This fruit is fresh."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "尝",
+      "pinyin": "cháng",
+      "meaning": "taste; try some food",
+      "hint": "尝一下 offers a small taste.",
+      "pos": "",
+      "example": {
+        "zh": "你想尝一下这个蛋糕吗？",
+        "pinyin": "nǐ xiǎng cháng yí xià zhè ge dàn gāo ma？",
+        "en": "Would you like to taste this cake?"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "春",
+      "pinyin": "chūn",
+      "meaning": "spring",
+      "hint": "春天 is the season of spring.",
+      "pos": "",
+      "example": {
+        "zh": "春天，树上有花。",
+        "pinyin": "chūn tiān， shù shàng yǒu huā。",
+        "en": "In spring, there are blossoms on the trees."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/seasons.webp",
+        "alt": "Four views of the same tree in spring, summer, autumn and winter."
+      }
+    },
+    {
+      "hanzi": "夏",
+      "pinyin": "xià",
+      "meaning": "summer",
+      "hint": "夏天 is the season of summer.",
+      "pos": "",
+      "example": {
+        "zh": "夏天，我们经常去游泳。",
+        "pinyin": "xià tiān， wǒ men jīng cháng qù yóu yǒng。",
+        "en": "In summer, we often go swimming."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/seasons.webp",
+        "alt": "Four views of the same tree in spring, summer, autumn and winter."
+      }
+    },
+    {
+      "hanzi": "秋",
+      "pinyin": "qiū",
+      "meaning": "autumn; fall",
+      "hint": "秋天 is the season of autumn.",
+      "pos": "",
+      "example": {
+        "zh": "秋天的天气很舒服。",
+        "pinyin": "qiū tiān de tiān qì hěn shū fu。",
+        "en": "Autumn weather is pleasant."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/seasons.webp",
+        "alt": "Four views of the same tree in spring, summer, autumn and winter."
+      }
+    },
+    {
+      "hanzi": "冬",
+      "pinyin": "dōng",
+      "meaning": "winter",
+      "hint": "冬天 is the season of winter.",
+      "pos": "",
+      "example": {
+        "zh": "冬天，这里有时候下雪。",
+        "pinyin": "dōng tiān， zhè lǐ yǒu shí hòu xià xuě。",
+        "en": "It sometimes snows here in winter."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/seasons.webp",
+        "alt": "Four views of the same tree in spring, summer, autumn and winter."
+      }
+    },
+    {
+      "hanzi": "季节",
+      "pinyin": "jì jié",
+      "meaning": "season",
+      "hint": "Use 个 to count a season.",
+      "pos": "",
+      "example": {
+        "zh": "你最喜欢哪个季节？",
+        "pinyin": "nǐ zuì xǐ huan nǎ gè jì jié？",
+        "en": "Which season do you like best?"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/seasons.webp",
+        "alt": "Four views of the same tree in spring, summer, autumn and winter."
+      }
+    },
+    {
+      "hanzi": "刮风",
+      "pinyin": "guā fēng",
+      "meaning": "be windy",
+      "hint": "Use outside weather descriptions.",
+      "pos": "",
+      "example": {
+        "zh": "今天刮风，我们在家里聚会。",
+        "pinyin": "jīn tiān guā fēng， wǒ men zài jiā lǐ jù huì。",
+        "en": "It is windy today, so we are gathering indoors."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/seasons.webp",
+        "alt": "Four views of the same tree in spring, summer, autumn and winter."
+      }
+    },
+    {
+      "hanzi": "最近",
+      "pinyin": "zuì jìn",
+      "meaning": "recently; lately",
+      "hint": "A period close to now, not one exact moment.",
+      "pos": "",
+      "example": {
+        "zh": "最近我们经常见面。",
+        "pinyin": "zuì jìn wǒ men jīng cháng jiàn miàn。",
+        "en": "We have been meeting often lately."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "新闻",
+      "pinyin": "xīn wén",
+      "meaning": "news",
+      "hint": "Use 看 or 听 with news.",
+      "pos": "",
+      "example": {
+        "zh": "我早上看了天气新闻。",
+        "pinyin": "wǒ zǎo shàng kàn le tiān qì xīn wén。",
+        "en": "I watched the weather news this morning."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "有名",
+      "pinyin": "yǒu míng",
+      "meaning": "famous; well known",
+      "hint": "Describe someone or something many people know.",
+      "pos": "",
+      "example": {
+        "zh": "这个城市的茶很有名。",
+        "pinyin": "zhè ge chéng shì de chá hěn yǒu míng。",
+        "en": "This city’s tea is well known."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "文化",
+      "pinyin": "wén huà",
+      "meaning": "culture",
+      "hint": "Use to discuss shared practices and expression.",
+      "pos": "",
+      "example": {
+        "zh": "我想了解这里的文化。",
+        "pinyin": "wǒ xiǎng liǎo jiě zhè lǐ de wén huà。",
+        "en": "I would like to learn about the culture here."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "历史",
+      "pinyin": "lì shǐ",
+      "meaning": "history",
+      "hint": "A subject, story or record of the past.",
+      "pos": "",
+      "example": {
+        "zh": "这本书是关于历史的。",
+        "pinyin": "zhè běn shū shì guān yú lì shǐ de。",
+        "en": "This book is about history."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "音乐",
+      "pinyin": "yīn yuè",
+      "meaning": "music",
+      "hint": "Review 乐 yuè for music.",
+      "pos": "",
+      "example": {
+        "zh": "这个节目里的音乐很好听。",
+        "pinyin": "zhè ge jié mù lǐ de yīn yuè hěn hǎo tīng。",
+        "en": "The music in this performance sounds lovely."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "发",
+      "pinyin": "fā",
+      "meaning": "send; issue",
+      "hint": "Use fā for sending; compare light fa in 头发.",
+      "pos": "",
+      "example": {
+        "zh": "我把照片发给你。",
+        "pinyin": "wǒ bǎ zhào piàn fā gěi nǐ。",
+        "en": "I will send you the photos."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "其他",
+      "pinyin": "qí tā",
+      "meaning": "other; the others",
+      "hint": "Use before a noun or to refer to other members.",
+      "pos": "",
+      "example": {
+        "zh": "其他朋友也想参加。",
+        "pinyin": "qí tā péng yǒu yě xiǎng cān jiā。",
+        "en": "The other friends would like to join too."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "meaning": "kind; type",
+      "hint": "Use for a kind of food, music or other category.",
+      "pos": "",
+      "example": {
+        "zh": "你喜欢哪种音乐？",
+        "pinyin": "nǐ xǐ huan nǎ zhǒng yīn yuè？",
+        "en": "What kind of music do you like?"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "帮忙",
+      "pinyin": "bāng máng",
+      "meaning": "help; lend a hand",
+      "hint": "An action you can offer when preparing something.",
+      "pos": "",
+      "example": {
+        "zh": "谢谢你来帮忙。",
+        "pinyin": "xiè xiè nǐ lái bāng máng。",
+        "en": "Thank you for coming to help."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "菜单",
+      "pinyin": "cài dān",
+      "meaning": "menu",
+      "hint": "A list of dishes or food choices.",
+      "pos": "",
+      "example": {
+        "zh": "我们先看看菜单吧。",
+        "pinyin": "wǒ men xiān kàn kàn cài dān ba。",
+        "en": "Let us look at the menu first."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "不但…而且…",
+      "pinyin": "bú dàn … ér qiě …",
+      "meaning": "not only… but also…",
+      "hint": "Add a second related point to the first.",
+      "pos": "",
+      "example": {
+        "zh": "她不但会唱歌，而且会跳舞。",
+        "pinyin": "tā bú dàn huì chàng gē， ér qiě huì tiào wǔ。",
+        "en": "She can not only sing but also dance."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "关于",
+      "pinyin": "guān yú",
+      "meaning": "about; concerning",
+      "hint": "Introduce the topic you are discussing.",
+      "pos": "",
+      "example": {
+        "zh": "关于这个节目，你想了解什么？",
+        "pinyin": "guān yú zhè ge jié mù， nǐ xiǎng liǎo jiě shén me？",
+        "en": "What would you like to know about this performance?"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "声音",
+      "pinyin": "shēng yīn",
+      "meaning": "sound; voice",
+      "hint": "Describe what you hear, including a person’s voice.",
+      "pos": "",
+      "example": {
+        "zh": "这里的声音有点儿大。",
+        "pinyin": "zhè lǐ de shēng yīn yǒu diǎn er dà。",
+        "en": "It is a little loud here."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "聚会",
+      "pinyin": "jù huì",
+      "meaning": "gathering; get-together",
+      "hint": "A meeting of friends or a group.",
+      "pos": "",
+      "example": {
+        "zh": "周末我们有一个小聚会。",
+        "pinyin": "zhōu mò wǒ men yǒu yí gè xiǎo jù huì。",
+        "en": "We have a small get-together at the weekend."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "只要…就…",
+      "pinyin": "zhǐ yào … jiù …",
+      "meaning": "as long as… then…",
+      "hint": "Present a condition that is enough for the stated result.",
+      "pos": "",
+      "example": {
+        "zh": "只要你有时间，就来坐坐。",
+        "pinyin": "zhǐ yào nǐ yǒu shí jiān， jiù lái zuò zuò。",
+        "en": "As long as you have time, come and sit with us."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "根",
+      "pinyin": "gēn",
+      "meaning": "measure word for long thin objects",
+      "hint": "Use for a banana or similar item.",
+      "pos": "",
+      "example": {
+        "zh": "我想吃一根香蕉。",
+        "pinyin": "wǒ xiǎng chī yì gēn xiāng jiāo。",
+        "en": "I would like a banana."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "meaning": "portion; copy; measure word for a gift",
+      "hint": "Use to count a portion or a prepared gift.",
+      "pos": "",
+      "example": {
+        "zh": "这是一份小礼物。",
+        "pinyin": "zhè shì yí fèn xiǎo lǐ wù。",
+        "en": "This is a small gift."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l10-g1",
+      "title": "A strong reaction: description + 得 + clause",
+      "formula": "verb / adjective + 得 + full description of the reaction",
+      "summary": "得 can introduce more than a single adjective. A whole clause can explain the result or intensity of a feeling or action.",
+      "examples": [
+        {
+          "zh": "大家高兴得都笑了。",
+          "pinyin": "dà jiā gāo xìng de dōu xiào le。",
+          "en": "Everyone was so happy that they smiled."
+        },
+        {
+          "zh": "我们累得不想说话了。",
+          "pinyin": "wǒ men lèi de bù xiǎng shuō huà le。",
+          "en": "We were so tired that we did not feel like talking."
+        }
+      ],
+      "watchOut": "Keep 得 light. It joins the description to the clause that explains its intensity."
+    },
+    {
+      "id": "hsk3-l10-g2",
+      "title": "Try it briefly: two-syllable verb repetition",
+      "formula": "AB → ABAB",
+      "summary": "Repeating a two-syllable verb can suggest a brief or relaxed attempt. Use established action verbs, such as 练习练习 or 检查检查.",
+      "examples": [
+        {
+          "zh": "我们先练习练习这个节目。",
+          "pinyin": "wǒ men xiān liàn xí liàn xí zhè ge jié mù。",
+          "en": "Let us practise this performance a little first."
+        },
+        {
+          "zh": "你可以了解了解这里的历史。",
+          "pinyin": "nǐ kě yǐ liǎo jiě liǎo jiě zhè lǐ de lì shǐ。",
+          "en": "You can find out a little about the history here."
+        }
+      ],
+      "watchOut": "A two-syllable verb normally repeats as ABAB here, rather than repeating each character separately."
+    },
+    {
+      "id": "hsk3-l10-g3",
+      "title": "An enough-for-this-result condition: 只要…就…",
+      "formula": "只要 + condition，就 + result",
+      "summary": "只要 presents the condition as enough for the stated result in the situation. Compare 只有…才…, which makes a condition necessary.",
+      "examples": [
+        {
+          "zh": "只要你有时间，就来坐坐。",
+          "pinyin": "zhǐ yào nǐ yǒu shí jiān， jiù lái zuò zuò。",
+          "en": "As long as you have time, come and sit with us."
+        },
+        {
+          "zh": "只要准备好，我们就可以开始。",
+          "pinyin": "zhǐ yào zhǔn bèi hǎo， wǒ men jiù kě yǐ kāi shǐ。",
+          "en": "As long as everything is ready, we can begin."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l10-g4",
+      "title": "Add another strength: 不但…而且…",
+      "formula": "subject + 不但 + first point，而且 + second point",
+      "summary": "This pair connects two related points and gives the second one added emphasis. When the two clauses have different subjects, 不但 usually goes before the first subject.",
+      "examples": [
+        {
+          "zh": "她不但会唱歌，而且会跳舞。",
+          "pinyin": "tā bú dàn huì chàng gē， ér qiě huì tiào wǔ。",
+          "en": "She can not only sing but also dance."
+        },
+        {
+          "zh": "不但我想参加，而且我的同事也想参加。",
+          "pinyin": "bú dàn wǒ xiǎng cān jiā， ér qiě wǒ de tóng shì yě xiǎng cān jiā。",
+          "en": "Not only do I want to join, but my colleague does too."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l10-g5",
+      "title": "Name the topic: 关于",
+      "formula": "关于 + topic，clause / 关于 + topic + 的 + noun",
+      "summary": "关于 introduces the topic of a discussion or a piece of content. It can begin a sentence or form a description before a noun.",
+      "examples": [
+        {
+          "zh": "关于这个节目，你还想了解什么？",
+          "pinyin": "guān yú zhè ge jié mù， nǐ hái xiǎng liǎo jiě shén me？",
+          "en": "What else would you like to know about this performance?"
+        },
+        {
+          "zh": "我想看一本关于历史的书。",
+          "pinyin": "wǒ xiǎng kàn yì běn guān yú lì shǐ de shū。",
+          "en": "I would like to read a book about history."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "A voice and a message",
+    "tipBody": "头发。发照片。哪种音乐？",
+    "tipAudioText": "头发。发照片。哪种音乐？",
+    "items": [
+      {
+        "id": "hsk3-l10-sound1",
+        "label": "hair",
+        "badge": "1",
+        "chinese": "头发",
+        "pinyin": "tóu fa",
+        "meaning": "hair",
+        "hint": "发 is light in this familiar word."
+      },
+      {
+        "id": "hsk3-l10-sound2",
+        "label": "send photos",
+        "badge": "2",
+        "chinese": "发照片",
+        "pinyin": "fā zhào piàn",
+        "meaning": "send photos",
+        "hint": "Use first-tone fā for sending."
+      },
+      {
+        "id": "hsk3-l10-sound3",
+        "label": "what kind of music",
+        "badge": "3",
+        "chinese": "哪种音乐",
+        "pinyin": "nǎ zhǒng yīn yuè",
+        "meaning": "what kind of music",
+        "hint": "种 is third-tone zhǒng for a type."
+      }
+    ],
+    "tipAudioPinyin": "Tóufa. Fā zhàopiàn. Nǎ zhǒng yīnyuè?",
+    "tipAudioEnglish": "Hair. Send photos. Which kind of music?"
+  },
+  "pattern": {
+    "formula": "不但 + first skill + 而且 + second skill",
+    "slots": [
+      {
+        "id": "first",
+        "label": "One skill",
+        "options": [
+          {
+            "zh": "会唱歌",
+            "pinyin": "huì chàng gē",
+            "en": "can sing"
+          },
+          {
+            "zh": "会跳舞",
+            "pinyin": "huì tiào wǔ",
+            "en": "can dance"
+          }
+        ]
+      },
+      {
+        "id": "second",
+        "label": "Another skill",
+        "options": [
+          {
+            "zh": "会画画",
+            "pinyin": "huì huà huà",
+            "en": "can draw"
+          },
+          {
+            "zh": "会讲故事",
+            "pinyin": "huì jiǎng gù shi",
+            "en": "can tell stories"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "她不但{first}，而且{second}。",
+    "pinyinTemplate": "tā bú dàn {first}, ér qiě {second}.",
+    "enTemplate": "She not only {first}, but also {second}.",
+    "noteTitle": "Try every combination",
+    "noteBody": "Both clauses describe the same person, so the subject can stay at the beginning."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A small gathering",
+      "setting": "Friends arrange a relaxed celebration.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "周末你愿意参加我们的聚会吗？",
+          "pinyin": "zhōu mò nǐ yuàn yì cān jiā wǒ men de jù huì ma？",
+          "english": "Would you like to join our get-together this weekend?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "当然愿意！我可以来帮忙。",
+          "pinyin": "dāng rán yuàn yì！ wǒ kě yǐ lái bāng máng。",
+          "english": "Of course! I can come and help.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "太好了。我们先看看菜单，再准备水果和蛋糕。",
+          "pinyin": "tài hǎo le。 wǒ men xiān kàn kàn cài dān， zài zhǔn bèi shuǐ guǒ hé dàn gāo。",
+          "english": "Great. Let us look at the menu first, then prepare fruit and cake."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好。只要大家有时间，我们就一起练习练习节目。",
+          "pinyin": "hǎo。 zhǐ yào dà jiā yǒu shí jiān， wǒ men jiù yì qǐ liàn xí liàn xí jié mù。",
+          "english": "All right. As long as everyone has time, we can practise the performance together.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · A day to remember",
+      "setting": "Friends talk after the gathering.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "今天的节目怎么样？",
+          "pinyin": "jīn tiān de jié mù zěn me yàng？",
+          "english": "What did you think of today’s performance?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "好极了。她不但会唱歌，而且会跳舞。",
+          "pinyin": "hǎo jí le。 tā bú dàn huì chàng gē， ér qiě huì tiào wǔ。",
+          "english": "It was wonderful. She can not only sing but also dance.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "大家高兴得都笑了，我拍了很多照片。",
+          "pinyin": "dà jiā gāo xìng de dōu xiào le， wǒ pāi le hěn duō zhào piàn。",
+          "english": "Everyone was so happy that they smiled. I took lots of photos."
+        },
+        {
+          "speaker": "You",
+          "chinese": "太好了，请把照片发给我吧。",
+          "pinyin": "tài hǎo le， qǐng bǎ zhào piàn fā gěi wǒ ba。",
+          "english": "Great. Please send me the photos.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "周末你愿意参加我们的聚会吗？",
+      "pinyin": "zhōu mò nǐ yuàn yì cān jiā wǒ men de jù huì ma？",
+      "english": "Would you like to join our get-together this weekend?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "当然愿意！我可以来帮忙。",
+      "pinyin": "dāng rán yuàn yì！ wǒ kě yǐ lái bāng máng。",
+      "english": "Of course! I can come and help.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "太好了。我们先看看菜单，再准备水果和蛋糕。",
+      "pinyin": "tài hǎo le。 wǒ men xiān kàn kàn cài dān， zài zhǔn bèi shuǐ guǒ hé dàn gāo。",
+      "english": "Great. Let us look at the menu first, then prepare fruit and cake."
+    },
+    {
+      "speaker": "You",
+      "chinese": "好。只要大家有时间，我们就一起练习练习节目。",
+      "pinyin": "hǎo。 zhǐ yào dà jiā yǒu shí jiān， wǒ men jiù yì qǐ liàn xí liàn xí jié mù。",
+      "english": "All right. As long as everyone has time, we can practise the performance together.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l10-b1",
+      "prompt": "Build: “She can not only sing but also dance.”",
+      "english": "She can not only sing but also dance.",
+      "tokens": [
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "不但会唱歌，",
+          "pinyin": "bú dàn huì chàng gē，"
+        },
+        {
+          "zh": "而且",
+          "pinyin": "ér qiě"
+        },
+        {
+          "zh": "会跳舞。",
+          "pinyin": "huì tiào wǔ。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The pair connects two skills of the same person."
+    },
+    {
+      "id": "hsk3-l10-b2",
+      "prompt": "Build: “As long as everything is ready, we can begin.”",
+      "english": "As long as everything is ready, we can begin.",
+      "tokens": [
+        {
+          "zh": "只要",
+          "pinyin": "zhǐ yào"
+        },
+        {
+          "zh": "准备好，",
+          "pinyin": "zhǔn bèi hǎo，"
+        },
+        {
+          "zh": "我们就",
+          "pinyin": "wǒ men jiù"
+        },
+        {
+          "zh": "可以开始。",
+          "pinyin": "kě yǐ kāi shǐ。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "只要 introduces the condition for beginning."
+    },
+    {
+      "id": "hsk3-l10-b3",
+      "prompt": "Build: “Everyone was so happy that they smiled.”",
+      "english": "Everyone was so happy that they smiled.",
+      "tokens": [
+        {
+          "zh": "大家",
+          "pinyin": "dà jiā"
+        },
+        {
+          "zh": "高兴得",
+          "pinyin": "gāo xìng de"
+        },
+        {
+          "zh": "都",
+          "pinyin": "dōu"
+        },
+        {
+          "zh": "笑了。",
+          "pinyin": "xiào le。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The clause after 得 explains the strength of the reaction."
+    },
+    {
+      "id": "hsk3-l10-b4",
+      "prompt": "Build: “I would like to read a book about history.”",
+      "english": "I would like to read a book about history.",
+      "tokens": [
+        {
+          "zh": "我想看",
+          "pinyin": "wǒ xiǎng kàn"
+        },
+        {
+          "zh": "一本",
+          "pinyin": "yì běn"
+        },
+        {
+          "zh": "关于历史的",
+          "pinyin": "guān yú lì shǐ de"
+        },
+        {
+          "zh": "书。",
+          "pinyin": "shū。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "关于…的 describes the topic of the book."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Two related points",
+      "prompt": "Connect the second skill.",
+      "sentenceBefore": "她不但会唱歌，",
+      "sentenceAfter": "会跳舞。",
+      "options": [
+        {
+          "text": "以前",
+          "explanation": "以前 names an earlier time, not the added skill."
+        },
+        {
+          "text": "左右",
+          "explanation": "左右 approximates a quantity rather than connecting skills."
+        },
+        {
+          "text": "而且",
+          "explanation": "而且 introduces the additional related point."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l10-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "A reaction",
+      "prompt": "Say everyone was so happy that they smiled.",
+      "sentenceBefore": "大家高兴",
+      "sentenceAfter": "都笑了。",
+      "options": [
+        {
+          "text": "得",
+          "explanation": "得 introduces the clause explaining the degree of happiness."
+        },
+        {
+          "text": "的",
+          "explanation": "的 links descriptions to nouns rather than this clause."
+        },
+        {
+          "text": "地",
+          "explanation": "地 would link a manner phrase to an action."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l10-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "What was prepared?",
+      "prompt": "Which foods did the speaker prepare?",
+      "audioText": "我准备了水果和蛋糕，也带了茶。",
+      "options": [
+        {
+          "text": "只有啤酒",
+          "explanation": "The speaker prepared food and tea, not only beer."
+        },
+        {
+          "text": "水果和蛋糕",
+          "explanation": "The recording names fruit and cake."
+        },
+        {
+          "text": "米饭和面条",
+          "explanation": "Rice and noodles are not the foods named."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l10-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "What can she do?",
+      "prompt": "Which two activities can the performer do?",
+      "audioText": "她不但会唱歌，而且会跳舞。",
+      "options": [
+        {
+          "text": "游泳和骑马",
+          "explanation": "Swimming and riding a horse are not mentioned."
+        },
+        {
+          "text": "画画和写字",
+          "explanation": "Drawing and writing are not mentioned."
+        },
+        {
+          "text": "唱歌和跳舞",
+          "explanation": "Both singing and dancing are named."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l10-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Accept an invitation",
+      "prompt": "Accept the invitation and offer help.",
+      "speakerLine": "你愿意参加我们的聚会吗？",
+      "options": [
+        {
+          "text": "愿意，我也可以来帮忙。",
+          "explanation": "This accepts the invitation and offers help."
+        },
+        {
+          "text": "我把护照放在包里。",
+          "explanation": "A passport location does not answer the invitation."
+        },
+        {
+          "text": "这件衬衫太长了。",
+          "explanation": "A clothing comment does not accept the invitation."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l10-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Share a memory",
+      "prompt": "Offer to send the photos.",
+      "speakerLine": "今天的照片真好看！",
+      "options": [
+        {
+          "text": "我们先骑自行车。",
+          "explanation": "A bicycle plan does not respond to the photos."
+        },
+        {
+          "text": "我把照片发给你吧。",
+          "explanation": "This offers to share the photos with your friend."
+        },
+        {
+          "text": "我还没把行李放好。",
+          "explanation": "Unpacked luggage does not share the photos."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l10-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l10-q1",
+      "prompt": "Choose the natural two-syllable verb repetition.",
+      "options": [
+        {
+          "text": "练习习练",
+          "explanation": "This does not form the repeated verb."
+        },
+        {
+          "text": "练习练习",
+          "explanation": "ABAB suggests a brief or relaxed practice."
+        },
+        {
+          "text": "练练习习",
+          "explanation": "This is not the usual verb repetition form here."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l10-q2",
+      "prompt": "Which pair adds a second related point?",
+      "options": [
+        {
+          "text": "以前…后来…",
+          "explanation": "This pair orders events in a story."
+        },
+        {
+          "text": "从…到…",
+          "explanation": "This pair marks starting and ending points."
+        },
+        {
+          "text": "不但…而且…",
+          "explanation": "This pair adds another related point with emphasis."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l10-q3",
+      "prompt": "Which sentence describes a strong reaction with a clause?",
+      "options": [
+        {
+          "text": "大家高兴得都笑了。",
+          "explanation": "The clause after 得 explains how strong the happiness was."
+        },
+        {
+          "text": "大家的高兴笑。",
+          "explanation": "This does not form the intended result or degree clause."
+        },
+        {
+          "text": "大家高兴左右。",
+          "explanation": "左右 does not express this reaction."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l10-q4",
+      "prompt": "What does 关于历史的书 describe?",
+      "options": [
+        {
+          "text": "Someone returning a book",
+          "explanation": "No returning action is expressed."
+        },
+        {
+          "text": "A book about history",
+          "explanation": "关于…的 names the topic of the book."
+        },
+        {
+          "text": "A book under the table",
+          "explanation": "No location under a table is named."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l10-q5",
+      "prompt": "Choose the enough-for-this-result condition.",
+      "options": [
+        {
+          "text": "只有准备好，我们就可以开始。",
+          "explanation": "Use 才 with 只有 for a necessary-condition pattern."
+        },
+        {
+          "text": "只要准备好，我们才先而且。",
+          "explanation": "The result clause is incomplete and mixes unrelated markers."
+        },
+        {
+          "text": "只要准备好，我们就可以开始。",
+          "explanation": "只要…就… makes readiness enough for beginning in this situation."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l10-q6",
+      "prompt": "Which reading of 发 fits sending photos?",
+      "options": [
+        {
+          "text": "fā",
+          "explanation": "Use first-tone fā for sending."
+        },
+        {
+          "text": "fà",
+          "explanation": "The fourth-tone reading relates to hair in compounds."
+        },
+        {
+          "text": "fǎ",
+          "explanation": "This is not the reading for sending."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "meaning": "flower",
+      "focus": "Top grass radical (艹) + 化",
+      "strokeNote": "Top grass radical first (bar + two ticks), then left person radical (亻), then right 匕.",
+      "paths": [
+        "M36 52 L166 52",
+        "M72 32 L72 72",
+        "M130 32 L130 72",
+        "M78 82 Q60 116 36 140",
+        "M62 112 L62 172",
+        "M154 96 L112 126",
+        "M112 86 L112 156 Q112 168 144 168 L166 168 L166 146"
+      ]
+    },
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "meaning": "festival; section",
+      "focus": "Grass radical 艹 + 卩",
+      "strokeNote": "Write 艹 on top first, then the clean hook and straight vertical of 卩 below.",
+      "paths": [
+        "M36 52 L164 52",
+        "M72 30 L72 72",
+        "M128 30 L128 72",
+        "M54 92 L146 92 L140 144 L120 132",
+        "M84 92 L84 172"
+      ]
+    },
+    {
+      "hanzi": "果",
+      "pinyin": "guǒ",
+      "meaning": "fruit",
+      "focus": "Top 日 (sun/fruit) first, then 木 (tree) below",
+      "strokeNote": "Draw the top box with crossbars, then the horizontal, full center stem, and side legs.",
+      "paths": [
+        "M48 28 L48 92",
+        "M48 28 L152 28 L152 92",
+        "M48 60 L152 60",
+        "M48 92 L152 92",
+        "M28 122 L172 122",
+        "M100 28 L100 176",
+        "M96 122 L40 168",
+        "M104 122 L160 168"
+      ]
+    },
+    {
+      "hanzi": "冬",
+      "pinyin": "dōng",
+      "meaning": "winter",
+      "focus": "夂 on top + two ice drops below",
+      "strokeNote": "Write the crossing sweeps on top, then two crisp dots underneath like falling snow.",
+      "paths": [
+        "M82 28 Q68 62 46 86",
+        "M78 46 L132 46 Q104 100 36 124",
+        "M68 68 Q108 100 166 120",
+        "M92 126 L112 140",
+        "M84 150 L118 168"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "你愿意参加吗？",
+      "pinyin": "nǐ yuàn yì cān jiā ma？",
+      "english": "Would you like to join?",
+      "context": "Invite a friend to a gathering."
+    },
+    {
+      "chinese": "我把照片发给你。",
+      "pinyin": "wǒ bǎ zhào piàn fā gěi nǐ。",
+      "english": "I will send you the photos.",
+      "context": "Share a memory after an event."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l10-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l10-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 37 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l10-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l10-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l10-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l10-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l10-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l10-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l10-challenge",
+      "kind": "challenge",
+      "title": "Lesson 10 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

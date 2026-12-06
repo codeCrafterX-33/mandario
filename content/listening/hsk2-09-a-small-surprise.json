@@ -1,0 +1,128 @@
+{
+  "title": "A small surprise",
+  "prerequisite": "hsk2-gifts-and-messages",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-09-a-small-surprise",
+  "targetSeconds": 60,
+  "lines": [
+    [
+      "Lin",
+      "你姐姐的生日是不是星期五？我想送她一点儿东西，但是还没买。",
+      "Nǐ jiějie de shēngrì shì bu shì xīngqīwǔ? Wǒ xiǎng sòng tā yìdiǎnr dōngxi, dànshì hái méi mǎi.",
+      "Is your older sister's birthday on Friday? I'd like to give her something, but I haven't bought anything yet."
+    ],
+    [
+      "Chen",
+      "不是星期五，是星期六。我们星期六晚上在家一起吃饭。",
+      "Bú shì xīngqīwǔ, shì xīngqīliù. Wǒmen xīngqīliù wǎnshang zài jiā yìqǐ chī fàn.",
+      "It is not Friday; it is Saturday. We are having dinner together at home on Saturday evening."
+    ],
+    [
+      "Lin",
+      "谢谢你告诉我。她喜欢什么？送一件漂亮的衣服，怎么样？",
+      "Xièxie nǐ gàosu wǒ. Tā xǐhuan shénme? Sòng yí jiàn piàoliang de yīfu, zěnmeyàng?",
+      "Thanks for telling me. What does she like? How about giving her a nice item of clothing?"
+    ],
+    [
+      "Chen",
+      "她已经买了很多新衣服。你不是说上次看见一本很好看的书吗？",
+      "Tā yǐjīng mǎi le hěn duō xīn yīfu. Nǐ bú shì shuō shàng cì kànjiàn yì běn hěn hǎokàn de shū ma?",
+      "She's already bought lots of new clothes. Didn't you say you saw a really good book last time?"
+    ],
+    [
+      "Lin",
+      "对，是一本介绍中国的书。我看了一点儿，觉得很有意思。",
+      "Duì, shì yì běn jièshào Zhōngguó de shū. Wǒ kàn le yìdiǎnr, juéde hěn yǒu yìsi.",
+      "Yes, it is a book introducing China. I read a little and found it very interesting."
+    ],
+    [
+      "Chen",
+      "她也想看看这样的书。你送她那本书吧，她一定喜欢。",
+      "Tā yě xiǎng kàn kan zhèyàng de shū. Nǐ sòng tā nà běn shū ba, tā yídìng xǐhuan.",
+      "She'd like to read that kind of book too. Give her that one. She'll certainly like it."
+    ],
+    [
+      "Lin",
+      "好。我今天去商店找找，再给她写一句生日快乐。",
+      "Hǎo. Wǒ jīntiān qù shāngdiàn zhǎo zhao, zài gěi tā xiě yí jù shēngrì kuàilè.",
+      "Okay. I'll look for it at the shop today, then write her a birthday greeting."
+    ],
+    [
+      "Chen",
+      "你写完了可以给我看看。我帮你看她的名字写得对不对。",
+      "Nǐ xiě wán le kěyǐ gěi wǒ kàn kan. Wǒ bāng nǐ kàn tā de míngzi xiě de duì bu duì.",
+      "You can show me when you've finished writing. I'll help check whether you've written her name correctly."
+    ],
+    [
+      "Lin",
+      "太好了！我希望每个字都写对。星期六几点去你家？",
+      "Tài hǎo le! Wǒ xīwàng měi ge zì dōu xiě duì. Xīngqīliù jǐ diǎn qù nǐ jiā?",
+      "Wonderful! I hope I get every character right. What time should I come to your home on Saturday?"
+    ],
+    [
+      "Chen",
+      "晚上六点来吧。我们先吃饭，再一起看电影。",
+      "Wǎnshang liù diǎn lái ba. Wǒmen xiān chī fàn, zài yìqǐ kàn diànyǐng.",
+      "Come at six in the evening. We'll have dinner first, then watch a film together."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What are they discussing?",
+      "options": [
+        "Buying clothes for a class",
+        "Choosing a birthday gift",
+        "Finding a lost phone"
+      ],
+      "answer": 1,
+      "cue": "Listen to why Lin wants to buy something for Chen's sister.",
+      "line": 0
+    },
+    {
+      "prompt": "When should Lin arrive for dinner?",
+      "options": [
+        "Friday at six",
+        "Saturday at seven",
+        "Saturday at six"
+      ],
+      "answer": 2,
+      "cue": "Chen corrects the day near the beginning and gives the arrival time at the end.",
+      "line": 9
+    },
+    {
+      "prompt": "Why does Chen suggest the book?",
+      "options": [
+        "His sister wants to read that kind of book.",
+        "His sister cannot read her own name.",
+        "The clothes shop is closed."
+      ],
+      "answer": 0,
+      "cue": "Listen to what Chen says his sister would like to read.",
+      "line": 5
+    }
+  ],
+  "starts": [
+    0,
+    5.65,
+    11.45,
+    17.52,
+    23.67,
+    29.15,
+    33.99,
+    39.59,
+    44.34,
+    50.07
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-09-a-small-surprise-line-01",
+    "dialogue:hsk2-09-a-small-surprise-line-02",
+    "dialogue:hsk2-09-a-small-surprise-line-03",
+    "dialogue:hsk2-09-a-small-surprise-line-04",
+    "dialogue:hsk2-09-a-small-surprise-line-05",
+    "dialogue:hsk2-09-a-small-surprise-line-06",
+    "dialogue:hsk2-09-a-small-surprise-line-07",
+    "dialogue:hsk2-09-a-small-surprise-line-08",
+    "dialogue:hsk2-09-a-small-surprise-line-09",
+    "dialogue:hsk2-09-a-small-surprise-line-10"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Meeting someone new",
+  "trackId": "hsk-1",
+  "vocabularyThrough": "hsk1-dates-and-time",
+  "audioKey": "dialogue:hsk1-everyday-new-friend",
+  "targetSeconds": 40,
+  "lines": [
+    [
+      "Lin",
+      "你好！你是老师吗？",
+      "nǐ hǎo ！ nǐ shì lǎo shī ma ？",
+      "Hello! Are you a teacher?"
+    ],
+    [
+      "Chen",
+      "不是，我是学生。你呢？",
+      "bú shì ， wǒ shì xué shēng 。 nǐ ne ？",
+      "No, I am a student. What about you?"
+    ],
+    [
+      "Lin",
+      "我也是学生。明天三点见面吗？",
+      "wǒ yě shì xué shēng 。 míng tiān sān diǎn jiàn miàn ma ？",
+      "I am a student too. Shall we meet tomorrow at three?"
+    ],
+    [
+      "Chen",
+      "三点？对不起，我想三点十分来。",
+      "sān diǎn ？ duì bù qǐ ， wǒ xiǎng sān diǎn shí fēn lái 。",
+      "Three? Sorry, I would like to come at ten past three."
+    ],
+    [
+      "Lin",
+      "好，三点十分。你朋友也来吗？",
+      "hǎo ， sān diǎn shí fēn 。 nǐ péng you yě lái ma ？",
+      "Okay, ten past three. Is your friend coming too?"
+    ],
+    [
+      "Chen",
+      "她也来。她是中国人。",
+      "tā yě lái 。 tā shì zhōng guó rén 。",
+      "She is coming too. She is Chinese."
+    ],
+    [
+      "Lin",
+      "你想喝什么？喝茶吗？",
+      "nǐ xiǎng hē shén me ？ hē chá ma ？",
+      "What would you like to drink? Tea?"
+    ],
+    [
+      "Chen",
+      "我喝水，她喝茶。你呢？",
+      "wǒ hē shuǐ ， tā hē chá 。 nǐ ne ？",
+      "I will have water, and she will have tea. What about you?"
+    ],
+    [
+      "Lin",
+      "我也喝茶。两杯茶，一杯水。",
+      "wǒ yě hē chá 。 liǎng bēi chá ， yì bēi shuǐ 。",
+      "I will have tea too. Two cups of tea and one glass of water."
+    ],
+    [
+      "Chen",
+      "好，明天三点十分见面。",
+      "hǎo ， míng tiān sān diǎn shí fēn jiàn miàn 。",
+      "Okay. See you tomorrow at ten past three!"
+    ]
+  ],
+  "intentCues": [
+    "Greet someone and ask whether they are a teacher.",
+    "Say you are a student and ask about the other person.",
+    "Say you are also a student and propose a meeting tomorrow at three.",
+    "Politely suggest ten past three instead.",
+    "Confirm the new time and ask whether their friend is coming.",
+    "Confirm that your friend is coming and say she is Chinese.",
+    "Ask what the other person would like to drink.",
+    "Choose water for yourself and tea for your friend, then ask the other person.",
+    "Choose tea and confirm the drinks for all three people.",
+    "Close the conversation by confirming when you will meet."
+  ],
+  "questions": [
+    {
+      "prompt": "What does Chen say about himself?",
+      "options": [
+        "He is a teacher.",
+        "He is a student.",
+        "He is a doctor."
+      ],
+      "answer": 1,
+      "cue": "Listen to how Chen corrects Lin’s first question.",
+      "line": 1
+    },
+    {
+      "prompt": "What meeting time do they agree on?",
+      "options": [
+        "Tomorrow at three",
+        "Today at ten past three",
+        "Tomorrow at ten past three"
+      ],
+      "answer": 2,
+      "cue": "Listen for the new time that Lin accepts.",
+      "line": 4
+    },
+    {
+      "prompt": "What does Chen say about his friend?",
+      "options": [
+        "She is Chinese.",
+        "She cannot come.",
+        "She is a teacher."
+      ],
+      "answer": 0,
+      "cue": "Listen to the two facts Chen gives about his friend.",
+      "line": 5
+    },
+    {
+      "prompt": "How many cups of tea will the three people have?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 1,
+      "cue": "Combine the friend’s choice with Lin’s choice, then check the final order.",
+      "line": 8
+    }
+  ],
+  "starts": [
+    0,
+    1.877,
+    4.88,
+    8.663,
+    12.494,
+    16.185,
+    18.595,
+    21.356,
+    24.496,
+    28.133
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-everyday-new-friend-line-01",
+    "dialogue:hsk1-everyday-new-friend-line-02",
+    "dialogue:hsk1-everyday-new-friend-line-03",
+    "dialogue:hsk1-everyday-new-friend-line-04",
+    "dialogue:hsk1-everyday-new-friend-line-05",
+    "dialogue:hsk1-everyday-new-friend-line-06",
+    "dialogue:hsk1-everyday-new-friend-line-07",
+    "dialogue:hsk1-everyday-new-friend-line-08",
+    "dialogue:hsk1-everyday-new-friend-line-09",
+    "dialogue:hsk1-everyday-new-friend-line-10"
+  ]
+}

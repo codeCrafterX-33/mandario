@@ -19,9 +19,9 @@
   transition: border-color .15s, box-shadow .15s;
 }
 .trigger:hover { border-color: #927b5e; }
-.trigger[aria-expanded="true"] { border-color: #9e392b; box-shadow: 0 0 0 3px rgba(158,57,43,.08); }
-.trigger:focus-visible { outline: 2px solid #a83222; outline-offset: 4px; }
-.trigger > svg { flex-shrink: 0; color: #9e392b; transition: transform .15s; }
+.trigger[aria-expanded="true"] { border-color: var(--select-accent, #9e392b); box-shadow: 0 0 0 3px rgba(158,57,43,.08); }
+.trigger:focus-visible { outline: 2px solid var(--select-accent, #a83222); outline-offset: 4px; }
+.trigger > svg { flex-shrink: 0; color: var(--select-accent, #9e392b); transition: transform .15s; }
 .rotated { transform: rotate(180deg); }
 .menu {
   position: absolute;
@@ -54,8 +54,8 @@
   font-size: 13px;
   cursor: pointer;
 }
-.option[aria-selected="true"] { color: #9e392b; font-weight: 600; }
-.option[data-active="true"] { background: #f4e8d8; color: #8f3023; }
+.option[aria-selected="true"] { color: var(--select-accent, #9e392b); font-weight: 600; }
+.option[data-active="true"] { background: var(--select-active-bg, #f4e8d8); color: var(--select-accent, #8f3023); }
 @media (max-width: 640px) {
   .field { flex: 1; min-width: 120px; }
   .menu { width: 100%; }

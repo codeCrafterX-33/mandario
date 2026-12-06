@@ -384,10 +384,12 @@
           "chinese": "把行李放好",
           "pinyin": "bǎ xíng li fàng hǎo",
           "grammarFocus": [
-            "把 + verb + other element",
-            "把 + verb + 在 / 到 / 给",
-            "把 + result / directional complement",
-            "先…再 / 又…然后… review"
+            "Arrange a known object: 把",
+            "Where you put it: 把…放在…",
+            "Send it to a destination or person: 把…到 / 给…",
+            "The result and the direction: 把 + complements",
+            "Negation and intention come before 把",
+            "A route in clear steps: 先…再…然后…"
           ],
           "vocabulary": [
             "护照",
@@ -421,9 +423,16 @@
             "把",
             "搬",
             "向",
-            "跟"
+            "跟",
+            "行李",
+            "箱子",
+            "宽",
+            "棵",
+            "匹",
+            "公园",
+            "停"
           ],
-          "status": "coming-soon"
+          "status": "ready"
         },
         {
           "number": 10,
@@ -432,11 +441,11 @@
           "chinese": "把照片发给你",
           "pinyin": "bǎ zhào piàn fā gěi nǐ",
           "grammarFocus": [
-            "complex state complements",
-            "disyllabic verb reduplication",
-            "只要…就…",
-            "不但…而且…",
-            "关于 prepositional phrases"
+            "A strong reaction: description + 得 + clause",
+            "Try it briefly: two-syllable verb repetition",
+            "An enough-for-this-result condition: 只要…就…",
+            "Add another strength: 不但…而且…",
+            "Name the topic: 关于"
           ],
           "vocabulary": [
             "节日",
@@ -471,9 +480,13 @@
             "菜单",
             "不但…而且…",
             "关于",
-            "声音"
+            "声音",
+            "聚会",
+            "只要…就…",
+            "根",
+            "份"
           ],
-          "status": "coming-soon"
+          "status": "ready"
         },
         {
           "number": 11,
@@ -482,11 +495,13 @@
           "chinese": "认真完成作业",
           "pinyin": "rèn zhēn wán chéng zuò yè",
           "grammarFocus": [
-            "被 passive sentences",
-            "让 / 叫 causative vs passive",
-            "只有…才…",
-            "除了…以外 cumulative / exclusive",
-            "generalized question pronouns review"
+            "The affected object first: 被",
+            "Two readings of 让 / 叫: request or passive",
+            "A situation causes a feeling: 使 / 让",
+            "Necessary or enough? 只有…才… / 只要…就…",
+            "Add or exclude: 除了…以外…",
+            "Complete a task, end an event: 完成 / 结束",
+            "Borrow from or lend to: 向…借 / 借给…"
           ],
           "vocabulary": [
             "班",
@@ -517,9 +532,15 @@
             "段",
             "迟到",
             "分",
-            "借"
+            "借",
+            "被",
+            "除了",
+            "使",
+            "封",
+            "查",
+            "收"
           ],
-          "status": "coming-soon"
+          "status": "ready"
         },
         {
           "number": 12,
@@ -528,11 +549,14 @@
           "chinese": "说说自己的变化",
           "pinyin": "shuō shuo zì jǐ de biàn huà",
           "grammarFocus": [
-            "duration and continuing state review",
-            "duration with object repetition",
-            "半 / 刻 / 差 clock-time forms",
-            "result / direction / potential review",
-            "把 / 被 contextual review"
+            "A duration continuing to now: final 了",
+            "Duration with an object: repeat the verb",
+            "A quarter to: 差 + amount + hour",
+            "For someone or for a purpose: 为 / 为了",
+            "Limit or condition: 只 / 只有 / 只要",
+            "Result, direction or possibility?",
+            "Choose the topic: 把 or 被",
+            "An expressive description: 多么…啊"
           ],
           "vocabulary": [
             "变化",
@@ -561,9 +585,10 @@
             "饱",
             "被",
             "除了",
-            "关"
+            "关",
+            "盏"
           ],
-          "status": "coming-soon"
+          "status": "ready"
         }
       ]
     }

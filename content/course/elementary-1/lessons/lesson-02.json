@@ -56,7 +56,9 @@
     ],
     "tipTitle": "What makes the neutral tone sound natural?",
     "tipBody": "Do not stress the unmarked syllable. Let the first syllable carry the main pitch, and tap the neutral syllable lightly.",
-    "tipAudioText": "你呢？"
+    "tipAudioText": "你呢？",
+    "tipAudioPinyin": "Nǐ ne?",
+    "tipAudioEnglish": "And you?"
   },
   "words": [
     {
@@ -65,7 +67,11 @@
       "pos": "v.",
       "meaning": "to be",
       "hint": "Links a person to a nationality, role, or identity.",
-      "example": { "zh": "我是中国人。", "pinyin": "Wǒ shì Zhōngguó rén.", "en": "I am Chinese." }
+      "example": {
+        "zh": "我是中国人。",
+        "pinyin": "Wǒ shì Zhōngguó rén.",
+        "en": "I am Chinese."
+      }
     },
     {
       "hanzi": "哪",
@@ -73,7 +79,11 @@
       "pos": "pron.",
       "meaning": "which",
       "hint": "Pairs with 国人 to ask “which country’s person?”",
-      "example": { "zh": "你是哪国人？", "pinyin": "Nǐ shì nǎ guó rén?", "en": "What country are you from?" }
+      "example": {
+        "zh": "你是哪国人？",
+        "pinyin": "Nǐ shì nǎ guó rén?",
+        "en": "What country are you from?"
+      }
     },
     {
       "hanzi": "国",
@@ -81,7 +91,11 @@
       "pos": "n.",
       "meaning": "country, nation",
       "hint": "Add 人 after a country name to mean a person from there.",
-      "example": { "zh": "中国很大。", "pinyin": "Zhōngguó hěn dà.", "en": "China is very big." }
+      "example": {
+        "zh": "中国很大。",
+        "pinyin": "Zhōngguó hěn dà.",
+        "en": "China is very big."
+      }
     },
     {
       "hanzi": "人",
@@ -89,7 +103,11 @@
       "pos": "n.",
       "meaning": "person, people",
       "hint": "中国 + 人 = Chinese person; 英国 + 人 = British person.",
-      "example": { "zh": "他是日本人。", "pinyin": "Tā shì Rìběn rén.", "en": "He is Japanese." }
+      "example": {
+        "zh": "他是日本人。",
+        "pinyin": "Tā shì Rìběn rén.",
+        "en": "He is Japanese."
+      }
     },
     {
       "hanzi": "呢",
@@ -97,7 +115,11 @@
       "pos": "part.",
       "meaning": "what about…?",
       "hint": "Bounces the previous question back: 我是中国人，你呢？",
-      "example": { "zh": "我是学生，你呢？", "pinyin": "Wǒ shì xuésheng, nǐ ne?", "en": "I'm a student, and you?" }
+      "example": {
+        "zh": "我是学生，你呢？",
+        "pinyin": "Wǒ shì xuésheng, nǐ ne?",
+        "en": "I'm a student, and you?"
+      }
     },
     {
       "hanzi": "他",
@@ -105,7 +127,11 @@
       "pos": "pron.",
       "meaning": "he, him",
       "hint": "Left radical 亻 (person) indicates a male or general “he”.",
-      "example": { "zh": "他是我的朋友。", "pinyin": "Tā shì wǒ de péngyou.", "en": "He is my friend." }
+      "example": {
+        "zh": "他是我的朋友。",
+        "pinyin": "Tā shì wǒ de péngyou.",
+        "en": "He is my friend."
+      }
     },
     {
       "hanzi": "她",
@@ -113,7 +139,11 @@
       "pos": "pron.",
       "meaning": "she, her",
       "hint": "Same pronunciation as 他, with the 女 (woman) radical.",
-      "example": { "zh": "她是美国人。", "pinyin": "Tā shì Měiguó rén.", "en": "She is American." }
+      "example": {
+        "zh": "她是美国人。",
+        "pinyin": "Tā shì Měiguó rén.",
+        "en": "She is American."
+      }
     },
     {
       "hanzi": "我们",
@@ -121,7 +151,11 @@
       "pos": "pron.",
       "meaning": "we, us",
       "hint": "我 + 们 (plural).",
-      "example": { "zh": "我们都是学生。", "pinyin": "Wǒmen dōu shì xuésheng.", "en": "We are all students." }
+      "example": {
+        "zh": "我们都是学生。",
+        "pinyin": "Wǒmen dōu shì xuésheng.",
+        "en": "We are all students."
+      }
     },
     {
       "hanzi": "朋友",
@@ -129,7 +163,11 @@
       "pos": "n.",
       "meaning": "friend",
       "hint": "Second syllable is a soft neutral tone.",
-      "example": { "zh": "她是我的好朋友。", "pinyin": "Tā shì wǒ de hǎo péngyou.", "en": "She is my good friend." }
+      "example": {
+        "zh": "她是我的好朋友。",
+        "pinyin": "Tā shì wǒ de hǎo péngyou.",
+        "en": "She is my good friend."
+      }
     },
     {
       "hanzi": "学生",
@@ -137,7 +175,11 @@
       "pos": "n.",
       "meaning": "student",
       "hint": "Second syllable is neutral.",
-      "example": { "zh": "我是留学生。", "pinyin": "Wǒ shì liúxuéshēng.", "en": "I am an international student." }
+      "example": {
+        "zh": "我是留学生。",
+        "pinyin": "Wǒ shì liúxuéshēng.",
+        "en": "I am an international student."
+      }
     },
     {
       "hanzi": "都",
@@ -145,7 +187,11 @@
       "pos": "adv.",
       "meaning": "both, all",
       "hint": "Placed right before the verb: 我们都是学生.",
-      "example": { "zh": "他们都是中国人。", "pinyin": "Tāmen dōu shì Zhōngguó rén.", "en": "They are all Chinese." }
+      "example": {
+        "zh": "他们都是中国人。",
+        "pinyin": "Tāmen dōu shì Zhōngguó rén.",
+        "en": "They are all Chinese."
+      }
     },
     {
       "hanzi": "的",
@@ -153,7 +199,11 @@
       "pos": "part.",
       "meaning": "possessive particle (’s / of)",
       "hint": "我的朋友 = my friend; 你的老师 = your teacher.",
-      "example": { "zh": "这是我的书。", "pinyin": "Zhè shì wǒ de shū.", "en": "This is my book." }
+      "example": {
+        "zh": "这是我的书。",
+        "pinyin": "Zhè shì wǒ de shū.",
+        "en": "This is my book."
+      }
     },
     {
       "hanzi": "中国",
@@ -161,7 +211,11 @@
       "pos": "n.",
       "meaning": "China",
       "hint": "Literally “middle country”.",
-      "example": { "zh": "我喜欢中国。", "pinyin": "Wǒ xǐhuan Zhōngguó.", "en": "I like China." }
+      "example": {
+        "zh": "我喜欢中国。",
+        "pinyin": "Wǒ xǐhuan Zhōngguó.",
+        "en": "I like China."
+      }
     },
     {
       "hanzi": "英国",
@@ -169,7 +223,11 @@
       "pos": "n.",
       "meaning": "United Kingdom",
       "hint": "英国人 = British person.",
-      "example": { "zh": "他是英国人。", "pinyin": "Tā shì Yīngguó rén.", "en": "He is British." }
+      "example": {
+        "zh": "他是英国人。",
+        "pinyin": "Tā shì Yīngguó rén.",
+        "en": "He is British."
+      }
     },
     {
       "hanzi": "美国",
@@ -177,7 +235,11 @@
       "pos": "n.",
       "meaning": "United States",
       "hint": "美 (beautiful) + 国 (country).",
-      "example": { "zh": "她是美国人。", "pinyin": "Tā shì Měiguó rén.", "en": "She is American." }
+      "example": {
+        "zh": "她是美国人。",
+        "pinyin": "Tā shì Měiguó rén.",
+        "en": "She is American."
+      }
     },
     {
       "hanzi": "认识",
@@ -185,7 +247,11 @@
       "pos": "v.",
       "meaning": "to know, to meet",
       "hint": "认识你很高兴 = Nice to meet you!",
-      "example": { "zh": "认识你很高兴！", "pinyin": "Rènshi nǐ hěn gāoxìng!", "en": "Nice to meet you!" }
+      "example": {
+        "zh": "认识你很高兴！",
+        "pinyin": "Rènshi nǐ hěn gāoxìng!",
+        "en": "Nice to meet you!"
+      }
     }
   ],
   "grammar": [
@@ -195,8 +261,16 @@
       "formula": "[Subject] + 是 / 不是 + [Noun / Nationality]",
       "summary": "Use 是 to connect a person to a nationality or role, with no “a/an”. Negate with 不是 (spoken bú shì).",
       "examples": [
-        { "zh": "我是英国人。", "pinyin": "Wǒ shì Yīngguó rén.", "en": "I am British." },
-        { "zh": "我不是老师，我是学生。", "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuésheng.", "en": "I am not a teacher; I am a student." }
+        {
+          "zh": "我是英国人。",
+          "pinyin": "Wǒ shì Yīngguó rén.",
+          "en": "I am British."
+        },
+        {
+          "zh": "我不是老师，我是学生。",
+          "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuésheng.",
+          "en": "I am not a teacher; I am a student."
+        }
       ],
       "watchOut": "Do not use 是 before plain adjectives like 好 (say 我很好, not 我是很好)."
     },
@@ -206,8 +280,16 @@
       "formula": "[Noun / Pronoun] + 呢？",
       "summary": "After answering a question, attach 呢 to another person or topic to ask “And what about …?” without repeating the full question.",
       "examples": [
-        { "zh": "我是中国人，你呢？", "pinyin": "Wǒ shì Zhōngguó rén, nǐ ne?", "en": "I'm Chinese. And you?" },
-        { "zh": "我是学生，他呢？", "pinyin": "Wǒ shì xuésheng, tā ne?", "en": "I'm a student. What about him?" }
+        {
+          "zh": "我是中国人，你呢？",
+          "pinyin": "Wǒ shì Zhōngguó rén, nǐ ne?",
+          "en": "I'm Chinese. And you?"
+        },
+        {
+          "zh": "我是学生，他呢？",
+          "pinyin": "Wǒ shì xuésheng, tā ne?",
+          "en": "I'm a student. What about him?"
+        }
       ]
     },
     {
@@ -216,8 +298,16 @@
       "formula": "[Plural Subject] + 都 + [Verb]",
       "summary": "都 always comes after the plural subject and right before the verb — never at the beginning of the sentence.",
       "examples": [
-        { "zh": "我们都是学生。", "pinyin": "Wǒmen dōu shì xuésheng.", "en": "We are all students." },
-        { "zh": "他们都是我的朋友。", "pinyin": "Tāmen dōu shì wǒ de péngyou.", "en": "They are all my friends." }
+        {
+          "zh": "我们都是学生。",
+          "pinyin": "Wǒmen dōu shì xuésheng.",
+          "en": "We are all students."
+        },
+        {
+          "zh": "他们都是我的朋友。",
+          "pinyin": "Tāmen dōu shì wǒ de péngyou.",
+          "en": "They are all my friends."
+        }
       ]
     }
   ],
@@ -229,9 +319,21 @@
         "label": "Person",
         "suffix": "是",
         "options": [
-          { "zh": "我", "pinyin": "Wǒ", "en": "I am" },
-          { "zh": "你", "pinyin": "Nǐ", "en": "You are" },
-          { "zh": "他", "pinyin": "Tā", "en": "He is" }
+          {
+            "zh": "我",
+            "pinyin": "Wǒ",
+            "en": "I am"
+          },
+          {
+            "zh": "你",
+            "pinyin": "Nǐ",
+            "en": "You are"
+          },
+          {
+            "zh": "他",
+            "pinyin": "Tā",
+            "en": "He is"
+          }
         ]
       },
       {
@@ -239,10 +341,26 @@
         "label": "Country",
         "suffix": "人",
         "options": [
-          { "zh": "中国", "pinyin": "Zhōngguó", "en": "Chinese" },
-          { "zh": "英国", "pinyin": "Yīngguó", "en": "British" },
-          { "zh": "美国", "pinyin": "Měiguó", "en": "American" },
-          { "zh": "日本", "pinyin": "Rìběn", "en": "Japanese" }
+          {
+            "zh": "中国",
+            "pinyin": "Zhōngguó",
+            "en": "Chinese"
+          },
+          {
+            "zh": "英国",
+            "pinyin": "Yīngguó",
+            "en": "British"
+          },
+          {
+            "zh": "美国",
+            "pinyin": "Měiguó",
+            "en": "American"
+          },
+          {
+            "zh": "日本",
+            "pinyin": "Rìběn",
+            "en": "Japanese"
+          }
         ]
       }
     ],
@@ -353,7 +471,10 @@
       "meaning": "person",
       "focus": "Basic strokes: left-falling (撇) + right-falling (捺)",
       "strokeNote": "Start with the sweeping left-falling stroke, then brace it with the right-falling stroke.",
-      "paths": ["M105 35 Q92 115 40 165", "M96 85 Q122 135 168 165"]
+      "paths": [
+        "M105 35 Q92 115 40 165",
+        "M96 85 Q122 135 168 165"
+      ]
     },
     {
       "hanzi": "大",
@@ -361,7 +482,11 @@
       "meaning": "big",
       "focus": "Person stretching out both arms",
       "strokeNote": "Horizontal stroke first, then the center-left sweep, then the right leg.",
-      "paths": ["M35 80 L165 80", "M100 32 Q96 115 40 168", "M100 95 Q126 138 168 168"]
+      "paths": [
+        "M35 80 L165 80",
+        "M100 32 Q96 115 40 168",
+        "M100 95 Q126 138 168 168"
+      ]
     },
     {
       "hanzi": "口",
@@ -369,7 +494,11 @@
       "meaning": "mouth",
       "focus": "3-stroke enclosure rule",
       "strokeNote": "Left vertical, top-right corner turn, then close the bottom from left to right.",
-      "paths": ["M52 52 L58 152", "M52 52 L148 52 L140 148", "M58 148 L140 148"]
+      "paths": [
+        "M52 52 L58 152",
+        "M52 52 L148 52 L140 148",
+        "M58 148 L140 148"
+      ]
     }
   ],
   "builders": [
@@ -378,12 +507,29 @@
       "prompt": "Ask someone which country they are from.",
       "english": "Which country are you from?",
       "tokens": [
-        { "zh": "你", "pinyin": "nǐ" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "哪国人", "pinyin": "nǎ guó rén" },
-        { "zh": "？", "pinyin": "" }
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "哪国人",
+          "pinyin": "nǎ guó rén"
+        },
+        {
+          "zh": "？",
+          "pinyin": ""
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Subject (你) + 是 + 哪国人 + ？"
     },
     {
@@ -391,12 +537,29 @@
       "prompt": "Say “I'm Chinese. And you?”",
       "english": "I'm Chinese. And you?",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "中国人，", "pinyin": "Zhōngguó rén," },
-        { "zh": "你呢？", "pinyin": "nǐ ne?" }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "中国人，",
+          "pinyin": "Zhōngguó rén,"
+        },
+        {
+          "zh": "你呢？",
+          "pinyin": "nǐ ne?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "State your nationality first, then add 你呢？ to bounce the question back."
     },
     {
@@ -404,12 +567,29 @@
       "prompt": "Say “We are all students.”",
       "english": "We are all students.",
       "tokens": [
-        { "zh": "我们", "pinyin": "wǒmen" },
-        { "zh": "都", "pinyin": "dōu" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "学生。", "pinyin": "xuésheng." }
+        {
+          "zh": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "zh": "都",
+          "pinyin": "dōu"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "学生。",
+          "pinyin": "xuésheng."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "都 always goes after the subject (我们) and before the verb (是)."
     },
     {
@@ -417,12 +597,29 @@
       "prompt": "Introduce someone: “She is my good friend.”",
       "english": "She is my good friend.",
       "tokens": [
-        { "zh": "她", "pinyin": "tā" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "我的", "pinyin": "wǒ de" },
-        { "zh": "好朋友。", "pinyin": "hǎo péngyou." }
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "我的",
+          "pinyin": "wǒ de"
+        },
+        {
+          "zh": "好朋友。",
+          "pinyin": "hǎo péngyou."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Use 我的 (my) before 好朋友 (good friend)."
     }
   ],
@@ -436,9 +633,18 @@
       "sentenceAfter": "国人？",
       "englishHint": "What country are you from?",
       "options": [
-        { "text": "哪", "explanation": "Correct! 哪 (nǎ) means “which”: 哪国人 = person of which country." },
-        { "text": "呢", "explanation": "呢 is a sentence-ending particle (“what about…?”)." },
-        { "text": "都", "explanation": "都 means “all/both”." }
+        {
+          "text": "哪",
+          "explanation": "Correct! 哪 (nǎ) means “which”: 哪国人 = person of which country."
+        },
+        {
+          "text": "呢",
+          "explanation": "呢 is a sentence-ending particle (“what about…?”)."
+        },
+        {
+          "text": "都",
+          "explanation": "都 means “all/both”."
+        }
       ],
       "answer": 0
     },
@@ -451,9 +657,18 @@
       "sentenceAfter": "是学生。",
       "englishHint": "We are all students.",
       "options": [
-        { "text": "的", "explanation": "的 marks possession, not “all”." },
-        { "text": "都", "explanation": "Yes! 都 sits right before 是: 我们都是学生." },
-        { "text": "哪", "explanation": "哪 means “which”." }
+        {
+          "text": "的",
+          "explanation": "的 marks possession, not “all”."
+        },
+        {
+          "text": "都",
+          "explanation": "Yes! 都 sits right before 是: 我们都是学生."
+        },
+        {
+          "text": "哪",
+          "explanation": "哪 means “which”."
+        }
       ],
       "answer": 1
     },
@@ -465,9 +680,18 @@
       "audioText": "她不是老师，她是学生。她是美国人。",
       "englishHint": "She is not a teacher, she is a student. She is American.",
       "options": [
-        { "text": "China", "explanation": "China is 中国. Listen for 美国人." },
-        { "text": "United Kingdom", "explanation": "UK is 英国. Listen again to the last phrase." },
-        { "text": "United States", "explanation": "Correct! 美国人 means an American." }
+        {
+          "text": "China",
+          "explanation": "China is 中国. Listen for 美国人."
+        },
+        {
+          "text": "United Kingdom",
+          "explanation": "UK is 英国. Listen again to the last phrase."
+        },
+        {
+          "text": "United States",
+          "explanation": "Correct! 美国人 means an American."
+        }
       ],
       "answer": 2
     },
@@ -479,9 +703,18 @@
       "audioText": "我们都是好朋友。",
       "englishHint": "We are all good friends.",
       "options": [
-        { "text": "They are all good friends", "explanation": "Yes! 我们都是好朋友 = We are all good friends." },
-        { "text": "They are all teachers", "explanation": "Teachers would be 老师, not 好朋友." },
-        { "text": "They are from Japan", "explanation": "No country is mentioned here." }
+        {
+          "text": "They are all good friends",
+          "explanation": "Yes! 我们都是好朋友 = We are all good friends."
+        },
+        {
+          "text": "They are all teachers",
+          "explanation": "Teachers would be 老师, not 好朋友."
+        },
+        {
+          "text": "They are from Japan",
+          "explanation": "No country is mentioned here."
+        }
       ],
       "answer": 0
     },
@@ -493,9 +726,18 @@
       "speakerLine": "我是中国人，你呢？",
       "englishHint": "I'm Chinese. And you?",
       "options": [
-        { "text": "我是英国人。", "explanation": "Natural and direct! Answers 你呢？ with your own nationality." },
-        { "text": "谢谢！", "explanation": "谢谢 means “thank you” — answer their question about where you're from." },
-        { "text": "请坐！", "explanation": "请坐 means “please sit down”." }
+        {
+          "text": "我是英国人。",
+          "explanation": "Natural and direct! Answers 你呢？ with your own nationality."
+        },
+        {
+          "text": "谢谢！",
+          "explanation": "谢谢 means “thank you” — answer their question about where you're from."
+        },
+        {
+          "text": "请坐！",
+          "explanation": "请坐 means “please sit down”."
+        }
       ],
       "answer": 0
     },
@@ -507,9 +749,18 @@
       "speakerLine": "这是我的好朋友，他是日本人。",
       "englishHint": "This is my good friend; he is Japanese.",
       "options": [
-        { "text": "老师，再见！", "explanation": "You just met them — greet them instead!" },
-        { "text": "你好！认识你很高兴。", "explanation": "Perfect! “Hello! Nice to meet you.”" },
-        { "text": "我们都不是人。", "explanation": "Whoa, that means “None of us are people”!" }
+        {
+          "text": "老师，再见！",
+          "explanation": "You just met them — greet them instead!"
+        },
+        {
+          "text": "你好！认识你很高兴。",
+          "explanation": "Perfect! “Hello! Nice to meet you.”"
+        },
+        {
+          "text": "我们都不是人。",
+          "explanation": "Whoa, that means “None of us are people”!"
+        }
       ],
       "answer": 1
     }
@@ -605,9 +856,18 @@
       "id": "ask-nationality",
       "prompt": "How do you ask a new friend where they are from?",
       "options": [
-        { "text": "你是哪国人？", "explanation": "Yes! Literally: “You are which country’s person?”" },
-        { "text": "你好吗？", "explanation": "你好吗 asks “How are you?”, not where someone is from." },
-        { "text": "谢谢你！", "explanation": "谢谢你 means “Thank you!”." }
+        {
+          "text": "你是哪国人？",
+          "explanation": "Yes! Literally: “You are which country’s person?”"
+        },
+        {
+          "text": "你好吗？",
+          "explanation": "你好吗 asks “How are you?”, not where someone is from."
+        },
+        {
+          "text": "谢谢你！",
+          "explanation": "谢谢你 means “Thank you!”."
+        }
       ],
       "answer": 0
     },
@@ -615,9 +875,18 @@
       "id": "use-ne",
       "prompt": "You just said “我是英国人”. How do you ask “And you?” concisely?",
       "options": [
-        { "text": "你吗？", "explanation": "吗 turns full statements into yes/no questions; use 呢 for “And you?”." },
-        { "text": "你呢？", "explanation": "Spot on! 你呢 bounces the same question right back." },
-        { "text": "你是。", "explanation": "你是 just means “You are”." }
+        {
+          "text": "你吗？",
+          "explanation": "吗 turns full statements into yes/no questions; use 呢 for “And you?”."
+        },
+        {
+          "text": "你呢？",
+          "explanation": "Spot on! 你呢 bounces the same question right back."
+        },
+        {
+          "text": "你是。",
+          "explanation": "你是 just means “You are”."
+        }
       ],
       "answer": 1
     },
@@ -625,9 +894,18 @@
       "id": "neutral-check",
       "prompt": "Which word contains a light neutral tone on its second syllable?",
       "options": [
-        { "text": "中国 (Zhōngguó)", "explanation": "Both syllables carry full tones (1st + 2nd)." },
-        { "text": "朋友 (péngyou)", "explanation": "Correct! The second syllable you has no tone mark." },
-        { "text": "英国 (Yīngguó)", "explanation": "Both syllables carry full tones (1st + 2nd)." }
+        {
+          "text": "中国 (Zhōngguó)",
+          "explanation": "Both syllables carry full tones (1st + 2nd)."
+        },
+        {
+          "text": "朋友 (péngyou)",
+          "explanation": "Correct! The second syllable you has no tone mark."
+        },
+        {
+          "text": "英国 (Yīngguó)",
+          "explanation": "Both syllables carry full tones (1st + 2nd)."
+        }
       ],
       "answer": 1
     },
@@ -635,9 +913,18 @@
       "id": "say-british",
       "prompt": "Choose the natural way to say “She is Chinese.”",
       "options": [
-        { "text": "她是中国人。", "explanation": "Exactly right: Subject + 是 + Country + 人." },
-        { "text": "她中国是人。", "explanation": "Keep 是 right before the country: 她是中国人." },
-        { "text": "她是人中国。", "explanation": "Put the country before 人: 中国人." }
+        {
+          "text": "她是中国人。",
+          "explanation": "Exactly right: Subject + 是 + Country + 人."
+        },
+        {
+          "text": "她中国是人。",
+          "explanation": "Keep 是 right before the country: 她是中国人."
+        },
+        {
+          "text": "她是人中国。",
+          "explanation": "Put the country before 人: 中国人."
+        }
       ],
       "answer": 0
     },
@@ -645,9 +932,18 @@
       "id": "dou-position",
       "prompt": "Where does 都 (all/both) belong in “We are all students”?",
       "options": [
-        { "text": "都我们是学生。", "explanation": "都 never goes before the subject." },
-        { "text": "我们都是学生。", "explanation": "Yes! Subject + 都 + Verb." },
-        { "text": "我们是都学生。", "explanation": "Put 都 before the verb 是, not after it." }
+        {
+          "text": "都我们是学生。",
+          "explanation": "都 never goes before the subject."
+        },
+        {
+          "text": "我们都是学生。",
+          "explanation": "Yes! Subject + 都 + Verb."
+        },
+        {
+          "text": "我们是都学生。",
+          "explanation": "Put 都 before the verb 是, not after it."
+        }
       ],
       "answer": 1
     },
@@ -655,9 +951,18 @@
       "id": "negate-shi",
       "prompt": "How do you say “I am not a teacher”?",
       "options": [
-        { "text": "我不是老师。", "explanation": "Correct! Negate 是 with 不 (spoken bú shì)." },
-        { "text": "我没是老师。", "explanation": "Negate 是 with 不, never 没." },
-        { "text": "我不老师。", "explanation": "Keep the verb 是: 我不是老师." }
+        {
+          "text": "我不是老师。",
+          "explanation": "Correct! Negate 是 with 不 (spoken bú shì)."
+        },
+        {
+          "text": "我没是老师。",
+          "explanation": "Negate 是 with 不, never 没."
+        },
+        {
+          "text": "我不老师。",
+          "explanation": "Keep the verb 是: 我不是老师."
+        }
       ],
       "answer": 0
     }

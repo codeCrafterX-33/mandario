@@ -1,0 +1,135 @@
+{
+  "title": "After the lesson",
+  "prerequisite": "hsk2-tell-your-story",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-10-after-the-lesson",
+  "targetSeconds": 65,
+  "lines": [
+    [
+      "Lin",
+      "今天老师让我们听的故事，你听懂了吗？我只听懂了第一句话。",
+      "Jīntiān lǎoshī ràng wǒmen tīng de gùshi, nǐ tīng dǒng le ma? Wǒ zhǐ tīng dǒng le dì yī jù huà.",
+      "Did you understand the story the teacher had us listen to today? I only understood the first sentence."
+    ],
+    [
+      "Chen",
+      "第一次我也没听懂。第二次我先看了题，再听，就懂了一点儿。",
+      "Dì yī cì wǒ yě méi tīng dǒng. Dì èr cì wǒ xiān kàn le tí, zài tīng, jiù dǒng le yìdiǎnr.",
+      "I didn't understand it the first time either. The second time, I read the questions before listening and understood a little."
+    ],
+    [
+      "Lin",
+      "我知道是两个人说话，但是不知道他们要去哪儿。你听见了吗？",
+      "Wǒ zhīdào shì liǎng ge rén shuōhuà, dànshì bù zhīdào tāmen yào qù nǎr. Nǐ tīngjiàn le ma?",
+      "I know there were two people talking, but I don't know where they were going. Did you catch that?"
+    ],
+    [
+      "Chen",
+      "听见了。他们想去机场，但是下雨了，所以不想坐公共汽车。",
+      "Tīngjiàn le. Tāmen xiǎng qù jīchǎng, dànshì xià yǔ le, suǒyǐ bù xiǎng zuò gōnggòng qìchē.",
+      "Yes. They wanted to go to the airport, but it was raining, so they didn't want to take the bus."
+    ],
+    [
+      "Lin",
+      "那他们坐什么车去？我听见一个人说要给朋友打电话。",
+      "Nà tāmen zuò shénme chē qù? Wǒ tīngjiàn yí ge rén shuō yào gěi péngyou dǎ diànhuà.",
+      "Then how were they going to get there? I heard one person say they would call a friend."
+    ],
+    [
+      "Chen",
+      "对，他想请朋友开车送他们去。朋友已经在公司了，离他们很近。",
+      "Duì, tā xiǎng qǐng péngyou kāi chē sòng tāmen qù. Péngyou yǐjīng zài gōngsī le, lí tāmen hěn jìn.",
+      "That's right. He wanted to ask the friend to drive them there. The friend was already at the office, nearby."
+    ],
+    [
+      "Lin",
+      "现在我知道了。还有一道题问他们几点出门，我没听见时间。",
+      "Xiànzài wǒ zhīdào le. Hái yǒu yí dào tí wèn tāmen jǐ diǎn chū mén, wǒ méi tīngjiàn shíjiān.",
+      "Now I understand. Another question asked what time they were leaving home. I didn't catch the time."
+    ],
+    [
+      "Chen",
+      "那我们再听一次吧。这次你听时间，我听他们在哪里等朋友。",
+      "Nà wǒmen zài tīng yí cì ba. Zhè cì nǐ tīng shíjiān, wǒ tīng tāmen zài nǎli děng péngyou.",
+      "Then let's listen once more. This time you listen for the time, and I'll listen for where they wait for their friend."
+    ],
+    [
+      "Lin",
+      "好。我已经看完题了。你等一下，我先写我听懂的句子。",
+      "Hǎo. Wǒ yǐjīng kàn wán tí le. Nǐ děng yíxià, wǒ xiān xiě wǒ tīng dǒng de jùzi.",
+      "Okay. I have finished reading the questions. Wait a moment; I will first write the sentences I understood."
+    ],
+    [
+      "Chen",
+      "可以，慢一点儿没关系。你准备好了告诉我，我们一起听。",
+      "Kěyǐ, màn yìdiǎnr méi guānxi. Nǐ zhǔnbèi hǎo le gàosu wǒ, wǒmen yìqǐ tīng.",
+      "Sure, it's fine to take it slowly. Tell me when you're ready, and we'll listen together."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What are Lin and Chen doing?",
+      "options": [
+        "Waiting for a flight",
+        "Asking a friend for a lift",
+        "Reviewing a classroom listening activity"
+      ],
+      "answer": 2,
+      "cue": "Distinguish the friends' own conversation from the story they heard in class.",
+      "line": 0
+    },
+    {
+      "prompt": "In the classroom story, where do the two people want to go?",
+      "options": [
+        "The airport",
+        "The school",
+        "A clothes shop"
+      ],
+      "answer": 0,
+      "cue": "Chen explains the destination of the people in the story.",
+      "line": 3
+    },
+    {
+      "prompt": "What will Lin listen for next?",
+      "options": [
+        "The name of the driver",
+        "The time the people leave home",
+        "The price of a bus ticket"
+      ],
+      "answer": 1,
+      "cue": "Listen to how Chen divides the listening task between them.",
+      "line": 7
+    }
+  ],
+  "starts": [
+    0,
+    5.25,
+    12.38,
+    18.66,
+    25.64,
+    31.04,
+    37.78,
+    44.55,
+    50.44,
+    56.27
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-10-after-the-lesson-line-01",
+    "dialogue:hsk2-10-after-the-lesson-line-02",
+    "dialogue:hsk2-10-after-the-lesson-line-03",
+    "dialogue:hsk2-10-after-the-lesson-line-04",
+    "dialogue:hsk2-10-after-the-lesson-line-05",
+    "dialogue:hsk2-10-after-the-lesson-line-06",
+    "dialogue:hsk2-10-after-the-lesson-line-07",
+    "dialogue:hsk2-10-after-the-lesson-line-08",
+    "dialogue:hsk2-10-after-the-lesson-line-09",
+    "dialogue:hsk2-10-after-the-lesson-line-10"
+  ],
+  "preListen": [
+    {
+      "chinese": "句子",
+      "pinyin": "jùzi",
+      "english": "A sentence."
+    }
+  ]
+}

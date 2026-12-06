@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { LearningProgressSummary } from "@/components/profile/LearningProgressSummary";
+import { LearningGoalCard } from "@/components/profile/LearningGoalCard";
 import { redirect } from "next/navigation";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 import { isCurrentUserAdmin } from "@/lib/admin-auth";
@@ -26,11 +28,11 @@ export default async function ProfilePage() {
       select: {
         id: true, examId: true, status: true, score: true, expiresAt: true,
         submittedAt: true, updatedAt: true,
-        exam: { select: { title: true, slug: true, hskLevel: true } },
+        exam: { select: { title: true, slug: true, hskLevel: true, examType: true } },
       },
     }),
     prismadb.exam.findMany({
-      select: { id: true, title: true, slug: true, hskLevel: true },
+      select: { id: true, title: true, slug: true, hskLevel: true, examType: true },
       orderBy: [{ hskLevel: "asc" }, { title: "asc" }, { id: "asc" }],
     }),
     fullAccess ? prismadb.vocabularyProgress.count({
@@ -42,13 +44,14 @@ export default async function ProfilePage() {
   const now = new Date();
   const accessibleIds = new Set(exams.map((exam) => exam.id));
   const progress = summarizeLearnerProgress(
-    attempts.map((attempt) => ({ ...attempt, score: Number(attempt.score) })), now,
+    attempts.filter(attempt => attempt.exam.examType === "HSK_MOCK").map((attempt) => ({ ...attempt, score: Number(attempt.score) })), now,
   );
   const attemptedIds = new Set(attempts.map((attempt) => attempt.examId));
   const resume = attempts.find((attempt) =>
     accessibleIds.has(attempt.examId) && attempt.status === "IN_PROGRESS" && attempt.expiresAt > now,
   );
-  const nextExam = exams.find((exam) => !attemptedIds.has(exam.id));
+  const mockExams = exams.filter(exam => exam.examType === "HSK_MOCK");
+  const nextExam = mockExams.find((exam) => !attemptedIds.has(exam.id));
   const metrics = [
     { label: "Completed exams", value: progress.completed },
     { label: "Average score", value: progress.averageScore === null ? "—" : `${Math.round(progress.averageScore)}%` },
@@ -77,11 +80,14 @@ export default async function ProfilePage() {
         </header>
 
         <nav aria-label="Dashboard" className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-vermilion-600">
-          <Link href="/profile/progress" prefetch={false}>Exam history</Link>
+          <Link href="/profile/progress" prefetch={false}>Your progress</Link>
           <Link href="/profile/review" prefetch={false}>Review queue</Link>
           <Link href="/profile/settings" prefetch={false}>Account settings</Link>
           {isAdmin && <Link href="/admin" prefetch={false}>Admin dashboard</Link>}
         </nav>
+
+        <LearningGoalCard userId={userId} />
+        <LearningProgressSummary userId={userId} compact />
 
         <section aria-label="Performance summary" className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {metrics.map(({ label, value }) => (
@@ -121,10 +127,10 @@ export default async function ProfilePage() {
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[1, 2, 3, 4, 5, 6].map((level) => {
-              const levelExams = exams.filter((exam) => exam.hskLevel === level);
-              const completed = attempts.filter((attempt) =>
-                attempt.exam.hskLevel === level && attempt.status !== "IN_PROGRESS" && accessibleIds.has(attempt.examId),
-              ).length;
+              const levelExams = mockExams.filter((exam) => exam.hskLevel === level);
+              const completed = new Set(attempts.filter((attempt) =>
+                attempt.exam.examType === "HSK_MOCK" && attempt.exam.hskLevel === level && attempt.status !== "IN_PROGRESS" && accessibleIds.has(attempt.examId),
+              ).map(attempt => attempt.examId)).size;
               const total = levelExams.length;
               const next = levelExams.find((exam) => !attemptedIds.has(exam.id));
               return (
@@ -143,7 +149,7 @@ export default async function ProfilePage() {
 
         <section className={panel} aria-labelledby="recent-title">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h2 className="text-2xl font-black text-ink" id="recent-title">Recent exams</h2>
+            <h2 className="text-2xl font-black text-ink" id="recent-title">Recent quizzes and exams</h2>
             <Link className={linkClass} href="/profile/progress" prefetch={false}>Full history<ArrowUpRight size={16} /></Link>
           </div>
           {attempts.length === 0 ? <p className="mt-6 text-sm text-zinc-600">Your exam history will appear here after your first attempt.</p> : (

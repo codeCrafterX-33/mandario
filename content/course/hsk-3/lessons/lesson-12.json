@@ -1,0 +1,1300 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-tell-the-whole-story",
+  "number": 12,
+  "unitNumber": 3,
+  "title": "Tell the whole story",
+  "chinese": "说说自己的变化",
+  "pinyin": "shuō shuō zì jǐ de biàn huà",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": true,
+  "subtitle": "Welcome a friend back, return a borrowed book, and explain how your routines and confidence have changed.",
+  "goals": [
+    "Describe an activity continuing up to now.",
+    "Tell clock time with 差 and explain purpose with 为 / 为了.",
+    "Bring results, directions, 把 and 被 into a connected story."
+  ],
+  "words": [
+    {
+      "hanzi": "变化",
+      "pinyin": "biàn huà",
+      "meaning": "change; transformation",
+      "hint": "Can name a change or describe changing.",
+      "pos": "",
+      "example": {
+        "zh": "这个地方的变化很大。",
+        "pinyin": "zhè ge dì fang de biàn huà hěn dà。",
+        "en": "This place has changed a great deal."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "多么",
+      "pinyin": "duō me",
+      "meaning": "how; what a…",
+      "hint": "Use before a description for emphasis.",
+      "pos": "",
+      "example": {
+        "zh": "这里的环境多么好啊！",
+        "pinyin": "zhè lǐ de huán jìng duō me hǎo a！",
+        "en": "How lovely the surroundings are here!"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huān yíng",
+      "meaning": "welcome",
+      "hint": "Name the guest or their arrival after 欢迎.",
+      "pos": "",
+      "example": {
+        "zh": "欢迎你来我们家！",
+        "pinyin": "huān yíng nǐ lái wǒ men jiā！",
+        "en": "Welcome to our home!"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "回答",
+      "pinyin": "huí dá",
+      "meaning": "answer; reply",
+      "hint": "Use before the question being answered.",
+      "pos": "",
+      "example": {
+        "zh": "请你回答这个问题。",
+        "pinyin": "qǐng nǐ huí dá zhè ge wèn tí。",
+        "en": "Please answer this question."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "huán",
+      "meaning": "return; give back",
+      "hint": "Use huán for returning; compare hái for still or also.",
+      "pos": "",
+      "example": {
+        "zh": "这本词典我明天还给你。",
+        "pinyin": "zhè běn cí diǎn wǒ míng tiān huán gěi nǐ。",
+        "en": "I will return this dictionary to you tomorrow."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guò",
+      "meaning": "pass; cross; celebrate",
+      "hint": "Use guò for passing or celebrating; compare light guo for experience.",
+      "pos": "",
+      "example": {
+        "zh": "过了这条河就是公园。",
+        "pinyin": "guò le zhè tiáo hé jiù shì gōng yuán。",
+        "en": "The park is just across this river."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "起来",
+      "pinyin": "qǐ lái",
+      "meaning": "rise; get up; an extension after a verb",
+      "hint": "Use after a verb for upward motion or a contextual extension.",
+      "pos": "",
+      "example": {
+        "zh": "请站起来看看外面的月亮。",
+        "pinyin": "qǐng zhàn qǐ lái kàn kàn wài miàn de yuè liang。",
+        "en": "Please stand up and look at the moon outside."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "为",
+      "pinyin": "wèi",
+      "meaning": "for; for the sake of",
+      "hint": "Use wèi when introducing the person or purpose served.",
+      "pos": "",
+      "example": {
+        "zh": "我为你准备了茶。",
+        "pinyin": "wǒ wèi nǐ zhǔn bèi le chá。",
+        "en": "I prepared tea for you."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "为了",
+      "pinyin": "wèi le",
+      "meaning": "in order to; for the purpose of",
+      "hint": "Introduce the goal of the following action.",
+      "pos": "",
+      "example": {
+        "zh": "为了学好中文，我每天都练习。",
+        "pinyin": "wèi le xué hǎo zhōng wén， wǒ měi tiān dōu liàn xí。",
+        "en": "I practise every day in order to learn Chinese well."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "一会儿",
+      "pinyin": "yí huìr",
+      "meaning": "a little while",
+      "hint": "Use for a short, flexible duration.",
+      "pos": "",
+      "example": {
+        "zh": "请坐一会儿，我们喝点儿茶。",
+        "pinyin": "qǐng zuò yí huìr， wǒ men hē diǎn ér chá。",
+        "en": "Please sit for a while and have some tea."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhǐ",
+      "meaning": "only; just",
+      "hint": "Use before the action or amount being limited.",
+      "pos": "",
+      "example": {
+        "zh": "我今天只想在家休息。",
+        "pinyin": "wǒ jīn tiān zhī xiǎng zài jiā xiū xi。",
+        "en": "I only want to rest at home today."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "meaning": "mouth; measure word for family members",
+      "hint": "Use 口 when counting people in a household.",
+      "pos": "",
+      "example": {
+        "zh": "我家有三口人。",
+        "pinyin": "wǒ jiā yǒu sān kǒu rén。",
+        "en": "There are three people in my family."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "meaning": "measure word for long or narrow things",
+      "hint": "Use for rivers, trousers and similar items.",
+      "pos": "",
+      "example": {
+        "zh": "这个公园里有两条小河。",
+        "pinyin": "zhè ge gōng yuán lǐ yǒu liǎng tiáo xiǎo hé。",
+        "en": "There are two small rivers in this park."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "meaning": "polite measure word for people",
+      "hint": "Review a respectful way of introducing someone.",
+      "pos": "",
+      "example": {
+        "zh": "这位是我的朋友。",
+        "pinyin": "zhè wèi shì wǒ de péng yǒu。",
+        "en": "This is my friend."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "meaning": "take; hold; fetch",
+      "hint": "Review handling an object.",
+      "pos": "",
+      "example": {
+        "zh": "请把这本书拿好。",
+        "pinyin": "qǐng bǎ zhè běn shū ná hǎo。",
+        "en": "Please keep hold of this book."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "洗手间",
+      "pinyin": "xǐ shǒu jiān",
+      "meaning": "washroom; restroom",
+      "hint": "A polite everyday word for a toilet or washroom.",
+      "pos": "",
+      "example": {
+        "zh": "洗手间在房间外面。",
+        "pinyin": "xǐ shǒu jiān zài fáng jiān wài miàn。",
+        "en": "The washroom is outside the room."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "空调",
+      "pinyin": "kōng tiáo",
+      "meaning": "air conditioner",
+      "hint": "调 is tiáo in this word.",
+      "pos": "",
+      "example": {
+        "zh": "走以前，请把空调关了。",
+        "pinyin": "zǒu yǐ qián， qǐng bǎ kōng tiáo guān le。",
+        "en": "Please turn off the air conditioner before you leave."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "灯",
+      "pinyin": "dēng",
+      "meaning": "light; lamp",
+      "hint": "Use 盏 to count a lamp.",
+      "pos": "",
+      "example": {
+        "zh": "桌上有一盏灯。",
+        "pinyin": "zhuō shàng yǒu yì zhǎn dēng。",
+        "en": "There is a lamp on the table."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "打扫",
+      "pinyin": "dǎ sǎo",
+      "meaning": "clean; sweep",
+      "hint": "Name the space being cleaned after the verb.",
+      "pos": "",
+      "example": {
+        "zh": "我花了一个小时打扫房间。",
+        "pinyin": "wǒ huā le yí gè xiǎo shí dǎ sǎo fáng jiān。",
+        "en": "I spent an hour cleaning the room."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōng yuán",
+      "meaning": "park",
+      "hint": "A public place for walking and relaxing.",
+      "pos": "",
+      "example": {
+        "zh": "我们在公园里走了一会儿。",
+        "pinyin": "wǒ men zài gōng yuán lǐ zǒu le yí huìr。",
+        "en": "We walked in the park for a little while."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "饭馆",
+      "pinyin": "fàn guǎn",
+      "meaning": "restaurant",
+      "hint": "Use 家 to count a restaurant.",
+      "pos": "",
+      "example": {
+        "zh": "这家饭馆的面条很好吃。",
+        "pinyin": "zhè jiā fàn guǎn de miàn tiáo hěn hǎo chī。",
+        "en": "The noodles at this restaurant are delicious."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "面条",
+      "pinyin": "miàn tiáo",
+      "meaning": "noodles",
+      "hint": "Review a familiar food with 条 inside the word.",
+      "pos": "",
+      "example": {
+        "zh": "我想吃一碗面条。",
+        "pinyin": "wǒ xiǎng chī yì wǎn miàn tiáo。",
+        "en": "I would like a bowl of noodles."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "meaning": "spend time or money",
+      "hint": "Name the time or money spent after 花.",
+      "pos": "",
+      "example": {
+        "zh": "我花了半个小时准备晚饭。",
+        "pinyin": "wǒ huā le bàn gè xiǎo shí zhǔn bèi wǎn fàn。",
+        "en": "I spent half an hour preparing dinner."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "meaning": "full after eating",
+      "hint": "Review the result of having eaten enough.",
+      "pos": "",
+      "example": {
+        "zh": "谢谢，我已经吃饱了。",
+        "pinyin": "xiè xiè， wǒ yǐ jīng chī bǎo le。",
+        "en": "Thank you. I have already eaten enough."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/celebration.webp",
+        "alt": "Friends sharing a small cake, fruit and wrapped gifts at a courtyard gathering."
+      }
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "meaning": "passive marker",
+      "hint": "Review describing what happened to an object.",
+      "pos": "",
+      "example": {
+        "zh": "书被我放在包里了。",
+        "pinyin": "shū bèi wǒ fàng zài bāo lǐ le。",
+        "en": "The book was put in my bag by me."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chú le",
+      "meaning": "except; besides",
+      "hint": "Review the difference made by 还 or 都 in the next clause.",
+      "pos": "",
+      "example": {
+        "zh": "除了中文，我还想学画画。",
+        "pinyin": "chú le zhōng wén， wǒ hái xiǎng xué huà huà。",
+        "en": "Besides Chinese, I would also like to learn drawing."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/study.webp",
+        "alt": "Two friends working with notebooks and books at a quiet study table."
+      }
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "meaning": "close; turn off",
+      "hint": "Use for a door or a device being switched off.",
+      "pos": "",
+      "example": {
+        "zh": "请把门关好。",
+        "pinyin": "qǐng bǎ mén guān hǎo。",
+        "en": "Please close the door properly."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    },
+    {
+      "hanzi": "盏",
+      "pinyin": "zhǎn",
+      "meaning": "measure word for lamps",
+      "hint": "Use before 灯.",
+      "pos": "",
+      "example": {
+        "zh": "房间里有两盏灯。",
+        "pinyin": "fáng jiān lǐ yǒu liǎng zhǎn dēng。",
+        "en": "There are two lamps in the room."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/homecoming.webp",
+        "alt": "Friends welcoming a visitor with tea in a comfortable shared room."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l12-g1",
+      "title": "A duration continuing to now: final 了",
+      "formula": "verb + 了 + duration + 了 / 已经 + duration + 了",
+      "summary": "A final 了 can highlight that a situation has lasted up to now and is still relevant. The surrounding context tells you whether it is continuing.",
+      "examples": [
+        {
+          "zh": "我在这里住了三年了。",
+          "pinyin": "wǒ zài zhè lǐ zhù le sān nián le。",
+          "en": "I have been living here for three years."
+        },
+        {
+          "zh": "我学习中文已经两年了。",
+          "pinyin": "wǒ xué xí zhōng wén yǐ jīng liǎng nián le。",
+          "en": "I have been learning Chinese for two years now."
+        }
+      ],
+      "watchOut": "A duration with one 了 does not automatically prove an activity has stopped. Use the full context."
+    },
+    {
+      "id": "hsk3-l12-g2",
+      "title": "Duration with an object: repeat the verb",
+      "formula": "subject + verb + object + verb + 了 + duration",
+      "summary": "Repeating the verb gives the duration a clear place after the object phrase. This is useful with an action such as studying Chinese or watching television.",
+      "examples": [
+        {
+          "zh": "我学中文学了两个小时。",
+          "pinyin": "wǒ xué zhōng wén xué le liǎng gè xiǎo shí。",
+          "en": "I studied Chinese for two hours."
+        },
+        {
+          "zh": "他看电视看了半个小时。",
+          "pinyin": "tā kàn diàn shì kàn le bàn gè xiǎo shí。",
+          "en": "He watched television for half an hour."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l12-g3",
+      "title": "A quarter to: 差 + amount + hour",
+      "formula": "差 + remaining time + next hour",
+      "summary": "差 can count the time remaining before the next hour. 差一刻八点 means fifteen minutes before eight, or 7:45.",
+      "examples": [
+        {
+          "zh": "现在差一刻八点。",
+          "pinyin": "xiàn zài chà yí kè bā diǎn。",
+          "en": "It is a quarter to eight now."
+        },
+        {
+          "zh": "我们差五分九点见面。",
+          "pinyin": "wǒ men chà wǔ fēn jiǔ diǎn jiàn miàn。",
+          "en": "We will meet at five to nine."
+        }
+      ],
+      "watchOut": "Compare 八点三刻, which is 8:45, with 差一刻八点, which is 7:45."
+    },
+    {
+      "id": "hsk3-l12-g4",
+      "title": "For someone or for a purpose: 为 / 为了",
+      "formula": "为 + person + action / 为了 + goal，action",
+      "summary": "为 can introduce the person served by an action. 为了 clearly introduces a purpose and can begin a clause explaining why an action is taken.",
+      "examples": [
+        {
+          "zh": "我为你准备了茶。",
+          "pinyin": "wǒ wèi nǐ zhǔn bèi le chá。",
+          "en": "I prepared tea for you."
+        },
+        {
+          "zh": "为了学好中文，我每天都练习。",
+          "pinyin": "wèi le xué hǎo zhōng wén， wǒ měi tiān dōu liàn xí。",
+          "en": "I practise every day in order to learn Chinese well."
+        }
+      ],
+      "watchOut": "Use wèi in these purpose phrases. Compare the different reading in 认为 rènwéi."
+    },
+    {
+      "id": "hsk3-l12-g5",
+      "title": "Limit or condition: 只 / 只有 / 只要",
+      "formula": "只 + limited action / 只有…才… / 只要…就…",
+      "summary": "只 limits the action or amount. 只有…才… gives a necessary condition. 只要…就… presents a condition as enough for the stated result.",
+      "examples": [
+        {
+          "zh": "我只想喝茶。",
+          "pinyin": "wǒ zhī xiǎng hē chá。",
+          "en": "I only want tea."
+        },
+        {
+          "zh": "只有完成练习，才能参加比赛。",
+          "pinyin": "zhǐ yǒu wán chéng liàn xí， cái néng cān jiā bǐ sài。",
+          "en": "Only after finishing the practice can you join the competition."
+        },
+        {
+          "zh": "只要有时间，就来坐坐。",
+          "pinyin": "zhǐ yào yǒu shí jiān， jiù lái zuò zuò。",
+          "en": "As long as you have time, come and sit with us."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l12-g6",
+      "title": "Result, direction or possibility?",
+      "formula": "找到 / 拿出来 / 找得到",
+      "summary": "A result reports what was achieved. A direction describes movement. A potential complement says whether the result can be reached in the circumstances.",
+      "examples": [
+        {
+          "zh": "我找到了钥匙，就把它拿出来了。",
+          "pinyin": "wǒ zhǎo dào le yào shi， jiù bǎ tā ná chū lái le。",
+          "en": "I found the key and took it out."
+        },
+        {
+          "zh": "这个盒子不大，我拿得出来。",
+          "pinyin": "zhè ge hé zi bú dà， wǒ ná dé chū lái。",
+          "en": "This box is not large; I can take it out."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l12-g7",
+      "title": "Choose the topic: 把 or 被",
+      "formula": "actor + 把 + object + handling / object + 被 + actor + action",
+      "summary": "把 follows the actor and highlights handling a known object. 被 puts the affected object first. Choose according to what your listener needs to focus on.",
+      "examples": [
+        {
+          "zh": "我把书放在包里了。",
+          "pinyin": "wǒ bǎ shū fàng zài bāo lǐ le。",
+          "en": "I put the book in my bag."
+        },
+        {
+          "zh": "书被我放在包里了。",
+          "pinyin": "shū bèi wǒ fàng zài bāo lǐ le。",
+          "en": "The book was put in my bag by me."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l12-g8",
+      "title": "An expressive description: 多么…啊",
+      "formula": "subject + 多么 + description + 啊",
+      "summary": "多么 gives a description an expressive “how…” meaning. 啊 can warm the exclamation. This is an expression of feeling rather than a neutral question asking for a quantity.",
+      "examples": [
+        {
+          "zh": "这里的环境多么好啊！",
+          "pinyin": "zhè lǐ de huán jìng duō me hǎo a！",
+          "en": "How lovely the surroundings are here!"
+        },
+        {
+          "zh": "今天的月亮多么漂亮啊！",
+          "pinyin": "jīn tiān de yuè liang duō me piào liang a！",
+          "en": "How beautiful the moon is tonight!"
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "The same character, a different job",
+    "tipBody": "还想去。还给你。过节。去过。",
+    "tipAudioText": "还想去。还给你。过节。去过。",
+    "items": [
+      {
+        "id": "hsk3-l12-sound1",
+        "label": "still want to go",
+        "badge": "1",
+        "chinese": "还想去",
+        "pinyin": "hái xiǎng qù",
+        "meaning": "still want to go",
+        "hint": "还 is hái for still or also."
+      },
+      {
+        "id": "hsk3-l12-sound2",
+        "label": "return it to you",
+        "badge": "2",
+        "chinese": "还给你",
+        "pinyin": "huán gěi nǐ",
+        "meaning": "return it to you",
+        "hint": "还 is huán when returning something."
+      },
+      {
+        "id": "hsk3-l12-sound3",
+        "label": "celebrate a festival; have been",
+        "badge": "3",
+        "chinese": "过节，去过",
+        "pinyin": "guò jié， qù guo",
+        "meaning": "celebrate a festival; have been",
+        "hint": "过 is guò as an action and light guo as an experience particle."
+      }
+    ],
+    "tipAudioPinyin": "Hái xiǎng qù. Huán gěi nǐ. Guòjié. Qù guo.",
+    "tipAudioEnglish": "Still want to go. Return it to you. Celebrate a holiday. Have been."
+  },
+  "pattern": {
+    "formula": "为了 + goal + routine",
+    "slots": [
+      {
+        "id": "goal",
+        "label": "Your goal",
+        "options": [
+          {
+            "zh": "学好中文",
+            "pinyin": "xué hǎo zhōng wén",
+            "en": "learn Chinese well"
+          },
+          {
+            "zh": "提高水平",
+            "pinyin": "tí gāo shuǐ píng",
+            "en": "improve my level"
+          }
+        ]
+      },
+      {
+        "id": "action",
+        "label": "Your routine",
+        "options": [
+          {
+            "zh": "练习说话",
+            "pinyin": "liàn xí shuō huà",
+            "en": "practise speaking"
+          },
+          {
+            "zh": "认真复习",
+            "pinyin": "rèn zhēn fù xí",
+            "en": "review carefully"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "为了{goal}，我每天都{action}。",
+    "pinyinTemplate": "wèi le {goal}, wǒ měi tiān dōu {action}.",
+    "enTemplate": "To {goal}, I {action} every day.",
+    "noteTitle": "Try every combination",
+    "noteBody": "为了 names the purpose. 每天都 explains the regular action you take toward it."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Welcome back",
+      "setting": "A visitor returns after time away.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "欢迎你回来！先坐一会儿吧。",
+          "pinyin": "huān yíng nǐ huí lái！ xiān zuò yí huìr  ba。",
+          "english": "Welcome back! Sit down for a little while."
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢。这个地方变化真大，我差一点儿找不到这里。",
+          "pinyin": "xiè xiè。 zhè ge dì fang biàn huà zhēn dà， wǒ chà yì diǎn ér zhǎo bú dào zhè lǐ。",
+          "english": "Thank you. This place has changed so much; I almost could not find it.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我已经在这里住了三年了。现在附近还有一家新饭馆。",
+          "pinyin": "wǒ yǐ jīng zài zhè lǐ zhù le sān nián le。 xiàn zài fù jìn hái yǒu yì jiā xīn fàn guǎn。",
+          "english": "I have been living here for three years now. There is a new restaurant nearby too."
+        },
+        {
+          "speaker": "You",
+          "chinese": "太好了。我们一会儿去吃面条，好吗？",
+          "pinyin": "tài hǎo le。 wǒ men yí huìr  qù chī miàn tiáo， hǎo ma？",
+          "english": "Great. Shall we go for noodles in a little while?",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · A book and a new story",
+      "setting": "Friends look back on a period of study.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "这本词典我用完了，现在还给你。",
+          "pinyin": "zhè běn cí diǎn wǒ yòng wán le， xiàn zài huán gěi nǐ。",
+          "english": "I have finished using this dictionary. I am returning it to you now."
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢。你学习中文多久了？",
+          "pinyin": "xiè xiè。 nǐ xué xí zhōng wén duō jiǔ le？",
+          "english": "Thank you. How long have you been learning Chinese?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "已经两年了。为了学好中文，我每天都练习。",
+          "pinyin": "yǐ jīng liǎng nián le。 wèi le xué hǎo zhōng wén， wǒ měi tiān dōu liàn xí。",
+          "english": "Two years now. I practise every day in order to learn Chinese well."
+        },
+        {
+          "speaker": "You",
+          "chinese": "你的水平提高了很多。下次再给我讲讲你的故事吧。",
+          "pinyin": "nǐ de shuǐ píng tí gāo le hěn duō。 xià cì zài gěi wǒ jiǎng jiǎng nǐ de gù shi ba。",
+          "english": "Your level has improved a lot. Tell me more of your stories next time.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "欢迎你回来！先坐一会儿吧。",
+      "pinyin": "huān yíng nǐ huí lái！ xiān zuò yí huìr  ba。",
+      "english": "Welcome back! Sit down for a little while."
+    },
+    {
+      "speaker": "You",
+      "chinese": "谢谢。这个地方变化真大，我差一点儿找不到这里。",
+      "pinyin": "xiè xiè。 zhè ge dì fang biàn huà zhēn dà， wǒ chà yì diǎn ér zhǎo bú dào zhè lǐ。",
+      "english": "Thank you. This place has changed so much; I almost could not find it.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我已经在这里住了三年了。现在附近还有一家新饭馆。",
+      "pinyin": "wǒ yǐ jīng zài zhè lǐ zhù le sān nián le。 xiàn zài fù jìn hái yǒu yì jiā xīn fàn guǎn。",
+      "english": "I have been living here for three years now. There is a new restaurant nearby too."
+    },
+    {
+      "speaker": "You",
+      "chinese": "太好了。我们一会儿去吃面条，好吗？",
+      "pinyin": "tài hǎo le。 wǒ men yí huìr  qù chī miàn tiáo， hǎo ma？",
+      "english": "Great. Shall we go for noodles in a little while?",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l12-b1",
+      "prompt": "Build: “I have been learning Chinese for two years now.”",
+      "english": "I have been learning Chinese for two years now.",
+      "tokens": [
+        {
+          "zh": "我学习中文",
+          "pinyin": "wǒ xué xí zhōng wén"
+        },
+        {
+          "zh": "已经",
+          "pinyin": "yǐ jīng"
+        },
+        {
+          "zh": "两年",
+          "pinyin": "liǎng nián"
+        },
+        {
+          "zh": "了。",
+          "pinyin": "liǎo。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The duration plus final 了 makes the continuing relevance clear."
+    },
+    {
+      "id": "hsk3-l12-b2",
+      "prompt": "Build: “It is a quarter to eight now.”",
+      "english": "It is a quarter to eight now.",
+      "tokens": [
+        {
+          "zh": "现在",
+          "pinyin": "xiàn zài"
+        },
+        {
+          "zh": "差一刻",
+          "pinyin": "chà yí kè"
+        },
+        {
+          "zh": "八点。",
+          "pinyin": "bā diǎn。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "差 counts the time remaining before the next hour."
+    },
+    {
+      "id": "hsk3-l12-b3",
+      "prompt": "Build: “I prepared tea for you.”",
+      "english": "I prepared tea for you.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "为你",
+          "pinyin": "wèi nǐ"
+        },
+        {
+          "zh": "准备了",
+          "pinyin": "zhǔn bèi le"
+        },
+        {
+          "zh": "茶。",
+          "pinyin": "chá。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "为 introduces the person served by the preparation."
+    },
+    {
+      "id": "hsk3-l12-b4",
+      "prompt": "Build: “I will return this dictionary to you tomorrow.”",
+      "english": "I will return this dictionary to you tomorrow.",
+      "tokens": [
+        {
+          "zh": "这本词典",
+          "pinyin": "zhè běn cí diǎn"
+        },
+        {
+          "zh": "我明天",
+          "pinyin": "wǒ míng tiān"
+        },
+        {
+          "zh": "还给",
+          "pinyin": "huán gěi"
+        },
+        {
+          "zh": "你。",
+          "pinyin": "nǐ。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "还 huán means to give back rather than still or also."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "A purpose",
+      "prompt": "Introduce the goal of your daily practice.",
+      "sentenceBefore": "",
+      "sentenceAfter": "学好中文，我每天都练习。",
+      "options": [
+        {
+          "text": "被",
+          "explanation": "被 introduces a passive event, not this goal."
+        },
+        {
+          "text": "左右",
+          "explanation": "左右 approximates a quantity."
+        },
+        {
+          "text": "为了",
+          "explanation": "为了 introduces the purpose of the daily practice."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l12-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "Return a book",
+      "prompt": "Say you will give the dictionary back.",
+      "sentenceBefore": "这本词典我明天",
+      "sentenceAfter": "给你。",
+      "options": [
+        {
+          "text": "还",
+          "explanation": "还 huán means to return the dictionary."
+        },
+        {
+          "text": "被",
+          "explanation": "被 would require a different passive structure."
+        },
+        {
+          "text": "只",
+          "explanation": "只 limits an action rather than returning the object."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l12-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "How long until now?",
+      "prompt": "How long has the speaker been learning Chinese?",
+      "audioText": "我学习中文已经两年了，现在每天还在练习。",
+      "options": [
+        {
+          "text": "半个小时",
+          "explanation": "Half an hour is not the stated duration."
+        },
+        {
+          "text": "两年",
+          "explanation": "The duration up to now is two years."
+        },
+        {
+          "text": "两个月",
+          "explanation": "The recording says years, not months."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l12-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "A quarter to",
+      "prompt": "Which clock time is stated?",
+      "audioText": "现在差一刻八点，我们还有时间。",
+      "options": [
+        {
+          "text": "八点一刻",
+          "explanation": "This would be 8:15, after eight."
+        },
+        {
+          "text": "八点三刻",
+          "explanation": "This would be 8:45, not a quarter to eight."
+        },
+        {
+          "text": "七点四十五分",
+          "explanation": "Fifteen minutes before eight is 7:45."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l12-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Welcome a visitor",
+      "prompt": "Welcome your friend and offer a seat.",
+      "speakerLine": "你好，我又来了！",
+      "options": [
+        {
+          "text": "欢迎！请进来坐一会儿。",
+          "explanation": "This warmly welcomes the arriving friend."
+        },
+        {
+          "text": "这本词典我借给别人了。",
+          "explanation": "A loan update does not welcome the visitor."
+        },
+        {
+          "text": "我把空调关了。",
+          "explanation": "A device update does not offer a welcome."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l12-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Explain your routine",
+      "prompt": "Explain the purpose of practising every day.",
+      "speakerLine": "你为什么每天都练习中文？",
+      "options": [
+        {
+          "text": "现在差五分九点。",
+          "explanation": "A clock time does not explain the purpose."
+        },
+        {
+          "text": "为了提高中文水平。",
+          "explanation": "This names the goal of the daily routine."
+        },
+        {
+          "text": "这本书被拿走了。",
+          "explanation": "A passive event does not explain the routine’s purpose."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l12-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l12-q1",
+      "prompt": "What does 差一刻八点 mean?",
+      "options": [
+        {
+          "text": "八点三刻",
+          "explanation": "This is forty-five minutes after eight."
+        },
+        {
+          "text": "七点四十五分",
+          "explanation": "It is fifteen minutes before eight."
+        },
+        {
+          "text": "八点一刻",
+          "explanation": "This is fifteen minutes after eight."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l12-q2",
+      "prompt": "Which reading of 还 means to return the dictionary?",
+      "options": [
+        {
+          "text": "hái",
+          "explanation": "Use hái for still or also."
+        },
+        {
+          "text": "hàn",
+          "explanation": "This is not the reading of 还 in this meaning."
+        },
+        {
+          "text": "huán",
+          "explanation": "Use huán for giving something back."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l12-q3",
+      "prompt": "Choose the natural purpose phrase.",
+      "options": [
+        {
+          "text": "为了学好中文，我每天都练习。",
+          "explanation": "为了 introduces the goal, followed by the routine."
+        },
+        {
+          "text": "被学好中文，我每天都练习。",
+          "explanation": "被 does not introduce a purpose in this sentence."
+        },
+        {
+          "text": "左右学好中文，我每天都练习。",
+          "explanation": "左右 cannot introduce this goal."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l12-q4",
+      "prompt": "Which sentence highlights a duration continuing up to now?",
+      "options": [
+        {
+          "text": "我上次学了一个词语。",
+          "explanation": "This describes one past learning event."
+        },
+        {
+          "text": "我学习中文已经两年了。",
+          "explanation": "已经 plus the duration and final 了 keeps the situation relevant now."
+        },
+        {
+          "text": "我明天开始学中文。",
+          "explanation": "This is a future start rather than a duration until now."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l12-q5",
+      "prompt": "Which sentence focuses first on the affected book?",
+      "options": [
+        {
+          "text": "我把书放在包里了。",
+          "explanation": "This begins with the actor and handles a known object."
+        },
+        {
+          "text": "我明天想看这本书。",
+          "explanation": "This begins with a future intention to read."
+        },
+        {
+          "text": "书被我放在包里了。",
+          "explanation": "The book is the topic receiving the action."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l12-q6",
+      "prompt": "What does 只 express in 我只想喝茶？",
+      "options": [
+        {
+          "text": "A limited choice of drink",
+          "explanation": "只 limits the wish to tea."
+        },
+        {
+          "text": "A necessary condition",
+          "explanation": "The necessary-condition pattern is 只有…才…."
+        },
+        {
+          "text": "A result already achieved",
+          "explanation": "No achieved result is marked by 只."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "door",
+      "focus": "Dot, left upright, then outer frame.",
+      "strokeNote": "The last stroke makes the top-right corner and finishes with a hook.",
+      "paths": [
+        "M80 30 L95 47",
+        "M55 60 L55 175",
+        "M107 45 L160 45 L160 175 L142 158"
+      ]
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaning": "open",
+      "focus": "Two bars before the left falling and right vertical.",
+      "strokeNote": "The lower horizontal crosses both final strokes.",
+      "paths": [
+        "M45 40 L155 40",
+        "M25 95 L175 95",
+        "M75 40 Q75 135 40 175",
+        "M130 40 L130 180"
+      ]
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "meaning": "to close, turn off",
+      "focus": "Two top dots + 天",
+      "strokeNote": "Left dot, right flick, two horizontal bars, then the sweeping legs of 人.",
+      "paths": [
+        "M66 36 L80 62",
+        "M134 32 L116 62",
+        "M54 78 L146 78",
+        "M36 114 L164 114",
+        "M100 78 Q94 134 42 168",
+        "M100 116 Q128 148 166 168"
+      ]
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "meaning": "to return",
+      "focus": "Outer walls → inner 口 → close bottom",
+      "strokeNote": "Draw the outer walls first, finish the inner box completely, then seal the bottom bar.",
+      "paths": [
+        "M32 34 L32 166",
+        "M32 34 L168 34 L168 166",
+        "M68 72 L68 128",
+        "M68 72 L132 72 L132 128",
+        "M68 128 L132 128",
+        "M32 166 L168 166"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "欢迎你下次再来。",
+      "pinyin": "huān yíng nǐ xià cì zài lái。",
+      "english": "You are welcome to come again next time.",
+      "context": "End a visit warmly."
+    },
+    {
+      "chinese": "为了学好中文，我每天都练习。",
+      "pinyin": "wèi le xué hǎo zhōng wén， wǒ měi tiān dōu liàn xí。",
+      "english": "I practise every day to learn Chinese well.",
+      "context": "Explain a purpose and a routine."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l12-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l12-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 28 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l12-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l12-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l12-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l12-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l12-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l12-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l12-challenge",
+      "kind": "challenge",
+      "title": "Lesson 12 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

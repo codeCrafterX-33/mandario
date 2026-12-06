@@ -16,11 +16,13 @@ import path from 'node:path';
 
 config({ path: ['.env.local', '.env'], quiet: true });
 
-const cloud = process.env.CLOUDINARY_CLOUD_NAME;
-const key = process.env.CLOUDINARY_API_KEY;
-const secret = process.env.CLOUDINARY_API_SECRET;
+const listeningOnly = process.argv.includes('--listening');
+const credentialsPrefix = listeningOnly ? 'LISTENING_CLOUDINARY_' : 'CLOUDINARY_';
+const cloud = process.env[credentialsPrefix + 'CLOUD_NAME'];
+const key = process.env[credentialsPrefix + 'API_KEY'];
+const secret = process.env[credentialsPrefix + 'API_SECRET'];
 if (!cloud || !key || !secret) {
-  throw new Error('Cloudinary configuration missing (CLOUDINARY_CLOUD_NAME / API_KEY / API_SECRET)');
+  throw new Error('Cloudinary configuration missing for ' + credentialsPrefix);
 }
 
 const TRACK_CONFIGS = {
@@ -62,7 +64,12 @@ if (requestedTrack && !TRACK_CONFIGS[requestedTrack]) {
 const trackIds = requestedTrack ? [requestedTrack] : Object.keys(TRACK_CONFIGS);
 
 async function publishTrack(trackId) {
-  const cfg = TRACK_CONFIGS[trackId];
+  const baseConfig = TRACK_CONFIGS[trackId];
+  const cfg = listeningOnly ? {
+    ...baseConfig,
+    cloudFolder: 'mandario/listening/' + trackId,
+    checkpointPath: 'tmp/listening-' + cloud + '-' + trackId + '-uploads.json',
+  } : baseConfig;
   mkdirSync(path.dirname(cfg.checkpointPath), { recursive: true });
 
   const manifest = JSON.parse(readFileSync(cfg.manifestPath, 'utf8'));
@@ -72,12 +79,14 @@ async function publishTrack(trackId) {
 
   // Map each unique local filename -> local file path
   const uniqueFiles = new Map();
-  for (const url of Object.values(manifest)) {
+  const selectedEntries = Object.entries(manifest).filter(([cacheKey]) =>
+    listeningOnly ? cacheKey.startsWith('dialogue:') : !cacheKey.startsWith('dialogue:'));
+  for (const [, url] of selectedEntries) {
     if (typeof url !== 'string') continue;
     let filename = null;
     if (url.startsWith(cfg.localPrefix)) {
       filename = url.slice(cfg.localPrefix.length);
-    } else if (force && url.startsWith('https://res.cloudinary.com/')) {
+    } else if ((force || listeningOnly) && url.startsWith('https://res.cloudinary.com/')) {
       filename = path.basename(new URL(url).pathname);
     }
     if (filename) {
@@ -115,6 +124,7 @@ async function publishTrack(trackId) {
         try {
           const timestamp = Math.floor(Date.now() / 1000);
           const params = {
+            ...(listeningOnly ? { asset_folder: cfg.cloudFolder } : {}),
             ...(force ? { invalidate: 'true' } : {}),
             overwrite: force ? 'true' : 'false',
             public_id: publicId,
@@ -172,12 +182,14 @@ async function publishTrack(trackId) {
   // Rewrite manifest entries to Cloudinary HTTPS CDN URLs
   let rewritten = 0;
   const updatedManifest = {};
+  const selectedKeys = new Set(selectedEntries.map(([cacheKey]) => cacheKey));
   for (const [k, url] of Object.entries(manifest)) {
+    if (!selectedKeys.has(k)) { updatedManifest[k] = url; continue; }
     if (typeof url === 'string') {
       let filename = null;
       if (url.startsWith(cfg.localPrefix)) {
         filename = url.slice(cfg.localPrefix.length);
-      } else if (force && url.startsWith('https://res.cloudinary.com/')) {
+      } else if ((force || listeningOnly) && url.startsWith('https://res.cloudinary.com/')) {
         filename = path.basename(new URL(url).pathname);
       }
       if (filename && checkpoint[filename]) {

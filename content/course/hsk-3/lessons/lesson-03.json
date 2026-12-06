@@ -493,7 +493,9 @@
         "meaning": "set on the table",
         "hint": "Keep the state particle 着 light."
       }
-    ]
+    ],
+    "tipAudioPinyin": "Hē shuǐ háishi hē chá? Hē shuǐ huòzhě hē chá.",
+    "tipAudioEnglish": "Drink water or tea? (question) Drink water or tea. (statement)"
   },
   "pattern": {
     "formula": "Location + 放着 + quantity + object",

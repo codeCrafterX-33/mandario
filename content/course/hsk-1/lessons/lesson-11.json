@@ -57,7 +57,9 @@
     ],
     "tipTitle": "坐 vs. 开 for getting around",
     "tipBody": "Use 坐 (zuò, “sit/ride”) when you are a passenger: 坐出租车, 坐飞机. Use 开 (kāi, “drive”) when you are behind the wheel: 开车.",
-    "tipAudioText": "我们坐出租车去火车站，二十分钟到。"
+    "tipAudioText": "我们坐出租车去火车站，二十分钟到。",
+    "tipAudioPinyin": "Wǒmen zuò chūzūchē qù huǒchēzhàn, èrshí fēnzhōng dào.",
+    "tipAudioEnglish": "We’ll take a taxi to the train station; it takes twenty minutes."
   },
   "words": [
     {
@@ -66,7 +68,11 @@
       "pos": "n.",
       "meaning": "taxi",
       "hint": "All three syllables are 1st tone.",
-      "example": { "zh": "我坐出租车去。", "pinyin": "Wǒ zuò chūzūchē qù.", "en": "I'm going by taxi." }
+      "example": {
+        "zh": "我坐出租车去。",
+        "pinyin": "Wǒ zuò chūzūchē qù.",
+        "en": "I'm going by taxi."
+      }
     },
     {
       "hanzi": "飞机",
@@ -74,7 +80,11 @@
       "pos": "n.",
       "meaning": "airplane",
       "hint": "坐飞机 = fly / take a plane.",
-      "example": { "zh": "他坐飞机去北京。", "pinyin": "Tā zuò fēijī qù Běijīng.", "en": "He is flying to Beijing." }
+      "example": {
+        "zh": "他坐飞机去北京。",
+        "pinyin": "Tā zuò fēijī qù Běijīng.",
+        "en": "He is flying to Beijing."
+      }
     },
     {
       "hanzi": "火车站",
@@ -82,7 +92,11 @@
       "pos": "n.",
       "meaning": "train station",
       "hint": "3rd + 1st + 4th tone.",
-      "example": { "zh": "火车站在医院旁边。", "pinyin": "Huǒchēzhàn zài yīyuàn pángbiān.", "en": "The train station is next to the hospital." }
+      "example": {
+        "zh": "火车站在医院旁边。",
+        "pinyin": "Huǒchēzhàn zài yīyuàn pángbiān.",
+        "en": "The train station is next to the hospital."
+      }
     },
     {
       "hanzi": "车",
@@ -90,7 +104,11 @@
       "pos": "n.",
       "meaning": "car, vehicle",
       "hint": "1st tone: chē.",
-      "example": { "zh": "这是他的车。", "pinyin": "Zhè shì tā de chē.", "en": "This is his car." }
+      "example": {
+        "zh": "这是他的车。",
+        "pinyin": "Zhè shì tā de chē.",
+        "en": "This is his car."
+      }
     },
     {
       "hanzi": "开",
@@ -98,7 +116,11 @@
       "pos": "v.",
       "meaning": "to drive; to open",
       "hint": "1st tone: 开车 (drive a car).",
-      "example": { "zh": "我会开车。", "pinyin": "Wǒ huì kāi chē.", "en": "I know how to drive." }
+      "example": {
+        "zh": "我会开车。",
+        "pinyin": "Wǒ huì kāi chē.",
+        "en": "I know how to drive."
+      }
     },
     {
       "hanzi": "开车",
@@ -106,7 +128,11 @@
       "pos": "v.",
       "meaning": "to drive a car",
       "hint": "开车去 + Place.",
-      "example": { "zh": "爸爸开车去医院。", "pinyin": "Bàba kāi chē qù yīyuàn.", "en": "Dad drives to the hospital." }
+      "example": {
+        "zh": "爸爸开车去医院。",
+        "pinyin": "Bàba kāi chē qù yīyuàn.",
+        "en": "Dad drives to the hospital."
+      }
     },
     {
       "hanzi": "走",
@@ -114,7 +140,11 @@
       "pos": "v.",
       "meaning": "to walk; to leave",
       "hint": "3rd tone: 走路 (walk on foot).",
-      "example": { "zh": "我们走吧！", "pinyin": "Wǒmen zǒu ba!", "en": "Let's go!" }
+      "example": {
+        "zh": "我们走吧！",
+        "pinyin": "Wǒmen zǒu ba!",
+        "en": "Let's go!"
+      }
     },
     {
       "hanzi": "走路",
@@ -122,7 +152,11 @@
       "pos": "v.",
       "meaning": "to walk",
       "hint": "走路去学校 = walk to school.",
-      "example": { "zh": "我走路去学校。", "pinyin": "Wǒ zǒulù qù xuéxiào.", "en": "I walk to school." }
+      "example": {
+        "zh": "我走路去学校。",
+        "pinyin": "Wǒ zǒulù qù xuéxiào.",
+        "en": "I walk to school."
+      }
     },
     {
       "hanzi": "路",
@@ -130,7 +164,11 @@
       "pos": "n.",
       "meaning": "road, path",
       "hint": "4th tone: lù.",
-      "example": { "zh": "前面有路。", "pinyin": "Qiánmian yǒu lù.", "en": "There is a road ahead." }
+      "example": {
+        "zh": "前面有路。",
+        "pinyin": "Qiánmian yǒu lù.",
+        "en": "There is a road ahead."
+      }
     },
     {
       "hanzi": "远",
@@ -138,7 +176,11 @@
       "pos": "adj.",
       "meaning": "far",
       "hint": "3rd tone: 很远, 不远.",
-      "example": { "zh": "火车站不远。", "pinyin": "Huǒchēzhàn bù yuǎn.", "en": "The train station isn't far." }
+      "example": {
+        "zh": "火车站不远。",
+        "pinyin": "Huǒchēzhàn bù yuǎn.",
+        "en": "The train station isn't far."
+      }
     },
     {
       "hanzi": "近",
@@ -146,7 +188,11 @@
       "pos": "adj.",
       "meaning": "near, close",
       "hint": "4th tone: 很近.",
-      "example": { "zh": "商店很近。", "pinyin": "Shāngdiàn hěn jìn.", "en": "The shop is very close." }
+      "example": {
+        "zh": "商店很近。",
+        "pinyin": "Shāngdiàn hěn jìn.",
+        "en": "The shop is very close."
+      }
     },
     {
       "hanzi": "分钟",
@@ -154,7 +200,11 @@
       "pos": "n.",
       "meaning": "minute (duration)",
       "hint": "十分钟 = 10 minutes (use 分 for clock time, 分钟 for duration).",
-      "example": { "zh": "走路十分钟。", "pinyin": "Zǒulù shí fēnzhōng.", "en": "Ten minutes on foot." }
+      "example": {
+        "zh": "走路十分钟。",
+        "pinyin": "Zǒulù shí fēnzhōng.",
+        "en": "Ten minutes on foot."
+      }
     },
     {
       "hanzi": "小时",
@@ -162,7 +212,11 @@
       "pos": "n.",
       "meaning": "hour (duration)",
       "hint": "两个小时 = two hours (use 点 for clock time, 小时 for duration).",
-      "example": { "zh": "坐飞机两个小时。", "pinyin": "Zuò fēijī liǎng gè xiǎoshí.", "en": "Two hours by plane." }
+      "example": {
+        "zh": "坐飞机两个小时。",
+        "pinyin": "Zuò fēijī liǎng gè xiǎoshí.",
+        "en": "Two hours by plane."
+      }
     },
     {
       "hanzi": "到",
@@ -170,16 +224,26 @@
       "pos": "v.",
       "meaning": "to arrive, reach",
       "hint": "4th tone: 到火车站.",
-      "example": { "zh": "二十分钟到。", "pinyin": "Èrshí fēnzhōng dào.", "en": "Arrive in twenty minutes." }
+      "example": {
+        "zh": "二十分钟到。",
+        "pinyin": "Èrshí fēnzhōng dào.",
+        "en": "Arrive in twenty minutes."
+      }
     },
     {
       "hanzi": "后面",
       "pinyin": "hòumian",
-      "acceptedPinyin": ["hòumiàn"],
+      "acceptedPinyin": [
+        "hòumiàn"
+      ],
       "pos": "n.",
       "meaning": "behind, back",
       "hint": "Placed after the noun: 学校后面 = behind the school.",
-      "example": { "zh": "商店在学校后面。", "pinyin": "Shāngdiàn zài xuéxiào hòumian.", "en": "The shop is behind the school." }
+      "example": {
+        "zh": "商店在学校后面。",
+        "pinyin": "Shāngdiàn zài xuéxiào hòumian.",
+        "en": "The shop is behind the school."
+      }
     },
     {
       "hanzi": "旁边",
@@ -187,7 +251,11 @@
       "pos": "n.",
       "meaning": "beside, next to",
       "hint": "Placed after the noun: 饭馆旁边 = next to the restaurant.",
-      "example": { "zh": "火车站在商店旁边。", "pinyin": "Huǒchēzhàn zài shāngdiàn pángbiān.", "en": "The train station is next to the shop." }
+      "example": {
+        "zh": "火车站在商店旁边。",
+        "pinyin": "Huǒchēzhàn zài shāngdiàn pángbiān.",
+        "en": "The train station is next to the shop."
+      }
     }
   ],
   "grammar": [
@@ -197,8 +265,16 @@
       "formula": "Subject + [坐出租车 / 坐飞机 / 开车 / 走路] + 去 + Place",
       "summary": "In Mandarin, put the mode of transport right before 去 + destination—never at the end of the sentence.",
       "examples": [
-        { "zh": "我坐出租车去火车站。", "pinyin": "Wǒ zuò chūzūchē qù huǒchēzhàn.", "en": "I take a taxi to the train station." },
-        { "zh": "他坐飞机去北京。", "pinyin": "Tā zuò fēijī qù Běijīng.", "en": "He flies to Beijing." }
+        {
+          "zh": "我坐出租车去火车站。",
+          "pinyin": "Wǒ zuò chūzūchē qù huǒchēzhàn.",
+          "en": "I take a taxi to the train station."
+        },
+        {
+          "zh": "他坐飞机去北京。",
+          "pinyin": "Tā zuò fēijī qù Běijīng.",
+          "en": "He flies to Beijing."
+        }
       ],
       "watchOut": "Put transport before 去: 坐出租车去, not *去火车站坐出租车."
     },
@@ -208,8 +284,16 @@
       "formula": "[Number] + 分钟  |  [Number] + 个 + 小时",
       "summary": "Use 点/分 for clock time (两点十分), and 小时/分钟 for duration (“2 hours / 10 minutes”). Note 小时 takes 个: 两个小时.",
       "examples": [
-        { "zh": "走路十分钟到。", "pinyin": "Zǒulù shí fēnzhōng dào.", "en": "Ten minutes on foot to arrive." },
-        { "zh": "坐飞机两个小时。", "pinyin": "Zuò fēijī liǎng gè xiǎoshí.", "en": "Two hours by plane." }
+        {
+          "zh": "走路十分钟到。",
+          "pinyin": "Zǒulù shí fēnzhōng dào.",
+          "en": "Ten minutes on foot to arrive."
+        },
+        {
+          "zh": "坐飞机两个小时。",
+          "pinyin": "Zuò fēijī liǎng gè xiǎoshí.",
+          "en": "Two hours by plane."
+        }
       ]
     },
     {
@@ -218,8 +302,16 @@
       "formula": "[Landmark] + [后面 / 旁边]",
       "summary": "Just like 上, 下, 里, and 前面, place 后面 (behind) and 旁边 (next to) after the landmark noun.",
       "examples": [
-        { "zh": "火车站在医院旁边。", "pinyin": "Huǒchēzhàn zài yīyuàn pángbiān.", "en": "The train station is next to the hospital." },
-        { "zh": "饭馆在学校后面。", "pinyin": "Fànguǎn zài xuéxiào hòumian.", "en": "The restaurant is behind the school." }
+        {
+          "zh": "火车站在医院旁边。",
+          "pinyin": "Huǒchēzhàn zài yīyuàn pángbiān.",
+          "en": "The train station is next to the hospital."
+        },
+        {
+          "zh": "饭馆在学校后面。",
+          "pinyin": "Fànguǎn zài xuéxiào hòumian.",
+          "en": "The restaurant is behind the school."
+        }
       ]
     },
     {
@@ -228,9 +320,21 @@
       "formula": "Subject + 是 + [How / When / Where] + Verb + 的",
       "summary": "When an action already happened and you want to highlight the manner, time, or place (such as how you traveled here), frame the key detail between 是 and 的.",
       "examples": [
-        { "zh": "我是坐出租车来的。", "pinyin": "Wǒ shì zuò chūzūchē lái de.", "en": "I came by taxi." },
-        { "zh": "高明是坐飞机来北京的。", "pinyin": "Gāo Míng shì zuò fēijī lái Běijīng de.", "en": "Gao Ming came to Beijing by plane." },
-        { "zh": "我们是昨天认识的。", "pinyin": "Wǒmen shì zuótiān rènshi de.", "en": "We met yesterday." }
+        {
+          "zh": "我是坐出租车来的。",
+          "pinyin": "Wǒ shì zuò chūzūchē lái de.",
+          "en": "I came by taxi."
+        },
+        {
+          "zh": "高明是坐飞机来北京的。",
+          "pinyin": "Gāo Míng shì zuò fēijī lái Běijīng de.",
+          "en": "Gao Ming came to Beijing by plane."
+        },
+        {
+          "zh": "我们是昨天认识的。",
+          "pinyin": "Wǒmen shì zuótiān rènshi de.",
+          "en": "We met yesterday."
+        }
       ],
       "watchOut": "是……的 focuses on the details of a completed event—not on whether the event happened. If you just want to state what happened, use 了 instead."
     }
@@ -242,34 +346,74 @@
         "id": "subject",
         "label": "Who",
         "options": [
-          { "zh": "我", "pinyin": "Wǒ", "en": "I" },
-          { "zh": "我们", "pinyin": "Wǒmen", "en": "We" }
+          {
+            "zh": "我",
+            "pinyin": "Wǒ",
+            "en": "I"
+          },
+          {
+            "zh": "我们",
+            "pinyin": "Wǒmen",
+            "en": "We"
+          }
         ]
       },
       {
         "id": "method",
         "label": "Transport",
         "options": [
-          { "zh": "坐出租车", "pinyin": "zuò chūzūchē", "en": "take a taxi" },
-          { "zh": "走路", "pinyin": "zǒulù", "en": "walk" },
-          { "zh": "坐飞机", "pinyin": "zuò fēijī", "en": "fly" }
+          {
+            "zh": "坐出租车",
+            "pinyin": "zuò chūzūchē",
+            "en": "take a taxi"
+          },
+          {
+            "zh": "走路",
+            "pinyin": "zǒulù",
+            "en": "walk"
+          },
+          {
+            "zh": "坐飞机",
+            "pinyin": "zuò fēijī",
+            "en": "fly"
+          }
         ]
       },
       {
         "id": "place",
         "label": "Destination",
         "options": [
-          { "zh": "火车站", "pinyin": "huǒchēzhàn", "en": "the train station" },
-          { "zh": "学校", "pinyin": "xuéxiào", "en": "school" },
-          { "zh": "北京", "pinyin": "Běijīng", "en": "Beijing" }
+          {
+            "zh": "火车站",
+            "pinyin": "huǒchēzhàn",
+            "en": "the train station"
+          },
+          {
+            "zh": "学校",
+            "pinyin": "xuéxiào",
+            "en": "school"
+          },
+          {
+            "zh": "北京",
+            "pinyin": "Běijīng",
+            "en": "Beijing"
+          }
         ]
       },
       {
         "id": "duration",
         "label": "Time",
         "options": [
-          { "zh": "十分钟", "pinyin": "shí fēnzhōng", "en": "in 10 minutes" },
-          { "zh": "两个小时", "pinyin": "liǎng gè xiǎoshí", "en": "in 2 hours" }
+          {
+            "zh": "十分钟",
+            "pinyin": "shí fēnzhōng",
+            "en": "in 10 minutes"
+          },
+          {
+            "zh": "两个小时",
+            "pinyin": "liǎng gè xiǎoshí",
+            "en": "in 2 hours"
+          }
         ]
       }
     ],
@@ -280,27 +424,72 @@
     "noteBody": "Put 坐出租车 or 走路 right before 去 + destination."
   },
   "dialogue": [
-    { "speaker": "林安", "chinese": "火车站远吗？我们怎么去？", "pinyin": "Huǒchēzhàn yuǎn ma? Wǒmen zěnme qù?", "english": "Is the train station far? How should we get there?" },
-    { "speaker": "高明", "chinese": "不太远，坐出租车十五分钟到。", "pinyin": "Bú tài yuǎn, zuò chūzūchē shíwǔ fēnzhōng dào.", "english": "Not too far—15 minutes by taxi." }
+    {
+      "speaker": "林安",
+      "chinese": "火车站远吗？我们怎么去？",
+      "pinyin": "Huǒchēzhàn yuǎn ma? Wǒmen zěnme qù?",
+      "english": "Is the train station far? How should we get there?"
+    },
+    {
+      "speaker": "高明",
+      "chinese": "不太远，坐出租车十五分钟到。",
+      "pinyin": "Bú tài yuǎn, zuò chūzūchē shíwǔ fēnzhōng dào.",
+      "english": "Not too far—15 minutes by taxi."
+    }
   ],
   "texts": [
     {
       "title": "Scene 1 · Heading to the station",
       "setting": "Checking distance and transport",
       "lines": [
-        { "speaker": "林安", "chinese": "高明，火车站在哪儿？", "pinyin": "Gāo Míng, huǒchēzhàn zài nǎr?", "english": "Gao Ming, where is the train station?" },
-        { "speaker": "高明", "chinese": "在医院旁边。从这儿去不远。", "pinyin": "Zài yīyuàn pángbiān. Cóng zhèr qù bù yuǎn.", "english": "Next to the hospital. It's not far from here." },
-        { "speaker": "林安", "chinese": "我们走路去还是坐出租车？", "pinyin": "Wǒmen zǒulù qù háishi zuò chūzūchē?", "english": "Should we walk or take a taxi?" },
-        { "speaker": "高明", "chinese": "坐出租车吧，十分钟就到。", "pinyin": "Zuò chūzūchē ba, shí fēnzhōng jiù dào.", "english": "Let's take a taxi—we'll get there in ten minutes." }
+        {
+          "speaker": "林安",
+          "chinese": "高明，火车站在哪儿？",
+          "pinyin": "Gāo Míng, huǒchēzhàn zài nǎr?",
+          "english": "Gao Ming, where is the train station?"
+        },
+        {
+          "speaker": "高明",
+          "chinese": "在医院旁边。从这儿去不远。",
+          "pinyin": "Zài yīyuàn pángbiān. Cóng zhèr qù bù yuǎn.",
+          "english": "Next to the hospital. It's not far from here."
+        },
+        {
+          "speaker": "林安",
+          "chinese": "我们走路去还是坐出租车？",
+          "pinyin": "Wǒmen zǒulù qù háishi zuò chūzūchē?",
+          "english": "Should we walk or take a taxi?"
+        },
+        {
+          "speaker": "高明",
+          "chinese": "坐出租车吧，十分钟就到。",
+          "pinyin": "Zuò chūzūchē ba, shí fēnzhōng jiù dào.",
+          "english": "Let's take a taxi—we'll get there in ten minutes."
+        }
       ]
     },
     {
       "title": "Scene 2 · A trip to Beijing",
       "setting": "Comparing travel times",
       "lines": [
-        { "speaker": "高明", "chinese": "你明天坐飞机去北京吗？", "pinyin": "Nǐ míngtiān zuò fēijī qù Běijīng ma?", "english": "Are you flying to Beijing tomorrow?" },
-        { "speaker": "林安", "chinese": "对，坐飞机两个小时到。", "pinyin": "Duì, zuò fēijī liǎng gè xiǎoshí dào.", "english": "Yes, two hours by plane." },
-        { "speaker": "高明", "chinese": "到北京的时候给我打电话！", "pinyin": "Dào Běijīng de shíhou gěi wǒ dǎ diànhuà!", "english": "Call me when you arrive in Beijing!" }
+        {
+          "speaker": "高明",
+          "chinese": "你明天坐飞机去北京吗？",
+          "pinyin": "Nǐ míngtiān zuò fēijī qù Běijīng ma?",
+          "english": "Are you flying to Beijing tomorrow?"
+        },
+        {
+          "speaker": "林安",
+          "chinese": "对，坐飞机两个小时到。",
+          "pinyin": "Duì, zuò fēijī liǎng gè xiǎoshí dào.",
+          "english": "Yes, two hours by plane."
+        },
+        {
+          "speaker": "高明",
+          "chinese": "到北京的时候给我打电话！",
+          "pinyin": "Dào Běijīng de shíhou gěi wǒ dǎ diànhuà!",
+          "english": "Call me when you arrive in Beijing!"
+        }
       ]
     }
   ],
@@ -371,12 +560,29 @@
       "prompt": "Say “I take a taxi to the train station.”",
       "english": "I take a taxi to the train station.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "坐出租车", "pinyin": "zuò chūzūchē" },
-        { "zh": "去", "pinyin": "qù" },
-        { "zh": "火车站。", "pinyin": "huǒchēzhàn." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "坐出租车",
+          "pinyin": "zuò chūzūchē"
+        },
+        {
+          "zh": "去",
+          "pinyin": "qù"
+        },
+        {
+          "zh": "火车站。",
+          "pinyin": "huǒchēzhàn."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Put transport (坐出租车) before 去 + place."
     },
     {
@@ -384,12 +590,29 @@
       "prompt": "Say “The shop is next to the hospital.”",
       "english": "The shop is next to the hospital.",
       "tokens": [
-        { "zh": "商店", "pinyin": "shāngdiàn" },
-        { "zh": "在", "pinyin": "zài" },
-        { "zh": "医院", "pinyin": "yīyuàn" },
-        { "zh": "旁边。", "pinyin": "pángbiān." }
+        {
+          "zh": "商店",
+          "pinyin": "shāngdiàn"
+        },
+        {
+          "zh": "在",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "医院",
+          "pinyin": "yīyuàn"
+        },
+        {
+          "zh": "旁边。",
+          "pinyin": "pángbiān."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Place 旁边 right after the landmark 医院."
     },
     {
@@ -397,12 +620,29 @@
       "prompt": "Say “Two hours by plane.”",
       "english": "Two hours by plane.",
       "tokens": [
-        { "zh": "坐飞机", "pinyin": "zuò fēijī" },
-        { "zh": "两", "pinyin": "liǎng" },
-        { "zh": "个", "pinyin": "gè" },
-        { "zh": "小时。", "pinyin": "xiǎoshí." }
+        {
+          "zh": "坐飞机",
+          "pinyin": "zuò fēijī"
+        },
+        {
+          "zh": "两",
+          "pinyin": "liǎng"
+        },
+        {
+          "zh": "个",
+          "pinyin": "gè"
+        },
+        {
+          "zh": "小时。",
+          "pinyin": "xiǎoshí."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "小时 takes measure word 个: 两个小时."
     },
     {
@@ -410,12 +650,29 @@
       "prompt": "Say “I walk to school.”",
       "english": "I walk to school.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "走路", "pinyin": "zǒulù" },
-        { "zh": "去", "pinyin": "qù" },
-        { "zh": "学校。", "pinyin": "xuéxiào." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "走路",
+          "pinyin": "zǒulù"
+        },
+        {
+          "zh": "去",
+          "pinyin": "qù"
+        },
+        {
+          "zh": "学校。",
+          "pinyin": "xuéxiào."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Put 走路 before 去学校."
     }
   ],
@@ -428,9 +685,21 @@
       "sentenceBefore": "我们",
       "sentenceAfter": "出租车去。",
       "options": [
-        { "text": "坐", "pinyin": "zuò", "explanation": "Correct! Passengers use 坐出租车." },
-        { "text": "穿", "pinyin": "chuān", "explanation": "穿 means to wear clothes." },
-        { "text": "读", "pinyin": "dú", "explanation": "读 means to read aloud." }
+        {
+          "text": "坐",
+          "pinyin": "zuò",
+          "explanation": "Correct! Passengers use 坐出租车."
+        },
+        {
+          "text": "穿",
+          "pinyin": "chuān",
+          "explanation": "穿 means to wear clothes."
+        },
+        {
+          "text": "读",
+          "pinyin": "dú",
+          "explanation": "读 means to read aloud."
+        }
       ],
       "answer": 0
     },
@@ -442,9 +711,21 @@
       "sentenceBefore": "坐飞机两",
       "sentenceAfter": "小时。",
       "options": [
-        { "text": "个", "pinyin": "gè", "explanation": "Yes! 小时 uses measure word 个: 两个小时." },
-        { "text": "口", "pinyin": "kǒu", "explanation": "口 counts family members, not hours." },
-        { "text": "杯", "pinyin": "bēi", "explanation": "杯 counts cups of drinks." }
+        {
+          "text": "个",
+          "pinyin": "gè",
+          "explanation": "Yes! 小时 uses measure word 个: 两个小时."
+        },
+        {
+          "text": "口",
+          "pinyin": "kǒu",
+          "explanation": "口 counts family members, not hours."
+        },
+        {
+          "text": "杯",
+          "pinyin": "bēi",
+          "explanation": "杯 counts cups of drinks."
+        }
       ],
       "answer": 0
     },
@@ -455,9 +736,21 @@
       "prompt": "Listen and choose how long it takes:",
       "audioText": "走路十分钟到。",
       "options": [
-        { "text": "10 minutes on foot", "pinyin": "zǒulù shí fēnzhōng", "explanation": "Spot on! 走路十分钟 = 10 minutes walking." },
-        { "text": "2 hours by plane", "pinyin": "zuò fēijī liǎng gè xiǎoshí", "explanation": "The audio said 走路十分钟." },
-        { "text": "15 minutes by taxi", "pinyin": "zuò chūzūchē shíwǔ fēnzhōng", "explanation": "The audio said 走路十分钟." }
+        {
+          "text": "10 minutes on foot",
+          "pinyin": "zǒulù shí fēnzhōng",
+          "explanation": "Spot on! 走路十分钟 = 10 minutes walking."
+        },
+        {
+          "text": "2 hours by plane",
+          "pinyin": "zuò fēijī liǎng gè xiǎoshí",
+          "explanation": "The audio said 走路十分钟."
+        },
+        {
+          "text": "15 minutes by taxi",
+          "pinyin": "zuò chūzūchē shíwǔ fēnzhōng",
+          "explanation": "The audio said 走路十分钟."
+        }
       ],
       "answer": 0
     },
@@ -468,9 +761,21 @@
       "prompt": "Listen and locate the train station:",
       "audioText": "火车站在医院旁边。",
       "options": [
-        { "text": "Behind the school", "pinyin": "xuéxiào hòumian", "explanation": "The audio said 医院旁边." },
-        { "text": "Next to the hospital", "pinyin": "yīyuàn pángbiān", "explanation": "Correct! 医院旁边 = next to the hospital." },
-        { "text": "In front of the shop", "pinyin": "shāngdiàn qiánmian", "explanation": "The audio said 医院旁边." }
+        {
+          "text": "Behind the school",
+          "pinyin": "xuéxiào hòumian",
+          "explanation": "The audio said 医院旁边."
+        },
+        {
+          "text": "Next to the hospital",
+          "pinyin": "yīyuàn pángbiān",
+          "explanation": "Correct! 医院旁边 = next to the hospital."
+        },
+        {
+          "text": "In front of the shop",
+          "pinyin": "shāngdiàn qiánmian",
+          "explanation": "The audio said 医院旁边."
+        }
       ],
       "answer": 1
     },
@@ -481,9 +786,21 @@
       "prompt": "Reply naturally when 林安 asks how to get there:",
       "speakerLine": "我们怎么去火车站？",
       "options": [
-        { "text": "我们坐出租车去。", "pinyin": "Wǒmen zuò chūzūchē qù.", "explanation": "Natural! Gives a clear mode of transport." },
-        { "text": "我们去火车站坐。", "pinyin": "Wǒmen qù huǒchēzhàn zuò.", "explanation": "Put 坐出租车 before 去." },
-        { "text": "火车站两个小时。", "pinyin": "Huǒchēzhàn liǎng gè xiǎoshí.", "explanation": "Incomplete—doesn't say how you're going." }
+        {
+          "text": "我们坐出租车去。",
+          "pinyin": "Wǒmen zuò chūzūchē qù.",
+          "explanation": "Natural! Gives a clear mode of transport."
+        },
+        {
+          "text": "我们去火车站坐。",
+          "pinyin": "Wǒmen qù huǒchēzhàn zuò.",
+          "explanation": "Put 坐出租车 before 去."
+        },
+        {
+          "text": "火车站两个小时。",
+          "pinyin": "Huǒchēzhàn liǎng gè xiǎoshí.",
+          "explanation": "Incomplete—doesn't say how you're going."
+        }
       ],
       "answer": 0
     },
@@ -494,9 +811,21 @@
       "prompt": "Reply when 高明 asks if the shop is far:",
       "speakerLine": "商店远吗？",
       "options": [
-        { "text": "不远，走路五分钟到。", "pinyin": "Bù yuǎn, zǒulù wǔ fēnzhōng dào.", "explanation": "Spot on! Answers 不远 and gives walking time." },
-        { "text": "商店很高。", "pinyin": "Shāngdiàn hěn gāo.", "explanation": "Doesn't answer whether it's far." },
-        { "text": "我没有车。", "pinyin": "Wǒ méiyǒu chē.", "explanation": "Doesn't answer how far the shop is." }
+        {
+          "text": "不远，走路五分钟到。",
+          "pinyin": "Bù yuǎn, zǒulù wǔ fēnzhōng dào.",
+          "explanation": "Spot on! Answers 不远 and gives walking time."
+        },
+        {
+          "text": "商店很高。",
+          "pinyin": "Shāngdiàn hěn gāo.",
+          "explanation": "Doesn't answer whether it's far."
+        },
+        {
+          "text": "我没有车。",
+          "pinyin": "Wǒ méiyǒu chē.",
+          "explanation": "Doesn't answer how far the shop is."
+        }
       ],
       "answer": 0
     }
@@ -571,9 +900,18 @@
       "id": "hsk1-l11-q1",
       "prompt": "Which sentence means “I take a taxi to school”?",
       "options": [
-        { "text": "我坐出租车去学校。", "explanation": "Correct! Transport goes right before 去 + place." },
-        { "text": "我去学校坐出租车。", "explanation": "Put 坐出租车 before 去." },
-        { "text": "我穿出租车去学校。", "explanation": "穿 means wear; use 坐 for taking a taxi." }
+        {
+          "text": "我坐出租车去学校。",
+          "explanation": "Correct! Transport goes right before 去 + place."
+        },
+        {
+          "text": "我去学校坐出租车。",
+          "explanation": "Put 坐出租车 before 去."
+        },
+        {
+          "text": "我穿出租车去学校。",
+          "explanation": "穿 means wear; use 坐 for taking a taxi."
+        }
       ],
       "answer": 0
     },
@@ -581,9 +919,18 @@
       "id": "hsk1-l11-q2",
       "prompt": "How do you say “two hours”?",
       "options": [
-        { "text": "两点", "explanation": "两点 means 2:00 on the clock." },
-        { "text": "两个小时", "explanation": "Yes! 小时 uses measure word 个 for duration." },
-        { "text": "两分钟", "explanation": "分钟 means minutes." }
+        {
+          "text": "两点",
+          "explanation": "两点 means 2:00 on the clock."
+        },
+        {
+          "text": "两个小时",
+          "explanation": "Yes! 小时 uses measure word 个 for duration."
+        },
+        {
+          "text": "两分钟",
+          "explanation": "分钟 means minutes."
+        }
       ],
       "answer": 1
     },
@@ -591,9 +938,18 @@
       "id": "hsk1-l11-q3",
       "prompt": "What does 旁边 mean?",
       "options": [
-        { "text": "In front", "explanation": "In front is 前面." },
-        { "text": "Behind", "explanation": "Behind is 后面." },
-        { "text": "Next to / beside", "explanation": "Spot on! 旁边 = beside / next to." }
+        {
+          "text": "In front",
+          "explanation": "In front is 前面."
+        },
+        {
+          "text": "Behind",
+          "explanation": "Behind is 后面."
+        },
+        {
+          "text": "Next to / beside",
+          "explanation": "Spot on! 旁边 = beside / next to."
+        }
       ],
       "answer": 2
     },
@@ -601,9 +957,18 @@
       "id": "hsk1-l11-q4",
       "prompt": "Which word means “far”?",
       "options": [
-        { "text": "近", "explanation": "近 means near." },
-        { "text": "远", "explanation": "Yes! 远 (yuǎn) means far." },
-        { "text": "快", "explanation": "快 means fast." }
+        {
+          "text": "近",
+          "explanation": "近 means near."
+        },
+        {
+          "text": "远",
+          "explanation": "Yes! 远 (yuǎn) means far."
+        },
+        {
+          "text": "快",
+          "explanation": "快 means fast."
+        }
       ],
       "answer": 1
     },
@@ -611,9 +976,18 @@
       "id": "hsk1-l11-q5",
       "prompt": "Which verb means “to drive (a car)”?",
       "options": [
-        { "text": "开车", "explanation": "Correct! 开车 = drive a car." },
-        { "text": "走路", "explanation": "走路 = walk." },
-        { "text": "飞机", "explanation": "飞机 = airplane." }
+        {
+          "text": "开车",
+          "explanation": "Correct! 开车 = drive a car."
+        },
+        {
+          "text": "走路",
+          "explanation": "走路 = walk."
+        },
+        {
+          "text": "飞机",
+          "explanation": "飞机 = airplane."
+        }
       ],
       "answer": 0
     },
@@ -621,9 +995,18 @@
       "id": "hsk1-l11-q6",
       "prompt": "Which character means “to arrive”?",
       "options": [
-        { "text": "走", "explanation": "走 means to walk." },
-        { "text": "开", "explanation": "开 means to open / drive." },
-        { "text": "到", "explanation": "Yes! 到 (dào) means to arrive." }
+        {
+          "text": "走",
+          "explanation": "走 means to walk."
+        },
+        {
+          "text": "开",
+          "explanation": "开 means to open / drive."
+        },
+        {
+          "text": "到",
+          "explanation": "Yes! 到 (dào) means to arrive."
+        }
       ],
       "answer": 2
     }

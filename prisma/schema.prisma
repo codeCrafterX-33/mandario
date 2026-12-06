@@ -84,6 +84,8 @@ model User {
   vocabularyProgress   VocabularyProgress[]
   courseLessonProgress CourseLessonProgress[]
   savedCourseWords     SavedCourseWord[]
+  learningGoal         LearningGoal?
+  listeningAttempts    ListeningAttempt[]
 
   @@index([email])
   @@map("users")
@@ -413,4 +415,39 @@ model CourseAudio {
   @@unique([trackId, cacheKey])
   @@index([trackId])
   @@map("course_audio")
+}
+
+model LearningGoal {
+  userId     String   @id
+  trackId    String
+  targetDate DateTime? @db.Date
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("learning_goals")
+}
+
+model ListeningAttempt {
+  measurementVersion Int?
+  independentScore   Int?
+  listeningMeta      Json?
+  assistanceMeta     Json?
+  speakingMeta       Json?
+  id             String   @id
+  userId         String
+  episodeId      String
+  contentVersion String
+  firstAnswers   Int[]    @default([])
+  nextQuestion   Int      @default(0)
+  correctCount   Int      @default(0)
+  questionCount  Int
+  completedAt    DateTime?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, episodeId, createdAt])
+  @@index([userId, completedAt])
+  @@map("listening_attempts")
 }

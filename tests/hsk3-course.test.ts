@@ -11,12 +11,12 @@ import { annotateChineseWithPinyin } from '../lib/chinese-tones';
 const read = (filename: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content/course/hsk-3', filename), 'utf8'));
 const cjk = (text: string) => text.match(/[\u4e00-\u9fff]/g) ?? [];
 
-test('HSK 3 opens exactly eight complete lessons and navigation stays within the track', () => {
+test('HSK 3 opens all twelve complete lessons and navigation stays within the track', () => {
   const roadmap = hsk3Units.flatMap(unit => unit.lessons);
   assert.equal(roadmap.length, 12);
-  assert.equal(hsk3Lessons.length, 8);
+  assert.equal(hsk3Lessons.length, 12);
   assert.deepEqual(roadmap.filter(entry => entry.status === 'ready').map(entry => entry.slug), hsk3Lessons.map(lesson => lesson.slug));
-  assert.ok(roadmap.slice(8).every(entry => entry.status === 'coming-soon' && !findChineseLesson(entry.slug)));
+  assert.ok(roadmap.every(entry => entry.status === 'ready'));
   assert.equal(resolveCourseTrack('hsk-3').id, 'hsk-3');
   hsk3Lessons.forEach((lesson, index) => {
     assert.equal(findChineseLesson(lesson.slug)?.trackId, 'hsk-3');
@@ -25,7 +25,7 @@ test('HSK 3 opens exactly eight complete lessons and navigation stays within the
   for (const lessons of [chineseLessons, hsk1Lessons, hsk2Lessons]) assert.equal(findNextChineseLesson(lessons.at(-1)!.slug), undefined);
 });
 
-test('The HSK 3 plan assigns 300 distinct headwords and all reviewed grammar topics without claiming they are taught', () => {
+test('Completed HSK 3 teaches all 300 planned headwords and every assigned grammar topic', () => {
   const official: string[] = read('official-vocabulary.json');
   const manifest = read('manifest.json');
   const planned: {number: number; vocabulary: string[]; grammarFocus: string[]}[] = manifest.units.flatMap((unit: {lessons: unknown[]}) => unit.lessons);
@@ -39,7 +39,7 @@ test('The HSK 3 plan assigns 300 distinct headwords and all reviewed grammar top
     for (const number of lessons) assert.ok(planned.find(lesson => lesson.number === number)?.grammarFocus.includes(topic));
   }
   const taught = new Set(hsk3Lessons.flatMap(lesson => lesson.words.map(word => word.hanzi)));
-  assert.ok(official.some(word => !taught.has(word)), 'This milestone must not imply complete HSK 3 coverage');
+  assert.deepEqual(official.filter(word => !taught.has(word)), [], 'All official headwords must be taught in the completed level');
   for (const lesson of hsk3Lessons) {
     const entry = planned.find(entry => entry.number === lesson.number)!;
     assert.deepEqual(entry.vocabulary, lesson.words.map(word => word.hanzi));
@@ -95,9 +95,9 @@ test('All HSK 3 playback combinations have independent published recordings and 
   const entries = buildCourseVocabularyEntries('hsk-3');
   assert.equal(entries.length, hsk3Lessons.reduce((sum, lesson) => sum + lesson.words.length, 0));
   assert.ok(entries.every(entry => entry.hskLevel === 3 && entry.trackId === 'hsk-3' && entry.audioUrl?.includes('/hsk-3/')));
-  assert.deepEqual(getCourseLessonDecks('hsk-3').map(deck => deck.number), [1, 2, 3, 4, 5, 6, 7, 8]);
+  assert.deepEqual(getCourseLessonDecks('hsk-3').map(deck => deck.number), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
   assert.deepEqual(parseVocabularyQuery({track: 'hsk-3', lesson: '4'}), {track: 'hsk-3', lesson: 4, level: undefined});
-  assert.equal(parseVocabularyQuery({track: 'hsk-3', lesson: '9'}).lesson, undefined);
+  assert.equal(parseVocabularyQuery({track: 'hsk-3', lesson: '13'}).lesson, undefined);
 });
 
 test('Every HSK 3 word has a contextual illustration, original example, and a small workspace WebP', async () => {
@@ -109,7 +109,7 @@ test('Every HSK 3 word has a contextual illustration, original example, and a sm
     assert.ok(match, `Unpublished HSK 3 image for ${word.hanzi}`);
     assets.add(match[1]);
   }
-  assert.equal(assets.size, 10);
+  assert.equal(assets.size, 18);
   for (const name of assets) {
     const file = fs.readFileSync(path.join(process.cwd(), 'public/images/mandario/course/hsk-3', `${name}.webp`));
     assert.ok(file.length < 100_000);
@@ -150,4 +150,23 @@ test('HSK 3 Unit 2 keeps reviewed pronunciation contrasts and varied assessment 
   for (const lesson of hsk3Lessons.slice(4)) {
     for (const field of ['questions', 'exercises'] as const) assert.deepEqual([...new Set(lesson[field]!.map(question => question.answer))].sort(), [0, 1, 2]);
   }
+});
+
+test('Completed HSK 3 teaches the reviewed grammar through real explanations and examples', () => {
+  const topics = [
+    /verb \+ 好/, /一…也没/, /那/, /来 \/ 去/, /能不/, /还是 or 或者/,
+    /location \+ verb \+ 着/, /又…又/, /verb \+ 着 \+ verb/, /一边…一边/, /越来越/,
+    /sentence-final 了/, /越…越/, /duration complements/, /又 or 再/, /比 \+ adjective \+ degree/,
+    /得 \/ 不/, /刚 vs 刚才/, /Noun \+ 呢/, /compound directional/, /出来 \/ 起来 \/ 下去/,
+    /像…一样/, /跟…一样/, /不如 \/ 没有/, /adjacent numbers/, /quantity \+ 左右/,
+    /谁…谁就/, /什么…都/, /想…就/, /极了/, /adjective repetition/,
+    /known object: 把/, /把…放在/, /把…到 \/ 给/, /把 \+ complements/, /Negation.*把/,
+    /description \+ 得 \+ clause/, /two-syllable verb repetition/, /只要…就/, /不但…而且/, /关于/,
+    /object first: 被/, /让 \/ 叫/, /使 \/ 让/, /只有…才/, /除了…以外/,
+    /duration continuing/, /repeat the verb/, /差 \+ amount \+ hour/, /为 \/ 为了/, /多么/,
+  ];
+  const grammar = hsk3Lessons.flatMap(lesson => lesson.grammar ?? []);
+  for (const topic of topics) assert.ok(grammar.some(point => topic.test(point.title) && point.summary.length > 30 && point.examples.length >= 2), `Untaught source grammar: ${topic}`);
+  const comparisons = hsk3Lessons[4].grammar!.find(point => point.title.startsWith('How much more'))!;
+  for (const marker of ['一点儿','一些','得多','多了']) assert.ok(comparisons.examples.some(example => example.zh.includes(marker)), `Missing taught comparison form: ${marker}`);
 });

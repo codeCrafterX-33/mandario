@@ -1,0 +1,72 @@
+import hsk1Cafe from '@/content/listening/hsk1-cafe.json';
+import hsk1CafeOrder from '@/content/listening/hsk1-cafe-order.json';
+import hsk1TeaTime from '@/content/listening/hsk1-tea-time.json';
+import hsk1FamilyVisit from '@/content/listening/hsk1-family-visit.json';
+import hsk1SchoolVisit from '@/content/listening/hsk1-school-visit.json';
+import hsk1FruitOrder from '@/content/listening/hsk1-fruit-order.json';
+import hsk1StudyTogether from '@/content/listening/hsk1-study-together.json';
+import hsk1AfternoonCall from '@/content/listening/hsk1-afternoon-call.json';
+import hsk1RainyDay from '@/content/listening/hsk1-rainy-day.json';
+import hsk1StationCall from '@/content/listening/hsk1-station-call.json';
+import everydayNewFriend from '@/content/listening/hsk1-everyday-new-friend.json';
+import everydaySharedMeal from '@/content/listening/hsk1-everyday-shared-meal.json';
+import everydayBeforeHome from '@/content/listening/hsk1-everyday-before-home.json';
+import hsk2MorningCall from '@/content/listening/hsk2-01-morning-call.json';
+import hsk2AfterSchool from '@/content/listening/hsk2-02-after-school.json';
+import hsk2Introductions from '@/content/listening/hsk2-03-introductions.json';
+import hsk2BeforeClass from '@/content/listening/hsk2-03-before-class.json';
+import hsk2AtTheStation from '@/content/listening/hsk2-04-at-the-station.json';
+import hsk2AWeekendTrip from '@/content/listening/hsk2-05-a-weekend-trip.json';
+import hsk2AtTheShop from '@/content/listening/hsk2-06-at-the-shop.json';
+import hsk2OrderingLunch from '@/content/listening/hsk2-07-ordering-lunch.json';
+import hsk2FeelingBetter from '@/content/listening/hsk2-09-feeling-better.json';
+import hsk2AnAfternoonPlan from '@/content/listening/hsk2-08-an-afternoon-plan.json';
+import hsk2ASmallSurprise from '@/content/listening/hsk2-09-a-small-surprise.json';
+import hsk2AfterTheLesson from '@/content/listening/hsk2-10-after-the-lesson.json';
+import hsk2EverydayWeekendRain from '@/content/listening/hsk2-everyday-weekend-rain.json';
+import hsk2EverydayBirthdayGift from '@/content/listening/hsk2-everyday-birthday-gift.json';
+import hsk2EverydayTripBack from '@/content/listening/hsk2-everyday-trip-back.json';
+
+export type ListeningEpisode = Omit<typeof hsk1Cafe, 'prerequisite'> & {
+  /** Optional course link; standalone scenes have an authoring vocabulary ceiling instead. */
+  id: string;
+  trackId: 'hsk-1' | 'hsk-2' | 'hsk-3';
+  targetSeconds?: number;
+  intentCues?: string[];
+  preListen?: Array<{ chinese: string; pinyin: string; english: string }>;
+} & ({ prerequisite: string; vocabularyThrough?: string } | { prerequisite?: undefined; vocabularyThrough: string });
+
+export const listeningEpisodes: ListeningEpisode[] = [
+  { ...hsk1Cafe, id: 'hsk1-cafe', trackId: 'hsk-1' },
+  { ...hsk1CafeOrder, id: 'hsk1-cafe-order', trackId: 'hsk-1' },
+  { ...hsk1TeaTime, id: 'hsk1-tea-time', trackId: 'hsk-1' },
+  { ...hsk1FamilyVisit, id: 'hsk1-family-visit', trackId: 'hsk-1' },
+  { ...hsk1SchoolVisit, id: 'hsk1-school-visit', trackId: 'hsk-1' },
+  { ...hsk1FruitOrder, id: 'hsk1-fruit-order', trackId: 'hsk-1' },
+  { ...hsk1StudyTogether, id: 'hsk1-study-together', trackId: 'hsk-1' },
+  { ...hsk1AfternoonCall, id: 'hsk1-afternoon-call', trackId: 'hsk-1' },
+  { ...hsk1RainyDay, id: 'hsk1-rainy-day', trackId: 'hsk-1' },
+  { ...hsk1StationCall, id: 'hsk1-station-call', trackId: 'hsk-1' },
+  { ...everydayNewFriend, id: 'hsk1-everyday-new-friend', trackId: 'hsk-1' },
+  { ...everydaySharedMeal, id: 'hsk1-everyday-shared-meal', trackId: 'hsk-1' },
+  { ...everydayBeforeHome, id: 'hsk1-everyday-before-home', trackId: 'hsk-1' },
+  { ...hsk2MorningCall, id: 'hsk2-01-morning-call', trackId: 'hsk-2' },
+  { ...hsk2AfterSchool, id: 'hsk2-02-after-school', trackId: 'hsk-2' },
+  { ...hsk2Introductions, id: 'hsk2-03-introductions', trackId: 'hsk-2' },
+  { ...hsk2BeforeClass, id: 'hsk2-03-before-class', trackId: 'hsk-2' },
+  { ...hsk2AtTheStation, id: 'hsk2-04-at-the-station', trackId: 'hsk-2' },
+  { ...hsk2AWeekendTrip, id: 'hsk2-05-a-weekend-trip', trackId: 'hsk-2' },
+  { ...hsk2AtTheShop, id: 'hsk2-06-at-the-shop', trackId: 'hsk-2' },
+  { ...hsk2OrderingLunch, id: 'hsk2-07-ordering-lunch', trackId: 'hsk-2' },
+  { ...hsk2FeelingBetter, id: 'hsk2-09-feeling-better', trackId: 'hsk-2' },
+  { ...hsk2AnAfternoonPlan, id: 'hsk2-08-an-afternoon-plan', trackId: 'hsk-2' },
+  { ...hsk2ASmallSurprise, id: 'hsk2-09-a-small-surprise', trackId: 'hsk-2' },
+  { ...hsk2AfterTheLesson, id: 'hsk2-10-after-the-lesson', trackId: 'hsk-2' },
+  { ...hsk2EverydayWeekendRain, id: 'hsk2-everyday-weekend-rain', trackId: 'hsk-2' },
+  { ...hsk2EverydayBirthdayGift, id: 'hsk2-everyday-birthday-gift', trackId: 'hsk-2' },
+  { ...hsk2EverydayTripBack, id: 'hsk2-everyday-trip-back', trackId: 'hsk-2' },
+];
+
+export function findListeningEpisode(id: string) {
+  return listeningEpisodes.find(episode => episode.id === id);
+}

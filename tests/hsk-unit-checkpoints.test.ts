@@ -103,3 +103,31 @@ test('HSK 2 checkpoints are complete, cumulative, published, and isolated from H
   }
   assert.equal(getHskUnitCheckpointForLesson('hsk-2', 9), null);
 });
+
+test('HSK 3 checkpoints are cumulative, use intermediate categories, and preserve cloze blanks', async () => {
+  const {hsk1Lessons,hsk2Lessons,hsk3Lessons}=await import('../lib/chinese-course');
+  const {getHskCheckpointCategory}=await import('../lib/hsk-unit-checkpoints');
+  const checkpoints=hskUnitCheckpoints.filter(cp=>cp.hskLevel===3);
+  assert.equal(checkpoints.length,3);
+  for(const cp of checkpoints){
+    assert.equal(cp.slug,`hsk-3-unit-${cp.unitNumber}-checkpoint`);
+    assert.equal(cp.categorySlug,'hsk-3-4');
+    assert.equal(getHskCheckpointCategory(cp.hskLevel).slug,cp.categorySlug);
+    assert.equal(cp.duration,5);assert.equal(cp.price,0);assert.equal(cp.questions.length,12);
+    assert.equal(getHskUnitCheckpointForLesson('hsk-3',cp.endLessonNumber)?.slug,cp.slug);
+    assert.notEqual(getHskUnitCheckpointForLesson('hsk-2',cp.endLessonNumber)?.slug,cp.slug);
+    for(const section of [QuestionSection.LISTENING,QuestionSection.READING,QuestionSection.GRAMMAR])assert.equal(cp.questions.filter(q=>q.section===section).length,4);
+    assert.equal(new Set(cp.questions.map(q=>q.questionText)).size,12);
+    assert.deepEqual([...new Set(cp.questions.map(q=>q.correctAnswer))].sort(),['A','B','C','D']);
+    const taught=new Set(['林','安','高','明']);
+    for(const lesson of [...hsk1Lessons,...hsk2Lessons,...hsk3Lessons.filter(l=>l.number<=cp.endLessonNumber)])for(const word of [...lesson.words,...(lesson.characters??[])])for(const char of word.hanzi)taught.add(char);
+    for(const q of cp.questions){
+      assert.equal(new Set([q.optionA,q.optionB,q.optionC,q.optionD]).size,4);
+      assert.ok(q.explanation.length>25&&q.pinyin.length>0);
+      for(const char of JSON.stringify(q).match(/[\u4e00-\u9fff]/g)??[])assert.ok(taught.has(char),`${cp.slug}: untaught ${char}`);
+      if(q.section===QuestionSection.GRAMMAR){assert.ok(q.questionText.includes('___'));assert.ok(q.pinyin.includes('___'),'Pinyin must preserve the cloze gap');}
+      if(q.section===QuestionSection.LISTENING){assert.ok(q.audioText);assert.match(q.audioUrl??'',/res\.cloudinary\.com\/.*\/course-audio\/hsk-3\//);}else assert.equal(q.audioUrl,null);
+    }
+  }
+  assert.equal(getHskUnitCheckpointForLesson('hsk-3',9),null);
+});

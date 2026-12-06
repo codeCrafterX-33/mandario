@@ -57,7 +57,9 @@
     ],
     "tipTitle": "Light second syllables in family words",
     "tipBody": "Family words like 爸爸 (bàba), 妈妈 (māma), and 儿子 (érzi) keep their tone on the first syllable and relax the second into a quick, soft neutral tone.",
-    "tipAudioText": "我爸爸是医生，我没有猫。"
+    "tipAudioText": "我爸爸是医生，我没有猫。",
+    "tipAudioPinyin": "Wǒ bàba shì yīshēng, wǒ méiyǒu māo.",
+    "tipAudioEnglish": "My dad is a doctor, and I don’t have a cat."
   },
   "words": [
     {
@@ -66,7 +68,11 @@
       "pos": "n.",
       "meaning": "home, family",
       "hint": "1st tone: jiā. 我家 = my family / my home.",
-      "example": { "zh": "我家有三口人。", "pinyin": "Wǒ jiā yǒu sān kǒu rén.", "en": "There are three people in my family." }
+      "example": {
+        "zh": "我家有三口人。",
+        "pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+        "en": "There are three people in my family."
+      }
     },
     {
       "hanzi": "有",
@@ -74,7 +80,11 @@
       "pos": "v.",
       "meaning": "to have, there is",
       "hint": "3rd tone. Negate with 没有, never 不有.",
-      "example": { "zh": "我有一只小猫。", "pinyin": "Wǒ yǒu yì zhī xiǎo māo.", "en": "I have a small cat." }
+      "example": {
+        "zh": "我有一只小猫。",
+        "pinyin": "Wǒ yǒu yì zhī xiǎo māo.",
+        "en": "I have a small cat."
+      }
     },
     {
       "hanzi": "没有",
@@ -82,7 +92,11 @@
       "pos": "v.",
       "meaning": "to not have",
       "hint": "Standard negation of 有.",
-      "example": { "zh": "我没有女儿。", "pinyin": "Wǒ méiyǒu nǚ'ér.", "en": "I don't have a daughter." }
+      "example": {
+        "zh": "我没有女儿。",
+        "pinyin": "Wǒ méiyǒu nǚ'ér.",
+        "en": "I don't have a daughter."
+      }
     },
     {
       "hanzi": "口",
@@ -90,43 +104,73 @@
       "pos": "mw.",
       "meaning": "measure word for family members",
       "hint": "Literally “mouth”; used when counting people in a household.",
-      "example": { "zh": "你家有几口人？", "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?", "en": "How many people are in your family?" }
+      "example": {
+        "zh": "你家有几口人？",
+        "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+        "en": "How many people are in your family?"
+      }
     },
     {
       "hanzi": "爸爸",
       "pinyin": "bàba",
-      "acceptedPinyin": ["bàbà"],
+      "acceptedPinyin": [
+        "bàbà"
+      ],
       "pos": "n.",
       "meaning": "dad, father",
       "hint": "4th + neutral tone.",
-      "example": { "zh": "我爸爸是医生。", "pinyin": "Wǒ bàba shì yīshēng.", "en": "My dad is a doctor." }
+      "example": {
+        "zh": "我爸爸是医生。",
+        "pinyin": "Wǒ bàba shì yīshēng.",
+        "en": "My dad is a doctor."
+      }
     },
     {
       "hanzi": "妈妈",
       "pinyin": "māma",
-      "acceptedPinyin": ["māmā"],
+      "acceptedPinyin": [
+        "māmā"
+      ],
       "pos": "n.",
       "meaning": "mom, mother",
       "hint": "1st + neutral tone.",
-      "example": { "zh": "我妈妈也是老师。", "pinyin": "Wǒ māma yě shì lǎoshī.", "en": "My mom is also a teacher." }
+      "example": {
+        "zh": "我妈妈也是老师。",
+        "pinyin": "Wǒ māma yě shì lǎoshī.",
+        "en": "My mom is also a teacher."
+      }
     },
     {
       "hanzi": "儿子",
       "pinyin": "érzi",
-      "acceptedPinyin": ["érzǐ"],
+      "acceptedPinyin": [
+        "érzǐ"
+      ],
       "pos": "n.",
       "meaning": "son",
       "hint": "2nd + neutral tone.",
-      "example": { "zh": "他儿子五岁。", "pinyin": "Tā érzi wǔ suì.", "en": "His son is five years old." }
+      "example": {
+        "zh": "他儿子五岁。",
+        "pinyin": "Tā érzi wǔ suì.",
+        "en": "His son is five years old."
+      }
     },
     {
       "hanzi": "女儿",
       "pinyin": "nǚ'ér",
-      "acceptedPinyin": ["nver", "nv'er", "nüér"],
+      "acceptedPinyin": [
+        "nver",
+        "nv'er",
+        "nüér"
+      ],
       "pos": "n.",
       "meaning": "daughter",
       "hint": "Type nv'er or nver on a keyboard for ü.",
-      "example": { "zh": "她女儿八岁了。", "pinyin": "Tā nǚ'ér bā suì le.", "en": "Her daughter is eight years old." }
+      "example": {
+        "zh": "她女儿八岁了。",
+        "pinyin": "Tā nǚ'ér bā suì le.",
+        "en": "Her daughter is eight years old."
+      }
     },
     {
       "hanzi": "大",
@@ -134,7 +178,11 @@
       "pos": "adj.",
       "meaning": "big, old (age)",
       "hint": "多大？ = How old?",
-      "example": { "zh": "你多大了？", "pinyin": "Nǐ duō dà le?", "en": "How old are you?" }
+      "example": {
+        "zh": "你多大了？",
+        "pinyin": "Nǐ duō dà le?",
+        "en": "How old are you?"
+      }
     },
     {
       "hanzi": "小",
@@ -142,7 +190,11 @@
       "pos": "adj.",
       "meaning": "small, little",
       "hint": "3rd tone. 小猫 = kitten / little cat.",
-      "example": { "zh": "小猫很可爱。", "pinyin": "Xiǎo māo hěn kě'ài.", "en": "The little cat is cute." }
+      "example": {
+        "zh": "小猫很可爱。",
+        "pinyin": "Xiǎo māo hěn kě'ài.",
+        "en": "The little cat is cute."
+      }
     },
     {
       "hanzi": "岁",
@@ -150,7 +202,11 @@
       "pos": "n.",
       "meaning": "years old",
       "hint": "Directly follows a number—no 是 needed: 我二十岁.",
-      "example": { "zh": "她十岁。", "pinyin": "Tā shí suì.", "en": "She is ten years old." }
+      "example": {
+        "zh": "她十岁。",
+        "pinyin": "Tā shí suì.",
+        "en": "She is ten years old."
+      }
     },
     {
       "hanzi": "多",
@@ -158,7 +214,11 @@
       "pos": "adv.",
       "meaning": "how (before adj.)",
       "hint": "多大？ = How old?; 多少 = how many.",
-      "example": { "zh": "他今年多大？", "pinyin": "Tā jīnnián duō dà?", "en": "How old is he this year?" }
+      "example": {
+        "zh": "他今年多大？",
+        "pinyin": "Tā jīnnián duō dà?",
+        "en": "How old is he this year?"
+      }
     },
     {
       "hanzi": "医生",
@@ -166,7 +226,11 @@
       "pos": "n.",
       "meaning": "doctor",
       "hint": "Two 1st tones: yīshēng.",
-      "example": { "zh": "她是医生。", "pinyin": "Tā shì yīshēng.", "en": "She is a doctor." }
+      "example": {
+        "zh": "她是医生。",
+        "pinyin": "Tā shì yīshēng.",
+        "en": "She is a doctor."
+      }
     },
     {
       "hanzi": "工作",
@@ -174,7 +238,11 @@
       "pos": "v./n.",
       "meaning": "to work; job",
       "hint": "你在哪儿工作？ = Where do you work?",
-      "example": { "zh": "我爸爸工作很忙。", "pinyin": "Wǒ bàba gōngzuò hěn máng.", "en": "My dad's work is busy." }
+      "example": {
+        "zh": "我爸爸工作很忙。",
+        "pinyin": "Wǒ bàba gōngzuò hěn máng.",
+        "en": "My dad's work is busy."
+      }
     },
     {
       "hanzi": "爱",
@@ -182,7 +250,11 @@
       "pos": "v.",
       "meaning": "to love, to like",
       "hint": "4th tone: ài.",
-      "example": { "zh": "我爱我的家。", "pinyin": "Wǒ ài wǒ de jiā.", "en": "I love my family." }
+      "example": {
+        "zh": "我爱我的家。",
+        "pinyin": "Wǒ ài wǒ de jiā.",
+        "en": "I love my family."
+      }
     },
     {
       "hanzi": "猫",
@@ -190,7 +262,11 @@
       "pos": "n.",
       "meaning": "cat",
       "hint": "1st tone: māo.",
-      "example": { "zh": "我有一只小猫。", "pinyin": "Wǒ yǒu yì zhī xiǎo māo.", "en": "I have a little cat." }
+      "example": {
+        "zh": "我有一只小猫。",
+        "pinyin": "Wǒ yǒu yì zhī xiǎo māo.",
+        "en": "I have a little cat."
+      }
     },
     {
       "hanzi": "狗",
@@ -198,7 +274,11 @@
       "pos": "n.",
       "meaning": "dog",
       "hint": "3rd tone: gǒu.",
-      "example": { "zh": "我家有一只小狗。", "pinyin": "Wǒ jiā yǒu yì zhī xiǎo gǒu.", "en": "My family has a little dog." }
+      "example": {
+        "zh": "我家有一只小狗。",
+        "pinyin": "Wǒ jiā yǒu yì zhī xiǎo gǒu.",
+        "en": "My family has a little dog."
+      }
     }
   ],
   "grammar": [
@@ -208,8 +288,16 @@
       "formula": "Subject + 有 / 没有 + Object",
       "summary": "Use 有 to say “have” or “there is/are”. Always negate 有 with 没 (没有)—never *不有.",
       "examples": [
-        { "zh": "我家有四口人。", "pinyin": "Wǒ jiā yǒu sì kǒu rén.", "en": "My family has four people." },
-        { "zh": "我没有猫。", "pinyin": "Wǒ méiyǒu māo.", "en": "I don't have a cat." }
+        {
+          "zh": "我家有四口人。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+          "en": "My family has four people."
+        },
+        {
+          "zh": "我没有猫。",
+          "pinyin": "Wǒ méiyǒu māo.",
+          "en": "I don't have a cat."
+        }
       ],
       "watchOut": "Never say *我不有猫 — always use 没有."
     },
@@ -219,8 +307,16 @@
       "formula": "家 + 有 + [Number] + 口人",
       "summary": "Pair 几 (small expected number) with the family measure word 口: 你家有几口人？",
       "examples": [
-        { "zh": "你家有几口人？", "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?", "en": "How many people are in your family?" },
-        { "zh": "我家有三口人：爸爸、妈妈和我。", "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.", "en": "My family has three people: dad, mom, and me." }
+        {
+          "zh": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "en": "How many people are in your family?"
+        },
+        {
+          "zh": "我家有三口人：爸爸、妈妈和我。",
+          "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.",
+          "en": "My family has three people: dad, mom, and me."
+        }
       ]
     },
     {
@@ -229,8 +325,16 @@
       "formula": "Subject + [Number] + 岁",
       "summary": "Ask a child's age with 几岁 and a peer/adult's age with 多大. Never put 是 before [Number] + 岁.",
       "examples": [
-        { "zh": "你儿子几岁？", "pinyin": "Nǐ érzi jǐ suì?", "en": "How old is your son?" },
-        { "zh": "他六岁。", "pinyin": "Tā liù suì.", "en": "He is six years old." }
+        {
+          "zh": "你儿子几岁？",
+          "pinyin": "Nǐ érzi jǐ suì?",
+          "en": "How old is your son?"
+        },
+        {
+          "zh": "他六岁。",
+          "pinyin": "Tā liù suì.",
+          "en": "He is six years old."
+        }
       ],
       "watchOut": "Say 他六岁, not *他是六岁."
     }
@@ -242,32 +346,64 @@
         "id": "family",
         "label": "Family",
         "options": [
-          { "zh": "我家", "pinyin": "Wǒ jiā", "en": "My family" },
-          { "zh": "林安家", "pinyin": "Lín Ān jiā", "en": "Lin An's family" }
+          {
+            "zh": "我家",
+            "pinyin": "Wǒ jiā",
+            "en": "My family"
+          },
+          {
+            "zh": "林安家",
+            "pinyin": "Lín Ān jiā",
+            "en": "Lin An's family"
+          }
         ]
       },
       {
         "id": "count",
         "label": "Count",
         "options": [
-          { "zh": "三", "pinyin": "sān", "en": "three" },
-          { "zh": "四", "pinyin": "sì", "en": "four" }
+          {
+            "zh": "三",
+            "pinyin": "sān",
+            "en": "three"
+          },
+          {
+            "zh": "四",
+            "pinyin": "sì",
+            "en": "four"
+          }
         ]
       },
       {
         "id": "member",
         "label": "Member",
         "options": [
-          { "zh": "我女儿", "pinyin": "wǒ nǚ'ér", "en": "my daughter" },
-          { "zh": "我儿子", "pinyin": "wǒ érzi", "en": "my son" }
+          {
+            "zh": "我女儿",
+            "pinyin": "wǒ nǚ'ér",
+            "en": "my daughter"
+          },
+          {
+            "zh": "我儿子",
+            "pinyin": "wǒ érzi",
+            "en": "my son"
+          }
         ]
       },
       {
         "id": "age",
         "label": "Age",
         "options": [
-          { "zh": "五岁", "pinyin": "wǔ suì", "en": "is five years old" },
-          { "zh": "九岁", "pinyin": "jiǔ suì", "en": "is nine years old" }
+          {
+            "zh": "五岁",
+            "pinyin": "wǔ suì",
+            "en": "is five years old"
+          },
+          {
+            "zh": "九岁",
+            "pinyin": "jiǔ suì",
+            "en": "is nine years old"
+          }
         ]
       }
     ],
@@ -278,28 +414,78 @@
     "noteBody": "Just like adjectives with 很, ages connect directly to the subject without 是: 我女儿五岁。"
   },
   "dialogue": [
-    { "speaker": "林安", "chinese": "高明，你家有几口人？", "pinyin": "Gāo Míng, nǐ jiā yǒu jǐ kǒu rén?", "english": "Gao Ming, how many people are in your family?" },
-    { "speaker": "高明", "chinese": "我家有三口人：爸爸、妈妈和我。", "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.", "english": "My family has three people: dad, mom, and me." }
+    {
+      "speaker": "林安",
+      "chinese": "高明，你家有几口人？",
+      "pinyin": "Gāo Míng, nǐ jiā yǒu jǐ kǒu rén?",
+      "english": "Gao Ming, how many people are in your family?"
+    },
+    {
+      "speaker": "高明",
+      "chinese": "我家有三口人：爸爸、妈妈和我。",
+      "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.",
+      "english": "My family has three people: dad, mom, and me."
+    }
   ],
   "texts": [
     {
       "title": "Scene 1 · Talking about family",
       "setting": "Sharing family photos over tea",
       "lines": [
-        { "speaker": "林安", "chinese": "高明，你家有几口人？", "pinyin": "Gāo Míng, nǐ jiā yǒu jǐ kǒu rén?", "english": "Gao Ming, how many people are in your family?" },
-        { "speaker": "高明", "chinese": "我家有三口人：爸爸、妈妈和我。", "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.", "english": "My family has three people: dad, mom, and me." },
-        { "speaker": "林安", "chinese": "你爸爸做什么工作？", "pinyin": "Nǐ bàba zuò shénme gōngzuò?", "english": "What work does your dad do?" },
-        { "speaker": "高明", "chinese": "我爸爸是医生，我妈妈是老师。", "pinyin": "Wǒ bàba shì yīshēng, wǒ māma shì lǎoshī.", "english": "My dad is a doctor, and my mom is a teacher." }
+        {
+          "speaker": "林安",
+          "chinese": "高明，你家有几口人？",
+          "pinyin": "Gāo Míng, nǐ jiā yǒu jǐ kǒu rén?",
+          "english": "Gao Ming, how many people are in your family?"
+        },
+        {
+          "speaker": "高明",
+          "chinese": "我家有三口人：爸爸、妈妈和我。",
+          "pinyin": "Wǒ jiā yǒu sān kǒu rén: bàba, māma hé wǒ.",
+          "english": "My family has three people: dad, mom, and me."
+        },
+        {
+          "speaker": "林安",
+          "chinese": "你爸爸做什么工作？",
+          "pinyin": "Nǐ bàba zuò shénme gōngzuò?",
+          "english": "What work does your dad do?"
+        },
+        {
+          "speaker": "高明",
+          "chinese": "我爸爸是医生，我妈妈是老师。",
+          "pinyin": "Wǒ bàba shì yīshēng, wǒ māma shì lǎoshī.",
+          "english": "My dad is a doctor, and my mom is a teacher."
+        }
       ]
     },
     {
       "title": "Scene 2 · Ages and a small cat",
       "setting": "Asking about a child and a family pet",
       "lines": [
-        { "speaker": "高明", "chinese": "林安，你有儿子吗？", "pinyin": "Lín Ān, nǐ yǒu érzi ma?", "english": "Lin An, do you have a son?" },
-        { "speaker": "林安", "chinese": "我没有儿子，我有一个女儿。", "pinyin": "Wǒ méiyǒu érzi, wǒ yǒu yí gè nǚ'ér.", "english": "I don't have a son; I have a daughter." },
-        { "speaker": "高明", "chinese": "你女儿几岁？", "pinyin": "Nǐ nǚ'ér jǐ suì?", "english": "How old is your daughter?" },
-        { "speaker": "林安", "chinese": "她七岁。我们还有一只小猫，她很爱小猫。", "pinyin": "Tā qī suì. Wǒmen hái yǒu yì zhī xiǎo māo, tā hěn ài xiǎo māo.", "english": "She is seven. We also have a little cat; she loves the cat." }
+        {
+          "speaker": "高明",
+          "chinese": "林安，你有儿子吗？",
+          "pinyin": "Lín Ān, nǐ yǒu érzi ma?",
+          "english": "Lin An, do you have a son?"
+        },
+        {
+          "speaker": "林安",
+          "chinese": "我没有儿子，我有一个女儿。",
+          "pinyin": "Wǒ méiyǒu érzi, wǒ yǒu yí gè nǚ'ér.",
+          "english": "I don't have a son; I have a daughter."
+        },
+        {
+          "speaker": "高明",
+          "chinese": "你女儿几岁？",
+          "pinyin": "Nǐ nǚ'ér jǐ suì?",
+          "english": "How old is your daughter?"
+        },
+        {
+          "speaker": "林安",
+          "chinese": "她七岁。我们还有一只小猫，她很爱小猫。",
+          "pinyin": "Tā qī suì. Wǒmen hái yǒu yì zhī xiǎo māo, tā hěn ài xiǎo māo.",
+          "english": "She is seven. We also have a little cat; she loves the cat."
+        }
       ]
     }
   ],
@@ -369,12 +555,29 @@
       "prompt": "Ask how many people are in your friend's family.",
       "english": "How many people are in your family?",
       "tokens": [
-        { "zh": "你家", "pinyin": "nǐ jiā" },
-        { "zh": "有", "pinyin": "yǒu" },
-        { "zh": "几口", "pinyin": "jǐ kǒu" },
-        { "zh": "人？", "pinyin": "rén?" }
+        {
+          "zh": "你家",
+          "pinyin": "nǐ jiā"
+        },
+        {
+          "zh": "有",
+          "pinyin": "yǒu"
+        },
+        {
+          "zh": "几口",
+          "pinyin": "jǐ kǒu"
+        },
+        {
+          "zh": "人？",
+          "pinyin": "rén?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Use 家 + 有 + 几口人？"
     },
     {
@@ -382,11 +585,24 @@
       "prompt": "Say “I don't have a cat.”",
       "english": "I don't have a cat.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "没有", "pinyin": "méiyǒu" },
-        { "zh": "猫。", "pinyin": "māo." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "没有",
+          "pinyin": "méiyǒu"
+        },
+        {
+          "zh": "猫。",
+          "pinyin": "māo."
+        }
       ],
-      "answerOrder": [0, 1, 2],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Always negate 有 with 没有."
     },
     {
@@ -394,12 +610,29 @@
       "prompt": "Say “My dad is a doctor.”",
       "english": "My dad is a doctor.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "爸爸", "pinyin": "bàba" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "医生。", "pinyin": "yīshēng." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "爸爸",
+          "pinyin": "bàba"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "医生。",
+          "pinyin": "yīshēng."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Use 是 to link a family member to a profession."
     },
     {
@@ -407,12 +640,29 @@
       "prompt": "Say “Her daughter is eight years old.”",
       "english": "Her daughter is eight years old.",
       "tokens": [
-        { "zh": "她", "pinyin": "tā" },
-        { "zh": "女儿", "pinyin": "nǚ'ér" },
-        { "zh": "八", "pinyin": "bā" },
-        { "zh": "岁。", "pinyin": "suì." }
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "女儿",
+          "pinyin": "nǚ'ér"
+        },
+        {
+          "zh": "八",
+          "pinyin": "bā"
+        },
+        {
+          "zh": "岁。",
+          "pinyin": "suì."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "State age directly with [Number] + 岁, without 是."
     }
   ],
@@ -425,9 +675,21 @@
       "sentenceBefore": "我",
       "sentenceAfter": "儿子。",
       "options": [
-        { "text": "没有", "pinyin": "méiyǒu", "explanation": "Correct! Always negate 有 with 没 (没有)." },
-        { "text": "不有", "pinyin": "bù yǒu", "explanation": "Never say *不有 in Mandarin." },
-        { "text": "不是", "pinyin": "bú shì", "explanation": "不是 negates identity (是), not possession (有)." }
+        {
+          "text": "没有",
+          "pinyin": "méiyǒu",
+          "explanation": "Correct! Always negate 有 with 没 (没有)."
+        },
+        {
+          "text": "不有",
+          "pinyin": "bù yǒu",
+          "explanation": "Never say *不有 in Mandarin."
+        },
+        {
+          "text": "不是",
+          "pinyin": "bú shì",
+          "explanation": "不是 negates identity (是), not possession (有)."
+        }
       ],
       "answer": 0
     },
@@ -439,9 +701,21 @@
       "sentenceBefore": "我家有四",
       "sentenceAfter": "人。",
       "options": [
-        { "text": "口", "pinyin": "kǒu", "explanation": "Yes! 口 is the standard measure word for household members." },
-        { "text": "杯", "pinyin": "bēi", "explanation": "杯 is for cups/drinks, not people." },
-        { "text": "点", "pinyin": "diǎn", "explanation": "点 is for clock hours, not people." }
+        {
+          "text": "口",
+          "pinyin": "kǒu",
+          "explanation": "Yes! 口 is the standard measure word for household members."
+        },
+        {
+          "text": "杯",
+          "pinyin": "bēi",
+          "explanation": "杯 is for cups/drinks, not people."
+        },
+        {
+          "text": "点",
+          "pinyin": "diǎn",
+          "explanation": "点 is for clock hours, not people."
+        }
       ],
       "answer": 0
     },
@@ -452,9 +726,21 @@
       "prompt": "Listen and choose the family size:",
       "audioText": "我家有三口人。",
       "options": [
-        { "text": "3 people", "pinyin": "sān kǒu rén", "explanation": "Spot on! 三口人 = three family members." },
-        { "text": "4 people", "pinyin": "sì kǒu rén", "explanation": "The number was 三 (3), not 四 (4)." },
-        { "text": "5 people", "pinyin": "wǔ kǒu rén", "explanation": "The number was 三 (3), not 五 (5)." }
+        {
+          "text": "3 people",
+          "pinyin": "sān kǒu rén",
+          "explanation": "Spot on! 三口人 = three family members."
+        },
+        {
+          "text": "4 people",
+          "pinyin": "sì kǒu rén",
+          "explanation": "The number was 三 (3), not 四 (4)."
+        },
+        {
+          "text": "5 people",
+          "pinyin": "wǔ kǒu rén",
+          "explanation": "The number was 三 (3), not 五 (5)."
+        }
       ],
       "answer": 0
     },
@@ -465,9 +751,21 @@
       "prompt": "Listen and identify the dad's profession:",
       "audioText": "我爸爸是医生。",
       "options": [
-        { "text": "Teacher", "pinyin": "lǎoshī", "explanation": "Teacher is 老师; the audio said 医生." },
-        { "text": "Doctor", "pinyin": "yīshēng", "explanation": "Correct! 医生 means doctor." },
-        { "text": "Student", "pinyin": "xuésheng", "explanation": "Student is 学生." }
+        {
+          "text": "Teacher",
+          "pinyin": "lǎoshī",
+          "explanation": "Teacher is 老师; the audio said 医生."
+        },
+        {
+          "text": "Doctor",
+          "pinyin": "yīshēng",
+          "explanation": "Correct! 医生 means doctor."
+        },
+        {
+          "text": "Student",
+          "pinyin": "xuésheng",
+          "explanation": "Student is 学生."
+        }
       ],
       "answer": 1
     },
@@ -478,9 +776,21 @@
       "prompt": "Answer naturally when 林安 asks:",
       "speakerLine": "你儿子几岁？",
       "options": [
-        { "text": "他五岁。", "pinyin": "Tā wǔ suì.", "explanation": "Natural! State age directly with [Number] + 岁, without 是." },
-        { "text": "他是五岁。", "pinyin": "Tā shì wǔ suì.", "explanation": "Do not put 是 before [Number] + 岁." },
-        { "text": "他五口。", "pinyin": "Tā wǔ kǒu.", "explanation": "口 counts family members, not years of age (岁)." }
+        {
+          "text": "他五岁。",
+          "pinyin": "Tā wǔ suì.",
+          "explanation": "Natural! State age directly with [Number] + 岁, without 是."
+        },
+        {
+          "text": "他是五岁。",
+          "pinyin": "Tā shì wǔ suì.",
+          "explanation": "Do not put 是 before [Number] + 岁."
+        },
+        {
+          "text": "他五口。",
+          "pinyin": "Tā wǔ kǒu.",
+          "explanation": "口 counts family members, not years of age (岁)."
+        }
       ],
       "answer": 0
     },
@@ -491,9 +801,21 @@
       "prompt": "Reply when 高明 asks if you have a cat:",
       "speakerLine": "你有小猫吗？",
       "options": [
-        { "text": "我没有小猫。", "pinyin": "Wǒ méiyǒu xiǎo māo.", "explanation": "Spot on! Negate 有 with 没有." },
-        { "text": "我不有小猫。", "pinyin": "Wǒ bù yǒu xiǎo māo.", "explanation": "Never negate 有 with 不." },
-        { "text": "我不是小猫。", "pinyin": "Wǒ bú shì xiǎo māo.", "explanation": "That would mean “I am not a kitten!”" }
+        {
+          "text": "我没有小猫。",
+          "pinyin": "Wǒ méiyǒu xiǎo māo.",
+          "explanation": "Spot on! Negate 有 with 没有."
+        },
+        {
+          "text": "我不有小猫。",
+          "pinyin": "Wǒ bù yǒu xiǎo māo.",
+          "explanation": "Never negate 有 with 不."
+        },
+        {
+          "text": "我不是小猫。",
+          "pinyin": "Wǒ bú shì xiǎo māo.",
+          "explanation": "That would mean “I am not a kitten!”"
+        }
       ],
       "answer": 0
     }
@@ -568,9 +890,18 @@
       "id": "hsk1-l5-q1",
       "prompt": "Which sentence accurately says “I don't have a cat”?",
       "options": [
-        { "text": "我不有猫。", "explanation": "Never use 不 with 有." },
-        { "text": "我没有猫。", "explanation": "Correct! 有 is always negated with 没." },
-        { "text": "我不是猫。", "explanation": "不是 means “am not”, not “don't have”." }
+        {
+          "text": "我不有猫。",
+          "explanation": "Never use 不 with 有."
+        },
+        {
+          "text": "我没有猫。",
+          "explanation": "Correct! 有 is always negated with 没."
+        },
+        {
+          "text": "我不是猫。",
+          "explanation": "不是 means “am not”, not “don't have”."
+        }
       ],
       "answer": 1
     },
@@ -578,9 +909,18 @@
       "id": "hsk1-l5-q2",
       "prompt": "Which measure word counts family members?",
       "options": [
-        { "text": "口", "explanation": "Spot on! 家有几口人 uses 口." },
-        { "text": "杯", "explanation": "杯 is for cups of drinks." },
-        { "text": "岁", "explanation": "岁 means years old." }
+        {
+          "text": "口",
+          "explanation": "Spot on! 家有几口人 uses 口."
+        },
+        {
+          "text": "杯",
+          "explanation": "杯 is for cups of drinks."
+        },
+        {
+          "text": "岁",
+          "explanation": "岁 means years old."
+        }
       ],
       "answer": 0
     },
@@ -588,9 +928,18 @@
       "id": "hsk1-l5-q3",
       "prompt": "Which sentence states a child's age properly?",
       "options": [
-        { "text": "我儿子六岁。", "explanation": "Correct! No 是 before [Number] + 岁." },
-        { "text": "我儿子是六岁。", "explanation": "Drop 是 when stating an age." },
-        { "text": "我儿子多六岁。", "explanation": "多 is used in the question 多大, not in the answer." }
+        {
+          "text": "我儿子六岁。",
+          "explanation": "Correct! No 是 before [Number] + 岁."
+        },
+        {
+          "text": "我儿子是六岁。",
+          "explanation": "Drop 是 when stating an age."
+        },
+        {
+          "text": "我儿子多六岁。",
+          "explanation": "多 is used in the question 多大, not in the answer."
+        }
       ],
       "answer": 0
     },
@@ -598,9 +947,18 @@
       "id": "hsk1-l5-q4",
       "prompt": "How do you ask an adult friend's age politely?",
       "options": [
-        { "text": "你今年多大？", "explanation": "Yes! 多大 works naturally for peers and adults." },
-        { "text": "你几口？", "explanation": "几口 asks how many people are in a family." },
-        { "text": "你多少钱？", "explanation": "多少钱 asks the price of something!" }
+        {
+          "text": "你今年多大？",
+          "explanation": "Yes! 多大 works naturally for peers and adults."
+        },
+        {
+          "text": "你几口？",
+          "explanation": "几口 asks how many people are in a family."
+        },
+        {
+          "text": "你多少钱？",
+          "explanation": "多少钱 asks the price of something!"
+        }
       ],
       "answer": 0
     },
@@ -608,9 +966,18 @@
       "id": "hsk1-l5-q5",
       "prompt": "What does 医生 mean?",
       "options": [
-        { "text": "Teacher", "explanation": "Teacher is 老师." },
-        { "text": "Doctor", "explanation": "Correct! 医生 means doctor." },
-        { "text": "Student", "explanation": "Student is 学生." }
+        {
+          "text": "Teacher",
+          "explanation": "Teacher is 老师."
+        },
+        {
+          "text": "Doctor",
+          "explanation": "Correct! 医生 means doctor."
+        },
+        {
+          "text": "Student",
+          "explanation": "Student is 学生."
+        }
       ],
       "answer": 1
     },
@@ -618,9 +985,18 @@
       "id": "hsk1-l5-q6",
       "prompt": "Which character means “home / family”?",
       "options": [
-        { "text": "大", "explanation": "大 means big." },
-        { "text": "有", "explanation": "有 means to have." },
-        { "text": "家", "explanation": "Yes! 家 (jiā) means home or family." }
+        {
+          "text": "大",
+          "explanation": "大 means big."
+        },
+        {
+          "text": "有",
+          "explanation": "有 means to have."
+        },
+        {
+          "text": "家",
+          "explanation": "Yes! 家 (jiā) means home or family."
+        }
       ],
       "answer": 2
     }

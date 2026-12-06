@@ -1,0 +1,112 @@
+{
+  "title": "Plans for the afternoon",
+  "trackId": "hsk-1",
+  "prerequisite": "hsk1-weather-and-seasons",
+  "audioKey": "dialogue:hsk1-rainy-day",
+  "targetSeconds": 45,
+  "lines": [
+    [
+      "Lin",
+      "今天天气怎么样？外面冷吗？",
+      "Jīntiān tiānqì zěnmeyàng? Wàimian lěng ma?",
+      "What is the weather like today? Is it cold outside?"
+    ],
+    [
+      "Chen",
+      "上午不太冷，但是下午会下雨。",
+      "Shàngwǔ bú tài lěng, dànshì xiàwǔ huì xiàyǔ.",
+      "It is not very cold this morning, but it will rain in the afternoon."
+    ],
+    [
+      "Lin",
+      "我们下午去商店买衣服，好吗？",
+      "Wǒmen xiàwǔ qù shāngdiàn mǎi yīfu, hǎo ma?",
+      "Shall we go to the shop to buy clothes this afternoon?"
+    ],
+    [
+      "Chen",
+      "下午下雨，去商店不太好。我们上午去吧。",
+      "Xiàwǔ xiàyǔ, qù shāngdiàn bú tài hǎo. Wǒmen shàngwǔ qù ba.",
+      "It will rain this afternoon, so that is not a good time for shopping. Let’s go this morning."
+    ],
+    [
+      "Lin",
+      "好，现在九点。我们十点出门，可以吗？",
+      "Hǎo, xiànzài jiǔ diǎn. Wǒmen shí diǎn chū mén, kěyǐ ma?",
+      "Okay. It is nine now. Can we leave at ten?"
+    ],
+    [
+      "Chen",
+      "可以。外面有风，多穿一点儿衣服。",
+      "Kěyǐ. Wàimian yǒu fēng, duō chuān yìdiǎnr yīfu.",
+      "Yes. It is windy outside, so put on a little more clothing."
+    ],
+    [
+      "Lin",
+      "好。我下午在家看书，你呢？",
+      "Hǎo. Wǒ xiàwǔ zài jiā kàn shū, nǐ ne?",
+      "Okay. I will read at home in the afternoon. What about you?"
+    ],
+    [
+      "Chen",
+      "我下午也在家。我想看电视，晚上早一点儿睡觉。",
+      "Wǒ xiàwǔ yě zài jiā. Wǒ xiǎng kàn diànshì, wǎnshang zǎo yìdiǎnr shuìjiào.",
+      "I will be home too. I want to watch television and go to bed a little earlier tonight."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Why do they change the shopping plan?",
+      "options": [
+        "The shop is too expensive.",
+        "It will rain in the afternoon.",
+        "Lin is working in the morning."
+      ],
+      "answer": 1,
+      "cue": "Listen to Chen’s reason just before 上午去 (go in the morning).",
+      "line": 3
+    },
+    {
+      "prompt": "When will they leave home?",
+      "options": [
+        "At nine",
+        "In the evening",
+        "At ten"
+      ],
+      "answer": 2,
+      "cue": "Lin says the current time first, then suggests a departure time.",
+      "line": 4
+    },
+    {
+      "prompt": "What will Chen do at home in the afternoon?",
+      "options": [
+        "Watch television",
+        "Read a book",
+        "Cook dinner"
+      ],
+      "answer": 0,
+      "cue": "Listen to Chen’s final answer. Lin plans to read.",
+      "line": 7
+    }
+  ],
+  "starts": [
+    0,
+    2.86,
+    6.5,
+    9.6,
+    14.6,
+    18.85,
+    22.52,
+    26.24
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-rainy-day-line-01",
+    "dialogue:hsk1-rainy-day-line-02",
+    "dialogue:hsk1-rainy-day-line-03",
+    "dialogue:hsk1-rainy-day-line-04",
+    "dialogue:hsk1-rainy-day-line-05",
+    "dialogue:hsk1-rainy-day-line-06",
+    "dialogue:hsk1-rainy-day-line-07",
+    "dialogue:hsk1-rainy-day-line-08"
+  ]
+}

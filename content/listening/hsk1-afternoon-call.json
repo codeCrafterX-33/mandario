@@ -1,0 +1,112 @@
+{
+  "title": "A call before lunch",
+  "trackId": "hsk-1",
+  "prerequisite": "hsk1-daily-routine",
+  "audioKey": "dialogue:hsk1-afternoon-call",
+  "targetSeconds": 42,
+  "lines": [
+    [
+      "Lin",
+      "你好，你现在在做什么？",
+      "Nǐ hǎo, nǐ xiànzài zài zuò shénme?",
+      "Hello, what are you doing now?"
+    ],
+    [
+      "Chen",
+      "我在家看书呢。你呢？",
+      "Wǒ zài jiā kàn shū ne. Nǐ ne?",
+      "I am at home reading. What about you?"
+    ],
+    [
+      "Lin",
+      "我正在做菜。你中午来我家吃饭吗？",
+      "Wǒ zhèngzài zuò cài. Nǐ zhōngwǔ lái wǒ jiā chī fàn ma?",
+      "I am cooking. Would you like to come to my home for lunch?"
+    ],
+    [
+      "Chen",
+      "我中午去学校。我的书在同学那儿。",
+      "Wǒ zhōngwǔ qù xuéxiào. Wǒ de shū zài tóngxué nàr.",
+      "I am going to school at noon. My book is with my classmate."
+    ],
+    [
+      "Lin",
+      "那下午呢？你下午忙吗？",
+      "Nà xiàwǔ ne? Nǐ xiàwǔ máng ma?",
+      "What about the afternoon? Are you busy then?"
+    ],
+    [
+      "Chen",
+      "下午我不忙。我两点去你家，好吗？",
+      "Xiàwǔ wǒ bù máng. Wǒ liǎng diǎn qù nǐ jiā, hǎo ma?",
+      "I am not busy in the afternoon. Shall I come to your home at two?"
+    ],
+    [
+      "Lin",
+      "好。我们喝茶，也可以看电影。",
+      "Hǎo. Wǒmen hē chá, yě kěyǐ kàn diànyǐng.",
+      "Okay. We can have tea and watch a film."
+    ],
+    [
+      "Chen",
+      "好。我现在给同学打电话。下午见！",
+      "Hǎo. Wǒ xiànzài gěi tóngxué dǎ diànhuà. Xiàwǔ jiàn!",
+      "Okay. I will call my classmate now. See you this afternoon!"
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What is Lin doing when the call begins?",
+      "options": [
+        "Cooking",
+        "Reading",
+        "Watching a film"
+      ],
+      "answer": 0,
+      "cue": "Chen is reading. Listen for what Lin says after 我正在 (I am doing).",
+      "line": 2
+    },
+    {
+      "prompt": "When will Chen visit Lin?",
+      "options": [
+        "At noon",
+        "At two in the afternoon",
+        "At ten in the morning"
+      ],
+      "answer": 1,
+      "cue": "The first invitation is for lunch, but listen to Chen’s later suggestion.",
+      "line": 5
+    },
+    {
+      "prompt": "Why is Chen going to school at noon?",
+      "options": [
+        "To buy fruit",
+        "To see a doctor",
+        "To get a book from a classmate"
+      ],
+      "answer": 2,
+      "cue": "Listen to where Chen’s book is.",
+      "line": 3
+    }
+  ],
+  "starts": [
+    0,
+    2.04,
+    4.53,
+    8.24,
+    12.59,
+    15.17,
+    19,
+    22.79
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-afternoon-call-line-01",
+    "dialogue:hsk1-afternoon-call-line-02",
+    "dialogue:hsk1-afternoon-call-line-03",
+    "dialogue:hsk1-afternoon-call-line-04",
+    "dialogue:hsk1-afternoon-call-line-05",
+    "dialogue:hsk1-afternoon-call-line-06",
+    "dialogue:hsk1-afternoon-call-line-07",
+    "dialogue:hsk1-afternoon-call-line-08"
+  ]
+}

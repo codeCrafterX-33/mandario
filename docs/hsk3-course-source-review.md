@@ -38,3 +38,7 @@ Authenticated browser flows were not re-exercised for this milestone. Content/me
 ## Subsequent Unit 2 release — 2026-12-06
 
 Lessons 5–8 are now ready. They add 116 illustrated word cards, 22 grammar explanations and 357 recordings, bringing HSK 3 to eight ready lessons, 213 lesson-word records and 673 audio records. The taught word cards cover 195/300 normalized level-specific headwords; the full level is not yet complete. See [the Unit 2 release evidence](hsk3-unit2-release.md) for current counts, publication and validation. The foundation evidence above records the earlier four-lesson release.
+
+## Unit 3 preparation — 2026-12-06
+
+All twelve authored lessons now teach the stored 300 normalized headwords. [Unit 3 evidence](hsk3-unit3-release.md) records actual full-level coverage, three unit checkpoints and outstanding publication gates. The earlier sections retain their historical release evidence; final Unit 3 publication is not yet complete.

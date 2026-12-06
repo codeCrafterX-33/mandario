@@ -1,0 +1,120 @@
+{
+  "title": "At the fruit shop",
+  "trackId": "hsk-1",
+  "prerequisite": "hsk1-shopping-and-fruit",
+  "audioKey": "dialogue:hsk1-fruit-order",
+  "targetSeconds": 38,
+  "lines": [
+    [
+      "Lin",
+      "您好！我想买一点儿水果。",
+      "Nín hǎo! Wǒ xiǎng mǎi yìdiǎnr shuǐguǒ.",
+      "Hello! I would like to buy some fruit."
+    ],
+    [
+      "Chen",
+      "您好！这些苹果很漂亮。您想买几个？",
+      "Nín hǎo! Zhèxiē píngguǒ hěn piàoliang. Nín xiǎng mǎi jǐ ge?",
+      "Hello! These apples look lovely. How many would you like?"
+    ],
+    [
+      "Lin",
+      "这几个大苹果多少钱？",
+      "Zhè jǐ ge dà píngguǒ duōshao qián?",
+      "How much are these large apples?"
+    ],
+    [
+      "Chen",
+      "大苹果一个五块钱。",
+      "Dà píngguǒ yí ge wǔ kuài qián.",
+      "The large apples are five yuan each."
+    ],
+    [
+      "Lin",
+      "太贵了。那些小苹果呢？",
+      "Tài guì le. Nàxiē xiǎo píngguǒ ne?",
+      "That is too expensive. What about those small apples?"
+    ],
+    [
+      "Chen",
+      "小苹果一个三块钱，也很好。",
+      "Xiǎo píngguǒ yí ge sān kuài qián, yě hěn hǎo.",
+      "The small apples are three yuan each and they are good too."
+    ],
+    [
+      "Lin",
+      "我买四个小苹果。",
+      "Wǒ mǎi sì ge xiǎo píngguǒ.",
+      "I will buy four small apples."
+    ],
+    [
+      "Chen",
+      "好的，四个小苹果，十二块。",
+      "Hǎo de, sì ge xiǎo píngguǒ, shí’èr kuài.",
+      "Of course. Four small apples, twelve yuan."
+    ],
+    [
+      "Lin",
+      "好，谢谢。明天我妈妈也来买水果。",
+      "Hǎo, xièxie. Míngtiān wǒ māma yě lái mǎi shuǐguǒ.",
+      "Okay, thank you. My mum is coming to buy fruit tomorrow too."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Which apples does Lin buy?",
+      "options": [
+        "Four small apples",
+        "Three large apples",
+        "Four large apples"
+      ],
+      "answer": 0,
+      "cue": "Lin asks about large apples first. Listen for the final choice after 我买 (I will buy).",
+      "line": 6
+    },
+    {
+      "prompt": "How much is the final order?",
+      "options": [
+        "Five yuan",
+        "Three yuan",
+        "Twelve yuan"
+      ],
+      "answer": 2,
+      "cue": "Listen to the seller’s total after 四个小苹果 (four small apples).",
+      "line": 7
+    },
+    {
+      "prompt": "Why does Lin change to the small apples?",
+      "options": [
+        "They are for tomorrow.",
+        "The large apples cost too much.",
+        "The large apples are too small."
+      ],
+      "answer": 1,
+      "cue": "Listen to Lin’s reaction 太贵了 (too expensive).",
+      "line": 4
+    }
+  ],
+  "starts": [
+    0,
+    2.77,
+    7.82,
+    10.28,
+    13.14,
+    16.54,
+    20.01,
+    22.79,
+    26.34
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-fruit-order-line-01",
+    "dialogue:hsk1-fruit-order-line-02",
+    "dialogue:hsk1-fruit-order-line-03",
+    "dialogue:hsk1-fruit-order-line-04",
+    "dialogue:hsk1-fruit-order-line-05",
+    "dialogue:hsk1-fruit-order-line-06",
+    "dialogue:hsk1-fruit-order-line-07",
+    "dialogue:hsk1-fruit-order-line-08",
+    "dialogue:hsk1-fruit-order-line-09"
+  ]
+}

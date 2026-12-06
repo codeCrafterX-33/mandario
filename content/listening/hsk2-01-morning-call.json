@@ -1,0 +1,112 @@
+{
+  "title": "A morning call",
+  "prerequisite": "hsk2-routines-and-rest",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-01-morning-call",
+  "targetSeconds": 35,
+  "lines": [
+    [
+      "Lin",
+      "早上好！现在才七点，你已经上班了吗？我也起床了，想给你打个电话。",
+      "Zǎoshang hǎo! Xiànzài cái qī diǎn, nǐ yǐjīng shàngbān le ma? Wǒ yě qǐchuáng le, xiǎng gěi nǐ dǎ ge diànhuà.",
+      "Good morning! It is only seven. Have you already started work? I am up too and wanted to call you."
+    ],
+    [
+      "Chen",
+      "我已经在学校了。我每天六点起床，七点就来学校。",
+      "Wǒ yǐjīng zài xuéxiào le. Wǒ měitiān liù diǎn qǐchuáng, qī diǎn jiù lái xuéxiào.",
+      "I'm already at school. I get up at six every day and come to school as early as seven."
+    ],
+    [
+      "Lin",
+      "你每天都很早吗？晚上是不是很累？",
+      "Nǐ měitiān dōu hěn zǎo ma? Wǎnshang shì bu shì hěn lèi?",
+      "Are you early every day? Are you very tired in the evenings?"
+    ],
+    [
+      "Chen",
+      "是啊。今天上午事情很多，中午我想休息一个小时。",
+      "Shì a. Jīntiān shàngwǔ shìqing hěn duō, zhōngwǔ wǒ xiǎng xiūxi yí ge xiǎoshí.",
+      "Yes. I have lots to do this morning, and I'd like to rest for an hour at noon."
+    ],
+    [
+      "Lin",
+      "那我们中午喝茶吧。我十二点有时间。",
+      "Nà wǒmen zhōngwǔ hē chá ba. Wǒ shí’èr diǎn yǒu shíjiān.",
+      "Then let us have tea at noon. I am free at twelve."
+    ],
+    [
+      "Chen",
+      "我中午想休息一个小时。下午两点，好吗？",
+      "Wǒ zhōngwǔ xiǎng xiūxi yí ge xiǎoshí. Xiàwǔ liǎng diǎn, hǎo ma?",
+      "I would like to rest for an hour at noon. How about two in the afternoon?"
+    ],
+    [
+      "Lin",
+      "好，下午两点我去学校。你现在正在做什么？",
+      "Hǎo, xiàwǔ liǎng diǎn wǒ qù xuéxiào. Nǐ xiànzài zhèngzài zuò shénme?",
+      "Okay, I'll come to the school at two. What are you doing now?"
+    ],
+    [
+      "Chen",
+      "正在看书呢。下午见！",
+      "Zhèngzài kàn shū ne. Xiàwǔ jiàn!",
+      "I'm reading. See you this afternoon!"
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What are they arranging?",
+      "options": [
+        "A time to have tea",
+        "A new job at a school",
+        "A trip by train"
+      ],
+      "answer": 0,
+      "cue": "Listen to the invitation Lin makes after hearing about Chen's morning.",
+      "line": 4
+    },
+    {
+      "prompt": "When do they finally agree to meet?",
+      "options": [
+        "At twelve",
+        "At two in the afternoon",
+        "At seven in the morning"
+      ],
+      "answer": 1,
+      "cue": "The first suggestion is noon. Listen to the time Lin accepts afterward.",
+      "line": 6
+    },
+    {
+      "prompt": "Why does Chen suggest meeting later?",
+      "options": [
+        "He has to catch a train.",
+        "He is going shopping at noon.",
+        "He wants to rest at noon."
+      ],
+      "answer": 2,
+      "cue": "Listen to what Chen says he will be doing at twelve.",
+      "line": 5
+    }
+  ],
+  "starts": [
+    0,
+    6.18,
+    11.3,
+    15.01,
+    20.63,
+    24.08,
+    27.98,
+    32.97
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-01-morning-call-line-01",
+    "dialogue:hsk2-01-morning-call-line-02",
+    "dialogue:hsk2-01-morning-call-line-03",
+    "dialogue:hsk2-01-morning-call-line-04",
+    "dialogue:hsk2-01-morning-call-line-05",
+    "dialogue:hsk2-01-morning-call-line-06",
+    "dialogue:hsk2-01-morning-call-line-07",
+    "dialogue:hsk2-01-morning-call-line-08"
+  ]
+}

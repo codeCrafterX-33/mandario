@@ -1,0 +1,118 @@
+.laoshi-toast-viewport {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: min(23rem, calc(100vw - 2rem));
+  pointer-events: none;
+}
+
+.laoshi-toast {
+  pointer-events: auto;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0.85rem 0.7rem 0.65rem;
+  border-radius: 1rem;
+  border: 1px solid #b5cbb8;
+  background: rgba(255, 250, 240, 0.98);
+  color: #29251e;
+  box-shadow: 0 12px 28px rgba(32, 26, 18, 0.16), 0 2px 6px rgba(37, 78, 65, 0.08);
+  backdrop-filter: blur(8px);
+  animation: laoshi-toast-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.laoshi-toast--clap {
+  border-color: #254e41;
+  background: rgba(242, 248, 243, 0.98);
+}
+
+.laoshi-toast--tip {
+  border-color: #b5cbb8;
+  background: rgba(255, 250, 240, 0.98);
+}
+
+.laoshi-toast--strict {
+  border-color: #c46d60;
+  background: rgba(253, 242, 239, 0.98);
+}
+
+.laoshi-toast-body {
+  min-width: 0;
+}
+
+.laoshi-toast-title {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #254e41;
+  line-height: 1.25;
+}
+
+.laoshi-toast--strict .laoshi-toast-title {
+  color: #8d2e20;
+}
+
+.laoshi-toast-message {
+  margin: 0.12rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #29251e;
+}
+
+.laoshi-toast-dismiss {
+  align-self: start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #685f52;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.laoshi-toast-dismiss:hover {
+  background: rgba(37, 78, 65, 0.1);
+  color: #29251e;
+}
+
+.laoshi-toast-dismiss:focus-visible {
+  outline: 2px solid #254e41;
+  outline-offset: 2px;
+}
+
+@keyframes laoshi-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .laoshi-toast-viewport {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .laoshi-toast {
+    animation: none;
+  }
+}

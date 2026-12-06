@@ -1,0 +1,83 @@
+# Listening Lab implementation and rebuild handoff
+
+## Ownership and learner flow
+
+Listening Lab lives inside Mandario HSK at `/learn/hsk/listening`. HSK 1 is the default, and a `track` query selects another published level. An `episode` query selects an episode within that level. Only entries in `lib/listening-curriculum.ts` are playable; authoring files in `content/listening/drafts` are not published content.
+
+Each episode has one complete conversation plus one MP3 for each spoken turn. Learners listen, submit first answers, then review the conversation as audio only, Chinese, Chinese with pinyin, or with English. Logan Laoshi delivers guidance in speech bubbles. Episode prerequisites reference canonical bookshelf lesson slugs; episode content is attached to those lessons during course publishing.
+
+## Files and audio identity
+
+- `content/listening/<episode>.json`: Chinese, pinyin, English, speakers, questions, prerequisite, full `audioKey`, reviewed line `starts`, and `lineAudioKeys`.
+- `content/course/<track>/audio-manifest.json`: logical audio keys mapped to published HTTPS URLs.
+- `public/audio/<track>/`: local mastered full conversations and independent line MP3s. These files are gitignored.
+- `tmp/listening/<episode>.wav`: local source recordings. These are also gitignored.
+- `tmp/listening/generation-checkpoint.json`: resumable request history and completed request hashes. This tracks only requests made through this generator, not other usage of the same project.
+- `tmp/listening/<episode>-audit.json` and `-alignment.json`: local transcription and reviewed cut-point evidence for this batch.
+- `tmp/listening/rejected/`: rejected takes retained for diagnosis; never publish them.
+
+Full-track filenames contain `gem1` and a source hash. Line filenames contain the episode ID, line number and hash of the source/cut range. Existing Azure course recordings are preserved. Do not identify clips solely by filename; the episode JSON plus manifest is the authoritative index.
+
+## Free-tier generation
+
+The Google AI Studio project has no billing enabled. Never enable billing, substitute a paid key, or switch to another provider implicitly. Secrets belong only in the gitignored `.env.local`.
+
+`scripts/generate-listening-pilot.mjs` accepts episode IDs and optionally one of the two approved models, `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts`. Voices are Fola for Lin and Puck for Chen. It generates each complete conversation in one request, waits at least 22 seconds between requests, and caps local request attempts at ten per model per Pacific calendar day. Stop on provider quota errors; the project may have additional usage outside this checkpoint. The second approved model can be used for remaining ungenerated episodes. No automatic paid fallback exists.
+
+Do not split a script into one generation request per line. Generate a full dialogue, then cut its line replays locally. Do not guess turn boundaries from uniform durations or treat pauses as sufficient transcript alignment. This batch used local Whisper transcription with word times, compared against the expected Chinese; it caught an omitted turn in the first fruit-shop take, which was rejected and regenerated.
+
+## Mastering and cutting
+
+Keep the original WAV. Master a full MP3 using ffmpeg loudness normalization (`I=-18:TP=-1.5:LRA=7`), 48 kHz mono and 192 kbps. Use a temporary output and rename only after success. Add the full file to the correct track manifest. Populate the episode's `starts` with reviewed boundaries in seconds, first zero and one boundary per turn.
+
+Run `node scripts/split-listening-audio.mjs <episode-id> ...` after the ready JSON and full recording exist. It resolves the track, validates ranges, creates hashed line files and updates the manifest and `lineAudioKeys`.
+
+Critical regression: trim audio, reset timestamps with `asetpts=PTS-STARTPTS`, then apply fades. Fading on the full-recording timeline previously muted later lines. `tests/listening-line-audio.test.ts` includes an actual ffmpeg synthetic-audio check against that failure. Verify every exported file decodes, contains nonzero audio, and has the intended line before uploading.
+
+## Publishing
+
+Use the separate listening Cloudinary variables: `LISTENING_CLOUDINARY_CLOUD_NAME`, `LISTENING_CLOUDINARY_API_KEY`, and `LISTENING_CLOUDINARY_API_SECRET`. Audio uses Cloudinary's `video` resource type and asset folders `mandario/listening/<track>`. Do not overwrite the main account variables.
+
+1. Publish only listening entries with `npm run course:publish-audio -- --listening --track=hsk-1` (or the corresponding track).
+2. Verify all ready episode and line keys resolve to Cloudinary HTTPS URLs.
+3. Sync lessons/audio with `npm run course:publish-db -- --track=hsk-1` (or the corresponding track). Scoped `--audio-only --text=<logical-text>` and `--lesson=<slug>` options are also available.
+4. Check the signed-in browser: full recording, a late line replay, transcript keyboard selection, completion and reload. A generated file alone is not a finished milestone.
+
+## Per-user storage
+
+Prisma model `ListeningAttempt`, migration `202612060002_listening_attempts`, stores episode/content version, immutable first answers, next question, server-calculated score and completion. `/api/learn/listening` requires login and scopes all writes to the authenticated user. The server serializes retries for an attempt using a PostgreSQL advisory transaction lock. The client queues saves, reports failures and supports retry. Reload resumes the latest matching content version. Profile progress includes completed listening episodes alongside lessons, vocabulary, quizzes and exams.
+
+The UI also supports the existing unconfigured-database fallback. It must not claim account sync when persistence is unavailable.
+
+## Final backup requirement
+
+Do not create the ZIP until the user considers the full listening curriculum finished. Include source WAVs, mastered full MP3s, line MP3s, episode JSON, manifests, a readable level/lesson/title index, and this Markdown handoff. Preserve directory structure. Exclude `.env.local`, API keys, database credentials, learner attempts and other private user data. The user will store that backup in their own cloud storage.
+
+All work here is local unless explicitly deployed. Cloudinary and Postgres publishing does not deploy the application code.
+
+## Phase 1 practice upgrade (2026-12-06)
+
+Listening Check, Guided Review and Speaking Studio are separate activities. All first answers are collected before clues appear. Playback gating counts unique observed ranges (80% minimum); seeking and repeated segments do not fill gaps. Skip is explicit. Browser observations describe playback, not verified attention.
+
+Migration `202612060003_listening_measurement` adds nullable versioned measurements. Historical rows remain unclassified. First answers stay immutable; assisted corrections and speaking participation merge independently and idempotently. Completed checks reopen review and can enter Speaking Studio immediately. Independent scores require normal-speed coverage, no prior attempt, no skip and no early assistance. Local recordings are ephemeral browser blobs, never uploaded or graded. English turn text is the role-play intent fallback.
+
+Offline preflight: `node scripts/validate-listening-draft.mjs content/listening/<episode>.json`. Structural errors fail; length, lexical title overlap and cumulative-vocabulary warnings require author review. Grammar markers and available lesson grammar are evidence aids, not automatic semantic validation. `--strict` also fails actionable warnings. Existing short episodes are preserved for Phase 2 authoring.
+
+Take generation now requires `--revision=<unique-name>`. Preview with `node scripts/generate-listening-pilot.mjs <episode-id> --revision=<name> --dry-run`; this needs no API key, writes no checkpoint, and makes no requests. Real takes go to `tmp/listening/takes/<episode>/<revision>.wav` with a request/hash sidecar. Same revision with changed text is rejected; older WAVs are untouched. The exclusive checkpoint lock prevents concurrent quota writers. If a process crashes, inspect its PID/state before manually removing a stale `.lock`. No generation was performed for this phase.
+
+Phase 2: fill lesson coverage gaps, author longer level-appropriate dialogues and custom intent/transfer cues, review vocabulary/grammar semantically, then approve generation separately. Audio-only completion counts do not imply speaking proficiency.
+
+### Phase 1 verification
+
+- Typecheck and Prisma schema validation passed. Full suite: 189/190 passed; the pre-existing HSK 3 contextual-illustration test still fails on an invalid local image URL. All 22 focused Listening Lab tests passed.
+- Additive migration tested in an isolated PostgreSQL schema with a historical attempt fixture, then applied with migration-history checks. Corrected lesson content and versioned attempt metadata read back successfully from the configured database.
+- Chrome: verified disabled initial listening gate, explicit skip, all first answers before feedback, assisted classification, account-save confirmation, completed-check reload, direct Speaking Studio access, English intent fallback, Chinese peek, custom transcript selection, and late-line playback.
+- Real microphone capture, permission-denial behavior, and mobile/Safari recording still require device verification. The implementation stops tracks/timers and revokes local blob URLs on cleanup; there is no recording upload endpoint.
+- Only confirmed question leaks changed: clothes-shop Q1 and introductions Q1. The afternoon-plan and school-call lexical warnings were reviewed and retained because their titles do not reveal the required detail. Episode IDs/audio keys and other question sets are preserved. Longer scripts and missing-lesson coverage remain Phase 2.
+
+
+## First standalone everyday batch
+
+After Phase 1, the user authorized three new everyday conversations. They are ready HSK 1 episodes 11–13, preserving the original ten positions: Meeting someone new (30.75s), Before a meal (49.66s), and Before going home (51.82s). They each contain four questions and custom role-play intent prompts. All three sources are preserved as `tmp/listening/takes/<episode>/everyday-v1.wav`, with request sidecars and automated audit/alignment/cut evidence. The batch consumed three free-tier requests.
+
+The 3 full recordings and 36 line recordings are in the dedicated listening Cloudinary account; all URLs were checked and the 39 scoped audio rows were verified in Postgres. Standalone episode text remains in the ready JSON/registry, which the Listening Lab and scoring API both use. There is no course lesson to attach these scenes to; `vocabularyThrough` supplies an internal level ceiling while `prerequisite` remains optional. See `docs/listening-everyday-expansion.md` for authoring and release evidence. This did not deploy the application or create the final backup ZIP.

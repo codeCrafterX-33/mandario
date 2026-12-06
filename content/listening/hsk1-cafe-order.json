@@ -1,0 +1,90 @@
+{
+  "title": "One more drink",
+  "prerequisite": "hsk1-cafe-and-numbers",
+  "audioKey": "dialogue:hsk1-cafe-order",
+  "lines": [
+    [
+      "Lin",
+      "您好！您想喝什么？",
+      "Nín hǎo! Nín xiǎng hē shénme?",
+      "Hello! What would you like to drink?"
+    ],
+    [
+      "Chen",
+      "我想喝茶。请给我一杯茶。",
+      "Wǒ xiǎng hē chá. Qǐng gěi wǒ yì bēi chá.",
+      "I'd like tea. One cup of tea, please."
+    ],
+    [
+      "Lin",
+      "好的。一杯茶，十块钱。",
+      "Hǎo de. Yì bēi chá, shí kuài qián.",
+      "Of course. One cup of tea is ten yuan."
+    ],
+    [
+      "Chen",
+      "我朋友也想喝水。请给我两杯水。",
+      "Wǒ péngyou yě xiǎng hē shuǐ. Qǐng gěi wǒ liǎng bēi shuǐ.",
+      "My friend would like water too. Two cups of water, please."
+    ],
+    [
+      "Lin",
+      "好的。一杯茶，两杯水，十四块。",
+      "Hǎo de. Yì bēi chá, liǎng bēi shuǐ, shísì kuài.",
+      "Of course. One tea and two waters. That's fourteen yuan."
+    ],
+    [
+      "Chen",
+      "好，谢谢！",
+      "Hǎo, xièxie!",
+      "Okay, thank you!"
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What does the customer finally order?",
+      "options": [
+        "Two teas and one water",
+        "One tea and two waters",
+        "One tea and one water"
+      ],
+      "answer": 1,
+      "cue": "Listen for the number of cups before each drink in the final order.",
+      "line": 4
+    },
+    {
+      "prompt": "How much does the whole order cost?",
+      "options": [
+        "Ten yuan",
+        "Forty yuan",
+        "Fourteen yuan"
+      ],
+      "answer": 2,
+      "cue": "The first price is for tea alone. Listen for the price after both drinks are named.",
+      "line": 4
+    }
+  ],
+  "starts": [
+    0,
+    2.15,
+    5.79,
+    9.15,
+    13.38,
+    17.43
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-cafe-order-line-01",
+    "dialogue:hsk1-cafe-order-line-02",
+    "dialogue:hsk1-cafe-order-line-03",
+    "dialogue:hsk1-cafe-order-line-04",
+    "dialogue:hsk1-cafe-order-line-05",
+    "dialogue:hsk1-cafe-order-line-06"
+  ],
+  "preListen": [
+    {
+      "chinese": "请给我…",
+      "pinyin": "Qǐng gěi wǒ…",
+      "english": "Please give me… Use this to ask for something politely."
+    }
+  ]
+}

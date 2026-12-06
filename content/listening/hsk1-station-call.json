@@ -1,0 +1,132 @@
+{
+  "title": "A friend is arriving",
+  "trackId": "hsk-1",
+  "prerequisite": "hsk1-completed-days",
+  "audioKey": "dialogue:hsk1-station-call",
+  "targetSeconds": 48,
+  "lines": [
+    [
+      "Lin",
+      "喂，你到火车站了吗？",
+      "Wéi, nǐ dào huǒchēzhàn le ma?",
+      "Hello, have you arrived at the train station?"
+    ],
+    [
+      "Chen",
+      "到了。我下车了，现在在火车站前面。",
+      "Dào le. Wǒ xià chē le, xiànzài zài huǒchēzhàn qiánmian.",
+      "Yes. I have got off and I am in front of the station."
+    ],
+    [
+      "Lin",
+      "我在家等你。你坐出租车来吗？",
+      "Wǒ zài jiā děng nǐ. Nǐ zuò chūzūchē lái ma?",
+      "I am waiting at home. Are you coming by taxi?"
+    ],
+    [
+      "Chen",
+      "我想走路。你家离火车站远吗？",
+      "Wǒ xiǎng zǒu lù. Nǐ jiā lí huǒchēzhàn yuǎn ma?",
+      "I would like to walk. Is your home far from the station?"
+    ],
+    [
+      "Lin",
+      "走路要一个小时。坐出租车十五分钟就到。",
+      "Zǒu lù yào yí ge xiǎoshí. Zuò chūzūchē shíwǔ fēnzhōng jiù dào.",
+      "It takes an hour on foot. A taxi only takes fifteen minutes."
+    ],
+    [
+      "Chen",
+      "那我坐出租车。你家在哪儿？",
+      "Nà wǒ zuò chūzūchē. Nǐ jiā zài nǎr?",
+      "Then I will take a taxi. Where is your home?"
+    ],
+    [
+      "Lin",
+      "在学校旁边。你看见学校，就给我打电话。",
+      "Zài xuéxiào pángbiān. Nǐ kànjian xuéxiào, jiù gěi wǒ dǎ diànhuà.",
+      "Beside the school. Call me when you see the school."
+    ],
+    [
+      "Chen",
+      "好的。我已经买了水果，我们一起吃。",
+      "Hǎo de. Wǒ yǐjīng mǎi le shuǐguǒ, wǒmen yìqǐ chī.",
+      "Okay. I have already bought some fruit. We can eat it together."
+    ],
+    [
+      "Lin",
+      "太好了。我已经做完饭了，等你来！",
+      "Tài hǎo le. Wǒ yǐjīng zuò wán fàn le, děng nǐ lái!",
+      "Wonderful. I have finished making the meal. I am waiting for you!"
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "How will Chen travel to Lin’s home?",
+      "options": [
+        "By train",
+        "On foot",
+        "By taxi"
+      ],
+      "answer": 2,
+      "cue": "Chen first wants to walk. Listen for the later decision after 那 (then).",
+      "line": 5
+    },
+    {
+      "prompt": "How long does the taxi journey take?",
+      "options": [
+        "Fifteen minutes",
+        "One hour",
+        "Fifty minutes"
+      ],
+      "answer": 0,
+      "cue": "Lin gives the walking time first and then the taxi time.",
+      "line": 4
+    },
+    {
+      "prompt": "What has Chen already done?",
+      "options": [
+        "Cooked a meal",
+        "Bought fruit",
+        "Called the school"
+      ],
+      "answer": 1,
+      "cue": "Listen to Chen’s sentence with 已经 (already).",
+      "line": 7
+    }
+  ],
+  "starts": [
+    0,
+    2.15,
+    6.05,
+    9.61,
+    13.39,
+    17.89,
+    21.07,
+    25.11,
+    28.93
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-station-call-line-01",
+    "dialogue:hsk1-station-call-line-02",
+    "dialogue:hsk1-station-call-line-03",
+    "dialogue:hsk1-station-call-line-04",
+    "dialogue:hsk1-station-call-line-05",
+    "dialogue:hsk1-station-call-line-06",
+    "dialogue:hsk1-station-call-line-07",
+    "dialogue:hsk1-station-call-line-08",
+    "dialogue:hsk1-station-call-line-09"
+  ],
+  "preListen": [
+    {
+      "chinese": "离…远吗？",
+      "pinyin": "Lí… yuǎn ma?",
+      "english": "Is it far from…? Listen for the place after 离."
+    },
+    {
+      "chinese": "走路要一个小时。",
+      "pinyin": "Zǒu lù yào yí ge xiǎoshí.",
+      "english": "Walking takes an hour. Here 要 means “takes” when talking about time."
+    }
+  ]
+}

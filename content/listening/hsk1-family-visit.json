@@ -1,0 +1,112 @@
+{
+  "title": "A friend at home",
+  "trackId": "hsk-1",
+  "prerequisite": "hsk1-family-and-age",
+  "audioKey": "dialogue:hsk1-family-visit",
+  "targetSeconds": 30,
+  "lines": [
+    [
+      "Lin",
+      "你家有几口人？",
+      "Nǐ jiā yǒu jǐ kǒu rén?",
+      "How many people are in your family?"
+    ],
+    [
+      "Chen",
+      "我家有四口人，爸爸、妈妈、我和我女儿。",
+      "Wǒ jiā yǒu sì kǒu rén, bàba, māma, wǒ hé wǒ nǚ’ér.",
+      "There are four people in my family: my dad, my mum, me and my daughter."
+    ],
+    [
+      "Lin",
+      "你女儿几岁？她是学生吗？",
+      "Nǐ nǚ’ér jǐ suì? Tā shì xuésheng ma?",
+      "How old is your daughter? Is she a student?"
+    ],
+    [
+      "Chen",
+      "她五岁，不是学生。她很爱猫。",
+      "Tā wǔ suì, bú shì xuésheng. Tā hěn ài māo.",
+      "She is five and is not a student. She loves cats."
+    ],
+    [
+      "Lin",
+      "你家有猫吗？我也爱猫。",
+      "Nǐ jiā yǒu māo ma? Wǒ yě ài māo.",
+      "Do you have a cat? I love cats too."
+    ],
+    [
+      "Chen",
+      "没有。我们家有小狗。",
+      "Méiyǒu. Wǒmen jiā yǒu xiǎo gǒu.",
+      "No. We have a small dog."
+    ],
+    [
+      "Lin",
+      "你妈妈是老师吗？",
+      "Nǐ māma shì lǎoshī ma?",
+      "Is your mum a teacher?"
+    ],
+    [
+      "Chen",
+      "不是，我妈妈是医生，我爸爸是老师。",
+      "Bú shì, wǒ māma shì yīshēng, wǒ bàba shì lǎoshī.",
+      "No, my mum is a doctor and my dad is a teacher."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "How old is Chen’s daughter?",
+      "options": [
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answer": 1,
+      "cue": "Listen to Chen’s answer to 几岁 (how old).",
+      "line": 3
+    },
+    {
+      "prompt": "Which animal does the family have?",
+      "options": [
+        "A cat",
+        "A dog",
+        "A cat and a dog"
+      ],
+      "answer": 1,
+      "cue": "Chen first says 没有 (no), then names the animal they have.",
+      "line": 5
+    },
+    {
+      "prompt": "What does Chen’s mother do?",
+      "options": [
+        "She is a doctor.",
+        "She is a teacher.",
+        "She is a student."
+      ],
+      "answer": 0,
+      "cue": "Listen to the job after 我妈妈 (my mum).",
+      "line": 7
+    }
+  ],
+  "starts": [
+    0,
+    1.84,
+    6.75,
+    10.3,
+    13.79,
+    17.03,
+    19.33,
+    21.6
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk1-family-visit-line-01",
+    "dialogue:hsk1-family-visit-line-02",
+    "dialogue:hsk1-family-visit-line-03",
+    "dialogue:hsk1-family-visit-line-04",
+    "dialogue:hsk1-family-visit-line-05",
+    "dialogue:hsk1-family-visit-line-06",
+    "dialogue:hsk1-family-visit-line-07",
+    "dialogue:hsk1-family-visit-line-08"
+  ]
+}

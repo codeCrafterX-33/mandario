@@ -1,0 +1,1441 @@
+{
+  "trackId": "hsk-3",
+  "slug": "hsk3-a-journey-in-your-own-words",
+  "number": 9,
+  "unitNumber": 3,
+  "title": "A journey in your own words",
+  "chinese": "把行李放好",
+  "pinyin": "bǎ xíng li fàng hǎo",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Pack thoughtfully, follow a route, and tell someone where things need to go.",
+  "goals": [
+    "Use 把 to explain what happens to a known object.",
+    "Place objects in a destination with 在 / 到 / 给.",
+    "Describe results and directions while arranging a journey."
+  ],
+  "words": [
+    {
+      "hanzi": "护照",
+      "pinyin": "hù zhào",
+      "meaning": "passport",
+      "hint": "Use 本 to count a passport.",
+      "pos": "",
+      "example": {
+        "zh": "我把护照放在包里了。",
+        "pinyin": "wǒ bǎ hù zhào fàng zài bāo lǐ le。",
+        "en": "I put my passport in my bag."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "起飞",
+      "pinyin": "qǐ fēi",
+      "meaning": "take off",
+      "hint": "Use for a plane leaving the ground.",
+      "pos": "",
+      "example": {
+        "zh": "飞机九点起飞。",
+        "pinyin": "fēi jī jiǔ diǎn qǐ fēi。",
+        "en": "The plane takes off at nine."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "司机",
+      "pinyin": "sī jī",
+      "meaning": "driver",
+      "hint": "A person who drives a vehicle.",
+      "pos": "",
+      "example": {
+        "zh": "司机已经在门口等我们了。",
+        "pinyin": "sī jī yǐ jīng zài mén kǒu děng wǒ men le。",
+        "en": "The driver is already waiting for us at the entrance."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "meaning": "measure word for vehicles",
+      "hint": "Use for cars and bicycles.",
+      "pos": "",
+      "example": {
+        "zh": "门口停着两辆车。",
+        "pinyin": "mén kǒu tíng zhe liǎng liàng chē。",
+        "en": "Two vehicles are parked at the entrance."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "船",
+      "pinyin": "chuán",
+      "meaning": "boat; ship",
+      "hint": "Use 条 or 艘 to count a boat.",
+      "pos": "",
+      "example": {
+        "zh": "我们坐船过河。",
+        "pinyin": "wǒ men zuò chuán guò hé。",
+        "en": "We cross the river by boat."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "meaning": "ride",
+      "hint": "Use for riding a bicycle or a horse.",
+      "pos": "",
+      "example": {
+        "zh": "我会骑自行车。",
+        "pinyin": "wǒ huì qí zì xíng chē。",
+        "en": "I can ride a bicycle."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "自行车",
+      "pinyin": "zì xíng chē",
+      "meaning": "bicycle",
+      "hint": "Use 辆 to count a bicycle.",
+      "pos": "",
+      "example": {
+        "zh": "他骑自行车去公园。",
+        "pinyin": "tā qí zì xíng chē qù gōng yuán。",
+        "en": "He rides a bicycle to the park."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "东",
+      "pinyin": "dōng",
+      "meaning": "east",
+      "hint": "An eastward direction or side.",
+      "pos": "",
+      "example": {
+        "zh": "公园在学校东边。",
+        "pinyin": "gōng yuán zài xué xiào dōng biān。",
+        "en": "The park is east of the school."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "西",
+      "pinyin": "xī",
+      "meaning": "west",
+      "hint": "Contrast with 东.",
+      "pos": "",
+      "example": {
+        "zh": "我们往西走。",
+        "pinyin": "wǒ men wǎng xī zǒu。",
+        "en": "We walk west."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "国家",
+      "pinyin": "guó jiā",
+      "meaning": "country; nation",
+      "hint": "Use 个 to count countries.",
+      "pos": "",
+      "example": {
+        "zh": "你想去哪个国家？",
+        "pinyin": "nǐ xiǎng qù nǎ gè guó jiā？",
+        "en": "Which country would you like to visit?"
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "世界",
+      "pinyin": "shì jiè",
+      "meaning": "world",
+      "hint": "Use to talk about the wider world.",
+      "pos": "",
+      "example": {
+        "zh": "我想了解世界。",
+        "pinyin": "wǒ xiǎng liǎo jiě shì jiè。",
+        "en": "I want to learn about the world."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "留学",
+      "pinyin": "liú xué",
+      "meaning": "study abroad",
+      "hint": "Name the country before 留学.",
+      "pos": "",
+      "example": {
+        "zh": "她想去中国留学。",
+        "pinyin": "tā xiǎng qù zhōng guó liú xué。",
+        "en": "She wants to study in China."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "城市",
+      "pinyin": "chéng shì",
+      "meaning": "city",
+      "hint": "Use 座 or 个 for a city.",
+      "pos": "",
+      "example": {
+        "zh": "这个城市的公园很多。",
+        "pinyin": "zhè ge chéng shì de gōng yuán hěn duō。",
+        "en": "This city has many parks."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "地方",
+      "pinyin": "dì fang",
+      "meaning": "place",
+      "hint": "方 is light when 地方 means a place.",
+      "pos": "",
+      "example": {
+        "zh": "这是一个安静的地方。",
+        "pinyin": "zhè shì yí gè ān jìng de dì fang。",
+        "en": "This is a quiet place."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "meaning": "far",
+      "hint": "Use 离 to name the reference point.",
+      "pos": "",
+      "example": {
+        "zh": "这里离车站不远。",
+        "pinyin": "zhè lǐ lí chē zhàn bù yuǎn。",
+        "en": "It is not far from here to the station."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "环境",
+      "pinyin": "huán jìng",
+      "meaning": "environment; surroundings",
+      "hint": "Can describe the conditions of a place.",
+      "pos": "",
+      "example": {
+        "zh": "这里的环境很好。",
+        "pinyin": "zhè lǐ de huán jìng hěn hǎo。",
+        "en": "The surroundings here are pleasant."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "熊猫",
+      "pinyin": "xióng māo",
+      "meaning": "panda",
+      "hint": "Look for the distinctive black-and-white markings.",
+      "pos": "",
+      "example": {
+        "zh": "我很喜欢熊猫。",
+        "pinyin": "wǒ hěn xǐ huan xióng māo。",
+        "en": "I really like pandas."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/panda.webp",
+        "alt": "A black-and-white panda sitting beside bamboo in a quiet natural setting."
+      }
+    },
+    {
+      "hanzi": "动物",
+      "pinyin": "dòng wù",
+      "meaning": "animal",
+      "hint": "Use to name the general group.",
+      "pos": "",
+      "example": {
+        "zh": "熊猫是我喜欢的动物。",
+        "pinyin": "xióng māo shì wǒ xǐ huan de dòng wù。",
+        "en": "Pandas are animals I like."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/panda.webp",
+        "alt": "A black-and-white panda sitting beside bamboo in a quiet natural setting."
+      }
+    },
+    {
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "meaning": "horse",
+      "hint": "Use 匹 to count a horse.",
+      "pos": "",
+      "example": {
+        "zh": "那匹马在树旁边。",
+        "pinyin": "nà pǐ mǎ zài shù páng biān。",
+        "en": "That horse is beside the tree."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/horse.webp",
+        "alt": "A chestnut horse beside a tree in a grassy field."
+      }
+    },
+    {
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "meaning": "bird",
+      "hint": "Use 只 to count a bird.",
+      "pos": "",
+      "example": {
+        "zh": "树上有两只鸟。",
+        "pinyin": "shù shàng yǒu liǎng zhī niǎo。",
+        "en": "There are two birds in the tree."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "草",
+      "pinyin": "cǎo",
+      "meaning": "grass",
+      "hint": "Often used without a measure word for an area of grass.",
+      "pos": "",
+      "example": {
+        "zh": "河边的草很绿。",
+        "pinyin": "hé biān de cǎo hěn lǜ。",
+        "en": "The grass by the river is green."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "树",
+      "pinyin": "shù",
+      "meaning": "tree",
+      "hint": "Use 棵 to count a tree.",
+      "pos": "",
+      "example": {
+        "zh": "这棵树很高。",
+        "pinyin": "zhè kē shù hěn gāo。",
+        "en": "This tree is tall."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "meaning": "flower",
+      "hint": "Here 花 names a flower rather than spending money.",
+      "pos": "",
+      "example": {
+        "zh": "树旁边有很多花。",
+        "pinyin": "shù páng biān yǒu hěn duō huā。",
+        "en": "There are many flowers beside the tree."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "河",
+      "pinyin": "hé",
+      "meaning": "river",
+      "hint": "Use 条 to count a river.",
+      "pos": "",
+      "example": {
+        "zh": "这条河不太宽。",
+        "pinyin": "zhè tiáo hé bú tài kuān。",
+        "en": "This river is not very wide."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "太阳",
+      "pinyin": "tài yáng",
+      "meaning": "sun",
+      "hint": "Use for the sun and sunlight in everyday descriptions.",
+      "pos": "",
+      "example": {
+        "zh": "太阳出来了。",
+        "pinyin": "tài yáng chū lái le。",
+        "en": "The sun has come out."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuè liang",
+      "meaning": "moon",
+      "hint": "亮 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "今天晚上的月亮很漂亮。",
+        "pinyin": "jīn tiān wǎn shàng de yuè liang hěn piào liang。",
+        "en": "The moon is beautiful tonight."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "爬山",
+      "pinyin": "pá shān",
+      "meaning": "go hiking",
+      "hint": "Review a useful action for a day outdoors.",
+      "pos": "",
+      "example": {
+        "zh": "周末我们一起去爬山。",
+        "pinyin": "zhōu mò wǒ men yì qǐ qù pá shān。",
+        "en": "We go hiking together at the weekend."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "meaning": "station; stand",
+      "hint": "Here 站 names a transport stop.",
+      "pos": "",
+      "example": {
+        "zh": "我们在地铁站见面。",
+        "pinyin": "wǒ men zài dì tiě zhàn jiàn miàn。",
+        "en": "We meet at the metro station."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "meaning": "marker placing a known object before its action",
+      "hint": "The action normally needs a result, destination or other detail.",
+      "pos": "",
+      "example": {
+        "zh": "请把行李放好。",
+        "pinyin": "qǐng bǎ xíng li fàng hǎo。",
+        "en": "Please put the luggage away properly."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "meaning": "move; carry a large object",
+      "hint": "Use when moving home or carrying something large.",
+      "pos": "",
+      "example": {
+        "zh": "请帮我把箱子搬进去。",
+        "pinyin": "qǐng bāng wǒ bǎ xiāng zi bān jìn qù。",
+        "en": "Please help me move the suitcase inside."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "向",
+      "pinyin": "xiàng",
+      "meaning": "towards",
+      "hint": "Name the direction or recipient that follows.",
+      "pos": "",
+      "example": {
+        "zh": "请向左走。",
+        "pinyin": "qǐng xiàng zuǒ zǒu。",
+        "en": "Please walk to the left."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "meaning": "with; follow",
+      "hint": "Review a person you travel with.",
+      "pos": "",
+      "example": {
+        "zh": "我跟朋友一起去车站。",
+        "pinyin": "wǒ gēn péng yǒu yì qǐ qù chē zhàn。",
+        "en": "I go to the station with a friend."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "行李",
+      "pinyin": "xíng li",
+      "meaning": "luggage",
+      "hint": "李 is light in this word.",
+      "pos": "",
+      "example": {
+        "zh": "我的行李不多。",
+        "pinyin": "wǒ de xíng li bù duō。",
+        "en": "I do not have much luggage."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "箱子",
+      "pinyin": "xiāng zi",
+      "meaning": "box; suitcase",
+      "hint": "Use a context to identify the kind of container.",
+      "pos": "",
+      "example": {
+        "zh": "我把箱子放在门口。",
+        "pinyin": "wǒ bǎ xiāng zi fàng zài mén kǒu。",
+        "en": "I put the suitcase at the entrance."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    },
+    {
+      "hanzi": "宽",
+      "pinyin": "kuān",
+      "meaning": "wide",
+      "hint": "Compare width with 窄 for narrow.",
+      "pos": "",
+      "example": {
+        "zh": "这条河比那条宽一点儿。",
+        "pinyin": "zhè tiáo hé bǐ nà tiáo kuān yì diǎn ér。",
+        "en": "This river is a little wider than that one."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "棵",
+      "pinyin": "kē",
+      "meaning": "measure word for trees",
+      "hint": "Use before 树.",
+      "pos": "",
+      "example": {
+        "zh": "河边有三棵树。",
+        "pinyin": "hé biān yǒu sān kē shù。",
+        "en": "There are three trees beside the river."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "匹",
+      "pinyin": "pǐ",
+      "meaning": "measure word for horses",
+      "hint": "Use before 马.",
+      "pos": "",
+      "example": {
+        "zh": "我看见一匹马。",
+        "pinyin": "wǒ kàn jiàn yì pǐ mǎ。",
+        "en": "I saw a horse."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/horse.webp",
+        "alt": "A chestnut horse beside a tree in a grassy field."
+      }
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōng yuán",
+      "meaning": "park",
+      "hint": "A public place for walking and relaxing.",
+      "pos": "",
+      "example": {
+        "zh": "这个公园的环境很好。",
+        "pinyin": "zhè ge gōng yuán de huán jìng hěn hǎo。",
+        "en": "The surroundings in this park are pleasant."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/nature.webp",
+        "alt": "Two friends looking at a calm river, trees and birds in a green park."
+      }
+    },
+    {
+      "hanzi": "停",
+      "pinyin": "tíng",
+      "meaning": "stop; park",
+      "hint": "Describe a vehicle stopping or standing in a place.",
+      "pos": "",
+      "example": {
+        "zh": "车已经停在门口了。",
+        "pinyin": "chē yǐ jīng tíng zài mén kǒu le。",
+        "en": "The car has already stopped at the entrance."
+      },
+      "image": {
+        "src": "/images/mandario/course/hsk-3/journey.webp",
+        "alt": "Two friends checking a map and packing a suitcase before a journey."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk3-l9-g1",
+      "title": "Arrange a known object: 把",
+      "formula": "subject + 把 + known object + action + detail",
+      "summary": "把 places a known object before the action that affects it. The rest of the sentence normally explains a result, destination or other specific handling of that object.",
+      "examples": [
+        {
+          "zh": "我把行李准备好了。",
+          "pinyin": "wǒ bǎ xíng li zhǔn bèi hǎo le。",
+          "en": "I have got the luggage ready."
+        },
+        {
+          "zh": "请把护照拿出来。",
+          "pinyin": "qǐng bǎ hù zhào ná chū lái。",
+          "en": "Please take the passport out."
+        }
+      ],
+      "watchOut": "A bare action is often incomplete here: add a useful detail after the verb."
+    },
+    {
+      "id": "hsk3-l9-g2",
+      "title": "Where you put it: 把…放在…",
+      "formula": "subject + 把 + object + 放在 + location",
+      "summary": "This pattern says where a known item is placed. It gives the action and its resulting location, rather than only saying where the item already is.",
+      "examples": [
+        {
+          "zh": "我把护照放在包里。",
+          "pinyin": "wǒ bǎ hù zhào fàng zài bāo lǐ。",
+          "en": "I put the passport in my bag."
+        },
+        {
+          "zh": "他把自行车放在门口了。",
+          "pinyin": "tā bǎ zì xíng chē fàng zài mén kǒu le。",
+          "en": "He put the bicycle at the entrance."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l9-g3",
+      "title": "Send it to a destination or person: 把…到 / 给…",
+      "formula": "把 + object + verb + 到 + destination / 给 + recipient",
+      "summary": "到 introduces the destination reached by the action. 给 can introduce the person receiving something. The combination depends on the verb, so learn each one in a full example.",
+      "examples": [
+        {
+          "zh": "请把行李送到车站。",
+          "pinyin": "qǐng bǎ xíng li sòng dào chē zhàn。",
+          "en": "Please take the luggage to the station."
+        },
+        {
+          "zh": "我把地图给你。",
+          "pinyin": "wǒ bǎ dì tú gěi nǐ。",
+          "en": "I will give you the map."
+        }
+      ],
+      "watchOut": "Compare 把地图给你 with 把地图放在包里: one names a recipient, the other a location."
+    },
+    {
+      "id": "hsk3-l9-g4",
+      "title": "The result and the direction: 把 + complements",
+      "formula": "把 + object + verb + result / direction",
+      "summary": "A result complement says what was achieved; a directional complement says where the object moves. Both can complete the action after 把.",
+      "examples": [
+        {
+          "zh": "我们把箱子搬进去了。",
+          "pinyin": "wǒ men bǎ xiāng zi bān jìn qù le。",
+          "en": "We moved the suitcase inside."
+        },
+        {
+          "zh": "我把地图看完了。",
+          "pinyin": "wǒ bǎ dì tú kàn wán le。",
+          "en": "I finished looking through the map."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l9-g5",
+      "title": "Negation and intention come before 把",
+      "formula": "没 / 不要 / 要 + 把 + object + action",
+      "summary": "Put a negative word or a modal before 把. 没 says that an action did not happen; 不要 can tell someone not to do it.",
+      "examples": [
+        {
+          "zh": "我还没把行李准备好。",
+          "pinyin": "wǒ hái méi bǎ xíng li zhǔn bèi hǎo。",
+          "en": "I have not got the luggage ready yet."
+        },
+        {
+          "zh": "不要把护照放在这里。",
+          "pinyin": "bú yào bǎ hù zhào fàng zài zhè lǐ。",
+          "en": "Do not put the passport here."
+        }
+      ]
+    },
+    {
+      "id": "hsk3-l9-g6",
+      "title": "A route in clear steps: 先…再…然后…",
+      "formula": "先 + first action，再 + next action，然后 + further action",
+      "summary": "Use the sequence markers to explain practical arrangements. 再 points to the next planned step; 又 can describe an additional action that already happened in a story.",
+      "examples": [
+        {
+          "zh": "先看地图，再去车站，然后坐车去公园。",
+          "pinyin": "xiān kàn dì tú， zài qù chē zhàn， rán hòu zuò chē qù gōng yuán。",
+          "en": "First check the map, then go to the station, and then take a vehicle to the park."
+        },
+        {
+          "zh": "我先去了车站，后来又去了公园。",
+          "pinyin": "wǒ xiān qù le chē zhàn， hòu lái yòu qù le gōng yuán。",
+          "en": "I went to the station first and later went to the park too."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Hear object handling",
+    "tipBody": "把行李放好。行李放好了。",
+    "tipAudioText": "把行李放好。行李放好了。",
+    "items": [
+      {
+        "id": "hsk3-l9-sound1",
+        "label": "put the luggage away properly",
+        "badge": "1",
+        "chinese": "把行李放好",
+        "pinyin": "bǎ xíng li fàng hǎo",
+        "meaning": "put the luggage away properly",
+        "hint": "把 identifies what the action affects."
+      },
+      {
+        "id": "hsk3-l9-sound2",
+        "label": "the luggage has been put away",
+        "badge": "2",
+        "chinese": "行李放好了",
+        "pinyin": "xíng li fàng hǎo le",
+        "meaning": "the luggage has been put away",
+        "hint": "The object is now the topic of the result."
+      },
+      {
+        "id": "hsk3-l9-sound3",
+        "label": "horse; question particle",
+        "badge": "3",
+        "chinese": "马，吗",
+        "pinyin": "mǎ， ma",
+        "meaning": "horse; question particle",
+        "hint": "Keep the third tone of 马 distinct from the light question particle."
+      }
+    ],
+    "tipAudioPinyin": "Bǎ xíngli fàng hǎo. Xíngli fàng hǎo le.",
+    "tipAudioEnglish": "Put the luggage away properly. The luggage is put away."
+  },
+  "pattern": {
+    "formula": "Person + 把 + object + 放在 + place",
+    "slots": [
+      {
+        "id": "item",
+        "label": "What?",
+        "options": [
+          {
+            "zh": "护照",
+            "pinyin": "hù zhào",
+            "en": "the passport"
+          },
+          {
+            "zh": "地图",
+            "pinyin": "dì tú",
+            "en": "the map"
+          }
+        ]
+      },
+      {
+        "id": "place",
+        "label": "Where?",
+        "options": [
+          {
+            "zh": "包里",
+            "pinyin": "bāo lǐ",
+            "en": "in the bag"
+          },
+          {
+            "zh": "桌上",
+            "pinyin": "zhuō shàng",
+            "en": "on the table"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "我把{item}放在{place}。",
+    "pinyinTemplate": "wǒ bǎ {item} fàng zài {place}.",
+    "enTemplate": "I put {item} {place}.",
+    "noteTitle": "Try every combination",
+    "noteBody": "The item is already known. The destination completes the handling action."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · One last check",
+      "setting": "Two friends prepare to leave for the station.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "行李准备好了吗？",
+          "pinyin": "xíng li zhǔn bèi hǎo le ma？",
+          "english": "Is the luggage ready?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "准备好了。我把护照放在包里了。",
+          "pinyin": "zhǔn bèi hǎo le。 wǒ bǎ hù zhào fàng zài bāo lǐ le。",
+          "english": "Yes. I put the passport in my bag.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "司机已经到了，请把箱子搬出来吧。",
+          "pinyin": "sī jī yǐ jīng dào le， qǐng bǎ xiāng zi bān chū lái ba。",
+          "english": "The driver has arrived. Please bring the suitcase out."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好。我们先去车站，再坐车去机场。",
+          "pinyin": "hǎo。 wǒ men xiān qù chē zhàn， zài zuò chē qù jī chǎng。",
+          "english": "All right. We will go to the station first and then take a vehicle to the airport.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · A day by the river",
+      "setting": "Friends use a map to choose an afternoon route.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你想先去公园还是先去看熊猫？",
+          "pinyin": "nǐ xiǎng xiān qù gōng yuán hái shi xiān qù kàn xióng māo？",
+          "english": "Would you like to go to the park first or see the pandas first?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "先去公园吧。地图上这条河在哪儿？",
+          "pinyin": "xiān qù gōng yuán ba。 dì tú shàng zhè tiáo hé zài nǎ ér？",
+          "english": "Let us go to the park first. Where is this river on the map?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "在城市西边，坐车过去不远。",
+          "pinyin": "zài chéng shì xī biān， zuò chē guò qù bù yuǎn。",
+          "english": "It is west of the city, not far away by vehicle."
+        },
+        {
+          "speaker": "You",
+          "chinese": "那我把地图拿好，我们一起走吧。",
+          "pinyin": "nà wǒ bǎ dì tú ná hǎo， wǒ men yì qǐ zǒu ba。",
+          "english": "Then I will keep hold of the map. Let us go together.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "行李准备好了吗？",
+      "pinyin": "xíng li zhǔn bèi hǎo le ma？",
+      "english": "Is the luggage ready?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "准备好了。我把护照放在包里了。",
+      "pinyin": "zhǔn bèi hǎo le。 wǒ bǎ hù zhào fàng zài bāo lǐ le。",
+      "english": "Yes. I put the passport in my bag.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "司机已经到了，请把箱子搬出来吧。",
+      "pinyin": "sī jī yǐ jīng dào le， qǐng bǎ xiāng zi bān chū lái ba。",
+      "english": "The driver has arrived. Please bring the suitcase out."
+    },
+    {
+      "speaker": "You",
+      "chinese": "好。我们先去车站，再坐车去机场。",
+      "pinyin": "hǎo。 wǒ men xiān qù chē zhàn， zài zuò chē qù jī chǎng。",
+      "english": "All right. We will go to the station first and then take a vehicle to the airport.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk3-l9-b1",
+      "prompt": "Build: “I put the passport in my bag.”",
+      "english": "I put the passport in my bag.",
+      "tokens": [
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "把护照",
+          "pinyin": "bǎ hù zhào"
+        },
+        {
+          "zh": "放在",
+          "pinyin": "fàng zài"
+        },
+        {
+          "zh": "包里。",
+          "pinyin": "bāo lǐ。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "把 moves the known passport before the handling action."
+    },
+    {
+      "id": "hsk3-l9-b2",
+      "prompt": "Build: “Please move the suitcase inside.”",
+      "english": "Please move the suitcase inside.",
+      "tokens": [
+        {
+          "zh": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "zh": "把箱子",
+          "pinyin": "bǎ xiāng zi"
+        },
+        {
+          "zh": "搬",
+          "pinyin": "bān"
+        },
+        {
+          "zh": "进去。",
+          "pinyin": "jìn qù。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The direction completes the action after 把."
+    },
+    {
+      "id": "hsk3-l9-b3",
+      "prompt": "Build: “I have not got the luggage ready yet.”",
+      "english": "I have not got the luggage ready yet.",
+      "tokens": [
+        {
+          "zh": "我还没",
+          "pinyin": "wǒ hái méi"
+        },
+        {
+          "zh": "把行李",
+          "pinyin": "bǎ xíng li"
+        },
+        {
+          "zh": "准备好。",
+          "pinyin": "zhǔn bèi hǎo。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The negative phrase belongs before 把."
+    },
+    {
+      "id": "hsk3-l9-b4",
+      "prompt": "Build: “First check the map, then go to the station.”",
+      "english": "First check the map, then go to the station.",
+      "tokens": [
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "看地图，",
+          "pinyin": "kàn dì tú，"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "去车站。",
+          "pinyin": "qù chē zhàn。"
+        }
+      ],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "先 and 再 introduce the two planned steps."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "fill-blank",
+      "badge": "Arrange the luggage",
+      "prompt": "Put the known object before the handling action.",
+      "sentenceBefore": "请",
+      "sentenceAfter": "行李放好。",
+      "options": [
+        {
+          "text": "跟",
+          "explanation": "跟 introduces a companion or comparison in another structure."
+        },
+        {
+          "text": "比",
+          "explanation": "比 introduces a comparison rather than handling an object."
+        },
+        {
+          "text": "把",
+          "explanation": "把 introduces the known object being handled."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l9-ex1"
+    },
+    {
+      "kind": "fill-blank",
+      "badge": "A resulting location",
+      "prompt": "Say where you put the passport.",
+      "sentenceBefore": "我把护照放",
+      "sentenceAfter": "包里。",
+      "options": [
+        {
+          "text": "在",
+          "explanation": "放在 introduces the resulting location."
+        },
+        {
+          "text": "比",
+          "explanation": "比 cannot introduce the destination of 放."
+        },
+        {
+          "text": "给",
+          "explanation": "给 would introduce a person receiving an object."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l9-ex2"
+    },
+    {
+      "kind": "listening",
+      "badge": "Where is the passport?",
+      "prompt": "Where did the speaker put the passport?",
+      "audioText": "我把护照放在包里，地图放在桌上。",
+      "options": [
+        {
+          "text": "桌上",
+          "explanation": "The map is on the table, not the passport."
+        },
+        {
+          "text": "包里",
+          "explanation": "The passport was put in the bag."
+        },
+        {
+          "text": "车里",
+          "explanation": "The recording does not put it in the vehicle."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l9-ex3"
+    },
+    {
+      "kind": "listening",
+      "badge": "A journey in order",
+      "prompt": "Where will the friends go first?",
+      "audioText": "我们先去车站，再去公园。",
+      "options": [
+        {
+          "text": "公园",
+          "explanation": "The park is the later stop introduced by 再."
+        },
+        {
+          "text": "学校",
+          "explanation": "The school is not named as a stop."
+        },
+        {
+          "text": "车站",
+          "explanation": "先 introduces the station as the first stop."
+        }
+      ],
+      "answer": 2,
+      "id": "hsk3-l9-ex4"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Report your preparation",
+      "prompt": "Confirm that the luggage is ready.",
+      "speakerLine": "你把行李准备好了吗？",
+      "options": [
+        {
+          "text": "准备好了，护照也放好了。",
+          "explanation": "This reports both completed preparations."
+        },
+        {
+          "text": "这条河比那条宽。",
+          "explanation": "A river comparison does not answer the preparation question."
+        },
+        {
+          "text": "我喜欢听音乐。",
+          "explanation": "A hobby does not report whether the luggage is ready."
+        }
+      ],
+      "answer": 0,
+      "id": "hsk3-l9-ex5"
+    },
+    {
+      "kind": "dialogue-reply",
+      "badge": "Ask for help",
+      "prompt": "Ask your friend to move a suitcase inside.",
+      "speakerLine": "你需要我帮你做什么？",
+      "options": [
+        {
+          "text": "这匹马很漂亮。",
+          "explanation": "A comment on a horse does not request help."
+        },
+        {
+          "text": "请帮我把箱子搬进去。",
+          "explanation": "This names the object and the required movement."
+        },
+        {
+          "text": "我把行李。",
+          "explanation": "A bare object after 把 does not complete the action."
+        }
+      ],
+      "answer": 1,
+      "id": "hsk3-l9-ex6"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk3-l9-q1",
+      "prompt": "Choose the complete object-handling sentence.",
+      "options": [
+        {
+          "text": "我放在把包里护照。",
+          "explanation": "把 belongs before the known object, not inside the location."
+        },
+        {
+          "text": "我把护照放在包里了。",
+          "explanation": "The known object is followed by an action and resulting location."
+        },
+        {
+          "text": "我把护照。",
+          "explanation": "The action after the object is missing."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l9-q2",
+      "prompt": "Where should 没 go in this 把 sentence?",
+      "options": [
+        {
+          "text": "我把没行李准备好。",
+          "explanation": "没 cannot split 把 from its object."
+        },
+        {
+          "text": "我把行李准备好没了。",
+          "explanation": "This does not express the intended uncompleted preparation."
+        },
+        {
+          "text": "我没把行李准备好。",
+          "explanation": "The negative word comes before 把."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l9-q3",
+      "prompt": "Which sentence asks for movement into a place?",
+      "options": [
+        {
+          "text": "请把箱子搬进去。",
+          "explanation": "进去 gives the direction of the movement."
+        },
+        {
+          "text": "箱子在里面。",
+          "explanation": "This states a location without asking for an action."
+        },
+        {
+          "text": "我看完地图了。",
+          "explanation": "This reports a completed reading action."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk3-l9-q4",
+      "prompt": "What does 把地图给你 do with the map?",
+      "options": [
+        {
+          "text": "Compare two maps",
+          "explanation": "No comparison is made."
+        },
+        {
+          "text": "Give it to you",
+          "explanation": "给 introduces the recipient here."
+        },
+        {
+          "text": "Put it on the table",
+          "explanation": "No table location is named."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk3-l9-q5",
+      "prompt": "Choose the natural planned sequence.",
+      "options": [
+        {
+          "text": "再地图先车站。",
+          "explanation": "The actions and natural sequence structure are missing."
+        },
+        {
+          "text": "先再看去地图车站。",
+          "explanation": "Each sequence marker belongs before a complete action."
+        },
+        {
+          "text": "先看地图，再去车站。",
+          "explanation": "先 and 再 make the two planned steps clear."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk3-l9-q6",
+      "prompt": "Which measure word fits one horse?",
+      "options": [
+        {
+          "text": "匹",
+          "explanation": "匹 is the usual measure word for 马."
+        },
+        {
+          "text": "辆",
+          "explanation": "辆 counts vehicles such as bicycles."
+        },
+        {
+          "text": "棵",
+          "explanation": "棵 counts plants such as trees."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "meaning": "disposal marker; to grasp",
+      "focus": "Hand radical 扌 + 巴",
+      "strokeNote": "Write the 3-stroke hand radical 扌 on the left, then 巴 with its smooth curved hook.",
+      "paths": [
+        "M32 66 L76 66",
+        "M56 30 L56 168 L38 152",
+        "M28 118 L78 96",
+        "M94 46 L156 46 L150 96",
+        "M124 46 L124 96",
+        "M94 96 L150 96",
+        "M94 46 L94 146 Q94 166 130 166 L168 166 L166 144"
+      ]
+    },
+    {
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "meaning": "to put, place, release",
+      "focus": "方 on the left + 攵 on the right",
+      "strokeNote": "Write 方 first, then the four-stroke action radical 攵 on the right.",
+      "paths": [
+        "M62 32 L70 50",
+        "M32 62 L98 62",
+        "M64 88 L90 88 Q88 148 74 164 L58 152",
+        "M64 62 Q58 122 34 162",
+        "M126 32 Q118 68 104 94",
+        "M118 68 L166 68",
+        "M148 68 Q138 130 100 166",
+        "M114 96 Q138 138 168 166"
+      ]
+    },
+    {
+      "hanzi": "车",
+      "pinyin": "chē",
+      "meaning": "vehicle",
+      "focus": "Four strokes with the vertical last.",
+      "strokeNote": "Draw the upper horizontal, bent stroke, lower horizontal, then the long vertical.",
+      "paths": [
+        "M35 50 L165 50",
+        "M82 30 L50 110 L155 110",
+        "M25 145 L175 145",
+        "M105 65 L105 185"
+      ]
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "meaning": "to walk",
+      "focus": "Top 土 first, then lower vertical + foot sweep",
+      "strokeNote": "Draw 土 on top, drop the center vertical, short side bar, left sweep, and wide bottom leg.",
+      "paths": [
+        "M52 54 L148 54",
+        "M100 24 L100 84",
+        "M32 84 L168 84",
+        "M100 84 L100 144",
+        "M100 118 L148 118",
+        "M68 106 Q56 146 32 172",
+        "M60 138 L168 172"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "请把护照拿好。",
+      "pinyin": "qǐng bǎ hù zhào ná hǎo。",
+      "english": "Please keep hold of your passport.",
+      "context": "Make a practical request before a journey."
+    },
+    {
+      "chinese": "我们先看地图吧。",
+      "pinyin": "wǒ men xiān kàn dì tú ba。",
+      "english": "Let us look at the map first.",
+      "context": "Plan the next step together."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsk3-l9-phonetics",
+      "kind": "phonetics",
+      "title": "Hear the contrast",
+      "eyebrow": "1 · Guided practice",
+      "intro": "Listen, compare, and echo each phrase."
+    },
+    {
+      "id": "hsk3-l9-words",
+      "kind": "words",
+      "title": "Words for your day",
+      "eyebrow": "2 · 39 vocabulary cards",
+      "intro": "Reveal each card, listen to its example, and recall its pinyin."
+    },
+    {
+      "id": "hsk3-l9-grammar",
+      "kind": "grammar",
+      "title": "Patterns with a purpose",
+      "eyebrow": "3 · Guided practice",
+      "intro": "Compare the examples and use each pattern in your own situation."
+    },
+    {
+      "id": "hsk3-l9-pattern",
+      "kind": "pattern",
+      "title": "Make it your own",
+      "eyebrow": "4 · Guided practice",
+      "intro": "Change the options and say each new sentence aloud."
+    },
+    {
+      "id": "hsk3-l9-dialogue",
+      "kind": "dialogue",
+      "title": "Two conversations",
+      "eyebrow": "5 · Guided practice",
+      "intro": "Take the learner’s part in both conversations."
+    },
+    {
+      "id": "hsk3-l9-characters",
+      "kind": "characters",
+      "title": "Write & remember",
+      "eyebrow": "6 · Guided practice",
+      "intro": "Follow each stroke in order, then write from memory."
+    },
+    {
+      "id": "hsk3-l9-builder",
+      "kind": "builder",
+      "title": "Build full sentences",
+      "eyebrow": "7 · Guided practice",
+      "intro": "Arrange the tiles to express the whole message."
+    },
+    {
+      "id": "hsk3-l9-exercises",
+      "kind": "exercises",
+      "title": "Interactive workbook",
+      "eyebrow": "8 · Guided practice",
+      "intro": "Try sentence gaps, listening, and natural replies."
+    },
+    {
+      "id": "hsk3-l9-challenge",
+      "kind": "challenge",
+      "title": "Lesson 9 checkpoint",
+      "eyebrow": "9 · Six-question checkpoint",
+      "intro": "Apply the lesson to six new situations."
+    }
+  ]
+}

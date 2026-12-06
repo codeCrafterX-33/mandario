@@ -1,0 +1,119 @@
+{
+  "title": "Before class",
+  "prerequisite": "hsk2-ready-for-class",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-03-before-class",
+  "targetSeconds": 42,
+  "lines": [
+    [
+      "Lin",
+      "明天要考试了，你准备好了吗？我今天想在学校看看书。",
+      "Míngtiān yào kǎoshì le, nǐ zhǔnbèi hǎo le ma? Wǒ jīntiān xiǎng zài xuéxiào kàn kan shū.",
+      "The exam is tomorrow. Are you ready? I'd like to read at school today."
+    ],
+    [
+      "Chen",
+      "还没有。我有两个问题不懂，想问问你。你下午忙吗？",
+      "Hái méiyǒu. Wǒ yǒu liǎng ge wèntí bù dǒng, xiǎng wèn wen nǐ. Nǐ xiàwǔ máng ma?",
+      "Not yet. There are two questions I do not understand, and I would like to ask you. Are you busy this afternoon?"
+    ],
+    [
+      "Lin",
+      "不忙。下午三点来教室吧。我姐姐也在，她是老师。",
+      "Bù máng. Xiàwǔ sān diǎn lái jiàoshì ba. Wǒ jiějie yě zài, tā shì lǎoshī.",
+      "No. Come to the classroom at three this afternoon. My older sister will be there too. She's a teacher."
+    ],
+    [
+      "Chen",
+      "太好了！你可以给我介绍一下吗？我想请她帮助我。",
+      "Tài hǎo le! Nǐ kěyǐ gěi wǒ jièshào yíxià ma? Wǒ xiǎng qǐng tā bāngzhù wǒ.",
+      "Wonderful! Could you introduce me? I'd like to ask for her help."
+    ],
+    [
+      "Lin",
+      "可以。我们先看那两个问题，再问她。你的书在哪儿？",
+      "Kěyǐ. Wǒmen xiān kàn nà liǎng ge wèntí, zài wèn tā. Nǐ de shū zài nǎr?",
+      "Of course. Let us look at those two questions first, then ask her. Where is your book?"
+    ],
+    [
+      "Chen",
+      "书在我家。我现在先回家看书，还要买一支铅笔。",
+      "Shū zài wǒ jiā. Wǒ xiànzài xiān huí jiā kàn shū, hái yào mǎi yì zhī qiānbǐ.",
+      "My book is at home. I will go home and read first. I also need to buy a pencil."
+    ],
+    [
+      "Lin",
+      "我有两支铅笔，可以给你一支。你不用去商店了。",
+      "Wǒ yǒu liǎng zhī qiānbǐ, kěyǐ gěi nǐ yì zhī. Nǐ bú yòng qù shāngdiàn le.",
+      "I have two pencils and can give you one. You don't need to go to the shop."
+    ],
+    [
+      "Chen",
+      "谢谢你。那我先回家看书，下午三点来教室。",
+      "Xièxie nǐ. Nà wǒ xiān huí jiā kàn shū, xiàwǔ sān diǎn lái jiàoshì.",
+      "Thank you. Then I will go home to read first and come to the classroom at three."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What are the friends preparing for?",
+      "options": [
+        "An exam",
+        "A family meal",
+        "A basketball game"
+      ],
+      "answer": 0,
+      "cue": "Listen to the event Lin mentions at the beginning.",
+      "line": 0
+    },
+    {
+      "prompt": "Who is a teacher?",
+      "options": [
+        "Chen's younger sister",
+        "Lin's older sister",
+        "Chen's husband"
+      ],
+      "answer": 1,
+      "cue": "Listen to the person Lin says will also be in the classroom.",
+      "line": 2
+    },
+    {
+      "prompt": "What will Chen do before coming to school?",
+      "options": [
+        "Buy two pencils",
+        "Have lunch with his sister",
+        "Go home to read"
+      ],
+      "answer": 2,
+      "cue": "Lin offers a pencil. Listen to what Chen says he will do before coming.",
+      "line": 7
+    }
+  ],
+  "starts": [
+    0,
+    5.55,
+    11.36,
+    16.09,
+    21.39,
+    26.46,
+    31.51,
+    37.33
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-03-before-class-line-01",
+    "dialogue:hsk2-03-before-class-line-02",
+    "dialogue:hsk2-03-before-class-line-03",
+    "dialogue:hsk2-03-before-class-line-04",
+    "dialogue:hsk2-03-before-class-line-05",
+    "dialogue:hsk2-03-before-class-line-06",
+    "dialogue:hsk2-03-before-class-line-07",
+    "dialogue:hsk2-03-before-class-line-08"
+  ],
+  "preListen": [
+    {
+      "chinese": "不用…",
+      "pinyin": "Bú yòng…",
+      "english": "There is no need to… This says an action is unnecessary."
+    }
+  ]
+}

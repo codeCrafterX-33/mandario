@@ -1,0 +1,129 @@
+{
+  "title": "At the station",
+  "prerequisite": "hsk2-across-town",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-04-at-the-station",
+  "targetSeconds": 45,
+  "lines": [
+    [
+      "Lin",
+      "喂，你已经到火车站了吗？我还在公司，十分钟就可以走了。",
+      "Wéi, nǐ yǐjīng dào huǒchēzhàn le ma? Wǒ hái zài gōngsī, shí fēnzhōng jiù kěyǐ zǒu le.",
+      "Hello, have you reached the train station? I'm still at the office and can leave in ten minutes."
+    ],
+    [
+      "Chen",
+      "已经到了。我在火车站前面。你的公司离这儿远不远？",
+      "Yǐjīng dào le. Wǒ zài huǒchēzhàn qiánmian. Nǐ de gōngsī lí zhèr yuǎn bu yuǎn?",
+      "Yes. I'm in front of the station. Is your office far from here?"
+    ],
+    [
+      "Lin",
+      "不远，走路五分钟。你可以来公司，也可以在那儿等我。",
+      "Bù yuǎn, zǒulù wǔ fēnzhōng. Nǐ kěyǐ lái gōngsī, yě kěyǐ zài nàr děng wǒ.",
+      "No, it's a five-minute walk. You can come to the office or wait there for me."
+    ],
+    [
+      "Chen",
+      "那我走过去吧。从火车站到你公司，往左边走还是往右边走？",
+      "Nà wǒ zǒu guòqu ba. Cóng huǒchēzhàn dào nǐ gōngsī, wǎng zuǒbian zǒu háishi wǎng yòubian zǒu?",
+      "Then I'll walk over. To get from the station to your office, do I go left or right?"
+    ],
+    [
+      "Lin",
+      "往右边走。先到商店，再往前走。我们公司就在学校旁边。",
+      "Wǎng yòubian zǒu. Xiān dào shāngdiàn, zài wǎng qián zǒu. Wǒmen gōngsī jiù zài xuéxiào pángbiān.",
+      "Go right. First go to the shop, then keep walking ahead. Our office is right beside the school."
+    ],
+    [
+      "Chen",
+      "我看见商店了。商店前面有公共汽车，我要坐吗？",
+      "Wǒ kànjiàn shāngdiàn le. Shāngdiàn qiánmian yǒu gōnggòng qìchē, wǒ yào zuò ma?",
+      "I can see the shop. There's a bus in front of it. Should I take it?"
+    ],
+    [
+      "Lin",
+      "不用坐车，很近。你再走两分钟就到了。我到公司外面等你。",
+      "Bú yòng zuò chē, hěn jìn. Nǐ zài zǒu liǎng fēnzhōng jiù dào le. Wǒ dào gōngsī wàimian děng nǐ.",
+      "You don't need a bus; it's very close. Walk for two more minutes and you'll be here. I'll wait outside the office."
+    ],
+    [
+      "Chen",
+      "好，我看见学校了。我正在往前走，一会儿见。",
+      "Hǎo, wǒ kànjiàn xuéxiào le. Wǒ zhèngzài wǎng qián zǒu, yíhuìr jiàn.",
+      "Okay, I can see the school. I'm walking ahead now. See you shortly."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Where is Chen trying to go?",
+      "options": [
+        "Lin's school classroom",
+        "A fruit shop",
+        "Lin's office"
+      ],
+      "answer": 2,
+      "cue": "Listen to where Chen decides to walk after Lin offers two choices.",
+      "line": 3
+    },
+    {
+      "prompt": "Which way should Chen go from the station?",
+      "options": [
+        "To the right",
+        "To the left",
+        "Back into the station"
+      ],
+      "answer": 0,
+      "cue": "Listen to the first direction in Lin's route.",
+      "line": 4
+    },
+    {
+      "prompt": "Why does Lin say Chen does not need the bus?",
+      "options": [
+        "The bus is too expensive.",
+        "The office is nearby.",
+        "The bus only goes to the airport."
+      ],
+      "answer": 1,
+      "cue": "Listen to the distance Lin gives after saying 不用坐车.",
+      "line": 6
+    }
+  ],
+  "starts": [
+    0,
+    4.98,
+    10.48,
+    15.46,
+    21.89,
+    27.56,
+    34.05,
+    39.24
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-04-at-the-station-line-01",
+    "dialogue:hsk2-04-at-the-station-line-02",
+    "dialogue:hsk2-04-at-the-station-line-03",
+    "dialogue:hsk2-04-at-the-station-line-04",
+    "dialogue:hsk2-04-at-the-station-line-05",
+    "dialogue:hsk2-04-at-the-station-line-06",
+    "dialogue:hsk2-04-at-the-station-line-07",
+    "dialogue:hsk2-04-at-the-station-line-08"
+  ],
+  "preListen": [
+    {
+      "chinese": "不用…",
+      "pinyin": "Bú yòng…",
+      "english": "There is no need to… This says an action is unnecessary."
+    },
+    {
+      "chinese": "一会儿",
+      "pinyin": "yíhuìr",
+      "english": "A little while. 一会儿见 means “see you shortly”."
+    },
+    {
+      "chinese": "走过去",
+      "pinyin": "zǒu guòqu",
+      "english": "Walk over to somewhere. 过去 describes moving over towards another place."
+    }
+  ]
+}

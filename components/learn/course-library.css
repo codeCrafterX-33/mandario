@@ -1,9 +1,8 @@
 .lib-stage {
   min-height: 85vh;
   background:
-    radial-gradient(circle at 20% 12%, rgba(189, 73, 56, 0.08), transparent 44%),
-    radial-gradient(circle at 82% 18%, rgba(23, 90, 103, 0.09), transparent 46%),
-    #f7f1e3;
+    linear-gradient(rgba(247, 241, 227, 0.28), rgba(247, 241, 227, 0.52)),
+    #f7f1e3 url('/images/mandario/learn-study-painting.webp') center top / cover no-repeat;
   color: #28261f;
   padding: 46px 22px 72px;
 }

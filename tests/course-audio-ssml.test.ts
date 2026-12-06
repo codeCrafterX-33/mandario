@@ -1,6 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { buildAzureSsml } from "../scripts/generate-hsk-course-audio.mjs";
+import {
+  buildAzureSsml,
+  buildGeminiTtsRequest,
+  extractGeminiAudioBase64,
+} from "../scripts/generate-hsk-course-audio.mjs";
 
 const voice = "zh-CN-Xiaochen:DragonHDLatestNeural";
 test("isolated nǐ and wǒ explicitly retain their third-tone pronunciation", () => {
@@ -30,4 +34,31 @@ test('HSK isolated words keep their intended readings without overriding whole s
   assert.ok(buildAzureSsml(voice, '啊').includes('ph="a 5"'));
   for (const text of ['我去过北京。', '这件衣服比那件长。', '她认真地画画。', '他教我画画。', '地图在包里。'])
     assert.ok(!buildAzureSsml(voice, text).includes('<phoneme'));
+});
+
+test('HSK 3 isolated polyphonic words use their taught senses without changing lower tracks', () => {
+  for (const [word, phoneme] of [['过','guo 4'],['还','huan 2'],['为','wei 4'],['种','zhong 3'],['发','fa 1'],['差','cha 4']]) {
+    assert.ok(buildAzureSsml(voice, word, 'hsk-3').includes(`ph="${phoneme}"`));
+  }
+  for (const track of ['hsk-1','hsk-2']) assert.ok(buildAzureSsml(voice, '过', track).includes('ph="guo 5"'));
+  for (const text of ['我去过北京。','我还想去。','我把书还给你。','我们一起过节。']) assert.ok(!buildAzureSsml(voice, text, 'hsk-3').includes('<phoneme'));
+});
+
+test('Gemini 3.8 TTS request payload uses Interactions API speech_metadata and extracts audio', () => {
+  const req = buildGeminiTtsRequest({ text: '周末我们一起去爬山。', voice: 'Fola' });
+  assert.equal(req.model, 'gemini-3.8-flash-tts');
+  assert.equal(req.store, false);
+  assert.deepEqual(req.response_format, { type: 'audio' });
+  assert.deepEqual(req.generation_config, { speech_config: [{ voice: 'Fola' }] });
+  assert.equal(req.input[0].content[0].text, '周末我们一起去爬山。');
+  assert.equal(req.input[0].content[0].annotations[0].type, 'speech_metadata');
+
+  const extracted = extractGeminiAudioBase64({
+    steps: [
+      { type: 'user_input', content: [{ type: 'text', text: '周末我们一起去爬山。' }] },
+      { type: 'model_output', content: [{ type: 'audio', mime_type: 'audio/wav', data: 'UklGRg==' }] },
+    ],
+  });
+  assert.equal(extracted, 'UklGRg==');
+  assert.equal(extractGeminiAudioBase64({ steps: [] }), null);
 });

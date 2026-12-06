@@ -1,0 +1,112 @@
+{
+  "title": "At the clothes shop",
+  "prerequisite": "hsk2-choosing-at-the-market",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-06-at-the-shop",
+  "targetSeconds": 50,
+  "lines": [
+    [
+      "Lin",
+      "你看看这两件衣服。左边这件一百块，右边那件一百二十块。",
+      "Nǐ kàn kan zhè liǎng jiàn yīfu. Zuǒbian zhè jiàn yì bǎi kuài, yòubian nà jiàn yì bǎi èrshí kuài.",
+      "Look at these two items of clothing. This one on the left is a hundred yuan, and that one on the right is a hundred and twenty."
+    ],
+    [
+      "Chen",
+      "左边的便宜一点儿，但是有点儿长。我想看看右边那件。",
+      "Zuǒbian de piányi yìdiǎnr, dànshì yǒudiǎnr cháng. Wǒ xiǎng kàn kan yòubian nà jiàn.",
+      "The one on the left is a little cheaper, but it's rather long. I'd like to look at the one on the right."
+    ],
+    [
+      "Lin",
+      "右边那件比这件短，也比这件小一点儿。你喜欢这个颜色吗？",
+      "Yòubian nà jiàn bǐ zhè jiàn duǎn, yě bǐ zhè jiàn xiǎo yìdiǎnr. Nǐ xǐhuan zhè ge yánsè ma?",
+      "The one on the right is shorter and a little smaller than this one. Do you like this colour?"
+    ],
+    [
+      "Chen",
+      "喜欢。我想买这件，星期天和朋友见面的时候穿。",
+      "Xǐhuan. Wǒ xiǎng mǎi zhè jiàn, xīngqītiān hé péngyou jiànmiàn de shíhou chuān.",
+      "Yes. I'd like to buy this one and wear it when I meet my friends on Sunday."
+    ],
+    [
+      "Lin",
+      "你不看看那边的吗？那边还有一件，卖一百零五块。",
+      "Nǐ bú kàn kan nàbiān de ma? Nàbiān hái yǒu yí jiàn, mài yì bǎi líng wǔ kuài.",
+      "Do you not want to look at the one over there? There is another item selling for a hundred and five yuan."
+    ],
+    [
+      "Chen",
+      "那件太小了。右边这件不大也不小，我觉得最好。",
+      "Nà jiàn tài xiǎo le. Yòubian zhè jiàn bú dà yě bù xiǎo, wǒ juéde zuì hǎo.",
+      "That one is too small. This one on the right is neither too big nor too small. I think it's the best."
+    ],
+    [
+      "Lin",
+      "好，那就买右边这件吧。我觉得你穿这件也很好看。",
+      "Hǎo, nà jiù mǎi yòubian zhè jiàn ba. Wǒ juéde nǐ chuān zhè jiàn yě hěn hǎokàn.",
+      "Okay, then buy the one on the right. I think it looks good on you too."
+    ],
+    [
+      "Chen",
+      "谢谢你帮我买衣服。买完了，我们去喝点儿水吧。",
+      "Xièxie nǐ bāng wǒ mǎi yīfu. Mǎi wán le, wǒmen qù hē diǎnr shuǐ ba.",
+      "Thank you for helping me buy clothes. Once we have finished buying it, let us go and have some water."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "When does Chen plan to wear the clothes?",
+      "options": [
+        "When meeting friends on Sunday",
+        "When going to work tomorrow",
+        "When travelling next month"
+      ],
+      "answer": 0,
+      "cue": "Listen to Chen’s plan after 我想买这件 (I would like to buy this one).",
+      "line": 3
+    },
+    {
+      "prompt": "How much is the item Chen chooses?",
+      "options": [
+        "One hundred and five yuan",
+        "One hundred yuan",
+        "One hundred and twenty yuan"
+      ],
+      "answer": 2,
+      "cue": "Chen chooses the item on the right. Listen to its price at the beginning.",
+      "line": 0
+    },
+    {
+      "prompt": "Why does Chen prefer that item?",
+      "options": [
+        "It is the right size.",
+        "It is the cheapest item.",
+        "It is longer than the others."
+      ],
+      "answer": 0,
+      "cue": "Listen to the size comparison in Chen's final explanation.",
+      "line": 5
+    }
+  ],
+  "starts": [
+    0,
+    6.07,
+    12.11,
+    17.94,
+    22.86,
+    27.78,
+    33.31,
+    38.12
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-06-at-the-shop-line-01",
+    "dialogue:hsk2-06-at-the-shop-line-02",
+    "dialogue:hsk2-06-at-the-shop-line-03",
+    "dialogue:hsk2-06-at-the-shop-line-04",
+    "dialogue:hsk2-06-at-the-shop-line-05",
+    "dialogue:hsk2-06-at-the-shop-line-06",
+    "dialogue:hsk2-06-at-the-shop-line-07",
+    "dialogue:hsk2-06-at-the-shop-line-08"
+  ]
+}

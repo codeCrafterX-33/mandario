@@ -111,6 +111,12 @@ Source provenance and acceptance details: `docs/hsk3-course-source-review.md`. A
 
 [Release evidence](hsk3-unit2-release.md) and [artwork / exact prompts](hsk3-unit2-illustrations.md) record the details. Authenticated browser flows were not re-exercised. No commit, push or application deployment was performed. Next: **HSK 3 Unit 3, Lessons 9–12**, full-level taught vocabulary/grammar acceptance, and unit checkpoints.
 
+### Milestone 7F — HSK 3 Unit 3 and full-level acceptance (in progress)
+
+Lessons 9–12 and three unit checkpoints are authored. The twelve lessons teach all 300 normalized HSK 2.0 Level 3 headwords, with 352 word records and 65 grammar notes. The 1,083-record audio manifest uses Cloudinary HTTPS URLs. Eight new illustrations are ready locally; their public upload awaits explicit approval after automatic approval review rejected publication of the facial likenesses. Database publication, final release checks and commit/push remain pending. See [current release evidence](hsk3-unit3-release.md).
+
+Units 1–2 were subsequently pushed as `7106065f` through the existing automatic deployment workflow. Earlier milestone entries preserve their pre-push verification state. Hosted deployment has not been independently verified.
+
 ### Intentionally Deferred / Excluded
 - **Post-Exam "Weak Spot → Exact Lesson" Links (Idea #3)**: Deferred until HSK 1–3 courses have broad coverage to link to.
 - **Bulk PDF/DOCX Textbook Extraction (Idea #6)**: Excluded so all Mandario HSK lessons remain 100% independently authored.

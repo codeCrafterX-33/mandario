@@ -10,6 +10,13 @@ import {
   mergeCourseProgress,
   readCourseProgress,
 } from "@/lib/chinese-course-progress";
+import {
+  SAVED_WORDS_KEY,
+  SavedWordEntry,
+  readSavedWords,
+  toggleSavedWord,
+} from "@/lib/chinese-tones";
+import { SavedWordsDeck } from "./SavedWordsDeck";
 
 const ELEMENTARY_PHASE_FILTERS = [
   { id: "phase-1", label: "Phase 1 · L1–10", match: "Phase 1" },
@@ -41,6 +48,7 @@ export function CourseRoadmap({
   const phaseFilters =
     trackId !== "elementary-1" ? HSK1_PHASE_FILTERS : ELEMENTARY_PHASE_FILTERS;
   const [progress, setProgress] = useState<CourseProgress>({});
+  const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
   const [ready, setReady] = useState(false);
   const [activePhase, setActivePhase] = useState<string>(
     trackId !== "elementary-1" ? "all" : "phase-1",
@@ -49,32 +57,77 @@ export function CourseRoadmap({
   useEffect(() => {
     let cancelled = false;
     let local: CourseProgress = {};
+    let localWords: SavedWordEntry[] = [];
     try {
       local = readCourseProgress(localStorage.getItem(COURSE_PROGRESS_KEY));
       setProgress(local);
+      localWords = readSavedWords(localStorage.getItem(SAVED_WORDS_KEY));
+      setSavedWords(localWords);
     } catch {
       setProgress({});
+      setSavedWords([]);
     }
     setReady(true);
 
     void fetch("/api/learn/progress")
       .then((res) => (res.ok ? res.json() : null))
-      .then((data: { authenticated?: boolean; progress?: CourseProgress } | null) => {
-        if (cancelled || !data?.authenticated || !data.progress) return;
-        const merged = mergeCourseProgress(data.progress, local);
-        setProgress(merged);
-        try {
-          localStorage.setItem(COURSE_PROGRESS_KEY, JSON.stringify(merged));
-        } catch {
-          // Ignore storage error
-        }
-      })
+      .then(
+        (
+          data: {
+            authenticated?: boolean;
+            progress?: CourseProgress;
+            savedWords?: SavedWordEntry[];
+          } | null,
+        ) => {
+          if (cancelled || !data?.authenticated) return;
+          if (data.progress) {
+            const merged = mergeCourseProgress(data.progress, local);
+            setProgress(merged);
+            try {
+              localStorage.setItem(COURSE_PROGRESS_KEY, JSON.stringify(merged));
+            } catch {
+              // Ignore storage error
+            }
+          }
+          if (Array.isArray(data.savedWords)) {
+            const byHanzi = new Map<string, SavedWordEntry>();
+            for (const w of data.savedWords) byHanzi.set(w.hanzi, w);
+            for (const w of localWords) if (!byHanzi.has(w.hanzi)) byHanzi.set(w.hanzi, w);
+            const mergedWords = Array.from(byHanzi.values());
+            setSavedWords(mergedWords);
+            try {
+              localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(mergedWords));
+            } catch {
+              // Ignore storage error
+            }
+          }
+        },
+      )
       .catch(() => {});
 
     return () => {
       cancelled = true;
     };
   }, []);
+
+  const handleRemoveSavedWord = (word: SavedWordEntry) => {
+    const next = toggleSavedWord(savedWords, word);
+    setSavedWords(next);
+    try {
+      localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(next));
+    } catch {
+      // Ignore storage error
+    }
+    void fetch("/api/learn/progress", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        type: "word",
+        action: "remove",
+        word,
+      }),
+    }).catch(() => {});
+  };
 
   const totalStamps = lessons.reduce(
     (sum, lesson) => sum + lesson.steps.length,
@@ -139,6 +192,14 @@ export function CourseRoadmap({
           <em>Browse exams →</em>
         </Link>
       </div>
+
+      {ready && (
+        <SavedWordsDeck
+          words={savedWords}
+          trackId={trackId}
+          onRemove={handleRemoveSavedWord}
+        />
+      )}
 
       <div className="learn-section-heading learn-roadmap-heading">
         <div>

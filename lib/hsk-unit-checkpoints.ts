@@ -1,4 +1,5 @@
 import hsk2CheckpointData from "@/content/course/hsk-2/unit-checkpoints.json";
+import hsk3CheckpointData from "@/content/course/hsk-3/unit-checkpoints.json";
 import { AnswerOption, ExamType, QuestionSection } from "@/generated/prisma/enums";
 import { resolveCourseAudioUrl } from "./course-audio";
 
@@ -25,7 +26,7 @@ export type HskUnitCheckpoint = {
   lessonRange: string;
   endLessonNumber: 4 | 8 | 12;
   categorySlug: string;
-  hskLevel: 1 | 2;
+  hskLevel: 1 | 2 | 3;
   examType: ExamType;
   price: 0;
   duration: 5;
@@ -38,7 +39,7 @@ type RawCheckpointQuestion = Omit<HskUnitCheckpointQuestion, "audioUrl">;
 
 function withResolvedAudio(
   questions: RawCheckpointQuestion[],
-  trackId: "hsk-1" | "hsk-2" = "hsk-1",
+  trackId: "hsk-1" | "hsk-2" | "hsk-3" = "hsk-1",
 ): HskUnitCheckpointQuestion[] {
   return questions.map((q) => ({
     ...q,
@@ -566,7 +567,17 @@ export const hskUnitCheckpoints: HskUnitCheckpoint[] = [
     ...checkpoint,
     questions: withResolvedAudio(checkpoint.questions as RawCheckpointQuestion[], "hsk-2"),
   } as HskUnitCheckpoint)),
+  ...hsk3CheckpointData.map((checkpoint) => ({
+    ...checkpoint,
+    questions: withResolvedAudio(checkpoint.questions as RawCheckpointQuestion[], "hsk-3"),
+  } as HskUnitCheckpoint)),
 ];
+
+export function getHskCheckpointCategory(hskLevel: 1 | 2 | 3) {
+  return hskLevel === 3
+    ? { slug: "hsk-3-4", name: "HSK 3–4 Intermediate", description: "Intermediate HSK exams and practice.", hskLevel: 3 }
+    : { slug: "hsk-1-2", name: "HSK 1–2 Foundations", description: "Beginner HSK mock exams and drills covering everyday Mandarin, tones, and core 300 words.", hskLevel: 1 };
+}
 
 export function findHskUnitCheckpointBySlug(
   slug: string,
@@ -578,8 +589,8 @@ export function getHskUnitCheckpointForLesson(
   trackId: string | undefined,
   lessonNumber: number,
 ): HskUnitCheckpoint | null {
-  if (trackId !== "hsk-1" && trackId !== "hsk-2") return null;
-  const hskLevel = trackId === "hsk-2" ? 2 : 1;
+  if (trackId !== "hsk-1" && trackId !== "hsk-2" && trackId !== "hsk-3") return null;
+  const hskLevel = trackId === "hsk-3" ? 3 : trackId === "hsk-2" ? 2 : 1;
   return (
     hskUnitCheckpoints.find((cp) => cp.hskLevel === hskLevel && cp.endLessonNumber === lessonNumber) ?? null
   );

@@ -647,6 +647,30 @@
 
 .learn-inline-voice {
   margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.learn-tip-example {
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(255, 250, 240, 0.72);
+  border: 1px solid rgba(192, 57, 43, 0.16);
+}
+
+.learn-note p.learn-tip-example-zh {
+  margin: 0;
+  font-size: 18px;
+  line-height: 2.1;
+  font-weight: 500;
+}
+
+.learn-note p.learn-tip-example-en {
+  margin: 2px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5c5346;
 }
 
 .learn-back {
@@ -1643,7 +1667,7 @@
     gap: 9px;
   }
 
-  .learn-words button {
+  .learn-words .learn-word-face {
     min-height: 190px;
     padding: 12px;
   }
@@ -2576,6 +2600,205 @@
 
 .learn-py-syllable {
   margin-right: 4px;
+}
+
+/* My Word Bank — Saved Words Review Deck on /learn */
+.learn-wordbank {
+  margin: 26px 0 34px;
+  padding: 22px 24px;
+  border-radius: 6px 20px 20px 6px;
+  border: 1px solid #cdbfa9;
+  border-left: 5px solid #175a67;
+  background: #fffcf5;
+  box-shadow: 3px 4px 0 rgba(79, 57, 36, 0.09);
+}
+
+.learn-wordbank-empty {
+  border-left-color: #b88950;
+  background: #faf5e9;
+}
+
+.learn-wordbank-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.learn-wordbank-head h3 {
+  font: 22px/1.25 Georgia, serif;
+  color: #28261f;
+  margin-top: 4px;
+}
+
+.learn-wordbank-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.learn-wordbank-empty-copy {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #5b5245;
+}
+
+.learn-wordbank-body {
+  margin-top: 18px;
+}
+
+.learn-wordbank-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.learn-wordbank-controls .learn-mode-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.learn-wordbank-controls .learn-mode-tabs button,
+.learn-wordbank-controls .learn-toggle,
+.learn-wordbank-controls .learn-mini-btn {
+  height: 36px;
+  min-height: 36px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
+.learn-wordbank-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  grid-auto-columns: minmax(175px, 195px);
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x proximity;
+}
+
+.learn-wordbank-grid .learn-wordbank-slot {
+  scroll-snap-align: start;
+}
+
+.learn-wordbank-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.learn-wordbank-page-info {
+  font-size: 12px;
+  font-weight: 700;
+  color: #665e50;
+}
+
+.learn-wordbank-slot,
+.learn-word-slot {
+  position: relative;
+  isolation: isolate;
+}
+
+.learn-words button.learn-word-save-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 20;
+  transform: translateZ(20px);
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  width: auto;
+  min-height: 0;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid #b88950;
+  background: #fffcf5;
+  color: #3d352a;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(40, 32, 20, 0.1);
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease, transform 0.14s ease;
+}
+
+.learn-words button.learn-word-save-btn:hover {
+  border-color: #bd4938;
+  color: #bd4938;
+  background: #fff6e5;
+  transform: translateZ(20px) scale(1.04);
+}
+
+.learn-words button.learn-word-save-btn-saved {
+  background: #28261f;
+  border-color: #28261f;
+  color: #f6dfac;
+}
+
+.learn-words button.learn-word-save-btn-saved:hover {
+  background: #3d352a;
+  border-color: #3d352a;
+  color: #fffaf0;
+}
+
+.learn-wordbank-slot .learn-word-face {
+  min-height: 170px;
+  padding: 18px 14px;
+  border-radius: 5px 16px 16px 5px;
+  border-color: #cdbfa9;
+  border-left: 3px solid #175a67;
+  background-color: #fbf7ec;
+  box-shadow: 2px 3px 0 rgba(91, 67, 42, 0.08);
+}
+
+.learn-wordbank-slot .learn-word-face-back {
+  background-color: #f6dfac;
+  border-color: #28261f;
+  border-left-color: #28261f;
+}
+
+.learn-wordbank-remove {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 20;
+  transform: translateZ(20px);
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid #d5cbb9;
+  background: rgba(255, 252, 245, 0.92);
+  color: #665e50;
+  font-size: 15px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.learn-wordbank-remove:hover {
+  background: #bd4938;
+  border-color: #bd4938;
+  color: #fffaf0;
+}
+
+.learn-wordbank-audio {
+  margin-top: 16px;
 }
 
 .learn-exercise-speaker-bubble {

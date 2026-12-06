@@ -12,7 +12,7 @@ import { readFileSync } from 'node:fs';
 import { Prisma } from '../generated/prisma/client';
 import { allCourseLessons, courseTracks, type CourseTrackId } from '../lib/chinese-course';
 import { buildCourseVocabularyEntries } from '../lib/course-vocabulary';
-import { hskUnitCheckpoints } from '../lib/hsk-unit-checkpoints';
+import { getHskCheckpointCategory, hskUnitCheckpoints } from '../lib/hsk-unit-checkpoints';
 import { prismadb } from '../lib/prismadb';
 
 config({ path: ['.env.local', '.env'], quiet: true });
@@ -31,12 +31,16 @@ const AUDIO_MANIFESTS: Array<{ trackId: CourseTrackId; path: string }> = [
   { trackId: 'hsk-3', path: 'content/course/hsk-3/audio-manifest.json' },
 ].filter((item) => !requestedTrack || item.trackId === requestedTrack);
 
+const lessonSlug = process.argv.find((arg) => arg.startsWith('--lesson='))?.slice('--lesson='.length);
+
 async function syncLessons() {
   const lessonsToSync = requestedTrack
     ? allCourseLessons.filter((l) => (l.trackId ?? 'elementary-1') === requestedTrack)
     : allCourseLessons;
 
-  for (const lesson of lessonsToSync) {
+  const selected = lessonSlug ? lessonsToSync.filter(lesson => lesson.slug === lessonSlug) : lessonsToSync;
+  if (lessonSlug && selected.length !== 1) throw new Error('Unknown lesson');
+  for (const lesson of selected) {
     const trackId: CourseTrackId = lesson.trackId ?? 'elementary-1';
     const unitTitle =
       courseTracks[trackId]?.units.find((u) => u.number === lesson.unitNumber)?.title ?? '';
@@ -209,25 +213,22 @@ async function syncVocabulary() {
 }
 
 async function syncUnitCheckpoints(): Promise<number> {
-  if (requestedTrack && !['hsk-1', 'hsk-2'].includes(requestedTrack)) {
+  if (requestedTrack && !['hsk-1', 'hsk-2', 'hsk-3'].includes(requestedTrack)) {
     return 0;
   }
 
-  const category = await prismadb.examCategory.upsert({
-    where: { slug: 'hsk-1-2' },
-    create: {
-      name: 'HSK 1–2 Foundations',
-      slug: 'hsk-1-2',
-      description:
-        'Beginner HSK mock exams and drills covering everyday Mandarin, tones, and core 300 words.',
-      hskLevel: 1,
-    },
-    update: {},
-    select: { id: true },
-  });
-
   const checkpoints = hskUnitCheckpoints.filter(checkpoint => !requestedTrack || `hsk-${checkpoint.hskLevel}` === requestedTrack);
+  const categories = new Map<string, { id: string }>();
   for (const checkpoint of checkpoints) {
+    const categoryData = getHskCheckpointCategory(checkpoint.hskLevel);
+    if (checkpoint.categorySlug !== categoryData.slug) throw new Error('Checkpoint category does not match its HSK level');
+    let category = categories.get(categoryData.slug);
+    if (!category) {
+      category = await prismadb.examCategory.upsert({
+        where: { slug: categoryData.slug }, create: categoryData, update: {}, select: { id: true },
+      });
+      categories.set(categoryData.slug, category);
+    }
     const exam = await prismadb.exam.upsert({
       where: { slug: checkpoint.slug },
       create: {
@@ -318,6 +319,7 @@ async function main() {
     return;
   }
   await syncLessons();
+  if (lessonSlug) return;
   await syncAudio();
   await syncVocabulary();
   const unitCheckpointsCount = await syncUnitCheckpoints();

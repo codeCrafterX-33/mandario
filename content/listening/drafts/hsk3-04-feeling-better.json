@@ -1,0 +1,94 @@
+{
+  "title": "A shorter walk",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-feel-better-day-by-day",
+  "audioKey": "dialogue:hsk3-04-feeling-better",
+  "targetSeconds": 55,
+  "lines": [
+    [
+      "Lin",
+      "你昨天又去跑步了吗？今天身体怎么样？",
+      "Nǐ zuótiān yòu qù pǎobù le ma? Jīntiān shēntǐ zěnmeyàng?",
+      "Did you go running again yesterday? How are you feeling today?"
+    ],
+    [
+      "Chen",
+      "没有，我感冒了，昨天在家休息了一天。",
+      "Méiyǒu, wǒ gǎnmào le, zuótiān zài jiā xiūxi le yì tiān.",
+      "No. I caught a cold and rested at home all day yesterday."
+    ],
+    [
+      "Lin",
+      "现在还发烧吗？要不要请假？",
+      "Xiànzài hái fāshāo ma? Yào bu yào qǐngjià?",
+      "Do you still have a fever? Do you need to take time off?"
+    ],
+    [
+      "Chen",
+      "不发烧了，也不请假，可是腿还有一点儿疼。",
+      "Bù fāshāo le, yě bù qǐngjià, kěshì tuǐ hái yǒu yìdiǎnr téng.",
+      "The fever is gone and I don't need time off, but my legs still hurt a little."
+    ],
+    [
+      "Lin",
+      "那今天别跑步了。我们慢慢走十分钟吧。",
+      "Nà jīntiān bié pǎobù le. Wǒmen mànmàn zǒu shí fēnzhōng ba.",
+      "Then don't run today. Let's walk slowly for ten minutes."
+    ],
+    [
+      "Chen",
+      "我以前每天锻炼半个小时，现在走十分钟就可以了。",
+      "Wǒ yǐqián měitiān duànliàn bàn ge xiǎoshí, xiànzài zǒu shí fēnzhōng jiù kěyǐ le.",
+      "I used to exercise for half an hour every day. For now, ten minutes of walking is enough."
+    ],
+    [
+      "Lin",
+      "对，身体舒服一点儿以后再跑，别着急。",
+      "Duì, shēntǐ shūfu yìdiǎnr yǐhòu zài pǎo, bié zháojí.",
+      "Right. Run again when you feel a little better. There's no rush."
+    ],
+    [
+      "Chen",
+      "好，谢谢你的帮助。我们下午三点出发吧。",
+      "Hǎo, xièxie nǐ de bāngzhù. Wǒmen xiàwǔ sān diǎn chūfā ba.",
+      "Okay, thanks for caring about me. Let's leave at three this afternoon."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What did Chen do yesterday?",
+      "options": [
+        "Rested at home",
+        "Ran for half an hour",
+        "Went to work"
+      ],
+      "answer": 0,
+      "cue": "Chen says what happened after catching a cold.",
+      "line": 1
+    },
+    {
+      "prompt": "Which problem remains today?",
+      "options": [
+        "A fever",
+        "A little leg pain",
+        "An earache"
+      ],
+      "answer": 1,
+      "cue": "Chen contrasts 不发烧了 with what still hurts.",
+      "line": 3
+    },
+    {
+      "prompt": "What is today’s exercise plan?",
+      "options": [
+        "Thirty minutes of running",
+        "Thirty minutes of walking",
+        "Ten minutes of slow walking"
+      ],
+      "answer": 2,
+      "cue": "Listen to Lin’s replacement plan and Chen’s agreement.",
+      "line": 4
+    }
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

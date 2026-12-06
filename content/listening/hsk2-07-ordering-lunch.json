@@ -1,0 +1,135 @@
+{
+  "title": "Ordering lunch",
+  "prerequisite": "hsk2-a-table-for-friends",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-07-ordering-lunch",
+  "targetSeconds": 53,
+  "lines": [
+    [
+      "Lin",
+      "欢迎！请坐。我们这儿的面条和鱼都很好吃，您想吃什么？",
+      "Huānyíng! Qǐng zuò. Wǒmen zhèr de miàntiáo hé yú dōu hěn hǎochī, nín xiǎng chī shénme?",
+      "Welcome! Please have a seat. Our noodles and fish are both very good. What would you like to eat?"
+    ],
+    [
+      "Chen",
+      "我想吃一碗面条。我朋友一会儿来，她想吃米饭。",
+      "Wǒ xiǎng chī yì wǎn miàntiáo. Wǒ péngyou yíhuìr lái, tā xiǎng chī mǐfàn.",
+      "I'd like a bowl of noodles. My friend will be here shortly, and she'd like rice."
+    ],
+    [
+      "Lin",
+      "好，一碗面条，一碗米饭。除了这些以外，还要什么菜？",
+      "Hǎo, yì wǎn miàntiáo, yì wǎn mǐfàn. Chúle zhèxiē yǐwài, hái yào shénme cài?",
+      "Okay, one bowl of noodles and one bowl of rice. Apart from those, what dishes would you like?"
+    ],
+    [
+      "Chen",
+      "我想要鱼。你们这儿的羊肉怎么样？她喜欢吃羊肉。",
+      "Wǒ xiǎng yào yú. Nǐmen zhèr de yángròu zěnmeyàng? Tā xǐhuan chī yángròu.",
+      "I'd like fish. How is your lamb? She likes lamb."
+    ],
+    [
+      "Lin",
+      "羊肉很好吃，今天的鱼也很好。两个人吃一个菜就可以了。",
+      "Yángròu hěn hǎochī, jīntiān de yú yě hěn hǎo. Liǎng ge rén chī yí ge cài jiù kěyǐ le.",
+      "The lamb is very good, and today's fish is good too. One dish is enough for two people."
+    ],
+    [
+      "Chen",
+      "那不要鱼了，要羊肉吧。她来了我们一起吃。",
+      "Nà bú yào yú le, yào yángròu ba. Tā lái le wǒmen yìqǐ chī.",
+      "Then we'll have lamb instead of fish. We'll eat together when she gets here."
+    ],
+    [
+      "Lin",
+      "好的。喝的呢？我们有茶、牛奶和咖啡。",
+      "Hǎo de. Hē de ne? Wǒmen yǒu chá, niúnǎi hé kāfēi.",
+      "Of course. What about drinks? We have tea, milk, and coffee."
+    ],
+    [
+      "Chen",
+      "请给我们两杯茶。我朋友不喝咖啡，我也想喝茶。",
+      "Qǐng gěi wǒmen liǎng bēi chá. Wǒ péngyou bù hē kāfēi, wǒ yě xiǎng hē chá.",
+      "Two cups of tea, please. My friend doesn't drink coffee, and I'd like tea too."
+    ],
+    [
+      "Lin",
+      "好，我再说一下：面条、米饭、羊肉，还有两杯茶。",
+      "Hǎo, wǒ zài shuō yíxià: miàntiáo, mǐfàn, yángròu, hái yǒu liǎng bēi chá.",
+      "Okay, let me repeat that: noodles, rice, lamb, and two cups of tea."
+    ],
+    [
+      "Chen",
+      "对，谢谢！我现在给她打个电话，告诉她我已经到了。",
+      "Duì, xièxie! Wǒ xiànzài gěi tā dǎ ge diànhuà, gàosu tā wǒ yǐjīng dào le.",
+      "That's right, thank you! I'll call her now and tell her I'm already here."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Who is Chen ordering lunch for?",
+      "options": [
+        "His whole class",
+        "Only himself",
+        "Himself and a friend"
+      ],
+      "answer": 2,
+      "cue": "Listen to who will arrive soon and how many people Lin mentions.",
+      "line": 1
+    },
+    {
+      "prompt": "Which shared dish is in the final order?",
+      "options": [
+        "Lamb",
+        "Fish",
+        "Eggs"
+      ],
+      "answer": 0,
+      "cue": "Chen first asks about fish. Listen to what replaces it.",
+      "line": 5
+    },
+    {
+      "prompt": "Why does Chen choose tea for both of them?",
+      "options": [
+        "The café has no coffee.",
+        "His friend does not drink coffee, and he wants tea too.",
+        "Tea is the cheapest drink."
+      ],
+      "answer": 1,
+      "cue": "Listen to Chen's explanation just after ordering two cups.",
+      "line": 7
+    }
+  ],
+  "starts": [
+    0,
+    6.21,
+    11.58,
+    17.2,
+    22.49,
+    27.5,
+    31.97,
+    37.14,
+    42.75,
+    49.04
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-07-ordering-lunch-line-01",
+    "dialogue:hsk2-07-ordering-lunch-line-02",
+    "dialogue:hsk2-07-ordering-lunch-line-03",
+    "dialogue:hsk2-07-ordering-lunch-line-04",
+    "dialogue:hsk2-07-ordering-lunch-line-05",
+    "dialogue:hsk2-07-ordering-lunch-line-06",
+    "dialogue:hsk2-07-ordering-lunch-line-07",
+    "dialogue:hsk2-07-ordering-lunch-line-08",
+    "dialogue:hsk2-07-ordering-lunch-line-09",
+    "dialogue:hsk2-07-ordering-lunch-line-10"
+  ],
+  "preListen": [
+    {
+      "chinese": "一会儿",
+      "pinyin": "yíhuìr",
+      "english": "A little while. 一会儿见 means “see you shortly”."
+    }
+  ]
+}

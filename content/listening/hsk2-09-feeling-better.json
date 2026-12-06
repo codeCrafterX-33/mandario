@@ -1,0 +1,112 @@
+{
+  "title": "A call from school",
+  "prerequisite": "hsk2-feeling-better",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-09-feeling-better",
+  "targetSeconds": 55,
+  "lines": [
+    [
+      "Lin",
+      "你今天怎么没来学校？我已经到教室了，没有看见你，就给你打个电话。",
+      "Nǐ jīntiān zěnme méi lái xuéxiào? Wǒ yǐjīng dào jiàoshì le, méiyǒu kànjiàn nǐ, jiù gěi nǐ dǎ ge diànhuà.",
+      "Why haven't you come to school today? I'm already in the classroom. I didn't see you, so I thought I'd call."
+    ],
+    [
+      "Chen",
+      "我还在家。因为昨天晚上睡得很少，所以今天非常累，不想出门。",
+      "Wǒ hái zài jiā. Yīnwèi zuótiān wǎnshang shuì de hěn shǎo, suǒyǐ jīntiān fēicháng lèi, bù xiǎng chū mén.",
+      "I'm still at home. I slept very little last night, so I'm very tired today and don't feel like going out."
+    ],
+    [
+      "Lin",
+      "你生病了吗？身体哪儿不舒服？要不要去医院看看？",
+      "Nǐ shēngbìng le ma? Shēntǐ nǎr bù shūfu? Yào bu yào qù yīyuàn kàn kan?",
+      "Are you ill? Where do you feel uncomfortable? Would you like to go to the hospital to get checked?"
+    ],
+    [
+      "Chen",
+      "没生病，就是眼睛很累。昨天看电视看得太晚了，今天六点就起床了。",
+      "Méi shēngbìng, jiù shì yǎnjing hěn lèi. Zuótiān kàn diànshì kàn de tài wǎn le, jīntiān liù diǎn jiù qǐchuáng le.",
+      "I'm not ill; my eyes are just very tired. I watched television too late last night and got up as early as six today."
+    ],
+    [
+      "Lin",
+      "那别看电视了，先喝点儿水，休息一下吧。你吃早饭了吗？",
+      "Nà bié kàn diànshì le, xiān hē diǎnr shuǐ, xiūxi yíxià ba. Nǐ chī zǎofàn le ma?",
+      "Then stop watching television, have some water, and rest for a while. Have you had breakfast?"
+    ],
+    [
+      "Chen",
+      "吃了，还喝了一杯牛奶。我上午想在家睡一个小时。下午有课吗？",
+      "Chī le, hái hē le yì bēi niúnǎi. Wǒ shàngwǔ xiǎng zài jiā shuì yí ge xiǎoshí. Xiàwǔ yǒu kè ma?",
+      "Yes, and I had a glass of milk too. I'd like to sleep for an hour at home this morning. Is there a class this afternoon?"
+    ],
+    [
+      "Lin",
+      "有，下午两点开始。我中午给你打电话，告诉你上午老师说了什么。",
+      "Yǒu, xiàwǔ liǎng diǎn kāishǐ. Wǒ zhōngwǔ gěi nǐ dǎ diànhuà, gàosu nǐ shàngwǔ lǎoshī shuō le shénme.",
+      "Yes, it starts at two in the afternoon. I'll call you at noon and tell you what the teacher said this morning."
+    ],
+    [
+      "Chen",
+      "谢谢！你对我真好。我先休息，下午身体舒服一点儿就去学校。",
+      "Xièxie! Nǐ duì wǒ zhēn hǎo. Wǒ xiān xiūxi, xiàwǔ shēntǐ shūfu yìdiǎnr jiù qù xuéxiào.",
+      "Thank you! You're so kind to me. I'll rest first, and if I feel a little better this afternoon, I'll go to school."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Why has Chen stayed at home this morning?",
+      "options": [
+        "He has to cook for his family.",
+        "He has already finished all his classes.",
+        "He is very tired after sleeping too little."
+      ],
+      "answer": 2,
+      "cue": "Listen to the reason Chen gives using 因为 and 所以.",
+      "line": 1
+    },
+    {
+      "prompt": "What does Chen plan to do this morning?",
+      "options": [
+        "Sleep for an hour",
+        "Buy a television",
+        "Go swimming with Lin"
+      ],
+      "answer": 0,
+      "cue": "Listen to the action Chen names just before asking about the afternoon class.",
+      "line": 5
+    },
+    {
+      "prompt": "How does Lin offer to help?",
+      "options": [
+        "Bring Chen some medicine",
+        "Call and explain what the teacher said",
+        "Change the afternoon class time"
+      ],
+      "answer": 1,
+      "cue": "Listen to what Lin promises to do at noon.",
+      "line": 6
+    }
+  ],
+  "starts": [
+    0,
+    6.03,
+    13.78,
+    18.69,
+    26.66,
+    32.6,
+    39.95,
+    46.35
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-09-feeling-better-line-01",
+    "dialogue:hsk2-09-feeling-better-line-02",
+    "dialogue:hsk2-09-feeling-better-line-03",
+    "dialogue:hsk2-09-feeling-better-line-04",
+    "dialogue:hsk2-09-feeling-better-line-05",
+    "dialogue:hsk2-09-feeling-better-line-06",
+    "dialogue:hsk2-09-feeling-better-line-07",
+    "dialogue:hsk2-09-feeling-better-line-08"
+  ]
+}

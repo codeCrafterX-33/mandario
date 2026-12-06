@@ -524,7 +524,9 @@
         "meaning": "do not rush",
         "hint": "着 is zháo here, not the state particle zhe."
       }
-    ]
+    ],
+    "tipAudioPinyin": "Zhǔnbèi hǎo. Zhǔnbèi de hǎo.",
+    "tipAudioEnglish": "Ready / prepared. Prepared well."
   },
   "pattern": {
     "formula": "Person + 已经 + verb + 好 + object + 了",

@@ -57,7 +57,9 @@
     ],
     "tipTitle": "Hear the puff of air on 他 (tā) vs. 的 (de)",
     "tipBody": "In Mandarin, b/d/zh are unaspirated (no breath puff) while p/t/ch release a crisp burst of air. Also listen for 不 (bù) rising to bú before 4th-tone 是 in 不是 (bú shì).",
-    "tipAudioText": "他不是老师。"
+    "tipAudioText": "他不是老师。",
+    "tipAudioPinyin": "Tā bú shì lǎoshī.",
+    "tipAudioEnglish": "He is not a teacher."
   },
   "words": [
     {
@@ -66,7 +68,11 @@
       "pos": "pron.",
       "meaning": "he, him",
       "hint": "1st tone. Left radical 亻 (person).",
-      "example": { "zh": "他是我的朋友。", "pinyin": "Tā shì wǒ de péngyou.", "en": "He is my friend." }
+      "example": {
+        "zh": "他是我的朋友。",
+        "pinyin": "Tā shì wǒ de péngyou.",
+        "en": "He is my friend."
+      }
     },
     {
       "hanzi": "她",
@@ -74,16 +80,26 @@
       "pos": "pron.",
       "meaning": "she, her",
       "hint": "Same pronunciation as 他 (tā), written with 女 (woman) on the left.",
-      "example": { "zh": "她不是老师。", "pinyin": "Tā bú shì lǎoshī.", "en": "She is not a teacher." }
+      "example": {
+        "zh": "她不是老师。",
+        "pinyin": "Tā bú shì lǎoshī.",
+        "en": "She is not a teacher."
+      }
     },
     {
       "hanzi": "我们",
       "pinyin": "wǒmen",
-      "acceptedPinyin": ["wǒmén"],
+      "acceptedPinyin": [
+        "wǒmén"
+      ],
       "pos": "pron.",
       "meaning": "we, us",
       "hint": "Add 们 to turn 我, 你, or 他 into plural.",
-      "example": { "zh": "我们也是学生。", "pinyin": "Wǒmen yě shì xuésheng.", "en": "We are also students." }
+      "example": {
+        "zh": "我们也是学生。",
+        "pinyin": "Wǒmen yě shì xuésheng.",
+        "en": "We are also students."
+      }
     },
     {
       "hanzi": "是",
@@ -91,34 +107,56 @@
       "pos": "v.",
       "meaning": "to be (am, is, are)",
       "hint": "4th tone. Links nouns and roles (我是学生), not standalone adjectives.",
-      "example": { "zh": "我是学生。", "pinyin": "Wǒ shì xuésheng.", "en": "I am a student." }
+      "example": {
+        "zh": "我是学生。",
+        "pinyin": "Wǒ shì xuésheng.",
+        "en": "I am a student."
+      }
     },
     {
       "hanzi": "不",
       "pinyin": "bù",
-      "acceptedPinyin": ["bú"],
+      "acceptedPinyin": [
+        "bú"
+      ],
       "pos": "adv.",
       "meaning": "not, no",
       "hint": "Negates verbs and adjectives; shifts to bú before a 4th tone.",
-      "example": { "zh": "我不是老师。", "pinyin": "Wǒ bú shì lǎoshī.", "en": "I am not a teacher." }
+      "example": {
+        "zh": "我不是老师。",
+        "pinyin": "Wǒ bú shì lǎoshī.",
+        "en": "I am not a teacher."
+      }
     },
     {
       "hanzi": "吗",
       "pinyin": "ma",
-      "acceptedPinyin": ["mā"],
+      "acceptedPinyin": [
+        "mā"
+      ],
       "pos": "part.",
       "meaning": "yes/no question marker",
       "hint": "Neutral tone at the end of a statement turns it into a yes/no question.",
-      "example": { "zh": "你是学生吗？", "pinyin": "Nǐ shì xuésheng ma?", "en": "Are you a student?" }
+      "example": {
+        "zh": "你是学生吗？",
+        "pinyin": "Nǐ shì xuésheng ma?",
+        "en": "Are you a student?"
+      }
     },
     {
       "hanzi": "呢",
       "pinyin": "ne",
-      "acceptedPinyin": ["né"],
+      "acceptedPinyin": [
+        "né"
+      ],
       "pos": "part.",
       "meaning": "and what about…? (follow-up)",
       "hint": "Neutral tone. Bounces the previous question back: 你呢？",
-      "example": { "zh": "我是学生，你呢？", "pinyin": "Wǒ shì xuésheng, nǐ ne?", "en": "I'm a student; how about you?" }
+      "example": {
+        "zh": "我是学生，你呢？",
+        "pinyin": "Wǒ shì xuésheng, nǐ ne?",
+        "en": "I'm a student; how about you?"
+      }
     },
     {
       "hanzi": "也",
@@ -126,16 +164,26 @@
       "pos": "adv.",
       "meaning": "also, too",
       "hint": "3rd tone. Always sits right before the verb or adjective (我也…).",
-      "example": { "zh": "我也是学生。", "pinyin": "Wǒ yě shì xuésheng.", "en": "I am also a student." }
+      "example": {
+        "zh": "我也是学生。",
+        "pinyin": "Wǒ yě shì xuésheng.",
+        "en": "I am also a student."
+      }
     },
     {
       "hanzi": "的",
       "pinyin": "de",
-      "acceptedPinyin": ["dé"],
+      "acceptedPinyin": [
+        "dé"
+      ],
       "pos": "part.",
       "meaning": "possessive / modifier ('s)",
       "hint": "Neutral tone: 我的老师 (my teacher), 你的名字 (your name).",
-      "example": { "zh": "她是我的朋友。", "pinyin": "Tā shì wǒ de péngyou.", "en": "She is my friend." }
+      "example": {
+        "zh": "她是我的朋友。",
+        "pinyin": "Tā shì wǒ de péngyou.",
+        "en": "She is my friend."
+      }
     },
     {
       "hanzi": "老师",
@@ -143,34 +191,56 @@
       "pos": "n.",
       "meaning": "teacher",
       "hint": "3rd tone + 1st tone.",
-      "example": { "zh": "林安是我们的老师。", "pinyin": "Lín Ān shì wǒmen de lǎoshī.", "en": "Lin An is our teacher." }
+      "example": {
+        "zh": "林安是我们的老师。",
+        "pinyin": "Lín Ān shì wǒmen de lǎoshī.",
+        "en": "Lin An is our teacher."
+      }
     },
     {
       "hanzi": "学生",
       "pinyin": "xuésheng",
-      "acceptedPinyin": ["xuéshēng"],
+      "acceptedPinyin": [
+        "xuéshēng"
+      ],
       "pos": "n.",
       "meaning": "student",
       "hint": "2nd tone + neutral tone.",
-      "example": { "zh": "他是学生吗？", "pinyin": "Tā shì xuésheng ma?", "en": "Is he a student?" }
+      "example": {
+        "zh": "他是学生吗？",
+        "pinyin": "Tā shì xuésheng ma?",
+        "en": "Is he a student?"
+      }
     },
     {
       "hanzi": "朋友",
       "pinyin": "péngyou",
-      "acceptedPinyin": ["péngyǒu"],
+      "acceptedPinyin": [
+        "péngyǒu"
+      ],
       "pos": "n.",
       "meaning": "friend",
       "hint": "2nd tone + neutral tone.",
-      "example": { "zh": "高明是我的好朋友。", "pinyin": "Gāo Míng shì wǒ de hǎo péngyou.", "en": "Gao Ming is my good friend." }
+      "example": {
+        "zh": "高明是我的好朋友。",
+        "pinyin": "Gāo Míng shì wǒ de hǎo péngyou.",
+        "en": "Gao Ming is my good friend."
+      }
     },
     {
       "hanzi": "谁",
       "pinyin": "shéi",
-      "acceptedPinyin": ["shuí"],
+      "acceptedPinyin": [
+        "shuí"
+      ],
       "pos": "pron.",
       "meaning": "who, whom",
       "hint": "Stays in the answer slot: 他是谁？(Who is he?).",
-      "example": { "zh": "她是谁？", "pinyin": "Tā shì shéi?", "en": "Who is she?" }
+      "example": {
+        "zh": "她是谁？",
+        "pinyin": "Tā shì shéi?",
+        "en": "Who is she?"
+      }
     },
     {
       "hanzi": "哪",
@@ -178,7 +248,11 @@
       "pos": "pron.",
       "meaning": "which",
       "hint": "3rd tone (with 口 radical). Combine with 国人: 哪国人.",
-      "example": { "zh": "你是哪国人？", "pinyin": "Nǐ shì nǎ guó rén?", "en": "Which country are you from?" }
+      "example": {
+        "zh": "你是哪国人？",
+        "pinyin": "Nǐ shì nǎ guó rén?",
+        "en": "Which country are you from?"
+      }
     },
     {
       "hanzi": "中国",
@@ -186,7 +260,11 @@
       "pos": "n.",
       "meaning": "China",
       "hint": "1st tone + 2nd tone. Add 人 for 中国人 (Chinese person).",
-      "example": { "zh": "林安是中国人。", "pinyin": "Lín Ān shì Zhōngguó rén.", "en": "Lin An is Chinese." }
+      "example": {
+        "zh": "林安是中国人。",
+        "pinyin": "Lín Ān shì Zhōngguó rén.",
+        "en": "Lin An is Chinese."
+      }
     },
     {
       "hanzi": "人",
@@ -194,25 +272,41 @@
       "pos": "n.",
       "meaning": "person, people",
       "hint": "2nd tone: rén. Combine with country names: 中国人, 美国人.",
-      "example": { "zh": "他是一个好人。", "pinyin": "Tā shì yí gè hǎo rén.", "en": "He is a good person." }
+      "example": {
+        "zh": "他是一个好人。",
+        "pinyin": "Tā shì yí gè hǎo rén.",
+        "en": "He is a good person."
+      }
     },
     {
       "hanzi": "先生",
       "pinyin": "xiānsheng",
-      "acceptedPinyin": ["xiānshēng"],
+      "acceptedPinyin": [
+        "xiānshēng"
+      ],
       "pos": "n.",
       "meaning": "Mr., sir, husband",
       "hint": "1st tone + light neutral sheng. Placed after a surname: 高先生.",
-      "example": { "zh": "高先生是我的朋友。", "pinyin": "Gāo xiānsheng shì wǒ de péngyou.", "en": "Mr. Gao is my friend." }
+      "example": {
+        "zh": "高先生是我的朋友。",
+        "pinyin": "Gāo xiānsheng shì wǒ de péngyou.",
+        "en": "Mr. Gao is my friend."
+      }
     },
     {
       "hanzi": "小姐",
       "pinyin": "xiǎojiě",
-      "acceptedPinyin": ["xiáojiě"],
+      "acceptedPinyin": [
+        "xiáojiě"
+      ],
       "pos": "n.",
       "meaning": "Miss, young lady",
       "hint": "Two 3rd tones — spoken xiáojiě. Placed after a surname: 林小姐.",
-      "example": { "zh": "林小姐是中国人。", "pinyin": "Lín xiǎojiě shì Zhōngguórén.", "en": "Miss Lin is Chinese." }
+      "example": {
+        "zh": "林小姐是中国人。",
+        "pinyin": "Lín xiǎojiě shì Zhōngguórén.",
+        "en": "Miss Lin is Chinese."
+      }
     }
   ],
   "grammar": [
@@ -222,8 +316,16 @@
       "formula": "Subject + 是 / 不是 + [Noun / Nationality]",
       "summary": "Use 是 to link a subject to a role or nationality (我是学生, 他是中国人), and negate with 不是 (bú shì).",
       "examples": [
-        { "zh": "我是学生。", "pinyin": "Wǒ shì xuésheng.", "en": "I am a student." },
-        { "zh": "他不是老师。", "pinyin": "Tā bú shì lǎoshī.", "en": "He is not a teacher." }
+        {
+          "zh": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "en": "I am a student."
+        },
+        {
+          "zh": "他不是老师。",
+          "pinyin": "Tā bú shì lǎoshī.",
+          "en": "He is not a teacher."
+        }
       ],
       "watchOut": "Do not put 是 before adjectives like 高兴 or 好 — say 我很高兴, not *我是很高兴."
     },
@@ -233,8 +335,16 @@
       "formula": "[Statement] + 吗？  |  [Topic] + 呢？",
       "summary": "Add 吗 to turn a statement into a yes/no question. When a question already uses 谁 (who) or 哪 (which), never add 吗. Use 呢 to bounce a question back.",
       "examples": [
-        { "zh": "你是老师吗？", "pinyin": "Nǐ shì lǎoshī ma?", "en": "Are you a teacher?" },
-        { "zh": "我是学生，你呢？", "pinyin": "Wǒ shì xuésheng, nǐ ne?", "en": "I'm a student—what about you?" }
+        {
+          "zh": "你是老师吗？",
+          "pinyin": "Nǐ shì lǎoshī ma?",
+          "en": "Are you a teacher?"
+        },
+        {
+          "zh": "我是学生，你呢？",
+          "pinyin": "Wǒ shì xuésheng, nǐ ne?",
+          "en": "I'm a student—what about you?"
+        }
       ],
       "watchOut": "Never say *你是哪国人吗？ — 哪 already makes it a question."
     },
@@ -244,8 +354,16 @@
       "formula": "[Owner] + 的 + [Person/Thing]  |  Subject + 也 + Verb",
       "summary": "Place 的 between an owner and a noun (我的朋友). For close relationships like family or friends, 的 is often dropped (我朋友). 也 always goes before the verb.",
       "examples": [
-        { "zh": "她是我的老师。", "pinyin": "Tā shì wǒ de lǎoshī.", "en": "She is my teacher." },
-        { "zh": "我也是中国人。", "pinyin": "Wǒ yě shì Zhōngguó rén.", "en": "I am also Chinese." }
+        {
+          "zh": "她是我的老师。",
+          "pinyin": "Tā shì wǒ de lǎoshī.",
+          "en": "She is my teacher."
+        },
+        {
+          "zh": "我也是中国人。",
+          "pinyin": "Wǒ yě shì Zhōngguó rén.",
+          "en": "I am also Chinese."
+        }
       ]
     }
   ],
@@ -256,26 +374,58 @@
         "id": "subject",
         "label": "Subject",
         "options": [
-          { "zh": "他", "pinyin": "Tā", "en": "He" },
-          { "zh": "她", "pinyin": "Tā", "en": "She" },
-          { "zh": "我", "pinyin": "Wǒ", "en": "I" }
+          {
+            "zh": "他",
+            "pinyin": "Tā",
+            "en": "He"
+          },
+          {
+            "zh": "她",
+            "pinyin": "Tā",
+            "en": "She"
+          },
+          {
+            "zh": "我",
+            "pinyin": "Wǒ",
+            "en": "I"
+          }
         ]
       },
       {
         "id": "copula",
         "label": "是 / 不是",
         "options": [
-          { "zh": "是", "pinyin": "shì", "en": "is / am" },
-          { "zh": "不是", "pinyin": "bú shì", "en": "is not / am not" }
+          {
+            "zh": "是",
+            "pinyin": "shì",
+            "en": "is / am"
+          },
+          {
+            "zh": "不是",
+            "pinyin": "bú shì",
+            "en": "is not / am not"
+          }
         ]
       },
       {
         "id": "role",
         "label": "Role",
         "options": [
-          { "zh": "学生", "pinyin": "xuésheng", "en": "a student" },
-          { "zh": "老师", "pinyin": "lǎoshī", "en": "a teacher" },
-          { "zh": "中国人", "pinyin": "Zhōngguó rén", "en": "Chinese" }
+          {
+            "zh": "学生",
+            "pinyin": "xuésheng",
+            "en": "a student"
+          },
+          {
+            "zh": "老师",
+            "pinyin": "lǎoshī",
+            "en": "a teacher"
+          },
+          {
+            "zh": "中国人",
+            "pinyin": "Zhōngguó rén",
+            "en": "Chinese"
+          }
         ]
       }
     ],
@@ -286,27 +436,78 @@
     "noteBody": "Notice how 不是 sounds like bú shì because 是 is a falling 4th tone."
   },
   "dialogue": [
-    { "speaker": "You", "chinese": "林安，你是中国人吗？", "pinyin": "Lín Ān, nǐ shì Zhōngguó rén ma?", "english": "Lin An, are you Chinese?", "isLearnerTurn": true },
-    { "speaker": "Lin An", "chinese": "是，我是中国人。你呢？你是哪国人？", "pinyin": "Shì, wǒ shì Zhōngguó rén. Nǐ ne? Nǐ shì nǎ guó rén?", "english": "Yes, I'm Chinese. How about you? What's your nationality?" },
-    { "speaker": "You", "chinese": "我不是中国人，我是学生。", "pinyin": "Wǒ bú shì Zhōngguó rén, wǒ shì xuésheng.", "english": "I'm not Chinese; I'm a student.", "isLearnerTurn": true }
+    {
+      "speaker": "You",
+      "chinese": "林安，你是中国人吗？",
+      "pinyin": "Lín Ān, nǐ shì Zhōngguó rén ma?",
+      "english": "Lin An, are you Chinese?",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "是，我是中国人。你呢？你是哪国人？",
+      "pinyin": "Shì, wǒ shì Zhōngguó rén. Nǐ ne? Nǐ shì nǎ guó rén?",
+      "english": "Yes, I'm Chinese. How about you? What's your nationality?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "我不是中国人，我是学生。",
+      "pinyin": "Wǒ bú shì Zhōngguó rén, wǒ shì xuésheng.",
+      "english": "I'm not Chinese; I'm a student.",
+      "isLearnerTurn": true
+    }
   ],
   "texts": [
     {
       "title": "Scene 1 · At the study table",
       "setting": "Chatting with Lin An about where you are from and whether you are both students.",
       "lines": [
-        { "speaker": "You", "chinese": "林安，你是中国人吗？", "pinyin": "Lín Ān, nǐ shì Zhōngguó rén ma?", "english": "Lin An, are you Chinese?", "isLearnerTurn": true },
-        { "speaker": "Lin An", "chinese": "是，我是中国人，也是学生。你呢？", "pinyin": "Shì, wǒ shì Zhōngguó rén, yě shì xuésheng. Nǐ ne?", "english": "Yes, I'm Chinese and also a student. And you?" },
-        { "speaker": "You", "chinese": "我也是学生！", "pinyin": "Wǒ yě shì xuésheng!", "english": "I'm a student too!", "isLearnerTurn": true }
+        {
+          "speaker": "You",
+          "chinese": "林安，你是中国人吗？",
+          "pinyin": "Lín Ān, nǐ shì Zhōngguó rén ma?",
+          "english": "Lin An, are you Chinese?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "是，我是中国人，也是学生。你呢？",
+          "pinyin": "Shì, wǒ shì Zhōngguó rén, yě shì xuésheng. Nǐ ne?",
+          "english": "Yes, I'm Chinese and also a student. And you?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我也是学生！",
+          "pinyin": "Wǒ yě shì xuésheng!",
+          "english": "I'm a student too!",
+          "isLearnerTurn": true
+        }
       ]
     },
     {
       "title": "Scene 2 · Who is that?",
       "setting": "Asking Lin An about a friend walking over to the table.",
       "lines": [
-        { "speaker": "You", "chinese": "她是谁？她是你的老师吗？", "pinyin": "Tā shì shéi? Tā shì nǐ de lǎoshī ma?", "english": "Who is she? Is she your teacher?", "isLearnerTurn": true },
-        { "speaker": "Lin An", "chinese": "她不是老师，她是我的好朋友高明。", "pinyin": "Tā bú shì lǎoshī, tā shì wǒ de hǎo péngyou Gāo Míng.", "english": "She isn't a teacher; she's my good friend Gao Ming." },
-        { "speaker": "You", "chinese": "高明，你好！认识你很高兴。", "pinyin": "Gāo Míng, nǐ hǎo! Rènshi nǐ hěn gāoxìng.", "english": "Hi, Gao Ming! Nice to meet you.", "isLearnerTurn": true }
+        {
+          "speaker": "You",
+          "chinese": "她是谁？她是你的老师吗？",
+          "pinyin": "Tā shì shéi? Tā shì nǐ de lǎoshī ma?",
+          "english": "Who is she? Is she your teacher?",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "她不是老师，她是我的好朋友高明。",
+          "pinyin": "Tā bú shì lǎoshī, tā shì wǒ de hǎo péngyou Gāo Míng.",
+          "english": "She isn't a teacher; she's my good friend Gao Ming."
+        },
+        {
+          "speaker": "You",
+          "chinese": "高明，你好！认识你很高兴。",
+          "pinyin": "Gāo Míng, nǐ hǎo! Rènshi nǐ hěn gāoxìng.",
+          "english": "Hi, Gao Ming! Nice to meet you.",
+          "isLearnerTurn": true
+        }
       ]
     }
   ],
@@ -374,15 +575,45 @@
       "prompt": "Say “He is not our teacher.”",
       "english": "He is not our teacher.",
       "tokens": [
-        { "zh": "他", "pinyin": "tā" },
-        { "zh": "不是", "pinyin": "bú shì" },
-        { "zh": "我们", "pinyin": "wǒmen" },
-        { "zh": "的", "pinyin": "de" },
-        { "zh": "老师。", "pinyin": "lǎoshī." }
+        {
+          "zh": "他",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "不是",
+          "pinyin": "bú shì"
+        },
+        {
+          "zh": "我们",
+          "pinyin": "wǒmen"
+        },
+        {
+          "zh": "的",
+          "pinyin": "de"
+        },
+        {
+          "zh": "老师。",
+          "pinyin": "lǎoshī."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3, 4],
-      "acceptedOrders": [[0, 1, 2, 4]],
-      "acceptedTexts": ["他不是我们老师。"],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedOrders": [
+        [
+          0,
+          1,
+          2,
+          4
+        ]
+      ],
+      "acceptedTexts": [
+        "他不是我们老师。"
+      ],
       "explanation": "Place 不是 before the noun phrase; 我们(的)老师 is natural both with and without 的."
     },
     {
@@ -390,13 +621,34 @@
       "prompt": "Ask someone which country they are from.",
       "english": "Which country are you from?",
       "tokens": [
-        { "zh": "你", "pinyin": "nǐ" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "哪", "pinyin": "nǎ" },
-        { "zh": "国", "pinyin": "guó" },
-        { "zh": "人？", "pinyin": "rén?" }
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "哪",
+          "pinyin": "nǎ"
+        },
+        {
+          "zh": "国",
+          "pinyin": "guó"
+        },
+        {
+          "zh": "人？",
+          "pinyin": "rén?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3, 4],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "你是哪国人？ needs no 吗 because 哪 already forms the question."
     },
     {
@@ -404,12 +656,29 @@
       "prompt": "Say “I am also a student.”",
       "english": "I am also a student.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "也", "pinyin": "yě" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "学生。", "pinyin": "xuésheng." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "也",
+          "pinyin": "yě"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "学生。",
+          "pinyin": "xuésheng."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "也 always comes right before the verb 是: 我也是学生。"
     },
     {
@@ -417,15 +686,45 @@
       "prompt": "Say “She is my good friend.”",
       "english": "She is my good friend.",
       "tokens": [
-        { "zh": "她", "pinyin": "tā" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "的", "pinyin": "de" },
-        { "zh": "好朋友。", "pinyin": "hǎo péngyou." }
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "的",
+          "pinyin": "de"
+        },
+        {
+          "zh": "好朋友。",
+          "pinyin": "hǎo péngyou."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3, 4],
-      "acceptedOrders": [[0, 1, 2, 4]],
-      "acceptedTexts": ["她是我好朋友。"],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "acceptedOrders": [
+        [
+          0,
+          1,
+          2,
+          4
+        ]
+      ],
+      "acceptedTexts": [
+        "她是我好朋友。"
+      ],
       "explanation": "我的好朋友 (or 我好朋友) links the owner and noun."
     }
   ],
@@ -439,9 +738,18 @@
       "sentenceAfter": "？",
       "englishHint": "I'm a student—what about you?",
       "options": [
-        { "text": "呢", "explanation": "Correct! 呢 bounces the previous topic back: 你呢？" },
-        { "text": "吗", "explanation": "吗 turns a whole statement into yes/no, not a short “and you?”." },
-        { "text": "的", "explanation": "的 marks possession, not a follow-up question." }
+        {
+          "text": "呢",
+          "explanation": "Correct! 呢 bounces the previous topic back: 你呢？"
+        },
+        {
+          "text": "吗",
+          "explanation": "吗 turns a whole statement into yes/no, not a short “and you?”."
+        },
+        {
+          "text": "的",
+          "explanation": "的 marks possession, not a follow-up question."
+        }
       ],
       "answer": 0
     },
@@ -454,9 +762,18 @@
       "sentenceAfter": "是中国人。",
       "englishHint": "He is also Chinese.",
       "options": [
-        { "text": "谁", "explanation": "谁 means “who”." },
-        { "text": "也", "explanation": "Yes! Adverb 也 goes right before 是." },
-        { "text": "哪", "explanation": "哪 means “which”." }
+        {
+          "text": "谁",
+          "explanation": "谁 means “who”."
+        },
+        {
+          "text": "也",
+          "explanation": "Yes! Adverb 也 goes right before 是."
+        },
+        {
+          "text": "哪",
+          "explanation": "哪 means “which”."
+        }
       ],
       "answer": 1
     },
@@ -468,9 +785,18 @@
       "audioText": "高明不是老师，他是我的朋友。",
       "englishHint": "Gao Ming is not a teacher; he is my friend.",
       "options": [
-        { "text": "The speaker's friend", "explanation": "Correct! 不是老师 (not a teacher), 我的朋友 (my friend)." },
-        { "text": "The speaker's teacher", "explanation": "Listen for 不是 (is not) right before 老师." },
-        { "text": "A stranger", "explanation": "He is introduced as 我的朋友 (my friend)." }
+        {
+          "text": "The speaker's friend",
+          "explanation": "Correct! 不是老师 (not a teacher), 我的朋友 (my friend)."
+        },
+        {
+          "text": "The speaker's teacher",
+          "explanation": "Listen for 不是 (is not) right before 老师."
+        },
+        {
+          "text": "A stranger",
+          "explanation": "He is introduced as 我的朋友 (my friend)."
+        }
       ],
       "answer": 0
     },
@@ -482,9 +808,18 @@
       "audioText": "她是哪国人？",
       "englishHint": "Which country is she from?",
       "options": [
-        { "text": "What her name is", "explanation": "That would be 她叫什么名字？." },
-        { "text": "Which country she is from", "explanation": "Yes! 哪国人 asks someone's nationality." },
-        { "text": "Whether she is a teacher", "explanation": "That would be 她是老师吗？." }
+        {
+          "text": "What her name is",
+          "explanation": "That would be 她叫什么名字？."
+        },
+        {
+          "text": "Which country she is from",
+          "explanation": "Yes! 哪国人 asks someone's nationality."
+        },
+        {
+          "text": "Whether she is a teacher",
+          "explanation": "That would be 她是老师吗？."
+        }
       ],
       "answer": 1
     },
@@ -496,9 +831,18 @@
       "speakerLine": "他是谁？",
       "englishHint": "Who is he?",
       "options": [
-        { "text": "他是我的朋友林安。", "explanation": "Perfect! Answers 谁 directly with who he is." },
-        { "text": "我是哪国人。", "explanation": "That doesn't answer who he is." },
-        { "text": "不客气。", "explanation": "不客气 is for thanking, not answering 他是谁？." }
+        {
+          "text": "他是我的朋友林安。",
+          "explanation": "Perfect! Answers 谁 directly with who he is."
+        },
+        {
+          "text": "我是哪国人。",
+          "explanation": "That doesn't answer who he is."
+        },
+        {
+          "text": "不客气。",
+          "explanation": "不客气 is for thanking, not answering 他是谁？."
+        }
       ],
       "answer": 0
     },
@@ -510,9 +854,18 @@
       "speakerLine": "你是老师吗？",
       "englishHint": "Are you a teacher?",
       "options": [
-        { "text": "我不是老师，我是学生。", "explanation": "Clear and accurate! Uses 不是 to negate and 是 to clarify." },
-        { "text": "我是老师吗？", "explanation": "Repeating 吗 turns it back into a question instead of answering." },
-        { "text": "没关系。", "explanation": "没关系 replies to an apology, not a yes/no question." }
+        {
+          "text": "我不是老师，我是学生。",
+          "explanation": "Clear and accurate! Uses 不是 to negate and 是 to clarify."
+        },
+        {
+          "text": "我是老师吗？",
+          "explanation": "Repeating 吗 turns it back into a question instead of answering."
+        },
+        {
+          "text": "没关系。",
+          "explanation": "没关系 replies to an apology, not a yes/no question."
+        }
       ],
       "answer": 0
     }
@@ -601,9 +954,18 @@
       "id": "hsk1-l2-q1",
       "prompt": "Which question asks someone's nationality correctly?",
       "options": [
-        { "text": "你是哪国人？", "explanation": "Correct! 哪 already makes it a question, so no 吗 is needed." },
-        { "text": "你是哪国人吗？", "explanation": "Trap! Never combine 哪 (which) with 吗." },
-        { "text": "你是谁国人？", "explanation": "谁 means “who”. Use 哪 (which) before 国人." }
+        {
+          "text": "你是哪国人？",
+          "explanation": "Correct! 哪 already makes it a question, so no 吗 is needed."
+        },
+        {
+          "text": "你是哪国人吗？",
+          "explanation": "Trap! Never combine 哪 (which) with 吗."
+        },
+        {
+          "text": "你是谁国人？",
+          "explanation": "谁 means “who”. Use 哪 (which) before 国人."
+        }
       ],
       "answer": 0
     },
@@ -611,9 +973,18 @@
       "id": "hsk1-l2-q2",
       "prompt": "Pick the sentence with natural Mandarin word order for “I am also a student.”",
       "options": [
-        { "text": "也是我学生。", "explanation": "也 goes after the subject and before the verb, not at the start." },
-        { "text": "我也是学生。", "explanation": "Yes! Subject (我) + 也 + verb (是) + object (学生)." },
-        { "text": "我是学生也。", "explanation": "Unlike English “too”, 也 never goes at the end of a sentence." }
+        {
+          "text": "也是我学生。",
+          "explanation": "也 goes after the subject and before the verb, not at the start."
+        },
+        {
+          "text": "我也是学生。",
+          "explanation": "Yes! Subject (我) + 也 + verb (是) + object (学生)."
+        },
+        {
+          "text": "我是学生也。",
+          "explanation": "Unlike English “too”, 也 never goes at the end of a sentence."
+        }
       ],
       "answer": 1
     },
@@ -621,9 +992,18 @@
       "id": "hsk1-l2-q3",
       "prompt": "Which character is written for “she, her”?",
       "options": [
-        { "text": "他", "explanation": "他 (with 亻) is “he, him”." },
-        { "text": "她", "explanation": "Yes! 她 uses the 女 (woman) radical on the left." },
-        { "text": "们", "explanation": "们 makes pronouns plural (我们, 他们)." }
+        {
+          "text": "他",
+          "explanation": "他 (with 亻) is “he, him”."
+        },
+        {
+          "text": "她",
+          "explanation": "Yes! 她 uses the 女 (woman) radical on the left."
+        },
+        {
+          "text": "们",
+          "explanation": "们 makes pronouns plural (我们, 他们)."
+        }
       ],
       "answer": 1
     },
@@ -631,9 +1011,18 @@
       "id": "hsk1-l2-q4",
       "prompt": "In the character 国, which stroke is written very last?",
       "options": [
-        { "text": "The bottom closing horizontal stroke", "explanation": "Yes! For enclosures like 国, write outer walls → inside 玉 → close the bottom last." },
-        { "text": "The left vertical wall", "explanation": "The left vertical wall is always stroke 1." },
-        { "text": "The inner dot", "explanation": "Finish the inside strokes before sealing the bottom wall." }
+        {
+          "text": "The bottom closing horizontal stroke",
+          "explanation": "Yes! For enclosures like 国, write outer walls → inside 玉 → close the bottom last."
+        },
+        {
+          "text": "The left vertical wall",
+          "explanation": "The left vertical wall is always stroke 1."
+        },
+        {
+          "text": "The inner dot",
+          "explanation": "Finish the inside strokes before sealing the bottom wall."
+        }
       ],
       "answer": 0
     },
@@ -641,9 +1030,18 @@
       "id": "hsk1-l2-q5",
       "prompt": "Your friend says “我是中国人。” How do you ask “And what about you?” in two words?",
       "options": [
-        { "text": "你吗？", "explanation": "吗 cannot stand directly after a pronoun like 你." },
-        { "text": "你呢？", "explanation": "Spot on! 你呢？ bounces the question back naturally." },
-        { "text": "你是？", "explanation": "你是？ is incomplete; use 你呢？." }
+        {
+          "text": "你吗？",
+          "explanation": "吗 cannot stand directly after a pronoun like 你."
+        },
+        {
+          "text": "你呢？",
+          "explanation": "Spot on! 你呢？ bounces the question back naturally."
+        },
+        {
+          "text": "你是？",
+          "explanation": "你是？ is incomplete; use 你呢？."
+        }
       ],
       "answer": 1
     },
@@ -651,9 +1049,18 @@
       "id": "hsk1-l2-q6",
       "prompt": "Read the mini-exchange: “她是你的老师吗？” — “她不是老师，她是我朋友。” Who is she?",
       "options": [
-        { "text": "A teacher", "explanation": "The reply explicitly says 她不是老师 (she is not a teacher)." },
-        { "text": "The speaker's friend", "explanation": "Correct! 她是我朋友 means “she is my friend”." },
-        { "text": "Lin An's student", "explanation": "The reply says 她是我朋友 (my friend)." }
+        {
+          "text": "A teacher",
+          "explanation": "The reply explicitly says 她不是老师 (she is not a teacher)."
+        },
+        {
+          "text": "The speaker's friend",
+          "explanation": "Correct! 她是我朋友 means “she is my friend”."
+        },
+        {
+          "text": "Lin An's student",
+          "explanation": "The reply says 她是我朋友 (my friend)."
+        }
       ],
       "answer": 1
     }

@@ -50,7 +50,7 @@ export default async function QuizzesPage() {
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-widest text-jade-700">
-                  HSK 1 & 2 Workbook Checkpoints
+                  HSK 1–3 Workbook Checkpoints
                 </p>
                 <h2 className="mt-1 text-2xl font-black tracking-tight text-ink">
                   5-Minute Unit Checkpoints

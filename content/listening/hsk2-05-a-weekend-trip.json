@@ -1,0 +1,124 @@
+{
+  "title": "A weekend trip",
+  "prerequisite": "hsk2-a-weekend-away",
+  "trackId": "hsk-2",
+  "audioKey": "dialogue:hsk2-05-a-weekend-trip",
+  "targetSeconds": 48,
+  "lines": [
+    [
+      "Lin",
+      "明天去旅游，你准备好了吗？票已经买了，我们早上八点去坐船。",
+      "Míngtiān qù lǚyóu, nǐ zhǔnbèi hǎo le ma? Piào yǐjīng mǎi le, wǒmen zǎoshang bā diǎn qù zuò chuán.",
+      "Are you ready for tomorrow’s trip? The tickets are already bought, and we will go to take the boat at eight in the morning."
+    ],
+    [
+      "Chen",
+      "准备好了。想到这次坐船，我很高兴，还想问你几个问题。",
+      "Zhǔnbèi hǎo le. Xiǎng dào zhè cì zuò chuán, wǒ hěn gāoxìng, hái xiǎng wèn nǐ jǐ ge wèntí.",
+      "Yes. I am excited about taking the boat this time, and I would like to ask you a few questions."
+    ],
+    [
+      "Lin",
+      "你没坐过船吗？我去年坐过一次，觉得很好玩。",
+      "Nǐ méi zuò guo chuán ma? Wǒ qùnián zuò guo yí cì, juéde hěn hǎowán.",
+      "Have you never taken a boat? I took one last year and thought it was fun."
+    ],
+    [
+      "Chen",
+      "我坐过两次飞机，但是没坐过船。这次想和你一起坐船去旅游。",
+      "Wǒ zuò guo liǎng cì fēijī, dànshì méi zuò guo chuán. Zhè cì xiǎng hé nǐ yìqǐ zuò chuán qù lǚyóu.",
+      "I have taken a plane twice, but never a boat. This time I would like to take a boat trip with you."
+    ],
+    [
+      "Lin",
+      "好。我们晚上住的宾馆离那儿很近，走路就可以到。",
+      "Hǎo. Wǒmen wǎnshang zhù de bīnguǎn lí nàr hěn jìn, zǒulù jiù kěyǐ dào.",
+      "Good. The hotel where we're staying is very close to there. We can walk to it."
+    ],
+    [
+      "Chen",
+      "你看过房间了吗？我想住一个小一点儿的房间。",
+      "Nǐ kàn guo fángjiān le ma? Wǒ xiǎng zhù yí ge xiǎo yìdiǎnr de fángjiān.",
+      "Have you seen the rooms? I'd like a slightly smaller room."
+    ],
+    [
+      "Lin",
+      "看过了，两个房间都不大。我的在左边，你的在右边。",
+      "Kàn guo le, liǎng ge fángjiān dōu bú dà. Wǒ de zài zuǒbian, nǐ de zài yòubian.",
+      "Yes, neither room is big. Mine is on the left and yours is on the right."
+    ],
+    [
+      "Chen",
+      "那太好了。明天我七点半到你家，我们一起走吧。",
+      "Nà tài hǎo le. Míngtiān wǒ qī diǎn bàn dào nǐ jiā, wǒmen yìqǐ zǒu ba.",
+      "That's great. I'll come to your home at seven thirty tomorrow, and we can leave together."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What will be a new experience for Chen?",
+      "options": [
+        "Taking a boat",
+        "Taking a plane",
+        "Staying at Lin's home"
+      ],
+      "answer": 0,
+      "cue": "Listen to what Chen says he has done twice and what he has never done.",
+      "line": 3
+    },
+    {
+      "prompt": "Where is Chen's hotel room?",
+      "options": [
+        "On the left",
+        "On the right",
+        "Outside the hotel"
+      ],
+      "answer": 1,
+      "cue": "Lin contrasts 我的 (mine) and 你的 (yours). Listen to the second location.",
+      "line": 6
+    },
+    {
+      "prompt": "Why can they walk to the hotel?",
+      "options": [
+        "There are no buses.",
+        "They have already missed their plane.",
+        "It is close to where they will arrive."
+      ],
+      "answer": 2,
+      "cue": "Listen to Lin's description of the hotel's distance.",
+      "line": 4
+    }
+  ],
+  "starts": [
+    0,
+    6.54,
+    12.52,
+    17.44,
+    23.75,
+    28.52,
+    34.11,
+    40.31
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk2-05-a-weekend-trip-line-01",
+    "dialogue:hsk2-05-a-weekend-trip-line-02",
+    "dialogue:hsk2-05-a-weekend-trip-line-03",
+    "dialogue:hsk2-05-a-weekend-trip-line-04",
+    "dialogue:hsk2-05-a-weekend-trip-line-05",
+    "dialogue:hsk2-05-a-weekend-trip-line-06",
+    "dialogue:hsk2-05-a-weekend-trip-line-07",
+    "dialogue:hsk2-05-a-weekend-trip-line-08"
+  ],
+  "preListen": [
+    {
+      "chinese": "半",
+      "pinyin": "bàn",
+      "english": "Half. 半个小时 is half an hour; after a clock hour, 半 means half past."
+    },
+    {
+      "chinese": "小一点儿",
+      "pinyin": "xiǎo yìdiǎnr",
+      "english": "A little smaller. After an adjective, 一点儿 can express a small difference."
+    }
+  ]
+}

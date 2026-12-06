@@ -60,7 +60,9 @@
     ],
     "tipTitle": "Tone sandhi trick in 你好",
     "tipBody": "We write nǐ hǎo, but when two third tones sit side by side, the first one rises like a second tone: ní hǎo. Listen to 你好 as a whole phrase.",
-    "tipAudioText": "你好"
+    "tipAudioText": "你好",
+    "tipAudioPinyin": "Nǐ hǎo",
+    "tipAudioEnglish": "Hello"
   },
   "words": [
     {
@@ -69,7 +71,11 @@
       "pos": "pron.",
       "meaning": "you (singular)",
       "hint": "One person you are speaking to directly.",
-      "example": { "zh": "你好！", "pinyin": "Nǐ hǎo!", "en": "Hello!" }
+      "example": {
+        "zh": "你好！",
+        "pinyin": "Nǐ hǎo!",
+        "en": "Hello!"
+      }
     },
     {
       "hanzi": "好",
@@ -77,7 +83,11 @@
       "pos": "adj.",
       "meaning": "good, well, fine",
       "hint": "Put it after 你, 您, or a title to form a greeting.",
-      "example": { "zh": "我很好。", "pinyin": "Wǒ hěn hǎo.", "en": "I am very well." }
+      "example": {
+        "zh": "我很好。",
+        "pinyin": "Wǒ hěn hǎo.",
+        "en": "I am very well."
+      }
     },
     {
       "hanzi": "你好",
@@ -85,7 +95,11 @@
       "pos": "phrase",
       "meaning": "hello",
       "hint": "A friendly way to begin. Literally “you good” — pronounced ní hǎo.",
-      "example": { "zh": "同学，你好！", "pinyin": "Tóngxué, nǐ hǎo!", "en": "Hello, classmate!" }
+      "example": {
+        "zh": "同学，你好！",
+        "pinyin": "Tóngxué, nǐ hǎo!",
+        "en": "Hello, classmate!"
+      }
     },
     {
       "hanzi": "您",
@@ -93,7 +107,11 @@
       "pos": "pron.",
       "meaning": "you (polite / respectful)",
       "hint": "你 sitting on top of 心 (heart) — used for teachers, elders, and guests.",
-      "example": { "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!", "en": "Hello, teacher!" }
+      "example": {
+        "zh": "老师，您好！",
+        "pinyin": "Lǎoshī, nín hǎo!",
+        "en": "Hello, teacher!"
+      }
     },
     {
       "hanzi": "您好",
@@ -101,7 +119,11 @@
       "pos": "phrase",
       "meaning": "hello (respectful)",
       "hint": "Polite greeting for teachers, elders, and guests.",
-      "example": { "zh": "王老师，您好！", "pinyin": "Wáng lǎoshī, nín hǎo!", "en": "Hello, Teacher Wang!" }
+      "example": {
+        "zh": "王老师，您好！",
+        "pinyin": "Wáng lǎoshī, nín hǎo!",
+        "en": "Hello, Teacher Wang!"
+      }
     },
     {
       "hanzi": "你们",
@@ -109,7 +131,11 @@
       "pos": "pron.",
       "meaning": "you all (plural)",
       "hint": "Add 们 (men) to turn singular pronouns into plural.",
-      "example": { "zh": "你们好！", "pinyin": "Nǐmen hǎo!", "en": "Hello, everyone!" }
+      "example": {
+        "zh": "你们好！",
+        "pinyin": "Nǐmen hǎo!",
+        "en": "Hello, everyone!"
+      }
     },
     {
       "hanzi": "老师",
@@ -117,7 +143,11 @@
       "pos": "n.",
       "meaning": "teacher",
       "hint": "Use a teacher’s title when greeting them: 老师好！",
-      "example": { "zh": "王老师好！", "pinyin": "Wáng lǎoshī hǎo!", "en": "Hello, Teacher Wang!" }
+      "example": {
+        "zh": "王老师好！",
+        "pinyin": "Wáng lǎoshī hǎo!",
+        "en": "Hello, Teacher Wang!"
+      }
     },
     {
       "hanzi": "同学",
@@ -125,7 +155,11 @@
       "pos": "n.",
       "meaning": "classmate, fellow student",
       "hint": "同 (same) + 学 (study).",
-      "example": { "zh": "同学们好！", "pinyin": "Tóngxuémen hǎo!", "en": "Hello, classmates!" }
+      "example": {
+        "zh": "同学们好！",
+        "pinyin": "Tóngxuémen hǎo!",
+        "en": "Hello, classmates!"
+      }
     },
     {
       "hanzi": "我",
@@ -133,7 +167,11 @@
       "pos": "pron.",
       "meaning": "I, me",
       "hint": "Third tone. Pairs with 很好 to answer “How are you?”",
-      "example": { "zh": "我也很好。", "pinyin": "Wǒ yě hěn hǎo.", "en": "I am also very well." }
+      "example": {
+        "zh": "我也很好。",
+        "pinyin": "Wǒ yě hěn hǎo.",
+        "en": "I am also very well."
+      }
     },
     {
       "hanzi": "很",
@@ -141,7 +179,11 @@
       "pos": "adv.",
       "meaning": "very",
       "hint": "In Chinese, 很 often links a subject and an adjective smoothly.",
-      "example": { "zh": "老师很好。", "pinyin": "Lǎoshī hěn hǎo.", "en": "The teacher is very kind." }
+      "example": {
+        "zh": "老师很好。",
+        "pinyin": "Lǎoshī hěn hǎo.",
+        "en": "The teacher is very kind."
+      }
     },
     {
       "hanzi": "也",
@@ -149,7 +191,11 @@
       "pos": "adv.",
       "meaning": "also, too",
       "hint": "Always goes before the verb or adjective: 我也很好.",
-      "example": { "zh": "我也很好，谢谢。", "pinyin": "Wǒ yě hěn hǎo, xièxie.", "en": "I'm also well, thanks." }
+      "example": {
+        "zh": "我也很好，谢谢。",
+        "pinyin": "Wǒ yě hěn hǎo, xièxie.",
+        "en": "I'm also well, thanks."
+      }
     },
     {
       "hanzi": "请",
@@ -157,7 +203,11 @@
       "pos": "v.",
       "meaning": "please; to invite",
       "hint": "Place before an action verb to make a polite request.",
-      "example": { "zh": "请进，请坐！", "pinyin": "Qǐng jìn, qǐng zuò!", "en": "Please come in and have a seat!" }
+      "example": {
+        "zh": "请进，请坐！",
+        "pinyin": "Qǐng jìn, qǐng zuò!",
+        "en": "Please come in and have a seat!"
+      }
     },
     {
       "hanzi": "进",
@@ -165,7 +215,11 @@
       "pos": "v.",
       "meaning": "to enter, to come in",
       "hint": "Commonly heard in 请进! (Please come in!).",
-      "example": { "zh": "请进！", "pinyin": "Qǐng jìn!", "en": "Please come in!" }
+      "example": {
+        "zh": "请进！",
+        "pinyin": "Qǐng jìn!",
+        "en": "Please come in!"
+      }
     },
     {
       "hanzi": "坐",
@@ -173,7 +227,11 @@
       "pos": "v.",
       "meaning": "to sit",
       "hint": "Two 人 (people) sitting on 土 (earth).",
-      "example": { "zh": "请坐！", "pinyin": "Qǐng zuò!", "en": "Please sit down!" }
+      "example": {
+        "zh": "请坐！",
+        "pinyin": "Qǐng zuò!",
+        "en": "Please sit down!"
+      }
     },
     {
       "hanzi": "谢谢",
@@ -181,7 +239,11 @@
       "pos": "v.",
       "meaning": "thank you",
       "hint": "The second 谢 is pronounced in a light neutral tone.",
-      "example": { "zh": "谢谢老师！", "pinyin": "Xièxie lǎoshī!", "en": "Thank you, teacher!" }
+      "example": {
+        "zh": "谢谢老师！",
+        "pinyin": "Xièxie lǎoshī!",
+        "en": "Thank you, teacher!"
+      }
     },
     {
       "hanzi": "再见",
@@ -189,7 +251,11 @@
       "pos": "v.",
       "meaning": "goodbye, see you again",
       "hint": "再 (again) + 见 (see). Used with friends and teachers alike.",
-      "example": { "zh": "老师，再见！", "pinyin": "Lǎoshī, zàijiàn!", "en": "Goodbye, teacher!" }
+      "example": {
+        "zh": "老师，再见！",
+        "pinyin": "Lǎoshī, zàijiàn!",
+        "en": "Goodbye, teacher!"
+      }
     }
   ],
   "grammar": [
@@ -199,9 +265,21 @@
       "formula": "[Person / Title] + 好 / 您好",
       "summary": "Use 你好 with classmates and people your age. For teachers, elders, or anyone you want to show extra respect to, put their title first (老师好) or use 您 (老师，您好).",
       "examples": [
-        { "zh": "你好！", "pinyin": "Nǐ hǎo!", "en": "Hello! (to one peer)" },
-        { "zh": "你们好！", "pinyin": "Nǐmen hǎo!", "en": "Hello, everyone! (to a group)" },
-        { "zh": "老师好！", "pinyin": "Lǎoshī hǎo!", "en": "Hello, teacher!" }
+        {
+          "zh": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "en": "Hello! (to one peer)"
+        },
+        {
+          "zh": "你们好！",
+          "pinyin": "Nǐmen hǎo!",
+          "en": "Hello, everyone! (to a group)"
+        },
+        {
+          "zh": "老师好！",
+          "pinyin": "Lǎoshī hǎo!",
+          "en": "Hello, teacher!"
+        }
       ],
       "watchOut": "Never put 好 before the title — 好老师 means “a good teacher”, not “Hello, teacher!”."
     },
@@ -211,8 +289,16 @@
       "formula": "3rd tone + 3rd tone → pronounced 2nd tone + 3rd tone",
       "summary": "When two third-tone syllables appear back-to-back, the first rises like a second tone in speech while Pinyin keeps the original marks. That is why 你好 (nǐ hǎo) sounds like ní hǎo, and 很好 (hěn hǎo) sounds like hén hǎo.",
       "examples": [
-        { "zh": "你好", "pinyin": "nǐ hǎo (spoken: ní hǎo)", "en": "hello" },
-        { "zh": "很好", "pinyin": "hěn hǎo (spoken: hén hǎo)", "en": "very good" }
+        {
+          "zh": "你好",
+          "pinyin": "nǐ hǎo (spoken: ní hǎo)",
+          "en": "hello"
+        },
+        {
+          "zh": "很好",
+          "pinyin": "hěn hǎo (spoken: hén hǎo)",
+          "en": "very good"
+        }
       ]
     },
     {
@@ -221,8 +307,16 @@
       "formula": "请 + [Verb]",
       "summary": "Place 请 right before a verb to invite someone warmly: 请进 (please come in), 请坐 (please have a seat).",
       "examples": [
-        { "zh": "请进！", "pinyin": "Qǐng jìn!", "en": "Please come in!" },
-        { "zh": "请坐！", "pinyin": "Qǐng zuò!", "en": "Please sit down!" }
+        {
+          "zh": "请进！",
+          "pinyin": "Qǐng jìn!",
+          "en": "Please come in!"
+        },
+        {
+          "zh": "请坐！",
+          "pinyin": "Qǐng zuò!",
+          "en": "Please sit down!"
+        }
       ]
     }
   ],
@@ -333,7 +427,9 @@
       "meaning": "one",
       "focus": "Basic stroke: horizontal (横 héng)",
       "strokeNote": "Write a single steady horizontal stroke from left to right.",
-      "paths": ["M35 100 L165 100"]
+      "paths": [
+        "M35 100 L165 100"
+      ]
     },
     {
       "hanzi": "二",
@@ -341,7 +437,10 @@
       "meaning": "two",
       "focus": "Stroke order: top before bottom",
       "strokeNote": "Write the shorter top horizontal stroke first, then the longer bottom stroke.",
-      "paths": ["M55 65 L145 65", "M30 135 L170 135"]
+      "paths": [
+        "M55 65 L145 65",
+        "M30 135 L170 135"
+      ]
     },
     {
       "hanzi": "十",
@@ -349,7 +448,10 @@
       "meaning": "ten",
       "focus": "Stroke order: horizontal before vertical",
       "strokeNote": "Draw the horizontal stroke left-to-right first, then slice down through the middle.",
-      "paths": ["M30 85 L170 85", "M100 30 L100 170"]
+      "paths": [
+        "M30 85 L170 85",
+        "M100 30 L100 170"
+      ]
     }
   ],
   "builders": [
@@ -358,11 +460,24 @@
       "prompt": "Greet your teacher respectfully.",
       "english": "Hello, teacher!",
       "tokens": [
-        { "zh": "老师，", "pinyin": "lǎoshī," },
-        { "zh": "您", "pinyin": "nín" },
-        { "zh": "好！", "pinyin": "hǎo!" }
+        {
+          "zh": "老师，",
+          "pinyin": "lǎoshī,"
+        },
+        {
+          "zh": "您",
+          "pinyin": "nín"
+        },
+        {
+          "zh": "好！",
+          "pinyin": "hǎo!"
+        }
       ],
-      "answerOrder": [0, 1, 2],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Put the title (老师) first, followed by 您好！"
     },
     {
@@ -370,12 +485,29 @@
       "prompt": "Say “I am also very well.”",
       "english": "I am also very well.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "也", "pinyin": "yě" },
-        { "zh": "很", "pinyin": "hěn" },
-        { "zh": "好。", "pinyin": "hǎo." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "也",
+          "pinyin": "yě"
+        },
+        {
+          "zh": "很",
+          "pinyin": "hěn"
+        },
+        {
+          "zh": "好。",
+          "pinyin": "hǎo."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Adverb 也 (also) goes before 很 (very) + adjective 好."
     },
     {
@@ -383,11 +515,24 @@
       "prompt": "Invite a guest to come in and sit down.",
       "english": "Please come in, please sit down!",
       "tokens": [
-        { "zh": "请进，", "pinyin": "qǐng jìn," },
-        { "zh": "请", "pinyin": "qǐng" },
-        { "zh": "坐！", "pinyin": "zuò!" }
+        {
+          "zh": "请进，",
+          "pinyin": "qǐng jìn,"
+        },
+        {
+          "zh": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "zh": "坐！",
+          "pinyin": "zuò!"
+        }
       ],
-      "answerOrder": [0, 1, 2],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Use 请 + verb for polite invitations: 请进，请坐！"
     },
     {
@@ -395,11 +540,24 @@
       "prompt": "Thank your teacher and say goodbye.",
       "english": "Thank you, teacher! Goodbye!",
       "tokens": [
-        { "zh": "谢谢", "pinyin": "xièxie" },
-        { "zh": "老师，", "pinyin": "lǎoshī," },
-        { "zh": "再见！", "pinyin": "zàijiàn!" }
+        {
+          "zh": "谢谢",
+          "pinyin": "xièxie"
+        },
+        {
+          "zh": "老师，",
+          "pinyin": "lǎoshī,"
+        },
+        {
+          "zh": "再见！",
+          "pinyin": "zàijiàn!"
+        }
       ],
-      "answerOrder": [0, 1, 2],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
       "explanation": "谢谢 + person, then 再见 to say goodbye."
     }
   ],
@@ -413,9 +571,18 @@
       "sentenceAfter": "好！",
       "englishHint": "Hello, teacher! (respectful)",
       "options": [
-        { "text": "您", "explanation": "Correct! 您 (nín) is the polite form of “you” for teachers and elders." },
-        { "text": "我", "explanation": "我 means “I/me”. Use 您 to address a teacher respectfully." },
-        { "text": "也", "explanation": "也 means “also”, not “you”." }
+        {
+          "text": "您",
+          "explanation": "Correct! 您 (nín) is the polite form of “you” for teachers and elders."
+        },
+        {
+          "text": "我",
+          "explanation": "我 means “I/me”. Use 您 to address a teacher respectfully."
+        },
+        {
+          "text": "也",
+          "explanation": "也 means “also”, not “you”."
+        }
       ],
       "answer": 0
     },
@@ -428,9 +595,18 @@
       "sentenceAfter": "很好。",
       "englishHint": "I am also very well.",
       "options": [
-        { "text": "请", "explanation": "请 means “please”. You need the word for “also”." },
-        { "text": "也", "explanation": "Spot on! 也 (also) sits right between 我 and 很好." },
-        { "text": "好", "explanation": "好 is already at the end of the sentence." }
+        {
+          "text": "请",
+          "explanation": "请 means “please”. You need the word for “also”."
+        },
+        {
+          "text": "也",
+          "explanation": "Spot on! 也 (also) sits right between 我 and 很好."
+        },
+        {
+          "text": "好",
+          "explanation": "好 is already at the end of the sentence."
+        }
       ],
       "answer": 1
     },
@@ -442,9 +618,18 @@
       "audioText": "你好！请进，请坐。",
       "englishHint": "Hello! Please come in and have a seat.",
       "options": [
-        { "text": "Say goodbye and leave the room", "explanation": "Listen for 请进 (come in) and 请坐 (sit down)." },
-        { "text": "Come in and have a seat", "explanation": "Yes! 请进 = please come in, 请坐 = please sit down." },
-        { "text": "Repeat the four tones", "explanation": "The speaker says 请进，请坐 — welcoming you inside." }
+        {
+          "text": "Say goodbye and leave the room",
+          "explanation": "Listen for 请进 (come in) and 请坐 (sit down)."
+        },
+        {
+          "text": "Come in and have a seat",
+          "explanation": "Yes! 请进 = please come in, 请坐 = please sit down."
+        },
+        {
+          "text": "Repeat the four tones",
+          "explanation": "The speaker says 请进，请坐 — welcoming you inside."
+        }
       ],
       "answer": 1
     },
@@ -456,9 +641,18 @@
       "audioText": "同学们好！",
       "englishHint": "Hello, classmates!",
       "options": [
-        { "text": "A group of classmates", "explanation": "Correct! 同学们 means “classmates / students”." },
-        { "text": "One teacher", "explanation": "For a teacher you would hear 老师好." },
-        { "text": "A mother", "explanation": "That would be 妈妈好. Here it is 同学们好." }
+        {
+          "text": "A group of classmates",
+          "explanation": "Correct! 同学们 means “classmates / students”."
+        },
+        {
+          "text": "One teacher",
+          "explanation": "For a teacher you would hear 老师好."
+        },
+        {
+          "text": "A mother",
+          "explanation": "That would be 妈妈好. Here it is 同学们好."
+        }
       ],
       "answer": 0
     },
@@ -470,9 +664,18 @@
       "speakerLine": "同学们，再见！",
       "englishHint": "Goodbye, everyone!",
       "options": [
-        { "text": "老师，再见！", "explanation": "Natural and polite! Title (老师) + 再见." },
-        { "text": "请进！", "explanation": "请进 means “please come in”, used when arriving." },
-        { "text": "我也很好。", "explanation": "That answers “How are you?”, not “Goodbye!”." }
+        {
+          "text": "老师，再见！",
+          "explanation": "Natural and polite! Title (老师) + 再见."
+        },
+        {
+          "text": "请进！",
+          "explanation": "请进 means “please come in”, used when arriving."
+        },
+        {
+          "text": "我也很好。",
+          "explanation": "That answers “How are you?”, not “Goodbye!”."
+        }
       ],
       "answer": 0
     },
@@ -484,9 +687,18 @@
       "speakerLine": "你好！请进，请坐。",
       "englishHint": "Hello! Please come in, please sit down.",
       "options": [
-        { "text": "再见！", "explanation": "You just arrived — thank them instead of saying goodbye!" },
-        { "text": "谢谢老师！", "explanation": "Perfect! Thanking your teacher right away is warm and polite." },
-        { "text": "好老师！", "explanation": "好老师 means “good teacher”, not “thank you”." }
+        {
+          "text": "再见！",
+          "explanation": "You just arrived — thank them instead of saying goodbye!"
+        },
+        {
+          "text": "谢谢老师！",
+          "explanation": "Perfect! Thanking your teacher right away is warm and polite."
+        },
+        {
+          "text": "好老师！",
+          "explanation": "好老师 means “good teacher”, not “thank you”."
+        }
       ],
       "answer": 1
     }
@@ -575,9 +787,18 @@
       "id": "greet-friend",
       "prompt": "A new classmate smiles at you. What could you say?",
       "options": [
-        { "text": "你好！", "explanation": "Yes! 你好 is a friendly greeting." },
-        { "text": "老师", "explanation": "老师 means “teacher”; it is a title, not a greeting by itself." },
-        { "text": "你", "explanation": "你 means “you”. Add 好 to turn it into “hello”." }
+        {
+          "text": "你好！",
+          "explanation": "Yes! 你好 is a friendly greeting."
+        },
+        {
+          "text": "老师",
+          "explanation": "老师 means “teacher”; it is a title, not a greeting by itself."
+        },
+        {
+          "text": "你",
+          "explanation": "你 means “you”. Add 好 to turn it into “hello”."
+        }
       ],
       "answer": 0
     },
@@ -585,9 +806,18 @@
       "id": "greet-teacher",
       "prompt": "Your teacher comes into the room. Choose the greeting that uses their title.",
       "options": [
-        { "text": "好老师", "explanation": "好老师 means “a good teacher”. Put the title before 好 when greeting them." },
-        { "text": "老师好！", "explanation": "Exactly. Title + 好: “Hello, teacher!”" },
-        { "text": "你老师", "explanation": "This does not make the greeting. Try title + 好." }
+        {
+          "text": "好老师",
+          "explanation": "好老师 means “a good teacher”. Put the title before 好 when greeting them."
+        },
+        {
+          "text": "老师好！",
+          "explanation": "Exactly. Title + 好: “Hello, teacher!”"
+        },
+        {
+          "text": "你老师",
+          "explanation": "This does not make the greeting. Try title + 好."
+        }
       ],
       "answer": 1
     },
@@ -595,9 +825,18 @@
       "id": "tone-rise",
       "prompt": "Which pinyin syllable has the rising, second tone?",
       "options": [
-        { "text": "mā", "explanation": "The flat mark is first tone: high and level." },
-        { "text": "mǎ", "explanation": "The dipping mark is third tone: it goes low." },
-        { "text": "má", "explanation": "Yes. The rising mark matches a rising voice." }
+        {
+          "text": "mā",
+          "explanation": "The flat mark is first tone: high and level."
+        },
+        {
+          "text": "mǎ",
+          "explanation": "The dipping mark is third tone: it goes low."
+        },
+        {
+          "text": "má",
+          "explanation": "Yes. The rising mark matches a rising voice."
+        }
       ],
       "answer": 2
     },
@@ -605,9 +844,18 @@
       "id": "polite-you",
       "prompt": "Which greeting uses the polite “you” (您)?",
       "options": [
-        { "text": "您好！", "explanation": "Yes! 您好 is respectful and warm for teachers or elders." },
-        { "text": "你好！", "explanation": "你好 is friendly and everyday, using regular 你." },
-        { "text": "再见！", "explanation": "再见 means “goodbye”." }
+        {
+          "text": "您好！",
+          "explanation": "Yes! 您好 is respectful and warm for teachers or elders."
+        },
+        {
+          "text": "你好！",
+          "explanation": "你好 is friendly and everyday, using regular 你."
+        },
+        {
+          "text": "再见！",
+          "explanation": "再见 means “goodbye”."
+        }
       ],
       "answer": 0
     },
@@ -615,9 +863,18 @@
       "id": "greet-group",
       "prompt": "You walk into a study room with three classmates. How do you greet all of them at once?",
       "options": [
-        { "text": "你们好！", "explanation": "Spot on! 你们 is plural “you all”." },
-        { "text": "我很好！", "explanation": "我很好 means “I am very well”." },
-        { "text": "请坐！", "explanation": "请坐 means “Please sit down”." }
+        {
+          "text": "你们好！",
+          "explanation": "Spot on! 你们 is plural “you all”."
+        },
+        {
+          "text": "我很好！",
+          "explanation": "我很好 means “I am very well”."
+        },
+        {
+          "text": "请坐！",
+          "explanation": "请坐 means “Please sit down”."
+        }
       ],
       "answer": 0
     },
@@ -625,9 +882,18 @@
       "id": "sandhi-check",
       "prompt": "How is 你好 (nǐ hǎo) actually pronounced in natural spoken Mandarin?",
       "options": [
-        { "text": "nī hǎo", "explanation": "Not 1st tone — the first 3rd tone rises like a 2nd tone." },
-        { "text": "ní hǎo", "explanation": "Yes! Two 3rd tones in a row become 2nd + 3rd in speech." },
-        { "text": "nì hào", "explanation": "Neither syllable is 4th tone." }
+        {
+          "text": "nī hǎo",
+          "explanation": "Not 1st tone — the first 3rd tone rises like a 2nd tone."
+        },
+        {
+          "text": "ní hǎo",
+          "explanation": "Yes! Two 3rd tones in a row become 2nd + 3rd in speech."
+        },
+        {
+          "text": "nì hào",
+          "explanation": "Neither syllable is 4th tone."
+        }
       ],
       "answer": 1
     }

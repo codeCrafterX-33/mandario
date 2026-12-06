@@ -6,7 +6,7 @@ Comprehensive Mandarin Chinese & HSK (1–6) exam preparation platform built wit
 - **Real HSK Mock Exams**: Timed Listening, Reading, Vocabulary, and Grammar exams with `progressRevision` optimistic locking and automatic local recovery.
 - **Listening Audio Lab**: Plays hosted audio prompts or falls back to Web Speech API (`zh-CN`) Mandarin synthesis.
 - **Interactive Vocabulary Studio**: HSK 1–6 flashcards, pinyin/hanzi toggles, pronunciation, quick quizzes, and mastery tracking.
-- **Beginner Chinese Course (`/learn`)**: Interactive textbook shelf (`BookShelfHero`) and guided lesson studio (`LessonStudio`) with phonetics, word pockets, grammar notes, pattern builders, dialogues, stroke/trace pads, sentence assembly, and situational missions with signed-in progress sync and local recovery. HSK 1–2 have 12 lessons each; HSK 3 Units 1–2 have eight ready lessons with published audio and illustrated vocabulary. See [the HSK roadmap](docs/mandario-hsk-roadmap.md).
+- **Beginner Chinese Course (`/learn`)**: Interactive textbook shelf (`BookShelfHero`) and guided lesson studio (`LessonStudio`) with phonetics, word pockets, grammar notes, pattern builders, dialogues, stroke/trace pads, sentence assembly, and situational missions with signed-in progress sync and local recovery. HSK 1–2 have 12 lessons each; HSK 3 has 12 ready lessons with published audio, illustrated vocabulary, and unit checkpoints. See [the HSK roadmap](docs/mandario-hsk-roadmap.md).
 - **Learning Access**: Every signed-in learner has full access to all exams, quizzes, and vocabulary practice. Checkout and subscription resumption are paused.
 - **Admin Dashboard**: Manage HSK exams, questions, vocabulary items, learner profiles, learner memberships/grants, and audit logs.
 

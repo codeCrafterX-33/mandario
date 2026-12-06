@@ -56,7 +56,9 @@
     ],
     "tipTitle": "Flat vs. curled tongue",
     "tipBody": "j / q / x are pronounced with the tongue flat and forward; zh / ch / sh curl the tongue tip upward. Compare 姓 (xìng) and 中 (zhōng).",
-    "tipAudioText": "请问，您贵姓？"
+    "tipAudioText": "请问，您贵姓？",
+    "tipAudioPinyin": "Qǐngwèn, nín guìxìng?",
+    "tipAudioEnglish": "Excuse me, may I ask your surname?"
   },
   "words": [
     {
@@ -65,7 +67,11 @@
       "pos": "v.",
       "meaning": "to be called",
       "hint": "Used for full names or given names: 我叫…",
-      "example": { "zh": "我叫陈明。", "pinyin": "Wǒ jiào Chén Míng.", "en": "My name is Chen Ming." }
+      "example": {
+        "zh": "我叫陈明。",
+        "pinyin": "Wǒ jiào Chén Míng.",
+        "en": "My name is Chen Ming."
+      }
     },
     {
       "hanzi": "什么",
@@ -73,7 +79,11 @@
       "pos": "pron.",
       "meaning": "what",
       "hint": "Stays right in the answer slot: 你叫什么名字？",
-      "example": { "zh": "这是什么？", "pinyin": "Zhè shì shénme?", "en": "What is this?" }
+      "example": {
+        "zh": "这是什么？",
+        "pinyin": "Zhè shì shénme?",
+        "en": "What is this?"
+      }
     },
     {
       "hanzi": "名字",
@@ -81,7 +91,11 @@
       "pos": "n.",
       "meaning": "name",
       "hint": "Second syllable zi is a light neutral tone.",
-      "example": { "zh": "你的中文名字很好听。", "pinyin": "Nǐ de Zhōngwén míngzi hěn hǎotīng.", "en": "Your Chinese name sounds lovely." }
+      "example": {
+        "zh": "你的中文名字很好听。",
+        "pinyin": "Nǐ de Zhōngwén míngzi hěn hǎotīng.",
+        "en": "Your Chinese name sounds lovely."
+      }
     },
     {
       "hanzi": "请问",
@@ -89,7 +103,11 @@
       "pos": "v.",
       "meaning": "excuse me, may I ask…",
       "hint": "Softens any question to a stranger or elder.",
-      "example": { "zh": "请问，您贵姓？", "pinyin": "Qǐngwèn, nín guìxìng?", "en": "Excuse me, what is your surname?" }
+      "example": {
+        "zh": "请问，您贵姓？",
+        "pinyin": "Qǐngwèn, nín guìxìng?",
+        "en": "Excuse me, what is your surname?"
+      }
     },
     {
       "hanzi": "贵姓",
@@ -97,7 +115,11 @@
       "pos": "phrase",
       "meaning": "honorable surname",
       "hint": "Only use 贵姓 when asking someone else — answer with 我姓…",
-      "example": { "zh": "请问，您贵姓？", "pinyin": "Qǐngwèn, nín guìxìng?", "en": "May I ask your surname?" }
+      "example": {
+        "zh": "请问，您贵姓？",
+        "pinyin": "Qǐngwèn, nín guìxìng?",
+        "en": "May I ask your surname?"
+      }
     },
     {
       "hanzi": "姓",
@@ -105,7 +127,11 @@
       "pos": "v./n.",
       "meaning": "to be surnamed; family name",
       "hint": "Reply to 您贵姓 with 我姓 + surname (never 我贵姓).",
-      "example": { "zh": "我姓李。", "pinyin": "Wǒ xìng Lǐ.", "en": "My family name is Li." }
+      "example": {
+        "zh": "我姓李。",
+        "pinyin": "Wǒ xìng Lǐ.",
+        "en": "My family name is Li."
+      }
     },
     {
       "hanzi": "高兴",
@@ -113,7 +139,11 @@
       "pos": "adj.",
       "meaning": "happy, glad",
       "hint": "认识你很高兴 = Nice to meet you!",
-      "example": { "zh": "认识您我很高兴。", "pinyin": "Rènshi nín wǒ hěn gāoxìng.", "en": "I'm very glad to meet you." }
+      "example": {
+        "zh": "认识您我很高兴。",
+        "pinyin": "Rènshi nín wǒ hěn gāoxìng.",
+        "en": "I'm very glad to meet you."
+      }
     },
     {
       "hanzi": "谁",
@@ -121,7 +151,11 @@
       "pos": "pron.",
       "meaning": "who",
       "hint": "Stays in the answer slot: 他是谁？",
-      "example": { "zh": "那位老师是谁？", "pinyin": "Nà wèi lǎoshī shì shéi?", "en": "Who is that teacher?" }
+      "example": {
+        "zh": "那位老师是谁？",
+        "pinyin": "Nà wèi lǎoshī shì shéi?",
+        "en": "Who is that teacher?"
+      }
     },
     {
       "hanzi": "这",
@@ -129,7 +163,11 @@
       "pos": "pron.",
       "meaning": "this",
       "hint": "Use 这是 to introduce someone nearby.",
-      "example": { "zh": "这是王老师。", "pinyin": "Zhè shì Wáng lǎoshī.", "en": "This is Teacher Wang." }
+      "example": {
+        "zh": "这是王老师。",
+        "pinyin": "Zhè shì Wáng lǎoshī.",
+        "en": "This is Teacher Wang."
+      }
     },
     {
       "hanzi": "那",
@@ -137,7 +175,11 @@
       "pos": "pron.",
       "meaning": "that",
       "hint": "Points to someone or something further away.",
-      "example": { "zh": "那是我的同学。", "pinyin": "Nà shì wǒ de tóngxué.", "en": "That is my classmate." }
+      "example": {
+        "zh": "那是我的同学。",
+        "pinyin": "Nà shì wǒ de tóngxué.",
+        "en": "That is my classmate."
+      }
     },
     {
       "hanzi": "位",
@@ -145,7 +187,11 @@
       "pos": "m.",
       "meaning": "polite measure word for people",
       "hint": "More respectful than 个: 这位是李老师.",
-      "example": { "zh": "这位是我们的老师。", "pinyin": "Zhè wèi shì wǒmen de lǎoshī.", "en": "This is our teacher." }
+      "example": {
+        "zh": "这位是我们的老师。",
+        "pinyin": "Zhè wèi shì wǒmen de lǎoshī.",
+        "en": "This is our teacher."
+      }
     },
     {
       "hanzi": "先生",
@@ -153,7 +199,11 @@
       "pos": "n.",
       "meaning": "Mr., sir",
       "hint": "Placed after the surname: 李先生 (Mr. Li).",
-      "example": { "zh": "李先生，您好！", "pinyin": "Lǐ xiānsheng, nín hǎo!", "en": "Hello, Mr. Li!" }
+      "example": {
+        "zh": "李先生，您好！",
+        "pinyin": "Lǐ xiānsheng, nín hǎo!",
+        "en": "Hello, Mr. Li!"
+      }
     },
     {
       "hanzi": "女士",
@@ -161,7 +211,11 @@
       "pos": "n.",
       "meaning": "Ms., madam",
       "hint": "Polite title after a surname: 王女士 (Ms. Wang).",
-      "example": { "zh": "王女士，请进。", "pinyin": "Wáng nǚshì, qǐng jìn.", "en": "Ms. Wang, please come in." }
+      "example": {
+        "zh": "王女士，请进。",
+        "pinyin": "Wáng nǚshì, qǐng jìn.",
+        "en": "Ms. Wang, please come in."
+      }
     },
     {
       "hanzi": "留学生",
@@ -169,7 +223,11 @@
       "pos": "n.",
       "meaning": "international student",
       "hint": "留 (stay abroad) + 学生 (student).",
-      "example": { "zh": "安娜是留学生。", "pinyin": "Ānnà shì liúxuéshēng.", "en": "Anna is an international student." }
+      "example": {
+        "zh": "安娜是留学生。",
+        "pinyin": "Ānnà shì liúxuéshēng.",
+        "en": "Anna is an international student."
+      }
     },
     {
       "hanzi": "对不起",
@@ -177,7 +235,11 @@
       "pos": "phrase",
       "meaning": "I'm sorry",
       "hint": "Middle syllable bu is light and neutral.",
-      "example": { "zh": "对不起，我来晚了。", "pinyin": "Duìbuqǐ, wǒ lái wǎn le.", "en": "Sorry, I'm late." }
+      "example": {
+        "zh": "对不起，我来晚了。",
+        "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+        "en": "Sorry, I'm late."
+      }
     }
   ],
   "grammar": [
@@ -187,8 +249,16 @@
       "formula": "Statement: 他是[王老师]。 → Question: 他是[谁]？",
       "summary": "Unlike English, Chinese never moves “what” or “who” to the front of a sentence. Put 什么 or 谁 in the exact slot where the answer belongs, and do not add 吗.",
       "examples": [
-        { "zh": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "en": "What is your name?" },
-        { "zh": "那位是谁？", "pinyin": "Nà wèi shì shéi?", "en": "Who is that person?" }
+        {
+          "zh": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "en": "What is your name?"
+        },
+        {
+          "zh": "那位是谁？",
+          "pinyin": "Nà wèi shì shéi?",
+          "en": "Who is that person?"
+        }
       ],
       "watchOut": "Never combine 什么 or 谁 with 吗 — say 你叫什么名字？ (not 你叫什么名字吗？)."
     },
@@ -198,8 +268,16 @@
       "formula": "请问，您贵姓？ → 我姓[Surname]，叫[Full name]。",
       "summary": "Use 您贵姓 only when politely asking someone else’s family name. Answer modestly with 我姓… (surname only) or 我叫… (full name or given name).",
       "examples": [
-        { "zh": "请问，您贵姓？", "pinyin": "Qǐngwèn, nín guìxìng?", "en": "May I ask your surname?" },
-        { "zh": "我姓李，叫李明。", "pinyin": "Wǒ xìng Lǐ, jiào Lǐ Míng.", "en": "My surname is Li; my name is Li Ming." }
+        {
+          "zh": "请问，您贵姓？",
+          "pinyin": "Qǐngwèn, nín guìxìng?",
+          "en": "May I ask your surname?"
+        },
+        {
+          "zh": "我姓李，叫李明。",
+          "pinyin": "Wǒ xìng Lǐ, jiào Lǐ Míng.",
+          "en": "My surname is Li; my name is Li Ming."
+        }
       ]
     },
     {
@@ -208,8 +286,16 @@
       "formula": "这位是 + [Title / Name]",
       "summary": "When introducing a teacher, elder, or guest, 位 is a respectful measure word for people: 这位是王老师 (This is Teacher Wang).",
       "examples": [
-        { "zh": "这位是李先生。", "pinyin": "Zhè wèi shì Lǐ xiānsheng.", "en": "This is Mr. Li." },
-        { "zh": "那位是王女士。", "pinyin": "Nà wèi shì Wáng nǚshì.", "en": "That is Ms. Wang." }
+        {
+          "zh": "这位是李先生。",
+          "pinyin": "Zhè wèi shì Lǐ xiānsheng.",
+          "en": "This is Mr. Li."
+        },
+        {
+          "zh": "那位是王女士。",
+          "pinyin": "Nà wèi shì Wáng nǚshì.",
+          "en": "That is Ms. Wang."
+        }
       ]
     }
   ],
@@ -220,26 +306,58 @@
         "id": "subject",
         "label": "Person",
         "options": [
-          { "zh": "我", "pinyin": "Wǒ", "en": "My name is" },
-          { "zh": "他", "pinyin": "Tā", "en": "His name is" },
-          { "zh": "她", "pinyin": "Tā", "en": "Her name is" }
+          {
+            "zh": "我",
+            "pinyin": "Wǒ",
+            "en": "My name is"
+          },
+          {
+            "zh": "他",
+            "pinyin": "Tā",
+            "en": "His name is"
+          },
+          {
+            "zh": "她",
+            "pinyin": "Tā",
+            "en": "Her name is"
+          }
         ]
       },
       {
         "id": "verb",
         "label": "Intro verb",
         "options": [
-          { "zh": "叫", "pinyin": "jiào", "en": "(full name)" },
-          { "zh": "姓", "pinyin": "xìng", "en": "(family name)" }
+          {
+            "zh": "叫",
+            "pinyin": "jiào",
+            "en": "(full name)"
+          },
+          {
+            "zh": "姓",
+            "pinyin": "xìng",
+            "en": "(family name)"
+          }
         ]
       },
       {
         "id": "name",
         "label": "Name",
         "options": [
-          { "zh": "安娜", "pinyin": "Ānnà", "en": "Anna" },
-          { "zh": "林", "pinyin": "Lín", "en": "Lin" },
-          { "zh": "王明", "pinyin": "Wáng Míng", "en": "Wang Ming" }
+          {
+            "zh": "安娜",
+            "pinyin": "Ānnà",
+            "en": "Anna"
+          },
+          {
+            "zh": "林",
+            "pinyin": "Lín",
+            "en": "Lin"
+          },
+          {
+            "zh": "王明",
+            "pinyin": "Wáng Míng",
+            "en": "Wang Ming"
+          }
         ]
       }
     ],
@@ -350,7 +468,12 @@
       "meaning": "sun, day",
       "focus": "Enclosure + inner horizontal before closing",
       "strokeNote": "Draw the outer frame, fill in the middle bar, and close the bottom last.",
-      "paths": ["M55 35 L55 165", "M55 35 L145 35 L145 165", "M55 98 L145 98", "M55 165 L145 165"]
+      "paths": [
+        "M55 35 L55 165",
+        "M55 35 L145 35 L145 165",
+        "M55 98 L145 98",
+        "M55 165 L145 165"
+      ]
     },
     {
       "hanzi": "月",
@@ -358,7 +481,12 @@
       "meaning": "moon, month",
       "focus": "Curved left sweep + hook",
       "strokeNote": "Start with the curved left stroke, hook down the right side, then add two inner bars.",
-      "paths": ["M62 35 Q62 120 42 168", "M62 35 L140 35 L140 165 L124 152", "M62 82 L140 82", "M58 122 L140 122"]
+      "paths": [
+        "M62 35 Q62 120 42 168",
+        "M62 35 L140 35 L140 165 L124 152",
+        "M62 82 L140 82",
+        "M58 122 L140 122"
+      ]
     },
     {
       "hanzi": "山",
@@ -366,7 +494,11 @@
       "meaning": "mountain",
       "focus": "Center vertical stroke first",
       "strokeNote": "Write the tall center peak first, then the left-and-bottom valley, then the right wall.",
-      "paths": ["M100 32 L100 148", "M50 75 L50 152 L150 152", "M150 72 L150 156"]
+      "paths": [
+        "M100 32 L100 148",
+        "M50 75 L50 152 L150 152",
+        "M150 72 L150 156"
+      ]
     }
   ],
   "builders": [
@@ -375,12 +507,29 @@
       "prompt": "Ask a classmate their name.",
       "english": "What is your name?",
       "tokens": [
-        { "zh": "你", "pinyin": "nǐ" },
-        { "zh": "叫", "pinyin": "jiào" },
-        { "zh": "什么", "pinyin": "shénme" },
-        { "zh": "名字？", "pinyin": "míngzi?" }
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "叫",
+          "pinyin": "jiào"
+        },
+        {
+          "zh": "什么",
+          "pinyin": "shénme"
+        },
+        {
+          "zh": "名字？",
+          "pinyin": "míngzi?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "In Chinese, question words like 什么 stay in the exact spot where the answer goes: 我叫[安娜]."
     },
     {
@@ -388,11 +537,24 @@
       "prompt": "Politely ask a professor for their surname.",
       "english": "Excuse me, what is your surname?",
       "tokens": [
-        { "zh": "请问，", "pinyin": "qǐngwèn," },
-        { "zh": "您", "pinyin": "nín" },
-        { "zh": "贵姓？", "pinyin": "guìxìng?" }
+        {
+          "zh": "请问，",
+          "pinyin": "qǐngwèn,"
+        },
+        {
+          "zh": "您",
+          "pinyin": "nín"
+        },
+        {
+          "zh": "贵姓？",
+          "pinyin": "guìxìng?"
+        }
       ],
-      "answerOrder": [0, 1, 2],
+      "answerOrder": [
+        0,
+        1,
+        2
+      ],
       "explanation": "请问 (excuse me) + 您贵姓？ is the classic polite way to ask for a family name."
     },
     {
@@ -400,12 +562,29 @@
       "prompt": "Ask politely who that person is.",
       "english": "Who is that person?",
       "tokens": [
-        { "zh": "那", "pinyin": "nà" },
-        { "zh": "位", "pinyin": "wèi" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "谁？", "pinyin": "shéi?" }
+        {
+          "zh": "那",
+          "pinyin": "nà"
+        },
+        {
+          "zh": "位",
+          "pinyin": "wèi"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "谁？",
+          "pinyin": "shéi?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "那位 (that person, polite) + 是 + 谁？"
     },
     {
@@ -413,12 +592,29 @@
       "prompt": "Introduce Teacher Wang politely.",
       "english": "This is Teacher Wang.",
       "tokens": [
-        { "zh": "这位", "pinyin": "zhè wèi" },
-        { "zh": "是", "pinyin": "shì" },
-        { "zh": "王", "pinyin": "Wáng" },
-        { "zh": "老师。", "pinyin": "lǎoshī." }
+        {
+          "zh": "这位",
+          "pinyin": "zhè wèi"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        },
+        {
+          "zh": "王",
+          "pinyin": "Wáng"
+        },
+        {
+          "zh": "老师。",
+          "pinyin": "lǎoshī."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "In Chinese titles, the surname comes first: 王老师 (Teacher Wang)."
     }
   ],
@@ -432,9 +628,18 @@
       "sentenceAfter": "李。",
       "englishHint": "My surname is Li.",
       "options": [
-        { "text": "贵姓", "explanation": "Never use 贵姓 for yourself — it means “honorable surname” and is only for others." },
-        { "text": "姓", "explanation": "Correct! Answer 您贵姓 with 我姓 + surname." },
-        { "text": "谁", "explanation": "谁 means “who”." }
+        {
+          "text": "贵姓",
+          "explanation": "Never use 贵姓 for yourself — it means “honorable surname” and is only for others."
+        },
+        {
+          "text": "姓",
+          "explanation": "Correct! Answer 您贵姓 with 我姓 + surname."
+        },
+        {
+          "text": "谁",
+          "explanation": "谁 means “who”."
+        }
       ],
       "answer": 1
     },
@@ -447,9 +652,18 @@
       "sentenceAfter": "？",
       "englishHint": "Who is that teacher?",
       "options": [
-        { "text": "谁", "explanation": "Yes! 谁 (shéi) stays right at the end in the answer slot." },
-        { "text": "吗", "explanation": "吗 asks a yes/no question, not “who”." },
-        { "text": "什么", "explanation": "什么 means “what”, not “who”." }
+        {
+          "text": "谁",
+          "explanation": "Yes! 谁 (shéi) stays right at the end in the answer slot."
+        },
+        {
+          "text": "吗",
+          "explanation": "吗 asks a yes/no question, not “who”."
+        },
+        {
+          "text": "什么",
+          "explanation": "什么 means “what”, not “who”."
+        }
       ],
       "answer": 0
     },
@@ -461,9 +675,18 @@
       "audioText": "这位是李先生，认识您很高兴！",
       "englishHint": "This is Mr. Li, nice to meet you!",
       "options": [
-        { "text": "Wang (王)", "explanation": "Listen again for the surname right before 先生." },
-        { "text": "Li (李)", "explanation": "Correct! 李先生 = Mr. Li." },
-        { "text": "Chen (陈)", "explanation": "The clip says 李先生 (Mr. Li)." }
+        {
+          "text": "Wang (王)",
+          "explanation": "Listen again for the surname right before 先生."
+        },
+        {
+          "text": "Li (李)",
+          "explanation": "Correct! 李先生 = Mr. Li."
+        },
+        {
+          "text": "Chen (陈)",
+          "explanation": "The clip says 李先生 (Mr. Li)."
+        }
       ],
       "answer": 1
     },
@@ -475,9 +698,18 @@
       "audioText": "他叫大卫，是英国留学生。",
       "englishHint": "His name is David; he is an international student from the UK.",
       "options": [
-        { "text": "A Chinese teacher", "explanation": "Listen for 英国留学生." },
-        { "text": "An international student from the UK", "explanation": "Spot on! 英国留学生 = UK international student." },
-        { "text": "An American advisor", "explanation": "He is from 英国 (the UK), not 美国." }
+        {
+          "text": "A Chinese teacher",
+          "explanation": "Listen for 英国留学生."
+        },
+        {
+          "text": "An international student from the UK",
+          "explanation": "Spot on! 英国留学生 = UK international student."
+        },
+        {
+          "text": "An American advisor",
+          "explanation": "He is from 英国 (the UK), not 美国."
+        }
       ],
       "answer": 1
     },
@@ -489,9 +721,18 @@
       "speakerLine": "你叫什么名字？",
       "englishHint": "What is your name?",
       "options": [
-        { "text": "我叫陈明。", "explanation": "Perfect! 我叫 + your name." },
-        { "text": "我贵姓陈。", "explanation": "Never use 贵姓 for yourself." },
-        { "text": "认识你！", "explanation": "That just says “know you” — give your name first." }
+        {
+          "text": "我叫陈明。",
+          "explanation": "Perfect! 我叫 + your name."
+        },
+        {
+          "text": "我贵姓陈。",
+          "explanation": "Never use 贵姓 for yourself."
+        },
+        {
+          "text": "认识你！",
+          "explanation": "That just says “know you” — give your name first."
+        }
       ],
       "answer": 0
     },
@@ -503,9 +744,18 @@
       "speakerLine": "对不起！",
       "englishHint": "I'm sorry!",
       "options": [
-        { "text": "没关系！", "explanation": "Spot on! 没关系 means “No problem / It's okay!”." },
-        { "text": "不客气！", "explanation": "不客气 answers 谢谢 (thank you), not 对不起 (sorry)." },
-        { "text": "您贵姓？", "explanation": "That asks for their surname." }
+        {
+          "text": "没关系！",
+          "explanation": "Spot on! 没关系 means “No problem / It's okay!”."
+        },
+        {
+          "text": "不客气！",
+          "explanation": "不客气 answers 谢谢 (thank you), not 对不起 (sorry)."
+        },
+        {
+          "text": "您贵姓？",
+          "explanation": "That asks for their surname."
+        }
       ],
       "answer": 0
     }
@@ -601,9 +851,18 @@
       "id": "reply-guixing",
       "prompt": "Someone asks you “请问，您贵姓？”. Which reply is natural?",
       "options": [
-        { "text": "我贵姓王。", "explanation": "Never use 贵姓 about yourself—it is only polite when asking others." },
-        { "text": "我姓王。", "explanation": "Yes! Answer with 我姓 + your family name." },
-        { "text": "你姓王。", "explanation": "That tells the other person their surname is Wang!" }
+        {
+          "text": "我贵姓王。",
+          "explanation": "Never use 贵姓 about yourself—it is only polite when asking others."
+        },
+        {
+          "text": "我姓王。",
+          "explanation": "Yes! Answer with 我姓 + your family name."
+        },
+        {
+          "text": "你姓王。",
+          "explanation": "That tells the other person their surname is Wang!"
+        }
       ],
       "answer": 1
     },
@@ -611,9 +870,18 @@
       "id": "ask-classmate-name",
       "prompt": "How do you ask a classmate their name?",
       "options": [
-        { "text": "什么你叫名字？", "explanation": "Keep Subject + 叫 + 什么 + 名字." },
-        { "text": "你叫什么名字？", "explanation": "Spot on! Question words stay right in the answer slot." },
-        { "text": "你是名字吗？", "explanation": "Use the verb 叫 (to be called) for names." }
+        {
+          "text": "什么你叫名字？",
+          "explanation": "Keep Subject + 叫 + 什么 + 名字."
+        },
+        {
+          "text": "你叫什么名字？",
+          "explanation": "Spot on! Question words stay right in the answer slot."
+        },
+        {
+          "text": "你是名字吗？",
+          "explanation": "Use the verb 叫 (to be called) for names."
+        }
       ],
       "answer": 1
     },
@@ -621,9 +889,18 @@
       "id": "title-order",
       "prompt": "How do you say “Ms. Wang” in Mandarin?",
       "options": [
-        { "text": "女士王", "explanation": "In Chinese, the surname always comes before the title." },
-        { "text": "王女士", "explanation": "Correct! Surname + title: 王女士." },
-        { "text": "贵姓王", "explanation": "贵姓 is for asking a surname, not a title." }
+        {
+          "text": "女士王",
+          "explanation": "In Chinese, the surname always comes before the title."
+        },
+        {
+          "text": "王女士",
+          "explanation": "Correct! Surname + title: 王女士."
+        },
+        {
+          "text": "贵姓王",
+          "explanation": "贵姓 is for asking a surname, not a title."
+        }
       ],
       "answer": 1
     },
@@ -631,9 +908,18 @@
       "id": "nice-to-meet",
       "prompt": "What does 认识你很高兴 mean?",
       "options": [
-        { "text": "Nice to meet you!", "explanation": "Correct! Literally: “Knowing you is very happy.”" },
-        { "text": "Where are you from?", "explanation": "That would be 你是哪国人？" },
-        { "text": "I'm sorry!", "explanation": "That is 对不起！" }
+        {
+          "text": "Nice to meet you!",
+          "explanation": "Correct! Literally: “Knowing you is very happy.”"
+        },
+        {
+          "text": "Where are you from?",
+          "explanation": "That would be 你是哪国人？"
+        },
+        {
+          "text": "I'm sorry!",
+          "explanation": "That is 对不起！"
+        }
       ],
       "answer": 0
     },
@@ -641,9 +927,18 @@
       "id": "no-ma-with-shui",
       "prompt": "Which sentence correctly asks “Who is he?”",
       "options": [
-        { "text": "他是谁吗？", "explanation": "Never add 吗 when a question word like 谁 is already in the sentence." },
-        { "text": "他是谁？", "explanation": "Exactly right!" },
-        { "text": "谁他是？", "explanation": "Keep Subject + 是 + 谁." }
+        {
+          "text": "他是谁吗？",
+          "explanation": "Never add 吗 when a question word like 谁 is already in the sentence."
+        },
+        {
+          "text": "他是谁？",
+          "explanation": "Exactly right!"
+        },
+        {
+          "text": "谁他是？",
+          "explanation": "Keep Subject + 是 + 谁."
+        }
       ],
       "answer": 1
     },
@@ -651,9 +946,18 @@
       "id": "polite-mw",
       "prompt": "Which measure word makes “This is Teacher Li” sound extra respectful?",
       "options": [
-        { "text": "这位是李老师。", "explanation": "Yes! 位 is the polite measure word for people." },
-        { "text": "这口是李老师。", "explanation": "口 is for counting family members, not introducing a teacher." },
-        { "text": "这国是李老师。", "explanation": "国 means country, not a measure word." }
+        {
+          "text": "这位是李老师。",
+          "explanation": "Yes! 位 is the polite measure word for people."
+        },
+        {
+          "text": "这口是李老师。",
+          "explanation": "口 is for counting family members, not introducing a teacher."
+        },
+        {
+          "text": "这国是李老师。",
+          "explanation": "国 means country, not a measure word."
+        }
       ],
       "answer": 0
     }

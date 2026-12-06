@@ -13,6 +13,7 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
   const cleanupTracks: string[] = [];
   const vocabCleanupTracks: string[] = [];
   const syncedCheckpointSlugs: string[] = [];
+  const categorySlugs: string[] = [];
   let disconnected!: () => void;
   const done = new Promise<void>(resolve => { disconnected = resolve; });
   process.argv = [originalArgv[0], "publish-course-content-db.ts", `--track=${track}`];
@@ -51,7 +52,7 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
           groupBy: async () => [],
         },
         examCategory: {
-          upsert: async () => ({ id: "cat-hsk-1-2" }),
+          upsert: async ({ where }: { where: { slug: string } }) => { categorySlugs.push(where.slug); return { id: `cat-${where.slug}` }; },
         },
         exam: {
           upsert: async ({ where }: { where: { slug: string } }) => {
@@ -77,8 +78,9 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
     assert.deepEqual(audioTracks, [track]);
     assert.deepEqual(cleanupTracks, [track]);
     assert.deepEqual(vocabCleanupTracks, [track]);
+    assert.deepEqual(categorySlugs, track === "hsk-3" ? ["hsk-3-4"] : track.startsWith("hsk-") ? ["hsk-1-2"] : []);
     assert.ok(syncedCheckpointSlugs.every(slug => slug.startsWith(`${track}-unit-`)));
-    assert.equal(syncedCheckpointSlugs.length, track === "hsk-1" || track === "hsk-2" ? 3 : 0);
+    assert.equal(syncedCheckpointSlugs.length, track.startsWith("hsk-") ? 3 : 0);
   } finally {
     process.argv = originalArgv;
   }

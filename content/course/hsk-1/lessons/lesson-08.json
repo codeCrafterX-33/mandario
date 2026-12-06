@@ -57,7 +57,9 @@
     ],
     "tipTitle": "会 vs. 能 in one second",
     "tipBody": "Use 会 (huì) for skills you learned—like 会说汉语 or 会做菜. Use 能 (néng) when asking if something is possible or permitted right now.",
-    "tipAudioText": "我会说一点儿汉语，这个汉字怎么写？"
+    "tipAudioText": "我会说一点儿汉语，这个汉字怎么写？",
+    "tipAudioPinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ, zhège Hànzì zěnme xiě?",
+    "tipAudioEnglish": "I can speak a little Chinese — how do you write this character?"
   },
   "words": [
     {
@@ -66,7 +68,11 @@
       "pos": "v.",
       "meaning": "can (learned skill)",
       "hint": "4th tone: huì. Negate with 不会.",
-      "example": { "zh": "我会说汉语。", "pinyin": "Wǒ huì shuō Hànyǔ.", "en": "I can speak Chinese." }
+      "example": {
+        "zh": "我会说汉语。",
+        "pinyin": "Wǒ huì shuō Hànyǔ.",
+        "en": "I can speak Chinese."
+      }
     },
     {
       "hanzi": "能",
@@ -74,7 +80,11 @@
       "pos": "v.",
       "meaning": "can, may (ability/permission)",
       "hint": "2nd tone: néng. 你能来吗？ = Can you make it?",
-      "example": { "zh": "明天你能来吗？", "pinyin": "Míngtiān nǐ néng lái ma?", "en": "Can you come tomorrow?" }
+      "example": {
+        "zh": "明天你能来吗？",
+        "pinyin": "Míngtiān nǐ néng lái ma?",
+        "en": "Can you come tomorrow?"
+      }
     },
     {
       "hanzi": "说",
@@ -82,7 +92,11 @@
       "pos": "v.",
       "meaning": "to speak, say",
       "hint": "1st tone with curled sh-: 说汉语.",
-      "example": { "zh": "他会说汉语。", "pinyin": "Tā huì shuō Hànyǔ.", "en": "He can speak Chinese." }
+      "example": {
+        "zh": "他会说汉语。",
+        "pinyin": "Tā huì shuō Hànyǔ.",
+        "en": "He can speak Chinese."
+      }
     },
     {
       "hanzi": "汉语",
@@ -90,7 +104,11 @@
       "pos": "n.",
       "meaning": "Chinese language",
       "hint": "4th + 3rd tone.",
-      "example": { "zh": "我学习汉语。", "pinyin": "Wǒ xuéxí Hànyǔ.", "en": "I study Chinese." }
+      "example": {
+        "zh": "我学习汉语。",
+        "pinyin": "Wǒ xuéxí Hànyǔ.",
+        "en": "I study Chinese."
+      }
     },
     {
       "hanzi": "汉字",
@@ -98,7 +116,11 @@
       "pos": "n.",
       "meaning": "Chinese character",
       "hint": "Two 4th tones: Hànzì.",
-      "example": { "zh": "我会写汉字。", "pinyin": "Wǒ huì xiě Hànzì.", "en": "I can write Chinese characters." }
+      "example": {
+        "zh": "我会写汉字。",
+        "pinyin": "Wǒ huì xiě Hànzì.",
+        "en": "I can write Chinese characters."
+      }
     },
     {
       "hanzi": "写",
@@ -106,7 +128,11 @@
       "pos": "v.",
       "meaning": "to write",
       "hint": "3rd tone: xiě.",
-      "example": { "zh": "这个字怎么写？", "pinyin": "Zhège zì zěnme xiě?", "en": "How do you write this character?" }
+      "example": {
+        "zh": "这个字怎么写？",
+        "pinyin": "Zhège zì zěnme xiě?",
+        "en": "How do you write this character?"
+      }
     },
     {
       "hanzi": "读",
@@ -114,7 +140,11 @@
       "pos": "v.",
       "meaning": "to read aloud",
       "hint": "2nd tone: dú.",
-      "example": { "zh": "这个字怎么读？", "pinyin": "Zhège zì zěnme dú?", "en": "How do you read this character?" }
+      "example": {
+        "zh": "这个字怎么读？",
+        "pinyin": "Zhège zì zěnme dú?",
+        "en": "How do you read this character?"
+      }
     },
     {
       "hanzi": "听",
@@ -122,7 +152,11 @@
       "pos": "v.",
       "meaning": "to listen",
       "hint": "1st tone: tīng.",
-      "example": { "zh": "我听老师说。", "pinyin": "Wǒ tīng lǎoshī shuō.", "en": "I listen to the teacher speak." }
+      "example": {
+        "zh": "我听老师说。",
+        "pinyin": "Wǒ tīng lǎoshī shuō.",
+        "en": "I listen to the teacher speak."
+      }
     },
     {
       "hanzi": "看",
@@ -130,7 +164,11 @@
       "pos": "v.",
       "meaning": "to look, read, watch",
       "hint": "4th tone: 看书 (read a book), 看电影 (watch a movie).",
-      "example": { "zh": "我喜欢看书。", "pinyin": "Wǒ xǐhuan kàn shū.", "en": "I like reading books." }
+      "example": {
+        "zh": "我喜欢看书。",
+        "pinyin": "Wǒ xǐhuan kàn shū.",
+        "en": "I like reading books."
+      }
     },
     {
       "hanzi": "怎么",
@@ -138,7 +176,11 @@
       "pos": "pron.",
       "meaning": "how",
       "hint": "Placed right before the verb: 怎么写？",
-      "example": { "zh": "这个菜怎么做？", "pinyin": "Zhège cài zěnme zuò?", "en": "How do you make this dish?" }
+      "example": {
+        "zh": "这个菜怎么做？",
+        "pinyin": "Zhège cài zěnme zuò?",
+        "en": "How do you make this dish?"
+      }
     },
     {
       "hanzi": "学习",
@@ -146,7 +188,11 @@
       "pos": "v.",
       "meaning": "to study, learn",
       "hint": "Two 2nd tones: xuéxí.",
-      "example": { "zh": "我在学校学习汉语。", "pinyin": "Wǒ zài xuéxiào xuéxí Hànyǔ.", "en": "I study Chinese at school." }
+      "example": {
+        "zh": "我在学校学习汉语。",
+        "pinyin": "Wǒ zài xuéxiào xuéxí Hànyǔ.",
+        "en": "I study Chinese at school."
+      }
     },
     {
       "hanzi": "做",
@@ -154,7 +200,11 @@
       "pos": "v.",
       "meaning": "to make, do",
       "hint": "4th tone: 做菜 (cook food), 做工作 (do work).",
-      "example": { "zh": "我会做中国菜。", "pinyin": "Wǒ huì zuò Zhōngguó cài.", "en": "I can cook Chinese food." }
+      "example": {
+        "zh": "我会做中国菜。",
+        "pinyin": "Wǒ huì zuò Zhōngguó cài.",
+        "en": "I can cook Chinese food."
+      }
     },
     {
       "hanzi": "菜",
@@ -162,7 +212,11 @@
       "pos": "n.",
       "meaning": "dish, cuisine, vegetable",
       "hint": "4th tone: 中国菜 = Chinese food.",
-      "example": { "zh": "我喜欢吃中国菜。", "pinyin": "Wǒ xǐhuan chī Zhōngguó cài.", "en": "I like eating Chinese food." }
+      "example": {
+        "zh": "我喜欢吃中国菜。",
+        "pinyin": "Wǒ xǐhuan chī Zhōngguó cài.",
+        "en": "I like eating Chinese food."
+      }
     },
     {
       "hanzi": "同学",
@@ -170,7 +224,11 @@
       "pos": "n.",
       "meaning": "classmate",
       "hint": "Two 2nd tones: tóngxué.",
-      "example": { "zh": "他是我的同学。", "pinyin": "Tā shì wǒ de tóngxué.", "en": "He is my classmate." }
+      "example": {
+        "zh": "他是我的同学。",
+        "pinyin": "Tā shì wǒ de tóngxué.",
+        "en": "He is my classmate."
+      }
     },
     {
       "hanzi": "电影",
@@ -178,7 +236,11 @@
       "pos": "n.",
       "meaning": "movie, film",
       "hint": "4th + 3rd tone: 看电影.",
-      "example": { "zh": "明天我们去看电影。", "pinyin": "Míngtiān wǒmen qù kàn diànyǐng.", "en": "Tomorrow we're going to watch a movie." }
+      "example": {
+        "zh": "明天我们去看电影。",
+        "pinyin": "Míngtiān wǒmen qù kàn diànyǐng.",
+        "en": "Tomorrow we're going to watch a movie."
+      }
     },
     {
       "hanzi": "字",
@@ -186,7 +248,11 @@
       "pos": "n.",
       "meaning": "character, word",
       "hint": "4th tone: 这个字.",
-      "example": { "zh": "我会写这个字。", "pinyin": "Wǒ huì xiě zhège zì.", "en": "I can write this character." }
+      "example": {
+        "zh": "我会写这个字。",
+        "pinyin": "Wǒ huì xiě zhège zì.",
+        "en": "I can write this character."
+      }
     }
   ],
   "grammar": [
@@ -196,8 +262,16 @@
       "formula": "Subject + 会 / 不会 + Verb  |  Subject + 能 + Verb",
       "summary": "Use 会 for skills you learned through practice (说汉语, 写汉字, 做菜). Use 能 for physical ability or permission.",
       "examples": [
-        { "zh": "我会说一点儿汉语。", "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.", "en": "I can speak a little Chinese." },
-        { "zh": "我不会写这个字。", "pinyin": "Wǒ bú huì xiě zhège zì.", "en": "I don't know how to write this character." }
+        {
+          "zh": "我会说一点儿汉语。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+          "en": "I can speak a little Chinese."
+        },
+        {
+          "zh": "我不会写这个字。",
+          "pinyin": "Wǒ bú huì xiě zhège zì.",
+          "en": "I don't know how to write this character."
+        }
       ]
     },
     {
@@ -206,8 +280,16 @@
       "formula": "[Topic] + 怎么 + Verb？",
       "summary": "Put 怎么 right before the verb to ask how to read, write, say, or make something.",
       "examples": [
-        { "zh": "这个汉字怎么写？", "pinyin": "Zhège Hànzì zěnme xiě?", "en": "How do you write this Chinese character?" },
-        { "zh": "中国菜怎么做？", "pinyin": "Zhōngguó cài zěnme zuò?", "en": "How do you cook Chinese food?" }
+        {
+          "zh": "这个汉字怎么写？",
+          "pinyin": "Zhège Hànzì zěnme xiě?",
+          "en": "How do you write this Chinese character?"
+        },
+        {
+          "zh": "中国菜怎么做？",
+          "pinyin": "Zhōngguó cài zěnme zuò?",
+          "en": "How do you cook Chinese food?"
+        }
       ]
     },
     {
@@ -216,8 +298,16 @@
       "formula": "读 + 汉字 / 书  |  看 + 书 / 电影",
       "summary": "Use 读 when reading aloud or pronouncing text; use 看 when reading silently or watching a movie.",
       "examples": [
-        { "zh": "这个字怎么读？", "pinyin": "Zhège zì zěnme dú?", "en": "How is this character pronounced?" },
-        { "zh": "我们去看电影。", "pinyin": "Wǒmen qù kàn diànyǐng.", "en": "Let's go watch a movie." }
+        {
+          "zh": "这个字怎么读？",
+          "pinyin": "Zhège zì zěnme dú?",
+          "en": "How is this character pronounced?"
+        },
+        {
+          "zh": "我们去看电影。",
+          "pinyin": "Wǒmen qù kàn diànyǐng.",
+          "en": "Let's go watch a movie."
+        }
       ]
     }
   ],
@@ -228,35 +318,79 @@
         "id": "subject",
         "label": "Subject",
         "options": [
-          { "zh": "我", "pinyin": "Wǒ", "en": "I" },
-          { "zh": "我同学", "pinyin": "Wǒ tóngxué", "en": "My classmate" }
+          {
+            "zh": "我",
+            "pinyin": "Wǒ",
+            "en": "I"
+          },
+          {
+            "zh": "我同学",
+            "pinyin": "Wǒ tóngxué",
+            "en": "My classmate"
+          }
         ]
       },
       {
         "id": "modal",
         "label": "Ability",
         "options": [
-          { "zh": "会", "pinyin": "huì", "en": "know how to" },
-          { "zh": "不会", "pinyin": "bú huì", "en": "don't know how to" },
-          { "zh": "能", "pinyin": "néng", "en": "can" }
+          {
+            "zh": "会",
+            "pinyin": "huì",
+            "en": "know how to"
+          },
+          {
+            "zh": "不会",
+            "pinyin": "bú huì",
+            "en": "don't know how to"
+          },
+          {
+            "zh": "能",
+            "pinyin": "néng",
+            "en": "can"
+          }
         ]
       },
       {
         "id": "verb",
         "label": "Skill",
         "options": [
-          { "zh": "说", "pinyin": "shuō", "en": "speak" },
-          { "zh": "写", "pinyin": "xiě", "en": "write" },
-          { "zh": "做", "pinyin": "zuò", "en": "cook" }
+          {
+            "zh": "说",
+            "pinyin": "shuō",
+            "en": "speak"
+          },
+          {
+            "zh": "写",
+            "pinyin": "xiě",
+            "en": "write"
+          },
+          {
+            "zh": "做",
+            "pinyin": "zuò",
+            "en": "cook"
+          }
         ]
       },
       {
         "id": "object",
         "label": "Topic",
         "options": [
-          { "zh": "汉语", "pinyin": "Hànyǔ", "en": "Chinese" },
-          { "zh": "汉字", "pinyin": "Hànzì", "en": "Chinese characters" },
-          { "zh": "中国菜", "pinyin": "Zhōngguó cài", "en": "Chinese food" }
+          {
+            "zh": "汉语",
+            "pinyin": "Hànyǔ",
+            "en": "Chinese"
+          },
+          {
+            "zh": "汉字",
+            "pinyin": "Hànzì",
+            "en": "Chinese characters"
+          },
+          {
+            "zh": "中国菜",
+            "pinyin": "Zhōngguó cài",
+            "en": "Chinese food"
+          }
         ]
       }
     ],
@@ -267,26 +401,66 @@
     "noteBody": "Put 会 or 不会 directly before the verb (我会说汉语)—never add 的 or 是 in between."
   },
   "dialogue": [
-    { "speaker": "林安", "chinese": "你会说汉语吗？", "pinyin": "Nǐ huì shuō Hànyǔ ma?", "english": "Can you speak Chinese?" },
-    { "speaker": "高明", "chinese": "我会说一点儿汉语，但是不会写很多汉字。", "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ, dànshì bú huì xiě hěn duō Hànzì.", "english": "I can speak a little Chinese, but I can't write many characters yet." }
+    {
+      "speaker": "林安",
+      "chinese": "你会说汉语吗？",
+      "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+      "english": "Can you speak Chinese?"
+    },
+    {
+      "speaker": "高明",
+      "chinese": "我会说一点儿汉语，但是不会写很多汉字。",
+      "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ, dànshì bú huì xiě hěn duō Hànzì.",
+      "english": "I can speak a little Chinese, but I can't write many characters yet."
+    }
   ],
   "texts": [
     {
       "title": "Scene 1 · Asking about Chinese",
       "setting": "Practicing characters with a classmate",
       "lines": [
-        { "speaker": "高明", "chinese": "林安，你会写这个汉字吗？", "pinyin": "Lín Ān, nǐ huì xiě zhège Hànzì ma?", "english": "Lin An, do you know how to write this character?" },
-        { "speaker": "林安", "chinese": "我会写，但是我不会读。它怎么读？", "pinyin": "Wǒ huì xiě, dànshì wǒ bú huì dú. Tā zěnme dú?", "english": "I can write it, but I don't know how to read it. How is it pronounced?" },
-        { "speaker": "高明", "chinese": "我们去问老师吧！", "pinyin": "Wǒmen qù wèn lǎoshī ba!", "english": "Let's go ask the teacher!" }
+        {
+          "speaker": "高明",
+          "chinese": "林安，你会写这个汉字吗？",
+          "pinyin": "Lín Ān, nǐ huì xiě zhège Hànzì ma?",
+          "english": "Lin An, do you know how to write this character?"
+        },
+        {
+          "speaker": "林安",
+          "chinese": "我会写，但是我不会读。它怎么读？",
+          "pinyin": "Wǒ huì xiě, dànshì wǒ bú huì dú. Tā zěnme dú?",
+          "english": "I can write it, but I don't know how to read it. How is it pronounced?"
+        },
+        {
+          "speaker": "高明",
+          "chinese": "我们去问老师吧！",
+          "pinyin": "Wǒmen qù wèn lǎoshī ba!",
+          "english": "Let's go ask the teacher!"
+        }
       ]
     },
     {
       "title": "Scene 2 · Cooking & movie night",
       "setting": "Making weekend plans",
       "lines": [
-        { "speaker": "林安", "chinese": "你会做中国菜吗？", "pinyin": "Nǐ huì zuò Zhōngguó cài ma?", "english": "Can you cook Chinese food?" },
-        { "speaker": "高明", "chinese": "我会做一点儿。星期六你能来我家吗？", "pinyin": "Wǒ huì zuò yìdiǎnr. Xīngqī liù nǐ néng lái wǒ jiā ma?", "english": "I can make a little. Can you come to my home on Saturday?" },
-        { "speaker": "林安", "chinese": "能！我们还可以看电影。", "pinyin": "Néng! Wǒmen hái kěyǐ kàn diànyǐng.", "english": "I can! We can also watch a movie." }
+        {
+          "speaker": "林安",
+          "chinese": "你会做中国菜吗？",
+          "pinyin": "Nǐ huì zuò Zhōngguó cài ma?",
+          "english": "Can you cook Chinese food?"
+        },
+        {
+          "speaker": "高明",
+          "chinese": "我会做一点儿。星期六你能来我家吗？",
+          "pinyin": "Wǒ huì zuò yìdiǎnr. Xīngqī liù nǐ néng lái wǒ jiā ma?",
+          "english": "I can make a little. Can you come to my home on Saturday?"
+        },
+        {
+          "speaker": "林安",
+          "chinese": "能！我们还可以看电影。",
+          "pinyin": "Néng! Wǒmen hái kěyǐ kàn diànyǐng.",
+          "english": "I can! We can also watch a movie."
+        }
       ]
     }
   ],
@@ -363,12 +537,29 @@
       "prompt": "Say “I can speak a little Chinese.”",
       "english": "I can speak a little Chinese.",
       "tokens": [
-        { "zh": "我", "pinyin": "wǒ" },
-        { "zh": "会说", "pinyin": "huì shuō" },
-        { "zh": "一点儿", "pinyin": "yìdiǎnr" },
-        { "zh": "汉语。", "pinyin": "Hànyǔ." }
+        {
+          "zh": "我",
+          "pinyin": "wǒ"
+        },
+        {
+          "zh": "会说",
+          "pinyin": "huì shuō"
+        },
+        {
+          "zh": "一点儿",
+          "pinyin": "yìdiǎnr"
+        },
+        {
+          "zh": "汉语。",
+          "pinyin": "Hànyǔ."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Use 会 + 说 + 一点儿汉语."
     },
     {
@@ -376,12 +567,29 @@
       "prompt": "Ask how to write this Chinese character.",
       "english": "How do you write this Chinese character?",
       "tokens": [
-        { "zh": "这个", "pinyin": "zhège" },
-        { "zh": "汉字", "pinyin": "Hànzì" },
-        { "zh": "怎么", "pinyin": "zěnme" },
-        { "zh": "写？", "pinyin": "xiě?" }
+        {
+          "zh": "这个",
+          "pinyin": "zhège"
+        },
+        {
+          "zh": "汉字",
+          "pinyin": "Hànzì"
+        },
+        {
+          "zh": "怎么",
+          "pinyin": "zěnme"
+        },
+        {
+          "zh": "写？",
+          "pinyin": "xiě?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Put 怎么 right before the verb 写."
     },
     {
@@ -389,14 +597,40 @@
       "prompt": "Ask if your classmate can come tomorrow.",
       "english": "Can you come tomorrow?",
       "tokens": [
-        { "zh": "明天", "pinyin": "míngtiān" },
-        { "zh": "你", "pinyin": "nǐ" },
-        { "zh": "能", "pinyin": "néng" },
-        { "zh": "来吗？", "pinyin": "lái ma?" }
+        {
+          "zh": "明天",
+          "pinyin": "míngtiān"
+        },
+        {
+          "zh": "你",
+          "pinyin": "nǐ"
+        },
+        {
+          "zh": "能",
+          "pinyin": "néng"
+        },
+        {
+          "zh": "来吗？",
+          "pinyin": "lái ma?"
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
-      "acceptedOrders": [[1, 0, 2, 3]],
-      "acceptedTexts": ["你明天能来吗？"],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "acceptedOrders": [
+        [
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "acceptedTexts": [
+        "你明天能来吗？"
+      ],
       "explanation": "Both 明天你能来吗？ and 你明天能来吗？ are natural!"
     },
     {
@@ -404,12 +638,29 @@
       "prompt": "Say “My classmate can cook Chinese food.”",
       "english": "My classmate can cook Chinese food.",
       "tokens": [
-        { "zh": "我同学", "pinyin": "wǒ tóngxué" },
-        { "zh": "会做", "pinyin": "huì zuò" },
-        { "zh": "中国", "pinyin": "Zhōngguó" },
-        { "zh": "菜。", "pinyin": "cài." }
+        {
+          "zh": "我同学",
+          "pinyin": "wǒ tóngxué"
+        },
+        {
+          "zh": "会做",
+          "pinyin": "huì zuò"
+        },
+        {
+          "zh": "中国",
+          "pinyin": "Zhōngguó"
+        },
+        {
+          "zh": "菜。",
+          "pinyin": "cài."
+        }
       ],
-      "answerOrder": [0, 1, 2, 3],
+      "answerOrder": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Use 会做 for learned cooking skills."
     }
   ],
@@ -422,9 +673,21 @@
       "sentenceBefore": "这个汉字",
       "sentenceAfter": "写？",
       "options": [
-        { "text": "怎么", "pinyin": "zěnme", "explanation": "Correct! 怎么 + Verb asks “how to…”." },
-        { "text": "什么", "pinyin": "shénme", "explanation": "什么 means “what”, not “how”." },
-        { "text": "多少", "pinyin": "duōshao", "explanation": "多少 asks “how many/much”." }
+        {
+          "text": "怎么",
+          "pinyin": "zěnme",
+          "explanation": "Correct! 怎么 + Verb asks “how to…”."
+        },
+        {
+          "text": "什么",
+          "pinyin": "shénme",
+          "explanation": "什么 means “what”, not “how”."
+        },
+        {
+          "text": "多少",
+          "pinyin": "duōshao",
+          "explanation": "多少 asks “how many/much”."
+        }
       ],
       "answer": 0
     },
@@ -436,9 +699,21 @@
       "sentenceBefore": "我",
       "sentenceAfter": "说汉语。",
       "options": [
-        { "text": "会", "pinyin": "huì", "explanation": "Yes! Speaking a language is a learned skill → 会." },
-        { "text": "是", "pinyin": "shì", "explanation": "是 links nouns, not actions." },
-        { "text": "有", "pinyin": "yǒu", "explanation": "有 means “to have”, not “know how to”." }
+        {
+          "text": "会",
+          "pinyin": "huì",
+          "explanation": "Yes! Speaking a language is a learned skill → 会."
+        },
+        {
+          "text": "是",
+          "pinyin": "shì",
+          "explanation": "是 links nouns, not actions."
+        },
+        {
+          "text": "有",
+          "pinyin": "yǒu",
+          "explanation": "有 means “to have”, not “know how to”."
+        }
       ],
       "answer": 0
     },
@@ -449,9 +724,21 @@
       "prompt": "Listen and pick what the speaker can do:",
       "audioText": "我会做中国菜。",
       "options": [
-        { "text": "Cook Chinese food", "pinyin": "zuò Zhōngguó cài", "explanation": "Spot on! 做中国菜 = cook Chinese food." },
-        { "text": "Write Chinese characters", "pinyin": "xiě Hànzì", "explanation": "Writing characters is 写汉字." },
-        { "text": "Watch a movie", "pinyin": "kàn diànyǐng", "explanation": "Watching a movie is 看电影." }
+        {
+          "text": "Cook Chinese food",
+          "pinyin": "zuò Zhōngguó cài",
+          "explanation": "Spot on! 做中国菜 = cook Chinese food."
+        },
+        {
+          "text": "Write Chinese characters",
+          "pinyin": "xiě Hànzì",
+          "explanation": "Writing characters is 写汉字."
+        },
+        {
+          "text": "Watch a movie",
+          "pinyin": "kàn diànyǐng",
+          "explanation": "Watching a movie is 看电影."
+        }
       ],
       "answer": 0
     },
@@ -462,9 +749,21 @@
       "prompt": "Listen and identify the plan:",
       "audioText": "明天我们去看电影。",
       "options": [
-        { "text": "Go to school", "pinyin": "qù xuéxiào", "explanation": "School is 学校; the audio said 看电影." },
-        { "text": "Go watch a movie", "pinyin": "qù kàn diànyǐng", "explanation": "Correct! 看电影 = watch a movie." },
-        { "text": "Go buy fruit", "pinyin": "qù mǎi shuǐguǒ", "explanation": "Fruit is 水果." }
+        {
+          "text": "Go to school",
+          "pinyin": "qù xuéxiào",
+          "explanation": "School is 学校; the audio said 看电影."
+        },
+        {
+          "text": "Go watch a movie",
+          "pinyin": "qù kàn diànyǐng",
+          "explanation": "Correct! 看电影 = watch a movie."
+        },
+        {
+          "text": "Go buy fruit",
+          "pinyin": "qù mǎi shuǐguǒ",
+          "explanation": "Fruit is 水果."
+        }
       ],
       "answer": 1
     },
@@ -475,9 +774,21 @@
       "prompt": "Reply naturally when 林安 asks:",
       "speakerLine": "你会说汉语吗？",
       "options": [
-        { "text": "我会说一点儿汉语。", "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.", "explanation": "Great! Humble and natural." },
-        { "text": "我是汉语。", "pinyin": "Wǒ shì Hànyǔ.", "explanation": "That means “I am the Chinese language!”" },
-        { "text": "汉语怎么说。", "pinyin": "Hànyǔ zěnme shuō.", "explanation": "This asks a question instead of answering." }
+        {
+          "text": "我会说一点儿汉语。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+          "explanation": "Great! Humble and natural."
+        },
+        {
+          "text": "我是汉语。",
+          "pinyin": "Wǒ shì Hànyǔ.",
+          "explanation": "That means “I am the Chinese language!”"
+        },
+        {
+          "text": "汉语怎么说。",
+          "pinyin": "Hànyǔ zěnme shuō.",
+          "explanation": "This asks a question instead of answering."
+        }
       ],
       "answer": 0
     },
@@ -488,9 +799,21 @@
       "prompt": "Reply when 高明 asks if you can come tomorrow:",
       "speakerLine": "明天你能来吗？",
       "options": [
-        { "text": "能！我明天两点来。", "pinyin": "Néng! Wǒ míngtiān liǎng diǎn lái.", "explanation": "Spot on! Answers 能吗 with 能 and a clear time." },
-        { "text": "我是两点。", "pinyin": "Wǒ shì liǎng diǎn.", "explanation": "Doesn't answer whether you can come." },
-        { "text": "我会读。", "pinyin": "Wǒ huì dú.", "explanation": "读 means read aloud, which doesn't fit the invitation." }
+        {
+          "text": "能！我明天两点来。",
+          "pinyin": "Néng! Wǒ míngtiān liǎng diǎn lái.",
+          "explanation": "Spot on! Answers 能吗 with 能 and a clear time."
+        },
+        {
+          "text": "我是两点。",
+          "pinyin": "Wǒ shì liǎng diǎn.",
+          "explanation": "Doesn't answer whether you can come."
+        },
+        {
+          "text": "我会读。",
+          "pinyin": "Wǒ huì dú.",
+          "explanation": "读 means read aloud, which doesn't fit the invitation."
+        }
       ],
       "answer": 0
     }
@@ -565,9 +888,18 @@
       "id": "hsk1-l8-q1",
       "prompt": "Which sentence asks “How do you write this character?”",
       "options": [
-        { "text": "这个字怎么写？", "explanation": "Correct! 怎么 + Verb asks “how to…”." },
-        { "text": "这个字什么写？", "explanation": "Use 怎么 (how), not 什么 (what)." },
-        { "text": "这个字写怎么？", "explanation": "怎么 always goes before the verb 写." }
+        {
+          "text": "这个字怎么写？",
+          "explanation": "Correct! 怎么 + Verb asks “how to…”."
+        },
+        {
+          "text": "这个字什么写？",
+          "explanation": "Use 怎么 (how), not 什么 (what)."
+        },
+        {
+          "text": "这个字写怎么？",
+          "explanation": "怎么 always goes before the verb 写."
+        }
       ],
       "answer": 0
     },
@@ -575,9 +907,18 @@
       "id": "hsk1-l8-q2",
       "prompt": "Which modal verb describes a learned skill like speaking Chinese?",
       "options": [
-        { "text": "会 (huì)", "explanation": "Yes! 会 expresses learned skills." },
-        { "text": "在 (zài)", "explanation": "在 indicates location or ongoing action." },
-        { "text": "太 (tài)", "explanation": "太 means “too / extremely”." }
+        {
+          "text": "会 (huì)",
+          "explanation": "Yes! 会 expresses learned skills."
+        },
+        {
+          "text": "在 (zài)",
+          "explanation": "在 indicates location or ongoing action."
+        },
+        {
+          "text": "太 (tài)",
+          "explanation": "太 means “too / extremely”."
+        }
       ],
       "answer": 0
     },
@@ -585,9 +926,18 @@
       "id": "hsk1-l8-q3",
       "prompt": "What does 汉语 mean?",
       "options": [
-        { "text": "Chinese characters", "explanation": "Characters are 汉字." },
-        { "text": "Chinese language", "explanation": "Correct! 汉语 is the Chinese language." },
-        { "text": "Chinese food", "explanation": "Chinese food is 中国菜." }
+        {
+          "text": "Chinese characters",
+          "explanation": "Characters are 汉字."
+        },
+        {
+          "text": "Chinese language",
+          "explanation": "Correct! 汉语 is the Chinese language."
+        },
+        {
+          "text": "Chinese food",
+          "explanation": "Chinese food is 中国菜."
+        }
       ],
       "answer": 1
     },
@@ -595,9 +945,18 @@
       "id": "hsk1-l8-q4",
       "prompt": "Which verb means “to read aloud / pronounce”?",
       "options": [
-        { "text": "读", "explanation": "Spot on! 读 (dú) means to read aloud." },
-        { "text": "写", "explanation": "写 means to write." },
-        { "text": "做", "explanation": "做 means to make / do." }
+        {
+          "text": "读",
+          "explanation": "Spot on! 读 (dú) means to read aloud."
+        },
+        {
+          "text": "写",
+          "explanation": "写 means to write."
+        },
+        {
+          "text": "做",
+          "explanation": "做 means to make / do."
+        }
       ],
       "answer": 0
     },
@@ -605,9 +964,18 @@
       "id": "hsk1-l8-q5",
       "prompt": "What does 看电影 mean?",
       "options": [
-        { "text": "Cook food", "explanation": "Cook food is 做菜." },
-        { "text": "Watch a movie", "explanation": "Yes! 看电影 = watch a movie." },
-        { "text": "Buy books", "explanation": "Buy books is 买书." }
+        {
+          "text": "Cook food",
+          "explanation": "Cook food is 做菜."
+        },
+        {
+          "text": "Watch a movie",
+          "explanation": "Yes! 看电影 = watch a movie."
+        },
+        {
+          "text": "Buy books",
+          "explanation": "Buy books is 买书."
+        }
       ],
       "answer": 1
     },
@@ -615,9 +983,18 @@
       "id": "hsk1-l8-q6",
       "prompt": "Which character means “to speak / say”?",
       "options": [
-        { "text": "写", "explanation": "写 means to write." },
-        { "text": "说", "explanation": "Yes! 说 (shuō) means to speak / say." },
-        { "text": "看", "explanation": "看 means to look / read / watch." }
+        {
+          "text": "写",
+          "explanation": "写 means to write."
+        },
+        {
+          "text": "说",
+          "explanation": "Yes! 说 (shuō) means to speak / say."
+        },
+        {
+          "text": "看",
+          "explanation": "看 means to look / read / watch."
+        }
       ],
       "answer": 1
     }

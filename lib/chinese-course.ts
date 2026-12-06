@@ -32,6 +32,7 @@ import lesson29 from '@/content/course/elementary-1/lessons/lesson-29.json';
 import lesson30 from '@/content/course/elementary-1/lessons/lesson-30.json';
 import hsk1Lesson01 from '@/content/course/hsk-1/lessons/lesson-01.json';
 import hsk1Lesson02 from '@/content/course/hsk-1/lessons/lesson-02.json';
+import { listeningEpisodes as readyListeningEpisodes, type ListeningEpisode } from '@/lib/listening-curriculum';
 import hsk1Lesson03 from '@/content/course/hsk-1/lessons/lesson-03.json';
 import hsk1Lesson04 from '@/content/course/hsk-1/lessons/lesson-04.json';
 import hsk1Lesson05 from '@/content/course/hsk-1/lessons/lesson-05.json';
@@ -66,6 +67,10 @@ import hsk3Lesson05 from '@/content/course/hsk-3/lessons/lesson-05.json';
 import hsk3Lesson06 from '@/content/course/hsk-3/lessons/lesson-06.json';
 import hsk3Lesson07 from '@/content/course/hsk-3/lessons/lesson-07.json';
 import hsk3Lesson08 from '@/content/course/hsk-3/lessons/lesson-08.json';
+import hsk3Lesson09 from '@/content/course/hsk-3/lessons/lesson-09.json';
+import hsk3Lesson10 from '@/content/course/hsk-3/lessons/lesson-10.json';
+import hsk3Lesson11 from '@/content/course/hsk-3/lessons/lesson-11.json';
+import hsk3Lesson12 from '@/content/course/hsk-3/lessons/lesson-12.json';
 
 export type CourseTrackId = 'elementary-1' | 'hsk-1' | 'hsk-2' | 'hsk-3';
 export type CourseColor = 'coral' | 'blue' | 'jade' | 'amber';
@@ -125,6 +130,9 @@ export type LessonPhonetics = {
   tipTitle: string;
   tipBody: string;
   tipAudioText?: string;
+  tipAudioPinyin?: string;
+  tipAudioEnglish?: string;
+  tipExamples?: Array<{ zh: string; pinyin: string; en: string }>;
 };
 
 export type PatternSlotOption = {
@@ -218,6 +226,8 @@ export type LessonStep = {
 };
 
 export type ChineseLesson = {
+  listening?: ListeningEpisode;
+  listeningEpisodes?: ListeningEpisode[];
   trackId?: CourseTrackId;
   slug: string;
   number: number;
@@ -346,16 +356,22 @@ export const hsk1Lessons: ChineseLesson[] = (
     hsk1Lesson12,
   ] as ChineseLesson[]
 )
-  .map((lesson) => ({ ...lesson, trackId: 'hsk-1' as const }))
+  .map((lesson) => {
+    const episodes = readyListeningEpisodes.filter(episode => episode.trackId === 'hsk-1' && episode.prerequisite === lesson.slug);
+    return { ...lesson, trackId: 'hsk-1' as const, ...(episodes.length ? { listening: episodes[0], listeningEpisodes: episodes } : {}) };
+  })
   .sort((a, b) => a.number - b.number);
 
 export const hsk2Units = hsk2ManifestData.units as CourseUnit[];
 export const hsk2Lessons: ChineseLesson[] = ([hsk2Lesson01, hsk2Lesson02, hsk2Lesson03, hsk2Lesson04, hsk2Lesson05, hsk2Lesson06, hsk2Lesson07, hsk2Lesson08, hsk2Lesson09, hsk2Lesson10, hsk2Lesson11, hsk2Lesson12] as ChineseLesson[])
-  .map((lesson) => ({ ...lesson, trackId: 'hsk-2' as const }))
+  .map((lesson) => {
+    const episodes = readyListeningEpisodes.filter(episode => episode.trackId === 'hsk-2' && episode.prerequisite === lesson.slug);
+    return { ...lesson, trackId: 'hsk-2' as const, ...(episodes.length ? { listening: episodes[0], listeningEpisodes: episodes } : {}) };
+  })
   .sort((a, b) => a.number - b.number);
 
 export const hsk3Units = hsk3ManifestData.units as CourseUnit[];
-export const hsk3Lessons: ChineseLesson[] = ([hsk3Lesson01, hsk3Lesson02, hsk3Lesson03, hsk3Lesson04, hsk3Lesson05, hsk3Lesson06, hsk3Lesson07, hsk3Lesson08] as ChineseLesson[])
+export const hsk3Lessons: ChineseLesson[] = ([hsk3Lesson01, hsk3Lesson02, hsk3Lesson03, hsk3Lesson04, hsk3Lesson05, hsk3Lesson06, hsk3Lesson07, hsk3Lesson08, hsk3Lesson09, hsk3Lesson10, hsk3Lesson11, hsk3Lesson12] as ChineseLesson[])
   .map((lesson) => ({ ...lesson, trackId: 'hsk-3' as const }))
   .sort((a, b) => a.number - b.number);
 
@@ -367,7 +383,7 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
     syllabusEyebrow: '12-LESSON HSK 3 SYLLABUS',
     syllabusHeading: 'Table of Contents · Three Units',
     noteTitle: 'Build on everything you know.',
-    noteBody: 'Explore eight original lessons on plans, places, friendships, health, everyday problems, and thoughtful choices. Lessons 9–12 are coming soon. The full pathway builds toward 600 cumulative HSK words.',
+    noteBody: 'Explore all twelve original lessons, from plans and friendships to journeys, shared experiences, and independent learning. Practise the full HSK 3 vocabulary and grammar pathway with illustrated word cards, listening, writing, and unit checkpoints.',
     units: hsk3Units, lessons: hsk3Lessons,
   },
   'hsk-2': {
