@@ -11,7 +11,7 @@ import {validateListeningDraft,loadListeningLessons} from '../scripts/validate-l
 Object.assign(globalThis,{React});
 const root=process.cwd();
 
-for(const id of ['hsk3-01-weekend-plan','hsk3-02-library-meeting','hsk3-03-guest-visit','hsk3-03-quiet-practice']) test(`${id} has sustained listening, evidence-backed questions and a linked lesson`,()=>{
+for(const id of ['hsk3-01-weekend-plan','hsk3-02-library-meeting','hsk3-03-guest-visit','hsk3-03-quiet-practice','hsk3-04-feeling-better']) test(`${id} has sustained listening, evidence-backed questions and a linked lesson`,()=>{
  const episode=listeningEpisodes.find(e=>e.id===id);
  assert.ok(episode);
  const validation=validateListeningDraft(episode,loadListeningLessons());

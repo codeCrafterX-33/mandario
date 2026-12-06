@@ -1,0 +1,216 @@
+{
+  "title": "Changing the plan",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-feel-better-day-by-day",
+  "audioKey": "dialogue:hsk3-04-feeling-better",
+  "targetSeconds": 100,
+  "lines": [
+    [
+      "Lin",
+      "你昨天又去跑步了吗？我下午去找你，可是你没出来。今天身体怎么样？",
+      "Nǐ zuótiān yòu qù pǎobù le ma? Wǒ xiàwǔ qù zhǎo nǐ, kěshì nǐ méi chūlái. Jīntiān shēntǐ zěnmeyàng?",
+      "Did you go running again yesterday? I came by in the afternoon, but you did not come out. How are you feeling today?"
+    ],
+    [
+      "Chen",
+      "没有，我感冒了。昨天早上又发烧了，所以我在家休息了一天。",
+      "Méiyǒu, wǒ gǎnmào le. Zuótiān zǎoshang yòu fāshāo le, suǒyǐ wǒ zài jiā xiūxi le yì tiān.",
+      "No, I caught a cold. My fever came back yesterday morning, so I rested at home all day."
+    ],
+    [
+      "Lin",
+      "现在还发烧吗？你今天要不要再请一天假？",
+      "Xiànzài hái fāshāo ma? Nǐ jīntiān yào bu yào zài qǐng yì tiān jià?",
+      "Do you still have a fever? Do you need another day off today?"
+    ],
+    [
+      "Chen",
+      "不发烧了，今天比昨天舒服多了。可是我的腿还有一点儿疼。",
+      "Bù fāshāo le, jīntiān bǐ zuótiān shūfu duō le. Kěshì wǒ de tuǐ hái yǒu yìdiǎnr téng.",
+      "The fever is gone, and I feel much better today. But my legs still hurt a little."
+    ],
+    [
+      "Lin",
+      "那我们今天别跑了。你平时不是每天都锻炼吗？你一般锻炼多长时间？",
+      "Nà wǒmen jīntiān bié pǎo le. Nǐ píngshí bú shì měitiān dōu duànliàn ma? Nǐ yìbān duànliàn duō cháng shíjiān?",
+      "Then let us skip running today. You normally exercise every day, right? How long do you usually exercise?"
+    ],
+    [
+      "Chen",
+      "我平时跑半个小时。上次我跑了四十分钟，可是越跑越累。",
+      "Wǒ píngshí pǎo bàn ge xiǎoshí. Shàng cì wǒ pǎo le sìshí fēnzhōng, kěshì yuè pǎo yuè lèi.",
+      "I usually run for half an hour. Last time I ran for forty minutes, but the longer I ran, the more tired I got."
+    ],
+    [
+      "Lin",
+      "那今天就慢慢走十分钟吧。我们到楼下走一走，累了就回家。",
+      "Nà jīntiān jiù mànmàn zǒu shí fēnzhōng ba. Wǒmen dào lóuxià zǒu yi zǒu, lèi le jiù huí jiā.",
+      "Then let us just walk slowly for ten minutes today. We can take a short walk downstairs and go home if you get tired."
+    ],
+    [
+      "Chen",
+      "好，今天走十分钟就可以了。两点半我还在开会，三点以后我才有时间。",
+      "Hǎo, jīntiān zǒu shí fēnzhōng jiù kěyǐ le. Liǎng diǎn bàn wǒ hái zài kāihuì, sān diǎn yǐhòu wǒ cái yǒu shíjiān.",
+      "Okay, ten minutes of walking is enough today. I will still be in a meeting at two thirty. I am only free after three."
+    ],
+    [
+      "Lin",
+      "那三点一刻怎么样？我可以去你家门口等你，不用去公园。",
+      "Nà sān diǎn yí kè zěnmeyàng? Wǒ kěyǐ qù nǐ jiā ménkǒu děng nǐ, bú yòng qù gōngyuán.",
+      "How about quarter past three? I can wait at your front door. We do not need to go to the park."
+    ],
+    [
+      "Chen",
+      "三点一刻可以。我先回家喝点儿水，你到了就给我打电话。",
+      "Sān diǎn yí kè kěyǐ. Wǒ xiān huí jiā hē diǎnr shuǐ, nǐ dào le jiù gěi wǒ dǎ diànhuà.",
+      "Quarter past three works. I will go home for some water first. Call me when you arrive."
+    ],
+    [
+      "Lin",
+      "好。你明天还想再去跑步吗？我早上有空，也可以跟你一起走。",
+      "Hǎo. Nǐ míngtiān hái xiǎng zài qù pǎobù ma? Wǒ zǎoshang yǒu kòng, yě kěyǐ gēn nǐ yìqǐ zǒu.",
+      "Okay. Do you want to run again tomorrow? I am free in the morning and can walk with you too."
+    ],
+    [
+      "Chen",
+      "明天再说吧。腿还疼的话，我就在家休息。今天先看看怎么样。",
+      "Míngtiān zài shuō ba. Tuǐ hái téng de huà, wǒ jiù zài jiā xiūxi. Jīntiān xiān kànkan zěnmeyàng.",
+      "Let us decide tomorrow. If my legs still hurt, I will rest at home. Let us see how today goes first."
+    ],
+    [
+      "Lin",
+      "行。你上次说晚上经常很晚才睡，今天要不要早点儿睡？",
+      "Xíng. Nǐ shàng cì shuō wǎnshang jīngcháng hěn wǎn cái shuì, jīntiān yào bu yào zǎo diǎnr shuì?",
+      "Okay. Last time you said you often go to bed late. How about going to bed earlier tonight?"
+    ],
+    [
+      "Chen",
+      "要。昨天我九点就睡了，今天起床的时候觉得舒服多了。",
+      "Yào. Zuótiān wǒ jiǔ diǎn jiù shuì le, jīntiān qǐchuáng de shíhou juéde shūfu duō le.",
+      "Yes. I went to bed at nine yesterday and felt much better when I woke up today."
+    ],
+    [
+      "Lin",
+      "好，那下午见。下雨的话我们就不出去，我先打电话问你。",
+      "Hǎo, nà xiàwǔ jiàn. Xiàyǔ de huà wǒmen jiù bù chūqu, wǒ xiān dǎ diànhuà wèn nǐ.",
+      "Okay, see you this afternoon. If it rains, we will stay in. I will call you first."
+    ],
+    [
+      "Chen",
+      "好，三点一刻在我家门口见。今天只走十分钟，跑步的事明天再说。",
+      "Hǎo, sān diǎn yí kè zài wǒ jiā ménkǒu jiàn. Jīntiān zhǐ zǒu shí fēnzhōng, pǎobù de shì míngtiān zài shuō.",
+      "Okay, see you at my front door at quarter past three. Today we will walk for just ten minutes. We will decide about running tomorrow."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What did Chen do yesterday?",
+      "options": [
+        "Rested at home all day.",
+        "Ran for half an hour.",
+        "Went to work."
+      ],
+      "answer": 0,
+      "cue": "Chen explains what happened when the fever came back.",
+      "line": 1
+    },
+    {
+      "prompt": "陈今天还有什么问题？",
+      "options": [
+        "还在发烧。",
+        "腿还有一点儿疼。",
+        "脚比昨天疼得多。"
+      ],
+      "answer": 1,
+      "cue": "Listen for the contrast between what changed and what still hurts.",
+      "line": 3
+    },
+    {
+      "prompt": "How long did Chen run last time?",
+      "options": [
+        "Ten minutes.",
+        "Half an hour.",
+        "Forty minutes."
+      ],
+      "answer": 2,
+      "cue": "Chen distinguishes the usual run from the last run.",
+      "line": 5
+    },
+    {
+      "prompt": "When do they agree to meet?",
+      "options": [
+        "At half past two.",
+        "At quarter past three.",
+        "At nine."
+      ],
+      "answer": 1,
+      "cue": "Lin proposes a time after hearing when the meeting ends.",
+      "line": 8
+    },
+    {
+      "prompt": "What will Chen do if the leg pain continues tomorrow?",
+      "options": [
+        "Rest at home.",
+        "Run for half an hour.",
+        "Take another walk with Lin."
+      ],
+      "answer": 0,
+      "cue": "Chen explains what would make tomorrow a rest day.",
+      "line": 11
+    }
+  ],
+  "starts": [
+    0,
+    6.465,
+    14.119,
+    18.812,
+    25.891,
+    32.652,
+    40.223,
+    45.745,
+    53.47,
+    58.672,
+    63.91,
+    70.246,
+    76.507,
+    82.66,
+    88.09,
+    93.462
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-04-feeling-better-line-01",
+    "dialogue:hsk3-04-feeling-better-line-02",
+    "dialogue:hsk3-04-feeling-better-line-03",
+    "dialogue:hsk3-04-feeling-better-line-04",
+    "dialogue:hsk3-04-feeling-better-line-05",
+    "dialogue:hsk3-04-feeling-better-line-06",
+    "dialogue:hsk3-04-feeling-better-line-07",
+    "dialogue:hsk3-04-feeling-better-line-08",
+    "dialogue:hsk3-04-feeling-better-line-09",
+    "dialogue:hsk3-04-feeling-better-line-10",
+    "dialogue:hsk3-04-feeling-better-line-11",
+    "dialogue:hsk3-04-feeling-better-line-12",
+    "dialogue:hsk3-04-feeling-better-line-13",
+    "dialogue:hsk3-04-feeling-better-line-14",
+    "dialogue:hsk3-04-feeling-better-line-15",
+    "dialogue:hsk3-04-feeling-better-line-16"
+  ],
+  "intentCues": [
+    "Ask about yesterday and check how your friend feels today.",
+    "Explain what happened again and how long you rested.",
+    "Ask whether the fever remains and whether your friend needs more time off.",
+    "Compare today with yesterday and say what still hurts.",
+    "Suggest skipping the run and ask about the usual routine.",
+    "Contrast your usual running time with a longer run.",
+    "Offer a short walk and say when to head back.",
+    "Agree to the walk and explain when you will be free.",
+    "Suggest a meeting time and a nearby place.",
+    "Confirm the time and arrange a call at arrival.",
+    "Ask about tomorrow and offer to come along.",
+    "Leave tomorrow open and explain when you will rest.",
+    "Bring up a habit and suggest an earlier bedtime.",
+    "Say when you went to bed and compare how you felt.",
+    "Agree to meet and give a backup plan for rain.",
+    "Confirm the place, time, and length of the walk."
+  ]
+}

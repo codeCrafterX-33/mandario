@@ -97,3 +97,7 @@ The 3 full recordings and 36 line recordings are in the dedicated listening Clou
 ## HSK 3 lesson 4 expansion
 
 `hsk3-03-quiet-practice` is now episode 4, **Practising with a friend**: 16 turns, 399 hanzi, 102.97 seconds, five questions and 16 intent cues. 公园 and 手机 have explicit pre-listening glosses. The selected `hsk3-practice-v2.wav` source and superseded first take are preserved. All 17 selected assets and only the linked lesson were published and read back successfully. Typecheck and all 202 tests passed. Seven original drafts and the dedicated lesson 10 gap remain. See `docs/listening-hsk3-practice.md`. Application changes remain local and uncommitted.
+
+## HSK 3 lesson 5
+
+Episode 5, **Changing the plan** (`hsk3-04-feeling-better`), has 16 turns, 382 hanzi and five questions. It uses a changed health state, a duration comparison and a rescheduled walk to practise lesson 5 grammar. The 101.09-second recording came from one approved Flash Lite TTS request. Local Whisper small matched 99.6% of the full script and independently checked the 16 clips. The retained source and audit are under `tmp/listening/takes/hsk3-04-feeling-better/`. The core sequence targets one episode per lesson across all 12 lessons.

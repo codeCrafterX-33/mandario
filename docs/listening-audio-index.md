@@ -47,6 +47,7 @@ These are episodes 11–13 within HSK 1; existing episode positions remain uncha
 | hsk3-02-library-meeting | A change of meeting place | 16 | 96.8s | HSK 3 lesson 2: Meet me by the library |
 | hsk3-03-guest-visit | Getting ready for guests | 16 | 99.72s | HSK 3 lesson 3: A table that welcomes |
 | hsk3-03-quiet-practice | Practising with a friend | 16 | 102.97s | HSK 3 lesson 4: Make time for what you love |
+| hsk3-04-feeling-better | Changing the plan | 16 | 101.09s | HSK 3 lesson 5: Feel better day by day |
 
 Selected source: `tmp/listening/takes/hsk3-01-weekend-plan/hsk3-pilot-v3.wav`. The full recording and 16 line replays are hosted in the dedicated listening account and verified in Postgres. Earlier takes and audit evidence are preserved locally. See `docs/listening-hsk3-pilot.md` for content review and release limits.
 
