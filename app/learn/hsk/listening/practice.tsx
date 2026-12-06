@@ -24,9 +24,9 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
   const player = useRef<HTMLAudioElement>(null), linePlayer = useRef<HTMLAudioElement>(null);
   const [activeLine, setActiveLine] = useState<number | null>(null);
   const completedInitially = Boolean(initialAttempt && initialAttempt.firstAnswers.length === episode.questions.length);
-  // A completed attempt reopens on its result screen so learners can continue
-  // to Speaking Studio without taking the comprehension check again.
-  const [tab, setTab] = useState<'check' | 'review' | 'speaking'>('check');
+  // A completed attempt reopens on Guided Review so learners can inspect answers
+  // or continue to Speaking Studio without taking the comprehension check again.
+  const [tab, setTab] = useState<'check' | 'review' | 'speaking'>(completedInitially ? 'review' : 'check');
   const [answers, setAnswers] = useState(initialAttempt?.firstAnswers ?? []);
   const answersRef = useRef(answers);
   const [complete, setComplete] = useState(completedInitially);
@@ -133,7 +133,14 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
   }
   function replay(line: number) {
     claimAudio(); const audio = linePlayer.current; if (!audio) return;
-    setActiveLine(line); audio.src = lineAudioUrls[line]; audio.playbackRate = speed; audio.loop = loop;
+    const targetUrl = lineAudioUrls[line];
+    if (!targetUrl) { setError('This line could not load. Please replay it.'); return; }
+    setError('');
+    setActiveLine(line);
+    const resolved = new URL(targetUrl, window.location.href).href;
+    if (audio.src !== resolved) audio.src = targetUrl;
+    else audio.currentTime = 0;
+    audio.playbackRate = speed; audio.loop = loop;
     assistance.current.replayEvents = union(assistance.current.replayEvents, [crypto.randomUUID()]).slice(0, 500); persist();
     void audio.play().catch(() => setError('Playback paused. Press play on the line player.'));
   }
@@ -193,8 +200,8 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
       onTimeUpdate={sample} onSeeking={() => { lastSample.current = null; }} onPause={() => { lastSample.current = null; }}
       onRateChange={() => { const rate = player.current?.playbackRate ?? 1; if (rate !== speed) setRate(rate); }}
       onError={() => setError('The recording could not load. Please reload or use Skip to questions.')} />
-    {tab === 'review' && activeLine !== null && <div className="listening-line-bar">
-      <p className="listening-line-bar-title">Line {activeLine + 1}{episode.lines[activeLine] ? ` · ${episode.lines[activeLine][0]}` : ''}</p>
+    {tab !== 'speaking' && <div className="listening-line-bar" hidden={activeLine === null || tab !== 'review'}>
+      <p className="listening-line-bar-title">Line {activeLine === null ? '' : activeLine + 1}{activeLine !== null && episode.lines[activeLine] ? ` · ${episode.lines[activeLine][0]}` : ''}</p>
       <audio ref={linePlayer} controls preload="none" aria-label="Selected dialogue line" onPlay={() => { player.current?.pause(); window.dispatchEvent(new CustomEvent('mandario-listening-stop')); }} onError={() => setError('This line could not load. Please replay it.')} />
       <div className="listening-toolbar">
         <button type="button" aria-pressed={loop} onClick={() => { setLoop(!loop); if (linePlayer.current) linePlayer.current.loop = !loop; }}>Loop this line: {loop ? 'on' : 'off'}</button>
