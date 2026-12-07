@@ -109,3 +109,22 @@ Episode 6, **Just before leaving** (`hsk3-05-missing-key`), links to **Find a wa
 ## HSK 3 lesson 7
 
 Episode 7, **A shirt that fits** (`hsk3-06-shirt-choice`), links to **Choose something that fits**. The 110.89-second shopping dialogue includes 16 turns, 444 hanzi, five questions, 16 role-play cues, and a unique clothing shop header. A single Flash Lite TTS take was audited with local faster-whisper small, which matched 99.2% of the full script after normalizing numerals. All 16 line clips were independently transcribed. Three returned near-homophone substitutions, with the expected lines present and no evidence of clipping or missing turns. All 17 Cloudinary URLs returned HTTP 200, and Postgres readback confirmed the matching audio records and the lesson attachment.
+
+## HSK 3 lesson 8
+
+Episode 8, **A neighbor’s welcome** (`hsk3-07-new-neighbor`), links to **People who make a place**. The 112.50-second dialogue has 16 turns, 459 hanzi, five questions, 16 role-play cues, and a courtyard header. Local faster-whisper small matched 99.7% of the full script and independently checked each clip, with a minimum normalized character similarity of 96.7%. All 17 Cloudinary URLs returned HTTP 200. Postgres readback verified their matching audio records and the lesson attachment.
+
+## HSK 3 lessons 9–12 and curriculum completion
+
+The HSK 3 sequence now has 12 episodes, one per lesson. Episodes 9–12 each include 16 spoken turns, five comprehension questions, 16 role-play cues, and a unique illustrated header.
+
+| Lesson | Episode | Hanzi | Duration | Full-script Whisper similarity |
+| --- | --- | ---: | ---: | ---: |
+| 9 | Before takeoff | 456 | 105.08s | 99.3% |
+| 10 | An afternoon at the festival | 476 | 118.13s | 98.4% |
+| 11 | One last rehearsal | 503 | 115.98s | 99.4% |
+| 12 | The first evening at home | 483 | 114.28s | 98.8% |
+
+The four Flash Lite source takes and alignments are under `tmp/listening/takes/<episode-id>/hsk3-final-v1.*`. Faster-whisper small independently transcribed all 64 replays. The lowest normalized clip match was 92.9%; differences in the lowest-scoring clips were checked against the full take for homophones and omitted erhua. Automated transcription is evidence of content and cut alignment. The 68 new assets are hosted on Cloudinary. The full suite passed 228 tests, including the one-to-one HSK 3 lesson order and distinct headers for all published Listening Lab episodes.
+
+Final readback verified all 204 Cloudinary audio URLs and matching Postgres audio records, along with all 12 lesson attachments.

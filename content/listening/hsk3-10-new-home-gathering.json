@@ -1,0 +1,233 @@
+{
+  "title": "The first evening at home",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-tell-the-whole-story",
+  "audioKey": "dialogue:hsk3-10-new-home-gathering",
+  "targetSeconds": 120,
+  "lines": [
+    [
+      "Lin",
+      "你在这儿住多久了？我上次来看你的时候，客厅里还放着好多箱子，现在变化真大。",
+      "Nǐ zài zhèr zhù duō jiǔ le? Wǒ shàng cì lái kàn nǐ de shíhou, kètīng lǐ hái fàngzhe hǎo duō xiāngzi, xiànzài biànhuà zhēn dà.",
+      "How long have you lived here? Last time I visited, there were boxes all over the living room. It looks so different now."
+    ],
+    [
+      "Chen",
+      "我在这儿住了三个星期了。前两天才把最后几个箱子搬走，终于能请朋友过来了。",
+      "Wǒ zài zhèr zhù le sān ge xīngqī le. Qián liǎng tiān cái bǎ zuìhòu jǐ ge xiāngzi bān zǒu, zhōngyú néng qǐng péngyou guòlai le.",
+      "I’ve lived here for three weeks. I only moved the last few boxes a couple of days ago. I can finally have friends over."
+    ],
+    [
+      "Lin",
+      "为了今天晚上的聚会，你一定准备了很久吧？你看，窗边的那盏灯多么好看啊！",
+      "Wèile jīntiān wǎnshang de jùhuì, nǐ yídìng zhǔnbèi le hěn jiǔ ba? Nǐ kàn, chuāngbiān de nà zhǎn dēng duōme hǎokàn a!",
+      "You must have spent ages getting ready for tonight. Look how lovely that lamp by the window is!"
+    ],
+    [
+      "Chen",
+      "那盏灯是我姐姐为我买的。除了灯以外，她还送了我一棵小树，我把它放在了门口。",
+      "Nà zhǎn dēng shì wǒ jiějie wèi wǒ mǎi de. Chúle dēng yǐwài, tā hái sòng le wǒ yì kē xiǎo shù, wǒ bǎ tā fàng zài le ménkǒu.",
+      "My sister bought me that lamp. She also gave me a little tree, which I put by the door."
+    ],
+    [
+      "Lin",
+      "难怪进门就能看见。对了，大家几点到？我可以先帮你把桌子搬到窗边。",
+      "Nánguài jìn mén jiù néng kànjiàn. Duì le, dàjiā jǐ diǎn dào? Wǒ kěyǐ xiān bāng nǐ bǎ zhuōzi bān dào chuāngbiān.",
+      "That explains why it’s the first thing you see. What time is everyone coming? I can help move the table to the window first."
+    ],
+    [
+      "Chen",
+      "差一刻七点到。桌子不用搬，从厨房拿两把椅子出来就行。今天只有五位朋友来。",
+      "Chà yí kè qī diǎn dào. Zhuōzi bú yòng bān, cóng chúfáng ná liǎng bǎ yǐzi chūlai jiù xíng. Jīntiān zhǐ yǒu wǔ wèi péngyou lái.",
+      "They’ll arrive at quarter to seven. The table can stay where it is. Just bring out two chairs from the kitchen. Only five friends are coming."
+    ],
+    [
+      "Lin",
+      "好，我马上去拿。你不是说昨晚做面条做了一个小时吗？今天还要自己做饭吗？",
+      "Hǎo, wǒ mǎshàng qù ná. Nǐ bú shì shuō zuówǎn zuò miàntiáo zuò le yí ge xiǎoshí ma? Jīntiān hái yào zìjǐ zuòfàn ma?",
+      "Sure, I’ll get them now. Didn’t you spend an hour making noodles last night? Are you cooking again today?"
+    ],
+    [
+      "Chen",
+      "今天不用做了。我刚给楼下的饭馆打了电话，请他们六点半把面条送过来。",
+      "Jīntiān bú yòng zuò le. Wǒ gāng gěi lóuxià de fànguǎn dǎ le diànhuà, qǐng tāmen liù diǎn bàn bǎ miàntiáo sòng guòlai.",
+      "No cooking today. I just called the restaurant downstairs and asked them to deliver noodles at six thirty."
+    ],
+    [
+      "Lin",
+      "那就好。只要东西送到了，我们就能先把碗放好。你还买了什么吃的？",
+      "Nà jiù hǎo. Zhǐyào dōngxi sòng dào le, wǒmen jiù néng xiān bǎ wǎn fàng hǎo. Nǐ hái mǎi le shénme chī de?",
+      "That’s good. Once the food arrives, we can get the bowls ready. What else did you buy?"
+    ],
+    [
+      "Chen",
+      "我只买了一些水果。要是大家吃饱了，我们一会儿就带着水果去公园走走。",
+      "Wǒ zhǐ mǎi le yìxiē shuǐguǒ. Yàoshi dàjiā chī bǎo le, wǒmen yíhuìr jiù dàizhe shuǐguǒ qù gōngyuán zǒuzou.",
+      "I only bought some fruit. Once everyone’s full, we can take the fruit and go for a walk in the park."
+    ],
+    [
+      "Lin",
+      "听起来不错。对了，洗手间在哪儿？有朋友第一次来，可能会不知道往哪边走。",
+      "Tīng qǐlai búcuò. Duì le, xǐshǒujiān zài nǎr? Yǒu péngyou dì yí cì lái, kěnéng huì bù zhīdào wǎng nǎbiān zǒu.",
+      "Sounds nice. Where’s the bathroom, by the way? Some friends may not know which way to go on their first visit."
+    ],
+    [
+      "Chen",
+      "在厨房右边。我刚打扫过，开着窗呢。要是屋里凉了，记得把空调关一下。",
+      "Zài chúfáng yòubian. Wǒ gāng dǎsǎo guo, kāizhe chuāng ne. Yàoshi wū lǐ liáng le, jìde bǎ kōngtiáo guān yíxià.",
+      "It’s to the right of the kitchen. I just cleaned it and left the window open. If it gets cool inside, remember to turn off the air conditioner."
+    ],
+    [
+      "Lin",
+      "好。桌上的花是你买的吗？我记得你以前很少在家里放花。",
+      "Hǎo. Zhuō shàng de huā shì nǐ mǎi de ma? Wǒ jìde nǐ yǐqián hěn shǎo zài jiā lǐ fàng huā.",
+      "Okay. Did you buy the flowers on the table? I remember you rarely kept flowers at home."
+    ],
+    [
+      "Chen",
+      "不是，是楼下的邻居送来的。她说欢迎我住在这里，还问我什么时候有空去她家喝茶。",
+      "Bú shì, shì lóuxià de línjū sòng lái de. Tā shuō huānyíng wǒ zhù zài zhèlǐ, hái wèn wǒ shénme shíhou yǒu kòng qù tā jiā hē chá.",
+      "No, my downstairs neighbor brought them. She welcomed me to the building and asked when I’d be free to come over for tea."
+    ],
+    [
+      "Lin",
+      "真好。听，有人在门口。可能是面条到了，我去开门，你先把碗拿出来吧。",
+      "Zhēn hǎo. Tīng, yǒu rén zài ménkǒu. Kěnéng shì miàntiáo dào le, wǒ qù kāi mén, nǐ xiān bǎ wǎn ná chūlai ba.",
+      "That’s lovely. Listen, someone’s at the door. Maybe the noodles are here. I’ll get the door while you bring out the bowls."
+    ],
+    [
+      "Chen",
+      "行。等朋友都到了，我们先吃饭，再照一张相。今天可是我第一次在新家请大家吃饭。",
+      "Xíng. Děng péngyou dōu dào le, wǒmen xiān chīfàn, zài zhào yì zhāng xiàng. Jīntiān kě shì wǒ dì yí cì zài xīn jiā qǐng dàjiā chīfàn.",
+      "Okay. Once everyone arrives, let’s eat first, then take a picture. This is my first time having everyone over for a meal at my new place."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "How long has Chen lived there?",
+      "options": [
+        "Two days.",
+        "Three weeks.",
+        "One month."
+      ],
+      "answer": 1,
+      "line": 1,
+      "cue": "Listen for the duration before Chen mentions the boxes."
+    },
+    {
+      "prompt": "谁给陈买了灯？",
+      "options": [
+        "姐姐。",
+        "朋友。",
+        "邻居。"
+      ],
+      "answer": 0,
+      "line": 3,
+      "cue": "Chen explains who bought the lamp."
+    },
+    {
+      "prompt": "When will the guests arrive?",
+      "options": [
+        "At six thirty.",
+        "At seven fifteen.",
+        "At six forty-five."
+      ],
+      "answer": 2,
+      "line": 5,
+      "cue": "Listen for the time expressed as a quarter to the hour."
+    },
+    {
+      "prompt": "陈请饭馆送什么过来？",
+      "options": [
+        "水果。",
+        "面条。",
+        "蛋糕。"
+      ],
+      "answer": 1,
+      "line": 7,
+      "cue": "Chen names the dish while explaining the delivery."
+    },
+    {
+      "prompt": "Where is the bathroom?",
+      "options": [
+        "To the right of the kitchen.",
+        "By the front door.",
+        "Next to the window in the living room."
+      ],
+      "answer": 0,
+      "line": 11,
+      "cue": "Listen for the directions after Lin asks."
+    }
+  ],
+  "starts": [
+    0,
+    6.85,
+    14.13,
+    21.3,
+    28.58,
+    34.88,
+    42.29,
+    50.68,
+    57,
+    63.76,
+    69.26,
+    76.21,
+    83.39,
+    89.76,
+    97.53,
+    104.52
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-10-new-home-gathering-line-01",
+    "dialogue:hsk3-10-new-home-gathering-line-02",
+    "dialogue:hsk3-10-new-home-gathering-line-03",
+    "dialogue:hsk3-10-new-home-gathering-line-04",
+    "dialogue:hsk3-10-new-home-gathering-line-05",
+    "dialogue:hsk3-10-new-home-gathering-line-06",
+    "dialogue:hsk3-10-new-home-gathering-line-07",
+    "dialogue:hsk3-10-new-home-gathering-line-08",
+    "dialogue:hsk3-10-new-home-gathering-line-09",
+    "dialogue:hsk3-10-new-home-gathering-line-10",
+    "dialogue:hsk3-10-new-home-gathering-line-11",
+    "dialogue:hsk3-10-new-home-gathering-line-12",
+    "dialogue:hsk3-10-new-home-gathering-line-13",
+    "dialogue:hsk3-10-new-home-gathering-line-14",
+    "dialogue:hsk3-10-new-home-gathering-line-15",
+    "dialogue:hsk3-10-new-home-gathering-line-16"
+  ],
+  "intentCues": [
+    "Ask how long your friend has lived here.",
+    "Give the duration and describe what changed.",
+    "Ask about the preparation and compliment a detail.",
+    "Explain who gave you two things.",
+    "Ask about arrival time and offer to help.",
+    "Give the time and say what furniture is needed.",
+    "Offer to help and ask about cooking.",
+    "Explain what you ordered and when it arrives.",
+    "Plan what to do when the food comes.",
+    "Say what you bought and suggest a walk.",
+    "Ask where guests can find the bathroom.",
+    "Give directions and mention the air conditioner.",
+    "Ask who bought the flowers.",
+    "Say who brought them and why.",
+    "Offer to answer the door and suggest a task.",
+    "Describe what everyone will do after arriving."
+  ],
+  "preListen": [
+    {
+      "chinese": "客厅",
+      "pinyin": "kètīng",
+      "english": "living room"
+    },
+    {
+      "chinese": "厨房",
+      "pinyin": "chúfáng",
+      "english": "kitchen"
+    },
+    {
+      "chinese": "难怪",
+      "pinyin": "nánguài",
+      "english": "no wonder"
+    }
+  ]
+}

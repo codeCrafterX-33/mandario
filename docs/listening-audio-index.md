@@ -50,6 +50,11 @@ These are episodes 11–13 within HSK 1; existing episode positions remain uncha
 | hsk3-04-feeling-better | Changing the plan | 16 | 101.09s | HSK 3 lesson 5: Feel better day by day |
 | hsk3-05-missing-key | Just before leaving | 16 | 98.49s | HSK 3 lesson 6: Find a way through |
 | hsk3-06-shirt-choice | A shirt that fits | 16 | 110.89s | HSK 3 lesson 7: Choose something that fits |
+| hsk3-07-new-neighbor | A neighbor’s welcome | 16 | 112.50s | HSK 3 lesson 8: People who make a place |
+| hsk3-08-airport-bag | Before takeoff | 16 | 105.08s | HSK 3 lesson 9: A journey in your own words |
+| hsk3-10-festival-program | An afternoon at the festival | 16 | 118.13s | HSK 3 lesson 10: Keep a day worth remembering |
+| hsk3-09-class-performance | One last rehearsal | 16 | 115.98s | HSK 3 lesson 11: Make learning part of life |
+| hsk3-10-new-home-gathering | The first evening at home | 16 | 114.28s | HSK 3 lesson 12: Tell the whole story |
 
 Selected source: `tmp/listening/takes/hsk3-01-weekend-plan/hsk3-pilot-v3.wav`. The full recording and 16 line replays are hosted in the dedicated listening account and verified in Postgres. Earlier takes and audit evidence are preserved locally. See `docs/listening-hsk3-pilot.md` for content review and release limits.
 

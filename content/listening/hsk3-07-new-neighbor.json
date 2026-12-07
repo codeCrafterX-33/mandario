@@ -1,0 +1,233 @@
+{
+  "title": "A neighbor’s welcome",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-share-a-neighborhood-story",
+  "audioKey": "dialogue:hsk3-07-new-neighbor",
+  "targetSeconds": 110,
+  "lines": [
+    [
+      "Lin",
+      "你搬到这里一个月了，跟邻居的关系怎么样？你以前不是有点儿担心吗？",
+      "Nǐ bān dào zhèlǐ yí ge yuè le, gēn línjū de guānxi zěnmeyàng? Nǐ yǐqián bú shì yǒudiǎnr dānxīn ma?",
+      "You’ve lived here for a month. How are things with your neighbors? Weren’t you a little worried at first?"
+    ],
+    [
+      "Chen",
+      "现在好极了！楼下住着一位阿姨，她很热情。她看到我，总会问我最近怎么样。",
+      "Xiànzài hǎo jí le! Lóuxià zhùzhe yí wèi āyí, tā hěn rèqíng. Tā kàndào wǒ, zǒng huì wèn wǒ zuìjìn zěnmeyàng.",
+      "Things are great now. There’s a very warm woman downstairs. Whenever she sees me, she asks how I’ve been."
+    ],
+    [
+      "Lin",
+      "你们是怎么认识的？是搬家的那天吗？我记得那天你拿了不少东西。",
+      "Nǐmen shì zěnme rènshi de? Shì bānjiā de nà tiān ma? Wǒ jìde nà tiān nǐ ná le bù shǎo dōngxi.",
+      "How did you meet? Was it on moving day? I remember you had a lot to carry."
+    ],
+    [
+      "Chen",
+      "对。刚来的时候，我找不到自己的楼。她带我到楼下，还帮我拿了一个包。",
+      "Duì. Gāng lái de shíhou, wǒ zhǎo bu dào zìjǐ de lóu. Tā dài wǒ dào lóuxià, hái bāng wǒ ná le yí ge bāo.",
+      "Yes. When I arrived, I couldn’t find my building. She took me there and helped carry one of my bags."
+    ],
+    [
+      "Lin",
+      "她真好。你以前见到不认识的人，常常不知道说什么。那天你们聊了什么？",
+      "Tā zhēn hǎo. Nǐ yǐqián jiàndào bú rènshi de rén, chángcháng bù zhīdào shuō shénme. Nà tiān nǐmen liáo le shénme?",
+      "That was kind of her. You used to be unsure what to say to people you didn’t know. What did you talk about that day?"
+    ],
+    [
+      "Chen",
+      "那天我有点儿害怕，几乎没说话。后来我们常在楼下见面，她跟我讲了不少故事。",
+      "Nà tiān wǒ yǒudiǎnr hàipà, jīhū méi shuōhuà. Hòulái wǒmen cháng zài lóuxià jiànmiàn, tā gēn wǒ jiǎng le bù shǎo gùshi.",
+      "I was a little nervous that day and hardly spoke. Later we often ran into each other downstairs, and she told me lots of stories."
+    ],
+    [
+      "Lin",
+      "是她年轻时候的故事吗？你上次说，有一位邻居以前在学校工作。",
+      "Shì tā niánqīng shíhou de gùshi ma? Nǐ shàng cì shuō, yǒu yí wèi línjū yǐqián zài xuéxiào gōngzuò.",
+      "Stories from when she was young? Last time you said one of your neighbors used to work at a school."
+    ],
+    [
+      "Chen",
+      "对，就是她。她以前教孩子唱歌。现在我也愿意跟她讲自己的生活，什么都能聊。",
+      "Duì, jiù shì tā. Tā yǐqián jiāo háizi chànggē. Xiànzài wǒ yě yuànyì gēn tā jiǎng zìjǐ de shēnghuó, shénme dōu néng liáo.",
+      "Yes, that’s her. She used to teach children to sing. Now I feel comfortable telling her about my life. We can talk about anything."
+    ],
+    [
+      "Lin",
+      "周末请她来家里喝茶吧。要是你想多请几位邻居，我也可以来帮你准备。",
+      "Zhōumò qǐng tā lái jiā lǐ hē chá ba. Yàoshi nǐ xiǎng duō qǐng jǐ wèi línjū, wǒ yě kěyǐ lái bāng nǐ zhǔnbèi.",
+      "Invite her over for tea this weekend. If you want to invite a few more neighbors, I can help you get ready."
+    ],
+    [
+      "Chen",
+      "好啊。星期六下午三点怎么样？谁有时间谁就来，不用等大家都到了才开始。",
+      "Hǎo a. Xīngqīliù xiàwǔ sān diǎn zěnmeyàng? Shéi yǒu shíjiān shéi jiù lái, bú yòng děng dàjiā dōu dào le cái kāishǐ.",
+      "Sure. How about Saturday at three? Anyone who’s free can come. We don’t have to wait for everyone before we start."
+    ],
+    [
+      "Lin",
+      "可以。那我带点儿水果过来。我们还需要买什么？你家里有茶吗？",
+      "Kěyǐ. Nà wǒ dài diǎnr shuǐguǒ guòlai. Wǒmen hái xūyào mǎi shénme? Nǐ jiā lǐ yǒu chá ma?",
+      "That works. I’ll bring some fruit. Do we need to buy anything else? Do you have tea at home?"
+    ],
+    [
+      "Chen",
+      "有，什么都不用买了。大家想喝茶就喝茶，想喝水就喝水，坐下来聊聊天就好。",
+      "Yǒu, shénme dōu bú yòng mǎi le. Dàjiā xiǎng hē chá jiù hē chá, xiǎng hē shuǐ jiù hē shuǐ, zuò xiàlai liáoliao tiān jiù hǎo.",
+      "Yes, there’s no need to buy anything. People can have tea or water, whatever they like. We can just sit and chat."
+    ],
+    [
+      "Lin",
+      "我记得楼下有一张长长的桌子。如果天气好，我们也可以到楼下坐。",
+      "Wǒ jìde lóuxià yǒu yì zhāng chángcháng de zhuōzi. Rúguǒ tiānqì hǎo, wǒmen yě kěyǐ dào lóuxià zuò.",
+      "I remember a long table downstairs. If the weather’s nice, we could sit downstairs too."
+    ],
+    [
+      "Chen",
+      "好。下雨的话还是在我家。我今天去问问阿姨，看看她下午有没有空。",
+      "Hǎo. Xiàyǔ de huà háishi zài wǒ jiā. Wǒ jīntiān qù wènwen āyí, kànkan tā xiàwǔ yǒu méiyǒu kòng.",
+      "Sounds good. If it rains, we’ll stay at my place. I’ll ask her today if she’s free that afternoon."
+    ],
+    [
+      "Lin",
+      "那我星期六两点半到，先帮你把桌子准备好。我还是带一些水果吧。",
+      "Nà wǒ xīngqīliù liǎng diǎn bàn dào, xiān bāng nǐ bǎ zhuōzi zhǔnbèi hǎo. Wǒ háishi dài yìxiē shuǐguǒ ba.",
+      "I’ll come at two thirty on Saturday and help you get the table ready. I’ll bring some fruit anyway."
+    ],
+    [
+      "Chen",
+      "行，两点半见。以前我总觉得这里很陌生，后来有了这些朋友，住在这里开心多了。",
+      "Xíng, liǎng diǎn bàn jiàn. Yǐqián wǒ zǒng juéde zhèlǐ hěn mòshēng, hòulái yǒu le zhèxiē péngyou, zhù zài zhèlǐ kāixīn duō le.",
+      "Great, see you at two thirty. This place used to feel so unfamiliar. After making these friends, I’m much happier living here."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "How did the neighbor help on moving day?",
+      "options": [
+        "She bought Chen a new bag.",
+        "She showed Chen the building and carried a bag.",
+        "She invited Chen to work at the school."
+      ],
+      "answer": 1,
+      "cue": "Chen describes two things she did when they first met.",
+      "line": 3
+    },
+    {
+      "prompt": "那位阿姨以前教孩子做什么？",
+      "options": [
+        "画画。",
+        "跑步。",
+        "唱歌。"
+      ],
+      "answer": 2,
+      "cue": "Listen for the activity Chen mentions when talking about her school job.",
+      "line": 7
+    },
+    {
+      "prompt": "Who can join them on Saturday?",
+      "options": [
+        "Anyone who is free.",
+        "Only the woman downstairs.",
+        "Only people who bring something."
+      ],
+      "answer": 0,
+      "cue": "Chen uses the repeated 谁 to explain who can come.",
+      "line": 9
+    },
+    {
+      "prompt": "下雨的话，他们在哪儿喝茶？",
+      "options": [
+        "在学校。",
+        "在陈家。",
+        "在楼下。"
+      ],
+      "answer": 1,
+      "cue": "Listen for the backup location Chen gives for rain.",
+      "line": 13
+    },
+    {
+      "prompt": "When will Lin arrive to help set up?",
+      "options": [
+        "Saturday at three.",
+        "Sunday at two thirty.",
+        "Saturday at two thirty."
+      ],
+      "answer": 2,
+      "cue": "Lin gives an earlier arrival time to get the table ready.",
+      "line": 14
+    }
+  ],
+  "starts": [
+    0,
+    5.67,
+    13.93,
+    19.92,
+    26.7,
+    33.41,
+    41.67,
+    47.67,
+    56.41,
+    62.78,
+    69.97,
+    76.19,
+    83.83,
+    90.23,
+    97.22,
+    103.18
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-07-new-neighbor-line-01",
+    "dialogue:hsk3-07-new-neighbor-line-02",
+    "dialogue:hsk3-07-new-neighbor-line-03",
+    "dialogue:hsk3-07-new-neighbor-line-04",
+    "dialogue:hsk3-07-new-neighbor-line-05",
+    "dialogue:hsk3-07-new-neighbor-line-06",
+    "dialogue:hsk3-07-new-neighbor-line-07",
+    "dialogue:hsk3-07-new-neighbor-line-08",
+    "dialogue:hsk3-07-new-neighbor-line-09",
+    "dialogue:hsk3-07-new-neighbor-line-10",
+    "dialogue:hsk3-07-new-neighbor-line-11",
+    "dialogue:hsk3-07-new-neighbor-line-12",
+    "dialogue:hsk3-07-new-neighbor-line-13",
+    "dialogue:hsk3-07-new-neighbor-line-14",
+    "dialogue:hsk3-07-new-neighbor-line-15",
+    "dialogue:hsk3-07-new-neighbor-line-16"
+  ],
+  "intentCues": [
+    "Ask how your friend is getting along with their neighbors.",
+    "Describe a welcoming neighbor and what she often asks.",
+    "Ask how they met.",
+    "Explain what help you got on moving day.",
+    "Ask what they talked about the first time.",
+    "Compare how you felt at first with what happened later.",
+    "Ask about the neighbor’s old job.",
+    "Describe what she did and how comfortable you are now.",
+    "Suggest an invitation and offer to help.",
+    "Suggest a time and say who can come.",
+    "Offer to bring something and ask what else is needed.",
+    "Tell your friend what guests can choose to drink.",
+    "Suggest an outdoor option if the weather is nice.",
+    "Give a plan for rain and say who you’ll ask first.",
+    "Give an earlier arrival time and offer to bring something.",
+    "Confirm the time and compare how you feel now with before."
+  ],
+  "preListen": [
+    {
+      "chinese": "搬家",
+      "pinyin": "bānjiā",
+      "english": "to move home"
+    },
+    {
+      "chinese": "聊天",
+      "pinyin": "liáotiān",
+      "english": "to chat"
+    },
+    {
+      "chinese": "陌生",
+      "pinyin": "mòshēng",
+      "english": "unfamiliar"
+    }
+  ]
+}

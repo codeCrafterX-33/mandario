@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import path from 'node:path';
+import {existsSync} from 'node:fs';
+import {listeningHeaderImage} from '../app/learn/hsk/listening/header-art';
 import {test} from 'node:test';
 import esmock from 'esmock';
 import React from 'react';
@@ -11,12 +13,29 @@ import {validateListeningDraft,loadListeningLessons} from '../scripts/validate-l
 Object.assign(globalThis,{React});
 const root=process.cwd();
 
-for(const id of ['hsk3-01-weekend-plan','hsk3-02-library-meeting','hsk3-03-guest-visit','hsk3-03-quiet-practice','hsk3-04-feeling-better','hsk3-05-missing-key','hsk3-06-shirt-choice']) test(`${id} has sustained listening, evidence-backed questions and a linked lesson`,()=>{
+const hsk3Episodes=listeningEpisodes.filter(e=>e.trackId==='hsk-3');
+const lessons=loadListeningLessons();
+
+test('HSK 3 Listening Lab has one episode per lesson in order',()=>{
+ assert.equal(hsk3Episodes.length,12);
+ assert.deepEqual(hsk3Episodes.map(e=>e.prerequisite),hsk3Lessons.map(l=>l.slug));
+});
+
+test('Each published Listening Lab episode has a distinct header asset',()=>{
+ const headers=listeningEpisodes.map(e=>listeningHeaderImage(e.id));
+ assert.equal(new Set(headers).size,listeningEpisodes.length);
+ for(const header of headers) assert.ok(header&&existsSync(path.join(root,'public',header)));
+});
+
+for(const {id} of hsk3Episodes) test(`${id} has sustained listening, evidence-backed questions and a linked lesson`,()=>{
  const episode=listeningEpisodes.find(e=>e.id===id);
  assert.ok(episode);
- const validation=validateListeningDraft(episode,loadListeningLessons());
+ const validation=validateListeningDraft(episode,lessons);
  assert.deepEqual(validation.errors,[]);
- assert.ok(validation.hanzi>=320&&validation.hanzi<=470);
+ const lesson=hsk3Lessons.find(l=>l.slug===episode.prerequisite);
+ assert.ok(lesson);
+ const [min,max]=lesson.number<=4?[320,400]:lesson.number<=8?[380,470]:[450,550];
+ assert.ok(validation.hanzi>=min&&validation.hanzi<=max);
  assert.ok(!validation.warnings.some((w:string)=>w.startsWith('Question')));
  assert.equal(episode.lines.length,16);
  assert.equal(episode.intentCues?.length,episode.lines.length);
@@ -69,4 +88,13 @@ test('Listening Lab selects each published level and its own recording manifest'
  assert.ok(seventh.includes('data-episode="hsk3-06-shirt-choice"'));
  assert.ok(seventh.includes('A shirt that fits'));
  assert.ok(seventh.includes('/images/mandario/listening/a-shirt-that-fits.webp'));
+ const eighth=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track:'hsk-3',episode:'8'})}));
+ assert.ok(eighth.includes('data-episode="hsk3-07-new-neighbor"'));
+ assert.ok(eighth.includes('A neighbor’s welcome'));
+ assert.ok(eighth.includes('/images/mandario/listening/a-neighbors-welcome.webp'));
+ for(const [index,episode] of hsk3Episodes.slice(8).entries()){
+  const html=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track:'hsk-3',episode:String(index+9)})}));
+  assert.ok(html.includes('data-episode="'+episode.id+'"'));
+  assert.ok(html.includes(listeningHeaderImage(episode.id)!));
+ }
 });

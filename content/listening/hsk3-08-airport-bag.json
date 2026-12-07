@@ -1,0 +1,228 @@
+{
+  "title": "Before takeoff",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-a-journey-in-your-own-words",
+  "audioKey": "dialogue:hsk3-08-airport-bag",
+  "targetSeconds": 120,
+  "lines": [
+    [
+      "Lin",
+      "你怎么还站在门口？司机已经把车停在楼下了，再不出发就要晚了。",
+      "Nǐ zěnme hái zhàn zài ménkǒu? Sījī yǐjīng bǎ chē tíng zài lóuxià le, zài bù chūfā jiù yào wǎn le.",
+      "Why are you still standing at the door? The driver has parked downstairs. We’ll be late if we don’t leave soon."
+    ],
+    [
+      "Chen",
+      "我刚把大箱子搬下去了，可是找不到那个小包。我的护照还在里面呢。",
+      "Wǒ gāng bǎ dà xiāngzi bān xiàqu le, kěshì zhǎo bu dào nà ge xiǎo bāo. Wǒ de hùzhào hái zài lǐmiàn ne.",
+      "I just took the big suitcase downstairs, but I can’t find the small bag. My passport is still inside it."
+    ],
+    [
+      "Lin",
+      "你最后一次用护照是什么时候？你昨晚不是把它拿出来给我看了吗？",
+      "Nǐ zuìhòu yí cì yòng hùzhào shì shénme shíhou? Nǐ zuówǎn bú shì bǎ tā ná chūlai gěi wǒ kàn le ma?",
+      "When did you last use it? Didn’t you take it out to show me last night?"
+    ],
+    [
+      "Chen",
+      "对，我看完就把护照放回小包里了。那时候小包还在客厅的椅子上。",
+      "Duì, wǒ kàn wán jiù bǎ hùzhào fàng huí xiǎo bāo lǐ le. Nà shíhou xiǎo bāo hái zài kètīng de yǐzi shàng.",
+      "Right. I put it back in the small bag after looking at it. The bag was still on a chair in the living room then."
+    ],
+    [
+      "Lin",
+      "椅子上只有一件衣服。你今天早上拿箱子的时候，会不会把小包也带下去了？",
+      "Yǐzi shàng zhǐ yǒu yí jiàn yīfu. Nǐ jīntiān zǎoshang ná xiāngzi de shíhou, huì bu huì bǎ xiǎo bāo yě dài xiàqu le?",
+      "There’s only a piece of clothing on the chair. Could you have taken the small bag downstairs with the suitcase this morning?"
+    ],
+    [
+      "Chen",
+      "有可能。我记得我把两件行李都放在门边，然后先拿了一个大的下去。",
+      "Yǒu kěnéng. Wǒ jìde wǒ bǎ liǎng jiàn xíngli dōu fàng zài mén biān, ránhòu xiān ná le yí ge dà de xiàqu.",
+      "Maybe. I remember putting both bags by the door and taking the big one downstairs first."
+    ],
+    [
+      "Lin",
+      "这样吧，我去问司机。你先在家里再找一遍，找到以后就给我打电话。",
+      "Zhèyàng ba, wǒ qù wèn sījī. Nǐ xiān zài jiā lǐ zài zhǎo yí biàn, zhǎodào yǐhòu jiù gěi wǒ dǎ diànhuà.",
+      "I’ll ask the driver. Look around the apartment once more and call me if you find it."
+    ],
+    [
+      "Chen",
+      "等一下，我想起来了！司机上楼帮忙的时候，我让他把小包也带走了。",
+      "Děng yíxià, wǒ xiǎng qǐlai le! Sījī shànglóu bāngmáng de shíhou, wǒ ràng tā bǎ xiǎo bāo yě dàizǒu le.",
+      "Hang on, I remember! When the driver came up to help, I asked him to take the small bag too."
+    ],
+    [
+      "Lin",
+      "那我问问他。好，他说已经把两个包都放进车里了，现在可以下楼了。",
+      "Nà wǒ wènwen tā. Hǎo, tā shuō yǐjīng bǎ liǎng ge bāo dōu fàng jìn chē lǐ le, xiànzài kěyǐ xiàlóu le.",
+      "Let me ask him. Okay, he says both bags are already in the car. We can go downstairs now."
+    ],
+    [
+      "Chen",
+      "太好了！下楼以后我先检查一下护照，再把小包放在我旁边，这样就不会忘了。",
+      "Tài hǎo le! Xiàlóu yǐhòu wǒ xiān jiǎnchá yíxià hùzhào, zài bǎ xiǎo bāo fàng zài wǒ pángbiān, zhèyàng jiù bú huì wàng le.",
+      "Great! I’ll check my passport downstairs, then keep the small bag next to me so I don’t forget it."
+    ],
+    [
+      "Lin",
+      "飞机九点起飞，可是现在已经七点半了。我们到机场大概要多长时间？",
+      "Fēijī jiǔ diǎn qǐfēi, kěshì xiànzài yǐjīng qī diǎn bàn le. Wǒmen dào jīchǎng dàgài yào duō cháng shíjiān?",
+      "The plane takes off at nine and it’s already seven thirty. About how long does it take to reach the airport?"
+    ],
+    [
+      "Chen",
+      "司机说三十分钟左右。他建议我们先向东走，再过河，那边的车比较少。",
+      "Sījī shuō sānshí fēnzhōng zuǒyòu. Tā jiànyì wǒmen xiān xiàng dōng zǒu, zài guò hé, nàbiān de chē bǐjiào shǎo.",
+      "The driver says about thirty minutes. He suggests going east first, then crossing the river. There’s less traffic that way."
+    ],
+    [
+      "Lin",
+      "听起来不错。到机场以后，你先把护照拿出来，我去看看我们应该往哪边走。",
+      "Tīng qǐlai búcuò. Dào jīchǎng yǐhòu, nǐ xiān bǎ hùzhào ná chūlai, wǒ qù kànkan wǒmen yīnggāi wǎng nǎbiān zǒu.",
+      "Sounds good. At the airport, get your passport out first while I find out which way we should go."
+    ],
+    [
+      "Chen",
+      "行。到了那座城市以后，我们先去住的地方放行李，然后再出去吃午饭吧。",
+      "Xíng. Dào le nà zuò chéngshì yǐhòu, wǒmen xiān qù zhù de dìfang fàng xíngli, ránhòu zài chūqu chī wǔfàn ba.",
+      "Okay. Once we arrive in the city, let’s drop off our bags where we’re staying, then go out for lunch."
+    ],
+    [
+      "Lin",
+      "好。我看过那边的介绍，公园离我们住的地方不远，下午还可以去河边走走。",
+      "Hǎo. Wǒ kàn guo nàbiān de jièshào, gōngyuán lí wǒmen zhù de dìfang bù yuǎn, xiàwǔ hái kěyǐ qù hébiān zǒuzou.",
+      "Sure. I read about the area. The park is close to where we’re staying, so we could walk by the river in the afternoon."
+    ],
+    [
+      "Chen",
+      "那就这么办。我们先下楼吧，这次我把护照拿在手里，到了车上再放回包里。",
+      "Nà jiù zhème bàn. Wǒmen xiān xiàlóu ba, zhè cì wǒ bǎ hùzhào ná zài shǒu lǐ, dào le chē shàng zài fàng huí bāo lǐ.",
+      "Let’s do that. Let’s head down. This time I’ll keep the passport in my hand and put it back in the bag once I’m in the car."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What was in the small bag?",
+      "options": [
+        "The passport.",
+        "A coat.",
+        "Lunch."
+      ],
+      "answer": 0,
+      "line": 1,
+      "cue": "Chen explains why the small bag matters."
+    },
+    {
+      "prompt": "小包最后在哪里？",
+      "options": [
+        "椅子上。",
+        "车里。",
+        "门边。"
+      ],
+      "answer": 1,
+      "line": 8,
+      "cue": "Listen to what the driver confirms."
+    },
+    {
+      "prompt": "What time does the plane take off?",
+      "options": [
+        "At seven thirty.",
+        "At eight.",
+        "At nine."
+      ],
+      "answer": 2,
+      "line": 10,
+      "cue": "Listen for the departure time before Lin mentions the current time."
+    },
+    {
+      "prompt": "司机打算先向哪边走？",
+      "options": [
+        "向西。",
+        "向东。",
+        "向南。"
+      ],
+      "answer": 1,
+      "line": 11,
+      "cue": "Chen repeats the directions the driver suggested."
+    },
+    {
+      "prompt": "What will they do first after arriving in the city?",
+      "options": [
+        "Drop off their luggage.",
+        "Go for lunch.",
+        "Walk by the river."
+      ],
+      "answer": 0,
+      "line": 13,
+      "cue": "Chen puts the first stop before lunch."
+    }
+  ],
+  "starts": [
+    0,
+    5.69,
+    12.77,
+    18.61,
+    25,
+    31.33,
+    37.99,
+    43.74,
+    49.82,
+    55.67,
+    62.29,
+    69.52,
+    76.54,
+    83.72,
+    90.33,
+    97.88
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-08-airport-bag-line-01",
+    "dialogue:hsk3-08-airport-bag-line-02",
+    "dialogue:hsk3-08-airport-bag-line-03",
+    "dialogue:hsk3-08-airport-bag-line-04",
+    "dialogue:hsk3-08-airport-bag-line-05",
+    "dialogue:hsk3-08-airport-bag-line-06",
+    "dialogue:hsk3-08-airport-bag-line-07",
+    "dialogue:hsk3-08-airport-bag-line-08",
+    "dialogue:hsk3-08-airport-bag-line-09",
+    "dialogue:hsk3-08-airport-bag-line-10",
+    "dialogue:hsk3-08-airport-bag-line-11",
+    "dialogue:hsk3-08-airport-bag-line-12",
+    "dialogue:hsk3-08-airport-bag-line-13",
+    "dialogue:hsk3-08-airport-bag-line-14",
+    "dialogue:hsk3-08-airport-bag-line-15",
+    "dialogue:hsk3-08-airport-bag-line-16"
+  ],
+  "intentCues": [
+    "Ask why your friend has not left.",
+    "Explain what is missing.",
+    "Ask when it was last used.",
+    "Say where you put it.",
+    "Suggest it might have gone downstairs.",
+    "Recall your steps.",
+    "Offer to check with the driver.",
+    "Remember who took it.",
+    "Report where the bag is.",
+    "Say how you will keep track of it.",
+    "Ask how long the drive takes.",
+    "Give the travel time and route.",
+    "Agree and plan the first airport steps.",
+    "Plan what to do after arriving.",
+    "Suggest a nearby afternoon activity.",
+    "Confirm the plan and where you will keep the passport."
+  ],
+  "preListen": [
+    {
+      "chinese": "客厅",
+      "pinyin": "kètīng",
+      "english": "living room"
+    },
+    {
+      "chinese": "机场",
+      "pinyin": "jīchǎng",
+      "english": "airport"
+    }
+  ]
+}

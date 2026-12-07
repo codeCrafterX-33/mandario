@@ -15,7 +15,7 @@ const illustrations: Readonly<Record<string, string>> = {
 
   'hsk2-01-morning-call': 'course/hsk-2/happy',
   'hsk2-02-after-school': 'course/hsk-3/study',
-  'hsk2-03-introductions': 'course/hsk-3/neighbors',
+  'hsk2-03-introductions': 'course/hsk-3/meeting',
   'hsk2-03-before-class': 'hsk-2-study-scene',
   'hsk2-04-at-the-station': 'course/hsk-3/journey',
   'hsk2-05-a-weekend-trip': 'hsk-3-catalog-landscape',
@@ -36,6 +36,11 @@ const illustrations: Readonly<Record<string, string>> = {
   'hsk3-04-feeling-better': 'listening/changing-the-plan',
   'hsk3-05-missing-key': 'listening/just-before-leaving',
   'hsk3-06-shirt-choice': 'listening/a-shirt-that-fits',
+  'hsk3-07-new-neighbor': 'listening/a-neighbors-welcome',
+  'hsk3-08-airport-bag': 'listening/before-takeoff',
+  'hsk3-10-festival-program': 'listening/festival-afternoon',
+  'hsk3-09-class-performance': 'listening/one-last-rehearsal',
+  'hsk3-10-new-home-gathering': 'listening/first-evening-at-home',
 };
 
 export function listeningHeaderImage(episodeId: string) {

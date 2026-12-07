@@ -1,6 +1,6 @@
 # HSK 3 Listening Lab draft review
 
-This document records the original ten short HSK 3 drafts. The first four original scenes have since been expanded into 16-turn recordings; see [episode 1](listening-hsk3-pilot.md), [episode 2](listening-hsk3-library.md), [the lesson 4 scene](listening-hsk3-practice.md), and [the lesson 5 scene](../content/listening/hsk3-04-feeling-better.json) for current evidence. A dedicated [lesson 3 scene](listening-hsk3-guests.md) has also been added. The [lesson 6 scene](../content/listening/hsk3-05-missing-key.json) has also been expanded and recorded. The [lesson 7 scene](../content/listening/hsk3-06-shirt-choice.json) is also recorded. Four original files remain unpublished preparation drafts, and dedicated lesson 10 coverage is still needed. The eight-turn counts and 40–75-second estimates below describe the original review.
+This is the historical review of the ten short drafts. The finished curriculum has one recording for each of the 12 lessons, including new scenes for lessons 3 and 10. See the [audio index](listening-audio-index.md) for the published sequence and the [handoff](listening-lab-handoff.md) for release evidence. The table and checks below describe the original drafts.
 
 | Draft | Prerequisite | Main listening task | Cumulative grammar focus |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ This document records the original ten short HSK 3 drafts. The first four origin
 | 09 A performance after class | Lesson 11: Make learning part of life | Recover missing material and distinguish arrival time from event start | Lesson 10 不但…而且…/只要…就…; lesson 11 被/除了/必须 |
 | 10 Getting a new home ready | Lesson 12: Tell the whole story | Integrate changed location, unfinished tasks and remaining time | Duration continuing to now; 为了; 差; 把/被 |
 
-All scripts have eight alternating Lin/Chen turns, Chinese, tone-marked pinyin, English, and three comprehension questions. Questions require distinct details or tracking changes; answer positions vary. Cue line indices are zero-based. The final two lesson combinations intentionally cover all twelve lessons within ten episodes.
+The original scripts had eight alternating Lin/Chen turns, Chinese, tone-marked pinyin, English, and three comprehension questions. Questions require distinct details or tracking changes; answer positions vary. Cue line indices are zero-based. The original plan combined some lesson material within ten episodes.
 
 ## Checks performed
 
@@ -29,4 +29,4 @@ These checks are structural and editorial; character coverage does not prove eve
 
 Generate one full recording per episode, preserve its original, align every turn against audible speech, then cut line clips with timestamp reset before fades. Populate `starts` and `lineAudioKeys` only after alignment; do not infer cuts from target duration or silence count alone. Validate audibility of every exported clip, upload to the dedicated listening account under HSK 3, and sync the corresponding content/audio records before registering episodes as ready.
 
-Keep these files in `content/listening/drafts/` until the complete audio, alignment, publishing and learner-flow checks pass. They are not part of the completed curriculum yet.
+The final episode files are in `content/listening/`.

@@ -1,0 +1,228 @@
+{
+  "title": "An afternoon at the festival",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-remember-a-day-together",
+  "audioKey": "dialogue:hsk3-10-festival-program",
+  "targetSeconds": 120,
+  "lines": [
+    [
+      "Lin",
+      "你看过周末的节目了吗？公园里有一个节日活动，我想去看看，你有时间吗？",
+      "Nǐ kàn guo zhōumò de jiémù le ma? Gōngyuán lǐ yǒu yí ge jiérì huódòng, wǒ xiǎng qù kànkan, nǐ yǒu shíjiān ma?",
+      "Have you seen the weekend program? There’s a festival event in the park. I’d like to go. Are you free?"
+    ],
+    [
+      "Chen",
+      "有啊。我最近在新闻里看到过这个节日，可是还不知道那天有什么活动。",
+      "Yǒu a. Wǒ zuìjìn zài xīnwén lǐ kàndào guo zhè ge jiérì, kěshì hái bù zhīdào nà tiān yǒu shénme huódòng.",
+      "Yes. I saw the festival in the news recently, but I don’t know what’s on that day."
+    ],
+    [
+      "Lin",
+      "早上有比赛，下午有音乐表演。表演的人不但会唱歌，而且会讲节日的故事。",
+      "Zǎoshang yǒu bǐsài, xiàwǔ yǒu yīnyuè biǎoyǎn. Biǎoyǎn de rén búdàn huì chànggē, érqiě huì jiǎng jiérì de gùshi.",
+      "There’s a competition in the morning and music in the afternoon. The performers will sing and tell stories about the festival."
+    ],
+    [
+      "Chen",
+      "我更想听关于节日历史的故事。上次有人讲得特别好，大家听得都忘了时间。",
+      "Wǒ gèng xiǎng tīng guānyú jiérì lìshǐ de gùshi. Shàng cì yǒu rén jiǎng de tèbié hǎo, dàjiā tīng de dōu wàng le shíjiān.",
+      "I’d rather hear about the history of the festival. Last time someone told the stories so well that everyone lost track of time."
+    ],
+    [
+      "Lin",
+      "那我们下午去吧。音乐两点开始，只要一点半到，就有时间先看看别的节目。",
+      "Nà wǒmen xiàwǔ qù ba. Yīnyuè liǎng diǎn kāishǐ, zhǐyào yì diǎn bàn dào, jiù yǒu shíjiān xiān kànkan bié de jiémù.",
+      "Let’s go in the afternoon. The music starts at two. If we get there at one thirty, we’ll have time to see something else first."
+    ],
+    [
+      "Chen",
+      "好。公园有两个门，我们在东门见吧。西门离表演的地方有点儿远。",
+      "Hǎo. Gōngyuán yǒu liǎng ge mén, wǒmen zài dōngmén jiàn ba. Xīmén lí biǎoyǎn de dìfang yǒudiǎnr yuǎn.",
+      "Okay. The park has two gates. Let’s meet at the east gate. The west gate is a bit far from the stage."
+    ],
+    [
+      "Lin",
+      "可以。听说公园里还有几种吃的。去年的蛋糕很有名，我们今年也尝一尝吧。",
+      "Kěyǐ. Tīngshuō gōngyuán lǐ hái yǒu jǐ zhǒng chī de. Qùnián de dàngāo hěn yǒumíng, wǒmen jīnnián yě cháng yi cháng ba.",
+      "Sure. I hear there are several kinds of food in the park. Last year’s cake was well known. Let’s try it this year."
+    ],
+    [
+      "Chen",
+      "可以，不过我不想吃太甜的。我先看看菜单，要是有新鲜水果，我就买一份。",
+      "Kěyǐ, búguò wǒ bù xiǎng chī tài tián de. Wǒ xiān kànkan càidān, yàoshi yǒu xīnxiān shuǐguǒ, wǒ jiù mǎi yí fèn.",
+      "Sure, but I don’t want anything too sweet. I’ll look at the menu first. If there’s fresh fruit, I’ll get a portion."
+    ],
+    [
+      "Lin",
+      "说到蛋糕，星期天不是你妹妹的生日吗？你可以买一小块带回去给她尝尝。",
+      "Shuō dào dàngāo, xīngqītiān bú shì nǐ mèimei de shēngrì ma? Nǐ kěyǐ mǎi yì xiǎo kuài dài huíqu gěi tā chángchang.",
+      "Speaking of cake, isn’t Sunday your sister’s birthday? You could bring a small piece home for her to try."
+    ],
+    [
+      "Chen",
+      "是啊。不过我已经给她买了礼物。她更喜欢音乐，我想把表演的照片发给她。",
+      "Shì a. Búguò wǒ yǐjīng gěi tā mǎi le lǐwù. Tā gèng xǐhuan yīnyuè, wǒ xiǎng bǎ biǎoyǎn de zhàopiàn fā gěi tā.",
+      "Yes, but I’ve already bought her a present. She likes music more. I’d like to send her pictures of the performance."
+    ],
+    [
+      "Lin",
+      "好主意。天气说下午可能会刮风。如果风太大，他们就会把表演搬到里面去。",
+      "Hǎo zhǔyi. Tiānqì shuō xiàwǔ kěnéng huì guā fēng. Rúguǒ fēng tài dà, tāmen jiù huì bǎ biǎoyǎn bān dào lǐmiàn qù.",
+      "Good idea. The forecast says it might be windy in the afternoon. If it’s too windy, they’ll move the performance indoors."
+    ],
+    [
+      "Chen",
+      "那也没关系。只要能听见音乐，在哪儿看都一样。我最担心的是我们找不到地方。",
+      "Nà yě méi guānxi. Zhǐyào néng tīngjiàn yīnyuè, zài nǎr kàn dōu yíyàng. Wǒ zuì dānxīn de shì wǒmen zhǎo bu dào dìfang.",
+      "That’s fine. As long as we can hear the music, I don’t mind where we watch it. I’m mostly worried about finding the place."
+    ],
+    [
+      "Lin",
+      "我可以把公园的地图发给你。到了东门以后，我们先往北走，过了河就能看见。",
+      "Wǒ kěyǐ bǎ gōngyuán de dìtú fā gěi nǐ. Dào le dōngmén yǐhòu, wǒmen xiān wǎng běi zǒu, guò le hé jiù néng kànjiàn.",
+      "I can send you a map. From the east gate we’ll first go north. We’ll see it once we cross the river."
+    ],
+    [
+      "Chen",
+      "好。看完节目以后，我们可以早点儿回家吗？晚上我要帮妹妹准备生日聚会。",
+      "Hǎo. Kàn wán jiémù yǐhòu, wǒmen kěyǐ zǎo diǎnr huí jiā ma? Wǎnshang wǒ yào bāng mèimei zhǔnbèi shēngrì jùhuì.",
+      "Okay. Can we head home early after the show? I need to help my sister get ready for her birthday party that evening."
+    ],
+    [
+      "Lin",
+      "当然。我们听完故事就走。要是你还需要人帮忙，我也可以跟你一起过去。",
+      "Dāngrán. Wǒmen tīng wán gùshi jiù zǒu. Yàoshi nǐ hái xūyào rén bāngmáng, wǒ yě kěyǐ gēn nǐ yìqǐ guòqu.",
+      "Of course. We’ll leave after the stories. If you still need a hand, I can come with you."
+    ],
+    [
+      "Chen",
+      "太好了。那周末一点半在东门见。你先把地图发给我，我也把时间记下来。",
+      "Tài hǎo le. Nà zhōumò yì diǎn bàn zài dōngmén jiàn. Nǐ xiān bǎ dìtú fā gěi wǒ, wǒ yě bǎ shíjiān jì xiàlai.",
+      "Great. See you at the east gate at one thirty this weekend. Send me the map and I’ll write down the time."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "What does Chen most want to hear?",
+      "options": [
+        "The results of the competition.",
+        "Stories about how the event began.",
+        "The weather report."
+      ],
+      "answer": 1,
+      "line": 3,
+      "cue": "Listen for the topic Chen would rather hear about."
+    },
+    {
+      "prompt": "他们在哪个门见面？",
+      "options": [
+        "东门。",
+        "西门。",
+        "北门。"
+      ],
+      "answer": 0,
+      "line": 5,
+      "cue": "Chen suggests the gate nearer the performance."
+    },
+    {
+      "prompt": "What will Chen buy if it’s available?",
+      "options": [
+        "A large cake.",
+        "A birthday present.",
+        "A portion of fresh fruit."
+      ],
+      "answer": 2,
+      "line": 7,
+      "cue": "Chen says what to order if it is on the menu."
+    },
+    {
+      "prompt": "风太大的话，表演会怎么样？",
+      "options": [
+        "搬到里面。",
+        "改到星期天。",
+        "提前开始。"
+      ],
+      "answer": 0,
+      "line": 10,
+      "cue": "Lin gives the backup plan for strong wind."
+    },
+    {
+      "prompt": "Why does Chen want to go home early?",
+      "options": [
+        "To watch the news.",
+        "To help prepare a birthday party.",
+        "To look for a map."
+      ],
+      "answer": 1,
+      "line": 13,
+      "cue": "Chen explains the evening commitment."
+    }
+  ],
+  "starts": [
+    0,
+    7.63,
+    14.34,
+    22.65,
+    29.76,
+    36.86,
+    44.37,
+    51.2,
+    60.04,
+    66.65,
+    73.98,
+    81.8,
+    89.31,
+    96.34,
+    103.07,
+    109.5
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-10-festival-program-line-01",
+    "dialogue:hsk3-10-festival-program-line-02",
+    "dialogue:hsk3-10-festival-program-line-03",
+    "dialogue:hsk3-10-festival-program-line-04",
+    "dialogue:hsk3-10-festival-program-line-05",
+    "dialogue:hsk3-10-festival-program-line-06",
+    "dialogue:hsk3-10-festival-program-line-07",
+    "dialogue:hsk3-10-festival-program-line-08",
+    "dialogue:hsk3-10-festival-program-line-09",
+    "dialogue:hsk3-10-festival-program-line-10",
+    "dialogue:hsk3-10-festival-program-line-11",
+    "dialogue:hsk3-10-festival-program-line-12",
+    "dialogue:hsk3-10-festival-program-line-13",
+    "dialogue:hsk3-10-festival-program-line-14",
+    "dialogue:hsk3-10-festival-program-line-15",
+    "dialogue:hsk3-10-festival-program-line-16"
+  ],
+  "intentCues": [
+    "Invite your friend to a weekend event.",
+    "Say what you have heard about it.",
+    "Compare the morning and afternoon program.",
+    "Say what you most want to hear.",
+    "Suggest a time and explain why.",
+    "Pick a gate and explain your choice.",
+    "Suggest trying a local food.",
+    "Say what you would order.",
+    "Suggest bringing something home.",
+    "Say what you already bought and what you might send.",
+    "Give the weather backup plan.",
+    "Say what matters to you and what worries you.",
+    "Offer a map and give directions.",
+    "Ask to go home early.",
+    "Agree and offer help.",
+    "Repeat the time and place."
+  ],
+  "preListen": [
+    {
+      "chinese": "活动",
+      "pinyin": "huódòng",
+      "english": "event"
+    },
+    {
+      "chinese": "地图",
+      "pinyin": "dìtú",
+      "english": "map"
+    }
+  ]
+}

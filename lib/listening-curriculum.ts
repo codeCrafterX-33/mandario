@@ -33,6 +33,11 @@ import hsk3QuietPractice from '@/content/listening/hsk3-03-quiet-practice.json';
 import hsk3FeelingBetter from '@/content/listening/hsk3-04-feeling-better.json';
 import hsk3MissingKey from '@/content/listening/hsk3-05-missing-key.json';
 import hsk3ShirtChoice from '@/content/listening/hsk3-06-shirt-choice.json';
+import hsk3NewNeighbor from '@/content/listening/hsk3-07-new-neighbor.json';
+import hsk3AirportBag from '@/content/listening/hsk3-08-airport-bag.json';
+import hsk3FestivalProgram from '@/content/listening/hsk3-10-festival-program.json';
+import hsk3ClassPerformance from '@/content/listening/hsk3-09-class-performance.json';
+import hsk3NewHome from '@/content/listening/hsk3-10-new-home-gathering.json';
 
 export type ListeningEpisode = Omit<typeof hsk1Cafe, 'prerequisite'> & {
   /** Optional course link; standalone scenes have an authoring vocabulary ceiling instead. */
@@ -79,6 +84,11 @@ export const listeningEpisodes: ListeningEpisode[] = [
   { ...hsk3FeelingBetter, id: 'hsk3-04-feeling-better', trackId: 'hsk-3' },
   { ...hsk3MissingKey, id: 'hsk3-05-missing-key', trackId: 'hsk-3' },
   { ...hsk3ShirtChoice, id: 'hsk3-06-shirt-choice', trackId: 'hsk-3' },
+  { ...hsk3NewNeighbor, id: 'hsk3-07-new-neighbor', trackId: 'hsk-3' },
+  { ...hsk3AirportBag, id: 'hsk3-08-airport-bag', trackId: 'hsk-3' },
+  { ...hsk3FestivalProgram, id: 'hsk3-10-festival-program', trackId: 'hsk-3' },
+  { ...hsk3ClassPerformance, id: 'hsk3-09-class-performance', trackId: 'hsk-3' },
+  { ...hsk3NewHome, id: 'hsk3-10-new-home-gathering', trackId: 'hsk-3' },
 ];
 
 export function findListeningEpisode(id: string) {
