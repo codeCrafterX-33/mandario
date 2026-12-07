@@ -159,6 +159,40 @@
       "cue": "Lin wants something to refer to next time."
     }
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    5.34,
+    12.73,
+    18.49,
+    25.24,
+    30.82,
+    37.55,
+    44.4,
+    51.72,
+    57.01,
+    64.22,
+    71.22,
+    78.24,
+    85.62,
+    93.07,
+    99.66
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-04-a-better-way-to-work-line-01",
+    "dialogue:hsk4-04-a-better-way-to-work-line-02",
+    "dialogue:hsk4-04-a-better-way-to-work-line-03",
+    "dialogue:hsk4-04-a-better-way-to-work-line-04",
+    "dialogue:hsk4-04-a-better-way-to-work-line-05",
+    "dialogue:hsk4-04-a-better-way-to-work-line-06",
+    "dialogue:hsk4-04-a-better-way-to-work-line-07",
+    "dialogue:hsk4-04-a-better-way-to-work-line-08",
+    "dialogue:hsk4-04-a-better-way-to-work-line-09",
+    "dialogue:hsk4-04-a-better-way-to-work-line-10",
+    "dialogue:hsk4-04-a-better-way-to-work-line-11",
+    "dialogue:hsk4-04-a-better-way-to-work-line-12",
+    "dialogue:hsk4-04-a-better-way-to-work-line-13",
+    "dialogue:hsk4-04-a-better-way-to-work-line-14",
+    "dialogue:hsk4-04-a-better-way-to-work-line-15",
+    "dialogue:hsk4-04-a-better-way-to-work-line-16"
+  ]
 }

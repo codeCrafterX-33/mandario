@@ -43,6 +43,8 @@ const illustrations: Readonly<Record<string, string>> = {
   'hsk3-10-new-home-gathering': 'listening/first-evening-at-home',
   'hsk4-01-keeping-in-touch': 'listening/keeping-in-touch',
   'hsk4-02-clearing-the-air': 'listening/clearing-the-air',
+  'hsk4-03-before-the-interview': 'listening/before-the-interview',
+  'hsk4-04-a-better-way-to-work': 'listening/a-better-way-to-work',
 };
 
 export function listeningHeaderImage(episodeId: string) {

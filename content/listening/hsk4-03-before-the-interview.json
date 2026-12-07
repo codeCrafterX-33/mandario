@@ -159,6 +159,40 @@
       "cue": "Chen contrasts appearance and comfort."
     }
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    4.43,
+    9.68,
+    14.33,
+    21.08,
+    25.12,
+    32.39,
+    38.64,
+    45.89,
+    51.06,
+    56.24,
+    62.46,
+    69.08,
+    74.05,
+    80.62,
+    86.26
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-03-before-the-interview-line-01",
+    "dialogue:hsk4-03-before-the-interview-line-02",
+    "dialogue:hsk4-03-before-the-interview-line-03",
+    "dialogue:hsk4-03-before-the-interview-line-04",
+    "dialogue:hsk4-03-before-the-interview-line-05",
+    "dialogue:hsk4-03-before-the-interview-line-06",
+    "dialogue:hsk4-03-before-the-interview-line-07",
+    "dialogue:hsk4-03-before-the-interview-line-08",
+    "dialogue:hsk4-03-before-the-interview-line-09",
+    "dialogue:hsk4-03-before-the-interview-line-10",
+    "dialogue:hsk4-03-before-the-interview-line-11",
+    "dialogue:hsk4-03-before-the-interview-line-12",
+    "dialogue:hsk4-03-before-the-interview-line-13",
+    "dialogue:hsk4-03-before-the-interview-line-14",
+    "dialogue:hsk4-03-before-the-interview-line-15",
+    "dialogue:hsk4-03-before-the-interview-line-16"
+  ]
 }
