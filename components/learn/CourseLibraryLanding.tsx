@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Headphones } from "lucide-react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import { CourseTrack } from "@/lib/chinese-course";
 import "./course-library.css";
@@ -32,10 +33,10 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
             const displayZh = isHsk ? "实用汉语 · HSK 1–6" : track.chineseTitle;
             const displayBadge = isHsk ? "MANDARIO HSK SERIES · NEW" : track.badge;
             const displayPill = isHsk
-              ? "HSK 1 & HSK 2 complete"
+              ? "HSK 1–3 complete"
               : `${readyLessons} of ${totalLessons} lessons ready`;
             const displayDesc = isHsk
-              ? "Six-level HSK 1–6 proficiency pathway. Study the complete HSK 1 pathway or continue with all 12 HSK 2 lessons. More levels are coming soon."
+              ? "Six-level HSK 1–6 proficiency pathway. Study the complete HSK 1, 2, and 3 courses, with 12 lessons in each level."
               : track.subtitle;
             const ctaLabel = isHsk
               ? "Browse HSK 1–6 levels →"
@@ -75,7 +76,7 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
                       <div className="lib-book-foot">
                         <span>{isHsk ? "6 LEVELS" : `${track.units.length} UNITS`}</span>
                         <span>
-                          {isHsk ? "HSK 1 + HSK 2" : `${readyLessons} / ${totalLessons} LIVE`}
+                          {isHsk ? "HSK 1–3" : `${readyLessons} / ${totalLessons} LIVE`}
                         </span>
                       </div>
                     </div>
@@ -95,6 +96,20 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
             );
           })}
         </div>
+
+        <Link href="/learn/hsk/listening" prefetch={false} className="lib-listening-banner">
+          <span className="lib-listening-icon" aria-hidden="true">
+            <Headphones size={22} />
+          </span>
+          <div className="lib-listening-copy">
+            <span className="lib-listening-eyebrow">HSK 1–3</span>
+            <strong>HSK Listening Lab</strong>
+            <p>
+              Practise real-world Mandarin conversations with comprehension checks, line-by-line replays, and Speaking Studio role-play.
+            </p>
+          </div>
+          <span className="lib-listening-cta">Open Listening Lab →</span>
+        </Link>
 
         <aside className="lib-tip">
           <LaoshiMascot mood="tip" size="xs" />
