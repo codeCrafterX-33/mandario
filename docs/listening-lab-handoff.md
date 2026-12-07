@@ -101,3 +101,7 @@ The 3 full recordings and 36 line recordings are in the dedicated listening Clou
 ## HSK 3 lesson 5
 
 Episode 5, **Changing the plan** (`hsk3-04-feeling-better`), has 16 turns, 382 hanzi and five questions. It uses a changed health state, a duration comparison and a rescheduled walk to practise lesson 5 grammar. The 101.09-second recording came from one approved Flash Lite TTS request. Local Whisper small matched 99.6% of the full script and independently checked the 16 clips. The retained source and audit are under `tmp/listening/takes/hsk3-04-feeling-better/`. The core sequence targets one episode per lesson across all 12 lessons.
+
+## HSK 3 lesson 6
+
+Episode 6, **Just before leaving** (`hsk3-05-missing-key`), links to **Find a way through**. It has 16 turns, 396 hanzi, five questions, and 16 role-play cues. A single Flash Lite TTS take produced the 98.49-second mastered recording. Local faster-whisper small matched 99.0% of the full script and independently transcribed all 16 clips, each with at least 95% normalized character similarity. The source and alignment are under `tmp/listening/takes/hsk3-05-missing-key/`. All 17 Cloudinary URLs returned HTTP 200. Postgres readback confirmed the 17 matching audio records and the lesson attachment.

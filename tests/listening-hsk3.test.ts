@@ -11,7 +11,7 @@ import {validateListeningDraft,loadListeningLessons} from '../scripts/validate-l
 Object.assign(globalThis,{React});
 const root=process.cwd();
 
-for(const id of ['hsk3-01-weekend-plan','hsk3-02-library-meeting','hsk3-03-guest-visit','hsk3-03-quiet-practice','hsk3-04-feeling-better']) test(`${id} has sustained listening, evidence-backed questions and a linked lesson`,()=>{
+for(const id of ['hsk3-01-weekend-plan','hsk3-02-library-meeting','hsk3-03-guest-visit','hsk3-03-quiet-practice','hsk3-04-feeling-better','hsk3-05-missing-key']) test(`${id} has sustained listening, evidence-backed questions and a linked lesson`,()=>{
  const episode=listeningEpisodes.find(e=>e.id===id);
  assert.ok(episode);
  const validation=validateListeningDraft(episode,loadListeningLessons());
@@ -61,4 +61,8 @@ test('Listening Lab selects each published level and its own recording manifest'
  assert.ok(fourth.includes('data-episode="hsk3-03-quiet-practice"'));
  assert.ok(fourth.includes('Practising with a friend'));
  assert.ok(fourth.includes('/mandario/listening/hsk-3/'));
+ const sixth=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track:'hsk-3',episode:'6'})}));
+ assert.ok(sixth.includes('data-episode="hsk3-05-missing-key"'));
+ assert.ok(sixth.includes('Just before leaving'));
+ assert.ok(sixth.includes('/images/mandario/listening/just-before-leaving.webp'));
 });
