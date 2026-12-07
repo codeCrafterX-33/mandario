@@ -1,12 +1,21 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
 import { Headphones } from "lucide-react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import { CourseTrack } from "@/lib/chinese-course";
 import "./course-library.css";
 
 export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
+  const router = useRouter();
+  const [opening, setOpening] = useState<string | null>(null);
+  const navigationTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => {
+    if (navigationTimer.current) clearTimeout(navigationTimer.current);
+  }, []);
+
   return (
     <main className="lib-stage">
       <div className="lib-wrap">
@@ -33,10 +42,10 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
             const displayZh = isHsk ? "实用汉语 · HSK 1–6" : track.chineseTitle;
             const displayBadge = isHsk ? "MANDARIO HSK SERIES · NEW" : track.badge;
             const displayPill = isHsk
-              ? "HSK 1–3 complete"
+              ? "HSK 1–4 complete"
               : `${readyLessons} of ${totalLessons} lessons ready`;
             const displayDesc = isHsk
-              ? "Six-level HSK 1–6 proficiency pathway. Study the complete HSK 1, 2, and 3 courses, with 12 lessons in each level."
+              ? "Six-level HSK 1–6 proficiency pathway. Study HSK 1–3 with 12 lessons per level, then explore all 20 lessons in HSK 4."
               : track.subtitle;
             const ctaLabel = isHsk
               ? "Browse HSK 1–6 levels →"
@@ -47,7 +56,14 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
                 key={track.id}
                 href={href}
                 prefetch={false}
-                className="lib-card"
+                className={`lib-card${opening === track.id ? " lib-card-opening" : ""}`}
+                onNavigate={(event) => {
+                  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+                  event.preventDefault();
+                  if (navigationTimer.current) return;
+                  setOpening(track.id);
+                  navigationTimer.current = setTimeout(() => router.push(href), 550);
+                }}
               >
                 <div className="lib-book-stage" aria-hidden="true">
                   <span className="lib-book-floor" />
@@ -58,6 +74,11 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
                   >
                     <div className="lib-book-spine" />
                     <div className="lib-book-pages" />
+                    <div className="lib-book-inside">
+                      <span>学而时习之</span>
+                      <strong>{displayTitle}</strong>
+                      <span>Your next chapter awaits.</span>
+                    </div>
                     <div className="lib-book-cover">
                       <div className="lib-book-top">
                         <span className="lib-book-vol">
@@ -76,7 +97,7 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
                       <div className="lib-book-foot">
                         <span>{isHsk ? "6 LEVELS" : `${track.units.length} UNITS`}</span>
                         <span>
-                          {isHsk ? "HSK 1–3" : `${readyLessons} / ${totalLessons} LIVE`}
+                          {isHsk ? "HSK 1–4" : `${readyLessons} / ${totalLessons} LIVE`}
                         </span>
                       </div>
                     </div>
