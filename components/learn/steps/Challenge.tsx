@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useState } from "react";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
-import { ChineseLesson, gradeLessonAnswer } from "@/lib/chinese-course";
+import type { ChineseLesson } from "@/lib/chinese-course-types";
+import { gradeLessonAnswer } from "@/lib/chinese-course-exercises";
 import { getHskUnitCheckpointForLesson } from "@/lib/hsk-unit-checkpoints";
 import { RubyText } from "./shared";
 

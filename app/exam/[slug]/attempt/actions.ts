@@ -9,7 +9,7 @@ import {
   type AttemptStatus,
   type DatabaseAttemptState,
 } from "@/lib/exam-attempt";
-import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
+import { getSnapshotQuestions, resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { scoreExamAttempt } from "@/lib/exam-scoring";
 import { finalizeExpiredAttempt } from "@/lib/exam-finalization";
 import { storedQuestionSelect, type ExamQuestion } from "@/lib/exam-questions";
@@ -53,10 +53,6 @@ async function getOwnedAttempt(attemptId: string, userId: string) {
       exam: {
         select: {
           id: true,
-          questions: {
-            orderBy: [{ createdAt: "asc" as const }, { id: "asc" as const }],
-            select: storedQuestionSelect,
-          },
         },
       },
       expiresAt: true,
@@ -73,7 +69,12 @@ async function getOwnedAttempt(attemptId: string, userId: string) {
     throw new Error("You no longer have access to this exam.");
   }
 
-  return attempt;
+  const questions = getSnapshotQuestions(attempt.questionSnapshot) ?? await prismadb.question.findMany({
+    where: { examId: attempt.exam.id },
+    orderBy: [{ createdAt: "asc" }, { id: "asc" }],
+    select: storedQuestionSelect,
+  });
+  return { ...attempt, exam: { ...attempt.exam, questions } };
 }
 
 function sanitizeAttemptState(input: AttemptUpdateInput, questionCount: number) {

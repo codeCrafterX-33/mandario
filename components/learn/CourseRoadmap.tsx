@@ -4,14 +4,14 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ChineseLesson, CourseTrackId, CourseUnit } from "@/lib/chinese-course";
 import {
-  COURSE_PROGRESS_KEY,
+  courseProgressStorageKey,
   CourseProgress,
   completedLessonSteps,
   mergeCourseProgress,
   readCourseProgress,
 } from "@/lib/chinese-course-progress";
 import {
-  SAVED_WORDS_KEY,
+  savedWordsStorageKey,
   SavedWordEntry,
   readSavedWords,
   toggleSavedWord,
@@ -53,15 +53,16 @@ export function CourseRoadmap({
   const [activePhase, setActivePhase] = useState<string>(
     trackId !== "elementary-1" ? "all" : "phase-1",
   );
+  const [storageUserId, setStorageUserId] = useState<string | null>(null);
 
   useEffect(() => {
     let cancelled = false;
     let local: CourseProgress = {};
     let localWords: SavedWordEntry[] = [];
     try {
-      local = readCourseProgress(localStorage.getItem(COURSE_PROGRESS_KEY));
+      local = readCourseProgress(localStorage.getItem(courseProgressStorageKey()));
       setProgress(local);
-      localWords = readSavedWords(localStorage.getItem(SAVED_WORDS_KEY));
+      localWords = readSavedWords(localStorage.getItem(savedWordsStorageKey()));
       setSavedWords(localWords);
     } catch {
       setProgress({});
@@ -75,16 +76,22 @@ export function CourseRoadmap({
         (
           data: {
             authenticated?: boolean;
+            userId?: string;
             progress?: CourseProgress;
             savedWords?: SavedWordEntry[];
           } | null,
         ) => {
           if (cancelled || !data?.authenticated) return;
+          setStorageUserId(data.userId ?? null);
+          const progressKey = courseProgressStorageKey(data.userId);
+          const wordsKey = savedWordsStorageKey(data.userId);
+          local = readCourseProgress(localStorage.getItem(progressKey));
+          localWords = readSavedWords(localStorage.getItem(wordsKey));
           if (data.progress) {
             const merged = mergeCourseProgress(data.progress, local);
             setProgress(merged);
             try {
-              localStorage.setItem(COURSE_PROGRESS_KEY, JSON.stringify(merged));
+              localStorage.setItem(progressKey, JSON.stringify(merged));
             } catch {
               // Ignore storage error
             }
@@ -96,7 +103,7 @@ export function CourseRoadmap({
             const mergedWords = Array.from(byHanzi.values());
             setSavedWords(mergedWords);
             try {
-              localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(mergedWords));
+              localStorage.setItem(wordsKey, JSON.stringify(mergedWords));
             } catch {
               // Ignore storage error
             }
@@ -114,7 +121,7 @@ export function CourseRoadmap({
     const next = toggleSavedWord(savedWords, word);
     setSavedWords(next);
     try {
-      localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(next));
+      localStorage.setItem(savedWordsStorageKey(storageUserId), JSON.stringify(next));
     } catch {
       // Ignore storage error
     }
@@ -186,7 +193,7 @@ export function CourseRoadmap({
           <em>Take a quiz →</em>
         </Link>
         <Link href="/hsk-exams" className="learn-companion-card" prefetch={false}>
-          <span className="learn-eyebrow">MILESTONE · HSK 1–6</span>
+          <span className="learn-eyebrow">YOUR PATH · HSK 1–6</span>
           <strong>HSK Mock Exams</strong>
           <p>Test your progress on real timed HSK papers after Unit 3 &amp; 6.</p>
           <em>Browse exams →</em>

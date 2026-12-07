@@ -62,12 +62,13 @@ export function buildVocabularyQuizOptions(
   prompt: QuizVocabItem | null,
   filteredItems: QuizVocabItem[],
   allItems: QuizVocabItem[],
+  round = 0,
 ): VocabularyQuizOptionsResult {
   if (!prompt) {
     return { options: [], canScore: false };
   }
 
-  const seed = hashPromptId(prompt.id);
+  const seed = hashPromptId(`${prompt.id}:${round}`);
   const seen = new Set<string>([prompt.english]);
 
   const distractors = pickDistinctDistractors(filteredItems, prompt, seed, seen, 3);
@@ -83,7 +84,13 @@ export function buildVocabularyQuizOptions(
     );
   }
 
-  const options = [prompt.english, ...distractors].sort((a, b) => a.localeCompare(b));
+  const options = [prompt.english, ...distractors];
+  let shuffleSeed = seed;
+  for (let i = options.length - 1; i > 0; i--) {
+    shuffleSeed = (Math.imul(shuffleSeed, 1664525) + 1013904223) >>> 0;
+    const j = shuffleSeed % (i + 1);
+    [options[i], options[j]] = [options[j], options[i]];
+  }
   return {
     options,
     canScore: options.length >= 2,

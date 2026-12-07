@@ -1,3 +1,5 @@
+import { assertSameOrigin, readBoundedJson, RequestValidationError } from "@/lib/request-safety";
+import { mergeCourseStepsAtomic } from "@/lib/course-progress-write";
 import { NextResponse } from "next/server";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { findChineseLesson } from "@/lib/chinese-course";
@@ -36,12 +38,23 @@ export async function GET() {
 
   return NextResponse.json({
     authenticated: true,
+    userId,
     progress,
     savedWords: savedRows,
   });
 }
 
 export async function POST(request: Request) {
+  try {
+    assertSameOrigin(request);
+    return await saveProgress(request);
+  } catch (error) {
+    if (error instanceof RequestValidationError) return NextResponse.json({ error: error.message }, { status: error.status });
+    return NextResponse.json({ error: "Your progress could not be saved. Please try again." }, { status: 503 });
+  }
+}
+
+async function saveProgress(request: Request) {
   if (!isDatabaseConfigured() || !isClerkConfigured()) {
     return NextResponse.json({ error: "Account access is unavailable." }, { status: 503 });
   }
@@ -51,7 +64,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ synced: false }, { status: 401 });
   }
 
-  const body = (await request.json().catch(() => null)) as
+  const body = (await readBoundedJson(request)) as
     | { type: "step"; lessonSlug?: unknown; stepId?: unknown }
     | { type: "merge"; progress?: unknown }
     | {
@@ -74,19 +87,7 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "Unknown lesson or step." }, { status: 404 });
     }
 
-    const existing = await prismadb.courseLessonProgress.findUnique({
-      where: { userId_lessonSlug: { userId, lessonSlug: lesson.slug } },
-      select: { completedSteps: true },
-    });
-    const nextSteps = Array.from(
-      new Set([...(existing?.completedSteps ?? []), body.stepId]),
-    );
-
-    await prismadb.courseLessonProgress.upsert({
-      where: { userId_lessonSlug: { userId, lessonSlug: lesson.slug } },
-      create: { userId, lessonSlug: lesson.slug, completedSteps: nextSteps },
-      update: { completedSteps: nextSteps },
-    });
+    const nextSteps = await mergeCourseStepsAtomic(prismadb, userId, lesson.slug, [body.stepId]);
 
     return NextResponse.json({ synced: true, completedSteps: nextSteps });
   }
@@ -106,19 +107,7 @@ export async function POST(request: Request) {
       );
       if (cleanSteps.length === 0) continue;
 
-      const existing = await prismadb.courseLessonProgress.findUnique({
-        where: { userId_lessonSlug: { userId, lessonSlug: lesson.slug } },
-        select: { completedSteps: true },
-      });
-      const merged = Array.from(
-        new Set([...(existing?.completedSteps ?? []), ...cleanSteps]),
-      );
-
-      await prismadb.courseLessonProgress.upsert({
-        where: { userId_lessonSlug: { userId, lessonSlug: lesson.slug } },
-        create: { userId, lessonSlug: lesson.slug, completedSteps: merged },
-        update: { completedSteps: merged },
-      });
+      await mergeCourseStepsAtomic(prismadb, userId, lesson.slug, cleanSteps);
     }
 
     return NextResponse.json({ synced: true });
@@ -147,10 +136,17 @@ export async function POST(request: Request) {
     const pinyin = typeof word.pinyin === "string" ? word.pinyin.trim().slice(0, 64) : "";
     const meaning = typeof word.meaning === "string" ? word.meaning.trim().slice(0, 128) : "";
 
-    await prismadb.savedCourseWord.upsert({
-      where: { userId_hanzi: { userId, hanzi } },
-      create: { userId, hanzi, pinyin, meaning },
-      update: { pinyin, meaning },
+    await prismadb.$transaction(async tx => {
+      await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`saved-words:${userId}`}))`;
+      const existing = await tx.savedCourseWord.findUnique({ where: { userId_hanzi: { userId, hanzi } }, select: { id: true } });
+      if (!existing && await tx.savedCourseWord.count({ where: { userId } }) >= 2_000) {
+        throw new RequestValidationError("Your word bank is full. Remove a word before saving another.", 409);
+      }
+      await tx.savedCourseWord.upsert({
+        where: { userId_hanzi: { userId, hanzi } },
+        create: { userId, hanzi, pinyin, meaning },
+        update: { pinyin, meaning },
+      });
     });
 
     return NextResponse.json({ synced: true });

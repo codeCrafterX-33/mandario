@@ -92,7 +92,10 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
     const textChoices = nativeHsk2ListeningChoices(question.id, question.questionText, options, originalPresentation);
     if (textChoices && presentation) {
       options = textChoices.options;
-      const { imageUrl: _rowImage, imageUrls: _rowImages, optionImages: _optionImages, ...rest } = presentation;
+      const rest = { ...presentation };
+      delete rest.imageUrl;
+      delete rest.imageUrls;
+      delete rest.optionImages;
       presentation = { ...rest, optionPinyin: textChoices.pinyin };
     }
     // Legacy HSK 3 matching banks were imported with an extra letter. Only
@@ -107,7 +110,8 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
     const nativeOptions = sourceNumber ? h21004ListeningOptions[Number(sourceNumber[1])] : undefined;
     // Enrich old immutable snapshots as well as newly read rows, without changing answer indices.
     if (presentation && nativeOptions && nativeOptions.length === options.length && nativeOptions.every(([hanzi], i) => options[i] === hanzi)) {
-      const { imageUrl: _pdfStrip, ...rest } = presentation;
+      const rest = { ...presentation };
+      delete rest.imageUrl;
       presentation = { ...rest, optionPinyin: nativeOptions.map(([, pinyin]) => pinyin) };
     }
 
@@ -116,7 +120,8 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
     if (presentation && !presentation.body && readingNumber && presentation.imageUrl === `/api/exam-media/hsk-2-h21004/q${Number(readingNumber[1])}.webp`) {
       const native = h21004ReadingPresentation(Number(readingNumber[1]));
       if (native) {
-        const { imageUrl: _textCrop, ...rest } = presentation;
+        const rest = { ...presentation };
+        delete rest.imageUrl;
         presentation = { ...rest, ...native };
       }
     }

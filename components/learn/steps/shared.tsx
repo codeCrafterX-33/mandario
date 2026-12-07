@@ -54,7 +54,7 @@ export function Voice({
       <AudioPromptPlayer audioUrl={audioUrl} speechText={text} label={label} />
       <small>
         {audioUrl
-          ? "Neural Mandarin audio · listen, then say it aloud"
+          ? "Listen to the Mandarin, then say it aloud"
           : "Practice voice · listen, then say it aloud"}
       </small>
     </div>

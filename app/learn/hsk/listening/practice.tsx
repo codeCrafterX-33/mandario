@@ -8,6 +8,7 @@ import type { LessonWord } from '@/lib/chinese-course';
 import type { ListeningEpisode } from '@/lib/listening-curriculum';
 import type { ListeningSubmission } from '@/lib/listening-progress';
 import { emptyAssistance, emptyListening, emptySpeaking, mergePlayedRanges, playedRatio, qualifiesIndependent, union, type AssistanceMeta, type ListeningMeta, type SpeakingMeta, type PlayedRange } from '@/lib/listening-measurement';
+import { readListeningRecovery, restoredCorrections } from '@/lib/listening-recovery';
 import { TranscriptLine, WordInspector } from './transcript';
 import { SpeakingStudio } from './speaking-studio';
 
@@ -15,18 +16,18 @@ export type ResumedListeningAttempt = {
   id: string; firstAnswers: number[]; nextQuestion: number; measurementVersion: number | null;
   independentScore: number | null; listeningMeta: ListeningMeta | null; assistanceMeta: AssistanceMeta | null; speakingMeta: SpeakingMeta | null;
 };
-export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAttempt, canSave, contentVersion, words, previouslyPractised }: {
+export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAttempt, canSave, contentVersion, words, previouslyPractised, recoveryScope = null }: {
   audioUrl: string; lineAudioUrls: string[]; episode: ListeningEpisode;
   initialAttempt: ResumedListeningAttempt | null; canSave: boolean; contentVersion: string;
-  words: LessonWord[]; previouslyPractised: boolean;
+  words: LessonWord[]; previouslyPractised: boolean; recoveryScope?: string | null;
 }) {
   const sectionRef = useRef<HTMLElement>(null);
   const player = useRef<HTMLAudioElement>(null), linePlayer = useRef<HTMLAudioElement>(null);
   const [activeLine, setActiveLine] = useState<number | null>(null);
   const completedInitially = Boolean(initialAttempt && initialAttempt.firstAnswers.length === episode.questions.length);
-  // A completed attempt reopens on Guided Review so learners can inspect answers
-  // or continue to Speaking Studio without taking the comprehension check again.
-  const [tab, setTab] = useState<'check' | 'review' | 'speaking'>(completedInitially ? 'review' : 'check');
+  // A completed attempt reopens on the result screen so learners can continue
+  // to Speaking Studio without taking the comprehension check again.
+  const [tab, setTab] = useState<'check' | 'review' | 'speaking'>('check');
   const [answers, setAnswers] = useState(initialAttempt?.firstAnswers ?? []);
   const answersRef = useRef(answers);
   const [complete, setComplete] = useState(completedInitially);
@@ -40,7 +41,7 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
   const [toneColors, setToneColors] = useState(true);
   const [loop, setLoop] = useState(false);
   const [word, setWord] = useState<LessonWord | null>(null);
-  const [repairChoices, setRepairChoices] = useState<Record<number, number>>({});
+  const [repairChoices, setRepairChoices] = useState<Record<number, number>>(() => restoredCorrections(initialAttempt?.assistanceMeta?.correctedQuestions ?? [], episode));
   const [error, setError] = useState('');
   const attemptId = useRef(initialAttempt?.id ?? null);
   const version = useRef(initialAttempt ? initialAttempt.measurementVersion : 1);
@@ -59,10 +60,75 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
   const lastSaveToastAt = useRef(0);
   const lastCompleteToastAt = useRef(0);
 
+  const recoveryKey = recoveryScope ? JSON.stringify(['mandario:listening:v1', recoveryScope, episode.id, contentVersion, audioUrl]) : null;
+  const baselineId = useRef(initialAttempt?.id ?? null);
+  const [recoveryError, setRecoveryError] = useState(false);
+  function snapshot(): ListeningSubmission {
+    attemptId.current ??= crypto.randomUUID();
+    return { attemptId: attemptId.current, episodeId: episode.id, contentVersion,
+      firstAnswers: [...answersRef.current], nextQuestion: answersRef.current.length,
+      ...(version.current === 1 ? { measurementVersion: 1 as const, listeningMeta: { ...listening.current } } : {}),
+      assistanceMeta: structuredClone(assistance.current), speakingMeta: structuredClone(speaking.current) };
+  }
+  function backup(needsSave = pending.current !== null) {
+    if (!recoveryKey) return;
+    try {
+      sessionStorage.setItem(recoveryKey, JSON.stringify({ baselineId: baselineId.current, submission: snapshot(),
+        ranges: ranges.current, normalRanges: normalRanges.current, pending: needsSave }));
+      setRecoveryError(false);
+    } catch { setRecoveryError(true); }
+  }
+  const restored = useRef(false);
+  useEffect(() => {
+    if (restored.current || !recoveryKey) return;
+    restored.current = true;
+    let raw: string | null = null;
+    try { raw = sessionStorage.getItem(recoveryKey); } catch { setRecoveryError(true); }
+    const saved = readListeningRecovery(raw, episode, contentVersion, initialAttempt);
+    if (!saved) return;
+    const s = saved.submission;
+    baselineId.current = saved.baselineId;
+    attemptId.current = s.attemptId; version.current = s.measurementVersion ?? null;
+    listening.current = s.listeningMeta ?? emptyListening();
+    assistance.current = s.assistanceMeta!; speaking.current = s.speakingMeta!;
+    if (initialAttempt?.id === s.attemptId) {
+      version.current = initialAttempt.measurementVersion;
+      const server = initialAttempt.listeningMeta;
+      if (server) {
+        listening.current = initialAttempt.firstAnswers.length === episode.questions.length ? server : {
+          playedRatio: Math.max(server.playedRatio, listening.current.playedRatio),
+          normalRatio: Math.max(server.normalRatio, listening.current.normalRatio),
+          skippedAudio: server.skippedAudio || listening.current.skippedAudio,
+          repeated: server.repeated || listening.current.repeated,
+          assistedBeforeCheck: server.assistedBeforeCheck || listening.current.assistedBeforeCheck,
+          checkStarted: server.checkStarted || listening.current.checkStarted,
+        };
+      }
+      const a = initialAttempt.assistanceMeta, p = initialAttempt.speakingMeta;
+      if (a) assistance.current = { slowModeUsed: a.slowModeUsed || assistance.current.slowModeUsed,
+        maxTranscriptLayer: Math.max(a.maxTranscriptLayer, assistance.current.maxTranscriptLayer),
+        replayEvents: union(a.replayEvents, assistance.current.replayEvents).slice(0, 500),
+        correctedQuestions: union(a.correctedQuestions, assistance.current.correctedQuestions) };
+      if (p) speaking.current = { shadowedLines: union(p.shadowedLines, speaking.current.shadowedLines),
+        recordedLines: union(p.recordedLines, speaking.current.recordedLines),
+        peekedLines: union(p.peekedLines, speaking.current.peekedLines),
+        completedRoles: union(p.completedRoles, speaking.current.completedRoles) };
+    }
+    answersRef.current = s.firstAnswers; setAnswers(s.firstAnswers);
+    completeRef.current = s.firstAnswers.length === episode.questions.length; setComplete(completeRef.current);
+    setStarted(Boolean(s.firstAnswers.length || s.listeningMeta?.checkStarted));
+    setCoverage(listening.current.playedRatio); ranges.current = saved.ranges; normalRanges.current = saved.normalRanges;
+    setRepairChoices(restoredCorrections(assistance.current.correctedQuestions, episode));
+    if (saved.pending) enqueue(snapshot());
+    // The page keys this component by learner, episode and content version.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   function enqueue(snapshot: ListeningSubmission) {
     if (!canSave) return;
     pending.current = snapshot; const current = ++revision.current; setSaveState('saving');
     queue.current = queue.current.then(async () => {
+      if (!mounted.current) return;
       try {
         const response = await fetch('/api/learn/listening', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(snapshot), keepalive: true });
         const body = await response.json().catch(() => null);
@@ -71,6 +137,7 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
           pending.current = null; setSaveState('saved');
           // Server may mark a simultaneous/new attempt as repeated.
           if (body.attempt?.listeningMeta?.repeated) listening.current.repeated = true;
+          backup(false);
           setMetricsTick(t => t + 1);
           const now = Date.now();
           if (now - lastSaveToastAt.current > 8000 && now - lastCompleteToastAt.current > 4000) {
@@ -89,14 +156,11 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
   }
   function persist() {
     setMetricsTick(t => t + 1);
-    if (!canSave) return;
-    attemptId.current ??= crypto.randomUUID();
-    enqueue({ attemptId: attemptId.current, episodeId: episode.id, contentVersion,
-      firstAnswers: [...answersRef.current], nextQuestion: completeRef.current ? episode.questions.length : answersRef.current.length,
-      ...(version.current === 1 ? { measurementVersion: 1 as const, listeningMeta: { ...listening.current } } : {}),
-      assistanceMeta: structuredClone(assistance.current), speakingMeta: structuredClone(speaking.current),
-    });
+    const submission = snapshot();
+    backup(canSave);
+    if (canSave) enqueue(submission);
   }
+
   function claimAudio(owner = 'practice') {
     player.current?.pause(); linePlayer.current?.pause();
     window.dispatchEvent(new CustomEvent('mandario-listening-stop', { detail: owner }));
@@ -104,7 +168,16 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
   useEffect(() => {
     mounted.current = true;
     const full = player.current, line = linePlayer.current;
-    return () => { mounted.current = false; full?.pause(); line?.pause(); window.dispatchEvent(new CustomEvent('mandario-listening-stop')); };
+    // Send the latest snapshot directly: queued callbacks may not run before unload.
+    // The API merges duplicate/out-of-order requests without replacing first answers.
+    const flush = () => {
+      if (pending.current) void fetch('/api/learn/listening', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(pending.current), keepalive: true }).catch(() => {});
+    };
+    const hide = () => { if (document.hidden) flush(); };
+    window.addEventListener('pagehide', flush);
+    document.addEventListener('visibilitychange', hide);
+    return () => { flush(); window.removeEventListener('pagehide', flush); document.removeEventListener('visibilitychange', hide); mounted.current = false; full?.pause(); line?.pause(); window.dispatchEvent(new CustomEvent('mandario-listening-stop')); };
   }, []);
   function sample() {
     const audio = player.current; if (!audio || audio.seeking || audio.paused || !Number.isFinite(audio.duration)) { lastSample.current = null; return; }
@@ -118,6 +191,7 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
           listening.current.playedRatio = Math.max(listening.current.playedRatio, playedRatio(ranges.current, audio.duration));
           listening.current.normalRatio = Math.max(listening.current.normalRatio, playedRatio(normalRanges.current, audio.duration));
           setCoverage(listening.current.playedRatio);
+          backup();
         }
       }
     }
@@ -200,18 +274,19 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
       onTimeUpdate={sample} onSeeking={() => { lastSample.current = null; }} onPause={() => { lastSample.current = null; }}
       onRateChange={() => { const rate = player.current?.playbackRate ?? 1; if (rate !== speed) setRate(rate); }}
       onError={() => setError('The recording could not load. Please reload or use Skip to questions.')} />
-    {tab !== 'speaking' && <div className="listening-line-bar" hidden={activeLine === null || tab !== 'review'}>
-      <p className="listening-line-bar-title">Line {activeLine === null ? '' : activeLine + 1}{activeLine !== null && episode.lines[activeLine] ? ` · ${episode.lines[activeLine][0]}` : ''}</p>
+    <div className="listening-line-bar" hidden={tab !== 'review' || activeLine === null}>
+      {activeLine !== null && <p className="listening-line-bar-title">Line {activeLine + 1}{episode.lines[activeLine] ? ` · ${episode.lines[activeLine][0]}` : ''}</p>}
       <audio ref={linePlayer} controls preload="none" aria-label="Selected dialogue line" onPlay={() => { player.current?.pause(); window.dispatchEvent(new CustomEvent('mandario-listening-stop')); }} onError={() => setError('This line could not load. Please replay it.')} />
       <div className="listening-toolbar">
         <button type="button" aria-pressed={loop} onClick={() => { setLoop(!loop); if (linePlayer.current) linePlayer.current.loop = !loop; }}>Loop this line: {loop ? 'on' : 'off'}</button>
         <button type="button" onClick={() => { claimAudio(); setActiveLine(null); setLoop(false); if (linePlayer.current) linePlayer.current.loop = false; }}>Close</button>
       </div>
-    </div>}
+    </div>
     {error && <p role="alert">{error}</p>}
     <p role="status">{saveState === 'saving' ? 'Saving progress…' : saveState === 'saved' ? 'Progress saved to your account.' : ''}</p>
     {saveState === 'error' && <div role="alert"><p>{saveError}</p><button type="button" onClick={() => { if (pending.current) enqueue(pending.current); }}>Retry save</button></div>}
-    {!canSave && <p>Account sync is unavailable. Your practice stays on this page for this session.</p>}
+    {recoveryError && <p role="alert">Browser recovery is unavailable. {canSave ? 'Keep this page open until your progress is saved.' : 'Keep this page open to retain your practice.'}</p>}
+    {!canSave && <p>Account sync is unavailable. Your practice stays in this tab for this session.</p>}
     {tab === 'check' && (!complete ? <>
       <h2>Listening Check</h2>
       <LaoshiMessage>
@@ -313,9 +388,11 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
       {tab === 'review' && <button type="button" className="listening-primary-btn" onClick={() => open('speaking', true)}>Continue to Speaking Studio</button>}
       <button type="button" className="listening-secondary-btn" onClick={() => {
         claimAudio(); if (player.current) player.current.currentTime = 0;
+        baselineId.current = attemptId.current ?? baselineId.current;
         attemptId.current = null; version.current = 1; listening.current = { ...emptyListening(), repeated: true }; assistance.current = emptyAssistance(); speaking.current = emptySpeaking();
         answersRef.current = []; completeRef.current = false; ranges.current = []; normalRanges.current = []; pending.current = null; revision.current++;
         setAnswers([]); setComplete(false); setStarted(false); setCoverage(0); selectChoice(null); setLayer(0); setWord(null); setRepairChoices({}); setSaveState('idle'); setActiveLine(null); setLoop(false); setTab('check'); setRate(1);
+        backup(false);
         scrollToPracticeTop();
       }}>Start another listening attempt</button>
     </div>}

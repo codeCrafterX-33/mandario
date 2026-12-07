@@ -1,14 +1,21 @@
+import { parsePage } from "@/lib/pagination";
+import { PaginationLinks } from "@/components/ui/PaginationLinks";
 import { requireAdmin } from "@/lib/admin-auth";
 import { createVocabularyItemAction, deleteVocabularyItemAction } from "@/app/admin/actions";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
 
-export default async function AdminVocabularyPage() {
+export default async function AdminVocabularyPage({ searchParams }: { searchParams: Promise<{ page?: string }> }) {
+  const page = parsePage((await searchParams).page);
   await requireAdmin();
-  const items = await prismadb.vocabularyItem.findMany({
-    orderBy: [{ hskLevel: "asc" }, { createdAt: "desc" }],
+  const rows = await prismadb.vocabularyItem.findMany({
+    take: 51,
+    skip: (page - 1) * 50,
+    orderBy: [{ hskLevel: "asc" }, { createdAt: "desc" }, { id: "asc" }],
   });
+  const hasNext = rows.length > 50;
+  const items = rows.slice(0, 50);
 
   return (
     <main className="mx-auto max-w-7xl space-y-10 px-5 py-12 sm:px-8">
@@ -30,7 +37,7 @@ export default async function AdminVocabularyPage() {
       </section>
 
       <section className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
-        <h2 className="text-xl font-black text-ink">Vocabulary Bank ({items.length})</h2>
+        <h2 className="text-xl font-black text-ink">Vocabulary Bank · Page {page}</h2>
         <div className="mt-4 divide-y divide-zinc-100">
           {items.map((item) => (
             <div className="flex flex-wrap items-center justify-between gap-4 py-3" key={item.id}>
@@ -49,6 +56,7 @@ export default async function AdminVocabularyPage() {
           ))}
         </div>
       </section>
+      <PaginationLinks page={page} hasNext={hasNext} href="/admin/vocabulary" />
     </main>
   );
 }

@@ -43,7 +43,7 @@ function makeVolumeBook(
   };
 }
 
-export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track }: { hsk1Track: CourseTrack; hsk2Track: CourseTrack; hsk3Track: CourseTrack }) {
+export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track }: { hsk1Track: CourseTrack; hsk2Track: CourseTrack; hsk3Track: CourseTrack; hsk4Track?: CourseTrack }) {
   const hsk1Total = hsk1Track.units.reduce(
     (sum, unit) => sum + unit.lessons.length,
     0,
@@ -104,7 +104,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track }: { hsk1Trac
       [
         "1,200 cumulative words & idiomatic connectors",
         "Workplace, culture, and opinion discussions",
-        "Queued in the HSK 1–6 expansion",
+        "Unit 1 (Lessons 1–4) live now; 20-lesson pathway in progress",
       ],
     ),
     makeVolumeBook(
@@ -166,26 +166,27 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track }: { hsk1Trac
       isSoon: false,
     },
     "hsk-vol-4": {
-      ctaLabel: "COMING SOON",
-      badgeText: "COMING SOON",
+      href: "/learn?track=hsk-4",
+      ctaLabel: "OPEN HSK 4 BOOKSHELF →",
+      badgeText: `${hsk4Track?.lessons.length ?? 4}/20 LIVE`,
       spineTag: "HSK4",
-      captionMeta: "LEVEL 4 · 1,200 WORDS · QUEUED",
+      captionMeta: `LEVEL 4 · 1,200-WORD PATHWAY · ${hsk4Track?.lessons.length ?? 4} LESSONS LIVE`,
       previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: true,
+      isSoon: false,
     },
     "hsk-vol-5": {
-      ctaLabel: "COMING SOON",
-      badgeText: "COMING SOON",
+      ctaLabel: "NOT AVAILABLE",
+      badgeText: "NOT AVAILABLE",
       spineTag: "HSK5",
-      captionMeta: "LEVEL 5 · 2,500 WORDS · QUEUED",
+      captionMeta: "LEVEL 5 · 2,500 WORDS · NOT AVAILABLE",
       previewLabel: "PREVIEW LEVEL / 预览",
       isSoon: true,
     },
     "hsk-vol-6": {
-      ctaLabel: "COMING SOON",
-      badgeText: "COMING SOON",
+      ctaLabel: "NOT AVAILABLE",
+      badgeText: "NOT AVAILABLE",
       spineTag: "HSK6",
-      captionMeta: "LEVEL 6 · 5,000+ WORDS · QUEUED",
+      captionMeta: "LEVEL 6 · 5,000+ WORDS · NOT AVAILABLE",
       previewLabel: "PREVIEW LEVEL / 预览",
       isSoon: true,
     },
@@ -219,7 +220,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track }: { hsk1Trac
         volumeMeta={volumeMeta}
         topBadge="MANDARIO HSK SERIES"
         brandZh="实用汉语 · HSK 1–6"
-        liveBadge={`HSK 1 · ${hsk1Ready}/${hsk1Total} LIVE | HSK 2 · ${hsk2Track.lessons.length}/12 LIVE | HSK 3 · ${hsk3Track.lessons.length}/12 LIVE`}
+        liveBadge={`HSK 1 · ${hsk1Ready}/${hsk1Total} LIVE | HSK 2 · ${hsk2Track.lessons.length}/12 LIVE | HSK 3 · ${hsk3Track.lessons.length}/12 LIVE | HSK 4 · ${hsk4Track?.lessons.length ?? 4}/20 LIVE`}
       />
 
       <div className="lib-dark-footer">

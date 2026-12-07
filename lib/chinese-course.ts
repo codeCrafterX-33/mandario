@@ -32,7 +32,7 @@ import lesson29 from '@/content/course/elementary-1/lessons/lesson-29.json';
 import lesson30 from '@/content/course/elementary-1/lessons/lesson-30.json';
 import hsk1Lesson01 from '@/content/course/hsk-1/lessons/lesson-01.json';
 import hsk1Lesson02 from '@/content/course/hsk-1/lessons/lesson-02.json';
-import { listeningEpisodes as readyListeningEpisodes, type ListeningEpisode } from '@/lib/listening-curriculum';
+import { listeningEpisodes as readyListeningEpisodes } from '@/lib/listening-curriculum';
 import hsk1Lesson03 from '@/content/course/hsk-1/lessons/lesson-03.json';
 import hsk1Lesson04 from '@/content/course/hsk-1/lessons/lesson-04.json';
 import hsk1Lesson05 from '@/content/course/hsk-1/lessons/lesson-05.json';
@@ -72,229 +72,15 @@ import hsk3Lesson10 from '@/content/course/hsk-3/lessons/lesson-10.json';
 import hsk3Lesson11 from '@/content/course/hsk-3/lessons/lesson-11.json';
 import hsk3Lesson12 from '@/content/course/hsk-3/lessons/lesson-12.json';
 
-export type CourseTrackId = 'elementary-1' | 'hsk-1' | 'hsk-2' | 'hsk-3';
-export type CourseColor = 'coral' | 'blue' | 'jade' | 'amber';
+import hsk4ManifestData from '@/content/course/hsk-4/manifest.json';
+import hsk4Lesson01 from '@/content/course/hsk-4/lessons/lesson-01.json';
+import hsk4Lesson02 from '@/content/course/hsk-4/lessons/lesson-02.json';
+import hsk4Lesson03 from '@/content/course/hsk-4/lessons/lesson-03.json';
+import hsk4Lesson04 from '@/content/course/hsk-4/lessons/lesson-04.json';
 
-export type LessonStepKind =
-  | 'phonetics'
-  | 'words'
-  | 'grammar'
-  | 'pattern'
-  | 'dialogue'
-  | 'characters'
-  | 'builder'
-  | 'exercises'
-  | 'phrases'
-  | 'challenge';
+export * from "./chinese-course-types";
+import type { CourseTrackId, CourseUnit, RoadmapLessonEntry, ChineseLesson, CourseTrack } from "./chinese-course-types";
 
-export type LessonWord = {
-  hanzi: string;
-  pinyin: string;
-  acceptedPinyin?: string[];
-  meaning: string;
-  hint: string;
-  pos?: string;
-  image?: { src: string; alt: string };
-  example?: { zh: string; pinyin: string; en: string };
-};
-
-export type LessonGrammarPoint = {
-  id: string;
-  title: string;
-  formula?: string;
-  summary: string;
-  examples: { zh: string; pinyin: string; en: string }[];
-  watchOut?: string;
-};
-
-export type LessonText = {
-  title: string;
-  setting?: string;
-  lines: LessonDialogueLine[];
-};
-
-export type PhoneticsItem = {
-  id: string;
-  label: string;
-  badge: string;
-  chinese: string;
-  pinyin: string;
-  meaning: string;
-  hint: string;
-  contourPath?: string;
-};
-
-export type LessonPhonetics = {
-  mode: 'tones' | 'contrasts';
-  items: PhoneticsItem[];
-  tipTitle: string;
-  tipBody: string;
-  tipAudioText?: string;
-  tipAudioPinyin?: string;
-  tipAudioEnglish?: string;
-  tipExamples?: Array<{ zh: string; pinyin: string; en: string }>;
-};
-
-export type PatternSlotOption = {
-  zh: string;
-  pinyin: string;
-  en: string;
-};
-
-export type PatternSlot = {
-  id: string;
-  label: string;
-  suffix?: string;
-  options: PatternSlotOption[];
-};
-
-export type LessonPattern = {
-  formula: string;
-  slots: PatternSlot[];
-  zhTemplate: string;
-  pinyinTemplate: string;
-  enTemplate: string;
-  noteTitle: string;
-  noteBody: string;
-};
-
-export type LessonDialogueLine = {
-  speaker: string;
-  chinese: string;
-  pinyin: string;
-  english: string;
-  isLearnerTurn?: boolean;
-};
-
-export type LessonCharacter = {
-  hanzi: string;
-  pinyin: string;
-  meaning: string;
-  focus: string;
-  strokeNote: string;
-  paths: string[];
-};
-
-export type LessonBuilderItem = {
-  id: string;
-  prompt: string;
-  english: string;
-  tokens: { zh: string; pinyin: string }[];
-  answerOrder: number[];
-  acceptedOrders?: number[][];
-  acceptedTexts?: string[];
-  explanation: string;
-};
-
-export type LessonExerciseKind = 'fill-blank' | 'listening' | 'dialogue-reply';
-
-export type LessonExerciseItem = {
-  id: string;
-  kind: LessonExerciseKind;
-  badge: string;
-  prompt: string;
-  sentenceBefore?: string;
-  sentenceAfter?: string;
-  speakerLine?: string;
-  englishHint?: string;
-  audioText?: string;
-  options: { text: string; explanation: string }[];
-  answer: number;
-};
-
-export type LessonDailyPhrase = {
-  chinese: string;
-  pinyin: string;
-  english: string;
-  context: string;
-};
-
-export type LessonQuestion = {
-  id: string;
-  prompt: string;
-  chinese?: string;
-  options: { text: string; explanation: string }[];
-  answer: number;
-};
-
-export type LessonStep = {
-  id: string;
-  title: string;
-  eyebrow: string;
-  kind: LessonStepKind;
-  intro: string;
-};
-
-export type ChineseLesson = {
-  listening?: ListeningEpisode;
-  listeningEpisodes?: ListeningEpisode[];
-  trackId?: CourseTrackId;
-  slug: string;
-  number: number;
-  unitNumber: number;
-  title: string;
-  chinese: string;
-  pinyin: string;
-  subtitle: string;
-  minutes: number;
-  color: CourseColor;
-  defaultPinyin?: boolean;
-  goals: string[];
-  words: LessonWord[];
-  dialogue: LessonDialogueLine[];
-  texts?: LessonText[];
-  grammar?: LessonGrammarPoint[];
-  phonetics?: LessonPhonetics;
-  pattern?: LessonPattern;
-  characters?: LessonCharacter[];
-  builders?: LessonBuilderItem[];
-  exercises?: LessonExerciseItem[];
-  phrases?: LessonDailyPhrase[];
-  steps: LessonStep[];
-  questions: LessonQuestion[];
-};
-
-export type RoadmapLessonEntry = {
-  number: number;
-  slug: string;
-  chinese: string;
-  pinyin: string;
-  title: string;
-  grammarFocus: string[];
-  status: 'ready' | 'coming-soon';
-};
-
-export type CourseUnit = {
-  number: number;
-  title: string;
-  subtitle: string;
-  phase: string;
-  color: CourseColor;
-  lessons: RoadmapLessonEntry[];
-  milestone?: {
-    title: string;
-    summary: string;
-    hskLinkLabel?: string;
-    hskHref?: string;
-  };
-};
-
-export type CourseTrack = {
-  id: CourseTrackId;
-  badge: string;
-  title: string;
-  chineseTitle: string;
-  subtitle: string;
-  syllabusEyebrow: string;
-  syllabusHeading: string;
-  noteTitle: string;
-  noteBody: string;
-  units: CourseUnit[];
-  lessons: ChineseLesson[];
-};
-
-// Original Mandario activities following the topic progression in Developing
-// Chinese, Elementary Comprehensive I. No scanned book pages or answer keys.
 export const courseUnits: CourseUnit[] = manifestData.units as CourseUnit[];
 
 export const courseRoadmap: RoadmapLessonEntry[] = courseUnits.flatMap(
@@ -378,7 +164,22 @@ export const hsk3Lessons: ChineseLesson[] = ([hsk3Lesson01, hsk3Lesson02, hsk3Le
   })
   .sort((a, b) => a.number - b.number);
 
+export const hsk4Units = hsk4ManifestData.units as CourseUnit[];
+export const hsk4Lessons: ChineseLesson[] = ([hsk4Lesson01, hsk4Lesson02, hsk4Lesson03, hsk4Lesson04] as ChineseLesson[])
+  .map((lesson) => ({ ...lesson, trackId: 'hsk-4' as const }))
+  .sort((a, b) => a.number - b.number);
+
 export const courseTracks: Record<CourseTrackId, CourseTrack> = {
+  'hsk-4': {
+    id: 'hsk-4', badge: 'MANDARIO HSK 4', title: 'Mandario HSK 4',
+    chineseTitle: '实用汉语 · HSK 4 级',
+    subtitle: 'Express nuanced opinions, workplace ideas, and connected discourse',
+    syllabusEyebrow: '20-LESSON HSK 4 SYLLABUS',
+    syllabusHeading: 'Table of Contents · Five Units',
+    noteTitle: 'Step into intermediate fluency.',
+    noteBody: 'Unit 1 (Lessons 1–4) is live now, focusing on relationships, lasting friendships, first impressions, and meaningful work. Units 2–5 will expand the full 20-lesson pathway toward 1,200 cumulative HSK words.',
+    units: hsk4Units, lessons: hsk4Lessons,
+  },
   'hsk-3': {
     id: 'hsk-3', badge: 'MANDARIO HSK 3', title: 'Mandario HSK 3',
     chineseTitle: '实用汉语 · HSK 3 级',
@@ -434,6 +235,7 @@ export const courseTrackList: CourseTrack[] = [
   courseTracks['hsk-1'],
   courseTracks['hsk-2'],
   courseTracks['hsk-3'],
+  courseTracks['hsk-4'],
 ];
 
 export const allCourseLessons: ChineseLesson[] = [
@@ -441,10 +243,11 @@ export const allCourseLessons: ChineseLesson[] = [
   ...hsk1Lessons,
   ...hsk2Lessons,
   ...hsk3Lessons,
+  ...hsk4Lessons,
 ];
 
 export function resolveCourseTrack(raw?: string | null): CourseTrack {
-  return raw === 'hsk-1' || raw === 'hsk-2' || raw === 'hsk-3' ? courseTracks[raw] : courseTracks['elementary-1'];
+  return raw === 'hsk-1' || raw === 'hsk-2' || raw === 'hsk-3' || raw === 'hsk-4' ? courseTracks[raw] : courseTracks['elementary-1'];
 }
 
 export function findChineseLesson(slug: string): ChineseLesson | undefined {
@@ -460,61 +263,4 @@ export function findNextChineseLesson(slug: string): ChineseLesson | undefined {
   return trackLessons[index + 1];
 }
 
-export function gradeLessonAnswer(question: LessonQuestion, answer: number): boolean {
-  return Number.isInteger(answer) && answer === question.answer;
-}
-
-export function gradeExerciseAnswer(
-  exercise: LessonExerciseItem,
-  answer: number,
-): boolean {
-  return Number.isInteger(answer) && answer === exercise.answer;
-}
-
-export function renderPatternSentence(
-  pattern: LessonPattern,
-  selections: Record<string, number>,
-): { chinese: string; pinyin: string; english: string } {
-  let chinese = pattern.zhTemplate;
-  let pinyin = pattern.pinyinTemplate;
-  let english = pattern.enTemplate;
-
-  for (const slot of pattern.slots) {
-    const rawIndex = selections[slot.id] ?? 0;
-    const index =
-      Number.isInteger(rawIndex) && rawIndex >= 0 && rawIndex < slot.options.length
-        ? rawIndex
-        : 0;
-    const option = slot.options[index];
-    const token = `{${slot.id}}`;
-    chinese = chinese.replaceAll(token, option.zh);
-    pinyin = pinyin.replaceAll(token, option.pinyin);
-    english = english.replaceAll(token, option.en);
-  }
-
-  return {
-    chinese: chinese.trim(),
-    pinyin: pinyin.replace(/\s+([.?])/g, '$1').trim(),
-    english: english.replace(/\s+/g, ' ').replace(/\s+([.?])/g, '$1').trim(),
-  };
-}
-
-export function gradeSentenceBuilder(
-  item: LessonBuilderItem,
-  chosenIndices: number[],
-): boolean {
-  const candidateOrders = [item.answerOrder, ...(item.acceptedOrders ?? [])];
-  for (const order of candidateOrders) {
-    if (
-      chosenIndices.length === order.length &&
-      chosenIndices.every((value, idx) => value === order[idx])
-    ) {
-      return true;
-    }
-  }
-  const chosenText = chosenIndices.map((idx) => item.tokens[idx]?.zh ?? '').join('');
-  if (!chosenText) return false;
-  const expectedText = item.answerOrder.map((idx) => item.tokens[idx]?.zh ?? '').join('');
-  if (chosenText === expectedText) return true;
-  return (item.acceptedTexts ?? []).some((alt) => chosenText === alt);
-}
+export { gradeLessonAnswer, gradeExerciseAnswer, renderPatternSentence, gradeSentenceBuilder } from "./chinese-course-exercises";

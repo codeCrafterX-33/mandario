@@ -116,7 +116,6 @@ export function SavedWordsDeck({
                 type="button"
                 role="tab"
                 aria-selected={mode === "cards"}
-                aria-pressed={mode === "cards"}
                 onClick={() => setMode("cards")}
               >
                 Flip cards ({words.length})
@@ -125,7 +124,6 @@ export function SavedWordsDeck({
                 type="button"
                 role="tab"
                 aria-selected={mode === "drill"}
-                aria-pressed={mode === "drill"}
                 onClick={() => {
                   setMode("drill");
                   resetDrill();

@@ -1,5 +1,6 @@
 generator client {
   provider = "prisma-client"
+  previewFeatures = ["partialIndexes"]
   output   = "../generated/prisma"
 }
 
@@ -233,6 +234,7 @@ model ExamAttempt {
   user User @relation(fields: [userId], references: [id], onDelete: Restrict)
   exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
 
+  @@unique([userId, examId], map: "exam_attempts_one_active_per_exam", where: raw("\"status\" = 'IN_PROGRESS'"))
   @@index([userId, examId, createdAt])
   @@index([examId])
   @@index([userId])

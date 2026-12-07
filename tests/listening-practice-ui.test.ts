@@ -41,7 +41,7 @@ async function loadListeningPractice() {
   return mod.ListeningPractice;
 }
 
-test('Guided Review renders all questions including choices for first-try correct answers', async () => {
+test('completed attempts reopen on the Listening Check result with a Speaking Studio handoff', async () => {
   const ListeningPractice = await loadListeningPractice();
   const html = renderToStaticMarkup(
     React.createElement(ListeningPractice, {
@@ -59,16 +59,9 @@ test('Guided Review renders all questions including choices for first-try correc
     }),
   );
 
-  assert.ok(html.includes('Question 1 of 2'));
-  assert.ok(html.includes('Question 2 of 2'));
-  assert.ok(html.includes('Your first answer:'));
-  assert.ok(html.includes('Coffee'));
-  assert.ok(html.includes('Correct on your first answer:'));
-  assert.ok(html.includes('Twelve yuan'));
-  assert.ok(html.includes('Two yuan'));
-  assert.ok(html.includes('Twenty yuan'));
-  assert.ok(html.includes('Your answer'));
-  assert.ok(!html.includes('Tone colors'));
+  assert.ok(html.includes('Listening Check complete'));
+  assert.ok(html.includes('Go to Speaking Studio'));
+  assert.ok(!html.includes('Review all 2 questions below'));
 });
 
 test('fresh Listening Check starts with one Laoshi prompt and hidden line player', async () => {
@@ -81,7 +74,20 @@ test('fresh Listening Check starts with one Laoshi prompt and hidden line player
   );
 
   assert.ok(html.includes('Listen to the conversation, then answer 2 questions about what you hear.'));
-  assert.ok(html.includes('class="listening-line-bar" hidden=""'));
+  assert.match(html, /class="listening-line-bar" hidden=""/);
+  assert.ok(html.includes('aria-label="Selected dialogue line"'));
+});
+
+test('every published listening episode has sequential answerable questions', () => {
+  for (const item of listeningEpisodes) {
+    assert.ok(item.questions.length > 0, `${item.id} has no questions`);
+    item.questions.forEach((question, index) => {
+      assert.ok(question.prompt.trim(), `${item.id} question ${index + 1} has no prompt`);
+      assert.ok(question.options.length >= 2, `${item.id} question ${index + 1} has too few options`);
+      assert.ok(question.answer >= 0 && question.answer < question.options.length, `${item.id} question ${index + 1} has an invalid answer`);
+      assert.ok(question.line >= 0 && question.line < item.lines.length, `${item.id} question ${index + 1} points outside its dialogue`);
+    });
+  }
 });
 
 test('EpisodeNav renders Completed stickers and completion count for finished episodes', async () => {

@@ -1,5 +1,8 @@
 import type { ChineseLesson } from './chinese-course';
 export const COURSE_PROGRESS_KEY='mandario:chinese-course:v1';
+export function courseProgressStorageKey(userId?: string | null) {
+  return `${COURSE_PROGRESS_KEY}:${userId ?? "anon"}`;
+}
 export type CourseProgress=Record<string,string[]>;
 export function readCourseProgress(raw:string|null):CourseProgress{
   try{

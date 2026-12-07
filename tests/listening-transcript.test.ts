@@ -7,7 +7,7 @@ import { TranscriptLine } from '../app/learn/hsk/listening/transcript';
 // tsx's test transform uses the classic JSX runtime for the Next.js preserve setting.
 Object.assign(globalThis, { React });
 test('explicit transcript layers override the global pinyin preference', () => {
-  const hidden = renderToStaticMarkup(React.createElement(PinyinProvider, {showPinyin:true, children:React.createElement(RubyText,{text:'你好',pinyin:'nǐ hǎo',showPinyin:false})}));
+  const hidden = renderToStaticMarkup(React.createElement(PinyinProvider, {showPinyin:true} as React.ComponentProps<typeof PinyinProvider>, React.createElement(RubyText,{text:'你好',pinyin:'nǐ hǎo',showPinyin:false})));
   assert.equal(hidden, '你好');
   const props = {zh:'你好',pinyin:'nǐ hǎo',english:'Hello',toneColors:true,words:[],onInspect:()=>{}};
   assert.equal(renderToStaticMarkup(React.createElement(TranscriptLine,{...props,layer:0})), '');

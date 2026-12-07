@@ -15,6 +15,7 @@ import {
   hsk2Lessons,
   hsk2Units,
   hsk3Lessons,
+  hsk4Lessons,
   hsk1Units,
   resolveCourseTrack,
 } from "../lib/chinese-course";
@@ -54,7 +55,7 @@ test("Mandario HSK 1 track defines 3 units, 12 syllabus lessons, and 12 complete
 
 test("Elementary track stays intact and tracks remain isolated for next-lesson navigation", () => {
   assert.ok(chineseLessons.length >= 15);
-  assert.equal(allCourseLessons.length, chineseLessons.length + hsk1Lessons.length + hsk2Lessons.length + hsk3Lessons.length);
+  assert.equal(allCourseLessons.length, chineseLessons.length + hsk1Lessons.length + hsk2Lessons.length + hsk3Lessons.length + hsk4Lessons.length);
   assert.equal(courseTracks["elementary-1"].lessons.length, chineseLessons.length);
   assert.equal(findChineseLesson("your-first-hello")?.trackId, "elementary-1");
   assert.equal(findChineseLesson("hsk1-first-connections")?.trackId, "hsk-1");

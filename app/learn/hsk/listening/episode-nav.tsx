@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 export type EpisodeNavItem = {
   id: string;
@@ -19,6 +19,14 @@ export function EpisodeNav({
   items: EpisodeNavItem[];
   initialCompletedIds: string[];
 }) {
+  const stripRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const strip = stripRef.current;
+    const current = strip?.querySelector<HTMLElement>('[aria-current="page"]');
+    if (strip && current) strip.scrollLeft = current.offsetLeft - strip.offsetLeft;
+  }, [items]);
+
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => new Set(initialCompletedIds));
 
   useEffect(() => {
@@ -52,6 +60,7 @@ export function EpisodeNav({
           </span>
         )}
       </div>
+      <div className="listening-episode-strip" ref={stripRef}>
       {items.map(item => {
         const isCompleted = completedIds.has(item.id);
         return (
@@ -60,6 +69,7 @@ export function EpisodeNav({
             href={item.href}
             aria-current={item.isCurrent ? 'page' : undefined}
           >
+            <span className="listening-cassette" aria-hidden="true"><i /><i /></span>
             <span className="listening-nav-meta">{item.metaLabel}</span>
             <span className="listening-nav-title">{item.title}</span>
             {isCompleted && (
@@ -70,6 +80,7 @@ export function EpisodeNav({
           </Link>
         );
       })}
+      </div>
     </nav>
   );
 }

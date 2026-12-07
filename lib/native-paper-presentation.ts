@@ -22,7 +22,8 @@ export function nativePaperPresentation(question: ExamQuestion): ExamQuestion {
   if (entry.options && entry.options.length !== question.options.length) return question;
   const removed = new Set(entry.removeImages);
   const images = entry.images ?? question.presentation.imageUrls?.filter(url => !removed.has(url));
-  const { imageUrls: _oldImages, ...presentation } = question.presentation;
+  const presentation = { ...question.presentation };
+  delete presentation.imageUrls;
   return { ...question,
     options: entry.options ?? question.options,
     presentation: { ...presentation,

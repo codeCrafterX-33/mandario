@@ -45,6 +45,18 @@ export type ExamScore = {
 
 const PASSING_PERCENTAGE = 60;
 
+export function listeningReadingPracticePoints(
+  examSlug: string,
+  score: Pick<ExamScore, "reviewCount" | "sections">,
+): number | null {
+  if (!/^hsk-[3-6]-/.test(examSlug)
+    || score.reviewCount !== 0
+    || score.sections.length !== 2
+    || !score.sections.some(section => section.section === "LISTENING")
+    || !score.sections.some(section => section.section === "READING")) return null;
+  return score.sections.reduce((sum, section) => sum + section.percentage, 0);
+}
+
 export function scoreExamAttempt(
   examQuestions: ExamQuestion[],
   selectedAnswers: Record<number, AttemptAnswer>,

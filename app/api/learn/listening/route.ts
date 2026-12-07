@@ -1,3 +1,4 @@
+import { assertSameOrigin } from "@/lib/request-safety";
 import { NextResponse } from 'next/server';
 import { syncCurrentClerkUser } from '@/lib/clerk-user-sync';
 import { isClerkConfigured, isDatabaseConfigured } from '@/lib/env-flags';
@@ -7,6 +8,9 @@ import { prismadb } from '@/lib/prismadb';
 export const runtime = 'nodejs';
 
 export async function POST(request: Request) {
+  try { assertSameOrigin(request); } catch {
+    return Response.json({ error: "Cross-site requests are not allowed." }, { status: 403 });
+  }
   if (!isClerkConfigured() || !isDatabaseConfigured()) {
     return NextResponse.json({ error: 'Progress saving is unavailable.' }, { status: 503 });
   }

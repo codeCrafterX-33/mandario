@@ -18,7 +18,7 @@ export async function generateMetadata({
 }) {
   const lesson = findChineseLesson((await params).slug);
   return {
-    title: lesson ? `${lesson.title} · Learn Chinese · Mandario` : 'Lesson not found',
+    title: lesson ? `${lesson.title} · Learn Chinese` : 'Lesson not found',
   };
 }
 

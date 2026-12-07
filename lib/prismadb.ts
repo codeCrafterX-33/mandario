@@ -37,7 +37,12 @@ function getPrismaClient(): PrismaClient {
 
   const connectionString = normalizePgSslMode(rawConnectionString);
   const client = new PrismaClient({
-    adapter: new PrismaPg({ connectionString }),
+    adapter: new PrismaPg({
+      connectionString,
+      connectionTimeoutMillis: 15_000,
+      idleTimeoutMillis: 30_000,
+      max: 5,
+    }),
   });
 
   globalForPrisma.prismadb = client;

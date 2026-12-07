@@ -1,3 +1,4 @@
+import type { HskPaperQuestion } from '../lib/hsk-paper-manifest';
 import { config } from 'dotenv';
 import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -31,7 +32,7 @@ try {
    const category=await tx.examCategory.upsert({where:{slug:'hsk-5-6'},update:{},create:{slug:'hsk-5-6',name:'HSK 5–6 Advanced',description:'Advanced Mandarin listening and reading practice.',hskLevel:5}});
    const exam=await tx.exam.create({data:{slug,title:paper.title,categoryId:category.id,price:0,hskLevel:level,examType:'HSK_MOCK',duration:Math.ceil(paperDuration(timing)/60),questionCount:limit,subjects:['Listening','Reading'],allowPinyinToggle:false,paperConfig:{...timing,sourceDigest}}});
    const base=Date.now();
-   await tx.question.createMany({data:paper.questions.map((q:any,i:number)=>({id:q.id,examId:exam.id,section:q.section as QuestionSection,questionText:q.questionText,optionA:q.options[0],optionB:q.options[1],optionC:q.options[2],optionD:q.options[3],optionE:q.options[4]??'',optionF:'',correctAnswer:q.correctAnswer as AnswerOption,explanation:q.explanation,presentation:q.presentation as Prisma.InputJsonValue,createdAt:new Date(base+i)}))});
+   await tx.question.createMany({data:paper.questions.map((q:HskPaperQuestion,i:number)=>({id:q.id,examId:exam.id,section:q.section as QuestionSection,questionText:q.questionText,optionA:q.options[0],optionB:q.options[1],optionC:q.options[2],optionD:q.options[3],optionE:q.options[4]??'',optionF:'',correctAnswer:q.correctAnswer as AnswerOption,explanation:q.explanation,presentation:q.presentation as Prisma.InputJsonValue,createdAt:new Date(base+i)}))});
    await tx.auditLog.create({data:{action:'HSK_PAPER_IMPORTED',resourceType:'Exam',resourceId:exam.id,source:'SYSTEM',outcome:'SUCCESS',summary:`Imported ${code}: ${limit} source-verified listening and reading questions.`,metadata:{code,sourceDigest,questionCount:limit}}});return 'imported';
   },{maxWait:30000,timeout:60000});console.log(code,result);
  }

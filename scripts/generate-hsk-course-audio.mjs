@@ -32,6 +32,14 @@ const execFileAsync = promisify(execFile);
 const ROOT = path.resolve(import.meta.dirname, "..");
 
 const TRACK_CONFIGS = {
+  "hsk-4": {
+    isolatedPronunciations: { "得": "de 2", "等": "deng 3", "干": "gan 4", "倒": "dao 4", "重": "zhong 4", "转": "zhuan 3", "行": "xing 2" },
+    lessonsDir: path.join(ROOT, "content", "course", "hsk-4", "lessons"),
+    manifestPath: path.join(ROOT, "content", "course", "hsk-4", "audio-manifest.json"),
+    outDir: path.join(ROOT, "public", "audio", "hsk-4"),
+    publicPrefix: "/audio/hsk-4/", filePrefix: "hsk4-",
+    checkpointPath: path.join(ROOT, "tmp", "azure-dragonhd-hsk4-checkpoint.json"),
+  },
   "hsk-3": {
     isolatedPronunciations: { "过": "guo 4", "还": "huan 2", "为": "wei 4", "种": "zhong 3", "发": "fa 1", "差": "cha 4" },
     lessonsDir: path.join(ROOT, "content", "course", "hsk-3", "lessons"),
@@ -484,8 +492,12 @@ async function main() {
     if (!allClips.some(clip => clip.text === text)) throw new Error(`No clip found for requested text: ${text}`);
   }
   const clips = texts.length ? allClips.filter(clip => texts.includes(clip.text)) : allClips;
-  const manifest = texts.length && fs.existsSync(cfg.manifestPath)
+  const existingManifest = fs.existsSync(cfg.manifestPath)
     ? JSON.parse(fs.readFileSync(cfg.manifestPath, "utf8")) : {};
+  // Targeted runs retain every unselected reference; full runs retain Listening Lab.
+  const manifest = Object.fromEntries(
+    Object.entries(existingManifest).filter(([key]) => texts.length > 0 || key.startsWith("dialogue:")),
+  );
   const toGenerate = [];
   let reused = 0;
 

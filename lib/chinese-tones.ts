@@ -404,6 +404,9 @@ export function segmentDialogueTokens(
 }
 
 export const SAVED_WORDS_KEY = "mandario:saved-words:v1";
+export function savedWordsStorageKey(userId?: string | null) {
+  return `${SAVED_WORDS_KEY}:${userId ?? "anon"}`;
+}
 
 export type SavedWordEntry = {
   hanzi: string;

@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 
-import { LessonPattern, renderPatternSentence } from "@/lib/chinese-course";
+import type { LessonPattern } from "@/lib/chinese-course-types";
+import { renderPatternSentence } from "@/lib/chinese-course-exercises";
 
 import { Voice, TonePinyin, RubyText } from "./shared";
 

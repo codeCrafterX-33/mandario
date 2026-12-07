@@ -17,12 +17,15 @@ export const dynamic = "force-dynamic";
 export default async function VocabularyPage({
   searchParams,
 }: {
-  searchParams: Promise<{ level?: string; track?: string; lesson?: string }>;
+  searchParams: Promise<{ level?: string; track?: string; lesson?: string; due?: string }>;
 }) {
   const params = await searchParams;
+  const dueOnly = params.due === "1";
+  const now = new Date();
   const { level, track, lesson } = parseVocabularyQuery(params);
 
   const queryParts = new URLSearchParams();
+  if (dueOnly) queryParts.set("due", "1");
   if (level) queryParts.set("level", String(level));
   if (track) queryParts.set("track", track);
   if (lesson) queryParts.set("lesson", String(lesson));
@@ -53,20 +56,20 @@ export default async function VocabularyPage({
         userId
           ? prismadb.vocabularyProgress.findMany({
               where: { userId },
-              select: { vocabularyId: true, masteryLevel: true },
+              select: { vocabularyId: true, masteryLevel: true, nextReviewAt: true },
             })
           : Promise.resolve([]),
       ])
     : [[], []];
 
   const lessonTitleLookup = new Map<string, string>();
-  for (const tid of ["hsk-1", "hsk-2", "hsk-3", "elementary-1"] as const) {
+  for (const tid of ["hsk-1", "hsk-2", "hsk-3", "hsk-4", "elementary-1"] as const) {
     for (const item of courseTracks[tid].lessons) {
       lessonTitleLookup.set(`${tid}:${item.number}`, item.title);
     }
   }
 
-  const items: VocabEntry[] = dbEnabled
+  const allItems: VocabEntry[] = dbEnabled
     ? dbItems.map((item) => ({
         id: item.id,
         hskLevel: item.hskLevel,
@@ -89,6 +92,9 @@ export default async function VocabularyPage({
       }))
     : buildCourseVocabularyEntries();
 
+  const dueIds = new Set(progressRows.filter(row => row.nextReviewAt && row.nextReviewAt <= now).map(row => row.vocabularyId));
+  const items = dueOnly ? allItems.filter(item => dueIds.has(item.id)) : allItems;
+
   const masteryById = Object.fromEntries(
     progressRows.map((row) => [row.vocabularyId, row.masteryLevel]),
   );
@@ -97,6 +103,7 @@ export default async function VocabularyPage({
     "hsk-1": getCourseLessonDecks("hsk-1"),
     "hsk-2": getCourseLessonDecks("hsk-2"),
     "hsk-3": getCourseLessonDecks("hsk-3"),
+    "hsk-4": getCourseLessonDecks("hsk-4"),
     "elementary-1": getCourseLessonDecks("elementary-1"),
   };
 
@@ -137,18 +144,19 @@ export default async function VocabularyPage({
           Vocabulary Studio
         </p>
         <h1 className="mt-3 text-4xl font-black tracking-tight text-ink sm:text-5xl">
-          {heading}
+          {dueOnly ? "Vocabulary due for review" : heading}
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-600">
           Study Mandarin characters with pinyin, audio pronunciation, and real example sentences,
           then test your recall with instant multiple-choice quizzes.
         </p>
 
+        {dueOnly && <p className="mt-4"><Link href="/vocabulary" className="font-bold underline">Browse all vocabulary</Link></p>}
         <VocabularyStudio
           fixedLevel={level}
           initialLesson={lesson}
           initialTrack={activeTrack}
-          key={`${level ?? "all"}:${activeTrack ?? "all"}:${lesson ?? "all"}`}
+          key={`${dueOnly}:${level ?? "all"}:${activeTrack ?? "all"}:${lesson ?? "all"}`}
           initialMastery={masteryById}
           isSignedIn={Boolean(userId)}
           items={items}

@@ -26,6 +26,12 @@ if (!cloud || !key || !secret) {
 }
 
 const TRACK_CONFIGS = {
+  'hsk-4': {
+    manifestPath: 'content/course/hsk-4/audio-manifest.json',
+    audioDir: 'public/audio/hsk-4', localPrefix: '/audio/hsk-4/',
+    cloudFolder: 'mandario/course-audio/hsk-4',
+    checkpointPath: 'tmp/hsk4-audio-cloudinary-checkpoint.json',
+  },
   'hsk-3': {
     manifestPath: 'content/course/hsk-3/audio-manifest.json',
     audioDir: 'public/audio/hsk-3', localPrefix: '/audio/hsk-3/',

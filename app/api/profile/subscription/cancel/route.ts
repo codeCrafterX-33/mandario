@@ -1,3 +1,4 @@
+import { assertSameOrigin } from "@/lib/request-safety";
 import { MembershipStatus } from "@/generated/prisma/enums";
 import {
   AuditOutcome,
@@ -14,6 +15,9 @@ import { getStripeSubscriptionPeriodEnd } from "@/lib/stripe-subscription-period
 export const runtime = "nodejs";
 
 export async function POST(request: Request) {
+  try { assertSameOrigin(request); } catch {
+    return Response.json({ error: "Cross-site requests are not allowed." }, { status: 403 });
+  }
   if (await hasAdminExamAccess()) {
     return Response.json(
       { error: "Administrator accounts cannot manage membership billing." },

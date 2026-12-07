@@ -1,0 +1,938 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-simple-connections",
+  "number": 1,
+  "unitNumber": 1,
+  "title": "What lasts between people",
+  "chinese": "简单的相处",
+  "pinyin": "jiǎn dān de xiāng chǔ",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Talk about what helps two people get along: shared interests, honesty, patience, and understanding each other’s feelings.",
+  "goals": [
+    "Connect two positive or layered points with 不仅…也 / 还 / 而且…",
+    "Use 从来 for lifelong habits and 刚 for something that just happened.",
+    "Express concession with 即使…也… and narrow a topic with (在)…上."
+  ],
+  "words": [
+    {
+      "hanzi": "爱情",
+      "pinyin": "ài qíng",
+      "meaning": "romantic love",
+      "hint": "Refers to love between partners rather than general liking.",
+      "pos": "n.",
+      "example": {
+        "zh": "他们都觉得，好的爱情需要互相理解。",
+        "pinyin": "tā men dōu jué de， hǎo de ài qíng xū yào hù xiāng lǐ jiě。",
+        "en": "They both feel that good love requires mutual understanding."
+      }
+    },
+    {
+      "hanzi": "浪漫",
+      "pinyin": "làng màn",
+      "meaning": "romantic",
+      "hint": "Often describes an atmosphere, a story, or a thoughtful gesture.",
+      "pos": "adj.",
+      "example": {
+        "zh": "傍晚在河边散步很浪漫。",
+        "pinyin": "bàng wǎn zài hé biān sàn bù hěn làng màn。",
+        "en": "Walking by the river at dusk is very romantic."
+      }
+    },
+    {
+      "hanzi": "共同",
+      "pinyin": "gòng tóng",
+      "meaning": "common; shared",
+      "hint": "Usually placed before a noun such as 爱好 or 语言.",
+      "pos": "adj.",
+      "example": {
+        "zh": "我们有很多共同的爱好。",
+        "pinyin": "wǒ men yǒu hěn duō gòng tóng de ài hào。",
+        "en": "We have many shared hobbies."
+      }
+    },
+    {
+      "hanzi": "性格",
+      "pinyin": "xìng gé",
+      "meaning": "personality; character",
+      "hint": "Describes a person’s steady temperament.",
+      "pos": "n.",
+      "example": {
+        "zh": "她性格很安静，但对朋友很热情。",
+        "pinyin": "tā xìng gé hěn ān jìng， dàn duì péng you hěn rè qíng。",
+        "en": "She has a quiet personality, yet she is warm with friends."
+      }
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "hé shì",
+      "meaning": "suitable; a good fit",
+      "hint": "Used as an adjective, never directly taking an object.",
+      "pos": "adj.",
+      "example": {
+        "zh": "找一个性格合适的人不容易。",
+        "pinyin": "zhǎo yí gè xìng gé hé shì de rén bù róng yì。",
+        "en": "Finding someone with a compatible personality is not easy."
+      }
+    },
+    {
+      "hanzi": "不仅",
+      "pinyin": "bù jǐn",
+      "meaning": "not only",
+      "hint": "Pairs with 也, 还, or 而且 in the second clause.",
+      "pos": "conj.",
+      "example": {
+        "zh": "他不仅幽默，而且很会照顾人。",
+        "pinyin": "tā bù jǐn yōu mò， ér qiě hěn huì zhào gù rén。",
+        "en": "He is not only humorous, but also very good at looking after people."
+      }
+    },
+    {
+      "hanzi": "从来",
+      "pinyin": "cóng lái",
+      "meaning": "always; (with 不/没) never",
+      "hint": "Most often used in negative sentences with 不 or 没.",
+      "pos": "adv.",
+      "example": {
+        "zh": "她从来不随便发脾气。",
+        "pinyin": "tā cóng lái bù suí biàn fā pí qì。",
+        "en": "She never loses her temper casually."
+      }
+    },
+    {
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "meaning": "just; a short while ago",
+      "hint": "An adverb placed right before the verb, unlike 刚才.",
+      "pos": "adv.",
+      "example": {
+        "zh": "他们刚认识三个月，但已经很熟了。",
+        "pinyin": "tā men gāng rèn shi sān gè yuè， dàn yǐ jīng hěn shú le。",
+        "en": "They only met three months ago, yet they already know each other well."
+      }
+    },
+    {
+      "hanzi": "即使",
+      "pinyin": "jí shǐ",
+      "meaning": "even if",
+      "hint": "Introduces a hypothetical condition paired with 也.",
+      "pos": "conj.",
+      "example": {
+        "zh": "即使工作很忙，他也会给家里打电话。",
+        "pinyin": "jí shǐ gōng zuò hěn máng， tā yě huì gěi jiā lǐ dǎ diàn huà。",
+        "en": "Even if work is very busy, he still calls home."
+      }
+    },
+    {
+      "hanzi": "感动",
+      "pinyin": "gǎn dòng",
+      "meaning": "move emotionally; be touched",
+      "hint": "Can describe feeling touched or moving someone else.",
+      "pos": "v.",
+      "example": {
+        "zh": "她写的那封信让我很感动。",
+        "pinyin": "tā xiě de nà fēng xìn ràng wǒ hěn gǎn dòng。",
+        "en": "The letter she wrote touched me deeply."
+      }
+    },
+    {
+      "hanzi": "感觉",
+      "pinyin": "gǎn jué",
+      "meaning": "feeling; to feel",
+      "hint": "Works as both a noun and a verb.",
+      "pos": "n./v.",
+      "example": {
+        "zh": "和他一起聊天，感觉很舒服。",
+        "pinyin": "hé tā yì qǐ liáo tiān， gǎn jué hěn shū fu。",
+        "en": "Chatting with him feels very comfortable."
+      }
+    },
+    {
+      "hanzi": "感情",
+      "pinyin": "gǎn qíng",
+      "meaning": "affection; emotional bond",
+      "hint": "Covers deep bonds between partners, family, or close friends.",
+      "pos": "n.",
+      "example": {
+        "zh": "他们结婚十年了，感情一直很好。",
+        "pinyin": "tā men jié hūn shí nián le， gǎn qíng yì zhí hěn hǎo。",
+        "en": "They have been married for ten years, and their bond has always been strong."
+      }
+    },
+    {
+      "hanzi": "羡慕",
+      "pinyin": "xiàn mù",
+      "meaning": "admire; envy",
+      "hint": "Usually positive admiration without bitterness.",
+      "pos": "v.",
+      "example": {
+        "zh": "大家都挺羡慕他们的生活。",
+        "pinyin": "dà jiā dōu tǐng xiàn mù tā men de shēng huó。",
+        "en": "Everyone really admires their life."
+      }
+    },
+    {
+      "hanzi": "永远",
+      "pinyin": "yǒng yuǎn",
+      "meaning": "forever; always",
+      "hint": "Placed before the verb or adjective it modifies.",
+      "pos": "adv.",
+      "example": {
+        "zh": "我会永远记住你帮过我的事。",
+        "pinyin": "wǒ huì yǒng yuǎn jì zhù nǐ bāng guo wǒ de shì。",
+        "en": "I will always remember how you helped me."
+      }
+    },
+    {
+      "hanzi": "理解",
+      "pinyin": "lǐ jiě",
+      "meaning": "understand; empathize with",
+      "hint": "Goes deeper than knowing words—means grasping someone’s perspective.",
+      "pos": "v.",
+      "example": {
+        "zh": "谢谢你一直理解我的想法。",
+        "pinyin": "xiè xie nǐ yì zhí lǐ jiě wǒ de xiǎng fǎ。",
+        "en": "Thank you for always understanding my point of view."
+      }
+    },
+    {
+      "hanzi": "尊重",
+      "pinyin": "zūn zhòng",
+      "meaning": "respect",
+      "hint": "Takes a person, choice, or habit as its object.",
+      "pos": "v.",
+      "example": {
+        "zh": "好朋友应该尊重彼此的决定。",
+        "pinyin": "hǎo péng you yīng gāi zūn zhòng bǐ cǐ de jué dìng。",
+        "en": "Good friends should respect each other’s decisions."
+      }
+    },
+    {
+      "hanzi": "诚实",
+      "pinyin": "chéng shí",
+      "meaning": "honest",
+      "hint": "Describes speaking and acting truthfully.",
+      "pos": "adj.",
+      "example": {
+        "zh": "诚实是让人放心的第一步。",
+        "pinyin": "chéng shí shì ràng rén fàng xīn de dì yī bù。",
+        "en": "Honesty is the first step to making people feel at ease."
+      }
+    },
+    {
+      "hanzi": "缺点",
+      "pinyin": "quē diǎn",
+      "meaning": "shortcoming; flaw",
+      "hint": "Opposite of 优点.",
+      "pos": "n.",
+      "example": {
+        "zh": "每个人都有自己的缺点。",
+        "pinyin": "měi gè rén dōu yǒu zì jǐ de quē diǎn。",
+        "en": "Everyone has their own shortcomings."
+      }
+    },
+    {
+      "hanzi": "优点",
+      "pinyin": "yōu diǎn",
+      "meaning": "strength; merit",
+      "hint": "Opposite of 缺点.",
+      "pos": "n.",
+      "example": {
+        "zh": "在工作上，她最大的优点是细心。",
+        "pinyin": "zài gōng zuò shàng， tā zuì dà de yōu diǎn shì xì xīn。",
+        "en": "At work, her greatest strength is being thorough."
+      }
+    },
+    {
+      "hanzi": "脾气",
+      "pinyin": "pí qì",
+      "meaning": "temper; disposition",
+      "hint": "Use 发脾气 for losing one’s temper and 脾气好 for good-natured.",
+      "pos": "n.",
+      "example": {
+        "zh": "他脾气很好，从来不对人发火。",
+        "pinyin": "tā pí qì hěn hǎo， cóng lái bù duì rén fā huǒ。",
+        "en": "He has a great temper and never gets angry at people."
+      }
+    },
+    {
+      "hanzi": "幸福",
+      "pinyin": "xìng fú",
+      "meaning": "happy; blessed; happiness",
+      "hint": "Describes lasting life fulfillment rather than a passing laugh.",
+      "pos": "adj./n.",
+      "example": {
+        "zh": "一家人平平安安，就是最大的幸福。",
+        "pinyin": "yì jiā rén píng píng ān ān， jiù shì zuì dà de xìng fú。",
+        "en": "Having the whole family safe and well is the greatest happiness."
+      }
+    },
+    {
+      "hanzi": "幽默",
+      "pinyin": "yōu mò",
+      "meaning": "humorous",
+      "hint": "Describes a person, a remark, or a storytelling style.",
+      "pos": "adj.",
+      "example": {
+        "zh": "林安说话很幽默，大家都很喜欢听。",
+        "pinyin": "lín ān shuō huà hěn yōu mò， dà jiā dōu hěn xǐ huan tīng。",
+        "en": "Lin An speaks with great humor, and everyone loves listening."
+      }
+    },
+    {
+      "hanzi": "活泼",
+      "pinyin": "huó pō",
+      "meaning": "lively; outgoing",
+      "hint": "Often contrasted with 安静.",
+      "pos": "adj.",
+      "example": {
+        "zh": "她性格活泼，很快就能和大家聊起来。",
+        "pinyin": "tā xìng gé huó pō， hěn kuài jiù néng hé dà jiā liáo qǐ lái。",
+        "en": "She has a lively personality and can quickly get chatting with everyone."
+      }
+    },
+    {
+      "hanzi": "害羞",
+      "pinyin": "hài xiū",
+      "meaning": "shy; bashful",
+      "hint": "Can be modified by 有点儿 or 很.",
+      "pos": "adj.",
+      "example": {
+        "zh": "第一次见面的时候，他有点儿害羞。",
+        "pinyin": "dì yī cì jiàn miàn de shí hou， tā yǒu diǎn er hài xiū。",
+        "en": "When we met for the first time, he was a little shy."
+      }
+    },
+    {
+      "hanzi": "约会",
+      "pinyin": "yuē huì",
+      "meaning": "date; appointment",
+      "hint": "Can be used as a noun or a verb.",
+      "pos": "n./v.",
+      "example": {
+        "zh": "他们刚约会回来，心情特别好。",
+        "pinyin": "tā men gāng yuē huì huí lái， xīn qíng tè bié hǎo。",
+        "en": "They just got back from a date and are in a wonderful mood."
+      }
+    },
+    {
+      "hanzi": "抱",
+      "pinyin": "bào",
+      "meaning": "hug; hold in one’s arms",
+      "hint": "Used for hugging a person or holding a child or box.",
+      "pos": "v.",
+      "example": {
+        "zh": "见面以后，她们开心地抱了一下。",
+        "pinyin": "jiàn miàn yǐ hòu， tā men kāi xīn de bào le yí xià。",
+        "en": "After meeting up, they happily gave each other a hug."
+      }
+    },
+    {
+      "hanzi": "开心",
+      "pinyin": "kāi xīn",
+      "meaning": "happy; cheerful",
+      "hint": "Very common in everyday spoken Mandarin, similar to 高兴.",
+      "pos": "adj.",
+      "example": {
+        "zh": "和你在一起，我每天都很开心。",
+        "pinyin": "hé nǐ zài yì qǐ， wǒ měi tiān dōu hěn kāi xīn。",
+        "en": "Being with you makes me happy every day."
+      }
+    },
+    {
+      "hanzi": "伤心",
+      "pinyin": "shāng xīn",
+      "meaning": "sad; heartbroken",
+      "hint": "Stronger than 不高兴; expresses real emotional hurt.",
+      "pos": "adj.",
+      "example": {
+        "zh": "别太伤心，有什么事可以跟我谈谈。",
+        "pinyin": "bié tài shāng xīn， yǒu shén me shì kě yǐ gēn wǒ tán tan。",
+        "en": "Do not be too sad; you can talk to me about whatever is on your mind."
+      }
+    },
+    {
+      "hanzi": "谈",
+      "pinyin": "tán",
+      "meaning": "talk; discuss",
+      "hint": "Common in 谈谈, 谈话, and 谈工作.",
+      "pos": "v.",
+      "example": {
+        "zh": "晚上我们找个安静的地方谈谈吧。",
+        "pinyin": "wǎn shang wǒ men zhǎo gè ān jìng de dì fang tán tan ba。",
+        "en": "Let us find a quiet place to talk tonight."
+      }
+    },
+    {
+      "hanzi": "方面",
+      "pinyin": "fāng miàn",
+      "meaning": "aspect; respect; side",
+      "hint": "Frequently appears in 在…方面 to narrow a discussion.",
+      "pos": "n.",
+      "example": {
+        "zh": "在生活方面，我们有很多共同的习惯。",
+        "pinyin": "zài shēng huó fāng miàn， wǒ men yǒu hěn duō gòng tóng de xí guàn。",
+        "en": "In terms of daily life, we share many habits."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l1-g1",
+      "title": "Not only… but also…: 不仅…也 / 还 / 而且…",
+      "formula": "Subject + 不仅 + A，也 / 还 / 而且 + B",
+      "summary": "不仅 introduces a first point and pairs with 也, 还, or 而且 to add a stronger or complementary second point. When both clauses share one subject, put 不仅 after the subject; when the subjects differ, put 不仅 before the first subject.",
+      "examples": [
+        {
+          "zh": "她不仅性格活泼，而且非常诚实。",
+          "pinyin": "tā bù jǐn xìng gé huó pō， ér qiě fēi cháng chéng shí。",
+          "en": "She is not only lively, but also very honest."
+        },
+        {
+          "zh": "不仅我喜欢他，我的家人也很喜欢他。",
+          "pinyin": "bù jǐn wǒ xǐ huan tā， wǒ de jiā rén yě hěn xǐ huan tā。",
+          "en": "Not only do I like him, my family likes him very much too."
+        }
+      ],
+      "watchOut": "Check whether the two clauses share the same subject—that decides whether 不仅 goes before or after the subject."
+    },
+    {
+      "id": "hsk4-l1-g2",
+      "title": "From the start / never: 从来",
+      "formula": "Subject + 从来 + 不 / 没(有) + Verb",
+      "summary": "从来 describes something that has been true from the past right up to now. It is most often used in negative sentences: 从来不 for habits or principles, and 从来没(有) for life experiences.",
+      "examples": [
+        {
+          "zh": "他脾气很好，从来不对朋友发火。",
+          "pinyin": "tā pí qì hěn hǎo， cóng lái bù duì péng you fā huǒ。",
+          "en": "He has a great temper and never gets angry at friends."
+        },
+        {
+          "zh": "我从来没有忘记过你的帮助。",
+          "pinyin": "wǒ cóng lái méi yǒu wàng jì guo nǐ de bāng zhù。",
+          "en": "I have never forgotten your help."
+        }
+      ],
+      "watchOut": "Use 从来不 for ongoing habits and 从来没 + verb + 过 for something you have never experienced."
+    },
+    {
+      "id": "hsk4-l1-g3",
+      "title": "Just a moment ago: 刚",
+      "formula": "Subject + 刚 + Verb (+ duration)",
+      "summary": "刚 is an adverb meaning “just” or “only a short while ago” from the speaker’s point of view. Unlike the time noun 刚才, 刚 must sit directly before the verb and can refer to a few minutes or even a few months ago.",
+      "examples": [
+        {
+          "zh": "我们刚谈完这件事。",
+          "pinyin": "wǒ men gāng tán wán zhè jiàn shì。",
+          "en": "We just finished talking about this matter."
+        },
+        {
+          "zh": "他们刚结婚半年，感情特别好。",
+          "pinyin": "tā men gāng jié hūn bàn nián， gǎn qíng tè bié hǎo。",
+          "en": "They only got married half a year ago, and their bond is wonderful."
+        }
+      ],
+      "watchOut": "Do not put 刚 before the subject or negate it directly with 没; use 刚才 when you need a time noun."
+    },
+    {
+      "id": "hsk4-l1-g4",
+      "title": "Even if… still…: 即使…也…",
+      "formula": "即使 + hypothetical condition，Subject + 也 + result",
+      "summary": "即使…也… introduces a hypothetical or extreme situation and states that the outcome stays the same anyway. It is ideal for expressing loyalty, commitment, or steady habits.",
+      "examples": [
+        {
+          "zh": "即使工作很忙，他也会陪家人吃饭。",
+          "pinyin": "jí shǐ gōng zuò hěn máng， tā yě huì péi jiā rén chī fàn。",
+          "en": "Even if work is very busy, he still eats dinner with his family."
+        },
+        {
+          "zh": "即使有缺点，互相理解也能走得很远。",
+          "pinyin": "jí shǐ yǒu quē diǎn， hù xiāng lǐ jiě yě néng zǒu de hěn yuǎn。",
+          "en": "Even if there are flaws, mutual understanding can still take you far."
+        }
+      ],
+      "watchOut": "Always pair 即使 with 也 in the second clause, not 但是."
+    },
+    {
+      "id": "hsk4-l1-g5",
+      "title": "In terms of: (在)…上",
+      "formula": "(在) + Noun / Domain + 上，…",
+      "summary": "Placed after an abstract noun such as 工作, 生活, 性格, or 习惯, (在)…上 narrows your statement to “in terms of…” or “with respect to…”.",
+      "examples": [
+        {
+          "zh": "在性格上，她比较安静，他比较活泼。",
+          "pinyin": "zài xìng gé shàng， tā bǐ jiào ān jìng， tā bǐ jiào huó pō。",
+          "en": "In terms of personality, she is fairly quiet while he is quite lively."
+        },
+        {
+          "zh": "在工作上，高明总是非常认真。",
+          "pinyin": "zài gōng zuò shàng， gāo míng zǒng shì fēi cháng rèn zhēn。",
+          "en": "When it comes to work, Gao Ming is always very conscientious."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Adverb 刚 vs. time noun 刚才",
+    "tipBody": "我刚到。刚才我到了。",
+    "tipAudioText": "我刚到。刚才我到了。",
+    "tipAudioPinyin": "Wǒ gāng dào. Gāngcái wǒ dào le.",
+    "tipAudioEnglish": "I just arrived. A moment ago, I arrived.",
+    "items": [
+      {
+        "id": "hsk4-l1-sound1",
+        "label": "just arrived",
+        "badge": "1",
+        "chinese": "刚到",
+        "pinyin": "gāng dào",
+        "meaning": "just arrived",
+        "hint": "Hold the first tone on 刚 and attach it directly to the verb."
+      },
+      {
+        "id": "hsk4-l1-sound2",
+        "label": "just a moment ago",
+        "badge": "2",
+        "chinese": "刚才",
+        "pinyin": "gāng cái",
+        "meaning": "a moment ago",
+        "hint": "Rise cleanly on 才; 刚才 can stand before the subject."
+      },
+      {
+        "id": "hsk4-l1-sound3",
+        "label": "personality",
+        "badge": "3",
+        "chinese": "性格",
+        "pinyin": "xìng gé",
+        "meaning": "personality",
+        "hint": "Drop sharply on 性 (4th) then lift smoothly on 格 (2nd)."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "Subject + 即使 + condition，也 + steady response",
+    "slots": [
+      {
+        "id": "condition",
+        "label": "What challenge?",
+        "options": [
+          {
+            "zh": "工作很忙",
+            "pinyin": "gōng zuò hěn máng",
+            "en": "work is very busy"
+          },
+          {
+            "zh": "天气不好",
+            "pinyin": "tiān qì bù hǎo",
+            "en": "the weather is bad"
+          }
+        ]
+      },
+      {
+        "id": "response",
+        "label": "What stays true?",
+        "options": [
+          {
+            "zh": "会打电话回家",
+            "pinyin": "huì dǎ diàn huà huí jiā",
+            "en": "will still call home"
+          },
+          {
+            "zh": "会准时见面",
+            "pinyin": "huì zhǔn shí jiàn miàn",
+            "en": "will still meet on time"
+          }
+        ]
+      }
+    ],
+    "zhTemplate": "即使{condition}，他也{response}。",
+    "pinyinTemplate": "jí shǐ {condition}， tā yě {response}。",
+    "enTemplate": "Even if {condition}, he {response}.",
+    "noteTitle": "Keep 即使 and 也 paired",
+    "noteBody": "Swap the challenge and the steady habit while keeping 也 right before the verb phrase."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · After a friend’s dinner",
+      "setting": "Lin An and a friend talk about a couple they both admire.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "高明和他太太结婚五年了，感情还是那么好，真让人羡慕。",
+          "pinyin": "gāo míng hé tā tài tai jié hūn wǔ nián le， gǎn qíng hái shì nà me hǎo， zhēn ràng rén xiàn mù。",
+          "english": "Gao Ming and his wife have been married for five years, and their bond is still so strong—it really makes you admire them."
+        },
+        {
+          "speaker": "You",
+          "chinese": "是啊。他们不仅有共同的爱好，而且非常尊重对方。",
+          "pinyin": "shì a。 tā men bù jǐn yǒu gòng tóng de ài hào， ér qiě fēi cháng zūn zhòng duì fāng。",
+          "english": "Yes. They not only share common hobbies, but also respect each other deeply.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "在性格上，其实他们不太一样，一个安静，一个活泼。",
+          "pinyin": "zài xìng gé shàng， qí shí tā men bú tài yí yàng， yí gè ān jìng， yí gè huó pō。",
+          "english": "In terms of personality, they are actually quite different—one is quiet and the other is lively."
+        },
+        {
+          "speaker": "You",
+          "chinese": "我觉得这样挺合适。只要互相理解，即使有点儿缺点也没关系。",
+          "pinyin": "wǒ jué de zhè yàng tǐng hé shì。 zhǐ yào hù xiāng lǐ jiě， jí shǐ yǒu diǎn er quē diǎn yě méi guān xi。",
+          "english": "I think that suits them well. As long as they understand each other, even a few flaws do not matter.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Talking over tea",
+      "setting": "Two friends share what makes everyday life feel happy.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你觉得什么样的生活才算幸福？",
+          "pinyin": "nǐ jué de shén me yàng de shēng huó cái suàn xìng fú？",
+          "english": "What kind of life do you feel counts as true happiness?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "不需要天天都很浪漫。两个人诚实相处，每天开心就很好。",
+          "pinyin": "bù xū yào tiān tiān dōu hěn làng màn。 liǎng gè rén chéng shí xiāng chǔ， měi tiān kāi xīn jiù hěn hǎo。",
+          "english": "It does not need to be romantic every single day. Two people treating each other honestly and feeling happy each day is already great.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "说得对。我刚想起一件事，我爸脾气特别好，从来不对我妈大声说话。",
+          "pinyin": "shuō de duì。 wǒ gāng xiǎng qǐ yí jiàn shì， wǒ bà pí qì tè bié hǎo， cóng lái bù duì wǒ mā dà shēng shuō huà。",
+          "english": "Well said. I just thought of something—my dad has a great temper and never raises his voice at my mom."
+        },
+        {
+          "speaker": "You",
+          "chinese": "这种平时的小细节，才最让人感动。",
+          "pinyin": "zhè zhǒng píng shí de xiǎo xì jié， cái zuì ràng rén gǎn dòng。",
+          "english": "It is those everyday little details that touch people the most.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "高明和他太太结婚五年了，感情还是那么好，真让人羡慕。",
+      "pinyin": "gāo míng hé tā tài tai jié hūn wǔ nián le， gǎn qíng hái shì nà me hǎo， zhēn ràng rén xiàn mù。",
+      "english": "Gao Ming and his wife have been married for five years, and their bond is still so strong—it really makes you admire them."
+    },
+    {
+      "speaker": "You",
+      "chinese": "是啊。他们不仅有共同的爱好，而且非常尊重对方。",
+      "pinyin": "shì a。 tā men bù jǐn yǒu gòng tóng de ài hào， ér qiě fēi cháng zūn zhòng duì fāng。",
+      "english": "Yes. They not only share common hobbies, but also respect each other deeply.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "在性格上，其实他们不太一样，一个安静，一个活泼。",
+      "pinyin": "zài xìng gé shàng， qí shí tā men bú tài yí yàng， yí gè ān jìng， yí gè huó pō。",
+      "english": "In terms of personality, they are actually quite different—one is quiet and the other is lively."
+    },
+    {
+      "speaker": "You",
+      "chinese": "我觉得这样挺合适。只要互相理解，即使有点儿缺点也没关系。",
+      "pinyin": "wǒ jué de zhè yàng tǐng hé shì。 zhǐ yào hù xiāng lǐ jiě， jí shǐ yǒu diǎn er quē diǎn yě méi guān xi。",
+      "english": "I think that suits them well. As long as they understand each other, even a few flaws do not matter.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk4-l1-b1",
+      "prompt": "Say: She is not only humorous, but also very honest.",
+      "english": "She is not only humorous, but also very honest.",
+      "tokens": [
+        { "zh": "她", "pinyin": "tā" },
+        { "zh": "不仅", "pinyin": "bù jǐn" },
+        { "zh": "幽默，", "pinyin": "yōu mò，" },
+        { "zh": "而且", "pinyin": "ér qiě" },
+        { "zh": "很诚实。", "pinyin": "hěn chéng shí。" }
+      ],
+      "answerOrder": [0, 1, 2, 3, 4],
+      "explanation": "Place 不仅 after the shared subject 她, then pair it with 而且 in the second clause."
+    },
+    {
+      "id": "hsk4-l1-b2",
+      "prompt": "Say: He has never forgotten your help.",
+      "english": "He has never forgotten your help.",
+      "tokens": [
+        { "zh": "他", "pinyin": "tā" },
+        { "zh": "从来", "pinyin": "cóng lái" },
+        { "zh": "没", "pinyin": "méi" },
+        { "zh": "忘记过", "pinyin": "wàng jì guo" },
+        { "zh": "你的帮助。", "pinyin": "nǐ de bāng zhù。" }
+      ],
+      "answerOrder": [0, 1, 2, 3, 4],
+      "explanation": "从来 sits directly before 没 to express “never” across past experience."
+    },
+    {
+      "id": "hsk4-l1-b3",
+      "prompt": "Say: Even if work is busy, he still talks with his family.",
+      "english": "Even if work is busy, he still talks with his family.",
+      "tokens": [
+        { "zh": "即使", "pinyin": "jí shǐ" },
+        { "zh": "工作很忙，", "pinyin": "gōng zuò hěn máng，" },
+        { "zh": "他", "pinyin": "tā" },
+        { "zh": "也", "pinyin": "yě" },
+        { "zh": "会和家人谈谈。", "pinyin": "huì hé jiā rén tán tan。" }
+      ],
+      "answerOrder": [0, 1, 2, 3, 4],
+      "explanation": "即使 introduces the hypothetical condition and pairs with 也 after the subject 他."
+    },
+    {
+      "id": "hsk4-l1-b4",
+      "prompt": "Say: In terms of personality, they are very suitable.",
+      "english": "In terms of personality, they are very suitable.",
+      "tokens": [
+        { "zh": "在性格上，", "pinyin": "zài xìng gé shàng，" },
+        { "zh": "他们", "pinyin": "tā men" },
+        { "zh": "非常", "pinyin": "fēi cháng" },
+        { "zh": "合适。", "pinyin": "hé shì。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "在性格上 frames the topic “in terms of personality” at the start of the sentence."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk4-l1-e1",
+      "kind": "fill-blank",
+      "badge": "Grammar gap",
+      "prompt": "Choose the word that completes the sentence.",
+      "sentenceBefore": "我们",
+      "sentenceAfter": "谈完这件事，你先别着急。",
+      "englishHint": "We just finished talking about this matter; do not rush yet.",
+      "options": [
+        { "text": "刚", "explanation": "刚 sits directly before the verb to mean “just finished”." },
+        { "text": "从来", "explanation": "从来 is used for lifelong habits or negations, not a just-completed action." },
+        { "text": "即使", "explanation": "即使 introduces a hypothetical “even if” clause." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l1-e2",
+      "kind": "fill-blank",
+      "badge": "Connector",
+      "prompt": "Pick the word that pairs with 即使.",
+      "sentenceBefore": "即使他有点儿害羞，大家",
+      "sentenceAfter": "很喜欢他。",
+      "englishHint": "Even though he is a bit shy, everyone still likes him.",
+      "options": [
+        { "text": "而且", "explanation": "而且 pairs with 不仅 or 不但, not 即使." },
+        { "text": "也", "explanation": "即使…也… is the standard “even if… still…” frame." },
+        { "text": "刚", "explanation": "刚 marks a recent action rather than concession." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l1-e3",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen to the sentence and choose what it says about Lin An.",
+      "audioText": "林安不仅性格活泼，而且非常理解别人。",
+      "options": [
+        { "text": "She is lively and does not like talking.", "explanation": "The sentence highlights understanding others, not disliking conversation." },
+        { "text": "She is quiet and rarely meets friends.", "explanation": "活泼 means lively, the opposite of quiet." },
+        { "text": "She is both lively and very understanding.", "explanation": "不仅…而且… links her lively personality with her empathy." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l1-e4",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen carefully. What has Gao Ming never done?",
+      "audioText": "高明脾气很好，从来不对朋友发火。",
+      "options": [
+        { "text": "Lost his temper at friends", "explanation": "从来不对朋友发火 means he never gets angry at friends." },
+        { "text": "Gone on a date", "explanation": "The clip talks about his temper, not dating." },
+        { "text": "Visited his family", "explanation": "Family visits are not mentioned in this clip." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l1-e5",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "Choose the most natural reply.",
+      "speakerLine": "听说你和高明有很多共同的爱好？",
+      "englishHint": "Reply that you not only like reading, but also like hiking together.",
+      "options": [
+        { "text": "对，我们从来不看书。", "explanation": "This contradicts sharing reading as a hobby." },
+        { "text": "是啊，我们不仅喜欢看书，还喜欢一起爬山。", "explanation": "不仅…还… naturally adds a second shared hobby." },
+        { "text": "在性格上，他刚回家。", "explanation": "Going home does not answer a question about shared hobbies." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l1-e6",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "Your friend feels sad after a small misunderstanding. Respond warmly.",
+      "speakerLine": "我今天心情不好，有点儿伤心。",
+      "englishHint": "Reassure them and offer to talk.",
+      "options": [
+        { "text": "我真羡慕你。", "explanation": "Envying someone who is sad does not fit the situation." },
+        { "text": "他们刚结婚。", "explanation": "Mentioning someone else’s marriage ignores your friend’s feelings." },
+        { "text": "别难过，有什么事可以跟我谈谈。", "explanation": "Warmly reassures your friend and invites them to talk." }
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk4-l1-q1",
+      "prompt": "Choose the grammatically correct sentence with 不仅 when both clauses share the same subject.",
+      "options": [
+        { "text": "她不仅很诚实，而且很幽默。", "explanation": "With one shared subject, 不仅 goes right after 她." },
+        { "text": "她很诚实不仅，而且很幽默。", "explanation": "不仅 must precede the first predicate, not follow it." },
+        { "text": "不仅她很诚实，而且很幽默。", "explanation": "Put 不仅 before the subject only when the two clauses have different subjects." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l1-q2",
+      "prompt": "Which sentence correctly uses 从来 for an ongoing habit?",
+      "options": [
+        { "text": "他从来今天不迟到。", "explanation": "从来 covers all time up to now and does not combine with 今天." },
+        { "text": "他从来不迟到。", "explanation": "从来不 + verb cleanly expresses “never” as a steady habit." },
+        { "text": "他不从来迟到。", "explanation": "从来 must come before 不, not after it." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l1-q3",
+      "prompt": "Select the sentence that correctly uses 刚.",
+      "options": [
+        { "text": "刚我看见他了。", "explanation": "刚 is an adverb and cannot sit before the subject." },
+        { "text": "我没刚看见他。", "explanation": "Do not put 没 directly in front of 刚." },
+        { "text": "我刚看见他。", "explanation": "刚 goes directly between the subject and the verb." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l1-q4",
+      "prompt": "What does 在工作上，她最大的优点是认真 mean?",
+      "options": [
+        { "text": "In terms of work, her biggest strength is being conscientious.", "explanation": "在工作上 narrows the topic to work, and 优点 means strength." },
+        { "text": "After work, she feels very shy.", "explanation": "在…上 means “in terms of”, not “after”." },
+        { "text": "Her biggest flaw at work is being late.", "explanation": "优点 means strength, the opposite of 缺点 (flaw)." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l1-q5",
+      "prompt": "Complete the thought: 即使有很多缺点，只要好好理解，____。",
+      "options": [
+        { "text": "但是感情很好", "explanation": "即使 pairs with 也 rather than 但是." },
+        { "text": "感情也能很好", "explanation": "也 completes the 即使…也… concessive structure." },
+        { "text": "而且感情很好", "explanation": "而且 adds a point after 不仅, not after 即使." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l1-q6",
+      "prompt": "Which word best describes a person who is warm, upbeat, and enjoys chatting with others?",
+      "options": [
+        { "text": "害羞", "explanation": "害羞 means shy." },
+        { "text": "伤心", "explanation": "伤心 means sad." },
+        { "text": "活泼", "explanation": "活泼 means lively and outgoing." }
+      ],
+      "answer": 2
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "meaning": "just; firm",
+      "focus": "Open enclosure on left, standing knife radical on right.",
+      "strokeNote": "Write the outer frame of 冈 first, the inner cross, then finish with the short vertical and long vertical hook of 刂.",
+      "paths": [
+        "M38 36 L38 168",
+        "M38 38 L112 38 L112 166 L98 152",
+        "M58 64 L92 126",
+        "M92 62 L56 128",
+        "M140 52 L140 132",
+        "M166 28 L166 172 L146 156"
+      ]
+    },
+    {
+      "hanzi": "永",
+      "pinyin": "yǒng",
+      "meaning": "forever; eternal",
+      "focus": "Classic eight-principle brush balance around a central spine.",
+      "strokeNote": "Top dot, horizontal turn into the long vertical hook, left sweeping stroke, then right falling stroke.",
+      "paths": [
+        "M94 26 L108 42",
+        "M68 62 L104 62 L104 172 L84 156",
+        "M36 96 L78 96 L42 152",
+        "M152 68 L112 96",
+        "M110 98 L168 158"
+      ]
+    },
+    {
+      "hanzi": "共",
+      "pinyin": "gòng",
+      "meaning": "together; shared",
+      "focus": "Two uprights held between two horizontals over two balanced legs.",
+      "strokeNote": "Upper bar, left upright, right upright, wide lower bar, then left and right base dots.",
+      "paths": [
+        "M46 68 L154 68",
+        "M74 34 L74 114",
+        "M126 34 L126 114",
+        "M28 116 L172 116",
+        "M74 134 L46 170",
+        "M124 134 L156 170"
+      ]
+    },
+    {
+      "hanzi": "方",
+      "pinyin": "fāng",
+      "meaning": "side; direction; aspect",
+      "focus": "Top dot, wide shoulder bar, curved hook, and sweeping left stroke.",
+      "strokeNote": "Place the top dot cleanly above the horizontal bar; finish with the sweeping pie to the left.",
+      "paths": [
+        "M98 26 L106 46",
+        "M34 62 L166 62",
+        "M100 94 L144 94 L132 168 L112 154",
+        "M98 64 L44 166"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "在性格上，他们非常合适。",
+      "pinyin": "zài xìng gé shàng， tā men fēi cháng hé shì。",
+      "english": "In terms of personality, they are a great match.",
+      "context": "Describe why two people get along well."
+    },
+    {
+      "chinese": "即使很忙，他也会给家里打电话。",
+      "pinyin": "jí shǐ hěn máng， tā yě huì gěi jiā lǐ dǎ diàn huà。",
+      "english": "Even when he is busy, he still calls home.",
+      "context": "Highlight a thoughtful, steady habit."
+    }
+  ],
+  "steps": [
+    { "id": "hsk4-l1-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 刚 and 刚才 and sharpen your tone transitions." },
+    { "id": "hsk4-l1-words", "kind": "words", "title": "Words for relationships", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l1-grammar", "kind": "grammar", "title": "Connect ideas with precision", "eyebrow": "3 · Guided practice", "intro": "Study five core HSK 4 connectors and framing patterns." },
+    { "id": "hsk4-l1-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Swap the challenge and steady habit in the 即使…也… frame." },
+    { "id": "hsk4-l1-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l1-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l1-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l1-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l1-challenge", "kind": "challenge", "title": "Lesson 1 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

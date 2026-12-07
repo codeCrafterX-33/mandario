@@ -1,0 +1,915 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-first-impressions",
+  "number": 3,
+  "unitNumber": 1,
+  "title": "Making a clear impression",
+  "chinese": "留下好印象",
+  "pinyin": "liú xià hǎo yìn xiàng",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Prepare for interviews and first meetings: organize your materials, present your strengths clearly, and stay calm under pressure.",
+  "goals": [
+    "Use 挺…的 for natural spoken degree and 本来 for original plans.",
+    "Structure clear reasons with 首先…其次… and add points with 另外.",
+    "Express unconditional commitment with 不管…都 / 也…"
+  ],
+  "words": [
+    {
+      "hanzi": "印象",
+      "pinyin": "yìn xiàng",
+      "meaning": "impression",
+      "hint": "Often paired with 留下 (leave) or 深刻 (deep).",
+      "pos": "n.",
+      "example": {
+        "zh": "她准时又礼貌，给大家留下了很好的印象。",
+        "pinyin": "tā zhǔn shí yòu lǐ mào， gěi dà jiā liú xià le hěn hǎo de yìn xiàng。",
+        "en": "She was punctual and polite, leaving a great impression on everyone."
+      }
+    },
+    {
+      "hanzi": "招聘",
+      "pinyin": "zhāo pìn",
+      "meaning": "recruit; hire",
+      "hint": "Used from the employer’s side, paired with 应聘 (apply).",
+      "pos": "v./n.",
+      "example": {
+        "zh": "这家公司正在招聘会说汉语的同事。",
+        "pinyin": "zhè jiā gōng sī zhèng zài zhāo pìn huì shuō hàn yǔ de tóng shì。",
+        "en": "This company is recruiting colleagues who can speak Chinese."
+      }
+    },
+    {
+      "hanzi": "应聘",
+      "pinyin": "yìng pìn",
+      "meaning": "apply for a job",
+      "hint": "Used from the applicant’s side.",
+      "pos": "v.",
+      "example": {
+        "zh": "毕业以后，我打算去那家公司应聘。",
+        "pinyin": "bì yè yǐ hòu， wǒ dǎ suàn qù nà jiā gōng sī yìng pìn。",
+        "en": "After graduating, I plan to apply for a job at that company."
+      }
+    },
+    {
+      "hanzi": "能力",
+      "pinyin": "néng lì",
+      "meaning": "ability; capability",
+      "hint": "Common in 工作能力 (work ability) and 学习能力 (learning ability).",
+      "pos": "n.",
+      "example": {
+        "zh": "经理很重视他的工作能力。",
+        "pinyin": "jīng lǐ hěn zhòng shì tā de gōng zuò néng lì。",
+        "en": "The manager really values his work ability."
+      }
+    },
+    {
+      "hanzi": "条件",
+      "pinyin": "tiáo jiàn",
+      "meaning": "condition; requirement",
+      "hint": "Used for job requirements or living conditions.",
+      "pos": "n.",
+      "example": {
+        "zh": "这份工作的条件非常清楚。",
+        "pinyin": "zhè fèn gōng zuò de tiáo jiàn fēi cháng qīng chu。",
+        "en": "The requirements for this job are very clear."
+      }
+    },
+    {
+      "hanzi": "材料",
+      "pinyin": "cái liào",
+      "meaning": "materials; documents",
+      "hint": "Covers both application documents and raw materials.",
+      "pos": "n.",
+      "example": {
+        "zh": "应聘以前，请把材料准备好。",
+        "pinyin": "yìng pìn yǐ qián， qǐng bǎ cái liào zhǔn bèi hǎo。",
+        "en": "Before applying, please have your materials ready."
+      }
+    },
+    {
+      "hanzi": "表格",
+      "pinyin": "biǎo gé",
+      "meaning": "form; table",
+      "hint": "Use 填表格 for filling out a form.",
+      "pos": "n.",
+      "example": {
+        "zh": "请先仔细填写这张表格。",
+        "pinyin": "qǐng xiān zǐ xì tián xiě zhè zhāng biǎo gé。",
+        "en": "Please fill out this form carefully first."
+      }
+    },
+    {
+      "hanzi": "专业",
+      "pinyin": "zhuān yè",
+      "meaning": "major; specialty; professional",
+      "hint": "Works as both a noun (university major) and an adjective (professional).",
+      "pos": "n./adj.",
+      "example": {
+        "zh": "他的专业和这份工作很合适。",
+        "pinyin": "tā de zhuān yè hé zhè fèn gōng zuò hěn hé shì。",
+        "en": "His major fits this job very well."
+      }
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bì yè",
+      "meaning": "graduate",
+      "hint": "Separable verb: 大学毕业.",
+      "pos": "v.",
+      "example": {
+        "zh": "林安明年夏天就要大学毕业了。",
+        "pinyin": "lín ān míng nián xià tiān jiù yào dà xué bì yè le。",
+        "en": "Lin An is going to graduate from university next summer."
+      }
+    },
+    {
+      "hanzi": "硕士",
+      "pinyin": "shuò shì",
+      "meaning": "master’s degree; master’s student",
+      "hint": "Used for postgraduate study after a bachelor’s degree.",
+      "pos": "n.",
+      "example": {
+        "zh": "她正在读硕士，专业是教育。",
+        "pinyin": "tā zhèng zài dú shuò shì， zhuān yè shì jiào yù。",
+        "en": "She is studying for a master’s degree in education."
+      }
+    },
+    {
+      "hanzi": "博士",
+      "pinyin": "bó shì",
+      "meaning": "doctoral degree; PhD",
+      "hint": "Highest academic degree; also used as a title.",
+      "pos": "n.",
+      "example": {
+        "zh": "那位博士对语言研究非常熟悉。",
+        "pinyin": "nà wèi bó shì duì yǔ yán yán jiū fēi cháng shú xī。",
+        "en": "That PhD is very familiar with language research."
+      }
+    },
+    {
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "meaning": "quite; rather; very",
+      "hint": "Common in spoken Chinese, often paired with 的 at the end.",
+      "pos": "adv.",
+      "example": {
+        "zh": "今天的谈话气氛挺轻松的。",
+        "pinyin": "jīn tiān de tán huà qì fēn tǐng qīng sōng de。",
+        "en": "Today’s conversation had a pretty relaxed atmosphere."
+      }
+    },
+    {
+      "hanzi": "本来",
+      "pinyin": "běn lái",
+      "meaning": "originally; in the first place",
+      "hint": "Describes an earlier plan or how things ought to be.",
+      "pos": "adv./adj.",
+      "example": {
+        "zh": "我本来很紧张，后来慢慢冷静下来了。",
+        "pinyin": "wǒ běn lái hěn jǐn zhāng， hòu lái màn màn lěng jìng xià lái le。",
+        "en": "I was originally very nervous, and later gradually calmed down."
+      }
+    },
+    {
+      "hanzi": "另外",
+      "pinyin": "lìng wài",
+      "meaning": "in addition; another; other",
+      "hint": "Works as a pronoun (“another”) or conjunction (“in addition”).",
+      "pos": "pron./conj.",
+      "example": {
+        "zh": "除了材料以外，另外还要带一张照片。",
+        "pinyin": "chú le cái liào yǐ wài， lìng wài hái yào dài yì zhāng zhào piàn。",
+        "en": "Besides the documents, you also need to bring a photo."
+      }
+    },
+    {
+      "hanzi": "首先",
+      "pinyin": "shǒu xiān",
+      "meaning": "first; first of all",
+      "hint": "Frequently paired with 其次 to list points clearly.",
+      "pos": "conj./adv.",
+      "example": {
+        "zh": "首先，你要准时到达。",
+        "pinyin": "shǒu xiān， nǐ yào zhǔn shí dào dá。",
+        "en": "First of all, you need to arrive on time."
+      }
+    },
+    {
+      "hanzi": "其次",
+      "pinyin": "qí cì",
+      "meaning": "secondly; next",
+      "hint": "Follows 首先 to introduce the second main point.",
+      "pos": "conj.",
+      "example": {
+        "zh": "其次，回答问题时要冷静、清楚。",
+        "pinyin": "qí cì， huí dá wèn tí shí yào lěng jìng、 qīng chu。",
+        "en": "Secondly, stay calm and clear when answering questions."
+      }
+    },
+    {
+      "hanzi": "不管",
+      "pinyin": "bù guǎn",
+      "meaning": "no matter (what/who/how)",
+      "hint": "Pairs with 都 or 也 in the second clause and takes a question word or choice.",
+      "pos": "conj.",
+      "example": {
+        "zh": "不管结果怎么样，我都会认真准备。",
+        "pinyin": "bù guǎn jié guǒ zěn me yàng， wǒ dōu huì rèn zhēn zhǔn bèi。",
+        "en": "No matter what the result is, I will prepare conscientiously."
+      }
+    },
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐn zhāng",
+      "meaning": "nervous; tense",
+      "hint": "Used for both feeling nervous and a tight schedule.",
+      "pos": "adj.",
+      "example": {
+        "zh": "第一次去应聘，有点儿紧张很正常。",
+        "pinyin": "dì yī cì qù yìng pìn， yǒu diǎn er jǐn zhāng hěn zhèng cháng。",
+        "en": "Feeling a bit nervous at your first job interview is completely normal."
+      }
+    },
+    {
+      "hanzi": "自信",
+      "pinyin": "zì xìn",
+      "meaning": "confident; self-confidence",
+      "hint": "Describes speaking and acting with quiet assurance.",
+      "pos": "adj./n.",
+      "example": {
+        "zh": "准备充分以后，他看起来自信多了。",
+        "pinyin": "zhǔn bèi chōng fèn yǐ hòu， tā kàn qǐ lái zì xìn duō le。",
+        "en": "After preparing thoroughly, he looked much more confident."
+      }
+    },
+    {
+      "hanzi": "冷静",
+      "pinyin": "lěng jìng",
+      "meaning": "calm; cool-headed",
+      "hint": "Opposite of panicking or acting impulsively.",
+      "pos": "adj.",
+      "example": {
+        "zh": "遇到新问题时，先冷静想一想。",
+        "pinyin": "yù dào xīn wèn tí shí， xiān lěng jìng xiǎng yi xiǎng。",
+        "en": "When facing a new problem, think calmly first."
+      }
+    },
+    {
+      "hanzi": "仔细",
+      "pinyin": "zǐ xì",
+      "meaning": "careful; attentive to detail",
+      "hint": "Often paired with 检查 (check) or 看 (read).",
+      "pos": "adj.",
+      "example": {
+        "zh": "交表格以前，再仔细检查一遍。",
+        "pinyin": "jiāo biǎo gé yǐ qián， zài zǐ xì jiǎn chá yí biàn。",
+        "en": "Check the form carefully one more time before handing it in."
+      }
+    },
+    {
+      "hanzi": "正式",
+      "pinyin": "zhèng shì",
+      "meaning": "formal; official",
+      "hint": "Describes attire, meetings, or official announcements.",
+      "pos": "adj.",
+      "example": {
+        "zh": "去应聘的时候，衣服应该正式一点儿。",
+        "pinyin": "qù yìng pìn de shí hou， yī fu yīng gāi zhèng shì yì diǎn er。",
+        "en": "When going for an interview, your clothes should be a bit formal."
+      }
+    },
+    {
+      "hanzi": "礼貌",
+      "pinyin": "lǐ mào",
+      "meaning": "polite; courtesy",
+      "hint": "Use 有礼貌 for “polite.”",
+      "pos": "n./adj.",
+      "example": {
+        "zh": "进门先微笑打招呼，这样很有礼貌。",
+        "pinyin": "jìn mén xiān wēi xiào dǎ zhāo hu， zhè yàng hěn yǒu lǐ mào。",
+        "en": "Smiling and saying hello as you walk in is very polite."
+      }
+    },
+    {
+      "hanzi": "打扮",
+      "pinyin": "dǎ ban",
+      "meaning": "dress up; groom oneself",
+      "hint": "Describes getting dressed neatly for an occasion.",
+      "pos": "v.",
+      "example": {
+        "zh": "为了今天的见面，她认真打扮了一下。",
+        "pinyin": "wèi le jīn tiān de jiàn miàn， tā rèn zhēn dǎ ban le yí xià。",
+        "en": "For today’s meeting, she took care to dress neatly."
+      }
+    },
+    {
+      "hanzi": "戴",
+      "pinyin": "dài",
+      "meaning": "wear (accessories: glasses, hat, watch)",
+      "hint": "Use 穿 for clothes and shoes; use 戴 for accessories.",
+      "pos": "v.",
+      "example": {
+        "zh": "那位戴眼镜的先生就是我们的经理。",
+        "pinyin": "nà wèi dài yǎn jìng de xiān sheng jiù shì wǒ men de jīng lǐ。",
+        "en": "That gentleman wearing glasses is our manager."
+      }
+    },
+    {
+      "hanzi": "眼镜",
+      "pinyin": "yǎn jìng",
+      "meaning": "eyeglasses; glasses",
+      "hint": "Measured with 副 (a pair of).",
+      "pos": "n.",
+      "example": {
+        "zh": "看书的时候，我需要戴眼镜。",
+        "pinyin": "kàn shū de shí hou， wǒ xū yào dài yǎn jìng。",
+        "en": "When reading, I need to wear glasses."
+      }
+    },
+    {
+      "hanzi": "准时",
+      "pinyin": "zhǔn shí",
+      "meaning": "on time; punctual",
+      "hint": "Can be an adverb before a verb (准时到) or an adjective.",
+      "pos": "adj./adv.",
+      "example": {
+        "zh": "会议九点准时开始。",
+        "pinyin": "huì yì jiǔ diǎn zhǔn shí kāi shǐ。",
+        "en": "The meeting starts on time at nine o’clock."
+      }
+    },
+    {
+      "hanzi": "通知",
+      "pinyin": "tōng zhī",
+      "meaning": "notify; notice",
+      "hint": "Works as both verb (“let someone know”) and noun (“a notice”).",
+      "pos": "v./n.",
+      "example": {
+        "zh": "公司刚发来通知，请我星期三再去谈谈。",
+        "pinyin": "gōng sī gāng fā lái tōng zhī， qǐng wǒ xīng qī sān zài qù tán tan。",
+        "en": "The company just sent a notice inviting me back to talk on Wednesday."
+      }
+    },
+    {
+      "hanzi": "合格",
+      "pinyin": "hé gé",
+      "meaning": "qualified; up to standard",
+      "hint": "Means meeting the required standard.",
+      "pos": "adj.",
+      "example": {
+        "zh": "他的材料和能力都很合格。",
+        "pinyin": "tā de cái liào hé néng lì dōu hěn hé gé。",
+        "en": "Both his documents and his abilities meet the standard."
+      }
+    },
+    {
+      "hanzi": "优秀",
+      "pinyin": "yōu xiù",
+      "meaning": "outstanding; excellent",
+      "hint": "Describes high-achieving people, work, or performance.",
+      "pos": "adj.",
+      "example": {
+        "zh": "今年来应聘的年轻人非常优秀。",
+        "pinyin": "jīn nián lái yìng pìn de nián qīng rén fēi cháng yōu xiù。",
+        "en": "The young applicants this year are very outstanding."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l3-g1",
+      "title": "Quite / really: 挺",
+      "formula": "Subject + 挺 + Adjective / Psychological Verb (+ 的)",
+      "summary": "挺 is a lively spoken adverb meaning “quite” or “really,” softer than 非常 and very natural in everyday feedback. It is frequently paired with 的 at the end of the clause.",
+      "examples": [
+        {
+          "zh": "经理对你的印象挺好的。",
+          "pinyin": "jīng lǐ duì nǐ de yìn xiàng tǐng hǎo de。",
+          "en": "The manager has quite a good impression of you."
+        },
+        {
+          "zh": "这份工作的条件挺不错的。",
+          "pinyin": "zhè fèn gōng zuò de tiáo jiàn tǐng bú cuò de。",
+          "en": "The conditions of this job are pretty good."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l3-g2",
+      "title": "Originally / in the first place: 本来",
+      "formula": "Subject + 本来 + earlier state / plan，(但是 / 后来) + change",
+      "summary": "本来 refers to how things originally were or what was originally planned before something changed. It can also mean “by nature / in the first place.”",
+      "examples": [
+        {
+          "zh": "我本来有点儿紧张，谈了一会儿就冷静多了。",
+          "pinyin": "wǒ běn lái yǒu diǎn er jǐn zhāng， tán le yí huìr jiù lěng jìng duō le。",
+          "en": "I was originally a little nervous, and after talking for a bit I felt much calmer."
+        },
+        {
+          "zh": "会议本来在九点开始，后来改到十点了。",
+          "pinyin": "huì yì běn lái zài jiǔ diǎn kāi shǐ， hòu lái gǎi dào shí diǎn le。",
+          "en": "The meeting was originally at nine, and was later moved to ten."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l3-g3",
+      "title": "In addition / another: 另外",
+      "formula": "另外 + (number + measure +) Noun  /  Clause 1。另外，Clause 2",
+      "summary": "As a pronoun, 另外 means “the other / another.” As a conjunction or adverb between sentences, 另外 introduces an extra point or requirement (“in addition / besides”).",
+      "examples": [
+        {
+          "zh": "请把表格带去。另外，别忘了带材料。",
+          "pinyin": "qǐng bǎ biǎo gé dài qù。 lìng wài， bié wàng le dài cái liào。",
+          "en": "Please bring the form. In addition, do not forget to bring your documents."
+        },
+        {
+          "zh": "另外两位应聘者也很优秀。",
+          "pinyin": "lìng wài liǎng wèi yìng pìn zhě yě hěn yōu xiù。",
+          "en": "The other two applicants are also very outstanding."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l3-g4",
+      "title": "First… second…: 首先…其次…",
+      "formula": "首先，Point 1；其次，Point 2",
+      "summary": "首先…其次… organizes an explanation or set of tips into a clear, logical sequence. It is especially useful in interviews, presentations, and structured advice.",
+      "examples": [
+        {
+          "zh": "去应聘，首先穿得要正式，其次要准时。",
+          "pinyin": "qù yìng pìn， shǒu xiān chuān de yào zhèng shì， qí cì yào zhǔn shí。",
+          "en": "For an interview, first dress formally, and second arrive on time."
+        },
+        {
+          "zh": "首先把表格仔细填好，其次把材料整理清楚。",
+          "pinyin": "shǒu xiān bǎ biǎo gé zǐ xì tián hǎo， qí cì bǎ cái liào zhěng lǐ qīng chu。",
+          "en": "First fill out the form carefully, and second organize the materials clearly."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l3-g5",
+      "title": "No matter what: 不管",
+      "formula": "不管 + question word / A 还是 B，Subject + 都 / 也 + result",
+      "summary": "不管 means “no matter (what / who / how / whether A or B)” and states that the outcome does not change under any of those possibilities. Always pair it with 都 or 也 in the second clause.",
+      "examples": [
+        {
+          "zh": "不管问题难不难，都要冷静回答。",
+          "pinyin": "bù guǎn wèn tí nán bù nán， dōu yào lěng jìng huí dá。",
+          "en": "No matter whether the question is hard or not, answer calmly."
+        },
+        {
+          "zh": "不管你去哪家公司应聘，我都支持你。",
+          "pinyin": "bù guǎn nǐ qù nǎ jiā gōng sī yìng pìn， wǒ dōu zhī chí nǐ。",
+          "en": "No matter which company you apply to, I support you."
+        }
+      ],
+      "watchOut": "The clause after 不管 must contain a choice (A 还是 B, V 不 V) or an open question word (什么, 哪, 怎么)—never a single fixed fact."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "Wear clothes (穿) vs. wear accessories (戴)",
+    "tipBody": "穿衬衫。戴眼镜。",
+    "tipAudioText": "穿衬衫。戴眼镜。",
+    "tipAudioPinyin": "Chuān chènshān. Dài yǎnjìng.",
+    "tipAudioEnglish": "Wear a shirt. Wear glasses.",
+    "items": [
+      {
+        "id": "hsk4-l3-sound1",
+        "label": "wear glasses",
+        "badge": "1",
+        "chinese": "戴眼镜",
+        "pinyin": "dài yǎn jìng",
+        "meaning": "wear glasses",
+        "hint": "Keep 戴 crisp in fourth tone; 眼镜 ends on fourth tone 镜."
+      },
+      {
+        "id": "hsk4-l3-sound2",
+        "label": "on time",
+        "badge": "2",
+        "chinese": "准时",
+        "pinyin": "zhǔn shí",
+        "meaning": "punctual",
+        "hint": "Dip on 准 (3rd) then lift cleanly into 时 (2nd)."
+      },
+      {
+        "id": "hsk4-l3-sound3",
+        "label": "dress up",
+        "badge": "3",
+        "chinese": "打扮",
+        "pinyin": "dǎ ban",
+        "meaning": "dress up neatly",
+        "hint": "Keep 扮 light and neutral in everyday speech."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "不管 + open choice，Subject + 都 + steady action",
+    "slots": [
+      {
+        "id": "choice",
+        "label": "What open condition?",
+        "options": [
+          { "zh": "问题难不难", "pinyin": "wèn tí nán bù nán", "en": "whether the question is hard or not" },
+          { "zh": "去哪家公司", "pinyin": "qù nǎ jiā gōng sī", "en": "which company you visit" }
+        ]
+      },
+      {
+        "id": "action",
+        "label": "What stays constant?",
+        "options": [
+          { "zh": "要冷静自信", "pinyin": "yào lěng jìng zì xìn", "en": "stay calm and confident" },
+          { "zh": "要准时有礼貌", "pinyin": "yào zhǔn shí yǒu lǐ mào", "en": "be punctual and polite" }
+        ]
+      }
+    ],
+    "zhTemplate": "不管{choice}，我们都{action}。",
+    "pinyinTemplate": "bù guǎn {choice}， wǒ men dōu {action}。",
+    "enTemplate": "No matter {choice}, we always {action}.",
+    "noteTitle": "Open choice + 都",
+    "noteBody": "Pair 不管 with an open choice and close the frame with 都 before the verb."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Getting ready for an interview",
+      "setting": "Lin An shares practical advice before your job meeting.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "明天就要去那家公司应聘了，你材料都准备好了吗？",
+          "pinyin": "míng tiān jiù yào qù nà jiā gōng sī yìng pìn le， nǐ cái liào dōu zhǔn bèi hǎo le ma？",
+          "english": "You are applying at that company tomorrow—are all your materials ready?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "表格已经仔细检查过了，但我本来有点儿紧张。",
+          "pinyin": "biǎo gé yǐ jīng zǐ xì jiǎn chá guo le， dàn wǒ běn lái yǒu diǎn er jǐn zhāng。",
+          "english": "I already checked the form carefully, though I was originally a bit nervous.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "别着急。首先穿得正式一点儿，其次记得准时到。另外，说话时要自信、有礼貌。",
+          "pinyin": "bié zháo jí。 shǒu xiān chuān de zhèng shì yì diǎn er， qí cì jì de zhǔn shí dào。 lìng wài， shuō huà shí yào zì xìn、 yǒu lǐ mào。",
+          "english": "Do not worry. First, dress a bit formally; second, remember to arrive on time. In addition, speak with confidence and courtesy."
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢你。不管他们问什么，我都会冷静回答。",
+          "pinyin": "xiè xie nǐ。 bù guǎn tā men wèn shén me， wǒ dōu huì lěng jìng huí dá。",
+          "english": "Thank you. No matter what they ask, I will answer calmly.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Good news after the meeting",
+      "setting": "You tell Gao Ming how the interview went.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "今天去应聘怎么样？经理好说话吗？",
+          "pinyin": "jīn tiān qù yìng pìn zěn me yàng？ jīng lǐ hǎo shuō huà ma？",
+          "english": "How did the interview go today? Was the manager easy to talk to?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "挺好的！那位戴眼镜的经理非常友好，让我很快就不紧张了。",
+          "pinyin": "tǐng hǎo de！ nà wèi dài yǎn jìng de jīng lǐ fēi cháng yǒu hǎo， ràng wǒ hěn kuài jiù bù jǐn zhāng le。",
+          "english": "Pretty good! That manager wearing glasses was very friendly, which quickly put me at ease.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "太棒了！你专业能力这么强，肯定给他们留下了好印象。",
+          "pinyin": "tài bàng le！ nǐ zhuān yè néng lì zhè me qiáng， kěn dìng gěi tā men liú xià le hǎo yìn xiàng。",
+          "english": "Awesome! With your strong professional skills, you surely left a great impression on them."
+        },
+        {
+          "speaker": "You",
+          "chinese": "希望这周就能收到公司的正式通知。",
+          "pinyin": "xī wàng zhè zhōu jiù néng shōu dào gōng sī de zhèng shì tōng zhī。",
+          "english": "I hope I can receive the company’s official notice this week.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "明天就要去那家公司应聘了，你材料都准备好了吗？",
+      "pinyin": "míng tiān jiù yào qù nà jiā gōng sī yìng pìn le， nǐ cái liào dōu zhǔn bèi hǎo le ma？",
+      "english": "You are applying at that company tomorrow—are all your materials ready?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "表格已经仔细检查过了，但我本来有点儿紧张。",
+      "pinyin": "biǎo gé yǐ jīng zǐ xì jiǎn chá guo le， dàn wǒ běn lái yǒu diǎn er jǐn zhāng。",
+      "english": "I already checked the form carefully, though I was originally a bit nervous.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "别着急。首先穿得正式一点儿，其次记得准时到。另外，说话时要自信、有礼貌。",
+      "pinyin": "bié zháo jí。 shǒu xiān chuān de zhèng shì yì diǎn er， qí cì jì de zhǔn shí dào。 lìng wài， shuō huà shí yào zì xìn、 yǒu lǐ mào。",
+      "english": "Do not worry. First, dress a bit formally; second, remember to arrive on time. In addition, speak with confidence and courtesy."
+    },
+    {
+      "speaker": "You",
+      "chinese": "谢谢你。不管他们问什么，我都会冷静回答。",
+      "pinyin": "xiè xie nǐ。 bù guǎn tā men wèn shén me， wǒ dōu huì lěng jìng huí dá。",
+      "english": "Thank you. No matter what they ask, I will answer calmly.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk4-l3-b1",
+      "prompt": "Say: The manager’s impression of you is quite good.",
+      "english": "The manager’s impression of you is quite good.",
+      "tokens": [
+        { "zh": "经理", "pinyin": "jīng lǐ" },
+        { "zh": "对你的印象", "pinyin": "duì nǐ de yìn xiàng" },
+        { "zh": "挺好的。", "pinyin": "tǐng hǎo de。" }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "对…的印象 means “impression of…”, and 挺好的 expresses “quite good.”"
+    },
+    {
+      "id": "hsk4-l3-b2",
+      "prompt": "Say: First arrive on time, and second answer calmly.",
+      "english": "First arrive on time, and second answer calmly.",
+      "tokens": [
+        { "zh": "首先", "pinyin": "shǒu xiān" },
+        { "zh": "要准时到，", "pinyin": "yào zhǔn shí dào，" },
+        { "zh": "其次", "pinyin": "qí cì" },
+        { "zh": "要冷静回答。", "pinyin": "yào lěng jìng huí dá。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "首先…其次… presents two steps in clear priority order."
+    },
+    {
+      "id": "hsk4-l3-b3",
+      "prompt": "Say: No matter what they ask, I will stay confident.",
+      "english": "No matter what they ask, I will stay confident.",
+      "tokens": [
+        { "zh": "不管", "pinyin": "bù guǎn" },
+        { "zh": "他们问什么，", "pinyin": "tā men wèn shén me，" },
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "都", "pinyin": "dōu" },
+        { "zh": "会很自信。", "pinyin": "huì hěn zì xìn。" }
+      ],
+      "answerOrder": [0, 1, 2, 3, 4],
+      "explanation": "不管 takes the open question phrase 他们问什么 and pairs with 都."
+    },
+    {
+      "id": "hsk4-l3-b4",
+      "prompt": "Say: I was originally nervous, and later calmed down.",
+      "english": "I was originally nervous, and later calmed down.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "本来", "pinyin": "běn lái" },
+        { "zh": "很紧张，", "pinyin": "hěn jǐn zhāng，" },
+        { "zh": "后来", "pinyin": "hòu lái" },
+        { "zh": "冷静多了。", "pinyin": "lěng jìng duō le。" }
+      ],
+      "answerOrder": [0, 1, 2, 3, 4],
+      "explanation": "本来 states the initial feeling before 后来 introduces the change."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk4-l3-e1",
+      "kind": "fill-blank",
+      "badge": "Grammar gap",
+      "prompt": "Choose the right word to pair with 其次.",
+      "sentenceBefore": "",
+      "sentenceAfter": "要准备好材料，其次要注意礼貌。",
+      "englishHint": "First prepare your materials, and second pay attention to courtesy.",
+      "options": [
+        { "text": "首先", "explanation": "首先…其次… is the standard first/second sequence." },
+        { "text": "本来", "explanation": "本来 means originally and does not pair with 其次." },
+        { "text": "另外", "explanation": "另外 adds an extra point after something already stated." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l3-e2",
+      "kind": "fill-blank",
+      "badge": "Verb choice",
+      "prompt": "Pick the correct verb for wearing glasses.",
+      "sentenceBefore": "那位",
+      "sentenceAfter": "眼镜的先生就是经理。",
+      "englishHint": "That gentleman wearing glasses is the manager.",
+      "options": [
+        { "text": "穿", "explanation": "穿 is for clothing and shoes, not glasses." },
+        { "text": "戴", "explanation": "戴 is used for accessories such as glasses, hats, and watches." },
+        { "text": "抱", "explanation": "抱 means to hold or hug." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l3-e3",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen to the clip. What else should the listener bring?",
+      "audioText": "明天应聘请带表格，另外还要带一份材料。",
+      "options": [
+        { "text": "A pair of glasses", "explanation": "Glasses are not mentioned in the clip." },
+        { "text": "A cup of tea", "explanation": "Tea is not mentioned." },
+        { "text": "A set of documents", "explanation": "另外还要带一份材料 means you also need to bring a set of materials." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l3-e4",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen carefully. When does the meeting start?",
+      "audioText": "会议本来九点开始，后来通知换到十点了。",
+      "options": [
+        { "text": "Ten o’clock", "explanation": "Originally nine, later changed to ten by notice." },
+        { "text": "Nine o’clock", "explanation": "Nine was the original time before the notice changed it." },
+        { "text": "Eight o’clock", "explanation": "Eight is not mentioned." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l3-e5",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A friend asks how you feel about the new job requirements.",
+      "speakerLine": "你觉得这家公司的条件怎么样？",
+      "englishHint": "Say the conditions are pretty good and fit your major.",
+      "options": [
+        { "text": "我从来不戴眼镜。", "explanation": "Wearing glasses does not answer about job requirements." },
+        { "text": "挺好的，而且和我的专业很合适。", "explanation": "Naturally uses 挺好的 and 专业." },
+        { "text": "请先道歉。", "explanation": "Asking for an apology does not fit the question." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l3-e6",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A classmate worries about being nervous during a job interview.",
+      "speakerLine": "明天应聘我有点儿紧张，怎么办？",
+      "englishHint": "Reassure them to prepare carefully and stay calm no matter what is asked.",
+      "options": [
+        { "text": "那你别去了。", "explanation": "Telling them not to go is unhelpful." },
+        { "text": "他们昨天毕业了。", "explanation": "Unrelated to interview nerves." },
+        { "text": "别紧张，先仔细准备，不管问什么都冷静回答。", "explanation": "Practical, encouraging reply using 不管 and 冷静." }
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk4-l3-q1",
+      "prompt": "Which sentence uses 不管 correctly?",
+      "options": [
+        { "text": "不管公司大不大，我都想仔细了解一下。", "explanation": "不管 pairs with an open choice (大不大) and 都." },
+        { "text": "不管今天下雨，我都很开心。", "explanation": "Use 即使 or 虽然 for a single fixed event; 不管 needs an open choice." },
+        { "text": "不管他很优秀，经理很喜欢他。", "explanation": "There is no open choice or 都/也 pairing here." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l3-q2",
+      "prompt": "What is the difference between 招聘 and 应聘?",
+      "options": [
+        { "text": "Both mean graduating from school.", "explanation": "Graduating is 毕业." },
+        { "text": "Companies 招聘 (recruit), while applicants 应聘 (apply).", "explanation": "招聘 is hiring from the employer’s side; 应聘 is applying for the role." },
+        { "text": "Applicants 招聘, while companies 应聘.", "explanation": "The roles are reversed here." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l3-q3",
+      "prompt": "Choose the natural spoken sentence using 挺.",
+      "options": [
+        { "text": "他挺毕业了。", "explanation": "挺 modifies adjectives or psychological verbs, not completed actions like 毕业." },
+        { "text": "他挺眼镜。", "explanation": "挺 cannot directly modify a noun like 眼镜." },
+        { "text": "这份材料写得挺仔细的。", "explanation": "挺 + adjective + 的 is completely natural." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l3-q4",
+      "prompt": "What does 本来 imply in 我本来打算今天去，后来换到明天了？",
+      "options": [
+        { "text": "Going today was the original plan before it changed.", "explanation": "本来 marks the original intention that later shifted." },
+        { "text": "The speaker has already finished going today.", "explanation": "The plan was moved to tomorrow." },
+        { "text": "The speaker never wanted to go.", "explanation": "本来 indicates they originally intended to go." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l3-q5",
+      "prompt": "In 首先要准时，其次要有礼貌，另外还要带表格, what does 另外 do?",
+      "options": [
+        { "text": "Cancels the first two points", "explanation": "另外 adds information rather than canceling it." },
+        { "text": "Adds one more requirement to remember", "explanation": "另外 means “in addition / besides.”" },
+        { "text": "Asks a question about time", "explanation": "It is a statement adding a reminder." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l3-q6",
+      "prompt": "Which word describes an applicant who meets every required standard?",
+      "options": [
+        { "text": "紧张", "explanation": "紧张 means nervous." },
+        { "text": "害羞", "explanation": "害羞 means shy." },
+        { "text": "合格", "explanation": "合格 means qualified / up to standard." }
+      ],
+      "answer": 2
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "印",
+      "pinyin": "yìn",
+      "meaning": "print; seal; impression",
+      "focus": "Left bent bracket with horizontal tick, right sealing radical 卩.",
+      "strokeNote": "Top left flick, vertical turning right, short middle bar, then the right 卩 component.",
+      "paths": [
+        "M94 34 L42 54",
+        "M42 54 L42 156 L96 132",
+        "M44 98 L94 98",
+        "M116 48 L162 48 L158 134 L142 122",
+        "M116 50 L116 174"
+      ]
+    },
+    {
+      "hanzi": "另",
+      "pinyin": "lìng",
+      "meaning": "other; separate; another",
+      "focus": "Compact 口 perched neatly over 力.",
+      "strokeNote": "Keep 口 small in the upper half so 力 has strong balance below.",
+      "paths": [
+        "M58 34 L58 84",
+        "M58 36 L142 36 L136 82",
+        "M60 82 L138 82",
+        "M42 114 L154 114 L138 172 L116 158",
+        "M98 92 L50 172"
+      ]
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "meaning": "root; original; volume",
+      "focus": "木 with a clear horizontal mark near the base.",
+      "strokeNote": "Write 木 first (horizontal, vertical, left sweep, right sweep), then add the short lower bar.",
+      "paths": [
+        "M36 66 L164 66",
+        "M100 26 L100 176",
+        "M98 68 L36 144",
+        "M102 68 L164 144",
+        "M62 136 L138 136"
+      ]
+    },
+    {
+      "hanzi": "专",
+      "pinyin": "zhuān",
+      "meaning": "specialized; focused",
+      "focus": "Two horizontal bars, a turning stroke through both, and a closing dot.",
+      "strokeNote": "Upper bar, wider lower bar, angled turn sweeping down, and a firm closing dot.",
+      "paths": [
+        "M50 56 L150 56",
+        "M30 96 L170 96",
+        "M98 28 L82 134 L142 134",
+        "M112 146 L144 174"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "首先穿得正式一点儿，其次一定要准时。",
+      "pinyin": "shǒu xiān chuān de zhèng shì yì diǎn er， qí cì yí dìng yào zhǔn shí。",
+      "english": "First dress a bit formally, and second be sure to arrive on time.",
+      "context": "Give structured interview advice."
+    },
+    {
+      "chinese": "不管问题难不难，先冷静想一想。",
+      "pinyin": "bù guǎn wèn tí nán bù nán， xiān lěng jìng xiǎng yi xiǎng。",
+      "english": "No matter whether the question is hard or not, think calmly first.",
+      "context": "Encourage someone before an important meeting."
+    }
+  ],
+  "steps": [
+    { "id": "hsk4-l3-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 穿 and 戴 and sharpen your workplace vocabulary tones." },
+    { "id": "hsk4-l3-words", "kind": "words", "title": "Words for first impressions", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l3-grammar", "kind": "grammar", "title": "Organize your points", "eyebrow": "3 · Guided practice", "intro": "Master 挺, 本来, 另外, 首先…其次…, and 不管." },
+    { "id": "hsk4-l3-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Practise the 不管…都… frame with interview situations." },
+    { "id": "hsk4-l3-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l3-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l3-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l3-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l3-challenge", "kind": "challenge", "title": "Lesson 3 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

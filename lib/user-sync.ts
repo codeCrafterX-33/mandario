@@ -11,15 +11,19 @@ export type ClerkUserProfile = {
 };
 
 export async function upsertClerkUserProfile(profile: ClerkUserProfile) {
-  await prismadb.user.upsert({
-    where: { id: profile.id },
-    update: {
-      email: profile.email,
-      firstName: profile.firstName,
-      lastName: profile.lastName,
-      imageUrl: profile.imageUrl,
-      deletedAt: null,
-    },
-    create: profile,
-  });
+  // A concurrent deletion must remain a tombstone, even when a stale session
+  // or delayed Clerk event still carries a valid profile.
+  const [, updated] = await prismadb.$transaction([
+    prismadb.user.createMany({ data: [profile], skipDuplicates: true }),
+    prismadb.user.updateMany({
+      where: { id: profile.id, deletedAt: null },
+      data: {
+        email: profile.email,
+        firstName: profile.firstName,
+        lastName: profile.lastName,
+        imageUrl: profile.imageUrl,
+      },
+    }),
+  ]);
+  return updated.count > 0;
 }

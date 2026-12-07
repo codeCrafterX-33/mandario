@@ -1,14 +1,20 @@
+import { parsePage } from "@/lib/pagination";
+import { PaginationLinks } from "@/components/ui/PaginationLinks";
 import { requireAdmin } from "@/lib/admin-auth";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
 
-export default async function AdminAuditLogsPage() {
+export default async function AdminAuditLogsPage({ searchParams }: { searchParams: Promise<{ page?: string }> }) {
+  const page = parsePage((await searchParams).page);
   await requireAdmin();
-  const logs = await prismadb.auditLog.findMany({
-    orderBy: { createdAt: "desc" },
-    take: 50,
+  const rows = await prismadb.auditLog.findMany({
+    take: 51,
+    skip: (page - 1) * 50,
+    orderBy: [{ createdAt: "desc" }, { id: "desc" }],
   });
+  const hasNext = rows.length > 50;
+  const logs = rows.slice(0, 50);
 
   return (
     <main className="mx-auto max-w-7xl px-5 py-12 sm:px-8">
@@ -29,6 +35,7 @@ export default async function AdminAuditLogsPage() {
           </div>
         ))}
       </div>
+      <PaginationLinks page={page} hasNext={hasNext} href="/admin/audit-logs" />
     </main>
   );
 }

@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- Authenticated source scans have variable intrinsic dimensions; native images preserve natural sizing and browser credentials. */
 export function QuestionMaterialImage({ src, alt }: { src: string; alt: string }) {
   const singlePicture = /-choice-\d+-[a-f]\.webp$/.test(src);
   const fullPage = src.includes("-page-");

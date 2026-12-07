@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- The decorative video fallback shares CSS sizing with the video and has no declared intrinsic dimensions. */
 "use client";
 
 import Link from "next/link";
@@ -42,8 +43,6 @@ export function SiteFooter() {
   const footerRef = useRef<HTMLElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
   const [allowVideo, setAllowVideo] = useState(false);
   const [shouldLoadVideo, setShouldLoadVideo] = useState(false);
   const [isInView, setIsInView] = useState(false);
@@ -107,13 +106,6 @@ export function SiteFooter() {
       video.pause();
     };
   }, [allowVideo, shouldLoadVideo, isInView, videoFailed]);
-
-  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    if (!email.trim()) return;
-    setSubscribed(true);
-    setEmail("");
-  };
 
   const renderVideo = allowVideo && shouldLoadVideo && !videoFailed;
 
@@ -203,6 +195,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/learn/hsk/listening" prefetch={false}>
+                  HSK Listening Lab
+                </Link>
+              </li>
+              <li>
                 <Link href="/learn/your-first-hello" prefetch={false}>
                   Lesson 1: Hello
                 </Link>
@@ -282,48 +279,7 @@ export function SiteFooter() {
             </ul>
           </nav>
 
-          <div className="mf-newsletter">
-            <h2 className="mf-col-title">The Letter</h2>
-            <p>
-              Sign up for early notice on new Elementary units, HSK mock papers, &amp; members-only study guides.
-            </p>
-            <form className="mf-subscribe" onSubmit={handleSubmit}>
-              <label htmlFor="mf-nl-email" className="mf-sr-only">
-                Email address
-              </label>
-              <input
-                id="mf-nl-email"
-                type="email"
-                name="email"
-                placeholder="Leave your email"
-                autoComplete="email"
-                required
-                value={email}
-                onChange={(e) => {
-                  setEmail(e.target.value);
-                  if (subscribed) setSubscribed(false);
-                }}
-              />
-              <button type="submit" aria-label="Subscribe">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M4 12h15M13 6l6 6-6 6" />
-                </svg>
-              </button>
-            </form>
-            {subscribed && (
-              <p className="mf-status" role="status">
-                ✦ Thanks! You&rsquo;re on the Mandario study dispatch list.
-              </p>
-            )}
-          </div>
+
         </div>
 
         <div className="mf-bottom">

@@ -7,17 +7,14 @@ import { ChineseLesson, LessonWord } from "@/lib/chinese-course";
 
 import {
   RubySegment,
-  SAVED_WORDS_KEY,
   SavedWordEntry,
   annotateChineseWithPinyin,
-  readSavedWords,
   segmentDialogueTokens,
-  toggleSavedWord,
 } from "@/lib/chinese-tones";
 
 import { Voice, TonePinyin, ToneLegend, RubyText, useShowPinyin } from "./shared";
 
-export function Conversation({ lesson }: { lesson: ChineseLesson }) {
+export function Conversation({ lesson, savedWords, onToggleSavedWord: handleToggleSave }: { lesson: ChineseLesson; savedWords: SavedWordEntry[]; onToggleSavedWord: (word: LessonWord) => void }) {
   const texts =
     lesson.texts && lesson.texts.length > 0
       ? lesson.texts
@@ -32,68 +29,11 @@ export function Conversation({ lesson }: { lesson: ChineseLesson }) {
   const [revealedTurns, setRevealedTurns] = useState<number[]>([]);
   const [line, setLine] = useState(0);
   const [inspectedWord, setInspectedWord] = useState<LessonWord | null>(null);
-  const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
 
   useEffect(() => {
     setPinyin(globalShowPinyin);
   }, [globalShowPinyin]);
 
-  useEffect(() => {
-    let cancelled = false;
-    let local: SavedWordEntry[] = [];
-    try {
-      local = readSavedWords(localStorage.getItem(SAVED_WORDS_KEY));
-      setSavedWords(local);
-    } catch {
-      setSavedWords([]);
-    }
-
-    void fetch("/api/learn/progress")
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: { authenticated?: boolean; savedWords?: SavedWordEntry[] } | null) => {
-        if (cancelled || !data?.authenticated || !Array.isArray(data.savedWords)) return;
-        const byHanzi = new Map<string, SavedWordEntry>();
-        for (const w of data.savedWords) byHanzi.set(w.hanzi, w);
-        for (const w of local) if (!byHanzi.has(w.hanzi)) byHanzi.set(w.hanzi, w);
-        const merged = Array.from(byHanzi.values());
-        setSavedWords(merged);
-        try {
-          localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(merged));
-        } catch {
-          // Ignore storage error
-        }
-      })
-      .catch(() => {});
-
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  const handleToggleSave = (word: LessonWord) => {
-    const alreadySaved = savedWords.some((item) => item.hanzi === word.hanzi);
-    const entry = {
-      hanzi: word.hanzi,
-      pinyin: word.pinyin,
-      meaning: word.meaning,
-    };
-    const next = toggleSavedWord(savedWords, entry);
-    setSavedWords(next);
-    try {
-      localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(next));
-    } catch {
-      // Ignore storage errors
-    }
-    void fetch("/api/learn/progress", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        type: "word",
-        action: alreadySaved ? "remove" : "save",
-        word: entry,
-      }),
-    }).catch(() => {});
-  };
 
   const activeText = texts[textIndex] ?? texts[0];
   const selectedLine = activeText.lines[line] ?? activeText.lines[0];

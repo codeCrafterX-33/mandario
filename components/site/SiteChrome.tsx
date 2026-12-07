@@ -4,7 +4,6 @@ import { usePathname } from "next/navigation";
 import { LithoHeader } from "@/components/litho/LithoHeader";
 
 type SiteChromeProps = {
-  header: React.ReactNode;
   clerkEnabled: boolean;
   footer: React.ReactNode;
   children: React.ReactNode;

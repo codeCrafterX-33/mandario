@@ -37,6 +37,7 @@ export function VocabularyFlashcardCarousel({
   onSelect,
   showPinyin,
 }: VocabularyFlashcardCarouselProps) {
+  const wakeRef = useRef<() => void>(() => {});
   const stageRef = useRef<HTMLDivElement | null>(null);
   const cardRefs = useRef(new Map<string, HTMLButtonElement>());
   const progressRef = useRef(activeIndex);
@@ -127,18 +128,37 @@ export function VocabularyFlashcardCarousel({
       }
     };
 
-    if (reducedMotion.matches) {
-      draw();
-      return;
-    }
-
     let frameId = 0;
     const tick = () => {
+      frameId = 0;
+      if (document.hidden) return;
       draw();
-      frameId = requestAnimationFrame(tick);
+      const motion = motionRef.current;
+      const moving = !reducedMotion.matches && (
+        Math.abs(wrappedOffset(targetIndexRef.current - progressRef.current, items.length)) >= 0.001 ||
+        Math.abs(motion.targetX - motion.x) >= 0.001 || Math.abs(motion.targetY - motion.y) >= 0.001
+      );
+      if (moving) frameId = requestAnimationFrame(tick);
     };
-    frameId = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frameId);
+    const wake = () => {
+      if (!document.hidden && !frameId) frameId = requestAnimationFrame(tick);
+    };
+    const onVisibility = () => {
+      if (document.hidden) { cancelAnimationFrame(frameId); frameId = 0; }
+      else wake();
+    };
+    wakeRef.current = wake;
+    document.addEventListener("visibilitychange", onVisibility);
+    window.addEventListener("resize", wake);
+    reducedMotion.addEventListener("change", wake);
+    wake();
+    return () => {
+      cancelAnimationFrame(frameId);
+      wakeRef.current = () => {};
+      document.removeEventListener("visibilitychange", onVisibility);
+      window.removeEventListener("resize", wake);
+      reducedMotion.removeEventListener("change", wake);
+    };
   }, [activeIndex, collectionKey, items.length]);
 
   const handlePointerMove = (event: PointerEvent<HTMLDivElement>) => {
@@ -149,6 +169,7 @@ export function VocabularyFlashcardCarousel({
     if (!rect.width || !rect.height) return;
     motionRef.current.targetX = Math.max(-1, Math.min(1, ((event.clientX - rect.left) / rect.width - 0.5) * 2));
     motionRef.current.targetY = Math.max(-1, Math.min(1, ((event.clientY - rect.top) / rect.height - 0.5) * 2));
+    wakeRef.current();
   };
 
   const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
@@ -169,6 +190,7 @@ export function VocabularyFlashcardCarousel({
       onPointerLeave={() => {
         motionRef.current.targetX = 0;
         motionRef.current.targetY = 0;
+        wakeRef.current();
       }}
       onPointerMove={handlePointerMove}
       ref={stageRef}

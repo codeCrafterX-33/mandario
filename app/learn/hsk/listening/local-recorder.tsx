@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
 export function LocalRecorder({ modelUrl, speed, claimAudio, onRecorded }: {
   modelUrl: string; speed: number; claimAudio: () => void; onRecorded: () => void;
@@ -20,16 +20,16 @@ export function LocalRecorder({ modelUrl, speed, claimAudio, onRecorded }: {
   const callback = useRef(onRecorded); callback.current = onRecorded;
 
   useEffect(() => { if (model.current) model.current.playbackRate = speed; }, [speed]);
-  function release() {
+  const release = useCallback(() => {
     stream.current?.getTracks().forEach(track => track.stop()); stream.current = null;
     if (timer.current) clearInterval(timer.current); timer.current = null;
-  }
-  function stop() {
+  }, []);
+  const stop = useCallback(() => {
     const recording = recorder.current?.state === 'recording';
     if (recording) recorder.current!.stop();
     release();
     if (!recording && mounted.current) setStatus('idle');
-  }
+  }, [release]);
   useEffect(() => {
     mounted.current = true;
     const interrupt = (event?: Event) => { if ((event as CustomEvent | undefined)?.detail === 'recorder') return; token.current += recorder.current?.state === 'recording' ? 0 : 1; compare.current = false; model.current?.pause(); own.current?.pause(); stop(); };
@@ -44,7 +44,7 @@ export function LocalRecorder({ modelUrl, speed, claimAudio, onRecorded }: {
       window.removeEventListener('pagehide', interrupt);
       document.removeEventListener('visibilitychange', hide);
     };
-  }, []);
+  }, [stop]);
 
   async function start() {
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
@@ -98,7 +98,7 @@ export function LocalRecorder({ modelUrl, speed, claimAudio, onRecorded }: {
     </div>
     <p role="status">{status === 'recording' ? 'Microphone recording now.' : status === 'requesting' ? 'Waiting for microphone permission…' : ''}</p>
     {error && <p role="alert">{error}</p>}
-    <audio ref={model} src={modelUrl} preload="none" aria-label="Model for comparison" onEnded={() => {
+    <audio ref={model} controls onPlay={() => { claimAudio(); own.current?.pause(); }} src={modelUrl} preload="none" aria-label="Model for comparison" onEnded={() => {
       if (compare.current && own.current) { compare.current = false; own.current.currentTime = 0; void own.current.play().catch(() => setError('Press play on your recording to finish comparing.')); }
     }} />
     {url && status === 'idle' && <audio ref={own} controls src={url} aria-label="Your local recording" onPlay={() => { claimAudio(); model.current?.pause(); }} />}

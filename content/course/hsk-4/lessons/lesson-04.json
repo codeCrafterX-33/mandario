@@ -1,0 +1,923 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-work-with-purpose",
+  "number": 4,
+  "unitNumber": 1,
+  "title": "Work that feels worthwhile",
+  "chinese": "认真做好工作",
+  "pinyin": "rèn zhēn zuò hǎo gōng zuò",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Discuss workplace habits, long-term growth, and handling pressure: building experience, following plans, and keeping a steady attitude.",
+  "goals": [
+    "Contrast mistaken assumptions (以为) with newly discovered truth (原来).",
+    "Soften or sharpen a negation using 并 + 不 / 没.",
+    "Follow standards with 按照 and highlight extreme examples with 甚至."
+  ],
+  "words": [
+    {
+      "hanzi": "职业",
+      "pinyin": "zhí yè",
+      "meaning": "profession; occupation",
+      "hint": "Refers to a person’s career field rather than one single task.",
+      "pos": "n.",
+      "example": {
+        "zh": "找到一份自己喜欢的职业很幸福。",
+        "pinyin": "zhǎo dào yí fèn zì jǐ xǐ huan de zhí yè hěn xìng fú。",
+        "en": "Finding a profession you enjoy is a wonderful feeling."
+      }
+    },
+    {
+      "hanzi": "负责",
+      "pinyin": "fù zé",
+      "meaning": "be in charge of; responsible",
+      "hint": "Can take a project as object (负责这个计划) or be an adjective (很负责).",
+      "pos": "v./adj.",
+      "example": {
+        "zh": "林安负责安排这次会议的时间。",
+        "pinyin": "lín ān fù zé ān pái zhè cì huì yì de shí jiān。",
+        "en": "Lin An is in charge of scheduling this meeting."
+      }
+    },
+    {
+      "hanzi": "任务",
+      "pinyin": "rèn wu",
+      "meaning": "task; assignment",
+      "hint": "Pair with 完成 (complete) or 安排 (assign).",
+      "pos": "n.",
+      "example": {
+        "zh": "今天的工作任务我们已经提前完成了。",
+        "pinyin": "jīn tiān de gōng zuò rèn wu wǒ men yǐ jīng tí qián wán chéng le。",
+        "en": "We already finished today’s work tasks ahead of schedule."
+      }
+    },
+    {
+      "hanzi": "计划",
+      "pinyin": "jì huà",
+      "meaning": "plan; to plan",
+      "hint": "More structured and formal than 打算.",
+      "pos": "n./v.",
+      "example": {
+        "zh": "按照计划，下个月我们要去上海出差。",
+        "pinyin": "àn zhào jì huà， xià gè yuè wǒ men yào qù shàng hǎi chū chāi。",
+        "en": "According to the plan, we are going on a business trip to Shanghai next month."
+      }
+    },
+    {
+      "hanzi": "安排",
+      "pinyin": "ān pái",
+      "meaning": "arrange; schedule",
+      "hint": "Used for time, tasks, or travel arrangements.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "你把这周的工作安排得非常清楚。",
+        "pinyin": "nǐ bǎ zhè zhōu de gōng zuò ān pái de fēi cháng qīng chu。",
+        "en": "You arranged this week’s work very clearly."
+      }
+    },
+    {
+      "hanzi": "收入",
+      "pinyin": "shōu rù",
+      "meaning": "income; earnings",
+      "hint": "Broader than salary—includes all earnings.",
+      "pos": "n.",
+      "example": {
+        "zh": "刚工作的时候，不用太着急看收入。",
+        "pinyin": "gāng gōng zuò de shí hou， bú yòng tài zháo jí kàn shōu rù。",
+        "en": "When you first start working, there is no need to rush over income."
+      }
+    },
+    {
+      "hanzi": "工资",
+      "pinyin": "gōng zī",
+      "meaning": "salary; wages",
+      "hint": "Regular pay from an employer.",
+      "pos": "n.",
+      "example": {
+        "zh": "这份工作虽然工资不高，但能学到很多东西。",
+        "pinyin": "zhè fèn gōng zuò suī rán gōng zī bù gāo， dàn néng xué dào hěn duō dōng xi。",
+        "en": "Although the salary for this job is not high, you can learn a lot."
+      }
+    },
+    {
+      "hanzi": "奖金",
+      "pinyin": "jiǎng jīn",
+      "meaning": "bonus; award money",
+      "hint": "Extra reward for strong performance.",
+      "pos": "n.",
+      "example": {
+        "zh": "因为任务完成得很优秀，公司发了奖金。",
+        "pinyin": "yīn wèi rèn wu wán chéng de hěn yōu xiù， gōng sī fā le jiǎng jīn。",
+        "en": "Because the task was completed so well, the company gave out a bonus."
+      }
+    },
+    {
+      "hanzi": "赚",
+      "pinyin": "zhuàn",
+      "meaning": "earn; make (money)",
+      "hint": "Common in 赚钱 (earn money).",
+      "pos": "v.",
+      "example": {
+        "zh": "他希望靠自己的努力赚钱。",
+        "pinyin": "tā xī wàng kào zì jǐ de nǔ lì zhuàn qián。",
+        "en": "He hopes to earn money through his own hard work."
+      }
+    },
+    {
+      "hanzi": "辛苦",
+      "pinyin": "xīn kǔ",
+      "meaning": "hard; tiring; (thank you for your) hard work",
+      "hint": "Say 辛苦了 to thank someone for their effort.",
+      "pos": "adj.",
+      "example": {
+        "zh": "这段时间加班很多，大家辛苦了。",
+        "pinyin": "zhè duàn shí jiān jiā bān hěn duō， dà jiā xīn kǔ le。",
+        "en": "There has been a lot of overtime lately—thank you all for your hard work."
+      }
+    },
+    {
+      "hanzi": "加班",
+      "pinyin": "jiā bān",
+      "meaning": "work overtime",
+      "hint": "Separable verb: 加了两个小时的班.",
+      "pos": "v.",
+      "example": {
+        "zh": "如果提前安排好，就不用天天加班。",
+        "pinyin": "rú guǒ tí qián ān pái hǎo， jiù bú yòng tiān tiān jiā bān。",
+        "en": "If you arrange things ahead of time, you will not have to work overtime every day."
+      }
+    },
+    {
+      "hanzi": "出差",
+      "pinyin": "chū chāi",
+      "meaning": "go on a business trip",
+      "hint": "Note 差 is pronounced chāi here (1st tone).",
+      "pos": "v.",
+      "example": {
+        "zh": "经理下星期要去北京出差三天。",
+        "pinyin": "jīng lǐ xià xīng qī yào qù běi jīng chū chāi sān tiān。",
+        "en": "The manager is going to Beijing on a three-day business trip next week."
+      }
+    },
+    {
+      "hanzi": "经验",
+      "pinyin": "jīng yàn",
+      "meaning": "experience (skills learned from practice)",
+      "hint": "Often paired with 积累 (accumulate) or 丰富 (rich).",
+      "pos": "n.",
+      "example": {
+        "zh": "年轻的时候多积累工作经验非常重要。",
+        "pinyin": "nián qīng de shí hou duō jī lěi gōng zuò jīng yàn fēi cháng zhòng yào。",
+        "en": "Accumulating work experience while young is very important."
+      }
+    },
+    {
+      "hanzi": "经历",
+      "pinyin": "jīng lì",
+      "meaning": "experience (events lived through); undergo",
+      "hint": "经验 is know-how gained; 经历 is what you have personally gone through.",
+      "pos": "n./v.",
+      "example": {
+        "zh": "那次出差的经历让我学到了很多。",
+        "pinyin": "nà cì chū chāi de jīng lì ràng wǒ xué dào le hěn duō。",
+        "en": "The experience of that business trip taught me a great deal."
+      }
+    },
+    {
+      "hanzi": "积累",
+      "pinyin": "jī lěi",
+      "meaning": "accumulate; build up",
+      "hint": "Used for experience, knowledge, or vocabulary.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "语言学习需要每天慢慢积累。",
+        "pinyin": "yǔ yán xué xí xū yào měi tiān màn màn jī lěi。",
+        "en": "Language learning requires steady daily accumulation."
+      }
+    },
+    {
+      "hanzi": "压力",
+      "pinyin": "yā lì",
+      "meaning": "pressure; stress",
+      "hint": "Pair with 压力大 (high pressure) or 减轻压力.",
+      "pos": "n.",
+      "example": {
+        "zh": "工作压力大的时候，记得休息一下。",
+        "pinyin": "gōng zuò yā lì dà de shí hou， jì de xiū xi yí xià。",
+        "en": "When work pressure is high, remember to take a break."
+      }
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiān chí",
+      "meaning": "persist; keep going",
+      "hint": "Followed by an action: 坚持学习, 坚持锻炼.",
+      "pos": "v.",
+      "example": {
+        "zh": "只要坚持下去，你一定能成功。",
+        "pinyin": "zhǐ yào jiān chí xià qù， nǐ yí dìng néng chéng gōng。",
+        "en": "As long as you keep going, you will surely succeed."
+      }
+    },
+    {
+      "hanzi": "放弃",
+      "pinyin": "fàng qì",
+      "meaning": "give up; abandon",
+      "hint": "Opposite of 坚持.",
+      "pos": "v.",
+      "example": {
+        "zh": "遇到一点儿困难，不要轻易放弃。",
+        "pinyin": "yù dào yì diǎn er kùn nan， bú yào qīng yì fàng qì。",
+        "en": "Do not give up easily when you run into a bit of difficulty."
+      }
+    },
+    {
+      "hanzi": "改变",
+      "pinyin": "gǎi biàn",
+      "meaning": "change; transform",
+      "hint": "Works as both verb (“change a habit”) and noun (“a change”).",
+      "pos": "v./n.",
+      "example": {
+        "zh": "这次谈话改变了我的看法。",
+        "pinyin": "zhè cì tán huà gǎi biàn le wǒ de kàn fǎ。",
+        "en": "This conversation changed my perspective."
+      }
+    },
+    {
+      "hanzi": "成功",
+      "pinyin": "chéng gōng",
+      "meaning": "succeed; success",
+      "hint": "Opposite of 失败.",
+      "pos": "v./adj.",
+      "example": {
+        "zh": "耐心和认真常常带来成功。",
+        "pinyin": "nài xīn hé rèn zhēn cháng cháng dài lái chéng gōng。",
+        "en": "Patience and conscientiousness often bring success."
+      }
+    },
+    {
+      "hanzi": "失败",
+      "pinyin": "shī bài",
+      "meaning": "fail; failure",
+      "hint": "Opposite of 成功.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "一次失败并不可怕，重要的是总结经验。",
+        "pinyin": "yí cì shī bài bìng bù kě pà， zhòng yào de shì zǒng jié jīng yàn。",
+        "en": "One failure is not actually scary; what matters is summing up the experience."
+      }
+    },
+    {
+      "hanzi": "耐心",
+      "pinyin": "nài xīn",
+      "meaning": "patient; patience",
+      "hint": "Use 有耐心 or 耐心 + verb.",
+      "pos": "adj./n.",
+      "example": {
+        "zh": "高明总是很有耐心地教新同事。",
+        "pinyin": "gāo míng zǒng shì hěn yǒu nài xīn de jiāo xīn tóng shì。",
+        "en": "Gao Ming always teaches new colleagues with great patience."
+      }
+    },
+    {
+      "hanzi": "严格",
+      "pinyin": "yán gé",
+      "meaning": "strict; rigorous",
+      "hint": "Pattern: 对 + someone + 很严格.",
+      "pos": "adj.",
+      "example": {
+        "zh": "经理对工作质量要求非常严格。",
+        "pinyin": "jīng lǐ duì gōng zuò zhì liàng yāo qiú fēi cháng yán gé。",
+        "en": "The manager has very strict standards for work quality."
+      }
+    },
+    {
+      "hanzi": "态度",
+      "pinyin": "tài du",
+      "meaning": "attitude",
+      "hint": "Common in 工作态度 (work attitude) and 认真态度.",
+      "pos": "n.",
+      "example": {
+        "zh": "比能力更重要的是你的工作态度。",
+        "pinyin": "bǐ néng lì gèng zhòng yào de shì nǐ de gōng zuò tài du。",
+        "en": "Even more important than ability is your attitude toward work."
+      }
+    },
+    {
+      "hanzi": "意见",
+      "pinyin": "yì jiàn",
+      "meaning": "opinion; suggestion",
+      "hint": "Use 提意见 (offer a suggestion) or 听听大家的意见.",
+      "pos": "n.",
+      "example": {
+        "zh": "关于这个计划，大家有什么意见？",
+        "pinyin": "guān yú zhè gè jì huà， dà jiā yǒu shén me yì jiàn？",
+        "en": "Does everyone have any suggestions regarding this plan?"
+      }
+    },
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐ wéi",
+      "meaning": "mistakenly think; assume",
+      "hint": "Signals that what you thought turned out not to be true.",
+      "pos": "v.",
+      "example": {
+        "zh": "我以为这份工作很简单，其实一点儿也不容易。",
+        "pinyin": "wǒ yǐ wéi zhè fèn gōng zuò hěn jiǎn dān， qí shí yì diǎn er yě bù róng yì。",
+        "en": "I thought this job was very simple, but in fact it is not easy at all."
+      }
+    },
+    {
+      "hanzi": "原来",
+      "pinyin": "yuán lái",
+      "meaning": "originally; as it turns out",
+      "hint": "As an adverb, expresses sudden realization (“so that’s why!”).",
+      "pos": "adv./adj.",
+      "example": {
+        "zh": "原来你早就把任务完成了！",
+        "pinyin": "yuán lái nǐ zǎo jiù bǎ rèn wu wán chéng le！",
+        "en": "So you finished the task long ago!"
+      }
+    },
+    {
+      "hanzi": "按照",
+      "pinyin": "àn zhào",
+      "meaning": "according to; in accordance with",
+      "hint": "Preposition placed before a rule, plan, or schedule.",
+      "pos": "prep.",
+      "example": {
+        "zh": "我们按照公司的规定把材料整理好了。",
+        "pinyin": "wǒ men àn zhào gōng sī de guī dìng bǎ cái liào zhěng lǐ hǎo le。",
+        "en": "We organized the materials according to company rules."
+      }
+    },
+    {
+      "hanzi": "甚至",
+      "pinyin": "shèn zhì",
+      "meaning": "even; so much so that",
+      "hint": "Highlights an extreme or surprising example, often paired with 都 or 也.",
+      "pos": "adv./conj.",
+      "example": {
+        "zh": "他忙得甚至连午饭都忘了吃。",
+        "pinyin": "tā máng de shèn zhì lián wǔ fàn dōu wàng le chī。",
+        "en": "He was so busy that he even forgot to eat lunch."
+      }
+    },
+    {
+      "hanzi": "提前",
+      "pinyin": "tí qián",
+      "meaning": "in advance; ahead of schedule",
+      "hint": "Placed before a verb (提前完成, 提前出发).",
+      "pos": "v./adv.",
+      "example": {
+        "zh": "请提前十分钟到会议室。",
+        "pinyin": "qǐng tí qián shí fēn zhōng dào huì yì shì。",
+        "en": "Please arrive at the meeting room ten minutes early."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l4-g1",
+      "title": "Mistakenly thought: 以为",
+      "formula": "Subject + 以为 + assumption，其实 / 没想到 + reality",
+      "summary": "以为 expresses what someone assumed before learning the truth. Unlike 觉得 (neutral opinion), 以为 almost always signals that reality turned out differently.",
+      "examples": [
+        {
+          "zh": "我以为他今天去出差了，没想到他还在办公室。",
+          "pinyin": "wǒ yǐ wéi tā jīn tiān qù chū chāi le， méi xiǎng dào tā hái zài bàn gōng shì。",
+          "en": "I thought he had gone on a business trip today; I did not expect him to still be in the office."
+        },
+        {
+          "zh": "她以为这份任务很难，做起来其实挺顺利的。",
+          "pinyin": "tā yǐ wéi zhè fèn rèn wu hěn nán， zuò qǐ lái qí shí tǐng shùn lì de。",
+          "en": "She assumed this task was very hard, but doing it actually went pretty smoothly."
+        }
+      ],
+      "watchOut": "Use 觉得 for your current opinion; reserve 以为 for an assumption that turned out to be wrong."
+    },
+    {
+      "id": "hsk4-l4-g2",
+      "title": "Turns out / originally: 原来",
+      "formula": "原来 + newly discovered fact  /  原来的 + Noun",
+      "summary": "As an adverb, 原来 expresses an “aha!” realization when you suddenly discover the truth (“so it turns out that…”). As an adjective (原来的), it means “original / former.”",
+      "examples": [
+        {
+          "zh": "原来是你在负责这个计划，难怪安排得这么好！",
+          "pinyin": "yuán lái shì nǐ zài fù zé zhè gè jì huà， nán guài ān pái de zhè me hǎo！",
+          "en": "So it turns out you are in charge of this plan—no wonder it is arranged so well!"
+        },
+        {
+          "zh": "我们还是按照原来的时间出发吧。",
+          "pinyin": "wǒ men hái shì àn zhào yuán lái de shí jiān chū fā ba。",
+          "en": "Let us still set off at the original time."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l4-g3",
+      "title": "Actually not: 并 + 不 / 没",
+      "formula": "Subject + 并 + 不 / 没(有) + Verb / Adjective",
+      "summary": "Placed directly before 不 or 没, 并 strengthens a negation to correct a mistaken impression (“actually not / not at all as supposed”).",
+      "examples": [
+        {
+          "zh": "看起来很难，其实并不复杂。",
+          "pinyin": "kàn qǐ lái hěn nán， qí shí bìng bù fù zá。",
+          "en": "It looks hard, but it is actually not complicated."
+        },
+        {
+          "zh": "我并没有放弃，只是在等一个更好的机会。",
+          "pinyin": "wǒ bìng méi yǒu fàng qì， zhǐ shì zài děng yí gè gèng hǎo de jī huì。",
+          "en": "I have not actually given up—I am just waiting for a better chance."
+        }
+      ],
+      "watchOut": "并 in this sense is only used before a negative word (不 or 没), never in a plain positive statement."
+    },
+    {
+      "id": "hsk4-l4-g4",
+      "title": "According to: 按照",
+      "formula": "按照 + plan / rule / order + Verb",
+      "summary": "按照 introduces the standard, plan, or instruction you follow when carrying out an action. It sits before the verb phrase.",
+      "examples": [
+        {
+          "zh": "我们按照计划提前完成了任务。",
+          "pinyin": "wǒ men àn zhào jì huà tí qián wán chéng le rèn wu。",
+          "en": "We completed the task ahead of schedule according to plan."
+        },
+        {
+          "zh": "请按照大家的意见再修改一下。",
+          "pinyin": "qǐng àn zhào dà jiā de yì jiàn zài xiū gǎi yí xià。",
+          "en": "Please revise it once more based on everyone’s suggestions."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l4-g5",
+      "title": "Even / to the point that: 甚至",
+      "formula": "Clause 1，甚至 + extreme example (+ 都 / 也)",
+      "summary": "甚至 highlights a surprising or extreme case that pushes a point even further (“even / to the extent that”).",
+      "examples": [
+        {
+          "zh": "他为了完成计划，甚至周末都在公司加班。",
+          "pinyin": "tā wèi le wán chéng jì huà， shèn zhì zhōu mò dōu zài gōng sī jiā bān。",
+          "en": "To finish the plan, he even worked overtime at the office on the weekend."
+        },
+        {
+          "zh": "大家都很支持这个主意，甚至连最严格的经理也同意了。",
+          "pinyin": "dà jiā dōu hěn zhī chí zhè gè zhǔ yi， shèn zhì lián zuì yán gé de jīng lǐ yě tóng yì le。",
+          "en": "Everyone supported this idea—even the strictest manager agreed."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "差 in 出差 (chāi) vs. 差不多 (chà)",
+    "tipBody": "去出差。差不多。",
+    "tipAudioText": "去出差。差不多。",
+    "tipAudioPinyin": "Qù chūchāi. Chàbuduō.",
+    "tipAudioEnglish": "Go on a business trip. Almost / about the same.",
+    "items": [
+      {
+        "id": "hsk4-l4-sound1",
+        "label": "business trip",
+        "badge": "1",
+        "chinese": "出差",
+        "pinyin": "chū chāi",
+        "meaning": "go on a business trip",
+        "hint": "Hold both syllables high and level in first tone (chū chāi)."
+      },
+      {
+        "id": "hsk4-l4-sound2",
+        "label": "almost",
+        "badge": "2",
+        "chinese": "差不多",
+        "pinyin": "chà bu duō",
+        "meaning": "almost",
+        "hint": "Start with fourth tone chà, keep bu neutral, finish high on duō."
+      },
+      {
+        "id": "hsk4-l4-sound3",
+        "label": "accumulate",
+        "badge": "3",
+        "chinese": "积累",
+        "pinyin": "jī lěi",
+        "meaning": "accumulate",
+        "hint": "High level jī followed by a clear dipping third tone lěi."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "我以为 + assumption，原来 + real situation",
+    "slots": [
+      {
+        "id": "assumption",
+        "label": "What did you assume?",
+        "options": [
+          { "zh": "他今天去出差了", "pinyin": "tā jīn tiān qù chū chāi le", "en": "he went on a business trip today" },
+          { "zh": "这份任务很难", "pinyin": "zhè fèn rèn wu hěn nán", "en": "this task was very hard" }
+        ]
+      },
+      {
+        "id": "truth",
+        "label": "What turned out true?",
+        "options": [
+          { "zh": "他已经提前回来了", "pinyin": "tā yǐ jīng tí qián huí lái le", "en": "he already returned early" },
+          { "zh": "按照计划并不难", "pinyin": "àn zhào jì huà bìng bù nán", "en": "following the plan, it is not actually hard" }
+        ]
+      }
+    ],
+    "zhTemplate": "我以为{assumption}，原来{truth}。",
+    "pinyinTemplate": "wǒ yǐ wéi {assumption}， yuán lái {truth}。",
+    "enTemplate": "I thought {assumption}, but it turns out {truth}.",
+    "noteTitle": "Pair 以为 with 原来",
+    "noteBody": "Use 以为 for the mistaken first impression and 原来 for the real situation you just discovered."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Finishing ahead of schedule",
+      "setting": "Gao Ming checks in with you on a busy project week.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "我以为你今天还得加班，原来你早就把任务完成了！",
+          "pinyin": "wǒ yǐ wéi nǐ jīn tiān hái děi jiā bān， yuán lái nǐ zǎo jiù bǎ rèn wu wán chéng le！",
+          "english": "I thought you still had to work overtime today—turns out you finished the task long ago!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "这次我提前做好了计划，按照步骤一步一步来，压力并不大。",
+          "pinyin": "zhè cì wǒ tí qián zuò hǎo le jì huà， àn zhào bù zhòu yí bù yí bù lái， yā lì bìng bú dà。",
+          "english": "This time I made a plan in advance and followed it step by step, so the pressure was not actually high.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "真不错。你对工作这么负责，经理一定很满意。",
+          "pinyin": "zhēn bú cuò。 nǐ duì gōng zuò zhè me fù zé， jīng lǐ yí dìng hěn mǎn yì。",
+          "english": "Really nice. With you being so responsible at work, the manager must be very pleased."
+        },
+        {
+          "speaker": "You",
+          "chinese": "谢谢。这段经历让我积累了不少经验，辛苦一点儿也值得。",
+          "pinyin": "xiè xie。 zhè duàn jīng lì ràng wǒ jī lěi le bù shǎo jīng yàn， xīn kǔ yì diǎn er yě zhí de。",
+          "english": "Thank you. This experience helped me build up a lot of know-how, so a bit of hard work is worth it.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Talking about long-term growth",
+      "setting": "Lin An and you discuss what matters most in a first career.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "刚工作的时候，你觉得工资和经验哪个更重要？",
+          "pinyin": "gāng gōng zuò de shí hou， nǐ jué de gōng zī hé jīng yàn nǎ gè gèng zhòng yào？",
+          "english": "When first starting out, which do you think is more important—salary or experience?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "收入当然重要，但我觉得更重要的是态度和积累。",
+          "pinyin": "shōu rù dāng rán zhòng yào， dàn wǒ jué de gèng zhòng yào de shì tài du hé jī lěi。",
+          "english": "Income matters of course, but I think attitude and building experience matter even more.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "同意。有人一遇到失败就想放弃，甚至马上换职业，其实很难真正成功。",
+          "pinyin": "tóng yì。 yǒu rén yí yù dào shī bài jiù xiǎng fàng qì， shèn zhì mǎ shàng huàn zhí yè， qí shí hěn nán zhēn zhèng chéng gōng。",
+          "english": "Agreed. Some people want to give up at the first failure, or even switch careers right away, which makes real success hard to reach."
+        },
+        {
+          "speaker": "You",
+          "chinese": "是啊，只要有耐心、肯坚持，慢慢就会看到改变。",
+          "pinyin": "shì a， zhǐ yào yǒu nài xīn、 kěn jiān chí， màn màn jiù huì kàn dào gǎi biàn。",
+          "english": "Yes—as long as you have patience and keep going, you will gradually see real change.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Gao Ming",
+      "chinese": "我以为你今天还得加班，原来你早就把任务完成了！",
+      "pinyin": "wǒ yǐ wéi nǐ jīn tiān hái děi jiā bān， yuán lái nǐ zǎo jiù bǎ rèn wu wán chéng le！",
+      "english": "I thought you still had to work overtime today—turns out you finished the task long ago!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "这次我提前做好了计划，按照步骤一步一步来，压力并不大。",
+      "pinyin": "zhè cì wǒ tí qián zuò hǎo le jì huà， àn zhào bù zhòu yí bù yí bù lái， yā lì bìng bú dà。",
+      "english": "This time I made a plan in advance and followed it step by step, so the pressure was not actually high.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Gao Ming",
+      "chinese": "真不错。你对工作这么负责，经理一定很满意。",
+      "pinyin": "zhēn bú cuò。 nǐ duì gōng zuò zhè me fù zé， jīng lǐ yí dìng hěn mǎn yì。",
+      "english": "Really nice. With you being so responsible at work, the manager must be very pleased."
+    },
+    {
+      "speaker": "You",
+      "chinese": "谢谢。这段经历让我积累了不少经验，辛苦一点儿也值得。",
+      "pinyin": "xiè xie。 zhè duàn jīng lì ràng wǒ jī lěi le bù shǎo jīng yàn， xīn kǔ yì diǎn er yě zhí de。",
+      "english": "Thank you. This experience helped me build up a lot of know-how, so a bit of hard work is worth it.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk4-l4-b1",
+      "prompt": "Say: I thought he had gone on a business trip today.",
+      "english": "I thought he had gone on a business trip today.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "以为", "pinyin": "yǐ wéi" },
+        { "zh": "他今天", "pinyin": "tā jīn tiān" },
+        { "zh": "去出差了。", "pinyin": "qù chū chāi le。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "以为 introduces the mistaken assumption that he had gone on a business trip."
+    },
+    {
+      "id": "hsk4-l4-b2",
+      "prompt": "Say: According to the plan, we finished the task early.",
+      "english": "According to the plan, we finished the task early.",
+      "tokens": [
+        { "zh": "按照计划，", "pinyin": "àn zhào jì huà，" },
+        { "zh": "我们", "pinyin": "wǒ men" },
+        { "zh": "提前", "pinyin": "tí qián" },
+        { "zh": "完成了任务。", "pinyin": "wán chéng le rèn wu。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "按照计划 frames the standard followed, and 提前 sits before 完成."
+    },
+    {
+      "id": "hsk4-l4-b3",
+      "prompt": "Say: This job is actually not hard at all.",
+      "english": "This job is actually not hard at all.",
+      "tokens": [
+        { "zh": "这份工作", "pinyin": "zhè fèn gōng zuò" },
+        { "zh": "其实", "pinyin": "qí shí" },
+        { "zh": "并", "pinyin": "bìng" },
+        { "zh": "不难。", "pinyin": "bù nán。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "并 stands directly before 不 to correct a mistaken expectation."
+    },
+    {
+      "id": "hsk4-l4-b4",
+      "prompt": "Say: Turns out you are in charge of this plan!",
+      "english": "Turns out you are in charge of this plan!",
+      "tokens": [
+        { "zh": "原来", "pinyin": "yuán lái" },
+        { "zh": "是你", "pinyin": "shì nǐ" },
+        { "zh": "负责", "pinyin": "fù zé" },
+        { "zh": "这个计划！", "pinyin": "zhè gè jì huà！" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "原来 expresses sudden realization at the start of the sentence."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk4-l4-e1",
+      "kind": "fill-blank",
+      "badge": "Grammar gap",
+      "prompt": "Choose the word that softens and clarifies a mistaken assumption.",
+      "sentenceBefore": "这件事看起来很难，其实",
+      "sentenceAfter": "不难。",
+      "englishHint": "This matter looks hard, but it is actually not hard.",
+      "options": [
+        { "text": "并", "explanation": "并 directly precedes 不 or 没 to correct a wrong impression." },
+        { "text": "按照", "explanation": "按照 means “according to” and takes a noun." },
+        { "text": "甚至", "explanation": "甚至 introduces an extreme example." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l4-e2",
+      "kind": "fill-blank",
+      "badge": "Preposition",
+      "prompt": "Choose the preposition meaning “according to.”",
+      "sentenceBefore": "请大家",
+      "sentenceAfter": "原来的计划认真工作。",
+      "englishHint": "Everyone please work conscientiously according to the original plan.",
+      "options": [
+        { "text": "以为", "explanation": "以为 means mistakenly thought." },
+        { "text": "按照", "explanation": "按照原来的计划 means “according to the original plan.”" },
+        { "text": "放弃", "explanation": "放弃 means to give up." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l4-e3",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen to the clip. What surprised the speaker?",
+      "audioText": "我以为他会放弃，没想到他一直坚持到了最后。",
+      "options": [
+        { "text": "He left for a business trip early.", "explanation": "Business trips are not mentioned." },
+        { "text": "He asked for a higher salary.", "explanation": "Salary is not mentioned." },
+        { "text": "He kept going all the way to the end instead of giving up.", "explanation": "以为他会放弃 contrasts with 一直坚持到了最后." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l4-e4",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen carefully. How busy was Gao Ming this week?",
+      "audioText": "高明这周忙坏了，甚至星期天都在办公室加班。",
+      "options": [
+        { "text": "So busy he even worked overtime on Sunday", "explanation": "甚至星期天都在办公室加班 highlights working overtime even on Sunday." },
+        { "text": "He finished early and rested all weekend", "explanation": "He worked overtime on Sunday instead of resting." },
+        { "text": "He went hiking with friends", "explanation": "Hiking is not mentioned." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l4-e5",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A colleague thanks you after a long week of overtime.",
+      "speakerLine": "这周任务这么多，大家都辛苦了！",
+      "englishHint": "Reply warmly that it is okay and the team gained great experience.",
+      "options": [
+        { "text": "我从来不上班。", "explanation": "Contradicts working together on the week’s tasks." },
+        { "text": "不辛苦，我们按照计划提前完成了，还积累了不少经验。", "explanation": "Warm, natural workplace reply using 按照, 提前, and 积累经验." },
+        { "text": "我以为你戴眼镜。", "explanation": "Unrelated to the colleague’s remark." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l4-e6",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A friend feels discouraged after one small setback at work.",
+      "speakerLine": "这次计划失败了，我压力好大。",
+      "englishHint": "Encourage them not to give up and to stay patient.",
+      "options": [
+        { "text": "那你马上放弃吧。", "explanation": "Telling a friend to give up immediately is discouraging." },
+        { "text": "奖金真高。", "explanation": "Mentioning a bonus ignores their stress." },
+        { "text": "别放弃，一次失败并不可怕，有耐心坚持下去一定会改变的。", "explanation": "Supportive HSK 4 reply using 放弃, 并不, 耐心, and 坚持." }
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk4-l4-q1",
+      "prompt": "Which sentence uses 并 correctly?",
+      "options": [
+        { "text": "这份工作并没有你想象的那么难。", "explanation": "并 sits directly before 没 to correct an assumption." },
+        { "text": "这份工作并很容易。", "explanation": "并 in this sense cannot be used in an affirmative sentence." },
+        { "text": "并这份工作不难。", "explanation": "并 belongs right before 不/没, not before the subject." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l4-q2",
+      "prompt": "What is the key difference between 经验 and 经历?",
+      "options": [
+        { "text": "经验 means salary and 经历 means bonus.", "explanation": "Salary is 工资 and bonus is 奖金." },
+        { "text": "经验 is know-how gained from practice; 经历 is an event you lived through.", "explanation": "You build 经验 (skills/know-how) from your 经历 (life experiences)." },
+        { "text": "Both mean working overtime.", "explanation": "Working overtime is 加班." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l4-q3",
+      "prompt": "When should you choose 以为 instead of 觉得?",
+      "options": [
+        { "text": "Whenever you give a polite compliment", "explanation": "Polite opinions use 觉得." },
+        { "text": "Whenever you state a future schedule", "explanation": "Schedules use 打算 or 计划." },
+        { "text": "When your assumption turned out to differ from reality", "explanation": "以为 signals a mistaken assumption." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l4-q4",
+      "prompt": "What does 原来 express in 原来今天不用加班，太好了！?",
+      "options": [
+        { "text": "A sudden discovery of the real situation", "explanation": "原来 means “so it turns out that…” when realizing something new." },
+        { "text": "A plan to work overtime tomorrow", "explanation": "The sentence celebrates not having to work overtime today." },
+        { "text": "A strict company rule", "explanation": "No rule is being issued here." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l4-q5",
+      "prompt": "Choose the sentence that uses 甚至 naturally.",
+      "options": [
+        { "text": "甚至我吃了早饭。", "explanation": "甚至 needs a preceding context to escalate from." },
+        { "text": "他非常认真，甚至周末都在办公室复习材料。", "explanation": "甚至 escalates to an extreme example (even on weekends)." },
+        { "text": "我们甚至计划出发。", "explanation": "Use 按照计划, not 甚至计划." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l4-q6",
+      "prompt": "Which sentence means “We finished the task ahead of schedule according to plan”?",
+      "options": [
+        { "text": "我们以为计划提前完成了。", "explanation": "以为 means mistakenly thought." },
+        { "text": "我们放弃了原来的任务。", "explanation": "放弃 means gave up." },
+        { "text": "我们按照计划提前完成了任务。", "explanation": "按照计划 (according to plan) + 提前完成 (finished early)." }
+      ],
+      "answer": 2
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "压",
+      "pinyin": "yā",
+      "meaning": "press; pressure",
+      "focus": "Cliff enclosure 厂 sheltering 土 and a corner dot.",
+      "strokeNote": "Draw the top bar and long left cliff of 厂, write 土 cleanly inside, and finish with the small right dot.",
+      "paths": [
+        "M38 42 L166 42",
+        "M42 44 L30 168",
+        "M68 106 L146 106",
+        "M106 62 L106 162",
+        "M50 164 L170 164",
+        "M136 126 L154 148"
+      ]
+    },
+    {
+      "hanzi": "改",
+      "pinyin": "gǎi",
+      "meaning": "change; revise",
+      "focus": "Left 己 paired with right action radical 攵.",
+      "strokeNote": "Keep 己 narrow on the left with a clean upward hook, then finish with the four strokes of 攵.",
+      "paths": [
+        "M34 46 L86 46 L82 92",
+        "M36 92 L84 92",
+        "M36 94 L36 154 L88 154 L88 136",
+        "M120 32 L98 90",
+        "M112 66 L166 66",
+        "M148 68 L96 168",
+        "M108 92 L168 170"
+      ]
+    },
+    {
+      "hanzi": "并",
+      "pinyin": "bìng",
+      "meaning": "actually (before 不/没); combine",
+      "focus": "Balanced top dots over two bars and two clean vertical legs.",
+      "strokeNote": "Left dot, right flick, upper bar, wider lower bar, left curving leg, then straight right vertical.",
+      "paths": [
+        "M66 30 L82 54",
+        "M136 28 L120 56",
+        "M48 72 L152 72",
+        "M30 112 L170 112",
+        "M78 74 L74 134 L50 172",
+        "M124 74 L124 174"
+      ]
+    },
+    {
+      "hanzi": "态",
+      "pinyin": "tài",
+      "meaning": "attitude; state",
+      "focus": "太 resting calmly above the heart radical 心.",
+      "strokeNote": "Write 太 in the upper half (bar, left sweep, right sweep, dot), then place the four strokes of 心 evenly underneath.",
+      "paths": [
+        "M42 58 L158 58",
+        "M100 26 L40 112",
+        "M102 58 L162 112",
+        "M94 86 L108 104",
+        "M44 134 L34 162",
+        "M68 130 L68 164 L132 164 L136 146",
+        "M100 124 L112 142",
+        "M148 130 L166 156"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "这段时间大家辛苦了！",
+      "pinyin": "zhè duàn shí jiān dà jiā xīn kǔ le！",
+      "english": "Thank you all for your hard work lately!",
+      "context": "Appreciate colleagues after a busy stretch."
+    },
+    {
+      "chinese": "一次失败并不可怕，重要的是积累经验。",
+      "pinyin": "yí cì shī bài bìng bù kě pà， zhòng yào de shì jī lěi jīng yàn。",
+      "english": "One failure is not actually scary; what matters is building experience.",
+      "context": "Encourage yourself or a friend after a setback."
+    }
+  ],
+  "steps": [
+    { "id": "hsk4-l4-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 出差 (chāi) and 差不多 (chà) and practise key tones." },
+    { "id": "hsk4-l4-words", "kind": "words", "title": "Words for work & growth", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l4-grammar", "kind": "grammar", "title": "Assumptions vs. reality", "eyebrow": "3 · Guided practice", "intro": "Master 以为, 原来, 并 + 不/没, 按照, and 甚至." },
+    { "id": "hsk4-l4-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Pair 以为 and 原来 to contrast expectations with reality." },
+    { "id": "hsk4-l4-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l4-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l4-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l4-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l4-challenge", "kind": "challenge", "title": "Lesson 4 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

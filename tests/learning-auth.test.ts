@@ -6,9 +6,10 @@ import { NextRequest } from 'next/server';
 
 const root=process.cwd();
 async function progressRoute(userId:string|null,configured=true){
- const calls:{operation:string;args:any}[]=[];
+ const calls:{operation:string;args:unknown}[]=[];
  const capture=(operation:string,result:unknown)=>async(args:unknown)=>{calls.push({operation,args});return result;};
  const route=await esmock.strict(path.join(root,'app/api/learn/progress/route.ts'),{
+  [path.join(root,'lib/course-progress-write.ts')]:{mergeCourseStepsAtomic:async(_db:unknown,userId:string,lessonSlug:string,steps:string[])=>{calls.push({operation:'progress.write',args:{create:{userId},where:{userId_lessonSlug:{userId,lessonSlug}}}});return steps;}},
   [path.join(root,'lib/clerk-user-sync.ts')]:{syncCurrentClerkUser:async()=>{calls.push({operation:'auth',args:null});return userId;}},
   [path.join(root,'lib/env-flags.ts')]:{isClerkConfigured:()=>configured,isDatabaseConfigured:()=>configured},
   [path.join(root,'lib/chinese-course.ts')]:{findChineseLesson:(slug:string)=>slug==='hello'?{slug,steps:[{id:'practice'}]}:undefined},
@@ -37,8 +38,8 @@ test('signed-in sync reads and writes only the authenticated account',async()=>{
  const {route,calls}=await progressRoute('learner');
  assert.equal((await route.GET()).status,200);
  const response=await route.POST(new Request('http://localhost/api/learn/progress',{method:'POST',body:JSON.stringify({type:'step',lessonSlug:'hello',stepId:'practice',userId:'someone-else'})}));assert.equal(response.status,200);
- for(const c of calls.filter(c=>c.operation.endsWith('.read')))assert.equal(c.args.where.userId,'learner');
- const write=calls.find(c=>c.operation==='progress.write');assert.ok(write);assert.equal(write.args.create.userId,'learner');assert.equal(write.args.where.userId_lessonSlug.userId,'learner');
+ for(const c of calls.filter(c=>c.operation.endsWith('.read')))assert.equal((c.args as {where: {userId: string}}).where.userId,'learner');
+ const write=calls.find(c=>c.operation==='progress.write');assert.ok(write);assert.equal((write.args as {create: {userId: string}}).create.userId,'learner');assert.equal((write.args as {where: {userId_lessonSlug: {userId: string}}}).where.userId_lessonSlug.userId,'learner');
 });
 
 test('Learn pages require login while public exam listings retain the local fallback',async()=>{

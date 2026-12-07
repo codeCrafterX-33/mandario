@@ -10,10 +10,8 @@ import {
   Sparkles,
   Search,
 } from "lucide-react";
-import {
-  filterVocabularyEntries,
-  type CourseLessonDeck,
-} from "@/lib/course-vocabulary";
+import { filterVocabularyEntries } from "@/lib/course-vocabulary-filter";
+import type { CourseLessonDeck } from "@/lib/course-vocabulary";
 import type { CourseTrackId } from "@/lib/chinese-course";
 import {
   buildVocabularyQuizOptions,
@@ -110,6 +108,7 @@ export function VocabularyStudio({
   const [isFlipped, setIsFlipped] = useState(false);
   const [mastery, setMastery] = useState<Record<string, number>>(initialMastery);
   const [quizIndex, setQuizIndex] = useState(0);
+  const [quizRound, setQuizRound] = useState(0);
   const [quizSelection, setQuizSelection] = useState<QuizAnswerSelection | null>(null);
 
   const filtered = useMemo(
@@ -225,8 +224,8 @@ export function VocabularyStudio({
   };
 
   const quizState = useMemo(
-    () => buildVocabularyQuizOptions(quizPrompt, filtered, items),
-    [filtered, items, quizPrompt],
+    () => buildVocabularyQuizOptions(quizPrompt, filtered, items, quizRound),
+    [filtered, items, quizPrompt, quizRound],
   );
 
   return (
@@ -235,7 +234,7 @@ export function VocabularyStudio({
       <div className="space-y-3 rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-2">
-            {(fixedLevel ? [fixedLevel] : ["all", 1, 2, 3, 4, 5, 6] as const).map((lvl) => (
+            {(fixedLevel ? [fixedLevel] : ["all" as const, ...Array.from(new Set(items.map(item => item.hskLevel))).sort((a, b) => a - b)]).map((lvl) => (
               <button
                 className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
                   selectedLevel === lvl && selectedTrack === "all"
@@ -264,6 +263,7 @@ export function VocabularyStudio({
             <div className="relative">
               <Search className="absolute left-3 top-2.5 text-zinc-400" size={15} />
               <input
+                aria-label="Search vocabulary"
                 className="rounded-full border border-zinc-200 bg-paper py-1.5 pl-9 pr-4 text-sm text-ink focus:border-vermilion-400 focus:outline-none"
                 onChange={(e) => {
                   setQuery(e.target.value);
@@ -323,6 +323,7 @@ export function VocabularyStudio({
                   { id: "hsk-1", label: "HSK 1 Lessons (1–12)" },
                   { id: "hsk-2", label: "HSK 2 Lessons (1–12)" },
                   { id: "hsk-3", label: "HSK 3 Lessons (1–12)" },
+                  { id: "hsk-4", label: "HSK 4 Lessons (1–4)" },
                   { id: "elementary-1", label: "Elementary I Lessons (1–30)" },
                 ] as const
               ).map((trackOpt) => (
@@ -337,7 +338,7 @@ export function VocabularyStudio({
                     setSelectedTrack(trackOpt.id);
                     setSelectedLesson("all");
                     if (trackOpt.id !== "all") {
-                      setSelectedLevel(1);
+                      setSelectedLevel("all");
                     }
                     setCardIndex(0);
                     setDeckPage(0);
@@ -440,7 +441,7 @@ export function VocabularyStudio({
                 </button>
                 <span aria-live="polite" className="min-w-28 text-center text-xs font-bold text-zinc-600" role="status">
                   Card {cardIndex + 1} / {filtered.length}
-                  {(mastery[currentCard.id] ?? 0) > 0 ? " · Mastered" : ""}
+                  {(mastery[currentCard.id] ?? 0) >= 5 ? " · Mastered" : ""}
                 </span>
                 <button
                   aria-label="Next flashcard"
@@ -498,7 +499,7 @@ export function VocabularyStudio({
                 type="button"
               >
                 <CheckCircle2 size={15} />
-                Mastered
+                I remembered this
               </button>
             </div>
           </div>
@@ -662,6 +663,7 @@ export function VocabularyStudio({
                 onClick={() => {
                   setQuizSelection(null);
                   setQuizIndex((prev) => (prev + 1) % filtered.length);
+                  setQuizRound(round => round + 1);
                 }}
                 style={{ backgroundColor: quizTheme.accent }}
                 type="button"

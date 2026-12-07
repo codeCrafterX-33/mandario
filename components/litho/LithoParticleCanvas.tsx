@@ -480,6 +480,8 @@ export function LithoParticleCanvas({
         anim.scrollTrigger?.kill();
         anim.kill();
       });
+      hitPlane.geometry.dispose();
+      hitPlane.material.dispose();
       dustGeo.dispose();
       dustMat.dispose();
       cloudGeo.dispose();

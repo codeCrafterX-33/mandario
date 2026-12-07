@@ -19,27 +19,30 @@ const request = (body: unknown) => new Request('http://localhost/api/learn/liste
 });
 
 async function loadRoute(userId: string | null, configured = true, existing: unknown = null, prior = false) {
-  const calls: { operation: string; data?: any }[] = [];
+  const calls: { operation: string; data?: Record<string, unknown> }[] = [];
   const route = await esmock.strict(path.join(root, 'app/api/learn/listening/route.ts'), {
     [path.join(root, 'lib/clerk-user-sync.ts')]: { syncCurrentClerkUser: async () => userId },
     [path.join(root, 'lib/env-flags.ts')]: { isClerkConfigured: () => configured, isDatabaseConfigured: () => configured },
     [path.join(root, 'lib/prismadb.ts')]: { prismadb: {
-      $transaction: async (work: Function) => {
+      $transaction: async (work: (transaction: ReturnType<typeof createTransaction>) => Promise<unknown>) => {
         calls.push({ operation: 'transaction' });
-        return work({
-          $executeRaw: async () => calls.push({ operation: 'lock' }),
-          listeningAttempt: {
-            findUnique: async () => existing,
-            findFirst: async () => prior ? {id: 'prior'} : null,
-            create: async ({ data }: { data: any }) => { calls.push({ operation: 'create', data }); return data; },
-            update: async ({ where, data }: { where: any; data: any }) => {
-              calls.push({ operation: 'update', data: { where, ...data } }); return { ...(existing as object), ...data };
-            },
-          },
-        });
+        return work(createTransaction());
       },
     } },
   });
+  function createTransaction() {
+    return {
+      $executeRaw: async () => calls.push({ operation: 'lock' }),
+      listeningAttempt: {
+        findUnique: async () => existing,
+        findFirst: async () => prior ? {id: 'prior'} : null,
+        create: async ({ data }: { data: Record<string, unknown> }) => { calls.push({ operation: 'create', data }); return data; },
+        update: async ({ where, data }: { where: Record<string, unknown>; data: Record<string, unknown> }) => {
+          calls.push({ operation: 'update', data: { where, ...data } }); return { ...(existing as object), ...data };
+        },
+      },
+    };
+  }
   return { route, calls };
 }
 
@@ -56,7 +59,7 @@ test('listening saves use the signed-in account and calculate the score server-s
   const { route, calls } = await loadRoute('learner-a');
   const response = await route.POST(request(submission));
   assert.equal(response.status, 200);
-  const saved = calls.find(call => call.operation === 'create')!.data;
+  const saved = calls.find(call => call.operation === 'create')!.data!;
   assert.equal(saved.userId, 'learner-a');
   assert.equal(saved.correctCount, episode.questions.length);
   assert.ok(saved.completedAt instanceof Date);
@@ -78,7 +81,7 @@ test('repeated listening saves update the same owned attempt without replacing f
   const { route, calls } = await loadRoute('learner-a', true, existing);
   const response = await route.POST(request({ ...submission, firstAnswers: [], nextQuestion: 0 }));
   assert.equal(response.status, 200);
-  const update = calls.find(call => call.operation === 'update')!.data;
+  const update = calls.find(call => call.operation === 'update')!.data!;
   assert.deepEqual(update.where, { id: existing.id, userId: 'learner-a' });
   assert.deepEqual(update.firstAnswers, existing.firstAnswers);
   assert.equal(update.nextQuestion, existing.nextQuestion);
@@ -90,10 +93,10 @@ test('measured API attempts derive independence and mark prior practice server-s
   const measured = { ...submission, measurementVersion: 1, listeningMeta: { ...emptyListening(), playedRatio: 1, normalRatio: 1, checkStarted: true } };
   const fresh = await loadRoute('learner-a');
   assert.equal((await fresh.route.POST(request(measured))).status, 200);
-  assert.equal(fresh.calls.find(c => c.operation === 'create')!.data.independentScore, episode.questions.length);
+  assert.equal(fresh.calls.find(c => c.operation === 'create')!.data!.independentScore, episode.questions.length);
   const repeat = await loadRoute('learner-a', true, null, true);
   assert.equal((await repeat.route.POST(request(measured))).status, 200);
-  const saved = repeat.calls.find(c => c.operation === 'create')!.data;
+  const saved = repeat.calls.find(c => c.operation === 'create')!.data!;
   assert.equal(saved.independentScore, null);
-  assert.equal(saved.listeningMeta.repeated, true);
+  assert.equal((saved.listeningMeta as {repeated: boolean}).repeated, true);
 });

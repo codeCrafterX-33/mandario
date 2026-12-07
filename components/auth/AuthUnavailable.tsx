@@ -6,8 +6,7 @@ export function AuthUnavailable() {
       <div className="w-full max-w-md rounded-3xl border border-zinc-200 bg-white p-8 shadow-sm">
         <h1 className="text-2xl font-black text-ink">Account access is unavailable</h1>
         <p className="mt-3 text-sm leading-6 text-zinc-600">
-          This Mandario instance needs Clerk configuration before you can sign in,
-          create an account, or open pages that require an account.
+          Sign-in is temporarily unavailable. Please try again later.
         </p>
         <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href="/" prefetch={false}>
           Back to Mandario

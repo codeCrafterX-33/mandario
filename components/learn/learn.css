@@ -815,6 +815,7 @@
 
 .learn-tones button[aria-pressed="true"],
 .learn-controls button[aria-pressed="true"],
+.learn-controls button[role="tab"][aria-selected="true"],
 .learn-phrase-card[aria-pressed="true"] {
   background: #f6dfac;
   border-color: #28261f;

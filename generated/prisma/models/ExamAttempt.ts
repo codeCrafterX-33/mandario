@@ -361,6 +361,7 @@ export type ExamAttemptOrderByWithRelationInput = {
 
 export type ExamAttemptWhereUniqueInput = Prisma.AtLeast<{
   id?: string
+  userId_examId?: Prisma.ExamAttemptUserIdExamIdCompoundUniqueInput
   AND?: Prisma.ExamAttemptWhereInput | Prisma.ExamAttemptWhereInput[]
   OR?: Prisma.ExamAttemptWhereInput[]
   NOT?: Prisma.ExamAttemptWhereInput | Prisma.ExamAttemptWhereInput[]
@@ -383,7 +384,7 @@ export type ExamAttemptWhereUniqueInput = Prisma.AtLeast<{
   updatedAt?: Prisma.DateTimeFilter<"ExamAttempt"> | Date | string
   user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
   exam?: Prisma.XOR<Prisma.ExamScalarRelationFilter, Prisma.ExamWhereInput>
-}, "id">
+}, "id" | "userId_examId">
 
 export type ExamAttemptOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
@@ -596,6 +597,11 @@ export type IntNullableListFilter<$PrismaModel = never> = {
   hasEvery?: number[] | Prisma.ListIntFieldRefInput<$PrismaModel>
   hasSome?: number[] | Prisma.ListIntFieldRefInput<$PrismaModel>
   isEmpty?: boolean
+}
+
+export type ExamAttemptUserIdExamIdCompoundUniqueInput = {
+  userId: string
+  examId: string
 }
 
 export type ExamAttemptCountOrderByAggregateInput = {

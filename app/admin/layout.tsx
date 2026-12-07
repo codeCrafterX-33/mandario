@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { requireAdmin } from "@/lib/admin-auth";
 
+export const metadata = { robots: { index: false, follow: false } };
+
 const navLinks = [
   { href: "/admin", label: "Overview" },
   { href: "/admin/exams", label: "HSK Exams" },

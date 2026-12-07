@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- Exam review crops use authenticated media URLs and variable intrinsic dimensions; preserve direct requests and natural sizing. */
 "use client";
 
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";

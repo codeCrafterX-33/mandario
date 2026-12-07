@@ -1,0 +1,917 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-friends-who-stay",
+  "number": 2,
+  "unitNumber": 1,
+  "title": "Friends you can count on",
+  "chinese": "真正的朋友",
+  "pinyin": "zhēn zhèng de péng you",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Talk about lasting friendships: keeping in touch, clearing up misunderstandings, and supporting one another through busy seasons.",
+  "goals": [
+    "Use 正好 for lucky timing and 差不多 for close estimates.",
+    "Contrast expectations using 尽管 and 却.",
+    "Link balanced or contrasting ideas cleanly with 而."
+  ],
+  "words": [
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēn zhèng",
+      "meaning": "true; genuine",
+      "hint": "Placed before a noun (often with 的) to emphasize authenticity.",
+      "pos": "adj.",
+      "example": {
+        "zh": "真正的朋友会在你困难的时候帮你。",
+        "pinyin": "zhēn zhèng de péng you huì zài nǐ kùn nan de shí hou bāng nǐ。",
+        "en": "A true friend helps you when things are difficult."
+      }
+    },
+    {
+      "hanzi": "友谊",
+      "pinyin": "yǒu yì",
+      "meaning": "friendship",
+      "hint": "More formal and enduring than simply saying 朋友关系.",
+      "pos": "n.",
+      "example": {
+        "zh": "时间越长，我们的友谊越深。",
+        "pinyin": "shí jiān yuè cháng， wǒ men de yǒu yì yuè shēn。",
+        "en": "The longer time goes on, the deeper our friendship becomes."
+      }
+    },
+    {
+      "hanzi": "联系",
+      "pinyin": "lián xì",
+      "meaning": "contact; keep in touch",
+      "hint": "Often used with 经常 or 保持.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "毕业以后，我们一直保持联系。",
+        "pinyin": "bì yè yǐ hòu， wǒ men yì zhí bǎo chí lián xì。",
+        "en": "After graduating, we have stayed in touch the whole time."
+      }
+    },
+    {
+      "hanzi": "聚会",
+      "pinyin": "jù huì",
+      "meaning": "get-together; gathering",
+      "hint": "Used for reunions or casual gatherings of friends.",
+      "pos": "n./v.",
+      "example": {
+        "zh": "周末老同学们打算一起聚会。",
+        "pinyin": "zhōu mò lǎo tóng xué men dǎ suàn yì qǐ jù huì。",
+        "en": "Old classmates plan to have a get-together this weekend."
+      }
+    },
+    {
+      "hanzi": "适应",
+      "pinyin": "shì yìng",
+      "meaning": "adapt to; get used to",
+      "hint": "Takes a new environment, pace, or climate as its object.",
+      "pos": "v.",
+      "example": {
+        "zh": "刚到新城市时，我花了一个月才适应。",
+        "pinyin": "gāng dào xīn chéng shì shí， wǒ huā le yí gè yuè cái shì yìng。",
+        "en": "When I first arrived in the new city, it took me a month to adapt."
+      }
+    },
+    {
+      "hanzi": "平时",
+      "pinyin": "píng shí",
+      "meaning": "usually; in ordinary times",
+      "hint": "Contrasts everyday routines with special occasions.",
+      "pos": "n.",
+      "example": {
+        "zh": "他平时很忙，但周末一定会陪朋友。",
+        "pinyin": "tā píng shí hěn máng， dàn zhōu mò yí dìng huì péi péng you。",
+        "en": "He is usually very busy, but he always spends time with friends on weekends."
+      }
+    },
+    {
+      "hanzi": "正好",
+      "pinyin": "zhèng hǎo",
+      "meaning": "just right; happen to",
+      "hint": "Can be an adjective (fits right) or adverb (just happen to).",
+      "pos": "adj./adv.",
+      "example": {
+        "zh": "你来得正好，我们刚准备好晚饭。",
+        "pinyin": "nǐ lái de zhèng hǎo， wǒ men gāng zhǔn bèi hǎo wǎn fàn。",
+        "en": "You arrived just in time; we just finished preparing dinner."
+      }
+    },
+    {
+      "hanzi": "差不多",
+      "pinyin": "chà bu duō",
+      "meaning": "almost; about the same",
+      "hint": "Works as an adjective (“about the same”) or adverb (“nearly”).",
+      "pos": "adj./adv.",
+      "example": {
+        "zh": "我们俩的爱好差不多。",
+        "pinyin": "wǒ men liǎ de ài hào chà bu duō。",
+        "en": "The two of us have pretty much the same hobbies."
+      }
+    },
+    {
+      "hanzi": "尽管",
+      "pinyin": "jǐn guǎn",
+      "meaning": "even though; although",
+      "hint": "Often paired with 但是, 可是, or 却 in the next clause.",
+      "pos": "conj.",
+      "example": {
+        "zh": "尽管很久没见，我们一聊起来还是很熟悉。",
+        "pinyin": "jǐn guǎn hěn jiǔ méi jiàn， wǒ men yì liáo qǐ lái hái shì hěn shú xī。",
+        "en": "Even though we had not seen each other for a long time, once we started talking it still felt completely familiar."
+      }
+    },
+    {
+      "hanzi": "却",
+      "pinyin": "què",
+      "meaning": "yet; however",
+      "hint": "An adverb placed AFTER the subject and before the verb.",
+      "pos": "adv.",
+      "example": {
+        "zh": "他们平时联系不多，感情却很深。",
+        "pinyin": "tā men píng shí lián xì bù duō， gǎn qíng què hěn shēn。",
+        "en": "They do not contact each other often, yet their bond is deep."
+      }
+    },
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "meaning": "and yet; while; whereas",
+      "hint": "Connects two balanced qualities or contrasts two subjects.",
+      "pos": "conj.",
+      "example": {
+        "zh": "我喜欢喝茶，而他更喜欢喝咖啡。",
+        "pinyin": "wǒ xǐ huan hē chá， ér tā gèng xǐ huan hē kā fēi。",
+        "en": "I like drinking tea, whereas he prefers drinking coffee."
+      }
+    },
+    {
+      "hanzi": "互相",
+      "pinyin": "hù xiāng",
+      "meaning": "mutually; each other",
+      "hint": "Placed before a two-syllable verb such as 帮助 or 支持.",
+      "pos": "adv.",
+      "example": {
+        "zh": "好朋友应该互相支持。",
+        "pinyin": "hǎo péng you yīng gāi hù xiāng zhī chí。",
+        "en": "Good friends should support one another."
+      }
+    },
+    {
+      "hanzi": "熟悉",
+      "pinyin": "shú xī",
+      "meaning": "familiar; know well",
+      "hint": "Can take a place, topic, or person as its object.",
+      "pos": "v./adj.",
+      "example": {
+        "zh": "我对这条街道非常熟悉。",
+        "pinyin": "wǒ duì zhè tiáo jiē dào fēi cháng shú xī。",
+        "en": "I know this street very well."
+      }
+    },
+    {
+      "hanzi": "友好",
+      "pinyin": "yǒu hǎo",
+      "meaning": "friendly; amicable",
+      "hint": "Describes people, neighbors, or relations.",
+      "pos": "adj.",
+      "example": {
+        "zh": "新邻居对我们非常友好。",
+        "pinyin": "xīn lín jū duì wǒ men fēi cháng yǒu hǎo。",
+        "en": "The new neighbors are very friendly toward us."
+      }
+    },
+    {
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "meaning": "accompany; keep company",
+      "hint": "Pattern: 陪 + someone + action.",
+      "pos": "v.",
+      "example": {
+        "zh": "谢谢你今天陪我去医院。",
+        "pinyin": "xiè xie nǐ jīn tiān péi wǒ qù yī yuàn。",
+        "en": "Thank you for accompanying me to the hospital today."
+      }
+    },
+    {
+      "hanzi": "打招呼",
+      "pinyin": "dǎ zhāo hu",
+      "meaning": "greet; say hello",
+      "hint": "Use 跟 / 和 + someone + 打招呼.",
+      "pos": "v.",
+      "example": {
+        "zh": "路上看见老朋友，我马上走过去打招呼。",
+        "pinyin": "lù shàng kàn jiàn lǎo péng you， wǒ mǎ shàng zǒu guò qù dǎ zhāo hu。",
+        "en": "Seeing an old friend on the street, I walked right over to say hello."
+      }
+    },
+    {
+      "hanzi": "开玩笑",
+      "pinyin": "kāi wán xiào",
+      "meaning": "joke; kid around",
+      "hint": "Separable verb: 开了一个玩笑.",
+      "pos": "v.",
+      "example": {
+        "zh": "别生气，我只是跟你开玩笑。",
+        "pinyin": "bié shēng qì， wǒ zhǐ shì gēn nǐ kāi wán xiào。",
+        "en": "Do not be angry; I was only joking with you."
+      }
+    },
+    {
+      "hanzi": "笑话",
+      "pinyin": "xiào hua",
+      "meaning": "joke; funny story",
+      "hint": "Use 讲笑话 for telling a joke.",
+      "pos": "n.",
+      "example": {
+        "zh": "他讲的笑话把大家都逗笑了。",
+        "pinyin": "tā jiǎng de xiào hua bǎ dà jiā dōu dòu xiào le。",
+        "en": "The joke he told made everyone laugh."
+      }
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dào qiàn",
+      "meaning": "apologize",
+      "hint": "Use 向 / 给 + someone + 道歉.",
+      "pos": "v.",
+      "example": {
+        "zh": "迟到了，我应该先向大家道歉。",
+        "pinyin": "chí dào le， wǒ yīng gāi xiān xiàng dà jiā dào qiàn。",
+        "en": "I am late; I should apologize to everyone first."
+      }
+    },
+    {
+      "hanzi": "原谅",
+      "pinyin": "yuán liàng",
+      "meaning": "forgive",
+      "hint": "Often paired with 请原谅我.",
+      "pos": "v.",
+      "example": {
+        "zh": "他诚实地道了歉，朋友很快就原谅了他。",
+        "pinyin": "tā chéng shí de dào le qiàn， péng you hěn kuài jiù yuán liàng le tā。",
+        "en": "He apologized honestly, and his friend quickly forgave him."
+      }
+    },
+    {
+      "hanzi": "误会",
+      "pinyin": "wù huì",
+      "meaning": "misunderstand; misunderstanding",
+      "hint": "Works as both verb and noun.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "说清楚以后，这个误会就解决了。",
+        "pinyin": "shuō qīng chu yǐ hòu， zhè gè wù huì jiù jiě jué le。",
+        "en": "Once we talked it through clearly, the misunderstanding was resolved."
+      }
+    },
+    {
+      "hanzi": "烦恼",
+      "pinyin": "fán nǎo",
+      "meaning": "worry; annoyance; feel troubled",
+      "hint": "Refers to nagging worries in daily life.",
+      "pos": "n./adj.",
+      "example": {
+        "zh": "遇到烦恼的时候，跟朋友聊聊会轻松很多。",
+        "pinyin": "yù dào fán nǎo de shí hou， gēn péng you liáo liao huì qīng sōng hěn duō。",
+        "en": "When you run into worries, chatting with a friend makes you feel much lighter."
+      }
+    },
+    {
+      "hanzi": "商量",
+      "pinyin": "shāng liang",
+      "meaning": "discuss; talk over",
+      "hint": "Use 跟 / 和 + someone + 商量.",
+      "pos": "v.",
+      "example": {
+        "zh": "这件事我得先和家人商量一下。",
+        "pinyin": "zhè jiàn shì wǒ děi xiān hé jiā rén shāng liang yí xià。",
+        "en": "I need to talk this over with my family first."
+      }
+    },
+    {
+      "hanzi": "主意",
+      "pinyin": "zhǔ yi",
+      "meaning": "idea; plan",
+      "hint": "Common in 好主意 (good idea) and 出主意 (offer an idea).",
+      "pos": "n.",
+      "example": {
+        "zh": "周末去公园野餐，真是个好主意。",
+        "pinyin": "zhōu mò qù gōng yuán yě cān， zhēn shì gè hǎo zhǔ yi。",
+        "en": "Having a picnic in the park this weekend is a really good idea."
+      }
+    },
+    {
+      "hanzi": "鼓励",
+      "pinyin": "gǔ lì",
+      "meaning": "encourage",
+      "hint": "Takes a person as object: 鼓励我继续努力.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "老师总是鼓励我们多开口说汉语。",
+        "pinyin": "lǎo shī zǒng shì gǔ lì wǒ men duō kāi kǒu shuō hàn yǔ。",
+        "en": "The teacher always encourages us to speak Mandarin more."
+      }
+    },
+    {
+      "hanzi": "支持",
+      "pinyin": "zhī chí",
+      "meaning": "support; back up",
+      "hint": "Applies to supporting a person, plan, or decision.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "不管你怎么决定，我都会支持你。",
+        "pinyin": "bù guǎn nǐ zěn me jué dìng， wǒ dōu huì zhī chí nǐ。",
+        "en": "No matter what you decide, I will support you."
+      }
+    },
+    {
+      "hanzi": "感谢",
+      "pinyin": "gǎn xiè",
+      "meaning": "thank; be grateful to",
+      "hint": "Warmer and slightly more formal than 谢谢.",
+      "pos": "v.",
+      "example": {
+        "zh": "非常感谢你一直以来的帮助。",
+        "pinyin": "fēi cháng gǎn xiè nǐ yì zhí yǐ lái de bāng zhù。",
+        "en": "Thank you very much for all your help along the way."
+      }
+    },
+    {
+      "hanzi": "邀请",
+      "pinyin": "yāo qǐng",
+      "meaning": "invite",
+      "hint": "Pattern: 邀请 + person + action.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "她邀请我们星期六去她家吃晚饭。",
+        "pinyin": "tā yāo qǐng wǒ men xīng qī liù qù tā jiā chī wǎn fàn。",
+        "en": "She invited us to her home for dinner on Saturday."
+      }
+    },
+    {
+      "hanzi": "咱们",
+      "pinyin": "zán men",
+      "meaning": "we / us (including the listener)",
+      "hint": "Warm spoken inclusive “we”.",
+      "pos": "pron.",
+      "example": {
+        "zh": "咱们俩一起商量一下吧。",
+        "pinyin": "zán men liǎ yì qǐ shāng liang yí xià ba。",
+        "en": "Let the two of us talk it over together."
+      }
+    },
+    {
+      "hanzi": "俩",
+      "pinyin": "liǎ",
+      "meaning": "two (people); both",
+      "hint": "Already includes 个—never say 俩个.",
+      "pos": "num.",
+      "example": {
+        "zh": "我们俩认识快十年了。",
+        "pinyin": "wǒ men liǎ rèn shi kuài shí nián le。",
+        "en": "The two of us have known each other for almost ten years."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l2-g1",
+      "title": "Just right / happen to: 正好",
+      "formula": "Subject + 正好 + Verb  /  … + 得 + 正好",
+      "summary": "正好 works as an adjective meaning “just the right size/time/amount” and as an adverb meaning “happen to” when two events line up conveniently.",
+      "examples": [
+        {
+          "zh": "我正好也要去图书馆，咱们一起走吧。",
+          "pinyin": "wǒ zhèng hǎo yě yào qù tú shū guǎn， zán men yì qǐ zǒu ba。",
+          "en": "I happen to be heading to the library too; let us go together."
+        },
+        {
+          "zh": "这件衬衫的大小正好。",
+          "pinyin": "zhè jiàn chèn shān de dà xiǎo zhèng hǎo。",
+          "en": "The size of this shirt is just right."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l2-g2",
+      "title": "Almost / about the same: 差不多",
+      "formula": "A 和 B + 差不多  /  差不多 + quantity / verb",
+      "summary": "As an adjective, 差不多 means “about the same” or “not far off.” As an adverb before a number or verb phrase, it means “almost” or “nearly.”",
+      "examples": [
+        {
+          "zh": "我们俩的看法差不多。",
+          "pinyin": "wǒ men liǎ de kàn fǎ chà bu duō。",
+          "en": "The two of us have pretty much the same view."
+        },
+        {
+          "zh": "聚会差不多七点开始。",
+          "pinyin": "jù huì chà bu duō qī diǎn kāi shǐ。",
+          "en": "The gathering starts at about seven o’clock."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l2-g3",
+      "title": "Even though: 尽管",
+      "formula": "尽管 + fact，但是 / 可是 / 还是 / 却 + contrasting result",
+      "summary": "尽管 introduces an actual fact (“even though / although”), similar to 虽然, and pairs with 但是, 可是, 还是, or 却 in the following clause.",
+      "examples": [
+        {
+          "zh": "尽管平时很忙，他还是经常和老朋友联系。",
+          "pinyin": "jǐn guǎn píng shí hěn máng， tā hái shì jīng cháng hé lǎo péng you lián xì。",
+          "en": "Even though he is usually busy, he still keeps in touch with old friends often."
+        },
+        {
+          "zh": "尽管发生了小误会，两个人的友谊却没有变。",
+          "pinyin": "jǐn guǎn fā shēng le xiǎo wù huì， liǎng gè rén de yǒu yì què méi yǒu biàn。",
+          "en": "Although a small misunderstanding happened, their friendship did not change."
+        }
+      ],
+      "watchOut": "Unlike 即使 (hypothetical “even if”), 尽管 introduces a real, existing situation."
+    },
+    {
+      "id": "hsk4-l2-g4",
+      "title": "Yet / however: 却",
+      "formula": "Clause 1，Subject + 却 + Verb / Adjective",
+      "summary": "却 expresses an unexpected contrast (“yet / however”). Because 却 is an adverb rather than a conjunction, it must stand AFTER the subject and directly before the verb or adjective.",
+      "examples": [
+        {
+          "zh": "他们平时很少见面，感情却非常深。",
+          "pinyin": "tā men píng shí hěn shǎo jiàn miàn， gǎn qíng què fēi cháng shēn。",
+          "en": "They rarely meet in ordinary times, yet their bond is very deep."
+        },
+        {
+          "zh": "外面很冷，屋里却很暖和。",
+          "pinyin": "wài miàn hěn lěng， wū lǐ què hěn nuǎn huo。",
+          "en": "It is cold outside, yet warm inside."
+        }
+      ],
+      "watchOut": "Never put 却 in front of the subject; say 他却没有来, not 却他没有来."
+    },
+    {
+      "id": "hsk4-l2-g5",
+      "title": "Linking contrast or balance: 而",
+      "formula": "Clause A，而 + Clause B",
+      "summary": "而 smoothly connects two clauses that either contrast with each other (“whereas / while”) or balance two complementary qualities (“and yet / as well as”).",
+      "examples": [
+        {
+          "zh": "他喜欢热闹的聚会，而我更喜欢安静地聊天。",
+          "pinyin": "tā xǐ huan rè nao de jù huì， ér wǒ gèng xǐ huan ān jìng de liáo tiān。",
+          "en": "He enjoys lively gatherings, whereas I prefer chatting quietly."
+        },
+        {
+          "zh": "这位老师友好而耐心。",
+          "pinyin": "zhè wèi lǎo shī yǒu hǎo ér nài xīn。",
+          "en": "This teacher is friendly and patient."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "No measure word after 俩",
+    "tipBody": "我们俩。两个人。",
+    "tipAudioText": "我们俩。两个人。",
+    "tipAudioPinyin": "Wǒmen liǎ. Liǎng gè rén.",
+    "tipAudioEnglish": "The two of us. Two people.",
+    "items": [
+      {
+        "id": "hsk4-l2-sound1",
+        "label": "the two of us",
+        "badge": "1",
+        "chinese": "我们俩",
+        "pinyin": "wǒ men liǎ",
+        "meaning": "the two of us",
+        "hint": "Dip clearly into third tone on 俩—never add 个 after it."
+      },
+      {
+        "id": "hsk4-l2-sound2",
+        "label": "even though",
+        "badge": "2",
+        "chinese": "尽管",
+        "pinyin": "jǐn guǎn",
+        "meaning": "even though",
+        "hint": "Two third tones in a row: 尽 shifts up to a rising second tone."
+      },
+      {
+        "id": "hsk4-l2-sound3",
+        "label": "discuss",
+        "badge": "3",
+        "chinese": "商量",
+        "pinyin": "shāng liang",
+        "meaning": "talk over",
+        "hint": "Keep 量 light and neutral in conversational speech."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "尽管 + real obstacle，Subject + 却 + surprising outcome",
+    "slots": [
+      {
+        "id": "obstacle",
+        "label": "What obstacle?",
+        "options": [
+          { "zh": "很久没见面", "pinyin": "hěn jiǔ méi jiàn miàn", "en": "we have not met for a long time" },
+          { "zh": "平时工作很忙", "pinyin": "píng shí gōng zuò hěn máng", "en": "work is usually very busy" }
+        ]
+      },
+      {
+        "id": "outcome",
+        "label": "What stays true?",
+        "options": [
+          { "zh": "友谊却一直没变", "pinyin": "yǒu yì què yì zhí méi biàn", "en": "our friendship has never changed" },
+          { "zh": "联系却从来没断", "pinyin": "lián xì què cóng lái méi duàn", "en": "we have never lost touch" }
+        ]
+      }
+    ],
+    "zhTemplate": "尽管{obstacle}，我们的{outcome}。",
+    "pinyinTemplate": "jǐn guǎn {obstacle}， wǒ men de {outcome}。",
+    "enTemplate": "Even though {obstacle}, {outcome}.",
+    "noteTitle": "Watch where 却 sits",
+    "noteBody": "Keep 却 right after the subject noun (友谊 or 联系) and before the verb."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Before a weekend reunion",
+      "setting": "Lin An calls to invite you to meet an old classmate.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "这周六老同学有个小聚会，你正好有空吗？",
+          "pinyin": "zhè zhōu liù lǎo tóng xué yǒu gè xiǎo jù huì， nǐ zhèng hǎo yǒu kòng ma？",
+          "english": "Old classmates are having a small get-together this Saturday—do you happen to be free?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "正好有空！谢谢你邀请我，咱们俩差不多一年没见面了。",
+          "pinyin": "zhèng hǎo yǒu kòng！ xiè xie nǐ yāo qǐng wǒ， zán men liǎ chà bu duō yì nián méi jiàn miàn le。",
+          "english": "I happen to be free! Thank you for inviting me—the two of us have not seen each other for almost a year.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "是啊，尽管平时大家都很忙，联系却一直没停。",
+          "pinyin": "shì a， jǐn guǎn píng shí dà jiā dōu hěn máng， lián xì què yì zhí méi tíng。",
+          "english": "True. Even though everyone is usually busy, we have still kept in touch."
+        },
+        {
+          "speaker": "You",
+          "chinese": "真正的朋友就是这样，有烦恼的时候也能互相支持。",
+          "pinyin": "zhēn zhèng de péng you jiù shì zhè yàng， yǒu fán nǎo de shí hou yě néng hù xiāng zhī chí。",
+          "english": "That is what true friends are like—supporting one another even when worries come up.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Clearing up a small misunderstanding",
+      "setting": "Gao Ming apologizes after missing a message.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "昨天我没及时回你消息，真的很抱歉，希望你原谅我。",
+          "pinyin": "zuó tiān wǒ méi jí shí huí nǐ xiāo xi， zhēn de hěn bào qiàn， xī wàng nǐ yuán liàng wǒ。",
+          "english": "I did not reply to your message in time yesterday—I am really sorry and hope you forgive me."
+        },
+        {
+          "speaker": "You",
+          "chinese": "别这么客气，我没生气，刚才只是有点儿误会。",
+          "pinyin": "bié zhè me kè qi， wǒ méi shēng qì， gāng cái zhǐ shì yǒu diǎn er wù huì。",
+          "english": "Do not be so formal—I am not upset; it was just a small misunderstanding earlier.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "那就好。你喜欢喝茶，而我买了两杯果汁，咱们边喝边商量周末的主意吧。",
+          "pinyin": "nà jiù hǎo。 nǐ xǐ huan hē chá， ér wǒ mǎi le liǎng bēi guǒ zhī， zán men biān hē biān shāng liang zhōu mò de zhǔ yi ba。",
+          "english": "That is a relief. You like tea, whereas I bought two cups of juice—let us drink and talk over our weekend ideas."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好主意！有你陪着商量，我放心多了。",
+          "pinyin": "hǎo zhǔ yi！ yǒu nǐ péi zhe shāng liang， wǒ fàng xīn duō le。",
+          "english": "Great idea! Having you here to talk it over puts my mind much more at ease.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "这周六老同学有个小聚会，你正好有空吗？",
+      "pinyin": "zhè zhōu liù lǎo tóng xué yǒu gè xiǎo jù huì， nǐ zhèng hǎo yǒu kòng ma？",
+      "english": "Old classmates are having a small get-together this Saturday—do you happen to be free?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "正好有空！谢谢你邀请我，咱们俩差不多一年没见面了。",
+      "pinyin": "zhèng hǎo yǒu kòng！ xiè xie nǐ yāo qǐng wǒ， zán men liǎ chà bu duō yì nián méi jiàn miàn le。",
+      "english": "I happen to be free! Thank you for inviting me—the two of us have not seen each other for almost a year.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "是啊，尽管平时大家都很忙，联系却一直没停。",
+      "pinyin": "shì a， jǐn guǎn píng shí dà jiā dōu hěn máng， lián xì què yì zhí méi tíng。",
+      "english": "True. Even though everyone is usually busy, we have still kept in touch."
+    },
+    {
+      "speaker": "You",
+      "chinese": "真正的朋友就是这样，有烦恼的时候也能互相支持。",
+      "pinyin": "zhēn zhèng de péng you jiù shì zhè yàng， yǒu fán nǎo de shí hou yě néng hù xiāng zhī chí。",
+      "english": "That is what true friends are like—supporting one another even when worries come up.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk4-l2-b1",
+      "prompt": "Say: I happen to be going to the library too.",
+      "english": "I happen to be going to the library too.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "正好", "pinyin": "zhèng hǎo" },
+        { "zh": "也要", "pinyin": "yě yào" },
+        { "zh": "去图书馆。", "pinyin": "qù tú shū guǎn。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "Place 正好 after the subject 我 to express convenient coincidence."
+    },
+    {
+      "id": "hsk4-l2-b2",
+      "prompt": "Say: Even though they rarely meet, their friendship is very good.",
+      "english": "Even though they rarely meet, their friendship is very good.",
+      "tokens": [
+        { "zh": "尽管", "pinyin": "jǐn guǎn" },
+        { "zh": "很少见面，", "pinyin": "hěn shǎo jiàn miàn，" },
+        { "zh": "他们的友谊", "pinyin": "tā men de yǒu yì" },
+        { "zh": "却", "pinyin": "què" },
+        { "zh": "很好。", "pinyin": "hěn hǎo。" }
+      ],
+      "answerOrder": [0, 1, 2, 3, 4],
+      "explanation": "尽管 opens the concessive clause, and 却 stands after the subject 他们的友谊."
+    },
+    {
+      "id": "hsk4-l2-b3",
+      "prompt": "Say: I like drinking tea, whereas he likes drinking coffee.",
+      "english": "I like drinking tea, whereas he likes drinking coffee.",
+      "tokens": [
+        { "zh": "我喜欢喝茶，", "pinyin": "wǒ xǐ huan hē chá，" },
+        { "zh": "而", "pinyin": "ér" },
+        { "zh": "他", "pinyin": "tā" },
+        { "zh": "喜欢喝咖啡。", "pinyin": "xǐ huan hē kā fēi。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "而 cleanly links the two contrasting preferences."
+    },
+    {
+      "id": "hsk4-l2-b4",
+      "prompt": "Say: The two of us have about the same hobbies.",
+      "english": "The two of us have about the same hobbies.",
+      "tokens": [
+        { "zh": "咱们俩", "pinyin": "zán men liǎ" },
+        { "zh": "的爱好", "pinyin": "de ài hào" },
+        { "zh": "差不多。", "pinyin": "chà bu duō。" }
+      ],
+      "answerOrder": [0, 1, 2],
+      "explanation": "咱们俩 means “the two of us,” and 差不多 serves as the predicate “about the same.”"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk4-l2-e1",
+      "kind": "fill-blank",
+      "badge": "Word order",
+      "prompt": "Choose the word that fits after the subject to show contrast.",
+      "sentenceBefore": "虽然外面在下雨，他",
+      "sentenceAfter": "还是准时来了。",
+      "englishHint": "Although it is raining outside, he still came on time.",
+      "options": [
+        { "text": "却", "explanation": "却 sits after the subject 他 to emphasize contrast." },
+        { "text": "尽管", "explanation": "尽管 starts the first clause, not the second." },
+        { "text": "俩", "explanation": "俩 means two people and does not connect clauses." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l2-e2",
+      "kind": "fill-blank",
+      "badge": "Vocabulary",
+      "prompt": "Choose the right word to complete the invitation.",
+      "sentenceBefore": "你来得",
+      "sentenceAfter": "，聚会马上就要开始了。",
+      "englishHint": "You arrived just in time; the gathering is about to start.",
+      "options": [
+        { "text": "平时", "explanation": "平时 means usually, not “just in time.”" },
+        { "text": "正好", "explanation": "来得正好 means “arrived at just the right moment.”" },
+        { "text": "误会", "explanation": "误会 means misunderstanding." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l2-e3",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen to the clip. What do the speakers agree to do?",
+      "audioText": "咱们俩先商量一下周末聚会的主意吧。",
+      "options": [
+        { "text": "Cancel the weekend trip", "explanation": "Nothing is being canceled." },
+        { "text": "Apologize to a neighbor", "explanation": "Apologizing is not mentioned." },
+        { "text": "Discuss ideas for the weekend gathering", "explanation": "商量…聚会的主意 means talk over ideas for the gathering." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l2-e4",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen carefully. How does the speaker feel about the new city now?",
+      "audioText": "刚来的时候不太熟悉，现在我已经适应了。",
+      "options": [
+        { "text": "They have adapted to it now.", "explanation": "已经适应了 means they have already adapted." },
+        { "text": "They still want to leave immediately.", "explanation": "Leaving is not mentioned." },
+        { "text": "They have not met any friends yet.", "explanation": "Friends are not mentioned here." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l2-e5",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "Your friend apologizes for arriving ten minutes late.",
+      "speakerLine": "真不好意思，我来晚了，向你道歉。",
+      "englishHint": "Accept the apology warmly and say you just arrived too.",
+      "options": [
+        { "text": "我喜欢开玩笑。", "explanation": "Saying you like joking does not respond to an apology." },
+        { "text": "没关系，我也刚到，你来得正好。", "explanation": "Reassures your friend and uses 正好 naturally." },
+        { "text": "咱们俩个一起走。", "explanation": "Never add 个 after 俩." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l2-e6",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A friend asks why you two stay so close even after moving apart.",
+      "speakerLine": "你们不住在一个城市，怎么感情还这么好？",
+      "englishHint": "Say that although you are busy, you keep in touch and support each other.",
+      "options": [
+        { "text": "因为我们从来不打招呼。", "explanation": "Never greeting each other contradicts staying close." },
+        { "text": "因为我们有很多烦恼。", "explanation": "Having worries does not explain why a friendship stays strong." },
+        { "text": "尽管平时很忙，我们还是经常联系，互相支持。", "explanation": "Natural HSK 4 answer using 尽管, 平时, 联系, and 互相支持." }
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk4-l2-q1",
+      "prompt": "Which sentence places 却 in the correct position?",
+      "options": [
+        { "text": "虽然他平时很忙，他却经常陪朋友。", "explanation": "却 is an adverb and belongs right after the subject 他." },
+        { "text": "虽然他平时很忙，却他经常陪朋友。", "explanation": "却 cannot stand in front of the subject 他." },
+        { "text": "却虽然他平时很忙，他经常陪朋友。", "explanation": "却 belongs in the contrasting second clause, not before 虽然." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l2-q2",
+      "prompt": "Choose the correct phrase for “the two of us.”",
+      "options": [
+        { "text": "我们俩个人", "explanation": "俩 already includes the measure word 个." },
+        { "text": "咱们俩", "explanation": "咱们俩 is natural and needs no extra measure word." },
+        { "text": "俩个咱们", "explanation": "Do not put 俩个 before 咱们." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l2-q3",
+      "prompt": "What does 差不多 mean in 我们认识差不多十年了？",
+      "options": [
+        { "text": "Not very well", "explanation": "Before a number, 差不多 means “almost / about.”" },
+        { "text": "Less than a week", "explanation": "The sentence says 十年 (ten years)." },
+        { "text": "Almost ten years", "explanation": "差不多 before a quantity means “nearly / about.”" }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l2-q4",
+      "prompt": "Which sentence uses 正好 to describe lucky coincidence?",
+      "options": [
+        { "text": "我正好也要去车站，一起走吧。", "explanation": "正好 before the verb means “happen to.”" },
+        { "text": "我正好从来没去过。", "explanation": "正好 does not combine naturally with 从来没." },
+        { "text": "正好尽管下雨了。", "explanation": "正好 cannot precede 尽管 like this." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l2-q5",
+      "prompt": "What is the role of 而 in 我喜欢安静，而他喜欢运动？",
+      "options": [
+        { "text": "It marks a past action.", "explanation": "而 is a conjunction, not an aspect marker." },
+        { "text": "It contrasts the two people’s preferences.", "explanation": "而 links the two contrasting clauses cleanly (“whereas”)." },
+        { "text": "It turns the sentence into a question.", "explanation": "The sentence is a statement, not a question." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l2-q6",
+      "prompt": "If someone says 别生气，我只是跟你开玩笑, what are they telling you?",
+      "options": [
+        { "text": "They want to invite you to dinner.", "explanation": "开玩笑 means joking, not inviting to dinner." },
+        { "text": "They are moving to a new city.", "explanation": "Moving is not mentioned." },
+        { "text": "They were only joking with you.", "explanation": "开玩笑 means to joke or kid around." }
+      ],
+      "answer": 2
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "互",
+      "pinyin": "hù",
+      "meaning": "mutual; each other",
+      "focus": "Two interlocked hooks framed by top and bottom horizontal bars.",
+      "strokeNote": "Top bar, left turning bend, right turning hook, then close cleanly with the wide bottom bar.",
+      "paths": [
+        "M42 40 L158 40",
+        "M80 42 L62 114 L134 114",
+        "M74 78 L142 78 L122 158",
+        "M30 160 L170 160"
+      ]
+    },
+    {
+      "hanzi": "却",
+      "pinyin": "què",
+      "meaning": "yet; however",
+      "focus": "Left 去 balanced with right sealing radical 卩.",
+      "strokeNote": "Write 去 compactly on the left, then the horizontal-turn hook and long vertical stroke of 卩 on the right.",
+      "paths": [
+        "M40 62 L100 62",
+        "M70 30 L70 96",
+        "M32 98 L108 98",
+        "M70 100 L44 148 L98 136",
+        "M90 120 L106 156",
+        "M124 44 L164 44 L160 132 L144 120",
+        "M124 46 L124 174"
+      ]
+    },
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "meaning": "and yet; whereas",
+      "focus": "Top bar, short left flick, wide box, and two inner verticals.",
+      "strokeNote": "Keep the two inner verticals evenly spaced inside the lower frame.",
+      "paths": [
+        "M34 42 L166 42",
+        "M100 44 L88 78",
+        "M42 80 L42 162",
+        "M42 82 L158 82 L158 162 L142 150",
+        "M80 84 L80 156",
+        "M120 84 L120 156"
+      ]
+    },
+    {
+      "hanzi": "友",
+      "pinyin": "yǒu",
+      "meaning": "friend; friendly",
+      "focus": "Wide horizontal, long sweeping left stroke, and 又 underneath.",
+      "strokeNote": "Sweep the second stroke past the center so 又 sits comfortably underneath.",
+      "paths": [
+        "M38 64 L164 64",
+        "M98 30 L42 164",
+        "M82 102 L144 102 L82 166",
+        "M86 112 L160 168"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "你来得正好，咱们一起商量一下。",
+      "pinyin": "nǐ lái de zhèng hǎo， zán men yì qǐ shāng liang yí xià。",
+      "english": "You arrived just in time; let us talk it over together.",
+      "context": "Welcome a friend whose timing fits your plans."
+    },
+    {
+      "chinese": "尽管平时很忙，我们却一直保持联系。",
+      "pinyin": "jǐn guǎn píng shí hěn máng， wǒ men què yì zhí bǎo chí lián xì。",
+      "english": "Even though we are usually busy, we have always kept in touch.",
+      "context": "Describe a steady, lasting friendship."
+    }
+  ],
+  "steps": [
+    { "id": "hsk4-l2-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 俩, tone sandhi in 尽管, and neutral tones." },
+    { "id": "hsk4-l2-words", "kind": "words", "title": "Words for friendship", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l2-grammar", "kind": "grammar", "title": "Timing and contrast", "eyebrow": "3 · Guided practice", "intro": "Master 正好, 差不多, 尽管, 却, and 而." },
+    { "id": "hsk4-l2-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Pair 尽管 and 却 to express lasting connections." },
+    { "id": "hsk4-l2-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l2-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l2-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l2-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l2-challenge", "kind": "challenge", "title": "Lesson 2 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

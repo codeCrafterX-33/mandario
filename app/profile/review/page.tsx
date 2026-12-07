@@ -1,9 +1,11 @@
+import { parsePage } from "@/lib/pagination";
+import { PaginationLinks } from "@/components/ui/PaginationLinks";
 import { QuestionBody } from "@/components/exam/QuestionBody";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
-import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
+import { getSnapshotQuestions, resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { storedQuestionSelect } from "@/lib/exam-questions";
 import { scoreExamAttempt } from "@/lib/exam-scoring";
 
@@ -12,11 +14,14 @@ import { prismadb } from "@/lib/prismadb";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Review Queue" };
 
-export default async function ReviewQueuePage() {
+export default async function ReviewQueuePage({ searchParams }: { searchParams: Promise<{ page?: string }> }) {
+  const page = parsePage((await searchParams).page);
   const userId = await syncCurrentClerkUser();
   if (!userId) redirect("/sign-in?redirect_url=/profile/review");
 
-  const attempts = await prismadb.examAttempt.findMany({
+  const rows = await prismadb.examAttempt.findMany({
+    take: 11,
+    skip: (page - 1) * 10,
     where: {
       userId,
       status: { in: ["SUBMITTED", "AUTO_SUBMITTED"] },
@@ -26,19 +31,24 @@ export default async function ReviewQueuePage() {
       id: true, answers: true, questionSnapshot: true, reviewQuestionIds: true,
       exam: {
         select: {
-          title: true,
-          questions: {
-            select: storedQuestionSelect,
-            orderBy: [{ createdAt: "asc" }, { id: "asc" }],
-          },
+          id: true, title: true,
         },
       },
     },
   });
+  const hasNext = rows.length > 10;
+  const attempts = rows.slice(0, 10);
+
+  const fallbackExamIds = [...new Set(attempts.filter(attempt => !getSnapshotQuestions(attempt.questionSnapshot)).map(attempt => attempt.exam.id))];
+  const fallbackQuestions = fallbackExamIds.length ? await prismadb.question.findMany({
+    where: { examId: { in: fallbackExamIds } },
+    select: { ...storedQuestionSelect, examId: true },
+    orderBy: [{ createdAt: "asc" }, { id: "asc" }],
+  }) : [];
 
   const items = attempts.flatMap((attempt) => {
     const scored = scoreExamAttempt(
-      resolveAttemptQuestions(attempt.questionSnapshot, attempt.exam.questions),
+      resolveAttemptQuestions(attempt.questionSnapshot, fallbackQuestions.filter(question => question.examId === attempt.exam.id)),
       getAttemptAnswers(attempt.answers),
     );
     return scored.questions
@@ -56,12 +66,12 @@ export default async function ReviewQueuePage() {
         <header>
           <h1 className="text-3xl font-black text-ink sm:text-4xl">Your review queue</h1>
           <p className="mt-3 text-sm leading-6 text-zinc-600">Revisit incorrect and flagged questions from your completed exams.</p>
-          <p className="mt-4 font-bold text-ink">{items.length} question{items.length === 1 ? "" : "s"} to revisit</p>
+          <p className="mt-4 font-bold text-ink">{items.length} question{items.length === 1 ? "" : "s"} to revisit on this page</p>
         </header>
         {items.length === 0 ? (
           <section className="rounded-3xl border border-dashed border-zinc-300 bg-white p-8">
-            <h2 className="text-lg font-bold text-ink">Your queue is clear</h2>
-            <p className="mt-3 text-sm leading-6 text-zinc-600">Complete an exam to see questions you missed or marked for review.</p>
+            <h2 className="text-lg font-bold text-ink">No review questions on this page</h2>
+            <p className="mt-3 text-sm leading-6 text-zinc-600">Use the page links to browse other completed exams, or complete an exam to add review questions.</p>
             <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href="/hsk-exams" prefetch={false}>Browse exams →</Link>
           </section>
         ) : items.map((item) => (
@@ -76,6 +86,7 @@ export default async function ReviewQueuePage() {
           </article>
         ))}
       </div>
+      <PaginationLinks page={page} hasNext={hasNext} href="/profile/review" />
     </main>
   );
 }

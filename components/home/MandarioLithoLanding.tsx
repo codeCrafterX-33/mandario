@@ -1,12 +1,24 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { Fragment, useEffect, useRef } from "react";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import { LithoParticleCanvas } from "@/components/litho/LithoParticleCanvas";
 import { useFitHeroTitle } from "@/components/litho/useFitHeroTitle";
+
+function MarqueeItems({ items }: { items: { label: string; role: string; href: string; outline: boolean }[] }) {
+  return Array.from({ length: 4 }, (_, copy) => <Fragment key={copy}>
+    {items.map(item => <span className="litho-member" key={item.label} aria-hidden={copy > 0 ? true : undefined}>
+      <span className="litho-who">
+        <span className={item.outline ? "litho-text-outline" : undefined}>{item.label}</span>
+        <span className="litho-role">{item.role}</span>
+        <Link className="litho-in" href={item.href} prefetch={false} tabIndex={copy > 0 ? -1 : undefined}>go</Link>
+      </span>
+    </span>)}
+  </Fragment>);
+}
 
 export function MandarioLithoLanding() {
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -26,11 +38,6 @@ export function MandarioLithoLanding() {
     const stripCleanups: Array<() => void> = [];
 
     strips.forEach((strip) => {
-      if (!strip.dataset.duplicated) {
-        const original = strip.innerHTML;
-        strip.innerHTML = original + original + original + original;
-        strip.dataset.duplicated = "true";
-      }
       const duration = Number(strip.dataset.duration || 30);
       const reverse = strip.dataset.direction === "reverse";
       const tween = gsap.to(strip, {
@@ -69,10 +76,12 @@ export function MandarioLithoLanding() {
     });
 
     const splitTweens: gsap.core.Tween[] = [];
+    const splits: SplitText[] = [];
     if (!prefersReducedMotion) {
       document.querySelectorAll<HTMLElement>(".words-splitted").forEach((el) => {
         const amount = Number(el.dataset.amount || 1);
         const split = new SplitText(el, { type: "words,chars" });
+        splits.push(split);
         gsap.set(split.words, { overflow: "hidden" });
         gsap.set(split.chars, { display: "inline-block", autoAlpha: 0, y: 80 });
         const tween = gsap.to(split.chars, {
@@ -98,6 +107,7 @@ export function MandarioLithoLanding() {
         t.scrollTrigger?.kill();
         t.kill();
       });
+      splits.forEach(split => split.revert());
     };
   }, []);
 
@@ -220,120 +230,15 @@ export function MandarioLithoLanding() {
 
           <div className="litho-ov">
             <h3 className="litho-strip-row litho-strip first" data-duration="32">
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span>HSK 1</span>
-                  <span className="litho-role">150 Core Words</span>
-                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span className="litho-text-outline">HSK 2</span>
-                  <span className="litho-role">300 Words</span>
-                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span>HSK 3</span>
-                  <span className="litho-role">600 Words</span>
-                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span className="litho-text-outline">HSK 4</span>
-                  <span className="litho-role">1,200 Words</span>
-                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
+              <MarqueeItems items={[{"label": "HSK 1", "role": "150 Core Words", "href": "/hsk-exams", "outline": false}, {"label": "HSK 2", "role": "300 Words", "href": "/hsk-exams", "outline": true}, {"label": "HSK 3", "role": "600 Words", "href": "/hsk-exams", "outline": false}, {"label": "HSK 4", "role": "1,200 Words", "href": "/hsk-exams", "outline": true}]} />
             </h3>
 
             <h3 className="litho-strip-row litho-strip" data-direction="reverse" data-duration="35">
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span>Listening</span>
-                  <span className="litho-role">Audio Drills</span>
-                  <Link className="litho-in" href="/quizzes" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span className="litho-text-outline">Vocabulary</span>
-                  <span className="litho-role">Flashcards</span>
-                  <Link className="litho-in" href="/vocabulary" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span>Reading</span>
-                  <span className="litho-role">Passage Practice</span>
-                  <Link className="litho-in" href="/quizzes" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span className="litho-text-outline">Grammar</span>
-                  <span className="litho-role">Pattern Review</span>
-                  <Link className="litho-in" href="/quizzes" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
+              <MarqueeItems items={[{"label": "Listening", "role": "Audio Drills", "href": "/quizzes", "outline": false}, {"label": "Vocabulary", "role": "Flashcards", "href": "/vocabulary", "outline": true}, {"label": "Reading", "role": "Passage Practice", "href": "/quizzes", "outline": false}, {"label": "Grammar", "role": "Pattern Review", "href": "/quizzes", "outline": true}]} />
             </h3>
 
             <h3 className="litho-strip-row litho-strip" data-duration="30">
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span>HSK 5</span>
-                  <span className="litho-role">2,500 Words</span>
-                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span className="litho-text-outline">HSK 6</span>
-                  <span className="litho-role">5,000+ Words</span>
-                  <Link className="litho-in" href="/hsk-exams" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span>Your Dashboard</span>
-                  <span className="litho-role">Track Progress</span>
-                  <Link className="litho-in" href="/profile" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
-              <span className="litho-member">
-                <span className="litho-who">
-                  <span className="litho-text-outline">Free Mock</span>
-                  <span className="litho-role">Start Today</span>
-                  <Link className="litho-in" href="/exam/free-hsk-1-mock" prefetch={false}>
-                    go
-                  </Link>
-                </span>
-              </span>
+              <MarqueeItems items={[{"label": "HSK 5", "role": "2,500 Words", "href": "/hsk-exams", "outline": false}, {"label": "HSK 6", "role": "5,000+ Words", "href": "/hsk-exams", "outline": true}, {"label": "Your Dashboard", "role": "Track Progress", "href": "/profile", "outline": false}, {"label": "Free Mock", "role": "Start Today", "href": "/exam/free-hsk-1-mock", "outline": true}]} />
             </h3>
           </div>
         </section>

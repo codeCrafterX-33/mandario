@@ -100,18 +100,16 @@ test('All HSK 3 playback combinations have independent published recordings and 
   assert.equal(parseVocabularyQuery({track: 'hsk-3', lesson: '13'}).lesson, undefined);
 });
 
-test('Every HSK 3 word has a contextual illustration, original example, and a small workspace WebP', async () => {
-  const assets = new Set<string>();
+test('Every HSK 3 word retains its original example and archived illustrations stay intact', async () => {
   for (const lesson of hsk3Lessons) for (const word of lesson.words) {
     assert.ok(word.example?.zh && word.example.en && word.example.pinyin);
-    assert.ok(word.image!.alt.length > 20);
-    const match = new URL(word.image!.src).pathname.match(/\/mandario\/course-images\/hsk-3\/([a-z]+)-([a-f0-9]{12})\.webp$/);
-    assert.ok(match, `Unpublished HSK 3 image for ${word.hanzi}`);
-    assets.add(match[1]);
   }
-  assert.equal(assets.size, 18);
+  // Illustrations are retained for possible lesson artwork, not required on word cards.
+  const directory = path.join(process.cwd(), 'public/images/mandario/course/hsk-3');
+  const assets = fs.readdirSync(directory).filter(name => name.endsWith('.webp'));
+  assert.equal(assets.length, 18);
   for (const name of assets) {
-    const file = fs.readFileSync(path.join(process.cwd(), 'public/images/mandario/course/hsk-3', `${name}.webp`));
+    const file = fs.readFileSync(path.join(directory, name));
     assert.ok(file.length < 100_000);
     const metadata = await sharp(file).metadata();
     assert.equal(metadata.format, 'webp');

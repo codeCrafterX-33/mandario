@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { emptyListening, emptyAssistance, emptySpeaking, mergePlayedRanges, playedRatio } from '../lib/listening-measurement';
-import { mergeListeningMeasurement, parseListeningSubmission, listeningContentVersion } from '../lib/listening-progress';
+import { mergeListeningMeasurement, parseListeningSubmission, listeningContentVersion, type ListeningSubmission } from '../lib/listening-progress';
 import { listeningEpisodes } from '../lib/listening-curriculum';
 const episode = listeningEpisodes[0];
 const input = () => ({ attemptId: '11111111-1111-4111-8111-111111111111', episodeId: episode.id, contentVersion: listeningContentVersion(episode), firstAnswers: episode.questions.map(q => q.answer), nextQuestion: episode.questions.length, measurementVersion: 1 as const, listeningMeta: {...emptyListening(), playedRatio: .9, normalRatio: .9, checkStarted: true}, assistanceMeta: emptyAssistance(), speakingMeta: emptySpeaking() });
@@ -38,6 +38,8 @@ test('invalid metrics and unmeasured answer additions cannot inflate independent
   assert.throws(() => parseListeningSubmission(value));
   const valid = input();
   const stored = {...mergeListeningMeasurement(null, valid, 0, false, false), firstAnswers:[]};
-  const {measurementVersion, listeningMeta, ...legacy} = valid;
+  const legacy: ListeningSubmission = { ...valid };
+  delete legacy.measurementVersion;
+  delete legacy.listeningMeta;
   assert.equal(mergeListeningMeasurement(stored, legacy, 2, true, false).independentScore, null);
 });

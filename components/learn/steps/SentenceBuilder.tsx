@@ -3,7 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
-import { LessonBuilderItem, gradeSentenceBuilder } from "@/lib/chinese-course";
+import type { LessonBuilderItem } from "@/lib/chinese-course-types";
+import { gradeSentenceBuilder } from "@/lib/chinese-course-exercises";
 
 import { Voice, TonePinyin, RubyText, useShowPinyin } from "./shared";
 

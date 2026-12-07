@@ -83,7 +83,7 @@ export async function LearningProgressSummary({ userId, compact = false }: {
             <div><dt>Mastery level 5</dt><dd>{mastered}</dd></div>
             <div><dt>Due for review</dt><dd>{due}</dd></div>
           </dl>
-          <Link href="/vocabulary" prefetch={false}>Practise vocabulary →</Link>
+          <Link href={due > 0 ? "/vocabulary?due=1" : "/vocabulary"} prefetch={false}>{due > 0 ? "Review due words →" : "Practise vocabulary →"}</Link>
         </article>
         <article>
           <h3>Quizzes &amp; checkpoints</h3>

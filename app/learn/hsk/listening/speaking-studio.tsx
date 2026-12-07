@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { ListeningEpisode } from '@/lib/listening-curriculum';
 import type { LessonWord } from '@/lib/chinese-course';
 import { LocalRecorder } from './local-recorder';
@@ -27,13 +27,15 @@ export function SpeakingStudio({ episode, urls, speed, words, claimAudio, onPart
   const roles = [...new Set(episode.lines.map(l => l[0]))];
   const learnerTurn = mode === 'role' && episode.lines[line][0] === role;
   useEffect(() => { if (partner.current) partner.current.playbackRate = speed; }, [speed]);
-  function cancel() { generation.current++; partner.current?.pause(); if (timer.current) clearInterval(timer.current); timer.current = null; setRemaining(0); setRunning(false); }
+  const cancel = useCallback(() => { generation.current++; partner.current?.pause(); if (timer.current) clearInterval(timer.current); timer.current = null; setRemaining(0); setRunning(false); }, []);
   useEffect(() => {
+    const audio = partner.current;
+    const generationRef = generation;
     const stop = (e: Event) => { if ((e as CustomEvent).detail !== 'role') cancel(); };
     const hide = () => { if (document.hidden) cancel(); };
     window.addEventListener('mandario-listening-stop', stop); document.addEventListener('visibilitychange', hide);
-    return () => { generation.current++; partner.current?.pause(); if (timer.current) clearInterval(timer.current); window.removeEventListener('mandario-listening-stop', stop); document.removeEventListener('visibilitychange', hide); };
-  }, []);
+    return () => { generationRef.current++; audio?.pause(); if (timer.current) clearInterval(timer.current); window.removeEventListener('mandario-listening-stop', stop); document.removeEventListener('visibilitychange', hide); };
+  }, [cancel]);
   function advance(current: number) {
     visited.current.add(current);
     if (current + 1 >= episode.lines.length) {

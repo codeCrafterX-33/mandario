@@ -22,13 +22,14 @@ const requestedTrack = trackArg ? (trackArg.slice('--track='.length) as CourseTr
 const audioOnly = process.argv.includes('--audio-only');
 const selectedTexts = process.argv.filter((arg) => arg.startsWith('--text=')).map((arg) => arg.slice('--text='.length));
 if (selectedTexts.length && !audioOnly) throw new Error('--text requires --audio-only');
-if (requestedTrack && !['elementary-1', 'hsk-1', 'hsk-2', 'hsk-3'].includes(requestedTrack)) throw new Error('Unknown track');
+if (requestedTrack && !['elementary-1', 'hsk-1', 'hsk-2', 'hsk-3', 'hsk-4'].includes(requestedTrack)) throw new Error('Unknown track');
 
 const AUDIO_MANIFESTS: Array<{ trackId: CourseTrackId; path: string }> = [
   { trackId: 'elementary-1', path: 'content/course/elementary-1/audio-manifest.json' },
   { trackId: 'hsk-1', path: 'content/course/hsk-1/audio-manifest.json' },
   { trackId: 'hsk-2', path: 'content/course/hsk-2/audio-manifest.json' },
   { trackId: 'hsk-3', path: 'content/course/hsk-3/audio-manifest.json' },
+  { trackId: 'hsk-4', path: 'content/course/hsk-4/audio-manifest.json' },
 ].filter((item) => !requestedTrack || item.trackId === requestedTrack);
 
 const lessonSlug = process.argv.find((arg) => arg.startsWith('--lesson='))?.slice('--lesson='.length);
@@ -200,7 +201,7 @@ async function syncVocabulary() {
   // Prune stale course-synced vocabulary rows without touching manual seed rows (trackId IS NULL).
   const tracksToPrune: CourseTrackId[] = requestedTrack
     ? [requestedTrack]
-    : ['hsk-1', 'hsk-2', 'hsk-3', 'elementary-1'];
+    : ['hsk-1', 'hsk-2', 'hsk-3', 'hsk-4', 'elementary-1'];
   for (const tid of tracksToPrune) {
     const validIds = entries.filter((e) => e.trackId === tid).map((e) => e.id);
     await prismadb.vocabularyItem.deleteMany({

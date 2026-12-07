@@ -19,24 +19,16 @@ type AttemptStateInput = Omit<
 export function isAttemptAnswer(value: unknown): value is AttemptAnswer {
   return typeof value === "number"
     ? Number.isInteger(value) && value >= 0 && value <= 5
-    : typeof value === "string" && value.length > 0 && value.length <= 500 && value.trim().length > 0;
-}
-
-function isAnswerRecord(value: unknown): value is Record<number, AttemptAnswer> {
-  if (!value || typeof value !== "object" || Array.isArray(value)) {
-    return false;
-  }
-
-  return Object.entries(value).every(([questionId, answer]) => {
-    return (
-      Number.isInteger(Number(questionId)) && Number(questionId) > 0 &&
-      isAttemptAnswer(answer)
-    );
-  });
+    : typeof value === "string" && value.length > 0 && value.length <= 2_000 && value.trim().length > 0;
 }
 
 export function getAttemptAnswers(value: unknown): Record<number, AttemptAnswer> {
-  return isAnswerRecord(value) ? value : {};
+  if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+  return Object.fromEntries(
+    Object.entries(value).filter(([questionId, answer]) =>
+      Number.isInteger(Number(questionId)) && Number(questionId) > 0 && isAttemptAnswer(answer),
+    ),
+  ) as Record<number, AttemptAnswer>;
 }
 
 export function normalizeAttemptState({

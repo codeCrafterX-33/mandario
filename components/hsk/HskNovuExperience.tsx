@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- The scene pipeline assigns image sources through DOM refs after choosing the mobile or reduced-motion fallback. */
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -131,9 +132,11 @@ function createFrameEncoderWorkerScript(): string {
         }
         ctx.drawImage(frame, 0, 0, w, h);
         frame.close();
-        const imgData = ctx.getImageData(0, 0, w, h).data;
-        const leftColor = avgEdgeColor(imgData, h, w, 0);
-        const rightColor = avgEdgeColor(imgData, h, w, w - 4);
+        const edgeWidth = Math.min(4, w);
+        const leftData = ctx.getImageData(0, 0, edgeWidth, h).data;
+        const rightData = ctx.getImageData(w - edgeWidth, 0, edgeWidth, h).data;
+        const leftColor = avgEdgeColor(leftData, h, edgeWidth, 0);
+        const rightColor = avgEdgeColor(rightData, h, edgeWidth, 0);
         const blob = await canvas.convertToBlob({ type: "image/jpeg", quality: 0.95 });
         self.postMessage({ index, time, blob, leftColor, rightColor });
       } catch (err) {
@@ -544,6 +547,7 @@ export function HskNovuExperience({
     };
 
     const startImageBlendPipeline = () => {
+      if (destroyed) return;
       imageBlendMode = true;
       document.body.classList.add("video-bg");
 
@@ -740,7 +744,8 @@ export function HskNovuExperience({
     };
 
     const startFallbackCapture = () => {
-      if (destroyed || !CUSTOM_VIDEO_URL) {
+      if (destroyed) return;
+      if (!CUSTOM_VIDEO_URL) {
         startImageBlendPipeline();
         return;
       }
@@ -822,10 +827,7 @@ export function HskNovuExperience({
 
       try {
         const { createFile, DataStream } = await import("mp4box");
-        if (destroyed) {
-          startFallbackCapture();
-          return;
-        }
+        if (destroyed) return;
 
         const workerCount = Math.max(1, Math.min(2, (navigator.hardwareConcurrency || 2) - 1));
         const workerBlob = new Blob([createFrameEncoderWorkerScript()], {
@@ -1238,7 +1240,7 @@ export function HskNovuExperience({
             ref={exambarBtnRef}
             type="button"
           >
-            EXAMBAR
+            SWITCH VIEW
           </button>
           <span className="novu-switch-hint">TO SWITCH</span>
         </div>

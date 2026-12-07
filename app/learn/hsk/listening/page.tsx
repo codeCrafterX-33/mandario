@@ -17,7 +17,7 @@ import { LaoshiToastViewport } from '@/components/mascot/LaoshiToast';
 import { listeningHeaderImage } from './header-art';
 import './listening.css';
 
-export const metadata = { title: 'HSK Listening Lab · Mandario' };
+export const metadata = { title: 'HSK Listening Lab' };
 
 export default async function ListeningPage({ searchParams }: {
   searchParams: Promise<{ episode?: string; track?: string }>;
@@ -44,7 +44,7 @@ export default async function ListeningPage({ searchParams }: {
   }) : null;
   const prior = canSave ? await prismadb.listeningAttempt.findFirst({ where: { userId: userId!, episodeId: episode.id }, select: { id: true } }) : null;
   const completedAttempts = canSave ? await prismadb.listeningAttempt.findMany({
-    where: { userId: userId!, episodeId: { in: episodes.map(item => item.id) }, completedAt: { not: null } },
+    where: { userId: userId!, OR: episodes.map(item => ({ episodeId: item.id, contentVersion: listeningContentVersion(item) })), completedAt: { not: null } },
     select: { episodeId: true },
     distinct: ['episodeId'],
   }) : [];
@@ -102,7 +102,7 @@ export default async function ListeningPage({ searchParams }: {
         <div className="listening-layout">
           <EpisodeNav items={episodeNavItems} initialCompletedIds={completedIds} />
           <div className="listening-workspace">
-            <ListeningPractice key={episode.audioKey} episode={episode}
+            <ListeningPractice key={`${userId ?? "anon"}:${episode.id}:${contentVersion}`} recoveryScope={userId ?? "anon"} episode={episode}
               initialAttempt={resume} canSave={canSave} contentVersion={contentVersion} words={words} previouslyPractised={Boolean(prior)}
               audioUrl={manifest[episode.audioKey]}
               lineAudioUrls={episode.lineAudioKeys.map(key => manifest[key])} />

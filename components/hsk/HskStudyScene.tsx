@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
 
@@ -41,7 +42,7 @@ export function HskStudyScene({ level = 2 }: { level?: 1 | 2 | 3 | 4 | 5 }) {
 
   return <div className={`hsk-study-scene${paused ? " is-paused" : ""}`}>
     <div className={`hsk-study-art${level === 4 ? " hsk-garden-art" : level === 5 ? " hsk-calligraphy-art" : hasWideArt ? " hsk-video-art" : ""}`} aria-hidden="true">
-      <img src={hasWideArt ? poster : "/images/mandario/hsk-2-study-scene.webp"} alt="" width={level === 4 || level === 5 ? 1672 : 1536} height={level === 4 || level === 5 ? 940 : 1024} fetchPriority="high" />
+      <Image unoptimized loading="eager" src={hasWideArt ? poster : "/images/mandario/hsk-2-study-scene.webp"} alt="" width={level === 4 || level === 5 ? 1672 : 1536} height={level === 4 || level === 5 ? 940 : 1024} fetchPriority="high" />
       {level === 4 ? <><span className="hsk-garden-light" /><span className="hsk-garden-petal petal-one" /><span className="hsk-garden-petal petal-two" /><span className="hsk-garden-petal petal-three" /></> : null}
       {videoSrc && !reducedMotion && !videoFailed ? <video
         ref={videoRef}

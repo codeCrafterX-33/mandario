@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { QuestionSection } from "../generated/prisma/enums";
-import { scoreExamAttempt } from "../lib/exam-scoring";
+import { listeningReadingPracticePoints, scoreExamAttempt } from "../lib/exam-scoring";
 
 test("scoreExamAttempt computes overall score and HSK section breakdown", () => {
   const questions = [
@@ -69,4 +69,27 @@ test("scoreExamAttempt computes overall score and HSK section breakdown", () => 
     unanswered: 1,
     percentage: 0,
   });
+});
+
+
+test("HSK 3–6 listening/reading practice uses equally weighted sections", () => {
+  const sections = [
+    { section: QuestionSection.LISTENING, total: 40, correct: 40, incorrect: 0, unanswered: 0, percentage: 100 },
+    { section: QuestionSection.READING, total: 60, correct: 12, incorrect: 48, unanswered: 0, percentage: 20 },
+  ];
+  // 52% question accuracy still reaches the existing 120/200 section-based mark.
+  for (const level of [3, 4, 5, 6]) {
+    assert.equal(listeningReadingPracticePoints(`hsk-${level}-mock`, { sections, reviewCount: 0 }), 120);
+    assert.equal(listeningReadingPracticePoints(`hsk-${level}-mock`, {
+      sections: sections.map(section => ({ ...section, percentage: 0 })), reviewCount: 0,
+    }), 0);
+  }
+  for (const slug of ['hsk-1-mock', 'hsk-2-mock', 'other-quiz']) {
+    assert.equal(listeningReadingPracticePoints(slug, { sections, reviewCount: 0 }), null);
+  }
+  assert.equal(listeningReadingPracticePoints('hsk-6-mock', { sections, reviewCount: 1 }), null);
+  assert.equal(listeningReadingPracticePoints('hsk-6-mock', { sections: sections.slice(0, 1), reviewCount: 0 }), null);
+  const writing = { ...sections[0], section: QuestionSection.WRITING };
+  assert.equal(listeningReadingPracticePoints('hsk-6-mock', { sections: [...sections, writing], reviewCount: 0 }), null);
+  assert.equal(listeningReadingPracticePoints('hsk-6-mock', { sections: [sections[0], writing], reviewCount: 0 }), null);
 });

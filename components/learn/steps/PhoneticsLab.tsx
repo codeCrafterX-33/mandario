@@ -38,7 +38,6 @@ export function PhoneticsLab({ phonetics }: { phonetics: LessonPhonetics }) {
           type="button"
           role="tab"
           aria-selected={tab === "explore"}
-          aria-pressed={tab === "explore"}
           onClick={() => setTab("explore")}
         >
           Explore sounds
@@ -47,7 +46,6 @@ export function PhoneticsLab({ phonetics }: { phonetics: LessonPhonetics }) {
           type="button"
           role="tab"
           aria-selected={tab === "ear"}
-          aria-pressed={tab === "ear"}
           onClick={() => setTab("ear")}
         >
           Blind ear test

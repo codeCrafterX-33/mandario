@@ -84,7 +84,10 @@ test("All 25 reading prompts use native text and preserve original picture group
   const legacy = stored.map(q => {
     const n = Number(q.id.slice(-2));
     if (n < 36) return q;
-    const { body: _body, statement: _statement, optionRuby: _ruby, ...rest } = q.presentation as import("../lib/hsk-paper").QuestionPresentation;
+    const rest = { ...q.presentation } as import("../lib/hsk-paper").QuestionPresentation;
+    delete rest.body;
+    delete rest.statement;
+    delete rest.optionRuby;
     return { ...q, presentation: { ...rest, imageUrl: `/api/exam-media/hsk-2-h21004/q${n}.webp` } };
   });
   const before = mapStoredQuestions(legacy);

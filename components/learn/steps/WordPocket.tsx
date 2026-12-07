@@ -1,84 +1,24 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import { ChineseLesson, LessonWord } from "@/lib/chinese-course";
 
 import {
-  SAVED_WORDS_KEY,
   SavedWordEntry,
   checkPinyinTyping,
-  readSavedWords,
-  toggleSavedWord,
 } from "@/lib/chinese-tones";
 
 import { Voice, TonePinyin, ToneLegend, RubyText } from "./shared";
 
-export function WordPocket({ lesson }: { lesson: ChineseLesson }) {
+export function WordPocket({ lesson, savedWords, onToggleSavedWord: handleToggleSave }: { lesson: ChineseLesson; savedWords: SavedWordEntry[]; onToggleSavedWord: (word: LessonWord) => void }) {
   const [tab, setTab] = useState<"explore" | "type">("explore");
   const [open, setOpen] = useState<string[]>([]);
   const [selected, setSelected] = useState(lesson.words[0]?.hanzi ?? "");
-  const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
   const allOpen = open.length === lesson.words.length;
 
-  useEffect(() => {
-    let cancelled = false;
-    let local: SavedWordEntry[] = [];
-    try {
-      local = readSavedWords(localStorage.getItem(SAVED_WORDS_KEY));
-      setSavedWords(local);
-    } catch {
-      setSavedWords([]);
-    }
-
-    void fetch("/api/learn/progress")
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: { authenticated?: boolean; savedWords?: SavedWordEntry[] } | null) => {
-        if (cancelled || !data?.authenticated || !Array.isArray(data.savedWords)) return;
-        const byHanzi = new Map<string, SavedWordEntry>();
-        for (const w of data.savedWords) byHanzi.set(w.hanzi, w);
-        for (const w of local) if (!byHanzi.has(w.hanzi)) byHanzi.set(w.hanzi, w);
-        const merged = Array.from(byHanzi.values());
-        setSavedWords(merged);
-        try {
-          localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(merged));
-        } catch {
-          // Ignore storage error
-        }
-      })
-      .catch(() => {});
-
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  const handleToggleSave = (word: LessonWord) => {
-    const alreadySaved = savedWords.some((item) => item.hanzi === word.hanzi);
-    const entry: SavedWordEntry = {
-      hanzi: word.hanzi,
-      pinyin: word.pinyin,
-      meaning: word.meaning,
-    };
-    const next = toggleSavedWord(savedWords, entry);
-    setSavedWords(next);
-    try {
-      localStorage.setItem(SAVED_WORDS_KEY, JSON.stringify(next));
-    } catch {
-      // Ignore storage error
-    }
-    void fetch("/api/learn/progress", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        type: "word",
-        action: alreadySaved ? "remove" : "save",
-        word: entry,
-      }),
-    }).catch(() => {});
-  };
 
   // Active Pinyin typing recall state
   const [typeIdx, setTypeIdx] = useState(0);
@@ -104,7 +44,6 @@ export function WordPocket({ lesson }: { lesson: ChineseLesson }) {
             type="button"
             role="tab"
             aria-selected={tab === "explore"}
-            aria-pressed={tab === "explore"}
             onClick={() => setTab("explore")}
           >
             Explore cards ({lesson.words.length})
@@ -113,7 +52,6 @@ export function WordPocket({ lesson }: { lesson: ChineseLesson }) {
             type="button"
             role="tab"
             aria-selected={tab === "type"}
-            aria-pressed={tab === "type"}
             onClick={() => setTab("type")}
           >
             Type Pinyin drill
@@ -166,7 +104,7 @@ export function WordPocket({ lesson }: { lesson: ChineseLesson }) {
                       </span>
 
                       <span className="learn-word-face learn-word-face-back" aria-hidden={!isOpen}>
-                        {word.image && (
+                        {lesson.trackId !== "hsk-3" && lesson.trackId !== "hsk-4" && word.image && (
                           <span className="learn-word-illustration">
                             {isOpen && (
                               <Image

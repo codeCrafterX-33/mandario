@@ -494,7 +494,7 @@ export function BookShelfHero({
     stage.style.setProperty("--bs-d", `${d}px`);
     updateTabIndicator(st.active);
     wakeRef.current();
-  }, [lessons, updateTabIndicator]);
+  }, [updateTabIndicator]);
 
   useEffect(() => {
     const st = engineRef.current;
@@ -677,6 +677,8 @@ export function BookShelfHero({
     }
 
     const onKeyDown = (e: KeyboardEvent) => {
+      if (!(e.target instanceof Node) || !heroRef.current?.contains(e.target)) return;
+      if (e.target instanceof HTMLElement && (e.target.isContentEditable || e.target.tagName === "SELECT")) return;
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
         return;
       }

@@ -61,7 +61,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
 
   const filename = asset.filename;
   const info = await stat(filename).catch(() => null);
-  if (!info) {
+  if (!info || info.size === 0) {
     return new Response(
       cloudConfigError ? "Exam media configuration unavailable" : "Not found",
       { status: cloudConfigError ? 503 : 404 },

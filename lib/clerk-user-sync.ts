@@ -1,12 +1,19 @@
 import "server-only";
 
-import { currentUser } from "@clerk/nextjs/server";
+import { auth, currentUser } from "@clerk/nextjs/server";
 import { upsertClerkUserProfile } from "@/lib/user-sync";
+import { prismadb } from "@/lib/prismadb";
 
 export async function syncCurrentClerkUser() {
+  const { userId } = await auth();
+  if (!userId) return null;
+  const existing = await prismadb.user.findUnique({
+    where: { id: userId }, select: { id: true, deletedAt: true },
+  });
+  if (existing) return existing.deletedAt ? null : existing.id;
   const clerkUser = await currentUser();
 
-  if (!clerkUser) {
+  if (!clerkUser || clerkUser.id !== userId) {
     return null;
   }
 
@@ -17,7 +24,7 @@ export async function syncCurrentClerkUser() {
     clerkUser.emailAddresses[0]?.emailAddress ??
     null;
 
-  await upsertClerkUserProfile({
+  const active = await upsertClerkUserProfile({
     id: clerkUser.id,
     email: primaryEmail,
     firstName: clerkUser.firstName,
@@ -25,5 +32,5 @@ export async function syncCurrentClerkUser() {
     imageUrl: clerkUser.imageUrl,
   });
 
-  return clerkUser.id;
+  return active ? clerkUser.id : null;
 }

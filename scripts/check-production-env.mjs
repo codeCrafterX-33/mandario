@@ -9,6 +9,8 @@ const requiredVariables = [
   "CLERK_WEBHOOK_SIGNING_SECRET",
   "STRIPE_SECRET_KEY",
   "STRIPE_WEBHOOK_SECRET",
+  "CLOUDINARY_CLOUD_NAME",
+  "CLOUDINARY_API_SECRET",
 ];
 
 const missingVariables = requiredVariables.filter(

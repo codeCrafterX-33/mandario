@@ -12,7 +12,7 @@ import '@/components/learn/course-library.css';
 import '@/components/learn/learn.css';
 
 export const metadata = {
-  title: 'Learn Chinese · Mandario',
+  title: 'Learn Chinese',
   description:
     'Structured Mandarin pathways featuring Mandario HSK 1–6 and Elementary Comprehensive I with an interactive 3D textbook shelf, tones, grammar guides, character tracing, and conversations.',
 };
@@ -25,11 +25,11 @@ export default async function LearnPage({
   const { track: requestedTrack } = await searchParams;
 
   if (requestedTrack === 'hsk') {
-    return <HskLevelsLanding hsk1Track={courseTracks['hsk-1']} hsk2Track={courseTracks['hsk-2']} hsk3Track={courseTracks['hsk-3']} />;
+    return <HskLevelsLanding hsk1Track={courseTracks['hsk-1']} hsk2Track={courseTracks['hsk-2']} hsk3Track={courseTracks['hsk-3']} hsk4Track={courseTracks['hsk-4']} />;
   }
 
   const hasExplicitTrack =
-    requestedTrack === 'elementary-1' || requestedTrack === 'hsk-1' || requestedTrack === 'hsk-2' || requestedTrack === 'hsk-3';
+    requestedTrack === 'elementary-1' || requestedTrack === 'hsk-1' || requestedTrack === 'hsk-2' || requestedTrack === 'hsk-3' || requestedTrack === 'hsk-4';
 
   if (!hasExplicitTrack) {
     return <CourseLibraryLanding tracks={courseTrackList.filter((track) => track.id === 'elementary-1' || track.id === 'hsk-1')} />;

@@ -31,6 +31,13 @@ function optionalText(formData: FormData, key: string, max: number) {
   return value || null;
 }
 
+function parseSubjects(formData: FormData) {
+  const subjects = (optionalText(formData, "subjects", 500) ?? "Listening, Reading")
+    .split(",").map(subject => subject.trim()).filter(Boolean);
+  if (subjects.length > 10) throw new Error("Use at most 10 subjects.");
+  return subjects;
+}
+
 function parseEnum<T extends string>(
   raw: FormDataEntryValue | null,
   allowed: readonly T[],
@@ -122,10 +129,7 @@ export async function createExamAction(formData: FormData) {
       price,
       duration,
       questionCount: 0,
-      subjects: String(formData.get("subjects") ?? "Listening, Reading")
-        .split(",")
-        .map((s) => s.trim())
-        .filter(Boolean),
+      subjects: parseSubjects(formData),
       hskLevel,
       examType,
       allowPinyinToggle: formData.get("allowPinyinToggle") === "on",
@@ -158,10 +162,10 @@ export async function createQuestionAction(examId: string, formData: FormData) {
   );
   const optionA = requiredText(formData, "optionA", 2000);
   const optionB = requiredText(formData, "optionB", 2000);
-  const optionC = String(formData.get("optionC") ?? "").trim();
-  const optionD = String(formData.get("optionD") ?? "").trim();
-  const optionF = String(formData.get("optionF") ?? "").trim();
-  const optionE = String(formData.get("optionE") ?? "").trim();
+  const optionC = optionalText(formData, "optionC", 2_000) ?? "";
+  const optionD = optionalText(formData, "optionD", 2_000) ?? "";
+  const optionF = optionalText(formData, "optionF", 2_000) ?? "";
+  const optionE = optionalText(formData, "optionE", 2_000) ?? "";
   const correctAnswer = parseEnum(
     formData.get("correctAnswer"),
     Object.values(AnswerOption),

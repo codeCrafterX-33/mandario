@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
-import { LessonExerciseItem, gradeExerciseAnswer } from "@/lib/chinese-course";
+import type { LessonExerciseItem } from "@/lib/chinese-course-types";
+import { gradeExerciseAnswer } from "@/lib/chinese-course-exercises";
 import { annotateChineseWithPinyin } from "@/lib/chinese-tones";
 import { RubyText, Voice, useShowPinyin } from "./shared";
 

@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- Exam source crops have unknown intrinsic dimensions and use authenticated media URLs; preserve direct browser requests and natural sizing. */
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -318,7 +319,7 @@ export function ExamEngine({
   useEffect(() => {
     try {
       const raw = window.localStorage.getItem(attemptStorageKey);
-      const recovery = getAttemptRecovery(initialAttempt, raw);
+      const recovery = getAttemptRecovery(initialAttempt, raw, getNowMs());
       if (recovery.backup) {
         if (recovery.conflict) {
           setRecoveryConflict(recovery.backup);
@@ -329,7 +330,7 @@ export function ExamEngine({
     } catch {
       // Ignore storage errors in restricted environments
     }
-  }, [attemptStorageKey, initialAttempt, restoreBackup]);
+  }, [attemptStorageKey, initialAttempt, restoreBackup, getNowMs]);
 
   useEffect(() => {
     try {
@@ -918,7 +919,7 @@ export function ExamEngine({
               <p className={currentQuestion.presentation?.body || currentQuestion.presentation?.optionPinyin ? "text-sm font-medium leading-relaxed text-zinc-600" : "text-xl font-bold leading-relaxed text-ink sm:text-2xl"}>
                 {currentQuestion.presentation?.body || currentQuestion.presentation?.optionPinyin ? currentQuestion.question.replace(/^Question \d+: /, "").replace(/^./, letter => letter.toUpperCase()) : currentQuestion.question}
               </p>
-              {currentQuestion.presentation?.body && <QuestionBody presentation={currentQuestion.presentation} />}
+              {currentQuestion.presentation?.body && <QuestionBody showPinyin={showPinyin} presentation={currentQuestion.presentation} />}
               {showPinyin && currentQuestion.pinyin ? (
                 <p className="mt-2 text-base font-medium text-vermilion-600">
                   {currentQuestion.pinyin}
@@ -956,7 +957,7 @@ export function ExamEngine({
                     >
                       {optionLabels[optionIdx]}
                     </span>
-                    <span className="whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : sourcePageImage && !binarySourceQuestion ? <span className="sr-only">{option}</span> : <QuestionOptionText text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
+                    <span className="whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : sourcePageImage && !binarySourceQuestion ? <span className="sr-only">{option}</span> : <QuestionOptionText showPinyin={showPinyin} text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
                   </button>
                 );
               })}

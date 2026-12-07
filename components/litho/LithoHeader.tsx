@@ -1,10 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useClerk, useUser } from "@clerk/nextjs";
-import { BarChart3, BookOpen, ChevronDown, ClipboardList, GraduationCap, Home, Layers, ListChecks, LogOut, Menu, Settings, ShieldCheck, UserRound } from "lucide-react";
+import { BarChart3, BookOpen, ChevronDown, ClipboardList, GraduationCap, Headphones, Home, Layers, ListChecks, LogOut, Menu, Settings, ShieldCheck, UserRound } from "lucide-react";
 import gsap from "gsap";
 import "./litho-header.css";
 
@@ -54,6 +55,7 @@ function HeaderView({
   isAccountLoading?: boolean;
   onSignOut?: () => Promise<unknown>;
 }) {
+  const hasAccount = Boolean(account);
   const pathname = usePathname() || "/";
   const isHome = isHomeProp ?? pathname === "/";
   const activePath = activePathProp ?? pathname;
@@ -162,13 +164,14 @@ function HeaderView({
       document.removeEventListener("pointerdown", onOutside);
       menuTl.kill();
     };
-  }, [pathname, isMobile, Boolean(account)]);
+  }, [pathname, isMobile, hasAccount]);
 
   const links = [
     { href: isHome ? "#home" : "/", label: "Home", icon: Home },
     ...(isHome ? [{ href: "#craft", label: "Curriculum", icon: BookOpen }, { href: "#guild", label: "HSK Pathway", icon: GraduationCap }] : []),
     { href: "/hsk-exams", label: "HSK Exams", icon: ClipboardList },
     { href: "/learn", label: "Learn Chinese", icon: BookOpen },
+    { href: "/learn/hsk/listening", label: "Listening Lab", icon: Headphones },
     { href: "/quizzes", label: "Quizzes", icon: ListChecks },
     { href: "/vocabulary", label: "Vocabulary", icon: Layers },
     ...(account ? [
@@ -188,7 +191,10 @@ function HeaderView({
         </Link>
         <div className="litho-nav-actions">
           <ul className="litho-nav-list">
-            <li className="litho-primary-link"><Link className={activePath.startsWith("/learn") ? "litho-nav-active" : undefined} href="/learn" prefetch={false}>Learn Chinese</Link></li>
+            <li className="litho-primary-link"><Link className={activePath.startsWith("/learn") && !activePath.startsWith("/learn/hsk/listening") ? "litho-nav-active" : undefined} href="/learn" prefetch={false}>Learn Chinese</Link></li>
+            <li className="litho-primary-link">
+              <Link className={activePath.startsWith("/learn/hsk/listening") ? "litho-nav-active" : undefined} href="/learn/hsk/listening" prefetch={false}>Listening Lab</Link>
+            </li>
             <li className="litho-primary-link">
               <Link className={activePath.startsWith("/hsk-exams") ? "litho-nav-active" : undefined} href="/hsk-exams" prefetch={false}>HSK Exams</Link>
             </li>
@@ -200,7 +206,7 @@ function HeaderView({
                 className={`litho-burger ${account ? "litho-avatar-trigger" : ""}`} type="button">
                 {account ? (
                   <>
-                    {account.imageUrl ? <img alt="" height={32} src={account.imageUrl} width={32} /> : <UserRound aria-hidden="true" size={24} />}
+                    {account.imageUrl ? <Image unoptimized loading="eager" alt="" height={32} src={account.imageUrl} width={32} /> : <UserRound aria-hidden="true" size={24} />}
                     <ChevronDown aria-hidden="true" size={15} />
                   </>
                 ) : <Menu aria-hidden="true" size={24} />}

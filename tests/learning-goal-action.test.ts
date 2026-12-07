@@ -6,14 +6,14 @@ import esmock from 'esmock';
 async function loadAction(userId: string | null, fail = false) {
   const writes: unknown[] = [];
   const invalidations: string[] = [];
-  const module = await esmock.strict(path.join(process.cwd(), 'app/profile/goal/actions.ts'), {
+  const actionModule = await esmock.strict(path.join(process.cwd(), 'app/profile/goal/actions.ts'), {
     'next/cache': { revalidatePath: (path: string) => invalidations.push(path) },
     [path.join(process.cwd(), 'lib/clerk-user-sync.ts')]: { syncCurrentClerkUser: async () => userId },
     [path.join(process.cwd(), 'lib/prismadb.ts')]: {
       prismadb: { learningGoal: { upsert: async (data: unknown) => { if (fail) throw new Error('offline'); writes.push(data); } } },
     },
   });
-  return { ...module, writes, invalidations };
+  return { ...actionModule, writes, invalidations };
 }
 
 test('goal saves require sign-in and validate course before writing', async () => {

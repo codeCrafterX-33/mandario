@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Search, UsersRound } from "lucide-react";
 import type { Prisma } from "@/generated/prisma/client";
@@ -33,7 +34,7 @@ export default async function AdminUsersPage({
     deletedAt: null,
     AND: [
       accessFilter,
-      ...search.split(/\s+/).filter(Boolean).map((term): Prisma.UserWhereInput => ({
+      ...search.split(/\s+/).filter(Boolean).slice(0, 6).map((term): Prisma.UserWhereInput => ({
         OR: [
           { email: { contains: term, mode: "insensitive" } },
           { firstName: { contains: term, mode: "insensitive" } },
@@ -140,7 +141,7 @@ export default async function AdminUsersPage({
                       <th className="px-6 py-5 font-normal" scope="row">
                         <div className="flex items-center gap-3">
                           {user.imageUrl ? (
-                            <img alt="" className="h-10 w-10 shrink-0 rounded-full object-cover" height={40} src={user.imageUrl} width={40} />
+                            <Image unoptimized loading="eager" alt="" className="h-10 w-10 shrink-0 rounded-full object-cover" height={40} src={user.imageUrl} width={40} />
                           ) : (
                             <span aria-hidden="true" className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-vermilion-50 font-bold text-vermilion-700">{name.charAt(0).toUpperCase()}</span>
                           )}

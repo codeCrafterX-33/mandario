@@ -42,7 +42,7 @@ export default async function QuizzesPage() {
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-600">
           5-minute unit checkpoints paired with targeted Listening, Reading, and Vocabulary drills
-          to bridge your `/learn` lessons and full-length HSK mock exams.
+          to bridge your Chinese lessons and full-length HSK mock exams.
         </p>
 
         {checkpoints.length > 0 && (
