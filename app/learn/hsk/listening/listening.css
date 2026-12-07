@@ -21,17 +21,20 @@
 .listening-track-tab[aria-current=page] {background:#a85124;border-color:#8f421b;color:#fffaf0;box-shadow:0 2px 8px rgba(168,81,36,.24)}
 .listening-track-tab[aria-current=page]:hover {background:#8f421b;border-color:#783514}
 .listening-scene {
-  margin:.7rem 0 0; min-height:clamp(12rem,24vw,18rem); display:flex; flex-direction:column; justify-content:flex-end;
-  padding:clamp(1.5rem,5vw,3.75rem); color:#fff9ea; background-color:#241e18;
-  background-image:linear-gradient(90deg,#241e18 45%,rgba(36,30,24,.88) 55%,transparent 78%),url('/images/mandario/hsk-1-coffee-poster.webp');
-  background-position:center,right center; background-size:100% 100%,contain; background-repeat:no-repeat; border-radius:1.25rem 1.25rem 0 0;
+  margin:.7rem 0 0;display:grid;grid-template-columns:1fr 1fr;
+  color:#fff9ea;background:#241e18;border-radius:1.25rem 1.25rem 0 0;overflow:hidden;
 }
+.listening-scene-art {position:relative;grid-column:2;grid-row:1;min-height:19rem;aspect-ratio:1;background-color:#e7dac5;background-size:cover;background-position:center top}
+.listening-scene-copy {grid-column:1;grid-row:1;align-self:center;padding:clamp(1.5rem,4vw,3rem)}
+.listening-episode-strip {display:flex;flex-direction:column;gap:.45rem;min-width:0}
+.listening-cassette {display:none}
 .listening-level {font:600 .78rem/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#f5d6a1;margin:0}
 .listening-nav-meta {display:block;font:600 .7rem/1.4 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .listening-scene-meta {display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}
 .listening-scene-sticker {display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .65rem;border-radius:999px;background:rgba(37,78,65,.92);border:1px solid #f5d6a1;color:#fff9ea;font:650 .74rem/1.3 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;transform:rotate(-1.5deg);box-shadow:0 2px 6px rgba(0,0,0,.22)}
 .listening-scene h1,.listening-practice h2,.listening-layout nav h2 {font-family:Georgia,serif;font-weight:400;line-height:1.08}
-.listening-scene h1 {font-size:clamp(2.9rem,7vw,5.8rem);margin:.35rem 0 0}
+.listening-scene h1 {max-width:100%;font-size:clamp(2.65rem,5.5vw,5rem);margin:.35rem 0 0;text-wrap:balance}
+.listening-scene-lesson {max-width:100%;margin:.65rem 0 0}
 .listening-layout {display:grid;grid-template-columns:minmax(16.5rem,19.5rem) minmax(0,1fr);background:var(--paper);border:1px solid #d6ccbb;border-radius:0 0 1.25rem 1.25rem;overflow:hidden}
 .listening-layout nav,.listening-workspace {padding:clamp(1.1rem,3vw,2.5rem)}
 .listening-layout nav {background:#f5efe3;border-right:1px solid #d6ccbb;display:flex;flex-direction:column;gap:.45rem}
@@ -64,13 +67,20 @@
 .listening-related {margin-top:1.2rem}
 .listening-lab :focus-visible {outline:3px solid #247258;outline-offset:3px}
 @media(max-width:680px) {
-  .listening-scene {min-height:0;aspect-ratio:16/9;padding:1rem;background-size:100% 100%,contain;background-image:linear-gradient(0deg,rgba(26,20,15,.92),transparent 80%),url('/images/mandario/hsk-1-coffee-poster.webp')}
+  .listening-scene {grid-template-columns:minmax(0,1fr)}
+  .listening-scene-art {grid-column:1;grid-row:1;min-height:22rem;aspect-ratio:1}
+  .listening-scene-copy {position:relative;grid-column:1;grid-row:1;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;padding:7rem 1.25rem 1.25rem;background:linear-gradient(0deg,rgba(36,30,24,.98),rgba(36,30,24,.75) 27%,transparent 65%)}
   .listening-scene h1 {font-size:clamp(2rem,8vw,3rem)}
   .listening-layout {grid-template-columns:minmax(0,1fr)}
-  .listening-layout nav {display:grid;grid-template-columns:1fr 1fr;gap:.5rem;border-right:0;border-bottom:1px solid #d6ccbb}
-  .listening-layout nav .listening-nav-head {grid-column:1/-1;margin-bottom:.35rem}
+  .listening-layout nav {min-width:0;border-right:0;border-bottom:1px solid #d6ccbb}
   .listening-layout nav h2 {font-size:1.2rem}
-  .listening-layout nav a {padding:.65rem .75rem}
+  .listening-episode-strip {position:relative;flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;gap:.75rem;padding:.25rem .25rem .85rem;scroll-padding-inline:.25rem}
+  .listening-layout nav a {flex:0 0 13.5rem;scroll-snap-align:start;padding:.8rem;border:1px solid #c9bda7;border-bottom:4px solid #b8aa91;background:#eee4d1;box-shadow:0 3px 5px #29251e12;transition:transform .18s ease,background .18s ease}
+  .listening-layout nav a[aria-current=page] {border-color:var(--jade)}
+  .listening-layout nav a:active {transform:translateY(2px)}
+  .listening-cassette {display:flex;justify-content:space-between;align-items:center;width:100%;height:2.2rem;margin-bottom:.35rem;padding:0 1.6rem;border:1px solid #a69981;border-radius:.6rem;background:#39382f}
+  .listening-cassette i {width:1.3rem;height:1.3rem;border:4px solid #e7dac5;border-radius:50%;background:#39382f}
+
 }
 
 .listening-practice ol.listening-book {
@@ -142,3 +152,5 @@
 .listening-studio > audio {display:none}
 .listening-practice h3 {font-size:1.1rem;font-weight:650}
 @media(max-width:600px){.listening-toolbar button,.listening-actions button {flex:1 1 8rem}.listening-studio select{max-width:100%}.listening-line-bar{top:3.75rem}}
+
+@media(prefers-reduced-motion:reduce) {.listening-layout nav a {transition:none}}

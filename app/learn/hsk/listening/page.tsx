@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { auth } from '@clerk/nextjs/server';
@@ -13,6 +14,7 @@ import type { ListeningMeta, AssistanceMeta, SpeakingMeta } from '@/lib/listenin
 import { ListeningPractice } from './practice';
 import { EpisodeNav } from './episode-nav';
 import { LaoshiToastViewport } from '@/components/mascot/LaoshiToast';
+import { listeningHeaderImage } from './header-art';
 import './listening.css';
 
 export const metadata = { title: 'HSK Listening Lab · Mandario' };
@@ -30,6 +32,7 @@ export default async function ListeningPage({ searchParams }: {
   const episode = episodes[Number(query.episode ?? 1) - 1] ?? episodes[0];
   if (!episode) notFound();
   const levelLabel = 'HSK ' + trackId.slice(-1);
+  const headerImage = listeningHeaderImage(episode.id);
   const manifest: Record<string, string> = manifests[trackId];
   const contentVersion = listeningContentVersion(episode);
   const { userId } = isClerkConfigured() ? await auth() : { userId: null };
@@ -81,7 +84,11 @@ export default async function ListeningPage({ searchParams }: {
             </Link>
           ))}
         </nav>
-        <header className="listening-scene">
+        <header
+          className="listening-scene"
+        >
+          {headerImage && <div className="listening-scene-art" aria-hidden="true" style={{ backgroundImage: `url("${headerImage}")` } as CSSProperties} />}
+          <div className="listening-scene-copy">
           <div className="listening-scene-meta">
             <p className="listening-level">{levelLabel} · Listening Lab</p>
             {completedIds.includes(episode.id) && (
@@ -89,7 +96,8 @@ export default async function ListeningPage({ searchParams }: {
             )}
           </div>
           <h1>{episode.title}</h1>
-          <p>{lesson ? `Lesson ${lesson.number} · ${lesson.title}` : 'Everyday conversations'}</p>
+          <p className="listening-scene-lesson">{lesson ? `Lesson ${lesson.number} · ${lesson.title}` : 'Everyday conversations'}</p>
+          </div>
         </header>
         <div className="listening-layout">
           <EpisodeNav items={episodeNavItems} initialCompletedIds={completedIds} />

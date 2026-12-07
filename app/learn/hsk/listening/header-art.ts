@@ -1,0 +1,42 @@
+const illustrations: Readonly<Record<string, string>> = {
+  'hsk1-cafe': 'hsk-1-coffee-poster',
+  'hsk1-cafe-order': 'course/hsk-2/coffee',
+  'hsk1-tea-time': 'course/hsk-3/courtyard',
+  'hsk1-family-visit': 'course/hsk-3/neighbors',
+  'hsk1-school-visit': 'course/hsk-2/transit',
+  'hsk1-fruit-order': 'course/hsk-2/watermelon',
+  'hsk1-study-together': 'hsk-1-flashcard-scene',
+  'hsk1-afternoon-call': 'course/hsk-2/opinion',
+  'hsk1-rainy-day': 'course/hsk-3/seasons',
+  'hsk1-station-call': 'course/hsk-2/airport',
+  'hsk1-everyday-new-friend': 'course/hsk-2/together',
+  'hsk1-everyday-shared-meal': 'course/hsk-3/celebration',
+  'hsk1-everyday-before-home': 'course/hsk-3/homecoming',
+
+  'hsk2-01-morning-call': 'course/hsk-2/happy',
+  'hsk2-02-after-school': 'course/hsk-3/study',
+  'hsk2-03-introductions': 'course/hsk-3/neighbors',
+  'hsk2-03-before-class': 'hsk-2-study-scene',
+  'hsk2-04-at-the-station': 'course/hsk-3/journey',
+  'hsk2-05-a-weekend-trip': 'hsk-3-catalog-landscape',
+  'hsk2-06-at-the-shop': 'course/hsk-3/shopping',
+  'hsk2-07-ordering-lunch': 'course/hsk-2/dining',
+  'hsk2-08-an-afternoon-plan': 'course/hsk-3/understanding',
+  'hsk2-09-a-small-surprise': 'course/hsk-2/gifts',
+  'hsk2-09-feeling-better': 'course/hsk-2/classroom',
+  'hsk2-10-after-the-lesson': 'course/hsk-3/solving',
+  'hsk2-everyday-weekend-rain': 'course/hsk-2/weather',
+  'hsk2-everyday-birthday-gift': 'course/hsk-2/market',
+  'hsk2-everyday-trip-back': 'listening/riverbank-v2',
+
+  'hsk3-01-weekend-plan': 'course/hsk-3/packing',
+  'hsk3-02-library-meeting': 'hsk-3-library-poster',
+  'hsk3-03-guest-visit': 'course/hsk-3/hosting',
+  'hsk3-03-quiet-practice': 'course/hsk-3/practice',
+  'hsk3-04-feeling-better': 'listening/changing-the-plan',
+};
+
+export function listeningHeaderImage(episodeId: string) {
+  const illustration = illustrations[episodeId];
+  return illustration ? `/images/mandario/${illustration}.webp` : undefined;
+}
