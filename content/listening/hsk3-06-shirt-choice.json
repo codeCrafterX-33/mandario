@@ -1,0 +1,238 @@
+{
+  "title": "A shirt that fits",
+  "trackId": "hsk-3",
+  "prerequisite": "hsk3-choose-something-that-fits",
+  "audioKey": "dialogue:hsk3-06-shirt-choice",
+  "targetSeconds": 105,
+  "lines": [
+    [
+      "Lin",
+      "你看这件蓝衬衫怎么样？我想给爸爸买件新的。他那件旧的已经穿了三年。",
+      "Nǐ kàn zhè jiàn lán chènshān zěnmeyàng? Wǒ xiǎng gěi bàba mǎi jiàn xīn de. Tā nà jiàn jiù de yǐjīng chuān le sān nián.",
+      "What do you think of this blue shirt? I want to get Dad a new one. He’s worn his old one for three years."
+    ],
+    [
+      "Chen",
+      "颜色不错，可是你爸爸比你高。你试一下，如果你穿着正合适，他穿可能就短了。",
+      "Yánsè búcuò, kěshì nǐ bàba bǐ nǐ gāo. Nǐ shì yíxià, rúguǒ nǐ chuānzhe zhèng héshì, tā chuān kěnéng jiù duǎn le.",
+      "The color is nice, but your dad is taller than you. Try it on. If it fits you just right, it may be too short for him."
+    ],
+    [
+      "Lin",
+      "我刚才试了。这件我穿着正好。爸爸比我高五厘米左右，我得找一件长一点儿的。",
+      "Wǒ gāngcái shì le. Zhè jiàn wǒ chuānzhe zhènghǎo. Bàba bǐ wǒ gāo wǔ límǐ zuǒyòu, wǒ děi zhǎo yí jiàn cháng yìdiǎnr de.",
+      "I just tried it on. It fits me perfectly. Dad is about five centimeters taller than I am, so I need to find a slightly longer one."
+    ],
+    [
+      "Chen",
+      "那边有两三件长一点儿的。你看看这件绿的，放在这件蓝的旁边就看得出来。",
+      "Nàbiān yǒu liǎng sān jiàn cháng yìdiǎnr de. Nǐ kànkan zhè jiàn lǜ de, fàng zài zhè jiàn lán de pángbiān jiù kàn de chūlai.",
+      "There are two or three slightly longer ones over there. Look at this green one. You can see the difference if you put it next to the blue one."
+    ],
+    [
+      "Lin",
+      "真的，蓝的没有绿的长。两件的价格一样吗？我想买一百元左右的。",
+      "Zhēn de, lán de méiyǒu lǜ de cháng. Liǎng jiàn de jiàgé yíyàng ma? Wǒ xiǎng mǎi yì bǎi yuán zuǒyòu de.",
+      "You’re right. The blue one isn’t as long as the green one. Are they the same price? I want to spend around a hundred yuan."
+    ],
+    [
+      "Chen",
+      "不一样。蓝的一百元，绿的一百二十元。那件黄的最便宜，只要八十元。",
+      "Bù yíyàng. Lán de yì bǎi yuán, lǜ de yì bǎi èrshí yuán. Nà jiàn huáng de zuì piányi, zhǐ yào bāshí yuán.",
+      "No. The blue one is a hundred yuan and the green one is a hundred and twenty. The yellow one is the cheapest, at only eighty yuan."
+    ],
+    [
+      "Lin",
+      "黄的虽然便宜，可是爸爸平时不穿黄色。绿的长一点儿，不过他更喜欢蓝色。",
+      "Huáng de suīrán piányi, kěshì bàba píngshí bù chuān huángsè. Lǜ de cháng yìdiǎnr, búguò tā gèng xǐhuan lánsè.",
+      "The yellow one is cheap, but Dad doesn’t usually wear yellow. The green one is a bit longer, but he prefers blue."
+    ],
+    [
+      "Chen",
+      "那就问问有没有跟绿的一样长的蓝衬衫。你也可以给你爸爸打个电话。",
+      "Nà jiù wènwen yǒu méiyǒu gēn lǜ de yíyàng cháng de lán chènshān. Nǐ yě kěyǐ gěi nǐ bàba dǎ ge diànhuà.",
+      "Ask whether they have a blue shirt as long as the green one. You could also call your dad."
+    ],
+    [
+      "Lin",
+      "我不想现在告诉他。这是他的生日礼物。我先去问问，你在这里等我一下。",
+      "Wǒ bù xiǎng xiànzài gàosu tā. Zhè shì tā de shēngrì lǐwù. Wǒ xiān qù wènwen, nǐ zài zhèlǐ děng wǒ yíxià.",
+      "I don’t want to tell him yet. It’s his birthday present. I’ll go ask first. Wait here a moment."
+    ],
+    [
+      "Chen",
+      "好。别忘了问一下，要是你爸爸穿着不合适，可以拿回来换吗？",
+      "Hǎo. Bié wàng le wèn yíxià, yàoshi nǐ bàba chuānzhe bù héshì, kěyǐ ná huílai huàn ma?",
+      "Okay. Remember to ask if you can bring it back to exchange if it doesn’t fit your dad."
+    ],
+    [
+      "Lin",
+      "我问过了，不合适的话，三天内可以换。他们还有一件长的，也是蓝色的。",
+      "Wǒ wèn guo le, bù héshì de huà, sān tiān nèi kěyǐ huàn. Tāmen hái yǒu yí jiàn cháng de, yě shì lánsè de.",
+      "I asked. If it doesn’t fit, we can exchange it within three days. They also have a longer one in blue."
+    ],
+    [
+      "Chen",
+      "这件跟绿的一样长。你看，颜色跟你爸爸那件旧衬衫也差不多。",
+      "Zhè jiàn gēn lǜ de yíyàng cháng. Nǐ kàn, yánsè gēn nǐ bàba nà jiàn jiù chènshān yě chàbuduō.",
+      "This one is as long as the green one. Look, the color is also close to your dad’s old shirt."
+    ],
+    [
+      "Lin",
+      "是啊，也是一百元，比绿的便宜二十元。颜色和长短都合适，我就买这件。",
+      "Shì a, yě shì yì bǎi yuán, bǐ lǜ de piányi èrshí yuán. Yánsè hé chángduǎn dōu héshì, wǒ jiù mǎi zhè jiàn.",
+      "Yes, it’s also a hundred yuan, twenty less than the green one. The color and the length are both right. I’ll get this one."
+    ],
+    [
+      "Chen",
+      "好。你带信用卡了吗？你不是说你只有五十元吗？",
+      "Hǎo. Nǐ dài xìnyòngkǎ le ma? Nǐ bú shì shuō nǐ zhǐ yǒu wǔshí yuán ma?",
+      "Great. Did you bring your credit card? Didn’t you say you only had fifty yuan?"
+    ],
+    [
+      "Lin",
+      "带了，我用信用卡吧。买完我们去吃饭，今天晚上再把礼物送给爸爸。",
+      "Dài le, wǒ yòng xìnyòngkǎ ba. Mǎi wán wǒmen qù chīfàn, jīntiān wǎnshang zài bǎ lǐwù sòng gěi bàba.",
+      "I did. I’ll use my credit card. Let’s eat after I buy it. I’ll give Dad his present tonight."
+    ],
+    [
+      "Chen",
+      "行。他常穿这样的颜色，我觉得他一定会满意。要是太长，我们明天再来。",
+      "Xíng. Tā cháng chuān zhèyàng de yánsè, wǒ juéde tā yídìng huì mǎnyì. Yàoshi tài cháng, wǒmen míngtiān zài lái.",
+      "Sounds good. He wears that color a lot, so I’m sure he’ll like it. If it’s too long, we’ll come back tomorrow."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "Why does Lin need a longer shirt?",
+      "options": [
+        "Dad is taller than Lin.",
+        "Dad’s old shirt is too long.",
+        "The green shirt costs less."
+      ],
+      "answer": 0,
+      "cue": "Lin compares their heights after trying on the first shirt.",
+      "line": 2
+    },
+    {
+      "prompt": "哪件衬衫最便宜？",
+      "options": [
+        "蓝的。",
+        "绿的。",
+        "黄的。"
+      ],
+      "answer": 2,
+      "cue": "Listen for the color mentioned with the lowest of the three prices.",
+      "line": 5
+    },
+    {
+      "prompt": "Why does Lin decide against the yellow shirt?",
+      "options": [
+        "It’s too short.",
+        "Dad doesn’t usually wear yellow.",
+        "The shop won’t exchange it."
+      ],
+      "answer": 1,
+      "cue": "Lin says what Dad normally wears after acknowledging the price.",
+      "line": 6
+    },
+    {
+      "prompt": "衬衫不合适的话，几天内可以换？",
+      "options": [
+        "三天。",
+        "五天。",
+        "七天。"
+      ],
+      "answer": 0,
+      "cue": "Listen to what Lin learned after asking about an exchange.",
+      "line": 10
+    },
+    {
+      "prompt": "How will Lin pay?",
+      "options": [
+        "With fifty yuan in cash.",
+        "Chen will pay.",
+        "With a credit card."
+      ],
+      "answer": 2,
+      "cue": "Lin confirms the payment method before suggesting dinner.",
+      "line": 14
+    }
+  ],
+  "starts": [
+    0,
+    6.66,
+    15.04,
+    22.7,
+    29.29,
+    35.54,
+    44.4,
+    53.84,
+    60.6,
+    67.54,
+    73.3,
+    79.5,
+    85.3,
+    92.36,
+    96.94,
+    103.06
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk3-06-shirt-choice-line-01",
+    "dialogue:hsk3-06-shirt-choice-line-02",
+    "dialogue:hsk3-06-shirt-choice-line-03",
+    "dialogue:hsk3-06-shirt-choice-line-04",
+    "dialogue:hsk3-06-shirt-choice-line-05",
+    "dialogue:hsk3-06-shirt-choice-line-06",
+    "dialogue:hsk3-06-shirt-choice-line-07",
+    "dialogue:hsk3-06-shirt-choice-line-08",
+    "dialogue:hsk3-06-shirt-choice-line-09",
+    "dialogue:hsk3-06-shirt-choice-line-10",
+    "dialogue:hsk3-06-shirt-choice-line-11",
+    "dialogue:hsk3-06-shirt-choice-line-12",
+    "dialogue:hsk3-06-shirt-choice-line-13",
+    "dialogue:hsk3-06-shirt-choice-line-14",
+    "dialogue:hsk3-06-shirt-choice-line-15",
+    "dialogue:hsk3-06-shirt-choice-line-16"
+  ],
+  "intentCues": [
+    "Ask for an opinion and explain who the gift is for.",
+    "Compare heights and suggest trying it on.",
+    "Say how it fits and estimate the difference in height.",
+    "Point out a longer option and compare the shirts side by side.",
+    "Compare length and ask about the prices.",
+    "Give three prices and identify the cheapest shirt.",
+    "Explain how color affects your choice.",
+    "Suggest asking for the same length in a different color.",
+    "Explain why you’re keeping the gift a surprise.",
+    "Remind your friend to ask about exchanging the gift.",
+    "Report the exchange window and identify another option.",
+    "Compare two shirts in length and color.",
+    "State your choice and explain why it fits your budget.",
+    "Ask how your friend plans to pay.",
+    "Confirm the payment method and say when you’ll give the gift.",
+    "Predict the recipient’s reaction and give a backup plan."
+  ],
+  "preListen": [
+    {
+      "chinese": "厘米",
+      "pinyin": "límǐ",
+      "english": "centimeter"
+    },
+    {
+      "chinese": "价格",
+      "pinyin": "jiàgé",
+      "english": "price"
+    },
+    {
+      "chinese": "差不多",
+      "pinyin": "chàbuduō",
+      "english": "about the same"
+    },
+    {
+      "chinese": "内",
+      "pinyin": "nèi",
+      "english": "within"
+    }
+  ]
+}

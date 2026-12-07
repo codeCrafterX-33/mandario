@@ -105,3 +105,7 @@ Episode 5, **Changing the plan** (`hsk3-04-feeling-better`), has 16 turns, 382 h
 ## HSK 3 lesson 6
 
 Episode 6, **Just before leaving** (`hsk3-05-missing-key`), links to **Find a way through**. It has 16 turns, 396 hanzi, five questions, and 16 role-play cues. A single Flash Lite TTS take produced the 98.49-second mastered recording. Local faster-whisper small matched 99.0% of the full script and independently transcribed all 16 clips, each with at least 95% normalized character similarity. The source and alignment are under `tmp/listening/takes/hsk3-05-missing-key/`. All 17 Cloudinary URLs returned HTTP 200. Postgres readback confirmed the 17 matching audio records and the lesson attachment.
+
+## HSK 3 lesson 7
+
+Episode 7, **A shirt that fits** (`hsk3-06-shirt-choice`), links to **Choose something that fits**. The 110.89-second shopping dialogue includes 16 turns, 444 hanzi, five questions, 16 role-play cues, and a unique clothing shop header. A single Flash Lite TTS take was audited with local faster-whisper small, which matched 99.2% of the full script after normalizing numerals. All 16 line clips were independently transcribed. Three returned near-homophone substitutions, with the expected lines present and no evidence of clipping or missing turns. All 17 Cloudinary URLs returned HTTP 200, and Postgres readback confirmed the matching audio records and the lesson attachment.

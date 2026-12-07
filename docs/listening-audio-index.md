@@ -49,6 +49,7 @@ These are episodes 11–13 within HSK 1; existing episode positions remain uncha
 | hsk3-03-quiet-practice | Practising with a friend | 16 | 102.97s | HSK 3 lesson 4: Make time for what you love |
 | hsk3-04-feeling-better | Changing the plan | 16 | 101.09s | HSK 3 lesson 5: Feel better day by day |
 | hsk3-05-missing-key | Just before leaving | 16 | 98.49s | HSK 3 lesson 6: Find a way through |
+| hsk3-06-shirt-choice | A shirt that fits | 16 | 110.89s | HSK 3 lesson 7: Choose something that fits |
 
 Selected source: `tmp/listening/takes/hsk3-01-weekend-plan/hsk3-pilot-v3.wav`. The full recording and 16 line replays are hosted in the dedicated listening account and verified in Postgres. Earlier takes and audit evidence are preserved locally. See `docs/listening-hsk3-pilot.md` for content review and release limits.
 

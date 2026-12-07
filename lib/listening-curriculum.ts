@@ -32,6 +32,7 @@ import hsk3GuestVisit from '@/content/listening/hsk3-03-guest-visit.json';
 import hsk3QuietPractice from '@/content/listening/hsk3-03-quiet-practice.json';
 import hsk3FeelingBetter from '@/content/listening/hsk3-04-feeling-better.json';
 import hsk3MissingKey from '@/content/listening/hsk3-05-missing-key.json';
+import hsk3ShirtChoice from '@/content/listening/hsk3-06-shirt-choice.json';
 
 export type ListeningEpisode = Omit<typeof hsk1Cafe, 'prerequisite'> & {
   /** Optional course link; standalone scenes have an authoring vocabulary ceiling instead. */
@@ -77,6 +78,7 @@ export const listeningEpisodes: ListeningEpisode[] = [
   { ...hsk3QuietPractice, id: 'hsk3-03-quiet-practice', trackId: 'hsk-3' },
   { ...hsk3FeelingBetter, id: 'hsk3-04-feeling-better', trackId: 'hsk-3' },
   { ...hsk3MissingKey, id: 'hsk3-05-missing-key', trackId: 'hsk-3' },
+  { ...hsk3ShirtChoice, id: 'hsk3-06-shirt-choice', trackId: 'hsk-3' },
 ];
 
 export function findListeningEpisode(id: string) {

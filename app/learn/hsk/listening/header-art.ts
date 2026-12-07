@@ -35,6 +35,7 @@ const illustrations: Readonly<Record<string, string>> = {
   'hsk3-03-quiet-practice': 'course/hsk-3/practice',
   'hsk3-04-feeling-better': 'listening/changing-the-plan',
   'hsk3-05-missing-key': 'listening/just-before-leaving',
+  'hsk3-06-shirt-choice': 'listening/a-shirt-that-fits',
 };
 
 export function listeningHeaderImage(episodeId: string) {

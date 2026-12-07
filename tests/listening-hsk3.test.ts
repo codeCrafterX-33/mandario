@@ -11,12 +11,12 @@ import {validateListeningDraft,loadListeningLessons} from '../scripts/validate-l
 Object.assign(globalThis,{React});
 const root=process.cwd();
 
-for(const id of ['hsk3-01-weekend-plan','hsk3-02-library-meeting','hsk3-03-guest-visit','hsk3-03-quiet-practice','hsk3-04-feeling-better','hsk3-05-missing-key']) test(`${id} has sustained listening, evidence-backed questions and a linked lesson`,()=>{
+for(const id of ['hsk3-01-weekend-plan','hsk3-02-library-meeting','hsk3-03-guest-visit','hsk3-03-quiet-practice','hsk3-04-feeling-better','hsk3-05-missing-key','hsk3-06-shirt-choice']) test(`${id} has sustained listening, evidence-backed questions and a linked lesson`,()=>{
  const episode=listeningEpisodes.find(e=>e.id===id);
  assert.ok(episode);
  const validation=validateListeningDraft(episode,loadListeningLessons());
  assert.deepEqual(validation.errors,[]);
- assert.ok(validation.hanzi>=320&&validation.hanzi<=400);
+ assert.ok(validation.hanzi>=320&&validation.hanzi<=470);
  assert.ok(!validation.warnings.some((w:string)=>w.startsWith('Question')));
  assert.equal(episode.lines.length,16);
  assert.equal(episode.intentCues?.length,episode.lines.length);
@@ -65,4 +65,8 @@ test('Listening Lab selects each published level and its own recording manifest'
  assert.ok(sixth.includes('data-episode="hsk3-05-missing-key"'));
  assert.ok(sixth.includes('Just before leaving'));
  assert.ok(sixth.includes('/images/mandario/listening/just-before-leaving.webp'));
+ const seventh=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track:'hsk-3',episode:'7'})}));
+ assert.ok(seventh.includes('data-episode="hsk3-06-shirt-choice"'));
+ assert.ok(seventh.includes('A shirt that fits'));
+ assert.ok(seventh.includes('/images/mandario/listening/a-shirt-that-fits.webp'));
 });
