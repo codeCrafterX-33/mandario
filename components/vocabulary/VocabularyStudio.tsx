@@ -323,7 +323,7 @@ export function VocabularyStudio({
                   { id: "hsk-1", label: "HSK 1 Lessons (1–12)" },
                   { id: "hsk-2", label: "HSK 2 Lessons (1–12)" },
                   { id: "hsk-3", label: "HSK 3 Lessons (1–12)" },
-                  { id: "hsk-4", label: "HSK 4 Lessons (1–4)" },
+                  { id: "hsk-4", label: "HSK 4 Lessons (1–20)" },
                   { id: "elementary-1", label: "Elementary I Lessons (1–30)" },
                 ] as const
               ).map((trackOpt) => (

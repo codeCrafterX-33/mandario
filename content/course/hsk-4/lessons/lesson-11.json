@@ -1,0 +1,199 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-reading-with-depth",
+  "number": 11,
+  "unitNumber": 3,
+  "title": "Books that stay with you",
+  "chinese": "多读好书",
+  "pinyin": "duō dú hǎo shū",
+  "minutes": 45,
+  "color": "blue",
+  "defaultPinyin": true,
+  "subtitle": "Talk about reading habits, books, and ideas: emphasize extremes, warn of consequences, and express unwavering truths.",
+  "goals": [
+    "Emphasize an extreme example with 连…也 / 都…",
+    "State what happens if not with 否则 and express unconditional truths with 无论.",
+    "Contrast ideas formally with 然而 and connect parallel actions with 同时."
+  ],
+  "words": [
+    { "hanzi": "连", "pinyin": "lián", "meaning": "even (emphatic)", "hint": "Pairs with 也 or 都: 连…也 / 都….", "pos": "prep.", "example": { "zh": "这本书太精彩了，连不爱看书的弟弟也读完了。", "pinyin": "zhè běn shū tài jīng cǎi le， lián bú ài kàn shū de dì di yě dú wán le。", "en": "This book is so gripping that even my younger brother who dislikes reading finished it." } },
+    { "hanzi": "否则", "pinyin": "fǒu zé", "meaning": "otherwise; or else", "hint": "Introduces the consequence if the first condition is not met.", "pos": "conj.", "example": { "zh": "得提前报名，否则可能没有座位了。", "pinyin": "děi tí qián bào míng， fǒu zé kě néng méi yǒu zuò wèi le。", "en": "We need to register early; otherwise there might be no seats left." } },
+    { "hanzi": "无论", "pinyin": "wú lùn", "meaning": "no matter (what/how/whether)", "hint": "Slightly more formal than 不管; pairs with 都 or 也.", "pos": "conj.", "example": { "zh": "无论多忙，他每天睡前都要阅读二十页。", "pinyin": "wú lùn duō máng， tā měi tiān shuì qián dōu yào yuè dú èr shí yè。", "en": "No matter how busy he is, he reads twenty pages before bed every day." } },
+    { "hanzi": "然而", "pinyin": "rán ér", "meaning": "however; nevertheless", "hint": "Polished written/spoken contrast, similar to 但是.", "pos": "conj.", "example": { "zh": "这本小说不长，然而里面的道理很深。", "pinyin": "zhè běn xiǎo shuō bù cháng， rán ér lǐ miàn de dào lǐ hěn shēn。", "en": "This novel is not long; however, the ideas inside are very deep." } },
+    { "hanzi": "同时", "pinyin": "tóng shí", "meaning": "at the same time; meanwhile; moreover", "hint": "Can mean simultaneous timing or “in addition.”", "pos": "n./conj.", "example": { "zh": "阅读能增加知识，同时也能让人冷静下来。", "pinyin": "yuè dú néng zēng jiā zhī shi， tóng shí yě néng ràng rén lěng jìng xià lái。", "en": "Reading increases knowledge and at the same time helps people calm down." } },
+    { "hanzi": "阅读", "pinyin": "yuè dú", "meaning": "read (books, articles)", "hint": "More formal than 看书; common in 阅读习惯.", "pos": "v.", "example": { "zh": "养成每天阅读的习惯对学习很有帮助。", "pinyin": "yǎng chéng měi tiān yuè dú de xí guàn duì xué xí hěn yǒu bāng zhù。", "en": "Building a daily reading habit is very helpful for study." } },
+    { "hanzi": "杂志", "pinyin": "zá zhì", "meaning": "magazine", "hint": "Measured with 本: 一本杂志.", "pos": "n.", "example": { "zh": "客厅桌子上放着几本新杂志。", "pinyin": "kè tīng zhuō zi shang fàng zhe jǐ běn xīn zá zhì。", "en": "Several new magazines are sitting on the living room table." } },
+    { "hanzi": "小说", "pinyin": "xiǎo shuō", "meaning": "novel; fiction", "hint": "Measured with 本 or 篇.", "pos": "n.", "example": { "zh": "他最喜欢读历史方面的小说。", "pinyin": "tā zuì xǐ huan dú lì shǐ fāng miàn de xiǎo shuō。", "en": "He enjoys reading historical novels the most." } },
+    { "hanzi": "文章", "pinyin": "wén zhāng", "meaning": "article; essay", "hint": "Measured with 篇: 一篇文章.", "pos": "n.", "example": { "zh": "这篇文章内容清楚，非常值得一看。", "pinyin": "zhè piān wén zhāng nèi róng qīng chu， fēi cháng zhí de yí kàn。", "en": "This article has clear content and is well worth a read." } },
+    { "hanzi": "作家", "pinyin": "zuò jiā", "meaning": "writer; author (professional)", "hint": "Refers to a literary writer.", "pos": "n.", "example": { "zh": "那位著名作家今年出版了一本新书。", "pinyin": "nà wèi zhù míng zuò jiā jīn nián chū bǎn le yì běn xīn shū。", "en": "That famous writer published a new book this year." } },
+    { "hanzi": "作者", "pinyin": "zuò zhě", "meaning": "author; creator (of a text or work)", "hint": "Refers to the author of a specific book or article.", "pos": "n.", "example": { "zh": "读完以后，我想查一下作者的名字。", "pinyin": "dú wán yǐ hòu， wǒ xiǎng chá yí xià zuò zhě de míng zi。", "en": "After finishing it, I want to look up the author’s name." } },
+    { "hanzi": "著名", "pinyin": "zhù míng", "meaning": "famous; well-known", "hint": "Slightly more formal than 有名.", "pos": "adj.", "example": { "zh": "这座城市有很多著名的图书馆和书店。", "pinyin": "zhè zuò chéng shì yǒu hěn duō zhù míng de tú shū guǎn hé shū diàn。", "en": "This city has many famous libraries and bookstores." } },
+    { "hanzi": "知识", "pinyin": "zhī shi", "meaning": "knowledge", "hint": "Keep 识 light and neutral.", "pos": "n.", "example": { "zh": "多读书能学到很多课本以外的知识。", "pinyin": "duō dú shū néng xué dào hěn duō kè běn yǐ wài de zhī shi。", "en": "Reading widely lets you learn lots of knowledge beyond textbooks." } },
+    { "hanzi": "内容", "pinyin": "nèi róng", "meaning": "content; substance", "hint": "Applies to books, talks, courses, or meetings.", "pos": "n.", "example": { "zh": "这本书的封面简单，然而内容十分丰富。", "pinyin": "zhè běn shū de fēng miàn jiǎn dān， rán ér nèi róng shí fēn fēng fù。", "en": "This book’s cover is simple, yet its content is very rich." } },
+    { "hanzi": "页", "pinyin": "yè", "meaning": "page", "hint": "第一页 (page 1), 翻到第十页.", "pos": "m.", "example": { "zh": "我刚才看到了第五十页。", "pinyin": "wǒ gāng cái kàn dào le dì wǔ shí yè。", "en": "I just read up to page fifty." } },
+    { "hanzi": "禁止", "pinyin": "jìn zhǐ", "meaning": "prohibit; forbid", "hint": "Common on signs: 禁止抽烟, 禁止拍照.", "pos": "v.", "example": { "zh": "图书馆里禁止大声说话。", "pinyin": "tú shū guǎn lǐ jìn zhǐ dà shēng shuō huà。", "en": "Speaking loudly is prohibited inside the library." } },
+    { "hanzi": "经济", "pinyin": "jīng jì", "meaning": "economy; economical", "hint": "Covers both national economy and cost-effectiveness.", "pos": "n./adj.", "example": { "zh": "他大学学的是经济专业。", "pinyin": "tā dà xué xué de shì jīng jì zhuān yè。", "en": "His university major was economics." } },
+    { "hanzi": "镜子", "pinyin": "jìng zi", "meaning": "mirror", "hint": "Measured with 面 or 个.", "pos": "n.", "example": { "zh": "出门以前，她在镜子前整理了一下头发。", "pinyin": "chū mén yǐ qián， tā zài jìng zi qián zhěng lǐ le yí xià tóu fa。", "en": "Before going out, she tidied her hair in front of the mirror." } },
+    { "hanzi": "举", "pinyin": "jǔ", "meaning": "raise; lift; cite", "hint": "Common in 举手 (raise one’s hand) and 举例子 (give an example).", "pos": "v.", "example": { "zh": "有问题的同学可以举手。", "pinyin": "yǒu wèn tí de tóng xué kě yǐ jǔ shǒu。", "en": "Students who have questions can raise their hands." } },
+    { "hanzi": "举办", "pinyin": "jǔ bàn", "meaning": "hold; host (an event or exhibition)", "hint": "Takes events such as 活动, 展览, 比赛.", "pos": "v.", "example": { "zh": "书店下周末将举办一次读书交流会。", "pinyin": "shū diàn xià zhōu mò jiāng jǔ bàn yí cì dú shū jiāo liú huì。", "en": "The bookstore will host a reading salon next weekend." } },
+    { "hanzi": "举行", "pinyin": "jǔ xíng", "meaning": "hold (a meeting, ceremony, contest)", "hint": "Similar to 举办, often used for meetings and ceremonies.", "pos": "v.", "example": { "zh": "毕业典礼将在星期六上午举行。", "pinyin": "bì yè diǎn lǐ jiāng zài xīng qī liù shàng wǔ jǔ xíng。", "en": "The graduation ceremony will be held on Saturday morning." } },
+    { "hanzi": "拒绝", "pinyin": "jù jué", "meaning": "refuse; decline", "hint": "Takes a request or invitation as object: 拒绝邀请.", "pos": "v.", "example": { "zh": "既然大家热情邀请，我不好意思拒绝。", "pinyin": "jì rán dà jiā rè qíng yāo qǐng， wǒ bù hǎo yì si jù jué。", "en": "Since everyone invited me so warmly, I felt awkward refusing." } },
+    { "hanzi": "考虑", "pinyin": "kǎo lǜ", "meaning": "consider; think over", "hint": "Common in 考虑一下 (think it over).", "pos": "v.", "example": { "zh": "这个建议不错，我会认真考虑的。", "pinyin": "zhè gè jiàn yì bú cuò， wǒ huì rèn zhēn kǎo lǜ de。", "en": "This suggestion is good—I will consider it carefully." } },
+    { "hanzi": "棵", "pinyin": "kē", "meaning": "measure word for trees and plants", "hint": "一棵树 (a tree), 两棵花.", "pos": "m.", "example": { "zh": "图书馆门口种着两棵很高的大树。", "pinyin": "tú shū guǎn mén kǒu zhòng zhe liǎng kē hěn gāo de dà shù。", "en": "Two very tall trees are planted by the library entrance." } },
+    { "hanzi": "可怜", "pinyin": "kě lián", "meaning": "pitiful; poor (thing)", "hint": "Expresses sympathy for someone in a tough spot.", "pos": "adj.", "example": { "zh": "小猫在雨里站着，看起来真可怜。", "pinyin": "xiǎo māo zài yǔ lǐ zhàn zhe， kàn qǐ lái zhēn kě lián。", "en": "The little cat standing in the rain looks so pitiful." } },
+    { "hanzi": "可惜", "pinyin": "kě xī", "meaning": "what a pity; unfortunate", "hint": "Common in 太可惜了 (what a pity).", "pos": "adj.", "example": { "zh": "这么好的一本书没买到，真可惜。", "pinyin": "zhè me hǎo de yì běn shū méi mǎi dào， zhēn kě xī。", "en": "It is such a pity not to have bought such a good book." } },
+    { "hanzi": "客厅", "pinyin": "kè tīng", "meaning": "living room", "hint": "Room where guests are welcomed and families gather.", "pos": "n.", "example": { "zh": "周末我们喜欢在客厅里喝茶看书。", "pinyin": "zhōu mò wǒ men xǐ huan zài kè tīng lǐ hē chá kàn shū。", "en": "On weekends we like drinking tea and reading in the living room." } },
+    { "hanzi": "空", "pinyin": "kōng", "meaning": "empty; hollow (read kòng for free time)", "hint": "kōng = empty (空房间); kòng = free time (有空).", "pos": "adj./n.", "example": { "zh": "书架上还有好几个空位置。", "pinyin": "shū jià shang hái yǒu hǎo jǐ gè kōng wèi zhi。", "en": "There are still several empty spots on the bookshelf." } },
+    { "hanzi": "拉", "pinyin": "lā", "meaning": "pull; draw; play (violin/erhu)", "hint": "Pair with 推 (push): 拉门, 拉手.", "pos": "v.", "example": { "zh": "请拉一下门，门是往外开的。", "pinyin": "qǐng lā yí xià mén， mén shì wǎng wài kāi de。", "en": "Please pull the door—it opens outward." } },
+    { "hanzi": "来自", "pinyin": "lái zì", "meaning": "come from; originate from", "hint": "Common in 来自不同城市.", "pos": "v.", "example": { "zh": "参加这次活动的读者来自十几个城市。", "pinyin": "cān jiā zhè cì huó dòng de dú zhě lái zì shí jǐ gè chéng shì。", "en": "The readers attending this event come from more than a dozen cities." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l11-g1",
+      "title": "Even: 连…也 / 都…",
+      "formula": "连 + extreme example + 也 / 都 + Verb",
+      "summary": "连…也 / 都… emphasizes an unexpected or extreme case (“even…”). It works in both positive statements and negations (连一句话也没说).",
+      "examples": [
+        { "zh": "这本书连小孩子都看得懂。", "pinyin": "zhè běn shū lián xiǎo hái zi dōu kàn de dǒng。", "en": "Even children can understand this book." },
+        { "zh": "他看小说太认真了，连我进来都没注意。", "pinyin": "tā kàn xiǎo shuō tài rèn zhēn le， lián wǒ jìn lái dōu méi zhù yì。", "en": "He was so absorbed in the novel that he did not even notice me come in." }
+      ]
+    },
+    {
+      "id": "hsk4-l11-g2",
+      "title": "Otherwise: 否则",
+      "formula": "Action / Rule，否则 + unwanted consequence",
+      "summary": "否则 means “otherwise” or “if not,” warning what will happen if the first part is not followed.",
+      "examples": [
+        { "zh": "现在得出发了，否则肯定来不及。", "pinyin": "xiàn zài děi chū fā le， fǒu zé kěn dìng lái bu jí。", "en": "We have to leave now; otherwise we will definitely be too late." },
+        { "zh": "文章要写得清楚，否则读者很难理解。", "pinyin": "wén zhāng yào xiě de qīng chu， fǒu zé dú zhě hěn nán lǐ jiě。", "en": "An article should be written clearly; otherwise readers will find it hard to understand." }
+      ]
+    },
+    {
+      "id": "hsk4-l11-g3",
+      "title": "No matter what: 无论",
+      "formula": "无论 + question word / A 还是 B，都 / 也 + result",
+      "summary": "无论 introduces an open condition (“no matter what/who/how/whether”) and pairs with 都 or 也 in the main clause. It is slightly more formal than 不管.",
+      "examples": [
+        { "zh": "无论读什么书，最重要的是认真思考。", "pinyin": "wú lùn dú shén me shū， zuì zhòng yào de shì rèn zhēn sī kǎo。", "en": "No matter what book you read, the most important thing is to think carefully." },
+        { "zh": "无论工作多忙，她都坚持每天阅读。", "pinyin": "wú lùn gōng zuò duō máng， tā dōu jiān chí měi tiān yuè dú。", "en": "No matter how busy work is, she keeps reading every day." }
+      ]
+    },
+    {
+      "id": "hsk4-l11-g4",
+      "title": "However / nevertheless: 然而",
+      "formula": "Clause 1，然而 + contrasting Clause 2",
+      "summary": "然而 expresses a clear contrast (“however / nevertheless”), slightly more formal and literary than 可是 or 不过.",
+      "examples": [
+        { "zh": "那本杂志很薄，然而每一篇文章都很有深度。", "pinyin": "nà běn zá zhì hěn báo， rán ér měi yì piān wén zhāng dōu hěn yǒu shēn dù。", "en": "That magazine is thin; however, every article has real depth." },
+        { "zh": "很多人买了书，然而真正读完的人并不多。", "pinyin": "hěn duō rén mǎi le shū， rán ér zhēn zhèng dú wán de rén bìng bù duō。", "en": "Many people buy books; however, not many actually finish reading them." }
+      ]
+    },
+    {
+      "id": "hsk4-l11-g5",
+      "title": "At the same time: 同时",
+      "formula": "Action / Benefit 1，同时 + Action / Benefit 2",
+      "summary": "同时 means “at the same time” for two simultaneous actions or “moreover / at the same time” to add a second positive effect.",
+      "examples": [
+        { "zh": "多阅读能扩大知识面，同时还能让人更冷静。", "pinyin": "duō yuè dú néng kuò dà zhī shi miàn， tóng shí hái néng ràng rén gèng lěng jìng。", "en": "Reading widely broadens knowledge and at the same time helps people stay calmer." },
+        { "zh": "两场活动在星期六同时举行。", "pinyin": "liǎng chǎng huó dòng zài xīng qī liù tóng shí jǔ xíng。", "en": "The two events are being held at the same time on Saturday." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "空 (kōng empty) vs. 空 (kòng free time)",
+    "tipBody": "空盒子。有空儿。",
+    "tipAudioText": "空盒子。有空儿。",
+    "tipAudioPinyin": "Kōng hézi. Yǒu kòngr.",
+    "tipAudioEnglish": "Empty box. Have free time.",
+    "items": [
+      { "id": "hsk4-l11-sound1", "label": "empty box", "badge": "1", "chinese": "空盒子", "pinyin": "kōng hé zi", "meaning": "empty box", "hint": "First tone kōng means empty or hollow." },
+      { "id": "hsk4-l11-sound2", "label": "have free time", "badge": "2", "chinese": "有空儿", "pinyin": "yǒu kòngr", "meaning": "have free time", "hint": "Fourth tone kòng means free time or spare space." },
+      { "id": "hsk4-l11-sound3", "label": "reading", "badge": "3", "chinese": "阅读", "pinyin": "yuè dú", "meaning": "read", "hint": "Drop on 阅 (4th) then rise cleanly on 读 (2nd)." }
+    ]
+  },
+  "pattern": {
+    "formula": "无论 + open condition，Subject + 都 + steady habit",
+    "slots": [
+      { "id": "condition", "label": "What open condition?", "options": [{ "zh": "工作多忙", "pinyin": "gōng zuò duō máng", "en": "how busy work is" }, { "zh": "读什么书", "pinyin": "dú shén me shū", "en": "what book you read" }] },
+      { "id": "habit", "label": "What stays steady?", "options": [{ "zh": "每天阅读二十页", "pinyin": "měi tiān yuè dú èr shí yè", "en": "read twenty pages every day" }, { "zh": "能学到新知识", "pinyin": "néng xué dào xīn zhī shi", "en": "can learn new knowledge" }] }
+    ],
+    "zhTemplate": "无论{condition}，我都会{habit}。",
+    "pinyinTemplate": "wú lùn {condition}， wǒ dōu huì {habit}。",
+    "enTemplate": "No matter {condition}, I always {habit}.",
+    "noteTitle": "Open condition + 都",
+    "noteBody": "Use 无论 with a question word or degree phrase, then close with 都."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Sharing a favorite novel",
+      "setting": "Lin An and you talk about books in the living room.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "这本小说最近特别火，连我平时不爱看书的哥哥都读完了！", "pinyin": "zhè běn xiǎo shuō zuì jìn tè bié huǒ， lián wǒ píng shí bú ài kàn shū de gē ge dōu dú wán le！", "english": "This novel has been super popular lately—even my older brother who usually dislikes reading finished it!" },
+        { "speaker": "You", "chinese": "作者写得确实很棒，内容生动，同时能让人学到很多历史知识。", "pinyin": "zuò zhě xiě de què shí hěn bàng， nèi róng shēng dòng， tóng shí néng ràng rén xué dào hěn duō lì shǐ zhī shi。", "english": "The author really wrote it wonderfully—vivid content, and at the same time it teaches a lot of historical knowledge.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "下周末书店要举办一个交流会，那位著名作家也会来，咱们提前报名吧，否则肯定没座位。", "pinyin": "xià zhōu mò shū diàn yào jǔ bàn yí gè jiāo liú huì， nà wèi zhù míng zuò jiā yě huì lái， zán men tí qián bào míng ba， fǒu zé kěn dìng méi zuò wèi。", "english": "Next weekend the bookstore is hosting a talk and that famous writer is coming—let us register early, otherwise there will definitely be no seats." },
+        { "speaker": "You", "chinese": "好主意！无论那天多忙，我都要去听听。", "pinyin": "hǎo zhǔ yi！ wú lùn nà tiān duō máng， wǒ dōu yào qù tīng ting。", "english": "Great idea! No matter how busy that day is, I definitely want to go listen.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Building a quiet reading habit",
+      "setting": "Gao Ming asks how you finish so many books.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "你每天下班那么晚，怎么还能读这么多杂志和文章？", "pinyin": "nǐ měi tiān xià bān nà me wǎn， zěn me hái néng dú zhè me duō zá zhì hé wén zhāng？", "english": "You get off work so late every day—how do you still read so many magazines and articles?" },
+        { "speaker": "You", "chinese": "其实每晚只读十页左右，然而只要天天坚持，一年下来也不少。", "pinyin": "qí shí měi wǎn zhǐ dú shí yè zuǒ yòu， rán ér zhǐ yào tiān tiān jiān chí， yì nián xià lái yě bù shǎo。", "english": "Actually I only read about ten pages each night; however, as long as you keep at it daily, it adds up over a year.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "真可惜，我以前买了好多书放在客厅，却一直没怎么翻。", "pinyin": "zhēn kě xī， wǒ yǐ qián mǎi le hǎo duō shū fàng zài kè tīng， què yì zhí méi zěn me fān。", "english": "What a pity—I bought lots of books before and put them in the living room, yet I have barely opened them." },
+        { "speaker": "You", "chinese": "从今晚开始也不晚，睡前看几页，既放松又长知识。", "pinyin": "cóng jīn wǎn kāi shǐ yě bù wǎn， shuì qián kàn jǐ yè， jì fàng sōng yòu zhǎng zhī shi。", "english": "Starting tonight is not too late—reading a few pages before bed is both relaxing and builds knowledge.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "这本小说最近特别火，连我平时不爱看书的哥哥都读完了！", "pinyin": "zhè běn xiǎo shuō zuì jìn tè bié huǒ， lián wǒ píng shí bú ài kàn shū de gē ge dōu dú wán le！", "english": "This novel has been super popular lately—even my older brother who usually dislikes reading finished it!" },
+    { "speaker": "You", "chinese": "作者写得确实很棒，内容生动，同时能让人学到很多历史知识。", "pinyin": "zuò zhě xiě de què shí hěn bàng， nèi róng shēng dòng， tóng shí néng ràng rén xué dào hěn duō lì shǐ zhī shi。", "english": "The author really wrote it wonderfully—vivid content, and at the same time it teaches a lot of historical knowledge.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "下周末书店要举办一个交流会，那位著名作家也会来，咱们提前报名吧，否则肯定没座位。", "pinyin": "xià zhōu mò shū diàn yào jǔ bàn yí gè jiāo liú huì， nà wèi zhù míng zuò jiā yě huì lái， zán men tí qián bào míng ba， fǒu zé kěn dìng méi zuò wèi。", "english": "Next weekend the bookstore is hosting a talk and that famous writer is coming—let us register early, otherwise there will definitely be no seats." },
+    { "speaker": "You", "chinese": "好主意！无论那天多忙，我都要去听听。", "pinyin": "hǎo zhǔ yi！ wú lùn nà tiān duō máng， wǒ dōu yào qù tīng ting。", "english": "Great idea! No matter how busy that day is, I definitely want to go listen.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l11-b1", "prompt": "Say: Even children can understand this novel.", "english": "Even children can understand this novel.", "tokens": [{ "zh": "这本小说", "pinyin": "zhè běn xiǎo shuō" }, { "zh": "连", "pinyin": "lián" }, { "zh": "小孩子", "pinyin": "xiǎo hái zi" }, { "zh": "都看得懂。", "pinyin": "dōu kàn de dǒng。" }], "answerOrder": [0, 1, 2, 3], "explanation": "连…都… highlights an extreme or surprising example." },
+    { "id": "hsk4-l11-b2", "prompt": "Say: Register early, otherwise there will be no places.", "english": "Register early, otherwise there will be no places.", "tokens": [{ "zh": "要提前报名，", "pinyin": "yào tí qián bào míng，" }, { "zh": "否则", "pinyin": "fǒu zé" }, { "zh": "可能", "pinyin": "kě néng" }, { "zh": "没有空位。", "pinyin": "méi yǒu kōng wèi。" }], "answerOrder": [0, 1, 2, 3], "explanation": "否则 introduces the unwanted result if you do not act." },
+    { "id": "hsk4-l11-b3", "prompt": "Say: No matter how busy he is, he reads every day.", "english": "No matter how busy he is, he reads every day.", "tokens": [{ "zh": "无论", "pinyin": "wú lùn" }, { "zh": "多忙，", "pinyin": "duō máng，" }, { "zh": "他都", "pinyin": "tā dōu" }, { "zh": "坚持阅读。", "pinyin": "jiān chí yuè dú。" }], "answerOrder": [0, 1, 2, 3], "explanation": "无论 pairs with 都 to show an unchanging habit." },
+    { "id": "hsk4-l11-b4", "prompt": "Say: Reading builds knowledge and at the same time calms you down.", "english": "Reading builds knowledge and at the same time calms you down.", "tokens": [{ "zh": "阅读能带来知识，", "pinyin": "yuè dú néng dài lái zhī shi，" }, { "zh": "同时", "pinyin": "tóng shí" }, { "zh": "也能", "pinyin": "yě néng" }, { "zh": "让人冷静。", "pinyin": "ràng rén lěng jìng。" }], "answerOrder": [0, 1, 2, 3], "explanation": "同时 smoothly adds a second concurrent benefit." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l11-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the word meaning “otherwise.”", "sentenceBefore": "出门前记得检查一下，", "sentenceAfter": "很容易忘带东西。", "englishHint": "Remember to check before going out; otherwise it is easy to forget things.", "options": [{ "text": "否则", "explanation": "否则 warns of what happens if you do not check." }, { "text": "同时", "explanation": "同时 means at the same time." }, { "text": "然而", "explanation": "然而 means however." }], "answer": 0 },
+    { "id": "hsk4-l11-e2", "kind": "fill-blank", "badge": "Emphasis", "prompt": "Choose the preposition that pairs with 都 in this sentence.", "sentenceBefore": "这本书太有名了，", "sentenceAfter": "我爷爷都听说过。", "englishHint": "This book is so famous that even my grandpa has heard of it.", "options": [{ "text": "无论", "explanation": "无论 needs an open choice or question word." }, { "text": "连", "explanation": "连…都… emphasizes “even my grandpa.”" }, { "text": "否则", "explanation": "否则 means otherwise." }], "answer": 1 },
+    { "id": "hsk4-l11-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. What is prohibited in the library?", "audioText": "图书馆里禁止大声说话。", "options": [{ "text": "Reading magazines", "explanation": "Magazines are allowed." }, { "text": "Bringing water", "explanation": "Water is not mentioned." }, { "text": "Speaking loudly", "explanation": "禁止大声说话 means speaking loudly is prohibited." }], "answer": 2 },
+    { "id": "hsk4-l11-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. When will the bookstore host the talk?", "audioText": "下周末书店将举办一次读书交流会。", "options": [{ "text": "Next weekend", "explanation": "下周末书店将举办 means the bookstore will host it next weekend." }, { "text": "Yesterday evening", "explanation": "It is in the future, next weekend." }, { "text": "During winter break", "explanation": "Winter break is not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l11-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend invites you to join a reading club this weekend.",
+    "speakerLine": "这周六我们客厅有个小读书会，你来吗？", "englishHint": "Say you will definitely go and would not refuse such a warm invitation.", "options": [{ "text": "那棵树真高。", "explanation": "Mentioning a tree does not answer the invitation." }, { "text": "谢谢邀请，这么好的活动我不会拒绝！", "explanation": "Warm reply using 邀请 and 拒绝." }, { "text": "盒子里是空的。", "explanation": "Unrelated to the reading club." }], "answer": 1 },
+    { "id": "hsk4-l11-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "Someone asks why you liked such a short article.", "speakerLine": "那本文章才两页，你怎么这么喜欢？", "englishHint": "Say it is short, however its content is very rich.", "options": [{ "text": "门要往外拉。", "explanation": "Pulling the door is unrelated." }, { "text": "镜子在桌上。", "explanation": "A mirror is unrelated." }, { "text": "文章虽然短，然而内容十分丰富。", "explanation": "Natural contrast using 然而 and 内容." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l11-q1", "prompt": "Which sentence uses 连…都… correctly?", "options": [{ "text": "他忙得连午饭都没吃。", "explanation": "连 + 午饭 + 都 + 没吃 emphasizes “did not even eat lunch.”" }, { "text": "他连忙得午饭都没吃。", "explanation": "Put 连 right before the emphasized noun/phrase (午饭)." }, { "text": "他忙得连午饭吃。", "explanation": "连 requires 也 or 都 before the verb." }], "answer": 0 },
+    { "id": "hsk4-l11-q2", "prompt": "What does 否则 mean in 快走吧，否则要迟到了？", "options": [{ "text": "At the same time", "explanation": "At the same time is 同时." }, { "text": "Otherwise / or else", "explanation": "否则 warns of the consequence if you do not hurry." }, { "text": "No matter what", "explanation": "No matter what is 无论." }], "answer": 1 },
+    { "id": "hsk4-l11-q3", "prompt": "What is the pronunciation of 空 in 有空儿 (have free time)?", "options": [{ "text": "kōng", "explanation": "kōng means empty." }, { "text": "kǒng", "explanation": "Not third tone." }, { "text": "kòng", "explanation": "Fourth tone kòng means free time." }], "answer": 2 },
+    { "id": "hsk4-l11-q4", "prompt": "Which measure word is used for trees (一___大树)?", "options": [{ "text": "棵", "explanation": "棵 is the measure word for trees and plants." }, { "text": "页", "explanation": "页 is for book pages." }, { "text": "节", "explanation": "节 is for class periods." }], "answer": 0 },
+    { "id": "hsk4-l11-q5", "prompt": "What does 拒绝 mean?", "options": [{ "text": "Consider carefully", "explanation": "Consider is 考虑." }, { "text": "Refuse / decline", "explanation": "拒绝 means to refuse or turn down." }, { "text": "Hold an event", "explanation": "Hold an event is 举办 or 举行." }], "answer": 1 },
+    { "id": "hsk4-l11-q6", "prompt": "Choose the sentence that uses 无论 naturally.", "options": [{ "text": "无论今天下雨，我都很开心。", "explanation": "Use 虽然 for a single fixed fact; 无论 needs an open choice or question word." }, { "text": "无论我喜欢这本书。", "explanation": "无论 needs an open condition and 都/也." }, { "text": "无论结果怎么样，我都支持你。", "explanation": "无论 + 怎么样 + 都 is completely natural." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "连", "pinyin": "lián", "meaning": "even; connect", "focus": "车 enclosed neatly inside the walking radical 辶.", "strokeNote": "Write 车 first (horizontal, angled turn, horizontal, vertical), then finish with the three strokes of 辶.", "paths": ["M72 48 L152 48", "M98 66 L76 106 L154 106", "M68 124 L162 124", "M116 28 L116 146", "M36 38 L52 54", "M28 84 L54 84 L46 138", "M24 146 L68 142 L116 168 L174 168"] },
+    { "hanzi": "页", "pinyin": "yè", "meaning": "page; leaf", "focus": "Top bar, short flick, tall 贝 frame, and two base dots.", "strokeNote": "Keep the inner vertical center stroke balanced above the two closing base dots.", "paths": ["M36 40 L164 40", "M100 42 L84 68", "M56 70 L56 142", "M56 72 L144 72 L144 142", "M100 84 L82 144", "M78 146 L42 174", "M118 146 L160 172"] },
+    { "hanzi": "空", "pinyin": "kōng", "meaning": "empty; sky; free time", "focus": "Cave radical 穴 above 工.", "strokeNote": "Write 穴 cleanly in the upper half so 工 sits centered underneath.", "paths": ["M96 24 L104 42", "M42 46 L34 72", "M42 48 L160 48 L148 70", "M78 66 L46 98", "M122 66 L156 96", "M54 114 L146 114", "M100 116 L100 164", "M34 166 L166 166"] },
+    { "hanzi": "拉", "pinyin": "lā", "meaning": "pull; draw", "focus": "Hand radical 扌 on the left, 立 on the right.", "strokeNote": "Keep 扌 slim on the left; write 立 with a steady wide base bar on the right.", "paths": ["M26 68 L74 68", "M54 28 L54 172 L36 156", "M24 124 L76 100", "M122 30 L130 52", "M84 64 L164 64", "M100 76 L112 138", "M148 74 L132 146", "M76 156 L172 156"] }
+  ],
+  "phrases": [
+    { "chinese": "无论工作多忙，每天都要抽出时间阅读。", "pinyin": "wú lùn gōng zuò duō máng， měi tiān dōu yào chōu chū shí jiān yuè dú。", "english": "No matter how busy work is, make time to read every day.", "context": "Encourage a steady reading habit." },
+    { "chinese": "这本书内容丰富，连不爱看书的人都喜欢。", "pinyin": "zhè běn shū nèi róng fēng fù， lián bú ài kàn shū de rén dōu xǐ huan。", "english": "This book has rich content—even people who dislike reading love it.", "context": "Recommend a gripping book to a friend." }
+  ],
+  "steps": [
+    { "id": "hsk4-l11-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 空 (kōng) and 空 (kòng) and practise 阅读." },
+    { "id": "hsk4-l11-words", "kind": "words", "title": "Words for reading", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l11-grammar", "kind": "grammar", "title": "Emphasis & contrast", "eyebrow": "3 · Guided practice", "intro": "Master 连…也/都…, 否则, 无论, 然而, and 同时." },
+    { "id": "hsk4-l11-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Express steady habits with 无论…都…." },
+    { "id": "hsk4-l11-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l11-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l11-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l11-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l11-challenge", "kind": "challenge", "title": "Lesson 11 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

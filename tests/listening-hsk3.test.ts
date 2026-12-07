@@ -56,7 +56,7 @@ test('Listening Lab selects each published level and its own recording manifest'
   [path.join(root,'components/mascot/LaoshiToast.tsx')]:{LaoshiToastViewport:()=>null},
   [path.join(root,'app/learn/hsk/listening/listening.css')]:{},
  });
- for(const track of ['hsk-1','hsk-2','hsk-3','unknown']){
+ for(const track of ['hsk-1','hsk-2','hsk-3','hsk-4','unknown']){
   const html=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track})}));
   const actual=track==='unknown'?'hsk-1':track;
   const episode=listeningEpisodes.find(e=>e.trackId===actual)!;
@@ -68,6 +68,10 @@ test('Listening Lab selects each published level and its own recording manifest'
    assert.ok(html.includes('href="/learn/hsk/listening?track=hsk-3" aria-current="page"'));
   }
  }
+ const hsk4Second=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track:'hsk-4',episode:'2'})}));
+ assert.ok(hsk4Second.includes('data-episode="hsk4-02-clearing-the-air"'));
+ assert.ok(hsk4Second.includes('/images/mandario/listening/clearing-the-air.webp'));
+ assert.ok(hsk4Second.includes('/mandario/listening/hsk-4/'));
  const second=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track:'hsk-3',episode:'2'})}));
  assert.ok(second.includes('data-episode="hsk3-02-library-meeting"'));
  assert.ok(second.includes('A change of meeting place'));

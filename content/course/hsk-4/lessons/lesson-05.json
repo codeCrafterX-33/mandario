@@ -1,0 +1,923 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-choosing-wisely",
+  "number": 5,
+  "unitNumber": 2,
+  "title": "Buying what actually fits",
+  "chinese": "选对不选贵",
+  "pinyin": "xuǎn duì bù xuǎn guì",
+  "minutes": 45,
+  "color": "jade",
+  "defaultPinyin": true,
+  "subtitle": "Make practical everyday choices while shopping: weigh price against usefulness, compare options, and explain what truly fits your needs.",
+  "goals": [
+    "Express certainty with 肯定 and add a practical reason with 再说.",
+    "Frame a personal perspective using 对…来说.",
+    "Highlight a standout detail with 尤其 and judge what is 实际."
+  ],
+  "words": [
+    {
+      "hanzi": "肯定",
+      "pinyin": "kěn dìng",
+      "meaning": "certainly; definitely; sure",
+      "hint": "Works as an adverb before a verb (“surely”) or as an adjective (“certain”).",
+      "pos": "adv./adj.",
+      "example": {
+        "zh": "这件衣服质量这么好，你穿肯定合适。",
+        "pinyin": "zhè jiàn yī fu zhì liàng zhè me hǎo， nǐ chuān kěn dìng hé shì。",
+        "en": "With quality this good, this piece of clothing will definitely suit you."
+      }
+    },
+    {
+      "hanzi": "实际",
+      "pinyin": "shí jì",
+      "meaning": "practical; actual; reality",
+      "hint": "Used for realistic needs or actual conditions.",
+      "pos": "adj./n.",
+      "example": {
+        "zh": "买东西要看实际需要，不能只看广告。",
+        "pinyin": "mǎi dōng xi yào kàn shí jì xū yào， bù néng zhǐ kàn guǎng gào。",
+        "en": "When buying things, look at practical needs, not just advertisements."
+      }
+    },
+    {
+      "hanzi": "尤其",
+      "pinyin": "yóu qí",
+      "meaning": "especially; particularly",
+      "hint": "Singles out one standout item from a larger group.",
+      "pos": "adv.",
+      "example": {
+        "zh": "我喜欢逛书店，尤其是安静的小书店。",
+        "pinyin": "wǒ xǐ huan guàng shū diàn， yóu qí shì ān jìng de xiǎo shū diàn。",
+        "en": "I enjoy browsing bookstores, especially quiet little ones."
+      }
+    },
+    {
+      "hanzi": "购物",
+      "pinyin": "gòu wù",
+      "meaning": "shop; go shopping",
+      "hint": "Slightly more formal than 买东西; common in 网上购物.",
+      "pos": "v.",
+      "example": {
+        "zh": "现在很多人喜欢在网上购物。",
+        "pinyin": "xiàn zài hěn duō rén xǐ huan zài wǎng shàng gòu wù。",
+        "en": "Nowadays many people like shopping online."
+      }
+    },
+    {
+      "hanzi": "打折",
+      "pinyin": "dǎ zhé",
+      "meaning": "give a discount; be on sale",
+      "hint": "打八折 means 20% off (paying 80%).",
+      "pos": "v.",
+      "example": {
+        "zh": "这家店周末打折，价格便宜了不少。",
+        "pinyin": "zhè jiā diàn zhōu mò dǎ zhé， jià gé pián yi le bù shǎo。",
+        "en": "This shop is having a weekend sale, so prices dropped quite a bit."
+      }
+    },
+    {
+      "hanzi": "价格",
+      "pinyin": "jià gé",
+      "meaning": "price",
+      "hint": "More formal than 多少钱; pair with 高/低 or 合适.",
+      "pos": "n.",
+      "example": {
+        "zh": "这双鞋价格不贵，穿着也很舒服。",
+        "pinyin": "zhè shuāng xié jià gé bú guì， chuān zhe yě hěn shū fu。",
+        "en": "This pair of shoes is not expensive, and they are very comfortable to wear."
+      }
+    },
+    {
+      "hanzi": "付款",
+      "pinyin": "fù kuǎn",
+      "meaning": "pay (a bill or purchase)",
+      "hint": "Used at a checkout counter or online.",
+      "pos": "v.",
+      "example": {
+        "zh": "选好以后，请到前面付款。",
+        "pinyin": "xuǎn hǎo yǐ hòu， qǐng dào qián miàn fù kuǎn。",
+        "en": "After choosing, please go to the front to pay."
+      }
+    },
+    {
+      "hanzi": "现金",
+      "pinyin": "xiàn jīn",
+      "meaning": "cash",
+      "hint": "Contrast with paying by card or phone.",
+      "pos": "n.",
+      "example": {
+        "zh": "我包里还留了一点儿现金。",
+        "pinyin": "wǒ bāo lǐ hái liú le yì diǎn er xiàn jīn。",
+        "en": "I still keep a little cash in my bag."
+      }
+    },
+    {
+      "hanzi": "顾客",
+      "pinyin": "gù kè",
+      "meaning": "customer; shopper",
+      "hint": "Refers to someone buying goods or services.",
+      "pos": "n.",
+      "example": {
+        "zh": "周末餐厅里的顾客特别多。",
+        "pinyin": "zhōu mò cān tīng lǐ de gù kè tè bié duō。",
+        "en": "There are especially many customers in the restaurant on weekends."
+      }
+    },
+    {
+      "hanzi": "售货员",
+      "pinyin": "shòu huò yuán",
+      "meaning": "salesperson; shop clerk",
+      "hint": "The staff member helping customers in a store.",
+      "pos": "n.",
+      "example": {
+        "zh": "售货员很耐心地给我介绍了几种颜色。",
+        "pinyin": "shòu huò yuán hěn nài xīn de gěi wǒ jiè shào le jǐ zhǒng yán sè。",
+        "en": "The salesperson patiently introduced several colors to me."
+      }
+    },
+    {
+      "hanzi": "广告",
+      "pinyin": "guǎng gào",
+      "meaning": "advertisement; commercial",
+      "hint": "Measured with 条 or 个.",
+      "pos": "n.",
+      "example": {
+        "zh": "那条广告拍得很有意思。",
+        "pinyin": "nà tiáo guǎng gào pāi de hěn yǒu yì si。",
+        "en": "That commercial was filmed in a very interesting way."
+      }
+    },
+    {
+      "hanzi": "免费",
+      "pinyin": "miǎn fèi",
+      "meaning": "free of charge",
+      "hint": "Can be an adjective (免费参观) or verb.",
+      "pos": "adj./v.",
+      "example": {
+        "zh": "这家博物馆星期三免费参观。",
+        "pinyin": "zhè jiā bó wù guǎn xīng qī sān miǎn fèi cān guān。",
+        "en": "This museum is free to visit on Wednesdays."
+      }
+    },
+    {
+      "hanzi": "逛",
+      "pinyin": "guàng",
+      "meaning": "stroll; browse; window-shop",
+      "hint": "Common in 逛街 (go window-shopping) and 逛公园.",
+      "pos": "v.",
+      "example": {
+        "zh": "下午我们一起去逛商场吧。",
+        "pinyin": "xià wǔ wǒ men yì qǐ qù guàng shāng chǎng ba。",
+        "en": "Let us go browse the mall together this afternoon."
+      }
+    },
+    {
+      "hanzi": "零钱",
+      "pinyin": "líng qián",
+      "meaning": "small change; loose cash",
+      "hint": "Use 找零钱 for giving change back.",
+      "pos": "n.",
+      "example": {
+        "zh": "请问您有零钱吗？",
+        "pinyin": "qǐng wèn nín yǒu líng qián ma？",
+        "en": "Excuse me, do you have small change?"
+      }
+    },
+    {
+      "hanzi": "适合",
+      "pinyin": "shì hé",
+      "meaning": "suit; fit (takes an object)",
+      "hint": "Unlike 合适 (adjective), 适合 is a verb and takes an object: 适合我.",
+      "pos": "v.",
+      "example": {
+        "zh": "这件衬衫的颜色特别适合你。",
+        "pinyin": "zhè jiàn chèn shān de yán sè tè bié shì hé nǐ。",
+        "en": "The color of this shirt suits you especially well."
+      }
+    },
+    {
+      "hanzi": "安全",
+      "pinyin": "ān quán",
+      "meaning": "safe; safety",
+      "hint": "Used for travel, food, or online payment.",
+      "pos": "adj./n.",
+      "example": {
+        "zh": "在网上付款时一定要注意安全。",
+        "pinyin": "zài wǎng shàng fù kuǎn shí yí dìng yào zhù yì ān quán。",
+        "en": "Be sure to pay attention to safety when paying online."
+      }
+    },
+    {
+      "hanzi": "按时",
+      "pinyin": "àn shí",
+      "meaning": "on schedule; on time",
+      "hint": "Placed before a verb: 按时完成, 按时休息.",
+      "pos": "adv.",
+      "example": {
+        "zh": "不管多忙，都要按时吃饭。",
+        "pinyin": "bù guǎn duō máng， dōu yào àn shí chī fàn。",
+        "en": "No matter how busy you are, eat your meals on time."
+      }
+    },
+    {
+      "hanzi": "百分之",
+      "pinyin": "bǎi fēn zhī",
+      "meaning": "percent (%)",
+      "hint": "Put the number AFTER 百分之: 百分之八十 = 80%.",
+      "pos": "phrase",
+      "example": {
+        "zh": "今年打折的商品超过百分之五十。",
+        "pinyin": "jīn nián dǎ zhé de shāng pǐn chāo guò bǎi fēn zhī wǔ shí。",
+        "en": "More than fifty percent of items are on sale this year."
+      }
+    },
+    {
+      "hanzi": "棒",
+      "pinyin": "bàng",
+      "meaning": "great; awesome; terrific",
+      "hint": "Warm spoken praise: 太棒了！",
+      "pos": "adj.",
+      "example": {
+        "zh": "你选的这家餐厅真棒！",
+        "pinyin": "nǐ xuǎn de zhè jiā cān tīng zhēn bàng！",
+        "en": "This restaurant you picked is really great!"
+      }
+    },
+    {
+      "hanzi": "报名",
+      "pinyin": "bào míng",
+      "meaning": "sign up; register",
+      "hint": "Separable verb: 报名参加活动.",
+      "pos": "v.",
+      "example": {
+        "zh": "免费课程已经可以报名了。",
+        "pinyin": "miǎn fèi kè chéng yǐ jīng kě yǐ bào míng le。",
+        "en": "Registration is already open for the free course."
+      }
+    },
+    {
+      "hanzi": "抱歉",
+      "pinyin": "bào qiàn",
+      "meaning": "sorry; apologetic",
+      "hint": "Polite, slightly more formal than 对不起.",
+      "pos": "adj.",
+      "example": {
+        "zh": "真抱歉，这件衣服今天卖完了。",
+        "pinyin": "zhēn bào qiàn， zhè jiàn yī fu jīn tiān mài wán le。",
+        "en": "I am very sorry—this item sold out today."
+      }
+    },
+    {
+      "hanzi": "笨",
+      "pinyin": "bèn",
+      "meaning": "clumsy; slow; silly",
+      "hint": "Often used lightly about oneself when learning something new.",
+      "pos": "adj.",
+      "example": {
+        "zh": "别说自己笨，多练几遍就会了。",
+        "pinyin": "bié shuō zì jǐ bèn， duō liàn jǐ biàn jiù huì le。",
+        "en": "Do not call yourself slow—practise a few more times and you will get it."
+      }
+    },
+    {
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "meaning": "time (from start to finish)",
+      "hint": "Unlike 次, 遍 emphasizes completing the whole process from beginning to end.",
+      "pos": "m.",
+      "example": {
+        "zh": "这段对话我听了三遍。",
+        "pinyin": "zhè duàn duì huà wǒ tīng le sān biàn。",
+        "en": "I listened to this dialogue three times from start to finish."
+      }
+    },
+    {
+      "hanzi": "不得不",
+      "pinyin": "bù dé bù",
+      "meaning": "have no choice but to; have to",
+      "hint": "Double negative expressing reluctant necessity.",
+      "pos": "adv.",
+      "example": {
+        "zh": "因为突然下雨，我们不得不取消了计划。",
+        "pinyin": "yīn wèi tū rán xià yǔ， wǒ men bù dé bù qǔ xiāo le jì huà。",
+        "en": "Because it suddenly rained, we had no choice but to cancel the plan."
+      }
+    },
+    {
+      "hanzi": "擦",
+      "pinyin": "cā",
+      "meaning": "wipe; rub; clean",
+      "hint": "Use for wiping tables, glasses, or sweat.",
+      "pos": "v.",
+      "example": {
+        "zh": "请把桌子擦干净再放菜。",
+        "pinyin": "qǐng bǎ zhuō zi cā gān jìng zài fàng cài。",
+        "en": "Please wipe the table clean before setting down the dishes."
+      }
+    },
+    {
+      "hanzi": "猜",
+      "pinyin": "cāi",
+      "meaning": "guess",
+      "hint": "Common in 猜猜看 (have a guess).",
+      "pos": "v.",
+      "example": {
+        "zh": "你猜这件衬衫打折以后多少钱？",
+        "pinyin": "nǐ cāi zhè jiàn chèn shān dǎ zhé yǐ hòu duō shao qián？",
+        "en": "Guess how much this shirt cost after the discount?"
+      }
+    },
+    {
+      "hanzi": "参观",
+      "pinyin": "cān guān",
+      "meaning": "visit; tour (a museum, school, exhibition)",
+      "hint": "Used for touring places to look around and learn.",
+      "pos": "v.",
+      "example": {
+        "zh": "周末我们去参观了一家很有意思的展览。",
+        "pinyin": "zhōu mò wǒ men qù cān guān le yì jiā hěn yǒu yì si de zhǎn lǎn。",
+        "en": "Over the weekend we visited a very interesting exhibition."
+      }
+    },
+    {
+      "hanzi": "餐厅",
+      "pinyin": "cān tīng",
+      "meaning": "restaurant; dining hall",
+      "hint": "Covers both restaurants and home dining rooms.",
+      "pos": "n.",
+      "example": {
+        "zh": "这家餐厅的菜味道好，价格也合适。",
+        "pinyin": "zhè jiā cān tīng de cài wèi dào hǎo， jià gé yě hé shì。",
+        "en": "The food at this restaurant tastes great, and the prices are reasonable."
+      }
+    },
+    {
+      "hanzi": "厕所",
+      "pinyin": "cè suǒ",
+      "meaning": "restroom; toilet",
+      "hint": "Everyday practical word when out in public.",
+      "pos": "n.",
+      "example": {
+        "zh": "请问附近的厕所在哪儿？",
+        "pinyin": "qǐng wèn fù jìn de cè suǒ zài nǎr？",
+        "en": "Excuse me, where is the nearest restroom?"
+      }
+    },
+    {
+      "hanzi": "场",
+      "pinyin": "chǎng",
+      "meaning": "measure word for performances, games, rainstorms",
+      "hint": "一场电影, 一场比赛, 一场大雨.",
+      "pos": "m.",
+      "example": {
+        "zh": "昨晚下了一场大雨，今天空气凉快多了。",
+        "pinyin": "zuó wǎn xià le yì chǎng dà yǔ， jīn tiān kōng qì liáng kuai duō le。",
+        "en": "There was a heavy rainstorm last night, and the air is much cooler today."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l5-g1",
+      "title": "Certainly / surely: 肯定",
+      "formula": "Subject + 肯定 + Verb / Adjective",
+      "summary": "As an adverb, 肯定 expresses strong confidence or certainty (“definitely / surely”). As an adjective, it means “definite” or “positive.”",
+      "examples": [
+        {
+          "zh": "打折的时候顾客肯定很多。",
+          "pinyin": "dǎ zhé de shí hou gù kè kěn dìng hěn duō。",
+          "en": "When there is a sale, there are definitely lots of customers."
+        },
+        {
+          "zh": "只要适合自己，你穿起来肯定好看。",
+          "pinyin": "zhǐ yào shì hé zì jǐ， nǐ chuān qǐ lái kěn dìng hǎo kàn。",
+          "en": "As long as it suits you, it will definitely look good on you."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l5-g2",
+      "title": "Besides / moreover: 再说",
+      "formula": "Reason 1，再说 + Reason 2",
+      "summary": "再说 introduces an additional practical reason to reinforce a decision or suggestion (“besides / what’s more”). It can also mean “talk about it later” when placed at the end of a clause.",
+      "examples": [
+        {
+          "zh": "这双鞋价格太高，再说颜色也不太适合我。",
+          "pinyin": "zhè shuāng xié jià gé tài gāo， zài shuō yán sè yě bú tài shì hé wǒ。",
+          "en": "This pair of shoes is too expensive; besides, the color does not really suit me."
+        },
+        {
+          "zh": "今天太晚了，购物以后再说吧。",
+          "pinyin": "jīn tiān tài wǎn le， gòu wù yǐ hòu zài shuō ba。",
+          "en": "It is too late today—let us talk about shopping later."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l5-g3",
+      "title": "Practical / actual: 实际",
+      "formula": "实际 + Noun  /  实际上，…",
+      "summary": "实际 describes what is real, concrete, or practical rather than idealized. It pairs naturally with 需要 (needs), 情况 (situation), and 价格 (actual price).",
+      "examples": [
+        {
+          "zh": "购物时要考虑自己的实际需要。",
+          "pinyin": "gòu wù shí yào kǎo lǜ zì jǐ de shí jì xū yào。",
+          "en": "Consider your practical needs when shopping."
+        },
+        {
+          "zh": "广告说得很便宜，实际价格并不低。",
+          "pinyin": "guǎng gào shuō de hěn pián yi， shí jì jià gé bìng bù dī。",
+          "en": "The ad claims it is cheap, but the actual price is not actually low."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l5-g4",
+      "title": "As for / to someone: 对…来说",
+      "formula": "对 + Person / Group + 来说，…",
+      "summary": "对…来说 frames a statement from a specific person’s or group’s perspective (“for me / as far as … is concerned”).",
+      "examples": [
+        {
+          "zh": "对我来说，舒服比便宜更重要。",
+          "pinyin": "duì wǒ lái shuō， shū fu bǐ pián yi gèng zhòng yào。",
+          "en": "For me, comfort is more important than being cheap."
+        },
+        {
+          "zh": "对很多顾客来说，付款安全是最重要的。",
+          "pinyin": "duì hěn duō gù kè lái shuō， fù kuǎn ān quán shì zuì zhòng yào de。",
+          "en": "For many customers, payment safety is the most important thing."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l5-g5",
+      "title": "Especially: 尤其",
+      "formula": "General statement，尤其(是) + standout detail",
+      "summary": "尤其 narrows focus to one particularly notable example (“especially”). Put 是 after 尤其 when introducing a noun or time phrase.",
+      "examples": [
+        {
+          "zh": "这家餐厅的菜都不错，尤其是鱼汤。",
+          "pinyin": "zhè jiā cān tīng de cài dōu bú cuò， yóu qí shì yú tāng。",
+          "en": "The dishes at this restaurant are all good, especially the fish soup."
+        },
+        {
+          "zh": "周末人很多，尤其是下午打折的时候。",
+          "pinyin": "zhōu mò rén hěn duō， yóu qí shì xià wǔ dǎ zhé de shí hou。",
+          "en": "There are lots of people on weekends, especially during the afternoon sale."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "适合 (verb) vs. 合适 (adjective)",
+    "tipBody": "适合我。很合适。",
+    "tipAudioText": "适合我。很合适。",
+    "tipAudioPinyin": "Shìhé wǒ. Hěn héshì.",
+    "tipAudioEnglish": "Suits me. Very suitable.",
+    "items": [
+      {
+        "id": "hsk4-l5-sound1",
+        "label": "suits me",
+        "badge": "1",
+        "chinese": "适合我",
+        "pinyin": "shì hé wǒ",
+        "meaning": "suits me",
+        "hint": "适合 takes an object directly (适合我)."
+      },
+      {
+        "id": "hsk4-l5-sound2",
+        "label": "very suitable",
+        "badge": "2",
+        "chinese": "很合适",
+        "pinyin": "hěn hé shì",
+        "meaning": "very suitable",
+        "hint": "合适 is an adjective and never takes a direct object."
+      },
+      {
+        "id": "hsk4-l5-sound3",
+        "label": "have to",
+        "badge": "3",
+        "chinese": "不得不",
+        "pinyin": "bù dé bù",
+        "meaning": "have no choice but to",
+        "hint": "Keep 得 in rising second tone (dé) between the two 不."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "对 + Person + 来说，+ judgment，尤其 + standout detail",
+    "slots": [
+      {
+        "id": "person",
+        "label": "For whom?",
+        "options": [
+          { "zh": "我", "pinyin": "wǒ", "en": "me" },
+          { "zh": "很多顾客", "pinyin": "hěn duō gù kè", "en": "many customers" }
+        ]
+      },
+      {
+        "id": "priority",
+        "label": "What matters most?",
+        "options": [
+          { "zh": "实际需要最重要", "pinyin": "shí jì xū yào zuì zhòng yào", "en": "practical needs matter most" },
+          { "zh": "付款安全最重要", "pinyin": "fù kuǎn ān quán zuì zhòng yào", "en": "payment safety matters most" }
+        ]
+      }
+    ],
+    "zhTemplate": "对{person}来说，购物时{priority}。",
+    "pinyinTemplate": "duì {person} lái shuō， gòu wù shí {priority}。",
+    "enTemplate": "For {person}, {priority} when shopping.",
+    "noteTitle": "Frame a viewpoint cleanly",
+    "noteBody": "Put the person inside 对…来说, then state the practical priority."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Browsing a weekend sale",
+      "setting": "Lin An and you are looking at shirts in a neighborhood shop.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你看，这家店今天打折，广告说便宜了百分之三十！",
+          "pinyin": "nǐ kàn， zhè jiā diàn jīn tiān dǎ zhé， guǎng gào shuō pián yi le bǎi fēn zhī sān shí！",
+          "english": "Look, this shop is on sale today—the ad says it is thirty percent off!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "价格确实不错，但对我来说，最重要的是适合自己。",
+          "pinyin": "jià gé què shí bú cuò， dàn duì wǒ lái shuō， zuì zhòng yào de shì shì hé zì jǐ。",
+          "english": "The price is indeed nice, but for me the most important thing is that it suits me.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "说得对。再说，你衣柜里已经有好几件白衬衫了。",
+          "pinyin": "shuō de duì。 zài shuō， nǐ yī guì lǐ yǐ jīng yǒu hǎo jǐ jiàn bái chèn shān le。",
+          "english": "True. Besides, you already have several white shirts in your closet."
+        },
+        {
+          "speaker": "You",
+          "chinese": "那我看看那件蓝色的吧，穿起来肯定很舒服。",
+          "pinyin": "nà wǒ kàn kan nà jiàn lán sè de ba， chuān qǐ lái kěn dìng hěn shū fu。",
+          "english": "Then let me look at that blue one—it will definitely be comfortable to wear.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · At the checkout counter",
+      "setting": "You pay for your purchase and chat with the shop clerk.",
+      "lines": [
+        {
+          "speaker": "Salesperson",
+          "chinese": "您好，一共一百八十块。请问您怎么付款？",
+          "pinyin": "nín hǎo， yí gòng yì bǎi bā shí kuài。 qǐng wèn nín zěn me fù kuǎn？",
+          "english": "Hello, that is 180 yuan in total. How would you like to pay?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "我用现金付款吧，正好包里还有零钱。",
+          "pinyin": "wǒ yòng xiàn jīn fù kuǎn ba， zhèng hǎo bāo lǐ hái yǒu líng qián。",
+          "english": "I will pay in cash—I happen to have small change in my bag.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Salesperson",
+          "chinese": "好的，找您二十块。另外，凭小票可以免费参观二楼的新展览。",
+          "pinyin": "hǎo de， zhǎo nín èr shí kuài。 lìng wài， píng xiǎo piào kě yǐ miǎn fèi cān guān èr lóu de xīn zhǎn lǎn。",
+          "english": "All right, here is twenty yuan change. Also, with your receipt you can visit the new exhibition on the second floor for free."
+        },
+        {
+          "speaker": "You",
+          "chinese": "太棒了！谢谢你，我逛完就上去看看。",
+          "pinyin": "tài bàng le！ xiè xie nǐ， wǒ guàng wán jiù shàng qù kàn kan。",
+          "english": "Awesome! Thank you—I will head up to see it once I finish browsing.",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你看，这家店今天打折，广告说便宜了百分之三十！",
+      "pinyin": "nǐ kàn， zhè jiā diàn jīn tiān dǎ zhé， guǎng gào shuō pián yi le bǎi fēn zhī sān shí！",
+      "english": "Look, this shop is on sale today—the ad says it is thirty percent off!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "价格确实不错，但对我来说，最重要的是适合自己。",
+      "pinyin": "jià gé què shí bú cuò， dàn duì wǒ lái shuō， zuì zhòng yào de shì shì hé zì jǐ。",
+      "english": "The price is indeed nice, but for me the most important thing is that it suits me.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "说得对。再说，你衣柜里已经有好几件白衬衫了。",
+      "pinyin": "shuō de duì。 zài shuō， nǐ yī guì lǐ yǐ jīng yǒu hǎo jǐ jiàn bái chèn shān le。",
+      "english": "True. Besides, you already have several white shirts in your closet."
+    },
+    {
+      "speaker": "You",
+      "chinese": "那我看看那件蓝色的吧，穿起来肯定很舒服。",
+      "pinyin": "nà wǒ kàn kan nà jiàn lán sè de ba， chuān qǐ lái kěn dìng hěn shū fu。",
+      "english": "Then let me look at that blue one—it will definitely be comfortable to wear.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk4-l5-b1",
+      "prompt": "Say: For me, practical needs are the most important.",
+      "english": "For me, practical needs are the most important.",
+      "tokens": [
+        { "zh": "对我来说，", "pinyin": "duì wǒ lái shuō，" },
+        { "zh": "实际需要", "pinyin": "shí jì xū yào" },
+        { "zh": "是", "pinyin": "shì" },
+        { "zh": "最重要的。", "pinyin": "zuì zhòng yào de。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "对我来说 frames the viewpoint before stating 实际需要是最重要的."
+    },
+    {
+      "id": "hsk4-l5-b2",
+      "prompt": "Say: This shirt is not expensive; besides, it suits you very well.",
+      "english": "This shirt is not expensive; besides, it suits you very well.",
+      "tokens": [
+        { "zh": "这件衬衫不贵，", "pinyin": "zhè jiàn chèn shān bú guì，" },
+        { "zh": "再说", "pinyin": "zài shuō" },
+        { "zh": "也很适合", "pinyin": "yě hěn shì hé" },
+        { "zh": "你。", "pinyin": "nǐ。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "再说 adds a second reason, and 适合 takes the object 你 directly."
+    },
+    {
+      "id": "hsk4-l5-b3",
+      "prompt": "Say: I like visiting restaurants, especially quiet ones.",
+      "english": "I like visiting restaurants, especially quiet ones.",
+      "tokens": [
+        { "zh": "我喜欢去餐厅，", "pinyin": "wǒ xǐ huan qù cān tīng，" },
+        { "zh": "尤其是", "pinyin": "yóu qí shì" },
+        { "zh": "安静的", "pinyin": "ān jìng de" },
+        { "zh": "餐厅。", "pinyin": "cān tīng。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "尤其是 singles out quiet restaurants from the broader category."
+    },
+    {
+      "id": "hsk4-l5-b4",
+      "prompt": "Say: There are definitely many customers during the sale.",
+      "english": "There are definitely many customers during the sale.",
+      "tokens": [
+        { "zh": "打折的时候，", "pinyin": "dǎ zhé de shí hou，" },
+        { "zh": "顾客", "pinyin": "gù kè" },
+        { "zh": "肯定", "pinyin": "kěn dìng" },
+        { "zh": "很多。", "pinyin": "hěn duō。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "肯定 sits between the subject 顾客 and the predicate 很多."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk4-l5-e1",
+      "kind": "fill-blank",
+      "badge": "Grammar gap",
+      "prompt": "Choose the word that introduces an extra practical reason.",
+      "sentenceBefore": "今天天气太冷，",
+      "sentenceAfter": "我们也没有时间去逛街。",
+      "englishHint": "Today’s weather is too cold; besides, we do not have time to go shopping.",
+      "options": [
+        { "text": "再说", "explanation": "再说 means “besides / moreover” to add a second reason." },
+        { "text": "尤其", "explanation": "尤其 singles out one standout item rather than adding a separate reason." },
+        { "text": "百分之", "explanation": "百分之 introduces percentages." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l5-e2",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Pick the word that can take 你 as its direct object.",
+      "sentenceBefore": "这件蓝色的衬衫很",
+      "sentenceAfter": "你。",
+      "englishHint": "This blue shirt suits you very well.",
+      "options": [
+        { "text": "合适", "explanation": "合适 is an adjective and cannot directly take 你 as an object." },
+        { "text": "适合", "explanation": "适合 is a verb and naturally takes 你 as its object." },
+        { "text": "免费", "explanation": "免费 means free of charge." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l5-e3",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen to the clip. Why did they have to change plans?",
+      "audioText": "刚才下了一场大雨，我们不得不留在餐厅里。",
+      "options": [
+        { "text": "The restaurant ran out of change.", "explanation": "Change is not mentioned." },
+        { "text": "The sale ended early.", "explanation": "A sale is not mentioned." },
+        { "text": "A heavy rainstorm forced them to stay in the restaurant.", "explanation": "下了一场大雨 and 不得不留在餐厅里 explain why they stayed." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l5-e4",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen carefully. How does the speaker plan to pay?",
+      "audioText": "我包里正好有现金和零钱，这次不用刷卡了。",
+      "options": [
+        { "text": "With cash and small change", "explanation": "正好有现金和零钱 means they have cash and small change ready." },
+        { "text": "With a free coupon", "explanation": "A coupon is not mentioned." },
+        { "text": "By signing up online", "explanation": "Signing up is not mentioned." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l5-e5",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A friend asks why you did not buy the expensive coat on sale.",
+      "speakerLine": "那件衣服打折以后便宜了不少，你怎么没买？",
+      "englishHint": "Say it does not fit your practical needs, and besides, the color does not suit you.",
+      "options": [
+        { "text": "因为我在找厕所。", "explanation": "Looking for a restroom does not answer why you skipped the coat." },
+        { "text": "对我来说不实际，再说颜色也不太适合我。", "explanation": "Natural HSK 4 answer using 对…来说, 实际, 再说, and 适合." },
+        { "text": "我听了三遍。", "explanation": "Listening three times does not fit a shopping question." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l5-e6",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "The salesperson apologizes because the size you wanted is sold out.",
+      "speakerLine": "真抱歉，您要的号今天卖完了。",
+      "englishHint": "Reply politely that it is fine and you will look at another color.",
+      "options": [
+        { "text": "你太笨了。", "explanation": "Calling someone clumsy is impolite." },
+        { "text": "百分之五十。", "explanation": "A percentage alone does not answer the clerk." },
+        { "text": "没关系，我再逛逛看看别的颜色。", "explanation": "Polite, natural response using 逛逛." }
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk4-l5-q1",
+      "prompt": "How do you say “80%” in Chinese?",
+      "options": [
+        { "text": "百分之八十", "explanation": "Place the number after 百分之 (literally “80 parts of 100”)." },
+        { "text": "八十百分之", "explanation": "The number must follow 百分之, not precede it." },
+        { "text": "八十遍", "explanation": "遍 counts complete times through an action, not percentages." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l5-q2",
+      "prompt": "Which sentence uses 适合 correctly?",
+      "options": [
+        { "text": "这件衣服很合适我。", "explanation": "合适 is an adjective and cannot directly take 我." },
+        { "text": "这件衣服很适合我。", "explanation": "适合 is a verb and takes 我 cleanly as its object." },
+        { "text": "这件衣服我适合。", "explanation": "Put the item as the subject and the person as the object." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l5-q3",
+      "prompt": "What does 不得不 express in 下大雨了，我们不得不留在餐厅里？",
+      "options": [
+        { "text": "They were excited to stay longer.", "explanation": "不得不 signals necessity, not excitement." },
+        { "text": "They forgot where the restaurant was.", "explanation": "They are already inside the restaurant." },
+        { "text": "They had no choice but to stay inside.", "explanation": "不得不 means having no choice due to circumstances." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l5-q4",
+      "prompt": "What is the role of 尤其 in 我喜欢逛书店，尤其是安静的小书店？",
+      "options": [
+        { "text": "It highlights quiet little bookstores as a particular favorite.", "explanation": "尤其(是) singles out one standout example." },
+        { "text": "It says the speaker dislikes small bookstores.", "explanation": "尤其 emphasizes stronger preference, not dislike." },
+        { "text": "It means the bookstores are free.", "explanation": "Free is 免费, not 尤其." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l5-q5",
+      "prompt": "Which measure word emphasizes reading or listening from start to finish?",
+      "options": [
+        { "text": "场", "explanation": "场 is for events, performances, or rainstorms." },
+        { "text": "遍", "explanation": "遍 emphasizes going through the whole thing from beginning to end." },
+        { "text": "张", "explanation": "张 is for flat objects like tables or forms." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l5-q6",
+      "prompt": "Choose the sentence that frames a personal perspective with 对…来说.",
+      "options": [
+        { "text": "我来说对，安全很重要。", "explanation": "对 must come before the person, and 来说 after." },
+        { "text": "来说对我，安全很重要。", "explanation": "The frame is 对 + person + 来说." },
+        { "text": "对我来说，付款安全很重要。", "explanation": "对 + 我 + 来说 correctly frames “For me…”." }
+      ],
+      "answer": 2
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "实",
+      "pinyin": "shí",
+      "meaning": "real; solid; practical",
+      "focus": "Roof radical 宀 sheltering 头 cleanly underneath.",
+      "strokeNote": "Top dot, left dot, roof hook, two inner dots, horizontal bar, then left and right legs of 头.",
+      "paths": [
+        "M98 26 L104 44",
+        "M42 46 L34 72",
+        "M42 48 L160 48 L148 70",
+        "M74 74 L90 92",
+        "M68 100 L86 118",
+        "M38 128 L162 128",
+        "M106 72 L94 128 L42 174",
+        "M102 134 L162 174"
+      ]
+    },
+    {
+      "hanzi": "付",
+      "pinyin": "fù",
+      "meaning": "pay; hand over",
+      "focus": "Standing person 亻 on the left, 寸 on the right.",
+      "strokeNote": "Keep 亻 slim on the left; align 寸’s horizontal bar, vertical hook, and dot neatly on the right.",
+      "paths": [
+        "M66 32 L32 98",
+        "M54 72 L54 172",
+        "M84 82 L170 82",
+        "M136 30 L136 172 L114 156",
+        "M94 106 L114 128"
+      ]
+    },
+    {
+      "hanzi": "尤",
+      "pinyin": "yóu",
+      "meaning": "especially; outstanding",
+      "focus": "Single horizontal bar crossed by a left sweep, curving hook, and top-right dot.",
+      "strokeNote": "Keep the bottom right hook broad and steady, then finish with the dot at top right.",
+      "paths": [
+        "M36 74 L158 74",
+        "M96 30 L88 94 L38 170",
+        "M106 86 L106 154 L166 154 L166 132",
+        "M132 36 L154 56"
+      ]
+    },
+    {
+      "hanzi": "棒",
+      "pinyin": "bàng",
+      "meaning": "great; stick; terrific",
+      "focus": "Wood radical 木 on left, 奉 on right.",
+      "strokeNote": "Keep 木 compact on the left; space the three bars and lower verticals of 奉 evenly.",
+      "paths": [
+        "M26 68 L74 68",
+        "M52 28 L52 174",
+        "M52 70 L24 134",
+        "M54 88 L74 114",
+        "M92 50 L158 50",
+        "M96 74 L154 74",
+        "M82 98 L170 98",
+        "M126 26 L92 132",
+        "M128 74 L172 132",
+        "M98 134 L154 134",
+        "M92 154 L160 154",
+        "M126 112 L126 176"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "对我来说，适合自己比便宜更重要。",
+      "pinyin": "duì wǒ lái shuō， shì hé zì jǐ bǐ pián yi gèng zhòng yào。",
+      "english": "For me, suiting myself is more important than being cheap.",
+      "context": "Explain a thoughtful shopping choice."
+    },
+    {
+      "chinese": "价格不贵，再说质量也挺好的。",
+      "pinyin": "jià gé bú guì， zài shuō zhì liàng yě tǐng hǎo de。",
+      "english": "The price is not high; besides, the quality is pretty good too.",
+      "context": "Add a second practical reason for a purchase."
+    }
+  ],
+  "steps": [
+    { "id": "hsk4-l5-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 适合 and 合适 and practise 不得不." },
+    { "id": "hsk4-l5-words", "kind": "words", "title": "Words for smart choices", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l5-grammar", "kind": "grammar", "title": "Weighing options clearly", "eyebrow": "3 · Guided practice", "intro": "Master 肯定, 再说, 实际, 对…来说, and 尤其." },
+    { "id": "hsk4-l5-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Frame personal priorities with 对…来说." },
+    { "id": "hsk4-l5-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l5-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l5-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l5-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l5-challenge", "kind": "challenge", "title": "Lesson 5 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-tools-and-technology",
+  "number": 18,
+  "unitNumber": 5,
+  "title": "How technology shapes our day",
+  "chinese": "科技与生活",
+  "pinyin": "kē jì yǔ shēng huó",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Talk about the internet, daily tools, and modern conveniences: ask yes/no questions with 是否, sequence steps, and define terms.",
+  "goals": [
+    "Frame formal yes/no questions with 是否 and express strong dislike with 受不了.",
+    "Sequence actions cleanly with 接着 and add points with 除此以外.",
+    "Name or define things using 把…叫作…"
+  ],
+  "words": [
+    { "hanzi": "是否", "pinyin": "shì fǒu", "meaning": "whether or not", "hint": "Polished synonym of 是不是, used in questions or indirect clauses.", "pos": "adv.", "example": { "zh": "请问您是否同意这个新计划？", "pinyin": "qǐng wèn nín shì fǒu tóng yì zhè gè xīn jì huà？", "en": "May I ask whether or not you agree with this new plan?" } },
+    { "hanzi": "受不了", "pinyin": "shòu bu liǎo", "meaning": "cannot bear; cannot stand", "hint": "Expresses strong discomfort with noise, heat, or delays.", "pos": "v.", "example": { "zh": "电脑太慢了，我真有点儿受不了。", "pinyin": "diàn nǎo tài màn le， wǒ zhēn yǒu diǎn er shòu bu liǎo。", "en": "The computer is so slow—I really can barely stand it." } },
+    { "hanzi": "接着", "pinyin": "jiē zhe", "meaning": "then; next; right after", "hint": "Connects the next step in a sequence.", "pos": "adv.", "example": { "zh": "先把材料打印出来，接着再仔细核对一遍。", "pinyin": "xiān bǎ cái liào dǎ yìn chū lái， jiē zhe zài zǐ xì hé duì yí biàn。", "en": "Print out the materials first, then check them carefully once more." } },
+    { "hanzi": "互联网", "pinyin": "hù lián wǎng", "meaning": "the Internet", "hint": "Common in 互联网发展 (development of the Internet).", "pos": "n.", "example": { "zh": "互联网让我们的交流变得更加方便。", "pinyin": "hù lián wǎng ràng wǒ men de jiāo liú biàn de gèng jiā fāng biàn。", "en": "The Internet has made our communication much more convenient." } },
+    { "hanzi": "网站", "pinyin": "wǎng zhàn", "meaning": "website", "hint": "Measured with 个: 一个学习网站.", "pos": "n.", "example": { "zh": "我常在这个网站上阅读有趣的新闻。", "pinyin": "wǒ cháng zài zhè gè wǎng zhàn shang yuè dú yǒu qù de xīn wén。", "en": "I often read interesting news on this website." } },
+    { "hanzi": "信息", "pinyin": "xìn xī", "meaning": "information; message", "hint": "Covers both digital data and general information.", "pos": "n.", "example": { "zh": "网上信息很多，我们要学会判断真假。", "pinyin": "wǎng shang xìn xī hěn duō， wǒ men yào xué huì pàn duàn zhēn jiǎ。", "en": "There is a lot of information online—we need to learn to tell true from false." } },
+    { "hanzi": "消息", "pinyin": "xiāo xi", "meaning": "news; message; word", "hint": "Common in 好消息 (good news) and 发消息.", "pos": "n.", "example": { "zh": "我刚收到他发来的好消息！", "pinyin": "wǒ gāng shōu dào tā fā lái de hǎo xiāo xi！", "en": "I just received good news from him!" } },
+    { "hanzi": "短信", "pinyin": "duǎn xìn", "meaning": "text message; SMS", "hint": "Measured with 条: 一条短信.", "pos": "n.", "example": { "zh": "收到验证码短信以后，再输入密码。", "pinyin": "shōu dào yàn zhèng mǎ duǎn xìn yǐ hòu， zài shū rù mì mǎ。", "en": "After receiving the verification text message, enter your password." } },
+    { "hanzi": "密码", "pinyin": "mì mǎ", "meaning": "password; PIN", "hint": "Keep passwords safe and never share them casually.", "pos": "n.", "example": { "zh": "为了安全，密码不要设得太简单。", "pinyin": "wèi le ān quán， mì mǎ bú yào shè de tài jiǎn dān。", "en": "For safety, do not set your password too simply." } },
+    { "hanzi": "传真", "pinyin": "chuán zhēn", "meaning": "fax; send by fax", "hint": "Works as noun or verb: 发传真.", "pos": "n./v.", "example": { "zh": "请把这份表格通过传真发到办公室。", "pinyin": "qǐng bǎ zhè fèn biǎo gé tōng guò chuán zhēn fā dào bàn gōng shì。", "en": "Please send this form to the office by fax." } },
+    { "hanzi": "打印", "pinyin": "dǎ yìn", "meaning": "print (a document)", "hint": "Common in 打印机 (printer) and 打印材料.", "pos": "v.", "example": { "zh": "请帮我把这份文件打印两份。", "pinyin": "qǐng bāng wǒ bǎ zhè fèn wén jiàn dǎ yìn liǎng fèn。", "en": "Please help me print two copies of this document." } },
+    { "hanzi": "复印", "pinyin": "fù yìn", "meaning": "photocopy; copy", "hint": "Use 打印 for printing from a file, 复印 for copying paper.", "pos": "v.", "example": { "zh": "身份证需要正反两面都复印一下。", "pinyin": "shēn fèn zhèng xū yào zhèng fǎn liǎng miàn dōu fù yìn yí xià。", "en": "Both sides of the ID card need to be photocopied." } },
+    { "hanzi": "技术", "pinyin": "jì shù", "meaning": "technology; technique; skill", "hint": "Common in 科学技术 (science and technology).", "pos": "n.", "example": { "zh": "现代技术使远程办公变得越来越容易。", "pinyin": "xiàn dài jì shù shǐ yuǎn chéng bàn gōng biàn de yuè lái yuè róng yì。", "en": "Modern technology makes remote work easier and easier." } },
+    { "hanzi": "科学", "pinyin": "kē xué", "meaning": "science; scientific", "hint": "Works as noun or adjective (安排得很科学).", "pos": "n./adj.", "example": { "zh": "科学发展让人们的生活更加便利。", "pinyin": "kē xué fā zhǎn ràng rén men de shēng huó gèng jiā biàn lì。", "en": "Scientific progress makes people’s lives more convenient." } },
+    { "hanzi": "发展", "pinyin": "fā zhǎn", "meaning": "develop; development", "hint": "Works as verb or noun: 经济发展, 发展很快.", "pos": "v./n.", "example": { "zh": "近十年来，互联网技术发展得非常快。", "pinyin": "jìn shí nián lái， hù lián wǎng jì shù fā zhǎn de fēi cháng kuài。", "en": "Over the past ten years, internet technology has developed very rapidly." } },
+    { "hanzi": "性别", "pinyin": "xìng bié", "meaning": "gender", "hint": "Common field on forms alongside 年龄 and 国籍.", "pos": "n.", "example": { "zh": "表格上需要填写姓名、年龄和性别。", "pinyin": "biǎo gé shang xū yào tián xiě xìng míng、 nián líng hé xìng bié。", "en": "You need to fill in name, age, and gender on the form." } },
+    { "hanzi": "修理", "pinyin": "xiū lǐ", "meaning": "repair; fix", "hint": "Used for bikes, computers, phones, or appliances.", "pos": "v.", "example": { "zh": "电脑出了点儿小问题，我找人修理一下。", "pinyin": "diàn nǎo chū le diǎn er xiǎo wèn tí， wǒ zhǎo rén xiū lǐ yí xià。", "en": "The computer had a minor issue—I will get someone to repair it." } },
+    { "hanzi": "许多", "pinyin": "xǔ duō", "meaning": "many; a great deal of", "hint": "Slightly more polished synonym of 很多.", "pos": "adj.", "example": { "zh": "这个网站上有许多免费的电子书。", "pinyin": "zhè gè wǎng zhàn shang yǒu xǔ duō miǎn fèi de diàn zǐ shū。", "en": "There are many free e-books on this website." } },
+    { "hanzi": "牙膏", "pinyin": "yá gāo", "meaning": "toothpaste", "hint": "Daily item used with a toothbrush.", "pos": "n.", "example": { "zh": "牙膏快用完了，顺便买一支新的吧。", "pinyin": "yá gāo kuài yòng wán le， shùn biàn mǎi yì zhī xīn de ba。", "en": "The toothpaste is almost out—buy a new tube while you are out." } },
+    { "hanzi": "呀", "pinyin": "ya", "meaning": "oh; ah (sentence-final particle)", "hint": "Softens exclamations or friendly reminders: 好呀！", "pos": "part.", "example": { "zh": "今天的天气可真好呀！", "pinyin": "jīn tiān de tiān qì kě zhēn hǎo ya！", "en": "The weather today is really lovely!" } },
+    { "hanzi": "研究", "pinyin": "yán jiū", "meaning": "research; study", "hint": "Works as both verb and noun: 科学研究.", "pos": "v./n.", "example": { "zh": "这几位教授正在研究人工智能的应用。", "pinyin": "zhè jǐ wèi jiào shòu zhèng zài yán jiū rén gōng zhì néng de yìng yòng。", "en": "These professors are researching applications of AI." } },
+    { "hanzi": "严重", "pinyin": "yán zhòng", "meaning": "serious; severe", "hint": "Describes problems, pollution, or illnesses.", "pos": "adj.", "example": { "zh": "问题并不严重，修理好就能继续用了。", "pinyin": "wèn tí bìng bù yán zhòng， xiū lǐ hǎo jiù néng jì xù yòng le。", "en": "The problem is not serious—once repaired, it can keep being used." } },
+    { "hanzi": "样子", "pinyin": "yàng zi", "meaning": "appearance; look; style", "hint": "Keep 子 light and neutral.", "pos": "n.", "example": { "zh": "这台新电脑的样子简单又漂亮。", "pinyin": "zhè tái xīn diàn nǎo de yàng zi jiǎn dān yòu piào liang。", "en": "The look of this new computer is simple and sleek." } },
+    { "hanzi": "钥匙", "pinyin": "yào shi", "meaning": "key", "hint": "Keep 匙 light and neutral; measured with 把.", "pos": "n.", "example": { "zh": "出门千万别忘了带门钥匙。", "pinyin": "chū mén qiān wàn bié wàng le dài mén yào shi。", "en": "When going out, never forget to bring your door key." } },
+    { "hanzi": "也许", "pinyin": "yě xǔ", "meaning": "perhaps; maybe", "hint": "Placed before subject or verb to express a gentle guess.", "pos": "adv.", "example": { "zh": "他还没回消息，也许正在开会呢。", "pinyin": "tā hái méi huí xiāo xi， yě xǔ zhèng zài kāi huì ne。", "en": "He has not replied yet—maybe he is in a meeting." } },
+    { "hanzi": "叶子", "pinyin": "yè zi", "meaning": "leaf", "hint": "Tree leaves: 树叶子.", "pos": "n.", "example": { "zh": "秋天到了，树上的叶子慢慢变黄了。", "pinyin": "qiū tiān dào le， shù shang de yè zi màn màn biàn huáng le。", "en": "Autumn has arrived, and the leaves on the trees are slowly turning yellow." } },
+    { "hanzi": "一切", "pinyin": "yí qiè", "meaning": "everything; all", "hint": "Common in 一切顺利 (everything goes smoothly).", "pos": "pron.", "example": { "zh": "电脑修好了，现在一切恢复正常。", "pinyin": "diàn nǎo xiū hǎo le， xiàn zài yí qiè huī fù zhèng cháng。", "en": "The computer is fixed, and now everything is back to normal." } },
+    { "hanzi": "引起", "pinyin": "yǐn qǐ", "meaning": "cause; arouse; give rise to", "hint": "Common in 引起注意 (attract attention) and 引起误会.", "pos": "v.", "example": { "zh": "这条有趣的新闻引起了很多人的讨论。", "pinyin": "zhè tiáo yǒu qù de xīn wén yǐn qǐ le hěn duō rén de tǎo lùn。", "en": "This interesting news sparked discussion among many people." } },
+    { "hanzi": "邮局", "pinyin": "yóu jú", "meaning": "post office", "hint": "Place for mailing letters and parcels.", "pos": "n.", "example": { "zh": "去邮局寄信以前，先把信封写好。", "pinyin": "qù yóu jú jì xìn yǐ qián， xiān bǎ xìn fēng xiě hǎo。", "en": "Before going to the post office to mail the letter, address the envelope first." } },
+    { "hanzi": "有趣", "pinyin": "yǒu qù", "meaning": "interesting; amusing", "hint": "Opposite of 无聊 (boring).", "pos": "adj.", "example": { "zh": "这个科普网站上的内容既科学又有趣。", "pinyin": "zhè gè kē pǔ wǎng zhàn shang de nèi róng jì kē xué yòu yǒu qù。", "en": "The content on this science site is both scientific and interesting." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l18-g1",
+      "title": "Whether or not: 是否",
+      "formula": "Subject + 是否 + Verb / Adjective",
+      "summary": "是否 means “whether or not” in polite questions or indirect statements, slightly more formal than 是不是.",
+      "examples": [
+        { "zh": "请问您是否需要打印这份材料？", "pinyin": "qǐng wèn nín shì fǒu xū yào dǎ yìn zhè fèn cái liào？", "en": "May I ask whether you need to print this document?" },
+        { "zh": "我们还不确定他明天是否能准时参加。", "pinyin": "wǒ men hái bú què dìng tā míng tiān shì fǒu néng zhǔn shí cān jiā。", "en": "We are not yet sure whether he can attend on time tomorrow." }
+      ]
+    },
+    {
+      "id": "hsk4-l18-g2",
+      "title": "Cannot stand: 受不了",
+      "formula": "Subject + 受不了 + Noun / Situation",
+      "summary": "受不了 expresses that something is unbearable or too frustrating to put up with (“cannot stand / cannot take it”).",
+      "examples": [
+        { "zh": "夏天的太阳太晒了，真让人受不了。", "pinyin": "xià tiān de tài yáng tài shài le， zhēn ràng rén shòu bu liǎo。", "en": "The summer sun is so intense—it is really hard to bear." },
+        { "zh": "网络这么慢，我实在受不了了。", "pinyin": "wǎng luò zhè me màn， wǒ shí zài shòu bu liǎo le。", "en": "The internet is so slow—I really cannot stand it anymore." }
+      ]
+    },
+    {
+      "id": "hsk4-l18-g3",
+      "title": "Then / continuing on: 接着",
+      "formula": "Step 1，接着 + Step 2",
+      "summary": "接着 connects a sequence of actions smoothly (“next / then / right after that”).",
+      "examples": [
+        { "zh": "先打开网站，接着输入你的密码。", "pinyin": "xiān dǎ kāi wǎng zhàn， jiē zhe shū rù nǐ de mì mǎ。", "en": "Open the website first, then enter your password." },
+        { "zh": "他先休息了一会儿，接着继续研究那个问题。", "pinyin": "tā xiān xiū xi le yí huìr， jiē zhe jì xù yán jiū nà gè wèn tí。", "en": "He rested for a while first, then continued researching that issue." }
+      ]
+    },
+    {
+      "id": "hsk4-l18-g4",
+      "title": "Besides / in addition: 除此以外",
+      "formula": "Statement 1。除此以外，Statement 2",
+      "summary": "除此以外 means “besides that / in addition to this,” neatly linking an extra detail or benefit after a first point.",
+      "examples": [
+        { "zh": "这个网站可以查词典。除此以外，还有许多有趣的文章。", "pinyin": "zhè gè wǎng zhàn kě yǐ chá cí diǎn。 chú cǐ yǐ wài， hái yǒu xǔ duō yǒu qù de wén zhāng。", "en": "You can look up dictionary entries on this website. Besides that, there are many interesting articles." },
+        { "zh": "我们需要打印两份表格。除此以外，还得复印一遍。", "pinyin": "wǒ men xū yào dǎ yìn liǎng fèn biǎo gé。 chú cǐ yǐ wài， hái děi fù yìn yí biàn。", "en": "We need to print two copies of the form. In addition, we also need to photocopy it once." }
+      ]
+    },
+    {
+      "id": "hsk4-l18-g5",
+      "title": "Call… by the name…: 把…叫作…",
+      "formula": "人们 / 大家 + 把 + A + 叫作 + B",
+      "summary": "把…叫作… introduces a nickname, technical term, or common label (“call A by the name B”).",
+      "examples": [
+        { "zh": "人们把地球叫作我们的共同家园。", "pinyin": "rén men bǎ dì qiú jiào zuò wǒ men de gòng tóng jiā yuán。", "en": "People call the Earth our shared home." },
+        { "zh": "大家常把这种学习方法叫作“沉浸式学习”。", "pinyin": "dà jiā cháng bǎ zhè zhǒng xué xí fāng fǎ jiào zuò “chén jìn shì xué xí”。", "en": "People often call this learning method “immersive learning.”" }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "打印 (print) vs. 复印 (photocopy) and 钥匙 (yào shi)",
+    "tipBody": "打印文件。带好钥匙。",
+    "tipAudioText": "打印文件。带好钥匙。",
+    "tipAudioPinyin": "Dǎyìn wénjiàn. Dài hǎo yàoshi.",
+    "tipAudioEnglish": "Print the document. Bring your keys.",
+    "items": [
+      { "id": "hsk4-l18-sound1", "label": "print", "badge": "1", "chinese": "打印", "pinyin": "dǎ yìn", "meaning": "print", "hint": "Dip on 打 (3rd) then fall firmly on 印 (4th)." },
+      { "id": "hsk4-l18-sound2", "label": "keys", "badge": "2", "chinese": "钥匙", "pinyin": "yào shi", "meaning": "key", "hint": "Drop on 钥 (4th) and keep 匙 light and neutral." },
+      { "id": "hsk4-l18-sound3", "label": "cannot stand", "badge": "3", "chinese": "受不了", "pinyin": "shòu bu liǎo", "meaning": "cannot bear", "hint": "Keep bu light between 受 (4th) and 了 (liǎo, 3rd)." }
+    ]
+  },
+  "pattern": {
+    "formula": "先 + Step 1，接着 + Step 2",
+    "slots": [
+      { "id": "step1", "label": "First step", "options": [{ "zh": "打开这个网站", "pinyin": "dǎ kāi zhè gè wǎng zhàn", "en": "open this website" }, { "zh": "把材料打印出来", "pinyin": "bǎ cái liào dǎ yìn chū lái", "en": "print out the materials" }] },
+      { "id": "step2", "label": "Next step", "options": [{ "zh": "输入你的密码", "pinyin": "shū rù nǐ de mì mǎ", "en": "enter your password" }, { "zh": "仔细核对一遍", "pinyin": "zǐ xì hé duì yí biàn", "en": "check them once carefully" }] }
+    ],
+    "zhTemplate": "先{step1}，接着{step2}。",
+    "pinyinTemplate": "xiān {step1}， jiē zhe {step2}。",
+    "enTemplate": "First {step1}, then {step2}.",
+    "noteTitle": "Sequence steps clearly with 接着",
+    "noteBody": "Put the first step after 先 and the following step after 接着."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Setting up an online account",
+      "setting": "Lin An walks you through logging into a new study site.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "这个网站上有很多有趣的学习材料，你打开了吗？", "pinyin": "zhè gè wǎng zhàn shang yǒu hěn duō yǒu qù de xué xí cái liào， nǐ dǎ kāi le ma？", "english": "This website has lots of interesting study materials—have you opened it yet?" },
+        { "speaker": "You", "chinese": "打开了，接着是不是要输入密码和手机短信？", "pinyin": "dǎ kāi le， jiē zhe shì bú shì yào shū rù mì mǎ hé shǒu jī duǎn xìn？", "english": "Yes—next do I need to enter my password and text message code?", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "对！除此以外，最好把密码记在安全的地方，别忘了。", "pinyin": "duì！ chú cǐ yǐ wài， zuì hǎo bǎ mì mǎ jì zài ān quán de dì fang， bié wàng le。", "english": "Right! Besides that, it is best to save your password in a safe place so you do not forget." },
+        { "speaker": "You", "chinese": "好的！互联网技术真是方便，几秒钟就能查到需要的信息。", "pinyin": "hǎo de！ hù lián wǎng jì shù zhēn shì fāng biàn， jǐ miǎo zhōng jiù néng chá dào xū yào de xìn xī。", "english": "Got it! Internet technology is really convenient—you can find needed information in seconds.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Fixing a slow computer",
+      "setting": "Gao Ming checks on a computer issue in the office.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "这台电脑今天慢得真让人受不了，你刚才找人修理了吗？", "pinyin": "zhè tái diàn nǎo jīn tiān màn de zhēn ràng rén shòu bu liǎo， nǐ gāng cái zhǎo rén xiū lǐ le ma？", "english": "This computer is unbearably slow today—did you get someone to fix it just now?" },
+        { "speaker": "You", "chinese": "已经联系师傅了，他说问题并不严重，也许十分钟就能修好。", "pinyin": "yǐ jīng lián xì shī fu le， tā shuō wèn tí bìng bù yán zhòng， yě xǔ shí fēn zhōng jiù néng xiū hǎo。", "english": "I already contacted the technician—he said the issue is not serious and maybe it can be fixed in ten minutes.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "那就太好了。对了，不知道经理是否收到了我们打印的文件？", "pinyin": "nà jiù tài hǎo le。 duì le， bù zhī dào jīng lǐ shì fǒu shōu dào le wǒ men dǎ yìn de wén jiàn？", "english": "That is great. By the way, I wonder whether the manager received the printed document?" },
+        { "speaker": "You", "chinese": "放心吧，我刚发消息问过，经理说一切都很清楚。", "pinyin": "fàng xīn ba， wǒ gāng fā xiāo xi wèn guo， jīng lǐ shuō yí qiè dōu hěn qīng chu。", "english": "Do not worry—I just sent a message to ask, and the manager said everything is clear.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "这个网站上有很多有趣的学习材料，你打开了吗？", "pinyin": "zhè gè wǎng zhàn shang yǒu hěn duō yǒu qù de xué xí cái liào， nǐ dǎ kāi le ma？", "english": "This website has lots of interesting study materials—have you opened it yet?" },
+    { "speaker": "You", "chinese": "打开了，接着是不是要输入密码和手机短信？", "pinyin": "dǎ kāi le， jiē zhe shì bú shì yào shū rù mì mǎ hé shǒu jī duǎn xìn？", "english": "Yes—next do I need to enter my password and text message code?", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "对！除此以外，最好把密码记在安全的地方，别忘了。", "pinyin": "duì！ chú cǐ yǐ wài， zuì hǎo bǎ mì mǎ jì zài ān quán de dì fang， bié wàng le。", "english": "Right! Besides that, it is best to save your password in a safe place so you do not forget." },
+    { "speaker": "You", "chinese": "好的！互联网技术真是方便，几秒钟就能查到需要的信息。", "pinyin": "hǎo de！ hù lián wǎng jì shù zhēn shì fāng biàn， jǐ miǎo zhōng jiù néng chá dào xū yào de xìn xī。", "english": "Got it! Internet technology is really convenient—you can find needed information in seconds.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l18-b1", "prompt": "Say: May I ask whether you agree with this plan?", "english": "May I ask whether you agree with this plan?", "tokens": [{ "zh": "请问", "pinyin": "qǐng wèn" }, { "zh": "您是否", "pinyin": "nín shì fǒu" }, { "zh": "同意", "pinyin": "tóng yì" }, { "zh": "这个计划？", "pinyin": "zhè gè jì huà？" }], "answerOrder": [0, 1, 2, 3], "explanation": "是否 politely asks “whether or not.”" },
+    { "id": "hsk4-l18-b2", "prompt": "Say: The computer is so slow I really cannot stand it.", "english": "The computer is so slow I really cannot stand it.", "tokens": [{ "zh": "这台电脑太慢了，", "pinyin": "zhè tái diàn nǎo tài màn le，" }, { "zh": "我", "pinyin": "wǒ" }, { "zh": "真", "pinyin": "zhēn" }, { "zh": "受不了。", "pinyin": "shòu bu liǎo。" }], "answerOrder": [0, 1, 2, 3], "explanation": "受不了 expresses being unable to stand a frustrating situation." },
+    { "id": "hsk4-l18-b3", "prompt": "Say: Print the form first, then photocopy it once.", "english": "Print the form first, then photocopy it once.", "tokens": [{ "zh": "先把表格打印出来，", "pinyin": "xiān bǎ biǎo gé dǎ yìn chū lái，" }, { "zh": "接着", "pinyin": "jiē zhe" }, { "zh": "再复印", "pinyin": "zài fù yìn" }, { "zh": "一遍。", "pinyin": "yí biàn。" }], "answerOrder": [0, 1, 2, 3], "explanation": "接着 links the second step right after the first." },
+    { "id": "hsk4-l18-b4", "prompt": "Say: People call the Earth our shared home.", "english": "People call the Earth our shared home.", "tokens": [{ "zh": "人们", "pinyin": "rén men" }, { "zh": "把地球", "pinyin": "bǎ dì qiú" }, { "zh": "叫作", "pinyin": "jiào zuò" }, { "zh": "共同的家。", "pinyin": "gòng tóng de jiā。" }], "answerOrder": [0, 1, 2, 3], "explanation": "把…叫作… defines or names something." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l18-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the expression meaning “whether or not.”", "sentenceBefore": "我们还不确定他明天", "sentenceAfter": "参加会议。", "englishHint": "We are not sure yet whether he will attend the meeting tomorrow.", "options": [{ "text": "是否", "explanation": "是否 means “whether or not.”" }, { "text": "接着", "explanation": "接着 means next / then." }, { "text": "许多", "explanation": "许多 means many." }], "answer": 0 },
+    { "id": "hsk4-l18-e2", "kind": "fill-blank", "badge": "Verb choice", "prompt": "Choose the verb meaning “repair / fix.”", "sentenceBefore": "手机坏了，得找师傅", "sentenceAfter": "一下。", "englishHint": "The phone is broken; I need to find a technician to fix it.", "options": [{ "text": "打印", "explanation": "打印 means print." }, { "text": "修理", "explanation": "修理 means repair / fix." }, { "text": "复印", "explanation": "复印 means photocopy." }], "answer": 1 },
+    { "id": "hsk4-l18-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. What should you not forget before leaving?", "audioText": "出门千万别忘了带门钥匙。", "options": [{ "text": "Toothpaste", "explanation": "Toothpaste is not mentioned." }, { "text": "An envelope", "explanation": "An envelope is not mentioned." }, { "text": "Your door key", "explanation": "别忘了带门钥匙 means do not forget your door key." }], "answer": 2 },
+    { "id": "hsk4-l18-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. How is the problem with the computer?", "audioText": "问题并不严重，修理好就能继续用了。", "options": [{ "text": "Not serious; it can be used after repair", "explanation": "并不严重 and 修好就能用 explain that it is minor." }, { "text": "Completely unfixable", "explanation": "It can be fixed." }, { "text": "Requires a new website", "explanation": "No website is mentioned." }], "answer": 0 },
+    { "id": "hsk4-l18-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A colleague asks if you have printed the form yet.", "speakerLine": "那份表格打印好了吗？还要做什么？", "englishHint": "Say it is printed, and besides that, we also need to photocopy it once.", "options": [{ "text": "牙膏用完了。", "explanation": "Toothpaste is unrelated." }, { "text": "打印好了，除此以外还得复印一遍。", "explanation": "Clear reply using 打印, 除此以外, and 复印." }, { "text": "树叶子黄了。", "explanation": "Yellow tree leaves are unrelated to printing forms." }], "answer": 1 },
+    { "id": "hsk4-l18-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks why your friend has not replied to a message yet.", "speakerLine": "他怎么还没回短信？", "englishHint": "Say maybe he is in a meeting right now.", "options": [{ "text": "去邮局寄信。", "explanation": "Does not explain why he has not replied." }, { "text": "密码太简单。", "explanation": "A simple password does not explain why he has not replied." }, { "text": "别着急，也许他正在开会呢。", "explanation": "Natural guess using 也许." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l18-q1", "prompt": "What does 是否 mean?", "options": [{ "text": "Whether or not", "explanation": "是否 means whether or not." }, { "text": "In addition", "explanation": "In addition is 除此以外." }, { "text": "Cannot stand", "explanation": "Cannot stand is 受不了." }], "answer": 0 },
+    { "id": "hsk4-l18-q2", "prompt": "What is the difference between 打印 and 复印?", "options": [{ "text": "Both mean sending a fax.", "explanation": "Sending a fax is 发传真." }, { "text": "打印 is printing from a computer; 复印 is photocopying paper.", "explanation": "打印 prints files; 复印 copies an existing paper page." }, { "text": "打印 is repairing; 复印 is mailing.", "explanation": "Repairing is 修理; mailing is 寄." }], "answer": 1 },
+    { "id": "hsk4-l18-q3", "prompt": "What does 受不了 mean in 天气热得受不了？", "options": [{ "text": "Pleasantly cool", "explanation": "Cool is 凉快." }, { "text": "Slightly warm", "explanation": "Slightly warm is 有点儿暖和." }, { "text": "Unbearably hot / cannot stand the heat", "explanation": "受不了 means cannot bear / stand it." }], "answer": 2 },
+    { "id": "hsk4-l18-q4", "prompt": "Which sentence uses 接着 correctly?", "options": [{ "text": "先打开网站，接着输入密码。", "explanation": "接着 introduces the next step in order." }, { "text": "接着我昨天去了邮局。", "explanation": "接着 connects a second step after a first one." }, { "text": "他接着了钥匙。", "explanation": "Use 接 (catch/receive), not the adverb 接着, as a transitive verb." }], "answer": 0 },
+    { "id": "hsk4-l18-q5", "prompt": "What does 引起注意 mean?", "options": [{ "text": "Forget completely", "explanation": "Forget is 忘记." }, { "text": "Attract attention", "explanation": "引起 means arouse / cause / spark." }, { "text": "Fix a computer", "explanation": "Fix is 修理, not 引起." }], "answer": 1 },
+    { "id": "hsk4-l18-q6", "prompt": "Which word means “password”?", "options": [{ "text": "短信", "explanation": "短信 means text message." }, { "text": "传真", "explanation": "传真 means fax." }, { "text": "密码", "explanation": "密码 means password." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "网", "pinyin": "wǎng", "meaning": "net; web; internet", "focus": "Open frame 冂 enclosing two crisp crosses.", "strokeNote": "Left vertical, top-right hook, then write the two balanced inner crosses evenly.", "paths": ["M40 36 L40 168", "M40 38 L160 38 L160 168 L140 154", "M84 58 L58 134", "M60 70 L90 124", "M130 58 L104 134", "M106 70 L138 124"] },
+    { "hanzi": "页", "pinyin": "yè", "meaning": "page", "focus": "Top bar, short flick, tall 贝 frame, and two base dots.", "strokeNote": "Review from Lesson 11: keep the inner vertical center stroke balanced above the two closing base dots.", "paths": ["M36 40 L164 40", "M100 42 L84 68", "M56 70 L56 142", "M56 72 L144 72 L144 142", "M100 84 L82 144", "M78 146 L42 174", "M118 146 L160 172"] },
+    { "hanzi": "科", "pinyin": "kē", "meaning": "science; branch of study", "focus": "Grain radical 禾 on left, 斗 on right.", "strokeNote": "Keep 禾 slim on the left; align the two dots, angled bar, and tall vertical of 斗 on the right.", "paths": ["M82 28 L34 44", "M26 76 L86 76", "M58 42 L58 174", "M58 78 L26 142", "M60 94 L84 118", "M104 44 L122 64", "M102 82 L120 100", "M92 126 L170 112", "M142 26 L142 174"] },
+    { "hanzi": "切", "pinyin": "qiē", "meaning": "cut; everything (qiè)", "focus": "Left 七 paired with right 刀.", "strokeNote": "Write the angled bar and vertical hook of 七 on the left, then 刀 cleanly on the right.", "paths": ["M26 84 L88 68", "M52 38 L52 140 L92 128", "M98 46 L162 46 L148 164 L126 148", "M128 48 L88 166"] }
+  ],
+  "phrases": [
+    { "chinese": "请问您是否需要打印这份材料？", "pinyin": "qǐng wèn nín shì fǒu xū yào dǎ yìn zhè fèn cái liào？", "english": "May I ask whether you need to print this document?", "context": "Ask politely at the office." },
+    { "chinese": "先打开网站，接着输入密码就行了。", "pinyin": "xiān dǎ kāi wǎng zhàn， jiē zhe shū rù mì mǎ jiù xíng le。", "english": "Open the website first, then just enter your password.", "context": "Give clear step-by-step tech instructions." }
+  ],
+  "steps": [
+    { "id": "hsk4-l18-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 打印, 钥匙, and 受不了 with clean tones." },
+    { "id": "hsk4-l18-words", "kind": "words", "title": "Words for tech & tools", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l18-grammar", "kind": "grammar", "title": "Sequence & definitions", "eyebrow": "3 · Guided practice", "intro": "Master 是否, 受不了, 接着, 除此以外, and 把…叫作…." },
+    { "id": "hsk4-l18-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Connect clear steps using 先…接着…." },
+    { "id": "hsk4-l18-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l18-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l18-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l18-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l18-challenge", "kind": "challenge", "title": "Lesson 18 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

@@ -63,3 +63,10 @@ Episode 2 source: `tmp/listening/takes/hsk3-02-library-meeting/hsk3-library-v1.w
 Episode 3 source: `tmp/listening/takes/hsk3-03-guest-visit/hsk3-guests-v2.wav`. Full/line assets and linked lesson are hosted and verified. See `docs/listening-hsk3-guests.md`.
 
 Episode 4 source: `tmp/listening/takes/hsk3-03-quiet-practice/hsk3-practice-v2.wav`. Full/line assets and the linked lesson are published and verified. The earlier take remains preserved. See `docs/listening-hsk3-practice.md`.
+
+## HSK 4
+
+| Episode | Title | Turns | Duration | Linked lesson |
+| --- | --- | ---: | ---: | --- |
+| hsk4-01-keeping-in-touch | Keeping in touch | 16 | 128.42s | HSK 4 lesson 1: What lasts between people |
+| hsk4-02-clearing-the-air | Clearing the air | 16 | 119.45s | HSK 4 lesson 2: Friends you can count on |

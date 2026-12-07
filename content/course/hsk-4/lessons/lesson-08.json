@@ -1,0 +1,924 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-notice-the-good",
+  "number": 8,
+  "unitNumber": 2,
+  "title": "Seeing beauty in daily life",
+  "chinese": "发现生活之美",
+  "pinyin": "fā xiàn shēng huó zhī měi",
+  "minutes": 45,
+  "color": "jade",
+  "defaultPinyin": true,
+  "subtitle": "Slow down and notice bright moments in ordinary days: describe what lifts your mood, draw clear conclusions, and talk about everyday patterns.",
+  "goals": [
+    "Express cause and effect with 使 and 因此.",
+    "State a sufficient condition with 只要 and agree warmly with 可不是.",
+    "Describe common tendencies with 往往."
+  ],
+  "words": [
+    {
+      "hanzi": "使",
+      "pinyin": "shǐ",
+      "meaning": "make; cause; enable",
+      "hint": "Slightly more formal than 让; used in 使我心情愉快.",
+      "pos": "v.",
+      "example": {
+        "zh": "早上的阳光使人心情特别愉快。",
+        "pinyin": "zǎo shang de yáng guāng shǐ rén xīn qíng tè bié yú kuài。",
+        "en": "Morning sunlight makes people feel especially cheerful."
+      }
+    },
+    {
+      "hanzi": "只要",
+      "pinyin": "zhǐ yào",
+      "meaning": "as long as; provided that",
+      "hint": "Pairs with 就 in the second clause.",
+      "pos": "conj.",
+      "example": {
+        "zh": "只要放慢脚步，就能发现身边的美丽景色。",
+        "pinyin": "zhǐ yào fàng màn jiǎo bù， jiù néng fā xiàn shēn biān de měi lì jǐng sè。",
+        "en": "As long as you slow down your steps, you can notice the beautiful scenery around you."
+      }
+    },
+    {
+      "hanzi": "因此",
+      "pinyin": "yīn cǐ",
+      "meaning": "therefore; consequently",
+      "hint": "Slightly more formal than 所以; connects cause to result.",
+      "pos": "conj.",
+      "example": {
+        "zh": "他平时坚持锻炼，因此身体一直很好。",
+        "pinyin": "tā píng shí jiān chí duàn liàn， yīn cǐ shēn tǐ yì zhí hěn hǎo。",
+        "en": "He exercises regularly, and therefore his health has always been great."
+      }
+    },
+    {
+      "hanzi": "往往",
+      "pinyin": "wǎng wǎng",
+      "meaning": "often; tend to (under certain conditions)",
+      "hint": "Describes a pattern or tendency observed from experience.",
+      "pos": "adv.",
+      "example": {
+        "zh": "简单的小事往往最让人感动。",
+        "pinyin": "jiǎn dān de xiǎo shì wǎng wǎng zuì ràng rén gǎn dòng。",
+        "en": "Simple little things tend to touch people the most."
+      }
+    },
+    {
+      "hanzi": "美丽",
+      "pinyin": "měi lì",
+      "meaning": "beautiful; lovely",
+      "hint": "Describes scenery, cities, or moments.",
+      "pos": "adj.",
+      "example": {
+        "zh": "秋天的公园景色十分美丽。",
+        "pinyin": "qiū tiān de gōng yuán jǐng sè shí fēn měi lì。",
+        "en": "The park scenery in autumn is very beautiful."
+      }
+    },
+    {
+      "hanzi": "阳光",
+      "pinyin": "yáng guāng",
+      "meaning": "sunlight; sunshine",
+      "hint": "Also used figuratively for a bright, upbeat personality.",
+      "pos": "n.",
+      "example": {
+        "zh": "今天阳光很好，适合出去走走。",
+        "pinyin": "jīn tiān yáng guāng hěn hǎo， shì hé chū qù zǒu zou。",
+        "en": "The sunshine is lovely today—great for going out for a walk."
+      }
+    },
+    {
+      "hanzi": "景色",
+      "pinyin": "jǐng sè",
+      "meaning": "scenery; view",
+      "hint": "Refers to natural or urban views.",
+      "pos": "n.",
+      "example": {
+        "zh": "从山顶看下去，景色美极了。",
+        "pinyin": "cóng shān dǐng kàn xià qù， jǐng sè měi jí le。",
+        "en": "Looking down from the mountaintop, the scenery is gorgeous."
+      }
+    },
+    {
+      "hanzi": "心情",
+      "pinyin": "xīn qíng",
+      "meaning": "mood; state of mind",
+      "hint": "Common in 心情好, 心情轻松, 心情愉快.",
+      "pos": "n.",
+      "example": {
+        "zh": "听一会儿喜欢的音乐，心情马上轻松多了。",
+        "pinyin": "tīng yí huìr xǐ huan de yīn yuè， xīn qíng mǎ shàng qīng sōng duō le。",
+        "en": "Listening to favorite music for a bit makes your mood feel much lighter right away."
+      }
+    },
+    {
+      "hanzi": "轻松",
+      "pinyin": "qīng sōng",
+      "meaning": "relaxed; light; effortless",
+      "hint": "Opposite of 紧张 or 压力大.",
+      "pos": "adj.",
+      "example": {
+        "zh": "放暑假以后，大家的心情都很轻松。",
+        "pinyin": "fàng shǔ jià yǐ hòu， dà jiā de xīn qíng dōu hěn qīng sōng。",
+        "en": "After summer vacation begins, everyone feels very relaxed."
+      }
+    },
+    {
+      "hanzi": "愉快",
+      "pinyin": "yú kuài",
+      "meaning": "pleasant; cheerful; joyful",
+      "hint": "Common in 周末愉快 (Have a pleasant weekend!).",
+      "pos": "adj.",
+      "example": {
+        "zh": "祝你周末愉快！",
+        "pinyin": "zhù nǐ zhōu mò yú kuài！",
+        "en": "Wishing you a pleasant weekend!"
+      }
+    },
+    {
+      "hanzi": "激动",
+      "pinyin": "jī dòng",
+      "meaning": "moved; thrilled; excited",
+      "hint": "Describes strong emotional excitement or being deeply stirred.",
+      "pos": "adj.",
+      "example": {
+        "zh": "收到好消息的时候，他非常激动。",
+        "pinyin": "shōu dào hǎo xiāo xi de shí hou， tā fēi cháng jī dòng。",
+        "en": "When he received the good news, he was very thrilled."
+      }
+    },
+    {
+      "hanzi": "兴奋",
+      "pinyin": "xīng fèn",
+      "meaning": "excited; energized",
+      "hint": "Note 兴 is xīng (1st tone) here, not xìng.",
+      "pos": "adj.",
+      "example": {
+        "zh": "明天要去爬山，孩子们兴奋得睡不着。",
+        "pinyin": "míng tiān yào qù pá shān， hái zi men xīng fèn de shuì bu zháo。",
+        "en": "With hiking tomorrow, the children are too excited to sleep."
+      }
+    },
+    {
+      "hanzi": "十分",
+      "pinyin": "shí fēn",
+      "meaning": "very; extremely; fully",
+      "hint": "Polished synonym of 非常 before adjectives.",
+      "pos": "adv.",
+      "example": {
+        "zh": "大家对这次安排十分满意。",
+        "pinyin": "dà jiā duì zhè cì ān pái shí fēn mǎn yì。",
+        "en": "Everyone is very satisfied with this arrangement."
+      }
+    },
+    {
+      "hanzi": "完全",
+      "pinyin": "wán quán",
+      "meaning": "completely; entirely",
+      "hint": "Often used in 完全同意 (completely agree) or 不完全.",
+      "pos": "adv./adj.",
+      "example": {
+        "zh": "我完全同意你的看法。",
+        "pinyin": "wǒ wán quán tóng yì nǐ de kàn fǎ。",
+        "en": "I completely agree with your point of view."
+      }
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāng shì",
+      "meaning": "way; style; manner",
+      "hint": "Common in 生活方式 (lifestyle) and 联系的方式.",
+      "pos": "n.",
+      "example": {
+        "zh": "每个人都应该找到适合自己的生活方式。",
+        "pinyin": "měi gè rén dōu yīng gāi zhǎo dào shì hé zì jǐ de shēng huó fāng shì。",
+        "en": "Everyone should find a lifestyle that suits them."
+      }
+    },
+    {
+      "hanzi": "方向",
+      "pinyin": "fāng xiàng",
+      "meaning": "direction",
+      "hint": "Used for both physical routes and life goals.",
+      "pos": "n.",
+      "example": {
+        "zh": "只要方向对了，慢一点儿也没关系。",
+        "pinyin": "zhǐ yào fāng xiàng duì le， màn yì diǎn er yě méi guān xi。",
+        "en": "As long as the direction is right, going a little slower does not matter."
+      }
+    },
+    {
+      "hanzi": "放暑假",
+      "pinyin": "fàng shǔ jià",
+      "meaning": "have summer vacation",
+      "hint": "Separable verb phrase: 放了暑假.",
+      "pos": "v.",
+      "example": {
+        "zh": "下星期学校就要放暑假了。",
+        "pinyin": "xià xīng qī xué xiào jiù yào fàng shǔ jià le。",
+        "en": "School is starting summer vacation next week."
+      }
+    },
+    {
+      "hanzi": "放松",
+      "pinyin": "fàng sōng",
+      "meaning": "relax; unwind",
+      "hint": "Works as a verb: 放松一下.",
+      "pos": "v.",
+      "example": {
+        "zh": "忙了一周，周末应该好好放松一下。",
+        "pinyin": "máng le yì zhōu， zhōu mò yīng gāi hǎo hāo fàng sōng yí xià。",
+        "en": "After a busy week, you should unwind properly over the weekend."
+      }
+    },
+    {
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "meaning": "measure word for jobs, gifts, meals, documents",
+      "hint": "一份工作, 一份材料, 一份礼物.",
+      "pos": "m.",
+      "example": {
+        "zh": "他给每位朋友准备了一份小礼物。",
+        "pinyin": "tā gěi měi wèi péng you zhǔn bèi le yí fèn xiǎo lǐ wù。",
+        "en": "He prepared a small gift for each friend."
+      }
+    },
+    {
+      "hanzi": "符合",
+      "pinyin": "fú hé",
+      "meaning": "conform to; match; meet (standards)",
+      "hint": "Common in 符合条件 and 符合标准.",
+      "pos": "v.",
+      "example": {
+        "zh": "这份计划完全符合大家的要求。",
+        "pinyin": "zhè fèn jì huà wán quán fú hé dà jiā de yāo qiú。",
+        "en": "This plan completely meets everyone’s requirements."
+      }
+    },
+    {
+      "hanzi": "富",
+      "pinyin": "fù",
+      "meaning": "wealthy; rich",
+      "hint": "Opposite of 穷 (poor).",
+      "pos": "adj.",
+      "example": {
+        "zh": "真正的富不只是钱多，更是心里开心。",
+        "pinyin": "zhēn zhèng de fù bù zhǐ shì qián duō， gèng shì xīn lǐ kāi xīn。",
+        "en": "True wealth is not only having lots of money, but feeling happy inside."
+      }
+    },
+    {
+      "hanzi": "复杂",
+      "pinyin": "fù zá",
+      "meaning": "complicated; complex",
+      "hint": "Opposite of 简单 (simple).",
+      "pos": "adj.",
+      "example": {
+        "zh": "事情并不像你想的那么复杂。",
+        "pinyin": "shì qing bìng bú xiàng nǐ xiǎng de nà me fù zá。",
+        "en": "The matter is not actually as complicated as you think."
+      }
+    },
+    {
+      "hanzi": "干杯",
+      "pinyin": "gān bēi",
+      "meaning": "cheers! (raise a glass)",
+      "hint": "Note 干 is gān (1st tone) here.",
+      "pos": "v.",
+      "example": {
+        "zh": "为了我们的友谊，干杯！",
+        "pinyin": "wèi le wǒ men de yǒu yì， gān bēi！",
+        "en": "To our friendship—cheers!"
+      }
+    },
+    {
+      "hanzi": "赶",
+      "pinyin": "gǎn",
+      "meaning": "hurry to catch; rush",
+      "hint": "Common in 赶时间 (in a rush) and 赶飞机 (catch a flight).",
+      "pos": "v.",
+      "example": {
+        "zh": "早点儿出发吧，别赶时间。",
+        "pinyin": "zǎo diǎn er chū fā ba， bié gǎn shí jiān。",
+        "en": "Let us set off a little early so we do not have to rush."
+      }
+    },
+    {
+      "hanzi": "胳膊",
+      "pinyin": "gē bo",
+      "meaning": "arm",
+      "hint": "Keep 膊 light and neutral.",
+      "pos": "n.",
+      "example": {
+        "zh": "打完球以后，我的胳膊有点儿酸。",
+        "pinyin": "dǎ wán qiú yǐ hòu， wǒ de gē bo yǒu diǎn er suān。",
+        "en": "After playing ball, my arm feels a bit sore."
+      }
+    },
+    {
+      "hanzi": "各",
+      "pinyin": "gè",
+      "meaning": "each; every; various",
+      "hint": "Common in 各种 (all kinds of) and 各位 (everyone).",
+      "pos": "pron.",
+      "example": {
+        "zh": "公园里有各种各样的花。",
+        "pinyin": "gōng yuán lǐ yǒu gè zhǒng gè yàng de huā。",
+        "en": "There are all kinds of flowers in the park."
+      }
+    },
+    {
+      "hanzi": "故意",
+      "pinyin": "gù yì",
+      "meaning": "on purpose; intentionally",
+      "hint": "Often used in 不是故意的 (didn’t mean to).",
+      "pos": "adv.",
+      "example": {
+        "zh": "对不起，我不是故意打扰你的。",
+        "pinyin": "duì bu qǐ， wǒ bú shì gù yì dǎ rǎo nǐ de。",
+        "en": "Sorry, I did not mean to disturb you."
+      }
+    },
+    {
+      "hanzi": "挂",
+      "pinyin": "guà",
+      "meaning": "hang; hang up (a phone)",
+      "hint": "Used for hanging pictures/coats or ending a call (挂电话).",
+      "pos": "v.",
+      "example": {
+        "zh": "墙上挂着一张美丽的风景画。",
+        "pinyin": "qiáng shang guà zhe yì zhāng měi lì de fēng jǐng huà。",
+        "en": "A beautiful landscape painting hangs on the wall."
+      }
+    },
+    {
+      "hanzi": "关键",
+      "pinyin": "guān jiàn",
+      "meaning": "key; crucial",
+      "hint": "Works as both noun (最关键的地方) and adjective (很关键).",
+      "pos": "n./adj.",
+      "example": {
+        "zh": "保持好心情的关键是学会放松。",
+        "pinyin": "bǎo chí hǎo xīn qíng de guān jiàn shì xué huì fàng sōng。",
+        "en": "The key to keeping a good mood is learning to relax."
+      }
+    },
+    {
+      "hanzi": "管理",
+      "pinyin": "guǎn lǐ",
+      "meaning": "manage; administer",
+      "hint": "Used for time, projects, or teams: 管理时间.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "学会管理时间，工作就会轻松很多。",
+        "pinyin": "xué huì guǎn lǐ shí jiān， gōng zuò jiù huì qīng sōng hěn duō。",
+        "en": "Once you learn to manage your time, work becomes much easier."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l8-g1",
+      "title": "Make / cause to: 使",
+      "formula": "Cause + 使 + Person / Thing + Result",
+      "summary": "使 means “make” or “cause,” similar to 让 but slightly more polished and common in written or thoughtful spoken Chinese.",
+      "examples": [
+        {
+          "zh": "美丽的景色使大家的心情十分愉快。",
+          "pinyin": "měi lì de jǐng sè shǐ dà jiā de xīn qíng shí fēn yú kuài。",
+          "en": "The beautiful scenery made everyone feel very cheerful."
+        },
+        {
+          "zh": "这次旅行使我完全放松下来了。",
+          "pinyin": "zhè cì lǚ xíng shǐ wǒ wán quán fàng sōng xià lái le。",
+          "en": "This trip enabled me to completely relax."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l8-g2",
+      "title": "As long as: 只要",
+      "formula": "只要 + sufficient condition，就 + result",
+      "summary": "只要…就… states that one condition is enough to bring about the result (“as long as…, then…”).",
+      "examples": [
+        {
+          "zh": "只要方向正确，就一定会进步。",
+          "pinyin": "zhǐ yào fāng xiàng zhèng què， jiù yí dìng huì jìn bù。",
+          "en": "As long as the direction is right, you will surely make progress."
+        },
+        {
+          "zh": "只要心里轻松，每天都很愉快。",
+          "pinyin": "zhǐ yào xīn lǐ qīng sōng， měi tiān dōu hěn yú kuài。",
+          "en": "As long as your mind is at ease, every day is pleasant."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l8-g3",
+      "title": "That is so true: 可不是",
+      "formula": "Speaker A: observation → Speaker B: 可不是(吗)！",
+      "summary": "可不是 (or 可不是吗) is a warm, natural spoken reply meaning “Isn’t that the truth! / Tell me about it!” when you strongly agree with someone.",
+      "examples": [
+        {
+          "zh": "A：今天阳光真好！ B：可不是吗，出去散步肯定很舒服。",
+          "pinyin": "jīn tiān yáng guāng zhēn hǎo！ kě bú shì ma， chū qù sàn bù kěn dìng hěn shū fu。",
+          "en": "A: The sunshine is so nice today! B: Isn’t it! Going out for a walk will definitely feel great."
+        },
+        {
+          "zh": "A：学会管理时间真关键。 B：可不是，这样就不容易赶时间了。",
+          "pinyin": "xué huì guǎn lǐ shí jiān zhēn guān jiàn。 kě bú shì， zhè yàng jiù bù róng yì gǎn shí jiān le。",
+          "en": "A: Learning to manage time is so crucial. B: You said it—that way you do not end up rushing."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l8-g4",
+      "title": "Therefore: 因此",
+      "formula": "Reason，因此 + Result",
+      "summary": "因此 connects a reason to its logical outcome (“therefore / consequently”). Unlike 所以, it does not usually pair with 因为 at the start of the first clause.",
+      "examples": [
+        {
+          "zh": "这里景色美丽、空气新鲜，因此周末来玩的人很多。",
+          "pinyin": "zhè lǐ jǐng sè měi lì、 kōng qì xīn xiān， yīn cǐ zhōu mò lái wán de rén hěn duō。",
+          "en": "The scenery here is lovely and the air is fresh; therefore many people visit on weekends."
+        },
+        {
+          "zh": "他平时很会管理时间，因此很少加班。",
+          "pinyin": "tā píng shí hěn huì guǎn lǐ shí jiān， yīn cǐ hěn shǎo jiā bān。",
+          "en": "He manages his time very well, so he rarely works overtime."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l8-g5",
+      "title": "Often / tends to: 往往",
+      "formula": "Condition / Group + 往往 + typical pattern",
+      "summary": "往往 describes a recurring pattern or tendency observed from experience (“often / tends to”). Unlike 经常, 往往 is not used for future plans or wishes.",
+      "examples": [
+        {
+          "zh": "放暑假的时候，公园里往往非常热闹。",
+          "pinyin": "fàng shǔ jià de shí hou， gōng yuán lǐ wǎng wǎng fēi cháng rè nao。",
+          "en": "During summer vacation, the park tends to be very lively."
+        },
+        {
+          "zh": "遇到复杂的问题时，冷静下来往往更容易找到方法。",
+          "pinyin": "yù dào fù zá de wèn tí shí， lěng jìng xià lái wǎng wǎng gèng róng yì zhǎo dào fāng fǎ。",
+          "en": "When facing a complicated problem, calming down tends to make it easier to find a way."
+        }
+      ],
+      "watchOut": "Use 经常 for future intentions (以后我要经常运动), not 往往."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "兴奋 (xīng) vs. 高兴 (xìng)",
+    "tipBody": "很兴奋。很高兴。",
+    "tipAudioText": "很兴奋。很高兴。",
+    "tipAudioPinyin": "Hěn xīngfèn. Hěn gāoxìng.",
+    "tipAudioEnglish": "Very excited. Very happy.",
+    "items": [
+      {
+        "id": "hsk4-l8-sound1",
+        "label": "excited",
+        "badge": "1",
+        "chinese": "兴奋",
+        "pinyin": "xīng fèn",
+        "meaning": "excited; energized",
+        "hint": "Hold 兴 high in first tone (xīng), then drop sharply on 奋 (4th)."
+      },
+      {
+        "id": "hsk4-l8-sound2",
+        "label": "happy",
+        "badge": "2",
+        "chinese": "高兴",
+        "pinyin": "gāo xìng",
+        "meaning": "happy; glad",
+        "hint": "Here 兴 is fourth tone (xìng)."
+      },
+      {
+        "id": "hsk4-l8-sound3",
+        "label": "cheers",
+        "badge": "3",
+        "chinese": "干杯",
+        "pinyin": "gān bēi",
+        "meaning": "cheers!",
+        "hint": "Both syllables stay crisp and level in first tone."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "只要 + simple shift，就 + positive result",
+    "slots": [
+      {
+        "id": "shift",
+        "label": "What small shift?",
+        "options": [
+          { "zh": "学会放松", "pinyin": "xué huì fàng sōng", "en": "you learn to relax" },
+          { "zh": "管理好时间", "pinyin": "guǎn lǐ hǎo shí jiān", "en": "you manage your time well" }
+        ]
+      },
+      {
+        "id": "result",
+        "label": "What follows?",
+        "options": [
+          { "zh": "心情会愉快很多", "pinyin": "xīn qíng huì yú kuài hěn duō", "en": "your mood will be much more cheerful" },
+          { "zh": "生活会轻松很多", "pinyin": "shēng huó huì qīng sōng hěn duō", "en": "life will feel much lighter" }
+        ]
+      }
+    ],
+    "zhTemplate": "只要{shift}，{result}。",
+    "pinyinTemplate": "zhǐ yào {shift}， {result}。",
+    "enTemplate": "As long as {shift}, {result}.",
+    "noteTitle": "Keep 只要 paired with 就",
+    "noteBody": "State the simple habit after 只要 and the bright result that follows."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A sunny afternoon walk",
+      "setting": "Lin An and you take a break in the park after a busy week.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "今天阳光这么好，公园里的景色十分美丽，真使人心情愉快！",
+          "pinyin": "jīn tiān yáng guāng zhè me hǎo， gōng yuán lǐ de jǐng sè shí fēn měi lì， zhēn shǐ rén xīn qíng yú kuài！",
+          "english": "The sunshine is so nice today and the park scenery is gorgeous—it really lifts your spirits!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "可不是吗！平时大家太赶时间，往往忽略了身边的好风景。",
+          "pinyin": "kě bú shì ma！ píng shí dà jiā tài gǎn shí jiān， wǎng wǎng hū lüè le shēn biān de hǎo fēng jǐng。",
+          "english": "Isn’t that true! Usually everyone rushes so much that we tend to overlook the lovely views right beside us.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "我完全同意。其实放松的方式并不复杂，走一走、聊聊天就很好。",
+          "pinyin": "wǒ wán quán tóng yì。 qí shí fàng sōng de fāng shì bìng bù fù zá， zǒu yi zǒu、 liáo liao tiān jiù hěn hǎo。",
+          "english": "I completely agree. Actually, ways to relax are not complicated—taking a walk and chatting is already wonderful."
+        },
+        {
+          "speaker": "You",
+          "chinese": "对，只要学会管理时间，周末就能轻松很多。",
+          "pinyin": "duì， zhǐ yào xué huì guǎn lǐ shí jiān， zhōu mò jiù néng qīng sōng hěn duō。",
+          "english": "Right—as long as we learn to manage our time, weekends can feel much more relaxed.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Raising a glass to good news",
+      "setting": "Friends celebrate the start of summer vacation over tea.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "终于放暑假了，我今天特别兴奋！",
+          "pinyin": "zhōng yú fàng shǔ jià le， wǒ jīn tiān tè bié xīng fèn！",
+          "english": "Summer vacation has finally started—I am extra excited today!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "你这学期这么努力，因此成绩提高得这么快，真为你开心。",
+          "pinyin": "nǐ zhè xué qī zhè me nǔ lì， yīn cǐ chéng jì tí gāo de zhè me kuài， zhēn wèi nǐ kāi xīn。",
+          "english": "You worked so hard this term, and therefore your grades improved so quickly—I am really happy for you.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "谢谢大家一直支持我！来，为了愉快的新开始，干杯！",
+          "pinyin": "xiè xie dà jiā yì zhí zhī chí wǒ！ lái， wèi le yú kuài de xīn kāi shǐ， gān bēi！",
+          "english": "Thank you all for always supporting me! Come on, to a pleasant new beginning—cheers!"
+        },
+        {
+          "speaker": "You",
+          "chinese": "干杯！祝你假期轻松又充实！",
+          "pinyin": "gān bēi！ zhù nǐ jià qī qīng sōng yòu chōng shí！",
+          "english": "Cheers! Wishing you a relaxed and fulfilling break!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "今天阳光这么好，公园里的景色十分美丽，真使人心情愉快！",
+      "pinyin": "jīn tiān yáng guāng zhè me hǎo， gōng yuán lǐ de jǐng sè shí fēn měi lì， zhēn shǐ rén xīn qíng yú kuài！",
+      "english": "The sunshine is so nice today and the park scenery is gorgeous—it really lifts your spirits!"
+    },
+    {
+      "speaker": "You",
+      "chinese": "可不是吗！平时大家太赶时间，往往忽略了身边的好风景。",
+      "pinyin": "kě bú shì ma！ píng shí dà jiā tài gǎn shí jiān， wǎng wǎng hū lüè le shēn biān de hǎo fēng jǐng。",
+      "english": "Isn’t that true! Usually everyone rushes so much that we tend to overlook the lovely views right beside us.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "我完全同意。其实放松的方式并不复杂，走一走、聊聊天就很好。",
+      "pinyin": "wǒ wán quán tóng yì。 qí shí fàng sōng de fāng shì bìng bù fù zá， zǒu yi zǒu、 liáo liao tiān jiù hěn hǎo。",
+      "english": "I completely agree. Actually, ways to relax are not complicated—taking a walk and chatting is already wonderful."
+    },
+    {
+      "speaker": "You",
+      "chinese": "对，只要学会管理时间，周末就能轻松很多。",
+      "pinyin": "duì， zhǐ yào xué huì guǎn lǐ shí jiān， zhōu mò jiù néng qīng sōng hěn duō。",
+      "english": "Right—as long as we learn to manage our time, weekends can feel much more relaxed.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk4-l8-b1",
+      "prompt": "Say: Morning sunlight makes everyone’s mood very pleasant.",
+      "english": "Morning sunlight makes everyone’s mood very pleasant.",
+      "tokens": [
+        { "zh": "早上的阳光", "pinyin": "zǎo shang de yáng guāng" },
+        { "zh": "使", "pinyin": "shǐ" },
+        { "zh": "大家的心情", "pinyin": "dà jiā de xīn qíng" },
+        { "zh": "十分愉快。", "pinyin": "shí fēn yú kuài。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "使 links the cause (早上的阳光) to the emotional effect (大家的心情十分愉快)."
+    },
+    {
+      "id": "hsk4-l8-b2",
+      "prompt": "Say: As long as the direction is right, going a bit slower is fine.",
+      "english": "As long as the direction is right, going a bit slower is fine.",
+      "tokens": [
+        { "zh": "只要", "pinyin": "zhǐ yào" },
+        { "zh": "方向对了，", "pinyin": "fāng xiàng duì le，" },
+        { "zh": "慢一点儿", "pinyin": "màn yì diǎn er" },
+        { "zh": "也没关系。", "pinyin": "yě méi guān xi。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "只要 introduces the sufficient condition."
+    },
+    {
+      "id": "hsk4-l8-b3",
+      "prompt": "Say: He manages his time well, therefore he rarely works overtime.",
+      "english": "He manages his time well, therefore he rarely works overtime.",
+      "tokens": [
+        { "zh": "他很会管理时间，", "pinyin": "tā hěn huì guǎn lǐ shí jiān，" },
+        { "zh": "因此", "pinyin": "yīn cǐ" },
+        { "zh": "很少", "pinyin": "hěn shǎo" },
+        { "zh": "加班。", "pinyin": "jiā bān。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "因此 smoothly introduces the logical result."
+    },
+    {
+      "id": "hsk4-l8-b4",
+      "prompt": "Say: Simple little things tend to touch people the most.",
+      "english": "Simple little things tend to touch people the most.",
+      "tokens": [
+        { "zh": "简单的小事", "pinyin": "jiǎn dān de xiǎo shì" },
+        { "zh": "往往", "pinyin": "wǎng wǎng" },
+        { "zh": "最", "pinyin": "zuì" },
+        { "zh": "让人感动。", "pinyin": "ràng rén gǎn dòng。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "往往 expresses a recurring tendency observed from life."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk4-l8-e1",
+      "kind": "fill-blank",
+      "badge": "Grammar gap",
+      "prompt": "Choose the word that introduces the logical result.",
+      "sentenceBefore": "这里景色美丽，",
+      "sentenceAfter": "周末来散步的人特别多。",
+      "englishHint": "The scenery here is lovely; therefore many people come for walks on weekends.",
+      "options": [
+        { "text": "因此", "explanation": "因此 means “therefore / consequently.”" },
+        { "text": "只要", "explanation": "只要 introduces a condition, not a result." },
+        { "text": "故意", "explanation": "故意 means on purpose." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l8-e2",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb meaning “conform to / meet.”",
+      "sentenceBefore": "这份计划完全",
+      "sentenceAfter": "公司的标准。",
+      "englishHint": "This plan completely meets the company’s standards.",
+      "options": [
+        { "text": "干杯", "explanation": "干杯 means cheers." },
+        { "text": "符合", "explanation": "符合标准 means “meets the standard.”" },
+        { "text": "挂", "explanation": "挂 means to hang." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l8-e3",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen to the clip. What is the key to keeping a good mood?",
+      "audioText": "保持好心情的关键是学会放松。",
+      "options": [
+        { "text": "Working overtime every night", "explanation": "Overtime is not mentioned." },
+        { "text": "Rushing to catch a bus", "explanation": "Rushing is not mentioned." },
+        { "text": "Learning how to relax", "explanation": "关键是学会放松 means the key is learning to relax." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l8-e4",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen carefully. Why did the speaker apologize?",
+      "audioText": "对不起，我不是故意打扰你的。",
+      "options": [
+        { "text": "They did not mean to disturb the listener.", "explanation": "不是故意打扰你 means it was unintentional." },
+        { "text": "They forgot to hang up a picture.", "explanation": "Pictures are not mentioned." },
+        { "text": "They missed summer vacation.", "explanation": "Vacation is not mentioned." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l8-e5",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "Your friend says the sunshine and park scenery today are gorgeous.",
+      "speakerLine": "今天阳光真好，公园里的景色太美了！",
+      "englishHint": "Agree warmly with 可不是吗 and say it makes you feel relaxed.",
+      "options": [
+        { "text": "我不是故意的。", "explanation": "Apologizing does not fit a compliment about the weather." },
+        { "text": "可不是吗，出来走走使人心情轻松多了！", "explanation": "Warm spoken agreement using 可不是吗 and 使." },
+        { "text": "请把电话挂了。", "explanation": "Hanging up the phone is unrelated." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l8-e6",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A friend is about to start summer vacation and asks for a wish.",
+      "speakerLine": "明天我们就要放暑假了！",
+      "englishHint": "Wish them a pleasant and relaxed vacation.",
+      "options": [
+        { "text": "事情太复杂了。", "explanation": "Calling it complicated does not fit a vacation wish." },
+        { "text": "我的胳膊很累。", "explanation": "Unrelated to wishing someone a good break." },
+        { "text": "太好了，希望你假期轻松又愉快！", "explanation": "Warm, natural wish using 轻松 and 愉快." }
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk4-l8-q1",
+      "prompt": "When is 可不是 (or 可不是吗) used in conversation?",
+      "options": [
+        { "text": "To agree warmly with someone’s remark", "explanation": "可不是吗 means “Isn’t that the truth! / Exactly!”" },
+        { "text": "To strongly disagree with someone", "explanation": "Despite the 不, 可不是 expresses strong agreement." },
+        { "text": "To ask for directions", "explanation": "It is an agreement expression, not a question for directions." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l8-q2",
+      "prompt": "Which sentence uses 往往 correctly?",
+      "options": [
+        { "text": "明年我往往去北京旅游。", "explanation": "往往 describes observed patterns, not future personal plans." },
+        { "text": "放暑假的时候，公园里往往有很多人。", "explanation": "往往 cleanly expresses a recurring pattern." },
+        { "text": "昨天我往往喝了一杯茶。", "explanation": "Do not use 往往 for a single completed event." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l8-q3",
+      "prompt": "What is the correct pronunciation of 兴奋 (excited)?",
+      "options": [
+        { "text": "xìng fèn", "explanation": "In 兴奋, 兴 is first tone (xīng)." },
+        { "text": "xīng fēn", "explanation": "奋 is fourth tone (fèn)." },
+        { "text": "xīng fèn", "explanation": "First tone xīng + fourth tone fèn." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l8-q4",
+      "prompt": "What does 使 mean in 这次经历使我学会了冷静？",
+      "options": [
+        { "text": "Made / enabled", "explanation": "使 links the experience to the result (“made me learn to stay calm”)." },
+        { "text": "Used to", "explanation": "使 here is a causative verb, not “used to.”" },
+        { "text": "Opposed", "explanation": "Opposed is 反对." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l8-q5",
+      "prompt": "Which measure word fits 一___礼物 and 一___工作?",
+      "options": [
+        { "text": "场", "explanation": "场 is for performances, games, or rainstorms." },
+        { "text": "份", "explanation": "份 is the standard measure word for jobs, gifts, and documents." },
+        { "text": "遍", "explanation": "遍 counts complete times through an action." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l8-q6",
+      "prompt": "What does 不是故意的 mean?",
+      "options": [
+        { "text": "Very complicated", "explanation": "Complicated is 复杂." },
+        { "text": "Completely satisfied", "explanation": "Satisfied is 满意." },
+        { "text": "Did not do it on purpose", "explanation": "故意 means intentionally; 不是故意的 means unintentional." }
+      ],
+      "answer": 2
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "使",
+      "pinyin": "shǐ",
+      "meaning": "make; cause; use",
+      "focus": "Standing person 亻 on left, 吏 on right.",
+      "strokeNote": "Keep 亻 narrow on the left; write top bar, 口, curving left sweep, and sweeping right leg for 吏.",
+      "paths": [
+        "M64 30 L28 96",
+        "M52 72 L52 174",
+        "M82 54 L164 54",
+        "M86 80 L86 116",
+        "M86 82 L160 82 L154 114",
+        "M88 114 L156 114",
+        "M122 28 L122 114 L76 172",
+        "M94 126 L170 172"
+      ]
+    },
+    {
+      "hanzi": "阳",
+      "pinyin": "yáng",
+      "meaning": "sun; positive",
+      "focus": "Left ear radical 阝 paired with bright 日 on the right.",
+      "strokeNote": "Keep 阝 slim on the left; write 日 cleanly with evenly spaced horizontal bars on the right.",
+      "paths": [
+        "M36 42 L74 42 L58 84 L74 118 L52 128",
+        "M38 44 L38 174",
+        "M98 44 L98 164",
+        "M98 46 L160 46 L160 164",
+        "M100 102 L158 102",
+        "M100 160 L158 160"
+      ]
+    },
+    {
+      "hanzi": "各",
+      "pinyin": "gè",
+      "meaning": "each; various",
+      "focus": "Crossed 夂 above a compact 口.",
+      "strokeNote": "Sweep the diagonal legs of 夂 wide enough to shelter 口 neatly underneath.",
+      "paths": [
+        "M86 28 L46 86",
+        "M82 48 L138 48 L42 122",
+        "M66 64 L168 122",
+        "M60 128 L60 172",
+        "M60 130 L140 130 L136 170",
+        "M62 170 L138 170"
+      ]
+    },
+    {
+      "hanzi": "挂",
+      "pinyin": "guà",
+      "meaning": "hang",
+      "focus": "Hand radical 扌 on the left, stacked 土+土 (圭) on the right.",
+      "strokeNote": "Keep 扌 slim on the left; align the two 土 components cleanly along a single right vertical.",
+      "paths": [
+        "M26 68 L74 68",
+        "M54 28 L54 172 L36 156",
+        "M24 124 L76 100",
+        "M92 60 L156 60",
+        "M124 28 L124 94",
+        "M82 94 L166 94",
+        "M92 132 L156 132",
+        "M124 102 L124 166",
+        "M78 166 L170 166"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "可不是吗，今天阳光真使人心情愉快！",
+      "pinyin": "kě bú shì ma， jīn tiān yáng guāng zhēn shǐ rén xīn qíng yú kuài！",
+      "english": "Isn’t that true—today’s sunshine really lifts your spirits!",
+      "context": "Agree warmly with a friend’s observation."
+    },
+    {
+      "chinese": "只要学会管理时间，生活就会轻松很多。",
+      "pinyin": "zhǐ yào xué huì guǎn lǐ shí jiān， shēng huó jiù huì qīng sōng hěn duō。",
+      "english": "As long as you learn to manage your time, life feels much lighter.",
+      "context": "Share a calm, practical perspective."
+    }
+  ],
+  "steps": [
+    { "id": "hsk4-l8-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 兴奋 (xīng) and 高兴 (xìng) and practise 干杯." },
+    { "id": "hsk4-l8-words", "kind": "words", "title": "Words for perspective", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l8-grammar", "kind": "grammar", "title": "Cause, patterns & agreement", "eyebrow": "3 · Guided practice", "intro": "Master 使, 只要, 可不是, 因此, and 往往." },
+    { "id": "hsk4-l8-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Express simple positive shifts with 只要…就…." },
+    { "id": "hsk4-l8-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l8-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l8-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l8-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l8-challenge", "kind": "challenge", "title": "Lesson 8 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

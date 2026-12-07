@@ -146,7 +146,7 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
       : audioUrl;
 
   return (
-    <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-vermilion-200 bg-vermilion-50/70 px-4 py-3">
+    <div className="audio-prompt-controls mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-vermilion-200 bg-vermilion-50/70 px-4 py-3">
       {resolvedSrc ? (
         <audio
           onEnded={() => setIsPlaying(false)}
@@ -157,9 +157,9 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
         />
       ) : null}
 
-      <div className="flex items-center gap-3">
+      <div className="audio-prompt-main flex items-center gap-3">
         <button
-          className="inline-flex items-center gap-2 rounded-full bg-vermilion-500 px-4 py-2 text-xs font-bold text-white transition hover:bg-vermilion-600 disabled:opacity-50"
+          className="audio-prompt-play inline-flex items-center gap-2 rounded-full bg-vermilion-500 px-4 py-2 text-xs font-bold text-white transition hover:bg-vermilion-600 disabled:opacity-50"
           disabled={!audioUrl && !speechSupported}
           onClick={handleTogglePlay}
           type="button"
@@ -167,13 +167,13 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
           {isPlaying ? <Pause size={14} /> : <Play size={14} />}
           {isPlaying ? "Pause Audio" : label}
         </button>
-        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-600">
+        <span className="audio-prompt-count inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-600">
           <Volume2 size={14} />
           Played {playCount} {playCount === 1 ? "time" : "times"}
         </span>
       </div>
 
-      <div className="flex items-center gap-1.5">
+      <div className="audio-prompt-speed flex items-center gap-1.5">
         <span className="text-xs font-semibold text-zinc-500">Speed:</span>
         {([0.8, 1] as const).map((rate) => (
           <button

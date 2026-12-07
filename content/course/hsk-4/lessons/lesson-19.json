@@ -1,0 +1,199 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-flavors-of-home",
+  "number": 19,
+  "unitNumber": 5,
+  "title": "The taste of ordinary life",
+  "chinese": "生活的味道",
+  "pinyin": "shēng huó de wèi dào",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Celebrate food, flavors, and everyday routines: describe tastes, summarize overall impressions, and express where real meaning lies.",
+  "goals": [
+    "Use question words flexibly to mean “any / whoever / whatever” (疑问代词活用).",
+    "Use result complements 上 and 出来 for achieving and discovering.",
+    "Sum up with 总的来说 and pinpoint core value with 在于."
+  ],
+  "words": [
+    { "hanzi": "味道", "pinyin": "wèi dào", "meaning": "taste; flavor; smell", "hint": "Keep 道 light and neutral.", "pos": "n.", "example": { "zh": "这家店的饺子味道特别香。", "pinyin": "zhè jiā diàn de jiǎo zi wèi dào tè bié xiāng。", "en": "The dumplings at this shop taste especially delicious." } },
+    { "hanzi": "烤鸭", "pinyin": "kǎo yā", "meaning": "roast duck", "hint": "Famous Beijing specialty: 北京烤鸭.", "pos": "n.", "example": { "zh": "来北京一定要尝一次正宗的烤鸭。", "pinyin": "lái běi jīng yí dìng yào cháng yí cì zhèng zōng de kǎo yā。", "en": "When visiting Beijing, be sure to try authentic roast duck once." } },
+    { "hanzi": "包子", "pinyin": "bāo zi", "meaning": "steamed stuffed bun", "hint": "Classic breakfast food with savory or sweet fillings.", "pos": "n.", "example": { "zh": "早饭我买了两个热包子。", "pinyin": "zǎo fàn wǒ mǎi le liǎng gè rè bāo zi。", "en": "For breakfast I bought two warm steamed buns." } },
+    { "hanzi": "饺子", "pinyin": "jiǎo zi", "meaning": "dumplings", "hint": "Traditional food shared at holidays and family gatherings.", "pos": "n.", "example": { "zh": "过节的时候，一家人围在一起包饺子。", "pinyin": "guò jié de shí hou， yì jiā rén wéi zài yì qǐ bāo jiǎo zi。", "en": "During holidays, the whole family gathers around to make dumplings." } },
+    { "hanzi": "饼干", "pinyin": "bǐng gān", "meaning": "biscuit; cookie; cracker", "hint": "Measured with 块 or 包.", "pos": "n.", "example": { "zh": "我包里放了一小包饼干，饿了可以吃。", "pinyin": "wǒ bāo lǐ fàng le yì xiǎo bāo bǐng gān， è le kě yǐ chī。", "en": "I put a small pack of biscuits in my bag in case I get hungry." } },
+    { "hanzi": "巧克力", "pinyin": "qiǎo kè lì", "meaning": "chocolate", "hint": "Loanword; measured with 块 or 盒.", "pos": "n.", "example": { "zh": "她买了一盒黑巧克力送给朋友。", "pinyin": "tā mǎi le yì hé hēi qiǎo kè lì sòng gěi péng you。", "en": "She bought a box of dark chocolate to give to a friend." } },
+    { "hanzi": "葡萄", "pinyin": "pú tao", "meaning": "grape", "hint": "Keep 萄 light and neutral.", "pos": "n.", "example": { "zh": "夏天的葡萄又甜又新鲜。", "pinyin": "xià tiān de pú tao yòu tián yòu xīn xiān。", "en": "Summer grapes are both sweet and fresh." } },
+    { "hanzi": "西红柿", "pinyin": "xī hóng shì", "meaning": "tomato", "hint": "Common in 西红柿鸡蛋汤.", "pos": "n.", "example": { "zh": "妈妈做的西红柿鸡蛋汤特别好喝。", "pinyin": "mā ma zuò de xī hóng shì jī dàn tāng tè bié hǎo hē。", "en": "The tomato egg soup Mom makes is especially tasty." } },
+    { "hanzi": "汤", "pinyin": "tāng", "meaning": "soup; broth", "hint": "Measured with 碗: 一碗汤.", "pos": "n.", "example": { "zh": "晚饭前喝一碗热汤很舒服。", "pinyin": "wǎn fàn qián hē yì wǎn rè tāng hěn shū fu。", "en": "Drinking a bowl of hot soup before dinner feels very comforting." } },
+    { "hanzi": "糖", "pinyin": "táng", "meaning": "sugar; candy", "hint": "Refers to both sugar and sweets.", "pos": "n.", "example": { "zh": "这杯果汁不用再加糖了，已经够甜了。", "pinyin": "zhè bēi guǒ zhī bú yòng zài jiā táng le， yǐ jīng gòu tián le。", "en": "This glass of juice does not need extra sugar—it is sweet enough." } },
+    { "hanzi": "盐", "pinyin": "yán", "meaning": "salt", "hint": "Common in 放一点儿盐 (add a little salt).", "pos": "n.", "example": { "zh": "做汤的时候少放一点儿盐更健康。", "pinyin": "zuò tāng de shí hou shǎo fàng yì diǎn er yán gèng jiàn kāng。", "en": "Using a bit less salt when making soup is healthier." } },
+    { "hanzi": "果汁", "pinyin": "guǒ zhī", "meaning": "fruit juice", "hint": "Measured with 杯 or 瓶.", "pos": "n.", "example": { "zh": "他点了一杯新鲜的葡萄果汁。", "pinyin": "tā diǎn le yì bēi xīn xiān de pú tao guǒ zhī。", "en": "He ordered a glass of fresh grape juice." } },
+    { "hanzi": "矿泉水", "pinyin": "kuàng quán shuǐ", "meaning": "mineral water", "hint": "Measured with 瓶: 一瓶矿泉水.", "pos": "n.", "example": { "zh": "爬山前，每人带了两瓶矿泉水。", "pinyin": "pá shān qián， měi rén dài le liǎng píng kuàng quán shuǐ。", "en": "Before hiking, everyone brought two bottles of mineral water." } },
+    { "hanzi": "咸", "pinyin": "xián", "meaning": "salty", "hint": "Flavor word alongside 甜, 酸, 辣, 苦.", "pos": "adj.", "example": { "zh": "这道菜稍微有点儿咸，配米饭正好。", "pinyin": "zhè dào cài shāo wēi yǒu diǎn er xián， pèi mǐ fàn zhèng hǎo。", "en": "This dish is slightly salty, which goes just right with rice." } },
+    { "hanzi": "酸", "pinyin": "suān", "meaning": "sour; sore (muscles)", "hint": "Means sour in food (酸甜) or sore in muscles (胳膊酸).", "pos": "adj.", "example": { "zh": "西红柿汤酸酸甜甜的，很开胃。", "pinyin": "xī hóng shì tāng suān suān tián tián de， hěn kāi wèi。", "en": "Tomato soup is pleasantly sweet and sour and whets the appetite." } },
+    { "hanzi": "辣", "pinyin": "là", "meaning": "spicy; hot", "hint": "Common in 不太辣 (not too spicy).", "pos": "adj.", "example": { "zh": "我不太能吃辣，请不要放太多辣椒。", "pinyin": "wǒ bú tài néng chī là， qǐng bú yào fàng tài duō là jiāo。", "en": "I cannot handle spicy food very well, so please do not add too much chili." } },
+    { "hanzi": "香", "pinyin": "xiāng", "meaning": "fragrant; delicious; sound (sleep)", "hint": "Describes tempting food aromas or sleeping soundly (睡得香).", "pos": "adj.", "example": { "zh": "刚出锅的包子闻起来真香！", "pinyin": "gāng chū guō de bāo zi wén qǐ lái zhēn xiāng！", "en": "Steamed buns fresh from the pot smell so fragrant!" } },
+    { "hanzi": "苦", "pinyin": "kǔ", "meaning": "bitter; hard", "hint": "Means bitter in taste (苦咖啡) or hardship (辛苦).", "pos": "adj.", "example": { "zh": "黑巧克力虽然有点儿苦，但香味很浓。", "pinyin": "hēi qiǎo kè lì suī rán yǒu diǎn er kǔ， dàn xiāng wèi hěn nóng。", "en": "Although dark chocolate is a little bitter, its aroma is rich." } },
+    { "hanzi": "与", "pinyin": "yǔ", "meaning": "and; with (formal)", "hint": "Polished written/spoken synonym of 和: 人与自然.", "pos": "conj./prep.", "example": { "zh": "这本书讲的是人与自然和谐相处。", "pinyin": "zhè běn shū jiǎng de shì rén yǔ zì rán hé xié xiāng chǔ。", "en": "This book is about humans and nature living in harmony." } },
+    { "hanzi": "羽毛球", "pinyin": "yǔ máo qiú", "meaning": "badminton", "hint": "Use 打羽毛球 (play badminton).", "pos": "n.", "example": { "zh": "周末我们经常去体育馆打羽毛球。", "pinyin": "zhōu mò wǒ men jīng cháng qù tǐ yù guǎn dǎ yǔ máo qiú。", "en": "On weekends we often go to the gym to play badminton." } },
+    { "hanzi": "允许", "pinyin": "yǔn xǔ", "meaning": "allow; permit", "hint": "Opposite of 禁止 (prohibit).", "pos": "v.", "example": { "zh": "这里不允许抽烟，请到外面去。", "pinyin": "zhè lǐ bù yǔn xǔ chōu yān， qǐng dào wài miàn qù。", "en": "Smoking is not allowed here—please go outside." } },
+    { "hanzi": "暂时", "pinyin": "zàn shí", "meaning": "temporarily; for the moment", "hint": "Contrasts with 永远 or 长期.", "pos": "adv.", "example": { "zh": "这个问题暂时先放一放，明天再讨论。", "pinyin": "zhè gè wèn tí zàn shí xiān fàng yi fàng， míng tiān zài tǎo lùn。", "en": "Let us set this question aside for the moment and discuss it tomorrow." } },
+    { "hanzi": "脏", "pinyin": "zāng", "meaning": "dirty", "hint": "Opposite of 干净 (clean).", "pos": "adj.", "example": { "zh": "衣服脏了，洗干净再穿吧。", "pinyin": "yī fu zāng le， xǐ gān jìng zài chuān ba。", "en": "The clothes are dirty—wash them clean before wearing them again." } },
+    { "hanzi": "责任", "pinyin": "zé rèn", "meaning": "responsibility; duty", "hint": "Common in 有责任感 (responsible).", "pos": "n.", "example": { "zh": "每个人都有保护环境的责任。", "pinyin": "měi gè rén dōu yǒu bǎo hù huán jìng de zé rèn。", "en": "Everyone has a responsibility to protect the environment." } },
+    { "hanzi": "增加", "pinyin": "zēng jiā", "meaning": "increase; add", "hint": "Opposite of 减少 (reduce).", "pos": "v.", "example": { "zh": "多阅读能增加我们的知识。", "pinyin": "duō yuè dú néng zēng jiā wǒ men de zhī shi。", "en": "Reading widely can increase our knowledge." } },
+    { "hanzi": "占线", "pinyin": "zhàn xiàn", "meaning": "the line is busy (phone)", "hint": "Used when calling someone on the phone.", "pos": "v.", "example": { "zh": "我刚才打过去的时候，电话一直占线。", "pinyin": "wǒ gāng cái dǎ guò qù de shí hou， diàn huà yì zhí zhàn xiàn。", "en": "When I called just now, the line was busy the whole time." } },
+    { "hanzi": "照", "pinyin": "zhào", "meaning": "shine; take (a photo); follow", "hint": "Common in 照相 (take a photo) and 照着做 (follow a model).", "pos": "v.", "example": { "zh": "这儿景色真美，咱们照张照片吧。", "pinyin": "zhèr jǐng sè zhēn měi， zán men zhào zhāng zhào piàn ba。", "en": "The scenery here is so pretty—let us take a photo." } },
+    { "hanzi": "整理", "pinyin": "zhěng lǐ", "meaning": "organize; tidy up; sort out", "hint": "Used for desks, rooms, notes, or materials.", "pos": "v.", "example": { "zh": "睡前我把明天的材料整理好了。", "pinyin": "shuì qián wǒ bǎ míng tiān de cái liào zhěng lǐ hǎo le。", "en": "Before bed I sorted out tomorrow’s materials." } },
+    { "hanzi": "正常", "pinyin": "zhèng cháng", "meaning": "normal; regular", "hint": "Common in 一切正常 (everything is normal).", "pos": "adj.", "example": { "zh": "刚开始有点儿紧张，这是很正常的。", "pinyin": "gāng kāi shǐ yǒu diǎn er jǐn zhāng， zhè shì hěn zhèng cháng de。", "en": "Feeling a bit nervous at first is completely normal." } },
+    { "hanzi": "正确", "pinyin": "zhèng què", "meaning": "correct; right", "hint": "Common in 正确答案 (correct answer).", "pos": "adj.", "example": { "zh": "你的判断非常正确。", "pinyin": "nǐ de pàn duàn fēi cháng zhèng què。", "en": "Your judgment is completely right." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l19-g1",
+      "title": "Any / whoever: 疑问代词活用表示任指",
+      "formula": "Question Word (谁 / 什么 / 哪儿 / 怎么) + 都 / 也",
+      "summary": "Question words paired with 都 or 也 mean “anyone / anything / anywhere / no matter how” rather than asking a question.",
+      "examples": [
+        { "zh": "这家店的包子谁吃都说香。", "pinyin": "zhè jiā diàn de bāo zi shéi chī dōu shuō xiāng。", "en": "Whoever eats the steamed buns at this shop says they are delicious." },
+        { "zh": "只要心情好，去哪儿玩都开心。", "pinyin": "zhǐ yào xīn qíng hǎo， qù nǎr wán dōu kāi xīn。", "en": "As long as you are in a good mood, going anywhere for fun is enjoyable." }
+      ]
+    },
+    {
+      "id": "hsk4-l19-g2",
+      "title": "Attaching or achieving: 上",
+      "formula": "Verb + 上 (+ Object)",
+      "summary": "As a result complement, 上 shows achieving a connection or goal (考上大学, 吃上热饺子, 爱上喝茶).",
+      "examples": [
+        { "zh": "下了班能吃上一碗热汤面，真幸福。", "pinyin": "xià le bān néng chī shang yì wǎn rè tāng miàn， zhēn xìng fú。", "en": "Being able to eat a bowl of hot noodle soup after work is true happiness." },
+        { "zh": "他来北京以后很快就爱上了烤鸭。", "pinyin": "tā lái běi jīng yǐ hòu hěn kuài jiù ài shang le kǎo yā。", "en": "After coming to Beijing, he quickly fell in love with roast duck." }
+      ]
+    },
+    {
+      "id": "hsk4-l19-g3",
+      "title": "Emerging / figuring out: 出来",
+      "formula": "Verb + 出来 (做出来, 尝出来, 看出来)",
+      "summary": "Placed after a verb, 出来 shows something emerging into view or being figured out through effort or perception (尝出来, 认出来, 做出来).",
+      "examples": [
+        { "zh": "你一尝就能尝出来，这汤里没放多少盐。", "pinyin": "nǐ yì cháng jiù néng cháng chū lái， zhè tāng lǐ méi fàng duō shao yán。", "en": "With one taste you can tell that not much salt was put in this soup." },
+        { "zh": "这道菜他自己在家做出来了！", "pinyin": "zhè dào cài tā zì jǐ zài jiā zuò chū lái le！", "en": "He managed to make this dish himself at home!" }
+      ]
+    },
+    {
+      "id": "hsk4-l19-g4",
+      "title": "Overall / in general: 总的来说",
+      "formula": "总的来说，+ overall summary",
+      "summary": "总的来说 introduces a balanced, big-picture summary (“overall / on the whole / in general”).",
+      "examples": [
+        { "zh": "有的菜有点儿辣，不过总的来说味道都很棒。", "pinyin": "yǒu de cài yǒu diǎn er là， bú guò zǒng de lái shuō wèi dào dōu hěn bàng。", "en": "Some dishes are a bit spicy, though overall the flavors are all great." },
+        { "zh": "总的来说，这学期的收获特别大。", "pinyin": "zǒng de lái shuō， zhè xué qī de shōu huò tè bié dà。", "en": "Overall, what we gained this semester is huge." }
+      ]
+    },
+    {
+      "id": "hsk4-l19-g5",
+      "title": "Lie in / depend on: 在于",
+      "formula": "Key / Value + 在于 + core reason",
+      "summary": "在于 pinpoints where the essence, key, or cause of something lies (“lies in / consists in / depends on”).",
+      "examples": [
+        { "zh": "做菜好不好吃，关键在于材料新鲜。", "pinyin": "zuò cài hǎo bu hǎo chī， guān jiàn zài yú cái liào xīn xiān。", "en": "Whether cooking tastes good lies in having fresh ingredients." },
+        { "zh": "生活的快乐往往在于身边的小温暖。", "pinyin": "shēng huó de kuài lè wǎng wǎng zài yú shēn biān de xiǎo wēn nuǎn。", "en": "Joy in life often lies in small moments of warmth around us." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "西红柿 (xī hóng shì) and 矿泉水 (kuàng quán shuǐ)",
+    "tipBody": "西红柿。矿泉水。",
+    "tipAudioText": "西红柿。矿泉水。",
+    "tipAudioPinyin": "Xīhóngshì. Kuàngquánshuǐ.",
+    "tipAudioEnglish": "Tomato. Mineral water.",
+    "items": [
+      { "id": "hsk4-l19-sound1", "label": "tomato", "badge": "1", "chinese": "西红柿", "pinyin": "xī hóng shì", "meaning": "tomato", "hint": "Level xī (1st), rising hóng (2nd), falling shì (4th)." },
+      { "id": "hsk4-l19-sound2", "label": "mineral water", "badge": "2", "chinese": "矿泉水", "pinyin": "kuàng quán shuǐ", "meaning": "mineral water", "hint": "Drop on 矿 (4th), rise on 泉 (2nd), dip on 水 (3rd)." },
+      { "id": "hsk4-l19-sound3", "label": "taste", "badge": "3", "chinese": "味道", "pinyin": "wèi dao", "meaning": "taste; flavor", "hint": "Drop cleanly on 味 (4th) and keep 道 light." }
+    ]
+  },
+  "pattern": {
+    "formula": "Question Word + 都 + positive result，关键在于 + core reason",
+    "slots": [
+      { "id": "item", "label": "What food?", "options": [{ "zh": "这碗西红柿汤", "pinyin": "zhè wǎn xī hóng shì tāng", "en": "this bowl of tomato soup" }, { "zh": "这家店的饺子", "pinyin": "zhè jiā diàn de jiǎo zi", "en": "this shop’s dumplings" }] },
+      { "id": "reason", "label": "What is the key?", "options": [{ "zh": "材料特别新鲜", "pinyin": "cái liào tè bié xīn xiān", "en": "the ingredients are extra fresh" }, { "zh": "盐放得正好", "pinyin": "yán fàng de zhèng hǎo", "en": "just the right amount of salt" }] }
+    ],
+    "zhTemplate": "{item}谁尝了都说香，关键在于{reason}。",
+    "pinyinTemplate": "{item} shéi cháng le dōu shuō xiāng， guān jiàn zài yú {reason}。",
+    "enTemplate": "Whoever tries {item} says it is delicious; the key lies in {reason}.",
+    "noteTitle": "Combine 谁…都… with 在于",
+    "noteBody": "Use 谁…都… for universal praise, then pinpoint why with 关键在于."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Sharing a home-cooked meal",
+      "setting": "Lin An and you taste soup and dumplings at home.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "快尝尝这碗西红柿汤和热饺子，味道怎么样？", "pinyin": "kuài cháng chang zhè wǎn xī hóng shì tāng hé rè jiǎo zi， wèi dào zěn me yàng？", "english": "Hurry and try this bowl of tomato soup and hot dumplings—how do they taste?" },
+        { "speaker": "You", "chinese": "真香！汤酸酸甜甜的，也不咸，谁喝了都喜欢。", "pinyin": "zhēn xiāng！ tāng suān suān tián tián de， yě bù xián， shéi hē le dōu xǐ huan。", "english": "So fragrant! The soup is pleasantly sweet and sour and not salty—whoever drinks it loves it.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "你尝出来了吗？这次我少放了点儿盐，还加了一点儿新鲜葡萄汁。", "pinyin": "nǐ cháng chū lái le ma？ zhè cì wǒ shǎo fàng le diǎn er yán， hái jiā le yì diǎn er xīn xiān pú tao zhī。", "english": "Could you taste it? This time I used less salt and added a touch of fresh grape juice." },
+        { "speaker": "You", "chinese": "难怪这么特别！总的来说，家里做的饭就是最让人开心。", "pinyin": "nán guài zhè me tè bié！ zǒng de lái shuō， jiā lǐ zuò de fàn jiù shì zuì ràng rén kāi xīn。", "english": "No wonder it is so special! Overall, home-cooked meals are what make people happiest.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · After a badminton session",
+      "setting": "Gao Ming and you take a break after playing badminton.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "打完羽毛球好渴啊，我买了两瓶矿泉水和一点儿饼干。", "pinyin": "dǎ wán yǔ máo qiú hǎo kě a， wǒ mǎi le liǎng píng kuàng quán shuǐ hé yì diǎn er bǐng gān。", "english": "I am so thirsty after playing badminton—I bought two bottles of mineral water and some biscuits." },
+        { "speaker": "You", "chinese": "太好了！对了，我刚才给你打电话一直占线。", "pinyin": "tài hǎo le！ duì le， wǒ gāng cái gěi nǐ dǎ diàn huà yì zhí zhàn xiàn。", "english": "Awesome! By the way, when I called you just now the line was busy.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "抱歉，我刚才正跟房东联系整理阳台的事呢。今晚去吃烤鸭怎么样？", "pinyin": "bào qiàn， wǒ gāng cái zhèng gēn fáng dōng lián xì zhěng lǐ yáng tái de shì ne。 jīn wǎn qù chī kǎo yā zěn me yàng？", "english": "Sorry, I was on the phone with the landlord about tidying the balcony. How about having roast duck tonight?" },
+        { "speaker": "You", "chinese": "行啊！其实吃什么都行，快乐在于和好朋友一起。", "pinyin": "xíng a！ qí shí chī shén me dōu xíng， kuài lè zài yú hé hǎo péng you yì qǐ。", "english": "Sure! Actually anything to eat is fine—the joy lies in being with good friends.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "快尝尝这碗西红柿汤和热饺子，味道怎么样？", "pinyin": "kuài cháng chang zhè wǎn xī hóng shì tāng hé rè jiǎo zi， wèi dào zěn me yàng？", "english": "Hurry and try this bowl of tomato soup and hot dumplings—how do they taste?" },
+    { "speaker": "You", "chinese": "真香！汤酸酸甜甜的，也不咸，谁喝了都喜欢。", "pinyin": "zhēn xiāng！ tāng suān suān tián tián de， yě bù xián， shéi hē le dōu xǐ huan。", "english": "So fragrant! The soup is pleasantly sweet and sour and not salty—whoever drinks it loves it.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "你尝出来了吗？这次我少放了点儿盐，还加了一点儿新鲜葡萄汁。", "pinyin": "nǐ cháng chū lái le ma？ zhè cì wǒ shǎo fàng le diǎn er yán， hái jiā le yì diǎn er xīn xiān pú tao zhī。", "english": "Could you taste it? This time I used less salt and added a touch of fresh grape juice." },
+    { "speaker": "You", "chinese": "难怪这么特别！总的来说，家里做的饭就是最让人开心。", "pinyin": "nán guài zhè me tè bié！ zǒng de lái shuō， jiā lǐ zuò de fàn jiù shì zuì ràng rén kāi xīn。", "english": "No wonder it is so special! Overall, home-cooked meals are what make people happiest.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l19-b1", "prompt": "Say: Overall, the flavor of this dish is really great.", "english": "Overall, the flavor of this dish is really great.", "tokens": [{ "zh": "总的来说，", "pinyin": "zǒng de lái shuō，" }, { "zh": "这道菜的", "pinyin": "zhè dào cài de" }, { "zh": "味道", "pinyin": "wèi dào" }, { "zh": "真棒。", "pinyin": "zhēn bàng。" }], "answerOrder": [0, 1, 2, 3], "explanation": "总的来说 introduces a big-picture summary." },
+    { "id": "hsk4-l19-b2", "prompt": "Say: Whoever eats these dumplings says they are delicious.", "english": "Whoever eats these dumplings says they are delicious.", "tokens": [{ "zh": "这家店的饺子", "pinyin": "zhè jiā diàn de jiǎo zi" }, { "zh": "谁吃", "pinyin": "shéi chī" }, { "zh": "都", "pinyin": "dōu" }, { "zh": "说香。", "pinyin": "shuō xiāng。" }], "answerOrder": [0, 1, 2, 3], "explanation": "谁…都… means “whoever / everyone without exception.”" },
+    { "id": "hsk4-l19-b3", "prompt": "Say: The key to good cooking lies in fresh ingredients.", "english": "The key to good cooking lies in fresh ingredients.", "tokens": [{ "zh": "做菜好吃的关键", "pinyin": "zuò cài hǎo chī de guān jiàn" }, { "zh": "在于", "pinyin": "zài yú" }, { "zh": "材料", "pinyin": "cái liào" }, { "zh": "新鲜。", "pinyin": "xīn xiān。" }], "answerOrder": [0, 1, 2, 3], "explanation": "在于 pinpoints where the key or essence lies." },
+    { "id": "hsk4-l19-b4", "prompt": "Say: He managed to make this dish himself!", "english": "He managed to make this dish himself!", "tokens": [{ "zh": "他", "pinyin": "tā" }, { "zh": "自己", "pinyin": "zì jǐ" }, { "zh": "把这道菜", "pinyin": "bǎ zhè dào cài" }, { "zh": "做出来了！", "pinyin": "zuò chū lái le！" }], "answerOrder": [0, 1, 2, 3], "explanation": "出来 shows succeeding in bringing something into existence." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l19-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the phrase meaning “overall / on the whole.”", "sentenceBefore": "", "sentenceAfter": "，这次活动非常成功。", "englishHint": "Overall, this event was very successful.", "options": [{ "text": "总的来说", "explanation": "总的来说 introduces an overall summary." }, { "text": "在于", "explanation": "在于 means lies in / depends on." }, { "text": "暂时", "explanation": "暂时 means temporarily." }], "answer": 0 },
+    { "id": "hsk4-l19-e2", "kind": "fill-blank", "badge": "Opposite", "prompt": "Choose the opposite of 干净 (clean).", "sentenceBefore": "这件衬衫有点儿", "sentenceAfter": "，洗一洗再穿吧。", "englishHint": "This shirt is a little dirty; wash it before wearing it again.", "options": [{ "text": "香", "explanation": "香 means fragrant." }, { "text": "脏", "explanation": "脏 means dirty." }, { "text": "咸", "explanation": "咸 means salty." }], "answer": 1 },
+    { "id": "hsk4-l19-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. What happened when the speaker called?", "audioText": "我刚才打过去的时候，电话一直占线。", "options": [{ "text": "They took a photo", "explanation": "Photos are not mentioned." }, { "text": "They bought chocolate", "explanation": "Chocolate is not mentioned." }, { "text": "The phone line was busy", "explanation": "一直占线 means the phone line was busy." }], "answer": 2 },
+    { "id": "hsk4-l19-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. What is not allowed here?", "audioText": "这里不允许抽烟，请到外面去。", "options": [{ "text": "Smoking", "explanation": "不允许抽烟 means smoking is not allowed." }, { "text": "Drinking juice", "explanation": "Juice is not mentioned." }, { "text": "Playing badminton", "explanation": "Badminton is not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l19-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks what kind of food you want for dinner.",
+    "speakerLine": "晚上你想去吃什么菜？", "englishHint": "Say anything is fine and use 什么都行.", "options": [{ "text": "电话占线了。", "explanation": "Does not answer what to eat." }, { "text": "我吃什么都行，只要和大家一起就开心！", "explanation": "Natural use of 什么都行." }, { "text": "果汁很咸。", "explanation": "Unnatural flavor pairing." }], "answer": 1 },
+    { "id": "hsk4-l19-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "Someone asks how the tomato soup tastes.", "speakerLine": "这碗西红柿汤味道怎么样？", "englishHint": "Say it is sweet and sour and not too salty.", "options": [{ "text": "我的责任很大。", "explanation": "Unrelated to soup taste." }, { "text": "请照张照片。", "explanation": "Unrelated to soup taste." }, { "text": "酸酸甜甜的，也不咸，真香！", "explanation": "Vivid flavor description using 酸, 咸, and 香." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l19-q1", "prompt": "What does 谁吃都说好 mean?", "options": [{ "text": "Whoever eats it says it is good.", "explanation": "谁…都… expresses “anyone / whoever.”" }, { "text": "Who ate it?", "explanation": "With 都, 谁 means everyone/anyone rather than asking “who?”." }, { "text": "Nobody likes it.", "explanation": "It is positive, not negative." }], "answer": 0 },
+    { "id": "hsk4-l19-q2", "prompt": "What does 在于 mean in 快乐在于朋友的关心？", "options": [{ "text": "Temporarily", "explanation": "Temporarily is 暂时." }, { "text": "Lies in / consists in", "explanation": "在于 pinpoints where the core value lies." }, { "text": "Increases", "explanation": "Increases is 增加." }], "answer": 1 },
+    { "id": "hsk4-l19-q3", "prompt": "What is the opposite of 增加 (increase)?", "options": [{ "text": "允许", "explanation": "允许 means allow." }, { "text": "整理", "explanation": "整理 means organize." }, { "text": "减少", "explanation": "减少 means reduce / decrease." }], "answer": 2 },
+    { "id": "hsk4-l19-q4", "prompt": "What does 占线 mean?", "options": [{ "text": "The phone line is busy", "explanation": "占线 means the phone line is currently occupied." }, { "text": "Line up in order", "explanation": "Line up is 排队." }, { "text": "Take a photo", "explanation": "Take a photo is 照相." }], "answer": 0 },
+    { "id": "hsk4-l19-q5", "prompt": "Which word means “bitter”?", "options": [{ "text": "咸", "explanation": "咸 means salty." }, { "text": "苦", "explanation": "苦 means bitter." }, { "text": "酸", "explanation": "酸 means sour." }], "answer": 1 },
+    { "id": "hsk4-l19-q6", "prompt": "What does 总的来说 mean?", "options": [{ "text": "For the moment", "explanation": "For the moment is 暂时." }, { "text": "Not allowed", "explanation": "Not allowed is 不允许." }, { "text": "Overall / in general", "explanation": "总的来说 introduces a big-picture summary." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "味", "pinyin": "wèi", "meaning": "taste; smell; flavor", "focus": "Compact 口 on left, 未 on right.", "strokeNote": "Place 口 small on the left; write two horizontal bars (upper shorter, lower wider), vertical, and two sweeps for 未.", "paths": ["M26 62 L26 126", "M26 64 L62 64 L58 124", "M28 124 L60 124", "M84 58 L158 58", "M74 96 L168 96", "M122 26 L122 174", "M120 98 L72 158", "M124 98 L170 158"] },
+    { "hanzi": "盐", "pinyin": "yán", "meaning": "salt", "focus": "土 and 卜 in the upper half over wide 皿 at the base.", "strokeNote": "Keep the upper two parts compact so 皿 sits wide and steady underneath.", "paths": ["M32 62 L88 62", "M60 30 L60 96", "M30 104 L92 86", "M116 28 L116 106", "M118 62 L162 78", "M48 122 L48 166", "M48 124 L154 124 L150 166", "M84 126 L84 164", "M118 126 L118 164", "M30 166 L172 166"] },
+    { "hanzi": "汤", "pinyin": "tāng", "meaning": "soup; broth", "focus": "Three-dot water radical 氵 on left, 扬-right 勿-like hook on right.", "strokeNote": "Keep 氵 slim on left; sweep the two parallel left strokes cleanly inside the broad hook on the right.", "paths": ["M38 42 L56 58", "M30 88 L50 104", "M34 158 L54 126", "M82 44 L154 44 L112 86 L166 86 L148 166 L124 150", "M114 88 L76 144", "M138 88 L100 162"] },
+    { "hanzi": "香", "pinyin": "xiāng", "meaning": "fragrant; delicious", "focus": "禾 perched evenly above 日.", "strokeNote": "Keep the sweeps of 禾 balanced over a neat square 日 at the bottom.", "paths": ["M136 24 L58 40", "M34 72 L166 72", "M100 36 L100 112", "M98 72 L34 124", "M102 72 L166 122", "M64 114 L64 170", "M64 116 L138 116 L138 170", "M66 142 L136 142", "M64 168 L138 168"] }
+  ],
+  "phrases": [
+    { "chinese": "总的来说，这家店的饺子味道真不错。", "pinyin": "zǒng de lái shuō， zhè jiā diàn de jiǎo zi wèi dào zhēn bú cuò。", "english": "Overall, the dumplings at this shop really taste great.", "context": "Give a balanced food recommendation." },
+    { "chinese": "生活的快乐往往在于身边的小温暖。", "pinyin": "shēng huó de kuài lè wǎng wǎng zài yú shēn biān de xiǎo wēn nuǎn。", "english": "Joy in life often lies in small moments of warmth around us.", "context": "Reflect on what makes ordinary days meaningful." }
+  ],
+  "steps": [
+    { "id": "hsk4-l19-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 西红柿, 矿泉水, and 味道 with clean tones." },
+    { "id": "hsk4-l19-words", "kind": "words", "title": "Words for flavors & life", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l19-grammar", "kind": "grammar", "title": "Summaries & nuances", "eyebrow": "3 · Guided practice", "intro": "Master 疑问代词活用, 上, 出来, 总的来说, and 在于." },
+    { "id": "hsk4-l19-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Combine 谁…都… with 关键在于." },
+    { "id": "hsk4-l19-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l19-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l19-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l19-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l19-challenge", "kind": "challenge", "title": "Lesson 19 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

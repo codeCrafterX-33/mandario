@@ -1,0 +1,913 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-value-and-quality",
+  "number": 6,
+  "unitNumber": 2,
+  "title": "Looking closer at value",
+  "chinese": "质量与价值",
+  "pinyin": "zhì liàng yǔ jià zhí",
+  "minutes": 45,
+  "color": "jade",
+  "defaultPinyin": true,
+  "subtitle": "Look past the price tag: evaluate quality, compare multiples, highlight what is truly worth doing, and describe unexpected outcomes.",
+  "goals": [
+    "Express surprise with 竟然 and compare multiples with 倍.",
+    "Recommend what is worthwhile using 值得 and narrow a group with 其中.",
+    "Describe a condition or backdrop using (在)…下."
+  ],
+  "words": [
+    {
+      "hanzi": "竟然",
+      "pinyin": "jìng rán",
+      "meaning": "unexpectedly; actually",
+      "hint": "Placed before the verb to highlight something surprising.",
+      "pos": "adv.",
+      "example": {
+        "zh": "这么便宜的茶杯，质量竟然这么好！",
+        "pinyin": "zhè me pián yi de chá bēi， zhì liàng jìng rán zhè me hǎo！",
+        "en": "Such an inexpensive teacup actually has quality this good!"
+      }
+    },
+    {
+      "hanzi": "倍",
+      "pinyin": "bèi",
+      "meaning": "times; -fold",
+      "hint": "Placed after a number: 两倍 (twice as much), 三倍 (three times).",
+      "pos": "m.",
+      "example": {
+        "zh": "今年参加活动的人数是去年的两倍。",
+        "pinyin": "jīn nián cān jiā huó dòng de rén shù shì qù nián de liǎng bèi。",
+        "en": "The number of participants this year is twice last year’s."
+      }
+    },
+    {
+      "hanzi": "值得",
+      "pinyin": "zhí de",
+      "meaning": "worth; be worthwhile",
+      "hint": "Followed by a verb phrase: 值得一看, 值得学习.",
+      "pos": "v.",
+      "example": {
+        "zh": "这本书内容丰富，非常值得读一遍。",
+        "pinyin": "zhè běn shū nèi róng fēng fù， fēi cháng zhí de dú yí biàn。",
+        "en": "This book has rich content and is well worth reading through."
+      }
+    },
+    {
+      "hanzi": "其中",
+      "pinyin": "qí zhōng",
+      "meaning": "among them; in which",
+      "hint": "Refers back to a group just mentioned.",
+      "pos": "n.",
+      "example": {
+        "zh": "我买了五本书，其中两本是关于历史的。",
+        "pinyin": "wǒ mǎi le wǔ běn shū， qí zhōng liǎng běn shì guān yú lì shǐ de。",
+        "en": "I bought five books; two of them are about history."
+      }
+    },
+    {
+      "hanzi": "质量",
+      "pinyin": "zhì liàng",
+      "meaning": "quality",
+      "hint": "Applies to products, work, or sleep.",
+      "pos": "n.",
+      "example": {
+        "zh": "一分钱一分货，买东西要先看质量。",
+        "pinyin": "yì fēn qián yì fēn huò， mǎi dōng xi yào xiān kàn zhì liàng。",
+        "en": "You get what you pay for—check quality first when buying things."
+      }
+    },
+    {
+      "hanzi": "标准",
+      "pinyin": "biāo zhǔn",
+      "meaning": "standard; criterion",
+      "hint": "Works as a noun (标准很高) or adjective (发音很标准).",
+      "pos": "n./adj.",
+      "example": {
+        "zh": "她的普通话说得非常标准。",
+        "pinyin": "tā de pǔ tōng huà shuō de fēi cháng biāo zhǔn。",
+        "en": "She speaks very standard Mandarin."
+      }
+    },
+    {
+      "hanzi": "数量",
+      "pinyin": "shù liàng",
+      "meaning": "quantity; amount",
+      "hint": "Often contrasted with 质量 (quality).",
+      "pos": "n.",
+      "example": {
+        "zh": "比起数量，我们更看重质量。",
+        "pinyin": "bǐ qǐ shù liàng， wǒ men gèng kàn zhòng zhì liàng。",
+        "en": "Compared with quantity, we care more about quality."
+      }
+    },
+    {
+      "hanzi": "保证",
+      "pinyin": "bǎo zhèng",
+      "meaning": "guarantee; promise; ensure",
+      "hint": "Takes a noun or clause: 保证质量, 保证准时.",
+      "pos": "v./n.",
+      "example": {
+        "zh": "我保证按时把材料发给你。",
+        "pinyin": "wǒ bǎo zhèng àn shí bǎ cái liào fā gěi nǐ。",
+        "en": "I promise to send you the materials on time."
+      }
+    },
+    {
+      "hanzi": "丰富",
+      "pinyin": "fēng fù",
+      "meaning": "rich; abundant; enrich",
+      "hint": "Common in 经验丰富 and 内容丰富.",
+      "pos": "adj./v.",
+      "example": {
+        "zh": "林安的工作经验非常丰富。",
+        "pinyin": "lín ān de gōng zuò jīng yàn fēi cháng fēng fù。",
+        "en": "Lin An’s work experience is very rich."
+      }
+    },
+    {
+      "hanzi": "流行",
+      "pinyin": "liú xíng",
+      "meaning": "popular; fashionable; trendy",
+      "hint": "Describes styles, songs, or habits.",
+      "pos": "v./adj.",
+      "example": {
+        "zh": "今年这种简单大方的小包很流行。",
+        "pinyin": "jīn nián zhè zhǒng jiǎn dān dà fang de xiǎo bāo hěn liú xíng。",
+        "en": "This kind of simple, tasteful small bag is very popular this year."
+      }
+    },
+    {
+      "hanzi": "特点",
+      "pinyin": "tè diǎn",
+      "meaning": "characteristic; distinctive feature",
+      "hint": "Pair with 有特点 (distinctive).",
+      "pos": "n.",
+      "example": {
+        "zh": "这座老城最大的特点是安静又有历史感。",
+        "pinyin": "zhè zuò lǎo chéng zuì dà de tè diǎn shì ān jìng yòu yǒu lì shǐ gǎn。",
+        "en": "The biggest characteristic of this old town is being both quiet and historic."
+      }
+    },
+    {
+      "hanzi": "区别",
+      "pinyin": "qū bié",
+      "meaning": "difference; distinguish",
+      "hint": "Pattern: A 和 B 有什么区别？",
+      "pos": "n./v.",
+      "example": {
+        "zh": "这两种茶在味道上有很大的区别。",
+        "pinyin": "zhè liǎng zhǒng chá zài wèi dào shàng yǒu hěn dà de qū bié。",
+        "en": "These two kinds of tea have a big difference in flavor."
+      }
+    },
+    {
+      "hanzi": "超过",
+      "pinyin": "chāo guò",
+      "meaning": "exceed; surpass",
+      "hint": "Used with numbers, limits, or expectations.",
+      "pos": "v.",
+      "example": {
+        "zh": "报名的人数已经超过一百人了。",
+        "pinyin": "bào míng de rén shù yǐ jīng chāo guò yì bǎi rén le。",
+        "en": "The number of people who signed up has already exceeded one hundred."
+      }
+    },
+    {
+      "hanzi": "部分",
+      "pinyin": "bù fen",
+      "meaning": "part; section; portion",
+      "hint": "Common in 大部分 (most) and 一部分 (a part).",
+      "pos": "n.",
+      "example": {
+        "zh": "大部分顾客都很看重商品的质量。",
+        "pinyin": "dà bù fen gù kè dōu hěn kàn zhòng shāng pǐn de zhì liàng。",
+        "en": "Most customers care a great deal about product quality."
+      }
+    },
+    {
+      "hanzi": "成为",
+      "pinyin": "chéng wéi",
+      "meaning": "become; turn into",
+      "hint": "More formal than 变成; takes a noun role or status.",
+      "pos": "v.",
+      "example": {
+        "zh": "经过几年努力，她成为了一名优秀的老师。",
+        "pinyin": "jīng guò jǐ nián nǔ lì， tā chéng wéi le yì míng yōu xiù de lǎo shī。",
+        "en": "After several years of hard work, she became an outstanding teacher."
+      }
+    },
+    {
+      "hanzi": "吃惊",
+      "pinyin": "chī jīng",
+      "meaning": "be astonished; be startled",
+      "hint": "Often used in 让人吃惊 (surprising).",
+      "pos": "v.",
+      "example": {
+        "zh": "听到这个消息，大家都非常吃惊。",
+        "pinyin": "tīng dào zhè gè xiāo xi， dà jiā dōu fēi cháng chī jīng。",
+        "en": "Hearing this news, everyone was very astonished."
+      }
+    },
+    {
+      "hanzi": "重新",
+      "pinyin": "chóng xīn",
+      "meaning": "again; anew; from scratch",
+      "hint": "Note 重 is chóng (2nd tone) here.",
+      "pos": "adv.",
+      "example": {
+        "zh": "刚才写错了，我们重新检查一遍吧。",
+        "pinyin": "gāng cái xiě cuò le， wǒ men chóng xīn jiǎn chá yí biàn ba。",
+        "en": "We made a mistake just now—let us check it again from the start."
+      }
+    },
+    {
+      "hanzi": "抽烟",
+      "pinyin": "chōu yān",
+      "meaning": "smoke (cigarettes)",
+      "hint": "Separable verb; often seen with 请勿抽烟.",
+      "pos": "v.",
+      "example": {
+        "zh": "餐厅里面不能抽烟。",
+        "pinyin": "cān tīng lǐ miàn bù néng chōu yān。",
+        "en": "Smoking is not allowed inside the restaurant."
+      }
+    },
+    {
+      "hanzi": "出生",
+      "pinyin": "chū shēng",
+      "meaning": "be born",
+      "hint": "Pattern: 在 + place/year + 出生.",
+      "pos": "v.",
+      "example": {
+        "zh": "高明是在北方的一个小城市出生的。",
+        "pinyin": "gāo míng shì zài běi fāng de yí gè xiǎo chéng shì chū shēng de。",
+        "en": "Gao Ming was born in a small city in the north."
+      }
+    },
+    {
+      "hanzi": "出现",
+      "pinyin": "chū xiàn",
+      "meaning": "appear; emerge; arise",
+      "hint": "Used for people arriving or problems/opportunities arising.",
+      "pos": "v.",
+      "example": {
+        "zh": "如果出现错误，要及时改正。",
+        "pinyin": "rú guǒ chū xiàn cuò wù， yào jí shí gǎi zhèng。",
+        "en": "If an error arises, correct it promptly."
+      }
+    },
+    {
+      "hanzi": "厨房",
+      "pinyin": "chú fáng",
+      "meaning": "kitchen",
+      "hint": "Room for cooking meals at home or in a restaurant.",
+      "pos": "n.",
+      "example": {
+        "zh": "妈妈正在厨房里做晚饭。",
+        "pinyin": "mā ma zhèng zài chú fáng lǐ zuò wǎn fàn。",
+        "en": "Mom is cooking dinner in the kitchen."
+      }
+    },
+    {
+      "hanzi": "窗户",
+      "pinyin": "chuāng hu",
+      "meaning": "window",
+      "hint": "Keep 户 light and neutral.",
+      "pos": "n.",
+      "example": {
+        "zh": "请把窗户打开，让新鲜空气进来。",
+        "pinyin": "qǐng bǎ chuāng hu dǎ kāi， ràng xīn xiān kōng qì jìn lái。",
+        "en": "Please open the window to let fresh air in."
+      }
+    },
+    {
+      "hanzi": "存",
+      "pinyin": "cún",
+      "meaning": "save; deposit; store",
+      "hint": "Common in 存钱 (save money) and 存号码 (save a phone number).",
+      "pos": "v.",
+      "example": {
+        "zh": "他每个月都会把一部分工资存起来。",
+        "pinyin": "tā měi gè yuè dōu huì bǎ yí bù fen gōng zī cún qǐ lái。",
+        "en": "Every month he saves a portion of his salary."
+      }
+    },
+    {
+      "hanzi": "错误",
+      "pinyin": "cuò wù",
+      "meaning": "mistake; error; wrong",
+      "hint": "More formal than 错; works as noun or adjective.",
+      "pos": "n./adj.",
+      "example": {
+        "zh": "发现错误以后，重新改好就行了。",
+        "pinyin": "fā xiàn cuò wù yǐ hòu， chóng xīn gǎi hǎo jiù xíng le。",
+        "en": "Once you spot a mistake, just fix it again and it will be fine."
+      }
+    },
+    {
+      "hanzi": "打扰",
+      "pinyin": "dǎ rǎo",
+      "meaning": "disturb; bother",
+      "hint": "Polite opener: 打扰一下 (Excuse me for a moment).",
+      "pos": "v.",
+      "example": {
+        "zh": "打扰一下，请问经理在办公室吗？",
+        "pinyin": "dǎ rǎo yí xià， qǐng wèn jīng lǐ zài bàn gōng shì ma？",
+        "en": "Excuse me for a moment—is the manager in the office?"
+      }
+    },
+    {
+      "hanzi": "大约",
+      "pinyin": "dà yuē",
+      "meaning": "approximately; about",
+      "hint": "Placed before numbers or durations: 大约半小时.",
+      "pos": "adv.",
+      "example": {
+        "zh": "从这儿坐地铁去机场大约需要四十分钟。",
+        "pinyin": "cóng zhèr zuò dì tiě qù jī chǎng dà yuē xū yào sì shí fēn zhōng。",
+        "en": "Taking the subway from here to the airport takes about forty minutes."
+      }
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "meaning": "when; serve as; work as",
+      "hint": "Used in 当…的时候 (“when…”) or 当老师 (“work as a teacher”).",
+      "pos": "prep./v.",
+      "example": {
+        "zh": "当遇到困难的时候，先冷静下来。",
+        "pinyin": "dāng yù dào kùn nan de shí hou， xiān lěng jìng xià lái。",
+        "en": "When you run into difficulties, calm down first."
+      }
+    },
+    {
+      "hanzi": "当时",
+      "pinyin": "dāng shí",
+      "meaning": "at that time; then",
+      "hint": "Refers back to a specific moment in the past.",
+      "pos": "n.",
+      "example": {
+        "zh": "我当时很吃惊，一时不知道说什么。",
+        "pinyin": "wǒ dāng shí hěn chī jīng， yì shí bù zhī dào shuō shén me。",
+        "en": "I was so surprised at that time that I did not know what to say for a moment."
+      }
+    },
+    {
+      "hanzi": "刀",
+      "pinyin": "dāo",
+      "meaning": "knife",
+      "hint": "Measured with 把: 一把刀.",
+      "pos": "n.",
+      "example": {
+        "zh": "厨房里那把刀很锋利，用的时候小心点儿。",
+        "pinyin": "chú fáng lǐ nà bǎ dāo hěn fēng lì， yòng de shí hou xiǎo xīn diǎn er。",
+        "en": "That knife in the kitchen is very sharp; be careful when using it."
+      }
+    },
+    {
+      "hanzi": "到处",
+      "pinyin": "dào chù",
+      "meaning": "everywhere; all over",
+      "hint": "Often paired with 都: 到处都是人.",
+      "pos": "adv.",
+      "example": {
+        "zh": "春天来了，公园里到处都是花。",
+        "pinyin": "chūn tiān lái le， gōng yuán lǐ dào chù dōu shì huā。",
+        "en": "Spring has arrived, and there are flowers everywhere in the park."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l6-g1",
+      "title": "Unexpectedly: 竟然",
+      "formula": "Subject + 竟然 + surprising outcome",
+      "summary": "竟然 expresses surprise that something turned out differently from what you expected (“unexpectedly / actually”). It sits before the verb or adjective.",
+      "examples": [
+        {
+          "zh": "这家小店的茶竟然比大商场还好喝。",
+          "pinyin": "zhè jiā xiǎo diàn de chá jìng rán bǐ dà shāng chǎng hái hǎo hē。",
+          "en": "The tea at this little shop is unexpectedly even better than at the big mall."
+        },
+        {
+          "zh": "他竟然只用了十分钟就把错误找出来了。",
+          "pinyin": "tā jìng rán zhǐ yòng le shí fēn zhōng jiù bǎ cuò wù zhǎo chū lái le。",
+          "en": "He unexpectedly found the error in just ten minutes."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l6-g2",
+      "title": "Times / fold: 倍",
+      "formula": "A 是 B 的 + Number + 倍",
+      "summary": "倍 expresses multiples (“twice, three times, …-fold”). Use A 是 B 的两倍 for “A is twice B,” or 比 B 多一倍 for “twice as much as B.”",
+      "examples": [
+        {
+          "zh": "这件外套的价格是那件的两倍。",
+          "pinyin": "zhè jiàn wài tào de jià gé shì nà jiàn de liǎng bèi。",
+          "en": "The price of this coat is twice that of that one."
+        },
+        {
+          "zh": "今年参观的人数是去年的三倍。",
+          "pinyin": "jīn nián cān guān de rén shù shì qù nián de sān bèi。",
+          "en": "The number of visitors this year is three times last year’s."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l6-g3",
+      "title": "Worth doing: 值得",
+      "formula": "Subject + 值得 + Verb Phrase",
+      "summary": "值得 means “worth doing” or “deserving of.” It is followed by a verb phrase such as 值得看, 值得学习, or 值得买.",
+      "examples": [
+        {
+          "zh": "这双鞋质量有保证，非常值得买。",
+          "pinyin": "zhè shuāng xié zhì liàng yǒu bǎo zhèng， fēi cháng zhí de mǎi。",
+          "en": "This pair of shoes has guaranteed quality and is well worth buying."
+        },
+        {
+          "zh": "他的耐心和认真值得我们学习。",
+          "pinyin": "tā de nài xīn hé rèn zhēn zhí de wǒ men xué xí。",
+          "en": "His patience and conscientiousness are worth learning from."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l6-g4",
+      "title": "Among them: 其中",
+      "formula": "Group mentioned，其中 + subset",
+      "summary": "其中 refers back to a group, set, or range already mentioned (“among them / of which”) to highlight a specific subset.",
+      "examples": [
+        {
+          "zh": "这里有十道题，其中三道比较难。",
+          "pinyin": "zhè lǐ yǒu shí dào tí， qí zhōng sān dào bǐ jiào nán。",
+          "en": "There are ten questions here, three of which are fairly hard."
+        },
+        {
+          "zh": "公司来了很多新同事，其中一位是我的老同学。",
+          "pinyin": "gōng sī lái le hěn duō xīn tóng shì， qí zhōng yí wèi shì wǒ de lǎo tóng xué。",
+          "en": "Many new colleagues joined the company; one of them is an old classmate of mine."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l6-g5",
+      "title": "Under a condition: (在)…下",
+      "formula": "(在) + condition / help + 下，…",
+      "summary": "Wrapped around an abstract noun such as 情况, 条件, or 帮助, (在)…下 means “under (these circumstances)” or “with (someone’s help).”",
+      "examples": [
+        {
+          "zh": "在大家的帮助下，我们提前完成了任务。",
+          "pinyin": "zài dà jiā de bāng zhù xià， wǒ men tí qián wán chéng le rèn wu。",
+          "en": "With everyone’s help, we completed the task ahead of schedule."
+        },
+        {
+          "zh": "在价格差不多的情况下，我更看重质量。",
+          "pinyin": "zài jià gé chà bu duō de qíng kuàng xià， wǒ gèng kàn zhòng zhì liàng。",
+          "en": "When prices are about the same, I value quality more."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "重新 (chóng) vs. 重要 (zhòng)",
+    "tipBody": "重新开始。非常重要。",
+    "tipAudioText": "重新开始。非常重要。",
+    "tipAudioPinyin": "Chóngxīn kāishǐ. Fēicháng zhòngyào.",
+    "tipAudioEnglish": "Start over again. Very important.",
+    "items": [
+      {
+        "id": "hsk4-l6-sound1",
+        "label": "start over",
+        "badge": "1",
+        "chinese": "重新",
+        "pinyin": "chóng xīn",
+        "meaning": "again; anew",
+        "hint": "重 is pronounced chóng (2nd tone) when it means “again.”"
+      },
+      {
+        "id": "hsk4-l6-sound2",
+        "label": "important",
+        "badge": "2",
+        "chinese": "重要",
+        "pinyin": "zhòng yào",
+        "meaning": "important",
+        "hint": "重 is pronounced zhòng (4th tone) when it means “heavy / important.”"
+      },
+      {
+        "id": "hsk4-l6-sound3",
+        "label": "worthwhile",
+        "badge": "3",
+        "chinese": "值得",
+        "pinyin": "zhí de",
+        "meaning": "worth doing",
+        "hint": "Rise cleanly on 值 (2nd) and keep 得 light."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "在 + Condition + 下，Subject + action / choice",
+    "slots": [
+      {
+        "id": "condition",
+        "label": "Under what condition?",
+        "options": [
+          { "zh": "大家的帮助", "pinyin": "dà jiā de bāng zhù", "en": "everyone’s help" },
+          { "zh": "质量有保证的条件", "pinyin": "zhì liàng yǒu bǎo zhèng de tiáo jiàn", "en": "the condition of guaranteed quality" }
+        ]
+      },
+      {
+        "id": "outcome",
+        "label": "What happens?",
+        "options": [
+          { "zh": "我们顺利完成了计划", "pinyin": "wǒ men shùn lì wán chéng le jì huà", "en": "we smoothly completed the plan" },
+          { "zh": "这件商品很值得买", "pinyin": "zhè jiàn shāng pǐn hěn zhí de mǎi", "en": "this item is well worth buying" }
+        ]
+      }
+    ],
+    "zhTemplate": "在{condition}下，{outcome}。",
+    "pinyinTemplate": "zài {condition} xià， {outcome}。",
+    "enTemplate": "Under {condition}, {outcome}.",
+    "noteTitle": "Wrap the condition in 在…下",
+    "noteBody": "Place the supporting condition or help cleanly between 在 and 下."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Comparing two teapots",
+      "setting": "Gao Ming and you compare two tea sets at a craft market.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "这两套茶具看起来差不多，价格竟然差了两倍，有什么区别？",
+          "pinyin": "zhè liǎng tào chá jù kàn qǐ lái chà bu duō， jià gé jìng rán chà le liǎng bèi， yǒu shén me qū bié？",
+          "english": "These two tea sets look almost the same, yet the price differs by twice as much—what is the difference?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "贵的那套材料更好，做工标准也更高，用很多年都不会坏。",
+          "pinyin": "guì de nà tào cái liào gèng hǎo， zuò gōng biāo zhǔn yě gèng gāo， yòng hěn duō nián dōu bú huì huài。",
+          "english": "The pricier set has better materials and higher craftsmanship standards—it will last for many years.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "原来如此。在质量有保证的情况下，多花一点儿钱确实值得。",
+          "pinyin": "yuán lái rú cǐ。 zài zhì liàng yǒu bǎo zhèng de qíng kuàng xià， duō huā yì diǎn er qián què shí zhí de。",
+          "english": "I see. When quality is guaranteed, spending a bit more is indeed worthwhile."
+        },
+        {
+          "speaker": "You",
+          "chinese": "对啊，而且其中两个杯子的颜色特别有特点。",
+          "pinyin": "duì a， ér qiě qí zhōng liǎng gè bēi zi de yán sè tè bié yǒu tè diǎn。",
+          "english": "Yes, and the color of two of the cups is especially distinctive.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Fixing a small error together",
+      "setting": "You check in at Lin An’s desk before sending out a report.",
+      "lines": [
+        {
+          "speaker": "You",
+          "chinese": "打扰一下，我刚才重新检查了一遍表格，发现其中有两个数字错了。",
+          "pinyin": "dǎ rǎo yí xià， wǒ gāng cái chóng xīn jiǎn chá le yí biàn biǎo gé， fā xiàn qí zhōng yǒu liǎng gè shù zì cuò le。",
+          "english": "Excuse me for a moment—I just checked the form again and found two wrong numbers in it.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "真的吗？真让我吃惊！幸好你及时发现了错误。",
+          "pinyin": "zhēn de ma？ zhēn ràng wǒ chī jīng！ xìng hǎo nǐ jí shí fā xiàn le cuò wù。",
+          "english": "Really? That really surprises me! Good thing you caught the error in time."
+        },
+        {
+          "speaker": "You",
+          "chinese": "别着急，在你的帮助下，我们大约十分钟就能改好。",
+          "pinyin": "bié zháo jí， zài nǐ de bāng zhù xià， wǒ men dà yuē shí fēn zhōng jiù néng gǎi hǎo。",
+          "english": "Do not worry—with your help, we can fix it in about ten minutes.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "太好了，这样就能保证按时交给经理了。",
+          "pinyin": "tài hǎo le， zhè yàng jiù néng bǎo zhèng àn shí jiāo gěi jīng lǐ le。",
+          "en": "Great—that way we can guarantee handing it to the manager on time.",
+          "english": "Great—that way we can guarantee handing it to the manager on time."
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Gao Ming",
+      "chinese": "这两套茶具看起来差不多，价格竟然差了两倍，有什么区别？",
+      "pinyin": "zhè liǎng tào chá jù kàn qǐ lái chà bu duō， jià gé jìng rán chà le liǎng bèi， yǒu shén me qū bié？",
+      "english": "These two tea sets look almost the same, yet the price differs by twice as much—what is the difference?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "贵的那套材料更好，做工标准也更高，用很多年都不会坏。",
+      "pinyin": "guì de nà tào cái liào gèng hǎo， zuò gōng biāo zhǔn yě gèng gāo， yòng hěn duō nián dōu bú huì huài。",
+      "english": "The pricier set has better materials and higher craftsmanship standards—it will last for many years.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Gao Ming",
+      "chinese": "原来如此。在质量有保证的情况下，多花一点儿钱确实值得。",
+      "pinyin": "yuán lái rú cǐ。 zài zhì liàng yǒu bǎo zhèng de qíng kuàng xià， duō huā yì diǎn er qián què shí zhí de。",
+      "english": "I see. When quality is guaranteed, spending a bit more is indeed worthwhile."
+    },
+    {
+      "speaker": "You",
+      "chinese": "对啊，而且其中两个杯子的颜色特别有特点。",
+      "pinyin": "duì a， ér qiě qí zhōng liǎng gè bēi zi de yán sè tè bié yǒu tè diǎn。",
+      "english": "Yes, and the color of two of the cups is especially distinctive.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk4-l6-b1",
+      "prompt": "Say: This book is well worth reading once through.",
+      "english": "This book is well worth reading once through.",
+      "tokens": [
+        { "zh": "这本书", "pinyin": "zhè běn shū" },
+        { "zh": "非常", "pinyin": "fēi cháng" },
+        { "zh": "值得", "pinyin": "zhí de" },
+        { "zh": "读一遍。", "pinyin": "dú yí biàn。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "值得 precedes the verb phrase 读一遍."
+    },
+    {
+      "id": "hsk4-l6-b2",
+      "prompt": "Say: With everyone’s help, we finished the task early.",
+      "english": "With everyone’s help, we finished the task early.",
+      "tokens": [
+        { "zh": "在大家的帮助下，", "pinyin": "zài dà jiā de bāng zhù xià，" },
+        { "zh": "我们", "pinyin": "wǒ men" },
+        { "zh": "提前", "pinyin": "tí qián" },
+        { "zh": "完成了任务。", "pinyin": "wán chéng le rèn wu。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "在大家的帮助下 frames “with everyone’s help.”"
+    },
+    {
+      "id": "hsk4-l6-b3",
+      "prompt": "Say: I bought five books; two of them are very interesting.",
+      "english": "I bought five books; two of them are very interesting.",
+      "tokens": [
+        { "zh": "我买了五本书，", "pinyin": "wǒ mǎi le wǔ běn shū，" },
+        { "zh": "其中", "pinyin": "qí zhōng" },
+        { "zh": "两本", "pinyin": "liǎng běn" },
+        { "zh": "很有意思。", "pinyin": "hěn yǒu yì si。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "其中 refers back to the five books just mentioned."
+    },
+    {
+      "id": "hsk4-l6-b4",
+      "prompt": "Say: This year’s price is twice last year’s.",
+      "english": "This year’s price is twice last year’s.",
+      "tokens": [
+        { "zh": "今年的价格", "pinyin": "jīn nián de jià gé" },
+        { "zh": "是", "pinyin": "shì" },
+        { "zh": "去年的", "pinyin": "qù nián de" },
+        { "zh": "两倍。", "pinyin": "liǎng bèi。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "A 是 B 的两倍 expresses “A is twice B.”"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk4-l6-e1",
+      "kind": "fill-blank",
+      "badge": "Grammar gap",
+      "prompt": "Choose the word that expresses surprise.",
+      "sentenceBefore": "这么难的问题，他",
+      "sentenceAfter": "三分钟就解决了！",
+      "englishHint": "He unexpectedly solved such a hard problem in just three minutes!",
+      "options": [
+        { "text": "竟然", "explanation": "竟然 highlights an unexpected, surprising outcome." },
+        { "text": "大约", "explanation": "大约 means approximately." },
+        { "text": "其中", "explanation": "其中 means among them." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l6-e2",
+      "kind": "fill-blank",
+      "badge": "Vocabulary",
+      "prompt": "Choose the right word to complete the sentence.",
+      "sentenceBefore": "在",
+      "sentenceAfter": "有保证的条件下，多花一点儿钱也合适。",
+      "englishHint": "Under the condition of guaranteed quality, spending a bit more is reasonable.",
+      "options": [
+        { "text": "厨房", "explanation": "厨房 means kitchen." },
+        { "text": "质量", "explanation": "质量有保证 means guaranteed quality." },
+        { "text": "窗户", "explanation": "窗户 means window." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l6-e3",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen to the clip. What does the speaker do every month?",
+      "audioText": "他每个月都会把一部分工资存起来。",
+      "options": [
+        { "text": "Buys a new knife for the kitchen", "explanation": "Neither a knife nor kitchen is mentioned." },
+        { "text": "Invites colleagues to dinner", "explanation": "Dinner is not mentioned." },
+        { "text": "Saves a portion of his salary", "explanation": "把一部分工资存起来 means saving part of his salary." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l6-e4",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen carefully. How long does the subway ride take?",
+      "audioText": "从这儿坐地铁去机场大约需要四十分钟。",
+      "options": [
+        { "text": "About forty minutes", "explanation": "大约需要四十分钟 means it takes approximately 40 minutes." },
+        { "text": "Exactly four minutes", "explanation": "The clip says 四十分钟 (40 minutes)." },
+        { "text": "Over two hours", "explanation": "Two hours is not mentioned." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l6-e5",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A friend asks what makes the two teacups different.",
+      "speakerLine": "这两个杯子看起来差不多，有什么区别？",
+      "englishHint": "Explain that one has better quality and is worth buying.",
+      "options": [
+        { "text": "请把窗户关上。", "explanation": "Closing the window does not answer about the teacups." },
+        { "text": "左边的质量更有保证，非常值得买。", "explanation": "Directly explains the difference using 质量, 保证, and 值得." },
+        { "text": "我当时在厨房。", "explanation": "Being in the kitchen does not answer the question." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l6-e6",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "You need to politely interrupt a colleague to ask a quick question.",
+      "speakerLine": "（同事正在看材料）",
+      "englishHint": "Start politely with “Excuse me for a moment…”",
+      "options": [
+        { "text": "到处都是错误！", "explanation": "Too abrupt and impolite." },
+        { "text": "你别抽烟。", "explanation": "Unrelated to asking a colleague a question." },
+        { "text": "打扰一下，请问这份表格需要重新检查吗？", "explanation": "Polite workplace opener using 打扰一下 and 重新." }
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk4-l6-q1",
+      "prompt": "Which sentence uses 竟然 correctly?",
+      "options": [
+        { "text": "他竟然忘了自己的生日。", "explanation": "竟然 sits before the verb to express surprise." },
+        { "text": "竟然他忘了自己的生日。", "explanation": "竟然 is an adverb and belongs after the subject." },
+        { "text": "他忘了竟然自己的生日。", "explanation": "Put 竟然 before the verb 忘了, not after it." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l6-q2",
+      "prompt": "What does A 是 B 的三倍 mean?",
+      "options": [
+        { "text": "A is three less than B.", "explanation": "倍 expresses multiples, not subtraction." },
+        { "text": "A is three times as much as B.", "explanation": "三倍 means three times / threefold." },
+        { "text": "A and B are the same.", "explanation": "Same would be 一样." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l6-q3",
+      "prompt": "Choose the natural sentence with 值得.",
+      "options": [
+        { "text": "这本书很值得价格。", "explanation": "值得 takes a verb phrase (like 读 or 买), not a bare noun like 价格." },
+        { "text": "我值得去参观。", "explanation": "The thing being evaluated (the museum or book) is the subject." },
+        { "text": "这个地方非常值得参观。", "explanation": "Subject + 值得 + verb phrase (参观) is completely natural." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l6-q4",
+      "prompt": "What is the correct reading of 重 in 重新检查一遍？",
+      "options": [
+        { "text": "chóng (again)", "explanation": "重新 is pronounced chóng xīn, meaning “again / anew.”" },
+        { "text": "zhòng (heavy)", "explanation": "zhòng is used in 重要 (important), not 重新." },
+        { "text": "chōng (rush)", "explanation": "重 is not read chōng here." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l6-q5",
+      "prompt": "In 来了十位客人，其中三位是老朋友, what does 其中 refer to?",
+      "options": [
+        { "text": "The kitchen", "explanation": "Kitchen is not mentioned." },
+        { "text": "The ten guests just mentioned", "explanation": "其中 means “among them” (the ten guests)." },
+        { "text": "Next weekend", "explanation": "No time is mentioned." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l6-q6",
+      "prompt": "Which sentence correctly uses (在)…下?",
+      "options": [
+        { "text": "下在老师的帮助，我进步很快。", "explanation": "在 comes before the noun and 下 comes after." },
+        { "text": "在老师的帮助上，我进步很快。", "explanation": "Use 在…帮助下, not 帮助上." },
+        { "text": "在老师的帮助下，我进步很快。", "explanation": "在 + 老师的帮助 + 下 cleanly means “with the teacher’s help.”" }
+      ],
+      "answer": 2
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "存",
+      "pinyin": "cún",
+      "meaning": "save; store; exist",
+      "focus": "Top bar and sweeping left stroke framing 子.",
+      "strokeNote": "Horizontal bar, long left sweep, left vertical, then write 子 cleanly inside the lower right.",
+      "paths": [
+        "M32 54 L168 54",
+        "M94 26 L36 124",
+        "M58 96 L58 174",
+        "M84 88 L152 88 L118 114",
+        "M118 114 L118 172 L98 158",
+        "M74 132 L170 132"
+      ]
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "meaning": "when; serve as",
+      "focus": "Three upper strokes resting evenly over 彐.",
+      "strokeNote": "Center vertical, left dot, right flick, then top turn, middle bar, and bottom bar of 彐.",
+      "paths": [
+        "M100 26 L100 84",
+        "M52 44 L72 72",
+        "M150 40 L128 74",
+        "M42 90 L156 90 L150 166",
+        "M48 126 L152 126",
+        "M38 164 L154 164"
+      ]
+    },
+    {
+      "hanzi": "刀",
+      "pinyin": "dāo",
+      "meaning": "knife",
+      "focus": "Bold horizontal-turn hook crossed by a sweeping left stroke.",
+      "strokeNote": "Keep the hook curve strong and balanced with the inner left sweep.",
+      "paths": [
+        "M40 52 L156 52 L140 164 L112 146",
+        "M96 54 L42 164"
+      ]
+    },
+    {
+      "hanzi": "区",
+      "pinyin": "qū",
+      "meaning": "area; distinguish",
+      "focus": "Open frame 匚 enclosing a centered cross.",
+      "strokeNote": "Top horizontal, inner left-to-right and right-to-left diagonal cross, then close with the vertical-turn base.",
+      "paths": [
+        "M38 40 L164 40",
+        "M136 66 L76 142",
+        "M78 72 L144 138",
+        "M42 42 L42 164 L168 164"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "在质量有保证的情况下，多花一点儿钱也值得。",
+      "pinyin": "zài zhì liàng yǒu bǎo zhèng de qíng kuàng xià， duō huā yì diǎn er qián yě zhí de。",
+      "english": "When quality is guaranteed, spending a bit more is worthwhile.",
+      "context": "Explain why quality matters more than the lowest price."
+    },
+    {
+      "chinese": "打扰一下，我们重新检查一遍吧。",
+      "pinyin": "dǎ rǎo yí xià， wǒ men chóng xīn jiǎn chá yí biàn ba。",
+      "english": "Excuse me for a moment—let us check it again from the start.",
+      "context": "Politely double-check details with a colleague."
+    }
+  ],
+  "steps": [
+    { "id": "hsk4-l6-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 重新 (chóng) and 重要 (zhòng) and practise 值得." },
+    { "id": "hsk4-l6-words", "kind": "words", "title": "Words for quality & value", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l6-grammar", "kind": "grammar", "title": "Surprise, scale & conditions", "eyebrow": "3 · Guided practice", "intro": "Master 竟然, 倍, 值得, 其中, and (在)…下." },
+    { "id": "hsk4-l6-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Frame conditions cleanly with 在…下." },
+    { "id": "hsk4-l6-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l6-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l6-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l6-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l6-challenge", "kind": "challenge", "title": "Lesson 6 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

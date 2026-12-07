@@ -51,7 +51,7 @@ function main() {
     const episode = JSON.parse(readFileSync(episodePath, 'utf8'));
     const id = path.basename(filename, '.json');
     const track = episode.trackId ?? 'hsk-1';
-    if (!['hsk-1', 'hsk-2', 'hsk-3'].includes(track)) throw new Error('Unsupported listening track.');
+    if (!['hsk-1', 'hsk-2', 'hsk-3', 'hsk-4'].includes(track)) throw new Error('Unsupported listening track.');
     const manifestPath = path.join(root, 'content/course', track, 'audio-manifest.json');
     const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
     const fullUrl = manifest[episode.audioKey];

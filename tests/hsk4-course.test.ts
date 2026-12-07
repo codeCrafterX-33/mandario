@@ -21,15 +21,15 @@ const read = (filename: string) =>
   JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content/course/hsk-4', filename), 'utf8'));
 const cjk = (text: string) => text.match(/[\u4e00-\u9fff]/g) ?? [];
 
-test('HSK 4 opens Unit 1 (Lessons 1–4) and keeps track navigation isolated', () => {
+test('HSK 4 opens all 20 lessons across 5 units and keeps track navigation isolated', () => {
   const roadmap = hsk4Units.flatMap(unit => unit.lessons);
   assert.equal(roadmap.length, 20);
-  assert.equal(hsk4Lessons.length, 4);
+  assert.equal(hsk4Lessons.length, 20);
   assert.deepEqual(
     roadmap.filter(entry => entry.status === 'ready').map(entry => entry.slug),
     hsk4Lessons.map(lesson => lesson.slug),
   );
-  assert.equal(roadmap.filter(entry => entry.status === 'coming-soon').length, 16);
+  assert.equal(roadmap.filter(entry => entry.status === 'coming-soon').length, 0);
   assert.equal(resolveCourseTrack('hsk-4').id, 'hsk-4');
   hsk4Lessons.forEach((lesson, index) => {
     assert.equal(findChineseLesson(lesson.slug)?.trackId, 'hsk-4');
@@ -57,6 +57,8 @@ test('HSK 4 manifest plans all 600 official headwords and 100 grammar topics; Un
       assert.ok(planned.find(lesson => lesson.number === number)?.grammarFocus.includes(topic));
     }
   }
+  const taught = new Set(hsk4Lessons.flatMap(lesson => lesson.words.map(word => word.hanzi)));
+  assert.deepEqual(official.filter(word => !taught.has(word)), [], 'All 600 official HSK 4 headwords must be taught');
   for (const lesson of hsk4Lessons) {
     const entry = planned.find(item => item.number === lesson.number)!;
     assert.deepEqual(entry.vocabulary, lesson.words.map(word => word.hanzi));
@@ -118,16 +120,16 @@ test('HSK 4 vocabulary decks, Cloudinary audio manifest, and query parsing work 
   const manifest: Record<string, string> = read('audio-manifest.json');
   const clips: { role: 'female' | 'male'; text: string }[] = collectTrackClips('hsk-4');
   assert.ok(clips.length >= 350);
-  assert.equal(Object.keys(manifest).length, clips.length);
+  assert.equal(Object.keys(manifest).filter(key => !key.startsWith('dialogue:')).length, clips.length);
   for (const { role, text } of clips) {
     const url = manifest[`${role}:${text}`];
     assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-4\/hsk4-.*\.mp3$/);
     assert.equal(resolveCourseAudioUrl(text, role, 'hsk-4'), url);
   }
   const entries = buildCourseVocabularyEntries('hsk-4');
-  assert.equal(entries.length, 120);
+  assert.equal(entries.length, 600);
   assert.ok(entries.every(entry => entry.hskLevel === 4 && entry.trackId === 'hsk-4' && entry.audioUrl?.includes('/hsk-4/')));
-  assert.deepEqual(getCourseLessonDecks('hsk-4').map(deck => deck.number), [1, 2, 3, 4]);
-  assert.deepEqual(parseVocabularyQuery({ track: 'hsk-4', lesson: '4' }), { track: 'hsk-4', lesson: 4, level: undefined });
-  assert.equal(parseVocabularyQuery({ track: 'hsk-4', lesson: '5' }).lesson, undefined);
+  assert.deepEqual(getCourseLessonDecks('hsk-4').map(deck => deck.number), Array.from({ length: 20 }, (_, i) => i + 1));
+  assert.deepEqual(parseVocabularyQuery({ track: 'hsk-4', lesson: '20' }), { track: 'hsk-4', lesson: 20, level: undefined });
+  assert.equal(parseVocabularyQuery({ track: 'hsk-4', lesson: '21' }).lesson, undefined);
 });

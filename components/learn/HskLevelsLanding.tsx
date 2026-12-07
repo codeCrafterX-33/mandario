@@ -104,7 +104,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track }:
       [
         "1,200 cumulative words & idiomatic connectors",
         "Workplace, culture, and opinion discussions",
-        "Unit 1 (Lessons 1–4) live now; 20-lesson pathway in progress",
+        "All 20 lessons live across 5 units (600 official HSK 4 words)",
       ],
     ),
     makeVolumeBook(
@@ -229,7 +229,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track }:
             <Headphones size={22} />
           </span>
           <div className="lib-listening-copy">
-            <span className="lib-listening-eyebrow">HSK 1–3</span>
+            <span className="lib-listening-eyebrow">HSK 1–4</span>
             <strong>HSK Listening Lab</strong>
             <p>
               Train your ear with real-world Mandarin conversations, guided line replays,

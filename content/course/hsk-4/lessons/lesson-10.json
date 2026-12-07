@@ -1,0 +1,198 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-what-makes-us-happy",
+  "number": 10,
+  "unitNumber": 3,
+  "title": "Measuring a good day",
+  "chinese": "幸福的标准",
+  "pinyin": "xìng fú de biāo zhǔn",
+  "minutes": 45,
+  "color": "blue",
+  "defaultPinyin": true,
+  "subtitle": "Share thoughtful viewpoints on what makes life fulfilling: cite examples, weigh reasons, and express personal standards clearly.",
+  "goals": [
+    "Soften a contrast with 不过 and confirm a point with 确实.",
+    "Frame personal opinions using 在…看来.",
+    "Explain causes with 由于 and illustrate ideas with 比如 / 例如."
+  ],
+  "words": [
+    { "hanzi": "不过", "pinyin": "bú guò", "meaning": "however; but; only", "hint": "Milder than 但是, used to add a gentle qualification.", "pos": "conj.", "example": { "zh": "这家店离得有点儿远，不过菜确实好吃。", "pinyin": "zhè jiā diàn lí de yǒu diǎn er yuǎn， bú guò cài què shí hǎo chī。", "en": "This place is a bit far, though the food really is delicious." } },
+    { "hanzi": "确实", "pinyin": "què shí", "meaning": "indeed; truly; really", "hint": "Confirms that a statement matches reality.", "pos": "adv.", "example": { "zh": "你的建议确实很有道理。", "pinyin": "nǐ de jiàn yì què shí hěn yǒu dào lǐ。", "en": "Your suggestion really does make good sense." } },
+    { "hanzi": "由于", "pinyin": "yóu yú", "meaning": "because of; due to", "hint": "Slightly more formal than 因为; pairs with 因此 or 所以.", "pos": "prep./conj.", "example": { "zh": "由于准备得很充分，活动十分顺利。", "pinyin": "yóu yú zhǔn bèi de hěn chōng fèn， huó dòng shí fēn shùn lì。", "en": "Due to thorough preparation, the event went very smoothly." } },
+    { "hanzi": "比如", "pinyin": "bǐ rú", "meaning": "for example; such as", "hint": "Everyday spoken way to give an example.", "pos": "v.", "example": { "zh": "幸福其实很简单，比如一家人一起吃晚饭。", "pinyin": "xìng fú qí shí hěn jiǎn dān， bǐ rú yì jiā rén yì qǐ chī wǎn fàn。", "en": "Happiness is actually simple—for example, a family eating dinner together." } },
+    { "hanzi": "例如", "pinyin": "lì rú", "meaning": "for instance; for example", "hint": "Slightly more formal than 比如.", "pos": "v.", "example": { "zh": "有很多放松的方法，例如散步、听音乐、看书。", "pinyin": "yǒu hěn duō fàng sōng de fāng fǎ， lì rú sàn bù、 tīng yīn yuè、 kàn shū。", "en": "There are many ways to relax—for instance, walking, listening to music, and reading." } },
+    { "hanzi": "调查", "pinyin": "diào chá", "meaning": "survey; investigate", "hint": "Common in 做调查 (conduct a survey).", "pos": "v./n.", "example": { "zh": "一项调查表示，多数人最重视健康。", "pinyin": "yí xiàng diào chá biǎo shì， duō shù rén zuì zhòng shì jiàn kāng。", "en": "A survey shows that most people value health the most." } },
+    { "hanzi": "表示", "pinyin": "biǎo shì", "meaning": "express; indicate; show", "hint": "Common in 表示感谢 (express thanks) or 表示同意.", "pos": "v.", "example": { "zh": "大家对这个新计划都表示支持。", "pinyin": "dà jiā duì zhè gè xīn jì huà dōu biǎo shì zhī chí。", "en": "Everyone expressed support for this new plan." } },
+    { "hanzi": "看法", "pinyin": "kàn fǎ", "meaning": "view; opinion; perspective", "hint": "Pattern: 对…的看法 (opinion about…).", "pos": "n.", "example": { "zh": "关于幸福的标准，每个人都有自己的看法。", "pinyin": "guān yú xìng fú de biāo zhǔn， měi gè rén dōu yǒu zì jǐ de kàn fǎ。", "en": "Everyone has their own view on the standard of happiness." } },
+    { "hanzi": "判断", "pinyin": "pàn duàn", "meaning": "judge; judgment", "hint": "Works as both verb (“judge”) and noun (“judgment”).", "pos": "v./n.", "example": { "zh": "做判断以前，先仔细了解情况。", "pinyin": "zuò pàn duàn yǐ qián， xiān zǐ xì liǎo jiě qíng kuàng。", "en": "Before making a judgment, understand the situation carefully first." } },
+    { "hanzi": "总结", "pinyin": "zǒng jié", "meaning": "summarize; sum up", "hint": "Common in 总结经验 (sum up experience).", "pos": "v./n.", "example": { "zh": "每完成一个任务，我都会总结一下重点。", "pinyin": "měi wán chéng yí gè rèn wu， wǒ dōu huì zǒng jié yí xià zhòng diǎn。", "en": "Whenever I finish a task, I summarize the key points." } },
+    { "hanzi": "重点", "pinyin": "zhòng diǎn", "meaning": "key point; focus; emphasis", "hint": "Pair with 抓重点 (grasp the main points).", "pos": "n.", "example": { "zh": "这次讨论的重点是怎么减少压力。", "pinyin": "zhè cì tǎo lùn de zhòng diǎn shì zěn me jiǎn shǎo yā lì。", "en": "The focus of this discussion is how to reduce stress." } },
+    { "hanzi": "重视", "pinyin": "zhòng shì", "meaning": "attach importance to; value", "hint": "Takes a noun as object: 重视健康, 重视教育.", "pos": "v.", "example": { "zh": "现在越来越多的人开始重视休息质量。", "pinyin": "xiàn zài yuè lái yuè duō de rén kāi shǐ zhòng shì xiū xi zhì liàng。", "en": "More and more people now attach importance to the quality of rest." } },
+    { "hanzi": "目的", "pinyin": "mù dì", "meaning": "purpose; goal; aim", "hint": "Common in 目的很明确 (the goal is clear).", "pos": "n.", "example": { "zh": "做这次调查的目的是了解大家的需要。", "pinyin": "zuò zhè cì diào chá de mù dì shì liǎo jiě dà jiā de xū yào。", "en": "The purpose of this survey is to understand everyone’s needs." } },
+    { "hanzi": "原因", "pinyin": "yuán yīn", "meaning": "reason; cause", "hint": "Often asked with 什么原因？", "pos": "n.", "example": { "zh": "找到原因以后，问题就容易解决了。", "pinyin": "zhǎo dào yuán yīn yǐ hòu， wèn tí jiù róng yì jiě jué le。", "en": "Once you find the cause, the problem becomes easy to solve." } },
+    { "hanzi": "生活", "pinyin": "shēng huó", "meaning": "life; live", "hint": "Covers daily living, lifestyle, and routines.", "pos": "n./v.", "example": { "zh": "积极的态度能让生活更愉快。", "pinyin": "jī jí de tài du néng ràng shēng huó gèng yú kuài。", "en": "A positive attitude can make life much more pleasant." } },
+    { "hanzi": "积极", "pinyin": "jī jí", "meaning": "positive; proactive; enthusiastic", "hint": "Describes an upbeat, proactive mindset.", "pos": "adj.", "example": { "zh": "她平时非常积极，总是主动帮大家。", "pinyin": "tā píng shí fēi cháng jī jí， zǒng shì zhǔ dòng bāng dà jiā。", "en": "She is usually very proactive and always helps everyone." } },
+    { "hanzi": "及时", "pinyin": "jí shí", "meaning": "timely; in time", "hint": "Placed before verbs: 及时联系, 及时解决.", "pos": "adj./adv.", "example": { "zh": "谢谢你及时提醒我带材料。", "pinyin": "xiè xie nǐ jí shí tí xǐng wǒ dài cái liào。", "en": "Thank you for reminding me in time to bring the materials." } },
+    { "hanzi": "寄", "pinyin": "jì", "meaning": "mail; send (a letter or parcel)", "hint": "Pattern: 给 + someone + 寄 + item.", "pos": "v.", "example": { "zh": "我给老朋友寄了一份家乡的特产。", "pinyin": "wǒ gěi lǎo péng you jì le yí fèn jiā xiāng de tè chǎn。", "en": "I mailed a hometown specialty to an old friend." } },
+    { "hanzi": "继续", "pinyin": "jì xù", "meaning": "continue; keep going", "hint": "Followed by a verb: 继续学习, 继续努力.", "pos": "v.", "example": { "zh": "休息十分钟以后，我们继续讨论。", "pinyin": "xiū xi shí fēn zhōng yǐ hòu， wǒ men jì xù tǎo lùn。", "en": "After a ten-minute break, we will continue the discussion." } },
+    { "hanzi": "家具", "pinyin": "jiā jù", "meaning": "furniture", "hint": "Collective noun for tables, chairs, sofas, etc.", "pos": "n.", "example": { "zh": "新房子里的家具简单又舒服。", "pinyin": "xīn fáng zi lǐ de jiā jù jiǎn dān yòu shū fu。", "en": "The furniture in the new apartment is simple and comfortable." } },
+    { "hanzi": "加油站", "pinyin": "jiā yóu zhàn", "meaning": "gas station", "hint": "Literally “add-oil station.”", "pos": "n.", "example": { "zh": "前面两公里就有一个加油站。", "pinyin": "qián miàn liǎng gōng lǐ jiù yǒu yí gè jiā yóu zhàn。", "en": "There is a gas station two kilometers ahead." } },
+    { "hanzi": "假", "pinyin": "jiǎ", "meaning": "fake; false", "hint": "Opposite of 真 (real/true); read jià in 放假.", "pos": "adj.", "example": { "zh": "网上的消息要仔细判断，别相信假消息。", "pinyin": "wǎng shàng de xiāo xi yào zǐ xì pàn duàn， bié xiāng xìn jiǎ xiāo xi。", "en": "Judge online news carefully and do not trust false reports." } },
+    { "hanzi": "减少", "pinyin": "jiǎn shǎo", "meaning": "reduce; decrease", "hint": "Opposite of 增加 (increase).", "pos": "v.", "example": { "zh": "按时休息能有效减少工作压力。", "pinyin": "àn shí xiū xi néng yǒu xiào jiǎn shǎo gōng zuò yā lì。", "en": "Resting on schedule can effectively reduce work stress." } },
+    { "hanzi": "建议", "pinyin": "jiàn yì", "meaning": "suggest; suggestion", "hint": "Works as verb (“I suggest…”) or noun (“good advice”).", "pos": "v./n.", "example": { "zh": "我建议先听听大家的意见。", "pinyin": "wǒ jiàn yì xiān tīng ting dà jiā de yì jiàn。", "en": "I suggest listening to everyone’s opinions first." } },
+    { "hanzi": "将来", "pinyin": "jiāng lái", "meaning": "future; in the future", "hint": "Refers to the coming years or career ahead.", "pos": "n.", "example": { "zh": "关于将来，她已经有了一个清楚的计划。", "pinyin": "guān yú jiāng lái， tā yǐ jīng yǒu le yí gè qīng chu de jì huà。", "en": "Regarding the future, she already has a clear plan." } },
+    { "hanzi": "降低", "pinyin": "jiàng dī", "meaning": "lower; reduce; drop", "hint": "Applies to prices, temperature, or costs.", "pos": "v.", "example": { "zh": "今天风很大，温度一下子降低了不少。", "pinyin": "jīn tiān fēng hěn dà， wēn dù yí xià zi jiàng dī le bù shǎo。", "en": "It is very windy today, and the temperature dropped quite a bit all at once." } },
+    { "hanzi": "交", "pinyin": "jiāo", "meaning": "hand in; pay; make (friends)", "hint": "Common in 交作业 (hand in homework) and 交朋友 (make friends).", "pos": "v.", "example": { "zh": "这份表格星期五以前要交给经理。", "pinyin": "zhè fèn biǎo gé xīng qī wǔ yǐ qián yào jiāo gěi jīng lǐ。", "en": "This form must be handed in to the manager before Friday." } },
+    { "hanzi": "骄傲", "pinyin": "jiāo ào", "meaning": "proud; arrogant", "hint": "Can be positive (为你感到骄傲) or cautionary (别太骄傲).", "pos": "adj.", "example": { "zh": "取得一点儿成绩，千万不要骄傲。", "pinyin": "qǔ dé yì diǎn er chéng jì， qiān wàn bú yào jiāo ào。", "en": "After achieving a bit of success, never become arrogant." } },
+    { "hanzi": "接受", "pinyin": "jiē shòu", "meaning": "accept", "hint": "Pair with 接受建议 (accept a suggestion) or 接受邀请.", "pos": "v.", "example": { "zh": "他很愉快地接受了大家的建议。", "pinyin": "tā hěn yú kuài de jiē shòu le dà jiā de jiàn yì。", "en": "He cheerfully accepted everyone’s suggestion." } },
+    { "hanzi": "节", "pinyin": "jié", "meaning": "festival; class period; section", "hint": "一节课 (one class period), 节日 (festival).", "pos": "n./m.", "example": { "zh": "今天下午我们有两节汉语课。", "pinyin": "jīn tiān xià wǔ wǒ men yǒu liǎng jié hàn yǔ kè。", "en": "We have two Mandarin classes this afternoon." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l10-g1",
+      "title": "However / only: 不过",
+      "formula": "Clause 1，不过 + gentle qualification",
+      "summary": "不过 adds a mild contrast or practical exception (“however / though”), softer in tone than 但是.",
+      "examples": [
+        { "zh": "这份工作有点儿忙，不过确实很有意思。", "pinyin": "zhè fèn gōng zuò yǒu diǎn er máng， bú guò què shí hěn yǒu yì si。", "en": "This job is a bit busy, though it really is very interesting." },
+        { "zh": "我们可以去爬山，不过得早点儿出发。", "pinyin": "wǒ men kě yǐ qù pá shān， bú guò děi zǎo diǎn er chū fā。", "en": "We can go hiking, though we need to set off early." }
+      ]
+    },
+    {
+      "id": "hsk4-l10-g2",
+      "title": "Indeed / really: 确实",
+      "formula": "Subject + 确实 + Adjective / Verb",
+      "summary": "确实 confirms that a remark or observation is genuinely true (“indeed / really”).",
+      "examples": [
+        { "zh": "这种积极的生活方式确实让人开心。", "pinyin": "zhè zhǒng jī jí de shēng huó fāng shì què shí ràng rén kāi xīn。", "en": "This positive lifestyle really does make people happy." },
+        { "zh": "仔细总结以后，效果确实好了很多。", "pinyin": "zǐ xì zǒng jié yǐ hòu， xiào guǒ què shí hǎo le hěn duō。", "en": "After summarizing carefully, the result really was much better." }
+      ]
+    },
+    {
+      "id": "hsk4-l10-g3",
+      "title": "In someone’s view: 在…看来",
+      "formula": "在 + Person + 看来，+ opinion",
+      "summary": "在…看来 introduces a personal viewpoint (“in my view / from …’s perspective”).",
+      "examples": [
+        { "zh": "在我看来，健康和开心就是最大的幸福。", "pinyin": "zài wǒ kàn lái， jiàn kāng hé kāi xīn jiù shì zuì dà de xìng fú。", "en": "In my view, health and happiness are the greatest blessing." },
+        { "zh": "在很多年轻人看来，积累经验比高工资更重要。", "pinyin": "zài hěn duō nián qīng rén kàn lái， jī lěi jīng yàn bǐ gāo gōng zī gèng zhòng yào。", "en": "In the view of many young people, building experience matters more than high pay." }
+      ]
+    },
+    {
+      "id": "hsk4-l10-g4",
+      "title": "Because of / due to: 由于",
+      "formula": "由于 + cause，因此 / 所以 + result",
+      "summary": "由于 introduces a reason at the start of a sentence (“due to / because of”), often pairing with 因此 in polished speech or writing.",
+      "examples": [
+        { "zh": "由于大家积极配合，任务提前完成了。", "pinyin": "yóu yú dà jiā jī jí pèi hé， rèn wu tí qián wán chéng le。", "en": "Because everyone cooperated proactively, the task finished early." },
+        { "zh": "由于天气变冷，晚上散步的人减少了。", "pinyin": "yóu yú tiān qì biàn lěng， wǎn shang sàn bù de rén jiǎn shǎo le。", "en": "Because the weather turned cold, fewer people went walking at night." }
+      ]
+    },
+    {
+      "id": "hsk4-l10-g5",
+      "title": "For example: 比如",
+      "formula": "General point，比如 + concrete example(s)",
+      "summary": "比如 (and the slightly more formal 例如) introduces concrete examples to clarify a general statement.",
+      "examples": [
+        { "zh": "我喜欢很多运动，比如游泳、爬山和打球。", "pinyin": "wǒ xǐ huan hěn duō yùn dòng， bǐ rú yóu yǒng、 pá shān hé dǎ qiú。", "en": "I enjoy many sports—for example, swimming, hiking, and ball games." },
+        { "zh": "很多小事都能让人快乐，比如收到老朋友寄来的信。", "pinyin": "hěn duō xiǎo shì dōu néng ràng rén kuài lè， bǐ rú shōu dào lǎo péng you jì lái de xìn。", "en": "Many small things bring joy—for example, receiving a letter mailed by an old friend." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "假 (jiǎ fake) vs. 假 (jià vacation)",
+    "tipBody": "假消息。放寒假。",
+    "tipAudioText": "假消息。放寒假。",
+    "tipAudioPinyin": "Jiǎ xiāoxi. Fàng hánjià.",
+    "tipAudioEnglish": "False news. Have winter vacation.",
+    "items": [
+      { "id": "hsk4-l10-sound1", "label": "false news", "badge": "1", "chinese": "假消息", "pinyin": "jiǎ xiāo xi", "meaning": "false news", "hint": "假 is third tone (jiǎ) when meaning fake/false." },
+      { "id": "hsk4-l10-sound2", "label": "winter break", "badge": "2", "chinese": "放寒假", "pinyin": "fàng hán jià", "meaning": "winter vacation", "hint": "假 is fourth tone (jià) when meaning holiday/vacation." },
+      { "id": "hsk4-l10-sound3", "label": "indeed", "badge": "3", "chinese": "确实", "pinyin": "què shí", "meaning": "indeed; really", "hint": "Drop cleanly on 确 (4th) then rise on 实 (2nd)." }
+    ]
+  },
+  "pattern": {
+    "formula": "在 + Person + 看来，+ value，比如 + example",
+    "slots": [
+      { "id": "person", "label": "Whose view?", "options": [{ "zh": "我", "pinyin": "wǒ", "en": "my" }, { "zh": "很多人", "pinyin": "hěn duō rén", "en": "many people’s" }] },
+      { "id": "value", "label": "What makes a good day?", "options": [{ "zh": "生活简单就很幸福", "pinyin": "shēng huó jiǎn dān jiù hěn xìng fú", "en": "a simple life is already happy" }, { "zh": "保持积极态度最关键", "pinyin": "bǎo chí jī jí tài du zuì guān jiàn", "en": "keeping a positive attitude is key" }] }
+    ],
+    "zhTemplate": "在{person}看来，{value}。",
+    "pinyinTemplate": "zài {person} kàn lái， {value}。",
+    "enTemplate": "In {person} view, {value}.",
+    "noteTitle": "Frame opinions naturally",
+    "noteBody": "Wrap the speaker inside 在…看来 before sharing a calm, thoughtful judgment."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Talking about a happiness survey",
+      "setting": "Lin An shares a short survey she read this morning.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "我今天看到一项调查，问大家幸福的标准是什么。", "pinyin": "wǒ jīn tiān kàn dào yí xiàng diào chá， wèn dà jiā xìng fú de biāo zhǔn shì shén me。", "english": "I saw a survey today asking everyone what their standard of happiness is." },
+        { "speaker": "You", "chinese": "在我看来，幸福不是钱越多越好，比如身体健康、朋友在身边就很好。", "pinyin": "zài wǒ kàn lái， xìng fú bú shì qián yuè duō yuè hǎo， bǐ rú shēn tǐ jiàn kāng、 péng you zài shēn biān jiù hěn hǎo。", "english": "In my view, happiness is not just the more money the better—for example, good health and friends nearby are already wonderful.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "确实如此。不过，由于生活节奏快，很多人平时太少放松了。", "pinyin": "què shí rú cǐ。 bú guò， yóu yú shēng huó jié zòu kuài， hěn duō rén píng shí tài shǎo fàng sōng le。", "english": "Indeed. However, due to the fast pace of life, many people relax far too little." },
+        { "speaker": "You", "chinese": "是啊，我们应该重视休息，积极寻找减少压力的方法。", "pinyin": "shì a， wǒ men yīng gāi zhòng shì xiū xi， jī jí xún zhǎo jiǎn shǎo yā lì de fāng fǎ。", "english": "Yes—we should value rest and actively look for ways to reduce stress.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Accepting helpful feedback",
+      "setting": "Gao Ming and you wrap up a study review.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "你总结的重点非常清楚，我完全接受你的建议。", "pinyin": "nǐ zǒng jié de zhòng diǎn fēi cháng qīng chu， wǒ wán quán jiē shòu nǐ de jiàn yì。", "english": "The key points you summarized are very clear—I completely accept your suggestions." },
+        { "speaker": "You", "chinese": "谢谢，大家互相交朋友、一起交流，进步确实更快。", "pinyin": "xiè xie， dà jiā hù xiāng jiāo péng you、 yì qǐ jiāo liú， jìn bù què shí gèng kuài。", "english": "Thanks—making friends and sharing ideas together really makes progress faster.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "对，不过今天还有两节课，咱们先休息十分钟再继续吧。", "pinyin": "duì， bú guò jīn tiān hái yǒu liǎng jié kè， zán men xiān xiū xi shí fēn zhōng zài jì xù ba。", "english": "Right, though we still have two classes today—let us rest ten minutes before continuing." },
+        { "speaker": "You", "chinese": "好主意，我也顺便把表格及时交给老师。", "pinyin": "hǎo zhǔ yi， wǒ yě shùn biàn bǎ biǎo gé jí shí jiāo gěi lǎo shī。", "english": "Great idea—I will also hand the form in to the teacher in time.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "我今天看到一项调查，问大家幸福的标准是什么。", "pinyin": "wǒ jīn tiān kàn dào yí xiàng diào chá， wèn dà jiā xìng fú de biāo zhǔn shì shén me。", "english": "I saw a survey today asking everyone what their standard of happiness is." },
+    { "speaker": "You", "chinese": "在我看来，幸福不是钱越多越好，比如身体健康、朋友在身边就很好。", "pinyin": "zài wǒ kàn lái， xìng fú bú shì qián yuè duō yuè hǎo， bǐ rú shēn tǐ jiàn kāng、 péng you zài shēn biān jiù hěn hǎo。", "english": "In my view, happiness is not just the more money the better—for example, good health and friends nearby are already wonderful.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "确实如此。不过，由于生活节奏快，很多人平时太少放松了。", "pinyin": "què shí rú cǐ。 bú guò， yóu yú shēng huó jié zòu kuài， hěn duō rén píng shí tài shǎo fàng sōng le。", "english": "Indeed. However, due to the fast pace of life, many people relax far too little." },
+    { "speaker": "You", "chinese": "是啊，我们应该重视休息，积极寻找减少压力的方法。", "pinyin": "shì a， wǒ men yīng gāi zhòng shì xiū xi， jī jí xún zhǎo jiǎn shǎo yā lì de fāng fǎ。", "english": "Yes—we should value rest and actively look for ways to reduce stress.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l10-b1", "prompt": "Say: In my view, health is the most important.", "english": "In my view, health is the most important.", "tokens": [{ "zh": "在我看来，", "pinyin": "zài wǒ kàn lái，" }, { "zh": "健康", "pinyin": "jiàn kāng" }, { "zh": "是", "pinyin": "shì" }, { "zh": "最重要的。", "pinyin": "zuì zhòng yào de。" }], "answerOrder": [0, 1, 2, 3], "explanation": "在我看来 frames a personal opinion." },
+    { "id": "hsk4-l10-b2", "prompt": "Say: Because the weather turned cold, fewer people walked outside.", "english": "Because the weather turned cold, fewer people walked outside.", "tokens": [{ "zh": "由于天气变冷，", "pinyin": "yóu yú tiān qì biàn lěng，" }, { "zh": "散步的人", "pinyin": "sàn bù de rén" }, { "zh": "减少了", "pinyin": "jiǎn shǎo le" }, { "zh": "不少。", "pinyin": "bù shǎo。" }], "answerOrder": [0, 1, 2, 3], "explanation": "由于 states the cause before the result 减少了不少." },
+    { "id": "hsk4-l10-b3", "prompt": "Say: Your suggestion really does make sense.", "english": "Your suggestion really does make sense.", "tokens": [{ "zh": "你的建议", "pinyin": "nǐ de jiàn yì" }, { "zh": "确实", "pinyin": "què shí" }, { "zh": "很有", "pinyin": "hěn yǒu" }, { "zh": "好处。", "pinyin": "hǎo chu。" }], "answerOrder": [0, 1, 2, 3], "explanation": "确实 confirms that the suggestion genuinely brings benefits." },
+    { "id": "hsk4-l10-b4", "prompt": "Say: This shop is a bit far, though the dishes are great.", "english": "This shop is a bit far, though the dishes are great.", "tokens": [{ "zh": "这家餐厅有点儿远，", "pinyin": "zhè jiā cān tīng yǒu diǎn er yuǎn，" }, { "zh": "不过", "pinyin": "bú guò" }, { "zh": "菜", "pinyin": "cài" }, { "zh": "真棒。", "pinyin": "zhēn bàng。" }], "answerOrder": [0, 1, 2, 3], "explanation": "不过 adds a gentle contrast." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l10-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the phrase that frames “in my view.”", "sentenceBefore": "", "sentenceAfter": "，积极的态度比什么都重要。", "englishHint": "In my view, a positive attitude matters more than anything.", "options": [{ "text": "在我看来", "explanation": "在…看来 cleanly introduces a personal perspective." }, { "text": "由于", "explanation": "由于 introduces a cause, not a viewpoint." }, { "text": "比如", "explanation": "比如 introduces examples." }], "answer": 0 },
+    { "id": "hsk4-l10-e2", "kind": "fill-blank", "badge": "Vocabulary", "prompt": "Choose the verb meaning “accept.”", "sentenceBefore": "他很愉快地", "sentenceAfter": "了大家的建议。", "englishHint": "He cheerfully accepted everyone’s suggestion.", "options": [{ "text": "寄", "explanation": "寄 means to mail." }, { "text": "接受", "explanation": "接受建议 means accept a suggestion." }, { "text": "降低", "explanation": "降低 means lower." }], "answer": 1 },
+    { "id": "hsk4-l10-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. What is the focus of the meeting?", "audioText": "这次会议的重点是怎么减少压力。", "options": [{ "text": "Buying new furniture", "explanation": "Furniture is not mentioned." }, { "text": "Finding a gas station", "explanation": "A gas station is not mentioned." }, { "text": "How to reduce stress", "explanation": "重点是怎么减少压力 means the focus is how to reduce stress." }], "answer": 2 },
+    { "id": "hsk4-l10-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. When must the form be handed in?", "audioText": "这份表格星期五以前要交给经理。", "options": [{ "text": "Before Friday", "explanation": "星期五以前要交给经理 means hand it in before Friday." }, { "text": "Next winter break", "explanation": "Winter break is not mentioned." }, { "text": "After two classes", "explanation": "Classes are not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l10-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks what simple things make you feel happy.", "speakerLine": "你觉得平时什么事最让你开心？", "englishHint": "Give an example with 比如.", "options": [{ "text": "加油站在前面。", "explanation": "A gas station does not answer the question." }, { "text": "很简单，比如和老朋友一起喝茶聊天。", "explanation": "Natural example using 比如." }, { "text": "不要骄傲。", "explanation": "Telling them not to be arrogant does not fit." }], "answer": 1 },
+    { "id": "hsk4-l10-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A classmate asks if they should rest before continuing to study.", "speakerLine": "我已经学了两个小时了，有点儿累。", "englishHint": "Suggest taking a break first, then continuing.", "options": [{ "text": "这是假新闻。", "explanation": "Unrelated to studying." }, { "text": "家具很贵。", "explanation": "Furniture is unrelated." }, { "text": "我建议先休息十分钟，然后继续学习。", "explanation": "Helpful advice using 建议 and 继续." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l10-q1", "prompt": "What does 在我看来 mean?", "options": [{ "text": "In my view / from my perspective", "explanation": "在…看来 frames a personal opinion." }, { "text": "Because of me", "explanation": "Because of is 由于." }, { "text": "For example", "explanation": "For example is 比如 or 例如." }], "answer": 0 },
+    { "id": "hsk4-l10-q2", "prompt": "Which sentence uses 由于 correctly?", "options": [{ "text": "由于结果很好，我准备了。", "explanation": "Put the cause after 由于, not the result." }, { "text": "由于下雨，活动换到教室里了。", "explanation": "由于下雨 states the cause cleanly." }, { "text": "我由于你。", "explanation": "由于 is a preposition/conjunction, not a verb." }], "answer": 1 },
+    { "id": "hsk4-l10-q3", "prompt": "What is the pronunciation of 假 in 假新闻 (false news)?", "options": [{ "text": "jià", "explanation": "jià means vacation/holiday." }, { "text": "jiā", "explanation": "jiā is 加 or 家." }, { "text": "jiǎ", "explanation": "Third tone jiǎ means fake/false." }], "answer": 2 },
+    { "id": "hsk4-l10-q4", "prompt": "Which word is the opposite of 减少 (reduce)?", "options": [{ "text": "提高 / 多起来", "explanation": "Reducing is the opposite of increasing." }, { "text": "降低", "explanation": "降低 also means to lower." }, { "text": "放弃", "explanation": "放弃 means to give up." }], "answer": 0 },
+    { "id": "hsk4-l10-q5", "prompt": "What does 及时 mean in 谢谢你及时告诉我？", "options": [{ "text": "Too late", "explanation": "Too late is 来不及." }, { "text": "In time / promptly", "explanation": "及时 means timely / right when needed." }, { "text": "In the future", "explanation": "Future is 将来." }], "answer": 1 },
+    { "id": "hsk4-l10-q6", "prompt": "Which measure word is used for class periods (两___汉语课)?", "options": [{ "text": "份", "explanation": "份 is for gifts, jobs, or documents." }, { "text": "遍", "explanation": "遍 counts complete times through." }, { "text": "节", "explanation": "节 is the measure word for class periods." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "由", "pinyin": "yóu", "meaning": "from; due to; by", "focus": "Clean box 田 with its central vertical rising above the top bar.", "strokeNote": "Left wall, top-right wall, middle horizontal, rising center vertical, then close the bottom.", "paths": ["M42 64 L42 166", "M42 66 L158 66 L158 166", "M44 114 L156 114", "M100 26 L100 162", "M42 164 L158 164"] },
+    { "hanzi": "交", "pinyin": "jiāo", "meaning": "hand in; exchange; make friends", "focus": "Top dot and bar over balanced spreading strokes and crossed legs.", "strokeNote": "Dot, wide bar, left flick, right dot, then broad crossing left and right legs.", "paths": ["M96 24 L104 42", "M32 54 L168 54", "M76 68 L42 104", "M122 68 L156 104", "M130 92 L44 170", "M68 94 L164 170"] },
+    { "hanzi": "节", "pinyin": "jié", "meaning": "festival; section; class period", "focus": "Grass radical 艹 perched cleanly over 卩.", "strokeNote": "Write 艹 compactly at the top, then the broad horizontal-turn hook and long vertical of 卩.", "paths": ["M32 54 L168 54", "M72 28 L72 72", "M128 28 L128 72", "M54 92 L152 92 L144 148 L124 134", "M90 94 L90 176"] },
+    { "hanzi": "目", "pinyin": "mù", "meaning": "eye; goal; item", "focus": "Tall upright rectangle divided into three even spaces.", "strokeNote": "Keep both inner bars evenly spaced and close the bottom bar last.", "paths": ["M56 32 L56 168", "M56 34 L144 34 L144 168", "M58 78 L142 78", "M58 122 L142 122", "M56 166 L144 166"] }
+  ],
+  "phrases": [
+    { "chinese": "在我看来，健康和开心就是最大的幸福。", "pinyin": "zài wǒ kàn lái， jiàn kāng hé kāi xīn jiù shì zuì dà de xìng fú。", "english": "In my view, health and happiness are the greatest blessing.", "context": "Share a calm personal perspective." },
+    { "chinese": "你的建议确实很有好处，我完全接受。", "pinyin": "nǐ de jiàn yì què shí hěn yǒu hǎo chu， wǒ wán quán jiē shòu。", "english": "Your suggestion really is helpful—I completely accept it.", "context": "Respond warmly to constructive advice." }
+  ],
+  "steps": [
+    { "id": "hsk4-l10-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 假 (jiǎ) and 假 (jià) and practise 确实." },
+    { "id": "hsk4-l10-words", "kind": "words", "title": "Words for viewpoints", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l10-grammar", "kind": "grammar", "title": "Views, causes & examples", "eyebrow": "3 · Guided practice", "intro": "Master 不过, 确实, 在…看来, 由于, and 比如." },
+    { "id": "hsk4-l10-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Frame personal standards with 在…看来." },
+    { "id": "hsk4-l10-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l10-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l10-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l10-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l10-challenge", "kind": "challenge", "title": "Lesson 10 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

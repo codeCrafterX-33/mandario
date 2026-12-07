@@ -1,0 +1,200 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-guiding-young-learners",
+  "number": 15,
+  "unitNumber": 4,
+  "title": "Encouraging someone to grow",
+  "chinese": "耐心的引导",
+  "pinyin": "nài xīn de yǐn dǎo",
+  "minutes": 45,
+  "color": "amber",
+  "defaultPinyin": true,
+  "subtitle": "Talk about learning, teaching, and growing good habits: encourage effort, give gentle reminders, and celebrate steady progress.",
+  "goals": [
+    "Express sudden recall with 想起来 and everyday handling with 弄.",
+    "Give strong, caring reminders with 千万.",
+    "Use 来 as a substitute action verb and 左右 for approximate numbers."
+  ],
+  "words": [
+    { "hanzi": "弄", "pinyin": "nòng", "meaning": "do; handle; make; get (something into a state)", "hint": "Versatile everyday verb: 弄清楚, 弄错了, 弄干净.", "pos": "v.", "example": { "zh": "先把基础语法弄清楚，再做练习。", "pinyin": "xiān bǎ jī chǔ yǔ fǎ nòng qīng chu， zài zuò liàn xí。", "en": "Get the basic grammar clear first, then do the exercises." } },
+    { "hanzi": "千万", "pinyin": "qiān wàn", "meaning": "be sure to; by all means; never (with 别/不要)", "hint": "Used for earnest reminders or warnings: 千万别忘了.", "pos": "adv.", "example": { "zh": "考试的时候千万不要太粗心。", "pinyin": "kǎo shì de shí hou qiān wàn bú yào tài cū xīn。", "en": "During an exam, be sure never to be too careless." } },
+    { "hanzi": "左右", "pinyin": "zuǒ yòu", "meaning": "around; approximately; about", "hint": "Placed AFTER a number or time: 十点左右, 二十个左右.", "pos": "n.", "example": { "zh": "每天花二十分钟左右预习新课就够了。", "pinyin": "měi tiān huā èr shí fēn zhōng zuǒ yòu yù xí xīn kè jiù gòu le。", "en": "Spending around twenty minutes a day previewing new lessons is enough." } },
+    { "hanzi": "教育", "pinyin": "jiào yù", "meaning": "educate; education", "hint": "Works as both noun (家庭教育) and verb (教育孩子).", "pos": "n./v.", "example": { "zh": "好的教育需要表扬，也需要耐心。", "pinyin": "hǎo de jiào yù xū yào biǎo yáng， yě xū yào nài xīn。", "en": "Good education needs praise as well as patience." } },
+    { "hanzi": "儿童", "pinyin": "ér tóng", "meaning": "children", "hint": "Slightly more formal than 孩子; common in 儿童节.", "pos": "n.", "example": { "zh": "这家书店专门为儿童准备了一个阅读角。", "pinyin": "zhè jiā shū diàn zhuān mén wèi ér tóng zhǔn bèi le yí gè yuè dú jiǎo。", "en": "This bookstore specially prepared a reading corner for children." } },
+    { "hanzi": "表扬", "pinyin": "biǎo yáng", "meaning": "praise; commend", "hint": "Opposite of 批评 (criticize).", "pos": "v.", "example": { "zh": "老师表扬了他这学期认真的学习态度。", "pinyin": "lǎo shī biǎo yáng le tā zhè xué qī rèn zhēn de xué xí tài du。", "en": "The teacher praised his conscientious study attitude this semester." } },
+    { "hanzi": "批评", "pinyin": "pī píng", "meaning": "criticize; criticism", "hint": "Opposite of 表扬 (praise).", "pos": "v./n.", "example": { "zh": "孩子做错了事，耐心地说比直接批评更有效。", "pinyin": "hái zi zuò cuò le shì， nài xīn de shuō bǐ zhí jiē pī píng gèng yǒu xiào。", "en": "When a child makes a mistake, talking patiently works better than direct criticism." } },
+    { "hanzi": "养成", "pinyin": "yǎng chéng", "meaning": "cultivate; form (a habit)", "hint": "Standard collocation: 养成…习惯.", "pos": "v.", "example": { "zh": "从小养成按时睡觉的好习惯非常重要。", "pinyin": "cóng xiǎo yǎng chéng àn shí shuì jiào de hǎo xí guàn fēi cháng zhòng yào。", "en": "Forming a good habit of sleeping on time from childhood is very important." } },
+    { "hanzi": "基础", "pinyin": "jī chǔ", "meaning": "foundation; basis", "hint": "Pair with 打好基础 (build a solid foundation).", "pos": "n.", "example": { "zh": "学好声调和常用词，才能打好基础。", "pinyin": "xué hǎo shēng diào hé cháng yòng cí， cái néng dǎ hǎo jī chǔ。", "en": "Mastering tones and common words builds a solid foundation." } },
+    { "hanzi": "学期", "pinyin": "xué qī", "meaning": "semester; school term", "hint": "这学期 (this term), 下学期 (next term).", "pos": "n.", "example": { "zh": "新学期开始了，大家都很有精神。", "pinyin": "xīn xué qī kāi shǐ le， dà jiā dōu hěn yǒu jīng shén。", "en": "The new semester has begun, and everyone is full of energy." } },
+    { "hanzi": "预习", "pinyin": "yù xí", "meaning": "preview (lessons before class)", "hint": "Contrasts with 复习 (review after class).", "pos": "v.", "example": { "zh": "上课以前先预习一下生词，听课会轻松很多。", "pinyin": "shàng kè yǐ qián xiān yù xí yí xià shēng cí， tīng kè huì qīng sōng hěn duō。", "en": "Previewing new words before class makes following the lesson much easier." } },
+    { "hanzi": "填空", "pinyin": "tián kòng", "meaning": "fill in the blanks", "hint": "Common exercise type in workbooks and exams.", "pos": "v.", "example": { "zh": "这道填空题不算难，仔细看看上下文就能选对。", "pinyin": "zhè dào tián kòng tí bú suàn nán， zǐ xì kàn kan shàng xià wén jiù néng xuǎn duì。", "en": "This fill-in-the-blank question is not hard—look closely at the context to choose right." } },
+    { "hanzi": "答案", "pinyin": "dá àn", "meaning": "answer; key", "hint": "Pair with 正确答案 (correct answer).", "pos": "n.", "example": { "zh": "做完以后再核对答案，效果更好。", "pinyin": "zuò wán yǐ hòu zài hé duì dá àn， xiào guǒ gèng hǎo。", "en": "Checking the answers after finishing gives a better result." } },
+    { "hanzi": "粗心", "pinyin": "cū xīn", "meaning": "careless; thoughtless", "hint": "Opposite of 细心 / 仔细.", "pos": "adj.", "example": { "zh": "他不是不会做，只是太粗心看错了数字。", "pinyin": "tā bú shì bú huì zuò， zhǐ shì tài cū xīn kàn cuò le shù zì。", "en": "It is not that he does not know how—he was just too careless and misread the number." } },
+    { "hanzi": "马虎", "pinyin": "mǎ hu", "meaning": "careless; sloppy", "hint": "Keep 虎 light and neutral.", "pos": "adj.", "example": { "zh": "填表格的时候不能马虎，每一项都要核对。", "pinyin": "tián biǎo gé de shí hou bù néng mǎ hu， měi yí xiàng dōu yào hé duì。", "en": "Do not be sloppy when filling out a form—check every item." } },
+    { "hanzi": "申请", "pinyin": "shēn qǐng", "meaning": "apply for; application", "hint": "Used for scholarships, schools, visas, or programs.", "pos": "v./n.", "example": { "zh": "她正在准备申请明年去北京学习的材料。", "pinyin": "tā zhèng zài zhǔn bèi shēn qǐng míng nián qù běi jīng xué xí de cái liào。", "en": "She is preparing materials to apply to study in Beijing next year." } },
+    { "hanzi": "生命", "pinyin": "shēng mìng", "meaning": "life (living existence)", "hint": "Refers to life itself rather than daily lifestyle (生活).", "pos": "n.", "example": { "zh": "森林和海洋对地球上的生命非常重要。", "pinyin": "sēn lín hé hǎi yáng duì dì qiú shang de shēng mìng fēi cháng zhòng yào。", "en": "Forests and oceans are very important to life on Earth." } },
+    { "hanzi": "生意", "pinyin": "shēng yi", "meaning": "business; trade", "hint": "Keep 意 light and neutral; 生意很好.", "pos": "n.", "example": { "zh": "这家小书店虽然不大，生意却挺好的。", "pinyin": "zhè jiā xiǎo shū diàn suī rán bú dà， shēng yi què tǐng hǎo de。", "en": "Although this little bookstore is not big, business is pretty good." } },
+    { "hanzi": "省", "pinyin": "shěng", "meaning": "save (time/money); province", "hint": "Common in 省时间 (save time) and 省钱 (save money).", "pos": "v./n.", "example": { "zh": "坐地铁过去既准时又省时间。", "pinyin": "zuò dì tiě guò qù jì zhǔn shí yòu shěng shí jiān。", "en": "Taking the subway there is both punctual and saves time." } },
+    { "hanzi": "剩", "pinyin": "shèng", "meaning": "be left over; remain", "hint": "Common in 剩下的 (the remaining…).", "pos": "v.", "example": { "zh": "离学期结束只剩一个月左右了。", "pinyin": "lí xué qī jié shù zhǐ shèng yí gè yuè zuǒ yòu le。", "en": "There is only about one month left until the end of the term." } },
+    { "hanzi": "实在", "pinyin": "shí zài", "meaning": "honest; really; indeed", "hint": "As an adverb: 实在太好了 (“really great”).", "pos": "adj./adv.", "example": { "zh": "这道题实在有点儿难，我想再问问老师。", "pinyin": "zhè dào tí shí zài yǒu diǎn er nán， wǒ xiǎng zài wèn wen lǎo shī。", "en": "This question really is a bit hard—I want to ask the teacher again." } },
+    { "hanzi": "使用", "pinyin": "shǐ yòng", "meaning": "use; make use of", "hint": "Slightly more formal than 用.", "pos": "v.", "example": { "zh": "请按照说明正确使用这台机器。", "pinyin": "qǐng àn zhào shuō míng zhèng què shǐ yòng zhè tái jī qì。", "en": "Please use this machine properly according to the instructions." } },
+    { "hanzi": "世纪", "pinyin": "shì jì", "meaning": "century", "hint": "二十一世纪 (21st century).", "pos": "n.", "example": { "zh": "二十一世纪的年轻人有很多学习机会。", "pinyin": "èr shí yī shì jì de nián qīng rén yǒu hěn duō xué xí jī huì。", "en": "Young people in the 21st century have many learning opportunities." } },
+    { "hanzi": "收", "pinyin": "shōu", "meaning": "receive; collect; put away", "hint": "Common in 收到 (receive) and 收起来 (put away).", "pos": "v.", "example": { "zh": "我刚收到了她寄来的明信片。", "pinyin": "wǒ gāng shōu dào le tā jì lái de míng xìn piàn。", "en": "I just received the postcard she mailed." } },
+    { "hanzi": "收拾", "pinyin": "shōu shi", "meaning": "tidy up; pack up", "hint": "Keep 拾 light and neutral.", "pos": "v.", "example": { "zh": "出门前先把房间收拾整齐。", "pinyin": "chū mén qián xiān bǎ fáng jiān shōu shi zhěng qí。", "en": "Tidy up the room before heading out." } },
+    { "hanzi": "受到", "pinyin": "shòu dào", "meaning": "receive (praise, welcome, influence)", "hint": "Takes abstract nouns: 受到表扬, 受到欢迎.", "pos": "v.", "example": { "zh": "他的进步受到了老师和同学们的表扬。", "pinyin": "tā de jìn bù shòu dào le lǎo shī hé tóng xué men de biǎo yáng。", "en": "His progress received praise from the teacher and classmates." } },
+    { "hanzi": "数字", "pinyin": "shù zì", "meaning": "number; digit; figure", "hint": "Refers to numerals and statistics.", "pos": "n.", "example": { "zh": "写数字的时候一定要仔细，别写错了。", "pinyin": "xiě shù zì de shí hou yí dìng yào zǐ xì， bié xiě cuò le。", "en": "Be sure to be careful when writing numbers so you do not get them wrong." } },
+    { "hanzi": "帅", "pinyin": "shuài", "meaning": "handsome; sharp; cool", "hint": "Compliment for appearance or a smooth move.", "pos": "adj.", "example": { "zh": "他打球时的动作真帅！", "pinyin": "tā dǎ qiú shí de dòng zuò zhēn shuài！", "en": "His moves when playing ball are really sharp!" } },
+    { "hanzi": "顺便", "pinyin": "shùn biàn", "meaning": "conveniently; while at it", "hint": "Placed before a verb when doing something along the way.", "pos": "adv.", "example": { "zh": "你下楼的时候，顺便把垃圾扔了吧。", "pinyin": "nǐ xià lóu de shí hou， shùn biàn bǎ lā jī rēng le ba。", "en": "When you go downstairs, toss out the trash while you are at it." } },
+    { "hanzi": "顺利", "pinyin": "shùn lì", "meaning": "smooth; without a hitch", "hint": "Common in 一切顺利 (everything goes smoothly).", "pos": "adj.", "example": { "zh": "希望你这次申请一切顺利！", "pinyin": "xī wàng nǐ zhè cì shēn qǐng yí qiè shùn lì！", "en": "Hope everything goes smoothly with your application!" } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l15-g1",
+      "title": "Recall / remember: 想起来",
+      "formula": "想起来 (+ forgotten detail / memory)",
+      "summary": "想起来 means something you had forgotten suddenly comes back to mind (“remember / recall”). Put an object between 想 and 起来 when needed: 想起这件事来.",
+      "examples": [
+        { "zh": "我刚才终于想起来她的电话号码了！", "pinyin": "wǒ gāng cái zhōng yú xiǎng qǐ lái tā de diàn huà hào mǎ le！", "en": "I finally remembered her phone number just now!" },
+        { "zh": "一看到这张照片，我就想起了小学的老师。", "pinyin": "yí kàn dào zhè zhāng zhào piàn， wǒ jiù xiǎng qǐ le xiǎo xué de lǎo shī。", "en": "As soon as I saw this photo, I recalled my elementary school teacher." }
+      ]
+    },
+    {
+      "id": "hsk4-l15-g2",
+      "title": "Handle / make / do: 弄",
+      "formula": "把 + Object + 弄 + Result (清楚, 干净, 错了)",
+      "summary": "弄 is an everyday “do-all” verb meaning “handle / make / get into a state,” most often paired with a result complement such as 弄清楚, 弄丢, or 弄干净.",
+      "examples": [
+        { "zh": "把这个语法弄明白以后，做填空题就容易了。", "pinyin": "bǎ zhè gè yǔ fǎ nòng míng bai yǐ hòu， zuò tián kòng tí jiù róng yì le。", "en": "Once you get this grammar clear, doing fill-in-the-blank questions becomes easy." },
+        { "zh": "抱歉，我刚才把答案的顺序弄错了。", "pinyin": "bào qiàn， wǒ gāng cái bǎ dá àn de shùn xù nòng cuò le。", "en": "Sorry, I got the order of the answers mixed up just now." }
+      ]
+    },
+    {
+      "id": "hsk4-l15-g3",
+      "title": "Be sure to / never: 千万",
+      "formula": "千万 + 要 / 别 / 不要 + Verb",
+      "summary": "千万 adds strong warmth and urgency to a reminder or warning (“be sure to…” / “whatever you do, never…”).",
+      "examples": [
+        { "zh": "交材料以前，千万要仔细检查一遍。", "pinyin": "jiāo cái liào yǐ qián， qiān wàn yào zǐ xì jiǎn chá yí biàn。", "en": "Before handing in the materials, be sure to check them carefully once." },
+        { "zh": "遇到不懂的地方，千万别不好意思问。", "pinyin": "yù dào bù dǒng de dì fang， qiān wàn bié bù hǎo yì si wèn。", "en": "When you hit something you do not understand, never feel shy to ask." }
+      ]
+    },
+    {
+      "id": "hsk4-l15-g4",
+      "title": "Substitute action verb: 来",
+      "formula": "让 / 由 + Person + 来 + Verb",
+      "summary": "来 can precede another verb to signal stepping in to handle an action (“let me do it / step up to…”), often after 让 or 由.",
+      "examples": [
+        { "zh": "这题有点儿难，我来给你解释一下吧。", "pinyin": "zhè tí yǒu diǎn er nán， wǒ lái gěi nǐ jiě shì yí xià ba。", "en": "This question is a bit tricky—let me explain it to you." },
+        { "zh": "收拾桌子的事让我来做吧。", "pinyin": "shōu shi zhuō zi de shì ràng wǒ lái zuò ba。", "en": "Let me handle tidying up the desk." }
+      ]
+    },
+    {
+      "id": "hsk4-l15-g5",
+      "title": "Approximately: 左右",
+      "formula": "Number + Measure Word + 左右",
+      "summary": "Placed AFTER a number or time expression, 左右 means “around / approximately / give or take.”",
+      "examples": [
+        { "zh": "每天预习十五分钟左右，效果就很好。", "pinyin": "měi tiān yù xí shí wǔ fēn zhōng zuǒ yòu， xiào guǒ jiù hěn hǎo。", "en": "Previewing for around fifteen minutes a day already works very well." },
+        { "zh": "我们大概八点左右在学校门口见面。", "pinyin": "wǒ men dà gài bā diǎn zuǒ yòu zài xué xiào mén kǒu jiàn miàn。", "en": "We will meet at the school gate around eight o’clock." }
+      ],
+      "watchOut": "Put 大约 before the number, but put 左右 AFTER the number and measure word."
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "预习 (yù xí) vs. 复习 (fù xí) and 马虎 (mǎ hu)",
+    "tipBody": "先预习。别马虎。",
+    "tipAudioText": "先预习。别马虎。",
+    "tipAudioPinyin": "Xiān yùxí. Bié mǎhu.",
+    "tipAudioEnglish": "Preview first. Do not be careless.",
+    "items": [
+      { "id": "hsk4-l15-sound1", "label": "preview", "badge": "1", "chinese": "预习", "pinyin": "yù xí", "meaning": "preview", "hint": "Drop sharply on 预 (4th) then rise on 习 (2nd)." },
+      { "id": "hsk4-l15-sound2", "label": "careless", "badge": "2", "chinese": "马虎", "pinyin": "mǎ hu", "meaning": "careless", "hint": "Dip on 马 (3rd) and keep 虎 light and neutral." },
+      { "id": "hsk4-l15-sound3", "label": "remember", "badge": "3", "chinese": "想起来", "pinyin": "xiǎng qǐ lái", "meaning": "recall", "hint": "Dip on 想 (3rd), rise on 起来." }
+    ]
+  },
+  "pattern": {
+    "formula": "千万 + 要 / 别 + careful habit，大约 / 左右",
+    "slots": [
+      { "id": "reminder", "label": "What reminder?", "options": [{ "zh": "要养成预习的习惯", "pinyin": "yào yǎng chéng yù xí de xí guàn", "en": "build the habit of previewing" }, { "zh": "别在数字上粗心", "pinyin": "bié zài shù zì shang cū xīn", "en": "do not be careless with numbers" }] },
+      { "id": "result", "label": "Why?", "options": [{ "zh": "这样能打好基础", "pinyin": "zhè yàng néng dǎ hǎo jī chǔ", "en": "that builds a solid foundation" }, { "zh": "才能顺利拿到好成绩", "pinyin": "cái néng shùn lì ná dào hǎo chéng jì", "en": "so you can smoothly get good scores" }] }
+    ],
+    "zhTemplate": "学习时千万{reminder}，{result}。",
+    "pinyinTemplate": "xué xí shí qiān wàn {reminder}， {result}。",
+    "enTemplate": "When studying, be sure to {reminder}, {result}.",
+    "noteTitle": "Give warm reminders with 千万",
+    "noteBody": "Use 千万要 for strong encouragement and 千万别 for gentle warnings."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Helping a younger student",
+      "setting": "Lin An and you talk about guiding a child through homework.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "刚才我妹妹做填空题的时候太马虎，连数字都抄错了，我真想批评她。", "pinyin": "gāng cái wǒ mèi mei zuò tián kòng tí de shí hou tài mǎ hu， lián shù zì dōu chāo cuò le， wǒ zhēn xiǎng pī píng tā。", "english": "Just now my younger sister was so careless on fill-in-the-blank questions that she even copied numbers wrong—I really felt like scolding her." },
+        { "speaker": "You", "chinese": "先别急着批评，我来陪她把这道题弄清楚吧。", "pinyin": "xiān bié jí zhe pī píng， wǒ lái péi tā bǎ zhè dào tí nòng qīng chu ba。", "english": "Do not rush to criticize—let me sit with her and get this question clear.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "好，谢谢你。其实她基础不错，就是有点儿粗心。", "pinyin": "hǎo， xiè xie nǐ。 qí shí tā jī chǔ bú cuò， jiù shì yǒu diǎn er cū xīn。", "english": "Okay, thank you. Actually her foundation is good—she is just a little careless." },
+        { "speaker": "You", "chinese": "多表扬她的进步，慢慢养成仔细检查的好习惯，千万别让她失去信心。", "pinyin": "duō biǎo yáng tā de jìn bù， màn màn yǎng chéng zǐ xì jiǎn chá de hǎo xí guàn， qiān wàn bié ràng tā shī qù xìn xīn。", "english": "Praise her progress more so she gradually forms the habit of checking carefully—never let her lose confidence.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Getting ready for a new term",
+      "setting": "Gao Ming and you prepare study materials before the semester starts.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "新学期还有一周左右就要开始了，你准备得怎么样？", "pinyin": "xīn xué qī hái yǒu yì zhōu zuǒ yòu jiù yào kāi shǐ le， nǐ zhǔn bèi de zěn me yàng？", "english": "The new semester starts in about a week—how are your preparations going?" },
+        { "speaker": "You", "chinese": "我每天预习二十分钟左右，刚才还想起来要去拿申请材料。", "pinyin": "wǒ měi tiān yù xí èr shí fēn zhōng zuǒ yòu， gāng cái hái xiǎng qǐ lái yào qù ná shēn qǐng cái liào。", "english": "I preview for about twenty minutes every day, and I just remembered I need to pick up my application documents.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "那你出去的时候顺便把房间收拾一下，省得回来太晚。", "pinyin": "nà nǐ chū qù de shí hou shùn biàn bǎ fáng jiān shōu shi yí xià， shěng de huí lái tài wǎn。", "english": "Then when you go out, tidy up the room along the way so you do not come back too late." },
+        { "speaker": "You", "chinese": "好，祝我们这学期都顺顺利利、受到更多表扬！", "pinyin": "hǎo， zhù wǒ men zhè xué qī dōu shùn shùn lì lì、 shòu dào gèng duō biǎo yáng！", "english": "Okay—wishing us both a smooth semester with lots of praise!", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "刚才我妹妹做填空题的时候太马虎，连数字都抄错了，我真想批评她。", "pinyin": "gāng cái wǒ mèi mei zuò tián kòng tí de shí hou tài mǎ hu， lián shù zì dōu chāo cuò le， wǒ zhēn xiǎng pī píng tā。", "english": "Just now my younger sister was so careless on fill-in-the-blank questions that she even copied numbers wrong—I really felt like scolding her." },
+    { "speaker": "You", "chinese": "先别急着批评，我来陪她把这道题弄清楚吧。", "pinyin": "xiān bié jí zhe pī píng， wǒ lái péi tā bǎ zhè dào tí nòng qīng chu ba。", "english": "Do not rush to criticize—let me sit with her and get this question clear.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "好，谢谢你。其实她基础不错，就是有点儿粗心。", "pinyin": "hǎo， xiè xie nǐ。 qí shí tā jī chǔ bú cuò， jiù shì yǒu diǎn er cū xīn。", "english": "Okay, thank you. Actually her foundation is good—she is just a little careless." },
+    { "speaker": "You", "chinese": "多表扬她的进步，慢慢养成仔细检查的好习惯，千万别让她失去信心。", "pinyin": "duō biǎo yáng tā de jìn bù， màn màn yǎng chéng zǐ xì jiǎn chá de hǎo xí guàn， qiān wàn bié ràng tā shī qù xìn xīn。", "english": "Praise her progress more so she gradually forms the habit of checking carefully—never let her lose confidence.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l15-b1", "prompt": "Say: Be sure never to be too careless.", "english": "Be sure never to be too careless.", "tokens": [{ "zh": "做题的时候", "pinyin": "zuò tí de shí hou" }, { "zh": "千万", "pinyin": "qiān wàn" }, { "zh": "不要", "pinyin": "bú yào" }, { "zh": "太粗心。", "pinyin": "tài cū xīn。" }], "answerOrder": [0, 1, 2, 3], "explanation": "千万不要 gives a warm, urgent reminder." },
+    { "id": "hsk4-l15-b2", "prompt": "Say: Let me help you get this question clear.", "english": "Let me help you get this question clear.", "tokens": [{ "zh": "我来", "pinyin": "wǒ lái" }, { "zh": "帮你", "pinyin": "bāng nǐ" }, { "zh": "把这道题", "pinyin": "bǎ zhè dào tí" }, { "zh": "弄清楚。", "pinyin": "nòng qīng chu。" }], "answerOrder": [0, 1, 2, 3], "explanation": "来 introduces stepping in to help, and 弄清楚 means make clear." },
+    { "id": "hsk4-l15-b3", "prompt": "Say: I finally remembered her phone number!", "english": "I finally remembered her phone number!", "tokens": [{ "zh": "我", "pinyin": "wǒ" }, { "zh": "终于", "pinyin": "zhōng yú" }, { "zh": "想起来", "pinyin": "xiǎng qǐ lái" }, { "zh": "她的号码了！", "pinyin": "tā de hào mǎ le！" }], "answerOrder": [0, 1, 2, 3], "explanation": "想起来 expresses sudden recall." },
+    { "id": "hsk4-l15-b4", "prompt": "Say: Spend around twenty minutes previewing every day.", "english": "Spend around twenty minutes previewing every day.", "tokens": [{ "zh": "每天", "pinyin": "měi tiān" }, { "zh": "花二十分钟左右", "pinyin": "huā èr shí fēn zhōng zuǒ yòu" }, { "zh": "预习", "pinyin": "yù xí" }, { "zh": "新课。", "pinyin": "xīn kè。" }], "answerOrder": [0, 1, 2, 3], "explanation": "左右 sits right after 二十分钟 to mean “around 20 minutes.”" }
+  ],
+  "exercises": [
+    { "id": "hsk4-l15-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the word that gives a strong, caring reminder.", "sentenceBefore": "出门以前，", "sentenceAfter": "别忘了带材料。", "englishHint": "Before going out, be sure not to forget your materials.", "options": [{ "text": "千万", "explanation": "千万别 means “whatever you do, do not…”" }, { "text": "左右", "explanation": "左右 goes after numbers to mean approximately." }, { "text": "顺便", "explanation": "顺便 means while you are at it." }], "answer": 0 },
+    { "id": "hsk4-l15-e2", "kind": "fill-blank", "badge": "Vocabulary", "prompt": "Choose the opposite of 批评 (criticize).", "sentenceBefore": "他的进步受到了大家的", "sentenceAfter": "。", "englishHint": "His progress received everyone’s praise.", "options": [{ "text": "马虎", "explanation": "马虎 means careless." }, { "text": "表扬", "explanation": "受到表扬 means receive praise." }, { "text": "填空", "explanation": "填空 means fill in the blanks." }], "answer": 1 },
+    { "id": "hsk4-l15-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. What should you do before class?", "audioText": "上课以前先预习一下生词，听课会轻松很多。", "options": [{ "text": "Tidy up the living room", "explanation": "Tidying is not mentioned." }, { "text": "Write down the final answers", "explanation": "Answers are not mentioned." }, { "text": "Preview new words beforehand", "explanation": "先预习一下生词 means preview new words first." }], "answer": 2 },
+    { "id": "hsk4-l15-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. How much time is left before the term ends?", "audioText": "离学期结束只剩一个月左右了。", "options": [{ "text": "About one month", "explanation": "只剩一个月左右了 means only about one month remains." }, { "text": "About ten seconds", "explanation": "Ten seconds is not mentioned." }, { "text": "Over two years", "explanation": "Two years is not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l15-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks you to mail a letter while you are walking past the post office.",
+    "speakerLine": "你一会儿去图书馆，能不能顺便帮我寄这封信？", "englishHint": "Agree warmly and say it saves you both time.", "options": [{ "text": "这里生意不好。", "explanation": "Unrelated to mailing a letter." }, { "text": "没问题，顺便的事，还能省时间呢。", "explanation": "Warm, natural reply using 顺便 and 省时间." }, { "text": "我弄丢了答案。", "explanation": "Unrelated to the request." }], "answer": 1 },
+    { "id": "hsk4-l15-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A student feels discouraged after making a careless mistake.", "speakerLine": "这道题我本来会做，结果又粗心写错了。", "englishHint": "Encourage them not to worry and to check carefully next time.", "options": [{ "text": "千万别预习。", "explanation": "Telling them not to preview is bad advice." }, { "text": "儿童节到了。", "explanation": "Children’s Day is unrelated to their mistake." }, { "text": "没关系，下次细心检查，千万别失去信心。", "explanation": "Encouraging reply using 千万." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l15-q1", "prompt": "Where does 左右 go when meaning “approximately”?", "options": [{ "text": "After the number and measure word (十点左右)", "explanation": "左右 follows the quantity: 二十分钟左右." }, { "text": "Before the subject", "explanation": "左右 does not sit before the subject." }, { "text": "Between 千万 and 别", "explanation": "It does not modify 千万." }], "answer": 0 },
+    { "id": "hsk4-l15-q2", "prompt": "What is the opposite of 预习 (preview before class)?", "options": [{ "text": "收拾", "explanation": "收拾 means tidy up." }, { "text": "复习", "explanation": "预习 is previewing before; 复习 is reviewing after." }, { "text": "申请", "explanation": "申请 means apply for." }], "answer": 1 },
+    { "id": "hsk4-l15-q3", "prompt": "What does 想起来 mean?", "options": [{ "text": "Think too much", "explanation": "Think too much is 想太多." }, { "text": "Give up an idea", "explanation": "Give up is 放弃." }, { "text": "Suddenly remember / recall", "explanation": "想起来 means something forgotten comes back to mind." }], "answer": 2 },
+    { "id": "hsk4-l15-q4", "prompt": "Which sentence uses 千万 correctly?", "options": [{ "text": "过马路的时候千万要小心。", "explanation": "千万要 + verb gives an earnest reminder." }, { "text": "我千万去了北京。", "explanation": "千万 is for reminders/advice, not past facts." }, { "text": "这本书千万贵。", "explanation": "千万 does not modify adjectives directly like 很." }], "answer": 0 },
+    { "id": "hsk4-l15-q5", "prompt": "What does 养成习惯 mean?", "options": [{ "text": "Forget a habit", "explanation": "Forget is 忘记." }, { "text": "Form / cultivate a habit", "explanation": "养成 is the standard verb for forming habits." }, { "text": "Criticize a habit", "explanation": "Criticize is 批评." }], "answer": 1 },
+    { "id": "hsk4-l15-q6", "prompt": "Which word is a synonym of 粗心 (careless)?", "options": [{ "text": "顺利", "explanation": "顺利 means smooth." }, { "text": "实在", "explanation": "实在 means honest / really." }, { "text": "马虎", "explanation": "马虎 means careless / sloppy." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "弄", "pinyin": "nòng", "meaning": "handle; do; make", "focus": "王 stacked cleanly above 廾.", "strokeNote": "Write the three bars and vertical of 王 in the top half, then the wide horizontal and two legs of 廾 below.", "paths": ["M46 40 L154 40", "M54 68 L146 68", "M100 42 L100 94", "M36 96 L164 96", "M28 130 L172 130", "M74 108 L64 146 L42 174", "M128 106 L128 174"] },
+    { "hanzi": "省", "pinyin": "shěng", "meaning": "save; province", "focus": "少 resting cleanly above 目.", "strokeNote": "Keep 少 compact with a long sweeping pie, then place 目 evenly below.", "paths": ["M100 24 L100 72", "M60 44 L40 72", "M142 42 L162 66", "M132 58 L38 116", "M64 102 L64 172", "M64 104 L138 104 L138 172", "M66 126 L136 126", "M66 148 L136 148", "M64 170 L138 170"] },
+    { "hanzi": "剩", "pinyin": "shèng", "meaning": "remain; left over", "focus": "乘 on the left paired with standing knife 刂 on the right.", "strokeNote": "Keep 乘 compact on the left; finish cleanly with the short vertical and long vertical hook of 刂.", "paths": ["M102 26 L44 42", "M36 62 L114 62", "M28 90 L118 90", "M48 70 L48 114", "M100 68 L100 112", "M76 40 L76 174", "M74 108 L30 154", "M78 112 L112 146", "M140 52 L140 132", "M166 28 L166 172 L146 156"] },
+    { "hanzi": "收", "pinyin": "shōu", "meaning": "receive; collect", "focus": "Two-stroke left hook paired with action radical 攵 on the right.", "strokeNote": "Left bent stroke and long vertical, then the four balanced strokes of 攵.", "paths": ["M42 46 L42 122 L82 104", "M76 28 L76 174", "M118 30 L96 88", "M110 64 L168 64", "M148 66 L94 168", "M108 90 L168 170"] }
+  ],
+  "phrases": [
+    { "chinese": "做题的时候千万别粗心，先把基础弄清楚。", "pinyin": "zuò tí de shí hou qiān wàn bié cū xīn， xiān bǎ jī chǔ nòng qīng chu。", "english": "Never be careless when doing exercises—get the basics clear first.", "context": "Encourage careful study habits." },
+    { "chinese": "每天预习二十分钟左右，上课会轻松很多。", "pinyin": "měi tiān yù xí èr shí fēn zhōng zuǒ yòu， shàng kè huì qīng sōng hěn duō。", "english": "Previewing for about twenty minutes a day makes class much easier.", "context": "Share a practical learning tip." }
+  ],
+  "steps": [
+    { "id": "hsk4-l15-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 预习, 马虎, and 想起来 with clear tones." },
+    { "id": "hsk4-l15-words", "kind": "words", "title": "Words for learning & care", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l15-grammar", "kind": "grammar", "title": "Recall, reminders & timing", "eyebrow": "3 · Guided practice", "intro": "Master 想起来, 弄, 千万, 来, and 左右." },
+    { "id": "hsk4-l15-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Give warm study reminders with 千万." },
+    { "id": "hsk4-l15-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l15-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l15-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l15-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l15-challenge", "kind": "challenge", "title": "Lesson 15 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

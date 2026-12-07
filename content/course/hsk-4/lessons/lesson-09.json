@@ -1,0 +1,198 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-after-the-rain",
+  "number": 9,
+  "unitNumber": 3,
+  "title": "Moving past setbacks",
+  "chinese": "风雨之后见阳光",
+  "pinyin": "fēng yǔ zhī hòu jiàn yáng guāng",
+  "minutes": 45,
+  "color": "blue",
+  "defaultPinyin": true,
+  "subtitle": "Talk about handling competition, setbacks, and persistence: ask rhetorical questions, trace outcomes, and celebrate steady effort.",
+  "goals": [
+    "Add strong rhetorical emphasis with 难道 and explain means with 通过.",
+    "Contrast expectations with 可是 and report outcomes with 结果.",
+    "Use the result complement 上 for closing, attaching, or achieving."
+  ],
+  "words": [
+    { "hanzi": "难道", "pinyin": "nán dào", "meaning": "could it really be that…?", "hint": "Used in rhetorical questions, often ending with 吗.", "pos": "adv.", "example": { "zh": "遇到一点儿困难，难道你就想放弃吗？", "pinyin": "yù dào yì diǎn er kùn nan， nán dào nǐ jiù xiǎng fàng qì ma？", "en": "Could you really want to give up just from a little difficulty?" } },
+    { "hanzi": "通过", "pinyin": "tōng guò", "meaning": "through; by means of; pass", "hint": "Works as a preposition (“through effort”) or verb (“pass an exam”).", "pos": "prep./v.", "example": { "zh": "通过不断练习，他的信心越来越强了。", "pinyin": "tōng guò bú duàn liàn xí， tā de xìn xīn yuè lái yuè qiáng le。", "en": "Through steady practice, his confidence grew stronger and stronger." } },
+    { "hanzi": "可是", "pinyin": "kě shì", "meaning": "however; but", "hint": "Slightly softer spoken contrast than 但是.", "pos": "conj.", "example": { "zh": "我本来很担心，可是结果比想象的好多了。", "pinyin": "wǒ běn lái hěn dān xīn， kě shì jié guǒ bǐ xiǎng xiàng de hǎo duō le。", "en": "I was worried at first, yet the result was much better than imagined." } },
+    { "hanzi": "结果", "pinyin": "jié guǒ", "meaning": "result; as a result", "hint": "Works as a noun (好结果) or conjunction (“as a result”).", "pos": "n./conj.", "example": { "zh": "过程比结果更能让人成长。", "pinyin": "guò chéng bǐ jié guǒ gèng néng ràng rén chéng zhǎng。", "en": "The process helps people grow even more than the result." } },
+    { "hanzi": "困难", "pinyin": "kùn nan", "meaning": "difficulty; difficult", "hint": "Pair with 遇到困难 or 克服困难.", "pos": "n./adj.", "example": { "zh": "面对困难时，勇敢一点儿很重要。", "pinyin": "miàn duì kùn nan shí， yǒng gǎn yì diǎn er hěn zhòng yào。", "en": "Being a bit braver when facing difficulties is very important." } },
+    { "hanzi": "勇敢", "pinyin": "yǒng gǎn", "meaning": "brave; courageous", "hint": "Describes stepping forward despite fear or setbacks.", "pos": "adj.", "example": { "zh": "她勇敢地站在大家面前说出了自己的想法。", "pinyin": "tā yǒng gǎn de zhàn zài dà jiā miàn qián shuō chū le zì jǐ de xiǎng fǎ。", "en": "She bravely stood before everyone and shared her thoughts." } },
+    { "hanzi": "信心", "pinyin": "xìn xīn", "meaning": "confidence; faith", "hint": "Pattern: 对…有信心 (have confidence in…).", "pos": "n.", "example": { "zh": "我对明天的比赛很有信心。", "pinyin": "wǒ duì míng tiān de bǐ sài hěn yǒu xìn xīn。", "en": "I have great confidence in tomorrow’s match." } },
+    { "hanzi": "竞争", "pinyin": "jìng zhēng", "meaning": "compete; competition", "hint": "Used for sports, jobs, or exams.", "pos": "v./n.", "example": { "zh": "合理的竞争能促使大家一起进步。", "pinyin": "hé lǐ de jìng zhēng néng cù shǐ dà jiā yì qǐ jìn bù。", "en": "Fair competition helps everyone improve together." } },
+    { "hanzi": "赢", "pinyin": "yíng", "meaning": "win", "hint": "Opposite of 输 (lose).", "pos": "v.", "example": { "zh": "只要尽力了，不管赢还是输都值得鼓掌。", "pinyin": "zhǐ yào jìn lì le， bù guǎn yíng hái shì shū dōu zhí de gǔ zhǎng。", "en": "As long as you try your best, winning or losing is equally worth applauding." } },
+    { "hanzi": "输", "pinyin": "shū", "meaning": "lose; be defeated", "hint": "Opposite of 赢 (win).", "pos": "v.", "example": { "zh": "输了一场球不要失望，下次再来。", "pinyin": "shū le yì chǎng qiú bú yào shī wàng， xià cì zài lái。", "en": "Do not be disappointed after losing one match—try again next time." } },
+    { "hanzi": "后悔", "pinyin": "hòu huǐ", "meaning": "regret", "hint": "Often paired with 别后悔 or 很后悔.", "pos": "v.", "example": { "zh": "认真努力过，以后就不会后悔。", "pinyin": "rèn zhēn nǔ lì guo， yǐ hòu jiù bú huì hòu huǐ。", "en": "Having worked conscientiously, you will not regret it later." } },
+    { "hanzi": "失望", "pinyin": "shī wàng", "meaning": "disappointed; lose hope", "hint": "Pattern: 对…感到失望.", "pos": "adj./v.", "example": { "zh": "结果虽然让人有点儿失望，但我们学到了很多。", "pinyin": "jié guǒ suī rán ràng rén yǒu diǎn er shī wàng， dàn wǒ men xué dào le hěn duō。", "en": "Although the result was a bit disappointing, we learned a lot." } },
+    { "hanzi": "过程", "pinyin": "guò chéng", "meaning": "process; course", "hint": "Common in 在…过程中 (in the process of…).", "pos": "n.", "example": { "zh": "在准备比赛的过程中，我们成了好朋友。", "pinyin": "zài zhǔn bèi bǐ sài de guò chéng zhōng， wǒ men chéng le hǎo péng you。", "en": "In the process of preparing for the contest, we became good friends." } },
+    { "hanzi": "证明", "pinyin": "zhèng míng", "meaning": "prove; proof; certificate", "hint": "Works as verb (“prove”) or noun (“certificate”).", "pos": "v./n.", "example": { "zh": "时间会证明你的努力没有白费。", "pinyin": "shí jiān huì zhèng míng nǐ de nǔ lì méi yǒu bái fèi。", "en": "Time will prove that your effort was not wasted." } },
+    { "hanzi": "光", "pinyin": "guāng", "meaning": "light; merely; used up", "hint": "As a noun: 阳光; as an adverb: 光说不做 (only talk).", "pos": "n./adv.", "example": { "zh": "光有想法不够，还要行动起来。", "pinyin": "guāng yǒu xiǎng fǎ bú gòu， hái yào xíng dòng qǐ lái。", "en": "Having ideas alone is not enough—you also need to take action." } },
+    { "hanzi": "广播", "pinyin": "guǎng bō", "meaning": "broadcast; radio", "hint": "Common in 听广播 (listen to the radio).", "pos": "n./v.", "example": { "zh": "早上我喜欢一边吃早饭一边听广播。", "pinyin": "zǎo shang wǒ xǐ huan yì biān chī zǎo fàn yì biān tīng guǎng bō。", "en": "In the morning I like listening to the radio while eating breakfast." } },
+    { "hanzi": "规定", "pinyin": "guī dìng", "meaning": "rule; regulation; stipulate", "hint": "Pair with 按照规定 (according to the rules).", "pos": "n./v.", "example": { "zh": "比赛规定每个队最多五个人。", "pinyin": "bǐ sài guī dìng měi gè duì zuì duō wǔ gè rén。", "en": "The competition rules stipulate at most five people per team." } },
+    { "hanzi": "国籍", "pinyin": "guó jí", "meaning": "nationality", "hint": "Common on official registration forms.", "pos": "n.", "example": { "zh": "请在这张表格上写清楚姓名和国籍。", "pinyin": "qǐng zài zhè zhāng biǎo gé shàng xiě qīng chu xìng míng hé guó jí。", "en": "Please write your name and nationality clearly on this form." } },
+    { "hanzi": "国际", "pinyin": "guó jì", "meaning": "international", "hint": "Used before nouns like 国际航班 or 国际比赛.", "pos": "adj.", "example": { "zh": "明年这里将举行一场国际会议。", "pinyin": "míng nián zhè lǐ jiāng jǔ xíng yì chǎng guó jì huì yì。", "en": "An international conference will be held here next year." } },
+    { "hanzi": "寒假", "pinyin": "hán jià", "meaning": "winter vacation", "hint": "Paired with 暑假 (summer vacation).", "pos": "n.", "example": { "zh": "寒假的时候我打算回老家看看。", "pinyin": "hán jià de shí hou wǒ dǎ suàn huí lǎo jiā kàn kan。", "en": "During winter vacation I plan to visit my hometown." } },
+    { "hanzi": "好处", "pinyin": "hǎo chu", "meaning": "benefit; advantage", "hint": "Pattern: 对…有好处 (be beneficial to…).", "pos": "n.", "example": { "zh": "多参加户外活动对身体很有好处。", "pinyin": "duō cān jiā hù wài huó dòng duì shēn tǐ hěn yǒu hǎo chu。", "en": "Joining outdoor activities often has great benefits for your health." } },
+    { "hanzi": "好像", "pinyin": "hǎo xiàng", "meaning": "seem; as if", "hint": "Softens a guess or impression.", "pos": "adv.", "example": { "zh": "天阴了，好像马上要下雨了。", "pinyin": "tiān yīn le， hǎo xiàng mǎ shàng yào xià yǔ le。", "en": "The sky turned overcast—it seems like it is about to rain." } },
+    { "hanzi": "号码", "pinyin": "hào mǎ", "meaning": "number (phone, room, ticket)", "hint": "Common in 电话号码 and 座位号码.", "pos": "n.", "example": { "zh": "请问你的新电话号码是多少？", "pinyin": "qǐng wèn nǐ de xīn diàn huà hào mǎ shì duō shao？", "en": "May I ask what your new phone number is?" } },
+    { "hanzi": "盒子", "pinyin": "hé zi", "meaning": "box; case", "hint": "Small or medium box for gifts, tea, or glasses.", "pos": "n.", "example": { "zh": "我把眼镜放进盒子里了。", "pinyin": "wǒ bǎ yǎn jìng fàng jìn hé zi lǐ le。", "en": "I put my glasses into the case." } },
+    { "hanzi": "厚", "pinyin": "hòu", "meaning": "thick", "hint": "Applies to books, clothes, or blankets.", "pos": "adj.", "example": { "zh": "这本词典很厚，内容特别丰富。", "pinyin": "zhè běn cí diǎn hěn hòu， nèi róng tè bié fēng fù。", "en": "This dictionary is very thick and rich in content." } },
+    { "hanzi": "怀疑", "pinyin": "huái yí", "meaning": "doubt; suspect", "hint": "Common in 别怀疑自己 (don’t doubt yourself).", "pos": "v.", "example": { "zh": "不要因为一次失败就怀疑自己的能力。", "pinyin": "bú yào yīn wèi yí cì shī bài jiù huái yí zì jǐ de néng lì。", "en": "Do not doubt your own ability because of one failure." } },
+    { "hanzi": "回忆", "pinyin": "huí yì", "meaning": "recall; memory", "hint": "Works as both verb (“recall”) and noun (“memories”).", "pos": "v./n.", "example": { "zh": "那次旅行给我们留下了美好的回忆。", "pinyin": "nà cì lǚ xíng gěi wǒ men liú xià le měi hǎo de huí yì。", "en": "That trip left us with wonderful memories." } },
+    { "hanzi": "活动", "pinyin": "huó dòng", "meaning": "activity; event; move around", "hint": "Pair with 参加活动 (join an activity).", "pos": "n./v.", "example": { "zh": "学校周末组织了很多有趣的活动。", "pinyin": "xué xiào zhōu mò zǔ zhī le hěn duō yǒu qù de huó dòng。", "en": "The school organized many interesting activities for the weekend." } },
+    { "hanzi": "火", "pinyin": "huǒ", "meaning": "fire; temper; popular", "hint": "Used for real fire, anger (发火), or trending popularity.", "pos": "n./adj.", "example": { "zh": "这首歌最近在网上特别火。", "pinyin": "zhè shǒu gē zuì jìn zài wǎng shàng tè bié huǒ。", "en": "This song has been super popular online lately." } },
+    { "hanzi": "获得", "pinyin": "huò dé", "meaning": "obtain; win; gain", "hint": "More formal than 得到: 获得成功, 获得经验.", "pos": "v.", "example": { "zh": "通过努力，她获得了这次比赛的第一名。", "pinyin": "tōng guò nǔ lì， tā huò dé le zhè cì bǐ sài de dì yī míng。", "en": "Through hard work, she won first place in this competition." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l9-g1",
+      "title": "Rhetorical emphasis: 难道",
+      "formula": "难道 + statement + 吗？",
+      "summary": "难道 turns a sentence into a rhetorical question to emphasize that the answer should be obvious (“could it really be that…?”). A positive 难道 question implies “no,” while a negative one (难道不…) implies “yes.”",
+      "examples": [
+        { "zh": "难道你忘了明天的比赛吗？", "pinyin": "nán dào nǐ wàng le míng tiān de bǐ sài ma？", "en": "Could you really have forgotten tomorrow’s match?" },
+        { "zh": "这么好的机会，难道不应该试试吗？", "pinyin": "zhè me hǎo de jī huì， nán dào bù yīng gāi shì shi ma？", "en": "With such a good chance, shouldn’t you really try?" }
+      ]
+    },
+    {
+      "id": "hsk4-l9-g2",
+      "title": "Through / by means of: 通过",
+      "formula": "通过 + method / experience，Subject + result",
+      "summary": "As a preposition, 通过 introduces the means or channel that leads to a result (“through / by means of”). As a verb, it means “pass” (通过考试).",
+      "examples": [
+        { "zh": "通过这次活动，我认识了很多新朋友。", "pinyin": "tōng guò zhè cì huó dòng， wǒ rèn shi le hěn duō xīn péng you。", "en": "Through this activity, I met many new friends." },
+        { "zh": "高明顺利通过了这次面试。", "pinyin": "gāo míng shùn lì tōng guò le zhè cì miàn shì。", "en": "Gao Ming smoothly passed this interview." }
+      ]
+    },
+    {
+      "id": "hsk4-l9-g3",
+      "title": "However / yet: 可是",
+      "formula": "Clause 1，可是 + contrasting Clause 2",
+      "summary": "可是 links two contrasting clauses in natural spoken Mandarin (“but / however”), often pairing with 虽然 or 尽管.",
+      "examples": [
+        { "zh": "比赛前我有点儿紧张，可是开始以后就冷静了。", "pinyin": "bǐ sài qián wǒ yǒu diǎn er jǐn zhāng， kě shì kāi shǐ yǐ hòu jiù lěng jìng le。", "en": "Before the contest I was a bit nervous, yet once it began I calmed down." },
+        { "zh": "他本来以为会输，可是最后竟然赢了。", "pinyin": "tā běn lái yǐ wéi huì shū， kě shì zuì hòu jìng rán yíng le。", "en": "He originally thought he would lose, yet he unexpectedly won in the end." }
+      ]
+    },
+    {
+      "id": "hsk4-l9-g4",
+      "title": "As a result: 结果",
+      "formula": "Action / Situation，结果 + outcome",
+      "summary": "As a noun, 结果 means “result.” As a conjunction between clauses, 结果 means “as a result / consequently,” often introducing an outcome that surprised the speaker.",
+      "examples": [
+        { "zh": "他没有按规定准备，结果没通过。", "pinyin": "tā méi yǒu àn guī dìng zhǔn bèi， jié guǒ méi tōng guò。", "en": "He did not prepare according to the rules, and as a result he did not pass." },
+        { "zh": "我们坚持练习了一个月，结果获得了好成绩。", "pinyin": "wǒ men jiān chí liàn xí le yí gè yuè， jié guǒ huò dé le hǎo chéng jì。", "en": "We kept practising for a month, and as a result achieved great scores." }
+      ]
+    },
+    {
+      "id": "hsk4-l9-g5",
+      "title": "Result complement: 上",
+      "formula": "Verb + 上 (+ Object)",
+      "summary": "Placed directly after a verb, 上 indicates closing, attaching, or achieving a goal: 关上窗户 (close the window), 穿上衣服 (put on clothes), 爱上跑步 (fall in love with running).",
+      "examples": [
+        { "zh": "风大了，请把窗户关上吧。", "pinyin": "fēng dà le， qǐng bǎ chuāng hu guān shang ba。", "en": "The wind picked up—please close the window." },
+        { "zh": "通过这次活动，我慢慢喜欢上爬山了。", "pinyin": "tōng guò zhè cì huó dòng， wǒ màn màn xǐ huan shang pá shān le。", "en": "Through this activity, I gradually grew fond of hiking." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "赢 (yíng) vs. 输 (shū) and 信心 (xìn xīn)",
+    "tipBody": "赢了比赛。很有信心。",
+    "tipAudioText": "赢了比赛。很有信心。",
+    "tipAudioPinyin": "Yíng le bǐsài. Hěn yǒu xìnxīn.",
+    "tipAudioEnglish": "Won the match. Very confident.",
+    "items": [
+      { "id": "hsk4-l9-sound1", "label": "win", "badge": "1", "chinese": "赢了", "pinyin": "yíng le", "meaning": "won", "hint": "Rise cleanly on 赢 (2nd tone) and keep 了 light." },
+      { "id": "hsk4-l9-sound2", "label": "confidence", "badge": "2", "chinese": "信心", "pinyin": "xìn xīn", "meaning": "confidence", "hint": "Drop on 信 (4th) then lift to high level 心 (1st)." },
+      { "id": "hsk4-l9-sound3", "label": "could it be", "badge": "3", "chinese": "难道", "pinyin": "nán dào", "meaning": "could it really be", "hint": "Rise on 难 (2nd) then fall firmly on 道 (4th)." }
+    ]
+  },
+  "pattern": {
+    "formula": "通过 + effort / channel，Subject + 获得 + result",
+    "slots": [
+      { "id": "means", "label": "Through what?", "options": [{ "zh": "每天认真练习", "pinyin": "měi tiān rèn zhēn liàn xí", "en": "daily conscientious practice" }, { "zh": "参加这次活动", "pinyin": "cān jiā zhè cì huó dòng", "en": "joining this activity" }] },
+      { "id": "result", "label": "What was gained?", "options": [{ "zh": "获得了很大信心", "pinyin": "huò dé le hěn dà xìn xīn", "en": "gained great confidence" }, { "zh": "留下了美好回忆", "pinyin": "liú xià le měi hǎo huí yì", "en": "left wonderful memories" }] }
+    ],
+    "zhTemplate": "通过{means}，我{result}。",
+    "pinyinTemplate": "tōng guò {means}， wǒ {result}。",
+    "enTemplate": "Through {means}, I {result}.",
+    "noteTitle": "Connect effort to outcome",
+    "noteBody": "Put the method after 通过 and the earned outcome in the main clause."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · After a close match",
+      "setting": "Lin An encourages you after a tough badminton game.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "刚才的比赛虽然输了一点点，可是你打得非常勇敢！", "pinyin": "gāng cái de bǐ sài suī rán shū le yì diǎn dian， kě shì nǐ dǎ de fēi cháng yǒng gǎn！", "english": "Although we lost the match by a tiny margin just now, you played very bravely!" },
+        { "speaker": "You", "chinese": "谢谢你。一开始我有点儿失望，甚至怀疑自己准备得不够。", "pinyin": "xiè xie nǐ。 yì kāi shǐ wǒ yǒu diǎn er shī wàng， shèn zhì huái yí zì jǐ zhǔn bèi de bú gòu。", "english": "Thank you. At first I felt a bit disappointed and even doubted whether I had prepared enough.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "别这么想！难道一次输赢就能证明一切吗？过程比结果更重要。", "pinyin": "bié zhè me xiǎng！ nán dào yí cì shū yíng jiù néng zhèng míng yí qiè ma？ guò chéng bǐ jié guǒ gèng zhòng yào。", "english": "Do not think like that! Could a single win or loss really prove everything? The process matters more than the outcome." },
+        { "speaker": "You", "chinese": "说得对。通过这次竞争，我反而更有信心了，不会后悔。", "pinyin": "shuō de duì。 tōng guò zhè cì jìng zhēng， wǒ fǎn ér gèng yǒu xìn xīn le， bú huì hòu huǐ。", "english": "Well said. Through this competition, I actually feel more confident and have no regrets.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Looking forward to winter break",
+      "setting": "Gao Ming and you talk about winter vacation plans.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "风好大，快把窗户关上吧。寒假你有什么打算？", "pinyin": "fēng hǎo dà， kuài bǎ chuāng hu guān shang ba。 hán jià nǐ yǒu shén me dǎ suàn？", "english": "It is so windy—hurry and close the window. What plans do you have for winter break?" },
+        { "speaker": "You", "chinese": "我打算参加一个国际交流活动，听广播说对提高口语很有好处。", "pinyin": "wǒ dǎ suàn cān jiā yí gè guó jì jiāo liú huó dòng， tīng guǎng bō shuō duì tí gāo kǒu yǔ hěn yǒu hǎo chu。", "english": "I plan to join an international exchange event—I heard on the radio it is great for improving spoken skills.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "太棒了！我把报名号码发给你，免得你到处找。", "pinyin": "tài bàng le！ wǒ bǎ bào míng hào mǎ fā gěi nǐ， miǎn de nǐ dào chù zhǎo。", "english": "Awesome! I will send you the registration number so you do not have to search everywhere." },
+        { "speaker": "You", "chinese": "太感谢了！这一定会成为一段难忘的回忆。", "pinyin": "tài gǎn xiè le！ zhè yí dìng huì chéng wéi yí duàn nán wàng de huí yì。", "english": "Thank you so much! This will surely become an unforgettable memory.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "刚才的比赛虽然输了一点点，可是你打得非常勇敢！", "pinyin": "gāng cái de bǐ sài suī rán shū le yì diǎn dian， kě shì nǐ dǎ de fēi cháng yǒng gǎn！", "english": "Although we lost the match by a tiny margin just now, you played very bravely!" },
+    { "speaker": "You", "chinese": "谢谢你。一开始我有点儿失望，甚至怀疑自己准备得不够。", "pinyin": "xiè xie nǐ。 yì kāi shǐ wǒ yǒu diǎn er shī wàng， shèn zhì huái yí zì jǐ zhǔn bèi de bú gòu。", "english": "Thank you. At first I felt a bit disappointed and even doubted whether I had prepared enough.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "别这么想！难道一次输赢就能证明一切吗？过程比结果更重要。", "pinyin": "bié zhè me xiǎng！ nán dào yí cì shū yíng jiù néng zhèng míng yí qiè ma？ guò chéng bǐ jié guǒ gèng zhòng yào。", "english": "Do not think like that! Could a single win or loss really prove everything? The process matters more than the outcome." },
+    { "speaker": "You", "chinese": "说得对。通过这次竞争，我反而更有信心了，不会后悔。", "pinyin": "shuō de duì。 tōng guò zhè cì jìng zhēng， wǒ fǎn ér gèng yǒu xìn xīn le， bú huì hòu huǐ。", "english": "Well said. Through this competition, I actually feel more confident and have no regrets.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l9-b1", "prompt": "Say: Through practice, his confidence grew.", "english": "Through practice, his confidence grew.", "tokens": [{ "zh": "通过练习，", "pinyin": "tōng guò liàn xí，" }, { "zh": "他的信心", "pinyin": "tā de xìn xīn" }, { "zh": "越来越", "pinyin": "yuè lái yuè" }, { "zh": "大了。", "pinyin": "dà le。" }], "answerOrder": [0, 1, 2, 3], "explanation": "通过练习 introduces the means before the result." },
+    { "id": "hsk4-l9-b2", "prompt": "Say: Could you really want to give up?", "english": "Could you really want to give up?", "tokens": [{ "zh": "难道", "pinyin": "nán dào" }, { "zh": "你", "pinyin": "nǐ" }, { "zh": "真的想放弃", "pinyin": "zhēn de xiǎng fàng qì" }, { "zh": "吗？", "pinyin": "ma？" }], "answerOrder": [0, 1, 2, 3], "explanation": "难道…吗？ frames a strong rhetorical question." },
+    { "id": "hsk4-l9-b3", "prompt": "Say: Please close the window.", "english": "Please close the window.", "tokens": [{ "zh": "请", "pinyin": "qǐng" }, { "zh": "把窗户", "pinyin": "bǎ chuāng hu" }, { "zh": "关上", "pinyin": "guān shang" }, { "zh": "吧。", "pinyin": "ba。" }], "answerOrder": [0, 1, 2, 3], "explanation": "关上 uses the result complement 上 to show closing completely." },
+    { "id": "hsk4-l9-b4", "prompt": "Say: We kept trying, and as a result won first place.", "english": "We kept trying, and as a result won first place.", "tokens": [{ "zh": "我们坚持努力，", "pinyin": "wǒ men jiān chí nǔ lì，" }, { "zh": "结果", "pinyin": "jié guǒ" }, { "zh": "获得了", "pinyin": "huò dé le" }, { "zh": "第一名。", "pinyin": "dì yī míng。" }], "answerOrder": [0, 1, 2, 3], "explanation": "结果 links the effort directly to the outcome." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l9-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the word that turns the sentence into a rhetorical question.", "sentenceBefore": "这么好的机会，", "sentenceAfter": "你不想试试吗？", "englishHint": "With such a good chance, don’t you really want to try?", "options": [{ "text": "难道", "explanation": "难道…吗？ creates an emphatic rhetorical question." }, { "text": "通过", "explanation": "通过 means through / by means of." }, { "text": "好像", "explanation": "好像 means seems like." }], "answer": 0 },
+    { "id": "hsk4-l9-e2", "kind": "fill-blank", "badge": "Complement", "prompt": "Choose the complement that completes “close the window.”", "sentenceBefore": "外面风很大，请把窗户关", "sentenceAfter": "。", "englishHint": "It is very windy outside; please close the window.", "options": [{ "text": "光", "explanation": "光 means light or used up." }, { "text": "上", "explanation": "关上 uses 上 as the result complement for closing." }, { "text": "厚", "explanation": "厚 means thick." }], "answer": 1 },
+    { "id": "hsk4-l9-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. What does the speaker say is beneficial?", "audioText": "多参加活动对身体很有好处。", "options": [{ "text": "Reading thick boxes", "explanation": "Boxes are not mentioned." }, { "text": "Doubting yourself", "explanation": "Doubting is not mentioned." }, { "text": "Joining activities regularly", "explanation": "多参加活动对身体很有好处 means joining activities benefits health." }], "answer": 2 },
+    { "id": "hsk4-l9-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. Where did the speaker put their glasses?", "audioText": "我把眼镜放进盒子里了。", "options": [{ "text": "Inside the case", "explanation": "放进盒子里了 means placed inside the case/box." }, { "text": "On the window", "explanation": "The window is not mentioned." }, { "text": "At the radio station", "explanation": "Radio is not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l9-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend feels disappointed after losing a match.", "speakerLine": "今天的比赛输了，我有点儿失望。", "englishHint": "Encourage them that the process matters and not to doubt themselves.", "options": [{ "text": "请写清楚国籍。", "explanation": "Asking for nationality does not fit." }, { "text": "别失望，过程比结果更重要，不要怀疑自己。", "explanation": "Supportive reply using 失望, 过程, 结果, and 怀疑." }, { "text": "这本词典很厚。", "explanation": "A thick dictionary is unrelated." }], "answer": 1 },
+    { "id": "hsk4-l9-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "Someone asks how you improved your Chinese so quickly.", "speakerLine": "你最近汉语进步这么快，是怎么做到的？", "englishHint": "Say that through listening to the radio every day, you gained confidence.", "options": [{ "text": "我寒假回家。", "explanation": "Going home does not explain the method." }, { "text": "盒子在桌子上。", "explanation": "Unrelated to study methods." }, { "text": "通过每天听广播和练习，我慢慢获得了信心。", "explanation": "Natural answer using 通过, 广播, and 获得信心." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l9-q1", "prompt": "What does 难道你忘了今天的活动吗？ imply?", "options": [{ "text": "The speaker thinks you really should not have forgotten.", "explanation": "难道…吗？ emphasizes disbelief or obviousness." }, { "text": "The speaker does not know what day it is.", "explanation": "The speaker clearly remembers the event." }, { "text": "The event was canceled.", "explanation": "Cancellation is not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l9-q2", "prompt": "Which sentence uses 通过 as a preposition meaning “by means of”?", "options": [{ "text": "他通过了考试。", "explanation": "Here 通过 is a verb meaning “passed.”" }, { "text": "通过努力，她获得了成功。", "explanation": "通过努力 means “through hard work.”" }, { "text": "请把窗户通过。", "explanation": "通过 does not mean close." }], "answer": 1 },
+    { "id": "hsk4-l9-q3", "prompt": "What is the opposite of 赢 (win)?", "options": [{ "text": "火", "explanation": "火 means fire or popular." }, { "text": "厚", "explanation": "厚 means thick." }, { "text": "输", "explanation": "输 means lose." }], "answer": 2 },
+    { "id": "hsk4-l9-q4", "prompt": "What does 光说不做 mean?", "options": [{ "text": "Only talking without taking action", "explanation": "光 as an adverb means “merely / only.”" }, { "text": "Working in bright sunlight", "explanation": "Here 光 means “only,” not sunlight." }, { "text": "Winning a competition", "explanation": "Winning is 赢." }], "answer": 0 },
+    { "id": "hsk4-l9-q5", "prompt": "Choose the sentence that uses 可是 correctly.", "options": [{ "text": "可是天气很好，所以我出门了。", "explanation": "可是 expresses contrast, not cause." }, { "text": "我本来很担心，可是结果非常好。", "explanation": "可是 cleanly contrasts worry with a great result." }, { "text": "他可是了比赛。", "explanation": "可是 is a conjunction, not a verb." }], "answer": 1 },
+    { "id": "hsk4-l9-q6", "prompt": "Which word means “memories / to recall”?", "options": [{ "text": "号码", "explanation": "号码 means number." }, { "text": "规定", "explanation": "规定 means rule." }, { "text": "回忆", "explanation": "回忆 means memories or to recall." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "光", "pinyin": "guāng", "meaning": "light; merely", "focus": "Three top strokes over a horizontal bar and two wide legs.", "strokeNote": "Center vertical, left dot, right flick, horizontal bar, left sweep, and right curved hook.", "paths": ["M100 28 L100 94", "M54 46 L76 78", "M148 44 L126 78", "M32 96 L168 96", "M84 98 L40 168", "M114 98 L114 158 L168 158 L168 134"] },
+    { "hanzi": "厚", "pinyin": "hòu", "meaning": "thick", "focus": "Cliff 厂 sheltering 日 stacked above 子.", "strokeNote": "Write 厂 first, then fit compact 日 and 子 cleanly inside.", "paths": ["M36 34 L166 34", "M42 36 L30 168", "M68 54 L68 96", "M68 56 L146 56 L144 96", "M70 76 L144 76", "M70 94 L144 94", "M72 110 L144 110 L108 130", "M108 130 L108 172 L90 158", "M52 142 L166 142"] },
+    { "hanzi": "火", "pinyin": "huǒ", "meaning": "fire", "focus": "Two side sparks framing a centered 人.", "strokeNote": "Left dot, right flick, then tall central left sweep and firm right leg.", "paths": ["M46 66 L64 98", "M154 60 L128 96", "M100 28 L92 108 L36 168", "M98 106 L166 168"] },
+    { "hanzi": "赢", "pinyin": "yíng", "meaning": "win", "focus": "Balanced upper 亡+口 over three compact lower components 月+贝+凡.", "strokeNote": "Keep the upper section compact so the three bottom components sit side by side evenly.", "paths": ["M96 22 L104 34", "M44 38 L156 38", "M60 40 L60 58 L142 58", "M56 72 L56 96", "M56 74 L144 74 L140 96", "M58 94 L142 94", "M34 112 L34 168", "M34 114 L64 114 L64 168 L54 158", "M84 114 L84 150", "M84 116 L116 116 L116 150", "M96 154 L80 172", "M106 154 L120 170", "M134 114 L134 168", "M134 116 L162 116 L162 164 L172 164"] }
+  ],
+  "phrases": [
+    { "chinese": "过程比结果更重要，不要怀疑自己。", "pinyin": "guò chéng bǐ jié guǒ gèng zhòng yào， bú yào huái yí zì jǐ。", "english": "The process matters more than the result—do not doubt yourself.", "context": "Encourage someone after a tough competition." },
+    { "chinese": "通过这次活动，我获得了很大的信心。", "pinyin": "tōng guò zhè cì huó dòng， wǒ huò dé le hěn dà de xìn xīn。", "english": "Through this activity, I gained great confidence.", "context": "Reflect on what you gained from trying something new." }
+  ],
+  "steps": [
+    { "id": "hsk4-l9-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 赢了, 信心, and 难道 with crisp tones." },
+    { "id": "hsk4-l9-words", "kind": "words", "title": "Words for resilience", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l9-grammar", "kind": "grammar", "title": "Emphasis, means & results", "eyebrow": "3 · Guided practice", "intro": "Master 难道, 通过, 可是, 结果, and complement 上." },
+    { "id": "hsk4-l9-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Connect steady effort to outcomes with 通过." },
+    { "id": "hsk4-l9-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l9-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l9-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l9-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l9-challenge", "kind": "challenge", "title": "Lesson 9 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

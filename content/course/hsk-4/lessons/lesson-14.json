@@ -1,0 +1,200 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-caring-for-earth",
+  "number": 14,
+  "unitNumber": 4,
+  "title": "Protecting where we live",
+  "chinese": "爱护环境",
+  "pinyin": "ài hù huán jìng",
+  "minutes": 45,
+  "color": "amber",
+  "defaultPinyin": true,
+  "subtitle": "Discuss everyday environmental habits: saving water and energy, cutting down waste, and explaining why small choices matter.",
+  "goals": [
+    "Express “enough” with 够 and purpose or means with 以.",
+    "Connect known facts to conclusions using 既然 and 于是.",
+    "Close casual lists naturally with 什么的."
+  ],
+  "words": [
+    { "hanzi": "够", "pinyin": "gòu", "meaning": "enough; sufficient; quite", "hint": "Can follow a verb (吃够了) or precede an adjective (够清楚).", "pos": "adj./adv.", "example": { "zh": "出门带一个水杯就够了，不用买塑料瓶。", "pinyin": "chū mén dài yí gè shuǐ bēi jiù gòu le， bú yòng mǎi sù liào píng。", "en": "Bringing one water bottle when going out is enough—no need to buy plastic bottles." } },
+    { "hanzi": "以", "pinyin": "yǐ", "meaning": "using; in order to; by", "hint": "Formal preposition/conjunction; common in 以减少浪费.", "pos": "prep./conj.", "example": { "zh": "我们可以骑自行车上班，以减少空气污染。", "pinyin": "wǒ men kě yǐ qí zì xíng chē shàng bān， yǐ jiǎn shǎo kōng qì wū rǎn。", "en": "We can bike to work in order to reduce air pollution." } },
+    { "hanzi": "既然", "pinyin": "jì rán", "meaning": "since; now that", "hint": "States an already-known fact and pairs with 就.", "pos": "conj.", "example": { "zh": "既然大家都很关心环保，我们就从身边小事做起。", "pinyin": "jì rán dà jiā dōu hěn guān xīn huán bǎo， wǒ men jiù cóng shēn biān xiǎo shì zuò qǐ。", "en": "Since everyone cares about protecting the environment, let us start with small things around us." } },
+    { "hanzi": "于是", "pinyin": "yú shì", "meaning": "consequently; so; thereupon", "hint": "Connects two sequential events where the first triggers the second.", "pos": "conj.", "example": { "zh": "超市不再免费提供塑料袋，于是大家开始自带布袋。", "pinyin": "chāo shì bú zài miǎn fèi tí gōng sù liào dài， yú shì dà jiā kāi shǐ zì dài bù dài。", "en": "Supermarkets stopped giving out free plastic bags, so everyone started bringing cloth bags." } },
+    { "hanzi": "保护", "pinyin": "bǎo hù", "meaning": "protect; safeguard", "hint": "Common in 保护环境, 保护地球, 保护森林.", "pos": "v.", "example": { "zh": "保护地球需要每一个人的努力。", "pinyin": "bǎo hù dì qiú xū yào měi yí gè rén de nǔ lì。", "en": "Protecting the Earth requires everyone’s effort." } },
+    { "hanzi": "地球", "pinyin": "dì qiú", "meaning": "the Earth", "hint": "Refers to our planet.", "pos": "n.", "example": { "zh": "地球是我们共同的家园。", "pinyin": "dì qiú shì wǒ men gòng tóng de jiā yuán。", "en": "The Earth is our shared home." } },
+    { "hanzi": "空气", "pinyin": "kōng qì", "meaning": "air; atmosphere", "hint": "Pair with 新鲜空气 (fresh air) or 空气质量.", "pos": "n.", "example": { "zh": "森林里的空气特别新鲜。", "pinyin": "sēn lín lǐ de kōng qì tè bié xīn xiān。", "en": "The air in the forest is especially fresh." } },
+    { "hanzi": "污染", "pinyin": "wū rǎn", "meaning": "pollute; pollution", "hint": "Common in 空气污染 and 减少污染.", "pos": "v./n.", "example": { "zh": "少开车、多坐地铁能有效减少空气污染。", "pinyin": "shǎo kāi chē、 duō zuò dì tiě néng yǒu xiào jiǎn shǎo kōng qì wū rǎn。", "en": "Driving less and taking the subway more effectively reduces air pollution." } },
+    { "hanzi": "节约", "pinyin": "jié yuē", "meaning": "save; conserve; economize", "hint": "Opposite of 浪费 (waste); common in 节约用水 / 用电.", "pos": "v.", "example": { "zh": "离开房间时随手关灯，能节约不少电。", "pinyin": "lí kāi fáng jiān shí suí shǒu guān dēng， néng jié yuē bù shǎo diàn。", "en": "Turning off the lights when leaving a room saves quite a bit of electricity." } },
+    { "hanzi": "浪费", "pinyin": "làng fèi", "meaning": "waste; squander", "hint": "Opposite of 节约; applies to time, water, food, or money.", "pos": "v./n.", "example": { "zh": "点菜时不要点太多，以免浪费食物。", "pinyin": "diǎn cài shí bú yào diǎn tài duō， yǐ miǎn làng fèi shí wù。", "en": "Do not order too much food so as to avoid wasting it." } },
+    { "hanzi": "垃圾桶", "pinyin": "lā jī tǒng", "meaning": "trash can; rubbish bin", "hint": "Note 垃圾 is pronounced lā jī.", "pos": "n.", "example": { "zh": "请把用过的纸扔进旁边的垃圾桶。", "pinyin": "qǐng bǎ yòng guo de zhǐ rēng jìn páng biān de lā jī tǒng。", "en": "Please throw used paper into the trash can next to you." } },
+    { "hanzi": "塑料袋", "pinyin": "sù liào dài", "meaning": "plastic bag", "hint": "Measured with 个 or 只.", "pos": "n.", "example": { "zh": "去超市购物时，尽量少用塑料袋。", "pinyin": "qù chāo shì gòu wù shí， jìn liàng shǎo yòng sù liào dài。", "en": "When shopping at the supermarket, use plastic bags as little as possible." } },
+    { "hanzi": "森林", "pinyin": "sēn lín", "meaning": "forest", "hint": "Measured with 片: 一片森林.", "pos": "n.", "example": { "zh": "森林能为很多动物和植物提供家。", "pinyin": "sēn lín néng wèi hěn duō dòng wù hé zhí wù tí gōng jiā。", "en": "Forests can provide homes for many animals and plants." } },
+    { "hanzi": "海洋", "pinyin": "hǎi yáng", "meaning": "ocean; sea", "hint": "Broader than 海; refers to the world’s oceans.", "pos": "n.", "example": { "zh": "保护海洋环境对全人类都很重要。", "pinyin": "bǎo hù hǎi yáng huán jìng duì quán rén lèi dōu hěn zhòng yào。", "en": "Protecting the ocean environment is important for all humanity." } },
+    { "hanzi": "植物", "pinyin": "zhí wù", "meaning": "plant; flora", "hint": "Contrasts with 动物 (animal).", "pos": "n.", "example": { "zh": "阳台上养着几盆绿色植物，看起来很舒服。", "pinyin": "yáng tái shang yǎng zhe jǐ pén lǜ sè zhí wù， kàn qǐ lái hěn shū fu。", "en": "Several pots of green plants grow on the balcony, looking very pleasant." } },
+    { "hanzi": "情况", "pinyin": "qíng kuàng", "meaning": "situation; condition", "hint": "Common in 实际情况 and 这种情况下.", "pos": "n.", "example": { "zh": "我们先了解一下当地的实际情况。", "pinyin": "wǒ men xiān liǎo jiě yí xià dāng dì de shí jì qíng kuàng。", "en": "Let us first understand the actual local situation." } },
+    { "hanzi": "穷", "pinyin": "qióng", "meaning": "poor; impoverished", "hint": "Opposite of 富 (wealthy).", "pos": "adj.", "example": { "zh": "以前这里很穷，现在发展得越来越好了。", "pinyin": "yǐ qián zhè lǐ hěn qióng， xiàn zài fā zhǎn de yuè lái yuè hǎo le。", "en": "Before it was very poor here; now it is developing better and better." } },
+    { "hanzi": "取", "pinyin": "qǔ", "meaning": "take; fetch; withdraw (money/packages)", "hint": "Common in 取钱 (withdraw money) and 取快递.", "pos": "v.", "example": { "zh": "我去门口取一下刚到的包裹。", "pinyin": "wǒ qù mén kǒu qǔ yí xià gāng dào de bāo guǒ。", "en": "I am going to the door to pick up the package that just arrived." } },
+    { "hanzi": "全部", "pinyin": "quán bù", "meaning": "all; entire; whole", "hint": "Contrasts with 部分 (part).", "pos": "n./adj.", "example": { "zh": "今天下午的任务已经全部完成了。", "pinyin": "jīn tiān xià wǔ de rèn wu yǐ jīng quán bù wán chéng le。", "en": "This afternoon’s tasks are all completely finished." } },
+    { "hanzi": "缺少", "pinyin": "quē shǎo", "meaning": "lack; be short of", "hint": "Takes a noun as object: 缺少经验, 缺少水.", "pos": "v.", "example": { "zh": "这片植物最近好像缺少阳光。", "pinyin": "zhè piàn zhí wù zuì jìn hǎo xiàng quē shǎo yáng guāng。", "en": "These plants seem to lack sunlight lately." } },
+    { "hanzi": "热闹", "pinyin": "rè nao", "meaning": "lively; bustling", "hint": "Keep 闹 light and neutral.", "pos": "adj.", "example": { "zh": "周末的公园里非常热闹。", "pinyin": "zhōu mò de gōng yuán lǐ fēi cháng rè nao。", "en": "The park on weekends is very lively." } },
+    { "hanzi": "任何", "pinyin": "rèn hé", "meaning": "any; whichever", "hint": "Placed before nouns, often with 都 or negative statements.", "pos": "pron.", "example": { "zh": "遇到任何困难，都可以随时联系我。", "pinyin": "yù dào rèn hé kùn nan， dōu kě yǐ suí shí lián xì wǒ。", "en": "Whenever you run into any difficulty, you can contact me anytime." } },
+    { "hanzi": "扔", "pinyin": "rēng", "meaning": "throw; toss; throw away", "hint": "Common in 别乱扔垃圾.", "pos": "v.", "example": { "zh": "不要把空瓶子随便扔在路上。", "pinyin": "bú yào bǎ kōng píng zi suí biàn rēng zài lù shang。", "en": "Do not casually throw empty bottles onto the street." } },
+    { "hanzi": "日记", "pinyin": "rì jì", "meaning": "diary; journal", "hint": "Measured with 篇: 一篇日记.", "pos": "n.", "example": { "zh": "她每天晚上睡前都会写一篇日记。", "pinyin": "tā měi tiān wǎn shang shuì qián dōu huì xiě yì piān rì jì。", "en": "Every night before bed she writes a diary entry." } },
+    { "hanzi": "入口", "pinyin": "rù kǒu", "meaning": "entrance", "hint": "Opposite of 出口 (exit).", "pos": "n.", "example": { "zh": "我们在公园南门入口处见面吧。", "pinyin": "wǒ men zài gōng yuán nán mén rù kǒu chù jiàn miàn ba。", "en": "Let us meet at the south gate entrance of the park." } },
+    { "hanzi": "沙发", "pinyin": "shā fā", "meaning": "sofa; couch", "hint": "Loanword from English “sofa.”", "pos": "n.", "example": { "zh": "客厅里那张新沙发坐起来很舒服。", "pinyin": "kè tīng lǐ nà zhāng xīn shā fā zuò qǐ lái hěn shū fu。", "en": "That new sofa in the living room is very comfortable to sit on." } },
+    { "hanzi": "稍微", "pinyin": "shāo wēi", "meaning": "slightly; a little bit", "hint": "Placed before verbs or adjectives, often paired with 一点儿.", "pos": "adv.", "example": { "zh": "今天稍微有点儿凉，多穿一件外套吧。", "pinyin": "jīn tiān shāo wēi yǒu diǎn er liáng， duō chuān yí jiàn wài tào ba。", "en": "It is slightly chilly today—wear an extra jacket." } },
+    { "hanzi": "勺子", "pinyin": "sháo zi", "meaning": "spoon", "hint": "Measured with 把: 一把勺子.", "pos": "n.", "example": { "zh": "喝汤的时候请给我一把勺子。", "pinyin": "hē tāng de shí hou qǐng gěi wǒ yì bǎ sháo zi。", "en": "Please give me a spoon when having soup." } },
+    { "hanzi": "社会", "pinyin": "shè huì", "meaning": "society; community", "hint": "Common in 社会活动 and 全社会.", "pos": "n.", "example": { "zh": "保护环境需要全社会的共同努力。", "pinyin": "bǎo hù huán jìng xū yào quán shè huì de gòng tóng nǔ lì。", "en": "Protecting the environment requires the shared effort of all of society." } },
+    { "hanzi": "深", "pinyin": "shēn", "meaning": "deep; profound; dark (color)", "hint": "Opposite of 浅; applies to water, feelings, or color.", "pos": "adj.", "example": { "zh": "海洋很深，里面生活着各种各样的动物。", "pinyin": "hǎi yáng hěn shēn， lǐ miàn shēng huó zhe gè zhǒng gè yàng de dòng wù。", "en": "The ocean is very deep, with all kinds of animals living inside." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l14-g1",
+      "title": "Enough / quite: 够",
+      "formula": "Verb + 够 (+ 了)  /  够 + Adjective",
+      "summary": "够 means “enough” when standing alone or after a verb (睡够了), and “quite / really” when placed before an adjective (够清楚).",
+      "examples": [
+        { "zh": "带一瓶水就够了，不用拿太多。", "pinyin": "dài yì píng shuǐ jiù gòu le， bú yòng ná tài duō。", "en": "Bringing one bottle of water is enough—no need to carry too much." },
+        { "zh": "今天风够大的，把窗户关上吧。", "pinyin": "jīn tiān fēng gòu dà de， bǎ chuāng hu guān shang ba。", "en": "The wind is really strong today—let us close the window." }
+      ]
+    },
+    {
+      "id": "hsk4-l14-g2",
+      "title": "Using / in order to: 以",
+      "formula": "Action 1，以 + goal / result",
+      "summary": "Placed between two clauses, 以 means “in order to / so as to.” It also introduces a method or basis (“using / by means of”).",
+      "examples": [
+        { "zh": "我们多坐地铁，以减少空气污染。", "pinyin": "wǒ men duō zuò dì tiě， yǐ jiǎn shǎo kōng qì wū rǎn。", "en": "We take the subway more in order to reduce air pollution." },
+        { "zh": "请大家以实际行动保护地球。", "pinyin": "qǐng dà jiā yǐ shí jì xíng dòng bǎo hù dì qiú。", "en": "Please protect the Earth through practical action." }
+      ]
+    },
+    {
+      "id": "hsk4-l14-g3",
+      "title": "Since / now that: 既然",
+      "formula": "既然 + known fact，(就) + natural decision",
+      "summary": "既然 introduces a fact both speakers already know (“since / now that…”) and pairs with 就 to state the logical decision or suggestion.",
+      "examples": [
+        { "zh": "既然你已经到了入口，我们就在那儿见面吧。", "pinyin": "jì rán nǐ yǐ jīng dào le rù kǒu， wǒ men jiù zài nàr jiàn miàn ba。", "en": "Since you are already at the entrance, let us meet right there." },
+        { "zh": "既然知道塑料袋会造成污染，就尽量少用吧。", "pinyin": "jì rán zhī dào sù liào dài huì zào chéng wū rǎn， jiù jìn liàng shǎo yòng ba。", "en": "Since we know plastic bags cause pollution, let us use them as little as possible." }
+      ],
+      "watchOut": "Unlike 因为 (which explains a new cause), 既然 starts from a shared fact to draw a conclusion with 就."
+    },
+    {
+      "id": "hsk4-l14-g4",
+      "title": "Consequently / so: 于是",
+      "formula": "Event 1，于是 + following action",
+      "summary": "于是 means “so / thereupon,” linking one event to the action someone naturally took right afterward.",
+      "examples": [
+        { "zh": "森林里空气特别新鲜，于是我们多散了一会儿步。", "pinyin": "sēn lín lǐ kōng qì tè bié xīn xiān， yú shì wǒ men duō sàn le yí huìr bù。", "en": "The air in the forest was especially fresh, so we walked a little longer." },
+        { "zh": "昨天客厅有点儿乱，于是他把沙发和桌子都整理了一遍。", "pinyin": "zuó tiān kè tīng yǒu diǎn er luàn， yú shì tā bǎ shā fā hé zhuō zi dōu zhěng lǐ le yí biàn。", "en": "The living room was a bit messy yesterday, so he tidied up the sofa and table." }
+      ]
+    },
+    {
+      "id": "hsk4-l14-g5",
+      "title": "And so on: 什么的",
+      "formula": "Item A、Item B + 什么的",
+      "summary": "Placed at the end of one or two casual examples, 什么的 means “and stuff like that / and so on” in everyday spoken Mandarin.",
+      "examples": [
+        { "zh": "购物时可以自带水杯、布袋什么的。", "pinyin": "gòu wù shí kě yǐ zì dài shuǐ bēi、 bù dài shén me de。", "en": "When shopping, you can bring your own water bottle, cloth bag, and things like that." },
+        { "zh": "阳台上养些花草、绿色植物什么的，心情会更好。", "pinyin": "yáng tái shang yǎng xiē huā cǎo、 lǜ sè zhí wù shén me de， xīn qíng huì gèng hǎo。", "en": "Growing flowers, green plants, and the like on the balcony lifts your mood." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "垃圾桶 (lā jī tǒng) and 节约 (jié yuē)",
+    "tipBody": "垃圾桶。节约用水。",
+    "tipAudioText": "垃圾桶。节约用水。",
+    "tipAudioPinyin": "Lājītǒng. Jiéyuē yòng shuǐ.",
+    "tipAudioEnglish": "Trash can. Conserve water.",
+    "items": [
+      { "id": "hsk4-l14-sound1", "label": "trash can", "badge": "1", "chinese": "垃圾桶", "pinyin": "lā jī tǒng", "meaning": "trash can", "hint": "Keep both 垃 and 圾 crisp and level in first tone (lā jī)." },
+      { "id": "hsk4-l14-sound2", "label": "conserve", "badge": "2", "chinese": "节约", "pinyin": "jié yuē", "meaning": "save; conserve", "hint": "Rise on 节 (2nd) then hold 约 high (1st)." },
+      { "id": "hsk4-l14-sound3", "label": "slightly", "badge": "3", "chinese": "稍微", "pinyin": "shāo wēi", "meaning": "slightly", "hint": "Hold both syllables smoothly in first tone." }
+    ]
+  },
+  "pattern": {
+    "formula": "既然 + shared fact，就 + practical action",
+    "slots": [
+      { "id": "fact", "label": "What do we know?", "options": [{ "zh": "要保护地球", "pinyin": "yào bǎo hù dì qiú", "en": "we want to protect the Earth" }, { "zh": "森林空气这么好", "pinyin": "sēn lín kōng qì zhè me hǎo", "en": "the forest air is so good" }] },
+      { "id": "action", "label": "What should we do?", "options": [{ "zh": "尽量节约用水用电", "pinyin": "jìn liàng jié yuē yòng shuǐ yòng diàn", "en": "save water and electricity as much as possible" }, { "zh": "少用塑料袋", "pinyin": "shǎo yòng sù liào dài", "en": "use fewer plastic bags" }] }
+    ],
+    "zhTemplate": "既然{fact}，我们就{action}。",
+    "pinyinTemplate": "jì rán {fact}， wǒ men jiù {action}。",
+    "enTemplate": "Since {fact}, let us {action}.",
+    "noteTitle": "Connect shared facts with 既然…就…",
+    "noteBody": "Put the shared fact after 既然 and the natural action after 就."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Everyday green habits",
+      "setting": "Lin An and you walk out of a neighborhood market.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "刚才结账的时候，售货员问我们要不要塑料袋，幸好你带了布袋。", "pinyin": "gāng cái jié zhàng de shí hou， shòu huò yuán wèn wǒ men yào bú yào sù liào dài， xìng hǎo nǐ dài le bù dài。", "english": "At checkout just now, the clerk asked if we wanted plastic bags—good thing you brought a cloth bag." },
+        { "speaker": "You", "chinese": "是啊，既然知道塑料袋会增加污染，平时就尽量少用。", "pinyin": "shì a， jì rán zhī dào sù liào dài huì zēng jiā wū rǎn， píng shí jiù jìn liàng shǎo yòng。", "english": "Right—since we know plastic bags increase pollution, let us use them as little as possible.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "我也是。另外我出门还会自带水杯、勺子什么的，这样既干净又节约。", "pinyin": "wǒ yě shì。 lìng wài wǒ chū mén hái huì zì dài shuǐ bēi、 sháo zi shén me de， zhè yàng jì gān jìng yòu jié yuē。", "english": "Me too. Also, when going out I bring my own water cup, spoon, and things like that—it is both clean and less wasteful." },
+        { "speaker": "You", "chinese": "保护地球其实不难，只要大家少浪费，每天都在做贡献。", "pinyin": "bǎo hù dì qiú qí shí bù nán， zhǐ yào dà jiā shǎo làng fèi， měi tiān dōu zài zuò gòng xiàn。", "english": "Protecting the Earth is actually not hard—as long as everyone wastes less, we contribute every day.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · A weekend in the forest park",
+      "setting": "Gao Ming and you meet at the park entrance.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "今天太阳有点儿晒，不过森林里树多，稍微凉快一点儿。", "pinyin": "jīn tiān tài yáng yǒu diǎn er shài， bú guò sēn lín lǐ shù duō， shāo wēi liáng kuai yì diǎn er。", "english": "The sun is a bit strong today, though with so many trees in the forest it is slightly cooler." },
+        { "speaker": "You", "chinese": "这里空气真新鲜！对了，喝完水别忘了把空瓶扔进垃圾桶。", "pinyin": "zhè lǐ kōng qì zhēn xīn xiān！ duì le， hē wán shuǐ bié wàng le bǎ kōng píng rēng jìn lā jī tǒng。", "english": "The air here is so fresh! By the way, after finishing your water do not forget to toss the empty bottle in the trash can.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "当然，任何垃圾都不能乱扔。走吧，前面那条小路很热闹。", "pinyin": "dāng rán， rèn hé lā jī dōu bù néng luàn rēng。 zǒu ba， qián miàn nà tiáo xiǎo lù hěn rè nao。", "english": "Of course—no trash should ever be littered. Let us go; that path ahead looks lively." },
+        { "speaker": "You", "chinese": "好，我先去入口处取一下地图，马上就来。", "pinyin": "hǎo， wǒ xiān qù rù kǒu chù qǔ yí xià dì tú， mǎ shàng jiù lái。", "english": "Okay, I will pick up a map at the entrance first and be right over.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "刚才结账的时候，售货员问我们要不要塑料袋，幸好你带了布袋。", "pinyin": "gāng cái jié zhàng de shí hou， shòu huò yuán wèn wǒ men yào bú yào sù liào dài， xìng hǎo nǐ dài le bù dài。", "english": "At checkout just now, the clerk asked if we wanted plastic bags—good thing you brought a cloth bag." },
+    { "speaker": "You", "chinese": "是啊，既然知道塑料袋会增加污染，平时就尽量少用。", "pinyin": "shì a， jì rán zhī dào sù liào dài huì zēng jiā wū rǎn， píng shí jiù jìn liàng shǎo yòng。", "english": "Right—since we know plastic bags increase pollution, let us use them as little as possible.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "我也是。另外我出门还会自带水杯、勺子什么的，这样既干净又节约。", "pinyin": "wǒ yě shì。 lìng wài wǒ chū mén hái huì zì dài shuǐ bēi、 sháo zi shén me de， zhè yàng jì gān jìng yòu jié yuē。", "english": "Me too. Also, when going out I bring my own water cup, spoon, and things like that—it is both clean and less wasteful." },
+    { "speaker": "You", "chinese": "保护地球其实不难，只要大家少浪费，每天都在做贡献。", "pinyin": "bǎo hù dì qiú qí shí bù nán， zhǐ yào dà jiā shǎo làng fèi， měi tiān dōu zài zuò gòng xiàn。", "english": "Protecting the Earth is actually not hard—as long as everyone wastes less, we contribute every day.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l14-b1", "prompt": "Say: Since everyone cares about the Earth, let us waste less.", "english": "Since everyone cares about the Earth, let us waste less.", "tokens": [{ "zh": "既然", "pinyin": "jì rán" }, { "zh": "大家都关心地球，", "pinyin": "dà jiā dōu guān xīn dì qiú，" }, { "zh": "我们就", "pinyin": "wǒ men jiù" }, { "zh": "少浪费。", "pinyin": "shǎo làng fèi。" }], "answerOrder": [0, 1, 2, 3], "explanation": "既然…就… connects a shared fact to a natural action." },
+    { "id": "hsk4-l14-b2", "prompt": "Say: We can take the subway to reduce pollution.", "english": "We can take the subway to reduce pollution.", "tokens": [{ "zh": "我们多坐地铁，", "pinyin": "wǒ men duō zuò dì tiě，" }, { "zh": "以", "pinyin": "yǐ" }, { "zh": "减少", "pinyin": "jiǎn shǎo" }, { "zh": "空气污染。", "pinyin": "kōng qì wū rǎn。" }], "answerOrder": [0, 1, 2, 3], "explanation": "以 introduces the goal “in order to reduce air pollution.”" },
+    { "id": "hsk4-l14-b3", "prompt": "Say: Bringing one cup is already enough.", "english": "Bringing one cup is already enough.", "tokens": [{ "zh": "出门", "pinyin": "chū mén" }, { "zh": "带一个杯子", "pinyin": "dài yí gè bēi zi" }, { "zh": "就", "pinyin": "jiù" }, { "zh": "够了。", "pinyin": "gòu le。" }], "answerOrder": [0, 1, 2, 3], "explanation": "就够了 emphasizes sufficiency." },
+    { "id": "hsk4-l14-b4", "prompt": "Say: The air was fresh, so we walked a little longer.", "english": "The air was fresh, so we walked a little longer.", "tokens": [{ "zh": "空气很新鲜，", "pinyin": "kōng qì hěn xīn xiān，" }, { "zh": "于是", "pinyin": "yú shì" }, { "zh": "我们", "pinyin": "wǒ men" }, { "zh": "多走了一会儿。", "pinyin": "duō zǒu le yí huìr。" }], "answerOrder": [0, 1, 2, 3], "explanation": "于是 links the pleasant condition to the action taken next." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l14-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the conjunction that pairs with 就 from a shared fact.", "sentenceBefore": "", "sentenceAfter": "你已经来了，就坐下来喝杯茶吧。", "englishHint": "Since you are already here, sit down and have a cup of tea.", "options": [{ "text": "既然", "explanation": "既然…就… starts from an already-known fact." }, { "text": "于是", "explanation": "于是 links sequential events rather than starting a clause before 就." }, { "text": "任何", "explanation": "任何 means any." }], "answer": 0 },
+    { "id": "hsk4-l14-e2", "kind": "fill-blank", "badge": "Vocabulary", "prompt": "Choose the opposite of 浪费 (waste).", "sentenceBefore": "离开房间时关灯，能", "sentenceAfter": "不少电。", "englishHint": "Turning off lights when leaving a room saves quite a bit of electricity.", "options": [{ "text": "扔", "explanation": "扔 means throw away." }, { "text": "节约", "explanation": "节约 means save / conserve." }, { "text": "缺少", "explanation": "缺少 means lack." }], "answer": 1 },
+    { "id": "hsk4-l14-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. Where should used paper go?", "audioText": "请把用过的纸扔进旁边的垃圾桶。", "options": [{ "text": "On the sofa", "explanation": "The sofa is not mentioned." }, { "text": "By the entrance", "explanation": "The entrance is not mentioned." }, { "text": "Into the trash can next to you", "explanation": "扔进旁边的垃圾桶 means throw it into the trash can." }], "answer": 2 },
+    { "id": "hsk4-l14-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. What does the speaker say about the ocean?", "audioText": "保护海洋环境对全社会都很重要。", "options": [{ "text": "Protecting the ocean environment matters to all of society.", "explanation": "对全社会都很重要 means important to all of society." }, { "text": "The ocean is very shallow.", "explanation": "Shallow is not mentioned." }, { "text": "No plants live near the ocean.", "explanation": "Not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l14-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks what you bring in your bag to avoid single-use items.",
+    "speakerLine": "你平时出门都会自己带什么？", "englishHint": "Mention a cup, spoon, and things like that using 什么的.", "options": [{ "text": "空气很新鲜。", "explanation": "Does not answer what you carry." }, { "text": "我会带水杯、勺子什么的，尽量减少浪费。", "explanation": "Natural spoken list ending with 什么的." }, { "text": "沙发在客厅。", "explanation": "Unrelated to carrying reusable items." }], "answer": 1 },
+    { "id": "hsk4-l14-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "Someone asks if you want another plastic bag at checkout.", "speakerLine": "您还需要一个塑料袋吗？", "englishHint": "Politely decline and say your own bag is enough.", "options": [{ "text": "森林很大。", "explanation": "Unrelated to checkout." }, { "text": "我写了日记。", "explanation": "Unrelated to checkout." }, { "text": "不用了，我带了一个环保袋就够了。", "explanation": "Polite, natural reply using 够了." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l14-q1", "prompt": "What does 既然 mean in 既然大家都同意，我们就开始吧？", "options": [{ "text": "Since / now that", "explanation": "既然 introduces a known fact before 就." }, { "text": "Consequently", "explanation": "Consequently is 于是." }, { "text": "Slightly", "explanation": "Slightly is 稍微." }], "answer": 0 },
+    { "id": "hsk4-l14-q2", "prompt": "What does 什么的 do at the end of 水杯、勺子什么的？", "options": [{ "text": "Asks a question about price", "explanation": "It is not a question here." }, { "text": "Means “and things like that / and so on”", "explanation": "什么的 closes a casual list of examples." }, { "text": "Means “nothing at all”", "explanation": "It expands the list rather than negating it." }], "answer": 1 },
+    { "id": "hsk4-l14-q3", "prompt": "Which word is the opposite of 节约 (conserve)?", "options": [{ "text": "保护", "explanation": "保护 means protect." }, { "text": "取", "explanation": "取 means take/fetch." }, { "text": "浪费", "explanation": "浪费 means waste." }], "answer": 2 },
+    { "id": "hsk4-l14-q4", "prompt": "What is the opposite of 入口 (entrance)?", "options": [{ "text": "出口", "explanation": "入口 is entrance and 出口 is exit." }, { "text": "沙发", "explanation": "沙发 means sofa." }, { "text": "地球", "explanation": "地球 means Earth." }], "answer": 0 },
+    { "id": "hsk4-l14-q5", "prompt": "Choose the sentence that uses 于是 correctly.", "options": [{ "text": "于是下雨了，因为我带伞。", "explanation": "于是 introduces the result after the cause, not before." }, { "text": "外面下起了雨，于是我们进店里休息。", "explanation": "于是 smoothly links the rain to going inside." }, { "text": "我于是喜欢植物。", "explanation": "于是 connects two clauses, not subject + verb." }], "answer": 1 },
+    { "id": "hsk4-l14-q6", "prompt": "What does 稍微 mean in 今天稍微有点儿冷？", "options": [{ "text": "Completely", "explanation": "Completely is 完全." }, { "text": "Deeply", "explanation": "Deeply is 深." }, { "text": "Slightly / a little bit", "explanation": "稍微 means slightly." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "够", "pinyin": "gòu", "meaning": "enough; quite", "focus": "Left 句 paired with right 多.", "strokeNote": "Keep 句 compact on the left; stack the two 夕 components of 多 cleanly on the right.", "paths": ["M52 28 L30 78", "M44 54 L94 54 L88 156 L72 142", "M42 94 L42 132", "M42 96 L70 96 L68 132", "M44 130 L68 130", "M128 28 L100 74", "M122 44 L162 44 L102 106", "M114 66 L132 82", "M138 88 L106 134", "M132 104 L168 104 L106 174", "M122 126 L142 142"] },
+    { "hanzi": "保", "pinyin": "bǎo", "meaning": "protect; guarantee", "focus": "Standing person 亻 on left, 呆 (口 over 木) on right.", "strokeNote": "Keep 亻 slim on left; stack 口 neatly above 木 on the right.", "paths": ["M60 32 L26 98", "M48 72 L48 172", "M88 38 L88 80", "M88 40 L154 40 L150 80", "M90 78 L152 78", "M72 110 L170 110", "M120 82 L120 174", "M118 112 L74 162", "M122 112 L168 162"] },
+    { "hanzi": "扔", "pinyin": "rēng", "meaning": "throw; toss", "focus": "Hand radical 扌 on left, 乃 on right.", "strokeNote": "Keep 扌 narrow on left; draw the sweeping turn-hook and inner left sweep of 乃 on the right.", "paths": ["M26 68 L74 68", "M54 28 L54 172 L36 156", "M24 124 L76 100", "M92 42 L156 42 L130 88 L164 88 L150 164 L128 150", "M116 44 L86 164"] },
+    { "hanzi": "深", "pinyin": "shēn", "meaning": "deep; dark", "focus": "Three-dot water radical 氵 on left, 罙 on right.", "strokeNote": "Keep 氵 slim on left; fit 冖 and 八 neatly above 木 on the right.", "paths": ["M38 42 L56 58", "M30 88 L50 104", "M34 158 L54 126", "M78 40 L72 64", "M78 42 L166 42 L156 64", "M104 58 L78 90", "M138 58 L162 88", "M74 114 L168 114", "M120 74 L120 174", "M118 116 L74 164", "M122 116 L168 164"] }
+  ],
+  "phrases": [
+    { "chinese": "既然大家都关心环保，我们就从身边小事做起。", "pinyin": "jì rán dà jiā dōu guān xīn huán bǎo， wǒ men jiù cóng shēn biān xiǎo shì zuò qǐ。", "english": "Since everyone cares about the environment, let us start with small daily actions.", "context": "Encourage practical everyday habits." },
+    { "chinese": "出门自带水杯就够了，尽量减少浪费。", "pinyin": "chū mén zì dài shuǐ bēi jiù gòu le， jìn liàng jiǎn shǎo làng fèi。", "english": "Bringing your own water bottle is enough—reduce waste as much as possible.", "context": "Share a simple eco-friendly tip." }
+  ],
+  "steps": [
+    { "id": "hsk4-l14-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 垃圾桶, 节约, and 稍微 with crisp tones." },
+    { "id": "hsk4-l14-words", "kind": "words", "title": "Words for caring & Earth", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l14-grammar", "kind": "grammar", "title": "Goals, facts & results", "eyebrow": "3 · Guided practice", "intro": "Master 够, 以, 既然, 于是, and 什么的." },
+    { "id": "hsk4-l14-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Connect shared facts to action with 既然…就…." },
+    { "id": "hsk4-l14-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l14-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l14-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l14-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l14-challenge", "kind": "challenge", "title": "Lesson 14 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-views-along-the-way",
+  "number": 20,
+  "unitNumber": 5,
+  "title": "Looking back at the journey",
+  "chinese": "路上的风景",
+  "pinyin": "lù shàng de fēng jǐng",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Bring together travel, planning, and reflection: describe smooth transitions, immediate reactions, and how far you have come.",
+  "goals": [
+    "Show gradual change during an ongoing action with V+着+V+着.",
+    "Link immediate reactions with 一…就… and press for answers with 究竟.",
+    "Use 起来 for starting or assessing and V+起 for bringing something up."
+  ],
+  "words": [
+    { "hanzi": "究竟", "pinyin": "jiū jìng", "meaning": "ultimately; on earth; in the end", "hint": "Slightly more formal than 到底 in questions.", "pos": "adv.", "example": { "zh": "这趟航班究竟几点降落？", "pinyin": "zhè tàng háng bān jiū jìng jǐ diǎn jiàng luò？", "en": "What time does this flight land in the end?" } },
+    { "hanzi": "旅行", "pinyin": "lǚ xíng", "meaning": "travel; trip; journey", "hint": "Works as both verb and noun.", "pos": "v./n.", "example": { "zh": "这次去南方旅行让我们看到了很多风景。", "pinyin": "zhè cì qù nán fāng lǚ xíng ràng wǒ men kàn dào le hěn duō fēng jǐng。", "en": "This trip to the south let us see lots of scenery." } },
+    { "hanzi": "出发", "pinyin": "chū fā", "meaning": "set off; depart", "hint": "Common in 准备出发 (get ready to depart).", "pos": "v.", "example": { "zh": "我们明天早上六点准时出发。", "pinyin": "wǒ men míng tiān zǎo shang liù diǎn zhǔn shí chū fā。", "en": "We set off on time at six tomorrow morning." } },
+    { "hanzi": "乘坐", "pinyin": "chéng zuò", "meaning": "ride; take (a plane, train, bus)", "hint": "More formal than 坐: 乘坐航班, 乘坐高铁.", "pos": "v.", "example": { "zh": "请各位旅客乘坐电梯到二楼登机。", "pinyin": "qǐng gè wèi lǚ kè chéng zuò diàn tī dào èr lóu dēng jī。", "en": "Passengers, please take the elevator to the second floor to board." } },
+    { "hanzi": "航班", "pinyin": "háng bān", "meaning": "flight (scheduled)", "hint": "Measured with 趟 or 次.", "pos": "n.", "example": { "zh": "由于天气原因，今天的航班推迟了半小时。", "pinyin": "yóu yú tiān qì yuán yīn， jīn tiān de háng bān tuī chí le bàn xiǎo shí。", "en": "Due to weather, today’s flight was delayed by half an hour." } },
+    { "hanzi": "登机牌", "pinyin": "dēng jī pái", "meaning": "boarding pass", "hint": "Measured with 张: 一张登机牌.", "pos": "n.", "example": { "zh": "拿到登机牌以后，请查看登机口号码。", "pinyin": "ná dào dēng jī pái yǐ hòu， qǐng chá kàn dēng jī kǒu hào mǎ。", "en": "After getting your boarding pass, please check the boarding gate number." } },
+    { "hanzi": "降落", "pinyin": "jiàng luò", "meaning": "land; descend (aircraft)", "hint": "Opposite of 起飞 (take off).", "pos": "v.", "example": { "zh": "飞机已经安全降落在首都机场。", "pinyin": "fēi jī yǐ jīng ān quán jiàng luò zài shǒu dū jī chǎng。", "en": "The plane has safely landed at Capital Airport." } },
+    { "hanzi": "签证", "pinyin": "qiān zhèng", "meaning": "visa", "hint": "Use 办签证 (apply for a visa).", "pos": "n.", "example": { "zh": "出国旅行以前，最好提前两个月办好签证。", "pinyin": "chū guó lǚ xíng yǐ qián， zuì hǎo tí qián liǎng gè yuè bàn hǎo qiān zhèng。", "en": "Before traveling abroad, it is best to get your visa ready two months ahead." } },
+    { "hanzi": "大使馆", "pinyin": "dà shǐ guǎn", "meaning": "embassy", "hint": "Where visas and passport services are handled.", "pos": "n.", "example": { "zh": "明天上午他要去大使馆办理材料。", "pinyin": "míng tiān shàng wǔ tā yào qù dà shǐ guǎn bàn lǐ cái liào。", "en": "Tomorrow morning he needs to go to the embassy to handle documents." } },
+    { "hanzi": "高速公路", "pinyin": "gāo sù gōng lù", "meaning": "expressway; highway", "hint": "Often shortened to 高速.", "pos": "n.", "example": { "zh": "走高速公路去机场，大约需要半小时。", "pinyin": "zǒu gāo sù gōng lù qù jī chǎng， dà yuē xū yào bàn xiǎo shí。", "en": "Taking the highway to the airport takes about half an hour." } },
+    { "hanzi": "交通", "pinyin": "jiāo tōng", "meaning": "traffic; transportation", "hint": "Common in 交通方便 (convenient transportation).", "pos": "n.", "example": { "zh": "地铁站附近交通非常方便。", "pinyin": "dì tiě zhàn fù jìn jiāo tōng fēi cháng fāng biàn。", "en": "Transportation near the subway station is very convenient." } },
+    { "hanzi": "堵车", "pinyin": "dǔ chē", "meaning": "traffic jam; stuck in traffic", "hint": "Separable verb: 堵了一个小时的车.", "pos": "v.", "example": { "zh": "早高峰的时候，路上常常堵车。", "pinyin": "zǎo gāo fēng de shí hou， lù shang cháng cháng dǔ chē。", "en": "During morning rush hour, there are often traffic jams on the road." } },
+    { "hanzi": "迷路", "pinyin": "mí lù", "meaning": "lose one’s way; get lost", "hint": "Separable verb: 迷了路.", "pos": "v.", "example": { "zh": "带着地图和手机导航，就不容易迷路。", "pinyin": "dài zhe dì tú hé shǒu jī dǎo háng， jiù bù róng yì mí lù。", "en": "With a map and phone navigation, it is hard to get lost." } },
+    { "hanzi": "距离", "pinyin": "jù lí", "meaning": "distance; be apart from", "hint": "Works as noun (距离很近) or verb.", "pos": "n./v.", "example": { "zh": "酒店距离地铁站只有五百米。", "pinyin": "jiǔ diàn jù lí dì tiě zhàn zhǐ yǒu wǔ bǎi mǐ。", "en": "The hotel is only 500 meters away from the subway station." } },
+    { "hanzi": "公里", "pinyin": "gōng lǐ", "meaning": "kilometer", "hint": "Standard metric distance unit.", "pos": "m.", "example": { "zh": "从这儿到机场大约有三十公里。", "pinyin": "cóng zhèr dào jī chǎng dà yuē yǒu sān shí gōng lǐ。", "en": "It is about thirty kilometers from here to the airport." } },
+    { "hanzi": "之", "pinyin": "zhī", "meaning": "of; it (literary particle)", "hint": "Seen in 百分之, …之后, …之前, …之一.", "pos": "part.", "example": { "zh": "这里是中国最受欢迎的城市之一。", "pinyin": "zhè lǐ shì zhōng guó zuì shòu huān yíng de chéng shì zhī yī。", "en": "This is one of the most popular cities in China." } },
+    { "hanzi": "直接", "pinyin": "zhí jiē", "meaning": "direct; straight", "hint": "Used for routes (直接去) or communication (直接说).", "pos": "adj./adv.", "example": { "zh": "下了飞机以后，我直接坐地铁回家。", "pinyin": "xià le fēi jī yǐ hòu， wǒ zhí jiē zuò dì tiě huí jiā。", "en": "After getting off the plane, I will take the subway straight home." } },
+    { "hanzi": "指", "pinyin": "zhǐ", "meaning": "point at; refer to", "hint": "Common in 指着地图 (pointing at the map) and 是指 (refer to).", "pos": "v.", "example": { "zh": "他指着地图告诉我火车站在哪儿。", "pinyin": "tā zhǐ zhe dì tú gào su wǒ huǒ chē zhàn zài nǎr。", "en": "He pointed at the map to tell me where the train station is." } },
+    { "hanzi": "只好", "pinyin": "zhǐ hǎo", "meaning": "have no choice but to; can only", "hint": "Milder than 不得不; expresses making do with the only option left.", "pos": "adv.", "example": { "zh": "航班推迟了，我们只好在机场再等一会儿。", "pinyin": "háng bān tuī chí le， wǒ men zhǐ hǎo zài jī chǎng zài děng yí huìr。", "en": "The flight was delayed, so we had no choice but to wait a bit longer at the airport." } },
+    { "hanzi": "至少", "pinyin": "zhì shǎo", "meaning": "at least", "hint": "Opposite of 至多 / 最多.", "pos": "adv.", "example": { "zh": "坐国际航班至少提前两个小时到机场。", "pinyin": "zuò guó jì háng bān zhì shǎo tí qián liǎng gè xiǎo shí dào jī chǎng。", "en": "For an international flight, arrive at the airport at least two hours early." } },
+    { "hanzi": "重", "pinyin": "zhòng", "meaning": "heavy; serious; important", "hint": "Opposite of 轻 (light); read chóng in 重新.", "pos": "adj.", "example": { "zh": "这个行李箱有点儿重，小心别闪了腰。", "pinyin": "zhè gè xíng li xiāng yǒu diǎn er zhòng， xiǎo xīn bié shǎn le yāo。", "en": "This suitcase is a bit heavy—be careful not to strain your back." } },
+    { "hanzi": "周围", "pinyin": "zhōu wéi", "meaning": "surroundings; around", "hint": "Common in 学校周围 (around the school).", "pos": "n.", "example": { "zh": "车站周围有很多餐厅和小商店。", "pinyin": "chē zhàn zhōu wéi yǒu hěn duō cān tīng hé xiǎo shāng diàn。", "en": "There are many restaurants and small shops around the station." } },
+    { "hanzi": "祝贺", "pinyin": "zhù hè", "meaning": "congratulate", "hint": "Used for achievements: 祝贺你毕业 / 成功！", "pos": "v.", "example": { "zh": "祝贺你顺利完成了全部课程！", "pinyin": "zhù hè nǐ shùn lì wán chéng le quán bù kè chéng！", "en": "Congratulations on smoothly completing the entire course!" } },
+    { "hanzi": "专门", "pinyin": "zhuān mén", "meaning": "specially; specifically", "hint": "Placed before verbs: 专门来看你.", "pos": "adv.", "example": { "zh": "我今天专门过来祝贺你。", "pinyin": "wǒ jīn tiān zhuān mén guò lái zhù hè nǐ。", "en": "I came over specially today to congratulate you." } },
+    { "hanzi": "转", "pinyin": "zhuǎn", "meaning": "turn; transfer (flights/trains)", "hint": "zhuǎn = turn/transfer (转车, 左转); zhuàn = spin/revolve.", "pos": "v.", "example": { "zh": "到前面的路口往左转就到了。", "pinyin": "dào qián miàn de lù kǒu wǎng zuǒ zhuǎn jiù dào le。", "en": "Turn left at the intersection ahead and you are there." } },
+    { "hanzi": "租", "pinyin": "zū", "meaning": "rent; hire", "hint": "Common in 租房子 (rent an apartment) and 租车.", "pos": "v.", "example": { "zh": "我们打算在当地租一辆车自驾旅行。", "pinyin": "wǒ men dǎ suàn zài dāng dì zū yí liàng chē zì jià lǚ xíng。", "en": "We plan to rent a car locally for a road trip." } },
+    { "hanzi": "最好", "pinyin": "zuì hǎo", "meaning": "had better; best", "hint": "Gives gentle, practical advice: 最好提前出发.", "pos": "adv.", "example": { "zh": "明天天气凉，最好多带一件外套。", "pinyin": "míng tiān tiān qì liáng， zuì hǎo duō dài yí jiàn wài tào。", "en": "The weather is cool tomorrow—you had better bring an extra jacket." } },
+    { "hanzi": "座", "pinyin": "zuò", "meaning": "measure word for mountains, bridges, buildings, cities", "hint": "一座山, 一座桥, 一座城市.", "pos": "m.", "example": { "zh": "这是一座既现代又有历史感的城市。", "pinyin": "zhè shì yí zuò jì xiàn dài yòu yǒu lì shǐ gǎn de chéng shì。", "en": "This is a city that is both modern and full of history." } },
+    { "hanzi": "座位", "pinyin": "zuò wèi", "meaning": "seat", "hint": "Measured with 个: 一个座位.", "pos": "n.", "example": { "zh": "上车以后请按照登机牌上的号码找座位。", "pinyin": "shàng chē yǐ hòu qǐng àn zhào dēng jī pái shang de hào mǎ zhǎo zuò wèi。", "en": "After boarding, please find your seat according to the number on your boarding pass." } },
+    { "hanzi": "作用", "pinyin": "zuò yòng", "meaning": "effect; role; function", "hint": "Common in 起作用 (play a role) and 有作用.", "pos": "n.", "example": { "zh": "每天坚持一点点，时间长了就会起很大的作用。", "pinyin": "měi tiān jiān chí yì diǎn dian， shí jiān cháng le jiù huì qǐ hěn dà de zuò yòng。", "en": "Keeping up a little bit every day plays a huge role over time." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l20-g1",
+      "title": "While doing… gradually…: V+着+V+着",
+      "formula": "Verb + 着 + Verb + 着，(就) + natural transition",
+      "summary": "Repeating Verb + 着 shows that while one action was continuing, something else naturally happened or changed (说着说着就笑了, 走着走着就到了).",
+      "examples": [
+        { "zh": "我们在火车上聊着聊着就到了目的地。", "pinyin": "wǒ men zài huǒ chē shang liáo zhe liáo zhe jiù dào le mù dì dì。", "en": "Chatting away on the train, we arrived at our destination before we knew it." },
+        { "zh": "孩子听着听着音乐就睡着了。", "pinyin": "hái zi tīng zhe tīng zhe yīn yuè jiù shuì zháo le。", "en": "Listening to the music, the child drifted off to sleep." }
+      ]
+    },
+    {
+      "id": "hsk4-l20-g2",
+      "title": "As soon as…: 一…就…",
+      "formula": "Subject + 一 + Action 1，就 + immediate Action 2",
+      "summary": "一…就… connects two actions that happen one right after the other (“as soon as…, immediately…”).",
+      "examples": [
+        { "zh": "飞机一降落，我就给家里发了消息。", "pinyin": "fēi jī yí jiàng luò， wǒ jiù gěi jiā lǐ fā le xiāo xi。", "en": "As soon as the plane landed, I sent a message home." },
+        { "zh": "他一拿到登机牌，就去找登机口了。", "pinyin": "tā yì ná dào dēng jī pái， jiù qù zhǎo dēng jī kǒu le。", "en": "As soon as he got his boarding pass, he went to find the boarding gate." }
+      ]
+    },
+    {
+      "id": "hsk4-l20-g3",
+      "title": "Ultimately / on earth: 究竟",
+      "formula": "Subject + 究竟 + question  /  究竟 + true reason",
+      "summary": "究竟 presses for the bottom-line answer in a question (“on earth / ultimately”), slightly more formal than 到底.",
+      "examples": [
+        { "zh": "从这儿到机场究竟有多少公里？", "pinyin": "cóng zhèr dào jī chǎng jiū jìng yǒu duō shao gōng lǐ？", "en": "How many kilometers is it from here to the airport in the end?" },
+        { "zh": "我想弄清楚这件事究竟是怎么回事。", "pinyin": "wǒ xiǎng nòng qīng chu zhè jiàn shì jiū jìng shì zěn me huí shì。", "en": "I want to figure out what is really going on with this matter." }
+      ]
+    },
+    {
+      "id": "hsk4-l20-g4",
+      "title": "Starting or assessing: 起来",
+      "formula": "Verb / Adjective + 起来 (听起来, 看起来, 聊起来)",
+      "summary": "Placed after sensory verbs (看, 听, 闻, 想), 起来 means “looks/sounds/feels like.” After action verbs, it marks starting an action (笑起来, 聊起来).",
+      "examples": [
+        { "zh": "这座城市看起来既现代又有历史感。", "pinyin": "zhè zuò chéng shì kàn qǐ lái jì xiàn dài yòu yǒu lì shǐ gǎn。", "en": "This city looks both modern and historic." },
+        { "zh": "大家一聊起旅行，就兴奋起来了。", "pinyin": "dà jiā yì liáo qǐ lǚ xíng， jiù xīng fèn qǐ lái le。", "en": "As soon as everyone started talking about travel, they got excited." }
+      ]
+    },
+    {
+      "id": "hsk4-l20-g5",
+      "title": "Lifting or bringing up: V+起",
+      "formula": "想起来 / 说起 / 提起 + Topic",
+      "summary": "Verb + 起 means bringing something up in conversation or memory (说起旅行, 提起老朋友, 想起那件事).",
+      "examples": [
+        { "zh": "说起去年的旅行，我印象最深的是长江的景色。", "pinyin": "shuō qǐ qù nián de lǚ xíng， wǒ yìn xiàng zuì shēn de shì cháng jiāng de jǐng sè。", "en": "Speaking of last year’s trip, what impressed me most was the Yangtze River scenery." },
+        { "zh": "刚才他提起了办签证的经验。", "pinyin": "gāng cái tā tí qǐ le bàn qiān zhèng de jīng yàn。", "en": "Just now he brought up his experience applying for a visa." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "转 (zhuǎn turn) vs. 重 (zhòng heavy) and 乘坐 (chéng zuò)",
+    "tipBody": "往左转。乘坐飞机。",
+    "tipAudioText": "往左转。乘坐飞机。",
+    "tipAudioPinyin": "Wǎng zuǒ zhuǎn. Chéngzuò fēijī.",
+    "tipAudioEnglish": "Turn left. Take a plane.",
+    "items": [
+      { "id": "hsk4-l20-sound1", "label": "turn left", "badge": "1", "chinese": "往左转", "pinyin": "wǎng zuǒ zhuǎn", "meaning": "turn left", "hint": "Dip cleanly on 左 (3rd) then 转 (3rd): 左 rises smoothly." },
+      { "id": "hsk4-l20-sound2", "label": "take a plane", "badge": "2", "chinese": "乘坐飞机", "pinyin": "chéng zuò fēi jī", "meaning": "board/ride a plane", "hint": "Rise on 乘 (2nd), drop on 坐 (4th), keep 飞机 level (1st)." },
+      { "id": "hsk4-l20-sound3", "label": "ultimately", "badge": "3", "chinese": "究竟", "pinyin": "jiū jìng", "meaning": "in the end", "hint": "Level jiū (1st) followed by falling jìng (4th)." }
+    ]
+  },
+  "pattern": {
+    "formula": "Subject + 一 + immediate trigger，就 + instant action",
+    "slots": [
+      { "id": "trigger", "label": "As soon as what happens?", "options": [{ "zh": "飞机降落", "pinyin": "fēi jī jiàng luò", "en": "the plane lands" }, { "zh": "拿到登机牌", "pinyin": "ná dào dēng jī pái", "en": "you get your boarding pass" }] },
+      { "id": "action", "label": "What happens right away?", "options": [{ "zh": "给朋友发消息", "pinyin": "gěi péng you fā xiāo xi", "en": "send a message to friends" }, { "zh": "往登机口走", "pinyin": "wǎng dēng jī kǒu zǒu", "en": "walk toward the gate" }] }
+    ],
+    "zhTemplate": "我一{trigger}，就{action}。",
+    "pinyinTemplate": "wǒ yì {trigger}， jiù {action}。",
+    "enTemplate": "As soon as {trigger}, I {action}.",
+    "noteTitle": "Link instant actions with 一…就…",
+    "noteBody": "Put the trigger after 一 and the immediate reaction right after 就."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · At the airport before departure",
+      "setting": "Lin An checks in with you before boarding a flight.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "你到机场了吗？今天早上高速公路没堵车吧？", "pinyin": "nǐ dào jī chǎng le ma？ jīn tiān zǎo shang gāo sù gōng lù méi dǔ chē ba？", "english": "Have you arrived at the airport? Was the highway free of traffic jams this morning?" },
+        { "speaker": "You", "chinese": "一路交通很顺利！我至少提前两小时到了，一拿到登机牌就去安检了。", "pinyin": "yí lù jiāo tōng hěn shùn lì！ wǒ zhì shǎo tí qián liǎng xiǎo shí dào le， yì ná dào dēng jī pái jiù qù ān jiǎn le。", "english": "Traffic was smooth the whole way! I arrived at least two hours early and went straight to security as soon as I got my boarding pass.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "太棒了！那航班准时吗？究竟几点起飞？", "pinyin": "tài bàng le！ nà háng bān zhǔn shí ma？ jiū jìng jǐ diǎn qǐ fēi？", "english": "Awesome! Is the flight on time? What time does it take off in the end?" },
+        { "speaker": "You", "chinese": "一切正常，十点准时起飞，降落以后我直接给你发消息。", "pinyin": "yí qiè zhèng cháng， shí diǎn zhǔn shí qǐ fēi， jiàng luò yǐ hòu wǒ zhí jiē gěi nǐ fā xiāo xi。", "english": "Everything is normal—it takes off on time at ten, and right after landing I will message you.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Looking back at twenty lessons",
+      "setting": "Gao Ming congratulates you on finishing the entire HSK 4 pathway.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "祝贺你！听说你已经把这二十课全都学完了！", "pinyin": "zhù hè nǐ！ tīng shuō nǐ yǐ jīng bǎ zhè èr shí kè quán dōu xué wán le！", "english": "Congratulations! I heard you have already finished all twenty lessons!" },
+        { "speaker": "You", "chinese": "谢谢！刚开始学的时候我还觉得有点儿难，学着学着就越来越顺了。", "pinyin": "xiè xie！ gāng kāi shǐ xué de shí hou wǒ hái jué de yǒu diǎn er nán， xué zhe xué zhe jiù yuè lái yuè shùn le。", "english": "Thanks! When I first started, it felt a bit hard, and as I kept studying it got smoother and smoother.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "说起你的进步，每天坚持一点点，真是起了很大的作用。", "pinyin": "shuō qǐ nǐ de jìn bù， měi tiān jiān chí yì diǎn dian， zhēn shì qǐ le hěn dà de zuò yòng。", "english": "Speaking of your progress, keeping at it a little every day really made a huge difference." },
+        { "speaker": "You", "chinese": "是啊，现在出门旅行、和朋友交流，我更有信心了！", "pinyin": "shì a， xiàn zài chū mén lǚ xíng、 hé péng you jiāo liú， wǒ gèng yǒu xìn xīn le！", "english": "Yes—now when traveling or chatting with friends, I feel much more confident!", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "你到机场了吗？今天早上高速公路没堵车吧？", "pinyin": "nǐ dào jī chǎng le ma？ jīn tiān zǎo shang gāo sù gōng lù méi dǔ chē ba？", "english": "Have you arrived at the airport? Was the highway free of traffic jams this morning?" },
+    { "speaker": "You", "chinese": "一路交通很顺利！我至少提前两小时到了，一拿到登机牌就去安检了。", "pinyin": "yí lù jiāo tōng hěn shùn lì！ wǒ zhì shǎo tí qián liǎng xiǎo shí dào le， yì ná dào dēng jī pái jiù qù ān jiǎn le。", "english": "Traffic was smooth the whole way! I arrived at least two hours early and went straight to security as soon as I got my boarding pass.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "太棒了！那航班准时吗？究竟几点起飞？", "pinyin": "tài bàng le！ nà háng bān zhǔn shí ma？ jiū jìng jǐ diǎn qǐ fēi？", "english": "Awesome! Is the flight on time? What time does it take off in the end?" },
+    { "speaker": "You", "chinese": "一切正常，十点准时起飞，降落以后我直接给你发消息。", "pinyin": "yí qiè zhèng cháng， shí diǎn zhǔn shí qǐ fēi， jiàng luò yǐ hòu wǒ zhí jiē gěi nǐ fā xiāo xi。", "english": "Everything is normal—it takes off on time at ten, and right after landing I will message you.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l20-b1", "prompt": "Say: As soon as the plane landed, I sent a message home.", "english": "As soon as the plane landed, I sent a message home.", "tokens": [{ "zh": "飞机", "pinyin": "fēi jī" }, { "zh": "一降落，", "pinyin": "yí jiàng luò，" }, { "zh": "我就", "pinyin": "wǒ jiù" }, { "zh": "给家里发消息。", "pinyin": "gěi jiā lǐ fā xiāo xi。" }], "answerOrder": [0, 1, 2, 3], "explanation": "一…就… connects landing with immediately sending a message." },
+    { "id": "hsk4-l20-b2", "prompt": "Say: Chatting away on the train, we arrived at the station.", "english": "Chatting away on the train, we arrived at the station.", "tokens": [{ "zh": "我们在车上", "pinyin": "wǒ men zài chē shang" }, { "zh": "聊着聊着", "pinyin": "liáo zhe liáo zhe" }, { "zh": "就", "pinyin": "jiù" }, { "zh": "到站了。", "pinyin": "dào zhàn le。" }], "answerOrder": [0, 1, 2, 3], "explanation": "V+着+V+着 shows arriving naturally while chatting." },
+    { "id": "hsk4-l20-b3", "prompt": "Say: How many kilometers is it from here to the airport in the end?", "english": "How many kilometers is it from here to the airport in the end?", "tokens": [{ "zh": "从这儿到机场", "pinyin": "cóng zhèr dào jī chǎng" }, { "zh": "究竟", "pinyin": "jiū jìng" }, { "zh": "有多少", "pinyin": "yǒu duō shao" }, { "zh": "公里？", "pinyin": "gōng lǐ？" }], "answerOrder": [0, 1, 2, 3], "explanation": "究竟 emphasizes asking for the exact final number." },
+    { "id": "hsk4-l20-b4", "prompt": "Say: Congratulations on completing the whole course!", "english": "Congratulations on completing the whole course!", "tokens": [{ "zh": "祝贺你", "pinyin": "zhù hè nǐ" }, { "zh": "顺利", "pinyin": "shùn lì" }, { "zh": "完成了", "pinyin": "wán chéng le" }, { "zh": "全部课程！", "pinyin": "quán bù kè chéng！" }], "answerOrder": [0, 1, 2, 3], "explanation": "祝贺你 celebrates an achievement." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l20-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the pattern showing gradual change during an ongoing action.", "sentenceBefore": "我们一边走一边说话，", "sentenceAfter": "就笑起来了。", "englishHint": "Walking and talking along, we gradually started laughing.", "options": [{ "text": "说着说着", "explanation": "V+着+V+着 shows a natural transition while continuing to talk." }, { "text": "只好", "explanation": "只好 means have no choice but to." }, { "text": "至少", "explanation": "至少 means at least." }], "answer": 0 },
+    { "id": "hsk4-l20-e2", "kind": "fill-blank", "badge": "Vocabulary", "prompt": "Choose the verb meaning “have no choice but to.”", "sentenceBefore": "航班推迟了，我们", "sentenceAfter": "在机场再等一会儿。", "englishHint": "The flight was delayed, so we had no choice but to wait a bit longer at the airport.", "options": [{ "text": "最好", "explanation": "最好 means had better." }, { "text": "只好", "explanation": "只好 means have no choice but to." }, { "text": "专门", "explanation": "专门 means specially." }], "answer": 1 },
+    { "id": "hsk4-l20-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. How far is the hotel from the subway?", "audioText": "酒店距离地铁站只有五百米。", "options": [{ "text": "Thirty kilometers", "explanation": "Thirty kilometers is not mentioned." }, { "text": "Two hours away", "explanation": "Two hours is not mentioned." }, { "text": "Only 500 meters", "explanation": "只有五百米 means only 500 meters." }], "answer": 2 },
+    { "id": "hsk4-l20-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. When should you arrive for an international flight?", "audioText": "坐国际航班至少提前两个小时到机场。", "options": [{ "text": "At least two hours early", "explanation": "至少提前两个小时 means at least two hours in advance." }, { "text": "Ten minutes before takeoff", "explanation": "Ten minutes is too late." }, { "text": "After the plane lands", "explanation": "Not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l20-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks how to get to the train station from the intersection ahead.", "speakerLine": "请问到前面的路口怎么走？", "englishHint": "Tell them to turn left at the intersection and they will arrive.", "options": [{ "text": "我办理了签证。", "explanation": "Visa is unrelated to directions." }, { "text": "到前面路口往左转就到了，周围交通很方便。", "explanation": "Clear directions using 转 and 周围." }, { "text": "这个行李箱很重。", "explanation": "A heavy suitcase does not give directions." }], "answer": 1 },
+    { "id": "hsk4-l20-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend congratulates you on finishing all 20 HSK 4 lessons.", "speakerLine": "祝贺你顺利完成了全部课程！", "englishHint": "Thank them warmly and say daily persistence played a big role.", "options": [{ "text": "高速公路堵车了。", "explanation": "Traffic is unrelated." }, { "text": "我迷路了。", "explanation": "Getting lost does not respond to congratulations." }, { "text": "谢谢！每天坚持一点点真的起了很大的作用。", "explanation": "Warm, reflective reply using 作用." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l20-q1", "prompt": "What does 一…就… express in 飞机一降落，我就给你打电话？", "options": [{ "text": "As soon as the plane lands, I will call you right away.", "explanation": "一…就… links two immediate actions." }, { "text": "I will call you before boarding.", "explanation": "降落 means land." }, { "text": "I cannot call you today.", "explanation": "It is a positive promise, not a refusal." }], "answer": 0 },
+    { "id": "hsk4-l20-q2", "prompt": "What is the opposite of 起飞 (take off)?", "options": [{ "text": "出发", "explanation": "出发 means set off." }, { "text": "降落", "explanation": "起飞 is take off; 降落 is land." }, { "text": "堵车", "explanation": "堵车 means traffic jam." }], "answer": 1 },
+    { "id": "hsk4-l20-q3", "prompt": "What does 至少 mean in 至少提前两个小时到机场？", "options": [{ "text": "At most", "explanation": "At most is 最多 / 至多." }, { "text": "Less than", "explanation": "Less than is 少于." }, { "text": "At least", "explanation": "至少 means at least." }], "answer": 2 },
+    { "id": "hsk4-l20-q4", "prompt": "Which measure word fits 一___城市 and 一___山?", "options": [{ "text": "座", "explanation": "座 is used for mountains, bridges, buildings, and cities." }, { "text": "趟", "explanation": "趟 is for round trips." }, { "text": "台", "explanation": "台 is for machines." }], "answer": 0 },
+    { "id": "hsk4-l20-q5", "prompt": "What does 起来 mean in 这座城市看起来很美？", "options": [{ "text": "Stand up", "explanation": "Here 起来 follows a sensory verb 看 to mean “looks like.”" }, { "text": "Looks (beautiful) / seems", "explanation": "看起来 means “looks / appears.”" }, { "text": "Wake up", "explanation": "Wake up is 醒来 or 起床." }], "answer": 1 },
+    { "id": "hsk4-l20-q6", "prompt": "What does 祝贺你 mean?", "options": [{ "text": "I am afraid", "explanation": "I am afraid is 恐怕." }, { "text": "Excuse me", "explanation": "Excuse me is 打扰一下." }, { "text": "Congratulations to you", "explanation": "祝贺 means congratulate." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "旅", "pinyin": "lǚ", "meaning": "travel; trip", "focus": "Left 方 paired with right 旅-component.", "strokeNote": "Write 方 compactly on left; draw top flick, horizontal, inner left sweep, vertical hook, and right sweep on right.", "paths": ["M46 28 L56 48", "M24 62 L78 62", "M52 88 L74 88 L66 164 L52 150", "M50 64 L26 146", "M112 28 L86 78", "M102 58 L166 58", "M138 72 L96 106", "M122 104 L122 172 L104 156", "M162 96 L132 124", "M124 114 L170 168"] },
+    { "hanzi": "登", "pinyin": "dēng", "meaning": "board; climb; ascend", "focus": "癶 canopy perched cleanly above 豆.", "strokeNote": "Spread the top strokes of 癶 wide so 豆 sits centered underneath.", "paths": ["M46 38 L88 38 L40 94", "M56 58 L72 74", "M132 34 L108 58", "M154 48 L130 72", "M96 48 L168 96", "M64 90 L136 90", "M66 106 L66 138", "M66 108 L134 108 L130 138", "M68 136 L132 136", "M72 146 L84 166", "M128 144 L116 166", "M36 168 L164 168"] },
+    { "hanzi": "转", "pinyin": "zhuǎn", "meaning": "turn; transfer", "focus": "Car radical 车 on left, 专 on right.", "strokeNote": "Keep 车 slim on left; write two bars, angled turn, and closing dot of 专 on the right.", "paths": ["M26 52 L78 52", "M46 70 L28 112 L80 112", "M22 132 L82 126", "M54 28 L54 172", "M96 54 L158 54", "M84 94 L168 94", "M126 28 L108 132 L156 132", "M128 144 L156 172"] },
+    { "hanzi": "座", "pinyin": "zuò", "meaning": "seat; measure word for mountains/cities", "focus": "Shelter 广 enclosing 坐 (two 人 sitting on 土).", "strokeNote": "Draw 广 first, then place the two small 人 figures cleanly above 土 inside.", "paths": ["M96 24 L104 42", "M40 46 L168 46", "M44 48 L30 168", "M86 64 L60 110", "M76 88 L96 108", "M142 64 L116 110", "M132 88 L154 108", "M108 56 L108 164", "M68 132 L150 132", "M48 166 L170 166"] }
+  ],
+  "phrases": [
+    { "chinese": "飞机一降落，我就给你发消息。", "pinyin": "fēi jī yí jiàng luò， wǒ jiù gěi nǐ fā xiāo xi。", "english": "As soon as the plane lands, I will send you a message.", "context": "Promise a quick update upon arrival." },
+    { "chinese": "祝贺你顺利完成了全部课程！", "pinyin": "zhù hè nǐ shùn lì wán chéng le quán bù kè chéng！", "english": "Congratulations on smoothly completing the entire course!", "context": "Celebrate finishing HSK 4." }
+  ],
+  "steps": [
+    { "id": "hsk4-l20-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 往左转, 乘坐飞机, and 究竟 with clear tones." },
+    { "id": "hsk4-l20-words", "kind": "words", "title": "Words for the journey", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l20-grammar", "kind": "grammar", "title": "Transitions & reflection", "eyebrow": "3 · Guided practice", "intro": "Master V+着+V+着, 一…就…, 究竟, 起来, and V+起." },
+    { "id": "hsk4-l20-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Connect immediate actions with 一…就…." },
+    { "id": "hsk4-l20-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l20-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l20-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l20-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l20-challenge", "kind": "challenge", "title": "Lesson 20 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

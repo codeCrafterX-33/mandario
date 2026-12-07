@@ -77,6 +77,22 @@ import hsk4Lesson01 from '@/content/course/hsk-4/lessons/lesson-01.json';
 import hsk4Lesson02 from '@/content/course/hsk-4/lessons/lesson-02.json';
 import hsk4Lesson03 from '@/content/course/hsk-4/lessons/lesson-03.json';
 import hsk4Lesson04 from '@/content/course/hsk-4/lessons/lesson-04.json';
+import hsk4Lesson05 from '@/content/course/hsk-4/lessons/lesson-05.json';
+import hsk4Lesson06 from '@/content/course/hsk-4/lessons/lesson-06.json';
+import hsk4Lesson07 from '@/content/course/hsk-4/lessons/lesson-07.json';
+import hsk4Lesson08 from '@/content/course/hsk-4/lessons/lesson-08.json';
+import hsk4Lesson09 from '@/content/course/hsk-4/lessons/lesson-09.json';
+import hsk4Lesson10 from '@/content/course/hsk-4/lessons/lesson-10.json';
+import hsk4Lesson11 from '@/content/course/hsk-4/lessons/lesson-11.json';
+import hsk4Lesson12 from '@/content/course/hsk-4/lessons/lesson-12.json';
+import hsk4Lesson13 from '@/content/course/hsk-4/lessons/lesson-13.json';
+import hsk4Lesson14 from '@/content/course/hsk-4/lessons/lesson-14.json';
+import hsk4Lesson15 from '@/content/course/hsk-4/lessons/lesson-15.json';
+import hsk4Lesson16 from '@/content/course/hsk-4/lessons/lesson-16.json';
+import hsk4Lesson17 from '@/content/course/hsk-4/lessons/lesson-17.json';
+import hsk4Lesson18 from '@/content/course/hsk-4/lessons/lesson-18.json';
+import hsk4Lesson19 from '@/content/course/hsk-4/lessons/lesson-19.json';
+import hsk4Lesson20 from '@/content/course/hsk-4/lessons/lesson-20.json';
 
 export * from "./chinese-course-types";
 import type { CourseTrackId, CourseUnit, RoadmapLessonEntry, ChineseLesson, CourseTrack } from "./chinese-course-types";
@@ -165,8 +181,11 @@ export const hsk3Lessons: ChineseLesson[] = ([hsk3Lesson01, hsk3Lesson02, hsk3Le
   .sort((a, b) => a.number - b.number);
 
 export const hsk4Units = hsk4ManifestData.units as CourseUnit[];
-export const hsk4Lessons: ChineseLesson[] = ([hsk4Lesson01, hsk4Lesson02, hsk4Lesson03, hsk4Lesson04] as ChineseLesson[])
-  .map((lesson) => ({ ...lesson, trackId: 'hsk-4' as const }))
+export const hsk4Lessons: ChineseLesson[] = ([hsk4Lesson01, hsk4Lesson02, hsk4Lesson03, hsk4Lesson04, hsk4Lesson05, hsk4Lesson06, hsk4Lesson07, hsk4Lesson08, hsk4Lesson09, hsk4Lesson10, hsk4Lesson11, hsk4Lesson12, hsk4Lesson13, hsk4Lesson14, hsk4Lesson15, hsk4Lesson16, hsk4Lesson17, hsk4Lesson18, hsk4Lesson19, hsk4Lesson20] as ChineseLesson[])
+  .map((lesson) => {
+    const episodes = readyListeningEpisodes.filter(episode => episode.trackId === 'hsk-4' && episode.prerequisite === lesson.slug);
+    return { ...lesson, trackId: 'hsk-4' as const, ...(episodes.length ? { listening: episodes[0], listeningEpisodes: episodes } : {}) };
+  })
   .sort((a, b) => a.number - b.number);
 
 export const courseTracks: Record<CourseTrackId, CourseTrack> = {
@@ -177,7 +196,7 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
     syllabusEyebrow: '20-LESSON HSK 4 SYLLABUS',
     syllabusHeading: 'Table of Contents · Five Units',
     noteTitle: 'Step into intermediate fluency.',
-    noteBody: 'Unit 1 (Lessons 1–4) is live now, focusing on relationships, lasting friendships, first impressions, and meaningful work. Units 2–5 will expand the full 20-lesson pathway toward 1,200 cumulative HSK words.',
+    noteBody: 'All 20 original lessons across Units 1–5 are live now, covering all 600 official HSK 4 headwords and 100 grammar points toward 1,200 cumulative HSK words.',
     units: hsk4Units, lessons: hsk4Lessons,
   },
   'hsk-3': {

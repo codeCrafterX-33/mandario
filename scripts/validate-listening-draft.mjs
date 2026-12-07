@@ -3,7 +3,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 export function loadListeningLessons(root = '.') {
-  return [1, 2, 3].flatMap(level => {
+  return [1, 2, 3, 4].flatMap(level => {
     const dir = path.join(root, `content/course/hsk-${level}/lessons`);
     return existsSync(dir) ? readdirSync(dir).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(path.join(dir, f), 'utf8'))) : [];
   });

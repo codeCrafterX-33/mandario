@@ -1,0 +1,228 @@
+{
+  "title": "Clearing the air",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-friends-who-stay",
+  "audioKey": "dialogue:hsk4-02-clearing-the-air",
+  "targetSeconds": 130,
+  "lines": [
+    [
+      "Lin",
+      "你下午有空吗？我正好要去学校旁边的咖啡店，想跟你商量一件事。",
+      "Nǐ xiàwǔ yǒu kòng ma? Wǒ zhènghǎo yào qù xuéxiào pángbiān de kāfēidiàn, xiǎng gēn nǐ shāngliang yí jiàn shì.",
+      "Are you free this afternoon? I happen to be going to the café by school and want to talk something over."
+    ],
+    [
+      "Chen",
+      "有空。你是不是想谈小周？周末聚会的时候，我看你们俩差不多没说话。",
+      "Yǒu kòng. Nǐ shì bu shì xiǎng tán Xiǎo Zhōu? Zhōumò jùhuì de shíhou, wǒ kàn nǐmen liǎ chàbuduō méi shuōhuà.",
+      "I am. Is it about Xiao Zhou? I noticed you two barely spoke at the weekend get-together."
+    ],
+    [
+      "Lin",
+      "对。我进门的时候，她正好在跟别人聊天。我跟她打招呼，她却没回答。",
+      "Duì. Wǒ jìn mén de shíhou, tā zhènghǎo zài gēn biérén liáotiān. Wǒ gēn tā dǎ zhāohu, tā què méi huídá.",
+      "Yes. She happened to be talking to someone when I came in. I said hello, but she didn’t answer."
+    ],
+    [
+      "Chen",
+      "她可能没听见。那天音乐很响，我坐在她旁边，也得说两遍她才听得清楚。",
+      "Tā kěnéng méi tīngjiàn. Nà tiān yīnyuè hěn xiǎng, wǒ zuò zài tā pángbiān, yě děi shuō liǎng biàn tā cái tīng de qīngchu.",
+      "She might not have heard you. The music was loud. Even sitting next to her, I had to say things twice."
+    ],
+    [
+      "Lin",
+      "其实我更在意后来发生的事。我开了个玩笑，大家都笑了，而她一句话也没说。",
+      "Qíshí wǒ gèng zàiyì hòulái fāshēng de shì. Wǒ kāi le ge wánxiào, dàjiā dōu xiào le, ér tā yí jù huà yě méi shuō.",
+      "What bothered me more was what happened next. I made a joke. Everyone laughed, but she didn’t say a word."
+    ],
+    [
+      "Chen",
+      "你说的是她刚搬家那件事吗？她最近还没适应那边的生活，平时也很少见到朋友。",
+      "Nǐ shuō de shì tā gāng bānjiā nà jiàn shì ma? Tā zuìjìn hái méi shìyìng nàbiān de shēnghuó, píngshí yě hěn shǎo jiàndào péngyou.",
+      "Was it about her recent move? She hasn’t settled in there yet and rarely sees her friends."
+    ],
+    [
+      "Lin",
+      "是。我以为她跟我一样觉得好笑，却没想到她可能正在为这件事烦恼。",
+      "Shì. Wǒ yǐwéi tā gēn wǒ yíyàng juéde hǎoxiào, què méi xiǎngdào tā kěnéng zhèngzài wèi zhè jiàn shì fánnǎo.",
+      "Yes. I assumed she found it funny too. I didn’t think she might be worried about it."
+    ],
+    [
+      "Chen",
+      "尽管你没有别的意思，她听起来却可能觉得你不理解她。你们后来联系过吗？",
+      "Jǐnguǎn nǐ méiyǒu bié de yìsi, tā tīng qǐlai què kěnéng juéde nǐ bù lǐjiě tā. Nǐmen hòulái liánxì guo ma?",
+      "Even though you didn’t mean anything by it, she may have felt misunderstood. Have you been in touch since?"
+    ],
+    [
+      "Lin",
+      "没有。我写了两三条消息，可是最后都没发。我怕说不清楚，让误会变得更大。",
+      "Méiyǒu. Wǒ xiě le liǎng sān tiáo xiāoxi, kěshì zuìhòu dōu méi fā. Wǒ pà shuō bu qīngchu, ràng wùhuì biàn de gèng dà.",
+      "No. I wrote two or three messages but never sent them. I worried I’d explain it badly and make it worse."
+    ],
+    [
+      "Chen",
+      "那就先问她能不能见面。你可以先道歉，再听她怎么说，不用急着解释。",
+      "Nà jiù xiān wèn tā néng bu néng jiànmiàn. Nǐ kěyǐ xiān dàoqiàn, zài tīng tā zěnme shuō, bú yòng jízhe jiěshì.",
+      "Ask if you can meet. Apologize first, then hear her out. There’s no need to rush into explaining yourself."
+    ],
+    [
+      "Lin",
+      "好主意。她晚上下班以后正好要来学校附近买东西，我可以邀请她一起喝杯茶。",
+      "Hǎo zhǔyi. Tā wǎnshang xiàbān yǐhòu zhènghǎo yào lái xuéxiào fùjìn mǎi dōngxi, wǒ kěyǐ yāoqǐng tā yìqǐ hē bēi chá.",
+      "Good idea. She happens to be shopping near school after work tonight. I can invite her for tea."
+    ],
+    [
+      "Chen",
+      "你也可以问问她搬家以后有什么需要帮忙的。真正的朋友不一定常见面，却会互相支持。",
+      "Nǐ yě kěyǐ wènwen tā bānjiā yǐhòu yǒu shénme xūyào bāngmáng de. Zhēnzhèng de péngyou bù yídìng cháng jiànmiàn, què huì hùxiāng zhīchí.",
+      "You can also ask if she needs help after the move. Real friends may rarely meet, but they support one another."
+    ],
+    [
+      "Lin",
+      "对。上次我换工作的时候，她还陪我吃了顿饭，鼓励我慢慢适应。我一直没好好感谢她。",
+      "Duì. Shàng cì wǒ huàn gōngzuò de shíhou, tā hái péi wǒ chī le dùn fàn, gǔlì wǒ mànmàn shìyìng. Wǒ yìzhí méi hǎohāo gǎnxiè tā.",
+      "Right. When I changed jobs, she had a meal with me and encouraged me to take my time settling in. I never properly thanked her."
+    ],
+    [
+      "Chen",
+      "那今晚正好可以告诉她。如果她今天没有时间，也可以换一天，让她选一个方便的时间。",
+      "Nà jīnwǎn zhènghǎo kěyǐ gàosu tā. Rúguǒ tā jīntiān méiyǒu shíjiān, yě kěyǐ huàn yì tiān, ràng tā xuǎn yí ge fāngbiàn de shíjiān.",
+      "Tonight is a good chance to tell her. If she’s busy today, try another day and let her pick a time that works."
+    ],
+    [
+      "Lin",
+      "好，我现在就问她。谢谢你愿意听我说。刚才我还很担心，现在知道该怎么办了。",
+      "Hǎo, wǒ xiànzài jiù wèn tā. Xièxie nǐ yuànyì tīng wǒ shuō. Gāngcái wǒ hái hěn dānxīn, xiànzài zhīdào gāi zěnme bàn le.",
+      "Okay, I’ll ask now. Thanks for listening. I was worried a minute ago, but now I know what to do."
+    ],
+    [
+      "Chen",
+      "别客气。等你们聊完，要是都愿意，咱们下周再一起吃顿饭，聊聊最近的生活。",
+      "Bié kèqi. Děng nǐmen liáo wán, yàoshi dōu yuànyì, zánmen xià zhōu zài yìqǐ chī dùn fàn, liáoliao zuìjìn de shēnghuó.",
+      "Anytime. After you’ve talked, if you both feel like it, let’s eat together next week and catch up."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "小周为什么可能没听见林打招呼？",
+      "options": [
+        "音乐很响。",
+        "她已经走了。",
+        "她在看电影。"
+      ],
+      "answer": 0,
+      "line": 3,
+      "cue": "听陈说那天的音乐。"
+    },
+    {
+      "prompt": "What was Lin’s joke about?",
+      "options": [
+        "A new job.",
+        "Xiao Zhou’s move.",
+        "A school concert."
+      ],
+      "answer": 1,
+      "line": 5,
+      "cue": "Chen checks what the joke was about."
+    },
+    {
+      "prompt": "林写了消息以后做了什么？",
+      "options": [
+        "马上发了。",
+        "给别人看了。",
+        "一条也没发。"
+      ],
+      "answer": 2,
+      "line": 8,
+      "cue": "听林说最后有没有发消息。"
+    },
+    {
+      "prompt": "What does Chen suggest doing first at the meeting?",
+      "options": [
+        "Explain the joke.",
+        "Apologize.",
+        "Order tea."
+      ],
+      "answer": 1,
+      "line": 9,
+      "cue": "Notice the order Chen gives."
+    },
+    {
+      "prompt": "林换工作的时候，小周怎么支持林？",
+      "options": [
+        "陪林吃饭。",
+        "帮林搬家。",
+        "送林音乐会的票。"
+      ],
+      "answer": 0,
+      "line": 12,
+      "cue": "听林回忆换工作那一次。"
+    }
+  ],
+  "intentCues": [
+    "Ask to talk something over.",
+    "Guess why a friend wants to talk.",
+    "Describe a greeting that went unanswered.",
+    "Offer another explanation.",
+    "Describe a joke that landed badly.",
+    "Ask what the joke was about.",
+    "Say what you overlooked.",
+    "Explain how the other person might feel.",
+    "Say why you held back a message.",
+    "Suggest how to start a conversation.",
+    "Offer to meet at a convenient time.",
+    "Suggest a concrete way to help.",
+    "Recall a time you were supported.",
+    "Offer flexibility in choosing a time.",
+    "Thank your friend for listening.",
+    "Suggest catching up later."
+  ],
+  "preListen": [
+    {
+      "chinese": "在意",
+      "pinyin": "zàiyì",
+      "english": "to care about or be bothered by"
+    },
+    {
+      "chinese": "解释",
+      "pinyin": "jiěshì",
+      "english": "to explain"
+    }
+  ],
+  "starts": [
+    0,
+    5.96,
+    14.23,
+    21.23,
+    29.47,
+    36.99,
+    44.4,
+    51.99,
+    59.06,
+    67.23,
+    73.8,
+    81.14,
+    89.16,
+    97.18,
+    104.79,
+    112
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-02-clearing-the-air-line-01",
+    "dialogue:hsk4-02-clearing-the-air-line-02",
+    "dialogue:hsk4-02-clearing-the-air-line-03",
+    "dialogue:hsk4-02-clearing-the-air-line-04",
+    "dialogue:hsk4-02-clearing-the-air-line-05",
+    "dialogue:hsk4-02-clearing-the-air-line-06",
+    "dialogue:hsk4-02-clearing-the-air-line-07",
+    "dialogue:hsk4-02-clearing-the-air-line-08",
+    "dialogue:hsk4-02-clearing-the-air-line-09",
+    "dialogue:hsk4-02-clearing-the-air-line-10",
+    "dialogue:hsk4-02-clearing-the-air-line-11",
+    "dialogue:hsk4-02-clearing-the-air-line-12",
+    "dialogue:hsk4-02-clearing-the-air-line-13",
+    "dialogue:hsk4-02-clearing-the-air-line-14",
+    "dialogue:hsk4-02-clearing-the-air-line-15",
+    "dialogue:hsk4-02-clearing-the-air-line-16"
+  ]
+}

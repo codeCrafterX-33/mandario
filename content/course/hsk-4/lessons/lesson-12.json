@@ -1,0 +1,198 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-seeing-with-care",
+  "number": 12,
+  "unitNumber": 3,
+  "title": "Looking with an open mind",
+  "chinese": "用心看世界",
+  "pinyin": "yòng xīn kàn shì jiè",
+  "minutes": 45,
+  "color": "blue",
+  "defaultPinyin": true,
+  "subtitle": "Discuss language, clear communication, and open-minded observation: explain details accurately, compare viewpoints, and speak fluently.",
+  "goals": [
+    "Join two equal predicates cleanly with 并且.",
+    "Express concession with 再…也… and frame topics with 对于.",
+    "Mean “every single one” with reduplicated measure words (名量词重叠) and contrast opposites with 相反."
+  ],
+  "words": [
+    { "hanzi": "并且", "pinyin": "bìng qiě", "meaning": "and; moreover; furthermore", "hint": "Connects two verbs or adjectives with the same subject.", "pos": "conj.", "example": { "zh": "他用简单并且准确的话解释了这个词语。", "pinyin": "tā yòng jiǎn dān bìng qiě zhǔn què de huà jiě shì le zhè gè cí yǔ。", "en": "He explained this word using simple and accurate phrasing." } },
+    { "hanzi": "对于", "pinyin": "duì yú", "meaning": "regarding; as for; toward", "hint": "Introduces the topic or object of attitude/discussion at the start.", "pos": "prep.", "example": { "zh": "对于学好一门语言，多听多说非常关键。", "pinyin": "duì yú xué hǎo yì mén yǔ yán， duō tīng duō shuō fēi cháng guān jiàn。", "en": "Regarding mastering a language, listening and speaking more is crucial." } },
+    { "hanzi": "相反", "pinyin": "xiāng fǎn", "meaning": "opposite; on the contrary", "hint": "Opposite of 相同 (same).", "pos": "adj./conj.", "example": { "zh": "这两个词语的意思完全相反。", "pinyin": "zhè liǎng gè cí yǔ de yì si wán quán xiāng fǎn。", "en": "The meanings of these two words are completely opposite." } },
+    { "hanzi": "相同", "pinyin": "xiāng tóng", "meaning": "identical; the same", "hint": "Opposite of 相反 or 不同.", "pos": "adj.", "example": { "zh": "我们俩对这件事的想法几乎相同。", "pinyin": "wǒ men liǎ duì zhè jiàn shì de xiǎng fǎ jī hū xiāng tóng。", "en": "The two of us have almost identical thoughts on this matter." } },
+    { "hanzi": "详细", "pinyin": "xiáng xì", "meaning": "detailed; thorough", "hint": "Often modifies 说明, 解释, or 介绍.", "pos": "adj.", "example": { "zh": "谢谢你给我做了这么详细的说明。", "pinyin": "xiè xie nǐ gěi wǒ zuò le zhè me xiáng xì de shuō míng。", "en": "Thank you for giving me such a detailed explanation." } },
+    { "hanzi": "准确", "pinyin": "zhǔn què", "meaning": "accurate; exact", "hint": "Describes pronunciation, numbers, or translations.", "pos": "adj.", "example": { "zh": "她的汉语发音非常准确。", "pinyin": "tā de hàn yǔ fā yīn fēi cháng zhǔn què。", "en": "Her Chinese pronunciation is very accurate." } },
+    { "hanzi": "说明", "pinyin": "shuō míng", "meaning": "explain; show; instructions", "hint": "Works as verb (“explain”) or noun (“explanation”).", "pos": "v./n.", "example": { "zh": "这个例子清楚地说明了语法的用法。", "pinyin": "zhè gè lì zi qīng chu de shuō míng le yǔ fǎ de yòng fǎ。", "en": "This example clearly illustrates how the grammar is used." } },
+    { "hanzi": "解释", "pinyin": "jiě shì", "meaning": "explain; interpret", "hint": "Focuses on clarifying something unclear or misunderstood.", "pos": "v./n.", "example": { "zh": "老师耐心地解释了这两个词的区别。", "pinyin": "lǎo shī nài xīn de jiě shì le zhè liǎng gè cí de qū bié。", "en": "The teacher patiently explained the difference between these two words." } },
+    { "hanzi": "讨论", "pinyin": "tǎo lùn", "meaning": "discuss; talk over", "hint": "Used for group conversations and exchanging views.", "pos": "v.", "example": { "zh": "课堂上大家热烈地讨论了这个问题。", "pinyin": "kè táng shang dà jiā rè liè de tǎo lùn le zhè gè wèn tí。", "en": "In class everyone discussed this question enthusiastically." } },
+    { "hanzi": "交流", "pinyin": "jiāo liú", "meaning": "exchange; communicate", "hint": "Covers exchanging ideas, culture, or experience.", "pos": "v./n.", "example": { "zh": "多和本地人交流，口语会进步很快。", "pinyin": "duō hé běn dì rén jiāo liú， kǒu yǔ huì jìn bù hěn kuài。", "en": "Communicating more with locals helps your spoken skills improve quickly." } },
+    { "hanzi": "对话", "pinyin": "duì huà", "meaning": "dialogue; conversation", "hint": "Works as noun or verb.", "pos": "n./v.", "example": { "zh": "请先听一遍这段对话，再回答问题。", "pinyin": "qǐng xiān tīng yí biàn zhè duàn duì huà， zài huí dá wèn tí。", "en": "Please listen to this dialogue once first, then answer the questions." } },
+    { "hanzi": "词语", "pinyin": "cí yǔ", "meaning": "word; expression; term", "hint": "Refers to vocabulary words and phrases.", "pos": "n.", "example": { "zh": "我把今天学到的新词语记在了本子上。", "pinyin": "wǒ bǎ jīn tiān xué dào de xīn cí yǔ jì zài le běn zi shang。", "en": "I wrote down the new words I learned today in my notebook." } },
+    { "hanzi": "语法", "pinyin": "yǔ fǎ", "meaning": "grammar", "hint": "Refers to sentence structure and grammar rules.", "pos": "n.", "example": { "zh": "把语法放在对话里记，更容易用出来。", "pinyin": "bǎ yǔ fǎ fàng zài duì huà lǐ jì， gèng róng yì yòng chū lái。", "en": "Remembering grammar inside dialogues makes it easier to use actively." } },
+    { "hanzi": "语言", "pinyin": "yǔ yán", "meaning": "language", "hint": "Common in 学习一门语言 (learn a language).", "pos": "n.", "example": { "zh": "语言是人与人之间交流的桥梁。", "pinyin": "yǔ yán shì rén yǔ rén zhī jiān jiāo liú de qiáo liáng。", "en": "Language is a bridge for communication between people." } },
+    { "hanzi": "翻译", "pinyin": "fān yì", "meaning": "translate; translator", "hint": "Works as verb (“translate”) or noun (“translator/translation”).", "pos": "v./n.", "example": { "zh": "这句话用中文怎么翻译更自然？", "pinyin": "zhè jù huà yòng zhōng wén zěn me fān yì gèng zì rán？", "en": "How can this sentence be translated into Chinese more naturally?" } },
+    { "hanzi": "懒", "pinyin": "lǎn", "meaning": "lazy", "hint": "Opposite of 勤奋 / 努力.", "pos": "adj.", "example": { "zh": "学语言不能懒，每天都要开口练。", "pinyin": "xué yǔ yán bù néng lǎn， měi tiān dōu yào kāi kǒu liàn。", "en": "You cannot be lazy when learning a language—practise speaking every day." } },
+    { "hanzi": "老虎", "pinyin": "lǎo hǔ", "meaning": "tiger", "hint": "Measured with 只: 一只老虎.", "pos": "n.", "example": { "zh": "动物园里那只老虎正在树下休息。", "pinyin": "dòng wù yuán lǐ nà zhī lǎo hǔ zhèng zài shù xià xiū xi。", "en": "That tiger in the zoo is resting under a tree." } },
+    { "hanzi": "礼拜天", "pinyin": "lǐ bài tiān", "meaning": "Sunday (spoken)", "hint": "Spoken synonym of 星期天 / 周日.", "pos": "n.", "example": { "zh": "礼拜天上午我去理发，下午去图书馆。", "pinyin": "lǐ bài tiān shàng wǔ wǒ qù lǐ fà， xià wǔ qù tú shū guǎn。", "en": "On Sunday morning I am getting a haircut, and in the afternoon going to the library." } },
+    { "hanzi": "理发", "pinyin": "lǐ fà", "meaning": "get a haircut", "hint": "Separable verb: 理了个发.", "pos": "v.", "example": { "zh": "头发太长了，周末该去理发了。", "pinyin": "tóu fa tài cháng le， zhōu mò gāi qù lǐ fà le。", "en": "My hair is too long—time to get a haircut this weekend." } },
+    { "hanzi": "理想", "pinyin": "lǐ xiǎng", "meaning": "ideal; dream; aspiration", "hint": "Works as noun (实现理想) or adjective (结果很理想).", "pos": "n./adj.", "example": { "zh": "她的理想是成为一名优秀的翻译。", "pinyin": "tā de lǐ xiǎng shì chéng wéi yì míng yōu xiù de fān yì。", "en": "Her dream is to become an outstanding translator." } },
+    { "hanzi": "厉害", "pinyin": "lì hai", "meaning": "impressive; severe; intense", "hint": "Keep 害 light; used for skill (“awesome!”) or strong weather/pain.", "pos": "adj.", "example": { "zh": "他能流利地说三种语言，真是太厉害了！", "pinyin": "tā néng liú lì de shuō sān zhǒng yǔ yán， zhēn shì tài lì hai le！", "en": "He can speak three languages fluently—that is really impressive!" } },
+    { "hanzi": "力气", "pinyin": "lì qi", "meaning": "physical strength; effort", "hint": "Keep 气 light and neutral.", "pos": "n.", "example": { "zh": "搬这个大箱子需要很大的力气。", "pinyin": "bān zhè gè dà xiāng zi xū yào hěn dà de lì qi。", "en": "Moving this big box takes a lot of strength." } },
+    { "hanzi": "留", "pinyin": "liú", "meaning": "stay; leave behind; keep", "hint": "Common in 留下来 (stay behind) and 留下好印象.", "pos": "v.", "example": { "zh": "请留下来一起吃晚饭吧。", "pinyin": "qǐng liú xià lái yì qǐ chī wǎn fàn ba。", "en": "Please stay and have dinner together." } },
+    { "hanzi": "流利", "pinyin": "liú lì", "meaning": "fluent", "hint": "Describes speaking a language smoothly.", "pos": "adj.", "example": { "zh": "她讲汉语不仅流利，而且发音很标准。", "pinyin": "tā jiǎng hàn yǔ bù jǐn liú lì， ér qiě fā yīn hěn biāo zhǔn。", "en": "She speaks Mandarin not only fluently, but also with very standard pronunciation." } },
+    { "hanzi": "乱", "pinyin": "luàn", "meaning": "messy; chaotic; disorderly", "hint": "Opposite of 整齐 (neat).", "pos": "adj.", "example": { "zh": "桌子上太乱了，先整理一下吧。", "pinyin": "zhuō zi shang tài luàn le， xiān zhěng lǐ yí xià ba。", "en": "The desk is too messy—let us tidy it up first." } },
+    { "hanzi": "麻烦", "pinyin": "má fan", "meaning": "troublesome; trouble; bother", "hint": "Polite request: 麻烦您帮我看一下.", "pos": "adj./v./n.", "example": { "zh": "麻烦你把这段话再读一遍。", "pinyin": "má fan nǐ bǎ zhè duàn huà zài dú yí biàn。", "en": "Could I trouble you to read this passage once more?" } },
+    { "hanzi": "满", "pinyin": "mǎn", "meaning": "full; packed", "hint": "Opposite of 空 (empty).", "pos": "adj.", "example": { "zh": "礼拜天的书店里常常坐满了读者。", "pinyin": "lǐ bài tiān de shū diàn lǐ cháng cháng zuò mǎn le dú zhě。", "en": "On Sundays the bookstore is often packed full of readers." } },
+    { "hanzi": "毛", "pinyin": "máo", "meaning": "hair; fur; dime (10 fen)", "hint": "Used for animal fur, woolen sweaters (毛衣), or money (一毛钱).", "pos": "n./m.", "example": { "zh": "这只小狗的毛又软又白。", "pinyin": "zhè zhī xiǎo gǒu de máo yòu ruǎn yòu bái。", "en": "This puppy’s fur is both soft and white." } },
+    { "hanzi": "毛巾", "pinyin": "máo jīn", "meaning": "towel", "hint": "Measured with 条: 一条毛巾.", "pos": "n.", "example": { "zh": "运动完出了一身汗，快拿毛巾擦擦。", "pinyin": "yùn dòng wán chū le yì shēn hàn， kuài ná máo jīn cā ca。", "en": "You worked up a sweat after exercising—grab a towel and wipe off." } },
+    { "hanzi": "梦", "pinyin": "mèng", "meaning": "dream", "hint": "Use 做梦 for dreaming while asleep.", "pos": "n./v.", "example": { "zh": "昨晚我做了一个很有意思的梦。", "pinyin": "zuó wǎn wǒ zuò le yí gè hěn yǒu yì si de mèng。", "en": "Last night I had a very interesting dream." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l12-g1",
+      "title": "And / moreover: 并且",
+      "formula": "Verb / Adjective 1 + 并且 + Verb / Adjective 2",
+      "summary": "并且 joins two parallel verbs or descriptive qualities belonging to the same subject (“and / moreover”).",
+      "examples": [
+        { "zh": "老师详细并且耐心地解释了这个语法。", "pinyin": "lǎo shī xiáng xì bìng qiě nài xīn de jiě shì le zhè gè yǔ fǎ。", "en": "The teacher explained this grammar in detail and with patience." },
+        { "zh": "她每天认真练习，并且常常主动和朋友交流。", "pinyin": "tā měi tiān rèn zhēn liàn xí， bìng qiě cháng cháng zhǔ dòng hé péng you jiāo liú。", "en": "She practises conscientiously every day and moreover often takes the initiative to talk with friends." }
+      ]
+    },
+    {
+      "id": "hsk4-l12-g2",
+      "title": "No matter how… still…: 再…也…",
+      "formula": "再 + Adjective / Verb，也 + unchanging result",
+      "summary": "再…也… expresses “no matter how (hard/far/busy)…, still…”—stronger and more vivid than 即使.",
+      "examples": [
+        { "zh": "语法再难，多练几遍也能掌握。", "pinyin": "yǔ fǎ zài nán， duō liàn jǐ biàn yě néng zhǎng wò。", "en": "No matter how hard grammar is, practising a few more times lets you master it." },
+        { "zh": "路再远，我也想去看看外面的世界。", "pinyin": "lù zài yuǎn， wǒ yě xiǎng qù kàn kan wài miàn de shì jiè。", "en": "No matter how far the road is, I still want to go see the wider world." }
+      ]
+    },
+    {
+      "id": "hsk4-l12-g3",
+      "title": "Regarding / as for: 对于",
+      "formula": "对于 + Topic / Person，Subject + view / attitude",
+      "summary": "对于 introduces the specific subject or issue you are commenting on (“regarding / as for / toward”). It sits before the subject or right after the subject before the predicate.",
+      "examples": [
+        { "zh": "对于学汉语，每个人都有自己的方法。", "pinyin": "duì yú xué hàn yǔ， měi gè rén dōu yǒu zì jǐ de fāng fǎ。", "en": "Regarding learning Chinese, everyone has their own method." },
+        { "zh": "大家对于这个新计划都很满意。", "pinyin": "dà jiā duì yú zhè gè xīn jì huà dōu hěn mǎn yì。", "en": "Everyone is very satisfied regarding this new plan." }
+      ]
+    },
+    {
+      "id": "hsk4-l12-g4",
+      "title": "Every single one: 名量词重叠",
+      "formula": "Measure Word + Measure Word + 都… (个个, 天天, 本本)",
+      "summary": "Repeating a noun or measure word (个个, 本本, 件件, 天天) means “every single one without exception,” usually followed by 都.",
+      "examples": [
+        { "zh": "这本小说的故事个个都很感人。", "pinyin": "zhè běn xiǎo shuō de gù shi gè gè dōu hěn gǎn rén。", "en": "Every single story in this novel is moving." },
+        { "zh": "书架上的书他本本都读过。", "pinyin": "shū jià shang de shū tā běn běn dōu dú guo。", "en": "He has read every single book on the shelf." }
+      ]
+    },
+    {
+      "id": "hsk4-l12-g5",
+      "title": "On the contrary: 相反",
+      "formula": "A 跟 B 相反  /  相反，Clause 2",
+      "summary": "相反 works as an adjective meaning “opposite” and as a sentence connector meaning “on the contrary / conversely.”",
+      "examples": [
+        { "zh": "他的看法跟我的完全相反。", "pinyin": "tā de kàn fǎ gēn wǒ de wán quán xiāng fǎn。", "en": "His view is completely the opposite of mine." },
+        { "zh": "她并不懒；相反，她比谁都努力。", "pinyin": "tā bìng bù lǎn； xiāng fǎn， tā bǐ shéi dōu nǔ lì。", "en": "She is not actually lazy; on the contrary, she works harder than anyone." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "流利 (liú lì) and 详细 (xiáng xì)",
+    "tipBody": "说得流利。解释详细。",
+    "tipAudioText": "说得流利。解释详细。",
+    "tipAudioPinyin": "Shuō de liúlì. Jiěshì xiángxì.",
+    "tipAudioEnglish": "Speak fluently. Explain in detail.",
+    "items": [
+      { "id": "hsk4-l12-sound1", "label": "fluent", "badge": "1", "chinese": "流利", "pinyin": "liú lì", "meaning": "fluent", "hint": "Rise on 流 (2nd) then fall firmly on 利 (4th)." },
+      { "id": "hsk4-l12-sound2", "label": "detailed", "badge": "2", "chinese": "详细", "pinyin": "xiáng xì", "meaning": "detailed", "hint": "Rise cleanly on 详 (2nd) and drop on 细 (4th)." },
+      { "id": "hsk4-l12-sound3", "label": "opposite", "badge": "3", "chinese": "相反", "pinyin": "xiāng fǎn", "meaning": "opposite", "hint": "High level xiāng followed by dipping third tone fǎn." }
+    ]
+  },
+  "pattern": {
+    "formula": "对于 + topic，再 + difficulty + 也 + steady result",
+    "slots": [
+      { "id": "topic", "label": "What topic?", "options": [{ "zh": "学好汉语", "pinyin": "xué hǎo hàn yǔ", "en": "learning Chinese well" }, { "zh": "实现理想", "pinyin": "shí xiàn lǐ xiǎng", "en": "reaching a goal" }] },
+      { "id": "challenge", "label": "Even if it is how hard?", "options": [{ "zh": "语法再复杂", "pinyin": "yǔ fǎ zài fù zá", "en": "no matter how complex the grammar is" }, { "zh": "过程再辛苦", "pinyin": "guò chéng zài xīn kǔ", "en": "no matter how tiring the process is" }] }
+    ],
+    "zhTemplate": "对于{topic}，{challenge}，多交流也能进步。",
+    "pinyinTemplate": "duì yú {topic}， {challenge}， duō jiāo liú yě néng jìn bù。",
+    "enTemplate": "Regarding {topic}, {challenge}, communicating more still brings progress.",
+    "noteTitle": "Combine 对于 with 再…也…",
+    "noteBody": "Frame the topic with 对于, then show determination with 再…也…."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Talking about language learning",
+      "setting": "Gao Ming asks how you keep your Mandarin natural and fluent.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "你的汉语说得这么流利，对于学语言你有什么好方法？", "pinyin": "nǐ de hàn yǔ shuō de zhè me liú lì， duì yú xué yǔ yán nǐ yǒu shén me hǎo fāng fǎ？", "english": "You speak Mandarin so fluently—what good methods do you have for learning a language?" },
+        { "speaker": "You", "chinese": "我觉得不要只背词语和语法；相反，把它们放进对话里多交流更有效。", "pinyin": "wǒ jué de bú yào zhǐ bèi cí yǔ hé yǔ fǎ； xiāng fǎn， bǎ tā men fàng jìn duì huà lǐ duō jiāo liú gèng yǒu xiào。", "english": "I think you should not just memorize words and grammar; on the contrary, putting them into dialogues and communicating more is much more effective.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "确实！以前我总觉得有些句子翻译起来很麻烦。", "pinyin": "què shí！ yǐ qián wǒ zǒng jué de yǒu xiē jù zi fān yì qǐ lái hěn má fan。", "english": "Indeed! Before I always felt some sentences were troublesome to translate." },
+        { "speaker": "You", "chinese": "只要用心观察，句子再复杂也能慢慢说准确。", "pinyin": "zhǐ yào yòng xīn guān chá， jù zi zài fù zá yě néng màn màn shuō zhǔn què。", "english": "As long as you observe carefully, no matter how complex a sentence is, you can gradually say it accurately.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Sunday plans and a tidy desk",
+      "setting": "Lin An drops by on Sunday morning.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "礼拜天早上你去理发了吗？看起来精神真好！", "pinyin": "lǐ bài tiān zǎo shang nǐ qù lǐ fà le ma？ kàn qǐ lái jīng shén zhēn hǎo！", "english": "Did you get a haircut this Sunday morning? You look so refreshed!" },
+        { "speaker": "You", "chinese": "对啊，刚回来。刚才桌子太乱，我顺便整理干净并且擦了一遍。", "pinyin": "duì a， gāng huí lái。 gāng cái zhuō zi tài luàn， wǒ shùn biàn zhěng lǐ gān jìng bìng qiě cā le yí biàn。", "english": "Yes, I just got back. The desk was too messy just now, so I tidied it up and wiped it down.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "你书架上的新书本本都排得这么整齐，真是太厉害了。", "pinyin": "nǐ shū jià shang de xīn shū běn běn dōu pái de zhè me zhěng qí， zhēn shì tài lì hai le。", "english": "Every single new book on your shelf is lined up so neatly—that is really impressive." },
+        { "speaker": "You", "chinese": "习惯了就好。来，坐下来一起讨论下周的计划吧。", "pinyin": "xí guàn le jiù hǎo。 lái， zuò xià lái yì qǐ tǎo lùn xià zhōu de jì huà ba。", "english": "Once it is a habit, it feels natural. Come sit down and let us discuss next week’s plan together.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Gao Ming", "chinese": "你的汉语说得这么流利，对于学语言你有什么好方法？", "pinyin": "nǐ de hàn yǔ shuō de zhè me liú lì， duì yú xué yǔ yán nǐ yǒu shén me hǎo fāng fǎ？", "english": "You speak Mandarin so fluently—what good methods do you have for learning a language?" },
+    { "speaker": "You", "chinese": "我觉得不要只背词语和语法；相反，把它们放进对话里多交流更有效。", "pinyin": "wǒ jué de bú yào zhǐ bèi cí yǔ hé yǔ fǎ； xiāng fǎn， bǎ tā men fàng jìn duì huà lǐ duō jiāo liú gèng yǒu xiào。", "english": "I think you should not just memorize words and grammar; on the contrary, putting them into dialogues and communicating more is much more effective.", "isLearnerTurn": true },
+    { "speaker": "Gao Ming", "chinese": "确实！以前我总觉得有些句子翻译起来很麻烦。", "pinyin": "què shí！ yǐ qián wǒ zǒng jué de yǒu xiē jù zi fān yì qǐ lái hěn má fan。", "english": "Indeed! Before I always felt some sentences were troublesome to translate." },
+    { "speaker": "You", "chinese": "只要用心观察，句子再复杂也能慢慢说准确。", "pinyin": "zhǐ yào yòng xīn guān chá， jù zi zài fù zá yě néng màn màn shuō zhǔn què。", "english": "As long as you observe carefully, no matter how complex a sentence is, you can gradually say it accurately.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l12-b1", "prompt": "Say: Regarding learning a language, speaking more is very important.", "english": "Regarding learning a language, speaking more is very important.", "tokens": [{ "zh": "对于学语言，", "pinyin": "duì yú xué yǔ yán，" }, { "zh": "多说", "pinyin": "duō shuō" }, { "zh": "非常", "pinyin": "fēi cháng" }, { "zh": "关键。", "pinyin": "guān jiàn。" }], "answerOrder": [0, 1, 2, 3], "explanation": "对于 frames the topic “regarding learning a language.”" },
+    { "id": "hsk4-l12-b2", "prompt": "Say: No matter how hard grammar is, practising more makes it clear.", "english": "No matter how hard grammar is, practising more makes it clear.", "tokens": [{ "zh": "语法", "pinyin": "yǔ fǎ" }, { "zh": "再难，", "pinyin": "zài nán，" }, { "zh": "多练", "pinyin": "duō liàn" }, { "zh": "也能明白。", "pinyin": "yě néng míng bai。" }], "answerOrder": [0, 1, 2, 3], "explanation": "再…也… expresses “no matter how hard…, still…”" },
+    { "id": "hsk4-l12-b3", "prompt": "Say: Every single book on the table is very interesting.", "english": "Every single book on the table is very interesting.", "tokens": [{ "zh": "桌子上的书", "pinyin": "zhuō zi shang de shū" }, { "zh": "本本", "pinyin": "běn běn" }, { "zh": "都", "pinyin": "dōu" }, { "zh": "很有意思。", "pinyin": "hěn yǒu yì si。" }], "answerOrder": [0, 1, 2, 3], "explanation": "本本 reduplicates the measure word to mean “every single book.”" },
+    { "id": "hsk4-l12-b4", "prompt": "Say: He explained it clearly and patiently.", "english": "He explained it clearly and patiently.", "tokens": [{ "zh": "他解释得", "pinyin": "tā jiě shì de" }, { "zh": "清楚", "pinyin": "qīng chu" }, { "zh": "并且", "pinyin": "bìng qiě" }, { "zh": "耐心。", "pinyin": "nài xīn。" }], "answerOrder": [0, 1, 2, 3], "explanation": "并且 joins two parallel qualities cleanly." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l12-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the reduplicated measure word for “every single story.”", "sentenceBefore": "这本书里的故事", "sentenceAfter": "都很感人。", "englishHint": "Every single story in this book is very moving.", "options": [{ "text": "个个", "explanation": "个个 means “every single one.”" }, { "text": "相反", "explanation": "相反 means opposite." }, { "text": "乱", "explanation": "乱 means messy." }], "answer": 0 },
+    { "id": "hsk4-l12-e2", "kind": "fill-blank", "badge": "Vocabulary", "prompt": "Choose the word meaning “opposite.”", "sentenceBefore": "这两个词语的意思完全", "sentenceAfter": "。", "englishHint": "The meanings of these two words are completely opposite.", "options": [{ "text": "相同", "explanation": "相同 means the same." }, { "text": "相反", "explanation": "相反 means opposite." }, { "text": "流利", "explanation": "流利 means fluent." }], "answer": 1 },
+    { "id": "hsk4-l12-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. How does she speak Chinese?", "audioText": "她讲汉语不仅流利，而且发音很准确。", "options": [{ "text": "Slowly and shyly", "explanation": "She speaks fluently." }, { "text": "Quietly and rarely", "explanation": "She speaks accurately and fluently." }, { "text": "Fluently and with accurate pronunciation", "explanation": "流利 and 发音很准确 describe her speech." }], "answer": 2 },
+    { "id": "hsk4-l12-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. What is Lin An’s dream?", "audioText": "林安的理想是成为一名优秀的翻译。", "options": [{ "text": "To become an outstanding translator", "explanation": "成为一名优秀的翻译 means becoming an outstanding translator." }, { "text": "To open a barbershop", "explanation": "Barbershop is not mentioned." }, { "text": "To visit the zoo on Sunday", "explanation": "The zoo is not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l12-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks if you think translating Chinese is too hard.", "speakerLine": "你觉得把这句话翻译成中文难吗？", "englishHint": "Say that as long as you understand the words, no matter how hard it is, you can translate it.", "options": [{ "text": "毛巾在桌子下面。", "explanation": "A towel is unrelated." }, { "text": "只要理解词语，再难也能慢慢翻译准确。", "explanation": "Natural reply using 词语, 再…也…, and 准确." }, { "text": "我昨晚做梦了。", "explanation": "Dreaming is unrelated." }], "answer": 1 },
+    { "id": "hsk4-l12-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A classmate asks you to help read a paragraph again.", "speakerLine": "麻烦你把这段对话再读一遍，好吗？", "englishHint": "Agree warmly and say it is no trouble at all.", "options": [{ "text": "我的桌子太乱了。", "explanation": "A messy desk does not answer the request." }, { "text": "礼拜天有老虎。", "explanation": "Unrelated to reading a dialogue." }, { "text": "不麻烦，我们一起多读几遍吧。", "explanation": "Polite, friendly reply." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l12-q1", "prompt": "What does 个个都很好 mean?", "options": [{ "text": "Every single one is very good.", "explanation": "Repeating a measure word (个个) means “every single one.”" }, { "text": "Only one is good.", "explanation": "Reduplication means all of them, not just one." }, { "text": "None of them are good.", "explanation": "It is positive, not negative." }], "answer": 0 },
+    { "id": "hsk4-l12-q2", "prompt": "What is the opposite of 相同 (identical)?", "options": [{ "text": "详细", "explanation": "详细 means detailed." }, { "text": "相反", "explanation": "相反 means opposite." }, { "text": "流利", "explanation": "流利 means fluent." }], "answer": 1 },
+    { "id": "hsk4-l12-q3", "prompt": "Which sentence uses 再…也… correctly?", "options": [{ "text": "他再聪明了。", "explanation": "再…也… is a two-part concessive frame." }, { "text": "再难但是我学。", "explanation": "Pair 再 with 也, not 但是." }, { "text": "词语再多，每天记十个也能记住。", "explanation": "再多…也能… cleanly expresses “no matter how many…”" }], "answer": 2 },
+    { "id": "hsk4-l12-q4", "prompt": "What does 对于 mean in 对于这个问题，大家有很多看法？", "options": [{ "text": "Regarding / as for", "explanation": "对于 introduces the topic of discussion." }, { "text": "Opposite of", "explanation": "Opposite is 相反." }, { "text": "Otherwise", "explanation": "Otherwise is 否则." }], "answer": 0 },
+    { "id": "hsk4-l12-q5", "prompt": "Which word means “detailed / thorough”?", "options": [{ "text": "厉害", "explanation": "厉害 means impressive or severe." }, { "text": "详细", "explanation": "详细 means detailed." }, { "text": "麻烦", "explanation": "麻烦 means troublesome." }], "answer": 1 },
+    { "id": "hsk4-l12-q6", "prompt": "What does 礼拜天 refer to in spoken Mandarin?", "options": [{ "text": "Monday", "explanation": "Monday is 星期一." }, { "text": "Saturday", "explanation": "Saturday is 星期六." }, { "text": "Sunday", "explanation": "礼拜天 is the spoken word for Sunday." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "并", "pinyin": "bìng", "meaning": "and; actually; combine", "focus": "Balanced top dots over two bars and two clean vertical legs.", "strokeNote": "Left dot, right flick, upper bar, wider lower bar, left curving leg, then straight right vertical.", "paths": ["M66 30 L82 54", "M136 28 L120 56", "M48 72 L152 72", "M30 112 L170 112", "M78 74 L74 134 L50 172", "M124 74 L124 174"] },
+    { "hanzi": "反", "pinyin": "fǎn", "meaning": "opposite; turn over", "focus": "Short top flick, cliff stroke, and 又 underneath.", "strokeNote": "Keep the top flick crisp, sweep the cliff down left, then write 又 cleanly underneath.", "paths": ["M142 32 L54 50", "M54 50 L36 164", "M68 88 L148 88 L66 168", "M78 102 L166 170"] },
+    { "hanzi": "言", "pinyin": "yán", "meaning": "speech; language; word", "focus": "Top dot, wide shoulder bar, two short inner bars, and compact 口.", "strokeNote": "Keep the wide bar bold so the two short bars and 口 stack cleanly below.", "paths": ["M96 24 L104 42", "M30 60 L170 60", "M58 86 L142 86", "M58 112 L142 112", "M58 134 L58 172", "M58 136 L142 136 L138 170", "M60 170 L140 170"] },
+    { "hanzi": "满", "pinyin": "mǎn", "meaning": "full; satisfied", "focus": "Three-dot water radical 氵 on left, 艹 over 两 on right.", "strokeNote": "Keep 氵 slim on left; fit 艹 neatly above 两 on the right.", "paths": ["M38 42 L56 58", "M30 88 L50 104", "M34 158 L54 126", "M76 50 L168 50", "M104 30 L104 68", "M142 30 L142 68", "M78 82 L166 82", "M82 106 L82 170", "M82 108 L164 108 L164 170 L150 158", "M122 84 L122 162", "M104 122 L92 152", "M140 122 L152 152"] }
+  ],
+  "phrases": [
+    { "chinese": "对于学好一门语言，多交流非常关键。", "pinyin": "duì yú xué hǎo yì mén yǔ yán， duō jiāo liú fēi cháng guān jiàn。", "english": "Regarding mastering a language, communicating more is crucial.", "context": "Share practical advice on language learning." },
+    { "chinese": "问题再复杂，耐心讨论也能解决。", "pinyin": "wèn tí zài fù zá， nài xīn tǎo lùn yě néng jiě jué。", "english": "No matter how complex the problem is, patient discussion can solve it.", "context": "Encourage calm teamwork." }
+  ],
+  "steps": [
+    { "id": "hsk4-l12-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 流利, 详细, and 相反 with clean tone contrasts." },
+    { "id": "hsk4-l12-words", "kind": "words", "title": "Words for clear expression", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l12-grammar", "kind": "grammar", "title": "Precision & concession", "eyebrow": "3 · Guided practice", "intro": "Master 并且, 再…也…, 对于, 名量词重叠, and 相反." },
+    { "id": "hsk4-l12-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Combine 对于 with 再…也…." },
+    { "id": "hsk4-l12-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l12-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l12-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l12-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l12-challenge", "kind": "challenge", "title": "Lesson 12 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

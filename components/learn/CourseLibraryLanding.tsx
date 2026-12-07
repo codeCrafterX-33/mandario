@@ -102,7 +102,7 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
             <Headphones size={22} />
           </span>
           <div className="lib-listening-copy">
-            <span className="lib-listening-eyebrow">HSK 1–3</span>
+            <span className="lib-listening-eyebrow">HSK 1–4</span>
             <strong>HSK Listening Lab</strong>
             <p>
               Practise real-world Mandarin conversations with comprehension checks, line-by-line replays, and Speaking Studio role-play.

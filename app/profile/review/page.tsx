@@ -1,3 +1,4 @@
+import "./review.css";
 import { parsePage } from "@/lib/pagination";
 import { PaginationLinks } from "@/components/ui/PaginationLinks";
 import { QuestionBody } from "@/components/exam/QuestionBody";
@@ -60,33 +61,34 @@ export default async function ReviewQueuePage({ searchParams }: { searchParams: 
   });
 
   return (
-    <main className="min-h-screen bg-paper px-5 py-12 sm:px-8">
-      <div className="mx-auto max-w-5xl space-y-7">
-        <Link className="text-sm font-bold text-vermilion-600" href="/profile" prefetch={false}>← Your dashboard</Link>
-        <header>
-          <h1 className="text-3xl font-black text-ink sm:text-4xl">Your review queue</h1>
-          <p className="mt-3 text-sm leading-6 text-zinc-600">Revisit incorrect and flagged questions from your completed exams.</p>
-          <p className="mt-4 font-bold text-ink">{items.length} question{items.length === 1 ? "" : "s"} to revisit on this page</p>
+    <main className="review-queue min-h-screen px-5 py-10 sm:px-8 sm:py-14">
+      <div className="mx-auto max-w-5xl">
+        <Link className="review-back text-sm font-bold text-vermilion-600" href="/profile" prefetch={false}>← Your dashboard</Link>
+        <header className="review-header">
+          <p className="review-eyebrow">Your study desk · Review & refine</p>
+          <h1 className="mt-3 text-4xl font-black tracking-tight text-ink sm:text-5xl">Your review queue</h1>
+          <p className="mt-4 text-sm leading-7 text-zinc-600">Revisit incorrect and flagged questions from your completed exams.</p>
+          <p className="review-count">{items.length} question{items.length === 1 ? "" : "s"} to revisit on this page</p>
         </header>
         {items.length === 0 ? (
-          <section className="rounded-3xl border border-dashed border-zinc-300 bg-white p-8">
+          <section className="review-card p-8">
             <h2 className="text-lg font-bold text-ink">No review questions on this page</h2>
-            <p className="mt-3 text-sm leading-6 text-zinc-600">Use the page links to browse other completed exams, or complete an exam to add review questions.</p>
-            <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href="/hsk-exams" prefetch={false}>Browse exams →</Link>
+            <p className="mt-4 text-sm leading-7 text-zinc-600">Use the page links to browse other completed exams, or complete an exam to add review questions.</p>
+            <Link className="review-result" href="/hsk-exams" prefetch={false}>Browse exams →</Link>
           </section>
-        ) : items.map((item) => (
-          <article className="rounded-3xl border border-zinc-200 bg-white p-6 sm:p-8" key={`${item.attemptId}-${item.databaseId}`}>
-            <p className="text-xs font-bold uppercase tracking-wide text-vermilion-600">{item.reason} · {item.examTitle} · Q{item.id}</p>
-            <h2 className="mt-4 text-lg font-bold leading-7 text-ink">{item.question}</h2>
+        ) : <div className="review-list">{items.map((item) => (
+          <article className="review-card" key={`${item.attemptId}-${item.databaseId}`}>
+            <div className="review-card-meta"><span className="review-status">{item.reason}</span><p>{item.examTitle}</p><span className="review-number">Q{item.id}</span></div>
+            <h2 className="mt-5 text-xl font-bold leading-8 text-ink">{item.question}</h2>
             {item.presentation?.body && <QuestionBody presentation={item.presentation} />}
             {item.pinyin && <p className="mt-2 text-sm text-zinc-500">{item.pinyin}</p>}
-            <p className="mt-4 text-sm leading-6 text-zinc-700"><strong>Correct answer</strong> · {item.options[item.correctAnswer]}</p>
-            <p className="mt-3 text-sm leading-6 text-zinc-600">{item.explanation}</p>
-            <Link className="mt-5 inline-block text-sm font-bold text-vermilion-600" href={`/results/${item.attemptId}?question=${item.id}`} prefetch={false}>Open full result →</Link>
+            <div className="review-answer"><p>Correct answer</p><div>{item.options[item.correctAnswer]}</div></div>
+            <p className="mt-4 text-sm leading-7 text-zinc-600">{item.explanation}</p>
+            <Link className="review-result" href={`/results/${item.attemptId}?question=${item.id}`} prefetch={false}>Open full result →</Link>
           </article>
-        ))}
+        ))}</div>}
+        <div className="review-pagination"><PaginationLinks page={page} hasNext={hasNext} href="/profile/review" /></div>
       </div>
-      <PaginationLinks page={page} hasNext={hasNext} href="/profile/review" />
     </main>
   );
 }

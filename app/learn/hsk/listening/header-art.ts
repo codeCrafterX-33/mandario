@@ -41,9 +41,20 @@ const illustrations: Readonly<Record<string, string>> = {
   'hsk3-10-festival-program': 'listening/festival-afternoon',
   'hsk3-09-class-performance': 'listening/one-last-rehearsal',
   'hsk3-10-new-home-gathering': 'listening/first-evening-at-home',
+  'hsk4-01-keeping-in-touch': 'listening/keeping-in-touch',
+  'hsk4-02-clearing-the-air': 'listening/clearing-the-air',
 };
 
 export function listeningHeaderImage(episodeId: string) {
   const illustration = illustrations[episodeId];
   return illustration ? `/images/mandario/${illustration}.webp` : undefined;
+}
+
+const illustrationPositions: Readonly<Record<string, string>> = {
+  'hsk4-01-keeping-in-touch': 'right top',
+  'hsk4-02-clearing-the-air': 'right top',
+};
+
+export function listeningHeaderPosition(episodeId: string) {
+  return illustrationPositions[episodeId];
 }

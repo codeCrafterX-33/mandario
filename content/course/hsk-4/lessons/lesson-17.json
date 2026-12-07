@@ -1,0 +1,198 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-living-with-nature",
+  "number": 17,
+  "unitNumber": 5,
+  "title": "In step with the seasons",
+  "chinese": "人与自然",
+  "pinyin": "rén yǔ zì rán",
+  "minutes": 45,
+  "color": "coral",
+  "defaultPinyin": true,
+  "subtitle": "Talk about weather, seasons, landmarks, and outdoor trips: describe unexpected contrasts, count round trips, and share enduring habits.",
+  "goals": [
+    "Express an unexpected contrast with 倒 and everyday work with 干.",
+    "Count trips with 趟 and explain deeper purpose with 为了…而….",
+    "Show continuity despite change using 仍然."
+  ],
+  "words": [
+    { "hanzi": "倒", "pinyin": "dào", "meaning": "actually; contrary to expectations", "hint": "In HSK 4, 倒 (dào) softens a contrast (“actually / on the other hand”).", "pos": "adv.", "example": { "zh": "今天虽然阴天，风倒不太大，挺凉快的。", "pinyin": "jīn tiān suī rán yīn tiān， fēng dào bú tài dà， tǐng liáng kuai de。", "en": "Although it is overcast today, the wind is actually not strong and it is quite cool." } },
+    { "hanzi": "干", "pinyin": "gàn", "meaning": "do; work at (spoken)", "hint": "In HSK 4, 干 (gàn, 4th tone) means “do / work” (干什么, 干得好).", "pos": "v.", "example": { "zh": "周末去郊区爬山，咱们早点儿干完手头的事。", "pinyin": "zhōu mò qù jiāo qū pá shān， zán men zǎo diǎn er gàn wán shǒu tóu de shì。", "en": "To hike in the suburbs this weekend, let us finish our tasks on hand early." } },
+    { "hanzi": "趟", "pinyin": "tàng", "meaning": "measure word for round trips", "hint": "去一趟北京 (make a trip to Beijing).", "pos": "m.", "example": { "zh": "下个月我想去一趟长城看看秋天的景色。", "pinyin": "xià gè yuè wǒ xiǎng qù yí tàng cháng chéng kàn kan qiū tiān de jǐng sè。", "en": "Next month I want to make a trip to the Great Wall to see the autumn scenery." } },
+    { "hanzi": "仍然", "pinyin": "réng rán", "meaning": "still; yet; as before", "hint": "Slightly more formal synonym of 还是.", "pos": "adv.", "example": { "zh": "虽然过了很多年，这座城市仍然保留着老街的样子。", "pinyin": "suī rán guò le hěn duō nián， zhè zuò chéng shì réng rán bǎo liú zhe lǎo jiē de yàng zi。", "en": "Even after many years, this city still keeps the look of its old streets." } },
+    { "hanzi": "自然", "pinyin": "zì rán", "meaning": "nature; natural", "hint": "Works as noun (大自然) or adjective (说话很自然).", "pos": "n./adj.", "example": { "zh": "周末走进大自然，心情很快就能放松。", "pinyin": "zhōu mò zǒu jìn dà zì rán， xīn qíng hěn kuài jiù néng fàng sōng。", "en": "Stepping into nature on weekends quickly helps your mood relax." } },
+    { "hanzi": "气候", "pinyin": "qì hòu", "meaning": "climate", "hint": "Long-term weather pattern of a region, unlike daily 天气.", "pos": "n.", "example": { "zh": "南方和北方的气候有很大的区别。", "pinyin": "nán fāng hé běi fāng de qì hòu yǒu hěn dà de qū bié。", "en": "The climates of the south and the north have big differences." } },
+    { "hanzi": "温度", "pinyin": "wēn dù", "meaning": "temperature", "hint": "Pair with 温度高 / 低.", "pos": "n.", "example": { "zh": "今天下午温度升高了，脱掉外套吧。", "pinyin": "jīn tiān xià wǔ wēn dù shēng gāo le， tuō diào wài tào ba。", "en": "The temperature went up this afternoon—take off your jacket." } },
+    { "hanzi": "凉快", "pinyin": "liáng kuai", "meaning": "pleasantly cool", "hint": "Keep 快 light and neutral.", "pos": "adj.", "example": { "zh": "下过雨以后，山里凉快极了。", "pinyin": "xià guo yǔ yǐ hòu， shān lǐ liáng kuai jí le。", "en": "After the rain, it is wonderfully cool in the mountains." } },
+    { "hanzi": "暖和", "pinyin": "nuǎn huo", "meaning": "warm; cozy", "hint": "Keep 和 light and neutral.", "pos": "adj.", "example": { "zh": "房间里开了暖气，感觉非常暖和。", "pinyin": "fáng jiān lǐ kāi le nuǎn qì， gǎn jué fēi cháng nuǎn huo。", "en": "With the heat on in the room, it feels very warm and cozy." } },
+    { "hanzi": "云", "pinyin": "yún", "meaning": "cloud", "hint": "Common in 白云 (white clouds).", "pos": "n.", "example": { "zh": "蓝天上飘着几朵白云，真美。", "pinyin": "lán tiān shang piāo zhe jǐ duǒ bái yún， zhēn měi。", "en": "A few white clouds are drifting in the blue sky—so pretty." } },
+    { "hanzi": "郊区", "pinyin": "jiāo qū", "meaning": "suburbs; outskirts", "hint": "Opposite of 市中心 (city center).", "pos": "n.", "example": { "zh": "周末去郊区呼吸新鲜空气是个好主意。", "pinyin": "zhōu mò qù jiāo qū hū xī xīn xiān kōng qì shì gè hǎo zhǔ yi。", "en": "Going to the suburbs on the weekend for fresh air is a good idea." } },
+    { "hanzi": "长城", "pinyin": "cháng chéng", "meaning": "the Great Wall", "hint": "Famous northern landmark near Beijing.", "pos": "n.", "example": { "zh": "秋天去爬长城，两边的树叶红红的，非常好看。", "pinyin": "qiū tiān qù pá cháng chéng， liǎng biān de shù yè hóng hóng de， fēi cháng hǎo kàn。", "en": "Climbing the Great Wall in autumn, the leaves on both sides are bright red and lovely." } },
+    { "hanzi": "长江", "pinyin": "cháng jiāng", "meaning": "the Yangtze River", "hint": "The longest river in China.", "pos": "n.", "example": { "zh": "长江是中国最长的一条河。", "pinyin": "cháng jiāng shì zhōng guó zuì cháng de yì tiáo hé。", "en": "The Yangtze River is the longest river in China." } },
+    { "hanzi": "首都", "pinyin": "shǒu dū", "meaning": "capital (city)", "hint": "北京是中国的首都.", "pos": "n.", "example": { "zh": "北京是中国的首都，有很多名胜古迹。", "pinyin": "běi jīng shì zhōng guó de shǒu dū， yǒu hěn duō míng shèng gǔ jì。", "en": "Beijing is China’s capital and has many historic sights." } },
+    { "hanzi": "亚洲", "pinyin": "yà zhōu", "meaning": "Asia", "hint": "Common in 亚洲国家 (Asian countries).", "pos": "n.", "example": { "zh": "她去年去过好几个亚洲国家旅行。", "pinyin": "tā qù nián qù guo hǎo jǐ gè yà zhōu guó jiā lǚ xíng。", "en": "She traveled to several Asian countries last year." } },
+    { "hanzi": "脱", "pinyin": "tuō", "meaning": "take off (clothes, shoes)", "hint": "Opposite of 穿 (put on).", "pos": "v.", "example": { "zh": "屋里很暖和，把厚外套脱下来吧。", "pinyin": "wū lǐ hěn nuǎn huo， bǎ hòu wài tào tuō xià lái ba。", "en": "It is warm inside—take off your thick coat." } },
+    { "hanzi": "袜子", "pinyin": "wà zi", "meaning": "socks", "hint": "Measured with 双: 一双袜子.", "pos": "n.", "example": { "zh": "出门爬山以前，记得换一双厚袜子。", "pinyin": "chū mén pá shān yǐ qián， jì de huàn yì shuāng hòu wà zi。", "en": "Before heading out to hike, remember to put on a pair of thick socks." } },
+    { "hanzi": "网球", "pinyin": "wǎng qiú", "meaning": "tennis", "hint": "Use 打网球 (play tennis).", "pos": "n.", "example": { "zh": "天气这么凉快，正好去打网球。", "pinyin": "tiān qì zhè me liáng kuai， zhèng hǎo qù dǎ wǎng qiú。", "en": "With the weather so pleasantly cool, it is just right for playing tennis." } },
+    { "hanzi": "危险", "pinyin": "wēi xiǎn", "meaning": "dangerous; danger", "hint": "Opposite of 安全 (safe).", "pos": "adj./n.", "example": { "zh": "下雨以后山路很滑，爬山太危险了。", "pinyin": "xià yǔ yǐ hòu shān lù hěn huá， pá shān tài wēi xiǎn le。", "en": "Mountain trails are slippery after rain, so hiking is too dangerous." } },
+    { "hanzi": "卫生间", "pinyin": "wèi shēng jiān", "meaning": "bathroom; restroom", "hint": "Polite everyday word for restroom at home or in public.", "pos": "n.", "example": { "zh": "请问卫生间在二楼右边吗？", "pinyin": "qǐng wèn wèi shēng jiān zài èr lóu yòu biān ma？", "en": "Excuse me, is the restroom on the right side of the second floor?" } },
+    { "hanzi": "无", "pinyin": "wú", "meaning": "without; have none", "hint": "Formal negative prefix seen in 无论, 无聊, 无关.", "pos": "v.", "example": { "zh": "安全第一，出门旅行绝不能大意，无小事。", "pinyin": "ān quán dì yī， chū mén lǚ xíng jué bù néng dà yì， wú xiǎo shì。", "en": "Safety comes first—never be careless when traveling; nothing is trivial." } },
+    { "hanzi": "无聊", "pinyin": "wú liáo", "meaning": "bored; boring", "hint": "Opposite of 有趣 (interesting).", "pos": "adj.", "example": { "zh": "有好朋友一起聊天，周末一点儿也不无聊。", "pinyin": "yǒu hǎo péng you yì qǐ liáo tiān， zhōu mò yì diǎn er yě bù wú liáo。", "en": "With good friends chatting together, the weekend is not boring at all." } },
+    { "hanzi": "吸引", "pinyin": "xī yǐn", "meaning": "attract; draw", "hint": "Common in 吸引了很多游客.", "pos": "v.", "example": { "zh": "这里美丽的自然景色吸引了许多游客。", "pinyin": "zhè lǐ měi lì de zì rán jǐng sè xī yǐn le xǔ duō yóu kè。", "en": "The lovely natural scenery here attracts many visitors." } },
+    { "hanzi": "响", "pinyin": "xiǎng", "meaning": "ring; sound; loud", "hint": "Used for phones/alarms ringing (电话响了) or loud sounds.", "pos": "v./adj.", "example": { "zh": "你的手机响了，快接吧。", "pinyin": "nǐ de shǒu jī xiǎng le， kuài jiē ba。", "en": "Your phone is ringing—hurry and answer it." } },
+    { "hanzi": "橡皮", "pinyin": "xiàng pí", "meaning": "eraser; rubber", "hint": "Measured with 块: 一块橡皮.", "pos": "n.", "example": { "zh": "请问能借我用一下橡皮吗？", "pinyin": "qǐng wèn néng jiè wǒ yòng yí xià xiàng pí ma？", "en": "Excuse me, may I borrow your eraser for a moment?" } },
+    { "hanzi": "小吃", "pinyin": "xiǎo chī", "meaning": "local snacks; street food", "hint": "Common in 当地小吃 (local snacks).", "pos": "n.", "example": { "zh": "这条老街有各种各样美味的当地小吃。", "pinyin": "zhè tiáo lǎo jiē yǒu gè zhǒng gè yàng měi wèi de dāng dì xiǎo chī。", "en": "This old street has all kinds of delicious local snacks." } },
+    { "hanzi": "小伙子", "pinyin": "xiǎo huǒ zi", "meaning": "young man; young fellow", "hint": "Warm everyday term for a young man.", "pos": "n.", "example": { "zh": "那个热心的小伙子主动帮老人抬箱子。", "pinyin": "nà gè rè xīn de xiǎo huǒ zi zhǔ dòng bāng lǎo rén tái xiāng zi。", "en": "That warmhearted young man took the initiative to help the elderly person carry the box." } },
+    { "hanzi": "效果", "pinyin": "xiào guǒ", "meaning": "effect; result", "hint": "Common in 效果很好 (very effective).", "pos": "n.", "example": { "zh": "每天坚持听汉语广播，效果确实很明显。", "pinyin": "měi tiān jiān chí tīng hàn yǔ guǎng bō， xiào guǒ què shí hěn míng xiǎn。", "en": "Listening to Chinese radio every day truly has a clear effect." } },
+    { "hanzi": "信封", "pinyin": "xìn fēng", "meaning": "envelope", "hint": "Measured with 个: 一个信封.", "pos": "n.", "example": { "zh": "请把地址清楚地写在信封上。", "pinyin": "qǐng bǎ dì zhǐ qīng chu de xiě zài xìn fēng shang。", "en": "Please write the address clearly on the envelope." } },
+    { "hanzi": "行", "pinyin": "xíng", "meaning": "okay; all right; capable", "hint": "Spoken agreement: 行，没问题！", "pos": "v./adj.", "example": { "zh": "行，我们就星期天上午去郊区走走。", "pinyin": "xíng， wǒ men jiù xīng qī tiān shàng wǔ qù jiāo qū zǒu zou。", "en": "All right, let us head to the suburbs for a walk on Sunday morning." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l17-g1",
+      "title": "Unexpectedly / actually: 倒",
+      "formula": "Subject + 倒 + unexpected contrast",
+      "summary": "倒 (dào) indicates that something turns out better, calmer, or different than expected (“actually / on the other hand”).",
+      "examples": [
+        { "zh": "今天天阴，温度倒挺凉快的。", "pinyin": "jīn tiān tiān yīn， wēn dù dào tǐng liáng kuai de。", "en": "It is overcast today, though the temperature is actually quite cool." },
+        { "zh": "我以为郊区很远，坐地铁倒很快。", "pinyin": "wǒ yǐ wéi jiāo qū hěn yuǎn， zuò dì tiě dào hěn kuài。", "en": "I thought the suburbs were far, yet by subway it is actually very fast." }
+      ]
+    },
+    {
+      "id": "hsk4-l17-g2",
+      "title": "Do / work at: 干",
+      "formula": "干什么 / 干得 + 怎么样 / 干完",
+      "summary": "干 (gàn, 4th tone) is a lively spoken verb meaning “do / work on / handle,” common in questions like 干什么 or praise like 干得不错.",
+      "examples": [
+        { "zh": "放假以后你打算干什么？", "pinyin": "fàng jià yǐ hòu nǐ dǎ suàn gàn shén me？", "en": "What do you plan to do after vacation starts?" },
+        { "zh": "这周的任务大家干得又快又好。", "pinyin": "zhè zhōu de rèn wu dà jiā gàn de yòu kuài yòu hǎo。", "en": "Everyone did this week’s tasks both fast and well." }
+      ]
+    },
+    {
+      "id": "hsk4-l17-g3",
+      "title": "Trip measure word: 趟",
+      "formula": "去 / 来 + Number + 趟 (+ Place)",
+      "summary": "趟 counts round trips (“a trip there and back”), unlike 次 which counts single occurrences.",
+      "examples": [
+        { "zh": "下星期我打算去一趟北京。", "pinyin": "xià xīng qī wǒ dǎ suàn qù yí tàng běi jīng。", "en": "Next week I plan to make a trip to Beijing." },
+        { "zh": "他昨天专门跑了两趟邮局。", "pinyin": "tā zuó tiān zhuān mén pǎo le liǎng tàng yóu jú。", "en": "He made two special trips to the post office yesterday." }
+      ]
+    },
+    {
+      "id": "hsk4-l17-g4",
+      "title": "In order to: 为了…而…",
+      "formula": "为了 + goal，而 + action / effort",
+      "summary": "为了…而… highlights a meaningful goal or ideal that motivates an action (“for the sake of … / in order to…”).",
+      "examples": [
+        { "zh": "很多年轻人为了保护自然环境而努力。", "pinyin": "hěn duō nián qīng rén wèi le bǎo hù zì rán huán jìng ér nǔ lì。", "en": "Many young people work hard to protect the natural environment." },
+        { "zh": "我们是为了看日出而早起出发的。", "pinyin": "wǒ men shì wèi le kàn rì chū ér zǎo qǐ chū fā de。", "en": "We woke up early and set off specifically to watch the sunrise." }
+      ]
+    },
+    {
+      "id": "hsk4-l17-g5",
+      "title": "Still / yet: 仍然",
+      "formula": "虽然…，Subject + 仍然 + unchanged state",
+      "summary": "仍然 means “still / as before,” slightly more formal than 还 or 还是, emphasizing continuity despite time or change.",
+      "examples": [
+        { "zh": "虽然天气冷了，他仍然每天早起散步。", "pinyin": "suī rán tiān qì lěng le， tā réng rán měi tiān zǎo qǐ sàn bù。", "en": "Although the weather turned cold, he still wakes up early to walk every day." },
+        { "zh": "几十年过去了，这里仍然保持着安静。", "pinyin": "jǐ shí nián guò qù le， zhè lǐ réng rán bǎo chí zhe ān jìng。", "en": "Decades have passed, and this place still stays quiet." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "干 (gàn do) vs. 干 (gān dry) and 凉快 (liáng kuai)",
+    "tipBody": "干什么。干杯。",
+    "tipAudioText": "干什么。干杯。",
+    "tipAudioPinyin": "Gàn shénme. Gānbēi.",
+    "tipAudioEnglish": "What are you doing? Cheers!",
+    "items": [
+      { "id": "hsk4-l17-sound1", "label": "do what", "badge": "1", "chinese": "干什么", "pinyin": "gàn shén me", "meaning": "do what", "hint": "干 is fourth tone (gàn) when meaning “do / work.”" },
+      { "id": "hsk4-l17-sound2", "label": "cheers", "badge": "2", "chinese": "干杯", "pinyin": "gān bēi", "meaning": "cheers!", "hint": "干 is first tone (gān) when meaning “dry.”" },
+      { "id": "hsk4-l17-sound3", "label": "cool weather", "badge": "3", "chinese": "凉快", "pinyin": "liáng kuai", "meaning": "pleasantly cool", "hint": "Rise on 凉 (2nd) and keep 快 light and neutral." }
+    ]
+  },
+  "pattern": {
+    "formula": "虽然 + challenge，Subject + 仍然 + steady action",
+    "slots": [
+      { "id": "challenge", "label": "What changed?", "options": [{ "zh": "温度降低了", "pinyin": "wēn dù jiàng dī le", "en": "the temperature dropped" }, { "zh": "郊区有点儿远", "pinyin": "jiāo qū yǒu diǎn er yuǎn", "en": "the suburbs are a bit far" }] },
+      { "id": "action", "label": "What stays true?", "options": [{ "zh": "坚持打网球", "pinyin": "jiān chí dǎ wǎng qiú", "en": "keep playing tennis" }, { "zh": "去了两趟长城", "pinyin": "qù le liǎng tàng cháng chéng", "en": "made two trips to the Great Wall" }] }
+    ],
+    "zhTemplate": "虽然{challenge}，他仍然{action}。",
+    "pinyinTemplate": "suī rán {challenge}， tā réng rán {action}。",
+    "enTemplate": "Although {challenge}, he still {action}.",
+    "noteTitle": "Show continuity with 仍然",
+    "noteBody": "Put the change after 虽然 and the steady habit right after 仍然."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · A cool weekend in the suburbs",
+      "setting": "Lin An and you plan an autumn outing.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "今天天上云不少，温度倒很凉快，咱们去郊区走走吧？", "pinyin": "jīn tiān tiān shang yún bù shǎo， wēn dù dào hěn liáng kuai， zán men qù jiāo qū zǒu zou ba？", "english": "There are quite a few clouds today, though the temperature is actually very cool—shall we go walk in the suburbs?" },
+        { "speaker": "You", "chinese": "行！我去年去过一趟长城，那里的自然景色吸引了很多人。", "pinyin": "xíng！ wǒ qù nián qù guo yí tàng cháng chéng， nà lǐ de zì rán jǐng sè xī yǐn le hěn duō rén。", "english": "Sounds good! Last year I made a trip to the Great Wall, and the natural scenery there attracted many people.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "不过下雨后山路有点儿危险，今天还是平路散步更安全。", "pinyin": "bú guò xià yǔ hòu shān lù yǒu diǎn er wēi xiǎn， jīn tiān hái shì píng lù sàn bù gèng ān quán。", "english": "Though mountain trails are a bit dangerous after rain—walking on flat paths today is safer." },
+        { "speaker": "You", "chinese": "对，安全第一！逛完还可以尝尝当地的特色小吃。", "pinyin": "duì， ān quán dì yī！ guàng wán hái kě yǐ cháng chang dāng dì de tè sè xiǎo chī。", "english": "Right, safety first! After walking around we can also try the local snacks.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Talking about climate and habits",
+      "setting": "Gao Ming and you chat after a tennis game.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "打完网球出了一身汗，现在觉得暖和多了。", "pinyin": "dǎ wán wǎng qiú chū le yì shēn hàn， xiàn zài jué de nuǎn huo duō le。", "english": "After playing tennis and breaking a sweat, I feel much warmer now." },
+        { "speaker": "You", "chinese": "是啊，南北气候虽然不同，但只要多运动，冬天仍然很有精神。", "pinyin": "shì a， nán běi qì hòu suī rán bù tóng， dàn zhǐ yào duō yùn dòng， dōng tiān réng rán hěn yǒu jīng shén。", "english": "Yes—although northern and southern climates differ, as long as you exercise, you still stay energetic in winter.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "你手机刚才好像响了，看看是谁打来的？", "pinyin": "nǐ shǒu jī gāng cái hǎo xiàng xiǎng le， kàn kan shì shéi dǎ lái de？", "english": "Your phone seemed to ring just now—check who called?" },
+        { "speaker": "You", "chinese": "是我妈提醒我回家前去一趟超市买水果。", "pinyin": "shì wǒ mā tí xǐng wǒ huí jiā qián qù yí tàng chāo shì mǎi shuǐ guǒ。", "english": "It was my mom reminding me to make a trip to the supermarket for fruit before going home.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "今天天上云不少，温度倒很凉快，咱们去郊区走走吧？", "pinyin": "jīn tiān tiān shang yún bù shǎo， wēn dù dào hěn liáng kuai， zán men qù jiāo qū zǒu zou ba？", "english": "There are quite a few clouds today, though the temperature is actually very cool—shall we go walk in the suburbs?" },
+    { "speaker": "You", "chinese": "行！我去年去过一趟长城，那里的自然景色吸引了很多人。", "pinyin": "xíng！ wǒ qù nián qù guo yí tàng cháng chéng， nà lǐ de zì rán jǐng sè xī yǐn le hěn duō rén。", "english": "Sounds good! Last year I made a trip to the Great Wall, and the natural scenery there attracted many people.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "不过下雨后山路有点儿危险，今天还是平路散步更安全。", "pinyin": "bú guò xià yǔ hòu shān lù yǒu diǎn er wēi xiǎn， jīn tiān hái shì píng lù sàn bù gèng ān quán。", "english": "Though mountain trails are a bit dangerous after rain—walking on flat paths today is safer." },
+    { "speaker": "You", "chinese": "对，安全第一！逛完还可以尝尝当地的特色小吃。", "pinyin": "duì， ān quán dì yī！ guàng wán hái kě yǐ cháng chang dāng dì de tè sè xiǎo chī。", "english": "Right, safety first! After walking around we can also try the local snacks.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l17-b1", "prompt": "Say: Next week I plan to make a trip to Beijing.", "english": "Next week I plan to make a trip to Beijing.", "tokens": [{ "zh": "下星期", "pinyin": "xià xīng qī" }, { "zh": "我打算", "pinyin": "wǒ dǎ suàn" }, { "zh": "去一趟", "pinyin": "qù yí tàng" }, { "zh": "北京。", "pinyin": "běi jīng。" }], "answerOrder": [0, 1, 2, 3], "explanation": "一趟 counts one round trip." },
+    { "id": "hsk4-l17-b2", "prompt": "Say: Although it is cloudy today, the wind is actually not strong.", "english": "Although it is cloudy today, the wind is actually not strong.", "tokens": [{ "zh": "今天虽然阴天，", "pinyin": "jīn tiān suī rán yīn tiān，" }, { "zh": "风", "pinyin": "fēng" }, { "zh": "倒", "pinyin": "dào" }, { "zh": "不太大。", "pinyin": "bú tài dà。" }], "answerOrder": [0, 1, 2, 3], "explanation": "倒 highlights the pleasant contrast." },
+    { "id": "hsk4-l17-b3", "prompt": "Say: Although the weather is cold, he still wakes up early to walk.", "english": "Although the weather is cold, he still wakes up early to walk.", "tokens": [{ "zh": "虽然天气冷了，", "pinyin": "suī rán tiān qì lěng le，" }, { "zh": "他", "pinyin": "tā" }, { "zh": "仍然", "pinyin": "réng rán" }, { "zh": "早起散步。", "pinyin": "zǎo qǐ sàn bù。" }], "answerOrder": [0, 1, 2, 3], "explanation": "仍然 expresses continuity despite the cold weather." },
+    { "id": "hsk4-l17-b4", "prompt": "Say: Many people work hard to protect nature.", "english": "Many people work hard to protect nature.", "tokens": [{ "zh": "很多人", "pinyin": "hěn duō rén" }, { "zh": "为了保护自然", "pinyin": "wèi le bǎo hù zì rán" }, { "zh": "而", "pinyin": "ér" }, { "zh": "努力。", "pinyin": "nǔ lì。" }], "answerOrder": [0, 1, 2, 3], "explanation": "为了…而… connects the goal to the effort." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l17-e1", "kind": "fill-blank", "badge": "Measure word", "prompt": "Choose the measure word for a round trip.", "sentenceBefore": "我昨天专门去了一", "sentenceAfter": "图书馆。", "englishHint": "I made a special trip to the library yesterday.", "options": [{ "text": "趟", "explanation": "趟 counts round trips to a place." }, { "text": "倍", "explanation": "倍 is for multiples." }, { "text": "页", "explanation": "页 is for pages." }], "answer": 0 },
+    { "id": "hsk4-l17-e2", "kind": "fill-blank", "badge": "Adverb", "prompt": "Choose the adverb meaning “still / as before.”", "sentenceBefore": "虽然过了很多年，这里", "sentenceAfter": "非常安静。", "englishHint": "Although many years have passed, it is still very quiet here.", "options": [{ "text": "无聊", "explanation": "无聊 means boring." }, { "text": "仍然", "explanation": "仍然 means still / as before." }, { "text": "危险", "explanation": "危险 means dangerous." }], "answer": 1 },
+    { "id": "hsk4-l17-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. Why is hiking dangerous today?", "audioText": "下雨以后山路不好走，爬山太危险了。", "options": [{ "text": "The room is too warm", "explanation": "The room is not mentioned." }, { "text": "There are too many clouds", "explanation": "Clouds are not mentioned." }, { "text": "The mountain trail is hard to walk after rain", "explanation": "下雨以后山路不好走 explains the danger." }], "answer": 2 },
+    { "id": "hsk4-l17-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. What is China’s capital?", "audioText": "北京是中国的首都。", "options": [{ "text": "Beijing", "explanation": "北京是中国的首都 means Beijing is China’s capital." }, { "text": "The Yangtze River", "explanation": "The Yangtze is a river." }, { "text": "The suburbs", "explanation": "Suburbs is not the capital." }], "answer": 0 },
+    { "id": "hsk4-l17-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks if you want to play tennis this afternoon.", "speakerLine": "今天天气这么凉快，咱们去打网球吧？", "englishHint": "Agree warmly using 行 and say it is not boring at all.", "options": [{ "text": "请借我橡皮。", "explanation": "An eraser is unrelated." }, { "text": "行啊，有朋友一起运动一点儿也不无聊！", "explanation": "Natural reply using 行 and 无聊." }, { "text": "把袜子脱了。", "explanation": "Taking off socks does not answer about playing tennis." }], "answer": 1 },
+    { "id": "hsk4-l17-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "Someone asks how the local snacks on the old street are.", "speakerLine": "听说那条老街有很多当地小吃，怎么样？", "englishHint": "Say they are delicious and attract many visitors.", "options": [{ "text": "温度太低了。", "explanation": "Temperature does not answer about snacks." }, { "text": "信封在包里。", "explanation": "An envelope in a bag does not answer about snacks." }, { "text": "非常好吃，吸引了不少游客！", "explanation": "Natural praise using 吸引." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l17-q1", "prompt": "What does 趟 count in 去一趟北京?", "options": [{ "text": "A round trip there and back", "explanation": "趟 measures round trips." }, { "text": "Pages in a book", "explanation": "Pages use 页." }, { "text": "Hours of sleep", "explanation": "Hours use 小时." }], "answer": 0 },
+    { "id": "hsk4-l17-q2", "prompt": "What is the opposite of 危险 (dangerous)?", "options": [{ "text": "无聊", "explanation": "无聊 means boring." }, { "text": "安全", "explanation": "安全 means safe." }, { "text": "凉快", "explanation": "凉快 means cool." }], "answer": 1 },
+    { "id": "hsk4-l17-q3", "prompt": "What is the pronunciation of 干 in 干什么 (What are you doing)?", "options": [{ "text": "gān", "explanation": "gān means dry (as in 干杯)." }, { "text": "gǎn", "explanation": "Not third tone." }, { "text": "gàn", "explanation": "Fourth tone gàn means do / work." }], "answer": 2 },
+    { "id": "hsk4-l17-q4", "prompt": "What does 倒 mean in 今天阴天，温度倒挺凉快的？", "options": [{ "text": "Actually / contrary to expectations", "explanation": "倒 softens an unexpected contrast." }, { "text": "Pour water", "explanation": "Here 倒 is an adverb, not the verb pour." }, { "text": "Always", "explanation": "Always is 总是." }], "answer": 0 },
+    { "id": "hsk4-l17-q5", "prompt": "Which word is the opposite of 穿 (put on clothes)?", "options": [{ "text": "响", "explanation": "响 means ring/sound." }, { "text": "脱", "explanation": "脱 means take off clothes or shoes." }, { "text": "行", "explanation": "行 means okay." }], "answer": 1 },
+    { "id": "hsk4-l17-q6", "prompt": "What does 仍然 mean?", "options": [{ "text": "Never", "explanation": "Never is 从来不." }, { "text": "Suddenly", "explanation": "Suddenly is 突然." }, { "text": "Still / as before", "explanation": "仍然 means still / as before." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "脱", "pinyin": "tuō", "meaning": "take off; shed", "focus": "Moon/flesh radical 月 on left, 兑 on right.", "strokeNote": "Keep 月 slim on left; write two top dots, 口, and balanced legs for 兑 on the right.", "paths": ["M34 38 L34 166", "M34 40 L68 40 L68 166 L54 152", "M36 82 L66 82", "M36 118 L66 118", "M96 30 L110 52", "M148 26 L132 54", "M88 64 L88 106", "M88 66 L154 66 L150 106", "M90 104 L152 104", "M110 106 L80 168", "M132 106 L132 162 L172 162 L172 140"] },
+    { "hanzi": "响", "pinyin": "xiǎng", "meaning": "sound; ring; loud", "focus": "Compact 口 on left, 向 on right.", "strokeNote": "Place 口 small on the left; write top flick, wide outer frame, and inner 口 for 向.", "paths": ["M26 62 L26 126", "M26 64 L62 64 L58 124", "M28 124 L60 124", "M122 24 L104 52", "M78 52 L78 168", "M78 54 L164 54 L164 168 L148 154", "M100 84 L100 126", "M100 86 L142 86 L138 124", "M102 124 L140 124"] },
+    { "hanzi": "行", "pinyin": "xíng", "meaning": "okay; walk; capable", "focus": "Left stepping radical 彳 paired with two bars and vertical hook on right.", "strokeNote": "Two left sweeps and vertical on left; two clean horizontals and vertical hook on right.", "paths": ["M66 30 L30 74", "M68 68 L28 120", "M52 96 L52 174", "M92 48 L160 48", "M84 94 L170 94", "M134 96 L134 172 L114 156"] },
+    { "hanzi": "云", "pinyin": "yún", "meaning": "cloud", "focus": "Short upper bar, wide lower bar, and clean angled triangle base.", "strokeNote": "Center the top bar above the wider second bar, then sweep down and close with a firm dot.", "paths": ["M52 48 L148 48", "M30 92 L170 92", "M96 94 L54 156 L146 144", "M132 124 L162 164"] }
+  ],
+  "phrases": [
+    { "chinese": "今天虽然阴天，温度倒挺凉快的。", "pinyin": "jīn tiān suī rán yīn tiān， wēn dù dào tǐng liáng kuai de。", "english": "Although it is overcast today, the temperature is actually quite cool.", "context": "Point out a pleasant surprise in the weather." },
+    { "chinese": "下个月我想去一趟长城看看景色。", "pinyin": "xià gè yuè wǒ xiǎng qù yí tàng cháng chéng kàn kan jǐng sè。", "english": "Next month I want to make a trip to the Great Wall to see the scenery.", "context": "Share a travel plan." }
+  ],
+  "steps": [
+    { "id": "hsk4-l17-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Compare 干 (gàn) and 干 (gān) and practise 凉快." },
+    { "id": "hsk4-l17-words", "kind": "words", "title": "Words for nature & seasons", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l17-grammar", "kind": "grammar", "title": "Trips, purpose & continuity", "eyebrow": "3 · Guided practice", "intro": "Master 倒, 干, 趟, 为了…而…, and 仍然." },
+    { "id": "hsk4-l17-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Express steady habits with 仍然." },
+    { "id": "hsk4-l17-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l17-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l17-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l17-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l17-challenge", "kind": "challenge", "title": "Lesson 17 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

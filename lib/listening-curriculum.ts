@@ -39,10 +39,13 @@ import hsk3FestivalProgram from '@/content/listening/hsk3-10-festival-program.js
 import hsk3ClassPerformance from '@/content/listening/hsk3-09-class-performance.json';
 import hsk3NewHome from '@/content/listening/hsk3-10-new-home-gathering.json';
 
+import hsk4KeepingInTouch from '@/content/listening/hsk4-01-keeping-in-touch.json';
+import hsk4ClearingTheAir from '@/content/listening/hsk4-02-clearing-the-air.json';
+
 export type ListeningEpisode = Omit<typeof hsk1Cafe, 'prerequisite'> & {
   /** Optional course link; standalone scenes have an authoring vocabulary ceiling instead. */
   id: string;
-  trackId: 'hsk-1' | 'hsk-2' | 'hsk-3';
+  trackId: 'hsk-1' | 'hsk-2' | 'hsk-3' | 'hsk-4';
   targetSeconds?: number;
   intentCues?: string[];
   preListen?: Array<{ chinese: string; pinyin: string; english: string }>;
@@ -89,6 +92,8 @@ export const listeningEpisodes: ListeningEpisode[] = [
   { ...hsk3FestivalProgram, id: 'hsk3-10-festival-program', trackId: 'hsk-3' },
   { ...hsk3ClassPerformance, id: 'hsk3-09-class-performance', trackId: 'hsk-3' },
   { ...hsk3NewHome, id: 'hsk3-10-new-home-gathering', trackId: 'hsk-3' },
+  { ...hsk4KeepingInTouch, id: 'hsk4-01-keeping-in-touch', trackId: 'hsk-4' },
+  { ...hsk4ClearingTheAir, id: 'hsk4-02-clearing-the-air', trackId: 'hsk-4' },
 ];
 
 export function findListeningEpisode(id: string) {

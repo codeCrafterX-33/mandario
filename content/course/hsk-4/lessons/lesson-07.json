@@ -1,0 +1,923 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-care-for-yourself",
+  "number": 7,
+  "unitNumber": 2,
+  "title": "Habits that keep you well",
+  "chinese": "照顾好自己",
+  "pinyin": "zhào gù hǎo zì jǐ",
+  "minutes": 45,
+  "color": "jade",
+  "defaultPinyin": true,
+  "subtitle": "Talk about health, sleep, exercise, and daily balance: describe symptoms, estimate time, and combine two positive habits naturally.",
+  "goals": [
+    "Make practical estimates with 估计 and express tight timing with 来不及 / 来得及.",
+    "Reduplicate separable verbs cleanly (散散步, 聊聊天).",
+    "Frame conditions with 要是 and link two qualities with 既…又 / 也 / 还…"
+  ],
+  "words": [
+    {
+      "hanzi": "估计",
+      "pinyin": "gū jì",
+      "meaning": "estimate; reckon",
+      "hint": "Expresses a reasonable guess based on what you know.",
+      "pos": "v.",
+      "example": {
+        "zh": "我估计他今晚还得加班，不会太早回来。",
+        "pinyin": "wǒ gū jì tā jīn wǎn hái děi jiā bān， bú huì tài zǎo huí lái。",
+        "en": "I reckon he still has to work overtime tonight and will not be back too early."
+      }
+    },
+    {
+      "hanzi": "来不及",
+      "pinyin": "lái bu jí",
+      "meaning": "not have enough time; too late",
+      "hint": "Opposite of 来得及; can stand alone or precede a verb.",
+      "pos": "v.",
+      "example": {
+        "zh": "已经八点了，现在吃早饭肯定来不及了。",
+        "pinyin": "yǐ jīng bā diǎn le， xiàn zài chī zǎo fàn kěn dìng lái bu jí le。",
+        "en": "It is already eight o’clock—there is definitely not enough time for breakfast now."
+      }
+    },
+    {
+      "hanzi": "来得及",
+      "pinyin": "lái de jí",
+      "meaning": "have enough time; still in time",
+      "hint": "Opposite of 来不及.",
+      "pos": "v.",
+      "example": {
+        "zh": "别着急，现在出发还来得及。",
+        "pinyin": "bié zháo jí， xiàn zài chū fā hái lái de jí。",
+        "en": "Do not rush—if we leave now, we still have plenty of time."
+      }
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yào shi",
+      "meaning": "if; in case",
+      "hint": "Natural spoken equivalent of 如果, often paired with 就.",
+      "pos": "conj.",
+      "example": {
+        "zh": "要是觉得难受，就早点儿去医院看看。",
+        "pinyin": "yào shi jué de nán shòu， jiù zǎo diǎn er qù yī yuàn kàn kan。",
+        "en": "If you feel unwell, go see a doctor at the hospital early."
+      }
+    },
+    {
+      "hanzi": "大夫",
+      "pinyin": "dài fu",
+      "meaning": "doctor (spoken)",
+      "hint": "Warm spoken word for doctor; note 大 is pronounced dài here.",
+      "pos": "n.",
+      "example": {
+        "zh": "大夫让我多喝热水，按时休息。",
+        "pinyin": "dài fu ràng wǒ duō hē rè shuǐ， àn shí xiū xi。",
+        "en": "The doctor told me to drink more hot water and rest on schedule."
+      }
+    },
+    {
+      "hanzi": "护士",
+      "pinyin": "hù shi",
+      "meaning": "nurse",
+      "hint": "Keep 士 light and neutral.",
+      "pos": "n.",
+      "example": {
+        "zh": "那位护士非常耐心，一直在照顾病人。",
+        "pinyin": "nà wèi hù shi fēi cháng nài xīn， yì zhí zài zhào gù bìng rén。",
+        "en": "That nurse is very patient and has been looking after the patients carefully."
+      }
+    },
+    {
+      "hanzi": "打针",
+      "pinyin": "dǎ zhēn",
+      "meaning": "get an injection; give a shot",
+      "hint": "Separable verb: 打了一针.",
+      "pos": "v.",
+      "example": {
+        "zh": "大夫说这次不用打针，吃点儿药就行。",
+        "pinyin": "dài fu shuō zhè cì bú yòng dǎ zhēn， chī diǎn er yào jiù xíng。",
+        "en": "The doctor said no injection is needed this time—taking some medicine will do."
+      }
+    },
+    {
+      "hanzi": "咳嗽",
+      "pinyin": "ké sou",
+      "meaning": "cough",
+      "hint": "Keep 嗽 light and neutral.",
+      "pos": "v.",
+      "example": {
+        "zh": "他这两天一直咳嗽，估计是感冒了。",
+        "pinyin": "tā zhè liǎng tiān yì zhí ké sou， gū jì shì gǎn mào le。",
+        "en": "He has been coughing nonstop these past two days; I reckon he caught a cold."
+      }
+    },
+    {
+      "hanzi": "肚子",
+      "pinyin": "dù zi",
+      "meaning": "stomach; belly",
+      "hint": "Common in 肚子疼 (stomachache) and 肚子饿 (hungry).",
+      "pos": "n.",
+      "example": {
+        "zh": "吃太多凉东西容易肚子难受。",
+        "pinyin": "chī tài duō liáng dōng xi róng yì dù zi nán shòu。",
+        "en": "Eating too many cold foods easily upsets your stomach."
+      }
+    },
+    {
+      "hanzi": "难受",
+      "pinyin": "nán shòu",
+      "meaning": "uncomfortable; unwell; upset",
+      "hint": "Covers both physical discomfort and emotional distress.",
+      "pos": "adj.",
+      "example": {
+        "zh": "昨晚没睡好，今天头有点儿难受。",
+        "pinyin": "zuó wǎn méi shuì hǎo， jīn tiān tóu yǒu diǎn er nán shòu。",
+        "en": "I did not sleep well last night, so my head feels a bit uncomfortable today."
+      }
+    },
+    {
+      "hanzi": "减肥",
+      "pinyin": "jiǎn féi",
+      "meaning": "lose weight",
+      "hint": "Separable verb: 减肥的方法.",
+      "pos": "v.",
+      "example": {
+        "zh": "健康的减肥方法是多运动、按时吃饭。",
+        "pinyin": "jiàn kāng de jiǎn féi fāng fǎ shì duō yùn dòng、 àn shí chī fàn。",
+        "en": "A healthy way to lose weight is exercising more and eating meals on time."
+      }
+    },
+    {
+      "hanzi": "散步",
+      "pinyin": "sàn bù",
+      "meaning": "take a walk; stroll",
+      "hint": "Separable verb: reduplicates as 散散步.",
+      "pos": "v.",
+      "example": {
+        "zh": "晚饭以后去公园散散步，对身体很好。",
+        "pinyin": "wǎn fàn yǐ hòu qù gōng yuán sàn san bù， duì shēn tǐ hěn hǎo。",
+        "en": "Taking a stroll in the park after dinner is great for your health."
+      }
+    },
+    {
+      "hanzi": "汗",
+      "pinyin": "hàn",
+      "meaning": "sweat; perspiration",
+      "hint": "Use 出汗 for sweating.",
+      "pos": "n.",
+      "example": {
+        "zh": "跑完步出了一身汗，感觉轻松多了。",
+        "pinyin": "pǎo wán bù chū le yì shēn hàn， gǎn jué qīng sōng duō le。",
+        "en": "After a run and a good sweat, I feel much lighter."
+      }
+    },
+    {
+      "hanzi": "困",
+      "pinyin": "kùn",
+      "meaning": "sleepy; drowsy",
+      "hint": "Everyday adjective: 我有点儿困了.",
+      "pos": "adj.",
+      "example": {
+        "zh": "要是太困了，就先睡半个小时吧。",
+        "pinyin": "yào shi tài kùn le， jiù xiān shuì bàn gè xiǎo shí ba。",
+        "en": "If you are too sleepy, take a half-hour nap first."
+      }
+    },
+    {
+      "hanzi": "醒",
+      "pinyin": "xǐng",
+      "meaning": "wake up; be awake",
+      "hint": "Common in 醒了 (woke up) and 睡醒.",
+      "pos": "v.",
+      "example": {
+        "zh": "今天早上我六点半就醒了。",
+        "pinyin": "jīn tiān zǎo shang wǒ liù diǎn bàn jiù xǐng le。",
+        "en": "I woke up at six-thirty this morning."
+      }
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "dé",
+      "meaning": "get; obtain; catch (an illness)",
+      "hint": "In HSK 4, 得 (dé) is a verb meaning “get / obtain” (得奖, 得感冒).",
+      "pos": "v.",
+      "example": {
+        "zh": "天气突然变冷，小心别得感冒。",
+        "pinyin": "tiān qì tū rán biàn lěng， xiǎo xīn bié dé gǎn mào。",
+        "en": "The weather suddenly turned cold—be careful not to catch a cold."
+      }
+    },
+    {
+      "hanzi": "得意",
+      "pinyin": "dé yì",
+      "meaning": "proud of oneself; pleased",
+      "hint": "Often gently cautionary: 别太得意.",
+      "pos": "adj.",
+      "example": {
+        "zh": "成绩提高了一点儿，他别提多得意了。",
+        "pinyin": "chéng jì tí gāo le yì diǎn er， tā bié tí duō dé yì le。",
+        "en": "His score improved a bit, and he could not be more pleased with himself."
+      }
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "meaning": "etc.; and so on",
+      "hint": "In HSK 4, 等 (or 等等) closes a list of examples.",
+      "pos": "part.",
+      "example": {
+        "zh": "散步、游泳、打球等运动都很适合平时锻炼。",
+        "pinyin": "sàn bù、 yóu yǒng、 dǎ qiú děng yùn dòng dōu hěn shì hé píng shí duàn liàn。",
+        "en": "Walking, swimming, ball games, and other exercises are all great for regular workouts."
+      }
+    },
+    {
+      "hanzi": "低",
+      "pinyin": "dī",
+      "meaning": "low",
+      "hint": "Opposite of 高; applies to temperature, prices, or voice.",
+      "pos": "adj.",
+      "example": {
+        "zh": "晚上温度比较低，出门多穿一件衣服。",
+        "pinyin": "wǎn shang wēn dù bǐ jiào dī， chū mén duō chuān yí jiàn yī fu。",
+        "en": "The temperature is fairly low at night—wear an extra layer when going out."
+      }
+    },
+    {
+      "hanzi": "底",
+      "pinyin": "dǐ",
+      "meaning": "bottom; end (of a year/month)",
+      "hint": "Common in 年底 (end of the year) and 月底 (end of the month).",
+      "pos": "n.",
+      "example": {
+        "zh": "月底以前我们要完成这个计划。",
+        "pinyin": "yuè dǐ yǐ qián wǒ men yào wán chéng zhè gè jì huà。",
+        "en": "We need to finish this plan before the end of the month."
+      }
+    },
+    {
+      "hanzi": "地点",
+      "pinyin": "dì diǎn",
+      "meaning": "place; venue; location",
+      "hint": "More specific than 地方, used for meetings or events.",
+      "pos": "n.",
+      "example": {
+        "zh": "请把见面的时间和地点发给我。",
+        "pinyin": "qǐng bǎ jiàn miàn de shí jiān hé dì diǎn fā gěi wǒ。",
+        "en": "Please send me the time and venue for the meeting."
+      }
+    },
+    {
+      "hanzi": "地址",
+      "pinyin": "dì zhǐ",
+      "meaning": "address",
+      "hint": "Street address or email address.",
+      "pos": "n.",
+      "example": {
+        "zh": "医院的新地址离地铁站很近。",
+        "pinyin": "yī yuàn de xīn dì zhǐ lí dì tiě zhàn hěn jìn。",
+        "en": "The hospital’s new address is very close to the subway station."
+      }
+    },
+    {
+      "hanzi": "掉",
+      "pinyin": "diào",
+      "meaning": "drop; fall; lose",
+      "hint": "Also used as a result complement (忘掉, 丢掉).",
+      "pos": "v.",
+      "example": {
+        "zh": "小心，你的笔记本掉在地上了。",
+        "pinyin": "xiǎo xīn， nǐ de bǐ jì běn diào zài dì shang le。",
+        "en": "Careful—your notebook dropped on the floor."
+      }
+    },
+    {
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "meaning": "lose; misplace; toss",
+      "hint": "Common in 弄丢了 (lost something).",
+      "pos": "v.",
+      "example": {
+        "zh": "别着急，眼镜肯定没丢，再找找。",
+        "pinyin": "bié zháo jí， yǎn jìng kěn dìng méi diū， zài zhǎo zhao。",
+        "en": "Do not worry—your glasses are definitely not lost; look again."
+      }
+    },
+    {
+      "hanzi": "动作",
+      "pinyin": "dòng zuò",
+      "meaning": "movement; action; motion",
+      "hint": "Used for exercise form, dance, or physical speed.",
+      "pos": "n.",
+      "example": {
+        "zh": "做运动的时候，动作要慢一点儿才安全。",
+        "pinyin": "zuò yùn dòng de shí hou， dòng zuò yào màn yì diǎn er cái ān quán。",
+        "en": "When exercising, keep your movements a bit slower to stay safe."
+      }
+    },
+    {
+      "hanzi": "对面",
+      "pinyin": "duì miàn",
+      "meaning": "opposite; across from",
+      "hint": "Pattern: Place + 对面.",
+      "pos": "n.",
+      "example": {
+        "zh": "药店就在医院对面，走两分钟就到。",
+        "pinyin": "yào diàn jiù zài yī yuàn duì miàn， zǒu liǎng fēn zhōng jiù dào。",
+        "en": "The pharmacy is right across from the hospital—a two-minute walk."
+      }
+    },
+    {
+      "hanzi": "发生",
+      "pinyin": "fā shēng",
+      "meaning": "happen; occur",
+      "hint": "Usually used for events, changes, or accidents.",
+      "pos": "v.",
+      "example": {
+        "zh": "前面发生什么事了？怎么这么多人？",
+        "pinyin": "qián miàn fā shēng shén me shì le？ zěn me zhè me duō rén？",
+        "en": "What happened up ahead? Why are there so many people?"
+      }
+    },
+    {
+      "hanzi": "法律",
+      "pinyin": "fǎ lǜ",
+      "meaning": "law",
+      "hint": "Refers to formal laws and legal rules.",
+      "pos": "n.",
+      "example": {
+        "zh": "她的专业是法律，平时看很多书。",
+        "pinyin": "tā de zhuān yè shì fǎ lǜ， píng shí kàn hěn duō shū。",
+        "en": "Her major is law, and she reads a lot of books."
+      }
+    },
+    {
+      "hanzi": "反对",
+      "pinyin": "fǎn duì",
+      "meaning": "oppose; object to",
+      "hint": "Opposite of 支持 (support).",
+      "pos": "v.",
+      "example": {
+        "zh": "大夫反对用不吃饭的方法减肥。",
+        "pinyin": "dài fu fǎn duì yòng bù chī fàn de fāng fǎ jiǎn féi。",
+        "en": "The doctor opposes losing weight by skipping meals."
+      }
+    },
+    {
+      "hanzi": "方法",
+      "pinyin": "fāng fǎ",
+      "meaning": "method; way",
+      "hint": "Pair with 好方法 or 学习方法.",
+      "pos": "n.",
+      "example": {
+        "zh": "找到适合自己的休息方法很重要。",
+        "pinyin": "zhǎo dào shì hé zì jǐ de xiū xi fāng fǎ hěn zhòng yào。",
+        "en": "Finding a way to rest that suits you is very important."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l7-g1",
+      "title": "Estimate / reckon: 估计",
+      "formula": "Subject + 估计 + likely situation",
+      "summary": "估计 expresses a reasonable estimate or prediction based on clues (“I reckon / probably”).",
+      "examples": [
+        {
+          "zh": "他一直在咳嗽，估计是着凉了。",
+          "pinyin": "tā yì zhí zài ké sou， gū jì shì zháo liáng le。",
+          "en": "He has been coughing nonstop—I reckon he caught a chill."
+        },
+        {
+          "zh": "我估计半个小时就能到医院。",
+          "pinyin": "wǒ gū jì bàn gè xiǎo shí jiù néng dào yī yuàn。",
+          "en": "I estimate we can reach the hospital in half an hour."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l7-g2",
+      "title": "Not enough time: 来不及",
+      "formula": "来不及 (+ Verb)  /  来得及 (+ Verb)",
+      "summary": "来不及 means there is not enough time to do something; 来得及 means there is still time. Both can stand alone as predicates or take a verb phrase after them.",
+      "examples": [
+        {
+          "zh": "快九点了，现在去肯定来不及了。",
+          "pinyin": "kuài jiǔ diǎn le， xiàn zài qù kěn dìng lái bu jí le。",
+          "en": "It is almost nine—going now will definitely be too late."
+        },
+        {
+          "zh": "还有二十分钟，坐地铁完全来得及。",
+          "pinyin": "hái yǒu èr shí fēn zhōng， zuò dì tiě wán quán lái de jí。",
+          "en": "There are still twenty minutes; taking the subway is plenty of time."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l7-g3",
+      "title": "Reduplicating separable verbs: 离合词重叠",
+      "formula": "AB → AAB (散散步, 聊聊天, 睡睡觉)",
+      "summary": "Separable verb-object words (like 散步, 聊天, 游泳, 帮忙) reduplicate ONLY the first syllable (the verb) to sound relaxed and casual: 散散步, 帮帮忙—never 散步散步.",
+      "examples": [
+        {
+          "zh": "晚饭后出去散散步，能睡得更香。",
+          "pinyin": "wǎn fàn hòu chū qù sàn san bù， néng shuì de gèng xiāng。",
+          "en": "Going out for a short walk after dinner helps you sleep more soundly."
+        },
+        {
+          "zh": "周末咱们找个时间聊聊天吧。",
+          "pinyin": "zhōu mò zán men zhǎo gè shí jiān liáo liao tiān ba。",
+          "en": "Let us find time to have a relaxed chat this weekend."
+        }
+      ],
+      "watchOut": "Reduplicate only the first syllable (AAB): say 散散步, not 散步散步."
+    },
+    {
+      "id": "hsk4-l7-g4",
+      "title": "If / suppose: 要是",
+      "formula": "要是 + condition，(就) + result",
+      "summary": "要是 is the natural spoken way to say “if,” often paired with 就 in the second clause to give practical advice or plans.",
+      "examples": [
+        {
+          "zh": "要是肚子难受，就别吃凉东西了。",
+          "pinyin": "yào shi dù zi nán shòu， jiù bié chī liáng dōng xi le。",
+          "en": "If your stomach feels upset, stop eating cold foods."
+        },
+        {
+          "zh": "要是明天不下雨，我们去公园散散步。",
+          "pinyin": "yào shi míng tiān bú xià yǔ， wǒ men qù gōng yuán sàn san bù。",
+          "en": "If it does not rain tomorrow, let us take a walk in the park."
+        }
+      ]
+    },
+    {
+      "id": "hsk4-l7-g5",
+      "title": "Both… and…: 既…又 / 也 / 还…",
+      "formula": "Subject + 既 + A，又 / 也 / 还 + B",
+      "summary": "既…又 / 也 / 还… links two qualities or benefits that exist together at the same time (“both… and…”).",
+      "examples": [
+        {
+          "zh": "晚饭后散散步，既健康又安全。",
+          "pinyin": "wǎn fàn hòu sàn san bù， jì jiàn kāng yòu ān quán。",
+          "en": "Taking a walk after dinner is both healthy and safe."
+        },
+        {
+          "zh": "这个方法既简单又实际，大家都支持。",
+          "pinyin": "zhè gè fāng fǎ jì jiǎn dān yòu shí jì， dà jiā dōu zhī chí。",
+          "en": "This method is both simple and practical, so everyone supports it."
+        }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "大夫 (dài fu) vs. 大家 (dà jiā)",
+    "tipBody": "看大夫。大家好。",
+    "tipAudioText": "看大夫。大家好。",
+    "tipAudioPinyin": "Kàn dàifu. Dàjiā hǎo.",
+    "tipAudioEnglish": "See a doctor. Hello everyone.",
+    "items": [
+      {
+        "id": "hsk4-l7-sound1",
+        "label": "see a doctor",
+        "badge": "1",
+        "chinese": "看大夫",
+        "pinyin": "kàn dài fu",
+        "meaning": "see a doctor",
+        "hint": "大 is pronounced dài (4th tone) in 大夫, with neutral fu."
+      },
+      {
+        "id": "hsk4-l7-sound2",
+        "label": "take a stroll",
+        "badge": "2",
+        "chinese": "散散步",
+        "pinyin": "sàn san bù",
+        "meaning": "take a little walk",
+        "hint": "Keep the repeated middle syllable san light and neutral."
+      },
+      {
+        "id": "hsk4-l7-sound3",
+        "label": "not enough time",
+        "badge": "3",
+        "chinese": "来不及",
+        "pinyin": "lái bu jí",
+        "meaning": "too late / not enough time",
+        "hint": "Keep bu light between rising lái and rising jí."
+      }
+    ]
+  },
+  "pattern": {
+    "formula": "要是 + symptom / situation，就 + practical care",
+    "slots": [
+      {
+        "id": "situation",
+        "label": "What is happening?",
+        "options": [
+          { "zh": "一直咳嗽", "pinyin": "yì zhí ké sou", "en": "you keep coughing" },
+          { "zh": "觉得很困", "pinyin": "jué de hěn kùn", "en": "you feel very sleepy" }
+        ]
+      },
+      {
+        "id": "care",
+        "label": "What should you do?",
+        "options": [
+          { "zh": "早点儿去看大夫", "pinyin": "zǎo diǎn er qù kàn dài fu", "en": "go see a doctor early" },
+          { "zh": "先按时休息一下", "pinyin": "xiān àn shí xiū xi yí xià", "en": "rest on schedule first" }
+        ]
+      }
+    ],
+    "zhTemplate": "要是{situation}，就{care}。",
+    "pinyinTemplate": "yào shi {situation}， jiù {care}。",
+    "enTemplate": "If {situation}, then {care}.",
+    "noteTitle": "Give warm advice with 要是…就…",
+    "noteBody": "Swap the situation and advice while keeping 就 right before the recommended action."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Checking on a tired friend",
+      "setting": "Lin An notices you coughing after a busy week.",
+      "lines": [
+        {
+          "speaker": "Lin An",
+          "chinese": "你今天一直在咳嗽，是不是昨晚没睡好？",
+          "pinyin": "nǐ jīn tiān yì zhí zài ké sou， shì bú shì zuó wǎn méi shuì hǎo？",
+          "english": "You have been coughing nonstop today—did you not sleep well last night?"
+        },
+        {
+          "speaker": "You",
+          "chinese": "嗯，估计是昨晚窗户没关，有点儿着凉了，现在也挺困的。",
+          "pinyin": "èn， gū jì shì zuó wǎn chuāng hu méi guān， yǒu diǎn er zháo liáng le， xiàn zài yě tǐng kùn de。",
+          "english": "Yeah, I reckon I left the window open last night and caught a chill; I am pretty sleepy now too.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Lin An",
+          "chinese": "要是不舒服，下午就别加班了，早点儿去医院对面那家诊所看看大夫。",
+          "pinyin": "yào shi bù shū fu， xià wǔ jiù bié jiā bān le， zǎo diǎn er qù yī yuàn duì miàn nà jiā zhěn suǒ kàn kan dài fu。",
+          "english": "If you do not feel well, skip overtime this afternoon and go see a doctor early at the clinic across from the hospital."
+        },
+        {
+          "speaker": "You",
+          "chinese": "好，我把剩下的任务做完就去，现在出发肯定来得及。",
+          "pinyin": "hǎo， wǒ bǎ shèng xià de rèn wu zuò wán jiù qù， xiàn zài chū fā kěn dìng lái de jí。",
+          "english": "Okay, I will go right after finishing the remaining task—leaving soon will definitely be in time.",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Scene 2 · Building a steady routine",
+      "setting": "Gao Ming shares his simple evening exercise habit.",
+      "lines": [
+        {
+          "speaker": "Gao Ming",
+          "chinese": "最近我每天晚饭后都去公园散散步，感觉精神好多了。",
+          "pinyin": "zuì jìn wǒ měi tiān wǎn fàn hòu dōu qù gōng yuán sàn san bù， gǎn jué jīng shén hǎo duō le。",
+          "english": "Lately I take a stroll in the park every evening after dinner, and my energy feels much better."
+        },
+        {
+          "speaker": "You",
+          "chinese": "真不错！散步既简单又安全，动作也不用太快。",
+          "pinyin": "zhēn bú cuò！ sàn bù jì jiǎn dān yòu ān quán， dòng zuò yě bú yòng tài kuài。",
+          "english": "That is great! Walking is both simple and safe, and you do not need to move too fast.",
+          "isLearnerTurn": true
+        },
+        {
+          "speaker": "Gao Ming",
+          "chinese": "是啊，出一点儿汗以后，晚上睡得很香，早上醒来也不困。",
+          "pinyin": "shì a， chū yì diǎn er hàn yǐ hòu， wǎn shang shuì de hěn xiāng， zǎo shang xǐng lái yě bú kùn。",
+          "english": "Yes—after breaking a light sweat, I sleep soundly at night and do not feel groggy when I wake up."
+        },
+        {
+          "speaker": "You",
+          "chinese": "那我也加入吧，咱们月底以前一起坚持下去！",
+          "pinyin": "nà wǒ yě jiā rù ba， zán men yuè dǐ yǐ qián yì qǐ jiān chí xià qù！",
+          "english": "Then count me in too—let us keep it up together through the end of the month!",
+          "isLearnerTurn": true
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lin An",
+      "chinese": "你今天一直在咳嗽，是不是昨晚没睡好？",
+      "pinyin": "nǐ jīn tiān yì zhí zài ké sou， shì bú shì zuó wǎn méi shuì hǎo？",
+      "english": "You have been coughing nonstop today—did you not sleep well last night?"
+    },
+    {
+      "speaker": "You",
+      "chinese": "嗯，估计是昨晚窗户没关，有点儿着凉了，现在也挺困的。",
+      "pinyin": "èn， gū jì shì zuó wǎn chuāng hu méi guān， yǒu diǎn er zháo liáng le， xiàn zài yě tǐng kùn de。",
+      "english": "Yeah, I reckon I left the window open last night and caught a chill; I am pretty sleepy now too.",
+      "isLearnerTurn": true
+    },
+    {
+      "speaker": "Lin An",
+      "chinese": "要是不舒服，下午就别加班了，早点儿去医院对面那家诊所看看大夫。",
+      "pinyin": "yào shi bù shū fu， xià wǔ jiù bié jiā bān le， zǎo diǎn er qù yī yuàn duì miàn nà jiā zhěn suǒ kàn kan dài fu。",
+      "english": "If you do not feel well, skip overtime this afternoon and go see a doctor early at the clinic across from the hospital."
+    },
+    {
+      "speaker": "You",
+      "chinese": "好，我把剩下的任务做完就去，现在出发肯定来得及。",
+      "pinyin": "hǎo， wǒ bǎ shèng xià de rèn wu zuò wán jiù qù， xiàn zài chū fā kěn dìng lái de jí。",
+      "english": "Okay, I will go right after finishing the remaining task—leaving soon will definitely be in time.",
+      "isLearnerTurn": true
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk4-l7-b1",
+      "prompt": "Say: If you feel uncomfortable, go see a doctor early.",
+      "english": "If you feel uncomfortable, go see a doctor early.",
+      "tokens": [
+        { "zh": "要是", "pinyin": "yào shi" },
+        { "zh": "觉得难受，", "pinyin": "jué de nán shòu，" },
+        { "zh": "就", "pinyin": "jiù" },
+        { "zh": "早点儿去看大夫。", "pinyin": "zǎo diǎn er qù kàn dài fu。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "要是 introduces the condition and pairs with 就 before the advice."
+    },
+    {
+      "id": "hsk4-l7-b2",
+      "prompt": "Say: Going out for a stroll after dinner is both simple and safe.",
+      "english": "Going out for a stroll after dinner is both simple and safe.",
+      "tokens": [
+        { "zh": "晚饭后散散步，", "pinyin": "wǎn fàn hòu sàn san bù，" },
+        { "zh": "既", "pinyin": "jì" },
+        { "zh": "简单", "pinyin": "jiǎn dān" },
+        { "zh": "又安全。", "pinyin": "yòu ān quán。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "散散步 is the AAB reduplication of 散步, paired with 既…又…."
+    },
+    {
+      "id": "hsk4-l7-b3",
+      "prompt": "Say: It is already eight o’clock; eating breakfast now is too late.",
+      "english": "It is already eight o’clock; eating breakfast now is too late.",
+      "tokens": [
+        { "zh": "已经八点了，", "pinyin": "yǐ jīng bā diǎn le，" },
+        { "zh": "现在吃早饭", "pinyin": "xiàn zài chī zǎo fàn" },
+        { "zh": "来不及", "pinyin": "lái bu jí" },
+        { "zh": "了。", "pinyin": "le。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "来不及了 states that there is no longer enough time."
+    },
+    {
+      "id": "hsk4-l7-b4",
+      "prompt": "Say: I reckon he caught a cold.",
+      "english": "I reckon he caught a cold.",
+      "tokens": [
+        { "zh": "我", "pinyin": "wǒ" },
+        { "zh": "估计", "pinyin": "gū jì" },
+        { "zh": "他", "pinyin": "tā" },
+        { "zh": "得感冒了。", "pinyin": "dé gǎn mào le。" }
+      ],
+      "answerOrder": [0, 1, 2, 3],
+      "explanation": "估计 introduces a reasonable guess based on his symptoms."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk4-l7-e1",
+      "kind": "fill-blank",
+      "badge": "Grammar gap",
+      "prompt": "Choose the correct reduplicated form of 散步.",
+      "sentenceBefore": "吃完晚饭，我们去公园",
+      "sentenceAfter": "吧。",
+      "englishHint": "After dinner, let us go take a little walk in the park.",
+      "options": [
+        { "text": "散散步", "explanation": "Separable verbs reduplicate only the first syllable: AAB (散散步)." },
+        { "text": "散步散步", "explanation": "Do not repeat the whole separable verb ABAB." },
+        { "text": "散步步", "explanation": "Never repeat the object noun 步." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l7-e2",
+      "kind": "fill-blank",
+      "badge": "Timing",
+      "prompt": "Choose the expression meaning “still have enough time.”",
+      "sentenceBefore": "还有半个小时，现在坐地铁肯定",
+      "sentenceAfter": "。",
+      "englishHint": "There is still half an hour; taking the subway now is definitely in time.",
+      "options": [
+        { "text": "来不及", "explanation": "来不及 means not enough time." },
+        { "text": "来得及", "explanation": "来得及 means there is still enough time." },
+        { "text": "难受", "explanation": "难受 means uncomfortable." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l7-e3",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen to the clip. What does the doctor oppose?",
+      "audioText": "大夫反对用不吃饭的方法减肥。",
+      "options": [
+        { "text": "Taking a walk after dinner", "explanation": "Walking is not mentioned." },
+        { "text": "Drinking warm water", "explanation": "Water is not mentioned." },
+        { "text": "Trying to lose weight by skipping meals", "explanation": "反对用不吃饭的方法减肥 means opposing losing weight by not eating." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l7-e4",
+      "kind": "listening",
+      "badge": "Listen & understand",
+      "prompt": "Listen carefully. Where is the new hospital address?",
+      "audioText": "医院的新地址就在地铁站对面，走两分钟就到。",
+      "options": [
+        { "text": "Right across from the subway station", "explanation": "在地铁站对面 means across from the subway station." },
+        { "text": "Far away in the north", "explanation": "It is only a two-minute walk away." },
+        { "text": "Inside the library", "explanation": "The library is not mentioned." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l7-e5",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "A friend says they feel very sleepy after staying up late.",
+      "speakerLine": "我昨晚睡得太晚了，现在好困啊。",
+      "englishHint": "Suggest that if they are too sleepy, they should rest for half an hour first.",
+      "options": [
+        { "text": "请把地址发给我。", "explanation": "Asking for an address does not respond to feeling sleepy." },
+        { "text": "要是太困了，就先睡半个小时吧。", "explanation": "Warm, practical advice using 要是…就…." },
+        { "text": "你别太得意。", "explanation": "Telling a sleepy friend not to be smug does not fit." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l7-e6",
+      "kind": "dialogue-reply",
+      "badge": "Natural reply",
+      "prompt": "Your friend is worried they dropped their glasses somewhere.",
+      "speakerLine": "不好了，我找不到眼镜了，是不是丢了？",
+      "englishHint": "Reassure them it is probably not lost and suggest looking again.",
+      "options": [
+        { "text": "我反对这个方法。", "explanation": "Opposing a method does not fit looking for glasses." },
+        { "text": "打针很快就好了。", "explanation": "Injections are unrelated to misplaced glasses." },
+        { "text": "别着急，估计没丢，咱们再仔细找找。", "explanation": "Reassuring reply using 估计 and 丢." }
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk4-l7-q1",
+      "prompt": "How do you reduplicate the separable verb 聊天 to sound relaxed?",
+      "options": [
+        { "text": "聊聊天", "explanation": "Separable verbs use the AAB pattern: repeat only the first syllable." },
+        { "text": "聊天聊天", "explanation": "Avoid ABAB for separable verb-object words." },
+        { "text": "聊天天", "explanation": "Do not repeat the second syllable." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l7-q2",
+      "prompt": "Which sentence uses 既…又… correctly?",
+      "options": [
+        { "text": "这个方法既简单但是实用。", "explanation": "Pair 既 with 又, 也, or 还—not 但是." },
+        { "text": "这个方法既简单又实际。", "explanation": "既…又… cleanly combines two positive qualities." },
+        { "text": "既这个方法简单又实际。", "explanation": "With one subject, place 既 after the subject." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l7-q3",
+      "prompt": "What is the spoken pronunciation of 大夫 (doctor)?",
+      "options": [
+        { "text": "dà fū", "explanation": "In the sense of “doctor,” 大 is pronounced dài." },
+        { "text": "tài fu", "explanation": "The initial is d, not t." },
+        { "text": "dài fu", "explanation": "大夫 is pronounced dài fu when meaning doctor." }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk4-l7-q4",
+      "prompt": "What does 等 mean in 散步、游泳、打球等运动都很好？",
+      "options": [
+        { "text": "And so on / etc.", "explanation": "After a list of items, 等 means “etc. / and so on.”" },
+        { "text": "Wait for a bus", "explanation": "Here 等 closes a list rather than meaning “to wait.”" },
+        { "text": "Not enough time", "explanation": "Not enough time is 来不及." }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk4-l7-q5",
+      "prompt": "Choose the sentence that means “There is not enough time to eat breakfast now.”",
+      "options": [
+        { "text": "现在吃早饭来得及。", "explanation": "来得及 means there IS enough time." },
+        { "text": "现在吃早饭来不及了。", "explanation": "来不及了 means there is not enough time left." },
+        { "text": "现在吃早饭对面了。", "explanation": "对面 means opposite / across from." }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk4-l7-q6",
+      "prompt": "What does 反对 mean in 大家都反对这个主意？",
+      "options": [
+        { "text": "Support strongly", "explanation": "Support is 支持." },
+        { "text": "Estimate carefully", "explanation": "Estimate is 估计." },
+        { "text": "Oppose / object to", "explanation": "反对 means to oppose or object to." }
+      ],
+      "answer": 2
+    }
+  ],
+  "characters": [
+    {
+      "hanzi": "既",
+      "pinyin": "jì",
+      "meaning": "both… and; since",
+      "focus": "Left 艮-like frame paired with right 旡.",
+      "strokeNote": "Keep the left side narrow and crisp; finish the right curved hook smoothly at the base.",
+      "paths": [
+        "M34 42 L84 42 L80 96",
+        "M36 68 L82 68",
+        "M36 96 L80 96",
+        "M34 44 L34 158 L84 134",
+        "M74 114 L92 146",
+        "M104 44 L164 44",
+        "M108 86 L168 86",
+        "M134 46 L112 164",
+        "M134 90 L134 156 L170 156 L170 134"
+      ]
+    },
+    {
+      "hanzi": "汗",
+      "pinyin": "hàn",
+      "meaning": "sweat",
+      "focus": "Three-dot water radical 氵 on the left, 干 on the right.",
+      "strokeNote": "Three crisp water strokes on the left; two horizontal bars and a straight center vertical for 干.",
+      "paths": [
+        "M38 42 L56 58",
+        "M30 88 L50 104",
+        "M34 158 L54 126",
+        "M82 50 L158 50",
+        "M72 100 L170 100",
+        "M120 52 L120 174"
+      ]
+    },
+    {
+      "hanzi": "困",
+      "pinyin": "kùn",
+      "meaning": "sleepy; trapped",
+      "focus": "Outer enclosure 囗 framing 木 evenly inside.",
+      "strokeNote": "Draw left wall and top-right wall first, write 木 cleanly inside, then close the bottom bar last.",
+      "paths": [
+        "M34 34 L34 168",
+        "M34 36 L166 36 L166 168",
+        "M58 84 L142 84",
+        "M100 50 L100 150",
+        "M98 86 L58 140",
+        "M102 86 L142 140",
+        "M34 166 L166 166"
+      ]
+    },
+    {
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "meaning": "lose; toss",
+      "focus": "Short top flick resting above 去.",
+      "strokeNote": "Start with the angled top flick, then write 去 cleanly underneath.",
+      "paths": [
+        "M138 26 L56 44",
+        "M48 76 L152 76",
+        "M100 42 L100 112",
+        "M30 112 L170 112",
+        "M98 114 L52 162 L148 150",
+        "M132 132 L158 170"
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "chinese": "晚饭后出去散散步，既简单又安全。",
+      "pinyin": "wǎn fàn hòu chū qù sàn san bù， jì jiǎn dān yòu ān quán。",
+      "english": "Going out for a stroll after dinner is both simple and safe.",
+      "context": "Recommend a healthy everyday habit."
+    },
+    {
+      "chinese": "要是觉得难受，就早点儿去看大夫。",
+      "pinyin": "yào shi jué de nán shòu， jiù zǎo diǎn er qù kàn dài fu。",
+      "english": "If you feel unwell, go see a doctor early.",
+      "context": "Offer caring advice to a friend."
+    }
+  ],
+  "steps": [
+    { "id": "hsk4-l7-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 大夫 (dài fu), 散散步, and 来不及." },
+    { "id": "hsk4-l7-words", "kind": "words", "title": "Words for health & habits", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l7-grammar", "kind": "grammar", "title": "Timing, habits & advice", "eyebrow": "3 · Guided practice", "intro": "Master 估计, 来不及, 离合词重叠, 要是, and 既…又…." },
+    { "id": "hsk4-l7-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Give practical health advice with 要是…就…." },
+    { "id": "hsk4-l7-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l7-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l7-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l7-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l7-challenge", "kind": "challenge", "title": "Lesson 7 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

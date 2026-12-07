@@ -1,0 +1,199 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-tradition-and-taste",
+  "number": 13,
+  "unitNumber": 4,
+  "title": "Stories in tea and stage",
+  "chinese": "茶香与传统",
+  "pinyin": "chá xiāng yǔ chuán tǒng",
+  "minutes": 45,
+  "color": "amber",
+  "defaultPinyin": true,
+  "subtitle": "Explore arts, performances, and everyday traditions: describe what is popular, assign roles, and trace how customs change over time.",
+  "goals": [
+    "Estimate roughly with 大概 and talk about occasional habits with 偶尔.",
+    "Assign responsibility with 由 and express formal actions with 进行.",
+    "Describe gradual change over time using 随着."
+  ],
+  "words": [
+    { "hanzi": "大概", "pinyin": "dà gài", "meaning": "roughly; probably; about", "hint": "Used before a clause (“probably”) or number (“roughly”).", "pos": "adv./adj.", "example": { "zh": "这场演出大概晚上九点半结束。", "pinyin": "zhè chǎng yǎn chū dà gài wǎn shang jiǔ diǎn bàn jié shù。", "en": "This performance will probably end around 9:30 p.m." } },
+    { "hanzi": "偶尔", "pinyin": "ǒu ěr", "meaning": "occasionally; once in a while", "hint": "Contrasts with 经常 (often) and 从来不 (never).", "pos": "adv.", "example": { "zh": "平时工作忙，我偶尔去茶馆听听京剧。", "pinyin": "píng shí gōng zuò máng， wǒ ǒu ěr qù chá guǎn tīng ting jīng jù。", "en": "Work is usually busy, so once in a while I go to a teahouse to listen to Peking Opera." } },
+    { "hanzi": "由", "pinyin": "yóu", "meaning": "by; up to (someone)", "hint": "Introduces the person responsible: 由你决定, 由他负责.", "pos": "prep.", "example": { "zh": "这次艺术活动由林安负责组织。", "pinyin": "zhè cì yì shù huó dòng yóu lín ān fù zé zǔ zhī。", "en": "This arts event is organized by Lin An." } },
+    { "hanzi": "进行", "pinyin": "jìn xíng", "meaning": "conduct; carry out; be underway", "hint": "Takes abstract action nouns: 进行讨论, 进行表演.", "pos": "v.", "example": { "zh": "演出正在顺利进行中。", "pinyin": "yǎn chū zhèng zài shùn lì jìn xíng zhōng。", "en": "The performance is currently proceeding smoothly." } },
+    { "hanzi": "随着", "pinyin": "suí zhe", "meaning": "along with; as (something changes)", "hint": "Common in 随着时间 (as time goes by) and 随着年龄增长.", "pos": "prep.", "example": { "zh": "随着年龄的增长，他越来越喜欢喝茶。", "pinyin": "suí zhe nián líng de zēng zhǎng， tā yuè lái yuè xǐ huan hē chá。", "en": "As he grows older, he likes drinking tea more and more." } },
+    { "hanzi": "京剧", "pinyin": "jīng jù", "meaning": "Peking Opera", "hint": "Traditional Chinese stage art combining singing, movement, and music.", "pos": "n.", "example": { "zh": "爷爷奶奶特别喜欢看京剧演出。", "pinyin": "yé ye nǎi nai tè bié xǐ huan kàn jīng jù yǎn chū。", "en": "Grandpa and Grandma especially love watching Peking Opera performances." } },
+    { "hanzi": "演出", "pinyin": "yǎn chū", "meaning": "perform; performance; show", "hint": "Measured with 场: 一场精彩的演出.", "pos": "v./n.", "example": { "zh": "昨晚那场演出让观众十分感动。", "pinyin": "zuó wǎn nà chǎng yǎn chū ràng guān zhòng shí fēn gǎn dòng。", "en": "Last night’s performance moved the audience deeply." } },
+    { "hanzi": "表演", "pinyin": "biǎo yǎn", "meaning": "perform; act; show", "hint": "Focuses on the act of performing on stage.", "pos": "v./n.", "example": { "zh": "演员们在台上表演得非常精彩。", "pinyin": "yǎn yuán men zài tái shang biǎo yǎn de fēi cháng jīng cǎi。", "en": "The performers acted brilliantly on stage." } },
+    { "hanzi": "演员", "pinyin": "yǎn yuán", "meaning": "actor; performer", "hint": "Measured with 位 or 名.", "pos": "n.", "example": { "zh": "那位京剧演员练习功夫很多年了。", "pinyin": "nà wèi jīng jù yǎn yuán liàn xí gōng fu hěn duō nián le。", "en": "That Peking Opera performer has practised their craft for many years." } },
+    { "hanzi": "观众", "pinyin": "guān zhòng", "meaning": "audience; spectators", "hint": "Refers to people watching a show, game, or film.", "pos": "n.", "example": { "zh": "精彩的节目赢得了全场观众的掌声。", "pinyin": "jīng cǎi de jié mù yíng dé le quán chǎng guān zhòng de zhǎng shēng。", "en": "The wonderful program won applause from the entire audience." } },
+    { "hanzi": "艺术", "pinyin": "yì shù", "meaning": "art", "hint": "Covers music, painting, stage arts, and literature.", "pos": "n.", "example": { "zh": "京剧是一门历史悠久的传统艺术。", "pinyin": "jīng jù shì yì mén lì shǐ yōu jiǔ de chuán tǒng yì shù。", "en": "Peking Opera is a traditional art with a long history." } },
+    { "hanzi": "民族", "pinyin": "mín zú", "meaning": "ethnic group; nation; folk", "hint": "Common in 民族音乐 (folk/ethnic music).", "pos": "n.", "example": { "zh": "这场音乐会有很多民族乐器表演。", "pinyin": "zhè chǎng yīn yuè huì yǒu hěn duō mín zú yuè qì biǎo yǎn。", "en": "This concert features many traditional folk instrument performances." } },
+    { "hanzi": "功夫", "pinyin": "gōng fu", "meaning": "kung fu; skill; time and effort", "hint": "Also means hard-earned skill or spare time (没功夫).", "pos": "n.", "example": { "zh": "台上十分钟，台下十年功夫。", "pinyin": "tái shang shí fēn zhōng， tái xià shí nián gōng fu。", "en": "Ten minutes on stage takes ten years of dedicated practice off stage." } },
+    { "hanzi": "弹钢琴", "pinyin": "tán gāng qín", "meaning": "play the piano", "hint": "Use 弹 for plucked/keyboard instruments (钢琴, 吉他).", "pos": "v.", "example": { "zh": "她从六岁开始学弹钢琴。", "pinyin": "tā cóng liù suì kāi shǐ xué tán gāng qín。", "en": "She started learning to play the piano at age six." } },
+    { "hanzi": "精彩", "pinyin": "jīng cǎi", "meaning": "wonderful; brilliant; splendid", "hint": "Describes performances, matches, talks, or stories.", "pos": "adj.", "example": { "zh": "今晚的演出真是精彩极了！", "pinyin": "jīn wǎn de yǎn chū zhēn shì jīng cǎi jí le！", "en": "Tonight’s performance is truly brilliant!" } },
+    { "hanzi": "秒", "pinyin": "miǎo", "meaning": "second (unit of time)", "hint": "Smaller than 分钟: 六十秒是一分钟.", "pos": "m.", "example": { "zh": "他只用了十秒钟就记住了号码。", "pinyin": "tā zhǐ yòng le shí miǎo zhōng jiù jì zhù le hào mǎ。", "en": "He memorized the number in just ten seconds." } },
+    { "hanzi": "内", "pinyin": "nèi", "meaning": "within; inside", "hint": "Common in 三天内 (within three days) and 室内 (indoors).", "pos": "n.", "example": { "zh": "三天内我们会把通知发给大家。", "pinyin": "sān tiān nèi wǒ men huì bǎ tōng zhī fā gěi dà jiā。", "en": "Within three days we will send the notice to everyone." } },
+    { "hanzi": "年龄", "pinyin": "nián líng", "meaning": "age", "hint": "More formal than 几岁 / 多大.", "pos": "n.", "example": { "zh": "学艺术其实跟年龄没有关系。", "pinyin": "xué yì shù qí shí gēn nián líng méi yǒu guān xi。", "en": "Learning art really has nothing to do with age." } },
+    { "hanzi": "排队", "pinyin": "pái duì", "meaning": "line up; stand in a queue", "hint": "Separable verb: 排了半小时队.", "pos": "v.", "example": { "zh": "入口处有很多观众正在排队。", "pinyin": "rù kǒu chù yǒu hěn duō guān zhòng zhèng zài pái duì。", "en": "Many audience members are lining up at the entrance." } },
+    { "hanzi": "排列", "pinyin": "pái liè", "meaning": "arrange in order; line up", "hint": "Used for seats, numbers, or books.", "pos": "v.", "example": { "zh": "座位是按照号码顺序排列的。", "pinyin": "zuò wèi shì àn zhào hào mǎ shùn xù pái liè de。", "en": "The seats are arranged in number order." } },
+    { "hanzi": "皮肤", "pinyin": "pí fū", "meaning": "skin", "hint": "Common when talking about climate, care, or health.", "pos": "n.", "example": { "zh": "冬天空气干，要注意保护皮肤。", "pinyin": "dōng tiān kōng qì gān， yào zhù yì bǎo hù pí fū。", "en": "Winter air is dry, so remember to protect your skin." } },
+    { "hanzi": "篇", "pinyin": "piān", "meaning": "measure word for articles, essays, stories", "hint": "一篇文章, 一篇日记.", "pos": "m.", "example": { "zh": "我刚读完一篇介绍京剧的文章。", "pinyin": "wǒ gāng dú wán yì piān jiè shào jīng jù de wén zhāng。", "en": "I just finished reading an article introducing Peking Opera." } },
+    { "hanzi": "骗", "pinyin": "piàn", "meaning": "deceive; fool; trick", "hint": "Common in 别骗我 (don’t fool me).", "pos": "v.", "example": { "zh": "做人要诚实，绝对不能骗朋友。", "pinyin": "zuò rén yào chéng shí， jué duì bù néng piàn péng you。", "en": "Be honest—never deceive your friends." } },
+    { "hanzi": "乒乓球", "pinyin": "pīng pāng qiú", "meaning": "table tennis; ping-pong", "hint": "Use 打乒乓球 (play ping-pong).", "pos": "n.", "example": { "zh": "周末我和同事经常一起打乒乓球。", "pinyin": "zhōu mò wǒ hé tóng shì jīng cháng yì qǐ dǎ pīng pāng qiú。", "en": "On weekends my colleagues and I often play table tennis together." } },
+    { "hanzi": "破", "pinyin": "pò", "meaning": "broken; torn; worn out", "hint": "Describes torn clothes, broken cups, or worn bags.", "pos": "adj./v.", "example": { "zh": "这个盒子边上破了一点儿。", "pinyin": "zhè gè hé zi biān shang pò le yì diǎn er。", "en": "The edge of this box is a little torn." } },
+    { "hanzi": "普遍", "pinyin": "pǔ biàn", "meaning": "widespread; universal; common", "hint": "Describes phenomena seen across many places or people.", "pos": "adj.", "example": { "zh": "现在手机付款已经非常普遍了。", "pinyin": "xiàn zài shǒu jī fù kuǎn yǐ jīng fēi cháng pǔ biàn le。", "en": "Mobile payment is already very widespread nowadays." } },
+    { "hanzi": "普通话", "pinyin": "pǔ tōng huà", "meaning": "Mandarin (standard Chinese)", "hint": "Standard spoken Chinese.", "pos": "n.", "example": { "zh": "他的普通话说得又标准又流利。", "pinyin": "tā de pǔ tōng huà shuō de yòu biāo zhǔn yòu liú lì。", "en": "He speaks Mandarin both accurately and fluently." } },
+    { "hanzi": "敲", "pinyin": "qiāo", "meaning": "knock; tap; strike (a drum/door)", "hint": "Common in 敲门 (knock on the door).", "pos": "v.", "example": { "zh": "进办公室以前，先轻轻敲门。", "pinyin": "jìn bàn gōng shì yǐ qián， xiān qīng qīng qiāo mén。", "en": "Before entering the office, knock gently on the door first." } },
+    { "hanzi": "桥", "pinyin": "qiáo", "meaning": "bridge", "hint": "Measured with 座: 一座桥.", "pos": "n.", "example": { "zh": "公园的湖面上有一座美丽的小桥。", "pinyin": "gōng yuán de hú miàn shang yǒu yí zuò měi lì de xiǎo qiáo。", "en": "There is a lovely little bridge over the lake in the park." } },
+    { "hanzi": "轻", "pinyin": "qīng", "meaning": "light (weight); gentle", "hint": "Opposite of 重 (heavy); also means young (年纪轻).", "pos": "adj.", "example": { "zh": "这个行李箱很轻，拿起来不费力气。", "pinyin": "zhè gè xíng li xiāng hěn qīng， ná qǐ lái bú fèi lì qi。", "en": "This suitcase is very light and takes no effort to carry." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l13-g1",
+      "title": "Roughly / probably: 大概",
+      "formula": "Subject + 大概 + Verb / Number",
+      "summary": "大概 expresses a rough estimate in numbers (“roughly / about”) or a likely guess (“probably”).",
+      "examples": [
+        { "zh": "这场表演大概晚上八点开始。", "pinyin": "zhè chǎng biǎo yǎn dà gài wǎn shang bā diǎn kāi shǐ。", "en": "This performance probably starts around eight in the evening." },
+        { "zh": "排队的人大概有三十个。", "pinyin": "pái duì de rén dà gài yǒu sān shí gè。", "en": "There are roughly thirty people waiting in line." }
+      ]
+    },
+    {
+      "id": "hsk4-l13-g2",
+      "title": "Occasionally: 偶尔",
+      "formula": "Subject + 偶尔 + Verb",
+      "summary": "偶尔 means “occasionally / once in a while,” placed before the verb to contrast with everyday routine.",
+      "examples": [
+        { "zh": "平时我喝咖啡，周末偶尔喝喝茶。", "pinyin": "píng shí wǒ hē kā fēi， zhōu mò ǒu ěr hē he chá。", "en": "Usually I drink coffee; on weekends I occasionally drink tea." },
+        { "zh": "他偶尔也会在聚会上弹钢琴。", "pinyin": "tā ǒu ěr yě huì zài jù huì shang tán gāng qín。", "en": "He also occasionally plays the piano at gatherings." }
+      ]
+    },
+    {
+      "id": "hsk4-l13-g3",
+      "title": "By / up to: 由",
+      "formula": "Topic / Task + 由 + Person + 负责 / 决定",
+      "summary": "由 introduces the person or group responsible for carrying out or deciding something (“by / up to…”).",
+      "examples": [
+        { "zh": "今天的茶点由我来准备。", "pinyin": "jīn tiān de chá diǎn yóu wǒ lái zhǔn bèi。", "en": "Today’s tea and snacks will be prepared by me." },
+        { "zh": "节目顺序由大家一起商量决定。", "pinyin": "jié mù shùn xù yóu dà jiā yì qǐ shāng liang jué dìng。", "en": "The program order will be discussed and decided by everyone together." }
+      ]
+    },
+    {
+      "id": "hsk4-l13-g4",
+      "title": "Conduct / carry out: 进行",
+      "formula": "进行 + two-syllable action noun (讨论, 交流, 表演)",
+      "summary": "进行 pairs with formal action nouns (讨论, 调查, 交流, 表演) to describe carrying out a process (“conduct / hold / carry out”).",
+      "examples": [
+        { "zh": "演出结束后，演员和观众进行了交流。", "pinyin": "yǎn chū jié shù hòu， yǎn yuán hé guān zhòng jìn xíng le jiāo liú。", "en": "After the show ended, the performers and audience held a Q&A exchange." },
+        { "zh": "比赛将在明天上午九点进行。", "pinyin": "bǐ sài jiāng zài míng tiān shàng wǔ jiǔ diǎn jìn xíng。", "en": "The match will take place tomorrow morning at nine." }
+      ]
+    },
+    {
+      "id": "hsk4-l13-g5",
+      "title": "Along with / as: 随着",
+      "formula": "随着 + Noun / Change，Subject + gradual shift",
+      "summary": "随着 introduces a background change (“along with / as…”) that leads to a gradual development in the main clause.",
+      "examples": [
+        { "zh": "随着时间过去，越来越多年轻人喜欢上传统艺术。", "pinyin": "suí zhe shí jiān guò qù， yuè lái yuè duō nián qīng rén xǐ huan shang chuán tǒng yì shù。", "en": "As time goes on, more and more young people are growing fond of traditional arts." },
+        { "zh": "随着生活条件提高，大家更重视文化活动了。", "pinyin": "suí zhe shēng huó tiáo jiàn tí gāo， dà jiā gèng zhòng shì wén huà huó dòng le。", "en": "Along with better living conditions, people value cultural events more." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "弹钢琴 (tán) and 普通话 (pǔ tōng huà)",
+    "tipBody": "弹钢琴。说普通话。",
+    "tipAudioText": "弹钢琴。说普通话。",
+    "tipAudioPinyin": "Tán gāngqín. Shuō Pǔtōnghuà.",
+    "tipAudioEnglish": "Play the piano. Speak Mandarin.",
+    "items": [
+      { "id": "hsk4-l13-sound1", "label": "play piano", "badge": "1", "chinese": "弹钢琴", "pinyin": "tán gāng qín", "meaning": "play the piano", "hint": "Rise on 弹 (2nd), hold 钢 high (1st), rise on 琴 (2nd)." },
+      { "id": "hsk4-l13-sound2", "label": "Mandarin", "badge": "2", "chinese": "普通话", "pinyin": "pǔ tōng huà", "meaning": "Mandarin Chinese", "hint": "Dip on 普 (3rd), level 通 (1st), sharp drop on 话 (4th)." },
+      { "id": "hsk4-l13-sound3", "label": "occasionally", "badge": "3", "chinese": "偶尔", "pinyin": "ǒu ěr", "meaning": "occasionally", "hint": "Two third tones: 偶 rises cleanly into a second tone before 尔." }
+    ]
+  },
+  "pattern": {
+    "formula": "随着 + change over time，越来越 + trend",
+    "slots": [
+      { "id": "change", "label": "What is changing?", "options": [{ "zh": "年龄的增长", "pinyin": "nián líng de zēng zhǎng", "en": "growing older" }, { "zh": "交流越来越多", "pinyin": "jiāo liú yuè lái yuè duō", "en": "increasing exchange" }] },
+      { "id": "trend", "label": "What develops?", "options": [{ "zh": "喜欢听京剧的人越多", "pinyin": "xǐ huan tīng jīng jù de rén yuè duō", "en": "more people enjoy Peking Opera" }, { "zh": "普通话用得越普遍", "pinyin": "pǔ tōng huà yòng de yuè pǔ biàn", "en": "Mandarin is used more widely" }] }
+    ],
+    "zhTemplate": "随着{change}，{trend}。",
+    "pinyinTemplate": "suí zhe {change}， {trend}。",
+    "enTemplate": "Along with {change}, {trend}.",
+    "noteTitle": "Trace gradual change with 随着",
+    "noteBody": "Put the background trend after 随着 and the growing result in the second clause."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Before a Peking Opera evening",
+      "setting": "Lin An and you wait at the theater entrance.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "入口处排队的人真多，这场京剧演出大概几点开始？", "pinyin": "rù kǒu chù pái duì de rén zhēn duō， zhè chǎng jīng jù yǎn chū dà gài jǐ diǎn kāi shǐ？", "english": "There are so many people lining up at the entrance—around what time does this Peking Opera show start?" },
+        { "speaker": "You", "chinese": "七点半准时开始，听说今晚是由著名演员来表演。", "pinyin": "qī diǎn bàn zhǔn shí kāi shǐ， tīng shuō jīn wǎn shì yóu zhù míng yǎn yuán lái biǎo yǎn。", "english": "It starts right at 7:30—I heard tonight’s performance is by famous actors.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "太棒了！随着大家对传统艺术越来越感兴趣，年轻观众也多了不少。", "pinyin": "tài bàng le！ suí zhe dà jiā duì chuán tǒng yì shù yuè lái yuè gǎn xìng qù， nián qīng guān zhòng yě duō le bù shǎo。", "english": "Awesome! As everyone grows more interested in traditional arts, there are quite a few more young audience members too." },
+        { "speaker": "You", "chinese": "可不是吗，我也偶尔来剧场看看，每次都觉得特别精彩。", "pinyin": "kě bú shì ma， wǒ yě ǒu ěr lái jù chǎng kàn kan， měi cì dōu jué de tè bié jīng cǎi。", "english": "Isn’t that true—I also come to the theater once in a while, and every time it feels wonderful.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Organizing a community concert",
+      "setting": "Gao Ming and you plan a weekend music and ping-pong gathering.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "下周的社区文化活动，咱们先排一下节目顺序吧。", "pinyin": "xià zhōu de shè qū wén huà huó dòng， zán men xiān pái yí xià jié mù shùn xù ba。", "english": "For next week’s community cultural event, let us arrange the program order first." },
+        { "speaker": "You", "chinese": "好啊，开场由我来弹钢琴，接着可以安排民族音乐表演。", "pinyin": "hǎo a， kāi chǎng yóu wǒ lái tán gāng qín， jiē zhe kě yǐ ān pái mín zú yīn yuè biǎo yǎn。", "english": "Sure—the opening can be me playing the piano, followed by folk music performances.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "真不错！活动结束后，我们还可以一起打打乒乓球、喝喝茶。", "pinyin": "zhēn bú cuò！ huó dòng jié shù hòu， wǒ men hái kě yǐ yì qǐ dǎ da pīng pāng qiú、 hē he chá。", "english": "Sounds great! After the event ends, we can also play some ping-pong and drink tea together." },
+        { "speaker": "You", "chinese": "就这么定了，三天内我把最后安排发给大家。", "pinyin": "jiù zhè me dìng le， sān tiān nèi wǒ bǎ zuì hòu ān pái fā gěi dà jiā。", "english": "It is settled—within three days I will send the final arrangement to everyone.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "入口处排队的人真多，这场京剧演出大概几点开始？", "pinyin": "rù kǒu chù pái duì de rén zhēn duō， zhè chǎng jīng jù yǎn chū dà gài jǐ diǎn kāi shǐ？", "english": "There are so many people lining up at the entrance—around what time does this Peking Opera show start?" },
+    { "speaker": "You", "chinese": "七点半准时开始，听说今晚是由著名演员来表演。", "pinyin": "qī diǎn bàn zhǔn shí kāi shǐ， tīng shuō jīn wǎn shì yóu zhù míng yǎn yuán lái biǎo yǎn。", "english": "It starts right at 7:30—I heard tonight’s performance is by famous actors.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "太棒了！随着大家对传统艺术越来越感兴趣，年轻观众也多了不少。", "pinyin": "tài bàng le！ suí zhe dà jiā duì chuán tǒng yì shù yuè lái yuè gǎn xìng qù， nián qīng guān zhòng yě duō le bù shǎo。", "english": "Awesome! As everyone grows more interested in traditional arts, there are quite a few more young audience members too." },
+    { "speaker": "You", "chinese": "可不是吗，我也偶尔来剧场看看，每次都觉得特别精彩。", "pinyin": "kě bú shì ma， wǒ yě ǒu ěr lái jù chǎng kàn kan， měi cì dōu jué de tè bié jīng cǎi。", "english": "Isn’t that true—I also come to the theater once in a while, and every time it feels wonderful.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l13-b1", "prompt": "Say: This event is organized by Lin An.", "english": "This event is organized by Lin An.", "tokens": [{ "zh": "这次活动", "pinyin": "zhè cì huó dòng" }, { "zh": "由", "pinyin": "yóu" }, { "zh": "林安", "pinyin": "lín ān" }, { "zh": "负责安排。", "pinyin": "fù zé ān pái。" }], "answerOrder": [0, 1, 2, 3], "explanation": "由 introduces the person in charge." },
+    { "id": "hsk4-l13-b2", "prompt": "Say: As time passes, he likes drinking tea more and more.", "english": "As time passes, he likes drinking tea more and more.", "tokens": [{ "zh": "随着时间过去，", "pinyin": "suí zhe shí jiān guò qù，" }, { "zh": "他", "pinyin": "tā" }, { "zh": "越来越", "pinyin": "yuè lái yuè" }, { "zh": "喜欢喝茶了。", "pinyin": "xǐ huan hē chá le。" }], "answerOrder": [0, 1, 2, 3], "explanation": "随着 traces the gradual change over time." },
+    { "id": "hsk4-l13-b3", "prompt": "Say: On weekends I occasionally play table tennis.", "english": "On weekends I occasionally play table tennis.", "tokens": [{ "zh": "周末", "pinyin": "zhōu mò" }, { "zh": "我", "pinyin": "wǒ" }, { "zh": "偶尔", "pinyin": "ǒu ěr" }, { "zh": "打乒乓球。", "pinyin": "dǎ pīng pāng qiú。" }], "answerOrder": [0, 1, 2, 3], "explanation": "偶尔 sits before the verb 打乒乓球." },
+    { "id": "hsk4-l13-b4", "prompt": "Say: The performance is proceeding well.", "english": "The performance is proceeding well.", "tokens": [{ "zh": "这场演出", "pinyin": "zhè chǎng yǎn chū" }, { "zh": "正在", "pinyin": "zhèng zài" }, { "zh": "好好", "pinyin": "hǎo hǎo" }, { "zh": "进行。", "pinyin": "jìn xíng。" }], "answerOrder": [0, 1, 2, 3], "explanation": "好好进行 means “proceeding well.”" }
+  ],
+  "exercises": [
+    { "id": "hsk4-l13-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the preposition meaning “by / up to.”", "sentenceBefore": "今天的晚饭", "sentenceAfter": "我来准备吧。", "englishHint": "Let today’s dinner be prepared by me.", "options": [{ "text": "由", "explanation": "由 introduces the person taking responsibility." }, { "text": "随着", "explanation": "随着 means along with." }, { "text": "大概", "explanation": "大概 means roughly / probably." }], "answer": 0 },
+    { "id": "hsk4-l13-e2", "kind": "fill-blank", "badge": "Frequency", "prompt": "Choose the adverb meaning “once in a while.”", "sentenceBefore": "平时他很少出门，周末", "sentenceAfter": "去公园散散步。", "englishHint": "Usually he rarely goes out; on weekends he occasionally walks in the park.", "options": [{ "text": "大概", "explanation": "大概 means probably." }, { "text": "偶尔", "explanation": "偶尔 means occasionally / once in a while." }, { "text": "进行", "explanation": "进行 means conduct / carry out." }], "answer": 1 },
+    { "id": "hsk4-l13-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. What are people doing at the entrance?", "audioText": "入口处有很多观众正在排队。", "options": [{ "text": "Playing ping-pong", "explanation": "Ping-pong is not mentioned." }, { "text": "Knocking on a door", "explanation": "Knocking is not mentioned." }, { "text": "Lining up", "explanation": "正在排队 means waiting in line." }], "answer": 2 },
+    { "id": "hsk4-l13-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. When will the notice be sent?", "audioText": "三天内我们会把通知发给大家。", "options": [{ "text": "Within three days", "explanation": "三天内 means within three days." }, { "text": "Next winter break", "explanation": "Winter break is not mentioned." }, { "text": "In ten seconds", "explanation": "Ten seconds is not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l13-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks what you thought of the Peking Opera performance.",
+    "speakerLine": "你觉得今晚的京剧演出怎么样？", "englishHint": "Praise the performers and say it was brilliant.", "options": [{ "text": "这个盒子破了。", "explanation": "A torn box does not answer about the show." }, { "text": "演员们表演得太精彩了，观众都很感动！", "explanation": "Natural praise using 演员, 表演, 精彩, and 观众." }, { "text": "请敲门。", "explanation": "Asking someone to knock does not fit." }], "answer": 1 },
+    { "id": "hsk4-l13-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A colleague asks if this heavy suitcase is hard to carry.", "speakerLine": "这个行李箱是不是很重？", "englishHint": "Say it is actually very light.", "options": [{ "text": "我偶尔弹钢琴。", "explanation": "Playing piano does not answer about the suitcase." }, { "text": "桥上有人。", "explanation": "Unrelated to the suitcase." }, { "text": "不重，这个箱子很轻。", "explanation": "Directly answers using 轻." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l13-q1", "prompt": "What does 随着 mean in 随着时间过去，我的汉语越来越流利了？", "options": [{ "text": "Along with / as", "explanation": "随着 connects a background change to a gradual development." }, { "text": "Within three days", "explanation": "Within is 内." }, { "text": "Occasionally", "explanation": "Occasionally is 偶尔." }], "answer": 0 },
+    { "id": "hsk4-l13-q2", "prompt": "Which sentence uses 由 correctly?", "options": [{ "text": "由大概八点开始。", "explanation": "Use 大概八点 without 由." }, { "text": "这件事由高明负责。", "explanation": "由 + person + 负责 cleanly assigns responsibility." }, { "text": "他由了桥。", "explanation": "由 is a preposition, not a motion verb." }], "answer": 1 },
+    { "id": "hsk4-l13-q3", "prompt": "Which measure word fits 一___文章?", "options": [{ "text": "棵", "explanation": "棵 is for trees." }, { "text": "倍", "explanation": "倍 is for multiples." }, { "text": "篇", "explanation": "篇 is the measure word for articles and essays." }], "answer": 2 },
+    { "id": "hsk4-l13-q4", "prompt": "What does 敲门 mean?", "options": [{ "text": "Knock on the door", "explanation": "敲 means knock or tap." }, { "text": "Open the window", "explanation": "Open the window is 开窗户." }, { "text": "Line up", "explanation": "Line up is 排队." }], "answer": 0 },
+    { "id": "hsk4-l13-q5", "prompt": "What is the opposite of 重 (heavy)?", "options": [{ "text": "破", "explanation": "破 means broken or torn." }, { "text": "轻", "explanation": "轻 means light in weight." }, { "text": "厚", "explanation": "厚 means thick." }], "answer": 1 },
+    { "id": "hsk4-l13-q6", "prompt": "Which word means “widespread / common”?", "options": [{ "text": "大概", "explanation": "大概 means roughly / probably." }, { "text": "偶尔", "explanation": "偶尔 means occasionally." }, { "text": "普遍", "explanation": "普遍 means widespread or universal." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "演", "pinyin": "yǎn", "meaning": "perform; act", "focus": "Three-dot water radical 氵 on left, 寅 on right.", "strokeNote": "Keep 氵 slim on left; fit 宀, 一, 田, and two base dots cleanly on the right.", "paths": ["M38 42 L56 58", "M30 88 L50 104", "M34 158 L54 126", "M116 24 L124 38", "M78 44 L72 68", "M78 46 L164 46 L154 66", "M88 68 L152 68", "M84 84 L84 128", "M84 86 L156 86 L154 128", "M86 106 L154 106", "M120 70 L120 126", "M84 128 L156 128", "M104 142 L78 170", "M138 142 L166 170"] },
+    { "hanzi": "内", "pinyin": "nèi", "meaning": "inside; within", "focus": "Open enclosure 冂 framing 人.", "strokeNote": "Left vertical, top-right hook, then center left sweep and right dot inside.", "paths": ["M46 50 L46 168", "M46 52 L154 52 L154 168 L136 154", "M100 28 L96 100 L64 142", "M98 94 L134 138"] },
+    { "hanzi": "轻", "pinyin": "qīng", "meaning": "light; gentle", "focus": "Car radical 车 on left, 圣 on right.", "strokeNote": "Keep 车 narrow on the left; write 又 over 土 cleanly on the right.", "paths": ["M26 52 L78 52", "M46 70 L28 112 L80 112", "M22 132 L82 126", "M54 28 L54 172", "M94 52 L156 52 L92 114", "M104 66 L168 114", "M96 134 L158 134", "M128 112 L128 164", "M84 164 L172 164"] },
+    { "hanzi": "桥", "pinyin": "qiáo", "meaning": "bridge", "focus": "Wood radical 木 on left, 乔 on right.", "strokeNote": "Keep 木 slim on left; write top flick, wide bar, left sweep, and right vertical for 乔.", "paths": ["M26 68 L74 68", "M52 28 L52 174", "M52 70 L24 134", "M54 88 L74 114", "M148 30 L86 50", "M78 86 L170 86", "M108 58 L84 168", "M144 54 L144 174"] }
+  ],
+  "phrases": [
+    { "chinese": "随着时间过去，越来越多人喜欢传统艺术。", "pinyin": "suí zhe shí jiān guò qù， yuè lái yuè duō rén xǐ huan chuán tǒng yì shù。", "english": "As time passes, more and more people love traditional arts.", "context": "Comment on a growing cultural interest." },
+    { "chinese": "这场演出由著名演员表演，十分精彩。", "pinyin": "zhè chǎng yǎn chū yóu zhù míng yǎn yuán biǎo yǎn， shí fēn jīng cǎi。", "english": "This show is performed by famous actors and is truly brilliant.", "context": "Recommend a stage performance." }
+  ],
+  "steps": [
+    { "id": "hsk4-l13-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 弹钢琴, 普通话, and 偶尔 with clear tones." },
+    { "id": "hsk4-l13-words", "kind": "words", "title": "Words for arts & culture", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l13-grammar", "kind": "grammar", "title": "Roles, timing & change", "eyebrow": "3 · Guided practice", "intro": "Master 大概, 偶尔, 由, 进行, and 随着." },
+    { "id": "hsk4-l13-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Trace gradual trends with 随着." },
+    { "id": "hsk4-l13-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l13-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l13-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l13-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l13-challenge", "kind": "challenge", "title": "Lesson 13 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

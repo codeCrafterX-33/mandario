@@ -1,4 +1,3 @@
-import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { auth } from '@clerk/nextjs/server';
@@ -8,13 +7,14 @@ import { isDatabaseConfigured, isClerkConfigured } from '@/lib/env-flags';
 import { prismadb } from '@/lib/prismadb';
 import hsk1AudioManifest from '@/content/course/hsk-1/audio-manifest.json';
 import hsk2AudioManifest from '@/content/course/hsk-2/audio-manifest.json';
+import hsk4AudioManifest from '@/content/course/hsk-4/audio-manifest.json';
 import hsk3AudioManifest from '@/content/course/hsk-3/audio-manifest.json';
 import { allCourseLessons, findChineseLesson } from '@/lib/chinese-course';
 import type { ListeningMeta, AssistanceMeta, SpeakingMeta } from '@/lib/listening-measurement';
 import { ListeningPractice } from './practice';
 import { EpisodeNav } from './episode-nav';
 import { LaoshiToastViewport } from '@/components/mascot/LaoshiToast';
-import { listeningHeaderImage } from './header-art';
+import { listeningHeaderImage, listeningHeaderPosition } from './header-art';
 import './listening.css';
 
 export const metadata = { title: 'HSK Listening Lab' };
@@ -23,7 +23,7 @@ export default async function ListeningPage({ searchParams }: {
   searchParams: Promise<{ episode?: string; track?: string }>;
 }) {
   const query = await searchParams;
-  const manifests = { 'hsk-1': hsk1AudioManifest, 'hsk-2': hsk2AudioManifest, 'hsk-3': hsk3AudioManifest };
+  const manifests = { 'hsk-1': hsk1AudioManifest, 'hsk-2': hsk2AudioManifest, 'hsk-3': hsk3AudioManifest, 'hsk-4': hsk4AudioManifest };
   const availableTracks = (Object.keys(manifests) as Array<keyof typeof manifests>).filter(track =>
     listeningEpisodes.some(episode => episode.trackId === track),
   );
@@ -87,7 +87,10 @@ export default async function ListeningPage({ searchParams }: {
         <header
           className="listening-scene"
         >
-          {headerImage && <div className="listening-scene-art" aria-hidden="true" style={{ backgroundImage: `url("${headerImage}")` } as CSSProperties} />}
+          {headerImage && <div className="listening-scene-art" aria-hidden="true" style={{
+            backgroundImage: `url("${headerImage}")`,
+            backgroundPosition: listeningHeaderPosition(episode.id),
+          }} />}
           <div className="listening-scene-copy">
           <div className="listening-scene-meta">
             <p className="listening-level">{levelLabel} · Listening Lab</p>

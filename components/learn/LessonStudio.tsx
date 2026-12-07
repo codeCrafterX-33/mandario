@@ -336,12 +336,8 @@ export function LessonStudio({
                 <div className="learn-nudge-copy">
                   <LaoshiMascot mood="tip" size="xs" className="learn-nudge-mascot" />
                   <span>
-                    <strong>Logan Laoshi’s tip:</strong> Use{" "}
-                    <strong>A / A+ / A++</strong> to resize Hanzi &amp; Pinyin, or flip{" "}
-                    <strong>Pinyin Off</strong>{" "}
-                    {done.length >= 2 || step.kind === "dialogue" || step.kind === "challenge"
-                      ? "to read pure Hanzi like a local!"
-                      : "for an extra challenge — flip it back anytime."}
+                    <strong>Logan Laoshi’s tip:</strong> Use <strong>A / A+ / A++</strong> to resize text.
+                    Try <strong>Pinyin Off</strong> when you’re ready to read Hanzi on its own.
                   </span>
                 </div>
                 <div className="learn-nudge-actions">

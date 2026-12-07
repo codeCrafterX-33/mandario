@@ -1,0 +1,233 @@
+{
+  "title": "Keeping in touch",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-simple-connections",
+  "audioKey": "dialogue:hsk4-01-keeping-in-touch",
+  "targetSeconds": 120,
+  "lines": [
+    [
+      "Lin",
+      "周末同学聚会的时候，你跟小周聊了很久。你们毕业以后还常见面吗？",
+      "Zhōumò tóngxué jùhuì de shíhou, nǐ gēn Xiǎo Zhōu liáo le hěn jiǔ. Nǐmen bìyè yǐhòu hái cháng jiànmiàn ma?",
+      "You talked with Xiao Zhou for a long time at the reunion. Do you still see each other often since graduation?"
+    ],
+    [
+      "Chen",
+      "以前我们每个月都见面。她搬到外地以后，我们几乎见不到了，不过每周还会打一次电话。",
+      "Yǐqián wǒmen měi ge yuè dōu jiànmiàn. Tā bān dào wàidì yǐhòu, wǒmen jīhū jiàn bu dào le, búguò měi zhōu hái huì dǎ yí cì diànhuà.",
+      "We used to meet every month. Since she moved away, we hardly see each other, but we still call once a week."
+    ],
+    [
+      "Lin",
+      "你们性格差得那么多，我以前还以为你们不会成为好朋友。你们有什么共同的爱好？",
+      "Nǐmen xìnggé chà de nàme duō, wǒ yǐqián hái yǐwéi nǐmen bú huì chéngwéi hǎo péngyou. Nǐmen yǒu shénme gòngtóng de àihào?",
+      "Your personalities are so different that I used to think you wouldn’t become good friends. What interests do you share?"
+    ],
+    [
+      "Chen",
+      "我们都喜欢听音乐，不过喜欢的歌不一样。我比较害羞，她比我活泼，也比我幽默。",
+      "Wǒmen dōu xǐhuan tīng yīnyuè, búguò xǐhuan de gē bù yíyàng. Wǒ bǐjiào hàixiū, tā bǐ wǒ huópo, yě bǐ wǒ yōumò.",
+      "We both like music, though we like different songs. I’m fairly shy. She’s livelier and funnier than I am."
+    ],
+    [
+      "Lin",
+      "那你们是怎么认识的？开学的时候，她好像跟班里的每个人都聊得来。",
+      "Nà nǐmen shì zěnme rènshi de? Kāixué de shíhou, tā hǎoxiàng gēn bān lǐ de měi ge rén dōu liáo de lái.",
+      "How did you meet? At the start of school, she seemed to get along with everyone in class."
+    ],
+    [
+      "Chen",
+      "我刚到学校的时候找不到教室。她不仅带我去，还陪我在门口等老师。我当时挺感动的。",
+      "Wǒ gāng dào xuéxiào de shíhou zhǎo bu dào jiàoshì. Tā bùjǐn dài wǒ qù, hái péi wǒ zài ménkǒu děng lǎoshī. Wǒ dāngshí tǐng gǎndòng de.",
+      "When I first got to school, I couldn’t find the classroom. She showed me where it was and waited by the door with me for the teacher. I was touched."
+    ],
+    [
+      "Lin",
+      "我也记得她很热情。不过两个人天天在一起，即使是好朋友，有时候也会生气吧？",
+      "Wǒ yě jìde tā hěn rèqíng. Búguò liǎng ge rén tiāntiān zài yìqǐ, jíshǐ shì hǎo péngyou, yǒu shíhou yě huì shēngqì ba?",
+      "I remember her being warm too. But if two people spend every day together, even good friends sometimes get upset, right?"
+    ],
+    [
+      "Chen",
+      "当然。她有时约好了时间却迟到。我以前不愿意说，后来才告诉她我不喜欢一个人等。",
+      "Dāngrán. Tā yǒushí yuē hǎo le shíjiān què chídào. Wǒ yǐqián bú yuànyì shuō, hòulái cái gàosu tā wǒ bù xǐhuan yí ge rén děng.",
+      "Of course. Sometimes she’d be late after we’d agreed on a time. I used to keep quiet, but later I told her I didn’t like waiting alone."
+    ],
+    [
+      "Lin",
+      "她听了以后怎么说？有些人听到别人说自己的缺点，马上就会觉得不开心。",
+      "Tā tīng le yǐhòu zěnme shuō? Yǒuxiē rén tīngdào biérén shuō zìjǐ de quēdiǎn, mǎshàng jiù huì juéde bù kāixīn.",
+      "What did she say? Some people get upset as soon as someone points out a shortcoming."
+    ],
+    [
+      "Chen",
+      "她说她理解我的感觉。后来如果她知道自己要晚到，就先给我发消息。这样我可以晚点儿出门。",
+      "Tā shuō tā lǐjiě wǒ de gǎnjué. Hòulái rúguǒ tā zhīdào zìjǐ yào wǎn dào, jiù xiān gěi wǒ fā xiāoxi. Zhèyàng wǒ kěyǐ wǎn diǎnr chūmén.",
+      "She said she understood how I felt. After that, if she knew she’d be late, she’d message me first so I could leave a bit later."
+    ],
+    [
+      "Lin",
+      "这个办法不错。有一次我跟朋友约着看电影，他到得太晚，我们只好买下一场的票。",
+      "Zhè ge bànfǎ búcuò. Yǒu yí cì wǒ gēn péngyou yuēzhe kàn diànyǐng, tā dào de tài wǎn, wǒmen zhǐhǎo mǎi xià yì chǎng de piào.",
+      "That’s a good solution. Once I arranged to see a movie with a friend. He came so late that we had to buy tickets for the next showing."
+    ],
+    [
+      "Chen",
+      "她也说过我的缺点。我一不开心就不说话。她说她从来不知道我在想什么，想帮我也不知道怎么帮。",
+      "Tā yě shuō guo wǒ de quēdiǎn. Wǒ yí bù kāixīn jiù bù shuōhuà. Tā shuō tā cónglái bù zhīdào wǒ zài xiǎng shénme, xiǎng bāng wǒ yě bù zhīdào zěnme bāng.",
+      "She’s pointed out one of my shortcomings too. I go quiet when I’m upset. She said she never knew what I was thinking or how to help."
+    ],
+    [
+      "Lin",
+      "听起来，你们现在比以前更愿意谈这些事了。即使有不同的意见，也可以先听听对方怎么想。",
+      "Tīng qǐlai, nǐmen xiànzài bǐ yǐqián gèng yuànyì tán zhèxiē shì le. Jíshǐ yǒu bùtóng de yìjiàn, yě kěyǐ xiān tīngting duìfāng zěnme xiǎng.",
+      "It sounds like you’re more willing to talk things through now. Even when you disagree, you can hear each other out first."
+    ],
+    [
+      "Chen",
+      "对。我不要求她跟我想得一样。对我来说，诚实比什么都重要，两个人也要学会互相尊重。",
+      "Duì. Wǒ bù yāoqiú tā gēn wǒ xiǎng de yíyàng. Duì wǒ lái shuō, chéngshí bǐ shénme dōu zhòngyào, liǎng ge rén yě yào xuéhuì hùxiāng zūnzhòng.",
+      "Right. I don’t expect her to think the way I do. Honesty matters most to me, and both people need to learn to respect each other."
+    ],
+    [
+      "Lin",
+      "那你们下次什么时候见？下个月有个音乐节，你可以问问她愿不愿意回来一起去。",
+      "Nà nǐmen xià cì shénme shíhou jiàn? Xià ge yuè yǒu ge yīnyuèjié, nǐ kěyǐ wènwen tā yuàn bu yuànyì huílai yìqǐ qù.",
+      "When will you meet again? There’s a music festival next month. You could ask if she’d like to come back for it."
+    ],
+    [
+      "Chen",
+      "好主意。我今晚给她打电话。即使她这个月没时间，我也想先问问她下个月哪天有空。",
+      "Hǎo zhǔyi. Wǒ jīnwǎn gěi tā dǎ diànhuà. Jíshǐ tā zhè ge yuè méi shíjiān, wǒ yě xiǎng xiān wènwen tā xià ge yuè nǎ tiān yǒu kòng.",
+      "Good idea. I’ll call her tonight. Even if she’s busy this month, I’d like to ask which days she’s free next month."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "小周搬走以后，他们多久打一次电话？",
+      "options": [
+        "每天。",
+        "每周。",
+        "每个月。"
+      ],
+      "answer": 1,
+      "line": 1,
+      "cue": "陈先说见面的变化，再说打电话的次数。"
+    },
+    {
+      "prompt": "How did Xiao Zhou help on the first day?",
+      "options": [
+        "She found the teacher’s phone number.",
+        "She invited Chen to a concert.",
+        "She showed Chen the classroom and waited."
+      ],
+      "answer": 2,
+      "line": 5,
+      "cue": "Listen for both actions after 不仅."
+    },
+    {
+      "prompt": "小周知道自己要迟到时，现在会怎么做？",
+      "options": [
+        "先发消息。",
+        "请陈先买票。",
+        "让陈在原地等。"
+      ],
+      "answer": 0,
+      "line": 9,
+      "cue": "听她后来怎么做。"
+    },
+    {
+      "prompt": "What does Chen tend to do when upset?",
+      "options": [
+        "Talk faster.",
+        "Go quiet.",
+        "Leave immediately."
+      ],
+      "answer": 1,
+      "line": 11,
+      "cue": "Chen repeats what Xiao Zhou noticed."
+    },
+    {
+      "prompt": "陈觉得什么最重要？",
+      "options": [
+        "共同的爱好。",
+        "性格一样。",
+        "诚实。"
+      ],
+      "answer": 2,
+      "line": 13,
+      "cue": "听陈怎么说对自己最重要的事。"
+    }
+  ],
+  "intentCues": [
+    "Ask if two friends still meet.",
+    "Compare contact before and after a move.",
+    "Ask about shared interests.",
+    "Describe two different personalities.",
+    "Ask how they first met.",
+    "Describe two helpful actions.",
+    "Ask whether close friends ever get upset.",
+    "Explain what bothered you and how you brought it up.",
+    "Ask how your friend took the feedback.",
+    "Describe the change that helped.",
+    "Give an example of a missed plan.",
+    "Say how you act when upset.",
+    "Suggest hearing each other out.",
+    "Explain what matters most in a relationship.",
+    "Suggest something to do together.",
+    "Say how you will make plans."
+  ],
+  "preListen": [
+    {
+      "chinese": "外地",
+      "pinyin": "wàidì",
+      "english": "another place, away from the local area"
+    },
+    {
+      "chinese": "聊得来",
+      "pinyin": "liáo de lái",
+      "english": "to get along well in conversation"
+    },
+    {
+      "chinese": "对方",
+      "pinyin": "duìfāng",
+      "english": "the other person"
+    }
+  ],
+  "starts": [
+    0,
+    6.86,
+    16.17,
+    23.44,
+    32.54,
+    38.64,
+    48.13,
+    56.57,
+    65.24,
+    71.8,
+    81.2,
+    88.28,
+    97.95,
+    105.31,
+    114.22,
+    120.58
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-01-keeping-in-touch-line-01",
+    "dialogue:hsk4-01-keeping-in-touch-line-02",
+    "dialogue:hsk4-01-keeping-in-touch-line-03",
+    "dialogue:hsk4-01-keeping-in-touch-line-04",
+    "dialogue:hsk4-01-keeping-in-touch-line-05",
+    "dialogue:hsk4-01-keeping-in-touch-line-06",
+    "dialogue:hsk4-01-keeping-in-touch-line-07",
+    "dialogue:hsk4-01-keeping-in-touch-line-08",
+    "dialogue:hsk4-01-keeping-in-touch-line-09",
+    "dialogue:hsk4-01-keeping-in-touch-line-10",
+    "dialogue:hsk4-01-keeping-in-touch-line-11",
+    "dialogue:hsk4-01-keeping-in-touch-line-12",
+    "dialogue:hsk4-01-keeping-in-touch-line-13",
+    "dialogue:hsk4-01-keeping-in-touch-line-14",
+    "dialogue:hsk4-01-keeping-in-touch-line-15",
+    "dialogue:hsk4-01-keeping-in-touch-line-16"
+  ]
+}

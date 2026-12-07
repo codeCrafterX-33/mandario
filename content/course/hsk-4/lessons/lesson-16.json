@@ -1,0 +1,199 @@
+{
+  "trackId": "hsk-4",
+  "slug": "hsk4-everyday-kindness",
+  "number": 16,
+  "unitNumber": 4,
+  "title": "Small choices, better days",
+  "chinese": "让生活更美好",
+  "pinyin": "ràng shēng huó gèng měi hǎo",
+  "minutes": 45,
+  "color": "amber",
+  "defaultPinyin": true,
+  "subtitle": "Talk about community, family, and everyday kindness: offer thoughtful reminders, give examples, and speak up with warmth.",
+  "goals": [
+    "Add spoken emphasis with 可 and gentle caution with 恐怕.",
+    "Ask what is really true with 到底 and illustrate with 拿…来说.",
+    "Express courage to act using 敢."
+  ],
+  "words": [
+    { "hanzi": "恐怕", "pinyin": "kǒng pà", "meaning": "I am afraid that; perhaps", "hint": "Softens a worry or polite refusal: 恐怕来不及了.", "pos": "adv.", "example": { "zh": "雨越下越大，今天的活动恐怕得推迟了。", "pinyin": "yǔ yuè xià yuè dà， jīn tiān de huó dòng kǒng pà děi tuī chí le。", "en": "The rain is getting heavier—I am afraid today’s event will have to be postponed." } },
+    { "hanzi": "到底", "pinyin": "dào dǐ", "meaning": "in the end; on earth; after all", "hint": "In questions: “on earth / after all”; in statements: “to the end.”", "pos": "adv.", "example": { "zh": "你到底决定去哪儿工作了？", "pinyin": "nǐ dào dǐ jué dìng qù nǎr gōng zuò le？", "en": "Where did you decide to work in the end?" } },
+    { "hanzi": "敢", "pinyin": "gǎn", "meaning": "dare; have the courage to", "hint": "Modal verb placed before an action: 敢说, 敢试.", "pos": "v.", "example": { "zh": "只要多练几遍，你就敢在大家面前说话了。", "pinyin": "zhǐ yào duō liàn jǐ biàn， nǐ jiù gǎn zài dà jiā miàn qián shuō huà le。", "en": "As long as you practise a few more times, you will dare to speak in front of everyone." } },
+    { "hanzi": "父亲", "pinyin": "fù qīn", "meaning": "father", "hint": "Slightly more formal than 爸爸.", "pos": "n.", "example": { "zh": "我的父亲是一位非常细心的老师。", "pinyin": "wǒ de fù qīn shì yí wèi fēi cháng xì xīn de lǎo shī。", "en": "My father is a very attentive teacher." } },
+    { "hanzi": "母亲", "pinyin": "mǔ qīn", "meaning": "mother", "hint": "Slightly more formal than 妈妈.", "pos": "n.", "example": { "zh": "母亲总是提醒我们出门注意安全。", "pinyin": "mǔ qīn zǒng shì tí xǐng wǒ men chū mén zhù yì ān quán。", "en": "Mother always reminds us to pay attention to safety when going out." } },
+    { "hanzi": "孙子", "pinyin": "sūn zi", "meaning": "grandson (son’s son)", "hint": "Keep 子 light and neutral.", "pos": "n.", "example": { "zh": "爷爷周末常常陪小孙子在公园散步。", "pinyin": "yé ye zhōu mò cháng cháng péi xiǎo sūn zi zài gōng yuán sàn bù。", "en": "Grandpa often walks in the park with his little grandson on weekends." } },
+    { "hanzi": "亲戚", "pinyin": "qīn qi", "meaning": "relative; family relation", "hint": "Keep 戚 light and neutral.", "pos": "n.", "example": { "zh": "过节的时候，亲戚们常常聚在一起吃饭。", "pinyin": "guò jié de shí hou， qīn qi men cháng cháng jù zài yì qǐ chī fàn。", "en": "During holidays, relatives often gather together for a meal." } },
+    { "hanzi": "房东", "pinyin": "fáng dōng", "meaning": "landlord; landlady", "hint": "Person who rents out an apartment or house.", "pos": "n.", "example": { "zh": "我们的房东很友好，房子有小问题都会及时修。", "pinyin": "wǒ men de fáng dōng hěn yǒu hǎo， fáng zi yǒu xiǎo wèn tí dōu huì jí shí xiū。", "en": "Our landlord is very friendly and fixes any small issue in the apartment promptly." } },
+    { "hanzi": "师傅", "pinyin": "shī fu", "meaning": "master worker; polite address for drivers/artisans", "hint": "Keep 傅 light and neutral.", "pos": "n.", "example": { "zh": "师傅，麻烦您在前面路口停一下。", "pinyin": "shī fu， má fan nín zài qián miàn lù kǒu tíng yí xià。", "en": "Driver, could you please stop at the intersection ahead?" } },
+    { "hanzi": "警察", "pinyin": "jǐng chá", "meaning": "police officer", "hint": "Measured with 位 or 名.", "pos": "n.", "example": { "zh": "迷路的时候可以找附近的警察帮忙。", "pinyin": "mí lù de shí hou kě yǐ zhǎo fù jìn de jǐng chá bāng máng。", "en": "If you get lost, you can ask a nearby police officer for help." } },
+    { "hanzi": "律师", "pinyin": "lǜ shī", "meaning": "lawyer", "hint": "Measured with 位 or 名.", "pos": "n.", "example": { "zh": "我的朋友学法律，现在成了一名律师。", "pinyin": "wǒ de péng you xué fǎ lǜ， xiàn zài chéng le yì míng lǜ shī。", "en": "My friend studied law and has now become a lawyer." } },
+    { "hanzi": "记者", "pinyin": "jì zhě", "meaning": "reporter; journalist", "hint": "Measured with 位 or 名.", "pos": "n.", "example": { "zh": "那位记者写了一篇很感人的文章。", "pinyin": "nà wèi jì zhě xiě le yì piān hěn gǎn rén de wén zhāng。", "en": "That reporter wrote a very moving article." } },
+    { "hanzi": "教授", "pinyin": "jiào shòu", "meaning": "professor", "hint": "University teaching title: 王教授.", "pos": "n.", "example": { "zh": "这位教授不仅知识丰富，而且非常亲切。", "pinyin": "zhè wèi jiào shòu bù jǐn zhī shi fēng fù， ér qiě fēi cháng qīn qiè。", "en": "This professor is not only knowledgeable, but also very approachable." } },
+    { "hanzi": "导游", "pinyin": "dǎo yóu", "meaning": "tour guide", "hint": "Leads and explains sights for travelers.", "pos": "n.", "example": { "zh": "导游详细介绍了这座桥的历史。", "pinyin": "dǎo yóu xiáng xì jiè shào le zhè zuò qiáo de lì shǐ。", "en": "The tour guide introduced the history of this bridge in detail." } },
+    { "hanzi": "顺序", "pinyin": "shùn xù", "meaning": "order; sequence", "hint": "Common in 按顺序 (in order).", "pos": "n.", "example": { "zh": "大家请按顺序排队上车。", "pinyin": "dà jiā qǐng àn shùn xù pái duì shàng chē。", "en": "Everyone please line up in order to board the bus." } },
+    { "hanzi": "死", "pinyin": "sǐ", "meaning": "die; dead; extremely (spoken)", "hint": "Also used colloquially after adjectives: 累死了, 高兴死了.", "pos": "v./adv.", "example": { "zh": "今天走了一天路，真是累死了！", "pinyin": "jīn tiān zǒu le yì tiān lù， zhēn shì lèi sǐ le！", "en": "Walking all day today was exhausting!" } },
+    { "hanzi": "速度", "pinyin": "sù dù", "meaning": "speed; pace", "hint": "Common in 速度快 / 慢.", "pos": "n.", "example": { "zh": "这几年城市发展的速度非常快。", "pinyin": "zhè jǐ nián chéng shì fā zhǎn de sù dù fēi cháng kuài。", "en": "The pace of the city’s development in recent years has been very fast." } },
+    { "hanzi": "随便", "pinyin": "suí biàn", "meaning": "casual; as one pleases; random", "hint": "Polite host phrase: 别客气，随便坐.", "pos": "adj./adv.", "example": { "zh": "到了我家别客气，随便坐。", "pinyin": "dào le wǒ jiā bié kè qi， suí biàn zuò。", "en": "Do not stand on ceremony at my home—have a seat wherever you like." } },
+    { "hanzi": "所有", "pinyin": "suǒ yǒu", "meaning": "all; every", "hint": "Placed before nouns: 所有的朋友.", "pos": "adj.", "example": { "zh": "所有参加活动的人都收到了一份小礼物。", "pinyin": "suǒ yǒu cān jiā huó dòng de rén dōu shōu dào le yí fèn xiǎo lǐ wù。", "en": "Everyone who joined the event received a small gift." } },
+    { "hanzi": "抬", "pinyin": "tái", "meaning": "lift; raise; carry together", "hint": "Common in 抬头 (look up) and 抬箱子 (lift a box together).", "pos": "v.", "example": { "zh": "这个大箱子太重了，咱们俩一起抬吧。", "pinyin": "zhè gè dà xiāng zi tài zhòng le， zán men liǎ yì qǐ tái ba。", "en": "This big box is too heavy—let the two of us lift it together." } },
+    { "hanzi": "台", "pinyin": "tái", "meaning": "platform; stage; measure word for machines", "hint": "一台电脑 (a computer), 上台 (go on stage).", "pos": "n./m.", "example": { "zh": "我买了一台轻便的新电脑。", "pinyin": "wǒ mǎi le yì tái qīng biàn de xīn diàn nǎo。", "en": "I bought a light new computer." } },
+    { "hanzi": "躺", "pinyin": "tǎng", "meaning": "lie down; recline", "hint": "Common in 躺在床上 / 沙发上.", "pos": "v.", "example": { "zh": "累了就先在沙发上躺一会儿。", "pinyin": "lèi le jiù xiān zài shā fā shang tǎng yí huìr。", "en": "If you are tired, lie down on the sofa for a bit first." } },
+    { "hanzi": "讨厌", "pinyin": "tǎo yàn", "meaning": "dislike; annoying", "hint": "Can take a noun/verb or describe something bothersome.", "pos": "v./adj.", "example": { "zh": "我最讨厌别人不守时间。", "pinyin": "wǒ zuì tǎo yàn bié rén bù shǒu shí jiān。", "en": "I dislike it most when people are not punctual." } },
+    { "hanzi": "提", "pinyin": "tí", "meaning": "carry (in hand); bring up; raise (a question)", "hint": "Common in 提问题 (ask a question) and 提建议.", "pos": "v.", "example": { "zh": "他刚才提的建议非常实际。", "pinyin": "tā gāng cái tí de jiàn yì fēi cháng shí jì。", "en": "The suggestion he raised just now is very practical." } },
+    { "hanzi": "提供", "pinyin": "tí gōng", "meaning": "provide; offer; supply", "hint": "Common in 提供帮助 (offer help) and 提供信息.", "pos": "v.", "example": { "zh": "社区免费为大家提供热水和休息的地方。", "pinyin": "shè qū miǎn fèi wèi dà jiā tí gōng rè shuǐ hé xiū xi de dì fang。", "en": "The community provides hot water and a resting spot for everyone free of charge." } },
+    { "hanzi": "提醒", "pinyin": "tí xǐng", "meaning": "remind; warn gently", "hint": "Pattern: 提醒 + someone + action.", "pos": "v.", "example": { "zh": "谢谢你提醒我明天带伞。", "pinyin": "xiè xie nǐ tí xǐng wǒ míng tiān dài sǎn。", "en": "Thank you for reminding me to bring an umbrella tomorrow." } },
+    { "hanzi": "停", "pinyin": "tíng", "meaning": "stop; park", "hint": "Used for stopping an action, rain stopping, or parking a car.", "pos": "v.", "example": { "zh": "雨停了，我们可以出门散步了。", "pinyin": "yǔ tíng le， wǒ men kě yǐ chū mén sàn bù le。", "en": "The rain stopped—we can go out for a walk now." } },
+    { "hanzi": "同情", "pinyin": "tóng qíng", "meaning": "sympathize with; empathy", "hint": "Works as verb or noun.", "pos": "v./n.", "example": { "zh": "听到他的经历，大家都很同情他。", "pinyin": "tīng dào tā de jīng lì， dà jiā dōu hěn tóng qíng tā。", "en": "Hearing what he went through, everyone sympathized with him." } },
+    { "hanzi": "推", "pinyin": "tuī", "meaning": "push", "hint": "Opposite of 拉 (pull).", "pos": "v.", "example": { "zh": "这扇门上面写着“推”，不是“拉”。", "pinyin": "zhè shàn mén shang miàn xiě zhe “tuī”， bú shì “lā”。", "en": "This door says “Push,” not “Pull.”" } },
+    { "hanzi": "推迟", "pinyin": "tuī chí", "meaning": "postpone; delay; put off", "hint": "Opposite of 提前 (move earlier).", "pos": "v.", "example": { "zh": "因为天气原因，运动会推迟到下周举行。", "pinyin": "yīn wèi tiān qì yuán yīn， yùn dòng huì tuī chí dào xià zhōu jǔ xíng。", "en": "Because of the weather, the sports meet was postponed until next week." } }
+  ],
+  "grammar": [
+    {
+      "id": "hsk4-l16-g1",
+      "title": "Really / emphasizing degree: 可",
+      "formula": "Subject + 可 + Adjective / Verb (+ 了)",
+      "summary": "As an adverb, 可 adds lively spoken emphasis (“really / sure / indeed”), often paired with 了 or 呢 at the end.",
+      "examples": [
+        { "zh": "这位房东可热心了，经常帮邻居。", "pinyin": "zhè wèi fáng dōng kě rè xīn le， jīng cháng bāng lín jū。", "en": "This landlord is really warmhearted and often helps neighbors." },
+        { "zh": "大家可别忘了按顺序排队！", "pinyin": "dà jiā kě bié wàng le àn shùn xù pái duì！", "en": "Be sure not to forget to line up in order!" }
+      ]
+    },
+    {
+      "id": "hsk4-l16-g2",
+      "title": "I am afraid / probably: 恐怕",
+      "formula": "(我) 恐怕 + unwelcome or uncertain guess",
+      "summary": "恐怕 expresses polite concern or a cautious estimate when something may not go as hoped (“I am afraid that… / probably”).",
+      "examples": [
+        { "zh": "已经这么晚了，他今天恐怕不来了。", "pinyin": "yǐ jīng zhè me wǎn le， tā jīn tiān kǒng pà bù lái le。", "en": "It is already so late—I am afraid he probably is not coming today." },
+        { "zh": "一个人的力气恐怕抬不动这个箱子。", "pinyin": "yí gè rén de lì qi kǒng pà tái bu dòng zhè gè xiāng zi。", "en": "One person’s strength probably cannot lift this box." }
+      ]
+    },
+    {
+      "id": "hsk4-l16-g3",
+      "title": "In the end / on earth: 到底",
+      "formula": "Subject + 到底 + question  /  到底 + persistent result",
+      "summary": "In questions, 到底 presses for the real answer (“on earth / in the end”). In statements, it means “after all” or “all the way through.”",
+      "examples": [
+        { "zh": "会议到底推迟到什么时候？", "pinyin": "huì yì dào dǐ tuī chí dào shén me shí hou？", "en": "When in the end is the meeting postponed to?" },
+        { "zh": "既然决定了，就要坚持到底。", "pinyin": "jì rán jué dìng le， jiù yào jiān chí dào dǐ。", "en": "Since you have decided, see it through to the end." }
+      ]
+    },
+    {
+      "id": "hsk4-l16-g4",
+      "title": "Take… for example: 拿…来说",
+      "formula": "拿 + specific example + 来说，…",
+      "summary": "拿…来说 introduces one concrete example to illustrate a broader point (“take … for example”).",
+      "examples": [
+        { "zh": "拿我们的房东来说，他总是主动帮大家解决问题。", "pinyin": "ná wǒ men de fáng dōng lái shuō， tā zǒng shì zhǔ dòng bāng dà jiā jiě jué wèn tí。", "en": "Take our landlord for example—he always takes the initiative to help everyone solve problems." },
+        { "zh": "拿学语言来说，敢开口比什么都重要。", "pinyin": "ná xué yǔ yán lái shuō， gǎn kāi kǒu bǐ shén me dōu zhòng yào。", "en": "Take language learning for example—daring to speak up matters more than anything." }
+      ]
+    },
+    {
+      "id": "hsk4-l16-g5",
+      "title": "Dare to: 敢",
+      "formula": "Subject + 敢 / 不敢 + Verb",
+      "summary": "敢 is a modal verb meaning “dare / have the nerve to,” placed directly before the action verb.",
+      "examples": [
+        { "zh": "以前我不敢用汉语打电话，现在敢了。", "pinyin": "yǐ qián wǒ bù gǎn yòng hàn yǔ dǎ diàn huà， xiàn zài gǎn le。", "en": "Before I did not dare make phone calls in Chinese; now I do." },
+        { "zh": "遇到问题要敢于提出来，大家才能一起改。", "pinyin": "yù dào wèn tí yào gǎn yú tí chū lái， dà jiā cái néng yì qǐ gǎi。", "en": "When problems arise, dare to bring them up so everyone can improve together." }
+      ]
+    }
+  ],
+  "phonetics": {
+    "mode": "contrasts",
+    "tipTitle": "推 (push) vs. 拉 (pull) and 亲戚 (qīn qi)",
+    "tipBody": "往前推。看亲戚。",
+    "tipAudioText": "往前推。看亲戚。",
+    "tipAudioPinyin": "Wǎng qián tuī. Kàn qīnqi.",
+    "tipAudioEnglish": "Push forward. Visit relatives.",
+    "items": [
+      { "id": "hsk4-l16-sound1", "label": "push forward", "badge": "1", "chinese": "往前推", "pinyin": "wǎng qián tuī", "meaning": "push forward", "hint": "Hold 推 level in first tone (tuī)." },
+      { "id": "hsk4-l16-sound2", "label": "relatives", "badge": "2", "chinese": "亲戚", "pinyin": "qīn qi", "meaning": "relatives", "hint": "High level qīn followed by neutral qi." },
+      { "id": "hsk4-l16-sound3", "label": "I am afraid", "badge": "3", "chinese": "恐怕", "pinyin": "kǒng pà", "meaning": "I am afraid / perhaps", "hint": "Dip on 恐 (3rd) then fall sharply on 怕 (4th)." }
+    ]
+  },
+  "pattern": {
+    "formula": "拿 + concrete example + 来说，+ general truth",
+    "slots": [
+      { "id": "example", "label": "Take what example?", "options": [{ "zh": "我父亲", "pinyin": "wǒ fù qīn", "en": "my father" }, { "zh": "学中文", "pinyin": "xué zhōng wén", "en": "learning Chinese" }] },
+      { "id": "truth", "label": "What does it show?", "options": [{ "zh": "他每天都按顺序整理东西", "pinyin": "tā měi tiān dōu àn shùn xù zhěng lǐ dōng xi", "en": "he organizes things in order every day" }, { "zh": "敢开口说话最关键", "pinyin": "gǎn kāi kǒu shuō huà zuì guān jiàn", "en": "daring to speak up is key" }] }
+    ],
+    "zhTemplate": "拿{example}来说，{truth}。",
+    "pinyinTemplate": "ná {example} lái shuō， {truth}。",
+    "enTemplate": "Take {example} for example: {truth}.",
+    "noteTitle": "Illustrate with 拿…来说",
+    "noteBody": "Put a specific person or activity inside 拿…来说 to make your point vivid."
+  },
+  "texts": [
+    {
+      "title": "Scene 1 · Everyday kindness in the neighborhood",
+      "setting": "Lin An and you talk about helpful people around you.",
+      "lines": [
+        { "speaker": "Lin An", "chinese": "我们这栋楼的邻居可友好了！拿房东来说，上次下雨他主动帮大家把窗户关上了。", "pinyin": "wǒ men zhè dòng lóu de lín jū kě yǒu hǎo le！ ná fáng dōng lái shuō， shàng cì xià yǔ tā zhǔ dòng bāng dà jiā bǎ chuāng hu guān shang le。", "english": "The neighbors in our building are so friendly! Take our landlord for example—last time it rained, he helped close everyone’s windows." },
+        { "speaker": "You", "chinese": "是啊，上次我迷路了，多亏一位警察和路边的师傅热心提供帮助。", "pinyin": "shì a， shàng cì wǒ mí lù le， duō kuī yí wèi jǐng chá hé lù biān de shī fu rè xīn tí gōng bāng zhù。", "english": "Yes—last time I got lost, thanks to a police officer and a driver by the road warmly offering help.", "isLearnerTurn": true },
+        { "speaker": "Lin An", "chinese": "不过今天风这么大，明天的户外活动恐怕得推迟吧？", "pinyin": "bú guò jīn tiān fēng zhè me dà， míng tiān de hù wài huó dòng kǒng pà děi tuī chí ba？", "english": "Though with the wind this strong today, I am afraid tomorrow’s outdoor event might have to be postponed?" },
+        { "speaker": "You", "chinese": "我问问组织人，看看明天到底还办不办。", "pinyin": "wǒ wèn wen zǔ zhī rén， kàn kan míng tiān dào dǐ hái bàn bu bàn。", "english": "Let me ask the organizer to see whether it is still happening tomorrow in the end.", "isLearnerTurn": true }
+      ]
+    },
+    {
+      "title": "Scene 2 · Moving a heavy box together",
+      "setting": "Gao Ming helps you carry a box of books upstairs.",
+      "lines": [
+        { "speaker": "Gao Ming", "chinese": "这箱子可真重，你一个人恐怕抬不动，咱们俩一起抬吧。", "pinyin": "zhè xiāng zi kě zhēn zhòng， nǐ yí gè rén kǒng pà tái bu dòng， zán men liǎ yì qǐ tái ba。", "english": "This box is really heavy—you probably cannot lift it alone; let the two of us carry it together." },
+        { "speaker": "You", "chinese": "谢谢！前面那扇门得往前推，别拉错了。", "pinyin": "xiè xie！ qián miàn nà shàn mén děi wǎng qián tuī， bié lā cuò le。", "english": "Thanks! That door ahead has to be pushed forward—do not pull it by mistake.", "isLearnerTurn": true },
+        { "speaker": "Gao Ming", "chinese": "好，放这儿就行了。累了吧，先在沙发上躺一会儿。", "pinyin": "hǎo， fàng zhèr jiù xíng le。 lèi le ba， xiān zài shā fā shang tǎng yí huìr。", "english": "All right, setting it here is fine. Tired? Lie down on the sofa for a bit first." },
+        { "speaker": "You", "chinese": "今天幸好有你帮忙，不然我真不知道什么时候才能弄完。", "pinyin": "jīn tiān xìng hǎo yǒu nǐ bāng máng， bù rán wǒ zhēn bù zhī dào shén me shí hou cái néng nòng wán。", "english": "Good thing I had your help today—otherwise I truly would not know when I could finish.", "isLearnerTurn": true }
+      ]
+    }
+  ],
+  "dialogue": [
+    { "speaker": "Lin An", "chinese": "我们这栋楼的邻居可友好了！拿房东来说，上次下雨他主动帮大家把窗户关上了。", "pinyin": "wǒ men zhè dòng lóu de lín jū kě yǒu hǎo le！ ná fáng dōng lái shuō， shàng cì xià yǔ tā zhǔ dòng bāng dà jiā bǎ chuāng hu guān shang le。", "english": "The neighbors in our building are so friendly! Take our landlord for example—last time it rained, he helped close everyone’s windows." },
+    { "speaker": "You", "chinese": "是啊，上次我迷路了，多亏一位警察和路边的师傅热心提供帮助。", "pinyin": "shì a， shàng cì wǒ mí lù le， duō kuī yí wèi jǐng chá hé lù biān de shī fu rè xīn tí gōng bāng zhù。", "english": "Yes—last time I got lost, thanks to a police officer and a driver by the road warmly offering help.", "isLearnerTurn": true },
+    { "speaker": "Lin An", "chinese": "不过今天风这么大，明天的户外活动恐怕得推迟吧？", "pinyin": "bú guò jīn tiān fēng zhè me dà， míng tiān de hù wài huó dòng kǒng pà děi tuī chí ba？", "english": "Though with the wind this strong today, I am afraid tomorrow’s outdoor event might have to be postponed?" },
+    { "speaker": "You", "chinese": "我问问组织人，看看明天到底还办不办。", "pinyin": "wǒ wèn wen zǔ zhī rén， kàn kan míng tiān dào dǐ hái bàn bu bàn。", "english": "Let me ask the organizer to see whether it is still happening tomorrow in the end.", "isLearnerTurn": true }
+  ],
+  "builders": [
+    { "id": "hsk4-l16-b1", "prompt": "Say: Take our landlord for example—he is very friendly.", "english": "Take our landlord for example—he is very friendly.", "tokens": [{ "zh": "拿房东来说，", "pinyin": "ná fáng dōng lái shuō，" }, { "zh": "他对所有人都", "pinyin": "tā duì suǒ yǒu rén dōu" }, { "zh": "非常", "pinyin": "fēi cháng" }, { "zh": "友好。", "pinyin": "yǒu hǎo。" }], "answerOrder": [0, 1, 2, 3], "explanation": "拿…来说 introduces the landlord as a specific example." },
+    { "id": "hsk4-l16-b2", "prompt": "Say: I am afraid today’s meeting will have to be postponed.", "english": "I am afraid today’s meeting will have to be postponed.", "tokens": [{ "zh": "今天的会议", "pinyin": "jīn tiān de huì yì" }, { "zh": "恐怕", "pinyin": "kǒng pà" }, { "zh": "得", "pinyin": "děi" }, { "zh": "推迟了。", "pinyin": "tuī chí le。" }], "answerOrder": [0, 1, 2, 3], "explanation": "恐怕 expresses polite concern about a likely delay." },
+    { "id": "hsk4-l16-b3", "prompt": "Say: Where did you decide to go in the end?", "english": "Where did you decide to go in the end?", "tokens": [{ "zh": "你", "pinyin": "nǐ" }, { "zh": "到底", "pinyin": "dào dǐ" }, { "zh": "决定去哪儿", "pinyin": "jué dìng qù nǎr" }, { "zh": "了？", "pinyin": "le？" }], "answerOrder": [0, 1, 2, 3], "explanation": "到底 presses for the final decision in a question." },
+    { "id": "hsk4-l16-b4", "prompt": "Say: Now I dare to speak Mandarin in front of everyone.", "english": "Now I dare to speak Mandarin in front of everyone.", "tokens": [{ "zh": "现在", "pinyin": "xiàn zài" }, { "zh": "我", "pinyin": "wǒ" }, { "zh": "敢", "pinyin": "gǎn" }, { "zh": "开口说普通话了。", "pinyin": "kāi kǒu shuō pǔ tōng huà le。" }], "answerOrder": [0, 1, 2, 3], "explanation": "敢 sits directly before the verb phrase." }
+  ],
+  "exercises": [
+    { "id": "hsk4-l16-e1", "kind": "fill-blank", "badge": "Grammar gap", "prompt": "Choose the expression meaning “I am afraid / probably.”", "sentenceBefore": "天气预报说下午下大雨，运动会", "sentenceAfter": "要推迟了。", "englishHint": "The forecast says heavy rain this afternoon; I am afraid the sports meet will be postponed.", "options": [{ "text": "恐怕", "explanation": "恐怕 introduces a cautious concern or unwelcome guess." }, { "text": "随便", "explanation": "随便 means casual / as one pleases." }, { "text": "所有", "explanation": "所有 means all." }], "answer": 0 },
+    { "id": "hsk4-l16-e2", "kind": "fill-blank", "badge": "Verb choice", "prompt": "Choose the opposite of 提前 (move earlier).", "sentenceBefore": "因为下雨，比赛", "sentenceAfter": "到下周举行。", "englishHint": "Because of rain, the match was postponed to next week.", "options": [{ "text": "提醒", "explanation": "提醒 means remind." }, { "text": "推迟", "explanation": "推迟 means postpone." }, { "text": "提供", "explanation": "提供 means provide." }], "answer": 1 },
+    { "id": "hsk4-l16-e3", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen to the clip. What should everyone do?", "audioText": "大家请按顺序排队上车。", "options": [{ "text": "Lie down on the sofa", "explanation": "Sofa is not mentioned." }, { "text": "Push the door hard", "explanation": "Door is not mentioned." }, { "text": "Line up in order to board", "explanation": "按顺序排队上车 means line up in order." }], "answer": 2 },
+    { "id": "hsk4-l16-e4", "kind": "listening", "badge": "Listen & understand", "prompt": "Listen carefully. What does the community provide for free?", "audioText": "社区免费为大家提供热水和休息的地方。", "options": [{ "text": "Hot water and a place to rest", "explanation": "提供热水和休息的地方 means hot water and a resting spot." }, { "text": "Free computers", "explanation": "Computers are not mentioned." }, { "text": "Tour guides", "explanation": "Tour guides are not mentioned." }], "answer": 0 },
+    { "id": "hsk4-l16-e5", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "A friend asks if you are sure you can carry a heavy box alone.",
+    "speakerLine": "这箱子这么重，你一个人抬得动吗？", "englishHint": "Say you probably cannot lift it alone and ask to carry it together.", "options": [{ "text": "亲戚们都来了。", "explanation": "Relatives are unrelated." }, { "text": "一个人恐怕抬不动，咱们俩一起抬吧。", "explanation": "Natural reply using 恐怕 and 抬." }, { "text": "请把门推开。", "explanation": "Unrelated to lifting the box." }], "answer": 1 },
+    { "id": "hsk4-l16-e6", "kind": "dialogue-reply", "badge": "Natural reply", "prompt": "Your host tells you to make yourself at home.", "speakerLine": "到我家千万别客气，随便坐吧。", "englishHint": "Thank them warmly and say the living room is really comfortable.", "options": [{ "text": "记者写了一篇文章。", "explanation": "Mentioning a reporter is unrelated to the invitation." }, { "text": "律师今天不上班。", "explanation": "Mentioning a lawyer does not reply to the host." }, { "text": "谢谢，你家客厅可真舒服啊！", "explanation": "Warm reply using 可真…啊." }], "answer": 2 }
+  ],
+  "questions": [
+    { "id": "hsk4-l16-q1", "prompt": "What does 恐怕 mean in 我恐怕今天来不及了？", "options": [{ "text": "I am afraid (I will not make it)", "explanation": "恐怕 expresses polite worry or an unwelcome guess." }, { "text": "I am very excited", "explanation": "Excited is 兴奋." }, { "text": "I am completely sure", "explanation": "Completely sure is 肯定." }], "answer": 0 },
+    { "id": "hsk4-l16-q2", "prompt": "What does 拿…来说 mean?", "options": [{ "text": "Hold something in your hand", "explanation": "Together, 拿…来说 is an idiom meaning “take … for example.”" }, { "text": "Take … for example", "explanation": "拿…来说 introduces a concrete example." }, { "text": "Push something away", "explanation": "Push is 推, not 拿…来说." }], "answer": 1 },
+    { "id": "hsk4-l16-q3", "prompt": "Which sentence uses 到底 in a question?", "options": [{ "text": "大家到底都很开心。", "explanation": "Use 到底 in questions or with 坚持到底." }, { "text": "他到底了一台电脑。", "explanation": "到底 is an adverb, not a verb." }, { "text": "你到底什么时候出发？", "explanation": "到底 presses for a clear answer in a question." }], "answer": 2 },
+    { "id": "hsk4-l16-q4", "prompt": "What is the difference between 提醒 and 提供?", "options": [{ "text": "提醒 means remind; 提供 means provide.", "explanation": "提醒 is to remind someone; 提供 is to provide/supply." }, { "text": "提醒 means postpone; 提供 means lift.", "explanation": "Postpone is 推迟 and lift is 抬." }, { "text": "Both mean sympathize.", "explanation": "Sympathize is 同情." }], "answer": 0 },
+    { "id": "hsk4-l16-q5", "prompt": "Which measure word fits 一___电脑?", "options": [{ "text": "棵", "explanation": "棵 is for trees." }, { "text": "台", "explanation": "台 is the measure word for computers and machines." }, { "text": "页", "explanation": "页 is for pages." }], "answer": 1 },
+    { "id": "hsk4-l16-q6", "prompt": "What is the opposite of 推 (push)?", "options": [{ "text": "抬", "explanation": "抬 means lift." }, { "text": "停", "explanation": "停 means stop." }, { "text": "拉", "explanation": "推 means push and 拉 means pull." }], "answer": 2 }
+  ],
+  "characters": [
+    { "hanzi": "敢", "pinyin": "gǎn", "meaning": "dare; bold", "focus": "Left ear-like frame paired with right action radical 攵.", "strokeNote": "Keep the left section compact; balance it with the four strokes of 攵 on the right.", "paths": ["M34 38 L86 38 L78 58", "M32 62 L92 62", "M44 64 L44 148", "M80 64 L80 166", "M46 92 L78 92", "M46 118 L78 118", "M28 152 L92 132", "M118 30 L96 88", "M110 64 L168 64", "M148 66 L94 168", "M108 90 L168 170"] },
+    { "hanzi": "父", "pinyin": "fù", "meaning": "father", "focus": "Two upper flicks over a bold symmetrical cross.", "strokeNote": "Keep the upper strokes crisp and let the two lower sweeping strokes cross evenly.", "paths": ["M76 34 L34 86", "M124 34 L166 84", "M130 78 L42 170", "M68 80 L166 170"] },
+    { "hanzi": "停", "pinyin": "tíng", "meaning": "stop; park", "focus": "Standing person 亻 on left, 亭 on right.", "strokeNote": "Keep 亻 slim on left; stack 亠, 口, 冖, and 丁 cleanly on the right.", "paths": ["M60 32 L26 98", "M48 72 L48 172", "M116 24 L124 38", "M76 44 L166 44", "M92 60 L92 86", "M92 62 L148 62 L144 86", "M94 84 L146 84", "M76 98 L70 120", "M76 100 L168 100 L158 118", "M84 128 L160 128", "M122 130 L122 174 L104 158"] },
+    { "hanzi": "推", "pinyin": "tuī", "meaning": "push", "focus": "Hand radical 扌 on left, 隹 on right.", "strokeNote": "Keep 扌 narrow on left; space the four horizontal bars of 隹 evenly on the right.", "paths": ["M26 68 L74 68", "M54 28 L54 172 L36 156", "M24 124 L76 100", "M112 28 L76 94", "M94 64 L94 172", "M132 30 L140 54", "M96 62 L166 62", "M132 64 L132 158", "M96 94 L160 94", "M96 126 L160 126", "M96 160 L168 160"] }
+  ],
+  "phrases": [
+    { "chinese": "拿我们房东来说，他总是主动帮大家。", "pinyin": "ná wǒ men fáng dōng lái shuō， tā zǒng shì zhǔ dòng bāng dà jiā。", "english": "Take our landlord for example—he always takes the initiative to help everyone.", "context": "Highlight everyday kindness with a concrete example." },
+    { "chinese": "雨越下越大，活动恐怕得推迟了。", "pinyin": "yǔ yuè xià yuè dà， huó dòng kǒng pà děi tuī chí le。", "english": "The rain is getting heavier—I am afraid the event will have to be postponed.", "context": "Share a cautious update politely." }
+  ],
+  "steps": [
+    { "id": "hsk4-l16-phonetics", "kind": "phonetics", "title": "Hear the contrast", "eyebrow": "1 · Guided practice", "intro": "Practise 往前推, 亲戚, and 恐怕 with clear tones." },
+    { "id": "hsk4-l16-words", "kind": "words", "title": "Words for community", "eyebrow": "2 · 30 vocabulary cards", "intro": "Reveal each card, listen to its example, and recall its pinyin." },
+    { "id": "hsk4-l16-grammar", "kind": "grammar", "title": "Emphasis, tact & examples", "eyebrow": "3 · Guided practice", "intro": "Master 可, 恐怕, 到底, 拿…来说, and 敢." },
+    { "id": "hsk4-l16-pattern", "kind": "pattern", "title": "Make it your own", "eyebrow": "4 · Guided practice", "intro": "Illustrate a point vividly with 拿…来说." },
+    { "id": "hsk4-l16-dialogue", "kind": "dialogue", "title": "Two conversations", "eyebrow": "5 · Guided practice", "intro": "Take the learner’s part in both conversations." },
+    { "id": "hsk4-l16-characters", "kind": "characters", "title": "Write & remember", "eyebrow": "6 · Guided practice", "intro": "Follow each stroke in order, then write from memory." },
+    { "id": "hsk4-l16-builder", "kind": "builder", "title": "Build full sentences", "eyebrow": "7 · Guided practice", "intro": "Arrange the tiles to express each complete thought." },
+    { "id": "hsk4-l16-exercises", "kind": "exercises", "title": "Interactive workbook", "eyebrow": "8 · Guided practice", "intro": "Practise grammar gaps, listening comprehension, and replies." },
+    { "id": "hsk4-l16-challenge", "kind": "challenge", "title": "Lesson 16 checkpoint", "eyebrow": "9 · Six-question checkpoint", "intro": "Apply the lesson to six new situations." }
+  ]
+}

@@ -1715,8 +1715,12 @@
     font-size: 29px;
   }
 
-  .learn-dialogue-bubble {
-    width: 92%;
+  .learn-dialogue-chat {
+    padding: 16px 12px;
+  }
+
+  .learn-chat-stack {
+    max-width: 84%;
   }
 
   .learn-bottom {
@@ -1762,27 +1766,121 @@
   margin-bottom: 14px !important;
 }
 
+.learn-dialogue-chat {
+  background: linear-gradient(180deg, #fcf8f0 0%, #f7efe1 100%);
+  border: 1px solid #e2d6c3;
+  border-radius: 22px;
+  padding: 24px 22px;
+  gap: 22px;
+}
+
+.learn-chat-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+}
+
+.learn-chat-row-right {
+  flex-direction: row-reverse;
+}
+
+.learn-chat-speaker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  flex: 0 0 58px;
+  padding-top: 6px;
+}
+
+.learn-chat-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.learn-chat-name {
+  font-size: 11px;
+  font-weight: 700;
+  color: #5b5245;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.learn-chat-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  max-width: min(78%, 600px);
+  min-width: 0;
+}
+
+.learn-chat-stack-right {
+  align-items: flex-end;
+}
+
+.learn-chat-pinyin {
+  font-size: 15px;
+  line-height: 1.45;
+  color: #4f483d;
+  padding: 0 6px;
+}
+
+.learn-chat-stack-right .learn-chat-pinyin {
+  text-align: right;
+}
+
+.learn-chat-turn-tag {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  color: #9b5b34;
+}
+
+.learn-chat-english {
+  margin: 0 !important;
+  padding: 0 6px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #6b6152;
+}
+
+.learn-chat-stack-right .learn-chat-english {
+  text-align: right;
+}
+
 .learn-dialogue-bubble {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
   text-align: left;
-  width: 82%;
-  background: #e7efeb;
-  border: 1px solid #d5cbb9;
-  border-radius: 20px;
-  padding: 20px;
+  width: fit-content;
+  max-width: 100%;
+  background: #dce3ee;
+  border: 1px solid #bec9db;
+  border-radius: 18px 18px 18px 6px;
+  padding: 13px 18px;
   cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .learn-dialogue-even {
   align-self: flex-end;
-  background: #f6e5cb;
+  background: #f4dfc0;
+  border-color: #dec295;
+  border-radius: 18px 18px 6px 18px;
 }
 
 .learn-dialogue-active {
   border: 2px solid var(--accent);
-  padding: 19px;
+  padding: 12px 17px;
+  box-shadow: 0 4px 14px rgba(185, 81, 56, 0.14);
 }
 
 .learn-dialogue-bubble small {
@@ -1792,7 +1890,7 @@
 }
 
 .learn-dialogue-zh {
-  font-size: 28px;
+  font-size: 26px;
   line-height: 2.05;
   display: flex;
   flex-wrap: wrap;
@@ -1832,9 +1930,22 @@
   border-bottom-color: #28261f;
 }
 
+/* Let individual ruby characters wrap instead of treating a whole plain
+   phrase as one unbreakable flex item (especially in iOS Safari). */
 .learn-dialogue-plain {
-  display: inline-flex;
-  align-items: baseline;
+  display: contents;
+}
+
+.learn-dialogue-zh {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.learn-dialogue-zh .learn-word-token {
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: wrap;
 }
 
 .learn-dialogue-py {
@@ -2357,13 +2468,12 @@
 }
 
 .learn-panel .learn-dialogue-bubble {
-  border-radius: 5px 16px 16px 5px;
-  border-left: 4px solid #5e8178;
-  box-shadow: 2px 3px 0 rgba(91, 67, 42, 0.1);
+  border-radius: 18px 18px 18px 6px;
+  box-shadow: 0 2px 6px rgba(45, 38, 28, 0.06);
 }
 
 .learn-panel .learn-dialogue-even {
-  border-left-color: #b88950;
+  border-radius: 18px 18px 6px 18px;
 }
 
 .learn-panel :is(.learn-tones button[aria-pressed="true"], .learn-word-face-back, .learn-example-btn[aria-pressed="true"], .learn-phrase-card[aria-pressed="true"]) {
@@ -2820,16 +2930,91 @@
 }
 
 @media (max-width: 650px) {
+  .learn-voice .audio-prompt-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px 8px;
+    padding: 12px;
+  }
+
+  .learn-voice .audio-prompt-main {
+    display: contents;
+  }
+
+  .learn-voice .audio-prompt-play {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 44px;
+    justify-content: center;
+    white-space: normal;
+  }
+
+  .learn-voice .audio-prompt-count {
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .learn-voice .audio-prompt-speed {
+    justify-content: flex-end;
+    white-space: nowrap;
+  }
+
+  .learn-voice .audio-prompt-speed button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .learn-voice .audio-prompt-controls svg {
+    flex-shrink: 0;
+  }
+
+  /* Keep study advice beside its controls, out of the reading viewport. */
   .learn-toast-stack {
-    right: 14px;
-    left: 14px;
-    bottom: 14px;
-    width: auto;
+    position: static;
+    width: 100%;
+    margin-top: 14px;
+    z-index: auto;
+  }
+
+  .learn-toast-stack:empty {
+    display: none;
   }
 
   .learn-pinyin-nudge {
     flex-direction: column;
+    align-items: stretch;
+    padding: 12px;
+    gap: 10px;
+    box-shadow: none;
+    animation: none;
+  }
+
+  .learn-nudge-copy {
     align-items: flex-start;
+    min-width: 0;
+    font-size: 12px;
+  }
+
+  .learn-nudge-mascot.laoshi-mascot {
+    width: 36px;
+    height: 36px;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #f0e0c7;
+    animation: none;
+  }
+
+  .learn-nudge-mascot .laoshi-tip-stage {
+    position: absolute;
+    width: 86px;
+    height: 86px;
+    left: -25px;
+    top: -2px;
+    animation: none;
+  }
+
+  .learn-nudge-mascot .laoshi-mascot-shadow {
+    display: none;
   }
 
   .learn-nudge-actions {
@@ -2837,12 +3022,69 @@
     justify-content: space-between;
   }
 
+  .learn-nudge-btn,
+  .learn-nudge-dismiss {
+    min-height: 44px;
+  }
+
+  .learn-nudge-dismiss {
+    min-width: 44px;
+    align-self: flex-end;
+  }
+
+  .learn-dialogue-chat {
+    padding: 14px 10px;
+    gap: 20px;
+  }
+
+  .learn-chat-row,
+  .learn-chat-row-right {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .learn-chat-speaker {
+    flex: none;
+    flex-direction: row;
+    align-items: center;
+    gap: 7px;
+    padding-top: 0;
+  }
+
+  .learn-chat-speaker-right {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+  }
+
+  .learn-chat-avatar,
+  .learn-chat-avatar svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .learn-chat-stack {
+    width: 100%;
+    max-width: 100%;
+  }
+
   .learn-dialogue-bubble {
-    width: 94%;
+    min-width: 0;
+    width: 100%;
+    padding: 12px;
+  }
+
+  .learn-dialogue-active {
+    padding: 11px;
+  }
+
+  .learn-chat-english,
+  .learn-chat-stack-right .learn-chat-english {
+    text-align: left;
+    overflow-wrap: anywhere;
   }
 
   .learn-dialogue-zh {
-    font-size: 24px;
+    font-size: 20px;
   }
 }
 
@@ -2985,4 +3227,15 @@
   .learn-completion > .laoshi-mascot { align-self: center; }
   .learn-completion-actions { align-items: stretch; flex-direction: column; }
   .learn-completion-actions > a, .learn-completion-actions > button { text-align: center; }
+}
+
+@media (max-width: 380px) {
+  .learn-voice .audio-prompt-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .learn-voice .audio-prompt-count,
+  .learn-voice .audio-prompt-speed {
+    justify-content: center;
+  }
 }
