@@ -16,3 +16,21 @@ test('JSON reader bounds actual bytes even without Content-Length', async () => 
   await assert.rejects(readBoundedJson(request('"你好"'), 6), (e: unknown) => e instanceof RequestValidationError && e.status === 413);
   await assert.rejects(readBoundedJson(request('{')), (e: unknown) => e instanceof RequestValidationError && e.status === 400);
 });
+
+
+test('configured public origin works behind a reverse proxy without trusting forwarded headers', () => {
+  const previous = process.env.NEXT_PUBLIC_APP_URL;
+  process.env.NEXT_PUBLIC_APP_URL = 'https://mandario.example';
+  try {
+    const request = (origin: string, extra = {}) => new Request('http://127.0.0.1:3000/api/learn/progress', {
+      method: 'POST', headers: {origin, 'sec-fetch-site': 'same-origin', ...extra},
+    });
+    assert.doesNotThrow(() => assertSameOrigin(request('https://mandario.example')));
+    assert.throws(() => assertSameOrigin(request('https://evil.example', {'x-forwarded-host': 'evil.example', 'x-forwarded-proto': 'https'})), RequestValidationError);
+    assert.throws(() => assertSameOrigin(request('https://mandario.example', {'sec-fetch-site': 'cross-site'})), RequestValidationError);
+    assert.throws(() => assertSameOrigin(request('http://mandario.example')), RequestValidationError);
+  } finally {
+    if (previous === undefined) delete process.env.NEXT_PUBLIC_APP_URL;
+    else process.env.NEXT_PUBLIC_APP_URL = previous;
+  }
+});

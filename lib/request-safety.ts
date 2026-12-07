@@ -8,7 +8,14 @@ export function assertSameOrigin(request: Request) {
     throw new RequestValidationError('Cross-site requests are not allowed.', 403);
   }
   // Non-browser clients may omit Origin; browser JSON mutations send it.
-  if (origin && origin !== new URL(request.url).origin) {
+  const allowedOrigins = new Set([new URL(request.url).origin]);
+  const publicUrl = process.env.NEXT_PUBLIC_APP_URL?.trim();
+  if (publicUrl) {
+    // Use server configuration, not caller-controlled forwarded headers, when
+    // the hosting proxy exposes an internal URL to the route handler.
+    allowedOrigins.add(new URL(publicUrl).origin);
+  }
+  if (origin && !allowedOrigins.has(origin)) {
     throw new RequestValidationError('Cross-site requests are not allowed.', 403);
   }
 }
