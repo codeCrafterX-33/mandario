@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Headphones } from "lucide-react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import type { ChineseLesson, CourseTrack } from "@/lib/chinese-course";
 import { BookShelfHero, type ShelfVolumeMeta } from "./BookShelfHero";
@@ -222,8 +223,19 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track }: { hsk1Trac
       />
 
       <div className="lib-dark-footer">
-        <Link href="/learn/hsk/listening" className="lib-tip lib-tip-dark">
-          <div><strong>HSK Listening Lab →</strong><p>Choose your level and practise understanding everyday conversations, with guided replays and transcript review.</p></div>
+        <Link href="/learn/hsk/listening" prefetch={false} className="lib-listening-banner lib-listening-banner-dark">
+          <span className="lib-listening-icon" aria-hidden="true">
+            <Headphones size={22} />
+          </span>
+          <div className="lib-listening-copy">
+            <span className="lib-listening-eyebrow">HSK 1–3</span>
+            <strong>HSK Listening Lab</strong>
+            <p>
+              Train your ear with real-world Mandarin conversations, guided line replays,
+              transcript review, and Speaking Studio role-play.
+            </p>
+          </div>
+          <span className="lib-listening-cta">Open Listening Lab →</span>
         </Link>
         <aside className="lib-tip lib-tip-dark">
           <LaoshiMascot mood="tip" size="xs" />
