@@ -7,6 +7,7 @@ export async function mergeCourseStepsAtomic(
   userId: string,
   lessonSlug: string,
   steps: string[],
+  recordActivity = false,
 ): Promise<string[]> {
   const rows = await db.$queryRaw<{ completedSteps: string[] }[]>`
     INSERT INTO "course_lesson_progress" ("id", "userId", "lessonSlug", "completedSteps", "createdAt", "updatedAt")
@@ -15,7 +16,9 @@ export async function mergeCourseStepsAtomic(
     SET "completedSteps" = ARRAY(
       SELECT DISTINCT step FROM unnest("course_lesson_progress"."completedSteps" || EXCLUDED."completedSteps") AS step
       ORDER BY step
-    ), "updatedAt" = NOW()
+    ), "updatedAt" = CASE
+      WHEN ${recordActivity} OR NOT (EXCLUDED."completedSteps" <@ "course_lesson_progress"."completedSteps") THEN NOW()
+      ELSE "course_lesson_progress"."updatedAt" END
     RETURNING "completedSteps"
   `;
   return rows[0].completedSteps;

@@ -81,6 +81,8 @@ export function BookShelfHero({
   liveBadge,
   volumeMeta,
   theme = "paper",
+  lastStudiedSlug,
+  initialProgress,
 }: {
   lessons: ChineseLesson[];
   topBadge?: string;
@@ -88,8 +90,11 @@ export function BookShelfHero({
   liveBadge?: string;
   volumeMeta?: Record<string, ShelfVolumeMeta>;
   theme?: "paper" | "dark";
+  lastStudiedSlug?: string;
+  initialProgress?: CourseProgress;
 }) {
   const count = lessons.length;
+  const initialIndex = Math.max(0, lessons.findIndex(l => l.slug === lastStudiedSlug));
   const repeatFactor = Math.max(3, Math.ceil(18 / Math.max(count, 1)));
   const totalCopies = count * repeatFactor;
   const shelfTabs = useMemo<ShelfTab[]>(() => {
@@ -167,17 +172,17 @@ export function BookShelfHero({
   const detailLineRefs = useRef<(HTMLDivElement | null)[]>([]);
   const blobRefs = useRef<(SVGCircleElement | null)[]>([]);
 
-  const [activeIndex, setActiveIndex] = useState(0);
+  const [activeIndex, setActiveIndex] = useState(initialIndex);
   const [detailLesson, setDetailLesson] = useState<ChineseLesson | null>(null);
   const [progress, setProgress] = useState<CourseProgress>({});
   const [ready, setReady] = useState(false);
   const [lowEnd, setLowEnd] = useState(false);
 
   const engineRef = useRef({
-    s: count, // start at Lesson 1 in middle copy
-    T: count,
+    s: count + initialIndex, // restore the last studied book in the middle copy
+    T: count + initialIndex,
     hover: -1,
-    active: 0,
+    active: initialIndex,
     lifts: new Float32Array(totalCopies),
     visibleFlags: new Uint8Array(totalCopies).fill(2),
     mx: 0,
@@ -207,12 +212,12 @@ export function BookShelfHero({
 
   useEffect(() => {
     try {
-      setProgress(readCourseProgress(localStorage.getItem(COURSE_PROGRESS_KEY)));
+      setProgress(initialProgress ?? readCourseProgress(localStorage.getItem(COURSE_PROGRESS_KEY)) );
     } catch {
       setProgress({});
     }
     setReady(true);
-  }, []);
+  }, [initialProgress]);
 
   const swapMaskText = useCallback(
     (container: HTMLDivElement | null, text: string, dir: number) => {
@@ -656,7 +661,7 @@ export function BookShelfHero({
     st.visibleFlags.fill(2);
 
     measure();
-    setActiveFilm(0, 1);
+    setActiveFilm(initialIndex, 1);
     tick(performance.now());
 
     const onResize = () => measure();
@@ -716,7 +721,7 @@ export function BookShelfHero({
       resizeObserver?.disconnect();
       observer?.disconnect();
     };
-  }, [count, totalCopies, measure, setActiveFilm, closeDetail]);
+  }, [count, totalCopies, measure, setActiveFilm, closeDetail, initialIndex]);
 
   const jumpToTab = (tab: ShelfTab) => {
     const st = engineRef.current;
@@ -902,6 +907,7 @@ export function BookShelfHero({
 
                 <div className="bs-face bs-cv">
                   <div className="bs-cv-inner">
+                    {lesson.slug === lastStudiedSlug && <span className="bs-last-studied">Last studied</span>}
                     <span className="bs-cv-kicker">
                       {volumeMeta ? `HSK · VOL ${lesson.number}` : `MANDARIO · VOL ${lesson.number}`}
                     </span>

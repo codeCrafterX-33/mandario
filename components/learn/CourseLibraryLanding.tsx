@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import type { CourseResume } from "@/lib/course-resume";
+import { ContinueLearning } from "./ContinueLearning";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Headphones } from "lucide-react";
@@ -8,7 +10,7 @@ import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import { CourseTrack } from "@/lib/chinese-course";
 import "./course-library.css";
 
-export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
+export function CourseLibraryLanding({ tracks, resume = null }: { tracks: CourseTrack[]; resume?: CourseResume | null }) {
   const router = useRouter();
   const [opening, setOpening] = useState<string | null>(null);
   const navigationTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -19,6 +21,7 @@ export function CourseLibraryLanding({ tracks }: { tracks: CourseTrack[] }) {
   return (
     <main className="lib-stage">
       <div className="lib-wrap">
+        <ContinueLearning resume={resume} />
         <header className="lib-header">
           <p className="lib-eyebrow">MANDARIO STUDY LIBRARY</p>
           <h1>Choose your Mandarin bookshelf</h1>

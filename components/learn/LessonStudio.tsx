@@ -41,9 +41,11 @@ const TEXT_SIZE_OPTIONS: { id: LearnTextSize; label: string; title: string }[] =
 export function LessonStudio({
   lesson,
   nextLesson = null,
+  initialActivity,
 }: {
   lesson: ChineseLesson;
   nextLesson?: ChineseLesson | null;
+  initialActivity?: string;
 }) {
   const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
   const savedWordsRef = useRef<SavedWordEntry[]>([]);
@@ -93,13 +95,18 @@ export function LessonStudio({
     setProgress(saved);
     const done = completedLessonSteps(lesson, saved);
     const next = lesson.steps.findIndex((s) => !done.includes(s.id));
-    setIndex(next < 0 ? 0 : next);
+    const requestedIndex = lesson.steps.findIndex(s => s.id === initialActivity);
+    setIndex(requestedIndex >= 0 ? requestedIndex : next < 0 ? 0 : next);
     setReady(true);
 
     void fetch("/api/learn/progress")
       .then((res) => (res.ok ? res.json() : null))
       .then((data: { authenticated?: boolean; userId?: string; progress?: CourseProgress; savedWords?: SavedWordEntry[] } | null) => {
         if (cancelled || !data?.authenticated) return;
+        void fetch("/api/learn/progress", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ type: "visit", lessonSlug: lesson.slug }), keepalive: true,
+        }).catch(() => {});
         const wordMap = new Map((data.savedWords ?? []).map(word => [word.hanzi, word]));
         for (const [hanzi, entry] of pendingWords.current) {
           if (entry) wordMap.set(hanzi, entry); else wordMap.delete(hanzi);
@@ -141,7 +148,7 @@ export function LessonStudio({
     return () => {
       cancelled = true;
     };
-  }, [lesson]);
+  }, [lesson, initialActivity]);
 
   function handleTogglePinyin() {
     setShowPinyin((prev) => {

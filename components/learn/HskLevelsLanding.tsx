@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import type { CourseResume } from "@/lib/course-resume";
+import { ContinueLearning } from "./ContinueLearning";
 import { Headphones } from "lucide-react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import type { ChineseLesson, CourseTrack } from "@/lib/chinese-course";
@@ -43,7 +45,7 @@ function makeVolumeBook(
   };
 }
 
-export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track }: { hsk1Track: CourseTrack; hsk2Track: CourseTrack; hsk3Track: CourseTrack; hsk4Track?: CourseTrack }) {
+export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track, resume = null }: { resume?: CourseResume | null; hsk1Track: CourseTrack; hsk2Track: CourseTrack; hsk3Track: CourseTrack; hsk4Track?: CourseTrack }) {
   const hsk1Total = hsk1Track.units.reduce(
     (sum, unit) => sum + unit.lessons.length,
     0,
@@ -213,7 +215,9 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track }:
         </div>
       </div>
 
+      <ContinueLearning resume={resume} dark />
       <BookShelfHero
+        lastStudiedSlug={resume ? `hsk-vol-${resume.trackId.slice(-1)}` : undefined}
         key="shelf-hsk-series-dark"
         theme="dark"
         lessons={hskVolumeBooks}

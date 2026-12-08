@@ -23,7 +23,7 @@ async function progressRoute(userId:string|null,configured=true){
 test('anonymous progress reads and every write action are rejected before database access',async()=>{
  const {route,calls}=await progressRoute(null);
  assert.equal((await route.GET()).status,401);
- for(const body of [{type:'step',lessonSlug:'hello',stepId:'practice'},{type:'merge',progress:{hello:['practice']}},{type:'word',action:'save',word:{hanzi:'你好'}},{type:'word',action:'remove',word:{hanzi:'你好'}}]){
+ for(const body of [{type:'visit',lessonSlug:'hello'},{type:'step',lessonSlug:'hello',stepId:'practice'},{type:'merge',progress:{hello:['practice']}},{type:'word',action:'save',word:{hanzi:'你好'}},{type:'word',action:'remove',word:{hanzi:'你好'}}]){
   const response=await route.POST(new Request('http://localhost/api/learn/progress',{method:'POST',body:JSON.stringify(body)}));assert.equal(response.status,401);
  }
  assert.ok(calls.every(c=>c.operation==='auth'));
@@ -65,4 +65,16 @@ test('the Learn layout rejects anonymous access even without middleware and pres
   else await assert.rejects(layout.default({children}),/\/sign-in\?redirect_url=%2Flearn/);
   assert.equal(authCalls,configured?1:0);
  }
+});
+
+
+test('lesson visits save only the signed-in learner bookmark and reject unknown lessons', async () => {
+ const {route,calls}=await progressRoute('learner-a');
+ const post=(body:unknown)=>route.POST(new Request('http://localhost/api/learn/progress',{method:'POST',body:JSON.stringify(body)}));
+ assert.equal((await post({type:'visit',lessonSlug:'hello',userId:'other'})).status,200);
+ const writes=calls.filter(c=>c.operation==='progress.write');
+ assert.equal(writes.length,1);
+ assert.deepEqual(writes[0].args,{create:{userId:'learner-a'},where:{userId_lessonSlug:{userId:'learner-a',lessonSlug:'hello'}}});
+ assert.equal((await post({type:'visit',lessonSlug:'unknown'})).status,404);
+ assert.equal(calls.filter(c=>c.operation==='progress.write').length,1);
 });

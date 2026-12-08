@@ -3345,3 +3345,14 @@
     transform: none;
   }
 }
+
+.learn-resume {display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1060px;margin:24px auto;padding:22px 26px;border:1px solid #c9b99d;border-radius:16px;background:#fffaf0;color:#28261f;font-family:Arial,sans-serif}
+.learn-resume p {margin:5px 0;font-size:13px;line-height:1.5}
+.learn-resume .learn-resume-label {color:#175a67;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.learn-resume h2 {margin:7px 0;font:normal 27px/1.2 Georgia,serif}
+.learn-resume a {flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 18px;border-radius:999px;background:#175a67;color:#fffaf0;font-size:14px;text-decoration:none}
+.learn-resume a:focus-visible {outline:3px solid #bd4938;outline-offset:4px}
+.learn-resume-dark {background:#211b14;border-color:#635338;color:#f6efe0}
+.learn-resume-dark .learn-resume-label {color:#dfc18e}
+.learn-resume-dark a {background:#bd4938}
+@media(max-width:650px){.learn-resume {margin:16px;flex-direction:column;align-items:stretch;padding:18px}.learn-resume h2 {font-size:24px}}

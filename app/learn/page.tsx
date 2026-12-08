@@ -1,5 +1,11 @@
 import Link from 'next/link';
+import { auth } from '@clerk/nextjs/server';
+import { isClerkConfigured, isDatabaseConfigured } from '@/lib/env-flags';
+import { prismadb } from '@/lib/prismadb';
+import { findCourseResume } from '@/lib/course-resume';
+import { ContinueLearning } from '@/components/learn/ContinueLearning';
 import {
+  allCourseLessons,
   courseTrackList,
   courseTracks,
   resolveCourseTrack,
@@ -23,19 +29,28 @@ export default async function LearnPage({
   searchParams: Promise<{ track?: string; unit?: string }>;
 }) {
   const { track: requestedTrack, unit: requestedUnit } = await searchParams;
+  const { userId } = isClerkConfigured() ? await auth() : { userId: null };
+  const rows = userId && isDatabaseConfigured() ? await prismadb.courseLessonProgress.findMany({
+    where: { userId }, select: { lessonSlug: true, completedSteps: true, updatedAt: true },
+    orderBy: [{ updatedAt: 'desc' }, { lessonSlug: 'asc' }],
+  }) : [];
+  const savedProgress = Object.fromEntries(rows.map(row => [row.lessonSlug, row.completedSteps]));
+  const resumeFor = (tracks?: string[]) => findCourseResume(rows, allCourseLessons, courseTrackList, tracks);
+
 
   if (requestedTrack === 'hsk') {
-    return <HskLevelsLanding hsk1Track={courseTracks['hsk-1']} hsk2Track={courseTracks['hsk-2']} hsk3Track={courseTracks['hsk-3']} hsk4Track={courseTracks['hsk-4']} />;
+    return <HskLevelsLanding resume={resumeFor(courseTrackList.filter(t => t.id.startsWith("hsk-")).map(t => t.id))} hsk1Track={courseTracks['hsk-1']} hsk2Track={courseTracks['hsk-2']} hsk3Track={courseTracks['hsk-3']} hsk4Track={courseTracks['hsk-4']} />;
   }
 
   const hasExplicitTrack =
     requestedTrack === 'elementary-1' || requestedTrack === 'hsk-1' || requestedTrack === 'hsk-2' || requestedTrack === 'hsk-3' || requestedTrack === 'hsk-4';
 
   if (!hasExplicitTrack) {
-    return <CourseLibraryLanding tracks={courseTrackList.filter((track) => track.id === 'elementary-1' || track.id === 'hsk-1')} />;
+    return <CourseLibraryLanding resume={resumeFor()} tracks={courseTrackList.filter((track) => track.id === 'elementary-1' || track.id === 'hsk-1')} />;
   }
 
   const activeTrack = resolveCourseTrack(requestedTrack);
+  const resume = resumeFor([activeTrack.id]);
   const isHsk = activeTrack.id !== 'elementary-1';
   const parsedUnit = requestedUnit ? Number.parseInt(requestedUnit, 10) : Number.NaN;
   const initialUnit =
@@ -68,7 +83,9 @@ export default async function LearnPage({
         </div>
       </div>
 
+      <ContinueLearning resume={resume} />
       <BookShelfHero
+        lastStudiedSlug={resume?.lastLessonSlug} initialProgress={savedProgress}
         key={`shelf-${activeTrack.id}`}
         lessons={activeTrack.lessons}
         topBadge={activeTrack.badge}

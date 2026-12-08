@@ -23,16 +23,18 @@ export async function generateMetadata({
 }
 
 export default async function LessonPage({
-  params,
+  params, searchParams,
 }: {
   params: Promise<{ slug: string }>;
+  searchParams?: Promise<{ activity?: string }>;
 }) {
+  const activity = (await searchParams)?.activity;
   const lesson = findChineseLesson((await params).slug);
   if (!lesson) notFound();
   const nextLesson = findNextChineseLesson(lesson.slug) ?? null;
   return (
     <div className="learn-page">
-      <LessonStudio lesson={lesson} nextLesson={nextLesson} />
+      <LessonStudio lesson={lesson} nextLesson={nextLesson} initialActivity={activity} />
     </div>
   );
 }

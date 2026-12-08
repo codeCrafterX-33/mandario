@@ -65,6 +65,7 @@ async function saveProgress(request: Request) {
   }
 
   const body = (await readBoundedJson(request)) as
+    | { type: "visit"; lessonSlug?: unknown }
     | { type: "step"; lessonSlug?: unknown; stepId?: unknown }
     | { type: "merge"; progress?: unknown }
     | {
@@ -78,6 +79,14 @@ async function saveProgress(request: Request) {
     return NextResponse.json({ error: "Invalid payload." }, { status: 400 });
   }
 
+  if (body.type === "visit") {
+    const lesson = typeof body.lessonSlug === "string" ? findChineseLesson(body.lessonSlug) : undefined;
+    if (!lesson) return NextResponse.json({ error: "Unknown lesson." }, { status: 404 });
+    // Record an actual lesson opening without awarding any completion stamps.
+    await mergeCourseStepsAtomic(prismadb, userId, lesson.slug, [], true);
+    return NextResponse.json({ synced: true });
+  }
+
   if (body.type === "step") {
     if (typeof body.lessonSlug !== "string" || typeof body.stepId !== "string") {
       return NextResponse.json({ error: "Invalid step payload." }, { status: 400 });
@@ -87,7 +96,7 @@ async function saveProgress(request: Request) {
       return NextResponse.json({ error: "Unknown lesson or step." }, { status: 404 });
     }
 
-    const nextSteps = await mergeCourseStepsAtomic(prismadb, userId, lesson.slug, [body.stepId]);
+    const nextSteps = await mergeCourseStepsAtomic(prismadb, userId, lesson.slug, [body.stepId], true);
 
     return NextResponse.json({ synced: true, completedSteps: nextSteps });
   }
