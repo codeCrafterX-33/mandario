@@ -175,7 +175,7 @@ function HeaderView({
     { href: "/quizzes", label: "Quizzes", icon: ListChecks },
     { href: "/vocabulary", label: "Vocabulary", icon: Layers },
     ...(account ? [
-      { href: "/profile", label: "Profile overview", icon: UserRound },
+      { href: "/profile", label: "Learning dashboard", icon: UserRound },
       { href: "/profile/progress", label: "Your progress", icon: BarChart3 },
       { href: "/profile/review", label: "Review queue", icon: ListChecks },
       { href: "/profile/settings", label: "Account settings", icon: Settings },
