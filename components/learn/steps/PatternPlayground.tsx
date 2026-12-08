@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { SelectField } from "@/components/ui/SelectField";
 
 import type { LessonPattern } from "@/lib/chinese-course-types";
 import { renderPatternSentence } from "@/lib/chinese-course-exercises";
@@ -26,24 +27,18 @@ export function PatternPlayground({ pattern }: { pattern: LessonPattern }) {
       <div className="learn-date">
         {pattern.slots.map((slot) => (
           <div className="learn-slot-group" key={slot.id}>
-            <label>
-              {slot.label}
-              <select
-                value={selections[slot.id] ?? 0}
-                onChange={(e) =>
-                  setSelections((prev) => ({
-                    ...prev,
-                    [slot.id]: Number(e.target.value),
-                  }))
-                }
-              >
-                {slot.options.map((option, idx) => (
-                  <option key={`${slot.id}-${option.zh}`} value={idx}>
-                    {option.zh} ({option.pinyin})
-                  </option>
-                ))}
-              </select>
-            </label>
+            <SelectField
+              label={slot.label}
+              name={slot.id}
+              value={String(selections[slot.id] ?? 0)}
+              onValueChange={(value) =>
+                setSelections((prev) => ({ ...prev, [slot.id]: Number(value) }))
+              }
+              options={slot.options.map((option, index) => ({
+                value: String(index),
+                label: `${option.zh} (${option.pinyin})`,
+              }))}
+            />
             {slot.suffix && (
               <span className="learn-slot-suffix">
                 <RubyText text={slot.suffix} />

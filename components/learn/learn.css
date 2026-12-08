@@ -1359,6 +1359,8 @@
 }
 
 .learn-date {
+  --select-accent: #175a67;
+  --select-active-bg: #e0eeeb;
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
@@ -1373,21 +1375,21 @@
   display: flex;
   align-items: flex-end;
   gap: 10px;
+  max-width: 100%;
 }
 
-.learn-date label {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 13px;
+.learn-slot-group > div {
+  min-width: 0;
 }
 
-.learn-date select {
-  font-size: 20px;
-  padding: 11px 12px;
-  border: 1px solid #9aaba9;
-  border-radius: 8px;
-  background: white;
+.learn-date button[role="combobox"] {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .learn-slot-group {
+    width: 100%;
+  }
 }
 
 .learn-slot-suffix {
