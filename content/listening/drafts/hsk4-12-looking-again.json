@@ -1,0 +1,126 @@
+{
+  "title": "Looking again",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-seeing-with-care",
+  "audioKey": "dialogue:hsk4-12-looking-again",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "对于这幅画，你第一眼有什么感觉？我只看到几条线，觉得作者画得太简单了。",
+      "duì yú zhè fú huà ， nǐ dì yī yǎn yǒu shén me gǎn jué ？ wǒ zhī kàn dào jǐ tiáo xiàn ， jué de zuò zhě huà dé tài jiǎn dān le 。",
+      "What was your first impression of this painting? I only saw a few lines and thought it was too simple."
+    ],
+    [
+      "Chen",
+      "我的感觉正好相反。我走近以后才发现，线条旁边其实有很多小小的船。",
+      "wǒ de gǎn jué zhèng hǎo xiāng fǎn 。 wǒ zǒu jìn yǐ hòu cái fā xiàn ， xiàn tiáo páng biān qí shí yǒu hěn duō xiǎo xiǎo de chuán 。",
+      "I felt just the opposite. Only when I got closer did I notice lots of little boats beside the lines."
+    ],
+    [
+      "Lin",
+      "真的。我刚才看得太快了。不过为什么每条船上画的人都朝着一个方向？",
+      "zhēn de 。 wǒ gāng cái kàn dé tài kuài le 。 bú guò wèi shén me měi tiáo chuán shàng huà de rén dōu cháo zhe yí gè fāng xiàng ？",
+      "You’re right. I looked too quickly. Why is everyone in the boats facing the same direction?"
+    ],
+    [
+      "Chen",
+      "下面的说明说，那边是早上的太阳。作者小时候常坐船去学校，并且每天都从这里经过。",
+      "xià miàn de shuō míng shuō ， nà biān shì zǎo shàng de tài yáng 。 zuò zhě xiǎo shí hòu cháng zuò chuán qù xué xiào ， bìng qiě měi tiān dōu cóng zhè lǐ jīng guò 。",
+      "The description says the morning sun is in that direction. The artist went to school by boat and passed this spot every day."
+    ],
+    [
+      "Lin",
+      "怪不得。我觉得这些船看起来差不多，仔细看却发现条条都不一样。",
+      "guài bù dé 。 wǒ jué de zhè xiē chuán kàn qǐ lái chà bù duō ， zǐ xì kàn què fā xiàn tiáo tiáo dōu bù yí yàng 。",
+      "That explains it. The boats all looked the same to me, but on closer inspection every one is different."
+    ],
+    [
+      "Chen",
+      "对。老师说再熟悉的东西，多看一会儿也可能发现新细节。这幅画让我想起了那句话。",
+      "duì 。 lǎo shī shuō zài shú xī de dōng xī ， duō kàn yí huì er yě kě néng fā xiàn xīn xì jié 。 zhè fú huà ràng wǒ xiǎng qǐ le nà jù huà 。",
+      "Yes. Our teacher says even with familiar things, you might notice new details if you look a little longer. This painting reminded me of that."
+    ],
+    [
+      "Lin",
+      "那我们到对面再看看吧。这里的人越来越多，在这儿站着会影响别人。",
+      "nà wǒ men dào duì miàn zài kàn kàn ba 。 zhè lǐ de rén yuè lái yuè duō ， zài zhè ér zhàn zhe huì yǐng xiǎng bié rén 。",
+      "Let’s look again from across the room. It’s getting crowded, and standing here will get in people’s way."
+    ],
+    [
+      "Chen",
+      "好。等看完，我想在本子上写下第一眼和第二眼的感觉，下次拿来跟同学讨论。",
+      "hǎo 。 děng kàn wán ， wǒ xiǎng zài běn zǐ shàng xiě xià dì yī yǎn hé dì èr yǎn de gǎn jué ， xià cì ná lái gēn tóng xué tǎo lùn 。",
+      "Sure. When we’re done, I’d like to write down both impressions and discuss them with classmates next time."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 1,
+      "answer": 1,
+      "prompt": "陈走近以后看到了什么？",
+      "options": [
+        "很多树。",
+        "很多小船。",
+        "几个人的名字。"
+      ],
+      "cue": "听陈说线条旁边有什么。"
+    },
+    {
+      "line": 3,
+      "answer": 0,
+      "prompt": "How did the artist get to school as a child?",
+      "options": [
+        "By boat.",
+        "On foot.",
+        "By bicycle."
+      ],
+      "cue": "Listen to the description."
+    },
+    {
+      "line": 4,
+      "answer": 2,
+      "prompt": "仔细看以后，林觉得船怎么样？",
+      "options": [
+        "全都一样。",
+        "太大了。",
+        "每条都不一样。"
+      ],
+      "cue": "听林比较前后两次看到的东西。"
+    },
+    {
+      "line": 6,
+      "answer": 1,
+      "prompt": "Why does Lin suggest moving?",
+      "options": [
+        "The museum is closing.",
+        "Their spot is getting crowded.",
+        "The painting is being moved."
+      ],
+      "cue": "Listen for how staying there affects others."
+    },
+    {
+      "line": 7,
+      "answer": 0,
+      "prompt": "陈最后想写下什么？",
+      "options": [
+        "两次看画的感觉。",
+        "同学的名字。",
+        "画家的上学路线。"
+      ],
+      "cue": "听陈说想用本子记什么。"
+    }
+  ],
+  "intentCues": [
+    "Ask for a first impression.",
+    "Offer a different interpretation.",
+    "Notice a detail and ask about it.",
+    "Explain what the label says.",
+    "Compare what you saw at first and later.",
+    "Connect the scene with a lesson.",
+    "Suggest moving and explain why.",
+    "Say how you’ll record your impressions."
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

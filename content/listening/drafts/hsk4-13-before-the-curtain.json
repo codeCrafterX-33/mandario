@@ -1,0 +1,126 @@
+{
+  "title": "Before the curtain",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-tradition-and-taste",
+  "audioKey": "dialogue:hsk4-13-before-the-curtain",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "你买到今晚的京剧票了吗？我刚看了一下，七点那场已经没有座位了。",
+      "nǐ mǎi dào jīn wǎn de jīng jù piào le ma ？ wǒ gāng kàn le yí xià ， qī diǎn nà chǎng yǐ jīng méi yǒu zuò wèi le 。",
+      "Did you get tickets for tonight’s opera? The seven o’clock show is sold out."
+    ],
+    [
+      "Chen",
+      "买到了，不过是八点的。演出大概一个小时，结束以后还有地铁。",
+      "mǎi dào le ， bú guò shì bā diǎn de 。 yǎn chū dà gài yí gè xiǎo shí ， jié shù yǐ hòu hái yǒu dì tiě 。",
+      "Yes, for eight. It lasts about an hour, and the subway will still be running afterwards."
+    ],
+    [
+      "Lin",
+      "太好了。你平时常看京剧吗？我只在电视上看过，没去过剧场。",
+      "tài hǎo le 。 nǐ píng shí cháng kàn jīng jù ma ？ wǒ zhī zài diàn shì shàng kàn guò ， méi qù guò jù chǎng 。",
+      "Great. Do you watch opera often? I’ve only seen it on TV."
+    ],
+    [
+      "Chen",
+      "我偶尔跟爷爷去看。今晚的故事由他最喜欢的演员来演，可惜他在外地。",
+      "wǒ ǒu ěr gēn yé ye qù kàn 。 jīn wǎn de gù shì yóu tā zuì xǐ huan de yǎn yuán lái yǎn ， kě xī tā zài wài dì 。",
+      "I sometimes go with Grandpa. His favorite performer is in tonight’s show, but he’s out of town."
+    ],
+    [
+      "Lin",
+      "那咱们早点儿去吧。听说开场以前，老师会向观众介绍故事和演员的动作。",
+      "nà zán men zǎo diǎn ér qù ba 。 tīng shuō kāi chǎng yǐ qián ， lǎo shī huì xiàng guān zhòng jiè shào gù shì hé yǎn yuán de dòng zuò 。",
+      "Let’s go early. I heard there’s an introduction to the story and gestures before the show."
+    ],
+    [
+      "Chen",
+      "对，介绍七点半开始。我们先在剧场门口见，再一起进去找位置。",
+      "duì ， jiè shào qī diǎn bàn kāi shǐ 。 wǒ men xiān zài jù chǎng mén kǒu jiàn ， zài yì qǐ jìn qù zhǎo wèi zhì 。",
+      "Right, it starts at seven thirty. Let’s meet outside and find our seats together."
+    ],
+    [
+      "Lin",
+      "好。我想先听介绍。要是听不懂演员唱什么，至少知道他们在讲谁的故事。",
+      "hǎo 。 wǒ xiǎng xiān tīng jiè shào 。 yào shi tīng bù dǒng yǎn yuán chàng shén me ， zhì shǎo zhī dào tā men zài jiǎng shuí de gù shì 。",
+      "Okay. If I can’t follow the singing, at least I’ll know whose story it is."
+    ],
+    [
+      "Chen",
+      "行。看完以后我们可以写几句话发给爷爷，让他也知道今晚演得怎么样。",
+      "xíng 。 kàn wán yǐ hòu wǒ men kě yǐ xiě jǐ jù huà fā gěi yé ye ， ràng tā yě zhī dào jīn wǎn yǎn dé zěn me yàng 。",
+      "Sure. Afterwards we can message Grandpa and tell him how the show was."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 0,
+      "answer": 0,
+      "prompt": "哪场已经没座位了？",
+      "options": [
+        "七点的。",
+        "八点的。",
+        "九点的。"
+      ],
+      "cue": "听林刚查到的消息。"
+    },
+    {
+      "line": 1,
+      "answer": 1,
+      "prompt": "How long is the show?",
+      "options": [
+        "Half an hour.",
+        "About an hour.",
+        "Two hours."
+      ],
+      "cue": "Listen to Chen’s estimate."
+    },
+    {
+      "line": 3,
+      "answer": 2,
+      "prompt": "陈偶尔跟谁去看京剧？",
+      "options": [
+        "同学。",
+        "老师。",
+        "爷爷。"
+      ],
+      "cue": "听陈说平时和谁去。"
+    },
+    {
+      "line": 5,
+      "answer": 0,
+      "prompt": "When does the introduction start?",
+      "options": [
+        "Seven thirty.",
+        "Eight.",
+        "Eight thirty."
+      ],
+      "cue": "Separate the introduction from the show."
+    },
+    {
+      "line": 7,
+      "answer": 1,
+      "prompt": "看完以后，他们打算做什么？",
+      "options": [
+        "买第二天的票。",
+        "给爷爷发消息。",
+        "去找演员。"
+      ],
+      "cue": "听陈最后的建议。"
+    }
+  ],
+  "intentCues": [
+    "Ask about tickets.",
+    "Confirm the time and travel plan.",
+    "Ask about experience.",
+    "Say who usually joins you.",
+    "Suggest arriving early and explain.",
+    "Confirm the earlier time.",
+    "Explain why the introduction helps.",
+    "Suggest sharing the experience."
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

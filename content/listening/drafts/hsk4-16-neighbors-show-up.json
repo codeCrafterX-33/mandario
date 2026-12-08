@@ -1,0 +1,126 @@
+{
+  "title": "Neighbors show up",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-everyday-kindness",
+  "audioKey": "dialogue:hsk4-16-neighbors-show-up",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "明天的社区活动到底还办不办？风这么大，恐怕没法在外面摆桌子。",
+      "míng tiān de shè qū huó dòng dào dǐ hái bàn bu bàn ？ fēng zhè me dà ， kǒng pà méi fǎ zài wài miàn bǎi zhuō zi 。",
+      "Is tomorrow’s community event still happening? It’s so windy that we probably can’t set up outside."
+    ],
+    [
+      "Chen",
+      "我刚问了房东。他说活动还办，但是改到一楼的房间里了。",
+      "wǒ gāng wèn le fáng dōng 。 tā shuō huó dòng hái bàn ， dàn shì gǎi dào yī lóu de fáng jiān lǐ le 。",
+      "I just asked the landlord. It’s still on, but it’s been moved to the room on the ground floor."
+    ],
+    [
+      "Lin",
+      "那太好了。我们现在还缺什么？我可以提前过去帮忙。",
+      "nà tài hǎo le 。 wǒ men xiàn zài hái quē shén me ？ wǒ kě yǐ tí qián guò qù bāng máng 。",
+      "That’s good. What do we still need? I can go early to help."
+    ],
+    [
+      "Chen",
+      "还缺八把椅子。楼上的师傅说可以借给我们，不过得在六点前去拿。",
+      "hái quē bā bǎ yǐ zǐ 。 lóu shàng de shī fu shuō kě yǐ jiè gěi wǒ men ， bú guò dé zài liù diǎn qián qù ná 。",
+      "We’re still eight chairs short. The neighbor upstairs can lend us some, but we must pick them up before six."
+    ],
+    [
+      "Lin",
+      "我五点下班，来得及。拿我上次搬家来说，多亏这些邻居帮忙，我才敢一个人搬那么多东西。",
+      "wǒ wǔ diǎn xià bān ， lái de jí 。 ná wǒ shàng cì bān jiā lái shuō ， duō kuī zhè xiē lín jū bāng máng ， wǒ cái gǎn yí gè rén bān nà me duō dōng xī 。",
+      "I finish work at five, so I can make it. When I moved, these neighbors helped so much that I felt able to handle it."
+    ],
+    [
+      "Chen",
+      "他们可热心了。你去拿椅子的时候，我先把房间的门打开，再把桌子摆好。",
+      "tā men kě rè xīn le 。 nǐ qù ná yǐ zi de shí hòu ， wǒ xiān bǎ fáng jiān de mén dǎ kāi ， zài bǎ zhuō zi bǎi hǎo 。",
+      "They really are helpful. While you collect the chairs, I’ll open the room and set up the tables."
+    ],
+    [
+      "Lin",
+      "行。那明天几点开始？我还答应带隔壁的小朋友一起过来。",
+      "xíng 。 nà míng tiān jǐ diǎn kāi shǐ ？ wǒ hái dā ying dài gé bì de xiǎo péng yǒu yì qǐ guò lái 。",
+      "Okay. When does it start tomorrow? I promised to bring the child next door along."
+    ],
+    [
+      "Chen",
+      "下午三点。你们两点半来吧，我可以先带他看看我们准备的东西。",
+      "xià wǔ sān diǎn 。 nǐ men liǎng diǎn bàn lái ba ， wǒ kě yǐ xiān dài tā kàn kàn wǒ men zhǔn bèi de dōng xī 。",
+      "Three in the afternoon. Come at two thirty and I’ll show him what we’ve prepared."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 1,
+      "answer": 1,
+      "prompt": "活动改到哪儿了？",
+      "options": [
+        "楼外。",
+        "一楼的房间。",
+        "附近的学校。"
+      ],
+      "cue": "听陈说新的活动地点。"
+    },
+    {
+      "line": 3,
+      "answer": 0,
+      "prompt": "How many chairs do they still need?",
+      "options": [
+        "Eight.",
+        "Five.",
+        "Six."
+      ],
+      "cue": "Listen for the number missing."
+    },
+    {
+      "line": 3,
+      "answer": 2,
+      "prompt": "他们几点前要拿椅子？",
+      "options": [
+        "三点。",
+        "五点。",
+        "六点。"
+      ],
+      "cue": "听借椅子的时间要求。"
+    },
+    {
+      "line": 5,
+      "answer": 1,
+      "prompt": "What will Chen do while Lin gets the chairs?",
+      "options": [
+        "Call the landlord again.",
+        "Open the room and set up tables.",
+        "Bring a neighbor’s child."
+      ],
+      "cue": "Listen for the two jobs Chen offers to do."
+    },
+    {
+      "line": 7,
+      "answer": 0,
+      "prompt": "活动几点开始？",
+      "options": [
+        "下午三点。",
+        "下午两点半。",
+        "下午六点。"
+      ],
+      "cue": "区分开始时间和建议到达的时间。"
+    }
+  ],
+  "intentCues": [
+    "Ask whether the event is going ahead.",
+    "Report the change of venue.",
+    "Offer help and ask what is missing.",
+    "Explain the need and deadline.",
+    "Offer to collect them and recall past help.",
+    "Divide up the work.",
+    "Ask the start time and mention a promise.",
+    "Give two times and explain the earlier one."
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

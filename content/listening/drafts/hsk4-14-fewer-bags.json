@@ -1,0 +1,126 @@
+{
+  "title": "Fewer bags",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-caring-for-earth",
+  "audioKey": "dialogue:hsk4-14-fewer-bags",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "你买了这么多菜，怎么一个塑料袋都没拿？",
+      "nǐ mǎi le zhè me duō cài ， zěn me yí gè sù liào dài dōu méi ná ？",
+      "You bought all these vegetables without taking a plastic bag?"
+    ],
+    [
+      "Chen",
+      "我带了两个布袋。大的装菜，小的装水果，两个就够了。",
+      "wǒ dài le liǎng gè bù dài 。 dà de zhuāng cài ， xiǎo de zhuāng shuǐ guǒ ， liǎng gè jiù gòu le 。",
+      "I brought two cloth bags. The big one holds vegetables and the small one holds fruit."
+    ],
+    [
+      "Lin",
+      "我每次想带布袋，到了店里才发现自己又忘了。你有什么办法吗？",
+      "wǒ měi cì xiǎng dài bù dài ， dào le diàn lǐ cái fā xiàn zì jǐ yòu wàng le 。 nǐ yǒu shén me bàn fǎ ma ？",
+      "I keep forgetting my bag until I get to the store. What works for you?"
+    ],
+    [
+      "Chen",
+      "我把布袋放在门边。既然每天都要拿钥匙，就把它们放在一起。",
+      "wǒ bǎ bù dài fàng zài mén biān 。 jì rán měi tiān dōu yào ná yào shi ， jiù bǎ tā men fàng zài yì qǐ 。",
+      "I leave the bags by the door. Since I pick up my keys every day, I keep them together."
+    ],
+    [
+      "Lin",
+      "这个办法好。我家里还积了不少空瓶什么的，一直不知道该放在哪儿。",
+      "zhè ge bàn fǎ hǎo 。 wǒ jiā lǐ hái jī le bù shǎo kōng píng shén me de ， yì zhí bù zhī dào gāi fàng zài nǎ ér 。",
+      "Good idea. I’ve accumulated empty bottles and things and don’t know where to put them."
+    ],
+    [
+      "Chen",
+      "楼下有专门放空瓶的桶，星期六上午还有人教大家怎么分。",
+      "lóu xià yǒu zhuān mén fàng kōng píng de tǒng ， xīng qī liù shàng wǔ hái yǒu rén jiào dà jiā zěn me fēn 。",
+      "There’s a bin downstairs for empty bottles, and on Saturday morning someone will show people how to sort things."
+    ],
+    [
+      "Lin",
+      "那我先把家里的空瓶洗干净，星期六带下去。纸盒也能一起带吗？",
+      "nà wǒ xiān bǎ jiā lǐ de kōng píng xǐ gān jìng ， xīng qī liù dài xià qù 。 zhǐ hé yě néng yì qǐ dài ma ？",
+      "I’ll rinse my bottles and take them down Saturday. Can I bring cardboard boxes too?"
+    ],
+    [
+      "Chen",
+      "可以，不过先把纸盒放平。我们俩一起去吧，我也有几个要拿下去。",
+      "kě yǐ ， bú guò xiān bǎ zhǐ hé fàng píng 。 wǒ men liǎ yì qǐ qù ba ， wǒ yě yǒu jǐ gè yào ná xià qù 。",
+      "Yes, but flatten the boxes first. Let’s go together. I have some to take down too."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 1,
+      "answer": 1,
+      "prompt": "陈用小布袋装什么？",
+      "options": [
+        "菜。",
+        "水果。",
+        "空瓶。"
+      ],
+      "cue": "听陈怎么分两个袋子。"
+    },
+    {
+      "line": 2,
+      "answer": 2,
+      "prompt": "What often happens to Lin?",
+      "options": [
+        "The store runs out of bags.",
+        "Lin loses the keys.",
+        "Lin forgets the cloth bag."
+      ],
+      "cue": "Listen for what Lin finds out at the store."
+    },
+    {
+      "line": 3,
+      "answer": 0,
+      "prompt": "陈把布袋放在哪儿？",
+      "options": [
+        "门边。",
+        "厨房。",
+        "店里。"
+      ],
+      "cue": "听陈说钥匙和袋子放在哪里。"
+    },
+    {
+      "line": 5,
+      "answer": 1,
+      "prompt": "When is the sorting demonstration?",
+      "options": [
+        "Friday evening.",
+        "Saturday morning.",
+        "Sunday afternoon."
+      ],
+      "cue": "Listen for when someone will teach them."
+    },
+    {
+      "line": 7,
+      "answer": 2,
+      "prompt": "纸盒要怎么准备？",
+      "options": [
+        "用水洗。",
+        "放进布袋。",
+        "先放平。"
+      ],
+      "cue": "听陈说带下去以前要做什么。"
+    }
+  ],
+  "intentCues": [
+    "Ask about a shopping choice.",
+    "Explain what you brought.",
+    "Describe a problem and ask for advice.",
+    "Describe a practical habit.",
+    "Mention another problem.",
+    "Give a place and time.",
+    "Say what you’ll do and ask about another item.",
+    "Explain preparation and offer to join."
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

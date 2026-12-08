@@ -1,0 +1,126 @@
+{
+  "title": "One small step",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-guiding-young-learners",
+  "audioKey": "dialogue:hsk4-15-one-small-step",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "我妹妹做填空题的时候又抄错了数字。我刚才差点儿就批评她了。",
+      "wǒ mèi mei zuò tián kōng tí de shí hòu yòu chāo cuò le shù zì 。 wǒ gāng cái chà diǎn ér jiù pī píng tā le 。",
+      "My sister copied a number wrong during a fill-in exercise again. I nearly scolded her."
+    ],
+    [
+      "Chen",
+      "先别急着批评。你有没有问她，究竟是不会做，还是写得太快？",
+      "xiān bié jí zhe pī píng 。 nǐ yǒu méi yǒu wèn tā ， jiū jìng shì bú huì zuò ， hái shì xiě dé tài kuài ？",
+      "Don’t rush to criticize. Did you ask if she didn’t understand or just wrote too fast?"
+    ],
+    [
+      "Lin",
+      "她说她会算，只是急着做完去玩，答案一写完就没再看。",
+      "tā shuō tā huì suàn ， zhǐ shì jí zhe zuò wán qù wán ， dá àn yì xiě wán jiù méi zài kàn 。",
+      "She said she knew the calculation but hurried to finish and play, so she never looked back at her answers."
+    ],
+    [
+      "Chen",
+      "那我想起来一个办法。让她每做完三道题，就停一下，看看题目上的数字和自己写的是不是一样。",
+      "nà wǒ xiǎng qǐ lái yí gè bàn fǎ 。 ràng tā měi zuò wán sān dào tí ， jiù tíng yí xià ， kàn kàn tí mù shàng de shù zì hé zì jǐ xiě de shì bu shì yí yàng 。",
+      "That reminds me of a method. Have her stop after every three questions to compare the numbers in the questions with what she wrote."
+    ],
+    [
+      "Lin",
+      "三道题听起来不多。要是我让她做完一整页再检查，她肯定觉得麻烦。",
+      "sān dào tí tīng qǐ lái bù duō 。 yào shi wǒ ràng tā zuò wán yì zhěng yè zài jiǎn chá ， tā kěn dìng jué de má fán 。",
+      "Three questions sounds manageable. If I ask her to check a whole page at once, she’ll find it a pain."
+    ],
+    [
+      "Chen",
+      "对。刚开始每天练十分钟左右就行。她发现了自己的错误，你要记得表扬她。",
+      "duì 。 gāng kāi shǐ měi tiān liàn shí fēn zhōng zuǒ yòu jiù xíng 。 tā fā xiàn le zì jǐ de cuò wù ， nǐ yào jì de biǎo yáng tā 。",
+      "Exactly. About ten minutes a day is fine at first. Remember to praise her when she finds her own mistake."
+    ],
+    [
+      "Lin",
+      "我明白了。今天我陪她做前面几题，后面的让她自己来。",
+      "wǒ míng bái le 。 jīn tiān wǒ péi tā zuò qián miàn jǐ tí ， hòu miàn de ràng tā zì jǐ lái 。",
+      "I get it. Today I’ll do the first few with her, then let her do the rest herself."
+    ],
+    [
+      "Chen",
+      "这样好。千万别替她改答案，让她自己弄清楚错在哪儿。",
+      "zhè yàng hǎo 。 qiān wàn bié tì tā gǎi dá àn ， ràng tā zì jǐ nòng qīng chǔ cuò zài nǎ ér 。",
+      "Good. Make sure you don’t fix her answers for her. Let her work out where she went wrong."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 2,
+      "answer": 0,
+      "prompt": "妹妹为什么抄错数字？",
+      "options": [
+        "写得太急。",
+        "她不会算。",
+        "题目印错了。"
+      ],
+      "cue": "听林说妹妹想快点去做什么。"
+    },
+    {
+      "line": 3,
+      "answer": 1,
+      "prompt": "How often should she stop to check?",
+      "options": [
+        "After each page.",
+        "After every three questions.",
+        "At the end of the week."
+      ],
+      "cue": "Listen for the number of questions."
+    },
+    {
+      "line": 5,
+      "answer": 2,
+      "prompt": "每天开始练多久？",
+      "options": [
+        "一个小时。",
+        "半个小时。",
+        "十分钟左右。"
+      ],
+      "cue": "听陈给的时间。"
+    },
+    {
+      "line": 6,
+      "answer": 1,
+      "prompt": "Which questions will Lin help with?",
+      "options": [
+        "All of them.",
+        "The first few.",
+        "Only the final one."
+      ],
+      "cue": "Listen to how Lin divides the work."
+    },
+    {
+      "line": 7,
+      "answer": 0,
+      "prompt": "陈特别提醒林不要做什么？",
+      "options": [
+        "替妹妹改答案。",
+        "表扬妹妹。",
+        "让妹妹检查。"
+      ],
+      "cue": "听千万别后面的动作。"
+    }
+  ],
+  "intentCues": [
+    "Describe a mistake and your reaction.",
+    "Suggest checking the cause.",
+    "Explain what happened.",
+    "Suggest a checking routine.",
+    "Explain why a small step helps.",
+    "Set a practice duration and encourage praise.",
+    "Plan how to help.",
+    "Explain what the learner should do herself."
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

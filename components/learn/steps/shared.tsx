@@ -1,6 +1,8 @@
 "use client";
 
-import { createContext, useContext } from "react";
+import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { ChevronDown, Volume2 } from "lucide-react";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
 import {
   annotateChineseWithPinyin,
@@ -49,8 +51,38 @@ export function Voice({
 }) {
   const trackId = useCourseTrackId();
   const audioUrl = resolveCourseAudioUrl(text, role, trackId);
-  return (
-    <div className="learn-voice">
+  const [mobile, setMobile] = useState(false);
+  const [minimized, setMinimized] = useState(false);
+  const panelId = useId();
+  const minimizeButton = useRef<HTMLButtonElement>(null);
+  const reopenButton = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    const query = window.matchMedia('(max-width: 650px)');
+    const update = () => setMobile(query.matches);
+    update();
+    query.addEventListener('change', update);
+    return () => query.removeEventListener('change', update);
+  }, []);
+
+  function toggleMinimized(next: boolean) {
+    setMinimized(next);
+    requestAnimationFrame(() => {
+      (next ? reopenButton : minimizeButton).current?.focus({ preventScroll: true });
+    });
+  }
+
+  // Keep the player mounted while collapsed so audio, speed and counts survive.
+  const panel = (
+    <div className="learn-voice" id={panelId} inert={mobile && minimized} aria-hidden={mobile && minimized ? true : undefined}>
+      {mobile && <div className="learn-voice-heading">
+        <span>Mandarin audio</span>
+        <button ref={minimizeButton} type="button" className="learn-voice-minimize"
+          aria-label="Minimize audio player" aria-controls={panelId} aria-expanded={!minimized}
+          onClick={() => toggleMinimized(true)}>
+          <ChevronDown size={20} aria-hidden="true" />
+        </button>
+      </div>}
       <AudioPromptPlayer audioUrl={audioUrl} speechText={text} label={label} />
       <small>
         {audioUrl
@@ -59,6 +91,20 @@ export function Voice({
       </small>
     </div>
   );
+
+  // A portal keeps the corner button anchored to the viewport even inside
+  // animated lesson panels. Desktop retains the existing inline player.
+  return mobile ? createPortal(
+    <div className={`learn-mobile-audio${minimized ? ' is-minimized' : ''}`}>
+      {panel}
+      <button ref={reopenButton} type="button" className="learn-voice-reopen"
+        aria-label="Open audio player" aria-controls={panelId} aria-expanded={!minimized}
+        aria-hidden={!minimized ? true : undefined} tabIndex={minimized ? 0 : -1}
+        onClick={() => toggleMinimized(false)}>
+        <Volume2 size={24} aria-hidden="true" />
+      </button>
+    </div>, document.body,
+  ) : panel;
 }
 
 export function TonePinyin({

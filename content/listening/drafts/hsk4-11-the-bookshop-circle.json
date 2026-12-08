@@ -1,0 +1,126 @@
+{
+  "title": "The bookshop circle",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-reading-with-depth",
+  "audioKey": "dialogue:hsk4-11-the-bookshop-circle",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "你连午饭都顾不上吃，还在读那本小说吗？",
+      "nǐ lián wǔ fàn dōu gù bú shàng chī ， hái zài dú nà běn xiǎo shuō ma ？",
+      "You’re still reading that novel? You haven’t even stopped for lunch."
+    ],
+    [
+      "Chen",
+      "我只剩最后十页了。作者一边写一家人的生活，同时也写那座城市的历史。",
+      "wǒ zhī shèng zuì hòu shí yè le 。 zuò zhě yì biān xiě yì jiā rén de shēng huó ， tóng shí yě xiě nà zuò chéng shì de lì shǐ 。",
+      "I have only ten pages left. The author follows a family’s life while also telling the city’s history."
+    ],
+    [
+      "Lin",
+      "我上次借过这本，然而第一章人物太多，我没读下去。",
+      "wǒ shàng cì jiè guò zhè běn ， rán ér dì yī zhāng rén wù tài duō ， wǒ méi dú xià qù 。",
+      "I borrowed it once, but there were so many characters in chapter one that I stopped."
+    ],
+    [
+      "Chen",
+      "我也觉得有点儿复杂，所以在笔记本上写下了人物的名字。后来就容易多了。",
+      "wǒ yě jué de yǒu diǎn er fù zá ， suǒ yǐ zài bǐ jì běn shàng xiě xià le rén wù de míng zì 。 hòu lái jiù róng yì duō le 。",
+      "I found it complicated too, so I wrote the characters’ names in a notebook. It got much easier."
+    ],
+    [
+      "Lin",
+      "下周末书店有交流会。听说连作者本人也会来，不过今天不报名，恐怕就没座位了。",
+      "xià zhōu mò shū diàn yǒu jiāo liú huì 。 tīng shuō lián zuò zhě běn rén yě huì lái ， bú guò jīn tiān bú bào míng ， kǒng pà jiù méi zuò wèi le 。",
+      "The bookshop has a discussion next weekend. Even the author is coming, but if we don’t register today, we may lose our seats."
+    ],
+    [
+      "Chen",
+      "无论那天多忙，我都想去。我想问她为什么故事最后没有写父亲去了哪里。",
+      "wú lùn nà tiān duō máng ， wǒ dōu xiǎng qù 。 wǒ xiǎng wèn tā wèi shén me gù shì zuì hòu méi yǒu xiě fù qīn qù le nǎ lǐ 。",
+      "However busy I am that day, I want to go. I’d like to ask why she never reveals where the father went."
+    ],
+    [
+      "Lin",
+      "那你先别告诉我结尾。交流会是下午三点开始，咱们两点半在书店门口见吧。",
+      "nà nǐ xiān bié gào sù wǒ jié wěi 。 jiāo liú huì shì xià wǔ sān diǎn kāi shǐ ， zán men liǎng diǎn bàn zài shū diàn mén kǒu jiàn ba 。",
+      "Don’t tell me the ending yet. The discussion starts at three. Let’s meet outside at two thirty."
+    ],
+    [
+      "Chen",
+      "行。我把笔记带过去，你可以先看看前两章的人物，读的时候就不会弄混了。",
+      "xíng 。 wǒ bǎ bǐ jì dài guò qù ， nǐ kě yǐ xiān kàn kàn qián liǎng zhāng de rén wù ， dú de shí hòu jiù bú huì nòng hùn le 。",
+      "Sure. I’ll bring my notes so you can look at the characters from the first two chapters and keep them straight."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 1,
+      "answer": 1,
+      "prompt": "小说除了家庭生活还写了什么？",
+      "options": [
+        "学校的新闻。",
+        "城市的历史。",
+        "比赛的规则。"
+      ],
+      "cue": "听陈概括内容。"
+    },
+    {
+      "line": 2,
+      "answer": 0,
+      "prompt": "Why did Lin stop reading?",
+      "options": [
+        "There were too many characters.",
+        "The book was too long.",
+        "The library closed."
+      ],
+      "cue": "Listen for the problem in chapter one."
+    },
+    {
+      "line": 3,
+      "answer": 2,
+      "prompt": "陈怎么记住人物？",
+      "options": [
+        "问作者。",
+        "听广播。",
+        "把名字写下来。"
+      ],
+      "cue": "听陈说笔记本的用处。"
+    },
+    {
+      "line": 4,
+      "answer": 1,
+      "prompt": "When should they register?",
+      "options": [
+        "Next weekend.",
+        "Today.",
+        "After the event."
+      ],
+      "cue": "Listen for the deadline."
+    },
+    {
+      "line": 6,
+      "answer": 0,
+      "prompt": "他们几点见面？",
+      "options": [
+        "两点半。",
+        "三点。",
+        "三点半。"
+      ],
+      "cue": "注意见面和活动开始是两个时间。"
+    }
+  ],
+  "intentCues": [
+    "Notice how absorbed your friend is.",
+    "Explain what the book is about.",
+    "Explain why you stopped reading.",
+    "Share a reading strategy.",
+    "Invite your friend and explain the deadline.",
+    "Say what you want to ask the author.",
+    "Arrange when and where to meet.",
+    "Offer to share your notes."
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}
