@@ -82,7 +82,7 @@
       "hanzi": "你",
       "pinyin": "nǐ",
       "pos": "pron.",
-      "meaning": "you (everyday)",
+      "meaning": "you (standard form)",
       "hint": "Use with peers, classmates, and friends.",
       "example": {
         "zh": "你叫什么名字？",
@@ -94,7 +94,7 @@
       "hanzi": "您",
       "pinyin": "nín",
       "pos": "pron.",
-      "meaning": "you (polite / respectful)",
+      "meaning": "you (respectful form)",
       "hint": "2nd tone. 你 over 心 (heart) — use for elders, teachers, and hosts.",
       "example": {
         "zh": "您好！谢谢您。",
@@ -389,7 +389,7 @@
           {
             "zh": "您",
             "pinyin": "nín",
-            "en": "you (polite)"
+            "en": "you (respectful form)"
           }
         ]
       }

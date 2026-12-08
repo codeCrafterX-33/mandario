@@ -61,8 +61,7 @@ export function SavedWordsDeck({
           </div>
         </div>
         <p className="learn-wordbank-empty-copy">
-          Tap <strong>☆</strong> on any Word Pocket flashcard or tap any underlined word inside a
-          lesson dialogue to save words into your personal review deck here.
+          Save words from lesson cards, Listening Lab, or Vocabulary Studio to review them here.
         </p>
       </section>
     );

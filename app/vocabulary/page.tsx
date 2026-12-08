@@ -6,6 +6,7 @@ import { courseTracks, type CourseTrackId } from "@/lib/chinese-course";
 import {
   buildCourseVocabularyEntries,
   getCourseLessonDecks,
+  getCourseVocabularyGlosses,
   parseVocabularyQuery,
 } from "@/lib/course-vocabulary";
 import { VocabularyStudio, type VocabEntry } from "@/components/vocabulary/VocabularyStudio";
@@ -23,6 +24,7 @@ export default async function VocabularyPage({
   const dueOnly = params.due === "1";
   const now = new Date();
   const { level, track, lesson } = parseVocabularyQuery(params);
+  const activeTrack = track ?? (lesson ? "hsk-1" : undefined);
 
   const queryParts = new URLSearchParams();
   if (dueOnly) queryParts.set("due", "1");
@@ -42,10 +44,10 @@ export default async function VocabularyPage({
   }
 
   const dbEnabled = isDatabaseConfigured();
-  const [dbItems, progressRows] = dbEnabled
+  const [dbItems, progressRows, savedWords] = dbEnabled
     ? await Promise.all([
         prismadb.vocabularyItem.findMany({
-          where: level && !track ? { hskLevel: level } : undefined,
+          where: level && !activeTrack ? { hskLevel: level } : undefined,
           orderBy: [
             { hskLevel: "asc" },
             { lessonNumber: "asc" },
@@ -59,10 +61,14 @@ export default async function VocabularyPage({
               select: { vocabularyId: true, masteryLevel: true, nextReviewAt: true },
             })
           : Promise.resolve([]),
+        userId
+          ? prismadb.savedCourseWord.findMany({ where: { userId }, select: { hanzi: true } })
+          : Promise.resolve([]),
       ])
-    : [[], []];
+    : [[], [], []];
 
   const lessonTitleLookup = new Map<string, string>();
+  const courseGlosses = getCourseVocabularyGlosses();
   for (const tid of ["hsk-1", "hsk-2", "hsk-3", "hsk-4", "elementary-1"] as const) {
     for (const item of courseTracks[tid].lessons) {
       lessonTitleLookup.set(`${tid}:${item.number}`, item.title);
@@ -75,7 +81,7 @@ export default async function VocabularyPage({
         hskLevel: item.hskLevel,
         hanzi: item.hanzi,
         pinyin: item.pinyin,
-        english: item.english,
+        english: courseGlosses.get(item.id) ?? item.english,
         partOfSpeech: item.partOfSpeech,
         exampleHanzi: item.exampleHanzi,
         examplePinyin: item.examplePinyin,
@@ -107,8 +113,6 @@ export default async function VocabularyPage({
     "elementary-1": getCourseLessonDecks("elementary-1"),
   };
 
-  const activeTrack: CourseTrackId | undefined =
-    track ?? (lesson ? "hsk-1" : undefined);
   const activeLessonDeck =
     activeTrack && lesson
       ? lessonDecks[activeTrack].find((d) => d.number === lesson)
@@ -121,7 +125,7 @@ export default async function VocabularyPage({
       : "HSK 1–6 Flashcards & Recall";
 
   return (
-    <main className="min-h-screen bg-paper px-5 py-16 sm:px-8">
+    <main className="vocab-studio-page min-h-screen bg-paper px-5 py-16 sm:px-8">
       <div className="mx-auto max-w-6xl">
         {activeLessonDeck ? (
           <Link
@@ -153,11 +157,12 @@ export default async function VocabularyPage({
 
         {dueOnly && <p className="mt-4"><Link href="/vocabulary" className="font-bold underline">Browse all vocabulary</Link></p>}
         <VocabularyStudio
-          fixedLevel={level}
+          fixedLevel={activeTrack ? undefined : level}
           initialLesson={lesson}
           initialTrack={activeTrack}
           key={`${dueOnly}:${level ?? "all"}:${activeTrack ?? "all"}:${lesson ?? "all"}`}
           initialMastery={masteryById}
+          savedHanzi={dbEnabled && userId ? savedWords.map(word => word.hanzi) : undefined}
           isSignedIn={Boolean(userId)}
           items={items}
           lessonDecks={lessonDecks}

@@ -77,6 +77,19 @@ export function buildCourseVocabularyEntries(
   return entries;
 }
 
+export function getCourseVocabularyGlosses(): Map<string, string> {
+  const glosses = new Map<string, string>();
+  for (const track of Object.values(courseTracks)) {
+    for (const lesson of track.lessons) {
+      for (const word of lesson.words) {
+        const id = buildCourseVocabularyId(track.id, lesson.number, word.hanzi);
+        if (!glosses.has(id)) glosses.set(id, word.meaning);
+      }
+    }
+  }
+  return glosses;
+}
+
 export function getCourseLessonDecks(trackId: CourseTrackId): CourseLessonDeck[] {
   return [...courseTracks[trackId].lessons]
     .sort((a, b) => a.number - b.number)

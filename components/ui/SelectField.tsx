@@ -4,12 +4,13 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { Check, ChevronDown } from "lucide-react";
 import styles from "./select-field.module.css";
 
-export function SelectField({ label, name, defaultValue, value: controlledValue, onValueChange, options }: {
+export function SelectField({ label, name, defaultValue, value: controlledValue, onValueChange, options, placeholder }: {
   label: string;
   name: string;
   defaultValue?: string;
   value?: string;
   onValueChange?: (value: string) => void;
+  placeholder?: string;
   options: Array<{ value: string; label: string }>;
 }) {
   const id = useId();
@@ -93,7 +94,7 @@ export function SelectField({ label, name, defaultValue, value: controlledValue,
         onClick={() => { setActiveIndex(selectedIndex); setOpen(!open); }}
         onKeyDown={handleKeyDown}
       >
-        <span id={`${id}-value`}>{options[selectedIndex].label}</span>
+        <span id={`${id}-value`}>{value === "" && placeholder ? placeholder : options[selectedIndex].label}</span>
         <ChevronDown size={15} aria-hidden="true" className={open ? styles.rotated : undefined} />
       </button>
       {open && (
@@ -107,7 +108,7 @@ export function SelectField({ label, name, defaultValue, value: controlledValue,
               aria-selected={value === option.value}
               data-active={activeIndex === index}
               className={styles.option}
-              onPointerMove={() => setActiveIndex(index)}
+              onPointerMove={event => { if (event.pointerType === "mouse") setActiveIndex(index); }}
               onClick={() => choose(index)}
             >
               <span>{option.label}</span>

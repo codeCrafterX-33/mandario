@@ -80,9 +80,10 @@ export async function LearningProgressSummary({ userId, compact = false }: {
           <h3>Vocabulary</h3>
           <dl className={styles.vocabulary}>
             <div><dt>Words practised</dt><dd>{practised}</dd></div>
-            <div><dt>Mastery level 5</dt><dd>{mastered}</dd></div>
+            <div><dt>Mastered</dt><dd>{mastered}</dd></div>
             <div><dt>Due for review</dt><dd>{due}</dd></div>
           </dl>
+          <p><Link href="/vocabulary/progress" prefetch={false}>View vocabulary progress →</Link></p>
           <Link href={due > 0 ? "/vocabulary?due=1" : "/vocabulary"} prefetch={false}>{due > 0 ? "Review due words →" : "Practise vocabulary →"}</Link>
         </article>
         <article>

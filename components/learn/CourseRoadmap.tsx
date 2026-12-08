@@ -230,13 +230,15 @@ export function CourseRoadmap({
         </Link>
       </div>
 
-      {ready && (
-        <SavedWordsDeck
-          words={savedWords}
-          trackId={trackId}
-          onRemove={handleRemoveSavedWord}
-        />
-      )}
+      <div id="word-bank" className="scroll-mt-24">
+        {ready && (
+          <SavedWordsDeck
+            words={savedWords}
+            trackId={trackId}
+            onRemove={handleRemoveSavedWord}
+          />
+        )}
+      </div>
 
       <div
         id="syllabus"

@@ -21,6 +21,13 @@ type CarouselMotion = {
   targetY: number;
 };
 
+type Swipe = {
+  pointerId: number;
+  startX: number;
+  startY: number;
+  direction: "horizontal" | "vertical" | null;
+};
+
 const CARD_OFFSETS = [-3, -2, -1, 0, 1, 2, 3];
 const THICKNESS_LAYERS = [-2, -1, 0, 1, 2];
 
@@ -42,6 +49,9 @@ export function VocabularyFlashcardCarousel({
   const cardRefs = useRef(new Map<string, HTMLButtonElement>());
   const progressRef = useRef(activeIndex);
   const targetIndexRef = useRef(activeIndex);
+  const swipeRef = useRef<Swipe | null>(null);
+  const dragOffsetRef = useRef(0);
+  const suppressClickRef = useRef(false);
   const previousIndexRef = useRef(activeIndex);
   const previousCollectionRef = useRef("");
   const motionRef = useRef<CarouselMotion>({ x: 0, y: 0, targetX: 0, targetY: 0 });
@@ -61,6 +71,10 @@ export function VocabularyFlashcardCarousel({
 
     const collectionChanged = previousCollectionRef.current !== collectionKey;
     const moveDistance = wrappedOffset(activeIndex - previousIndexRef.current, items.length);
+    if (collectionChanged) {
+      swipeRef.current = null;
+      dragOffsetRef.current = 0;
+    }
     if (collectionChanged || Math.abs(moveDistance) > 1) {
       progressRef.current = activeIndex;
     }
@@ -72,19 +86,23 @@ export function VocabularyFlashcardCarousel({
     if (!stage) return;
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const draw = () => {
+    let lastFrame = 0;
+    const draw = (elapsed: number) => {
       const count = items.length;
       if (count === 0) return;
 
       const motion = motionRef.current;
-      const targetDistance = wrappedOffset(targetIndexRef.current - progressRef.current, count);
+      const target = targetIndexRef.current + dragOffsetRef.current;
+      const targetDistance = wrappedOffset(target - progressRef.current, count);
       if (reducedMotion.matches) {
         progressRef.current = targetIndexRef.current;
         motion.x = 0;
         motion.y = 0;
       } else {
-        progressRef.current += targetDistance * 0.12;
-        if (Math.abs(targetDistance) < 0.001) progressRef.current = targetIndexRef.current;
+        // Match the bookshelf's quick drag response and eased release.
+        const spring = swipeRef.current?.direction === "horizontal" ? 18 : 5.2;
+        progressRef.current += targetDistance * (1 - Math.exp(-spring * elapsed));
+        if (Math.abs(targetDistance) < 0.001) progressRef.current = target;
         motion.x += (motion.targetX - motion.x) * 0.08;
         motion.y += (motion.targetY - motion.y) * 0.08;
       }
@@ -129,16 +147,19 @@ export function VocabularyFlashcardCarousel({
     };
 
     let frameId = 0;
-    const tick = () => {
+    const tick = (timestamp: number) => {
       frameId = 0;
       if (document.hidden) return;
-      draw();
+      const elapsed = lastFrame ? Math.min(0.05, (timestamp - lastFrame) / 1000) : 1 / 60;
+      lastFrame = timestamp;
+      draw(elapsed);
       const motion = motionRef.current;
       const moving = !reducedMotion.matches && (
-        Math.abs(wrappedOffset(targetIndexRef.current - progressRef.current, items.length)) >= 0.001 ||
+        Math.abs(wrappedOffset(targetIndexRef.current + dragOffsetRef.current - progressRef.current, items.length)) >= 0.001 ||
         Math.abs(motion.targetX - motion.x) >= 0.001 || Math.abs(motion.targetY - motion.y) >= 0.001
       );
       if (moving) frameId = requestAnimationFrame(tick);
+      else lastFrame = 0;
     };
     const wake = () => {
       if (!document.hidden && !frameId) frameId = requestAnimationFrame(tick);
@@ -161,7 +182,57 @@ export function VocabularyFlashcardCarousel({
     };
   }, [activeIndex, collectionKey, items.length]);
 
+  const handlePointerDown = (event: PointerEvent<HTMLDivElement>) => {
+    if (!event.isPrimary || event.button !== 0) return;
+    suppressClickRef.current = false;
+    if (items.length < 2) return;
+    swipeRef.current = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startY: event.clientY,
+      direction: null,
+    };
+  };
+
+  const finishSwipe = (event: PointerEvent<HTMLDivElement>, cancelled = false) => {
+    const swipe = swipeRef.current;
+    if (!swipe || swipe.pointerId !== event.pointerId) return;
+
+    swipeRef.current = null;
+    dragOffsetRef.current = 0;
+    const dx = event.clientX - swipe.startX;
+    const threshold = Math.min(60, event.currentTarget.clientWidth * 0.15);
+    if (!cancelled && swipe.direction === "horizontal" && Math.abs(dx) >= threshold) {
+      const direction = dx < 0 ? 1 : -1;
+      const next = (activeIndex + direction + items.length) % items.length;
+      targetIndexRef.current = next;
+      onSelect(next);
+    }
+    wakeRef.current();
+  };
+
   const handlePointerMove = (event: PointerEvent<HTMLDivElement>) => {
+    const swipe = swipeRef.current;
+    if (swipe?.pointerId === event.pointerId) {
+      const dx = event.clientX - swipe.startX;
+      const dy = event.clientY - swipe.startY;
+      if (!swipe.direction && Math.max(Math.abs(dx), Math.abs(dy)) > 8) {
+        swipe.direction = Math.abs(dx) > Math.abs(dy) ? "horizontal" : "vertical";
+        if (swipe.direction === "horizontal") {
+          suppressClickRef.current = true;
+          event.currentTarget.setPointerCapture(event.pointerId);
+        }
+      }
+      if (swipe.direction === "horizontal") {
+        const travel = Math.min(event.currentTarget.clientWidth * 0.5, 280);
+        dragOffsetRef.current = Math.max(-0.9, Math.min(0.9, -dx / travel));
+        motionRef.current.targetX = 0;
+        motionRef.current.targetY = 0;
+        wakeRef.current();
+      }
+      return;
+    }
+
     if (event.pointerType !== "mouse" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       return;
     }
@@ -186,8 +257,19 @@ export function VocabularyFlashcardCarousel({
     <div
       aria-label="Vocabulary flashcards"
       className="vocab-carousel-stage"
+      onClickCapture={event => {
+        if (event.detail > 0 && suppressClickRef.current) {
+          event.stopPropagation();
+          suppressClickRef.current = false;
+        }
+      }}
       onKeyDown={handleKeyDown}
-      onPointerLeave={() => {
+      onPointerDown={handlePointerDown}
+      onPointerUp={event => finishSwipe(event)}
+      onPointerCancel={event => finishSwipe(event, true)}
+      onLostPointerCapture={event => finishSwipe(event, true)}
+      onPointerLeave={event => {
+        if (!event.currentTarget.hasPointerCapture(event.pointerId)) finishSwipe(event, true);
         motionRef.current.targetX = 0;
         motionRef.current.targetY = 0;
         wakeRef.current();

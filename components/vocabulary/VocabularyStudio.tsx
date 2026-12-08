@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -9,6 +10,7 @@ import {
   CheckCircle2,
   Sparkles,
   Search,
+  Bookmark,
 } from "lucide-react";
 import { filterVocabularyEntries } from "@/lib/course-vocabulary-filter";
 import type { CourseLessonDeck } from "@/lib/course-vocabulary";
@@ -18,6 +20,7 @@ import {
   resolveSelectedQuizAnswer,
   type QuizAnswerSelection,
 } from "@/lib/vocabulary-quiz";
+import { SelectField } from "@/components/ui/SelectField";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import { VocabularyFlashcardCarousel } from "./VocabularyFlashcardCarousel";
 import { themeForLevel } from "./vocabulary-theme";
@@ -42,6 +45,14 @@ export type VocabEntry = {
 };
 
 const DECK_PAGE_SIZE = 12;
+const LESSON_DECK_OPTIONS = [
+  { id: "all", label: "All decks" },
+  { id: "hsk-1", label: "HSK 1 lessons" },
+  { id: "hsk-2", label: "HSK 2 lessons" },
+  { id: "hsk-3", label: "HSK 3 lessons" },
+  { id: "hsk-4", label: "HSK 4 lessons" },
+  { id: "elementary-1", label: "Elementary I lessons" },
+] as const;
 
 type VocabularyStudioProps = {
   fixedLevel?: number;
@@ -51,6 +62,7 @@ type VocabularyStudioProps = {
   items: VocabEntry[];
   initialMastery: Record<string, number>;
   isSignedIn: boolean;
+  savedHanzi?: string[];
 };
 
 function handleTiltMove(e: React.MouseEvent<HTMLElement>, applyTilt = true) {
@@ -90,6 +102,7 @@ export function VocabularyStudio({
   initialMastery,
   initialTrack,
   isSignedIn,
+  savedHanzi,
   items,
   lessonDecks,
 }: VocabularyStudioProps) {
@@ -138,6 +151,39 @@ export function VocabularyStudio({
   }, [cardIndex]);
 
   const currentCard = filtered[cardIndex] ?? filtered[0] ?? null;
+  const [savedWords, setSavedWords] = useState(() => new Set(savedHanzi));
+  const [savingWord, setSavingWord] = useState(false);
+  const [wordSaveError, setWordSaveError] = useState("");
+  const wordKey = currentCard?.hanzi.trim().slice(0, 32) ?? "";
+  const isWordSaved = savedWords.has(wordKey);
+
+  async function toggleWordSave(card: VocabEntry) {
+    const key = card.hanzi.trim().slice(0, 32);
+    const action = savedWords.has(key) ? "remove" : "save";
+    setSavingWord(true);
+    setWordSaveError("");
+    try {
+      const response = await fetch("/api/learn/progress", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ type: "word", action, word: { hanzi: key, pinyin: card.pinyin, meaning: card.english } }),
+        keepalive: true,
+      });
+      const result = await response.json();
+      if (!response.ok || !result.synced) throw new Error(result.error || "Could not update your Word Bank. Try again.");
+      setSavedWords(previous => {
+        const next = new Set(previous);
+        if (action === "save") next.add(key);
+        else next.delete(key);
+        return next;
+      });
+    } catch {
+      setWordSaveError("Could not update your Word Bank. Try again.");
+    } finally {
+      setSavingWord(false);
+    }
+  }
+
   const activeCardTheme = currentCard ? themeForLevel(currentCard.hskLevel) : themeForLevel(1);
   const quizPrompt = filtered[quizIndex] ?? filtered[0] ?? null;
   const quizTheme = quizPrompt ? themeForLevel(quizPrompt.hskLevel) : themeForLevel(1);
@@ -240,6 +286,23 @@ export function VocabularyStudio({
     });
   };
 
+  const trackLevel = selectedTrack.startsWith("hsk-") ? Number(selectedTrack.slice(4)) : undefined;
+  const displayedLevel = selectedTrack === "elementary-1" ? selectedTrack : String(trackLevel ?? selectedLevel);
+  const levelOptions = fixedLevel
+    ? [fixedLevel]
+    : [...new Set([...items.map(item => item.hskLevel), ...(trackLevel ? [trackLevel] : [])])].sort((a, b) => a - b);
+  const deckOptions = LESSON_DECK_OPTIONS.filter(({ id }) =>
+    !fixedLevel || id === "all" || id === `hsk-${fixedLevel}` || (fixedLevel === 1 && id === "elementary-1"),
+  );
+
+  function resetStudySelection() {
+    setCardIndex(0);
+    setDeckPage(0);
+    setQuizIndex(0);
+    setIsFlipped(false);
+    setQuizSelection(null);
+  }
+
   const quizState = useMemo(
     () => buildVocabularyQuizOptions(quizPrompt, filtered, items, quizRound),
     [filtered, items, quizPrompt, quizRound],
@@ -250,35 +313,24 @@ export function VocabularyStudio({
       {progressSaveState === 'saving' && <p role="status">Saving vocabulary progress…</p>}
       {progressSaveState === 'saved' && <p role="status">Vocabulary progress saved to your account.</p>}
       {progressSaveState === 'error' && <p role="alert">We could not confirm your latest vocabulary progress. Further answers will not be saved until you reload. <button type="button" onClick={() => window.location.reload()}>Reload saved progress</button></p>}
+      {(isSignedIn || savedHanzi) && (
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+          {savedHanzi && (
+            <Link href="/learn?track=elementary-1#word-bank" prefetch={false} className="inline-flex items-center gap-2 font-bold text-ink underline underline-offset-4">
+              <Bookmark size={16} aria-hidden="true" />
+              My Word Bank ({savedWords.size} saved)
+            </Link>
+          )}
+          {isSignedIn && (
+            <Link href="/vocabulary/progress" prefetch={false} className="inline-flex min-h-11 items-center rounded-full border border-zinc-300 bg-white px-4 text-sm font-bold text-ink hover:border-zinc-500">
+              Check progress
+            </Link>
+          )}
+        </div>
+      )}
       {/* Controls */}
       <div className="space-y-3 rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="flex flex-wrap items-center gap-2">
-            {(fixedLevel ? [fixedLevel] : ["all" as const, ...Array.from(new Set(items.map(item => item.hskLevel))).sort((a, b) => a - b)]).map((lvl) => (
-              <button
-                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
-                  selectedLevel === lvl && selectedTrack === "all"
-                    ? "bg-ink text-white"
-                    : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
-                }`}
-                key={lvl}
-                onClick={() => {
-                  setSelectedLevel(lvl);
-                  setSelectedTrack("all");
-                  setSelectedLesson("all");
-                  setCardIndex(0);
-                  setDeckPage(0);
-                  setQuizIndex(0);
-                  setIsFlipped(false);
-                  setQuizSelection(null);
-                }}
-                type="button"
-              >
-                {lvl === "all" ? "All Levels" : `HSK ${lvl}`}
-              </button>
-            ))}
-          </div>
-
           <div className="flex flex-wrap items-center gap-3">
             <div className="relative">
               <Search className="absolute left-3 top-2.5 text-zinc-400" size={15} />
@@ -331,99 +383,61 @@ export function VocabularyStudio({
           </div>
         </div>
 
-        {lessonDecks && (
-          <div className="space-y-2 border-t border-zinc-100 pt-3">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
-                Lesson Decks
-              </span>
-              {(
-                [
-                  { id: "all", label: "All Decks" },
-                  { id: "hsk-1", label: "HSK 1 Lessons (1–12)" },
-                  { id: "hsk-2", label: "HSK 2 Lessons (1–12)" },
-                  { id: "hsk-3", label: "HSK 3 Lessons (1–12)" },
-                  { id: "hsk-4", label: "HSK 4 Lessons (1–20)" },
-                  { id: "elementary-1", label: "Elementary I Lessons (1–30)" },
-                ] as const
-              ).map((trackOpt) => (
-                <button
-                  className={`rounded-full px-3 py-1 text-xs font-bold transition ${
-                    selectedTrack === trackOpt.id
-                      ? "bg-vermilion-600 text-white"
-                      : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
-                  }`}
-                  key={trackOpt.id}
-                  onClick={() => {
-                    setSelectedTrack(trackOpt.id);
-                    setSelectedLesson("all");
-                    if (trackOpt.id !== "all") {
-                      setSelectedLevel("all");
-                    }
-                    setCardIndex(0);
-                    setDeckPage(0);
-                    setQuizIndex(0);
-                    setIsFlipped(false);
-                    setQuizSelection(null);
-                  }}
-                  type="button"
-                >
-                  {trackOpt.label}
-                </button>
-              ))}
-            </div>
+        <div className="vocab-studio-filters border-t border-zinc-100 pt-3">
+          <SelectField
+            label="Level"
+            name="level"
+            value={displayedLevel}
+            options={[
+              ...(!fixedLevel ? [{ value: "all", label: "All levels" }] : []),
+              ...levelOptions.map(level => ({ value: String(level), label: `HSK ${level}` })),
+              ...(selectedTrack === "elementary-1" ? [{ value: "elementary-1", label: "Elementary I" }] : []),
+            ]}
+            onValueChange={value => {
+              if (value === displayedLevel) return;
+              setSelectedLevel(value === "all" ? "all" : Number(value));
+              setSelectedTrack("all");
+              setSelectedLesson("all");
+              resetStudySelection();
+            }}
+          />
 
-            {selectedTrack !== "all" && activeTrackDecks.length > 0 && (
-              <div className="flex flex-wrap items-center gap-1.5">
-                <button
-                  className={`rounded-full px-2.5 py-1 text-xs font-bold transition ${
-                    selectedLesson === "all"
-                      ? "bg-ink text-white"
-                      : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
-                  }`}
-                  onClick={() => {
-                    setSelectedLesson("all");
-                    setCardIndex(0);
-                    setDeckPage(0);
-                    setQuizIndex(0);
-                    setIsFlipped(false);
-                    setQuizSelection(null);
-                  }}
-                  type="button"
-                >
-                  All Lessons
-                </button>
-                {activeTrackDecks.map((deck) => (
-                  <button
-                    className={`rounded-full px-2.5 py-1 text-xs font-bold transition ${
-                      selectedLesson === deck.number
-                        ? "bg-ink text-white"
-                        : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
-                    }`}
-                    key={deck.number}
-                    onClick={() => {
-                      setSelectedLesson(deck.number);
-                      setCardIndex(0);
-                      setDeckPage(0);
-                      setQuizIndex(0);
-                      setIsFlipped(false);
-                      setQuizSelection(null);
-                    }}
-                    title={`Lesson ${deck.number}: ${deck.title} (${deck.chinese})`}
-                    type="button"
-                  >
-                    L{deck.number}
-                  </button>
-                ))}
-                {activeLessonMeta && (
-                  <span className="ml-2 text-xs font-semibold text-zinc-500">
-                    Lesson {activeLessonMeta.number} · {activeLessonMeta.title} ·{" "}
-                    {activeLessonMeta.chinese} ({filtered.length} words)
-                  </span>
-                )}
-              </div>
-            )}
-          </div>
+          {lessonDecks && (
+            <SelectField
+              label="Lesson deck"
+              name="deck"
+              value={selectedTrack}
+              options={deckOptions.map(({ id, label }) => ({ value: id, label }))}
+              onValueChange={value => {
+                const track = LESSON_DECK_OPTIONS.find(option => option.id === value)?.id;
+                if (!track) return;
+                setSelectedTrack(track);
+                setSelectedLesson("all");
+                if (track !== "all") setSelectedLevel("all");
+                else if (fixedLevel) setSelectedLevel(fixedLevel);
+                resetStudySelection();
+              }}
+            />
+          )}
+
+          {activeTrackDecks.length > 0 && (
+            <SelectField
+              label="Lesson"
+              name="lesson"
+              value={String(selectedLesson)}
+              options={[
+                { value: "all", label: "All lessons" },
+                ...activeTrackDecks.map(deck => ({ value: String(deck.number), label: `${deck.number}. ${deck.title}` })),
+              ]}
+              onValueChange={value => {
+                setSelectedLesson(value === "all" ? "all" : Number(value));
+                resetStudySelection();
+              }}
+            />
+          )}
+        </div>
+        {activeLessonMeta && (
+          <p className="text-xs text-zinc-600">{activeLessonMeta.chinese} · {filtered.length} words</p>
         )}
       </div>
 
@@ -493,9 +507,23 @@ export function VocabularyStudio({
                   <RotateCw size={15} />
                   {isFlipped ? "Hide Meaning" : "Reveal Meaning"}
                 </button>
+                {savedHanzi && (
+                  <button
+                    type="button"
+                    aria-label={`Save ${currentCard.hanzi} to My Word Bank`}
+                    aria-pressed={isWordSaved}
+                    disabled={savingWord}
+                    className="inline-flex min-h-11 items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-ink hover:bg-zinc-100 aria-pressed:border-teal-700 aria-pressed:bg-teal-50 disabled:opacity-60"
+                    onClick={() => void toggleWordSave(currentCard)}
+                  >
+                    <Bookmark size={15} fill={isWordSaved ? "currentColor" : "none"} aria-hidden="true" />
+                    {savingWord ? "Updating…" : isWordSaved ? "Saved" : "Save word"}
+                  </button>
+                )}
               </div>
             </div>
 
+            {wordSaveError && <p role="alert" className="text-sm text-red-800">{wordSaveError}</p>}
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-4">
               <button
                 className="rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-zinc-700 transition hover:bg-zinc-100"
@@ -532,7 +560,7 @@ export function VocabularyStudio({
                 <p className="vocab-library-eyebrow">YOUR WORD COLLECTION</p>
                 <h2>Vocabulary deck <span>{filtered.length}</span></h2>
               </div>
-              <p>{filtered.filter((item) => (mastery[item.id] ?? 0) > 0).length} practiced · Select a word to study</p>
+              <p>{filtered.filter((item) => Object.hasOwn(mastery, item.id)).length} practiced · Select a word to study</p>
             </div>
             <div className="vocab-library-list">
               {filtered.slice(deckStart, deckStart + DECK_PAGE_SIZE).map((item, pageIndex) => {
