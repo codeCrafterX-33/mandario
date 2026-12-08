@@ -878,6 +878,7 @@
 
 .learn-words {
   display: grid;
+  grid-auto-rows: 1fr;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
 }
@@ -908,7 +909,7 @@
   height: 100%;
   transform-style: preserve-3d;
   -webkit-transform-style: preserve-3d;
-  transition: transform 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.28s ease-out;
   will-change: transform;
 }
 
@@ -3365,3 +3366,21 @@
 .learn-resume-dark .learn-resume-label {color:#dfc18e}
 .learn-resume-dark a {background:#bd4938}
 @media(max-width:650px){.learn-resume {margin:16px;flex-direction:column;align-items:stretch;padding:18px}.learn-resume h2 {font-size:24px}}
+
+/* Equal study cards retain their shape on both sides of a flip. */
+.learn-word-slot {
+  display: flex;
+  min-width: 0;
+}
+.learn-word-slot > .learn-word-card {
+  flex: 1;
+}
+.learn-panel .learn-words .learn-word-face {
+  border-radius: 10px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (hover: none) {
+  .learn-words button.learn-word-card:hover .learn-word-card-inner { transform: none; }
+  .learn-words button.learn-word-card.learn-word-card-flipped:hover .learn-word-card-inner { transform: rotateY(180deg); }
+}

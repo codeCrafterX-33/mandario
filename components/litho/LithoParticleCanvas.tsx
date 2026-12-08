@@ -181,8 +181,8 @@ export function LithoParticleCanvas({
     const width = window.innerWidth;
     const height = window.innerHeight;
     const isMobile = width <= 768;
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-    const particleCount = isMobile ? 3500 : 10000;
+    const dpr = Math.min(window.devicePixelRatio || 1, isMobile ? 1 : 1.5);
+    const particleCount = isMobile ? 2400 : 10000;
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     const renderer = new THREE.WebGLRenderer({
@@ -309,6 +309,7 @@ export function LithoParticleCanvas({
     const rayHit = new THREE.Vector3(-10, -10, 1);
 
     const onPointerMove = (e: PointerEvent) => {
+      if (isMobile) return;
       pointerNdc.x = (2 * e.clientX) / window.innerWidth - 1;
       pointerNdc.y = (-2 * e.clientY) / window.innerHeight + 1;
       raycaster.setFromCamera(pointerNdc, camera);
@@ -322,7 +323,7 @@ export function LithoParticleCanvas({
     const onResize = () => {
       const w = window.innerWidth;
       const h = window.innerHeight;
-      const nextDpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      const nextDpr = Math.min(window.devicePixelRatio || 1, isMobile ? 1 : 1.5);
       camera.aspect = w / h;
       camera.updateProjectionMatrix();
       renderer.setPixelRatio(nextDpr);
@@ -334,7 +335,7 @@ export function LithoParticleCanvas({
     let rafId = 0;
     let cancelled = false;
     let lastRenderTime = 0;
-    const minFrameMs = 25;
+    const minFrameMs = isMobile ? 1000 / 30 - 1 : 25;
     const clock = new THREE.Clock();
 
     const animate = (now: number) => {
@@ -420,7 +421,7 @@ export function LithoParticleCanvas({
           ease: "power3.inOut",
         })
         .to(cloud.position, {
-          x: 4.8 * stopScale,
+          x: isMobile ? 0 : 4.8 * stopScale,
           y: -0.3 * stopScale,
           z: 0,
           duration: 1,
