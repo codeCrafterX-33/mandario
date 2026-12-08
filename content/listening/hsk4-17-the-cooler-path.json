@@ -1,0 +1,144 @@
+{
+  "title": "The cooler path",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-living-with-nature",
+  "audioKey": "dialogue:hsk4-17-the-cooler-path",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "今天城里这么热，你怎么还带着外套？咱们不是去郊区散步吗？",
+      "jīn tiān chéng lǐ zhè me rè ， nǐ zěn me hái dài zhe wài tào ？ zán men bú shì qù jiāo qū sàn bù ma ？",
+      "It’s so hot in town. Why are you bringing a jacket? Aren’t we walking in the suburbs?"
+    ],
+    [
+      "Chen",
+      "我上次去了一趟，山上倒很凉快。我们出门的时候是夏天的感觉，走到上面就像到了秋天。",
+      "wǒ shàng cì qù le yí tàng ， shān shàng dǎo hěn liáng kuai 。 wǒ men chū mén de shí hòu shì xià tiān de gǎn jué ， zǒu dào shàng miàn jiù xiàng dào le qiū tiān 。",
+      "Last time I went, it was actually cool up there. It felt like summer when we left and like autumn at the top."
+    ],
+    [
+      "Lin",
+      "那我也带一件。你看，天上的云越来越多了，原来的山路还能走吗？",
+      "nà wǒ yě dài yí jiàn 。 nǐ kàn ， tiān shàng de yún yuè lái yuè duō le ， yuán lái de shān lù hái néng zǒu ma ？",
+      "I’ll bring one too. Look, the clouds are getting thicker. Can we still take the original mountain trail?"
+    ],
+    [
+      "Chen",
+      "昨天下过雨，那条路仍然有点儿滑。为了安全，咱们先走河边的平路吧。",
+      "zuó tiān xià guò yǔ ， nà tiáo lù réng rán yǒu diǎn er huá 。 wèi le ān quán ， zán men xiān zǒu hé biān de píng lù ba 。",
+      "It rained yesterday, and that trail is still a little slippery. Let’s take the flat riverside path for safety."
+    ],
+    [
+      "Lin",
+      "好。河边有没有地方坐？我爸的腿走久了会累，不过他也很想跟我们一起去。",
+      "hǎo 。 hé biān yǒu méi yǒu dì fāng zuò ？ wǒ bà de tuǐ zǒu jiǔ le huì lèi ， bú guò tā yě hěn xiǎng gēn wǒ men yì qǐ qù 。",
+      "Okay. Are there places to sit by the river? Dad’s legs get tired on long walks, but he wants to come too."
+    ],
+    [
+      "Chen",
+      "有，过第二座小桥就有几张椅子。咱们走到那里休息，再看要不要继续。",
+      "yǒu ， guò dì èr zuò xiǎo qiáo jiù yǒu jǐ zhāng yǐ zi 。 zán men zǒu dào nà lǐ xiū xi ， zài kàn yào bu yào jì xù 。",
+      "Yes. There are benches past the second little bridge. We can rest there and decide whether to keep going."
+    ],
+    [
+      "Lin",
+      "这样好。那就不在山上吃午饭了？我本来想带三个包子，怕外面买不到吃的。",
+      "zhè yàng hǎo 。 nà jiù bú zài shān shàng chī wǔ fàn le ？ wǒ běn lái xiǎng dài sān gè bāo zǐ ， pà wài miàn mǎi bú dào chī de 。",
+      "Sounds good. So we won’t have lunch on the mountain? I was going to bring three buns in case there’s no food to buy."
+    ],
+    [
+      "Chen",
+      "包子还是带上吧。河边有小店，但我不确定今天开不开门。咱们带点儿吃的更放心。",
+      "bāo zǐ hái shì dài shàng ba 。 hé biān yǒu xiǎo diàn ， dàn wǒ bú què dìng jīn tiān kāi bu kāi mén 。 zán men dài diǎn ér chī de gèng fàng xīn 。",
+      "Bring the buns anyway. There’s a shop by the river, but I’m not sure it’s open today. Bringing something is safer."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 1,
+      "answer": 1,
+      "prompt": "陈上次去时，山上的天气怎么样？",
+      "options": [
+        "很热。",
+        "很凉快。",
+        "很冷。"
+      ],
+      "cue": "听陈比较山上和城里的感觉。"
+    },
+    {
+      "line": 3,
+      "answer": 0,
+      "prompt": "Why do they avoid the mountain trail?",
+      "options": [
+        "It is still slippery.",
+        "It is too crowded.",
+        "It is closed today."
+      ],
+      "cue": "Listen to the effect of yesterday’s rain."
+    },
+    {
+      "line": 4,
+      "answer": 2,
+      "prompt": "林的爸爸为什么需要休息？",
+      "options": [
+        "他没吃早饭。",
+        "他不想散步。",
+        "走久了腿会累。"
+      ],
+      "cue": "听林说走久以后会怎么样。"
+    },
+    {
+      "line": 5,
+      "answer": 1,
+      "prompt": "Where will they stop to rest?",
+      "options": [
+        "Before the first bridge.",
+        "Beyond the second bridge.",
+        "At the top of the mountain."
+      ],
+      "cue": "Listen for which bridge they pass."
+    },
+    {
+      "line": 7,
+      "answer": 0,
+      "prompt": "陈为什么建议带包子？",
+      "options": [
+        "不确定小店开不开门。",
+        "小店太贵。",
+        "他们不喜欢店里的东西。"
+      ],
+      "cue": "听陈说对小店有什么不确定。"
+    }
+  ],
+  "intentCues": [
+    "Ask about an unexpected item.",
+    "Compare the temperature in two places.",
+    "Notice the weather and ask about the route.",
+    "Explain why you would change routes.",
+    "Ask about a place to rest.",
+    "Give directions and suggest a stop.",
+    "Ask whether the lunch plan has changed.",
+    "Recommend bringing food and explain why."
+  ],
+  "starts": [
+    0,
+    5.46,
+    14.99,
+    21.92,
+    29.32,
+    36.42,
+    43.34,
+    50.68
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-17-the-cooler-path-line-01",
+    "dialogue:hsk4-17-the-cooler-path-line-02",
+    "dialogue:hsk4-17-the-cooler-path-line-03",
+    "dialogue:hsk4-17-the-cooler-path-line-04",
+    "dialogue:hsk4-17-the-cooler-path-line-05",
+    "dialogue:hsk4-17-the-cooler-path-line-06",
+    "dialogue:hsk4-17-the-cooler-path-line-07",
+    "dialogue:hsk4-17-the-cooler-path-line-08"
+  ]
+}

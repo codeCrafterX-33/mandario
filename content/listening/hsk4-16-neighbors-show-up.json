@@ -121,6 +121,24 @@
     "Ask the start time and mention a promise.",
     "Give two times and explain the earlier one."
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    6.12,
+    11.34,
+    15.88,
+    21.62,
+    29.77,
+    35.92,
+    42.7
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-16-neighbors-show-up-line-01",
+    "dialogue:hsk4-16-neighbors-show-up-line-02",
+    "dialogue:hsk4-16-neighbors-show-up-line-03",
+    "dialogue:hsk4-16-neighbors-show-up-line-04",
+    "dialogue:hsk4-16-neighbors-show-up-line-05",
+    "dialogue:hsk4-16-neighbors-show-up-line-06",
+    "dialogue:hsk4-16-neighbors-show-up-line-07",
+    "dialogue:hsk4-16-neighbors-show-up-line-08"
+  ]
 }

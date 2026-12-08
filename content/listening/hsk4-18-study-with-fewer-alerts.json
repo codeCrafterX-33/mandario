@@ -1,0 +1,144 @@
+{
+  "title": "Study with fewer alerts",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-tools-and-technology",
+  "audioKey": "dialogue:hsk4-18-study-with-fewer-alerts",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "你刚才用那个网站查词了吗？我一打开就有好多消息，实在受不了。",
+      "nǐ gāng cái yòng nà gè wǎng zhàn chá cí le ma ？ wǒ yì dǎ kāi jiù yǒu hǎo duō xiāo xī ， shí zài shòu bù liǎo 。",
+      "Did you use that website to look up a word? I can’t stand how many notifications pop up when I open it."
+    ],
+    [
+      "Chen",
+      "我用了，不过我把消息关掉了。你先看看设置里是否有一个叫作安静模式的选项。",
+      "wǒ yòng le ， bú guò wǒ bǎ xiāo xī guān diào le 。 nǐ xiān kàn kàn shè zhì lǐ shì fǒu yǒu yí gè jiào zuò ān jìng mó shì de xuǎn xiàng 。",
+      "I did, but I turned off notifications. Check whether there’s a setting called quiet mode."
+    ],
+    [
+      "Lin",
+      "找到了。开了以后，屏幕上确实安静多了。接着我要把今天的文章放进去吗？",
+      "zhǎo dào le 。 kāi le yǐ hòu ， píng mù shàng què shí ān jìng duō le 。 jiē zhe wǒ yào bǎ jīn tiān de wén zhāng fàng jìn qù ma ？",
+      "Found it. The screen is much quieter now. Do I put today’s article in next?"
+    ],
+    [
+      "Chen",
+      "对，不过先只放一小段。读完以后，把你不懂的词记下来，再一个一个查。",
+      "duì ， bú guò xiān zhī fàng yì xiǎo duàn 。 dú wán yǐ hòu ， bǎ nǐ bù dǒng de cí jì xià lái ， zài yí gè yi gè chá 。",
+      "Yes, but start with a short piece. Read it, note the words you don’t understand, then look them up one at a time."
+    ],
+    [
+      "Lin",
+      "我以前遇到生词就马上查，结果读一页要半个小时，读完还不知道文章说了什么。",
+      "wǒ yǐ qián yù dào shēng cí jiù mǎ shàng chá ， jié guǒ dú yí yè yào bàn gè xiǎo shí ， dú wán hái bù zhī dào wén zhāng shuō le shén me 。",
+      "I used to look up each unfamiliar word as soon as I saw it. A page took half an hour, and I still didn’t know what the article said."
+    ],
+    [
+      "Chen",
+      "所以先读一遍很有用。除此以外，我还会把几个重要词写在本子上，第二天再看一次。",
+      "suǒ yǐ xiān dú yí biàn hěn yǒu yòng 。 chú cǐ yǐ wài ， wǒ hái huì bǎ jǐ gè zhòng yào cí xiě zài běn zi shàng ， dì èr tiān zài kàn yí cì 。",
+      "That’s why a first reading helps. I also write a few important words in a notebook and review them the next day."
+    ],
+    [
+      "Lin",
+      "那今天我们先试十五分钟吧。要是时间到了，我还没读完，也先停一下。",
+      "nà jīn tiān wǒ men xiān shì shí wǔ fēn zhōng ba 。 yào shi shí jiān dào le ， wǒ hái méi dú wán ， yě xiān tíng yí xià 。",
+      "Let’s try it for fifteen minutes today. When time’s up, I’ll pause even if I haven’t finished."
+    ],
+    [
+      "Chen",
+      "可以。停下来的时候，先用自己的话讲讲你读懂了什么。我也这样做，然后咱们互相听一听。",
+      "kě yǐ 。 tíng xià lái de shí hòu ， xiān yòng zì jǐ de huà jiǎng jiǎng nǐ dú dǒng le shén me 。 wǒ yě zhè yàng zuò ， rán hòu zán men hù xiāng tīng yi tīng 。",
+      "Okay. When you stop, explain what you understood in your own words. I’ll do the same, and we can listen to each other."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 1,
+      "answer": 0,
+      "prompt": "陈让林找哪个选项？",
+      "options": [
+        "安静模式。",
+        "录音模式。",
+        "查词记录。"
+      ],
+      "cue": "听陈给出的选项名称。"
+    },
+    {
+      "line": 3,
+      "answer": 1,
+      "prompt": "What should Lin put in first?",
+      "options": [
+        "The whole book.",
+        "A short passage.",
+        "A list of words."
+      ],
+      "cue": "Listen for how much text Chen suggests."
+    },
+    {
+      "line": 4,
+      "answer": 2,
+      "prompt": "以前林读一页要多久？",
+      "options": [
+        "十分钟。",
+        "十五分钟。",
+        "半个小时。"
+      ],
+      "cue": "听林说以前的速度。"
+    },
+    {
+      "line": 5,
+      "answer": 0,
+      "prompt": "When does Chen review the words again?",
+      "options": [
+        "The next day.",
+        "The same evening.",
+        "At the end of the month."
+      ],
+      "cue": "Listen to what happens after writing them down."
+    },
+    {
+      "line": 7,
+      "answer": 1,
+      "prompt": "停下来后，他们要先做什么？",
+      "options": [
+        "关掉网站。",
+        "用自己的话说读懂的内容。",
+        "把文章翻译出来。"
+      ],
+      "cue": "听陈建议怎么检查理解。"
+    }
+  ],
+  "intentCues": [
+    "Ask about a tool and describe a frustration.",
+    "Suggest a setting to look for.",
+    "Report the result and ask what comes next.",
+    "Explain the order of study.",
+    "Explain why your old method was slow.",
+    "Add another method.",
+    "Set a time and a stopping point.",
+    "Suggest a way to check understanding."
+  ],
+  "starts": [
+    0,
+    6.32,
+    14.2,
+    22.01,
+    29,
+    36.5,
+    45.36,
+    52.07
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-18-study-with-fewer-alerts-line-01",
+    "dialogue:hsk4-18-study-with-fewer-alerts-line-02",
+    "dialogue:hsk4-18-study-with-fewer-alerts-line-03",
+    "dialogue:hsk4-18-study-with-fewer-alerts-line-04",
+    "dialogue:hsk4-18-study-with-fewer-alerts-line-05",
+    "dialogue:hsk4-18-study-with-fewer-alerts-line-06",
+    "dialogue:hsk4-18-study-with-fewer-alerts-line-07",
+    "dialogue:hsk4-18-study-with-fewer-alerts-line-08"
+  ]
+}

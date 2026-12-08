@@ -177,6 +177,40 @@
     "Give a practical reminder.",
     "Say whether you will try again and why."
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    6.56,
+    13.34,
+    21.27,
+    28.34,
+    35.22,
+    43.39,
+    50.2,
+    55.74,
+    62.17,
+    67.74,
+    74.21,
+    81.66,
+    88.17,
+    93.4,
+    97.98
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-09-the-next-match-line-01",
+    "dialogue:hsk4-09-the-next-match-line-02",
+    "dialogue:hsk4-09-the-next-match-line-03",
+    "dialogue:hsk4-09-the-next-match-line-04",
+    "dialogue:hsk4-09-the-next-match-line-05",
+    "dialogue:hsk4-09-the-next-match-line-06",
+    "dialogue:hsk4-09-the-next-match-line-07",
+    "dialogue:hsk4-09-the-next-match-line-08",
+    "dialogue:hsk4-09-the-next-match-line-09",
+    "dialogue:hsk4-09-the-next-match-line-10",
+    "dialogue:hsk4-09-the-next-match-line-11",
+    "dialogue:hsk4-09-the-next-match-line-12",
+    "dialogue:hsk4-09-the-next-match-line-13",
+    "dialogue:hsk4-09-the-next-match-line-14",
+    "dialogue:hsk4-09-the-next-match-line-15",
+    "dialogue:hsk4-09-the-next-match-line-16"
+  ]
 }

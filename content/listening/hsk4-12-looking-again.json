@@ -121,6 +121,24 @@
     "Suggest moving and explain why.",
     "Say how you’ll record your impressions."
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    7.43,
+    15.16,
+    22.66,
+    31.24,
+    38.19,
+    47.62,
+    53.69
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-12-looking-again-line-01",
+    "dialogue:hsk4-12-looking-again-line-02",
+    "dialogue:hsk4-12-looking-again-line-03",
+    "dialogue:hsk4-12-looking-again-line-04",
+    "dialogue:hsk4-12-looking-again-line-05",
+    "dialogue:hsk4-12-looking-again-line-06",
+    "dialogue:hsk4-12-looking-again-line-07",
+    "dialogue:hsk4-12-looking-again-line-08"
+  ]
 }

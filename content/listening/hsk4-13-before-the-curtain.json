@@ -121,6 +121,24 @@
     "Explain why the introduction helps.",
     "Suggest sharing the experience."
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    5.66,
+    12.63,
+    19.79,
+    27.85,
+    34.45,
+    41.28,
+    49.21
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-13-before-the-curtain-line-01",
+    "dialogue:hsk4-13-before-the-curtain-line-02",
+    "dialogue:hsk4-13-before-the-curtain-line-03",
+    "dialogue:hsk4-13-before-the-curtain-line-04",
+    "dialogue:hsk4-13-before-the-curtain-line-05",
+    "dialogue:hsk4-13-before-the-curtain-line-06",
+    "dialogue:hsk4-13-before-the-curtain-line-07",
+    "dialogue:hsk4-13-before-the-curtain-line-08"
+  ]
 }

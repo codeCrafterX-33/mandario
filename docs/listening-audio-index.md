@@ -76,3 +76,15 @@ Episode 4 source: `tmp/listening/takes/hsk3-03-quiet-practice/hsk3-practice-v2.w
 | hsk4-06-a-tea-set-for-every-day | A tea set for every day | 16 | 115.26s | HSK 4 lesson 6: Looking closer at value |
 | hsk4-07-an-evening-walk | After a long day | 16 | 109.03s | HSK 4 lesson 7: Habits that keep you well |
 | hsk4-08-by-the-river | A different route | 16 | 118.81s | HSK 4 lesson 8: Seeing beauty in daily life |
+| hsk4-09-the-next-match | The next match | 16 | 105.98s | HSK 4 lesson 9: Moving past setbacks |
+| hsk4-10-a-good-morning | A good morning | 16 | 117.67s | HSK 4 lesson 10: Measuring a good day |
+| hsk4-11-the-bookshop-circle | The bookshop circle | 8 | 56.70s | HSK 4 lesson 11: Books that stay with you |
+| hsk4-12-looking-again | Looking again | 8 | 61.36s | HSK 4 lesson 12: Looking with an open mind |
+| hsk4-13-before-the-curtain | Before the curtain | 8 | 56.02s | HSK 4 lesson 13: Stories in tea and stage |
+| hsk4-14-fewer-bags | Fewer bags | 8 | 44.66s | HSK 4 lesson 14: Protecting where we live |
+| hsk4-15-one-small-step | One small step | 8 | 54.08s | HSK 4 lesson 15: Encouraging someone to grow |
+| hsk4-16-neighbors-show-up | Neighbors show up | 8 | 48.73s | HSK 4 lesson 16: Small choices, better days |
+| hsk4-17-the-cooler-path | The cooler path | 8 | 58.05s | HSK 4 lesson 17: In step with the seasons |
+| hsk4-18-study-with-fewer-alerts | Study with fewer alerts | 8 | 60.75s | HSK 4 lesson 18: How technology shapes our day |
+| hsk4-19-a-taste-of-home | A taste of home | 8 | 57.25s | HSK 4 lesson 19: The taste of ordinary life |
+| hsk4-20-at-the-gate | At the gate | 8 | 59.48s | HSK 4 lesson 20: Looking back at the journey |

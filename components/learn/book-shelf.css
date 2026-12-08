@@ -601,6 +601,13 @@
   .bs-poster-svg {
     height: 44svh;
   }
+
+  /* Mobile Safari can drop filtered SVG masks after a dialog animation.
+     Keep the complete cover visible without an ink-mask compositing layer. */
+  .bs-poster-art {
+    mask: none;
+    -webkit-mask: none;
+  }
 }
 
 /* ── Dark Lacquer Vault Theme (HSK 1–6 Series Shelf) ──────────────────── */

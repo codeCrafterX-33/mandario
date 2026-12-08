@@ -177,6 +177,40 @@
     "Confirm when you’ll meet and state your aim.",
     "Offer a plan for rain."
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    5.88,
+    14.33,
+    22.96,
+    31.2,
+    37.18,
+    47.3,
+    53.62,
+    60.91,
+    67.31,
+    74.28,
+    82.49,
+    91.65,
+    99.61,
+    104.94,
+    111.54
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-10-a-good-morning-line-01",
+    "dialogue:hsk4-10-a-good-morning-line-02",
+    "dialogue:hsk4-10-a-good-morning-line-03",
+    "dialogue:hsk4-10-a-good-morning-line-04",
+    "dialogue:hsk4-10-a-good-morning-line-05",
+    "dialogue:hsk4-10-a-good-morning-line-06",
+    "dialogue:hsk4-10-a-good-morning-line-07",
+    "dialogue:hsk4-10-a-good-morning-line-08",
+    "dialogue:hsk4-10-a-good-morning-line-09",
+    "dialogue:hsk4-10-a-good-morning-line-10",
+    "dialogue:hsk4-10-a-good-morning-line-11",
+    "dialogue:hsk4-10-a-good-morning-line-12",
+    "dialogue:hsk4-10-a-good-morning-line-13",
+    "dialogue:hsk4-10-a-good-morning-line-14",
+    "dialogue:hsk4-10-a-good-morning-line-15",
+    "dialogue:hsk4-10-a-good-morning-line-16"
+  ]
 }

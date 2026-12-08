@@ -1,0 +1,144 @@
+{
+  "title": "A taste of home",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-flavors-of-home",
+  "audioKey": "dialogue:hsk4-19-a-taste-of-home",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "你今天做的西红柿汤跟上次不一样。谁喝了都说好喝，可我尝不出来你改了什么。",
+      "nǐ jīn tiān zuò de xī hóng shì tāng gēn shàng cì bù yí yàng 。 shuí hē le dōu shuō hǎo hē ， kě wǒ cháng bù chū lái nǐ gǎi le shén me 。",
+      "Today’s tomato soup is different. Everyone likes it, but I can’t tell what you changed."
+    ],
+    [
+      "Chen",
+      "我少放了一点儿盐，最后加了两勺葡萄汁。汤就有一点儿酸，也有一点儿甜。",
+      "wǒ shǎo fàng le yì diǎn ér yán ， zuì hòu jiā le liǎng sháo pú táo zhī 。 tāng jiù yǒu yì diǎn ér suān ， yě yǒu yì diǎn ér tián 。",
+      "I used a bit less salt and added two spoonfuls of grape juice at the end. It’s a little sour and a little sweet."
+    ],
+    [
+      "Lin",
+      "难怪。我本来以为你放了糖。那桌上的饺子也是你自己做的吗？",
+      "nán guài 。 wǒ běn lái yǐ wéi nǐ fàng le táng 。 nà zhuō shàng de jiǎo zǐ yě shì nǐ zì jǐ zuò de ma ？",
+      "That explains it. I thought you added sugar. Did you make the dumplings on the table too?"
+    ],
+    [
+      "Chen",
+      "饺子是我姐姐包的，我只负责煮。最难的地方在于，水开了以后不能一直用大火。",
+      "jiǎo zǐ shì wǒ jiě jie bāo de ， wǒ zhī fù zé zhǔ 。 zuì nán de dì fāng zài yú ， shuǐ kāi le yǐ hòu bù néng yì zhí yòng dà huǒ 。",
+      "My sister made the dumplings. I just boiled them. The tricky part is to turn down the heat once the water boils."
+    ],
+    [
+      "Lin",
+      "那我下次也试试。要是请朋友来家里吃饭，什么菜最容易提前准备？",
+      "nà wǒ xià cì yě shì shì 。 yào shi qǐng péng yǒu lái jiā lǐ chī fàn ， shén me cài zuì róng yì tí qián zhǔn bèi ？",
+      "I’ll try that next time. If friends come over, what’s easiest to prepare in advance?"
+    ],
+    [
+      "Chen",
+      "总的来说，汤比较方便。人还没到就可以做上，等他们来齐了再煮饺子。",
+      "zǒng de lái shuō ， tāng bǐ jiào fāng biàn 。 rén hái méi dào jiù kě yǐ zuò shàng ， děng tā men lái qí le zài zhǔ jiǎo zǐ 。",
+      "In general, soup is convenient. Start it before anyone arrives and boil the dumplings once everyone is there."
+    ],
+    [
+      "Lin",
+      "好主意。那我星期六先把菜买好。要是他们不喜欢酸的，我就少放点儿葡萄汁。",
+      "hǎo zhǔ yì 。 nà wǒ xīng qī liù xiān bǎ cài mǎi hǎo 。 yào shi tā men bù xǐ huan suān de ， wǒ jiù shǎo fàng diǎn ér pú táo zhī 。",
+      "Good idea. I’ll shop first on Saturday. If they don’t like sour food, I’ll use less grape juice."
+    ],
+    [
+      "Chen",
+      "可以。你先尝一口，再决定要不要加。家里做饭的好处就在于，想怎么改就怎么改。",
+      "kě yǐ 。 nǐ xiān cháng yì kǒu ， zài jué dìng yào bu yào jiā 。 jiā lǐ zuò fàn de hǎo chù jiù zài yú ， xiǎng zěn me gǎi jiù zěn me gǎi 。",
+      "Sure. Taste it first, then decide whether to add more. The nice thing about cooking at home is that you can adjust it however you like."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 1,
+      "answer": 2,
+      "prompt": "陈最后加了什么？",
+      "options": [
+        "糖。",
+        "水。",
+        "葡萄汁。"
+      ],
+      "cue": "听陈说汤的味道从哪里来。"
+    },
+    {
+      "line": 3,
+      "answer": 0,
+      "prompt": "Who made the dumplings?",
+      "options": [
+        "Chen’s sister.",
+        "Chen.",
+        "Lin."
+      ],
+      "cue": "Separate who made them from who cooked them."
+    },
+    {
+      "line": 3,
+      "answer": 1,
+      "prompt": "水开以后，陈说不能一直用什么？",
+      "options": [
+        "小勺。",
+        "大火。",
+        "冷水。"
+      ],
+      "cue": "听陈说煮饺子最难的地方。"
+    },
+    {
+      "line": 5,
+      "answer": 0,
+      "prompt": "Which dish can be started before the guests arrive?",
+      "options": [
+        "The soup.",
+        "The dumplings.",
+        "A fruit dish."
+      ],
+      "cue": "Listen for which dish comes first."
+    },
+    {
+      "line": 7,
+      "answer": 2,
+      "prompt": "陈让林加东西前先做什么？",
+      "options": [
+        "问姐姐。",
+        "把火关掉。",
+        "尝一口。"
+      ],
+      "cue": "听最后一句建议。"
+    }
+  ],
+  "intentCues": [
+    "Notice a difference and ask about it.",
+    "Explain what changed the flavor.",
+    "Say what you guessed and ask about another dish.",
+    "Explain who did what and name the tricky part.",
+    "Ask for a dish you can prepare ahead.",
+    "Recommend a dish and explain timing.",
+    "Make a plan and adapt it to guests.",
+    "Suggest tasting and explain why you like home cooking."
+  ],
+  "starts": [
+    0,
+    6.62,
+    14.59,
+    20.57,
+    28.56,
+    35.14,
+    42.44,
+    49.85
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-19-a-taste-of-home-line-01",
+    "dialogue:hsk4-19-a-taste-of-home-line-02",
+    "dialogue:hsk4-19-a-taste-of-home-line-03",
+    "dialogue:hsk4-19-a-taste-of-home-line-04",
+    "dialogue:hsk4-19-a-taste-of-home-line-05",
+    "dialogue:hsk4-19-a-taste-of-home-line-06",
+    "dialogue:hsk4-19-a-taste-of-home-line-07",
+    "dialogue:hsk4-19-a-taste-of-home-line-08"
+  ]
+}

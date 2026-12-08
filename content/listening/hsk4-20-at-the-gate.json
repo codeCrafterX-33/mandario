@@ -1,0 +1,144 @@
+{
+  "title": "At the gate",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-views-along-the-way",
+  "audioKey": "dialogue:hsk4-20-at-the-gate",
+  "targetSeconds": 85,
+  "lines": [
+    [
+      "Lin",
+      "你已经到机场了吗？我刚看见消息，说高速公路上堵了好长一段。",
+      "nǐ yǐ jīng dào jī chǎng le ma ？ wǒ gāng kàn jiàn xiāo xī ， shuō gāo sù gōng lù shang dǔ le hǎo cháng yí duàn 。",
+      "Are you at the airport yet? I just saw a report that traffic was backed up for a long stretch on the highway."
+    ],
+    [
+      "Chen",
+      "到了。我怕堵车，所以一出门就坐上了地铁。一路很顺利，比计划早到了半个小时。",
+      "dào le 。 wǒ pà dǔ chē ， suǒ yǐ yì chū mén jiù zuò shàng le dì tiě 。 yí lù hěn shùn lì ， bǐ jì huà zǎo dào le bàn gè xiǎo shí 。",
+      "Yes. I was worried about traffic, so I took the subway as soon as I left. It went smoothly, and I arrived half an hour early."
+    ],
+    [
+      "Lin",
+      "太好了。那你的航班究竟几点起飞？你昨天说是十点，后来又收到了一个消息。",
+      "tài hǎo le 。 nà nǐ de háng bān jiū jìng jǐ diǎn qǐ fēi ？ nǐ zuó tiān shuō shì shí diǎn ， hòu lái yòu shōu dào le yí gè xiāo xī 。",
+      "Great. When exactly does your flight take off? Yesterday you said ten, and then you got another message."
+    ],
+    [
+      "Chen",
+      "还是十点。那个消息只说登机口从八号换到了十二号。我一拿到登机牌就过去看了。",
+      "hái shì shí diǎn 。 nà ge xiāo xī zhī shuō dēng jī kǒu cóng bā hào huàn dào le shí èr hào 。 wǒ yì ná dào dēng jī pái jiù guò qù kàn le 。",
+      "Still ten. The message only said the gate moved from eight to twelve. I went to check as soon as I got my boarding pass."
+    ],
+    [
+      "Lin",
+      "现在离登机还有时间吧？你说旅行的时候想写点儿东西，今天可以先写一段。",
+      "xiàn zài lí dēng jī hái yǒu shí jiān ba ？ nǐ shuō lǚ xíng de shí hòu xiǎng xiě diǎn ér dōng xī ， jīn tiān kě yǐ xiān xiě yí duàn 。",
+      "You’ve got time before boarding, right? You wanted to write during your trip. You could start a passage now."
+    ],
+    [
+      "Chen",
+      "我已经在写了。写着写着，就想起我们上次一起旅行的时候，还在车站找错过出口。",
+      "wǒ yǐ jīng zài xiě le 。 xiě zhe xiě zhe ， jiù xiǎng qǐ wǒ men shàng cì yì qǐ lǚ xíng de shí hòu ， hái zài chē zhàn zhǎo cuò guò chū kǒu 。",
+      "I’ve started. As I wrote, I remembered our last trip together and how we went to the wrong exit at the station."
+    ],
+    [
+      "Lin",
+      "哈哈，想起来还挺有意思的。这次到地方以后，别急着找车，先把住的地方问清楚。",
+      "hā hā ， xiǎng qǐ lái hái tǐng yǒu yì sī de 。 zhè cì dào dì fāng yǐ hòu ， bié jí zhe zhǎo chē ， xiān bǎ zhù de dì fāng wèn qīng chǔ 。",
+      "That’s funny looking back. When you arrive this time, don’t rush to get a car. Check exactly where you’re staying first."
+    ],
+    [
+      "Chen",
+      "好。一降落我就给你发消息。现在开始登机了，我先把本子收起来。",
+      "hǎo 。 yí jiàng luò wǒ jiù gěi nǐ fā xiāo xī 。 xiàn zài kāi shǐ dēng jī le ， wǒ xiān bǎ běn zi shōu qǐ lái 。",
+      "Okay. I’ll text as soon as I land. Boarding is starting. I’ll put my notebook away."
+    ]
+  ],
+  "questions": [
+    {
+      "line": 1,
+      "answer": 1,
+      "prompt": "陈怎么去机场的？",
+      "options": [
+        "坐出租车。",
+        "坐地铁。",
+        "坐公共汽车。"
+      ],
+      "cue": "听陈说为了避开堵车选了什么。"
+    },
+    {
+      "line": 1,
+      "answer": 0,
+      "prompt": "How early did Chen arrive?",
+      "options": [
+        "Half an hour early.",
+        "An hour early.",
+        "Two hours early."
+      ],
+      "cue": "Listen to the comparison with the plan."
+    },
+    {
+      "line": 3,
+      "answer": 2,
+      "prompt": "登机口换到了几号？",
+      "options": [
+        "八号。",
+        "十号。",
+        "十二号。"
+      ],
+      "cue": "听清旧号码和新号码。"
+    },
+    {
+      "line": 5,
+      "answer": 1,
+      "prompt": "What did Chen remember while writing?",
+      "options": [
+        "Missing a flight.",
+        "Going to the wrong station exit.",
+        "Losing a boarding pass."
+      ],
+      "cue": "Listen to the memory from their last trip."
+    },
+    {
+      "line": 7,
+      "answer": 0,
+      "prompt": "陈什么时候给林发消息？",
+      "options": [
+        "一降落就发。",
+        "吃完晚饭再发。",
+        "到机场以前发。"
+      ],
+      "cue": "听陈说接下来什么时候联系。"
+    }
+  ],
+  "intentCues": [
+    "Ask whether your friend made it.",
+    "Explain your route and arrival time.",
+    "Ask for the final departure time.",
+    "Explain what changed and what didn’t.",
+    "Suggest something to do while waiting.",
+    "Say what writing brought to mind.",
+    "Recall a memory and give advice.",
+    "Say when you’ll check in and prepare to board."
+  ],
+  "starts": [
+    0,
+    5.35,
+    13.03,
+    20.56,
+    28.36,
+    35.53,
+    44.66,
+    52.84
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-20-at-the-gate-line-01",
+    "dialogue:hsk4-20-at-the-gate-line-02",
+    "dialogue:hsk4-20-at-the-gate-line-03",
+    "dialogue:hsk4-20-at-the-gate-line-04",
+    "dialogue:hsk4-20-at-the-gate-line-05",
+    "dialogue:hsk4-20-at-the-gate-line-06",
+    "dialogue:hsk4-20-at-the-gate-line-07",
+    "dialogue:hsk4-20-at-the-gate-line-08"
+  ]
+}

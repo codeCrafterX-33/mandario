@@ -47,6 +47,18 @@ import hsk4BuyingWhatFits from '@/content/listening/hsk4-05-buying-what-fits.jso
 import hsk4TeaSet from '@/content/listening/hsk4-06-a-tea-set-for-every-day.json';
 import hsk4EveningWalk from '@/content/listening/hsk4-07-an-evening-walk.json';
 import hsk4River from '@/content/listening/hsk4-08-by-the-river.json';
+import hsk4Episode9 from '@/content/listening/hsk4-09-the-next-match.json';
+import hsk4Episode10 from '@/content/listening/hsk4-10-a-good-morning.json';
+import hsk4Episode11 from '@/content/listening/hsk4-11-the-bookshop-circle.json';
+import hsk4Episode12 from '@/content/listening/hsk4-12-looking-again.json';
+import hsk4Episode13 from '@/content/listening/hsk4-13-before-the-curtain.json';
+import hsk4Episode14 from '@/content/listening/hsk4-14-fewer-bags.json';
+import hsk4Episode15 from '@/content/listening/hsk4-15-one-small-step.json';
+import hsk4Episode16 from '@/content/listening/hsk4-16-neighbors-show-up.json';
+import hsk4Episode17 from '@/content/listening/hsk4-17-the-cooler-path.json';
+import hsk4Episode18 from '@/content/listening/hsk4-18-study-with-fewer-alerts.json';
+import hsk4Episode19 from '@/content/listening/hsk4-19-a-taste-of-home.json';
+import hsk4Episode20 from '@/content/listening/hsk4-20-at-the-gate.json';
 
 export type ListeningEpisode = Omit<typeof hsk1Cafe, 'prerequisite'> & {
   /** Optional course link; standalone scenes have an authoring vocabulary ceiling instead. */
@@ -106,6 +118,18 @@ export const listeningEpisodes: ListeningEpisode[] = [
   { ...hsk4TeaSet, id: 'hsk4-06-a-tea-set-for-every-day', trackId: 'hsk-4' },
   { ...hsk4EveningWalk, id: 'hsk4-07-an-evening-walk', trackId: 'hsk-4' },
   { ...hsk4River, id: 'hsk4-08-by-the-river', trackId: 'hsk-4' },
+  { ...hsk4Episode9, id: 'hsk4-09-the-next-match', trackId: 'hsk-4' },
+  { ...hsk4Episode10, id: 'hsk4-10-a-good-morning', trackId: 'hsk-4' },
+  { ...hsk4Episode11, id: 'hsk4-11-the-bookshop-circle', trackId: 'hsk-4' },
+  { ...hsk4Episode12, id: 'hsk4-12-looking-again', trackId: 'hsk-4' },
+  { ...hsk4Episode13, id: 'hsk4-13-before-the-curtain', trackId: 'hsk-4' },
+  { ...hsk4Episode14, id: 'hsk4-14-fewer-bags', trackId: 'hsk-4' },
+  { ...hsk4Episode15, id: 'hsk4-15-one-small-step', trackId: 'hsk-4' },
+  { ...hsk4Episode16, id: 'hsk4-16-neighbors-show-up', trackId: 'hsk-4' },
+  { ...hsk4Episode17, id: 'hsk4-17-the-cooler-path', trackId: 'hsk-4' },
+  { ...hsk4Episode18, id: 'hsk4-18-study-with-fewer-alerts', trackId: 'hsk-4' },
+  { ...hsk4Episode19, id: 'hsk4-19-a-taste-of-home', trackId: 'hsk-4' },
+  { ...hsk4Episode20, id: 'hsk4-20-at-the-gate', trackId: 'hsk-4' },
 ];
 
 export function findListeningEpisode(id: string) {

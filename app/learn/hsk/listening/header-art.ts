@@ -49,6 +49,18 @@ const illustrations: Readonly<Record<string, string>> = {
   'hsk4-06-a-tea-set-for-every-day': 'listening/a-tea-set-for-every-day',
   'hsk4-07-an-evening-walk': 'listening/after-a-long-day',
   'hsk4-08-by-the-river': 'listening/a-different-route',
+  'hsk4-09-the-next-match': 'listening/hsk4-09-the-next-match',
+  'hsk4-10-a-good-morning': 'listening/hsk4-10-a-good-morning',
+  'hsk4-11-the-bookshop-circle': 'listening/hsk4-11-the-bookshop-circle',
+  'hsk4-12-looking-again': 'listening/hsk4-12-looking-again',
+  'hsk4-13-before-the-curtain': 'listening/hsk4-13-before-the-curtain',
+  'hsk4-14-fewer-bags': 'listening/hsk4-14-fewer-bags',
+  'hsk4-15-one-small-step': 'listening/hsk4-15-one-small-step',
+  'hsk4-16-neighbors-show-up': 'listening/hsk4-16-neighbors-show-up',
+  'hsk4-17-the-cooler-path': 'listening/hsk4-17-the-cooler-path',
+  'hsk4-18-study-with-fewer-alerts': 'listening/hsk4-18-study-with-fewer-alerts',
+  'hsk4-19-a-taste-of-home': 'listening/hsk4-19-a-taste-of-home',
+  'hsk4-20-at-the-gate': 'listening/hsk4-20-at-the-gate',
 };
 
 export function listeningHeaderImage(episodeId: string) {

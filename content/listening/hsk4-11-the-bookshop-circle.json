@@ -121,6 +121,24 @@
     "Arrange when and where to meet.",
     "Offer to share your notes."
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    3.98,
+    11.83,
+    18.22,
+    25.1,
+    33.74,
+    41.33,
+    50
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-11-the-bookshop-circle-line-01",
+    "dialogue:hsk4-11-the-bookshop-circle-line-02",
+    "dialogue:hsk4-11-the-bookshop-circle-line-03",
+    "dialogue:hsk4-11-the-bookshop-circle-line-04",
+    "dialogue:hsk4-11-the-bookshop-circle-line-05",
+    "dialogue:hsk4-11-the-bookshop-circle-line-06",
+    "dialogue:hsk4-11-the-bookshop-circle-line-07",
+    "dialogue:hsk4-11-the-bookshop-circle-line-08"
+  ]
 }

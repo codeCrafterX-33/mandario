@@ -354,7 +354,7 @@ export function BookShelfHero({
 
     const dur = st.reducedMotion ? 1 : 950;
     detail.getAnimations().forEach((a) => a.cancel());
-    detail.animate(
+    const opening = detail.animate(
       [
         {
           clipPath: `inset(${top}px ${right}px ${bottom}px ${left}px round 4px)`,
@@ -371,6 +371,14 @@ export function BookShelfHero({
         fill: "both",
       },
     );
+
+    opening.onfinish = () => {
+      // Release the animated clipping layer once open. Keeping it composited
+      // can make nested SVG artwork disappear in mobile Safari.
+      detail.style.clipPath = "none";
+      detail.style.transform = "none";
+      opening.cancel();
+    };
 
     detailLineRefs.current.forEach((line, i) => {
       if (!line) return;
@@ -391,7 +399,7 @@ export function BookShelfHero({
 
     // Ink blot SVG mask reveal (instant on low-end / reduced-motion to avoid heavy SVG filter frames)
     cancelAnimationFrame(st.inkRafId);
-    if (st.reducedMotion || st.lowEnd) {
+    if (st.reducedMotion || st.lowEnd || window.matchMedia("(max-width: 767px)").matches) {
       for (const el of blobRefs.current) {
         el?.setAttribute("r", "720");
       }
@@ -1196,7 +1204,7 @@ export function BookShelfHero({
                   </mask>
                 </defs>
 
-                <g mask="url(#bs-ink-mask)">
+                <g className="bs-poster-art" mask="url(#bs-ink-mask)">
                   <rect width="474" height="900" rx="8" fill="#EAE3DE" />
                   <rect
                     x="14"

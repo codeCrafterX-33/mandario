@@ -121,6 +121,24 @@
     "Plan how to help.",
     "Explain what the learner should do herself."
   ],
-  "starts": [],
-  "lineAudioKeys": []
+  "starts": [
+    0,
+    6.24,
+    12.64,
+    18.52,
+    28.17,
+    35.2,
+    42.5,
+    48.63
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-15-one-small-step-line-01",
+    "dialogue:hsk4-15-one-small-step-line-02",
+    "dialogue:hsk4-15-one-small-step-line-03",
+    "dialogue:hsk4-15-one-small-step-line-04",
+    "dialogue:hsk4-15-one-small-step-line-05",
+    "dialogue:hsk4-15-one-small-step-line-06",
+    "dialogue:hsk4-15-one-small-step-line-07",
+    "dialogue:hsk4-15-one-small-step-line-08"
+  ]
 }
