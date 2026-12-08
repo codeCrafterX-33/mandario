@@ -230,6 +230,10 @@ export function CourseRoadmap({
         </Link>
       </div>
 
+      <nav aria-label="Revision and notes" className="my-5 flex flex-wrap gap-5 font-bold">
+        <Link href="/learn/revision" className="inline-flex min-h-11 items-center underline">Lesson revision books →</Link>
+        <Link href="/profile/notes" className="inline-flex min-h-11 items-center underline">My Study Notes →</Link>
+      </nav>
       <div id="word-bank" className="scroll-mt-24">
         <Link href="/vocabulary/word-bank" prefetch={false} className="mb-3 inline-flex min-h-11 items-center font-bold underline underline-offset-4">View all saved words →</Link>
         {ready && (

@@ -83,6 +83,8 @@ export default async function ProfilePage() {
         <nav aria-label="Dashboard" className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-vermilion-600">
           <Link href="/profile/progress" prefetch={false}>Your progress</Link>
           <Link href="/profile/review" prefetch={false}>Review queue</Link>
+          <Link href="/profile/notes" prefetch={false}>My Study Notes</Link>
+          <Link href="/learn/revision" prefetch={false}>Lesson revision</Link>
           <Link href="/profile/settings" prefetch={false}>Account settings</Link>
           {isAdmin && <Link href="/admin" prefetch={false}>Admin dashboard</Link>}
         </nav>

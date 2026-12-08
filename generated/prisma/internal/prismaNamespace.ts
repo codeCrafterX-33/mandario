@@ -401,6 +401,7 @@ export const ModelName = {
   CourseMembership: 'CourseMembership',
   StudySession: 'StudySession',
   StudyNote: 'StudyNote',
+  PersonalStudyNote: 'PersonalStudyNote',
   ExamCategory: 'ExamCategory',
   Exam: 'Exam',
   Question: 'Question',
@@ -432,7 +433,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "courseMembership" | "studySession" | "studyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseAudio" | "learningGoal" | "listeningAttempt"
+    modelProps: "user" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseAudio" | "learningGoal" | "listeningAttempt"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -729,6 +730,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.StudyNoteCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.StudyNoteCountAggregateOutputType> | number
+        }
+      }
+    }
+    PersonalStudyNote: {
+      payload: Prisma.$PersonalStudyNotePayload<ExtArgs>
+      fields: Prisma.PersonalStudyNoteFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.PersonalStudyNoteFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.PersonalStudyNoteFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>
+        }
+        findFirst: {
+          args: Prisma.PersonalStudyNoteFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.PersonalStudyNoteFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>
+        }
+        findMany: {
+          args: Prisma.PersonalStudyNoteFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>[]
+        }
+        create: {
+          args: Prisma.PersonalStudyNoteCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>
+        }
+        createMany: {
+          args: Prisma.PersonalStudyNoteCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.PersonalStudyNoteCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>[]
+        }
+        delete: {
+          args: Prisma.PersonalStudyNoteDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>
+        }
+        update: {
+          args: Prisma.PersonalStudyNoteUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>
+        }
+        deleteMany: {
+          args: Prisma.PersonalStudyNoteDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.PersonalStudyNoteUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.PersonalStudyNoteUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>[]
+        }
+        upsert: {
+          args: Prisma.PersonalStudyNoteUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$PersonalStudyNotePayload>
+        }
+        aggregate: {
+          args: Prisma.PersonalStudyNoteAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregatePersonalStudyNote>
+        }
+        groupBy: {
+          args: Prisma.PersonalStudyNoteGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.PersonalStudyNoteGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.PersonalStudyNoteCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.PersonalStudyNoteCountAggregateOutputType> | number
         }
       }
     }
@@ -2019,6 +2094,20 @@ export const StudyNoteScalarFieldEnum = {
 export type StudyNoteScalarFieldEnum = (typeof StudyNoteScalarFieldEnum)[keyof typeof StudyNoteScalarFieldEnum]
 
 
+export const PersonalStudyNoteScalarFieldEnum = {
+  id: 'id',
+  userId: 'userId',
+  title: 'title',
+  content: 'content',
+  lessonSlug: 'lessonSlug',
+  revision: 'revision',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type PersonalStudyNoteScalarFieldEnum = (typeof PersonalStudyNoteScalarFieldEnum)[keyof typeof PersonalStudyNoteScalarFieldEnum]
+
+
 export const ExamCategoryScalarFieldEnum = {
   id: 'id',
   name: 'name',
@@ -2710,6 +2799,7 @@ export type GlobalOmitConfig = {
   courseMembership?: Prisma.CourseMembershipOmit
   studySession?: Prisma.StudySessionOmit
   studyNote?: Prisma.StudyNoteOmit
+  personalStudyNote?: Prisma.PersonalStudyNoteOmit
   examCategory?: Prisma.ExamCategoryOmit
   exam?: Prisma.ExamOmit
   question?: Prisma.QuestionOmit

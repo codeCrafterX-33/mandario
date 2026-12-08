@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { SavedWordsDeck } from "./SavedWordsDeck";
+import styles from "./word-bank.module.css";
 import { useCourseSave } from "./useCourseSave";
 import { readSavedWords, savedWordsStorageKey, type SavedWordEntry } from "@/lib/chinese-tones";
 
@@ -26,7 +27,7 @@ export function WordBank({ initialWords, userId }: { initialWords: SavedWordEntr
   return <>
     {saveState === "error" && <p role="alert">Your changes could not be saved. Keep this page open. <button type="button" onClick={retrySave}>Retry saving</button></p>}
     {saveState === "saving" && <p role="status">Saving changes…</p>}
-    {ready ? <SavedWordsDeck words={words} trackId="elementary-1" onRemove={remove} /> : <p role="status">Loading your word bank…</p>}
+    {ready ? <div className={styles.book}><SavedWordsDeck words={words} trackId="elementary-1" onRemove={remove} /></div> : <p role="status">Loading your word bank…</p>}
     {ready && words.length === 0 && <Link href="/vocabulary" className="mt-4 inline-flex min-h-11 items-center font-bold underline underline-offset-4">Find words to save →</Link>}
   </>;
 }

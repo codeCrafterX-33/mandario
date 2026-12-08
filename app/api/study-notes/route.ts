@@ -1,0 +1,46 @@
+import { NextResponse } from "next/server";
+import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
+import { canAccessLearningLibrary } from "@/lib/course-membership";
+import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
+import { prismadb } from "@/lib/prismadb";
+import { assertSameOrigin, readBoundedJson, RequestValidationError } from "@/lib/request-safety";
+import { parsePersonalNote, noteRevision } from "@/lib/personal-study-note";
+
+async function mutate(request: Request) {
+  try {
+    assertSameOrigin(request);
+    if (!isClerkConfigured() || !isDatabaseConfigured()) return NextResponse.json({ error: "Account notes are currently unavailable." }, { status: 503 });
+    const userId = await syncCurrentClerkUser();
+    if (!userId) return NextResponse.json({ error: "Sign in to save notes." }, { status: 401 });
+    if (!(await canAccessLearningLibrary(userId))) return NextResponse.json({ error: "Learning access required." }, { status: 403 });
+    const body = await readBoundedJson(request);
+    let note;
+    let revision;
+    try {
+      if (request.method === "DELETE") {
+        if (!body || typeof body !== "object" || !("id" in body) || typeof body.id !== "string" || body.id.length > 80) throw new Error("Invalid note.");
+        note = { id: body.id };
+      } else note = parsePersonalNote(body);
+      if (request.method !== "POST") revision = noteRevision((body as Record<string, unknown>).revision);
+    } catch (error) { return NextResponse.json({ error: (error as Error).message }, { status: 400 }); }
+    if (request.method === "POST") {
+      const data = note as ReturnType<typeof parsePersonalNote>;
+      // Client-generated IDs make retries safe, without overwriting an existing note.
+      const result = await prismadb.personalStudyNote.upsert({ where: { id: data.id }, create: { ...data, userId }, update: {}, select: { userId: true, title: true, content: true, lessonSlug: true } });
+      if (result.userId !== userId || result.title !== data.title || result.content !== data.content || result.lessonSlug !== data.lessonSlug) return NextResponse.json({ error: "This note was already saved with different text. Your draft is still here; reload to edit the saved version." }, { status: 409 });
+    } else {
+      const where = { id: note.id, userId, revision };
+      const result = request.method === "DELETE"
+        ? await prismadb.personalStudyNote.deleteMany({ where })
+        : await prismadb.personalStudyNote.updateMany({ where, data: { ...(note as ReturnType<typeof parsePersonalNote>), revision: { increment: 1 } } });
+      if (!result.count) return NextResponse.json({ error: "This note changed or was removed elsewhere. Your draft is still here; reload before editing again." }, { status: 409 });
+    }
+    return NextResponse.json({ saved: true });
+  } catch (error) {
+    if (error instanceof RequestValidationError) return NextResponse.json({ error: error.message }, { status: error.status });
+    return NextResponse.json({ error: "Your note could not be saved. Your draft is still here; please try again." }, { status: 503 });
+  }
+}
+export const POST = mutate;
+export const PATCH = mutate;
+export const DELETE = mutate;

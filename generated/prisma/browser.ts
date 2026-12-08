@@ -38,6 +38,11 @@ export type StudySession = Prisma.StudySessionModel
  */
 export type StudyNote = Prisma.StudyNoteModel
 /**
+ * Model PersonalStudyNote
+ * 
+ */
+export type PersonalStudyNote = Prisma.PersonalStudyNoteModel
+/**
  * Model ExamCategory
  * 
  */

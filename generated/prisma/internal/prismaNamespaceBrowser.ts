@@ -55,6 +55,7 @@ export const ModelName = {
   CourseMembership: 'CourseMembership',
   StudySession: 'StudySession',
   StudyNote: 'StudyNote',
+  PersonalStudyNote: 'PersonalStudyNote',
   ExamCategory: 'ExamCategory',
   Exam: 'Exam',
   Question: 'Question',
@@ -151,6 +152,20 @@ export const StudyNoteScalarFieldEnum = {
 } as const
 
 export type StudyNoteScalarFieldEnum = (typeof StudyNoteScalarFieldEnum)[keyof typeof StudyNoteScalarFieldEnum]
+
+
+export const PersonalStudyNoteScalarFieldEnum = {
+  id: 'id',
+  userId: 'userId',
+  title: 'title',
+  content: 'content',
+  lessonSlug: 'lessonSlug',
+  revision: 'revision',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type PersonalStudyNoteScalarFieldEnum = (typeof PersonalStudyNoteScalarFieldEnum)[keyof typeof PersonalStudyNoteScalarFieldEnum]
 
 
 export const ExamCategoryScalarFieldEnum = {

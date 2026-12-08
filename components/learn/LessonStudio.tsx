@@ -281,6 +281,10 @@ export function LessonStudio({
         data-text-size={textSize}
       >
         <div className="learn-wrap">
+          <nav aria-label="Lesson notebook" className="mb-6 flex flex-wrap gap-3 text-sm font-bold">
+            <Link href={`/learn/revision/${lesson.slug}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#175a67] bg-[#175a67] px-5 py-3 !text-white shadow-sm transition hover:bg-[#104653] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#175a67]">Lesson revision <span aria-hidden="true">→</span></Link>
+            <Link href={`/profile/notes?lesson=${lesson.slug}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#175a67] bg-[#fffaf0] px-5 py-3 !text-[#175a67] shadow-sm transition hover:bg-[#e3efeb] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#175a67]">Write a study note <span aria-hidden="true">↗</span></Link>
+          </nav>
           <div className="learn-top-bar">
             <Link href={trackHref} className="learn-back" prefetch={false}>
               ← {isHsk ? trackLabel : "All adventures"}

@@ -482,12 +482,6 @@
   }
 }
 
-@media (hover: none), (max-width: 640px) {
-  .vocab-carousel-rotor {
-    transition-duration: 150ms;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .vocab-carousel-rotor {
     transition-duration: 0.01ms;

@@ -22,8 +22,8 @@ export default async function WordBankPage() {
   }) : null;
 
   return (
-    <main className="learn-page min-h-screen bg-paper px-5 py-12 sm:px-8" style={{ backgroundImage: "linear-gradient(rgba(250,247,242,.86), rgba(250,247,242,.96)), url('/images/mandario/learn-study-painting.webp')", backgroundSize: "cover", backgroundPosition: "center top" }}>
-      <div className="learn-shell mx-auto max-w-6xl">
+    <main className="min-h-screen bg-paper px-5 py-12 sm:px-8" style={{ backgroundImage: "linear-gradient(rgba(250,247,242,.35), rgba(250,247,242,.72)), url('/images/mandario/word-bank-painting.webp')", backgroundSize: "cover", backgroundPosition: "center top", backgroundRepeat: "no-repeat" }}>
+      <div className="learn-shell mx-auto max-w-6xl" style={{ background: "transparent" }}>
         <Link href="/vocabulary" className="inline-flex min-h-11 items-center font-bold text-emerald-950 underline underline-offset-4">← Vocabulary Studio</Link>
         <header className="mb-8 mt-5">
           <h1 className="text-4xl font-black tracking-tight sm:text-5xl">My Word Bank</h1>

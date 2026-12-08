@@ -214,6 +214,7 @@ export type UserWhereInput = {
   savedCourseWords?: Prisma.SavedCourseWordListRelationFilter
   learningGoal?: Prisma.XOR<Prisma.LearningGoalNullableScalarRelationFilter, Prisma.LearningGoalWhereInput> | null
   listeningAttempts?: Prisma.ListeningAttemptListRelationFilter
+  personalStudyNotes?: Prisma.PersonalStudyNoteListRelationFilter
 }
 
 export type UserOrderByWithRelationInput = {
@@ -233,6 +234,7 @@ export type UserOrderByWithRelationInput = {
   savedCourseWords?: Prisma.SavedCourseWordOrderByRelationAggregateInput
   learningGoal?: Prisma.LearningGoalOrderByWithRelationInput
   listeningAttempts?: Prisma.ListeningAttemptOrderByRelationAggregateInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteOrderByRelationAggregateInput
 }
 
 export type UserWhereUniqueInput = Prisma.AtLeast<{
@@ -255,6 +257,7 @@ export type UserWhereUniqueInput = Prisma.AtLeast<{
   savedCourseWords?: Prisma.SavedCourseWordListRelationFilter
   learningGoal?: Prisma.XOR<Prisma.LearningGoalNullableScalarRelationFilter, Prisma.LearningGoalWhereInput> | null
   listeningAttempts?: Prisma.ListeningAttemptListRelationFilter
+  personalStudyNotes?: Prisma.PersonalStudyNoteListRelationFilter
 }, "id">
 
 export type UserOrderByWithAggregationInput = {
@@ -302,6 +305,7 @@ export type UserCreateInput = {
   savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateInput = {
@@ -321,6 +325,7 @@ export type UserUncheckedCreateInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserUpdateInput = {
@@ -340,6 +345,7 @@ export type UserUpdateInput = {
   savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateInput = {
@@ -359,6 +365,7 @@ export type UserUncheckedUpdateInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUncheckedUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
 }
 
 export type UserCreateManyInput = {
@@ -460,6 +467,20 @@ export type UserUpdateOneRequiredWithoutMembershipsNestedInput = {
   upsert?: Prisma.UserUpsertWithoutMembershipsInput
   connect?: Prisma.UserWhereUniqueInput
   update?: Prisma.XOR<Prisma.XOR<Prisma.UserUpdateToOneWithWhereWithoutMembershipsInput, Prisma.UserUpdateWithoutMembershipsInput>, Prisma.UserUncheckedUpdateWithoutMembershipsInput>
+}
+
+export type UserCreateNestedOneWithoutPersonalStudyNotesInput = {
+  create?: Prisma.XOR<Prisma.UserCreateWithoutPersonalStudyNotesInput, Prisma.UserUncheckedCreateWithoutPersonalStudyNotesInput>
+  connectOrCreate?: Prisma.UserCreateOrConnectWithoutPersonalStudyNotesInput
+  connect?: Prisma.UserWhereUniqueInput
+}
+
+export type UserUpdateOneRequiredWithoutPersonalStudyNotesNestedInput = {
+  create?: Prisma.XOR<Prisma.UserCreateWithoutPersonalStudyNotesInput, Prisma.UserUncheckedCreateWithoutPersonalStudyNotesInput>
+  connectOrCreate?: Prisma.UserCreateOrConnectWithoutPersonalStudyNotesInput
+  upsert?: Prisma.UserUpsertWithoutPersonalStudyNotesInput
+  connect?: Prisma.UserWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.UserUpdateToOneWithWhereWithoutPersonalStudyNotesInput, Prisma.UserUpdateWithoutPersonalStudyNotesInput>, Prisma.UserUncheckedUpdateWithoutPersonalStudyNotesInput>
 }
 
 export type UserCreateNestedOneWithoutAttemptsInput = {
@@ -576,6 +597,7 @@ export type UserCreateWithoutMembershipsInput = {
   savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateWithoutMembershipsInput = {
@@ -594,6 +616,7 @@ export type UserUncheckedCreateWithoutMembershipsInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserCreateOrConnectWithoutMembershipsInput = {
@@ -628,6 +651,7 @@ export type UserUpdateWithoutMembershipsInput = {
   savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateWithoutMembershipsInput = {
@@ -640,6 +664,99 @@ export type UserUncheckedUpdateWithoutMembershipsInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   attempts?: Prisma.ExamAttemptUncheckedUpdateManyWithoutUserNestedInput
+  examGrants?: Prisma.ExamAccessGrantUncheckedUpdateManyWithoutUserNestedInput
+  vocabularyProgress?: Prisma.VocabularyProgressUncheckedUpdateManyWithoutUserNestedInput
+  courseLessonProgress?: Prisma.CourseLessonProgressUncheckedUpdateManyWithoutUserNestedInput
+  savedCourseWords?: Prisma.SavedCourseWordUncheckedUpdateManyWithoutUserNestedInput
+  learningGoal?: Prisma.LearningGoalUncheckedUpdateOneWithoutUserNestedInput
+  listeningAttempts?: Prisma.ListeningAttemptUncheckedUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
+}
+
+export type UserCreateWithoutPersonalStudyNotesInput = {
+  id: string
+  email?: string | null
+  firstName?: string | null
+  lastName?: string | null
+  imageUrl?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  deletedAt?: Date | string | null
+  attempts?: Prisma.ExamAttemptCreateNestedManyWithoutUserInput
+  memberships?: Prisma.CourseMembershipCreateNestedManyWithoutUserInput
+  examGrants?: Prisma.ExamAccessGrantCreateNestedManyWithoutUserInput
+  vocabularyProgress?: Prisma.VocabularyProgressCreateNestedManyWithoutUserInput
+  courseLessonProgress?: Prisma.CourseLessonProgressCreateNestedManyWithoutUserInput
+  savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
+  learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
+  listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+}
+
+export type UserUncheckedCreateWithoutPersonalStudyNotesInput = {
+  id: string
+  email?: string | null
+  firstName?: string | null
+  lastName?: string | null
+  imageUrl?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  deletedAt?: Date | string | null
+  attempts?: Prisma.ExamAttemptUncheckedCreateNestedManyWithoutUserInput
+  memberships?: Prisma.CourseMembershipUncheckedCreateNestedManyWithoutUserInput
+  examGrants?: Prisma.ExamAccessGrantUncheckedCreateNestedManyWithoutUserInput
+  vocabularyProgress?: Prisma.VocabularyProgressUncheckedCreateNestedManyWithoutUserInput
+  courseLessonProgress?: Prisma.CourseLessonProgressUncheckedCreateNestedManyWithoutUserInput
+  savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
+  learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
+  listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+}
+
+export type UserCreateOrConnectWithoutPersonalStudyNotesInput = {
+  where: Prisma.UserWhereUniqueInput
+  create: Prisma.XOR<Prisma.UserCreateWithoutPersonalStudyNotesInput, Prisma.UserUncheckedCreateWithoutPersonalStudyNotesInput>
+}
+
+export type UserUpsertWithoutPersonalStudyNotesInput = {
+  update: Prisma.XOR<Prisma.UserUpdateWithoutPersonalStudyNotesInput, Prisma.UserUncheckedUpdateWithoutPersonalStudyNotesInput>
+  create: Prisma.XOR<Prisma.UserCreateWithoutPersonalStudyNotesInput, Prisma.UserUncheckedCreateWithoutPersonalStudyNotesInput>
+  where?: Prisma.UserWhereInput
+}
+
+export type UserUpdateToOneWithWhereWithoutPersonalStudyNotesInput = {
+  where?: Prisma.UserWhereInput
+  data: Prisma.XOR<Prisma.UserUpdateWithoutPersonalStudyNotesInput, Prisma.UserUncheckedUpdateWithoutPersonalStudyNotesInput>
+}
+
+export type UserUpdateWithoutPersonalStudyNotesInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  attempts?: Prisma.ExamAttemptUpdateManyWithoutUserNestedInput
+  memberships?: Prisma.CourseMembershipUpdateManyWithoutUserNestedInput
+  examGrants?: Prisma.ExamAccessGrantUpdateManyWithoutUserNestedInput
+  vocabularyProgress?: Prisma.VocabularyProgressUpdateManyWithoutUserNestedInput
+  courseLessonProgress?: Prisma.CourseLessonProgressUpdateManyWithoutUserNestedInput
+  savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
+  learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
+  listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+}
+
+export type UserUncheckedUpdateWithoutPersonalStudyNotesInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  imageUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  attempts?: Prisma.ExamAttemptUncheckedUpdateManyWithoutUserNestedInput
+  memberships?: Prisma.CourseMembershipUncheckedUpdateManyWithoutUserNestedInput
   examGrants?: Prisma.ExamAccessGrantUncheckedUpdateManyWithoutUserNestedInput
   vocabularyProgress?: Prisma.VocabularyProgressUncheckedUpdateManyWithoutUserNestedInput
   courseLessonProgress?: Prisma.CourseLessonProgressUncheckedUpdateManyWithoutUserNestedInput
@@ -664,6 +781,7 @@ export type UserCreateWithoutAttemptsInput = {
   savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateWithoutAttemptsInput = {
@@ -682,6 +800,7 @@ export type UserUncheckedCreateWithoutAttemptsInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserCreateOrConnectWithoutAttemptsInput = {
@@ -716,6 +835,7 @@ export type UserUpdateWithoutAttemptsInput = {
   savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateWithoutAttemptsInput = {
@@ -734,6 +854,7 @@ export type UserUncheckedUpdateWithoutAttemptsInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUncheckedUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
 }
 
 export type UserCreateWithoutVocabularyProgressInput = {
@@ -752,6 +873,7 @@ export type UserCreateWithoutVocabularyProgressInput = {
   savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateWithoutVocabularyProgressInput = {
@@ -770,6 +892,7 @@ export type UserUncheckedCreateWithoutVocabularyProgressInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserCreateOrConnectWithoutVocabularyProgressInput = {
@@ -804,6 +927,7 @@ export type UserUpdateWithoutVocabularyProgressInput = {
   savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateWithoutVocabularyProgressInput = {
@@ -822,6 +946,7 @@ export type UserUncheckedUpdateWithoutVocabularyProgressInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUncheckedUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
 }
 
 export type UserCreateWithoutExamGrantsInput = {
@@ -840,6 +965,7 @@ export type UserCreateWithoutExamGrantsInput = {
   savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateWithoutExamGrantsInput = {
@@ -858,6 +984,7 @@ export type UserUncheckedCreateWithoutExamGrantsInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserCreateOrConnectWithoutExamGrantsInput = {
@@ -892,6 +1019,7 @@ export type UserUpdateWithoutExamGrantsInput = {
   savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateWithoutExamGrantsInput = {
@@ -910,6 +1038,7 @@ export type UserUncheckedUpdateWithoutExamGrantsInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUncheckedUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
 }
 
 export type UserCreateWithoutCourseLessonProgressInput = {
@@ -928,6 +1057,7 @@ export type UserCreateWithoutCourseLessonProgressInput = {
   savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateWithoutCourseLessonProgressInput = {
@@ -946,6 +1076,7 @@ export type UserUncheckedCreateWithoutCourseLessonProgressInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserCreateOrConnectWithoutCourseLessonProgressInput = {
@@ -980,6 +1111,7 @@ export type UserUpdateWithoutCourseLessonProgressInput = {
   savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateWithoutCourseLessonProgressInput = {
@@ -998,6 +1130,7 @@ export type UserUncheckedUpdateWithoutCourseLessonProgressInput = {
   savedCourseWords?: Prisma.SavedCourseWordUncheckedUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUncheckedUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
 }
 
 export type UserCreateWithoutSavedCourseWordsInput = {
@@ -1016,6 +1149,7 @@ export type UserCreateWithoutSavedCourseWordsInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateWithoutSavedCourseWordsInput = {
@@ -1034,6 +1168,7 @@ export type UserUncheckedCreateWithoutSavedCourseWordsInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUncheckedCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserCreateOrConnectWithoutSavedCourseWordsInput = {
@@ -1068,6 +1203,7 @@ export type UserUpdateWithoutSavedCourseWordsInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateWithoutSavedCourseWordsInput = {
@@ -1086,6 +1222,7 @@ export type UserUncheckedUpdateWithoutSavedCourseWordsInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUncheckedUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUncheckedUpdateOneWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
 }
 
 export type UserCreateWithoutLearningGoalInput = {
@@ -1104,6 +1241,7 @@ export type UserCreateWithoutLearningGoalInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressCreateNestedManyWithoutUserInput
   savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateWithoutLearningGoalInput = {
@@ -1122,6 +1260,7 @@ export type UserUncheckedCreateWithoutLearningGoalInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUncheckedCreateNestedManyWithoutUserInput
   savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedCreateNestedManyWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserCreateOrConnectWithoutLearningGoalInput = {
@@ -1156,6 +1295,7 @@ export type UserUpdateWithoutLearningGoalInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUpdateManyWithoutUserNestedInput
   savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateWithoutLearningGoalInput = {
@@ -1174,6 +1314,7 @@ export type UserUncheckedUpdateWithoutLearningGoalInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUncheckedUpdateManyWithoutUserNestedInput
   savedCourseWords?: Prisma.SavedCourseWordUncheckedUpdateManyWithoutUserNestedInput
   listeningAttempts?: Prisma.ListeningAttemptUncheckedUpdateManyWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
 }
 
 export type UserCreateWithoutListeningAttemptsInput = {
@@ -1192,6 +1333,7 @@ export type UserCreateWithoutListeningAttemptsInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressCreateNestedManyWithoutUserInput
   savedCourseWords?: Prisma.SavedCourseWordCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalCreateNestedOneWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteCreateNestedManyWithoutUserInput
 }
 
 export type UserUncheckedCreateWithoutListeningAttemptsInput = {
@@ -1210,6 +1352,7 @@ export type UserUncheckedCreateWithoutListeningAttemptsInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUncheckedCreateNestedManyWithoutUserInput
   savedCourseWords?: Prisma.SavedCourseWordUncheckedCreateNestedManyWithoutUserInput
   learningGoal?: Prisma.LearningGoalUncheckedCreateNestedOneWithoutUserInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedCreateNestedManyWithoutUserInput
 }
 
 export type UserCreateOrConnectWithoutListeningAttemptsInput = {
@@ -1244,6 +1387,7 @@ export type UserUpdateWithoutListeningAttemptsInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUpdateManyWithoutUserNestedInput
   savedCourseWords?: Prisma.SavedCourseWordUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUpdateOneWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUpdateManyWithoutUserNestedInput
 }
 
 export type UserUncheckedUpdateWithoutListeningAttemptsInput = {
@@ -1262,6 +1406,7 @@ export type UserUncheckedUpdateWithoutListeningAttemptsInput = {
   courseLessonProgress?: Prisma.CourseLessonProgressUncheckedUpdateManyWithoutUserNestedInput
   savedCourseWords?: Prisma.SavedCourseWordUncheckedUpdateManyWithoutUserNestedInput
   learningGoal?: Prisma.LearningGoalUncheckedUpdateOneWithoutUserNestedInput
+  personalStudyNotes?: Prisma.PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput
 }
 
 
@@ -1277,6 +1422,7 @@ export type UserCountOutputType = {
   courseLessonProgress: number
   savedCourseWords: number
   listeningAttempts: number
+  personalStudyNotes: number
 }
 
 export type UserCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
@@ -1287,6 +1433,7 @@ export type UserCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.I
   courseLessonProgress?: boolean | UserCountOutputTypeCountCourseLessonProgressArgs
   savedCourseWords?: boolean | UserCountOutputTypeCountSavedCourseWordsArgs
   listeningAttempts?: boolean | UserCountOutputTypeCountListeningAttemptsArgs
+  personalStudyNotes?: boolean | UserCountOutputTypeCountPersonalStudyNotesArgs
 }
 
 /**
@@ -1348,6 +1495,13 @@ export type UserCountOutputTypeCountListeningAttemptsArgs<ExtArgs extends runtim
   where?: Prisma.ListeningAttemptWhereInput
 }
 
+/**
+ * UserCountOutputType without action
+ */
+export type UserCountOutputTypeCountPersonalStudyNotesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.PersonalStudyNoteWhereInput
+}
+
 
 export type UserSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
@@ -1366,6 +1520,7 @@ export type UserSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = r
   savedCourseWords?: boolean | Prisma.User$savedCourseWordsArgs<ExtArgs>
   learningGoal?: boolean | Prisma.User$learningGoalArgs<ExtArgs>
   listeningAttempts?: boolean | Prisma.User$listeningAttemptsArgs<ExtArgs>
+  personalStudyNotes?: boolean | Prisma.User$personalStudyNotesArgs<ExtArgs>
   _count?: boolean | Prisma.UserCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["user"]>
 
@@ -1412,6 +1567,7 @@ export type UserInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = 
   savedCourseWords?: boolean | Prisma.User$savedCourseWordsArgs<ExtArgs>
   learningGoal?: boolean | Prisma.User$learningGoalArgs<ExtArgs>
   listeningAttempts?: boolean | Prisma.User$listeningAttemptsArgs<ExtArgs>
+  personalStudyNotes?: boolean | Prisma.User$personalStudyNotesArgs<ExtArgs>
   _count?: boolean | Prisma.UserCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type UserIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {}
@@ -1428,6 +1584,7 @@ export type $UserPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs =
     savedCourseWords: Prisma.$SavedCourseWordPayload<ExtArgs>[]
     learningGoal: Prisma.$LearningGoalPayload<ExtArgs> | null
     listeningAttempts: Prisma.$ListeningAttemptPayload<ExtArgs>[]
+    personalStudyNotes: Prisma.$PersonalStudyNotePayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
@@ -1840,6 +1997,7 @@ export interface Prisma__UserClient<T, Null = never, ExtArgs extends runtime.Typ
   savedCourseWords<T extends Prisma.User$savedCourseWordsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.User$savedCourseWordsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$SavedCourseWordPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   learningGoal<T extends Prisma.User$learningGoalArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.User$learningGoalArgs<ExtArgs>>): Prisma.Prisma__LearningGoalClient<runtime.Types.Result.GetResult<Prisma.$LearningGoalPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   listeningAttempts<T extends Prisma.User$listeningAttemptsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.User$listeningAttemptsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$ListeningAttemptPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  personalStudyNotes<T extends Prisma.User$personalStudyNotesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.User$personalStudyNotesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$PersonalStudyNotePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -2454,6 +2612,30 @@ export type User$listeningAttemptsArgs<ExtArgs extends runtime.Types.Extensions.
   take?: number
   skip?: number
   distinct?: Prisma.ListeningAttemptScalarFieldEnum | Prisma.ListeningAttemptScalarFieldEnum[]
+}
+
+/**
+ * User.personalStudyNotes
+ */
+export type User$personalStudyNotesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the PersonalStudyNote
+   */
+  select?: Prisma.PersonalStudyNoteSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the PersonalStudyNote
+   */
+  omit?: Prisma.PersonalStudyNoteOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.PersonalStudyNoteInclude<ExtArgs> | null
+  where?: Prisma.PersonalStudyNoteWhereInput
+  orderBy?: Prisma.PersonalStudyNoteOrderByWithRelationInput | Prisma.PersonalStudyNoteOrderByWithRelationInput[]
+  cursor?: Prisma.PersonalStudyNoteWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.PersonalStudyNoteScalarFieldEnum | Prisma.PersonalStudyNoteScalarFieldEnum[]
 }
 
 /**

@@ -87,6 +87,7 @@ model User {
   savedCourseWords     SavedCourseWord[]
   learningGoal         LearningGoal?
   listeningAttempts    ListeningAttempt[]
+  personalStudyNotes   PersonalStudyNote[]
 
   @@index([email])
   @@map("users")
@@ -143,6 +144,21 @@ model StudyNote {
 
   @@index([isPublished, publishedAt])
   @@map("study_notes")
+}
+
+model PersonalStudyNote {
+  id         String   @id
+  userId     String
+  title      String
+  content    String
+  lessonSlug String?
+  revision   Int      @default(0)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, updatedAt])
+  @@map("personal_study_notes")
 }
 
 model ExamCategory {

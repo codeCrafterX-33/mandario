@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
 import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import type { CourseTrackId } from "@/lib/chinese-course";
@@ -39,18 +39,28 @@ export function SavedWordsDeck({
   trackId: CourseTrackId;
   onRemove: (word: SavedWordEntry) => void;
 }) {
-  const [expanded, setExpanded] = useState(true);
+  const [deckState, setDeckState] = useState<"open" | "closed" | "opening" | "closing">("open");
+  const expanded = deckState === "open" || deckState === "opening";
   const [mode, setMode] = useState<"cards" | "drill">("cards");
   const [flipped, setFlipped] = useState<string[]>([]);
   const [showFrontPinyin, setShowFrontPinyin] = useState(false);
   const [selectedAudio, setSelectedAudio] = useState<string>(words[0]?.hanzi ?? "");
   const [page, setPage] = useState(1);
+  const previousPage = useRef(page);
+  const firstCard = useRef<HTMLButtonElement>(null);
 
   // Active Pinyin typing drill state
   const [drillIdx, setDrillIdx] = useState(0);
   const [typed, setTyped] = useState("");
   const [feedback, setFeedback] = useState<{ ok: boolean; exactTones: boolean } | null>(null);
   const [drillDone, setDrillDone] = useState(false);
+
+  useLayoutEffect(() => {
+    if (previousPage.current === page) return;
+    previousPage.current = page;
+    firstCard.current?.focus({ preventScroll: true });
+    firstCard.current?.scrollIntoView({ block: "start", inline: "nearest", behavior: "instant" });
+  }, [page]);
 
   if (words.length === 0) {
     return (
@@ -101,15 +111,30 @@ export function SavedWordsDeck({
             type="button"
             className="learn-secondary-btn learn-mini-btn"
             aria-expanded={expanded}
-            onClick={() => setExpanded((prev) => !prev)}
+            onClick={() => {
+              if (!expanded) {
+                setDeckState("opening");
+                return;
+              }
+              setDeckState(window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "closed" : "closing");
+            }}
           >
             {expanded ? "Hide deck" : "Open deck"}
           </button>
         </div>
       </div>
 
-      {expanded && (
-        <div className="learn-wordbank-body">
+      {deckState !== "closed" && (
+        <div
+          className="learn-wordbank-body"
+          data-deck-state={deckState}
+          inert={!expanded}
+          onAnimationEnd={(event) => {
+            if (event.target === event.currentTarget && event.animationName === "learn-wordbank-shrink") {
+              setDeckState((state) => state === "closing" ? "closed" : state);
+            }
+          }}
+        >
           <div className="learn-controls learn-wordbank-controls">
             <div className="learn-mode-tabs learn-section-tabs" role="tablist" aria-label="Word bank study mode">
               <button
@@ -166,12 +191,13 @@ export function SavedWordsDeck({
               return (
                 <>
                   <div className="learn-words learn-wordbank-grid">
-                    {pageWords.map((word) => {
+                    {pageWords.map((word, index) => {
                   const isFlipped = flipped.includes(word.hanzi);
                   return (
                     <div key={word.hanzi} className="learn-wordbank-slot">
                       <button
                         type="button"
+                        ref={index === 0 ? firstCard : undefined}
                         className={`learn-word-card ${isFlipped ? "learn-word-card-flipped" : ""}`}
                         aria-pressed={isFlipped}
                         onClick={() => {

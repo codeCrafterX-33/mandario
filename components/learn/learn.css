@@ -2765,6 +2765,33 @@
 
 .learn-wordbank-body {
   margin-top: 18px;
+  transform-origin: top center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .learn-wordbank-body[data-deck-state="opening"] {
+    animation: learn-wordbank-grow 480ms ease-out both;
+  }
+
+  @keyframes learn-wordbank-grow {
+    from { opacity: 0; transform: scale(0.88); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+.learn-wordbank-body[data-deck-state="closing"] {
+  animation: learn-wordbank-shrink 480ms ease-in both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .learn-wordbank-body[data-deck-state="closing"] {
+    animation-duration: 1ms;
+  }
+}
+
+@keyframes learn-wordbank-shrink {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: scale(0.88); }
 }
 
 .learn-wordbank-controls {
@@ -2807,6 +2834,10 @@
 
 .learn-wordbank-grid .learn-wordbank-slot {
   scroll-snap-align: start;
+}
+
+.learn-wordbank-grid .learn-word-card {
+  scroll-margin-top: 84px;
 }
 
 .learn-wordbank-pagination {

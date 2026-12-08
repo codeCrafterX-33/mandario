@@ -1,0 +1,63 @@
+.book {
+  position: relative;
+  isolation: isolate;
+  margin: 34px 0 46px;
+  padding: 8px 10px 12px 30px;
+  border: 1px solid #104653;
+  border-radius: 9px 22px 22px 9px;
+  background: linear-gradient(90deg, #103e49, #236775 15px, #164e5b 27px, #236775 30px);
+  box-shadow: 0 18px 34px rgb(57 42 21 / 18%), 0 3px 6px rgb(57 42 21 / 12%);
+}
+
+/* Stitched cloth spine, kept clear of the interactive page. */
+.book::before {
+  content: "";
+  position: absolute;
+  inset: 17px auto 19px 12px;
+  width: 7px;
+  border-inline: 1px dashed rgb(224 205 158 / 55%);
+  pointer-events: none;
+}
+
+/* A short ribbon tucked into the top of the binding. */
+.book::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: -6px;
+  right: 42px;
+  width: 24px;
+  height: 36px;
+  background: linear-gradient(90deg, #a73528, #cc6550 48%, #ac3b2d);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  pointer-events: none;
+}
+
+.book > :global(.learn-wordbank),
+.page {
+  position: relative;
+  margin: 0;
+  padding: 36px 30px 30px 38px;
+  border: 1px solid #d5c6ac;
+  border-left: 0;
+  border-radius: 3px 15px 15px 3px;
+  background: linear-gradient(90deg, #dfd2b8 0, #f3ead6 10px, #fffaf0 29px, #fffdf6 65%);
+  box-shadow: 0 2px 0 #ded1b9, 0 4px 0 #fbf4e5, 0 6px 0 #cbbb9e, 0 8px 0 #f5ecdb;
+}
+
+.book :global(.learn-wordbank-head) {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #d9ccb5;
+}
+
+@media (max-width: 640px) {
+  .book {
+    margin-top: 28px;
+    padding: 5px 6px 10px 17px;
+    border-radius: 6px 15px 15px 6px;
+  }
+  .book::before { left: 6px; width: 4px; }
+  .book::after { right: 25px; width: 18px; height: 29px; }
+  .book > :global(.learn-wordbank),
+  .page { padding: 32px 16px 22px 20px; }
+}
