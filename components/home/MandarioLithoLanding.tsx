@@ -128,10 +128,20 @@ export function MandarioLithoLanding() {
               <strong>HSK mock exams</strong>, helping learners master tones, vocabulary, and{" "}
               <strong>listening fluency.</strong>
             </p>
-            <div className="litho-hero-actions">
-              <Link href="/hsk-exams" prefetch={false}>Take a Free HSK Mock →</Link>
-              <Link href="/vocabulary" prefetch={false}>Practice Vocabulary →</Link>
-            </div>
+            <nav className="litho-hero-actions" aria-label="Start learning">
+              <Link className="litho-hero-mobile-link" href="/learn" prefetch={false}>
+                <span>Learn Chinese</span><span aria-hidden="true">→</span>
+              </Link>
+              <Link className="litho-hero-mobile-link" href="/learn/hsk/listening" prefetch={false}>
+                <span>Listening Lab</span><span aria-hidden="true">→</span>
+              </Link>
+              <Link href="/hsk-exams" prefetch={false}>
+                <span>Take a Free HSK Mock</span><span aria-hidden="true"> →</span>
+              </Link>
+              <Link href="/vocabulary" prefetch={false}>
+                <span>Practice Vocabulary</span><span aria-hidden="true"> →</span>
+              </Link>
+            </nav>
           </div>
         </section>
 

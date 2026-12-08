@@ -200,6 +200,30 @@ section#home .litho-container {
   border-color: var(--litho-text);
 }
 
+.litho-hero-actions .litho-hero-mobile-link {
+  display: none;
+}
+
+/* Match the breakpoint where the header hides its primary links. */
+@media (max-width: 767px) {
+  .litho-hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem 1rem;
+    font-size: clamp(0.75rem, 3.2vw, 1rem);
+  }
+
+  .litho-hero-actions a,
+  .litho-hero-actions .litho-hero-mobile-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem;
+    min-height: 44px;
+    padding: 0.35rem 0;
+  }
+}
+
 /* Section 2: Craft */
 section#craft {
   min-height: 100vh;
