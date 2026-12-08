@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Hand } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ChineseLesson } from "@/lib/chinese-course";
 import {
@@ -177,6 +178,34 @@ export function BookShelfHero({
   const [progress, setProgress] = useState<CourseProgress>({});
   const [ready, setReady] = useState(false);
   const [lowEnd, setLowEnd] = useState(false);
+  const [showSwipeHint, setShowSwipeHint] = useState(false);
+  const interactedWithShelf = useRef(false);
+
+  useEffect(() => {
+    const shelf = shelfRef.current;
+    if (!shelf) return;
+
+    const mobile = window.matchMedia("(max-width: 767px)");
+    let timer: number | undefined;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!mobile.matches || entry.intersectionRatio < 0.35) return;
+      observer.disconnect();
+      if (interactedWithShelf.current) return;
+      setShowSwipeHint(true);
+      timer = window.setTimeout(() => setShowSwipeHint(false), 5500);
+    }, { threshold: 0.35 });
+    const updateObservation = () => {
+      if (mobile.matches && timer === undefined && !interactedWithShelf.current) observer.observe(shelf);
+      else observer.disconnect();
+    };
+    updateObservation();
+    mobile.addEventListener("change", updateObservation);
+    return () => {
+      mobile.removeEventListener("change", updateObservation);
+      observer.disconnect();
+      window.clearTimeout(timer);
+    };
+  }, []);
 
   const engineRef = useRef({
     s: count + initialIndex, // restore the last studied book in the middle copy
@@ -858,9 +887,19 @@ export function BookShelfHero({
       <div
         className="bs-shelf"
         ref={shelfRef}
+        onPointerDownCapture={() => {
+          interactedWithShelf.current = true;
+          setShowSwipeHint(false);
+        }}
         onPointerDown={handleShelfPointerDown}
         onWheel={handleShelfWheel}
       >
+        {showSwipeHint && (
+          <div className="bs-swipe-hint" aria-hidden="true">
+            <Hand className="bs-swipe-hand" size={23} />
+            <span>Swipe left or right</span>
+          </div>
+        )}
         <div className="bs-stage" ref={stageRef}>
           {virtualBooks.map(({ v, lesson }) => {
             const doneCount = ready

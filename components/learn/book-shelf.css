@@ -152,6 +152,43 @@
   cursor: grabbing;
 }
 
+.bs-swipe-hint {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .bs-swipe-hint {
+    position: absolute;
+    z-index: 121;
+    bottom: 10%;
+    left: 50%;
+    translate: -50% 0;
+    display: grid;
+    justify-items: center;
+    gap: 5px;
+    padding: 9px 15px;
+    border: 1px solid #81725e;
+    border-radius: 14px;
+    background: #211b14;
+    color: #fff8ec;
+    font: 600 12px/1.4 system-ui, sans-serif;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+}
+
+@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
+  .bs-swipe-hand {
+    animation: bs-swipe-gesture 1.4s ease-in-out 3;
+  }
+}
+
+@keyframes bs-swipe-gesture {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-28px); }
+  75% { transform: translateX(28px); }
+}
+
 .bs-stage {
   position: absolute;
   left: 50%;
