@@ -3399,19 +3399,11 @@
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
   }
-  .learn-words button.learn-word-card .learn-word-card-inner,
-  .learn-words button.learn-word-card:hover .learn-word-card-inner,
-  .learn-words button.learn-word-card.learn-word-card-flipped:hover .learn-word-card-inner {
-    transform: none;
-    height: auto;
-  }
   .learn-words .learn-word-face {
-    transform: none;
     min-height: 0;
     padding: 44px 20px 24px;
     gap: 12px;
   }
-  .learn-words .learn-word-face[aria-hidden="true"] { display: none; }
   .learn-words .learn-word-face-front { min-height: 190px; }
   .learn-words .learn-word-face-back { justify-content: flex-start; }
   .learn-words .learn-word-example {

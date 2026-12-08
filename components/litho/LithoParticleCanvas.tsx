@@ -421,10 +421,15 @@ export function LithoParticleCanvas({
           ease: "power3.inOut",
         })
         .to(cloud.position, {
-          x: isMobile ? 0 : 4.8 * stopScale,
+          x: prefersReducedMotion ? 0 : -4.8 * stopScale,
+          duration: 0.35,
+          ease: "power2.out",
+        })
+        .to(cloud.position, {
+          x: 0,
           y: -0.3 * stopScale,
           z: 0,
-          duration: 1,
+          duration: 0.65,
           ease: "power3.inOut",
         });
       ownedAnimations.push(pathTl);
