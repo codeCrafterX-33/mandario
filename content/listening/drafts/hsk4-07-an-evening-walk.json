@@ -1,0 +1,194 @@
+{
+  "title": "After a long day",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-care-for-yourself",
+  "audioKey": "dialogue:hsk4-07-an-evening-walk",
+  "targetSeconds": 120,
+  "lines": [
+    [
+      "Lin",
+      "你今天怎么这么困？刚才开会的时候，我看你差一点儿就睡着了。",
+      "nǐ jīn tiān zěn me zhè me kùn ？ gāng cái kāi huì de shí hòu ， wǒ kàn nǐ chà yì diǎn ér jiù shuì zháo le 。",
+      "Why are you so sleepy today? I saw you nearly doze off in the meeting."
+    ],
+    [
+      "Chen",
+      "昨晚我本来想早点儿睡，结果拿起手机看消息，一看就看到十二点半。",
+      "zuó wǎn wǒ běn lái xiǎng zǎo diǎn ér shuì ， jié guǒ ná qǐ shǒu jī kàn xiāo xī ， yí kàn jiù kàn dào shí èr diǎn bàn 。",
+      "I meant to go to bed early, but I picked up my phone to check messages and kept looking until half past midnight."
+    ],
+    [
+      "Lin",
+      "你不是说最近想养成早睡的习惯吗？这样下去，早上肯定醒不来。",
+      "nǐ bú shì shuō zuì jìn xiǎng yǎng chéng zǎo shuì de xí guàn ma ？ zhè yàng xià qù ， zǎo shàng kěn dìng xǐng bù lái 。",
+      "Didn’t you say you wanted to get into the habit of going to bed earlier? At this rate you’ll have trouble waking up."
+    ],
+    [
+      "Chen",
+      "是啊，我估计这就是我最近总觉得累的原因。每天一回家，我就坐在沙发上看手机。",
+      "shì a ， wǒ gū jì zhè jiù shì wǒ zuì jìn zǒng jué de lèi de yuán yīn 。 měi tiān yì huí jiā ， wǒ jiù zuò zài shā fā shàng kàn shǒu jī 。",
+      "Yes. I guess that’s why I’ve been so tired lately. As soon as I get home, I sit on the couch and look at my phone."
+    ],
+    [
+      "Lin",
+      "要不晚饭以后跟我出去散步？走一走，聊聊天，回来再准备睡觉。",
+      "yào bù wǎn fàn yǐ hòu gēn wǒ chū qù sàn bù ？ zǒu yi zǒu ， liáo liáo tiān ， huí lái zài zhǔn bèi shuì jiào 。",
+      "How about taking a walk with me after dinner? We can walk and talk, then get ready for bed when we’re back."
+    ],
+    [
+      "Chen",
+      "可以，不过今天我还有一份工作没做完。七点半出门来得及吗？",
+      "kě yǐ ， bú guò jīn tiān wǒ hái yǒu yí fèn gōng zuò méi zuò wán 。 qī diǎn bàn chū mén lái de jí ma ？",
+      "Sure, but I still have one task to finish today. Would leaving at seven thirty work?"
+    ],
+    [
+      "Lin",
+      "来得及。我们就在楼下见，不用走到远处的公园。走二十分钟就好。",
+      "lái de jí 。 wǒ men jiù zài lóu xià jiàn ， bú yòng zǒu dào yuǎn chù de gōng yuán 。 zǒu èr shí fēn zhōng jiù hǎo 。",
+      "That works. We’ll meet downstairs. There’s no need to go as far as the park. Twenty minutes will do."
+    ],
+    [
+      "Chen",
+      "那就好。我昨天走得太快，出了很多汗，回家以后反而更不想睡了。",
+      "nà jiù hǎo 。 wǒ zuó tiān zǒu dé tài kuài ， chū le hěn duō hàn ， huí jiā yǐ hòu fǎn ér gèng bù xiǎng shuì le 。",
+      "Good. I walked too fast yesterday and got sweaty. When I got home I felt even less like sleeping."
+    ],
+    [
+      "Lin",
+      "今天我们慢慢走。要是你累了，咱们就坐一会儿，不一定非要走完全程。",
+      "jīn tiān wǒ men màn màn zǒu 。 yào shi nǐ lèi le ， zán men jiù zuò yí huì er ， bù yí dìng fēi yào zǒu wán quán chéng 。",
+      "We’ll go slowly today. If you get tired, we can sit for a while. We don’t have to finish the whole route."
+    ],
+    [
+      "Chen",
+      "好。可是天气看起来不太好。要是下雨，你还会下来吗？",
+      "hǎo 。 kě shì tiān qì kàn qǐ lái bú tài hǎo 。 yào shi xià yǔ ， nǐ hái huì xià lái ma ？",
+      "Okay. But the weather doesn’t look great. Will you still come downstairs if it rains?"
+    ],
+    [
+      "Lin",
+      "要是雨下得很大，今天就改在家里做准备，明天再走。小雨的话，我会带伞。",
+      "yào shi yǔ xià dé hěn dà ， jīn tiān jiù gǎi zài jiā lǐ zuò zhǔn bèi ， míng tiān zài zǒu 。 xiǎo yǔ de huà ， wǒ huì dài sǎn 。",
+      "If it rains hard, we’ll get things ready at home today and walk tomorrow. If it’s just light rain, I’ll bring an umbrella."
+    ],
+    [
+      "Chen",
+      "行。还有一件事，我得想个办法，晚上别再拿着手机一直看。",
+      "xíng 。 hái yǒu yí jiàn shì ， wǒ dé xiǎng gè bàn fǎ ， wǎn shàng bié zài ná zhuó shǒu jī yì zhí kàn 。",
+      "All right. There’s one more thing. I need to find a way to stop looking at my phone all evening."
+    ],
+    [
+      "Lin",
+      "你可以先试一晚：睡觉以前把手机放在客厅，明天早上起来再看。",
+      "nǐ kě yǐ xiān shì yì wǎn ： shuì jiào yǐ qián bǎ shǒu jī fàng zài kè tīng ， míng tiān zǎo shàng qǐ lái zài kàn 。",
+      "Try it for one night: leave your phone in the living room before bed and check it when you get up tomorrow."
+    ],
+    [
+      "Chen",
+      "这个办法挺简单。以前我总怕错过消息，其实晚上也没有什么事非要马上回答。",
+      "zhè ge bàn fǎ tǐng jiǎn dān 。 yǐ qián wǒ zǒng pà cuò guò xiāo xī ， qí shí wǎn shàng yě méi yǒu shén me shì fēi yào mǎ shàng huí dá 。",
+      "That’s simple enough. I used to worry about missing messages, but hardly anything needs an answer right away at night."
+    ],
+    [
+      "Lin",
+      "那今晚试试看。明天见面的时候，告诉我你早上醒来的时候感觉怎么样。",
+      "nà jīn wǎn shì shì kàn 。 míng tiān jiàn miàn de shí hòu ， gào sù wǒ nǐ zǎo shàng xǐng lái de shí hòu gǎn jué zěn me yàng 。",
+      "Try it tonight, then. When we meet tomorrow, tell me how you felt when you woke up."
+    ],
+    [
+      "Chen",
+      "好。我先把工作做完，七点半在楼下等你。要是雨太大，我就给你发消息。",
+      "hǎo 。 wǒ xiān bǎ gōng zuò zuò wán ， qī diǎn bàn zài lóu xià děng nǐ 。 yào shi yǔ tài dà ， wǒ jiù gěi nǐ fā xiāo xī 。",
+      "Okay. I’ll finish my work first and wait for you downstairs at seven thirty. If it rains too hard, I’ll text you."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "陈昨晚看到几点才放下手机？",
+      "options": [
+        "十一点。",
+        "十二点半。",
+        "一点半。"
+      ],
+      "answer": 1,
+      "line": 1,
+      "cue": "听陈说看消息看到了几点。"
+    },
+    {
+      "prompt": "Where will they meet?",
+      "options": [
+        "At the park.",
+        "At the office.",
+        "Downstairs."
+      ],
+      "answer": 2,
+      "line": 6,
+      "cue": "Listen for Lin’s suggestion about where to meet."
+    },
+    {
+      "prompt": "昨天陈走路走得怎么样？",
+      "options": [
+        "走得太快。",
+        "走得很慢。",
+        "走了两个小时。"
+      ],
+      "answer": 0,
+      "line": 7,
+      "cue": "听陈说昨天为什么出了很多汗。"
+    },
+    {
+      "prompt": "What will they do if it rains hard?",
+      "options": [
+        "Walk to the park.",
+        "Go for a walk tomorrow.",
+        "Buy an umbrella."
+      ],
+      "answer": 1,
+      "line": 10,
+      "cue": "Listen to the plan for heavy rain."
+    },
+    {
+      "prompt": "林建议陈睡觉前把手机放在哪儿？",
+      "options": [
+        "放在办公室。",
+        "放在床边。",
+        "放在客厅。"
+      ],
+      "answer": 2,
+      "line": 12,
+      "cue": "听林说要把手机放在什么地方。"
+    }
+  ],
+  "intentCues": [
+    "Ask why your friend looks tired.",
+    "Explain why you stayed up.",
+    "Recall a habit your friend wants to build.",
+    "Describe what you usually do after work.",
+    "Suggest a walk.",
+    "Ask if a later time still works.",
+    "Suggest an easy meeting place and short route.",
+    "Explain what happened on your last walk.",
+    "Say how you can make today’s walk easier.",
+    "Ask about the plan if it rains.",
+    "Give a plan for light and heavy rain.",
+    "Say which habit you want to change.",
+    "Suggest a simple way to try it.",
+    "Explain why you used to do it differently.",
+    "Ask your friend to report back.",
+    "Repeat the plan and say when you’ll send a message."
+  ],
+  "preListen": [
+    {
+      "chinese": "沙发",
+      "pinyin": "shāfā",
+      "english": "couch"
+    },
+    {
+      "chinese": "全程",
+      "pinyin": "quánchéng",
+      "english": "the entire route"
+    }
+  ],
+  "starts": [],
+  "lineAudioKeys": []
+}

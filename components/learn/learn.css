@@ -2994,28 +2994,6 @@
     font-size: 12px;
   }
 
-  .learn-nudge-mascot.laoshi-mascot {
-    width: 36px;
-    height: 36px;
-    overflow: hidden;
-    border-radius: 50%;
-    background: #f0e0c7;
-    animation: none;
-  }
-
-  .learn-nudge-mascot .laoshi-tip-stage {
-    position: absolute;
-    width: 86px;
-    height: 86px;
-    left: -25px;
-    top: -2px;
-    animation: none;
-  }
-
-  .learn-nudge-mascot .laoshi-mascot-shadow {
-    display: none;
-  }
-
   .learn-nudge-actions {
     width: 100%;
     justify-content: space-between;
