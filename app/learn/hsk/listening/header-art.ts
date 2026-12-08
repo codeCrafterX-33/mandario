@@ -45,6 +45,8 @@ const illustrations: Readonly<Record<string, string>> = {
   'hsk4-02-clearing-the-air': 'listening/clearing-the-air',
   'hsk4-03-before-the-interview': 'listening/before-the-interview',
   'hsk4-04-a-better-way-to-work': 'listening/a-better-way-to-work',
+  'hsk4-05-buying-what-fits': 'listening/buying-what-fits',
+  'hsk4-06-a-tea-set-for-every-day': 'listening/a-tea-set-for-every-day',
 };
 
 export function listeningHeaderImage(episodeId: string) {

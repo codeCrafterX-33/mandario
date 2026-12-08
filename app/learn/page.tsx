@@ -20,9 +20,9 @@ export const metadata = {
 export default async function LearnPage({
   searchParams,
 }: {
-  searchParams: Promise<{ track?: string }>;
+  searchParams: Promise<{ track?: string; unit?: string }>;
 }) {
-  const { track: requestedTrack } = await searchParams;
+  const { track: requestedTrack, unit: requestedUnit } = await searchParams;
 
   if (requestedTrack === 'hsk') {
     return <HskLevelsLanding hsk1Track={courseTracks['hsk-1']} hsk2Track={courseTracks['hsk-2']} hsk3Track={courseTracks['hsk-3']} hsk4Track={courseTracks['hsk-4']} />;
@@ -37,6 +37,11 @@ export default async function LearnPage({
 
   const activeTrack = resolveCourseTrack(requestedTrack);
   const isHsk = activeTrack.id !== 'elementary-1';
+  const parsedUnit = requestedUnit ? Number.parseInt(requestedUnit, 10) : Number.NaN;
+  const initialUnit =
+    Number.isInteger(parsedUnit) && activeTrack.units.some((u) => u.number === parsedUnit)
+      ? parsedUnit
+      : undefined;
 
   return (
     <div className="learn-page">
@@ -73,10 +78,11 @@ export default async function LearnPage({
       <main className="learn-shell">
         <div className="learn-wrap">
           <CourseRoadmap
-            key={`roadmap-${activeTrack.id}`}
+            key={`roadmap-${activeTrack.id}-${initialUnit ?? 'all'}`}
             units={activeTrack.units}
             lessons={activeTrack.lessons}
             trackId={activeTrack.id}
+            initialUnit={initialUnit}
             syllabusEyebrow={activeTrack.syllabusEyebrow}
             syllabusHeading={activeTrack.syllabusHeading}
           />

@@ -129,7 +129,13 @@
         "optionC": "每",
         "optionD": "也",
         "correctAnswer": "A",
-        "explanation": "每个…都… includes every member of the group."
+        "explanation": "每个…都… includes every member of the group.",
+        "optionPinyin": [
+          "dōu",
+          "zhèngzài",
+          "měi",
+          "yě"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -141,7 +147,13 @@
         "optionC": "也",
         "optionD": "就",
         "correctAnswer": "D",
-        "explanation": "就 frames arriving at six as early compared with the others arriving at seven."
+        "explanation": "就 frames arriving at six as early compared with the others arriving at seven.",
+        "optionPinyin": [
+          "cái",
+          "dōu",
+          "yě",
+          "jiù"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -153,7 +165,13 @@
         "optionC": "得",
         "optionD": "的",
         "correctAnswer": "C",
-        "explanation": "得 links the repeated verb to the description 很好."
+        "explanation": "得 links the repeated verb to the description 很好.",
+        "optionPinyin": [
+          "yě",
+          "měi",
+          "de",
+          "de"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -165,7 +183,13 @@
         "optionC": "每",
         "optionD": "正在",
         "correctAnswer": "B",
-        "explanation": "帮我看一下 asks the other person to help by taking a look."
+        "explanation": "帮我看一下 asks the other person to help by taking a look.",
+        "optionPinyin": [
+          "dōu",
+          "kàn",
+          "měi",
+          "zhèngzài"
+        ]
       }
     ]
   },
@@ -299,7 +323,13 @@
         "optionC": "到",
         "optionD": "从",
         "correctAnswer": "A",
-        "explanation": "离 connects two places before a distance description."
+        "explanation": "离 connects two places before a distance description.",
+        "optionPinyin": [
+          "lí",
+          "wǎng",
+          "dào",
+          "cóng"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -311,7 +341,13 @@
         "optionC": "每",
         "optionD": "过",
         "correctAnswer": "D",
-        "explanation": "过 after 去 marks prior experience."
+        "explanation": "过 after 去 marks prior experience.",
+        "optionPinyin": [
+          "de",
+          "zuì",
+          "měi",
+          "guo"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -323,7 +359,13 @@
         "optionC": "比",
         "optionD": "最",
         "correctAnswer": "C",
-        "explanation": "比 introduces the reference item before 长."
+        "explanation": "比 introduces the reference item before 长.",
+        "optionPinyin": [
+          "wǎng",
+          "gěi",
+          "bǐ",
+          "zuì"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -335,7 +377,13 @@
         "optionC": "以外",
         "optionD": "最",
         "correctAnswer": "B",
-        "explanation": "等一下 politely asks the listener to wait briefly."
+        "explanation": "等一下 politely asks the listener to wait briefly.",
+        "optionPinyin": [
+          "cóng",
+          "yíxià",
+          "yǐwài",
+          "zuì"
+        ]
       }
     ]
   },
@@ -469,7 +517,13 @@
         "optionC": "但是",
         "optionD": "比",
         "correctAnswer": "A",
-        "explanation": "所以 introduces the result of being ill."
+        "explanation": "所以 introduces the result of being ill.",
+        "optionPinyin": [
+          "suǒyǐ",
+          "suīrán",
+          "dànshì",
+          "bǐ"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -481,7 +535,13 @@
         "optionC": "从",
         "optionD": "但是",
         "correctAnswer": "D",
-        "explanation": "但是 introduces a choice that contrasts with the weather."
+        "explanation": "但是 introduces a choice that contrasts with the weather.",
+        "optionPinyin": [
+          "suǒyǐ",
+          "yīnwèi",
+          "cóng",
+          "dànshì"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -493,7 +553,13 @@
         "optionC": "还没",
         "optionD": "已经",
         "correctAnswer": "C",
-        "explanation": "还没 negates the achieved result; 还在找 confirms the continuing search."
+        "explanation": "还没 negates the achieved result; 还在找 confirms the continuing search.",
+        "optionPinyin": [
+          "zuì",
+          "zhǐyào",
+          "hái méi",
+          "yǐjīng"
+        ]
       },
       {
         "section": "GRAMMAR",
@@ -505,7 +571,13 @@
         "optionC": "两",
         "optionD": "每",
         "correctAnswer": "B",
-        "explanation": "Use 第二个, not 第两个, for the second question."
+        "explanation": "Use 第二个, not 第两个, for the second question.",
+        "optionPinyin": [
+          "zuì",
+          "èr",
+          "liǎng",
+          "měi"
+        ]
       }
     ]
   }

@@ -13,6 +13,7 @@ import { allCourseLessons, findChineseLesson } from '@/lib/chinese-course';
 import type { ListeningMeta, AssistanceMeta, SpeakingMeta } from '@/lib/listening-measurement';
 import { ListeningPractice } from './practice';
 import { EpisodeNav } from './episode-nav';
+import { ListeningLayout } from './layout-toggle';
 import { LaoshiToastViewport } from '@/components/mascot/LaoshiToast';
 import { listeningHeaderImage, listeningHeaderPosition } from './header-art';
 import './listening.css';
@@ -102,8 +103,7 @@ export default async function ListeningPage({ searchParams }: {
           <p className="listening-scene-lesson">{lesson ? `Lesson ${lesson.number} · ${lesson.title}` : 'Everyday conversations'}</p>
           </div>
         </header>
-        <div className="listening-layout">
-          <EpisodeNav items={episodeNavItems} initialCompletedIds={completedIds} />
+        <ListeningLayout episodes={<EpisodeNav items={episodeNavItems} initialCompletedIds={completedIds} />}>
           <div className="listening-workspace">
             <ListeningPractice key={`${userId ?? "anon"}:${episode.id}:${contentVersion}`} recoveryScope={userId ?? "anon"} episode={episode}
               initialAttempt={resume} canSave={canSave} contentVersion={contentVersion} words={words} previouslyPractised={Boolean(prior)}
@@ -111,7 +111,7 @@ export default async function ListeningPage({ searchParams }: {
               lineAudioUrls={episode.lineAudioKeys.map(key => manifest[key])} />
             {episode.prerequisite && <Link className="listening-related" href={'/learn/' + episode.prerequisite}>Practise the lesson vocabulary →</Link>}
           </div>
-        </div>
+        </ListeningLayout>
       </div>
       <LaoshiToastViewport />
     </main>

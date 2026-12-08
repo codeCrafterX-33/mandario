@@ -5,7 +5,17 @@ import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
 
-export default async function HskExamsPage() {
+export default async function HskExamsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ level?: string }>;
+}) {
+  const { level: requestedLevel } = await searchParams;
+  const parsedLevel = requestedLevel ? Number.parseInt(requestedLevel, 10) : Number.NaN;
+  const initialLevel =
+    Number.isInteger(parsedLevel) && parsedLevel >= 1 && parsedLevel <= 6
+      ? parsedLevel
+      : undefined;
   const categories = isDatabaseConfigured()
     ? await prismadb.examCategory.findMany({
         orderBy: [{ hskLevel: "asc" }, { name: "asc" }],
@@ -55,6 +65,7 @@ export default async function HskExamsPage() {
     <HskNovuExperience
       allCategories={allCategories}
       categories={serialized}
+      initialLevel={initialLevel}
       mode="index"
     />
   );

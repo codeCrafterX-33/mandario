@@ -900,8 +900,8 @@ export function ExamEngine({
               />
             ) : null}
 
-            {currentQuestion.presentation ? <div className="mt-5 space-y-3">
-              <p className="text-sm font-bold text-zinc-600">{currentQuestion.presentation.part}</p>
+            {currentQuestion.presentation && (currentQuestion.presentation.part || currentQuestion.presentation.exampleImages?.length || sourcePageImages.length > 0 || currentQuestion.presentation.imageUrl) ? <div className="mt-5 space-y-3">
+              {currentQuestion.presentation.part ? <p className="text-sm font-bold text-zinc-600">{currentQuestion.presentation.part}</p> : null}
               {currentQuestion.presentation.exampleImages?.length ? <details className="rounded-xl border border-zinc-200 bg-zinc-50 p-4" key={`example-${currentQuestion.id}`}>
                 <summary className="cursor-pointer text-sm font-bold text-ink">View example</summary>
                 <p className="mt-2 text-xs text-zinc-600">Original worked example. This is not a question to answer.</p>
@@ -916,11 +916,11 @@ export function ExamEngine({
               {currentQuestion.presentation.imageUrl && <img src={currentQuestion.presentation.imageUrl} alt={`Original paper question ${currentQuestion.id}, including printed pinyin`} className="max-h-[420px] w-auto max-w-full rounded-xl border border-zinc-100 object-contain" />}
             </div> : null}
             <div className="mt-6">
-              <p className={currentQuestion.presentation?.body || currentQuestion.presentation?.optionPinyin ? "text-sm font-medium leading-relaxed text-zinc-600" : "text-xl font-bold leading-relaxed text-ink sm:text-2xl"}>
-                {currentQuestion.presentation?.body || currentQuestion.presentation?.optionPinyin ? currentQuestion.question.replace(/^Question \d+: /, "").replace(/^./, letter => letter.toUpperCase()) : currentQuestion.question}
+              <p className={currentQuestion.presentation?.body ? "text-sm font-medium leading-relaxed text-zinc-600" : "text-xl font-bold leading-relaxed text-ink sm:text-2xl"}>
+                {currentQuestion.presentation?.body ? currentQuestion.question.replace(/^Question \d+: /, "").replace(/^./, letter => letter.toUpperCase()) : currentQuestion.question}
               </p>
               {currentQuestion.presentation?.body && <QuestionBody showPinyin={showPinyin} presentation={currentQuestion.presentation} />}
-              {showPinyin && currentQuestion.pinyin ? (
+              {showPinyin && currentQuestion.pinyin && (currentQuestion.section !== QuestionSection.LISTENING || /[\u4e00-\u9fff]/.test(currentQuestion.question)) ? (
                 <p className="mt-2 text-base font-medium text-vermilion-600">
                   {currentQuestion.pinyin}
                 </p>

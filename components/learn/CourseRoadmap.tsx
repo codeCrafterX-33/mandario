@@ -18,41 +18,62 @@ import {
 } from "@/lib/chinese-tones";
 import { SavedWordsDeck } from "./SavedWordsDeck";
 
-const ELEMENTARY_PHASE_FILTERS = [
+type PhaseFilter = {
+  id: string;
+  label: string;
+  match?: string;
+  unitNumber?: number;
+};
+
+const ELEMENTARY_PHASE_FILTERS: PhaseFilter[] = [
   { id: "phase-1", label: "Phase 1 · L1–10", match: "Phase 1" },
   { id: "phase-2", label: "Phase 2 · L11–20", match: "Phase 2" },
   { id: "phase-3", label: "Phase 3 · L21–30", match: "Phase 3" },
   { id: "all", label: "All 30 Lessons", match: "" },
-] as const;
-
-const HSK1_PHASE_FILTERS = [
-  { id: "phase-1", label: "Unit 1 · L1–4", match: "Phase 1" },
-  { id: "phase-2", label: "Unit 2 · L5–8", match: "Phase 2" },
-  { id: "phase-3", label: "Unit 3 · L9–12", match: "Phase 3" },
-  { id: "all", label: "All 12 Lessons", match: "" },
-] as const;
+];
 
 export function CourseRoadmap({
   units,
   lessons,
   trackId = "elementary-1",
+  initialUnit,
   syllabusEyebrow = "30-LESSON ELEMENTARY SYLLABUS",
   syllabusHeading = "Table of Contents · Six Units",
 }: {
   units: CourseUnit[];
   lessons: ChineseLesson[];
   trackId?: CourseTrackId;
+  initialUnit?: number;
   syllabusEyebrow?: string;
   syllabusHeading?: string;
 }) {
-  const phaseFilters =
-    trackId !== "elementary-1" ? HSK1_PHASE_FILTERS : ELEMENTARY_PHASE_FILTERS;
+  const totalUnitLessons = units.reduce((sum, u) => sum + u.lessons.length, 0);
+  const phaseFilters: PhaseFilter[] =
+    trackId !== "elementary-1"
+      ? [
+          ...units.map((u) => {
+            const first = u.lessons[0]?.number;
+            const last = u.lessons[u.lessons.length - 1]?.number;
+            const range = first && last ? ` · L${first}–${last}` : "";
+            return {
+              id: `unit-${u.number}`,
+              label: `Unit ${u.number}${range}`,
+              unitNumber: u.number,
+            };
+          }),
+          { id: "all", label: `All ${totalUnitLessons} Lessons` },
+        ]
+      : ELEMENTARY_PHASE_FILTERS;
   const [progress, setProgress] = useState<CourseProgress>({});
   const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
   const [ready, setReady] = useState(false);
-  const [activePhase, setActivePhase] = useState<string>(
-    trackId !== "elementary-1" ? "all" : "phase-1",
-  );
+  const defaultPhase =
+    initialUnit && phaseFilters.some((f) => f.id === `unit-${initialUnit}`)
+      ? `unit-${initialUnit}`
+      : trackId !== "elementary-1"
+        ? "all"
+        : "phase-1";
+  const [activePhase, setActivePhase] = useState<string>(defaultPhase);
   const [storageUserId, setStorageUserId] = useState<string | null>(null);
 
   useEffect(() => {
@@ -158,9 +179,19 @@ export function CourseRoadmap({
 
   const selectedFilter =
     phaseFilters.find((f) => f.id === activePhase) ?? phaseFilters[0];
-  const visibleUnits = selectedFilter.match
-    ? units.filter((u) => u.phase.startsWith(selectedFilter.match))
-    : units;
+  const visibleUnits =
+    selectedFilter.unitNumber !== undefined
+      ? units.filter((u) => u.number === selectedFilter.unitNumber)
+      : selectedFilter.match
+        ? units.filter((u) => u.phase.startsWith(selectedFilter.match!))
+        : units;
+
+  const hskLevel = trackId.startsWith("hsk-")
+    ? Number.parseInt(trackId.slice(4), 10)
+    : null;
+  const vocabHref = `/vocabulary?track=${trackId}`;
+  const quizzesHref = hskLevel ? `/quizzes?level=${hskLevel}` : "/quizzes";
+  const mockExamsHref = hskLevel ? `/hsk-exams?level=${hskLevel}` : "/hsk-exams";
 
   return (
     <>
@@ -180,19 +211,19 @@ export function CourseRoadmap({
       )}
 
       <div className="learn-companion-strip" aria-label="Study tools">
-        <Link href="/vocabulary" className="learn-companion-card" prefetch={false}>
+        <Link href={vocabHref} className="learn-companion-card" prefetch={false}>
           <span className="learn-eyebrow">COMPANION · SRS</span>
           <strong>Vocabulary Studio</strong>
           <p>Drill HSK &amp; textbook words with spaced repetition.</p>
           <em>Open studio →</em>
         </Link>
-        <Link href="/quizzes" className="learn-companion-card" prefetch={false}>
+        <Link href={quizzesHref} className="learn-companion-card" prefetch={false}>
           <span className="learn-eyebrow">COMPANION · DRILLS</span>
           <strong>Practice Quizzes</strong>
           <p>Quick listening, reading, and tone checks between chapters.</p>
           <em>Take a quiz →</em>
         </Link>
-        <Link href="/hsk-exams" className="learn-companion-card" prefetch={false}>
+        <Link href={mockExamsHref} className="learn-companion-card" prefetch={false}>
           <span className="learn-eyebrow">YOUR PATH · HSK 1–6</span>
           <strong>HSK Mock Exams</strong>
           <p>Test your progress on real timed HSK papers after Unit 3 &amp; 6.</p>
@@ -208,7 +239,11 @@ export function CourseRoadmap({
         />
       )}
 
-      <div className="learn-section-heading learn-roadmap-heading">
+      <div
+        id="syllabus"
+        className="learn-section-heading learn-roadmap-heading"
+        style={{ scrollMarginTop: "96px" }}
+      >
         <div>
           <p className="learn-eyebrow">{syllabusEyebrow}</p>
           <h2>{syllabusHeading}</h2>

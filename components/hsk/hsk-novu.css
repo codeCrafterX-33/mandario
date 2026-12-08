@@ -2027,3 +2027,84 @@ body.pre .novu-bar > * {
     transition: box-shadow 0.2s ease, border-color 0.2s ease;
   }
 }
+
+.novu-pill.novu-level-shortcut {background:#bd392b;color:#fffaf0;box-shadow:0 4px 18px rgba(145,39,28,.25)}
+.novu-pill.novu-level-shortcut:hover {background:#9e2e23}
+.novu-level-shortcut .novu-pill-circle {background:#fffaf0;color:#a83226}
+.novu-level-shortcut:focus-visible {outline:3px solid #bd392b;outline-offset:5px}
+
+@keyframes novu-level-finger-tap {
+  0%, 16%, 100% {
+    transform: translate3d(10px, 14px, 0) rotate(-10deg) scale(1);
+  }
+  34% {
+    transform: translate3d(5px, 7px, 0) rotate(-14deg) scale(1.04);
+  }
+  44% {
+    transform: translate3d(-4px, -5px, 0) rotate(-22deg) scale(0.88);
+  }
+  56% {
+    transform: translate3d(4px, 5px, 0) rotate(-14deg) scale(1.02);
+  }
+  68% {
+    transform: translate3d(-4px, -5px, 0) rotate(-22deg) scale(0.88);
+  }
+  82% {
+    transform: translate3d(10px, 14px, 0) rotate(-10deg) scale(1);
+  }
+}
+@keyframes novu-level-tap-pulse {
+  0%, 40% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  45% {
+    opacity: 0.9;
+    transform: scale(0.95);
+  }
+  60% {
+    opacity: 0;
+    transform: scale(2.1);
+  }
+  65% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  70% {
+    opacity: 0.9;
+    transform: scale(0.95);
+  }
+  88%, 100% {
+    opacity: 0;
+    transform: scale(2.1);
+  }
+}
+.novu-level-tap {
+  position: absolute;
+  right: -8px;
+  bottom: -20px;
+  pointer-events: none;
+  z-index: 3;
+  will-change: transform;
+  filter: drop-shadow(0 3px 4px rgba(40, 38, 31, 0.25));
+  animation: novu-level-finger-tap 1.75s cubic-bezier(0.35, 0, 0.25, 1) infinite;
+}
+.novu-level-tap-ring {
+  position: absolute;
+  top: -4px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2.5px solid #bd4938;
+  pointer-events: none;
+  will-change: transform, opacity;
+  animation: novu-level-tap-pulse 1.75s ease-out infinite;
+}
+@media(prefers-reduced-motion:reduce) {.novu-level-tap,.novu-level-tap-ring {animation:none}.novu-level-tap-ring {display:none}}
+
+@media(max-width:820px) {
+  .novu-nav .novu-level-shortcut {display:inline-flex !important;right:16px;top:10px;width:auto;height:42px;padding:0 7px 0 18px}
+  .novu-level-shortcut .novu-pill-text {font-size:12px}
+  .novu-level-shortcut .novu-pill-circle {width:30px;height:30px}
+}

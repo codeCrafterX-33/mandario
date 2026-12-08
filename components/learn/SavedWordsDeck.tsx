@@ -110,7 +110,7 @@ export function SavedWordsDeck({
 
       {expanded && (
         <div className="learn-wordbank-body">
-          <div className="learn-controls">
+          <div className="learn-controls learn-wordbank-controls">
             <div className="learn-mode-tabs learn-section-tabs" role="tablist" aria-label="Word bank study mode">
               <button
                 type="button"
@@ -135,7 +135,7 @@ export function SavedWordsDeck({
 
             {mode === "cards" && (
               <>
-                <label>
+                <label className="learn-toggle">
                   <input
                     type="checkbox"
                     checked={showFrontPinyin}

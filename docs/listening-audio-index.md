@@ -72,3 +72,5 @@ Episode 4 source: `tmp/listening/takes/hsk3-03-quiet-practice/hsk3-practice-v2.w
 | hsk4-02-clearing-the-air | Clearing the air | 16 | 119.45s | HSK 4 lesson 2: Friends you can count on |
 | hsk4-03-before-the-interview | Before the interview | 16 | 94.06s | HSK 4 lesson 3: Making a clear impression |
 | hsk4-04-a-better-way-to-work | A better way to work | 16 | 107.51s | HSK 4 lesson 4: Work that feels worthwhile |
+| hsk4-05-buying-what-fits | What fits the bag? | 16 | 113.00s | HSK 4 lesson 5: Buying what actually fits |
+| hsk4-06-a-tea-set-for-every-day | A tea set for every day | 16 | 115.26s | HSK 4 lesson 6: Looking closer at value |

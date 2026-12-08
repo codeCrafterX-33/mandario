@@ -43,6 +43,8 @@ import hsk4KeepingInTouch from '@/content/listening/hsk4-01-keeping-in-touch.jso
 import hsk4ClearingTheAir from '@/content/listening/hsk4-02-clearing-the-air.json';
 import hsk4BeforeTheInterview from '@/content/listening/hsk4-03-before-the-interview.json';
 import hsk4BetterWayToWork from '@/content/listening/hsk4-04-a-better-way-to-work.json';
+import hsk4BuyingWhatFits from '@/content/listening/hsk4-05-buying-what-fits.json';
+import hsk4TeaSet from '@/content/listening/hsk4-06-a-tea-set-for-every-day.json';
 
 export type ListeningEpisode = Omit<typeof hsk1Cafe, 'prerequisite'> & {
   /** Optional course link; standalone scenes have an authoring vocabulary ceiling instead. */
@@ -98,6 +100,8 @@ export const listeningEpisodes: ListeningEpisode[] = [
   { ...hsk4ClearingTheAir, id: 'hsk4-02-clearing-the-air', trackId: 'hsk-4' },
   { ...hsk4BeforeTheInterview, id: 'hsk4-03-before-the-interview', trackId: 'hsk-4' },
   { ...hsk4BetterWayToWork, id: 'hsk4-04-a-better-way-to-work', trackId: 'hsk-4' },
+  { ...hsk4BuyingWhatFits, id: 'hsk4-05-buying-what-fits', trackId: 'hsk-4' },
+  { ...hsk4TeaSet, id: 'hsk4-06-a-tea-set-for-every-day', trackId: 'hsk-4' },
 ];
 
 export function findListeningEpisode(id: string) {

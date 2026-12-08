@@ -131,3 +131,33 @@ test('HSK 3 checkpoints are cumulative, use intermediate categories, and preserv
   }
   assert.equal(getHskUnitCheckpointForLesson('hsk-3',9),null);
 });
+
+test('HSK 1 & HSK 2 checkpoints provide optionPinyin for all CJK options and never leak HSK 1 listening transcripts', () => {
+  for (const cp of hskUnitCheckpoints.filter((c) => c.hskLevel === 1 || c.hskLevel === 2)) {
+    for (const q of cp.questions) {
+      const opts = [q.optionA, q.optionB, q.optionC, q.optionD];
+      const hasCjkOption = opts.some((opt) => /[\u4e00-\u9fff]/.test(opt));
+      if (hasCjkOption) {
+        assert.ok(
+          q.presentation?.optionPinyin?.length === 4,
+          `${cp.slug}: missing presentation.optionPinyin for "${q.questionText}"`,
+        );
+        opts.forEach((opt, idx) => {
+          if (/[\u4e00-\u9fff]/.test(opt)) {
+            assert.ok(
+              q.presentation!.optionPinyin![idx].trim().length > 0,
+              `${cp.slug}: empty optionPinyin for "${opt}"`,
+            );
+          }
+        });
+      }
+      if (cp.hskLevel === 1 && q.section === QuestionSection.LISTENING) {
+        assert.match(
+          q.pinyin,
+          /^Tīng lùyīn/i,
+          `${cp.slug}: HSK 1 listening pinyin must match the Chinese question stem, not the audio script`,
+        );
+      }
+    }
+  }
+});

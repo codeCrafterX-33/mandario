@@ -32,6 +32,7 @@ type HskNovuExperienceProps = {
   categories: HskCategorySummary[];
   allCategories: Array<{ id: string; name: string; slug: string; examCount: number }>;
   activeCategorySlug?: string;
+  initialLevel?: number;
 };
 
 
@@ -160,6 +161,7 @@ export function HskNovuExperience({
   categories,
   allCategories,
   activeCategorySlug,
+  initialLevel,
 }: HskNovuExperienceProps) {
   const stageRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -179,29 +181,30 @@ export function HskNovuExperience({
   const lenisRef = useRef<LenisInstance | null>(null);
   const stopIndexRef = useRef(0);
 
-  const [selectedLevel, setSelectedLevel] = useState(() => Math.max(0, (categories.flatMap(category => category.exams).find(exam => exam.hskLevel)?.hskLevel ?? 1) - 1));
+  const [selectedLevel, setSelectedLevel] = useState(() =>
+    initialLevel && initialLevel >= 1 && initialLevel <= 6
+      ? initialLevel - 1
+      : Math.max(0, (categories.flatMap(category => category.exams).find(exam => exam.hskLevel)?.hskLevel ?? 1) - 1),
+  );
   const levelExams = categories.flatMap(category => category.exams).filter(exam => exam.hskLevel === selectedLevel + 1);
   const activeCategory = mode === "category" ? categories[0] : undefined;
-  const firstFreeExam = categories
-    .flatMap((category) => category.exams)
-    .find((exam) => exam.price === 0);
-  const firstExam = categories.flatMap((category) => category.exams)[0];
-  const primaryExamHref = `/exam/${(firstFreeExam ?? firstExam)?.slug ?? "free-hsk-1-mock"}`;
+  const [levelHintDismissed, setLevelHintDismissed] = useState(false);
 
   const wmLeftText = "HSK";
   const wmRightText = "EXAMS";
 
   const scrollToTarget = (target: number | string | HTMLElement) => {
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (lenisRef.current) {
-      lenisRef.current.scrollTo(target, { duration: 1.6 });
+      lenisRef.current.scrollTo(target, { duration: reducedMotion ? 0 : 1.6 });
       return;
     }
     if (typeof target === "number") {
-      window.scrollTo({ top: target, behavior: "smooth" });
+      window.scrollTo({ top: target, behavior: reducedMotion ? "instant" : "smooth" });
       return;
     }
     const el = typeof target === "string" ? document.querySelector(target) : target;
-    el?.scrollIntoView({ behavior: "smooth" });
+    el?.scrollIntoView({ behavior: reducedMotion ? "instant" : "smooth" });
   };
 
   const triggerExambarJump = () => {
@@ -1162,32 +1165,45 @@ export function HskNovuExperience({
 
       {/* Sub-navigation bar below global #main-header */}
       <nav aria-label="HSK Studio Controls" className="novu-nav">
-        <Link className="novu-pill novu-nav-left" href={primaryExamHref} prefetch={false}>
-          <span className="novu-pill-text">START MOCK</span>
-          <span className="novu-pill-circle">
-            <svg viewBox="0 0 10 10" fill="currentColor">
-              <path d="M2.5 1.2 L9 5 L2.5 8.8 z" />
-            </svg>
-          </span>
-        </Link>
-
         <div className="novu-label novu-nav-center">
           {mode === "category" && activeCategory ? activeCategory.name : "HSK 1–6 EXAM STUDIO"}
         </div>
 
         <a
-          className="novu-pill novu-nav-right"
+          className="novu-pill novu-nav-right novu-level-shortcut"
           href="#partners"
           onClick={(e) => {
             e.preventDefault();
+            setLevelHintDismissed(true);
             scrollToTarget("#partners");
           }}
         >
-          <span className="novu-pill-text">VIEW EXAM CATALOG</span>
+          {!levelHintDismissed && <span className="novu-level-tap" aria-hidden="true"><span className="novu-level-tap-ring" /><svg
+                    viewBox="0 0 28 32"
+                    width="24"
+                    height="27"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 2.5C10.6 2.5 9.5 3.6 9.5 5V14.5L7.6 13.1C6.5 12.3 5 12.6 4.3 13.7C3.7 14.6 3.9 15.9 4.7 16.6L11.2 22.8C12.3 23.9 13.8 24.5 15.4 24.5H18.5C21.8 24.5 24.5 21.8 24.5 18.5V13.2C24.5 11.9 23.4 10.8 22.1 10.8C21.5 10.8 20.9 11 20.5 11.4C20.2 10.3 19.2 9.5 18 9.5C17.3 9.5 16.7 9.8 16.2 10.3C15.9 9.3 15 8.6 13.9 8.6C13.7 8.6 13.5 8.6 13.3 8.7V5C13.3 3.6 12.2 2.5 12 2.5Z"
+                      fill="#fff8ea"
+                      stroke="#28261f"
+                      strokeWidth="1.9"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                    <path
+                      d="M14.5 14V11.2M18 14.5V11.8M21.2 15.2V13.1"
+                      stroke="#28261f"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                    />
+                  </svg></span>}
+          <span className="novu-pill-text">CHOOSE HSK LEVEL</span>
           <span className="novu-pill-circle">
             <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round">
-              <line x1="3.4" y1="2" x2="3.4" y2="8" />
-              <line x1="6.6" y1="2" x2="6.6" y2="8" />
+              <path d="M5 1.5v7M2 5.5l3 3 3-3" />
             </svg>
           </span>
         </a>
