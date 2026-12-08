@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useCourseSave } from "./useCourseSave";
 import { useEffect, useState } from "react";
 import { ChineseLesson, CourseTrackId, CourseUnit } from "@/lib/chinese-course";
 import {
@@ -74,6 +75,7 @@ export function CourseRoadmap({
         ? "all"
         : "phase-1";
   const [activePhase, setActivePhase] = useState<string>(defaultPhase);
+  const { save, saveState, retrySave } = useCourseSave();
   const [storageUserId, setStorageUserId] = useState<string | null>(null);
 
   useEffect(() => {
@@ -111,6 +113,9 @@ export function CourseRoadmap({
           if (data.progress) {
             const merged = mergeCourseProgress(data.progress, local);
             setProgress(merged);
+            if (JSON.stringify(merged) !== JSON.stringify(data.progress)) {
+              save({ type: "merge", progress: local });
+            }
             try {
               localStorage.setItem(progressKey, JSON.stringify(merged));
             } catch {
@@ -120,7 +125,7 @@ export function CourseRoadmap({
           if (Array.isArray(data.savedWords)) {
             const byHanzi = new Map<string, SavedWordEntry>();
             for (const w of data.savedWords) byHanzi.set(w.hanzi, w);
-            for (const w of localWords) if (!byHanzi.has(w.hanzi)) byHanzi.set(w.hanzi, w);
+            // The account list is authoritative, including removals on other devices.
             const mergedWords = Array.from(byHanzi.values());
             setSavedWords(mergedWords);
             try {
@@ -146,15 +151,7 @@ export function CourseRoadmap({
     } catch {
       // Ignore storage error
     }
-    void fetch("/api/learn/progress", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        type: "word",
-        action: "remove",
-        word,
-      }),
-    }).catch(() => {});
+    save({ type: "word", action: "remove", word });
   };
 
   const totalStamps = lessons.reduce(
@@ -195,6 +192,8 @@ export function CourseRoadmap({
 
   return (
     <>
+      {saveState === "error" && <p role="alert">Your changes could not be saved. Keep this page open. <button type="button" onClick={retrySave}>Retry saving</button></p>}
+      {saveState === "saving" && <p role="status">Saving changes…</p>}
       {ready && earnedStamps > 0 && resumeLesson && (
         <div className="learn-resume-bar">
           <div>

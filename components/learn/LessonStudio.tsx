@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useCourseSave } from "./useCourseSave";
 import { useEffect, useRef, useState } from "react";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
@@ -47,6 +48,7 @@ export function LessonStudio({
   nextLesson?: ChineseLesson | null;
   initialActivity?: string;
 }) {
+  const { save, saveState, retrySave } = useCourseSave();
   const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
   const savedWordsRef = useRef<SavedWordEntry[]>([]);
   const pendingWords = useRef(new Map<string, SavedWordEntry | null>());
@@ -136,11 +138,7 @@ export function LessonStudio({
           return steps.some((id) => !remote.has(id));
         });
         if (hasLocalExtras) {
-          void fetch("/api/learn/progress", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ type: "merge", progress: accountSaved }),
-          }).catch(() => {});
+          save({ type: "merge", progress: accountSaved });
         }
       })
       .catch(() => {});
@@ -253,10 +251,7 @@ export function LessonStudio({
       try { localStorage.setItem(savedWordsStorageKey(storageUserId), JSON.stringify(next)); }
       catch { setStorageError(true); }
     }
-    void fetch("/api/learn/progress", {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ type: "word", action: alreadySaved ? "remove" : "save", word: entry }),
-    }).catch(() => {});
+    save({ type: "word", action: alreadySaved ? "remove" : "save", word: entry });
   }
 
   function markComplete() {
@@ -271,15 +266,7 @@ export function LessonStudio({
       setStorageError(true);
     }
     if (accountSynced) {
-      void fetch("/api/learn/progress", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          type: "step",
-          lessonSlug: lesson.slug,
-          stepId: step.id,
-        }),
-      }).catch(() => {});
+      save({ type: "step", lessonSlug: lesson.slug, stepId: step.id });
     }
   }
 
@@ -458,7 +445,9 @@ export function LessonStudio({
           </header>
 
         <p className="learn-storage" role="status">
-          {accountSynced
+          {saveState === "error" ? "Changes could not be saved to your account. Keep this page open and retry."
+            : saveState === "saving" ? "Saving changes…"
+            : accountSynced
             ? "Progress synced to your account"
             : storageError
               ? "Storage unavailable: progress lasts for this visit only."
@@ -466,6 +455,8 @@ export function LessonStudio({
                 ? "Progress saved on this device"
                 : "Loading your trail…"}
         </p>
+
+        {saveState === "error" && <button type="button" onClick={retrySave}>Retry saving</button>}
 
         <nav ref={activityTrailRef} className="learn-trail" aria-label="Lesson activities">
           {lesson.steps.map((item, idx) => (

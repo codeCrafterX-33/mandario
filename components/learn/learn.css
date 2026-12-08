@@ -2588,10 +2588,16 @@
 }
 
 .learn-nudge-dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  flex-shrink: 0;
   border: 0;
   background: transparent;
-  color: #776c5d;
-  font-size: 18px;
+  color: #5e5345;
+  font-size: 28px;
   line-height: 1;
   padding: 4px 6px;
   border-radius: 8px;
@@ -3007,7 +3013,8 @@
   }
 
   .learn-nudge-dismiss {
-    min-width: 44px;
+    min-width: 48px;
+    min-height: 48px;
     align-self: flex-end;
   }
 

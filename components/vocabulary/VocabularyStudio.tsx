@@ -205,22 +205,39 @@ export function VocabularyStudio({
     [stopAudio],
   );
 
-  const recordProgress = async (vocabularyId: string, correct: boolean) => {
-    setMastery((prev) => ({
-      ...prev,
-      [vocabularyId]: correct ? Math.min((prev[vocabularyId] ?? 0) + 1, 5) : 0,
-    }));
-
-    if (!isSignedIn) return;
-    try {
-      await fetch("/api/vocabulary/progress", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ vocabularyId, correct }),
-      });
-    } catch {
-      // Ignore network errors for optimistic UI
+  const [progressSaveState, setProgressSaveState] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
+  const progressQueue = useRef(Promise.resolve());
+  const progressSaveFailed = useRef(false);
+  useEffect(() => {
+    if (progressSaveState !== 'saving') return;
+    const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ''; };
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [progressSaveState]);
+  const recordProgress = (vocabularyId: string, correct: boolean) => {
+    if (!isSignedIn) {
+      setMastery(prev => ({ ...prev, [vocabularyId]: correct ? Math.min((prev[vocabularyId] ?? 0) + 1, 5) : 0 }));
+      return;
     }
+    // Preserve answer order; use the server's confirmed mastery rather than guessing locally.
+    progressQueue.current = progressQueue.current.then(async () => {
+      if (progressSaveFailed.current) return;
+      setProgressSaveState('saving');
+      try {
+        const response = await fetch("/api/vocabulary/progress", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ vocabularyId, correct }), keepalive: true,
+        });
+        const body = await response.json();
+        if (!response.ok || !Number.isInteger(body.progress?.masteryLevel)) throw new Error('Save failed');
+        setMastery(prev => ({ ...prev, [vocabularyId]: body.progress.masteryLevel }));
+        setProgressSaveState('saved');
+      } catch {
+        // An interrupted response may already have committed. Never replay a counter increment.
+        progressSaveFailed.current = true;
+        setProgressSaveState('error');
+      }
+    });
   };
 
   const quizState = useMemo(
@@ -230,6 +247,9 @@ export function VocabularyStudio({
 
   return (
     <section className="mt-10 space-y-8">
+      {progressSaveState === 'saving' && <p role="status">Saving vocabulary progress…</p>}
+      {progressSaveState === 'saved' && <p role="status">Vocabulary progress saved to your account.</p>}
+      {progressSaveState === 'error' && <p role="alert">We could not confirm your latest vocabulary progress. Further answers will not be saved until you reload. <button type="button" onClick={() => window.location.reload()}>Reload saved progress</button></p>}
       {/* Controls */}
       <div className="space-y-3 rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-4">
@@ -479,6 +499,7 @@ export function VocabularyStudio({
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-4">
               <button
                 className="rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-zinc-700 transition hover:bg-zinc-100"
+                disabled={progressSaveState === 'saving' || progressSaveState === 'error'}
                 onClick={() => {
                   void recordProgress(currentCard.id, false);
                   setIsFlipped(false);
@@ -490,6 +511,7 @@ export function VocabularyStudio({
               </button>
               <button
                 className="inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
+                disabled={progressSaveState === 'saving' || progressSaveState === 'error'}
                 onClick={() => {
                   void recordProgress(currentCard.id, true);
                   setIsFlipped(false);
@@ -624,7 +646,7 @@ export function VocabularyStudio({
                           ? "border-orange-400 bg-orange-500/20 text-orange-100"
                           : "border-white/15 bg-white/10 text-white hover:bg-white/20"
                     }`}
-                    disabled={selectedQuizAnswer !== null}
+                    disabled={selectedQuizAnswer !== null || progressSaveState === 'saving' || progressSaveState === 'error'}
                     key={option}
                     onClick={() => {
                       setQuizSelection({ promptId: quizPrompt.id, option });
