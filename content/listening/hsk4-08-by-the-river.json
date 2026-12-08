@@ -1,0 +1,216 @@
+{
+  "title": "A different route",
+  "trackId": "hsk-4",
+  "prerequisite": "hsk4-notice-the-good",
+  "audioKey": "dialogue:hsk4-08-by-the-river",
+  "targetSeconds": 120,
+  "lines": [
+    [
+      "Lin",
+      "你今天怎么走这条小路？平时我们不是坐车去学校吗？",
+      "nǐ jīn tiān zěn me zǒu zhè tiáo xiǎo lù ？ píng shí wǒ men bú shì zuò chē qù xué xiào ma ？",
+      "Why are you taking this little path today? Don’t we usually take the bus to school?"
+    ],
+    [
+      "Chen",
+      "我今天出门早了二十分钟，想沿着河走一走。你看，早上的阳光照在水上，多漂亮！",
+      "wǒ jīn tiān chū mén zǎo le èr shí fēn zhōng ， xiǎng yán zhe hé zǒu yi zǒu 。 nǐ kàn ， zǎo shàng de yáng guāng zhào zài shuǐ shàng ， duō piào liang ！",
+      "I left twenty minutes early and wanted to walk along the river. Look how beautiful the morning light is on the water!"
+    ],
+    [
+      "Lin",
+      "可不是吗！我在这儿住了两年，竟然一直没注意到河边有一座小桥。",
+      "kě bú shì ma ！ wǒ zài zhè ér zhù le liǎng nián ， jìng rán yì zhí méi zhù yì dào hé biān yǒu yí zuò xiǎo qiáo 。",
+      "It really is! I’ve lived here for two years and somehow never noticed the little bridge."
+    ],
+    [
+      "Chen",
+      "平时赶时间，我们往往只看手机。因此就算每天经过同一个地方，也不一定真的看见它。",
+      "píng shí gǎn shí jiān ， wǒ men wǎng wǎng zhī kàn shǒu jī 。 yīn cǐ jiù suàn měi tiān jīng guò tóng yí gè dì fāng ， yě bù yí dìng zhēn de kàn jiàn tā 。",
+      "When we’re in a hurry, we tend to look at our phones. So even if we pass the same place every day, we don’t always really see it."
+    ],
+    [
+      "Lin",
+      "你是怎么开始走这条路的？上星期你还说早上连吃饭的时间都没有。",
+      "nǐ shì zěn me kāi shǐ zǒu zhè tiáo lù de ？ shàng xīng qī nǐ hái shuō zǎo shàng lián chī fàn de shí jiān dōu méi yǒu 。",
+      "How did you start taking this route? Last week you said you didn’t even have time for breakfast."
+    ],
+    [
+      "Chen",
+      "我把第二天要用的东西提前放在门口。早上不用找钥匙和书，就能早点儿出门。",
+      "wǒ bǎ dì èr tiān yào yòng de dōng xī tí qián fàng zài mén kǒu 。 zǎo shàng bú yòng zhǎo yào shi hé shū ， jiù néng zǎo diǎn ér chū mén 。",
+      "I put what I’ll need the next day by the door. In the morning I can leave earlier because I don’t have to look for my keys and books."
+    ],
+    [
+      "Lin",
+      "这办法挺简单。我本来以为只有周末才有时间散步，没想到平时也可以。",
+      "zhè bàn fǎ tǐng jiǎn dān 。 wǒ běn lái yǐ wéi zhǐ yǒu zhōu mò cái yǒu shí jiān sàn bù ， méi xiǎng dào píng shí yě kě yǐ 。",
+      "That sounds simple. I thought I only had time for a walk on weekends. I didn’t realize I could fit one into a weekday."
+    ],
+    [
+      "Chen",
+      "只要早一点儿出门，就不用走得很快。对我来说，这十几分钟使我的心情轻松了不少。",
+      "zhǐ yào zǎo yì diǎn ér chū mén ， jiù bú yòng zǒu dé hěn kuài 。 duì wǒ lái shuō ， zhè shí jǐ fēn zhōng shǐ wǒ de xīn qíng qīng sōng le bù shǎo 。",
+      "As long as I leave a little early, I don’t need to rush. Those few minutes make me feel much more relaxed."
+    ],
+    [
+      "Lin",
+      "那我们今天过桥吗？我想看看对面的树。那边有几棵树已经变黄了。",
+      "nà wǒ men jīn tiān guò qiáo ma ？ wǒ xiǎng kàn kàn duì miàn de shù 。 nà biān yǒu jǐ kē shù yǐ jīng biàn huáng le 。",
+      "Shall we cross the bridge today? I want to see the trees opposite us. Some have already turned yellow."
+    ],
+    [
+      "Chen",
+      "今天先不过去。桥那边的路在修，走到学校得多花十分钟。周末我们再去吧。",
+      "jīn tiān xiān bú guò qù 。 qiáo nà biān de lù zài xiū ， zǒu dào xué xiào dé duō huā shí fēn zhōng 。 zhōu mò wǒ men zài qù ba 。",
+      "Let’s stay on this side today. There’s road work on the other side, so getting to school would take ten minutes longer. We can go on the weekend."
+    ],
+    [
+      "Lin",
+      "好。我还想拍张照片。刚才有一只鸟在水边，现在不知道飞到哪儿去了。",
+      "hǎo 。 wǒ hái xiǎng pāi zhāng zhào piàn 。 gāng cái yǒu yì zhī niǎo zài shuǐ biān ， xiàn zài bù zhī dào fēi dào nǎ ér qù le 。",
+      "Okay. I wanted to take a photo too. There was a bird by the water a moment ago, but I don’t know where it flew."
+    ],
+    [
+      "Chen",
+      "不急。你可以先站一会儿，说不定它还会回来。只要不赶时间，等一下也没关系。",
+      "bù jí 。 nǐ kě yǐ xiān zhàn yí huì ér ， shuō bú dìng tā hái huì huí lái 。 zhǐ yào bù gǎn shí jiān ， děng yí xià yě méi guān xì 。",
+      "No rush. Stand here for a while. It might come back. As long as we have time, there’s no harm in waiting."
+    ],
+    [
+      "Lin",
+      "你说得对。不过我不想一直拿着手机等。要是它回来了，我就先好好看看。",
+      "nǐ shuō dé duì 。 bú guò wǒ bù xiǎng yì zhí ná zhuó shǒu jī děng 。 yào shi tā huí lái le ， wǒ jiù xiān hǎo hǎo kàn kàn 。",
+      "You’re right. But I don’t want to keep holding my phone while I wait. If it comes back, I’ll just watch it first."
+    ],
+    [
+      "Chen",
+      "这也是一种放松的方式。我有时只听听水声，什么也不做，就觉得十分愉快。",
+      "zhè yě shì yì zhǒng fàng sōng de fāng shì 。 wǒ yǒu shí zhī tīng tīng shuǐ shēng ， shén me yě bú zuò ， jiù jué de shí fēn yú kuài 。",
+      "That’s another way to relax. Sometimes I just listen to the water and do nothing, and that makes me quite happy."
+    ],
+    [
+      "Lin",
+      "那明天我也早一点儿出门。要是你有空，我们在河边见，再一起去学校。",
+      "nà míng tiān wǒ yě zǎo yì diǎn ér chū mén 。 yào shi nǐ yǒu kōng ， wǒ men zài hé biān jiàn ， zài yì qǐ qù xué xiào 。",
+      "I’ll leave a little earlier tomorrow too. If you’re free, let’s meet by the river and walk to school together."
+    ],
+    [
+      "Chen",
+      "好啊。要是下雨，我们就坐车。天气好的话，还可以带点儿早饭，在河边吃完再走。",
+      "hǎo a 。 yào shi xià yǔ ， wǒ men jiù zuò chē 。 tiān qì hǎo de huà ， hái kě yǐ dài diǎn ér zǎo fàn ， zài hé biān chī wán zài zǒu 。",
+      "Sure. If it rains, we’ll take the bus. If it’s nice, we can bring breakfast and eat by the river before we go."
+    ]
+  ],
+  "questions": [
+    {
+      "prompt": "陈今天提前了多久出门？",
+      "options": [
+        "十分钟。",
+        "二十分钟。",
+        "半个小时。"
+      ],
+      "answer": 1,
+      "line": 1,
+      "cue": "听陈说出门早了多久。"
+    },
+    {
+      "prompt": "What does Chen do the night before?",
+      "options": [
+        "Puts things by the door.",
+        "Checks the bus schedule.",
+        "Makes breakfast."
+      ],
+      "answer": 0,
+      "line": 5,
+      "cue": "Listen for how Chen avoids looking for things."
+    },
+    {
+      "prompt": "他们今天为什么不过桥？",
+      "options": [
+        "对面没有树。",
+        "桥太远了。",
+        "对面的路在修。"
+      ],
+      "answer": 2,
+      "line": 9,
+      "cue": "听陈解释为什么要多花时间。"
+    },
+    {
+      "prompt": "What will Lin do first if the bird comes back?",
+      "options": [
+        "Take a photo.",
+        "Watch it.",
+        "Call someone."
+      ],
+      "answer": 1,
+      "line": 12,
+      "cue": "Listen for what Lin decides to do before using the phone."
+    },
+    {
+      "prompt": "明天下雨的话，他们怎么去学校？",
+      "options": [
+        "坐车。",
+        "走路。",
+        "骑车。"
+      ],
+      "answer": 0,
+      "line": 15,
+      "cue": "听陈说下雨时的安排。"
+    }
+  ],
+  "intentCues": [
+    "Ask about a change in route.",
+    "Explain why you left early and point out the view.",
+    "Describe something you never noticed.",
+    "Explain why people miss familiar sights.",
+    "Ask how the new habit started.",
+    "Explain how you get ready the night before.",
+    "Say what surprised you.",
+    "Describe how the walk affects your mood.",
+    "Suggest crossing and explain why.",
+    "Give a reason to wait until the weekend.",
+    "Mention something you hoped to photograph.",
+    "Suggest staying a little longer.",
+    "Choose how you’ll watch the bird.",
+    "Describe your way to relax.",
+    "Suggest meeting again tomorrow.",
+    "Make plans for good weather and rain."
+  ],
+  "starts": [
+    0,
+    5.19,
+    14.08,
+    20.43,
+    29.69,
+    36.165,
+    43.28,
+    50.155,
+    58.12,
+    65.55,
+    73.22,
+    80.39,
+    88.22,
+    95.22,
+    102.52,
+    108.82
+  ],
+  "lineAudioKeys": [
+    "dialogue:hsk4-08-by-the-river-line-01",
+    "dialogue:hsk4-08-by-the-river-line-02",
+    "dialogue:hsk4-08-by-the-river-line-03",
+    "dialogue:hsk4-08-by-the-river-line-04",
+    "dialogue:hsk4-08-by-the-river-line-05",
+    "dialogue:hsk4-08-by-the-river-line-06",
+    "dialogue:hsk4-08-by-the-river-line-07",
+    "dialogue:hsk4-08-by-the-river-line-08",
+    "dialogue:hsk4-08-by-the-river-line-09",
+    "dialogue:hsk4-08-by-the-river-line-10",
+    "dialogue:hsk4-08-by-the-river-line-11",
+    "dialogue:hsk4-08-by-the-river-line-12",
+    "dialogue:hsk4-08-by-the-river-line-13",
+    "dialogue:hsk4-08-by-the-river-line-14",
+    "dialogue:hsk4-08-by-the-river-line-15",
+    "dialogue:hsk4-08-by-the-river-line-16"
+  ]
+}

@@ -47,6 +47,8 @@ const illustrations: Readonly<Record<string, string>> = {
   'hsk4-04-a-better-way-to-work': 'listening/a-better-way-to-work',
   'hsk4-05-buying-what-fits': 'listening/buying-what-fits',
   'hsk4-06-a-tea-set-for-every-day': 'listening/a-tea-set-for-every-day',
+  'hsk4-07-an-evening-walk': 'listening/after-a-long-day',
+  'hsk4-08-by-the-river': 'listening/a-different-route',
 };
 
 export function listeningHeaderImage(episodeId: string) {

@@ -3161,6 +3161,7 @@
     overflow-x: auto;
     flex-wrap: nowrap;
     -webkit-overflow-scrolling: touch;
+    padding-inline: var(--trail-start, 0px) var(--trail-end, 0px);
     padding-bottom: 6px;
   }
 

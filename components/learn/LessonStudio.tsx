@@ -50,6 +50,7 @@ export function LessonStudio({
   const pendingWords = useRef(new Map<string, SavedWordEntry | null>());
   const [progress, setProgress] = useState<CourseProgress>({});
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const activityTrailRef = useRef<HTMLElement>(null);
   const previousIndex = useRef(0);
   const [index, setIndex] = useState(0);
   const [practiceRound, setPracticeRound] = useState(0);
@@ -202,6 +203,33 @@ export function LessonStudio({
       previousIndex.current = index;
     }
   }, [index]);
+
+  useEffect(() => {
+    const trail = activityTrailRef.current;
+    if (!trail) return;
+    const buttons = Array.from(trail.querySelectorAll('button'));
+    const centerCurrent = (smooth = false) => {
+      // Desktop activities wrap into rows; only scroll the horizontal strip.
+      if (getComputedStyle(trail).flexWrap !== 'nowrap') return;
+      const first = buttons[0], last = buttons.at(-1);
+      const active = trail.querySelector<HTMLElement>('[aria-current="step"]');
+      if (!first || !last || !active) return;
+      // End spacing lets even the first and last activities reach the center.
+      trail.style.setProperty('--trail-start', `${Math.max(0, (trail.clientWidth - first.offsetWidth) / 2)}px`);
+      trail.style.setProperty('--trail-end', `${Math.max(0, (trail.clientWidth - last.offsetWidth) / 2)}px`);
+      const viewport = trail.getBoundingClientRect();
+      const current = active.getBoundingClientRect();
+      trail.scrollTo({
+        left: trail.scrollLeft + current.left + current.width / 2 - viewport.left - trail.clientWidth / 2,
+        behavior: smooth && !window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'instant',
+      });
+    };
+    centerCurrent(true);
+    const observer = new ResizeObserver(() => centerCurrent());
+    observer.observe(trail, { box: 'border-box' });
+    buttons.forEach(button => observer.observe(button));
+    return () => observer.disconnect();
+  }, [index, lesson.steps, showPinyin, textSize, progress]);
 
   const done = completedLessonSteps(lesson, progress);
   const step = lesson.steps[index];
@@ -432,7 +460,7 @@ export function LessonStudio({
                 : "Loading your trail…"}
         </p>
 
-        <nav className="learn-trail" aria-label="Lesson activities">
+        <nav ref={activityTrailRef} className="learn-trail" aria-label="Lesson activities">
           {lesson.steps.map((item, idx) => (
             <button
               key={item.id}

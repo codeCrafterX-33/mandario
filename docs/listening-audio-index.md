@@ -74,3 +74,5 @@ Episode 4 source: `tmp/listening/takes/hsk3-03-quiet-practice/hsk3-practice-v2.w
 | hsk4-04-a-better-way-to-work | A better way to work | 16 | 107.51s | HSK 4 lesson 4: Work that feels worthwhile |
 | hsk4-05-buying-what-fits | What fits the bag? | 16 | 113.00s | HSK 4 lesson 5: Buying what actually fits |
 | hsk4-06-a-tea-set-for-every-day | A tea set for every day | 16 | 115.26s | HSK 4 lesson 6: Looking closer at value |
+| hsk4-07-an-evening-walk | After a long day | 16 | 109.03s | HSK 4 lesson 7: Habits that keep you well |
+| hsk4-08-by-the-river | A different route | 16 | 118.81s | HSK 4 lesson 8: Seeing beauty in daily life |
