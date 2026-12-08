@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useRef } from "react";
-import type { CSSProperties, KeyboardEvent, PointerEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef } from "react";
+import type { CSSProperties, KeyboardEvent, PointerEvent, TouchEvent } from "react";
 import type { VocabEntry } from "./VocabularyStudio";
 import { themeForLevel } from "./vocabulary-theme";
 
@@ -22,14 +22,14 @@ type CarouselMotion = {
 };
 
 type Swipe = {
-  pointerId: number;
+  id: number;
+  input: "pointer" | "touch";
   startX: number;
   startY: number;
   direction: "horizontal" | "vertical" | null;
 };
 
 const CARD_OFFSETS = [-3, -2, -1, 0, 1, 2, 3];
-const THICKNESS_LAYERS = [-2, -1, 0, 1, 2];
 
 function wrappedOffset(offset: number, count: number) {
   if (count < 1) return 0;
@@ -66,6 +66,26 @@ export function VocabularyFlashcardCarousel({
     return [...unique.entries()].map(([index, item]) => ({ index, item }));
   }, [activeIndex, items]);
 
+  const moveSwipe = useCallback((clientX: number, clientY: number, width: number) => {
+    const swipe = swipeRef.current;
+    if (!swipe) return false;
+    const dx = clientX - swipe.startX;
+    const dy = clientY - swipe.startY;
+
+    if (!swipe.direction && Math.max(Math.abs(dx), Math.abs(dy)) > 8) {
+      swipe.direction = Math.abs(dx) > Math.abs(dy) ? "horizontal" : "vertical";
+    }
+    if (swipe.direction !== "horizontal") return false;
+
+    suppressClickRef.current = true;
+    const travel = Math.min(width * 0.5, 280);
+    dragOffsetRef.current = Math.max(-0.9, Math.min(0.9, -dx / travel));
+    motionRef.current.targetX = 0;
+    motionRef.current.targetY = 0;
+    wakeRef.current();
+    return true;
+  }, []);
+
   useEffect(() => {
     if (items.length === 0) return;
 
@@ -86,6 +106,7 @@ export function VocabularyFlashcardCarousel({
     if (!stage) return;
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const narrowLayout = window.matchMedia("(max-width: 640px)");
     let lastFrame = 0;
     const draw = (elapsed: number) => {
       const count = items.length;
@@ -107,7 +128,8 @@ export function VocabularyFlashcardCarousel({
         motion.y += (motion.targetY - motion.y) * 0.08;
       }
 
-      const radius = Math.min(stage.clientWidth * 0.74, 520);
+      const narrow = narrowLayout.matches;
+      const radius = Math.min(stage.clientWidth * (narrow ? 0.69 : 0.74), 520);
       for (const card of cardRefs.current.values()) {
         const index = Number(card.dataset.vocabIndex);
         const offset = wrappedOffset(index - progressRef.current, count);
@@ -123,6 +145,8 @@ export function VocabularyFlashcardCarousel({
         const x = Math.sin(radians) * radius;
         const z = Math.cos(radians) * radius - radius;
         const centerFactor = Math.max(0, 1 - distance);
+        // Recede neighboring cards on phones so their edges do not form a single band.
+        const scale = narrow ? 0.82 + 0.18 * centerFactor : 1;
         const tiltX = -motion.y * 9 * centerFactor;
         const tiltY = motion.x * 12 * centerFactor;
         const opacity = Math.min(1, Math.max(0, (2.85 - distance) * 2));
@@ -142,7 +166,9 @@ export function VocabularyFlashcardCarousel({
           (-angle + tiltY).toFixed(2) +
           "deg) rotateX(" +
           tiltX.toFixed(2) +
-          "deg)";
+          "deg) scale(" +
+          scale.toFixed(3) +
+          ")";
       }
     };
 
@@ -168,7 +194,16 @@ export function VocabularyFlashcardCarousel({
       if (document.hidden) { cancelAnimationFrame(frameId); frameId = 0; }
       else wake();
     };
+    const onTouchMove = (event: globalThis.TouchEvent) => {
+      const swipe = swipeRef.current;
+      if (swipe?.input !== "touch" || event.touches.length !== 1 || !event.cancelable) return;
+      const touch = event.touches[0];
+      if (touch.identifier === swipe.id && moveSwipe(touch.clientX, touch.clientY, stage.clientWidth)) {
+        event.preventDefault();
+      }
+    };
     wakeRef.current = wake;
+    stage.addEventListener("touchmove", onTouchMove, { passive: false });
     document.addEventListener("visibilitychange", onVisibility);
     window.addEventListener("resize", wake);
     reducedMotion.addEventListener("change", wake);
@@ -176,32 +211,34 @@ export function VocabularyFlashcardCarousel({
     return () => {
       cancelAnimationFrame(frameId);
       wakeRef.current = () => {};
+      stage.removeEventListener("touchmove", onTouchMove);
       document.removeEventListener("visibilitychange", onVisibility);
       window.removeEventListener("resize", wake);
       reducedMotion.removeEventListener("change", wake);
     };
-  }, [activeIndex, collectionKey, items.length]);
+  }, [activeIndex, collectionKey, items.length, moveSwipe]);
 
   const handlePointerDown = (event: PointerEvent<HTMLDivElement>) => {
-    if (!event.isPrimary || event.button !== 0) return;
+    if (event.pointerType === "touch" || !event.isPrimary || event.button !== 0) return;
     suppressClickRef.current = false;
     if (items.length < 2) return;
     swipeRef.current = {
-      pointerId: event.pointerId,
+      id: event.pointerId,
+      input: "pointer",
       startX: event.clientX,
       startY: event.clientY,
       direction: null,
     };
   };
 
-  const finishSwipe = (event: PointerEvent<HTMLDivElement>, cancelled = false) => {
+  const finishSwipe = (width: number, clientX: number, cancelled: boolean) => {
     const swipe = swipeRef.current;
-    if (!swipe || swipe.pointerId !== event.pointerId) return;
+    if (!swipe) return;
 
     swipeRef.current = null;
     dragOffsetRef.current = 0;
-    const dx = event.clientX - swipe.startX;
-    const threshold = Math.min(60, event.currentTarget.clientWidth * 0.15);
+    const dx = clientX - swipe.startX;
+    const threshold = Math.min(48, width * 0.12);
     if (!cancelled && swipe.direction === "horizontal" && Math.abs(dx) >= threshold) {
       const direction = dx < 0 ? 1 : -1;
       const next = (activeIndex + direction + items.length) % items.length;
@@ -211,24 +248,36 @@ export function VocabularyFlashcardCarousel({
     wakeRef.current();
   };
 
+  const finishPointerSwipe = (event: PointerEvent<HTMLDivElement>, cancelled = false) => {
+    const swipe = swipeRef.current;
+    if (swipe?.input === "pointer" && swipe.id === event.pointerId) {
+      finishSwipe(event.currentTarget.clientWidth, event.clientX, cancelled);
+    }
+  };
+
+  const handleTouchStart = (event: TouchEvent<HTMLDivElement>) => {
+    if (event.touches.length !== 1) {
+      if (swipeRef.current?.input === "touch") finishSwipe(0, 0, true);
+      return;
+    }
+    suppressClickRef.current = false;
+    if (items.length < 2) return;
+    const touch = event.touches[0];
+    swipeRef.current = { id: touch.identifier, input: "touch", startX: touch.clientX, startY: touch.clientY, direction: null };
+  };
+
+  const finishTouchSwipe = (event: TouchEvent<HTMLDivElement>, cancelled = false) => {
+    const swipe = swipeRef.current;
+    if (swipe?.input !== "touch") return;
+    const touch = Array.from(event.changedTouches).find(touch => touch.identifier === swipe.id);
+    if (touch) finishSwipe(event.currentTarget.clientWidth, touch.clientX, cancelled);
+  };
+
   const handlePointerMove = (event: PointerEvent<HTMLDivElement>) => {
     const swipe = swipeRef.current;
-    if (swipe?.pointerId === event.pointerId) {
-      const dx = event.clientX - swipe.startX;
-      const dy = event.clientY - swipe.startY;
-      if (!swipe.direction && Math.max(Math.abs(dx), Math.abs(dy)) > 8) {
-        swipe.direction = Math.abs(dx) > Math.abs(dy) ? "horizontal" : "vertical";
-        if (swipe.direction === "horizontal") {
-          suppressClickRef.current = true;
-          event.currentTarget.setPointerCapture(event.pointerId);
-        }
-      }
-      if (swipe.direction === "horizontal") {
-        const travel = Math.min(event.currentTarget.clientWidth * 0.5, 280);
-        dragOffsetRef.current = Math.max(-0.9, Math.min(0.9, -dx / travel));
-        motionRef.current.targetX = 0;
-        motionRef.current.targetY = 0;
-        wakeRef.current();
+    if (swipe?.input === "pointer" && swipe.id === event.pointerId) {
+      if (moveSwipe(event.clientX, event.clientY, event.currentTarget.clientWidth) && !event.currentTarget.hasPointerCapture(event.pointerId)) {
+        event.currentTarget.setPointerCapture(event.pointerId);
       }
       return;
     }
@@ -265,11 +314,14 @@ export function VocabularyFlashcardCarousel({
       }}
       onKeyDown={handleKeyDown}
       onPointerDown={handlePointerDown}
-      onPointerUp={event => finishSwipe(event)}
-      onPointerCancel={event => finishSwipe(event, true)}
-      onLostPointerCapture={event => finishSwipe(event, true)}
+      onPointerUp={event => finishPointerSwipe(event)}
+      onPointerCancel={event => finishPointerSwipe(event, true)}
+      onLostPointerCapture={event => finishPointerSwipe(event, true)}
+      onTouchStart={handleTouchStart}
+      onTouchEnd={event => finishTouchSwipe(event)}
+      onTouchCancel={event => finishTouchSwipe(event, true)}
       onPointerLeave={event => {
-        if (!event.currentTarget.hasPointerCapture(event.pointerId)) finishSwipe(event, true);
+        if (!event.currentTarget.hasPointerCapture(event.pointerId)) finishPointerSwipe(event, true);
         motionRef.current.targetX = 0;
         motionRef.current.targetY = 0;
         wakeRef.current();
@@ -283,7 +335,7 @@ export function VocabularyFlashcardCarousel({
         const selected = index === activeIndex;
         const showBack = selected && isFlipped;
         const cardStyle = {
-          backgroundImage: theme.bg,
+          "--card-background": theme.bg,
           "--accent": theme.accent,
         } as CSSProperties;
 
@@ -307,15 +359,6 @@ export function VocabularyFlashcardCarousel({
             style={cardStyle}
             type="button"
           >
-            <div aria-hidden="true" className="vocab-carousel-thickness">
-              {THICKNESS_LAYERS.map((layer) => (
-                <span
-                  className="vocab-carousel-thickness-layer"
-                  key={layer}
-                  style={{ transform: "translateZ(" + layer + "px)" }}
-                />
-              ))}
-            </div>
             <div className="vocab-carousel-rotor">
               <div className="vocab-carousel-face vocab-carousel-front">
                 <span aria-hidden="true" className="vocab-carousel-sheen" />

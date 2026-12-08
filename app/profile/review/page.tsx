@@ -2,6 +2,7 @@ import "./review.css";
 import { parsePage } from "@/lib/pagination";
 import { PaginationLinks } from "@/components/ui/PaginationLinks";
 import { QuestionBody } from "@/components/exam/QuestionBody";
+import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
@@ -71,11 +72,12 @@ export default async function ReviewQueuePage({ searchParams }: { searchParams: 
           <p className="review-count">{items.length} question{items.length === 1 ? "" : "s"} to revisit on this page</p>
         </header>
         {items.length === 0 ? (
-          <section className="review-card p-8">
-            <h2 className="text-lg font-bold text-ink">No review questions on this page</h2>
-            <p className="mt-4 text-sm leading-7 text-zinc-600">Use the page links to browse other completed exams, or complete an exam to add review questions.</p>
+          <LaoshiMessage>
+            <p>{page > 1 || hasNext
+              ? "There are no review questions on this page. Try another page to check your other completed exams."
+              : "Incorrect answers and questions you flag for review will appear here after you finish an exam."}</p>
             <Link className="review-result" href="/hsk-exams" prefetch={false}>Browse exams →</Link>
-          </section>
+          </LaoshiMessage>
         ) : <div className="review-list">{items.map((item) => (
           <article className="review-card" key={`${item.attemptId}-${item.databaseId}`}>
             <div className="review-card-meta"><span className="review-status">{item.reason}</span><p>{item.examTitle}</p><span className="review-number">Q{item.id}</span></div>

@@ -107,10 +107,6 @@
 }
 .action:hover { background: #9e392b; border-color: #9e392b; }
 .page a:focus-visible { outline: 2px solid #a83222; outline-offset: 5px; }
-.empty { padding: 60px 24px; text-align: center; border: 1px solid #dcd0bc; border-radius: 14px; background: rgba(255,253,248,.87); }
-.empty > svg { margin: 0 auto 18px; color: #9e392b; }
-.empty h3 { font-family: var(--font-instrument), Georgia, serif; font-weight: 400; font-size: 34px; }
-.empty p { max-width: 380px; margin: 12px auto 24px; font-size: 14px; line-height: 1.8; color: #655e52; }
 @media (max-width: 640px) {
   .page { padding: 32px 20px 64px; }
   .header { display: block; margin-top: 36px; }

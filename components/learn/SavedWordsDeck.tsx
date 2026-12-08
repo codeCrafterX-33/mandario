@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
+import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import type { CourseTrackId } from "@/lib/chinese-course";
 import {
   SavedWordEntry,
@@ -60,9 +61,9 @@ export function SavedWordsDeck({
             <h3>★ My Word Bank · 0 saved words</h3>
           </div>
         </div>
-        <p className="learn-wordbank-empty-copy">
+        <LaoshiMessage>
           Save words from lesson cards, Listening Lab, or Vocabulary Studio to review them here.
-        </p>
+        </LaoshiMessage>
       </section>
     );
   }

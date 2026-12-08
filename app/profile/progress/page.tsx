@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { LearningProgressSummary } from "@/components/profile/LearningProgressSummary";
 import { HistoryFilterSelect } from "@/components/profile/HistoryFilterSelect";
+import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import { ArrowLeft, ArrowUpRight, BookOpen, Check, Clock3 } from "lucide-react";
 import { EXAM_HISTORY_PAGE_SIZE, examHistoryWhere, parseExamHistoryQuery } from "@/lib/exam-history";
 import styles from "./progress.module.css";
@@ -110,14 +111,12 @@ export default async function ProfileProgressPage({ searchParams }: {
             {matchingCount === 0 ? "No matching attempts" : `Showing ${(page - 1) * EXAM_HISTORY_PAGE_SIZE + 1}–${Math.min(page * EXAM_HISTORY_PAGE_SIZE, matchingCount)} of ${matchingCount} attempts`}
           </p>
           {attempts.length === 0 ? (
-            <div className={styles.empty}>
-              <BookOpen size={32} strokeWidth={1.25} aria-hidden="true" />
-              <h3>{totalCount === 0 ? "Your next chapter starts here." : "A fresh view of your journey."}</h3>
-              <p>{totalCount === 0 ? "You have not started any exams yet. Choose a paper and begin at your own pace." : "No attempts match these filters. Try another status or HSK level."}</p>
-              <Link className={styles.action} href={totalCount === 0 ? "/hsk-exams" : "/profile/progress#exam-history-heading"} prefetch={false}>
+            <LaoshiMessage>
+              <p>{totalCount === 0 ? "Start a quiz or exam and you’ll see your attempt here." : "No attempts match these filters. Try another status or HSK level."}</p>
+              <Link className={`${styles.action} mt-3`} href={totalCount === 0 ? "/hsk-exams" : "/profile/progress#exam-history-heading"} prefetch={false}>
                 {totalCount === 0 ? "Browse HSK Exams" : "Clear filters"} <ArrowUpRight size={16} aria-hidden="true" />
               </Link>
-            </div>
+            </LaoshiMessage>
           ) : (
             <ul className={styles.list}>
               {attempts.map((attempt) => {

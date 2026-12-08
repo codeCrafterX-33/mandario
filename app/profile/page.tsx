@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { LearningProgressSummary } from "@/components/profile/LearningProgressSummary";
 import { LearningGoalCard } from "@/components/profile/LearningGoalCard";
+import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import { redirect } from "next/navigation";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 import { isCurrentUserAdmin } from "@/lib/admin-auth";
@@ -152,7 +153,9 @@ export default async function ProfilePage() {
             <h2 className="text-2xl font-black text-ink" id="recent-title">Recent quizzes and exams</h2>
             <Link className={linkClass} href="/profile/progress" prefetch={false}>Full history<ArrowUpRight size={16} /></Link>
           </div>
-          {attempts.length === 0 ? <p className="mt-6 text-sm text-zinc-600">Your exam history will appear here after your first attempt.</p> : (
+          {attempts.length === 0 ? (
+            <LaoshiMessage>Start a quiz or exam and you’ll see your attempt here.</LaoshiMessage>
+          ) : (
             <ul className="mt-6 divide-y divide-zinc-100">
               {attempts.slice(0, 5).map((attempt) => {
                 const allowed = accessibleIds.has(attempt.examId);

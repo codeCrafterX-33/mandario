@@ -1,4 +1,5 @@
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
+import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import { ExamType } from "@/generated/prisma/enums";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -56,11 +57,20 @@ export async function HskLevelPage({ level }: { level: number }) {
       <div className="hsk-level-catalog-painting" aria-hidden="true" />
     <section aria-labelledby="level-exams-title" className="hsk-level-directory">
       <div className="hsk-level-directory-head"><h2 id="level-exams-title">Full HSK exams <span>({fullExams.length})</span></h2></div>
-      {fullExams.length ? <HskExamCatalog key={level} exams={fullExams.map(exam => ({ ...exam, price: Number(exam.price) }))} /> : <div className="hsk-level-empty"><span>MORE TO COME</span><h3>No full HSK {level} papers published yet.</h3><p>Explore another level to find available practice.</p><Link href="/hsk-exams#partners" prefetch={false}>Explore levels <ArrowRight size={16} /></Link></div>}
+      {fullExams.length ? <HskExamCatalog key={level} exams={fullExams.map(exam => ({ ...exam, price: Number(exam.price) }))} /> : (
+        <LaoshiMessage>
+          <p>There are no full HSK {level} papers available yet. Try a paper from another level.</p>
+          <Link className="inline-flex min-h-11 items-center gap-2 font-bold underline underline-offset-4" href="/hsk-exams#partners" prefetch={false}>
+            Explore levels <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+        </LaoshiMessage>
+      )}
     </section>
     <section className="hsk-level-directory" aria-labelledby="level-quizzes-title">
       <div className="hsk-level-directory-head"><h2 id="level-quizzes-title">Skill quizzes <span>({quizzes.length})</span></h2></div>
-      {quizzes.length ? <div className="novu-exam-grid">{quizzes.map(quiz => <HskExamDeckCard key={quiz.id} kind="quiz" paper exam={{ ...quiz, price: Number(quiz.price) }} />)}</div> : <p className="text-sm text-zinc-600">No HSK {level} skill quizzes published yet.</p>}
+      {quizzes.length ? <div className="novu-exam-grid">{quizzes.map(quiz => <HskExamDeckCard key={quiz.id} kind="quiz" paper exam={{ ...quiz, price: Number(quiz.price) }} />)}</div> : (
+        <LaoshiMessage>There are no HSK {level} skill quizzes yet. Try the flashcards below to practise vocabulary for this level.</LaoshiMessage>
+      )}
     </section>
     <section className="hsk-level-directory" aria-labelledby="level-flashcards-title">
       <div className="hsk-level-directory-head"><h2 id="level-flashcards-title">Flashcards</h2></div>

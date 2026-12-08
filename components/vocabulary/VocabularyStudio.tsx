@@ -22,6 +22,7 @@ import {
 } from "@/lib/vocabulary-quiz";
 import { SelectField } from "@/components/ui/SelectField";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
+import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import { VocabularyFlashcardCarousel } from "./VocabularyFlashcardCarousel";
 import { themeForLevel } from "./vocabulary-theme";
 import "./vocab-deck.css";
@@ -316,7 +317,7 @@ export function VocabularyStudio({
       {(isSignedIn || savedHanzi) && (
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           {savedHanzi && (
-            <Link href="/learn?track=elementary-1#word-bank" prefetch={false} className="inline-flex items-center gap-2 font-bold text-ink underline underline-offset-4">
+            <Link href="/vocabulary/word-bank" prefetch={false} className="inline-flex items-center gap-2 font-bold text-ink underline underline-offset-4">
               <Bookmark size={16} aria-hidden="true" />
               My Word Bank ({savedWords.size} saved)
             </Link>
@@ -442,9 +443,13 @@ export function VocabularyStudio({
       </div>
 
       {filtered.length === 0 ? (
-        <div className="rounded-3xl border border-dashed border-zinc-300 bg-white p-12 text-center text-zinc-600">
-          No vocabulary items match your filter.
-        </div>
+        <LaoshiMessage>
+          <p>
+            {query.trim()
+              ? "I couldn’t find a match. Try a different search or choose another deck."
+              : "There are no flashcards in this view. Try choosing another level or lesson."}
+          </p>
+        </LaoshiMessage>
       ) : mode === "flashcards" && currentCard ? (
         <div className="space-y-10">
           <div className="vocab-carousel-study space-y-5">
@@ -490,7 +495,7 @@ export function VocabularyStudio({
                 </button>
               </div>
 
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="vocab-carousel-actions">
                 <button
                   className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-ink transition hover:bg-zinc-100"
                   onClick={() => speakChinese(currentCard.hanzi, currentCard.audioUrl)}
@@ -501,11 +506,13 @@ export function VocabularyStudio({
                 </button>
                 <button
                   className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-ink transition hover:bg-zinc-100"
+                  aria-label={isFlipped ? "Hide Meaning" : "Reveal Meaning"}
                   onClick={() => setIsFlipped((prev) => !prev)}
                   type="button"
                 >
                   <RotateCw size={15} />
-                  {isFlipped ? "Hide Meaning" : "Reveal Meaning"}
+                  <span className="max-sm:hidden">{isFlipped ? "Hide Meaning" : "Reveal Meaning"}</span>
+                  <span className="sm:hidden">{isFlipped ? "Hide" : "Reveal"}</span>
                 </button>
                 {savedHanzi && (
                   <button
@@ -517,7 +524,8 @@ export function VocabularyStudio({
                     onClick={() => void toggleWordSave(currentCard)}
                   >
                     <Bookmark size={15} fill={isWordSaved ? "currentColor" : "none"} aria-hidden="true" />
-                    {savingWord ? "Updating…" : isWordSaved ? "Saved" : "Save word"}
+                    <span className="max-sm:hidden">{savingWord ? "Updating…" : isWordSaved ? "Saved" : "Save word"}</span>
+                    <span className="sm:hidden">{savingWord ? "Saving…" : isWordSaved ? "Saved" : "Save"}</span>
                   </button>
                 )}
               </div>

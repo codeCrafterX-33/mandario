@@ -256,7 +256,7 @@
   padding: 0;
   border: 0;
   border-radius: 22px;
-  background-color: #111827;
+  background: transparent;
   color: #fff;
   cursor: pointer;
   text-align: left;
@@ -270,28 +270,11 @@
   outline-offset: 7px;
 }
 
-.vocab-carousel-thickness,
 .vocab-carousel-rotor {
   position: absolute;
   inset: 0;
   border-radius: inherit;
   transform-style: preserve-3d;
-}
-
-.vocab-carousel-thickness {
-  pointer-events: none;
-}
-
-.vocab-carousel-thickness-layer {
-  position: absolute;
-  inset: 0;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: inherit;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(15, 23, 42, 0.68));
-  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.18);
-}
-
-.vocab-carousel-rotor {
   transition: transform 280ms ease-out;
 }
 
@@ -310,7 +293,8 @@
   border: 1px solid rgba(255, 255, 255, 0.24);
   border-radius: inherit;
   background-color: #142033;
-  background-image: inherit;
+  background-image: var(--card-background);
+  -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
   box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.18);
 }
@@ -426,6 +410,23 @@
   line-height: 1.45;
 }
 
+.vocab-carousel-actions {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 10.25rem;
+  gap: 8px;
+}
+
+.vocab-carousel-actions > button {
+  justify-content: center;
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+.vocab-carousel-actions svg {
+  flex-shrink: 0;
+}
+
 @media (max-width: 640px) {
   .vocab-carousel-stage {
     height: clamp(300px, 84vw, 380px);
@@ -434,6 +435,7 @@
 
   .vocab-carousel-card {
     width: min(82vw, 370px);
+    aspect-ratio: 1.17;
     border-radius: 18px;
   }
 
@@ -444,7 +446,45 @@
   }
 
   .vocab-carousel-face {
-    padding: 20px;
+    padding: 16px;
+  }
+
+  .vocab-carousel-back {
+    gap: 10px;
+  }
+
+  .vocab-carousel-definition {
+    min-height: 0;
+    max-height: none;
+  }
+
+  .vocab-carousel-english {
+    font-size: 1.25rem;
+  }
+
+  .vocab-carousel-example {
+    margin-top: 10px;
+    padding-top: 9px;
+  }
+
+  .vocab-carousel-prompt {
+    padding-top: 9px;
+  }
+
+  .vocab-carousel-actions {
+    grid-auto-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  .vocab-carousel-actions > button {
+    padding-inline: 6px;
+    font-size: 0.8125rem;
+  }
+}
+
+@media (hover: none), (max-width: 640px) {
+  .vocab-carousel-rotor {
+    transition-duration: 150ms;
   }
 }
 

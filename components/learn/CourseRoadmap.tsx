@@ -231,6 +231,7 @@ export function CourseRoadmap({
       </div>
 
       <div id="word-bank" className="scroll-mt-24">
+        <Link href="/vocabulary/word-bank" prefetch={false} className="mb-3 inline-flex min-h-11 items-center font-bold underline underline-offset-4">View all saved words →</Link>
         {ready && (
           <SavedWordsDeck
             words={savedWords}

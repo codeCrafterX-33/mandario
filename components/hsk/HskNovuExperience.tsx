@@ -3,6 +3,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import { HskDepthExplorer } from "./HskDepthExplorer";
 import { HskExamDeckCard } from "./HskExamDeckCard";
 import "./hsk-novu.css";
@@ -1480,7 +1481,12 @@ export function HskNovuExperience({
               <p className="novu-catalog-sub">{levelExams.length} {levelExams.length === 1 ? "exam" : "exams"} available{mode === "category" ? " in this category" : ""}</p>
               {levelExams.length ? <div className="novu-exam-grid">
                 {levelExams.map(exam => <HskExamDeckCard exam={exam} key={exam.id} />)}
-              </div> : <p className="novu-catalog-sub">No exams at this level{mode === "category" ? " in this category" : ""} yet. Choose another level or <Link href="/hsk-exams#partners" prefetch={false}>browse all levels</Link>.</p>}
+              </div> : (
+                <LaoshiMessage>
+                  <p>There are no exams for this {mode === "category" ? "level and category" : "level"} yet. Try another level to find a paper.</p>
+                  <Link className="inline-flex min-h-11 items-center font-bold underline underline-offset-4" href="/hsk-exams#partners" prefetch={false}>Browse all levels →</Link>
+                </LaoshiMessage>
+              )}
             </div>
           </div>
         </div> : null}
