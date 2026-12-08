@@ -257,11 +257,6 @@ export function SiteFooter() {
             <h2 className="mf-col-title">Study Desk</h2>
             <ul className="mf-link-list">
               <li>
-                <Link href="/membership" prefetch={false}>
-                  Membership Plans
-                </Link>
-              </li>
-              <li>
                 <Link href="/profile" prefetch={false}>
                   Your Dashboard
                 </Link>
@@ -313,9 +308,6 @@ export function SiteFooter() {
             </Link>
             <Link href="/hsk-exams" prefetch={false}>
               HSK Pathway
-            </Link>
-            <Link href="/membership" prefetch={false}>
-              Membership
             </Link>
           </nav>
         </div>
