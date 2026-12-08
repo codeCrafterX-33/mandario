@@ -118,7 +118,15 @@ export function MandarioLithoLanding() {
 
       <main id="content">
         {/* Section 1: Hero */}
-        <section id="home">
+        <section id="home" className="litho-home-hero">
+          <nav className="litho-home-shortcuts" aria-label="Learning shortcuts">
+            <Link href="/learn" prefetch={false}>
+              Learn Chinese <span aria-hidden="true">→</span>
+            </Link>
+            <Link href="/learn/hsk/listening" prefetch={false}>
+              Listening Lab <span aria-hidden="true">→</span>
+            </Link>
+          </nav>
           <div className="litho-container">
             <h1 className="litho-title" id="main-title" ref={titleRef}>
               MASTER <span className="litho-text-outline">REAL</span> MANDARIN
@@ -128,13 +136,7 @@ export function MandarioLithoLanding() {
               <strong>HSK mock exams</strong>, helping learners master tones, vocabulary, and{" "}
               <strong>listening fluency.</strong>
             </p>
-            <nav className="litho-hero-actions" aria-label="Start learning">
-              <Link className="litho-hero-mobile-link" href="/learn" prefetch={false}>
-                <span>Learn Chinese</span><span aria-hidden="true">→</span>
-              </Link>
-              <Link className="litho-hero-mobile-link" href="/learn/hsk/listening" prefetch={false}>
-                <span>Listening Lab</span><span aria-hidden="true">→</span>
-              </Link>
+            <nav className="litho-hero-actions" aria-label="Exams and vocabulary">
               <Link href="/hsk-exams" prefetch={false}>
                 <span>Take a Free HSK Mock</span><span aria-hidden="true"> →</span>
               </Link>
