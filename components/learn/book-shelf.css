@@ -643,7 +643,8 @@
   }
 
   .bs-poster-svg {
-    height: 44svh;
+    width: min(72vw, 300px);
+    height: auto;
   }
 
   /* Mobile Safari can drop filtered SVG masks after a dialog animation.
@@ -774,4 +775,27 @@
     left: 14px;
     min-height: 44px;
   }
+}
+
+/* HTML text layout inside the overview artwork wraps every cover title. */
+.bs-poster-copy {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  color: #175a67;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.bs-poster-copy strong {
+  font: 500 52px/1.2 Georgia, serif;
+}
+.bs-poster-pinyin {
+  color: #2a707c;
+  font: 22px/1.35 Arial, sans-serif;
+}
+.bs-poster-english {
+  font: 28px/1.25 Georgia, serif;
 }

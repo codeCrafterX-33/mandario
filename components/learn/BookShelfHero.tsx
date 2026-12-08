@@ -1281,35 +1281,13 @@ export function BookShelfHero({
                   >
                     MANDARIO · VOL {detailTarget.number}
                   </text>
-                  <text
-                    x="237"
-                    y="270"
-                    textAnchor="middle"
-                    fill="#175A67"
-                    fontSize="74"
-                    fontFamily="Georgia, serif"
-                  >
-                    {detailTarget.chinese}
-                  </text>
-                  <text
-                    x="237"
-                    y="335"
-                    textAnchor="middle"
-                    fill="#2A707C"
-                    fontSize="24"
-                  >
-                    {detailTarget.pinyin}
-                  </text>
-                  <text
-                    x="237"
-                    y="405"
-                    textAnchor="middle"
-                    fill="#175A67"
-                    fontSize="30"
-                    fontFamily="Georgia, serif"
-                  >
-                    {detailTarget.title}
-                  </text>
+                  <foreignObject x="40" y="155" width="394" height="340">
+                    <div className="bs-poster-copy">
+                      <strong lang="zh-CN">{detailTarget.chinese}</strong>
+                      <span className="bs-poster-pinyin">{detailTarget.pinyin}</span>
+                      <span className="bs-poster-english">{detailTarget.title}</span>
+                    </div>
+                  </foreignObject>
                 </g>
               </svg>
             </div>

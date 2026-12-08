@@ -751,8 +751,14 @@
   color: #fff;
 }
 
-.learn-trail span {
+.learn-trail button > span:first-child {
   font-weight: bold;
+}
+
+.learn-trail button > .learn-trail-label {
+  font-weight: 400;
+  font-family: inherit;
+  line-height: 1.4;
 }
 
 .learn-panel {
@@ -878,7 +884,6 @@
 
 .learn-words {
   display: grid;
-  grid-auto-rows: 1fr;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
 }
@@ -3383,4 +3388,38 @@
 @media (hover: none) {
   .learn-words button.learn-word-card:hover .learn-word-card-inner { transform: none; }
   .learn-words button.learn-word-card.learn-word-card-flipped:hover .learn-word-card-inner { transform: rotateY(180deg); }
+}
+
+@media (min-width: 651px) and (max-width: 1000px) {
+  .learn-words { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 650px) {
+  .learn-words {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .learn-words button.learn-word-card .learn-word-card-inner,
+  .learn-words button.learn-word-card:hover .learn-word-card-inner,
+  .learn-words button.learn-word-card.learn-word-card-flipped:hover .learn-word-card-inner {
+    transform: none;
+    height: auto;
+  }
+  .learn-words .learn-word-face {
+    transform: none;
+    min-height: 0;
+    padding: 44px 20px 24px;
+    gap: 12px;
+  }
+  .learn-words .learn-word-face[aria-hidden="true"] { display: none; }
+  .learn-words .learn-word-face-front { min-height: 190px; }
+  .learn-words .learn-word-face-back { justify-content: flex-start; }
+  .learn-words .learn-word-example {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    padding-top: 14px;
+    line-height: 1.7;
+  }
+  .learn-words .learn-word-example b { display: block; margin-bottom: 6px; }
 }

@@ -467,7 +467,7 @@ export function LessonStudio({
               onClick={() => setIndex(idx)}
             >
               <span>{done.includes(item.id) ? "✓" : idx + 1}</span>
-              <RubyText text={item.title} />
+              <span className="learn-trail-label">{item.title}</span>
             </button>
           ))}
         </nav>
