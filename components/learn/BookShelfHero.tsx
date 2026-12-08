@@ -520,7 +520,8 @@ export function BookShelfHero({
     if (!probe || !stage) return;
     const H = probe.getBoundingClientRect().height || 340;
     const ws = (H * 142) / 840;
-    const d = (H * 474) / 900;
+    // Wider mobile covers give the selected book more room without widening spines.
+    const d = (H * 474) / 900 * (window.matchMedia("(max-width: 767px)").matches ? 1.15 : 1);
     const gap = H * 0.032;
     const shelfRect = shelfRef.current?.getBoundingClientRect();
     const st = engineRef.current;

@@ -602,7 +602,7 @@
 
 @media (max-width: 767px) {
   .bs-hero {
-    --bs-H: min(58vw, 38svh);
+    --bs-H: min(61vw, 40svh);
     padding: 20px 14px 36px;
   }
 
