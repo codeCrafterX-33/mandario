@@ -130,5 +130,9 @@ export function useBookNavigation(offsets: number[], bookmarkKey: string) {
       if (step) { window.getSelection()?.removeAllRanges(); navigate(step > 0 ? spread.next : spread.previous); }
     },
   };
-  return { current, spread, wide, swipeSurface, bookmarked, toggleBookmark, busy, opened: phase !== "closed", closing: phase === "closing", turn: phase === "turning" && turn?.wide === wide && turn.offsets === offsets ? turn : null, open, navigate, swipeHandlers };
+  function finishTurn() {
+    setPhase(currentPhase => currentPhase === "turning" ? "open" : currentPhase);
+  }
+
+  return { current, spread, wide, swipeSurface, bookmarked, toggleBookmark, busy, opened: phase !== "closed", closing: phase === "closing", turn: phase === "turning" && turn?.wide === wide && turn.offsets === offsets ? turn : null, open, navigate, finishTurn, swipeHandlers };
 }

@@ -4,15 +4,23 @@ import type { ChineseLesson } from "@/lib/chinese-course-types";
 export type RevisionSection = { id: string; title: string; blocks: { id: string; content: ReactNode }[] };
 
 function Example({ zh, pinyin, en }: { zh: string; pinyin: string; en: string }) {
-  return <div className="border-l-2 border-emerald-800/40 pl-4 leading-7"><p lang="zh-Hans" className="text-lg text-emerald-950">{zh}</p><p className="text-sm text-zinc-500">{pinyin}</p><p className="mt-1">{en}</p></div>;
+  return <div className="border-l-2 border-emerald-800/40 pl-4 leading-[var(--revision-example-leading,1.75rem)]">
+    <p lang="zh-Hans" className="text-lg leading-[var(--revision-example-leading,1.75rem)] text-emerald-950">{zh}</p>
+    <p className="text-sm text-zinc-500">{pinyin}</p>
+    <p className="mt-1">{en}</p>
+  </div>;
 }
 
 export function revisionSections(lesson: ChineseLesson): RevisionSection[] {
   const sections: RevisionSection[] = [
     { id: "goals", title: "What to remember", blocks: lesson.goals.map((goal, index) => ({ id: `goal-${index}`, content: <p className="border-l-2 border-emerald-800/40 pl-4 leading-7">{goal}</p> })) },
-    { id: "vocabulary", title: "Key vocabulary", blocks: lesson.words.map((word, index) => ({ id: `word-${index}`, content: <div className="rounded-lg border border-[#ded4bf] bg-white/40 p-4">
-      <h3 lang="zh-Hans" className="text-3xl text-emerald-950">{word.hanzi}</h3><p className="mt-1 text-sm text-emerald-900">{word.pinyin}</p><p className="mt-2">{word.meaning}</p>
-      {word.example && <div className="mt-3 border-t border-[#ded4bf] pt-3"><Example {...word.example} /></div>}
+    { id: "vocabulary", title: "Key vocabulary", blocks: lesson.words.map((word, index) => ({ id: `word-${index}`, content: <div className="rounded-lg border border-[#ded4bf] bg-white/40 p-[var(--revision-card-padding,1rem)]">
+      <div className="flex-wrap items-baseline gap-x-3 [display:var(--revision-word-heading-display,block)]">
+        <h3 lang="zh-Hans" className="text-3xl leading-[var(--revision-word-heading-leading,2.25rem)] text-emerald-950">{word.hanzi}</h3>
+        <p className="mt-1 text-sm text-emerald-900">{word.pinyin}</p>
+      </div>
+      <p className="mt-[var(--revision-word-spacing,.5rem)]">{word.meaning}</p>
+      {word.example && <div className="mt-[var(--revision-example-spacing,.75rem)] border-t border-[#ded4bf] pt-[var(--revision-example-spacing,.75rem)]"><Example {...word.example} /></div>}
     </div> })) },
   ];
   if (lesson.grammar?.length) sections.push({ id: "grammar", title: "Grammar at a glance", blocks: lesson.grammar.flatMap(point => [

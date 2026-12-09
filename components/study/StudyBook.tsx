@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useId, useRef, useState, type ReactNode } from "react";
-import { ChevronsDown, ChevronsUp, Hand } from "lucide-react";
+import { ChevronLeft, ChevronRight, ChevronsDown, ChevronsUp, Hand, X } from "lucide-react";
 import styles from "@/components/learn/word-bank.module.css";
 import animation from "./study-book.module.css";
 
@@ -53,6 +53,24 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     return () => growth.cancel();
   }, [opened, pageCount, book.swipeSurface]);
   const [expanded, setExpanded] = useState(false);
+  const [reading, setReading] = useState(false);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const readingButtonRef = useRef<HTMLButtonElement>(null);
+  const exitReadingRef = useRef<HTMLButtonElement>(null);
+  const pageRef = useRef<HTMLDivElement>(null);
+  const wasReading = useRef(false);
+  useLayoutEffect(() => {
+    if (reading) exitReadingRef.current?.focus();
+    else if (wasReading.current) {
+      const button = readingButtonRef.current;
+      const target = button && !button.disabled ? button : pageRef.current;
+      target?.focus({ preventScroll: true });
+    }
+    wasReading.current = reading;
+  }, [reading]);
+  useEffect(() => {
+    if (!opened) dialogRef.current?.close();
+  }, [opened]);
   const [controlsOverride, setControlsOverride] = useState<boolean | null>(null);
   const controlsVisible = controlsOverride ?? (!expanded || book.wide);
   const controlsId = useId();
@@ -98,7 +116,6 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     return () => shrink.cancel();
   }, [opened, closing, expanded, book.swipeSurface]);
 
-  const pageRef = useRef<HTMLDivElement>(null);
   const coverRef = useRef<HTMLButtonElement>(null);
   const wasOpened = useRef(false);
   useEffect(() => {
@@ -136,8 +153,26 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
   const leftCount = Math.min(8, turned);
   const remaining = Math.max(0, pageCount - spread.last - 1);
   const rightCount = Math.min(8, book.wide ? Math.ceil(remaining / 2) : remaining);
-  return <div ref={readerRef} className={`relative ${expanded ? animation.expandedReader : "[--reading-height:min(55svh,28rem)]"}`}>
-    {opened && <div className={toolbarVisible ? "mt-3 flex flex-wrap items-end justify-end gap-2" : animation.toolbarCollapsed}>
+  return <dialog
+    ref={dialogRef}
+    className={animation.readingDialog}
+    role={reading ? undefined : "presentation"}
+    aria-label={reading ? title : undefined}
+    onClose={() => setReading(false)}
+    onKeyDown={event => {
+      if (!reading || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      if (event.key === "ArrowLeft" && spread.previous >= 0) {
+        event.preventDefault();
+        book.navigate(spread.previous);
+      }
+      if (event.key === "ArrowRight" && spread.next < pageCount) {
+        event.preventDefault();
+        book.navigate(spread.next);
+      }
+    }}
+  >
+  <div ref={readerRef} className={`relative ${reading ? `${animation.expandedReader} ${animation.readingMode}` : expanded ? animation.expandedReader : "[--reading-height:min(55svh,28rem)] [--revision-page-height:calc(var(--reading-height)+5rem)] [--revision-body-limit:none] [--revision-ruler-flex:1]"}`}>
+    {opened && !reading && <div className={toolbarVisible ? "mt-3 flex flex-wrap items-end justify-end gap-2" : animation.toolbarCollapsed}>
       {toolbar && <button
         type="button"
         aria-label={toolbarVisible ? "Hide book toolbar" : "Show book toolbar"}
@@ -161,13 +196,18 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
       <button type="button" aria-expanded={controlsVisible} aria-controls={controlsId} onClick={() => setControlsOverride(!controlsVisible)} className="min-h-11 rounded-lg border border-[#cdbfa9] bg-[#fffaf0] px-2 text-xs font-semibold text-emerald-950 sm:px-3">
         {controlsVisible ? "Hide" : "Show"} controls
       </button>
-      <button type="button" aria-pressed={expanded} onClick={() => setExpanded(value => !value)} className="min-h-11 rounded-lg border border-[#cdbfa9] bg-[#fffaf0] px-2 text-xs font-bold text-emerald-950 sm:px-3 sm:text-sm">
+      {toolbar ? <button type="button" ref={readingButtonRef} disabled={book.busy || !pageCount} onClick={() => {
+        dialogRef.current?.showModal();
+        setReading(true);
+      }} className="min-h-11 rounded-lg border border-vermilion-600 bg-vermilion-600 px-2 text-xs font-bold text-white hover:border-vermilion-700 hover:bg-vermilion-700 disabled:opacity-50 sm:px-3 sm:text-sm">
+        Reading mode
+      </button> : <button type="button" aria-pressed={expanded} onClick={() => setExpanded(value => !value)} className="min-h-11 rounded-lg border border-[#cdbfa9] bg-[#fffaf0] px-2 text-xs font-bold text-emerald-950 sm:px-3 sm:text-sm">
         {expanded ? "Exit full height" : "Full height"}
-      </button>
+      </button>}
       </div>
     </div>}
     <div ref={book.swipeSurface} {...book.swipeHandlers} className={`${styles.book} ${animation.readerBook} ${closed ? animation.closed : `${animation.opening} ${animation.spread} ${closing ? animation.closing : ""}`}`}>
-      {opened && pageCount > 0 && <button type="button" aria-label="Bookmark this page" aria-pressed={book.bookmarked} title={book.bookmarked ? "Remove bookmark" : "Bookmark this page"} disabled={book.busy} onClick={book.toggleBookmark} className={animation.bookmark} />}
+      {opened && !reading && pageCount > 0 && <button type="button" aria-label="Bookmark this page" aria-pressed={book.bookmarked} title={book.bookmarked ? "Remove bookmark" : "Bookmark this page"} disabled={book.busy} onClick={book.toggleBookmark} className={animation.bookmark} />}
       {opened && <>
         <div aria-hidden="true" className={animation.leftStack} data-turned-pages={turned}>{Array.from({ length: leftCount }, (_, index) => <span key={index} style={{ transform: `translate(${-2 * (index + 1)}px, ${index + 1}px)` }} />)}</div>
         <div aria-hidden="true" className={animation.rightStack}>{Array.from({ length: rightCount }, (_, index) => <span key={index} style={{ transform: `translate(${2 * (index + 1)}px, ${index + 1}px)` }} />)}</div>
@@ -184,18 +224,25 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
         <span className={animation.title}>{title}</span>
         <span className={animation.label}>Open book →</span>
       </button>
-    {opened && turn && <div key={turn.to.first} aria-hidden="true" inert className={`${animation.turnSheet} ${turn.direction === "next" ? animation.turnNext : animation.turnPrevious}`}>
+    {opened && turn && <div key={turn.to.first} aria-hidden="true" inert
+      onAnimationEnd={event => { if (event.target === event.currentTarget) book.finishTurn(); }}
+      className={`${animation.turnSheet} ${turn.direction === "next" ? animation.turnNext : animation.turnPrevious}`}>
       <div className={`${styles.page} ${animation.sheetFront}`}>{page(front)}</div>
       <div className={`${styles.page} ${animation.sheetBack}`}>{page(back)}</div>
     </div>}
     <div ref={pageRef} tabIndex={-1} hidden={closed} className={`${styles.page} ${animation.activePage}`}>
       <article className="h-full">{page(right, measure)}</article>
-      {showSwipeHint && <span aria-hidden="true" className={animation.swipeHint}>
+      {showSwipeHint && !reading && <span aria-hidden="true" className={animation.swipeHint}>
         <Hand size={22} strokeWidth={1.8} />
         Swipe left
       </span>}
     </div>
     </div>
-    {opened && <BookPager id={controlsId} visible={controlsVisible} spread={spread} count={pageCount} busy={book.busy} onNavigate={book.navigate} label={pagerLabel} />}
-  </div>;
+    {reading ? <nav className={animation.readingControls} aria-label="Reading mode controls">
+      <button type="button" aria-label="Previous page" disabled={book.busy || spread.previous < 0} onClick={() => book.navigate(spread.previous)}><ChevronLeft size={20} aria-hidden="true" /></button>
+      <button type="button" ref={exitReadingRef} aria-label="Exit reading mode" title="Exit reading mode" onClick={() => dialogRef.current?.close()}><X size={18} aria-hidden="true" /></button>
+      <button type="button" aria-label="Next page" disabled={book.busy || spread.next >= pageCount} onClick={() => book.navigate(spread.next)}><ChevronRight size={20} aria-hidden="true" /></button>
+    </nav> : opened && <BookPager id={controlsId} visible={controlsVisible} spread={spread} count={pageCount} busy={book.busy} onNavigate={book.navigate} label={pagerLabel} />}
+  </div>
+  </dialog>;
 }

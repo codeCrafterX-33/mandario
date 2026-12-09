@@ -9,8 +9,8 @@ import { useBookNavigation } from "./useBookNavigation";
 import { SelectField } from "@/components/ui/SelectField";
 
 const sectionLayout = "flex min-h-0 flex-col";
-const bodyLayout = "mt-4 min-h-0 flex-1 pr-2";
-const blockLayout = "grid content-start gap-5";
+const bodyLayout = "mt-4 min-h-0 pr-2";
+const blockLayout = "grid content-start gap-[var(--revision-block-gap,1.25rem)]";
 
 function RevisionHeading({ label, title }: { label: string; title: string }) {
   return <header className="shrink-0">
@@ -50,7 +50,7 @@ export function RevisionBook({ lessonSlug, title, label, sections }: { lessonSlu
     const section = sections[page.section];
     return <div className={`${sectionLayout} h-[var(--revision-page-height,auto)]`}>
       <RevisionHeading label={label} title={section.title} />
-      <div className={`${bodyLayout} max-h-[var(--revision-body-limit,var(--reading-height))] overflow-x-hidden overflow-y-auto overscroll-contain [touch-action:pan-y_pinch-zoom]`} tabIndex={0} aria-label={`${section.title} reading page`}>
+      <div className={`${bodyLayout} flex-1 max-h-[var(--revision-body-limit,var(--reading-height))] overflow-x-hidden overflow-y-auto overscroll-contain [touch-action:pan-y_pinch-zoom]`} tabIndex={0} aria-label={`${section.title} reading page`}>
         <div className={blockLayout}>{section.blocks.slice(page.start, page.end).map(block => <div key={block.id}>{block.content}</div>)}</div>
       </div>
     </div>;
@@ -69,7 +69,7 @@ export function RevisionBook({ lessonSlug, title, label, sections }: { lessonSlu
       measure={<div ref={measureRef} aria-hidden="true" inert className="invisible pointer-events-none absolute inset-0 h-[var(--revision-page-height,0px)] overflow-hidden">
         {sections.map(section => <div key={section.id} className={`${sectionLayout} h-[var(--revision-page-height,auto)]`}>
           <RevisionHeading label={label} title={section.title} />
-          <div data-revision-body className={`${bodyLayout} h-[var(--revision-body-limit,var(--reading-height))] overflow-hidden`}>
+          <div data-revision-body className={`${bodyLayout} flex-[var(--revision-ruler-flex,none)] h-[var(--revision-body-limit,var(--reading-height))] overflow-hidden`}>
             <div className={blockLayout}>{section.blocks.map(block => <div key={block.id}>{block.content}</div>)}</div>
           </div>
         </div>)}
