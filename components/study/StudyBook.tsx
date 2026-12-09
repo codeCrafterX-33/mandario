@@ -76,9 +76,6 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
   const controlsId = useId();
   const toolbarId = useId();
   const [toolbarVisible, setToolbarVisible] = useState(true);
-  const contentsId = useId();
-  const [contentsOverride, setContentsOverride] = useState<boolean | null>(null);
-  const contentsVisible = contentsOverride ?? (!expanded || book.wide);
   useLayoutEffect(() => {
     if (!expanded) return;
     if (!opened) { setExpanded(false); return; }
@@ -91,7 +88,7 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     const observer = new ResizeObserver(align);
     if (header) observer.observe(header);
     return () => observer.disconnect();
-  }, [expanded, opened, controlsVisible, contentsVisible, toolbarVisible]);
+  }, [expanded, opened, controlsVisible, toolbarVisible]);
 
   useLayoutEffect(() => {
     const element = book.swipeSurface.current;
@@ -142,10 +139,10 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     <div className="flex h-full min-h-0 flex-col">
       <div className="relative min-h-0 flex-1">
         {ruler}
-        {index === null ? <p>Preparing your book…</p> : renderPage(index)}
+        {index !== null ? renderPage(index) : pageCount === 0 && <p>Preparing your book…</p>}
       </div>
-      <p className={animation.pageNumber} aria-hidden={index === null}>
-        <span className="sr-only">Page </span>{(index ?? 0) + 1}
+      <p className={`${animation.pageNumber}${index === null ? " invisible" : ""}`} aria-hidden={index === null}>
+        {index === null ? "\u00a0" : <><span className="sr-only">Page </span>{index + 1}</>}
       </p>
     </div>
   );
@@ -160,7 +157,8 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     aria-label={reading ? title : undefined}
     onClose={() => setReading(false)}
     onKeyDown={event => {
-      if (!reading || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      if (!reading || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      if ((event.target as HTMLElement).closest('[role="combobox"]')) return;
       if (event.key === "ArrowLeft" && spread.previous >= 0) {
         event.preventDefault();
         book.navigate(spread.previous);
@@ -185,14 +183,7 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
         <span>{toolbarVisible ? <ChevronsUp size={16} aria-hidden="true" /> : <ChevronsDown size={16} aria-hidden="true" />}</span>
       </button>}
       <div id={toolbarId} className={toolbarVisible ? "contents" : undefined} hidden={!toolbarVisible}>
-      {toolbar && <>
-        <div id={contentsId} hidden={!contentsVisible} className="order-last w-full sm:order-first sm:mr-auto sm:w-auto">
-          {toolbar}
-        </div>
-        <button type="button" aria-expanded={contentsVisible} aria-controls={contentsId} onClick={() => setContentsOverride(!contentsVisible)} className="mr-auto min-h-11 rounded-lg border border-[#cdbfa9] bg-[#fffaf0] px-2 text-xs font-semibold text-emerald-950 sm:mr-0">
-          Contents
-        </button>
-      </>}
+      {toolbar && <div className="order-last w-full sm:order-first sm:mr-auto sm:w-auto">{toolbar}</div>}
       <button type="button" aria-expanded={controlsVisible} aria-controls={controlsId} onClick={() => setControlsOverride(!controlsVisible)} className="min-h-11 rounded-lg border border-[#cdbfa9] bg-[#fffaf0] px-2 text-xs font-semibold text-emerald-950 sm:px-3">
         {controlsVisible ? "Hide" : "Show"} controls
       </button>
@@ -239,6 +230,7 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     </div>
     </div>
     {reading ? <nav className={animation.readingControls} aria-label="Reading mode controls">
+      {toolbar && <div className={animation.readingContents}>{toolbar}</div>}
       <button type="button" aria-label="Previous page" disabled={book.busy || spread.previous < 0} onClick={() => book.navigate(spread.previous)}><ChevronLeft size={20} aria-hidden="true" /></button>
       <button type="button" ref={exitReadingRef} aria-label="Exit reading mode" title="Exit reading mode" onClick={() => dialogRef.current?.close()}><X size={18} aria-hidden="true" /></button>
       <button type="button" aria-label="Next page" disabled={book.busy || spread.next >= pageCount} onClick={() => book.navigate(spread.next)}><ChevronRight size={20} aria-hidden="true" /></button>

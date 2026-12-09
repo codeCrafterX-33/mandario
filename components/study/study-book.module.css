@@ -207,19 +207,26 @@
   position: fixed;
   inset: 0;
   width: 100%;
+  height: 100dvh;
   max-width: none;
   max-height: none;
   margin: 0;
   padding: 0;
+  overflow: clip;
   color: #28261f;
   background: #faf7f2;
 }
-:global(html):has(.readingDialog:modal) { overflow: hidden; }
+:global(html):has(.readingDialog:modal) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
 .readingMode {
-  height: 100dvh;
+  height: 100%;
+  overflow: clip;
   grid-template-rows: minmax(0, 1fr) auto;
   padding-inline: max(.5rem, env(safe-area-inset-left)) max(.5rem, env(safe-area-inset-right));
   padding-top: max(.25rem, env(safe-area-inset-top));
+  --revision-body-overflow: clip;
   --revision-block-gap: .75rem;
   --revision-card-padding: .625rem;
   --revision-example-spacing: .375rem;
@@ -231,10 +238,21 @@
 .readingMode .spread::after { display: none; }
 .readingControls {
   display: flex;
+  align-items: flex-end;
   justify-content: center;
   gap: .5rem;
 }
-.readingControls button {
+.readingContents {
+  flex: 0 1 15rem;
+  min-width: 0;
+  --select-menu-top: auto;
+  --select-menu-bottom: calc(100% + 8px);
+  --select-menu-max-height: min(260px, calc(100dvh - 6rem));
+}
+.readingContents > * { width: 100%; }
+.readingContents label { display: none; }
+.readingControls > button {
+  flex-shrink: 0;
   display: grid;
   place-items: center;
   width: 44px;
@@ -242,13 +260,16 @@
   border-radius: .5rem;
   color: #175a67;
 }
-.readingControls button:hover:not(:disabled) { background: #e3efeb; }
-.readingControls button:disabled { opacity: .35; }
+.readingControls > button:hover:not(:disabled) { background: #e3efeb; }
+.readingControls > button:disabled { opacity: .35; }
 .expandedReader .activePage, .expandedReader .previousPage {
   overflow-x: hidden;
   overflow-y: auto;
   touch-action: pan-y pinch-zoom;
   overscroll-behavior-x: none;
+}
+.readingMode :is(.activePage, .previousPage) {
+  overflow: clip;
 }
 
 .swipeHint {

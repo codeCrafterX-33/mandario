@@ -17,12 +17,24 @@ export default async function LessonRevision({ params }: { params: Promise<{ slu
   const userId = isClerkConfigured() ? await syncCurrentClerkUser() : null;
   if (isClerkConfigured() && !userId) redirect(`/sign-in?redirect_url=${encodeURIComponent(`/learn/revision/${lesson.slug}`)}`);
   if (userId && !(await canAccessLearningLibrary(userId))) redirect("/profile");
-  return <main className="min-h-screen bg-paper px-5 py-12 text-ink sm:px-8" style={{ backgroundImage: "linear-gradient(#faf7f2cc, #faf7f2ee), url('/images/mandario/word-bank-painting.webp')", backgroundSize: "cover" }}><div className="mx-auto max-w-6xl">
-    <Link href="/learn/revision" className="inline-flex min-h-11 items-center font-bold text-emerald-950 underline">← All revision books</Link>
-    <p className="mt-5 text-sm font-bold uppercase tracking-widest text-emerald-900">Lesson {lesson.number} · Revision book</p>
-    <h1 className="mt-3 text-4xl font-black sm:text-5xl">{lesson.title}</h1>
-    <p lang="zh-Hans" className="mt-4 text-2xl text-emerald-950">{lesson.chinese}</p><p className="mt-2 text-zinc-600">{lesson.pinyin}</p>
-    <nav aria-label="Lesson study tools" className="mt-5 flex flex-wrap gap-5 font-bold text-emerald-950"><Link className="min-h-11 underline" href={`/learn/${lesson.slug}`}>Practise this lesson →</Link><Link className="min-h-11 underline" href={`/profile/notes?lesson=${lesson.slug}`}>Write a study note →</Link></nav>
+  return <main className="min-h-screen bg-paper px-5 pb-12 pt-3 text-ink sm:px-8 sm:pt-5" style={{ backgroundImage: "linear-gradient(#faf7f2cc, #faf7f2ee), url('/images/mandario/word-bank-painting.webp')", backgroundSize: "cover" }}><div className="mx-auto max-w-6xl">
+    <header>
+      <Link href="/learn/revision" className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-950 underline underline-offset-4">← All revision books</Link>
+      <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+        <div>
+          <h1 className="text-2xl font-bold leading-tight sm:text-3xl">{lesson.title}</h1>
+          <p className="mt-1 text-sm leading-relaxed text-zinc-600">
+            Lesson {lesson.number} <span aria-hidden="true">·</span>{" "}
+            <span lang="zh-Hans" className="font-semibold text-emerald-950">{lesson.chinese}</span>{" "}
+            <span aria-hidden="true">·</span> {lesson.pinyin}
+          </p>
+        </div>
+        <nav aria-label="Lesson study tools" className="flex flex-wrap gap-2 text-sm font-semibold text-emerald-950">
+          <Link className="inline-flex min-h-11 items-center rounded-lg border border-[#cdbfa9] bg-[#fffaf0] px-3 hover:bg-white" href={`/learn/${lesson.slug}`}>Practise</Link>
+          <Link className="inline-flex min-h-11 items-center rounded-lg border border-[#cdbfa9] bg-[#fffaf0] px-3 hover:bg-white" href={`/profile/notes?lesson=${lesson.slug}`}>Write a study note</Link>
+        </nav>
+      </div>
+    </header>
     <RevisionBook key={lesson.slug} lessonSlug={lesson.slug} title={lesson.title} label={`${courseTrackList.find(track => track.id === lesson.trackId)?.title ?? "Mandarin"} · Lesson ${lesson.number}`} sections={revisionSections(lesson)} />
   </div></main>;
 }

@@ -28,6 +28,16 @@ test("revision pagination uses the space below each heading and only counts gaps
   ]);
 });
 
+test("oversized revision blocks continue across consecutive pages", () => {
+  assert.deepEqual(paginateRevisionBlocks([[40, 250, 40, 40]], 100, 10, [[1, 3, 1, 1]]), [
+    { section: 0, start: 0, end: 1 },
+    { section: 0, start: 1, end: 2, continuation: { column: 0, count: 3 } },
+    { section: 0, start: 1, end: 2, continuation: { column: 1, count: 3 } },
+    { section: 0, start: 1, end: 2, continuation: { column: 2, count: 3 } },
+    { section: 0, start: 2, end: 4 },
+  ]);
+});
+
 test("revision books retain every lesson's vocabulary, explanations and recap", () => {
   const escape = (value: string) => renderToStaticMarkup(createElement("span", null, value)).slice(6, -7);
   for (const lesson of allCourseLessons) {

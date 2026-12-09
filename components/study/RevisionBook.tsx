@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import type { RevisionSection } from "./revision-content";
 import { paginateRevisionBlocks, type RevisionPage } from "@/lib/revision-pagination";
 import { BookReader } from "./StudyBook";
@@ -12,6 +12,10 @@ const sectionLayout = "flex min-h-0 flex-col";
 const bodyLayout = "mt-4 min-h-0 pr-2";
 const blockLayout = "grid content-start gap-[var(--revision-block-gap,1.25rem)]";
 
+function pageColumns(height: number): CSSProperties {
+  return { height: `${height}px`, columnCount: 1, columnFill: "auto", columnGap: "0px" };
+}
+
 function RevisionHeading({ label, title }: { label: string; title: string }) {
   return <header className="shrink-0">
     <p className="text-xs font-bold uppercase tracking-widest text-emerald-900">{label}</p>
@@ -21,8 +25,12 @@ function RevisionHeading({ label, title }: { label: string; title: string }) {
 
 export function RevisionBook({ lessonSlug, title, label, sections }: { lessonSlug: string; title: string; label: string; sections: RevisionSection[] }) {
   const measureRef = useRef<HTMLDivElement>(null);
-  const [pages, setPages] = useState<RevisionPage[]>([]);
-  const offsets = useMemo(() => pageOffsets(pages.map(page => page.end - page.start)), [pages]);
+  const [{ pages, capacities }, setLayout] = useState<{ pages: RevisionPage[]; capacities: number[] }>({ pages: [], capacities: [] });
+  const offsets = useMemo(() => {
+    const starts = pageOffsets(sections.map(section => section.blocks.length));
+    return pages.map(({ section, start, continuation }) =>
+      starts[section] + start + (continuation ? continuation.column / continuation.count : 0));
+  }, [pages, sections]);
   const book = useBookNavigation(offsets, `revision:${lessonSlug}`);
   useEffect(() => {
     const measure = measureRef.current;
@@ -32,9 +40,22 @@ export function RevisionBook({ lessonSlug, title, label, sections }: { lessonSlu
       if (!active || !measure || !measure.clientWidth) return;
       const bodies = Array.from(measure.querySelectorAll<HTMLElement>("[data-revision-body]"));
       if (bodies.some(body => !body.clientHeight)) return;
-      const heights = bodies.map(body => Array.from(body.firstElementChild!.children, block => (block as HTMLElement).offsetHeight));
+      const blocks = bodies.map(body => Array.from(body.firstElementChild!.children) as HTMLElement[]);
+      const heights = blocks.map(section => section.map(block => block.offsetHeight));
+      const capacities = bodies.map(body => body.clientHeight);
       const gap = Number.parseFloat(getComputedStyle(bodies[0]?.firstElementChild ?? measure).rowGap) || 0;
-      setPages(paginateRevisionBlocks(heights, bodies.map(body => body.clientHeight), gap));
+      const columns = measure.closest("dialog:modal") ? blocks.map((section, index) => {
+        const capacity = capacities[index];
+        return section.map((block, blockIndex) => {
+          if (heights[index][blockIndex] <= capacity || !block.clientWidth) return 1;
+          // Measure the same browser line breaks that the printed page will use.
+          Object.assign(block.style, pageColumns(capacity));
+          const count = Math.ceil((block.scrollWidth - 1) / block.getBoundingClientRect().width);
+          block.removeAttribute("style");
+          return count;
+        });
+      }) : undefined;
+      setLayout({ pages: paginateRevisionBlocks(heights, capacities, gap, columns), capacities });
     }
     const observer = new ResizeObserver(layout);
     observer.observe(measure);
@@ -48,10 +69,17 @@ export function RevisionBook({ lessonSlug, title, label, sections }: { lessonSlu
     const page = pages[index];
     if (!page) return <p>Preparing your revision book…</p>;
     const section = sections[page.section];
+    const continuation = page.continuation;
+    const blocks = section.blocks.slice(page.start, page.end);
     return <div className={`${sectionLayout} h-[var(--revision-page-height,auto)]`}>
       <RevisionHeading label={label} title={section.title} />
-      <div className={`${bodyLayout} flex-1 max-h-[var(--revision-body-limit,var(--reading-height))] overflow-x-hidden overflow-y-auto overscroll-contain [touch-action:pan-y_pinch-zoom]`} tabIndex={0} aria-label={`${section.title} reading page`}>
-        <div className={blockLayout}>{section.blocks.slice(page.start, page.end).map(block => <div key={block.id}>{block.content}</div>)}</div>
+      <div className={`${bodyLayout} flex-1 max-h-[var(--revision-body-limit,var(--reading-height))] [overflow:var(--revision-body-overflow,hidden_auto)] overscroll-contain [touch-action:pan-y_pinch-zoom]`} tabIndex={0} aria-label={`${section.title} reading page`}>
+        {continuation ? <div className="overflow-clip">
+          {continuation.column === 0 && <div className="sr-only">{blocks[0].content}</div>}
+          <div aria-hidden="true" style={{ ...pageColumns(capacities[page.section]), transform: `translateX(-${continuation.column * 100}%)` }}>
+            {blocks[0].content}
+          </div>
+        </div> : <div className={blockLayout}>{blocks.map(block => <div key={block.id}>{block.content}</div>)}</div>}
       </div>
     </div>;
   }
