@@ -20,6 +20,14 @@ test("revision pages keep each topic and complete study block together", () => {
   assert.deepEqual(paginateRevisionBlocks([], 400), []);
 });
 
+test("revision pagination uses the space below each heading and only counts gaps between blocks", () => {
+  assert.deepEqual(paginateRevisionBlocks([[50, 50], [50, 50]], [120, 119], 20), [
+    { section: 0, start: 0, end: 2 },
+    { section: 1, start: 0, end: 1 },
+    { section: 1, start: 1, end: 2 },
+  ]);
+});
+
 test("revision books retain every lesson's vocabulary, explanations and recap", () => {
   const escape = (value: string) => renderToStaticMarkup(createElement("span", null, value)).slice(6, -7);
   for (const lesson of allCourseLessons) {

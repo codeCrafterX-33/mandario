@@ -23,6 +23,6 @@ export default async function LessonRevision({ params }: { params: Promise<{ slu
     <h1 className="mt-3 text-4xl font-black sm:text-5xl">{lesson.title}</h1>
     <p lang="zh-Hans" className="mt-4 text-2xl text-emerald-950">{lesson.chinese}</p><p className="mt-2 text-zinc-600">{lesson.pinyin}</p>
     <nav aria-label="Lesson study tools" className="mt-5 flex flex-wrap gap-5 font-bold text-emerald-950"><Link className="min-h-11 underline" href={`/learn/${lesson.slug}`}>Practise this lesson →</Link><Link className="min-h-11 underline" href={`/profile/notes?lesson=${lesson.slug}`}>Write a study note →</Link></nav>
-    <RevisionBook key={lesson.slug} title={lesson.title} label={`${courseTrackList.find(track => track.id === lesson.trackId)?.title ?? "Mandarin"} · Lesson ${lesson.number}`} sections={revisionSections(lesson)} />
+    <RevisionBook key={lesson.slug} lessonSlug={lesson.slug} title={lesson.title} label={`${courseTrackList.find(track => track.id === lesson.trackId)?.title ?? "Mandarin"} · Lesson ${lesson.number}`} sections={revisionSections(lesson)} />
   </div></main>;
 }

@@ -6,11 +6,11 @@ import { pageOffsets } from "@/lib/book-spread";
 import { useBookNavigation } from "./useBookNavigation";
 import { paginateNote } from "@/lib/note-pagination";
 
-export function NoteReader({ content, title }: { content: string; title: string }) {
+export function NoteReader({ noteId, content, title }: { noteId: string; content: string; title: string }) {
   const measureRef = useRef<HTMLDivElement>(null);
   const [pages, setPages] = useState<string[]>([]);
   const offsets = useMemo(() => pageOffsets(pages.map(page => page.length)), [pages]);
-  const book = useBookNavigation(offsets);
+  const book = useBookNavigation(offsets, `note:${noteId}`);
   useEffect(() => {
     const measure = measureRef.current;
     if (!measure) return;

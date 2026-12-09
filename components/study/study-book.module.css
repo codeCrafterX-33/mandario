@@ -127,26 +127,68 @@
 }
 
 .expandedReader {
+  overflow-anchor: none;
   height: calc(100dvh - var(--nav-height, 0px));
   scroll-margin-top: var(--nav-height, 0px);
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto minmax(20rem, 1fr) auto auto;
-  gap: .5rem;
-  padding-block: .5rem max(.5rem, env(safe-area-inset-bottom));
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: .25rem;
+  padding-block: .25rem max(.25rem, env(safe-area-inset-bottom));
   max-width: 100%;
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior-x: none;
 }
 .expandedReader > * { margin-block: 0; min-width: 0; }
+.expandedReader:has(> .toolbarCollapsed) { grid-template-rows: minmax(0, 1fr) auto; }
+.toolbarCollapsed { display: contents; }
+.toolbarToggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: #175a67;
+}
+.toolbarToggle > span {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid #cdbfa9;
+  border-radius: 6px;
+  background: #fffaf0;
+}
+.toolbarCollapsed .toolbarToggle {
+  position: absolute;
+  top: .25rem;
+  left: 0;
+  z-index: 20;
+  justify-items: start;
+}
 .expandedReader .spread {
-  margin-block: .5rem;
+  margin-block: .25rem;
   container-type: size;
   grid-template-rows: minmax(0, 1fr);
-  --note-height: max(5rem, calc(100cqh - 8rem));
-  --reading-height: max(5rem, calc(100cqh - 14rem));
+  --note-height: max(5rem, calc(100cqh - 5rem));
+  --revision-page-height: 100%;
+  --revision-body-limit: none;
 }
+.expandedReader .activePage, .expandedReader .previousPage {
+  padding: 20px 20px 12px 24px;
+}
+.pageNumber {
+  flex-shrink: 0;
+  margin-top: 20px;
+  border-top: 1px solid #d9ccb5;
+  padding-top: 16px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 20px;
+  font-variant-numeric: tabular-nums;
+  color: #71717a;
+}
+.expandedReader .pageNumber { margin-top: 8px; padding-top: 8px; }
 .expandedReader .insideCover { min-height: 0; }
 .expandedReader .activePage, .expandedReader .previousPage {
   overflow-x: hidden;
@@ -176,4 +218,30 @@
     70% { transform: translateX(-.65rem) rotate(-12deg); opacity: 1; }
     85% { opacity: 0; }
   }
+}
+
+.readerBook:has(.bookmark)::after { display: none; }
+
+.bookmark {
+  position: absolute;
+  z-index: 5;
+  top: -6px;
+  right: 30px;
+  width: 44px;
+  height: 44px;
+}
+.bookmark::before {
+  content: "";
+  position: absolute;
+  inset: 0 10px 8px;
+  background: #a86b60;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+}
+.bookmark[aria-pressed="true"]::before {
+  background: linear-gradient(90deg, #873127, #c85647 48%, #873127);
+}
+.bookmark:focus-visible { outline: 2px solid #236775; outline-offset: 2px; }
+
+@media (max-width: 1023px) {
+  .expandedReader .spread { overflow: clip; overflow-clip-margin: 8px; }
 }

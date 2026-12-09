@@ -14,8 +14,17 @@ function subscribeLayout(update: () => void) {
 type Phase = "closed" | "opening" | "open" | "turning" | "closing";
 
 /** The same opening, closing and gesture rules serve notes and lesson revision. */
-export function useBookNavigation(offsets: number[]) {
+export function useBookNavigation(offsets: number[], bookmarkKey: string) {
   const [phase, setPhase] = useState<Phase>("closed");
+  const storageKey = `mandario:book-bookmark:${bookmarkKey}`;
+  const [bookmark, setBookmark] = useState<number | null>(null);
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(storageKey);
+      const value = saved === null ? NaN : Number(saved);
+      setBookmark(Number.isSafeInteger(value) && value >= 0 ? value : null);
+    } catch { setBookmark(null); }
+  }, [storageKey]);
   const [anchor, setAnchor] = useState(0);
   const wide = useSyncExternalStore(subscribeLayout, () => window.matchMedia(wideQuery).matches, () => false);
   const pageCount = offsets.length;
@@ -27,7 +36,7 @@ export function useBookNavigation(offsets: number[]) {
   const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function open() {
-    setAnchor(0);
+    setAnchor(bookmark ?? 0);
     setTurn(null);
     setPhase(reduced() ? "open" : "opening");
   }
@@ -48,10 +57,67 @@ export function useBookNavigation(offsets: number[]) {
     return () => window.clearTimeout(timeout);
   }, [busy, phase]);
 
+  const bookmarked = bookmark !== null && bookSpread(pageAtOffset(offsets, bookmark), pageCount, wide).first === spread.first;
+  function toggleBookmark() {
+    const value = bookmarked ? null : offsets[current];
+    if (value === undefined) return;
+    try {
+      if (value === null) localStorage.removeItem(storageKey);
+      else localStorage.setItem(storageKey, String(value));
+    } catch { return; }
+    setBookmark(value);
+  }
+
+  const swipeSurface = useRef<HTMLDivElement>(null);
+  const finishSwipe = useRef<(step: -1 | 1) => void>(() => {});
+  finishSwipe.current = step => navigate(step > 0 ? spread.next : spread.previous);
+  useEffect(() => {
+    const surface = swipeSurface.current;
+    if (!surface || phase !== "open") return;
+    let start: { x: number; y: number } | null = null;
+    let horizontal = false;
+    function begin(event: TouchEvent) {
+      const finger = event.touches[0];
+      start = event.touches.length === 1 && !(event.target as Element).closest("a, button, input, textarea, select, summary")
+        ? { x: finger.clientX, y: finger.clientY } : null;
+      horizontal = false;
+    }
+    function move(event: TouchEvent) {
+      if (!start || event.touches.length !== 1) { start = null; return; }
+      const finger = event.touches[0];
+      const dx = Math.abs(finger.clientX - start.x);
+      const dy = Math.abs(finger.clientY - start.y);
+      if (!horizontal && Math.max(dx, dy) >= 8) {
+        if (dx <= dy * 1.5) { start = null; return; }
+        horizontal = true;
+      }
+      if (horizontal && event.cancelable) event.preventDefault();
+    }
+    function end(event: TouchEvent) {
+      if (start && horizontal) {
+        const finger = event.changedTouches[0];
+        const step = noteSwipeDirection(start, { x: finger.clientX, y: finger.clientY });
+        if (step) finishSwipe.current(step);
+      }
+      start = null;
+    }
+    surface.addEventListener("touchstart", begin, { passive: true });
+    surface.addEventListener("touchmove", move, { passive: false });
+    surface.addEventListener("touchend", end);
+    const cancel = () => { start = null; };
+    surface.addEventListener("touchcancel", cancel);
+    return () => {
+      surface.removeEventListener("touchstart", begin);
+      surface.removeEventListener("touchmove", move);
+      surface.removeEventListener("touchend", end);
+      surface.removeEventListener("touchcancel", cancel);
+    };
+  }, [phase]);
+
   const swipeHandlers: HTMLAttributes<HTMLElement> = {
     style: { touchAction: "pan-y pinch-zoom" },
     onPointerDown(event) {
-      if (phase !== "open" || !event.isPrimary || event.button !== 0 || (event.target as Element).closest("a, button, input, textarea, select, summary")) return;
+      if (event.pointerType === "touch" || phase !== "open" || !event.isPrimary || event.button !== 0 || (event.target as Element).closest("a, button, input, textarea, select, summary")) return;
       gesture.current = { x: event.clientX, y: event.clientY, id: event.pointerId };
       event.currentTarget.setPointerCapture(event.pointerId);
     },
@@ -64,5 +130,5 @@ export function useBookNavigation(offsets: number[]) {
       if (step) { window.getSelection()?.removeAllRanges(); navigate(step > 0 ? spread.next : spread.previous); }
     },
   };
-  return { current, spread, wide, busy, opened: phase !== "closed", closing: phase === "closing", turn: phase === "turning" && turn?.wide === wide && turn.offsets === offsets ? turn : null, open, navigate, swipeHandlers };
+  return { current, spread, wide, swipeSurface, bookmarked, toggleBookmark, busy, opened: phase !== "closed", closing: phase === "closing", turn: phase === "turning" && turn?.wide === wide && turn.offsets === offsets ? turn : null, open, navigate, swipeHandlers };
 }

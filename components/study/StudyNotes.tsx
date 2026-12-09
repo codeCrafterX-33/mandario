@@ -82,7 +82,7 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
     </div>
     <section id={readerId} hidden={!notesOpen} aria-labelledby="saved-notes" className="mt-8"><h2 hidden={detail} id="saved-notes" className="text-2xl font-bold">Saved notes <span className="text-base font-normal text-zinc-500">({totalNotes})</span></h2>
       {!notes.length && <p className="mt-3 text-zinc-600">Your saved notes will appear here. Start with something you want to remember from today’s lesson.</p>}
-      {notes.map(note => detail ? <NoteReader key={note.id} content={note.content} title={note.title} /> : <StudyBook key={note.id}><article>
+      {notes.map(note => detail ? <NoteReader key={note.id} noteId={note.id} content={note.content} title={note.title} /> : <StudyBook key={note.id}><article>
         <h3 className="break-words text-xl font-bold"><Link href={`/profile/notes/${note.id}`} className="underline decoration-emerald-900/30 underline-offset-4">{note.title}</Link></h3>
         {note.lessonSlug && <Link className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-emerald-900 underline" href={`/learn/revision/${note.lessonSlug}`}>Open lesson revision →</Link>}
         <div className="mt-4 line-clamp-3 break-words leading-7 [overflow-wrap:anywhere]">{note.content.slice(0, 300)}</div>
