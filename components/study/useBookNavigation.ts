@@ -49,7 +49,7 @@ export function useBookNavigation(offsets: number[]) {
   }, [busy, phase]);
 
   const swipeHandlers: HTMLAttributes<HTMLElement> = {
-    style: { touchAction: "pan-y" },
+    style: { touchAction: "pan-y pinch-zoom" },
     onPointerDown(event) {
       if (phase !== "open" || !event.isPrimary || event.button !== 0 || (event.target as Element).closest("a, button, input, textarea, select, summary")) return;
       gesture.current = { x: event.clientX, y: event.clientY, id: event.pointerId };

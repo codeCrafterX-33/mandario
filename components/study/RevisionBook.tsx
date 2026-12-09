@@ -35,7 +35,7 @@ export function RevisionBook({ title, label, sections }: { title: string; label:
     return <>
       <p className="text-xs font-bold uppercase tracking-widest text-emerald-900">{label}</p>
       <h2 className="mt-2 text-2xl font-bold">{section.title}</h2>
-      <div className={`mt-5 max-h-[var(--reading-height)] overflow-y-auto overscroll-contain pr-2`} tabIndex={0} aria-label={`${section.title} reading page`}>
+      <div className={`mt-5 max-h-[var(--reading-height)] overflow-x-hidden overflow-y-auto overscroll-contain [touch-action:pan-y_pinch-zoom] pr-2`} tabIndex={0} aria-label={`${section.title} reading page`}>
         {section.blocks.slice(page.start, page.end).map(block => <div key={block.id} className="pb-5 last:pb-0">{block.content}</div>)}
       </div>
     </>;

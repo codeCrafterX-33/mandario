@@ -130,12 +130,16 @@
   height: calc(100dvh - var(--nav-height, 0px));
   scroll-margin-top: var(--nav-height, 0px);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto minmax(20rem, 1fr) auto auto;
   gap: .5rem;
   padding-block: .5rem max(.5rem, env(safe-area-inset-bottom));
-  overflow: auto;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-x: none;
 }
-.expandedReader > * { margin-block: 0; }
+.expandedReader > * { margin-block: 0; min-width: 0; }
 .expandedReader .spread {
   margin-block: .5rem;
   container-type: size;
@@ -144,7 +148,12 @@
   --reading-height: max(5rem, calc(100cqh - 14rem));
 }
 .expandedReader .insideCover { min-height: 0; }
-.expandedReader .activePage, .expandedReader .previousPage { overflow-y: auto; }
+.expandedReader .activePage, .expandedReader .previousPage {
+  overflow-x: hidden;
+  overflow-y: auto;
+  touch-action: pan-y pinch-zoom;
+  overscroll-behavior-x: none;
+}
 
 .swipeHint {
   position: absolute;
