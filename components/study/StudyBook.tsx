@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { Hand } from "lucide-react";
 import styles from "@/components/learn/word-bank.module.css";
 import animation from "./study-book.module.css";
 
@@ -49,6 +50,14 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     else if (wasOpened.current) coverRef.current?.focus({ preventScroll: true });
     wasOpened.current = opened;
   }, [opened]);
+  const [swipeHintSeen, setSwipeHintSeen] = useState(false);
+  const showSwipeHint = opened && !book.busy && !swipeHintSeen && pageCount > 1 && spread.first === 0;
+  useEffect(() => {
+    if (spread.first > 0) setSwipeHintSeen(true);
+    if (!showSwipeHint) return;
+    const timer = window.setTimeout(() => setSwipeHintSeen(true), 3800);
+    return () => window.clearTimeout(timer);
+  }, [showSwipeHint, spread.first]);
   const forward = turn?.direction === "next";
   // Only the turning leaf moves. Keep the old page under its landing face.
   const left = turn && forward ? turn.from.left : spread.left;
@@ -95,6 +104,10 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     </div>}
     <div ref={pageRef} tabIndex={-1} hidden={closed} className={`${styles.page} ${animation.activePage}`}>
       <article className="relative h-full">{measure}{page(right)}</article>
+      {showSwipeHint && <span aria-hidden="true" className={animation.swipeHint}>
+        <Hand size={22} strokeWidth={1.8} />
+        Swipe left
+      </span>}
     </div>
     </div>
     {opened && <BookPager spread={spread} count={pageCount} busy={book.busy} onNavigate={book.navigate} label={pagerLabel} />}

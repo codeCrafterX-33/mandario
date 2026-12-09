@@ -145,3 +145,26 @@
 }
 .expandedReader .insideCover { min-height: 0; }
 .expandedReader .activePage, .expandedReader .previousPage { overflow-y: auto; }
+
+.swipeHint {
+  position: absolute;
+  bottom: 1.6rem;
+  right: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .9rem;
+  color: #215c62;
+  font-size: .75rem;
+  font-weight: 600;
+  pointer-events: none;
+  user-select: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .swipeHint svg { animation: demonstrate-swipe 1.6s ease-in-out 2; }
+  @keyframes demonstrate-swipe {
+    0%, 100% { transform: translateX(.4rem) rotate(8deg); opacity: .4; }
+    18% { opacity: 1; }
+    70% { transform: translateX(-.65rem) rotate(-12deg); opacity: 1; }
+    85% { opacity: 0; }
+  }
+}
