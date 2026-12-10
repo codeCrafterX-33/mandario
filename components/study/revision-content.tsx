@@ -3,6 +3,8 @@ import { allCourseLessons } from "@/lib/chinese-course";
 import type { ChineseLesson, LessonWord } from "@/lib/chinese-course-types";
 import { elementaryIllustrations, hsk1GrammarIllustrations, hsk2Illustrations, hsk3Illustrations, type LessonIllustration } from "./revision-illustrated-examples";
 
+import { upperLevelGrammarIllustration, upperLevelPatternIllustration } from "./revision-upper-level-illustrations";
+
 export type RevisionSection = { id: string; title: string; blocks: { id: string; content: ReactNode }[] };
 
 const pinyinColor = "text-[#175a67]";
@@ -189,7 +191,8 @@ export function revisionSections(lesson: ChineseLesson): RevisionSection[] {
   const illustration = lessonIllustrations[lesson.slug]
     ?? elementaryIllustrations[lesson.slug]
     ?? hsk2Illustrations[lesson.slug]
-    ?? hsk3Illustrations[lesson.slug];
+    ?? hsk3Illustrations[lesson.slug]
+    ?? upperLevelPatternIllustration(lesson);
   const vocabulary: VocabularyCard[] = [...lesson.words];
   for (const entry of hsk1RevisionReview[lesson.slug] ?? []) {
     const hanzi = typeof entry === "string" ? entry : entry.hanzi;
@@ -225,7 +228,7 @@ export function revisionSections(lesson: ChineseLesson): RevisionSection[] {
       {word.example && <div className="mt-[var(--revision-example-spacing,.75rem)] border-t border-[#ded4bf] pt-[var(--revision-example-spacing,.75rem)]"><Example {...word.example} /></div>}
     </div> })) },
   ];
-  if (lesson.grammar?.length) sections.push({ id: "grammar", title: "Grammar at a glance", blocks: lesson.grammar.flatMap(point => {
+  if (lesson.grammar?.length) sections.push({ id: "grammar", title: "Grammar at a glance", blocks: lesson.grammar.flatMap((point, pointIndex) => {
     const visual = lesson.slug === "your-first-hello" && point.id === "g1-greetings"
       ? illustration : hsk1GrammarIllustrations[point.id];
     return [
@@ -239,7 +242,18 @@ export function revisionSections(lesson: ChineseLesson): RevisionSection[] {
           {visual && <RevisionIllustration {...visual} />}
         </div>,
       },
-      ...point.examples.map((example, index) => ({ id: `grammar-${point.id}-example-${index}`, content: <div><h3 className="mb-3 text-sm font-bold text-emerald-900">{point.title} · Example {index + 1}</h3><Example {...example} /></div> })),
+      ...point.examples.map((example, index) => {
+        const illustratedExample = pointIndex === 0 && index === 0
+          ? upperLevelGrammarIllustration(lesson, example)
+          : undefined;
+        return {
+          id: `grammar-${point.id}-example-${index}`,
+          content: <div>
+            <h3 className="mb-3 text-sm font-bold text-emerald-900">{point.title} · Example {index + 1}</h3>
+            {illustratedExample ? <RevisionIllustration {...illustratedExample} /> : <Example {...example} />}
+          </div>,
+        };
+      }),
     ];
   }) });
   if (lesson.phonetics) sections.push({ id: "pronunciation", title: "Pronunciation reminder", blocks: [{ id: "pronunciation-tip", content: <div><h3 className="font-bold">{lesson.phonetics.tipTitle}</h3><p className="mt-3 leading-7">{lesson.phonetics.tipBody}</p></div> }] });

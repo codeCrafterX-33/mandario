@@ -50,15 +50,20 @@ test("Elementary I and HSK 1 render illustrated examples in the intended section
   assert.deepEqual(coverage, { "elementary-1": 30, "hsk-1": 12 });
 });
 
-for (const track of ["hsk-2", "hsk-3"] as const) {
-  test(`every ${track} revision book has a distinct captioned sentence-pattern illustration`, () => {
+for (const [track, count, sectionId] of [
+  ["hsk-2", 12, "pattern"],
+  ["hsk-3", 12, "pattern"],
+  ["hsk-4", 20, "pattern"],
+  ["hsk-5", 36, "grammar"],
+] as const) {
+  test(`every ${track} revision book has a distinct captioned illustration`, () => {
     const lessons = allCourseLessons.filter(lesson => lesson.trackId === track);
-    assert.equal(lessons.length, 12);
+    assert.equal(lessons.length, count);
     const sources = new Set<string>();
     for (const lesson of lessons) {
-      const pattern = revisionSections(lesson).find(section => section.id === "pattern");
-      assert.ok(pattern, lesson.slug);
-      const html = pattern.blocks.map(block => renderToStaticMarkup(block.content)).join("");
+      const section = revisionSections(lesson).find(section => section.id === sectionId);
+      assert.ok(section, lesson.slug);
+      const html = section.blocks.map(block => renderToStaticMarkup(block.content)).join("");
       const image = html.match(/<img src="(\/images\/mandario\/[^"]+\.webp)" alt="[^"]+"/);
       assert.ok(image, lesson.slug);
       assert.ok(existsSync(new URL(`../public${image[1]}`, import.meta.url)), image[1]);
