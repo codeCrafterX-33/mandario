@@ -1,25 +1,46 @@
 import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
-import { findChineseLesson } from "@/lib/chinese-course";
-import { isClerkConfigured } from "@/lib/env-flags";
-import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
-import { canAccessLearningLibrary } from "@/lib/course-membership";
+import { notFound } from "next/navigation";
+import { courseTracks, findChineseLesson } from "@/lib/chinese-course";
+import { requireRevisionAccess, revisionLibraryPath, revisionSeries, revisionTrackPath } from "@/lib/revision-library";
+import { RevisionLibraryPage, RevisionLevelShelf } from "@/components/study/RevisionShelf";
 import { RevisionBook } from "@/components/study/RevisionBook";
 import { revisionSections } from "@/components/study/revision-content";
-import { courseTrackList } from "@/lib/chinese-course";
+import { revisionBookHref, revisionReturnLink } from "@/lib/revision-navigation";
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  const lesson = findChineseLesson((await params).slug);
+  const { slug } = await params;
+  const series = revisionSeries.find(series => series.id === slug);
+  if (series) return { title: `${series.title} · Lesson Revision` };
+  const lesson = findChineseLesson(slug);
   return { title: lesson ? `${lesson.title} · Revision` : "Lesson not found" };
 }
-export default async function LessonRevision({ params }: { params: Promise<{ slug: string }> }) {
-  const lesson = findChineseLesson((await params).slug);
+export default async function LessonRevision({ params, searchParams }: {
+  params: Promise<{ slug: string }>;
+  searchParams: Promise<{ returnTo?: string | string[] }>;
+}) {
+  const { slug } = await params;
+  const series = revisionSeries.find(series => series.id === slug);
+  if (series) {
+    await requireRevisionAccess(`${revisionLibraryPath}/${series.id}`);
+    return (
+      <RevisionLibraryPage
+        backHref={revisionLibraryPath}
+        backLabel="Lesson Revision"
+        title={series.title}
+        description={series.id === "comprehensive" ? "Open the Elementary Comprehensive I volume." : "Choose your HSK level."}
+      >
+        <RevisionLevelShelf key={series.id} tracks={series.tracks} />
+      </RevisionLibraryPage>
+    );
+  }
+
+  const lesson = findChineseLesson(slug);
   if (!lesson) notFound();
-  const userId = isClerkConfigured() ? await syncCurrentClerkUser() : null;
-  if (isClerkConfigured() && !userId) redirect(`/sign-in?redirect_url=${encodeURIComponent(`/learn/revision/${lesson.slug}`)}`);
-  if (userId && !(await canAccessLearningLibrary(userId))) redirect("/profile");
+  const returnLink = revisionReturnLink(lesson.slug, (await searchParams).returnTo);
+  await requireRevisionAccess(revisionBookHref(lesson.slug, returnLink?.href));
+  const track = courseTracks[lesson.trackId ?? "elementary-1"];
   return <main className="min-h-screen bg-paper px-5 pb-12 pt-3 text-ink sm:px-8 sm:pt-5" style={{ backgroundImage: "linear-gradient(#faf7f2cc, #faf7f2ee), url('/images/mandario/word-bank-painting.webp')", backgroundSize: "cover" }}><div className="mx-auto max-w-6xl">
     <header>
-      <Link href="/learn/revision" className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-950 underline underline-offset-4">← All revision books</Link>
+      <Link href={returnLink?.href ?? revisionTrackPath(track.id)} className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-950 underline underline-offset-4">← {returnLink?.label ?? "Lesson notebooks"}</Link>
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
         <div>
           <h1 className="text-2xl font-bold leading-tight sm:text-3xl">{lesson.title}</h1>
@@ -35,6 +56,6 @@ export default async function LessonRevision({ params }: { params: Promise<{ slu
         </nav>
       </div>
     </header>
-    <RevisionBook key={lesson.slug} lessonSlug={lesson.slug} title={lesson.title} label={`${courseTrackList.find(track => track.id === lesson.trackId)?.title ?? "Mandarin"} · Lesson ${lesson.number}`} sections={revisionSections(lesson)} />
+    <RevisionBook key={lesson.slug} lessonSlug={lesson.slug} title={lesson.title} label={`${track.title} · Lesson ${lesson.number}`} sections={revisionSections(lesson)} />
   </div></main>;
 }

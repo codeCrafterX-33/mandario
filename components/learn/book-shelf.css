@@ -799,3 +799,83 @@
 .bs-poster-english {
   font: 28px/1.25 Georgia, serif;
 }
+
+/* Revision volumes and stationery share the same 3D shelf. */
+.bs-revision {
+  --bs-H: clamp(235px, min(36vh, 29vw), 330px);
+  border: 1px solid #d8cbb6;
+  border-radius: 14px;
+  padding-bottom: 26px;
+}
+
+.bs-revision .bs-shelf::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 31px;
+  height: 13px;
+  border-radius: 3px;
+  background: linear-gradient(#c8ad85 0 32%, #ab8b65 34%, #8e6f4e 100%);
+  box-shadow: 0 9px 15px #614a372d;
+  pointer-events: none;
+}
+
+.bs-revision .bs-tabs {
+  margin-top: 0;
+}
+
+.bs-revision .bs-cv-art {
+  background-image: linear-gradient(#eae3de, #eae3de00 55%), url("/images/mandario/learn-study-painting.webp");
+}
+
+.bs-revision .bs-mask {
+  width: min(100%, 760px);
+}
+
+.bs-revision .bs-start-btn {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+}
+
+.bs-revision-notebooks .bs-sp {
+  border-radius: 4px 1px 1px 4px;
+  box-shadow: inset 4px 0 0 #ffffff32, inset -3px 0 0 #0003;
+}
+
+.bs-revision-notebooks .bs-cv {
+  border-radius: 4px 10px 10px 4px;
+  background: #fffaf0;
+  box-shadow: inset 5px 0 #175a67, inset -3px 0 #e3d5ba, 0 24px 40px -22px #452f1e88;
+}
+
+.bs-revision-notebooks .bs-cv-inner {
+  margin: auto 7% auto 10%;
+  padding: 12cqi 7cqi;
+  border: 1px solid #bcae94;
+  border-radius: 3px;
+  background: #fffaf0;
+}
+
+.bs-revision-notebooks .bs-cv-zh {
+  font-size: clamp(15px, 12cqi, 24px);
+}
+
+.bs-revision-notebooks .bs-cv-en {
+  color: #283c37;
+  font-size: clamp(11px, 8.2cqi, 16px);
+}
+
+.bs-revision-notebooks .bs-cv-art {
+  position: absolute;
+  inset: 0 5px 0 8px;
+  height: auto;
+  width: auto;
+  background: repeating-linear-gradient(#0000 0 19px, #175a671a 19px 20px);
+}
+
+@media (max-width: 767px) {
+  .bs-revision {
+    --bs-H: clamp(185px, min(58vw, 37svh), 265px);
+  }
+}

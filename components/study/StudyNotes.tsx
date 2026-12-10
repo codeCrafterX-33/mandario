@@ -5,8 +5,17 @@ import Link from "next/link";
 import { SelectField } from "@/components/ui/SelectField";
 import { NoteReader } from "./NoteReader";
 import { StudyBook } from "./StudyBook";
+import { revisionBookHref } from "@/lib/revision-navigation";
 
 type Note = { id: string; title: string; content: string; lessonSlug: string | null; revision: number };
+
+function notesPageHref(page: number, lesson: string) {
+  const query = new URLSearchParams();
+  if (lesson) query.set("lesson", lesson);
+  if (page > 1) query.set("page", String(page));
+  return `/profile/notes${query.size ? `?${query}` : ""}`;
+}
+
 export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageCount, totalNotes, detail = false }: {
   notes: Note[]; lessons: { value: string; label: string }[]; initialLesson: string; enabled: boolean; page: number; pageCount: number; totalNotes: number; detail?: boolean;
 }) {
@@ -17,10 +26,7 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
   const [notesOpen, setNotesOpen] = useState(true);
   function turnPage(number: number) {
     setConfirmDelete(null);
-    const query = new URLSearchParams();
-    if (initialLesson) query.set("lesson", initialLesson);
-    if (number > 1) query.set("page", String(number));
-    router.push(`/profile/notes${query.size ? `?${query}` : ""}`, { scroll: false });
+    router.push(notesPageHref(number, initialLesson), { scroll: false });
   }
   const [editing, setEditing] = useState<Note | null>(null);
   const [id, setId] = useState("");
@@ -84,7 +90,7 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
       {!notes.length && <p className="mt-3 text-zinc-600">Your saved notes will appear here. Start with something you want to remember from today’s lesson.</p>}
       {notes.map(note => detail ? <NoteReader key={note.id} noteId={note.id} content={note.content} title={note.title} /> : <StudyBook key={note.id}><article>
         <h3 className="break-words text-xl font-bold"><Link href={`/profile/notes/${note.id}`} className="underline decoration-emerald-900/30 underline-offset-4">{note.title}</Link></h3>
-        {note.lessonSlug && <Link className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-emerald-900 underline" href={`/learn/revision/${note.lessonSlug}`}>Open lesson revision →</Link>}
+        {note.lessonSlug && <Link className="mt-2 inline-flex min-h-11 items-center text-sm font-bold text-emerald-900 underline" href={revisionBookHref(note.lessonSlug, notesPageHref(page, initialLesson))}>Open lesson revision →</Link>}
         <div className="mt-4 line-clamp-3 break-words leading-7 [overflow-wrap:anywhere]">{note.content.slice(0, 300)}</div>
         <Link href={`/profile/notes/${note.id}`} className="mt-5 inline-flex min-h-11 items-center font-bold text-emerald-950 underline">Open note →</Link>
       </article></StudyBook>)}

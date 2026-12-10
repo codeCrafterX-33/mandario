@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { Hand } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { BookOpen, Hand } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ChineseLesson } from "@/lib/chinese-course";
 import {
@@ -75,6 +76,12 @@ export type ShelfVolumeMeta = {
   isSoon?: boolean;
 };
 
+export type RevisionShelfBook = Pick<ChineseLesson,
+  "slug" | "number" | "unitNumber" | "title" | "chinese" | "pinyin" | "color"
+>;
+
+type ShelfBook = ChineseLesson | RevisionShelfBook;
+
 export function BookShelfHero({
   lessons,
   topBadge = "ELEMENTARY COMPREHENSIVE I",
@@ -82,29 +89,34 @@ export function BookShelfHero({
   liveBadge,
   volumeMeta,
   theme = "paper",
+  revisionShelf,
   lastStudiedSlug,
   initialProgress,
 }: {
-  lessons: ChineseLesson[];
+  lessons: ShelfBook[];
   topBadge?: string;
   brandZh?: string;
   liveBadge?: string;
   volumeMeta?: Record<string, ShelfVolumeMeta>;
   theme?: "paper" | "dark";
+  revisionShelf?: "levels" | "notebooks";
   lastStudiedSlug?: string;
   initialProgress?: CourseProgress;
 }) {
+  const router = useRouter();
   const count = lessons.length;
+  const notebooks = revisionShelf === "notebooks";
+  const singleVolume = revisionShelf === "levels" && count === 1;
   const initialIndex = Math.max(0, lessons.findIndex(l => l.slug === lastStudiedSlug));
   const repeatFactor = Math.max(3, Math.ceil(18 / Math.max(count, 1)));
-  const totalCopies = count * repeatFactor;
+  const totalCopies = singleVolume ? 1 : count * repeatFactor;
   const shelfTabs = useMemo<ShelfTab[]>(() => {
-    if (volumeMeta) {
+    if (volumeMeta && !notebooks) {
       return [
         { id: "all", label: "ALL / 全部", unit: 0, lessonIndex: 0 },
         ...lessons.map((l, idx) => ({
           id: l.slug,
-          label: `HSK ${l.number}`,
+          label: revisionShelf ? l.title : `HSK ${l.number}`,
           unit: l.unitNumber,
           lessonIndex: idx,
         })),
@@ -138,7 +150,7 @@ export function BookShelfHero({
         lessonIndex: idx,
       })),
     ];
-  }, [lessons, volumeMeta]);
+  }, [lessons, notebooks, revisionShelf, volumeMeta]);
   const computedLiveBadge =
     liveBadge ??
     (count > 1
@@ -188,7 +200,7 @@ export function BookShelfHero({
     const mobile = window.matchMedia("(max-width: 767px)");
     let timer: number | undefined;
     const observer = new IntersectionObserver(([entry]) => {
-      if (!mobile.matches || entry.intersectionRatio < 0.35) return;
+      if (singleVolume || !mobile.matches || entry.intersectionRatio < 0.35) return;
       observer.disconnect();
       if (interactedWithShelf.current) return;
       setShowSwipeHint(true);
@@ -205,11 +217,11 @@ export function BookShelfHero({
       observer.disconnect();
       window.clearTimeout(timer);
     };
-  }, []);
+  }, [singleVolume]);
 
   const engineRef = useRef({
-    s: count + initialIndex, // restore the last studied book in the middle copy
-    T: count + initialIndex,
+    s: singleVolume ? 0 : count + initialIndex, // restore the last studied book in the middle copy
+    T: singleVolume ? 0 : count + initialIndex,
     hover: -1,
     active: initialIndex,
     lifts: new Float32Array(totalCopies),
@@ -240,13 +252,14 @@ export function BookShelfHero({
   const wakeRef = useRef<() => void>(() => {});
 
   useEffect(() => {
+    if (revisionShelf) return;
     try {
       setProgress(initialProgress ?? readCourseProgress(localStorage.getItem(COURSE_PROGRESS_KEY)) );
     } catch {
       setProgress({});
     }
     setReady(true);
-  }, [initialProgress]);
+  }, [initialProgress, revisionShelf]);
 
   const swapMaskText = useCallback(
     (container: HTMLDivElement | null, text: string, dir: number) => {
@@ -327,13 +340,13 @@ export function BookShelfHero({
       swapMaskText(titleMaskRef.current, lesson.title, dir);
       swapMaskText(
         subMaskRef.current,
-        `${lesson.pinyin.toUpperCase()} / ${lesson.chinese}`,
+        lesson.pinyin ? `${lesson.pinyin.toUpperCase()} / ${lesson.chinese}` : lesson.chinese,
         dir,
       );
       swapMaskText(
         metaMaskRef.current,
         volumeMeta?.[lesson.slug]?.captionMeta ??
-          `UNIT ${lesson.unitNumber} · LESSON ${lesson.number} · ${lesson.minutes} MIN`,
+          ("minutes" in lesson ? `UNIT ${lesson.unitNumber} · LESSON ${lesson.number} · ${lesson.minutes} MIN` : ""),
         dir,
       );
       updateTabIndicator(nextIdx);
@@ -344,11 +357,17 @@ export function BookShelfHero({
   const openDetail = useCallback(() => {
     const st = engineRef.current;
     if (st.isOpen) return;
-    st.isOpen = true;
-    st.T = Math.round(st.T);
     const idx = mod(Math.round(st.s), count);
     const lesson = lessons[idx];
     if (!lesson) return;
+    if (revisionShelf) {
+      const href = volumeMeta?.[lesson.slug]?.href;
+      if (href) router.push(href);
+      return;
+    }
+    if (!("steps" in lesson)) return;
+    st.isOpen = true;
+    st.T = Math.round(st.T);
     setDetailLesson(lesson);
 
     const detail = detailRef.current;
@@ -456,7 +475,7 @@ export function BookShelfHero({
       }
     };
     st.inkRafId = requestAnimationFrame(tickInk);
-  }, [count, lessons, totalCopies]);
+  }, [count, lessons, revisionShelf, router, totalCopies, volumeMeta]);
 
   const closeDetail = useCallback(() => {
     const st = engineRef.current;
@@ -519,9 +538,9 @@ export function BookShelfHero({
     const stage = stageRef.current;
     if (!probe || !stage) return;
     const H = probe.getBoundingClientRect().height || 340;
-    const ws = (H * 142) / 840;
+    const ws = H * (notebooks ? 0.112 : 142 / 840);
     // Wider mobile covers give the selected book more room without widening spines.
-    const d = (H * 474) / 900 * (window.matchMedia("(max-width: 767px)").matches ? 1.15 : 1);
+    const d = H * (notebooks ? 0.64 : 474 / 900) * (window.matchMedia("(max-width: 767px)").matches ? 1.15 : 1);
     const gap = H * 0.032;
     const shelfRect = shelfRef.current?.getBoundingClientRect();
     const st = engineRef.current;
@@ -537,7 +556,7 @@ export function BookShelfHero({
     stage.style.setProperty("--bs-d", `${d}px`);
     updateTabIndicator(st.active);
     wakeRef.current();
-  }, [updateTabIndicator]);
+  }, [notebooks, updateTabIndicator]);
 
   useEffect(() => {
     const st = engineRef.current;
@@ -725,7 +744,7 @@ export function BookShelfHero({
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
         return;
       }
-      if (st.isOpen) return;
+      if (st.isOpen || singleVolume) return;
       if (e.key === "ArrowLeft") {
         e.preventDefault();
         st.T = Math.round(st.T) - 1;
@@ -751,7 +770,7 @@ export function BookShelfHero({
       resizeObserver?.disconnect();
       observer?.disconnect();
     };
-  }, [count, totalCopies, measure, setActiveFilm, closeDetail, initialIndex]);
+  }, [count, totalCopies, measure, setActiveFilm, closeDetail, initialIndex, singleVolume]);
 
   const jumpToTab = (tab: ShelfTab) => {
     const st = engineRef.current;
@@ -781,7 +800,7 @@ export function BookShelfHero({
 
   const handleShelfPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     const st = engineRef.current;
-    if (st.isOpen) return;
+    if (st.isOpen || singleVolume) return;
     st.dragging = false;
     st.suppressClick = false;
     st.dragStartX = e.clientX;
@@ -814,7 +833,7 @@ export function BookShelfHero({
 
   const handleShelfWheel = (e: React.WheelEvent<HTMLDivElement>) => {
     const st = engineRef.current;
-    if (st.isOpen) return;
+    if (st.isOpen || singleVolume) return;
     // Only capture horizontal wheel gestures so vertical page scrolling stays smooth!
     if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
     e.preventDefault();
@@ -829,7 +848,7 @@ export function BookShelfHero({
 
   const activeLesson = lessons[activeIndex] ?? lessons[0];
   const activeVolumeMeta = activeLesson ? volumeMeta?.[activeLesson.slug] : undefined;
-  const detailTarget = detailLesson ?? activeLesson;
+  const detailTarget = detailLesson ?? (activeLesson && "steps" in activeLesson ? activeLesson : null);
   const detailVolumeMeta = detailTarget ? volumeMeta?.[detailTarget.slug] : undefined;
   const detailDone =
     ready && detailTarget
@@ -838,9 +857,9 @@ export function BookShelfHero({
 
   return (
     <section
-      className={`bs-hero${theme === "dark" ? " bs-theme-dark" : ""}`}
+      className={`bs-hero${theme === "dark" ? " bs-theme-dark" : ""}${revisionShelf ? ` bs-revision bs-revision-${revisionShelf}` : ""}`}
       ref={heroRef}
-      aria-label="Mandario interactive 3D textbook shelf"
+      aria-label={notebooks ? "Lesson revision notebooks" : revisionShelf ? "Revision volumes" : "Mandario interactive 3D textbook shelf"}
       onPointerMove={(e) => {
         if (engineRef.current.lowEnd) return;
         engineRef.current.mx = e.clientX;
@@ -850,7 +869,7 @@ export function BookShelfHero({
     >
       <div className="bs-probe" ref={probeRef} aria-hidden="true" />
 
-      <div className="bs-top-meta">
+      {!revisionShelf && <div className="bs-top-meta">
         <span className="bs-lbl bs-box">{topBadge}</span>
         <div className="bs-brand-center">
           <span className="bs-brand-zh" lang="zh-CN">
@@ -859,11 +878,12 @@ export function BookShelfHero({
           <span className="bs-brand-en">MANDARIO TEXTBOOK SHELF</span>
         </div>
         <span className="bs-lbl bs-career">{computedLiveBadge}</span>
-      </div>
+      </div>}
 
-      <nav className="bs-tabs" aria-label="Course units">
+      {!singleVolume && <nav className="bs-tabs" aria-label={revisionShelf === "levels" ? "Revision levels" : "Course units"}>
         <span className="bs-tab-indicator" ref={tabIndicatorRef} aria-hidden="true" />
         {shelfTabs.map((tab, idx) => {
+          if (revisionShelf && idx === 0) return null;
           const isActive =
             idx > 0 &&
             (shelfTabs.some((item) => item.id.startsWith("u"))
@@ -877,13 +897,14 @@ export function BookShelfHero({
               }}
               type="button"
               className={`bs-lbl bs-tab ${isActive ? "bs-tab-active" : ""}`}
+              aria-pressed={revisionShelf ? isActive : undefined}
               onClick={() => jumpToTab(tab)}
             >
               {tab.label}
             </button>
           );
         })}
-      </nav>
+      </nav>}
 
       <div
         className="bs-shelf"
@@ -901,12 +922,11 @@ export function BookShelfHero({
             <span>Swipe left or right</span>
           </div>
         )}
-        <div className="bs-stage" ref={stageRef}>
+        <div className="bs-stage" ref={stageRef} aria-hidden={revisionShelf ? true : undefined}>
           {virtualBooks.map(({ v, lesson }) => {
-            const doneCount = ready
-              ? completedLessonSteps(lesson, progress).length
-              : 0;
-            const totalCount = lesson.steps.length;
+            const courseLesson = "steps" in lesson ? lesson : null;
+            const doneCount = ready && courseLesson ? completedLessonSteps(courseLesson, progress).length : 0;
+            const totalCount = courseLesson?.steps.length ?? 0;
             return (
               <div
                 key={v}
@@ -949,17 +969,17 @@ export function BookShelfHero({
                   <div className="bs-cv-inner">
                     {lesson.slug === lastStudiedSlug && <span className="bs-last-studied">Last studied</span>}
                     <span className="bs-cv-kicker">
-                      {volumeMeta ? `HSK · VOL ${lesson.number}` : `MANDARIO · VOL ${lesson.number}`}
+                      {notebooks ? `LESSON ${lesson.number}` : revisionShelf ? "LESSON REVISION" : volumeMeta ? `HSK · VOL ${lesson.number}` : `MANDARIO · VOL ${lesson.number}`}
                     </span>
                     <strong className="bs-cv-zh" lang="zh-CN">
                       {lesson.chinese}
                     </strong>
-                    <span className="bs-cv-py">{lesson.pinyin}</span>
+                    {lesson.pinyin && <span className="bs-cv-py">{lesson.pinyin}</span>}
                     <span className="bs-cv-en">{lesson.title}</span>
-                    <span className="bs-cv-stamp">
+                    {!notebooks && <span className="bs-cv-stamp">
                       {volumeMeta?.[lesson.slug]?.badgeText ??
-                        (ready ? `${doneCount}/${totalCount} STAMPS` : `${lesson.minutes} MIN`)}
-                    </span>
+                        (ready ? `${doneCount}/${totalCount} STAMPS` : `${courseLesson?.minutes ?? 0} MIN`)}
+                    </span>}
                   </div>
                   <div className="bs-cv-art" aria-hidden="true" />
                   <div
@@ -974,7 +994,7 @@ export function BookShelfHero({
           })}
         </div>
 
-        <button
+        {!revisionShelf && <button
           ref={playRingRef}
           type="button"
           className="bs-play-ring"
@@ -984,12 +1004,13 @@ export function BookShelfHero({
           <svg viewBox="0 0 12 14" fill="currentColor" aria-hidden="true">
             <path d="M1.5 1.2 11 7 1.5 12.8V1.2Z" />
           </svg>
-        </button>
+        </button>}
 
+        {!singleVolume && <>
         <button
           type="button"
           className="bs-arrow bs-arrow-left"
-          aria-label="Previous lesson"
+          aria-label={revisionShelf === "levels" ? "Previous level" : "Previous lesson"}
           onClick={() => {
             engineRef.current.T = Math.round(engineRef.current.T) - 1;
             wakeRef.current();
@@ -1003,7 +1024,7 @@ export function BookShelfHero({
         <button
           type="button"
           className="bs-arrow bs-arrow-right"
-          aria-label="Next lesson"
+          aria-label={revisionShelf === "levels" ? "Next level" : "Next lesson"}
           onClick={() => {
             engineRef.current.T = Math.round(engineRef.current.T) + 1;
             wakeRef.current();
@@ -1013,6 +1034,7 @@ export function BookShelfHero({
             <path d="m13 1 4 4-4 4M17 5H1" />
           </svg>
         </button>
+        </>}
       </div>
 
       <div className="bs-caption" aria-live="polite">
@@ -1022,9 +1044,9 @@ export function BookShelfHero({
       </div>
 
       <div className="bs-quick-actions">
-        <button type="button" className="bs-lbl bs-box bs-open-btn" onClick={openDetail}>
+        {!revisionShelf && <button type="button" className="bs-lbl bs-box bs-open-btn" onClick={openDetail}>
           {activeVolumeMeta?.previewLabel ?? "PREVIEW CHAPTER / 预览"}
-        </button>
+        </button>}
         {activeLesson &&
           (activeVolumeMeta ? (
             activeVolumeMeta.href && !activeVolumeMeta.isSoon ? (
@@ -1033,6 +1055,7 @@ export function BookShelfHero({
                 className="bs-lbl bs-box bs-start-btn"
                 prefetch={false}
               >
+                {notebooks && <BookOpen size={16} aria-hidden="true" />}
                 {activeVolumeMeta.ctaLabel}
               </Link>
             ) : (
@@ -1056,7 +1079,7 @@ export function BookShelfHero({
       </div>
 
       {/* Paper-sheet Detail Dialog */}
-      <dialog
+      {!revisionShelf && <dialog
         ref={detailRef}
         className="bs-detail"
         onKeyDown={(event) => {
@@ -1293,7 +1316,7 @@ export function BookShelfHero({
             </div>
           </div>
         )}
-      </dialog>
+      </dialog>}
     </section>
   );
 }

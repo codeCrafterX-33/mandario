@@ -735,7 +735,7 @@
   margin: 25px 0;
 }
 
-.learn-trail button {
+.learn-trail :is(button, a) {
   display: flex;
   gap: 8px;
   align-items: center;
@@ -749,6 +749,23 @@
 .learn-trail button[aria-current] {
   background: #28261f;
   color: #fff;
+}
+
+.learn-trail .learn-trail-revision {
+  background: #edf4ef;
+  border-color: #8aaca4;
+  color: #175a67;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.learn-trail .learn-trail-revision:hover {
+  background: #dfede7;
+}
+
+.learn-trail .learn-trail-revision:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
 }
 
 .learn-trail button > span:first-child {
@@ -3204,7 +3221,7 @@
     padding-bottom: 6px;
   }
 
-  .learn-trail button {
+  .learn-trail :is(button, a) {
     flex: 0 0 auto;
     min-height: 44px;
   }

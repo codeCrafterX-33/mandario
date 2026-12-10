@@ -15,6 +15,7 @@ import {
   readCourseProgress,
 } from "@/lib/chinese-course-progress";
 import { PINYIN_PREF_KEY, savedWordsStorageKey, type SavedWordEntry, toggleSavedWord } from "@/lib/chinese-tones";
+import { revisionBookHref } from "@/lib/revision-navigation";
 
 import { PinyinProvider, RubyText } from "./steps/shared";
 import { PhoneticsLab } from "./steps/PhoneticsLab";
@@ -212,11 +213,11 @@ export function LessonStudio({
   useEffect(() => {
     const trail = activityTrailRef.current;
     if (!trail) return;
-    const buttons = Array.from(trail.querySelectorAll('button'));
+    const items = Array.from(trail.querySelectorAll<HTMLElement>('button, a'));
     const centerCurrent = (smooth = false) => {
       // Desktop activities wrap into rows; only scroll the horizontal strip.
       if (getComputedStyle(trail).flexWrap !== 'nowrap') return;
-      const first = buttons[0], last = buttons.at(-1);
+      const first = items[0], last = items.at(-1);
       const active = trail.querySelector<HTMLElement>('[aria-current="step"]');
       if (!first || !last || !active) return;
       // End spacing lets even the first and last activities reach the center.
@@ -232,7 +233,7 @@ export function LessonStudio({
     centerCurrent(true);
     const observer = new ResizeObserver(() => centerCurrent());
     observer.observe(trail, { box: 'border-box' });
-    buttons.forEach(button => observer.observe(button));
+    items.forEach(item => observer.observe(item));
     return () => observer.disconnect();
   }, [index, lesson.steps, showPinyin, textSize, progress]);
 
@@ -273,6 +274,8 @@ export function LessonStudio({
   const isHsk = lesson.trackId?.startsWith("hsk-");
   const trackLabel = isHsk ? `Mandario HSK ${lesson.trackId!.slice(4)}` : "Elementary Comprehensive I";
   const trackHref = isHsk ? `/learn?track=${lesson.trackId}` : "/learn";
+  const practiceHref = `/learn/${lesson.slug}?${new URLSearchParams({ activity: step.id })}`;
+  const revisionHref = revisionBookHref(lesson.slug, practiceHref);
 
   return (
     <PinyinProvider showPinyin={showPinyin} trackId={lesson.trackId ?? "elementary-1"}>
@@ -282,7 +285,7 @@ export function LessonStudio({
       >
         <div className="learn-wrap">
           <nav aria-label="Lesson notebook" className="mb-6 flex flex-wrap gap-3 text-sm font-bold">
-            <Link href={`/learn/revision/${lesson.slug}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#175a67] bg-[#175a67] px-5 py-3 !text-white shadow-sm transition hover:bg-[#104653] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#175a67]">Lesson revision <span aria-hidden="true">→</span></Link>
+            <Link href={revisionHref} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#175a67] bg-[#175a67] px-5 py-3 !text-white shadow-sm transition hover:bg-[#104653] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#175a67]">Lesson revision <span aria-hidden="true">→</span></Link>
             <Link href={`/profile/notes?lesson=${lesson.slug}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#175a67] bg-[#fffaf0] px-5 py-3 !text-[#175a67] shadow-sm transition hover:bg-[#e3efeb] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#175a67]">Write a study note <span aria-hidden="true">↗</span></Link>
           </nav>
           <div className="learn-top-bar">
@@ -474,6 +477,9 @@ export function LessonStudio({
               <span className="learn-trail-label">{item.title}</span>
             </button>
           ))}
+          <Link href={revisionHref} className="learn-trail-revision" prefetch={false}>
+            Lesson revision <span aria-hidden="true">→</span>
+          </Link>
         </nav>
 
         {lessonCompleted && (
