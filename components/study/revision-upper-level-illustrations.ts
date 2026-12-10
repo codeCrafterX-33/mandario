@@ -83,7 +83,70 @@ const hsk5Scenes = [
   "Three volunteers review a paper sign-in form.",
 ];
 
-export function upperLevelGrammarIllustration(lesson: ChineseLesson, caption: Caption): LessonIllustration | undefined {
-  const scene = lesson.trackId === "hsk-5" ? hsk5Scenes[lesson.number - 1] : undefined;
-  return scene ? makeIllustration(lesson, scene, caption) : undefined;
+const hsk6Scenes = [
+  "Residents talk beside an accessible lane at a market.",
+  "Three researchers compare two charts.",
+  "A manager sets up bins for a recycling program.",
+  "Committee members look at the weekdays on a calendar.",
+  "A hotline worker answers a desk phone.",
+  "An evening worker places a note in a handover book.",
+  "An auditor compares a receipt with an invoice.",
+  "A manager shows a progress board to community members.",
+  "Three people review a budget at a table.",
+  "Two people negotiate an inspection date over an agreement.",
+  "Students gather around a vendor with a few small packages.",
+  "A storekeeper sorts parts into separate bins.",
+  "A field researcher measures conditions by the water.",
+  "A technician restarts a device that displays a fault symbol.",
+  "Three people review a chart with three bars.",
+  "A technician tests a device connected to two routers.",
+  "Residents study a plan while looking out over a riverbank.",
+  "A worker clears debris from a school drainage channel.",
+  "Shoppers return to a commercial street in spring.",
+  "Two facilities workers inspect pipes and discuss maintenance.",
+  "An employee explains a public notice to a group of visitors.",
+  "A dispatcher listens to passengers at a transport counter.",
+  "Two adults help a child put on a backpack.",
+  "An interviewer takes notes in a busy plaza during the day.",
+  "A curator examines a ceramic bowl beside old photographs.",
+  "A curator discusses objects on display without individual labels.",
+  "Two readers compare passages in open books.",
+  "A student listens and takes notes while an older man recalls a story.",
+  "A reader studies a newspaper article about storefronts.",
+  "Two readers react differently to the same review.",
+  "A manager makes a case for keeping an assisted service desk.",
+  "A reader examines a notice beside a closed storefront.",
+  "A worker introduces a check-in tablet beside a staffed desk.",
+  "Two groups negotiate from opposite sides of a table.",
+  "Two analysts review a line chart trending upward.",
+  "A note-taker records requests from several speakers.",
+  "Residents look at historic market photographs in a reading room.",
+  "Two researchers discuss charts that show different relationships between trends.",
+  "A clerk helps one applicant at a counter while another registers by phone.",
+  "A dispatcher records how many passengers are waiting for a shuttle.",
+];
+
+const hsk6ShortCaptions: Partial<Record<string, Caption>> = {
+  "hsk6-reconstructing-a-chronology": {
+    zh: "阅览室开放后，居民第一次看到了整理好的市场照片。",
+    pinyin: "Yuèlǎnshì kāifàng hòu, jūmín dì yī cì kàndào le zhěnglǐ hǎo de shìchǎng zhàopiàn.",
+    en: "After the reading room opened, residents saw the curated market photographs for the first time.",
+  },
+  "hsk6-keeping-an-authors-stance": {
+    zh: "作者支持继续试用线上登记，也主张保留人工窗口。",
+    pinyin: "Zuòzhě zhīchí jìxù shìyòng xiànshàng dēngjì, yě zhǔzhāng bǎoliú réngōng chuāngkǒu.",
+    en: "The author supports continuing the online registration trial and keeping a staffed counter.",
+  },
+  "hsk6-integrated-hsk6-review": {
+    zh: "车站后来发现，现场候车者不在原来的统计里。",
+    pinyin: "Chēzhàn hòulái fāxiàn, xiànchǎng hòuchē zhě bú zài yuánlái de tǒngjì lǐ.",
+    en: "The station later discovered that passengers waiting in person were missing from the original count.",
+  },
+};
+
+export function upperLevelGrammarIllustration(lesson: ChineseLesson, example: Caption): LessonIllustration | undefined {
+  const scene = lesson.trackId === "hsk-5" ? hsk5Scenes[lesson.number - 1]
+    : lesson.trackId === "hsk-6" ? hsk6Scenes[lesson.number - 1] : undefined;
+  if (!scene) return;
+  return makeIllustration(lesson, scene, hsk6ShortCaptions[lesson.slug] ?? example);
 }

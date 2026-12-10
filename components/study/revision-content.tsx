@@ -229,8 +229,14 @@ export function revisionSections(lesson: ChineseLesson): RevisionSection[] {
     </div> })) },
   ];
   if (lesson.grammar?.length) sections.push({ id: "grammar", title: "Grammar at a glance", blocks: lesson.grammar.flatMap((point, pointIndex) => {
+    const firstExample = point.examples[0];
+    const grammarVisual = pointIndex === 0 && firstExample
+      ? upperLevelGrammarIllustration(lesson, firstExample)
+      : undefined;
+    const exampleVisual = grammarVisual?.captions[0] === firstExample ? grammarVisual : undefined;
     const visual = lesson.slug === "your-first-hello" && point.id === "g1-greetings"
-      ? illustration : hsk1GrammarIllustrations[point.id];
+      ? illustration
+      : hsk1GrammarIllustrations[point.id] ?? (exampleVisual ? undefined : grammarVisual);
     return [
       {
         id: `grammar-${point.id}`,
@@ -243,9 +249,7 @@ export function revisionSections(lesson: ChineseLesson): RevisionSection[] {
         </div>,
       },
       ...point.examples.map((example, index) => {
-        const illustratedExample = pointIndex === 0 && index === 0
-          ? upperLevelGrammarIllustration(lesson, example)
-          : undefined;
+        const illustratedExample = index === 0 ? exampleVisual : undefined;
         return {
           id: `grammar-${point.id}-example-${index}`,
           content: <div>

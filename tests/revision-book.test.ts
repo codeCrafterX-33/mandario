@@ -55,6 +55,7 @@ for (const [track, count, sectionId] of [
   ["hsk-3", 12, "pattern"],
   ["hsk-4", 20, "pattern"],
   ["hsk-5", 36, "grammar"],
+  ["hsk-6", 40, "grammar"],
 ] as const) {
   test(`every ${track} revision book has a distinct captioned illustration`, () => {
     const lessons = allCourseLessons.filter(lesson => lesson.trackId === track);
@@ -64,8 +65,9 @@ for (const [track, count, sectionId] of [
       const section = revisionSections(lesson).find(section => section.id === sectionId);
       assert.ok(section, lesson.slug);
       const html = section.blocks.map(block => renderToStaticMarkup(block.content)).join("");
-      const image = html.match(/<img src="(\/images\/mandario\/[^"]+\.webp)" alt="[^"]+"/);
-      assert.ok(image, lesson.slug);
+      const images = [...html.matchAll(/<img src="(\/images\/mandario\/[^"]+\.webp)" alt="[^"]+"/g)];
+      assert.equal(images.length, 1, lesson.slug);
+      const [image] = images;
       assert.ok(existsSync(new URL(`../public${image[1]}`, import.meta.url)), image[1]);
       assert.match(html, /<figcaption[^>]*>.*lang="zh-Hans"[^>]*>[^<]+<\/strong>.*lang="zh-Latn"[^>]*>[^<]+<\/span> · [^<]+<\/li>/);
       sources.add(image[1]);
