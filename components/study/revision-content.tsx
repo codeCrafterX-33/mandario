@@ -1,7 +1,7 @@
 import React, { type ReactNode } from "react";
 import { allCourseLessons } from "@/lib/chinese-course";
 import type { ChineseLesson, LessonWord } from "@/lib/chinese-course-types";
-import { elementaryIllustrations, hsk1GrammarIllustrations, hsk2Illustrations, type LessonIllustration } from "./revision-illustrated-examples";
+import { elementaryIllustrations, hsk1GrammarIllustrations, hsk2Illustrations, hsk3Illustrations, type LessonIllustration } from "./revision-illustrated-examples";
 
 export type RevisionSection = { id: string; title: string; blocks: { id: string; content: ReactNode }[] };
 
@@ -186,7 +186,10 @@ function RevisionIllustration({ src, alt, captions, dimensions = [960, 640] }: L
 }
 
 export function revisionSections(lesson: ChineseLesson): RevisionSection[] {
-  const illustration = lessonIllustrations[lesson.slug] ?? elementaryIllustrations[lesson.slug] ?? hsk2Illustrations[lesson.slug];
+  const illustration = lessonIllustrations[lesson.slug]
+    ?? elementaryIllustrations[lesson.slug]
+    ?? hsk2Illustrations[lesson.slug]
+    ?? hsk3Illustrations[lesson.slug];
   const vocabulary: VocabularyCard[] = [...lesson.words];
   for (const entry of hsk1RevisionReview[lesson.slug] ?? []) {
     const hanzi = typeof entry === "string" ? entry : entry.hanzi;

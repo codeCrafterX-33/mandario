@@ -75,3 +75,18 @@ export const hsk2Illustrations: Partial<Record<string, LessonIllustration>> = {
   "hsk2-gifts-and-messages": example("course/hsk-2/gifts.webp", "Friends exchange a wrapped gift beside a watch and a phone.", "我找到手机了。", "Wǒ zhǎodào shǒujī le.", "I found my phone.", square),
   "hsk2-tell-your-story": example("finished-work.webp", "A learner closes his book with the completed work beside him.", "我已经看完了。", "Wǒ yǐjīng kànwán le.", "I’ve already finished reading."),
 };
+
+export const hsk3Illustrations: Partial<Record<string, LessonIllustration>> = {
+  "hsk3-a-plan-worth-making": example("course/hsk-3/packing.webp", "Two friends check a bag and map before a day in the hills.", "我们已经准备好地图了。", "Wǒmen yǐjīng zhǔnbèi hǎo dìtú le.", "We’ve already got the map ready.", square),
+  "hsk3-meet-me-by-the-library": example("course/hsk-3/meeting.webp", "Two friends meet outside a library beside a city street.", "我们先在图书馆门口见面，然后一起进去。", "Wǒmen xiān zài túshūguǎn ménkǒu jiànmiàn, ránhòu yìqǐ jìnqu.", "We’ll meet at the library entrance first, then go in together.", square),
+  "hsk3-a-table-that-welcomes": example("course/hsk-3/hosting.webp", "A host welcomes a friend to a table set with bowls and chopsticks.", "桌上放着两个碗。", "Zhuō shàng fàngzhe liǎng ge wǎn.", "Two bowls are set on the table.", square),
+  "hsk3-make-time-for-what-you-love": example("course/hsk-3/practice.webp", "Two friends practise music and drawing at a shared table.", "我一边听音乐一边画画。", "Wǒ yìbiān tīng yīnyuè yìbiān huàhuà.", "I draw while listening to music.", square),
+  "hsk3-feel-better-day-by-day": example("course/hsk-3/wellness.webp", "Two friends stretch gently beside a park path.", "我们在公园运动了二十分钟。", "Wǒmen zài gōngyuán yùndòng le èrshí fēnzhōng.", "We exercised in the park for twenty minutes.", square),
+  "hsk3-solve-a-small-problem": example("course/hsk-3/solving.webp", "Two friends look for a key near an open bag and a notebook.", "钥匙在本子旁边，我找到了。", "Yàoshi zài běnzi pángbiān, wǒ zhǎodào le.", "The key is beside the notebook. I found it.", square),
+  "hsk3-choose-something-that-fits": example("course/hsk-3/shopping.webp", "Two shoppers compare a long jade shirt with a shorter coral shirt.", "这件衬衫跟那件不一样长。", "Zhè jiàn chènshān gēn nà jiàn bù yíyàng cháng.", "This shirt is a different length from that one.", square),
+  "hsk3-share-a-neighborhood-story": example("course/hsk-3/courtyard.webp", "Two neighbours share tea in a leafy courtyard.", "你想听故事，就来坐一会儿吧。", "Nǐ xiǎng tīng gùshi, jiù lái zuò yíhuìr ba.", "If you’d like to hear a story, come sit for a while.", square),
+  "hsk3-a-journey-in-your-own-words": example("course/hsk-3/journey.webp", "Two friends check a map while packing a suitcase.", "我把地图放在行李箱里。", "Wǒ bǎ dìtú fàng zài xínglǐxiāng lǐ.", "I put the map in the suitcase.", square),
+  "hsk3-remember-a-day-together": example("course/hsk-3/celebration.webp", "Friends share a cake, fruit and wrapped gifts at a courtyard gathering.", "她不但准备了蛋糕，而且带来了礼物。", "Tā búdàn zhǔnbèi le dàngāo, érqiě dàilái le lǐwù.", "She prepared a cake and also brought gifts.", square),
+  "hsk3-learning-that-travels": example("course/hsk-3/study.webp", "Two friends work with books and notebooks at a quiet table.", "我的词典被弟弟拿走了。", "Wǒ de cídiǎn bèi dìdi názǒu le.", "My younger brother took my dictionary.", square),
+  "hsk3-tell-the-whole-story": example("course/hsk-3/nature.webp", "Two friends look out over a quiet river in a park.", "为了身体健康，我每天都去公园散步。", "Wèile shēntǐ jiànkāng, wǒ měitiān dōu qù gōngyuán sànbù.", "To stay healthy, I go for a walk in the park every day.", square),
+};

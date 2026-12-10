@@ -50,6 +50,25 @@ test("Elementary I and HSK 1 render illustrated examples in the intended section
   assert.deepEqual(coverage, { "elementary-1": 30, "hsk-1": 12 });
 });
 
+for (const track of ["hsk-2", "hsk-3"] as const) {
+  test(`every ${track} revision book has a distinct captioned sentence-pattern illustration`, () => {
+    const lessons = allCourseLessons.filter(lesson => lesson.trackId === track);
+    assert.equal(lessons.length, 12);
+    const sources = new Set<string>();
+    for (const lesson of lessons) {
+      const pattern = revisionSections(lesson).find(section => section.id === "pattern");
+      assert.ok(pattern, lesson.slug);
+      const html = pattern.blocks.map(block => renderToStaticMarkup(block.content)).join("");
+      const image = html.match(/<img src="(\/images\/mandario\/[^"]+\.webp)" alt="[^"]+"/);
+      assert.ok(image, lesson.slug);
+      assert.ok(existsSync(new URL(`../public${image[1]}`, import.meta.url)), image[1]);
+      assert.match(html, /<figcaption[^>]*>.*lang="zh-Hans"[^>]*>[^<]+<\/strong>.*lang="zh-Latn"[^>]*>[^<]+<\/span> · [^<]+<\/li>/);
+      sources.add(image[1]);
+    }
+    assert.equal(sources.size, lessons.length);
+  });
+}
+
 test("revision pages keep each topic and complete study block together", () => {
   const heights = [[180, 180, 140, 120], [], [700, 100, 100], [20]];
   const pages = paginateRevisionBlocks(heights, 400);
