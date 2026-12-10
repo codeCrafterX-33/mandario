@@ -1,0 +1,528 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 2,
+  "number": 5,
+  "slug": "hsk6-who-owns-the-outcome",
+  "title": "Who owns the outcome?",
+  "chinese": "谁来承担最后的责任",
+  "pinyin": "shuí lái chéng dān zuì hòu de zé rèn",
+  "subtitle": "Follow an outsourced service from the contract to the complaint desk.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 职责, 义务 and 责任 in an agreement.",
+    "Notice when a handover divides execution from follow-up.",
+    "Summarize a failure without treating an allegation as a finding."
+  ],
+  "words": [
+    {
+      "hanzi": "职责",
+      "pinyin": "zhí zé",
+      "meaning": "assigned duties",
+      "hint": "岗位职责",
+      "example": {
+        "zh": "热线接听只是值班人员的职责之一。",
+        "en": "Answering the hotline is one of the attendant’s duties.",
+        "pinyin": "rè xiàn jiē tīng zhǐ shì zhí bān rén yuán de zhí zé zhī yī。"
+      }
+    },
+    {
+      "hanzi": "义务",
+      "pinyin": "yì wù",
+      "meaning": "obligation",
+      "hint": "履行义务",
+      "example": {
+        "zh": "承包方有义务报告重大故障。",
+        "en": "The contractor has an obligation to report major faults.",
+        "pinyin": "chéng bāo fāng yǒu yì wù bào gào zhòng dà gù zhàng。"
+      }
+    },
+    {
+      "hanzi": "责任",
+      "pinyin": "zé rèn",
+      "meaning": "responsibility; liability",
+      "hint": "承担责任",
+      "example": {
+        "zh": "谁来承担延期造成的责任？",
+        "en": "Who will bear responsibility for the delay?",
+        "pinyin": "shuí lái chéng dān yán qī zào chéng de zé rèn？"
+      }
+    },
+    {
+      "hanzi": "委托",
+      "pinyin": "wěi tuō",
+      "meaning": "entrust; commission",
+      "hint": "委托维修",
+      "example": {
+        "zh": "物业把电梯维修委托给一家专业公司。",
+        "en": "Building management contracted a specialist to repair the lift.",
+        "pinyin": "wù yè bǎ diàn tī wéi xiū wěi tuō gěi yì jiā zhuān yè gōng sī。"
+      }
+    },
+    {
+      "hanzi": "履行",
+      "pinyin": "lǚ xíng",
+      "meaning": "fulfil; perform",
+      "hint": "履行合同",
+      "example": {
+        "zh": "双方都必须按时履行合同。",
+        "en": "Both parties must fulfil their contractual obligations on time.",
+        "pinyin": "shuāng fāng dōu bì xū àn shí lǚ xíng hé tong。"
+      }
+    },
+    {
+      "hanzi": "承办",
+      "pinyin": "chéng bàn",
+      "meaning": "undertake a hosted task",
+      "hint": "承办活动",
+      "example": {
+        "zh": "协会委托本地团队承办讲座。",
+        "en": "The association commissioned a local team to organize the lecture.",
+        "pinyin": "xié huì wěi tuō běn dì tuán duì chéng bàn jiǎng zuò。"
+      }
+    },
+    {
+      "hanzi": "主管",
+      "pinyin": "zhǔ guǎn",
+      "meaning": "person in charge; oversee",
+      "hint": "部门主管",
+      "example": {
+        "zh": "部门主管要求把投诉逐条登记。",
+        "en": "The department head required each complaint to be logged.",
+        "pinyin": "bù mén zhǔ guǎn yāo qiú bǎ tóu sù zhú tiáo dēng jì。"
+      }
+    },
+    {
+      "hanzi": "职能",
+      "pinyin": "zhí néng",
+      "meaning": "functions of an office",
+      "hint": "管理职能",
+      "example": {
+        "zh": "窗口的职能包括接收申请和解释流程。",
+        "en": "The office receives applications and explains procedures.",
+        "pinyin": "chuāng kǒu de zhí néng bāo kuò jiē shōu shēn qǐng hé jiě shì liú chéng。"
+      }
+    },
+    {
+      "hanzi": "过失",
+      "pinyin": "guò shī",
+      "meaning": "negligence; fault",
+      "hint": "工作过失",
+      "example": {
+        "zh": "是否存在过失还要看维修记录。",
+        "en": "Whether there was negligence depends on the repair records.",
+        "pinyin": "shì fǒu cún zài guò shī hái yào kàn wéi xiū jì lù。"
+      }
+    },
+    {
+      "hanzi": "代理",
+      "pinyin": "dài lǐ",
+      "meaning": "act as agent or deputy",
+      "hint": "代理人",
+      "example": {
+        "zh": "经理不在时，由代理人签收文件。",
+        "en": "The deputy receives the documents when the manager is away.",
+        "pinyin": "jīng lǐ bú zài shí， yóu dài lǐ rén qiān shōu wén jiàn。"
+      }
+    },
+    {
+      "hanzi": "交代",
+      "pinyin": "jiāo dài",
+      "meaning": "explain; give instructions",
+      "hint": "交代清楚",
+      "example": {
+        "zh": "请在换班前把未处理的投诉交代清楚。",
+        "en": "Brief the next shift clearly on unresolved complaints.",
+        "pinyin": "qǐng zài huàn bān qián bǎ wèi chǔ lǐ de tóu sù jiāo dài qīng chǔ。"
+      }
+    },
+    {
+      "hanzi": "弥补",
+      "pinyin": "mí bǔ",
+      "meaning": "make up for; remedy",
+      "hint": "弥补损失",
+      "example": {
+        "zh": "维修公司愿意弥补停运造成的损失。",
+        "en": "The repair company is willing to make up for losses caused by the shutdown.",
+        "pinyin": "wéi xiū gōng sī yuàn yì mí bǔ tíng yùn zào chéng de sǔn shī。"
+      }
+    },
+    {
+      "hanzi": "失误",
+      "pinyin": "shī wù",
+      "meaning": "mistake in execution",
+      "hint": "操作失误",
+      "example": {
+        "zh": "他们发现信息漏传源于一次操作失误。",
+        "en": "They found that an operating error caused the message to be missed.",
+        "pinyin": "tā men fā xiàn xìn xī lòu chuán yuán yú yí cì cāo zuò shī wù。"
+      }
+    },
+    {
+      "hanzi": "追究",
+      "pinyin": "zhuī jiū",
+      "meaning": "investigate and hold to account",
+      "hint": "追究责任",
+      "example": {
+        "zh": "调查结束后，委员会才决定是否追究责任。",
+        "en": "The committee waited for the investigation before deciding whether to pursue accountability.",
+        "pinyin": "diào chá jié shù hòu， wěi yuán huì cái jué dìng shì fǒu zhuī jiū zé rèn。"
+      }
+    },
+    {
+      "hanzi": "签署",
+      "pinyin": "qiān shǔ",
+      "meaning": "formally sign",
+      "hint": "签署协议",
+      "example": {
+        "zh": "两家公司签署了维护协议。",
+        "en": "The companies signed a maintenance agreement.",
+        "pinyin": "liǎng jiā gōng sī qiān shǔ le wéi hù xié yì。"
+      }
+    },
+    {
+      "hanzi": "环节",
+      "pinyin": "huán jié",
+      "meaning": "stage; link in a process",
+      "hint": "交接环节",
+      "example": {
+        "zh": "问题出在投诉的交接环节。",
+        "en": "The breakdown occurred during the complaint handover.",
+        "pinyin": "wèn tí chū zài tóu sù de jiāo jiē huán jié。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Follow an outsourced service from the contract to the complaint desk.",
+      "lines": [
+        {
+          "chinese": "电梯已经停运两天，为什么居民没收到通知？",
+          "english": "The lift has been out for two days. Why weren’t residents notified?",
+          "pinyin": "diàn tī yǐ jīng tíng yùn liǎng tiān， wèi shén me jū mín mò shōu dào tōng zhī？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "维修方说他们把报告发给了旧邮箱。",
+          "english": "The contractor says it sent the report to the old address.",
+          "pinyin": "wéi xiū fāng shuō tā men bǎ bào gào fā gěi le jiù yóu xiāng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "发报告是他们的义务，但通知居民是谁的职责？",
+          "english": "Reporting is their obligation, but whose duty is it to tell residents?",
+          "pinyin": "fā bào gào shì tā men de yì wù， dàn tōng zhī jū mín shì shuí de zhí zé？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "合同写明由物业通知。我先核实收件记录，再联系住户。",
+          "english": "The contract assigns notice to management. I’ll check receipt logs, then contact residents.",
+          "pinyin": "hé tóng xiě míng yóu wù yè tōng zhī。 wǒ xiān hé shí shōu jiàn jì lù， zài lián xì zhù hù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "以后怎么办，才能避免再漏掉这一步？",
+          "english": "How can we avoid missing this step again?",
+          "pinyin": "yǐ hòu zěn me bàn， cái néng bì miǎn zài lòu diào zhè yí bù？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先确定接收人，超过一小时没有回复就打电话确认。",
+          "english": "Name a recipient and call to check if there’s no reply within an hour.",
+          "pinyin": "xiān què dìng jiē shōu rén， chāo guò yì xiǎo shí méi yǒu huí fù jiù dǎ diàn huà què rèn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The gap between two responsibilities",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一家公司负责维修电梯，物业负责向居民公布停运安排。一次停运后，维修方把报告发到旧邮箱，误以为已经完成通知。物业当天没有收到邮件，也没有主动查询维修进度。直到老人下楼买药时发现电梯停运，投诉才引起注意。",
+          "english": "A contractor maintained the lift, while property management notified residents of shutdowns. During one shutdown, the contractor sent its report to an obsolete inbox and assumed the notice was taken care of. Management neither received the email nor checked the repairs. The failure came to light when an older resident discovered the outage while going out for medicine and complained.",
+          "pinyin": "yì jiā gōng sī fù zé wéi xiū diàn tī， wù yè fù zé xiàng jū mín gōng bù tíng yùn ān pái。 yí cì tíng yùn hòu， wéi xiū fāng bǎ bào gào fā dào jiù yóu xiāng， wù yǐ wéi yǐ jīng wán chéng tōng zhī。 wù yè dāng tiān méi yǒu shōu dào yóu jiàn， yě méi yǒu zhǔ dòng chá xún wéi xiū jìn dù。 zhí dào lǎo rén xià lóu mǎi yào shí fā xiàn diàn tī tíng yùn， tóu sù cái yǐn qǐ zhù yì。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "复查发现，合同写明了维修方提交报告的义务，也写明了物业发布通知的职责，却没指定谁确认报告已经收到。物业没有直接认定某个人失职，而是改用有回执的系统，并规定逾时由值班人员电话确认。",
+          "english": "Reviewers found that the contract specified the contractor’s obligation to report and management’s duty to notify residents, but named no one to confirm receipt. Management did not attribute negligence to an individual straightaway. It adopted a system with acknowledgments and required the attendant to call if one failed to arrive in time.",
+          "pinyin": "fù chá fā xiàn， hé tong xiě míng le wéi xiū fāng tí jiāo bào gào de yì wù， yě xiě míng le wù yè fā bù tōng zhī de zhí zé， què méi zhǐ dìng shuí què rèn bào gào yǐ jīng shōu dào。 wù yè méi yǒu zhí jiē rèn dìng mǒu gè rén shī zhí， ér shì gǎi yòng yǒu huí zhí de xì tǒng， bìng guī dìng yú shí yóu zhí bān rén yuán diàn huà què rèn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l5-g1",
+      "title": "Obligations and operational duties",
+      "formula": "履行义务 / 岗位职责",
+      "summary": "义务 is what someone is bound to do. 职责 is a duty attached to a role. A party may have both.",
+      "examples": [
+        {
+          "zh": "热线接听只是值班人员的职责之一。",
+          "en": "Answering the hotline is one of the attendant’s duties.",
+          "pinyin": "rè xiàn jiē tīng zhǐ shì zhí bān rén yuán de zhí zé zhī yī。"
+        },
+        {
+          "zh": "承包方有义务报告重大故障。",
+          "en": "The contractor has an obligation to report major faults.",
+          "pinyin": "chéng bāo fāng yǒu yì wù bào gào zhòng dà gù zhàng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l5-g2",
+      "title": "Evidence before assigning liability",
+      "formula": "是否 + finding + 还要看 + evidence",
+      "summary": "是否 leaves the finding open. 还要看 states what needs to be examined before assigning responsibility.",
+      "examples": [
+        {
+          "zh": "是否存在过失还要看维修记录。",
+          "en": "Whether there was negligence depends on the repair records.",
+          "pinyin": "shì fǒu cún zài guò shī hái yào kàn wéi xiū jì lù。"
+        },
+        {
+          "zh": "调查结束后，委员会才决定是否追究责任。",
+          "en": "The committee waited for the investigation before deciding whether to pursue accountability.",
+          "pinyin": "diào chá jié shù hòu， wěi yuán huì cái jué dìng shì fǒu zhuī jiū zé rèn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l5-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Responsibility can be pursued only after the facts have been verified.",
+      "tokens": [
+        {
+          "zh": "核实情况后，",
+          "pinyin": "hé shí qíng kuàng hòu，"
+        },
+        {
+          "zh": "追究",
+          "pinyin": "zhuī jiū"
+        },
+        {
+          "zh": "只有",
+          "pinyin": "zhǐ yǒu"
+        },
+        {
+          "zh": "才能",
+          "pinyin": "cái néng"
+        },
+        {
+          "zh": "责任。",
+          "pinyin": "zé rèn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "只有 introduces the necessary condition, confirmed by 才."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l5-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb that pairs with a contractual obligation.",
+      "sentenceBefore": "公司要按约定",
+      "sentenceAfter": "报告故障的义务。",
+      "options": [
+        {
+          "text": "交代",
+          "explanation": "交代 means explain or brief someone."
+        },
+        {
+          "text": "履行",
+          "explanation": "履行 means fulfil an obligation."
+        },
+        {
+          "text": "委托",
+          "explanation": "委托 means assign someone else a task."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l5-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Who must call if the report is not acknowledged?",
+      "audioText": "维修公司先提交报告。如果一小时内没有回执，值班人员打电话确认。",
+      "options": [
+        {
+          "text": "值班人员",
+          "explanation": "The attendant must call."
+        },
+        {
+          "text": "居民",
+          "explanation": "Residents do not confirm receipt."
+        },
+        {
+          "text": "电梯乘客",
+          "explanation": "Passengers are not assigned this step."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l5-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Name the missing handover without assuming individual fault.",
+      "speakerLine": "是不是直接处罚发错邮件的人就够了？",
+      "options": [
+        {
+          "text": "当然，系统不会出现任何问题。",
+          "explanation": "The records show a handover problem."
+        },
+        {
+          "text": "以后不要给居民发通知。",
+          "explanation": "This removes a required duty."
+        },
+        {
+          "text": "还应该明确谁确认收件，并查清旧邮箱为什么还在使用。",
+          "explanation": "This identifies the missing process and a question to investigate."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the incident, the contract gap and the two safeguards in the updated procedure.",
+    "expectation": "Aim for 90–145 Chinese characters.",
+    "model": "电梯停运后，维修方把报告发到旧邮箱，物业未收到，居民也没有及时得到通知。复查发现，合同虽规定了提交报告和发布通知的职责，却没有指定收件确认人。物业因此改用有回执的系统，并要求值班人员逾时打电话核实。",
+    "checklist": [
+      "Distinguish the two roles.",
+      "Identify what the contract omitted.",
+      "Preserve acknowledgment and telephone follow-up.",
+      "Avoid attributing individual negligence."
+    ],
+    "source": "一家公司负责维修电梯，物业负责向居民公布停运安排。一次停运后，维修方把报告发到旧邮箱，误以为已经完成通知。物业当天没有收到邮件，也没有主动查询维修进度。直到老人下楼买药时发现电梯停运，投诉才引起注意。\n\n复查发现，合同写明了维修方提交报告的义务，也写明了物业发布通知的职责，却没指定谁确认报告已经收到。物业没有直接认定某个人失职，而是改用有回执的系统，并规定逾时由值班人员电话确认。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l5-q1",
+      "prompt": "What did the original contract leave unspecified?",
+      "options": [
+        {
+          "text": "物业要不要通知居民。",
+          "explanation": "The notice duty was specified."
+        },
+        {
+          "text": "谁确认收到维修报告。",
+          "explanation": "The handover lacked a receipt owner."
+        },
+        {
+          "text": "哪家公司维修电梯。",
+          "explanation": "The maintenance role was clear."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l5-q2",
+      "prompt": "Which statement best preserves the finding?",
+      "options": [
+        {
+          "text": "双方的任务已写明，但交接需要确认。",
+          "explanation": "The missing acknowledgment is the demonstrated problem."
+        },
+        {
+          "text": "合同没有规定任何职责。",
+          "explanation": "It assigned both main duties."
+        },
+        {
+          "text": "调查已认定所有员工失职。",
+          "explanation": "No individual finding is reported."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l5-q3",
+      "prompt": "What happens after an acknowledgment is overdue?",
+      "options": [
+        {
+          "text": "管理方取消维修。",
+          "explanation": "Repairs continue."
+        },
+        {
+          "text": "居民自行修理。",
+          "explanation": "No such instruction exists."
+        },
+        {
+          "text": "值班人员打电话。",
+          "explanation": "The new process requires a call."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

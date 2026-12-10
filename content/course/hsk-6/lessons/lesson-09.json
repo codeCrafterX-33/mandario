@@ -1,0 +1,510 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 3,
+  "number": 9,
+  "slug": "hsk6-costs-that-move",
+  "title": "Costs that move",
+  "chinese": "成本转移给了谁",
+  "pinyin": "chéng běn zhuǎn yí gěi le shuí",
+  "subtitle": "Compare budget savings against the costs another group now bears.",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 开支, 支出 and 经费.",
+    "Find both the recorded saving and the costs shifted elsewhere.",
+    "Summarize the budget change with a fair comparison."
+  ],
+  "words": [
+    {
+      "hanzi": "开支",
+      "pinyin": "kāi zhī",
+      "meaning": "expenses; spending",
+      "hint": "压缩开支",
+      "example": {
+        "zh": "活动中心试图压缩日常开支。",
+        "en": "The center tried to reduce day-to-day expenditure.",
+        "pinyin": "huó dòng zhōng xīn shì tú yā suō rì cháng kāi zhī。"
+      }
+    },
+    {
+      "hanzi": "支出",
+      "pinyin": "zhī chū",
+      "meaning": "expenditure; disburse",
+      "hint": "核对支出",
+      "example": {
+        "zh": "财务部把设备支出单独列出。",
+        "en": "Finance listed equipment expenditure separately.",
+        "pinyin": "cái wù bù bǎ shè bèi zhī chū dān dú liè chū。"
+      }
+    },
+    {
+      "hanzi": "经费",
+      "pinyin": "jīng fèi",
+      "meaning": "allocated funds",
+      "hint": "项目经费",
+      "example": {
+        "zh": "剩余项目经费只够维持三个星期。",
+        "en": "The remaining project funds will last only three weeks.",
+        "pinyin": "shèng yú xiàng mù jīng fèi zhī gòu wéi chí sān gè xīng qī。"
+      }
+    },
+    {
+      "hanzi": "拨款",
+      "pinyin": "bō kuǎn",
+      "meaning": "appropriate funds; grant",
+      "hint": "临时拨款",
+      "example": {
+        "zh": "主管部门批准了一笔临时拨款。",
+        "en": "The overseeing agency authorized an emergency grant.",
+        "pinyin": "zhǔ guǎn bù mén pī zhǔn le yì bǐ lín shí bō kuǎn。"
+      }
+    },
+    {
+      "hanzi": "预算",
+      "pinyin": "yù suàn",
+      "meaning": "budget; estimate",
+      "hint": "年度预算",
+      "example": {
+        "zh": "新的年度预算没有考虑夜间交通补贴。",
+        "en": "The new annual budget leaves out night transport subsidies.",
+        "pinyin": "xīn de nián dù yù suàn méi yǒu kǎo lǜ yè jiān jiāo tōng bǔ tiē。"
+      }
+    },
+    {
+      "hanzi": "开销",
+      "pinyin": "kāi xiāo",
+      "meaning": "expenses; outlay",
+      "hint": "个人开销",
+      "example": {
+        "zh": "改乘出租车会增加志愿者的个人开销。",
+        "en": "Taking taxis would raise volunteers’ personal expenses.",
+        "pinyin": "gǎi chéng chū zū chē huì zēng jiā zhì yuàn zhě de gè rén kāi xiāo。"
+      }
+    },
+    {
+      "hanzi": "报酬",
+      "pinyin": "bào chou",
+      "meaning": "pay; remuneration",
+      "hint": "获得报酬",
+      "example": {
+        "zh": "志愿参与者没有获得额外报酬。",
+        "en": "Volunteer participants received no extra pay.",
+        "pinyin": "zhì yuàn cān yù zhě méi yǒu huò dé é wài bào chóu。"
+      }
+    },
+    {
+      "hanzi": "负担",
+      "pinyin": "fù dān",
+      "meaning": "burden; bear",
+      "hint": "额外负担",
+      "example": {
+        "zh": "新的时间表给晚班人员增加了负担。",
+        "en": "The revised schedule adds to the late shift’s burden.",
+        "pinyin": "xīn de shí jiān biǎo gěi wǎn bān rén yuán zēng jiā le fù dān。"
+      }
+    },
+    {
+      "hanzi": "补贴",
+      "pinyin": "bǔ tiē",
+      "meaning": "subsidy; allowance",
+      "hint": "交通补贴",
+      "example": {
+        "zh": "原有的交通补贴只适用于白班。",
+        "en": "The old travel allowance applied only to day shifts.",
+        "pinyin": "yuán yǒu de jiāo tōng bǔ tiē zhī shì yòng yú bái bān。"
+      }
+    },
+    {
+      "hanzi": "周转",
+      "pinyin": "zhōu zhuǎn",
+      "meaning": "circulate; manage cash flow",
+      "hint": "资金周转",
+      "example": {
+        "zh": "预付货款使小店的资金周转更困难。",
+        "en": "Paying suppliers in advance made cash flow harder for the shop.",
+        "pinyin": "yù fù huò kuǎn shǐ xiǎo diàn de zī jīn zhōu zhuǎn gèng kùn nán。"
+      }
+    },
+    {
+      "hanzi": "核算",
+      "pinyin": "hé suàn",
+      "meaning": "calculate and check accounts",
+      "hint": "核算成本",
+      "example": {
+        "zh": "小组需要分别核算组织和个人的成本。",
+        "en": "The team needs to calculate costs for the organization and individuals separately.",
+        "pinyin": "xiǎo zǔ xū yào fēn bié hé suàn zǔ zhī hé gè rén de chéng běn。"
+      }
+    },
+    {
+      "hanzi": "缩减",
+      "pinyin": "suō jiǎn",
+      "meaning": "cut; reduce",
+      "hint": "缩减班次",
+      "example": {
+        "zh": "公司决定暂时缩减夜间班次。",
+        "en": "The company decided to temporarily cut night shifts.",
+        "pinyin": "gōng sī jué dìng zàn shí suō jiǎn yè jiān bān cì。"
+      }
+    },
+    {
+      "hanzi": "配套",
+      "pinyin": "pèi tào",
+      "meaning": "supporting; complementary",
+      "hint": "配套措施",
+      "example": {
+        "zh": "接驳车是延长服务时间的配套措施。",
+        "en": "The shuttle is a measure supporting longer opening hours.",
+        "pinyin": "jiē bó chē shì yán cháng fú wù shí jiān de pèi tào cuò shī。"
+      }
+    },
+    {
+      "hanzi": "抵消",
+      "pinyin": "dǐ xiāo",
+      "meaning": "offset",
+      "hint": "抵消节省",
+      "example": {
+        "zh": "延长值班时间的费用抵消了大部分节省。",
+        "en": "Longer staffing hours offset most of the savings.",
+        "pinyin": "yán cháng zhí bān shí jiān de fèi yòng dǐ xiāo le dà bù fen jié shěng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare budget savings against the costs another group now bears.",
+      "lines": [
+        {
+          "chinese": "财务表上说取消班车每月能省两千元。",
+          "english": "The financial table says dropping the shuttle saves 2,000 yuan a month.",
+          "pinyin": "cái wù biǎo shàng shuō qǔ xiāo bān chē měi yuè néng shěng liǎng qiān yuán。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可是夜班员工现在得自己打车，他们的开销算进去了吗？",
+          "english": "Night staff now have to take taxis. Were their expenses counted?",
+          "pinyin": "kě shì yè bān yuán gōng xiàn zài dé zì jǐ dǎ chē， tā men de kāi xiāo suàn jìn qù le ma？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "原来的预算只列单位支出，没有列个人的费用。",
+          "english": "The original budget listed the organization’s expenditure, excluding individual costs.",
+          "pinyin": "yuán lái de yù suàn zhī liè dān wèi zhī chū， méi yǒu liè gè rén de fèi yòng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "这样可能只是把负担转到了职工身上。",
+          "english": "That may just have shifted the burden to staff.",
+          "pinyin": "zhè yàng kě néng zhǐ shì bǎ fù dān zhuǎn dào le zhí gōng shēn shàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我们能分别比较保留班车和发交通补贴的成本吗？",
+          "english": "Can we compare retaining the shuttle against giving a travel allowance?",
+          "pinyin": "wǒ men néng fēn bié bǐ jiào bǎo liú bān chē hé fā jiāo tōng bǔ tiē de chéng běn ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以，还要记录两种方案下有多少人能按时到岗。",
+          "english": "Yes. We should also record how many people arrive on time under each option.",
+          "pinyin": "kě yǐ， hái yào jì lù liǎng zhǒng fāng àn xià yǒu duō shǎo rén néng àn shí dào gǎng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The expense did not disappear",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "某文化中心取消夜间班车，账面每月少花两千元。随后，一些职员因公共汽车已停运，改乘出租车；另一些人则调换班次。中心最初把本单位减少的款项列为全部收益，并未记录员工新增的出行费用。",
+          "english": "A cultural center dropped its night shuttle, cutting its booked outlay by 2,000 yuan each month. Some staff switched to taxis when buses stopped running, while others swapped shifts. At first, the center reported its own reduction as the total benefit and did not record staff members’ added travel expenses.",
+          "pinyin": "mǒu wén huà zhōng xīn qǔ xiāo yè jiān bān chē， zhàng miàn měi yuè shǎo huā liǎng qiān yuán。 suí hòu， yì xiē zhí yuán yīn gōng gòng qì chē yǐ tíng yùn， gǎi chéng chū zū chē； lìng yì xiē rén zé diào huàn bān cì。 zhōng xīn zuì chū bǎ běn dān wèi jiǎn shǎo de kuǎn xiàng liè wèi quán bù shōu yì， bìng wèi jì lù yuán gōng xīn zēng de chū xíng fèi yòng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "复核小组发现，晚班到岗率有所下降。它建议分别汇报单位和员工支出，并对保留班车、发放补贴两种方案作比较。在拿到完整记录以前，小组没有断定哪种方案总成本最低。",
+          "english": "Reviewers found that night-shift attendance had fallen. They recommended reporting the center’s spending and employees’ expenses separately and comparing a shuttle with an allowance. They did not rank the options by total cost until they had fuller records.",
+          "pinyin": "fù hé xiǎo zǔ fā xiàn， wǎn bān dào gǎng lǜ yǒu suǒ xià jiàng。 tā jiàn yì fēn bié huì bào dān wèi hé yuán gōng zhī chū， bìng duì bǎo liú bān chē、 fā fàng bǔ tiē liǎng zhǒng fāng àn zuò bǐ jiào。 zài ná dào wán zhěng jì lù yǐ qián， xiǎo zǔ méi yǒu duàn dìng nǎ zhǒng fāng àn zǒng chéng běn zuì dī。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l9-g1",
+      "title": "开支、支出 and 经费",
+      "formula": "压缩开支 / 记录支出 / 分配经费",
+      "summary": "开支 often refers to ongoing expenses. 支出 is a formal accounting term for amounts spent. 经费 refers to the funds allocated for an activity and may not have been spent yet.",
+      "examples": [
+        {
+          "zh": "活动中心试图压缩日常开支。",
+          "en": "The center tried to reduce day-to-day expenditure.",
+          "pinyin": "huó dòng zhōng xīn shì tú yā suō rì cháng kāi zhī。"
+        },
+        {
+          "zh": "财务部把设备支出单独列出。",
+          "en": "Finance listed equipment expenditure separately.",
+          "pinyin": "cái wù bù bǎ shè bèi zhī chū dān dú liè chū。"
+        },
+        {
+          "zh": "剩余项目经费只够维持三个星期。",
+          "en": "The remaining project funds will last only three weeks.",
+          "pinyin": "shèng yú xiàng mù jīng fèi zhī gòu wéi chí sān gè xīng qī。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l9-g2",
+      "title": "Report who bears the costs",
+      "formula": "给 + group + 增加负担 / 把 + burden + 转到 + group",
+      "summary": "Name the party bearing an added cost. A fall in one set of accounts can coexist with higher spending by another group.",
+      "examples": [
+        {
+          "zh": "新的时间表给晚班人员增加了负担。",
+          "en": "The revised schedule adds to the late shift’s burden.",
+          "pinyin": "xīn de shí jiān biǎo gěi wǎn bān rén yuán zēng jiā le fù dān。"
+        },
+        {
+          "zh": "这样可能只是把负担转到了职工身上。",
+          "en": "That may just have shifted the burden to staff.",
+          "pinyin": "zhè yàng kě néng zhǐ shì bǎ fù dān zhuǎn dào le zhí gōng shēn shàng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l9-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Separate the center’s expenditure from the employees’ extra expenses.",
+      "tokens": [
+        {
+          "zh": "中心的支出",
+          "pinyin": "zhōng xīn de zhī chū"
+        },
+        {
+          "zh": "员工的额外开销",
+          "pinyin": "yuán gōng de é wài kāi xiāo"
+        },
+        {
+          "zh": "把",
+          "pinyin": "bǎ"
+        },
+        {
+          "zh": "和",
+          "pinyin": "hé"
+        },
+        {
+          "zh": "分开统计。",
+          "pinyin": "fēn kāi tǒng jì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The 把 phrase identifies the two quantities to report separately."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l9-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name the funding set aside for the project.",
+      "sentenceBefore": "主管部门同意追加一笔专项",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "经费",
+          "explanation": "经费 is money allocated to a specific activity."
+        },
+        {
+          "text": "开销",
+          "explanation": "开销 refers to expense, not an allocation."
+        },
+        {
+          "text": "报酬",
+          "explanation": "报酬 is pay for work or service."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l9-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which amount fell by 2,000 yuan?",
+      "audioText": "取消班车后，单位每月少花两千元。员工的出行费用还没统计。",
+      "options": [
+        {
+          "text": "员工的出租车费用",
+          "explanation": "Those have not been counted."
+        },
+        {
+          "text": "单位和员工合计的支出",
+          "explanation": "The recording excludes staff costs."
+        },
+        {
+          "text": "单位的班车支出",
+          "explanation": "The amount applies to the organization’s savings."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l9-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain what is missing from the claim of savings.",
+      "speakerLine": "单位少花两千元，总成本总该下降了吧？",
+      "options": [
+        {
+          "text": "无须比较任何方案，只要恢复旧办法。",
+          "explanation": "The overall comparison still needs evidence."
+        },
+        {
+          "text": "还要算员工新增的出行费用，并检查晚班受到多大影响。",
+          "explanation": "Both displaced costs and service effects matter."
+        },
+        {
+          "text": "一定下降了，因为员工的开销不是钱。",
+          "explanation": "Staff spending is still a real cost."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the center’s reported saving, the cost borne by employees, and the comparison still needed. Include the attendance impact.",
+    "expectation": "Aim for 100–150 Chinese characters.",
+    "model": "文化中心取消夜间班车后，每月账面支出减少两千元。不过，部分员工因公交停运而自费打车，晚班到岗率也有所下降。复核小组认为，不能只看单位账面节省，应分别统计中心与员工的支出，再比较恢复班车和发放交通补贴的总成本。在记录补全前，无法判断哪个方案更经济。",
+    "checklist": [
+      "State the reported saving and its scope.",
+      "Preserve the shifted costs and attendance effect.",
+      "Leave the ranking open until both options are compared."
+    ],
+    "source": "某文化中心取消夜间班车，账面每月少花两千元。随后，一些职员因公共汽车已停运，改乘出租车；另一些人则调换班次。中心最初把本单位减少的款项列为全部收益，并未记录员工新增的出行费用。\n\n复核小组发现，晚班到岗率有所下降。它建议分别汇报单位和员工支出，并对保留班车、发放补贴两种方案作比较。在拿到完整记录以前，小组没有断定哪种方案总成本最低。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l9-q1",
+      "prompt": "What did the first budget table omit?",
+      "options": [
+        {
+          "text": "员工新增的出行费用。",
+          "explanation": "The table only recorded the center’s spending."
+        },
+        {
+          "text": "中心原有的班车开支。",
+          "explanation": "Its reduction was measured."
+        },
+        {
+          "text": "班车取消的事实。",
+          "explanation": "The change was the starting point for the calculation."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l9-q2",
+      "prompt": "Which comparison was recommended?",
+      "options": [
+        {
+          "text": "只比较出租车颜色。",
+          "explanation": "The report is about expenses and attendance."
+        },
+        {
+          "text": "只看账面减少的两千元。",
+          "explanation": "That is an incomplete measure."
+        },
+        {
+          "text": "分别记录各方支出，再比较班车与补贴。",
+          "explanation": "This captures who pays under each option."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l9-q3",
+      "prompt": "What decision remained open?",
+      "options": [
+        {
+          "text": "员工是否改乘出租车。",
+          "explanation": "Some employees were recorded doing so."
+        },
+        {
+          "text": "哪种方案总成本最低。",
+          "explanation": "Fuller evidence is needed for that ranking."
+        },
+        {
+          "text": "是否已经取消班车。",
+          "explanation": "The cancellation already happened."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

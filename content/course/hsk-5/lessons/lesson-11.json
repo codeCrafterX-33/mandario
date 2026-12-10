@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 3,
+  "number": 11,
+  "slug": "hsk5-a-delivery-dispute",
+  "title": "A delivery dispute",
+  "chinese": "送错以后怎么办",
+  "pinyin": "sòng cuò yǐ hòu zěn me bàn",
+  "subtitle": "Document a delivery mistake and request a remedy.",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish a loss from compensation.",
+    "Choose between 退换 and 更换.",
+    "Write an evidence-based service request."
+  ],
+  "words": [
+    {
+      "hanzi": "损失",
+      "pinyin": "sǔn shī",
+      "meaning": "loss; damage suffered",
+      "hint": "实际损失",
+      "example": {
+        "zh": "送货延误给店里造成了实际损失。",
+        "en": "The delivery delay caused the shop an actual loss.",
+        "pinyin": "sòng huò yán wù gěi diàn lǐ zào chéng le shí jì sǔn shī。"
+      }
+    },
+    {
+      "hanzi": "赔偿",
+      "pinyin": "péi cháng",
+      "meaning": "compensate for a loss",
+      "hint": "赔偿损失",
+      "example": {
+        "zh": "商家同意赔偿紧急补货的费用。",
+        "en": "The seller agreed to reimburse the cost of urgent restocking.",
+        "pinyin": "shāng jiā tóng yì péi cháng jǐn jí bǔ huò de fèi yòng。"
+      }
+    },
+    {
+      "hanzi": "退换",
+      "pinyin": "tuì huàn",
+      "meaning": "return or exchange goods",
+      "hint": "退换商品",
+      "example": {
+        "zh": "未拆封的商品可以申请退换。",
+        "en": "Unopened items can be submitted for return or exchange.",
+        "pinyin": "wèi chāi fēng de shāng pǐn kě yǐ shēn qǐng tuì huàn。"
+      }
+    },
+    {
+      "hanzi": "更换",
+      "pinyin": "gēng huàn",
+      "meaning": "replace; change out",
+      "hint": "更换零件",
+      "example": {
+        "zh": "技术员只需要更换有裂缝的盖子。",
+        "en": "The technician only needs to replace the cracked lid.",
+        "pinyin": "jì shù yuán zhī xū yào gēng huàn yǒu liè fèng de gài zi。"
+      }
+    },
+    {
+      "hanzi": "耽误",
+      "pinyin": "dān wu",
+      "meaning": "delay; hold up",
+      "hint": "耽误使用",
+      "example": {
+        "zh": "错发的货会耽误周末活动。",
+        "en": "The incorrect shipment will delay the weekend event.",
+        "pinyin": "cuò fā de huò huì dān wù zhōu mò huó dòng。"
+      }
+    },
+    {
+      "hanzi": "证据",
+      "pinyin": "zhèng jù",
+      "meaning": "evidence",
+      "hint": "保留证据",
+      "example": {
+        "zh": "客服请她保留箱子上的标签作为证据。",
+        "en": "Customer service asked her to keep the label as evidence.",
+        "pinyin": "kè fú qǐng tā bǎo liú xiāng zǐ shàng de biāo qiān zuò wéi zhèng jù。"
+      }
+    },
+    {
+      "hanzi": "登记",
+      "pinyin": "dēng jì",
+      "meaning": "register; record",
+      "hint": "登记问题",
+      "example": {
+        "zh": "客服先登记了订单号和到货时间。",
+        "en": "Customer service first recorded the order number and arrival time.",
+        "pinyin": "kè fú xiān dēng jì le dìng dān hào hé dào huò shí jiān。"
+      }
+    },
+    {
+      "hanzi": "损坏",
+      "pinyin": "sǔn huài",
+      "meaning": "damage",
+      "hint": "运输损坏",
+      "example": {
+        "zh": "开箱前就发现外包装已经损坏。",
+        "en": "Damage to the packaging was visible before opening.",
+        "pinyin": "kāi xiāng qián jiù fā xiàn wài bāo zhuāng yǐ jīng sǔn huài。"
+      }
+    },
+    {
+      "hanzi": "退款",
+      "pinyin": "tuì kuǎn",
+      "meaning": "refund",
+      "hint": "申请退款",
+      "example": {
+        "zh": "如果来不及补发，我希望申请退款。",
+        "en": "If there is no time to resend the order, I would like a refund.",
+        "pinyin": "rú guǒ lái bù jí bǔ fā， wǒ xī wàng shēn qǐng tuì kuǎn。"
+      }
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "què rèn",
+      "meaning": "confirm",
+      "hint": "确认型号",
+      "example": {
+        "zh": "补发以前请再次确认型号。",
+        "en": "Please confirm the model again before reshipping.",
+        "pinyin": "bǔ fā yǐ qián qǐng zài cì què rèn xíng hào。"
+      }
+    },
+    {
+      "hanzi": "及时",
+      "pinyin": "jí shí",
+      "meaning": "promptly; in time",
+      "hint": "及时回复",
+      "example": {
+        "zh": "如果能及时回复，我就不必另买。",
+        "en": "If you respond in time, I won’t need to buy elsewhere.",
+        "pinyin": "rú guǒ néng jí shí huí fù， wǒ jiù bú bì lìng mǎi。"
+      }
+    },
+    {
+      "hanzi": "承担",
+      "pinyin": "chéng dān",
+      "meaning": "bear; take responsibility for",
+      "hint": "承担运费",
+      "example": {
+        "zh": "本次退货的运费由商家承担。",
+        "en": "The seller will bear the return shipping cost.",
+        "pinyin": "běn cì tuì huò de yùn fèi yóu shāng jiā chéng dān。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Document a delivery mistake and request a remedy.",
+      "lines": [
+        {
+          "chinese": "我订的是带盖的盒子，收到的却没有盖子。",
+          "english": "I ordered boxes with lids, but the ones delivered have none.",
+          "pinyin": "wǒ dìng de shì dài gài de hé zi， shōu dào de què méi yǒu gài zi。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "请发一下订单号和箱子标签，我们先核对型号。",
+          "english": "Send the order number and the box label so we can check the model.",
+          "pinyin": "qǐng fā yí xià dìng dān hào hé xiāng zǐ biāo qiān， wǒ men xiān hé duì xíng hào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "活动周六开始，周五之前能补发吗？",
+          "english": "The event starts Saturday. Can you get replacements here before Friday?",
+          "pinyin": "huó dòng zhōu liù kāi shǐ， zhōu wǔ zhī qián néng bǔ fā ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "正确型号最早周五下午送到，错发的盒子由我们上门取回。",
+          "english": "The correct model can arrive Friday afternoon at the earliest. We’ll collect the wrong ones.",
+          "pinyin": "zhèng què xíng hào zuì zǎo zhōu wǔ xià wǔ sòng dào， cuò fā de hé zi yóu wǒ men shàng mén qǔ huí。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我接受换货。请发邮件确认送达时间和退货运费。",
+          "english": "I’ll accept an exchange. Please confirm the delivery time and return shipping charges by email.",
+          "pinyin": "nà wǒ jiē shòu huàn huò。 qǐng fā yóu jiàn què rèn sòng dá shí jiān hé tuì huò yùn fèi。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好的，运费由我们承担。",
+          "english": "Certainly. We’ll cover the shipping costs.",
+          "pinyin": "hǎo de， yùn fèi yóu wǒ men chéng dān。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Separate the exchange from the loss",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "活动组收到的盒子与订单型号不符。负责人拍下了标签和商品，联系商家要求尽快换货，同时保留了临时购买替代品的收据。对她来说，换货解决了型号问题，临时采购的费用却没有因此消失。",
+          "english": "An event team received boxes that did not match the model in its order. The coordinator photographed the label and goods, requested a prompt exchange, and kept receipts for substitute goods bought at short notice. An exchange addressed the wrong model, but it did not erase the extra expense.",
+          "pinyin": "huó dòng zǔ shōu dào de hé zi yǔ dìng dān xíng hào bù fú。 fù zé rén pāi xià le biāo qiān hé shāng pǐn， lián xì shāng jiā yāo qiú jǐn kuài huàn huò， tóng shí bǎo liú le lín shí gòu mǎi tì dài pǐn de shōu jù。 duì tā lái shuō， huàn huò jiě jué le xíng hào wèn tí， lín shí cǎi gòu de fèi yòng què méi yǒu yīn cǐ xiāo shī。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "商家查明是仓库拿错了货，把退换时间、运费和补偿金额分别写在邮件里。负责人确认金额后，又请商家说明何时取回错发的盒子。",
+          "english": "The seller found a warehouse picking error and separately recorded the exchange schedule, shipping costs and compensation amount in an email. After confirming the amount, the coordinator asked when the incorrect goods would be collected.",
+          "pinyin": "shāng jiā chá míng shì cāng kù ná cuò le huò， bǎ tuì huàn shí jiān、 yùn fèi hé bǔ cháng jīn é fēn bié xiě zài yóu jiàn lǐ。 fù zé rén què rèn jīn é hòu， yòu qǐng shāng jiā shuō míng hé shí qǔ huí cuò fā de hé zi。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l11-g1",
+      "title": "损失 and 赔偿",
+      "formula": "造成损失 / 赔偿损失",
+      "summary": "损失 names what was lost. 赔偿 names an action taken to make up for it. State the documented loss before asking for compensation.",
+      "examples": [
+        {
+          "zh": "送货延误给店里造成了实际损失。",
+          "en": "The delivery delay caused the shop an actual loss.",
+          "pinyin": "sòng huò yán wù gěi diàn lǐ zào chéng le shí jì sǔn shī。"
+        },
+        {
+          "zh": "商家同意赔偿紧急补货的费用。",
+          "en": "The seller agreed to reimburse the cost of urgent restocking.",
+          "pinyin": "shāng jiā tóng yì péi cháng jǐn jí bǔ huò de fèi yòng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l11-g2",
+      "title": "退换 and 更换",
+      "formula": "申请退换商品 / 更换一个部件",
+      "summary": "退换 covers returning or exchanging a purchase. 更换 is replacing a specific item or part.",
+      "examples": [
+        {
+          "zh": "未拆封的商品可以申请退换。",
+          "en": "Unopened items can be submitted for return or exchange.",
+          "pinyin": "wèi chāi fēng de shāng pǐn kě yǐ shēn qǐng tuì huàn。"
+        },
+        {
+          "zh": "技术员只需要更换有裂缝的盖子。",
+          "en": "The technician only needs to replace the cracked lid.",
+          "pinyin": "jì shù yuán zhī xū yào gēng huàn yǒu liè fèng de gài zi。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l11-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The seller will cover return shipping.",
+      "tokens": [
+        {
+          "zh": "由",
+          "pinyin": "yóu"
+        },
+        {
+          "zh": "承担。",
+          "pinyin": "chéng dān。"
+        },
+        {
+          "zh": "本次退货的运费",
+          "pinyin": "běn cì tuì huò de yùn fèi"
+        },
+        {
+          "zh": "商家",
+          "pinyin": "shāng jiā"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "由 identifies the party bearing the cost."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l11-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name what the customer wants reimbursed.",
+      "sentenceBefore": "延误造成的实际",
+      "sentenceAfter": "包括临时采购的费用。",
+      "options": [
+        {
+          "text": "型号",
+          "explanation": "This is the product model."
+        },
+        {
+          "text": "损失",
+          "explanation": "The noun names what the delay cost the customer."
+        },
+        {
+          "text": "赔偿",
+          "explanation": "This describes a remedy."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l11-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Who pays for return delivery?",
+      "audioText": "盒子由我们上门取回，本次退货的运费不需要顾客承担。",
+      "options": [
+        {
+          "text": "商家",
+          "explanation": "The seller says the customer need not pay."
+        },
+        {
+          "text": "顾客",
+          "explanation": "The speaker explicitly rules this out."
+        },
+        {
+          "text": "活动场地",
+          "explanation": "No venue is assigned that cost."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l11-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Ask for an exchange and preserve the separate expense.",
+      "speakerLine": "商品可以换，问题已经解决了吗？",
+      "options": [
+        {
+          "text": "不用换货，也没有任何费用。",
+          "explanation": "This abandons both open issues."
+        },
+        {
+          "text": "只要有人负责，不必确定时间。",
+          "explanation": "The event makes timing important."
+        },
+        {
+          "text": "请确认换货时间。另外，我保留了临时采购的收据，希望一起核对这项费用。",
+          "explanation": "The reply separates exchange and extra expense."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write a message about the wrong shipment. Mention your evidence, give a delivery deadline and ask who will handle the return.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "您好，我订的是带盖的盒子，今天收到的型号与订单不符。我已拍下箱子标签和商品。活动周六开始，请确认正确型号能否在周五送到，并告知错发商品的取回时间以及退货运费由谁承担。",
+    "checklist": [
+      "Identify the mismatch.",
+      "Name the evidence and deadline.",
+      "Ask for pickup and shipping details."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l11-q1",
+      "prompt": "What evidence identified the incorrect product?",
+      "options": [
+        {
+          "text": "另一个商家的广告。",
+          "explanation": "A different listing is beside the point."
+        },
+        {
+          "text": "订单和收到的商品标签。",
+          "explanation": "The seller could compare the two models."
+        },
+        {
+          "text": "工作人员的班表。",
+          "explanation": "The schedule does not establish the model."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l11-q2",
+      "prompt": "Why did she keep substitute purchase receipts?",
+      "options": [
+        {
+          "text": "为了说明临时采购造成的额外费用。",
+          "explanation": "The receipts record a separate loss."
+        },
+        {
+          "text": "为了更改原订单型号。",
+          "explanation": "They do not change the order."
+        },
+        {
+          "text": "为了证明仓库已完成换货。",
+          "explanation": "They do not prove an exchange."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l11-q3",
+      "prompt": "What information still needed confirmation?",
+      "options": [
+        {
+          "text": "活动在哪个城市举办。",
+          "explanation": "The location was not discussed."
+        },
+        {
+          "text": "顾客最初选了什么颜色。",
+          "explanation": "The disagreement concerned the model."
+        },
+        {
+          "text": "商家何时取回错发的盒子。",
+          "explanation": "The coordinator asked about pickup."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

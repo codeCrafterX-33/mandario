@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 5,
+  "number": 19,
+  "slug": "hsk5-local-craft-new-use",
+  "title": "An old craft with a new use",
+  "chinese": "老手艺也有新用处",
+  "pinyin": "lǎo shǒu yì yě yǒu xīn yòng chu",
+  "subtitle": "Discuss a new use for a craft and describe what the makers chose to keep.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 创造 from 创作.",
+    "Use 何况 and 再说 to add reasons with different emphasis.",
+    "Make a proposal that respects how a craft is taught and credited."
+  ],
+  "words": [
+    {
+      "hanzi": "创造",
+      "pinyin": "chuàng zào",
+      "meaning": "create; bring into being",
+      "hint": "创造用途",
+      "example": {
+        "zh": "师傅为旧工艺创造了新的用途。",
+        "en": "The craftsperson created a new use for an old technique.",
+        "pinyin": "shī fu wèi jiù gōng yì chuàng zào le xīn de yòng tú。"
+      }
+    },
+    {
+      "hanzi": "创作",
+      "pinyin": "chuàng zuò",
+      "meaning": "create a work of art or literature",
+      "hint": "创作作品",
+      "example": {
+        "zh": "学生利用同样的织法创作了一件挂毯。",
+        "en": "Students used the same weave to create a tapestry.",
+        "pinyin": "xué shēng lì yòng tóng yàng de zhī fǎ chuàng zuò le yí jiàn guà tǎn。"
+      }
+    },
+    {
+      "hanzi": "手艺",
+      "pinyin": "shǒu yì",
+      "meaning": "manual skill; craft",
+      "hint": "学习手艺",
+      "example": {
+        "zh": "她跟祖母学习编织的手艺。",
+        "en": "She learned the craft of weaving from her grandmother.",
+        "pinyin": "tā gēn zǔ mǔ xué xí biān zhī de shǒu yì。"
+      }
+    },
+    {
+      "hanzi": "材料",
+      "pinyin": "cái liào",
+      "meaning": "material",
+      "hint": "选用材料",
+      "example": {
+        "zh": "选用材料时也要考虑耐用程度。",
+        "en": "When choosing materials, consider how durable they are.",
+        "pinyin": "xuǎn yòng cái liào shí yě yào kǎo lǜ nài yòng chéng dù。"
+      }
+    },
+    {
+      "hanzi": "传统",
+      "pinyin": "chuán tǒng",
+      "meaning": "tradition; traditional",
+      "hint": "传统织法",
+      "example": {
+        "zh": "老师先介绍了本地的传统织法。",
+        "en": "The teacher first introduced the traditional local weave.",
+        "pinyin": "lǎo shī xiān jiè shào le běn dì de chuán tǒng zhī fǎ。"
+      }
+    },
+    {
+      "hanzi": "图案",
+      "pinyin": "tú àn",
+      "meaning": "pattern; motif",
+      "hint": "几何图案",
+      "example": {
+        "zh": "布边的几何图案保持了原来的样式。",
+        "en": "The geometric motif at the edge kept its original style.",
+        "pinyin": "bù biān de jǐ hé tú àn bǎo chí le yuán lái de yàng shì。"
+      }
+    },
+    {
+      "hanzi": "用途",
+      "pinyin": "yòng tú",
+      "meaning": "purpose; use",
+      "hint": "新的用途",
+      "example": {
+        "zh": "同一种布料可以有多种用途。",
+        "en": "The same fabric can serve many purposes.",
+        "pinyin": "tóng yì zhǒng bù liào kě yǐ yǒu duō zhǒng yòng tú。"
+      }
+    },
+    {
+      "hanzi": "改良",
+      "pinyin": "gǎi liáng",
+      "meaning": "improve or refine",
+      "hint": "改良尺寸",
+      "example": {
+        "zh": "她根据反馈改良了提袋的尺寸。",
+        "en": "She refined the bag’s dimensions after receiving feedback.",
+        "pinyin": "tā gēn jù fǎn kuì gǎi liáng le tí dài de chǐ cùn。"
+      }
+    },
+    {
+      "hanzi": "结实",
+      "pinyin": "jiē shi",
+      "meaning": "sturdy; solid",
+      "hint": "十分结实",
+      "example": {
+        "zh": "这个提手经过测试，非常结实。",
+        "en": "The handle was tested and proved very sturdy.",
+        "pinyin": "zhè ge tí shǒu jīng guò cè shì， fēi cháng jiē shi。"
+      }
+    },
+    {
+      "hanzi": "保留",
+      "pinyin": "bǎo liú",
+      "meaning": "retain",
+      "hint": "保留做法",
+      "example": {
+        "zh": "新设计保留了原有的收边做法。",
+        "en": "The new design kept the traditional method of finishing the edges.",
+        "pinyin": "xīn shè jì bǎo liú le yuán yǒu de shōu biān zuò fǎ。"
+      }
+    },
+    {
+      "hanzi": "何况",
+      "pinyin": "hé kuàng",
+      "meaning": "let alone; all the more since",
+      "hint": "strengthen a reason",
+      "example": {
+        "zh": "老顾客都需要说明，何况第一次来的人。",
+        "en": "Even regulars need an explanation, let alone first-time visitors.",
+        "pinyin": "lǎo gù kè dōu xū yào shuō míng， hé kuàng dì yī cì lái de rén。"
+      }
+    },
+    {
+      "hanzi": "再说",
+      "pinyin": "zài shuō",
+      "meaning": "besides; add another consideration",
+      "hint": "add a reason",
+      "example": {
+        "zh": "尺寸先别定，再说我们还没测试耐用程度。",
+        "en": "Don’t settle on a size yet. Besides, we haven’t tested durability.",
+        "pinyin": "chǐ cùn xiān bié dìng， zài shuō wǒ men hái méi cè shì nài yòng chéng dù。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Discuss a new use for a craft and describe what the makers chose to keep.",
+      "lines": [
+        {
+          "chinese": "我们能不能把旧布改成买菜用的提袋？",
+          "english": "Could we use the old fabric for shopping bags?",
+          "pinyin": "wǒ men néng bu néng bǎ jiù bù gǎi chéng mǎi cài yòng de tí dài？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以试试，边缘还是按师傅教的方法来收。",
+          "english": "We can try, keeping the edge finish as the craftsperson taught it.",
+          "pinyin": "kě yǐ shì shì， biān yuán hái shì àn shī fu jiào de fāng fǎ lái shōu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "图案要不要全部换掉？",
+          "english": "Should we change every pattern?",
+          "pinyin": "tú àn yào bu yào quán bù huàn diào？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先保留一个原有图案，再说，我们还没听完借出样品的人怎么想。",
+          "english": "Keep one original motif. Besides, we haven’t heard everyone who lent samples yet.",
+          "pinyin": "xiān bǎo liú yí gè yuán yǒu tú àn， zài shuō， wǒ men hái méi tīng wán jiè chū yàng pǐn de rén zěn me xiǎng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "提手也要试试。空袋提着都觉得细，何况装满水果。",
+          "english": "Test the handles too. They feel thin even on an empty bag, let alone full of fruit.",
+          "pinyin": "tí shǒu yě yào shì shì。 kōng dài tí zhe dōu jué de xì， hé kuàng zhuāng mǎn shuǐ guǒ。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，我们先做两个样式请大家比较。",
+          "english": "All right. We’ll make two prototypes for people to compare.",
+          "pinyin": "hǎo， wǒ men xiān zuò liǎng gè yàng shì qǐng dà jiā bǐ jiào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "What a new design can keep",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一位师傅教社区学生用旧织法做布袋。学生希望布袋能装日常用品，于是提出加宽袋口、做双层提手。师傅建议先做两个样品，把原有的收边方法和一种图案保留下来，并把它们的来历记在说明卡上。",
+          "english": "A craftsperson taught community students to make bags using an old weaving technique. They wanted bags for everyday items and proposed widening the opening and making double-layer handles. The instructor suggested making two samples, keeping one motif and the original edge finish, and recording their history on a label.",
+          "pinyin": "yí wèi shī fu jiào shè qū xué shēng yòng jiù zhī fǎ zuò bù dài。 xué shēng xī wàng bù dài néng zhuāng rì cháng yòng pǐn， yú shì tí chū jiā kuān dài kǒu、 zuò shuāng céng tí shǒu。 shī fu jiàn yì xiān zuò liǎng gè yàng pǐn， bǎ yuán yǒu de shōu biān fāng fǎ hé yì zhǒng tú àn bǎo liú xià lái， bìng bǎ tā men de lái lì jì zài shuō míng kǎ shàng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "两种样品试用之后，学生发现加宽后的袋口方便，只有加厚后的提手能在装满物品时保持舒适。最终他们更新了尺寸，仍保留师傅教的收边办法，并在展示时说明哪些部分是旧做法，哪些是试用后改的。",
+          "english": "Tests showed that the wider opening was convenient, but only the thicker handles stayed comfortable under a full load. The students changed the dimensions while keeping the edge finish taught by the craftsperson. At the display they explained which parts came from the old method and which changed after testing.",
+          "pinyin": "liǎng zhǒng yàng pǐn shì yòng zhī hòu， xué shēng fà xiàn jiā kuān hòu de dài kǒu fāng biàn， zhǐ yǒu jiā hòu hòu de tí shǒu néng zài zhuāng mǎn wù pǐn shí bǎo chí shū shì。 zuì zhōng tā men gēng xīn le chǐ cùn， réng bǎo liú shī fu jiào de shōu biān bàn fǎ， bìng zài zhǎn shì shí shuō míng nǎ xiē bù fen shì jiù zuò fǎ， nǎ xiē shì shì yòng hòu gǎi de。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l19-g1",
+      "title": "创造 and 创作",
+      "formula": "创造 + use or condition / 创作 + artistic work",
+      "summary": "创造 is broad: it can bring a new use, opportunity or condition into being. 创作 usually describes making a work of art or writing.",
+      "examples": [
+        {
+          "zh": "师傅为旧工艺创造了新的用途。",
+          "en": "The craftsperson created a new use for an old technique.",
+          "pinyin": "shī fu wèi jiù gōng yì chuàng zào le xīn de yòng tú。"
+        },
+        {
+          "zh": "学生利用同样的织法创作了一件挂毯。",
+          "en": "Students used the same weave to create a tapestry.",
+          "pinyin": "xué shēng lì yòng tóng yàng de zhī fǎ chuàng zuò le yí jiàn guà tǎn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l19-g2",
+      "title": "Add a stronger or separate reason",
+      "formula": "A，何况 B / A，再说 B",
+      "summary": "何况 strengthens an argument with a more compelling case. 再说 adds another consideration, which need not be stronger.",
+      "examples": [
+        {
+          "zh": "提手也要试试。空袋提着都觉得细，何况装满水果。",
+          "en": "Test the handles too. They feel thin even on an empty bag, let alone full of fruit.",
+          "pinyin": "tí shǒu yě yào shì shì。 kōng dài tí zhe dōu jué de xì， hé kuàng zhuāng mǎn shuǐ guǒ。"
+        },
+        {
+          "zh": "先保留一个原有图案，再说，我们还没听完借出样品的人怎么想。",
+          "en": "Keep one original motif. Besides, we haven’t heard everyone who lent samples yet.",
+          "pinyin": "xiān bǎo liú yí gè yuán yǒu tú àn， zài shuō， wǒ men hái méi tīng wán jiè chū yàng pǐn de rén zěn me xiǎng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l19-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Even an empty bag feels as though the handles are thin, let alone one filled with fruit.",
+      "tokens": [
+        {
+          "zh": "都觉得细，",
+          "pinyin": "dōu jué de xì，"
+        },
+        {
+          "zh": "装满水果。",
+          "pinyin": "zhuāng mǎn shuǐ guǒ。"
+        },
+        {
+          "zh": "空袋提着",
+          "pinyin": "kōng dài tí zhe"
+        },
+        {
+          "zh": "何况",
+          "pinyin": "hé kuàng"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "何况 moves to the more demanding case."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l19-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Add a separate reason to delay fixing the dimensions.",
+      "sentenceBefore": "样品还没做完，",
+      "sentenceAfter": "我们也需要先听师傅的意见。",
+      "options": [
+        {
+          "text": "因此",
+          "explanation": "It would treat the second need as a result of the first."
+        },
+        {
+          "text": "只要",
+          "explanation": "It introduces a condition, not another reason."
+        },
+        {
+          "text": "再说",
+          "explanation": "It gives an additional reason."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l19-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which part remained unchanged in the final design?",
+      "audioText": "袋口加宽了，提手加厚了。袋边还是按照原来的方法收。",
+      "options": [
+        {
+          "text": "提手厚度",
+          "explanation": "The handles became thicker."
+        },
+        {
+          "text": "收边办法",
+          "explanation": "The fabric edges were finished as before."
+        },
+        {
+          "text": "袋口尺寸",
+          "explanation": "The opening became wider."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l19-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Suggest a way to test a proposal before settling on it.",
+      "speakerLine": "新提手空着提很舒服，可以直接定下来吗？",
+      "options": [
+        {
+          "text": "先装满常见的物品提一段路，再看它是否还是舒服。",
+          "explanation": "This tests the heavier condition it must serve."
+        },
+        {
+          "text": "可以，空袋舒服就一定适合所有重量。",
+          "explanation": "A full load can feel different."
+        },
+        {
+          "text": "把编织方法全改了，不用先试。",
+          "explanation": "A wholesale change does not address the untested handle."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write a note for the display explaining one part of the craft you kept, one improvement you tested, and what the test showed.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "这个布袋保留了师傅教的收边方法和原有图案。为了方便装日常用品，我们试做了两种袋口和提手。试用发现，加宽袋口容易取放物品，加厚提手在袋子装满时也舒服，因此最后采用了这两项改动。",
+    "checklist": [
+      "Identify what was kept and who taught it.",
+      "Give a practical reason for a tested change.",
+      "Describe what testing showed."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l19-q1",
+      "prompt": "Why did students propose different dimensions?",
+      "options": [
+        {
+          "text": "希望原有工艺完全消失。",
+          "explanation": "They wanted to retain some of it."
+        },
+        {
+          "text": "师傅不愿意介绍旧做法。",
+          "explanation": "The craftsperson taught the technique."
+        },
+        {
+          "text": "希望布袋更适合装日常用品。",
+          "explanation": "Practical use drove the proposed change."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l19-q2",
+      "prompt": "What did they record on the label?",
+      "options": [
+        {
+          "text": "还没测量过的售卖价格。",
+          "explanation": "No sales price was decided."
+        },
+        {
+          "text": "保留下来的做法与图案的来历。",
+          "explanation": "The label explains provenance."
+        },
+        {
+          "text": "每个学生的家庭住址。",
+          "explanation": "The display concerned the craft."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l19-q3",
+      "prompt": "What did trying the samples show?",
+      "options": [
+        {
+          "text": "加厚提手在装满时仍舒服。",
+          "explanation": "The difference appeared under load."
+        },
+        {
+          "text": "所有提手都一样。",
+          "explanation": "Testing distinguished the prototypes."
+        },
+        {
+          "text": "加宽袋口完全没用。",
+          "explanation": "The wider opening was found convenient."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

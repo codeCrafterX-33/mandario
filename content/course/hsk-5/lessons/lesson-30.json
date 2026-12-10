@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 8,
+  "number": 30,
+  "slug": "hsk5-an-apology-with-action",
+  "title": "An apology with action",
+  "chinese": "道歉之后怎么做",
+  "pinyin": "dào qiàn zhī hòu zěn me zuò",
+  "subtitle": "Turn an apology into a specific correction and an agreed follow-up.",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 承认 from 认可.",
+    "Use 既然…就… to act on an accepted fact.",
+    "Write an apology that names the impact and the next step."
+  ],
+  "words": [
+    {
+      "hanzi": "承认",
+      "pinyin": "chéng rèn",
+      "meaning": "acknowledge; admit",
+      "hint": "承认错误",
+      "example": {
+        "zh": "她承认把错误时间发给了同事。",
+        "en": "She admitted sending colleagues the wrong time.",
+        "pinyin": "tā chéng rèn bǎ cuò wù shí jiān fā gěi le tóng shì。"
+      }
+    },
+    {
+      "hanzi": "认可",
+      "pinyin": "rèn kě",
+      "meaning": "approve; accept as appropriate",
+      "hint": "认可方案",
+      "example": {
+        "zh": "小组认可了新的通知流程。",
+        "en": "The group approved the new notification process.",
+        "pinyin": "xiǎo zǔ rèn kě le xīn de tōng zhī liú chéng。"
+      }
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dào qiàn",
+      "meaning": "apologize",
+      "hint": "向大家道歉",
+      "example": {
+        "zh": "他向受到影响的同伴道歉。",
+        "en": "He apologized to the teammates affected.",
+        "pinyin": "tā xiàng shòu dào yǐng xiǎng de tóng bàn dào qiàn。"
+      }
+    },
+    {
+      "hanzi": "责任",
+      "pinyin": "zé rèn",
+      "meaning": "responsibility",
+      "hint": "承担责任",
+      "example": {
+        "zh": "她表示愿意承担这次失误的责任。",
+        "en": "She said she was willing to take responsibility for the mistake.",
+        "pinyin": "tā biǎo shì yuàn yì chéng dān zhè cì shī wù de zé rèn。"
+      }
+    },
+    {
+      "hanzi": "补救",
+      "pinyin": "bǔ jiù",
+      "meaning": "remedy; make up for harm",
+      "hint": "补救办法",
+      "example": {
+        "zh": "工作人员商量了一个补救办法。",
+        "en": "Staff discussed a way to remedy the problem.",
+        "pinyin": "gōng zuò rén yuán shāng liáng le yí gè bǔ jiù bàn fǎ。"
+      }
+    },
+    {
+      "hanzi": "耽误",
+      "pinyin": "dān wu",
+      "meaning": "delay; hold up",
+      "hint": "耽误行程",
+      "example": {
+        "zh": "错误通知耽误了两位访客的行程。",
+        "en": "The incorrect notice held up two visitors.",
+        "pinyin": "cuò wù tōng zhī dān wù le liǎng wèi fǎng kè de xíng chéng。"
+      }
+    },
+    {
+      "hanzi": "核对",
+      "pinyin": "hé duì",
+      "meaning": "check against another source",
+      "hint": "核对时间",
+      "example": {
+        "zh": "下次发通知前，应该请同事一起核对时间。",
+        "en": "Next time, check the time with a colleague before sending the notice.",
+        "pinyin": "xià cì fā tōng zhī qián， yīng gāi qǐng tóng shì yì qǐ hé duì shí jiān。"
+      }
+    },
+    {
+      "hanzi": "重新",
+      "pinyin": "chóng xīn",
+      "meaning": "again; do over",
+      "hint": "重新发送",
+      "example": {
+        "zh": "他把正确的安排重新发送了一遍。",
+        "en": "He sent the correct arrangements again.",
+        "pinyin": "tā bǎ zhèng què de ān pái chóng xīn fā sòng le yí biàn。"
+      }
+    },
+    {
+      "hanzi": "纠正",
+      "pinyin": "jiū zhèng",
+      "meaning": "correct",
+      "hint": "及时纠正",
+      "example": {
+        "zh": "发现错误后，他及时纠正了日历里的日期。",
+        "en": "He corrected the calendar date as soon as he noticed the mistake.",
+        "pinyin": "fā xiàn cuò wù hòu， tā jí shí jiū zhèng le rì lì lǐ de rì qī。"
+      }
+    },
+    {
+      "hanzi": "提醒",
+      "pinyin": "tí xǐng",
+      "meaning": "remind; alert",
+      "hint": "提醒对方",
+      "example": {
+        "zh": "如果内容有变，请提醒已经报名的人。",
+        "en": "Alert those who have signed up if the plans change.",
+        "pinyin": "rú guǒ nèi róng yǒu biàn， qǐng tí xǐng yǐ jīng bào míng de rén。"
+      }
+    },
+    {
+      "hanzi": "诚恳",
+      "pinyin": "chéng kěn",
+      "meaning": "sincere",
+      "hint": "诚恳道歉",
+      "example": {
+        "zh": "她诚恳地道歉，并给出了具体时间。",
+        "en": "She apologized sincerely and gave a specific time.",
+        "pinyin": "tā chéng kěn dì dào qiàn， bìng gěi chū le jù tǐ shí jiān。"
+      }
+    },
+    {
+      "hanzi": "既然",
+      "pinyin": "jì rán",
+      "meaning": "given that; since",
+      "hint": "既然已经确认",
+      "example": {
+        "zh": "既然已经确认了新时间，就把更正发给大家。",
+        "en": "Since the new time is confirmed, send the correction to everyone.",
+        "pinyin": "jì rán yǐ jīng què rèn le xīn shí jiān， jiù bǎ gēng zhèng fā gěi dà jiā。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Turn an apology into a specific correction and an agreed follow-up.",
+      "lines": [
+        {
+          "chinese": "你发的通知说星期五开会，我们在门口等了一个小时。",
+          "english": "Your notice said the meeting was Friday. We waited outside for an hour.",
+          "pinyin": "nǐ fā de tōng zhī shuō xīng qī wǔ kāi huì， wǒ men zài mén kǒu děng le yí gè xiǎo shí。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "是我把旧时间发出去了，对不起，耽误了你们。",
+          "english": "I sent the old time. I’m sorry for delaying you.",
+          "pinyin": "shì wǒ bǎ jiù shí jiān fā chū qù le， duì bù qǐ， dān wù le nǐ men。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "现在能确定正确的时间吗？",
+          "english": "Can you give us the correct time now?",
+          "pinyin": "xiàn zài néng què dìng zhèng què de shí jiān ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我刚和负责人核对过，是下周一上午十点。",
+          "english": "I just checked with the organizer. It’s 10 a.m. next Monday.",
+          "pinyin": "wǒ gāng hé fù zé rén hé duì guò， shì xià zhōu yī shàng wǔ shí diǎn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "还有几个人没来，可能不知道有变。",
+          "english": "A few people didn’t come and may not know there’s a change.",
+          "pinyin": "hái yǒu jǐ gè rén méi lái， kě néng bù zhī dào yǒu biàn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "既然新时间已经确定，我就给所有报名者发更正，再逐个确认。",
+          "english": "Since it’s confirmed, I’ll send the correction to all registrants and check they’ve received it.",
+          "pinyin": "jì rán xīn shí jiān yǐ jīng què dìng， wǒ jiù gěi suǒ yǒu bào míng zhě fā gēng zhèng， zài zhú gè què rèn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "After the wrong notice",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一个志愿小组误发了旧活动时间，两位报名者因此白跑一趟。发通知的同学一开始只在群里说了声抱歉，没有告诉大家正确时间，也没有确认未到场者能否看到消息。后来小组请他把已核实的新时间单独发给每位报名者，并标明之前的通知无效。",
+          "english": "A volunteer group mistakenly sent an old event time, causing two registrants to make a wasted trip. The sender initially apologized in the group chat without giving the correct time or checking whether absent registrants could see it. The group then had him send the verified time directly to every registrant, marking the earlier notice invalid.",
+          "pinyin": "yí gè zhì yuàn xiǎo zǔ wù fā le jiù huó dòng shí jiān， liǎng wèi bào míng zhě yīn cǐ bái pǎo yí tàng。 fā tōng zhī de tóng xué yì kāi shǐ zhī zài qún lǐ shuō le shēng bào qiàn， méi yǒu gào sù dà jiā zhèng què shí jiān， yě méi yǒu què rèn wèi dào chǎng zhě néng fǒu kàn dào xiāo xī。 hòu lái xiǎo zǔ qǐng tā bǎ yǐ hé shí de xīn shí jiān dān dú fā gěi měi wèi bào míng zhě， bìng biāo míng zhī qián de tōng zhī wú xiào。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "两位赶来的报名者认可这项补救办法。小组还决定，下次通知由两人核对日期和场地后再发送，并请收到更正的人回复确认。",
+          "english": "The two people who had made the trip approved the remedy. The group decided that two people would check the date and venue of future notices before sending them and asked recipients to acknowledge the correction.",
+          "pinyin": "liǎng wèi gǎn lái de bào míng zhě rèn kě zhè xiàng bǔ jiù bàn fǎ。 xiǎo zǔ hái jué dìng， xià cì tōng zhī yóu liǎng rén hé duì rì qī hé chǎng dì hòu zài fā sòng， bìng qǐng shōu dào gēng zhèng de rén huí fù què rèn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l30-g1",
+      "title": "承认 and 认可",
+      "formula": "承认错误 / 认可办法",
+      "summary": "承认 is acknowledging that something happened or is true, often a mistake. 认可 is approving or accepting a proposal or result.",
+      "examples": [
+        {
+          "zh": "她承认把错误时间发给了同事。",
+          "en": "She admitted sending colleagues the wrong time.",
+          "pinyin": "tā chéng rèn bǎ cuò wù shí jiān fā gěi le tóng shì。"
+        },
+        {
+          "zh": "小组认可了新的通知流程。",
+          "en": "The group approved the new notification process.",
+          "pinyin": "xiǎo zǔ rèn kě le xīn de tōng zhī liú chéng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l30-g2",
+      "title": "Move from an accepted fact to action",
+      "formula": "既然 + established situation，就 + response",
+      "summary": "The first clause presents a fact the speakers accept. The second draws out what they should now do.",
+      "examples": [
+        {
+          "zh": "既然已经确认了新时间，就把更正发给大家。",
+          "en": "Since the new time is confirmed, send the correction to everyone.",
+          "pinyin": "jì rán yǐ jīng què rèn le xīn shí jiān， jiù bǎ gēng zhèng fā gěi dà jiā。"
+        },
+        {
+          "zh": "既然新时间已经确定，我就给所有报名者发更正，再逐个确认。",
+          "en": "Since it’s confirmed, I’ll send the correction to all registrants and check they’ve received it.",
+          "pinyin": "jì rán xīn shí jiān yǐ jīng què dìng， wǒ jiù gěi suǒ yǒu bào míng zhě fā gēng zhèng， zài zhú gè què rèn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l30-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Since the new time is confirmed, send the correction to everyone.",
+      "tokens": [
+        {
+          "zh": "已经确认了新时间，",
+          "pinyin": "yǐ jīng què rèn le xīn shí jiān，"
+        },
+        {
+          "zh": "把更正",
+          "pinyin": "bǎ gēng zhèng"
+        },
+        {
+          "zh": "既然",
+          "pinyin": "jì rán"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "发给大家。",
+          "pinyin": "fā gěi dà jiā。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The verified fact is the basis for the next action."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l30-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for admitting that you made a mistake.",
+      "sentenceBefore": "我必须",
+      "sentenceAfter": "，旧通知是我发错的。",
+      "options": [
+        {
+          "text": "承认",
+          "explanation": "The speaker acknowledges an error."
+        },
+        {
+          "text": "认可",
+          "explanation": "It means approve something."
+        },
+        {
+          "text": "提醒",
+          "explanation": "It means alert someone else."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l30-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "When will the meeting take place?",
+      "audioText": "星期五的通知发错了，正确时间是下周一上午十点。",
+      "options": [
+        {
+          "text": "本周五上午十点",
+          "explanation": "Friday was the error."
+        },
+        {
+          "text": "下周一下午十点",
+          "explanation": "The time is in the morning."
+        },
+        {
+          "text": "下周一上午十点",
+          "explanation": "This is the corrected time."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l30-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Give a concrete correction to someone affected.",
+      "speakerLine": "我已经按照旧时间到场了，接下来怎么办？",
+      "options": [
+        {
+          "text": "旧通知不用改。",
+          "explanation": "The old time was wrong."
+        },
+        {
+          "text": "对不起，正确时间是周一十点。我给你单独发更正，并确认你收到了。",
+          "explanation": "The reply apologizes, supplies the new time and follows through."
+        },
+        {
+          "text": "抱歉，但大家自己猜下次是哪天吧。",
+          "explanation": "It leaves the same uncertainty."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write an apology for a wrong meeting time. Acknowledge the impact, state the corrected time and explain how you will reach everyone.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "对不起，我误发了星期五的旧通知，耽误了已经到场的同学。正确时间是下周一上午十点，原通知无效。我会把更正分别发给每一位报名者，请收到后回复确认，下次发送前也会请同伴核对。",
+    "checklist": [
+      "Acknowledge responsibility and impact.",
+      "Specify the corrected time.",
+      "Give a concrete communication and prevention step."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l30-q1",
+      "prompt": "What was missing from the initial apology?",
+      "options": [
+        {
+          "text": "没有给出正确时间，也没确认谁收到更正。",
+          "explanation": "The apology did not solve the communication problem."
+        },
+        {
+          "text": "没有说具体是谁报名。",
+          "explanation": "Names were not the problem."
+        },
+        {
+          "text": "没有提供场地照片。",
+          "explanation": "A photo would not correct the time."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l30-q2",
+      "prompt": "What did the group do about the old notice?",
+      "options": [
+        {
+          "text": "继续把它作为唯一依据。",
+          "explanation": "They replaced it."
+        },
+        {
+          "text": "让新报名者自由选择两个时间。",
+          "explanation": "There was one corrected time."
+        },
+        {
+          "text": "明确标出旧通知无效。",
+          "explanation": "Recipients needed to know which time to use."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l30-q3",
+      "prompt": "What process would help next time?",
+      "options": [
+        {
+          "text": "不再允许别人确认。",
+          "explanation": "Recipients were asked to acknowledge updates."
+        },
+        {
+          "text": "发送前由两人核对日期和场地。",
+          "explanation": "The group added a check before publication."
+        },
+        {
+          "text": "让同一个人不再看日期。",
+          "explanation": "That would not catch the error."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

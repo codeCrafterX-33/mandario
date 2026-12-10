@@ -1,5 +1,5 @@
 /**
- * Upload neural Mandarin MP3s for course tracks (`elementary-1`, `hsk-1`)
+ * Upload neural Mandarin MP3s for course tracks
  * to Cloudinary (`resource_type: "video"`, public CDN delivery) and update
  * each track's `audio-manifest.json` with their `secure_url`s.
  *
@@ -26,6 +26,13 @@ if (!cloud || !key || !secret) {
 }
 
 const TRACK_CONFIGS = {
+  ...Object.fromEntries(['hsk-5', 'hsk-6'].map(trackId => [trackId, {
+    manifestPath: `content/course/${trackId}/audio-manifest.json`,
+    audioDir: `public/audio/${trackId}`,
+    localPrefix: `/audio/${trackId}/`,
+    cloudFolder: `mandario/course-audio/${trackId}`,
+    checkpointPath: `tmp/${trackId.replace('-', '')}-audio-cloudinary-checkpoint.json`,
+  }])),
   'hsk-4': {
     manifestPath: 'content/course/hsk-4/audio-manifest.json',
     audioDir: 'public/audio/hsk-4', localPrefix: '/audio/hsk-4/',

@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 5,
+  "number": 17,
+  "slug": "hsk5-a-small-exhibition",
+  "title": "A small exhibition",
+  "chinese": "一个小展览的来历",
+  "pinyin": "yí gè xiǎo zhǎn lǎn de lái lì",
+  "subtitle": "Explain how a collection of everyday objects became a neighborhood exhibition.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 展览 from 陈列.",
+    "Describe a change with 从…转变为….",
+    "Write a label that keeps what is known separate from what is uncertain."
+  ],
+  "words": [
+    {
+      "hanzi": "展览",
+      "pinyin": "zhǎn lǎn",
+      "meaning": "exhibition; exhibit publicly",
+      "hint": "小型展览",
+      "example": {
+        "zh": "社区在周末举办了一场小型展览。",
+        "en": "The community held a small exhibition on the weekend.",
+        "pinyin": "shè qū zài zhōu mò jǔ bàn le yì chǎng xiǎo xíng zhǎn lǎn。"
+      }
+    },
+    {
+      "hanzi": "陈列",
+      "pinyin": "chén liè",
+      "meaning": "display; arrange for viewing",
+      "hint": "分组陈列",
+      "example": {
+        "zh": "他们把钥匙和手写标签分组陈列。",
+        "en": "They displayed the keys and handwritten labels in groups.",
+        "pinyin": "tā men bǎ yào shi hé shǒu xiě biāo qiān fēn zǔ chén liè。"
+      }
+    },
+    {
+      "hanzi": "物品",
+      "pinyin": "wù pǐn",
+      "meaning": "object; item",
+      "hint": "日常物品",
+      "example": {
+        "zh": "居民带来了几件以前常用的物品。",
+        "en": "Residents brought a few objects they used to use.",
+        "pinyin": "jū mín dài lái le jǐ jiàn yǐ qián cháng yòng de wù pǐn。"
+      }
+    },
+    {
+      "hanzi": "年代",
+      "pinyin": "nián dài",
+      "meaning": "era; period",
+      "hint": "使用年代",
+      "example": {
+        "zh": "这张纸条的使用年代还不清楚。",
+        "en": "It’s unclear when this slip of paper was used.",
+        "pinyin": "zhè zhāng zhǐ tiáo de shǐ yòng nián dài hái bù qīng chǔ。"
+      }
+    },
+    {
+      "hanzi": "来源",
+      "pinyin": "lái yuán",
+      "meaning": "origin; source",
+      "hint": "记录来源",
+      "example": {
+        "zh": "志愿者负责记录每件物品的来源。",
+        "en": "Volunteers record the provenance of each object.",
+        "pinyin": "zhì yuàn zhě fù zé jì lù měi jiàn wù pǐn de lái yuán。"
+      }
+    },
+    {
+      "hanzi": "收藏",
+      "pinyin": "shōu cáng",
+      "meaning": "collect; keep in a collection",
+      "hint": "多年收藏",
+      "example": {
+        "zh": "这把钥匙来自一位居民的多年收藏。",
+        "en": "This key comes from a collection a resident has kept for years.",
+        "pinyin": "zhè bǎ yào shi lái zì yí wèi jū mín de duō nián shōu cáng。"
+      }
+    },
+    {
+      "hanzi": "转变",
+      "pinyin": "zhuǎn biàn",
+      "meaning": "turn into; transform",
+      "hint": "从记录转变为展览",
+      "example": {
+        "zh": "这项活动从收集资料转变为公开展览。",
+        "en": "The activity grew from collecting information into a public exhibition.",
+        "pinyin": "zhè xiàng huó dòng cóng shōu jí zī liào zhuǎn biàn wèi gōng kāi zhǎn lǎn。"
+      }
+    },
+    {
+      "hanzi": "展品",
+      "pinyin": "zhǎn pǐn",
+      "meaning": "exhibit; displayed object",
+      "hint": "展品说明",
+      "example": {
+        "zh": "每件展品旁边都有一张说明卡。",
+        "en": "There is a label next to each exhibit.",
+        "pinyin": "měi jiàn zhǎn pǐn páng biān dōu yǒu yì zhāng shuō míng kǎ。"
+      }
+    },
+    {
+      "hanzi": "修复",
+      "pinyin": "xiū fù",
+      "meaning": "restore; repair",
+      "hint": "修复损坏部分",
+      "example": {
+        "zh": "准备陈列前，他们修复了展台的损坏部分。",
+        "en": "They repaired the display stand before setting out the objects.",
+        "pinyin": "zhǔn bèi chén liè qián， tā men xiū fù le zhǎn tái de sǔn huài bù fen。"
+      }
+    },
+    {
+      "hanzi": "统一",
+      "pinyin": "tǒng yī",
+      "meaning": "make uniform",
+      "hint": "统一格式",
+      "example": {
+        "zh": "所有说明卡都用了统一的格式。",
+        "en": "All labels use the same format.",
+        "pinyin": "suǒ yǒu shuō míng kǎ dōu yòng le tǒng yī de gé shì。"
+      }
+    },
+    {
+      "hanzi": "贡献",
+      "pinyin": "gòng xiàn",
+      "meaning": "contribute; contribution",
+      "hint": "贡献材料",
+      "example": {
+        "zh": "不少居民为这次展览贡献了照片。",
+        "en": "Many residents contributed photographs to the exhibition.",
+        "pinyin": "bù shǎo jū mín wèi zhè cì zhǎn lǎn gòng xiàn le zhào piàn。"
+      }
+    },
+    {
+      "hanzi": "纪念",
+      "pinyin": "jì niàn",
+      "meaning": "commemorate; remember",
+      "hint": "纪念旧邮局",
+      "example": {
+        "zh": "展览的一部分是为了纪念旧邮局。",
+        "en": "Part of the exhibition commemorates the old post office.",
+        "pinyin": "zhǎn lǎn de yí bù fen shì wèi le jì niàn jiù yóu jú。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Explain how a collection of everyday objects became a neighborhood exhibition.",
+      "lines": [
+        {
+          "chinese": "原来只请居民带旧东西，为什么后来办成了展览？",
+          "english": "Originally we just asked residents to bring old objects. Why did it become an exhibition?",
+          "pinyin": "yuán lái zhī qǐng jū mín dài jiù dōng xī， wèi shén me hòu lái bàn chéng le zhǎn lǎn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "因为有人愿意讲这些东西的来历，大家想把故事也留下。",
+          "english": "People wanted to tell the stories behind them, and the group wanted to preserve those stories.",
+          "pinyin": "yīn wèi yǒu rén yuàn yì jiǎng zhè xiē dōng xī de lái lì， dà jiā xiǎng bǎ gù shì yě liú xià。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "这把钥匙的年代确定吗？",
+          "english": "Do we know when this key was used?",
+          "pinyin": "zhè bǎ yào shi de nián dài què dìng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "知道是旧邮局用过的，具体年份还要查。",
+          "english": "We know the old post office used it, but the exact years need checking.",
+          "pinyin": "zhī dào shì jiù yóu jú yòng guò de， jù tǐ nián fèn hái yào chá。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那就把已知的写在标签上，再注明年代未确认。",
+          "english": "Put the known facts on the label and mark the date as unconfirmed.",
+          "pinyin": "nà jiù bǎ yǐ zhī de xiě zài biāo qiān shàng， zài zhù míng nián dài wèi què rèn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，钥匙和借出人的照片放在一起陈列。",
+          "english": "Good. We will display the key alongside the lender’s photograph.",
+          "pinyin": "hǎo， yào shi hé jiè chū rén de zhào piàn fàng zài yì qǐ chén liè。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A label that grows with the evidence",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "筹备小组最初想把居民借来的旧物分类拍照。讨论时，大家发现同一件东西常常有不一样的讲法。例如，有人记得一把钥匙用来开邮局的侧门，却没人能确定它从哪一年开始使用。小组决定举办展览，同时如实记录每件物品的来源和仍有疑问的细节。",
+          "english": "The team originally planned to photograph borrowed objects by category. In discussion, they found that accounts of the same object often differed. Someone remembered that a key opened the side door of the post office, but no one could date its first use. The group decided to hold an exhibition and accurately record both provenance and open questions.",
+          "pinyin": "chóu bèi xiǎo zǔ zuì chū xiǎng bǎ jū mín jiè lái de jiù wù fēn lèi pāi zhào。 tǎo lùn shí， dà jiā fā xiàn tóng yí jiàn dōng xī cháng cháng yǒu bù yí yàng de jiǎng fǎ。 lì rú， yǒu rén jì de yì bǎ yào shi yòng lái kāi yóu jú de cè mén， què méi rén néng què dìng tā cóng nǎ yì nián kāi shǐ shǐ yòng。 xiǎo zǔ jué dìng jǔ bàn zhǎn lǎn， tóng shí rú shí jì lù měi jiàn wù pǐn de lái yuán hé réng yǒu yí wèn de xì jié。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "展览开幕后，一位参观者带来一张带日期的照片，照片上的门锁与钥匙配套。小组把这条线索加在说明卡上，但仍未把拍照日期当成钥匙首次使用的年份。",
+          "english": "After the opening, a visitor brought a dated photo showing a lock matching the key. The team added this clue to the label without treating the photo’s date as the year the key first came into use.",
+          "pinyin": "zhǎn lǎn kāi mù hòu， yí wèi cān guān zhě dài lái yì zhāng dài rì qī de zhào piàn， zhào piàn shàng de mén suǒ yǔ yào shi pèi tào。 xiǎo zǔ bǎ zhè tiáo xiàn suǒ jiā zài shuō míng kǎ shàng， dàn réng wèi bǎ pāi zhào rì qī dàng chéng yào shi shǒu cì shǐ yòng de nián fèn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l17-g1",
+      "title": "展览 and 陈列",
+      "formula": "举办展览 / 陈列展品",
+      "summary": "展览 names the public event or act of exhibiting. 陈列 focuses on the arrangement of items for viewing.",
+      "examples": [
+        {
+          "zh": "社区在周末举办了一场小型展览。",
+          "en": "The community held a small exhibition on the weekend.",
+          "pinyin": "shè qū zài zhōu mò jǔ bàn le yì chǎng xiǎo xíng zhǎn lǎn。"
+        },
+        {
+          "zh": "他们把钥匙和手写标签分组陈列。",
+          "en": "They displayed the keys and handwritten labels in groups.",
+          "pinyin": "tā men bǎ yào shi hé shǒu xiě biāo qiān fēn zǔ chén liè。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l17-g2",
+      "title": "Describe a transformation",
+      "formula": "从 + initial form + 转变为 + new form",
+      "summary": "Name the initial activity and what it became. This is more precise than saying that something changed.",
+      "examples": [
+        {
+          "zh": "这项活动从收集资料转变为公开展览。",
+          "en": "The activity grew from collecting information into a public exhibition.",
+          "pinyin": "zhè xiàng huó dòng cóng shōu jí zī liào zhuǎn biàn wèi gōng kāi zhǎn lǎn。"
+        },
+        {
+          "zh": "原来只请居民带旧东西，为什么后来办成了展览？",
+          "en": "Originally we just asked residents to bring old objects. Why did it become an exhibition?",
+          "pinyin": "yuán lái zhī qǐng jū mín dài jiù dōng xī， wèi shén me hòu lái bàn chéng le zhǎn lǎn？"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l17-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The activity grew from collecting information into a public exhibition.",
+      "tokens": [
+        {
+          "zh": "从收集资料",
+          "pinyin": "cóng shōu jí zī liào"
+        },
+        {
+          "zh": "公开展览。",
+          "pinyin": "gōng kāi zhǎn lǎn。"
+        },
+        {
+          "zh": "这项活动",
+          "pinyin": "zhè xiàng huó dòng"
+        },
+        {
+          "zh": "转变为",
+          "pinyin": "zhuǎn biàn wèi"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "从 names the starting point. 转变为 introduces the outcome."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l17-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for arranging particular objects for viewing.",
+      "sentenceBefore": "志愿者先把不同年代的照片分别",
+      "sentenceAfter": "在两个展台上。",
+      "options": [
+        {
+          "text": "纪念",
+          "explanation": "It states a purpose of remembering, not the arrangement."
+        },
+        {
+          "text": "陈列",
+          "explanation": "It describes arranging the photographs."
+        },
+        {
+          "text": "收藏",
+          "explanation": "It means keeping items in a collection, not setting them out for viewing."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l17-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What is known about the key?",
+      "audioText": "我们只知道这把钥匙在旧邮局用过，还没确定是哪一年开始使用的。",
+      "options": [
+        {
+          "text": "它在旧邮局用过。",
+          "explanation": "The institution is known, but the first year is unclear."
+        },
+        {
+          "text": "它一定是某一年制作的。",
+          "explanation": "No year was established."
+        },
+        {
+          "text": "它从未有人使用。",
+          "explanation": "The recording says it was used."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l17-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Update the label without guessing the key’s first year.",
+      "speakerLine": "这张照片拍于一九八五年，能写钥匙一九八五年开始用吗？",
+      "options": [
+        {
+          "text": "可以，照片日期就是所有物品的使用起点。",
+          "explanation": "The image does not establish first use."
+        },
+        {
+          "text": "不必记录照片，因为只有口述才有价值。",
+          "explanation": "The photo is a relevant clue."
+        },
+        {
+          "text": "先写照片的日期，说明钥匙的首次使用年份尚未确定。",
+          "explanation": "That separates the dated image from the uncertain first use."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write a label for the post-office key. Identify its likely use and the dated photo, then say what remains uncertain.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "这把钥匙由一位居民借出，据回忆曾用于旧邮局的侧门。展览开幕后，一位参观者提供了一张带日期的照片，照片上的门锁与钥匙配套。这为研究钥匙的来历提供了线索，首次使用年份仍未确定。",
+    "checklist": [
+      "Name the object and original source.",
+      "Describe the new evidence accurately.",
+      "Keep the first-use date open."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l17-q1",
+      "prompt": "What was the initial plan?",
+      "options": [
+        {
+          "text": "把所有旧物收进仓库。",
+          "explanation": "They wanted to document the objects."
+        },
+        {
+          "text": "把借来的旧物分类拍照。",
+          "explanation": "The original step was photographic documentation."
+        },
+        {
+          "text": "先举办大型售卖会。",
+          "explanation": "No sale was proposed."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l17-q2",
+      "prompt": "What caused the plan to grow?",
+      "options": [
+        {
+          "text": "旧物引出了居民想保存的故事。",
+          "explanation": "Different accounts gave a reason to document more than the pictures."
+        },
+        {
+          "text": "所有说明都由同一个人写完了。",
+          "explanation": "The stories came from different people."
+        },
+        {
+          "text": "照片完全没拍成功。",
+          "explanation": "The first approach was expanded, not reported as failing."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l17-q3",
+      "prompt": "How did the group treat the dated photograph?",
+      "options": [
+        {
+          "text": "删除原来所有的来源记录。",
+          "explanation": "The previous evidence remained."
+        },
+        {
+          "text": "立即改成确定的制作日期。",
+          "explanation": "No manufacturing date was established."
+        },
+        {
+          "text": "加入线索，但不推定首次使用年份。",
+          "explanation": "The photograph was useful within its limits."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

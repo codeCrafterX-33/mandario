@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 7,
+  "number": 28,
+  "slug": "hsk6-retelling-an-oral-history",
+  "title": "Retelling an oral history",
+  "chinese": "口述历史怎样转述",
+  "pinyin": "kǒu shù lì shǐ zěn yàng zhuǎn shù",
+  "subtitle": "Prepare a short account of an interview without substituting your own certainty for the speaker’s.",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 转述、复述 and 概述.",
+    "Preserve attribution and uncertainty when shortening an oral account.",
+    "Summarize the editorial process and identify what still needs a direct record."
+  ],
+  "words": [
+    {
+      "hanzi": "转述",
+      "pinyin": "zhuǎn shù",
+      "meaning": "report another person’s words",
+      "hint": "转述回忆",
+      "example": {
+        "zh": "学生用自己的话转述了受访者的回忆。",
+        "en": "The student reported the interviewee’s recollection in her own words.",
+        "pinyin": "xué shēng yòng zì jǐ de huà zhuǎn shù le shòu fǎng zhě de huí yì。"
+      }
+    },
+    {
+      "hanzi": "复述",
+      "pinyin": "fù shù",
+      "meaning": "retell after hearing or reading",
+      "hint": "按原顺序复述",
+      "example": {
+        "zh": "请按原顺序复述老人说的三件事。",
+        "en": "Retell the three events in the order the speaker gave them.",
+        "pinyin": "qǐng àn yuán shùn xù fù shù lǎo rén shuō de sān jiàn shì。"
+      }
+    },
+    {
+      "hanzi": "概述",
+      "pinyin": "gài shù",
+      "meaning": "give an overview",
+      "hint": "简要概述",
+      "example": {
+        "zh": "说明开头概述了市场改建的过程。",
+        "en": "The introduction gave a short overview of the market’s redevelopment.",
+        "pinyin": "shuō míng kāi tóu gài shù le shì chǎng gǎi jiàn de guò chéng。"
+      }
+    },
+    {
+      "hanzi": "口述",
+      "pinyin": "kǒu shù",
+      "meaning": "relate orally; oral account",
+      "hint": "口述历史",
+      "example": {
+        "zh": "馆员保存了社区居民的口述历史。",
+        "en": "The curator preserved residents’ oral histories.",
+        "pinyin": "guǎn yuán bǎo cún le shè qū jū mín de kǒu shù lì shǐ。"
+      }
+    },
+    {
+      "hanzi": "删节",
+      "pinyin": "shān jié",
+      "meaning": "abridge; cut portions",
+      "hint": "适度删节",
+      "example": {
+        "zh": "编辑删节了重复的叙述，但保留了时间不确定的说明。",
+        "en": "The editor cut repetition but kept the note that the date was uncertain.",
+        "pinyin": "biān jí shān jié le chóng fù de xù shù， dàn bǎo liú le shí jiān bú què dìng de shuō míng。"
+      }
+    },
+    {
+      "hanzi": "措辞",
+      "pinyin": "cuò cí",
+      "meaning": "wording; choose words",
+      "hint": "核对措辞",
+      "example": {
+        "zh": "公开前，请受访者核对关键措辞。",
+        "en": "Ask the interviewee to check key wording before publication.",
+        "pinyin": "gōng kāi qián， qǐng shòu fǎng zhě hé duì guān jiàn cuò cí。"
+      }
+    },
+    {
+      "hanzi": "追溯",
+      "pinyin": "zhuī sù",
+      "meaning": "trace back",
+      "hint": "追溯出处",
+      "example": {
+        "zh": "每一段转述都能追溯到原录音。",
+        "en": "Each reported passage can be traced to the recording.",
+        "pinyin": "měi yí duàn zhuǎn shù dōu néng zhuī sù dào yuán lù yīn。"
+      }
+    },
+    {
+      "hanzi": "偏差",
+      "pinyin": "piān chā",
+      "meaning": "deviation; distortion",
+      "hint": "避免偏差",
+      "example": {
+        "zh": "不能因为文字简短就允许意思产生偏差。",
+        "en": "Brevity is no excuse for distorting the meaning.",
+        "pinyin": "bù néng yīn wèi wén zì jiǎn duǎn jiù yǔn xǔ yì sī chǎn shēng piān chā。"
+      }
+    },
+    {
+      "hanzi": "佐证",
+      "pinyin": "zuǒ zhèng",
+      "meaning": "corroborate; supporting evidence",
+      "hint": "寻找佐证",
+      "example": {
+        "zh": "馆员还在寻找档案资料作为佐证。",
+        "en": "The curator is still looking for archival corroboration.",
+        "pinyin": "guǎn yuán hái zài xún zhǎo dàng àn zī liào zuò wéi zuǒ zhèng。"
+      }
+    },
+    {
+      "hanzi": "保密",
+      "pinyin": "bǎo mì",
+      "meaning": "keep confidential",
+      "hint": "身份保密",
+      "example": {
+        "zh": "受访者要求对家庭成员的姓名保密。",
+        "en": "The interviewee asked the team to keep relatives’ names private.",
+        "pinyin": "shòu fǎng zhě yāo qiú duì jiā tíng chéng yuán de xìng míng bǎo mì。"
+      }
+    },
+    {
+      "hanzi": "还原",
+      "pinyin": "huán yuán",
+      "meaning": "restore or reconstruct",
+      "hint": "还原过程",
+      "example": {
+        "zh": "只有听到前后段录音，才能更完整地还原经过。",
+        "en": "Only the surrounding recording can make it possible to reconstruct the event more fully.",
+        "pinyin": "zhǐ yǒu tīng dào qián hòu duàn lù yīn， cái néng gèng wán zhěng dì huán yuán jīng guò。"
+      }
+    },
+    {
+      "hanzi": "审阅",
+      "pinyin": "shěn yuè",
+      "meaning": "review carefully before release",
+      "hint": "审阅稿件",
+      "example": {
+        "zh": "两位受访者分别审阅了自己的段落。",
+        "en": "The interviewees each reviewed their own passages.",
+        "pinyin": "liǎng wèi shòu fǎng zhě fēn bié shěn yuè le zì jǐ de duàn luò。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Prepare a short account of an interview without substituting your own certainty for the speaker’s.",
+      "lines": [
+        {
+          "chinese": "这段录音三分钟，展牌只能放三句话，怎么改？",
+          "english": "The recording lasts three minutes and the board only fits three sentences. How do we edit it?",
+          "pinyin": "zhè duàn lù yīn sān fēn zhōng， zhǎn pái zhǐ néng fàng sān jù huà， zěn me gǎi？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以概述主要经过，但要说清楚这些是讲述者的回忆。",
+          "english": "Summarize the main events, but make clear they are the speaker’s recollections.",
+          "pinyin": "kě yǐ gài shù zhǔ yào jīng guò， dàn yào shuō qīng chǔ zhè xiē shì jiǎng shù zhě de huí yì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "他说“大概是春天”，我们写成“三月”能不能更简洁？",
+          "english": "He said “probably spring.” Would writing “March” make it simpler?",
+          "pinyin": "tā shuō “ dà gài shì chūn tiān ”， wǒ men xiě chéng “ sān yuè ” néng bu néng gèng jiǎn jié？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不能把范围缩成一个月。除非有其他资料能佐证。",
+          "english": "We cannot narrow it to one month without additional corroboration.",
+          "pinyin": "bù néng bǎ fàn wéi suō chéng yí gè yuè。 chú fēi yǒu qí tā zī liào néng zuǒ zhèng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "人名要保留吗？",
+          "english": "Should we keep the names?",
+          "pinyin": "rén míng yào bǎo liú ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "按他的要求不写家属姓名，公开前把最后的版本给他审阅。",
+          "english": "Leave out family names at his request and let him review the final version first.",
+          "pinyin": "àn tā de yāo qiú bù xiě jiā shǔ xìng míng， gōng kāi qián bǎ zuì hòu de bǎn běn gěi tā shěn yuè。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A short account, still attributed",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "口述历史小组收到一段旧车站搬迁的采访。受访者记得车站“大概在春天”搬走，也说明自己不是每天经过车站。初稿为了简洁写成“车站三月搬迁”，没有注明这是个人记忆。编辑回听录音后发现，改写不仅增加了精度，还省去了限制。",
+          "english": "An oral history team received an interview about the relocation of an old station. The speaker remembered it moving “probably in spring” and said he did not pass the station every day. For brevity, the draft said “the station moved in March” without attribution. Listening again, the editor noticed that the rewrite added precision and removed the limits of the recollection.",
+          "pinyin": "kǒu shù lì shǐ xiǎo zǔ shōu dào yí duàn jiù chē zhàn bān qiān de cǎi fǎng。 shòu fǎng zhě jì de chē zhàn “ dà gài zài chūn tiān ” bān zǒu， yě shuō míng zì jǐ bú shì měi tiān jīng guò chē zhàn。 chū gǎo wèi le jiǎn jié xiě chéng “ chē zhàn sān yuè bān qiān ”， méi yǒu zhù míng zhè shì gè rén jì yì。 biān jí huí tīng lù yīn hòu fā xiàn， gǎi xiě bù jǐn zēng jiā le jīng dù， hái shěng qù le xiàn zhì。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "最终展文概述搬迁经过，仍写“据受访者回忆，大概在春天”，并按本人要求省去家属姓名。小组请他审阅后公开了展文，同时保留原录音位置，待找到带日期的车站记录再更新确切日期。",
+          "english": "The exhibition text summarized the relocation while retaining “probably in spring, according to the interviewee” and removing family names at his request. The team published the account after his review, kept the recording reference, and planned to update the date if it found dated station records.",
+          "pinyin": "zuì zhōng zhǎn wén gài shù bān qiān jīng guò， réng xiě “ jù shòu fǎng zhě huí yì， dà gài zài chūn tiān ”， bìng àn běn rén yāo qiú shěng qù jiā shǔ xìng míng。 xiǎo zǔ qǐng tā shěn yuè hòu gōng kāi le zhǎn wén， tóng shí bǎo liú yuán lù yīn wèi zhì， dài zhǎo dào dài rì qī de chē zhàn jì lù zài gēng xīn què qiè rì qī。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l28-g1",
+      "title": "转述、复述 and 概述",
+      "formula": "转述别人的话 / 复述原来的经过 / 概述主要内容",
+      "summary": "转述 reports what another person said and may change the wording. 复述 retells the sequence, often more faithfully. 概述 gives the high-level points and omits detail.",
+      "examples": [
+        {
+          "zh": "学生用自己的话转述了受访者的回忆。",
+          "en": "The student reported the interviewee’s recollection in her own words.",
+          "pinyin": "xué shēng yòng zì jǐ de huà zhuǎn shù le shòu fǎng zhě de huí yì。"
+        },
+        {
+          "zh": "请按原顺序复述老人说的三件事。",
+          "en": "Retell the three events in the order the speaker gave them.",
+          "pinyin": "qǐng àn yuán shùn xù fù shù lǎo rén shuō de sān jiàn shì。"
+        },
+        {
+          "zh": "说明开头概述了市场改建的过程。",
+          "en": "The introduction gave a short overview of the market’s redevelopment.",
+          "pinyin": "shuō míng kāi tóu gài shù le shì chǎng gǎi jiàn de guò chéng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l28-g2",
+      "title": "Preserve attribution and degree of certainty",
+      "formula": "据…回忆，大概… / 具体日期待核实",
+      "summary": "A shorter account may still need an attribution and a qualifier. Removing these changes what the sentence claims.",
+      "examples": [
+        {
+          "zh": "最终展文概述搬迁经过，仍写“据受访者回忆，大概在春天”，并按本人要求省去家属姓名。小组请他审阅后公开了展文，同时保留原录音位置，待找到带日期的车站记录再更新确切日期。",
+          "en": "The exhibition text summarized the relocation while retaining “probably in spring, according to the interviewee” and removing family names at his request. The team published the account after his review, kept the recording reference, and planned to update the date if it found dated station records.",
+          "pinyin": "zuì zhōng zhǎn wén gài shù bān qiān jīng guò， réng xiě “ jù shòu fǎng zhě huí yì， dà gài zài chūn tiān ”， bìng àn běn rén yāo qiú shěng qù jiā shǔ xìng míng。 xiǎo zǔ qǐng tā shěn yuè hòu gōng kāi le zhǎn wén， tóng shí bǎo liú yuán lù yīn wèi zhì， dài zhǎo dào dài rì qī de chē zhàn jì lù zài gēng xīn què qiè rì qī。"
+        },
+        {
+          "zh": "不能把范围缩成一个月。除非有其他资料能佐证。",
+          "en": "We cannot narrow it to one month without additional corroboration.",
+          "pinyin": "bù néng bǎ fàn wéi suō chéng yí gè yuè。 chú fēi yǒu qí tā zī liào néng zuǒ zhèng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l28-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The team published the text after the interviewee reviewed it.",
+      "tokens": [
+        {
+          "zh": "请受访者审阅后，",
+          "pinyin": "qǐng shòu fǎng zhě shěn yuè hòu，"
+        },
+        {
+          "zh": "公开了",
+          "pinyin": "gōng kāi le"
+        },
+        {
+          "zh": "小组",
+          "pinyin": "xiǎo zǔ"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "展文。",
+          "pinyin": "zhǎn wén。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "才 makes review a condition before publication."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l28-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the word for giving a brief overview.",
+      "sentenceBefore": "三句话只能",
+      "sentenceAfter": "搬迁的主要经过，不能保留每个细节。",
+      "options": [
+        {
+          "text": "保密",
+          "explanation": "This concerns keeping details private."
+        },
+        {
+          "text": "追溯",
+          "explanation": "It means tracing evidence back to its source."
+        },
+        {
+          "text": "概述",
+          "explanation": "It gives key points rather than a full retelling."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l28-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "How certain was the speaker of the time?",
+      "audioText": "我只记得大概在春天，不敢说具体是哪一个月。",
+      "options": [
+        {
+          "text": "知道搬迁发生的具体日期。",
+          "explanation": "The speaker expressly lacks this precision."
+        },
+        {
+          "text": "只记得大概是春天。",
+          "explanation": "The speaker leaves the exact month open."
+        },
+        {
+          "text": "确定是一月。",
+          "explanation": "No exact month is given."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l28-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Respond to an editor proposing a more precise but unsupported date.",
+      "speakerLine": "“三月”比“大概在春天”短，能这样改吗？",
+      "options": [
+        {
+          "text": "只有找到可靠的日期记录才行，现在应保留“大概”。",
+          "explanation": "It preserves uncertainty until supported by evidence."
+        },
+        {
+          "text": "只要更短、更顺口，就可以改变时间。",
+          "explanation": "Editing should not create certainty."
+        },
+        {
+          "text": "所有受访者都记得完全准确。",
+          "explanation": "The speaker explicitly qualified the memory."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the problem with the draft, the changes made with the interviewee, and what evidence could justify an exact date later.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "旧车站搬迁的受访者只记得“大概在春天”，并非每天经过车站。初稿却写成三月搬迁，忽略了回忆的来源和限制。小组回听后改为据受访者回忆的大概时间，依他要求省去家属姓名，并请他审阅。原录音仍可核对，具体日期要等带日期的车站记录佐证。",
+    "checklist": [
+      "Identify the precision added by the draft.",
+      "Preserve attribution, review and privacy.",
+      "State how the date remains open for verification."
+    ],
+    "source": "口述历史小组收到一段旧车站搬迁的采访。受访者记得车站“大概在春天”搬走，也说明自己不是每天经过车站。初稿为了简洁写成“车站三月搬迁”，没有注明这是个人记忆。编辑回听录音后发现，改写不仅增加了精度，还省去了限制。\n\n最终展文概述搬迁经过，仍写“据受访者回忆，大概在春天”，并按本人要求省去家属姓名。小组请他审阅后公开了展文，同时保留原录音位置，待找到带日期的车站记录再更新确切日期。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l28-q1",
+      "prompt": "What did the first summary add incorrectly?",
+      "options": [
+        {
+          "text": "写出受访者不常经过车站。",
+          "explanation": "This limitation was actually omitted."
+        },
+        {
+          "text": "注明来自个人记忆。",
+          "explanation": "That attribution was missing."
+        },
+        {
+          "text": "把不确定的季节缩为三月。",
+          "explanation": "The source did not specify a month."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l28-q2",
+      "prompt": "Which information did the final version remove by request?",
+      "options": [
+        {
+          "text": "大概在春天。",
+          "explanation": "The qualifier was kept."
+        },
+        {
+          "text": "家属姓名。",
+          "explanation": "The interviewee asked for privacy."
+        },
+        {
+          "text": "这是受访者的回忆。",
+          "explanation": "Attribution was restored."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l28-q3",
+      "prompt": "What evidence is needed to publish a more precise date?",
+      "options": [
+        {
+          "text": "带日期的车站记录。",
+          "explanation": "It could corroborate a precise date."
+        },
+        {
+          "text": "参观人数较多的一天。",
+          "explanation": "This does not clarify the relocation."
+        },
+        {
+          "text": "原来展牌的长度。",
+          "explanation": "Length is an editorial constraint, not evidence."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

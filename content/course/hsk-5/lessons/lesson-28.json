@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 7,
+  "number": 28,
+  "slug": "hsk5-shared-choices",
+  "title": "Shared choices",
+  "chinese": "节约要从哪里开始",
+  "pinyin": "jié yuē yào cóng nǎ lǐ kāi shǐ",
+  "subtitle": "Compare two ways to save energy in a space with people using it at different times.",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 节约 from 节省.",
+    "Use 值得 to weigh an option and 应该 to give a recommendation.",
+    "Write a practical proposal that protects access and sets a review date."
+  ],
+  "words": [
+    {
+      "hanzi": "节约",
+      "pinyin": "jié yuē",
+      "meaning": "use resources economically",
+      "hint": "节约用电",
+      "example": {
+        "zh": "在没人使用的时段关灯可以节约用电。",
+        "en": "Turning lights off when no one is present saves electricity.",
+        "pinyin": "zài méi rén shǐ yòng de shí duàn guān dēng kě yǐ jié yuē yòng diàn。"
+      }
+    },
+    {
+      "hanzi": "节省",
+      "pinyin": "jié shěng",
+      "meaning": "save a particular amount of time or money",
+      "hint": "节省费用",
+      "example": {
+        "zh": "分区开灯后，中心每周都能节省费用。",
+        "en": "Turning lights on by zone saves the center money each week.",
+        "pinyin": "fēn qū kāi dēng hòu， zhōng xīn měi zhōu dōu néng jié shěng fèi yòng。"
+      }
+    },
+    {
+      "hanzi": "值得",
+      "pinyin": "zhí de",
+      "meaning": "be worth doing",
+      "hint": "值得试行",
+      "example": {
+        "zh": "这个办法不改变开放时间，值得试行。",
+        "en": "This idea leaves hours unchanged and is worth trying.",
+        "pinyin": "zhè ge bàn fǎ bù gǎi biàn kāi fàng shí jiān， zhí dé shì xíng。"
+      }
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīng gāi",
+      "meaning": "should; be expected to",
+      "hint": "应该保留",
+      "example": {
+        "zh": "对于仍有人经过的通道，应该保留照明。",
+        "en": "Lighting should be kept where people still walk.",
+        "pinyin": "duì yú réng yǒu rén jīng guò de tōng dào， yīng gāi bǎo liú zhào míng。"
+      }
+    },
+    {
+      "hanzi": "电源",
+      "pinyin": "diàn yuán",
+      "meaning": "power supply",
+      "hint": "关闭电源",
+      "example": {
+        "zh": "活动结束以后，请关闭设备的电源。",
+        "en": "Turn off the equipment after the event.",
+        "pinyin": "huó dòng jié shù yǐ hòu， qǐng guān bì shè bèi de diàn yuán。"
+      }
+    },
+    {
+      "hanzi": "消耗",
+      "pinyin": "xiāo hào",
+      "meaning": "use up; consume",
+      "hint": "记录电力消耗",
+      "example": {
+        "zh": "管理员每周记录场地的电力消耗。",
+        "en": "The manager records electricity use weekly.",
+        "pinyin": "guǎn lǐ yuán měi zhōu jì lù chǎng dì de diàn lì xiāo hào。"
+      }
+    },
+    {
+      "hanzi": "照明",
+      "pinyin": "zhào míng",
+      "meaning": "lighting; illumination",
+      "hint": "改善照明",
+      "example": {
+        "zh": "新灯使楼梯口的照明更均匀。",
+        "en": "The new lamp made light at the stairway more even.",
+        "pinyin": "xīn dēng shǐ lóu tī kǒu de zhào míng gèng jūn yún。"
+      }
+    },
+    {
+      "hanzi": "区域",
+      "pinyin": "qū yù",
+      "meaning": "area; zone",
+      "hint": "按区域管理",
+      "example": {
+        "zh": "新开关可以按区域控制灯光。",
+        "en": "The switch can control lighting by area.",
+        "pinyin": "xīn kāi guān kě yǐ àn qū yù kòng zhì dēng guāng。"
+      }
+    },
+    {
+      "hanzi": "规则",
+      "pinyin": "guī zé",
+      "meaning": "rule",
+      "hint": "试行规则",
+      "example": {
+        "zh": "试行规则只在这两周内有效。",
+        "en": "The trial rules apply only during these two weeks.",
+        "pinyin": "shì háng guī zé zhī zài zhè liǎng zhōu nèi yǒu xiào。"
+      }
+    },
+    {
+      "hanzi": "安排",
+      "pinyin": "ān pái",
+      "meaning": "arrange; plan",
+      "hint": "照明安排",
+      "example": {
+        "zh": "节假日会有不同的照明安排。",
+        "en": "Lighting arrangements differ on holidays.",
+        "pinyin": "jié jià rì huì yǒu bù tóng de zhào míng ān pái。"
+      }
+    },
+    {
+      "hanzi": "效果",
+      "pinyin": "xiào guǒ",
+      "meaning": "effect; result",
+      "hint": "衡量效果",
+      "example": {
+        "zh": "不能只看电费，也要衡量实际使用效果。",
+        "en": "Look at how the arrangement works in practice, as well as the bill.",
+        "pinyin": "bù néng zhī kàn diàn fèi， yě yào héng liáng shí jì shǐ yòng xiào guǒ。"
+      }
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jì lù",
+      "meaning": "record",
+      "hint": "使用记录",
+      "example": {
+        "zh": "前台会把临时开灯的原因写进使用记录。",
+        "en": "The front desk will record why lights were switched on at short notice.",
+        "pinyin": "qián tái huì bǎ lín shí kāi dēng de yuán yīn xiě jìn shǐ yòng jì lù。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare two ways to save energy in a space with people using it at different times.",
+      "lines": [
+        {
+          "chinese": "每天十点把所有灯都关掉，不是最省电吗？",
+          "english": "Wouldn’t switching off all lights at ten save the most electricity?",
+          "pinyin": "měi tiān shí diǎn bǎ suǒ yǒu dēng dōu guān diào， bú shì zuì shěng diàn ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "还有人从楼梯出来，通道的灯不应该同时关。",
+          "english": "People still come out of the stairwell. The corridor lights should stay on.",
+          "pinyin": "hái yǒu rén cóng lóu tī chū lái， tōng dào de dēng bú yīng gāi tóng shí guān。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那空房间怎么办？",
+          "english": "What about empty rooms?",
+          "pinyin": "nà kōng fáng jiān zěn me bàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以分区关闭，已经预约的房间按实际使用时间开。",
+          "english": "Switch off by zone and light booked rooms according to actual use.",
+          "pinyin": "kě yǐ fēn qū guān bì， yǐ jīng yù yuē de fáng jiān àn shí jì shǐ yòng shí jiān kāi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "怎么知道这个办法值不值得保留？",
+          "english": "How will we know whether it is worth keeping?",
+          "pinyin": "zěn me zhī dào zhè ge bàn fǎ zhí bu zhí dé bǎo liú？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "记录两周的用电量和需要临时开灯的次数，然后再决定。",
+          "english": "Record electricity use and unplanned switch-ons for two weeks before deciding.",
+          "pinyin": "jì lù liǎng zhōu de yòng diàn liàng hé xū yào lín shí kāi dēng de cì shù， rán hòu zài jué dìng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Savings with access preserved",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "活动中心希望减少夜间用电。最初有人建议十点关闭全部照明，但志愿者发现，夜班使用者这时仍要经过主通道。小组改为按区域关灯，空房间关闭，已预约房间在使用时开灯，主通道在开放时间内保持明亮。",
+          "english": "An activity center wanted to use less electricity at night. Somebody first proposed switching off all lights at ten, but volunteers found that late users still passed through the main corridor. The team turned lights off by zone instead: empty rooms dark, booked rooms lit during use, and the main corridor lit while open.",
+          "pinyin": "huó dòng zhōng xīn xī wàng jiǎn shǎo yè jiān yòng diàn。 zuì chū yǒu rén jiàn yì shí diǎn guān bì quán bù zhào míng， dàn zhì yuàn zhě fā xiàn， yè bān shǐ yòng zhě zhè shí réng yào jīng guò zhǔ tōng dào。 xiǎo zǔ gǎi wéi àn qū yù guān dēng， kōng fáng jiān guān bì， yǐ yù yuē fáng jiān zài shǐ yòng shí kāi dēng， zhǔ tōng dào zài kāi fàng shí jiān nèi bǎo chí míng liàng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "试行两周后，电力消耗比以前少了，同时前台记录了三次有必要给临时到访者开灯的情况。中心续行了分区办法，并把临时使用时开灯的流程写在前台指引上。",
+          "english": "After a two-week trial, electricity use was lower, and reception had recorded three times when walk-in visitors needed lights switched on. The center retained the policy and added instructions at reception for lighting rooms being used at short notice.",
+          "pinyin": "shì xíng liǎng zhōu hòu， diàn lì xiāo hào bǐ yǐ qián shǎo le， tóng shí qián tái jì lù le sān cì yǒu bì yào gěi lín shí dào fǎng zhě kāi dēng de qíng kuàng。 zhōng xīn xù xíng le fēn qū bàn fǎ， bìng bǎ lín shí shǐ yòng shí kāi dēng de liú chéng xiě zài qián tái zhǐ yǐn shàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l28-g1",
+      "title": "节约 and 节省",
+      "formula": "节约资源 / 节省时间或费用",
+      "summary": "节约 often describes resource-conscious practice. 节省 emphasizes a saving in a specific resource such as time, money or electricity.",
+      "examples": [
+        {
+          "zh": "在没人使用的时段关灯可以节约用电。",
+          "en": "Turning lights off when no one is present saves electricity.",
+          "pinyin": "zài méi rén shǐ yòng de shí duàn guān dēng kě yǐ jié yuē yòng diàn。"
+        },
+        {
+          "zh": "分区开灯后，中心每周都能节省费用。",
+          "en": "Turning lights on by zone saves the center money each week.",
+          "pinyin": "fēn qū kāi dēng hòu， zhōng xīn měi zhōu dōu néng jié shěng fèi yòng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l28-g2",
+      "title": "Weigh an option or state a duty",
+      "formula": "值得 + testing / 应该 + action",
+      "summary": "Use 值得 to say an option merits time or effort. 应该 recommends an action or expresses an expectation.",
+      "examples": [
+        {
+          "zh": "这个办法不改变开放时间，值得试行。",
+          "en": "This idea leaves hours unchanged and is worth trying.",
+          "pinyin": "zhè ge bàn fǎ bù gǎi biàn kāi fàng shí jiān， zhí dé shì xíng。"
+        },
+        {
+          "zh": "对于仍有人经过的通道，应该保留照明。",
+          "en": "Lighting should be kept where people still walk.",
+          "pinyin": "duì yú réng yǒu rén jīng guò de tōng dào， yīng gāi bǎo liú zhào míng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l28-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Lighting should be kept where people still walk.",
+      "tokens": [
+        {
+          "zh": "应该",
+          "pinyin": "yīng gāi"
+        },
+        {
+          "zh": "照明。",
+          "pinyin": "zhào míng。"
+        },
+        {
+          "zh": "对于仍有人经过的通道，",
+          "pinyin": "duì yú réng yǒu rén jīng guò de tōng dào，"
+        },
+        {
+          "zh": "保留",
+          "pinyin": "bǎo liú"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "对于 names the context for the recommendation."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l28-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Say the plan merits a trial without guaranteeing success.",
+      "sentenceBefore": "这个办法成本低，能保留通行，因此",
+      "sentenceAfter": "试行。",
+      "options": [
+        {
+          "text": "记录",
+          "explanation": "It does not introduce a proposed test."
+        },
+        {
+          "text": "消耗",
+          "explanation": "It describes resource use."
+        },
+        {
+          "text": "值得",
+          "explanation": "It evaluates the trial as worthwhile."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l28-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What stayed lit while the center was open?",
+      "audioText": "空房间关灯，有预约的按需开，主通道在开放时间内一直保留照明。",
+      "options": [
+        {
+          "text": "所有办公桌",
+          "explanation": "Not mentioned."
+        },
+        {
+          "text": "主通道",
+          "explanation": "The main corridor remained lit."
+        },
+        {
+          "text": "全部空房间",
+          "explanation": "Those lights were switched off."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l28-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Balance electricity savings with evening access.",
+      "speakerLine": "十点以后全楼关灯最省钱，试不试？",
+      "options": [
+        {
+          "text": "可以先关空房的灯，仍要给有人经过的路段留灯。",
+          "explanation": "The reply names a saving and preserves access."
+        },
+        {
+          "text": "省钱就够，谁还能用场地不重要。",
+          "explanation": "It ignores a requirement the center kept."
+        },
+        {
+          "text": "既然有通道，所有房间永远都要开灯。",
+          "explanation": "That loses the zoned option."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short proposal for the activity center to cut electricity use without blocking late visitors. Include a trial period and two things to log.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "建议先试行两周分区照明。空房间关闭电源，预约房间按实际使用时间开灯，主通道在开放期间保留照明。前台同时记录每天的用电量和临时开灯的次数，两周后再决定这个办法是否值得长期采用。",
+    "checklist": [
+      "Name which lights change and which remain on.",
+      "Set a trial period.",
+      "Track both energy use and practical exceptions."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l28-q1",
+      "prompt": "Why did the center change the original proposal?",
+      "options": [
+        {
+          "text": "房间没有任何开关。",
+          "explanation": "Lighting could be controlled by zone."
+        },
+        {
+          "text": "活动中心不想节电。",
+          "explanation": "It tried a more targeted approach."
+        },
+        {
+          "text": "十点后仍有人经过主通道。",
+          "explanation": "One cutoff would have darkened an active route."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l28-q2",
+      "prompt": "What extra information did reception log?",
+      "options": [
+        {
+          "text": "员工每天的通勤费用。",
+          "explanation": "The trial concerns the center."
+        },
+        {
+          "text": "有必要为临时访客开灯的次数。",
+          "explanation": "Those cases informed the front desk instruction."
+        },
+        {
+          "text": "每个人的家庭用电明细。",
+          "explanation": "No private energy data was reported."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l28-q3",
+      "prompt": "What showed that the trial could continue?",
+      "options": [
+        {
+          "text": "用电减少，同时还有按需开灯的办法。",
+          "explanation": "The staff preserved a practical exception."
+        },
+        {
+          "text": "所有人都停止预约。",
+          "explanation": "Booked rooms could still be used."
+        },
+        {
+          "text": "再也没必要记录意外情况。",
+          "explanation": "Recording the exceptions improved the plan."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

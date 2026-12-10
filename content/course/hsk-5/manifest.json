@@ -1,0 +1,1039 @@
+{
+  "courseId": "hsk-5",
+  "title": "Mandario HSK 5",
+  "subtitle": "An original HSK 5 course in reading, listening, vocabulary, and writing",
+  "syllabus": "HSK 2.0 · 1300 level-specific headwords",
+  "units": [
+    {
+      "number": 1,
+      "title": "Information, Evidence & Decisions",
+      "subtitle": "Separate observations from claims and explain how you reached a decision.",
+      "phase": "Phase 1: Information, Evidence & Decisions",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 1,
+          "slug": "hsk5-check-before-sharing",
+          "chinese": "转发以前先核实",
+          "pinyin": "zhuǎn fā yǐ qián xiān hé shí",
+          "title": "Check before sharing",
+          "grammarFocus": [
+            "报道 and 报告",
+            "From hearsay to a named source"
+          ],
+          "vocabulary": [
+            "报道",
+            "报告",
+            "调查",
+            "数据",
+            "证据",
+            "采访",
+            "编辑",
+            "公布",
+            "传播",
+            "事实",
+            "结论",
+            "确认"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 2,
+          "slug": "hsk5-choices-with-tradeoffs",
+          "chinese": "把取舍说清楚",
+          "pinyin": "bǎ qǔ shě shuō qīng chǔ",
+          "title": "A choice with trade-offs",
+          "grammarFocus": [
+            "改善 and 改进",
+            "Explain the preference"
+          ],
+          "vocabulary": [
+            "改善",
+            "改进",
+            "措施",
+            "效率",
+            "缩短",
+            "投入",
+            "成本",
+            "合理",
+            "优势",
+            "方案",
+            "调整",
+            "需求"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 3,
+          "slug": "hsk5-a-review-with-evidence",
+          "chinese": "有根据的评价",
+          "pinyin": "yǒu gēn jù de píng jià",
+          "title": "A review with evidence",
+          "grammarFocus": [
+            "评价 and 评论",
+            "Make the criterion explicit"
+          ],
+          "vocabulary": [
+            "评价",
+            "评论",
+            "观点",
+            "反映",
+            "片面",
+            "明显",
+            "程度",
+            "整体",
+            "具体",
+            "实用",
+            "感受",
+            "价值"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 4,
+          "slug": "hsk5-a-recommendation-with-conditions",
+          "chinese": "建议也要讲条件",
+          "pinyin": "jiàn yì yě yào jiǎng tiáo jiàn",
+          "title": "A recommendation with conditions",
+          "grammarFocus": [
+            "采取 and 采用",
+            "Name the trigger and the response"
+          ],
+          "vocabulary": [
+            "采取",
+            "采用",
+            "一旦",
+            "限制",
+            "维持",
+            "秩序",
+            "征求",
+            "反应",
+            "承担",
+            "负责",
+            "持续",
+            "临时"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Work, Learning & Feedback",
+      "subtitle": "Explain progress, respond to feedback and plan the next step.",
+      "phase": "Phase 2: Work, Learning & Feedback",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 5,
+          "slug": "hsk5-terms-of-an-internship",
+          "title": "The terms of an internship",
+          "chinese": "实习前要问清楚",
+          "pinyin": "shí xí qián yào wèn qīng chǔ",
+          "grammarFocus": [
+            "负责 and 承担",
+            "Time frame with 期间"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "实习",
+            "单位",
+            "部门",
+            "手续",
+            "纪律",
+            "培训",
+            "期间",
+            "兼职",
+            "资格",
+            "待遇",
+            "合同",
+            "秘书",
+            "业务",
+            "负责",
+            "承担"
+          ]
+        },
+        {
+          "number": 6,
+          "slug": "hsk5-a-presentation-that-landed",
+          "title": "A presentation that landed",
+          "chinese": "讲得清也要听得懂",
+          "pinyin": "jiǎng dé qīng yě yào tīng dé dǒng",
+          "grammarFocus": [
+            "表明 and 表达",
+            "Set up a related question"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "表达",
+            "表明",
+            "表现",
+            "表面",
+            "表情",
+            "演讲",
+            "说服",
+            "主题",
+            "观念",
+            "鼓掌",
+            "发言",
+            "参考",
+            "诚恳",
+            "至于"
+          ]
+        },
+        {
+          "number": 7,
+          "slug": "hsk5-feedback-in-practice",
+          "title": "Feedback in practice",
+          "chinese": "让意见变成行动",
+          "pinyin": "ràng yì jiàn biàn chéng xíng dòng",
+          "grammarFocus": [
+            "鼓励 and 支持",
+            "善于 and 擅长"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "鼓励",
+            "支持",
+            "赞成",
+            "体会",
+            "保持",
+            "改正",
+            "进步",
+            "退步",
+            "熟练",
+            "善于",
+            "擅长",
+            "模仿",
+            "逐渐",
+            "吸取",
+            "沟通"
+          ]
+        },
+        {
+          "number": 8,
+          "slug": "hsk5-a-schedule-with-room",
+          "title": "A schedule with room",
+          "chinese": "给进度留点余地",
+          "pinyin": "gěi jìn dù liú diǎn yú dì",
+          "grammarFocus": [
+            "安排 and 处理",
+            "赶紧 and 抓紧"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "安排",
+            "处理",
+            "赶紧",
+            "抓紧",
+            "恢复",
+            "针对",
+            "耽误",
+            "确认",
+            "紧急",
+            "临时",
+            "项目",
+            "阶段",
+            "日程",
+            "原则"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Customers, Quality & Value",
+      "subtitle": "Compare quality, describe an agreement and solve a service problem.",
+      "phase": "Phase 3: Customers, Quality & Value",
+      "color": "jade",
+      "lessons": [
+        {
+          "number": 9,
+          "slug": "hsk5-what-a-price-includes",
+          "title": "What a price includes",
+          "chinese": "报价里包括什么",
+          "pinyin": "bào jià lǐ bāo kuò shén me",
+          "grammarFocus": [
+            "包括 and 包含",
+            "按 and 按照"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "报价",
+            "包括",
+            "包含",
+            "按照",
+            "按",
+            "零件",
+            "费用",
+            "产品",
+            "计算",
+            "价格",
+            "项目",
+            "损坏",
+            "维修",
+            "便宜"
+          ]
+        },
+        {
+          "number": 10,
+          "slug": "hsk5-a-warranty-in-writing",
+          "title": "A warranty in writing",
+          "chinese": "保证写在纸上",
+          "pinyin": "bǎo zhèng xiě zài zhǐ shàng",
+          "grammarFocus": [
+            "保持 and 保留",
+            "保证 and 保障"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "保证",
+            "保障",
+            "保持",
+            "保留",
+            "保修",
+            "收据",
+            "凭",
+            "检查",
+            "损坏",
+            "范围",
+            "处理",
+            "确认",
+            "保养",
+            "条件"
+          ]
+        },
+        {
+          "number": 11,
+          "slug": "hsk5-a-delivery-dispute",
+          "title": "A delivery dispute",
+          "chinese": "送错以后怎么办",
+          "pinyin": "sòng cuò yǐ hòu zěn me bàn",
+          "grammarFocus": [
+            "损失 and 赔偿",
+            "退换 and 更换"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "损失",
+            "赔偿",
+            "退换",
+            "更换",
+            "耽误",
+            "证据",
+            "登记",
+            "损坏",
+            "退款",
+            "确认",
+            "及时",
+            "承担"
+          ]
+        },
+        {
+          "number": 12,
+          "slug": "hsk5-choices-for-different-buyers",
+          "title": "Choices for different buyers",
+          "chinese": "不同人有不同选择",
+          "pinyin": "bù tóng rén yǒu bù tóng xuǎn zé",
+          "grammarFocus": [
+            "消费 and 销售",
+            "A recommendation for a specific group"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "消费",
+            "销售",
+            "促销",
+            "折扣",
+            "商品",
+            "划算",
+            "预计",
+            "保存",
+            "浪费",
+            "选择",
+            "数量",
+            "优点"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Health, Habits & Well-Being",
+      "subtitle": "Read practical guidance and describe a change that can last.",
+      "phase": "Phase 4: Health, Habits & Well-Being",
+      "color": "amber",
+      "lessons": [
+        {
+          "number": 13,
+          "slug": "hsk5-a-rest-that-works",
+          "title": "A rest that works",
+          "chinese": "休息也要讲方法",
+          "pinyin": "xiū xi yě yào jiǎng fāng fǎ",
+          "grammarFocus": [
+            "疲劳 and 辛苦",
+            "尽量 and 尽力"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "疲劳",
+            "辛苦",
+            "尽量",
+            "尽力",
+            "效率",
+            "精神",
+            "轮流",
+            "集中",
+            "调整",
+            "持续",
+            "安排",
+            "预留"
+          ]
+        },
+        {
+          "number": 14,
+          "slug": "hsk5-practice-without-injury",
+          "title": "Practice without injury",
+          "chinese": "练习不能太着急",
+          "pinyin": "liàn xí bù néng tài zháo jí",
+          "grammarFocus": [
+            "保持 and 坚持",
+            "防止 and 预防"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "保持",
+            "坚持",
+            "防止",
+            "预防",
+            "受伤",
+            "姿势",
+            "力量",
+            "逐渐",
+            "强度",
+            "反复",
+            "及时",
+            "适应"
+          ]
+        },
+        {
+          "number": 15,
+          "slug": "hsk5-food-and-evidence",
+          "title": "Food and evidence",
+          "chinese": "说得清的饮食建议",
+          "pinyin": "shuō dé qīng de yǐn shí jiàn yì",
+          "grammarFocus": [
+            "消化 and 吸收",
+            "由于 and 因此"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "吸收",
+            "消化",
+            "营养",
+            "成分",
+            "含量",
+            "摄入",
+            "资料",
+            "依据",
+            "结论",
+            "份量",
+            "由于",
+            "因此"
+          ]
+        },
+        {
+          "number": 16,
+          "slug": "hsk5-asking-for-support",
+          "title": "Asking for support",
+          "chinese": "有困难时怎么开口",
+          "pinyin": "yǒu kùn nán shí zěn me kāi kǒu",
+          "grammarFocus": [
+            "心情 and 情绪",
+            "不见得 and 未必"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "心情",
+            "情绪",
+            "不见得",
+            "未必",
+            "压力",
+            "烦恼",
+            "倾听",
+            "体谅",
+            "耐心",
+            "负担",
+            "分担",
+            "拒绝"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Culture, Design & Everyday Creativity",
+      "subtitle": "Discuss creative choices and interpret a cultural text in context.",
+      "phase": "Phase 5: Culture, Design & Everyday Creativity",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 17,
+          "slug": "hsk5-a-small-exhibition",
+          "title": "A small exhibition",
+          "chinese": "一个小展览的来历",
+          "pinyin": "yí gè xiǎo zhǎn lǎn de lái lì",
+          "grammarFocus": [
+            "展览 and 陈列",
+            "Describe a transformation"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "展览",
+            "陈列",
+            "物品",
+            "年代",
+            "来源",
+            "收藏",
+            "转变",
+            "展品",
+            "修复",
+            "统一",
+            "贡献",
+            "纪念"
+          ]
+        },
+        {
+          "number": 18,
+          "slug": "hsk5-notes-on-a-performance",
+          "title": "Notes on a performance",
+          "chinese": "看完演出以后",
+          "pinyin": "kàn wán yǎn chū yǐ hòu",
+          "grammarFocus": [
+            "风格 and 特色",
+            "Add a related effect"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "风格",
+            "特色",
+            "演出",
+            "舞台",
+            "观众",
+            "节奏",
+            "情节",
+            "印象",
+            "欣赏",
+            "现场",
+            "配合",
+            "片段"
+          ]
+        },
+        {
+          "number": 19,
+          "slug": "hsk5-local-craft-new-use",
+          "title": "An old craft with a new use",
+          "chinese": "老手艺也有新用处",
+          "pinyin": "lǎo shǒu yì yě yǒu xīn yòng chu",
+          "grammarFocus": [
+            "创造 and 创作",
+            "Add a stronger or separate reason"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "创造",
+            "创作",
+            "手艺",
+            "材料",
+            "传统",
+            "图案",
+            "用途",
+            "改良",
+            "结实",
+            "保留",
+            "何况",
+            "再说"
+          ]
+        },
+        {
+          "number": 20,
+          "slug": "hsk5-who-gets-to-tell-the-story",
+          "title": "Who gets to tell the story?",
+          "chinese": "故事该由谁来讲",
+          "pinyin": "gù shì gāi yóu shuí lái jiǎng",
+          "grammarFocus": [
+            "描写 and 叙述",
+            "Describe changes since an event"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "描写",
+            "叙述",
+            "采访",
+            "回忆",
+            "记录",
+            "细节",
+            "来源",
+            "语气",
+            "同意",
+            "以来",
+            "亲历",
+            "原话"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Cities, Journeys & Access",
+      "subtitle": "Navigate a change in public services and explain its effect on people.",
+      "phase": "Phase 6: Cities, Journeys & Access",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 21,
+          "slug": "hsk5-a-trip-and-a-backup-plan",
+          "title": "A trip and a backup plan",
+          "chinese": "出发也要留后路",
+          "pinyin": "chū fā yě yào liú hòu lù",
+          "grammarFocus": [
+            "预订 and 预定",
+            "Make a backup plan"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "预订",
+            "预定",
+            "万一",
+            "取消",
+            "行程",
+            "确认",
+            "延误",
+            "衔接",
+            "临时",
+            "时刻",
+            "顺路",
+            "截止"
+          ]
+        },
+        {
+          "number": 22,
+          "slug": "hsk5-an-accessible-route",
+          "title": "An accessible route",
+          "chinese": "让大家都能走过去",
+          "pinyin": "ràng dà jiā dōu néng zǒu guò qù",
+          "grammarFocus": [
+            "方便 and 便利",
+            "Target a problem or introduce a perspective"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "方便",
+            "便利",
+            "针对",
+            "对于",
+            "通道",
+            "坡道",
+            "入口",
+            "标明",
+            "绕行",
+            "距离",
+            "建议",
+            "明确"
+          ]
+        },
+        {
+          "number": 23,
+          "slug": "hsk5-a-neighbourhood-after-rain",
+          "title": "A neighbourhood after rain",
+          "chinese": "雨后怎样恢复出行",
+          "pinyin": "yǔ hòu zěn yàng huī fù chū xíng",
+          "grammarFocus": [
+            "恢复 and 维持",
+            "Describe action"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "恢复",
+            "维持",
+            "采取",
+            "措施",
+            "积水",
+            "堵塞",
+            "路段",
+            "绕行",
+            "临时",
+            "疏通",
+            "通知",
+            "确认"
+          ]
+        },
+        {
+          "number": 24,
+          "slug": "hsk5-a-map-with-better-signs",
+          "title": "A map with better signs",
+          "chinese": "让路标更好懂",
+          "pinyin": "ràng lù biāo gèng hǎo dǒng",
+          "grammarFocus": [
+            "标志 and 符号",
+            "明确 and 明显"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "标志",
+            "符号",
+            "明确",
+            "明显",
+            "识别",
+            "指示",
+            "统一",
+            "误解",
+            "地标",
+            "缩短",
+            "路线",
+            "辨认"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Land, Energy & Change",
+      "subtitle": "Link environmental observations to practical choices.",
+      "phase": "Phase 7: Land, Energy & Change",
+      "color": "jade",
+      "lessons": [
+        {
+          "number": 25,
+          "slug": "hsk5-where-the-river-goes",
+          "title": "Where the river goes",
+          "chinese": "河水最后流到哪儿",
+          "pinyin": "hé shuǐ zuì hòu liú dào nǎ ér",
+          "grammarFocus": [
+            "形成 and 产生",
+            "Link gradual developments"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "形成",
+            "产生",
+            "随着",
+            "逐渐",
+            "流入",
+            "流动",
+            "河口",
+            "潮水",
+            "泥沙",
+            "观察",
+            "记录",
+            "明显"
+          ]
+        },
+        {
+          "number": 26,
+          "slug": "hsk5-materials-and-waste",
+          "title": "Materials and waste",
+          "chinese": "旧材料还能怎么用",
+          "pinyin": "jiù cái liào hái néng zěn me yòng",
+          "grammarFocus": [
+            "利用 and 使用",
+            "处理 and 解决"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "利用",
+            "使用",
+            "处理",
+            "解决",
+            "废品",
+            "材料",
+            "回收",
+            "分类",
+            "破损",
+            "节省",
+            "污染",
+            "剩余"
+          ]
+        },
+        {
+          "number": 27,
+          "slug": "hsk5-measuring-weather",
+          "title": "Measuring weather",
+          "chinese": "预报为什么会变",
+          "pinyin": "yù bào wèi shén me huì biàn",
+          "grammarFocus": [
+            "预计 and 预测",
+            "State inclusive thresholds"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "预计",
+            "预测",
+            "预报",
+            "气温",
+            "降雨",
+            "站点",
+            "概率",
+            "毫米",
+            "以上",
+            "以下",
+            "调整",
+            "观测"
+          ]
+        },
+        {
+          "number": 28,
+          "slug": "hsk5-shared-choices",
+          "title": "Shared choices",
+          "chinese": "节约要从哪里开始",
+          "pinyin": "jié yuē yào cóng nǎ lǐ kāi shǐ",
+          "grammarFocus": [
+            "节约 and 节省",
+            "Weigh an option or state a duty"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "节约",
+            "节省",
+            "值得",
+            "应该",
+            "电源",
+            "消耗",
+            "照明",
+            "区域",
+            "规则",
+            "安排",
+            "效果",
+            "记录"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Relationships, Narratives & Values",
+      "subtitle": "Retell an experience and discuss conflicting viewpoints.",
+      "phase": "Phase 8: Relationships, Narratives & Values",
+      "color": "amber",
+      "lessons": [
+        {
+          "number": 29,
+          "slug": "hsk5-opposing-memories",
+          "title": "Opposing memories",
+          "chinese": "同一件事的不同记忆",
+          "pinyin": "tóng yí jiàn shì de bù tóng jì yì",
+          "grammarFocus": [
+            "记忆 and 印象",
+            "Emphasize an unexpected case"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "记忆",
+            "印象",
+            "回忆",
+            "细节",
+            "顺序",
+            "误会",
+            "角度",
+            "证实",
+            "现场",
+            "清楚",
+            "甚至",
+            "保留"
+          ]
+        },
+        {
+          "number": 30,
+          "slug": "hsk5-an-apology-with-action",
+          "title": "An apology with action",
+          "chinese": "道歉之后怎么做",
+          "pinyin": "dào qiàn zhī hòu zěn me zuò",
+          "grammarFocus": [
+            "承认 and 认可",
+            "Move from an accepted fact to action"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "承认",
+            "认可",
+            "道歉",
+            "责任",
+            "补救",
+            "耽误",
+            "核对",
+            "重新",
+            "纠正",
+            "提醒",
+            "诚恳",
+            "既然"
+          ]
+        },
+        {
+          "number": 31,
+          "slug": "hsk5-deciding-together",
+          "title": "Deciding together",
+          "chinese": "听完不同意见再决定",
+          "pinyin": "tīng wán bù tóng yì jiàn zài jué dìng",
+          "grammarFocus": [
+            "商量 and 讨论",
+            "Give a grounded reason or a pointed question"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "商量",
+            "讨论",
+            "毕竟",
+            "到底",
+            "投票",
+            "意见",
+            "折中",
+            "争取",
+            "少数",
+            "一致",
+            "反对",
+            "决定"
+          ]
+        },
+        {
+          "number": 32,
+          "slug": "hsk5-a-choice-told-in-retrospect",
+          "title": "A choice in retrospect",
+          "chinese": "回头看当时的选择",
+          "pinyin": "huí tóu kàn dāng shí de xuǎn zé",
+          "grammarFocus": [
+            "忽然 and 突然",
+            "Show a change over time"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "忽然",
+            "突然",
+            "起初",
+            "最终",
+            "选择",
+            "当时",
+            "判断",
+            "耽误",
+            "临时",
+            "后悔",
+            "回顾",
+            "结果"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "From Sources to Arguments",
+      "subtitle": "Combine reading, listening and writing skills across longer tasks.",
+      "phase": "Phase 9: From Sources to Arguments",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 33,
+          "slug": "hsk5-reading-an-editorial",
+          "title": "Reading an editorial",
+          "chinese": "找到评论中的立场",
+          "pinyin": "zhǎo dào píng lùn zhōng de lì chǎng",
+          "grammarFocus": [
+            "观点 and 立场",
+            "Draw an inference with a stated limit"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "观点",
+            "立场",
+            "由此可见",
+            "评论",
+            "理由",
+            "事实",
+            "具体",
+            "限制",
+            "支持",
+            "建议",
+            "片面",
+            "范围"
+          ]
+        },
+        {
+          "number": 34,
+          "slug": "hsk5-noting-reasons-in-a-talk",
+          "title": "Noting reasons in a talk",
+          "chinese": "听懂发言的理由",
+          "pinyin": "tīng dǒng fā yán de lǐ yóu",
+          "grammarFocus": [
+            "理由 and 原因",
+            "Summarize a recommendation"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "理由",
+            "原因",
+            "总的来说",
+            "提纲",
+            "要点",
+            "记录",
+            "排队",
+            "原因不明",
+            "比较",
+            "根据",
+            "结尾",
+            "建议"
+          ]
+        },
+        {
+          "number": 35,
+          "slug": "hsk5-writing-from-keywords",
+          "title": "Writing from keywords",
+          "chinese": "用给定词语写一段话",
+          "pinyin": "yòng gěi dìng cí yǔ xiě yí duàn huà",
+          "grammarFocus": [
+            "Build from a problem, action and result",
+            "Choose natural word combinations"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "材料",
+            "联系",
+            "及时",
+            "确认",
+            "顺利",
+            "衔接",
+            "过程",
+            "情境",
+            "重复",
+            "连贯",
+            "恰当",
+            "检查"
+          ]
+        },
+        {
+          "number": 36,
+          "slug": "hsk5-integrated-hsk5-review",
+          "title": "Integrating the skills",
+          "chinese": "从理解走向表达",
+          "pinyin": "cóng lǐ jiě zǒu xiàng biǎo dá",
+          "grammarFocus": [
+            "Use a verb that fits its object",
+            "Build an evidence-based recommendation"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "方案",
+            "减少",
+            "调整",
+            "继续",
+            "反馈",
+            "改进",
+            "改善",
+            "表示",
+            "表明",
+            "短期",
+            "事先",
+            "衡量"
+          ]
+        }
+      ]
+    }
+  ]
+}

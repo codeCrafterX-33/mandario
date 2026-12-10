@@ -1,0 +1,483 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 8,
+  "number": 32,
+  "slug": "hsk6-what-a-headline-leaves-out",
+  "title": "What a headline leaves out",
+  "chinese": "标题省去了哪些条件",
+  "pinyin": "biāo tí shěng qù le nǎ xiē tiáo jiàn",
+  "subtitle": "Revise a short headline so an essential condition survives editing.",
+  "minutes": 50,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 省略、删减 and 淡化.",
+    "Identify which detail changes the scope of a finding if removed.",
+    "Summarize the original claim, edited context and correction."
+  ],
+  "words": [
+    {
+      "hanzi": "省略",
+      "pinyin": "shěng lüè",
+      "meaning": "omit; leave unstated",
+      "hint": "省略条件",
+      "example": {
+        "zh": "这个标题省略了只在周末开放的条件。",
+        "en": "The headline omitted the condition that it opens only on weekends.",
+        "pinyin": "zhè ge biāo tí shěng lüè le zhī zài zhōu mò kāi fàng de tiáo jiàn。"
+      }
+    },
+    {
+      "hanzi": "删减",
+      "pinyin": "shān jiǎn",
+      "meaning": "cut material to shorten it",
+      "hint": "删减篇幅",
+      "example": {
+        "zh": "编辑删减了篇幅，却保留了关键数字。",
+        "en": "The editor shortened the article while keeping the key figures.",
+        "pinyin": "biān jí shān jiǎn le piān fú， què bǎo liú le guān jiàn shù zì。"
+      }
+    },
+    {
+      "hanzi": "淡化",
+      "pinyin": "dàn huà",
+      "meaning": "downplay; soften emphasis on",
+      "hint": "淡化影响",
+      "example": {
+        "zh": "原稿没有删去停运消息，却淡化了它对换乘的影响。",
+        "en": "The draft retained the shutdown news but downplayed its effect on connections.",
+        "pinyin": "yuán gǎo méi yǒu shān qù tíng yùn xiāo xī， què dàn huà le tā duì huàn chéng de yǐng xiǎng。"
+      }
+    },
+    {
+      "hanzi": "约束",
+      "pinyin": "yuē shù",
+      "meaning": "constraint; restrict",
+      "hint": "保留约束",
+      "example": {
+        "zh": "改写时要保留影响结论的约束。",
+        "en": "A rewrite should keep constraints that affect the conclusion.",
+        "pinyin": "gǎi xiě shí yào bǎo liú yǐng xiǎng jié lùn de yuē shù。"
+      }
+    },
+    {
+      "hanzi": "时限",
+      "pinyin": "shí xiàn",
+      "meaning": "time limit; deadline",
+      "hint": "明确时限",
+      "example": {
+        "zh": "通告没有明确试行的时限。",
+        "en": "The notice did not specify the trial period.",
+        "pinyin": "tōng gào méi yǒu míng què shì xíng de shí xiàn。"
+      }
+    },
+    {
+      "hanzi": "限于",
+      "pinyin": "xiàn yú",
+      "meaning": "be limited to",
+      "hint": "适用限于",
+      "example": {
+        "zh": "免费活动限于两个试点社区。",
+        "en": "The free event is limited to two pilot communities.",
+        "pinyin": "miǎn fèi huó dòng xiàn yú liǎng gè shì diǎn shè qū。"
+      }
+    },
+    {
+      "hanzi": "适用",
+      "pinyin": "shì yòng",
+      "meaning": "apply; be suitable",
+      "hint": "适用对象",
+      "example": {
+        "zh": "小字写明了政策的适用对象。",
+        "en": "The small print says whom the policy applies to.",
+        "pinyin": "xiǎo zì xiě míng le zhèng cè de shì yòng duì xiàng。"
+      }
+    },
+    {
+      "hanzi": "编排",
+      "pinyin": "biān pái",
+      "meaning": "arrange material",
+      "hint": "调整编排",
+      "example": {
+        "zh": "新版本调整了限定信息的编排。",
+        "en": "The revision rearranged where the qualifying information appears.",
+        "pinyin": "xīn bǎn běn tiáo zhěng le xiàn dìng xìn xī de biān pái。"
+      }
+    },
+    {
+      "hanzi": "删节",
+      "pinyin": "shān jié",
+      "meaning": "abridge; cut sections",
+      "hint": "删节引语",
+      "example": {
+        "zh": "删节引语时不要改变说话者的原意。",
+        "en": "Do not alter the speaker’s point when shortening a quotation.",
+        "pinyin": "shān jié yǐn yǔ shí bú yào gǎi biàn shuō huà zhě de yuán yì。"
+      }
+    },
+    {
+      "hanzi": "读者",
+      "pinyin": "dú zhě",
+      "meaning": "reader",
+      "hint": "读者误解",
+      "example": {
+        "zh": "编辑找了几位读者测试新标题。",
+        "en": "The editor asked readers to try the revised headline.",
+        "pinyin": "biān jí zhǎo le jǐ wèi dú zhě cè shì xīn biāo tí。"
+      }
+    },
+    {
+      "hanzi": "限定",
+      "pinyin": "xiàn dìng",
+      "meaning": "limit; qualify",
+      "hint": "限定条件",
+      "example": {
+        "zh": "时间和地区都是重要的限定条件。",
+        "en": "Time and place are important qualifiers.",
+        "pinyin": "shí jiān hé dì qū dōu shì zhòng yào de xiàn dìng tiáo jiàn。"
+      }
+    },
+    {
+      "hanzi": "突出",
+      "pinyin": "tū chū",
+      "meaning": "highlight; make stand out",
+      "hint": "突出核心",
+      "example": {
+        "zh": "标题优先突出能帮助读者作决定的条件。",
+        "en": "The headline foregrounds conditions readers need to make decisions.",
+        "pinyin": "biāo tí yōu xiān tū chū néng bāng zhù dú zhě zuò jué dìng de tiáo jiàn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Revise a short headline so an essential condition survives editing.",
+      "lines": [
+        {
+          "chinese": "我们把“周末试开放两周”缩成“图书馆开始延长开放”行不行？",
+          "english": "Can we shorten “two-week trial of extended weekend hours” to “library starts extending hours”?",
+          "pinyin": "wǒ men bǎ “ zhōu mò shì kāi fàng liǎng zhōu ” suō chéng “ tú shū guǎn kāi shǐ yán cháng kāi fàng ” xíng bù xíng？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那就没说只在周末，也没说明两周后需要复查。",
+          "english": "That removes both the weekend scope and the two-week review.",
+          "pinyin": "nà jiù méi shuō zhī zài zhōu mò， yě méi shuō míng liǎng zhōu hòu xū yào fù chá。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "可标题写不了所有细节。应该保留哪两个？",
+          "english": "We can’t fit everything. Which two details should stay?",
+          "pinyin": "kě biāo tí xiě bù liǎo suǒ yǒu xì jié。 yīng gāi bǎo liú nǎ liǎng gè？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "读者要决定哪天去，所以周末限定最重要；“试行”也要有。",
+          "english": "Readers need to know which days to go, so “weekends” matters most, along with “trial.”",
+          "pinyin": "dú zhě yào jué dìng nǎ tiān qù， suǒ yǐ zhōu mò xiàn dìng zuì zhòng yào；“ shì xíng ” yě yào yǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那写“图书馆试延长周末开放”，两周写进副标题？",
+          "english": "How about “Library trials longer weekend hours,” with the two weeks in the subtitle?",
+          "pinyin": "nà xiě “ tú shū guǎn shì yán cháng zhōu mò kāi fàng ”， liǎng zhōu xiě jìn fù biāo tí？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以，再在首段明确什么时候需要重新决定。",
+          "english": "Good. State when they’ll reconsider in the first paragraph.",
+          "pinyin": "kě yǐ， zài zài shǒu duàn míng què shén me shí hòu xū yào chóng xīn jué dìng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "What a shorter title must retain",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一份通告说明，图书馆将在两周内试行周末延长开放，工作日时间照旧。初稿标题只写“图书馆延长开放”，有读者因此以为周三晚上也能入馆。正文虽保留了周末限定，但放在靠后的段落里，容易被跳过。",
+          "english": "A notice said the library would try longer weekend hours for two weeks while weekday hours stayed the same. The first headline simply said “Library extends opening hours.” Some readers assumed Wednesday evening access was included. The weekend restriction remained in the text but appeared late enough to be skipped.",
+          "pinyin": "yí fèn tōng gào shuō míng， tú shū guǎn jiāng zài liǎng zhōu nèi shì xíng zhōu mò yán cháng kāi fàng， gōng zuò rì shí jiān zhào jiù。 chū gǎo biāo tí zhī xiě “ tú shū guǎn yán cháng kāi fàng ”， yǒu dú zhě yīn cǐ yǐ wéi zhōu sān wǎn shàng yě néng rù guǎn。 zhèng wén suī bǎo liú le zhōu mò xiàn dìng， dàn fàng zài kào hòu de duàn luò lǐ， róng yì bèi tiào guò。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "编辑没有把正文全塞进标题，而是把“试行”和“周末”移到显眼处，在副标题加上两周时限。复查日期写在首段。新版保持简短，同时让读者不会把临时的周末安排当作全周或长期调整。",
+          "english": "Rather than crowd the entire announcement into the headline, the editor made “trial” and “weekend” prominent and put the two-week limit in the subtitle, with the review date in the first paragraph. This kept it short without presenting temporary weekend hours as a permanent or all-week change.",
+          "pinyin": "biān jí méi yǒu bǎ zhèng wén quán sāi jìn biāo tí， ér shì bǎ “ shì xíng ” hé “ zhōu mò ” yí dào xiǎn yǎn chù， zài fù biāo tí jiā shàng liǎng zhōu shí xiàn。 fù chá rì qī xiě zài shǒu duàn。 xīn bǎn bǎo chí jiǎn duǎn， tóng shí ràng dú zhě bú huì bǎ lín shí de zhōu mò ān pái dàng zuò quán zhōu huò cháng qī tiáo zhěng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l32-g1",
+      "title": "省略、删减 and 淡化",
+      "formula": "省略条件 / 删减文字 / 淡化影响",
+      "summary": "省略 leaves something unstated. 删减 cuts material to reduce length. 淡化 retains a matter but makes it less prominent.",
+      "examples": [
+        {
+          "zh": "这个标题省略了只在周末开放的条件。",
+          "en": "The headline omitted the condition that it opens only on weekends.",
+          "pinyin": "zhè ge biāo tí shěng lüè le zhī zài zhōu mò kāi fàng de tiáo jiàn。"
+        },
+        {
+          "zh": "编辑删减了篇幅，却保留了关键数字。",
+          "en": "The editor shortened the article while keeping the key figures.",
+          "pinyin": "biān jí shān jiǎn le piān fú， què bǎo liú le guān jiàn shù zì。"
+        },
+        {
+          "zh": "原稿没有删去停运消息，却淡化了它对换乘的影响。",
+          "en": "The draft retained the shutdown news but downplayed its effect on connections.",
+          "pinyin": "yuán gǎo méi yǒu shān qù tíng yùn xiāo xī， què dàn huà le tā duì huàn chéng de yǐng xiǎng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l32-g2",
+      "title": "Keep an essential qualifier prominent",
+      "formula": "限于 + people/time/place / trial marker + narrower action",
+      "summary": "Before cutting a headline, ask whether losing the qualifier would change what readers do.",
+      "examples": [
+        {
+          "zh": "免费活动限于两个试点社区。",
+          "en": "The free event is limited to two pilot communities.",
+          "pinyin": "miǎn fèi huó dòng xiàn yú liǎng gè shì diǎn shè qū。"
+        },
+        {
+          "zh": "编辑没有把正文全塞进标题，而是把“试行”和“周末”移到显眼处，在副标题加上两周时限。复查日期写在首段。新版保持简短，同时让读者不会把临时的周末安排当作全周或长期调整。",
+          "en": "Rather than crowd the entire announcement into the headline, the editor made “trial” and “weekend” prominent and put the two-week limit in the subtitle, with the review date in the first paragraph. This kept it short without presenting temporary weekend hours as a permanent or all-week change.",
+          "pinyin": "biān jí méi yǒu bǎ zhèng wén quán sāi jìn biāo tí， ér shì bǎ “ shì xíng ” hé “ zhōu mò ” yí dào xiǎn yǎn chù， zài fù biāo tí jiā shàng liǎng zhōu shí xiàn。 fù chá rì qī xiě zài shǒu duàn。 xīn bǎn bǎo chí jiǎn duǎn， tóng shí ràng dú zhě bú huì bǎ lín shí de zhōu mò ān pái dàng zuò quán zhōu huò cháng qī tiáo zhěng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l32-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The free activity is limited to two pilot communities.",
+      "tokens": [
+        {
+          "zh": "限于",
+          "pinyin": "xiàn yú"
+        },
+        {
+          "zh": "试点社区。",
+          "pinyin": "shì diǎn shè qū。"
+        },
+        {
+          "zh": "免费活动",
+          "pinyin": "miǎn fèi huó dòng"
+        },
+        {
+          "zh": "两个",
+          "pinyin": "liǎng gè"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "限于 gives the scope, without implying citywide access."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l32-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Use the word for a detail that still appears but has less prominence.",
+      "sentenceBefore": "通知没有删去影响说明，却把它放在末段，",
+      "sentenceAfter": "了这一问题。",
+      "options": [
+        {
+          "text": "公布",
+          "explanation": "Merely describing publication does not capture the change in emphasis."
+        },
+        {
+          "text": "淡化",
+          "explanation": "Moving the information down reduced its emphasis."
+        },
+        {
+          "text": "省略",
+          "explanation": "The information is still there."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l32-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which days are part of the trial?",
+      "audioText": "两周内只延长周末的开放时间，工作日不变。",
+      "options": [
+        {
+          "text": "只延长周末",
+          "explanation": "Weekdays are unchanged."
+        },
+        {
+          "text": "周三和周四晚上",
+          "explanation": "Those are weekdays."
+        },
+        {
+          "text": "每天都延长",
+          "explanation": "The scope is explicitly weekend only."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l32-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Make a short title accurate and accessible.",
+      "speakerLine": "标题只能容下半句话，能删掉“周末”吗？",
+      "options": [
+        {
+          "text": "可以，越短越好，即使意思变了。",
+          "explanation": "Brevity should not change coverage."
+        },
+        {
+          "text": "不可以，所以标题必须包含正文全部内容。",
+          "explanation": "Less essential details can go elsewhere."
+        },
+        {
+          "text": "最好保留“周末”和“试行”，把详细时限放到副标题。",
+          "explanation": "These qualifiers keep the main claim usable."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the two limitations the old title obscured, the incorrect inference and how the new notice divided the information.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "图书馆只计划试行两周的周末延时，工作日时间不变。旧标题只写延长开放，使读者误以为周三晚上也能入馆；正文的限制又排得太后。新版本在标题保留“周末”和“试行”，副标题注明两周时限，首段公布复查日期，让简短的标题仍能帮助读者正确安排出行。",
+    "checklist": [
+      "Keep the limited days and duration.",
+      "Name the specific misunderstanding.",
+      "Explain the roles of title, subtitle and first paragraph."
+    ],
+    "source": "一份通告说明，图书馆将在两周内试行周末延长开放，工作日时间照旧。初稿标题只写“图书馆延长开放”，有读者因此以为周三晚上也能入馆。正文虽保留了周末限定，但放在靠后的段落里，容易被跳过。\n\n编辑没有把正文全塞进标题，而是把“试行”和“周末”移到显眼处，在副标题加上两周时限。复查日期写在首段。新版保持简短，同时让读者不会把临时的周末安排当作全周或长期调整。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l32-q1",
+      "prompt": "What did the initial title cause some readers to infer?",
+      "options": [
+        {
+          "text": "只有图书馆员工能看到通知。",
+          "explanation": "Readers saw the heading."
+        },
+        {
+          "text": "工作日晚上也会延长开放。",
+          "explanation": "Without a limit, it sounded all-week."
+        },
+        {
+          "text": "图书馆两周后永久停止开放。",
+          "explanation": "The change was an extension trial."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l32-q2",
+      "prompt": "What stayed in the revised title?",
+      "options": [
+        {
+          "text": "周末和试行。",
+          "explanation": "Both are essential to the claim’s scope."
+        },
+        {
+          "text": "每一天的所有开放时刻。",
+          "explanation": "The headline remained short."
+        },
+        {
+          "text": "原先容易误导的笼统表达。",
+          "explanation": "The scope was made explicit."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l32-q3",
+      "prompt": "Where did the new version put the review date?",
+      "options": [
+        {
+          "text": "网页最后一行。",
+          "explanation": "The previous version placed key facts too far down."
+        },
+        {
+          "text": "只放在内部纪要。",
+          "explanation": "It was published for readers."
+        },
+        {
+          "text": "首段。",
+          "explanation": "It appears early in the text."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

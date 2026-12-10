@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 4,
+  "number": 13,
+  "slug": "hsk5-a-rest-that-works",
+  "title": "A rest that works",
+  "chinese": "休息也要讲方法",
+  "pinyin": "xiū xi yě yào jiǎng fāng fǎ",
+  "subtitle": "Discuss fatigue and agree on a break that fits a shared schedule.",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 疲劳 from 辛苦.",
+    "Use 尽量 for what is possible and 尽力 for effort.",
+    "Propose a break that everyone can actually take."
+  ],
+  "words": [
+    {
+      "hanzi": "疲劳",
+      "pinyin": "pí láo",
+      "meaning": "fatigue; fatigued",
+      "hint": "感到疲劳",
+      "example": {
+        "zh": "下午连续工作三小时以后，她感到疲劳。",
+        "en": "She felt fatigued after working three hours straight in the afternoon.",
+        "pinyin": "xià wǔ lián xù gōng zuò sān xiǎo shí yǐ hòu， tā gǎn dào pí láo。"
+      }
+    },
+    {
+      "hanzi": "辛苦",
+      "pinyin": "xīn kǔ",
+      "meaning": "hard or tiring work; put in effort",
+      "hint": "工作辛苦",
+      "example": {
+        "zh": "这周每天都要搬设备，大家工作很辛苦。",
+        "en": "Everyone has worked hard moving equipment daily this week.",
+        "pinyin": "zhè zhōu měi tiān dōu yào bān shè bèi， dà jiā gōng zuò hěn xīn kǔ。"
+      }
+    },
+    {
+      "hanzi": "尽量",
+      "pinyin": "jǐn liàng",
+      "meaning": "as far as possible",
+      "hint": "尽量提前",
+      "example": {
+        "zh": "请尽量提前到，好安排交接。",
+        "en": "Arrive early if you can so we can organize the handover.",
+        "pinyin": "qǐng jǐn liàng tí qián dào， hǎo ān pái jiāo jiē。"
+      }
+    },
+    {
+      "hanzi": "尽力",
+      "pinyin": "jìn lì",
+      "meaning": "do one’s best",
+      "hint": "尽力完成",
+      "example": {
+        "zh": "他会尽力完成自己的部分。",
+        "en": "He’ll do his best to finish his part.",
+        "pinyin": "tā huì jìn lì wán chéng zì jǐ de bù fen。"
+      }
+    },
+    {
+      "hanzi": "效率",
+      "pinyin": "xiào lǜ",
+      "meaning": "efficiency",
+      "hint": "工作效率",
+      "example": {
+        "zh": "一边接电话一边核对数字会降低效率。",
+        "en": "Checking figures while answering calls reduces efficiency.",
+        "pinyin": "yì biān jiē diàn huà yì biān hé duì shù zì huì jiàng dī xiào lǜ。"
+      }
+    },
+    {
+      "hanzi": "精神",
+      "pinyin": "jīng shen",
+      "meaning": "energy; alertness",
+      "hint": "有精神",
+      "example": {
+        "zh": "今天午休之后，我觉得更有精神。",
+        "en": "I felt more alert after today's midday break.",
+        "pinyin": "jīn tiān wǔ xiū zhī hòu， wǒ jué de gèng yǒu jīng shén。"
+      }
+    },
+    {
+      "hanzi": "轮流",
+      "pinyin": "lún liú",
+      "meaning": "take turns",
+      "hint": "轮流休息",
+      "example": {
+        "zh": "两个人可以轮流休息，窗口不用关闭。",
+        "en": "The two staff can take turns resting without closing the window.",
+        "pinyin": "liǎng gè rén kě yǐ lún liú xiū xi， chuāng kǒu bú yòng guān bì。"
+      }
+    },
+    {
+      "hanzi": "集中",
+      "pinyin": "jí zhōng",
+      "meaning": "concentrate; gather",
+      "hint": "集中注意力",
+      "example": {
+        "zh": "有噪声时很难集中注意力。",
+        "en": "It's hard to concentrate amid noise.",
+        "pinyin": "yǒu zào shēng shí hěn nán jí zhōng zhù yì lì。"
+      }
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáo zhěng",
+      "meaning": "adjust",
+      "hint": "调整时间",
+      "example": {
+        "zh": "如果下午人多，可以调整休息时间。",
+        "en": "If afternoons are busy, we can move the break.",
+        "pinyin": "rú guǒ xià wǔ rén duō， kě yǐ tiáo zhěng xiū xi shí jiān。"
+      }
+    },
+    {
+      "hanzi": "持续",
+      "pinyin": "chí xù",
+      "meaning": "continue; last",
+      "hint": "持续半小时",
+      "example": {
+        "zh": "上午的排队持续了半小时。",
+        "en": "The morning queue lasted for half an hour.",
+        "pinyin": "shàng wǔ de pái duì chí xù le bàn xiǎo shí。"
+      }
+    },
+    {
+      "hanzi": "安排",
+      "pinyin": "ān pái",
+      "meaning": "arrange",
+      "hint": "安排休息",
+      "example": {
+        "zh": "负责人为每个班次安排了短暂的休息。",
+        "en": "The coordinator scheduled a short break for every shift.",
+        "pinyin": "fù zé rén wéi měi gè bān cì ān pái le duǎn zàn de xiū xi。"
+      }
+    },
+    {
+      "hanzi": "预留",
+      "pinyin": "yù liú",
+      "meaning": "set aside in advance",
+      "hint": "预留时间",
+      "example": {
+        "zh": "写日程时要为交接预留时间。",
+        "en": "Leave time for handovers in the schedule.",
+        "pinyin": "xiě rì chéng shí yào wèi jiāo jiē yù liú shí jiān。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Discuss fatigue and agree on a break that fits a shared schedule.",
+      "lines": [
+        {
+          "chinese": "下午三点以后我特别容易看漏表格里的数字。",
+          "english": "After three I’m especially likely to miss numbers on the forms.",
+          "pinyin": "xià wǔ sān diǎn yǐ hòu wǒ tè bié róng yì kàn lòu biǎo gé lǐ de shù zì。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那段时间你已经连续值班很久了，能不能加一次短休息？",
+          "english": "You’ve been staffing the desk a long time by then. Could you take a short break?",
+          "pinyin": "nà duàn shí jiān nǐ yǐ jīng lián xù zhí bān hěn jiǔ le， néng bu néng jiā yí cì duǎn xiū xi？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "窗口只有两个人，总不能一起离开。",
+          "english": "There are only two of us. We cannot both leave.",
+          "pinyin": "chuāng kǒu zhǐ yǒu liǎng gè rén， zǒng bù néng yì qǐ lí kāi。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我们轮流休息十分钟，再留两分钟交接。",
+          "english": "Let’s take ten minutes each and allow two minutes to hand over.",
+          "pinyin": "wǒ men lún liú xiū xi shí fēn zhōng， zài liú liǎng fēn zhōng jiāo jiē。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我会尽量把要接着处理的单子提前标出来。",
+          "english": "I’ll mark outstanding forms beforehand where I can.",
+          "pinyin": "wǒ huì jǐn liàng bǎ yào jiē zhe chǔ lǐ de dān zi tí qián biāo chū lái。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "试一周，看看忙的时候能不能做到。",
+          "english": "Try it for a week and see whether it is workable when things are busy.",
+          "pinyin": "shì yì zhōu， kàn kàn máng de shí hòu néng bu néng zuò dào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A break that can be taken",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "办事窗口原先规定员工自行找时间休息。忙起来时，人们常常把休息推到下班前，下午核对表格的错误也更多。主管发现，问题不在于员工没有尽力，而在于没人接手他们正在处理的工作。",
+          "english": "The service desk originally let staff find their own time to take breaks. When busy, people often delayed breaks until near closing, and more form-checking errors occurred in the afternoon. The supervisor found that the problem was not a lack of effort: no one could take over the work in progress.",
+          "pinyin": "bàn shì chuāng kǒu yuán xiān guī dìng yuán gōng zì xíng zhǎo shí jiān xiū xi。 máng qǐ lái shí， rén men cháng cháng bǎ xiū xi tuī dào xià bān qián， xià wǔ hé duì biǎo gé de cuò wù yě gèng duō。 zhǔ guǎn fā xiàn， wèn tí bú zài yú yuán gōng méi yǒu jìn lì， ér zài yú méi rén jiē shǒu tā men zhèng zài chǔ lǐ de gōng zuò。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "主管后来安排两人错开休息，并预留两分钟交接未办完的单子。一周后，多数员工按计划休息了，但星期三下午客流高峰仍不合适。小组决定保留轮流休息的办法，把当天的第一次休息提前。",
+          "english": "The supervisor then staggered the breaks and left two minutes to hand over unfinished forms. A week later most staff had taken breaks as planned, but the Wednesday afternoon peak was still a poor fit. The team kept the rotating breaks and moved the first Wednesday break earlier.",
+          "pinyin": "zhǔ guǎn hòu lái ān pái liǎng rén cuò kāi xiū xi， bìng yù liú liǎng fēn zhōng jiāo jiē wèi bàn wán de dān zi。 yì zhōu hòu， duō shù yuán gōng àn jì huà xiū xi le， dàn xīng qī sān xià wǔ kè liú gāo fēng réng bù hé shì。 xiǎo zǔ jué dìng bǎo liú lún liú xiū xi de bàn fǎ， bǎ dāng tiān de dì yī cì xiū xi tí qián。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l13-g1",
+      "title": "疲劳 and 辛苦",
+      "formula": "感到疲劳 / 工作辛苦",
+      "summary": "疲劳 names physical or mental tiredness. 辛苦 describes demanding work or effort and can acknowledge what someone has done.",
+      "examples": [
+        {
+          "zh": "下午连续工作三小时以后，她感到疲劳。",
+          "en": "She felt fatigued after working three hours straight in the afternoon.",
+          "pinyin": "xià wǔ lián xù gōng zuò sān xiǎo shí yǐ hòu， tā gǎn dào pí láo。"
+        },
+        {
+          "zh": "这周每天都要搬设备，大家工作很辛苦。",
+          "en": "Everyone has worked hard moving equipment daily this week.",
+          "pinyin": "zhè zhōu měi tiān dōu yào bān shè bèi， dà jiā gōng zuò hěn xīn kǔ。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l13-g2",
+      "title": "尽量 and 尽力",
+      "formula": "尽量 + feasible adjustment / 尽力 + task",
+      "summary": "尽量 asks for an action as far as conditions permit. 尽力 emphasizes the effort someone will put into carrying a task out.",
+      "examples": [
+        {
+          "zh": "请尽量提前到，好安排交接。",
+          "en": "Arrive early if you can so we can organize the handover.",
+          "pinyin": "qǐng jǐn liàng tí qián dào， hǎo ān pái jiāo jiē。"
+        },
+        {
+          "zh": "他会尽力完成自己的部分。",
+          "en": "He’ll do his best to finish his part.",
+          "pinyin": "tā huì jìn lì wán chéng zì jǐ de bù fen。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l13-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Set aside time for the handover when you write the schedule.",
+      "tokens": [
+        {
+          "zh": "要",
+          "pinyin": "yào"
+        },
+        {
+          "zh": "预留时间。",
+          "pinyin": "yù liú shí jiān。"
+        },
+        {
+          "zh": "写日程时，",
+          "pinyin": "xiě rì chéng shí，"
+        },
+        {
+          "zh": "为交接",
+          "pinyin": "wèi jiāo jiē"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "为交接 gives the purpose of reserving time."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l13-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Acknowledge the limits of the schedule.",
+      "sentenceBefore": "请",
+      "sentenceAfter": "提前确认，不过忙时可以晚一点。",
+      "options": [
+        {
+          "text": "疲劳",
+          "explanation": "This names a condition, not an instruction."
+        },
+        {
+          "text": "持续",
+          "explanation": "This does not modify advance confirmation that way."
+        },
+        {
+          "text": "尽量",
+          "explanation": "This allows for practical limits."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l13-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "How will the workers keep the service desk open?",
+      "audioText": "我们不一起休息，每个人轮流休息十分钟。",
+      "options": [
+        {
+          "text": "缩短窗口开放时间",
+          "explanation": "Hours are unchanged."
+        },
+        {
+          "text": "轮流休息",
+          "explanation": "Staggered breaks keep someone at the desk."
+        },
+        {
+          "text": "两人同时离开",
+          "explanation": "That is specifically rejected."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l13-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Propose a fair change for an unusually busy afternoon.",
+      "speakerLine": "星期三三点没法休息，要取消这次安排吗？",
+      "options": [
+        {
+          "text": "试着提前第一轮休息，再安排人接手未办完的单子。",
+          "explanation": "It retains the break and anticipates the busiest time."
+        },
+        {
+          "text": "大家都不要休息了。",
+          "explanation": "It discards the arrangement instead of adapting it."
+        },
+        {
+          "text": "两个人一起在三点离开。",
+          "explanation": "There would be no one to cover the window."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Propose a break schedule for two people at a busy service desk. State who covers the desk and how to handle the busiest day.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "下午我们轮流休息十分钟，每次先留两分钟交接未办完的单子，窗口由另一人负责。星期三三点以后客流较多，第一轮休息尽量提前。试行一周后，再根据两个人实际休息的时间调整日程。",
+    "checklist": [
+      "Specify the rotation.",
+      "Keep the desk covered during the break.",
+      "Adapt it to the busiest day and check that it worked."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l13-q1",
+      "prompt": "What prevented staff from taking breaks?",
+      "options": [
+        {
+          "text": "主管不准他们休息。",
+          "explanation": "Staff had permission but no coverage."
+        },
+        {
+          "text": "员工没有意识到下午会忙。",
+          "explanation": "The schedule did not organize coverage."
+        },
+        {
+          "text": "没人接手他们正在处理的工作。",
+          "explanation": "A handover was missing."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l13-q2",
+      "prompt": "What did the handover time allow?",
+      "options": [
+        {
+          "text": "当天不再核对表格。",
+          "explanation": "The work still needed to be checked."
+        },
+        {
+          "text": "交代未办完的单子。",
+          "explanation": "The next person could continue pending work."
+        },
+        {
+          "text": "关闭窗口两小时。",
+          "explanation": "The service stayed open."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l13-q3",
+      "prompt": "Which part of the plan was changed after the trial?",
+      "options": [
+        {
+          "text": "星期三的第一次休息提前。",
+          "explanation": "The busy slot needed an adjustment."
+        },
+        {
+          "text": "所有值班人员同时休息。",
+          "explanation": "The rotating arrangement remained."
+        },
+        {
+          "text": "第一周的记录全部取消。",
+          "explanation": "The observations informed the adjustment."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

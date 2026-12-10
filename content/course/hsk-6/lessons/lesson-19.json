@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 5,
+  "number": 19,
+  "slug": "hsk6-measuring-recovery",
+  "title": "Measuring recovery",
+  "chinese": "恢复到了什么程度",
+  "pinyin": "huī fù dào le shén me chéng dù",
+  "subtitle": "Read a reopening report and distinguish an improved total from full recovery.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 复苏、复原 and 恢复.",
+    "Compare indicators with different baselines and time frames.",
+    "Summarize who remains affected despite an overall improvement."
+  ],
+  "words": [
+    {
+      "hanzi": "复苏",
+      "pinyin": "fù sū",
+      "meaning": "revive; recover after downturn",
+      "hint": "客流逐渐复苏",
+      "example": {
+        "zh": "商业街的客流在春天逐渐复苏。",
+        "en": "Foot traffic on the shopping street gradually recovered in spring.",
+        "pinyin": "shāng yè jiē de kè liú zài chūn tiān zhú jiàn fù sū。"
+      }
+    },
+    {
+      "hanzi": "复原",
+      "pinyin": "fù yuán",
+      "meaning": "return to an original form or condition",
+      "hint": "修复复原",
+      "example": {
+        "zh": "修理人员按旧图把损坏的路牌复原。",
+        "en": "Workers restored the damaged sign to its original form using old plans.",
+        "pinyin": "xiū lǐ rén yuán àn jiù tú bǎ sǔn huài de lù pái fù yuán。"
+      }
+    },
+    {
+      "hanzi": "恢复",
+      "pinyin": "huī fù",
+      "meaning": "resume; regain",
+      "hint": "恢复服务",
+      "example": {
+        "zh": "车站周一恢复了接驳服务。",
+        "en": "The station resumed shuttle service on Monday.",
+        "pinyin": "chē zhàn zhōu yī huī fù le jiē bó fú wù。"
+      }
+    },
+    {
+      "hanzi": "基准",
+      "pinyin": "jī zhǔn",
+      "meaning": "benchmark",
+      "hint": "以往基准",
+      "example": {
+        "zh": "测算时以往年同月客流作为基准。",
+        "en": "The estimate uses foot traffic in the same month of earlier years as its benchmark.",
+        "pinyin": "cè suàn shí yǐ wǎng nián tóng yuè kè liú zuò wéi jī zhǔn。"
+      }
+    },
+    {
+      "hanzi": "波动",
+      "pinyin": "bō dòng",
+      "meaning": "fluctuation",
+      "hint": "季节波动",
+      "example": {
+        "zh": "报告对季节波动作了说明。",
+        "en": "The report accounted for seasonal fluctuations.",
+        "pinyin": "bào gào duì jì jié bō dòng zuò le shuō míng。"
+      }
+    },
+    {
+      "hanzi": "分化",
+      "pinyin": "fēn huà",
+      "meaning": "diverge; differentiate",
+      "hint": "经营情况分化",
+      "example": {
+        "zh": "街口和巷内商户的经营情况开始分化。",
+        "en": "Outcomes diverged between street-front shops and shops in the alley.",
+        "pinyin": "jiē kǒu hé xiàng nèi shāng hù de jīng yíng qíng kuàng kāi shǐ fēn huà。"
+      }
+    },
+    {
+      "hanzi": "迂回",
+      "pinyin": "yū huí",
+      "meaning": "roundabout; take an indirect route",
+      "hint": "迂回路线",
+      "example": {
+        "zh": "临时便道较为迂回，对一些人不方便。",
+        "en": "The temporary path is roundabout and inconvenient for some users.",
+        "pinyin": "lín shí biàn dào jiào wéi yū huí， duì yì xiē rén bù fāng biàn。"
+      }
+    },
+    {
+      "hanzi": "滞后",
+      "pinyin": "zhì hòu",
+      "meaning": "lag behind",
+      "hint": "客流恢复滞后",
+      "example": {
+        "zh": "小巷里的商店客流恢复相对滞后。",
+        "en": "Shops in the alleys lagged in recovering foot traffic.",
+        "pinyin": "xiǎo xiàng lǐ de shāng diàn kè liú huī fù xiāng duì zhì hòu。"
+      }
+    },
+    {
+      "hanzi": "衔接",
+      "pinyin": "xián jiē",
+      "meaning": "connect; coordinate at transition",
+      "hint": "交通衔接",
+      "example": {
+        "zh": "新站开放后，公交和步行路线需要衔接。",
+        "en": "Bus and pedestrian routes need to connect after the station opens.",
+        "pinyin": "xīn zhàn kāi fàng hòu， gōng jiāo hé bù xíng lù xiàn xū yào xián jiē。"
+      }
+    },
+    {
+      "hanzi": "反弹",
+      "pinyin": "fǎn tán",
+      "meaning": "rebound",
+      "hint": "销量反弹",
+      "example": {
+        "zh": "节假日结束前，礼品销量出现反弹。",
+        "en": "Gift sales rebounded before the end of the holiday.",
+        "pinyin": "jié jià rì jié shù qián， lǐ pǐn xiāo liàng chū xiàn fǎn tán。"
+      }
+    },
+    {
+      "hanzi": "缺口",
+      "pinyin": "quē kǒu",
+      "meaning": "gap; shortfall",
+      "hint": "通行缺口",
+      "example": {
+        "zh": "仍有一条支路存在通行缺口。",
+        "en": "One side road still has an access gap.",
+        "pinyin": "réng yǒu yì tiáo zhī lù cún zài tōng xíng quē kǒu。"
+      }
+    },
+    {
+      "hanzi": "持续",
+      "pinyin": "chí xù",
+      "meaning": "continue; persist",
+      "hint": "持续改善",
+      "example": {
+        "zh": "三个月后，管理方才确认该路段通行持续改善。",
+        "en": "Management confirmed continuing access improvements only after three months.",
+        "pinyin": "sān gè yuè hòu， guǎn lǐ fāng cái què rèn gāi lù duàn tōng xíng chí xù gǎi shàn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a reopening report and distinguish an improved total from full recovery.",
+      "lines": [
+        {
+          "chinese": "新桥开了，报告可以写商业街已经恢复正常吗？",
+          "english": "The new bridge is open. Can the report say the shopping street is back to normal?",
+          "pinyin": "xīn qiáo kāi le， bào gào kě yǐ xiě shāng yè jiē yǐ jīng huī fù zhèng cháng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "主街客流恢复了不少，可是连接巷子的两条支路还没开放。",
+          "english": "Main-street foot traffic has recovered substantially, but two links to the alleys remain closed.",
+          "pinyin": "zhǔ jiē kè liú huī fù le bù shǎo， kě shì lián jiē xiàng zi de liǎng tiáo zhī lù hái méi kāi fàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那至少可以说主街出现了复苏。",
+          "english": "At least we can say the main street showed signs of recovery.",
+          "pinyin": "nà zhì shǎo kě yǐ shuō zhǔ jiē chū xiàn le fù sū。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以，但要说明相比哪个时期，还要分开写主街和小巷。",
+          "english": "Yes, but specify the benchmark and report the main street and alleys separately.",
+          "pinyin": "kě yǐ， dàn yào shuō míng xiāng bǐ nǎ gè shí qī， hái yào fēn kāi xiě zhǔ jiē hé xiǎo xiàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我们用去年同月的数据，再补查巷内商户。",
+          "english": "We’ll use the same month last year and collect more data from the alley shops.",
+          "pinyin": "wǒ men yòng qù nián tóng yuè de shù jù， zài bǔ chá xiàng nèi shāng hù。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "没错。设施恢复开放不等于不同地方的生意都恢复。",
+          "english": "Exactly. Facilities reopening doesn’t mean business has recovered everywhere.",
+          "pinyin": "méi cuò。 shè shī huī fù kāi fàng bù děng yú bù tóng dì fāng de shēng yì dōu huī fù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Reopening versus returning to normal",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "河边商业街修桥后重新开放。首月，主街客流达到去年同月的九成，管理处原拟宣布全街已经复原。但巷内商户反映，两条人行支路仍关闭，顾客需要绕行。工作人员按同一时间段分区观测，发现巷内客流只达到原来的一半。",
+          "english": "A riverside shopping street reopened after bridge repairs. In the first month, main-street foot traffic reached 90 percent of the same month last year, and management planned to declare the whole area restored. Alley shopkeepers reported that visitors still had to detour around two closed links. Observations by zone in the same time slots showed alley traffic was only half its former level.",
+          "pinyin": "hé biān shāng yè jiē xiū qiáo hòu chóng xīn kāi fàng。 shǒu yuè， zhǔ jiē kè liú dá dào qù nián tóng yuè de jiǔ chéng， guǎn lǐ chù yuán nǐ xuān bù quán jiē yǐ jīng fù yuán。 dàn xiàng nèi shāng hù fǎn yìng， liǎng tiáo rén xíng zhī lù réng guān bì， gù kè xū yào rào xíng。 gōng zuò rén yuán àn tóng yì shí jiān duàn fēn qū guān cè， fā xiàn xiàng nèi kè liú zhī dá dào yuán lái de yí bàn。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "报告因此保留了主街客流复苏的结论，同时注明支路还没恢复开放，巷内经营仍有困难。管理处计划改善步行衔接，并在支路开放一个月后按相同口径复测。",
+          "english": "The report kept the finding of recovery on the main street while noting the side routes remained closed and alley shops still faced difficulty. Management planned to improve walking connections and measure again on the same basis one month after the links reopen.",
+          "pinyin": "bào gào yīn cǐ bǎo liú le zhǔ jiē kè liú fù sū de jié lùn， tóng shí zhù míng zhī lù hái méi huī fù kāi fàng， xiàng nèi jīng yíng réng yǒu kùn nán。 guǎn lǐ chù jì huà gǎi shàn bù xíng xián jiē， bìng zài zhī lù kāi fàng yí gè yuè hòu àn xiāng tóng kǒu jìng fù cè。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l19-g1",
+      "title": "复苏、复原 and 恢复",
+      "formula": "生意复苏 / 设施复原 / 服务恢复",
+      "summary": "复苏 describes activity picking up after decline. 复原 focuses on returning something to a previous form or condition. 恢复 is broader, including resuming an operation.",
+      "examples": [
+        {
+          "zh": "商业街的客流在春天逐渐复苏。",
+          "en": "Foot traffic on the shopping street gradually recovered in spring.",
+          "pinyin": "shāng yè jiē de kè liú zài chūn tiān zhú jiàn fù sū。"
+        },
+        {
+          "zh": "修理人员按旧图把损坏的路牌复原。",
+          "en": "Workers restored the damaged sign to its original form using old plans.",
+          "pinyin": "xiū lǐ rén yuán àn jiù tú bǎ sǔn huài de lù pái fù yuán。"
+        },
+        {
+          "zh": "车站周一恢复了接驳服务。",
+          "en": "The station resumed shuttle service on Monday.",
+          "pinyin": "chē zhàn zhōu yī huī fù le jiē bó fú wù。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l19-g2",
+      "title": "Qualify a recovery claim",
+      "formula": "达到 + baseline share / 仍 + outstanding condition",
+      "summary": "State the measure and benchmark, then preserve the limitation that keeps the claim from being general.",
+      "examples": [
+        {
+          "zh": "河边商业街修桥后重新开放。首月，主街客流达到去年同月的九成，管理处原拟宣布全街已经复原。但巷内商户反映，两条人行支路仍关闭，顾客需要绕行。工作人员按同一时间段分区观测，发现巷内客流只达到原来的一半。",
+          "en": "A riverside shopping street reopened after bridge repairs. In the first month, main-street foot traffic reached 90 percent of the same month last year, and management planned to declare the whole area restored. Alley shopkeepers reported that visitors still had to detour around two closed links. Observations by zone in the same time slots showed alley traffic was only half its former level.",
+          "pinyin": "hé biān shāng yè jiē xiū qiáo hòu chóng xīn kāi fàng。 shǒu yuè， zhǔ jiē kè liú dá dào qù nián tóng yuè de jiǔ chéng， guǎn lǐ chù yuán nǐ xuān bù quán jiē yǐ jīng fù yuán。 dàn xiàng nèi shāng hù fǎn yìng， liǎng tiáo rén xíng zhī lù réng guān bì， gù kè xū yào rào xíng。 gōng zuò rén yuán àn tóng yì shí jiān duàn fēn qū guān cè， fā xiàn xiàng nèi kè liú zhī dá dào yuán lái de yí bàn。"
+        },
+        {
+          "zh": "报告因此保留了主街客流复苏的结论，同时注明支路还没恢复开放，巷内经营仍有困难。管理处计划改善步行衔接，并在支路开放一个月后按相同口径复测。",
+          "en": "The report kept the finding of recovery on the main street while noting the side routes remained closed and alley shops still faced difficulty. Management planned to improve walking connections and measure again on the same basis one month after the links reopen.",
+          "pinyin": "bào gào yīn cǐ bǎo liú le zhǔ jiē kè liú fù sū de jié lùn， tóng shí zhù míng zhī lù hái méi huī fù kāi fàng， xiàng nèi jīng yíng réng yǒu kùn nán。 guǎn lǐ chù jì huà gǎi shàn bù xíng xián jiē， bìng zài zhī lù kāi fàng yí gè yuè hòu àn xiāng tóng kǒu jìng fù cè。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l19-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The shuttle service resumed Monday, but the links to the alleys did not.",
+      "tokens": [
+        {
+          "zh": "周一恢复了，",
+          "pinyin": "zhōu yī huī fù le，"
+        },
+        {
+          "zh": "通往小巷的支路",
+          "pinyin": "tōng wǎng xiǎo xiàng de zhī lù"
+        },
+        {
+          "zh": "接驳服务",
+          "pinyin": "jiē bó fú wù"
+        },
+        {
+          "zh": "但",
+          "pinyin": "dàn"
+        },
+        {
+          "zh": "还没有开放。",
+          "pinyin": "hái méi yǒu kāi fàng。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "但 preserves the difference between the two developments."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l19-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Describe the gradual return of business after a downturn.",
+      "sentenceBefore": "随着主街客流回升，沿街商业开始",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "迂回",
+          "explanation": "It describes a roundabout route or method."
+        },
+        {
+          "text": "衔接",
+          "explanation": "It means linking activities or routes."
+        },
+        {
+          "text": "复苏",
+          "explanation": "It describes recovery in activity."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l19-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which group remains behind?",
+      "audioText": "主街客流达到九成，巷内的客流还是只有过去的一半。",
+      "options": [
+        {
+          "text": "两处恢复水平完全相同",
+          "explanation": "The figures differ."
+        },
+        {
+          "text": "巷内商户",
+          "explanation": "The comparison shows a much larger gap in the alleys."
+        },
+        {
+          "text": "主街商户完全没有客流",
+          "explanation": "Main-street traffic is at 90 percent."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l19-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Give a precise update after partial recovery.",
+      "speakerLine": "可以说所有区域都回到以前的运营水平了吧？",
+      "options": [
+        {
+          "text": "主街恢复较快，巷内仍受支路关闭影响，需要分开说明。",
+          "explanation": "It preserves the uneven recovery and access constraint."
+        },
+        {
+          "text": "可以，因为一处恢复就代表其他地方。",
+          "explanation": "A result for one zone does not establish all others."
+        },
+        {
+          "text": "不能，因为主街完全没有改善。",
+          "explanation": "The main street did recover substantially."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the difference in recovery across the two areas, explain the outstanding access issue, and state the next measurement.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "新桥开放后，主街首月客流达去年同月九成，管理处原拟宣布全街复原。复查发现，两条通往小巷的支路仍未开放，顾客需要绕行，巷内客流仅及原来一半。报告于是分区说明恢复程度，管理处将改善步行衔接，并在支路开放一个月后用相同口径复测。",
+    "checklist": [
+      "Keep the two figures and areas distinct.",
+      "Preserve the remaining route closures.",
+      "State when and how comparability will be maintained."
+    ],
+    "source": "河边商业街修桥后重新开放。首月，主街客流达到去年同月的九成，管理处原拟宣布全街已经复原。但巷内商户反映，两条人行支路仍关闭，顾客需要绕行。工作人员按同一时间段分区观测，发现巷内客流只达到原来的一半。\n\n报告因此保留了主街客流复苏的结论，同时注明支路还没恢复开放，巷内经营仍有困难。管理处计划改善步行衔接，并在支路开放一个月后按相同口径复测。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l19-q1",
+      "prompt": "What did the initial headline overstate?",
+      "options": [
+        {
+          "text": "把巷内客流的一半说成零。",
+          "explanation": "The early draft did not account for alley data."
+        },
+        {
+          "text": "说新桥不存在。",
+          "explanation": "The bridge had reopened."
+        },
+        {
+          "text": "把主街的客流变化当作全街复原。",
+          "explanation": "The main-street figure was generalized too widely."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l19-q2",
+      "prompt": "Which practical issue limited access to the alleys?",
+      "options": [
+        {
+          "text": "天气连续停雨。",
+          "explanation": "The cause identified was route closure."
+        },
+        {
+          "text": "两条人行支路尚未开放。",
+          "explanation": "Customers had to detour."
+        },
+        {
+          "text": "街区已经取消所有步行路线。",
+          "explanation": "There were temporary alternatives."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l19-q3",
+      "prompt": "How will management check further recovery?",
+      "options": [
+        {
+          "text": "支路开放一个月后按相同口径复测。",
+          "explanation": "This preserves comparability and allows time for a response."
+        },
+        {
+          "text": "只看开放当天最忙的时候。",
+          "explanation": "That would use a different time frame."
+        },
+        {
+          "text": "重复原来的标题，无须实测。",
+          "explanation": "The report called for new observations."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

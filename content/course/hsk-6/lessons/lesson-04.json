@@ -1,0 +1,525 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 1,
+  "number": 4,
+  "slug": "hsk6-reading-the-balance-of-views",
+  "title": "Reading the balance of views",
+  "chinese": "从争论中抓住重点",
+  "pinyin": "cóng zhēng lùn zhōng zhuā zhù zhòng diǎn",
+  "subtitle": "Summarize a disagreement fairly and identify what each side is willing to test.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 质疑, 反驳 and 反对.",
+    "Use 尽管…仍… to preserve concessions and continuing disagreement.",
+    "Summarize more than one position without inventing a majority or a conclusion."
+  ],
+  "words": [
+    {
+      "hanzi": "质疑",
+      "pinyin": "zhì yí",
+      "meaning": "question the basis of a claim",
+      "hint": "Can ask for evidence before deciding whether to accept the claim.",
+      "example": {
+        "zh": "居民质疑预测客流量的依据。",
+        "en": "Residents questioned the basis for predicted visitor numbers.",
+        "pinyin": "jū mín zhì yí yù cè kè liú liàng de yī jù。"
+      }
+    },
+    {
+      "hanzi": "反驳",
+      "pinyin": "fǎn bó",
+      "meaning": "rebut",
+      "hint": "A rebuttal directly responds to a specific claim or supporting reason.",
+      "example": {
+        "zh": "研究员用上一年的记录反驳了这一说法。",
+        "en": "The researcher rebutted that claim with records from the previous year.",
+        "pinyin": "yán jiū yuán yòng shàng yì nián de jì lù fǎn bó le zhè yì shuō fǎ。"
+      }
+    },
+    {
+      "hanzi": "反对",
+      "pinyin": "fǎn duì",
+      "meaning": "oppose",
+      "hint": "Opposing a proposal need not include a rebuttal of its evidence.",
+      "example": {
+        "zh": "有人反对关闭唯一的侧门。",
+        "en": "Some people opposed closing the only side door.",
+        "pinyin": "yǒu rén fǎn duì guān bì wéi yī de cè mén。"
+      }
+    },
+    {
+      "hanzi": "辩解",
+      "pinyin": "biàn jiě",
+      "meaning": "explain oneself in defense",
+      "hint": "Often used when defending a decision after criticism.",
+      "example": {
+        "zh": "他没有继续辩解，而是补充了原始记录。",
+        "en": "Instead of defending himself further, he supplied the underlying records.",
+        "pinyin": "tā méi yǒu jì xù biàn jiě， ér shì bǔ chōng le yuán shǐ jì lù。"
+      }
+    },
+    {
+      "hanzi": "依据",
+      "pinyin": "yī jù",
+      "meaning": "grounds; basis",
+      "hint": "A fact or source on which a claim depends.",
+      "example": {
+        "zh": "拟定时段的依据应当公开。",
+        "en": "The basis for the proposed hours should be public.",
+        "pinyin": "nǐ dìng shí duàn de yī jù yīng dāng gōng kāi。"
+      }
+    },
+    {
+      "hanzi": "侧重",
+      "pinyin": "cè zhòng",
+      "meaning": "emphasize one aspect",
+      "hint": "Positions can differ because they give different aspects greater weight.",
+      "example": {
+        "zh": "两份方案的侧重点不一样。",
+        "en": "The two proposals emphasize different things.",
+        "pinyin": "liǎng fèn fāng àn de cè zhòng diǎn bù yí yàng。"
+      }
+    },
+    {
+      "hanzi": "呼吁",
+      "pinyin": "hū yù",
+      "meaning": "call on; appeal for",
+      "hint": "Use to ask a group or the public to act.",
+      "example": {
+        "zh": "商户呼吁管理处公开试行标准。",
+        "en": "Shopkeepers called on management to publish the trial criteria.",
+        "pinyin": "shāng hù hū yù guǎn lǐ chù gōng kāi shì xíng biāo zhǔn。"
+      }
+    },
+    {
+      "hanzi": "缓和",
+      "pinyin": "huǎn hé",
+      "meaning": "ease (tension or conflict)",
+      "hint": "Usually means reducing intensity rather than resolving an issue entirely.",
+      "example": {
+        "zh": "公布记录后，双方的紧张关系有所缓和。",
+        "en": "Relations eased somewhat after the records were published.",
+        "pinyin": "gōng bù jì lù hòu， shuāng fāng de jǐn zhāng guān xì yǒu suǒ huǎn hé。"
+      }
+    },
+    {
+      "hanzi": "僵局",
+      "pinyin": "jiāng jú",
+      "meaning": "deadlock",
+      "hint": "A situation in which neither side is willing or able to move forward.",
+      "example": {
+        "zh": "把争议分成两项之后，谈判打破了僵局。",
+        "en": "After separating the disputes, the negotiations broke the deadlock.",
+        "pinyin": "bǎ zhēng yì fēn chéng liǎng xiàng zhī hòu， tán pàn dǎ pò le jiāng jú。"
+      }
+    },
+    {
+      "hanzi": "顾及",
+      "pinyin": "gù jí",
+      "meaning": "take into account",
+      "hint": "To consider someone affected or a factor that might otherwise be overlooked.",
+      "example": {
+        "zh": "设计动线时也要顾及轮椅使用者。",
+        "en": "People using wheelchairs also need to be considered when planning the route.",
+        "pinyin": "shè jì dòng xiàn shí yě yào gù jí lún yǐ shǐ yòng zhě。"
+      }
+    },
+    {
+      "hanzi": "异议",
+      "pinyin": "yì yì",
+      "meaning": "objection; differing view",
+      "hint": "提出异议 means raising an objection for discussion.",
+      "example": {
+        "zh": "会议记录保留了两名代表的异议。",
+        "en": "The meeting minutes recorded two representatives’ objections.",
+        "pinyin": "huì yì jì lù bǎo liú le liǎng míng dài biǎo de yì yì。"
+      }
+    },
+    {
+      "hanzi": "表态",
+      "pinyin": "biǎo tài",
+      "meaning": "state one's position",
+      "hint": "Often used when someone is asked to take a public position.",
+      "example": {
+        "zh": "主席暂未就长期安排表态。",
+        "en": "The chair has yet to state a position on the long-term arrangements.",
+        "pinyin": "zhǔ xí zàn wèi jiù cháng qī ān pái biǎo tài。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Agreement on the next step",
+      "setting": "Two representatives check how their positions were reported.",
+      "lines": [
+        {
+          "chinese": "会上我们质疑的是客流预测，并没有反对做试验。",
+          "english": "At the meeting we questioned the traffic forecast. We did not oppose a trial.",
+          "pinyin": "huì shàng wǒ men zhì yí de shì kè liú yù cè， bìng méi yǒu fǎn duì zuò shì yàn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可是会议摘要说你们接受了封闭侧门的计划。",
+          "english": "But the meeting summary says you accepted the plan to close the side entrance.",
+          "pinyin": "kě shì huì yì zhāi yào shuō nǐ men jiē shòu le fēng bì cè mén de jì huà。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那要改一下。我们接受的是测量两条路线的通行时间。",
+          "english": "That needs correcting. We accepted timing both routes.",
+          "pinyin": "nà yào gǎi yí xià。 wǒ men jiē shòu de shì cè liáng liǎng tiáo lù xiàn de tōng xíng shí jiān。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "明白了。我们也愿意把志愿者的观察记录公开。",
+          "english": "Understood. We’re willing to make the volunteers’ observations public too.",
+          "pinyin": "míng bái le。 wǒ men yě yuàn yì bǎ zhì yuàn zhě de guān chá jì lù gōng kāi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "尽管可以一起收集数据，是否封门还要继续讨论。",
+          "english": "Although we can collect the data together, closing the entrance still needs discussion.",
+          "pinyin": "jǐn guǎn kě yǐ yì qǐ shōu jí shù jù， shì fǒu fēng mén hái yào jì xù tǎo lùn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，先把已经同意的和仍有异议的都写进去。",
+          "english": "All right. Let’s record both what was agreed and what remains disputed.",
+          "pinyin": "hǎo， xiān bǎ yǐ jīng tóng yì de hé réng yǒu yì yì de dōu xiě jìn qù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Where the dispute really stands",
+      "setting": "A meeting note separates a joint test from agreement on a proposal.",
+      "lines": [
+        {
+          "chinese": "为了减少入口的人车交叉，居民代表建议关闭侧门。商户担心绕行会使行动不便的顾客更难到达，因此质疑当前的客流预测是否考虑了这些顾客。",
+          "english": "To reduce conflicts between pedestrians and vehicles, resident representatives proposed closing the side entrance. Traders feared that a detour would make access harder for people with limited mobility and questioned whether the traffic forecast accounted for them.",
+          "pinyin": "wèi le jiǎn shǎo rù kǒu de rén chē jiāo chā， jū mín dài biǎo jiàn yì guān bì cè mén。 shāng hù dān xīn rào háng huì shǐ xíng dòng bú biàn de gù kè gèng nán dào dá， yīn cǐ zhì yí dāng qián de kè liú yù cè shì fǒu kǎo lǜ le zhè xiē gù kè。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "商户没有提出足以反驳整份预测的数据，居民代表也没有拒绝复查。双方同意由志愿者在不同时间段测量两条路线，并记录使用轮椅时遇到的具体问题。",
+          "english": "Traders did not offer enough data to rebut the entire forecast, and the resident representatives did not reject a review. Both groups agreed that volunteers would time each route at different periods and record problems encountered by wheelchair users.",
+          "pinyin": "shāng hù méi yǒu tí chū zú yǐ fǎn bó zhěng fèn yù cè de shù jù， jū mín dài biǎo yě méi yǒu jù jué fù chá。 shuāng fāng tóng yì yóu zhì yuàn zhě zài bù tóng shí jiān duàn cè liáng liǎng tiáo lù xiàn， bìng jì lù shǐ yòng lún yǐ shí yù dào de jù tǐ wèn tí。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "这一安排使讨论得以继续，但会议没有就封闭侧门形成一致意见。",
+          "english": "The arrangement allowed the discussion to continue, but the meeting reached no consensus on closing the side entrance.",
+          "pinyin": "zhè yì ān pái shǐ tǎo lùn dé yǐ jì xù， dàn huì yì méi yǒu jiù fēng bì cè mén xíng chéng yí zhì yì jiàn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l4-g1",
+      "title": "质疑、反驳 and 反对",
+      "formula": "质疑 + basis / 反驳 + argument / 反对 + proposal",
+      "summary": "质疑 challenges a claim by asking for justification. 反驳 gives a reason or evidence against the claim. 反对 expresses opposition to a proposal. A person who questions an estimate can still be open to a trial.",
+      "examples": [
+        {
+          "zh": "代表质疑调查是否覆盖了周一至周五。",
+          "en": "The representative questioned whether the survey covered Monday through Friday.",
+          "pinyin": "dài biǎo zhì yí diào chá shì fǒu fù gài le zhōu yī zhì zhōu wǔ。"
+        },
+        {
+          "zh": "她反驳了市场只能从一个入口进出的说法，但仍反对立即封闭侧门。",
+          "en": "She rebutted the claim that the market had only one entrance but still opposed closing the side entrance immediately.",
+          "pinyin": "tā fǎn bó le shì chǎng zhǐ néng cóng yí gè rù kǒu jìn chū de shuō fǎ， dàn réng fǎn duì lì jí fēng bì cè mén。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l4-g2",
+      "title": "Keep a concession without erasing disagreement",
+      "formula": "尽管 + accepted fact，subject + 仍 + continuing position",
+      "summary": "尽管 acknowledges a fact or concession. 仍 shows what remains true despite it. In a summary, retain both parts if the concession changes how the remaining disagreement should be understood.",
+      "examples": [
+        {
+          "zh": "尽管双方同意记录通行时间，商户仍反对立即封闭侧门。",
+          "en": "Although both sides agree to record travel times, traders still oppose closing the side entrance immediately.",
+          "pinyin": "jìn guǎn shuāng fāng tóng yì jì lù tōng xíng shí jiān， shāng hù réng fǎn duì lì jí fēng bì cè mén。"
+        },
+        {
+          "zh": "尽管新路线较长，部分居民仍认为它更安全。",
+          "en": "Although the new route is longer, some residents still regard it as safer.",
+          "pinyin": "jǐn guǎn xīn lù xiàn jiào cháng， bù fen jū mín réng rèn wéi tā gèng ān quán。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l4-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Although both sides agreed to measure the routes, they remained divided over closing the entrance.",
+      "tokens": [
+        {
+          "zh": "双方同意测量路线，",
+          "pinyin": "shuāng fāng tóng yì cè liáng lù xiàn，"
+        },
+        {
+          "zh": "仍",
+          "pinyin": "réng"
+        },
+        {
+          "zh": "尽管",
+          "pinyin": "jǐn guǎn"
+        },
+        {
+          "zh": "他们",
+          "pinyin": "tā men"
+        },
+        {
+          "zh": "没有就封门达成一致。",
+          "pinyin": "méi yǒu jiù fēng mén dá chéng yí zhì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "尽管 describes a shared step, while 仍 keeps the unresolved issue explicit."
+    },
+    {
+      "id": "hsk-6-l4-b2",
+      "prompt": "Put the sentence in order.",
+      "english": "Traders questioned the basis for the forecast and did not oppose collecting data.",
+      "tokens": [
+        {
+          "zh": "质疑了",
+          "pinyin": "zhì yí le"
+        },
+        {
+          "zh": "但没有",
+          "pinyin": "dàn méi yǒu"
+        },
+        {
+          "zh": "商户",
+          "pinyin": "shāng hù"
+        },
+        {
+          "zh": "预测的依据，",
+          "pinyin": "yù cè de yī jù，"
+        },
+        {
+          "zh": "反对收集数据。",
+          "pinyin": "fǎn duì shōu jí shù jù。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The verbs distinguish asking for grounds from opposing an action."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l4-ex1",
+      "kind": "fill-blank",
+      "badge": "A reason to question",
+      "prompt": "The speaker asks whether certain users were included in the forecast.",
+      "sentenceBefore": "代表",
+      "sentenceAfter": "了人流预测的依据。",
+      "options": [
+        {
+          "text": "贯彻",
+          "explanation": "A forecast’s supporting evidence is not a policy to carry out."
+        },
+        {
+          "text": "采纳",
+          "explanation": "采纳 would accept and use a suggestion instead of asking how it was supported."
+        },
+        {
+          "text": "质疑",
+          "explanation": "Asking whether the supporting evidence covers a group is questioning the basis of the forecast."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l4-ex2",
+      "kind": "listening",
+      "badge": "Agreement or compromise?",
+      "prompt": "What did both sides actually agree to?",
+      "audioText": "双方都同意在不同时间测量两条路线，但仍没有决定是否关闭侧门。",
+      "options": [
+        {
+          "text": "采用现有预测，不再调查。",
+          "explanation": "A further measurement was agreed to."
+        },
+        {
+          "text": "在不同时段测量两条路线。",
+          "explanation": "This is the joint next step explicitly named."
+        },
+        {
+          "text": "在周末永久关闭侧门。",
+          "explanation": "Closing the side entrance remains undecided."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l4-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Correct the summary",
+      "prompt": "Correct the summary without overstating what traders opposed.",
+      "speakerLine": "那我可以写成商户反对一切试验吗？",
+      "options": [
+        {
+          "text": "他们同意测量路线，只对预测依据和封门方案有保留。",
+          "explanation": "This distinguishes the agreed test from the unresolved concerns."
+        },
+        {
+          "text": "可以，因为他们已经反驳了所有数据。",
+          "explanation": "They questioned the basis. No full rebuttal is reported."
+        },
+        {
+          "text": "不必提商户，既然已经有了一致意见。",
+          "explanation": "No consensus on closing the side entrance was reached."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize each side’s concern, the action they agreed to, and the decision still open. Avoid adding a view about which side was right.",
+    "expectation": "Aim for 95–145 Chinese characters.",
+    "source": "为减少顾客与送货车辆在入口处交叉，居民代表提出关闭侧门的建议。商户担心侧门关闭后，行动不便的人不得不绕远路，因而询问预测数据是否包含这部分顾客。会上没有人拿出足以推翻原始预测的证据，居民代表同意补做观察。双方决定请志愿者在高峰和非高峰时段分别测量两条路线，并记录轮椅使用者在通行中遇到的困难。会议只对下一步调查达成一致，侧门是否关闭仍需讨论。",
+    "model": "居民代表建议关闭侧门以减少人车交叉。商户担心绕行影响行动不便的顾客，并质疑客流预测是否考虑了他们。双方同意由志愿者在高峰和非高峰时段测量两条路线，同时记录轮椅通行的困难。会议就进一步调查达成一致，尚未决定是否封闭侧门。",
+    "checklist": [
+      "State why residents proposed closing the entrance.",
+      "Give the traders’ specific concern.",
+      "Keep the two-route test and the accessibility observations.",
+      "Leave the closure decision open."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l4-q1",
+      "prompt": "Why did traders question the forecast?",
+      "options": [
+        {
+          "text": "他们认为两条路线都走不通。",
+          "explanation": "The meeting agrees to measure both routes."
+        },
+        {
+          "text": "他们认定居民的数据都是假的。",
+          "explanation": "A question about coverage does not establish falsification."
+        },
+        {
+          "text": "他们担心预测没有考虑行动不便的顾客。",
+          "explanation": "The objection concerns how the forecast represents affected customers."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l4-q2",
+      "prompt": "Which restatement keeps both the agreement and the remaining disagreement?",
+      "options": [
+        {
+          "text": "由于无法达成一致，双方拒绝收集数据。",
+          "explanation": "Both groups accepted another round of measurement."
+        },
+        {
+          "text": "尽管双方同意进一步调查，是否关闭侧门仍未确定。",
+          "explanation": "This accurately states the narrow agreement and the unresolved decision."
+        },
+        {
+          "text": "双方决定先封门，因为新路线已经验证。",
+          "explanation": "The route measurements have yet to be made."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l4-q3",
+      "prompt": "Which detail would be most misleading to add to the meeting summary?",
+      "options": [
+        {
+          "text": "双方一致同意永久关闭侧门。",
+          "explanation": "The meeting did not decide to close the entrance."
+        },
+        {
+          "text": "两条路线都将被测量。",
+          "explanation": "This accurately reports the agreed next step."
+        },
+        {
+          "text": "轮椅使用者遇到的问题也会记录。",
+          "explanation": "This is a specific part of the testing plan."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

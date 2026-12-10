@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 4,
+  "number": 14,
+  "slug": "hsk6-a-prototype-disagrees",
+  "title": "A prototype disagrees",
+  "chinese": "原型为什么没达到预期",
+  "pinyin": "yuán xíng wèi shén me méi dá dào yù qī",
+  "subtitle": "Investigate a prototype that worked in a laboratory but failed in routine use.",
+  "minutes": 50,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish a 故障, a 缺陷 and an 弊端.",
+    "Separate a fault report from a demonstrated cause.",
+    "Summarize changes to design and testing."
+  ],
+  "words": [
+    {
+      "hanzi": "故障",
+      "pinyin": "gù zhàng",
+      "meaning": "fault; malfunction",
+      "hint": "排除故障",
+      "example": {
+        "zh": "设备重启后，故障仍然存在。",
+        "en": "The malfunction persisted after a restart.",
+        "pinyin": "shè bèi chóng qǐ hòu， gù zhàng réng rán cún zài。"
+      }
+    },
+    {
+      "hanzi": "缺陷",
+      "pinyin": "quē xiàn",
+      "meaning": "defect; shortcoming",
+      "hint": "设计缺陷",
+      "example": {
+        "zh": "固定装置过窄是一处设计缺陷。",
+        "en": "The mounting bracket being too narrow is a design flaw.",
+        "pinyin": "gù dìng zhuāng zhì guò zhǎi shì yí chù shè jì quē xiàn。"
+      }
+    },
+    {
+      "hanzi": "弊端",
+      "pinyin": "bì duān",
+      "meaning": "structural drawback",
+      "hint": "方法的弊端",
+      "example": {
+        "zh": "只在空车上试验的弊端是难以发现满载时的问题。",
+        "en": "Testing only empty vehicles makes it hard to find problems under full load.",
+        "pinyin": "zhī zài kōng chē shàng shì yàn de bì duān shì nán yǐ fā xiàn mǎn zài shí de wèn tí。"
+      }
+    },
+    {
+      "hanzi": "原型",
+      "pinyin": "yuán xíng",
+      "meaning": "prototype",
+      "hint": "测试原型",
+      "example": {
+        "zh": "队员在配送路线上测试原型。",
+        "en": "The team tested the prototype along the delivery route.",
+        "pinyin": "duì yuán zài pèi sòng lù xiàn shàng cè shì yuán xíng。"
+      }
+    },
+    {
+      "hanzi": "偏离",
+      "pinyin": "piān lí",
+      "meaning": "deviate from",
+      "hint": "偏离预期",
+      "example": {
+        "zh": "现场的表现明显偏离预期。",
+        "en": "Field performance differed markedly from expectations.",
+        "pinyin": "xiàn chǎng de biǎo xiàn míng xiǎn piān lí yù qī。"
+      }
+    },
+    {
+      "hanzi": "磨损",
+      "pinyin": "mó sǔn",
+      "meaning": "wear down; wear",
+      "hint": "零件磨损",
+      "example": {
+        "zh": "边缘的零件磨损比其他部分快。",
+        "en": "The parts at the edge wore faster than the others.",
+        "pinyin": "biān yuán de líng jiàn mó sǔn bǐ qí tā bù fen kuài。"
+      }
+    },
+    {
+      "hanzi": "震动",
+      "pinyin": "zhèn dòng",
+      "meaning": "shake; vibration",
+      "hint": "剧烈震动",
+      "example": {
+        "zh": "车辆经过坑洼时会剧烈震动。",
+        "en": "Vehicles shake sharply when passing over potholes.",
+        "pinyin": "chē liàng jīng guò kēng wā shí huì jù liè zhèn dòng。"
+      }
+    },
+    {
+      "hanzi": "承受",
+      "pinyin": "chéng shòu",
+      "meaning": "withstand; bear",
+      "hint": "承受重量",
+      "example": {
+        "zh": "原有支架很难承受额外重量。",
+        "en": "The existing rack has difficulty bearing the added weight.",
+        "pinyin": "yuán yǒu zhī jià hěn nán chéng shòu é wài zhòng liàng。"
+      }
+    },
+    {
+      "hanzi": "负荷",
+      "pinyin": "fù hè",
+      "meaning": "load",
+      "hint": "最大负荷",
+      "example": {
+        "zh": "说明书列出了最大负荷。",
+        "en": "The manual specifies the maximum load.",
+        "pinyin": "shuō míng shū liè chū le zuì dà fù hè。"
+      }
+    },
+    {
+      "hanzi": "拆卸",
+      "pinyin": "chāi xiè",
+      "meaning": "dismantle; remove",
+      "hint": "拆卸外壳",
+      "example": {
+        "zh": "技术员拆卸外壳后检查了卡扣。",
+        "en": "The technician removed the housing and inspected the latch.",
+        "pinyin": "jì shù yuán chāi xiè wài ké hòu jiǎn chá le kǎ kòu。"
+      }
+    },
+    {
+      "hanzi": "对照",
+      "pinyin": "duì zhào",
+      "meaning": "check against; compare",
+      "hint": "对照运行记录",
+      "example": {
+        "zh": "小组对照运行记录复现了同一问题。",
+        "en": "The team reproduced the same problem after checking the operating log.",
+        "pinyin": "xiǎo zǔ duì zhào yùn xíng jì lù fù xiàn le tóng yí wèn tí。"
+      }
+    },
+    {
+      "hanzi": "改良",
+      "pinyin": "gǎi liáng",
+      "meaning": "improve a design or process",
+      "hint": "改良结构",
+      "example": {
+        "zh": "初步结果表明还需改良固定结构。",
+        "en": "Initial results suggested the mount still needed improvement.",
+        "pinyin": "chū bù jié guǒ biǎo míng hái xū gǎi liáng gù dìng jié gòu。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Investigate a prototype that worked in a laboratory but failed in routine use.",
+      "lines": [
+        {
+          "chinese": "实验室的箱架很稳，装到配送车上怎么会松？",
+          "english": "The rack was stable in the lab. Why did it come loose on the delivery bike?",
+          "pinyin": "shí yàn shì de xiāng jià hěn wěn， zhuāng dào pèi sòng chē shàng zěn me huì sōng？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那次只装了半箱，平路上也没有明显震动。",
+          "english": "That test used a half-full box on a smooth surface.",
+          "pinyin": "nà cì zhī zhuāng le bàn xiāng， píng lù shang yě méi yǒu míng xiǎn zhèn dòng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "先检查卡扣磨损，再复现满载经过坑洼的情况。",
+          "english": "Inspect latch wear first, then reproduce riding over bumps under full load.",
+          "pinyin": "xiān jiǎn chá kǎ kòu mó sǔn， zài fù xiàn mǎn zài jīng guò kēng wā de qíng kuàng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果每次都松，是不是就能认定卡扣有缺陷？",
+          "english": "If it comes loose every time, can we conclude that the latch is defective?",
+          "pinyin": "rú guǒ měi cì dōu sōng， shì bu shì jiù néng rèn dìng kǎ kòu yǒu quē xiàn？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "还得比较支架的变形量，故障不一定只由一个部件造成。",
+          "english": "We also need to compare how much the bracket deforms. A fault can have more than one contributing part.",
+          "pinyin": "hái dé bǐ jiào zhī jià de biàn xíng liáng， gù zhàng bù yí dìng zhī yóu yí gè bù jiàn zào chéng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那我把空载、半载和满载分别记下来。",
+          "english": "Then I’ll record the empty, half-full and full-load runs separately.",
+          "pinyin": "nà wǒ bǎ kōng zǎi、 bàn zǎi hé mǎn zài fēn bié jì xià lái。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A field test changes the diagnosis",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "配送团队试装一种新箱架。原型在实验室平路试验中表现正常，正式试用时却有箱子在坑洼路段晃动。团队一度以为卡扣磨损是唯一原因。对照运行记录后，工程师发现只有满载经过连续坑洼时，支架才会变形并使卡扣松开。",
+          "english": "A delivery team tried a new rack. The prototype worked on a smooth test surface, but boxes shook on rough parts of the actual route. The team initially believed latch wear was the sole cause. After consulting operating records, engineers found that the rack deformed and loosened the latch only when fully loaded over successive bumps.",
+          "pinyin": "pèi sòng tuán duì shì zhuāng yì zhǒng xīn xiāng jià。 yuán xíng zài shí yàn shì píng lù shì yàn zhōng biǎo xiàn zhèng cháng， zhèng shì shì yòng shí què yǒu xiāng zǐ zài kēng wā lù duàn huàng dòng。 tuán duì yí dù yǐ wéi kǎ kòu mó sǔn shì wéi yī yuán yīn。 duì zhào yùn xíng jì lù hòu， gōng chéng shī fā xiàn zhǐ yǒu mǎn zài jīng guò lián xù kēng wā shí， zhī jià cái huì biàn xíng bìng shǐ kǎ kòu sōng kāi。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "团队既增加了支架的强度，也把满载和颠簸加进试验条件。改动后的三轮测试没有再次出现故障，但团队仍安排了为期两周的现场观察，以检查长期磨损。",
+          "english": "The team strengthened the rack and added full loads and rough surfaces to the test. The fault did not recur in three new runs, but a two-week field observation was planned to check longer-term wear.",
+          "pinyin": "tuán duì jì zēng jiā le zhī jià de qiáng dù， yě bǎ mǎn zài hé diān bǒ jiā jìn shì yàn tiáo jiàn。 gǎi dòng hòu de sān lún cè shì méi yǒu zài cì chū xiàn gù zhàng， dàn tuán duì réng ān pái le wéi qī liǎng zhōu de xiàn chǎng guān chá， yǐ jiǎn chá cháng qī mó sǔn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l14-g1",
+      "title": "故障、缺陷 and 弊端",
+      "formula": "出现故障 / 存在缺陷 / 暴露弊端",
+      "summary": "故障 names what failed during operation. 缺陷 names a weakness in an object or design. 弊端 emphasizes a recurring disadvantage in a method or system.",
+      "examples": [
+        {
+          "zh": "设备重启后，故障仍然存在。",
+          "en": "The malfunction persisted after a restart.",
+          "pinyin": "shè bèi chóng qǐ hòu， gù zhàng réng rán cún zài。"
+        },
+        {
+          "zh": "固定装置过窄是一处设计缺陷。",
+          "en": "The mounting bracket being too narrow is a design flaw.",
+          "pinyin": "gù dìng zhuāng zhì guò zhǎi shì yí chù shè jì quē xiàn。"
+        },
+        {
+          "zh": "只在空车上试验的弊端是难以发现满载时的问题。",
+          "en": "Testing only empty vehicles makes it hard to find problems under full load.",
+          "pinyin": "zhī zài kōng chē shàng shì yàn de bì duān shì nán yǐ fā xiàn mǎn zài shí de wèn tí。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l14-g2",
+      "title": "Separate a necessary condition from an explanation",
+      "formula": "只有 + condition + 才 + result",
+      "summary": "只有…才… says what condition was necessary within the observations. A second issue may still contribute to the result.",
+      "examples": [
+        {
+          "zh": "配送团队试装一种新箱架。原型在实验室平路试验中表现正常，正式试用时却有箱子在坑洼路段晃动。团队一度以为卡扣磨损是唯一原因。对照运行记录后，工程师发现只有满载经过连续坑洼时，支架才会变形并使卡扣松开。",
+          "en": "A delivery team tried a new rack. The prototype worked on a smooth test surface, but boxes shook on rough parts of the actual route. The team initially believed latch wear was the sole cause. After consulting operating records, engineers found that the rack deformed and loosened the latch only when fully loaded over successive bumps.",
+          "pinyin": "pèi sòng tuán duì shì zhuāng yì zhǒng xīn xiāng jià。 yuán xíng zài shí yàn shì píng lù shì yàn zhōng biǎo xiàn zhèng cháng， zhèng shì shì yòng shí què yǒu xiāng zǐ zài kēng wā lù duàn huàng dòng。 tuán duì yí dù yǐ wéi kǎ kòu mó sǔn shì wéi yī yuán yīn。 duì zhào yùn xíng jì lù hòu， gōng chéng shī fā xiàn zhǐ yǒu mǎn zài jīng guò lián xù kēng wā shí， zhī jià cái huì biàn xíng bìng shǐ kǎ kòu sōng kāi。"
+        },
+        {
+          "zh": "还得比较支架的变形量，故障不一定只由一个部件造成。",
+          "en": "We also need to compare how much the bracket deforms. A fault can have more than one contributing part.",
+          "pinyin": "hái dé bǐ jiào zhī jià de biàn xíng liáng， gù zhàng bù yí dìng zhī yóu yí gè bù jiàn zào chéng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l14-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The fault appeared only under full load over a series of bumps.",
+      "tokens": [
+        {
+          "zh": "支架",
+          "pinyin": "zhī jià"
+        },
+        {
+          "zh": "变形",
+          "pinyin": "biàn xíng"
+        },
+        {
+          "zh": "只有满载经过连续坑洼时，",
+          "pinyin": "zhǐ yǒu mǎn zài jīng guò lián xù kēng wā shí，"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "并使卡扣松开。",
+          "pinyin": "bìng shǐ kǎ kòu sōng kāi。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "只有 limits the observation to a particular test condition."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l14-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name the drawback of using a smooth test route only.",
+      "sentenceBefore": "只在平路上试验的一项",
+      "sentenceAfter": "是看不到颠簸下的变化。",
+      "options": [
+        {
+          "text": "卡扣",
+          "explanation": "The hardware part does not name a disadvantage."
+        },
+        {
+          "text": "弊端",
+          "explanation": "The weakness is in the test method."
+        },
+        {
+          "text": "负荷",
+          "explanation": "Load is not the drawback itself."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l14-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which combination reproduced the loosened latch?",
+      "audioText": "半载走坑洼路段没有问题，满载经过连续坑洼时卡扣松开了。",
+      "options": [
+        {
+          "text": "满载并经过连续坑洼",
+          "explanation": "Both conditions occurred together."
+        },
+        {
+          "text": "半载并经过连续坑洼",
+          "explanation": "The recording says half load did not cause it."
+        },
+        {
+          "text": "空载停在平路上",
+          "explanation": "This does not reproduce the movement."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l14-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why three successful tests do not settle long-term wear.",
+      "speakerLine": "三轮都通过了，可以取消现场观察吗？",
+      "options": [
+        {
+          "text": "可以，这证明设备永远不会磨损。",
+          "explanation": "Long-term wear remains untested."
+        },
+        {
+          "text": "不能，因为原来的每一条记录都错误。",
+          "explanation": "The evidence does not invalidate every earlier record."
+        },
+        {
+          "text": "还要观察长期磨损，三轮测试只能说明故障暂未再现。",
+          "explanation": "The reply limits the finding to the observed runs."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize when the fault appeared, what explained it, and what changed in both the design and the test. Include the pending observation.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "新箱架在实验室平路试验中正常，实际配送时箱子却发生晃动。工程师查阅记录并复测，发现满载经过连续坑洼时，支架变形会使卡扣松开。团队加固支架，并在试验中加入满载和颠簸条件。三轮复测未再出现故障，接着仍要通过两周的现场观察检查长期磨损。",
+    "checklist": [
+      "Distinguish the observed fault from the initial suspicion.",
+      "Name both the hardware and test changes.",
+      "Keep the longer-term wear check open."
+    ],
+    "source": "配送团队试装一种新箱架。原型在实验室平路试验中表现正常，正式试用时却有箱子在坑洼路段晃动。团队一度以为卡扣磨损是唯一原因。对照运行记录后，工程师发现只有满载经过连续坑洼时，支架才会变形并使卡扣松开。\n\n团队既增加了支架的强度，也把满载和颠簸加进试验条件。改动后的三轮测试没有再次出现故障，但团队仍安排了为期两周的现场观察，以检查长期磨损。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l14-q1",
+      "prompt": "How did the lab trial differ from field conditions?",
+      "options": [
+        {
+          "text": "正式试用没有经过任何坑洼。",
+          "explanation": "Rough road conditions exposed the issue."
+        },
+        {
+          "text": "试验路面平整，也没有测试满载。",
+          "explanation": "Both missing conditions mattered."
+        },
+        {
+          "text": "实验室测试只在下雨时进行。",
+          "explanation": "Rain is not reported."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l14-q2",
+      "prompt": "What changed after the diagnosis?",
+      "options": [
+        {
+          "text": "加固支架，并把满载和颠簸列入测试。",
+          "explanation": "The team adjusted the hardware and test method."
+        },
+        {
+          "text": "只换了一个卡扣。",
+          "explanation": "The bracket design was strengthened."
+        },
+        {
+          "text": "不再区分各种负荷。",
+          "explanation": "The tests needed load distinctions."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l14-q3",
+      "prompt": "What will the extra two weeks of observation examine?",
+      "options": [
+        {
+          "text": "实验室地面的颜色。",
+          "explanation": "That was not under review."
+        },
+        {
+          "text": "是否需要记录任何故障。",
+          "explanation": "The team already records failures."
+        },
+        {
+          "text": "长期磨损。",
+          "explanation": "Three runs do not cover wear over time."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

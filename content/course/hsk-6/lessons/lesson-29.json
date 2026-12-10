@@ -1,0 +1,483 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 8,
+  "number": 29,
+  "slug": "hsk6-an-article-with-a-frame",
+  "title": "An article with a frame",
+  "chinese": "报道怎样引导理解",
+  "pinyin": "bào dào zěn yàng yǐn dǎo lǐ jiě",
+  "subtitle": "Compare headlines that imply different explanations for the same set of facts.",
+  "minutes": 50,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 暗示、暗指 and 明示.",
+    "Spot a frame created by what is emphasized first.",
+    "Summarize the evidence without assigning an unproven cause."
+  ],
+  "words": [
+    {
+      "hanzi": "暗示",
+      "pinyin": "àn shì",
+      "meaning": "imply; hint at",
+      "hint": "有意暗示",
+      "example": {
+        "zh": "报道的措辞暗示租金是唯一原因。",
+        "en": "The article’s wording implies that rent was the only cause.",
+        "pinyin": "bào dào de cuò cí àn shì zū jīn shì wéi yī yuán yīn。"
+      }
+    },
+    {
+      "hanzi": "暗指",
+      "pinyin": "àn zhǐ",
+      "meaning": "refer to a person or thing indirectly",
+      "hint": "暗指某人",
+      "example": {
+        "zh": "评论没有点名，却暗指作决定的那位主管。",
+        "en": "The comment did not name but indirectly referred to the supervisor who made the decision.",
+        "pinyin": "píng lùn méi yǒu diǎn míng， què àn zhǐ zuò jué dìng de nà wèi zhǔ guǎn。"
+      }
+    },
+    {
+      "hanzi": "明示",
+      "pinyin": "míng shì",
+      "meaning": "state expressly",
+      "hint": "明示限制",
+      "example": {
+        "zh": "数据图旁边应该明示统计的时间范围。",
+        "en": "The graph should expressly mark the period covered.",
+        "pinyin": "shù jù tú páng biān yīng gāi míng shì tǒng jì de shí jiān fàn wéi。"
+      }
+    },
+    {
+      "hanzi": "框架",
+      "pinyin": "kuàng jià",
+      "meaning": "frame or framework",
+      "hint": "报道框架",
+      "example": {
+        "zh": "新的报道框架把注意力从人物转向政策。",
+        "en": "The new frame shifts attention from individuals to the policy.",
+        "pinyin": "xīn de bào dào kuàng jià bǎ zhù yì lì cóng rén wù zhuǎn xiàng zhèng cè。"
+      }
+    },
+    {
+      "hanzi": "聚焦",
+      "pinyin": "jù jiāo",
+      "meaning": "focus attention on",
+      "hint": "聚焦问题",
+      "example": {
+        "zh": "报道选择聚焦营业时间的变化。",
+        "en": "The story focused on changes to opening hours.",
+        "pinyin": "bào dào xuǎn zé jù jiāo yíng yè shí jiān de biàn huà。"
+      }
+    },
+    {
+      "hanzi": "导向",
+      "pinyin": "dǎo xiàng",
+      "meaning": "orientation; lead or direct toward",
+      "hint": "舆论导向",
+      "example": {
+        "zh": "标题可能影响舆论导向。",
+        "en": "A headline can steer the direction of public discussion.",
+        "pinyin": "biāo tí kě néng yǐng xiǎng yú lùn dǎo xiàng。"
+      }
+    },
+    {
+      "hanzi": "措辞",
+      "pinyin": "cuò cí",
+      "meaning": "wording; phrasing",
+      "hint": "审慎措辞",
+      "example": {
+        "zh": "编辑要求记者审慎措辞，不断言原因。",
+        "en": "Editors asked reporters to choose wording carefully and avoid asserting a cause.",
+        "pinyin": "biān jí yāo qiú jì zhě shěn shèn cuò cí， bú duàn yán yuán yīn。"
+      }
+    },
+    {
+      "hanzi": "归因",
+      "pinyin": "guī yīn",
+      "meaning": "attribute to a cause",
+      "hint": "单一归因",
+      "example": {
+        "zh": "客流变化很难单一归因。",
+        "en": "A change in visitor traffic is difficult to attribute to just one cause.",
+        "pinyin": "kè liú biàn huà hěn nán dān yī guī yīn。"
+      }
+    },
+    {
+      "hanzi": "遮蔽",
+      "pinyin": "zhē bì",
+      "meaning": "obscure; cover up",
+      "hint": "遮蔽事实",
+      "example": {
+        "zh": "突出一组数字可能遮蔽同样重要的背景。",
+        "en": "Highlighting one figure can obscure equally important context.",
+        "pinyin": "tū chū yì zǔ shù zì kě néng zhē bì tóng yàng zhòng yào de bèi jǐng。"
+      }
+    },
+    {
+      "hanzi": "编排",
+      "pinyin": "biān pái",
+      "meaning": "arrange editorially",
+      "hint": "编排顺序",
+      "example": {
+        "zh": "文章的编排顺序影响读者先看到什么。",
+        "en": "The article’s arrangement affects what readers encounter first.",
+        "pinyin": "wén zhāng de biān pái shùn xù yǐng xiǎng dú zhě xiān kàn dào shén me。"
+      }
+    },
+    {
+      "hanzi": "引述",
+      "pinyin": "yǐn shù",
+      "meaning": "quote; cite a source",
+      "hint": "引述商户",
+      "example": {
+        "zh": "正文引述了两位商户和一位管理者。",
+        "en": "The article quotes two shopkeepers and a manager.",
+        "pinyin": "zhèng wén yǐn shù le liǎng wèi shāng hù hé yí wèi guǎn lǐ zhě。"
+      }
+    },
+    {
+      "hanzi": "线索",
+      "pinyin": "xiàn suǒ",
+      "meaning": "lead; clue",
+      "hint": "提供线索",
+      "example": {
+        "zh": "搬迁公告只能为时间问题提供线索。",
+        "en": "The relocation notice offers a clue about timing only.",
+        "pinyin": "bān qiān gōng gào zhǐ néng wèi shí jiān wèn tí tí gōng xiàn suǒ。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare headlines that imply different explanations for the same set of facts.",
+      "lines": [
+        {
+          "chinese": "标题说“租金上涨，老店纷纷关门”，但正文并没有说每户都因为租金。",
+          "english": "The headline says “Rents rise and old shops close in droves,” but the article doesn’t say rent drove every closure.",
+          "pinyin": "biāo tí shuō “ zū jīn shàng zhǎng， lǎo diàn fēn fēn guān mén ”， dàn zhèng wén bìng méi yǒu shuō měi hù dōu yīn wèi zū jīn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "把两件事并排放，也可能暗示它们之间只有一种因果。",
+          "english": "Putting them side by side can imply there is a single causal connection.",
+          "pinyin": "bǎ liǎng jiàn shì bìng pái fàng， yě kě néng àn shì tā men zhī jiān zhǐ yǒu yì zhǒng yīn guǒ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "正文引述的两个店主还分别提到退休和搬家。",
+          "english": "The two quoted shopkeepers also mention retirement and relocation, respectively.",
+          "pinyin": "zhèng wén yǐn shù de liǎng gè diàn zhǔ hái fēn bié tí dào tuì xiū hé bān jiā。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那就写清楚关店与租金变化是同时发生的，动机还有多种说法。",
+          "english": "Then say closures and rent changes coincided, with several explanations reported.",
+          "pinyin": "nà jiù xiě qīng chǔ guān diàn yǔ zū jīn biàn huà shì tóng shí fā shēng de， dòng jī hái yǒu duō zhǒng shuō fǎ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我们可以删掉“纷纷”吗？没有更早的数字作比较。",
+          "english": "Could we drop “in droves”? We have no earlier numbers for comparison.",
+          "pinyin": "wǒ men kě yǐ shān diào “ fēn fēn ” ma？ méi yǒu gèng zǎo de shù zì zuò bǐ jiào。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以。明示这只是三个月内的三家店，不推断长期趋势。",
+          "english": "Yes. State expressly that it is three shops within three months, without inferring a trend.",
+          "pinyin": "kě yǐ。 míng shì zhè zhǐ shì sān gè yuè nèi de sān jiā diàn， bù tuī duàn cháng qī qū shì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The implication built into the order",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一篇报道统计了三个月内关闭的三家店，并列出同一时期的租金变化。最初的标题把租金上涨放在前面，读者因而容易把关店直接归因于涨租。正文其实引述了不同原因：一位店主谈到退休，另一位提到搬家，第三家并未回应。",
+          "english": "A report listed three shops that closed in three months and rent changes over the same period. The initial headline mentioned rent rising first, inviting attribution of closure directly to higher rents. The story itself gave different explanations: one owner mentioned retirement, another relocation, and the third did not respond.",
+          "pinyin": "yì piān bào dào tǒng jì le sān gè yuè nèi guān bì de sān jiā diàn， bìng liè chū tóng yì shí qī de zū jīn biàn huà。 zuì chū de biāo tí bǎ zū jīn shàng zhǎng fàng zài qián miàn， dú zhě yīn ér róng yì bǎ guān diàn zhí jiē guī yīn yú zhǎng zū。 zhèng wén qí shí yǐn shù le bù tóng yuán yīn： yí wèi diàn zhǔ tán dào tuì xiū， lìng yí wèi tí dào bān jiā， dì sān jiā bìng wèi huí yìng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "编辑把标题改成“市场三家店停业，店主说法不一”，同时在正文注明时间范围和没有回应的个案。改动没有否定租金可能产生影响，只是不让一个编排方式看起来已经证明了原因。",
+          "english": "The editor changed the headline to “Three market shops close, owners give different accounts” and set out the period and the unanswered case. The edit did not rule out a rent effect. It kept editorial ordering from looking like proof of cause.",
+          "pinyin": "biān jí bǎ biāo tí gǎi chéng “ shì chǎng sān jiā diàn tíng yè， diàn zhǔ shuō fǎ bù yī ”， tóng shí zài zhèng wén zhù míng shí jiān fàn wéi hé méi yǒu huí yìng de gè àn。 gǎi dòng méi yǒu fǒu dìng zū jīn kě néng chǎn shēng yǐng xiǎng， zhǐ shì bú ràng yí gè biān pái fāng shì kàn qǐ lái yǐ jīng zhèng míng le yuán yīn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l29-g1",
+      "title": "暗示、暗指 and 明示",
+      "formula": "暗示关联 / 暗指对象 / 明示条件",
+      "summary": "暗示 suggests an idea or relationship indirectly. 暗指 refers by implication to a specific person or thing. 明示 makes something explicit.",
+      "examples": [
+        {
+          "zh": "报道的措辞暗示租金是唯一原因。",
+          "en": "The article’s wording implies that rent was the only cause.",
+          "pinyin": "bào dào de cuò cí àn shì zū jīn shì wéi yī yuán yīn。"
+        },
+        {
+          "zh": "评论没有点名，却暗指作决定的那位主管。",
+          "en": "The comment did not name but indirectly referred to the supervisor who made the decision.",
+          "pinyin": "píng lùn méi yǒu diǎn míng， què àn zhǐ zuò jué dìng de nà wèi zhǔ guǎn。"
+        },
+        {
+          "zh": "数据图旁边应该明示统计的时间范围。",
+          "en": "The graph should expressly mark the period covered.",
+          "pinyin": "shù jù tú páng biān yīng gāi míng shì tǒng jì de shí jiān fàn wéi。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l29-g2",
+      "title": "Report concurrent change without claiming causality",
+      "formula": "同时出现 + two facts / 不能据此认定 + cause",
+      "summary": "Place the known findings in context and distinguish interpretation from evidence of cause.",
+      "examples": [
+        {
+          "zh": "把两件事并排放，也可能暗示它们之间只有一种因果。",
+          "en": "Putting them side by side can imply there is a single causal connection.",
+          "pinyin": "bǎ liǎng jiàn shì bìng pái fàng， yě kě néng àn shì tā men zhī jiān zhǐ yǒu yì zhǒng yīn guǒ。"
+        },
+        {
+          "zh": "编辑把标题改成“市场三家店停业，店主说法不一”，同时在正文注明时间范围和没有回应的个案。改动没有否定租金可能产生影响，只是不让一个编排方式看起来已经证明了原因。",
+          "en": "The editor changed the headline to “Three market shops close, owners give different accounts” and set out the period and the unanswered case. The edit did not rule out a rent effect. It kept editorial ordering from looking like proof of cause.",
+          "pinyin": "biān jí bǎ biāo tí gǎi chéng “ shì chǎng sān jiā diàn tíng yè， diàn zhǔ shuō fǎ bù yī ”， tóng shí zài zhèng wén zhù míng shí jiān fàn wéi hé méi yǒu huí yìng de gè àn。 gǎi dòng méi yǒu fǒu dìng zū jīn kě néng chǎn shēng yǐng xiǎng， zhǐ shì bú ràng yí gè biān pái fāng shì kàn qǐ lái yǐ jīng zhèng míng le yuán yīn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l29-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The chart should expressly state the period covered by the figures.",
+      "tokens": [
+        {
+          "zh": "应该",
+          "pinyin": "yīng gāi"
+        },
+        {
+          "zh": "统计的时间范围。",
+          "pinyin": "tǒng jì de shí jiān fàn wéi。"
+        },
+        {
+          "zh": "数据图旁边",
+          "pinyin": "shù jù tú páng biān"
+        },
+        {
+          "zh": "明示",
+          "pinyin": "míng shì"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "明示 requires direct expression rather than implication."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l29-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for indirectly referring to a particular official.",
+      "sentenceBefore": "评论没有说出姓名，但明显在",
+      "sentenceAfter": "那位主管。",
+      "options": [
+        {
+          "text": "聚焦",
+          "explanation": "Focusing does not itself mean indirect reference."
+        },
+        {
+          "text": "暗指",
+          "explanation": "The unnamed target is a specific person."
+        },
+        {
+          "text": "明示",
+          "explanation": "The person was not expressly identified."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l29-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What was not established by the reported timing?",
+      "audioText": "三家店在涨租期间关门，但我们还不能确定关门都是租金造成的。",
+      "options": [
+        {
+          "text": "三家店关门是否都由涨租造成",
+          "explanation": "The timing cannot establish a single cause."
+        },
+        {
+          "text": "统计期内是否有店关门",
+          "explanation": "The recording states that three did."
+        },
+        {
+          "text": "租金在同时期是否发生变化",
+          "explanation": "A change in rent is mentioned."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l29-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Revise the claim while keeping the known facts.",
+      "speakerLine": "写“涨租必然造成关店”可以吗？",
+      "options": [
+        {
+          "text": "可以，只要正文没有更多数字。",
+          "explanation": "Missing data cannot make the claim stronger."
+        },
+        {
+          "text": "不可以，所以也应删掉三家关店的事实。",
+          "explanation": "Reported closures can still be stated."
+        },
+        {
+          "text": "可以写同一时期涨租和三家关店，店主给出的原因不同。",
+          "explanation": "It preserves the observations without asserting a universal cause."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize how the old title framed the story, what alternatives the text reported, and how the revision corrected the implication.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "报道统计三个月内三家店停业。原标题先写租金上涨，容易暗示涨租是唯一原因；正文却记有退休和搬家两种说法，第三家没有回应。编辑改用突出关店数量与说法不同的标题，并注明统计时段。这不排除租金有影响，但现有资料不足以确定统一原因。",
+    "checklist": [
+      "Name the original framing choice.",
+      "Preserve both stated explanations and the unknown case.",
+      "Keep rent as possible rather than established."
+    ],
+    "source": "一篇报道统计了三个月内关闭的三家店，并列出同一时期的租金变化。最初的标题把租金上涨放在前面，读者因而容易把关店直接归因于涨租。正文其实引述了不同原因：一位店主谈到退休，另一位提到搬家，第三家并未回应。\n\n编辑把标题改成“市场三家店停业，店主说法不一”，同时在正文注明时间范围和没有回应的个案。改动没有否定租金可能产生影响，只是不让一个编排方式看起来已经证明了原因。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l29-q1",
+      "prompt": "What did the order of the original title imply?",
+      "options": [
+        {
+          "text": "已确认三位店主都退休。",
+          "explanation": "Only one was quoted as retiring."
+        },
+        {
+          "text": "涨租可能是关闭的直接且统一的解释。",
+          "explanation": "Putting rent first invited this inference."
+        },
+        {
+          "text": "三家店完全没有关门。",
+          "explanation": "The closures were the news item."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l29-q2",
+      "prompt": "What happened in the third case?",
+      "options": [
+        {
+          "text": "没有回应。",
+          "explanation": "The reason was unknown."
+        },
+        {
+          "text": "店主确认是搬家。",
+          "explanation": "A different owner mentioned relocating."
+        },
+        {
+          "text": "数据明确证实涨租为唯一原因。",
+          "explanation": "No such evidence was given."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l29-q3",
+      "prompt": "What did the new heading preserve?",
+      "options": [
+        {
+          "text": "关于长期趋势的断言。",
+          "explanation": "The reporting period was short."
+        },
+        {
+          "text": "不同案例一定会有同一原因。",
+          "explanation": "It explicitly avoids that frame."
+        },
+        {
+          "text": "关闭的数量和店主说法的差异。",
+          "explanation": "It keeps what can be supported."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

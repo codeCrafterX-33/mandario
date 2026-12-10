@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 7,
+  "number": 26,
+  "slug": "hsk5-materials-and-waste",
+  "title": "Materials and waste",
+  "chinese": "旧材料还能怎么用",
+  "pinyin": "jiù cái liào hái néng zěn me yòng",
+  "subtitle": "Choose when a material can be reused and when it needs a different treatment.",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 利用 from 使用.",
+    "Explain how 处理 an item differs from 解决 the underlying issue.",
+    "Write simple sorting instructions with a usable exception."
+  ],
+  "words": [
+    {
+      "hanzi": "利用",
+      "pinyin": "lì yòng",
+      "meaning": "make use of; put to good use",
+      "hint": "利用旧材料",
+      "example": {
+        "zh": "同学们利用旧纸板给展品做了底座。",
+        "en": "The students put old cardboard to use as bases for exhibits.",
+        "pinyin": "tóng xué men lì yòng jiù zhǐ bǎn gěi zhǎn pǐn zuò le dǐ zuò。"
+      }
+    },
+    {
+      "hanzi": "使用",
+      "pinyin": "shǐ yòng",
+      "meaning": "use; operate",
+      "hint": "使用工具",
+      "example": {
+        "zh": "请按照说明使用这把剪刀。",
+        "en": "Use these scissors according to the instructions.",
+        "pinyin": "qǐng àn zhào shuō míng shǐ yòng zhè bǎ jiǎn dāo。"
+      }
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔ lǐ",
+      "meaning": "handle; treat",
+      "hint": "处理废料",
+      "example": {
+        "zh": "工作人员负责处理不能再用的废料。",
+        "en": "Staff handle scraps that cannot be reused.",
+        "pinyin": "gōng zuò rén yuán fù zé chǔ lǐ bù néng zài yòng de fèi liào。"
+      }
+    },
+    {
+      "hanzi": "解决",
+      "pinyin": "jiě jué",
+      "meaning": "solve; resolve",
+      "hint": "解决空间问题",
+      "example": {
+        "zh": "分批收集帮我们解决了存放空间不足的问题。",
+        "en": "Collecting in batches solved our shortage of storage space.",
+        "pinyin": "fēn pī shōu jí bāng wǒ men jiě jué le cún fàng kōng jiān bù zú de wèn tí。"
+      }
+    },
+    {
+      "hanzi": "废品",
+      "pinyin": "fèi pǐn",
+      "meaning": "discarded goods; scrap",
+      "hint": "分类废品",
+      "example": {
+        "zh": "场地后面可以临时存放分类后的废品。",
+        "en": "Sorted scrap can be stored behind the venue temporarily.",
+        "pinyin": "chǎng dì hòu miàn kě yǐ lín shí cún fàng fēn lèi hòu de fèi pǐn。"
+      }
+    },
+    {
+      "hanzi": "材料",
+      "pinyin": "cái liào",
+      "meaning": "material",
+      "hint": "合适材料",
+      "example": {
+        "zh": "这类材料如果保持干燥，还能用来做纸盒。",
+        "en": "Kept dry, this material can still be used for boxes.",
+        "pinyin": "zhè lèi cái liào rú guǒ bǎo chí gān zào， hái néng yòng lái zuò zhǐ hé。"
+      }
+    },
+    {
+      "hanzi": "回收",
+      "pinyin": "huí shōu",
+      "meaning": "collect for recycling; recover",
+      "hint": "纸类回收",
+      "example": {
+        "zh": "服务中心每周三进行纸类回收。",
+        "en": "The service center collects paper for recycling every Wednesday.",
+        "pinyin": "fú wù zhōng xīn měi zhōu sān jìn xíng zhǐ lèi huí shōu。"
+      }
+    },
+    {
+      "hanzi": "分类",
+      "pinyin": "fēn lèi",
+      "meaning": "classify; sort",
+      "hint": "按状态分类",
+      "example": {
+        "zh": "纸板要按是否潮湿来分类。",
+        "en": "Sort cardboard according to whether it is damp.",
+        "pinyin": "zhǐ bǎn yào àn shì fǒu cháo shī lái fēn lèi。"
+      }
+    },
+    {
+      "hanzi": "破损",
+      "pinyin": "pò sǔn",
+      "meaning": "damaged; torn",
+      "hint": "破损纸箱",
+      "example": {
+        "zh": "破损纸箱不能继续装重物。",
+        "en": "Damaged boxes should no longer carry heavy objects.",
+        "pinyin": "pò sǔn zhǐ xiāng bù néng jì xù zhuāng zhòng wù。"
+      }
+    },
+    {
+      "hanzi": "节省",
+      "pinyin": "jié shěng",
+      "meaning": "save (time, money or materials)",
+      "hint": "节省费用",
+      "example": {
+        "zh": "重新使用旧纸盒能节省一部分费用。",
+        "en": "Reusing old cartons can save some expense.",
+        "pinyin": "chóng xīn shǐ yòng jiù zhǐ hé néng jié shěng yí bù fen fèi yòng。"
+      }
+    },
+    {
+      "hanzi": "污染",
+      "pinyin": "wū rǎn",
+      "meaning": "contaminate; pollution",
+      "hint": "防止污染",
+      "example": {
+        "zh": "不要把湿的包装混进去，以免污染干纸板。",
+        "en": "Keep damp packaging separate so it does not contaminate the dry cardboard.",
+        "pinyin": "bú yào bǎ shī de bāo zhuāng hùn jìn qù， yǐ miǎn wū rǎn gān zhǐ bǎn。"
+      }
+    },
+    {
+      "hanzi": "剩余",
+      "pinyin": "shèng yú",
+      "meaning": "remaining; leftover",
+      "hint": "剩余材料",
+      "example": {
+        "zh": "活动结束后，剩余材料由志愿者清点。",
+        "en": "Volunteers will count the leftover materials after the event.",
+        "pinyin": "huó dòng jié shù hòu， shèng yú cái liào yóu zhì yuàn zhě qīng diǎn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Choose when a material can be reused and when it needs a different treatment.",
+      "lines": [
+        {
+          "chinese": "这些展览纸箱要全部丢掉吗？",
+          "english": "Should we throw away all these exhibition boxes?",
+          "pinyin": "zhè xiē zhǎn lǎn zhǐ xiāng yào quán bù diū diào ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先分开看看，干净结实的可以利用，湿掉的得另外处理。",
+          "english": "Sort them first. Put the clean, sturdy ones to use and handle the damp ones separately.",
+          "pinyin": "xiān fēn kāi kàn kàn， gān jìng jiē shi de kě yǐ lì yòng， shī diào de dé lìng wài chǔ lǐ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我想用几个旧箱子装新书，破损的也能用吗？",
+          "english": "I want to pack new books in old boxes. Can I use the torn ones too?",
+          "pinyin": "wǒ xiǎng yòng jǐ gè jiù xiāng zǐ zhuāng xīn shū， pò sǔn de yě néng yòng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不要装重物。完好的留下来用，破的按规定回收。",
+          "english": "Don't pack heavy things in them. Keep intact ones for reuse and recycle damaged ones as required.",
+          "pinyin": "bú yào zhuāng zhòng wù。 wán hǎo de liú xià lái yòng， pò de àn guī dìng huí shōu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "这能解决仓库太挤的问题吗？",
+          "english": "Will this solve the lack of warehouse space?",
+          "pinyin": "zhè néng jiě jué cāng kù tài jǐ de wèn tí ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "还要分日期收走。不然，分完类也可能堆在原处。",
+          "english": "You still need pickups on separate dates. Sorting alone can leave the pile in the same place.",
+          "pinyin": "hái yào fēn rì qī shōu zǒu。 bù rán， fēn wán lèi yě kě néng duī zài yuán chù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Sorting is a step, not the whole solution",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区活动结束后留下不少纸箱。有人建议全部回收，另一组提出利用完好的纸箱装下一批展品。工作人员先将纸箱按干燥、破损和潮湿三种情况分开。干净结实的留下再用，破损但干净的交给回收点，潮湿的另行处理。",
+          "english": "Many boxes remained after a community event. Some people suggested recycling everything; others proposed reusing intact cartons. Staff sorted the boxes by condition into dry and intact, damaged, and damp. They kept clean, sturdy boxes, sent damaged but clean ones for recycling and handled damp ones separately.",
+          "pinyin": "shè qū huó dòng jié shù hòu liú xià bù shǎo zhǐ xiāng。 yǒu rén jiàn yì quán bù huí shōu， lìng yì zǔ tí chū lì yòng wán hǎo de zhǐ xiāng zhuāng xià yì pī zhǎn pǐn。 gōng zuò rén yuán xiān jiāng zhǐ xiāng àn gān zào、 pò sǔn hé cháo shī sān zhǒng qíng kuàng fēn kāi。 gān jìng jiē shi de liú xià zài yòng， pò sǔn dàn gān jìng de jiāo gěi huí shōu diǎn， cháo shī de lìng xíng chǔ lǐ。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "分类之后仓库仍然拥挤。小组把下次活动能用的数量算清，给多余的部分安排分批取走。它既避免把还能使用的材料当成废品，也解决了过量存放的问题。",
+          "english": "The store remained crowded after sorting. The team calculated how many boxes the next event could use and scheduled separate pickups for the excess. This saved usable material and resolved the storage surplus.",
+          "pinyin": "fēn lèi zhī hòu cāng kù réng rán yōng jǐ。 xiǎo zǔ bǎ xià cì huó dòng néng yòng de shù liàng suàn qīng， gěi duō yú de bù fen ān pái fēn pī qǔ zǒu。 tā jì bì miǎn bǎ hái néng shǐ yòng de cái liào dàng chéng fèi pǐn， yě jiě jué le guò liàng cún fàng de wèn tí。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l26-g1",
+      "title": "利用 and 使用",
+      "formula": "利用现有材料 / 使用一种工具",
+      "summary": "利用 emphasizes putting a resource or opportunity to good purpose. 使用 focuses on the act of using or operating something.",
+      "examples": [
+        {
+          "zh": "同学们利用旧纸板给展品做了底座。",
+          "en": "The students put old cardboard to use as bases for exhibits.",
+          "pinyin": "tóng xué men lì yòng jiù zhǐ bǎn gěi zhǎn pǐn zuò le dǐ zuò。"
+        },
+        {
+          "zh": "请按照说明使用这把剪刀。",
+          "en": "Use these scissors according to the instructions.",
+          "pinyin": "qǐng àn zhào shuō míng shǐ yòng zhè bǎ jiǎn dāo。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l26-g2",
+      "title": "处理 and 解决",
+      "formula": "处理材料 / 解决问题",
+      "summary": "处理 can mean taking action on an item or situation; the outcome may still be pending. 解决 focuses on resolving the problem.",
+      "examples": [
+        {
+          "zh": "工作人员负责处理不能再用的废料。",
+          "en": "Staff handle scraps that cannot be reused.",
+          "pinyin": "gōng zuò rén yuán fù zé chǔ lǐ bù néng zài yòng de fèi liào。"
+        },
+        {
+          "zh": "分批收集帮我们解决了存放空间不足的问题。",
+          "en": "Collecting in batches solved our shortage of storage space.",
+          "pinyin": "fēn pī shōu jí bāng wǒ men jiě jué le cún fàng kōng jiān bù zú de wèn tí。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l26-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Separate the cartons according to whether they are damp.",
+      "tokens": [
+        {
+          "zh": "要",
+          "pinyin": "yào"
+        },
+        {
+          "zh": "来",
+          "pinyin": "lái"
+        },
+        {
+          "zh": "纸板",
+          "pinyin": "zhǐ bǎn"
+        },
+        {
+          "zh": "按是否潮湿",
+          "pinyin": "àn shì fǒu cháo shī"
+        },
+        {
+          "zh": "分类。",
+          "pinyin": "fēn lèi。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "按 provides the criterion for sorting."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l26-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for solving the underlying storage shortage.",
+      "sentenceBefore": "安排分批取走才真正",
+      "sentenceAfter": "了仓库太挤的问题。",
+      "options": [
+        {
+          "text": "收集",
+          "explanation": "Collection may be a step, but is not the intended outcome."
+        },
+        {
+          "text": "解决",
+          "explanation": "The sentence describes resolution of the problem."
+        },
+        {
+          "text": "使用",
+          "explanation": "The issue is not a tool being used."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l26-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Where do the clean, damaged cartons go?",
+      "audioText": "干净结实的留下再用，破损但干净的拿去回收。",
+      "options": [
+        {
+          "text": "交给回收点",
+          "explanation": "The clean but damaged cartons are recyclable."
+        },
+        {
+          "text": "装下一批重物",
+          "explanation": "The useful load requires sturdy cartons."
+        },
+        {
+          "text": "和潮湿纸箱混在一起",
+          "explanation": "They are kept separate."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l26-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why sorting alone did not solve the storage issue.",
+      "speakerLine": "纸箱都分好了，仓库怎么还是太挤？",
+      "options": [
+        {
+          "text": "分过类就不会占地方。",
+          "explanation": "Sorting does not change the amount."
+        },
+        {
+          "text": "应该把所有纸箱混回去。",
+          "explanation": "That would undermine reuse and recycling."
+        },
+        {
+          "text": "如果没有按日期取走，分好类的纸箱也仍然占地方。",
+          "explanation": "A scheduled removal changes what remains in storage."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short notice telling volunteers how to sort the crates and how to handle extra usable ones.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "活动后请把纸箱按状态分开：干净结实的留给下次使用，破损但干净的送到回收点，潮湿的另行处理。先清点下次活动需要的数量，再分批取走多余的箱子，避免仓库长期堆满。",
+    "checklist": [
+      "Give three distinct handling instructions.",
+      "Preserve a practical reuse option.",
+      "Provide a step for removing surplus."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l26-q1",
+      "prompt": "Which cartons stayed for reuse?",
+      "options": [
+        {
+          "text": "已破损、不能装重物的纸箱。",
+          "explanation": "Clean damaged boxes went for recycling."
+        },
+        {
+          "text": "干净而且结实的纸箱。",
+          "explanation": "Both conditions mattered for safe reuse."
+        },
+        {
+          "text": "所有潮湿的纸箱。",
+          "explanation": "They required separate handling."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l26-q2",
+      "prompt": "Why calculate how many boxes the next event would use?",
+      "options": [
+        {
+          "text": "留下够用的数量，并安排多余部分取走。",
+          "explanation": "This preserves useful material without rebuilding the storage problem."
+        },
+        {
+          "text": "把所有材料都留下。",
+          "explanation": "The team wanted to remove excess."
+        },
+        {
+          "text": "给每个纸箱重新定一个售价。",
+          "explanation": "No sale was discussed."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l26-q3",
+      "prompt": "What did the team combine?",
+      "options": [
+        {
+          "text": "混合所有材料和无限期堆放。",
+          "explanation": "They separated and reduced the stock."
+        },
+        {
+          "text": "只拍照、不动实物。",
+          "explanation": "They used and removed the boxes."
+        },
+        {
+          "text": "按状态处理材料和分批取走的安排。",
+          "explanation": "Sorting and removal addressed different parts of the problem."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

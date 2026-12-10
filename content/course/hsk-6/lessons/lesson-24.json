@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 6,
+  "number": 24,
+  "slug": "hsk6-the-gaps-in-a-survey",
+  "title": "The gaps in a survey",
+  "chinese": "没有问到的那些人",
+  "pinyin": "méi yǒu wèn dào de nà xiē rén",
+  "subtitle": "Identify people missing from a survey before using its results to change a service.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 样本、群体 and 个体.",
+    "Describe why a survey channel can exclude some users.",
+    "Summarize a result, its scope and a fairer follow-up."
+  ],
+  "words": [
+    {
+      "hanzi": "样本",
+      "pinyin": "yàng běn",
+      "meaning": "sample",
+      "hint": "扩大样本",
+      "example": {
+        "zh": "只在白天收集数据会限制样本。",
+        "en": "Collecting data only during the day limits the sample.",
+        "pinyin": "zhī zài bái tiān shōu jí shù jù huì xiàn zhì yàng běn。"
+      }
+    },
+    {
+      "hanzi": "群体",
+      "pinyin": "qún tǐ",
+      "meaning": "group; population",
+      "hint": "不同群体",
+      "example": {
+        "zh": "不同群体使用服务的时间并不相同。",
+        "en": "Different groups use the service at different times.",
+        "pinyin": "bù tóng qún tǐ shǐ yòng fú wù de shí jiān bìng bù xiāng tóng。"
+      }
+    },
+    {
+      "hanzi": "个体",
+      "pinyin": "gè tǐ",
+      "meaning": "individual",
+      "hint": "保护个体",
+      "example": {
+        "zh": "报告按群体汇总，以保护个体隐私。",
+        "en": "The report aggregates by group to protect individual privacy.",
+        "pinyin": "bào gào àn qún tǐ huì zǒng， yǐ bǎo hù gè tǐ yǐn sī。"
+      }
+    },
+    {
+      "hanzi": "抽样",
+      "pinyin": "chōu yàng",
+      "meaning": "sample; draw a sample",
+      "hint": "随机抽样",
+      "example": {
+        "zh": "工作人员在各个时段分别抽样。",
+        "en": "Staff sample separately in each time slot.",
+        "pinyin": "gōng zuò rén yuán zài gè gè shí duàn fēn bié chōu yàng。"
+      }
+    },
+    {
+      "hanzi": "覆盖",
+      "pinyin": "fù gài",
+      "meaning": "cover; reach",
+      "hint": "覆盖夜间用户",
+      "example": {
+        "zh": "第二轮访谈希望覆盖更多夜间用户。",
+        "en": "The second round aims to reach more nighttime users.",
+        "pinyin": "dì èr lún fǎng tán xī wàng fù gài gèng duō yè jiān yòng hù。"
+      }
+    },
+    {
+      "hanzi": "遗漏",
+      "pinyin": "yí lòu",
+      "meaning": "omit; leave out",
+      "hint": "避免遗漏",
+      "example": {
+        "zh": "调查表要避免遗漏临时访客。",
+        "en": "Avoid leaving occasional visitors out of the survey.",
+        "pinyin": "diào chá biǎo yào bì miǎn yí lòu lín shí fǎng kè。"
+      }
+    },
+    {
+      "hanzi": "比例",
+      "pinyin": "bǐ lì",
+      "meaning": "proportion; ratio",
+      "hint": "满意比例",
+      "example": {
+        "zh": "满意比例只能说明参与填写的人怎么想。",
+        "en": "The satisfaction rate shows what the respondents thought.",
+        "pinyin": "mǎn yì bǐ lì zhǐ néng shuō míng cān yù tián xiě de rén zěn me xiǎng。"
+      }
+    },
+    {
+      "hanzi": "偏差",
+      "pinyin": "piān chā",
+      "meaning": "bias; deviation",
+      "hint": "样本偏差",
+      "example": {
+        "zh": "调查地点不变，可能继续产生同样的样本偏差。",
+        "en": "Keeping the survey location unchanged may repeat the same sampling bias.",
+        "pinyin": "diào chá dì diǎn bú biàn， kě néng jì xù chǎn shēng tóng yàng de yàng běn piān chā。"
+      }
+    },
+    {
+      "hanzi": "代表",
+      "pinyin": "dài biǎo",
+      "meaning": "represent",
+      "hint": "能否代表",
+      "example": {
+        "zh": "一次网上调查不一定能代表所有读者。",
+        "en": "A single online survey does not necessarily represent all readers.",
+        "pinyin": "yí cì wǎng shàng diào chá bù yí dìng néng dài biǎo suǒ yǒu dú zhě。"
+      }
+    },
+    {
+      "hanzi": "补充",
+      "pinyin": "bǔ chōng",
+      "meaning": "supplement",
+      "hint": "补充访谈",
+      "example": {
+        "zh": "小组计划对低回复率的时段补充访谈。",
+        "en": "The team plans extra interviews in time slots with low response.",
+        "pinyin": "xiǎo zǔ jì huà duì dī huí fù lǜ de shí duàn bǔ chōng fǎng tán。"
+      }
+    },
+    {
+      "hanzi": "倾向",
+      "pinyin": "qīng xiàng",
+      "meaning": "tendency; inclination",
+      "hint": "选择倾向",
+      "example": {
+        "zh": "只请常客参加可能增加选择倾向。",
+        "en": "Inviting only regular visitors may skew who takes part.",
+        "pinyin": "zhī qǐng cháng kè cān jiā kě néng zēng jiā xuǎn zé qīng xiàng。"
+      }
+    },
+    {
+      "hanzi": "匿名",
+      "pinyin": "nì míng",
+      "meaning": "anonymous; anonymously",
+      "hint": "匿名答卷",
+      "example": {
+        "zh": "访客可以提交匿名答卷。",
+        "en": "Visitors can submit anonymous responses.",
+        "pinyin": "fǎng kè kě yǐ tí jiāo nì míng dá juàn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Identify people missing from a survey before using its results to change a service.",
+      "lines": [
+        {
+          "chinese": "满意度超过了八成，能公布说所有使用者都满意吗？",
+          "english": "Satisfaction was above 80 percent. Can we announce that all users are satisfied?",
+          "pinyin": "mǎn yì dù chāo guò le bā chéng， néng gōng bù shuō suǒ yǒu shǐ yòng zhě dōu mǎn yì ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "只能说填表的人多数满意，没用电脑的人大多没收到表。",
+          "english": "Only that most respondents were satisfied. Most people who do not use a computer did not see the form.",
+          "pinyin": "zhǐ néng shuō tián biǎo de rén duō shù mǎn yì， méi yòng diàn nǎo de rén dà duō mò shōu dào biǎo。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我们还遗漏了哪些人？",
+          "english": "Who else did we miss?",
+          "pinyin": "wǒ men hái yí lòu le nǎ xiē rén？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "问卷只在白天的页面上出现，晚上来看书的人也很少回答。",
+          "english": "The survey appeared on the daytime page, so few evening readers responded.",
+          "pinyin": "wèn juàn zhī zài bái tiān de yè miàn shàng chū xiàn， wǎn shàng lái kàn shū de rén yě hěn shǎo huí dá。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "下一轮能同时在柜台发纸质表，并在晚间做短访谈吗？",
+          "english": "Could we add paper forms at the desk and short interviews in the evenings?",
+          "pinyin": "xià yì lún néng tóng shí zài guì tái fā zhǐ zhì biǎo， bìng zài wǎn jiān zuò duǎn fǎng tán ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以，要按时段和渠道分别报告结果，答卷仍允许匿名。",
+          "english": "Yes. Report by time and channel, and still allow anonymous responses.",
+          "pinyin": "kě yǐ， yào àn shí duàn hé qú dào fēn bié bào gào jié guǒ， dá juàn réng yǔn xǔ nì míng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Whose satisfaction is counted?",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "图书馆的一份线上调查显示，百分之八十四的答卷人满意现有开放时间。管理者原想据此维持晚间关门时刻。复核发现，问卷只在白天给线上预约者展示，不常上网的人和晚间访客很少进入样本。第一轮结果因而不能充分代表所有使用者。",
+          "english": "A library’s online survey found that 84 percent of respondents were happy with its hours. Management initially planned to keep the evening closing time on that basis. A review found that the survey appeared only during daytime for online bookers, rarely reaching evening visitors or people who seldom used the internet. The first round therefore could not adequately represent all users.",
+          "pinyin": "tú shū guǎn de yí fèn xiàn shàng tiáo chá xiǎn shì， bǎi fēn zhī bā shí sì de dá juàn rén mǎn yì xiàn yǒu kāi fàng shí jiān。 guǎn lǐ zhě yuán xiǎng jù cǐ wéi chí wǎn jiān guān mén shí kè。 fù hé fā xiàn， wèn juàn zhī zài bái tiān gěi xiàn shàng yù yuē zhě zhǎn shì， bù cháng shàng wǎng de rén hé wǎn jiān fǎng kè hěn shǎo jìn rù yàng běn。 dì yī lún jié guǒ yīn ér bù néng chōng fèn dài biǎo suǒ yǒu shǐ yòng zhě。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "图书馆继续公开已收到的结果和调查范围，并在第二轮增加纸质表和晚间短访谈。工作人员按时段及渠道记录回复数量，公开时只用汇总数据。管理者要等这些资料齐全后，再决定是否改变晚间开放安排。",
+          "english": "The library reported what the first survey found and disclosed its scope. It added paper forms and short evening interviews in round two. Staff recorded response counts by time and channel but published aggregate data only. Management would wait for this evidence before changing evening hours.",
+          "pinyin": "tú shū guǎn jì xù gōng kāi yǐ shōu dào de jié guǒ hé diào chá fàn wéi， bìng zài dì èr lún zēng jiā zhǐ zhì biǎo hé wǎn jiān duǎn fǎng tán。 gōng zuò rén yuán àn shí duàn jí qú dào jì lù huí fù shù liàng， gōng kāi shí zhī yòng huì zǒng shù jù。 guǎn lǐ zhě yào děng zhè xiē zī liào qí quán hòu， zài jué dìng shì fǒu gǎi biàn wǎn jiān kāi fàng ān pái。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l24-g1",
+      "title": "样本、群体 and 个体",
+      "formula": "调查样本 / 使用者群体 / 个人或个体",
+      "summary": "样本 is the set actually measured. 群体 names a category or population. 个体 is a single member, whose private details should not be inferred from a group result.",
+      "examples": [
+        {
+          "zh": "只在白天收集数据会限制样本。",
+          "en": "Collecting data only during the day limits the sample.",
+          "pinyin": "zhī zài bái tiān shōu jí shù jù huì xiàn zhì yàng běn。"
+        },
+        {
+          "zh": "不同群体使用服务的时间并不相同。",
+          "en": "Different groups use the service at different times.",
+          "pinyin": "bù tóng qún tǐ shǐ yòng fú wù de shí jiān bìng bù xiāng tóng。"
+        },
+        {
+          "zh": "报告按群体汇总，以保护个体隐私。",
+          "en": "The report aggregates by group to protect individual privacy.",
+          "pinyin": "bào gào àn qún tǐ huì zǒng， yǐ bǎo hù gè tǐ yǐn sī。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l24-g2",
+      "title": "Limit an inference from survey data",
+      "formula": "只说明 + people counted / 未必代表 + wider group",
+      "summary": "Keep the observed result, but name who was missing before deciding whether it applies across the whole population.",
+      "examples": [
+        {
+          "zh": "满意比例只能说明参与填写的人怎么想。",
+          "en": "The satisfaction rate shows what the respondents thought.",
+          "pinyin": "mǎn yì bǐ lì zhǐ néng shuō míng cān yù tián xiě de rén zěn me xiǎng。"
+        },
+        {
+          "zh": "图书馆的一份线上调查显示，百分之八十四的答卷人满意现有开放时间。管理者原想据此维持晚间关门时刻。复核发现，问卷只在白天给线上预约者展示，不常上网的人和晚间访客很少进入样本。第一轮结果因而不能充分代表所有使用者。",
+          "en": "A library’s online survey found that 84 percent of respondents were happy with its hours. Management initially planned to keep the evening closing time on that basis. A review found that the survey appeared only during daytime for online bookers, rarely reaching evening visitors or people who seldom used the internet. The first round therefore could not adequately represent all users.",
+          "pinyin": "tú shū guǎn de yí fèn xiàn shàng tiáo chá xiǎn shì， bǎi fēn zhī bā shí sì de dá juàn rén mǎn yì xiàn yǒu kāi fàng shí jiān。 guǎn lǐ zhě yuán xiǎng jù cǐ wéi chí wǎn jiān guān mén shí kè。 fù hé fā xiàn， wèn juàn zhī zài bái tiān gěi xiàn shàng yù yuē zhě zhǎn shì， bù cháng shàng wǎng de rén hé wǎn jiān fǎng kè hěn shǎo jìn rù yàng běn。 dì yī lún jié guǒ yīn ér bù néng chōng fèn dài biǎo suǒ yǒu shǐ yòng zhě。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l24-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "An online survey does not necessarily represent all readers.",
+      "tokens": [
+        {
+          "zh": "不一定",
+          "pinyin": "bù yí dìng"
+        },
+        {
+          "zh": "代表",
+          "pinyin": "dài biǎo"
+        },
+        {
+          "zh": "一次网上调查",
+          "pinyin": "yí cì wǎng shàng diào chá"
+        },
+        {
+          "zh": "能",
+          "pinyin": "néng"
+        },
+        {
+          "zh": "所有读者。",
+          "pinyin": "suǒ yǒu dú zhě。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "不一定 leaves the larger inference uncertain."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l24-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name the set of actual participants used to estimate satisfaction.",
+      "sentenceBefore": "第一轮的调查",
+      "sentenceAfter": "主要由白天线上预约者组成。",
+      "options": [
+        {
+          "text": "样本",
+          "explanation": "These are the people represented in the responses."
+        },
+        {
+          "text": "比例",
+          "explanation": "A proportion expresses a share, not who is in the set."
+        },
+        {
+          "text": "个体",
+          "explanation": "One person cannot be a group of respondents in this sentence."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l24-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What will staff report publicly?",
+      "audioText": "记录会分时段和渠道整理，对外只公布汇总数据。",
+      "options": [
+        {
+          "text": "每个人使用的电脑型号",
+          "explanation": "Equipment was not part of the plan."
+        },
+        {
+          "text": "纸质表上填过的个人资料",
+          "explanation": "The public figures are aggregated."
+        },
+        {
+          "text": "按时段和渠道整理后的汇总数据",
+          "explanation": "No individual forms will be released."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l24-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Keep the returned result useful without overstating it.",
+      "speakerLine": "八成以上满意，为什么还要继续调查？",
+      "options": [
+        {
+          "text": "不需要补访，任何线上样本都代表整体。",
+          "explanation": "The recruitment window was limited."
+        },
+        {
+          "text": "这个比例只反映已填写的人，应补访晚间访客和不常上网的人。",
+          "explanation": "It preserves the result while addressing missing groups."
+        },
+        {
+          "text": "因为第一轮的数字必定都是假的。",
+          "explanation": "The problem is who answered, not demonstrated fraud."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the original finding, the two groups it missed, the additions to the next round and the decision still open.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "首轮线上调查显示，约八成四的答卷人满意图书馆现有时间。然而问卷仅向白天的线上预约者展示，较少覆盖晚间访客和不常上网的人。图书馆将公开已有发现及其范围，增设纸质表和晚间短访谈，按时段与渠道汇总结果，再决定是否调整晚间安排。",
+    "checklist": [
+      "Name the observed rate and its denominator.",
+      "Preserve both missing groups and both adaptations.",
+      "Distinguish data collection from the decision about hours."
+    ],
+    "source": "图书馆的一份线上调查显示，百分之八十四的答卷人满意现有开放时间。管理者原想据此维持晚间关门时刻。复核发现，问卷只在白天给线上预约者展示，不常上网的人和晚间访客很少进入样本。第一轮结果因而不能充分代表所有使用者。\n\n图书馆继续公开已收到的结果和调查范围，并在第二轮增加纸质表和晚间短访谈。工作人员按时段及渠道记录回复数量，公开时只用汇总数据。管理者要等这些资料齐全后，再决定是否改变晚间开放安排。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l24-q1",
+      "prompt": "Which groups were least likely to see the first survey?",
+      "options": [
+        {
+          "text": "不常上网的人和晚间访客。",
+          "explanation": "The survey appeared online for day visitors."
+        },
+        {
+          "text": "白天的线上预约者。",
+          "explanation": "They were the targeted group."
+        },
+        {
+          "text": "所有对开放时间满意的人。",
+          "explanation": "The first round included many satisfied people."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l24-q2",
+      "prompt": "What did the second round add?",
+      "options": [
+        {
+          "text": "更短的晚间开放时间。",
+          "explanation": "A decision on hours was pending."
+        },
+        {
+          "text": "要求公布每位报名者。",
+          "explanation": "Data was published only in aggregate."
+        },
+        {
+          "text": "纸质表和晚间短访谈。",
+          "explanation": "The changes address channel and timing barriers."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l24-q3",
+      "prompt": "What decision is waiting for the new results?",
+      "options": [
+        {
+          "text": "是否以后永远不再调查。",
+          "explanation": "No permanent rule was announced."
+        },
+        {
+          "text": "是否改变晚间开放安排。",
+          "explanation": "More representative evidence is needed for the change."
+        },
+        {
+          "text": "第一轮收到的是不是线上答卷。",
+          "explanation": "That fact was already known."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

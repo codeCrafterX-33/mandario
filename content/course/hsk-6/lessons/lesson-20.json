@@ -1,0 +1,483 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 5,
+  "number": 20,
+  "slug": "hsk6-resources-across-generations",
+  "title": "Resources across generations",
+  "chinese": "眼前和以后怎样兼顾",
+  "pinyin": "yǎn qián hé yǐ hòu zěn yàng jiān gù",
+  "subtitle": "Compare a short-term gain with delayed costs and a reversible alternative.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 得不偿失 from 顾此失彼.",
+    "Identify who benefits now and who may bear later costs.",
+    "Summarize a trial with its limits, monitoring and reassessment date."
+  ],
+  "words": [
+    {
+      "hanzi": "得不偿失",
+      "pinyin": "dé bù cháng shī",
+      "meaning": "gains do not make up for losses",
+      "hint": "可能得不偿失",
+      "example": {
+        "zh": "为省一点维修费而停掉检查，可能得不偿失。",
+        "en": "Dropping inspections to save a little on maintenance may do more harm than good.",
+        "pinyin": "wèi shěng yì diǎn wéi xiū fèi ér tíng diào jiǎn chá， kě néng dé bù cháng shī。"
+      }
+    },
+    {
+      "hanzi": "顾此失彼",
+      "pinyin": "gù cǐ shī bǐ",
+      "meaning": "attend to one thing at another’s expense",
+      "hint": "避免顾此失彼",
+      "example": {
+        "zh": "只顾增加产量而忘记留足水源，就容易顾此失彼。",
+        "en": "Focusing only on output can come at the expense of preserving the water supply.",
+        "pinyin": "zhǐ gù zēng jiā chǎn liàng ér wàng jì liú zú shuǐ yuán， jiù róng yì gù cǐ shī bǐ。"
+      }
+    },
+    {
+      "hanzi": "耗费",
+      "pinyin": "hào fèi",
+      "meaning": "consume; expend",
+      "hint": "耗费资源",
+      "example": {
+        "zh": "方案需要耗费大量人力。",
+        "en": "The plan requires a great deal of labor.",
+        "pinyin": "fāng àn xū yào hào fèi dà liàng rén lì。"
+      }
+    },
+    {
+      "hanzi": "权衡",
+      "pinyin": "quán héng",
+      "meaning": "weigh; balance",
+      "hint": "权衡利弊",
+      "example": {
+        "zh": "负责人先请两组共同权衡利弊。",
+        "en": "The coordinator asked the two groups to weigh the trade-offs together.",
+        "pinyin": "fù zé rén xiān qǐng liǎng zǔ gòng tóng quán héng lì bì。"
+      }
+    },
+    {
+      "hanzi": "延续",
+      "pinyin": "yán xù",
+      "meaning": "continue; carry forward",
+      "hint": "延续做法",
+      "example": {
+        "zh": "下一届团队将延续公开记录的做法。",
+        "en": "The next team will carry on with public record keeping.",
+        "pinyin": "xià yí jiè tuán duì jiāng yán xù gōng kāi jì lù de zuò fǎ。"
+      }
+    },
+    {
+      "hanzi": "约束",
+      "pinyin": "yuē shù",
+      "meaning": "constrain; restriction",
+      "hint": "设置约束",
+      "example": {
+        "zh": "规则为每周的用量设置了约束。",
+        "en": "The rules limit weekly usage.",
+        "pinyin": "guī zé wèi měi zhōu de yòng liáng shè zhì le yuē shù。"
+      }
+    },
+    {
+      "hanzi": "过渡",
+      "pinyin": "guò dù",
+      "meaning": "transition",
+      "hint": "过渡安排",
+      "example": {
+        "zh": "现有设备将在过渡阶段继续使用。",
+        "en": "The existing equipment will remain in use during the transition.",
+        "pinyin": "xiàn yǒu shè bèi jiāng zài guò dù jiē duàn jì xù shǐ yòng。"
+      }
+    },
+    {
+      "hanzi": "负荷",
+      "pinyin": "fù hè",
+      "meaning": "load; burden",
+      "hint": "承受负荷",
+      "example": {
+        "zh": "一口井不宜长期承受全部负荷。",
+        "en": "One well should not carry the entire load indefinitely.",
+        "pinyin": "yì kǒu jǐng bù yí cháng qī chéng shòu quán bù fù hè。"
+      }
+    },
+    {
+      "hanzi": "折中",
+      "pinyin": "zhé zhōng",
+      "meaning": "compromise between positions",
+      "hint": "折中办法",
+      "example": {
+        "zh": "两队同意先试行一个折中办法。",
+        "en": "The two teams agreed to pilot a compromise.",
+        "pinyin": "liǎng duì tóng yì xiān shì xíng yí gè zhé zhōng bàn fǎ。"
+      }
+    },
+    {
+      "hanzi": "积累",
+      "pinyin": "jī lěi",
+      "meaning": "accumulate; build up",
+      "hint": "积累经验",
+      "example": {
+        "zh": "完整记录有助于为下一季积累经验。",
+        "en": "Complete records help build experience for next season.",
+        "pinyin": "wán zhěng jì lù yǒu zhù yú wèi xià yí jì jī lěi jīng yàn。"
+      }
+    },
+    {
+      "hanzi": "机制",
+      "pinyin": "jī zhì",
+      "meaning": "mechanism; established system",
+      "hint": "复查机制",
+      "example": {
+        "zh": "管理方准备建立定期复查机制。",
+        "en": "Management plans to establish a routine review process.",
+        "pinyin": "guǎn lǐ fāng zhǔn bèi jiàn lì dìng qī fù chá jī zhì。"
+      }
+    },
+    {
+      "hanzi": "分摊",
+      "pinyin": "fēn tān",
+      "meaning": "share out costs",
+      "hint": "分摊成本",
+      "example": {
+        "zh": "新增的维护成本由两个小组分摊。",
+        "en": "The two groups share the additional maintenance cost.",
+        "pinyin": "xīn zēng de wéi hù chéng běn yóu liǎng gè xiǎo zǔ fèn tān。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare a short-term gain with delayed costs and a reversible alternative.",
+      "lines": [
+        {
+          "chinese": "多抽两周地下水能帮我们把产量提上去，对下季有什么影响？",
+          "english": "More pumping for two weeks might raise output. What would it mean for next season?",
+          "pinyin": "duō chōu liǎng zhōu dì xià shuǐ néng bāng wǒ men bǎ chǎn liàng tí shàng qù， duì xià jì yǒu shén me yǐng xiǎng？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "水位本来就在下降，再加抽也许会使附近的共用井承受更大负荷。",
+          "english": "The water table is already falling. Extra pumping might pressure neighboring shared wells.",
+          "pinyin": "shuǐ wèi běn lái jiù zài xià jiàng， zài jiā chōu yě xǔ huì shǐ fù jìn de gòng yòng jǐng chéng shòu gèng dà fù hè。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那直接禁止所有额外取水，几个种植小组的当季需要怎么办？",
+          "english": "If we rule out all extra withdrawals, how will the growers manage this season?",
+          "pinyin": "nà zhí jiē jìn zhǐ suǒ yǒu é wài qǔ shuǐ， jǐ gè zhǒng zhí xiǎo zǔ de dāng jì xū yào zěn me bàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以少量试行，并把用量上限和停止条件事先定好。",
+          "english": "We could try a small increase, with an agreed cap and stopping threshold.",
+          "pinyin": "kě yǐ shǎo liàng shì xíng， bìng bǎ yòng liáng shàng xiàn hé tíng zhǐ tiáo jiàn shì xiān dìng hǎo。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "也需要把附近几口共用井的变化一起记下来。",
+          "english": "We should also record changes at the neighboring shared wells.",
+          "pinyin": "yě xū yào bǎ fù jìn jǐ kǒu gòng yòng jǐng de biàn huà yì qǐ jì xià lái。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对，下季开始前依据记录再讨论，而不是把临时方案自动延续。",
+          "english": "Right. Review the records before next season rather than automatically extending the temporary policy.",
+          "pinyin": "duì， xià jì kāi shǐ qián yī jù jì lù zài tǎo lùn， ér bú shì bǎ lín shí fāng àn zì dòng yán xù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Who gets the gain and who bears the risk",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "合作社考虑增加两周取水，以弥补当季降雨偏少造成的困难。部分种植者希望提高当期产量，使用附近共用井的居民却担心持续加抽会使明年更难取水。早期方案只估算当年收益，没有把共用井可能承担的额外负荷计算在内。",
+          "english": "A cooperative considered drawing more water for two weeks after below-average rainfall. Some growers wanted to improve the current harvest, while residents using nearby shared wells feared that continued extra withdrawals could make water harder to obtain next year. The initial plan estimated this year's gain without accounting for possible added strain on shared wells.",
+          "pinyin": "hé zuò shè kǎo lǜ zēng jiā liǎng zhōu qǔ shuǐ， yǐ mí bǔ dāng jì jiàng yǔ piān shǎo zào chéng de kùn nán。 bù fen zhǒng zhí zhě xī wàng tí gāo dāng qī chǎn liàng， shǐ yòng fù jìn gòng yòng jǐng de jū mín què dān xīn chí xù jiā chōu huì shǐ míng nián gèng nán qǔ shuǐ。 zǎo qī fāng àn zhī gū suàn dāng nián shōu yì， méi yǒu bǎ gòng yòng jǐng kě néng chéng dān de é wài fù hè jì suàn zài nèi。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "委员会没有批准长期放宽用量，只同意限量试行两周，要求每天记录用量与几口共用井的水位。若任一监测井达到预设警戒线，就暂停额外取水；下一季开始前再根据完整记录决定是否修改规则。",
+          "english": "The committee did not approve a permanent increase. It agreed to a capped two-week trial with daily records of withdrawals and water levels at several shared wells. If any monitored well reached the warning threshold, extra withdrawals would stop. A review before the next season would determine whether to change the rules.",
+          "pinyin": "wěi yuán huì méi yǒu pī zhǔn cháng qī fàng kuān yòng liáng， zhī tóng yì xiàn liàng shì xíng liǎng zhōu， yāo qiú měi tiān jì lù yòng liáng yǔ jǐ kǒu gòng yòng jǐng de shuǐ wèi。 ruò rèn yì jiān cè jǐng dá dào yù shè jǐng jiè xiàn， jiù zàn tíng é wài qǔ shuǐ； xià yí jì kāi shǐ qián zài gēn jù wán zhěng jì lù jué dìng shì fǒu xiū gǎi guī zé。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l20-g1",
+      "title": "得不偿失 and 顾此失彼",
+      "formula": "收益抵不上损失 / 兼顾不足",
+      "summary": "得不偿失 compares gains with losses. 顾此失彼 identifies competing concerns, one of which is overlooked. A plan may overlook one group even before the overall loss has been measured.",
+      "examples": [
+        {
+          "zh": "为省一点维修费而停掉检查，可能得不偿失。",
+          "en": "Dropping inspections to save a little on maintenance may do more harm than good.",
+          "pinyin": "wèi shěng yì diǎn wéi xiū fèi ér tíng diào jiǎn chá， kě néng dé bù cháng shī。"
+        },
+        {
+          "zh": "只顾增加产量而忘记留足水源，就容易顾此失彼。",
+          "en": "Focusing only on output can come at the expense of preserving the water supply.",
+          "pinyin": "zhǐ gù zēng jiā chǎn liàng ér wàng jì liú zú shuǐ yuán， jiù róng yì gù cǐ shī bǐ。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l20-g2",
+      "title": "Set reversible conditions",
+      "formula": "若 + threshold，就 + response；到期再 + decision",
+      "summary": "A trial should state what stops it and when its continuation will be reconsidered.",
+      "examples": [
+        {
+          "zh": "委员会没有批准长期放宽用量，只同意限量试行两周，要求每天记录用量与几口共用井的水位。若任一监测井达到预设警戒线，就暂停额外取水；下一季开始前再根据完整记录决定是否修改规则。",
+          "en": "The committee did not approve a permanent increase. It agreed to a capped two-week trial with daily records of withdrawals and water levels at several shared wells. If any monitored well reached the warning threshold, extra withdrawals would stop. A review before the next season would determine whether to change the rules.",
+          "pinyin": "wěi yuán huì méi yǒu pī zhǔn cháng qī fàng kuān yòng liáng， zhī tóng yì xiàn liàng shì xíng liǎng zhōu， yāo qiú měi tiān jì lù yòng liáng yǔ jǐ kǒu gòng yòng jǐng de shuǐ wèi。 ruò rèn yì jiān cè jǐng dá dào yù shè jǐng jiè xiàn， jiù zàn tíng é wài qǔ shuǐ； xià yí jì kāi shǐ qián zài gēn jù wán zhěng jì lù jué dìng shì fǒu xiū gǎi guī zé。"
+        },
+        {
+          "zh": "对，下季开始前依据记录再讨论，而不是把临时方案自动延续。",
+          "en": "Right. Review the records before next season rather than automatically extending the temporary policy.",
+          "pinyin": "duì， xià jì kāi shǐ qián yī jù jì lù zài tǎo lùn， ér bú shì bǎ lín shí fāng àn zì dòng yán xù。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l20-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Suspend extra withdrawals if any monitored well reaches the threshold.",
+      "tokens": [
+        {
+          "zh": "任一监测井达到警戒线，",
+          "pinyin": "rèn yì jiān cè jǐng dá dào jǐng jiè xiàn，"
+        },
+        {
+          "zh": "暂停",
+          "pinyin": "zàn tíng"
+        },
+        {
+          "zh": "若",
+          "pinyin": "ruò"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "额外取水。",
+          "pinyin": "é wài qǔ shuǐ。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "若 introduces a pre-agreed threshold and 就 the response."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l20-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name the problem of overlooking the needs of one group.",
+      "sentenceBefore": "只顾当季产量，不考虑共用井居民的需要，容易",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "分摊成本",
+          "explanation": "Sharing costs would be a separate action."
+        },
+        {
+          "text": "顾此失彼",
+          "explanation": "The criticism is about failing to consider both interests."
+        },
+        {
+          "text": "积累经验",
+          "explanation": "This means learning through practice."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l20-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "When will they decide whether to extend the trial?",
+      "audioText": "额外取水只试两周。下一季开始前，根据用量和水位记录再作决定。",
+      "options": [
+        {
+          "text": "下一季开始前",
+          "explanation": "The speaker states a future review based on the records."
+        },
+        {
+          "text": "两周后自动延长",
+          "explanation": "The temporary plan does not extend automatically."
+        },
+        {
+          "text": "第一天不用看数据就决定",
+          "explanation": "The review requires records."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l20-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Keep one limited option without treating it as a permanent solution.",
+      "speakerLine": "既然增加取水对当季有好处，就永久放宽限制吧？",
+      "options": [
+        {
+          "text": "可以，明年的用量不需要考虑。",
+          "explanation": "This overlooks how future users may be affected."
+        },
+        {
+          "text": "不行，不能讨论任何折中方案。",
+          "explanation": "A temporary trial is one option."
+        },
+        {
+          "text": "先按上限试两周，监测共用井水位，再决定是否改长期规则。",
+          "explanation": "It preserves the possible benefit and checks the external effects."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize why growers wanted extra withdrawals, the risk for shared wells, and the cap, stopping condition and review in the agreed trial.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "降雨偏少后，种植者希望增加当季取水，共用井居民担心这会加重附近井的负荷，影响下一季。委员会只批准限量试行两周，要求每日记录用量和井水位。若任一监测井达到警戒线，立即暂停额外取水；下一季开始前将依据记录复查是否调整规则。",
+    "checklist": [
+      "Preserve both current gains and longer-term risk.",
+      "State the time limit and stopping rule.",
+      "Keep the next season’s decision open."
+    ],
+    "source": "合作社考虑增加两周取水，以弥补当季降雨偏少造成的困难。部分种植者希望提高当期产量，使用附近共用井的居民却担心持续加抽会使明年更难取水。早期方案只估算当年收益，没有把共用井可能承担的额外负荷计算在内。\n\n委员会没有批准长期放宽用量，只同意限量试行两周，要求每天记录用量与几口共用井的水位。若任一监测井达到预设警戒线，就暂停额外取水；下一季开始前再根据完整记录决定是否修改规则。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l20-q1",
+      "prompt": "What did the initial estimate omit?",
+      "options": [
+        {
+          "text": "降雨偏少。",
+          "explanation": "That was the reason for considering the plan."
+        },
+        {
+          "text": "共用井可能承担的额外负荷。",
+          "explanation": "It focused on immediate gains."
+        },
+        {
+          "text": "当季产量。",
+          "explanation": "Current gains were estimated."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l20-q2",
+      "prompt": "What would trigger suspension?",
+      "options": [
+        {
+          "text": "任一监测井达到预设警戒线。",
+          "explanation": "A threshold at any monitored well is enough."
+        },
+        {
+          "text": "临时用量少于计划。",
+          "explanation": "The stopping rule depends on water level."
+        },
+        {
+          "text": "只是有人要求提高产量。",
+          "explanation": "A production request is not the threshold."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l20-q3",
+      "prompt": "What keeps the decision explicitly temporary?",
+      "options": [
+        {
+          "text": "没有监测安排。",
+          "explanation": "Daily monitoring was central to the trial."
+        },
+        {
+          "text": "永久放宽全部限制。",
+          "explanation": "The committee did not approve this."
+        },
+        {
+          "text": "两周、限量、到下一季前复查。",
+          "explanation": "Time limits, caps and review prevent automatic continuation."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

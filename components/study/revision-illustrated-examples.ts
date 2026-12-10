@@ -60,3 +60,18 @@ export const hsk1GrammarIllustrations: Partial<Record<string, LessonIllustration
   "hsk1-l11-g3": example("shop-in-front-of-school.webp", "The school is behind the small shop.", "学校在商店后面。", "Xuéxiào zài shāngdiàn hòumian.", "The school is behind the shop."),
   "hsk1-l12-g3": example("phone-call.webp", "A man speaks into his phone.", "喂，你听见了吗？", "Wéi, nǐ tīngjian le ma?", "Hello, did you hear me?"),
 };
+
+export const hsk2Illustrations: Partial<Record<string, LessonIllustration>> = {
+  "hsk2-routines-and-rest": example("course/hsk-3/study.webp", "Two learners study together from an open book.", "我每天都学习汉语。", "Wǒ měitiān dōu xuéxí Hànyǔ.", "I study Chinese every day.", square),
+  "hsk2-hobbies-together": example("course/hsk-2/together.webp", "Two friends jog side by side.", "我们一起跑步吧。", "Wǒmen yìqǐ pǎobù ba.", "Let’s go running together.", square),
+  "hsk2-people-in-our-lives": example("phone-call.webp", "A person speaks on the phone.", "我给姐姐打电话。", "Wǒ gěi jiějie dǎ diànhuà.", "I call my older sister."),
+  "hsk2-ready-for-class": example("course/hsk-2/classroom.webp", "Learners sit together at a classroom desk.", "我们先上课，再做作业。", "Wǒmen xiān shàngkè, zài zuò zuòyè.", "Let’s go to class first, then do our homework.", square),
+  "hsk2-across-town": example("course/hsk-2/transit.webp", "A train station and an office building stand near one another.", "公司离火车站很近。", "Gōngsī lí huǒchēzhàn hěn jìn.", "The office is close to the train station.", square),
+  "hsk2-a-weekend-away": example("course/hsk-2/hotel.webp", "A traveller enters a hotel room with a suitcase.", "我住过这家宾馆。", "Wǒ zhùguo zhè jiā bīnguǎn.", "I’ve stayed at this hotel before.", square),
+  "hsk2-choosing-at-the-market": example("course/hsk-2/market.webp", "A shopper compares two pieces of clothing at a market stall.", "这件衣服比那件便宜。", "Zhè jiàn yīfu bǐ nà jiàn piányi.", "This piece of clothing is cheaper than that one.", square),
+  "hsk2-a-table-for-friends": example("course/hsk-2/watermelon.webp", "A red slice sits beside a whole watermelon.", "我想再吃一块西瓜。", "Wǒ xiǎng zài chī yí kuài xīguā.", "I’d like another slice of watermelon.", square),
+  "hsk2-feeling-better": example("course/hsk-2/health.webp", "A friend checks on a learner resting with water and medicine.", "因为我生病了，所以想休息。", "Yīnwèi wǒ shēngbìng le, suǒyǐ xiǎng xiūxi.", "I want to rest because I’m sick.", square),
+  "hsk2-changing-skies": example("course/hsk-2/weather.webp", "Friends in warm clothes watch snow through a window.", "虽然下雪，但是不冷。", "Suīrán xiàxuě, dànshì bù lěng.", "Although it’s snowing, it isn’t cold.", square),
+  "hsk2-gifts-and-messages": example("course/hsk-2/gifts.webp", "Friends exchange a wrapped gift beside a watch and a phone.", "我找到手机了。", "Wǒ zhǎodào shǒujī le.", "I found my phone.", square),
+  "hsk2-tell-your-story": example("finished-work.webp", "A learner closes his book with the completed work beside him.", "我已经看完了。", "Wǒ yǐjīng kànwán le.", "I’ve already finished reading."),
+};

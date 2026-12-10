@@ -1,4 +1,5 @@
 import { courseTracks, type CourseTrackId } from "./chinese-course";
+import { hskTrackIds, isCourseTrackId } from "./chinese-course-types";
 import { resolveCourseAudioUrl } from "./course-audio";
 
 export type CourseVocabularyRecord = {
@@ -40,7 +41,7 @@ export function buildCourseVocabularyEntries(
 ): CourseVocabularyRecord[] {
   const trackIds: CourseTrackId[] = trackId
     ? [trackId]
-    : ["hsk-1", "hsk-2", "hsk-3", "hsk-4", "elementary-1"];
+    : [...hskTrackIds, "elementary-1"];
   const entries: CourseVocabularyRecord[] = [];
 
   for (const tid of trackIds) {
@@ -55,7 +56,7 @@ export function buildCourseVocabularyEntries(
 
         entries.push({
           id: buildCourseVocabularyId(tid, lesson.number, word.hanzi),
-          hskLevel: tid === "hsk-4" ? 4 : tid === "hsk-3" ? 3 : tid === "hsk-2" ? 2 : 1,
+          hskLevel: tid === "elementary-1" ? 1 : Number(tid.slice(-1)),
           hanzi: word.hanzi,
           pinyin: word.pinyin,
           english: word.meaning,
@@ -115,10 +116,7 @@ export function parseVocabularyQuery(params: {
   lesson?: number;
 } {
   const level = /^[1-6]$/.test(params.level ?? "") ? Number(params.level) : undefined;
-  const track: CourseTrackId | undefined =
-    params.track === "hsk-1" || params.track === "hsk-2" || params.track === "hsk-3" || params.track === "hsk-4" || params.track === "elementary-1"
-      ? params.track
-      : undefined;
+  const track = isCourseTrackId(params.track) ? params.track : undefined;
 
   let lesson: number | undefined;
   if (/^\d+$/.test(params.lesson ?? "")) {

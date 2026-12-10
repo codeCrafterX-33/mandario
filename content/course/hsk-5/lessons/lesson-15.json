@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 4,
+  "number": 15,
+  "slug": "hsk5-food-and-evidence",
+  "title": "Food and evidence",
+  "chinese": "说得清的饮食建议",
+  "pinyin": "shuō dé qīng de yǐn shí jiàn yì",
+  "subtitle": "Compare a label’s factual claims with a reader’s conclusions.",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 消化 from 吸收.",
+    "Use 由于 and 因此 to connect a cause and its consequence.",
+    "Write a cautious explanation of what a food label tells you."
+  ],
+  "words": [
+    {
+      "hanzi": "吸收",
+      "pinyin": "xī shōu",
+      "meaning": "absorb; take in",
+      "hint": "吸收营养",
+      "example": {
+        "zh": "人体需要消化食物，才能吸收其中的一些营养。",
+        "en": "The body has to digest food before it can absorb some of its nutrients.",
+        "pinyin": "rén tǐ xū yào xiāo huà shí wù， cái néng xī shōu qí zhōng de yì xiē yíng yǎng。"
+      }
+    },
+    {
+      "hanzi": "消化",
+      "pinyin": "xiāo huà",
+      "meaning": "digest",
+      "hint": "消化食物",
+      "example": {
+        "zh": "食物从进入身体到被消化需要时间。",
+        "en": "Food takes time to digest after it enters the body.",
+        "pinyin": "shí wù cóng jìn rù shēn tǐ dào bèi xiāo huà xū yào shí jiān。"
+      }
+    },
+    {
+      "hanzi": "营养",
+      "pinyin": "yíng yǎng",
+      "meaning": "nutrition; nourishment",
+      "hint": "营养成分",
+      "example": {
+        "zh": "她先阅读包装上的营养成分表。",
+        "en": "She started by reading the nutrition label.",
+        "pinyin": "tā xiān yuè dú bāo zhuāng shàng de yíng yǎng chéng fèn biǎo。"
+      }
+    },
+    {
+      "hanzi": "成分",
+      "pinyin": "chéng fèn",
+      "meaning": "ingredient; component",
+      "hint": "主要成分",
+      "example": {
+        "zh": "这款饼干的主要成分写在侧面。",
+        "en": "The principal ingredients of these biscuits are printed on the side.",
+        "pinyin": "zhè kuǎn bǐng gān de zhǔ yào chéng fèn xiě zài cè miàn。"
+      }
+    },
+    {
+      "hanzi": "含量",
+      "pinyin": "hán liàng",
+      "meaning": "amount contained",
+      "hint": "糖的含量",
+      "example": {
+        "zh": "比较糖的含量前，先看数据按多少克计算。",
+        "en": "Before comparing sugar content, check how many grams each figure covers.",
+        "pinyin": "bǐ jiào táng de hán liàng qián， xiān kàn shù jù àn duō shǎo kè jì suàn。"
+      }
+    },
+    {
+      "hanzi": "摄入",
+      "pinyin": "shè rù",
+      "meaning": "take in; intake",
+      "hint": "摄入量",
+      "example": {
+        "zh": "实际摄入量会随食用份量变化。",
+        "en": "Actual intake varies with the amount eaten.",
+        "pinyin": "shí jì shè rù liáng huì suí shí yòng fèn liàng biàn huà。"
+      }
+    },
+    {
+      "hanzi": "资料",
+      "pinyin": "zī liào",
+      "meaning": "information; reference material",
+      "hint": "查看资料",
+      "example": {
+        "zh": "课堂上我们查看了两份食品资料。",
+        "en": "In class we examined two food information sheets.",
+        "pinyin": "kè táng shàng wǒ men chá kàn le liǎng fèn shí pǐn zī liào。"
+      }
+    },
+    {
+      "hanzi": "依据",
+      "pinyin": "yī jù",
+      "meaning": "basis; grounds",
+      "hint": "判断依据",
+      "example": {
+        "zh": "标签可以作为判断成分的依据。",
+        "en": "A label can serve as evidence of the ingredients.",
+        "pinyin": "biāo qiān kě yǐ zuò wéi pàn duàn chéng fèn de yī jù。"
+      }
+    },
+    {
+      "hanzi": "结论",
+      "pinyin": "jié lùn",
+      "meaning": "conclusion",
+      "hint": "得出结论",
+      "example": {
+        "zh": "只看一项数字还不能得出全面结论。",
+        "en": "One figure alone cannot support a comprehensive conclusion.",
+        "pinyin": "zhī kàn yí xiàng shù zì hái bù néng dé chū quán miàn jié lùn。"
+      }
+    },
+    {
+      "hanzi": "份量",
+      "pinyin": "fèn liàng",
+      "meaning": "portion size",
+      "hint": "按份量比较",
+      "example": {
+        "zh": "食用份量不一样时，数字不能直接比较。",
+        "en": "When portions differ, the figures cannot be compared directly.",
+        "pinyin": "shí yòng fèn liàng bù yí yàng shí， shù zì bù néng zhí jiē bǐ jiào。"
+      }
+    },
+    {
+      "hanzi": "由于",
+      "pinyin": "yóu yú",
+      "meaning": "because of; owing to",
+      "hint": "introduce the cause",
+      "example": {
+        "zh": "由于每份的重量不同，她重新计算了数字。",
+        "en": "Because serving weights differed, she recalculated the figures.",
+        "pinyin": "yóu yú měi fèn de zhòng liàng bù tóng， tā chóng xīn jì suàn le shù zì。"
+      }
+    },
+    {
+      "hanzi": "因此",
+      "pinyin": "yīn cǐ",
+      "meaning": "therefore; as a result",
+      "hint": "introduce the outcome",
+      "example": {
+        "zh": "她没有找到同样单位的数据，因此暂时无法比较。",
+        "en": "She could not find figures stated in the same units and therefore could not compare them yet.",
+        "pinyin": "tā méi yǒu zhǎo dào tóng yàng dān wèi de shù jù， yīn cǐ zàn shí wú fǎ bǐ jiào。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare a label’s factual claims with a reader’s conclusions.",
+      "lines": [
+        {
+          "chinese": "这包饼干写着每份含糖三克，另一包写着四克。是不是第一包一定更少？",
+          "english": "This packet says three grams of sugar per serving and the other says four. Does the first necessarily have less?",
+          "pinyin": "zhè bāo bǐng gān xiě zhe měi fèn hán táng sān kè， lìng yì bāo xiě zhe sì kè。 shì bu shì dì yī bāo yí dìng gèng shǎo？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "第一包每份是十五克，第二包每份是三十克。",
+          "english": "The first serving is 15 grams. The second is 30.",
+          "pinyin": "dì yī bāo měi fèn shì shí wǔ kè， dì èr bāo měi fèn shì sān shí kè。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我把两个数字换算成相同重量再比较。",
+          "english": "Then I’ll convert the figures to the same weight before comparing them.",
+          "pinyin": "nà wǒ bǎ liǎng gè shù zì huàn suàn chéng xiāng tóng zhòng liàng zài bǐ jiào。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对。标签说明成分和含量，不能直接说明每个人吸收了多少。",
+          "english": "Right. The label states ingredients and amounts. It does not directly show how much each person absorbed.",
+          "pinyin": "duì。 biāo qiān shuō míng chéng fèn hé hán liàng， bù néng zhí jiē shuō míng měi gè rén xī shōu le duō shǎo。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果我吃了两份，摄入量也会跟着变。",
+          "english": "If I eat two servings, my intake will change accordingly.",
+          "pinyin": "rú guǒ wǒ chī le liǎng fèn， shè rù liáng yě huì gēn zhe biàn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "没错，所以比较时要写清楚按什么份量算。",
+          "english": "Exactly. Say what portion your comparison uses.",
+          "pinyin": "méi cuò， suǒ yǐ bǐ jiào shí yào xiě qīng chǔ àn shén me fèn liàng suàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Compare the same weight",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一堂食品课上，学生比较两种饼干。甲每份十五克，含糖三克，乙每份三十克，含糖四克。最初，有人看到三比四小，就说甲含糖更少。老师请他们按同样的重量换算。",
+          "english": "In a food class, students compared two types of biscuits. A had three grams of sugar in a 15-gram serving, while B had four in a 30-gram serving. Some students saw that three was less than four and concluded that A contained less sugar. The teacher asked them to compare equal weights.",
+          "pinyin": "yì táng shí pǐn kè shàng， xué shēng bǐ jiào liǎng zhǒng bǐng gān。 jiǎ měi fèn shí wǔ kè， hán táng sān kè， yǐ měi fèn sān shí kè， hán táng sì kè。 zuì chū， yǒu rén kàn dào sān bǐ sì xiǎo， jiù shuō jiǎ hán táng gèng shǎo。 lǎo shī qǐng tā men àn tóng yàng de zhòng liàng huàn suàn。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "换算后，三十克甲含六克糖，三十克乙仍是四克。学生记录了这个差别，也注明实际摄入量取决于吃了多少，标签没有提供个人的消化或吸收情况。",
+          "english": "With the conversion, 30 grams of A contained six grams of sugar and 30 grams of B still contained four. Students recorded that difference and noted that actual intake depends on how much is eaten. The label did not describe anyone’s digestion or absorption.",
+          "pinyin": "huàn suàn hòu， sān shí kè jiǎ hán liù kè táng， sān shí kè yǐ réng shì sì kè。 xué shēng jì lù le zhè ge chā bié， yě zhù míng shí jì shè rù liáng qǔ jué yú chī le duō shǎo， biāo qiān méi yǒu tí gōng gè rén de xiāo huà huò xī shōu qíng kuàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l15-g1",
+      "title": "消化 and 吸收",
+      "formula": "消化 + food / 吸收 + nutrients",
+      "summary": "消化 is breaking food down. 吸收 refers to taking in substances from it. A label describes the food itself.",
+      "examples": [
+        {
+          "zh": "人体需要消化食物，才能吸收其中的一些营养。",
+          "en": "The body has to digest food before it can absorb some of its nutrients.",
+          "pinyin": "rén tǐ xū yào xiāo huà shí wù， cái néng xī shōu qí zhōng de yì xiē yíng yǎng。"
+        },
+        {
+          "zh": "食物从进入身体到被消化需要时间。",
+          "en": "Food takes time to digest after it enters the body.",
+          "pinyin": "shí wù cóng jìn rù shēn tǐ dào bèi xiāo huà xū yào shí jiān。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l15-g2",
+      "title": "由于 and 因此",
+      "formula": "由于 + cause / 因此 + result",
+      "summary": "由于 introduces the reason. 因此 introduces what followed from that reason. They can occur together, but either can also stand alone with context.",
+      "examples": [
+        {
+          "zh": "由于每份的重量不同，她重新计算了数字。",
+          "en": "Because serving weights differed, she recalculated the figures.",
+          "pinyin": "yóu yú měi fèn de zhòng liàng bù tóng， tā chóng xīn jì suàn le shù zì。"
+        },
+        {
+          "zh": "她没有找到同样单位的数据，因此暂时无法比较。",
+          "en": "She could not find figures stated in the same units and therefore could not compare them yet.",
+          "pinyin": "tā méi yǒu zhǎo dào tóng yàng dān wèi de shù jù， yīn cǐ zàn shí wú fǎ bǐ jiào。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l15-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Because the servings had different weights, she recalculated the figures.",
+      "tokens": [
+        {
+          "zh": "每份的重量不同，",
+          "pinyin": "měi fèn de zhòng liàng bù tóng，"
+        },
+        {
+          "zh": "重新计算了",
+          "pinyin": "chóng xīn jì suàn le"
+        },
+        {
+          "zh": "由于",
+          "pinyin": "yóu yú"
+        },
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "数字。",
+          "pinyin": "shù zì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "由于 introduces the cause before the action."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l15-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Mark the result of the earlier problem.",
+      "sentenceBefore": "两个数字不是按同样重量计算的，",
+      "sentenceAfter": "不能直接比较。",
+      "options": [
+        {
+          "text": "因此",
+          "explanation": "It introduces the conclusion."
+        },
+        {
+          "text": "由于",
+          "explanation": "由于 introduces a cause, not the conclusion here."
+        },
+        {
+          "text": "吸收",
+          "explanation": "This is not a connector."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l15-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "How much sugar is in 30 grams of A?",
+      "audioText": "甲每十五克含糖三克，所以三十克甲含糖六克。",
+      "options": [
+        {
+          "text": "三克",
+          "explanation": "That is for 15 grams."
+        },
+        {
+          "text": "四克",
+          "explanation": "That is the amount in the same weight of B."
+        },
+        {
+          "text": "六克",
+          "explanation": "At twice the weight A contains six grams."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l15-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why a serving figure cannot by itself show personal intake.",
+      "speakerLine": "包装上写四克，所以每个人吃进去的糖都是四克吗？",
+      "options": [
+        {
+          "text": "只要消化了，标签就没有意义。",
+          "explanation": "The label still gives composition."
+        },
+        {
+          "text": "还要看吃了多少。四克只是包装标明的一份的数量。",
+          "explanation": "It distinguishes the label’s standard serving from actual consumption."
+        },
+        {
+          "text": "对，吃两份也还是四克。",
+          "explanation": "The amount eaten changes intake."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Explain the comparison between the two biscuits for a class notice. Use a common weight and qualify what the label shows.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "甲每十五克含糖三克，乙每三十克含糖四克。由于两份重量不同，不能直接比较。按三十克换算，甲含六克糖，乙含四克糖。标签说明食品的成分；实际摄入多少还要看食用份量。",
+    "checklist": [
+      "Report a common weight.",
+      "Keep the resulting comparison accurate.",
+      "State what depends on the amount eaten."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l15-q1",
+      "prompt": "What was wrong with the first comparison?",
+      "options": [
+        {
+          "text": "两种饼干每份的重量不同。",
+          "explanation": "The sugar amounts came from unequal portions."
+        },
+        {
+          "text": "学生把克当成了千克。",
+          "explanation": "Both labels used grams."
+        },
+        {
+          "text": "包装没有写成分。",
+          "explanation": "Quantity, not missing labels, was the issue."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l15-q2",
+      "prompt": "What changes after recalculating equal weights?",
+      "options": [
+        {
+          "text": "两种完全相同。",
+          "explanation": "The converted amounts still differ."
+        },
+        {
+          "text": "三十克乙的数值翻倍。",
+          "explanation": "B was already measured at 30 grams."
+        },
+        {
+          "text": "甲的含糖量比乙高。",
+          "explanation": "The equal-weight result is six versus four grams."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l15-q3",
+      "prompt": "What can the label not establish for a particular reader?",
+      "options": [
+        {
+          "text": "包装所列的份量。",
+          "explanation": "The stated serving weight is available."
+        },
+        {
+          "text": "这个人实际吸收了多少。",
+          "explanation": "Individual absorption is outside the label’s scope."
+        },
+        {
+          "text": "每份列出多少克糖。",
+          "explanation": "A serving figure is shown."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

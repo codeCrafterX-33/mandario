@@ -1,0 +1,525 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 1,
+  "number": 2,
+  "slug": "hsk6-what-the-comparison-proves",
+  "title": "What does the comparison prove?",
+  "chinese": "这组对照能说明什么",
+  "pinyin": "zhè zǔ duì zhào néng shuō míng shén me",
+  "subtitle": "Spot uncontrolled differences and report findings with calibrated certainty.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 证实, 验证 and 推断 in research reporting.",
+    "Use 倘若…则… to state a testable expectation.",
+    "Keep correlation and causation separate in a short summary."
+  ],
+  "words": [
+    {
+      "hanzi": "证实",
+      "pinyin": "zhèng shí",
+      "meaning": "substantiate; show to be true",
+      "hint": "A claim is 证实 when available evidence is sufficient to support it.",
+      "example": {
+        "zh": "现场记录证实了停电发生的时间。",
+        "en": "Site records substantiated the reported time of the outage.",
+        "pinyin": "xiàn chǎng jì lù zhèng shí le tíng diàn fā shēng de shí jiān。"
+      }
+    },
+    {
+      "hanzi": "验证",
+      "pinyin": "yàn zhèng",
+      "meaning": "test; verify",
+      "hint": "Often describes the process of checking a hypothesis or method.",
+      "example": {
+        "zh": "第二轮测试用来验证这个假设。",
+        "en": "The second test is meant to check the hypothesis.",
+        "pinyin": "dì èr lún cè shì yòng lái yàn zhèng zhè ge jiǎ shè。"
+      }
+    },
+    {
+      "hanzi": "推断",
+      "pinyin": "tuī duàn",
+      "meaning": "infer",
+      "hint": "Use 根据…推断 to name the basis for a conclusion that is indirect.",
+      "example": {
+        "zh": "仅凭借阅量，难以推断读者的学习效果。",
+        "en": "Borrowing figures alone do not allow us to infer learning outcomes.",
+        "pinyin": "jǐn píng jiè yuè liáng， nán yǐ tuī duàn dú zhě de xué xí xiào guǒ。"
+      }
+    },
+    {
+      "hanzi": "假设",
+      "pinyin": "jiǎ shè",
+      "meaning": "hypothesis; suppose",
+      "hint": "A hypothesis can be tested against observations not used to formulate it.",
+      "example": {
+        "zh": "研究者提出了一个可以检验的假设。",
+        "en": "The researchers proposed a hypothesis that could be tested.",
+        "pinyin": "yán jiū zhě tí chū le yí gè kě yǐ jiǎn yàn de jiǎ shè。"
+      }
+    },
+    {
+      "hanzi": "对照",
+      "pinyin": "duì zhào",
+      "meaning": "compare against a reference; control",
+      "hint": "对照组 provides a comparison for judging what changes.",
+      "example": {
+        "zh": "对照组保持原来的课程安排。",
+        "en": "The comparison group kept its existing course schedule.",
+        "pinyin": "duì zhào zǔ bǎo chí yuán lái de kè chéng ān pái。"
+      }
+    },
+    {
+      "hanzi": "干扰",
+      "pinyin": "gān rǎo",
+      "meaning": "interfere; interference",
+      "hint": "A factor can interfere with measurements or with interpretation.",
+      "example": {
+        "zh": "节假日的客流变化可能干扰这次比较。",
+        "en": "Holiday traffic may interfere with this comparison.",
+        "pinyin": "jié jià rì de kè liú biàn huà kě néng gàn rǎo zhè cì bǐ jiào。"
+      }
+    },
+    {
+      "hanzi": "偏差",
+      "pinyin": "piān chā",
+      "meaning": "deviation; bias",
+      "hint": "样本偏差 occurs if those measured differ systematically from the target group.",
+      "example": {
+        "zh": "只访问主动报名者可能造成偏差。",
+        "en": "Interviewing only volunteers may create bias.",
+        "pinyin": "zhī fǎng wèn zhǔ dòng bào míng zhě kě néng zào chéng piān chā。"
+      }
+    },
+    {
+      "hanzi": "筛选",
+      "pinyin": "shāi xuǎn",
+      "meaning": "screen; select according to criteria",
+      "hint": "Describe the criteria when screening records or applicants.",
+      "example": {
+        "zh": "团队按同一标准筛选两边的记录。",
+        "en": "The team screened records from both sides by the same criteria.",
+        "pinyin": "tuán duì àn tóng yì biāo zhǔn shāi xuǎn liǎng biān de jì lù。"
+      }
+    },
+    {
+      "hanzi": "涉及",
+      "pinyin": "shè jí",
+      "meaning": "concern; involve",
+      "hint": "Often describes what a study covers and whom it involves.",
+      "example": {
+        "zh": "这项比较涉及两所条件相近的学校。",
+        "en": "The comparison involves two schools with similar conditions.",
+        "pinyin": "zhè xiàng bǐ jiào shè jí liǎng suǒ tiáo jiàn xiāng jìn de xué xiào。"
+      }
+    },
+    {
+      "hanzi": "归纳",
+      "pinyin": "guī nà",
+      "meaning": "summarize general patterns from details",
+      "hint": "归纳 can bring repeated observations together into a pattern.",
+      "example": {
+        "zh": "作者把访谈中的意见归纳为三类。",
+        "en": "The author grouped opinions from the interviews into three categories.",
+        "pinyin": "zuò zhě bǎ fǎng tán zhōng de yì jiàn guī nà wèi sān lèi。"
+      }
+    },
+    {
+      "hanzi": "客观",
+      "pinyin": "kè guān",
+      "meaning": "objective",
+      "hint": "Here it describes the attempt to measure without relying on an impression.",
+      "example": {
+        "zh": "他们采用相同的指标作客观比较。",
+        "en": "They used the same indicators to make an objective comparison.",
+        "pinyin": "tā men cǎi yòng xiāng tóng de zhǐ biāo zuò kè guān bǐ jiào。"
+      }
+    },
+    {
+      "hanzi": "局部",
+      "pinyin": "jú bù",
+      "meaning": "local; limited to part of a whole",
+      "hint": "局部变化 concerns one part and may not generalize to every setting.",
+      "example": {
+        "zh": "局部变化不足以代表全校的趋势。",
+        "en": "A change in one area is insufficient to represent the whole school’s trend.",
+        "pinyin": "jú bù biàn huà bù zú yǐ dài biǎo quán xiào de qū shì。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "The graph at the meeting",
+      "setting": "A library team checks what a comparison between branches can show.",
+      "lines": [
+        {
+          "chinese": "新预约系统上线后，东馆的到访量比西馆高出不少。",
+          "english": "After the new booking system went live, the east branch had substantially more visits than the west branch.",
+          "pinyin": "xīn yù yuē xì tǒng shàng xiàn hòu， dōng guǎn de dào fǎng liáng bǐ xī guǎn gāo chū bù shǎo。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那段时间东馆还恢复了周末开放，两项变化是同时发生的。",
+          "english": "The east branch also reopened on weekends during that period. The two changes happened together.",
+          "pinyin": "nà duàn shí jiān dōng guǎn hái huī fù le zhōu mò kāi fàng， liǎng xiàng biàn huà shì tóng shí fā shēng de。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "所以这张图只能说明到访量有变化，不能把全部差异归给系统。",
+          "english": "So the graph establishes that visits changed. We cannot attribute the whole difference to the system.",
+          "pinyin": "suǒ yǐ zhè zhāng tú zhǐ néng shuō míng dào fǎng liáng yǒu biàn huà， bù néng bǎ quán bù chā yì guī gěi xì tǒng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果比较两馆同样开放的时段，会不会更有说服力？",
+          "english": "Would it be more convincing to compare hours when both branches are open?",
+          "pinyin": "rú guǒ bǐ jiào liǎng guǎn tóng yàng kāi fàng de shí duàn， huì bu huì gèng yǒu shuō fú lì？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那是第一步，还要看看改动以前的客流是否接近。",
+          "english": "That’s the first step. We should also check whether traffic was similar before the changes.",
+          "pinyin": "nà shì dì yī bù， hái yào kàn kàn gǎi dòng yǐ qián de kè liú shì fǒu jiē jìn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我会在报告里说明这两个限制，并安排下一轮比较。",
+          "english": "I’ll state these limitations in the report and arrange another comparison.",
+          "pinyin": "wǒ huì zài bào gào lǐ shuō míng zhè liǎng gè xiàn zhì， bìng ān pái xià yì lún bǐ jiào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A question left open",
+      "setting": "A report distinguishes a real observation from a stronger claim about its cause.",
+      "lines": [
+        {
+          "chinese": "预约系统最先在东馆投入使用。一个月后的统计显示，东馆的到访量上升得比西馆快，同期却只有东馆恢复了周末开放。",
+          "english": "The booking system was introduced first at the east branch. Statistics a month later showed visits had risen faster there, but only the east branch had reopened on weekends during the same period.",
+          "pinyin": "yù yuē xì tǒng zuì xiān zài dōng guǎn tóu rù shǐ yòng。 yí gè yuè hòu de tǒng jì xiǎn shì， dōng guǎn de dào fǎng liáng shàng shēng dé bǐ xī guǎn kuài， tóng qī què zhǐ yǒu dōng guǎn huī fù le zhōu mò kāi fàng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "为了缩小这一差异，团队重新挑选了两馆开放时段一致的记录。重新比较之后，差距变小了，不过不同地区的读者构成仍可能影响结果。",
+          "english": "To reduce this difference, the team selected records from periods when both branches were open. The gap narrowed, although differences in local readership could still affect the result.",
+          "pinyin": "wèi le suō xiǎo zhè yí chā yì， tuán duì zhòng xīn tiāo xuǎn le liǎng guǎn kāi fàng shí duàn yí zhì de jì lù。 chóng xīn bǐ jiào zhī hòu， chà jù biàn xiǎo le， bú guò bù tóng dì qū de dú zhě gòu chéng réng kě néng yǐng xiǎng jié guǒ。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "报告因此保留了到访量上升的事实，并把预约系统的独立影响列为下一轮要验证的问题。",
+          "english": "The report retained the finding that visits rose and treated the system’s independent effect as a question for the next round of testing.",
+          "pinyin": "bào gào yīn cǐ bǎo liú le dào fǎng liáng shàng shēng de shì shí， bìng bǎ yù yuē xì tǒng de dú lì yǐng xiǎng liè wèi xià yì lún yào yàn zhèng de wèn tí。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l2-g1",
+      "title": "Verification and inference",
+      "formula": "验证 + hypothesis / 证实 + result / 根据 + observation + 推断",
+      "summary": "验证 names the test, 证实 asserts what the evidence establishes, and 推断 names reasoning from observations. Being able to run a test does not guarantee a decisive result.",
+      "examples": [
+        {
+          "zh": "团队用复查数据验证了最初的假设。",
+          "en": "The team used the follow-up data to test its initial hypothesis.",
+          "pinyin": "tuán duì yòng fù chá shù jù yàn zhèng le zuì chū de jiǎ shè。"
+        },
+        {
+          "zh": "这些数据只能证实来访人数增加，尚不足以推断服务质量有所提高。",
+          "en": "These data establish only that visits rose. They do not support an inference that service quality improved.",
+          "pinyin": "zhè xiē shù jù zhī néng zhèng shí lái fǎng rén shù zēng jiā， shàng bù zú yǐ tuī duàn fú wù zhì liàng yǒu suǒ tí gāo。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l2-g2",
+      "title": "State what would follow",
+      "formula": "倘若 + condition，则 + expected consequence",
+      "summary": "The formal pair 倘若…则… presents what would follow if a stated condition held. Use it to explain an expected result before judging whether the evidence matches it.",
+      "examples": [
+        {
+          "zh": "倘若只有预约方式发生变化，则两组的其他安排应保持一致。",
+          "en": "If only the booking method changes, the other arrangements for the two groups should stay the same.",
+          "pinyin": "tǎng ruò zhī yǒu yù yuē fāng shì fā shēng biàn huà， zé liǎng zǔ de qí tā ān pái yìng bǎo chí yí zhì。"
+        },
+        {
+          "zh": "倘若节假日同时影响了两组，则需要在比较中考虑这一因素。",
+          "en": "If holidays also affected both groups, the comparison should account for that factor.",
+          "pinyin": "tǎng ruò jié jiǎ rì tóng shí yǐng xiǎng le liǎng zǔ， zé xū yào zài bǐ jiào zhōng kǎo lǜ zhè yì yīn sù。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l2-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The records establish that visits increased, but they do not identify the cause.",
+      "tokens": [
+        {
+          "zh": "证实了",
+          "pinyin": "zhèng shí le"
+        },
+        {
+          "zh": "却不能",
+          "pinyin": "què bù néng"
+        },
+        {
+          "zh": "记录",
+          "pinyin": "jì lù"
+        },
+        {
+          "zh": "到访量增加，",
+          "pinyin": "dào fǎng liáng zēng jiā，"
+        },
+        {
+          "zh": "确定原因。",
+          "pinyin": "què dìng yuán yīn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "却 introduces a limit to what the preceding observation establishes."
+    },
+    {
+      "id": "hsk-6-l2-b2",
+      "prompt": "Put the sentence in order.",
+      "english": "If the opening hours are inconsistent, the two data sets cannot be compared directly.",
+      "tokens": [
+        {
+          "zh": "开放时段不一致，",
+          "pinyin": "kāi fàng shí duàn bù yí zhì，"
+        },
+        {
+          "zh": "不能直接比较",
+          "pinyin": "bù néng zhí jiē bǐ jiào"
+        },
+        {
+          "zh": "倘若",
+          "pinyin": "tǎng ruò"
+        },
+        {
+          "zh": "则",
+          "pinyin": "zé"
+        },
+        {
+          "zh": "两组数据。",
+          "pinyin": "liǎng zǔ shù jù。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The condition explains why a direct comparison would be misleading."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l2-ex1",
+      "kind": "fill-blank",
+      "badge": "A question to test",
+      "prompt": "Choose the verb for testing a hypothesis in a second study.",
+      "sentenceBefore": "下一轮研究将",
+      "sentenceAfter": "这一假设。",
+      "options": [
+        {
+          "text": "归纳",
+          "explanation": "Summarizing a hypothesis is not the same as carrying out a test."
+        },
+        {
+          "text": "验证",
+          "explanation": "The next study will test whether the hypothesis holds."
+        },
+        {
+          "text": "证实",
+          "explanation": "Whether it substantiates the hypothesis cannot be assumed before the work is done."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l2-ex2",
+      "kind": "listening",
+      "badge": "Identify the interference",
+      "prompt": "Which second change complicates the comparison?",
+      "audioText": "东馆换了预约系统，也在同一个月恢复了周末开放。西馆的安排没有变化。",
+      "options": [
+        {
+          "text": "东馆恢复了周末开放。",
+          "explanation": "The system and weekend reopening happened at the same branch."
+        },
+        {
+          "text": "西馆提前结束了开放。",
+          "explanation": "The speaker says the west branch had no schedule change."
+        },
+        {
+          "text": "两馆同时停止预约。",
+          "explanation": "The east branch adopted a new system instead."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l2-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Report only what follows",
+      "prompt": "What should the report say when the comparison has this limitation?",
+      "speakerLine": "换了系统以后到访量上升，可以直接写成系统提高了到访量吗？",
+      "options": [
+        {
+          "text": "可以，任何先发生的事情都是原因。",
+          "explanation": "Earlier timing alone does not prove cause."
+        },
+        {
+          "text": "不可以，连到访量上升的事实也要删掉。",
+          "explanation": "The measurement can remain as a supported observation."
+        },
+        {
+          "text": "可以说明到访量上升，但还不能确定系统的独立影响。",
+          "explanation": "The observed rise and its possible cause carry different levels of certainty."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the team’s initial observation, the problem with its comparison, and the next step. Keep facts and possible explanations separate.",
+    "expectation": "Aim for 90–130 Chinese characters. Keep the change in opening hours in the summary.",
+    "source": "为了了解新的预约系统是否有效，图书馆比较了两家分馆一个月的到访记录。东馆的到访量增长较快，不过东馆既换了预约系统，也恢复了周末开放。西馆的安排始终没有改变。团队重新选择了开放时段相同的记录，发现增长的差距比原先小。由于两馆的读者构成仍有差异，这项复查也无法单独判断预约系统的作用。报告保留了到访量增加的发现，同时建议下一轮在条件更接近的场馆重新测试。",
+    "model": "图书馆最初发现，更换预约系统后的东馆到访量增长较快。然而东馆同期恢复了周末开放，无法将变化单独归因于预约系统。比较时段一致的记录后，增幅差距缩小。报告保留到访量增加的发现，建议在条件更接近的场馆继续验证。",
+    "checklist": [
+      "Identify what was measured.",
+      "Explain the competing change.",
+      "State what happened in the revised comparison.",
+      "Leave the system’s independent effect open."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l2-q1",
+      "prompt": "Why did the first comparison overstate what the team knew?",
+      "options": [
+        {
+          "text": "西馆使用了更先进的新系统。",
+          "explanation": "The text does not report such a change at the west branch."
+        },
+        {
+          "text": "预约系统和开放时段同时改变。",
+          "explanation": "The design did not isolate the change in booking."
+        },
+        {
+          "text": "东馆完全没有记录到访量。",
+          "explanation": "Both branches supplied records."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l2-q2",
+      "prompt": "Which claim survives the revised comparison?",
+      "options": [
+        {
+          "text": "东馆到访量上升，但独立原因仍待验证。",
+          "explanation": "The rise remains a fact while its cause remains open."
+        },
+        {
+          "text": "新系统完全没有作用。",
+          "explanation": "A smaller gap does not establish a zero effect."
+        },
+        {
+          "text": "两馆的读者构成已经完全相同。",
+          "explanation": "Differences in readership remained a limitation."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l2-q3",
+      "prompt": "What is the best next step given the limitation?",
+      "options": [
+        {
+          "text": "只访问最满意的读者。",
+          "explanation": "This introduces an additional selection bias."
+        },
+        {
+          "text": "只公布差距最大的几个周末。",
+          "explanation": "Choosing the most extreme observations would distort the comparison."
+        },
+        {
+          "text": "找条件更接近的场馆，在可比时段验证。",
+          "explanation": "Better matching helps isolate the change of interest."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

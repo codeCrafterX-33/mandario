@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 4,
+  "number": 13,
+  "slug": "hsk6-from-observation-to-method",
+  "title": "From observation to method",
+  "chinese": "从现象找到研究方法",
+  "pinyin": "cóng xiàn xiàng zhǎo dào yán jiū fāng fǎ",
+  "subtitle": "Distinguish ways of observing a problem and compare measurements on equal terms.",
+  "minutes": 50,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 观测、监测 and 检测.",
+    "Read why standard times and locations make comparisons stronger.",
+    "Summarize the method and its remaining limits."
+  ],
+  "words": [
+    {
+      "hanzi": "观测",
+      "pinyin": "guān cè",
+      "meaning": "observe and measure",
+      "hint": "现场观测",
+      "example": {
+        "zh": "研究组在三处地点同时进行现场观测。",
+        "en": "Researchers took simultaneous measurements at three sites.",
+        "pinyin": "yán jiū zǔ zài sān chù dì diǎn tóng shí jìn xíng xiàn chǎng guān cè。"
+      }
+    },
+    {
+      "hanzi": "监测",
+      "pinyin": "jiān cè",
+      "meaning": "monitor over time",
+      "hint": "连续监测",
+      "example": {
+        "zh": "车站计划连续监测两周的客流。",
+        "en": "The station plans to monitor passenger traffic for two weeks.",
+        "pinyin": "chē zhàn jì huà lián xù jiān cè liǎng zhōu de kè liú。"
+      }
+    },
+    {
+      "hanzi": "检测",
+      "pinyin": "jiǎn cè",
+      "meaning": "test or detect",
+      "hint": "检测设备",
+      "example": {
+        "zh": "先检测设备是否正常，再记录读数。",
+        "en": "Test the instrument before recording readings.",
+        "pinyin": "xiān jiǎn cè shè bèi shì fǒu zhèng cháng， zài jì lù dú shù。"
+      }
+    },
+    {
+      "hanzi": "测量",
+      "pinyin": "cè liáng",
+      "meaning": "measure",
+      "hint": "测量温度",
+      "example": {
+        "zh": "每次都在同一高度测量温度。",
+        "en": "Take each temperature reading at the same height.",
+        "pinyin": "měi cì dōu zài tóng yì gāo dù cè liáng wēn dù。"
+      }
+    },
+    {
+      "hanzi": "校准",
+      "pinyin": "jiào zhǔn",
+      "meaning": "calibrate",
+      "hint": "校准仪器",
+      "example": {
+        "zh": "工作人员每周用标准仪器校准传感器。",
+        "en": "Staff calibrate the sensor weekly using a reference device.",
+        "pinyin": "gōng zuò rén yuán měi zhōu yòng biāo zhǔn yí qì jiào zhǔn chuán gǎn qì。"
+      }
+    },
+    {
+      "hanzi": "变量",
+      "pinyin": "biàn liàng",
+      "meaning": "variable",
+      "hint": "控制变量",
+      "example": {
+        "zh": "只有控制其他变量，才容易解释两个地点的差异。",
+        "en": "It is easier to interpret differences between sites when other variables are controlled.",
+        "pinyin": "zhǐ yǒu kòng zhì qí tā biàn liàng， cái róng yì jiě shì liǎng gè dì diǎn de chā yì。"
+      }
+    },
+    {
+      "hanzi": "对照",
+      "pinyin": "duì zhào",
+      "meaning": "compare against; control",
+      "hint": "作为对照",
+      "example": {
+        "zh": "以东侧的无遮阴站点作为对照。",
+        "en": "Use the uncovered stop on the east side as a comparison.",
+        "pinyin": "yǐ dōng cè de wú zhē yīn zhàn diǎn zuò wéi duì zhào。"
+      }
+    },
+    {
+      "hanzi": "采集",
+      "pinyin": "cǎi jí",
+      "meaning": "collect; gather data or samples",
+      "hint": "采集数据",
+      "example": {
+        "zh": "小组每天在固定时段采集数据。",
+        "en": "The team collected data at fixed times every day.",
+        "pinyin": "xiǎo zǔ měi tiān zài gù dìng shí duàn cǎi jí shù jù。"
+      }
+    },
+    {
+      "hanzi": "偏差",
+      "pinyin": "piān chā",
+      "meaning": "bias; deviation",
+      "hint": "读数偏差",
+      "example": {
+        "zh": "仪器放置的高度不同，可能造成读数偏差。",
+        "en": "Different instrument heights may introduce bias in readings.",
+        "pinyin": "yí qì fàng zhì de gāo dù bù tóng， kě néng zào chéng dú shù piān chā。"
+      }
+    },
+    {
+      "hanzi": "有效",
+      "pinyin": "yǒu xiào",
+      "meaning": "valid; effective",
+      "hint": "有效记录",
+      "example": {
+        "zh": "那天下雨，留下的有效记录不多。",
+        "en": "Rain left few usable observations that day.",
+        "pinyin": "nà tiān xià yǔ， liú xià de yǒu xiào jì lù bù duō。"
+      }
+    },
+    {
+      "hanzi": "波动",
+      "pinyin": "bō dòng",
+      "meaning": "fluctuate; fluctuation",
+      "hint": "气温波动",
+      "example": {
+        "zh": "阵雨后气温出现明显波动。",
+        "en": "Temperatures fluctuated markedly after the showers.",
+        "pinyin": "zhèn yǔ hòu qì wēn chū xiàn míng xiǎn bō dòng。"
+      }
+    },
+    {
+      "hanzi": "局限",
+      "pinyin": "jú xiàn",
+      "meaning": "limitation",
+      "hint": "方法局限",
+      "example": {
+        "zh": "这一方法的局限是只能测量室外气温。",
+        "en": "This method can measure outdoor air temperature only.",
+        "pinyin": "zhè yì fāng fǎ de jú xiàn shì zhǐ néng cè liáng shì wài qì wēn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Distinguish ways of observing a problem and compare measurements on equal terms.",
+      "lines": [
+        {
+          "chinese": "居民说新遮阳棚下面凉快，我们怎么把感觉变成可比较的记录？",
+          "english": "Residents say the new shelter feels cooler. How can we turn those impressions into comparable records?",
+          "pinyin": "jū mín shuō xīn zhē yáng péng xià miàn liáng kuai， wǒ men zěn me bǎ gǎn jué biàn chéng kě bǐ jiào de jì lù？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "在有棚和无遮阴的两个站点同时测量，仪器放在相同高度。",
+          "english": "Measure both the sheltered and uncovered stops at the same time, with devices at the same height.",
+          "pinyin": "zài yǒu péng hé wú zhē yīn de liǎng gè zhàn diǎn tóng shí cè liáng， yí qì fàng zài xiāng tóng gāo dù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "只测一次够吗？",
+          "english": "Is one observation enough?",
+          "pinyin": "zhī cè yí cì gòu ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不够，连续监测两周，阴天和晴天都记下来。",
+          "english": "No. Monitor for two weeks and record cloudy and sunny days separately.",
+          "pinyin": "bú gòu， lián xù jiān cè liǎng zhōu， yīn tiān hé qíng tiān dōu jì xià lái。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "两台仪器的读数可能本来就不一样。",
+          "english": "The instruments might already differ in their readings.",
+          "pinyin": "liǎng tái yí qì de dú shù kě néng běn lái jiù bù yí yàng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "所以我们先并排校准，再分别放到各自的地点。",
+          "english": "That’s why we will calibrate them side by side before putting them at their sites.",
+          "pinyin": "suǒ yǐ wǒ men xiān bìng pái jiào zhǔn， zài fēn bié fàng dào gè zì de dì diǎn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "What a fair temperature comparison requires",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "公交站搭起遮阳棚后，有乘客表示体感更凉爽。第一组志愿者下午在棚下读了一次温度，第二天上午又到另一站观测，两组读数差了四度。但时间不同，两台仪器也没有事先校准，无法判断差值来自遮阳还是来自其他因素。",
+          "english": "After a bus stop got a roof, passengers said it felt cooler. Volunteers took an afternoon reading under the shelter and a morning reading the next day at another stop. The readings differed by four degrees, but observations were taken at different times and the instruments had not been calibrated together, so the difference could not be attributed to shade.",
+          "pinyin": "gōng jiāo zhàn dā qǐ zhē yáng péng hòu， yǒu chéng kè biǎo shì tǐ gǎn gèng liáng shuǎng。 dì yī zǔ zhì yuàn zhě xià wǔ zài péng xià dú le yí cì wēn dù， dì èr tiān shàng wǔ yòu dào lìng yí zhàn guān cè， liǎng zǔ dú shù chà le sì dù。 dàn shí jiān bù tóng， liǎng tái yí qì yě méi yǒu shì xiān jiào zhǔn， wú fǎ pàn duàn chà zhí lái zì zhē yáng hái shì lái zì qí tā yīn sù。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "新的方案先把仪器并排校准，再在两站用同一高度、同一时间连续观测两周。小组同时记下日照和降雨情况。它会报告温度与天气的关系，但不会仅凭两个站点就断定全市乘客都有同样的体感。",
+          "english": "The revised plan calibrates the instruments side by side, then measures at the same height and time at both stops for two weeks. The team also logs sun and rain. It can report associations with weather, but measurements at two stops cannot establish a citywide experience.",
+          "pinyin": "xīn de fāng àn xiān bǎ yí qì bìng pái jiào zhǔn， zài zài liǎng zhàn yòng tóng yì gāo dù、 tóng yì shí jiān lián xù guān cè liǎng zhōu。 xiǎo zǔ tóng shí jì xià rì zhào hé jiàng yǔ qíng kuàng。 tā huì bào gào wēn dù yǔ tiān qì de guān xì， dàn bú huì jǐn píng liǎng gè zhàn diǎn jiù duàn dìng quán shì chéng kè dōu yǒu tóng yàng de tǐ gǎn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l13-g1",
+      "title": "观测、监测 and 检测",
+      "formula": "现场观测 / 连续监测 / 检测设备",
+      "summary": "观测 is an observation or measurement. 监测 implies systematic checks over time or against a threshold. 检测 tests an object or checks for something identifiable.",
+      "examples": [
+        {
+          "zh": "研究组在三处地点同时进行现场观测。",
+          "en": "Researchers took simultaneous measurements at three sites.",
+          "pinyin": "yán jiū zǔ zài sān chù dì diǎn tóng shí jìn xíng xiàn chǎng guān cè。"
+        },
+        {
+          "zh": "车站计划连续监测两周的客流。",
+          "en": "The station plans to monitor passenger traffic for two weeks.",
+          "pinyin": "chē zhàn jì huà lián xù jiān cè liǎng zhōu de kè liú。"
+        },
+        {
+          "zh": "先检测设备是否正常，再记录读数。",
+          "en": "Test the instrument before recording readings.",
+          "pinyin": "xiān jiǎn cè shè bèi shì fǒu zhèng cháng， zài jì lù dú shù。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l13-g2",
+      "title": "Specify a measurable method",
+      "formula": "在 + timing/location + action / 先…再…",
+      "summary": "State the timing and layout of measurement and distinguish preparation from the reading itself.",
+      "examples": [
+        {
+          "zh": "在有棚和无遮阴的两个站点同时测量，仪器放在相同高度。",
+          "en": "Measure both the sheltered and uncovered stops at the same time, with devices at the same height.",
+          "pinyin": "zài yǒu péng hé wú zhē yīn de liǎng gè zhàn diǎn tóng shí cè liáng， yí qì fàng zài xiāng tóng gāo dù。"
+        },
+        {
+          "zh": "所以我们先并排校准，再分别放到各自的地点。",
+          "en": "That’s why we will calibrate them side by side before putting them at their sites.",
+          "pinyin": "suǒ yǐ wǒ men xiān bìng pái jiào zhǔn， zài fēn bié fàng dào gè zì de dì diǎn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l13-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Calibrate the equipment side by side before placing it at separate stops.",
+      "tokens": [
+        {
+          "zh": "把仪器",
+          "pinyin": "bǎ yí qì"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "并排校准，",
+          "pinyin": "bìng pái jiào zhǔn，"
+        },
+        {
+          "zh": "分别放到两个站点。",
+          "pinyin": "fēn bié fàng dào liǎng gè zhàn diǎn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "先 and 再 make calibration a step that precedes measurement."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l13-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the term for tracking a changing condition across two weeks.",
+      "sentenceBefore": "小组将连续两周",
+      "sentenceAfter": "两站的温度变化。",
+      "options": [
+        {
+          "text": "校准",
+          "explanation": "Calibration applies to the instruments."
+        },
+        {
+          "text": "采集",
+          "explanation": "Participants can collect data, but here the verb takes 温度变化."
+        },
+        {
+          "text": "监测",
+          "explanation": "The task tracks change over time."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l13-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What will be identical across the two locations?",
+      "audioText": "两站要在同一时刻、同一高度读数，并分别记录天气。",
+      "options": [
+        {
+          "text": "有没有遮阳棚",
+          "explanation": "The two locations intentionally differ in shade."
+        },
+        {
+          "text": "读数时刻和仪器高度",
+          "explanation": "The speaker states both fixed conditions."
+        },
+        {
+          "text": "乘客人数和公交线路",
+          "explanation": "Neither is specified."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l13-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why the first comparison was weak.",
+      "speakerLine": "差四度，就能说遮阳棚一定降温四度吧？",
+      "options": [
+        {
+          "text": "两次读数时间不同，仪器也没校准，不能把差值全归给遮阳棚。",
+          "explanation": "This identifies two uncontrolled factors."
+        },
+        {
+          "text": "能，只要读数不同就能知道原因。",
+          "explanation": "A difference does not identify its cause."
+        },
+        {
+          "text": "不能，因为四度一定是假数据。",
+          "explanation": "The problem is interpretation, not proven fabrication."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the problem with the first observation, outline the revised method and state the limit that remains.",
+    "expectation": "Aim for 100–160 Chinese characters.",
+    "model": "公交站加装遮阳棚后，志愿者先后在两个站点读数，虽然相差四度，但测量时间不同，仪器也没有校准。新方案先把两台设备并排校准，再用相同高度和时刻观测两周，同时记录日照和降雨。结果可以说明两个站点的温度变化，却不能代表全市乘客的体感。",
+    "checklist": [
+      "Keep both flaws of the original observation.",
+      "Describe the common measuring conditions and weather log.",
+      "Limit the inference to the observed sites."
+    ],
+    "source": "公交站搭起遮阳棚后，有乘客表示体感更凉爽。第一组志愿者下午在棚下读了一次温度，第二天上午又到另一站观测，两组读数差了四度。但时间不同，两台仪器也没有事先校准，无法判断差值来自遮阳还是来自其他因素。\n\n新的方案先把仪器并排校准，再在两站用同一高度、同一时间连续观测两周。小组同时记下日照和降雨情况。它会报告温度与天气的关系，但不会仅凭两个站点就断定全市乘客都有同样的体感。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l13-q1",
+      "prompt": "Which step improves reliability before observation?",
+      "options": [
+        {
+          "text": "只选其中一台记录最高值。",
+          "explanation": "This cannot compare the two sites."
+        },
+        {
+          "text": "不再记录测量时刻。",
+          "explanation": "Timing should be standardized."
+        },
+        {
+          "text": "让两台仪器并排校准。",
+          "explanation": "This addresses equipment differences."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l13-q2",
+      "prompt": "How was weather handled in the revised plan?",
+      "options": [
+        {
+          "text": "只采纳乘客对风雨的印象。",
+          "explanation": "The team writes down actual conditions."
+        },
+        {
+          "text": "同时记录日照与降雨。",
+          "explanation": "Weather records support interpretation."
+        },
+        {
+          "text": "只保留晴天的数据。",
+          "explanation": "The plan also records cloudy and rainy conditions."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l13-q3",
+      "prompt": "What conclusion is outside the scope of the method?",
+      "options": [
+        {
+          "text": "全市乘客的体感都相同。",
+          "explanation": "Two outdoor sites cannot establish citywide experiences."
+        },
+        {
+          "text": "两个站点的测量时刻安排一致。",
+          "explanation": "That is a feature of the method."
+        },
+        {
+          "text": "天气记录有助于解释温度数据。",
+          "explanation": "That is a purpose of the weather observations."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

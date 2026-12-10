@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 3,
+  "number": 12,
+  "slug": "hsk6-reserves-and-scarcity",
+  "title": "Reserves and scarcity",
+  "chinese": "储备怎样应对短缺",
+  "pinyin": "chǔ bèi zěn yàng yìng duì duǎn quē",
+  "subtitle": "Evaluate a reserve plan against shortages and the costs of holding stock.",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 储存, 储备 and 积蓄.",
+    "Identify the threshold for drawing down or restoring a reserve.",
+    "Summarize a plan with eligibility and timing intact."
+  ],
+  "words": [
+    {
+      "hanzi": "储存",
+      "pinyin": "chǔ cún",
+      "meaning": "store; keep",
+      "hint": "分类储存",
+      "example": {
+        "zh": "这些零件要按型号分类储存。",
+        "en": "These parts must be stored by model.",
+        "pinyin": "zhè xiē líng jiàn yào àn xíng hào fēn lèi chǔ cún。"
+      }
+    },
+    {
+      "hanzi": "储备",
+      "pinyin": "chǔ bèi",
+      "meaning": "build or hold reserves",
+      "hint": "应急储备",
+      "example": {
+        "zh": "单位新增了一批应急储备。",
+        "en": "The organization added an emergency reserve.",
+        "pinyin": "dān wèi xīn zēng le yì pī yìng jí chǔ bèi。"
+      }
+    },
+    {
+      "hanzi": "积蓄",
+      "pinyin": "jī xù",
+      "meaning": "accumulate; savings",
+      "hint": "个人积蓄",
+      "example": {
+        "zh": "她没有动用个人积蓄买设备。",
+        "en": "She did not use her private savings to buy equipment.",
+        "pinyin": "tā méi yǒu dòng yòng gè rén jī xù mǎi shè bèi。"
+      }
+    },
+    {
+      "hanzi": "动用",
+      "pinyin": "dòng yòng",
+      "meaning": "draw on; put into use",
+      "hint": "动用库存",
+      "example": {
+        "zh": "只有供货中断时才动用备用库存。",
+        "en": "Draw down the backup stock only if supply is interrupted.",
+        "pinyin": "zhǐ yǒu gòng huò zhōng duàn shí cái dòng yòng bèi yòng kù cún。"
+      }
+    },
+    {
+      "hanzi": "短缺",
+      "pinyin": "duǎn quē",
+      "meaning": "shortage",
+      "hint": "缓解短缺",
+      "example": {
+        "zh": "临时调货缓解了当地的短缺。",
+        "en": "An emergency stock transfer eased the local shortage.",
+        "pinyin": "lín shí diào huò huǎn jiě le dāng dì de duǎn quē。"
+      }
+    },
+    {
+      "hanzi": "消耗",
+      "pinyin": "xiāo hào",
+      "meaning": "consume; use up",
+      "hint": "日常消耗",
+      "example": {
+        "zh": "日常消耗比预计的高。",
+        "en": "Everyday consumption was higher than forecast.",
+        "pinyin": "rì cháng xiāo hào bǐ yù jì de gāo。"
+      }
+    },
+    {
+      "hanzi": "囤积",
+      "pinyin": "tún jī",
+      "meaning": "hoard; stockpile excessively",
+      "hint": "盲目囤积",
+      "example": {
+        "zh": "商店不应在消息不明时盲目囤积。",
+        "en": "Shops should avoid hoarding without reliable information.",
+        "pinyin": "shāng diàn bú yìng zài xiāo xī bù míng shí máng mù tún jī。"
+      }
+    },
+    {
+      "hanzi": "扣除",
+      "pinyin": "kòu chú",
+      "meaning": "subtract; deduct",
+      "hint": "扣除损耗",
+      "example": {
+        "zh": "扣除报废品后，还有八十件可用。",
+        "en": "After removing unusable goods, 80 units remain.",
+        "pinyin": "kòu chú bào fèi pǐn hòu， hái yǒu bā shí jiàn kě yòng。"
+      }
+    },
+    {
+      "hanzi": "周转",
+      "pinyin": "zhōu zhuǎn",
+      "meaning": "turnover; rotate stock in use",
+      "hint": "加快周转",
+      "example": {
+        "zh": "先使用旧货可以加快库存周转。",
+        "en": "Using older stock first speeds inventory turnover.",
+        "pinyin": "xiān shǐ yòng jiù huò kě yǐ jiā kuài kù cún zhōu zhuǎn。"
+      }
+    },
+    {
+      "hanzi": "余地",
+      "pinyin": "yú dì",
+      "meaning": "margin; room for adjustment",
+      "hint": "留有余地",
+      "example": {
+        "zh": "备用安排要为临时变化留有余地。",
+        "en": "The backup plan needs room for unforeseen changes.",
+        "pinyin": "bèi yòng ān pái yào wèi lín shí biàn huà liú yǒu yú dì。"
+      }
+    },
+    {
+      "hanzi": "应急",
+      "pinyin": "yìng jí",
+      "meaning": "respond to an emergency",
+      "hint": "应急方案",
+      "example": {
+        "zh": "停运以后，车站立刻启动了应急方案。",
+        "en": "The station activated its emergency plan after service stopped.",
+        "pinyin": "tíng yùn yǐ hòu， chē zhàn lì kè qǐ dòng le yìng jí fāng àn。"
+      }
+    },
+    {
+      "hanzi": "充足",
+      "pinyin": "chōng zú",
+      "meaning": "ample; sufficient",
+      "hint": "供应充足",
+      "example": {
+        "zh": "供应充足以后仍要定期检查库存。",
+        "en": "Even with adequate supply, stock still needs regular checks.",
+        "pinyin": "gōng yìng chōng zú yǐ hòu réng yào dìng qī jiǎn chá kù cún。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Evaluate a reserve plan against shortages and the costs of holding stock.",
+      "lines": [
+        {
+          "chinese": "这周有两家供应商推迟交货，要不要立刻动用储备？",
+          "english": "Two suppliers are delaying deliveries this week. Should we draw on the reserve now?",
+          "pinyin": "zhè zhōu yǒu liǎng jiā gōng yìng shāng tuī chí jiāo huò， yào bu yào lì kè dòng yòng chǔ bèi？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先算可用库存还能维持几天。备用货不能按普通库存算。",
+          "english": "First calculate how many days usable stock can last. The reserve isn’t regular inventory.",
+          "pinyin": "xiān suàn kě yòng kù cún hái néng wéi chí jǐ tiān。 bèi yòng huò bù néng àn pǔ tōng kù cún suàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "扣除报废的以后，正常库存只能用两天。",
+          "english": "After removing unusable items, regular inventory will last only two days.",
+          "pinyin": "kòu chú bào fèi de yǐ hòu， zhèng cháng kù cún zhǐ néng yòng liǎng tiān。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果确认三天内没有补货，就放出一天的储备。",
+          "english": "If we confirm no delivery within three days, release a day’s reserve.",
+          "pinyin": "rú guǒ què rèn sān tiān nèi méi yǒu bǔ huò， jiù fàng chū yì tiān de chǔ bèi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "多放一些，省得明天再核对行吗？",
+          "english": "Can we release more to avoid checking again tomorrow?",
+          "pinyin": "duō fàng yì xiē， shěng de míng tiān zài hé duì xíng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先分批领取。等供货恢复，再根据实际用量补足。",
+          "english": "Issue it in batches. Replenish after deliveries resume, based on actual use.",
+          "pinyin": "xiān fēn pī lǐng qǔ。 děng gòng huò huī fù， zài gēn jù shí jì yòng liáng bǔ zú。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A reserve with a release rule",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区维修站的常用零件因道路封闭暂时无法补货。管理员发现，如果扣除已经损坏的零件，普通库存只够两天，而最早的补货时间在三天以后。维修站因此启动应急储备，先给需要立即修复的设备发放一天用量。",
+          "english": "A road closure delayed replenishment of common components at a community repair station. The manager found that, excluding damaged components, regular stock would last two days, and the earliest delivery was more than three days away. The station released one day’s worth of emergency stock first for equipment that needed immediate repair.",
+          "pinyin": "shè qū wéi xiū zhàn de cháng yòng líng jiàn yīn dào lù fēng bì zàn shí wú fǎ bǔ huò。 guǎn lǐ yuán fā xiàn， rú guǒ kòu chú yǐ jīng sǔn huài de líng jiàn， pǔ tōng kù cún zhī gòu liǎng tiān， ér zuì zǎo de bǔ huò shí jiān zài sān tiān yǐ hòu。 wéi xiū zhàn yīn cǐ qǐ dòng yìng jí chǔ bèi， xiān gěi xū yào lì jí xiū fù de shè bèi fā fàng yì tiān yòng liáng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "此后管理员每天核对消耗量和预计送达时间，按需分批发放。道路恢复后，维修站依据实际使用量补回储备，并调整了定期检查表，以免下次把损坏件算入可用库存。",
+          "english": "The manager then checked usage and expected delivery times daily and released further batches only as needed. Once the road reopened, the station replenished the reserve according to actual usage and revised its periodic checklist so damaged parts would not count as available stock again.",
+          "pinyin": "cǐ hòu guǎn lǐ yuán měi tiān hé duì xiāo hào liáng hé yù jì sòng dá shí jiān， àn xū fēn pī fā fàng。 dào lù huī fù hòu， wéi xiū zhàn yī jù shí jì shǐ yòng liáng bǔ huí chǔ bèi， bìng tiáo zhěng le dìng qī jiǎn chá biǎo， yǐ miǎn xià cì bǎ sǔn huài jiàn suàn rù kě yòng kù cún。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l12-g1",
+      "title": "储存、储备 and 积蓄",
+      "formula": "分类储存 / 应急储备 / 个人积蓄",
+      "summary": "储存 describes keeping something over time. 储备 emphasizes having resources ready for future need. 积蓄 refers to accumulating resources over time, or the savings accumulated.",
+      "examples": [
+        {
+          "zh": "这些零件要按型号分类储存。",
+          "en": "These parts must be stored by model.",
+          "pinyin": "zhè xiē líng jiàn yào àn xíng hào fēn lèi chǔ cún。"
+        },
+        {
+          "zh": "单位新增了一批应急储备。",
+          "en": "The organization added an emergency reserve.",
+          "pinyin": "dān wèi xīn zēng le yì pī yìng jí chǔ bèi。"
+        },
+        {
+          "zh": "她没有动用个人积蓄买设备。",
+          "en": "She did not use her private savings to buy equipment.",
+          "pinyin": "tā méi yǒu dòng yòng gè rén jī xù mǎi shè bèi。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l12-g2",
+      "title": "State a trigger and a limited release",
+      "formula": "如果 + condition，就 + measured response",
+      "summary": "A reserve policy should name the condition that permits using it and how much to release at a time.",
+      "examples": [
+        {
+          "zh": "如果确认三天内没有补货，就放出一天的储备。",
+          "en": "If we confirm no delivery within three days, release a day’s reserve.",
+          "pinyin": "rú guǒ què rèn sān tiān nèi méi yǒu bǔ huò， jiù fàng chū yì tiān de chǔ bèi。"
+        },
+        {
+          "zh": "先分批领取。等供货恢复，再根据实际用量补足。",
+          "en": "Issue it in batches. Replenish after deliveries resume, based on actual use.",
+          "pinyin": "xiān fēn pī lǐng qǔ。 děng gòng huò huī fù， zài gēn jù shí jì yòng liáng bǔ zú。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l12-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Draw on the backup stock only if supply is interrupted.",
+      "tokens": [
+        {
+          "zh": "供货中断时",
+          "pinyin": "gòng huò zhōng duàn shí"
+        },
+        {
+          "zh": "动用",
+          "pinyin": "dòng yòng"
+        },
+        {
+          "zh": "只有",
+          "pinyin": "zhǐ yǒu"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "备用库存。",
+          "pinyin": "bèi yòng kù cún。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "只有…才… marks the interruption as a necessary condition."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l12-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the term for equipment held in advance for emergencies.",
+      "sentenceBefore": "维修站新增了一批应急",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "储备",
+          "explanation": "A reserve is set aside against a future need."
+        },
+        {
+          "text": "消耗",
+          "explanation": "Consumption is what uses the stock."
+        },
+        {
+          "text": "余地",
+          "explanation": "This means margin, not the stock itself."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l12-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What will be released first?",
+      "audioText": "先给必须马上修复的设备发一天的备用零件，明天再核对消耗。",
+      "options": [
+        {
+          "text": "供所有设备用一周的零件",
+          "explanation": "The release is much smaller."
+        },
+        {
+          "text": "仓库里全部普通库存",
+          "explanation": "The instruction concerns the reserve."
+        },
+        {
+          "text": "紧急维修需要的一天用量",
+          "explanation": "The speaker limits the first batch to urgent repairs and one day."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l12-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Protect the reserve while responding to the shortage.",
+      "speakerLine": "既然缺货，干脆把备用件全发完吧？",
+      "options": [
+        {
+          "text": "不用动用，反正留有储备。",
+          "explanation": "The shortage is already affecting urgent repair."
+        },
+        {
+          "text": "先按紧急程度发一天用量，再根据消耗和送达时间调整。",
+          "explanation": "This names a priority and a way to adapt."
+        },
+        {
+          "text": "可以，不必扣除已经损坏的零件。",
+          "explanation": "Damaged items are unavailable."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize why the station used its reserve, who received the first allocation and what it changed once supply resumed.",
+    "expectation": "Aim for 95–150 Chinese characters.",
+    "model": "道路封闭使维修零件暂时无法补货。扣除损坏件后，普通库存只够两天，补货却至少还要三天。维修站先向急需修复的设备发放一天用量，再根据消耗和送达时间分批补充。道路恢复后，站里按实际用量补足储备，并修订检查表，不再把损坏件计入可用库存。",
+    "checklist": [
+      "Preserve the two-day versus three-day comparison.",
+      "Name the priority and size of the first release.",
+      "Explain both changes after supply resumed."
+    ],
+    "source": "社区维修站的常用零件因道路封闭暂时无法补货。管理员发现，如果扣除已经损坏的零件，普通库存只够两天，而最早的补货时间在三天以后。维修站因此启动应急储备，先给需要立即修复的设备发放一天用量。\n\n此后管理员每天核对消耗量和预计送达时间，按需分批发放。道路恢复后，维修站依据实际使用量补回储备，并调整了定期检查表，以免下次把损坏件算入可用库存。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l12-q1",
+      "prompt": "What made the initial shortage measurable?",
+      "options": [
+        {
+          "text": "扣除损坏件后，可用库存只能维持两天。",
+          "explanation": "The count excluded unusable parts."
+        },
+        {
+          "text": "仓库里的所有零件都完好。",
+          "explanation": "Some parts were damaged."
+        },
+        {
+          "text": "公司无法计算任何消耗。",
+          "explanation": "Use and delivery times were checked daily."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l12-q2",
+      "prompt": "What governed later releases?",
+      "options": [
+        {
+          "text": "谁先到窗口就能取走全部库存。",
+          "explanation": "Priority and amounts were controlled."
+        },
+        {
+          "text": "只看旧检查表上的总数。",
+          "explanation": "The old count overestimated usable inventory."
+        },
+        {
+          "text": "每天核对的消耗量与预计补货时间。",
+          "explanation": "This allowed adjustments in batches."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l12-q3",
+      "prompt": "What change was made after the road reopened?",
+      "options": [
+        {
+          "text": "永久停止紧急维修。",
+          "explanation": "The reserve supported such repairs."
+        },
+        {
+          "text": "补回实际用掉的储备，并修订检查表。",
+          "explanation": "Stock and the counting procedure were both restored or improved."
+        },
+        {
+          "text": "取消所有库存检查。",
+          "explanation": "The inspection form was improved."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

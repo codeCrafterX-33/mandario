@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 6,
+  "number": 22,
+  "slug": "hsk6-decisions-under-pressure",
+  "title": "Decisions under pressure",
+  "chinese": "紧急情况下的判断",
+  "pinyin": "jǐn jí qíng kuàng xià de pàn duàn",
+  "subtitle": "Reconstruct a time-sensitive decision and distinguish a difficult situation from a moment of embarrassment.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 处境、困境 and 窘境.",
+    "Read how a team prioritized actions under time pressure.",
+    "Summarize what was known, what was checked and what could wait."
+  ],
+  "words": [
+    {
+      "hanzi": "处境",
+      "pinyin": "chǔ jìng",
+      "meaning": "circumstances; position",
+      "hint": "了解处境",
+      "example": {
+        "zh": "调度员先了解所有乘客的处境。",
+        "en": "The dispatcher first found out what situation the passengers were in.",
+        "pinyin": "diào dù yuán xiān liǎo jiě suǒ yǒu chéng kè de chǔ jìng。"
+      }
+    },
+    {
+      "hanzi": "困境",
+      "pinyin": "kùn jìng",
+      "meaning": "difficult predicament",
+      "hint": "摆脱困境",
+      "example": {
+        "zh": "两条路同时封闭，让司机陷入困境。",
+        "en": "With two roads closed at once, the driver was in a difficult position.",
+        "pinyin": "liǎng tiáo lù tóng shí fēng bì， ràng sī jī xiàn rù kùn jìng。"
+      }
+    },
+    {
+      "hanzi": "窘境",
+      "pinyin": "jiǒng jìng",
+      "meaning": "embarrassing or awkward predicament",
+      "hint": "陷入窘境",
+      "example": {
+        "zh": "主持人把两个名字念错，一时陷入窘境。",
+        "en": "The host misread two names and was briefly embarrassed.",
+        "pinyin": "zhǔ chí rén bǎ liǎng gè míng zì niàn cuò， yì shí xiàn rù jiǒng jìng。"
+      }
+    },
+    {
+      "hanzi": "应对",
+      "pinyin": "yìng duì",
+      "meaning": "respond to; deal with",
+      "hint": "应对变化",
+      "example": {
+        "zh": "车队临时安排车辆应对道路封闭。",
+        "en": "The fleet arranged vehicles at short notice to respond to the closure.",
+        "pinyin": "chē duì lín shí ān pái chē liàng yìng duì dào lù fēng bì。"
+      }
+    },
+    {
+      "hanzi": "判断",
+      "pinyin": "pàn duàn",
+      "meaning": "judge; assessment",
+      "hint": "及时判断",
+      "example": {
+        "zh": "判断情况时要先确认收到的消息。",
+        "en": "Verify the information received before judging the situation.",
+        "pinyin": "pàn duàn qíng kuàng shí yào xiān què rèn shōu dào de xiāo xī。"
+      }
+    },
+    {
+      "hanzi": "取舍",
+      "pinyin": "qǔ shě",
+      "meaning": "weigh what to keep and give up",
+      "hint": "作出取舍",
+      "example": {
+        "zh": "时间有限，负责人要对两个任务作出取舍。",
+        "en": "The supervisor must choose between two tasks with limited time.",
+        "pinyin": "shí jiān yǒu xiàn， fù zé rén yào duì liǎng gè rèn wu zuò chū qǔ shě。"
+      }
+    },
+    {
+      "hanzi": "妥善",
+      "pinyin": "tuǒ shàn",
+      "meaning": "properly; suitably",
+      "hint": "妥善安排",
+      "example": {
+        "zh": "他们先妥善安排乘客候车。",
+        "en": "They first made suitable arrangements for passengers to wait.",
+        "pinyin": "tā men xiān tuǒ shàn ān pái chéng kè hòu chē。"
+      }
+    },
+    {
+      "hanzi": "核实",
+      "pinyin": "hé shí",
+      "meaning": "verify",
+      "hint": "核实路线",
+      "example": {
+        "zh": "调度室向现场人员核实了路线。",
+        "en": "Dispatch verified the route with staff on site.",
+        "pinyin": "diào dù shì xiàng xiàn chǎng rén yuán hé shí le lù xiàn。"
+      }
+    },
+    {
+      "hanzi": "慌乱",
+      "pinyin": "huāng luàn",
+      "meaning": "flustered; in confusion",
+      "hint": "避免慌乱",
+      "example": {
+        "zh": "清楚的通知可以帮助大家避免慌乱。",
+        "en": "A clear announcement can keep people from being thrown into confusion.",
+        "pinyin": "qīng chǔ de tōng zhī kě yǐ bāng zhù dà jiā bì miǎn huāng luàn。"
+      }
+    },
+    {
+      "hanzi": "疏散",
+      "pinyin": "shū sàn",
+      "meaning": "move people away; evacuate",
+      "hint": "疏散乘客",
+      "example": {
+        "zh": "工作人员分批疏散滞留乘客。",
+        "en": "Staff moved stranded passengers out in groups.",
+        "pinyin": "gōng zuò rén yuán fēn pī shū sàn zhì liú chéng kè。"
+      }
+    },
+    {
+      "hanzi": "替代",
+      "pinyin": "tì dài",
+      "meaning": "replace; substitute",
+      "hint": "替代路线",
+      "example": {
+        "zh": "替代路线只比原来多走五分钟。",
+        "en": "The alternative route takes only five minutes longer.",
+        "pinyin": "tì dài lù xiàn zhī bǐ yuán lái duō zǒu wǔ fēn zhōng。"
+      }
+    },
+    {
+      "hanzi": "缓解",
+      "pinyin": "huǎn jiě",
+      "meaning": "ease; alleviate",
+      "hint": "缓解拥堵",
+      "example": {
+        "zh": "错开上车时间有助于缓解拥堵。",
+        "en": "Staggering boarding times helps ease congestion.",
+        "pinyin": "cuò kāi shàng chē shí jiān yǒu zhù yú huǎn jiě yōng dǔ。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Reconstruct a time-sensitive decision and distinguish a difficult situation from a moment of embarrassment.",
+      "lines": [
+        {
+          "chinese": "南边路口临时封了，北边也有人说过不去。我们马上让车绕行吗？",
+          "english": "The south junction closed suddenly, and someone says the north is blocked too. Should we reroute immediately?",
+          "pinyin": "nán biān lù kǒu lín shí fēng le， běi biān yě yǒu rén shuō guò bú qù。 wǒ men mǎ shàng ràng chē rào xíng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先确认北边的消息是真是假。南边封路已核实，可以先通知乘客留在候车区。",
+          "english": "First verify what is happening in the north. The southern closure is confirmed, so ask passengers to stay in the waiting area.",
+          "pinyin": "xiān què rèn běi biān de xiāo xī shì zhēn shì jiǎ。 nán biān fēng lù yǐ hé shí， kě yǐ xiān tōng zhī chéng kè liú zài hòu chē qū。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "有人着急赶火车，能不能先让他们自己找路？",
+          "english": "Some people are rushing for a train. Should they find their own way?",
+          "pinyin": "yǒu rén zháo jí gǎn huǒ chē， néng bu néng xiān ràng tā men zì jǐ zhǎo lù？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先让现场人员指引他们去开放的出口，再安排接驳车。",
+          "english": "Have staff guide them to an open exit first, then arrange a shuttle.",
+          "pinyin": "xiān ràng xiàn chǎng rén yuán zhǐ yǐn tā men qù kāi fàng de chū kǒu， zài ān pái jiē bó chē。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那延误原因还没完全查清，公告怎么写？",
+          "english": "We don’t yet know the full reason for the delay. What should the notice say?",
+          "pinyin": "nà yán wù yuán yīn hái méi wán quán chá qīng， gōng gào zěn me xiě？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "只写已确认的信息，说明下一次更新是什么时候。",
+          "english": "Publish only confirmed information and tell people when the next update will come.",
+          "pinyin": "zhī xiě yǐ què rèn de xìn xī， shuō míng xià yí cì gēng xīn shì shén me shí hòu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Separate the urgent action from the uncertain cause",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一次施工意外使公交站的南侧出口临时关闭。站内有人转发北门也封闭的消息，调度员一时无法确认。她没有按传言改变全部路线，而是根据已核实的情况，先指引乘客去有工作人员的候车区，并请同事到北门核查。",
+          "english": "An unexpected construction issue closed a bus station’s south exit. Someone circulated a report that the north gate had also closed, which dispatch could not immediately confirm. The dispatcher did not reroute everything on the strength of that report. Using confirmed information, she directed passengers to a staffed waiting area and asked a colleague to check the north gate.",
+          "pinyin": "yí cì shī gōng yì wài shǐ gōng jiāo zhàn de nán cè chū kǒu lín shí guān bì。 zhàn nèi yǒu rén zhuǎn fā běi mén yě fēng bì de xiāo xī， diào dù yuán yì shí wú fǎ què rèn。 tā méi yǒu àn chuán yán gǎi biàn quán bù lù xiàn， ér shì gēn jù yǐ hé shí de qíng kuàng， xiān zhǐ yǐn chéng kè qù yǒu gōng zuò rén yuán de hòu chē qū， bìng qǐng tóng shì dào běi mén hé chá。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "现场人员确认北门可以通行后，站方临时改走北侧路线，并给赶换乘的乘客提供信息。公告先写实际可用出口和预计下次更新时间；完整的延误原因留待事后核查。",
+          "english": "Once field staff confirmed that the north gate was open, the station temporarily used the northern route and provided connection information to passengers in a hurry. The announcement gave the available exit and the time of the next update. The full cause was left for later review.",
+          "pinyin": "xiàn chǎng rén yuán què rèn běi mén kě yǐ tōng xíng hòu， zhàn fāng lín shí gǎi zǒu běi cè lù xiàn， bìng gěi gǎn huàn chéng de chéng kè tí gōng xìn xī。 gōng gào xiān xiě shí jì kě yòng chū kǒu hé yù jì xià cì gēng xīn shí jiān； wán zhěng de yán wù yuán yīn liú dài shì hòu hé chá。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l22-g1",
+      "title": "处境、困境 and 窘境",
+      "formula": "人的处境 / 严重困境 / 一时窘境",
+      "summary": "处境 is the situation someone is in and may be neutral. 困境 signals a real difficulty. 窘境 often emphasizes awkwardness or embarrassment, though it can also describe a tight spot.",
+      "examples": [
+        {
+          "zh": "调度员先了解所有乘客的处境。",
+          "en": "The dispatcher first found out what situation the passengers were in.",
+          "pinyin": "diào dù yuán xiān liǎo jiě suǒ yǒu chéng kè de chǔ jìng。"
+        },
+        {
+          "zh": "两条路同时封闭，让司机陷入困境。",
+          "en": "With two roads closed at once, the driver was in a difficult position.",
+          "pinyin": "liǎng tiáo lù tóng shí fēng bì， ràng sī jī xiàn rù kùn jìng。"
+        },
+        {
+          "zh": "主持人把两个名字念错，一时陷入窘境。",
+          "en": "The host misread two names and was briefly embarrassed.",
+          "pinyin": "zhǔ chí rén bǎ liǎng gè míng zì niàn cuò， yì shí xiàn rù jiǒng jìng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l22-g2",
+      "title": "Order actions under uncertainty",
+      "formula": "先 + urgent action / 确认…后 + next step / 留待 + later check",
+      "summary": "Separate a safety action that can go ahead from another response that requires confirmation and from a full explanation that can wait.",
+      "examples": [
+        {
+          "zh": "先确认北边的消息是真是假。南边封路已核实，可以先通知乘客留在候车区。",
+          "en": "First verify what is happening in the north. The southern closure is confirmed, so ask passengers to stay in the waiting area.",
+          "pinyin": "xiān què rèn běi biān de xiāo xī shì zhēn shì jiǎ。 nán biān fēng lù yǐ hé shí， kě yǐ xiān tōng zhī chéng kè liú zài hòu chē qū。"
+        },
+        {
+          "zh": "现场人员确认北门可以通行后，站方临时改走北侧路线，并给赶换乘的乘客提供信息。公告先写实际可用出口和预计下次更新时间；完整的延误原因留待事后核查。",
+          "en": "Once field staff confirmed that the north gate was open, the station temporarily used the northern route and provided connection information to passengers in a hurry. The announcement gave the available exit and the time of the next update. The full cause was left for later review.",
+          "pinyin": "xiàn chǎng rén yuán què rèn běi mén kě yǐ tōng xíng hòu， zhàn fāng lín shí gǎi zǒu běi cè lù xiàn， bìng gěi gǎn huàn chéng de chéng kè tí gōng xìn xī。 gōng gào xiān xiě shí jì kě yòng chū kǒu hé yù jì xià cì gēng xīn shí jiān； wán zhěng de yán wù yuán yīn liú dài shì hòu hé chá。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l22-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "After confirming the northern gate is open, use the northern route.",
+      "tokens": [
+        {
+          "zh": "站方",
+          "pinyin": "zhàn fāng"
+        },
+        {
+          "zh": "改走",
+          "pinyin": "gǎi zǒu"
+        },
+        {
+          "zh": "确认北门可以通行后，",
+          "pinyin": "què rèn běi mén kě yǐ tōng xíng hòu，"
+        },
+        {
+          "zh": "暂时",
+          "pinyin": "zàn shí"
+        },
+        {
+          "zh": "北侧路线。",
+          "pinyin": "běi cè lù xiàn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The time clause gives a prerequisite for the route change."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l22-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Describe the awkward situation when a speaker mixes up two names.",
+      "sentenceBefore": "主持人把两位嘉宾的名字弄混，一时陷入",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "替代",
+          "explanation": "It means substitute, not a predicament."
+        },
+        {
+          "text": "判断",
+          "explanation": "It means judgment, not the speaker’s situation."
+        },
+        {
+          "text": "窘境",
+          "explanation": "This emphasizes embarrassment in the moment."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l22-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which closure was confirmed before the passenger announcement?",
+      "audioText": "南侧出口已经确认封闭，北门能不能通行还要请现场人员核实。",
+      "options": [
+        {
+          "text": "北门已经失去通行能力。",
+          "explanation": "This was the rumor, not the confirmed result."
+        },
+        {
+          "text": "南侧出口封闭。",
+          "explanation": "Only the southern closure had been verified."
+        },
+        {
+          "text": "南北两门都封了。",
+          "explanation": "The northern situation was still open."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l22-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Separate the guidance users need from a cause that remains uncertain.",
+      "speakerLine": "事后调查还没有结束，公告是不是要等一等？",
+      "options": [
+        {
+          "text": "不用等完整原因。先公布可用出口和下一次更新时间。",
+          "explanation": "People can act on confirmed directions right away."
+        },
+        {
+          "text": "必须先把传言当作事实公布。",
+          "explanation": "Unverified information should not determine routing."
+        },
+        {
+          "text": "所有已确认的信息也不应公布。",
+          "explanation": "Confirmed access information is urgently useful."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the confirmed closure, the information that needed verification, the immediate response and what could wait.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "施工意外导致公交站南侧出口关闭，北门封闭的传言尚未核实。调度员先把乘客引到有工作人员的候车区，再请同事实地核查。确认北门可通行后，站方临时改用北侧路线，并为赶车者提供换乘信息。公告先公布可用出口与下次更新时间，延误的完整原因则留待事后核实。",
+    "checklist": [
+      "Keep the two exit reports distinct.",
+      "Preserve the order of actions.",
+      "Distinguish immediate guidance from the later explanation."
+    ],
+    "source": "一次施工意外使公交站的南侧出口临时关闭。站内有人转发北门也封闭的消息，调度员一时无法确认。她没有按传言改变全部路线，而是根据已核实的情况，先指引乘客去有工作人员的候车区，并请同事到北门核查。\n\n现场人员确认北门可以通行后，站方临时改走北侧路线，并给赶换乘的乘客提供信息。公告先写实际可用出口和预计下次更新时间；完整的延误原因留待事后核查。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l22-q1",
+      "prompt": "What did the dispatcher know first?",
+      "options": [
+        {
+          "text": "南北两条路都永久封闭。",
+          "explanation": "Neither permanence nor a northern closure was confirmed."
+        },
+        {
+          "text": "施工的全部经过已经公开。",
+          "explanation": "The full cause was still open."
+        },
+        {
+          "text": "南侧出口已封闭，北门的消息尚未核实。",
+          "explanation": "She had only verified the southern closure."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l22-q2",
+      "prompt": "How was the rumor checked?",
+      "options": [
+        {
+          "text": "直接问所有乘客去哪儿。",
+          "explanation": "That would not establish which gate is open."
+        },
+        {
+          "text": "派同事到北门实地核查。",
+          "explanation": "A colleague verified the gate on site."
+        },
+        {
+          "text": "统计群里转发了多少次。",
+          "explanation": "Repetition is not confirmation."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l22-q3",
+      "prompt": "What did the announcement prioritize?",
+      "options": [
+        {
+          "text": "可用出口和下次更新时间。",
+          "explanation": "These details were actionable and confirmed."
+        },
+        {
+          "text": "猜测施工意外的责任人。",
+          "explanation": "A later inquiry will examine the cause."
+        },
+        {
+          "text": "所有乘客的私人行程。",
+          "explanation": "Such details were not needed."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 2,
+  "number": 6,
+  "slug": "hsk6-changing-a-practice-blind-spot",
+  "title": "A blind spot in a routine",
+  "chinese": "惯例留下的空白",
+  "pinyin": "guàn lì liú xià de kòng bái",
+  "subtitle": "Read an incident review and distinguish an informal habit from a written rule.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 惯例, 规范 and 规章.",
+    "Identify why apparently consistent practice can leave a gap.",
+    "Summarize the new rule without overstating its reach."
+  ],
+  "words": [
+    {
+      "hanzi": "惯例",
+      "pinyin": "guàn lì",
+      "meaning": "customary practice",
+      "hint": "按惯例",
+      "example": {
+        "zh": "按惯例，晚班把留言夹在交接本里。",
+        "en": "By custom, the evening shift clips messages into the handover book.",
+        "pinyin": "àn guàn lì， wǎn bān bǎ liú yán jiá zài jiāo jiē běn lǐ。"
+      }
+    },
+    {
+      "hanzi": "规范",
+      "pinyin": "guī fàn",
+      "meaning": "standard; standardize",
+      "hint": "服务规范",
+      "example": {
+        "zh": "新服务规范要求当天确认预约取消。",
+        "en": "The new service standard requires same-day acknowledgment of cancellations.",
+        "pinyin": "xīn fú wù guī fàn yāo qiú dāng tiān què rèn yù yuē qǔ xiāo。"
+      }
+    },
+    {
+      "hanzi": "规章",
+      "pinyin": "guī zhāng",
+      "meaning": "formal rules and regulations",
+      "hint": "内部规章",
+      "example": {
+        "zh": "内部规章规定了替班人员的权限。",
+        "en": "The internal rules define what substitute staff can do.",
+        "pinyin": "nèi bù guī zhāng guī dìng le tì bān rén yuán de quán xiàn。"
+      }
+    },
+    {
+      "hanzi": "条款",
+      "pinyin": "tiáo kuǎn",
+      "meaning": "clause; provision",
+      "hint": "补充条款",
+      "example": {
+        "zh": "合同增加了一项有关通知时限的条款。",
+        "en": "The contract adds a provision on notification deadlines.",
+        "pinyin": "hé tong zēng jiā le yí xiàng yǒu guān tōng zhī shí xiàn de tiáo kuǎn。"
+      }
+    },
+    {
+      "hanzi": "章程",
+      "pinyin": "zhāng chéng",
+      "meaning": "charter; bylaws",
+      "hint": "协会章程",
+      "example": {
+        "zh": "协会章程写明了成员的投票方式。",
+        "en": "The association’s bylaws specify how members vote.",
+        "pinyin": "xié huì zhāng chéng xiě míng le chéng yuán de tóu piào fāng shì。"
+      }
+    },
+    {
+      "hanzi": "习俗",
+      "pinyin": "xí sú",
+      "meaning": "social custom",
+      "hint": "地方习俗",
+      "example": {
+        "zh": "那场讲座介绍了当地节日的习俗。",
+        "en": "The talk described local holiday customs.",
+        "pinyin": "nà chǎng jiǎng zuò jiè shào le dāng dì jié rì de xí sú。"
+      }
+    },
+    {
+      "hanzi": "准则",
+      "pinyin": "zhǔn zé",
+      "meaning": "principle; guideline",
+      "hint": "行为准则",
+      "example": {
+        "zh": "工作准则要求保护居民的个人信息。",
+        "en": "The code of conduct requires staff to protect residents’ personal information.",
+        "pinyin": "gōng zuò zhǔn zé yāo qiú bǎo hù jū mín de gè rén xìn xī。"
+      }
+    },
+    {
+      "hanzi": "弊端",
+      "pinyin": "bì duān",
+      "meaning": "drawback; systemic flaw",
+      "hint": "制度弊端",
+      "example": {
+        "zh": "只在纸上交接的弊端是替班人员无法远程查看。",
+        "en": "The drawback of paper-only handovers is that substitutes cannot check them remotely.",
+        "pinyin": "zhī zài zhǐ shàng jiāo jiē de bì duān shì tì bān rén yuán wú fǎ yuǎn chéng chá kàn。"
+      }
+    },
+    {
+      "hanzi": "疏忽",
+      "pinyin": "shū hu",
+      "meaning": "oversight; neglect",
+      "hint": "一时疏忽",
+      "example": {
+        "zh": "一时疏忽不能解释反复发生的漏报。",
+        "en": "A momentary oversight does not explain repeated failures to report.",
+        "pinyin": "yì shí shū hū bù néng jiě shì fǎn fù fā shēng de lòu bào。"
+      }
+    },
+    {
+      "hanzi": "监督",
+      "pinyin": "jiān dū",
+      "meaning": "supervise; oversee",
+      "hint": "监督执行",
+      "example": {
+        "zh": "中心每周安排主管监督新办法的执行。",
+        "en": "The center assigns a supervisor each week to oversee the new procedure.",
+        "pinyin": "zhōng xīn měi zhōu ān pái zhǔ guǎn jiān dū xīn bàn fǎ de zhí xíng。"
+      }
+    },
+    {
+      "hanzi": "例外",
+      "pinyin": "lì wài",
+      "meaning": "exception",
+      "hint": "处理例外",
+      "example": {
+        "zh": "申请人无法使用手机时可以作为例外处理。",
+        "en": "An applicant without access to a phone can be treated as an exception.",
+        "pinyin": "shēn qǐng rén wú fǎ shǐ yòng shǒu jī shí kě yǐ zuò wéi lì wài chǔ lǐ。"
+      }
+    },
+    {
+      "hanzi": "隐患",
+      "pinyin": "yǐn huàn",
+      "meaning": "latent risk",
+      "hint": "消除隐患",
+      "example": {
+        "zh": "两份名单同时使用，给服务留下了隐患。",
+        "en": "Using two lists at the same time left a latent risk in the service.",
+        "pinyin": "liǎng fèn míng dān tóng shí shǐ yòng， gěi fú wù liú xià le yǐn huàn。"
+      }
+    },
+    {
+      "hanzi": "循环",
+      "pinyin": "xún huán",
+      "meaning": "cycle; repeat in a loop",
+      "hint": "形成循环",
+      "example": {
+        "zh": "新的轮班表每三周循环一次。",
+        "en": "The new roster repeats every three weeks.",
+        "pinyin": "xīn de lún bān biǎo měi sān zhōu xún huán yí cì。"
+      }
+    },
+    {
+      "hanzi": "沿用",
+      "pinyin": "yán yòng",
+      "meaning": "continue to use",
+      "hint": "沿用旧表",
+      "example": {
+        "zh": "该中心沿用旧表，周末的通知常被漏掉。",
+        "en": "The center kept using the old form, and weekend notices were often missed.",
+        "pinyin": "gāi zhōng xīn yán yòng jiù biǎo， zhōu mò de tōng zhī cháng bèi lòu diào。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read an incident review and distinguish an informal habit from a written rule.",
+      "lines": [
+        {
+          "chinese": "取消预约的留言都夹在交接本里，为什么周日没人看见？",
+          "english": "All the cancellation slips go in the handover book. Why did no one see them on Sunday?",
+          "pinyin": "qǔ xiāo yù yuē de liú yán dōu jiá zài jiāo jiē běn lǐ， wèi shén me zhōu rì méi rén kàn jiàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "过去一直这么放，但周日的替班人员在另一间办公室。",
+          "english": "We had always filed them there, but the Sunday substitutes work in another office.",
+          "pinyin": "guò qù yì zhí zhè me fàng， dàn zhōu rì de tì bān rén yuán zài lìng yì jiān bàn gōng shì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "原来的规章有没有规定谁确认收到？",
+          "english": "Did the old rules specify who acknowledges receipt?",
+          "pinyin": "yuán lái de guī zhāng yǒu méi yǒu guī dìng shuí què rèn shōu dào？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "没有。书面规定只要求接听来电，靠以往的惯例补上后面的流程。",
+          "english": "No. The written rule only covered answering calls, with custom filling in the later steps.",
+          "pinyin": "méi yǒu。 shū miàn guī dìng zhī yāo qiú jiē tīng lái diàn， kào yǐ wǎng de guàn lì bǔ shàng hòu miàn de liú chéng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "要统一记录的话，不能用手机的居民怎么登记？",
+          "english": "If we use a single log, how can residents who don’t use phones register?",
+          "pinyin": "yào tǒng yī jì lù de huà， bù néng yòng shǒu jī de jū mín zěn me dēng jì？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "工作人员代录，并请接班人当天确认。",
+          "english": "Staff can enter it for them and ask the incoming shift to acknowledge it that day.",
+          "pinyin": "gōng zuò rén yuán dài lù， bìng qǐng jiē bān rén dāng tiān què rèn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "When the weekend was the exception",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区活动中心多年来把电话取消预约的留言夹在值班本中，接班人到柜台以后再处理。工作日这个办法基本有效。后来周末安排替班人员到另一间办公室，值班本仍留在原处。有人因此在预约已经取消的情况下收到缺席通知。",
+          "english": "For years the community center kept phone cancellation slips in its shift book for the next clerk to handle. It generally worked on weekdays. When weekend substitutes started working in another office, the book stayed where it was. Some people were recorded as absent after cancelling.",
+          "pinyin": "shè qū huó dòng zhōng xīn duō nián lái bǎ diàn huà qǔ xiāo yù yuē de liú yán jiá zài zhí bān běn zhōng， jiē bān rén dào guì tái yǐ hòu zài chǔ lǐ。 gōng zuò rì zhè ge bàn fǎ jī běn yǒu xiào。 hòu lái zhōu mò ān pái tì bān rén yuán dào lìng yì jiān bàn gōng shì， zhí bān běn réng liú zài yuán chù。 yǒu rén yīn cǐ zài yù yuē yǐ jīng qǔ xiāo de qíng kuàng xià shōu dào quē xí tōng zhī。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "复查发现，旧规章只规定接听来电，后续如何交接一直依靠惯例。中心随后制定统一的记录规范：接班人员当天确认已收到留言。不能使用手机的居民还是可以打电话，由值班人员代录。两周后主管复查回执，判断新办法能否做到工作日和周末一致。",
+          "english": "A review found that the old rules covered answering calls, but informal practice governed the handover. The center introduced one recording standard requiring the incoming shift to acknowledge messages by the end of the day. Residents who could not use a mobile phone could still call and have staff enter the message. Two weeks later a supervisor would check acknowledgments to see whether the procedure worked consistently on weekdays and weekends.",
+          "pinyin": "fù chá fā xiàn， jiù guī zhāng zhī guī dìng jiē tīng lái diàn， hòu xù rú hé jiāo jiē yì zhí yī kào guàn lì。 zhōng xīn suí hòu zhì dìng tǒng yī de jì lù guī fàn： jiē bān rén yuán dāng tiān què rèn yǐ shōu dào liú yán。 bù néng shǐ yòng shǒu jī de jū mín hái shì kě yǐ dǎ diàn huà， yóu zhí bān rén yuán dài lù。 liǎng zhōu hòu zhǔ guǎn fù chá huí zhí， pàn duàn xīn bàn fǎ néng fǒu zuò dào gōng zuò rì hé zhōu mò yí zhì。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l6-g1",
+      "title": "惯例、规范 and 规章",
+      "formula": "按惯例 / 服务规范 / 内部规章",
+      "summary": "惯例 is what people usually do. 规范 describes a standard for conduct or procedure. 规章 refers to formally adopted rules.",
+      "examples": [
+        {
+          "zh": "按惯例，晚班把留言夹在交接本里。",
+          "en": "By custom, the evening shift clips messages into the handover book.",
+          "pinyin": "àn guàn lì， wǎn bān bǎ liú yán jiá zài jiāo jiē běn lǐ。"
+        },
+        {
+          "zh": "新服务规范要求当天确认预约取消。",
+          "en": "The new service standard requires same-day acknowledgment of cancellations.",
+          "pinyin": "xīn fú wù guī fàn yāo qiú dāng tiān què rèn yù yuē qǔ xiāo。"
+        },
+        {
+          "zh": "内部规章规定了替班人员的权限。",
+          "en": "The internal rules define what substitute staff can do.",
+          "pinyin": "nèi bù guī zhāng guī dìng le tì bān rén yuán de quán xiàn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l6-g2",
+      "title": "Explain a systemic gap",
+      "formula": "办法的弊端是 + clause / 给…留下隐患",
+      "summary": "弊端 names a disadvantage observed in a method. 隐患 refers to a hazard that may lead to a problem later.",
+      "examples": [
+        {
+          "zh": "只在纸上交接的弊端是替班人员无法远程查看。",
+          "en": "The drawback of paper-only handovers is that substitutes cannot check them remotely.",
+          "pinyin": "zhī zài zhǐ shàng jiāo jiē de bì duān shì tì bān rén yuán wú fǎ yuǎn chéng chá kàn。"
+        },
+        {
+          "zh": "两份名单同时使用，给服务留下了隐患。",
+          "en": "Using two lists at the same time left a latent risk in the service.",
+          "pinyin": "liǎng fèn míng dān tóng shí shǐ yòng， gěi fú wù liú xià le yǐn huàn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l6-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The formal rules only required staff to answer, and later steps relied on custom.",
+      "tokens": [
+        {
+          "zh": "只要求",
+          "pinyin": "zhī yāo qiú"
+        },
+        {
+          "zh": "后续流程",
+          "pinyin": "hòu xù liú chéng"
+        },
+        {
+          "zh": "书面规章",
+          "pinyin": "shū miàn guī zhāng"
+        },
+        {
+          "zh": "接听来电，",
+          "pinyin": "jiē tīng lái diàn，"
+        },
+        {
+          "zh": "一直依靠惯例。",
+          "pinyin": "yì zhí yī kào guàn lì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The second clause explains where the unwritten practice operated."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l6-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the term for a regular practice handed down between shifts.",
+      "sentenceBefore": "这并未写入任何规定，只是多年来的",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "惯例",
+          "explanation": "A regular informal practice is a 惯例."
+        },
+        {
+          "text": "规章",
+          "explanation": "规章 refers to formal rules."
+        },
+        {
+          "text": "条款",
+          "explanation": "A 条款 is an individual written provision."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l6-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What do residents without mobile access do?",
+      "audioText": "接班人当天确认。无法使用手机的居民仍可打电话，由工作人员代录。",
+      "options": [
+        {
+          "text": "重新预约并到柜台排队",
+          "explanation": "The speaker does not require that."
+        },
+        {
+          "text": "只能请亲戚在网上取消",
+          "explanation": "The phone option remains open."
+        },
+        {
+          "text": "打电话请工作人员代录",
+          "explanation": "The caller can have staff enter the message."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l6-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why a weekday routine failed at weekends.",
+      "speakerLine": "工作日都没问题，为什么还要换办法？",
+      "options": [
+        {
+          "text": "工作人员周末不用接听来电。",
+          "explanation": "The old rule still required answering calls."
+        },
+        {
+          "text": "周末的替班人员不在原来的办公室，看不到值班本。",
+          "explanation": "The routine depended on people sharing a location."
+        },
+        {
+          "text": "周末没有任何人取消预约。",
+          "explanation": "The account describes missed weekend cancellations."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the previous routine, the weekend failure, and the new standard. Preserve the phone option and how the supervisor will evaluate the change.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "活动中心原来把取消预约的留言夹在值班本中，周末替班人员改在另一间办公室后，留言时常无法及时处理。复查发现，旧规章未明确接班者的确认责任。中心改为统一登记，要求当天确认，仍允许居民电话办理并由工作人员代录。主管两周后将根据回执检查执行效果。",
+    "checklist": [
+      "Identify why weekends exposed the weakness.",
+      "Name the new confirmation rule.",
+      "Preserve the telephone route and planned review."
+    ],
+    "source": "社区活动中心多年来把电话取消预约的留言夹在值班本中，接班人到柜台以后再处理。工作日这个办法基本有效。后来周末安排替班人员到另一间办公室，值班本仍留在原处。有人因此在预约已经取消的情况下收到缺席通知。\n\n复查发现，旧规章只规定接听来电，后续如何交接一直依靠惯例。中心随后制定统一的记录规范：接班人员当天确认已收到留言。不能使用手机的居民还是可以打电话，由值班人员代录。两周后主管复查回执，判断新办法能否做到工作日和周末一致。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l6-q1",
+      "prompt": "What changed before the old practice started failing?",
+      "options": [
+        {
+          "text": "替班人员换了办公室，值班本没有移过去。",
+          "explanation": "The log and substitutes ended up in separate places."
+        },
+        {
+          "text": "中心停用了公共电话。",
+          "explanation": "Telephone cancellations remained available."
+        },
+        {
+          "text": "所有活动改为工作日。",
+          "explanation": "Weekend shifts remained."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l6-q2",
+      "prompt": "Which result is the supervisor due to assess?",
+      "options": [
+        {
+          "text": "代录人员有没有手机。",
+          "explanation": "The accommodation concerns residents."
+        },
+        {
+          "text": "新章程有没有取消所有例外。",
+          "explanation": "The phone pathway remains open."
+        },
+        {
+          "text": "两种班次能否按同一规范及时确认。",
+          "explanation": "Acknowledgment records support comparison across shifts."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l6-q3",
+      "prompt": "Which detail preserves access for residents?",
+      "options": [
+        {
+          "text": "不再接受居民提出的取消。",
+          "explanation": "The process concerns handling cancellations."
+        },
+        {
+          "text": "不能使用手机的人仍可电话取消。",
+          "explanation": "Staff record phone cancellations."
+        },
+        {
+          "text": "所有通知一律只发给手机用户。",
+          "explanation": "This would remove the phone accommodation."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

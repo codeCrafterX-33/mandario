@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 10,
+  "number": 40,
+  "slug": "hsk6-integrated-hsk6-review",
+  "title": "Integrating the skills",
+  "chinese": "从长文理解到完整缩写",
+  "pinyin": "cóng cháng wén lǐ jiě dào wán zhěng suō xiě",
+  "subtitle": "Read a sustained narrative, listen for a corrective detail, and complete a timed written summary.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Trace a decision, contrary evidence, and a later reconsideration across a long narrative.",
+    "Listen for qualifiers without replacing them with assumptions.",
+    "Write a third-person summary of approximately 400 Chinese characters from memory."
+  ],
+  "words": [
+    {
+      "hanzi": "压缩",
+      "pinyin": "yā suō",
+      "meaning": "compress; shorten without losing essentials",
+      "hint": "压缩篇幅",
+      "example": {
+        "zh": "整理口述资料时，她先压缩重复的部分。",
+        "en": "When editing the oral account, she cut repeated material first.",
+        "pinyin": "zhěng lǐ kǒu shù zī liào shí， tā xiān yā suō chóng fù de bù fen。"
+      }
+    },
+    {
+      "hanzi": "还原",
+      "pinyin": "huán yuán",
+      "meaning": "reconstruct; restore",
+      "hint": "还原经过",
+      "example": {
+        "zh": "记录能够帮助后来者还原决定的经过。",
+        "en": "The records allow later readers to reconstruct how the decision was made.",
+        "pinyin": "jì lù néng gòu bāng zhù hòu lái zhě huán yuán jué dìng de jīng guò。"
+      }
+    },
+    {
+      "hanzi": "脉络",
+      "pinyin": "mài luò",
+      "meaning": "thread; underlying sequence or structure",
+      "hint": "梳理脉络",
+      "example": {
+        "zh": "先梳理脉络，再判断哪些细节应该保留。",
+        "en": "Establish the structure before deciding which details to retain.",
+        "pinyin": "xiān shū lǐ mài luò， zài pàn duàn nǎ xiē xì jié yīng gāi bǎo liú。"
+      }
+    },
+    {
+      "hanzi": "转折",
+      "pinyin": "zhuǎn zhé",
+      "meaning": "turn or change of direction",
+      "hint": "关键转折",
+      "example": {
+        "zh": "新的证据是整个讨论的关键转折。",
+        "en": "The new evidence was a key turning point in the discussion.",
+        "pinyin": "xīn de zhèng jù shì zhěng gè tǎo lùn de guān jiàn zhuǎn zhé。"
+      }
+    },
+    {
+      "hanzi": "依据",
+      "pinyin": "yī jù",
+      "meaning": "evidentiary basis",
+      "hint": "判断依据",
+      "example": {
+        "zh": "会议记录是判断时间先后的依据。",
+        "en": "The meeting minutes are evidence of the sequence.",
+        "pinyin": "huì yì jì lù shì pàn duàn shí jiān xiān hòu de yī jù。"
+      }
+    },
+    {
+      "hanzi": "客观",
+      "pinyin": "kè guān",
+      "meaning": "objective; factual",
+      "hint": "客观叙述",
+      "example": {
+        "zh": "缩写应尽量采用客观叙述。",
+        "en": "The summary should be written in a factual manner.",
+        "pinyin": "suō xiě yìng jǐn liàng cǎi yòng kè guān xù shù。"
+      }
+    },
+    {
+      "hanzi": "照搬",
+      "pinyin": "zhào bān",
+      "meaning": "copy verbatim or mechanically",
+      "hint": "照搬原句",
+      "example": {
+        "zh": "缩写可以保留准确事实，却不宜照搬整段原句。",
+        "en": "A summary can retain precise facts without copying whole passages.",
+        "pinyin": "suō xiě kě yǐ bǎo liú zhǔn què shì shí， què bù yí zhào bān zhěng duàn yuán jù。"
+      }
+    },
+    {
+      "hanzi": "归纳",
+      "pinyin": "guī nà",
+      "meaning": "group or draw together main points",
+      "hint": "归纳两种意见",
+      "example": {
+        "zh": "作者把多次发言归纳成两种意见。",
+        "en": "The writer grouped the many remarks into two positions.",
+        "pinyin": "zuò zhě bǎ duō cì fā yán guī nà chéng liǎng zhǒng yì jiàn。"
+      }
+    },
+    {
+      "hanzi": "分歧",
+      "pinyin": "fēn qí",
+      "meaning": "disagreement; divergence",
+      "hint": "主要分歧",
+      "example": {
+        "zh": "最初的分歧在于是否保留晚间接送。",
+        "en": "The initial disagreement was about keeping the evening shuttle.",
+        "pinyin": "zuì chū de fēn qí zài yú shì fǒu bǎo liú wǎn jiàn jiē sòng。"
+      }
+    },
+    {
+      "hanzi": "核实",
+      "pinyin": "hé shí",
+      "meaning": "establish the facts",
+      "hint": "逐项核实",
+      "example": {
+        "zh": "负责人逐项核实了来访记录。",
+        "en": "The coordinator verified the visit logs item by item.",
+        "pinyin": "fù zé rén zhú xiàng hé shí le lái fǎng jì lù。"
+      }
+    },
+    {
+      "hanzi": "局限",
+      "pinyin": "jú xiàn",
+      "meaning": "limitation",
+      "hint": "材料的局限",
+      "example": {
+        "zh": "作者说明了这些材料的局限。",
+        "en": "The author explained what the sources could not establish.",
+        "pinyin": "zuò zhě shuō míng le zhè xiē cái liào de jú xiàn。"
+      }
+    },
+    {
+      "hanzi": "回顾",
+      "pinyin": "huí gù",
+      "meaning": "look back; review events",
+      "hint": "事后回顾",
+      "example": {
+        "zh": "事后回顾时，大家仍记得决定改变的那一天。",
+        "en": "Looking back, people remembered the day the decision changed.",
+        "pinyin": "shì hòu huí gù shí， dà jiā réng jì de jué dìng gǎi biàn de nà yì tiān。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a sustained narrative, listen for a corrective detail, and complete a timed written summary.",
+      "lines": [
+        {
+          "chinese": "你先听一遍广播，判断哪些是结果，哪些是还没定的。",
+          "english": "Listen to the announcement once and distinguish the outcome from plans still open.",
+          "pinyin": "nǐ xiān tīng yí biàn guǎng bō， pàn duàn nǎ xiē shì jié guǒ， nǎ xiē shì hái méi dìng de。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我听到旧站恢复每周两晚，这就是最终安排了吗？",
+          "english": "I heard the old stop reopened two nights a week. Is that the final schedule?",
+          "pinyin": "wǒ tīng dào jiù zhàn huī fù měi zhōu liǎng wǎn， zhè jiù shì zuì zhōng ān pái le ma？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "注意后半句：先保留到冬末，等核对使用情况再决定。",
+          "english": "Notice the second half: keep it until the end of winter, then decide after reviewing use.",
+          "pinyin": "zhù yì hòu bàn jù： xiān bǎo liú dào dōng mò， děng hé duì shǐ yòng qíng kuàng zài jué dìng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那之前统计的预约人数还要写吗？",
+          "english": "Should we mention the previous booking figures?",
+          "pinyin": "nà zhī qián tǒng jì de yù yuē rén shù hái yào xiě ma？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "要写它为什么不能代表全部需求，否则后来补查的转折就不清楚。",
+          "english": "Say why bookings were not the whole demand, or the follow-up won’t read as a turning point.",
+          "pinyin": "yào xiě tā wèi shén me bù néng dài biǎo quán bù xū qiú， fǒu zé hòu lái bǔ chá de zhuǎn zhé jiù bù qīng chǔ。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "明白。缩写里保留决定的经过，不加入我自己的方案。",
+          "english": "I see. Keep the decision sequence without inserting my own plan.",
+          "pinyin": "míng bái。 suō xiě lǐ bǎo liú jué dìng de jīng guò， bù jiā rù wǒ zì jǐ de fāng àn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Practise before the timed account",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "车站最初只根据预约数据计划停运，后来发现现场候车者不在统计里。补查以后，正在讨论的不是要不要维持所有原有班次，而是哪些时段还需要接送。",
+          "english": "The station initially planned to stop service using booking figures alone, then found that walk-in passengers were missing. The review was no longer about whether to retain the entire old schedule but about which times still needed a shuttle.",
+          "pinyin": "chē zhàn zuì chū zhī gēn jù yù yuē shù jù jì huà tíng yùn， hòu lái fā xiàn xiàn chǎng hòu chē zhě bú zài tǒng jì lǐ。 bǔ chá yǐ hòu， zhèng zài tǎo lùn de bú shì yào bu yào wéi chí suǒ yǒu yuán yǒu bān cì， ér shì nǎ xiē shí duàn hái xū yào jiē sòng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "委员会最终保留两个使用较多的时段，另设电话登记，并约定冬末复查。缩写需要保留最初依据、反例、试行办法和仍待决定的事项。",
+          "english": "The committee ultimately retained two busy time slots, added telephone registration and scheduled a review at winter’s end. A summary should keep the original basis, the counterevidence, the trial and what remains undecided.",
+          "pinyin": "wěi yuán huì zuì zhōng bǎo liú liǎng gè shǐ yòng jiào duō de shí duàn， lìng shè diàn huà dēng jì， bìng yuē dìng dōng mò fù chá。 suō xiě xū yào bǎo liú zuì chū yī jù、 fǎn lì、 shì xíng bàn fǎ hé réng dài jué dìng de shì xiàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l40-g1",
+      "title": "Compress by function",
+      "formula": "initial plan → evidence gap → revised action → limit",
+      "summary": "Keep the role a fact plays in the narrative. A short summary can leave out incidental description while preserving each part of the sequence.",
+      "examples": [
+        {
+          "zh": "车站最初只根据预约数据计划停运，后来发现现场候车者不在统计里。补查以后，正在讨论的不是要不要维持所有原有班次，而是哪些时段还需要接送。",
+          "en": "The station initially planned to stop service using booking figures alone, then found that walk-in passengers were missing. The review was no longer about whether to retain the entire old schedule but about which times still needed a shuttle.",
+          "pinyin": "chē zhàn zuì chū zhī gēn jù yù yuē shù jù jì huà tíng yùn， hòu lái fā xiàn xiàn chǎng hòu chē zhě bú zài tǒng jì lǐ。 bǔ chá yǐ hòu， zhèng zài tǎo lùn de bú shì yào bu yào wéi chí suǒ yǒu yuán yǒu bān cì， ér shì nǎ xiē shí duàn hái xū yào jiē sòng。"
+        },
+        {
+          "zh": "委员会最终保留两个使用较多的时段，另设电话登记，并约定冬末复查。缩写需要保留最初依据、反例、试行办法和仍待决定的事项。",
+          "en": "The committee ultimately retained two busy time slots, added telephone registration and scheduled a review at winter’s end. A summary should keep the original basis, the counterevidence, the trial and what remains undecided.",
+          "pinyin": "wěi yuán huì zuì zhōng bǎo liú liǎng gè shǐ yòng jiào duō de shí duàn， lìng shè diàn huà dēng jì， bìng yuē dìng dōng mò fù chá。 suō xiě xū yào bǎo liú zuì chū yī jù、 fǎn lì、 shì xíng bàn fǎ hé réng dài jué dìng de shì xiàng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l40-g2",
+      "title": "Retain qualifiers that limit the decision",
+      "formula": "先…到… / 等核对…再…",
+      "summary": "Temporary scope and review conditions change the meaning of the outcome and should survive compression.",
+      "examples": [
+        {
+          "zh": "注意后半句：先保留到冬末，等核对使用情况再决定。",
+          "en": "Notice the second half: keep it until the end of winter, then decide after reviewing use.",
+          "pinyin": "zhù yì hòu bàn jù： xiān bǎo liú dào dōng mò， děng hé duì shǐ yòng qíng kuàng zài jué dìng。"
+        },
+        {
+          "zh": "要写它为什么不能代表全部需求，否则后来补查的转折就不清楚。",
+          "en": "Say why bookings were not the whole demand, or the follow-up won’t read as a turning point.",
+          "pinyin": "yào xiě tā wèi shén me bù néng dài biǎo quán bù xū qiú， fǒu zé hòu lái bǔ chá de zhuǎn zhé jiù bù qīng chǔ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l40-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "They decided how many evening slots to keep only after checking the full records.",
+      "tokens": [
+        {
+          "zh": "委员会",
+          "pinyin": "wěi yuán huì"
+        },
+        {
+          "zh": "决定",
+          "pinyin": "jué dìng"
+        },
+        {
+          "zh": "核对完整记录后，",
+          "pinyin": "hé duì wán zhěng jì lù hòu，"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "保留几个晚间时段。",
+          "pinyin": "bǎo liú jǐ gè wǎn jiān shí duàn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "才 preserves the order of verification and decision."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l40-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Use the verb for establishing whether an observed change actually happened.",
+      "sentenceBefore": "重新决定班次前，委员会先逐项",
+      "sentenceAfter": "来访记录。",
+      "options": [
+        {
+          "text": "照搬",
+          "explanation": "Copying records would not verify them."
+        },
+        {
+          "text": "压缩",
+          "explanation": "Length is not the factual issue."
+        },
+        {
+          "text": "核实",
+          "explanation": "It verifies the existing records."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l40-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Listen once. Which part of the schedule is temporary, and what happens next?",
+      "audioText": "听众朋友，石桥站从下周起恢复周二和周四晚上的接送，其他晚间时段暂不恢复。没有智能手机的乘客可以在下午四点前打电话登记。这个安排先保留到冬末，车站将核对预约、实际到场人数和空车次数，再决定是否调整。请注意，恢复两个时段并不意味着所有旧班次都重新开通。",
+      "options": [
+        {
+          "text": "电话登记将永久代替现场记录。",
+          "explanation": "Phone access is added; actual attendance will still be counted."
+        },
+        {
+          "text": "先恢复两晚到冬末，之后根据记录复查。",
+          "explanation": "The announcement gives the two nights and a review instead of a permanent guarantee."
+        },
+        {
+          "text": "所有旧班次下周一起恢复。",
+          "explanation": "It expressly limits reopening to two evening slots."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l40-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain which detail belongs in a factual summary.",
+      "speakerLine": "要不要写“车站从此彻底解决了晚间出行的问题”？",
+      "options": [
+        {
+          "text": "不必。只写恢复两晚、增加电话登记，并注明冬末复查。",
+          "explanation": "The response keeps the result and its limits."
+        },
+        {
+          "text": "要，因为试行成功就等于永久解决。",
+          "explanation": "The permanent result is still pending."
+        },
+        {
+          "text": "不要，所以也不要写已经保留的班次。",
+          "explanation": "The limited decision is a material outcome."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the timed source passage in your own words. Use third person and keep the sequence, reasons for the change and scope of the decision.",
+    "expectation": "Aim for 360–440 Chinese characters. Give your response a short title if useful.",
+    "model": "石桥站原拟取消晚间接送，将车辆用于白天服务。运营方以三个月的预约量偏少和部分班次上车人数低为依据，夜班居民却担心失去接驳。整理材料的小许随保洁员在旧站实地观察，发现下班时间不固定的乘客常直接到站，而当晚实际六人上车，系统只有两条预约。她由此认识到，预约记录没有覆盖所有需求，却没有把一次观察推及每个晚上。\n\n小许请司机记录实际人数，另查园区交班时刻。资料显示周二、周四客流较稳定，其他几晚波动较大。委员会因此没有选择全停或全部恢复，而按各时段的记录先限期试行四周，保留周二和周四晚班，允许不能使用智能手机者在下午四点前电话登记，并按预约、实际到场与空车分别统计。试行发现两个时段确有需求，但部分未覆盖时段的乘客仍要绕行，预约与实际上车也不完全一致。\n\n复查后，委员会同意将两晚接送和电话登记暂留至冬末，继续记录各渠道上车的乘客和未能乘车的反馈，再决定是否增加晚班或调配车辆。小许保存了试行记录和公告，使后续讨论可以依靠更完整的证据，同时保留尚未解决的问题。",
+    "checklist": [
+      "Identify the initial decision, its evidence and the people it missed.",
+      "Keep the on-site check, the pilot criteria and the observed results in order.",
+      "Preserve the final schedule, the telephone option and the end-of-winter review.",
+      "Use an objective third-person account without copying entire sentences or adding a new proposal."
+    ],
+    "source": "城南的石桥站离工业园出口不远。白天，园区有数条公交线路，晚上九点以后，只剩一辆开往地铁终点站的小车。入冬前，运营方准备取消这趟车。他们说，新系统运行三个月以来，晚间预约一直不多，司机好几次到站时只接到一两位乘客。节省下来的车辆可以接送白天看病的居民。公告公布后，附近几个夜班小组却陆续打来电话，请车站别马上停运。\n\n负责整理材料的小许起初以为来电只是出于习惯。她查看了系统的预约明细，星期一和星期三确实很少有人预订。直到一位厂里的保洁员带她在旧站牌旁等了一晚，她才发现，许多人下班时间不固定，来不及在系统规定的时间内预约。他们平常看门口的纸质时刻表，有车就上，没有车就合伙走到更远的站点。那天她一共看到六个人上车，而系统里只有两条预约记录。两条记录并不错误，错误在于她把它们当成全部需要接送的人。\n\n小许没有据此认定每天都有同样多的人。第二天她请司机保留实际到站人数，也让工业园不同小组提供下班和交接的时间。第一周的记录显示，星期二和星期四有固定的晚班交接，客流较多；星期一和星期三的需要不稳定，有时一辆车几乎空着开走。司机还提醒，在刚公布可能停运的那几天，有些居民担心坐不上车，提前在系统里重复登记后又自行离开。因此，既不能只看预约条数，也不能把第一次的现场观察无限扩大。\n\n到了复会时，有人主张立刻保留原来所有班次，也有人仍建议全部取消。小许把不同晚间时段的记录分开，每张表都同时写预约人数、实际上车人数和空车次数。她说，周二和周四的需求较稳定，但一次性决定长期安排仍太早。在司机排班不变的前提下，运营方先试行四周：周二和周四保留晚间小车，其他晚上暂不安排，任何原本需要接送的人都可以告诉车站自己在哪个时段没有替代路线。车站还允许没有智能手机的人在下午四点以前电话登记，现场上车的乘客仍计入记录。\n\n四周内，两班小车的上车人数没有像最初的预约资料显示得那么少。电话登记帮助一些乘客提前说明需求，不过少数人因为下班时间变化，还是到了现场才知道自己能不能赶上。工作人员于是继续记录两类实际到场的人，没有把电话和网上预约相加后直接当成乘车人数。另有两位周三下班的居民说，他们目前只能走到远一点的站点；管理方在公告中保留了这个未解决的问题，没有把试行结果写成所有人的困难已经消失。\n\n月底复查时，委员会同意把周二和周四的晚间安排暂时保留到冬末，电话登记也继续。冬末再把预约、到场、空车和未能乘车的反馈放在一起看，决定是否增加一晚或调配车辆。小许在总结中写道，试行纠正了最初统计范围的缺点，也给了车站一个新的判断依据，但它并没有证明所有旧班次都该恢复。她把表格和公告一起存档，希望下一次会议的讨论能从记录出发，而不必在“全部恢复”和“全部取消”之间匆忙作决定。",
+    "timeLimits": {
+      "readingSeconds": 600,
+      "writingSeconds": 2100
+    }
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l40-q1",
+      "prompt": "What first made the booking figures unreliable as a proxy for demand?",
+      "options": [
+        {
+          "text": "登记系统已经包含每一次步行经过。",
+          "explanation": "It recorded bookings only."
+        },
+        {
+          "text": "所有乘客都预订却没有到场。",
+          "explanation": "The mismatch involves unrecorded riders."
+        },
+        {
+          "text": "现场候车者没有被计入。",
+          "explanation": "Omitting walk-ins left part of demand unseen."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l40-q2",
+      "prompt": "What did the committee do after checking?",
+      "options": [
+        {
+          "text": "只改站牌颜色。",
+          "explanation": "The change concerns service and registration."
+        },
+        {
+          "text": "保留两个时段并设电话登记。",
+          "explanation": "The result addresses both schedule and access."
+        },
+        {
+          "text": "永久恢复所有旧班次。",
+          "explanation": "The agreement was partial and temporary."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l40-q3",
+      "prompt": "What should a summary say about the future?",
+      "options": [
+        {
+          "text": "冬末将复查，再决定是否调整。",
+          "explanation": "It keeps the pending decision visible."
+        },
+        {
+          "text": "冬末一定会增加所有班次。",
+          "explanation": "No such outcome is known."
+        },
+        {
+          "text": "冬末不必再收集任何记录。",
+          "explanation": "The review will use them."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 2,
+  "number": 8,
+  "slug": "hsk5-a-schedule-with-room",
+  "title": "A schedule with room",
+  "chinese": "给进度留点余地",
+  "pinyin": "gěi jìn dù liú diǎn yú dì",
+  "subtitle": "Read a revised schedule and protect time for dependencies.",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 安排 from 处理.",
+    "Recognize the difference between 赶紧 and 抓紧.",
+    "Write a schedule update showing a dependency and a fallback."
+  ],
+  "words": [
+    {
+      "hanzi": "安排",
+      "pinyin": "ān pái",
+      "meaning": "arrange; plan",
+      "hint": "安排时间",
+      "example": {
+        "zh": "我把校对安排在周三上午。",
+        "en": "I scheduled proofreading for Wednesday morning.",
+        "pinyin": "wǒ bǎ jiào duì ān pái zài zhōu sān shàng wǔ。"
+      }
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔ lǐ",
+      "meaning": "deal with; process",
+      "hint": "处理问题",
+      "example": {
+        "zh": "如果材料有问题，由编辑处理。",
+        "en": "If there is a problem with the material, the editor will handle it.",
+        "pinyin": "rú guǒ cái liào yǒu wèn tí， yóu biān jí chǔ lǐ。"
+      }
+    },
+    {
+      "hanzi": "赶紧",
+      "pinyin": "gǎn jǐn",
+      "meaning": "hurry up and act",
+      "hint": "赶紧确认",
+      "example": {
+        "zh": "车马上要开了，我们得赶紧上车。",
+        "en": "The bus is about to leave. We need to get on right away.",
+        "pinyin": "chē mǎ shàng yào kāi le， wǒ men dé gǎn jǐn shàng chē。"
+      }
+    },
+    {
+      "hanzi": "抓紧",
+      "pinyin": "zhuā jǐn",
+      "meaning": "make good use of time; act promptly",
+      "hint": "抓紧时间",
+      "example": {
+        "zh": "趁资料还齐全，大家抓紧时间完成校对。",
+        "en": "While all the materials are available, everyone should make good use of the time and finish proofreading.",
+        "pinyin": "chèn zī liào hái qí quán， dà jiā zhuā jǐn shí jiān wán chéng jiào duì。"
+      }
+    },
+    {
+      "hanzi": "恢复",
+      "pinyin": "huī fù",
+      "meaning": "resume; restore",
+      "hint": "恢复工作",
+      "example": {
+        "zh": "系统恢复以后，我们再上传文件。",
+        "en": "We will upload the file once the system is back.",
+        "pinyin": "xì tǒng huī fù yǐ hòu， wǒ men zài shàng chuán wén jiàn。"
+      }
+    },
+    {
+      "hanzi": "针对",
+      "pinyin": "zhēn duì",
+      "meaning": "address; target",
+      "hint": "针对问题",
+      "example": {
+        "zh": "针对这次延误，我们准备提前确认名单。",
+        "en": "To address this delay, we plan to confirm the list sooner.",
+        "pinyin": "zhēn duì zhè cì yán wù， wǒ men zhǔn bèi tí qián què rèn míng dān。"
+      }
+    },
+    {
+      "hanzi": "耽误",
+      "pinyin": "dān wu",
+      "meaning": "delay; hold up",
+      "hint": "耽误进度",
+      "example": {
+        "zh": "缺少签字可能耽误印刷进度。",
+        "en": "A missing signature may delay printing.",
+        "pinyin": "quē shǎo qiān zì kě néng dān wù yìn shuā jìn dù。"
+      }
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "què rèn",
+      "meaning": "confirm",
+      "hint": "确认时间",
+      "example": {
+        "zh": "请在周二上午确认交货时间。",
+        "en": "Please confirm the delivery time Tuesday morning.",
+        "pinyin": "qǐng zài zhōu èr shàng wǔ què rèn jiāo huò shí jiān。"
+      }
+    },
+    {
+      "hanzi": "紧急",
+      "pinyin": "jǐn jí",
+      "meaning": "urgent",
+      "hint": "紧急情况",
+      "example": {
+        "zh": "紧急情况可以直接打电话联系。",
+        "en": "In urgent cases, call directly.",
+        "pinyin": "jǐn jí qíng kuàng kě yǐ zhí jiē dǎ diàn huà lián xì。"
+      }
+    },
+    {
+      "hanzi": "临时",
+      "pinyin": "lín shí",
+      "meaning": "temporary; at short notice",
+      "hint": "临时修改",
+      "example": {
+        "zh": "主办方临时修改了报名日期。",
+        "en": "The organizer changed the sign-up date at short notice.",
+        "pinyin": "zhǔ bàn fāng lín shí xiū gǎi le bào míng rì qī。"
+      }
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàng mù",
+      "meaning": "project; item",
+      "hint": "负责项目",
+      "example": {
+        "zh": "她负责这个社区宣传项目。",
+        "en": "She is in charge of this community outreach project.",
+        "pinyin": "tā fù zé zhè ge shè qū xuān chuán xiàng mù。"
+      }
+    },
+    {
+      "hanzi": "阶段",
+      "pinyin": "jiē duàn",
+      "meaning": "phase; stage",
+      "hint": "审核阶段",
+      "example": {
+        "zh": "审核阶段结束后才能印刷。",
+        "en": "Printing can begin after the review phase ends.",
+        "pinyin": "shěn hé jiē duàn jié shù hòu cái néng yìn shuā。"
+      }
+    },
+    {
+      "hanzi": "日程",
+      "pinyin": "rì chéng",
+      "meaning": "schedule",
+      "hint": "调整日程",
+      "example": {
+        "zh": "接到通知后，她及时调整了日程。",
+        "en": "She adjusted her schedule promptly after receiving the notice.",
+        "pinyin": "jiē dào tōng zhī hòu， tā jí shí diào zhěng le rì chéng。"
+      }
+    },
+    {
+      "hanzi": "原则",
+      "pinyin": "yuán zé",
+      "meaning": "principle",
+      "hint": "基本原则",
+      "example": {
+        "zh": "先核对后印刷是我们的基本原则。",
+        "en": "Our basic rule is to check before printing.",
+        "pinyin": "xiān hé duì hòu yìn shuā shì wǒ men de jī běn yuán zé。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a revised schedule and protect time for dependencies.",
+      "lines": [
+        {
+          "chinese": "名单还没确认，今天能把手册交去印刷吗？",
+          "english": "The list hasn’t been confirmed. Can we send the booklet to print today?",
+          "pinyin": "míng dān hái méi què rèn， jīn tiān néng bǎ shǒu cè jiāo qù yìn shuā ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先别交。名字印错了，后面就很难改。",
+          "english": "Hold off. Once a name is printed incorrectly, it will be difficult to fix.",
+          "pinyin": "xiān bié jiāo。 míng zì yìn cuò le， hòu miàn jiù hěn nán gǎi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那现在已经能做什么？",
+          "english": "What can we work on now?",
+          "pinyin": "nà xiàn zài yǐ jīng néng zuò shén me？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "抓紧把不涉及名单的两页校对完。",
+          "english": "Make good use of the time and proofread the two pages without names.",
+          "pinyin": "zhuā jǐn bǎ bú shè jí míng dān de liǎng yè jiào duì wán。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果周三还没有确认消息呢？",
+          "english": "What if we still have no confirmation on Wednesday?",
+          "pinyin": "rú guǒ zhōu sān hái méi yǒu què rèn xiāo xī ne？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先通知印刷方把交稿时间移到周四下午。",
+          "english": "Ask the printer to move the handover to Thursday afternoon.",
+          "pinyin": "xiān tōng zhī yìn shuā fāng bǎ jiāo gǎo shí jiān yí dào zhōu sì xià wǔ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Keep the hard-to-reverse step last",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "活动手册原定周三上午送印。周二，负责人发现名单中还有两个人没有确认姓名。她没有要求整个小组停下来，而是把不涉及名单的页先交给同事校对，同时联系两位参与者。",
+          "english": "The event booklet was due to go to print Wednesday morning. On Tuesday the coordinator found two participants had yet to confirm their names. She kept the team working on pages without names and contacted the two participants.",
+          "pinyin": "huó dòng shǒu cè yuán dìng zhōu sān shàng wǔ sòng yìn。 zhōu èr， fù zé rén fā xiàn míng dān zhōng hái yǒu liǎng gè rén méi yǒu què rèn xìng míng。 tā méi yǒu yāo qiú zhěng gè xiǎo zǔ tíng xià lái， ér shì bǎ bú shè jí míng dān de yè xiān jiāo gěi tóng shì jiào duì， tóng shí lián xì liǎng wèi cān yù zhě。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "到了周三上午，两位参与者都回复了。负责人核对后才把完整文件交给印刷方。她也把周四下午留作备用时段，以便下次遇到类似情况时可以先完成可独立进行的工作。",
+          "english": "By Wednesday morning both participants had replied. The coordinator checked the names before sending the full file to the printer. She also kept Thursday afternoon as a backup for any recurrence, letting the team first finish work that can proceed independently.",
+          "pinyin": "dào le zhōu sān shàng wǔ， liǎng wèi cān yù zhě dōu huí fù le。 fù zé rén hé duì hòu cái bǎ wán zhěng wén jiàn jiāo gěi yìn shuā fāng。 tā yě bǎ zhōu sì xià wǔ liú zuò bèi yòng shí duàn， yǐ biàn xià cì yù dào lèi sì qíng kuàng shí kě yǐ xiān wán chéng kě dú lì jìn xíng de gōng zuò。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l8-g1",
+      "title": "安排 and 处理",
+      "formula": "安排 + time, work or people / 处理 + issue or material",
+      "summary": "安排 puts things in order before work happens. 处理 describes handling the issue or work itself.",
+      "examples": [
+        {
+          "zh": "我把校对安排在周三上午。",
+          "en": "I scheduled proofreading for Wednesday morning.",
+          "pinyin": "wǒ bǎ jiào duì ān pái zài zhōu sān shàng wǔ。"
+        },
+        {
+          "zh": "如果材料有问题，由编辑处理。",
+          "en": "If there is a problem with the material, the editor will handle it.",
+          "pinyin": "rú guǒ cái liào yǒu wèn tí， yóu biān jí chǔ lǐ。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l8-g2",
+      "title": "赶紧 and 抓紧",
+      "formula": "赶紧 + immediate action / 抓紧时间 + work",
+      "summary": "赶紧 often calls for an immediate response. 抓紧 emphasizes using a limited window well.",
+      "examples": [
+        {
+          "zh": "车马上要开了，我们得赶紧上车。",
+          "en": "The bus is about to leave. We need to get on right away.",
+          "pinyin": "chē mǎ shàng yào kāi le， wǒ men dé gǎn jǐn shàng chē。"
+        },
+        {
+          "zh": "趁资料还齐全，大家抓紧时间完成校对。",
+          "en": "While all the materials are available, everyone should make good use of the time and finish proofreading.",
+          "pinyin": "chèn zī liào hái qí quán， dà jiā zhuā jǐn shí jiān wán chéng jiào duì。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l8-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Only after review ends can printing start.",
+      "tokens": [
+        {
+          "zh": "结束后",
+          "pinyin": "jié shù hòu"
+        },
+        {
+          "zh": "能",
+          "pinyin": "néng"
+        },
+        {
+          "zh": "审核阶段",
+          "pinyin": "shěn hé jiē duàn"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "印刷。",
+          "pinyin": "yìn shuā。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "才 signals that printing must wait for review."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l8-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Tell colleagues to use the remaining time for proofreading.",
+      "sentenceBefore": "还有半小时，请大家",
+      "sentenceAfter": "时间把这一页校对完。",
+      "options": [
+        {
+          "text": "处理",
+          "explanation": "处理时间 does not give this instruction."
+        },
+        {
+          "text": "抓紧",
+          "explanation": "抓紧时间 means make good use of the time."
+        },
+        {
+          "text": "恢复",
+          "explanation": "恢复时间 has a different meaning."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l8-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What needs confirmation before printing?",
+      "audioText": "照片已经校对了，等两位参与者确认姓名后才可以送印。",
+      "options": [
+        {
+          "text": "两位参与者的姓名",
+          "explanation": "Names are the outstanding dependency."
+        },
+        {
+          "text": "照片的大小",
+          "explanation": "The photos have already been checked."
+        },
+        {
+          "text": "活动的地点",
+          "explanation": "The venue is not mentioned."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l8-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Move independent work forward while waiting.",
+      "speakerLine": "名单还没确认，小组是不是只能等？",
+      "options": [
+        {
+          "text": "直接把没核实的名字印上去。",
+          "explanation": "Printing makes mistakes difficult to reverse."
+        },
+        {
+          "text": "现在就取消整本手册。",
+          "explanation": "Most of the work can still proceed."
+        },
+        {
+          "text": "可以先校对不涉及名单的页，名单确认后再合并。",
+          "explanation": "This keeps reversible work moving."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write an update for the booklet team. Say what can proceed today, what must wait and when to use the backup slot.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "今天先校对不涉及名单的两页。两位参与者的姓名还没有确认，完整文件暂时不能送印。如果周三上午仍没有收到回复，请联系印刷方，把交稿时间改到周四下午。收到回复后由我核对并通知大家。",
+    "checklist": [
+      "Identify the independent work.",
+      "Keep printing dependent on confirmed names.",
+      "Give a trigger and a time for the fallback."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l8-q1",
+      "prompt": "Which work continued first?",
+      "options": [
+        {
+          "text": "删除参与者的姓名。",
+          "explanation": "She sought confirmation instead."
+        },
+        {
+          "text": "校对不涉及名单的页。",
+          "explanation": "Those pages were independent of the outstanding names."
+        },
+        {
+          "text": "印刷全部手册。",
+          "explanation": "The coordinator waited to release the full document."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l8-q2",
+      "prompt": "What was Thursday afternoon reserved for?",
+      "options": [
+        {
+          "text": "确认迟到时作为备用交稿时段。",
+          "explanation": "The later window provides a fallback."
+        },
+        {
+          "text": "重新组织活动。",
+          "explanation": "There was no plan to change the event."
+        },
+        {
+          "text": "让同事不再校对。",
+          "explanation": "Proofreading continued."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l8-q3",
+      "prompt": "When was the printer given the complete file?",
+      "options": [
+        {
+          "text": "负责人发出第一封邮件之前。",
+          "explanation": "The outstanding names had not been checked."
+        },
+        {
+          "text": "活动当天晚上。",
+          "explanation": "The account says the names were resolved Wednesday morning."
+        },
+        {
+          "text": "参与者回复并经负责人核对之后。",
+          "explanation": "Both confirmation and checking preceded release."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

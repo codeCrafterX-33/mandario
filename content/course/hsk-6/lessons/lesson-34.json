@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 9,
+  "number": 34,
+  "slug": "hsk6-negotiation-after-a-setback",
+  "title": "Negotiation after a setback",
+  "chinese": "受挫之后怎么继续谈",
+  "pinyin": "shòu cuò zhī hòu zěn me jì xù tán",
+  "subtitle": "Trace how a mediator helps people move from competing demands to a trial.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 僵局、缓和 and 斡旋.",
+    "Read which terms a private disagreement leaves unresolved.",
+    "Summarize a partial agreement without converting it into a full settlement."
+  ],
+  "words": [
+    {
+      "hanzi": "僵局",
+      "pinyin": "jiāng jú",
+      "meaning": "deadlock",
+      "hint": "打破僵局",
+      "example": {
+        "zh": "两组都不愿改变方案，谈判陷入僵局。",
+        "en": "Neither group would change its plan, and the talks stalled.",
+        "pinyin": "liǎng zǔ dōu bú yuàn gǎi biàn fāng àn， tán pàn xiàn rù jiāng jú。"
+      }
+    },
+    {
+      "hanzi": "缓和",
+      "pinyin": "huǎn hé",
+      "meaning": "ease tension or conflict",
+      "hint": "缓和紧张关系",
+      "example": {
+        "zh": "共同核对场地记录后，双方关系有所缓和。",
+        "en": "Checking venue records together eased relations.",
+        "pinyin": "gòng tóng hé duì chǎng dì jì lù hòu， shuāng fāng guān xì yǒu suǒ huǎn hé。"
+      }
+    },
+    {
+      "hanzi": "斡旋",
+      "pinyin": "wò xuán",
+      "meaning": "mediate; work between disputing parties",
+      "hint": "由第三方斡旋",
+      "example": {
+        "zh": "社区服务员在两个小组之间斡旋。",
+        "en": "The community worker mediated between the groups.",
+        "pinyin": "shè qū fú wù yuán zài liǎng gè xiǎo zǔ zhī jiān wò xuán。"
+      }
+    },
+    {
+      "hanzi": "搁置",
+      "pinyin": "gē zhì",
+      "meaning": "shelve; set aside for now",
+      "hint": "暂时搁置争议",
+      "example": {
+        "zh": "双方同意暂时搁置费用分摊的争议。",
+        "en": "The parties agreed to put the cost-sharing dispute aside temporarily.",
+        "pinyin": "shuāng fāng tóng yì zàn shí gē zhì fèi yòng fēn tān de zhēng yì。"
+      }
+    },
+    {
+      "hanzi": "妥协",
+      "pinyin": "tuǒ xié",
+      "meaning": "compromise",
+      "hint": "达成妥协",
+      "example": {
+        "zh": "两组在使用时段上达成妥协。",
+        "en": "The groups compromised on the time slots.",
+        "pinyin": "liǎng zǔ zài shǐ yòng shí duàn shàng dá chéng tuǒ xié。"
+      }
+    },
+    {
+      "hanzi": "让步",
+      "pinyin": "ràng bù",
+      "meaning": "give ground; concede",
+      "hint": "作出让步",
+      "example": {
+        "zh": "读书组同意在结束时间上作出让步。",
+        "en": "The reading group made a concession on the finishing time.",
+        "pinyin": "dú shū zǔ tóng yì zài jié shù shí jiān shàng zuò chū ràng bù。"
+      }
+    },
+    {
+      "hanzi": "底线",
+      "pinyin": "dǐ xiàn",
+      "meaning": "firm limit; bottom line",
+      "hint": "提出底线",
+      "example": {
+        "zh": "乐队的底线是需要一段不受打扰的排练时间。",
+        "en": "The band’s minimum requirement was an uninterrupted rehearsal slot.",
+        "pinyin": "yuè duì de dǐ xiàn shì xū yào yí duàn bú shòu dǎ rǎo de pái liàn shí jiān。"
+      }
+    },
+    {
+      "hanzi": "分歧",
+      "pinyin": "fēn qí",
+      "meaning": "difference in position",
+      "hint": "保留分歧",
+      "example": {
+        "zh": "双方在费用问题上仍有分歧。",
+        "en": "They still disagree on costs.",
+        "pinyin": "shuāng fāng zài fèi yòng wèn tí shàng réng yǒu fēn qí。"
+      }
+    },
+    {
+      "hanzi": "议程",
+      "pinyin": "yì chéng",
+      "meaning": "agenda",
+      "hint": "重新安排议程",
+      "example": {
+        "zh": "主持人把容易达成一致的事项调到议程前面。",
+        "en": "The facilitator moved easier items to the start of the agenda.",
+        "pinyin": "zhǔ chí rén bǎ róng yì dá chéng yí zhì de shì xiàng tiáo dào yì chéng qián miàn。"
+      }
+    },
+    {
+      "hanzi": "落实",
+      "pinyin": "luò shí",
+      "meaning": "implement; make arrangements definite",
+      "hint": "落实时间",
+      "example": {
+        "zh": "具体试用时间还需要落实。",
+        "en": "The exact trial schedule still needs to be fixed.",
+        "pinyin": "jù tǐ shì yòng shí jiān hái xū yào luò shí。"
+      }
+    },
+    {
+      "hanzi": "反馈",
+      "pinyin": "fǎn kuì",
+      "meaning": "report back; feedback",
+      "hint": "试行反馈",
+      "example": {
+        "zh": "调解员将在月底收集双方的试行反馈。",
+        "en": "The mediator will collect feedback from both groups at month end.",
+        "pinyin": "tiáo jiě yuán jiāng zài yuè dǐ shōu jí shuāng fāng de shì xíng fǎn kuì。"
+      }
+    },
+    {
+      "hanzi": "僵持",
+      "pinyin": "jiāng chí",
+      "meaning": "remain locked in conflict",
+      "hint": "继续僵持",
+      "example": {
+        "zh": "重提前两次的要求只会让双方继续僵持。",
+        "en": "Repeating the original demands will keep both sides stuck.",
+        "pinyin": "chóng tí qián liǎng cì de yāo qiú zhī huì ràng shuāng fāng jì xù jiāng chí。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Trace how a mediator helps people move from competing demands to a trial.",
+      "lines": [
+        {
+          "chinese": "乐队和读书组都要星期五晚上，已经谈了两次还没结果。",
+          "english": "The band and reading group both want Friday night. Two talks have gone nowhere.",
+          "pinyin": "lè duì hé dú shū zǔ dōu yào xīng qī wǔ wǎn shàng， yǐ jīng tán le liǎng cì hái méi jié guǒ。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先听听双方不能放弃什么，而不是让他们重复完整方案。",
+          "english": "Ask what each group cannot give up rather than having them repeat their whole proposal.",
+          "pinyin": "xiān tīng tīng shuāng fāng bù néng fàng qì shén me， ér bú shì ràng tā men chóng fù wán zhěng fāng àn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "乐队需要连续一小时，读书组只要求八点前能结束。",
+          "english": "The band needs one uninterrupted hour. The reading group only needs to finish before eight.",
+          "pinyin": "yuè duì xū yào lián xù yì xiǎo shí， dú shū zǔ zhī yāo qiú bā diǎn qián néng jié shù。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果一组先用小房间，另一组后用大厅，是否可以先试？",
+          "english": "Could one start in the small room and the other take the hall later as a trial?",
+          "pinyin": "rú guǒ yì zǔ xiān yòng xiǎo fáng jiān， lìng yì zǔ hòu yòng dà tīng， shì fǒu kě yǐ xiān shì？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "时间有办法，费用怎么分还没一致。",
+          "english": "Timing is workable, but costs are unresolved.",
+          "pinyin": "shí jiān yǒu bàn fǎ， fèi yòng zěn me fēn hái méi yí zhì。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那就先约定时段，费用列为下一次的议程。",
+          "english": "Agree on the slots first and put costs on the next agenda.",
+          "pinyin": "nà jiù xiān yuē dìng shí duàn， fèi yòng liè wèi xià yí cì de yì chéng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A partial agreement restarts the talks",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区大厅的排练组和读书组争用周五夜间时段。两次会议中，双方都坚持原有排班，谈判陷入僵局。协调员分别询问他们最不能放弃的条件。她发现排练组需要连续一小时，读书组主要在乎八点前结束，双方并非一定要始终使用同一间房。",
+          "english": "A rehearsal group and a reading group competed for Friday night at the community hall. Both stuck to their existing plans in two meetings, and talks stalled. A coordinator asked each group what it could not give up. The rehearsal group needed one continuous hour, the reading group wanted to finish before eight, and neither needed the same room the entire evening.",
+          "pinyin": "shè qū dà tīng de pái liàn zǔ hé dú shū zǔ zhēng yòng zhōu wǔ yè jiān shí duàn。 liǎng cì huì yì zhōng， shuāng fāng dōu jiān chí yuán yǒu pái bān， tán pàn xiàn rù jiāng jú。 xié tiáo yuán fēn bié xún wèn tā men zuì bù néng fàng qì de tiáo jiàn。 tā fā xiàn pái liàn zǔ xū yào lián xù yì xiǎo shí， dú shū zǔ zhǔ yào zài hū bā diǎn qián jié shù， shuāng fāng bìng fēi yí dìng yào shǐ zhōng shǐ yòng tóng yì jiān fáng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "第三次会议先讨论空间和时间，试行读书组先用小房间、排练组随后用大厅。双方暂时搁置额外管理费由谁承担的问题，并约定月底根据出席和使用记录继续商量。",
+          "english": "The third meeting addressed space and timing first. The reading group would try using the small room early and the rehearsal group would use the hall afterward. They set aside the question of extra management fees and scheduled another discussion based on attendance and usage records at month end.",
+          "pinyin": "dì sān cì huì yì xiān tǎo lùn kōng jiān hé shí jiān， shì xíng dú shū zǔ xiān yòng xiǎo fáng jiān、 pái liàn zǔ suí hòu yòng dà tīng。 shuāng fāng zàn shí gē zhì é wài guǎn lǐ fèi yóu shuí chéng dān de wèn tí， bìng yuē dìng yuè dǐ gēn jù chū xí hé shǐ yòng jì lù jì xù shāng liáng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l34-g1",
+      "title": "僵局、缓和 and 斡旋",
+      "formula": "陷入僵局 / 缓和关系 / 第三方斡旋",
+      "summary": "僵局 names an impasse. 缓和 describes reduced tension without necessarily reaching agreement. 斡旋 is the work of someone mediating between positions.",
+      "examples": [
+        {
+          "zh": "两组都不愿改变方案，谈判陷入僵局。",
+          "en": "Neither group would change its plan, and the talks stalled.",
+          "pinyin": "liǎng zǔ dōu bú yuàn gǎi biàn fāng àn， tán pàn xiàn rù jiāng jú。"
+        },
+        {
+          "zh": "共同核对场地记录后，双方关系有所缓和。",
+          "en": "Checking venue records together eased relations.",
+          "pinyin": "gòng tóng hé duì chǎng dì jì lù hòu， shuāng fāng guān xì yǒu suǒ huǎn hé。"
+        },
+        {
+          "zh": "社区服务员在两个小组之间斡旋。",
+          "en": "The community worker mediated between the groups.",
+          "pinyin": "shè qū fú wù yuán zài liǎng gè xiǎo zǔ zhī jiān wò xuán。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l34-g2",
+      "title": "Record a partial accord",
+      "formula": "先就…达成安排 / 暂时搁置 + unresolved matter",
+      "summary": "A workable first step may resolve one issue while leaving another open. State both to avoid presenting a pilot as a final settlement.",
+      "examples": [
+        {
+          "zh": "那就先约定时段，费用列为下一次的议程。",
+          "en": "Agree on the slots first and put costs on the next agenda.",
+          "pinyin": "nà jiù xiān yuē dìng shí duàn， fèi yòng liè wèi xià yí cì de yì chéng。"
+        },
+        {
+          "zh": "第三次会议先讨论空间和时间，试行读书组先用小房间、排练组随后用大厅。双方暂时搁置额外管理费由谁承担的问题，并约定月底根据出席和使用记录继续商量。",
+          "en": "The third meeting addressed space and timing first. The reading group would try using the small room early and the rehearsal group would use the hall afterward. They set aside the question of extra management fees and scheduled another discussion based on attendance and usage records at month end.",
+          "pinyin": "dì sān cì huì yì xiān tǎo lùn kōng jiān hé shí jiān， shì xíng dú shū zǔ xiān yòng xiǎo fáng jiān、 pái liàn zǔ suí hòu yòng dà tīng。 shuāng fāng zàn shí gē zhì é wài guǎn lǐ fèi yóu shuí chéng dān de wèn tí， bìng yuē dìng yuè dǐ gēn jù chū xí hé shǐ yòng jì lù jì xù shāng liáng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l34-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "They agreed to set the dispute about sharing fees aside for now.",
+      "tokens": [
+        {
+          "zh": "同意",
+          "pinyin": "tóng yì"
+        },
+        {
+          "zh": "费用分摊的",
+          "pinyin": "fèi yòng fēn tān de"
+        },
+        {
+          "zh": "双方",
+          "pinyin": "shuāng fāng"
+        },
+        {
+          "zh": "暂时搁置",
+          "pinyin": "zàn shí gē zhì"
+        },
+        {
+          "zh": "争议。",
+          "pinyin": "zhēng yì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "暂时 leaves the matter open for another meeting."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l34-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the term for what the community worker did between the two groups.",
+      "sentenceBefore": "两组自己谈不下去，请社区服务员从中",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "僵局",
+          "explanation": "A deadlock is a situation, not an action the coordinator takes."
+        },
+        {
+          "text": "继续僵持",
+          "explanation": "That describes the groups staying stuck."
+        },
+        {
+          "text": "斡旋",
+          "explanation": "A third party worked between parties."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l34-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which question will be discussed later?",
+      "audioText": "时间基本能排开，额外管理费由谁承担还得下次讨论。",
+      "options": [
+        {
+          "text": "是否还有其他小组",
+          "explanation": "No further group is mentioned."
+        },
+        {
+          "text": "额外管理费由谁承担",
+          "explanation": "The cost issue remains open."
+        },
+        {
+          "text": "周五是否有人使用",
+          "explanation": "Both groups want Friday."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l34-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Report the partial agreement accurately.",
+      "speakerLine": "既然时段谈妥，是不是所有争议都解决了？",
+      "options": [
+        {
+          "text": "使用时间可以先试，管理费的分配还要再讨论。",
+          "explanation": "It separates a first step from an unsettled issue."
+        },
+        {
+          "text": "是的，双方对费用承担已经一致。",
+          "explanation": "They set this part aside."
+        },
+        {
+          "text": "不是，两组就任何事情都没有进展。",
+          "explanation": "They reached a time arrangement."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the cause of the impasse, the needs the mediator uncovered, the immediate trial and the unresolved fee question.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "两个小组争用周五晚同一场地，两次会议未果。协调员分别确认，排练组需要连续一小时，读书组主要希望八点前结束。双方因此先试行读书组用小房间、排练组后用大厅。额外管理费如何分担暂时搁置，月底将结合出席和场地使用记录继续磋商。",
+    "checklist": [
+      "Name the competing positions and underlying needs.",
+      "Explain the space and time compromise.",
+      "Leave fees open and identify the review evidence."
+    ],
+    "source": "社区大厅的排练组和读书组争用周五夜间时段。两次会议中，双方都坚持原有排班，谈判陷入僵局。协调员分别询问他们最不能放弃的条件。她发现排练组需要连续一小时，读书组主要在乎八点前结束，双方并非一定要始终使用同一间房。\n\n第三次会议先讨论空间和时间，试行读书组先用小房间、排练组随后用大厅。双方暂时搁置额外管理费由谁承担的问题，并约定月底根据出席和使用记录继续商量。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l34-q1",
+      "prompt": "What helped break the deadlock?",
+      "options": [
+        {
+          "text": "让两组完全停止交流。",
+          "explanation": "The mediator reopened discussion."
+        },
+        {
+          "text": "要求两组在同一房间同时活动。",
+          "explanation": "Different rooms were used."
+        },
+        {
+          "text": "区分各组不可放弃的条件，而不是坚持整套原方案。",
+          "explanation": "The constraints turned out to leave room for a trial."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l34-q2",
+      "prompt": "What did the groups try?",
+      "options": [
+        {
+          "text": "两组同时在大厅活动。",
+          "explanation": "The trial staggered use."
+        },
+        {
+          "text": "读书组先用小房间，排练组随后使用大厅。",
+          "explanation": "This separates rooms and times."
+        },
+        {
+          "text": "轮流整个星期都不用场地。",
+          "explanation": "There was a Friday arrangement."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l34-q3",
+      "prompt": "What did they agree to review later?",
+      "options": [
+        {
+          "text": "依据出席和使用记录再谈费用。",
+          "explanation": "Evidence will support a later decision."
+        },
+        {
+          "text": "已确定的永久收费标准。",
+          "explanation": "There is no permanent cost agreement."
+        },
+        {
+          "text": "双方成员的家庭安排。",
+          "explanation": "The records concern use of space."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

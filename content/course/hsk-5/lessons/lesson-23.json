@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 6,
+  "number": 23,
+  "slug": "hsk5-a-neighbourhood-after-rain",
+  "title": "A neighbourhood after rain",
+  "chinese": "雨后怎样恢复出行",
+  "pinyin": "yǔ hòu zěn yàng huī fù chū xíng",
+  "subtitle": "Read a road closure update and explain how limited access can return before normal service.",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 恢复 from 维持.",
+    "Use 采取措施 to describe concrete action.",
+    "Write an update that names an interim route and a reopening condition."
+  ],
+  "words": [
+    {
+      "hanzi": "恢复",
+      "pinyin": "huī fù",
+      "meaning": "restore; resume",
+      "hint": "恢复通行",
+      "example": {
+        "zh": "检查结束后，这条路将恢复通行。",
+        "en": "The road will reopen once inspections finish.",
+        "pinyin": "jiǎn chá jié shù hòu， zhè tiáo lù jiāng huī fù tōng xíng。"
+      }
+    },
+    {
+      "hanzi": "维持",
+      "pinyin": "wéi chí",
+      "meaning": "maintain; keep in effect",
+      "hint": "维持秩序",
+      "example": {
+        "zh": "工作人员在车站维持候车秩序。",
+        "en": "Staff maintain order among people waiting at the stop.",
+        "pinyin": "gōng zuò rén yuán zài chē zhàn wéi chí hòu chē zhì xù。"
+      }
+    },
+    {
+      "hanzi": "采取",
+      "pinyin": "cǎi qǔ",
+      "meaning": "take or adopt",
+      "hint": "采取措施",
+      "example": {
+        "zh": "管理方采取措施保护受影响的居民。",
+        "en": "Management took measures to protect affected residents.",
+        "pinyin": "guǎn lǐ fāng cǎi qǔ cuò shī bǎo hù shòu yǐng xiǎng de jū mín。"
+      }
+    },
+    {
+      "hanzi": "措施",
+      "pinyin": "cuò shī",
+      "meaning": "measure; action taken",
+      "hint": "临时措施",
+      "example": {
+        "zh": "开设临时站点是一项过渡措施。",
+        "en": "Setting up a temporary stop is a transitional measure.",
+        "pinyin": "kāi shè lín shí zhàn diǎn shì yí xiàng guò dù cuò shī。"
+      }
+    },
+    {
+      "hanzi": "积水",
+      "pinyin": "jī shuǐ",
+      "meaning": "standing water; pool",
+      "hint": "路面积水",
+      "example": {
+        "zh": "昨晚暴雨导致路面积水。",
+        "en": "Last night’s downpour left standing water on the road.",
+        "pinyin": "zuó wǎn bào yǔ dǎo zhì lù miàn jī shuǐ。"
+      }
+    },
+    {
+      "hanzi": "堵塞",
+      "pinyin": "dǔ sè",
+      "meaning": "block; obstruct",
+      "hint": "水沟堵塞",
+      "example": {
+        "zh": "树叶堆在一起，造成了水沟堵塞。",
+        "en": "Piled-up leaves blocked the drain.",
+        "pinyin": "shù yè duī zài yì qǐ， zào chéng le shuǐ gōu dǔ sè。"
+      }
+    },
+    {
+      "hanzi": "路段",
+      "pinyin": "lù duàn",
+      "meaning": "stretch of road",
+      "hint": "封闭路段",
+      "example": {
+        "zh": "工作人员在封闭路段两端放了标志。",
+        "en": "Staff put signs at either end of the closed stretch.",
+        "pinyin": "gōng zuò rén yuán zài fēng bì lù duàn liǎng duān fàng le biāo zhì。"
+      }
+    },
+    {
+      "hanzi": "绕行",
+      "pinyin": "rào xíng",
+      "meaning": "take a detour",
+      "hint": "向东绕行",
+      "example": {
+        "zh": "去车站的居民可向东绕行。",
+        "en": "Residents going to the station can detour to the east.",
+        "pinyin": "qù chē zhàn de jū mín kě xiàng dōng rào xíng。"
+      }
+    },
+    {
+      "hanzi": "临时",
+      "pinyin": "lín shí",
+      "meaning": "temporary",
+      "hint": "临时站点",
+      "example": {
+        "zh": "临时站点设在超市门口。",
+        "en": "The temporary stop is outside the supermarket.",
+        "pinyin": "lín shí zhàn diǎn shè zài chāo shì mén kǒu。"
+      }
+    },
+    {
+      "hanzi": "疏通",
+      "pinyin": "shū tōng",
+      "meaning": "clear a blockage",
+      "hint": "疏通排水沟",
+      "example": {
+        "zh": "施工人员正在疏通排水沟。",
+        "en": "The workers are clearing the drainage channel.",
+        "pinyin": "shī gōng rén yuán zhèng zài shū tōng pái shuǐ gōu。"
+      }
+    },
+    {
+      "hanzi": "通知",
+      "pinyin": "tōng zhī",
+      "meaning": "notify; notice",
+      "hint": "发布通知",
+      "example": {
+        "zh": "中心会在下午发布最新通知。",
+        "en": "The center will issue an update in the afternoon.",
+        "pinyin": "zhōng xīn huì zài xià wǔ fā bù zuì xīn tōng zhī。"
+      }
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "què rèn",
+      "meaning": "confirm",
+      "hint": "确认安全",
+      "example": {
+        "zh": "必须确认安全后才能拆除围栏。",
+        "en": "Confirm conditions are safe before removing the barriers.",
+        "pinyin": "bì xū què rèn ān quán hòu cái néng chāi chú wéi lán。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a road closure update and explain how limited access can return before normal service.",
+      "lines": [
+        {
+          "chinese": "雨停了，原来的公交站今天就恢复使用吗？",
+          "english": "The rain has stopped. Will the original stop reopen today?",
+          "pinyin": "yǔ tíng le， yuán lái de gōng jiāo zhàn jīn tiān jiù huī fù shǐ yòng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "还要再检查路面。现在先到超市门口的临时站点等。",
+          "english": "The road still needs inspection. For now, wait at the temporary stop outside the supermarket.",
+          "pinyin": "hái yào zài jiǎn chá lù miàn。 xiàn zài xiān dào chāo shì mén kǒu de lín shí zhàn diǎn děng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那走到超市必须经过积水的地方吗？",
+          "english": "Do we have to pass the standing water to reach the supermarket?",
+          "pinyin": "nà zǒu dào chāo shì bì xū jīng guò jī shuǐ de dì fāng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不用，从路口向东绕行，沿人行道走就到。",
+          "english": "No. Detour east at the junction and follow the sidewalk.",
+          "pinyin": "bú yòng， cóng lù kǒu xiàng dōng rào xíng， yán rén xíng dào zǒu jiù dào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "什么时候会知道公交车改不改回原线？",
+          "english": "When will we know whether buses are going back to the original route?",
+          "pinyin": "shén me shí hòu huì zhī dào gōng jiāo chē gǎi bu gǎi huí yuán xiàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "下午四点更新通知，检查合格才会恢复。",
+          "english": "The notice will update at four. Service will resume only after the road passes inspection.",
+          "pinyin": "xià wǔ sì diǎn gēng xīn tōng zhī， jiǎn chá hé gé cái huì huī fù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Two stages of reopening",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "暴雨后，社区北边一段道路积水，公交车不能停靠原站。管理方没有因为雨停就立即恢复通行，而是先开设临时站点，派人指引居民向东绕行，维持公交服务。维修人员同时疏通排水沟并检查路面。",
+          "english": "After heavy rain, standing water blocked a road in the north of the neighborhood, so buses could not stop at the usual location. Management did not reopen merely because the rain ended. It opened a temporary stop and directed people east to maintain service while workers cleared drains and inspected the road.",
+          "pinyin": "bào yǔ hòu， shè qū běi biān yí duàn dào lù jī shuǐ， gōng jiāo chē bù néng tíng kào yuán zhàn。 guǎn lǐ fāng méi yǒu yīn wèi yǔ tíng jiù lì jí huī fù tōng xíng， ér shì xiān kāi shè lín shí zhàn diǎn， pài rén zhǐ yǐn jū mín xiàng dōng rào xíng， wéi chí gōng jiāo fú wù。 wéi xiū rén yuán tóng shí shū tōng pái shuǐ gōu bìng jiǎn chá lù miàn。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "下午，路面检查合格，但原站附近还有一处人行道需要维修。公告分别说明公交车恢复原线的时间和行人仍需绕行的范围。第二天，人行道修好后才撤掉最后一块绕行标志。",
+          "english": "The road passed inspection in the afternoon, but a section of sidewalk near the usual stop still needed repairs. The notice gave the time buses would resume their route and where pedestrians still had to detour. The last detour sign was removed after the sidewalk was repaired the following day.",
+          "pinyin": "xià wǔ， lù miàn jiǎn chá hé gé， dàn yuán zhàn fù jìn hái yǒu yí chù rén xíng dào xū yào wéi xiū。 gōng gào fēn bié shuō míng gōng jiāo chē huī fù yuán xiàn de shí jiān hé xíng rén réng xū rào xíng de fàn wéi。 dì èr tiān， rén xíng dào xiū hǎo hòu cái chè diào zuì hòu yí kuài rào xíng biāo zhì。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l23-g1",
+      "title": "恢复 and 维持",
+      "formula": "恢复 + interrupted service / 维持 + existing service or order",
+      "summary": "恢复 describes bringing something back after an interruption; 维持 means keeping something operating or unchanged through a difficulty.",
+      "examples": [
+        {
+          "zh": "检查结束后，这条路将恢复通行。",
+          "en": "The road will reopen once inspections finish.",
+          "pinyin": "jiǎn chá jié shù hòu， zhè tiáo lù jiāng huī fù tōng xíng。"
+        },
+        {
+          "zh": "工作人员在车站维持候车秩序。",
+          "en": "Staff maintain order among people waiting at the stop.",
+          "pinyin": "gōng zuò rén yuán zài chē zhàn wéi chí hòu chē zhì xù。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l23-g2",
+      "title": "Describe action",
+      "formula": "采取措施 + purpose / specific measure",
+      "summary": "After naming a goal, give a concrete measure and say when it applies.",
+      "examples": [
+        {
+          "zh": "管理方采取措施保护受影响的居民。",
+          "en": "Management took measures to protect affected residents.",
+          "pinyin": "guǎn lǐ fāng cǎi qǔ cuò shī bǎo hù shòu yǐng xiǎng de jū mín。"
+        },
+        {
+          "zh": "开设临时站点是一项过渡措施。",
+          "en": "Setting up a temporary stop is a transitional measure.",
+          "pinyin": "kāi shè lín shí zhàn diǎn shì yí xiàng guò dù cuò shī。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l23-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Confirm that conditions are safe before removing the barriers.",
+      "tokens": [
+        {
+          "zh": "确认安全后",
+          "pinyin": "què rèn ān quán hòu"
+        },
+        {
+          "zh": "能",
+          "pinyin": "néng"
+        },
+        {
+          "zh": "必须",
+          "pinyin": "bì xū"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "拆除围栏。",
+          "pinyin": "chāi chú wéi lán。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "才 makes confirmation a condition for removal."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l23-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for returning to a route that was interrupted.",
+      "sentenceBefore": "原站检查合格后，公交车将",
+      "sentenceAfter": "原线运行。",
+      "options": [
+        {
+          "text": "围绕",
+          "explanation": "This does not name resuming an operation."
+        },
+        {
+          "text": "恢复",
+          "explanation": "It brings the previous service back."
+        },
+        {
+          "text": "堵塞",
+          "explanation": "This means block."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l23-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Where should passengers wait for now?",
+      "audioText": "原站还没开放，请到超市门口的临时站点乘车。",
+      "options": [
+        {
+          "text": "超市门口的临时站点",
+          "explanation": "The location is stated directly."
+        },
+        {
+          "text": "北边原站",
+          "explanation": "The recording says the original stop is closed."
+        },
+        {
+          "text": "维修人员的办公室",
+          "explanation": "This is not a stop."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l23-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why pedestrians still need the detour once buses return.",
+      "speakerLine": "公交已经恢复，行人是不是也能直接走了？",
+      "options": [
+        {
+          "text": "肯定能，公交恢复就代表所有通道开放。",
+          "explanation": "The sidewalk was still being repaired."
+        },
+        {
+          "text": "公交恢复了，所以不需要看任何通知。",
+          "explanation": "The notice explains which restrictions remain."
+        },
+        {
+          "text": "还不能，人行道另有一处正在维修。请按标志绕行。",
+          "explanation": "The bus route and sidewalk reopen on different schedules."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write an update for residents. Give the temporary stop location, the direction of the detour and the conditions for reopening.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "昨晚暴雨导致北段积水，原公交站暂时停用。请从路口向东绕行，到超市门口的临时站点乘车。下午四点更新通知，路面检查合格后公交车恢复原线。人行道如仍在维修，请继续按标志绕行。",
+    "checklist": [
+      "Name the temporary stop and direction.",
+      "Give the next update time.",
+      "Distinguish the bus reopening from pedestrian access."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l23-q1",
+      "prompt": "What did the temporary stop do?",
+      "options": [
+        {
+          "text": "减少了所有检查步骤。",
+          "explanation": "The road still required inspection."
+        },
+        {
+          "text": "在原站关闭期间维持公交服务。",
+          "explanation": "It provided a way to continue serving passengers."
+        },
+        {
+          "text": "让积水马上消失。",
+          "explanation": "Drainage workers dealt with the water."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l23-q2",
+      "prompt": "What two conditions did the afternoon notice distinguish?",
+      "options": [
+        {
+          "text": "公交恢复原线和行人继续绕行。",
+          "explanation": "The two types of access reopened at different times."
+        },
+        {
+          "text": "东站与西站的车费。",
+          "explanation": "The story is about access."
+        },
+        {
+          "text": "早班与晚班的司机。",
+          "explanation": "Drivers were not the issue."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l23-q3",
+      "prompt": "When was the final sign removed?",
+      "options": [
+        {
+          "text": "刚一下雨就撤掉。",
+          "explanation": "The signs were needed after rain."
+        },
+        {
+          "text": "公交原线恢复之前。",
+          "explanation": "The pedestrian sign remained longer."
+        },
+        {
+          "text": "第二天人行道修好以后。",
+          "explanation": "The pedestrian detour ended after sidewalk repairs."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

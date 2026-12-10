@@ -1,0 +1,478 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 10,
+  "number": 38,
+  "slug": "hsk6-capturing-cause-and-effect",
+  "title": "Capturing cause and effect",
+  "chinese": "缩写中保留因果关系",
+  "pinyin": "suō xiě zhōng bǎo liú yīn guǒ guān xì",
+  "subtitle": "Write a short summary that preserves why a plan changed, the condition attached and which result is known.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 因果 from a simple 时间顺序.",
+    "Preserve a 转折 and an attached condition.",
+    "Avoid giving the text more certainty than it contains."
+  ],
+  "words": [
+    {
+      "hanzi": "因果",
+      "pinyin": "yīn guǒ",
+      "meaning": "cause and effect",
+      "hint": "因果关系",
+      "example": {
+        "zh": "两个现象同时出现，不足以证明有因果关系。",
+        "en": "Two events occurring together do not prove cause and effect.",
+        "pinyin": "liǎng gè xiàn xiàng tóng shí chū xiàn， bù zú yǐ zhèng míng yǒu yīn guǒ guān xì。"
+      }
+    },
+    {
+      "hanzi": "诱因",
+      "pinyin": "yòu yīn",
+      "meaning": "triggering factor",
+      "hint": "可能诱因",
+      "example": {
+        "zh": "天气变化只是推迟的可能诱因。",
+        "en": "A change in weather is only a possible trigger for the delay.",
+        "pinyin": "tiān qì biàn huà zhǐ shì tuī chí de kě néng yòu yīn。"
+      }
+    },
+    {
+      "hanzi": "有待",
+      "pinyin": "yǒu dài",
+      "meaning": "remain to be determined",
+      "hint": "有待查明",
+      "example": {
+        "zh": "停驶的具体原因仍有待查明。",
+        "en": "The exact reason for the service interruption remains to be determined.",
+        "pinyin": "tíng shǐ de jù tǐ yuán yīn réng yǒu dài chá míng。"
+      }
+    },
+    {
+      "hanzi": "前提",
+      "pinyin": "qián tí",
+      "meaning": "prerequisite; premise",
+      "hint": "具备前提",
+      "example": {
+        "zh": "开放前必须具备安全通行的前提。",
+        "en": "Safe access must be possible before opening.",
+        "pinyin": "kāi fàng qián bì xū jù bèi ān quán tōng xíng de qián tí。"
+      }
+    },
+    {
+      "hanzi": "转折",
+      "pinyin": "zhuǎn zhé",
+      "meaning": "turning point; contrast",
+      "hint": "形势转折",
+      "example": {
+        "zh": "补查使用记录是讨论中的一个转折。",
+        "en": "Rechecking the usage logs was a turning point.",
+        "pinyin": "bǔ chá shǐ yòng jì lù shì tǎo lùn zhōng de yí gè zhuǎn zhé。"
+      }
+    },
+    {
+      "hanzi": "推迟",
+      "pinyin": "tuī chí",
+      "meaning": "postpone",
+      "hint": "推迟试行",
+      "example": {
+        "zh": "因为没有考察夜间路线，委员会推迟了试行。",
+        "en": "The committee postponed the pilot because it had not checked the night route.",
+        "pinyin": "yīn wèi méi yǒu kǎo chá yè jiān lù xiàn， wěi yuán huì tuī chí le shì xíng。"
+      }
+    },
+    {
+      "hanzi": "证实",
+      "pinyin": "zhèng shí",
+      "meaning": "confirm with evidence",
+      "hint": "记录证实",
+      "example": {
+        "zh": "视频只证实车辆在门口停过。",
+        "en": "The video only confirms that the vehicle stopped at the gate.",
+        "pinyin": "shì pín zhī zhèng shí chē liàng zài mén kǒu tíng guò。"
+      }
+    },
+    {
+      "hanzi": "促成",
+      "pinyin": "cù chéng",
+      "meaning": "help bring about",
+      "hint": "促成合作",
+      "example": {
+        "zh": "一次现场检查促成了两组合作。",
+        "en": "A site check helped bring the two teams together.",
+        "pinyin": "yí cì xiàn chǎng jiǎn chá cù chéng le liǎng zǔ hé zuò。"
+      }
+    },
+    {
+      "hanzi": "排除",
+      "pinyin": "pái chú",
+      "meaning": "rule out; remove",
+      "hint": "排除可能",
+      "example": {
+        "zh": "目前还不能排除设备老化的可能。",
+        "en": "Aging equipment cannot yet be ruled out.",
+        "pinyin": "mù qián hái bù néng pái chú shè bèi lǎo huà de kě néng。"
+      }
+    },
+    {
+      "hanzi": "后续",
+      "pinyin": "hòu xù",
+      "meaning": "subsequent; follow-up",
+      "hint": "后续观察",
+      "example": {
+        "zh": "后续观察将帮助判断是否长期开放。",
+        "en": "The follow-up will inform whether to open permanently.",
+        "pinyin": "hòu xù guān chá jiāng bāng zhù pàn duàn shì fǒu cháng qī kāi fàng。"
+      }
+    },
+    {
+      "hanzi": "时序",
+      "pinyin": "shí xù",
+      "meaning": "chronological order",
+      "hint": "整理时序",
+      "example": {
+        "zh": "先整理时序，再标出有依据的因果关系。",
+        "en": "Put events in order before marking cause-and-effect relationships supported by evidence.",
+        "pinyin": "xiān zhěng lǐ shí xù， zài biāo chū yǒu yī jù de yīn guǒ guān xì。"
+      }
+    },
+    {
+      "hanzi": "限定",
+      "pinyin": "xiàn dìng",
+      "meaning": "limit or specify scope",
+      "hint": "限定结论",
+      "example": {
+        "zh": "编辑在缩写中限定了结论适用的范围。",
+        "en": "The editor limited the scope of the conclusion in the summary.",
+        "pinyin": "biān jí zài suō xiě zhōng xiàn dìng liǎo jié lùn shì yòng de fàn wéi。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Write a short summary that preserves why a plan changed, the condition attached and which result is known.",
+      "lines": [
+        {
+          "chinese": "报告说新指引公布以后，走错的人少了。能写成全是新牌子的功劳吗？",
+          "english": "The report says wrong turns fell after the new directions were published. Can we credit the signs alone?",
+          "pinyin": "bào gào shuō xīn zhǐ yǐn gōng bù yǐ hòu， zǒu cuò de rén shǎo le。 néng xiě chéng quán shì xīn pái zi de gōng láo ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不能。那段时间同时有志愿者在路口帮忙。",
+          "english": "No. Volunteers also directed people at the junction during that period.",
+          "pinyin": "bù néng。 nà duàn shí jiān tóng shí yǒu zhì yuàn zhě zài lù kǒu bāng máng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "后来他们只留下新牌子观察了几天，对吧？",
+          "english": "Then they observed for a few days with just the new signs, right?",
+          "pinyin": "hòu lái tā men zhī liú xià xīn pái zi guān chá le jǐ tiān， duì ba？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对。那次仍比以前走错得少，但观察期短。",
+          "english": "Right. Fewer people got lost than before, but the observation period was short.",
+          "pinyin": "duì。 nà cì réng bǐ yǐ qián zǒu cuò dé shǎo， dàn guān chá qī duǎn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "试行要继续到什么时候？",
+          "english": "How long will the pilot continue?",
+          "pinyin": "shì xíng yào jì xù dào shén me shí hòu？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果下月的监测结果稳定，才考虑把标志用于另外两个路口。",
+          "english": "The signs will only be considered for two more junctions if next month’s data remain stable.",
+          "pinyin": "rú guǒ xià yuè de jiān cè jié guǒ wěn dìng， cái kǎo lǜ bǎ biāo zhì yòng yú lìng wài liǎng gè lù kǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A more careful explanation of the improvement",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区中心曾发现第一次来的访客常从旧路口走错。它添加了写有目的地的指路牌，并在开幕周让志愿者站在路口。那一周走错次数明显下降，有人于是认为新标志已经完全解决了问题。工作人员指出，标志与人工引导同时出现，不能从这一阶段断定哪项措施贡献更多。",
+          "english": "The center found that first-time visitors often turned the wrong way at the old junction. It added a sign with destinations and stationed volunteers there during opening week. Wrong turns fell, prompting a claim that the new sign resolved the problem. Staff pointed out that the sign and volunteer guidance appeared together, so the first stage could not establish which had contributed more.",
+          "pinyin": "shè qū zhōng xīn céng fā xiàn dì yī cì lái de fǎng kè cháng cóng jiù lù kǒu zǒu cuò。 tā tiān jiā le xiě yǒu mù dì dì de zhǐ lù pái， bìng zài kāi mù zhōu ràng zhì yuàn zhě zhàn zài lù kǒu。 nà yì zhōu zǒu cuò cì shù míng xiǎn xià jiàng， yǒu rén yú shì rèn wéi xīn biāo zhì yǐ jīng wán quán jiě jué le wèn tí。 gōng zuò rén yuán zhǐ chū， biāo zhì yǔ rén gōng yǐn dǎo tóng shí chū xiàn， bù néng cóng zhè yì jiē duàn duàn dìng nǎ xiàng cuò shī gòng xiàn gèng duō。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "随后小组在相同天气和时段观察仅有新标志的几天，走错次数仍比最早少。但这段记录很短，周末活动造成的客流变化也未完全排除。管理方因此保留这个标志，要求下月继续记录；只在结果稳定的前提下，才考虑在两个新路口采用同一做法。",
+          "english": "The team then observed for several comparable days with the sign alone, and wrong turns were still lower than originally. But the period was short and weekend-event traffic had not been ruled out. The center kept the sign and requested another month of records. It will only consider using the same approach at two more junctions if the results stay stable.",
+          "pinyin": "suí hòu xiǎo zǔ zài xiāng tóng tiān qì hé shí duàn guān chá jǐn yǒu xīn biāo zhì de jǐ tiān， zǒu cuò cì shù réng bǐ zuì zǎo shǎo。 dàn zhè duàn jì lù hěn duǎn， zhōu mò huó dòng zào chéng de kè liú biàn huà yě wèi wán quán pái chú。 guǎn lǐ fāng yīn cǐ bǎo liú zhè ge biāo zhì， yāo qiú xià yuè jì xù jì lù； zhī zài jié guǒ wěn dìng de qián tí xià， cái kǎo lǜ zài liǎng gè xīn lù kǒu cǎi yòng tóng yí zuò fǎ。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l38-g1",
+      "title": "Sequence does not establish cause",
+      "formula": "A 之后 B / A 导致 B",
+      "summary": "The first form places events in order. The second claims a causal link and needs evidence that rules out competing explanations.",
+      "examples": [
+        {
+          "zh": "两个现象同时出现，不足以证明有因果关系。",
+          "en": "Two events occurring together do not prove cause and effect.",
+          "pinyin": "liǎng gè xiàn xiàng tóng shí chū xiàn， bù zú yǐ zhèng míng yǒu yīn guǒ guān xì。"
+        },
+        {
+          "zh": "社区中心曾发现第一次来的访客常从旧路口走错。它添加了写有目的地的指路牌，并在开幕周让志愿者站在路口。那一周走错次数明显下降，有人于是认为新标志已经完全解决了问题。工作人员指出，标志与人工引导同时出现，不能从这一阶段断定哪项措施贡献更多。",
+          "en": "The center found that first-time visitors often turned the wrong way at the old junction. It added a sign with destinations and stationed volunteers there during opening week. Wrong turns fell, prompting a claim that the new sign resolved the problem. Staff pointed out that the sign and volunteer guidance appeared together, so the first stage could not establish which had contributed more.",
+          "pinyin": "shè qū zhōng xīn céng fā xiàn dì yī cì lái de fǎng kè cháng cóng jiù lù kǒu zǒu cuò。 tā tiān jiā le xiě yǒu mù dì dì de zhǐ lù pái， bìng zài kāi mù zhōu ràng zhì yuàn zhě zhàn zài lù kǒu。 nà yì zhōu zǒu cuò cì shù míng xiǎn xià jiàng， yǒu rén yú shì rèn wéi xīn biāo zhì yǐ jīng wán quán jiě jué le wèn tí。 gōng zuò rén yuán zhǐ chū， biāo zhì yǔ rén gōng yǐn dǎo tóng shí chū xiàn， bù néng cóng zhè yì jiē duàn duàn dìng nǎ xiàng cuò shī gòng xiàn gèng duō。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l38-g2",
+      "title": "Retain the decision’s prerequisite",
+      "formula": "只在…的前提下，才…",
+      "summary": "In a summary, keep what has to happen before a practice expands or an outcome becomes definite.",
+      "examples": [
+        {
+          "zh": "开放前必须具备安全通行的前提。",
+          "en": "Safe access must be possible before opening.",
+          "pinyin": "kāi fàng qián bì xū jù bèi ān quán tōng xíng de qián tí。"
+        },
+        {
+          "zh": "随后小组在相同天气和时段观察仅有新标志的几天，走错次数仍比最早少。但这段记录很短，周末活动造成的客流变化也未完全排除。管理方因此保留这个标志，要求下月继续记录；只在结果稳定的前提下，才考虑在两个新路口采用同一做法。",
+          "en": "The team then observed for several comparable days with the sign alone, and wrong turns were still lower than originally. But the period was short and weekend-event traffic had not been ruled out. The center kept the sign and requested another month of records. It will only consider using the same approach at two more junctions if the results stay stable.",
+          "pinyin": "suí hòu xiǎo zǔ zài xiāng tóng tiān qì hé shí duàn guān chá jǐn yǒu xīn biāo zhì de jǐ tiān， zǒu cuò cì shù réng bǐ zuì zǎo shǎo。 dàn zhè duàn jì lù hěn duǎn， zhōu mò huó dòng zào chéng de kè liú biàn huà yě wèi wán quán pái chú。 guǎn lǐ fāng yīn cǐ bǎo liú zhè ge biāo zhì， yāo qiú xià yuè jì xù jì lù； zhī zài jié guǒ wěn dìng de qián tí xià， cái kǎo lǜ zài liǎng gè xīn lù kǒu cǎi yòng tóng yí zuò fǎ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l38-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "They will consider adopting the signs more widely only if the results stay stable.",
+      "tokens": [
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "扩大使用范围。",
+          "pinyin": "kuò dà shǐ yòng fàn wéi。"
+        },
+        {
+          "zh": "只在结果稳定的前提下，",
+          "pinyin": "zhī zài jié guǒ wěn dìng de qián tí xià，"
+        },
+        {
+          "zh": "考虑",
+          "pinyin": "kǎo lǜ"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "才 makes stable results necessary to consider expansion."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l38-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "State that long-term success is not yet established.",
+      "sentenceBefore": "观察期较短，长期效果仍然",
+      "sentenceAfter": "验证。",
+      "options": [
+        {
+          "text": "必然",
+          "explanation": "This would claim certainty."
+        },
+        {
+          "text": "有待",
+          "explanation": "Verification remains open."
+        },
+        {
+          "text": "已经完全",
+          "explanation": "This contradicts the limited evidence."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l38-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which other measure began at the same time as the signs?",
+      "audioText": "开幕周除了新标志，路口还有志愿者引导，走错次数一起下降了。",
+      "options": [
+        {
+          "text": "志愿者引导",
+          "explanation": "The signs and human guidance were concurrent."
+        },
+        {
+          "text": "取消所有入口",
+          "explanation": "The route was still open."
+        },
+        {
+          "text": "两个月的长期监测已经结束",
+          "explanation": "The recording refers to opening week."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l38-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Express a plausible effect without overstating causation.",
+      "speakerLine": "没有志愿者时走错的人也少了，可以说有效吗？",
+      "options": [
+        {
+          "text": "可以，说明所有访客今后都不会走错。",
+          "explanation": "That is stronger than limited field results."
+        },
+        {
+          "text": "不能，第一周发生的事情都不能记录。",
+          "explanation": "The observations can be useful with qualifications."
+        },
+        {
+          "text": "几天的结果支持标志可能有帮助，但还需排查客流变化。",
+          "explanation": "It preserves a finding and a remaining caveat."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize why the first observation could not identify the cause, what the second check showed, and the condition for expanding the policy.",
+    "expectation": "Aim for 110–170 Chinese characters.",
+    "model": "中心加设指路牌并安排志愿者后，走错次数下降，但两项措施同时实施，不能只归功于标志。随后仅保留牌子，在相近条件下观察几天，走错仍较少；由于时间短，尚不能排除周末客流变化。管理方先保留现有标志并继续记录，只有下月结果稳定，才考虑在另外两个路口采用。",
+    "checklist": [
+      "State the competing cause.",
+      "Preserve the second observation and its limit.",
+      "Keep the expansion condition explicit."
+    ],
+    "source": "社区中心曾发现第一次来的访客常从旧路口走错。它添加了写有目的地的指路牌，并在开幕周让志愿者站在路口。那一周走错次数明显下降，有人于是认为新标志已经完全解决了问题。工作人员指出，标志与人工引导同时出现，不能从这一阶段断定哪项措施贡献更多。\n\n随后小组在相同天气和时段观察仅有新标志的几天，走错次数仍比最早少。但这段记录很短，周末活动造成的客流变化也未完全排除。管理方因此保留这个标志，要求下月继续记录；只在结果稳定的前提下，才考虑在两个新路口采用同一做法。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l38-q1",
+      "prompt": "Why could opening week not isolate the effect of the signs?",
+      "options": [
+        {
+          "text": "所有访客都没看见任何标志。",
+          "explanation": "This is not established."
+        },
+        {
+          "text": "人工引导同期存在。",
+          "explanation": "Two measures changed at once."
+        },
+        {
+          "text": "没人记录是否走错。",
+          "explanation": "Wrong turns were counted."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l38-q2",
+      "prompt": "What did the second check show?",
+      "options": [
+        {
+          "text": "只有新标志时，走错仍比最初少。",
+          "explanation": "This supports a possible effect but is not definitive."
+        },
+        {
+          "text": "两个新路口已采用新标志。",
+          "explanation": "Expansion was pending."
+        },
+        {
+          "text": "周末活动确定没有任何影响。",
+          "explanation": "That factor was not ruled out."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l38-q3",
+      "prompt": "When would wider adoption be considered?",
+      "options": [
+        {
+          "text": "不管后续情况马上实施。",
+          "explanation": "The outcome is conditional."
+        },
+        {
+          "text": "只能在重新撤走原标志以后。",
+          "explanation": "The existing sign stays."
+        },
+        {
+          "text": "下月记录结果保持稳定后。",
+          "explanation": "The condition remains open."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

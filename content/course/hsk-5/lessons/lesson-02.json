@@ -1,0 +1,523 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 1,
+  "number": 2,
+  "slug": "hsk5-choices-with-tradeoffs",
+  "title": "A choice with trade-offs",
+  "chinese": "把取舍说清楚",
+  "pinyin": "bǎ qǔ shě shuō qīng chǔ",
+  "subtitle": "Compare what a decision saves, what it costs and whom it affects.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 改善 from 改进 when proposing changes.",
+    "Explain a trade-off using 与其…不如… and 考虑到.",
+    "Make a recommendation that includes a limit or condition."
+  ],
+  "words": [
+    {
+      "hanzi": "改善",
+      "pinyin": "gǎi shàn",
+      "meaning": "improve conditions",
+      "hint": "Often used with 生活、环境、关系 or 条件.",
+      "example": {
+        "zh": "延长开放时间有助于改善晚班员工的学习条件。",
+        "en": "Longer opening hours would improve study conditions for evening workers.",
+        "pinyin": "yán cháng kāi fàng shí jiān yǒu zhù yú gǎi shàn wǎn bān yuán gōng de xué xí tiáo jiàn。"
+      }
+    },
+    {
+      "hanzi": "改进",
+      "pinyin": "gǎi jìn",
+      "meaning": "improve a method or process",
+      "hint": "Often used with 方法、流程 and 技术.",
+      "example": {
+        "zh": "工作人员正在改进登记流程。",
+        "en": "The staff are improving the registration process.",
+        "pinyin": "gōng zuò rén yuán zhèng zài gǎi jìn dēng jì liú chéng。"
+      }
+    },
+    {
+      "hanzi": "措施",
+      "pinyin": "cuò shī",
+      "meaning": "measure; practical step",
+      "hint": "Use 采取措施 for taking steps to deal with a problem.",
+      "example": {
+        "zh": "我们需要采取措施减少排队时间。",
+        "en": "We need to take steps to shorten waiting times.",
+        "pinyin": "wǒ men xū yào cǎi qǔ cuò shī jiǎn shǎo pái duì shí jiān。"
+      }
+    },
+    {
+      "hanzi": "效率",
+      "pinyin": "xiào lǜ",
+      "meaning": "efficiency",
+      "hint": "提高效率 means getting work done with less time, effort or waste.",
+      "example": {
+        "zh": "新流程提高了登记效率。",
+        "en": "The new process made registration more efficient.",
+        "pinyin": "xīn liú chéng tí gāo le dēng jì xiào lǜ。"
+      }
+    },
+    {
+      "hanzi": "缩短",
+      "pinyin": "suō duǎn",
+      "meaning": "shorten",
+      "hint": "Use with a time, distance or other measurable span.",
+      "example": {
+        "zh": "提前预约可以缩短等待时间。",
+        "en": "Booking ahead can shorten waiting time.",
+        "pinyin": "tí qián yù yuē kě yǐ suō duǎn děng dài shí jiān。"
+      }
+    },
+    {
+      "hanzi": "投入",
+      "pinyin": "tóu rù",
+      "meaning": "commit; put in",
+      "hint": "You can put in 人力、资金 or 时间.",
+      "example": {
+        "zh": "试行期间不必投入太多资金。",
+        "en": "During the trial, there is no need to commit too much money.",
+        "pinyin": "shì xíng qī jiān bú bì tóu rù tài duō zī jīn。"
+      }
+    },
+    {
+      "hanzi": "成本",
+      "pinyin": "chéng běn",
+      "meaning": "cost",
+      "hint": "A cost includes the time or resources a choice requires.",
+      "example": {
+        "zh": "如果全天开放，管理成本会增加。",
+        "en": "Keeping it open all day will increase management costs.",
+        "pinyin": "rú guǒ quán tiān kāi fàng， guǎn lǐ chéng běn huì zēng jiā。"
+      }
+    },
+    {
+      "hanzi": "合理",
+      "pinyin": "hé lǐ",
+      "meaning": "reasonable",
+      "hint": "A reasonable arrangement has grounds others can understand.",
+      "example": {
+        "zh": "先试行两周是比较合理的安排。",
+        "en": "A two-week trial is a fairly reasonable arrangement.",
+        "pinyin": "xiān shì xíng liǎng zhōu shì bǐ jiào hé lǐ de ān pái。"
+      }
+    },
+    {
+      "hanzi": "优势",
+      "pinyin": "yōu shì",
+      "meaning": "advantage",
+      "hint": "Name the dimension before or after 优势.",
+      "example": {
+        "zh": "预约的优势是让排班更容易。",
+        "en": "The advantage of reservations is that they make staffing easier.",
+        "pinyin": "yù yuē de yōu shì shì ràng pái bān gèng róng yì。"
+      }
+    },
+    {
+      "hanzi": "方案",
+      "pinyin": "fāng àn",
+      "meaning": "proposal; plan of action",
+      "hint": "A proposal can be compared, selected and put into practice.",
+      "example": {
+        "zh": "两个方案都能缓解晚上的拥挤。",
+        "en": "Both plans could relieve evening crowding.",
+        "pinyin": "liǎng gè fāng àn dōu néng huǎn jiě wǎn shàng de yōng jǐ。"
+      }
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáo zhěng",
+      "meaning": "adjust",
+      "hint": "适当调整 suggests changing the amount or arrangement as needed.",
+      "example": {
+        "zh": "我们根据实际情况调整了开放时间。",
+        "en": "We adjusted the opening hours to suit actual conditions.",
+        "pinyin": "wǒ men gēn jù shí jì qíng kuàng tiáo zhěng le kāi fàng shí jiān。"
+      }
+    },
+    {
+      "hanzi": "需求",
+      "pinyin": "xū qiú",
+      "meaning": "demand; need",
+      "hint": "Often plural or collective when discussing a group’s needs.",
+      "example": {
+        "zh": "调查显示晚上七点以后仍有学习需求。",
+        "en": "The survey shows demand for study space after seven.",
+        "pinyin": "diào chá xiǎn shì wǎn shàng qī diǎn yǐ hòu réng yǒu xué xí xū qiú。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "An evening study room",
+      "setting": "Neighbours compare two ways to open a study room later.",
+      "lines": [
+        {
+          "chinese": "居民希望学习室开到九点，但现在六点半就关门。",
+          "english": "Residents want the study room open until nine, but it closes at half past six.",
+          "pinyin": "jū mín xī wàng xué xí shì kāi dào jiǔ diǎn， dàn xiàn zài liù diǎn bàn jiù guān mén。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果每天都延长，值班人员就得重新排班。",
+          "english": "If we extend the hours every day, we’ll have to reschedule staff.",
+          "pinyin": "rú guǒ měi tiān dōu yán cháng， zhí bān rén yuán jiù dé chóng xīn pái bān。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "与其马上改成每天开放，不如先试两个晚上。",
+          "english": "Instead of extending every day immediately, let’s try two evenings first.",
+          "pinyin": "yǔ qí mǎ shàng gǎi chéng měi tiān kāi fàng， bù rú xiān shì liǎng gè wǎn shàng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以。我们也要记录有多少人预约、多少人真正来了。",
+          "english": "All right. We should record how many book and how many actually come.",
+          "pinyin": "kě yǐ。 wǒ men yě yào jì lù yǒu duō shǎo rén yù yuē、 duō shǎo rén zhēn zhèng lái le。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "这样既能看出需求，也能算出每晚的管理成本。",
+          "english": "That way we can estimate demand and calculate the evening operating cost.",
+          "pinyin": "zhè yàng jì néng kàn chū xū qiú， yě néng suàn chū měi wǎn de guǎn lǐ chéng běn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "两周以后再决定要不要扩大试行范围。",
+          "english": "After two weeks we can decide whether to expand the trial.",
+          "pinyin": "liǎng zhōu yǐ hòu zài jué dìng yào bu yào kuò dà shì xíng fàn wéi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A plan that can be revised",
+      "setting": "A committee describes why the trial was reversible.",
+      "lines": [
+        {
+          "chinese": "第一次讨论时，有人主张买更多桌子。后来大家发现问题并非座位太少，而是许多下班晚的人根本来不及使用学习室。",
+          "english": "At the first meeting, some people called for more tables. Later the group found that the issue was that many late-shift workers could not get there in time, even when seats were available.",
+          "pinyin": "dì yī cì tǎo lùn shí， yǒu rén zhǔ zhāng mǎi gèng duō zhuō zi。 hòu lái dà jiā fā xiàn wèn tí bìng fēi zuò wèi tài shǎo， ér shì xǔ duō xià bān wǎn de rén gēn běn lái bù jí shǐ yòng xué xí shì。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "试行结束后，记录显示周三和周五的需求差别很大。委员会保留了周三的晚间时段，并把周五晚上的安排改为按需开放。",
+          "english": "After the trial, the records showed a large difference in demand between Wednesday and Friday. The committee kept the Wednesday evening session and made Friday evenings available on demand.",
+          "pinyin": "shì xíng jié shù hòu， jì lù xiǎn shì zhōu sān hé zhōu wǔ de xū qiú chā bié hěn dà。 wěi yuán huì bǎo liú le zhōu sān de wǎn jiān shí duàn， bìng bǎ zhōu wǔ wǎn shàng de ān pái gǎi wéi àn xū kāi fàng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "这个变化没有增加设备，却让开放安排更符合实际情况。",
+          "english": "The change brought the schedule closer to actual needs without adding equipment.",
+          "pinyin": "zhè gè biàn huà méi yǒu zēng jiā shè bèi， què ràng kāi fàng ān pái gèng fú hé shí jì qíng kuàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l2-g1",
+      "title": "改善 and 改进",
+      "formula": "改善 + condition / 改进 + method",
+      "summary": "改善 emphasizes a better state for people or a situation. 改进 emphasizes how a tool, method or process is made better. A change in the process can lead to better conditions.",
+      "examples": [
+        {
+          "zh": "学校改进了预约流程，减少了重复填写。",
+          "en": "The school improved booking by reducing duplicate form entries.",
+          "pinyin": "xué xiào gǎi jìn le yù yuē liú chéng， jiǎn shǎo le chóng fù tián xiě。"
+        },
+        {
+          "zh": "新的照明改善了晚间的学习环境。",
+          "en": "The new lighting improved the evening study environment.",
+          "pinyin": "xīn de zhào míng gǎi shàn le wǎn jiān de xué xí huán jìng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l2-g2",
+      "title": "Explain the preference",
+      "formula": "考虑到 + constraint，与其 A，不如 B",
+      "summary": "考虑到 gives the factor behind the decision. 与其 introduces the less attractive choice and 不如 offers the alternative. A specific constraint makes the recommendation easier to evaluate.",
+      "examples": [
+        {
+          "zh": "考虑到人手有限，与其每天延长开放时间，不如先试行两个晚上。",
+          "en": "Given the limited staffing, we would be better off trying two evenings first than extending the hours every day.",
+          "pinyin": "kǎo lǜ dào rén shǒu yǒu xiàn， yǔ qí měi tiān yán cháng kāi fàng shí jiān， bù rú xiān shì xíng liǎng gè wǎn shàng。"
+        },
+        {
+          "zh": "与其增加座位，不如先改进预约方式。",
+          "en": "We would be better off improving reservations first than adding seats.",
+          "pinyin": "yǔ qí zēng jiā zuò wèi， bù rú xiān gǎi jìn yù yuē fāng shì。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l2-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Given the limited staff, we suggest testing two evenings first.",
+      "tokens": [
+        {
+          "zh": "人手有限，",
+          "pinyin": "rén shǒu yǒu xiàn，"
+        },
+        {
+          "zh": "先试行",
+          "pinyin": "xiān shì xíng"
+        },
+        {
+          "zh": "考虑到",
+          "pinyin": "kǎo lǜ dào"
+        },
+        {
+          "zh": "我们建议",
+          "pinyin": "wǒ men jiàn yì"
+        },
+        {
+          "zh": "两个晚上。",
+          "pinyin": "liǎng gè wǎn shàng。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "考虑到 gives the reason before the recommendation."
+    },
+    {
+      "id": "hsk-5-l2-b2",
+      "prompt": "Put the sentence in order.",
+      "english": "Instead of adding more seats immediately, we should review the booking records first.",
+      "tokens": [
+        {
+          "zh": "马上增加座位，",
+          "pinyin": "mǎ shàng zēng jiā zuò wèi，"
+        },
+        {
+          "zh": "先看",
+          "pinyin": "xiān kàn"
+        },
+        {
+          "zh": "与其",
+          "pinyin": "yǔ qí"
+        },
+        {
+          "zh": "不如",
+          "pinyin": "bù rú"
+        },
+        {
+          "zh": "预约记录。",
+          "pinyin": "yù yuē jì lù。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The alternative after 不如 is the recommended action."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l2-ex1",
+      "kind": "fill-blank",
+      "badge": "Find the right verb",
+      "prompt": "The school is making its booking process faster and easier.",
+      "sentenceBefore": "学校准备",
+      "sentenceAfter": "预约流程。",
+      "options": [
+        {
+          "text": "延长",
+          "explanation": "Processes are rarely improved by making them longer."
+        },
+        {
+          "text": "改进",
+          "explanation": "A process is something the school can change and refine."
+        },
+        {
+          "text": "改善",
+          "explanation": "It fits a condition, such as the learning environment, more naturally."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l2-ex2",
+      "kind": "listening",
+      "badge": "Find the decision rule",
+      "prompt": "What will inform the decision after the trial?",
+      "audioText": "两周以后，我们会看实际到场人数和每晚的管理成本，再决定是否延长开放。",
+      "options": [
+        {
+          "text": "实际到场人数和管理成本",
+          "explanation": "The speaker names actual attendance and evening costs."
+        },
+        {
+          "text": "预定座位的数量和桌子的价格",
+          "explanation": "The speaker does not mention equipment prices or the number of bookable seats."
+        },
+        {
+          "text": "当班人员的年纪和工作经验",
+          "explanation": "Staffing background is not part of the stated decision rule."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l2-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Make a measured proposal",
+      "prompt": "Respond with one way to test demand while limiting staffing costs.",
+      "speakerLine": "有不少人要求延长开放时间，但我们的人手并不多。",
+      "options": [
+        {
+          "text": "那就每天通宵开放吧。",
+          "explanation": "This proposal ignores the stated staffing constraint."
+        },
+        {
+          "text": "既然大家有意见，我们就不需要收集数据了。",
+          "explanation": "An opinion can motivate a trial but does not show future attendance."
+        },
+        {
+          "text": "不如先试行两个晚上，再看实际到场人数。",
+          "explanation": "A short trial tests actual demand without staffing every evening."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write a proposal to the study-room committee. Recommend a trial, state a constraint, and explain what the committee should measure.",
+    "expectation": "Aim for 70–100 Chinese characters.",
+    "model": "考虑到人手有限，与其每天延长开放时间，不如先在周三和周五试行两周。值班人员可以记录实际到场人数和每晚的管理成本。试行结束后，再根据两项数据决定是否保留晚间时段。",
+    "checklist": [
+      "Name a real constraint.",
+      "Propose a specific, reversible change.",
+      "Say which information should guide the next decision."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l2-q1",
+      "prompt": "What was the original problem with the study room?",
+      "options": [
+        {
+          "text": "设备坏了，居民不能使用。",
+          "explanation": "The account does not describe faulty equipment."
+        },
+        {
+          "text": "有些人下班太晚，赶不上关门时间。",
+          "explanation": "Late workers could not reach the room while it was open."
+        },
+        {
+          "text": "所有座位晚上一律坐满。",
+          "explanation": "The group found that opening times mattered more than seating."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l2-q2",
+      "prompt": "Why did the final arrangements differ by day?",
+      "options": [
+        {
+          "text": "两个晚上的实际需求不一样。",
+          "explanation": "The attendance records showed a large difference by day."
+        },
+        {
+          "text": "每个晚上的成本完全一样。",
+          "explanation": "Identical costs alone would not explain different time slots."
+        },
+        {
+          "text": "工作人员只会在周五登记。",
+          "explanation": "The account does not limit registration to Fridays."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l2-q3",
+      "prompt": "Which phrase means that making a process better improved conditions?",
+      "options": [
+        {
+          "text": "改善预约流程，公布学习环境。",
+          "explanation": "公布 means to make information public, which does not improve the environment."
+        },
+        {
+          "text": "缩短预约人数，投入学习环境。",
+          "explanation": "缩短 takes a span, and 投入 normally brings in a resource."
+        },
+        {
+          "text": "改进预约流程，改善学习环境。",
+          "explanation": "改进 takes the process. 改善 takes the resulting conditions."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

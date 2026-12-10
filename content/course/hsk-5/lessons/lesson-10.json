@@ -1,0 +1,504 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 3,
+  "number": 10,
+  "slug": "hsk5-a-warranty-in-writing",
+  "title": "A warranty in writing",
+  "chinese": "保证写在纸上",
+  "pinyin": "bǎo zhèng xiě zài zhǐ shàng",
+  "subtitle": "Clarify what a repair guarantee covers and keep the evidence needed to use it.",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Compare 保持 with 保留.",
+    "Distinguish a specific 保证 from the protection provided by 保障.",
+    "Write a message that identifies the guarantee and asks for the agreed remedy."
+  ],
+  "words": [
+    {
+      "hanzi": "保证",
+      "pinyin": "bǎo zhèng",
+      "meaning": "guarantee; promise",
+      "hint": "书面保证",
+      "example": {
+        "zh": "店员保证三个月内免费更换有问题的零件。",
+        "en": "The clerk guaranteed free replacement of defective parts for three months.",
+        "pinyin": "diàn yuán bǎo zhèng sān gè yuè nèi miǎn fèi gēng huàn yǒu wèn tí de líng jiàn。"
+      }
+    },
+    {
+      "hanzi": "保障",
+      "pinyin": "bǎo zhàng",
+      "meaning": "safeguard; protection",
+      "hint": "保障权益",
+      "example": {
+        "zh": "书面记录能保障双方的权益。",
+        "en": "Written records can protect both parties’ rights.",
+        "pinyin": "shū miàn jì lù néng bǎo zhàng shuāng fāng de quán yì。"
+      }
+    },
+    {
+      "hanzi": "保持",
+      "pinyin": "bǎo chí",
+      "meaning": "keep up; maintain a state",
+      "hint": "保持干燥",
+      "example": {
+        "zh": "保修期间请保持设备干燥。",
+        "en": "Keep the device dry during the warranty period.",
+        "pinyin": "bǎo xiū qī jiān qǐng bǎo chí shè bèi gān zào。"
+      }
+    },
+    {
+      "hanzi": "保留",
+      "pinyin": "bǎo liú",
+      "meaning": "retain; keep something for use",
+      "hint": "保留收据",
+      "example": {
+        "zh": "请保留维修收据，以便以后查询。",
+        "en": "Keep the repair receipt for future reference.",
+        "pinyin": "qǐng bǎo liú wéi xiū shōu jù， yǐ biàn yǐ hòu chá xún。"
+      }
+    },
+    {
+      "hanzi": "保修",
+      "pinyin": "bǎo xiū",
+      "meaning": "warranty repair",
+      "hint": "保修期",
+      "example": {
+        "zh": "电机的保修期是三个月。",
+        "en": "The motor is under warranty for three months.",
+        "pinyin": "diàn jī de bǎo xiū qī shì sān gè yuè。"
+      }
+    },
+    {
+      "hanzi": "收据",
+      "pinyin": "shōu jù",
+      "meaning": "receipt",
+      "hint": "开收据",
+      "example": {
+        "zh": "付款以后店里会开收据。",
+        "en": "The shop will issue a receipt after payment.",
+        "pinyin": "fù kuǎn yǐ hòu diàn lǐ huì kāi shōu jù。"
+      }
+    },
+    {
+      "hanzi": "凭",
+      "pinyin": "píng",
+      "meaning": "on the strength of; on presentation of",
+      "hint": "凭维修单",
+      "example": {
+        "zh": "顾客凭维修单可以申请免费检测。",
+        "en": "Customers can request free testing by showing the repair slip.",
+        "pinyin": "gù kè píng wéi xiū dān kě yǐ shēn qǐng miǎn fèi jiǎn cè。"
+      }
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎn chá",
+      "meaning": "inspect; check",
+      "hint": "检查原因",
+      "example": {
+        "zh": "技术员先检查了停机的原因。",
+        "en": "The technician first investigated why the machine stopped.",
+        "pinyin": "jì shù yuán xiān jiǎn chá le tíng jī de yuán yīn。"
+      }
+    },
+    {
+      "hanzi": "损坏",
+      "pinyin": "sǔn huài",
+      "meaning": "damage",
+      "hint": "进水损坏",
+      "example": {
+        "zh": "进水损坏不在这项保证的范围内。",
+        "en": "Water damage is outside this guarantee.",
+        "pinyin": "jìn shuǐ sǔn huài bú zài zhè xiàng bǎo zhèng de fàn wéi nèi。"
+      }
+    },
+    {
+      "hanzi": "范围",
+      "pinyin": "fàn wéi",
+      "meaning": "scope",
+      "hint": "保修范围",
+      "example": {
+        "zh": "附带的电线也在保修范围内吗？",
+        "en": "Is the included cable covered by the warranty?",
+        "pinyin": "fù dài de diàn xiàn yě zài bǎo xiū fàn wéi nèi ma？"
+      }
+    },
+    {
+      "hanzi": "处理",
+      "pinyin": "chǔ lǐ",
+      "meaning": "handle; resolve",
+      "hint": "处理投诉",
+      "example": {
+        "zh": "店长答应亲自处理这次投诉。",
+        "en": "The manager promised to handle the complaint personally.",
+        "pinyin": "diàn cháng dā ying qīn zì chǔ lǐ zhè cì tóu sù。"
+      }
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "què rèn",
+      "meaning": "confirm",
+      "hint": "确认原因",
+      "example": {
+        "zh": "确认故障原因以后再决定怎么修。",
+        "en": "Confirm the cause of the fault before deciding how to repair it.",
+        "pinyin": "què rèn gù zhàng yuán yīn yǐ hòu zài jué dìng zěn me xiū。"
+      }
+    },
+    {
+      "hanzi": "保养",
+      "pinyin": "bǎo yǎng",
+      "meaning": "maintain; service",
+      "hint": "定期保养",
+      "example": {
+        "zh": "说明书上写明了定期保养的方法。",
+        "en": "The manual describes routine maintenance.",
+        "pinyin": "shuō míng shū shàng xiě míng le dìng qī bǎo yǎng de fāng fǎ。"
+      }
+    },
+    {
+      "hanzi": "条件",
+      "pinyin": "tiáo jiàn",
+      "meaning": "condition; requirement",
+      "hint": "保修条件",
+      "example": {
+        "zh": "付款前请先看清楚保修条件。",
+        "en": "Read the warranty conditions carefully before paying.",
+        "pinyin": "fù kuǎn qián qǐng xiān kàn qīng chǔ bǎo xiū tiáo jiàn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Clarify what a repair guarantee covers and keep the evidence needed to use it.",
+      "lines": [
+        {
+          "chinese": "上个月换过的电机又停了，维修单写着保修三个月。",
+          "english": "The motor replaced last month has stopped again. The repair slip says three months.",
+          "pinyin": "shàng gè yuè huàn guò de diàn jī yòu tíng le， wéi xiū dān xiě zhe bǎo xiū sān gè yuè。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "请把上次的维修单给我，我们先检查是不是同一个零件的问题。",
+          "english": "Show me the previous repair slip so we can check whether it is the same part.",
+          "pinyin": "qǐng bǎ shàng cì de wéi xiū dān gěi wǒ， wǒ men xiān jiǎn chá shì bu shì tóng yí gè líng jiàn de wèn tí。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果确实是电机本身出了问题，还要再付人工费吗？",
+          "english": "If it is the motor itself, will I have to pay labor again?",
+          "pinyin": "rú guǒ què shí shì diàn jī běn shēn chū le wèn tí， hái yào zài fù rén gōng fèi ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "单上写明保修包括电机和安装人工，两项都不用再付。",
+          "english": "The slip says the motor and installation labor are both covered.",
+          "pinyin": "dān shàng xiě míng bǎo xiū bāo kuò diàn jī hé ān zhuāng rén gōng， liǎng xiàng dōu bú yòng zài fù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那什么时候能拿到检查结果？",
+          "english": "When can I get the inspection result?",
+          "pinyin": "nà shén me shí hòu néng ná dào jiǎn chá jié guǒ？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "明天中午之前，我们会把原因和处理办法发给你。",
+          "english": "Before noon tomorrow, we’ll send you the cause and the remedy.",
+          "pinyin": "míng tiān zhōng wǔ zhī qián， wǒ men huì bǎ yuán yīn hé chǔ lǐ bàn fǎ fā gěi nǐ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "What the original slip showed",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "小陈换过一台风扇的电机，一个月后风扇再次停转。接待员起初说所有上门服务都要收人工费，小陈出示了维修单，指出三个月保修条款包括电机和安装人工。",
+          "english": "Chen had a fan’s motor replaced. It stopped again a month later. The receptionist initially said on-site service always carried a labor charge. Chen showed the repair slip, which stated that the three-month warranty covered both the motor and installation labor.",
+          "pinyin": "xiǎo chén huàn guò yì tái fēng shàn de diàn jī， yí gè yuè hòu fēng shàn zài cì tíng zhuǎn。 jiē dài yuán qǐ chū shuō suǒ yǒu shàng mén fú wù dōu yào shōu rén gōng fèi， xiǎo chén chū shì le wéi xiū dān， zhǐ chū sān gè yuè bǎo xiū tiáo kuǎn bāo kuò diàn jī hé ān zhuāng rén gōng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "店里检查后确认还是电机有问题，因此免收这次更换和人工费用。双方把检查结果补写在原维修单上，并各留一份。",
+          "english": "The shop confirmed the problem was still the motor and waived the charge for both the part and labor. Both sides added the inspection finding to the original slip and kept a copy.",
+          "pinyin": "diàn lǐ jiǎn chá hòu què rèn hái shì diàn jī yǒu wèn tí， yīn cǐ miǎn shōu zhè cì gēng huàn hé rén gōng fèi yòng。 shuāng fāng bǎ jiǎn chá jié guǒ bǔ xiě zài yuán wéi xiū dān shàng， bìng gè liú yí fèn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l10-g1",
+      "title": "保持 and 保留",
+      "formula": "保持 + state / 保留 + object",
+      "summary": "保持 tells you to maintain a condition. 保留 tells you to keep something, such as a receipt, record or option.",
+      "examples": [
+        {
+          "zh": "保修期间请保持设备干燥。",
+          "en": "Keep the device dry during the warranty period.",
+          "pinyin": "bǎo xiū qī jiān qǐng bǎo chí shè bèi gān zào。"
+        },
+        {
+          "zh": "请保留维修收据，以便以后查询。",
+          "en": "Keep the repair receipt for future reference.",
+          "pinyin": "qǐng bǎo liú wéi xiū shōu jù， yǐ biàn yǐ hòu chá xún。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l10-g2",
+      "title": "保证 and 保障",
+      "formula": "保证 + promised result / 保障 + right or interest",
+      "summary": "保证 can name a promise about a particular service. 保障 emphasizes protection, such as what clear written terms provide.",
+      "examples": [
+        {
+          "zh": "店员保证三个月内免费更换有问题的零件。",
+          "en": "The clerk guaranteed free replacement of defective parts for three months.",
+          "pinyin": "diàn yuán bǎo zhèng sān gè yuè nèi miǎn fèi gēng huàn yǒu wèn tí de líng jiàn。"
+        },
+        {
+          "zh": "书面记录能保障双方的权益。",
+          "en": "Written records can protect both parties’ rights.",
+          "pinyin": "shū miàn jì lù néng bǎo zhàng shuāng fāng de quán yì。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l10-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Keep the original slip so that you can check it later.",
+      "tokens": [
+        {
+          "zh": "保留原维修单，",
+          "pinyin": "bǎo liú yuán wéi xiū dān，"
+        },
+        {
+          "zh": "以后",
+          "pinyin": "yǐ hòu"
+        },
+        {
+          "zh": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "zh": "以便",
+          "pinyin": "yǐ biàn"
+        },
+        {
+          "zh": "查询。",
+          "pinyin": "chá xún。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "以便 introduces the purpose of retaining the document."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l10-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Tell the customer to keep the evidence.",
+      "sentenceBefore": "请",
+      "sentenceAfter": "收据，以便核对日期。",
+      "options": [
+        {
+          "text": "保持",
+          "explanation": "保持 is for a state or condition."
+        },
+        {
+          "text": "保证",
+          "explanation": "保证 means give a promise or assurance."
+        },
+        {
+          "text": "保留",
+          "explanation": "The receipt is an object to retain."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l10-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What must the shop confirm before offering a free replacement?",
+      "audioText": "三个月内若确认是电机本身的问题，零件和人工都不收费。",
+      "options": [
+        {
+          "text": "原维修人员是否在休息",
+          "explanation": "Staffing is not the condition."
+        },
+        {
+          "text": "是否为电机本身的问题",
+          "explanation": "The remedy depends on the cause."
+        },
+        {
+          "text": "顾客是否需要新的电线",
+          "explanation": "The cable is not the criterion."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l10-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Point to the documented coverage and request a test.",
+      "speakerLine": "人工费还是要照常收，您有问题吗？",
+      "options": [
+        {
+          "text": "维修单上写着保修包括人工。能先确认是不是同一故障吗？",
+          "explanation": "The reply cites the record and checks the qualifying condition."
+        },
+        {
+          "text": "只要机器坏了，任何零件都必须免费。",
+          "explanation": "The coverage has specific conditions."
+        },
+        {
+          "text": "收据没有用，我们不用核对。",
+          "explanation": "The slip establishes what was agreed."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write to the repair shop about the recurring fault. Quote the coverage and ask how the shop will check and resolve the problem.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "您好，上月更换的电机再次停转。原维修单上写明三个月内电机和安装人工均在保修范围内。我已保留单据，请先检查是否为同一故障，并告知检查结果、处理办法及是否需要承担任何费用。",
+    "checklist": [
+      "Identify the repair and recurring fault.",
+      "Name the recorded warranty terms.",
+      "Ask for an inspection and a written next step."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l10-q1",
+      "prompt": "What caused the dispute about labor charges?",
+      "options": [
+        {
+          "text": "双方没有保留任何单据。",
+          "explanation": "Chen produced the original slip."
+        },
+        {
+          "text": "保证期已经结束。",
+          "explanation": "Only one month had passed."
+        },
+        {
+          "text": "接待员的说法与原维修单的条款不同。",
+          "explanation": "The slip documented an exception to usual fees."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l10-q2",
+      "prompt": "What did the shop establish before waiving the charge?",
+      "options": [
+        {
+          "text": "维修单上的日期写错了。",
+          "explanation": "No incorrect date was reported."
+        },
+        {
+          "text": "仍然是电机有问题。",
+          "explanation": "The inspection matched the covered fault."
+        },
+        {
+          "text": "风扇完全没有问题。",
+          "explanation": "The fan had stopped."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l10-q3",
+      "prompt": "What did they add to the slip?",
+      "options": [
+        {
+          "text": "本次检查结果。",
+          "explanation": "Both sides kept copies of the result."
+        },
+        {
+          "text": "一笔新的人工费。",
+          "explanation": "Labor was waived."
+        },
+        {
+          "text": "三年免费保修。",
+          "explanation": "The warranty was three months."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

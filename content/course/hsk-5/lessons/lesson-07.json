@@ -1,0 +1,510 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 2,
+  "number": 7,
+  "slug": "hsk5-feedback-in-practice",
+  "title": "Feedback in practice",
+  "chinese": "让意见变成行动",
+  "pinyin": "ràng yì jiàn biàn chéng xíng dòng",
+  "subtitle": "Turn an instructor’s feedback into a specific practice plan.",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish encouragement from practical support.",
+    "Use 善于 and 擅长 to describe strengths.",
+    "Use feedback to plan and evaluate one change."
+  ],
+  "words": [
+    {
+      "hanzi": "鼓励",
+      "pinyin": "gǔ lì",
+      "meaning": "encourage",
+      "hint": "鼓励尝试",
+      "example": {
+        "zh": "老师鼓励学生多试几种说法。",
+        "en": "The teacher encourages students to try several ways of saying it.",
+        "pinyin": "lǎo shī gǔ lì xué shēng duō shì jǐ zhǒng shuō fǎ。"
+      }
+    },
+    {
+      "hanzi": "支持",
+      "pinyin": "zhī chí",
+      "meaning": "support",
+      "hint": "提供支持",
+      "example": {
+        "zh": "同事愿意支持我，先和我练习两遍。",
+        "en": "A colleague offered to support me by rehearsing with me twice.",
+        "pinyin": "tóng shì yuàn yì zhī chí wǒ， xiān hé wǒ liàn xí liǎng biàn。"
+      }
+    },
+    {
+      "hanzi": "赞成",
+      "pinyin": "zàn chéng",
+      "meaning": "agree with; approve",
+      "hint": "赞成建议",
+      "example": {
+        "zh": "我赞成你缩短开头的建议。",
+        "en": "I agree with your suggestion to shorten the opening.",
+        "pinyin": "wǒ zàn chéng nǐ suō duǎn kāi tóu de jiàn yì。"
+      }
+    },
+    {
+      "hanzi": "体会",
+      "pinyin": "tǐ huì",
+      "meaning": "learn or appreciate through experience",
+      "hint": "亲身体会",
+      "example": {
+        "zh": "自己做过一次，就能体会其中的困难。",
+        "en": "Once you’ve done it yourself, you can appreciate the difficulty.",
+        "pinyin": "zì jǐ zuò guò yí cì， jiù néng tǐ huì qí zhōng de kùn nán。"
+      }
+    },
+    {
+      "hanzi": "保持",
+      "pinyin": "bǎo chí",
+      "meaning": "keep; maintain",
+      "hint": "保持节奏",
+      "example": {
+        "zh": "讲到数字时也要保持稳定的节奏。",
+        "en": "Keep a steady pace when discussing the figures.",
+        "pinyin": "jiǎng dào shù zì shí yě yào bǎo chí wěn dìng de jié zòu。"
+      }
+    },
+    {
+      "hanzi": "改正",
+      "pinyin": "gǎi zhèng",
+      "meaning": "correct",
+      "hint": "改正错误",
+      "example": {
+        "zh": "我把上次写错的日期改正了。",
+        "en": "I corrected the date that I had written incorrectly.",
+        "pinyin": "wǒ bǎ shàng cì xiě cuò de rì qī gǎi zhèng le。"
+      }
+    },
+    {
+      "hanzi": "进步",
+      "pinyin": "jìn bù",
+      "meaning": "make progress",
+      "hint": "取得进步",
+      "example": {
+        "zh": "她每周重录一次，进步很明显。",
+        "en": "She records herself again each week and has made clear progress.",
+        "pinyin": "tā měi zhōu zhòng lù yí cì， jìn bù hěn míng xiǎn。"
+      }
+    },
+    {
+      "hanzi": "退步",
+      "pinyin": "tuì bù",
+      "meaning": "regress",
+      "hint": "有所退步",
+      "example": {
+        "zh": "停练两个月后，他觉得自己有些退步。",
+        "en": "After two months without practice he felt he had slipped a little.",
+        "pinyin": "tíng liàn liǎng gè yuè hòu， tā jué de zì jǐ yǒu xiē tuì bù。"
+      }
+    },
+    {
+      "hanzi": "熟练",
+      "pinyin": "shú liàn",
+      "meaning": "skilled; proficient",
+      "hint": "熟练使用",
+      "example": {
+        "zh": "他能熟练使用这套登记系统。",
+        "en": "He can use this registration system proficiently.",
+        "pinyin": "tā néng shú liàn shǐ yòng zhè tào dēng jì xì tǒng。"
+      }
+    },
+    {
+      "hanzi": "善于",
+      "pinyin": "shàn yú",
+      "meaning": "be good at handling or doing something",
+      "hint": "善于倾听",
+      "example": {
+        "zh": "她善于发现听众没有听懂的地方。",
+        "en": "She’s good at spotting what the audience did not understand.",
+        "pinyin": "tā shàn yú fā xiàn tīng zhòng méi yǒu tīng dǒng de dì fāng。"
+      }
+    },
+    {
+      "hanzi": "擅长",
+      "pinyin": "shàn cháng",
+      "meaning": "excel at a skill",
+      "hint": "擅长写作",
+      "example": {
+        "zh": "她擅长写短报告。",
+        "en": "She excels at writing short reports.",
+        "pinyin": "tā shàn cháng xiě duǎn bào gào。"
+      }
+    },
+    {
+      "hanzi": "模仿",
+      "pinyin": "mó fǎng",
+      "meaning": "imitate",
+      "hint": "模仿语气",
+      "example": {
+        "zh": "可以先模仿范例的语气，再换成自己的表达。",
+        "en": "Try matching the model’s tone before using your own words.",
+        "pinyin": "kě yǐ xiān mó fǎng fàn lì de yǔ qì， zài huàn chéng zì jǐ de biǎo dá。"
+      }
+    },
+    {
+      "hanzi": "逐渐",
+      "pinyin": "zhú jiàn",
+      "meaning": "gradually",
+      "hint": "逐渐改善",
+      "example": {
+        "zh": "练习三周后，我的发音逐渐自然起来。",
+        "en": "After three weeks of practice, my pronunciation gradually became more natural.",
+        "pinyin": "liàn xí sān zhōu hòu， wǒ de fā yīn zhú jiàn zì rán qǐ lái。"
+      }
+    },
+    {
+      "hanzi": "吸取",
+      "pinyin": "xī qǔ",
+      "meaning": "draw; learn from",
+      "hint": "吸取教训",
+      "example": {
+        "zh": "他从第一次试讲中吸取了教训。",
+        "en": "He learned a lesson from his first rehearsal.",
+        "pinyin": "tā cóng dì yī cì shì jiǎng zhōng xī qǔ le jiào xùn。"
+      }
+    },
+    {
+      "hanzi": "沟通",
+      "pinyin": "gōu tōng",
+      "meaning": "communicate",
+      "hint": "及时沟通",
+      "example": {
+        "zh": "遇到听不懂的意见，要及时和老师沟通。",
+        "en": "If feedback is unclear, discuss it with the teacher promptly.",
+        "pinyin": "yù dào tīng bù dǒng de yì jiàn， yào jí shí hé lǎo shī gōu tōng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Turn an instructor’s feedback into a specific practice plan.",
+      "lines": [
+        {
+          "chinese": "老师说我讲得太快，我应该从哪里开始改？",
+          "english": "The teacher says I speak too quickly. Where should I start?",
+          "pinyin": "lǎo shī shuō wǒ jiǎng dé tài kuài， wǒ yīng gāi cóng nǎ lǐ kāi shǐ gǎi？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "你说到数字时最容易加速，先试试在数字后停半秒。",
+          "english": "You speed up most around figures. Try pausing half a second after each one.",
+          "pinyin": "nǐ shuō dào shù zì shí zuì róng yì jiā sù， xiān shì shì zài shù zì hòu tíng bàn miǎo。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我需要把整篇稿子背下来吗？",
+          "english": "Do I need to memorize the whole script?",
+          "pinyin": "wǒ xū yào bǎ zhěng piān gǎo zǐ bèi xià lái ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不用。你擅长举例，先保留例子，再改语速。",
+          "english": "No. You give good examples. Keep them and work on your pace.",
+          "pinyin": "bú yòng。 nǐ shàn cháng jǔ lì， xiān bǎo liú lì zǐ， zài gǎi yǔ sù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我周四重录两分钟，请你再听一遍。",
+          "english": "I’ll re-record two minutes on Thursday and ask you to listen again.",
+          "pinyin": "nà wǒ zhōu sì chóng lù liǎng fēn zhōng， qǐng nǐ zài tīng yí biàn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，到时我们看看能不能一次听清两个数字。",
+          "english": "Good. Let’s see if both figures are clear on the first listen.",
+          "pinyin": "hǎo， dào shí wǒ men kàn kàn néng bu néng yí cì tīng qīng liǎng gè shù zì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "One change at a time",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "第一次试讲后，小何收到许多意见。他原想把稿子全部重写，指导老师却指出，最影响理解的是关键数字说得太快。他只选了两分钟来重录，并在数字后标出停顿。",
+          "english": "After his first rehearsal, He received a lot of feedback. He wanted to rewrite the whole talk, but his instructor identified the biggest barrier: he said the key figures too quickly. He selected just two minutes to re-record and marked pauses after the figures.",
+          "pinyin": "dì yí cì shì jiǎng hòu， xiǎo hé shōu dào xǔ duō yì jiàn。 tā yuán xiǎng bǎ gǎo zǐ quán bù zhòng xiě， zhǐ dǎo lǎo shī què zhǐ chū， zuì yǐng xiǎng lǐ jiě de shì guān jiàn shù zì shuō dé tài kuài。 tā zhī xuǎn le liǎng fēn zhōng lái zhòng lù， bìng zài shù zì hòu biāo chū tíng dùn。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "第二次播放时，同伴一次就听清了原先漏掉的两个数字，却觉得例子之间的连接还不够清楚。小何因此保留新的语速，把段落之间的过渡留到下周练习。",
+          "english": "On the second recording, his partner heard both previously missed figures on the first listen but found the links between examples unclear. He kept the new pace and saved transitions for next week.",
+          "pinyin": "dì èr cì bō fàng shí， tóng bàn yí cì jiù tīng qīng le yuán xiān lòu diào de liǎng gè shù zì， què jué de lì zǐ zhī jiān de lián jiē hái bú gòu qīng chǔ。 xiǎo hé yīn cǐ bǎo liú xīn de yǔ sù， bǎ duàn luò zhī jiān de guò dù liú dào xià zhōu liàn xí。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l7-g1",
+      "title": "鼓励 and 支持",
+      "formula": "鼓励 + person + action / 支持 + person or proposal",
+      "summary": "Use 鼓励 when giving someone confidence to act. 支持 can describe concrete help or agreement with a proposal.",
+      "examples": [
+        {
+          "zh": "老师鼓励学生多试几种说法。",
+          "en": "The teacher encourages students to try several ways of saying it.",
+          "pinyin": "lǎo shī gǔ lì xué shēng duō shì jǐ zhǒng shuō fǎ。"
+        },
+        {
+          "zh": "同事愿意支持我，先和我练习两遍。",
+          "en": "A colleague offered to support me by rehearsing with me twice.",
+          "pinyin": "tóng shì yuàn yì zhī chí wǒ， xiān hé wǒ liàn xí liǎng biàn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l7-g2",
+      "title": "善于 and 擅长",
+      "formula": "善于 + doing something effectively / 擅长 + skill",
+      "summary": "Both express a strength. 善于 often emphasizes how effectively someone handles a situation, while 擅长 readily names a field or skill.",
+      "examples": [
+        {
+          "zh": "她善于发现听众没有听懂的地方。",
+          "en": "She’s good at spotting what the audience did not understand.",
+          "pinyin": "tā shàn yú fā xiàn tīng zhòng méi yǒu tīng dǒng de dì fāng。"
+        },
+        {
+          "zh": "她擅长写短报告。",
+          "en": "She excels at writing short reports.",
+          "pinyin": "tā shàn cháng xiě duǎn bào gào。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l7-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Keep the example and adjust the speed afterward.",
+      "tokens": [
+        {
+          "zh": "保留例子，",
+          "pinyin": "bǎo liú lì zǐ，"
+        },
+        {
+          "zh": "调整语速。",
+          "pinyin": "tiáo zhěng yǔ sù。"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "先 and 再 express the order of the two steps."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l7-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the expression for learning a lesson from an experience.",
+      "sentenceBefore": "他从第一次试讲中",
+      "sentenceAfter": "了教训。",
+      "options": [
+        {
+          "text": "保持",
+          "explanation": "保持 means to maintain a state."
+        },
+        {
+          "text": "模仿",
+          "explanation": "模仿 means to imitate a model."
+        },
+        {
+          "text": "吸取",
+          "explanation": "吸取教训 is the standard pairing."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l7-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What does He plan to change next week?",
+      "audioText": "数字现在听得清楚了。下周我会练习怎样把两个例子连接起来。",
+      "options": [
+        {
+          "text": "演讲的主题",
+          "explanation": "The topic is not being changed."
+        },
+        {
+          "text": "例子之间的过渡",
+          "explanation": "The next goal is connecting the examples."
+        },
+        {
+          "text": "数字的读法",
+          "explanation": "The speaker says the figures are now clear."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l7-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Make the feedback actionable.",
+      "speakerLine": "大家都说我讲得太快，具体怎么办？",
+      "options": [
+        {
+          "text": "先在每个关键数字后停一下，再请同伴听一遍。",
+          "explanation": "This gives a small experiment and a way to check it."
+        },
+        {
+          "text": "把所有数字都删掉。",
+          "explanation": "The information still matters."
+        },
+        {
+          "text": "下次直接换个主题。",
+          "explanation": "A topic change does not address the speaking rate."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write a practice plan for a two-minute talk. Keep one strength, change one feature and say how you will check whether it improves.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "我会保留原来容易理解的例子，只调整关键数字附近的语速。周四我准备重录两分钟，每个数字后面停半秒，再请同伴听一遍。如果她一次就能记下两个数字，我会保留这种节奏。",
+    "checklist": [
+      "Preserve one strength.",
+      "Choose a measurable change.",
+      "State how you will check it."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l7-q1",
+      "prompt": "What was the first test of progress?",
+      "options": [
+        {
+          "text": "稿子全部重写。",
+          "explanation": "The script was largely kept."
+        },
+        {
+          "text": "讲得比原来更快。",
+          "explanation": "The aim was to slow down around numbers."
+        },
+        {
+          "text": "同伴第一次播放就能听清两个数字。",
+          "explanation": "This checks whether the specific barrier was removed."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l7-q2",
+      "prompt": "What still needed work?",
+      "options": [
+        {
+          "text": "听众人数太少。",
+          "explanation": "The account concerns clarity, not attendance."
+        },
+        {
+          "text": "例子之间的连接。",
+          "explanation": "The partner still found those transitions unclear."
+        },
+        {
+          "text": "数字后面的停顿。",
+          "explanation": "That change worked."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l7-q3",
+      "prompt": "Why did He keep the example?",
+      "options": [
+        {
+          "text": "他已经擅长举例，主要问题是语速。",
+          "explanation": "The feedback isolated another skill."
+        },
+        {
+          "text": "同伴没有听演讲。",
+          "explanation": "The partner evaluated both versions."
+        },
+        {
+          "text": "老师让他不再修改。",
+          "explanation": "The instructor recommended one targeted change."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

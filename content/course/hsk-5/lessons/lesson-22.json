@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 6,
+  "number": 22,
+  "slug": "hsk5-an-accessible-route",
+  "title": "An accessible route",
+  "chinese": "让大家都能走过去",
+  "pinyin": "ràng dà jiā dōu néng zǒu guò qù",
+  "subtitle": "Compare two routes and write directions that include access details.",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 方便 from 便利 in directions and public notices.",
+    "Use 针对 and 对于 to introduce a problem or viewpoint.",
+    "Give an alternative route that avoids steps."
+  ],
+  "words": [
+    {
+      "hanzi": "方便",
+      "pinyin": "fāng biàn",
+      "meaning": "convenient; make something easier",
+      "hint": "方便出入",
+      "example": {
+        "zh": "入口离服务台近，方便大家询问信息。",
+        "en": "The entrance is near the service desk, making it easy to ask for information.",
+        "pinyin": "rù kǒu lí fú wù tái jìn， fāng biàn dà jiā xún wèn xìn xī。"
+      }
+    },
+    {
+      "hanzi": "便利",
+      "pinyin": "biàn lì",
+      "meaning": "convenience; convenient",
+      "hint": "交通便利",
+      "example": {
+        "zh": "中心附近交通便利，有几条公交线路。",
+        "en": "The center has good transport connections, with several bus routes nearby.",
+        "pinyin": "zhōng xīn fù jìn jiāo tōng biàn lì， yǒu jǐ tiáo gōng jiāo xiàn lù。"
+      }
+    },
+    {
+      "hanzi": "针对",
+      "pinyin": "zhēn duì",
+      "meaning": "address; target",
+      "hint": "针对问题",
+      "example": {
+        "zh": "针对北门的台阶，地图特意标出东门的坡道。",
+        "en": "To address the north entrance’s steps, the map marks the ramp at the east entrance.",
+        "pinyin": "zhēn duì běi mén de tái jiē， dì tú tè yì biāo chū dōng mén de pō dào。"
+      }
+    },
+    {
+      "hanzi": "对于",
+      "pinyin": "duì yú",
+      "meaning": "for; with regard to",
+      "hint": "对于不同人",
+      "example": {
+        "zh": "对于带行李的人，坡道比台阶更方便。",
+        "en": "For people with luggage, the ramp is more convenient than stairs.",
+        "pinyin": "duì yú dài xíng li de rén， pō dào bǐ tái jiē gèng fāng biàn。"
+      }
+    },
+    {
+      "hanzi": "通道",
+      "pinyin": "tōng dào",
+      "meaning": "passage; access route",
+      "hint": "临时通道",
+      "example": {
+        "zh": "临时通道连接停车场和东门。",
+        "en": "The temporary passage connects the parking area with the east gate.",
+        "pinyin": "lín shí tōng dào lián jiē tíng chē chǎng hé dōng mén。"
+      }
+    },
+    {
+      "hanzi": "坡道",
+      "pinyin": "pō dào",
+      "meaning": "ramp; sloped path",
+      "hint": "使用坡道",
+      "example": {
+        "zh": "有轮子的行李可以从坡道推上去。",
+        "en": "Wheeled luggage can be pushed up the ramp.",
+        "pinyin": "yǒu lún zǐ de xíng li kě yǐ cóng pō dào tuī shàng qù。"
+      }
+    },
+    {
+      "hanzi": "入口",
+      "pinyin": "rù kǒu",
+      "meaning": "entrance",
+      "hint": "主要入口",
+      "example": {
+        "zh": "正门是展览的主要入口。",
+        "en": "The front gate is the main entrance to the exhibition.",
+        "pinyin": "zhèng mén shì zhǎn lǎn de zhǔ yào rù kǒu。"
+      }
+    },
+    {
+      "hanzi": "标明",
+      "pinyin": "biāo míng",
+      "meaning": "mark clearly; indicate",
+      "hint": "标明方向",
+      "example": {
+        "zh": "新牌子标明了前往电梯的方向。",
+        "en": "The new sign indicates the way to the elevator.",
+        "pinyin": "xīn pái zi biāo míng le qián wǎng diàn tī de fāng xiàng。"
+      }
+    },
+    {
+      "hanzi": "绕行",
+      "pinyin": "rào xíng",
+      "meaning": "go around by another route",
+      "hint": "绕行东门",
+      "example": {
+        "zh": "如果北门暂时关闭，请绕行东门。",
+        "en": "If the north entrance is temporarily closed, take the route via the east entrance.",
+        "pinyin": "rú guǒ běi mén zàn shí guān bì， qǐng rào xíng dōng mén。"
+      }
+    },
+    {
+      "hanzi": "距离",
+      "pinyin": "jù lí",
+      "meaning": "distance",
+      "hint": "步行距离",
+      "example": {
+        "zh": "地图上写着步行距离约两百米。",
+        "en": "The map gives a walking distance of about 200 meters.",
+        "pinyin": "dì tú shàng xiě zhe bù háng jù lí yuē liǎng bǎi mǐ。"
+      }
+    },
+    {
+      "hanzi": "建议",
+      "pinyin": "jiàn yì",
+      "meaning": "recommend; suggestion",
+      "hint": "提出建议",
+      "example": {
+        "zh": "居民提出建议，希望添加夜间照明。",
+        "en": "Residents suggested adding lighting for night use.",
+        "pinyin": "jū mín tí chū jiàn yì， xī wàng tiān jiā yè jiān zhào míng。"
+      }
+    },
+    {
+      "hanzi": "明确",
+      "pinyin": "míng què",
+      "meaning": "clear; make explicit",
+      "hint": "路线明确",
+      "example": {
+        "zh": "通知应明确写出哪条路线没有台阶。",
+        "en": "The notice should make clear which route has no steps.",
+        "pinyin": "tōng zhī yìng míng què xiě chū nǎ tiáo lù xiàn méi yǒu tái jiē。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare two routes and write directions that include access details.",
+      "lines": [
+        {
+          "chinese": "导航说北门最近，可是我推婴儿车，那里有坡道吗？",
+          "english": "The map says the north gate is closest. Does it have a ramp for my stroller?",
+          "pinyin": "dǎo háng shuō běi mén zuì jìn， kě shì wǒ tuī yīng ér chē， nà lǐ yǒu pō dào ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "北门只有台阶，东门才有坡道。",
+          "english": "The north gate only has steps; the ramp is at the east gate.",
+          "pinyin": "běi mén zhǐ yǒu tái jiē， dōng mén cái yǒu pō dào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "走东门会多远？",
+          "english": "How much farther is the east entrance?",
+          "pinyin": "zǒu dōng mén huì duō yuǎn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "从车站向东走两百米，沿围墙走到有蓝色牌子的入口。",
+          "english": "Head east from the station for 200 meters along the wall to the entrance with a blue sign.",
+          "pinyin": "cóng chē zhàn xiàng dōng zǒu liǎng bǎi mǐ， yán wéi qiáng zǒu dào yǒu lán sè pái zi de rù kǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "图上只写从北门进入，难怪我找不到。",
+          "english": "The map only says enter through the north gate. No wonder I missed it.",
+          "pinyin": "tú shàng zhī xiě cóng běi mén jìn rù， nán guài wǒ zhǎo bú dào。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我们会在图上标明东门，并加上没有台阶的说明。",
+          "english": "We’ll mark the east entrance on the map and say it has no steps.",
+          "pinyin": "wǒ men huì zài tú shàng biāo míng dōng mén， bìng jiā shàng méi yǒu tái jiē de shuō míng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Shortest by distance, usable by whom?",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "活动中心的第一版地图只画了从车站到北门的最近路线。试走那天，有人推婴儿车，有人拉着行李。他们在北门碰到台阶后，只能回到路口再试别的入口。工作人员跟着他们走了一遍，发现东门有坡道，但地图没有标出。",
+          "english": "The activity center’s first map showed only the shortest route from the station to the north entrance. During a walkthrough, some people pushed strollers and others pulled luggage. At the north entrance they found steps and had to go back to the junction to try another gate. Staff walked with them and found a ramp at the unmarked east entrance.",
+          "pinyin": "huó dòng zhōng xīn de dì yī bǎn dì tú zhī huà le cóng chē zhàn dào běi mén de zuì jìn lù xiàn。 shì zǒu nà tiān， yǒu rén tuī yīng ér chē， yǒu rén lā zhe xíng li。 tā men zài běi mén pèng dào tái jiē hòu， zhǐ néng huí dào lù kǒu zài shì bié de rù kǒu。 gōng zuò rén yuán gēn zhe tā men zǒu le yí biàn， fā xiàn dōng mén yǒu pō dào， dàn dì tú méi yǒu biāo chū。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "新地图没有取消北门，而是在两条路线旁分别写出距离和通行条件。它还用蓝色牌子作为到达东门的地标，帮助第一次来的人在路口作选择。",
+          "english": "The new map kept the north entrance and gave each route’s distance and access conditions. It also identified the blue sign at the east entrance as a landmark so first-time visitors could choose correctly at the junction.",
+          "pinyin": "xīn dì tú méi yǒu qǔ xiāo běi mén， ér shì zài liǎng tiáo lù xiàn páng fēn bié xiě chū jù lí hé tōng xíng tiáo jiàn。 tā hái yòng lán sè pái zǐ zuò wéi dào dá dōng mén de dì biāo， bāng zhù dì yī cì lái de rén zài lù kǒu zuò xuǎn zé。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l22-g1",
+      "title": "方便 and 便利",
+      "formula": "方便 + person or action / 条件便利",
+      "summary": "Both can express convenience. 方便 readily describes something making an action easier, while 便利 is common in more formal descriptions of conditions or access.",
+      "examples": [
+        {
+          "zh": "入口离服务台近，方便大家询问信息。",
+          "en": "The entrance is near the service desk, making it easy to ask for information.",
+          "pinyin": "rù kǒu lí fú wù tái jìn， fāng biàn dà jiā xún wèn xìn xī。"
+        },
+        {
+          "zh": "中心附近交通便利，有几条公交线路。",
+          "en": "The center has good transport connections, with several bus routes nearby.",
+          "pinyin": "zhōng xīn fù jìn jiāo tōng biàn lì， yǒu jǐ tiáo gōng jiāo xiàn lù。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l22-g2",
+      "title": "Target a problem or introduce a perspective",
+      "formula": "针对 + issue / 对于 + people or subject",
+      "summary": "针对 identifies an issue a measure addresses. 对于 introduces whose perspective or what topic the statement concerns.",
+      "examples": [
+        {
+          "zh": "针对北门的台阶，地图特意标出东门的坡道。",
+          "en": "To address the north entrance’s steps, the map marks the ramp at the east entrance.",
+          "pinyin": "zhēn duì běi mén de tái jiē， dì tú tè yì biāo chū dōng mén de pō dào。"
+        },
+        {
+          "zh": "对于带行李的人，坡道比台阶更方便。",
+          "en": "For people with luggage, the ramp is more convenient than stairs.",
+          "pinyin": "duì yú dài xíng li de rén， pō dào bǐ tái jiē gèng fāng biàn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l22-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "If the north gate is temporarily closed, take the route via the east entrance.",
+      "tokens": [
+        {
+          "zh": "请",
+          "pinyin": "qǐng"
+        },
+        {
+          "zh": "东门。",
+          "pinyin": "dōng mén。"
+        },
+        {
+          "zh": "如果北门暂时关闭，",
+          "pinyin": "rú guǒ běi mén zàn shí guān bì，"
+        },
+        {
+          "zh": "绕行",
+          "pinyin": "rào xíng"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "A condition comes before an alternate direction."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l22-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the word for a measure directly addressing the obstacle.",
+      "sentenceBefore": "地图",
+      "sentenceAfter": "北门有台阶的问题增加了另一条路线。",
+      "options": [
+        {
+          "text": "因此",
+          "explanation": "因此 would introduce a conclusion, not take the problem as its object."
+        },
+        {
+          "text": "包括",
+          "explanation": "This does not express that the map addresses the problem."
+        },
+        {
+          "text": "针对",
+          "explanation": "The added route responds to a specific problem."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l22-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which entrance has a ramp?",
+      "audioText": "北门只有台阶，有坡道的入口在东边，门外有蓝色牌子。",
+      "options": [
+        {
+          "text": "两个入口都有坡道",
+          "explanation": "The recording distinguishes them."
+        },
+        {
+          "text": "东门",
+          "explanation": "The east entrance has the ramp."
+        },
+        {
+          "text": "北门",
+          "explanation": "The north gate only has steps."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l22-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Give a step-free route with a recognizable landmark.",
+      "speakerLine": "我推婴儿车，从车站走哪个门比较方便？",
+      "options": [
+        {
+          "text": "向东走两百米，从有蓝色牌子的东门走坡道。",
+          "explanation": "The reply gives distance, landmark and step-free access."
+        },
+        {
+          "text": "走最近的北门，没有必要问路。",
+          "explanation": "That route has steps."
+        },
+        {
+          "text": "两个门都一样，往哪边走都行。",
+          "explanation": "The routes differ in access."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write a notice for first-time visitors who need a step-free route. State the distance, direction and landmark, and name the difference at the north entrance.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "从车站到北门的路最短，但入口只有台阶。对于推婴儿车或使用轮椅的访客，请从车站沿围墙向东走约两百米，找到门口有蓝色牌子的东门。这里有坡道，可以直接进入活动中心。",
+    "checklist": [
+      "Give direction, distance and a landmark.",
+      "Identify where the ramp is.",
+      "Keep the distinction between the closest and step-free entrances."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l22-q1",
+      "prompt": "What did the original map optimize?",
+      "options": [
+        {
+          "text": "坡道的数量。",
+          "explanation": "It omitted the ramp."
+        },
+        {
+          "text": "各类访客的不同通行条件。",
+          "explanation": "The revised map added those conditions."
+        },
+        {
+          "text": "到入口的距离。",
+          "explanation": "It showed the nearest entrance, with no access details."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l22-q2",
+      "prompt": "How did walkers discover the problem?",
+      "options": [
+        {
+          "text": "中心不再接待访客。",
+          "explanation": "The issue was the route, not admission."
+        },
+        {
+          "text": "亲自试走时在北门遇到台阶。",
+          "explanation": "The barrier appeared during a walkthrough."
+        },
+        {
+          "text": "他们在网上看到东门已经关闭。",
+          "explanation": "The east entrance was usable."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l22-q3",
+      "prompt": "What does the revised map preserve?",
+      "options": [
+        {
+          "text": "两个入口的路线和各自的条件。",
+          "explanation": "Both options are useful for different people."
+        },
+        {
+          "text": "只留下较长的那条路。",
+          "explanation": "It kept the original entrance as well."
+        },
+        {
+          "text": "不给初次到访者提供地标。",
+          "explanation": "A blue sign was added as a landmark."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -28,6 +28,7 @@ import { SentenceBuilder } from "./steps/SentenceBuilder";
 import { ExerciseWorkbook } from "./steps/ExerciseWorkbook";
 import { DailyPhrases } from "./steps/DailyPhrases";
 import { Challenge } from "./steps/Challenge";
+import { WritingPractice, type WritingSession } from "./steps/WritingPractice";
 
 const PINYIN_NUDGE_DISMISSED_KEY = "mandario:pinyin-nudge-dismissed:v1";
 const TEXT_SIZE_PREF_KEY = "mandario:learn-text-size:v1";
@@ -59,6 +60,8 @@ export function LessonStudio({
   const previousIndex = useRef(0);
   const [index, setIndex] = useState(0);
   const [practiceRound, setPracticeRound] = useState(0);
+  const [writingDraft, setWritingDraft] = useState<{ lessonSlug: string; text: string } | null>(null);
+  const [writingSession, setWritingSession] = useState<{ lessonSlug: string; session: WritingSession } | null>(null);
   const [ready, setReady] = useState(false);
   const [storageError, setStorageError] = useState(false);
   const [accountSynced, setAccountSynced] = useState(false);
@@ -556,6 +559,15 @@ export function LessonStudio({
           )}
           {step.kind === "phrases" && lesson.phrases && (
             <DailyPhrases phrases={lesson.phrases} />
+          )}
+          {step.kind === "writing" && lesson.writing && (
+            <WritingPractice
+              task={lesson.writing}
+              draft={writingDraft?.lessonSlug === lesson.slug ? writingDraft.text : ""}
+              onDraftChange={text => setWritingDraft({ lessonSlug: lesson.slug, text })}
+              session={writingSession?.lessonSlug === lesson.slug ? writingSession.session : null}
+              onSessionChange={session => setWritingSession({ lessonSlug: lesson.slug, session })}
+            />
           )}
           {step.kind === "challenge" && (
             <Challenge lesson={lesson} nextLesson={nextLesson} onPass={markComplete} />

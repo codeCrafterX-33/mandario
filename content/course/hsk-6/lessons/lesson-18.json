@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 5,
+  "number": 18,
+  "slug": "hsk6-the-cost-of-prevention",
+  "title": "The cost of prevention",
+  "chinese": "风险出现前的取舍",
+  "pinyin": "fēng xiǎn chū xiàn qián de qǔ shě",
+  "subtitle": "Compare anticipatory measures with emergency response and explain why both matter.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 防范、预警 and 应急.",
+    "Read the trade-off between fixed spending and avoided interruption.",
+    "Summarize the decision and its review threshold."
+  ],
+  "words": [
+    {
+      "hanzi": "防范",
+      "pinyin": "fáng fàn",
+      "meaning": "take precautions against",
+      "hint": "防范风险",
+      "example": {
+        "zh": "学校在雨季前疏通水沟，以防范积水风险。",
+        "en": "The school cleared drains before the rainy season as a precaution against standing water.",
+        "pinyin": "xué xiào zài yǔ jì qián shū tōng shuǐ gōu， yǐ fáng fàn jī shuǐ fēng xiǎn。"
+      }
+    },
+    {
+      "hanzi": "预警",
+      "pinyin": "yù jǐng",
+      "meaning": "warn in advance; early warning",
+      "hint": "发布预警",
+      "example": {
+        "zh": "水位到达警戒线时，系统会发布预警。",
+        "en": "The system issues an early warning at the alert level.",
+        "pinyin": "shuǐ wèi dào dá jǐng jiè xiàn shí， xì tǒng huì fā bù yù jǐng。"
+      }
+    },
+    {
+      "hanzi": "应急",
+      "pinyin": "yìng jí",
+      "meaning": "respond to an emergency",
+      "hint": "应急处置",
+      "example": {
+        "zh": "通道出现积水后，值班人员启动应急处置。",
+        "en": "Staff started the emergency response after water accumulated on the path.",
+        "pinyin": "tōng dào chū xiàn jī shuǐ hòu， zhí bān rén yuán qǐ dòng yìng jí chǔ zhì。"
+      }
+    },
+    {
+      "hanzi": "防护",
+      "pinyin": "fáng hù",
+      "meaning": "protect; protective",
+      "hint": "防护措施",
+      "example": {
+        "zh": "电气设备移到高处也是一种防护措施。",
+        "en": "Moving electrical equipment to a higher place is also a protective measure.",
+        "pinyin": "diàn qì shè bèi yí dào gāo chù yě shì yì zhǒng fáng hù cuò shī。"
+      }
+    },
+    {
+      "hanzi": "警戒",
+      "pinyin": "jǐng jiè",
+      "meaning": "be on alert; alert threshold",
+      "hint": "警戒水位",
+      "example": {
+        "zh": "仪器将当前水位和警戒水位相比较。",
+        "en": "The sensor compares the current water level with the alert level.",
+        "pinyin": "yí qì jiāng dāng qián shuǐ wèi hé jǐng jiè shuǐ wèi xiāng bǐ jiào。"
+      }
+    },
+    {
+      "hanzi": "排水",
+      "pinyin": "pái shuǐ",
+      "meaning": "drain water; drainage",
+      "hint": "排水沟",
+      "example": {
+        "zh": "工作人员检查了校门口的排水沟。",
+        "en": "Staff inspected the drainage channel at the school gate.",
+        "pinyin": "gōng zuò rén yuán jiǎn chá le xiào mén kǒu de pái shuǐ gōu。"
+      }
+    },
+    {
+      "hanzi": "筹备",
+      "pinyin": "chóu bèi",
+      "meaning": "prepare; make arrangements",
+      "hint": "筹备演练",
+      "example": {
+        "zh": "管理处正在筹备一次应急演练。",
+        "en": "Management is preparing an emergency drill.",
+        "pinyin": "guǎn lǐ chù zhèng zài chóu bèi yí cì yìng jí yǎn liàn。"
+      }
+    },
+    {
+      "hanzi": "经费",
+      "pinyin": "jīng fèi",
+      "meaning": "allocated funding",
+      "hint": "专项经费",
+      "example": {
+        "zh": "预算里有一笔用于清理水沟的专项经费。",
+        "en": "The budget reserves funds for cleaning drainage channels.",
+        "pinyin": "yù suàn lǐ yǒu yì bǐ yòng yú qīng lǐ shuǐ gōu de zhuān xiàng jīng fèi。"
+      }
+    },
+    {
+      "hanzi": "隐患",
+      "pinyin": "yǐn huàn",
+      "meaning": "latent danger",
+      "hint": "排查隐患",
+      "example": {
+        "zh": "检查小组发现旧井盖是一个通行隐患。",
+        "en": "Inspectors found that an old cover presented a safety hazard.",
+        "pinyin": "jiǎn chá xiǎo zǔ fā xiàn jiù jǐng gài shì yí gè tōng xíng yǐn huàn。"
+      }
+    },
+    {
+      "hanzi": "临界",
+      "pinyin": "lín jiè",
+      "meaning": "at or near a critical threshold",
+      "hint": "临界状态",
+      "example": {
+        "zh": "水位已接近临界状态，需要继续观察。",
+        "en": "The water level is approaching a critical point and needs closer monitoring.",
+        "pinyin": "shuǐ wèi yǐ jiē jìn lín jiè zhuàng tài， xū yào jì xù guān chá。"
+      }
+    },
+    {
+      "hanzi": "演练",
+      "pinyin": "yǎn liàn",
+      "meaning": "drill; rehearsed exercise",
+      "hint": "开展演练",
+      "example": {
+        "zh": "新员工每年要参加一次疏散演练。",
+        "en": "New staff take part in an evacuation drill each year.",
+        "pinyin": "xīn yuán gōng měi nián yào cān jiā yí cì shū sàn yǎn liàn。"
+      }
+    },
+    {
+      "hanzi": "损耗",
+      "pinyin": "sǔn hào",
+      "meaning": "loss or depletion through use or damage",
+      "hint": "计算损耗",
+      "example": {
+        "zh": "维修组除了材料费用，还计算了设备损耗。",
+        "en": "The maintenance team counted equipment wear as well as material costs.",
+        "pinyin": "wéi xiū zǔ chú le cái liào fèi yòng， hái jì suàn le shè bèi sǔn hào。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare anticipatory measures with emergency response and explain why both matter.",
+      "lines": [
+        {
+          "chinese": "去年没积水，今年为什么还拨钱清理排水沟？",
+          "english": "There was no standing water last year. Why budget for drain clearing again?",
+          "pinyin": "qù nián méi jī shuǐ， jīn nián wèi shén me hái bō qián qīng lǐ pái shuǐ gōu？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "一年没有出事，不能说明排水沟一直通畅。",
+          "english": "A year without an incident doesn’t show that the drains always run freely.",
+          "pinyin": "yì nián méi yǒu chū shì， bù néng shuō míng pái shuǐ gōu yì zhí tōng chàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那预警系统能不能代替清理？",
+          "english": "Can the early warning system replace cleaning?",
+          "pinyin": "nà yù jǐng xì tǒng néng bu néng dài tì qīng lǐ？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "它能通知值班员，并不能让堵住的水沟通畅。",
+          "english": "It can notify the attendant. It cannot clear a clog.",
+          "pinyin": "tā néng tōng zhī zhí bān yuán， bìng bù néng ràng dǔ zhù de shuǐ gōu tōng chàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那就把清理、预警和应急安排分别列出。",
+          "english": "Let’s list clearing, warnings and emergency response separately.",
+          "pinyin": "nà jiù bǎ qīng lǐ、 yù jǐng hé yìng jí ān pái fēn bié liè chū。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对，试点结束后再按积水次数和封路时间衡量效果。",
+          "english": "Yes. After the trial, assess water accumulation incidents and closure times separately.",
+          "pinyin": "duì， shì diǎn jié shù hòu zài àn jī shuǐ cì shù hé fēng lù shí jiān héng liáng xiào guǒ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "One quiet year is weak evidence",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区去年没有因积水封路，有人提议取消清理排水沟的费用，只保留水位预警设备。主管指出，预警只能在水位升高时提醒值班人员，无法降低水沟堵塞的概率；如果应急器材不在现场，收到预警后也难以及时处置。",
+          "english": "The community had no water-related closures last year, so someone proposed eliminating drain maintenance and keeping only the water-level alert equipment. The supervisor pointed out that an alert tells staff when water rises but cannot make a blockage less likely. And if emergency equipment is unavailable, staff may struggle to respond in time.",
+          "pinyin": "shè qū qù nián méi yǒu yīn jī shuǐ fēng lù， yǒu rén tí yì qǔ xiāo qīng lǐ pái shuǐ gōu de fèi yòng， zhī bǎo liú shuǐ wèi yù jǐng shè bèi。 zhǔ guǎn zhǐ chū， yù jǐng zhī néng zài shuǐ wèi shēng gāo shí tí xǐng zhí bān rén yuán， wú fǎ jiàng dī shuǐ gōu dǔ sè de gài lǜ； rú guǒ yìng jí qì cái bú zài xiàn chǎng， shōu dào yù jǐng hòu yě nán yǐ jí shí chǔ zhì。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "委员会试行一个雨季：雨前定期清理并检查隐患，超过警戒线就发出预警；实际出现积水时，由值班员临时封闭受影响路段、指引绕行。试行结束后，按积水次数和封路时间复查经费是否得到有效使用。",
+          "english": "The committee agreed to a one-season trial: clear drains and inspect for hazards before rain, issue warnings above the threshold, and have the attendant close affected sections and direct detours if water pools. At the end of the trial, it will use incident frequency and closure duration to assess how well the funds were used.",
+          "pinyin": "wěi yuán huì shì xíng yí gè yǔ jì： yǔ qián dìng qī qīng lǐ bìng jiǎn chá yǐn huàn， chāo guò jǐng jiè xiàn jiù fā chū yù jǐng； shí jì chū xiàn jī shuǐ shí， yóu zhí bān yuán lín shí fēng bì shòu yǐng xiǎng lù duàn、 zhǐ yǐn rào xíng。 shì xíng jié shù hòu， àn jī shuǐ cì shù hé fēng lù shí jiān fù chá jīng fèi shì fǒu dé dào yǒu xiào shǐ yòng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l18-g1",
+      "title": "防范、预警 and 应急",
+      "formula": "事前防范 / 提前预警 / 应急处置",
+      "summary": "防范 reduces risk in advance. 预警 alerts people to signs of danger. 应急 describes actions when the situation develops. Neither warning nor response replaces preventive maintenance.",
+      "examples": [
+        {
+          "zh": "学校在雨季前疏通水沟，以防范积水风险。",
+          "en": "The school cleared drains before the rainy season as a precaution against standing water.",
+          "pinyin": "xué xiào zài yǔ jì qián shū tōng shuǐ gōu， yǐ fáng fàn jī shuǐ fēng xiǎn。"
+        },
+        {
+          "zh": "水位到达警戒线时，系统会发布预警。",
+          "en": "The system issues an early warning at the alert level.",
+          "pinyin": "shuǐ wèi dào dá jǐng jiè xiàn shí， xì tǒng huì fā bù yù jǐng。"
+        },
+        {
+          "zh": "通道出现积水后，值班人员启动应急处置。",
+          "en": "Staff started the emergency response after water accumulated on the path.",
+          "pinyin": "tōng dào chū xiàn jī shuǐ hòu， zhí bān rén yuán qǐ dòng yìng jí chǔ zhì。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l18-g2",
+      "title": "Different thresholds, different actions",
+      "formula": "超过 + threshold + 就… / 出现 + condition + 时…",
+      "summary": "State what activates a warning and what triggers a separate response.",
+      "examples": [
+        {
+          "zh": "委员会试行一个雨季：雨前定期清理并检查隐患，超过警戒线就发出预警；实际出现积水时，由值班员临时封闭受影响路段、指引绕行。试行结束后，按积水次数和封路时间复查经费是否得到有效使用。",
+          "en": "The committee agreed to a one-season trial: clear drains and inspect for hazards before rain, issue warnings above the threshold, and have the attendant close affected sections and direct detours if water pools. At the end of the trial, it will use incident frequency and closure duration to assess how well the funds were used.",
+          "pinyin": "wěi yuán huì shì xíng yí gè yǔ jì： yǔ qián dìng qī qīng lǐ bìng jiǎn chá yǐn huàn， chāo guò jǐng jiè xiàn jiù fā chū yù jǐng； shí jì chū xiàn jī shuǐ shí， yóu zhí bān yuán lín shí fēng bì shòu yǐng xiǎng lù duàn、 zhǐ yǐn rào xíng。 shì xíng jié shù hòu， àn jī shuǐ cì shù hé fēng lù shí jiān fù chá jīng fèi shì fǒu dé dào yǒu xiào shǐ yòng。"
+        },
+        {
+          "zh": "对，试点结束后再按积水次数和封路时间衡量效果。",
+          "en": "Yes. After the trial, assess water accumulation incidents and closure times separately.",
+          "pinyin": "duì， shì diǎn jié shù hòu zài àn jī shuǐ cì shù hé fēng lù shí jiān héng liáng xiào guǒ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l18-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "If the level exceeds the alert threshold, the system issues a warning.",
+      "tokens": [
+        {
+          "zh": "超过警戒线时，",
+          "pinyin": "chāo guò jǐng jiè xiàn shí，"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "水位",
+          "pinyin": "shuǐ wèi"
+        },
+        {
+          "zh": "系统",
+          "pinyin": "xì tǒng"
+        },
+        {
+          "zh": "发出预警。",
+          "pinyin": "fā chū yù jǐng。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The condition triggers a warning, not necessarily a closure."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l18-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the term for reacting to water already covering the path.",
+      "sentenceBefore": "发现通道积水后，值班员启动了",
+      "sentenceAfter": "处置。",
+      "options": [
+        {
+          "text": "应急",
+          "explanation": "It describes an immediate operational response."
+        },
+        {
+          "text": "预警",
+          "explanation": "This would describe warning of a possible incident."
+        },
+        {
+          "text": "经费",
+          "explanation": "Funding does not describe the action."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l18-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What information will the committee review?",
+      "audioText": "试行结束后，要比较积水次数以及每次封路持续的时间。",
+      "options": [
+        {
+          "text": "上下班人数和门卫名单",
+          "explanation": "Neither is mentioned."
+        },
+        {
+          "text": "警戒设备的价格和颜色",
+          "explanation": "The review concerns outcomes."
+        },
+        {
+          "text": "积水次数和封路时间",
+          "explanation": "These are the two named measures."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l18-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why a warning is only one layer.",
+      "speakerLine": "已经装了预警设备，还需要日常清理吗？",
+      "options": [
+        {
+          "text": "不需要，去年没出事说明以后也不会。",
+          "explanation": "One quiet year cannot establish future conditions."
+        },
+        {
+          "text": "需要。预警能提醒值班人员，清理则能减少发生堵塞的可能。",
+          "explanation": "The reply distinguishes detection from prevention."
+        },
+        {
+          "text": "不需要，设备能自动疏通水沟。",
+          "explanation": "The equipment only signals rising water."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the proposal to cut spending, why a warning alone was insufficient, and how the trial will be judged.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "社区去年未因积水封路，有人因此建议只保留预警，取消水沟清理。主管指出，预警不能防止堵塞，也不能代替现场处置。委员会决定试行一个雨季，雨前清理和检查，超过警戒线时预警，出现积水时封闭受影响路段。试行后将用积水次数和封路时间评估经费效果。",
+    "checklist": [
+      "Name the evidence behind the proposed cut.",
+      "Distinguish prevention, warning and response.",
+      "Preserve both review measures."
+    ],
+    "source": "社区去年没有因积水封路，有人提议取消清理排水沟的费用，只保留水位预警设备。主管指出，预警只能在水位升高时提醒值班人员，无法降低水沟堵塞的概率；如果应急器材不在现场，收到预警后也难以及时处置。\n\n委员会试行一个雨季：雨前定期清理并检查隐患，超过警戒线就发出预警；实际出现积水时，由值班员临时封闭受影响路段、指引绕行。试行结束后，按积水次数和封路时间复查经费是否得到有效使用。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l18-q1",
+      "prompt": "Why did someone initially propose a budget cut?",
+      "options": [
+        {
+          "text": "去年没有因积水封路。",
+          "explanation": "The proposal relied on the previous year."
+        },
+        {
+          "text": "排水沟已经全部拆除。",
+          "explanation": "No such change was stated."
+        },
+        {
+          "text": "所有预警设备坏了。",
+          "explanation": "The proposal retained them."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l18-q2",
+      "prompt": "What did the committee do after water accumulated?",
+      "options": [
+        {
+          "text": "取消所有预警。",
+          "explanation": "Warnings remained part of the plan."
+        },
+        {
+          "text": "等到雨季结束再处理。",
+          "explanation": "The attendant acted as needed."
+        },
+        {
+          "text": "临时封闭受影响路段并指引绕行。",
+          "explanation": "This is the response to an actual incident."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l18-q3",
+      "prompt": "What remained a trial rather than a long-term rule?",
+      "options": [
+        {
+          "text": "水沟是否用于排水。",
+          "explanation": "That was not disputed."
+        },
+        {
+          "text": "一个雨季的清理与预警、应急组合。",
+          "explanation": "It would be reviewed at the end of the season."
+        },
+        {
+          "text": "是否报告去年有积水封路。",
+          "explanation": "The year’s closure history was established."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 2,
+  "number": 6,
+  "slug": "hsk5-a-presentation-that-landed",
+  "title": "A presentation that landed",
+  "chinese": "讲得清也要听得懂",
+  "pinyin": "jiǎng dé qīng yě yào tīng dé dǒng",
+  "subtitle": "Present one finding clearly and explain how the audience can check it.",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Use 表达 for putting ideas into words and 表明 for showing what evidence supports.",
+    "Move from a stated topic to a related question with 至于.",
+    "Revise a presentation opening to state the evidence and its limits."
+  ],
+  "words": [
+    {
+      "hanzi": "表达",
+      "pinyin": "biǎo dá",
+      "meaning": "express; put into words",
+      "hint": "表达意见",
+      "example": {
+        "zh": "她用一个例子来表达自己的意见。",
+        "en": "She used an example to express her view.",
+        "pinyin": "tā yòng yí gè lì zǐ lái biǎo dá zì jǐ de yì jiàn。"
+      }
+    },
+    {
+      "hanzi": "表明",
+      "pinyin": "biǎo míng",
+      "meaning": "show; indicate",
+      "hint": "数据表明",
+      "example": {
+        "zh": "数据表明，上午的等候时间缩短了。",
+        "en": "The data show that morning wait times fell.",
+        "pinyin": "shù jù biǎo míng， shàng wǔ de děng hòu shí jiān suō duǎn le。"
+      }
+    },
+    {
+      "hanzi": "表现",
+      "pinyin": "biǎo xiàn",
+      "meaning": "performance; show",
+      "hint": "演讲表现",
+      "example": {
+        "zh": "大家觉得她在演讲中的表现很自然。",
+        "en": "Everyone thought she came across naturally in the talk.",
+        "pinyin": "dà jiā jué de tā zài yǎn jiǎng zhōng de biǎo xiàn hěn zì rán。"
+      }
+    },
+    {
+      "hanzi": "表面",
+      "pinyin": "biǎo miàn",
+      "meaning": "surface; outward appearance",
+      "hint": "表面上",
+      "example": {
+        "zh": "表面上看，两个班的成绩差不多。",
+        "en": "At first glance, the scores of the two classes look similar.",
+        "pinyin": "biǎo miàn shàng kàn， liǎng gè bān de chéng jì chà bù duō。"
+      }
+    },
+    {
+      "hanzi": "表情",
+      "pinyin": "biǎo qíng",
+      "meaning": "facial expression",
+      "hint": "表情紧张",
+      "example": {
+        "zh": "他的表情有点紧张，但声音很稳。",
+        "en": "He looked a little nervous, but his voice was steady.",
+        "pinyin": "tā de biǎo qíng yǒu diǎn jǐn zhāng， dàn shēng yīn hěn wěn。"
+      }
+    },
+    {
+      "hanzi": "演讲",
+      "pinyin": "yǎn jiǎng",
+      "meaning": "speech; give a talk",
+      "hint": "公开演讲",
+      "example": {
+        "zh": "我准备了一场关于图书馆的演讲。",
+        "en": "I prepared a talk about the library.",
+        "pinyin": "wǒ zhǔn bèi le yì chǎng guān yú tú shū guǎn de yǎn jiǎng。"
+      }
+    },
+    {
+      "hanzi": "说服",
+      "pinyin": "shuō fú",
+      "meaning": "persuade",
+      "hint": "说服听众",
+      "example": {
+        "zh": "光靠漂亮的图表很难说服听众。",
+        "en": "Attractive charts alone rarely persuade an audience.",
+        "pinyin": "guāng kào piào liang de tú biǎo hěn nán shuō fú tīng zhòng。"
+      }
+    },
+    {
+      "hanzi": "主题",
+      "pinyin": "zhǔ tí",
+      "meaning": "theme; subject",
+      "hint": "确定主题",
+      "example": {
+        "zh": "我们先确定主题，再选能说明问题的例子。",
+        "en": "We first settle on a topic, then choose examples that illustrate it.",
+        "pinyin": "wǒ men xiān què dìng zhǔ tí， zài xuǎn néng shuō míng wèn tí de lì zǐ。"
+      }
+    },
+    {
+      "hanzi": "观念",
+      "pinyin": "guān niàn",
+      "meaning": "idea; way of thinking",
+      "hint": "改变观念",
+      "example": {
+        "zh": "这次试验改变了他们对预约的观念。",
+        "en": "The trial changed how they thought about reservations.",
+        "pinyin": "zhè cì shì yàn gǎi biàn le tā men duì yù yuē de guān niàn。"
+      }
+    },
+    {
+      "hanzi": "鼓掌",
+      "pinyin": "gǔ zhǎng",
+      "meaning": "applaud",
+      "hint": "听众鼓掌",
+      "example": {
+        "zh": "演讲结束后，听众鼓掌了。",
+        "en": "The audience applauded when the talk ended.",
+        "pinyin": "yǎn jiǎng jié shù hòu， tīng zhòng gǔ zhǎng le。"
+      }
+    },
+    {
+      "hanzi": "发言",
+      "pinyin": "fā yán",
+      "meaning": "speak at a meeting; remarks",
+      "hint": "准备发言",
+      "example": {
+        "zh": "她最后发言，补充了一个重要细节。",
+        "en": "She spoke last and added an important detail.",
+        "pinyin": "tā zuì hòu fā yán， bǔ chōng le yí gè zhòng yào xì jié。"
+      }
+    },
+    {
+      "hanzi": "参考",
+      "pinyin": "cān kǎo",
+      "meaning": "consult; use for reference",
+      "hint": "供大家参考",
+      "example": {
+        "zh": "这份名单只供大家参考。",
+        "en": "This list is for reference only.",
+        "pinyin": "zhè fèn míng dān zhī gòng dà jiā cān kǎo。"
+      }
+    },
+    {
+      "hanzi": "诚恳",
+      "pinyin": "chéng kěn",
+      "meaning": "sincere; earnest",
+      "hint": "态度诚恳",
+      "example": {
+        "zh": "他诚恳地承认样本还不够大。",
+        "en": "He candidly acknowledged that the sample was still small.",
+        "pinyin": "tā chéng kěn dì chéng rèn yàng běn hái bú gòu dà。"
+      }
+    },
+    {
+      "hanzi": "至于",
+      "pinyin": "zhì yú",
+      "meaning": "as for",
+      "hint": "转向相关问题",
+      "example": {
+        "zh": "至于下午是否也有变化，还要再观察。",
+        "en": "As for whether afternoons changed too, we still need to observe.",
+        "pinyin": "zhì yú xià wǔ shì fǒu yě yǒu biàn huà， hái yào zài guān chá。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Present one finding clearly and explain how the audience can check it.",
+      "lines": [
+        {
+          "chinese": "第一张图放了四种颜色，我怕听众找不到重点。",
+          "english": "The first chart uses four colors. I’m afraid listeners won’t know where to look.",
+          "pinyin": "dì yī zhāng tú fàng le sì zhǒng yán sè， wǒ pà tīng zhòng zhǎo bú dào zhòng diǎn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先说结论吧：试行期间，上午的队伍变短了。",
+          "english": "Start with the finding: during the trial, morning queues got shorter.",
+          "pinyin": "xiān shuō jié lùn ba： shì xíng qī jiān， shàng wǔ de duì wu biàn duǎn le。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那下午的记录呢？",
+          "english": "What about the afternoon observations?",
+          "pinyin": "nà xià wǔ de jì lù ne？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "下午只记了两天，暂时不能下结论。",
+          "english": "We only have two afternoons on record. It is too soon to draw a conclusion.",
+          "pinyin": "xià wǔ zhī jì le liǎng tiān， zàn shí bù néng xià jié lùn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我把记录日期放在图表下面，大家就能自己查。",
+          "english": "I’ll put the dates below the chart so people can check for themselves.",
+          "pinyin": "wǒ bǎ jì lù rì qī fàng zài tú biǎo xià miàn， dà jiā jiù néng zì jǐ chá。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "这样就清楚多了，最后再请听众提出问题。",
+          "english": "Much clearer. End by inviting questions.",
+          "pinyin": "zhè yàng jiù qīng chǔ duō le， zuì hòu zài qǐng tīng zhòng tí chū wèn tí。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The slide that earned a question",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "林安本来想用四张图介绍新的预约方法。试讲时，同学记住了图表的颜色，却说不出她想说明什么。她于是保留一张图，在标题里写明试行期间上午等候时间缩短，并在图下标出记录日期。",
+          "english": "Lin An initially planned to describe the new booking method in four charts. In rehearsal, classmates remembered the colors but could not say what the charts showed. She kept one chart, stated in its title that morning waits fell during the trial, and put the observation dates underneath.",
+          "pinyin": "lín ān běn lái xiǎng yòng sì zhāng tú jiè shào xīn de yù yuē fāng fǎ。 shì jiǎng shí， tóng xué jì zhù le tú biǎo de yán sè， què shuō bù chū tā xiǎng shuō míng shén me。 tā yú shì bǎo liú yì zhāng tú， zài biāo tí lǐ xiě míng shì xíng qī jiān shàng wǔ děng hòu shí jiān suō duǎn， bìng zài tú xià biāo chū jì lù rì qī。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "正式发言后，一位听众问下午能否采用同一方法。林安说上午有连续两周的记录，下午只有两天，还不能判断效果。她邀请听众下周一起补记下午的情况。",
+          "english": "After the talk, a listener asked whether the method should also be used in the afternoons. Lin An said there were two consecutive weeks of morning records but only two afternoons, too few to judge the result. She invited the audience to help collect afternoon records the following week.",
+          "pinyin": "zhèng shì fā yán hòu， yí wèi tīng zhòng wèn xià wǔ néng fǒu cǎi yòng tóng yì fāng fǎ。 lín ān shuō shàng wǔ yǒu lián xù liǎng zhōu de jì lù， xià wǔ zhǐ yǒu liǎng tiān， hái bù néng pàn duàn xiào guǒ。 tā yāo qǐng tīng zhòng xià zhōu yī qǐ bǔ jì xià wǔ de qíng kuàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l6-g1",
+      "title": "表明 and 表达",
+      "formula": "表达 + a view / evidence + 表明 + a finding",
+      "summary": "A person uses 表达 to put a thought into words. Evidence uses 表明 to indicate a finding.",
+      "examples": [
+        {
+          "zh": "她用一个例子来表达自己的意见。",
+          "en": "She used an example to express her view.",
+          "pinyin": "tā yòng yí gè lì zǐ lái biǎo dá zì jǐ de yì jiàn。"
+        },
+        {
+          "zh": "数据表明，上午的等候时间缩短了。",
+          "en": "The data show that morning wait times fell.",
+          "pinyin": "shù jù biǎo míng， shàng wǔ de děng hòu shí jiān suō duǎn le。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l6-g2",
+      "title": "Set up a related question",
+      "formula": "关于 + topic / 至于 + separate issue",
+      "summary": "关于 introduces a topic. 至于 shifts to a related point whose answer may differ.",
+      "examples": [
+        {
+          "zh": "我准备了一场关于图书馆的演讲。",
+          "en": "I prepared a talk about the library.",
+          "pinyin": "wǒ zhǔn bèi le yì chǎng guān yú tú shū guǎn de yǎn jiǎng。"
+        },
+        {
+          "zh": "至于下午是否也有变化，还要再观察。",
+          "en": "As for whether afternoons changed too, we still need to observe.",
+          "pinyin": "zhì yú xià wǔ shì fǒu yě yǒu biàn huà， hái yào zài guān chá。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l6-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "As for whether afternoons changed too, we need to observe further.",
+      "tokens": [
+        {
+          "zh": "下午是否也有变化，",
+          "pinyin": "xià wǔ shì fǒu yě yǒu biàn huà，"
+        },
+        {
+          "zh": "再观察。",
+          "pinyin": "zài guān chá。"
+        },
+        {
+          "zh": "至于",
+          "pinyin": "zhì yú"
+        },
+        {
+          "zh": "还要",
+          "pinyin": "hái yào"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "至于 flags the related question before the main clause answers it."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l6-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose a verb that suits a measured finding.",
+      "sentenceBefore": "连续两周的记录",
+      "sentenceAfter": "上午的队伍变短了。",
+      "options": [
+        {
+          "text": "表明",
+          "explanation": "The records indicate a finding."
+        },
+        {
+          "text": "表达",
+          "explanation": "A person may express a view."
+        },
+        {
+          "text": "鼓掌",
+          "explanation": "The records cannot applaud."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l6-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "How much afternoon evidence is available?",
+      "audioText": "上午的记录有两周，下午只记了两天，不能直接作比较。",
+      "options": [
+        {
+          "text": "整整两周",
+          "explanation": "That is the morning sample."
+        },
+        {
+          "text": "完全没有记录",
+          "explanation": "There are records for two afternoons."
+        },
+        {
+          "text": "只有两天",
+          "explanation": "The speaker contrasts two afternoons with two weeks of morning data."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l6-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Acknowledge the limit and suggest a way to check.",
+      "speakerLine": "下午是不是也会少排队？",
+      "options": [
+        {
+          "text": "我们不需要任何记录。",
+          "explanation": "This discards the basis for comparison."
+        },
+        {
+          "text": "现在还不能判断。下周可以继续记录下午的等候时间。",
+          "explanation": "This keeps the uncertainty and proposes more evidence."
+        },
+        {
+          "text": "当然，上午有效就一定能推广。",
+          "explanation": "This assumes the result generalizes."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write an opening for the talk. Name one measured finding, give the period it covers, and explain what is still unknown.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "今天我想介绍预约试行的结果。连续两周的上午记录表明，试行后大家等候的时间缩短了，记录日期已经标在图下。至于下午是否也有变化，目前只有两天的数据，我们还需要继续观察。",
+    "checklist": [
+      "Name the measured result.",
+      "Specify the observation period.",
+      "Distinguish the morning finding from the open question."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l6-q1",
+      "prompt": "What made the revised slide easier to interpret?",
+      "options": [
+        {
+          "text": "标题直接写出上午的发现，图下标明日期。",
+          "explanation": "The claim and evidence period were visible."
+        },
+        {
+          "text": "增加了更多不同颜色。",
+          "explanation": "The revision removed excess charts."
+        },
+        {
+          "text": "不再说明数据的来源时间。",
+          "explanation": "The change added the date range."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l6-q2",
+      "prompt": "What did Lin An propose after the talk?",
+      "options": [
+        {
+          "text": "立刻在下午全面采用新方法。",
+          "explanation": "She said there was too little evidence."
+        },
+        {
+          "text": "删除上午的记录。",
+          "explanation": "The morning evidence remained useful."
+        },
+        {
+          "text": "和听众一起补记下午情况。",
+          "explanation": "She invited them to collect missing observations."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l6-q3",
+      "prompt": "Which phrase introduces the separate afternoon question?",
+      "options": [
+        {
+          "text": "正式发言后",
+          "explanation": "This sets the time."
+        },
+        {
+          "text": "至于下午是否也有变化",
+          "explanation": "至于 shifts to that related point."
+        },
+        {
+          "text": "表面上看",
+          "explanation": "This introduces a first impression."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

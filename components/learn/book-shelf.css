@@ -831,11 +831,36 @@
   width: min(100%, 760px);
 }
 
-.bs-revision .bs-start-btn {
+.bs-revision-open {
+  position: absolute;
+  z-index: 120;
+  left: 50%;
+  bottom: 53px;
+  transform: translateX(-50%);
+  width: calc(var(--bs-d, 150px) * .92);
+  height: calc(var(--bs-H) * .88);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.bs-revision-open .bs-start-btn {
   display: inline-flex;
   min-height: 44px;
   align-items: center;
   gap: 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.bs-revision-open:hover .bs-start-btn {
+  background: #104653;
+}
+
+.bs-revision-open:focus-visible {
+  outline: 2px solid var(--bs-accent);
+  outline-offset: 3px;
 }
 
 .bs-revision-notebooks .bs-sp {

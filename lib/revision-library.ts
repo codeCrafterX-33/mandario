@@ -18,7 +18,7 @@ export const revisionSeries = [
     id: "mandario",
     title: "Mandario",
     chineseTitle: "实用汉语",
-    description: "Mandario HSK 1–4",
+    description: "Mandario HSK 1–6",
     tracks: courseTrackList.filter(track => track.id !== "elementary-1"),
   },
 ];

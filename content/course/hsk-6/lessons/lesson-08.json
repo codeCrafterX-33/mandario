@@ -1,0 +1,511 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 2,
+  "number": 8,
+  "slug": "hsk6-when-trust-must-be-rebuilt",
+  "title": "When trust must be rebuilt",
+  "chinese": "信任怎样重新建立",
+  "pinyin": "xìn rèn zěn yàng chóng xīn jiàn lì",
+  "subtitle": "Evaluate an organization’s promise against what it actually delivered.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 承诺 from 兑现.",
+    "Interpret the timing and scope of 一经…即….",
+    "Summarize what was delivered and what still requires follow-up."
+  ],
+  "words": [
+    {
+      "hanzi": "承诺",
+      "pinyin": "chéng nuò",
+      "meaning": "commit; promise",
+      "hint": "公开承诺",
+      "example": {
+        "zh": "中心承诺每周更新一次处理进度。",
+        "en": "The center pledged to update progress once a week.",
+        "pinyin": "zhōng xīn chéng nuò měi zhōu gēng xīn yí cì chǔ lǐ jìn dù。"
+      }
+    },
+    {
+      "hanzi": "兑现",
+      "pinyin": "duì xiàn",
+      "meaning": "make good on; fulfill",
+      "hint": "兑现承诺",
+      "example": {
+        "zh": "他们按时公布数据，兑现了第一个承诺。",
+        "en": "They kept their first promise by publishing data on time.",
+        "pinyin": "tā men àn shí gōng bù shù jù， duì xiàn le dì yī gè chéng nuò。"
+      }
+    },
+    {
+      "hanzi": "信誉",
+      "pinyin": "xìn yù",
+      "meaning": "credibility; reputation for reliability",
+      "hint": "恢复信誉",
+      "example": {
+        "zh": "恢复信誉需要长期稳定的记录。",
+        "en": "Rebuilding credibility requires a consistently reliable record.",
+        "pinyin": "huī fù xìn yù xū yào cháng qī wěn dìng de jì lù。"
+      }
+    },
+    {
+      "hanzi": "补偿",
+      "pinyin": "bǔ cháng",
+      "meaning": "compensate; make up for",
+      "hint": "补偿损失",
+      "example": {
+        "zh": "主办方提出补偿参与者的交通费。",
+        "en": "The organizer offered to reimburse participants' travel costs.",
+        "pinyin": "zhǔ bàn fāng tí chū bǔ cháng cān yù zhě de jiāo tōng fèi。"
+      }
+    },
+    {
+      "hanzi": "公开",
+      "pinyin": "gōng kāi",
+      "meaning": "make public; open",
+      "hint": "公开进度",
+      "example": {
+        "zh": "中心没有公开任何人的个人信息。",
+        "en": "The center did not disclose anyone’s personal information.",
+        "pinyin": "zhōng xīn méi yǒu gōng kāi rèn hé rén de gè rén xìn xī。"
+      }
+    },
+    {
+      "hanzi": "监督",
+      "pinyin": "jiān dū",
+      "meaning": "monitor; oversee",
+      "hint": "接受监督",
+      "example": {
+        "zh": "项目负责人同意接受居民监督。",
+        "en": "The project lead agreed to resident oversight.",
+        "pinyin": "xiàng mù fù zé rén tóng yì jiē shòu jū mín jiān dū。"
+      }
+    },
+    {
+      "hanzi": "处分",
+      "pinyin": "chǔ fèn",
+      "meaning": "disciplinary action",
+      "hint": "作出处分",
+      "example": {
+        "zh": "调查结束前，委员会没有作出处分。",
+        "en": "The committee took no disciplinary action before the inquiry concluded.",
+        "pinyin": "diào chá jié shù qián， wěi yuán huì méi yǒu zuò chū chǔ fèn。"
+      }
+    },
+    {
+      "hanzi": "整顿",
+      "pinyin": "zhěng dùn",
+      "meaning": "put in order; rectify",
+      "hint": "整顿流程",
+      "example": {
+        "zh": "单位计划整顿投诉处理流程。",
+        "en": "The institution plans to overhaul its complaint procedure.",
+        "pinyin": "dān wèi jì huà zhěng dùn tóu sù chǔ lǐ liú chéng。"
+      }
+    },
+    {
+      "hanzi": "保密",
+      "pinyin": "bǎo mì",
+      "meaning": "keep confidential",
+      "hint": "对身份保密",
+      "example": {
+        "zh": "请对留言者的身份保密。",
+        "en": "Please keep the sender’s identity confidential.",
+        "pinyin": "qǐng duì liú yán zhě de shēn fèn bǎo mì。"
+      }
+    },
+    {
+      "hanzi": "缓和",
+      "pinyin": "huǎn hé",
+      "meaning": "ease; soften",
+      "hint": "缓和矛盾",
+      "example": {
+        "zh": "补偿措施缓和了紧张关系。",
+        "en": "The compensation helped ease tensions.",
+        "pinyin": "bǔ cháng cuò shī huǎn hé le jǐn zhāng guān xì。"
+      }
+    },
+    {
+      "hanzi": "丧失",
+      "pinyin": "sàng shī",
+      "meaning": "lose something important",
+      "hint": "丧失信心",
+      "example": {
+        "zh": "反复延期会使居民丧失信心。",
+        "en": "Repeated delays can make residents lose confidence.",
+        "pinyin": "fǎn fù yán qī huì shǐ jū mín sàng shī xìn xīn。"
+      }
+    },
+    {
+      "hanzi": "挽回",
+      "pinyin": "wǎn huí",
+      "meaning": "regain; recover",
+      "hint": "挽回信誉",
+      "example": {
+        "zh": "随着退款到账，中心逐渐挽回了信誉。",
+        "en": "The center gradually recovered its credibility as refunds arrived.",
+        "pinyin": "suí zhe tuì kuǎn dào zhàng， zhōng xīn zhú jiàn wǎn huí le xìn yù。"
+      }
+    },
+    {
+      "hanzi": "声明",
+      "pinyin": "shēng míng",
+      "meaning": "statement; declare",
+      "hint": "发布声明",
+      "example": {
+        "zh": "组织者发布声明，说明退款安排。",
+        "en": "The organizers issued a statement explaining refunds.",
+        "pinyin": "zǔ zhī zhě fā bù shēng míng， shuō míng tuì kuǎn ān pái。"
+      }
+    },
+    {
+      "hanzi": "声誉",
+      "pinyin": "shēng yù",
+      "meaning": "public reputation",
+      "hint": "维护声誉",
+      "example": {
+        "zh": "及时处理投诉有助于维护机构声誉。",
+        "en": "Timely complaint handling helps protect the institution’s reputation.",
+        "pinyin": "jí shí chǔ lǐ tóu sù yǒu zhù yú wéi hù jī gòu shēng yù。"
+      }
+    },
+    {
+      "hanzi": "违背",
+      "pinyin": "wéi bèi",
+      "meaning": "contravene; break",
+      "hint": "违背约定",
+      "example": {
+        "zh": "拖到下个月才通知就违背了原来的约定。",
+        "en": "Waiting until next month to notify people would break the agreement.",
+        "pinyin": "tuō dào xià gè yuè cái tōng zhī jiù wéi bèi le yuán lái de yuē dìng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Evaluate an organization’s promise against what it actually delivered.",
+      "lines": [
+        {
+          "chinese": "声明说退款安排一经确认即会公布。现在可以告诉参与者到了哪一步吗？",
+          "english": "The statement says refund arrangements will be published as soon as they are confirmed. Can you tell participants where things stand?",
+          "pinyin": "shēng míng shuō tuì kuǎn ān pái yì jīng què rèn jí huì gōng bù。 xiàn zài kě yǐ gào sù cān yù zhě dào le nǎ yí bù ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "办法已经公布了，但第一批退款还没有全部到账。",
+          "english": "The procedure has been published, but the first batch of payments has not all arrived.",
+          "pinyin": "bàn fǎ yǐ jīng gōng bù le， dàn dì yī pī tuì kuǎn hái méi yǒu quán bù dào zhàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那周报能分开写已公布、已退款和仍待处理吗？",
+          "english": "Can the weekly update separate published information, completed refunds and items still pending?",
+          "pinyin": "nà zhōu bào néng fēn kāi xiě yǐ gōng bù、 yǐ tuì kuǎn hé réng dài chǔ lǐ ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以，名单只给财务核对，对外只公开合计数。",
+          "english": "Yes. Only finance will see the list. We’ll publish aggregate counts.",
+          "pinyin": "kě yǐ， míng dān zhī gěi cái wù hé duì， duì wài zhī gōng kāi hé jì shù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "什么时候能知道承诺有没有兑现？",
+          "english": "When will we know whether the promise was kept?",
+          "pinyin": "shén me shí hòu néng zhī dào chéng nuò yǒu méi yǒu duì xiàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "月底对照每周记录，看看退款时限有没有达到。",
+          "english": "At month end, we’ll check the weekly records against the refund deadline.",
+          "pinyin": "yuè dǐ duì zhào měi zhōu jì lù， kàn kàn tuì kuǎn shí xiàn yǒu méi yǒu dá dào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A promise with a record behind it",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一所文化中心临时取消讲座，并承诺十个工作日内退还报名费。第一周，中心只公布了退款办法，没有说明款项是否到账。一些参与者把“方案已发布”理解为退款已经完成，随后又联系中心查询。",
+          "english": "A cultural center cancelled a talk and pledged to refund registration fees within ten working days. In the first week it only published the refund procedure and did not say whether payments had arrived. Some registrants took publication to mean the refunds were complete and called to ask again.",
+          "pinyin": "yì suǒ wén huà zhōng xīn lín shí qǔ xiāo jiǎng zuò， bìng chéng nuò shí gè gōng zuò rì nèi tuì huán bào míng fèi。 dì yī zhōu， zhōng xīn zhī gōng bù le tuì kuǎn bàn fǎ， méi yǒu shuō míng kuǎn xiàng shì fǒu dào zhàng。 yì xiē cān yù zhě bǎ “ fāng àn yǐ fā bù ” lǐ jiě wèi tuì kuǎn yǐ jīng wán chéng， suí hòu yòu lián xì zhōng xīn chá xún。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "中心改为每周公布已退款总数和待处理件数，保护参与者身份。月底核对发现，大部分款项按时到账，仍有三笔因账户信息有误延迟。中心联系了这三位参与者，并安排在下一次更新中报告处理结果。",
+          "english": "The center began publishing weekly totals of completed and pending refunds while protecting registrants’ identities. A month-end review found that most payments arrived on time, but three were delayed by incorrect account details. The center contacted those three people and planned to give the outcome in its next update.",
+          "pinyin": "zhōng xīn gǎi wéi měi zhōu gōng bù yǐ tuì kuǎn zǒng shù hé dài chǔ lǐ jiàn shù， bǎo hù cān yù zhě shēn fèn。 yuè dǐ hé duì fā xiàn， dà bù fēn kuǎn xiàng àn shí dào zhàng， réng yǒu sān bǐ yīn zhàng hù xìn xī yǒu wù yán chí。 zhōng xīn lián xì le zhè sān wèi cān yù zhě， bìng ān pái zài xià yí cì gēng xīn zhōng bào gào chǔ lǐ jié guǒ。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l8-g1",
+      "title": "承诺 and 兑现",
+      "formula": "作出承诺 / 兑现承诺",
+      "summary": "承诺 names the promised action. 兑现 reports carrying it out, which can require a record of actual delivery.",
+      "examples": [
+        {
+          "zh": "中心承诺每周更新一次处理进度。",
+          "en": "The center pledged to update progress once a week.",
+          "pinyin": "zhōng xīn chéng nuò měi zhōu gēng xīn yí cì chǔ lǐ jìn dù。"
+        },
+        {
+          "zh": "他们按时公布数据，兑现了第一个承诺。",
+          "en": "They kept their first promise by publishing data on time.",
+          "pinyin": "tā men àn shí gōng bù shù jù， duì xiàn le dì yī gè chéng nuò。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l8-g2",
+      "title": "A formal trigger",
+      "formula": "一经 + confirmation or action，即 + consequence",
+      "summary": "一经…即… links an explicitly stated trigger to a consequence. It can promise publication on confirmation without promising payment at the same moment.",
+      "examples": [
+        {
+          "zh": "声明说退款安排一经确认即会公布。现在可以告诉参与者到了哪一步吗？",
+          "en": "The statement says refund arrangements will be published as soon as they are confirmed. Can you tell participants where things stand?",
+          "pinyin": "shēng míng shuō tuì kuǎn ān pái yì jīng què rèn jí huì gōng bù。 xiàn zài kě yǐ gào sù cān yù zhě dào le nǎ yí bù ma？"
+        },
+        {
+          "zh": "办法已经公布了，但第一批退款还没有全部到账。",
+          "en": "The procedure has been published, but the first batch of payments has not all arrived.",
+          "pinyin": "bàn fǎ yǐ jīng gōng bù le， dàn dì yī pī tuì kuǎn hái méi yǒu quán bù dào zhàng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l8-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The arrangements will be published as soon as they are confirmed.",
+      "tokens": [
+        {
+          "zh": "一经确认，",
+          "pinyin": "yì jīng què rèn，"
+        },
+        {
+          "zh": "予以公布。",
+          "pinyin": "yǔ yǐ gōng bù。"
+        },
+        {
+          "zh": "退款安排",
+          "pinyin": "tuì kuǎn ān pái"
+        },
+        {
+          "zh": "即",
+          "pinyin": "jí"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "一经 introduces the trigger; 即 connects the immediate promised response."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l8-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Say that the institution fulfilled what it promised.",
+      "sentenceBefore": "所有款项已按时到账，中心终于",
+      "sentenceAfter": "了退款承诺。",
+      "options": [
+        {
+          "text": "声明",
+          "explanation": "声明 announces a position; by itself it does not fulfil a promise."
+        },
+        {
+          "text": "兑现",
+          "explanation": "兑现 means fulfilling what was promised."
+        },
+        {
+          "text": "违背",
+          "explanation": "违背 means breaking it."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l8-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What information will be released publicly?",
+      "audioText": "详细名单由财务核对，对外只公布退款和待处理的合计数。",
+      "options": [
+        {
+          "text": "退款和待处理的合计数",
+          "explanation": "Only totals are published."
+        },
+        {
+          "text": "报名者的账户资料",
+          "explanation": "Account details are kept internal."
+        },
+        {
+          "text": "完整的报名名单",
+          "explanation": "The detailed list is for finance."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l8-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Identify the remaining gap when only most refunds have arrived.",
+      "speakerLine": "大部分款项按时到账，可以说全部兑现了吗？",
+      "options": [
+        {
+          "text": "当然，公布方案就等于全部完成。",
+          "explanation": "Publication alone does not settle payments."
+        },
+        {
+          "text": "不能，连一笔退款都没到账。",
+          "explanation": "Most payments arrived on time."
+        },
+        {
+          "text": "还不能，三笔仍然延迟，需要跟进并公布结果。",
+          "explanation": "This acknowledges the completed work and the unresolved cases."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the promise, the reporting change and the remaining cases after the check. State how the center protected participants’ information.",
+    "expectation": "Aim for 95–150 Chinese characters.",
+    "model": "文化中心取消讲座后，承诺十个工作日内退款。首周只公布办法，有人误以为款项已到账。中心随后每周公布已退款和待处理的合计数，不公开个人名单。月底核对发现，大部分按时到账，三笔因账户信息错误延迟，中心已联系当事人并将继续报告进度。",
+    "checklist": [
+      "Keep the original promise.",
+      "Distinguish the procedure from completed refunds.",
+      "Preserve both remaining cases and privacy."
+    ],
+    "source": "一所文化中心临时取消讲座，并承诺十个工作日内退还报名费。第一周，中心只公布了退款办法，没有说明款项是否到账。一些参与者把“方案已发布”理解为退款已经完成，随后又联系中心查询。\n\n中心改为每周公布已退款总数和待处理件数，保护参与者身份。月底核对发现，大部分款项按时到账，仍有三笔因账户信息有误延迟。中心联系了这三位参与者，并安排在下一次更新中报告处理结果。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l8-q1",
+      "prompt": "What did some registrants misunderstand?",
+      "options": [
+        {
+          "text": "以为中心没有提出任何承诺。",
+          "explanation": "It had made a clear promise."
+        },
+        {
+          "text": "以为公布办法就代表款项已经到账。",
+          "explanation": "They treated announcement as completion."
+        },
+        {
+          "text": "以为讲座还会如期举行。",
+          "explanation": "The misunderstanding concerned refunds."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l8-q2",
+      "prompt": "What remained open after review?",
+      "options": [
+        {
+          "text": "三笔因账户信息有误而延迟的退款。",
+          "explanation": "The other cases mostly met the deadline."
+        },
+        {
+          "text": "是不是所有款项都没有处理。",
+          "explanation": "The review established that most had arrived."
+        },
+        {
+          "text": "是否要公开参加者的姓名。",
+          "explanation": "The center decided to protect identities."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l8-q3",
+      "prompt": "What can a member of the public verify from the weekly update?",
+      "options": [
+        {
+          "text": "每个人的账户号码。",
+          "explanation": "Private details remain internal."
+        },
+        {
+          "text": "工作人员获得的处分。",
+          "explanation": "Discipline is not part of the report."
+        },
+        {
+          "text": "已退款和待处理的数量。",
+          "explanation": "These are the published measures."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

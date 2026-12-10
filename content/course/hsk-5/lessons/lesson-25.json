@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 7,
+  "number": 25,
+  "slug": "hsk5-where-the-river-goes",
+  "title": "Where the river goes",
+  "chinese": "河水最后流到哪儿",
+  "pinyin": "hé shuǐ zuì hòu liú dào nǎ ér",
+  "subtitle": "Describe what happens when different waterways meet.",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 形成 from 产生.",
+    "Describe gradual change with 随着…逐渐….",
+    "Explain what observations from two locations can show."
+  ],
+  "words": [
+    {
+      "hanzi": "形成",
+      "pinyin": "xíng chéng",
+      "meaning": "take shape; form",
+      "hint": "形成沙洲",
+      "example": {
+        "zh": "泥沙在河口慢慢形成了沙洲。",
+        "en": "Sediment gradually formed a sandbar at the river mouth.",
+        "pinyin": "ní shā zài hé kǒu màn màn xíng chéng le shā zhōu。"
+      }
+    },
+    {
+      "hanzi": "产生",
+      "pinyin": "chǎn shēng",
+      "meaning": "produce; give rise to",
+      "hint": "产生变化",
+      "example": {
+        "zh": "潮水进入河口时会产生水流变化。",
+        "en": "The tide produces changes in the current as it enters the river mouth.",
+        "pinyin": "cháo shuǐ jìn rù hé kǒu shí huì chǎn shēng shuǐ liú biàn huà。"
+      }
+    },
+    {
+      "hanzi": "随着",
+      "pinyin": "suí zhe",
+      "meaning": "as; along with",
+      "hint": "随着水位下降",
+      "example": {
+        "zh": "随着水位下降，浅滩逐渐露出来。",
+        "en": "As the water level fell, the shoal gradually appeared.",
+        "pinyin": "suí zhe shuǐ wèi xià jiàng， qiǎn tān zhú jiàn lù chū lái。"
+      }
+    },
+    {
+      "hanzi": "逐渐",
+      "pinyin": "zhú jiàn",
+      "meaning": "gradually",
+      "hint": "逐渐清楚",
+      "example": {
+        "zh": "连续观察几天后，变化的规律逐渐清楚了。",
+        "en": "A pattern gradually became clear after several days of observation.",
+        "pinyin": "lián xù guān chá jǐ tiān hòu， biàn huà de guī lǜ zhú jiàn qīng chǔ le。"
+      }
+    },
+    {
+      "hanzi": "流入",
+      "pinyin": "liú rù",
+      "meaning": "flow into",
+      "hint": "流入主河道",
+      "example": {
+        "zh": "两条小河在桥下流入同一条河。",
+        "en": "Two streams flow into the same river under the bridge.",
+        "pinyin": "liǎng tiáo xiǎo hé zài qiáo xià liú rù tóng yì tiáo hé。"
+      }
+    },
+    {
+      "hanzi": "流动",
+      "pinyin": "liú dòng",
+      "meaning": "flow; move",
+      "hint": "水体流动",
+      "example": {
+        "zh": "这处弯道的水流动得比较慢。",
+        "en": "The water flows relatively slowly around this bend.",
+        "pinyin": "zhè chù wān dào de shuǐ liú dòng dé bǐ jiào màn。"
+      }
+    },
+    {
+      "hanzi": "河口",
+      "pinyin": "hé kǒu",
+      "meaning": "river mouth",
+      "hint": "到达河口",
+      "example": {
+        "zh": "游客可以沿东岸走到河口。",
+        "en": "Visitors can walk along the east bank to the river mouth.",
+        "pinyin": "yóu kè kě yǐ yán dōng àn zǒu dào hé kǒu。"
+      }
+    },
+    {
+      "hanzi": "潮水",
+      "pinyin": "cháo shuǐ",
+      "meaning": "tidal water; tide",
+      "hint": "潮水退去",
+      "example": {
+        "zh": "潮水退去以后，河边露出了一片泥地。",
+        "en": "After the tide went out, a muddy area appeared along the river.",
+        "pinyin": "cháo shuǐ tuì qù yǐ hòu， hé biān lù chū le yí piàn ní dì。"
+      }
+    },
+    {
+      "hanzi": "泥沙",
+      "pinyin": "ní shā",
+      "meaning": "sediment",
+      "hint": "泥沙沉积",
+      "example": {
+        "zh": "水流放慢时，一部分泥沙会沉下来。",
+        "en": "When the current slows, some sediment settles.",
+        "pinyin": "shuǐ liú fàng màn shí， yí bù fen ní shā huì chén xià lái。"
+      }
+    },
+    {
+      "hanzi": "观察",
+      "pinyin": "guān chá",
+      "meaning": "observe",
+      "hint": "连续观察",
+      "example": {
+        "zh": "小组准备连续观察两个站点。",
+        "en": "The group plans to observe two sites repeatedly.",
+        "pinyin": "xiǎo zǔ zhǔn bèi lián xù guān chá liǎng gè zhàn diǎn。"
+      }
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jì lù",
+      "meaning": "record; log",
+      "hint": "记录水位",
+      "example": {
+        "zh": "大家按固定时间记录水位。",
+        "en": "Everyone records the water level at set times.",
+        "pinyin": "dà jiā àn gù dìng shí jiān jì lù shuǐ wèi。"
+      }
+    },
+    {
+      "hanzi": "明显",
+      "pinyin": "míng xiǎn",
+      "meaning": "clear; noticeable",
+      "hint": "变化明显",
+      "example": {
+        "zh": "桥下的变化比上游更明显。",
+        "en": "Changes under the bridge were more pronounced than upstream.",
+        "pinyin": "qiáo xià de biàn huà bǐ shàng yóu gèng míng xiǎn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Describe what happens when different waterways meet.",
+      "lines": [
+        {
+          "chinese": "这两条小河在桥下汇合了，之后往哪里流？",
+          "english": "These streams join under the bridge. Where do they go after that?",
+          "pinyin": "zhè liǎng tiáo xiǎo hé zài qiáo xià huì hé le， zhī hòu wǎng nǎ lǐ liú？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "沿着堤岸走，前面就是河口，河水再流进海里。",
+          "english": "Follow the bank to the river mouth. The water then flows into the sea.",
+          "pinyin": "yán zhe dī àn zǒu， qián miàn jiù shì hé kǒu， hé shuǐ zài liú jìn hǎi lǐ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "河口的水为什么看起来有时候往回流？",
+          "english": "Why does the water at the mouth sometimes look like it is going back?",
+          "pinyin": "hé kǒu de shuǐ wèi shén me kàn qǐ lái yǒu shí hòu wǎng huí liú？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "潮水上涨时，靠海的一段水流会出现变化。",
+          "english": "When the tide comes in, the current nearer the sea can change.",
+          "pinyin": "cháo shuǐ shàng zhǎng shí， kào hǎi de yí duàn shuǐ liú huì chū xiàn biàn huà。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我们在上游和河口各记一次水位？",
+          "english": "Then shall we record the water level at a site upstream and at the mouth?",
+          "pinyin": "nà wǒ men zài shàng yóu hé hé kǒu gè jì yí cì shuǐ wèi？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "最好在同一时间记录，多看几天再作比较。",
+          "english": "Record at the same times and watch for several days before comparing.",
+          "pinyin": "zuì hǎo zài tóng yì shí jiān jì lù， duō kàn jǐ tiān zài zuò bǐ jiào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "One river, different responses",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "学生先在河口观察，发现附近的水位一天内升降很明显。另一组在上游记录，变化却小得多。开始时大家以为是尺子放的位置不同，后来把读数时间和记录方法统一，两处仍表现出类似差别。",
+          "english": "Students first observed the river mouth and saw noticeable water-level changes within a day. Another group logged less variation upstream. They first suspected the gauges were placed differently. After standardizing the timing and method, a similar difference remained.",
+          "pinyin": "xué shēng xiān zài hé kǒu guān chá， fā xiàn fù jìn de shuǐ wèi yì tiān nèi shēng jiàng hěn míng xiǎn。 lìng yì zǔ zài shàng yóu jì lù， biàn huà què xiǎo dé duō。 kāi shǐ shí dà jiā yǐ wéi shì chǐ zi fàng de wèi zhì bù tóng， hòu lái bǎ dú shù shí jiān hé jì lù fāng fǎ tǒng yī， liǎng chù réng biǎo xiàn chū lèi sì chā bié。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "老师请他们同时参考当地潮水时间。随着潮水退去，河口浅滩逐渐露出，上游并没有出现同样明显的变化。学生据此写下两处的差异，没有把一次观察当成整条河所有时段的结论。",
+          "english": "Their teacher asked them also to consult local tide times. As the tide went out, a shoal emerged at the mouth, with no equally marked change upstream. Students recorded the difference without treating one observation as a conclusion about the entire river at all times.",
+          "pinyin": "lǎo shī qǐng tā men tóng shí cān kǎo dāng dì cháo shuǐ shí jiān。 suí zhe cháo shuǐ tuì qù， hé kǒu qiǎn tān zhú jiàn lù chū， shàng yóu bìng méi yǒu chū xiàn tóng yàng míng xiǎn de biàn huà。 xué shēng jù cǐ xiě xià liǎng chù de chā yì， méi yǒu bǎ yí cì guān chá dàng chéng zhěng tiáo hé suǒ yǒu shí duàn de jié lùn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l25-g1",
+      "title": "形成 and 产生",
+      "formula": "地貌形成 / 条件产生变化",
+      "summary": "形成 emphasizes a shape, arrangement or pattern coming into being. 产生 is broader and often names what a condition causes.",
+      "examples": [
+        {
+          "zh": "泥沙在河口慢慢形成了沙洲。",
+          "en": "Sediment gradually formed a sandbar at the river mouth.",
+          "pinyin": "ní shā zài hé kǒu màn màn xíng chéng le shā zhōu。"
+        },
+        {
+          "zh": "潮水进入河口时会产生水流变化。",
+          "en": "The tide produces changes in the current as it enters the river mouth.",
+          "pinyin": "cháo shuǐ jìn rù hé kǒu shí huì chǎn shēng shuǐ liú biàn huà。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l25-g2",
+      "title": "Link gradual developments",
+      "formula": "随着 + changing condition，subject + 逐渐 + development",
+      "summary": "随着 sets the changing circumstance. 逐渐 tells how the result unfolds over time.",
+      "examples": [
+        {
+          "zh": "随着水位下降，浅滩逐渐露出来。",
+          "en": "As the water level fell, the shoal gradually appeared.",
+          "pinyin": "suí zhe shuǐ wèi xià jiàng， qiǎn tān zhú jiàn lù chū lái。"
+        },
+        {
+          "zh": "老师请他们同时参考当地潮水时间。随着潮水退去，河口浅滩逐渐露出，上游并没有出现同样明显的变化。学生据此写下两处的差异，没有把一次观察当成整条河所有时段的结论。",
+          "en": "Their teacher asked them also to consult local tide times. As the tide went out, a shoal emerged at the mouth, with no equally marked change upstream. Students recorded the difference without treating one observation as a conclusion about the entire river at all times.",
+          "pinyin": "lǎo shī qǐng tā men tóng shí cān kǎo dāng dì cháo shuǐ shí jiān。 suí zhe cháo shuǐ tuì qù， hé kǒu qiǎn tān zhú jiàn lù chū， shàng yóu bìng méi yǒu chū xiàn tóng yàng míng xiǎn de biàn huà。 xué shēng jù cǐ xiě xià liǎng chù de chā yì， méi yǒu bǎ yí cì guān chá dàng chéng zhěng tiáo hé suǒ yǒu shí duàn de jié lùn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l25-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "As the level fell, the shoal gradually appeared.",
+      "tokens": [
+        {
+          "zh": "水位下降，",
+          "pinyin": "shuǐ wèi xià jiàng，"
+        },
+        {
+          "zh": "逐渐",
+          "pinyin": "zhú jiàn"
+        },
+        {
+          "zh": "随着",
+          "pinyin": "suí zhe"
+        },
+        {
+          "zh": "浅滩",
+          "pinyin": "qiǎn tān"
+        },
+        {
+          "zh": "露出来。",
+          "pinyin": "lù chū lái。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "随着 frames one change; 逐渐 describes the pace of the other."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l25-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Describe the slow development of a visible landform.",
+      "sentenceBefore": "泥沙经过多年沉积，慢慢",
+      "sentenceAfter": "了沙洲。",
+      "options": [
+        {
+          "text": "流动",
+          "explanation": "It describes motion but does not take the landform as its result."
+        },
+        {
+          "text": "观察",
+          "explanation": "No person is observing here."
+        },
+        {
+          "text": "形成",
+          "explanation": "The sediment took the shape of a sandbar."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l25-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What should students keep consistent across the two sites?",
+      "audioText": "两个站点都要在同一时间读数，并采用相同的记录办法。",
+      "options": [
+        {
+          "text": "两处的潮水高度",
+          "explanation": "The purpose is to compare, not to force the same level."
+        },
+        {
+          "text": "时间和记录方法",
+          "explanation": "Both are named."
+        },
+        {
+          "text": "河流宽度和水的颜色",
+          "explanation": "Those characteristics may differ."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l25-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Qualify the conclusion when a reading is very localized.",
+      "speakerLine": "河口变化大，能说整条河每个地方都一样吗？",
+      "options": [
+        {
+          "text": "不能。可以报告河口的结果，再和上游的同一时段记录比较。",
+          "explanation": "It distinguishes a local observation from a general claim."
+        },
+        {
+          "text": "能，一个地方就代表整条河。",
+          "explanation": "The two sites were different."
+        },
+        {
+          "text": "不用再记时间，水位和时段无关。",
+          "explanation": "Timing matters to comparison."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short notice comparing the water-level observations at the two sites. Include the shared method and a limit on the conclusion.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "我们在同一时间用相同办法记录河口和上游的水位。随着潮水退去，河口的浅滩逐渐露出，上游变化较小。这说明两个观察点在这段时间的情况不同，但不能用这次记录说明整条河在所有时段的变化。",
+    "checklist": [
+      "Name both observation points.",
+      "Describe their shared measurement method.",
+      "Limit the finding to the observed places and times."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l25-q1",
+      "prompt": "What difference did the students observe?",
+      "options": [
+        {
+          "text": "上游和河口都没有波动。",
+          "explanation": "The observations showed variation."
+        },
+        {
+          "text": "两处从来不在同一天观测。",
+          "explanation": "They standardized the timing."
+        },
+        {
+          "text": "河口水位的变化更明显。",
+          "explanation": "The range upstream was smaller."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l25-q2",
+      "prompt": "Why did they unify the measuring method?",
+      "options": [
+        {
+          "text": "为了停止记录河口。",
+          "explanation": "Both sites remained in the comparison."
+        },
+        {
+          "text": "为了检查差别是否来自记录方式。",
+          "explanation": "They wanted to rule out inconsistent measurements."
+        },
+        {
+          "text": "为了把河水高度调成一致。",
+          "explanation": "They were observing, not controlling the water."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l25-q3",
+      "prompt": "What did they avoid when reporting?",
+      "options": [
+        {
+          "text": "把一次观察推广到整条河和所有时段。",
+          "explanation": "Their evidence was local and time-specific."
+        },
+        {
+          "text": "说明浅滩逐渐露出来。",
+          "explanation": "They kept that observation."
+        },
+        {
+          "text": "参考当地的潮水时间。",
+          "explanation": "They used tide information."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

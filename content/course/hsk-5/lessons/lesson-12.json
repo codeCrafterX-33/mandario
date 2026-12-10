@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 3,
+  "number": 12,
+  "slug": "hsk5-choices-for-different-buyers",
+  "title": "Choices for different buyers",
+  "chinese": "不同人有不同选择",
+  "pinyin": "bù tóng rén yǒu bù tóng xuǎn zé",
+  "subtitle": "Compare the same offer from the perspective of two buyers.",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Use 消费 and 销售 from the buyer’s and seller’s perspectives.",
+    "Qualify a recommendation with 对…而言.",
+    "Read beyond the advertised price."
+  ],
+  "words": [
+    {
+      "hanzi": "消费",
+      "pinyin": "xiāo fèi",
+      "meaning": "consume; spending",
+      "hint": "消费习惯",
+      "example": {
+        "zh": "每个人的消费习惯不一样。",
+        "en": "People have different spending habits.",
+        "pinyin": "měi gè rén de xiāo fèi xí guàn bù yí yàng。"
+      }
+    },
+    {
+      "hanzi": "销售",
+      "pinyin": "xiāo shòu",
+      "meaning": "sell; sales",
+      "hint": "销售记录",
+      "example": {
+        "zh": "销售记录表明小包装更受欢迎。",
+        "en": "Sales records show the small package is more popular.",
+        "pinyin": "xiāo shòu jì lù biǎo míng xiǎo bāo zhuāng gèng shòu huān yíng。"
+      }
+    },
+    {
+      "hanzi": "促销",
+      "pinyin": "cù xiāo",
+      "meaning": "sales promotion",
+      "hint": "促销活动",
+      "example": {
+        "zh": "周末有一次促销活动。",
+        "en": "There is a promotion this weekend.",
+        "pinyin": "zhōu mò yǒu yí cì cù xiāo huó dòng。"
+      }
+    },
+    {
+      "hanzi": "折扣",
+      "pinyin": "zhé kòu",
+      "meaning": "discount",
+      "hint": "享受折扣",
+      "example": {
+        "zh": "一次购买五件可以享受折扣。",
+        "en": "Buy five items at once to get a discount.",
+        "pinyin": "yí cì gòu mǎi wǔ jiàn kě yǐ xiǎng shòu zhé kòu。"
+      }
+    },
+    {
+      "hanzi": "商品",
+      "pinyin": "shāng pǐn",
+      "meaning": "goods; merchandise",
+      "hint": "比较商品",
+      "example": {
+        "zh": "她先比较了两种商品的使用期限。",
+        "en": "She first compared the shelf lives of the two products.",
+        "pinyin": "tā xiān bǐ jiào le liǎng zhǒng shāng pǐn de shǐ yòng qī xiàn。"
+      }
+    },
+    {
+      "hanzi": "划算",
+      "pinyin": "huá suàn",
+      "meaning": "good value; worthwhile",
+      "hint": "不一定划算",
+      "example": {
+        "zh": "买得多却用不完，并不划算。",
+        "en": "Buying more is poor value if you cannot use it all.",
+        "pinyin": "mǎi dé duō què yòng bù wán， bìng bú huá suàn。"
+      }
+    },
+    {
+      "hanzi": "预计",
+      "pinyin": "yù jì",
+      "meaning": "estimate; expect",
+      "hint": "预计用量",
+      "example": {
+        "zh": "预计用量只有两瓶，就不用买整箱。",
+        "en": "If you expect to use only two bottles, you need not buy a case.",
+        "pinyin": "yù jì yòng liáng zhǐ yǒu liǎng píng， jiù bú yòng mǎi zhěng xiāng。"
+      }
+    },
+    {
+      "hanzi": "保存",
+      "pinyin": "bǎo cún",
+      "meaning": "store; preserve",
+      "hint": "保存条件",
+      "example": {
+        "zh": "开封后的保存条件写在瓶子上。",
+        "en": "The storage requirements after opening are printed on the bottle.",
+        "pinyin": "kāi fēng hòu de bǎo cún tiáo jiàn xiě zài píng zi shàng。"
+      }
+    },
+    {
+      "hanzi": "浪费",
+      "pinyin": "làng fèi",
+      "meaning": "waste",
+      "hint": "减少浪费",
+      "example": {
+        "zh": "先算用量有助于减少浪费。",
+        "en": "Estimating what you need first helps reduce waste.",
+        "pinyin": "xiān suàn yòng liáng yǒu zhù yú jiǎn shǎo làng fèi。"
+      }
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎn zé",
+      "meaning": "choose; choice",
+      "hint": "不同选择",
+      "example": {
+        "zh": "预算相同，两个人仍可能作出不同的选择。",
+        "en": "Two people with the same budget may still choose differently.",
+        "pinyin": "yù suàn xiāng tóng， liǎng gè rén réng kě néng zuò chū bù tóng de xuǎn zé。"
+      }
+    },
+    {
+      "hanzi": "数量",
+      "pinyin": "shù liàng",
+      "meaning": "quantity",
+      "hint": "购买数量",
+      "example": {
+        "zh": "收据上有购买数量。",
+        "en": "The receipt lists the quantity purchased.",
+        "pinyin": "shōu jù shàng yǒu gòu mǎi shù liàng。"
+      }
+    },
+    {
+      "hanzi": "优点",
+      "pinyin": "yōu diǎn",
+      "meaning": "advantage; strength",
+      "hint": "主要优点",
+      "example": {
+        "zh": "小包装的优点是容易携带。",
+        "en": "The main advantage of the small package is that it is easy to carry.",
+        "pinyin": "xiǎo bāo zhuāng de yōu diǎn shì róng yì xié dài。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare the same offer from the perspective of two buyers.",
+      "lines": [
+        {
+          "chinese": "这箱墨水打八折，我们应该买一整箱吗？",
+          "english": "This box of ink is 20 percent off. Should we buy a whole case?",
+          "pinyin": "zhè xiāng mò shuǐ dǎ bā zhé， wǒ men yīng gāi mǎi yì zhěng xiāng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对印刷室而言可能划算。我们一个学期只用两瓶。",
+          "english": "It might be good value for the print room. We use only two bottles a term.",
+          "pinyin": "duì yìn shuā shì ér yán kě néng huá suàn。 wǒ men yí gè xué qī zhī yòng liǎng píng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "大包装每瓶便宜五元，为什么还是不合适？",
+          "english": "The larger package saves five yuan per bottle. Why doesn’t it make sense?",
+          "pinyin": "dà bāo zhuāng měi píng pián yi wǔ yuán， wèi shén me hái shì bù hé shì？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "剩下的可能过期，而且我们没有地方保存。",
+          "english": "The rest may expire, and we have nowhere to store it.",
+          "pinyin": "shèng xià de kě néng guò qī， ér qiě wǒ men méi yǒu dì fāng bǎo cún。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那买两瓶，等用完再补货。",
+          "english": "Let’s get two bottles and buy more when they run out.",
+          "pinyin": "nà mǎi liǎng píng， děng yòng wán zài bǔ huò。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以。下学期如果用量增加，再比较整箱价格。",
+          "english": "Good. If usage increases next term, we’ll compare the case price again.",
+          "pinyin": "kě yǐ。 xià xué qī rú guǒ yòng liáng zēng jiā， zài bǐ jiào zhěng xiāng jià gé。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The cheaper unit is not enough",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "同一个促销广告吸引了两个买家。印刷室每月要用六瓶墨水，有地方存货，所以选择折扣价的整箱。学生社团整个学期预计只用两瓶，也没有合适的储藏空间，最后按原价买了两瓶。",
+          "english": "Two buyers saw the same promotion. The print room uses six bottles of ink per month and has storage, so it bought a discounted case. A student club expected to use only two bottles all term and lacked storage, so it bought two at the regular price.",
+          "pinyin": "tóng yí gè cù xiāo guǎng gào xī yǐn le liǎng gè mǎi jiā。 yìn shuā shì měi yuè yào yòng liù píng mò shuǐ， yǒu dì fāng cún huò， suǒ yǐ xuǎn zé zhé kòu jià de zhěng xiāng。 xué shēng shè tuán zhěng gè xué qī yù jì zhī yòng liǎng píng， yě méi yǒu hé shì de chǔ cáng kōng jiān， zuì hòu àn yuán jià mǎi le liǎng píng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "小包装单价高，社团的实际支出却更少。店里的销售数字只记录买了多少瓶，不能说明每个买家用了多少，或这个选择对谁更划算。",
+          "english": "The smaller purchase had a higher unit price but cost the club less in total. The shop’s sales figures show bottles purchased, not how many each buyer used or who received better value.",
+          "pinyin": "xiǎo bāo zhuāng dān jià gāo， shè tuán de shí jì zhī chū què gèng shǎo。 diàn lǐ de xiāo shòu shù zì zhī jì lù mǎi le duō shǎo píng， bù néng shuō míng měi gè mǎi jiā yòng le duō shǎo， huò zhè ge xuǎn zé duì shuí gèng huá suàn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l12-g1",
+      "title": "消费 and 销售",
+      "formula": "顾客消费 / 店家销售",
+      "summary": "消费 describes the buyer’s spending or use. 销售 describes the seller’s activities or recorded sales.",
+      "examples": [
+        {
+          "zh": "每个人的消费习惯不一样。",
+          "en": "People have different spending habits.",
+          "pinyin": "měi gè rén de xiāo fèi xí guàn bù yí yàng。"
+        },
+        {
+          "zh": "销售记录表明小包装更受欢迎。",
+          "en": "Sales records show the small package is more popular.",
+          "pinyin": "xiāo shòu jì lù biǎo míng xiǎo bāo zhuāng gèng shòu huān yíng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l12-g2",
+      "title": "A recommendation for a specific group",
+      "formula": "对 + buyer + 而言，assessment",
+      "summary": "对…而言 names whose circumstances make a recommendation reasonable. A second buyer may reach a different conclusion.",
+      "examples": [
+        {
+          "zh": "对印刷室而言可能划算。我们一个学期只用两瓶。",
+          "en": "It might be good value for the print room. We use only two bottles a term.",
+          "pinyin": "duì yìn shuā shì ér yán kě néng huá suàn。 wǒ men yí gè xué qī zhī yòng liǎng píng。"
+        },
+        {
+          "zh": "预算相同，两个人仍可能作出不同的选择。",
+          "en": "Two people with the same budget may still choose differently.",
+          "pinyin": "yù suàn xiāng tóng， liǎng gè rén réng kě néng zuò chū bù tóng de xuǎn zé。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l12-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Buying more than you can use is poor value.",
+      "tokens": [
+        {
+          "zh": "却",
+          "pinyin": "què"
+        },
+        {
+          "zh": "并不",
+          "pinyin": "bìng bù"
+        },
+        {
+          "zh": "买得多",
+          "pinyin": "mǎi dé duō"
+        },
+        {
+          "zh": "用不完，",
+          "pinyin": "yòng bù wán，"
+        },
+        {
+          "zh": "划算。",
+          "pinyin": "huá suàn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "却 links the attractive quantity to its practical drawback."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l12-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Speak from the seller’s viewpoint.",
+      "sentenceBefore": "店家公布了上个月的",
+      "sentenceAfter": "记录。",
+      "options": [
+        {
+          "text": "销售",
+          "explanation": "Sales records track the seller’s transactions."
+        },
+        {
+          "text": "保存",
+          "explanation": "This refers to storage or retention."
+        },
+        {
+          "text": "浪费",
+          "explanation": "This does not name the transaction record."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l12-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which buyer has a reason to buy the larger package?",
+      "audioText": "印刷室每月用六瓶，学生社团整个学期只用两瓶。",
+      "options": [
+        {
+          "text": "学生社团",
+          "explanation": "The student group needs far less."
+        },
+        {
+          "text": "两个买家用量一样",
+          "explanation": "The recording states different amounts."
+        },
+        {
+          "text": "印刷室",
+          "explanation": "Regular use makes the quantity practical."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l12-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain the club’s choice.",
+      "speakerLine": "整箱每瓶便宜，你们为什么只买两瓶？",
+      "options": [
+        {
+          "text": "买大包装永远不合适。",
+          "explanation": "Other buyers may benefit from it."
+        },
+        {
+          "text": "对我们而言，两瓶已经够用，买多了还可能过期。",
+          "explanation": "The answer identifies demand and waste."
+        },
+        {
+          "text": "因为整箱的每瓶价格更高。",
+          "explanation": "The promotion reduces its unit price."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Recommend a choice to the student club. Explain expected use, the drawback of the case and when the club should reconsider.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "对学生社团而言，先买两瓶更合适。虽然整箱每瓶便宜，但我们一个学期只用两瓶，也没有足够的地方保存，剩下的可能浪费。等下学期确定用量增加后，再比较整箱和单买的总价格。",
+    "checklist": [
+      "Identify the buyer and expected use.",
+      "Compare the discount with storage and waste.",
+      "Name a condition for revisiting the choice."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l12-q1",
+      "prompt": "Why did the print room choose the case?",
+      "options": [
+        {
+          "text": "有固定用量，也有存放空间。",
+          "explanation": "Its demand and storage made the discount useful."
+        },
+        {
+          "text": "每学期只用两瓶。",
+          "explanation": "That was the club’s forecast."
+        },
+        {
+          "text": "店家没有出售小包装。",
+          "explanation": "The club bought two individual bottles."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l12-q2",
+      "prompt": "What information can the sales figures establish?",
+      "options": [
+        {
+          "text": "每个买家用掉多少墨水。",
+          "explanation": "Usage is not observed."
+        },
+        {
+          "text": "哪一个买家受益最多。",
+          "explanation": "Value depends on each buyer’s circumstances."
+        },
+        {
+          "text": "购买了多少瓶。",
+          "explanation": "They measure sales, not use."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l12-q3",
+      "prompt": "What was lower for the club?",
+      "options": [
+        {
+          "text": "储存时间一定更长。",
+          "explanation": "The account does not compare shelf life by package."
+        },
+        {
+          "text": "这次购买的实际总支出。",
+          "explanation": "Two bottles cost less in total."
+        },
+        {
+          "text": "小包装的单价。",
+          "explanation": "The larger package had the lower unit price."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

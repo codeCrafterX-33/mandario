@@ -8,6 +8,8 @@ import {
   allCourseLessons,
   courseTrackList,
   courseTracks,
+  hskTrackIds,
+  isCourseTrackId,
   resolveCourseTrack,
 } from '@/lib/chinese-course';
 import { BookShelfHero } from '@/components/learn/BookShelfHero';
@@ -39,13 +41,18 @@ export default async function LearnPage({
 
 
   if (requestedTrack === 'hsk') {
-    return <HskLevelsLanding resume={resumeFor(courseTrackList.filter(t => t.id.startsWith("hsk-")).map(t => t.id))} hsk1Track={courseTracks['hsk-1']} hsk2Track={courseTracks['hsk-2']} hsk3Track={courseTracks['hsk-3']} hsk4Track={courseTracks['hsk-4']} />;
+    const volumes = hskTrackIds.map(id => {
+      const { lessons, units } = courseTracks[id];
+      return {
+        id,
+        ready: lessons.length,
+        total: units.reduce((count, unit) => count + unit.lessons.length, 0),
+      };
+    });
+    return <HskLevelsLanding resume={resumeFor([...hskTrackIds])} volumes={volumes} />;
   }
 
-  const hasExplicitTrack =
-    requestedTrack === 'elementary-1' || requestedTrack === 'hsk-1' || requestedTrack === 'hsk-2' || requestedTrack === 'hsk-3' || requestedTrack === 'hsk-4';
-
-  if (!hasExplicitTrack) {
+  if (!isCourseTrackId(requestedTrack)) {
     return <CourseLibraryLanding resume={resumeFor()} tracks={courseTrackList.filter((track) => track.id === 'elementary-1' || track.id === 'hsk-1')} />;
   }
 

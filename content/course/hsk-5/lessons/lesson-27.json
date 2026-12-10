@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 7,
+  "number": 27,
+  "slug": "hsk5-measuring-weather",
+  "title": "Measuring weather",
+  "chinese": "预报为什么会变",
+  "pinyin": "yù bào wèi shén me huì biàn",
+  "subtitle": "Read a changing forecast and explain how probability and local measurements differ.",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 预计 from 预测.",
+    "Read thresholds with 以上 and 以下.",
+    "Give a conditional plan based on a forecast and a local observation."
+  ],
+  "words": [
+    {
+      "hanzi": "预计",
+      "pinyin": "yù jì",
+      "meaning": "expect; estimate",
+      "hint": "预计时间",
+      "example": {
+        "zh": "预计小雨会在下午三点左右开始。",
+        "en": "Light rain is expected around three in the afternoon.",
+        "pinyin": "yù jì xiǎo yǔ huì zài xià wǔ sān diǎn zuǒ yòu kāi shǐ。"
+      }
+    },
+    {
+      "hanzi": "预测",
+      "pinyin": "yù cè",
+      "meaning": "predict; forecast",
+      "hint": "预测天气",
+      "example": {
+        "zh": "气象站利用新数据预测天气变化。",
+        "en": "The weather station uses new data to forecast changes.",
+        "pinyin": "qì xiàng zhàn lì yòng xīn shù jù yù cè tiān qì biàn huà。"
+      }
+    },
+    {
+      "hanzi": "预报",
+      "pinyin": "yù bào",
+      "meaning": "forecast; announce in advance",
+      "hint": "天气预报",
+      "example": {
+        "zh": "上午的天气预报与昨晚有所不同。",
+        "en": "This morning’s forecast differs from last night’s.",
+        "pinyin": "shàng wǔ de tiān qì yù bào yǔ zuó wǎn yǒu suǒ bù tóng。"
+      }
+    },
+    {
+      "hanzi": "气温",
+      "pinyin": "qì wēn",
+      "meaning": "air temperature",
+      "hint": "记录气温",
+      "example": {
+        "zh": "志愿者在阴凉处记录气温。",
+        "en": "Volunteers log air temperature in the shade.",
+        "pinyin": "zhì yuàn zhě zài yīn liáng chù jì lù qì wēn。"
+      }
+    },
+    {
+      "hanzi": "降雨",
+      "pinyin": "jiàng yǔ",
+      "meaning": "rainfall",
+      "hint": "降雨时间",
+      "example": {
+        "zh": "山区的降雨时间很难说准。",
+        "en": "It is difficult to predict exactly when rain will start in the mountains.",
+        "pinyin": "shān qū de jiàng yǔ shí jiān hěn nán shuō zhǔn。"
+      }
+    },
+    {
+      "hanzi": "站点",
+      "pinyin": "zhàn diǎn",
+      "meaning": "station or observation site",
+      "hint": "观测站点",
+      "example": {
+        "zh": "城南有一个新的观测站点。",
+        "en": "There is a new observation station in the south of the city.",
+        "pinyin": "chéng nán yǒu yí gè xīn de guān cè zhàn diǎn。"
+      }
+    },
+    {
+      "hanzi": "概率",
+      "pinyin": "gài lǜ",
+      "meaning": "probability; likelihood",
+      "hint": "降雨概率",
+      "example": {
+        "zh": "降雨概率变高了，但不表示一定下雨。",
+        "en": "The chance of rain has risen, but rain is not certain.",
+        "pinyin": "jiàng yǔ gài lǜ biàn gāo le， dàn bù biǎo shì yí dìng xià yǔ。"
+      }
+    },
+    {
+      "hanzi": "毫米",
+      "pinyin": "háo mǐ",
+      "meaning": "minimeter",
+      "hint": "降雨五毫米",
+      "example": {
+        "zh": "这个雨量杯显示降雨五毫米。",
+        "en": "This rain gauge shows five millimeters of rain.",
+        "pinyin": "zhè ge yǔ liàng bēi xiǎn shì jiàng yǔ wǔ háo mǐ。"
+      }
+    },
+    {
+      "hanzi": "以上",
+      "pinyin": "yǐ shàng",
+      "meaning": "or more; at least",
+      "hint": "十毫米以上",
+      "example": {
+        "zh": "当日降雨十毫米以上时，户外活动转到室内。",
+        "en": "At 10 millimeters of rain or more, the event moves indoors.",
+        "pinyin": "dāng rì jiàng yǔ shí háo mǐ yǐ shàng shí， hù wài huó dòng zhuǎn dào shì nèi。"
+      }
+    },
+    {
+      "hanzi": "以下",
+      "pinyin": "yǐ xià",
+      "meaning": "or below; at most",
+      "hint": "十度以下",
+      "example": {
+        "zh": "气温十度以下时，报名者可以借外套。",
+        "en": "At 10 degrees or below, registrants can borrow a jacket.",
+        "pinyin": "qì wēn shí dù yǐ xià shí， bào míng zhě kě yǐ jiè wài tào。"
+      }
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáo zhěng",
+      "meaning": "adjust; revise",
+      "hint": "调整计划",
+      "example": {
+        "zh": "小组按新的预报调整了计划。",
+        "en": "The group adjusted the plan after a new forecast.",
+        "pinyin": "xiǎo zǔ àn xīn de yù bào tiáo zhěng le jì huà。"
+      }
+    },
+    {
+      "hanzi": "观测",
+      "pinyin": "guān cè",
+      "meaning": "observe and measure",
+      "hint": "现场观测",
+      "example": {
+        "zh": "现场观测可以补充全城平均数据。",
+        "en": "On-site measurements can supplement citywide averages.",
+        "pinyin": "xiàn chǎng guān cè kě yǐ bǔ chōng quán chéng píng jūn shù jù。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a changing forecast and explain how probability and local measurements differ.",
+      "lines": [
+        {
+          "chinese": "昨天说不会下雨，今天怎么又预计下午有小雨？",
+          "english": "Yesterday there was no rain forecast. Why is light rain expected now?",
+          "pinyin": "zuó tiān shuō bú huì xià yǔ， jīn tiān zěn me yòu yù jì xià wǔ yǒu xiǎo yǔ？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "气象站收到新的数据，降雨概率比昨天高了。",
+          "english": "The station received new data, and rain is more likely than yesterday.",
+          "pinyin": "qì xiàng zhàn shōu dào xīn de shù jù， jiàng yǔ gài lǜ bǐ zuó tiān gāo le。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "是不是要立刻把下午的活动移进室内？",
+          "english": "Should we move the afternoon event indoors right away?",
+          "pinyin": "shì bu shì yào lì kè bǎ xià wǔ de huó dòng yí jìn shì nèi？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先按原计划准备。如果这个站点累计降雨达到十毫米，就移进室内。",
+          "english": "Prepare as planned. Move indoors if this site reaches 10 millimeters of accumulated rain.",
+          "pinyin": "xiān àn yuán jì huà zhǔn bèi。 rú guǒ zhè ge zhàn diǎn lěi jì jiàng yǔ dá dào shí háo mǐ， jiù yí jìn shì nèi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "正好十毫米也要转移吗？",
+          "english": "Do we move at exactly 10 millimeters too?",
+          "pinyin": "zhèng hǎo shí háo mǐ yě yào zhuǎn yí ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对，通知里的“十毫米以上”包括十毫米。",
+          "english": "Yes. The notice's “10 millimeters or more” includes exactly 10.",
+          "pinyin": "duì， tōng zhī lǐ de “ shí háo mǐ yǐ shàng ” bāo kuò shí háo mǐ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A forecast changes as the data change",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一个社区准备在广场举行周末活动。前一天下午，预报显示降雨可能性较低；第二天早晨，气象站根据更新数据提高了降雨概率。活动方没有把概率当成已经发生的降雨，而是派人按固定时刻读取广场旁的雨量杯。",
+          "english": "A neighborhood planned a weekend event in a square. Rain looked unlikely on the previous afternoon’s forecast, but the weather station increased the probability the next morning with new data. Organizers did not mistake the probability for actual rain and instead checked a gauge beside the square at set times.",
+          "pinyin": "yí gè shè qū zhǔn bèi zài guǎng chǎng jǔ xíng zhōu mò huó dòng。 qián yì tiān xià wǔ， yù bào xiǎn shì jiàng yǔ kě néng xìng jiào dī； dì èr tiān zǎo chén， qì xiàng zhàn gēn jù gēng xīn shù jù tí gāo le jiàng yǔ gài lǜ。 huó dòng fāng méi yǒu bǎ gài lǜ dàng chéng yǐ jīng fā shēng de jiàng yǔ， ér shì pài rén àn gù dìng shí kè dú qǔ guǎng chǎng páng de yǔ liàng bēi。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "他们保留室内备用场地，并明确说明：现场累计降雨十毫米以上就转场，少于十毫米继续观察。午后雨量正好到了十毫米，工作人员按事先公布的规则改变了地点。",
+          "english": "They kept an indoor backup venue and set a clear rule: move when total on-site rainfall reached 10 millimeters, and keep watching below that. When the gauge reached exactly 10 in the afternoon, staff changed venues under the published rule.",
+          "pinyin": "tā men bǎo liú shì nèi bèi yòng chǎng dì， bìng míng què shuō míng： xiàn chǎng lěi jì jiàng yǔ shí háo mǐ yǐ shàng jiù zhuǎn chǎng， shǎo yú shí háo mǐ jì xù guān chá。 wǔ hòu yǔ liàng zhèng hǎo dào le shí háo mǐ， gōng zuò rén yuán àn shì xiān gōng bù de guī zé gǎi biàn le dì diǎn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l27-g1",
+      "title": "预计 and 预测",
+      "formula": "预计某个时刻或数量 / 预测变化趋势",
+      "summary": "预计 often introduces an expected time, amount or outcome. 预测 emphasizes using information to foresee a future development.",
+      "examples": [
+        {
+          "zh": "预计小雨会在下午三点左右开始。",
+          "en": "Light rain is expected around three in the afternoon.",
+          "pinyin": "yù jì xiǎo yǔ huì zài xià wǔ sān diǎn zuǒ yòu kāi shǐ。"
+        },
+        {
+          "zh": "气象站利用新数据预测天气变化。",
+          "en": "The weather station uses new data to forecast changes.",
+          "pinyin": "qì xiàng zhàn lì yòng xīn shù jù yù cè tiān qì biàn huà。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l27-g2",
+      "title": "State inclusive thresholds",
+      "formula": "number + 以上 / number + 以下",
+      "summary": "In ordinary numerical instructions, 以上 and 以下 include the stated number. Use 少于 or 高于 when the endpoint is excluded.",
+      "examples": [
+        {
+          "zh": "当日降雨十毫米以上时，户外活动转到室内。",
+          "en": "At 10 millimeters of rain or more, the event moves indoors.",
+          "pinyin": "dāng rì jiàng yǔ shí háo mǐ yǐ shàng shí， hù wài huó dòng zhuǎn dào shì nèi。"
+        },
+        {
+          "zh": "气温十度以下时，报名者可以借外套。",
+          "en": "At 10 degrees or below, registrants can borrow a jacket.",
+          "pinyin": "qì wēn shí dù yǐ xià shí， bào míng zhě kě yǐ jiè wài tào。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l27-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "If rainfall reaches at least ten millimeters, move the event indoors.",
+      "tokens": [
+        {
+          "zh": "达到十毫米时，",
+          "pinyin": "dá dào shí háo mǐ shí，"
+        },
+        {
+          "zh": "把活动",
+          "pinyin": "bǎ huó dòng"
+        },
+        {
+          "zh": "降雨量",
+          "pinyin": "jiàng yǔ liàng"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "转到室内。",
+          "pinyin": "zhuǎn dào shì nèi。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The measured threshold triggers the move."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l27-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "State that the cutoff itself qualifies.",
+      "sentenceBefore": "规定写的是十毫米",
+      "sentenceAfter": "转场，因此正好十毫米也要转。",
+      "options": [
+        {
+          "text": "以上",
+          "explanation": "This includes the endpoint and larger amounts."
+        },
+        {
+          "text": "少于",
+          "explanation": "It excludes exactly ten."
+        },
+        {
+          "text": "高于",
+          "explanation": "That would exclude exactly ten too."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l27-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What changed when the forecast was updated?",
+      "audioText": "上午新数据提高了降雨概率，下午是不是真的下雨还要看现场。",
+      "options": [
+        {
+          "text": "昨天已经记录的雨量",
+          "explanation": "Those records cannot change with the forecast."
+        },
+        {
+          "text": "是否所有地点同时下雨",
+          "explanation": "No such certainty is claimed."
+        },
+        {
+          "text": "预测的降雨概率",
+          "explanation": "The likelihood changed. Actual rainfall still needs observation."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l27-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Give the reason for waiting and a clear trigger to move.",
+      "speakerLine": "概率提高了，就说明我们一定要转场吗？",
+      "options": [
+        {
+          "text": "不管现场雨量多大，都不用改变。",
+          "explanation": "This ignores the published trigger."
+        },
+        {
+          "text": "先观察当地雨量，累计达到十毫米再转场。",
+          "explanation": "It separates prediction from the measured decision rule."
+        },
+        {
+          "text": "对，概率变化就是雨量数据。",
+          "explanation": "Forecast probability is not recorded rainfall."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write an event update distinguishing the new forecast from the measured condition. Explain what happens at exactly ten millimeters.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "今天上午的预报提高了下午的降雨概率，但是否转场要看广场现场记录。累计降雨少于十毫米时仍在室外并继续观察；达到十毫米或更多时，将活动转到室内。工作人员会把新地点及时发给大家。",
+    "checklist": [
+      "Identify the forecast and the observation separately.",
+      "State an inclusive threshold.",
+      "Name the fallback and how it will be announced."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l27-q1",
+      "prompt": "Why did the weather forecast change?",
+      "options": [
+        {
+          "text": "气象站收到更新的数据。",
+          "explanation": "Forecasts are revised when relevant information changes."
+        },
+        {
+          "text": "活动方不想使用原场地。",
+          "explanation": "The organizers did not set the forecast."
+        },
+        {
+          "text": "有人已经移动雨量杯。",
+          "explanation": "No gauge move was stated."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l27-q2",
+      "prompt": "Why keep a backup venue?",
+      "options": [
+        {
+          "text": "因为任何预测都保证下雨。",
+          "explanation": "The group checked actual conditions."
+        },
+        {
+          "text": "为了停止现场观测。",
+          "explanation": "Observation continued."
+        },
+        {
+          "text": "满足转场条件时有室内地方可用。",
+          "explanation": "A predefined alternative makes the action possible."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l27-q3",
+      "prompt": "What happened at exactly ten millimeters?",
+      "options": [
+        {
+          "text": "停止给参加者发通知。",
+          "explanation": "The published rule guided notification and action."
+        },
+        {
+          "text": "按公布的规则转场。",
+          "explanation": "The threshold was inclusive."
+        },
+        {
+          "text": "必须等到十一毫米。",
+          "explanation": "Ten already qualified."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

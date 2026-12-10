@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 9,
+  "number": 33,
+  "slug": "hsk6-boundaries-of-a-reform",
+  "title": "Boundaries of a reform",
+  "chinese": "改革的边界在哪里",
+  "pinyin": "gǎi gé de biān jiè zài nǎ lǐ",
+  "subtitle": "Read a change proposal and identify its depth, scope and review point.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 革新、改革 and 改良.",
+    "Separate changes to delivery from changes to eligibility or governance.",
+    "Summarize a pilot and the safeguards protecting its scope."
+  ],
+  "words": [
+    {
+      "hanzi": "革新",
+      "pinyin": "gé xīn",
+      "meaning": "innovate; renew methods",
+      "hint": "技术革新",
+      "example": {
+        "zh": "技术革新改变了排队登记的方式。",
+        "en": "Technical innovation changed how people registered.",
+        "pinyin": "jì shù gé xīn gǎi biàn le pái duì dēng jì de fāng shì。"
+      }
+    },
+    {
+      "hanzi": "改革",
+      "pinyin": "gǎi gé",
+      "meaning": "reform; change institutional arrangements",
+      "hint": "制度改革",
+      "example": {
+        "zh": "制度改革涉及审核与申诉的权责。",
+        "en": "The reform changes responsibilities for review and appeals.",
+        "pinyin": "zhì dù gǎi gé shè jí shěn hé yǔ shēn sù de quán zé。"
+      }
+    },
+    {
+      "hanzi": "改良",
+      "pinyin": "gǎi liáng",
+      "meaning": "improve an existing method",
+      "hint": "逐步改良",
+      "example": {
+        "zh": "小组逐步改良了原有的登记表。",
+        "en": "The team refined the existing forms gradually.",
+        "pinyin": "xiǎo zǔ zhú bù gǎi liáng le yuán yǒu de dēng jì biǎo。"
+      }
+    },
+    {
+      "hanzi": "边界",
+      "pinyin": "biān jiè",
+      "meaning": "boundary; scope limit",
+      "hint": "工作边界",
+      "example": {
+        "zh": "试验的工作边界要在开始前说清楚。",
+        "en": "The trial’s boundaries need to be clear before it starts.",
+        "pinyin": "shì yàn de gōng zuò biān jiè yào zài kāi shǐ qián shuō qīng chǔ。"
+      }
+    },
+    {
+      "hanzi": "权限",
+      "pinyin": "quán xiàn",
+      "meaning": "authority or permissions",
+      "hint": "审核权限",
+      "example": {
+        "zh": "试点不改变审核人员的权限。",
+        "en": "The pilot does not change reviewers’ authority.",
+        "pinyin": "shì diǎn bù gǎi biàn shěn hé rén yuán de quán xiàn。"
+      }
+    },
+    {
+      "hanzi": "过渡",
+      "pinyin": "guò dù",
+      "meaning": "transition",
+      "hint": "过渡措施",
+      "example": {
+        "zh": "过渡措施允许两种方式暂时并行。",
+        "en": "The transition measures allow both methods to run for a time.",
+        "pinyin": "guò dù cuò shī yǔn xǔ liǎng zhǒng fāng shì zàn shí bìng xíng。"
+      }
+    },
+    {
+      "hanzi": "沿用",
+      "pinyin": "yán yòng",
+      "meaning": "continue to use",
+      "hint": "沿用旧规则",
+      "example": {
+        "zh": "这次仍沿用原来的申诉规则。",
+        "en": "The existing appeal rules still apply.",
+        "pinyin": "zhè cì réng yán yòng yuán lái de shēn sù guī zé。"
+      }
+    },
+    {
+      "hanzi": "评估",
+      "pinyin": "píng gū",
+      "meaning": "evaluate",
+      "hint": "评估影响",
+      "example": {
+        "zh": "委员会要评估不同群体受到的影响。",
+        "en": "The committee must evaluate effects on different groups.",
+        "pinyin": "wěi yuán huì yào píng gū bù tóng qún tǐ shòu dào de yǐng xiǎng。"
+      }
+    },
+    {
+      "hanzi": "机制",
+      "pinyin": "jī zhì",
+      "meaning": "established system or mechanism",
+      "hint": "监督机制",
+      "example": {
+        "zh": "新制度还需要完善监督机制。",
+        "en": "The new system still needs stronger oversight.",
+        "pinyin": "xīn zhì dù hái xū yào wán shàn jiān dū jī zhì。"
+      }
+    },
+    {
+      "hanzi": "覆盖",
+      "pinyin": "fù gài",
+      "meaning": "cover; reach",
+      "hint": "覆盖范围",
+      "example": {
+        "zh": "试点的覆盖范围限于两个窗口。",
+        "en": "The pilot covers only two desks.",
+        "pinyin": "shì diǎn de fù gài fàn wéi xiàn yú liǎng gè chuāng kǒu。"
+      }
+    },
+    {
+      "hanzi": "纳入",
+      "pinyin": "nà rù",
+      "meaning": "include within a scheme",
+      "hint": "纳入评估",
+      "example": {
+        "zh": "到访和线上申请都纳入评估。",
+        "en": "Both walk-in and online requests are included in the assessment.",
+        "pinyin": "dào fǎng hé xiàn shàng shēn qǐng dōu nà rù píng gū。"
+      }
+    },
+    {
+      "hanzi": "问责",
+      "pinyin": "wèn zé",
+      "meaning": "hold to account",
+      "hint": "问责制度",
+      "example": {
+        "zh": "修改职责时也要说明相应的问责制度。",
+        "en": "Changes in duties should state how accountability works.",
+        "pinyin": "xiū gǎi zhí zé shí yě yào shuō míng xiāng yìng de wèn zé zhì dù。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a change proposal and identify its depth, scope and review point.",
+      "lines": [
+        {
+          "chinese": "用了新登记系统，是不是意味着申请资格也变了？",
+          "english": "Does the new sign-in system mean eligibility has changed too?",
+          "pinyin": "yòng le xīn dēng jì xì tǒng， shì bu shì yì wèi zhe shēn qǐng zī gé yě biàn le？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "没有，试点只是改变登记方式，审核条件和申诉权限都沿用旧规定。",
+          "english": "No. The pilot changes registration only; review criteria and appeal authority stay the same.",
+          "pinyin": "méi yǒu， shì diǎn zhī shì gǎi biàn dēng jì fāng shì， shěn hé tiáo jiàn hé shēn sù quán xiàn dōu yán yòng jiù guī dìng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "不会用手机的人怎么办？",
+          "english": "What about people who don’t use a mobile phone?",
+          "pinyin": "bú huì yòng shǒu jī de rén zěn me bàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "人工登记在过渡期继续提供。",
+          "english": "Staff registration remains available during the transition.",
+          "pinyin": "rén gōng dēng jì zài guò dù qī jì xù tí gōng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那为什么有报道把它叫作制度改革？",
+          "english": "Why does one report call it institutional reform?",
+          "pinyin": "nà wèi shén me yǒu bào dào bǎ tā jiào zuò zhì dù gǎi gé？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "目前更准确的是登记方式的改良。制度层面要等评估后另行讨论。",
+          "english": "For now, refining registration is more accurate. Institutional changes would be discussed separately after evaluation.",
+          "pinyin": "mù qián gèng zhǔn què de shì dēng jì fāng shì de gǎi liáng。 zhì dù céng miàn yào děng píng gū hòu lìng xíng tǎo lùn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "What the pilot changed and what it did not",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "服务中心准备在两个窗口试用线上登记。有评论称这等于全面改革申请制度，但中心说明，试点只调整登记环节，不改变谁有资格申请、谁负责审核以及如何申诉。过渡期间，原有人工窗口继续提供服务，避免不会上网的人被排除。",
+          "english": "A service center planned to pilot online registration at two desks. A comment called it a full reform of the application system, but the center clarified that the pilot changes registration only, leaving eligibility, reviewers and appeals intact. Staff-assisted registration remains available to people who cannot go online.",
+          "pinyin": "fú wù zhōng xīn zhǔn bèi zài liǎng gè chuāng kǒu shì yòng xiàn shàng dēng jì。 yǒu píng lùn chēng zhè děng yú quán miàn gǎi gé shēn qǐng zhì dù， dàn zhōng xīn shuō míng， shì diǎn zhī tiáo zhěng dēng jì huán jié， bù gǎi biàn shuí yǒu zī gé shēn qǐng、 shuí fù zé shěn hé yǐ jí rú hé shēn sù。 guò dù qī jiān， yuán yǒu rén gōng chuāng kǒu jì xù tí gōng fú wù， bì miǎn bú huì shàng wǎng de rén bèi pái chú。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "一个月后，委员会将比较两种渠道的等候时间和办理结果，尤其关注使用不同渠道的人是否获得同等服务。若要改变权限和资格，须另行征询意见并提交审批，不能由试点自动扩大。",
+          "english": "After a month, the committee will compare waits and outcomes across both channels, focusing on whether users receive equivalent service. Any change to powers or eligibility requires separate consultation and approval; it cannot follow automatically from the pilot.",
+          "pinyin": "yí gè yuè hòu， wěi yuán huì jiāng bǐ jiào liǎng zhǒng qú dào de děng hòu shí jiān hé bàn lǐ jié guǒ， yóu qí guān zhù shǐ yòng bù tóng qú dào de rén shì fǒu huò dé tóng děng fú wù。 ruò yào gǎi biàn quán xiàn hé zī gé， xū lìng xíng zhēng xún yì jiàn bìng tí jiāo shěn pī， bù néng yóu shì diǎn zì dòng kuò dà。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l33-g1",
+      "title": "革新、改革 and 改良",
+      "formula": "技术革新 / 制度改革 / 改良既有做法",
+      "summary": "革新 stresses an innovation or renewal of approach. 改革 changes a system, its rules or institutional relationships. 改良 makes existing arrangements work better without necessarily restructuring them.",
+      "examples": [
+        {
+          "zh": "技术革新改变了排队登记的方式。",
+          "en": "Technical innovation changed how people registered.",
+          "pinyin": "jì shù gé xīn gǎi biàn le pái duì dēng jì de fāng shì。"
+        },
+        {
+          "zh": "制度改革涉及审核与申诉的权责。",
+          "en": "The reform changes responsibilities for review and appeals.",
+          "pinyin": "zhì dù gǎi gé shè jí shěn hé yǔ shēn sù de quán zé。"
+        },
+        {
+          "zh": "小组逐步改良了原有的登记表。",
+          "en": "The team refined the existing forms gradually.",
+          "pinyin": "xiǎo zǔ zhú bù gǎi liáng le yuán yǒu de dēng jì biǎo。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l33-g2",
+      "title": "Define what a pilot covers",
+      "formula": "只调整 + component / 不改变 + rule or responsibility",
+      "summary": "Name the changed workflow and the existing substantive rules. A pilot can gather evidence without altering the latter.",
+      "examples": [
+        {
+          "zh": "没有，试点只是改变登记方式，审核条件和申诉权限都沿用旧规定。",
+          "en": "No. The pilot changes registration only; review criteria and appeal authority stay the same.",
+          "pinyin": "méi yǒu， shì diǎn zhī shì gǎi biàn dēng jì fāng shì， shěn hé tiáo jiàn hé shēn sù quán xiàn dōu yán yòng jiù guī dìng。"
+        },
+        {
+          "zh": "服务中心准备在两个窗口试用线上登记。有评论称这等于全面改革申请制度，但中心说明，试点只调整登记环节，不改变谁有资格申请、谁负责审核以及如何申诉。过渡期间，原有人工窗口继续提供服务，避免不会上网的人被排除。",
+          "en": "A service center planned to pilot online registration at two desks. A comment called it a full reform of the application system, but the center clarified that the pilot changes registration only, leaving eligibility, reviewers and appeals intact. Staff-assisted registration remains available to people who cannot go online.",
+          "pinyin": "fú wù zhōng xīn zhǔn bèi zài liǎng gè chuāng kǒu shì yòng xiàn shàng dēng jì。 yǒu píng lùn chēng zhè děng yú quán miàn gǎi gé shēn qǐng zhì dù， dàn zhōng xīn shuō míng， shì diǎn zhī tiáo zhěng dēng jì huán jié， bù gǎi biàn shuí yǒu zī gé shēn qǐng、 shuí fù zé shěn hé yǐ jí rú hé shēn sù。 guò dù qī jiān， yuán yǒu rén gōng chuāng kǒu jì xù tí gōng fú wù， bì miǎn bú huì shàng wǎng de rén bèi pái chú。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l33-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The pilot only changes registration and does not change eligibility.",
+      "tokens": [
+        {
+          "zh": "只",
+          "pinyin": "zhī"
+        },
+        {
+          "zh": "不改变",
+          "pinyin": "bù gǎi biàn"
+        },
+        {
+          "zh": "试点",
+          "pinyin": "shì diǎn"
+        },
+        {
+          "zh": "调整登记环节，",
+          "pinyin": "tiáo zhěng dēng jì huán jié，"
+        },
+        {
+          "zh": "申请资格。",
+          "pinyin": "shēn qǐng zī gé。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "只 limits the intervention before the unchanged condition is stated."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l33-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the word for a fundamental change in institutional authority and appeal rules.",
+      "sentenceBefore": "调整审核与申诉权责涉及制度",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "改革",
+          "explanation": "The change alters the institution’s structure and rules."
+        },
+        {
+          "text": "改良登记表",
+          "explanation": "Refining a form does not alter authority."
+        },
+        {
+          "text": "过渡",
+          "explanation": "A transition does not identify the depth of the change."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l33-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Who can still register in person?",
+      "audioText": "试点期间不会使用手机的人仍然可以到人工窗口登记。",
+      "options": [
+        {
+          "text": "只有线上注册完成的人",
+          "explanation": "Online registration is not required at the staffed desk."
+        },
+        {
+          "text": "没有人",
+          "explanation": "The option remains open."
+        },
+        {
+          "text": "不便使用手机的人",
+          "explanation": "The in-person channel continues."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l33-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Separate the workflow from new substantive rules.",
+      "speakerLine": "试点窗口都装新系统了，能直接改申请资格吗？",
+      "options": [
+        {
+          "text": "无法判断任何事，只能永久取消试点。",
+          "explanation": "The pilot scope is explicit."
+        },
+        {
+          "text": "不能由试点自动扩大。改资格还要征询意见并经过审批。",
+          "explanation": "A changed registration channel does not authorize new substantive rules."
+        },
+        {
+          "text": "可以，换设备就等于改变规则。",
+          "explanation": "A technical change is distinct from reform."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize what the trial changes, which rules stay in place, how users are protected and what would be required to expand its scope.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "服务中心只在两个窗口试用线上登记，申请资格、审核权限和申诉规则仍照旧。过渡期保留人工窗口，以免排除不会上网的居民。一个月后将比较两类渠道的等待时间与办理结果。若要修改资格或权限，必须另行征询意见并提交审批，不能由试点自动扩展。",
+    "checklist": [
+      "Separate delivery from eligibility and appeals.",
+      "Preserve the accessibility measure.",
+      "Keep the separate approval process explicit."
+    ],
+    "source": "服务中心准备在两个窗口试用线上登记。有评论称这等于全面改革申请制度，但中心说明，试点只调整登记环节，不改变谁有资格申请、谁负责审核以及如何申诉。过渡期间，原有人工窗口继续提供服务，避免不会上网的人被排除。\n\n一个月后，委员会将比较两种渠道的等候时间和办理结果，尤其关注使用不同渠道的人是否获得同等服务。若要改变权限和资格，须另行征询意见并提交审批，不能由试点自动扩大。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l33-q1",
+      "prompt": "What does the trial directly change?",
+      "options": [
+        {
+          "text": "登记渠道。",
+          "explanation": "It introduces online registration at two desks."
+        },
+        {
+          "text": "申请资格。",
+          "explanation": "The eligibility rules stay in place."
+        },
+        {
+          "text": "申诉权责。",
+          "explanation": "Those responsibilities are unchanged."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l33-q2",
+      "prompt": "Why keep the staffed desk?",
+      "options": [
+        {
+          "text": "因为所有人在网上办理都失败。",
+          "explanation": "The passage does not report that."
+        },
+        {
+          "text": "因为网上登记马上取消。",
+          "explanation": "The two channels temporarily coexist."
+        },
+        {
+          "text": "避免不会上网的人被排除。",
+          "explanation": "A second channel preserves access."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l33-q3",
+      "prompt": "How is an expansion beyond the pilot decided?",
+      "options": [
+        {
+          "text": "只要两天有人使用就立即改革。",
+          "explanation": "The initial evaluation period is a month."
+        },
+        {
+          "text": "另行征询意见并提交审批。",
+          "explanation": "Authority and eligibility require a separate process."
+        },
+        {
+          "text": "由试点自动生效。",
+          "explanation": "The passage rules that out."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

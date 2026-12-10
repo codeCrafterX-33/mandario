@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 9,
+  "number": 36,
+  "slug": "hsk6-a-synthesis-of-different-views",
+  "title": "A synthesis of different views",
+  "chinese": "怎样概括几方意见",
+  "pinyin": "zěn yàng gài kuò jǐ fāng yì jiàn",
+  "subtitle": "Combine positions into a fair synthesis while preserving incompatible priorities.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 提炼、归纳 and 综合.",
+    "Identify common ground and conflicting conditions.",
+    "Summarize a joint trial without attributing consensus on a permanent decision."
+  ],
+  "words": [
+    {
+      "hanzi": "提炼",
+      "pinyin": "tí liàn",
+      "meaning": "distill; extract the key element",
+      "hint": "提炼要点",
+      "example": {
+        "zh": "记录者从发言里提炼出最关键的要求。",
+        "en": "The note taker distilled the central demand in each statement.",
+        "pinyin": "jì lù zhě cóng fā yán lǐ tí liàn chū zuì guān jiàn de yāo qiú。"
+      }
+    },
+    {
+      "hanzi": "归纳",
+      "pinyin": "guī nà",
+      "meaning": "group ideas; generalize from details",
+      "hint": "归纳意见",
+      "example": {
+        "zh": "小组把访谈意见归纳成三个主题。",
+        "en": "The team grouped interview comments into three themes.",
+        "pinyin": "xiǎo zǔ bǎ fǎng tán yì jiàn guī nà chéng sān gè zhǔ tí。"
+      }
+    },
+    {
+      "hanzi": "综合",
+      "pinyin": "zōng hé",
+      "meaning": "combine; synthesize",
+      "hint": "综合判断",
+      "example": {
+        "zh": "委员需要综合多方意见才能作出判断。",
+        "en": "Committee members have to synthesize multiple views before deciding.",
+        "pinyin": "wěi yuán xū yào zōng hé duō fāng yì jiàn cái néng zuò chū pàn duàn。"
+      }
+    },
+    {
+      "hanzi": "兼顾",
+      "pinyin": "jiān gù",
+      "meaning": "account for more than one concern",
+      "hint": "兼顾需要",
+      "example": {
+        "zh": "临时方案要兼顾进入方便和保持安静。",
+        "en": "The temporary arrangement must account for access and quiet.",
+        "pinyin": "lín shí fāng àn yào jiān gù jìn rù fāng biàn hé bǎo chí ān jìng。"
+      }
+    },
+    {
+      "hanzi": "侧重",
+      "pinyin": "cè zhòng",
+      "meaning": "emphasize one part",
+      "hint": "各有侧重",
+      "example": {
+        "zh": "三组的意见各有侧重。",
+        "en": "Each of the three groups emphasizes something different.",
+        "pinyin": "sān zǔ de yì jiàn gè yǒu cè zhòng。"
+      }
+    },
+    {
+      "hanzi": "诉求",
+      "pinyin": "sù qiú",
+      "meaning": "demand; interest being sought",
+      "hint": "表达诉求",
+      "example": {
+        "zh": "住户此行是为了表达夜间安静的诉求。",
+        "en": "Residents came to make a case for quiet at night.",
+        "pinyin": "zhù hù cǐ xíng shì wèi le biǎo dá yè jiān ān jìng de sù qiú。"
+      }
+    },
+    {
+      "hanzi": "取舍",
+      "pinyin": "qǔ shě",
+      "meaning": "trade-off",
+      "hint": "作出取舍",
+      "example": {
+        "zh": "预算有限，管理方不得不作出取舍。",
+        "en": "With a limited budget, management must make trade-offs.",
+        "pinyin": "yù suàn yǒu xiàn， guǎn lǐ fāng bù dé bú zuò chū qǔ shě。"
+      }
+    },
+    {
+      "hanzi": "交集",
+      "pinyin": "jiāo jí",
+      "meaning": "overlap; common ground",
+      "hint": "找到交集",
+      "example": {
+        "zh": "三方都接受试行，找到了一个交集。",
+        "en": "All three accepted a trial, which gave them common ground.",
+        "pinyin": "sān fāng dōu jiē shòu shì xíng， zhǎo dào le yí gè jiāo jí。"
+      }
+    },
+    {
+      "hanzi": "分歧",
+      "pinyin": "fēn qí",
+      "meaning": "disagreement; divergence",
+      "hint": "主要分歧",
+      "example": {
+        "zh": "关于收费时间，各方还有主要分歧。",
+        "en": "The parties still disagree about when to charge.",
+        "pinyin": "guān yú shōu fèi shí jiān， gè fāng hái yǒu zhǔ yào fēn qí。"
+      }
+    },
+    {
+      "hanzi": "协调",
+      "pinyin": "xié tiáo",
+      "meaning": "coordinate; reconcile",
+      "hint": "协调安排",
+      "example": {
+        "zh": "中心将协调各组使用公共场地。",
+        "en": "The center will coordinate use of the shared space.",
+        "pinyin": "zhōng xīn jiāng xié tiáo gè zǔ shǐ yòng gōng gòng chǎng dì。"
+      }
+    },
+    {
+      "hanzi": "遗漏",
+      "pinyin": "yí lòu",
+      "meaning": "omit a detail",
+      "hint": "避免遗漏",
+      "example": {
+        "zh": "汇总时不能遗漏少数人的意见。",
+        "en": "Do not omit a minority view when compiling the summary.",
+        "pinyin": "huì zǒng shí bù néng yí lòu shǎo shù rén de yì jiàn。"
+      }
+    },
+    {
+      "hanzi": "折中",
+      "pinyin": "zhé zhōng",
+      "meaning": "compromise; middle course",
+      "hint": "试行折中办法",
+      "example": {
+        "zh": "委员会先试行一个折中办法。",
+        "en": "The committee first piloted a compromise.",
+        "pinyin": "wěi yuán huì xiān shì xíng yí gè zhé zhōng bàn fǎ。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Combine positions into a fair synthesis while preserving incompatible priorities.",
+      "lines": [
+        {
+          "chinese": "家长要求下午开活动室，附近住户又希望晚上安静，报告怎么概括？",
+          "english": "Parents want the activity room open in the afternoon, and neighbors want quiet evenings. How should we summarize this?",
+          "pinyin": "jiā zhǎng yāo qiú xià wǔ kāi huó dòng shì， fù jìn zhù hù yòu xī wàng wǎn shàng ān jìng， bào gào zěn me gài kuò？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先提炼不同时间段的要求，不要写成一方支持、一方完全反对。",
+          "english": "First distill what each group wants at each time. Don’t portray one as simply for and the other against.",
+          "pinyin": "xiān tí liàn bù tóng shí jiān duàn de yāo qiú， bú yào xiě chéng yì fāng zhī chí、 yì fāng wán quán fǎn duì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "值班员还说一天只能多开两小时。",
+          "english": "Staff also say they can keep it open only two extra hours a day.",
+          "pinyin": "zhí bān yuán hái shuō yì tiān zhǐ néng duō kāi liǎng xiǎo shí。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那就分开放时间、噪声和人手安排三类归纳。",
+          "english": "Then group the concerns into opening hours, noise and staffing.",
+          "pinyin": "nà jiù fēn kāi fàng shí jiān、 zào shēng hé rén shǒu ān pái sān lèi guī nà。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "三方都同意周三下午先试，这部分可以写成共识吗？",
+          "english": "All three groups agreed to try Wednesday afternoons. Can we record that as consensus?",
+          "pinyin": "sān fāng dōu tóng yì zhōu sān xià wǔ xiān shì， zhè bù fen kě yǐ xiě chéng gòng shí ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以，但只限试行。是否长期开放、什么时间关门还要看结果。",
+          "english": "Yes, but only as to the trial. Permanent hours still depend on the result.",
+          "pinyin": "kě yǐ， dàn zhī xiàn shì xíng。 shì fǒu cháng qī kāi fàng、 shén me shí jiān guān mén hái yào kàn jié guǒ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A synthesis with the disagreement intact",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区活动室是否延时开放，引来三种不同关注。家长想在放学后有地方等孩子，愿意试行周中下午；附近住户关心晚间噪声，反对长期开放到很晚；值班员表示可以负责临时延长两小时，但不能长期加班。",
+          "english": "A proposed extension of activity-room hours raised three distinct interests. Parents wanted somewhere to wait after school and were open to a weekday afternoon trial. Neighbors concerned about night noise opposed permanently late hours. The attendant could cover two extra hours temporarily but could not work overtime indefinitely.",
+          "pinyin": "shè qū huó dòng shì shì fǒu yán shí kāi fàng， yǐn lái sān zhǒng bù tóng guān zhù。 jiā zhǎng xiǎng zài fàng xué hòu yǒu dì fāng děng hái zi， yuàn yì shì xíng zhōu zhōng xià wǔ； fù jìn zhù hù guān xīn wǎn jiān zào shēng， fǎn duì cháng qī kāi fàng dào hěn wǎn； zhí bān yuán biǎo shì kě yǐ fù zé lín shí yán cháng liǎng xiǎo shí， dàn bù néng cháng qī jiā bān。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "委员会归纳各组的时段与人手要求，发现三方都接受周三下午试行，同时保留原来的夜间关门时间。它决定先记录到场人数、噪声反馈和人力使用情况，月底再讨论是否延续。报告把这称为有限共识，没有写成一致支持长期开放。",
+          "english": "The committee grouped the concerns by schedule and staffing and found all three would accept a Wednesday afternoon trial alongside the existing evening closure. It would track visits, noise feedback and staffing, then reconsider at month end. The report called it limited agreement, not joint support for a permanent extension.",
+          "pinyin": "wěi yuán huì guī nà gè zǔ de shí duàn yǔ rén shǒu yāo qiú， fā xiàn sān fāng dōu jiē shòu zhōu sān xià wǔ shì xíng， tóng shí bǎo liú yuán lái de yè jiān guān mén shí jiān。 tā jué dìng xiān jì lù dào chǎng rén shù、 zào shēng fǎn kuì hé rén lì shǐ yòng qíng kuàng， yuè dǐ zài tǎo lùn shì fǒu yán xù。 bào gào bǎ zhè chēng wéi yǒu xiàn gòng shí， méi yǒu xiě chéng yí zhì zhī chí cháng qī kāi fàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l36-g1",
+      "title": "提炼、归纳 and 综合",
+      "formula": "提炼关键点 / 按类别归纳 / 综合多方信息",
+      "summary": "提炼 distills what matters. 归纳 groups or generalizes from details. 综合 integrates several strands into an overall view, even if some tensions remain.",
+      "examples": [
+        {
+          "zh": "记录者从发言里提炼出最关键的要求。",
+          "en": "The note taker distilled the central demand in each statement.",
+          "pinyin": "jì lù zhě cóng fā yán lǐ tí liàn chū zuì guān jiàn de yāo qiú。"
+        },
+        {
+          "zh": "小组把访谈意见归纳成三个主题。",
+          "en": "The team grouped interview comments into three themes.",
+          "pinyin": "xiǎo zǔ bǎ fǎng tán yì jiàn guī nà chéng sān gè zhǔ tí。"
+        },
+        {
+          "zh": "委员需要综合多方意见才能作出判断。",
+          "en": "Committee members have to synthesize multiple views before deciding.",
+          "pinyin": "wěi yuán xū yào zōng hé duō fāng yì jiàn cái néng zuò chū pàn duàn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l36-g2",
+      "title": "Frame a limited agreement",
+      "formula": "各方同意 + shared trial / 仍需讨论 + unsettled issue",
+      "summary": "A synthesis can state the overlap and preserve separate reasons or unresolved trade-offs.",
+      "examples": [
+        {
+          "zh": "可以，但只限试行。是否长期开放、什么时间关门还要看结果。",
+          "en": "Yes, but only as to the trial. Permanent hours still depend on the result.",
+          "pinyin": "kě yǐ， dàn zhī xiàn shì xíng。 shì fǒu cháng qī kāi fàng、 shén me shí jiān guān mén hái yào kàn jié guǒ。"
+        },
+        {
+          "zh": "委员会归纳各组的时段与人手要求，发现三方都接受周三下午试行，同时保留原来的夜间关门时间。它决定先记录到场人数、噪声反馈和人力使用情况，月底再讨论是否延续。报告把这称为有限共识，没有写成一致支持长期开放。",
+          "en": "The committee grouped the concerns by schedule and staffing and found all three would accept a Wednesday afternoon trial alongside the existing evening closure. It would track visits, noise feedback and staffing, then reconsider at month end. The report called it limited agreement, not joint support for a permanent extension.",
+          "pinyin": "wěi yuán huì guī nà gè zǔ de shí duàn yǔ rén shǒu yāo qiú， fā xiàn sān fāng dōu jiē shòu zhōu sān xià wǔ shì xíng， tóng shí bǎo liú yuán lái de yè jiān guān mén shí jiān。 tā jué dìng xiān jì lù dào chǎng rén shù、 zào shēng fǎn kuì hé rén lì shǐ yòng qíng kuàng， yuè dǐ zài tǎo lùn shì fǒu yán xù。 bào gào bǎ zhè chēng wéi yǒu xiàn gòng shí， méi yǒu xiě chéng yí zhì zhī chí cháng qī kāi fàng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l36-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The group categorized the interview views into three themes.",
+      "tokens": [
+        {
+          "zh": "把访谈意见",
+          "pinyin": "bǎ fǎng tán yì jiàn"
+        },
+        {
+          "zh": "三个",
+          "pinyin": "sān gè"
+        },
+        {
+          "zh": "小组",
+          "pinyin": "xiǎo zǔ"
+        },
+        {
+          "zh": "归纳成",
+          "pinyin": "guī nà chéng"
+        },
+        {
+          "zh": "主题。",
+          "pinyin": "zhǔ tí。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "归纳成 states how individual ideas are grouped."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l36-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for distilling a speaker’s key concern from a long explanation.",
+      "sentenceBefore": "先从每条发言中",
+      "sentenceAfter": "主要诉求，再按主题分组。",
+      "options": [
+        {
+          "text": "提炼",
+          "explanation": "This step extracts the key point."
+        },
+        {
+          "text": "遗漏",
+          "explanation": "This would lose a point."
+        },
+        {
+          "text": "折中",
+          "explanation": "This is a decision across competing positions, not extracting information."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l36-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What did the three groups agree on?",
+      "audioText": "大家都同意先试周三下午，是否长期开放还要按结果讨论。",
+      "options": [
+        {
+          "text": "每晚永久延时开放",
+          "explanation": "Long-term hours remain open."
+        },
+        {
+          "text": "增加三个永久岗位",
+          "explanation": "No permanent staff increase was agreed."
+        },
+        {
+          "text": "先试周三下午",
+          "explanation": "The agreement applies to the trial only."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l36-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Do not overstate a compromise as complete consensus.",
+      "speakerLine": "三方都同意试行，能说大家一致支持长期开放？",
+      "options": [
+        {
+          "text": "不可以，所以也不能写有人同意试行。",
+          "explanation": "The shared step is established."
+        },
+        {
+          "text": "只能说同意周三下午试行，还要评估人手和噪声。",
+          "explanation": "It keeps both the limits and the review criteria."
+        },
+        {
+          "text": "可以，试行和永久没有区别。",
+          "explanation": "The two commitments have different scope."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize all three positions, the narrow agreement and the information needed before any longer-term decision.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "家长希望放学后有活动空间，邻居担心晚间噪声，值班员只能临时多承担两小时。委员会把各方意见按时段、噪声和人手归纳，发现三方都接受周三下午试行，并保留原来的夜间关门时间。月底将综合到场人数、噪声反馈和人力使用情况，再决定能否延续。",
+    "checklist": [
+      "Include three distinct priorities.",
+      "Preserve the agreed time and unchanged evening limit.",
+      "Keep the longer-term choice dependent on the review."
+    ],
+    "source": "社区活动室是否延时开放，引来三种不同关注。家长想在放学后有地方等孩子，愿意试行周中下午；附近住户关心晚间噪声，反对长期开放到很晚；值班员表示可以负责临时延长两小时，但不能长期加班。\n\n委员会归纳各组的时段与人手要求，发现三方都接受周三下午试行，同时保留原来的夜间关门时间。它决定先记录到场人数、噪声反馈和人力使用情况，月底再讨论是否延续。报告把这称为有限共识，没有写成一致支持长期开放。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l36-q1",
+      "prompt": "Who prioritized quiet evenings?",
+      "options": [
+        {
+          "text": "附近住户。",
+          "explanation": "They raised the issue of night noise."
+        },
+        {
+          "text": "想在放学后等孩子的家长。",
+          "explanation": "Parents prioritized afternoon access."
+        },
+        {
+          "text": "所有人都没有谈晚上。",
+          "explanation": "Evening noise was part of the concern."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l36-q2",
+      "prompt": "What constraint did attendants add?",
+      "options": [
+        {
+          "text": "活动室没有门。",
+          "explanation": "That is not discussed."
+        },
+        {
+          "text": "每天必须提前关门。",
+          "explanation": "They permitted a limited extension."
+        },
+        {
+          "text": "可以短时延长，却不能长期加班。",
+          "explanation": "Their support concerned temporary staffing only."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l36-q3",
+      "prompt": "What should inform the decision at month end?",
+      "options": [
+        {
+          "text": "只记录费用最高的一次。",
+          "explanation": "No such single metric was chosen."
+        },
+        {
+          "text": "出席、噪声和人力记录。",
+          "explanation": "The review represents all three interests."
+        },
+        {
+          "text": "只看一位家长的意见。",
+          "explanation": "The synthesis covers three groups."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

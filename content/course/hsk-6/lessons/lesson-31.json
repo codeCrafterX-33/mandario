@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 8,
+  "number": 31,
+  "slug": "hsk6-the-counterargument",
+  "title": "The counterargument",
+  "chinese": "反方到底在反对什么",
+  "pinyin": "fǎn fāng dào dǐ zài fǎn duì shén me",
+  "subtitle": "Identify which claim a response actually answers.",
+  "minutes": 50,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 辩护、反驳 and 驳斥.",
+    "Separate an objection to timing from opposition to a goal.",
+    "Write a balanced summary of a claim and its relevant response."
+  ],
+  "words": [
+    {
+      "hanzi": "辩护",
+      "pinyin": "biàn hù",
+      "meaning": "defend a position or person",
+      "hint": "为做法辩护",
+      "example": {
+        "zh": "负责人为保留服务的做法辩护。",
+        "en": "The coordinator defended retaining the service.",
+        "pinyin": "fù zé rén wéi bǎo liú fú wù de zuò fǎ biàn hù。"
+      }
+    },
+    {
+      "hanzi": "反驳",
+      "pinyin": "fǎn bó",
+      "meaning": "rebut with argument or evidence",
+      "hint": "反驳观点",
+      "example": {
+        "zh": "她用出勤记录反驳了“没人来”的说法。",
+        "en": "She rebutted the claim that nobody came by using attendance records.",
+        "pinyin": "tā yòng chū qín jì lù fǎn bó le “ méi rén lái ” de shuō fǎ。"
+      }
+    },
+    {
+      "hanzi": "驳斥",
+      "pinyin": "bó chì",
+      "meaning": "refute firmly; denounce a claim as false",
+      "hint": "驳斥谣言",
+      "example": {
+        "zh": "管理方公布时间表，驳斥了已经关闭全部站点的传言。",
+        "en": "Management released the schedules to refute a rumor that all stops had closed.",
+        "pinyin": "guǎn lǐ fāng gōng bù shí jiān biǎo， bó chì le yǐ jīng guān bì quán bù zhàn diǎn de chuán yán。"
+      }
+    },
+    {
+      "hanzi": "论点",
+      "pinyin": "lùn diǎn",
+      "meaning": "claim; point of argument",
+      "hint": "主要论点",
+      "example": {
+        "zh": "作者的主要论点是应该先测试新路线。",
+        "en": "The author’s main claim is that the new route should be tested first.",
+        "pinyin": "zuò zhě de zhǔ yào lùn diǎn shì yīng gāi xiān cè shì xīn lù xiàn。"
+      }
+    },
+    {
+      "hanzi": "论据",
+      "pinyin": "lùn jù",
+      "meaning": "supporting evidence for an argument",
+      "hint": "提供论据",
+      "example": {
+        "zh": "发言者需要给自己的主张提供论据。",
+        "en": "The speaker needs to supply evidence for the claim.",
+        "pinyin": "fā yán zhě xū yào gěi zì jǐ de zhǔ zhāng tí gōng lùn jù。"
+      }
+    },
+    {
+      "hanzi": "主张",
+      "pinyin": "zhǔ zhāng",
+      "meaning": "advocate; position",
+      "hint": "提出主张",
+      "example": {
+        "zh": "她主张先保留清晨的原线路。",
+        "en": "She advocated keeping the existing line in the early morning.",
+        "pinyin": "tā zhǔ zhāng xiān bǎo liú qīng chén de yuán xiàn lù。"
+      }
+    },
+    {
+      "hanzi": "异议",
+      "pinyin": "yì yì",
+      "meaning": "objection; dissent",
+      "hint": "提出异议",
+      "example": {
+        "zh": "居民只对实施日期提出异议。",
+        "en": "Residents objected only to the implementation date.",
+        "pinyin": "jū mín zhī duì shí shī rì qī tí chū yì yì。"
+      }
+    },
+    {
+      "hanzi": "针对",
+      "pinyin": "zhēn duì",
+      "meaning": "address specifically",
+      "hint": "针对质疑",
+      "example": {
+        "zh": "答复应该针对听众真正提出的质疑。",
+        "en": "A reply should address what the audience actually questioned.",
+        "pinyin": "dá fù yīng gāi zhēn duì tīng zhòng zhēn zhèng tí chū de zhì yí。"
+      }
+    },
+    {
+      "hanzi": "偏离",
+      "pinyin": "piān lí",
+      "meaning": "deviate from",
+      "hint": "偏离议题",
+      "example": {
+        "zh": "讨论如果只谈费用，就会偏离原来的议题。",
+        "en": "If the discussion is only about costs it will stray from the original issue.",
+        "pinyin": "tǎo lùn rú guǒ zhī tán fèi yòng， jiù huì piān lí yuán lái de yì tí。"
+      }
+    },
+    {
+      "hanzi": "曲解",
+      "pinyin": "qū jiě",
+      "meaning": "distort a meaning",
+      "hint": "曲解意见",
+      "example": {
+        "zh": "不能把要求延期的意见曲解为反对一切改变。",
+        "en": "A request for postponement should not be distorted into opposition to all change.",
+        "pinyin": "bù néng bǎ yāo qiú yán qī de yì jiàn qū jiě wèi fǎn duì yí qiè gǎi biàn。"
+      }
+    },
+    {
+      "hanzi": "补充",
+      "pinyin": "bǔ chōng",
+      "meaning": "add; supplement",
+      "hint": "补充证据",
+      "example": {
+        "zh": "会后，报告人补充了末班车的时刻。",
+        "en": "The presenter added the last-bus schedule after the meeting.",
+        "pinyin": "huì hòu， bào gào rén bǔ chōng le mò bān chē de shí kè。"
+      }
+    },
+    {
+      "hanzi": "前提",
+      "pinyin": "qián tí",
+      "meaning": "premise; prerequisite",
+      "hint": "核对前提",
+      "example": {
+        "zh": "比较两个方案，要先核对它们的前提是否一样。",
+        "en": "When comparing plans, check whether they start from the same premises.",
+        "pinyin": "bǐ jiào liǎng gè fāng àn， yào xiān hé duì tā men de qián tí shì fǒu yí yàng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Identify which claim a response actually answers.",
+      "lines": [
+        {
+          "chinese": "居民反对新站点，是因为他们不想增加线路吗？",
+          "english": "Are residents opposing the new stop because they do not want more routes?",
+          "pinyin": "jū mín fǎn duì xīn zhàn diǎn， shì yīn wèi tā men bù xiǎng zēng jiā xiàn lù ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不是。他们欢迎多一条线路，只反对下周就关闭原站。",
+          "english": "No. They welcome another route. They object to closing the old stop next week.",
+          "pinyin": "bú shì。 tā men huān yíng duō yì tiáo xiàn lù， zhī fǎn duì xià zhōu jiù guān bì yuán zhàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我用数据显示很多人想要新线路，不就回应了吗？",
+          "english": "Wouldn’t figures showing demand for the new route answer them?",
+          "pinyin": "nà wǒ yòng shù jù xiǎn shì hěn duō rén xiǎng yào xīn xiàn lù， bú jiù huí yìng le ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那些数据能为增开线路辩护，却没有回答原站何时关闭。",
+          "english": "That defends the new route, but it doesn’t answer when to close the old stop.",
+          "pinyin": "nà xiē shù jù néng wèi zēng kāi xiàn lù biàn hù， què méi yǒu huí dá yuán zhàn hé shí guān bì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果能说明两站并行一个月，是否更切题？",
+          "english": "Would explaining that both stops could operate for a month be more relevant?",
+          "pinyin": "rú guǒ néng shuō míng liǎng zhàn bìng xíng yí gè yuè， shì fǒu gèng qiè tí？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "是的，还应该说清楚并行需要多少车辆。",
+          "english": "Yes, and explain how many vehicles simultaneous operation would require.",
+          "pinyin": "shì de， hái yīng gāi shuō qīng chǔ bìng xíng xū yào duō shǎo chē liàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Make sure the answer meets the objection",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "公交部门计划增设新线路，同时在下周关闭旧站。部分居民支持增开线路，但担心旧站过早关闭会影响接驳；他们建议保留旧站一个月，给乘客时间熟悉新路。部门的初次回应只引用新线意向调查，没有回答过渡期的请求。",
+          "english": "The bus department planned a new route and intended to close the old stop the following week. Some residents welcomed the route but worried about losing connections too soon. They requested a month of overlap so riders could learn the new route. The department’s first reply cited demand for the new route, leaving the transition request unanswered.",
+          "pinyin": "gōng jiāo bù mén jì huà zēng shè xīn xiàn lù， tóng shí zài xià zhōu guān bì jiù zhàn。 bù fen jū mín zhī chí zēng kāi xiàn lù， dàn dān xīn jiù zhàn guò zǎo guān bì huì yǐng xiǎng jiē bó； tā men jiàn yì bǎo liú jiù zhàn yí gè yuè， gěi chéng kè shí jiān shú xī xīn lù。 bù mén de chū cì huí yìng zhī yǐn yòng xīn xiàn yì xiàng diào chá， méi yǒu huí dá guò dù qī de qǐng qiú。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "报道把居民的异议与部门的论据分别列出，指出两者讨论的问题不同。第二次会议转向核算并行车辆和接驳安排，再决定旧站延用多久。支持新线路不再被看成必须赞成立即关闭旧站。",
+          "english": "A report stated the residents’ objection and the department’s evidence separately, pointing out that they concerned different questions. A second meeting will assess vehicles and transfer arrangements before deciding how long to retain the old stop. Supporting the new route is no longer treated as necessarily supporting immediate closure.",
+          "pinyin": "bào dào bǎ jū mín de yì yì yǔ bù mén de lùn jù fēn bié liè chū， zhǐ chū liǎng zhě tǎo lùn de wèn tí bù tóng。 dì èr cì huì yì zhuǎn xiàng hé suàn bìng xíng chē liàng hé jiē bó ān pái， zài jué dìng jiù zhàn yán yòng duō jiǔ。 zhī chí xīn xiàn lù bú zài bèi kàn chéng bì xū zàn chéng lì jí guān bì jiù zhàn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l31-g1",
+      "title": "辩护、反驳 and 驳斥",
+      "formula": "为立场辩护 / 反驳论点 / 驳斥不实说法",
+      "summary": "辩护 supports a position. 反驳 answers a claim with a counterargument. 驳斥 is firmer and rejects a claim as false or untenable.",
+      "examples": [
+        {
+          "zh": "负责人为保留服务的做法辩护。",
+          "en": "The coordinator defended retaining the service.",
+          "pinyin": "fù zé rén wéi bǎo liú fú wù de zuò fǎ biàn hù。"
+        },
+        {
+          "zh": "她用出勤记录反驳了“没人来”的说法。",
+          "en": "She rebutted the claim that nobody came by using attendance records.",
+          "pinyin": "tā yòng chū qín jì lù fǎn bó le “ méi rén lái ” de shuō fǎ。"
+        },
+        {
+          "zh": "管理方公布时间表，驳斥了已经关闭全部站点的传言。",
+          "en": "Management released the schedules to refute a rumor that all stops had closed.",
+          "pinyin": "guǎn lǐ fāng gōng bù shí jiān biǎo， bó chì le yǐ jīng guān bì quán bù zhàn diǎn de chuán yán。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l31-g2",
+      "title": "Match the response to the scope of the objection",
+      "formula": "只反对 + limited point / 支持 + larger aim",
+      "summary": "Explain which part of a proposal is contested before judging whether a response answers it.",
+      "examples": [
+        {
+          "zh": "不是。他们欢迎多一条线路，只反对下周就关闭原站。",
+          "en": "No. They welcome another route. They object to closing the old stop next week.",
+          "pinyin": "bú shì。 tā men huān yíng duō yì tiáo xiàn lù， zhī fǎn duì xià zhōu jiù guān bì yuán zhàn。"
+        },
+        {
+          "zh": "那些数据能为增开线路辩护，却没有回答原站何时关闭。",
+          "en": "That defends the new route, but it doesn’t answer when to close the old stop.",
+          "pinyin": "nà xiē shù jù néng wèi zēng kāi xiàn lù biàn hù， què méi yǒu huí dá yuán zhàn hé shí guān bì。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l31-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The demand figures defend more service but do not answer when the old stop will close.",
+      "tokens": [
+        {
+          "zh": "能为增开线路辩护，",
+          "pinyin": "néng wèi zēng kāi xiàn lù biàn hù，"
+        },
+        {
+          "zh": "原站",
+          "pinyin": "yuán zhàn"
+        },
+        {
+          "zh": "这些数据",
+          "pinyin": "zhè xiē shù jù"
+        },
+        {
+          "zh": "却没有回答",
+          "pinyin": "què méi yǒu huí dá"
+        },
+        {
+          "zh": "何时关闭。",
+          "pinyin": "hé shí guān bì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "却 separates an answered question from a different one."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l31-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for answering a claim with evidence that contradicts it.",
+      "sentenceBefore": "她用客流记录",
+      "sentenceAfter": "了“晚上完全没人乘车”的说法。",
+      "options": [
+        {
+          "text": "转述",
+          "explanation": "This would merely retell the claim."
+        },
+        {
+          "text": "遮蔽",
+          "explanation": "This describes obscuring something."
+        },
+        {
+          "text": "反驳",
+          "explanation": "The evidence answers a specific claim."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l31-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which part of the proposal did the residents oppose?",
+      "audioText": "居民支持增开线路，只是不同意下周就关闭旧站。",
+      "options": [
+        {
+          "text": "统计有多少车",
+          "explanation": "They did not object to measuring resources."
+        },
+        {
+          "text": "下周就关闭旧站",
+          "explanation": "Their objection concerns closure timing."
+        },
+        {
+          "text": "所有新线路",
+          "explanation": "They support opening the new route."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l31-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Give a relevant response rather than restating demand.",
+      "speakerLine": "很多人希望开新线路，所以旧站的异议已经解决了吗？",
+      "options": [
+        {
+          "text": "还没有。需要回答两站能否并行、旧站什么时候关闭。",
+          "explanation": "Those are the actual transition questions."
+        },
+        {
+          "text": "解决了，因为反对关闭就等于反对新线。",
+          "explanation": "It misstates the residents’ position."
+        },
+        {
+          "text": "完全不用了解接驳问题。",
+          "explanation": "Connections were the substantive concern."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize what the residents supported, what they objected to, and why the first reply was insufficient. State what the second meeting would check.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "公交部门拟增开线路并于下周关闭旧站。部分居民支持新线，只反对旧站过早关闭，建议并行一个月。部门最初以新线意向调查回应，说明了需求，却没有涉及过渡与接驳。报道把两者区分开来，第二次会议将核算车辆和接驳条件，再决定旧站保留多久。",
+    "checklist": [
+      "Quote the scope of the objection accurately.",
+      "Keep demand evidence distinct from transition evidence.",
+      "Identify what remains for decision."
+    ],
+    "source": "公交部门计划增设新线路，同时在下周关闭旧站。部分居民支持增开线路，但担心旧站过早关闭会影响接驳；他们建议保留旧站一个月，给乘客时间熟悉新路。部门的初次回应只引用新线意向调查，没有回答过渡期的请求。\n\n报道把居民的异议与部门的论据分别列出，指出两者讨论的问题不同。第二次会议转向核算并行车辆和接驳安排，再决定旧站延用多久。支持新线路不再被看成必须赞成立即关闭旧站。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l31-q1",
+      "prompt": "What was the transition proposal?",
+      "options": [
+        {
+          "text": "所有新线路无限期取消。",
+          "explanation": "Residents supported the added service."
+        },
+        {
+          "text": "下周之前关闭两个站。",
+          "explanation": "Closure timing was the concern."
+        },
+        {
+          "text": "旧站再保留一个月。",
+          "explanation": "The month allows riders to adapt."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l31-q2",
+      "prompt": "Why did the first official reply miss the point?",
+      "options": [
+        {
+          "text": "它已经明确核算两站并行成本。",
+          "explanation": "That assessment came later."
+        },
+        {
+          "text": "它证明新线有需求，没有谈旧站的过渡期。",
+          "explanation": "The response addressed another question."
+        },
+        {
+          "text": "它宣布关闭所有站点。",
+          "explanation": "That was not the reply."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l31-q3",
+      "prompt": "What did the second meeting focus on?",
+      "options": [
+        {
+          "text": "两站并行的车辆和接驳安排。",
+          "explanation": "These determine a feasible transition."
+        },
+        {
+          "text": "是否禁止居民提出意见。",
+          "explanation": "Dissent remained on record."
+        },
+        {
+          "text": "把两种立场混成一个。",
+          "explanation": "The meeting distinguished them."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

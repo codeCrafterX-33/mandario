@@ -1,0 +1,1153 @@
+{
+  "courseId": "hsk-6",
+  "title": "Mandario HSK 6",
+  "subtitle": "An original HSK 6 course in reading, listening, vocabulary, and writing",
+  "syllabus": "HSK 2.0 · 2500 level-specific headwords",
+  "units": [
+    {
+      "number": 1,
+      "title": "Institutions, Evidence & Public Deliberation",
+      "subtitle": "Identify competing priorities, qualify conclusions, and condense an account without changing its meaning.",
+      "phase": "Phase 1: Institutions, Evidence & Public Deliberation",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 1,
+          "slug": "hsk6-a-trial-in-the-market",
+          "chinese": "菜市场里的周末试点",
+          "pinyin": "cài shì chǎng lǐ de zhōu mò shì diǎn",
+          "title": "A trial in the market",
+          "grammarFocus": [
+            "妥协 and 让步",
+            "Limit the force of a decision"
+          ],
+          "vocabulary": [
+            "权衡",
+            "妥协",
+            "让步",
+            "分歧",
+            "顾虑",
+            "采纳",
+            "鉴于",
+            "前提",
+            "落实",
+            "局限",
+            "倾向",
+            "达成"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 2,
+          "slug": "hsk6-what-the-comparison-proves",
+          "chinese": "这组对照能说明什么",
+          "pinyin": "zhè zǔ duì zhào néng shuō míng shén me",
+          "title": "What does the comparison prove?",
+          "grammarFocus": [
+            "Verification and inference",
+            "State what would follow"
+          ],
+          "vocabulary": [
+            "证实",
+            "验证",
+            "推断",
+            "假设",
+            "对照",
+            "干扰",
+            "偏差",
+            "筛选",
+            "涉及",
+            "归纳",
+            "客观",
+            "局部"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 3,
+          "slug": "hsk6-following-a-public-decision",
+          "chinese": "一项决定怎样落实",
+          "pinyin": "yí xiàng jué dìng zěn yàng luò shí",
+          "title": "Following a public decision",
+          "grammarFocus": [
+            "制定、贯彻 and 落实",
+            "Assign ownership explicitly"
+          ],
+          "vocabulary": [
+            "制定",
+            "贯彻",
+            "落实",
+            "规范",
+            "部署",
+            "监管",
+            "设施",
+            "疏漏",
+            "衔接",
+            "反馈",
+            "核对",
+            "归属"
+          ],
+          "status": "ready"
+        },
+        {
+          "number": 4,
+          "slug": "hsk6-reading-the-balance-of-views",
+          "chinese": "从争论中抓住重点",
+          "pinyin": "cóng zhēng lùn zhōng zhuā zhù zhòng diǎn",
+          "title": "Reading the balance of views",
+          "grammarFocus": [
+            "质疑、反驳 and 反对",
+            "Keep a concession without erasing disagreement"
+          ],
+          "vocabulary": [
+            "质疑",
+            "反驳",
+            "反对",
+            "辩解",
+            "依据",
+            "侧重",
+            "呼吁",
+            "缓和",
+            "僵局",
+            "顾及",
+            "异议",
+            "表态"
+          ],
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Work, Organizations & Accountability",
+      "subtitle": "Understand the language of obligations, oversight and institutional change.",
+      "phase": "Phase 2: Work, Organizations & Accountability",
+      "color": "jade",
+      "lessons": [
+        {
+          "number": 5,
+          "slug": "hsk6-who-owns-the-outcome",
+          "title": "Who owns the outcome?",
+          "chinese": "谁来承担最后的责任",
+          "pinyin": "shuí lái chéng dān zuì hòu de zé rèn",
+          "grammarFocus": [
+            "Obligations and operational duties",
+            "Evidence before assigning liability"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "职责",
+            "义务",
+            "责任",
+            "委托",
+            "履行",
+            "承办",
+            "主管",
+            "职能",
+            "过失",
+            "代理",
+            "交代",
+            "弥补",
+            "失误",
+            "追究",
+            "签署",
+            "环节"
+          ]
+        },
+        {
+          "number": 6,
+          "slug": "hsk6-changing-a-practice-blind-spot",
+          "title": "A blind spot in a routine",
+          "chinese": "惯例留下的空白",
+          "pinyin": "guàn lì liú xià de kòng bái",
+          "grammarFocus": [
+            "惯例、规范 and 规章",
+            "Explain a systemic gap"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "惯例",
+            "规范",
+            "规章",
+            "条款",
+            "章程",
+            "习俗",
+            "准则",
+            "弊端",
+            "疏忽",
+            "监督",
+            "例外",
+            "隐患",
+            "循环",
+            "沿用"
+          ]
+        },
+        {
+          "number": 7,
+          "slug": "hsk6-behind-an-internal-audit",
+          "title": "Behind an internal audit",
+          "chinese": "审核报告背后的问题",
+          "pinyin": "shěn hé bào gào bèi hòu de wèn tí",
+          "grammarFocus": [
+            "核实、审核 and 审查",
+            "Match conclusions to evidence"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "审查",
+            "审核",
+            "核实",
+            "评估",
+            "鉴定",
+            "报销",
+            "开支",
+            "涉及",
+            "考核",
+            "检验",
+            "偏差",
+            "凭证",
+            "归档",
+            "抽查",
+            "披露"
+          ]
+        },
+        {
+          "number": 8,
+          "slug": "hsk6-when-trust-must-be-rebuilt",
+          "title": "When trust must be rebuilt",
+          "chinese": "信任怎样重新建立",
+          "pinyin": "xìn rèn zěn yàng chóng xīn jiàn lì",
+          "grammarFocus": [
+            "承诺 and 兑现",
+            "A formal trigger"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "承诺",
+            "兑现",
+            "信誉",
+            "补偿",
+            "公开",
+            "监督",
+            "处分",
+            "整顿",
+            "保密",
+            "缓和",
+            "丧失",
+            "挽回",
+            "声明",
+            "声誉",
+            "违背"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Economics, Markets & Resources",
+      "subtitle": "Trace a decision through incentives, risks and the distribution of costs.",
+      "phase": "Phase 3: Economics, Markets & Resources",
+      "color": "amber",
+      "lessons": [
+        {
+          "number": 9,
+          "slug": "hsk6-costs-that-move",
+          "title": "Costs that move",
+          "chinese": "成本转移给了谁",
+          "pinyin": "chéng běn zhuǎn yí gěi le shuí",
+          "grammarFocus": [
+            "开支、支出 and 经费",
+            "Report who bears the costs"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "开支",
+            "支出",
+            "经费",
+            "拨款",
+            "预算",
+            "开销",
+            "报酬",
+            "负担",
+            "补贴",
+            "周转",
+            "核算",
+            "缩减",
+            "配套",
+            "抵消"
+          ]
+        },
+        {
+          "number": 10,
+          "slug": "hsk6-the-terms-of-an-agreement",
+          "title": "The terms of an agreement",
+          "chinese": "协议里的附加条款",
+          "pinyin": "xié yì lǐ de fù jiā tiáo kuǎn",
+          "grammarFocus": [
+            "协商、磋商 and 洽谈",
+            "Draft versus effective term"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "协商",
+            "磋商",
+            "洽谈",
+            "协议",
+            "条款",
+            "附加",
+            "附件",
+            "签署",
+            "生效",
+            "履行",
+            "违约",
+            "让步",
+            "争议",
+            "界定"
+          ]
+        },
+        {
+          "number": 11,
+          "slug": "hsk6-looking-beyond-a-price",
+          "title": "Looking beyond a price",
+          "chinese": "价格之外还有什么",
+          "pinyin": "jià gé zhī wài hái yǒu shén me",
+          "grammarFocus": [
+            "供不应求 and 滞销",
+            "Compare time and location"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "供不应求",
+            "滞销",
+            "库存",
+            "供给",
+            "旺盛",
+            "饱和",
+            "调配",
+            "周转",
+            "流通",
+            "积压",
+            "短缺",
+            "投放"
+          ]
+        },
+        {
+          "number": 12,
+          "slug": "hsk6-reserves-and-scarcity",
+          "title": "Reserves and scarcity",
+          "chinese": "储备怎样应对短缺",
+          "pinyin": "chǔ bèi zěn yàng yìng duì duǎn quē",
+          "grammarFocus": [
+            "储存、储备 and 积蓄",
+            "State a trigger and a limited release"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "储存",
+            "储备",
+            "积蓄",
+            "动用",
+            "短缺",
+            "消耗",
+            "囤积",
+            "扣除",
+            "周转",
+            "余地",
+            "应急",
+            "充足"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Science, Technology & Method",
+      "subtitle": "Explain how results were obtained and what they support.",
+      "phase": "Phase 4: Science, Technology & Method",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 13,
+          "slug": "hsk6-from-observation-to-method",
+          "title": "From observation to method",
+          "chinese": "从现象找到研究方法",
+          "pinyin": "cóng xiàn xiàng zhǎo dào yán jiū fāng fǎ",
+          "grammarFocus": [
+            "观测、监测 and 检测",
+            "Specify a measurable method"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "观测",
+            "监测",
+            "检测",
+            "测量",
+            "校准",
+            "变量",
+            "对照",
+            "采集",
+            "偏差",
+            "有效",
+            "波动",
+            "局限"
+          ]
+        },
+        {
+          "number": 14,
+          "slug": "hsk6-a-prototype-disagrees",
+          "title": "A prototype disagrees",
+          "chinese": "原型为什么没达到预期",
+          "pinyin": "yuán xíng wèi shén me méi dá dào yù qī",
+          "grammarFocus": [
+            "故障、缺陷 and 弊端",
+            "Separate a necessary condition from an explanation"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "故障",
+            "缺陷",
+            "弊端",
+            "原型",
+            "偏离",
+            "磨损",
+            "震动",
+            "承受",
+            "负荷",
+            "拆卸",
+            "对照",
+            "改良"
+          ]
+        },
+        {
+          "number": 15,
+          "slug": "hsk6-data-without-context",
+          "title": "Data without context",
+          "chinese": "单独的数字难以说明问题",
+          "pinyin": "dān dú de shù zì nán yǐ shuō míng wèn tí",
+          "grammarFocus": [
+            "指标、基准 and 比重",
+            "Report a result under an explicit method"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "指标",
+            "基准",
+            "比重",
+            "分母",
+            "口径",
+            "缩减",
+            "构成",
+            "可比",
+            "核算",
+            "失真",
+            "幅度",
+            "偏差"
+          ]
+        },
+        {
+          "number": 16,
+          "slug": "hsk6-an-unexpected-result",
+          "title": "An unexpected result",
+          "chinese": "怎样解释意外的结果",
+          "pinyin": "zěn yàng jiě shì yì wài de jié guǒ",
+          "grammarFocus": [
+            "诱发 and 导致",
+            "Signal that verification remains open"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "诱发",
+            "导致",
+            "有待",
+            "推断",
+            "偶然",
+            "吻合",
+            "干扰",
+            "排除",
+            "迹象",
+            "假设",
+            "反常",
+            "验证"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Land, Infrastructure & Resilience",
+      "subtitle": "Read accounts of infrastructure, conservation and long-term consequences.",
+      "phase": "Phase 5: Land, Infrastructure & Resilience",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 17,
+          "slug": "hsk6-whose-riverbank",
+          "title": "Whose riverbank?",
+          "chinese": "河岸改造关系到谁",
+          "pinyin": "hé àn gǎi zào guān xì dào shuí",
+          "grammarFocus": [
+            "治理 and 整治",
+            "Locate a feature across a site"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "治理",
+            "整治",
+            "沿岸",
+            "分布",
+            "堤岸",
+            "绿化",
+            "占用",
+            "迁移",
+            "绕行",
+            "兼顾",
+            "征询",
+            "落实"
+          ]
+        },
+        {
+          "number": 18,
+          "slug": "hsk6-the-cost-of-prevention",
+          "title": "The cost of prevention",
+          "chinese": "风险出现前的取舍",
+          "pinyin": "fēng xiǎn chū xiàn qián de qǔ shě",
+          "grammarFocus": [
+            "防范、预警 and 应急",
+            "Different thresholds, different actions"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "防范",
+            "预警",
+            "应急",
+            "防护",
+            "警戒",
+            "排水",
+            "筹备",
+            "经费",
+            "隐患",
+            "临界",
+            "演练",
+            "损耗"
+          ]
+        },
+        {
+          "number": 19,
+          "slug": "hsk6-measuring-recovery",
+          "title": "Measuring recovery",
+          "chinese": "恢复到了什么程度",
+          "pinyin": "huī fù dào le shén me chéng dù",
+          "grammarFocus": [
+            "复苏、复原 and 恢复",
+            "Qualify a recovery claim"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "复苏",
+            "复原",
+            "恢复",
+            "基准",
+            "波动",
+            "分化",
+            "迂回",
+            "滞后",
+            "衔接",
+            "反弹",
+            "缺口",
+            "持续"
+          ]
+        },
+        {
+          "number": 20,
+          "slug": "hsk6-resources-across-generations",
+          "title": "Resources across generations",
+          "chinese": "眼前和以后怎样兼顾",
+          "pinyin": "yǎn qián hé yǐ hòu zěn yàng jiān gù",
+          "grammarFocus": [
+            "得不偿失 and 顾此失彼",
+            "Set reversible conditions"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "得不偿失",
+            "顾此失彼",
+            "耗费",
+            "权衡",
+            "延续",
+            "约束",
+            "过渡",
+            "负荷",
+            "折中",
+            "积累",
+            "机制",
+            "分摊"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Health, Society & Assistance",
+      "subtitle": "Read with care when claims concern everyday well-being and collective responsibility.",
+      "phase": "Phase 6: Health, Society & Assistance",
+      "color": "jade",
+      "lessons": [
+        {
+          "number": 21,
+          "slug": "hsk6-the-scope-of-a-recommendation",
+          "title": "The scope of a recommendation",
+          "chinese": "建议适用于哪些人",
+          "pinyin": "jiàn yì shì yòng yú nǎ xiē rén",
+          "grammarFocus": [
+            "适用、普及 and 推广",
+            "Qualify a result by participation"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "适用",
+            "普及",
+            "推广",
+            "纳入",
+            "局限",
+            "覆盖",
+            "筛选",
+            "成效",
+            "反馈",
+            "评估",
+            "试点",
+            "调节"
+          ]
+        },
+        {
+          "number": 22,
+          "slug": "hsk6-decisions-under-pressure",
+          "title": "Decisions under pressure",
+          "chinese": "紧急情况下的判断",
+          "pinyin": "jǐn jí qíng kuàng xià de pàn duàn",
+          "grammarFocus": [
+            "处境、困境 and 窘境",
+            "Order actions under uncertainty"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "处境",
+            "困境",
+            "窘境",
+            "应对",
+            "判断",
+            "取舍",
+            "妥善",
+            "核实",
+            "慌乱",
+            "疏散",
+            "替代",
+            "缓解"
+          ]
+        },
+        {
+          "number": 23,
+          "slug": "hsk6-care-as-shared-work",
+          "title": "Care as shared work",
+          "chinese": "照护应该怎样分担",
+          "pinyin": "zhào hù yīng gāi zěn yàng fēn dān",
+          "grammarFocus": [
+            "抚养、赡养 and 照料",
+            "State the recipient’s preferences and a backup"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "抚养",
+            "赡养",
+            "照料",
+            "分摊",
+            "轮换",
+            "负担",
+            "依赖",
+            "协助",
+            "缺席",
+            "衔接",
+            "意愿",
+            "代替"
+          ]
+        },
+        {
+          "number": 24,
+          "slug": "hsk6-the-gaps-in-a-survey",
+          "title": "The gaps in a survey",
+          "chinese": "没有问到的那些人",
+          "pinyin": "méi yǒu wèn dào de nà xiē rén",
+          "grammarFocus": [
+            "样本、群体 and 个体",
+            "Limit an inference from survey data"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "样本",
+            "群体",
+            "个体",
+            "抽样",
+            "覆盖",
+            "遗漏",
+            "比例",
+            "偏差",
+            "代表",
+            "补充",
+            "倾向",
+            "匿名"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Culture, History & Interpretation",
+      "subtitle": "Reconstruct how events or texts are framed and whose perspectives are preserved.",
+      "phase": "Phase 7: Culture, History & Interpretation",
+      "color": "amber",
+      "lessons": [
+        {
+          "number": 25,
+          "slug": "hsk6-an-object-with-two-histories",
+          "title": "An object with two histories",
+          "chinese": "一件器物的两种来历",
+          "pinyin": "yí jiàn qì wù de liǎng zhǒng lái lì",
+          "grammarFocus": [
+            "来源、渊源 and 根源",
+            "Qualify a claim using the type of evidence"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "来源",
+            "渊源",
+            "根源",
+            "归属",
+            "捐赠",
+            "流传",
+            "记载",
+            "器物",
+            "谱系",
+            "佐证",
+            "纹样",
+            "误读"
+          ]
+        },
+        {
+          "number": 26,
+          "slug": "hsk6-an-exhibition-without-a-label",
+          "title": "An exhibition without a label",
+          "chinese": "没有说明牌的展览",
+          "pinyin": "méi yǒu shuō míng pái de zhǎn lǎn",
+          "grammarFocus": [
+            "阐述、阐明 and 表述",
+            "Give context while keeping interpretation open"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "阐述",
+            "阐明",
+            "表述",
+            "语境",
+            "解读",
+            "媒介",
+            "线索",
+            "阐释",
+            "歧义",
+            "取舍",
+            "附属",
+            "定位"
+          ]
+        },
+        {
+          "number": 27,
+          "slug": "hsk6-context-changes-the-reading",
+          "title": "Context changes the reading",
+          "chinese": "语境改变了理解",
+          "pinyin": "yǔ jìng gǎi biàn le lǐ jiě",
+          "grammarFocus": [
+            "含义、寓意 and 意蕴",
+            "Distinguish evidence from exclusivity"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "含义",
+            "寓意",
+            "意蕴",
+            "语境",
+            "暗示",
+            "揣摩",
+            "象征",
+            "典故",
+            "引文",
+            "歧义",
+            "辨析",
+            "侧重"
+          ]
+        },
+        {
+          "number": 28,
+          "slug": "hsk6-retelling-an-oral-history",
+          "title": "Retelling an oral history",
+          "chinese": "口述历史怎样转述",
+          "pinyin": "kǒu shù lì shǐ zěn yàng zhuǎn shù",
+          "grammarFocus": [
+            "转述、复述 and 概述",
+            "Preserve attribution and degree of certainty"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "转述",
+            "复述",
+            "概述",
+            "口述",
+            "删节",
+            "措辞",
+            "追溯",
+            "偏差",
+            "佐证",
+            "保密",
+            "还原",
+            "审阅"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Media, Language & Public Argument",
+      "subtitle": "Identify framing, deliberate word choice, and what a writer implies.",
+      "phase": "Phase 8: Media, Language & Public Argument",
+      "color": "coral",
+      "lessons": [
+        {
+          "number": 29,
+          "slug": "hsk6-an-article-with-a-frame",
+          "title": "An article with a frame",
+          "chinese": "报道怎样引导理解",
+          "pinyin": "bào dào zěn yàng yǐn dǎo lǐ jiě",
+          "grammarFocus": [
+            "暗示、暗指 and 明示",
+            "Report concurrent change without claiming causality"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "暗示",
+            "暗指",
+            "明示",
+            "框架",
+            "聚焦",
+            "导向",
+            "措辞",
+            "归因",
+            "遮蔽",
+            "编排",
+            "引述",
+            "线索"
+          ]
+        },
+        {
+          "number": 30,
+          "slug": "hsk6-words-that-carry-judgment",
+          "title": "Words that carry judgment",
+          "chinese": "哪些词带有评价",
+          "pinyin": "nǎ xiē cí dài yǒu píng jià",
+          "grammarFocus": [
+            "褒义 and 贬义",
+            "Interpret irony in context"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "褒义",
+            "贬义",
+            "反讽",
+            "褒贬",
+            "倾向",
+            "措辞",
+            "草率",
+            "含蓄",
+            "语调",
+            "断章取义",
+            "夸大",
+            "中性"
+          ]
+        },
+        {
+          "number": 31,
+          "slug": "hsk6-the-counterargument",
+          "title": "The counterargument",
+          "chinese": "反方到底在反对什么",
+          "pinyin": "fǎn fāng dào dǐ zài fǎn duì shén me",
+          "grammarFocus": [
+            "辩护、反驳 and 驳斥",
+            "Match the response to the scope of the objection"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "辩护",
+            "反驳",
+            "驳斥",
+            "论点",
+            "论据",
+            "主张",
+            "异议",
+            "针对",
+            "偏离",
+            "曲解",
+            "补充",
+            "前提"
+          ]
+        },
+        {
+          "number": 32,
+          "slug": "hsk6-what-a-headline-leaves-out",
+          "title": "What a headline leaves out",
+          "chinese": "标题省去了哪些条件",
+          "pinyin": "biāo tí shěng qù le nǎ xiē tiáo jiàn",
+          "grammarFocus": [
+            "省略、删减 and 淡化",
+            "Keep an essential qualifier prominent"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "省略",
+            "删减",
+            "淡化",
+            "约束",
+            "时限",
+            "限于",
+            "适用",
+            "编排",
+            "删节",
+            "读者",
+            "限定",
+            "突出"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Renewal, Negotiation & Long Views",
+      "subtitle": "Evaluate accounts of change and condense a narrative with several viewpoints.",
+      "phase": "Phase 9: Renewal, Negotiation & Long Views",
+      "color": "blue",
+      "lessons": [
+        {
+          "number": 33,
+          "slug": "hsk6-boundaries-of-a-reform",
+          "title": "Boundaries of a reform",
+          "chinese": "改革的边界在哪里",
+          "pinyin": "gǎi gé de biān jiè zài nǎ lǐ",
+          "grammarFocus": [
+            "革新、改革 and 改良",
+            "Define what a pilot covers"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "革新",
+            "改革",
+            "改良",
+            "边界",
+            "权限",
+            "过渡",
+            "沿用",
+            "评估",
+            "机制",
+            "覆盖",
+            "纳入",
+            "问责"
+          ]
+        },
+        {
+          "number": 34,
+          "slug": "hsk6-negotiation-after-a-setback",
+          "title": "Negotiation after a setback",
+          "chinese": "受挫之后怎么继续谈",
+          "pinyin": "shòu cuò zhī hòu zěn me jì xù tán",
+          "grammarFocus": [
+            "僵局、缓和 and 斡旋",
+            "Record a partial accord"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "僵局",
+            "缓和",
+            "斡旋",
+            "搁置",
+            "妥协",
+            "让步",
+            "底线",
+            "分歧",
+            "议程",
+            "落实",
+            "反馈",
+            "僵持"
+          ]
+        },
+        {
+          "number": 35,
+          "slug": "hsk6-limits-on-a-forecast",
+          "title": "Limits on a forecast",
+          "chinese": "长期预测有什么局限",
+          "pinyin": "cháng qī yù cè yǒu shén me jú xiàn",
+          "grammarFocus": [
+            "趋势、走向 and 动态",
+            "State the assumptions and horizon"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "趋势",
+            "走向",
+            "动态",
+            "假定",
+            "区间",
+            "波动",
+            "外推",
+            "修正",
+            "变量",
+            "期限",
+            "基准",
+            "不确定性"
+          ]
+        },
+        {
+          "number": 36,
+          "slug": "hsk6-a-synthesis-of-different-views",
+          "title": "A synthesis of different views",
+          "chinese": "怎样概括几方意见",
+          "pinyin": "zěn yàng gài kuò jǐ fāng yì jiàn",
+          "grammarFocus": [
+            "提炼、归纳 and 综合",
+            "Frame a limited agreement"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "提炼",
+            "归纳",
+            "综合",
+            "兼顾",
+            "侧重",
+            "诉求",
+            "取舍",
+            "交集",
+            "分歧",
+            "协调",
+            "遗漏",
+            "折中"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Advanced Comprehension & Summary",
+      "subtitle": "Practise complete read-then-recall summaries and integrate evidence across longer texts.",
+      "phase": "Phase 10: Advanced Comprehension & Summary",
+      "color": "jade",
+      "lessons": [
+        {
+          "number": 37,
+          "slug": "hsk6-reconstructing-a-chronology",
+          "title": "Reconstructing a chronology",
+          "chinese": "从记忆中重建事件顺序",
+          "pinyin": "cóng jì yì zhōng chóng jiàn shì jiàn shùn xù",
+          "grammarFocus": [
+            "Separate source order from event order",
+            "Keep parallel work parallel"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "倒叙",
+            "脉络",
+            "追溯",
+            "相继",
+            "筹备",
+            "中断",
+            "接续",
+            "同时",
+            "转折",
+            "暂缓",
+            "落实"
+          ]
+        },
+        {
+          "number": 38,
+          "slug": "hsk6-capturing-cause-and-effect",
+          "title": "Capturing cause and effect",
+          "chinese": "缩写中保留因果关系",
+          "pinyin": "suō xiě zhōng bǎo liú yīn guǒ guān xì",
+          "grammarFocus": [
+            "Sequence does not establish cause",
+            "Retain the decision’s prerequisite"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "因果",
+            "诱因",
+            "有待",
+            "前提",
+            "转折",
+            "推迟",
+            "证实",
+            "促成",
+            "排除",
+            "后续",
+            "时序",
+            "限定"
+          ]
+        },
+        {
+          "number": 39,
+          "slug": "hsk6-keeping-an-authors-stance",
+          "title": "Keeping an author’s stance",
+          "chinese": "用自己的话保留作者立场",
+          "pinyin": "yòng zì jǐ de huà bǎo liú zuò zhě lì chǎng",
+          "grammarFocus": [
+            "Report what is documented and attribute what is argued",
+            "Keep qualifications within a stance"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "立场",
+            "判断",
+            "事实",
+            "主张",
+            "倾向",
+            "归咎",
+            "认定",
+            "有条件",
+            "视角",
+            "忠实",
+            "偏袒",
+            "保留"
+          ]
+        },
+        {
+          "number": 40,
+          "slug": "hsk6-integrated-hsk6-review",
+          "title": "Integrating the skills",
+          "chinese": "从长文理解到完整缩写",
+          "pinyin": "cóng cháng wén lǐ jiě dào wán zhěng suō xiě",
+          "grammarFocus": [
+            "Compress by function",
+            "Retain qualifiers that limit the decision"
+          ],
+          "status": "ready",
+          "vocabulary": [
+            "压缩",
+            "还原",
+            "脉络",
+            "转折",
+            "依据",
+            "客观",
+            "照搬",
+            "归纳",
+            "分歧",
+            "核实",
+            "局限",
+            "回顾"
+          ]
+        }
+      ]
+    }
+  ]
+}

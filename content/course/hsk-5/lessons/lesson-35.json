@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 9,
+  "number": 35,
+  "slug": "hsk5-writing-from-keywords",
+  "title": "Writing from keywords",
+  "chinese": "用给定词语写一段话",
+  "pinyin": "yòng gěi dìng cí yǔ xiě yí duàn huà",
+  "subtitle": "Turn five given words into a connected scene in a short response.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Assign each required word a role in the story.",
+    "Use ordering and cause to link sentences.",
+    "Check exact word use without counting a list as a paragraph."
+  ],
+  "words": [
+    {
+      "hanzi": "材料",
+      "pinyin": "cái liào",
+      "meaning": "material; supporting documents",
+      "hint": "核对材料",
+      "example": {
+        "zh": "我们需要核对报名材料中的地址。",
+        "en": "We need to check the addresses in the registration paperwork.",
+        "pinyin": "wǒ men xū yào hé duì bào míng cái liào zhōng de dì zhǐ。"
+      }
+    },
+    {
+      "hanzi": "联系",
+      "pinyin": "lián xì",
+      "meaning": "contact; connection",
+      "hint": "主动联系",
+      "example": {
+        "zh": "负责接待的人主动联系了迟到的同学。",
+        "en": "The receptionist contacted the late student.",
+        "pinyin": "fù zé jiē dài de rén zhǔ dòng lián xì le chí dào de tóng xué。"
+      }
+    },
+    {
+      "hanzi": "及时",
+      "pinyin": "jí shí",
+      "meaning": "in time; promptly",
+      "hint": "及时补交",
+      "example": {
+        "zh": "她发现少一份文件，及时补交了材料。",
+        "en": "She noticed a missing document and submitted it in time.",
+        "pinyin": "tā fā xiàn shǎo yí fèn wén jiàn， jí shí bǔ jiāo le cái liào。"
+      }
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "què rèn",
+      "meaning": "confirm",
+      "hint": "确认报名",
+      "example": {
+        "zh": "收到邮件后，老师请同学确认报名状态。",
+        "en": "After the email arrived, the teacher asked students to confirm registration.",
+        "pinyin": "shōu dào yóu jiàn hòu， lǎo shī qǐng tóng xué què rèn bào míng zhuàng tài。"
+      }
+    },
+    {
+      "hanzi": "顺利",
+      "pinyin": "shùn lì",
+      "meaning": "smoothly; without difficulty",
+      "hint": "顺利完成",
+      "example": {
+        "zh": "两个人一起检查，才顺利完成报名。",
+        "en": "They checked together and completed registration smoothly.",
+        "pinyin": "liǎng gè rén yì qǐ jiǎn chá， cái shùn lì wán chéng bào míng。"
+      }
+    },
+    {
+      "hanzi": "衔接",
+      "pinyin": "xián jiē",
+      "meaning": "connect or link stages",
+      "hint": "衔接紧密",
+      "example": {
+        "zh": "这两个句子的衔接还需要改一下。",
+        "en": "The connection between these sentences needs revision.",
+        "pinyin": "zhè liǎng gè jù zi de xián jiē hái xū yào gǎi yí xià。"
+      }
+    },
+    {
+      "hanzi": "过程",
+      "pinyin": "guò chéng",
+      "meaning": "process; course of events",
+      "hint": "说明过程",
+      "example": {
+        "zh": "这篇短文说明了解决问题的过程。",
+        "en": "The short text explains how the problem was resolved.",
+        "pinyin": "zhè piān duǎn wén shuō míng liǎo jiě jué wèn tí de guò chéng。"
+      }
+    },
+    {
+      "hanzi": "情境",
+      "pinyin": "qíng jìng",
+      "meaning": "situation; context",
+      "hint": "设置情境",
+      "example": {
+        "zh": "先设置一个读者熟悉的情境。",
+        "en": "Set up a situation that readers recognize.",
+        "pinyin": "xiān shè zhì yí gè dú zhě shú xī de qíng jìng。"
+      }
+    },
+    {
+      "hanzi": "重复",
+      "pinyin": "chóng fù",
+      "meaning": "repeat",
+      "hint": "避免重复",
+      "example": {
+        "zh": "换一种说法可以避免重复。",
+        "en": "Rephrasing can prevent repetition.",
+        "pinyin": "huàn yì zhǒng shuō fǎ kě yǐ bì miǎn chóng fù。"
+      }
+    },
+    {
+      "hanzi": "连贯",
+      "pinyin": "lián guàn",
+      "meaning": "coherent and connected",
+      "hint": "前后连贯",
+      "example": {
+        "zh": "加上时间顺序以后，前后更连贯。",
+        "en": "Adding the sequence made the text more coherent.",
+        "pinyin": "jiā shàng shí jiān shùn xù yǐ hòu， qián hòu gèng lián guàn。"
+      }
+    },
+    {
+      "hanzi": "恰当",
+      "pinyin": "qià dàng",
+      "meaning": "appropriate; fitting",
+      "hint": "搭配恰当",
+      "example": {
+        "zh": "每个指定词都要放在搭配恰当的句子里。",
+        "en": "Use each required word in a sentence where it fits naturally.",
+        "pinyin": "měi gè zhǐ dìng cí dōu yào fàng zài dā pèi qià dàng de jù zi lǐ。"
+      }
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎn chá",
+      "meaning": "check; inspect",
+      "hint": "检查用词",
+      "example": {
+        "zh": "写完后再检查用词和字数。",
+        "en": "Check the word choices and length after writing.",
+        "pinyin": "xiě wán hòu zài jiǎn chá yòng cí hé zì shù。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Turn five given words into a connected scene in a short response.",
+      "lines": [
+        {
+          "chinese": "题目给了五个词：材料、联系、及时、确认、顺利。我怎么开始？",
+          "english": "The task gives five words: documents, contact, in time, confirm, smoothly. How do I begin?",
+          "pinyin": "tí mù gěi le wǔ gè cí： cái liào、 lián xì、 jí shí、 què rèn、 shùn lì。 wǒ zěn me kāi shǐ？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先设一个需要提交材料的情境，例如报名。",
+          "english": "Set a situation where someone submits documents, such as signing up.",
+          "pinyin": "xiān shè yí gè xū yào tí jiāo cái liào de qíng jìng， lì rú bào míng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我可以写她发现缺少一张表，就及时联系老师。",
+          "english": "I can write that she noticed a missing form and promptly contacted the teacher.",
+          "pinyin": "nà wǒ kě yǐ xiě tā fā xiàn quē shǎo yì zhāng biǎo， jiù jí shí lián xì lǎo shī。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "接着让老师确认怎样补交，最后说明报名顺利完成。",
+          "english": "Then have the teacher confirm how to submit it, and end with successful registration.",
+          "pinyin": "jiē zhe ràng lǎo shī què rèn zěn yàng bǔ jiāo， zuì hòu shuō míng bào míng shùn lì wán chéng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我是不是要按题目的顺序使用这些词？",
+          "english": "Do I have to use them in the order listed?",
+          "pinyin": "wǒ shì bu shì yào àn tí mù dì shùn xù shǐ yòng zhè xiē cí？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不必。只要它们用得恰当，事情前后连贯。",
+          "english": "No. Use them naturally and make the events connect.",
+          "pinyin": "bú bì。 zhǐ yào tā men yòng dé qià dàng， shì qíng qián hòu lián guàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Five words, one chain of events",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一位考生得到“材料、联系、及时、确认、顺利”五个词。第一稿把它们放在互不相关的句子里，虽然一个词也没漏，却看不出谁遇到什么问题。她重新选择了报名遗漏文件的情境，先让人物检查材料，再及时联系负责人。",
+          "english": "A learner was given five words: documents, contact, in time, confirm and smoothly. Her first draft used them in unrelated sentences; it omitted none but left the reader unsure who had what problem. She chose a registration scenario, had the character find a missing document, then contact the coordinator promptly.",
+          "pinyin": "yí wèi kǎo shēng dé dào “ cái liào、 lián xì、 jí shí、 què rèn、 shùn lì ” wǔ gè cí。 dì yī gǎo bǎ tā men fàng zài hù bù xiāng guān de jù zi lǐ， suī rán yí gè cí yě méi lòu， què kàn bù chū shuí yù dào shén me wèn tí。 tā chóng xīn xuǎn zé le bào míng yí lòu wén jiàn de qíng jìng， xiān ràng rén wù jiǎn chá cái liào， zài jí shí lián xì fù zé rén。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "第二稿里，负责人确认了补交办法，报名因而顺利完成。写完后，考生逐个检查了五个指定词的原样用法，删去与事情无关的句子，让全文保持在题目要求的字数附近。",
+          "english": "In the second draft the coordinator confirmed how to submit the form and registration was completed successfully. The learner checked the exact use of each required word and removed unrelated sentences to keep the text close to the requested length.",
+          "pinyin": "dì èr gǎo lǐ， fù zé rén què rèn le bǔ jiāo bàn fǎ， bào míng yīn ér shùn lì wán chéng。 xiě wán hòu， kǎo shēng zhú gè jiǎn chá le wǔ gè zhǐ dìng cí de yuán yàng yòng fǎ， shān qù yǔ shì qíng wú guān de jù zi， ràng quán wén bǎo chí zài tí mù yāo qiú de zì shù fù jìn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l35-g1",
+      "title": "Build from a problem, action and result",
+      "formula": "发现 + problem，于是 + action，结果 + outcome",
+      "summary": "A compact story uses later sentences to respond to earlier ones. Give every required word a natural role rather than decorating disconnected facts.",
+      "examples": [
+        {
+          "zh": "那我可以写她发现缺少一张表，就及时联系老师。",
+          "en": "I can write that she noticed a missing form and promptly contacted the teacher.",
+          "pinyin": "nà wǒ kě yǐ xiě tā fā xiàn quē shǎo yì zhāng biǎo， jiù jí shí lián xì lǎo shī。"
+        },
+        {
+          "zh": "第二稿里，负责人确认了补交办法，报名因而顺利完成。写完后，考生逐个检查了五个指定词的原样用法，删去与事情无关的句子，让全文保持在题目要求的字数附近。",
+          "en": "In the second draft the coordinator confirmed how to submit the form and registration was completed successfully. The learner checked the exact use of each required word and removed unrelated sentences to keep the text close to the requested length.",
+          "pinyin": "dì èr gǎo lǐ， fù zé rén què rèn le bǔ jiāo bàn fǎ， bào míng yīn ér shùn lì wán chéng。 xiě wán hòu， kǎo shēng zhú gè jiǎn chá le wǔ gè zhǐ dìng cí de yuán yàng yòng fǎ， shān qù yǔ shì qíng wú guān de jù zi， ràng quán wén bǎo chí zài tí mù yāo qiú de zì shù fù jìn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l35-g2",
+      "title": "Choose natural word combinations",
+      "formula": "核对材料 / 联系负责人 / 确认办法 / 顺利完成",
+      "summary": "Use the given word with a natural object or complement. For example, 顺利 modifies the way an event is completed.",
+      "examples": [
+        {
+          "zh": "收到邮件后，老师请同学确认报名状态。",
+          "en": "After the email arrived, the teacher asked students to confirm registration.",
+          "pinyin": "shōu dào yóu jiàn hòu， lǎo shī qǐng tóng xué què rèn bào míng zhuàng tài。"
+        },
+        {
+          "zh": "两个人一起检查，才顺利完成报名。",
+          "en": "They checked together and completed registration smoothly.",
+          "pinyin": "liǎng gè rén yì qǐ jiǎn chá， cái shùn lì wán chéng bào míng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l35-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "When she noticed the missing document, she submitted it in time.",
+      "tokens": [
+        {
+          "zh": "发现少一份文件，",
+          "pinyin": "fā xiàn shǎo yí fèn wén jiàn，"
+        },
+        {
+          "zh": "补交了",
+          "pinyin": "bǔ jiāo le"
+        },
+        {
+          "zh": "她",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "及时",
+          "pinyin": "jí shí"
+        },
+        {
+          "zh": "材料。",
+          "pinyin": "cái liào。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "及时 modifies when the action took place."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l35-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose a natural result for the short registration sequence.",
+      "sentenceBefore": "负责人说明了补交办法，报名终于",
+      "sentenceAfter": "完成。",
+      "options": [
+        {
+          "text": "联系",
+          "explanation": "It describes an action requiring an object."
+        },
+        {
+          "text": "顺利",
+          "explanation": "It describes how the task was completed."
+        },
+        {
+          "text": "材料",
+          "explanation": "It names the submitted object."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l35-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What did the applicant do after spotting the missing form?",
+      "audioText": "她发现少了一张表，马上联系负责人，确认可以当天补交。",
+      "options": [
+        {
+          "text": "联系负责人，确认补交办法。",
+          "explanation": "The response is a connected action and confirmation."
+        },
+        {
+          "text": "直接宣布报名已经完成。",
+          "explanation": "There was still paperwork to submit."
+        },
+        {
+          "text": "放弃报名，没有联系任何人。",
+          "explanation": "She did get in touch."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l35-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why a draft with all five words still needs revision.",
+      "speakerLine": "五个词都有了，为什么说这段不行？",
+      "options": [
+        {
+          "text": "只要有五个词，其余内容不重要。",
+          "explanation": "A list is not a connected answer."
+        },
+        {
+          "text": "应该把所有指定词删掉。",
+          "explanation": "Exact inclusion is a stated requirement."
+        },
+        {
+          "text": "每句都在说不同的事。可以用一个报名问题把它们连起来。",
+          "explanation": "A coherent sequence matters as well as word inclusion."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write a single paragraph using all five words exactly as given: 材料、联系、及时、确认、顺利. Build a situation, an action and a result.",
+    "expectation": "Aim for 70–95 Chinese characters.",
+    "model": "报名截止前，小杨检查材料时发现少了一张表，于是及时联系活动负责人。对方确认可以在当天补交，并告诉她上传的位置。小杨按要求补齐文件，又核对了一遍报名状态，最后顺利完成了报名。",
+    "checklist": [
+      "Use all five required words in their original forms.",
+      "Make the actions follow from the same situation.",
+      "Read aloud once to check that the word combinations sound natural."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l35-q1",
+      "prompt": "What problem did the first draft have?",
+      "options": [
+        {
+          "text": "题目完全不限制字数。",
+          "explanation": "The learner checked the requested length."
+        },
+        {
+          "text": "指定词在不相关的句子里。",
+          "explanation": "The words did not form a clear situation."
+        },
+        {
+          "text": "五个词一个都没有用。",
+          "explanation": "All were present."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l35-q2",
+      "prompt": "What connected the sentences in the second draft?",
+      "options": [
+        {
+          "text": "发现材料缺失、联系确认、补交成功。",
+          "explanation": "These are linked stages of one story."
+        },
+        {
+          "text": "每个句子随机写陌生的人。",
+          "explanation": "The revision used one situation."
+        },
+        {
+          "text": "只把词按字典顺序抄一遍。",
+          "explanation": "The words served the narrative."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l35-q3",
+      "prompt": "What should be checked after drafting?",
+      "options": [
+        {
+          "text": "把题目词全部换成近义词。",
+          "explanation": "Exact words are required."
+        },
+        {
+          "text": "让全文变成五个标题。",
+          "explanation": "The goal is a single coherent paragraph."
+        },
+        {
+          "text": "原样用词、自然搭配和篇幅。",
+          "explanation": "The checklist checks the wording and requested length."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

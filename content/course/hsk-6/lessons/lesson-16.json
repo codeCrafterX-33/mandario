@@ -1,0 +1,478 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 4,
+  "number": 16,
+  "slug": "hsk6-an-unexpected-result",
+  "title": "An unexpected result",
+  "chinese": "怎样解释意外的结果",
+  "pinyin": "zěn yàng jiě shì yì wài de jié guǒ",
+  "subtitle": "Interpret a surprising result and distinguish a plausible cause from a demonstrated one.",
+  "minutes": 50,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Compare 诱发 with 导致.",
+    "Use 有待 to describe an unsettled question.",
+    "Summarize a revised interpretation and the next check."
+  ],
+  "words": [
+    {
+      "hanzi": "诱发",
+      "pinyin": "yòu fā",
+      "meaning": "trigger; bring about under certain conditions",
+      "hint": "诱发故障",
+      "example": {
+        "zh": "频繁切换网络可能诱发设备故障。",
+        "en": "Repeated network switching may trigger a malfunction.",
+        "pinyin": "pín fán qiè huàn wǎng luò kě néng yòu fā shè bèi gù zhàng。"
+      }
+    },
+    {
+      "hanzi": "导致",
+      "pinyin": "dǎo zhì",
+      "meaning": "lead to; cause",
+      "hint": "导致延迟",
+      "example": {
+        "zh": "更新时下载了大量文件，导致提交延迟。",
+        "en": "Downloading many files during the update delayed submission.",
+        "pinyin": "gēng xīn shí xià zài le dà liàng wén jiàn， dǎo zhì tí jiāo yán chí。"
+      }
+    },
+    {
+      "hanzi": "有待",
+      "pinyin": "yǒu dài",
+      "meaning": "remain to be; await",
+      "hint": "有待验证",
+      "example": {
+        "zh": "这个解释还需要事后验证，具体机制有待查明。",
+        "en": "The explanation needs verification, and the mechanism remains to be clarified.",
+        "pinyin": "zhè ge jiě shì hái xū yào shì hòu yàn zhèng， jù tǐ jī zhì yǒu dài chá míng。"
+      }
+    },
+    {
+      "hanzi": "推断",
+      "pinyin": "tuī duàn",
+      "meaning": "infer",
+      "hint": "根据记录推断",
+      "example": {
+        "zh": "不能从一条记录推断所有设备都受影响。",
+        "en": "One record cannot show that all devices were affected.",
+        "pinyin": "bù néng cóng yì tiáo jì lù tuī duàn suǒ yǒu shè bèi dōu shòu yǐng xiǎng。"
+      }
+    },
+    {
+      "hanzi": "偶然",
+      "pinyin": "ǒu rán",
+      "meaning": "coincidental; by chance",
+      "hint": "偶然出现",
+      "example": {
+        "zh": "故障最初只偶然出现过一次。",
+        "en": "At first the fault appeared just once by chance.",
+        "pinyin": "gù zhàng zuì chū zhī ǒu rán chū xiàn guò yí cì。"
+      }
+    },
+    {
+      "hanzi": "吻合",
+      "pinyin": "wěn hé",
+      "meaning": "match; correspond",
+      "hint": "和记录吻合",
+      "example": {
+        "zh": "这一解释与前两天的记录吻合。",
+        "en": "The explanation matches the records from the first two days.",
+        "pinyin": "zhè yì jiě shì yǔ qián liǎng tiān de jì lù wěn hé。"
+      }
+    },
+    {
+      "hanzi": "干扰",
+      "pinyin": "gān rǎo",
+      "meaning": "interference; interfere with",
+      "hint": "外部干扰",
+      "example": {
+        "zh": "系统管理员先检查了是否存在外部干扰。",
+        "en": "The administrator first checked for external interference.",
+        "pinyin": "xì tǒng guǎn lǐ yuán xiān jiǎn chá le shì fǒu cún zài wài bù gān rǎo。"
+      }
+    },
+    {
+      "hanzi": "排除",
+      "pinyin": "pái chú",
+      "meaning": "rule out; remove",
+      "hint": "排除其他因素",
+      "example": {
+        "zh": "试验尚未排除时间段的影响。",
+        "en": "The test has yet to rule out time-of-day effects.",
+        "pinyin": "shì yàn shàng wèi pái chú shí jiān duàn de yǐng xiǎng。"
+      }
+    },
+    {
+      "hanzi": "迹象",
+      "pinyin": "jì xiàng",
+      "meaning": "sign; indication",
+      "hint": "不稳定的迹象",
+      "example": {
+        "zh": "日志中出现了连接不稳定的迹象。",
+        "en": "The log showed signs of an unstable connection.",
+        "pinyin": "rì zhì zhōng chū xiàn le lián jiē bù wěn dìng de jì xiàng。"
+      }
+    },
+    {
+      "hanzi": "假设",
+      "pinyin": "jiǎ shè",
+      "meaning": "hypothesis; assume",
+      "hint": "提出假设",
+      "example": {
+        "zh": "工程师提出了负载过高的假设。",
+        "en": "The engineer proposed a hypothesis about excessive load.",
+        "pinyin": "gōng chéng shī tí chū le fù zài guò gāo de jiǎ shè。"
+      }
+    },
+    {
+      "hanzi": "反常",
+      "pinyin": "fǎn cháng",
+      "meaning": "unusual; anomalous",
+      "hint": "反常现象",
+      "example": {
+        "zh": "他们把只在周末出现的反常现象另外记录。",
+        "en": "They logged the weekend-only anomaly separately.",
+        "pinyin": "tā men bǎ zhī zài zhōu mò chū xiàn de fǎn cháng xiàn xiàng lìng wài jì lù。"
+      }
+    },
+    {
+      "hanzi": "验证",
+      "pinyin": "yàn zhèng",
+      "meaning": "verify; test a claim",
+      "hint": "验证解释",
+      "example": {
+        "zh": "小组需要用独立的操作记录验证这一解释。",
+        "en": "The team needs independent operation records to test the explanation.",
+        "pinyin": "xiǎo zǔ xū yào yòng dú lì de cāo zuò jì lù yàn zhèng zhè yì jiě shì。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Interpret a surprising result and distinguish a plausible cause from a demonstrated one.",
+      "lines": [
+        {
+          "chinese": "升级那天提交特别慢，一定是新版把后台拖慢了吧？",
+          "english": "Submissions were especially slow on upgrade day. The new version must have slowed the service, right?",
+          "pinyin": "shēng jí nà tiān tí jiāo tè bié màn， yí dìng shì xīn bǎn bǎ hòu tái tuō màn le ba？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "时间上吻合，但当天也有一轮大文件上传。",
+          "english": "The timing fits, but a round of large uploads took place that day too.",
+          "pinyin": "shí jiān shàng wěn hé， dàn dāng tiān yě yǒu yì lún dà wén jiàn shàng chuán。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "能不能比较同样负载下的旧版和新版？",
+          "english": "Can we compare the old and new versions under the same load?",
+          "pinyin": "néng bu néng bǐ jiào tóng yàng fù zài xià de jiù bǎn hé xīn bǎn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以，先重复测试，再交换两台测试设备，避免把设备差异当成版本差异。",
+          "english": "Yes. Repeat the test, then swap the devices to avoid mistaking device differences for version effects.",
+          "pinyin": "kě yǐ， xiān zhòng fù cè shì， zài jiāo huàn liǎng tái cè shì shè bèi， bì miǎn bǎ shè bèi chā yì dàng chéng bǎn běn chā yì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果只有大量上传时才变慢呢？",
+          "english": "What if it slows down only during heavy uploads?",
+          "pinyin": "rú guǒ zhǐ yǒu dà liàng shàng chuán shí cái biàn màn ne？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那要先报告负载可能诱发延迟，具体原因还有待验证。",
+          "english": "Then first report that heavy load may trigger delays and that the exact cause still needs testing.",
+          "pinyin": "nà yào xiān bào gào fù zài kě néng yòu fā yán chí， jù tǐ yuán yīn hái yǒu dài yàn zhèng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A timing match is only a clue",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "资料提交系统升级当天，部分用户报告页面反应缓慢。值班人员最初推断新版导致延迟，但日志显示，那天恰好也是多部门集中上传大文件的时间。两件事发生在一起，单看发布日期无法区分各自的影响。",
+          "english": "On the day an upload system was upgraded, some users reported slow pages. Staff initially inferred that the release caused the delay, but the logs showed that several departments were also uploading large files at once. Timing alone could not separate the effects.",
+          "pinyin": "zī liào tí jiāo xì tǒng shēng jí dāng tiān， bù fen yòng hù bào gào yè miàn fǎn yìng huǎn màn。 zhí bān rén yuán zuì chū tuī duàn xīn bǎn dǎo zhì yán chí， dàn rì zhì xiǎn shì， nà tiān qià hǎo yě shì duō bù mén jí zhōng shàng chuán dà wén jiàn de shí jiān。 liǎng jiàn shì fā shēng zài yì qǐ， dān kàn fā bù rì qī wú fǎ qū fēn gè zì de yǐng xiǎng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "小组在相同设备和网络条件下分别测试两个版本，发现轻负载时速度接近，两版都在集中上传时明显变慢。初步报告把集中上传列为可能诱因，没有认定升级是唯一原因；下一步将控制文件大小并在独立环境中复测。",
+          "english": "The team compared the versions on the same equipment and network. Speeds were similar at light load, and both slowed with concurrent uploads. The preliminary report listed concurrent uploads as a possible trigger without calling the upgrade the sole cause. The next test will control file size in an independent environment.",
+          "pinyin": "xiǎo zǔ zài xiāng tóng shè bèi hé wǎng luò tiáo jiàn xià fēn bié cè shì liǎng gè bǎn běn， fā xiàn qīng fù zài shí sù dù jiē jìn， liǎng bǎn dōu zài jí zhōng shàng chuán shí míng xiǎn biàn màn。 chū bù bào gào bǎ jí zhōng shàng chuán liè wèi kě néng yòu yīn， méi yǒu rèn dìng shēng jí shì wéi yì yuán yīn； xià yí bù jiāng kòng zhì wén jiàn dà xiǎo bìng zài dú lì huán jìng zhōng fù cè。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l16-g1",
+      "title": "诱发 and 导致",
+      "formula": "可能诱发 + event / 原因导致 + result",
+      "summary": "诱发 stresses an event triggered under certain conditions. 导致 states that one factor produced a consequence. Mark uncertainty if the relationship is still only a hypothesis.",
+      "examples": [
+        {
+          "zh": "频繁切换网络可能诱发设备故障。",
+          "en": "Repeated network switching may trigger a malfunction.",
+          "pinyin": "pín fán qiè huàn wǎng luò kě néng yòu fā shè bèi gù zhàng。"
+        },
+        {
+          "zh": "更新时下载了大量文件，导致提交延迟。",
+          "en": "Downloading many files during the update delayed submission.",
+          "pinyin": "gēng xīn shí xià zài le dà liàng wén jiàn， dǎo zhì tí jiāo yán chí。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l16-g2",
+      "title": "Signal that verification remains open",
+      "formula": "解释或机制 + 有待 + 验证或查明",
+      "summary": "有待 states what still needs to happen before a conclusion can be treated as established.",
+      "examples": [
+        {
+          "zh": "这个解释还需要事后验证，具体机制有待查明。",
+          "en": "The explanation needs verification, and the mechanism remains to be clarified.",
+          "pinyin": "zhè ge jiě shì hái xū yào shì hòu yàn zhèng， jù tǐ jī zhì yǒu dài chá míng。"
+        },
+        {
+          "zh": "那要先报告负载可能诱发延迟，具体原因还有待验证。",
+          "en": "Then first report that heavy load may trigger delays and that the exact cause still needs testing.",
+          "pinyin": "nà yào xiān bào gào fù zài kě néng yòu fā yán chí， jù tǐ yuán yīn hái yǒu dài yàn zhèng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l16-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The precise cause remains to be verified.",
+      "tokens": [
+        {
+          "zh": "具体原因",
+          "pinyin": "jù tǐ yuán yīn"
+        },
+        {
+          "zh": "进一步验证。",
+          "pinyin": "jìn yí bù yàn zhèng。"
+        },
+        {
+          "zh": "造成延迟的",
+          "pinyin": "zào chéng yán chí de"
+        },
+        {
+          "zh": "还有待",
+          "pinyin": "hái yǒu dài"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "有待 frames verification as a future requirement."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l16-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Keep the mechanism open when the test is unfinished.",
+      "sentenceBefore": "负载可能是诱因，具体机制仍",
+      "sentenceAfter": "查明。",
+      "options": [
+        {
+          "text": "足以",
+          "explanation": "This would say something was sufficient, not pending."
+        },
+        {
+          "text": "已经",
+          "explanation": "This says the result is already established."
+        },
+        {
+          "text": "有待",
+          "explanation": "The mechanism remains to be established."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l16-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "When did both versions become slower?",
+      "audioText": "两版在轻负载时速度接近，只有同时上传大文件时都变慢了。",
+      "options": [
+        {
+          "text": "只有新版运行时",
+          "explanation": "The observation applies to both versions."
+        },
+        {
+          "text": "同时上传大文件时",
+          "explanation": "Both slowed under the heavy upload condition."
+        },
+        {
+          "text": "没有任何上传时",
+          "explanation": "The rates were similar under light load."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l16-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Avoid treating timing alone as proof.",
+      "speakerLine": "升级和延迟发生在同一天，这足够证明原因吗？",
+      "options": [
+        {
+          "text": "还不够。那天也有集中上传，需要用相同负载再测。",
+          "explanation": "The reply identifies the competing factor and a check."
+        },
+        {
+          "text": "足够，同一天发生的事情必然相互导致。",
+          "explanation": "Coincidence in time is not enough."
+        },
+        {
+          "text": "任何日志都不值得参考。",
+          "explanation": "The logs still provide a useful lead."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize why the original inference was premature, what the comparison showed and what the team will control next.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "系统升级当天部分页面变慢，值班人员起初认为新版造成延迟，却发现当天也有集中上传。小组在相同设备和网络下比较两版，轻负载时速度接近，集中上传时均变慢。报告因此只把集中上传列为可能诱因，接下来将控制文件大小，并在独立环境中复测具体原因。",
+    "checklist": [
+      "Name both changes on the same day.",
+      "Preserve the findings at both load levels.",
+      "Separate a possible trigger from a confirmed cause."
+    ],
+    "source": "资料提交系统升级当天，部分用户报告页面反应缓慢。值班人员最初推断新版导致延迟，但日志显示，那天恰好也是多部门集中上传大文件的时间。两件事发生在一起，单看发布日期无法区分各自的影响。\n\n小组在相同设备和网络条件下分别测试两个版本，发现轻负载时速度接近，两版都在集中上传时明显变慢。初步报告把集中上传列为可能诱因，没有认定升级是唯一原因；下一步将控制文件大小并在独立环境中复测。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l16-q1",
+      "prompt": "Which assumption did the first observer make?",
+      "options": [
+        {
+          "text": "每台设备都同样慢。",
+          "explanation": "Only some users reported slow pages."
+        },
+        {
+          "text": "数据上传当天完全停止。",
+          "explanation": "Large uploads were occurring."
+        },
+        {
+          "text": "新版导致了延迟。",
+          "explanation": "The observer attributed delay to the release date."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l16-q2",
+      "prompt": "What did the controlled comparison show?",
+      "options": [
+        {
+          "text": "旧版在所有情况下速度更快。",
+          "explanation": "The observed speeds were close under light load."
+        },
+        {
+          "text": "轻负载时差异不大，集中上传时两版都慢。",
+          "explanation": "Both versions responded to the heavier load."
+        },
+        {
+          "text": "数据已确定新版是唯一原因。",
+          "explanation": "The evidence does not show that."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l16-q3",
+      "prompt": "What is the next verification step?",
+      "options": [
+        {
+          "text": "控制文件大小，在独立环境中复测。",
+          "explanation": "The plan isolates another variable."
+        },
+        {
+          "text": "删除之前的数据。",
+          "explanation": "Earlier logs remain evidence."
+        },
+        {
+          "text": "确认每次升级都会产生故障。",
+          "explanation": "No such broad conclusion is supported."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

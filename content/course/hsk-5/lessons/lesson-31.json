@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 8,
+  "number": 31,
+  "slug": "hsk5-deciding-together",
+  "title": "Deciding together",
+  "chinese": "听完不同意见再决定",
+  "pinyin": "tīng wán bù tóng yì jiàn zài jué dìng",
+  "subtitle": "Turn several different preferences into a decision the group can explain.",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 商量 and 讨论.",
+    "Use 毕竟 for a reason that matters and 到底 to press for the real issue.",
+    "Summarize the decision and a remaining objection fairly."
+  ],
+  "words": [
+    {
+      "hanzi": "商量",
+      "pinyin": "shāng liang",
+      "meaning": "consult; work out an arrangement together",
+      "hint": "商量办法",
+      "example": {
+        "zh": "我们得先和借用场地的人商量。",
+        "en": "We need to consult the people using the room first.",
+        "pinyin": "wǒ men dé xiān hé jiè yòng chǎng dì de rén shāng liáng。"
+      }
+    },
+    {
+      "hanzi": "讨论",
+      "pinyin": "tǎo lùn",
+      "meaning": "discuss; exchange views",
+      "hint": "讨论建议",
+      "example": {
+        "zh": "小组讨论了三种不同的时间安排。",
+        "en": "The group discussed three schedules.",
+        "pinyin": "xiǎo zǔ tǎo lùn le sān zhǒng bù tóng de shí jiān ān pái。"
+      }
+    },
+    {
+      "hanzi": "毕竟",
+      "pinyin": "bì jìng",
+      "meaning": "after all; when all is considered",
+      "hint": "introduce a reason",
+      "example": {
+        "zh": "毕竟还有人要坐末班车，不能只考虑结束后的聚餐。",
+        "en": "After all, some people need the last bus, so we cannot consider only the meal afterward.",
+        "pinyin": "bì jìng hái yǒu rén yào zuò mò bān chē， bù néng zhī kǎo lǜ jié shù hòu de jù cān。"
+      }
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dào dǐ",
+      "meaning": "what really; after all the discussion",
+      "hint": "ask for the decisive point",
+      "example": {
+        "zh": "我们到底更需要长时间还是更多参加者？",
+        "en": "Which do we really need more, extra time or more participants?",
+        "pinyin": "wǒ men dào dǐ gèng xū yào cháng shí jiān hái shì gèng duō cān jiā zhě？"
+      }
+    },
+    {
+      "hanzi": "投票",
+      "pinyin": "tóu piào",
+      "meaning": "vote",
+      "hint": "举手投票",
+      "example": {
+        "zh": "把两个方案都说清楚再投票。",
+        "en": "Explain both plans before voting.",
+        "pinyin": "bǎ liǎng gè fāng àn dōu shuō qīng chǔ zài tóu piào。"
+      }
+    },
+    {
+      "hanzi": "意见",
+      "pinyin": "yì jiàn",
+      "meaning": "opinion; suggestion",
+      "hint": "不同意见",
+      "example": {
+        "zh": "会议记录保留了一条不同意见。",
+        "en": "The minutes retained one dissenting view.",
+        "pinyin": "huì yì jì lù bǎo liú le yì tiáo bù tóng yì jiàn。"
+      }
+    },
+    {
+      "hanzi": "折中",
+      "pinyin": "zhé zhōng",
+      "meaning": "compromise",
+      "hint": "折中方案",
+      "example": {
+        "zh": "提前半小时开始是两组都能接受的折中方案。",
+        "en": "Starting half an hour earlier is a compromise both groups accept.",
+        "pinyin": "tí qián bàn xiǎo shí kāi shǐ shì liǎng zǔ dōu néng jiē shòu de zhé zhōng fāng àn。"
+      }
+    },
+    {
+      "hanzi": "争取",
+      "pinyin": "zhēng qǔ",
+      "meaning": "try to secure",
+      "hint": "争取支持",
+      "example": {
+        "zh": "负责人向常来活动的居民争取支持。",
+        "en": "The coordinator sought support from regular visitors.",
+        "pinyin": "fù zé rén xiàng cháng lái huó dòng de jū mín zhēng qǔ zhī chí。"
+      }
+    },
+    {
+      "hanzi": "少数",
+      "pinyin": "shǎo shù",
+      "meaning": "minority; a small number",
+      "hint": "少数人",
+      "example": {
+        "zh": "少数人希望把活动放到星期六。",
+        "en": "A minority wanted the event on Saturday.",
+        "pinyin": "shǎo shù rén xī wàng bǎ huó dòng fàng dào xīng qī liù。"
+      }
+    },
+    {
+      "hanzi": "一致",
+      "pinyin": "yí zhì",
+      "meaning": "agree; consistent",
+      "hint": "达成一致",
+      "example": {
+        "zh": "他们没有完全达成一致，但可以先试一下。",
+        "en": "They did not fully agree but could try it first.",
+        "pinyin": "tā men méi yǒu wán quán dá chéng yí zhì， dàn kě yǐ xiān shì yí xià。"
+      }
+    },
+    {
+      "hanzi": "反对",
+      "pinyin": "fǎn duì",
+      "meaning": "oppose; object to",
+      "hint": "反对提议",
+      "example": {
+        "zh": "两位居民反对突然缩短活动时间。",
+        "en": "Two residents objected to shortening the event without notice.",
+        "pinyin": "liǎng wèi jū mín fǎn duì tū rán suō duǎn huó dòng shí jiān。"
+      }
+    },
+    {
+      "hanzi": "决定",
+      "pinyin": "jué dìng",
+      "meaning": "decide; decision",
+      "hint": "修改决定",
+      "example": {
+        "zh": "如果试行结果不理想，我们可以修改决定。",
+        "en": "If the trial goes badly, we can change the decision.",
+        "pinyin": "rú guǒ shì xíng jié guǒ bù lǐ xiǎng， wǒ men kě yǐ xiū gǎi jué dìng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Turn several different preferences into a decision the group can explain.",
+      "lines": [
+        {
+          "chinese": "有人想把排练放到晚上，因为下班以后才有时间。",
+          "english": "Some want evening rehearsal because they are free only after work.",
+          "pinyin": "yǒu rén xiǎng bǎ pái liàn fàng dào wǎn shàng， yīn wèi xià bān yǐ hòu cái yǒu shí jiān。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "有人八点半就要去坐末班车。我们到底想让谁能参加？",
+          "english": "Others need to catch the last bus at 8:30. Who are we actually trying to include?",
+          "pinyin": "yǒu rén bā diǎn bàn jiù yào qù zuò mò bān chē。 wǒ men dào dǐ xiǎng ràng shuí néng cān jiā？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "能不能提前半小时开始，不把结束时间拖得太晚？",
+          "english": "Could we start half an hour earlier without ending too late?",
+          "pinyin": "néng bu néng tí qián bàn xiǎo shí kāi shǐ， bù bǎ jié shù shí jiān tuō dé tài wǎn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先和场地负责人商量。毕竟前一组七点才结束。",
+          "english": "Consult the venue manager first. The earlier group does not finish until seven.",
+          "pinyin": "xiān hé chǎng dì fù zé rén shāng liáng。 bì jìng qián yì zǔ qī diǎn cái jié shù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果能换到旁边的房间，早点开始可能行得通。",
+          "english": "We might start earlier if we can use the room next door.",
+          "pinyin": "rú guǒ néng huàn dào páng biān de fáng jiān， zǎo diǎn kāi shǐ kě néng xíng dé tōng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "记录这个选择，也记下有人还是担心晚上回家不方便。",
+          "english": "Record that option and the remaining concerns about traveling home at night.",
+          "pinyin": "jì lù zhè ge xuǎn zé， yě jì xià yǒu rén hái shì dān xīn wǎn shàng huí jiā bù fāng biàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A decision with one objection still on the record",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "合唱小组打算调整每周排练时间。有人下班晚，希望活动晚些开始；也有人需要赶末班车，不能把结束时间推得太迟。最初投票只问大家喜欢上午还是晚上，没有说明两个时段会排练多久，也没谈交通限制。",
+          "english": "A choir planned to change its weekly rehearsal time. Some worked late and wanted a later start, while others needed the last bus. The first vote only asked whether people preferred mornings or evenings, without specifying rehearsal duration or discussing transport.",
+          "pinyin": "hé chàng xiǎo zǔ dǎ suàn tiáo zhěng měi zhōu pái liàn shí jiān。 yǒu rén xià bān wǎn， xī wàng huó dòng wǎn xiē kāi shǐ； yě yǒu rén xū yào gǎn mò bān chē， bù néng bǎ jié shù shí jiān tuī dé tài chí。 zuì chū tóu piào zhī wèn dà jiā xǐ huan shàng wǔ hái shì wǎn shàng， méi yǒu shuō míng liǎng gè shí duàn huì pái liàn duō jiǔ， yě méi tán jiāo tōng xiàn zhì。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "大家重新讨论了可用房间、排练时长和公交时刻，决定先试行晚上七点开始、八点结束。两位成员仍觉得回去不方便，这条意见也写进纪要。两周后，小组会按出席人数和返程情况重新商量。",
+          "english": "They reconsidered available rooms, duration and bus times, then agreed to try rehearsing from seven to eight. Two members still found the trip home inconvenient. The minutes kept their objection. After two weeks, the group would revisit the plan using attendance and travel information.",
+          "pinyin": "dà jiā chóng xīn tǎo lùn le kě yòng fáng jiān、 pái liàn shí cháng hé gōng jiāo shí kè， jué dìng xiān shì xíng wǎn shàng qī diǎn kāi shǐ、 bā diǎn jié shù。 liǎng wèi chéng yuán réng jué de huí qù bù fāng biàn， zhè tiáo yì jiàn yě xiě jìn jì yào。 liǎng zhōu hòu， xiǎo zǔ huì àn chū xí rén shù hé fǎn chéng qíng kuàng chóng xīn shāng liáng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l31-g1",
+      "title": "商量 and 讨论",
+      "formula": "和相关人员商量 / 就问题展开讨论",
+      "summary": "商量 often looks for a real arrangement with someone concerned. 讨论 focuses on exchanging views about an issue, whether or not it yields agreement.",
+      "examples": [
+        {
+          "zh": "我们得先和借用场地的人商量。",
+          "en": "We need to consult the people using the room first.",
+          "pinyin": "wǒ men dé xiān hé jiè yòng chǎng dì de rén shāng liáng。"
+        },
+        {
+          "zh": "小组讨论了三种不同的时间安排。",
+          "en": "The group discussed three schedules.",
+          "pinyin": "xiǎo zǔ tǎo lùn le sān zhǒng bù tóng de shí jiān ān pái。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l31-g2",
+      "title": "Give a grounded reason or a pointed question",
+      "formula": "毕竟 + reason / 到底 + question",
+      "summary": "毕竟 calls attention to something worth taking into account. 到底 asks what the answer really is after different possibilities have been raised.",
+      "examples": [
+        {
+          "zh": "毕竟还有人要坐末班车，不能只考虑结束后的聚餐。",
+          "en": "After all, some people need the last bus, so we cannot consider only the meal afterward.",
+          "pinyin": "bì jìng hái yǒu rén yào zuò mò bān chē， bù néng zhī kǎo lǜ jié shù hòu de jù cān。"
+        },
+        {
+          "zh": "我们到底更需要长时间还是更多参加者？",
+          "en": "Which do we really need more, extra time or more participants?",
+          "pinyin": "wǒ men dào dǐ gèng xū yào cháng shí jiān hái shì gèng duō cān jiā zhě？"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l31-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "After all, some people still need the last bus.",
+      "tokens": [
+        {
+          "zh": "还有人",
+          "pinyin": "hái yǒu rén"
+        },
+        {
+          "zh": "坐末班车。",
+          "pinyin": "zuò mò bān chē。"
+        },
+        {
+          "zh": "毕竟",
+          "pinyin": "bì jìng"
+        },
+        {
+          "zh": "要",
+          "pinyin": "yào"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "毕竟 draws attention to a reason the group must weigh."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l31-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose a phrase for working out an actual arrangement with the person who controls the room.",
+      "sentenceBefore": "我们需要和场地负责人",
+      "sentenceAfter": "能否提前使用旁边的房间。",
+      "options": [
+        {
+          "text": "恢复",
+          "explanation": "It means resume."
+        },
+        {
+          "text": "记录",
+          "explanation": "Recording a question does not negotiate it."
+        },
+        {
+          "text": "商量",
+          "explanation": "It involves seeking an arrangement together."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l31-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What is still a concern after the evening option was proposed?",
+      "audioText": "有人还是担心排练结束时来不及坐末班车。",
+      "options": [
+        {
+          "text": "有人不知道自己会不会唱歌",
+          "explanation": "The recording concerns travel."
+        },
+        {
+          "text": "返程交通",
+          "explanation": "The concern is getting home after rehearsal."
+        },
+        {
+          "text": "没有办法找到排练场地",
+          "explanation": "A different room was proposed."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l31-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Ask for the information the first vote omitted.",
+      "speakerLine": "我们现在举手选上午还是晚上吧？",
+      "options": [
+        {
+          "text": "先说明各要排练多久，再查一查末班车时间。",
+          "explanation": "This adds the two conditions needed for a practical choice."
+        },
+        {
+          "text": "只数哪边声音大。",
+          "explanation": "That would not compare the options fairly."
+        },
+        {
+          "text": "早晚完全一样，不需要看时刻。",
+          "explanation": "The schedules affect attendance differently."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write a message sharing the trial rehearsal time and the reason for it. Include a remaining objection and what the group will check in two weeks.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "大家讨论了下班时间和末班车，决定先试行晚上七点到八点排练。仍有两位成员觉得回家不方便，我们把这条意见写进了纪要。两周后请大家反馈出席及返程情况，小组再商量是否调整。",
+    "checklist": [
+      "Name the practical trade-off.",
+      "Keep the remaining objection visible.",
+      "Explain when and how the choice will be reconsidered."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l31-q1",
+      "prompt": "Why was the first vote insufficient?",
+      "options": [
+        {
+          "text": "大家已经同意了所有事项。",
+          "explanation": "Disagreement remained."
+        },
+        {
+          "text": "场地向所有人关闭。",
+          "explanation": "Alternative rooms could be considered."
+        },
+        {
+          "text": "没有交代排练时长和交通条件。",
+          "explanation": "The group needed constraints, not just preferences."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l31-q2",
+      "prompt": "Which option did they try?",
+      "options": [
+        {
+          "text": "各人自己选任意时段。",
+          "explanation": "The rehearsal needed a shared schedule."
+        },
+        {
+          "text": "晚上七点到八点。",
+          "explanation": "That is the specific trial period each evening."
+        },
+        {
+          "text": "深夜十点以后。",
+          "explanation": "A late ending would hurt bus access."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l31-q3",
+      "prompt": "What remained open after the meeting?",
+      "options": [
+        {
+          "text": "两周后是否需要根据返程与出席情况调整。",
+          "explanation": "The decision was a trial."
+        },
+        {
+          "text": "排练是否已经永久停办。",
+          "explanation": "Rehearsals continued."
+        },
+        {
+          "text": "他们有没有写下不同意见。",
+          "explanation": "The objection was recorded."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

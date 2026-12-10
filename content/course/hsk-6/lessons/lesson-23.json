@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 6,
+  "number": 23,
+  "slug": "hsk6-care-as-shared-work",
+  "title": "Care as shared work",
+  "chinese": "照护应该怎样分担",
+  "pinyin": "zhào hù yīng gāi zěn yàng fēn dān",
+  "subtitle": "Read how a family makes regular care and backup responsibilities explicit.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 抚养、赡养 and 照料.",
+    "Explain the difference between paying expenses and providing day-to-day help.",
+    "Summarize a shared arrangement that accounts for the recipient’s preferences."
+  ],
+  "words": [
+    {
+      "hanzi": "抚养",
+      "pinyin": "fǔ yǎng",
+      "meaning": "raise; support a child",
+      "hint": "抚养孩子",
+      "example": {
+        "zh": "两位亲属共同抚养了这个孩子。",
+        "en": "Two relatives raised the child together.",
+        "pinyin": "liǎng wèi qīn shǔ gòng tóng fǔ yǎng le zhè ge hái zi。"
+      }
+    },
+    {
+      "hanzi": "赡养",
+      "pinyin": "shàn yǎng",
+      "meaning": "support elderly or dependent relatives",
+      "hint": "赡养老人",
+      "example": {
+        "zh": "他们讨论怎样分担赡养老人的费用。",
+        "en": "They discussed how to share the cost of supporting an older relative.",
+        "pinyin": "tā men tǎo lùn zěn yàng fēn dān shàn yǎng lǎo rén de fèi yòng。"
+      }
+    },
+    {
+      "hanzi": "照料",
+      "pinyin": "zhào liào",
+      "meaning": "look after; provide day-to-day care",
+      "hint": "负责照料",
+      "example": {
+        "zh": "轮班表写明了谁负责周末的照料。",
+        "en": "The rota states who provides care over the weekend.",
+        "pinyin": "lún bān biǎo xiě míng le shuí fù zé zhōu mò de zhào liào。"
+      }
+    },
+    {
+      "hanzi": "分摊",
+      "pinyin": "fēn tān",
+      "meaning": "split an expense or burden",
+      "hint": "分摊开支",
+      "example": {
+        "zh": "三人按各自情况分摊日常开支。",
+        "en": "The three shared everyday expenses according to their circumstances.",
+        "pinyin": "sān rén àn gè zì qíng kuàng fēn tān rì cháng kāi zhī。"
+      }
+    },
+    {
+      "hanzi": "轮换",
+      "pinyin": "lún huàn",
+      "meaning": "rotate; take turns in a duty",
+      "hint": "定期轮换",
+      "example": {
+        "zh": "大家按月轮换，工作安排有变化时提前交换。",
+        "en": "They rotate monthly and swap in advance if schedules change.",
+        "pinyin": "dà jiā àn yuè lún huàn， gōng zuò ān pái yǒu biàn huà shí tí qián jiāo huàn。"
+      }
+    },
+    {
+      "hanzi": "负担",
+      "pinyin": "fù dān",
+      "meaning": "burden; carry a responsibility",
+      "hint": "照料负担",
+      "example": {
+        "zh": "临时改期给独自值班的人增加了负担。",
+        "en": "The short-notice change added to the burden on the person working alone.",
+        "pinyin": "lín shí gǎi qī gěi dú zì zhí bān de rén zēng jiā le fù dān。"
+      }
+    },
+    {
+      "hanzi": "依赖",
+      "pinyin": "yī lài",
+      "meaning": "rely on; depend on",
+      "hint": "依赖固定安排",
+      "example": {
+        "zh": "她过去一直依赖稳定的接送时间。",
+        "en": "She had always relied on a predictable pickup time.",
+        "pinyin": "tā guò qù yì zhí yī lài wěn dìng de jiē sòng shí jiān。"
+      }
+    },
+    {
+      "hanzi": "协助",
+      "pinyin": "xié zhù",
+      "meaning": "assist",
+      "hint": "协助买菜",
+      "example": {
+        "zh": "邻居可以协助买菜，但不负责整个安排。",
+        "en": "The neighbors can help with shopping, but do not manage the whole arrangement.",
+        "pinyin": "lín jū kě yǐ xié zhù mǎi cài， dàn bú fù zé zhěng gè ān pái。"
+      }
+    },
+    {
+      "hanzi": "缺席",
+      "pinyin": "quē xí",
+      "meaning": "be absent",
+      "hint": "临时缺席",
+      "example": {
+        "zh": "任何人临时缺席都要找人接替。",
+        "en": "Anyone unexpectedly absent should find someone to take over.",
+        "pinyin": "rèn hé rén lín shí quē xí dōu yào zhǎo rén jiē tì。"
+      }
+    },
+    {
+      "hanzi": "衔接",
+      "pinyin": "xián jiē",
+      "meaning": "hand over; make two steps connect",
+      "hint": "交接衔接",
+      "example": {
+        "zh": "两次到访之间的衔接需要写清楚。",
+        "en": "The handover between the visits needs to be written down.",
+        "pinyin": "liǎng cì dào fǎng zhī jiān de xián jiē xū yào xiě qīng chǔ。"
+      }
+    },
+    {
+      "hanzi": "意愿",
+      "pinyin": "yì yuàn",
+      "meaning": "wishes; willingness",
+      "hint": "尊重个人意愿",
+      "example": {
+        "zh": "安排到访时间前要先尊重老人的意愿。",
+        "en": "Respect the older person’s preferences when arranging visits.",
+        "pinyin": "ān pái dào fǎng shí jiān qián yào xiān zūn zhòng lǎo rén de yì yuàn。"
+      }
+    },
+    {
+      "hanzi": "代替",
+      "pinyin": "dài tì",
+      "meaning": "take the place of; substitute for",
+      "hint": "代替值班",
+      "example": {
+        "zh": "周五她可以临时代替哥哥到访。",
+        "en": "On Friday she can visit temporarily in her brother’s place.",
+        "pinyin": "zhōu wǔ tā kě yǐ lín shí dài tì gē ge dào fǎng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read how a family makes regular care and backup responsibilities explicit.",
+      "lines": [
+        {
+          "chinese": "大家都转了生活费，是不是照料也已经安排好了？",
+          "english": "Everyone sent money for expenses. Does that mean visits have been arranged too?",
+          "pinyin": "dà jiā dōu zhuǎn le shēng huó fèi， shì bu shì zhào liào yě yǐ jīng ān pái hǎo le？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "费用和到访是不同的事。现在只有周二周四有人上门。",
+          "english": "Expenses and visits are separate. At present someone only visits on Tuesdays and Thursdays.",
+          "pinyin": "fèi yòng hé dào fǎng shì bù tóng de shì。 xiàn zài zhǐ yǒu zhōu èr zhōu sì yǒu rén shàng mén。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "先问她希望哪些日子有人来，再把缺少的时段分开。",
+          "english": "Ask when she wants people to visit before sharing out the uncovered times.",
+          "pinyin": "xiān wèn tā xī wàng nǎ xiē rì zi yǒu rén lái， zài bǎ quē shǎo de shí duàn fēn kāi。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "她说上午喜欢自己散步，只希望周五晚有人陪她买菜。",
+          "english": "She likes walking alone in the mornings and only wants someone with her to shop Friday evening.",
+          "pinyin": "tā shuō shàng wǔ xǐ huan zì jǐ sàn bù， zhī xī wàng zhōu wǔ wǎn yǒu rén péi tā mǎi cài。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我们先排周五，并给每次到访找一个可接替的人。",
+          "english": "Then schedule Friday first and find someone who can substitute for each visit.",
+          "pinyin": "nà wǒ men xiān pái zhōu wǔ， bìng gěi měi cì dào fǎng zhǎo yí gè kě jiē tì de rén。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "两周后再一起看看这样的安排是否合适。",
+          "english": "Check together after two weeks whether the arrangement is suitable.",
+          "pinyin": "liǎng zhōu hòu zài yì qǐ kàn kàn zhè yàng de ān pái shì fǒu hé shì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Paying, visiting and asking",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一家人原来把赡养安排理解为共同支付生活费，但平日照料多由住得最近的姐姐承担。姐姐出差时，大家才发现周五没有人接手买菜。有人提出按每个人的空闲时间直接排班，老人却明确表示，她不希望上午散步的时间被固定安排占用。",
+          "english": "A family understood support to mean sharing living expenses, but the sister who lived nearest did most of the regular care. When she traveled for work, they noticed no one had taken over Friday shopping. One person proposed scheduling purely around relatives’ availability, but the older family member said she wanted to keep her mornings free for walks.",
+          "pinyin": "yì jiā rén yuán lái bǎ shàn yǎng ān pái lǐ jiě wèi gòng tóng zhī fù shēng huó fèi， dàn píng rì zhào liào duō yóu zhù dé zuì jìn de jiě jie chéng dān。 jiě jie chū chāi shí， dà jiā cái fā xiàn zhōu wǔ méi yǒu rén jiē shǒu mǎi cài。 yǒu rén tí chū àn měi gè rén de kòng xián shí jiān zhí jiē pái bān， lǎo rén què míng què biǎo shì， tā bù xī wàng shàng wǔ sàn bù de shí jiān bèi gù dìng ān pái zhàn yòng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "家人随后分开记录费用、到访和备用人员。按她的意愿，周五晚上的购物由两人轮换，临时不能到访时由事先约定的人接替。两周后全家再听她反馈，判断是否需要增加其他帮助。",
+          "english": "The family then recorded costs, visits and substitutes separately. In accordance with her wishes, two people took turns shopping on Friday evening, with an agreed backup if someone could not visit. After two weeks they would listen to her feedback and decide whether more help was needed.",
+          "pinyin": "jiā rén suí hòu fēn kāi jì lù fèi yòng、 dào fǎng hé bèi yòng rén yuán。 àn tā de yì yuàn， zhōu wǔ wǎn shàng de gòu wù yóu liǎng rén lún huàn， lín shí bù néng dào fǎng shí yóu shì xiān yuē dìng de rén jiē tì。 liǎng zhōu hòu quán jiā zài tīng tā fǎn kuì， pàn duàn shì fǒu xū yào zēng jiā qí tā bāng zhù。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l23-g1",
+      "title": "抚养、赡养 and 照料",
+      "formula": "抚养孩子 / 赡养老人 / 照料生活",
+      "summary": "抚养 usually means raising children. 赡养 is supporting an older or dependent relative. 照料 focuses on practical care and can apply to people of any age.",
+      "examples": [
+        {
+          "zh": "两位亲属共同抚养了这个孩子。",
+          "en": "Two relatives raised the child together.",
+          "pinyin": "liǎng wèi qīn shǔ gòng tóng fǔ yǎng le zhè ge hái zi。"
+        },
+        {
+          "zh": "他们讨论怎样分担赡养老人的费用。",
+          "en": "They discussed how to share the cost of supporting an older relative.",
+          "pinyin": "tā men tǎo lùn zěn yàng fēn dān shàn yǎng lǎo rén de fèi yòng。"
+        },
+        {
+          "zh": "轮班表写明了谁负责周末的照料。",
+          "en": "The rota states who provides care over the weekend.",
+          "pinyin": "lún bān biǎo xiě míng le shuí fù zé zhōu mò de zhào liào。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l23-g2",
+      "title": "State the recipient’s preferences and a backup",
+      "formula": "按 + 意愿 + arrangement / 由 + person + 接替",
+      "summary": "A practical agreement names a desired kind of help and a substitute if the usual helper cannot attend.",
+      "examples": [
+        {
+          "zh": "安排到访时间前要先尊重老人的意愿。",
+          "en": "Respect the older person’s preferences when arranging visits.",
+          "pinyin": "ān pái dào fǎng shí jiān qián yào xiān zūn zhòng lǎo rén de yì yuàn。"
+        },
+        {
+          "zh": "家人随后分开记录费用、到访和备用人员。按她的意愿，周五晚上的购物由两人轮换，临时不能到访时由事先约定的人接替。两周后全家再听她反馈，判断是否需要增加其他帮助。",
+          "en": "The family then recorded costs, visits and substitutes separately. In accordance with her wishes, two people took turns shopping on Friday evening, with an agreed backup if someone could not visit. After two weeks they would listen to her feedback and decide whether more help was needed.",
+          "pinyin": "jiā rén suí hòu fēn kāi jì lù fèi yòng、 dào fǎng hé bèi yòng rén yuán。 àn tā de yì yuàn， zhōu wǔ wǎn shàng de gòu wù yóu liǎng rén lún huàn， lín shí bù néng dào fǎng shí yóu shì xiān yuē dìng de rén jiē tì。 liǎng zhōu hòu quán jiā zài tīng tā fǎn kuì， pàn duàn shì fǒu xū yào zēng jiā qí tā bāng zhù。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l23-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Anyone who cannot come at short notice must arrange for a replacement.",
+      "tokens": [
+        {
+          "zh": "临时缺席",
+          "pinyin": "lín shí quē xí"
+        },
+        {
+          "zh": "找人",
+          "pinyin": "zhǎo rén"
+        },
+        {
+          "zh": "任何人",
+          "pinyin": "rèn hé rén"
+        },
+        {
+          "zh": "都要",
+          "pinyin": "dōu yào"
+        },
+        {
+          "zh": "接替。",
+          "pinyin": "jiē tì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "任何人…都 applies the same rule to each participant."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l23-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the term for raising a child over a period of years.",
+      "sentenceBefore": "两位亲属共同",
+      "sentenceAfter": "孩子长大。",
+      "options": [
+        {
+          "text": "轮换",
+          "explanation": "It means rotate, not raise."
+        },
+        {
+          "text": "抚养",
+          "explanation": "It refers to raising a child."
+        },
+        {
+          "text": "赡养",
+          "explanation": "It commonly refers to supporting older relatives."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l23-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "When does the relative want help with shopping?",
+      "audioText": "她上午想自己散步，只希望周五晚有人陪她买菜。",
+      "options": [
+        {
+          "text": "周五晚上",
+          "explanation": "She chose Friday evening."
+        },
+        {
+          "text": "每天早上",
+          "explanation": "She wants to keep mornings free."
+        },
+        {
+          "text": "周二下午",
+          "explanation": "Not mentioned in the recording."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l23-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Acknowledge the cost-sharing but identify a separate care gap.",
+      "speakerLine": "生活费已经转了，周五是不是不用再安排？",
+      "options": [
+        {
+          "text": "当然，转钱就等于有人到访了。",
+          "explanation": "Funds do not assign a visit."
+        },
+        {
+          "text": "应该直接安排她每天早上买菜。",
+          "explanation": "That goes against her stated preference."
+        },
+        {
+          "text": "费用已经有了，但还需要确认谁周五到访，谁在临时缺席时接替。",
+          "explanation": "It keeps expenses, visits and substitute duties distinct."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the difference between paying expenses and providing care, how the new plan respected her wishes, and what would happen if a visit were missed.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "一家人原先共同承担生活费，日常照料却大多由住得最近的姐姐负责。姐姐出差后，周五买菜无人接手。家人听取老人的意见，保留她上午独自散步的时间，由两人轮换陪她周五晚购物，一人不能来时由约定的人接替。两周后再听反馈，决定是否调整。",
+    "checklist": [
+      "Separate the financial arrangement from regular care.",
+      "Preserve the preference and the backup.",
+      "Include the plan to review."
+    ],
+    "source": "一家人原来把赡养安排理解为共同支付生活费，但平日照料多由住得最近的姐姐承担。姐姐出差时，大家才发现周五没有人接手买菜。有人提出按每个人的空闲时间直接排班，老人却明确表示，她不希望上午散步的时间被固定安排占用。\n\n家人随后分开记录费用、到访和备用人员。按她的意愿，周五晚上的购物由两人轮换，临时不能到访时由事先约定的人接替。两周后全家再听她反馈，判断是否需要增加其他帮助。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l23-q1",
+      "prompt": "What exposed a gap in the family’s original arrangement?",
+      "options": [
+        {
+          "text": "老人不愿意接受任何帮助。",
+          "explanation": "She requested Friday shopping assistance."
+        },
+        {
+          "text": "经常到访的姐姐出差，周五无人接手。",
+          "explanation": "The plan relied on a single person informally."
+        },
+        {
+          "text": "大家完全没有承担费用。",
+          "explanation": "They had already shared spending."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l23-q2",
+      "prompt": "What part of the schedule did the family preserve?",
+      "options": [
+        {
+          "text": "她想自己散步的上午。",
+          "explanation": "Her stated preference shaped the plan."
+        },
+        {
+          "text": "每天上午都固定有人来。",
+          "explanation": "Morning visits were not wanted."
+        },
+        {
+          "text": "所有时段由姐姐独自承担。",
+          "explanation": "They shared Friday visits."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l23-q3",
+      "prompt": "What will be reviewed after two weeks?",
+      "options": [
+        {
+          "text": "是否删除备用人员。",
+          "explanation": "No such decision was predetermined."
+        },
+        {
+          "text": "谁拥有附近的菜店。",
+          "explanation": "That is not relevant."
+        },
+        {
+          "text": "听她反馈，再决定需要哪些帮助。",
+          "explanation": "The plan is subject to her feedback."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 5,
+  "number": 18,
+  "slug": "hsk5-notes-on-a-performance",
+  "title": "Notes on a performance",
+  "chinese": "看完演出以后",
+  "pinyin": "kàn wán yǎn chū yǐ hòu",
+  "subtitle": "Write a review that links a specific observation to an audience effect.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 风格 from a particular 特色.",
+    "Use 不仅…还… to connect two observed effects.",
+    "Support a review with details rather than praise alone."
+  ],
+  "words": [
+    {
+      "hanzi": "风格",
+      "pinyin": "fēng gé",
+      "meaning": "style",
+      "hint": "表演风格",
+      "example": {
+        "zh": "这出戏的表演风格很自然。",
+        "en": "The play has a natural performance style.",
+        "pinyin": "zhè chū xì de biǎo yǎn fēng gé hěn zì rán。"
+      }
+    },
+    {
+      "hanzi": "特色",
+      "pinyin": "tè sè",
+      "meaning": "distinctive feature",
+      "hint": "主要特色",
+      "example": {
+        "zh": "现场配乐是这场演出的主要特色。",
+        "en": "Live music is the performance’s main distinguishing feature.",
+        "pinyin": "xiàn chǎng pèi yuè shì zhè chǎng yǎn chū de zhǔ yào tè sè。"
+      }
+    },
+    {
+      "hanzi": "演出",
+      "pinyin": "yǎn chū",
+      "meaning": "performance; perform",
+      "hint": "公开演出",
+      "example": {
+        "zh": "剧团星期六有一场公开演出。",
+        "en": "The troupe is giving a public performance Saturday.",
+        "pinyin": "jù tuán xīng qī liù yǒu yì chǎng gōng kāi yǎn chū。"
+      }
+    },
+    {
+      "hanzi": "舞台",
+      "pinyin": "wǔ tái",
+      "meaning": "stage",
+      "hint": "舞台灯光",
+      "example": {
+        "zh": "这一段的舞台灯光像清晨的日光。",
+        "en": "The stage lighting in this scene resembles early morning light.",
+        "pinyin": "zhè yí duàn de wǔ tái dēng guāng xiàng qīng chén de rì guāng。"
+      }
+    },
+    {
+      "hanzi": "观众",
+      "pinyin": "guān zhòng",
+      "meaning": "audience",
+      "hint": "年轻观众",
+      "example": {
+        "zh": "演出结束后，几位年轻观众留下来讨论。",
+        "en": "Several young audience members stayed to talk after the performance.",
+        "pinyin": "yǎn chū jié shù hòu， jǐ wèi nián qīng guān zhòng liú xià lái tǎo lùn。"
+      }
+    },
+    {
+      "hanzi": "节奏",
+      "pinyin": "jié zòu",
+      "meaning": "pace; rhythm",
+      "hint": "调整节奏",
+      "example": {
+        "zh": "第二段放慢了节奏，让大家听清了歌词。",
+        "en": "The second section slowed down enough for people to hear the lyrics.",
+        "pinyin": "dì èr duàn fàng màn le jié zòu， ràng dà jiā tīng qīng le gē cí。"
+      }
+    },
+    {
+      "hanzi": "情节",
+      "pinyin": "qíng jié",
+      "meaning": "plot; sequence of events",
+      "hint": "推动情节",
+      "example": {
+        "zh": "演员用一段简短的对话推动了情节。",
+        "en": "The actors advanced the plot with a short dialogue.",
+        "pinyin": "yǎn yuán yòng yí duàn jiǎn duǎn de duì huà tuī dòng le qíng jié。"
+      }
+    },
+    {
+      "hanzi": "印象",
+      "pinyin": "yìn xiàng",
+      "meaning": "impression",
+      "hint": "留下印象",
+      "example": {
+        "zh": "最让我留下深刻印象的是最后一次亮灯。",
+        "en": "The final lighting cue made the deepest impression on me.",
+        "pinyin": "zuì ràng wǒ liú xià shēn kè yìn xiàng de shì zuì hòu yí cì liàng dēng。"
+      }
+    },
+    {
+      "hanzi": "欣赏",
+      "pinyin": "xīn shǎng",
+      "meaning": "appreciate; watch with enjoyment",
+      "hint": "欣赏表演",
+      "example": {
+        "zh": "这场介绍帮助我欣赏方言表演。",
+        "en": "The introduction helped me appreciate the dialect performance.",
+        "pinyin": "zhè chǎng jiè shào bāng zhù wǒ xīn shǎng fāng yán biǎo yǎn。"
+      }
+    },
+    {
+      "hanzi": "现场",
+      "pinyin": "xiàn chǎng",
+      "meaning": "on site; live",
+      "hint": "现场演奏",
+      "example": {
+        "zh": "鼓手坐在舞台边现场演奏。",
+        "en": "The drummer played live beside the stage.",
+        "pinyin": "gǔ shǒu zuò zài wǔ tái biān xiàn chǎng yǎn zòu。"
+      }
+    },
+    {
+      "hanzi": "配合",
+      "pinyin": "pèi hé",
+      "meaning": "coordinate; complement",
+      "hint": "互相配合",
+      "example": {
+        "zh": "演员的动作和鼓点配合得很好。",
+        "en": "The actors’ movements matched the drumbeats well.",
+        "pinyin": "yǎn yuán de dòng zuò hé gǔ diǎn pèi hé dé hěn hǎo。"
+      }
+    },
+    {
+      "hanzi": "片段",
+      "pinyin": "piàn duàn",
+      "meaning": "section; short passage or clip",
+      "hint": "一个片段",
+      "example": {
+        "zh": "我选了一个片段写进演出评论。",
+        "en": "I chose one excerpt to discuss in the review.",
+        "pinyin": "wǒ xuǎn le yí gè piàn duàn xiě jìn yǎn chū píng lùn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Write a review that links a specific observation to an audience effect.",
+      "lines": [
+        {
+          "chinese": "这场演出的风格你怎么形容？",
+          "english": "How would you describe the style?",
+          "pinyin": "zhè chǎng yǎn chū de fēng gé nǐ zěn me xíng róng？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "表演很克制，但鼓点把舞台上的紧张感带出来了。",
+          "english": "The acting was restrained, but the drumming brought out the tension.",
+          "pinyin": "biǎo yǎn hěn kè zhì， dàn gǔ diǎn bǎ wǔ tái shàng de jǐn zhāng gǎn dài chū lái le。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "能举一个具体的片段吗？",
+          "english": "Can you give a concrete example?",
+          "pinyin": "néng jǔ yí gè jù tǐ de piàn duàn ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "最后一段，演员停住不说话，鼓却越来越快。",
+          "english": "In the last section the actor fell silent, while the drum sped up.",
+          "pinyin": "zuì hòu yí duàn， yǎn yuán tíng zhù bù shuō huà， gǔ què yuè lái yuè kuài。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "这不仅推动了情节，还让观众感觉到人物越来越着急。",
+          "english": "That advanced the plot and made the audience feel the character’s rising urgency.",
+          "pinyin": "zhè bù jǐn tuī dòng le qíng jié， hái ràng guān zhòng gǎn jué dào rén wù yuè lái yuè zháo jí。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那我就用这一段来解释现场配乐的特色。",
+          "english": "I’ll use that moment to explain what was distinctive about the live score.",
+          "pinyin": "nà wǒ jiù yòng zhè yí duàn lái jiě shì xiàn chǎng pèi yuè de tè sè。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A review moves beyond “wonderful”",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "第一次写评论时，小叶只说这场方言剧“很精彩”。朋友请她想一想，演出中哪些细节造成了这种感受。她回忆起最后一段：演员突然停住，场边的鼓点越来越快，灯光逐渐收窄。",
+          "english": "Ye’s first review simply called the dialect play “wonderful.” A friend asked which details of the performance created that feeling. Ye recalled the ending: the actor stopped suddenly, the drummer beside the stage played faster and faster, and the light narrowed.",
+          "pinyin": "dì yī cì xiě píng lùn shí， xiǎo yè zhī shuō zhè chǎng fāng yán jù “ hěn jīng cǎi ”。 péng yǒu qǐng tā xiǎng yi xiǎng， yǎn chū zhōng nǎ xiē xì jié zào chéng le zhè zhǒng gǎn shòu。 tā huí yì qǐ zuì hòu yí duàn： yǎn yuán tū rán tíng zhù， chǎng biān de gǔ diǎn yuè lái yuè kuài， dēng guāng zhú jiàn shōu zhǎi。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "她改写评论，指出现场音乐不仅交代了人物的情绪，还把观众的注意力引到最后一件道具。她没有把所有风格都归结为鼓声，而是把它作为说明这场演出特色的一个例子。",
+          "english": "In her revised review, she explained that the music conveyed the character's feelings and drew attention to the final prop. She used the drums to illustrate a distinguishing feature of this production without reducing its entire style to that one element.",
+          "pinyin": "tā gǎi xiě píng lùn， zhǐ chū xiàn chǎng yīn yuè bù jǐn jiāo dài le rén wù de qíng xù， hái bǎ guān zhòng de zhù yì lì yǐn dào zuì hòu yí jiàn dào jù。 tā méi yǒu bǎ suǒ yǒu fēng gé dōu guī jié wèi gǔ shēng， ér shì bǎ tā zuò wéi shuō míng zhè chǎng yǎn chū tè sè de yí gè lì zǐ。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l18-g1",
+      "title": "风格 and 特色",
+      "formula": "表演风格 / 演出特色",
+      "summary": "风格 describes the overall manner. 特色 picks out a feature that distinguishes the performance, such as a live score.",
+      "examples": [
+        {
+          "zh": "这出戏的表演风格很自然。",
+          "en": "The play has a natural performance style.",
+          "pinyin": "zhè chū xì de biǎo yǎn fēng gé hěn zì rán。"
+        },
+        {
+          "zh": "现场配乐是这场演出的主要特色。",
+          "en": "Live music is the performance’s main distinguishing feature.",
+          "pinyin": "xiàn chǎng pèi yuè shì zhè chǎng yǎn chū de zhǔ yào tè sè。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l18-g2",
+      "title": "Add a related effect",
+      "formula": "不仅 + effect A，还 + effect B",
+      "summary": "Use 不仅…还… to connect two ways a detail works. The effects should be distinct and both supported by the scene.",
+      "examples": [
+        {
+          "zh": "这不仅推动了情节，还让观众感觉到人物越来越着急。",
+          "en": "That advanced the plot and made the audience feel the character’s rising urgency.",
+          "pinyin": "zhè bù jǐn tuī dòng le qíng jié， hái ràng guān zhòng gǎn jué dào rén wù yuè lái yuè zháo jí。"
+        },
+        {
+          "zh": "她改写评论，指出现场音乐不仅交代了人物的情绪，还把观众的注意力引到最后一件道具。她没有把所有风格都归结为鼓声，而是把它作为说明这场演出特色的一个例子。",
+          "en": "In her revised review, she explained that the music conveyed the character's feelings and drew attention to the final prop. She used the drums to illustrate a distinguishing feature of this production without reducing its entire style to that one element.",
+          "pinyin": "tā gǎi xiě píng lùn， zhǐ chū xiàn chǎng yīn yuè bù jǐn jiāo dài le rén wù de qíng xù， hái bǎ guān zhòng de zhù yì lì yǐn dào zuì hòu yí jiàn dào jù。 tā méi yǒu bǎ suǒ yǒu fēng gé dōu guī jié wèi gǔ shēng， ér shì bǎ tā zuò wéi shuō míng zhè chǎng yǎn chū tè sè de yí gè lì zǐ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l18-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The live music showed the character’s emotions and drew attention to the prop.",
+      "tokens": [
+        {
+          "zh": "不仅交代了",
+          "pinyin": "bù jǐn jiāo dài le"
+        },
+        {
+          "zh": "还把观众的注意力",
+          "pinyin": "hái bǎ guān zhòng de zhù yì lì"
+        },
+        {
+          "zh": "现场音乐",
+          "pinyin": "xiàn chǎng yīn yuè"
+        },
+        {
+          "zh": "人物的情绪，",
+          "pinyin": "rén wù de qíng xù，"
+        },
+        {
+          "zh": "引向了道具。",
+          "pinyin": "yǐn xiàng le dào jù。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The second clause adds a separate effect of the same element."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l18-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Identify a particular feature of the production.",
+      "sentenceBefore": "鼓手现场演奏是这场演出的一个",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "特色",
+          "explanation": "It names a distinguishing detail."
+        },
+        {
+          "text": "观众",
+          "explanation": "It names people who watch."
+        },
+        {
+          "text": "节奏",
+          "explanation": "It is the pace and does not identify the feature itself."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l18-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What changed when the actor stopped speaking?",
+      "audioText": "演员停住没有说话，鼓点却越来越快。",
+      "options": [
+        {
+          "text": "舞台完全安静。",
+          "explanation": "The drum continued."
+        },
+        {
+          "text": "观众开始说话。",
+          "explanation": "No audience speech is mentioned."
+        },
+        {
+          "text": "鼓点加快。",
+          "explanation": "The rhythm accelerated during the silence."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l18-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Give specific evidence for a positive review.",
+      "speakerLine": "为什么你觉得最后的表演有张力？",
+      "options": [
+        {
+          "text": "因为演出总是以同样的方式结束。",
+          "explanation": "The evidence is about this performance."
+        },
+        {
+          "text": "演员停住时鼓越来越快，灯光也收窄了。",
+          "explanation": "These observations support the response."
+        },
+        {
+          "text": "因为大家都说很好，所以不用举例。",
+          "explanation": "This gives no evidence from the scene."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write a brief performance review. Describe one observable detail, name two effects, and use 不仅…还….",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "最后一段，演员突然停住，舞台边的鼓点却越来越快，灯光也逐渐收窄。现场配乐不仅表现了人物越来越紧张的心情，还把观众的注意力引向最后一件道具。这是我认为最有特色的一段。",
+    "checklist": [
+      "Name the moment and a concrete observation.",
+      "Connect two distinct effects.",
+      "Keep the evaluation tied to the evidence."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l18-q1",
+      "prompt": "What was missing in Ye’s first review?",
+      "options": [
+        {
+          "text": "支持感受的具体细节。",
+          "explanation": "She only gave general praise."
+        },
+        {
+          "text": "节目开始的时间。",
+          "explanation": "This was not the friend’s concern."
+        },
+        {
+          "text": "负责演出的单位名称。",
+          "explanation": "The revision focused on the scene."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l18-q2",
+      "prompt": "Which example did Ye describe?",
+      "options": [
+        {
+          "text": "演员一直大声唱歌。",
+          "explanation": "The actor fell silent."
+        },
+        {
+          "text": "观众在中途离开。",
+          "explanation": "This does not appear in the account."
+        },
+        {
+          "text": "演员停住、鼓点加快、灯光收窄。",
+          "explanation": "The details come from the last section."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l18-q3",
+      "prompt": "What conclusion did Ye avoid?",
+      "options": [
+        {
+          "text": "最后一段值得具体描述。",
+          "explanation": "That was the aim of the revision."
+        },
+        {
+          "text": "鼓声解释整场演出的所有风格。",
+          "explanation": "It is one distinctive element, not the whole style."
+        },
+        {
+          "text": "现场音乐影响观众的注意力。",
+          "explanation": "She included that in the review."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

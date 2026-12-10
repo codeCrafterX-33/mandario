@@ -1,0 +1,483 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 10,
+  "number": 39,
+  "slug": "hsk6-keeping-an-authors-stance",
+  "title": "Keeping an author’s stance",
+  "chinese": "用自己的话保留作者立场",
+  "pinyin": "yòng zì jǐ de huà bǎo liú zuò zhě lì chǎng",
+  "subtitle": "Use reported speech to distinguish a writer’s opinion from the events the text documents.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Separate documented 事实 from a 判断.",
+    "Attribute recommendations to the author using objective reporting.",
+    "Preserve the writer’s qualification when shortening the argument."
+  ],
+  "words": [
+    {
+      "hanzi": "立场",
+      "pinyin": "lì chǎng",
+      "meaning": "stance; position",
+      "hint": "保留作者立场",
+      "example": {
+        "zh": "重新表述时仍需保留作者立场。",
+        "en": "Rephrasing should preserve the author’s stance.",
+        "pinyin": "chóng xīn biǎo shù shí réng xū bǎo liú zuò zhě lì chǎng。"
+      }
+    },
+    {
+      "hanzi": "判断",
+      "pinyin": "pàn duàn",
+      "meaning": "judgment; to assess",
+      "hint": "作出判断",
+      "example": {
+        "zh": "作者作出判断之前先列出已知事实。",
+        "en": "The author identifies known facts before making a judgment.",
+        "pinyin": "zuò zhě zuò chū pàn duàn zhī qián xiān liè chū yǐ zhī shì shí。"
+      }
+    },
+    {
+      "hanzi": "事实",
+      "pinyin": "shì shí",
+      "meaning": "fact; established event",
+      "hint": "陈述事实",
+      "example": {
+        "zh": "报告先陈述事实，然后讨论原因。",
+        "en": "The report states facts before discussing causes.",
+        "pinyin": "bào gào xiān chén shù shì shí， rán hòu tǎo lùn yuán yīn。"
+      }
+    },
+    {
+      "hanzi": "主张",
+      "pinyin": "zhǔ zhāng",
+      "meaning": "advocate; position",
+      "hint": "作者主张",
+      "example": {
+        "zh": "作者主张先在有限范围内试行。",
+        "en": "The author advocates a narrow pilot first.",
+        "pinyin": "zuò zhě zhǔ zhāng xiān zài yǒu xiàn fàn wéi nèi shì xíng。"
+      }
+    },
+    {
+      "hanzi": "倾向",
+      "pinyin": "qīng xiàng",
+      "meaning": "lean toward; inclination",
+      "hint": "更倾向于",
+      "example": {
+        "zh": "根据现有记录，她更倾向于保留线下服务。",
+        "en": "On the basis of current records, she leans toward keeping in-person service.",
+        "pinyin": "gēn jù xiàn yǒu jì lù， tā gèng qīng xiàng yú bǎo liú xiàn xià fú wù。"
+      }
+    },
+    {
+      "hanzi": "归咎",
+      "pinyin": "guī jiù",
+      "meaning": "lay blame on; attribute fault to",
+      "hint": "不宜归咎于",
+      "example": {
+        "zh": "他认为不宜把所有延误都归咎于志愿者。",
+        "en": "He believes not all delays should be blamed on volunteers.",
+        "pinyin": "tā rèn wéi bù yí bǎ suǒ yǒu yán wù dōu guī jiù yú zhì yuàn zhě。"
+      }
+    },
+    {
+      "hanzi": "认定",
+      "pinyin": "rèn dìng",
+      "meaning": "determine to be true",
+      "hint": "尚未认定",
+      "example": {
+        "zh": "复查小组尚未认定哪一步出了错。",
+        "en": "The reviewers have not established where the mistake occurred.",
+        "pinyin": "fù chá xiǎo zǔ shàng wèi rèn dìng nǎ yí bù chū le cuò。"
+      }
+    },
+    {
+      "hanzi": "有条件",
+      "pinyin": "yǒu tiáo jiàn",
+      "meaning": "conditional",
+      "hint": "有条件支持",
+      "example": {
+        "zh": "作者只对保留人工窗口的方案有条件支持。",
+        "en": "The author supports the plan conditionally, provided it keeps a staffed desk.",
+        "pinyin": "zuò zhě zhī duì bǎo liú rén gōng chuāng kǒu de fāng àn yǒu tiáo jiàn zhī chí。"
+      }
+    },
+    {
+      "hanzi": "视角",
+      "pinyin": "shì jiǎo",
+      "meaning": "point of view; standpoint",
+      "hint": "叙述视角",
+      "example": {
+        "zh": "这篇文章采用读者的叙述视角。",
+        "en": "The article takes the readers’ perspective.",
+        "pinyin": "zhè piān wén zhāng cǎi yòng dú zhě de xù shù shì jiǎo。"
+      }
+    },
+    {
+      "hanzi": "忠实",
+      "pinyin": "zhōng shí",
+      "meaning": "faithful; accurate to the source",
+      "hint": "忠实转述",
+      "example": {
+        "zh": "缩写要忠实转述含有限制的观点。",
+        "en": "A summary should faithfully report qualified opinions.",
+        "pinyin": "suō xiě yào zhōng shí zhuǎn shù hán yǒu xiàn zhì de guān diǎn。"
+      }
+    },
+    {
+      "hanzi": "偏袒",
+      "pinyin": "piān tǎn",
+      "meaning": "favor one side unfairly",
+      "hint": "避免偏袒",
+      "example": {
+        "zh": "作者在写不同意见时避免偏袒任何一方。",
+        "en": "The author avoids favoring one side when presenting different views.",
+        "pinyin": "zuò zhě zài xiě bù tóng yì jiàn shí bì miǎn piān tǎn rèn hé yì fāng。"
+      }
+    },
+    {
+      "hanzi": "保留",
+      "pinyin": "bǎo liú",
+      "meaning": "retain; hold reservations",
+      "hint": "持保留意见",
+      "example": {
+        "zh": "对全面推广的建议，她仍持保留意见。",
+        "en": "She still has reservations about immediate wider implementation.",
+        "pinyin": "duì quán miàn tuī guǎng de jiàn yì， tā réng chí bǎo liú yì jiàn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Use reported speech to distinguish a writer’s opinion from the events the text documents.",
+      "lines": [
+        {
+          "chinese": "作者写“我倾向于保留人工窗口”，缩写能说委员会最后保留了吗？",
+          "english": "The author says she leans toward keeping a staffed desk. Can the summary say the committee kept it?",
+          "pinyin": "zuò zhě xiě “ wǒ qīng xiàng yú bǎo liú rén gōng chuāng kǒu ”， suō xiě néng shuō wěi yuán huì zuì hòu bǎo liú le ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不能。倾向是作者的意见，不是委员会已经通过的决定。",
+          "english": "No. An inclination is the author’s view, not an adopted decision.",
+          "pinyin": "bù néng。 qīng xiàng shì zuò zhě de yì jiàn， bú shì wěi yuán huì yǐ jīng tōng guò de jué dìng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "她是不是完全反对线上登记？",
+          "english": "Is she completely against online registration?",
+          "pinyin": "tā shì bu shì wán quán fǎn duì xiàn shàng dēng jì？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不是。她支持试行，只要求保留人工选项并分开查两组的结果。",
+          "english": "No. She supports a pilot, with a staffed alternative and a comparison of both groups’ outcomes.",
+          "pinyin": "bú shì。 tā zhī chí shì xíng， zhī yāo qiú bǎo liú rén gōng xuǎn xiàng bìng fēn kāi chá liǎng zǔ de jié guǒ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "要不要把这样的条件也写进短文？",
+          "english": "Should those conditions be kept in the short summary?",
+          "pinyin": "yào bu yào bǎ zhè yàng de tiáo jiàn yě xiě jìn duǎn wén？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "要，否则会把有条件支持误写成无条件赞成或彻底反对。",
+          "english": "Yes. Otherwise conditional support becomes approval without limits or total opposition.",
+          "pinyin": "yào， fǒu zé huì bǎ yǒu tiáo jiàn zhī chí wù xiě chéng wú tiáo jiàn zàn chéng huò chè dǐ fǎn duì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A bounded recommendation",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一份评论引用两周服务记录：使用手机登记的人平均办理得更快，现场纸质申请人仍常在午后排队。作者认为线上工具值得继续试用，但不能把第一组的改善说成所有人的体验都改善。她主张保留人工窗口，并要求按两组分别记录等待时间。",
+          "english": "A commentary cited two weeks of service records: people registering by phone completed requests faster on average, while users of paper forms still often waited in line after lunch. The author says online tools merit further trial but one group’s improvement should not be generalized. She favors keeping a staffed desk and recording wait times separately for the two groups.",
+          "pinyin": "yí fèn píng lùn yǐn yòng liǎng zhōu fú wù jì lù： shǐ yòng shǒu jī dēng jì de rén píng jūn bàn lǐ dé gèng kuài， xiàn chǎng zhǐ zhì shēn qǐng rén réng cháng zài wǔ hòu pái duì。 zuò zhě rèn wéi xiàn shàng gōng jù zhí dé jì xù shì yòng， dàn bù néng bǎ dì yī zǔ de gǎi shàn shuō chéng suǒ yǒu rén de tǐ yàn dōu gǎi shàn。 tā zhǔ zhāng bǎo liú rén gōng chuāng kǒu， bìng yāo qiú àn liǎng zǔ fèn bié jì lù děng dài shí jiān。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "作者同时指出，现有记录没有说明排队都是纸质表造成的；人手和到访时段也可能影响结果。她对立即取消人工窗口持保留意见，支持有条件的试行。负责管理的委员会尚未表决，因此这一主张仍是文章提供的建议。",
+          "english": "The author adds that the available records do not attribute all queues to paper forms; staff levels and arrival times may also matter. She has reservations about eliminating the staffed desk immediately, but conditionally supports a trial. The committee has not voted, so this remains a recommendation in the article.",
+          "pinyin": "zuò zhě tóng shí zhǐ chū， xiàn yǒu jì lù méi yǒu shuō míng pái duì dōu shì zhǐ zhì biǎo zào chéng de； rén shǒu hé dào fǎng shí duàn yě kě néng yǐng xiǎng jié guǒ。 tā duì lì jí qǔ xiāo rén gōng chuāng kǒu chí bǎo liú yì jiàn， zhī chí yǒu tiáo jiàn de shì xíng。 fù zé guǎn lǐ de wěi yuán huì shàng wèi biǎo jué， yīn cǐ zhè yì zhǔ zhāng réng shì wén zhāng tí gōng de jiàn yì。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l39-g1",
+      "title": "Report what is documented and attribute what is argued",
+      "formula": "记录显示… / 作者认为… / 委员会尚未…",
+      "summary": "Use reporting verbs to mark whether a statement is measured fact, a writer’s position or a proposed action still under consideration.",
+      "examples": [
+        {
+          "zh": "一份评论引用两周服务记录：使用手机登记的人平均办理得更快，现场纸质申请人仍常在午后排队。作者认为线上工具值得继续试用，但不能把第一组的改善说成所有人的体验都改善。她主张保留人工窗口，并要求按两组分别记录等待时间。",
+          "en": "A commentary cited two weeks of service records: people registering by phone completed requests faster on average, while users of paper forms still often waited in line after lunch. The author says online tools merit further trial but one group’s improvement should not be generalized. She favors keeping a staffed desk and recording wait times separately for the two groups.",
+          "pinyin": "yí fèn píng lùn yǐn yòng liǎng zhōu fú wù jì lù： shǐ yòng shǒu jī dēng jì de rén píng jūn bàn lǐ dé gèng kuài， xiàn chǎng zhǐ zhì shēn qǐng rén réng cháng zài wǔ hòu pái duì。 zuò zhě rèn wéi xiàn shàng gōng jù zhí dé jì xù shì yòng， dàn bù néng bǎ dì yī zǔ de gǎi shàn shuō chéng suǒ yǒu rén de tǐ yàn dōu gǎi shàn。 tā zhǔ zhāng bǎo liú rén gōng chuāng kǒu， bìng yāo qiú àn liǎng zǔ fèn bié jì lù děng dài shí jiān。"
+        },
+        {
+          "zh": "作者同时指出，现有记录没有说明排队都是纸质表造成的；人手和到访时段也可能影响结果。她对立即取消人工窗口持保留意见，支持有条件的试行。负责管理的委员会尚未表决，因此这一主张仍是文章提供的建议。",
+          "en": "The author adds that the available records do not attribute all queues to paper forms; staff levels and arrival times may also matter. She has reservations about eliminating the staffed desk immediately, but conditionally supports a trial. The committee has not voted, so this remains a recommendation in the article.",
+          "pinyin": "zuò zhě tóng shí zhǐ chū， xiàn yǒu jì lù méi yǒu shuō míng pái duì dōu shì zhǐ zhì biǎo zào chéng de； rén shǒu hé dào fǎng shí duàn yě kě néng yǐng xiǎng jié guǒ。 tā duì lì jí qǔ xiāo rén gōng chuāng kǒu chí bǎo liú yì jiàn， zhī chí yǒu tiáo jiàn de shì xíng。 fù zé guǎn lǐ de wěi yuán huì shàng wèi biǎo jué， yīn cǐ zhè yì zhǔ zhāng réng shì wén zhāng tí gōng de jiàn yì。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l39-g2",
+      "title": "Keep qualifications within a stance",
+      "formula": "有条件支持 / 对…持保留意见",
+      "summary": "A writer can support one version and oppose wider implementation. A faithful summary retains both the action and the condition.",
+      "examples": [
+        {
+          "zh": "作者只对保留人工窗口的方案有条件支持。",
+          "en": "The author supports the plan conditionally, provided it keeps a staffed desk.",
+          "pinyin": "zuò zhě zhī duì bǎo liú rén gōng chuāng kǒu de fāng àn yǒu tiáo jiàn zhī chí。"
+        },
+        {
+          "zh": "对全面推广的建议，她仍持保留意见。",
+          "en": "She still has reservations about immediate wider implementation.",
+          "pinyin": "duì quán miàn tuī guǎng de jiàn yì， tā réng chí bǎo liú yì jiàn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l39-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The committee has not voted, so the position is still a recommendation.",
+      "tokens": [
+        {
+          "zh": "因此",
+          "pinyin": "yīn cǐ"
+        },
+        {
+          "zh": "仍是",
+          "pinyin": "réng shì"
+        },
+        {
+          "zh": "委员会尚未表决，",
+          "pinyin": "wěi yuán huì shàng wèi biǎo jué，"
+        },
+        {
+          "zh": "这一主张",
+          "pinyin": "zhè yì zhǔ zhāng"
+        },
+        {
+          "zh": "作者的建议。",
+          "pinyin": "zuò zhě de jiàn yì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "因此 connects the lack of a decision to how the position should be reported."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l39-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose an expression that attributes this to the writer rather than the institution.",
+      "sentenceBefore": "据文章所述，作者",
+      "sentenceAfter": "于在保留人工选项的情况下继续试行。",
+      "options": [
+        {
+          "text": "倾向",
+          "explanation": "It expresses the writer’s preferred option."
+        },
+        {
+          "text": "决定制度",
+          "explanation": "It wrongly suggests an institutional decision."
+        },
+        {
+          "text": "证实",
+          "explanation": "The sentence is stating a position, not proving a fact."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l39-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which part is a confirmed finding rather than the writer’s suggestion?",
+      "audioText": "记录显示手机登记者平均更快。作者建议继续试点并保留人工窗口。",
+      "options": [
+        {
+          "text": "管理方已经批准试点。",
+          "explanation": "Only a suggestion was voiced."
+        },
+        {
+          "text": "人工窗口已经永久关闭。",
+          "explanation": "Retaining it is the proposal."
+        },
+        {
+          "text": "手机登记者平均办理更快。",
+          "explanation": "This is what the records show."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l39-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Summarize the author’s qualified support accurately.",
+      "speakerLine": "作者一提保留人工窗口，就是反对线上系统吧？",
+      "options": [
+        {
+          "text": "不是，所以可以直接写她支持全面取消人工服务。",
+          "explanation": "That reverses a stated condition."
+        },
+        {
+          "text": "她支持继续试行，但要求保留人工渠道，分别检查两组效果。",
+          "explanation": "The reply preserves both parts of the stance."
+        },
+        {
+          "text": "是的，她认为任何技术都无效。",
+          "explanation": "The article says the tools are worth trying."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the findings as facts, attribute the conditional proposal to the author, and preserve both the alternative explanations and the committee’s pending decision.",
+    "expectation": "Aim for 110–170 Chinese characters.",
+    "model": "两周记录显示，手机登记者平均办理更快，现场填写者午后仍常排队。作者认为值得继续试用线上工具，但不能把一组的改善推广到所有人；也不能仅归因于纸质表，人手和到访时段可能有影响。她主张保留人工窗口、分组比较等候时间，对立即取消人工服务持保留意见。委员会目前尚未表决。",
+    "checklist": [
+      "Separate recorded experience from advice.",
+      "Mention the author’s conditions and the other plausible factors.",
+      "Leave the institution’s decision open."
+    ],
+    "source": "一份评论引用两周服务记录：使用手机登记的人平均办理得更快，现场纸质申请人仍常在午后排队。作者认为线上工具值得继续试用，但不能把第一组的改善说成所有人的体验都改善。她主张保留人工窗口，并要求按两组分别记录等待时间。\n\n作者同时指出，现有记录没有说明排队都是纸质表造成的；人手和到访时段也可能影响结果。她对立即取消人工窗口持保留意见，支持有条件的试行。负责管理的委员会尚未表决，因此这一主张仍是文章提供的建议。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l39-q1",
+      "prompt": "What difference did the records show?",
+      "options": [
+        {
+          "text": "手机登记者平均更快，现场填写者仍排队。",
+          "explanation": "The groups fared differently."
+        },
+        {
+          "text": "两组等待时间已完全一样。",
+          "explanation": "The data show a contrast."
+        },
+        {
+          "text": "会议已经通过全部改革。",
+          "explanation": "A vote remains pending."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l39-q2",
+      "prompt": "What did the writer consider a possible alternative explanation?",
+      "options": [
+        {
+          "text": "每位访客的家庭情况。",
+          "explanation": "The article does not discuss that."
+        },
+        {
+          "text": "文章的字体大小。",
+          "explanation": "This is not a proposed cause of waits."
+        },
+        {
+          "text": "人手和到访时段的影响。",
+          "explanation": "These could contribute to queues."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l39-q3",
+      "prompt": "What is the status of the recommendation?",
+      "options": [
+        {
+          "text": "所有人均反对试行。",
+          "explanation": "The author supports a bounded trial."
+        },
+        {
+          "text": "作者有条件支持试点，委员会尚未表决。",
+          "explanation": "This distinguishes argument and decision."
+        },
+        {
+          "text": "已成为最终制度。",
+          "explanation": "No vote has occurred."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

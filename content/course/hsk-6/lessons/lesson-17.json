@@ -1,0 +1,483 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 5,
+  "number": 17,
+  "slug": "hsk6-whose-riverbank",
+  "title": "Whose riverbank?",
+  "chinese": "河岸改造关系到谁",
+  "pinyin": "hé àn gǎi zào guān xì dào shuí",
+  "subtitle": "Read a riverbank proposal and account for groups who use the space differently.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 治理 from 整治.",
+    "Use 沿…分布 to describe a pattern across a site.",
+    "Summarize who benefits, who is affected, and which change is still under review."
+  ],
+  "words": [
+    {
+      "hanzi": "治理",
+      "pinyin": "zhì lǐ",
+      "meaning": "manage, govern or remedy over time",
+      "hint": "河道治理",
+      "example": {
+        "zh": "市里公布了为期五年的河道治理计划。",
+        "en": "The city announced a five-year river management plan.",
+        "pinyin": "shì lǐ gōng bù le wéi qī wǔ nián de hé dào zhì lǐ jì huà。"
+      }
+    },
+    {
+      "hanzi": "整治",
+      "pinyin": "zhěng zhì",
+      "meaning": "rectify; put a problematic site in order",
+      "hint": "整治乱停",
+      "example": {
+        "zh": "施工前要先整治入口处的乱停车问题。",
+        "en": "Address improper parking at the entrance before construction.",
+        "pinyin": "shī gōng qián yào xiān zhěng zhì rù kǒu chù de luàn tíng chē wèn tí。"
+      }
+    },
+    {
+      "hanzi": "沿岸",
+      "pinyin": "yán àn",
+      "meaning": "along the banks or shore",
+      "hint": "沿岸居民",
+      "example": {
+        "zh": "沿岸居民对夜间照明提出了不同意见。",
+        "en": "Residents along the banks expressed differing views on night lighting.",
+        "pinyin": "yán àn jū mín duì yè jiān zhào míng tí chū le bù tóng yì jiàn。"
+      }
+    },
+    {
+      "hanzi": "分布",
+      "pinyin": "fēn bù",
+      "meaning": "be distributed",
+      "hint": "沿步道分布",
+      "example": {
+        "zh": "临时座椅沿步道分布。",
+        "en": "Temporary seats are situated along the path.",
+        "pinyin": "lín shí zuò yǐ yán bù dào fēn bù。"
+      }
+    },
+    {
+      "hanzi": "堤岸",
+      "pinyin": "dī àn",
+      "meaning": "embankment; bank protected by a levee",
+      "hint": "加固堤岸",
+      "example": {
+        "zh": "施工队计划在雨季前加固堤岸。",
+        "en": "The builders plan to reinforce the embankment before the rainy season.",
+        "pinyin": "shī gōng duì jì huà zài yǔ jì qián jiā gù dī àn。"
+      }
+    },
+    {
+      "hanzi": "绿化",
+      "pinyin": "lǜ huà",
+      "meaning": "add vegetation; landscaping",
+      "hint": "沿河绿化",
+      "example": {
+        "zh": "沿河绿化要兼顾地势和遮阴需求。",
+        "en": "Riverside landscaping must consider the terrain and people’s need for shade.",
+        "pinyin": "yán hé lǜ huà yào jiān gù dì shì hé zhē yīn xū qiú。"
+      }
+    },
+    {
+      "hanzi": "占用",
+      "pinyin": "zhàn yòng",
+      "meaning": "occupy; take up",
+      "hint": "占用通道",
+      "example": {
+        "zh": "施工设备不能长时间占用通道。",
+        "en": "Construction equipment must not occupy the path for long periods.",
+        "pinyin": "shī gōng shè bèi bù néng cháng shí jiān zhàn yòng tōng dào。"
+      }
+    },
+    {
+      "hanzi": "迁移",
+      "pinyin": "qiān yí",
+      "meaning": "move or relocate",
+      "hint": "迁移设施",
+      "example": {
+        "zh": "计划把部分设施迁移到高处。",
+        "en": "The plan is to move some installations to higher ground.",
+        "pinyin": "jì huà bǎ bù fen shè shī qiān yí dào gāo chù。"
+      }
+    },
+    {
+      "hanzi": "绕行",
+      "pinyin": "rào xíng",
+      "meaning": "take a detour",
+      "hint": "临时绕行",
+      "example": {
+        "zh": "维修期间，行人要从南门临时绕行。",
+        "en": "During repairs, pedestrians must take a temporary detour through the south gate.",
+        "pinyin": "wéi xiū qī jiān， xíng rén yào cóng nán mén lín shí rào xíng。"
+      }
+    },
+    {
+      "hanzi": "兼顾",
+      "pinyin": "jiān gù",
+      "meaning": "take both needs into account",
+      "hint": "兼顾通行和安全",
+      "example": {
+        "zh": "方案应兼顾施工安全和居民通行。",
+        "en": "The plan should address construction safety and resident access.",
+        "pinyin": "fāng àn yìng jiān gù shī gōng ān quán hé jū mín tōng xíng。"
+      }
+    },
+    {
+      "hanzi": "征询",
+      "pinyin": "zhēng xún",
+      "meaning": "seek input",
+      "hint": "征询意见",
+      "example": {
+        "zh": "管理处决定向附近学校征询意见。",
+        "en": "Management decided to seek input from nearby schools.",
+        "pinyin": "guǎn lǐ chǔ jué dìng xiàng fù jìn xué xiào zhēng xún yì jiàn。"
+      }
+    },
+    {
+      "hanzi": "落实",
+      "pinyin": "luò shí",
+      "meaning": "put into practice; pin down",
+      "hint": "落实措施",
+      "example": {
+        "zh": "临时坡道的具体位置还没有落实。",
+        "en": "The location of the temporary ramp has yet to be finalized.",
+        "pinyin": "lín shí pō dào de jù tǐ wèi zhì hái méi yǒu luò shí。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a riverbank proposal and account for groups who use the space differently.",
+      "lines": [
+        {
+          "chinese": "施工公告说北边入口会关闭，附近人都可以从南门绕行吧？",
+          "english": "The notice says the north entrance will close. Can local people simply detour through the south gate?",
+          "pinyin": "shī gōng gōng gào shuō běi biān rù kǒu huì guān bì， fù jìn rén dōu kě yǐ cóng nán mén rào xíng ba？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "南门有台阶。推婴儿车和用轮椅的人不一定过得去。",
+          "english": "The south gate has steps. Strollers and wheelchairs may not be able to get through.",
+          "pinyin": "nán mén yǒu tái jiē。 tuī yīng ér chē hé yòng lún yǐ de rén bù yí dìng guò de qù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那先沿河走一遍，看看坡道和座椅怎么分布。",
+          "english": "Then let’s walk along the river and see where ramps and benches are located.",
+          "pinyin": "nà xiān yán hé zǒu yí biàn， kàn kàn pō dào hé zuò yǐ zěn me fēn bù。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "还应该挑早晚各看一次，不同时段使用者不一样。",
+          "english": "We should go once in the morning and once in the evening. Different people use it at different times.",
+          "pinyin": "hái yīng gāi tiāo zǎo wǎn gè kàn yí cì， bù tóng shí duàn shǐ yòng zhě bù yí yàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我们整理出两条临时通道，再分别征询意见。",
+          "english": "Let’s map two temporary routes and seek feedback on each.",
+          "pinyin": "wǒ men zhěng lǐ chū liǎng tiáo lín shí tōng dào， zài fēn bié zhēng xún yì jiàn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，最终位置要等施工安排和实地检查都确认。",
+          "english": "Good. The location needs approval from both scheduling and the site inspection.",
+          "pinyin": "hǎo， zuì zhōng wèi zhì yào děng shī gōng ān pái hé shí dì jiǎn chá dōu què rèn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Access during construction",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "城区推进五年河道治理，当年的工程包括加固堤岸、整治入口乱停以及增加沿河绿化。工程组建议关闭北入口三周，认为南入口可以替代。现场走访却发现，坡道只沿北段分布；南入口虽然近，台阶让一些居民无法通过。",
+          "english": "The district launched a five-year river management program. The year’s work included reinforcing the embankment, addressing improper parking and planting riverside vegetation. Engineers proposed closing the north entrance for three weeks, assuming the south entrance could substitute. Walkthroughs found ramps only on the northern section; although the south entrance was close, its steps blocked some users.",
+          "pinyin": "chéng qū tuī jìn wǔ nián hé dào zhì lǐ， dāng nián de gōng chéng bāo kuò jiā gù dī àn、 zhěng zhì rù kǒu luàn tíng yǐ jí zēng jiā yán hé lǜ huà。 gōng chéng zǔ jiàn yì guān bì běi rù kǒu sān zhōu， rèn wéi nán rù kǒu kě yǐ tì dài。 xiàn chǎng zǒu fǎng què fā xiàn， pō dào zhī yán běi duàn fēn bù； nán rù kǒu suī rán jìn， tái jiē ràng yì xiē jū mín wú fǎ tōng guò。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "小组实地比较两条临时路线，并征询附近住户及使用轮椅者的意见。它先把北端关闭时间分段调整，保留一条可通行路线，临时坡道最终设在哪里仍需审核。",
+          "english": "The team compared two temporary routes on site and sought input from nearby residents and wheelchair users. It first staggered the north-end closures to keep one accessible route open. The final location of the temporary ramp still awaited review.",
+          "pinyin": "xiǎo zǔ shí dì bǐ jiào liǎng tiáo lín shí lù xiàn， bìng zhēng xún fù jìn zhù hù jí shǐ yòng lún yǐ zhě de yì jiàn。 tā xiān bǎ běi duān guān bì shí jiān fēn duàn tiáo zhěng， bǎo liú yì tiáo kě tōng xíng lù xiàn， lín shí pō dào zuì zhōng shè zài nǎ lǐ réng xū shěn hé。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l17-g1",
+      "title": "治理 and 整治",
+      "formula": "长期治理 / 整治突出问题",
+      "summary": "治理 can describe ongoing management of a broader problem. 整治 emphasizes correcting a particular problem or improving order at a specific site.",
+      "examples": [
+        {
+          "zh": "市里公布了为期五年的河道治理计划。",
+          "en": "The city announced a five-year river management plan.",
+          "pinyin": "shì lǐ gōng bù le wéi qī wǔ nián de hé dào zhì lǐ jì huà。"
+        },
+        {
+          "zh": "施工前要先整治入口处的乱停车问题。",
+          "en": "Address improper parking at the entrance before construction.",
+          "pinyin": "shī gōng qián yào xiān zhěng zhì rù kǒu chù de luàn tíng chē wèn tí。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l17-g2",
+      "title": "Locate a feature across a site",
+      "formula": "沿 + route + 分布",
+      "summary": "沿 specifies the path along which features occur, and 分布 describes how they are arranged.",
+      "examples": [
+        {
+          "zh": "临时座椅沿步道分布。",
+          "en": "Temporary seats are situated along the path.",
+          "pinyin": "lín shí zuò yǐ yán bù dào fēn bù。"
+        },
+        {
+          "zh": "城区推进五年河道治理，当年的工程包括加固堤岸、整治入口乱停以及增加沿河绿化。工程组建议关闭北入口三周，认为南入口可以替代。现场走访却发现，坡道只沿北段分布；南入口虽然近，台阶让一些居民无法通过。",
+          "en": "The district launched a five-year river management program. The year’s work included reinforcing the embankment, addressing improper parking and planting riverside vegetation. Engineers proposed closing the north entrance for three weeks, assuming the south entrance could substitute. Walkthroughs found ramps only on the northern section; although the south entrance was close, its steps blocked some users.",
+          "pinyin": "chéng qū tuī jìn wǔ nián hé dào zhì lǐ， dāng nián de gōng chéng bāo kuò jiā gù dī àn、 zhěng zhì rù kǒu luàn tíng yǐ jí zēng jiā yán hé lǜ huà。 gōng chéng zǔ jiàn yì guān bì běi rù kǒu sān zhōu， rèn wéi nán rù kǒu kě yǐ tì dài。 xiàn chǎng zǒu fǎng què fā xiàn， pō dào zhī yán běi duàn fēn bù； nán rù kǒu suī rán jìn， tái jiē ràng yì xiē jū mín wú fǎ tōng guò。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l17-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The scheme should consider construction safety and access for residents.",
+      "tokens": [
+        {
+          "zh": "应",
+          "pinyin": "yìng"
+        },
+        {
+          "zh": "施工安全",
+          "pinyin": "shī gōng ān quán"
+        },
+        {
+          "zh": "方案",
+          "pinyin": "fāng àn"
+        },
+        {
+          "zh": "兼顾",
+          "pinyin": "jiān gù"
+        },
+        {
+          "zh": "和居民通行。",
+          "pinyin": "hé jū mín tōng xíng。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "兼顾 takes both interests into account."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l17-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the term for a long-term approach spanning maintenance, access and planting.",
+      "sentenceBefore": "这项为期五年的河道",
+      "sentenceAfter": "计划将分阶段执行。",
+      "options": [
+        {
+          "text": "迁移",
+          "explanation": "Relocation is a specific action."
+        },
+        {
+          "text": "治理",
+          "explanation": "The plan covers broad ongoing management."
+        },
+        {
+          "text": "绕行",
+          "explanation": "A detour handles one access change."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l17-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Why did the south entrance fail as the only substitute?",
+      "audioText": "南门虽近，却只有台阶，没有坡道，一些人无法通行。",
+      "options": [
+        {
+          "text": "台阶使部分使用者无法通过。",
+          "explanation": "The steps and missing ramp are the access barrier."
+        },
+        {
+          "text": "它离北门非常远。",
+          "explanation": "The recording says it is close."
+        },
+        {
+          "text": "那里没有任何路可以走。",
+          "explanation": "Some users can use the steps."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l17-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Raise a concern and request an on-site check.",
+      "speakerLine": "北门关三周，所有人都先改走南门。",
+      "options": [
+        {
+          "text": "可以，所有使用者的情况都相同。",
+          "explanation": "Users have different access needs."
+        },
+        {
+          "text": "不同意，但不用说明任何原因。",
+          "explanation": "That would not help compare workable routes."
+        },
+        {
+          "text": "先检查南门是否能让轮椅通行，再决定是否需要保留另一条路线。",
+          "explanation": "It checks an effect on a specific group before making the decision."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize why the original closure plan was unsuitable, what evidence was collected, and what the revised plan left unsettled.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "河道治理工程原拟关闭北入口三周，由南入口替代。走访发现坡道只在北段，南门台阶会阻碍部分使用者通行。小组比较两条临时线路，并听取沿岸居民和轮椅使用者的意见，随后调整关闭时段，保留可通行路线。临时坡道的最终安装位置仍待进一步审核。",
+    "checklist": [
+      "State the original substitute and why it was insufficient.",
+      "Name the field check and whose input was sought.",
+      "Distinguish the short-term change from the pending ramp location."
+    ],
+    "source": "城区推进五年河道治理，当年的工程包括加固堤岸、整治入口乱停以及增加沿河绿化。工程组建议关闭北入口三周，认为南入口可以替代。现场走访却发现，坡道只沿北段分布；南入口虽然近，台阶让一些居民无法通过。\n\n小组实地比较两条临时路线，并征询附近住户及使用轮椅者的意见。它先把北端关闭时间分段调整，保留一条可通行路线，临时坡道最终设在哪里仍需审核。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l17-q1",
+      "prompt": "What assumption did the initial closure plan make?",
+      "options": [
+        {
+          "text": "所有坡道都设在南部。",
+          "explanation": "The ramps were observed in the north."
+        },
+        {
+          "text": "南入口足以替代北入口。",
+          "explanation": "It expected the south entrance to serve everyone."
+        },
+        {
+          "text": "施工不需要关闭任何地方。",
+          "explanation": "A three-week closure was proposed."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l17-q2",
+      "prompt": "What temporary change was made?",
+      "options": [
+        {
+          "text": "分段安排关闭，保留一条可通行路线。",
+          "explanation": "The schedule was adjusted to preserve access."
+        },
+        {
+          "text": "两条路线一起关闭。",
+          "explanation": "One accessible route was kept."
+        },
+        {
+          "text": "立即取消全部治理工程。",
+          "explanation": "The works continued under a revised arrangement."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l17-q3",
+      "prompt": "Which decision remains open?",
+      "options": [
+        {
+          "text": "是否征询沿岸使用者。",
+          "explanation": "The group already sought their views."
+        },
+        {
+          "text": "是否存在一个南入口。",
+          "explanation": "This was established at the start."
+        },
+        {
+          "text": "临时坡道的最终位置。",
+          "explanation": "The location still requires review."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

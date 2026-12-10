@@ -1,0 +1,525 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 1,
+  "number": 1,
+  "slug": "hsk6-a-trial-in-the-market",
+  "title": "A trial in the market",
+  "chinese": "菜市场里的周末试点",
+  "pinyin": "cài shì chǎng lǐ de zhōu mò shì diǎn",
+  "subtitle": "Reconstruct how a committee weighed competing needs, then summarize the decision and its limits.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 权衡, 妥协 and 让步 in negotiations.",
+    "Use 鉴于 and 在…的前提下 to connect evidence to a limited decision.",
+    "Condense a chronology without granting the pilot a result it has yet to show."
+  ],
+  "words": [
+    {
+      "hanzi": "权衡",
+      "pinyin": "quán héng",
+      "meaning": "weigh competing factors",
+      "hint": "Use 权衡利弊 when a choice brings both benefits and costs.",
+      "example": {
+        "zh": "委员会必须权衡通行效率和摊主的收入。",
+        "en": "The committee must weigh traffic flow against stallholders’ earnings.",
+        "pinyin": "wěi yuán huì bì xū quán héng tōng xíng xiào lǜ hé tān zhǔ de shōu rù。"
+      }
+    },
+    {
+      "hanzi": "妥协",
+      "pinyin": "tuǒ xié",
+      "meaning": "compromise",
+      "hint": "Implies an adjustment between competing positions.",
+      "example": {
+        "zh": "双方在营业时段的问题上作出了妥协。",
+        "en": "Both sides compromised on operating hours.",
+        "pinyin": "shuāng fāng zài yíng yè shí duàn de wèn tí shàng zuò chū le tuǒ xié。"
+      }
+    },
+    {
+      "hanzi": "让步",
+      "pinyin": "ràng bù",
+      "meaning": "make a concession",
+      "hint": "A concession can be made by one party even before an agreement is reached.",
+      "example": {
+        "zh": "摊主愿意在卸货时间上让步。",
+        "en": "The stallholders were willing to make a concession on delivery times.",
+        "pinyin": "tān zhǔ yuàn yì zài xiè huò shí jiān shàng ràng bù。"
+      }
+    },
+    {
+      "hanzi": "分歧",
+      "pinyin": "fēn qí",
+      "meaning": "divergence; disagreement",
+      "hint": "Points to differing views, priorities or interests.",
+      "example": {
+        "zh": "最大的分歧在于由谁承担新增费用。",
+        "en": "The main disagreement was over who should pay the new costs.",
+        "pinyin": "zuì dà de fēn qí zài yú yóu shuí chéng dān xīn zēng fèi yòng。"
+      }
+    },
+    {
+      "hanzi": "顾虑",
+      "pinyin": "gù lǜ",
+      "meaning": "concern; misgiving",
+      "hint": "A concern that makes someone hesitate to support a decision.",
+      "example": {
+        "zh": "有些老人对新的购物路线仍有顾虑。",
+        "en": "Some older residents still had concerns about the new shopping route.",
+        "pinyin": "yǒu xiē lǎo rén duì xīn de gòu wù lù xiàn réng yǒu gù lǜ。"
+      }
+    },
+    {
+      "hanzi": "采纳",
+      "pinyin": "cǎi nà",
+      "meaning": "adopt a suggestion",
+      "hint": "Used for accepting and using views, advice or proposals.",
+      "example": {
+        "zh": "委员会采纳了临时增设座椅的建议。",
+        "en": "The committee adopted the suggestion to add temporary seating.",
+        "pinyin": "wěi yuán huì cǎi nà le lín shí zēng shè zuò yǐ de jiàn yì。"
+      }
+    },
+    {
+      "hanzi": "鉴于",
+      "pinyin": "jiàn yú",
+      "meaning": "in view of; given",
+      "hint": "Introduces a fact or condition that affects the decision.",
+      "example": {
+        "zh": "鉴于当天有雨，试点推迟到下周。",
+        "en": "In view of the rain that day, the pilot was postponed until next week.",
+        "pinyin": "jiàn yú dāng tiān yǒu yǔ， shì diǎn tuī chí dào xià zhōu。"
+      }
+    },
+    {
+      "hanzi": "前提",
+      "pinyin": "qián tí",
+      "meaning": "prerequisite; premise",
+      "hint": "在…的前提下 gives the condition under which a conclusion or decision holds.",
+      "example": {
+        "zh": "方案只有在保持通道畅通的前提下才能实施。",
+        "en": "The plan can go ahead only if the passageways remain clear.",
+        "pinyin": "fāng àn zhǐ yǒu zài bǎo chí tōng dào chàng tōng de qián tí xià cái néng shí shī。"
+      }
+    },
+    {
+      "hanzi": "落实",
+      "pinyin": "luò shí",
+      "meaning": "put into practice; make concrete",
+      "hint": "Often used with 责任、计划 and 措施.",
+      "example": {
+        "zh": "管理人员负责落实临时停车措施。",
+        "en": "The managers are responsible for putting the temporary parking measures into practice.",
+        "pinyin": "guǎn lǐ rén yuán fù zé luò shí lín shí tíng chē cuò shī。"
+      }
+    },
+    {
+      "hanzi": "局限",
+      "pinyin": "jú xiàn",
+      "meaning": "limitation",
+      "hint": "Name what limits the approach or the conclusions it supports.",
+      "example": {
+        "zh": "样本数量小是这次调查的主要局限。",
+        "en": "The small sample is the survey’s main limitation.",
+        "pinyin": "yàng běn shù liàng xiǎo shì zhè cì diào chá de zhǔ yào jú xiàn。"
+      }
+    },
+    {
+      "hanzi": "倾向",
+      "pinyin": "qīng xiàng",
+      "meaning": "inclination; tendency",
+      "hint": "倾向于 names the option someone currently prefers.",
+      "example": {
+        "zh": "我更倾向于先观察两周，再延长试点。",
+        "en": "I lean toward observing for two weeks before extending the pilot.",
+        "pinyin": "wǒ gèng qīng xiàng yú xiān guān chá liǎng zhōu， zài yán cháng shì diǎn。"
+      }
+    },
+    {
+      "hanzi": "达成",
+      "pinyin": "dá chéng",
+      "meaning": "reach an agreement or objective",
+      "hint": "Often used with 协议、共识 or 目标.",
+      "example": {
+        "zh": "经过两轮讨论，双方达成了初步协议。",
+        "en": "After two rounds of discussion, the two sides reached a preliminary agreement.",
+        "pinyin": "jīng guò liǎng lún tǎo lùn， shuāng fāng dá chéng le chū bù xié yì。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "At the end of the meeting",
+      "setting": "A stallholder and a resident revisit what was actually agreed.",
+      "lines": [
+        {
+          "chinese": "公告写着周末照常营业，是不是意味着以后也不会搬？",
+          "english": "The notice says business will go ahead this weekend. Does that mean the stalls will never move?",
+          "pinyin": "gōng gào xiě zhe zhōu mò zhào cháng yíng yè， shì bu shì yì wèi zhe yǐ hòu yě bú huì bān？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "还不能这么说。委员会同意在通道保持畅通的前提下试行两周。",
+          "english": "We can’t say that yet. The committee agreed to a two-week pilot as long as the passage stays clear.",
+          "pinyin": "hái bù néng zhè me shuō。 wěi yuán huì tóng yì zài tōng dào bǎo chí chàng tōng de qián tí xià shì xíng liǎng zhōu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我们把卸货时间提前，免得开门以后堵在一起。",
+          "english": "Then let’s move deliveries earlier so there’s no blockage after opening.",
+          "pinyin": "nà wǒ men bǎ xiè huò shí jiān tí qián， miǎn de kāi mén yǐ hòu dǔ zài yì qǐ。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以，我也把居民的顾虑写进去，请管理处公布观察办法。",
+          "english": "All right. I’ll include the residents’ concerns and ask management to publish how the pilot will be monitored.",
+          "pinyin": "kě yǐ， wǒ yě bǎ jū mín de gù lǜ xiě jìn qù， qǐng guǎn lǐ chù gōng bù guān chá bàn fǎ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "结果如果不理想，还会再开会吗？",
+          "english": "Will there be another meeting if the results fall short?",
+          "pinyin": "jié guǒ rú guǒ bù lǐ xiǎng， hái huì zài kāi huì ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "会。试点结束后才决定下一步，这一点也要写清楚。",
+          "english": "Yes. The next step will be decided after the pilot. We should make that clear as well.",
+          "pinyin": "huì。 shì diǎn jié shù hòu cái jué dìng xià yí bù， zhè yì diǎn yě yào xiě qīng chǔ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A decision with limits",
+      "setting": "A written account distinguishes concessions, conditions and the next decision.",
+      "lines": [
+        {
+          "chinese": "市场改造期间，部分摊主担心停业影响收入，附近居民则担心临时摊位挡住入口。双方最初争论的是摊位该不该留下，却没有比较不同卸货时段对通行的影响。",
+          "english": "During the market renovations, some stallholders feared that closure would affect their incomes, while neighbours worried that temporary stalls might block the entrance. At first they argued about retaining the stalls without comparing the effect of different delivery times on traffic.",
+          "pinyin": "shì chǎng gǎi zào qī jiān， bù fen tān zhǔ dān xīn tíng yè yǐng xiǎng shōu rù， fù jìn jū mín zé dān xīn lín shí tān wèi dǎng zhù rù kǒu。 shuāng fāng zuì chū zhēng lùn de shì tān wèi gāi bu gāi liú xià， què méi yǒu bǐ jiào bù tóng xiè huò shí duàn duì tōng xíng de yǐng xiǎng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "管理处观察了两个早晨，发现拥堵主要出现在卸货与开门重叠时。委员会随后同意先保留周末摊位两周，条件是提前卸货并留出无障碍通道。",
+          "english": "Management observed two mornings and found that congestion occurred mainly when unloading overlapped with opening. The committee then agreed to retain the weekend stalls for two weeks, provided deliveries happened earlier and an accessible route stayed clear.",
+          "pinyin": "guǎn lǐ chù guān chá le liǎng gè zǎo chén， fā xiàn yōng dǔ zhǔ yào chū xiàn zài xiè huò yǔ kāi mén chóng dié shí。 wěi yuán huì suí hòu tóng yì xiān bǎo liú zhōu mò tān wèi liǎng zhōu， tiáo jiàn shì tí qián xiè huò bìng liú chū wú zhàng ài tōng dào。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "两次观察的范围有限，因此公告没有承诺长期保留摊位。管理处将继续记录拥堵和销售情况，供委员会在试点结束后重新讨论。",
+          "english": "The two observations were limited, so the announcement did not promise to retain the stalls long term. Management will keep recording congestion and sales for the committee to review when the pilot ends.",
+          "pinyin": "liǎng cì guān chá de fàn wéi yǒu xiàn， yīn cǐ gōng gào méi yǒu chéng nuò cháng qī bǎo liú tān wèi。 guǎn lǐ chù jiāng jì xù jì lù yōng dǔ hé xiāo shòu qíng kuàng， gòng wěi yuán huì zài shì diǎn jié shù hòu chóng xīn tǎo lùn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l1-g1",
+      "title": "妥协 and 让步",
+      "formula": "双方作出妥协 / 一方在某点上让步",
+      "summary": "让步 focuses on giving ground on a specific demand. 妥协 focuses on adjusting positions to accommodate disagreement. In a summary, identify what each side changed when that information matters.",
+      "examples": [
+        {
+          "zh": "居民愿意在营业时间上让步，但仍要求保留无障碍通道。",
+          "en": "Residents agreed to give ground on opening hours but still wanted the accessible route kept clear.",
+          "pinyin": "jū mín yuàn yì zài yíng yè shí jiān shàng ràng bù， dàn réng yāo qiú bǎo liú wú zhàng ài tōng dào。"
+        },
+        {
+          "zh": "经过讨论，双方作出妥协，先保留周末摊位，再观察客流。",
+          "en": "The two sides compromised by keeping the weekend stalls initially and monitoring foot traffic.",
+          "pinyin": "jīng guò tǎo lùn， shuāng fāng zuò chū tuǒ xié， xiān bǎo liú zhōu mò tān wèi， zài guān chá kè liú。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l1-g2",
+      "title": "Limit the force of a decision",
+      "formula": "鉴于 + grounds，在 + condition + 的前提下 + action",
+      "summary": "鉴于 presents a reason for acting. 在…的前提下 defines when the action is permitted or the conclusion applies. Preserve that condition when restating the decision.",
+      "examples": [
+        {
+          "zh": "鉴于数据还不充分，委员会只批准了两周试点。",
+          "en": "Given that the evidence was still incomplete, the committee approved only a two-week pilot.",
+          "pinyin": "jiàn yú shù jù hái bù chōng fèn， wěi yuán huì zhī pī zhǔn le liǎng zhōu shì diǎn。"
+        },
+        {
+          "zh": "摊位可以留在原处，但必须以保持通道畅通为前提。",
+          "en": "The stalls can remain where they are, provided the passageway stays clear.",
+          "pinyin": "tān wèi kě yǐ liú zài yuán chù， dàn bì xū yǐ bǎo chí tōng dào chàng tōng wèi qián tí。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l1-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "In view of the limited evidence, the committee did not promise a permanent arrangement.",
+      "tokens": [
+        {
+          "zh": "现有证据有限，",
+          "pinyin": "xiàn yǒu zhèng jù yǒu xiàn，"
+        },
+        {
+          "zh": "没有承诺",
+          "pinyin": "méi yǒu chéng nuò"
+        },
+        {
+          "zh": "鉴于",
+          "pinyin": "jiàn yú"
+        },
+        {
+          "zh": "委员会",
+          "pinyin": "wěi yuán huì"
+        },
+        {
+          "zh": "长期保留摊位。",
+          "pinyin": "cháng qī bǎo liú tān wèi。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "鉴于 gives the reason to qualify the decision."
+    },
+    {
+      "id": "hsk-6-l1-b2",
+      "prompt": "Put the sentence in order.",
+      "english": "Under the condition that the passage stays clear, the stalls can remain for two weeks.",
+      "tokens": [
+        {
+          "zh": "通道保持畅通",
+          "pinyin": "tōng dào bǎo chí chàng tōng"
+        },
+        {
+          "zh": "摊位",
+          "pinyin": "tān wèi"
+        },
+        {
+          "zh": "在",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "的前提下，",
+          "pinyin": "de qián tí xià，"
+        },
+        {
+          "zh": "可以保留两周。",
+          "pinyin": "kě yǐ bǎo liú liǎng zhōu。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "在…的前提下 makes the permission conditional."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l1-ex1",
+      "kind": "fill-blank",
+      "badge": "A concession by one side",
+      "prompt": "The stallholders change only their delivery demand before an agreement is reached.",
+      "sentenceBefore": "摊主愿意在卸货时段上作出",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "共识",
+          "explanation": "A consensus requires agreement between the parties."
+        },
+        {
+          "text": "局限",
+          "explanation": "A limitation is a constraint, not an adjustment by one party."
+        },
+        {
+          "text": "让步",
+          "explanation": "One side gives ground on one point."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l1-ex2",
+      "kind": "listening",
+      "badge": "Separate the commitment from the outcome",
+      "prompt": "What is the status of the permanent decision?",
+      "audioText": "委员会只批准了两周试点。是否长期保留摊位，还得看试行结果。",
+      "options": [
+        {
+          "text": "已经决定全部搬走",
+          "explanation": "The announcement does not require the stalls to move away permanently."
+        },
+        {
+          "text": "尚未决定",
+          "explanation": "A permanent decision is still pending."
+        },
+        {
+          "text": "已经确定长期保留",
+          "explanation": "Only the trial has been approved."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l1-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Keep the qualification",
+      "prompt": "Give the most faithful response to the question.",
+      "speakerLine": "委员会已经确定市场会永久保留这些摊位了吗？",
+      "options": [
+        {
+          "text": "现在只确定试行两周，结束后还要重新讨论。",
+          "explanation": "This preserves both the narrow approval and the pending decision."
+        },
+        {
+          "text": "是的，只要这两天没出问题就永久保留。",
+          "explanation": "No such automatic approval or two-day condition was announced."
+        },
+        {
+          "text": "没有，委员会已经撤销试点了。",
+          "explanation": "The announcement approves the trial and does not cancel it."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Read the account once, then summarize the initial conflict, the observation that changed the discussion, and the decision including its condition. Use your own phrasing.",
+    "expectation": "Aim for 80–120 Chinese characters. Use third person and preserve the decision’s limits.",
+    "source": "市场准备翻修，附近居民担心临时摊位堵住入口，摊主却怕停业影响收入。最初双方都只讨论摊位是否应该搬走。管理处在两个早晨观察后发现，最拥堵的时候往往正好是送货车还没走、顾客已经进场的时候。这个发现改变了讨论的方向。委员会同意摊主提前卸货，并在保留无障碍通道的前提下试行两周。由于观察时间短，委员会没有承诺长期安排，还要求管理处继续记录通行和销售情况。",
+    "model": "市场翻修引发通行与营业之间的争议。管理处观察到，拥堵主要发生在卸货与顾客进场重叠时。委员会因此同意摊位在提前卸货、保持无障碍通道畅通的条件下试行两周。长期安排仍待进一步观察和讨论。",
+    "checklist": [
+      "State both concerns.",
+      "Keep the timing overlap that changed the discussion.",
+      "Distinguish a two-week pilot from a permanent decision.",
+      "Summarize without adding your own recommendation."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l1-q1",
+      "prompt": "Which sentence best preserves the strength of the observation?",
+      "options": [
+        {
+          "text": "两次观察证实所有拥堵都由摊主造成。",
+          "explanation": "Neither the exclusive cause nor the attribution to stallholders was established."
+        },
+        {
+          "text": "观察表明货车从未影响通行。",
+          "explanation": "This contradicts the described overlap."
+        },
+        {
+          "text": "两次观察提示卸货与开门重叠可能加剧拥堵。",
+          "explanation": "The observation supports a limited finding without claiming complete proof."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l1-q2",
+      "prompt": "Which detail should remain in a one-sentence summary?",
+      "options": [
+        {
+          "text": "市场入口附近原来就有摊位。",
+          "explanation": "The location alone cannot explain the negotiated trial."
+        },
+        {
+          "text": "批准保留摊位两周，但要求留出无障碍通道。",
+          "explanation": "This preserves the decision, period and key condition."
+        },
+        {
+          "text": "双方讨论了很长时间。",
+          "explanation": "Length of discussion is less important than the outcome and its scope."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l1-q3",
+      "prompt": "What should the committee use to revisit the decision?",
+      "options": [
+        {
+          "text": "试行期间记录的拥堵和销售情况",
+          "explanation": "The trial collects both kinds of evidence for the next discussion."
+        },
+        {
+          "text": "最早一轮讨论中的声音大小",
+          "explanation": "The importance of a view is unrelated to how loudly it was voiced."
+        },
+        {
+          "text": "居民和摊主的个人关系",
+          "explanation": "The stated review concerns traffic and sales."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import type { CourseResume } from "@/lib/course-resume";
 import { ContinueLearning } from "./ContinueLearning";
 import { Headphones } from "lucide-react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
-import type { ChineseLesson, CourseTrack } from "@/lib/chinese-course";
+import type { ChineseLesson, hskTrackIds } from "@/lib/chinese-course";
 import { BookShelfHero, type ShelfVolumeMeta } from "./BookShelfHero";
 import "./course-library.css";
 
@@ -45,13 +45,9 @@ function makeVolumeBook(
   };
 }
 
-export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track, resume = null }: { resume?: CourseResume | null; hsk1Track: CourseTrack; hsk2Track: CourseTrack; hsk3Track: CourseTrack; hsk4Track?: CourseTrack }) {
-  const hsk1Total = hsk1Track.units.reduce(
-    (sum, unit) => sum + unit.lessons.length,
-    0,
-  );
-  const hsk1Ready = hsk1Track.lessons.length;
+type HskVolume = { id: (typeof hskTrackIds)[number]; ready: number; total: number };
 
+export function HskLevelsLanding({ volumes, resume = null }: { volumes: HskVolume[]; resume?: CourseResume | null }) {
   const hskVolumeBooks: ChineseLesson[] = [
     makeVolumeBook(
       1,
@@ -115,12 +111,12 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track, r
       "实用汉语 五级",
       "HSK 5 · 2,500 words",
       "Mandario HSK 5",
-      "Near-synonym nuances (词语辨析), cultural essays, news reading, and formal expression.",
+      "Compare near-synonyms, read longer texts, and choose words that suit the context.",
       "coral",
       [
         "2,500 cumulative words & 词语辨析 synonym comparisons",
         "Long-form reading, essays, and formal register",
-        "Queued in the HSK 1–6 expansion",
+        "Listen for the details that support a point of view",
       ],
     ),
     makeVolumeBook(
@@ -129,70 +125,28 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track, r
       "实用汉语 六级",
       "HSK 6 · 5,000+ words",
       "Mandario HSK 6",
-      "Advanced academic reading, formal style mastery, and HSK 6 缩写 summary practice.",
+      "Interpret advanced texts, recognize an author’s stance, and practise summarizing.",
       "blue",
       [
         "5,000+ words & advanced literary/news comprehension",
-        "Timed 缩写 (read-and-summarize) writing studio",
-        "Queued in the HSK 1–6 expansion",
+        "Read and summarize an account in your own words",
+        "Distinguish evidence, inference, and opinion",
       ],
     ),
   ];
 
-  const volumeMeta: Record<string, ShelfVolumeMeta> = {
-    "hsk-vol-1": {
-      href: "/learn?track=hsk-1",
-      ctaLabel: "OPEN HSK 1 BOOKSHELF →",
-      badgeText: `${hsk1Ready}/${hsk1Total} LIVE`,
-      spineTag: "HSK1",
-      captionMeta: `LEVEL 1 · 150 WORDS · ${hsk1Ready} OF ${hsk1Total} LESSONS LIVE`,
+  const volumeMeta: Record<string, ShelfVolumeMeta> = Object.fromEntries(volumes.map(({ id, ready, total }) => {
+    const level = id.slice(-1);
+    return [`hsk-vol-${level}`, {
+      href: ready ? `/learn?track=${id}` : undefined,
+      ctaLabel: ready ? `OPEN HSK ${level} BOOKSHELF →` : "COMING SOON",
+      badgeText: ready ? `${ready}/${total} LESSONS` : "COMING SOON",
+      spineTag: `HSK${level}`,
+      captionMeta: `LEVEL ${level} · ${ready} OF ${total} LESSONS AVAILABLE`,
       previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: false,
-    },
-    "hsk-vol-2": {
-      href: "/learn?track=hsk-2",
-      ctaLabel: "OPEN HSK 2 BOOKSHELF →",
-      badgeText: `${hsk2Track.lessons.length}/12 LIVE`,
-      spineTag: "HSK2",
-      captionMeta: `LEVEL 2 · 300-WORD PATHWAY · ${hsk2Track.lessons.length} LESSONS LIVE`,
-      previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: false,
-    },
-    "hsk-vol-3": {
-      href: "/learn?track=hsk-3",
-      ctaLabel: "OPEN HSK 3 BOOKSHELF →",
-      badgeText: `${hsk3Track.lessons.length}/12 LIVE`,
-      spineTag: "HSK3",
-      captionMeta: `LEVEL 3 · 600-WORD PATHWAY · ${hsk3Track.lessons.length} LESSONS LIVE`,
-      previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: false,
-    },
-    "hsk-vol-4": {
-      href: "/learn?track=hsk-4",
-      ctaLabel: "OPEN HSK 4 BOOKSHELF →",
-      badgeText: `${hsk4Track?.lessons.length ?? 4}/20 LIVE`,
-      spineTag: "HSK4",
-      captionMeta: `LEVEL 4 · 1,200-WORD PATHWAY · ${hsk4Track?.lessons.length ?? 4} LESSONS LIVE`,
-      previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: false,
-    },
-    "hsk-vol-5": {
-      ctaLabel: "NOT AVAILABLE",
-      badgeText: "NOT AVAILABLE",
-      spineTag: "HSK5",
-      captionMeta: "LEVEL 5 · 2,500 WORDS · NOT AVAILABLE",
-      previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: true,
-    },
-    "hsk-vol-6": {
-      ctaLabel: "NOT AVAILABLE",
-      badgeText: "NOT AVAILABLE",
-      spineTag: "HSK6",
-      captionMeta: "LEVEL 6 · 5,000+ WORDS · NOT AVAILABLE",
-      previewLabel: "PREVIEW LEVEL / 预览",
-      isSoon: true,
-    },
-  };
+      isSoon: ready === 0,
+    }];
+  }));
 
   return (
     <div className="learn-page">
@@ -224,7 +178,7 @@ export function HskLevelsLanding({ hsk1Track, hsk2Track, hsk3Track, hsk4Track, r
         volumeMeta={volumeMeta}
         topBadge="MANDARIO HSK SERIES"
         brandZh="实用汉语 · HSK 1–6"
-        liveBadge={`HSK 1 · ${hsk1Ready}/${hsk1Total} LIVE | HSK 2 · ${hsk2Track.lessons.length}/12 LIVE | HSK 3 · ${hsk3Track.lessons.length}/12 LIVE | HSK 4 · ${hsk4Track?.lessons.length ?? 4}/20 LIVE`}
+        liveBadge={`${volumes.reduce((count, volume) => count + volume.ready, 0)} LESSONS AVAILABLE`}
       />
 
       <div className="lib-dark-footer">

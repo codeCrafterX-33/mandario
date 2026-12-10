@@ -1,0 +1,483 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 9,
+  "number": 34,
+  "slug": "hsk5-noting-reasons-in-a-talk",
+  "title": "Noting reasons in a talk",
+  "chinese": "听懂发言的理由",
+  "pinyin": "tīng dǒng fā yán de lǐ yóu",
+  "subtitle": "Take notes on why a speaker recommends a plan and how it answers a problem.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish a 理由 for a proposal from the 原因 of a problem.",
+    "Use 总的来说 to restate the main recommendation.",
+    "Write notes that keep observations, reasons and decisions distinct."
+  ],
+  "words": [
+    {
+      "hanzi": "理由",
+      "pinyin": "lǐ yóu",
+      "meaning": "reason or justification",
+      "hint": "提出理由",
+      "example": {
+        "zh": "负责人给出了保留旧入口的理由。",
+        "en": "The coordinator gave reasons for keeping the old entrance.",
+        "pinyin": "fù zé rén gěi chū le bǎo liú jiù rù kǒu de lǐ yóu。"
+      }
+    },
+    {
+      "hanzi": "原因",
+      "pinyin": "yuán yīn",
+      "meaning": "cause; underlying reason",
+      "hint": "查明原因",
+      "example": {
+        "zh": "他们先查明了等候时间过长的原因。",
+        "en": "They first determined why waits were taking so long.",
+        "pinyin": "tā men xiān chá míng le děng hòu shí jiān guò cháng de yuán yīn。"
+      }
+    },
+    {
+      "hanzi": "总的来说",
+      "pinyin": "zǒng de lái shuō",
+      "meaning": "overall; in summary",
+      "hint": "总结观点",
+      "example": {
+        "zh": "总的来说，我建议先增设一个临时窗口。",
+        "en": "Overall, I recommend adding a temporary desk first.",
+        "pinyin": "zǒng de lái shuō， wǒ jiàn yì xiān zēng shè yí gè lín shí chuāng kǒu。"
+      }
+    },
+    {
+      "hanzi": "提纲",
+      "pinyin": "tí gāng",
+      "meaning": "outline",
+      "hint": "发言提纲",
+      "example": {
+        "zh": "听讲前，她先照着发言提纲画出两栏。",
+        "en": "She drew two columns from the outline before the talk.",
+        "pinyin": "tīng jiǎng qián， tā xiān zhào zhe fā yán tí gāng huà chū liǎng lán。"
+      }
+    },
+    {
+      "hanzi": "要点",
+      "pinyin": "yào diǎn",
+      "meaning": "key point",
+      "hint": "记下要点",
+      "example": {
+        "zh": "同学们只记发言的要点，不抄整篇。",
+        "en": "The students noted key points rather than copying the whole talk.",
+        "pinyin": "tóng xué men zhī jì fā yán de yào diǎn， bù chāo zhěng piān。"
+      }
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jì lù",
+      "meaning": "record; note",
+      "hint": "简要记录",
+      "example": {
+        "zh": "她简要记录了两条建议。",
+        "en": "She briefly noted two suggestions.",
+        "pinyin": "tā jiǎn yào jì lù le liǎng tiáo jiàn yì。"
+      }
+    },
+    {
+      "hanzi": "排队",
+      "pinyin": "pái duì",
+      "meaning": "queue; line up",
+      "hint": "排队时间",
+      "example": {
+        "zh": "排队时间常常集中在午饭以后。",
+        "en": "Long queues tend to build up after lunch.",
+        "pinyin": "pái duì shí jiān cháng cháng jí zhōng zài wǔ fàn yǐ hòu。"
+      }
+    },
+    {
+      "hanzi": "原因不明",
+      "pinyin": "yuán yīn bù míng",
+      "meaning": "cause unknown",
+      "hint": "暂不下结论",
+      "example": {
+        "zh": "服务变慢的原因不明，不能提前下结论。",
+        "en": "The cause of the slowdown is unknown, so it is too soon to conclude.",
+        "pinyin": "fú wù biàn màn de yuán yīn bù míng， bù néng tí qián xià jié lùn。"
+      }
+    },
+    {
+      "hanzi": "比较",
+      "pinyin": "bǐ jiào",
+      "meaning": "compare; comparison",
+      "hint": "做比较",
+      "example": {
+        "zh": "下周用相同的办法做比较。",
+        "en": "Next week, compare using the same method.",
+        "pinyin": "xià zhōu yòng xiāng tóng de bàn fǎ zuò bǐ jiào。"
+      }
+    },
+    {
+      "hanzi": "根据",
+      "pinyin": "gēn jù",
+      "meaning": "based on; according to",
+      "hint": "根据记录",
+      "example": {
+        "zh": "根据三天的记录，小组先调整午后安排。",
+        "en": "On the basis of three days of records, the team first adjusted the afternoon schedule.",
+        "pinyin": "gēn jù sān tiān de jì lù， xiǎo zǔ xiān tiáo zhěng wǔ hòu ān pái。"
+      }
+    },
+    {
+      "hanzi": "结尾",
+      "pinyin": "jié wěi",
+      "meaning": "ending",
+      "hint": "总结放在结尾",
+      "example": {
+        "zh": "她把建议的要点放在发言结尾。",
+        "en": "She put the main recommendation at the end of the talk.",
+        "pinyin": "tā bǎ jiàn yì de yào diǎn fàng zài fā yán jié wěi。"
+      }
+    },
+    {
+      "hanzi": "建议",
+      "pinyin": "jiàn yì",
+      "meaning": "recommendation; recommend",
+      "hint": "首选建议",
+      "example": {
+        "zh": "她的首选建议是先试行一个星期。",
+        "en": "Her first recommendation is a one-week trial.",
+        "pinyin": "tā de shǒu xuǎn jiàn yì shì xiān shì xíng yí gè xīng qī。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Take notes on why a speaker recommends a plan and how it answers a problem.",
+      "lines": [
+        {
+          "chinese": "你听出秘书长为什么建议增加一个窗口了吗？",
+          "english": "Did you catch why the secretary recommended another service desk?",
+          "pinyin": "nǐ tīng chū mì shū cháng wèi shén me jiàn yì zēng jiā yí gè chuāng kǒu le ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我只记得她说排队太长，没有听清是哪个时段。",
+          "english": "I only remember long lines. I didn’t catch the time of day.",
+          "pinyin": "wǒ zhī jì de tā shuō pái duì tài cháng， méi yǒu tīng qīng shì nǎ gè shí duàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "她说午饭后很多人同时来到，上午却比较空。",
+          "english": "She said many people arrived just after lunch, while mornings were quiet.",
+          "pinyin": "tā shuō wǔ fàn hòu hěn duō rén tóng shí lái dào， shàng wǔ què bǐ jiào kōng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那是排队的原因。她的理由还有别的吗？",
+          "english": "That explains the queues. What else justified the proposal?",
+          "pinyin": "nà shì pái duì de yuán yīn。 tā de lǐ yóu hái yǒu bié de ma？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "临时窗口不影响上午排班，而且能先试一周。",
+          "english": "The desk won’t disturb morning shifts and can be tested for a week.",
+          "pinyin": "lín shí chuāng kǒu bù yǐng xiǎng shàng wǔ pái bān， ér qiě néng xiān shì yì zhōu。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，我把发言分成“为什么排队”和“为什么选这个办法”来记。",
+          "english": "I’ll separate why the queues occur from why she chose this solution.",
+          "pinyin": "hǎo， wǒ bǎ fā yán fēn chéng “ wèi shén me pái duì ” hé “ wèi shén me xuǎn zhè ge bàn fǎ ” lái jì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Two columns make a better summary",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区服务点负责人发言时提到，过去三天午饭后排队人数上升，部分业务需要反复填写表格，同一时间段的窗口不够用。学生开始把所有细节都记在一列，回头却分不清事实、解释和建议。",
+          "english": "The service coordinator noted that after-lunch queues grew on the previous three days, some paperwork required repeated entries, and not enough desks were available at that hour. Students initially put every detail in one column, then struggled to distinguish observations, explanations and proposals.",
+          "pinyin": "shè qū fú wù diǎn fù zé rén fā yán shí tí dào， guò qù sān tiān wǔ fàn hòu pái duì rén shù shàng shēng， bù fen yè wù xū yào fǎn fù tián xiě biǎo gé， tóng yì shí jiān duàn de chuāng kǒu bú gòu yòng。 xué shēng kāi shǐ bǎ suǒ yǒu xì jié dōu jì zài yí liè， huí tóu què fēn bù qīng shì shí、 jiě shì hé jiàn yì。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "他们重新记笔记，把排队原因和选方案的理由分开：新增临时窗口只需调动午后人员，可以快速试行，也不改变上午排班。负责人最后建议先试一周，对照新旧日子的等候记录，再决定是否保留。",
+          "english": "They rewrote the notes into causes of the queue and reasons for choosing the proposal: a temporary desk only needed afternoon staff, could be tried quickly, and would leave morning shifts alone. The coordinator recommended a one-week trial and a comparison of waits before deciding whether to keep it.",
+          "pinyin": "tā men chóng xīn jì bǐ jì， bǎ pái duì yuán yīn hé xuǎn fāng àn de lǐ yóu fēn kāi： xīn zēng lín shí chuāng kǒu zhī xū diào dòng wǔ hòu rén yuán， kě yǐ kuài sù shì xíng， yě bù gǎi biàn shàng wǔ pái bān。 fù zé rén zuì hòu jiàn yì xiān shì yì zhōu， duì zhào xīn jiù rì zi de děng hòu jì lù， zài jué dìng shì fǒu bǎo liú。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l34-g1",
+      "title": "理由 and 原因",
+      "formula": "选择的理由 / 问题的原因",
+      "summary": "原因 explains what made a situation occur. 理由 explains why someone takes or argues for a choice.",
+      "examples": [
+        {
+          "zh": "负责人给出了保留旧入口的理由。",
+          "en": "The coordinator gave reasons for keeping the old entrance.",
+          "pinyin": "fù zé rén gěi chū le bǎo liú jiù rù kǒu de lǐ yóu。"
+        },
+        {
+          "zh": "他们先查明了等候时间过长的原因。",
+          "en": "They first determined why waits were taking so long.",
+          "pinyin": "tā men xiān chá míng le děng hòu shí jiān guò cháng de yuán yīn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l34-g2",
+      "title": "Summarize a recommendation",
+      "formula": "总的来说，proposal + limited scope",
+      "summary": "Use 总的来说 to bring several reasons together into a speaker’s main point. Keep important conditions such as the pilot duration.",
+      "examples": [
+        {
+          "zh": "总的来说，我建议先增设一个临时窗口。",
+          "en": "Overall, I recommend adding a temporary desk first.",
+          "pinyin": "zǒng de lái shuō， wǒ jiàn yì xiān zēng shè yí gè lín shí chuāng kǒu。"
+        },
+        {
+          "zh": "她的首选建议是先试行一个星期。",
+          "en": "Her first recommendation is a one-week trial.",
+          "pinyin": "tā de shǒu xuǎn jiàn yì shì xiān shì xíng yí gè xīng qī。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l34-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Compare the waits from before and after the pilot before keeping it.",
+      "tokens": [
+        {
+          "zh": "对照新旧日子的等候记录，",
+          "pinyin": "duì zhào xīn jiù rì zi de děng hòu jì lù，"
+        },
+        {
+          "zh": "决定",
+          "pinyin": "jué dìng"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "是否保留。",
+          "pinyin": "shì fǒu bǎo liú。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "先…再… links evidence to the decision."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l34-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "State the reason for choosing one intervention.",
+      "sentenceBefore": "只需调整午后人员，是建议开临时窗口的一条",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "地点",
+          "explanation": "It does not give a place."
+        },
+        {
+          "text": "提纲",
+          "explanation": "An outline organizes the talk."
+        },
+        {
+          "text": "理由",
+          "explanation": "It justifies the choice."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l34-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which benefit did the speaker give for a temporary afternoon desk?",
+      "audioText": "临时窗口只在午后开，不需要改变上午排班，也方便先试一个星期。",
+      "options": [
+        {
+          "text": "让所有窗口上午都关闭。",
+          "explanation": "Morning shifts remain in place."
+        },
+        {
+          "text": "不改上午排班，可以短期试行。",
+          "explanation": "Both benefits were stated."
+        },
+        {
+          "text": "能永久取消排队。",
+          "explanation": "This was an experiment, not a guaranteed outcome."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l34-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Distinguish the cause of the queue from the reason to pick a temporary desk.",
+      "speakerLine": "很多人同时来到，是不是开临时窗口的全部理由？",
+      "options": [
+        {
+          "text": "这是排队的原因之一。临时窗口还可以先试一周，不改变上午排班。",
+          "explanation": "It distinguishes cause from practical justification."
+        },
+        {
+          "text": "对，不需要再了解方案的可行性。",
+          "explanation": "The speaker gave reasons for feasibility."
+        },
+        {
+          "text": "不是，因为排队本身没有发生。",
+          "explanation": "The observations did show queues."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the talk in a short note. Give a cause of the queues, a reason for choosing a temporary desk and the review step.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "午饭后访客集中，部分表格还要反复填写，造成排队。负责人建议增设午后临时窗口，因为只需调动该时段人员，不影响上午安排。总的来说，可以先试一周，比较前后的等候时间，再决定是否保留。",
+    "checklist": [
+      "Name a cause and a reason separately.",
+      "State the trial duration.",
+      "Say what the speaker would compare."
+    ],
+    "source": "社区服务点负责人发言时提到，过去三天午饭后排队人数上升，部分业务需要反复填写表格，同一时间段的窗口不够用。学生开始把所有细节都记在一列，回头却分不清事实、解释和建议。\n\n他们重新记笔记，把排队原因和选方案的理由分开：新增临时窗口只需调动午后人员，可以快速试行，也不改变上午排班。负责人最后建议先试一周，对照新旧日子的等候记录，再决定是否保留。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l34-q1",
+      "prompt": "What were the notes initially missing?",
+      "options": [
+        {
+          "text": "负责人是否发过言。",
+          "explanation": "There was a talk."
+        },
+        {
+          "text": "每个词的拼音。",
+          "explanation": "The purpose was understanding reasons."
+        },
+        {
+          "text": "事实、解释和建议的区分。",
+          "explanation": "Recording all details together hid their function."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l34-q2",
+      "prompt": "Why was a temporary window feasible?",
+      "options": [
+        {
+          "text": "不用考虑任何等候数据。",
+          "explanation": "Measurement was planned."
+        },
+        {
+          "text": "只调午后人员并保留上午排班。",
+          "explanation": "It targeted the affected slot without wider disruption."
+        },
+        {
+          "text": "必须换掉所有设备。",
+          "explanation": "The work concerned staffing."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l34-q3",
+      "prompt": "What would determine whether the window stayed?",
+      "options": [
+        {
+          "text": "试行前后等候情况的对照。",
+          "explanation": "The group would compare records."
+        },
+        {
+          "text": "某次发言的长度。",
+          "explanation": "The evidence was waiting time."
+        },
+        {
+          "text": "当天到会者的总年龄。",
+          "explanation": "This is irrelevant."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 1,
+  "number": 3,
+  "slug": "hsk5-a-review-with-evidence",
+  "title": "A review with evidence",
+  "chinese": "有根据的评价",
+  "pinyin": "yǒu gēn jù de píng jià",
+  "subtitle": "Turn a general impression into a review that a reader can use.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Use 评价 for an assessment and 评论 for the comments or discussion it prompts.",
+    "Use 从…来看 to state the criterion for a judgment.",
+    "Recognize when the evidence supports a limited recommendation."
+  ],
+  "words": [
+    {
+      "hanzi": "评价",
+      "pinyin": "píng jià",
+      "meaning": "assess; assessment",
+      "hint": "Give a criterion when you want a reader to understand your evaluation.",
+      "example": {
+        "zh": "体验过不同的时段以后，他才给出评价。",
+        "en": "He gave his assessment only after visiting at different times.",
+        "pinyin": "tǐ yàn guò bù tóng de shí duàn yǐ hòu， tā cái gěi chū píng jià。"
+      }
+    },
+    {
+      "hanzi": "评论",
+      "pinyin": "píng lùn",
+      "meaning": "comment; discuss critically",
+      "hint": "一条评论 is an individual comment, such as a response under an article.",
+      "example": {
+        "zh": "我读了几条关于这家餐厅的评论。",
+        "en": "I read several of the comments about this restaurant.",
+        "pinyin": "wǒ dú le jǐ tiáo guān yú zhè jiā cān tīng de píng lùn。"
+      }
+    },
+    {
+      "hanzi": "观点",
+      "pinyin": "guān diǎn",
+      "meaning": "viewpoint",
+      "hint": "观点 is a position someone can explain and defend.",
+      "example": {
+        "zh": "作者的观点是先了解情况再下判断。",
+        "en": "The writer’s view is to learn the facts before making a judgment.",
+        "pinyin": "zuò zhě de guān diǎn shì xiān liǎo jiě qíng kuàng zài xià pàn duàn。"
+      }
+    },
+    {
+      "hanzi": "反映",
+      "pinyin": "fǎn yìng",
+      "meaning": "reflect; report a concern",
+      "hint": "A record can reflect a condition, or a person can report a concern.",
+      "example": {
+        "zh": "结账速度并不能反映所有服务问题。",
+        "en": "Checkout speed cannot reflect every service issue.",
+        "pinyin": "jié zhàng sù dù bìng bù néng fǎn yìng suǒ yǒu fú wù wèn tí。"
+      }
+    },
+    {
+      "hanzi": "片面",
+      "pinyin": "piàn miàn",
+      "meaning": "one-sided",
+      "hint": "A judgment is 片面 if it relies on only one aspect of the issue.",
+      "example": {
+        "zh": "只凭一张照片作判断有些片面。",
+        "en": "Judging from a single photo is somewhat one-sided.",
+        "pinyin": "zhī píng yì zhāng zhào piàn zuò pàn duàn yǒu xiē piàn miàn。"
+      }
+    },
+    {
+      "hanzi": "明显",
+      "pinyin": "míng xiǎn",
+      "meaning": "clear; apparent",
+      "hint": "Here it describes a difference that can readily be seen.",
+      "example": {
+        "zh": "两次体验的差别很明显。",
+        "en": "The difference between the two visits was clear.",
+        "pinyin": "liǎng cì tǐ yàn de chā bié hěn míng xiǎn。"
+      }
+    },
+    {
+      "hanzi": "程度",
+      "pinyin": "chéng dù",
+      "meaning": "degree; extent",
+      "hint": "在一定程度上 limits a judgment to a certain extent.",
+      "example": {
+        "zh": "新的说明在一定程度上解决了问题。",
+        "en": "The new explanation solved the problem to a certain extent.",
+        "pinyin": "xīn de shuō míng zài yí dìng chéng dù shàng jiě jué le wèn tí。"
+      }
+    },
+    {
+      "hanzi": "整体",
+      "pinyin": "zhěng tǐ",
+      "meaning": "whole; overall",
+      "hint": "Use 整体 for a judgment that takes the different parts together.",
+      "example": {
+        "zh": "从整体来看，这项服务比较方便。",
+        "en": "Overall, the service is fairly convenient.",
+        "pinyin": "cóng zhěng tǐ lái kàn， zhè xiàng fú wù bǐ jiào fāng biàn。"
+      }
+    },
+    {
+      "hanzi": "具体",
+      "pinyin": "jù tǐ",
+      "meaning": "specific; concrete",
+      "hint": "Give a concrete detail that another person could check.",
+      "example": {
+        "zh": "你能举一个更具体的例子吗？",
+        "en": "Could you give a more specific example?",
+        "pinyin": "nǐ néng jǔ yí gè gèng jù tǐ de lì zǐ ma？"
+      }
+    },
+    {
+      "hanzi": "实用",
+      "pinyin": "shí yòng",
+      "meaning": "practical; useful",
+      "hint": "Describes something that works well for a real need.",
+      "example": {
+        "zh": "把候车时间标出来很实用。",
+        "en": "Marking the waiting times is practical.",
+        "pinyin": "bǎ hòu chē shí jiān biāo chū lái hěn shí yòng。"
+      }
+    },
+    {
+      "hanzi": "感受",
+      "pinyin": "gǎn shòu",
+      "meaning": "impression; personal experience",
+      "hint": "A 感受 tells what someone personally experienced.",
+      "example": {
+        "zh": "带孩子的家长可能有不同的感受。",
+        "en": "Parents with children may have a different experience.",
+        "pinyin": "dài hái zi de jiā zhǎng kě néng yǒu bù tóng de gǎn shòu。"
+      }
+    },
+    {
+      "hanzi": "价值",
+      "pinyin": "jià zhí",
+      "meaning": "value; worth",
+      "hint": "Say in what respect something offers value.",
+      "example": {
+        "zh": "这份评价的价值在于它写清楚了时间和地点。",
+        "en": "The review is valuable because it specifies the time and place.",
+        "pinyin": "zhè fèn píng jià de jià zhí zài yú tā xiě qīng chǔ le shí jiān hé dì diǎn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Two visits to the service desk",
+      "setting": "Two residents compare their impressions of the same desk.",
+      "lines": [
+        {
+          "chinese": "我星期六去了服务中心，等了半个多小时。",
+          "english": "I went to the service centre on Saturday and waited over half an hour.",
+          "pinyin": "wǒ xīng qī liù qù le fú wù zhōng xīn， děng le bàn gè duō xiǎo shí。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我星期三上午去的，五分钟就办完了。",
+          "english": "I went on Wednesday morning and finished in five minutes.",
+          "pinyin": "wǒ xīng qī sān shàng wǔ qù de， wǔ fēn zhōng jiù bàn wán le。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我写评论时应该把星期几也说明一下。",
+          "english": "I should state which day I visited in my comment.",
+          "pinyin": "nà wǒ xiě píng lùn shí yīng gāi bǎ xīng qī jǐ yě shuō míng yí xià。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对。带孩子的人可能还关心有没有地方坐。",
+          "english": "Yes. People with children may also want to know whether there is seating.",
+          "pinyin": "duì。 dài hái zi de rén kě néng hái guān xīn yǒu méi yǒu dì fāng zuò。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我看到入口旁边有三把椅子，当时已经坐满了。",
+          "english": "I saw three chairs by the entrance, all occupied at the time.",
+          "pinyin": "wǒ kàn dào rù kǒu páng biān yǒu sān bǎ yǐ zi， dāng shí yǐ jīng zuò mǎn le。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "这些细节比一句不好用更能帮助别人作选择。",
+          "english": "Those details help people decide much more than just saying it’s inconvenient.",
+          "pinyin": "zhè xiē xì jié bǐ yí jù bù hǎo yòng gèng néng bāng zhù bié rén zuò xuǎn zé。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A review another reader can use",
+      "setting": "The writer revises an account of one busy weekend visit.",
+      "lines": [
+        {
+          "chinese": "原来的评论只有一句：这个服务中心效率太低。编辑请作者写出具体时间，以及等候以后办理业务用了多久。",
+          "english": "The original comment only said the service centre was too inefficient. The editor asked for the time of the visit and how long the transaction took after waiting.",
+          "pinyin": "yuán lái de píng lùn zhǐ yǒu yí jù： zhè ge fú wù zhōng xīn xiào lǜ tài dī。 biān jí qǐng zuò zhě xiě chū jù tǐ shí jiān， yǐ jí děng hòu yǐ hòu bàn lǐ yè wù yòng le duō jiǔ。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "作者把两个数字都补上：周六下午等了三十五分钟，正式办理材料用了不到五分钟。于是读者知道，问题主要出在排队，而不是柜台处理得慢。",
+          "english": "The author added both figures: a 35-minute wait on Saturday afternoon and less than five minutes to process the paperwork. Readers could see that queuing was the main issue rather than slow service at the counter.",
+          "pinyin": "zuò zhě bǎ liǎng gè shù zì dōu bǔ shàng： zhōu liù xià wǔ děng le sān shí wǔ fēn zhōng， zhèng shì bàn lǐ cái liào yòng le bú dào wǔ fēn zhōng。 yú shì dú zhě zhī dào， wèn tí zhǔ yào chū zài pái duì， ér bú shì guì tái chǔ lǐ dé màn。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "他又说明这只是一次周末体验，并建议时间灵活的读者先查询工作日的预约情况。",
+          "english": "He said it was a single weekend visit and advised readers with flexible schedules to check weekday appointments first.",
+          "pinyin": "tā yòu shuō míng zhè zhǐ shì yí cì zhōu mò tǐ yàn， bìng jiàn yì shí jiān líng huó de dú zhě xiān chá xún gōng zuò rì de yù yuē qíng kuàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l3-g1",
+      "title": "评价 and 评论",
+      "formula": "对某事作出评价 / 发表一条评论",
+      "summary": "评价 asks what judgment you reached according to some criterion. 评论 can mean the comments a reader posts or a longer critical discussion. A useful comment can contain an assessment.",
+      "examples": [
+        {
+          "zh": "我想先了解两个时段的服务情况，再作出评价。",
+          "en": "I want to check service in both time slots before making my assessment.",
+          "pinyin": "wǒ xiǎng xiān liǎo jiě liǎng gè shí duàn de fú wù qíng kuàng， zài zuò chū píng jià。"
+        },
+        {
+          "zh": "文章发表后，读者留下了很多评论。",
+          "en": "Readers left many comments after the article appeared.",
+          "pinyin": "wén zhāng fā biǎo hòu， dú zhě liú xià le hěn duō píng lùn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l3-g2",
+      "title": "Make the criterion explicit",
+      "formula": "从 + aspect + 来看，assessment",
+      "summary": "The aspect after 从 tells the reader exactly which part of the experience the assessment applies to. Follow it with a concrete detail that supports the point.",
+      "examples": [
+        {
+          "zh": "从等候时间来看，周三上午的安排更方便。",
+          "en": "In terms of waiting time, the Wednesday morning arrangement is more convenient.",
+          "pinyin": "cóng děng hòu shí jiān lái kàn， zhōu sān shàng wǔ de ān pái gèng fāng biàn。"
+        },
+        {
+          "zh": "从整体来看，说明很实用，但第一步还不够清楚。",
+          "en": "Overall, the instructions are useful, though the first step still lacks clarity.",
+          "pinyin": "cóng zhěng tǐ lái kàn， shuō míng hěn shí yòng， dàn dì yī bù hái bú gòu qīng chǔ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l3-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Judging from the waiting time, weekday appointments are more convenient.",
+      "tokens": [
+        {
+          "zh": "等候时间",
+          "pinyin": "děng hòu shí jiān"
+        },
+        {
+          "zh": "工作日预约",
+          "pinyin": "gōng zuò rì yù yuē"
+        },
+        {
+          "zh": "从",
+          "pinyin": "cóng"
+        },
+        {
+          "zh": "来看，",
+          "pinyin": "lái kàn，"
+        },
+        {
+          "zh": "更方便。",
+          "pinyin": "gèng fāng biàn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The phrase before the comma makes the criterion explicit."
+    },
+    {
+      "id": "hsk-5-l3-b2",
+      "prompt": "Put the sentence in order.",
+      "english": "A weekend visit can only reflect conditions at that time.",
+      "tokens": [
+        {
+          "zh": "只能",
+          "pinyin": "zhǐ néng"
+        },
+        {
+          "zh": "那个时段的情况。",
+          "pinyin": "nà ge shí duàn de qíng kuàng。"
+        },
+        {
+          "zh": "一次周末的体验",
+          "pinyin": "yí cì zhōu mò de tǐ yàn"
+        },
+        {
+          "zh": "反映",
+          "pinyin": "fǎn yìng"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "只能 narrows the conclusion to the period observed."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l3-ex1",
+      "kind": "fill-blank",
+      "badge": "An assessment by criteria",
+      "prompt": "The team formally assesses the service after collecting records.",
+      "sentenceBefore": "小组根据记录对窗口服务作出",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "评价",
+          "explanation": "作出评价 describes a considered assessment."
+        },
+        {
+          "text": "观点",
+          "explanation": "A viewpoint is usually 提出 or 表达."
+        },
+        {
+          "text": "评论",
+          "explanation": "发表评论 is the conventional collocation when publishing a comment."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l3-ex2",
+      "kind": "listening",
+      "badge": "Find the bottleneck",
+      "prompt": "Which part of the process took longer?",
+      "audioText": "周六我排队等了三十五分钟，到了窗口以后不到五分钟就办完了。",
+      "options": [
+        {
+          "text": "窗口办事",
+          "explanation": "The counter took fewer than five minutes."
+        },
+        {
+          "text": "路上交通",
+          "explanation": "The speaker does not describe travel time."
+        },
+        {
+          "text": "排队等候",
+          "explanation": "The queue took 35 minutes, while the transaction itself was quick."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l3-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Narrow the recommendation",
+      "prompt": "Reply in a way that keeps the writer’s observation in scope.",
+      "speakerLine": "你只去过一次，怎么就说那里每天都要等很久？",
+      "options": [
+        {
+          "text": "我从来没有在那里排过队。",
+          "explanation": "This contradicts the experience being reviewed."
+        },
+        {
+          "text": "你说得对，我会写清楚那是周六下午的情况。",
+          "explanation": "The response narrows the claim to the visit the writer observed."
+        },
+        {
+          "text": "我会把每天改成每周，意思一样。",
+          "explanation": "每周 is still a recurring claim unsupported by a single visit."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write a review that distinguishes waiting time from the time spent at the counter. Include the day, two figures and a recommendation for readers with flexible schedules.",
+    "expectation": "Aim for 70–100 Chinese characters.",
+    "model": "我周六下午去服务中心办理材料，排队三十五分钟，窗口办理却不到五分钟。从等候时间来看，这个时段不太方便。这只是一次周末体验，时间灵活的读者可以先查询工作日的预约情况。",
+    "checklist": [
+      "Give the day and both durations.",
+      "Describe which part of the process caused the delay.",
+      "Make the recommendation fit the scope of the observation."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l3-q1",
+      "prompt": "Which detail most improves the original review?",
+      "options": [
+        {
+          "text": "区分三十五分钟的排队时间和不到五分钟的办理时间。",
+          "explanation": "The two durations reveal the actual point of delay."
+        },
+        {
+          "text": "再重复一次效率太低。",
+          "explanation": "Repeating the judgment does not supply evidence."
+        },
+        {
+          "text": "把中心的名字写得更大。",
+          "explanation": "Presentation alone does not help readers understand the experience."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l3-q2",
+      "prompt": "What does 从等候时间来看 contribute?",
+      "options": [
+        {
+          "text": "它介绍所有人的意见。",
+          "explanation": "It defines a criterion without reporting multiple participants."
+        },
+        {
+          "text": "它表示作者已经放弃评价。",
+          "explanation": "The opinion follows the criterion phrase."
+        },
+        {
+          "text": "它说明接下来的评价按什么标准作出。",
+          "explanation": "The phrase tells readers which aspect supports the assessment."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l3-q3",
+      "prompt": "What can the author conclude about weekday queues?",
+      "options": [
+        {
+          "text": "工作日也至少要等三十五分钟。",
+          "explanation": "The Saturday figure does not establish weekday waits."
+        },
+        {
+          "text": "工作日情况仍需查证。",
+          "explanation": "The author observed a weekend visit only."
+        },
+        {
+          "text": "星期一的排队时间一定最短。",
+          "explanation": "No Monday observation was made."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

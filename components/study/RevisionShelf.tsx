@@ -56,7 +56,7 @@ export function RevisionLevelShelf({ tracks }: { tracks: CourseTrack[] }) {
     const count = `${track.lessons.length} LESSONS`;
     return [track.id, {
       href: revisionTrackPath(track.id),
-      ctaLabel: "Browse lesson notebooks →",
+      ctaLabel: track.id === "elementary-1" ? "Open volume" : `Open ${track.title.replace("Mandario ", "")}`,
       badgeText: count,
       spineTag: track.id === "elementary-1" ? "I" : "HSK",
       captionMeta: count,
@@ -74,7 +74,7 @@ export function RevisionNotebookShelf({ track }: { track: CourseTrack }) {
     book.slug,
     {
       href: `${revisionLibraryPath}/${book.slug}`,
-      ctaLabel: `Open lesson ${book.number} revision →`,
+      ctaLabel: `Open lesson ${book.number}`,
       badgeText: "",
       spineTag: `U${book.unitNumber}`,
       captionMeta: `UNIT ${book.unitNumber} · LESSON ${book.number}`,

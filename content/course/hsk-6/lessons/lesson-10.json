@@ -1,0 +1,510 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 3,
+  "number": 10,
+  "slug": "hsk6-the-terms-of-an-agreement",
+  "title": "The terms of an agreement",
+  "chinese": "协议里的附加条款",
+  "pinyin": "xié yì lǐ de fù jiā tiáo kuǎn",
+  "subtitle": "Read a service agreement and detect which terms still require negotiation.",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 协商, 磋商 and 洽谈.",
+    "Track a main agreement and a conditional annex.",
+    "Summarize the remaining decisions without treating a draft as an executed agreement."
+  ],
+  "words": [
+    {
+      "hanzi": "协商",
+      "pinyin": "xié shāng",
+      "meaning": "consult and negotiate together",
+      "hint": "另行协商",
+      "example": {
+        "zh": "验收时间由双方另行协商。",
+        "en": "Both parties will separately discuss the inspection date.",
+        "pinyin": "yàn shōu shí jiān yóu shuāng fāng lìng xíng xié shāng。"
+      }
+    },
+    {
+      "hanzi": "磋商",
+      "pinyin": "cuō shāng",
+      "meaning": "hold formal consultations",
+      "hint": "进行磋商",
+      "example": {
+        "zh": "两家公司还在就付款条件进行磋商。",
+        "en": "The companies are still holding talks on payment terms.",
+        "pinyin": "liǎng jiā gōng sī hái zài jiù fù kuǎn tiáo jiàn jìn xíng cuō shāng。"
+      }
+    },
+    {
+      "hanzi": "洽谈",
+      "pinyin": "qià tán",
+      "meaning": "discuss potential business",
+      "hint": "洽谈合作",
+      "example": {
+        "zh": "他们周五来洽谈长期合作。",
+        "en": "They’re coming Friday to discuss possible long-term cooperation.",
+        "pinyin": "tā men zhōu wǔ lái qià tán cháng qī hé zuò。"
+      }
+    },
+    {
+      "hanzi": "协议",
+      "pinyin": "xié yì",
+      "meaning": "agreement",
+      "hint": "达成协议",
+      "example": {
+        "zh": "双方终于就供货数量达成协议。",
+        "en": "Both parties finally agreed on the supply volume.",
+        "pinyin": "shuāng fāng zhōng yú jiù gòng huò shù liàng dá chéng xié yì。"
+      }
+    },
+    {
+      "hanzi": "条款",
+      "pinyin": "tiáo kuǎn",
+      "meaning": "clause; term",
+      "hint": "付款条款",
+      "example": {
+        "zh": "草案的付款条款还需要修改。",
+        "en": "The payment terms in the draft still need changing.",
+        "pinyin": "cǎo àn de fù kuǎn tiáo kuǎn hái xū yào xiū gǎi。"
+      }
+    },
+    {
+      "hanzi": "附加",
+      "pinyin": "fù jiā",
+      "meaning": "add on; additional",
+      "hint": "附加条件",
+      "example": {
+        "zh": "供货方提出一项附加条件。",
+        "en": "The supplier proposed an additional condition.",
+        "pinyin": "gòng huò fāng tí chū yí xiàng fù jiā tiáo jiàn。"
+      }
+    },
+    {
+      "hanzi": "附件",
+      "pinyin": "fù jiàn",
+      "meaning": "annex; attachment",
+      "hint": "协议附件",
+      "example": {
+        "zh": "雨天的安排见协议附件。",
+        "en": "See the agreement’s annex for wet-weather arrangements.",
+        "pinyin": "yǔ tiān de ān pái jiàn xié yì fù jiàn。"
+      }
+    },
+    {
+      "hanzi": "签署",
+      "pinyin": "qiān shǔ",
+      "meaning": "sign formally",
+      "hint": "签署文件",
+      "example": {
+        "zh": "等附件确认后再签署文件。",
+        "en": "Sign after the annex has been confirmed.",
+        "pinyin": "děng fù jiàn què rèn hòu zài qiān shǔ wén jiàn。"
+      }
+    },
+    {
+      "hanzi": "生效",
+      "pinyin": "shēng xiào",
+      "meaning": "take effect",
+      "hint": "正式生效",
+      "example": {
+        "zh": "补充条款自双方签字之日起生效。",
+        "en": "The additional terms take effect when both parties sign.",
+        "pinyin": "bǔ chōng tiáo kuǎn zì shuāng fāng qiān zì zhī rì qǐ shēng xiào。"
+      }
+    },
+    {
+      "hanzi": "履行",
+      "pinyin": "lǚ xíng",
+      "meaning": "fulfil",
+      "hint": "履行约定",
+      "example": {
+        "zh": "请按约定时间履行交货义务。",
+        "en": "Deliver by the agreed time.",
+        "pinyin": "qǐng àn yuē dìng shí jiān lǚ xíng jiāo huò yì wù。"
+      }
+    },
+    {
+      "hanzi": "违约",
+      "pinyin": "wéi yuē",
+      "meaning": "breach a contract",
+      "hint": "追究违约责任",
+      "example": {
+        "zh": "合同已说明迟交时的违约责任。",
+        "en": "The contract specifies liability for late delivery.",
+        "pinyin": "hé tong yǐ shuō míng chí jiāo shí de wéi yuē zé rèn。"
+      }
+    },
+    {
+      "hanzi": "让步",
+      "pinyin": "ràng bù",
+      "meaning": "make a concession",
+      "hint": "适当让步",
+      "example": {
+        "zh": "供货方同意在交货日期上作出让步。",
+        "en": "The supplier agreed to make a concession on the delivery date.",
+        "pinyin": "gòng huò fāng tóng yì zài jiāo huò rì qī shàng zuò chū ràng bù。"
+      }
+    },
+    {
+      "hanzi": "争议",
+      "pinyin": "zhēng yì",
+      "meaning": "dispute",
+      "hint": "解决争议",
+      "example": {
+        "zh": "双方希望通过协商解决争议。",
+        "en": "Both parties hope to resolve the dispute through discussion.",
+        "pinyin": "shuāng fāng xī wàng tōng guò xié shāng jiě jué zhēng yì。"
+      }
+    },
+    {
+      "hanzi": "界定",
+      "pinyin": "jiè dìng",
+      "meaning": "define the bounds of",
+      "hint": "界定责任",
+      "example": {
+        "zh": "起草人需要界定通知晚到时的责任。",
+        "en": "The drafter needs to define liability for late notification.",
+        "pinyin": "qǐ cǎo rén xū yào jiè dìng tōng zhī wǎn dào shí de zé rèn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a service agreement and detect which terms still require negotiation.",
+      "lines": [
+        {
+          "chinese": "合作方式和数量都谈妥了，今天可以签吗？",
+          "english": "The cooperation model and quantity are settled. Can we sign today?",
+          "pinyin": "hé zuò fāng shì hé shù liàng dōu tán tuǒ le， jīn tiān kě yǐ qiān ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "还不行。附件里的雨天交货条件仍在磋商。",
+          "english": "Not yet. Wet-weather delivery conditions in the annex are still under negotiation.",
+          "pinyin": "hái bù xíng。 fù jiàn lǐ de yǔ tiān jiāo huò tiáo jiàn réng zài cuō shāng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "主协议已经列出日期，为什么还要写例外？",
+          "english": "The main agreement lists the date. Why include an exception?",
+          "pinyin": "zhǔ xié yì yǐ jīng liè chū rì qī， wèi shén me hái yào xiě lì wài？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果场地关闭，我们得知道谁通知、怎么确定新的日期。",
+          "english": "If the site closes, we need to know who gives notice and how to set a new date.",
+          "pinyin": "rú guǒ chǎng dì guān bì， wǒ men dé zhī dào shuí tōng zhī、 zěn me què dìng xīn de rì qī。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那先请供货方确认最晚的通知时间。",
+          "english": "Let’s ask the supplier to confirm the latest notice time.",
+          "pinyin": "nà xiān qǐng gòng huò fāng què rèn zuì wǎn de tōng zhī shí jiān。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我会写进附件。双方确认这项条款以后再签。",
+          "english": "I’ll put it in the annex. We’ll sign after both parties confirm the clause.",
+          "pinyin": "wǒ huì xiě jìn fù jiàn。 shuāng fāng què rèn zhè xiàng tiáo kuǎn yǐ hòu zài qiān。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Agreement in principle, a clause still open",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "会务方与供货商就桌椅数量和正常交货时间达成一致。主协议草案原来写着周五早上交货，但场地方可能因暴雨而临时关闭。供货商提出在附件中加入例外，允许在获得通知后改期。",
+          "english": "The event organizer and supplier agreed on how many tables and chairs were needed and the normal delivery time. The draft called for a Friday morning delivery, but heavy rain might close the venue. The supplier proposed an annex allowing rescheduling after a closure notice.",
+          "pinyin": "huì wù fāng yǔ gòng huò shāng jiù zhuō yǐ shù liàng hé zhèng cháng jiāo huò shí jiān dá chéng yí zhì。 zhǔ xié yì cǎo àn yuán lái xiě zhe zhōu wǔ zǎo shàng jiāo huò， dàn chǎng dì fāng kě néng yīn bào yǔ ér lín shí guān bì。 gòng huò shāng tí chū zài fù jiàn zhōng jiā rù lì wài， yǔn xǔ zài huò dé tōng zhī hòu gǎi qī。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "双方同意原则上应有备选日期，却对通知时限和额外运输费尚未达成协议。会务方决定先要求场地提供关闭通知的流程，再同供货商磋商。附件签署之前，草案中的例外方案并未生效。",
+          "english": "Both sides agreed in principle to set a backup date, but had not settled the notice deadline or additional transport charges. The organizer decided to get the venue’s closure procedure before resuming talks. The proposed exception would not take effect until the annex was signed.",
+          "pinyin": "shuāng fāng tóng yì yuán zé shàng yìng yǒu bèi xuǎn rì qī， què duì tōng zhī shí xiàn hé é wài yùn shū fèi shàng wèi dá chéng xié yì。 huì wù fāng jué dìng xiān yāo qiú chǎng dì tí gōng guān bì tōng zhī de liú chéng， zài tóng gòng huò shāng cuō shāng。 fù jiàn qiān shǔ zhī qián， cǎo àn zhōng de lì wài fāng àn bìng wèi shēng xiào。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l10-g1",
+      "title": "协商、磋商 and 洽谈",
+      "formula": "协商处理问题 / 就条款磋商 / 洽谈合作",
+      "summary": "协商 stresses seeking an arrangement together. 磋商 fits formal talks over specific positions. 洽谈 often concerns exploring a commercial relationship.",
+      "examples": [
+        {
+          "zh": "验收时间由双方另行协商。",
+          "en": "Both parties will separately discuss the inspection date.",
+          "pinyin": "yàn shōu shí jiān yóu shuāng fāng lìng xíng xié shāng。"
+        },
+        {
+          "zh": "两家公司还在就付款条件进行磋商。",
+          "en": "The companies are still holding talks on payment terms.",
+          "pinyin": "liǎng jiā gōng sī hái zài jiù fù kuǎn tiáo jiàn jìn xíng cuō shāng。"
+        },
+        {
+          "zh": "他们周五来洽谈长期合作。",
+          "en": "They’re coming Friday to discuss possible long-term cooperation.",
+          "pinyin": "tā men zhōu wǔ lái qià tán cháng qī hé zuò。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l10-g2",
+      "title": "Draft versus effective term",
+      "formula": "等…以后再签署 / 自…起生效",
+      "summary": "签署 is the act of signing. 生效 identifies when the arrangement actually begins to apply, which a mutually approved clause can specify.",
+      "examples": [
+        {
+          "zh": "等附件确认后再签署文件。",
+          "en": "Sign after the annex has been confirmed.",
+          "pinyin": "děng fù jiàn què rèn hòu zài qiān shǔ wén jiàn。"
+        },
+        {
+          "zh": "补充条款自双方签字之日起生效。",
+          "en": "The additional terms take effect when both parties sign.",
+          "pinyin": "bǔ chōng tiáo kuǎn zì shuāng fāng qiān zì zhī rì qǐ shēng xiào。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l10-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Sign the documents only after the annex has been confirmed.",
+      "tokens": [
+        {
+          "zh": "附件确认后，",
+          "pinyin": "fù jiàn què rèn hòu，"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "等",
+          "pinyin": "děng"
+        },
+        {
+          "zh": "双方",
+          "pinyin": "shuāng fāng"
+        },
+        {
+          "zh": "签署文件。",
+          "pinyin": "qiān shǔ wén jiàn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The sequence keeps signing dependent on annex agreement."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l10-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the term for an agreement starting to apply.",
+      "sentenceBefore": "这一附加条款经双方签字后正式",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "洽谈",
+          "explanation": "洽谈 describes discussion."
+        },
+        {
+          "text": "违约",
+          "explanation": "违约 means breach an active contract."
+        },
+        {
+          "text": "生效",
+          "explanation": "The clause starts to apply."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l10-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which two parts of the exception are unresolved?",
+      "audioText": "备用日期可以商量，但通知时限和额外的运输费用还没有谈妥。",
+      "options": [
+        {
+          "text": "会场的桌椅颜色和摆放方式",
+          "explanation": "These are not discussed."
+        },
+        {
+          "text": "通知时限和额外运输费",
+          "explanation": "These are the two remaining terms."
+        },
+        {
+          "text": "桌椅数量和正常运送时间",
+          "explanation": "The main agreement already covered them."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l10-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Confirm what has been agreed without assuming the draft is in force.",
+      "speakerLine": "你们已经谈好大部分条件，雨天方案也能执行了吧？",
+      "options": [
+        {
+          "text": "数量和通常的日期已谈妥，但雨天例外仍需双方签署。",
+          "explanation": "It distinguishes main terms from the unfinished annex."
+        },
+        {
+          "text": "可以，草案发过来就有约束力。",
+          "explanation": "The text says the annex needs signature."
+        },
+        {
+          "text": "不能，因为双方没有在任何事项上达成一致。",
+          "explanation": "The main terms were settled."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the main agreement, the reason for adding an exception, and the two unsettled terms. State the annex’s status.",
+    "expectation": "Aim for 95–150 Chinese characters.",
+    "model": "会务方与供货商已谈妥桌椅数量和通常的交货时间。由于暴雨可能导致场地关闭，双方计划在附件中约定备用日期，但尚未就通知时限和额外运输费用达成一致。会务方将先了解场地的通知流程，再与供货商磋商。附件签署前，例外方案尚未生效。",
+    "checklist": [
+      "Preserve the terms settled in the main draft.",
+      "Name both open issues in the annex.",
+      "Separate discussion from the date the clause takes effect."
+    ],
+    "source": "会务方与供货商就桌椅数量和正常交货时间达成一致。主协议草案原来写着周五早上交货，但场地方可能因暴雨而临时关闭。供货商提出在附件中加入例外，允许在获得通知后改期。\n\n双方同意原则上应有备选日期，却对通知时限和额外运输费尚未达成协议。会务方决定先要求场地提供关闭通知的流程，再同供货商磋商。附件签署之前，草案中的例外方案并未生效。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l10-q1",
+      "prompt": "What caused the need for an annex?",
+      "options": [
+        {
+          "text": "会务方不再需要桌椅。",
+          "explanation": "Quantity had already been agreed."
+        },
+        {
+          "text": "供货商没有收到主协议草案。",
+          "explanation": "The issue was an unforeseen closure."
+        },
+        {
+          "text": "暴雨可能使场地临时关闭。",
+          "explanation": "This prompted a conditional delivery exception."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l10-q2",
+      "prompt": "Which work will the organizer do before resuming talks?",
+      "options": [
+        {
+          "text": "删除关于备用日期的讨论。",
+          "explanation": "Both sides agreed backup planning was useful."
+        },
+        {
+          "text": "向场地方了解关闭通知的流程。",
+          "explanation": "That information determines a practical deadline."
+        },
+        {
+          "text": "先安排额外付款。",
+          "explanation": "The extra charge is unresolved."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l10-q3",
+      "prompt": "What should the summary say about the draft’s status?",
+      "options": [
+        {
+          "text": "附件未签署，例外方案还未生效。",
+          "explanation": "The trigger in the passage is still outstanding."
+        },
+        {
+          "text": "例外条款已自动执行。",
+          "explanation": "The draft does not establish this."
+        },
+        {
+          "text": "主协议已经宣布作废。",
+          "explanation": "No cancellation was reported."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

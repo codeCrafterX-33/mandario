@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 6,
+  "number": 21,
+  "slug": "hsk6-the-scope-of-a-recommendation",
+  "title": "The scope of a recommendation",
+  "chinese": "建议适用于哪些人",
+  "pinyin": "jiàn yì shì yòng yú nǎ xiē rén",
+  "subtitle": "Read how a recommendation was tested and decide what evidence would support extending it.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 适用、普及 and 推广.",
+    "Identify which people or situations a finding covers.",
+    "Summarize an expansion plan without generalizing beyond the evidence."
+  ],
+  "words": [
+    {
+      "hanzi": "适用",
+      "pinyin": "shì yòng",
+      "meaning": "apply; be suitable for",
+      "hint": "适用范围",
+      "example": {
+        "zh": "请在通知里说明这一办法适用于哪些人。",
+        "en": "State in the notice who this procedure applies to.",
+        "pinyin": "qǐng zài tōng zhī lǐ shuō míng zhè yí bàn fǎ shì yòng yú nǎ xiē rén。"
+      }
+    },
+    {
+      "hanzi": "普及",
+      "pinyin": "pǔ jí",
+      "meaning": "make widely available or understood",
+      "hint": "普及知识",
+      "example": {
+        "zh": "图书馆希望通过讲座普及急救知识。",
+        "en": "The library hopes to spread public knowledge of first aid through talks.",
+        "pinyin": "tú shū guǎn xī wàng tōng guò jiǎng zuò pǔ jí jí jiù zhī shi。"
+      }
+    },
+    {
+      "hanzi": "推广",
+      "pinyin": "tuī guǎng",
+      "meaning": "promote; roll out more widely",
+      "hint": "推广方案",
+      "example": {
+        "zh": "试点达到要求后，管理方才会在其他地方推广。",
+        "en": "Management will roll it out elsewhere only if the pilot meets requirements.",
+        "pinyin": "shì diǎn dá dào yāo qiú hòu， guǎn lǐ fāng cái huì zài qí tā dì fāng tuī guǎng。"
+      }
+    },
+    {
+      "hanzi": "纳入",
+      "pinyin": "nà rù",
+      "meaning": "include in a program or scope",
+      "hint": "纳入范围",
+      "example": {
+        "zh": "这一轮没有把外地居民纳入范围。",
+        "en": "This round did not include residents from elsewhere.",
+        "pinyin": "zhè yì lún méi yǒu bǎ wài dì jū mín nà rù fàn wéi。"
+      }
+    },
+    {
+      "hanzi": "局限",
+      "pinyin": "jú xiàn",
+      "meaning": "limitation",
+      "hint": "样本局限",
+      "example": {
+        "zh": "报名方式是这项试验的一处局限。",
+        "en": "The way volunteers enrolled was one limitation of the trial.",
+        "pinyin": "bào míng fāng shì shì zhè xiàng shì yàn de yí chù jú xiàn。"
+      }
+    },
+    {
+      "hanzi": "覆盖",
+      "pinyin": "fù gài",
+      "meaning": "cover; reach",
+      "hint": "覆盖人群",
+      "example": {
+        "zh": "线上活动很难覆盖不常用手机的人。",
+        "en": "Online events may not reach people who rarely use mobile phones.",
+        "pinyin": "xiàn shàng huó dòng hěn nán fù gài bù cháng yòng shǒu jī de rén。"
+      }
+    },
+    {
+      "hanzi": "筛选",
+      "pinyin": "shāi xuǎn",
+      "meaning": "screen; select by criteria",
+      "hint": "筛选报名者",
+      "example": {
+        "zh": "研究组按事先公布的条件筛选报名者。",
+        "en": "The researchers screened applicants against published criteria.",
+        "pinyin": "yán jiū zǔ àn shì xiān gōng bù de tiáo jiàn shāi xuǎn bào míng zhě。"
+      }
+    },
+    {
+      "hanzi": "成效",
+      "pinyin": "chéng xiào",
+      "meaning": "effective result",
+      "hint": "衡量成效",
+      "example": {
+        "zh": "到课率只是衡量培训成效的一个方面。",
+        "en": "Attendance is only one measure of training effectiveness.",
+        "pinyin": "dào kè lǜ zhǐ shì héng liáng péi xùn chéng xiào de yí gè fāng miàn。"
+      }
+    },
+    {
+      "hanzi": "反馈",
+      "pinyin": "fǎn kuì",
+      "meaning": "feedback; report back",
+      "hint": "收集反馈",
+      "example": {
+        "zh": "负责人会在结课后收集参加者的反馈。",
+        "en": "The coordinator will collect feedback after the course ends.",
+        "pinyin": "fù zé rén huì zài jié kè hòu shōu jí cān jiā zhě de fǎn kuì。"
+      }
+    },
+    {
+      "hanzi": "评估",
+      "pinyin": "píng gū",
+      "meaning": "evaluate",
+      "hint": "重新评估",
+      "example": {
+        "zh": "扩大项目以前，还要重新评估场地是否足够。",
+        "en": "Before expanding, reassess whether there is enough space.",
+        "pinyin": "kuò dà xiàng mù yǐ qián， hái yào chóng xīn píng gū chǎng dì shì fǒu zú gòu。"
+      }
+    },
+    {
+      "hanzi": "试点",
+      "pinyin": "shì diǎn",
+      "meaning": "limited pilot",
+      "hint": "开展试点",
+      "example": {
+        "zh": "中心先在两个社区开展试点。",
+        "en": "The center started with a pilot in two communities.",
+        "pinyin": "zhōng xīn xiān zài liǎng gè shè qū kāi zhǎn shì diǎn。"
+      }
+    },
+    {
+      "hanzi": "调节",
+      "pinyin": "tiáo jié",
+      "meaning": "regulate; adjust",
+      "hint": "调节时间",
+      "example": {
+        "zh": "如果工作时间有冲突，可以另外调节上课时段。",
+        "en": "Where work conflicts, arrange a different class time.",
+        "pinyin": "rú guǒ gōng zuò shí jiān yǒu chōng tū， kě yǐ lìng wài diào jié shàng kè shí duàn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read how a recommendation was tested and decide what evidence would support extending it.",
+      "lines": [
+        {
+          "chinese": "线上讲座到课率九成，可以下个月在全市推广吗？",
+          "english": "Ninety percent attended the online workshops. Can we roll them out citywide next month?",
+          "pinyin": "xiàn shàng jiǎng zuò dào kè lǜ jiǔ chéng， kě yǐ xià gè yuè zài quán shì tuī guǎng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "报名者本来就习惯上网，先别把这个数字当成全市结果。",
+          "english": "Registrants were comfortable online. Don’t treat the figure as citywide.",
+          "pinyin": "bào míng zhě běn lái jiù xí guàn shàng wǎng， xiān bié bǎ zhè ge shù zì dàng chéng quán shì jié guǒ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那哪些人不在试点范围里？",
+          "english": "Who was outside the pilot’s scope?",
+          "pinyin": "nà nǎ xiē rén bú zài shì diǎn fàn wéi lǐ？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不常上网的居民，还有夜班时间冲突的人。",
+          "english": "Residents who rarely use the internet and workers with night shifts.",
+          "pinyin": "bù cháng shàng wǎng de jū mín， hái yǒu yè bān shí jiān chōng tū de rén。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "可以加几个线下时段，再比较到课和反馈。",
+          "english": "We could add in-person slots and compare attendance and feedback.",
+          "pinyin": "kě yǐ jiā jǐ gè xiàn xià shí duàn， zài bǐ jiào dào kè hé fǎn kuì。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对，先确认新安排能覆盖这些人，再决定扩展范围。",
+          "english": "Right. Check who the new arrangement reaches before expanding.",
+          "pinyin": "duì， xiān què rèn xīn ān pái néng fù gài zhè xiē rén， zài jué dìng kuò zhǎn fàn wéi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Knowing who the pilot reached",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区图书馆试办免费的线上讲座，报名者中约九成参加。有同事据此建议把同一形式推广到全市。复核人员发现，报名通知只在线上发布，试点时间是工作日下午。不常上网者和白天无法离岗的人很少进入样本。",
+          "english": "A community library piloted free online workshops. About 90 percent of registrants attended, and a staff member suggested a citywide rollout. Reviewers found that notices were only published online and the pilot ran on weekday afternoons; people without regular internet use or freedom to leave work during the day rarely entered the sample.",
+          "pinyin": "shè qū tú shū guǎn shì bàn miǎn fèi de xiàn shàng jiǎng zuò， bào míng zhě zhōng yuē jiǔ chéng cān jiā。 yǒu tóng shì jù cǐ jiàn yì bǎ tóng yì xíng shì tuī guǎng dào quán shì。 fù hé rén yuán fā xiàn， bào míng tōng zhī zhī zài xiàn shàng fā bù， shì diǎn shí jiān shì gōng zuò rì xià wǔ。 bù cháng shàng wǎng zhě hé bái tiān wú fǎ lí gǎng de rén hěn shǎo jìn rù yàng běn。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "图书馆因此没有立即推广，而是向两个社区增加电话报名、晚间线下讲座，并分别比较到课率和学习反馈。它保留原有线上讲座，同时说明已有成效只适用于试点参与者，能否扩大仍取决于下一轮资料。",
+          "english": "The library delayed the wider rollout and added telephone registration and evening in-person sessions in two communities. It will compare attendance and learning feedback for each arrangement. It kept the original online sessions and said the existing result applied to the pilot participants, with any expansion dependent on further evidence.",
+          "pinyin": "tú shū guǎn yīn cǐ méi yǒu lì jí tuī guǎng， ér shì xiàng liǎng gè shè qū zēng jiā diàn huà bào míng、 wǎn jiān xiàn xià jiǎng zuò， bìng fēn bié bǐ jiào dào kè lǜ hé xué xí fǎn kuì。 tā bǎo liú yuán yǒu xiàn shàng jiǎng zuò， tóng shí shuō míng yǐ yǒu chéng xiào zhī shì yòng yú shì diǎn cān yù zhě， néng fǒu kuò dà réng qǔ jué yú xià yì lún zī liào。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l21-g1",
+      "title": "适用、普及 and 推广",
+      "formula": "适用于某群体 / 普及知识 / 推广办法",
+      "summary": "适用 describes the scope in which an approach works. 普及 stresses broad access or understanding. 推广 is taking an approach to more sites or users.",
+      "examples": [
+        {
+          "zh": "请在通知里说明这一办法适用于哪些人。",
+          "en": "State in the notice who this procedure applies to.",
+          "pinyin": "qǐng zài tōng zhī lǐ shuō míng zhè yí bàn fǎ shì yòng yú nǎ xiē rén。"
+        },
+        {
+          "zh": "图书馆希望通过讲座普及急救知识。",
+          "en": "The library hopes to spread public knowledge of first aid through talks.",
+          "pinyin": "tú shū guǎn xī wàng tōng guò jiǎng zuò pǔ jí jí jiù zhī shi。"
+        },
+        {
+          "zh": "试点达到要求后，管理方才会在其他地方推广。",
+          "en": "Management will roll it out elsewhere only if the pilot meets requirements.",
+          "pinyin": "shì diǎn dá dào yāo qiú hòu， guǎn lǐ fāng cái huì zài qí tā dì fāng tuī guǎng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l21-g2",
+      "title": "Qualify a result by participation",
+      "formula": "仅适用于 + group / 仍取决于 + evidence",
+      "summary": "Name the group the evidence covers. State what must still be measured before extending it.",
+      "examples": [
+        {
+          "zh": "图书馆因此没有立即推广，而是向两个社区增加电话报名、晚间线下讲座，并分别比较到课率和学习反馈。它保留原有线上讲座，同时说明已有成效只适用于试点参与者，能否扩大仍取决于下一轮资料。",
+          "en": "The library delayed the wider rollout and added telephone registration and evening in-person sessions in two communities. It will compare attendance and learning feedback for each arrangement. It kept the original online sessions and said the existing result applied to the pilot participants, with any expansion dependent on further evidence.",
+          "pinyin": "tú shū guǎn yīn cǐ méi yǒu lì jí tuī guǎng， ér shì xiàng liǎng gè shè qū zēng jiā diàn huà bào míng、 wǎn jiān xiàn xià jiǎng zuò， bìng fēn bié bǐ jiào dào kè lǜ hé xué xí fǎn kuì。 tā bǎo liú yuán yǒu xiàn shàng jiǎng zuò， tóng shí shuō míng yǐ yǒu chéng xiào zhī shì yòng yú shì diǎn cān yù zhě， néng fǒu kuò dà réng qǔ jué yú xià yì lún zī liào。"
+        },
+        {
+          "zh": "对，先确认新安排能覆盖这些人，再决定扩展范围。",
+          "en": "Right. Check who the new arrangement reaches before expanding.",
+          "pinyin": "duì， xiān què rèn xīn ān pái néng fù gài zhè xiē rén， zài jué dìng kuò zhǎn fàn wéi。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l21-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Check whether the new arrangement reaches these people before deciding how far to extend it.",
+      "tokens": [
+        {
+          "zh": "确认新安排能覆盖这些人，",
+          "pinyin": "què rèn xīn ān pái néng fù gài zhè xiē rén，"
+        },
+        {
+          "zh": "决定",
+          "pinyin": "jué dìng"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "扩展范围。",
+          "pinyin": "kuò zhǎn fàn wéi。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "先…再… places validation before expansion."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l21-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name the scope to which the findings apply.",
+      "sentenceBefore": "这一结论只",
+      "sentenceAfter": "于已经参加试点的居民。",
+      "options": [
+        {
+          "text": "适用",
+          "explanation": "It states who the result covers."
+        },
+        {
+          "text": "推广",
+          "explanation": "It describes spreading an approach."
+        },
+        {
+          "text": "普及",
+          "explanation": "It describes wider access or understanding."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l21-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Who was unlikely to enter the pilot sample?",
+      "audioText": "线上报名，讲座安排在工作日下午。这些条件限制了不常上网者和白天不能离岗的人。",
+      "options": [
+        {
+          "text": "所有已经完成线上报名的人",
+          "explanation": "Those residents were more able to enter the pilot."
+        },
+        {
+          "text": "只在晚上能使用电脑的管理人员",
+          "explanation": "These are not the two groups identified."
+        },
+        {
+          "text": "不常上网者和白天不能离岗的人",
+          "explanation": "Both barriers are stated."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l21-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain what to do before extending the recommendation.",
+      "speakerLine": "到课率高了，所有社区该照搬原来的安排吗？",
+      "options": [
+        {
+          "text": "不用再了解其他社区的情况。",
+          "explanation": "The finding applies to the initial group."
+        },
+        {
+          "text": "先增加电话报名和晚间场次，再观察是否覆盖原来参与较少的人。",
+          "explanation": "It addresses participation barriers and checks the effect."
+        },
+        {
+          "text": "应该，报名者代表每个社区的人。",
+          "explanation": "Self-selection limits representativeness."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize why the initial attendance result had limited scope. Describe both changes to the next trial and what comparison will guide expansion.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "图书馆线上讲座的报名者约九成出席，但通知只在网上发布，时间又在工作日下午，不常上网和白天不能离岗者很少参加。图书馆暂缓全市推广，在两个社区增加电话报名和晚间线下场次。下一轮将分别比较到课率和学习反馈，再判断哪些人适用以及能否扩大。",
+    "checklist": [
+      "Identify two participation barriers.",
+      "Preserve both adaptations.",
+      "Keep the general recommendation dependent on more evidence."
+    ],
+    "source": "社区图书馆试办免费的线上讲座，报名者中约九成参加。有同事据此建议把同一形式推广到全市。复核人员发现，报名通知只在线上发布，试点时间是工作日下午。不常上网者和白天无法离岗的人很少进入样本。\n\n图书馆因此没有立即推广，而是向两个社区增加电话报名、晚间线下讲座，并分别比较到课率和学习反馈。它保留原有线上讲座，同时说明已有成效只适用于试点参与者，能否扩大仍取决于下一轮资料。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l21-q1",
+      "prompt": "What explains the underrepresentation?",
+      "options": [
+        {
+          "text": "报名只在线上，活动在工作日下午。",
+          "explanation": "Both recruitment and timing shaped who took part."
+        },
+        {
+          "text": "活动没有任何时间安排。",
+          "explanation": "It had a specific time slot."
+        },
+        {
+          "text": "所有老人都拒绝学习。",
+          "explanation": "The passage does not establish people’s motives."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l21-q2",
+      "prompt": "What did the library add?",
+      "options": [
+        {
+          "text": "只允许网上注册。",
+          "explanation": "Telephone registration was added."
+        },
+        {
+          "text": "取消原有所有线上讲座。",
+          "explanation": "The original sessions continued."
+        },
+        {
+          "text": "电话报名和晚间线下讲座。",
+          "explanation": "The new options address access and schedule barriers."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l21-q3",
+      "prompt": "What will the next round compare?",
+      "options": [
+        {
+          "text": "只看参加人数最多的一组。",
+          "explanation": "The comparison covers the different arrangements."
+        },
+        {
+          "text": "分别比较到课率和学习反馈。",
+          "explanation": "The team wants both participation and feedback."
+        },
+        {
+          "text": "只比较海报的颜色。",
+          "explanation": "That does not test the program’s reach or results."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

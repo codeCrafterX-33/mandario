@@ -1,0 +1,499 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 3,
+  "number": 9,
+  "slug": "hsk5-what-a-price-includes",
+  "title": "What a price includes",
+  "chinese": "报价里包括什么",
+  "pinyin": "bào jià lǐ bāo kuò shén me",
+  "subtitle": "Compare two repair quotes before you agree to a price.",
+  "minutes": 40,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 包括 from 包含.",
+    "Read how a charge is calculated and which terms govern it.",
+    "Ask for a complete quote with exceptions in writing."
+  ],
+  "words": [
+    {
+      "hanzi": "报价",
+      "pinyin": "bào jià",
+      "meaning": "quote a price; quotation",
+      "hint": "书面报价",
+      "example": {
+        "zh": "维修店发来了一份书面报价。",
+        "en": "The repair shop sent a written quotation.",
+        "pinyin": "wéi xiū diàn fā lái le yí fèn shū miàn bào jià。"
+      }
+    },
+    {
+      "hanzi": "包括",
+      "pinyin": "bāo kuò",
+      "meaning": "include as part of a set",
+      "hint": "报价包括人工费",
+      "example": {
+        "zh": "报价包括人工费和两个零件。",
+        "en": "The quote includes labor and two parts.",
+        "pinyin": "bào jià bāo kuò rén gōng fèi hé liǎng gè líng jiàn。"
+      }
+    },
+    {
+      "hanzi": "包含",
+      "pinyin": "bāo hán",
+      "meaning": "contain as part of a whole",
+      "hint": "包含额外费用",
+      "example": {
+        "zh": "这份报价已经包含上门费。",
+        "en": "This quote already contains the call-out charge.",
+        "pinyin": "zhè fèn bào jià yǐ jīng bāo hán shàng mén fèi。"
+      }
+    },
+    {
+      "hanzi": "按照",
+      "pinyin": "àn zhào",
+      "meaning": "according to; in accordance with",
+      "hint": "按照合同",
+      "example": {
+        "zh": "按照合同，店里更换零件前须征得同意。",
+        "en": "Under the contract, the shop must get permission before replacing parts.",
+        "pinyin": "àn zhào hé tong， diàn lǐ gēng huàn líng jiàn qián xū zhēng dé tóng yì。"
+      }
+    },
+    {
+      "hanzi": "按",
+      "pinyin": "àn",
+      "meaning": "by a basis or unit",
+      "hint": "按小时收费",
+      "example": {
+        "zh": "上门安装按小时收费。",
+        "en": "Home installation is billed by the hour.",
+        "pinyin": "shàng mén ān zhuāng àn xiǎo shí shōu fèi。"
+      }
+    },
+    {
+      "hanzi": "零件",
+      "pinyin": "líng jiàn",
+      "meaning": "component; spare part",
+      "hint": "更换零件",
+      "example": {
+        "zh": "旧机器的零件还买得到。",
+        "en": "Parts for the old machine are still available.",
+        "pinyin": "jiù jī qì de líng jiàn hái mǎi dé dào。"
+      }
+    },
+    {
+      "hanzi": "费用",
+      "pinyin": "fèi yòng",
+      "meaning": "charge; expense",
+      "hint": "额外费用",
+      "example": {
+        "zh": "如果要改尺寸，可能会产生额外费用。",
+        "en": "Resizing may incur an extra charge.",
+        "pinyin": "rú guǒ yào gǎi chǐ cùn， kě néng huì chǎn shēng é wài fèi yòng。"
+      }
+    },
+    {
+      "hanzi": "产品",
+      "pinyin": "chǎn pǐn",
+      "meaning": "product",
+      "hint": "产品编号",
+      "example": {
+        "zh": "请把产品编号写在维修单上。",
+        "en": "Write the product number on the repair slip.",
+        "pinyin": "qǐng bǎ chǎn pǐn biān hào xiě zài wéi xiū dān shàng。"
+      }
+    },
+    {
+      "hanzi": "计算",
+      "pinyin": "jì suàn",
+      "meaning": "calculate",
+      "hint": "计算总价",
+      "example": {
+        "zh": "请分开计算人工和材料的价格。",
+        "en": "Calculate labor and materials separately.",
+        "pinyin": "qǐng fēn kāi jì suàn rén gōng hé cái liào de jià gé。"
+      }
+    },
+    {
+      "hanzi": "价格",
+      "pinyin": "jià gé",
+      "meaning": "price",
+      "hint": "核对价格",
+      "example": {
+        "zh": "她把单价和总价格都核对了一遍。",
+        "en": "She checked both the unit price and the total.",
+        "pinyin": "tā bǎ dān jià hé zǒng jià gé dōu hé duì le yí biàn。"
+      }
+    },
+    {
+      "hanzi": "项目",
+      "pinyin": "xiàng mù",
+      "meaning": "line item; project",
+      "hint": "收费项目",
+      "example": {
+        "zh": "报价上没有写清楚收费项目。",
+        "en": "The quote did not specify the individual charges.",
+        "pinyin": "bào jià shàng méi yǒu xiě qīng chǔ shōu fèi xiàng mù。"
+      }
+    },
+    {
+      "hanzi": "损坏",
+      "pinyin": "sǔn huài",
+      "meaning": "damage; become damaged",
+      "hint": "运输损坏",
+      "example": {
+        "zh": "运输途中损坏的部件应先拍照。",
+        "en": "Photograph any parts damaged in transit first.",
+        "pinyin": "yùn shū tú zhōng sǔn huài de bù jiàn yìng xiān pāi zhào。"
+      }
+    },
+    {
+      "hanzi": "维修",
+      "pinyin": "wéi xiū",
+      "meaning": "maintain or repair",
+      "hint": "维修记录",
+      "example": {
+        "zh": "他先查看了前两次的维修记录。",
+        "en": "He checked the previous two repair records first.",
+        "pinyin": "tā xiān chá kàn le qián liǎng cì de wéi xiū jì lù。"
+      }
+    },
+    {
+      "hanzi": "便宜",
+      "pinyin": "pián yi",
+      "meaning": "inexpensive",
+      "hint": "更便宜",
+      "example": {
+        "zh": "最便宜的方案不一定包括安装。",
+        "en": "The cheapest option does not necessarily include installation.",
+        "pinyin": "zuì pián yi de fāng àn bù yí dìng bāo kuò ān zhuāng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare two repair quotes before you agree to a price.",
+      "lines": [
+        {
+          "chinese": "这个价格包括上门检查吗？",
+          "english": "Does this price include the site visit?",
+          "pinyin": "zhè ge jià gé bāo kuò shàng mén jiǎn chá ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "包括检查，但更换零件要另算。",
+          "english": "It covers inspection, but replacement parts cost extra.",
+          "pinyin": "bāo kuò jiǎn chá， dàn gēng huàn líng jiàn yào lìng suàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "人工费按小时还是按次收？",
+          "english": "Is labor billed by the hour or by the visit?",
+          "pinyin": "rén gōng fèi àn xiǎo shí hái shì àn cì shōu？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "按照报价单，每次检查收一百元，维修人工按小时计算。",
+          "english": "Under the written quote, a visit costs 100 yuan and repair labor is billed by the hour.",
+          "pinyin": "àn zhào bào jià dān， měi cì jiǎn chá shōu yì bǎi yuán， wéi xiū rén gōng àn xiǎo shí jì suàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "要是必须换零件，请先把总价告诉我。",
+          "english": "If you need to replace parts, tell me the total first.",
+          "pinyin": "yào shi bì xū huàn líng jiàn， qǐng xiān bǎ zǒng jià gào sù wǒ。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好的，你确认总价以后我们再动手。",
+          "english": "All right. We’ll wait until you confirm the total.",
+          "pinyin": "hǎo de， nǐ què rèn zǒng jià yǐ hòu wǒ men zài dòng shǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Two prices for the same repair",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "李女士请两家店给洗衣机维修报价。甲店报三百元，包括上门、人工和一个常用零件。乙店报两百元，只包括上门和检查，维修与材料另外计费。她请乙店把人工的计费单位以及常见零件的价格分别写明。",
+          "english": "Li asked two shops to quote on a washing-machine repair. Shop A quoted 300 yuan including the visit, labor and one common part. Shop B quoted 200 covering the visit and inspection only, with labor and materials billed separately. She asked B to put its labor billing unit and common part prices in writing.",
+          "pinyin": "lǐ nǚ shì qǐng liǎng jiā diàn gěi xǐ yī jī wéi xiū bào jià。 jiǎ diàn bào sān bǎi yuán， bāo kuò shàng mén、 rén gōng hé yí gè cháng yòng líng jiàn。 yǐ diàn bào liǎng bǎi yuán， zhī bāo kuò shàng mén hé jiǎn chá， wéi xiū yǔ cái liào lìng wài jì fèi。 tā qǐng yǐ diàn bǎ rén gōng de jì fèi dān wèi yǐ jí cháng jiàn líng jiàn de jià gé fēn bié xiě míng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "她发现，两份报价比较的并非同一组服务。她没有立即选择较低的数字，而是请两家店注明，在更换零件前要再次确认总价。",
+          "english": "She realized the quotes did not cover the same set of services. Instead of immediately choosing the lower figure, she asked both shops to state that the total would have to be reconfirmed before any part was replaced.",
+          "pinyin": "tā fā xiàn， liǎng fèn bào jià bǐ jiào de bìng fēi tóng yì zǔ fú wù。 tā méi yǒu lì jí xuǎn zé jiào dī de shù zì， ér shì qǐng liǎng jiā diàn zhù míng， zài gēng huàn líng jiàn qián yào zài cì què rèn zǒng jià。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l9-g1",
+      "title": "包括 and 包含",
+      "formula": "包括 + members / 包含 + contained element",
+      "summary": "Both can express inclusion. 包括 is natural when listing which items belong to a set. 包含 can emphasize what is contained in a stated whole or amount.",
+      "examples": [
+        {
+          "zh": "报价包括人工费和两个零件。",
+          "en": "The quote includes labor and two parts.",
+          "pinyin": "bào jià bāo kuò rén gōng fèi hé liǎng gè líng jiàn。"
+        },
+        {
+          "zh": "这份报价已经包含上门费。",
+          "en": "This quote already contains the call-out charge.",
+          "pinyin": "zhè fèn bào jià yǐ jīng bāo hán shàng mén fèi。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l9-g2",
+      "title": "按 and 按照",
+      "formula": "按 + billing unit / 按照 + governing basis",
+      "summary": "按小时 gives a billing unit. 按照合同 names the agreement that governs the procedure. Both can introduce a basis in suitable contexts.",
+      "examples": [
+        {
+          "zh": "上门安装按小时收费。",
+          "en": "Home installation is billed by the hour.",
+          "pinyin": "shàng mén ān zhuāng àn xiǎo shí shōu fèi。"
+        },
+        {
+          "zh": "按照合同，店里更换零件前须征得同意。",
+          "en": "Under the contract, the shop must get permission before replacing parts.",
+          "pinyin": "àn zhào hé tong， diàn lǐ gēng huàn líng jiàn qián xū zhēng dé tóng yì。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l9-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Confirm the total before they start work.",
+      "tokens": [
+        {
+          "zh": "确认总价，",
+          "pinyin": "què rèn zǒng jià，"
+        },
+        {
+          "zh": "开始维修。",
+          "pinyin": "kāi shǐ wéi xiū。"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "先 and 再 order two actions."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l9-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name the billing unit, not the policy document.",
+      "sentenceBefore": "安装费",
+      "sentenceAfter": "小时收取。",
+      "options": [
+        {
+          "text": "按",
+          "explanation": "按小时 gives the billing unit."
+        },
+        {
+          "text": "包含",
+          "explanation": "包含 expresses scope, not a rate."
+        },
+        {
+          "text": "更换",
+          "explanation": "更换 means replace."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l9-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which item costs extra?",
+      "audioText": "两百元包括上门和检查，换零件需要另外付费。",
+      "options": [
+        {
+          "text": "上门",
+          "explanation": "The visit is already included."
+        },
+        {
+          "text": "检查",
+          "explanation": "The inspection is also included."
+        },
+        {
+          "text": "更换零件",
+          "explanation": "The shop charges separately for replacing parts."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l9-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Request a total that can be compared across shops.",
+      "speakerLine": "上门只收两百，今天能下单吗？",
+      "options": [
+        {
+          "text": "只要能上门，收费方式不重要。",
+          "explanation": "The billing basis matters to the total."
+        },
+        {
+          "text": "请先列出人工和零件的费用，再告诉我总价。",
+          "explanation": "An itemized response supports a fair comparison."
+        },
+        {
+          "text": "两百一定包含所有项目。",
+          "explanation": "Scope needs confirmation."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write a message requesting an itemized repair quote. Ask what the total includes and when it might change.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "您好，请发一份书面报价，列出上门、检查、人工和零件的费用，并说明人工是按小时还是按次收费。如果检查后发现需要更换零件，请先告诉我新的总价，等我确认后再维修。",
+    "checklist": [
+      "Ask for the costs to be itemized.",
+      "Name the billing unit you need to confirm.",
+      "Require approval before the total changes."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l9-q1",
+      "prompt": "Why can the initial numbers not be directly compared?",
+      "options": [
+        {
+          "text": "两个价格所包括的服务不同。",
+          "explanation": "The quotes cover different items."
+        },
+        {
+          "text": "两家店使用不同货币。",
+          "explanation": "Both totals are in yuan."
+        },
+        {
+          "text": "甲店没说明任何项目。",
+          "explanation": "Shop A described what it covers."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l9-q2",
+      "prompt": "What does Li want to happen before parts are replaced?",
+      "options": [
+        {
+          "text": "先修理，事后再报价。",
+          "explanation": "Work should wait for approval."
+        },
+        {
+          "text": "把上门检查取消。",
+          "explanation": "The visit remains part of the service."
+        },
+        {
+          "text": "再次确认总价。",
+          "explanation": "She wants the total confirmed before approving parts."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l9-q3",
+      "prompt": "Which term clearly states that labor is billed hourly?",
+      "options": [
+        {
+          "text": "可能有额外费用。",
+          "explanation": "It leaves the billing unit unknown."
+        },
+        {
+          "text": "人工按小时收费。",
+          "explanation": "It states a unit of time."
+        },
+        {
+          "text": "人工费用已经包含。",
+          "explanation": "It states inclusion without a rate."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

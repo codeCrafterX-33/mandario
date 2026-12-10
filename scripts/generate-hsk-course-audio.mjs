@@ -1,5 +1,5 @@
 /**
- * Generate studio neural Mandarin MP3s for Mandario course tracks (`hsk-1`, `elementary-1`).
+ * Generate studio neural Mandarin MP3s for Mandario course tracks.
  *
  * Multi-provider workflow:
  * 1. Gemini 3.8 TTS via Google AI Studio / Gemini API (`gemini`, Free or Paid tier):
@@ -32,6 +32,17 @@ const execFileAsync = promisify(execFile);
 const ROOT = path.resolve(import.meta.dirname, "..");
 
 const TRACK_CONFIGS = {
+  ...Object.fromEntries(["hsk-5", "hsk-6"].map(trackId => {
+    const trackSlug = trackId.replace("-", "");
+    return [trackId, {
+      lessonsDir: path.join(ROOT, "content", "course", trackId, "lessons"),
+      manifestPath: path.join(ROOT, "content", "course", trackId, "audio-manifest.json"),
+      outDir: path.join(ROOT, "public", "audio", trackId),
+      publicPrefix: `/audio/${trackId}/`,
+      filePrefix: `${trackSlug}-`,
+      checkpointPath: path.join(ROOT, "tmp", `azure-dragonhd-${trackSlug}-checkpoint.json`),
+    }];
+  })),
   "hsk-4": {
     isolatedPronunciations: { "得": "de 2", "等": "deng 3", "干": "gan 4", "倒": "dao 4", "重": "zhong 4", "转": "zhuan 3", "行": "xing 2" },
     lessonsDir: path.join(ROOT, "content", "course", "hsk-4", "lessons"),
@@ -509,6 +520,13 @@ async function main() {
     const outPath = path.join(cfg.outDir, filename);
     const publicUrl = `${cfg.publicPrefix}${filename}`;
     const key = `${clip.role}:${clip.text}`;
+    const publishedUrl = existingManifest[key];
+    if (!force && publishedUrl?.startsWith("https://res.cloudinary.com/") &&
+        publishedUrl.endsWith(`/${filename}`)) {
+      manifest[key] = publishedUrl;
+      reused++;
+      continue;
+    }
     manifest[key] = publicUrl;
 
     const hasFile = fs.existsSync(outPath) && fs.statSync(outPath).size > 200;

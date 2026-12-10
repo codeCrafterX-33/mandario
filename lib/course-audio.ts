@@ -3,15 +3,21 @@ import hsk1AudioManifest from "@/content/course/hsk-1/audio-manifest.json";
 import hsk2AudioManifest from "@/content/course/hsk-2/audio-manifest.json";
 import hsk3AudioManifest from "@/content/course/hsk-3/audio-manifest.json";
 import hsk4AudioManifest from "@/content/course/hsk-4/audio-manifest.json";
-import type { CourseTrackId } from "./chinese-course";
+import hsk5AudioManifest from "@/content/course/hsk-5/audio-manifest.json";
+import hsk6AudioManifest from "@/content/course/hsk-6/audio-manifest.json";
+import { hskTrackIds, type CourseTrackId } from "./chinese-course-types";
 
 export type CourseVoiceRole = "female" | "male";
 
-const hsk4Manifest = hsk4AudioManifest as Record<string, string>;
-const hsk3Manifest = hsk3AudioManifest as Record<string, string>;
-const hsk2Manifest = hsk2AudioManifest as Record<string, string>;
-const hsk1Manifest = hsk1AudioManifest as Record<string, string>;
-const elementaryManifest = elementaryAudioManifest as Record<string, string>;
+const manifestsByTrack: Record<CourseTrackId, Record<string, string>> = {
+  "elementary-1": elementaryAudioManifest,
+  "hsk-1": hsk1AudioManifest,
+  "hsk-2": hsk2AudioManifest,
+  "hsk-3": hsk3AudioManifest,
+  "hsk-4": hsk4AudioManifest,
+  "hsk-5": hsk5AudioManifest,
+  "hsk-6": hsk6AudioManifest,
+};
 
 export function resolveCourseAudioUrl(
   text: string,
@@ -21,17 +27,12 @@ export function resolveCourseAudioUrl(
   const clean = text.trim();
   if (!clean) return null;
   const roleKey = `${role}:${clean}`;
-  const manifests =
-    trackId === "hsk-4"
-      ? [hsk4Manifest, hsk3Manifest, hsk2Manifest, hsk1Manifest, elementaryManifest]
-      : trackId === "hsk-3"
-      ? [hsk3Manifest, hsk2Manifest, hsk1Manifest, elementaryManifest]
-      : trackId === "hsk-2"
-      ? [hsk2Manifest, hsk1Manifest, elementaryManifest]
-      : trackId === "hsk-1"
-      ? [hsk1Manifest, elementaryManifest]
-      : [elementaryManifest, hsk1Manifest];
-  for (const manifest of manifests) {
+  const index = hskTrackIds.findIndex(id => id === trackId);
+  const fallbackTracks: CourseTrackId[] = index < 0
+    ? ["elementary-1", "hsk-1"]
+    : [...hskTrackIds.slice(0, index + 1).reverse(), "elementary-1"];
+  for (const id of fallbackTracks) {
+    const manifest = manifestsByTrack[id];
     if (manifest[roleKey]) return manifest[roleKey];
     if (manifest[`female:${clean}`]) return manifest[`female:${clean}`];
     if (manifest[clean]) return manifest[clean];

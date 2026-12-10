@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 9,
+  "number": 36,
+  "slug": "hsk5-integrated-hsk5-review",
+  "title": "Integrating the skills",
+  "chinese": "从理解走向表达",
+  "pinyin": "cóng lǐ jiě zǒu xiàng biǎo dá",
+  "subtitle": "Use a short statement and a written report to compose a practical recommendation.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Reconstruct the main point after listening once.",
+    "Compare near-synonyms using the context rather than word shape.",
+    "Use five given words in a concise recommendation backed by specific evidence."
+  ],
+  "words": [
+    {
+      "hanzi": "方案",
+      "pinyin": "fāng àn",
+      "meaning": "plan; proposal",
+      "hint": "比较方案",
+      "example": {
+        "zh": "小组比较了按周预约和按天预约的两个方案。",
+        "en": "The team compared weekly and daily booking plans.",
+        "pinyin": "xiǎo zǔ bǐ jiào le àn zhōu yù yuē hé àn tiān yù yuē de liǎng gè fāng àn。"
+      }
+    },
+    {
+      "hanzi": "减少",
+      "pinyin": "jiǎn shǎo",
+      "meaning": "reduce in amount",
+      "hint": "减少等待",
+      "example": {
+        "zh": "第二个窗口可以减少午后的等待。",
+        "en": "A second desk can reduce afternoon waits.",
+        "pinyin": "dì èr gè chuāng kǒu kě yǐ jiǎn shǎo wǔ hòu de děng dài。"
+      }
+    },
+    {
+      "hanzi": "调整",
+      "pinyin": "tiáo zhěng",
+      "meaning": "adjust",
+      "hint": "调整时段",
+      "example": {
+        "zh": "工作人员根据需求调整了服务时段。",
+        "en": "Staff adjusted the service hours to meet demand.",
+        "pinyin": "gōng zuò rén yuán gēn jù xū qiú tiáo zhěng le fú wù shí duàn。"
+      }
+    },
+    {
+      "hanzi": "继续",
+      "pinyin": "jì xù",
+      "meaning": "continue",
+      "hint": "继续观察",
+      "example": {
+        "zh": "先继续观察实际的到场情况。",
+        "en": "Keep observing actual attendance for now.",
+        "pinyin": "xiān jì xù guān chá shí jì de dào chǎng qíng kuàng。"
+      }
+    },
+    {
+      "hanzi": "反馈",
+      "pinyin": "fǎn kuì",
+      "meaning": "feedback or report back",
+      "hint": "收集反馈",
+      "example": {
+        "zh": "试行结束后，服务台会收集反馈。",
+        "en": "The service desk will collect feedback after the trial.",
+        "pinyin": "shì xíng jié shù hòu， fú wù tái huì shōu jí fǎn kuì。"
+      }
+    },
+    {
+      "hanzi": "改进",
+      "pinyin": "gǎi jìn",
+      "meaning": "improve a method",
+      "hint": "改进流程",
+      "example": {
+        "zh": "小组想先改进纸质登记流程。",
+        "en": "The team first wants to improve paper registration.",
+        "pinyin": "xiǎo zǔ xiǎng xiān gǎi jìn zhǐ zhì dēng jì liú chéng。"
+      }
+    },
+    {
+      "hanzi": "改善",
+      "pinyin": "gǎi shàn",
+      "meaning": "improve a condition",
+      "hint": "改善环境",
+      "example": {
+        "zh": "保持通道明亮可以改善等候环境。",
+        "en": "Keeping the hallway lit can improve conditions for people waiting.",
+        "pinyin": "bǎo chí tōng dào míng liàng kě yǐ gǎi shàn děng hòu huán jìng。"
+      }
+    },
+    {
+      "hanzi": "表示",
+      "pinyin": "biǎo shì",
+      "meaning": "express; indicate",
+      "hint": "表示意见",
+      "example": {
+        "zh": "两名志愿者表示愿意参加试行。",
+        "en": "Two volunteers said they were willing to take part in the trial.",
+        "pinyin": "liǎng míng zhì yuàn zhě biǎo shì yuàn yì cān jiā shì xíng。"
+      }
+    },
+    {
+      "hanzi": "表明",
+      "pinyin": "biǎo míng",
+      "meaning": "clearly indicate",
+      "hint": "记录表明",
+      "example": {
+        "zh": "登记记录表明星期五下午比较忙。",
+        "en": "The records show Friday afternoons are busier.",
+        "pinyin": "dēng jì jì lù biǎo míng xīng qī wǔ xià wǔ bǐ jiào máng。"
+      }
+    },
+    {
+      "hanzi": "短期",
+      "pinyin": "duǎn qī",
+      "meaning": "short term",
+      "hint": "短期试行",
+      "example": {
+        "zh": "小组同意进行短期试行。",
+        "en": "The group agreed to run a short pilot.",
+        "pinyin": "xiǎo zǔ tóng yì jìn xíng duǎn qī shì xíng。"
+      }
+    },
+    {
+      "hanzi": "事先",
+      "pinyin": "shì xiān",
+      "meaning": "beforehand",
+      "hint": "事先说明",
+      "example": {
+        "zh": "变更时段前要事先说明。",
+        "en": "Explain any schedule change in advance.",
+        "pinyin": "biàn gēng shí duàn qián yào shì xiān shuō míng。"
+      }
+    },
+    {
+      "hanzi": "衡量",
+      "pinyin": "héng liáng",
+      "meaning": "measure or weigh",
+      "hint": "衡量效果",
+      "example": {
+        "zh": "可用等待时间和访客反馈衡量效果。",
+        "en": "Waiting times and visitor feedback can measure the effect.",
+        "pinyin": "kě yòng děng dài shí jiān hé fǎng kè fǎn kuì héng liáng xiào guǒ。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Use a short statement and a written report to compose a practical recommendation.",
+      "lines": [
+        {
+          "chinese": "现在每个工作日都要多开一个窗口吗？",
+          "english": "Do we need an extra desk every weekday now?",
+          "pinyin": "xiàn zài měi gè gōng zuò rì dōu yào duō kāi yí gè chuāng kǒu ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "发言里只说周五下午等待时间比较长。",
+          "english": "The speaker only said the wait is longer on Friday afternoon.",
+          "pinyin": "fā yán lǐ zhī shuō zhōu wǔ xià wǔ děng dài shí jiān bǐ jiào cháng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那这算改进流程，还是改善条件？",
+          "english": "Is this an improvement to the procedure or to conditions?",
+          "pinyin": "nà zhè suàn gǎi jìn liú chéng， hái shì gǎi shàn tiáo jiàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先改进登记流程，用试行结果判断等候条件有没有改善。",
+          "english": "Improve registration first, then use the pilot to see whether waiting conditions improve.",
+          "pinyin": "xiān gǎi jìn dēng jì liú chéng， yòng shì xíng jié guǒ pàn duàn děng hòu tiáo jiàn yǒu méi yǒu gǎi shàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "除了看平均人数，还应该记什么？",
+          "english": "What should we track besides average attendance?",
+          "pinyin": "chú le kàn píng jūn rén shù， hái yīng gāi jì shén me？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "记录实际等候时间，问问使用纸质表的人。",
+          "english": "Record actual waits and ask the users of the paper form.",
+          "pinyin": "jì lù shí jì děng hòu shí jiān， wèn wèn shǐ yòng zhǐ zhì biǎo de rén。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Faster registration for which visitors?",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区中心准备在周五下午试开一个登记窗口。过去两周的记录表明，等候最久的人常需在现场补填纸质表。工作人员提出先将常见信息做成一张可提前填写的单子，保留现场补填，同时增加一次引导说明。",
+          "english": "A community center plans to try an extra registration desk on Friday afternoons. Logs from the previous two weeks showed that the longest waits often affected those who had to fill in a paper form at the venue. Staff proposed one advance form for common information, keeping on-site forms and adding guidance.",
+          "pinyin": "shè qū zhōng xīn zhǔn bèi zài zhōu wǔ xià wǔ shì kāi yí gè dēng jì chuāng kǒu。 guò qù liǎng zhōu de jì lù biǎo míng， děng hòu zuì jiǔ de rén cháng xū zài xiàn chǎng bǔ tián zhǐ zhì biǎo。 gōng zuò rén yuán tí chū xiān jiāng cháng jiàn xìn xī zuò chéng yì zhāng kě tí qián tián xiě de dān zi， bǎo liú xiàn chǎng bǔ tián， tóng shí zēng jiā yí cì yǐn dǎo shuō míng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "试行只在周五进行。结束后，小组会分别比较提前填写和现场填写者的等候时间，并收集两类访客的反馈。假如仅提前填写的一组受益，就继续调整现场办法，而不把整体平均数下降当成所有人都受益。",
+          "english": "The pilot will run only on Fridays. Afterward, the team will compare waits for visitors who filled the form in advance and on site, and gather feedback from both. If only those who prepared in advance benefit, it will adapt the on-site process rather than treat a lower average as universal improvement.",
+          "pinyin": "shì xíng zhī zài zhōu wǔ jìn xíng。 jié shù hòu， xiǎo zǔ huì fēn bié bǐ jiào tí qián tián xiě hé xiàn chǎng tián xiě zhě de děng hòu shí jiān， bìng shōu jí liǎng lèi fǎng kè de fǎn kuì。 jiǎ rú jǐn tí qián tián xiě de yì zǔ shòu yì， jiù jì xù tiáo zhěng xiàn chǎng bàn fǎ， ér bù bǎ zhěng tǐ píng jūn shù xià jiàng dàng chéng suǒ yǒu rén dōu shòu yì。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l36-g1",
+      "title": "Use a verb that fits its object",
+      "formula": "改进 + procedure / 改善 + condition",
+      "summary": "改进 concerns how a process works. 改善 concerns changing the state people experience. A more efficient procedure can be a way of improving conditions.",
+      "examples": [
+        {
+          "zh": "小组想先改进纸质登记流程。",
+          "en": "The team first wants to improve paper registration.",
+          "pinyin": "xiǎo zǔ xiǎng xiān gǎi jìn zhǐ zhì dēng jì liú chéng。"
+        },
+        {
+          "zh": "保持通道明亮可以改善等候环境。",
+          "en": "Keeping the hallway lit can improve conditions for people waiting.",
+          "pinyin": "bǎo chí tōng dào míng liàng kě yǐ gǎi shàn děng hòu huán jìng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l36-g2",
+      "title": "Build an evidence-based recommendation",
+      "formula": "observation → pilot → check → adjustment",
+      "summary": "Keep timing and scope in the proposal. An average can improve even when one group’s experience does not.",
+      "examples": [
+        {
+          "zh": "社区中心准备在周五下午试开一个登记窗口。过去两周的记录表明，等候最久的人常需在现场补填纸质表。工作人员提出先将常见信息做成一张可提前填写的单子，保留现场补填，同时增加一次引导说明。",
+          "en": "A community center plans to try an extra registration desk on Friday afternoons. Logs from the previous two weeks showed that the longest waits often affected those who had to fill in a paper form at the venue. Staff proposed one advance form for common information, keeping on-site forms and adding guidance.",
+          "pinyin": "shè qū zhōng xīn zhǔn bèi zài zhōu wǔ xià wǔ shì kāi yí gè dēng jì chuāng kǒu。 guò qù liǎng zhōu de jì lù biǎo míng， děng hòu zuì jiǔ de rén cháng xū zài xiàn chǎng bǔ tián zhǐ zhì biǎo。 gōng zuò rén yuán tí chū xiān jiāng cháng jiàn xìn xī zuò chéng yì zhāng kě tí qián tián xiě de dān zi， bǎo liú xiàn chǎng bǔ tián， tóng shí zēng jiā yí cì yǐn dǎo shuō míng。"
+        },
+        {
+          "zh": "试行只在周五进行。结束后，小组会分别比较提前填写和现场填写者的等候时间，并收集两类访客的反馈。假如仅提前填写的一组受益，就继续调整现场办法，而不把整体平均数下降当成所有人都受益。",
+          "en": "The pilot will run only on Fridays. Afterward, the team will compare waits for visitors who filled the form in advance and on site, and gather feedback from both. If only those who prepared in advance benefit, it will adapt the on-site process rather than treat a lower average as universal improvement.",
+          "pinyin": "shì xíng zhī zài zhōu wǔ jìn xíng。 jié shù hòu， xiǎo zǔ huì fēn bié bǐ jiào tí qián tián xiě hé xiàn chǎng tián xiě zhě de děng hòu shí jiān， bìng shōu jí liǎng lèi fǎng kè de fǎn kuì。 jiǎ rú jǐn tí qián tián xiě de yì zǔ shòu yì， jiù jì xù tiáo zhěng xiàn chǎng bàn fǎ， ér bù bǎ zhěng tǐ píng jūn shù xià jiàng dàng chéng suǒ yǒu rén dōu shòu yì。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l36-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "If only people filling the form in advance benefit, keep adjusting the on-site process.",
+      "tokens": [
+        {
+          "zh": "仅提前填写者受益，",
+          "pinyin": "jǐn tí qián tián xiě zhě shòu yì，"
+        },
+        {
+          "zh": "继续",
+          "pinyin": "jì xù"
+        },
+        {
+          "zh": "假如",
+          "pinyin": "jiǎ rú"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "调整现场办法。",
+          "pinyin": "tiáo zhěng xiàn chǎng bàn fǎ。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The next step depends on how separate groups fare."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l36-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for enhancing how registration works.",
+      "sentenceBefore": "小组准备先",
+      "sentenceAfter": "原来的登记流程。",
+      "options": [
+        {
+          "text": "改进",
+          "explanation": "The object is a process."
+        },
+        {
+          "text": "改善",
+          "explanation": "Conditions are a more natural object here."
+        },
+        {
+          "text": "表明",
+          "explanation": "This communicates or indicates something."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l36-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Whom should staff ask for feedback in addition to visitors who fill everything in beforehand?",
+      "audioText": "提前填好的访客和在现场填纸质表的人都要问，不能只统计第一组。",
+      "options": [
+        {
+          "text": "没有来活动的所有人",
+          "explanation": "This was not the speaker’s measure."
+        },
+        {
+          "text": "只问提前填好的人",
+          "explanation": "The recording explicitly rejects this limitation."
+        },
+        {
+          "text": "现场填纸质表的人",
+          "explanation": "Both groups should be surveyed."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l36-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Use the written report to avoid overextending the solution.",
+      "speakerLine": "周五排队时间长，我们明天就把整周的安排全改吧？",
+      "options": [
+        {
+          "text": "不需要试行，因为纸质表可以全部取消。",
+          "explanation": "Visitors still need an on-site option."
+        },
+        {
+          "text": "先在周五试行，分别看两类访客的等候时间，再决定是否扩大。",
+          "explanation": "The proposal matches the observed scope and evaluation plan."
+        },
+        {
+          "text": "可以，只要平均数下降就说明每个人都受益。",
+          "explanation": "A lower average can conceal group differences."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write an approximately 80-character recommendation using all five words exactly: 方案、减少、调整、继续、反馈. Keep the Friday scope and say what to compare.",
+    "expectation": "Aim for 70–95 Chinese characters.",
+    "model": "建议先在周五试行新方案，提前发放表格，以减少等候，同时保留现场填写。试行后比较两组的等候时间，收集各自的反馈。如果现场填写者仍等得较久，就继续调整引导和窗口安排。",
+    "checklist": [
+      "Include the five specified words.",
+      "Use a finding to support a bounded action.",
+      "Name a separate check for both groups."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l36-q1",
+      "prompt": "What did the past records identify?",
+      "options": [
+        {
+          "text": "现场补填纸质表的人往往等得最久。",
+          "explanation": "The longer waits tended to affect a particular group."
+        },
+        {
+          "text": "没有任何人在现场填写。",
+          "explanation": "They are specifically mentioned."
+        },
+        {
+          "text": "所有工作日都需要额外的窗口。",
+          "explanation": "The plan targets Friday."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l36-q2",
+      "prompt": "Which option remains for visitors who cannot fill the form ahead?",
+      "options": [
+        {
+          "text": "只能取消预约。",
+          "explanation": "The pilot avoids excluding them."
+        },
+        {
+          "text": "必须提前两周填写。",
+          "explanation": "No such condition is imposed."
+        },
+        {
+          "text": "在现场补填。",
+          "explanation": "The existing pathway is retained."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l36-q3",
+      "prompt": "Why compare the groups separately?",
+      "options": [
+        {
+          "text": "两组的情况一定完全相同。",
+          "explanation": "That needs evidence."
+        },
+        {
+          "text": "整体平均值可能掩盖一组没有改善。",
+          "explanation": "This keeps the evaluation relevant to all visitors."
+        },
+        {
+          "text": "只需要公布受益最大的一批。",
+          "explanation": "The trial asks for both groups’ results."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

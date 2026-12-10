@@ -1,0 +1,524 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 1,
+  "number": 3,
+  "slug": "hsk6-following-a-public-decision",
+  "title": "Following a public decision",
+  "chinese": "一项决定怎样落实",
+  "pinyin": "yí xiàng jué dìng zěn yàng luò shí",
+  "subtitle": "Trace a decision from the written plan to evidence that it was implemented.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 制定, 贯彻 and 落实 when describing a policy.",
+    "Use 由…负责 to identify which group is accountable for each action.",
+    "Summarize implementation through decisions, actions and evidence."
+  ],
+  "words": [
+    {
+      "hanzi": "制定",
+      "pinyin": "zhì dìng",
+      "meaning": "formulate (a policy or plan)",
+      "hint": "The work of setting rules or putting a plan on paper.",
+      "example": {
+        "zh": "社区制定了旧电池回收办法。",
+        "en": "The community drew up rules for collecting used batteries.",
+        "pinyin": "shè qū zhì dìng le jiù diàn chí huí shōu bàn fǎ。"
+      }
+    },
+    {
+      "hanzi": "贯彻",
+      "pinyin": "guàn chè",
+      "meaning": "carry through (a policy or principle)",
+      "hint": "Emphasizes applying a consistent policy across tasks or groups.",
+      "example": {
+        "zh": "各站点都要贯彻分类收集的原则。",
+        "en": "Each site must implement the principle of separated collection.",
+        "pinyin": "gè zhàn diǎn dōu yào guàn chè fēn lèi shōu jí de yuán zé。"
+      }
+    },
+    {
+      "hanzi": "落实",
+      "pinyin": "luò shí",
+      "meaning": "put into effect; make concrete",
+      "hint": "Ask who must do something, by when, and how it will be checked.",
+      "example": {
+        "zh": "回收时间和运输路线已经落实。",
+        "en": "Collection times and transport routes have been finalized.",
+        "pinyin": "huí shōu shí jiān hé yùn shū lù xiàn yǐ jīng luò shí。"
+      }
+    },
+    {
+      "hanzi": "规范",
+      "pinyin": "guī fàn",
+      "meaning": "standard; regulate",
+      "hint": "操作规范 sets out the proper procedure for a task.",
+      "example": {
+        "zh": "工作人员按操作规范核对交接记录。",
+        "en": "Staff check the handover logs in accordance with the procedure.",
+        "pinyin": "gōng zuò rén yuán àn cāo zuò guī fàn hé duì jiāo jiē jì lù。"
+      }
+    },
+    {
+      "hanzi": "部署",
+      "pinyin": "bù shǔ",
+      "meaning": "arrange and assign work",
+      "hint": "Usually applies to organizing a coordinated task.",
+      "example": {
+        "zh": "管理处部署了周末的回收工作。",
+        "en": "Management organized the weekend collection work.",
+        "pinyin": "guǎn lǐ chù bù shǔ le zhōu mò de huí shōu gōng zuò。"
+      }
+    },
+    {
+      "hanzi": "监管",
+      "pinyin": "jiān guǎn",
+      "meaning": "supervise; oversee",
+      "hint": "Use when an organization checks ongoing compliance.",
+      "example": {
+        "zh": "监管部门定期复查存放情况。",
+        "en": "The oversight department periodically reviews storage.",
+        "pinyin": "jiān guǎn bù mén dìng qī fù chá cún fàng qíng kuàng。"
+      }
+    },
+    {
+      "hanzi": "设施",
+      "pinyin": "shè shī",
+      "meaning": "facilities; installations",
+      "hint": "Used for shared, physical structures or equipment.",
+      "example": {
+        "zh": "新的回收设施设在楼外。",
+        "en": "The new collection facilities are outside the building.",
+        "pinyin": "xīn de huí shōu shè shī shè zài lóu wài。"
+      }
+    },
+    {
+      "hanzi": "疏漏",
+      "pinyin": "shū lòu",
+      "meaning": "oversight; omission",
+      "hint": "A detail missed during planning or review.",
+      "example": {
+        "zh": "第一版规定有一处疏漏。",
+        "en": "The first version of the rules contained an oversight.",
+        "pinyin": "dì yī bǎn guī dìng yǒu yí chù shū lòu。"
+      }
+    },
+    {
+      "hanzi": "衔接",
+      "pinyin": "xián jiē",
+      "meaning": "link up; coordinate at a handover",
+      "hint": "Often describes how one stage connects to the next.",
+      "example": {
+        "zh": "收取与运输两个环节需要衔接。",
+        "en": "Collection and transport need to be coordinated.",
+        "pinyin": "shōu qǔ yǔ yùn shū liǎng gè huán jié xū yào xián jiē。"
+      }
+    },
+    {
+      "hanzi": "反馈",
+      "pinyin": "fǎn kuì",
+      "meaning": "feedback; report back",
+      "hint": "Used to send observations to whoever can act on them.",
+      "example": {
+        "zh": "站点每周向管理处反馈发现的问题。",
+        "en": "Sites report problems to management each week.",
+        "pinyin": "zhàn diǎn měi zhōu xiàng guǎn lǐ chù fǎn kuì fā xiàn de wèn tí。"
+      }
+    },
+    {
+      "hanzi": "核对",
+      "pinyin": "hé duì",
+      "meaning": "cross-check for agreement",
+      "hint": "Compare the handover sheet with what was actually collected.",
+      "example": {
+        "zh": "他逐项核对清单上的数量。",
+        "en": "He cross-checked the quantities on the list item by item.",
+        "pinyin": "tā zhú xiàng hé duì qīng dān shàng de shù liàng。"
+      }
+    },
+    {
+      "hanzi": "归属",
+      "pinyin": "guī shǔ",
+      "meaning": "assignment; affiliation",
+      "hint": "责任归属 tells who formally owns a responsibility.",
+      "example": {
+        "zh": "规定里写明了各环节的责任归属。",
+        "en": "The rules specify who is responsible for each stage.",
+        "pinyin": "guī dìng lǐ xiě míng le gè huán jié de zé rèn guī shǔ。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Where the log ends",
+      "setting": "Staff check who owns each part of a battery collection handover.",
+      "lines": [
+        {
+          "chinese": "新回收点已经启用，谁来负责周末的交接？",
+          "english": "The new collection point is open. Who handles the weekend handover?",
+          "pinyin": "xīn huí shōu diǎn yǐ jīng qǐ yòng， shuí lái fù zé zhōu mò de jiāo jiē？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "站点负责登记数量，运输人员核对后签字。",
+          "english": "The site records the quantities, and the transport staff check and sign.",
+          "pinyin": "zhàn diǎn fù zé dēng jì shù liàng， yùn shū rén yuán hé duì hòu qiān zì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果两份记录对不上，由谁处理？",
+          "english": "Who deals with a mismatch between the records?",
+          "pinyin": "rú guǒ liǎng fèn jì lù duì bú shàng， yóu shuí chǔ lǐ？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先暂停交接，由管理处联系双方查明原因。",
+          "english": "Pause the transfer first. Management will contact both parties to find out what happened.",
+          "pinyin": "xiān zàn tíng jiāo jiē， yóu guǎn lǐ chù lián xì shuāng fāng chá míng yuán yīn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "以前有差异时只记在站点的本子上。",
+          "english": "Previously we logged discrepancies only in the site notebook.",
+          "pinyin": "yǐ qián yǒu chā yì shí zhī jì zài zhàn diǎn de běn zi shàng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "现在还要登记在交接表里，方便下周复查。",
+          "english": "Now they also need to go on the handover form so they can be reviewed next week.",
+          "pinyin": "xiàn zài hái yào dēng jì zài jiāo jiē biǎo lǐ， fāng biàn xià zhōu fù chá。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "From the rule to the records",
+      "setting": "A short account traces an operational change.",
+      "lines": [
+        {
+          "chinese": "社区为解决废旧电池混放的问题制定了新的回收办法。第一周复查时，接收数量与运输单据却对不上。管理人员发现，两张表使用不同的计量单位，站点也没保留运输方核对后的签字记录。",
+          "english": "The community set up a new procedure to address mixed storage of discarded batteries. During the first review, the quantities received did not match the transport forms. Managers found that the forms used different units and that the sites kept no signed copy after the transport staff checked the tally.",
+          "pinyin": "shè qū wèi jiě jué fèi jiù diàn chí hùn fàng de wèn tí zhì dìng le xīn de huí shōu bàn fǎ。 dì yī zhōu fù chá shí， jiē shōu shù liáng yǔ yùn shū dān jù què duì bú shàng。 guǎn lǐ rén yuán fā xiàn， liǎng zhāng biǎo shǐ yòng bù tóng de jì liáng dān wèi， zhàn diǎn yě méi bǎo liú yùn shū fāng hé duì hòu de qiān zì jì lù。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "管理处统一计量单位，规定站点与运输方共同核对并各留一份记录。两周之后，差异都能追溯到具体的交接批次。",
+          "english": "Management standardized the units and required each site and transporter to check the numbers together and retain a copy. After two weeks, every discrepancy could be traced to a particular transfer batch.",
+          "pinyin": "guǎn lǐ chù tǒng yī jì liáng dān wèi， guī dìng zhàn diǎn yǔ yùn shū fāng gòng tóng hé duì bìng gè liú yí fèn jì lù。 liǎng zhōu zhī hòu， chā yì dōu néng zhuī sù dào jù tǐ de jiāo jiē pī cì。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "这个结果说明交接要求已经落到实处，也为下一步改进提供了可核查的记录。",
+          "english": "This shows that the handover requirements took effect and produced records that can support further improvement.",
+          "pinyin": "zhè ge jié guǒ shuō míng jiāo jiē yào qiú yǐ jīng luò dào shí chù， yě wèi xià yí bù gǎi jìn tí gōng le kě hé chá de jì lù。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l3-g1",
+      "title": "制定、贯彻 and 落实",
+      "formula": "制定规则 / 贯彻原则 / 落实要求",
+      "summary": "制定 is drafting and establishing a rule. 贯彻 follows a policy through its application. 落实 emphasizes concrete ownership and results. A document may exist before any tasks have actually been carried out.",
+      "examples": [
+        {
+          "zh": "管理处已经制定了回收办法。",
+          "en": "Management has formulated the collection procedure.",
+          "pinyin": "guǎn lǐ chù yǐ jīng zhì dìng le huí shōu bàn fǎ。"
+        },
+        {
+          "zh": "为了贯彻分类收集的原则，各站点必须落实登记和运输的交接要求。",
+          "en": "To apply the principle of separated collection, each site must put the recording and transport handover requirements into practice.",
+          "pinyin": "wèi le guàn chè fēn lèi shōu jí de yuán zé， gè zhàn diǎn bì xū luò shí dēng jì hé yùn shū de jiāo jiē yāo qiú。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l3-g2",
+      "title": "Assign ownership explicitly",
+      "formula": "由 + responsible party + 负责 + task",
+      "summary": "由 points to the person or group assigned the action. State the task precisely enough to show where the next person takes over.",
+      "examples": [
+        {
+          "zh": "登记由各站点负责，运输由专业人员负责。",
+          "en": "Individual sites handle registration, while specialists handle transport.",
+          "pinyin": "dēng jì yóu gè zhàn diǎn fù zé， yùn shū yóu zhuān yè rén yuán fù zé。"
+        },
+        {
+          "zh": "生效日期由管理处负责通知。",
+          "en": "Management is responsible for announcing the effective date.",
+          "pinyin": "shēng xiào rì qī yóu guǎn lǐ chù fù zé tōng zhī。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l3-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The sites record the quantities, and the transport staff check them.",
+      "tokens": [
+        {
+          "zh": "由各站点负责",
+          "pinyin": "yóu gè zhàn diǎn fù zé"
+        },
+        {
+          "zh": "运输人员",
+          "pinyin": "yùn shū rén yuán"
+        },
+        {
+          "zh": "数量",
+          "pinyin": "shù liàng"
+        },
+        {
+          "zh": "登记，",
+          "pinyin": "dēng jì，"
+        },
+        {
+          "zh": "再负责核对。",
+          "pinyin": "zài fù zé hé duì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "由 makes the first party’s assignment explicit. 再 indicates the handover order."
+    },
+    {
+      "id": "hsk-6-l3-b2",
+      "prompt": "Put the sentence in order.",
+      "english": "Resolving mismatches is management’s responsibility.",
+      "tokens": [
+        {
+          "zh": "由",
+          "pinyin": "yóu"
+        },
+        {
+          "zh": "负责",
+          "pinyin": "fù zé"
+        },
+        {
+          "zh": "记录有差异时，",
+          "pinyin": "jì lù yǒu chā yì shí，"
+        },
+        {
+          "zh": "管理处",
+          "pinyin": "guǎn lǐ chù"
+        },
+        {
+          "zh": "查明原因。",
+          "pinyin": "chá míng yuán yīn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The first clause specifies when management takes over."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l3-ex1",
+      "kind": "fill-blank",
+      "badge": "From planning to delivery",
+      "prompt": "The draft rules already exist. The meeting is about putting their handover requirements into practice.",
+      "sentenceBefore": "会议讨论如何",
+      "sentenceAfter": "现有的交接要求。",
+      "options": [
+        {
+          "text": "落实",
+          "explanation": "The requirements exist and need concrete implementation."
+        },
+        {
+          "text": "制定",
+          "explanation": "制定 is appropriate at the earlier drafting stage."
+        },
+        {
+          "text": "撤销",
+          "explanation": "There is no plan to cancel the requirements."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l3-ex2",
+      "kind": "listening",
+      "badge": "Responsibility at the handover",
+      "prompt": "Who checks the numbers before signing?",
+      "audioText": "各站点先登记数量，运输人员核对无误以后签字，双方都保留记录。",
+      "options": [
+        {
+          "text": "值班居民",
+          "explanation": "The recording does not mention a resident on duty."
+        },
+        {
+          "text": "管理处的主任",
+          "explanation": "Management intervenes on a mismatch, not in the ordinary check described here."
+        },
+        {
+          "text": "运输人员",
+          "explanation": "The transport staff cross-check and then sign."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l3-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Ask for evidence of implementation",
+      "prompt": "Ask for a record that would show whether the new procedure took effect.",
+      "speakerLine": "办法已经公布，可以说交接要求全部落实了吗？",
+      "options": [
+        {
+          "text": "不必查看这部分，因为交接记录越少越好。",
+          "explanation": "Missing records are part of the problem the procedure addresses."
+        },
+        {
+          "text": "可以先查看每一批有没有双方签字的交接记录。",
+          "explanation": "A signed log demonstrates whether one concrete requirement was carried out."
+        },
+        {
+          "text": "当然，公布文件就等于完成所有工作。",
+          "explanation": "Publication alone cannot show what the sites actually did."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize how the community moved from issuing a rule to having evidence that the handover process worked. Preserve the cause of the mismatch and the corrective action.",
+    "expectation": "Aim for 95–145 Chinese characters.",
+    "source": "社区要求站点把废旧电池分开收集并定期交给运输人员。新办法公布不久，首轮复查却发现站点登记的数量和运输单据对不上。管理处逐项核对，发现双方的计量单位不同，而且核对后没有共同签字。管理处随后统一表格和计量单位，要求每次交接都由站点和运输人员一起核对，双方各留一份签字记录。两周后虽然偶尔仍有数字差异，但可以查明每项差异来自哪一次交接。",
+    "model": "社区要求站点分类收集废旧电池。新办法公布后，复查发现站点和运输方的数量记录不符，原因是计量单位不同且缺少共同签字。管理处统一表格和单位，要求双方核对并各留签字记录。两周后，记录中的差异可以追溯到具体的交接批次。",
+    "checklist": [
+      "State why the first records did not agree.",
+      "Include the uniform forms and signed copies.",
+      "Preserve the distinction between eliminating differences and being able to trace them."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l3-q1",
+      "prompt": "What was the main problem found at the first review?",
+      "options": [
+        {
+          "text": "计量单位不同，而且缺少双方签字。",
+          "explanation": "Both factors made the handover records hard to reconcile."
+        },
+        {
+          "text": "新的回收点已经完全关闭。",
+          "explanation": "The collection point was in operation."
+        },
+        {
+          "text": "运输记录太容易核对。",
+          "explanation": "The problem was that the records did not agree."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l3-q2",
+      "prompt": "What evidence showed improvement after two weeks?",
+      "options": [
+        {
+          "text": "交接次数下降到零。",
+          "explanation": "Collection continued after the procedure changed."
+        },
+        {
+          "text": "公布办法以后取消了运输。",
+          "explanation": "Transport remained part of the process."
+        },
+        {
+          "text": "每个差异都能追溯到某个交接批次。",
+          "explanation": "Discrepancies became traceable even if some still occurred."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l3-q3",
+      "prompt": "Which wording assigns responsibility clearly?",
+      "options": [
+        {
+          "text": "站点按情况进行必要工作。",
+          "explanation": "Neither the task nor the division of responsibility is clear."
+        },
+        {
+          "text": "差异由管理处负责查明，普通核对由双方共同完成。",
+          "explanation": "It names who owns both the exceptional and routine tasks."
+        },
+        {
+          "text": "一旦有事，总有人会负责。",
+          "explanation": "This does not identify a responsible party."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

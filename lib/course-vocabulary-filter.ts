@@ -1,4 +1,4 @@
-import type { CourseTrackId } from "./chinese-course-types";
+import { isCourseTrackId, type CourseTrackId } from "./chinese-course-types";
 
 export function filterVocabularyEntries<
   T extends {
@@ -44,11 +44,10 @@ export function filterVocabularyEntries<
       });
   }
 
-  // Unfiltered HSK view: deduplicate by hanzi, preferring hsk-1 and clips with audioUrl.
+  // Prefer HSK lesson cards and recordings when deduplicating by level and hanzi.
   const rank = (item: T) => {
     let score = 0;
-    if ((item.trackId === "hsk-1" || item.trackId === "hsk-2" || item.trackId === "hsk-3" || item.trackId === "hsk-4")) score += 4;
-    else if (item.trackId === "elementary-1") score += 2;
+    if (isCourseTrackId(item.trackId)) score += item.trackId === "elementary-1" ? 2 : 4;
     if (item.audioUrl) score += 1;
     return score;
   };

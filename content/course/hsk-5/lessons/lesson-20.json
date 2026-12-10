@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 5,
+  "number": 20,
+  "slug": "hsk5-who-gets-to-tell-the-story",
+  "title": "Who gets to tell the story?",
+  "chinese": "故事该由谁来讲",
+  "pinyin": "gù shì gāi yóu shuí lái jiǎng",
+  "subtitle": "Write a short account that credits different speakers and preserves uncertainty.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 描写 from 叙述.",
+    "Use 以来 and 以来的 to explain changes over a period.",
+    "Attribute a detail to its source instead of merging conflicting memories."
+  ],
+  "words": [
+    {
+      "hanzi": "描写",
+      "pinyin": "miáo xiě",
+      "meaning": "depict; describe in words",
+      "hint": "描写场景",
+      "example": {
+        "zh": "她用两句话描写了修伞摊的样子。",
+        "en": "She described the umbrella repair stall in two sentences.",
+        "pinyin": "tā yòng liǎng jù huà miáo xiě le xiū sǎn tān de yàng zi。"
+      }
+    },
+    {
+      "hanzi": "叙述",
+      "pinyin": "xù shù",
+      "meaning": "narrate; recount",
+      "hint": "按顺序叙述",
+      "example": {
+        "zh": "她按时间顺序叙述了摊位搬走的经过。",
+        "en": "She recounted the stall’s relocation in chronological order.",
+        "pinyin": "tā àn shí jiān shùn xù xù shù le tān wèi bān zǒu de jīng guò。"
+      }
+    },
+    {
+      "hanzi": "采访",
+      "pinyin": "cǎi fǎng",
+      "meaning": "interview; report on",
+      "hint": "接受采访",
+      "example": {
+        "zh": "几位老居民愿意接受采访。",
+        "en": "Several longtime residents agreed to be interviewed.",
+        "pinyin": "jǐ wèi lǎo jū mín yuàn yì jiē shòu cǎi fǎng。"
+      }
+    },
+    {
+      "hanzi": "回忆",
+      "pinyin": "huí yì",
+      "meaning": "recall; recollection",
+      "hint": "根据回忆",
+      "example": {
+        "zh": "根据她的回忆，摊位最初靠着车站。",
+        "en": "As she recalls, the stall initially stood by the station.",
+        "pinyin": "gēn jù tā de huí yì， tān wèi zuì chū kào zhe chē zhàn。"
+      }
+    },
+    {
+      "hanzi": "记录",
+      "pinyin": "jì lù",
+      "meaning": "record; notes",
+      "hint": "留下记录",
+      "example": {
+        "zh": "他们保存了市场改造以来的采访记录。",
+        "en": "They kept interview records dating back to the start of the market redevelopment.",
+        "pinyin": "tā men bǎo cún le shì chǎng gǎi zào yǐ lái de cǎi fǎng jì lù。"
+      }
+    },
+    {
+      "hanzi": "细节",
+      "pinyin": "xì jié",
+      "meaning": "detail",
+      "hint": "核对细节",
+      "example": {
+        "zh": "在公开故事前，先请讲述者核对细节。",
+        "en": "Ask narrators to check the details before publishing their stories.",
+        "pinyin": "zài gōng kāi gù shì qián， xiān qǐng jiǎng shù zhě hé duì xì jié。"
+      }
+    },
+    {
+      "hanzi": "来源",
+      "pinyin": "lái yuán",
+      "meaning": "source; origin",
+      "hint": "标明来源",
+      "example": {
+        "zh": "每段引语下面都标明了来源。",
+        "en": "Each quotation had its source below it.",
+        "pinyin": "měi duàn yǐn yǔ xià miàn dōu biāo míng le lái yuán。"
+      }
+    },
+    {
+      "hanzi": "语气",
+      "pinyin": "yǔ qì",
+      "meaning": "tone of voice",
+      "hint": "保留语气",
+      "example": {
+        "zh": "编辑尽量保留讲述者的语气。",
+        "en": "The editor tried to preserve the speaker’s tone.",
+        "pinyin": "biān jí jǐn liàng bǎo liú jiǎng shù zhě de yǔ qì。"
+      }
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóng yì",
+      "meaning": "agree; give permission",
+      "hint": "取得同意",
+      "example": {
+        "zh": "整理录音前需要取得受访者的同意。",
+        "en": "Get the interviewees’ permission before editing their recordings.",
+        "pinyin": "zhěng lǐ lù yīn qián xū yào qǔ dé shòu fǎng zhě de tóng yì。"
+      }
+    },
+    {
+      "hanzi": "以来",
+      "pinyin": "yǐ lái",
+      "meaning": "since",
+      "hint": "搬迁以来",
+      "example": {
+        "zh": "摊位搬迁以来，附近来的客人变了。",
+        "en": "Since the stall relocated, its local customers have changed.",
+        "pinyin": "tān wèi bān qiān yǐ lái， fù jìn lái de kè rén biàn le。"
+      }
+    },
+    {
+      "hanzi": "亲历",
+      "pinyin": "qīn lì",
+      "meaning": "experience firsthand",
+      "hint": "亲历变化",
+      "example": {
+        "zh": "两位居民都亲历了市场改造。",
+        "en": "Two residents experienced the market renovation firsthand.",
+        "pinyin": "liǎng wèi jū mín dōu qīn lì le shì chǎng gǎi zào。"
+      }
+    },
+    {
+      "hanzi": "原话",
+      "pinyin": "yuán huà",
+      "meaning": "original words; exact quotation",
+      "hint": "保留原话",
+      "example": {
+        "zh": "遇到有争议的部分，可以保留双方的原话。",
+        "en": "For disputed sections, you can retain both parties’ own words.",
+        "pinyin": "yù dào yǒu zhēng yì de bù fen， kě yǐ bǎo liú shuāng fāng de yuán huà。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Write a short account that credits different speakers and preserves uncertainty.",
+      "lines": [
+        {
+          "chinese": "两位居民都记得修伞摊搬过家，可是说的年份不一样。",
+          "english": "Both residents remember the umbrella stall moving, but they give different years.",
+          "pinyin": "liǎng wèi jū mín dōu jì de xiū sǎn tān bān guò jiā， kě shì shuō de nián fèn bù yí yàng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我们有照片或登记表可以核对吗？",
+          "english": "Do we have photos or registration forms to check?",
+          "pinyin": "wǒ men yǒu zhào piàn huò dēng jì biǎo kě yǐ hé duì ma？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "旧照片没有日期。我们只知道摊位后来搬到了市场入口。",
+          "english": "The old photo is undated. We only know the stall later moved to the market entrance.",
+          "pinyin": "jiù zhào piàn méi yǒu rì qī。 wǒ men zhī zhī dào tān wèi hòu lái bān dào le shì chǎng rù kǒu。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那把他们的回忆分别写出来，注明时间有不同说法。",
+          "english": "Then present the two recollections separately and note that the timing is disputed.",
+          "pinyin": "nà bǎ tā men de huí yì fēn bié xiě chū lái， zhù míng shí jiān yǒu bù tóng shuō fǎ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "可以引用他们的原话吗？",
+          "english": "Can we quote their exact words?",
+          "pinyin": "kě yǐ yǐn yòng tā men de yuán huà ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先给他们看相关段落，得到同意以后再公开。",
+          "english": "Show them those paragraphs and get their permission before publishing.",
+          "pinyin": "xiān gěi tā men kàn xiàng guān duàn luò， dé dào tóng yì yǐ hòu zài gōng kāi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Two recollections on one label",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "学生整理旧市场的故事时，一位居民记得修伞摊在市场改造前搬走，另一位则说是改造期间搬的。两人都认得新址，但现有照片没有日期，不能解决时间上的分歧。学生没有选一个版本当成事实。",
+          "english": "When students were collecting stories about the old market, one resident remembered the umbrella repair stall moving before redevelopment and another said it moved during it. Both recognized the new location, but the available photo had no date and could not settle the timing. The students did not choose one version as fact.",
+          "pinyin": "xué shēng zhěng lǐ jiù shì chǎng de gù shì shí， yí wèi jū mín jì de xiū sǎn tān zài shì chǎng gǎi zào qián bān zǒu， lìng yí wèi zé shuō shì gǎi zào qī jiān bān de。 liǎng rén dōu rèn de xīn zhǐ， dàn xiàn yǒu zhào piàn méi yǒu rì qī， bù néng jiě jué shí jiān shàng de fēn qí。 xué shēng méi yǒu xuǎn yí gè bǎn běn dàng chéng shì shí。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "他们先描写两人都认得的新摊位，再分别叙述两种回忆，把年份写为待核实。展示前，他们请两人检查各自的话，并征得同意。说明最后请参观者提供有日期的照片，为下一步核对留下机会。",
+          "english": "They first described the new stall both recognized, then presented the accounts separately and marked the date as unverified. They asked both residents to check their own words and consent before the display. A note invited visitors to contribute dated photos so the team could investigate further.",
+          "pinyin": "tā men xiān miáo xiě liǎng rén dōu rèn de de xīn tān wèi， zài fēn bié xù shù liǎng zhǒng huí yì， bǎ nián fèn xiě wèi dài hé shí。 zhǎn shì qián， tā men qǐng liǎng rén jiǎn chá gè zì de huà， bìng zhēng dé tóng yì。 shuō míng zuì hòu qǐng cān guān zhě tí gōng yǒu rì qī de zhào piàn， wèi xià yí bù hé duì liú xià jī huì。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l20-g1",
+      "title": "描写 and 叙述",
+      "formula": "描写 + setting or appearance / 叙述 + what happened",
+      "summary": "描写 creates a picture of a scene or detail. 叙述 recounts events and often follows an order.",
+      "examples": [
+        {
+          "zh": "她用两句话描写了修伞摊的样子。",
+          "en": "She described the umbrella repair stall in two sentences.",
+          "pinyin": "tā yòng liǎng jù huà miáo xiě le xiū sǎn tān de yàng zi。"
+        },
+        {
+          "zh": "她按时间顺序叙述了摊位搬走的经过。",
+          "en": "She recounted the stall’s relocation in chronological order.",
+          "pinyin": "tā àn shí jiān shùn xù xù shù le tān wèi bān zǒu de jīng guò。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l20-g2",
+      "title": "Describe changes since an event",
+      "formula": "event + 以来 + clause / event + 以来的 + noun",
+      "summary": "以来 frames a whole statement about the time since an event. Add 的 when that time phrase modifies a noun, as in 搬迁以来的变化.",
+      "examples": [
+        {
+          "zh": "摊位搬迁以来，附近来的客人变了。",
+          "en": "Since the stall relocated, its local customers have changed.",
+          "pinyin": "tān wèi bān qiān yǐ lái， fù jìn lái de kè rén biàn le。"
+        },
+        {
+          "zh": "他们保存了市场改造以来的采访记录。",
+          "en": "They kept interview records dating back to the start of the market redevelopment.",
+          "pinyin": "tā men bǎo cún le shì chǎng gǎi zào yǐ lái de cǎi fǎng jì lù。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l20-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Since the relocation, the stall’s local customers have changed.",
+      "tokens": [
+        {
+          "zh": "以来，",
+          "pinyin": "yǐ lái，"
+        },
+        {
+          "zh": "变了。",
+          "pinyin": "biàn le。"
+        },
+        {
+          "zh": "摊位搬迁",
+          "pinyin": "tān wèi bān qiān"
+        },
+        {
+          "zh": "附近来的客人",
+          "pinyin": "fù jìn lái de kè rén"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "以来 places the change in the period following the relocation."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l20-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the verb for recounting the sequence.",
+      "sentenceBefore": "她按时间顺序",
+      "sentenceAfter": "了摊位搬走的过程。",
+      "options": [
+        {
+          "text": "同意",
+          "explanation": "It means giving agreement."
+        },
+        {
+          "text": "叙述",
+          "explanation": "It follows the events over time."
+        },
+        {
+          "text": "描写",
+          "explanation": "It better suits the appearance of a scene or object."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l20-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What fact do the two residents agree on?",
+      "audioText": "两人说的年份不一样，但都记得摊位后来搬到市场入口。",
+      "options": [
+        {
+          "text": "后来搬到了市场入口。",
+          "explanation": "They agree on the later location."
+        },
+        {
+          "text": "具体搬迁年月。",
+          "explanation": "Their dates differ."
+        },
+        {
+          "text": "摊位一直没有搬过。",
+          "explanation": "Both recall a move."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l20-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Attribute the accounts rather than choosing a date without evidence.",
+      "speakerLine": "我们把其中一个年份直接写进说明，可以吗？",
+      "options": [
+        {
+          "text": "可以，先说出来的必然正确。",
+          "explanation": "Presentation order does not verify a memory."
+        },
+        {
+          "text": "不用任何说明，把两个人的说法拼成一句。",
+          "explanation": "That obscures disagreement."
+        },
+        {
+          "text": "先分别写两位居民的说法，并注明年份还没有核实。",
+          "explanation": "This preserves the sources and uncertainty."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write an exhibition note about the umbrella repair stall. State what is shared by both accounts, name the difference and ask for useful evidence.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "两位居民都记得修伞摊后来搬到市场入口。一位说搬迁发生在改造前，另一位记得是在改造期间。现存照片没有日期，具体年份还未核实。如果您保存有带日期的照片或登记资料，欢迎和我们联系。",
+    "checklist": [
+      "Keep the common location separate from the disputed timing.",
+      "Attribute both accounts.",
+      "Request evidence that could clarify the date."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l20-q1",
+      "prompt": "Why could the available photo not resolve the dispute?",
+      "options": [
+        {
+          "text": "两人不认识照片中的地点。",
+          "explanation": "Both knew the later location."
+        },
+        {
+          "text": "照片没有日期。",
+          "explanation": "It could not establish when the move happened."
+        },
+        {
+          "text": "照片没有拍摄任何摊位。",
+          "explanation": "The problem was the missing date."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l20-q2",
+      "prompt": "What happened before the exhibition opened?",
+      "options": [
+        {
+          "text": "学生请受访者核对各自的话并同意公开。",
+          "explanation": "Review and consent came before publication."
+        },
+        {
+          "text": "学生删去了所有引语。",
+          "explanation": "The accounts were retained."
+        },
+        {
+          "text": "学生宣布两人的说法都是错误的。",
+          "explanation": "They marked the question as open."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l20-q3",
+      "prompt": "How could visitors help resolve the timing?",
+      "options": [
+        {
+          "text": "只投票选择喜欢的说法。",
+          "explanation": "Preferences do not establish a date."
+        },
+        {
+          "text": "重新制作一个没有日期的标签。",
+          "explanation": "The missing date would remain unresolved."
+        },
+        {
+          "text": "提供有日期的照片。",
+          "explanation": "A dated image could narrow the time frame."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

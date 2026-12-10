@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 7,
+  "number": 26,
+  "slug": "hsk6-an-exhibition-without-a-label",
+  "title": "An exhibition without a label",
+  "chinese": "没有说明牌的展览",
+  "pinyin": "méi yǒu shuō míng pái de zhǎn lǎn",
+  "subtitle": "Compare how different explanatory labels affect visitors’ interpretation.",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 阐述、阐明 and 表述.",
+    "Explain which context a label needs to supply.",
+    "Summarize a comparison without assuming one format suits every audience."
+  ],
+  "words": [
+    {
+      "hanzi": "阐述",
+      "pinyin": "chǎn shù",
+      "meaning": "expound; set out a position in detail",
+      "hint": "阐述原则",
+      "example": {
+        "zh": "策展人在长文中阐述了展出的原则。",
+        "en": "The curator explained the exhibition principles in a longer essay.",
+        "pinyin": "cè zhǎn rén zài cháng wén zhōng chǎn shù le zhǎn chū de yuán zé。"
+      }
+    },
+    {
+      "hanzi": "阐明",
+      "pinyin": "chǎn míng",
+      "meaning": "clarify; make a point explicit",
+      "hint": "阐明区别",
+      "example": {
+        "zh": "短说明应先阐明作品和照片之间的关系。",
+        "en": "The short label should clarify how the work and photograph are related.",
+        "pinyin": "duǎn shuō míng yìng xiān chǎn míng zuò pǐn hé zhào piàn zhī jiān de guān xì。"
+      }
+    },
+    {
+      "hanzi": "表述",
+      "pinyin": "biǎo shù",
+      "meaning": "formulate; express in words",
+      "hint": "改变表述",
+      "example": {
+        "zh": "两种表述的长短不同，但事实一致。",
+        "en": "The two wordings differ in length, but their facts match.",
+        "pinyin": "liǎng zhǒng biǎo shù de cháng duǎn bù tóng， dàn shì shí yí zhì。"
+      }
+    },
+    {
+      "hanzi": "语境",
+      "pinyin": "yǔ jìng",
+      "meaning": "context of language or interpretation",
+      "hint": "放回语境",
+      "example": {
+        "zh": "她建议把引语放回当时的语境。",
+        "en": "She suggested placing the quotation in its original context.",
+        "pinyin": "tā jiàn yì bǎ yǐn yǔ fàng huí dāng shí de yǔ jìng。"
+      }
+    },
+    {
+      "hanzi": "解读",
+      "pinyin": "jiě dú",
+      "meaning": "read; interpret",
+      "hint": "不同解读",
+      "example": {
+        "zh": "开放式展览允许观众作出不同解读。",
+        "en": "The open-ended exhibit allows visitors to interpret it differently.",
+        "pinyin": "kāi fàng shì zhǎn lǎn yǔn xǔ guān zhòng zuò chū bù tóng jiě dú。"
+      }
+    },
+    {
+      "hanzi": "媒介",
+      "pinyin": "méi jiè",
+      "meaning": "medium",
+      "hint": "作品媒介",
+      "example": {
+        "zh": "说明应说清楚照片是作品的媒介还是历史记录。",
+        "en": "The label should say whether the photograph is the medium of the work or a historical record.",
+        "pinyin": "shuō míng yìng shuō qīng chǔ zhào piàn shì zuò pǐn de méi jiè hái shì lì shǐ jì lù。"
+      }
+    },
+    {
+      "hanzi": "线索",
+      "pinyin": "xiàn suǒ",
+      "meaning": "clue; thread",
+      "hint": "保留线索",
+      "example": {
+        "zh": "短说明保留几条能帮助辨认作品的线索。",
+        "en": "The short label retains clues that help identify the work.",
+        "pinyin": "duǎn shuō míng bǎo liú jǐ tiáo néng bāng zhù biàn rèn zuò pǐn de xiàn suǒ。"
+      }
+    },
+    {
+      "hanzi": "阐释",
+      "pinyin": "chǎn shì",
+      "meaning": "interpret; offer an explanation",
+      "hint": "策展阐释",
+      "example": {
+        "zh": "长文集中提供策展人的阐释。",
+        "en": "The long text contains the curator’s interpretation.",
+        "pinyin": "cháng wén jí zhōng tí gōng cè zhǎn rén de chǎn shì。"
+      }
+    },
+    {
+      "hanzi": "歧义",
+      "pinyin": "qí yì",
+      "meaning": "ambiguity; multiple readings",
+      "hint": "避免歧义",
+      "example": {
+        "zh": "写明拍摄年代有助于避免歧义。",
+        "en": "Stating when the photograph was taken can reduce ambiguity.",
+        "pinyin": "xiě míng pāi shè nián dài yǒu zhù yú bì miǎn qí yì。"
+      }
+    },
+    {
+      "hanzi": "取舍",
+      "pinyin": "qǔ shě",
+      "meaning": "decide what to keep or leave out",
+      "hint": "文字取舍",
+      "example": {
+        "zh": "短标签的文字需要仔细取舍。",
+        "en": "A short label requires deliberate choices about wording.",
+        "pinyin": "duǎn biāo qiān de wén zì xū yào zǐ xì qǔ shě。"
+      }
+    },
+    {
+      "hanzi": "附属",
+      "pinyin": "fù shǔ",
+      "meaning": "attached; ancillary",
+      "hint": "附属材料",
+      "example": {
+        "zh": "附属材料放在展厅出口供人查阅。",
+        "en": "Supporting materials are available at the exit.",
+        "pinyin": "fù shǔ cái liào fàng zài zhǎn tīng chū kǒu gòng rén chá yuè。"
+      }
+    },
+    {
+      "hanzi": "定位",
+      "pinyin": "dìng wèi",
+      "meaning": "position or define the role of",
+      "hint": "明确定位",
+      "example": {
+        "zh": "新说明帮助参观者确定材料的定位。",
+        "en": "The revised label helps visitors determine each item’s role.",
+        "pinyin": "xīn shuō míng bāng zhù cān guān zhě què dìng cái liào de dìng wèi。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare how different explanatory labels affect visitors’ interpretation.",
+      "lines": [
+        {
+          "chinese": "入口处一块说明牌都没有，你看出墙上的照片是什么了吗？",
+          "english": "There is no label at the entrance. Can you tell what the photo on the wall is?",
+          "pinyin": "rù kǒu chù yí kuài shuō míng pái dōu méi yǒu， nǐ kàn chū qiáng shàng de zhào piàn shì shén me le ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我原以为它是作品，后来听讲解才知道它记录的是制作过程。",
+          "english": "I thought it was the artwork, but after the talk I learned it documented the production.",
+          "pinyin": "wǒ yuán yǐ wèi tā shì zuò pǐn， hòu lái tīng jiǎng jiě cái zhī dào tā jì lù de shì zhì zuò guò chéng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "是不是每一面墙都要挂一篇长文？",
+          "english": "Should we hang a long essay on every wall?",
+          "pinyin": "shì bu shì měi yí miàn qiáng dōu yào guà yì piān cháng wén？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不一定。先用短标签阐明照片和作品的关系，长文可留在出口。",
+          "english": "Not necessarily. A short label can clarify the relationship, and the essay can stay at the exit.",
+          "pinyin": "bù yí dìng。 xiān yòng duǎn biāo qiān chǎn míng zhào piàn hé zuò pǐn de guān xì， cháng wén kě liú zài chū kǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那短标签要不要告诉大家应该怎样评价作品？",
+          "english": "Should the label tell everyone how to evaluate the work?",
+          "pinyin": "nà duǎn biāo qiān yào bu yào gào sù dà jiā yīng gāi zěn yàng píng jià zuò pǐn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不用规定感受，只给判断需要的背景和线索。",
+          "english": "No need to prescribe a response. Give the context and clues people need.",
+          "pinyin": "bú yòng guī dìng gǎn shòu， zhī gěi pàn duàn xū yào de bèi jǐng hé xiàn suǒ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Preserving open interpretation without withholding context",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "美术馆第一次试展没有放说明牌，希望观众自由观看。访谈却发现，多数初次到访者把制作过程照片当成了展出的作品，因而错过旁边的小件成品。熟悉创作背景的常客比较容易区分两者。",
+          "english": "A gallery held a trial without labels to encourage open viewing. Interviews found that most first-time visitors mistook a production photograph for the artwork and missed the small nearby finished piece. Regulars familiar with the context were better able to tell the two apart.",
+          "pinyin": "měi shù guǎn dì yī cì shì zhǎn méi yǒu fàng shuō míng pái， xī wàng guān zhòng zì yóu guān kàn。 fǎng tán què fā xiàn， duō shù chū cì dào fǎng zhě bǎ zhì zuò guò chéng zhào piàn dàng chéng le zhǎn chū de zuò pǐn， yīn ér cuò guò páng biān de xiǎo jiàn chéng pǐn。 shú xī chuàng zuò bèi jǐng de cháng kè bǐ jiào róng yì qū fēn liǎng zhě。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "第二次试展在入口提供两句说明，阐明照片与实物的关系，没有规定作品应当怎样解读。关于创作动机和历史背景的长文移到出口。工作人员计划比较两版能否帮助初次访客定位作品，以及两组访客是否仍提出多样的解读。",
+          "english": "The second show offered two sentences at the entrance to clarify how the photograph and finished piece related without prescribing an interpretation. An essay on motive and history moved to the exit. Staff planned to compare whether first-time visitors could locate the work and whether both visitor groups still offered diverse readings.",
+          "pinyin": "dì èr cì shì zhǎn zài rù kǒu tí gōng liǎng jù shuō míng， chǎn míng zhào piàn yǔ shí wù de guān xì， méi yǒu guī dìng zuò pǐn yīng dāng zěn yàng jiě dú。 guān yú chuàng zuò dòng jī hé lì shǐ bèi jǐng de cháng wén yí dào chū kǒu。 gōng zuò rén yuán jì huà bǐ jiào liǎng bǎn néng fǒu bāng zhù chū cì fǎng kè dìng wèi zuò pǐn， yǐ jí liǎng zǔ fǎng kè shì fǒu réng tí chū duō yàng de jiě dú。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l26-g1",
+      "title": "阐述、阐明 and 表述",
+      "formula": "阐述观点 / 阐明关系 / 修改表述",
+      "summary": "阐述 presents a position in detail. 阐明 clarifies a particular point. 表述 concerns how something is expressed, whether briefly or at length.",
+      "examples": [
+        {
+          "zh": "策展人在长文中阐述了展出的原则。",
+          "en": "The curator explained the exhibition principles in a longer essay.",
+          "pinyin": "cè zhǎn rén zài cháng wén zhōng chǎn shù le zhǎn chū de yuán zé。"
+        },
+        {
+          "zh": "短说明应先阐明作品和照片之间的关系。",
+          "en": "The short label should clarify how the work and photograph are related.",
+          "pinyin": "duǎn shuō míng yìng xiān chǎn míng zuò pǐn hé zhào piàn zhī jiān de guān xì。"
+        },
+        {
+          "zh": "两种表述的长短不同，但事实一致。",
+          "en": "The two wordings differ in length, but their facts match.",
+          "pinyin": "liǎng zhǒng biǎo shù de cháng duǎn bù tóng， dàn shì shí yí zhì。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l26-g2",
+      "title": "Give context while keeping interpretation open",
+      "formula": "阐明 + relationship，without + prescribing a reading",
+      "summary": "A short factual link can resolve a specific confusion without telling visitors what they must think about the work.",
+      "examples": [
+        {
+          "zh": "不一定。先用短标签阐明照片和作品的关系，长文可留在出口。",
+          "en": "Not necessarily. A short label can clarify the relationship, and the essay can stay at the exit.",
+          "pinyin": "bù yí dìng。 xiān yòng duǎn biāo qiān chǎn míng zhào piàn hé zuò pǐn de guān xì， cháng wén kě liú zài chū kǒu。"
+        },
+        {
+          "zh": "不用规定感受，只给判断需要的背景和线索。",
+          "en": "No need to prescribe a response. Give the context and clues people need.",
+          "pinyin": "bú yòng guī dìng gǎn shòu， zhī gěi pàn duàn xū yào de bèi jǐng hé xiàn suǒ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l26-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "An entrance label clarified the relationship between the photograph and the object.",
+      "tokens": [
+        {
+          "zh": "阐明了",
+          "pinyin": "chǎn míng le"
+        },
+        {
+          "zh": "与实物",
+          "pinyin": "yǔ shí wù"
+        },
+        {
+          "zh": "入口说明",
+          "pinyin": "rù kǒu shuō míng"
+        },
+        {
+          "zh": "照片",
+          "pinyin": "zhào piàn"
+        },
+        {
+          "zh": "的关系。",
+          "pinyin": "de guān xì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "阐明 points to a specific distinction made clear to visitors."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l26-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Use the verb for clearly explaining a relationship.",
+      "sentenceBefore": "标签用一句话",
+      "sentenceAfter": "了草图与成品的关系。",
+      "options": [
+        {
+          "text": "歧义",
+          "explanation": "It is a noun for ambiguity."
+        },
+        {
+          "text": "阐明",
+          "explanation": "The action makes a particular relation clear."
+        },
+        {
+          "text": "定位",
+          "explanation": "This would not take 的关系 naturally here."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l26-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What did the visitor initially mistake for the work?",
+      "audioText": "进门没有说明，我一开始把记录制作过程的照片当成作品了。",
+      "options": [
+        {
+          "text": "记录制作过程的照片",
+          "explanation": "That was mistaken for the work."
+        },
+        {
+          "text": "出口处的长文",
+          "explanation": "The original exhibition had no explanatory text there."
+        },
+        {
+          "text": "旁边的小件成品",
+          "explanation": "The product was missed."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l26-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Keep the exhibition open to interpretation while preventing the factual confusion.",
+      "speakerLine": "能不能直接告诉所有观众作品应该怎么理解？",
+      "options": [
+        {
+          "text": "不能提供任何事实，否则没人能自由观看。",
+          "explanation": "Fact and interpretation can be separated."
+        },
+        {
+          "text": "只写一个正确结论，让所有人照抄。",
+          "explanation": "This sacrifices independent interpretation."
+        },
+        {
+          "text": "先说明照片记录什么、实物在哪里，评价仍由观众自己形成。",
+          "explanation": "It provides essential background without prescribing a response."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize what surprised the curators, how they changed the labels and the two outcomes they still plan to check.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "美术馆原先不设说明牌，希望观众自由解读，却发现不少初访者把过程照片误作作品，没注意到实物。第二次试展在入口用短说明阐明两者关系，将讨论背景和创作动机的长文放在出口。工作人员还将比较初访者能否辨认作品，以及观众能否保有多样解读。",
+    "checklist": [
+      "Name the original purpose and unintended confusion.",
+      "Keep short background and long interpretation distinct.",
+      "Preserve both evaluation criteria."
+    ],
+    "source": "美术馆第一次试展没有放说明牌，希望观众自由观看。访谈却发现，多数初次到访者把制作过程照片当成了展出的作品，因而错过旁边的小件成品。熟悉创作背景的常客比较容易区分两者。\n\n第二次试展在入口提供两句说明，阐明照片与实物的关系，没有规定作品应当怎样解读。关于创作动机和历史背景的长文移到出口。工作人员计划比较两版能否帮助初次访客定位作品，以及两组访客是否仍提出多样的解读。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l26-q1",
+      "prompt": "Why did first-time visitors miss the finished piece?",
+      "options": [
+        {
+          "text": "常客拿走了作品。",
+          "explanation": "The issue was interpretation rather than removal."
+        },
+        {
+          "text": "把过程照片当成了作品。",
+          "explanation": "This was the observed confusion."
+        },
+        {
+          "text": "成品没有出现在馆内。",
+          "explanation": "It was displayed beside the photograph."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l26-q2",
+      "prompt": "Where did the longer explanation go?",
+      "options": [
+        {
+          "text": "展厅出口。",
+          "explanation": "Interested visitors can read it after viewing."
+        },
+        {
+          "text": "所有作品的正中央。",
+          "explanation": "The entrance received only two sentences."
+        },
+        {
+          "text": "全部删掉。",
+          "explanation": "The longer interpretation remained available."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l26-q3",
+      "prompt": "What are the staff checking besides correct identification?",
+      "options": [
+        {
+          "text": "每位访客的身份。",
+          "explanation": "There is no such requirement."
+        },
+        {
+          "text": "所有人是否给出了相同结论。",
+          "explanation": "Uniformity is not the project’s aim."
+        },
+        {
+          "text": "访客的解读是否仍然多样。",
+          "explanation": "They want to preserve interpretive freedom."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

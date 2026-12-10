@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 8,
+  "number": 29,
+  "slug": "hsk5-opposing-memories",
+  "title": "Opposing memories",
+  "chinese": "同一件事的不同记忆",
+  "pinyin": "tóng yí jiàn shì de bù tóng jì yì",
+  "subtitle": "Compare two memories of the same event and find where they can coexist.",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 记忆 from 印象.",
+    "Use 连…都… for a surprising additional case.",
+    "Write a shared recollection without deciding what neither person could see."
+  ],
+  "words": [
+    {
+      "hanzi": "记忆",
+      "pinyin": "jì yì",
+      "meaning": "memory; process of remembering",
+      "hint": "保留的记忆",
+      "example": {
+        "zh": "我对进门之前的事还保留着清楚的记忆。",
+        "en": "I still have a clear memory of what happened before I went in.",
+        "pinyin": "wǒ duì jìn mén zhī qián de shì hái bǎo liú zhe qīng chǔ de jì yì。"
+      }
+    },
+    {
+      "hanzi": "印象",
+      "pinyin": "yìn xiàng",
+      "meaning": "impression; an overall remembered feeling",
+      "hint": "留下印象",
+      "example": {
+        "zh": "那天给我留下的印象是大家都很着急。",
+        "en": "I remember getting the impression that everyone was in a hurry that day.",
+        "pinyin": "nà tiān gěi wǒ liú xià de yìn xiàng shì dà jiā dōu hěn zháo jí。"
+      }
+    },
+    {
+      "hanzi": "回忆",
+      "pinyin": "huí yì",
+      "meaning": "recall; recollection",
+      "hint": "各自的回忆",
+      "example": {
+        "zh": "两个人先写下各自的回忆。",
+        "en": "They first wrote down their own recollections.",
+        "pinyin": "liǎng gè rén xiān xiě xià gè zì de huí yì。"
+      }
+    },
+    {
+      "hanzi": "细节",
+      "pinyin": "xì jié",
+      "meaning": "detail",
+      "hint": "具体细节",
+      "example": {
+        "zh": "两人的大致说法一样，只在几个细节上不同。",
+        "en": "Their broad accounts matched, differing only in a few details.",
+        "pinyin": "liǎng rén de dà zhì shuō fǎ yí yàng， zhī zài jǐ gè xì jié shàng bù tóng。"
+      }
+    },
+    {
+      "hanzi": "顺序",
+      "pinyin": "shùn xù",
+      "meaning": "order; sequence",
+      "hint": "事情的顺序",
+      "example": {
+        "zh": "他不太确定事情发生的顺序。",
+        "en": "He is unsure about the sequence of events.",
+        "pinyin": "tā bú tài què dìng shì qíng fā shēng de shùn xù。"
+      }
+    },
+    {
+      "hanzi": "误会",
+      "pinyin": "wù huì",
+      "meaning": "misunderstand; misunderstanding",
+      "hint": "产生误会",
+      "example": {
+        "zh": "站在不同位置容易产生误会。",
+        "en": "It is easy to misunderstand when people stand in different places.",
+        "pinyin": "zhàn zài bù tóng wèi zhì róng yì chǎn shēng wù huì。"
+      }
+    },
+    {
+      "hanzi": "角度",
+      "pinyin": "jiǎo dù",
+      "meaning": "angle; perspective",
+      "hint": "从另一个角度",
+      "example": {
+        "zh": "从另一个角度看，两个人可能都没有说错。",
+        "en": "From another perspective, both accounts may be right.",
+        "pinyin": "cóng lìng yí gè jiǎo dù kàn， liǎng gè rén kě néng dōu méi yǒu shuō cuò。"
+      }
+    },
+    {
+      "hanzi": "证实",
+      "pinyin": "zhèng shí",
+      "meaning": "confirm as true",
+      "hint": "记录证实",
+      "example": {
+        "zh": "门口的记录只能证实有人等过。",
+        "en": "The entry log can only confirm that someone waited.",
+        "pinyin": "mén kǒu de jì lù zhǐ néng zhèng shí yǒu rén děng guò。"
+      }
+    },
+    {
+      "hanzi": "现场",
+      "pinyin": "xiàn chǎng",
+      "meaning": "the scene; on site",
+      "hint": "到达现场",
+      "example": {
+        "zh": "他七点半才到达现场。",
+        "en": "He did not reach the scene until half past seven.",
+        "pinyin": "tā qī diǎn bàn cái dào dá xiàn chǎng。"
+      }
+    },
+    {
+      "hanzi": "清楚",
+      "pinyin": "qīng chu",
+      "meaning": "clear; clearly",
+      "hint": "记得很清楚",
+      "example": {
+        "zh": "她记得很清楚，当时站在东门外。",
+        "en": "She clearly remembers standing outside the east entrance.",
+        "pinyin": "tā jì de hěn qīng chǔ， dāng shí zhàn zài dōng mén wài。"
+      }
+    },
+    {
+      "hanzi": "甚至",
+      "pinyin": "shèn zhì",
+      "meaning": "even; go as far as",
+      "hint": "甚至忘了",
+      "example": {
+        "zh": "他甚至忘了自己带的是哪一把伞。",
+        "en": "He even forgot which umbrella he brought.",
+        "pinyin": "tā shèn zhì wàng le zì jǐ dài de shì nǎ yì bǎ sǎn。"
+      }
+    },
+    {
+      "hanzi": "保留",
+      "pinyin": "bǎo liú",
+      "meaning": "keep; preserve",
+      "hint": "保留两种说法",
+      "example": {
+        "zh": "编辑决定保留两种说法。",
+        "en": "The editor decided to keep both accounts.",
+        "pinyin": "biān jí jué dìng bǎo liú liǎng zhǒng shuō fǎ。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare two memories of the same event and find where they can coexist.",
+      "lines": [
+        {
+          "chinese": "我记得最后一场电影七点就开始了，入场前根本不用等。",
+          "english": "I remember the final film starting at seven, and there was no wait to enter.",
+          "pinyin": "wǒ jì de zuì hòu yì chǎng diàn yǐng qī diǎn jiù kāi shǐ le， rù chǎng qián gēn běn bú yòng děng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "奇怪，我连门票都买好了，还在外面等了十分钟。",
+          "english": "That’s odd. I had even bought my ticket, and I still waited outside ten minutes.",
+          "pinyin": "qí guài， wǒ lián mén piào dōu mǎi hǎo le， hái zài wài miàn děng le shí fēn zhōng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "你从哪个门进去的？",
+          "english": "Which entrance did you use?",
+          "pinyin": "nǐ cóng nǎ gè mén jìn qù de？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "东门。你呢？",
+          "english": "The east entrance. How about you?",
+          "pinyin": "dōng mén。 nǐ ne？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我跟着志愿者从西门进的，没看见东门外的队。",
+          "english": "I followed a volunteer through the west entrance and didn't see the line at the east gate.",
+          "pinyin": "wǒ gēn zhe zhì yuàn zhě cóng xī mén jìn de， méi kàn jiàn dōng mén wài de duì。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那我们至少能确定，说的是同一场电影的两个入口。",
+          "english": "Then we can at least say we’re talking about separate entrances to the same film.",
+          "pinyin": "nà wǒ men zhì shǎo néng què dìng， shuō de shì tóng yì chǎng diàn yǐng de liǎng gè rù kǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The two doors",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "小韩和同伴谈起上周电影节。小韩说自己到场后很快入场，确认那天“没人排队”；同伴却记得在东门等过十分钟。两人重新看了地图和门票，才发现小韩由西门的志愿者引导进场，而同伴用的是东门的普通通道。",
+          "english": "Han and a friend recalled last week’s film festival. Han entered quickly on arrival and concluded there was “no line”; the friend remembered a ten-minute wait at the east entrance. They checked the map and tickets and realized a volunteer had brought Han in through the west entrance while the friend used the general east entrance.",
+          "pinyin": "xiǎo hán hé tóng bàn tán qǐ shàng zhōu diàn yǐng jié。 xiǎo hán shuō zì jǐ dào chǎng hòu hěn kuài rù chǎng， què rèn nà tiān “ méi rén pái duì ”； tóng bàn què jì de zài dōng mén děng guò shí fēn zhōng。 liǎng rén chóng xīn kàn le dì tú hé mén piào， cái fā xiàn xiǎo hán yóu xī mén de zhì yuàn zhě yǐn dǎo jìn chǎng， ér tóng bàn yòng de shì dōng mén de pǔ tōng tōng dào。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "两人最后把回忆分别写下来，地点不同的细节没有删掉。关于是不是所有观众都准时入场，他们没有记录能证实，所以没有把自己的记忆当成全场情况。",
+          "english": "They wrote both recollections and retained the different locations. They had no records establishing whether everyone entered on time, so they did not treat their memories as an account of the whole audience.",
+          "pinyin": "liǎng rén zuì hòu bǎ huí yì fēn bié xiě xià lái， dì diǎn bù tóng de xì jié méi yǒu shān diào。 guān yú shì bu shì suǒ yǒu guān zhòng dōu zhǔn shí rù chǎng， tā men méi yǒu jì lù néng zhèng shí， suǒ yǐ méi yǒu bǎ zì jǐ de jì yì dàng chéng quán chǎng qíng kuàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l29-g1",
+      "title": "记忆 and 印象",
+      "formula": "对事件的记忆 / 对场面的印象",
+      "summary": "记忆 can refer to a remembered event or fact. 印象 often describes the overall effect a scene or person left on you.",
+      "examples": [
+        {
+          "zh": "我对进门之前的事还保留着清楚的记忆。",
+          "en": "I still have a clear memory of what happened before I went in.",
+          "pinyin": "wǒ duì jìn mén zhī qián de shì hái bǎo liú zhe qīng chǔ de jì yì。"
+        },
+        {
+          "zh": "那天给我留下的印象是大家都很着急。",
+          "en": "I remember getting the impression that everyone was in a hurry that day.",
+          "pinyin": "nà tiān gěi wǒ liú xià de yìn xiàng shì dà jiā dōu hěn zháo jí。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l29-g2",
+      "title": "Emphasize an unexpected case",
+      "formula": "连 + surprising item or case + 都 + outcome",
+      "summary": "连…都… puts emphasis on something especially unlikely or revealing. Here having a ticket still did not remove the wait.",
+      "examples": [
+        {
+          "zh": "奇怪，我连门票都买好了，还在外面等了十分钟。",
+          "en": "That’s odd. I had even bought my ticket, and I still waited outside ten minutes.",
+          "pinyin": "qí guài， wǒ lián mén piào dōu mǎi hǎo le， hái zài wài miàn děng le shí fēn zhōng。"
+        },
+        {
+          "zh": "他甚至忘了自己带的是哪一把伞。",
+          "en": "He even forgot which umbrella he brought.",
+          "pinyin": "tā shèn zhì wàng le zì jǐ dài de shì nǎ yì bǎ sǎn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l29-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "He even forgot which umbrella he brought.",
+      "tokens": [
+        {
+          "zh": "甚至",
+          "pinyin": "shèn zhì"
+        },
+        {
+          "zh": "自己带的是",
+          "pinyin": "zì jǐ dài de shì"
+        },
+        {
+          "zh": "他",
+          "pinyin": "tā"
+        },
+        {
+          "zh": "忘了",
+          "pinyin": "wàng le"
+        },
+        {
+          "zh": "哪一把伞。",
+          "pinyin": "nǎ yì bǎ sǎn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "甚至 highlights the unexpected detail."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l29-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Say the busy feeling is an overall impression.",
+      "sentenceBefore": "那天给我留下的",
+      "sentenceAfter": "是大家都很着急。",
+      "options": [
+        {
+          "text": "入口",
+          "explanation": "This would refer to a physical entrance."
+        },
+        {
+          "text": "印象",
+          "explanation": "It names how the event felt to the person."
+        },
+        {
+          "text": "顺序",
+          "explanation": "This would be an order of events."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l29-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which door did the speaker use?",
+      "audioText": "我跟志愿者从西门进的，东门外发生什么我没看到。",
+      "options": [
+        {
+          "text": "西门",
+          "explanation": "The speaker entered with a volunteer."
+        },
+        {
+          "text": "东门",
+          "explanation": "That was outside this visitor’s view."
+        },
+        {
+          "text": "两个门都进过",
+          "explanation": "The recording only names one used entrance."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l29-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Reconcile the two accounts without erasing either experience.",
+      "speakerLine": "有人说一点都不用等，他是不是记错了？",
+      "options": [
+        {
+          "text": "一定记错了，大家肯定都经过同一个门。",
+          "explanation": "The records distinguish the entrances."
+        },
+        {
+          "text": "只记自己的经历，另一个人的完全不必提。",
+          "explanation": "That removes relevant evidence."
+        },
+        {
+          "text": "他也许走了西门。可以分别记录两个入口的情况。",
+          "explanation": "Different routes can explain differing experiences."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short note presenting both memories. Name the two entrances and explain the conclusion you cannot draw.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "小韩从西门跟志愿者很快进场，同伴从东门走普通通道，在外面等了十分钟。两人的回忆都来自同一场电影，但他们走的入口不同。我们可以保留两个经过，无法据此判断所有观众是否准时入场。",
+    "checklist": [
+      "Attribute both experiences.",
+      "Explain the importance of the different locations.",
+      "Do not generalize to the whole audience."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l29-q1",
+      "prompt": "What did the map help establish?",
+      "options": [
+        {
+          "text": "东门没有任何观众。",
+          "explanation": "One person waited at that door."
+        },
+        {
+          "text": "两人从不同入口进去。",
+          "explanation": "The locations explained how their memories could coexist."
+        },
+        {
+          "text": "放映完全没有开始。",
+          "explanation": "They both attended the festival."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l29-q2",
+      "prompt": "What did both people keep in their records?",
+      "options": [
+        {
+          "text": "各自进入的位置和经过。",
+          "explanation": "These details make the perspectives clear."
+        },
+        {
+          "text": "统一改成七点准时入场。",
+          "explanation": "The records did not support an audience-wide claim."
+        },
+        {
+          "text": "两人从东门同时进去。",
+          "explanation": "Their routes differed."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l29-q3",
+      "prompt": "What was unknown after comparing the accounts?",
+      "options": [
+        {
+          "text": "他们是否谈起同一场电影。",
+          "explanation": "They confirmed that."
+        },
+        {
+          "text": "是否有两个入口。",
+          "explanation": "The map showed separate routes."
+        },
+        {
+          "text": "是不是所有观众都准时进场。",
+          "explanation": "They lacked records about the whole audience."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

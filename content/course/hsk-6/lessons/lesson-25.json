@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 7,
+  "number": 25,
+  "slug": "hsk6-an-object-with-two-histories",
+  "title": "An object with two histories",
+  "chinese": "一件器物的两种来历",
+  "pinyin": "yí jiàn qì wù de liǎng zhǒng lái lì",
+  "subtitle": "Compare a documented chain of ownership with a longer community tradition.",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 来源、渊源 and 根源.",
+    "Trace what an archive record can date and what community accounts can contextualize.",
+    "Summarize both lines of evidence without treating them as contradictory."
+  ],
+  "words": [
+    {
+      "hanzi": "来源",
+      "pinyin": "lái yuán",
+      "meaning": "source; identifiable origin",
+      "hint": "来源记录",
+      "example": {
+        "zh": "馆员先查清这件展品的来源。",
+        "en": "The curator first checked where the exhibit came from.",
+        "pinyin": "guǎn yuán xiān chá qīng zhè jiàn zhǎn pǐn de lái yuán。"
+      }
+    },
+    {
+      "hanzi": "渊源",
+      "pinyin": "yuān yuán",
+      "meaning": "long-standing historical connection",
+      "hint": "历史渊源",
+      "example": {
+        "zh": "当地编织与跨河的贸易有历史渊源。",
+        "en": "Local weaving has historical links to trade across the river.",
+        "pinyin": "dāng dì biān zhī yǔ kuà hé de mào yì yǒu lì shǐ yuān yuán。"
+      }
+    },
+    {
+      "hanzi": "根源",
+      "pinyin": "gēn yuán",
+      "meaning": "root cause; underlying source",
+      "hint": "误解的根源",
+      "example": {
+        "zh": "误解的根源是说明牌没有区分制作与捐赠。",
+        "en": "The misunderstanding arose because the label did not distinguish manufacture from donation.",
+        "pinyin": "wù jiě de gēn yuán shì shuō míng pái méi yǒu qū fēn zhì zuò yǔ juān zèng。"
+      }
+    },
+    {
+      "hanzi": "归属",
+      "pinyin": "guī shǔ",
+      "meaning": "ownership; attribution",
+      "hint": "归属争议",
+      "example": {
+        "zh": "账本中没有明确记载器物的归属。",
+        "en": "The ledger does not clearly record who owned the object.",
+        "pinyin": "zhàng běn zhōng méi yǒu míng què jì zǎi qì wù de guī shǔ。"
+      }
+    },
+    {
+      "hanzi": "捐赠",
+      "pinyin": "juān zèng",
+      "meaning": "donate",
+      "hint": "捐赠日期",
+      "example": {
+        "zh": "捐赠日期写在接收表上。",
+        "en": "The donation date is on the intake form.",
+        "pinyin": "juān zèng rì qī xiě zài jiē shōu biǎo shàng。"
+      }
+    },
+    {
+      "hanzi": "流传",
+      "pinyin": "liú chuán",
+      "meaning": "be passed down or circulated",
+      "hint": "代代流传",
+      "example": {
+        "zh": "这段故事靠口述代代流传。",
+        "en": "The account was passed down orally.",
+        "pinyin": "zhè duàn gù shì kào kǒu shù dài dài liú chuán。"
+      }
+    },
+    {
+      "hanzi": "记载",
+      "pinyin": "jì zǎi",
+      "meaning": "record in writing; written record",
+      "hint": "档案记载",
+      "example": {
+        "zh": "档案记载了博物馆接收器物的时间。",
+        "en": "The archive records when the museum received the object.",
+        "pinyin": "dàng àn jì zǎi le bó wù guǎn jiē shōu qì wù de shí jiān。"
+      }
+    },
+    {
+      "hanzi": "器物",
+      "pinyin": "qì wù",
+      "meaning": "artifact; vessel or object",
+      "hint": "民间器物",
+      "example": {
+        "zh": "展馆收集了当地常用的民间器物。",
+        "en": "The museum collects vernacular objects used locally.",
+        "pinyin": "zhǎn guǎn shōu jí le dāng dì cháng yòng de mín jiān qì wù。"
+      }
+    },
+    {
+      "hanzi": "谱系",
+      "pinyin": "pǔ xì",
+      "meaning": "lineage; genealogy",
+      "hint": "工艺谱系",
+      "example": {
+        "zh": "研究者整理了几种做法的工艺谱系。",
+        "en": "Researchers traced the relationships among several techniques.",
+        "pinyin": "yán jiū zhě zhěng lǐ le jǐ zhǒng zuò fǎ de gōng yì pǔ xì。"
+      }
+    },
+    {
+      "hanzi": "佐证",
+      "pinyin": "zuǒ zhèng",
+      "meaning": "corroborate; corroborating evidence",
+      "hint": "缺乏佐证",
+      "example": {
+        "zh": "这个推测目前缺乏照片或登记资料的佐证。",
+        "en": "The hypothesis lacks corroboration from photos or registry materials.",
+        "pinyin": "zhè ge tuī cè mù qián quē fá zhào piàn huò dēng jì zī liào de zuǒ zhèng。"
+      }
+    },
+    {
+      "hanzi": "纹样",
+      "pinyin": "wén yàng",
+      "meaning": "decorative motif",
+      "hint": "边缘纹样",
+      "example": {
+        "zh": "器物边缘的纹样在附近村落也很常见。",
+        "en": "The rim motif is common in nearby villages too.",
+        "pinyin": "qì wù biān yuán de wén yàng zài fù jìn cūn luò yě hěn cháng jiàn。"
+      }
+    },
+    {
+      "hanzi": "误读",
+      "pinyin": "wù dú",
+      "meaning": "misread; misinterpret",
+      "hint": "避免误读",
+      "example": {
+        "zh": "馆方把两种日期分开写以避免误读。",
+        "en": "The museum listed the two dates separately to avoid misreading.",
+        "pinyin": "guǎn fāng bǎ liǎng zhǒng rì qī fēn kāi xiě yǐ bì miǎn wù dú。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare a documented chain of ownership with a longer community tradition.",
+      "lines": [
+        {
+          "chinese": "这件陶器到底来自哪儿？档案说是城区居民捐的，村里人说它和他们的集市有关。",
+          "english": "Where did this ceramic piece come from? The archive names a city donor, but villagers connect it with their market.",
+          "pinyin": "zhè jiàn táo qì dào dǐ lái zì nǎ ér？ dàng àn shuō shì chéng qū jū mín juān de， cūn lǐ rén shuō tā hé tā men de jí shì yǒu guān。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "捐赠地点说明它怎么进入馆藏，不一定说明工艺的来源。",
+          "english": "The place of donation tells how it entered the collection, not necessarily where the technique originated.",
+          "pinyin": "juān zèng dì diǎn shuō míng tā zěn me jìn rù guǎn cáng， bù yí dìng shuō míng gōng yì de lái yuán。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那器物上的纹样能证明是哪一户做的吗？",
+          "english": "Can the motif establish which household made it?",
+          "pinyin": "nà qì wù shàng de wén yàng néng zhèng míng shì nǎ yí hù zuò de ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不能，它在几个村都出现过，只能作为了解渊源的线索。",
+          "english": "No. It occurs in several villages and is a clue to a broader tradition.",
+          "pinyin": "bù néng， tā zài jǐ gè cūn dōu chū xiàn guò， zhǐ néng zuò wéi liǎo jiě yuān yuán de xiàn suǒ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我们把接收日期和村里的回忆分别写在说明上吧。",
+          "english": "Let’s list the accession date and village recollections separately on the label.",
+          "pinyin": "wǒ men bǎ jiē shōu rì qī hé cūn lǐ de huí yì fēn bié xiě zài shuō míng shàng ba。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，同时注明具体制作人还没有查清。",
+          "english": "Good, and note that the maker is still unknown.",
+          "pinyin": "hǎo， tóng shí zhù míng jù tǐ zhì zuò rén hái méi yǒu chá qīng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The accession form and the market stories",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一件陶器的接收表写明，它由城区居民于一九八八年捐给博物馆。器物上的图样却在河对岸几个村的旧照片里出现过。当地居民回忆，这种陶器从前在沿河集市流通，其中有些由各家自行制作。",
+          "english": "An intake form records that an urban resident gave the museum a ceramic vessel in 1988. Its design also appears in old photographs from villages across the river. Residents say such vessels circulated at riverside markets and some were made in individual households.",
+          "pinyin": "yí jiàn táo qì de jiē shōu biǎo xiě míng， tā yóu chéng qū jū mín yú yī jiǔ bā bā nián juān gěi bó wù guǎn。 qì wù shàng de tú yàng què zài hé duì àn jǐ gè cūn de jiù zhào piàn lǐ chū xiàn guò。 dāng dì jū mín huí yì， zhè zhǒng táo qì cóng qián zài yán hé jí shì liú tōng， qí zhōng yǒu xiē yóu gè jiā zì xíng zhì zuò。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "原说明把捐赠地点写作来源，却没有交代这是馆藏的取得途径。新说明分开列出接收记录、图样的分布和有关集市的口述，指出二者可以同时成立；目前还缺少能确定制作人的直接证据。",
+          "english": "The previous label gave the donation location as the source without explaining that it described acquisition. The new label separately records accession, where the motif appears, and oral accounts of the market. The two histories can coexist, though direct evidence identifying the maker remains absent.",
+          "pinyin": "yuán shuō míng bǎ juān zèng dì diǎn xiě zuò lái yuán， què méi yǒu jiāo dài zhè shì guǎn cáng de qǔ dé tú jìng。 xīn shuō míng fēn kāi liè chū jiē shōu jì lù、 tú yàng de fēn bù hé yǒu guān jí shì de kǒu shù， zhǐ chū èr zhě kě yǐ tóng shí chéng lì； mù qián hái quē shǎo néng què dìng zhì zuò rén de zhí jiē zhèng jù。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l25-g1",
+      "title": "来源、渊源 and 根源",
+      "formula": "信息或物品的来源 / 历史渊源 / 问题根源",
+      "summary": "来源 identifies where something came from or how a record was obtained. 渊源 points to deeper historical links. 根源 identifies an underlying cause, often of a problem.",
+      "examples": [
+        {
+          "zh": "馆员先查清这件展品的来源。",
+          "en": "The curator first checked where the exhibit came from.",
+          "pinyin": "guǎn yuán xiān chá qīng zhè jiàn zhǎn pǐn de lái yuán。"
+        },
+        {
+          "zh": "当地编织与跨河的贸易有历史渊源。",
+          "en": "Local weaving has historical links to trade across the river.",
+          "pinyin": "dāng dì biān zhī yǔ kuà hé de mào yì yǒu lì shǐ yuān yuán。"
+        },
+        {
+          "zh": "误解的根源是说明牌没有区分制作与捐赠。",
+          "en": "The misunderstanding arose because the label did not distinguish manufacture from donation.",
+          "pinyin": "wù jiě de gēn yuán shì shuō míng pái méi yǒu qū fēn zhì zuò yǔ juān zèng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l25-g2",
+      "title": "Qualify a claim using the type of evidence",
+      "formula": "记录表明… / 只能作为…线索 / 尚缺少直接证据",
+      "summary": "Match each claim to what its evidence establishes, and leave unverified details open.",
+      "examples": [
+        {
+          "zh": "捐赠地点说明它怎么进入馆藏，不一定说明工艺的来源。",
+          "en": "The place of donation tells how it entered the collection, not necessarily where the technique originated.",
+          "pinyin": "juān zèng dì diǎn shuō míng tā zěn me jìn rù guǎn cáng， bù yí dìng shuō míng gōng yì de lái yuán。"
+        },
+        {
+          "zh": "不能，它在几个村都出现过，只能作为了解渊源的线索。",
+          "en": "No. It occurs in several villages and is a clue to a broader tradition.",
+          "pinyin": "bù néng， tā zài jǐ gè cūn dōu chū xiàn guò， zhǐ néng zuò wéi liǎo jiě yuān yuán de xiàn suǒ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l25-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The donation location explains how it entered the collection, not where the craft originated.",
+      "tokens": [
+        {
+          "zh": "可以说明",
+          "pinyin": "kě yǐ shuō míng"
+        },
+        {
+          "zh": "却未必说明",
+          "pinyin": "què wèi bì shuō míng"
+        },
+        {
+          "zh": "捐赠地点",
+          "pinyin": "juān zèng dì diǎn"
+        },
+        {
+          "zh": "器物如何入藏，",
+          "pinyin": "qì wù rú hé rù cáng，"
+        },
+        {
+          "zh": "工艺的来历。",
+          "pinyin": "gōng yì de lái lì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "却未必 limits the conclusion to what the record can support."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l25-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose a term for the craft’s deeper trade relationships.",
+      "sentenceBefore": "当地陶器与沿河集市有长期的历史",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "根源",
+          "explanation": "There is no underlying problem being diagnosed."
+        },
+        {
+          "text": "归属",
+          "explanation": "It does not identify ownership."
+        },
+        {
+          "text": "渊源",
+          "explanation": "The phrase concerns historical links."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l25-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What does the date on the intake form establish?",
+      "audioText": "表上写着一九八八年本馆接收，具体制作年代无从确定。",
+      "options": [
+        {
+          "text": "图样最早出现的时间",
+          "explanation": "One intake form cannot date the motif."
+        },
+        {
+          "text": "博物馆接收的年份",
+          "explanation": "The date belongs to accession."
+        },
+        {
+          "text": "器物制作的具体年份",
+          "explanation": "The speaker says this is unknown."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l25-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Retain oral evidence within its proper scope.",
+      "speakerLine": "村民记得集市上有这种器物，那就是这位村民制作的吧？",
+      "options": [
+        {
+          "text": "能说明这种器物在集市流通，但还需要直接证据确认制作人。",
+          "explanation": "It keeps the oral testimony without stretching it."
+        },
+        {
+          "text": "对，只要说得像就证明是他做的。",
+          "explanation": "The evidence is about a kind of vessel."
+        },
+        {
+          "text": "不能确定制作人就把所有集市回忆删掉。",
+          "explanation": "The recollections establish relevant context."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the museum’s accession evidence, the village evidence about the craft, and the attribution that remains open.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "接收表表明，一位城区居民于一九八八年向博物馆捐赠这件陶器。河对岸几个村的照片有相似纹样，居民也记得同类器物曾在集市流通。新说明分别交代馆藏来源和工艺渊源，两方面的记录并不矛盾，但目前尚未找到直接证据确定这件器物的制作人。",
+    "checklist": [
+      "Date the museum’s acquisition, not the artifact’s manufacture.",
+      "Preserve both the photos and oral accounts.",
+      "Leave the maker unidentified unless evidence supports an attribution."
+    ],
+    "source": "一件陶器的接收表写明，它由城区居民于一九八八年捐给博物馆。器物上的图样却在河对岸几个村的旧照片里出现过。当地居民回忆，这种陶器从前在沿河集市流通，其中有些由各家自行制作。\n\n原说明把捐赠地点写作来源，却没有交代这是馆藏的取得途径。新说明分开列出接收记录、图样的分布和有关集市的口述，指出二者可以同时成立；目前还缺少能确定制作人的直接证据。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l25-q1",
+      "prompt": "What did the accession record state?",
+      "options": [
+        {
+          "text": "陶器必然在城区制作。",
+          "explanation": "Donation location does not establish manufacture."
+        },
+        {
+          "text": "两个村共同持有这件器物。",
+          "explanation": "The form does not identify earlier ownership."
+        },
+        {
+          "text": "城区居民在一九八八年把器物捐给博物馆。",
+          "explanation": "It identifies the donor’s setting and accession year."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l25-q2",
+      "prompt": "Why mention that the motif appears in several villages?",
+      "options": [
+        {
+          "text": "可以确定一九八八年之前没有陶器。",
+          "explanation": "The photos give no such conclusion."
+        },
+        {
+          "text": "它为工艺的地区渊源提供了线索。",
+          "explanation": "Distribution gives context without identifying one maker."
+        },
+        {
+          "text": "可以从图样直接判断制作人。",
+          "explanation": "The motif is shared."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l25-q3",
+      "prompt": "What does the new label leave open?",
+      "options": [
+        {
+          "text": "这件器物的具体制作人。",
+          "explanation": "Direct evidence is still missing."
+        },
+        {
+          "text": "有没有人向博物馆捐赠。",
+          "explanation": "The accession form records the donation."
+        },
+        {
+          "text": "档案表上有没有确定的接收年份。",
+          "explanation": "The year 1988 is recorded."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

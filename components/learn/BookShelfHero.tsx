@@ -553,7 +553,7 @@ export function BookShelfHero({
       ? shelfRect.top + shelfRect.height / 2
       : window.innerHeight / 2;
     stage.style.setProperty("--bs-ws", `${ws}px`);
-    stage.style.setProperty("--bs-d", `${d}px`);
+    shelfRef.current?.style.setProperty("--bs-d", `${d}px`);
     updateTabIndicator(st.active);
     wakeRef.current();
   }, [notebooks, updateTabIndicator]);
@@ -994,6 +994,26 @@ export function BookShelfHero({
           })}
         </div>
 
+        {revisionShelf && activeVolumeMeta?.href && (
+          <Link
+            href={activeVolumeMeta.href}
+            className="bs-revision-open"
+            prefetch={false}
+            draggable={false}
+            onClick={event => {
+              if (event.detail > 0 && engineRef.current.suppressClick) {
+                engineRef.current.suppressClick = false;
+                event.preventDefault();
+              }
+            }}
+          >
+            <span className="bs-lbl bs-box bs-start-btn">
+              <BookOpen size={16} aria-hidden="true" />
+              {activeVolumeMeta.ctaLabel}
+            </span>
+          </Link>
+        )}
+
         {!revisionShelf && <button
           ref={playRingRef}
           type="button"
@@ -1043,10 +1063,10 @@ export function BookShelfHero({
         <div className="bs-mask bs-lbl bs-cap-meta" ref={metaMaskRef} />
       </div>
 
-      <div className="bs-quick-actions">
-        {!revisionShelf && <button type="button" className="bs-lbl bs-box bs-open-btn" onClick={openDetail}>
+      {!revisionShelf && <div className="bs-quick-actions">
+        <button type="button" className="bs-lbl bs-box bs-open-btn" onClick={openDetail}>
           {activeVolumeMeta?.previewLabel ?? "PREVIEW CHAPTER / 预览"}
-        </button>}
+        </button>
         {activeLesson &&
           (activeVolumeMeta ? (
             activeVolumeMeta.href && !activeVolumeMeta.isSoon ? (
@@ -1055,7 +1075,6 @@ export function BookShelfHero({
                 className="bs-lbl bs-box bs-start-btn"
                 prefetch={false}
               >
-                {notebooks && <BookOpen size={16} aria-hidden="true" />}
                 {activeVolumeMeta.ctaLabel}
               </Link>
             ) : (
@@ -1076,7 +1095,7 @@ export function BookShelfHero({
               START LESSON {activeLesson.number} →
             </Link>
           ))}
-      </div>
+      </div>}
 
       {/* Paper-sheet Detail Dialog */}
       {!revisionShelf && <dialog

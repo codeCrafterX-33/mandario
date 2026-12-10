@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 4,
+  "number": 16,
+  "slug": "hsk5-asking-for-support",
+  "title": "Asking for support",
+  "chinese": "有困难时怎么开口",
+  "pinyin": "yǒu kùn nán shí zěn me kāi kǒu",
+  "subtitle": "Describe how you are doing and make a clear, manageable request.",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 心情 from 情绪.",
+    "Use 不见得 and 未必 to question an assumption.",
+    "Ask for concrete support while respecting the other person’s availability."
+  ],
+  "words": [
+    {
+      "hanzi": "心情",
+      "pinyin": "xīn qíng",
+      "meaning": "mood; how one feels",
+      "hint": "心情不好",
+      "example": {
+        "zh": "今天心情不好，她想找朋友聊一聊。",
+        "en": "She felt low today and wanted to talk to a friend.",
+        "pinyin": "jīn tiān xīn qíng bù hǎo， tā xiǎng zhǎo péng yǒu liáo yi liáo。"
+      }
+    },
+    {
+      "hanzi": "情绪",
+      "pinyin": "qíng xù",
+      "meaning": "emotion; emotional state",
+      "hint": "情绪有变化",
+      "example": {
+        "zh": "他发现自己这几天的情绪变化很大。",
+        "en": "He noticed large shifts in his emotions over the last few days.",
+        "pinyin": "tā fā xiàn zì jǐ zhè jǐ tiān de qíng xù biàn huà hěn dà。"
+      }
+    },
+    {
+      "hanzi": "不见得",
+      "pinyin": "bú jiàn de",
+      "meaning": "not necessarily",
+      "hint": "question a confident claim",
+      "example": {
+        "zh": "朋友没及时回复，不见得是不愿意帮忙。",
+        "en": "A delayed reply does not necessarily mean a friend is unwilling to help.",
+        "pinyin": "péng yǒu méi jí shí huí fù， bú jiàn dé shì bú yuàn yì bāng máng。"
+      }
+    },
+    {
+      "hanzi": "未必",
+      "pinyin": "wèi bì",
+      "meaning": "not necessarily; may not",
+      "hint": "soften a generalization",
+      "example": {
+        "zh": "一个人想静一静，未必是生气了。",
+        "en": "Wanting some quiet does not necessarily mean being angry.",
+        "pinyin": "yí gè rén xiǎng jìng yi jìng， wèi bì shì shēng qì le。"
+      }
+    },
+    {
+      "hanzi": "压力",
+      "pinyin": "yā lì",
+      "meaning": "pressure; stress",
+      "hint": "感到压力",
+      "example": {
+        "zh": "工作集中在同一周，让她感到压力。",
+        "en": "Work piling up in one week made her feel under pressure.",
+        "pinyin": "gōng zuò jí zhōng zài tóng yì zhōu， ràng tā gǎn dào yā lì。"
+      }
+    },
+    {
+      "hanzi": "烦恼",
+      "pinyin": "fán nǎo",
+      "meaning": "worry; trouble",
+      "hint": "说出烦恼",
+      "example": {
+        "zh": "把烦恼说出来以后，他知道该先解决哪一件事。",
+        "en": "Talking through his worries helped him see which issue to address first.",
+        "pinyin": "bǎ fán nǎo shuō chū lái yǐ hòu， tā zhī dào gāi xiān jiě jué nǎ yí jiàn shì。"
+      }
+    },
+    {
+      "hanzi": "倾听",
+      "pinyin": "qīng tīng",
+      "meaning": "listen attentively",
+      "hint": "认真倾听",
+      "example": {
+        "zh": "有时认真倾听就能给对方一些支持。",
+        "en": "Listening carefully can sometimes be a way to support someone.",
+        "pinyin": "yǒu shí rèn zhēn qīng tīng jiù néng gěi duì fāng yì xiē zhī chí。"
+      }
+    },
+    {
+      "hanzi": "体谅",
+      "pinyin": "tǐ liàng",
+      "meaning": "be considerate of someone’s situation",
+      "hint": "互相体谅",
+      "example": {
+        "zh": "一起做事时，双方需要互相体谅。",
+        "en": "People need to consider each other’s circumstances when working together.",
+        "pinyin": "yì qǐ zuò shì shí， shuāng fāng xū yào hù xiāng tǐ liàng。"
+      }
+    },
+    {
+      "hanzi": "耐心",
+      "pinyin": "nài xīn",
+      "meaning": "patience; patient",
+      "hint": "耐心听完",
+      "example": {
+        "zh": "她耐心听完，没有马上给建议。",
+        "en": "She listened patiently without immediately offering advice.",
+        "pinyin": "tā nài xīn tīng wán， méi yǒu mǎ shàng gěi jiàn yì。"
+      }
+    },
+    {
+      "hanzi": "负担",
+      "pinyin": "fù dān",
+      "meaning": "burden",
+      "hint": "减少负担",
+      "example": {
+        "zh": "把任务分成几部分可以减少一个人的负担。",
+        "en": "Dividing the task can reduce the burden on one person.",
+        "pinyin": "bǎ rèn wu fēn chéng jǐ bù fen kě yǐ jiǎn shǎo yí gè rén de fù dān。"
+      }
+    },
+    {
+      "hanzi": "分担",
+      "pinyin": "fēn dān",
+      "meaning": "share a burden or duty",
+      "hint": "分担工作",
+      "example": {
+        "zh": "如果你有空，能帮我分担一部分工作吗？",
+        "en": "If you have time, could you take on some of the work?",
+        "pinyin": "rú guǒ nǐ yǒu kōng， néng bāng wǒ fēn dān yí bù fen gōng zuò ma？"
+      }
+    },
+    {
+      "hanzi": "拒绝",
+      "pinyin": "jù jué",
+      "meaning": "decline; refuse",
+      "hint": "礼貌拒绝",
+      "example": {
+        "zh": "即使不能帮忙，也可以礼貌拒绝。",
+        "en": "If you cannot help, you can still decline politely.",
+        "pinyin": "jí shǐ bù néng bāng máng， yě kě yǐ lǐ mào jù jué。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Describe how you are doing and make a clear, manageable request.",
+      "lines": [
+        {
+          "chinese": "你今天看起来有点累，需要我帮忙吗？",
+          "english": "You look a little tired today. Would you like help?",
+          "pinyin": "nǐ jīn tiān kàn qǐ lái yǒu diǎn lèi， xū yào wǒ bāng máng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "这几项任务都堆在一起了。我想请你听我说十分钟。",
+          "english": "Several tasks have piled up. Could you listen for ten minutes?",
+          "pinyin": "zhè jǐ xiàng rèn wu dōu duī zài yì qǐ le。 wǒ xiǎng qǐng nǐ tīng wǒ shuō shí fēn zhōng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我现在得去开会，五点半以后可以。",
+          "english": "I have a meeting now, but I’m free after half past five.",
+          "pinyin": "wǒ xiàn zài dé qù kāi huì， wǔ diǎn bàn yǐ hòu kě yǐ。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，我一开始以为你没有空就不愿意听。",
+          "english": "OK. At first I thought being busy meant you didn’t want to listen.",
+          "pinyin": "hǎo， wǒ yì kāi shǐ yǐ wéi nǐ méi yǒu kōng jiù bú yuàn yì tīng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "现在没空，未必是不能帮你。你希望我只听，还是一起想办法？",
+          "english": "Being busy now doesn’t mean I can’t help. Would you like me to listen or help think through options?",
+          "pinyin": "xiàn zài méi kōng， wèi bì shì bù néng bāng nǐ。 nǐ xī wàng wǒ zhī tīng， hái shì yì qǐ xiǎng bàn fǎ？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先听听就好。如果还来得及，我们再把任务排个顺序。",
+          "english": "Listening is enough to start. If there’s time, we can put the tasks in order.",
+          "pinyin": "xiān tīng tīng jiù hǎo。 rú guǒ hái lái de jí， wǒ men zài bǎ rèn wu pái gè shùn xù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A request that leaves room for a reply",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "小陶面对一堆同时到期的任务，给朋友发了一条很短的信息：“你有空吗？”朋友忙了一个下午才回复。小陶起初以为对方不愿意帮自己，后来她改问：“今晚能听我说十分钟吗？如果不方便，明天也可以。”",
+          "english": "With several deadlines at once, Tao sent a friend a brief message: “Are you free?” The friend was busy all afternoon before replying. Tao initially took it as reluctance. Later she clarified: “Could you listen for ten minutes tonight? Tomorrow is fine if that’s easier.”",
+          "pinyin": "xiǎo táo miàn duì yì duī tóng shí dào qī de rèn wu， gěi péng yǒu fā le yì tiáo hěn duǎn de xìn xī：“ nǐ yǒu kōng ma？” péng yǒu máng le yí gè xià wǔ cái huí fù。 xiǎo táo qǐ chū yǐ wéi duì fāng bú yuàn yì bāng zì jǐ， hòu lái tā gǎi wèn：“ jīn wǎn néng tīng wǒ shuō shí fēn zhōng ma？ rú guǒ bù fāng biàn， míng tiān yě kě yǐ。”",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "朋友第二天抽出时间，先听她说完，再和她排出任务顺序。小陶发现，明确说明需要什么、需要多久，也给对方留下选择时间的余地，比从一次迟回复推断对方的态度更有效。",
+          "english": "The friend made time the following day, listened first, and then helped rank the tasks. Tao found that saying what she needed, how long it would take and leaving a choice of time worked better than guessing the friend’s attitude from one late reply.",
+          "pinyin": "péng yǒu dì èr tiān chōu chū shí jiān， xiān tīng tā shuō wán， zài hé tā pái chū rèn wu shùn xù。 xiǎo táo fā xiàn， míng què shuō míng xū yào shén me、 xū yào duō jiǔ， yě gěi duì fāng liú xià xuǎn zé shí jiān de yú dì， bǐ cóng yí cì chí huí fù tuī duàn duì fāng de tài dù gèng yǒu xiào。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l16-g1",
+      "title": "心情 and 情绪",
+      "formula": "今天的心情 / 情绪变化",
+      "summary": "心情 describes how you feel, often over a stretch of time. 情绪 can refer to emotional reactions or changes that you can observe or describe.",
+      "examples": [
+        {
+          "zh": "今天心情不好，她想找朋友聊一聊。",
+          "en": "She felt low today and wanted to talk to a friend.",
+          "pinyin": "jīn tiān xīn qíng bù hǎo， tā xiǎng zhǎo péng yǒu liáo yi liáo。"
+        },
+        {
+          "zh": "他发现自己这几天的情绪变化很大。",
+          "en": "He noticed large shifts in his emotions over the last few days.",
+          "pinyin": "tā fā xiàn zì jǐ zhè jǐ tiān de qíng xù biàn huà hěn dà。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l16-g2",
+      "title": "不见得 and 未必",
+      "formula": "不见得 + claim / 未必 + claim",
+      "summary": "Both express that a conclusion does not necessarily follow. 不见得 is common in conversation. 未必 is also natural in written or more compressed phrasing.",
+      "examples": [
+        {
+          "zh": "朋友没及时回复，不见得是不愿意帮忙。",
+          "en": "A delayed reply does not necessarily mean a friend is unwilling to help.",
+          "pinyin": "péng yǒu méi jí shí huí fù， bú jiàn dé shì bú yuàn yì bāng máng。"
+        },
+        {
+          "zh": "一个人想静一静，未必是生气了。",
+          "en": "Wanting some quiet does not necessarily mean being angry.",
+          "pinyin": "yí gè rén xiǎng jìng yi jìng， wèi bì shì shēng qì le。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l16-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "A late reply does not necessarily mean unwillingness to help.",
+      "tokens": [
+        {
+          "zh": "不见得",
+          "pinyin": "bú jiàn dé"
+        },
+        {
+          "zh": "不愿意帮忙。",
+          "pinyin": "bú yuàn yì bāng máng。"
+        },
+        {
+          "zh": "朋友没及时回复，",
+          "pinyin": "péng yǒu méi jí shí huí fù，"
+        },
+        {
+          "zh": "是",
+          "pinyin": "shì"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "不见得 questions the inference while leaving several explanations possible."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l16-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Challenge the assumption without deciding why the person is quiet.",
+      "sentenceBefore": "他今天话少，",
+      "sentenceAfter": "就是不高兴。",
+      "options": [
+        {
+          "text": "肯定",
+          "explanation": "This claims certainty."
+        },
+        {
+          "text": "始终",
+          "explanation": "This describes persistence."
+        },
+        {
+          "text": "未必",
+          "explanation": "This questions the claimed connection."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l16-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "When can the friend listen?",
+      "audioText": "我现在有个会，五点半以后可以听你说十分钟。",
+      "options": [
+        {
+          "text": "对方没有给出可行的时间",
+          "explanation": "The friend gave a time."
+        },
+        {
+          "text": "五点半以后",
+          "explanation": "The meeting delays the conversation to after 5:30."
+        },
+        {
+          "text": "五点半以前",
+          "explanation": "That is when the friend is still occupied."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l16-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Make it clear what help you want.",
+      "speakerLine": "你希望我给建议，还是先听你说？",
+      "options": [
+        {
+          "text": "先听十分钟就好。说完以后我再决定要不要一起想办法。",
+          "explanation": "This requests listening first, with room to decide what follows."
+        },
+        {
+          "text": "你自己猜，我什么都不想说。",
+          "explanation": "The listener still cannot tell what is wanted."
+        },
+        {
+          "text": "你必须马上替我做完所有任务。",
+          "explanation": "That fails to respect the offer and available time."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write a message asking someone to listen or help with one task. Say how long it will take and give an alternative time.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "你好，我这几天事情比较集中，心情有些紧张。你今晚方便听我说十分钟吗？我主要想把几件急事理清楚，暂时不需要建议。如果今晚不方便，明天下午也可以，你不用马上回复。",
+    "checklist": [
+      "Say what you want the person to do.",
+      "Give a duration and alternative time.",
+      "Leave the recipient free to reply when available."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l16-q1",
+      "prompt": "Why was the initial message hard to respond to?",
+      "options": [
+        {
+          "text": "它写错了朋友的名字。",
+          "explanation": "There was no naming problem."
+        },
+        {
+          "text": "信息明确说不希望得到回复。",
+          "explanation": "It asked whether the friend was free."
+        },
+        {
+          "text": "没有说明需要什么帮助以及需要多久。",
+          "explanation": "A broad availability question lacked the purpose and duration."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l16-q2",
+      "prompt": "How did the second request give the friend some flexibility?",
+      "options": [
+        {
+          "text": "承诺对方一定不用听。",
+          "explanation": "Listening was the request."
+        },
+        {
+          "text": "可以选当天晚上或第二天。",
+          "explanation": "It offered a second time."
+        },
+        {
+          "text": "要求必须马上回复。",
+          "explanation": "It relaxed the timing."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l16-q3",
+      "prompt": "What happened when they spoke?",
+      "options": [
+        {
+          "text": "朋友先听她说，再帮她排序。",
+          "explanation": "The tasks were arranged after listening."
+        },
+        {
+          "text": "朋友直接拒绝了所有帮助。",
+          "explanation": "The friend made time the next day."
+        },
+        {
+          "text": "两人没有谈任务。",
+          "explanation": "They organized the tasks."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

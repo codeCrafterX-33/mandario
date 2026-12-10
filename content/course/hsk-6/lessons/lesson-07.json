@@ -1,0 +1,521 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 2,
+  "number": 7,
+  "slug": "hsk6-behind-an-internal-audit",
+  "title": "Behind an internal audit",
+  "chinese": "审核报告背后的问题",
+  "pinyin": "shěn hé bào gào bèi hòu de wèn tí",
+  "subtitle": "Read a financial review and distinguish an unusual entry from an established finding.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Separate 核实, 审核 and 审查.",
+    "Identify what an initial sample can and cannot show.",
+    "Summarize a finding and its unresolved questions."
+  ],
+  "words": [
+    {
+      "hanzi": "审查",
+      "pinyin": "shěn chá",
+      "meaning": "examine; review compliance",
+      "hint": "进行审查",
+      "example": {
+        "zh": "小组对采购流程进行了全面审查。",
+        "en": "The team conducted a thorough review of purchasing.",
+        "pinyin": "xiǎo zǔ duì cǎi gòu liú chéng jìn xíng le quán miàn shěn chá。"
+      }
+    },
+    {
+      "hanzi": "审核",
+      "pinyin": "shěn hé",
+      "meaning": "review and approve",
+      "hint": "审核申请",
+      "example": {
+        "zh": "财务人员先审核报销申请。",
+        "en": "Finance staff review and approve reimbursement requests.",
+        "pinyin": "cái wù rén yuán xiān shěn hé bào xiāo shēn qǐng。"
+      }
+    },
+    {
+      "hanzi": "核实",
+      "pinyin": "hé shí",
+      "meaning": "verify the facts",
+      "hint": "核实金额",
+      "example": {
+        "zh": "请把金额和原始单据核实清楚。",
+        "en": "Verify the amount against the original receipts.",
+        "pinyin": "qǐng bǎ jīn é hé yuán shǐ dān jù hé shí qīng chǔ。"
+      }
+    },
+    {
+      "hanzi": "评估",
+      "pinyin": "píng gū",
+      "meaning": "assess",
+      "hint": "评估影响",
+      "example": {
+        "zh": "主管要评估延误对项目的影响。",
+        "en": "The supervisor must assess how the delay affects the project.",
+        "pinyin": "zhǔ guǎn yào píng gū yán wù duì xiàng mù dì yǐng xiǎng。"
+      }
+    },
+    {
+      "hanzi": "鉴定",
+      "pinyin": "jiàn dìng",
+      "meaning": "appraise; identify authoritatively",
+      "hint": "鉴定真伪",
+      "example": {
+        "zh": "专家鉴定了单据的真伪。",
+        "en": "An expert determined whether the document was genuine.",
+        "pinyin": "zhuān jiā jiàn dìng le dān jù de zhēn wěi。"
+      }
+    },
+    {
+      "hanzi": "报销",
+      "pinyin": "bào xiāo",
+      "meaning": "claim reimbursement",
+      "hint": "报销车费",
+      "example": {
+        "zh": "她提交了两张车票报销车费。",
+        "en": "She submitted two tickets to claim her fares.",
+        "pinyin": "tā tí jiāo le liǎng zhāng chē piào bào xiāo chē fèi。"
+      }
+    },
+    {
+      "hanzi": "开支",
+      "pinyin": "kāi zhī",
+      "meaning": "expense; expenditure",
+      "hint": "日常开支",
+      "example": {
+        "zh": "月底要核对活动开支。",
+        "en": "They need to reconcile event expenditure at month end.",
+        "pinyin": "yuè dǐ yào hé duì huó dòng kāi zhī。"
+      }
+    },
+    {
+      "hanzi": "涉及",
+      "pinyin": "shè jí",
+      "meaning": "involve; concern",
+      "hint": "涉及多方",
+      "example": {
+        "zh": "这次复核涉及两个部门。",
+        "en": "The review involves two departments.",
+        "pinyin": "zhè cì fù hé shè jí liǎng gè bù mén。"
+      }
+    },
+    {
+      "hanzi": "考核",
+      "pinyin": "kǎo hé",
+      "meaning": "evaluate against a standard",
+      "hint": "考核指标",
+      "example": {
+        "zh": "及时归档是这一岗位的考核指标。",
+        "en": "Timely filing is a performance criterion for this position.",
+        "pinyin": "jí shí guī dàng shì zhè yì gǎng wèi de kǎo hé zhǐ biāo。"
+      }
+    },
+    {
+      "hanzi": "检验",
+      "pinyin": "jiǎn yàn",
+      "meaning": "test; check against a standard",
+      "hint": "检验成效",
+      "example": {
+        "zh": "抽查结果可以用来检验新流程的成效。",
+        "en": "Spot-check results can test the effectiveness of the new procedure.",
+        "pinyin": "chōu chá jié guǒ kě yǐ yòng lái jiǎn yàn xīn liú chéng de chéng xiào。"
+      }
+    },
+    {
+      "hanzi": "偏差",
+      "pinyin": "piān chā",
+      "meaning": "discrepancy; bias",
+      "hint": "记录偏差",
+      "example": {
+        "zh": "人工录入可能造成金额偏差。",
+        "en": "Manual entry can cause discrepancies in recorded amounts.",
+        "pinyin": "rén gōng lù rù kě néng zào chéng jīn é piān chā。"
+      }
+    },
+    {
+      "hanzi": "凭证",
+      "pinyin": "píng zhèng",
+      "meaning": "voucher; documentary proof",
+      "hint": "付款凭证",
+      "example": {
+        "zh": "审核员要求查看原始付款凭证。",
+        "en": "The reviewer asked to see the original payment voucher.",
+        "pinyin": "shěn hé yuán yāo qiú chá kàn yuán shǐ fù kuǎn píng zhèng。"
+      }
+    },
+    {
+      "hanzi": "归档",
+      "pinyin": "guī dàng",
+      "meaning": "file in an archive",
+      "hint": "按月归档",
+      "example": {
+        "zh": "审核完成后，资料按月归档。",
+        "en": "After review, the documents are filed by month.",
+        "pinyin": "shěn hé wán chéng hòu， zī liào àn yuè guī dàng。"
+      }
+    },
+    {
+      "hanzi": "抽查",
+      "pinyin": "chōu chá",
+      "meaning": "spot-check; check a sample",
+      "hint": "随机抽查",
+      "example": {
+        "zh": "财务部每季度随机抽查十笔申请。",
+        "en": "Finance spot-checks ten requests at random each quarter.",
+        "pinyin": "cái wù bù měi jì dù suí jī chōu chá shí bǐ shēn qǐng。"
+      }
+    },
+    {
+      "hanzi": "披露",
+      "pinyin": "pī lù",
+      "meaning": "disclose",
+      "hint": "披露结果",
+      "example": {
+        "zh": "委员会将在核实全部金额后披露结果。",
+        "en": "The committee will disclose the results after verifying all amounts.",
+        "pinyin": "wěi yuán huì jiāng zài hé shí quán bù jīn é hòu pī lù jié guǒ。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a financial review and distinguish an unusual entry from an established finding.",
+      "lines": [
+        {
+          "chinese": "这两笔报销的日期和金额一模一样，是不是重复付款？",
+          "english": "These two claims have the same date and amount. Is it a duplicate payment?",
+          "pinyin": "zhè liǎng bǐ bào xiāo de rì qī hé jīn é yì mú yí yàng， shì bu shì chóng fù fù kuǎn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "系统里确实有两条记录，但要先查银行流水。",
+          "english": "There are two system entries, but we need to check the bank statement.",
+          "pinyin": "xì tǒng lǐ què shí yǒu liǎng tiáo jì lù， dàn yào xiān chá yín háng liú shuǐ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "为什么申请已经审核通过，还要核实？",
+          "english": "Why verify a request that has already cleared review?",
+          "pinyin": "wèi shén me shēn qǐng yǐ jīng shěn hé tōng guò， hái yào hé shí？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "审核通过只说明材料符合要求，不能证明款项付了两次。",
+          "english": "Approval only means the application met the requirements. It cannot prove payment happened twice.",
+          "pinyin": "shěn hé tōng guò zhī shuō míng cái liào fú hé yāo qiú， bù néng zhèng míng kuǎn xiàng fù le liǎng cì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果流水只显示一笔怎么办？",
+          "english": "What if the statement shows only one transfer?",
+          "pinyin": "rú guǒ liú shuǐ zhī xiǎn shì yì bǐ zěn me bàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先记为重复录入，再检查同一批次有没有类似偏差。",
+          "english": "Record it as a duplicate entry first, then check the same batch for similar discrepancies.",
+          "pinyin": "xiān jì wèi chóng fù lù rù， zài jiǎn chá tóng yì pī cì yǒu méi yǒu lèi sì piān chā。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Two entries, one payment",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "内部小组抽查二十笔差旅报销，发现两条同日同额的记录。有人据此判断公司重复付款。复核人员把原始凭证、审批记录和银行流水逐项对照，发现两个系统各保存了一条信息，但银行只转出一笔款项。",
+          "english": "An internal team sampled twenty travel reimbursements and found two records dated the same day for the same amount. Someone concluded that the company had paid twice. Reviewers compared original vouchers, approval records and bank statements. Two systems each held an entry, but the bank had sent one payment.",
+          "pinyin": "nèi bù xiǎo zǔ chōu chá èr shí bǐ chà lǚ bào xiāo， fā xiàn liǎng tiáo tóng rì tóng é de jì lù。 yǒu rén jù cǐ pàn duàn gōng sī chóng fù fù kuǎn。 fù hé rén yuán bǎ yuán shǐ píng zhèng、 shěn pī jì lù hé yín háng liú shuǐ zhú xiàng duì zhào， fā xiàn liǎng gè xì tǒng gè bǎo cún le yì tiáo xìn xī， dàn yín háng zhī zhuǎn chū yì bǐ kuǎn xiàng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "报告把这一项列为重复录入而非重复付款，同时指出样本无法反映全年情况。小组计划扩大检查范围，并给每笔申请增加唯一编号，以便系统合并信息时识别同一笔业务。",
+          "english": "The report classified this as duplicate entry rather than duplicate payment and noted that the sample could not answer what happened over the full year. The team planned to broaden the review and give each claim a unique identifier so the systems could recognize it when records were consolidated.",
+          "pinyin": "bào gào bǎ zhè yí xiàng liè wèi chóng fù lù rù ér fēi chóng fù fù kuǎn， tóng shí zhǐ chū yàng běn wú fǎ fǎn yìng quán nián qíng kuàng。 xiǎo zǔ jì huà kuò dà jiǎn chá fàn wéi， bìng gěi měi bǐ shēn qǐng zēng jiā wéi yī biān hào， yǐ biàn xì tǒng hé bìng xìn xī shí shí bié tóng yì bǐ yè wù。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l7-g1",
+      "title": "核实、审核 and 审查",
+      "formula": "核实事实 / 审核申请 / 审查流程",
+      "summary": "核实 verifies a fact; 审核 checks submissions against requirements and can result in approval; 审查 examines a broader issue or procedure.",
+      "examples": [
+        {
+          "zh": "请把金额和原始单据核实清楚。",
+          "en": "Verify the amount against the original receipts.",
+          "pinyin": "qǐng bǎ jīn é hé yuán shǐ dān jù hé shí qīng chǔ。"
+        },
+        {
+          "zh": "财务人员先审核报销申请。",
+          "en": "Finance staff review and approve reimbursement requests.",
+          "pinyin": "cái wù rén yuán xiān shěn hé bào xiāo shēn qǐng。"
+        },
+        {
+          "zh": "小组对采购流程进行了全面审查。",
+          "en": "The team conducted a thorough review of purchasing.",
+          "pinyin": "xiǎo zǔ duì cǎi gòu liú chéng jìn xíng le quán miàn shěn chá。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l7-g2",
+      "title": "Match conclusions to evidence",
+      "formula": "只说明 + limited fact / 无法反映 + broader claim",
+      "summary": "Approval or a small sample does not establish everything about a process. State the narrower finding explicitly.",
+      "examples": [
+        {
+          "zh": "审核通过只说明材料符合要求，不能证明款项付了两次。",
+          "en": "Approval only means the application met the requirements. It cannot prove payment happened twice.",
+          "pinyin": "shěn hé tōng guò zhī shuō míng cái liào fú hé yāo qiú， bù néng zhèng míng kuǎn xiàng fù le liǎng cì。"
+        },
+        {
+          "zh": "报告把这一项列为重复录入而非重复付款，同时指出样本无法反映全年情况。小组计划扩大检查范围，并给每笔申请增加唯一编号，以便系统合并信息时识别同一笔业务。",
+          "en": "The report classified this as duplicate entry rather than duplicate payment and noted that the sample could not answer what happened over the full year. The team planned to broaden the review and give each claim a unique identifier so the systems could recognize it when records were consolidated.",
+          "pinyin": "bào gào bǎ zhè yí xiàng liè wèi chóng fù lù rù ér fēi chóng fù fù kuǎn， tóng shí zhǐ chū yàng běn wú fǎ fǎn yìng quán nián qíng kuàng。 xiǎo zǔ jì huà kuò dà jiǎn chá fàn wéi， bìng gěi měi bǐ shēn qǐng zēng jiā wéi yī biān hào， yǐ biàn xì tǒng hé bìng xìn xī shí shí bié tóng yì bǐ yè wù。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l7-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Only after the amounts have been verified will the committee disclose its results.",
+      "tokens": [
+        {
+          "zh": "将",
+          "pinyin": "jiāng"
+        },
+        {
+          "zh": "披露",
+          "pinyin": "pī lù"
+        },
+        {
+          "zh": "委员会",
+          "pinyin": "wěi yuán huì"
+        },
+        {
+          "zh": "在核实全部金额后",
+          "pinyin": "zài hé shí quán bù jīn é hòu"
+        },
+        {
+          "zh": "结果。",
+          "pinyin": "jié guǒ。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The time phrase names a prerequisite for disclosure."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l7-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the action that establishes whether two records refer to one bank payment.",
+      "sentenceBefore": "要先",
+      "sentenceAfter": "银行实际转出的金额。",
+      "options": [
+        {
+          "text": "归档",
+          "explanation": "Filing does not establish the amount."
+        },
+        {
+          "text": "考核",
+          "explanation": "A personnel or performance assessment does not resolve the discrepancy."
+        },
+        {
+          "text": "核实",
+          "explanation": "The question is whether a specific amount is real."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l7-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "How many payments were recorded by the bank?",
+      "audioText": "两个系统各有一条记录，但银行流水中只有一笔付款。",
+      "options": [
+        {
+          "text": "没有付款记录",
+          "explanation": "One transfer is present."
+        },
+        {
+          "text": "一笔",
+          "explanation": "The bank shows just one payment."
+        },
+        {
+          "text": "两笔",
+          "explanation": "Two is the number of entries."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l7-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "State the limit of the finding.",
+      "speakerLine": "二十笔里只发现一条重复录入，全年都没问题吧？",
+      "options": [
+        {
+          "text": "目前只能说明抽查范围内的情况，还需要扩大检查。",
+          "explanation": "This preserves the limits of sampling."
+        },
+        {
+          "text": "是的，这证明全年都没有差错。",
+          "explanation": "The sample cannot support this."
+        },
+        {
+          "text": "这说明所有报销都是重复的。",
+          "explanation": "This also overgeneralizes."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize how the team checked its suspicion, what it found, and what it planned to do next. Keep the scope limit.",
+    "expectation": "Aim for 95–150 Chinese characters.",
+    "model": "内部小组抽查二十笔差旅报销，发现两条同日同额的记录。复核人员对照凭证、审批记录和银行流水，确认两套系统虽各有一条记录，银行却只付款一次。报告认定这是重复录入，未据此判断全年情况，并建议扩大检查范围，为每笔申请增设唯一编号。",
+    "checklist": [
+      "Distinguish records from transactions.",
+      "Keep the documentary evidence.",
+      "State both the wider review and the identifier."
+    ],
+    "source": "内部小组抽查二十笔差旅报销，发现两条同日同额的记录。有人据此判断公司重复付款。复核人员把原始凭证、审批记录和银行流水逐项对照，发现两个系统各保存了一条信息，但银行只转出一笔款项。\n\n报告把这一项列为重复录入而非重复付款，同时指出样本无法反映全年情况。小组计划扩大检查范围，并给每笔申请增加唯一编号，以便系统合并信息时识别同一笔业务。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l7-q1",
+      "prompt": "What did the records establish about this case?",
+      "options": [
+        {
+          "text": "公司已经确认两次付款。",
+          "explanation": "It found two entries instead."
+        },
+        {
+          "text": "小组没有找到原始凭证。",
+          "explanation": "The original documents were compared."
+        },
+        {
+          "text": "出现重复录入，实际只付了一次。",
+          "explanation": "The bank statement establishes one payment."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l7-q2",
+      "prompt": "Why propose a unique identifier?",
+      "options": [
+        {
+          "text": "提高每笔报销的金额。",
+          "explanation": "The proposal concerns matching, not amounts."
+        },
+        {
+          "text": "便于识别两个系统中的同一笔业务。",
+          "explanation": "The identifier helps match two records of the same claim."
+        },
+        {
+          "text": "免去以后所有申请审核。",
+          "explanation": "Approval is still required."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l7-q3",
+      "prompt": "Why expand the sample?",
+      "options": [
+        {
+          "text": "二十笔记录不足以判断全年情况。",
+          "explanation": "The report notes this scope limit."
+        },
+        {
+          "text": "需要把已核实的结果改成相反结论。",
+          "explanation": "The narrow finding remains valid."
+        },
+        {
+          "text": "为了停止检查其他月份。",
+          "explanation": "The intent is to broaden, not end, the check."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

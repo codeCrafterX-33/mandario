@@ -1,5 +1,5 @@
 /**
- * Idempotently sync all course lessons (`elementary-1` + `hsk-1`) and
+ * Idempotently sync course lessons and
  * course audio manifests to Neon Postgres (`course_lessons` & `course_audio`).
  *
  * Usage:
@@ -11,26 +11,22 @@ import { randomUUID } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { Prisma } from '../generated/prisma/client';
 import { allCourseLessons, courseTracks, type CourseTrackId } from '../lib/chinese-course';
+import { courseTrackIds, isCourseTrackId } from '../lib/chinese-course-types';
 import { buildCourseVocabularyEntries } from '../lib/course-vocabulary';
 import { getHskCheckpointCategory, hskUnitCheckpoints } from '../lib/hsk-unit-checkpoints';
 import { prismadb } from '../lib/prismadb';
+import { collectTrackClips } from './generate-hsk-course-audio.mjs';
 
 config({ path: ['.env.local', '.env'], quiet: true });
 
-const trackArg = process.argv.find((arg) => arg.startsWith('--track='));
-const requestedTrack = trackArg ? (trackArg.slice('--track='.length) as CourseTrackId) : null;
+const trackArg = process.argv.find((arg) => arg.startsWith('--track='))?.slice('--track='.length);
+if (trackArg !== undefined && !isCourseTrackId(trackArg)) throw new Error('Unknown track');
+const requestedTrack = trackArg ?? null;
 const audioOnly = process.argv.includes('--audio-only');
 const selectedTexts = process.argv.filter((arg) => arg.startsWith('--text=')).map((arg) => arg.slice('--text='.length));
 if (selectedTexts.length && !audioOnly) throw new Error('--text requires --audio-only');
-if (requestedTrack && !['elementary-1', 'hsk-1', 'hsk-2', 'hsk-3', 'hsk-4'].includes(requestedTrack)) throw new Error('Unknown track');
-
-const AUDIO_MANIFESTS: Array<{ trackId: CourseTrackId; path: string }> = [
-  { trackId: 'elementary-1', path: 'content/course/elementary-1/audio-manifest.json' },
-  { trackId: 'hsk-1', path: 'content/course/hsk-1/audio-manifest.json' },
-  { trackId: 'hsk-2', path: 'content/course/hsk-2/audio-manifest.json' },
-  { trackId: 'hsk-3', path: 'content/course/hsk-3/audio-manifest.json' },
-  { trackId: 'hsk-4', path: 'content/course/hsk-4/audio-manifest.json' },
-].filter((item) => !requestedTrack || item.trackId === requestedTrack);
+const tracksToSync = requestedTrack ? [requestedTrack] : courseTrackIds;
+const audioManifestPath = (trackId: CourseTrackId) => `content/course/${trackId}/audio-manifest.json`;
 
 const lessonSlug = process.argv.find((arg) => arg.startsWith('--lesson='))?.slice('--lesson='.length);
 
@@ -72,11 +68,10 @@ async function syncLessons() {
   }
 }
 
-async function syncAudio() {
+async function syncAudio(manifests: ReadonlyMap<CourseTrackId, Record<string, string>>) {
   const CHUNK_SIZE = 250;
 
-  for (const { trackId, path } of AUDIO_MANIFESTS) {
-    const manifest = JSON.parse(readFileSync(path, 'utf8')) as Record<string, string>;
+  for (const [trackId, manifest] of manifests) {
     const entries = Object.entries(manifest).filter(([key]) => !selectedTexts.length || selectedTexts.includes(key.slice(key.indexOf(':') + 1)));
     if (selectedTexts.some((text) => !entries.some(([key]) => key.slice(key.indexOf(':') + 1) === text))) {
       throw new Error(`Selected audio text missing from ${trackId}`);
@@ -199,10 +194,7 @@ async function syncVocabulary() {
   }
 
   // Prune stale course-synced vocabulary rows without touching manual seed rows (trackId IS NULL).
-  const tracksToPrune: CourseTrackId[] = requestedTrack
-    ? [requestedTrack]
-    : ['hsk-1', 'hsk-2', 'hsk-3', 'hsk-4', 'elementary-1'];
-  for (const tid of tracksToPrune) {
+  for (const tid of tracksToSync) {
     const validIds = entries.filter((e) => e.trackId === tid).map((e) => e.id);
     await prismadb.vocabularyItem.deleteMany({
       where: {
@@ -316,14 +308,32 @@ async function syncUnitCheckpoints(): Promise<number> {
 }
 
 async function main() {
+  const manifests = new Map<CourseTrackId, Record<string, string>>();
+  for (const trackId of tracksToSync) {
+    const advanced = trackId === 'hsk-5' || trackId === 'hsk-6';
+    if (lessonSlug && !advanced) continue;
+    const manifest = JSON.parse(readFileSync(audioManifestPath(trackId), 'utf8')) as Record<string, string>;
+    if (advanced) {
+      const clips: { role: string; text: string }[] = collectTrackClips(trackId);
+      const required = clips.filter(({ text }) => !selectedTexts.length || selectedTexts.includes(text));
+      if (!required.length || required.some(({ role, text }) => {
+        const url = manifest[`${role}:${text}`];
+        return !url?.startsWith('https://res.cloudinary.com/') || !url.includes('/video/upload/') ||
+          !url.includes(`/mandario/course-audio/${trackId}/`);
+      })) {
+        throw new Error(`Publish all selected ${trackId} audio to Cloudinary before syncing to Postgres.`);
+      }
+    }
+    manifests.set(trackId, manifest);
+  }
   if (audioOnly) {
-    await syncAudio();
+    await syncAudio(manifests);
     console.log(JSON.stringify({ ok: true, audioOnly: true, requestedTrack, selectedTexts }));
     return;
   }
   await syncLessons();
   if (lessonSlug) return;
-  await syncAudio();
+  await syncAudio(manifests);
   await syncVocabulary();
   const unitCheckpointsCount = await syncUnitCheckpoints();
 

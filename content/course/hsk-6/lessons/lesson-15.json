@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 4,
+  "number": 15,
+  "slug": "hsk6-data-without-context",
+  "title": "Data without context",
+  "chinese": "单独的数字难以说明问题",
+  "pinyin": "dān dú de shù zì nán yǐ shuō míng wèn tí",
+  "subtitle": "Read a performance report and identify the missing denominator and benchmark.",
+  "minutes": 50,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 指标, 基准 and 比重.",
+    "Explain how overlapping groups can make a headline misleading.",
+    "Summarize what changed and what still needs checking."
+  ],
+  "words": [
+    {
+      "hanzi": "指标",
+      "pinyin": "zhǐ biāo",
+      "meaning": "indicator; measure",
+      "hint": "考核指标",
+      "example": {
+        "zh": "三日内处理的比例被用作考核指标。",
+        "en": "The three-day completion rate is used as a performance measure.",
+        "pinyin": "sān rì nèi chǔ lǐ de bǐ lì bèi yòng zuò kǎo hé zhǐ biāo。"
+      }
+    },
+    {
+      "hanzi": "基准",
+      "pinyin": "jī zhǔn",
+      "meaning": "benchmark; baseline",
+      "hint": "比较基准",
+      "example": {
+        "zh": "去年同一季度的数据可以作为比较基准。",
+        "en": "Last year’s corresponding quarter can serve as a benchmark.",
+        "pinyin": "qù nián tóng yī jì dù de shù jù kě yǐ zuò wéi bǐ jiào jī zhǔn。"
+      }
+    },
+    {
+      "hanzi": "比重",
+      "pinyin": "bǐ zhòng",
+      "meaning": "share; relative weight",
+      "hint": "提高比重",
+      "example": {
+        "zh": "简单申请的比重明显提高了。",
+        "en": "Straightforward requests made up a clearly larger share.",
+        "pinyin": "jiǎn dān shēn qǐng de bǐ zhòng míng xiǎn tí gāo le。"
+      }
+    },
+    {
+      "hanzi": "分母",
+      "pinyin": "fēn mǔ",
+      "meaning": "denominator",
+      "hint": "统一分母",
+      "example": {
+        "zh": "计算比例时，需要明确分母包括哪些申请。",
+        "en": "To calculate the proportion, specify which applications the denominator includes.",
+        "pinyin": "jì suàn bǐ lì shí， xū yào míng què fēn mǔ bāo kuò nǎ xiē shēn qǐng。"
+      }
+    },
+    {
+      "hanzi": "口径",
+      "pinyin": "kǒu jìng",
+      "meaning": "method or scope of measurement",
+      "hint": "统计口径",
+      "example": {
+        "zh": "两份表采用的统计口径不同。",
+        "en": "The two tables used different counting methods.",
+        "pinyin": "liǎng fèn biǎo cǎi yòng de tǒng jì kǒu jìng bù tóng。"
+      }
+    },
+    {
+      "hanzi": "缩减",
+      "pinyin": "suō jiǎn",
+      "meaning": "reduce; cut down",
+      "hint": "缩减范围",
+      "example": {
+        "zh": "缩减统计范围可能让数字看起来更好。",
+        "en": "Narrowing the scope of measurement can make the figures look better.",
+        "pinyin": "suō jiǎn tǒng jì fàn wéi kě néng ràng shù zì kàn qǐ lái gèng hǎo。"
+      }
+    },
+    {
+      "hanzi": "构成",
+      "pinyin": "gòu chéng",
+      "meaning": "makeup; constitute",
+      "hint": "样本构成",
+      "example": {
+        "zh": "两个时期的样本构成并不相同。",
+        "en": "The samples had different makeups in the two periods.",
+        "pinyin": "liǎng gè shí qī de yàng běn gòu chéng bìng bù xiāng tóng。"
+      }
+    },
+    {
+      "hanzi": "可比",
+      "pinyin": "kě bǐ",
+      "meaning": "comparable",
+      "hint": "可比数据",
+      "example": {
+        "zh": "只有分类标准一致，才能得到可比数据。",
+        "en": "Comparable data require consistent classification rules.",
+        "pinyin": "zhǐ yǒu fēn lèi biāo zhǔn yí zhì， cái néng dé dào kě bǐ shù jù。"
+      }
+    },
+    {
+      "hanzi": "核算",
+      "pinyin": "hé suàn",
+      "meaning": "calculate and verify",
+      "hint": "重新核算",
+      "example": {
+        "zh": "财务人员按原来的口径重新核算。",
+        "en": "Finance recalculated the figures on the original basis.",
+        "pinyin": "cái wù rén yuán àn yuán lái de kǒu jìng chóng xīn hé suàn。"
+      }
+    },
+    {
+      "hanzi": "失真",
+      "pinyin": "shī zhēn",
+      "meaning": "become distorted",
+      "hint": "避免结果失真",
+      "example": {
+        "zh": "把取消的申请算进完成数会使结果失真。",
+        "en": "Counting cancelled applications as completed would distort the result.",
+        "pinyin": "bǎ qǔ xiāo de shēn qǐng suàn jìn wán chéng shù huì shǐ jié guǒ shī zhēn。"
+      }
+    },
+    {
+      "hanzi": "幅度",
+      "pinyin": "fú dù",
+      "meaning": "extent; magnitude of change",
+      "hint": "增幅",
+      "example": {
+        "zh": "两组的改善幅度需要分别说明。",
+        "en": "The extent of improvement should be reported separately for the two groups.",
+        "pinyin": "liǎng zǔ de gǎi shàn fú dù xū yào fēn bié shuō míng。"
+      }
+    },
+    {
+      "hanzi": "偏差",
+      "pinyin": "piān chā",
+      "meaning": "bias; deviation",
+      "hint": "选择偏差",
+      "example": {
+        "zh": "仅纳入简单业务会造成选择偏差。",
+        "en": "Counting only simple work would introduce selection bias.",
+        "pinyin": "jǐn nà rù jiǎn dān yè wù huì zào chéng xuǎn zé piān chā。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a performance report and identify the missing denominator and benchmark.",
+      "lines": [
+        {
+          "chinese": "报告说完成比例从八成升到九成，我们的效率真的提高了吗？",
+          "english": "The report says completions rose from 80 to 90 percent. Did we really get faster?",
+          "pinyin": "bào gào shuō wán chéng bǐ lì cóng bā chéng shēng dào jiǔ chéng， wǒ men de xiào shuài zhēn de tí gāo le ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先看分母。上期登记了所有申请，这期没登记转交的那些。",
+          "english": "Check the denominator. Last period counted all applications. This one excluded referrals.",
+          "pinyin": "xiān kàn fēn mǔ。 shàng qī dēng jì le suǒ yǒu shēn qǐng， zhè qī méi dēng jì zhuǎn jiāo de nà xiē。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "转交的多数是复杂申请，去掉它们以后，简单申请的比重确实提高了。",
+          "english": "Most referrals are complex. Excluding them certainly raises the share of simple ones.",
+          "pinyin": "zhuǎn jiāo de duō shù shì fù zá shēn qǐng， qù diào tā men yǐ hòu， jiǎn dān shēn qǐng de bǐ zhòng què shí tí gāo le。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那我们把转交的补进去，再按复杂度分别计算。",
+          "english": "Let’s put the referrals back in and calculate separately by complexity.",
+          "pinyin": "nà wǒ men bǎ zhuǎn jiāo de bǔ jìn qù， zài àn fù zá dù fēn bié jì suàn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "哪个数字应该放在标题里？",
+          "english": "Which figure should go in the headline?",
+          "pinyin": "nǎ gè shù zì yīng gāi fàng zài biāo tí lǐ？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "等可比的数字出来再改，先不要说效率已经提高。",
+          "english": "Wait for comparable figures before revising it. Don’t claim efficiency improved yet.",
+          "pinyin": "děng kě bǐ de shù zì chū lái zài gǎi， xiān bú yào shuō xiào lǜ yǐ jīng tí gāo。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The benchmark moved",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "公共服务台说，三日内办结的比例从百分之八十升到百分之九十。复查发现，上期统计全部申请，本期却排除了转交其他部门的业务；被排除的多是复杂件。这样一来，即使同一类申请的速度没有变化，总比例也可能上升。",
+          "english": "A public service desk said its three-day completion rate rose from 80 to 90 percent. Reviewers found that the earlier statistics included every request but the latest excluded referrals, most of them complex. The overall rate could therefore rise without any improvement within the same type of request.",
+          "pinyin": "gōng gòng fú wù tái shuō， sān rì nèi bàn jié de bǐ lì cóng bǎi fēn zhī bā shí shēng dào bǎi fēn zhī jiǔ shí。 fù chá fā xiàn， shàng qī tǒng jì quán bù shēn qǐng， běn qī què pái chú le zhuǎn jiāo qí tā bù mén de yè wù； bèi pái chú de duō shì fù zá jiàn。 zhè yàng yì lái， jí shǐ tóng yí lèi shēn qǐng de sù dù méi yǒu biàn huà， zǒng bǐ lì yě kě néng shàng shēng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "小组按旧口径重新核算，发现整体只提高了一个百分点。它决定今后同时报告全部业务的完成率、各类申请的完成率和转交数量，以免读者把业务构成的变化误当成办理效率的提高。",
+          "english": "The team recalculated on the old basis and found an overall increase of just one percentage point. It decided to report the overall rate, rates by type, and referral counts so readers would not mistake a change in the case mix for faster handling.",
+          "pinyin": "xiǎo zǔ àn jiù kǒu jìng chóng xīn hé suàn， fā xiàn zhěng tǐ zhī tí gāo le yí gè bǎi fēn diǎn。 tā jué dìng jīn hòu tóng shí bào gào quán bù yè wù de wán chéng lǜ、 gè lèi shēn qǐng de wán chéng lǜ hé zhuǎn jiāo shù liáng， yǐ miǎn dú zhě bǎ yè wù gòu chéng de biàn huà wù dàng chéng bàn lǐ xiào lǜ de tí gāo。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l15-g1",
+      "title": "指标、基准 and 比重",
+      "formula": "衡量的指标 / 比较的基准 / 样本中的比重",
+      "summary": "指标 names what is measured, 基准 provides the reference, and 比重 gives the share of a specific group in a whole.",
+      "examples": [
+        {
+          "zh": "三日内处理的比例被用作考核指标。",
+          "en": "The three-day completion rate is used as a performance measure.",
+          "pinyin": "sān rì nèi chǔ lǐ de bǐ lì bèi yòng zuò kǎo hé zhǐ biāo。"
+        },
+        {
+          "zh": "去年同一季度的数据可以作为比较基准。",
+          "en": "Last year’s corresponding quarter can serve as a benchmark.",
+          "pinyin": "qù nián tóng yī jì dù de shù jù kě yǐ zuò wéi bǐ jiào jī zhǔn。"
+        },
+        {
+          "zh": "简单申请的比重明显提高了。",
+          "en": "Straightforward requests made up a clearly larger share.",
+          "pinyin": "jiǎn dān shēn qǐng de bǐ zhòng míng xiǎn tí gāo le。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l15-g2",
+      "title": "Report a result under an explicit method",
+      "formula": "按 + counting method + 核算",
+      "summary": "State whether the measure changed and which cases were counted. A rise can reflect a changed denominator or case mix.",
+      "examples": [
+        {
+          "zh": "两份表采用的统计口径不同。",
+          "en": "The two tables used different counting methods.",
+          "pinyin": "liǎng fèn biǎo cǎi yòng de tǒng jì kǒu jìng bù tóng。"
+        },
+        {
+          "zh": "财务人员按原来的口径重新核算。",
+          "en": "Finance recalculated the figures on the original basis.",
+          "pinyin": "cái wù rén yuán àn yuán lái de kǒu jìng chóng xīn hé suàn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l15-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Only when classification rules agree can the data be compared.",
+      "tokens": [
+        {
+          "zh": "分类标准一致，",
+          "pinyin": "fēn lèi biāo zhǔn yí zhì，"
+        },
+        {
+          "zh": "能得到",
+          "pinyin": "néng dé dào"
+        },
+        {
+          "zh": "只有",
+          "pinyin": "zhǐ yǒu"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "可比数据。",
+          "pinyin": "kě bǐ shù jù。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "只有…才… marks consistent classification as necessary."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l15-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the word for the group against which the new figures are compared.",
+      "sentenceBefore": "按去年同一季度作为",
+      "sentenceAfter": "，可以减少季节因素的影响。",
+      "options": [
+        {
+          "text": "基准",
+          "explanation": "The earlier quarter is the baseline."
+        },
+        {
+          "text": "比重",
+          "explanation": "A share is not a reference period."
+        },
+        {
+          "text": "构成",
+          "explanation": "The group’s makeup is not the comparison baseline."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l15-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which requests were excluded from the latest report?",
+      "audioText": "本期没有把转交其他部门的申请纳入统计。",
+      "options": [
+        {
+          "text": "全部简单申请",
+          "explanation": "Most referrals were complex."
+        },
+        {
+          "text": "三日内办结的所有申请",
+          "explanation": "Completed requests were not excluded as a group."
+        },
+        {
+          "text": "转交其他部门的申请",
+          "explanation": "The speaker identifies referrals."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l15-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why the headline needs qualification.",
+      "speakerLine": "九成比八成高，直接说进步十个百分点吧？",
+      "options": [
+        {
+          "text": "不行，因为所有数字肯定都是假的。",
+          "explanation": "The problem is comparability, not demonstrated fabrication."
+        },
+        {
+          "text": "先按同一口径重算。转交件的纳入规则不同，这次数字不能直接比较。",
+          "explanation": "A consistent denominator is needed."
+        },
+        {
+          "text": "可以，只要两份报告都用百分比。",
+          "explanation": "Percentages can come from different denominators."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the reported rise, the mismatch in counting, the recalculated finding and the updated reporting plan.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "服务台原称三日内办结比例从八成升到九成。复查发现，两期统计口径不同，本期没有纳入转交其他部门的申请，而这些申请多为复杂件，改变了样本构成。按原口径重算，整体仅提高一个百分点。为避免误读，小组决定同时公布总体完成率、各类完成率与转交数量。",
+    "checklist": [
+      "Keep the initial and revised figures distinct.",
+      "Explain exactly which cases were omitted.",
+      "Include all three planned reporting measures."
+    ],
+    "source": "公共服务台说，三日内办结的比例从百分之八十升到百分之九十。复查发现，上期统计全部申请，本期却排除了转交其他部门的业务；被排除的多是复杂件。这样一来，即使同一类申请的速度没有变化，总比例也可能上升。\n\n小组按旧口径重新核算，发现整体只提高了一个百分点。它决定今后同时报告全部业务的完成率、各类申请的完成率和转交数量，以免读者把业务构成的变化误当成办理效率的提高。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l15-q1",
+      "prompt": "Why could the combined rate rise while each class stayed the same?",
+      "options": [
+        {
+          "text": "复杂件被排除，业务构成变了。",
+          "explanation": "An easier case mix can lift the overall rate."
+        },
+        {
+          "text": "各类申请都明显提速。",
+          "explanation": "The passage states that improvement is not necessary to explain the difference."
+        },
+        {
+          "text": "两个时期没有任何转交。",
+          "explanation": "Referrals were the changed group."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l15-q2",
+      "prompt": "What did matching the old method show?",
+      "options": [
+        {
+          "text": "整体仍提高了十个百分点。",
+          "explanation": "The earlier ten-point comparison used different scopes."
+        },
+        {
+          "text": "没有办法得到任何结果。",
+          "explanation": "The team could recalculate."
+        },
+        {
+          "text": "整体只提高了一个百分点。",
+          "explanation": "The revised rate rose far less."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l15-q3",
+      "prompt": "What will the new report add?",
+      "options": [
+        {
+          "text": "申请人的私人资料。",
+          "explanation": "Individual identities are not part of the plan."
+        },
+        {
+          "text": "分类型完成率与转交数量。",
+          "explanation": "These contextual figures accompany the overall rate."
+        },
+        {
+          "text": "只公布最高的一组。",
+          "explanation": "The plan expands, rather than narrows, reporting."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

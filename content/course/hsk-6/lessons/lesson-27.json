@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 7,
+  "number": 27,
+  "slug": "hsk6-context-changes-the-reading",
+  "title": "Context changes the reading",
+  "chinese": "语境改变了理解",
+  "pinyin": "yǔ jìng gǎi biàn le lǐ jiě",
+  "subtitle": "Explain why a phrase can be read differently when its setting is known.",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 含义、寓意 and 意蕴.",
+    "Use surrounding lines and the occasion to interpret a quotation.",
+    "Summarize the revised reading and keep plausible alternatives open."
+  ],
+  "words": [
+    {
+      "hanzi": "含义",
+      "pinyin": "hán yì",
+      "meaning": "meaning; signification",
+      "hint": "词语含义",
+      "example": {
+        "zh": "同一个词语的含义可能随语境变化。",
+        "en": "The meaning of a term can shift with its context.",
+        "pinyin": "tóng yí gè cí yǔ de hán yì kě néng suí yǔ jìng biàn huà。"
+      }
+    },
+    {
+      "hanzi": "寓意",
+      "pinyin": "yù yì",
+      "meaning": "symbolic meaning or moral",
+      "hint": "图案寓意",
+      "example": {
+        "zh": "讲解员介绍了窗花中鱼的传统寓意。",
+        "en": "The guide explained the traditional symbolism of fish in paper window cutouts.",
+        "pinyin": "jiǎng jiě yuán jiè shào le chuāng huā zhōng yú de chuán tǒng yù yì。"
+      }
+    },
+    {
+      "hanzi": "意蕴",
+      "pinyin": "yì yùn",
+      "meaning": "underlying richness of meaning",
+      "hint": "文学意蕴",
+      "example": {
+        "zh": "人物的停顿增加了这段对话的意蕴。",
+        "en": "The character’s pause added layers to the exchange.",
+        "pinyin": "rén wù de tíng dùn zēng jiā le zhè duàn duì huà de yì yùn。"
+      }
+    },
+    {
+      "hanzi": "语境",
+      "pinyin": "yǔ jìng",
+      "meaning": "linguistic or social context",
+      "hint": "历史语境",
+      "example": {
+        "zh": "不能脱离当时的语境解释这句话。",
+        "en": "The sentence cannot be interpreted apart from its original context.",
+        "pinyin": "bù néng tuō lí dāng shí de yǔ jìng jiě shì zhè jù huà。"
+      }
+    },
+    {
+      "hanzi": "暗示",
+      "pinyin": "àn shì",
+      "meaning": "hint; suggest indirectly",
+      "hint": "用动作暗示",
+      "example": {
+        "zh": "文中的离席动作暗示了人物的不安。",
+        "en": "The act of leaving hints at the character’s unease.",
+        "pinyin": "wén zhōng de lí xí dòng zuò àn shì le rén wù de bù ān。"
+      }
+    },
+    {
+      "hanzi": "揣摩",
+      "pinyin": "chuǎi mó",
+      "meaning": "try to infer someone’s meaning or intention",
+      "hint": "揣摩语气",
+      "example": {
+        "zh": "读者从前后句揣摩讲述者的语气。",
+        "en": "Readers infer the narrator’s tone from surrounding lines.",
+        "pinyin": "dú zhě cóng qián hòu jù chuāi mó jiǎng shù zhě de yǔ qì。"
+      }
+    },
+    {
+      "hanzi": "象征",
+      "pinyin": "xiàng zhēng",
+      "meaning": "symbolize; symbol",
+      "hint": "象征团聚",
+      "example": {
+        "zh": "节日作品中的圆形象征团聚。",
+        "en": "The circle in the festive work symbolizes reunion.",
+        "pinyin": "jié rì zuò pǐn zhōng de yuán xíng xiàng zhēng tuán jù。"
+      }
+    },
+    {
+      "hanzi": "典故",
+      "pinyin": "diǎn gù",
+      "meaning": "historical or literary allusion",
+      "hint": "解释典故",
+      "example": {
+        "zh": "说明牌简要解释了题词里的典故。",
+        "en": "The label briefly explains the allusion in the inscription.",
+        "pinyin": "shuō míng pái jiǎn yào jiě shì le tí cí lǐ de diǎn gù。"
+      }
+    },
+    {
+      "hanzi": "引文",
+      "pinyin": "yǐn wén",
+      "meaning": "quotation; cited passage",
+      "hint": "补全引文",
+      "example": {
+        "zh": "编辑补全引文，让读者看见下半句。",
+        "en": "The editor completed the quote so readers could see its second half.",
+        "pinyin": "biān jí bǔ quán yǐn wén， ràng dú zhě kàn jiàn xià bàn jù。"
+      }
+    },
+    {
+      "hanzi": "歧义",
+      "pinyin": "qí yì",
+      "meaning": "ambiguity; multiple possible meanings",
+      "hint": "消除歧义",
+      "example": {
+        "zh": "写明主语可以消除这句说明的歧义。",
+        "en": "Naming the subject can remove the sentence’s ambiguity.",
+        "pinyin": "xiě míng zhǔ yǔ kě yǐ xiāo chú zhè jù shuō míng de qí yì。"
+      }
+    },
+    {
+      "hanzi": "辨析",
+      "pinyin": "biàn xī",
+      "meaning": "critically distinguish similar things",
+      "hint": "辨析用法",
+      "example": {
+        "zh": "读书小组尝试辨析两种相近的表达。",
+        "en": "The reading group distinguished two similar expressions.",
+        "pinyin": "dú shū xiǎo zǔ cháng shì biàn xī liǎng zhǒng xiāng jìn de biǎo dá。"
+      }
+    },
+    {
+      "hanzi": "侧重",
+      "pinyin": "cè zhòng",
+      "meaning": "focus on; emphasize",
+      "hint": "侧重语气",
+      "example": {
+        "zh": "这一章侧重语气，而不是句式分析。",
+        "en": "This chapter emphasizes tone rather than sentence structure.",
+        "pinyin": "zhè yì zhāng cè zhòng yǔ qì， ér bú shì jù shì fēn xī。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Explain why a phrase can be read differently when its setting is known.",
+      "lines": [
+        {
+          "chinese": "我读到“愿灯长明”，觉得作者只是希望晚上有光。",
+          "english": "I read “May the light burn long” as the writer simply wanting light at night.",
+          "pinyin": "wǒ dú dào “ yuàn dēng cháng míng ”， jué de zuò zhě zhǐ shì xī wàng wǎn shàng yǒu guāng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "看看后一句和它写在哪里。题词挂在一家旧夜校门口。",
+          "english": "Read the next line and look where it was written. It hung at the entrance to an old night school.",
+          "pinyin": "kàn kàn hòu yí jù hé tā xiě zài nǎ lǐ。 tí cí guà zài yì jiā jiù yè xiào mén kǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "下一句说“来的人都有书可读”。",
+          "english": "The next line says “May everyone who comes have a book to read.”",
+          "pinyin": "xià yí jù shuō “ lái de rén dōu yǒu shū kě dú ”。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对，它也可能寓意持续开放，让更多人有机会学习。",
+          "english": "Right. It may also express a hope that the school stays open and more people get to learn.",
+          "pinyin": "duì， tā yě kě néng yù yì chí xù kāi fàng， ràng gèng duō rén yǒu jī huì xué xí。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那可以说每个人都把灯理解成同样的象征吗？",
+          "english": "Can we say everyone understood the light as the same symbol?",
+          "pinyin": "nà kě yǐ shuō měi gè rén dōu bǎ dēng lǐ jiě chéng tóng yàng de xiàng zhēng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不能。我们可以说明这个解释有依据，同时保留其他读法。",
+          "english": "No. Give the evidence for this reading but leave others open.",
+          "pinyin": "bù néng。 wǒ men kě yǐ shuō míng zhè ge jiě shì yǒu yī jù， tóng shí bǎo liú qí tā dú fǎ。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "“May the light burn long” in a night school",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "展览最初只抄录旧牌上的“愿灯长明”四个字。有参观者把这句话理解成祝愿家里明亮，也有人认为只是旧式题词。整理资料后，工作人员发现原牌来自一所夜校，后面还接着“来的人都有书可读”。校内记录也显示，教师曾为夜班居民延长读书室的时间。",
+          "english": "An exhibition initially transcribed only the four characters meaning “May the light burn long.” Some visitors read it as a wish for a bright home, while others treated it as conventional wording. Staff then learned that the sign came from a night school and continued: “May everyone who comes have a book to read.” School records also show that teachers once extended reading-room hours for shift workers.",
+          "pinyin": "zhǎn lǎn zuì chū zhī chāo lù jiù pái shàng de “ yuàn dēng cháng míng ” sì gè zì。 yǒu cān guān zhě bǎ zhè jù huà lǐ jiě chéng zhù yuàn jiā lǐ míng liàng， yě yǒu rén rèn wéi zhǐ shì jiù shì tí cí。 zhěng lǐ zī liào hòu， gōng zuò rén yuán fā xiàn yuán pái lái zì yì suǒ yè xiào， hòu miàn hái jiē zhe “ lái de rén dōu yǒu shū kě dú ”。 xiào nèi jì lù yě xiǎn shì， jiào shī céng wèi yè bān jū mín yán cháng dú shū shì de shí jiān。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "加上出处与下句以后，关于学习机会的解释更有根据，但馆方没有把它说成题词唯一的含义。新说明请读者先辨认字面的意思，再联系使用场合，比较自己读出的不同意蕴。",
+          "english": "The source and second line strengthened the interpretation about access to learning, but the gallery did not call it the inscription’s sole meaning. The revised label invites readers to start with the literal meaning, consider the setting, and compare additional layers they find.",
+          "pinyin": "jiā shàng chū chù yǔ xià jù yǐ hòu， guān yú xué xí jī huì de jiě shì gèng yǒu gēn jù， dàn guǎn fāng méi yǒu bǎ tā shuō chéng tí cí wéi yī de hán yì。 xīn shuō míng qǐng dú zhě xiān biàn rèn zì miàn de yì sī， zài lián xì shǐ yòng chǎng hé， bǐ jiào zì jǐ dú chū de bù tóng yì yùn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l27-g1",
+      "title": "含义、寓意 and 意蕴",
+      "formula": "基本含义 / 象征寓意 / 深层意蕴",
+      "summary": "含义 is the general meaning conveyed. 寓意 is a symbolic implication expressed through an image or story. 意蕴 stresses deeper layers or resonances.",
+      "examples": [
+        {
+          "zh": "同一个词语的含义可能随语境变化。",
+          "en": "The meaning of a term can shift with its context.",
+          "pinyin": "tóng yí gè cí yǔ de hán yì kě néng suí yǔ jìng biàn huà。"
+        },
+        {
+          "zh": "讲解员介绍了窗花中鱼的传统寓意。",
+          "en": "The guide explained the traditional symbolism of fish in paper window cutouts.",
+          "pinyin": "jiǎng jiě yuán jiè shào le chuāng huā zhōng yú de chuán tǒng yù yì。"
+        },
+        {
+          "zh": "人物的停顿增加了这段对话的意蕴。",
+          "en": "The character’s pause added layers to the exchange.",
+          "pinyin": "rén wù de tíng dùn zēng jiā le zhè duàn duì huà de yì yùn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l27-g2",
+      "title": "Distinguish evidence from exclusivity",
+      "formula": "更有根据 / 并不等于 + only interpretation",
+      "summary": "A fuller quotation can support a reading without proving that no other interpretation is possible.",
+      "examples": [
+        {
+          "zh": "加上出处与下句以后，关于学习机会的解释更有根据，但馆方没有把它说成题词唯一的含义。新说明请读者先辨认字面的意思，再联系使用场合，比较自己读出的不同意蕴。",
+          "en": "The source and second line strengthened the interpretation about access to learning, but the gallery did not call it the inscription’s sole meaning. The revised label invites readers to start with the literal meaning, consider the setting, and compare additional layers they find.",
+          "pinyin": "jiā shàng chū chù yǔ xià jù yǐ hòu， guān yú xué xí jī huì de jiě shì gèng yǒu gēn jù， dàn guǎn fāng méi yǒu bǎ tā shuō chéng tí cí wéi yī de hán yì。 xīn shuō míng qǐng dú zhě xiān biàn rèn zì miàn de yì sī， zài lián xì shǐ yòng chǎng hé， bǐ jiào zì jǐ dú chū de bù tóng yì yùn。"
+        },
+        {
+          "zh": "不能。我们可以说明这个解释有依据，同时保留其他读法。",
+          "en": "No. Give the evidence for this reading but leave others open.",
+          "pinyin": "bù néng。 wǒ men kě yǐ shuō míng zhè ge jiě shì yǒu yī jù， tóng shí bǎo liú qí tā dú fǎ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l27-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Return the quotation to its original context before judging its symbolic meaning.",
+      "tokens": [
+        {
+          "zh": "把引语",
+          "pinyin": "bǎ yǐn yǔ"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "放回原来的语境，",
+          "pinyin": "fàng huí yuán lái de yǔ jìng，"
+        },
+        {
+          "zh": "判断它的寓意。",
+          "pinyin": "pàn duàn tā de yù yì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "先…再… makes contextual reconstruction precede interpretation."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l27-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose a word for what an image symbolizes, beyond its literal form.",
+      "sentenceBefore": "灯的形象可能有持续学习的",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "寓意",
+          "explanation": "It expresses a symbolic suggestion."
+        },
+        {
+          "text": "馆藏",
+          "explanation": "It means a collection held by a museum."
+        },
+        {
+          "text": "引文",
+          "explanation": "This names a quotation, not a meaning."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l27-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What additional wording altered the reading?",
+      "audioText": "“愿灯长明”后面还有一句：“来的人都有书可读。”",
+      "options": [
+        {
+          "text": "灯从来没有点过。",
+          "explanation": "The speaker does not state this."
+        },
+        {
+          "text": "学校已禁止夜间借书。",
+          "explanation": "This is not a quotation from the sign."
+        },
+        {
+          "text": "来的人都有书可读。",
+          "explanation": "The second line links the light with reading."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l27-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Describe the evidence while leaving other meanings open.",
+      "speakerLine": "牌子挂在夜校，所以它只有关心学习这一个意思，对吗？",
+      "options": [
+        {
+          "text": "不对，所以地名和下句都没有用。",
+          "explanation": "Both provide useful context."
+        },
+        {
+          "text": "夜校和下句让这个读法更有根据，但不必排除其他层面的含义。",
+          "explanation": "The context supports, but does not make exclusive, the interpretation."
+        },
+        {
+          "text": "对，只要知道地点，就不必读任何前后句。",
+          "explanation": "The additional wording was relevant."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the initial readings, the new context and the interpretation it makes more plausible. Preserve why that reading is still not exclusive.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "展览起初只抄录“愿灯长明”，读者有人理解为祝家中明亮，有人视为惯用题词。工作人员查明原牌来自夜校，下句说“来的人都有书可读”，档案也记载读书室曾延长开放。这些背景支持把灯理解为持续学习机会，但馆方仍请读者比较字面含义和其他可能的意蕴。",
+    "checklist": [
+      "Include the original short transcription.",
+      "Name at least two contextual clues.",
+      "Distinguish a better-supported reading from a sole interpretation."
+    ],
+    "source": "展览最初只抄录旧牌上的“愿灯长明”四个字。有参观者把这句话理解成祝愿家里明亮，也有人认为只是旧式题词。整理资料后，工作人员发现原牌来自一所夜校，后面还接着“来的人都有书可读”。校内记录也显示，教师曾为夜班居民延长读书室的时间。\n\n加上出处与下句以后，关于学习机会的解释更有根据，但馆方没有把它说成题词唯一的含义。新说明请读者先辨认字面的意思，再联系使用场合，比较自己读出的不同意蕴。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l27-q1",
+      "prompt": "Why did the original transcription invite alternative readings?",
+      "options": [
+        {
+          "text": "只写了四个字，没有交代出处和下句。",
+          "explanation": "Both source and surrounding text were missing."
+        },
+        {
+          "text": "给了所有校内记录。",
+          "explanation": "Those records were found later."
+        },
+        {
+          "text": "把夜校完整历史附在展板上。",
+          "explanation": "The first label offered very little context."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l27-q2",
+      "prompt": "What does the extended reading use as evidence?",
+      "options": [
+        {
+          "text": "参观者的穿着。",
+          "explanation": "This does not bear on the inscription."
+        },
+        {
+          "text": "几个字的笔画数。",
+          "explanation": "Character shape is not the relevant context in this case."
+        },
+        {
+          "text": "夜校出处、完整题词和延时开放记录。",
+          "explanation": "Each points toward the theme of continued learning access."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l27-q3",
+      "prompt": "What did the gallery leave open?",
+      "options": [
+        {
+          "text": "这句话是否属于夜校牌子。",
+          "explanation": "The label records its source."
+        },
+        {
+          "text": "题词是否还有其他有依据的读法。",
+          "explanation": "It declined to make the contextual reading exclusive."
+        },
+        {
+          "text": "原来有没有第二句。",
+          "explanation": "The next line was established."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

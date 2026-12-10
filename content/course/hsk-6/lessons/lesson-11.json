@@ -1,0 +1,483 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 3,
+  "number": 11,
+  "slug": "hsk6-looking-beyond-a-price",
+  "title": "Looking beyond a price",
+  "chinese": "价格之外还有什么",
+  "pinyin": "jià gé zhī wài hái yǒu shén me",
+  "subtitle": "Distinguish shortages from slow sales and explain why one price can hide both.",
+  "minutes": 50,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Use 供不应求 and 滞销 to describe opposite market conditions.",
+    "Compare sales at different times and places.",
+    "Summarize a distribution mismatch and its limits."
+  ],
+  "words": [
+    {
+      "hanzi": "供不应求",
+      "pinyin": "gōng bù yìng qiú",
+      "meaning": "supply falls short of demand",
+      "hint": "一度供不应求",
+      "example": {
+        "zh": "校门口的小包装一度供不应求。",
+        "en": "The small packages near the school temporarily sold faster than they could be supplied.",
+        "pinyin": "xiào mén kǒu de xiǎo bāo zhuāng yí dù gōng bú yìng qiú。"
+      }
+    },
+    {
+      "hanzi": "滞销",
+      "pinyin": "zhì xiāo",
+      "meaning": "sell slowly; remain unsold",
+      "hint": "产品滞销",
+      "example": {
+        "zh": "这批商品在郊区滞销。",
+        "en": "This batch of goods sold slowly in the suburbs.",
+        "pinyin": "zhè pī shāng pǐn zài jiāo qū zhì xiāo。"
+      }
+    },
+    {
+      "hanzi": "库存",
+      "pinyin": "kù cún",
+      "meaning": "inventory; stock on hand",
+      "hint": "核对库存",
+      "example": {
+        "zh": "请分别核对两家门店的库存。",
+        "en": "Check the inventory of the two stores separately.",
+        "pinyin": "qǐng fēn bié hé duì liǎng jiā mén diàn de kù cún。"
+      }
+    },
+    {
+      "hanzi": "供给",
+      "pinyin": "gōng jǐ",
+      "meaning": "supply",
+      "hint": "增加供给",
+      "example": {
+        "zh": "配送中心没有及时增加供给。",
+        "en": "The distribution hub did not increase supply in time.",
+        "pinyin": "pèi sòng zhōng xīn méi yǒu jí shí zēng jiā gōng jǐ。"
+      }
+    },
+    {
+      "hanzi": "旺盛",
+      "pinyin": "wàng shèng",
+      "meaning": "strong; vigorous",
+      "hint": "需求旺盛",
+      "example": {
+        "zh": "开学第一周的需求格外旺盛。",
+        "en": "Demand was especially strong in the first week of term.",
+        "pinyin": "kāi xué dì yī zhōu de xū qiú gé wài wàng shèng。"
+      }
+    },
+    {
+      "hanzi": "饱和",
+      "pinyin": "bǎo hé",
+      "meaning": "saturated",
+      "hint": "市场饱和",
+      "example": {
+        "zh": "同类产品过多，市场逐渐饱和。",
+        "en": "With too many similar products, the market gradually became saturated.",
+        "pinyin": "tóng lèi chǎn pǐn guò duō， shì chǎng zhú jiàn bǎo hé。"
+      }
+    },
+    {
+      "hanzi": "调配",
+      "pinyin": "tiáo pèi",
+      "meaning": "allocate; redistribute",
+      "hint": "调配货源",
+      "example": {
+        "zh": "经理需要根据销售数据调配货源。",
+        "en": "The manager needs to distribute goods according to sales figures.",
+        "pinyin": "jīng lǐ xū yào gēn jù xiāo shòu shù jù tiáo pèi huò yuán。"
+      }
+    },
+    {
+      "hanzi": "周转",
+      "pinyin": "zhōu zhuǎn",
+      "meaning": "turnover; circulation",
+      "hint": "库存周转",
+      "example": {
+        "zh": "促销加快了这一批商品的库存周转。",
+        "en": "The promotion sped up turnover of this batch.",
+        "pinyin": "cù xiāo jiā kuài le zhè yì pī shāng pǐn de kù cún zhōu zhuǎn。"
+      }
+    },
+    {
+      "hanzi": "流通",
+      "pinyin": "liú tōng",
+      "meaning": "circulate; distribute",
+      "hint": "流通渠道",
+      "example": {
+        "zh": "门店之间的流通渠道还不够顺畅。",
+        "en": "Distribution between stores is still inefficient.",
+        "pinyin": "mén diàn zhī jiān de liú tōng qú dào hái bú gòu shùn chàng。"
+      }
+    },
+    {
+      "hanzi": "积压",
+      "pinyin": "jī yā",
+      "meaning": "pile up; build up unsold",
+      "hint": "积压商品",
+      "example": {
+        "zh": "仓库里积压了不少大包装。",
+        "en": "A large number of big packages piled up at the warehouse.",
+        "pinyin": "cāng kù lǐ jī yā le bù shǎo dà bāo zhuāng。"
+      }
+    },
+    {
+      "hanzi": "短缺",
+      "pinyin": "duǎn quē",
+      "meaning": "shortage",
+      "hint": "临时短缺",
+      "example": {
+        "zh": "这一轮短缺集中在开学的头两天。",
+        "en": "This shortage was concentrated in the first two days of term.",
+        "pinyin": "zhè yì lún duǎn quē jí zhōng zài kāi xué de tóu liǎng tiān。"
+      }
+    },
+    {
+      "hanzi": "投放",
+      "pinyin": "tóu fàng",
+      "meaning": "release or distribute into a market",
+      "hint": "分批投放",
+      "example": {
+        "zh": "公司准备按门店需求分批投放。",
+        "en": "The company plans to release batches according to store demand.",
+        "pinyin": "gōng sī zhǔn bèi àn mén diàn xū qiú fēn pī tóu fàng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Distinguish shortages from slow sales and explain why one price can hide both.",
+      "lines": [
+        {
+          "chinese": "校区店说小包装卖完了，城区店却在退货。",
+          "english": "The campus store has sold out of small packs, but the downtown store is sending them back.",
+          "pinyin": "xiào qū diàn shuō xiǎo bāo zhuāng mài wán le， chéng qū diàn què zài tuì huò。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "两家店价格一样，应该先查库存和每周销量。",
+          "english": "They charge the same price. We should check inventory and weekly sales first.",
+          "pinyin": "liǎng jiā diàn jià gé yí yàng， yīng gāi xiān chá kù cún hé měi zhōu xiāo liàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "要不要马上加订单？",
+          "english": "Should we increase the order right away?",
+          "pinyin": "yào bu yào mǎ shàng jiā dìng dān？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先调配已有库存，看看校区的需求是不是只在开学时上升。",
+          "english": "Move the existing stock first and see whether campus demand rises only at the start of term.",
+          "pinyin": "xiān tiáo pèi yǐ yǒu kù cún， kàn kàn xiào qū de xū qiú shì bu shì zhī zài kāi xué shí shàng shēng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "下周再看缺货和积压有没有减少。",
+          "english": "Next week we can see whether stockouts and surpluses have eased.",
+          "pinyin": "xià zhōu zài kàn quē huò hé jī yā yǒu méi yǒu jiǎn shǎo。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "对，再据此决定是否调整下一批的总量。",
+          "english": "Then use that to decide whether to change the total in the next shipment.",
+          "pinyin": "duì， zài jù cǐ jué dìng shì fǒu tiáo zhěng xià yì pī de zǒng liàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Two stores, one sticker price",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "同一款小包装产品在两家门店按同样价格销售。开学后，校区店连续缺货，城区店却积压了半个月的库存。主管最初看到整个区域的销量上升，准备统一增加进货。仔细分门店、分日期查看后，他发现增长大多来自校区开学第一周。",
+          "english": "Two stores sold the same small pack at the same price. After term began, the campus store repeatedly sold out while the downtown store accumulated two weeks of stock. Looking at rising regional sales, the manager initially planned to increase orders everywhere. A breakdown by store and date showed most of the increase came from the first week at the campus store.",
+          "pinyin": "tóng yì kuǎn xiǎo bāo zhuāng chǎn pǐn zài liǎng jiā mén diàn àn tóng yàng jià gé xiāo shòu。 kāi xué hòu， xiào qū diàn lián xù quē huò， chéng qū diàn què jī yā le bàn gè yuè de kù cún。 zhǔ guǎn zuì chū kàn dào zhěng gè qū yù de xiāo liàng shàng shēng， zhǔn bèi tǒng yī zēng jiā jìn huò。 zǐ xì fēn mén diàn、 fēn rì qī chá kàn hòu， tā fā xiàn zēng zhǎng dà duō lái zì xiào qū kāi xué dì yī zhōu。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "公司先把城区多余的产品调往校区，同时记录两家门店的缺货次数和剩余库存。两周后，校区销量回落，统一加单的计划被暂缓。主管仍会观察后续需求，以免把季节性的变化误当成长久趋势。",
+          "english": "The company first moved downtown surplus to campus and tracked stockouts and remaining stock at both stores. Campus sales eased two weeks later, so the across-the-board order increase was delayed. The manager continued watching demand to avoid mistaking a seasonal change for a long-term trend.",
+          "pinyin": "gōng sī xiān bǎ chéng qū duō yú de chǎn pǐn tiáo wǎng xiào qū， tóng shí jì lù liǎng jiā mén diàn de quē huò cì shù hé shèng yú kù cún。 liǎng zhōu hòu， xiào qū xiāo liàng huí luò， tǒng yī jiā dān de jì huà bèi zàn huǎn。 zhǔ guǎn réng huì guān chá hòu xù xū qiú， yǐ miǎn bǎ jì jié xìng de biàn huà wù dāng chéng zhǎng jiǔ qū shì。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l11-g1",
+      "title": "供不应求 and 滞销",
+      "formula": "需求超过供给 / 库存卖不出去",
+      "summary": "供不应求 means available supply cannot meet demand. 滞销 means goods are slow to sell. The same product can face each condition in a different location.",
+      "examples": [
+        {
+          "zh": "校门口的小包装一度供不应求。",
+          "en": "The small packages near the school temporarily sold faster than they could be supplied.",
+          "pinyin": "xiào mén kǒu de xiǎo bāo zhuāng yí dù gōng bú yìng qiú。"
+        },
+        {
+          "zh": "这批商品在郊区滞销。",
+          "en": "This batch of goods sold slowly in the suburbs.",
+          "pinyin": "zhè pī shāng pǐn zài jiāo qū zhì xiāo。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l11-g2",
+      "title": "Compare time and location",
+      "formula": "分 + grouping + 查看 / 集中在 + the main period",
+      "summary": "Break a total into groups before deciding whether a pattern is widespread or temporary.",
+      "examples": [
+        {
+          "zh": "同一款小包装产品在两家门店按同样价格销售。开学后，校区店连续缺货，城区店却积压了半个月的库存。主管最初看到整个区域的销量上升，准备统一增加进货。仔细分门店、分日期查看后，他发现增长大多来自校区开学第一周。",
+          "en": "Two stores sold the same small pack at the same price. After term began, the campus store repeatedly sold out while the downtown store accumulated two weeks of stock. Looking at rising regional sales, the manager initially planned to increase orders everywhere. A breakdown by store and date showed most of the increase came from the first week at the campus store.",
+          "pinyin": "tóng yì kuǎn xiǎo bāo zhuāng chǎn pǐn zài liǎng jiā mén diàn àn tóng yàng jià gé xiāo shòu。 kāi xué hòu， xiào qū diàn lián xù quē huò， chéng qū diàn què jī yā le bàn gè yuè de kù cún。 zhǔ guǎn zuì chū kàn dào zhěng gè qū yù de xiāo liàng shàng shēng， zhǔn bèi tǒng yī zēng jiā jìn huò。 zǐ xì fēn mén diàn、 fēn rì qī chá kàn hòu， tā fā xiàn zēng zhǎng dà duō lái zì xiào qū kāi xué dì yī zhōu。"
+        },
+        {
+          "zh": "这一轮短缺集中在开学的头两天。",
+          "en": "This shortage was concentrated in the first two days of term.",
+          "pinyin": "zhè yì lún duǎn quē jí zhōng zài kāi xué de tóu liǎng tiān。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l11-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Redistribute existing stock before deciding whether to increase the order.",
+      "tokens": [
+        {
+          "zh": "调配现有库存，",
+          "pinyin": "tiáo pèi xiàn yǒu kù cún，"
+        },
+        {
+          "zh": "决定",
+          "pinyin": "jué dìng"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān"
+        },
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "是否加单。",
+          "pinyin": "shì fǒu jiā dān。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "先 and 再 make the decision depend on the earlier trial."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l11-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Describe insufficient supply at the campus store.",
+      "sentenceBefore": "开学前后，校区店的小包装一度",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "饱和",
+          "explanation": "Saturation is not what the stockout illustrates."
+        },
+        {
+          "text": "供不应求",
+          "explanation": "The local store could not meet demand."
+        },
+        {
+          "text": "滞销",
+          "explanation": "This means slow sales, the opposite situation."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l11-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What will the manager measure after shifting stock?",
+      "audioText": "先把货调过去，接下来记录两家店的缺货次数和剩余库存。",
+      "options": [
+        {
+          "text": "缺货次数和剩余库存",
+          "explanation": "The recording specifies stockouts and stock remaining."
+        },
+        {
+          "text": "两个店长的工资",
+          "explanation": "Labor pay is unrelated to this check."
+        },
+        {
+          "text": "所有商品的广告费用",
+          "explanation": "The trial is limited to stock distribution."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l11-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Avoid treating a regional average as a local diagnosis.",
+      "speakerLine": "区域销量上升了，那两家店都应该加单吗？",
+      "options": [
+        {
+          "text": "应该，两家店的客流一定相同。",
+          "explanation": "The available total does not establish that."
+        },
+        {
+          "text": "不用查，价格一样就会卖得一样快。",
+          "explanation": "Identical prices can coexist with different demand."
+        },
+        {
+          "text": "先分门店和日期查看。增长可能只集中在一处。",
+          "explanation": "A breakdown can distinguish local or time-limited increases."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize what the regional total hid, what was done first and why the general order increase was delayed.",
+    "expectation": "Aim for 95–150 Chinese characters.",
+    "model": "同款商品在两店售价相同，校区店开学时频繁缺货，城区店却积压库存。主管分店、分日期核对后发现，区域销量的增长主要集中在校区开学首周。公司先把城区余货调往校区，并记录缺货和库存。由于校区销量随后回落，统一加单暂缓，后续需求仍需观察。",
+    "checklist": [
+      "State both local conditions.",
+      "Name what the breakdown revealed.",
+      "Distinguish an observed fall from a permanent forecast."
+    ],
+    "source": "同一款小包装产品在两家门店按同样价格销售。开学后，校区店连续缺货，城区店却积压了半个月的库存。主管最初看到整个区域的销量上升，准备统一增加进货。仔细分门店、分日期查看后，他发现增长大多来自校区开学第一周。\n\n公司先把城区多余的产品调往校区，同时记录两家门店的缺货次数和剩余库存。两周后，校区销量回落，统一加单的计划被暂缓。主管仍会观察后续需求，以免把季节性的变化误当成长久趋势。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l11-q1",
+      "prompt": "What explains the revised decision?",
+      "options": [
+        {
+          "text": "城区店突然提高了售价。",
+          "explanation": "The stores maintained the same price."
+        },
+        {
+          "text": "增长集中在校区开学第一周。",
+          "explanation": "The increase proved localized and time-sensitive."
+        },
+        {
+          "text": "所有商品都在两家店滞销。",
+          "explanation": "One store sold out repeatedly."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l11-q2",
+      "prompt": "What did the company try first?",
+      "options": [
+        {
+          "text": "把城区余货调给校区店。",
+          "explanation": "The existing surplus was used before placing more orders."
+        },
+        {
+          "text": "暂停所有门店销售。",
+          "explanation": "Sales continued."
+        },
+        {
+          "text": "在两家店同时提高售价。",
+          "explanation": "A price change was not reported."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l11-q3",
+      "prompt": "What remains open at the end?",
+      "options": [
+        {
+          "text": "两家门店是否卖同一产品。",
+          "explanation": "That was established at the start."
+        },
+        {
+          "text": "目前的计划是否马上统一加单。",
+          "explanation": "That plan was postponed."
+        },
+        {
+          "text": "后续需求是否会持续回升。",
+          "explanation": "The manager continued to observe it."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

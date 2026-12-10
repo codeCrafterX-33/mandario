@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 8,
+  "number": 32,
+  "slug": "hsk5-a-choice-told-in-retrospect",
+  "title": "A choice in retrospect",
+  "chinese": "回头看当时的选择",
+  "pinyin": "huí tóu kàn dāng shí de xuǎn zé",
+  "subtitle": "Retell a decision using what people knew then and what they learned later.",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 忽然 from 突然 in narrative.",
+    "Use 起初 and 最终 to mark a change of understanding.",
+    "Write a retrospective without making the earlier choice sound obvious."
+  ],
+  "words": [
+    {
+      "hanzi": "忽然",
+      "pinyin": "hū rán",
+      "meaning": "suddenly; unexpectedly",
+      "hint": "忽然想起",
+      "example": {
+        "zh": "她走到车站时，忽然想起还没联系同伴。",
+        "en": "At the station she suddenly remembered she hadn't contacted her companions.",
+        "pinyin": "tā zǒu dào chē zhàn shí， hū rán xiǎng qǐ hái méi lián xì tóng bàn。"
+      }
+    },
+    {
+      "hanzi": "突然",
+      "pinyin": "tū rán",
+      "meaning": "sudden; suddenly",
+      "hint": "突然停电",
+      "example": {
+        "zh": "展厅突然停电，活动只好暂停。",
+        "en": "The hall suddenly lost power, so the activity had to pause.",
+        "pinyin": "zhǎn tīng tū rán tíng diàn， huó dòng zhǐ hǎo zàn tíng。"
+      }
+    },
+    {
+      "hanzi": "起初",
+      "pinyin": "qǐ chū",
+      "meaning": "initially; at the beginning",
+      "hint": "起初以为",
+      "example": {
+        "zh": "起初大家以为只需要等十分钟。",
+        "en": "At first everyone thought they only had to wait ten minutes.",
+        "pinyin": "qǐ chū dà jiā yǐ wéi zhī xū yào děng shí fēn zhōng。"
+      }
+    },
+    {
+      "hanzi": "最终",
+      "pinyin": "zuì zhōng",
+      "meaning": "ultimately; in the end",
+      "hint": "最终决定",
+      "example": {
+        "zh": "他们最终决定把后半场移到隔壁。",
+        "en": "They ultimately decided to move the second half next door.",
+        "pinyin": "tā men zuì zhōng jué dìng bǎ hòu bàn chǎng yí dào gé bì。"
+      }
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎn zé",
+      "meaning": "choose; choice",
+      "hint": "选择留下",
+      "example": {
+        "zh": "有些人选择留下等消息。",
+        "en": "Some chose to stay and wait for news.",
+        "pinyin": "yǒu xiē rén xuǎn zé liú xià děng xiāo xī。"
+      }
+    },
+    {
+      "hanzi": "当时",
+      "pinyin": "dāng shí",
+      "meaning": "at the time",
+      "hint": "当时所知",
+      "example": {
+        "zh": "按当时所知，西边没有可用场地。",
+        "en": "As far as they knew at the time, no space was available to the west.",
+        "pinyin": "àn dāng shí suǒ zhī， xī biān méi yǒu kě yòng chǎng dì。"
+      }
+    },
+    {
+      "hanzi": "判断",
+      "pinyin": "pàn duàn",
+      "meaning": "judge; assessment",
+      "hint": "重新判断",
+      "example": {
+        "zh": "收到新消息后，组织者重新作了判断。",
+        "en": "The organizers reassessed when new information arrived.",
+        "pinyin": "shōu dào xīn xiāo xī hòu， zǔ zhī zhě chóng xīn zuò le pàn duàn。"
+      }
+    },
+    {
+      "hanzi": "耽误",
+      "pinyin": "dān wu",
+      "meaning": "delay; hold up",
+      "hint": "耽误太久",
+      "example": {
+        "zh": "再等下去可能会耽误太久。",
+        "en": "Waiting longer could cause too much delay.",
+        "pinyin": "zài děng xià qù kě néng huì dān wù tài jiǔ。"
+      }
+    },
+    {
+      "hanzi": "临时",
+      "pinyin": "lín shí",
+      "meaning": "temporary; at short notice",
+      "hint": "临时决定",
+      "example": {
+        "zh": "临时决定在门厅也贴一张通知。",
+        "en": "At short notice they decided to post a notice in the lobby as well.",
+        "pinyin": "lín shí jué dìng zài mén tīng yě tiē yì zhāng tōng zhī。"
+      }
+    },
+    {
+      "hanzi": "后悔",
+      "pinyin": "hòu huǐ",
+      "meaning": "regret",
+      "hint": "事后后悔",
+      "example": {
+        "zh": "她事后并不后悔先确认两个场地。",
+        "en": "She did not regret checking both locations first.",
+        "pinyin": "tā shì hòu bìng bù hòu huǐ xiān què rèn liǎng gè chǎng dì。"
+      }
+    },
+    {
+      "hanzi": "回顾",
+      "pinyin": "huí gù",
+      "meaning": "look back; review",
+      "hint": "回顾过程",
+      "example": {
+        "zh": "活动结束后，大家回顾了作决定的过程。",
+        "en": "After the event they reviewed how the decision was made.",
+        "pinyin": "huó dòng jié shù hòu， dà jiā huí gù le zuò jué dìng de guò chéng。"
+      }
+    },
+    {
+      "hanzi": "结果",
+      "pinyin": "jié guǒ",
+      "meaning": "result; as it turned out",
+      "hint": "说明结果",
+      "example": {
+        "zh": "他先说明结果，再谈当时知道的信息。",
+        "en": "He stated the result first, then explained what was known at the time.",
+        "pinyin": "tā xiān shuō míng jié guǒ， zài tán dāng shí zhī dào de xìn xī。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Retell a decision using what people knew then and what they learned later.",
+      "lines": [
+        {
+          "chinese": "昨天如果一开始就换房间，是不是不用让观众等？",
+          "english": "Would we have avoided the wait if we had moved immediately?",
+          "pinyin": "zuó tiān rú guǒ yì kāi shǐ jiù huàn fáng jiān， shì bu shì bú yòng ràng guān zhòng děng？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "当时隔壁房间还在使用，工作人员也不知道什么时候空出来。",
+          "english": "The room next door was in use and staff didn’t know when it would become available.",
+          "pinyin": "dāng shí gé bì fáng jiān hái zài shǐ yòng， gōng zuò rén yuán yě bù zhī dào shén me shí hòu kōng chū lái。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我后来忽然想起楼下也许有个活动室。",
+          "english": "Later I suddenly remembered there might be an activity room downstairs.",
+          "pinyin": "wǒ hòu lái hū rán xiǎng qǐ lóu xià yě xǔ yǒu gè huó dòng shì。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "但那里能不能坐下所有人，还要先确认。",
+          "english": "We still had to confirm whether it could seat everyone.",
+          "pinyin": "dàn nà lǐ néng bu néng zuò xià suǒ yǒu rén， hái yào xiān què rèn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "所以我们先暂停，告诉大家十分钟后更新。",
+          "english": "We paused and said we would update everyone in ten minutes.",
+          "pinyin": "suǒ yǐ wǒ men xiān zàn tíng， gào sù dà jiā shí fēn zhōng hòu gēng xīn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "后来隔壁提前空了，大家才决定把后半场移过去。",
+          "english": "Only when the room next door cleared early did we decide to move the second half there.",
+          "pinyin": "hòu lái gé bì tí qián kōng le， dà jiā cái jué dìng bǎ hòu bàn chǎng yí guò qù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Knowing the result changes how the story sounds",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "展厅突然停电后，组织者只知道电工在路上，不知道恢复需要多久。起初有人建议立即搬到隔壁，但那间屋子当时另有安排。负责人先暂停活动，并请工作人员核对两个备用房间的容量和使用时间。",
+          "english": "When the hall lost power, the organizers knew an electrician was coming but not how long repairs would take. Someone initially suggested moving next door at once, but that room was booked at the time. The coordinator paused the event and had staff verify the capacity and availability of two alternative rooms.",
+          "pinyin": "zhǎn tīng tū rán tíng diàn hòu， zǔ zhī zhě zhī zhī dào diàn gōng zài lù shang， bù zhī dào huī fù xū yào duō jiǔ。 qǐ chū yǒu rén jiàn yì lì jí bān dào gé bì， dàn nà jiān wū zi dāng shí lìng yǒu ān pái。 fù zé rén xiān zàn tíng huó dòng， bìng qǐng gōng zuò rén yuán hé duì liǎng gè bèi yòng fáng jiān de róng liàng hé shǐ yòng shí jiān。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "十分钟后，隔壁活动提前结束，工作人员又确认座位足够，小组最终决定换场。第二天回顾时，他们认为应当更早确认备用场地，却没有说最初的等待毫无理由，因为开始时还不能知道隔壁会提前空出。",
+          "english": "Ten minutes later the event next door finished early and staff verified there were enough seats. The group decided to move. In their review the next day they agreed to confirm backup space sooner, but did not call the original wait pointless. They could not have known the other room would clear early.",
+          "pinyin": "shí fēn zhōng hòu， gé bì huó dòng tí qián jié shù， gōng zuò rén yuán yòu què rèn zuò wèi zú gòu， xiǎo zǔ zuì zhōng jué dìng huàn chǎng。 dì èr tiān huí gù shí， tā men rèn wéi yīng dāng gèng zǎo què rèn bèi yòng chǎng dì， què méi yǒu shuō zuì chū de děng dài háo wú lǐ yóu， yīn wèi kāi shǐ shí hái bù néng zhī dào gé bì huì tí qián kōng chū。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l32-g1",
+      "title": "忽然 and 突然",
+      "formula": "忽然想到 / 突然发生 or 突然的变化",
+      "summary": "Both can mark an abrupt development. 忽然 is normally adverbial; 突然 can also modify a noun with 的, as in 突然的停电.",
+      "examples": [
+        {
+          "zh": "她走到车站时，忽然想起还没联系同伴。",
+          "en": "At the station she suddenly remembered she hadn't contacted her companions.",
+          "pinyin": "tā zǒu dào chē zhàn shí， hū rán xiǎng qǐ hái méi lián xì tóng bàn。"
+        },
+        {
+          "zh": "展厅突然停电，活动只好暂停。",
+          "en": "The hall suddenly lost power, so the activity had to pause.",
+          "pinyin": "zhǎn tīng tū rán tíng diàn， huó dòng zhǐ hǎo zàn tíng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l32-g2",
+      "title": "Show a change over time",
+      "formula": "起初 + first understanding / 最终 + decision",
+      "summary": "起初 describes the initial position. 最终 marks the outcome after later information or actions changed the situation.",
+      "examples": [
+        {
+          "zh": "起初大家以为只需要等十分钟。",
+          "en": "At first everyone thought they only had to wait ten minutes.",
+          "pinyin": "qǐ chū dà jiā yǐ wéi zhī xū yào děng shí fēn zhōng。"
+        },
+        {
+          "zh": "他们最终决定把后半场移到隔壁。",
+          "en": "They ultimately decided to move the second half next door.",
+          "pinyin": "tā men zuì zhōng jué dìng bǎ hòu bàn chǎng yí dào gé bì。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l32-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "They decided to move only after they confirmed enough seats next door.",
+      "tokens": [
+        {
+          "zh": "他们",
+          "pinyin": "tā men"
+        },
+        {
+          "zh": "决定",
+          "pinyin": "jué dìng"
+        },
+        {
+          "zh": "确认隔壁的座位足够后，",
+          "pinyin": "què rèn gé bì de zuò wèi zú gòu hòu，"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "换场。",
+          "pinyin": "huàn chǎng。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "才 links the decision to information they did not yet have."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l32-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the expression for what was true before new information arrived.",
+      "sentenceBefore": "隔壁后来提前空出来，但",
+      "sentenceAfter": "工作人员还不知道。",
+      "options": [
+        {
+          "text": "从此",
+          "explanation": "It begins an ongoing period after an event."
+        },
+        {
+          "text": "当时",
+          "explanation": "It marks the earlier point in time."
+        },
+        {
+          "text": "最终",
+          "explanation": "It would refer to the outcome."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l32-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What information made moving possible?",
+      "audioText": "隔壁活动提前结束了，工作人员也确认那里有足够的座位。",
+      "options": [
+        {
+          "text": "房间提早空出而且座位足够",
+          "explanation": "Both conditions were checked."
+        },
+        {
+          "text": "电工说马上一定恢复",
+          "explanation": "The decision concerns alternative accommodation."
+        },
+        {
+          "text": "所有观众自行离开",
+          "explanation": "The space was needed for the group."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l32-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Explain why waiting seemed reasonable at the time.",
+      "speakerLine": "回头看真该立刻换场，你们当时为什么不换？",
+      "options": [
+        {
+          "text": "因为我们已经知道隔壁一定提前结束。",
+          "explanation": "That information came later."
+        },
+        {
+          "text": "任何决定都不需要先了解情况。",
+          "explanation": "The uncertainty affected the choice."
+        },
+        {
+          "text": "当时隔壁还在用，备用房间的容量也没有核实。",
+          "explanation": "This considers what the organizers knew then."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Retell the choice to pause and later move. Name what was unknown initially, the later update and one improvement for next time.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "展厅突然停电时，我们不知道何时恢复，隔壁房间也还在使用，所以先暂停并通知观众十分钟后更新。后来隔壁提前空出，核实座位足够后，我们才决定换场。下次应更早确认备用场地。",
+    "checklist": [
+      "Keep the earlier uncertainty visible.",
+      "Use time markers for the change in decision.",
+      "Name a concrete improvement for next time."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l32-q1",
+      "prompt": "What did organizers know immediately after the outage?",
+      "options": [
+        {
+          "text": "楼下可以同时容纳所有人。",
+          "explanation": "Capacity needed checking."
+        },
+        {
+          "text": "电工在路上，恢复时间未定。",
+          "explanation": "The repair timeline was still unknown."
+        },
+        {
+          "text": "隔壁房间十分钟后一定空出。",
+          "explanation": "Its early availability was not known."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l32-q2",
+      "prompt": "What happened before the move?",
+      "options": [
+        {
+          "text": "确认隔壁已空出且座位足够。",
+          "explanation": "The move depended on availability and capacity."
+        },
+        {
+          "text": "先宣布第二天再来。",
+          "explanation": "The second half was able to go ahead."
+        },
+        {
+          "text": "电力恢复后才想起停电。",
+          "explanation": "They acted during the disruption."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l32-q3",
+      "prompt": "What did they propose after the event?",
+      "options": [
+        {
+          "text": "以后不管什么情况都立即换房间。",
+          "explanation": "They did not remove the need to verify conditions."
+        },
+        {
+          "text": "不再告诉观众更新时间。",
+          "explanation": "Keeping people informed remains useful."
+        },
+        {
+          "text": "更早确认备用场地。",
+          "explanation": "This improves preparation without rewriting the initial facts."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

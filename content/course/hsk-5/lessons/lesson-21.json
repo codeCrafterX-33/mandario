@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 6,
+  "number": 21,
+  "slug": "hsk5-a-trip-and-a-backup-plan",
+  "title": "A trip and a backup plan",
+  "chinese": "出发也要留后路",
+  "pinyin": "chū fā yě yào liú hòu lù",
+  "subtitle": "Make a travel reservation and agree on a fallback if the schedule changes.",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 预订 from 预定.",
+    "Use 万一…就… to name a contingency.",
+    "Write a message that confirms what is booked and what is only planned."
+  ],
+  "words": [
+    {
+      "hanzi": "预订",
+      "pinyin": "yù dìng",
+      "meaning": "reserve; book",
+      "hint": "预订车票",
+      "example": {
+        "zh": "小组已经预订了周五上午的车票。",
+        "en": "The group has booked tickets for Friday morning.",
+        "pinyin": "xiǎo zǔ yǐ jīng yù dìng le zhōu wǔ shàng wǔ de chē piào。"
+      }
+    },
+    {
+      "hanzi": "预定",
+      "pinyin": "yù dìng",
+      "meaning": "arrange in advance; scheduled",
+      "hint": "预定发车时间",
+      "example": {
+        "zh": "预定发车时间是上午八点。",
+        "en": "The scheduled departure is 8 a.m.",
+        "pinyin": "yù dìng fā chē shí jiān shì shàng wǔ bā diǎn。"
+      }
+    },
+    {
+      "hanzi": "万一",
+      "pinyin": "wàn yī",
+      "meaning": "in case; if something unlikely occurs",
+      "hint": "万一晚点",
+      "example": {
+        "zh": "万一首班车晚点，我们就改乘下一班。",
+        "en": "If the first bus happens to run late, we’ll take the next one.",
+        "pinyin": "wàn yī shǒu bān chē wǎn diǎn， wǒ men jiù gǎi chéng xià yì bān。"
+      }
+    },
+    {
+      "hanzi": "取消",
+      "pinyin": "qǔ xiāo",
+      "meaning": "cancel",
+      "hint": "取消预订",
+      "example": {
+        "zh": "客人可以在前一天晚上取消预订。",
+        "en": "Guests can cancel the reservation the previous evening.",
+        "pinyin": "kè rén kě yǐ zài qián yì tiān wǎn shàng qǔ xiāo yù dìng。"
+      }
+    },
+    {
+      "hanzi": "行程",
+      "pinyin": "xíng chéng",
+      "meaning": "itinerary; journey",
+      "hint": "调整行程",
+      "example": {
+        "zh": "如果山路封闭，我们就调整行程。",
+        "en": "If the mountain road closes, we’ll change the itinerary.",
+        "pinyin": "rú guǒ shān lù fēng bì， wǒ men jiù tiáo zhěng xíng chéng。"
+      }
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "què rèn",
+      "meaning": "confirm",
+      "hint": "确认车次",
+      "example": {
+        "zh": "出发前要再确认一次车次。",
+        "en": "Confirm the service number again before leaving.",
+        "pinyin": "chū fā qián yào zài què rèn yí cì chē cì。"
+      }
+    },
+    {
+      "hanzi": "延误",
+      "pinyin": "yán wù",
+      "meaning": "delay",
+      "hint": "列车延误",
+      "example": {
+        "zh": "列车延误超过三十分钟时，服务台会发送通知。",
+        "en": "The service desk sends a notice if the train is delayed more than 30 minutes.",
+        "pinyin": "liè chē yán wù chāo guò sān shí fēn zhōng shí， fú wù tái huì fā sòng tōng zhī。"
+      }
+    },
+    {
+      "hanzi": "衔接",
+      "pinyin": "xián jiē",
+      "meaning": "connect; link up",
+      "hint": "行程衔接",
+      "example": {
+        "zh": "换乘时间太短，两个行程难以衔接。",
+        "en": "The connection is too short for the two legs to link up reliably.",
+        "pinyin": "huàn chéng shí jiān tài duǎn， liǎng gè xíng chéng nán yǐ xián jiē。"
+      }
+    },
+    {
+      "hanzi": "临时",
+      "pinyin": "lín shí",
+      "meaning": "temporary; at short notice",
+      "hint": "临时安排",
+      "example": {
+        "zh": "住宿点为他们提供了临时安排。",
+        "en": "The accommodation offered them a temporary arrangement.",
+        "pinyin": "zhù sù diǎn wèi tā men tí gōng le lín shí ān pái。"
+      }
+    },
+    {
+      "hanzi": "时刻",
+      "pinyin": "shí kè",
+      "meaning": "point in time; scheduled time",
+      "hint": "发车时刻",
+      "example": {
+        "zh": "新的发车时刻写在车站公告上。",
+        "en": "The revised departure time is on the station notice.",
+        "pinyin": "xīn de fā chē shí kè xiě zài chē zhàn gōng gào shàng。"
+      }
+    },
+    {
+      "hanzi": "顺路",
+      "pinyin": "shùn lù",
+      "meaning": "on the way",
+      "hint": "顺路接人",
+      "example": {
+        "zh": "司机顺路到北门接了两个人。",
+        "en": "The driver stopped at the north gate to pick up two people on the way.",
+        "pinyin": "sī jī shùn lù dào běi mén jiē le liǎng gè rén。"
+      }
+    },
+    {
+      "hanzi": "截止",
+      "pinyin": "jié zhǐ",
+      "meaning": "close; reach a cutoff",
+      "hint": "改签截止时间",
+      "example": {
+        "zh": "改签截止时间为出发前一小时。",
+        "en": "The deadline to change tickets is one hour before departure.",
+        "pinyin": "gǎi qiān jié zhǐ shí jiān wèi chū fā qián yì xiǎo shí。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Make a travel reservation and agree on a fallback if the schedule changes.",
+      "lines": [
+        {
+          "chinese": "车票订好了吗？我们八点发车，对不对？",
+          "english": "Are the tickets booked? We leave at eight, right?",
+          "pinyin": "chē piào dìng hǎo le ma？ wǒ men bā diǎn fā chē， duì bu duì？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "票已经预订，八点是预定时间，临出发前还要再确认。",
+          "english": "The seats are booked. Eight is the scheduled time, and we’ll confirm again before leaving.",
+          "pinyin": "piào yǐ jīng yù dìng， bā diǎn shì yù dìng shí jiān， lín chū fā qián hái yào zài què rèn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "从车站到旅馆的车十点开，万一列车晚点怎么办？",
+          "english": "The hotel shuttle leaves the station at ten. What if the train is delayed?",
+          "pinyin": "cóng chē zhàn dào lǚ guǎn de chē shí diǎn kāi， wàn yī liè chē wǎn diǎn zěn me bàn？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果晚点超过半小时，就联系旅馆改约十一点那班。",
+          "english": "If it runs more than half an hour late, ask the hotel to switch us to the eleven o’clock shuttle.",
+          "pinyin": "rú guǒ wǎn diǎn chāo guò bàn xiǎo shí， jiù lián xì lǚ guǎn gǎi yuē shí yī diǎn nà bān。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "有人提前到的话，要在原来的地方等吗？",
+          "english": "What if someone arrives early? Should they wait at the original spot?",
+          "pinyin": "yǒu rén tí qián dào de huà， yào zài yuán lái de dì fāng děng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先在车站北门集合，换班次后我会给大家发消息。",
+          "english": "Meet at the station’s north entrance. I’ll message everyone if the shuttle changes.",
+          "pinyin": "xiān zài chē zhàn běi mén jí hé， huàn bān cì hòu wǒ huì gěi dà jiā fā xiāo xī。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Booked seats, flexible connection",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "四位同学预订了周五上午八点的火车票，还和旅馆约好十点到站接送。由于旅馆接送车要顺路接其他客人，司机不能一直等候。小组整理行程时，把车票订单和接送安排分开记录，并向旅馆确认了十一点的备用班次。",
+          "english": "Four students booked Friday’s 8 a.m. train and arranged a ten o’clock hotel pickup. The driver could not wait indefinitely because other guests were on the route. The group recorded the train booking and shuttle arrangement separately and confirmed an 11 a.m. backup with the hotel.",
+          "pinyin": "sì wèi tóng xué yù dìng le zhōu wǔ shàng wǔ bā diǎn de huǒ chē piào， hái hé lǚ guǎn yuē hǎo shí diǎn dào zhàn jiē sòng。 yóu yú lǚ guǎn jiē sòng chē yào shùn lù jiē qí tā kè rén， sī jī bù néng yì zhí děng hòu。 xiǎo zǔ zhěng lǐ xíng chéng shí， bǎ chē piào dìng dān hé jiē sòng ān pái fēn kāi jì lù， bìng xiàng lǚ guǎn què rèn le shí yī diǎn de bèi yòng bān cì。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "出发当天，铁路通知列车晚点四十分钟。小组按事先约定联系旅馆改约，并把新的集合地点和时刻一起发给全组。虽然原定的接送没有用上，旅馆预留的备用安排使他们不必临时再找车辆。",
+          "english": "On departure day the railway announced a 40-minute delay. The group contacted the hotel to reschedule as agreed and sent everyone the updated meeting place and time. They missed the original pickup, but the backup meant they did not have to find transport at short notice.",
+          "pinyin": "chū fā dāng tiān， tiě lù tōng zhī liè chē wǎn diǎn sì shí fēn zhōng。 xiǎo zǔ àn shì xiān yuē dìng lián xì lǚ guǎn gǎi yuē， bìng bǎ xīn de jí hé dì diǎn hé shí kè yì qǐ fā gěi quán zǔ。 suī rán yuán dìng de jiē sòng méi yǒu yòng shàng， lǚ guǎn yù liú de bèi yòng ān pái shǐ tā men bú bì lín shí zài zhǎo chē liàng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l21-g1",
+      "title": "预订 and 预定",
+      "formula": "预订车票 / 预定时间",
+      "summary": "Use 预订 for reserving a service or seat; 预定 often means already scheduled or set in advance. A scheduled time can still change.",
+      "examples": [
+        {
+          "zh": "小组已经预订了周五上午的车票。",
+          "en": "The group has booked tickets for Friday morning.",
+          "pinyin": "xiǎo zǔ yǐ jīng yù dìng le zhōu wǔ shàng wǔ de chē piào。"
+        },
+        {
+          "zh": "预定发车时间是上午八点。",
+          "en": "The scheduled departure is 8 a.m.",
+          "pinyin": "yù dìng fā chē shí jiān shì shàng wǔ bā diǎn。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l21-g2",
+      "title": "Make a backup plan",
+      "formula": "万一 + uncertain situation，就 + response",
+      "summary": "Use 万一 to raise a possible but uncertain problem, followed by a concrete action.",
+      "examples": [
+        {
+          "zh": "万一首班车晚点，我们就改乘下一班。",
+          "en": "If the first bus happens to run late, we’ll take the next one.",
+          "pinyin": "wàn yī shǒu bān chē wǎn diǎn， wǒ men jiù gǎi chéng xià yì bān。"
+        },
+        {
+          "zh": "从车站到旅馆的车十点开，万一列车晚点怎么办？",
+          "en": "The hotel shuttle leaves the station at ten. What if the train is delayed?",
+          "pinyin": "cóng chē zhàn dào lǚ guǎn de chē shí diǎn kāi， wàn yī liè chē wǎn diǎn zěn me bàn？"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l21-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "If the first bus happens to run late, we’ll take the next one.",
+      "tokens": [
+        {
+          "zh": "首班车晚点，",
+          "pinyin": "shǒu bān chē wǎn diǎn，"
+        },
+        {
+          "zh": "就",
+          "pinyin": "jiù"
+        },
+        {
+          "zh": "万一",
+          "pinyin": "wàn yī"
+        },
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "改乘下一班。",
+          "pinyin": "gǎi chéng xià yì bān。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "万一 introduces an uncertain event. 就 starts the fallback."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l21-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Confirm that seats were reserved rather than only talking about a planned time.",
+      "sentenceBefore": "座位已经在网上",
+      "sentenceAfter": "好了，出发时间还要再确认。",
+      "options": [
+        {
+          "text": "预订",
+          "explanation": "The seats were booked through the website."
+        },
+        {
+          "text": "延误",
+          "explanation": "This describes a late service."
+        },
+        {
+          "text": "截止",
+          "explanation": "This names a deadline."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l21-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What should the group do if the train is 40 minutes late?",
+      "audioText": "如果列车晚点半小时以上，就联系旅馆改约十一点的接送。",
+      "options": [
+        {
+          "text": "仍按十点乘原来的车。",
+          "explanation": "The fallback replaces the earlier pickup."
+        },
+        {
+          "text": "取消已经买好的火车票。",
+          "explanation": "The backup concerns the shuttle."
+        },
+        {
+          "text": "联系旅馆改约十一点。",
+          "explanation": "A 40-minute delay exceeds the stated threshold."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l21-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Tell the group where to wait and how they will learn about changes.",
+      "speakerLine": "我先到，接送车的时间变了怎么办？",
+      "options": [
+        {
+          "text": "等到旅馆再商量在哪里集合。",
+          "explanation": "It does not help anyone at the station."
+        },
+        {
+          "text": "先到车站北门等，改约后我会把新的时间发到群里。",
+          "explanation": "It names an initial meeting place and a notification channel."
+        },
+        {
+          "text": "只要车票订了，所有时间就不会变。",
+          "explanation": "A booking does not prevent delays."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write a message to your group confirming the train and hotel pickup. Give the delay threshold, the alternative pickup and how you will notify them.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "周五上午八点的火车票已预订，旅馆原定十点接我们。万一列车晚点超过半小时，我就联系旅馆改约十一点的车。大家出站后先到北门集合，如果时间或地点变了，我会在群里通知。",
+    "checklist": [
+      "Distinguish the booking from the planned pickup.",
+      "Give a threshold and an alternative time.",
+      "Tell the group how they will get an update."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l21-q1",
+      "prompt": "Why could the driver not wait indefinitely?",
+      "options": [
+        {
+          "text": "还需要接其他客人。",
+          "explanation": "The vehicle had multiple scheduled pickups."
+        },
+        {
+          "text": "旅馆没有接送服务。",
+          "explanation": "There were two possible shuttles."
+        },
+        {
+          "text": "四位同学没有买车票。",
+          "explanation": "Their train booking was confirmed."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l21-q2",
+      "prompt": "Why record the train and shuttle separately?",
+      "options": [
+        {
+          "text": "火车和接送车由同一人驾驶。",
+          "explanation": "Nothing suggests this."
+        },
+        {
+          "text": "行程已经全部取消。",
+          "explanation": "The travelers still had a working plan."
+        },
+        {
+          "text": "一种已预订，接送仍可能按情况改约。",
+          "explanation": "The parties responsible for the two legs are different."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l21-q3",
+      "prompt": "How did the group respond to a forty-minute delay?",
+      "options": [
+        {
+          "text": "要求司机一直等。",
+          "explanation": "The group changed the pickup instead."
+        },
+        {
+          "text": "改约接送，并发出新的集合时间和地点。",
+          "explanation": "They used the planned backup and told the group."
+        },
+        {
+          "text": "临时再买另一趟火车票。",
+          "explanation": "The existing train booking was kept."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 10,
+  "number": 37,
+  "slug": "hsk6-reconstructing-a-chronology",
+  "title": "Reconstructing a chronology",
+  "chinese": "从记忆中重建事件顺序",
+  "pinyin": "cóng jì yì zhōng chóng jiàn shì jiàn shùn xù",
+  "subtitle": "Turn a narrative that mentions past events out of order into a clear chronological summary.",
+  "minutes": 50,
+  "color": "jade",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 倒叙 from a chronological retelling.",
+    "Anchor dates to stages rather than copying the source sentence order.",
+    "Reconstruct key events after the source is hidden."
+  ],
+  "words": [
+    {
+      "hanzi": "倒叙",
+      "pinyin": "dào xù",
+      "meaning": "tell an earlier event after a later one",
+      "hint": "采用倒叙",
+      "example": {
+        "zh": "文章先写展览开幕，随后采用倒叙介绍筹备。",
+        "en": "The article opens on the exhibition, then flashes back to preparations.",
+        "pinyin": "wén zhāng xiān xiě zhǎn lǎn kāi mù， suí hòu cǎi yòng dǎo xù jiè shào chóu bèi。"
+      }
+    },
+    {
+      "hanzi": "脉络",
+      "pinyin": "mài luò",
+      "meaning": "thread; structure",
+      "hint": "梳理脉络",
+      "example": {
+        "zh": "先梳理时间脉络，再决定保留哪些细节。",
+        "en": "Establish the timeline before choosing which details to keep.",
+        "pinyin": "xiān shū lǐ shí jiān mài luò， zài jué dìng bǎo liú nǎ xiē xì jié。"
+      }
+    },
+    {
+      "hanzi": "追溯",
+      "pinyin": "zhuī sù",
+      "meaning": "trace back",
+      "hint": "追溯起点",
+      "example": {
+        "zh": "志愿者追溯了这一项目的起点。",
+        "en": "Volunteers traced the project back to its start.",
+        "pinyin": "zhì yuàn zhě zhuī sù le zhè yí xiàng mù dì qǐ diǎn。"
+      }
+    },
+    {
+      "hanzi": "相继",
+      "pinyin": "xiāng jì",
+      "meaning": "one after another",
+      "hint": "相继到达",
+      "example": {
+        "zh": "两批设备相继到达场地。",
+        "en": "Two batches of equipment arrived in succession.",
+        "pinyin": "liǎng pī shè bèi xiāng jì dào dá chǎng dì。"
+      }
+    },
+    {
+      "hanzi": "筹备",
+      "pinyin": "chóu bèi",
+      "meaning": "prepare; make arrangements",
+      "hint": "提前筹备",
+      "example": {
+        "zh": "小组提前两个月筹备展览。",
+        "en": "The team began preparing the exhibition two months ahead.",
+        "pinyin": "xiǎo zǔ tí qián liǎng gè yuè chóu bèi zhǎn lǎn。"
+      }
+    },
+    {
+      "hanzi": "中断",
+      "pinyin": "zhōng duàn",
+      "meaning": "interrupt",
+      "hint": "工作中断",
+      "example": {
+        "zh": "展厅进水，布展工作中断了三天。",
+        "en": "Water entered the hall and interrupted setup for three days.",
+        "pinyin": "zhǎn tīng jìn shuǐ， bù zhǎn gōng zuò zhōng duàn le sān tiān。"
+      }
+    },
+    {
+      "hanzi": "接续",
+      "pinyin": "jiē xù",
+      "meaning": "pick up; continue after interruption",
+      "hint": "接续安排",
+      "example": {
+        "zh": "接续的安排要考虑场地是否已经干燥。",
+        "en": "Resuming work depends on whether the venue has dried out.",
+        "pinyin": "jiē xù de ān pái yào kǎo lǜ chǎng dì shì fǒu yǐ jīng gān zào。"
+      }
+    },
+    {
+      "hanzi": "同时",
+      "pinyin": "tóng shí",
+      "meaning": "at the same time",
+      "hint": "同时进行",
+      "example": {
+        "zh": "整理展签和拍摄展品可以同时进行。",
+        "en": "Preparing labels and photographing exhibits can happen in parallel.",
+        "pinyin": "zhěng lǐ zhǎn qiān hé pāi shè zhǎn pǐn kě yǐ tóng shí jìn xíng。"
+      }
+    },
+    {
+      "hanzi": "转折",
+      "pinyin": "zhuǎn zhé",
+      "meaning": "turning point",
+      "hint": "关键转折",
+      "example": {
+        "zh": "旧学校提供房间成了整个项目的转折。",
+        "en": "The old school’s offer of a room became the turning point.",
+        "pinyin": "jiù xué xiào tí gōng fáng jiān chéng le zhěng gè xiàng mù dì zhuǎn zhé。"
+      }
+    },
+    {
+      "hanzi": "暂缓",
+      "pinyin": "zàn huǎn",
+      "meaning": "postpone temporarily",
+      "hint": "暂缓开放",
+      "example": {
+        "zh": "发现照明故障后，委员会决定暂缓开放。",
+        "en": "The committee delayed opening after finding a lighting fault.",
+        "pinyin": "fā xiàn zhào míng gù zhàng hòu， wěi yuán huì jué dìng zàn huǎn kāi fàng。"
+      }
+    },
+    {
+      "hanzi": "落实",
+      "pinyin": "luò shí",
+      "meaning": "put into effect; make definite",
+      "hint": "落实开放时间",
+      "example": {
+        "zh": "通过检查后，小组落实了开放时间。",
+        "en": "After inspection, the group confirmed opening hours.",
+        "pinyin": "tōng guò jiǎn chá hòu， xiǎo zǔ luò shí le kāi fàng shí jiān。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Turn a narrative that mentions past events out of order into a clear chronological summary.",
+      "lines": [
+        {
+          "chinese": "文章从开幕那天写起，是不是缩写也要先写开幕？",
+          "english": "The article begins on opening day. Should the summary start there too?",
+          "pinyin": "wén zhāng cóng kāi mù nà tiān xiě qǐ， shì bu shì suō xiě yě yào xiān xiě kāi mù？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不一定。题目要求按经过写，可以先提炼较早的决定。",
+          "english": "Not necessarily. For a sequence-based summary, identify the earlier decision first.",
+          "pinyin": "bù yí dìng。 tí mù yāo qiú àn jīng guò xiě， kě yǐ xiān tí liàn jiào zǎo de jué dìng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "什么时候发生了进水？我看到它写在最后一段。",
+          "english": "When did the flooding occur? It appears in the last paragraph.",
+          "pinyin": "shén me shí hòu fā shēng le jìn shuǐ？ wǒ kàn dào tā xiě zài zuì hòu yí duàn。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "是在开幕之前。要看时间词，而不是只看段落位置。",
+          "english": "It happened before the opening. Follow time markers instead of paragraph order.",
+          "pinyin": "shì zài kāi mù zhī qián。 yào kàn shí jiān cí， ér bú shì zhī kàn duàn luò wèi zhì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "修门和核对说明牌之间又是谁先谁后？",
+          "english": "Which came first, repairing the door or checking the labels?",
+          "pinyin": "xiū mén hé hé duì shuō míng pái zhī jiān yòu shì shuí xiān shuí hòu？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "两个小组同时做，不要把同时发生的事写成因果关系。",
+          "english": "The teams worked on those at the same time. Do not turn parallel events into cause and effect.",
+          "pinyin": "liǎng gè xiǎo zǔ tóng shí zuò， bú yào bǎ tóng shí fā shēng de shì xiě chéng yīn guǒ guān xì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "The exhibition before opening day",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "周六上午，旧小学的阅览室开放，居民第一次看到了整理好的市场照片。有人问为什么展览比原定时间晚了一周，筹备人员回顾说，三周前他们原打算在河边的活动室展出，展前两天却发现那里的屋顶漏水。",
+          "english": "On Saturday morning, an old school reading room opened, and residents saw the finished market photographs for the first time. Asked why the event was a week late, organizers explained that three weeks earlier they planned to use a riverside room, but two days before the show they discovered its roof leaked.",
+          "pinyin": "zhōu liù shàng wǔ， jiù xiǎo xué de yuè lǎn shì kāi fàng， jū mín dì yí cì kàn dào le zhěng lǐ hǎo de shì chǎng zhào piàn。 yǒu rén wèn wèi shén me zhǎn lǎn bǐ yuán dìng shí jiān wǎn le yì zhōu， chóu bèi rén yuán huí gù shuō， sān zhōu qián tā men yuán dǎ suàn zài hé biān de huó dòng shì zhǎn chū， zhǎn qián liǎng tiān què fā xiàn nà lǐ de wū dǐng lòu shuǐ。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "发现问题后，小组先暂停布展，联系旧小学借用阅览室。校方同意后，一组修理阅览室的门，另一组同时重核说明牌；只有消防与照明检查都通过，才确认新的日期。开幕当天，小组还在旧场地留下通知，给仍按原安排到访的人指路。",
+          "english": "After finding the leak, the group paused setup and asked to borrow the school’s reading room. Once the school agreed, one team repaired the door while another checked the labels. The date was confirmed only after both fire and lighting inspections passed. On opening day the group also left directions at the old venue for anyone following the original plan.",
+          "pinyin": "fā xiàn wèn tí hòu， xiǎo zǔ xiān zàn tíng bù zhǎn， lián xì jiù xiǎo xué jiè yòng yuè lǎn shì。 xiào fāng tóng yì hòu， yì zǔ xiū lǐ yuè lǎn shì de mén， lìng yì zǔ tóng shí zhòng hé shuō míng pái； zhǐ yǒu xiāo fáng yǔ zhào míng jiǎn chá dōu tōng guò， cái què rèn xīn de rì qī。 kāi mù dāng tiān， xiǎo zǔ hái zài jiù chǎng dì liú xià tōng zhī， gěi réng àn yuán ān pái dào fǎng de rén zhǐ lù。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l37-g1",
+      "title": "Separate source order from event order",
+      "formula": "event time → position in the story",
+      "summary": "A flashback can appear late in a text but refer to earlier events. Use the markers 三周前、展前两天、发现问题后 and 开幕当天 to reconstruct the order.",
+      "examples": [
+        {
+          "zh": "周六上午，旧小学的阅览室开放，居民第一次看到了整理好的市场照片。有人问为什么展览比原定时间晚了一周，筹备人员回顾说，三周前他们原打算在河边的活动室展出，展前两天却发现那里的屋顶漏水。",
+          "en": "On Saturday morning, an old school reading room opened, and residents saw the finished market photographs for the first time. Asked why the event was a week late, organizers explained that three weeks earlier they planned to use a riverside room, but two days before the show they discovered its roof leaked.",
+          "pinyin": "zhōu liù shàng wǔ， jiù xiǎo xué de yuè lǎn shì kāi fàng， jū mín dì yí cì kàn dào le zhěng lǐ hǎo de shì chǎng zhào piàn。 yǒu rén wèn wèi shén me zhǎn lǎn bǐ yuán dìng shí jiān wǎn le yì zhōu， chóu bèi rén yuán huí gù shuō， sān zhōu qián tā men yuán dǎ suàn zài hé biān de huó dòng shì zhǎn chū， zhǎn qián liǎng tiān què fā xiàn nà lǐ de wū dǐng lòu shuǐ。"
+        },
+        {
+          "zh": "发现问题后，小组先暂停布展，联系旧小学借用阅览室。校方同意后，一组修理阅览室的门，另一组同时重核说明牌；只有消防与照明检查都通过，才确认新的日期。开幕当天，小组还在旧场地留下通知，给仍按原安排到访的人指路。",
+          "en": "After finding the leak, the group paused setup and asked to borrow the school’s reading room. Once the school agreed, one team repaired the door while another checked the labels. The date was confirmed only after both fire and lighting inspections passed. On opening day the group also left directions at the old venue for anyone following the original plan.",
+          "pinyin": "fā xiàn wèn tí hòu， xiǎo zǔ xiān zàn tíng bù zhǎn， lián xì jiù xiǎo xué jiè yòng yuè lǎn shì。 xiào fāng tóng yì hòu， yì zǔ xiū lǐ yuè lǎn shì de mén， lìng yì zǔ tóng shí zhòng hé shuō míng pái； zhǐ yǒu xiāo fáng yǔ zhào míng jiǎn chá dōu tōng guò， cái què rèn xīn de rì qī。 kāi mù dāng tiān， xiǎo zǔ hái zài jiù chǎng dì liú xià tōng zhī， gěi réng àn yuán ān pái dào fǎng de rén zhǐ lù。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l37-g2",
+      "title": "Keep parallel work parallel",
+      "formula": "一组…，另一组同时…",
+      "summary": "Do not make one task the cause or prerequisite for another if both were done during the same period.",
+      "examples": [
+        {
+          "zh": "整理展签和拍摄展品可以同时进行。",
+          "en": "Preparing labels and photographing exhibits can happen in parallel.",
+          "pinyin": "zhěng lǐ zhǎn qiān hé pāi shè zhǎn pǐn kě yǐ tóng shí jìn xíng。"
+        },
+        {
+          "zh": "发现问题后，小组先暂停布展，联系旧小学借用阅览室。校方同意后，一组修理阅览室的门，另一组同时重核说明牌；只有消防与照明检查都通过，才确认新的日期。开幕当天，小组还在旧场地留下通知，给仍按原安排到访的人指路。",
+          "en": "After finding the leak, the group paused setup and asked to borrow the school’s reading room. Once the school agreed, one team repaired the door while another checked the labels. The date was confirmed only after both fire and lighting inspections passed. On opening day the group also left directions at the old venue for anyone following the original plan.",
+          "pinyin": "fā xiàn wèn tí hòu， xiǎo zǔ xiān zàn tíng bù zhǎn， lián xì jiù xiǎo xué jiè yòng yuè lǎn shì。 xiào fāng tóng yì hòu， yì zǔ xiū lǐ yuè lǎn shì de mén， lìng yì zǔ tóng shí zhòng hé shuō míng pái； zhǐ yǒu xiāo fáng yǔ zhào míng jiǎn chá dōu tōng guò， cái què rèn xīn de rì qī。 kāi mù dāng tiān， xiǎo zǔ hái zài jiù chǎng dì liú xià tōng zhī， gěi réng àn yuán ān pái dào fǎng de rén zhǐ lù。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l37-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Only after both inspections passed did they confirm a new opening date.",
+      "tokens": [
+        {
+          "zh": "他们",
+          "pinyin": "tā men"
+        },
+        {
+          "zh": "确认",
+          "pinyin": "què rèn"
+        },
+        {
+          "zh": "消防与照明检查都通过后，",
+          "pinyin": "xiāo fáng yǔ zhào míng jiǎn chá dōu tōng guò hòu，"
+        },
+        {
+          "zh": "才",
+          "pinyin": "cái"
+        },
+        {
+          "zh": "新的开放日期。",
+          "pinyin": "xīn de kāi fàng rì qī。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "才 makes both checks prerequisites."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l37-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose a marker for two tasks beginning in parallel.",
+      "sentenceBefore": "一组修理阅览室的门，另一组",
+      "sentenceAfter": "核对说明牌。",
+      "options": [
+        {
+          "text": "因此",
+          "explanation": "This would turn one step into the result of the other."
+        },
+        {
+          "text": "最初",
+          "explanation": "This moves the second task to the start of the story."
+        },
+        {
+          "text": "同时",
+          "explanation": "The groups did the tasks in parallel."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l37-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which event occurred before the new venue was arranged?",
+      "audioText": "原场地在展前两天漏水，小组随后才联系旧小学借用阅览室。",
+      "options": [
+        {
+          "text": "新版通知在旧场地贴出。",
+          "explanation": "Directions were left on opening day."
+        },
+        {
+          "text": "原场地发现漏水。",
+          "explanation": "The leak prompted the request for another room."
+        },
+        {
+          "text": "阅览室顺利开幕。",
+          "explanation": "Opening came after the move and checks."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l37-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Correct a mistaken chronological summary.",
+      "speakerLine": "文章最后提到漏水，所以是开幕以后才发现的吗？",
+      "options": [
+        {
+          "text": "不是，文中写展前两天漏水，开幕放在开头是倒叙。",
+          "explanation": "The timeline follows the explicit dates."
+        },
+        {
+          "text": "是，段落越晚说明发生得越晚。",
+          "explanation": "Flashback can make event and paragraph order differ."
+        },
+        {
+          "text": "无法判断，因为文中没有任何日期。",
+          "explanation": "The text marks the leak relative to opening."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize the preparation from the original plan through the actual opening. Use chronological order, keep the parallel tasks clear and explain why a notice was left behind.",
+    "expectation": "Aim for 110–170 Chinese characters.",
+    "model": "筹备组原拟在河边活动室展出市场照片，展前两天发现屋顶漏水，便暂停布展，改向旧小学借阅览室。校方答应后，一组修理阅览室的门，另一组同时核对说明牌。消防与照明检查全部通过后，筹备人员才确认新的开幕日期。开幕当天，他们在旧场地留下通知，引导按原安排前来的居民到新址。",
+    "checklist": [
+      "Start with the earliest event, regardless of paragraph order.",
+      "Keep the two preparation activities parallel.",
+      "Preserve both inspections and the purpose of the old-site notice."
+    ],
+    "source": "周六上午，旧小学的阅览室开放，居民第一次看到了整理好的市场照片。有人问为什么展览比原定时间晚了一周，筹备人员回顾说，三周前他们原打算在河边的活动室展出，展前两天却发现那里的屋顶漏水。\n\n发现问题后，小组先暂停布展，联系旧小学借用阅览室。校方同意后，一组修理阅览室的门，另一组同时重核说明牌；只有消防与照明检查都通过，才确认新的日期。开幕当天，小组还在旧场地留下通知，给仍按原安排到访的人指路。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l37-q1",
+      "prompt": "What was planned first?",
+      "options": [
+        {
+          "text": "把旧小学关闭。",
+          "explanation": "The school’s room became the replacement."
+        },
+        {
+          "text": "把照片拆散后长期存放。",
+          "explanation": "The aim remained an exhibition."
+        },
+        {
+          "text": "在河边活动室展出。",
+          "explanation": "That is the original venue."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l37-q2",
+      "prompt": "What happened in parallel?",
+      "options": [
+        {
+          "text": "确认日期与联系场地。",
+          "explanation": "The date came after securing the venue and checks."
+        },
+        {
+          "text": "修理阅览室的门与重核说明牌。",
+          "explanation": "Separate teams worked at the same time."
+        },
+        {
+          "text": "屋顶漏水与开幕。",
+          "explanation": "The leak delayed the show."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l37-q3",
+      "prompt": "What did visitors at the original venue find?",
+      "options": [
+        {
+          "text": "去新地点的指路通知。",
+          "explanation": "The old venue retained practical directions."
+        },
+        {
+          "text": "已经开始的原地点展览。",
+          "explanation": "The exhibition moved."
+        },
+        {
+          "text": "一张取消所有未来活动的公告。",
+          "explanation": "The board only assisted with the change of venue."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

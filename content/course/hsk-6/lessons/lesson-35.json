@@ -1,0 +1,488 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 9,
+  "number": 35,
+  "slug": "hsk6-limits-on-a-forecast",
+  "title": "Limits on a forecast",
+  "chinese": "长期预测有什么局限",
+  "pinyin": "cháng qī yù cè yǒu shén me jú xiàn",
+  "subtitle": "Explain what current data can suggest under explicit assumptions about the future.",
+  "minutes": 50,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 趋势、走向 and 动态.",
+    "Read conditional forecasts with a known horizon and alternative assumptions.",
+    "Summarize a scenario without treating it as certain."
+  ],
+  "words": [
+    {
+      "hanzi": "趋势",
+      "pinyin": "qū shì",
+      "meaning": "trend; directional tendency in observations",
+      "hint": "长期趋势",
+      "example": {
+        "zh": "连续多年的记录显示用量有上升趋势。",
+        "en": "Several years of records suggest an upward trend in usage.",
+        "pinyin": "lián xù duō nián de jì lù xiǎn shì yòng liáng yǒu shàng shēng qū shì。"
+      }
+    },
+    {
+      "hanzi": "走向",
+      "pinyin": "zǒu xiàng",
+      "meaning": "future direction; trajectory",
+      "hint": "未来走向",
+      "example": {
+        "zh": "交通条件会影响客流的未来走向。",
+        "en": "Transport conditions will affect the future direction of visitor traffic.",
+        "pinyin": "jiāo tōng tiáo jiàn huì yǐng xiǎng kè liú de wèi lái zǒu xiàng。"
+      }
+    },
+    {
+      "hanzi": "动态",
+      "pinyin": "dòng tài",
+      "meaning": "ongoing changes or current developments",
+      "hint": "跟踪动态",
+      "example": {
+        "zh": "车站每天跟踪线路调整后的客流动态。",
+        "en": "The station tracks changes in passenger flow after the route adjustment.",
+        "pinyin": "chē zhàn měi tiān gēn zōng xiàn lù tiáo zhěng hòu de kè liú dòng tài。"
+      }
+    },
+    {
+      "hanzi": "假定",
+      "pinyin": "jiǎ dìng",
+      "meaning": "assume; stipulated premise",
+      "hint": "保持假定",
+      "example": {
+        "zh": "这个估算假定未来两个月没有新增线路。",
+        "en": "The estimate assumes no new route in the next two months.",
+        "pinyin": "zhè ge gū suàn jiǎ dìng wèi lái liǎng gè yuè méi yǒu xīn zēng xiàn lù。"
+      }
+    },
+    {
+      "hanzi": "区间",
+      "pinyin": "qū jiān",
+      "meaning": "interval; range",
+      "hint": "预测区间",
+      "example": {
+        "zh": "报告给出预测区间，没有只列一个数。",
+        "en": "The report presents a range instead of one number.",
+        "pinyin": "bào gào gěi chū yù cè qū jiān， méi yǒu zhī liè yí gè shù。"
+      }
+    },
+    {
+      "hanzi": "波动",
+      "pinyin": "bō dòng",
+      "meaning": "fluctuation; vary",
+      "hint": "短期波动",
+      "example": {
+        "zh": "节日可能引起客流的短期波动。",
+        "en": "Holidays can cause short-term fluctuations in traffic.",
+        "pinyin": "jié rì kě néng yǐn qǐ kè liú de duǎn qī bō dòng。"
+      }
+    },
+    {
+      "hanzi": "外推",
+      "pinyin": "wài tuī",
+      "meaning": "extrapolate",
+      "hint": "过度外推",
+      "example": {
+        "zh": "不能把两周的记录直接外推到全年。",
+        "en": "Two weeks of records cannot be directly extrapolated to the whole year.",
+        "pinyin": "bù néng bǎ liǎng zhōu de jì lù zhí jiē wài tuī dào quán nián。"
+      }
+    },
+    {
+      "hanzi": "修正",
+      "pinyin": "xiū zhèng",
+      "meaning": "revise; correct",
+      "hint": "及时修正",
+      "example": {
+        "zh": "线路有调整时，要及时修正估算。",
+        "en": "Revise the estimates promptly if routes change.",
+        "pinyin": "xiàn lù yǒu tiáo zhěng shí， yào jí shí xiū zhèng gū suàn。"
+      }
+    },
+    {
+      "hanzi": "变量",
+      "pinyin": "biàn liàng",
+      "meaning": "variable",
+      "hint": "主要变量",
+      "example": {
+        "zh": "新增住宅数量是预测中的主要变量。",
+        "en": "The number of new homes is a key variable in the forecast.",
+        "pinyin": "xīn zēng zhù zhái shù liàng shì yù cè zhōng de zhǔ yào biàn liàng。"
+      }
+    },
+    {
+      "hanzi": "期限",
+      "pinyin": "qī xiàn",
+      "meaning": "time limit; horizon",
+      "hint": "说明期限",
+      "example": {
+        "zh": "报告明确限定了估算的期限。",
+        "en": "The report explicitly states the forecast horizon.",
+        "pinyin": "bào gào míng què xiàn dìng le gū suàn de qī xiàn。"
+      }
+    },
+    {
+      "hanzi": "基准",
+      "pinyin": "jī zhǔn",
+      "meaning": "baseline; reference point",
+      "hint": "预测基准",
+      "example": {
+        "zh": "以当前线路为基准比较两种情景。",
+        "en": "Compare the scenarios against the existing routes as a baseline.",
+        "pinyin": "yǐ dāng qián xiàn lù wèi jī zhǔn bǐ jiào liǎng zhǒng qíng jǐng。"
+      }
+    },
+    {
+      "hanzi": "不确定性",
+      "pinyin": "bù què dìng xìng",
+      "meaning": "uncertainty",
+      "hint": "说明不确定性",
+      "example": {
+        "zh": "作者特别说明了结果的不确定性。",
+        "en": "The author specifically explained the uncertainty of the result.",
+        "pinyin": "zuò zhě tè bié shuō míng liǎo jié guǒ de bú què dìng xìng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Explain what current data can suggest under explicit assumptions about the future.",
+      "lines": [
+        {
+          "chinese": "上个月的客流上升了，明年一定越来越多吗？",
+          "english": "Traffic rose last month. Will the growth definitely continue next year?",
+          "pinyin": "shàng gè yuè de kè liú shàng shēng le， míng nián yí dìng yuè lái yuè duō ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不一定。上个月有展览，而且我们还不知道新线路什么时候开。",
+          "english": "Not necessarily. There was an exhibit, and we don’t know when the new line will open.",
+          "pinyin": "bù yí dìng。 shàng gè yuè yǒu zhǎn lǎn， ér qiě wǒ men hái bù zhī dào xīn xiàn lù shén me shí hòu kāi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那预测里该怎么写？",
+          "english": "How should we write the forecast?",
+          "pinyin": "nà yù cè lǐ gāi zěn me xiě？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先列出按现有线路运行的估算，再说明新线路提前开通的情况。",
+          "english": "Give the estimates with current routes, then show the scenario where the new line opens early.",
+          "pinyin": "xiān liè chū àn xiàn yǒu xiàn lù yùn xíng de gū suàn， zài shuō míng xīn xiàn lù tí qián kāi tōng de qíng kuàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "超过半年还能沿用同一个数吗？",
+          "english": "Can we use the same number beyond six months?",
+          "pinyin": "chāo guò bàn nián hái néng yán yòng tóng yí gè shù ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不能直接外推。拿到更多记录后再修正。",
+          "english": "Don’t extrapolate directly. Revise it when there are more records.",
+          "pinyin": "bù néng zhí jiē wài tuī。 ná dào gèng duō jì lù hòu zài xiū zhèng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Two scenarios, neither a guarantee",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "河边展厅扩大开放后，月度客流一度明显增加。有人用这一个月的数据预测全年都将持续增长。复核人员指出，增长和临时展览重叠，而且明年可能开通一条新线路，访客构成和出行选择都会变化。",
+          "english": "Monthly attendance at a riverside gallery increased noticeably after opening expanded. Someone used that month to predict growth throughout the year. Reviewers noted that the increase coincided with a temporary exhibition, and a new route might open next year, changing attendance and travel options.",
+          "pinyin": "hé biān zhǎn tīng kuò dà kāi fàng hòu， yuè dù kè liú yí dù míng xiǎn zēng jiā。 yǒu rén yòng zhè yí gè yuè de shù jù yù cè quán nián dōu jiāng chí xù zēng zhǎng。 fù hé rén yuán zhǐ chū， zēng zhǎng hé lín shí zhǎn lǎn chóng dié， ér qiě míng nián kě néng kāi tōng yì tiáo xīn xiàn lù， fǎng kè gòu chéng hé chū xíng xuǎn zé dōu huì biàn huà。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "报告改用半年估算，在现有线路和新线路提前开通的两种情景下分别列出区间，并说明没有再假定展览持续。小组将每月跟踪实际数据，条件变化时修正预测，不把任一种走向写成必然结果。",
+          "english": "The report switched to a six-month forecast with ranges for current service and early opening of the new route. It no longer assumed the temporary exhibit would last. The team will track actual figures monthly and revise the forecast when circumstances change rather than presenting either trajectory as inevitable.",
+          "pinyin": "bào gào gǎi yòng bàn nián gū suàn， zài xiàn yǒu xiàn lù hé xīn xiàn lù tí qián kāi tōng de liǎng zhǒng qíng jǐng xià fēn bié liè chū qū jiān， bìng shuō míng méi yǒu zài jiǎ dìng zhǎn lǎn chí xù。 xiǎo zǔ jiāng měi yuè gēn zōng shí jì shù jù， tiáo jiàn biàn huà shí xiū zhèng yù cè， bù bǎ rèn yì zhǒng zǒu xiàng xiě chéng bì rán jié guǒ。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l35-g1",
+      "title": "趋势、走向 and 动态",
+      "formula": "记录呈现趋势 / 未来走向 / 持续跟踪动态",
+      "summary": "趋势 often describes a directional pattern in data. 走向 can describe a likely trajectory. 动态 names changing developments observed over time.",
+      "examples": [
+        {
+          "zh": "连续多年的记录显示用量有上升趋势。",
+          "en": "Several years of records suggest an upward trend in usage.",
+          "pinyin": "lián xù duō nián de jì lù xiǎn shì yòng liáng yǒu shàng shēng qū shì。"
+        },
+        {
+          "zh": "交通条件会影响客流的未来走向。",
+          "en": "Transport conditions will affect the future direction of visitor traffic.",
+          "pinyin": "jiāo tōng tiáo jiàn huì yǐng xiǎng kè liú de wèi lái zǒu xiàng。"
+        },
+        {
+          "zh": "车站每天跟踪线路调整后的客流动态。",
+          "en": "The station tracks changes in passenger flow after the route adjustment.",
+          "pinyin": "chē zhàn měi tiān gēn zōng xiàn lù tiáo zhěng hòu de kè liú dòng tài。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l35-g2",
+      "title": "State the assumptions and horizon",
+      "formula": "在 + assumption + 的情况下 / 在 + finite horizon + 内",
+      "summary": "A forecast is conditional on the assumed circumstances and time period. Keep alternatives distinct and update as inputs change.",
+      "examples": [
+        {
+          "zh": "这个估算假定未来两个月没有新增线路。",
+          "en": "The estimate assumes no new route in the next two months.",
+          "pinyin": "zhè ge gū suàn jiǎ dìng wèi lái liǎng gè yuè méi yǒu xīn zēng xiàn lù。"
+        },
+        {
+          "zh": "报告改用半年估算，在现有线路和新线路提前开通的两种情景下分别列出区间，并说明没有再假定展览持续。小组将每月跟踪实际数据，条件变化时修正预测，不把任一种走向写成必然结果。",
+          "en": "The report switched to a six-month forecast with ranges for current service and early opening of the new route. It no longer assumed the temporary exhibit would last. The team will track actual figures monthly and revise the forecast when circumstances change rather than presenting either trajectory as inevitable.",
+          "pinyin": "bào gào gǎi yòng bàn nián gū suàn， zài xiàn yǒu xiàn lù hé xīn xiàn lù tí qián kāi tōng de liǎng zhǒng qíng jǐng xià fēn bié liè chū qū jiān， bìng shuō míng méi yǒu zài jiǎ dìng zhǎn lǎn chí xù。 xiǎo zǔ jiāng měi yuè gēn zōng shí jì shù jù， tiáo jiàn biàn huà shí xiū zhèng yù cè， bù bǎ rèn yì zhǒng zǒu xiàng xiě chéng bì rán jié guǒ。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l35-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Do not extrapolate two weeks of data directly into a full-year claim.",
+      "tokens": [
+        {
+          "zh": "把两周的记录",
+          "pinyin": "bǎ liǎng zhōu de jì lù"
+        },
+        {
+          "zh": "外推到",
+          "pinyin": "wài tuī dào"
+        },
+        {
+          "zh": "不能",
+          "pinyin": "bù néng"
+        },
+        {
+          "zh": "直接",
+          "pinyin": "zhí jiē"
+        },
+        {
+          "zh": "全年。",
+          "pinyin": "quán nián。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "直接外推 is the unsupported step."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l35-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name current developments rather than a single predicted outcome.",
+      "sentenceBefore": "站点会每周发布最新客流",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "假定",
+          "explanation": "This means an assumption rather than current measurements."
+        },
+        {
+          "text": "动态",
+          "explanation": "This names ongoing changes recorded and reported."
+        },
+        {
+          "text": "期限",
+          "explanation": "A deadline or horizon is not the changes."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l35-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What scenarios will the report distinguish?",
+      "audioText": "既估算现有线路运行的情况，也给出新线路提前开通的区间。",
+      "options": [
+        {
+          "text": "现有线路与新线路提前开通",
+          "explanation": "These are two different network assumptions."
+        },
+        {
+          "text": "两个时段都一定没有新线路",
+          "explanation": "One scenario includes an early opening."
+        },
+        {
+          "text": "所有访客都使用同一方式",
+          "explanation": "The scenarios differ in transport."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l35-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Preserve uncertainty when someone asks about next year.",
+      "speakerLine": "一月客流高，能不能直接保证明年全年增长？",
+      "options": [
+        {
+          "text": "能，一月的增加足以控制明年的未来。",
+          "explanation": "The observed month is not a guarantee."
+        },
+        {
+          "text": "不能，所以应该停止一切客流记录。",
+          "explanation": "Better evidence can reduce uncertainty."
+        },
+        {
+          "text": "不能，临时展览只持续一段时间，还要看新线路何时开通。",
+          "explanation": "Both conditions undermine direct extrapolation."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize why the initial prediction overreached, how the revised forecast reports its alternatives, and when it will be updated.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "河边展厅扩展开放后，一个月内客流增加，有人据此预测全年增长。复核发现，这段时间恰逢临时展览，新线路何时开通也不确定。报告改为只估算半年，分别给出现有线路不变与新线提前开通的区间，取消展览持续的假定，并将按实际客流和线路变化逐月修正。",
+    "checklist": [
+      "Name both sources of uncertainty.",
+      "Preserve the two scenarios and new horizon.",
+      "Explain the update rule without guaranteeing growth."
+    ],
+    "source": "河边展厅扩大开放后，月度客流一度明显增加。有人用这一个月的数据预测全年都将持续增长。复核人员指出，增长和临时展览重叠，而且明年可能开通一条新线路，访客构成和出行选择都会变化。\n\n报告改用半年估算，在现有线路和新线路提前开通的两种情景下分别列出区间，并说明没有再假定展览持续。小组将每月跟踪实际数据，条件变化时修正预测，不把任一种走向写成必然结果。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l35-q1",
+      "prompt": "What made the first projection weak?",
+      "options": [
+        {
+          "text": "已知道明年所有交通情况。",
+          "explanation": "Route opening was uncertain."
+        },
+        {
+          "text": "只用临时展览期间的一个月数据。",
+          "explanation": "The exhibit and period both limit inference."
+        },
+        {
+          "text": "没有看到任何客流增加。",
+          "explanation": "An increase was observed."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-6-l35-q2",
+      "prompt": "What did the new report change?",
+      "options": [
+        {
+          "text": "期限缩为半年，并给出两个情景的区间。",
+          "explanation": "The revision made horizon and assumptions explicit."
+        },
+        {
+          "text": "只用一个数字代表所有年份。",
+          "explanation": "It switched to ranges."
+        },
+        {
+          "text": "假定展览永远持续。",
+          "explanation": "That assumption was dropped."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l35-q3",
+      "prompt": "When can the team amend the forecast?",
+      "options": [
+        {
+          "text": "只有旧报告被删除后。",
+          "explanation": "Removing the report is unnecessary."
+        },
+        {
+          "text": "提前把任一走向认定为事实后。",
+          "explanation": "That would defeat the limits of the forecast."
+        },
+        {
+          "text": "条件变化并拿到新记录后。",
+          "explanation": "It plans monthly tracking and later revision."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

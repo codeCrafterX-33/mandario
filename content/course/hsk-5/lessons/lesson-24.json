@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 6,
+  "number": 24,
+  "slug": "hsk5-a-map-with-better-signs",
+  "title": "A map with better signs",
+  "chinese": "让路标更好懂",
+  "pinyin": "ràng lù biāo gèng hǎo dǒng",
+  "subtitle": "Improve a sign by checking what a first-time visitor actually understands.",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 标志 from 符号.",
+    "Distinguish 明确 from 明显.",
+    "Write a sign that includes a destination and a specific action."
+  ],
+  "words": [
+    {
+      "hanzi": "标志",
+      "pinyin": "biāo zhì",
+      "meaning": "sign; identifying marker",
+      "hint": "方向标志",
+      "example": {
+        "zh": "活动中心在路口加了一个方向标志。",
+        "en": "The center added a directional sign at the junction.",
+        "pinyin": "huó dòng zhōng xīn zài lù kǒu jiā le yí gè fāng xiàng biāo zhì。"
+      }
+    },
+    {
+      "hanzi": "符号",
+      "pinyin": "fú hào",
+      "meaning": "symbol",
+      "hint": "箭头符号",
+      "example": {
+        "zh": "箭头符号提示行人往左走。",
+        "en": "The arrow symbol tells pedestrians to turn left.",
+        "pinyin": "jiàn tóu fú hào tí shì xíng rén wǎng zuǒ zǒu。"
+      }
+    },
+    {
+      "hanzi": "明确",
+      "pinyin": "míng què",
+      "meaning": "clear, definite; specify",
+      "hint": "明确说明",
+      "example": {
+        "zh": "通知明确说明东门有无台阶。",
+        "en": "The notice states explicitly whether there are steps at the east gate.",
+        "pinyin": "tōng zhī míng què shuō míng dōng mén yǒu wú tái jiē。"
+      }
+    },
+    {
+      "hanzi": "明显",
+      "pinyin": "míng xiǎn",
+      "meaning": "conspicuous; easy to notice",
+      "hint": "明显位置",
+      "example": {
+        "zh": "指路牌放在进门后最明显的位置。",
+        "en": "The direction sign is placed in the most conspicuous spot inside.",
+        "pinyin": "zhǐ lù pái fàng zài jìn mén hòu zuì míng xiǎn de wèi zhì。"
+      }
+    },
+    {
+      "hanzi": "识别",
+      "pinyin": "shí bié",
+      "meaning": "recognize; identify",
+      "hint": "容易识别",
+      "example": {
+        "zh": "颜色对比大，老人也容易识别。",
+        "en": "Strong color contrast makes the sign easier for older visitors to recognize.",
+        "pinyin": "yán sè duì bǐ dà， lǎo rén yě róng yì shí bié。"
+      }
+    },
+    {
+      "hanzi": "指示",
+      "pinyin": "zhǐ shì",
+      "meaning": "indication; direct",
+      "hint": "指示方向",
+      "example": {
+        "zh": "这个标志指示车站的方向。",
+        "en": "This sign points toward the station.",
+        "pinyin": "zhè ge biāo zhì zhǐ shì chē zhàn de fāng xiàng。"
+      }
+    },
+    {
+      "hanzi": "统一",
+      "pinyin": "tǒng yī",
+      "meaning": "make consistent",
+      "hint": "统一样式",
+      "example": {
+        "zh": "三张地图需要统一箭头的样式。",
+        "en": "The arrows on the three maps need a consistent design.",
+        "pinyin": "sān zhāng dì tú xū yào tǒng yī jiàn tóu de yàng shì。"
+      }
+    },
+    {
+      "hanzi": "误解",
+      "pinyin": "wù jiě",
+      "meaning": "misunderstand",
+      "hint": "容易误解",
+      "example": {
+        "zh": "孤零零的圆圈容易让访客误解。",
+        "en": "Visitors can easily misread a circle on its own.",
+        "pinyin": "gū líng líng de yuán quān róng yì ràng fǎng kè wù jiě。"
+      }
+    },
+    {
+      "hanzi": "地标",
+      "pinyin": "dì biāo",
+      "meaning": "landmark",
+      "hint": "附近地标",
+      "example": {
+        "zh": "红色邮筒是附近最容易找到的地标。",
+        "en": "The red mailbox is the easiest landmark to find nearby.",
+        "pinyin": "hóng sè yóu tǒng shì fù jìn zuì róng yì zhǎo dào de dì biāo。"
+      }
+    },
+    {
+      "hanzi": "缩短",
+      "pinyin": "suō duǎn",
+      "meaning": "shorten",
+      "hint": "缩短找路时间",
+      "example": {
+        "zh": "清楚的指示可以缩短找路时间。",
+        "en": "Clear directions can shorten the time spent finding the way.",
+        "pinyin": "qīng chǔ de zhǐ shì kě yǐ suō duǎn zhǎo lù shí jiān。"
+      }
+    },
+    {
+      "hanzi": "路线",
+      "pinyin": "lù xiàn",
+      "meaning": "route",
+      "hint": "备用路线",
+      "example": {
+        "zh": "请把备用路线也画在图上。",
+        "en": "Please mark the alternative route on the map too.",
+        "pinyin": "qǐng bǎ bèi yòng lù xiàn yě huà zài tú shàng。"
+      }
+    },
+    {
+      "hanzi": "辨认",
+      "pinyin": "biàn rèn",
+      "meaning": "recognize; make out",
+      "hint": "辨认文字",
+      "example": {
+        "zh": "字太小，远处的行人很难辨认。",
+        "en": "People farther away struggle to make out the small print.",
+        "pinyin": "zì tài xiǎo， yuǎn chù de xíng rén hěn nán biàn rèn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Improve a sign by checking what a first-time visitor actually understands.",
+      "lines": [
+        {
+          "chinese": "这个新标志挺显眼，为什么还有人走错？",
+          "english": "The new sign is conspicuous. Why do people still take the wrong turn?",
+          "pinyin": "zhè ge xīn biāo zhì tǐng xiǎn yǎn， wèi shén me hái yǒu rén zǒu cuò？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "他们看见蓝色箭头，却不知道它指东门还是停车场。",
+          "english": "They see the blue arrow, but don't know whether it points to the east entrance or the parking lot.",
+          "pinyin": "tā men kàn jiàn lán sè jiàn tóu， què bù zhī dào tā zhǐ dōng mén hái shì tíng chē chǎng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那就加上“东门”两个字，再说明从哪里转弯。",
+          "english": "Then add “East entrance” and specify where to turn.",
+          "pinyin": "nà jiù jiā shàng “ dōng mén ” liǎng gè zì， zài shuō míng cóng nǎ lǐ zhuǎn wān。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "牌子最好放到做选择的那个路口，不要放在转弯以后。",
+          "english": "Place it at the junction where people decide, not after the turn.",
+          "pinyin": "pái zi zuì hǎo fàng dào zuò xuǎn zé de nà ge lù kǒu， bú yào fàng zài zhuǎn wān yǐ hòu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我们请没来过的两个人按新标志走一次。",
+          "english": "Let’s ask two first-time visitors to try following it.",
+          "pinyin": "wǒ men qǐng méi lái guò de liǎng gè rén àn xīn biāo zhì zǒu yí cì。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "好，检查他们是不是不问路也能找到。",
+          "english": "Good. Check whether they can find it without stopping to ask.",
+          "pinyin": "hǎo， jiǎn chá tā men shì bu shì bú wèn lù yě néng zhǎo dào。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Visible does not mean unambiguous",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "社区原来用一个蓝箭头指向中心。第一次来的访客都看得见牌子，却有人以为箭头指停车场，因为那里也用了相同颜色。编辑检查后发现，标志既没写目的地，也设在需要转弯的路口之后。",
+          "english": "The neighborhood initially used a blue arrow to point to the center. New visitors could see the sign, but some thought it pointed toward the parking area because it shared the same color. An editor found that the sign gave no destination and was positioned after the junction where people needed to turn.",
+          "pinyin": "shè qū yuán lái yòng yí gè lán jiàn tóu zhǐ xiàng zhōng xīn。 dì yī cì lái de fǎng kè dōu kàn dé jiàn pái zi， què yǒu rén yǐ wéi jiàn tóu zhǐ tíng chē chǎng， yīn wèi nà lǐ yě yòng le xiāng tóng yán sè。 biān jí jiǎn chá hòu fā xiàn， biāo zhì jì méi xiě mù dì dì， yě shè zài xū yào zhuǎn wān de lù kǒu zhī hòu。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "新版保留高对比度，把标志移到路口前，写明“活动中心东门，过红色邮筒左转”。工作人员请没有来过的人试走，记录走错次数，再决定其他路口是否也要调整。",
+          "english": "The revision kept high contrast, moved the sign before the junction and named the destination and turn: “Activity center east entrance: turn left after the red mailbox.” Staff asked new visitors to test it and logged wrong turns before deciding whether to revise other junctions.",
+          "pinyin": "xīn bǎn bǎo liú gāo duì bǐ dù， bǎ biāo zhì yí dào lù kǒu qián， xiě míng “ huó dòng zhōng xīn dōng mén， guò hóng sè yóu tǒng zuǒ zhuǎn ”。 gōng zuò rén yuán qǐng méi yǒu lái guò de rén shì zǒu， jì lù zǒu cuò cì shù， zài jué dìng qí tā lù kǒu shì fǒu yě yào tiáo zhěng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l24-g1",
+      "title": "标志 and 符号",
+      "formula": "指路标志 / 箭头符号",
+      "summary": "标志 can be the physical sign or identifying mark. 符号 refers to a graphic unit, such as the arrow used on that sign.",
+      "examples": [
+        {
+          "zh": "活动中心在路口加了一个方向标志。",
+          "en": "The center added a directional sign at the junction.",
+          "pinyin": "huó dòng zhōng xīn zài lù kǒu jiā le yí gè fāng xiàng biāo zhì。"
+        },
+        {
+          "zh": "箭头符号提示行人往左走。",
+          "en": "The arrow symbol tells pedestrians to turn left.",
+          "pinyin": "jiàn tóu fú hào tí shì xíng rén wǎng zuǒ zǒu。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l24-g2",
+      "title": "明确 and 明显",
+      "formula": "表达明确 / 位置明显",
+      "summary": "明确 concerns precision of meaning; 明显 means easy to notice. A sign can be conspicuous and still give unclear directions.",
+      "examples": [
+        {
+          "zh": "通知明确说明东门有无台阶。",
+          "en": "The notice states explicitly whether there are steps at the east gate.",
+          "pinyin": "tōng zhī míng què shuō míng dōng mén yǒu wú tái jiē。"
+        },
+        {
+          "zh": "指路牌放在进门后最明显的位置。",
+          "en": "The direction sign is placed in the most conspicuous spot inside.",
+          "pinyin": "zhǐ lù pái fàng zài jìn mén hòu zuì míng xiǎn de wèi zhì。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l24-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Put the sign before the junction and specify the destination.",
+      "tokens": [
+        {
+          "zh": "移到路口前，",
+          "pinyin": "yí dào lù kǒu qián，"
+        },
+        {
+          "zh": "写明",
+          "pinyin": "xiě míng"
+        },
+        {
+          "zh": "把标志",
+          "pinyin": "bǎ biāo zhì"
+        },
+        {
+          "zh": "并",
+          "pinyin": "bìng"
+        },
+        {
+          "zh": "目的地。",
+          "pinyin": "mù dì dì。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The two changes support both timing and clarity."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l24-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose the word for directions whose meaning is definite.",
+      "sentenceBefore": "加上目的地后，标志的意思更",
+      "sentenceAfter": "了。",
+      "options": [
+        {
+          "text": "明确",
+          "explanation": "The edit clarifies the intended destination."
+        },
+        {
+          "text": "缩短",
+          "explanation": "The change is not a decrease in length."
+        },
+        {
+          "text": "统一",
+          "explanation": "This would describe consistency across signs, not the meaning of one sign."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l24-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Where should the new sign be placed?",
+      "audioText": "请把牌子放在路口前，让人转弯以前就能看见。",
+      "options": [
+        {
+          "text": "转弯以后",
+          "explanation": "This is the placement being corrected."
+        },
+        {
+          "text": "售票室里面",
+          "explanation": "It needs to guide people at the junction."
+        },
+        {
+          "text": "路口前",
+          "explanation": "Visitors can see it before deciding."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l24-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Make the arrow meaningful to a new visitor.",
+      "speakerLine": "把箭头做得更亮，大家就不会弄错了吧？",
+      "options": [
+        {
+          "text": "那就删掉所有文字。",
+          "explanation": "The revision needs a destination."
+        },
+        {
+          "text": "还是要加上目的地和转弯位置，亮一点不能说明方向指哪里。",
+          "explanation": "The response distinguishes visibility from meaning."
+        },
+        {
+          "text": "对，只要醒目，任何符号都能理解。",
+          "explanation": "A visible arrow can have more than one interpretation."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write a brief proposed sign and explain how you would test whether first-time visitors interpret it correctly.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "新标志写明“活动中心东门，过红色邮筒左转”，放在路口前。请两位没来过的访客分别试走，工作人员留意他们能否在路口作出正确选择。如果仍有人走错，再检查文字和位置。",
+    "checklist": [
+      "Include an explicit destination and turn.",
+      "Position the sign before the decision.",
+      "Define what a successful walkthrough looks like."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l24-q1",
+      "prompt": "Why did some people read the arrow as pointing to parking?",
+      "options": [
+        {
+          "text": "停车场也使用同样的颜色。",
+          "explanation": "The unlabelled color was ambiguous."
+        },
+        {
+          "text": "箭头完全看不见。",
+          "explanation": "Visibility was already adequate."
+        },
+        {
+          "text": "他们不愿意去活动中心。",
+          "explanation": "The account describes a misunderstanding."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l24-q2",
+      "prompt": "Which landmark was added?",
+      "options": [
+        {
+          "text": "蓝色停车位。",
+          "explanation": "The blue color had caused confusion."
+        },
+        {
+          "text": "车站出口。",
+          "explanation": "That is not the landmark in the new wording."
+        },
+        {
+          "text": "红色邮筒。",
+          "explanation": "It marks where to turn."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l24-q3",
+      "prompt": "How will other changes be decided?",
+      "options": [
+        {
+          "text": "只问熟悉路线的人。",
+          "explanation": "New visitors give the relevant evidence."
+        },
+        {
+          "text": "请初次到访者试走，记录走错次数。",
+          "explanation": "The team plans to collect evidence."
+        },
+        {
+          "text": "先把所有标志改成同一个箭头。",
+          "explanation": "This risks retaining ambiguity."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "trackId": "hsk-6",
+  "unitNumber": 8,
+  "number": 30,
+  "slug": "hsk6-words-that-carry-judgment",
+  "title": "Words that carry judgment",
+  "chinese": "哪些词带有评价",
+  "pinyin": "nǎ xiē cí dài yǒu píng jià",
+  "subtitle": "Compare how positive labels, negative labels and irony frame the same behavior.",
+  "minutes": 50,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 褒义 and 贬义.",
+    "Recognize possible irony from a mismatch between wording and context.",
+    "Summarize a revision that replaces labels with reportable conduct."
+  ],
+  "words": [
+    {
+      "hanzi": "褒义",
+      "pinyin": "bāo yì",
+      "meaning": "positive or approving connotation",
+      "hint": "带有褒义",
+      "example": {
+        "zh": "“果断”在这段评论里带有褒义。",
+        "en": "In this comment, “decisive” carries an approving connotation.",
+        "pinyin": "“ guǒ duàn ” zài zhè duàn píng lùn lǐ dài yǒu bāo yì。"
+      }
+    },
+    {
+      "hanzi": "贬义",
+      "pinyin": "biǎn yì",
+      "meaning": "negative connotation",
+      "hint": "明显贬义",
+      "example": {
+        "zh": "“草率”对决定表达了明显的贬义评价。",
+        "en": "“Hasty” expresses clear criticism of the decision.",
+        "pinyin": "“ cǎo shuài ” duì jué dìng biǎo dá le míng xiǎn de biǎn yì píng jià。"
+      }
+    },
+    {
+      "hanzi": "反讽",
+      "pinyin": "fǎn fěng",
+      "meaning": "irony; saying the opposite to make a point",
+      "hint": "语句反讽",
+      "example": {
+        "zh": "“真周到呀”在这段对话里是一种反讽。",
+        "en": "“How thoughtful” is ironic in this exchange.",
+        "pinyin": "“ zhēn zhōu dào ya ” zài zhè duàn duì huà lǐ shì yì zhǒng fǎn fěng。"
+      }
+    },
+    {
+      "hanzi": "褒贬",
+      "pinyin": "bāo biǎn",
+      "meaning": "praise and blame; evaluative stance",
+      "hint": "避免武断褒贬",
+      "example": {
+        "zh": "说明文字先交代事实，不急于褒贬。",
+        "en": "The text supplies the facts before passing judgment.",
+        "pinyin": "shuō míng wén zì xiān jiāo dài shì shí， bù jí yú bāo biǎn。"
+      }
+    },
+    {
+      "hanzi": "倾向",
+      "pinyin": "qīng xiàng",
+      "meaning": "leaning; tendency",
+      "hint": "表达倾向",
+      "example": {
+        "zh": "词语选择可以体现作者的倾向。",
+        "en": "Word choice can reflect the author’s stance.",
+        "pinyin": "cí yǔ xuǎn zé kě yǐ tǐ xiàn zuò zhě de qīng xiàng。"
+      }
+    },
+    {
+      "hanzi": "措辞",
+      "pinyin": "cuò cí",
+      "meaning": "word choice; phrase",
+      "hint": "中性措辞",
+      "example": {
+        "zh": "编辑把标题换成了较中性的措辞。",
+        "en": "The editor changed the headline to more neutral wording.",
+        "pinyin": "biān jí bǎ biāo tí huàn chéng le jiào zhōng xìng de cuò cí。"
+      }
+    },
+    {
+      "hanzi": "草率",
+      "pinyin": "cǎo shuài",
+      "meaning": "hasty; careless",
+      "hint": "作出草率判断",
+      "example": {
+        "zh": "没有完整记录时不宜作出草率判断。",
+        "en": "Avoid a hasty judgment without a complete record.",
+        "pinyin": "méi yǒu wán zhěng jì lù shí bù yí zuò chū cǎo shuài pàn duàn。"
+      }
+    },
+    {
+      "hanzi": "含蓄",
+      "pinyin": "hán xù",
+      "meaning": "implicit; understated",
+      "hint": "说法含蓄",
+      "example": {
+        "zh": "他的说法很含蓄，但前后语境给出了线索。",
+        "en": "He spoke indirectly, but the surrounding context provided clues.",
+        "pinyin": "tā de shuō fǎ hěn hán xù， dàn qián hòu yǔ jìng gěi chū le xiàn suǒ。"
+      }
+    },
+    {
+      "hanzi": "语调",
+      "pinyin": "yǔ diào",
+      "meaning": "intonation; tone",
+      "hint": "改变语调",
+      "example": {
+        "zh": "同一句话如果改变语调，听起来可能是在批评。",
+        "en": "With different intonation, the same phrase may sound critical.",
+        "pinyin": "tóng yí jù huà rú guǒ gǎi biàn yǔ diào， tīng qǐ lái kě néng shì zài pī píng。"
+      }
+    },
+    {
+      "hanzi": "断章取义",
+      "pinyin": "duàn zhāng qǔ yì",
+      "meaning": "quote out of context",
+      "hint": "避免断章取义",
+      "example": {
+        "zh": "引用评论时要看前后句，以免断章取义。",
+        "en": "Read the surrounding sentences before quoting a comment so you do not take it out of context.",
+        "pinyin": "yǐn yòng píng lùn shí yào kàn qián hòu jù， yǐ miǎn duàn zhāng qǔ yì。"
+      }
+    },
+    {
+      "hanzi": "夸大",
+      "pinyin": "kuā dà",
+      "meaning": "exaggerate",
+      "hint": "夸大效果",
+      "example": {
+        "zh": "原题词夸大了短时决定带来的效果。",
+        "en": "The original caption exaggerated the effects of the decision.",
+        "pinyin": "yuán tí cí kuā dà le duǎn shí jué dìng dài lái de xiào guǒ。"
+      }
+    },
+    {
+      "hanzi": "中性",
+      "pinyin": "zhōng xìng",
+      "meaning": "neutral",
+      "hint": "较为中性的词",
+      "example": {
+        "zh": "“当天决定”是一个较为中性的说法。",
+        "en": "“Decided that day” is relatively neutral wording.",
+        "pinyin": "“ dāng tiān jué dìng ” shì yí gè jiào wéi zhōng xìng de shuō fǎ。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Compare how positive labels, negative labels and irony frame the same behavior.",
+      "lines": [
+        {
+          "chinese": "一篇稿子写他果断作出决定，另一篇却写他草率决定，说的是同一件事吗？",
+          "english": "One article says he decided decisively, and the other says hastily. Are they describing the same thing?",
+          "pinyin": "yì piān gǎo zǐ xiě tā guǒ duàn zuò chū jué dìng， lìng yì piān què xiě tā cǎo shuài jué dìng， shuō de shì tóng yí jiàn shì ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "时间一样，评价不同。从现有记录只能知道是当天决定的。",
+          "english": "The timing matches, but the evaluation differs. The records show only that he decided that day.",
+          "pinyin": "shí jiān yí yàng， píng jià bù tóng。 cóng xiàn yǒu jì lù zhǐ néng zhī dào shì dāng tiān jué dìng de。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "评论区有人写“真周到呀，连通知都没有”。前半句是夸奖吗？",
+          "english": "A commenter wrote “How thoughtful, there wasn’t even a notice.” Is the first part praise?",
+          "pinyin": "píng lùn qū yǒu rén xiě “ zhēn zhōu dào ya， lián tōng zhī dōu méi yǒu ”。 qián bàn jù shì kuā jiǎng ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "联系后半句看，很可能是反讽，实际是在批评。",
+          "english": "With the second half, it’s probably irony, a criticism.",
+          "pinyin": "lián xì hòu bàn jù kàn， hěn kě néng shì fǎn fěng， shí jì shì zài pī píng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那标题里可以直接引用“真周到呀”吗？",
+          "english": "Can we simply quote “How thoughtful” in the headline?",
+          "pinyin": "nà biāo tí lǐ kě yǐ zhí jiē yǐn yòng “ zhēn zhōu dào ya ” ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不宜单独引用，否则会把批评读成褒义。",
+          "english": "Not by itself. It would make criticism sound approving.",
+          "pinyin": "bù yí dān dú yǐn yòng， fǒu zé huì bǎ pī píng dú chéng bāo yì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "One action, three evaluative readings",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "一次会议当天作出更换场地的决定。两篇报道引用同一份会议记录，一篇称决定“果断”，另一篇说“草率”。记录只证明当天作出决定，并没有说明他们当时可用的时间、征询过谁，读者不能只凭这两个形容词判断程序好坏。",
+          "english": "A meeting decided that day to change the venue. Two reports cited the same minutes, one calling the decision “decisive,” the other “hasty.” The minutes record a same-day decision but do not show how much time was available or whom they consulted. The adjectives alone cannot establish whether the process was sound.",
+          "pinyin": "yí cì huì yì dāng tiān zuò chū gēng huàn chǎng dì de jué dìng。 liǎng piān bào dào yǐn yòng tóng yí fèn huì yì jì lù， yì piān chēng jué dìng “ guǒ duàn ”， lìng yì piān shuō “ cǎo shuài ”。 jì lù zhī zhèng míng dāng tiān zuò chū jué dìng， bìng méi yǒu shuō míng tā men dāng shí kě yòng de shí jiān、 zhēng xún guò shuí， dú zhě bù néng zhī píng zhè liǎng gè xíng róng cí pàn duàn chéng xù hǎo huài。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "有留言说“真周到呀，连通知都没有”，有人只截取前半句当作赞扬。编辑补回后半句，指出这是带反讽的批评，同时在新闻标题改用“当天决定更换场地”。读者仍可评价，但先能看到可核实的事实。",
+          "english": "A comment read “How thoughtful, there wasn’t even a notice.” Someone clipped the first part as praise. The editor restored the second half and noted the ironic criticism, and used “Venue changed by same-day decision” in the headline. Readers could still evaluate the decision, but now had verifiable facts first.",
+          "pinyin": "yǒu liú yán shuō “ zhēn zhōu dào ya， lián tōng zhī dōu méi yǒu ”， yǒu rén zhī jié qǔ qián bàn jù dàng zuò zàn yáng。 biān jí bǔ huí hòu bàn jù， zhǐ chū zhè shì dài fǎn fěng de pī píng， tóng shí zài xīn wén biāo tí gǎi yòng “ dāng tiān jué dìng gèng huàn chǎng dì ”。 dú zhě réng kě píng jià， dàn xiān néng kàn dào kě hé shí de shì shí。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-6-l30-g1",
+      "title": "褒义 and 贬义",
+      "formula": "a positive or negative connotation",
+      "summary": "果断 can praise speed and resolve while 草率 criticizes insufficient thought. A factual description of the timing can remain neutral.",
+      "examples": [
+        {
+          "zh": "“果断”在这段评论里带有褒义。",
+          "en": "In this comment, “decisive” carries an approving connotation.",
+          "pinyin": "“ guǒ duàn ” zài zhè duàn píng lùn lǐ dài yǒu bāo yì。"
+        },
+        {
+          "zh": "“草率”对决定表达了明显的贬义评价。",
+          "en": "“Hasty” expresses clear criticism of the decision.",
+          "pinyin": "“ cǎo shuài ” duì jué dìng biǎo dá le míng xiǎn de biǎn yì píng jià。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-6-l30-g2",
+      "title": "Interpret irony in context",
+      "formula": "apparent praise + a conflicting detail",
+      "summary": "A positive phrase followed by a complaint can work as irony. Do not treat the isolated phrase as proof of approval.",
+      "examples": [
+        {
+          "zh": "“真周到呀”在这段对话里是一种反讽。",
+          "en": "“How thoughtful” is ironic in this exchange.",
+          "pinyin": "“ zhēn zhōu dào ya ” zài zhè duàn duì huà lǐ shì yì zhǒng fǎn fěng。"
+        },
+        {
+          "zh": "评论区有人写“真周到呀，连通知都没有”。前半句是夸奖吗？",
+          "en": "A commenter wrote “How thoughtful, there wasn’t even a notice.” Is the first part praise?",
+          "pinyin": "píng lùn qū yǒu rén xiě “ zhēn zhōu dào ya， lián tōng zhī dōu méi yǒu ”。 qián bàn jù shì kuā jiǎng ma？"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-6-l30-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The original minutes only establish that the decision was taken that day.",
+      "tokens": [
+        {
+          "zh": "只能",
+          "pinyin": "zhǐ néng"
+        },
+        {
+          "zh": "当天作出了决定。",
+          "pinyin": "dāng tiān zuò chū le jué dìng。"
+        },
+        {
+          "zh": "现有记录",
+          "pinyin": "xiàn yǒu jì lù"
+        },
+        {
+          "zh": "证明",
+          "pinyin": "zhèng míng"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "只能 limits the inference to what the records show."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-6-l30-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Name the apparent praise that actually criticizes a lack of notification.",
+      "sentenceBefore": "“真周到呀，连通知都没有”中的反差是一种",
+      "sentenceAfter": "。",
+      "options": [
+        {
+          "text": "反讽",
+          "explanation": "The second clause reverses the apparent praise."
+        },
+        {
+          "text": "中性",
+          "explanation": "The statement carries criticism."
+        },
+        {
+          "text": "客观统计",
+          "explanation": "It is an opinion, not a measurement."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l30-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "What does “真周到呀” mean in this context?",
+      "audioText": "真周到呀，连场地换了都没人通知。",
+      "options": [
+        {
+          "text": "赞扬通知工作做得完整。",
+          "explanation": "The speaker says nobody notified them."
+        },
+        {
+          "text": "只说明活动有两个场地。",
+          "explanation": "The comment expresses a judgment, not a count."
+        },
+        {
+          "text": "用反话批评没有通知。",
+          "explanation": "The failure to notify contradicts the apparent praise."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l30-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Propose a defensible headline when the process is still unknown.",
+      "speakerLine": "“果断更换场地”是不是比“草率更换”更真实？",
+      "options": [
+        {
+          "text": "更真实，因为只要当天决定就一定果断。",
+          "explanation": "Speed alone can support different interpretations."
+        },
+        {
+          "text": "仅凭记录能确定的是当天决定更换，过程还需要了解。",
+          "explanation": "The neutral fact does not choose an evaluative adjective."
+        },
+        {
+          "text": "更真实，因为积极的词总是更准确。",
+          "explanation": "Connotation does not establish truth."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Summarize how the two reports evaluated the same decision, why the clipped comment was misleading, and how the headline was revised.",
+    "expectation": "Aim for 100–155 Chinese characters.",
+    "model": "两篇报道依据同一会议记录，一篇称当天换场地很果断，另一篇却说草率。记录只证明决定在当天作出，没有交代征询过程。留言“真周到呀，连通知都没有”带有反讽，截去后半句就像是在夸奖。编辑恢复语境，并用“当天决定更换场地”呈现可核实的事实。",
+    "checklist": [
+      "Identify the opposite connotations.",
+      "Explain the function of the omitted context.",
+      "Keep facts distinct from judgments about process."
+    ],
+    "source": "一次会议当天作出更换场地的决定。两篇报道引用同一份会议记录，一篇称决定“果断”，另一篇说“草率”。记录只证明当天作出决定，并没有说明他们当时可用的时间、征询过谁，读者不能只凭这两个形容词判断程序好坏。\n\n有留言说“真周到呀，连通知都没有”，有人只截取前半句当作赞扬。编辑补回后半句，指出这是带反讽的批评，同时在新闻标题改用“当天决定更换场地”。读者仍可评价，但先能看到可核实的事实。"
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-6-l30-q1",
+      "prompt": "What do the shared meeting minutes establish?",
+      "options": [
+        {
+          "text": "在当天作了更换场地的决定。",
+          "explanation": "The minutes support timing and the decision itself."
+        },
+        {
+          "text": "征询过每一位受影响的人。",
+          "explanation": "Consultation is unspecified."
+        },
+        {
+          "text": "这个决定肯定欠考虑。",
+          "explanation": "That is a judgment without process evidence."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-6-l30-q2",
+      "prompt": "Why restore the rest of the comment?",
+      "options": [
+        {
+          "text": "把真正的赞扬改成虚假新闻。",
+          "explanation": "The full quote restores context."
+        },
+        {
+          "text": "把留言长度增加以代替核实。",
+          "explanation": "The surrounding words matter for meaning."
+        },
+        {
+          "text": "让读者看出表面赞扬其实带有批评。",
+          "explanation": "The complaint creates the ironic contrast."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-6-l30-q3",
+      "prompt": "What did the revised headline do?",
+      "options": [
+        {
+          "text": "把当天决定改成无法确定。",
+          "explanation": "The fact remains."
+        },
+        {
+          "text": "优先呈现可核实的决定与时间。",
+          "explanation": "It did not settle whether the decision was wise."
+        },
+        {
+          "text": "把所有评价都改成褒义。",
+          "explanation": "The wording was neutral."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

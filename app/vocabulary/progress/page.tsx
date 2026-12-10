@@ -3,7 +3,7 @@ import Image from "next/image";
 import { Star } from "lucide-react";
 import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
 import { VocabularyProgressFilters } from "@/components/vocabulary/VocabularyProgressFilters";
-import type { CourseTrackId } from "@/lib/chinese-course";
+import { hskTrackIds } from "@/lib/chinese-course-types";
 import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
@@ -23,7 +23,7 @@ export default async function VocabularyProgressPage({ searchParams }: {
   const view = params.view === "mastered" || params.view === "due" ? params.view : "practised";
   const { level, track, lesson } = parseVocabularyQuery({ ...params, track: params.track ?? params.course });
   const activeTrack = track ?? (lesson ? "hsk-1" : undefined);
-  const decks = Object.fromEntries((["hsk-1", "hsk-2", "hsk-3", "hsk-4", "elementary-1"] as CourseTrackId[]).map(id => [id, getCourseLessonDecks(id)]));
+  const decks = Object.fromEntries([...hskTrackIds, "elementary-1" as const].map(id => [id, getCourseLessonDecks(id)]));
   const activeLesson = activeTrack && lesson ? decks[activeTrack].find(deck => deck.number === lesson) : undefined;
   const studyScope = activeLesson
     ? ` from Lesson ${activeLesson.number} (${activeLesson.title})`

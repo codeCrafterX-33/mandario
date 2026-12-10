@@ -1,0 +1,515 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 2,
+  "number": 5,
+  "slug": "hsk5-terms-of-an-internship",
+  "title": "The terms of an internship",
+  "chinese": "实习前要问清楚",
+  "pinyin": "shí xí qián yào wèn qīng chǔ",
+  "subtitle": "Read a placement agreement and clarify what each side is expected to do.",
+  "minutes": 40,
+  "color": "blue",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 负责 from 承担 in a work agreement.",
+    "Find the conditions that apply before and during a placement.",
+    "Write a short message confirming a work arrangement."
+  ],
+  "words": [
+    {
+      "hanzi": "实习",
+      "pinyin": "shí xí",
+      "meaning": "internship; to do a placement",
+      "hint": "参加实习",
+      "example": {
+        "zh": "我下个月到出版社实习。",
+        "en": "I will start an internship at a publishing house next month.",
+        "pinyin": "wǒ xià gè yuè dào chū bǎn shè shí xí。"
+      }
+    },
+    {
+      "hanzi": "单位",
+      "pinyin": "dān wèi",
+      "meaning": "organization; workplace",
+      "hint": "实习单位",
+      "example": {
+        "zh": "学校要求实习单位指定一位指导老师。",
+        "en": "The school requires the host organization to name a supervisor.",
+        "pinyin": "xué xiào yāo qiú shí xí dān wèi zhǐ dìng yí wèi zhǐ dǎo lǎo shī。"
+      }
+    },
+    {
+      "hanzi": "部门",
+      "pinyin": "bù mén",
+      "meaning": "department",
+      "hint": "编辑部门",
+      "example": {
+        "zh": "编辑部门负责整理采访记录。",
+        "en": "The editorial department handles the interview notes.",
+        "pinyin": "biān jí bù mén fù zé zhěng lǐ cǎi fǎng jì lù。"
+      }
+    },
+    {
+      "hanzi": "手续",
+      "pinyin": "shǒu xù",
+      "meaning": "formalities; procedure",
+      "hint": "办理手续",
+      "example": {
+        "zh": "办理入职手续时请带学生证。",
+        "en": "Bring your student ID when completing onboarding.",
+        "pinyin": "bàn lǐ rù zhí shǒu xù shí qǐng dài xué shēng zhèng。"
+      }
+    },
+    {
+      "hanzi": "纪律",
+      "pinyin": "jì lǜ",
+      "meaning": "discipline; rules of conduct",
+      "hint": "遵守纪律",
+      "example": {
+        "zh": "实习生需要遵守办公室的工作纪律。",
+        "en": "Interns are expected to follow the office rules.",
+        "pinyin": "shí xí shēng xū yào zūn shǒu bàn gōng shì de gōng zuò jì lǜ。"
+      }
+    },
+    {
+      "hanzi": "培训",
+      "pinyin": "péi xùn",
+      "meaning": "training",
+      "hint": "入职培训",
+      "example": {
+        "zh": "培训期间，会有人帮你熟悉系统。",
+        "en": "During training, someone will help you learn the system.",
+        "pinyin": "péi xùn qī jiān， huì yǒu rén bāng nǐ shú xī xì tǒng。"
+      }
+    },
+    {
+      "hanzi": "期间",
+      "pinyin": "qī jiān",
+      "meaning": "during; period",
+      "hint": "实习期间",
+      "example": {
+        "zh": "实习期间，我周三下午需要回校上课。",
+        "en": "During my placement I need to return to school on Wednesday afternoons.",
+        "pinyin": "shí xí qī jiān， wǒ zhōu sān xià wǔ xū yào huí xiào shàng kè。"
+      }
+    },
+    {
+      "hanzi": "兼职",
+      "pinyin": "jiān zhí",
+      "meaning": "part-time job; work part-time",
+      "hint": "找兼职",
+      "example": {
+        "zh": "她周末在咖啡店做兼职。",
+        "en": "She works part-time at a café on weekends.",
+        "pinyin": "tā zhōu mò zài kā fēi diàn zuò jiān zhí。"
+      }
+    },
+    {
+      "hanzi": "资格",
+      "pinyin": "zī gé",
+      "meaning": "qualifications; eligibility",
+      "hint": "申请资格",
+      "example": {
+        "zh": "通知中写明了申请资格。",
+        "en": "The notice specifies who is eligible to apply.",
+        "pinyin": "tōng zhī zhōng xiě míng le shēn qǐng zī gé。"
+      }
+    },
+    {
+      "hanzi": "待遇",
+      "pinyin": "dài yù",
+      "meaning": "pay and benefits; treatment",
+      "hint": "实习待遇",
+      "example": {
+        "zh": "实习待遇包括交通补贴。",
+        "en": "Placement benefits include a transport allowance.",
+        "pinyin": "shí xí dài yù bāo kuò jiāo tōng bǔ tiē。"
+      }
+    },
+    {
+      "hanzi": "合同",
+      "pinyin": "hé tong",
+      "meaning": "contract",
+      "hint": "签合同",
+      "example": {
+        "zh": "签合同前，我想确认每周的工作时间。",
+        "en": "I want to confirm my weekly hours before signing the contract.",
+        "pinyin": "qiān hé tong qián， wǒ xiǎng què rèn měi zhōu de gōng zuò shí jiān。"
+      }
+    },
+    {
+      "hanzi": "秘书",
+      "pinyin": "mì shū",
+      "meaning": "secretary",
+      "hint": "部门秘书",
+      "example": {
+        "zh": "部门秘书会通知你在哪里报到。",
+        "en": "The department secretary will tell you where to report.",
+        "pinyin": "bù mén mì shū huì tōng zhī nǐ zài nǎ lǐ bào dào。"
+      }
+    },
+    {
+      "hanzi": "业务",
+      "pinyin": "yè wù",
+      "meaning": "work; business operations",
+      "hint": "业务培训",
+      "example": {
+        "zh": "新同事先参加业务培训，再接触客户。",
+        "en": "New colleagues take job training before working with customers.",
+        "pinyin": "xīn tóng shì xiān cān jiā yè wù péi xùn， zài jiē chù kè hù。"
+      }
+    },
+    {
+      "hanzi": "负责",
+      "pinyin": "fù zé",
+      "meaning": "be in charge of",
+      "hint": "负责登记",
+      "example": {
+        "zh": "单位负责提供设备。",
+        "en": "The host organization is responsible for providing equipment.",
+        "pinyin": "dān wèi fù zé tí gōng shè bèi。"
+      }
+    },
+    {
+      "hanzi": "承担",
+      "pinyin": "chéng dān",
+      "meaning": "take on; bear",
+      "hint": "承担费用",
+      "example": {
+        "zh": "实习生不必承担设备费用。",
+        "en": "Interns do not have to pay for the equipment.",
+        "pinyin": "shí xí shēng bú bì chéng dān shè bèi fèi yòng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a placement agreement and clarify what each side is expected to do.",
+      "lines": [
+        {
+          "chinese": "通知上写着每周到岗四天，哪一天可以回学校？",
+          "english": "The notice says four days on site each week. Which day can I return to school?",
+          "pinyin": "tōng zhī shàng xiě zhe měi zhōu dào gǎng sì tiān， nǎ yì tiān kě yǐ huí xué xiào？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "如果提前说明，周三可以安排成学习日。",
+          "english": "If you let us know in advance, Wednesday can be set aside for study.",
+          "pinyin": "rú guǒ tí qián shuō míng， zhōu sān kě yǐ ān pái chéng xué xí rì。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "培训是谁负责？结束以后我需要承担什么任务？",
+          "english": "Who handles the training? What duties will I take on afterward?",
+          "pinyin": "péi xùn shì shuí fù zé？ jié shù yǐ hòu wǒ xū yào chéng dān shén me rèn wu？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "部门秘书负责培训。你的第一项任务是整理资料，不用直接联系客户。",
+          "english": "The department secretary runs training. Your first task is organizing records, and you won’t need to contact customers directly.",
+          "pinyin": "bù mén mì shū fù zé péi xùn。 nǐ de dì yī xiàng rèn wu shì zhěng lǐ zī liào， bú yòng zhí jiē lián xì kè hù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "能把周三的安排写进确认邮件吗？",
+          "english": "Could we include the Wednesday arrangement in the confirmation email?",
+          "pinyin": "néng bǎ zhōu sān de ān pái xiě jìn què rèn yóu jiàn ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "可以。你收到邮件后再办理手续。",
+          "english": "Yes. Complete the onboarding steps after receiving the email.",
+          "pinyin": "kě yǐ。 nǐ shōu dào yóu jiàn hòu zài bàn lǐ shǒu xù。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "One exception in writing",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "小周有两个实习机会。甲单位的待遇更好，但要求实习生每个工作日都到岗。乙单位的补贴较低，不过愿意把周三留给她回校上课。",
+          "english": "Zhou had two placement offers. Host A offered better benefits but required interns on site every weekday. Host B offered a lower allowance but agreed to leave Wednesdays free for classes.",
+          "pinyin": "xiǎo zhōu yǒu liǎng gè shí xí jī huì。 jiǎ dān wèi de dài yù gèng hǎo， dàn yāo qiú shí xí shēng měi gè gōng zuò rì dōu dào gǎng。 yǐ dān wèi de bǔ tiē jiào dī， bú guò yuàn yì bǎ zhōu sān liú gěi tā huí xiào shàng kè。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "乙单位最初发来的合同仍写着每周五天。小周没有直接签字，而是请部门秘书发邮件确认例外。确认后，她把合同与邮件一起保存，按约定时间到岗。",
+          "english": "Host B initially sent a contract that still specified five days a week. Zhou asked the secretary to confirm the exception by email before signing. She kept the contract and email together, then reported as agreed.",
+          "pinyin": "yǐ dān wèi zuì chū fā lái de hé tong réng xiě zhe měi zhōu wǔ tiān。 xiǎo zhōu méi yǒu zhí jiē qiān zì， ér shì qǐng bù mén mì shū fā yóu jiàn què rèn lì wài。 què rèn hòu， tā bǎ hé tong yǔ yóu jiàn yì qǐ bǎo cún， àn yuē dìng shí jiān dào gǎng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l5-g1",
+      "title": "负责 and 承担",
+      "formula": "负责 + task / 承担 + duty, cost, or risk",
+      "summary": "负责 tells who looks after the work. 承担 emphasizes taking on a duty, cost, or other burden.",
+      "examples": [
+        {
+          "zh": "单位负责提供设备。",
+          "en": "The host organization is responsible for providing equipment.",
+          "pinyin": "dān wèi fù zé tí gōng shè bèi。"
+        },
+        {
+          "zh": "实习生不必承担设备费用。",
+          "en": "Interns do not have to pay for the equipment.",
+          "pinyin": "shí xí shēng bú bì chéng dān shè bèi fèi yòng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l5-g2",
+      "title": "Time frame with 期间",
+      "formula": "event + 期间",
+      "summary": "期间 names the period during which a condition applies. Put it after the event or activity.",
+      "examples": [
+        {
+          "zh": "实习期间，我周三下午需要回校上课。",
+          "en": "During my placement I need to return to school on Wednesday afternoons.",
+          "pinyin": "shí xí qī jiān， wǒ zhōu sān xià wǔ xū yào huí xiào shàng kè。"
+        },
+        {
+          "zh": "培训期间，会有人帮你熟悉系统。",
+          "en": "During training, someone will help you learn the system.",
+          "pinyin": "péi xùn qī jiān， huì yǒu rén bāng nǐ shú xī xì tǒng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l5-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "The host provides equipment, and the intern does not bear the cost.",
+      "tokens": [
+        {
+          "zh": "负责提供设备，",
+          "pinyin": "fù zé tí gōng shè bèi，"
+        },
+        {
+          "zh": "不必承担",
+          "pinyin": "bú bì chéng dān"
+        },
+        {
+          "zh": "单位",
+          "pinyin": "dān wèi"
+        },
+        {
+          "zh": "实习生",
+          "pinyin": "shí xí shēng"
+        },
+        {
+          "zh": "设备费用。",
+          "pinyin": "shè bèi fèi yòng。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "负责 names the provider; 承担 names who bears the expense."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l5-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Who has to bear the transport cost?",
+      "sentenceBefore": "有交通补贴，实习生不用",
+      "sentenceAfter": "全部交通费用。",
+      "options": [
+        {
+          "text": "培训",
+          "explanation": "培训 means train."
+        },
+        {
+          "text": "承担",
+          "explanation": "承担 takes an expense or duty."
+        },
+        {
+          "text": "遵守",
+          "explanation": "遵守 takes rules or agreements."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l5-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which day is free for class?",
+      "audioText": "实习期间每周到岗四天，周三下午回学校上课。",
+      "options": [
+        {
+          "text": "周三下午",
+          "explanation": "The speaker says Wednesday afternoon."
+        },
+        {
+          "text": "周一上午",
+          "explanation": "Monday is not named."
+        },
+        {
+          "text": "周五全天",
+          "explanation": "The recording does not say Friday is free."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l5-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Ask for a record of the exception.",
+      "speakerLine": "我同意你周三回校，但合同模板没有改。",
+      "options": [
+        {
+          "text": "我今天就签，不必再确认。",
+          "explanation": "This skips confirmation."
+        },
+        {
+          "text": "麻烦您提高交通补贴。",
+          "explanation": "The question is about the schedule."
+        },
+        {
+          "text": "您能发邮件确认这一安排吗？",
+          "explanation": "This asks for written confirmation."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Confirm your first day, the work schedule and the Wednesday exception in a short email.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "您好，谢谢您提供实习机会。我会在下周一上午到部门报到并参加培训。我理解每周到岗四天，周三留给我回学校上课。请问我是否需要在报到时带上学生证和合同？谢谢您的确认。",
+    "checklist": [
+      "Confirm the start date.",
+      "Name the weekly exception.",
+      "Ask one concrete question about paperwork."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l5-q1",
+      "prompt": "Why did Zhou choose Host B?",
+      "options": [
+        {
+          "text": "不用办理手续。",
+          "explanation": "The account does not remove onboarding."
+        },
+        {
+          "text": "周三可以回校上课。",
+          "explanation": "The exception fits her class schedule."
+        },
+        {
+          "text": "补贴比甲单位高。",
+          "explanation": "Host B pays less."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l5-q2",
+      "prompt": "Why did she keep the email with the contract?",
+      "options": [
+        {
+          "text": "邮件记录了合同中没有写出的例外。",
+          "explanation": "The email confirms the agreed change."
+        },
+        {
+          "text": "邮件代替全部合同。",
+          "explanation": "She kept both records."
+        },
+        {
+          "text": "邮件只写了交通费用。",
+          "explanation": "It concerned Wednesday."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l5-q3",
+      "prompt": "Who normally arranges the training in the conversation?",
+      "options": [
+        {
+          "text": "实习生",
+          "explanation": "The speaker only takes on record work."
+        },
+        {
+          "text": "客户",
+          "explanation": "Contacting clients is outside the initial assignment."
+        },
+        {
+          "text": "部门秘书",
+          "explanation": "The secretary is explicitly named."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
-import { courseTracks, type CourseTrackId } from "@/lib/chinese-course";
+import { courseTrackList, courseTracks, type CourseTrackId } from "@/lib/chinese-course";
 import {
   buildCourseVocabularyEntries,
   getCourseLessonDecks,
@@ -69,9 +69,9 @@ export default async function VocabularyPage({
 
   const lessonTitleLookup = new Map<string, string>();
   const courseGlosses = getCourseVocabularyGlosses();
-  for (const tid of ["hsk-1", "hsk-2", "hsk-3", "hsk-4", "elementary-1"] as const) {
-    for (const item of courseTracks[tid].lessons) {
-      lessonTitleLookup.set(`${tid}:${item.number}`, item.title);
+  for (const course of courseTrackList) {
+    for (const item of course.lessons) {
+      lessonTitleLookup.set(`${course.id}:${item.number}`, item.title);
     }
   }
 
@@ -105,13 +105,9 @@ export default async function VocabularyPage({
     progressRows.map((row) => [row.vocabularyId, row.masteryLevel]),
   );
 
-  const lessonDecks: Record<CourseTrackId, ReturnType<typeof getCourseLessonDecks>> = {
-    "hsk-1": getCourseLessonDecks("hsk-1"),
-    "hsk-2": getCourseLessonDecks("hsk-2"),
-    "hsk-3": getCourseLessonDecks("hsk-3"),
-    "hsk-4": getCourseLessonDecks("hsk-4"),
-    "elementary-1": getCourseLessonDecks("elementary-1"),
-  };
+  const lessonDecks = Object.fromEntries(
+    courseTrackList.map(course => [course.id, getCourseLessonDecks(course.id)]),
+  ) as Record<CourseTrackId, ReturnType<typeof getCourseLessonDecks>>;
 
   const activeLessonDeck =
     activeTrack && lesson

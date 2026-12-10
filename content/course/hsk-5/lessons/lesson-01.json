@@ -1,0 +1,519 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 1,
+  "number": 1,
+  "slug": "hsk5-check-before-sharing",
+  "title": "Check before sharing",
+  "chinese": "转发以前先核实",
+  "pinyin": "zhuǎn fā yǐ qián xiān hé shí",
+  "subtitle": "Distinguish news coverage from a report, and explain what the evidence actually shows.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish 报道 from 报告 in a newsroom and at work.",
+    "Use 据说 and 据…记录 to signal different sources.",
+    "Explain why a precise-looking claim still needs checking."
+  ],
+  "words": [
+    {
+      "hanzi": "报道",
+      "pinyin": "bào dào",
+      "meaning": "news report; to cover",
+      "hint": "Usually concerns a story published or broadcast by the media.",
+      "example": {
+        "zh": "当地媒体报道了社区食堂的新变化。",
+        "en": "The local media covered recent changes at the community canteen.",
+        "pinyin": "dāng dì méi tǐ bào dào le shè qū shí táng de xīn biàn huà。"
+      }
+    },
+    {
+      "hanzi": "报告",
+      "pinyin": "bào gào",
+      "meaning": "report; to report",
+      "hint": "A formal account submitted to a reader or delivered to an audience.",
+      "example": {
+        "zh": "调查小组准备了一份简短的报告。",
+        "en": "The research team prepared a short report.",
+        "pinyin": "diào chá xiǎo zǔ zhǔn bèi le yí fèn jiǎn duǎn de bào gào。"
+      }
+    },
+    {
+      "hanzi": "调查",
+      "pinyin": "diào chá",
+      "meaning": "investigate; survey",
+      "hint": "做调查 and 开展调查 describe the work of collecting evidence.",
+      "example": {
+        "zh": "记者调查了这条消息的来源。",
+        "en": "The reporter investigated where this news came from.",
+        "pinyin": "jì zhě diào chá le zhè tiáo xiāo xī de lái yuán。"
+      }
+    },
+    {
+      "hanzi": "数据",
+      "pinyin": "shù jù",
+      "meaning": "data; figures",
+      "hint": "数据 can support a claim, but readers still need to know how they were collected.",
+      "example": {
+        "zh": "这组数据只包括周末的记录。",
+        "en": "This data set only covers records from weekends.",
+        "pinyin": "zhè zǔ shù jù zhī bāo kuò zhōu mò de jì lù。"
+      }
+    },
+    {
+      "hanzi": "证据",
+      "pinyin": "zhèng jù",
+      "meaning": "evidence",
+      "hint": "证据 supports a claim. 线索 is a clue that points toward further investigation.",
+      "example": {
+        "zh": "这张截图不足以成为证据。",
+        "en": "This screenshot is insufficient as evidence.",
+        "pinyin": "zhè zhāng jié tú bù zú yǐ chéng wéi zhèng jù。"
+      }
+    },
+    {
+      "hanzi": "采访",
+      "pinyin": "cǎi fǎng",
+      "meaning": "interview (for publication or broadcast)",
+      "hint": "The interviewer collects information to share with others.",
+      "example": {
+        "zh": "我们采访了三位经常坐这趟车的居民。",
+        "en": "We interviewed three residents who take this bus regularly.",
+        "pinyin": "wǒ men cǎi fǎng le sān wèi jīng cháng zuò zhè tàng chē de jū mín。"
+      }
+    },
+    {
+      "hanzi": "编辑",
+      "pinyin": "biān jí",
+      "meaning": "editor; to edit",
+      "hint": "An editor can revise a draft before publication.",
+      "example": {
+        "zh": "编辑要求作者补充数据的来源。",
+        "en": "The editor asked the author to add the source of the data.",
+        "pinyin": "biān jí yāo qiú zuò zhě bǔ chōng shù jù de lái yuán。"
+      }
+    },
+    {
+      "hanzi": "公布",
+      "pinyin": "gōng bù",
+      "meaning": "announce; make public",
+      "hint": "公布 often makes a decision, list or result publicly available.",
+      "example": {
+        "zh": "图书馆周五公布调查结果。",
+        "en": "The library will announce the survey results on Friday.",
+        "pinyin": "tú shū guǎn zhōu wǔ gōng bù diào chá jié guǒ。"
+      }
+    },
+    {
+      "hanzi": "传播",
+      "pinyin": "chuán bō",
+      "meaning": "spread; circulate",
+      "hint": "Used for information, ideas and other things transmitted from one place or person to another.",
+      "example": {
+        "zh": "消息在几个聊天群里迅速传播。",
+        "en": "The story spread quickly through several chat groups.",
+        "pinyin": "xiāo xī zài jǐ gè liáo tiān qún lǐ xùn sù chuán bō。"
+      }
+    },
+    {
+      "hanzi": "事实",
+      "pinyin": "shì shí",
+      "meaning": "fact",
+      "hint": "Compare 事实 with 推测, an inference or guess.",
+      "example": {
+        "zh": "说话的人很肯定，但语气不能代替事实。",
+        "en": "The speaker sounds certain, but tone cannot take the place of facts.",
+        "pinyin": "shuō huà de rén hěn kěn dìng， dàn yǔ qì bù néng dài tì shì shí。"
+      }
+    },
+    {
+      "hanzi": "结论",
+      "pinyin": "jié lùn",
+      "meaning": "conclusion",
+      "hint": "Use 得出结论 when a conclusion follows from analysis.",
+      "example": {
+        "zh": "只看一天的记录，还不能得出结论。",
+        "en": "We cannot draw a conclusion from just one day’s records.",
+        "pinyin": "zhī kàn yì tiān de jì lù， hái bù néng dé chū jié lùn。"
+      }
+    },
+    {
+      "hanzi": "确认",
+      "pinyin": "què rèn",
+      "meaning": "confirm; verify",
+      "hint": "Confirm that a concrete detail is correct before you act.",
+      "example": {
+        "zh": "发出通知之前，请确认时间和地点。",
+        "en": "Please confirm the time and place before sending the notice.",
+        "pinyin": "fā chū tōng zhī zhī qián， qǐng què rèn shí jiān hé dì diǎn。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Before the group message",
+      "setting": "Two neighbours check a claim about an evening bus.",
+      "lines": [
+        {
+          "chinese": "群里有人说下周要取消末班车，你看到通知了吗？",
+          "english": "Someone in the group says the last bus will be cancelled next week. Have you seen a notice?",
+          "pinyin": "qún lǐ yǒu rén shuō xià zhōu yào qǔ xiāo mò bān chē， nǐ kàn dào tōng zhī liǎo ma？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "没有。我只看到一张截图，上面没有日期。",
+          "english": "No. I only saw a screenshot, and it has no date.",
+          "pinyin": "méi yǒu。 wǒ zhī kàn dào yì zhāng jié tú， shàng miàn méi yǒu rì qī。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那我们先别转发。我去找车站的公告。",
+          "english": "Let’s hold off sharing it. I’ll look for the station announcement.",
+          "pinyin": "nà wǒ men xiān bié zhuǎn fā。 wǒ qù zhǎo chē zhàn de gōng gào。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我找到了。公告说在征求意见，具体安排还没确定。",
+          "english": "I found it. The announcement says they’re collecting feedback, and the arrangements haven’t been finalized.",
+          "pinyin": "wǒ zhǎo dào le。 gōng gào shuō zài zhēng qiú yì jiàn， jù tǐ ān pái hái méi què dìng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "原来是这样。截图只截了一半，难怪容易让人误会。",
+          "english": "That explains it. The screenshot only captured half the notice, so it’s easy to misunderstand.",
+          "pinyin": "yuán lái shì zhè yàng。 jié tú zhī jié le yí bàn， nán guài róng yì ràng rén wù huì。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "我把完整公告发到群里，也说明现在只是讨论。",
+          "english": "I’ll share the full notice and say this is still under discussion.",
+          "pinyin": "wǒ bǎ wán zhěng gōng gào fā dào qún lǐ， yě shuō míng xiàn zài zhǐ shì tǎo lùn。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Three minutes late",
+      "setting": "A short editorial note on what a local record can establish.",
+      "lines": [
+        {
+          "chinese": "一篇报道说，某条线路的晚班车经常严重晚点。编辑查了原始记录，发现统计表只记录了周末的数据。",
+          "english": "A story said the evening bus on a certain route was often seriously late. The editor checked the original records and found that the table only covered weekends.",
+          "pinyin": "yì piān bào dào shuō， mǒu tiáo xiàn lù de wǎn bān chē jīng cháng yán zhòng wǎn diǎn。 biān jí chá le yuán shǐ jì lù， fā xiàn tǒng jì biǎo zhī jì lù le zhōu mò de shù jù。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "表里确实有晚点，但平均只有三分钟。若要了解工作日的情况，还需要另外收集资料。",
+          "english": "The table did show delays, but they averaged just three minutes. Separate records are needed to understand what happens on weekdays.",
+          "pinyin": "biǎo lǐ què shí yǒu wǎn diǎn， dàn píng jūn zhī yǒu sān fēn zhōng。 ruò yào liǎo jiě gōng zuò rì de qíng kuàng， hái xū yào lìng wài shōu jí zī liào。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "最后，编辑改写了标题，并在正文中注明统计时间。读者仍然能看到问题，但也知道这份证据能说明什么。",
+          "english": "The editor rewrote the headline and gave the dates covered in the article. Readers could still see the issue and understand what the evidence established.",
+          "pinyin": "zuì hòu， biān jí gǎi xiě le biāo tí， bìng zài zhèng wén zhōng zhù míng tǒng jì shí jiān。 dú zhě réng rán néng kàn dào wèn tí， dàn yě zhī dào zhè fèn zhèng jù néng shuō míng shén me。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l1-g1",
+      "title": "报道 and 报告",
+      "formula": "媒体报道某事 / 某人提交一份报告",
+      "summary": "Use 报道 for media coverage of an event and 报告 for an account delivered to a particular reader or audience. A newspaper can 报道 an event by summarizing a report someone else wrote.",
+      "examples": [
+        {
+          "zh": "报纸报道了公交线路的调整。",
+          "en": "The newspaper covered the bus route changes.",
+          "pinyin": "bào zhǐ bào dào le gōng jiāo xiàn lù de tiáo zhěng。"
+        },
+        {
+          "zh": "研究人员提交了一份关于客流的报告。",
+          "en": "The researchers submitted a report on passenger traffic.",
+          "pinyin": "yán jiū rén yuán tí jiāo le yí fèn guān yú kè liú de bào gào。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l1-g2",
+      "title": "From hearsay to a named source",
+      "formula": "据说 + clause / 据 + source / source + 显示",
+      "summary": "据说 marks information passed along without naming its source. 据 introduces a source. Pair a named source with wording that matches the strength of the evidence.",
+      "examples": [
+        {
+          "zh": "据说晚班车以后会晚一点出发。",
+          "en": "I hear the evening bus may leave a little later in future.",
+          "pinyin": "jù shuō wǎn bān chē yǐ hòu huì wǎn yì diǎn chū fā。"
+        },
+        {
+          "zh": "车站公布的记录显示，晚班车上个月平均晚到了三分钟。",
+          "en": "Records released by the station show that the evening bus arrived an average of three minutes late last month.",
+          "pinyin": "chē zhàn gōng bù de jì lù xiǎn shì， wǎn bān chē shàng gè yuè píng jūn wǎn dào le sān fēn zhōng。"
+        }
+      ],
+      "watchOut": "If a source only marks a plan as under discussion, describe it as a proposal."
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l1-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "We cannot draw a conclusion from a screenshot without a date.",
+      "tokens": [
+        {
+          "zh": "一张没有日期的截图，",
+          "pinyin": "yì zhāng méi yǒu rì qī de jié tú，"
+        },
+        {
+          "zh": "还不能得出",
+          "pinyin": "hái bù néng dé chū"
+        },
+        {
+          "zh": "仅凭",
+          "pinyin": "jǐn píng"
+        },
+        {
+          "zh": "我们",
+          "pinyin": "wǒ men"
+        },
+        {
+          "zh": "结论。",
+          "pinyin": "jié lùn。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "仅凭 introduces a limited basis. 还不能 describes what the basis does not yet justify."
+    },
+    {
+      "id": "hsk-5-l1-b2",
+      "prompt": "Put the sentence in order.",
+      "english": "The arrangements have still not been finalized.",
+      "tokens": [
+        {
+          "zh": "到现在",
+          "pinyin": "dào xiàn zài"
+        },
+        {
+          "zh": "确定。",
+          "pinyin": "què dìng。"
+        },
+        {
+          "zh": "具体安排",
+          "pinyin": "jù tǐ ān pái"
+        },
+        {
+          "zh": "还没有",
+          "pinyin": "hái méi yǒu"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "到现在 sets the time boundary. 还没有 says the expected decision remains open."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l1-ex1",
+      "kind": "fill-blank",
+      "badge": "Choose the genre",
+      "prompt": "The analyst is submitting a document to the team leader.",
+      "sentenceBefore": "分析员把调查",
+      "sentenceAfter": "交给了组长。",
+      "options": [
+        {
+          "text": "报道",
+          "explanation": "报道 typically means media coverage of the survey."
+        },
+        {
+          "text": "采访",
+          "explanation": "An interview may supply evidence for the document."
+        },
+        {
+          "text": "报告",
+          "explanation": "A formal survey report is a document an analyst can submit."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l1-ex2",
+      "kind": "listening",
+      "badge": "Listen for scope",
+      "prompt": "Which time period does the passenger count cover?",
+      "audioText": "这份数据只记录了周末的客流，工作日的数据还没有收集。",
+      "options": [
+        {
+          "text": "整个星期",
+          "explanation": "The record does not cover a complete week."
+        },
+        {
+          "text": "周末",
+          "explanation": "The speaker explicitly limits the figures to weekends."
+        },
+        {
+          "text": "工作日",
+          "explanation": "The workday figures have yet to be collected."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l1-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Ask for the source",
+      "prompt": "Ask a question that would help verify the screenshot.",
+      "speakerLine": "有人说公交线路明天就要改。",
+      "options": [
+        {
+          "text": "这张截图是哪一天发布的？能找到完整的公告吗？",
+          "explanation": "A date and the complete notice help establish what was announced."
+        },
+        {
+          "text": "那我现在就转发，免得大家不知道。",
+          "explanation": "Forwarding the claim would spread it before checking its source."
+        },
+        {
+          "text": "我昨天坐过这趟车，所以以后肯定不会改。",
+          "explanation": "A past trip does not rule out a later schedule change."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Write a message to a neighbourhood group correcting the claim that the last bus will be cancelled. State what the notice says, what remains uncertain, and where readers can check.",
+    "expectation": "Aim for 65–95 Chinese characters.",
+    "model": "大家好，群里那张截图只截取了部分内容。根据车站的完整公告，末班车调整仍在征求意见，具体时间尚未确定。请先查看车站发布的原文，有正式决定后我们再更新消息。",
+    "checklist": [
+      "Name the source of the information.",
+      "Distinguish the proposal from a confirmed decision.",
+      "Give a concrete way to check the claim."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l1-q1",
+      "prompt": "Which detail made the screenshot particularly weak evidence?",
+      "options": [
+        {
+          "text": "截图上的公告太长。",
+          "explanation": "The problem was missing text and a date."
+        },
+        {
+          "text": "截图只有工作日的数据。",
+          "explanation": "The screenshot was about a proposal. The weekend data appear in another text."
+        },
+        {
+          "text": "它没有日期，而且只显示了部分公告。",
+          "explanation": "Both limitations prevent readers from checking the full context."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l1-q2",
+      "prompt": "What did the editor change after checking the records?",
+      "options": [
+        {
+          "text": "统计表里的平均数字",
+          "explanation": "The figures were checked and kept. Their scope was made clear."
+        },
+        {
+          "text": "标题和正文中的统计时间",
+          "explanation": "The editor adjusted the headline and stated the period covered by the data."
+        },
+        {
+          "text": "公交线路的发车时间",
+          "explanation": "The story’s editor has no role in changing the bus schedule."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l1-q3",
+      "prompt": "Which sentence names the source instead of using hearsay?",
+      "options": [
+        {
+          "text": "据图书馆公布的记录，周末借书的人更多。",
+          "explanation": "The sentence identifies the library’s published records."
+        },
+        {
+          "text": "据说周末借书的人更多。",
+          "explanation": "据说 does not tell us when or where the speaker learned this."
+        },
+        {
+          "text": "大家都觉得周末借书的人更多。",
+          "explanation": "It gives a shared impression and no specific evidence."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

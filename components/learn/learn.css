@@ -3456,3 +3456,64 @@
   }
   .learn-words .learn-word-example b { display: block; margin-bottom: 6px; }
 }
+.learn-writing-practice,
+.learn-writing-draft,
+.learn-writing-reference {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  min-width: 0;
+}
+
+.learn-writing-practice {
+  gap: 18px;
+}
+
+.learn-writing-draft,
+.learn-writing-reference {
+  width: 100%;
+}
+
+.learn-writing-reference {
+  padding: clamp(16px, 4vw, 28px);
+  border: 1px solid #d7cbb7;
+  border-radius: 12px;
+  background: #faf5e9;
+}
+
+.learn-writing-practice [lang="zh-Hans"] {
+  font-size: 1.15em;
+  line-height: 1.85;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.learn-writing-practice h3,
+.learn-writing-practice h4,
+.learn-writing-draft label {
+  font-weight: 700;
+}
+
+.learn-writing-reference ul {
+  padding-inline-start: 1.35em;
+  list-style: disc;
+}
+
+.learn-writing-draft textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #837963;
+  border-radius: 10px;
+  background: #fffaf0;
+  resize: vertical;
+}
+
+.learn-writing-draft textarea:focus-visible {
+  outline: 2px solid #175a67;
+  outline-offset: 2px;
+}
+
+.learn-writing-practice button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

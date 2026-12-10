@@ -15,6 +15,7 @@ import {
 import { filterVocabularyEntries } from "@/lib/course-vocabulary-filter";
 import type { CourseLessonDeck } from "@/lib/course-vocabulary";
 import type { CourseTrackId } from "@/lib/chinese-course";
+import { hskTrackIds } from "@/lib/chinese-course-types";
 import {
   buildVocabularyQuizOptions,
   resolveSelectedQuizAnswer,
@@ -48,10 +49,7 @@ export type VocabEntry = {
 const DECK_PAGE_SIZE = 12;
 const LESSON_DECK_OPTIONS = [
   { id: "all", label: "All decks" },
-  { id: "hsk-1", label: "HSK 1 lessons" },
-  { id: "hsk-2", label: "HSK 2 lessons" },
-  { id: "hsk-3", label: "HSK 3 lessons" },
-  { id: "hsk-4", label: "HSK 4 lessons" },
+  ...hskTrackIds.map(id => ({ id, label: `HSK ${id.slice(-1)} lessons` })),
   { id: "elementary-1", label: "Elementary I lessons" },
 ] as const;
 

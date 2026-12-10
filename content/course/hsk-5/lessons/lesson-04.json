@@ -1,0 +1,523 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 1,
+  "number": 4,
+  "slug": "hsk5-a-recommendation-with-conditions",
+  "title": "A recommendation with conditions",
+  "chinese": "建议也要讲条件",
+  "pinyin": "jiàn yì yě yào jiǎng tiáo jiàn",
+  "subtitle": "Write a proposal that says when a measure should start and when it should stop.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Use 采取 for taking action and 采用 for selecting a method.",
+    "Build a practical trigger with 一旦…就….",
+    "Explain who will carry out a recommendation and check the result."
+  ],
+  "words": [
+    {
+      "hanzi": "采取",
+      "pinyin": "cǎi qǔ",
+      "meaning": "take (a measure or action)",
+      "hint": "The conventional pairing is 采取措施 or 采取行动.",
+      "example": {
+        "zh": "一旦出现拥挤，管理处就要采取措施。",
+        "en": "If crowding occurs, management must take action.",
+        "pinyin": "yí dàn chū xiàn yōng jǐ， guǎn lǐ chù jiù yào cǎi qǔ cuò shī。"
+      }
+    },
+    {
+      "hanzi": "采用",
+      "pinyin": "cǎi yòng",
+      "meaning": "adopt; use (a design or method)",
+      "hint": "The complement is often 方法、技术 or 方案.",
+      "example": {
+        "zh": "学校决定采用分时预约的办法。",
+        "en": "The school decided to adopt timed booking.",
+        "pinyin": "xué xiào jué dìng cǎi yòng fēn shí yù yuē de bàn fǎ。"
+      }
+    },
+    {
+      "hanzi": "一旦",
+      "pinyin": "yí dàn",
+      "meaning": "once; if something happens",
+      "hint": "Pair with 就 to make an action depend on a concrete trigger.",
+      "example": {
+        "zh": "一旦预约时间确定，系统就会发出通知。",
+        "en": "Once the appointment time is confirmed, the system will send a notice.",
+        "pinyin": "yí dàn yù yuē shí jiān què dìng， xì tǒng jiù huì fā chū tōng zhī。"
+      }
+    },
+    {
+      "hanzi": "限制",
+      "pinyin": "xiàn zhì",
+      "meaning": "restrict; limitation",
+      "hint": "限制人数 sets an upper limit on attendance.",
+      "example": {
+        "zh": "人数太多时，工作人员会临时限制入场。",
+        "en": "If too many people arrive, staff will temporarily restrict entry.",
+        "pinyin": "rén shù tài duō shí， gōng zuò rén yuán huì lín shí xiàn zhì rù chǎng。"
+      }
+    },
+    {
+      "hanzi": "维持",
+      "pinyin": "wéi chí",
+      "meaning": "maintain; keep in operation",
+      "hint": "Used with 秩序、生计 and an existing state.",
+      "example": {
+        "zh": "志愿者在门口帮助维持秩序。",
+        "en": "Volunteers at the entrance help maintain order.",
+        "pinyin": "zhì yuàn zhě zài mén kǒu bāng zhù wéi chí zhì xù。"
+      }
+    },
+    {
+      "hanzi": "秩序",
+      "pinyin": "zhì xù",
+      "meaning": "order",
+      "hint": "A system of organized movement or conduct.",
+      "example": {
+        "zh": "出入口分开以后，现场秩序好多了。",
+        "en": "Things were more orderly after the exit and entrance were separated.",
+        "pinyin": "chū rù kǒu fēn kāi yǐ hòu， xiàn chǎng zhì xù hǎo duō le。"
+      }
+    },
+    {
+      "hanzi": "征求",
+      "pinyin": "zhēng qiú",
+      "meaning": "solicit; seek out",
+      "hint": "征求意见 means actively asking others for their views.",
+      "example": {
+        "zh": "起草方案前，他们先征求居民意见。",
+        "en": "They solicited residents’ views before drafting the plan.",
+        "pinyin": "qǐ cǎo fāng àn qián， tā men xiān zhēng qiú jū mín yì jiàn。"
+      }
+    },
+    {
+      "hanzi": "反应",
+      "pinyin": "fǎn yìng",
+      "meaning": "response; reaction",
+      "hint": "Here it means how people responded, not what a record reflects.",
+      "example": {
+        "zh": "第一周的措施得到了积极反应。",
+        "en": "The first week’s measures received a positive response.",
+        "pinyin": "dì yī zhōu de cuò shī dé dào le jī jí fǎn yìng。"
+      }
+    },
+    {
+      "hanzi": "承担",
+      "pinyin": "chéng dān",
+      "meaning": "take on; bear",
+      "hint": "Common with 责任、费用 and a difficult task.",
+      "example": {
+        "zh": "周末的登记工作由志愿者承担。",
+        "en": "Volunteers handle weekend registration.",
+        "pinyin": "zhōu mò de dēng jì gōng zuò yóu zhì yuàn zhě chéng dān。"
+      }
+    },
+    {
+      "hanzi": "负责",
+      "pinyin": "fù zé",
+      "meaning": "be responsible for",
+      "hint": "Use 负责 + task, or 由 + party + 负责.",
+      "example": {
+        "zh": "值班员负责每小时记录一次人数。",
+        "en": "The attendant records attendance every hour.",
+        "pinyin": "zhí bān yuán fù zé měi xiǎo shí jì lù yí cì rén shù。"
+      }
+    },
+    {
+      "hanzi": "持续",
+      "pinyin": "chí xù",
+      "meaning": "continue; last",
+      "hint": "Used for an ongoing change or trend.",
+      "example": {
+        "zh": "如果拥挤持续到下午，就需要加派人员。",
+        "en": "If the crowding lasts into the afternoon, more staff will be needed.",
+        "pinyin": "rú guǒ yōng jǐ chí xù dào xià wǔ， jiù xū yào jiā pài rén yuán。"
+      }
+    },
+    {
+      "hanzi": "临时",
+      "pinyin": "lín shí",
+      "meaning": "temporary; on short notice",
+      "hint": "Marks a change intended only for the time being.",
+      "example": {
+        "zh": "临时入口下周将停止使用。",
+        "en": "The temporary entrance will close next week.",
+        "pinyin": "lín shí rù kǒu xià zhōu jiāng tíng zhǐ shǐ yòng。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Before the weekend workshop",
+      "setting": "Organizers decide when they will use a second entrance.",
+      "lines": [
+        {
+          "chinese": "上周下午的排队时间最长，你觉得怎么调整？",
+          "english": "Last week the queues were longest in the afternoon. What should we change?",
+          "pinyin": "shàng zhōu xià wǔ de pái duì shí jiān zuì cháng， nǐ jué de zěn me tiáo zhěng？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先采用分时预约吧。这样我们能大致知道每个时段有多少人。",
+          "english": "Let’s try timed bookings first. We’ll have a rough head count for each slot.",
+          "pinyin": "xiān cǎi yòng fēn shí yù yuē ba。 zhè yàng wǒ men néng dà zhì zhī dào měi gè shí duàn yǒu duō shǎo rén。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "一旦等候超过二十分钟，就开放第二个入口。",
+          "english": "If the wait exceeds twenty minutes, we’ll open the second entrance.",
+          "pinyin": "yí dàn děng hòu chāo guò èr shí fēn zhōng， jiù kāi fàng dì èr gè rù kǒu。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "谁来负责记录等候时间？",
+          "english": "Who will be responsible for recording the waiting time?",
+          "pinyin": "shuí lái fù zé jì lù děng hòu shí jiān？",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "门口的值班员每十五分钟记一次，晚上发给场地负责人。",
+          "english": "The attendant will record it every fifteen minutes and send it to the venue manager in the evening.",
+          "pinyin": "mén kǒu de zhí bān yuán měi shí wǔ fēn zhōng jì yí cì， wǎn shàng fā gěi chǎng dì fù zé rén。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "两周后我们再根据记录决定是否保留第二个入口。",
+          "english": "After two weeks we’ll use the records to decide whether to keep the second entrance.",
+          "pinyin": "liǎng zhōu hòu wǒ men zài gēn jù jì lù jué dìng shì fǒu bǎo liú dì èr gè rù kǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "A temporary rule needs an end point",
+      "setting": "The organizers explain how to review their extra measures.",
+      "lines": [
+        {
+          "chinese": "预约制能减少同时到场的人数，但没法保证每个人都准点到达。因此，组织者仍准备了现场措施，包括临时开放第二个入口和增派志愿者。",
+          "english": "Timed bookings can reduce simultaneous arrivals, but they cannot guarantee punctuality. Organizers also prepared on-site measures, including opening a second entrance and assigning more volunteers temporarily.",
+          "pinyin": "yù yuē zhì néng jiǎn shǎo tóng shí dào chǎng de rén shù， dàn méi fǎ bǎo zhèng měi gè rén dōu zhǔn diǎn dào dá。 yīn cǐ， zǔ zhī zhě réng zhǔn bèi le xiàn chǎng cuò shī， bāo kuò lín shí kāi fàng dì èr gè rù kǒu hé zēng pài zhì yuàn zhě。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "原先的方案只写了什么时候加强管理，却没说什么时候可以恢复正常。讨论后，大家决定只在两周试行期内统计等候时间，再根据数据决定保留哪些安排。",
+          "english": "The original plan stated when to increase management but did not say when normal arrangements could resume. The group decided to track waits during the two-week trial and use the figures to decide which arrangements to keep.",
+          "pinyin": "yuán xiān de fāng àn zhī xiě le shén me shí hòu jiā qiáng guǎn lǐ， què méi shuō shén me shí hòu kě yǐ huī fù zhèng cháng。 tǎo lùn hòu， dà jiā jué dìng zhī zài liǎng zhōu shì xíng qī nèi tǒng jì děng hòu shí jiān， zài gēn jù shù jù jué dìng bǎo liú nǎ xiē ān pái。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "这样，措施既能应付突发情况，也不会未经讨论就变成长期规定。",
+          "english": "The measures can handle unexpected conditions without automatically becoming permanent rules.",
+          "pinyin": "zhè yàng， cuò shī jì néng yìng fù tū fā qíng kuàng， yě bú huì wèi jīng tǎo lùn jiù biàn chéng zhǎng qī guī dìng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l4-g1",
+      "title": "采取 and 采用",
+      "formula": "采取 + action / 采用 + method",
+      "summary": "采取 describes doing something in response to a situation. 采用 describes choosing a method, system or design. Choosing a method can itself be one of the measures taken.",
+      "examples": [
+        {
+          "zh": "现场人数超过上限时，管理处会采取临时措施。",
+          "en": "Management will take temporary measures when attendance exceeds the limit.",
+          "pinyin": "xiàn chǎng rén shù chāo guò shàng xiàn shí， guǎn lǐ chù huì cǎi qǔ lín shí cuò shī。"
+        },
+        {
+          "zh": "为了减少排队，活动采用分时预约。",
+          "en": "The event uses timed reservations to reduce queues.",
+          "pinyin": "wèi le jiǎn shǎo pái duì， huó dòng cǎi yòng fēn shí yù yuē。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l4-g2",
+      "title": "Name the trigger and the response",
+      "formula": "一旦 + trigger，就 + response",
+      "summary": "一旦 marks a situation that might arise or will eventually occur. Make the consequence concrete so readers can tell what should happen and who must act.",
+      "examples": [
+        {
+          "zh": "一旦等候时间超过二十分钟，值班员就会开放第二个入口。",
+          "en": "Once the wait exceeds twenty minutes, the attendant will open a second entrance.",
+          "pinyin": "yí dàn děng hòu shí jiān chāo guò èr shí fēn zhōng， zhí bān yuán jiù huì kāi fàng dì èr gè rù kǒu。"
+        },
+        {
+          "zh": "一旦连续两次记录符合标准，管理处就停止限流。",
+          "en": "Management will stop limiting entry once two consecutive counts meet the standard.",
+          "pinyin": "yí dàn lián xù liǎng cì jì lù fú hé biāo zhǔn， guǎn lǐ chù jiù tíng zhǐ xiàn liú。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l4-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Once the wait exceeds twenty minutes, the attendant opens the second entrance.",
+      "tokens": [
+        {
+          "zh": "等候超过二十分钟，",
+          "pinyin": "děng hòu chāo guò èr shí fēn zhōng，"
+        },
+        {
+          "zh": "就开放",
+          "pinyin": "jiù kāi fàng"
+        },
+        {
+          "zh": "一旦",
+          "pinyin": "yí dàn"
+        },
+        {
+          "zh": "值班员",
+          "pinyin": "zhí bān yuán"
+        },
+        {
+          "zh": "第二个入口。",
+          "pinyin": "dì èr gè rù kǒu。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "The first clause gives a measurable trigger and the second names the person and action."
+    },
+    {
+      "id": "hsk-5-l4-b2",
+      "prompt": "Put the sentence in order.",
+      "english": "To reduce simultaneous arrivals, the organizers adopted timed reservations.",
+      "tokens": [
+        {
+          "zh": "减少同时到场的人数，",
+          "pinyin": "jiǎn shǎo tóng shí dào chǎng de rén shù，"
+        },
+        {
+          "zh": "采用了",
+          "pinyin": "cǎi yòng le"
+        },
+        {
+          "zh": "为了",
+          "pinyin": "wèi le"
+        },
+        {
+          "zh": "组织者",
+          "pinyin": "zǔ zhī zhě"
+        },
+        {
+          "zh": "分时预约。",
+          "pinyin": "fēn shí yù yuē。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "采用 selects the method used to address the problem."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l4-ex1",
+      "kind": "fill-blank",
+      "badge": "Pick the verb for choosing a method",
+      "prompt": "Choose the usual verb for selecting a scheduling method.",
+      "sentenceBefore": "场地决定",
+      "sentenceAfter": "分时预约的方法。",
+      "options": [
+        {
+          "text": "承担",
+          "explanation": "承担 takes on a duty, cost or burden."
+        },
+        {
+          "text": "维持",
+          "explanation": "维持 keeps an existing state in effect."
+        },
+        {
+          "text": "采用",
+          "explanation": "采用 pairs naturally with a method selected for use."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l4-ex2",
+      "kind": "listening",
+      "badge": "Hear the trigger",
+      "prompt": "When does the attendant open the second entrance?",
+      "audioText": "第二个入口平时不开。一旦实际等候超过二十分钟，值班员就负责开门。",
+      "options": [
+        {
+          "text": "有人预约时",
+          "explanation": "Reservations alone do not trigger the action."
+        },
+        {
+          "text": "实际等候超过二十分钟时",
+          "explanation": "The passage makes the step conditional on the measured wait."
+        },
+        {
+          "text": "每天早上二十分钟以后",
+          "explanation": "The number measures waiting time, not time since opening."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l4-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Set a review date",
+      "prompt": "Give a reply that keeps a temporary rule temporary.",
+      "speakerLine": "这些措施以后是不是一直保留？",
+      "options": [
+        {
+          "text": "先试行两周，结束后看数据再决定。",
+          "explanation": "A review date leaves the long-term decision open."
+        },
+        {
+          "text": "既然是临时措施，以后也不用再看效果。",
+          "explanation": "Temporary measures still need evaluation."
+        },
+        {
+          "text": "现在就把全部措施定为永久规定吧。",
+          "explanation": "This skips the planned trial and review."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "writing": {
+    "prompt": "Propose a temporary measure for a crowded workshop. Say what triggers the action, who handles it, and how you will decide whether to keep it.",
+    "expectation": "Aim for 75–105 Chinese characters.",
+    "model": "建议先采用分时预约。一旦现场等候超过二十分钟，值班员就开放第二个入口，每十五分钟登记一次等候时间。方案先试行两周，结束后由场地负责人根据记录决定是否保留临时入口。",
+    "checklist": [
+      "Name a measurable trigger.",
+      "Assign the action to someone.",
+      "Give a review date and the evidence to use."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l4-q1",
+      "prompt": "Why did the organizers keep a measure for people who arrive at the same time?",
+      "options": [
+        {
+          "text": "预约只记录工作人员的名字。",
+          "explanation": "The booking system helps estimate arrivals in each slot."
+        },
+        {
+          "text": "组织者已经取消了所有预约。",
+          "explanation": "Timed booking remains the first measure."
+        },
+        {
+          "text": "分时预约不能保证实际到场时间。",
+          "explanation": "Even with time slots, actual arrivals can overlap."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l4-q2",
+      "prompt": "Which wording gives a measurable trigger?",
+      "options": [
+        {
+          "text": "发生情况以后再说。",
+          "explanation": "This does not specify a measurable event."
+        },
+        {
+          "text": "等候超过二十分钟时开放第二个入口。",
+          "explanation": "Staff can measure the wait and act at the stated threshold."
+        },
+        {
+          "text": "人稍微有点多就想办法。",
+          "explanation": "This leaves both the threshold and the response vague."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l4-q3",
+      "prompt": "What was missing from the first version of the proposal?",
+      "options": [
+        {
+          "text": "何时恢复正常安排。",
+          "explanation": "The original proposal described when to intensify management but no end point."
+        },
+        {
+          "text": "怎么开始收集意见。",
+          "explanation": "The missing part was how to end temporary measures."
+        },
+        {
+          "text": "现场有没有正式入口。",
+          "explanation": "The discussion concerns opening a second one on demand."
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

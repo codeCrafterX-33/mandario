@@ -1,6 +1,13 @@
 import type { ListeningEpisode } from "./listening-curriculum";
 
-export type CourseTrackId = 'elementary-1' | 'hsk-1' | 'hsk-2' | 'hsk-3' | 'hsk-4';
+export const hskTrackIds = ['hsk-1', 'hsk-2', 'hsk-3', 'hsk-4', 'hsk-5', 'hsk-6'] as const;
+export const courseTrackIds = ['elementary-1', ...hskTrackIds] as const;
+export type CourseTrackId = (typeof courseTrackIds)[number];
+
+export function isCourseTrackId(value: unknown): value is CourseTrackId {
+  return courseTrackIds.some(id => id === value);
+}
+
 export type CourseColor = 'coral' | 'blue' | 'jade' | 'amber';
 
 export type LessonStepKind =
@@ -12,6 +19,7 @@ export type LessonStepKind =
   | 'characters'
   | 'builder'
   | 'exercises'
+  | 'writing'
   | 'phrases'
   | 'challenge';
 
@@ -145,6 +153,15 @@ export type LessonQuestion = {
   answer: number;
 };
 
+export type LessonWritingTask = {
+  prompt: string;
+  expectation: string;
+  source?: string;
+  timeLimits?: { readingSeconds: number; writingSeconds: number };
+  model: string;
+  checklist: string[];
+};
+
 export type LessonStep = {
   id: string;
   title: string;
@@ -177,6 +194,7 @@ export type ChineseLesson = {
   characters?: LessonCharacter[];
   builders?: LessonBuilderItem[];
   exercises?: LessonExerciseItem[];
+  writing?: LessonWritingTask;
   phrases?: LessonDailyPhrase[];
   steps: LessonStep[];
   questions: LessonQuestion[];

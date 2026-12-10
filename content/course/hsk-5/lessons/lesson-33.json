@@ -1,0 +1,482 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 9,
+  "number": 33,
+  "slug": "hsk5-reading-an-editorial",
+  "title": "Reading an editorial",
+  "chinese": "找到评论中的立场",
+  "pinyin": "zhǎo dào píng lùn zhōng de lì chǎng",
+  "subtitle": "Separate an editorial’s evidence, opinion and recommendation.",
+  "minutes": 40,
+  "color": "coral",
+  "defaultPinyin": false,
+  "goals": [
+    "Distinguish a 观点 from a broader 立场.",
+    "Use 由此可见 for an inference the evidence supports.",
+    "Write a short response that puts a limit on the inference."
+  ],
+  "words": [
+    {
+      "hanzi": "观点",
+      "pinyin": "guān diǎn",
+      "meaning": "view; opinion",
+      "hint": "提出观点",
+      "example": {
+        "zh": "作者提出了应该增加座位的观点。",
+        "en": "The writer argued for adding seats.",
+        "pinyin": "zuò zhě tí chū le yīng gāi zēng jiā zuò wèi de guān diǎn。"
+      }
+    },
+    {
+      "hanzi": "立场",
+      "pinyin": "lì chǎng",
+      "meaning": "stance or position",
+      "hint": "阐明立场",
+      "example": {
+        "zh": "作者在文末阐明了保护公共空间的立场。",
+        "en": "The writer ended by stating a stance in favor of protecting public space.",
+        "pinyin": "zuò zhě zài wén mò chǎn míng le bǎo hù gōng gòng kōng jiān de lì chǎng。"
+      }
+    },
+    {
+      "hanzi": "由此可见",
+      "pinyin": "yóu cǐ kě jiàn",
+      "meaning": "from this it follows; this shows",
+      "hint": "联系证据",
+      "example": {
+        "zh": "晚间进馆人数上升，由此可见该时段有实际需求。",
+        "en": "Evening visits increased, indicating real demand during that time.",
+        "pinyin": "wǎn jiān jìn guǎn rén shù shàng shēng， yóu cǐ kě jiàn gāi shí duàn yǒu shí jì xū qiú。"
+      }
+    },
+    {
+      "hanzi": "评论",
+      "pinyin": "píng lùn",
+      "meaning": "commentary; comment",
+      "hint": "发表短评",
+      "example": {
+        "zh": "校报发表了一篇关于开放时间的评论。",
+        "en": "The school paper published an editorial on opening hours.",
+        "pinyin": "xiào bào fā biǎo le yì piān guān yú kāi fàng shí jiān de píng lùn。"
+      }
+    },
+    {
+      "hanzi": "理由",
+      "pinyin": "lǐ yóu",
+      "meaning": "reason for a position or decision",
+      "hint": "说明理由",
+      "example": {
+        "zh": "提建议时要说明理由。",
+        "en": "Explain your reasons when proposing a change.",
+        "pinyin": "tí jiàn yì shí yào shuō míng lǐ yóu。"
+      }
+    },
+    {
+      "hanzi": "事实",
+      "pinyin": "shì shí",
+      "meaning": "fact",
+      "hint": "可核实的事实",
+      "example": {
+        "zh": "服务台的开门时间是可核实的事实。",
+        "en": "The desk’s opening time is a verifiable fact.",
+        "pinyin": "fú wù tái de kāi mén shí jiān shì kě hé shí de shì shí。"
+      }
+    },
+    {
+      "hanzi": "具体",
+      "pinyin": "jù tǐ",
+      "meaning": "specific; concrete",
+      "hint": "具体安排",
+      "example": {
+        "zh": "社论提出了三项具体安排。",
+        "en": "The editorial proposed three specific arrangements.",
+        "pinyin": "shè lùn tí chū le sān xiàng jù tǐ ān pái。"
+      }
+    },
+    {
+      "hanzi": "限制",
+      "pinyin": "xiàn zhì",
+      "meaning": "limitation; restrict",
+      "hint": "受样本限制",
+      "example": {
+        "zh": "由于受到样本限制，数字不能代表所有人。",
+        "en": "The sample is limited, so the figure cannot stand for everyone.",
+        "pinyin": "yóu yú shòu dào yàng běn xiàn zhì， shù zì bù néng dài biǎo suǒ yǒu rén。"
+      }
+    },
+    {
+      "hanzi": "支持",
+      "pinyin": "zhī chí",
+      "meaning": "support; back up",
+      "hint": "数据支持",
+      "example": {
+        "zh": "现有数据只支持在周五试点。",
+        "en": "The available figures support only a Friday pilot.",
+        "pinyin": "xiàn yǒu shù jù zhī zhī chí zài zhōu wǔ shì diǎn。"
+      }
+    },
+    {
+      "hanzi": "建议",
+      "pinyin": "jiàn yì",
+      "meaning": "propose; suggestion",
+      "hint": "提出建议",
+      "example": {
+        "zh": "作者建议先用两周观察结果。",
+        "en": "The author proposes observing for two weeks first.",
+        "pinyin": "zuò zhě jiàn yì xiān yòng liǎng zhōu guān chá jié guǒ。"
+      }
+    },
+    {
+      "hanzi": "片面",
+      "pinyin": "piàn miàn",
+      "meaning": "one-sided; incomplete",
+      "hint": "片面的判断",
+      "example": {
+        "zh": "只看一次排队情况，可能会作出片面的判断。",
+        "en": "Seeing only one queue can lead to a one-sided judgment.",
+        "pinyin": "zhī kàn yí cì pái duì qíng kuàng， kě néng huì zuò chū piàn miàn de pàn duàn。"
+      }
+    },
+    {
+      "hanzi": "范围",
+      "pinyin": "fàn wéi",
+      "meaning": "scope",
+      "hint": "限定范围",
+      "example": {
+        "zh": "文章把结论的范围限定在本校。",
+        "en": "The article limited its conclusion to this school.",
+        "pinyin": "wén zhāng bǎ jié lùn de fàn wéi xiàn dìng zài běn xiào。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Separate an editorial’s evidence, opinion and recommendation.",
+      "lines": [
+        {
+          "chinese": "这篇评论说应该延长图书馆开放时间。它用的是什么证据？",
+          "english": "This editorial says the library should stay open later. What evidence does it use?",
+          "pinyin": "zhè piān píng lùn shuō yīng gāi yán cháng tú shū guǎn kāi fàng shí jiān。 tā yòng de shì shén me zhèng jù？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "上个月四个星期五，晚间都有读者等在门口。",
+          "english": "On each of last month’s four Fridays, readers were waiting outside in the evening.",
+          "pinyin": "shàng gè yuè sì gè xīng qī wǔ， wǎn jiān dōu yǒu dú zhě děng zài mén kǒu。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "那能不能写由此可见每天晚上都有需求？",
+          "english": "Can we conclude from that that people need it every evening?",
+          "pinyin": "nà néng bu néng xiě yóu cǐ kě jiàn měi tiān wǎn shàng dōu yǒu xū qiú？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "不能。数据只涉及周五，最多说明这个时段值得试行。",
+          "english": "No. The figures cover Fridays only, so at most that slot is worth trying.",
+          "pinyin": "bù néng。 shù jù zhī shè jí zhōu wǔ， zuì duō shuō míng zhè ge shí duàn zhí dé shì xíng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "作者的立场是什么？",
+          "english": "What is the writer’s stance?",
+          "pinyin": "zuò zhě de lì chǎng shì shén me？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "作者希望让上课晚的人也能借书，但试行要有具体范围。",
+          "english": "The writer wants evening students to have access, but the pilot needs a defined scope.",
+          "pinyin": "zuò zhě xī wàng ràng shàng kè wǎn de rén yě néng jiè shū， dàn shì xíng yào yǒu jù tǐ fàn wéi。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Friday is evidence for Friday",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "校报的一篇评论主张让上课较晚的学生有机会借书。作者引用四个星期五的值班记录：图书馆关闭后仍有读者到达。作者据此建议先试行周五延长一小时，而不是马上在所有工作日改变时间。",
+          "english": "A school editorial advocated allowing students in late classes to borrow books. It cited logs from four Fridays showing readers arriving after closing. It proposed trying one extra hour on Fridays first rather than changing the opening time for every weekday.",
+          "pinyin": "xiào bào de yì piān píng lùn zhǔ zhāng ràng shàng kè jiào wǎn de xué shēng yǒu jī huì jiè shū。 zuò zhě yǐn yòng sì gè xīng qī wǔ de zhí bān jì lù： tú shū guǎn guān bì hòu réng yǒu dú zhě dào dá。 zuò zhě jù cǐ jiàn yì xiān shì xíng zhōu wǔ yán cháng yì xiǎo shí， ér bú shì mǎ shàng zài suǒ yǒu gōng zuò rì gǎi biàn shí jiān。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "文章还要求记录试行时段的到访人数，说明四天的资料没有覆盖其他晚间。这样，读者能认出作者支持延长服务的立场，也能看出当前证据只支持一个有限的试点。",
+          "english": "The editorial also called for counting visits during the pilot and explained that the four days did not represent other evenings. Readers can identify the author’s support for extended access and see that the evidence supports only a limited trial.",
+          "pinyin": "wén zhāng hái yāo qiú jì lù shì xíng shí duàn de dào fǎng rén shù， shuō míng sì tiān de zī liào méi yǒu fù gài qí tā wǎn jiān。 zhè yàng， dú zhě néng rèn chū zuò zhě zhī chí yán cháng fú wù de lì chǎng， yě néng kàn chū dāng qián zhèng jù zhī zhī chí yí gè yǒu xiàn de shì diǎn。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l33-g1",
+      "title": "观点 and 立场",
+      "formula": "提出观点 / 表明立场",
+      "summary": "观点 is a particular view or claim. 立场 names a broader position or priority that can inform several claims.",
+      "examples": [
+        {
+          "zh": "作者提出了应该增加座位的观点。",
+          "en": "The writer argued for adding seats.",
+          "pinyin": "zuò zhě tí chū le yīng gāi zēng jiā zuò wèi de guān diǎn。"
+        },
+        {
+          "zh": "作者在文末阐明了保护公共空间的立场。",
+          "en": "The writer ended by stating a stance in favor of protecting public space.",
+          "pinyin": "zuò zhě zài wén mò chǎn míng le bǎo hù gōng gòng kōng jiān de lì chǎng。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l33-g2",
+      "title": "Draw an inference with a stated limit",
+      "formula": "evidence， 由此可见 + limited inference",
+      "summary": "由此可见 introduces a conclusion drawn from what precedes it. Match that conclusion to the days and people the evidence covers.",
+      "examples": [
+        {
+          "zh": "晚间进馆人数上升，由此可见该时段有实际需求。",
+          "en": "Evening visits increased, indicating real demand during that time.",
+          "pinyin": "wǎn jiān jìn guǎn rén shù shàng shēng， yóu cǐ kě jiàn gāi shí duàn yǒu shí jì xū qiú。"
+        },
+        {
+          "zh": "现有数据只支持在周五试点。",
+          "en": "The available figures support only a Friday pilot.",
+          "pinyin": "xiàn yǒu shù jù zhī zhī chí zài zhōu wǔ shì diǎn。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l33-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Available evidence supports trying longer opening only on Friday.",
+      "tokens": [
+        {
+          "zh": "只支持",
+          "pinyin": "zhī zhī chí"
+        },
+        {
+          "zh": "试点",
+          "pinyin": "shì diǎn"
+        },
+        {
+          "zh": "现有数据",
+          "pinyin": "xiàn yǒu shù jù"
+        },
+        {
+          "zh": "在周五",
+          "pinyin": "zài zhōu wǔ"
+        },
+        {
+          "zh": "延长开放。",
+          "pinyin": "yán cháng kāi fàng。"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1,
+        4
+      ],
+      "explanation": "只 limits the conclusion to the tested day."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l33-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Choose a connector introducing a supported conclusion.",
+      "sentenceBefore": "四个周五晚上都有人到达，",
+      "sentenceAfter": "周五时段存在实际需求。",
+      "options": [
+        {
+          "text": "由此可见",
+          "explanation": "It links those Friday observations to a Friday inference."
+        },
+        {
+          "text": "为了",
+          "explanation": "This expresses a purpose."
+        },
+        {
+          "text": "尽管",
+          "explanation": "This would introduce a contrast."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l33-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "Which change does the author actually propose?",
+      "audioText": "先在周五延长开放一小时，其他工作日暂时不变。",
+      "options": [
+        {
+          "text": "每个工作日延长两小时",
+          "explanation": "The speaker says other days stay the same."
+        },
+        {
+          "text": "周五也暂不开放",
+          "explanation": "The trial adds access."
+        },
+        {
+          "text": "只先试行周五延长一小时",
+          "explanation": "The proposal is limited to one day and one hour."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l33-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Evaluate a claim about all weekdays.",
+      "speakerLine": "四个周五都有人等，是否说明整周都要延长？",
+      "options": [
+        {
+          "text": "不，所以周五的记录也完全没用。",
+          "explanation": "The limited result is still useful."
+        },
+        {
+          "text": "只能说周五有需求。其他时间需要补充记录。",
+          "explanation": "It preserves what the evidence does establish."
+        },
+        {
+          "text": "对，四个周五就是整个星期。",
+          "explanation": "The dates are not representative of all weekdays."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short response to the editorial. State the author’s position, cite the Friday evidence and propose a limited trial using 由此可见.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "作者希望让下课较晚的学生也能借书。连续四个周五关门后仍有读者到达，由此可见周五晚上有实际需求。我赞成先试行延长一小时，并记录到访人数；其他工作日是否调整，还要另收集资料。",
+    "checklist": [
+      "Identify the access priority.",
+      "Name the evidence and its scope.",
+      "Give a measurable next step."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l33-q1",
+      "prompt": "What broader position does the writer take?",
+      "options": [
+        {
+          "text": "希望下课晚的学生也有机会借书。",
+          "explanation": "Access for late students motivates the proposal."
+        },
+        {
+          "text": "认为应该取消晚间借书。",
+          "explanation": "The writer supports extending access."
+        },
+        {
+          "text": "要求每所学校照搬同一时间。",
+          "explanation": "The proposal is local and bounded."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l33-q2",
+      "prompt": "Which fact supports the Friday suggestion?",
+      "options": [
+        {
+          "text": "所有来访者都是老师。",
+          "explanation": "The passage does not establish this."
+        },
+        {
+          "text": "每天没有任何人想借书。",
+          "explanation": "The Friday records show demand."
+        },
+        {
+          "text": "关门后仍有读者到达。",
+          "explanation": "The logs showed arrivals after closing."
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "id": "hsk-5-l33-q3",
+      "prompt": "What would the pilot measure?",
+      "options": [
+        {
+          "text": "一年内的所有借阅记录。",
+          "explanation": "The initial trial is narrower."
+        },
+        {
+          "text": "试行时段的到访人数。",
+          "explanation": "This checks use of the extra hour."
+        },
+        {
+          "text": "学校所有班级的考试成绩。",
+          "explanation": "The measure concerns visits."
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

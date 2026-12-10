@@ -93,9 +93,14 @@ import hsk4Lesson17 from '@/content/course/hsk-4/lessons/lesson-17.json';
 import hsk4Lesson18 from '@/content/course/hsk-4/lessons/lesson-18.json';
 import hsk4Lesson19 from '@/content/course/hsk-4/lessons/lesson-19.json';
 import hsk4Lesson20 from '@/content/course/hsk-4/lessons/lesson-20.json';
+import hsk5ManifestData from '@/content/course/hsk-5/manifest.json';
+import hsk6ManifestData from '@/content/course/hsk-6/manifest.json';
+import hsk5LessonData from '@/content/course/hsk-5/lessons';
+import hsk6LessonData from '@/content/course/hsk-6/lessons';
 
 export * from "./chinese-course-types";
 import type { CourseTrackId, CourseUnit, RoadmapLessonEntry, ChineseLesson, CourseTrack } from "./chinese-course-types";
+import { courseTrackIds, isCourseTrackId } from "./chinese-course-types";
 
 export const courseUnits: CourseUnit[] = manifestData.units as CourseUnit[];
 
@@ -188,7 +193,30 @@ export const hsk4Lessons: ChineseLesson[] = ([hsk4Lesson01, hsk4Lesson02, hsk4Le
   })
   .sort((a, b) => a.number - b.number);
 
+export const hsk5Lessons: ChineseLesson[] = hsk5LessonData;
+export const hsk6Lessons: ChineseLesson[] = hsk6LessonData;
+
 export const courseTracks: Record<CourseTrackId, CourseTrack> = {
+  'hsk-5': {
+    id: 'hsk-5', badge: 'MANDARIO HSK 5', title: 'Mandario HSK 5',
+    chineseTitle: '实用汉语 · HSK 5 级',
+    subtitle: 'Read longer texts and choose precise words for everyday and formal situations',
+    syllabusEyebrow: 'HSK 5 SYLLABUS',
+    syllabusHeading: 'Table of Contents',
+    noteTitle: 'Find the right words for the situation.',
+    noteBody: 'Read and listen for context, compare near-synonyms, and practise expressing an argument with specific evidence.',
+    units: hsk5ManifestData.units as CourseUnit[], lessons: hsk5Lessons,
+  },
+  'hsk-6': {
+    id: 'hsk-6', badge: 'MANDARIO HSK 6', title: 'Mandario HSK 6',
+    chineseTitle: '实用汉语 · HSK 6 级',
+    subtitle: 'Interpret complex texts, weigh evidence, and summarize in your own words',
+    syllabusEyebrow: 'HSK 6 SYLLABUS',
+    syllabusHeading: 'Table of Contents',
+    noteTitle: 'Carry the author’s meaning into your own words.',
+    noteBody: 'Work with advanced reading and listening passages, infer what is left unsaid, and practise preserving the main ideas in a concise summary.',
+    units: hsk6ManifestData.units as CourseUnit[], lessons: hsk6Lessons,
+  },
   'hsk-4': {
     id: 'hsk-4', badge: 'MANDARIO HSK 4', title: 'Mandario HSK 4',
     chineseTitle: '实用汉语 · HSK 4 级',
@@ -249,24 +277,12 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
   },
 };
 
-export const courseTrackList: CourseTrack[] = [
-  courseTracks['elementary-1'],
-  courseTracks['hsk-1'],
-  courseTracks['hsk-2'],
-  courseTracks['hsk-3'],
-  courseTracks['hsk-4'],
-];
+export const courseTrackList = courseTrackIds.map(id => courseTracks[id]);
 
-export const allCourseLessons: ChineseLesson[] = [
-  ...chineseLessons,
-  ...hsk1Lessons,
-  ...hsk2Lessons,
-  ...hsk3Lessons,
-  ...hsk4Lessons,
-];
+export const allCourseLessons = courseTrackList.flatMap(track => track.lessons);
 
 export function resolveCourseTrack(raw?: string | null): CourseTrack {
-  return raw === 'hsk-1' || raw === 'hsk-2' || raw === 'hsk-3' || raw === 'hsk-4' ? courseTracks[raw] : courseTracks['elementary-1'];
+  return isCourseTrackId(raw) ? courseTracks[raw] : courseTracks['elementary-1'];
 }
 
 export function findChineseLesson(slug: string): ChineseLesson | undefined {

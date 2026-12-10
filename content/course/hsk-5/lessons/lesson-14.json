@@ -1,0 +1,477 @@
+{
+  "trackId": "hsk-5",
+  "unitNumber": 4,
+  "number": 14,
+  "slug": "hsk5-practice-without-injury",
+  "title": "Practice without injury",
+  "chinese": "练习不能太着急",
+  "pinyin": "liàn xí bù néng tài zháo jí",
+  "subtitle": "Read a coach’s note and propose a practice plan that allows adjustment.",
+  "minutes": 40,
+  "color": "amber",
+  "defaultPinyin": false,
+  "goals": [
+    "Compare 保持 with 坚持.",
+    "Distinguish 防止 from 预防.",
+    "Explain when to slow down and ask for help."
+  ],
+  "words": [
+    {
+      "hanzi": "保持",
+      "pinyin": "bǎo chí",
+      "meaning": "maintain a condition",
+      "hint": "保持平衡",
+      "example": {
+        "zh": "上台阶时要保持平衡。",
+        "en": "Keep your balance when stepping up.",
+        "pinyin": "shàng tái jiē shí yào bǎo chí píng héng。"
+      }
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiān chí",
+      "meaning": "keep doing; persist",
+      "hint": "坚持训练",
+      "example": {
+        "zh": "她选择坚持训练，但缩短了每次的时间。",
+        "en": "She kept training but shortened each session.",
+        "pinyin": "tā xuǎn zé jiān chí xùn liàn， dàn suō duǎn le měi cì de shí jiān。"
+      }
+    },
+    {
+      "hanzi": "防止",
+      "pinyin": "fáng zhǐ",
+      "meaning": "prevent a particular outcome",
+      "hint": "防止滑倒",
+      "example": {
+        "zh": "教练把地板擦干，防止队员滑倒。",
+        "en": "The coach dried the floor to prevent slips.",
+        "pinyin": "jiào liàn bǎ dì bǎn cā gān， fáng zhǐ duì yuán huá dǎo。"
+      }
+    },
+    {
+      "hanzi": "预防",
+      "pinyin": "yù fáng",
+      "meaning": "take preventive action",
+      "hint": "预防受伤",
+      "example": {
+        "zh": "队员在练习前热身，以预防受伤。",
+        "en": "The team warms up before practice to help prevent injuries.",
+        "pinyin": "duì yuán zài liàn xí qián rè shēn， yǐ yù fáng shòu shāng。"
+      }
+    },
+    {
+      "hanzi": "受伤",
+      "pinyin": "shòu shāng",
+      "meaning": "get injured",
+      "hint": "防止受伤",
+      "example": {
+        "zh": "这个动作没练熟时容易受伤。",
+        "en": "This movement can cause injury when you haven’t mastered it.",
+        "pinyin": "zhè ge dòng zuò méi liàn shú shí róng yì shòu shāng。"
+      }
+    },
+    {
+      "hanzi": "姿势",
+      "pinyin": "zī shì",
+      "meaning": "posture; position",
+      "hint": "调整姿势",
+      "example": {
+        "zh": "如果姿势难以保持，先请教练看一看。",
+        "en": "If the position is hard to hold, ask the coach to look first.",
+        "pinyin": "rú guǒ zī shì nán yǐ bǎo chí， xiān qǐng jiào liàn kàn yi kàn。"
+      }
+    },
+    {
+      "hanzi": "力量",
+      "pinyin": "lì liàng",
+      "meaning": "strength",
+      "hint": "练习力量",
+      "example": {
+        "zh": "这项练习主要用来改善腿部力量。",
+        "en": "This exercise mainly builds leg strength.",
+        "pinyin": "zhè xiàng liàn xí zhǔ yào yòng lái gǎi shàn tuǐ bù lì liàng。"
+      }
+    },
+    {
+      "hanzi": "逐渐",
+      "pinyin": "zhú jiàn",
+      "meaning": "gradually",
+      "hint": "逐渐增加",
+      "example": {
+        "zh": "大家熟悉动作之后再逐渐增加难度。",
+        "en": "Increase difficulty gradually after everyone knows the movement.",
+        "pinyin": "dà jiā shú xī dòng zuò zhī hòu zài zhú jiàn zēng jiā nán dù。"
+      }
+    },
+    {
+      "hanzi": "强度",
+      "pinyin": "qiáng dù",
+      "meaning": "intensity",
+      "hint": "降低强度",
+      "example": {
+        "zh": "刚回来参加训练时可以先降低强度。",
+        "en": "When returning to training, start at a lower intensity.",
+        "pinyin": "gāng huí lái cān jiā xùn liàn shí kě yǐ xiān jiàng dī qiáng dù。"
+      }
+    },
+    {
+      "hanzi": "反复",
+      "pinyin": "fǎn fù",
+      "meaning": "repeatedly",
+      "hint": "反复练习",
+      "example": {
+        "zh": "大家反复练习转身的动作。",
+        "en": "The group practiced the turn repeatedly.",
+        "pinyin": "dà jiā fǎn fù liàn xí zhuǎn shēn de dòng zuò。"
+      }
+    },
+    {
+      "hanzi": "及时",
+      "pinyin": "jí shí",
+      "meaning": "promptly",
+      "hint": "及时报告",
+      "example": {
+        "zh": "练习中如果觉得不舒服，要及时告诉带队老师。",
+        "en": "If you feel unwell during practice, tell the instructor promptly.",
+        "pinyin": "liàn xí zhōng rú guǒ jué de bù shū fú， yào jí shí gào sù dài duì lǎo shī。"
+      }
+    },
+    {
+      "hanzi": "适应",
+      "pinyin": "shì yìng",
+      "meaning": "adapt to",
+      "hint": "适应节奏",
+      "example": {
+        "zh": "她需要一点时间适应新的节奏。",
+        "en": "She needs some time to get used to the new pace.",
+        "pinyin": "tā xū yào yì diǎn shí jiān shì yìng xīn de jié zòu。"
+      }
+    }
+  ],
+  "dialogue": [],
+  "texts": [
+    {
+      "title": "Conversation",
+      "setting": "Read a coach’s note and propose a practice plan that allows adjustment.",
+      "lines": [
+        {
+          "chinese": "别人已经练到第三组了，我是不是也该马上跟上？",
+          "english": "Everyone else is on the third set. Should I catch up right away?",
+          "pinyin": "bié rén yǐ jīng liàn dào dì sān zǔ le， wǒ shì bu shì yě gāi mǎ shàng gēn shàng？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "先看你能不能保持正确的姿势，不必追求同样的数量。",
+          "english": "See first whether you can hold the posture. You do not need to match their numbers.",
+          "pinyin": "xiān kàn nǐ néng bu néng bǎo chí zhèng què de zī shì， bú bì zhuī qiú tóng yàng de shù liàng。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "我到最后几次就很难保持平衡。",
+          "english": "I struggle to keep my balance during the last few repetitions.",
+          "pinyin": "wǒ dào zuì hòu jǐ cì jiù hěn nán bǎo chí píng héng。",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "那就先缩短练习时间。动作稳定了，再逐渐增加。",
+          "english": "Shorten the practice for now. Increase it gradually once the movement is steady.",
+          "pinyin": "nà jiù xiān suō duǎn liàn xí shí jiān。 dòng zuò wěn dìng le， zài zhú jiàn zēng jiā。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        },
+        {
+          "chinese": "如果膝盖开始疼呢？",
+          "english": "What if my knee starts hurting?",
+          "pinyin": "rú guǒ xī gài kāi shǐ téng ne？",
+          "speaker": "Lin An"
+        },
+        {
+          "chinese": "停止当前动作，及时告诉带队老师。",
+          "english": "Stop the movement and tell the instructor promptly.",
+          "pinyin": "tíng zhǐ dāng qián dòng zuò， jí shí gào sù dài duì lǎo shī。",
+          "speaker": "You",
+          "isLearnerTurn": true
+        }
+      ]
+    },
+    {
+      "title": "Progress measured by control",
+      "setting": "Read for the decision and the details behind it.",
+      "lines": [
+        {
+          "chinese": "舞蹈组原来给每个人规定同样的练习次数。复训第一周，有几个人为了完成次数，最后的动作已经不稳，却没有停下来。教练发现，单凭数量难以判断大家的恢复情况。",
+          "english": "The dance group used to assign everyone the same number of repetitions. During the first week back, several people continued to reach the number even when their movements grew unsteady. The coach realized that a count alone was a poor guide to recovery.",
+          "pinyin": "wǔ dǎo zǔ yuán lái gěi měi gè rén guī dìng tóng yàng de liàn xí cì shù。 fù xùn dì yī zhōu， yǒu jǐ gè rén wéi le wán chéng cì shù， zuì hòu de dòng zuò yǐ jīng bù wěn， què méi yǒu tíng xià lái。 jiào liàn fā xiàn， dān píng shù liàng nán yǐ pàn duàn dà jiā de huī fù qíng kuàng。",
+          "speaker": "Narrator"
+        },
+        {
+          "chinese": "她改为先观察动作能否保持稳定，再决定什么时候增加次数；如果有人不舒服，则停止当前动作并报告，而不是继续追赶同伴。新的安排仍保留定期练习，只是允许每个人根据状态调整。",
+          "english": "She first observed whether dancers could move steadily before increasing repetitions. Anyone who felt unwell had to stop the movement and report it instead of chasing the group. Regular practice continued, with room for individual adjustments.",
+          "pinyin": "tā gǎi wéi xiān guān chá dòng zuò néng fǒu bǎo chí wěn dìng， zài jué dìng shén me shí hòu zēng jiā cì shù； rú guǒ yǒu rén bù shū fú， zé tíng zhǐ dāng qián dòng zuò bìng bào gào， ér bú shì jì xù zhuī gǎn tóng bàn。 xīn de ān pái réng bǎo liú dìng qī liàn xí， zhǐ shì yǔn xǔ měi gè rén gēn jù zhuàng tài tiáo zhěng。",
+          "speaker": "Narrator"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hsk-5-l14-g1",
+      "title": "保持 and 坚持",
+      "formula": "保持 + state / 坚持 + activity",
+      "summary": "保持 asks whether a condition remains stable. 坚持 emphasizes continuing an activity over time. You can keep practicing while changing how much you do.",
+      "examples": [
+        {
+          "zh": "上台阶时要保持平衡。",
+          "en": "Keep your balance when stepping up.",
+          "pinyin": "shàng tái jiē shí yào bǎo chí píng héng。"
+        },
+        {
+          "zh": "她选择坚持训练，但缩短了每次的时间。",
+          "en": "She kept training but shortened each session.",
+          "pinyin": "tā xuǎn zé jiān chí xùn liàn， dàn suō duǎn le měi cì de shí jiān。"
+        }
+      ]
+    },
+    {
+      "id": "hsk-5-l14-g2",
+      "title": "防止 and 预防",
+      "formula": "防止 + unwanted result / 预防 + likely problem",
+      "summary": "防止 can target a specific unwanted event. 预防 often describes preventive preparation against an anticipated problem.",
+      "examples": [
+        {
+          "zh": "教练把地板擦干，防止队员滑倒。",
+          "en": "The coach dried the floor to prevent slips.",
+          "pinyin": "jiào liàn bǎ dì bǎn cā gān， fáng zhǐ duì yuán huá dǎo。"
+        },
+        {
+          "zh": "队员在练习前热身，以预防受伤。",
+          "en": "The team warms up before practice to help prevent injuries.",
+          "pinyin": "duì yuán zài liàn xí qián rè shēn， yǐ yù fáng shòu shāng。"
+        }
+      ]
+    }
+  ],
+  "builders": [
+    {
+      "id": "hsk-5-l14-b1",
+      "prompt": "Put the sentence in order.",
+      "english": "Increase the difficulty gradually after the group knows the movement.",
+      "tokens": [
+        {
+          "zh": "再",
+          "pinyin": "zài"
+        },
+        {
+          "zh": "增加难度。",
+          "pinyin": "zēng jiā nán dù。"
+        },
+        {
+          "zh": "大家熟悉动作之后，",
+          "pinyin": "dà jiā shú xī dòng zuò zhī hòu，"
+        },
+        {
+          "zh": "逐渐",
+          "pinyin": "zhú jiàn"
+        }
+      ],
+      "answerOrder": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "explanation": "再 places the increase after the stated condition."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hsk-5-l14-ex1",
+      "kind": "fill-blank",
+      "badge": "Word choice",
+      "prompt": "Describe maintaining balance during the movement.",
+      "sentenceBefore": "先放慢速度，看看能不能",
+      "sentenceAfter": "平衡。",
+      "options": [
+        {
+          "text": "预防",
+          "explanation": "Balance is a desired state, not a hazard."
+        },
+        {
+          "text": "保持",
+          "explanation": "Balance is the state to maintain."
+        },
+        {
+          "text": "坚持",
+          "explanation": "坚持 is used to persist with an activity."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l14-ex2",
+      "kind": "listening",
+      "badge": "Listen for detail",
+      "prompt": "When should learners increase the repetitions?",
+      "audioText": "先看最后几次动作是否稳定，稳定以后再增加次数。",
+      "options": [
+        {
+          "text": "动作稳定以后",
+          "explanation": "The recording gives stability as the condition."
+        },
+        {
+          "text": "看到别人加练时",
+          "explanation": "Other learners’ pace is not the measure."
+        },
+        {
+          "text": "感觉不舒服时",
+          "explanation": "Discomfort calls for stopping and reporting."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l14-ex3",
+      "kind": "dialogue-reply",
+      "badge": "Choose a reply",
+      "prompt": "Respond to unsteady form without abandoning regular practice.",
+      "speakerLine": "最后几次站不稳，是不是再坚持做完一组？",
+      "options": [
+        {
+          "text": "每个人都必须做完同样的次数。",
+          "explanation": "Numbers alone do not capture readiness."
+        },
+        {
+          "text": "以后完全不用再练习。",
+          "explanation": "The plan can retain shorter practice."
+        },
+        {
+          "text": "先停一下，少做几次，请老师检查姿势。",
+          "explanation": "It bases the next step on stability and feedback."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short practice plan for returning to a dance group. Give a criterion for increasing repetitions and explain when to ask the coach for help.",
+    "expectation": "Aim for 65–105 Chinese characters.",
+    "model": "复训第一周我先缩短每次练习的时间，请教练观察我能不能保持平衡。动作稳定后，再逐渐增加次数。如果最后几次已经站不稳，就先降低强度；如果感觉不舒服，马上停下并告诉教练。",
+    "checklist": [
+      "Start with an adjustable workload.",
+      "Give a reason to increase or reduce the workload.",
+      "State when to seek help."
+    ]
+  },
+  "steps": [
+    {
+      "id": "words",
+      "kind": "words",
+      "title": "Words in context",
+      "eyebrow": "Vocabulary",
+      "intro": "Read the examples and listen to the words in context."
+    },
+    {
+      "id": "grammar",
+      "kind": "grammar",
+      "title": "Meaning and usage",
+      "eyebrow": "Language focus",
+      "intro": "Compare the examples and notice what each expression contributes."
+    },
+    {
+      "id": "dialogue",
+      "kind": "dialogue",
+      "title": "Read and listen",
+      "eyebrow": "Texts",
+      "intro": "Listen for the speaker’s purpose, then read the text for the details."
+    },
+    {
+      "id": "builder",
+      "kind": "builder",
+      "title": "Build the sentence",
+      "eyebrow": "Sentence structure",
+      "intro": "Put each sentence together and check how the ideas connect."
+    },
+    {
+      "id": "exercises",
+      "kind": "exercises",
+      "title": "Apply what you learned",
+      "eyebrow": "Practice",
+      "intro": "Use the context to decide which answer fits."
+    },
+    {
+      "id": "writing",
+      "kind": "writing",
+      "title": "Write your own response",
+      "eyebrow": "Writing",
+      "intro": "Complete the task and compare your draft with the model."
+    },
+    {
+      "id": "challenge",
+      "kind": "challenge",
+      "title": "Lesson checkpoint",
+      "eyebrow": "Review",
+      "intro": "Check your understanding of the words and ideas in this lesson."
+    }
+  ],
+  "questions": [
+    {
+      "id": "hsk-5-l14-q1",
+      "prompt": "What did the coach find was an unreliable measure by itself?",
+      "options": [
+        {
+          "text": "大家报告的不适。",
+          "explanation": "Reporting remained important."
+        },
+        {
+          "text": "动作的次数。",
+          "explanation": "It did not indicate whether movement stayed steady."
+        },
+        {
+          "text": "动作是否保持稳定。",
+          "explanation": "Stability helped assess readiness."
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "id": "hsk-5-l14-q2",
+      "prompt": "What did the new arrangement keep?",
+      "options": [
+        {
+          "text": "定期练习。",
+          "explanation": "It kept the schedule while allowing individual adjustment."
+        },
+        {
+          "text": "每次的固定次数。",
+          "explanation": "Repetitions can now vary."
+        },
+        {
+          "text": "继续追赶别人的做法。",
+          "explanation": "The revised approach rejects that."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "id": "hsk-5-l14-q3",
+      "prompt": "What should a participant do when uncomfortable?",
+      "options": [
+        {
+          "text": "立刻提高强度。",
+          "explanation": "That conflicts with the guidance."
+        },
+        {
+          "text": "先完成全部规定次数。",
+          "explanation": "They are asked to stop."
+        },
+        {
+          "text": "停下当前动作并报告。",
+          "explanation": "The passage states this explicitly."
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}
