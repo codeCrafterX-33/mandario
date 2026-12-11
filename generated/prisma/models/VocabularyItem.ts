@@ -55,6 +55,7 @@ export type VocabularyItemMinAggregateOutputType = {
   orderIndex: number | null
   createdAt: Date | null
   updatedAt: Date | null
+  archivedAt: Date | null
 }
 
 export type VocabularyItemMaxAggregateOutputType = {
@@ -74,6 +75,7 @@ export type VocabularyItemMaxAggregateOutputType = {
   orderIndex: number | null
   createdAt: Date | null
   updatedAt: Date | null
+  archivedAt: Date | null
 }
 
 export type VocabularyItemCountAggregateOutputType = {
@@ -93,6 +95,7 @@ export type VocabularyItemCountAggregateOutputType = {
   orderIndex: number
   createdAt: number
   updatedAt: number
+  archivedAt: number
   _all: number
 }
 
@@ -126,6 +129,7 @@ export type VocabularyItemMinAggregateInputType = {
   orderIndex?: true
   createdAt?: true
   updatedAt?: true
+  archivedAt?: true
 }
 
 export type VocabularyItemMaxAggregateInputType = {
@@ -145,6 +149,7 @@ export type VocabularyItemMaxAggregateInputType = {
   orderIndex?: true
   createdAt?: true
   updatedAt?: true
+  archivedAt?: true
 }
 
 export type VocabularyItemCountAggregateInputType = {
@@ -164,6 +169,7 @@ export type VocabularyItemCountAggregateInputType = {
   orderIndex?: true
   createdAt?: true
   updatedAt?: true
+  archivedAt?: true
   _all?: true
 }
 
@@ -270,6 +276,7 @@ export type VocabularyItemGroupByOutputType = {
   orderIndex: number
   createdAt: Date
   updatedAt: Date
+  archivedAt: Date | null
   _count: VocabularyItemCountAggregateOutputType | null
   _avg: VocabularyItemAvgAggregateOutputType | null
   _sum: VocabularyItemSumAggregateOutputType | null
@@ -312,6 +319,8 @@ export type VocabularyItemWhereInput = {
   orderIndex?: Prisma.IntFilter<"VocabularyItem"> | number
   createdAt?: Prisma.DateTimeFilter<"VocabularyItem"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"VocabularyItem"> | Date | string
+  archivedAt?: Prisma.DateTimeNullableFilter<"VocabularyItem"> | Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptListRelationFilter
   progress?: Prisma.VocabularyProgressListRelationFilter
 }
 
@@ -332,6 +341,8 @@ export type VocabularyItemOrderByWithRelationInput = {
   orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  archivedAt?: Prisma.SortOrderInput | Prisma.SortOrder
+  reviewReceipts?: Prisma.VocabularyReviewReceiptOrderByRelationAggregateInput
   progress?: Prisma.VocabularyProgressOrderByRelationAggregateInput
 }
 
@@ -355,6 +366,8 @@ export type VocabularyItemWhereUniqueInput = Prisma.AtLeast<{
   orderIndex?: Prisma.IntFilter<"VocabularyItem"> | number
   createdAt?: Prisma.DateTimeFilter<"VocabularyItem"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"VocabularyItem"> | Date | string
+  archivedAt?: Prisma.DateTimeNullableFilter<"VocabularyItem"> | Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptListRelationFilter
   progress?: Prisma.VocabularyProgressListRelationFilter
 }, "id">
 
@@ -375,6 +388,7 @@ export type VocabularyItemOrderByWithAggregationInput = {
   orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  archivedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   _count?: Prisma.VocabularyItemCountOrderByAggregateInput
   _avg?: Prisma.VocabularyItemAvgOrderByAggregateInput
   _max?: Prisma.VocabularyItemMaxOrderByAggregateInput
@@ -402,6 +416,7 @@ export type VocabularyItemScalarWhereWithAggregatesInput = {
   orderIndex?: Prisma.IntWithAggregatesFilter<"VocabularyItem"> | number
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"VocabularyItem"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"VocabularyItem"> | Date | string
+  archivedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"VocabularyItem"> | Date | string | null
 }
 
 export type VocabularyItemCreateInput = {
@@ -421,6 +436,8 @@ export type VocabularyItemCreateInput = {
   orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
+  archivedAt?: Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptCreateNestedManyWithoutVocabularyInput
   progress?: Prisma.VocabularyProgressCreateNestedManyWithoutVocabularyInput
 }
 
@@ -441,6 +458,8 @@ export type VocabularyItemUncheckedCreateInput = {
   orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
+  archivedAt?: Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptUncheckedCreateNestedManyWithoutVocabularyInput
   progress?: Prisma.VocabularyProgressUncheckedCreateNestedManyWithoutVocabularyInput
 }
 
@@ -461,6 +480,8 @@ export type VocabularyItemUpdateInput = {
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  archivedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptUpdateManyWithoutVocabularyNestedInput
   progress?: Prisma.VocabularyProgressUpdateManyWithoutVocabularyNestedInput
 }
 
@@ -481,6 +502,8 @@ export type VocabularyItemUncheckedUpdateInput = {
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  archivedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptUncheckedUpdateManyWithoutVocabularyNestedInput
   progress?: Prisma.VocabularyProgressUncheckedUpdateManyWithoutVocabularyNestedInput
 }
 
@@ -501,6 +524,7 @@ export type VocabularyItemCreateManyInput = {
   orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
+  archivedAt?: Date | string | null
 }
 
 export type VocabularyItemUpdateManyMutationInput = {
@@ -520,6 +544,7 @@ export type VocabularyItemUpdateManyMutationInput = {
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  archivedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
 }
 
 export type VocabularyItemUncheckedUpdateManyInput = {
@@ -539,6 +564,7 @@ export type VocabularyItemUncheckedUpdateManyInput = {
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  archivedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
 }
 
 export type VocabularyItemCountOrderByAggregateInput = {
@@ -558,6 +584,7 @@ export type VocabularyItemCountOrderByAggregateInput = {
   orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  archivedAt?: Prisma.SortOrder
 }
 
 export type VocabularyItemAvgOrderByAggregateInput = {
@@ -583,6 +610,7 @@ export type VocabularyItemMaxOrderByAggregateInput = {
   orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  archivedAt?: Prisma.SortOrder
 }
 
 export type VocabularyItemMinOrderByAggregateInput = {
@@ -602,6 +630,7 @@ export type VocabularyItemMinOrderByAggregateInput = {
   orderIndex?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  archivedAt?: Prisma.SortOrder
 }
 
 export type VocabularyItemSumOrderByAggregateInput = {
@@ -613,6 +642,20 @@ export type VocabularyItemSumOrderByAggregateInput = {
 export type VocabularyItemScalarRelationFilter = {
   is?: Prisma.VocabularyItemWhereInput
   isNot?: Prisma.VocabularyItemWhereInput
+}
+
+export type VocabularyItemCreateNestedOneWithoutReviewReceiptsInput = {
+  create?: Prisma.XOR<Prisma.VocabularyItemCreateWithoutReviewReceiptsInput, Prisma.VocabularyItemUncheckedCreateWithoutReviewReceiptsInput>
+  connectOrCreate?: Prisma.VocabularyItemCreateOrConnectWithoutReviewReceiptsInput
+  connect?: Prisma.VocabularyItemWhereUniqueInput
+}
+
+export type VocabularyItemUpdateOneRequiredWithoutReviewReceiptsNestedInput = {
+  create?: Prisma.XOR<Prisma.VocabularyItemCreateWithoutReviewReceiptsInput, Prisma.VocabularyItemUncheckedCreateWithoutReviewReceiptsInput>
+  connectOrCreate?: Prisma.VocabularyItemCreateOrConnectWithoutReviewReceiptsInput
+  upsert?: Prisma.VocabularyItemUpsertWithoutReviewReceiptsInput
+  connect?: Prisma.VocabularyItemWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.VocabularyItemUpdateToOneWithWhereWithoutReviewReceiptsInput, Prisma.VocabularyItemUpdateWithoutReviewReceiptsInput>, Prisma.VocabularyItemUncheckedUpdateWithoutReviewReceiptsInput>
 }
 
 export type VocabularyItemCreateNestedOneWithoutProgressInput = {
@@ -627,6 +670,106 @@ export type VocabularyItemUpdateOneRequiredWithoutProgressNestedInput = {
   upsert?: Prisma.VocabularyItemUpsertWithoutProgressInput
   connect?: Prisma.VocabularyItemWhereUniqueInput
   update?: Prisma.XOR<Prisma.XOR<Prisma.VocabularyItemUpdateToOneWithWhereWithoutProgressInput, Prisma.VocabularyItemUpdateWithoutProgressInput>, Prisma.VocabularyItemUncheckedUpdateWithoutProgressInput>
+}
+
+export type VocabularyItemCreateWithoutReviewReceiptsInput = {
+  id?: string
+  hskLevel: number
+  hanzi: string
+  pinyin: string
+  english: string
+  partOfSpeech?: string | null
+  exampleHanzi?: string | null
+  examplePinyin?: string | null
+  exampleEnglish?: string | null
+  audioUrl?: string | null
+  trackId?: string | null
+  lessonNumber?: number | null
+  lessonSlug?: string | null
+  orderIndex?: number
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  archivedAt?: Date | string | null
+  progress?: Prisma.VocabularyProgressCreateNestedManyWithoutVocabularyInput
+}
+
+export type VocabularyItemUncheckedCreateWithoutReviewReceiptsInput = {
+  id?: string
+  hskLevel: number
+  hanzi: string
+  pinyin: string
+  english: string
+  partOfSpeech?: string | null
+  exampleHanzi?: string | null
+  examplePinyin?: string | null
+  exampleEnglish?: string | null
+  audioUrl?: string | null
+  trackId?: string | null
+  lessonNumber?: number | null
+  lessonSlug?: string | null
+  orderIndex?: number
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  archivedAt?: Date | string | null
+  progress?: Prisma.VocabularyProgressUncheckedCreateNestedManyWithoutVocabularyInput
+}
+
+export type VocabularyItemCreateOrConnectWithoutReviewReceiptsInput = {
+  where: Prisma.VocabularyItemWhereUniqueInput
+  create: Prisma.XOR<Prisma.VocabularyItemCreateWithoutReviewReceiptsInput, Prisma.VocabularyItemUncheckedCreateWithoutReviewReceiptsInput>
+}
+
+export type VocabularyItemUpsertWithoutReviewReceiptsInput = {
+  update: Prisma.XOR<Prisma.VocabularyItemUpdateWithoutReviewReceiptsInput, Prisma.VocabularyItemUncheckedUpdateWithoutReviewReceiptsInput>
+  create: Prisma.XOR<Prisma.VocabularyItemCreateWithoutReviewReceiptsInput, Prisma.VocabularyItemUncheckedCreateWithoutReviewReceiptsInput>
+  where?: Prisma.VocabularyItemWhereInput
+}
+
+export type VocabularyItemUpdateToOneWithWhereWithoutReviewReceiptsInput = {
+  where?: Prisma.VocabularyItemWhereInput
+  data: Prisma.XOR<Prisma.VocabularyItemUpdateWithoutReviewReceiptsInput, Prisma.VocabularyItemUncheckedUpdateWithoutReviewReceiptsInput>
+}
+
+export type VocabularyItemUpdateWithoutReviewReceiptsInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  hskLevel?: Prisma.IntFieldUpdateOperationsInput | number
+  hanzi?: Prisma.StringFieldUpdateOperationsInput | string
+  pinyin?: Prisma.StringFieldUpdateOperationsInput | string
+  english?: Prisma.StringFieldUpdateOperationsInput | string
+  partOfSpeech?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  exampleHanzi?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  examplePinyin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  exampleEnglish?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  audioUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  trackId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lessonNumber?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lessonSlug?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  archivedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  progress?: Prisma.VocabularyProgressUpdateManyWithoutVocabularyNestedInput
+}
+
+export type VocabularyItemUncheckedUpdateWithoutReviewReceiptsInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  hskLevel?: Prisma.IntFieldUpdateOperationsInput | number
+  hanzi?: Prisma.StringFieldUpdateOperationsInput | string
+  pinyin?: Prisma.StringFieldUpdateOperationsInput | string
+  english?: Prisma.StringFieldUpdateOperationsInput | string
+  partOfSpeech?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  exampleHanzi?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  examplePinyin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  exampleEnglish?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  audioUrl?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  trackId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lessonNumber?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lessonSlug?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  archivedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  progress?: Prisma.VocabularyProgressUncheckedUpdateManyWithoutVocabularyNestedInput
 }
 
 export type VocabularyItemCreateWithoutProgressInput = {
@@ -646,6 +789,8 @@ export type VocabularyItemCreateWithoutProgressInput = {
   orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
+  archivedAt?: Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptCreateNestedManyWithoutVocabularyInput
 }
 
 export type VocabularyItemUncheckedCreateWithoutProgressInput = {
@@ -665,6 +810,8 @@ export type VocabularyItemUncheckedCreateWithoutProgressInput = {
   orderIndex?: number
   createdAt?: Date | string
   updatedAt?: Date | string
+  archivedAt?: Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptUncheckedCreateNestedManyWithoutVocabularyInput
 }
 
 export type VocabularyItemCreateOrConnectWithoutProgressInput = {
@@ -700,6 +847,8 @@ export type VocabularyItemUpdateWithoutProgressInput = {
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  archivedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptUpdateManyWithoutVocabularyNestedInput
 }
 
 export type VocabularyItemUncheckedUpdateWithoutProgressInput = {
@@ -719,6 +868,8 @@ export type VocabularyItemUncheckedUpdateWithoutProgressInput = {
   orderIndex?: Prisma.IntFieldUpdateOperationsInput | number
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  archivedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  reviewReceipts?: Prisma.VocabularyReviewReceiptUncheckedUpdateManyWithoutVocabularyNestedInput
 }
 
 
@@ -727,10 +878,12 @@ export type VocabularyItemUncheckedUpdateWithoutProgressInput = {
  */
 
 export type VocabularyItemCountOutputType = {
+  reviewReceipts: number
   progress: number
 }
 
 export type VocabularyItemCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  reviewReceipts?: boolean | VocabularyItemCountOutputTypeCountReviewReceiptsArgs
   progress?: boolean | VocabularyItemCountOutputTypeCountProgressArgs
 }
 
@@ -742,6 +895,13 @@ export type VocabularyItemCountOutputTypeDefaultArgs<ExtArgs extends runtime.Typ
    * Select specific fields to fetch from the VocabularyItemCountOutputType
    */
   select?: Prisma.VocabularyItemCountOutputTypeSelect<ExtArgs> | null
+}
+
+/**
+ * VocabularyItemCountOutputType without action
+ */
+export type VocabularyItemCountOutputTypeCountReviewReceiptsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.VocabularyReviewReceiptWhereInput
 }
 
 /**
@@ -769,6 +929,8 @@ export type VocabularyItemSelect<ExtArgs extends runtime.Types.Extensions.Intern
   orderIndex?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  archivedAt?: boolean
+  reviewReceipts?: boolean | Prisma.VocabularyItem$reviewReceiptsArgs<ExtArgs>
   progress?: boolean | Prisma.VocabularyItem$progressArgs<ExtArgs>
   _count?: boolean | Prisma.VocabularyItemCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["vocabularyItem"]>
@@ -790,6 +952,7 @@ export type VocabularyItemSelectCreateManyAndReturn<ExtArgs extends runtime.Type
   orderIndex?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  archivedAt?: boolean
 }, ExtArgs["result"]["vocabularyItem"]>
 
 export type VocabularyItemSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -809,6 +972,7 @@ export type VocabularyItemSelectUpdateManyAndReturn<ExtArgs extends runtime.Type
   orderIndex?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  archivedAt?: boolean
 }, ExtArgs["result"]["vocabularyItem"]>
 
 export type VocabularyItemSelectScalar = {
@@ -828,10 +992,12 @@ export type VocabularyItemSelectScalar = {
   orderIndex?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  archivedAt?: boolean
 }
 
-export type VocabularyItemOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "hskLevel" | "hanzi" | "pinyin" | "english" | "partOfSpeech" | "exampleHanzi" | "examplePinyin" | "exampleEnglish" | "audioUrl" | "trackId" | "lessonNumber" | "lessonSlug" | "orderIndex" | "createdAt" | "updatedAt", ExtArgs["result"]["vocabularyItem"]>
+export type VocabularyItemOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "hskLevel" | "hanzi" | "pinyin" | "english" | "partOfSpeech" | "exampleHanzi" | "examplePinyin" | "exampleEnglish" | "audioUrl" | "trackId" | "lessonNumber" | "lessonSlug" | "orderIndex" | "createdAt" | "updatedAt" | "archivedAt", ExtArgs["result"]["vocabularyItem"]>
 export type VocabularyItemInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  reviewReceipts?: boolean | Prisma.VocabularyItem$reviewReceiptsArgs<ExtArgs>
   progress?: boolean | Prisma.VocabularyItem$progressArgs<ExtArgs>
   _count?: boolean | Prisma.VocabularyItemCountOutputTypeDefaultArgs<ExtArgs>
 }
@@ -841,6 +1007,7 @@ export type VocabularyItemIncludeUpdateManyAndReturn<ExtArgs extends runtime.Typ
 export type $VocabularyItemPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "VocabularyItem"
   objects: {
+    reviewReceipts: Prisma.$VocabularyReviewReceiptPayload<ExtArgs>[]
     progress: Prisma.$VocabularyProgressPayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
@@ -860,6 +1027,7 @@ export type $VocabularyItemPayload<ExtArgs extends runtime.Types.Extensions.Inte
     orderIndex: number
     createdAt: Date
     updatedAt: Date
+    archivedAt: Date | null
   }, ExtArgs["result"]["vocabularyItem"]>
   composites: {}
 }
@@ -1254,6 +1422,7 @@ readonly fields: VocabularyItemFieldRefs;
  */
 export interface Prisma__VocabularyItemClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
+  reviewReceipts<T extends Prisma.VocabularyItem$reviewReceiptsArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.VocabularyItem$reviewReceiptsArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$VocabularyReviewReceiptPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   progress<T extends Prisma.VocabularyItem$progressArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.VocabularyItem$progressArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$VocabularyProgressPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
@@ -1300,6 +1469,7 @@ export interface VocabularyItemFieldRefs {
   readonly orderIndex: Prisma.FieldRef<"VocabularyItem", 'Int'>
   readonly createdAt: Prisma.FieldRef<"VocabularyItem", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"VocabularyItem", 'DateTime'>
+  readonly archivedAt: Prisma.FieldRef<"VocabularyItem", 'DateTime'>
 }
     
 
@@ -1690,6 +1860,30 @@ export type VocabularyItemDeleteManyArgs<ExtArgs extends runtime.Types.Extension
    * Limit how many VocabularyItems to delete.
    */
   limit?: number
+}
+
+/**
+ * VocabularyItem.reviewReceipts
+ */
+export type VocabularyItem$reviewReceiptsArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the VocabularyReviewReceipt
+   */
+  select?: Prisma.VocabularyReviewReceiptSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the VocabularyReviewReceipt
+   */
+  omit?: Prisma.VocabularyReviewReceiptOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.VocabularyReviewReceiptInclude<ExtArgs> | null
+  where?: Prisma.VocabularyReviewReceiptWhereInput
+  orderBy?: Prisma.VocabularyReviewReceiptOrderByWithRelationInput | Prisma.VocabularyReviewReceiptOrderByWithRelationInput[]
+  cursor?: Prisma.VocabularyReviewReceiptWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.VocabularyReviewReceiptScalarFieldEnum | Prisma.VocabularyReviewReceiptScalarFieldEnum[]
 }
 
 /**

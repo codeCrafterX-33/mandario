@@ -102,6 +102,11 @@ export type ExamAttempt = Prisma.ExamAttemptModel
  */
 export type VocabularyItem = Prisma.VocabularyItemModel
 /**
+ * Model VocabularyReviewReceipt
+ * 
+ */
+export type VocabularyReviewReceipt = Prisma.VocabularyReviewReceiptModel
+/**
  * Model VocabularyProgress
  * 
  */

@@ -409,6 +409,7 @@ export const ModelName = {
   Question: 'Question',
   ExamAttempt: 'ExamAttempt',
   VocabularyItem: 'VocabularyItem',
+  VocabularyReviewReceipt: 'VocabularyReviewReceipt',
   VocabularyProgress: 'VocabularyProgress',
   PageView: 'PageView',
   AuditLog: 'AuditLog',
@@ -436,7 +437,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseLessonRevision" | "courseAudio" | "learningGoal" | "listeningAttempt"
+    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyReviewReceipt" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseLessonRevision" | "courseAudio" | "learningGoal" | "listeningAttempt"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -1325,6 +1326,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.VocabularyItemCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.VocabularyItemCountAggregateOutputType> | number
+        }
+      }
+    }
+    VocabularyReviewReceipt: {
+      payload: Prisma.$VocabularyReviewReceiptPayload<ExtArgs>
+      fields: Prisma.VocabularyReviewReceiptFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.VocabularyReviewReceiptFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.VocabularyReviewReceiptFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        findFirst: {
+          args: Prisma.VocabularyReviewReceiptFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.VocabularyReviewReceiptFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        findMany: {
+          args: Prisma.VocabularyReviewReceiptFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>[]
+        }
+        create: {
+          args: Prisma.VocabularyReviewReceiptCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        createMany: {
+          args: Prisma.VocabularyReviewReceiptCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.VocabularyReviewReceiptCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>[]
+        }
+        delete: {
+          args: Prisma.VocabularyReviewReceiptDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        update: {
+          args: Prisma.VocabularyReviewReceiptUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        deleteMany: {
+          args: Prisma.VocabularyReviewReceiptDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.VocabularyReviewReceiptUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.VocabularyReviewReceiptUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>[]
+        }
+        upsert: {
+          args: Prisma.VocabularyReviewReceiptUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        aggregate: {
+          args: Prisma.VocabularyReviewReceiptAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateVocabularyReviewReceipt>
+        }
+        groupBy: {
+          args: Prisma.VocabularyReviewReceiptGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VocabularyReviewReceiptGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.VocabularyReviewReceiptCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VocabularyReviewReceiptCountAggregateOutputType> | number
         }
       }
     }
@@ -2451,10 +2526,22 @@ export const VocabularyItemScalarFieldEnum = {
   lessonSlug: 'lessonSlug',
   orderIndex: 'orderIndex',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  archivedAt: 'archivedAt'
 } as const
 
 export type VocabularyItemScalarFieldEnum = (typeof VocabularyItemScalarFieldEnum)[keyof typeof VocabularyItemScalarFieldEnum]
+
+
+export const VocabularyReviewReceiptScalarFieldEnum = {
+  userId: 'userId',
+  operationId: 'operationId',
+  vocabularyId: 'vocabularyId',
+  correct: 'correct',
+  createdAt: 'createdAt'
+} as const
+
+export type VocabularyReviewReceiptScalarFieldEnum = (typeof VocabularyReviewReceiptScalarFieldEnum)[keyof typeof VocabularyReviewReceiptScalarFieldEnum]
 
 
 export const VocabularyProgressScalarFieldEnum = {
@@ -3086,6 +3173,7 @@ export type GlobalOmitConfig = {
   question?: Prisma.QuestionOmit
   examAttempt?: Prisma.ExamAttemptOmit
   vocabularyItem?: Prisma.VocabularyItemOmit
+  vocabularyReviewReceipt?: Prisma.VocabularyReviewReceiptOmit
   vocabularyProgress?: Prisma.VocabularyProgressOmit
   pageView?: Prisma.PageViewOmit
   auditLog?: Prisma.AuditLogOmit

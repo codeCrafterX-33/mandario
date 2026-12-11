@@ -101,7 +101,8 @@ export const CourseLessonRevisionKind = {
   baseline: 'baseline',
   draft: 'draft',
   publish: 'publish',
-  restore: 'restore'
+  restore: 'restore',
+  withdraw: 'withdraw'
 } as const
 
 export type CourseLessonRevisionKind = (typeof CourseLessonRevisionKind)[keyof typeof CourseLessonRevisionKind]

@@ -63,6 +63,7 @@ export const ModelName = {
   Question: 'Question',
   ExamAttempt: 'ExamAttempt',
   VocabularyItem: 'VocabularyItem',
+  VocabularyReviewReceipt: 'VocabularyReviewReceipt',
   VocabularyProgress: 'VocabularyProgress',
   PageView: 'PageView',
   AuditLog: 'AuditLog',
@@ -289,10 +290,22 @@ export const VocabularyItemScalarFieldEnum = {
   lessonSlug: 'lessonSlug',
   orderIndex: 'orderIndex',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  archivedAt: 'archivedAt'
 } as const
 
 export type VocabularyItemScalarFieldEnum = (typeof VocabularyItemScalarFieldEnum)[keyof typeof VocabularyItemScalarFieldEnum]
+
+
+export const VocabularyReviewReceiptScalarFieldEnum = {
+  userId: 'userId',
+  operationId: 'operationId',
+  vocabularyId: 'vocabularyId',
+  correct: 'correct',
+  createdAt: 'createdAt'
+} as const
+
+export type VocabularyReviewReceiptScalarFieldEnum = (typeof VocabularyReviewReceiptScalarFieldEnum)[keyof typeof VocabularyReviewReceiptScalarFieldEnum]
 
 
 export const VocabularyProgressScalarFieldEnum = {
