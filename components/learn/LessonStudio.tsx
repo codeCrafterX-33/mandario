@@ -29,7 +29,8 @@ import { SentenceBuilder } from "./steps/SentenceBuilder";
 import { ExerciseWorkbook } from "./steps/ExerciseWorkbook";
 import { DailyPhrases } from "./steps/DailyPhrases";
 import { Challenge } from "./steps/Challenge";
-import { WritingPractice, type WritingSession } from "./steps/WritingPractice";
+import { LessonWritingActivity } from "./steps/LessonWritingActivity";
+import { activeWritingKey, writingDraftKey } from "@/lib/lesson-writing-draft";
 
 const PINYIN_NUDGE_DISMISSED_KEY = "mandario:pinyin-nudge-dismissed:v1";
 const TEXT_SIZE_PREF_KEY = "mandario:learn-text-size:v1";
@@ -69,12 +70,20 @@ export function LessonStudio({
   const previousIndex = useRef(0);
   const [index, updateIndex] = useState(0);
   const interacted = useRef(false);
-  const setIndex: typeof updateIndex = (value) => { interacted.current = true; updateIndex(value); };
+  const writingPlace = activeWritingKey(userId, lesson.slug);
+  const setIndex: typeof updateIndex = (value) => {
+    interacted.current = true;
+    const next = typeof value === 'function' ? value(index) : value;
+    const target = lesson.steps[next];
+    try {
+      if (target?.kind === 'writing') sessionStorage.setItem(writingPlace, target.id);
+      else sessionStorage.removeItem(writingPlace);
+    } catch { /* Draft availability is handled by the writing activity. */ }
+    updateIndex(next);
+  };
   const retryLoad = useRef<() => void>(() => {});
   const [loadError, setLoadError] = useState(false);
   const [practiceRound, setPracticeRound] = useState(0);
-  const [writingDraft, setWritingDraft] = useState<{ lessonSlug: string; text: string } | null>(null);
-  const [writingSession, setWritingSession] = useState<{ lessonSlug: string; session: WritingSession } | null>(null);
   const [ready, setReady] = useState(false);
   const [storageError, setStorageError] = useState(false);
   const [accountSynced, setAccountSynced] = useState(false);
@@ -116,7 +125,10 @@ export function LessonStudio({
     setProgress(saved);
     const done = completedLessonSteps(lesson, saved);
     const next = lesson.steps.findIndex((s) => !done.includes(s.id));
-    const requestedIndex = lesson.steps.findIndex(s => s.id === initialActivity);
+    let resumeWriting: string | null = null;
+    try { resumeWriting = sessionStorage.getItem(writingPlace); } catch { /* Optional recovery. */ }
+    const explicitIndex = lesson.steps.findIndex(s => s.id === initialActivity);
+    const requestedIndex = explicitIndex >= 0 ? explicitIndex : lesson.steps.findIndex(s => s.kind === "writing" && s.id === resumeWriting);
     updateIndex(requestedIndex >= 0 ? requestedIndex : next < 0 ? 0 : next);
     setReady(true);
 
@@ -180,7 +192,7 @@ export function LessonStudio({
       cancelled = true;
       window.removeEventListener("online", load);
     };
-  }, [lesson, initialActivity, userId, save, queuedWords]);
+  }, [lesson, initialActivity, userId, save, queuedWords, writingPlace]);
 
   function handleTogglePinyin() {
     setShowPinyin((prev) => {
@@ -307,6 +319,13 @@ export function LessonStudio({
     if (userId) {
       save({ type: "step", lessonSlug: lesson.slug, stepId: step.id });
     }
+  }
+
+  const wordStepIndex = lesson.steps.findIndex(s => s.kind === "words");
+  function openWordPocket() {
+    if (wordStepIndex < 0) return;
+    setIndex(wordStepIndex);
+    requestAnimationFrame(() => headingRef.current?.focus());
   }
 
   const isHsk = lesson.trackId?.startsWith("hsk-");
@@ -550,11 +569,8 @@ export function LessonStudio({
                 prefetch={false}
               >
                 Review this lesson’s flashcards →
-              </Link> : lesson.steps.some(s => s.kind === "words") && (
-                <button type="button" className="learn-completion-link" onClick={() => {
-                  setIndex(lesson.steps.findIndex(s => s.kind === "words"));
-                  requestAnimationFrame(() => headingRef.current?.focus());
-                }}>Practise this lesson’s words →</button>
+              </Link> : wordStepIndex >= 0 && (
+                <button type="button" className="learn-completion-link" onClick={openWordPocket}>Practise this lesson’s words →</button>
               )}
             </div>
           </aside>
@@ -598,16 +614,12 @@ export function LessonStudio({
             <DailyPhrases phrases={lesson.phrases} />
           )}
           {step.kind === "writing" && lesson.writing && (
-            <WritingPractice
-              task={lesson.writing}
-              draft={writingDraft?.lessonSlug === lesson.slug ? writingDraft.text : ""}
-              onDraftChange={text => setWritingDraft({ lessonSlug: lesson.slug, text })}
-              session={writingSession?.lessonSlug === lesson.slug ? writingSession.session : null}
-              onSessionChange={session => setWritingSession({ lessonSlug: lesson.slug, session })}
-            />
+            <LessonWritingActivity key={writingDraftKey(userId,lesson.slug,step.id)}
+              userId={userId} lessonSlug={lesson.slug} activityId={step.id} task={lesson.writing}
+              onEngage={() => { interacted.current = true; }} />
           )}
           {step.kind === "challenge" && (
-            <Challenge lesson={lesson} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} onPass={markComplete} />
+            <Challenge lesson={lesson} vocabularyDeckReady={vocabularyDeckReady} onOpenWordPocket={wordStepIndex >= 0 ? openWordPocket : undefined} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} onPass={markComplete} />
           )}
 
           <div className="learn-bottom">

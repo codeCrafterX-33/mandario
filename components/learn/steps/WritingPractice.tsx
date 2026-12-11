@@ -4,9 +4,7 @@ import { useRef } from "react";
 import type { LessonWritingTask } from "@/lib/chinese-course-types";
 import { useExamTimer } from "@/components/exam/useExamTimer";
 
-export type WritingSession =
-  | { phase: "read" | "write"; deadlineMs?: number }
-  | { phase: "review" };
+import type { WritingSession } from '@/lib/lesson-writing-draft';
 
 function WritingCountdown({ deadlineMs, phase, onExpire }: {
   deadlineMs: number;

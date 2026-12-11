@@ -3,13 +3,13 @@ import { test } from 'node:test';
 import path from 'node:path';
 import esmock from 'esmock';
 import * as React from 'react';
-import { chineseLessons } from '../lib/chinese-course';
+import { chineseLessons, courseTracks } from '../lib/chinese-course';
 import { CourseWordOutbox } from '../lib/course-word-outbox';
 import { savedWordsStorageKey } from '../lib/chinese-tones';
 import { courseProgressStorageKey } from '../lib/chinese-course-progress';
 
 // Exercise the component's effects and event handlers with deterministic storage and transport.
-async function harness(initialActivity?: string) {
+async function harness(initialActivity?: string, lesson = chineseLessons[0], stored = new Map<string, string>(), userId = 'learner-a') {
   const slots: unknown[] = [];
   let cursor = 0;
   let effects: (() => void)[] = [];
@@ -29,7 +29,6 @@ async function harness(initialActivity?: string) {
       if (!Array.isArray(previous) || !depsEqual(previous, deps)) { slots[i] = deps; effects.push(effect); }
     },
   };
-  const stored = new Map<string, string>();
   const storage = {
     get length() { return stored.size; },
     key: (i: number) => [...stored.keys()][i] ?? null,
@@ -64,8 +63,7 @@ async function harness(initialActivity?: string) {
   }
   function stableSave(value: unknown) { saves.push(value); }
   const { LessonStudio } = await esmock.strict(path.join(root, 'components/learn/LessonStudio.tsx'), mock);
-  const lesson = chineseLessons[0];
-  const render = () => { cursor = 0; const tree = LessonStudio({ lesson, userId: 'learner-a', initialActivity }); const pending = effects; effects = []; pending.forEach(effect => effect()); return tree; };
+  const render = () => { cursor = 0; const tree = LessonStudio({ lesson, userId, initialActivity }); const pending = effects; effects = []; pending.forEach(effect => effect()); return tree; };
   const settle = () => new Promise(resolve => setImmediate(resolve));
   type MockProps = { children?: React.ReactNode; role?: string; className?: string; onClick?: () => void };
   const nodes = (tree: React.ReactNode): React.ReactElement<MockProps>[] => Array.isArray(tree)
@@ -121,4 +119,23 @@ test('account load preserves a durable Word Bank edit across a new lesson mount'
     h.resolve({}); await h.settle();
     assert.deepEqual(JSON.parse(h.stored.get(savedWordsStorageKey('learner-a')) ?? '[]'), [word]);
   } finally { h.restore(); }
+});
+
+test('refresh returns to the active HSK 6 writing activity without overriding explicit links or other accounts', async () => {
+  const final = courseTracks['hsk-6'].lessons.at(-1)!, step = final.steps.find(s=>s.kind==='writing')!;
+  const storage = new Map<string,string>();
+  const h = await harness(undefined,final,storage);
+  try {
+    h.render(); await h.settle();
+    const trail = h.nodes(h.render()).find(n=>n.props.className==='learn-trail');
+    const target = h.nodes(trail).find(n=>n.type==='button' && h.nodes(n).some(c=>c.props.className==='learn-trail-label' && c.props.children===step.title));
+    assert.ok(target?.props.onClick);
+    target.props.onClick();
+    assert.equal(h.active(h.render()),step.id+'-0');
+  } finally {h.restore();}
+  for(const [explicit,user,expected] of [[undefined,'learner-b',final.steps[0].id],[undefined,'learner-a',step.id],[final.steps[1].id,'learner-a',final.steps[1].id]] as const) {
+    const restored = await harness(explicit,final,storage,user);
+    try { restored.render();await restored.settle();assert.equal(restored.active(restored.render()),expected+'-0'); }
+    finally {restored.restore();}
+  }
 });

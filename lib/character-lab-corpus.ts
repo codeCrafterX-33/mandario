@@ -1,3 +1,5 @@
+import type { CharacterLabCardExample } from './character-lab-card-examples';
+
 /** Learning metadata only: each outline file is loaded on demand, never in the catalogue bundle. */
 export type CharacterLabLevel = 1 | 2;
 export type CharacterLabLesson = {
@@ -6,7 +8,13 @@ export type CharacterLabLesson = {
   readonly slug: string;
   readonly title: string;
 };
+export type CharacterLessonSense = {
+  readonly pinyin: string;
+  readonly meaning: string;
+  readonly cardExample: CharacterLabCardExample | null;
+};
 export type CharacterLabEntry = {
+  readonly lessonSenses?: Readonly<Record<string,CharacterLessonSense>>;
   readonly id: string;
   readonly hanzi: string;
   readonly pinyin: string;

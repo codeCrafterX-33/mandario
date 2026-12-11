@@ -1,15 +1,13 @@
-import { characterLabCardExamples, characterLabHsk2CardExamples } from "@/lib/character-lab-card-examples";
-import type { CharacterLabEntry, CharacterLabLevel } from "@/lib/character-lab-corpus";
+import type {CharacterLabCard} from "@/lib/character-lab-presentation";
 
-export function CharacterBrowseCard({ character, level, progressLabel, disabled, onPractise }: {
-  character: CharacterLabEntry;
-  level: CharacterLabLevel;
+export function CharacterBrowseCard({ character, progressLabel, disabled, onPractise }: {
+  character: CharacterLabCard;
   progressLabel: string;
   disabled: boolean;
   onPractise: () => void;
 }) {
   const id = `character-lab-card-${character.id}`;
-  const example = (level === 2 ? characterLabHsk2CardExamples : characterLabCardExamples)[character.hanzi];
+  const example = character.cardExample;
 
   return (
     <button type="button" className="character-lab-tile" disabled={disabled} onClick={onPractise}

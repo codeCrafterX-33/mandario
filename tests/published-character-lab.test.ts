@@ -90,3 +90,17 @@ test('publishing any unmodified HSK 1 or 2 lesson preserves its entire authored 
     }
   }
 });
+
+test('a lesson-scoped glyph uses the published pronunciation, meaning, and example without changing strokes or progress', async () => {
+  const { characterInLesson } = await import('../lib/character-lab-presentation');
+  const fresh = withGlyph('只');
+  fresh.characters = [{...fresh.characters![0],pinyin:'zhī',meaning:'classifier for animals'}];
+  fresh.words = [{hanzi:'只',pinyin:'zhī',meaning:'classifier for animals',hint:'Count animals.',example:{zh:'一只猫',pinyin:'yì zhī māo',en:'one cat'}}];
+  const {catalogue} = projectPublishedCharacterLab([buildPublishedCourseCatalog([makeRow(fresh,'confirmed')])]);
+  const canonical = catalogue.find(x=>x.id==='只')!;
+  const scoped = characterInLesson(canonical,fresh.slug,1);
+  assert.deepEqual([scoped.hanzi,scoped.pinyin,scoped.meaning],['只','zhī','classifier for animals']);
+  assert.deepEqual(scoped.cardExample,{hanzi:'一只猫',pinyin:'yì zhī māo',meaning:'one cat'});
+  assert.equal(scoped.strokeDataUrl,canonical.strokeDataUrl); assert.equal(scoped.id,canonical.id);
+  assert.equal(characterInLesson(canonical,'',2).pinyin,'zhǐ');
+});

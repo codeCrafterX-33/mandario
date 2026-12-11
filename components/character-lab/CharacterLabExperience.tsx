@@ -9,6 +9,7 @@ import {
   isWritingReviewDue,
   type CharacterWritingOutcome,
 } from "@/lib/character-lab-progress";
+import { characterInLesson } from "@/lib/character-lab-presentation";
 import { CharacterPracticePad } from "./CharacterPracticePad";
 import { CharacterBrowseCard } from "./CharacterBrowseCard";
 import { useCharacterWritingSync } from "./useCharacterWritingSync";
@@ -67,7 +68,9 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
   const viewHeading = useRef<HTMLHeadingElement>(null);
   const feedbackRef = useRef<HTMLDivElement>(null);
   const previousView = useRef<View>("home");
-  const scopedEntries = useMemo(() => scope ? levelEntries.filter(item => item.lessonSlugs.includes(scope)) : levelEntries, [levelEntries, scope]);
+  const scopedEntries = useMemo(() => levelEntries.filter(item => !scope || item.lessonSlugs.includes(scope))
+    .map(item => characterInLesson(item, scope, level)), [levelEntries, scope, level]);
+  const scopedById = useMemo(() => new Map(scopedEntries.map(item=>[item.id,item])),[scopedEntries]);
   const scopeIds = useMemo(() => scopedEntries.map(item => item.id), [scopedEntries]);
   const dueCount = scopeIds.filter(id => isWritingReviewDue(progress[id], now)).length;
   const practisedCount = scopeIds.filter(id => Boolean(progress[id])).length;
@@ -77,7 +80,7 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
   const visibleEntries = scopedEntries.filter(item =>
     !term || normalizeSearch(`${item.hanzi} ${item.pinyin} ${item.meaning}`).includes(term));
   const activeLesson = lessons.find(lesson => lesson.slug === scope);
-  const current = catalogueById.get(session[index]);
+  const current = scopedById.get(session[index]);
   const currentMode = MODES.find(item => item.id === mode)!;
 
   useEffect(() => {
@@ -221,7 +224,7 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
             {visibleEntries.map(item => {
               const saved = progress[item.id];
               const label = isWritingReviewDue(saved, now) ? "Due for review" : saved ? "Practised" : "New";
-              return <CharacterBrowseCard key={item.id} character={item} level={level} progressLabel={label}
+              return <CharacterBrowseCard key={item.id} character={item} progressLabel={label}
                 disabled={!ready} onPractise={() => start([item.id])} />;
             })}
           </div> : <p className="character-lab-notice">No matches. Try another search or choose a different lesson.</p>}
@@ -296,7 +299,7 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
           : ungraded === results.length ? "No scores were recorded for this session." : "No characters need an immediate retry."}</p>
         <ul className="character-lab-results">
           {results.map(item => {
-            const entry = catalogueById.get(item.id);
+            const entry = scopedById.get(item.id);
             return <li key={item.id}>
               <span className="character-lab-glyph" lang="zh-CN">{entry?.hanzi}</span>
               <span>{entry?.meaning} <small>{entry?.pinyin}</small></span>

@@ -13,11 +13,15 @@ export function Challenge({
   nextLesson,
   unitCheckpoint,
   onPass,
+  vocabularyDeckReady,
+  onOpenWordPocket,
 }: {
   lesson: ChineseLesson;
   nextLesson: Pick<ChineseLesson, 'slug' | 'number' | 'title'> | null;
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
   onPass: () => void;
+  vocabularyDeckReady: boolean;
+  onOpenWordPocket?: () => void;
 }) {
   const [index, setIndex] = useState(0);
   const [answer, setAnswer] = useState<number | null>(null);
@@ -107,13 +111,13 @@ export function Challenge({
           >
             Play the mission again
           </button>
-          <Link
+          {vocabularyDeckReady ? <Link
             href={`/vocabulary?track=${lesson.trackId ?? "elementary-1"}&lesson=${lesson.number}`}
             className="learn-secondary-btn"
             prefetch={false}
           >
             Practice these words in Flashcards →
-          </Link>
+          </Link> : onOpenWordPocket && <button type="button" className="learn-secondary-btn" onClick={onOpenWordPocket}>Practise this lesson’s words →</button>}
           {unitCheckpoint && (
             <Link
               href={`/exam/${unitCheckpoint.slug}`}

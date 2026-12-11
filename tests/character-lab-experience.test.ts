@@ -3,6 +3,7 @@ import path from "node:path";
 import { test } from "node:test";
 import * as React from "react";
 import esmock from "esmock";
+import { characterLabHsk2CardExamples } from "../lib/character-lab-card-examples";
 import { characterLabCatalogue } from "../lib/character-lab-corpus";
 import { recordCharacterWritingOutcome, type CharacterWritingOutcome, type CharacterWritingProgress } from "../lib/character-lab-progress";
 
@@ -11,7 +12,7 @@ type ElementProps = {
   className?: string;
   name?: string;
   value?: string;
-  level?: number;
+  character?: {meaning?:string;cardExample?: {hanzi:string} | null};
   options?: Array<{ value: string; label: string }>;
   onClick?: () => void;
   onPractise?: () => void;
@@ -34,8 +35,9 @@ function textOf(node: React.ReactNode): string {
 }
 
 test("level and lesson filters scope sessions, preserve search and share only the same glyph’s writing progress", async () => {
-  const selected = characterLabCatalogue.find(item => item.levels.length === 2)!;
-  const lesson = selected.lessons.find(item => item.level === 1)!;
+  const base = characterLabCatalogue.find(item => item.levels.length === 2)!;
+  const lesson = base.lessons.find(item => item.level === 1)!;
+  const selected = {...base, lessonSenses:{[lesson.slug]:{pinyin:"published reading",meaning:"published meaning",cardExample:null}}};
   const outside = characterLabCatalogue.find(item => item.levels.length === 1 && item.level === 1 && !item.lessonSlugs.includes(lesson.slug))!;
   const levelTwoOnly = characterLabCatalogue.find(item => item.levels.length === 1 && item.level === 2)!;
   const userId = "character-lab-learner";
@@ -132,6 +134,7 @@ test("level and lesson filters scope sessions, preserve search and share only th
     assert.equal(count(), `Showing 1 of 1 character in ${lesson.title}.`);
     const cards = walk(render()).filter(node => node.type === BrowseCard);
     assert.equal(cards.length, 1);
+    assert.equal(cards[0].props.character?.meaning, "published meaning");
     assert.ok(cards[0].props.onPractise);
     cards[0].props.onPractise();
     let tree = render();
@@ -144,6 +147,7 @@ test("level and lesson filters scope sessions, preserve search and share only th
     click(tree, "Try from memory");
     tree = render();
     assert.equal(pad(tree)?.mode, "memory");
+    assert.match(textOf(tree), /published meaningpublished reading/);
     assert.equal(walk(tree).some(node => node.props.className === "character-lab-prompt-hanzi"), false);
     pad(tree)?.onComplete?.({ misses: 0, assisted: false, graded: true });
     assert.deepEqual(recorded, [{ id: selected.id, outcome: "unaided" }]);
@@ -157,7 +161,7 @@ test("level and lesson filters scope sessions, preserve search and share only th
     assert.ok(getFilter("lesson")?.props.options?.every(option => !option.value || option.value.startsWith("hsk2-")));
     assert.equal(count(), "Showing 1 of 2 characters across all HSK 2 lessons.", "preserve the search, not the old lesson");
     const sharedCard = walk(render()).find(node => node.type === BrowseCard);
-    assert.equal(sharedCard?.props.level, 2, "shared cards must take their example from the selected level");
+    assert.equal(sharedCard?.props.character?.cardExample?.hanzi, characterLabHsk2CardExamples[selected.hanzi].hanzi, "shared cards must take their example from the selected level");
     assert.ok(sharedCard?.props.onPractise);
     sharedCard.props.onPractise();
     tree = render();

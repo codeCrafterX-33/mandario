@@ -77,9 +77,11 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
     } catch { setRecoveryError(true); }
   }
   const restored = useRef(false);
+  const [recoveryReady, setRecoveryReady] = useState(!recoveryKey);
   useEffect(() => {
     if (restored.current || !recoveryKey) return;
     restored.current = true;
+    setRecoveryReady(true);
     let raw: string | null = null;
     try { raw = sessionStorage.getItem(recoveryKey); } catch { setRecoveryError(true); }
     const saved = readListeningRecovery(raw, episode, contentVersion, initialAttempt);
@@ -130,7 +132,9 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
       try {
         const response = await fetch('/api/learn/listening', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(snapshot), keepalive: true });
         const body = await response.json().catch(() => null);
-        if (!response.ok) throw new Error(body?.error ?? 'Progress could not be saved. Please retry.');
+        if (!response.ok || body?.saved !== true || body.attempt?.id !== snapshot.attemptId) {
+          throw new Error(body?.error ?? 'Couldn’t confirm this listening attempt. Retry saving.');
+        }
         if (mounted.current && current === revision.current) {
           pending.current = null; setSaveState('saved');
           // Server may mark a simultaneous/new attempt as repeated.
@@ -377,7 +381,9 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
     {word && tab !== 'check' && <WordInspector key={word.hanzi} word={word} canSave={canSave} />}
     {complete && <div className="listening-actions">
       {tab === 'review' && <button type="button" className="listening-primary-btn" onClick={() => open('speaking', true)}>Continue to Speaking Studio</button>}
-      <button type="button" className="listening-secondary-btn" onClick={() => {
+      <button type="button" className="listening-secondary-btn" disabled={canSave && (!recoveryReady || saveState === 'saving' || saveState === 'error')} onClick={() => {
+        // A new attempt reuses this recovery slot. Never replace an unacknowledged submission.
+        if (canSave && (!recoveryReady || pending.current)) return;
         claimAudio(); if (player.current) player.current.currentTime = 0;
         baselineId.current = attemptId.current ?? baselineId.current;
         attemptId.current = null; version.current = 1; listening.current = { ...emptyListening(), repeated: true }; assistance.current = emptyAssistance(); speaking.current = emptySpeaking();
