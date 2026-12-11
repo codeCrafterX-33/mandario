@@ -6,11 +6,13 @@ import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
 
-export default async function AdminVocabularyPage({ searchParams }: { searchParams: Promise<{ page?: string }> }) {
-  const page = parsePage((await searchParams).page);
+export default async function AdminVocabularyPage({ searchParams }: { searchParams: Promise<{ page?: string; notice?:string }> }) {
+  const {page:pageParam,notice}=await searchParams;
+  const page = parsePage(pageParam);
   await requireAdmin();
   const rows = await prismadb.vocabularyItem.findMany({
     take: 51,
+    include:{_count:{select:{progress:true}}},
     skip: (page - 1) * 50,
     orderBy: [{ hskLevel: "asc" }, { createdAt: "desc" }, { id: "asc" }],
   });
@@ -38,6 +40,7 @@ export default async function AdminVocabularyPage({ searchParams }: { searchPara
 
       <section className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-black text-ink">Vocabulary Bank · Page {page}</h2>
+        {notice==="protected" && <p role="status">This word was not deleted. Course words and learner review history are protected.</p>}
         <div className="mt-4 divide-y divide-zinc-100">
           {items.map((item) => (
             <div className="flex flex-wrap items-center justify-between gap-4 py-3" key={item.id}>
@@ -47,11 +50,14 @@ export default async function AdminVocabularyPage({ searchParams }: { searchPara
                   {item.hanzi} ({item.pinyin}) — {item.english}
                 </p>
               </div>
-              <form action={deleteVocabularyItemAction.bind(null, item.id)}>
-                <button className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-vermilion-700" type="submit">
-                  Delete
-                </button>
-              </form>
+              {item.trackId || item._count.progress>0 ? <small>{item.archivedAt ? "Retired course word" : item.trackId ? "Course word" : "Has learner reviews"}</small> :
+                <details><summary className="cursor-pointer">Delete…</summary>
+                  <form className="mt-2" action={deleteVocabularyItemAction.bind(null, item.id)}>
+                    <button className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-vermilion-700" type="submit">
+                      Delete {item.hanzi} permanently
+                    </button>
+                  </form>
+                </details>}
             </div>
           ))}
         </div>

@@ -7,6 +7,8 @@ import type { CourseProgress } from "@/lib/chinese-course-progress";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { prismadb } from "@/lib/prismadb";
 
+class WordBankCapacityError extends Error {}
+
 export const runtime = "nodejs";
 
 export async function GET() {
@@ -49,6 +51,7 @@ export async function POST(request: Request) {
     assertSameOrigin(request);
     return await saveProgress(request);
   } catch (error) {
+    if (error instanceof WordBankCapacityError) return NextResponse.json({code:"WORD_BANK_FULL",error:"Your Word Bank is full. Remove a word before saving another."},{status:409});
     if (error instanceof RequestValidationError) return NextResponse.json({ error: error.message }, { status: error.status });
     return NextResponse.json({ error: "Your progress could not be saved. Please try again." }, { status: 503 });
   }
@@ -154,7 +157,7 @@ async function saveProgress(request: Request) {
       await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`saved-words:${userId}`}))`;
       const existing = await tx.savedCourseWord.findUnique({ where: { userId_hanzi: { userId, hanzi } }, select: { id: true } });
       if (!existing && await tx.savedCourseWord.count({ where: { userId } }) >= 2_000) {
-        throw new RequestValidationError("Your word bank is full. Remove a word before saving another.", 409);
+        throw new WordBankCapacityError();
       }
       await tx.savedCourseWord.upsert({
         where: { userId_hanzi: { userId, hanzi } },

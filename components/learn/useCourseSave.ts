@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { CourseSaveQueue } from '@/lib/course-save-queue';
 import { CourseWordOutbox, isCourseWordWrite, type CourseWordWrite } from '@/lib/course-word-outbox';
 
+class WordBankFullError extends Error {}
 type SaveState = 'idle' | 'saving' | 'saved' | 'error';
 
 async function writeProgress(payload: unknown, userId?: string | null) {
@@ -13,12 +14,19 @@ async function writeProgress(payload: unknown, userId?: string | null) {
       ? { ...payload, expectedUserId: userId } : payload),
     keepalive: true,
   });
-  if (!response.ok) throw new Error('Save failed');
+  if (!response.ok) {
+    if (response.status===409) {
+      const body=await response.json().catch(()=>null);
+      if(body?.code==='WORD_BANK_FULL') throw new WordBankFullError();
+    }
+    throw new Error('Save failed');
+  }
 }
 
 export function useCourseSave(userId?: string | null) {
   const [progressState, setProgressState] = useState<SaveState>('idle');
   const [wordState, setWordState] = useState<SaveState>('idle');
+  const [wordSaveError,setWordSaveError]=useState("");
   const [wordStorageError, setWordStorageError] = useState(false);
   const queue = useMemo(() => new CourseSaveQueue(payload => writeProgress(payload, userId), setProgressState), [userId]);
   const outbox = useMemo(() => userId ? new CourseWordOutbox(userId, () => window.localStorage) : null, [userId]);
@@ -30,7 +38,10 @@ export function useCourseSave(userId?: string | null) {
       ? async (task: () => Promise<void>) => { await navigator.locks.request(`mandario:word-outbox:${userId}`, task); }
       : undefined;
     void outbox.flush((write: CourseWordWrite) => writeProgress(write, userId), exclusive)
-      .then(() => setWordState('saved'), () => setWordState('error'))
+      .then(() => {setWordState('saved');setWordSaveError("");}, (error) => {
+        setWordState('error');
+        setWordSaveError(error instanceof WordBankFullError ? 'Your Word Bank is full. Remove a word to save another.' : '');
+      })
       .finally(() => setWordStorageError(outbox.hasUndurableWrites()));
   }, [outbox, userId]);
   const saveState: SaveState = progressState === 'error' || wordState === 'error' ? 'error'
@@ -63,5 +74,5 @@ export function useCourseSave(userId?: string | null) {
       queue.enqueue(payload);
     }
   }, [queue, outbox, flushWords, userId]);
-  return { saveState, save, retrySave, pendingWords, wordStorageError };
+  return { saveState, save, retrySave, pendingWords, wordStorageError, wordSaveError };
 }

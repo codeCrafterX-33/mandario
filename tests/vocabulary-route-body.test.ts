@@ -11,7 +11,7 @@ test('vocabulary bounds streamed bodies and keeps valid saves working', async ()
     [path.join(root, 'lib/course-membership.ts')]: { canAccessLearningLibrary: async () => true },
     [path.join(root, 'lib/env-flags.ts')]: { isClerkConfigured: () => true, isDatabaseConfigured: () => true },
     [path.join(root, 'lib/prismadb.ts')]: { prismadb: { vocabularyItem: { findUnique: async () => { reads++; return { id: 'word' }; } } } },
-    [path.join(root, 'lib/vocabulary-progress.ts')]: { recordVocabularyProgressAtomic: async () => { writes++; return {}; } },
+    [path.join(root, 'lib/vocabulary-answer-store.ts')]: { VocabularyReceiptConflict: Error, recordVocabularyAnswer: async () => { writes++; return {}; } },
   });
   let cancelled = false;
   const body = new ReadableStream({ pull(controller) { controller.enqueue(new Uint8Array(32_769)); }, cancel() { cancelled = true; } });
@@ -20,7 +20,12 @@ test('vocabulary bounds streamed bodies and keeps valid saves working', async ()
   assert.equal(cancelled, true);
   assert.equal((await route.POST(request('{'))).status, 400);
   assert.equal(reads, 0); assert.equal(writes, 0);
-  assert.equal((await route.POST(request(JSON.stringify({ vocabularyId: 'word', correct: true })))).status, 200);
+  const answer={operationId:crypto.randomUUID(),expectedUserId:'learner',vocabularyId:'word',correct:true};
+  assert.equal((await route.POST(request(JSON.stringify({...answer,expectedUserId:'other'})))).status,409);
+  assert.equal(writes,0);
+  const response=await route.POST(request(JSON.stringify(answer)));
+  assert.equal(response.status,200);
+  assert.equal((await response.json()).operationId,answer.operationId);
   assert.equal(writes, 1);
 });
 
@@ -32,7 +37,7 @@ test('vocabulary save recovery reads only the signed-in learner’s saved master
     [path.join(root, 'lib/course-membership.ts')]: { canAccessLearningLibrary: async () => true },
     [path.join(root, 'lib/env-flags.ts')]: { isClerkConfigured: () => true, isDatabaseConfigured: () => true },
     [path.join(root, 'lib/prismadb.ts')]: { prismadb: { vocabularyProgress: { findUnique: async (query: unknown) => { read = query; return { masteryLevel: 3 }; } } } },
-    [path.join(root, 'lib/vocabulary-progress.ts')]: { recordVocabularyProgressAtomic: async () => { throw new Error('Recovery must not write'); } },
+    [path.join(root, 'lib/vocabulary-answer-store.ts')]: { VocabularyReceiptConflict: Error, recordVocabularyAnswer: async () => { throw new Error('Recovery must not write'); } },
   });
   const base = 'http://localhost/api/vocabulary/progress';
   assert.equal((await route.GET(new Request(base))).status, 400);

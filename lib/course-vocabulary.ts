@@ -37,7 +37,7 @@ export function buildCourseVocabularyId(
 }
 
 export function buildCourseVocabularyEntries(
-  trackId?: CourseTrackId,
+  trackId?: CourseTrackId, lessonNumber?: number,
 ): CourseVocabularyRecord[] {
   const trackIds: CourseTrackId[] = trackId
     ? [trackId]
@@ -49,6 +49,7 @@ export function buildCourseVocabularyEntries(
     const lessons = [...track.lessons].sort((a, b) => a.number - b.number);
 
     for (const lesson of lessons) {
+      if (lessonNumber !== undefined && lesson.number !== lessonNumber) continue;
       const seenHanzi = new Set<string>();
       lesson.words.forEach((word, orderIndex) => {
         if (seenHanzi.has(word.hanzi)) return;
@@ -78,10 +79,11 @@ export function buildCourseVocabularyEntries(
   return entries;
 }
 
-export function getCourseVocabularyGlosses(): Map<string, string> {
+export function getCourseVocabularyGlosses(trackId?: CourseTrackId, lessonNumber?: number): Map<string, string> {
   const glosses = new Map<string, string>();
-  for (const track of Object.values(courseTracks)) {
+  for (const track of trackId ? [courseTracks[trackId]] : Object.values(courseTracks)) {
     for (const lesson of track.lessons) {
+      if (lessonNumber !== undefined && lesson.number !== lessonNumber) continue;
       for (const word of lesson.words) {
         const id = buildCourseVocabularyId(track.id, lesson.number, word.hanzi);
         if (!glosses.has(id)) glosses.set(id, word.meaning);

@@ -58,7 +58,7 @@ export default async function VocabularyProgressPage({ searchParams }: {
     } } : {}),
   };
   const masteredWhere = { ...practisedWhere, masteryLevel: 5 };
-  const dueWhere = { ...practisedWhere, nextReviewAt: { lte: now } };
+  const dueWhere = { ...practisedWhere, vocabulary: {...practisedWhere.vocabulary, archivedAt:null}, nextReviewAt: { lte: now } };
   const filters = [
     { id: "practised", label: "Words practised", where: practisedWhere },
     { id: "mastered", label: "Mastered", where: masteredWhere },
@@ -134,7 +134,7 @@ export default async function VocabularyProgressPage({ searchParams }: {
               ))}
             </nav>
             {view === "due" && counts[filterIndex] > 0 && (
-              <Link href="/vocabulary?due=1" prefetch={false} className={`mb-4 ${linkClass}`}>Review due words →</Link>
+              <Link href={`/vocabulary?${new URLSearchParams([...studyQuery, ["due","1"]])}`} prefetch={false} className={`mb-4 ${linkClass}`}>Review due words →</Link>
             )}
             {rows.length ? (
               <ul className="grid gap-4 sm:grid-cols-2">

@@ -11,7 +11,7 @@ import { readSavedWords, savedWordsStorageKey, type SavedWordEntry } from "@/lib
 export function WordBank({ initialWords, userId }: { initialWords: SavedWordEntry[] | null; userId: string | null }) {
   const [words, setWords] = useState(initialWords ?? []);
   const [ready, setReady] = useState(initialWords !== null);
-  const { save, saveState, retrySave, pendingWords, wordStorageError } = useCourseSave(userId);
+  const { save, saveState, retrySave, pendingWords, wordStorageError, wordSaveError } = useCourseSave(userId);
   useEffect(() => {
     let accountWords = initialWords ?? [];
     try {
@@ -30,7 +30,7 @@ export function WordBank({ initialWords, userId }: { initialWords: SavedWordEntr
   }
   return <>
     {wordStorageError && <p role="alert">Your Word Bank changes aren’t saved yet. Keep this page open.</p>}
-    {saveState === "error" && <p role="alert">Your changes could not be saved. Keep this page open. <button type="button" onClick={retrySave}>Retry saving</button></p>}
+    {saveState === "error" && <p role="alert">{wordSaveError || "Your changes could not be saved. Keep this page open."} <button type="button" onClick={retrySave}>Retry saving</button></p>}
     {ready ? <div className={styles.book}><SavedWordsDeck words={words} trackId="elementary-1" onRemove={remove} /></div> : <p role="status">Loading your word bank…</p>}
     {ready && words.length === 0 && <Link href="/vocabulary" className="mt-4 inline-flex min-h-11 items-center font-bold underline underline-offset-4">Find words to save →</Link>}
   </>;

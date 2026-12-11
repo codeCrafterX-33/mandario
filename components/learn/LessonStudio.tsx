@@ -60,7 +60,7 @@ export function LessonStudio({
   hasCharacterLabSet?: boolean;
   userId: string | null;
 }) {
-  const { save, saveState, retrySave, pendingWords: queuedWords, wordStorageError } = useCourseSave(userId);
+  const { save, saveState, retrySave, pendingWords: queuedWords, wordStorageError, wordSaveError } = useCourseSave(userId);
   const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
   const savedWordsRef = useRef<SavedWordEntry[]>([]);
   const pendingWords = useRef(new Map<string, CourseWordWrite>());
@@ -282,7 +282,7 @@ export function LessonStudio({
     return () => observer.disconnect();
   }, [index, lesson.steps, showPinyin, textSize, progress]);
 
-  const progressNotice = saveState === "error" ? "Your changes couldn’t be saved."
+  const progressNotice = saveState === "error" ? (wordSaveError || "Your changes couldn’t be saved.")
     : !accountSynced && storageError ? "Your progress may be lost when you leave this page."
     : !ready ? "Loading your progress…"
     : !userId ? "Progress stays on this device."

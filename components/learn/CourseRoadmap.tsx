@@ -78,7 +78,7 @@ export function CourseRoadmap({
         ? "all"
         : "phase-1";
   const [activePhase, setActivePhase] = useState<string>(defaultPhase);
-  const { save, saveState, retrySave, pendingWords, wordStorageError } = useCourseSave(accountUserId);
+  const { save, saveState, retrySave, pendingWords, wordStorageError, wordSaveError } = useCourseSave(accountUserId);
   const removedWhileLoading = useRef(new Map<string, CourseWordWrite>());
 
   useEffect(() => {
@@ -198,7 +198,7 @@ export function CourseRoadmap({
   return (
     <>
       {wordStorageError && <p role="alert">Your Word Bank changes aren’t saved yet. Keep this page open.</p>}
-      {saveState === "error" && <p role="alert">Your changes could not be saved. Keep this page open. <button type="button" onClick={retrySave}>Retry saving</button></p>}
+      {saveState === "error" && <p role="alert">{wordSaveError || "Your changes could not be saved. Keep this page open."} <button type="button" onClick={retrySave}>Retry saving</button></p>}
       {ready && earnedStamps > 0 && resumeLesson && (
         <div className="learn-resume-bar">
           <div>

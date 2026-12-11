@@ -12,6 +12,7 @@ import { readFileSync } from 'node:fs';
 import { Prisma } from '../generated/prisma/client';
 import { allCourseLessons, type CourseTrackId } from '../lib/chinese-course';
 import { courseTrackIds, isCourseTrackId } from '../lib/chinese-course-types';
+import { archiveRetiredCourseWords } from '../lib/admin-vocabulary-retention';
 import { buildCourseVocabularyEntries } from '../lib/course-vocabulary';
 import { getHskCheckpointCategory, hskUnitCheckpoints } from '../lib/hsk-unit-checkpoints';
 import { importBundledCourseLesson } from '../lib/import-course-lesson';
@@ -152,6 +153,7 @@ async function syncVocabulary() {
       )
       ON CONFLICT ("id")
       DO UPDATE SET
+        "archivedAt" = NULL,
         "hskLevel" = EXCLUDED."hskLevel",
         "hanzi" = EXCLUDED."hanzi",
         "pinyin" = EXCLUDED."pinyin",
@@ -169,15 +171,10 @@ async function syncVocabulary() {
     `;
   }
 
-  // Prune stale course-synced vocabulary rows without touching manual seed rows (trackId IS NULL).
+  // Hide retired course words; a future re-import revives the same ID and history.
   for (const tid of tracksToSync) {
     const validIds = entries.filter((e) => e.trackId === tid).map((e) => e.id);
-    await prismadb.vocabularyItem.deleteMany({
-      where: {
-        trackId: tid,
-        id: { notIn: validIds },
-      },
-    });
+    await archiveRetiredCourseWords(prismadb, tid, validIds);
   }
 }
 

@@ -85,10 +85,20 @@ export class CourseWordOutbox {
     if (this.running) return this.running;
     const drain = async () => {
       for (;;) {
-        const next = this.entries()[0];
+        // Each key holds only the latest absolute intent for that word. Removing
+        // other words first frees room without reordering edits to the same word.
+        const entries = this.entries();
+        const next = entries.find(([, entry]) => entry.write.action === 'remove') ?? entries[0];
         if (!next) return;
         const [key, entry] = next;
-        await send(entry.write);
+        try {
+          await send(entry.write);
+        } catch (error) {
+          // A removal may have been queued while a full-bank addition was in flight.
+          // Keep that addition, drain the removal, then retry it.
+          if (entry.write.action === 'save' && this.entries().some(([, pending]) => pending.write.action === 'remove')) continue;
+          throw error;
+        }
         try {
           const storage = this.storage();
           const persisted = readEntry(storage.getItem(key));

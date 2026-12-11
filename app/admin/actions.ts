@@ -8,6 +8,7 @@ import {
   ExamType,
   QuestionSection,
 } from "@/generated/prisma/enums";
+import { deleteUnreviewedVocabulary } from "@/lib/admin-vocabulary-retention";
 import { requireAdmin } from "@/lib/admin-auth";
 import {
   parseNonNegativePrice,
@@ -290,9 +291,8 @@ export async function createVocabularyItemAction(formData: FormData) {
 
 export async function deleteVocabularyItemAction(itemId: string) {
   const admin = await requireAdmin();
-  const deleted = await prismadb.vocabularyItem.deleteMany({ where: { id: itemId } });
-  if (deleted.count === 0) {
-    throw new Error("Vocabulary item not found.");
+  if (!await deleteUnreviewedVocabulary(prismadb,itemId)) {
+    redirect("/admin/vocabulary?notice=protected");
   }
 
   await writeAuditLog({

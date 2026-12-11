@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CourseWordOutbox, applyCourseWordWrites } from '../lib/course-word-outbox';
+import { CourseWordOutbox, applyCourseWordWrites, type CourseWordWrite } from '../lib/course-word-outbox';
 
 function memoryStorage() {
   const entries = new Map<string, string>();
@@ -75,4 +75,37 @@ test('remounts share a drain even when the browser does not provide Web Locks', 
   assert.deepEqual(beforeSaveSettled, []);
   assert.deepEqual(sent, ['save', 'remove']);
   assert.deepEqual(fresh.pending(), []);
+});
+
+test('a queued removal frees capacity even after an earlier add was refused; same-word toggles still coalesce', async () => {
+  const storage = memoryStorage();
+  const outbox = new CourseWordOutbox('learner', () => storage);
+  const words = new Set(['茶']);
+  const send = async (w: CourseWordWrite) => {
+    if (w.action === 'remove') { words.delete(w.word.hanzi); return; }
+    if (words.size >= 1 && !words.has(w.word.hanzi)) throw new Error('Word Bank full');
+    words.add(w.word.hanzi);
+  };
+  outbox.enqueue(save);
+  await assert.rejects(outbox.flush(send), /full/);
+  outbox.enqueue({ ...remove, word: { ...word, hanzi: '茶' } });
+  await outbox.flush(send);
+  assert.deepEqual([...words], [word.hanzi]);
+  assert.deepEqual(outbox.pending(), []);
+});
+
+test('a removal queued while a full-bank add is in flight still gets drained',async()=>{
+  const local=memoryStorage(), q=new CourseWordOutbox('A',()=>local);
+  const tea={...remove,word:{...word,hanzi:'茶'}};
+  q.enqueue(save);
+  let occupied=true, first=true;
+  const sent:string[]=[];
+  await q.flush(async action=>{
+    sent.push(action.action);
+    if(action.action==='remove'){occupied=false;return}
+    if(first){first=false;q.enqueue(tea)}
+    if(occupied)throw Error('full');
+  });
+  assert.deepEqual(sent,['save','remove','save']);
+  assert.deepEqual(q.pending(),[]);
 });

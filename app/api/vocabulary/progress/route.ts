@@ -3,12 +3,13 @@ import { NextResponse } from "next/server";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
-import { recordVocabularyProgressAtomic } from "@/lib/vocabulary-progress";
+import { recordVocabularyAnswer, VocabularyReceiptConflict } from "@/lib/vocabulary-answer-store";
+import { isReviewId } from "@/lib/vocabulary-answer-queue";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 
 export const runtime = "nodejs";
 
-// Explicit recovery after an ambiguous POST response; never repeat a counter write.
+// Read-only mastery lookup. Only a matching POST receipt acknowledges an answer.
 export async function GET(request: Request) {
   const headers = { "Cache-Control": "private, no-store" };
   if (!isClerkConfigured() || !isDatabaseConfigured()) {
@@ -56,18 +57,23 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Your progress could not be saved. Please try again." }, { status: 503 });
   }
   const body = payload as {
+    operationId?: unknown; expectedUserId?: unknown;
     vocabularyId?: unknown;
     correct?: unknown;
   } | null;
 
   if (
     !body ||
-    typeof body.vocabularyId !== "string" ||
+    !isReviewId(body.operationId) || !body.vocabularyId ||
+    typeof body.vocabularyId !== "string" || body.vocabularyId.length > 200 ||
     typeof body.correct !== "boolean"
   ) {
     return NextResponse.json({ error: "Invalid payload." }, { status: 400 });
   }
 
+  if (body.expectedUserId !== userId) {
+    return NextResponse.json({ error: "Account changed. Return to the account where you answered." }, { status: 409 });
+  }
   const vocabularyExists = await prismadb.vocabularyItem.findUnique({
     where: { id: body.vocabularyId },
     select: { id: true },
@@ -77,11 +83,13 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Vocabulary item not found." }, { status: 404 });
   }
 
-  const progress = await recordVocabularyProgressAtomic(prismadb, {
-    userId,
-    vocabularyId: body.vocabularyId,
-    correct: body.correct,
-  });
-
-  return NextResponse.json({ progress });
+  try {
+    const progress = await recordVocabularyAnswer(prismadb, userId, {
+      operationId: body.operationId, vocabularyId: body.vocabularyId, correct: body.correct,
+    });
+    return NextResponse.json({ operationId: body.operationId, progress }, {headers:{"Cache-Control":"private, no-store"}});
+  } catch (error) {
+    if (error instanceof VocabularyReceiptConflict) return NextResponse.json({error:error.message},{status:409});
+    return NextResponse.json({error:"Your answer could not be saved. Try again."},{status:503});
+  }
 }
