@@ -11,7 +11,7 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
   const lessonTracks: string[] = [];
   const audioTracks: string[] = [];
   const cleanupTracks: string[] = [];
-  const vocabCleanupTracks: string[] = [];
+  const vocabArchiveTracks: string[] = [];
   const syncedCheckpointSlugs: string[] = [];
   const categorySlugs: string[] = [];
   let disconnected!: () => void;
@@ -45,6 +45,12 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
             findUnique: async () => null,
             upsert: async ({ create }: { create: { trackId: string } }) => { lessonTracks.push(create.trackId); },
           },
+          courseLessonRevision: {
+            findFirst: async ({ where }: { where: { kind: string } }) => {
+              assert.equal(where.kind, "withdraw");
+              return null;
+            },
+          },
         }),
         courseLesson: {
           groupBy: async () => [],
@@ -54,7 +60,16 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
           groupBy: async () => [],
         },
         vocabularyItem: {
-          deleteMany: async ({ where }: { where: { trackId: string } }) => { vocabCleanupTracks.push(where.trackId); },
+          deleteMany: async () => { assert.fail("The importer must not delete old vocabulary"); },
+          updateMany: async ({ where, data }: {
+            where: { trackId: string; archivedAt: null };
+            data: { archivedAt: Date };
+          }) => {
+            assert.equal(where.archivedAt, null);
+            assert.ok(data.archivedAt instanceof Date);
+            vocabArchiveTracks.push(where.trackId);
+            return { count: 0 };
+          },
           groupBy: async () => [],
         },
         examCategory: {
@@ -83,7 +98,7 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
     assert.deepEqual(lessonTracks, [track]);
     assert.deepEqual(audioTracks, [track]);
     assert.deepEqual(cleanupTracks, [track]);
-    assert.deepEqual(vocabCleanupTracks, [track]);
+    assert.deepEqual(vocabArchiveTracks, [track]);
     assert.deepEqual(categorySlugs, track === "hsk-3" ? ["hsk-3-4"] : track.startsWith("hsk-") ? ["hsk-1-2"] : []);
     assert.ok(syncedCheckpointSlugs.every(slug => slug.startsWith(`${track}-unit-`)));
     assert.equal(syncedCheckpointSlugs.length, track.startsWith("hsk-") ? 3 : 0);
