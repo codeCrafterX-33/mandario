@@ -48,7 +48,7 @@ export function LocalRecorder({ modelUrl, speed, claimAudio, onRecorded }: {
 
   async function start() {
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
-      setError('Recording is unavailable in this browser. You can still practise aloud and replay the model.'); return;
+      setError('Recording is unavailable in this browser. You can still practise aloud and listen to the example.'); return;
     }
     claimAudio(); compare.current = false; model.current?.pause(); own.current?.pause(); setError(''); setStatus('requesting');
     const request = ++token.current;
@@ -84,24 +84,25 @@ export function LocalRecorder({ modelUrl, speed, claimAudio, onRecorded }: {
   function cancelRequest() { token.current++; release(); setStatus('idle'); }
   function beginCompare() {
     claimAudio(); own.current?.pause(); compare.current = true;
-    if (model.current) { model.current.currentTime = 0; void model.current.play().catch(() => { compare.current = false; setError('Press play to hear the model, then your recording.'); }); }
+    if (model.current) { model.current.currentTime = 0; void model.current.play().catch(() => { compare.current = false; setError('Press play on the example, then on your recording.'); }); }
   }
   return <div className="listening-recorder">
-    <p>Your recording stays in this tab and is discarded when you change practice or reload. Nothing is uploaded. Maximum 60 seconds.</p>
+    <p>Record up to 60 seconds. Your recording stays in this tab until you change practice or reload.</p>
     <div className="listening-toolbar">
       {status === 'idle' && <button onClick={() => void start()}>{url ? 'Record again' : 'Record my response'}</button>}
       {status === 'requesting' && <button onClick={cancelRequest}>Cancel microphone request</button>}
       {status === 'recording' && <button onClick={stop}>Stop recording · {seconds}s</button>}
-      {url && status === 'idle' && <><button onClick={beginCompare}>Compare model → me</button><button onClick={() => {
+      {url && status === 'idle' && <><button onClick={beginCompare}>Compare example → me</button><button onClick={() => {
         claimAudio(); compare.current = false; model.current?.pause(); own.current?.pause(); URL.revokeObjectURL(blobUrl.current); blobUrl.current = ''; setUrl('');
       }}>Discard recording</button></>}
     </div>
     <p role="status">{status === 'recording' ? 'Microphone recording now.' : status === 'requesting' ? 'Waiting for microphone permission…' : ''}</p>
     {error && <p role="alert">{error}</p>}
-    <audio ref={model} controls onPlay={() => { claimAudio(); own.current?.pause(); }} src={modelUrl} preload="none" aria-label="Model for comparison" onEnded={() => {
+    <p>Hear an example</p>
+    <audio ref={model} controls onPlay={() => { claimAudio(); own.current?.pause(); }} src={modelUrl} preload="none" aria-label="Example response" onEnded={() => {
       if (compare.current && own.current) { compare.current = false; own.current.currentTime = 0; void own.current.play().catch(() => setError('Press play on your recording to finish comparing.')); }
     }} />
     {url && status === 'idle' && <audio ref={own} controls src={url} aria-label="Your local recording" onPlay={() => { claimAudio(); model.current?.pause(); }} />}
-    {url && <p>Self-check: Did I express the meaning? Did I use the phrase? Compare the rhythm with the model. Recording is participation, not a pronunciation score.</p>}
+    {url && <p>Listen to your response. Did you get your meaning across? Compare your phrasing and rhythm with the example.</p>}
   </div>;
 }

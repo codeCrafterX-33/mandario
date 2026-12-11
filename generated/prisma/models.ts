@@ -9,6 +9,8 @@
  * 🟢 You can import this file directly.
  */
 export type * from './models/User'
+export type * from './models/CharacterWritingState'
+export type * from './models/CharacterWritingOperation'
 export type * from './models/CourseMembership'
 export type * from './models/StudySession'
 export type * from './models/StudyNote'
@@ -17,6 +19,7 @@ export type * from './models/ExamCategory'
 export type * from './models/Exam'
 export type * from './models/Question'
 export type * from './models/ExamAttempt'
+export type * from './models/ExamQuestionPractice'
 export type * from './models/VocabularyItem'
 export type * from './models/VocabularyProgress'
 export type * from './models/PageView'

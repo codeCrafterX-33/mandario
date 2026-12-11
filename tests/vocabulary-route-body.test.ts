@@ -24,14 +24,16 @@ test('vocabulary bounds streamed bodies and keeps valid saves working', async ()
   assert.equal(writes, 1);
 });
 
-test('vocabulary save recovery reads only the signed-in learner’s saved mastery', async () => {
+test('vocabulary save recovery reads only the signed-in learner’s saved mastery and review time', async () => {
   const root = process.cwd();
   let read: unknown;
+  const nextReviewAt = new Date("2026-01-03T10:00:00Z");
+  let row: { masteryLevel: number; nextReviewAt: Date } | null = { masteryLevel: 3, nextReviewAt };
   const route = await esmock.strict(path.join(root, 'app/api/vocabulary/progress/route.ts'), {
     [path.join(root, 'lib/clerk-user-sync.ts')]: { syncCurrentClerkUser: async () => 'learner' },
     [path.join(root, 'lib/course-membership.ts')]: { canAccessLearningLibrary: async () => true },
     [path.join(root, 'lib/env-flags.ts')]: { isClerkConfigured: () => true, isDatabaseConfigured: () => true },
-    [path.join(root, 'lib/prismadb.ts')]: { prismadb: { vocabularyProgress: { findUnique: async (query: unknown) => { read = query; return { masteryLevel: 3 }; } } } },
+    [path.join(root, 'lib/prismadb.ts')]: { prismadb: { vocabularyProgress: { findUnique: async (query: unknown) => { read = query; return row; } } } },
     [path.join(root, 'lib/vocabulary-progress.ts')]: { recordVocabularyProgressAtomic: async () => { throw new Error('Recovery must not write'); } },
   });
   const base = 'http://localhost/api/vocabulary/progress';
@@ -39,9 +41,12 @@ test('vocabulary save recovery reads only the signed-in learner’s saved master
   const response = await route.GET(new Request(base + '?vocabularyId=word&userId=someone-else'));
   assert.equal(response.status, 200);
   assert.equal(response.headers.get('Cache-Control'), 'private, no-store');
-  assert.deepEqual(await response.json(), { masteryLevel: 3 });
+  assert.deepEqual(await response.json(), { masteryLevel: 3, nextReviewAt: nextReviewAt.toISOString() });
   assert.deepEqual(read, {
     where: { userId_vocabularyId: { userId: 'learner', vocabularyId: 'word' } },
-    select: { masteryLevel: true },
+    select: { masteryLevel: true, nextReviewAt: true },
   });
+  row = null;
+  const missing = await route.GET(new Request(base + '?vocabularyId=new-word'));
+  assert.deepEqual(await missing.json(), { masteryLevel: null, nextReviewAt: null });
 });

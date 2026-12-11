@@ -11,8 +11,11 @@ import {
   Sparkles,
   Search,
   Bookmark,
+  Clock3,
 } from "lucide-react";
-import { filterVocabularyEntries } from "@/lib/course-vocabulary-filter";
+import {
+  getVocabularyReviewSchedule, selectVocabularyStudyDeck, vocabularyMasteryLabel, type VocabularyStudyFilter,
+} from "@/lib/vocabulary-study-view";
 import type { CourseLessonDeck } from "@/lib/course-vocabulary";
 import type { CourseTrackId } from "@/lib/chinese-course";
 import { hskTrackIds } from "@/lib/chinese-course-types";
@@ -47,6 +50,12 @@ export type VocabEntry = {
 };
 
 const DECK_PAGE_SIZE = 12;
+const STUDY_FILTERS: ReadonlyArray<{ id: VocabularyStudyFilter; label: string }> = [
+  { id: "all", label: "All words" },
+  { id: "due", label: "Due" },
+  { id: "saved", label: "Saved" },
+  { id: "new", label: "New" },
+];
 const LESSON_DECK_OPTIONS = [
   { id: "all", label: "All decks" },
   ...hskTrackIds.map(id => ({ id, label: `HSK ${id.slice(-1)} lessons` })),
@@ -60,6 +69,9 @@ type VocabularyStudioProps = {
   lessonDecks?: Record<CourseTrackId, CourseLessonDeck[]>;
   items: VocabEntry[];
   initialMastery: Record<string, number>;
+  initialReviewAt: Record<string, number>;
+  initialReviewTime: number;
+  initialStudyFilter: VocabularyStudyFilter;
   isSignedIn: boolean;
   savedHanzi?: string[];
 };
@@ -99,6 +111,9 @@ export function VocabularyStudio({
   fixedLevel,
   initialLesson,
   initialMastery,
+  initialReviewAt,
+  initialReviewTime,
+  initialStudyFilter,
   initialTrack,
   isSignedIn,
   savedHanzi,
@@ -119,20 +134,46 @@ export function VocabularyStudio({
   const [deckPage, setDeckPage] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [mastery, setMastery] = useState<Record<string, number>>(initialMastery);
+  const [reviewAtById, setReviewAtById] = useState(initialReviewAt);
+  const [reviewTime, setReviewTime] = useState(initialReviewTime);
+  const { dueIds, nextDueAt } = useMemo(
+    () => getVocabularyReviewSchedule(reviewAtById, reviewTime),
+    [reviewAtById, reviewTime],
+  );
+  useEffect(() => {
+    const updateClock = () => setReviewTime(Date.now());
+    updateClock();
+    window.addEventListener("focus", updateClock);
+    document.addEventListener("visibilitychange", updateClock);
+    return () => {
+      window.removeEventListener("focus", updateClock);
+      document.removeEventListener("visibilitychange", updateClock);
+    };
+  }, []);
+  useEffect(() => {
+    if (nextDueAt === null) return;
+    const delay = Math.min(2_147_483_647, Math.max(1, nextDueAt - Date.now()));
+    const timer = window.setTimeout(() => setReviewTime(Date.now()), delay);
+    return () => window.clearTimeout(timer);
+  }, [nextDueAt, reviewTime]);
+  const [studyFilter, setStudyFilter] = useState<VocabularyStudyFilter>(initialStudyFilter);
+  const [savedWords, setSavedWords] = useState(() => new Set(savedHanzi));
   const [quizIndex, setQuizIndex] = useState(0);
   const [quizRound, setQuizRound] = useState(0);
   const [quizSelection, setQuizSelection] = useState<QuizAnswerSelection | null>(null);
 
-  const filtered = useMemo(
-    () =>
-      filterVocabularyEntries(items, {
-        selectedLevel,
-        selectedTrack,
-        selectedLesson,
-        query,
-      }),
-    [items, query, selectedLesson, selectedLevel, selectedTrack],
-  );
+  const filterOptions = useMemo(() => ({
+    selectedLevel, selectedTrack, selectedLesson, query,
+  }), [selectedLevel, selectedTrack, selectedLesson, query]);
+  const studyProgress = useMemo(() => ({ mastery, dueIds, savedWords }), [mastery, dueIds, savedWords]);
+
+  const filtered = useMemo(() => selectVocabularyStudyDeck(items, filterOptions, studyFilter, studyProgress),
+    [items, studyFilter, studyProgress, filterOptions]);
+  const browseScope = useMemo(() => ({ ...filterOptions, query: "" }), [filterOptions]);
+  const dueCount = useMemo(() => selectVocabularyStudyDeck(items, browseScope, "due", studyProgress).length,
+    [items, studyProgress, browseScope]);
+  const hasNewWords = useMemo(() => selectVocabularyStudyDeck(items, browseScope, "new", studyProgress).length > 0,
+    [items, studyProgress, browseScope]);
 
   const activeTrackDecks =
     selectedTrack !== "all" && lessonDecks ? lessonDecks[selectedTrack] : [];
@@ -141,16 +182,17 @@ export function VocabularyStudio({
       ? activeTrackDecks.find((d) => d.number === selectedLesson) ?? null
       : null;
 
+  const activeCardIndex = Math.min(cardIndex, Math.max(0, filtered.length - 1));
+  const activeQuizIndex = Math.min(quizIndex, Math.max(0, filtered.length - 1));
   const deckPageCount = Math.ceil(filtered.length / DECK_PAGE_SIZE);
   const currentDeckPage = Math.min(deckPage, Math.max(0, deckPageCount - 1));
   const deckStart = currentDeckPage * DECK_PAGE_SIZE;
 
   useEffect(() => {
-    setDeckPage(Math.floor(cardIndex / DECK_PAGE_SIZE));
-  }, [cardIndex]);
+    setDeckPage(Math.floor(activeCardIndex / DECK_PAGE_SIZE));
+  }, [activeCardIndex]);
 
-  const currentCard = filtered[cardIndex] ?? filtered[0] ?? null;
-  const [savedWords, setSavedWords] = useState(() => new Set(savedHanzi));
+  const currentCard = filtered[activeCardIndex] ?? null;
   const [savingWord, setSavingWord] = useState(false);
   const [wordSaveError, setWordSaveError] = useState("");
   const wordKey = currentCard?.hanzi.trim().slice(0, 32) ?? "";
@@ -170,6 +212,7 @@ export function VocabularyStudio({
       });
       const result = await response.json();
       if (!response.ok || !result.synced) throw new Error(result.error || "Could not update your Word Bank. Try again.");
+      if (studyFilter === "saved" && action === "remove") setIsFlipped(false);
       setSavedWords(previous => {
         const next = new Set(previous);
         if (action === "save") next.add(key);
@@ -184,12 +227,17 @@ export function VocabularyStudio({
   }
 
   const activeCardTheme = currentCard ? themeForLevel(currentCard.hskLevel) : themeForLevel(1);
-  const quizPrompt = filtered[quizIndex] ?? filtered[0] ?? null;
+  // Keep the answered quiz card on screen after a successful review removes it
+  // from Due or New. The next card is chosen only when the learner moves on.
+  const quizPrompt = (quizSelection && items.find(item => item.id === quizSelection.promptId))
+    || filtered[activeQuizIndex] || null;
   const quizTheme = quizPrompt ? themeForLevel(quizPrompt.hskLevel) : themeForLevel(1);
   const selectedQuizAnswer = resolveSelectedQuizAnswer(quizSelection, quizPrompt?.id);
 
   const activeAudioRef = useRef<HTMLAudioElement | null>(null);
   const playbackTokenRef = useRef(0);
+  const revealButtonRef = useRef<HTMLButtonElement>(null);
+  const flashcardStageRef = useRef<HTMLDivElement>(null);
 
   const stopAudio = useCallback(() => {
     playbackTokenRef.current += 1;
@@ -262,6 +310,19 @@ export function VocabularyStudio({
     return () => window.removeEventListener('beforeunload', warn);
   }, [progressBlocked]);
 
+  function updateDue(vocabularyId: string, nextReviewAt: string | null | undefined) {
+    if (nextReviewAt === undefined) return;
+    const instant = typeof nextReviewAt === "string" ? Date.parse(nextReviewAt) : NaN;
+    setReviewAtById(previous => {
+      if (Number.isFinite(instant)) return { ...previous, [vocabularyId]: instant };
+      if (!Object.hasOwn(previous, vocabularyId)) return previous;
+      const next = { ...previous };
+      delete next[vocabularyId];
+      return next;
+    });
+    setReviewTime(Date.now());
+  }
+
   async function sendReview(review: PendingReview) {
     if (progressBusy.current) return;
     if (navigator.onLine === false) {
@@ -280,6 +341,7 @@ export function VocabularyStudio({
       const body = await response.json();
       if (!response.ok || !Number.isInteger(body.progress?.masteryLevel)) throw new Error('Save failed');
       setMastery(prev => ({ ...prev, [review.vocabularyId]: body.progress.masteryLevel }));
+      updateDue(review.vocabularyId, body.progress.nextReviewAt);
       pendingReview.current = null;
       setProgressSaveState('saved');
     } catch {
@@ -321,6 +383,7 @@ export function VocabularyStudio({
         delete next[review.vocabularyId];
         return next;
       });
+      updateDue(review.vocabularyId, body.nextReviewAt);
       pendingReview.current = null;
       setProgressSaveState('recovered');
     } catch {
@@ -347,13 +410,41 @@ export function VocabularyStudio({
     setQuizSelection(null);
   }
 
+  function startReview(filter: VocabularyStudyFilter, goToCard = false) {
+    setQuery("");
+    setMode("flashcards");
+    setStudyFilter(filter);
+    resetStudySelection();
+    if (goToCard) {
+      window.requestAnimationFrame(() => {
+        const stage = flashcardStageRef.current;
+        if (!stage) return;
+        stage.scrollIntoView({
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+          block: "start",
+        });
+        stage.focus({ preventScroll: true });
+      });
+    }
+  }
+
+  function rateCard(correct: boolean) {
+    if (!currentCard || !recordProgress(currentCard.id, correct)) return;
+    revealButtonRef.current?.focus({ preventScroll: true });
+    setIsFlipped(false);
+    // Due and New remove the rated card once the saved progress comes back.
+    // Stay at its position so the next item moves into view instead of being skipped.
+    const changesMembership = studyFilter === "due" || studyFilter === "new";
+    setCardIndex(changesMembership ? activeCardIndex : (activeCardIndex + 1) % filtered.length);
+  }
+
   const quizState = useMemo(
     () => buildVocabularyQuizOptions(quizPrompt, filtered, items, quizRound),
     [filtered, items, quizPrompt, quizRound],
   );
 
   return (
-    <section className="mt-10 space-y-8">
+    <section className="vocab-studio mt-5 space-y-5">
       {progressSaveState === 'saving' && <p role="status">Saving vocabulary progress…</p>}
       {progressSaveState === 'saved' && <p role="status">Vocabulary progress saved to your account.</p>}
       {progressSaveState === 'recovered' && <p role="status">Saved progress checked. The previous answer may not have been recorded. You can continue now.</p>}
@@ -363,74 +454,90 @@ export function VocabularyStudio({
           {pendingReview.current?.mayHaveReachedServer ? "Check saved progress" : "Retry saving answer"}
         </button>
       </p>}
-      {(isSignedIn || savedHanzi) && (
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-          {savedHanzi && (
-            <Link href="/vocabulary/word-bank" prefetch={false} className="inline-flex items-center gap-2 font-bold text-ink underline underline-offset-4">
-              <Bookmark size={16} aria-hidden="true" />
-              My Word Bank ({savedWords.size} saved)
-            </Link>
-          )}
-          {isSignedIn && (
-            <Link href="/vocabulary/progress" prefetch={false} className="inline-flex min-h-11 items-center rounded-full border border-zinc-300 bg-white px-4 text-sm font-bold text-ink hover:border-zinc-500">
-              Check progress
-            </Link>
-          )}
+      <div className="vocab-study-header">
+        <div className="flex flex-wrap items-center gap-2.5">
+          {dueCount > 0 ? (
+            <button type="button" className="vocab-review-primary" onClick={() => startReview("due", true)}>
+              <Clock3 size={17} aria-hidden="true" />
+              Review due words <span>{dueCount}</span>
+            </button>
+          ) : hasNewWords ? (
+            <button type="button" className="vocab-review-primary" onClick={() => startReview("new", true)}>
+              <Sparkles size={17} aria-hidden="true" /> Study new words
+            </button>
+          ) : null}
+          <button type="button" className="vocab-review-secondary" onClick={() => startReview("all")}>Browse vocabulary</button>
         </div>
-      )}
-      {/* Controls */}
-      <div className="space-y-3 rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="relative">
-              <Search className="absolute left-3 top-2.5 text-zinc-400" size={15} />
-              <input
-                aria-label="Search vocabulary"
-                className="rounded-full border border-zinc-200 bg-paper py-1.5 pl-9 pr-4 text-sm text-ink focus:border-vermilion-400 focus:outline-none"
-                onChange={(e) => {
-                  setQuery(e.target.value);
-                  setCardIndex(0);
-                  setDeckPage(0);
-                  setQuizIndex(0);
-                  setQuizSelection(null);
-                }}
-                placeholder="Search hanzi, pinyin, english..."
-                value={query}
-              />
-            </div>
+        {(isSignedIn || savedHanzi) && (
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            {savedHanzi && (
+              <Link href="/vocabulary/word-bank" prefetch={false} className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-ink underline underline-offset-4">
+                <Bookmark size={16} aria-hidden="true" /> My Word Bank ({savedWords.size} saved)
+              </Link>
+            )}
+            {isSignedIn && (
+              <Link href="/vocabulary/progress" prefetch={false} className="vocab-review-secondary">
+                Check progress
+              </Link>
+            )}
+          </div>
+        )}
+      </div>
 
+      <div className="vocab-studio-controls space-y-3 rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm">
+        <div className="vocab-studio-toolbar">
+          <label className="vocab-studio-search relative">
+            <span className="sr-only">Search vocabulary</span>
+            <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-zinc-500" aria-hidden="true" size={17} />
+            <input
+              className="vocab-studio-search-input w-full rounded-full border border-zinc-200 bg-paper py-2.5 pl-10 pr-4 text-sm text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermilion-500"
+              onChange={event => {
+                setQuery(event.target.value);
+                resetStudySelection();
+              }}
+              placeholder="Search hanzi, pinyin, or English"
+              type="search"
+              value={query}
+            />
+          </label>
+          <div className="vocab-study-modes flex flex-wrap items-center gap-2">
             <button
-              className="rounded-full border border-zinc-200 px-3.5 py-1.5 text-xs font-bold text-zinc-700"
-              onClick={() => setShowPinyin((prev) => !prev)}
+              aria-pressed={showPinyin}
+              className="min-h-10 rounded-full border border-zinc-200 px-3.5 py-1.5 text-sm font-bold text-zinc-700"
+              onClick={() => setShowPinyin(prev => !prev)}
               type="button"
             >
-              {showPinyin ? "Pinyin: On" : "Pinyin: Off"}
+              Pinyin: {showPinyin ? "On" : "Off"}
             </button>
-
-            <div className="flex rounded-full bg-zinc-100 p-1">
+            <div aria-label="Study mode" role="group" className="flex rounded-full bg-zinc-100 p-1">
               <button
-                className={`rounded-full px-4 py-1 text-xs font-bold transition ${
-                  mode === "flashcards" ? "bg-white text-ink shadow-sm" : "text-zinc-600"
-                }`}
+                aria-pressed={mode === "flashcards"}
+                className={`min-h-8 rounded-full px-3 py-1 text-sm font-bold transition ${mode === "flashcards" ? "bg-white text-ink shadow-sm" : "text-zinc-600"}`}
                 onClick={() => setMode("flashcards")}
                 type="button"
-              >
-                Flashcards
-              </button>
+              >Flashcards</button>
               <button
-                className={`rounded-full px-4 py-1 text-xs font-bold transition ${
-                  mode === "quiz" ? "bg-white text-ink shadow-sm" : "text-zinc-600"
-                }`}
+                aria-pressed={mode === "quiz"}
+                className={`min-h-8 rounded-full px-3 py-1 text-sm font-bold transition ${mode === "quiz" ? "bg-white text-ink shadow-sm" : "text-zinc-600"}`}
                 onClick={() => {
                   setMode("quiz");
                   setQuizSelection(null);
                 }}
                 type="button"
-              >
-                Quick Quiz
-              </button>
+              >Quick Quiz</button>
             </div>
           </div>
+        </div>
+        <div className="vocab-review-filters" aria-label="Filter by study status" role="group">
+          {STUDY_FILTERS.filter(filter => filter.id !== "saved" || savedHanzi).map(({ id, label }) => (
+            <button key={id} type="button" className="vocab-review-chip" aria-pressed={studyFilter === id}
+              onClick={() => {
+                setStudyFilter(id);
+                resetStudySelection();
+              }}>
+              {label}
+            </button>
+          ))}
         </div>
 
         <div className="vocab-studio-filters border-t border-zinc-100 pt-3">
@@ -491,19 +598,26 @@ export function VocabularyStudio({
         )}
       </div>
 
-      {filtered.length === 0 ? (
+      {filtered.length === 0 && !(mode === "quiz" && quizSelection && quizPrompt) ? (
         <LaoshiMessage>
           <p>
-            {query.trim()
-              ? "I couldn’t find a match. Try a different search or choose another deck."
-              : "There are no flashcards in this view. Try choosing another level or lesson."}
+            {query.trim() ? "No words match your search. Try another spelling or clear the search."
+              : studyFilter === "due" ? "You’re caught up on reviews in this deck."
+                : studyFilter === "saved" ? "No saved words in this deck yet. Save a word to find it here."
+                  : studyFilter === "new" ? "You’ve practised every word in this deck."
+                    : "There are no flashcards in this view. Try choosing another level or lesson."}
           </p>
+          {studyFilter !== "all" && !query.trim() && (
+            <button className="mt-2 font-bold underline" type="button" onClick={() => startReview("all")}>
+              Browse all words
+            </button>
+          )}
         </LaoshiMessage>
       ) : mode === "flashcards" && currentCard ? (
         <div className="space-y-10">
-          <div className="vocab-carousel-study space-y-5">
+          <div className="vocab-carousel-study" ref={flashcardStageRef} tabIndex={-1}>
             <VocabularyFlashcardCarousel
-              activeIndex={cardIndex}
+              activeIndex={activeCardIndex}
               isFlipped={isFlipped}
               items={filtered}
               onFlip={() => setIsFlipped((prev) => !prev)}
@@ -514,29 +628,28 @@ export function VocabularyStudio({
               showPinyin={showPinyin}
             />
 
-            <div className="flex flex-wrap items-center justify-between gap-4">
-              <div className="flex items-center gap-2">
+            <div className="vocab-carousel-toolbar">
+              <div className="vocab-carousel-navigation">
                 <button
                   aria-label="Previous flashcard"
                   className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-200 bg-white text-ink transition hover:bg-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermilion-500"
                   onClick={() => {
                     setIsFlipped(false);
-                    setCardIndex((prev) => (prev - 1 + filtered.length) % filtered.length);
+                    setCardIndex((activeCardIndex - 1 + filtered.length) % filtered.length);
                   }}
                   type="button"
                 >
                   <ArrowLeft size={17} />
                 </button>
                 <span aria-live="polite" className="min-w-28 text-center text-xs font-bold text-zinc-600" role="status">
-                  Card {cardIndex + 1} / {filtered.length}
-                  {(mastery[currentCard.id] ?? 0) >= 5 ? " · Mastered" : ""}
+                  Card {activeCardIndex + 1} / {filtered.length} · {vocabularyMasteryLabel(mastery[currentCard.id])}
                 </span>
                 <button
                   aria-label="Next flashcard"
                   className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-200 bg-white text-ink transition hover:bg-zinc-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermilion-500"
                   onClick={() => {
                     setIsFlipped(false);
-                    setCardIndex((prev) => (prev + 1) % filtered.length);
+                    setCardIndex((activeCardIndex + 1) % filtered.length);
                   }}
                   type="button"
                 >
@@ -544,7 +657,7 @@ export function VocabularyStudio({
                 </button>
               </div>
 
-              <div className="vocab-carousel-actions">
+              <div aria-label="Flashcard actions" className="vocab-carousel-actions" role="group">
                 <button
                   className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-ink transition hover:bg-zinc-100"
                   onClick={() => speakChinese(currentCard.hanzi, currentCard.audioUrl)}
@@ -554,9 +667,11 @@ export function VocabularyStudio({
                   Listen
                 </button>
                 <button
-                  className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-ink transition hover:bg-zinc-100"
-                  aria-label={isFlipped ? "Hide Meaning" : "Reveal Meaning"}
+                  className="vocab-carousel-reveal inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-bold"
+                  aria-pressed={isFlipped}
+                  aria-label={isFlipped ? "Hide meaning" : "Reveal meaning"}
                   onClick={() => setIsFlipped((prev) => !prev)}
+                  ref={revealButtonRef}
                   type="button"
                 >
                   <RotateCw size={15} />
@@ -566,7 +681,7 @@ export function VocabularyStudio({
                 {savedHanzi && (
                   <button
                     type="button"
-                    aria-label={`Save ${currentCard.hanzi} to My Word Bank`}
+                    aria-label={`${isWordSaved ? "Remove" : "Save"} ${currentCard.hanzi} ${isWordSaved ? "from" : "to"} My Word Bank`}
                     aria-pressed={isWordSaved}
                     disabled={savingWord}
                     className="inline-flex min-h-11 items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-ink hover:bg-zinc-100 aria-pressed:border-teal-700 aria-pressed:bg-teal-50 disabled:opacity-60"
@@ -580,35 +695,29 @@ export function VocabularyStudio({
               </div>
             </div>
 
+            <p className="sr-only" role="status">{isFlipped ? `Meaning: ${currentCard.english}` : ""}</p>
             {wordSaveError && <p role="alert" className="text-sm text-red-800">{wordSaveError}</p>}
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-4">
+            {isFlipped && <div className="vocab-carousel-grading" role="group" aria-label="Rate your recall">
+              <span className="vocab-carousel-grade-label" aria-hidden="true">Rate your recall</span>
               <button
                 className="rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-zinc-700 transition hover:bg-zinc-100"
                 disabled={progressBlocked}
-                onClick={() => {
-                  if (!recordProgress(currentCard.id, false)) return;
-                  setIsFlipped(false);
-                  setCardIndex((prev) => (prev + 1) % filtered.length);
-                }}
+                onClick={() => rateCard(false)}
                 type="button"
               >
-                Still Learning
+                Still learning
               </button>
               <button
                 className="inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
                 disabled={progressBlocked}
-                onClick={() => {
-                  if (!recordProgress(currentCard.id, true)) return;
-                  setIsFlipped(false);
-                  setCardIndex((prev) => (prev + 1) % filtered.length);
-                }}
+                onClick={() => rateCard(true)}
                 style={{ backgroundColor: activeCardTheme.accent }}
                 type="button"
               >
                 <CheckCircle2 size={15} />
                 I remembered this
               </button>
-            </div>
+            </div>}
           </div>
 
           <div className="vocab-library">
@@ -646,8 +755,11 @@ export function VocabularyStudio({
                       <span>{item.english}</span>
                     </span>
                     <span className="vocab-library-level">HSK {item.hskLevel}</span>
-                    <span aria-label={"Mastery " + progress + " of 5"} className="vocab-library-progress">
-                      {[1, 2, 3, 4, 5].map((step) => <i className={progress >= step ? "is-filled" : ""} key={step} />)}
+                    <span className="vocab-library-mastery">
+                      <span className="vocab-library-mastery-label">{vocabularyMasteryLabel(mastery[item.id])}</span>
+                      <span aria-hidden="true" className="vocab-library-progress">
+                        {[1, 2, 3, 4, 5].map((step) => <i className={progress >= step ? "is-filled" : ""} key={step} />)}
+                      </span>
                     </span>
                     <ArrowRight aria-hidden="true" className="vocab-library-arrow" size={16} />
                   </button>
@@ -698,7 +810,9 @@ export function VocabularyStudio({
               <Sparkles size={13} /> HSK {quizPrompt.hskLevel} Quick Quiz
             </span>
             <span className="text-xs font-bold text-white/75">
-              {quizIndex + 1} / {filtered.length}
+              {quizSelection && !filtered.some(item => item.id === quizPrompt.id)
+                ? "Reviewed"
+                : `${activeQuizIndex + 1} / ${filtered.length}`}
             </span>
           </div>
 
@@ -753,6 +867,7 @@ export function VocabularyStudio({
                   size="xs"
                 />
                 <span
+                  role="status"
                   className={`text-sm font-bold ${
                     selectedQuizAnswer === quizPrompt.english
                       ? "text-emerald-200"
@@ -761,7 +876,7 @@ export function VocabularyStudio({
                 >
                   {selectedQuizAnswer === quizPrompt.english
                     ? "Spot on!"
-                    : "Not quite — check the answer above!"}
+                    : `Not quite. The correct answer is “${quizPrompt.english}”.`}
                 </span>
               </div>
               <button
@@ -769,8 +884,9 @@ export function VocabularyStudio({
                 disabled={progressBlocked}
                 onClick={() => {
                   if (pendingReview.current || progressBusy.current) return;
+                  const remaining = filtered.findIndex(item => item.id === quizPrompt.id);
                   setQuizSelection(null);
-                  setQuizIndex((prev) => (prev + 1) % filtered.length);
+                  setQuizIndex(remaining >= 0 ? (remaining + 1) % filtered.length : activeQuizIndex);
                   setQuizRound(round => round + 1);
                 }}
                 style={{ backgroundColor: quizTheme.accent }}

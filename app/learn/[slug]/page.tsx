@@ -7,6 +7,7 @@ import {
   findNextChineseLesson,
 } from '@/lib/chinese-course';
 import { LessonStudio } from '@/components/learn/LessonStudio';
+import { characterLabCatalogue } from '@/lib/character-lab-corpus';
 import { getHskUnitCheckpointForLesson } from '@/lib/hsk-unit-checkpoints';
 import '@/components/learn/learn.css';
 
@@ -36,11 +37,12 @@ export default async function LessonPage({
   const lesson = findChineseLesson((await params).slug);
   if (!lesson) notFound();
   const nextLesson = findNextChineseLesson(lesson.slug) ?? null;
+  const hasCharacterLabSet = characterLabCatalogue.some(entry => entry.lessonSlugs.includes(lesson.slug));
   const checkpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
   const unitCheckpoint = checkpoint ? { slug: checkpoint.slug, unitNumber: checkpoint.unitNumber } : null;
   return (
     <div className="learn-page">
-      <LessonStudio key={`${userId}:${lesson.slug}:${activity ?? ""}`} userId={userId} lesson={lesson} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} initialActivity={activity} />
+      <LessonStudio key={`${userId}:${lesson.slug}:${activity ?? ""}`} userId={userId} lesson={lesson} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} initialActivity={activity} hasCharacterLabSet={hasCharacterLabSet} />
     </div>
   );
 }

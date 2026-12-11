@@ -53,5 +53,6 @@ test('the bookshelf shows a single start action before any progress exists', asy
   assert.match(html, /Continue Learning/);
   assert.match(html, /Start lesson/);
   assert.ok(html.includes(`href="${nextAction.href}"`));
-  assert.equal(html.match(/<a /g)?.length, 1);
+  assert.equal(html.split(`href="${nextAction.href}"`).length - 1, 1);
+  assert.match(html, /href="\/learn\/quick-review"/);
 });

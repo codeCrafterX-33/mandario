@@ -22,7 +22,6 @@ export default async function VocabularyPage({
 }) {
   const params = await searchParams;
   const dueOnly = params.due === "1";
-  const now = new Date();
   const { level, track, lesson } = parseVocabularyQuery(params);
   const activeTrack = track ?? (lesson ? "hsk-1" : undefined);
 
@@ -98,8 +97,10 @@ export default async function VocabularyPage({
       }))
     : buildCourseVocabularyEntries();
 
-  const dueIds = new Set(progressRows.filter(row => row.nextReviewAt && row.nextReviewAt <= now).map(row => row.vocabularyId));
-  const items = dueOnly ? allItems.filter(item => dueIds.has(item.id)) : allItems;
+  const now = Date.now();
+  const reviewAtById = Object.fromEntries(progressRows.flatMap(row =>
+    row.nextReviewAt ? [[row.vocabularyId, row.nextReviewAt.getTime()] as const] : [],
+  ));
 
   const masteryById = Object.fromEntries(
     progressRows.map((row) => [row.vocabularyId, row.masteryLevel]),
@@ -121,7 +122,7 @@ export default async function VocabularyPage({
       : "HSK 1–6 Flashcards & Recall";
 
   return (
-    <main className="vocab-studio-page min-h-screen bg-paper px-5 py-16 sm:px-8">
+    <main className="vocab-studio-page min-h-screen bg-paper px-5 py-9 sm:px-8 sm:py-12">
       <div className="mx-auto max-w-6xl">
         {activeLessonDeck ? (
           <Link
@@ -144,23 +145,24 @@ export default async function VocabularyPage({
           Vocabulary Studio
         </p>
         <h1 className="mt-3 text-4xl font-black tracking-tight text-ink sm:text-5xl">
-          {dueOnly ? "Vocabulary due for review" : heading}
+          {heading}
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-600">
-          Study Mandarin characters with pinyin, audio pronunciation, and real example sentences,
-          then test your recall with instant multiple-choice quizzes.
+          Study Mandarin with audio, examples, and quick recall practice.
         </p>
 
-        {dueOnly && <p className="mt-4"><Link href="/vocabulary" className="font-bold underline">Browse all vocabulary</Link></p>}
         <VocabularyStudio
           fixedLevel={activeTrack ? undefined : level}
           initialLesson={lesson}
           initialTrack={activeTrack}
           key={`${dueOnly}:${level ?? "all"}:${activeTrack ?? "all"}:${lesson ?? "all"}`}
           initialMastery={masteryById}
+          initialReviewAt={reviewAtById}
+          initialReviewTime={now}
+          initialStudyFilter={dueOnly ? "due" : "all"}
           savedHanzi={dbEnabled && userId ? savedWords.map(word => word.hanzi) : undefined}
           isSignedIn={Boolean(userId)}
-          items={items}
+          items={allItems}
           lessonDecks={lessonDecks}
         />
       </div>

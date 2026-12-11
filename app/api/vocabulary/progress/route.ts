@@ -26,9 +26,12 @@ export async function GET(request: Request) {
     }
     const progress = await prismadb.vocabularyProgress.findUnique({
       where: { userId_vocabularyId: { userId, vocabularyId } },
-      select: { masteryLevel: true },
+      select: { masteryLevel: true, nextReviewAt: true },
     });
-    return NextResponse.json({ masteryLevel: progress?.masteryLevel ?? null }, { headers });
+    return NextResponse.json({
+      masteryLevel: progress?.masteryLevel ?? null,
+      nextReviewAt: progress?.nextReviewAt ?? null,
+    }, { headers });
   } catch {
     return NextResponse.json({ error: "Your saved progress could not be checked. Please try again." }, { status: 503, headers });
   }

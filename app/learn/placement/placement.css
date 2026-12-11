@@ -1,0 +1,47 @@
+.placement-page {
+  min-height: 75vh;
+  padding: clamp(1rem, 5vw, 5rem);
+  color: #28261f;
+  background: #f2eadb url('/images/mandario/learn-study-painting.webp') center / cover;
+}
+.placement-spread {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  max-width: 65rem;
+  margin: auto;
+  border: 1px solid #cdbfa7;
+  border-radius: 1.25rem;
+  background: #fffbf2;
+  box-shadow: 0 16px 44px #39271724;
+}
+.placement-cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 1.2rem 0 0 1.2rem;
+  color: #fff8e9;
+  background: linear-gradient(175deg, #241e18c9, #241e1866 40%, #241e18f7 90%),
+    url('/images/mandario/learn-study-painting.webp') center / cover;
+}
+.placement-cover a { align-self: start; text-decoration: underline; text-underline-offset: .25em; }
+.placement-cover h1 { max-width: 10ch; font: 400 clamp(2.4rem, 5vw, 4.6rem)/1.03 Georgia, serif; }
+.placement-cover p { max-width: 32ch; margin-top: 1rem; line-height: 1.55; }
+.placement-page .practice-sheet { background: transparent; border: 0; padding: clamp(1.25rem, 4vw, 3rem); }
+.placement-controls { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+.placement-page .practice-meta { color: #795331; font: 600 .78rem/1.4 ui-monospace, monospace; }
+.placement-pinyin { min-height: 44px; padding: .4rem .9rem; border: 1px solid #b6c4af; border-radius: 2rem; color: #254e41; }
+.placement-pinyin[aria-checked=true] { background: #e3ebde; }
+.placement-page h2 { font: 500 clamp(1.4rem, 2.5vw, 2rem)/1.2 Georgia, serif; }
+.placement-page .placement-sentence { margin: 1.25rem 0; font-size: 1.5rem; }
+.placement-page .practice-option { background: #fffdf8; font-size: 1.17rem; }
+.placement-page .practice-option[aria-pressed=true] { background: #e3ebde; border-color: #254e41; box-shadow: inset 3px 0 #254e41; }
+.placement-page rt { font: 500 .73rem/1.3 system-ui, sans-serif; color: #4c6458; }
+.placement-page :is(a,button):focus-visible { outline: 3px solid #ba653b; outline-offset: 3px; }
+@media (max-width: 700px) {
+  .placement-spread { grid-template-columns: minmax(0, 1fr); }
+  .placement-cover { gap: 1rem; border-radius: 1.2rem 1.2rem 0 0; }
+  .placement-cover h1 { max-width: none; }
+  .placement-cover p { margin-top: .5rem; }
+}

@@ -86,3 +86,19 @@ test('HSK 2 decks use level 2, taught lessons only, stable IDs, and published au
   assert.deepEqual(parseVocabularyQuery({track: 'hsk-2', lesson: '4'}), {track: 'hsk-2', lesson: 4, level: undefined});
   assert.equal(parseVocabularyQuery({track: 'hsk-2', lesson: '13'}).lesson, undefined);
 });
+
+test("vocabulary search accepts pinyin with or without tone marks", () => {
+  const words = [
+    { hskLevel: 1, hanzi: "你好", pinyin: "nǐ hǎo", english: "hello", audioUrl: null, trackId: "hsk-1" },
+    { hskLevel: 1, hanzi: "再见", pinyin: "zàijiàn", english: "goodbye", audioUrl: null, trackId: "hsk-1" },
+  ];
+  for (const selectedTrack of ["all", "hsk-1"] as const) {
+    for (const query of ["ni hao", "NÍ HǍO", "你好", " HELLO "]) {
+      assert.deepEqual(
+        filterVocabularyEntries(words, { selectedLevel: "all", selectedTrack, selectedLesson: "all", query })
+          .map(({ hanzi }) => hanzi),
+        ["你好"],
+      );
+    }
+  }
+});

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { HskReadiness } from "@/components/profile/HskReadiness";
 import { LearningProgressSummary } from "@/components/profile/LearningProgressSummary";
 import { HistoryFilterSelect } from "@/components/profile/HistoryFilterSelect";
 import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
@@ -63,6 +64,7 @@ export default async function ProfileProgressPage({ searchParams }: {
         </header>
 
         <LearningProgressSummary userId={userId} />
+        <HskReadiness userId={userId} selectedLevel={filter.level} />
 
         <section className={styles.summary} aria-label="Quiz and exam attempt summary">
           {[

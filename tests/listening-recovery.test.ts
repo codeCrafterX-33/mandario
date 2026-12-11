@@ -67,7 +67,7 @@ test('completion badges query only the current version of each episode', async (
   })));
 });
 
-test('comparison playback provides visible native model controls for manual retry', async () => {
+test('comparison playback provides visible native example controls for manual retry', async () => {
   const React = await import('react');
   Object.assign(globalThis, { React });
   const { renderToStaticMarkup } = await import('react-dom/server');
@@ -75,5 +75,5 @@ test('comparison playback provides visible native model controls for manual retr
   const html = renderToStaticMarkup(React.createElement(LocalRecorder, {
     modelUrl: 'https://example.com/model.mp3', speed: 1, claimAudio: () => {}, onRecorded: () => {},
   }));
-  assert.match(html, /<audio[^>]*controls=""[^>]*aria-label="Model for comparison"/);
+  assert.match(html, /<audio[^>]*controls=""[^>]*aria-label="Example response"/);
 });

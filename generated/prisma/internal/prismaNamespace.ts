@@ -398,6 +398,8 @@ type FieldRefInputType<Model, FieldType> = Model extends never ? never : FieldRe
 
 export const ModelName = {
   User: 'User',
+  CharacterWritingState: 'CharacterWritingState',
+  CharacterWritingOperation: 'CharacterWritingOperation',
   CourseMembership: 'CourseMembership',
   StudySession: 'StudySession',
   StudyNote: 'StudyNote',
@@ -406,6 +408,7 @@ export const ModelName = {
   Exam: 'Exam',
   Question: 'Question',
   ExamAttempt: 'ExamAttempt',
+  ExamQuestionPractice: 'ExamQuestionPractice',
   VocabularyItem: 'VocabularyItem',
   VocabularyProgress: 'VocabularyProgress',
   PageView: 'PageView',
@@ -433,7 +436,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseAudio" | "learningGoal" | "listeningAttempt"
+    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "examQuestionPractice" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseAudio" | "learningGoal" | "listeningAttempt"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -508,6 +511,154 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.UserCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.UserCountAggregateOutputType> | number
+        }
+      }
+    }
+    CharacterWritingState: {
+      payload: Prisma.$CharacterWritingStatePayload<ExtArgs>
+      fields: Prisma.CharacterWritingStateFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.CharacterWritingStateFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.CharacterWritingStateFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>
+        }
+        findFirst: {
+          args: Prisma.CharacterWritingStateFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.CharacterWritingStateFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>
+        }
+        findMany: {
+          args: Prisma.CharacterWritingStateFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>[]
+        }
+        create: {
+          args: Prisma.CharacterWritingStateCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>
+        }
+        createMany: {
+          args: Prisma.CharacterWritingStateCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.CharacterWritingStateCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>[]
+        }
+        delete: {
+          args: Prisma.CharacterWritingStateDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>
+        }
+        update: {
+          args: Prisma.CharacterWritingStateUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>
+        }
+        deleteMany: {
+          args: Prisma.CharacterWritingStateDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.CharacterWritingStateUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.CharacterWritingStateUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>[]
+        }
+        upsert: {
+          args: Prisma.CharacterWritingStateUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingStatePayload>
+        }
+        aggregate: {
+          args: Prisma.CharacterWritingStateAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateCharacterWritingState>
+        }
+        groupBy: {
+          args: Prisma.CharacterWritingStateGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.CharacterWritingStateGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.CharacterWritingStateCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.CharacterWritingStateCountAggregateOutputType> | number
+        }
+      }
+    }
+    CharacterWritingOperation: {
+      payload: Prisma.$CharacterWritingOperationPayload<ExtArgs>
+      fields: Prisma.CharacterWritingOperationFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.CharacterWritingOperationFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.CharacterWritingOperationFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>
+        }
+        findFirst: {
+          args: Prisma.CharacterWritingOperationFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.CharacterWritingOperationFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>
+        }
+        findMany: {
+          args: Prisma.CharacterWritingOperationFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>[]
+        }
+        create: {
+          args: Prisma.CharacterWritingOperationCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>
+        }
+        createMany: {
+          args: Prisma.CharacterWritingOperationCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.CharacterWritingOperationCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>[]
+        }
+        delete: {
+          args: Prisma.CharacterWritingOperationDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>
+        }
+        update: {
+          args: Prisma.CharacterWritingOperationUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>
+        }
+        deleteMany: {
+          args: Prisma.CharacterWritingOperationDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.CharacterWritingOperationUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.CharacterWritingOperationUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>[]
+        }
+        upsert: {
+          args: Prisma.CharacterWritingOperationUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CharacterWritingOperationPayload>
+        }
+        aggregate: {
+          args: Prisma.CharacterWritingOperationAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateCharacterWritingOperation>
+        }
+        groupBy: {
+          args: Prisma.CharacterWritingOperationGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.CharacterWritingOperationGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.CharacterWritingOperationCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.CharacterWritingOperationCountAggregateOutputType> | number
         }
       }
     }
@@ -1100,6 +1251,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.ExamAttemptCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.ExamAttemptCountAggregateOutputType> | number
+        }
+      }
+    }
+    ExamQuestionPractice: {
+      payload: Prisma.$ExamQuestionPracticePayload<ExtArgs>
+      fields: Prisma.ExamQuestionPracticeFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.ExamQuestionPracticeFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.ExamQuestionPracticeFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        findFirst: {
+          args: Prisma.ExamQuestionPracticeFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.ExamQuestionPracticeFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        findMany: {
+          args: Prisma.ExamQuestionPracticeFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>[]
+        }
+        create: {
+          args: Prisma.ExamQuestionPracticeCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        createMany: {
+          args: Prisma.ExamQuestionPracticeCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.ExamQuestionPracticeCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>[]
+        }
+        delete: {
+          args: Prisma.ExamQuestionPracticeDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        update: {
+          args: Prisma.ExamQuestionPracticeUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        deleteMany: {
+          args: Prisma.ExamQuestionPracticeDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.ExamQuestionPracticeUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.ExamQuestionPracticeUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>[]
+        }
+        upsert: {
+          args: Prisma.ExamQuestionPracticeUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        aggregate: {
+          args: Prisma.ExamQuestionPracticeAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateExamQuestionPractice>
+        }
+        groupBy: {
+          args: Prisma.ExamQuestionPracticeGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ExamQuestionPracticeGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.ExamQuestionPracticeCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ExamQuestionPracticeCountAggregateOutputType> | number
         }
       }
     }
@@ -2044,6 +2269,27 @@ export const UserScalarFieldEnum = {
 export type UserScalarFieldEnum = (typeof UserScalarFieldEnum)[keyof typeof UserScalarFieldEnum]
 
 
+export const CharacterWritingStateScalarFieldEnum = {
+  userId: 'userId',
+  progress: 'progress',
+  baseline: 'baseline',
+  revision: 'revision'
+} as const
+
+export type CharacterWritingStateScalarFieldEnum = (typeof CharacterWritingStateScalarFieldEnum)[keyof typeof CharacterWritingStateScalarFieldEnum]
+
+
+export const CharacterWritingOperationScalarFieldEnum = {
+  userId: 'userId',
+  operationId: 'operationId',
+  characterId: 'characterId',
+  outcome: 'outcome',
+  practisedAt: 'practisedAt'
+} as const
+
+export type CharacterWritingOperationScalarFieldEnum = (typeof CharacterWritingOperationScalarFieldEnum)[keyof typeof CharacterWritingOperationScalarFieldEnum]
+
+
 export const CourseMembershipScalarFieldEnum = {
   id: 'id',
   userId: 'userId',
@@ -2187,6 +2433,15 @@ export const ExamAttemptScalarFieldEnum = {
 } as const
 
 export type ExamAttemptScalarFieldEnum = (typeof ExamAttemptScalarFieldEnum)[keyof typeof ExamAttemptScalarFieldEnum]
+
+
+export const ExamQuestionPracticeScalarFieldEnum = {
+  attemptId: 'attemptId',
+  questionId: 'questionId',
+  nextReviewAt: 'nextReviewAt'
+} as const
+
+export type ExamQuestionPracticeScalarFieldEnum = (typeof ExamQuestionPracticeScalarFieldEnum)[keyof typeof ExamQuestionPracticeScalarFieldEnum]
 
 
 export const VocabularyItemScalarFieldEnum = {
@@ -2382,19 +2637,19 @@ export const SortOrder = {
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
 
 
+export const JsonNullValueInput = {
+  JsonNull: JsonNull
+} as const
+
+export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
+
+
 export const NullableJsonNullValueInput = {
   DbNull: DbNull,
   JsonNull: JsonNull
 } as const
 
 export type NullableJsonNullValueInput = (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput]
-
-
-export const JsonNullValueInput = {
-  JsonNull: JsonNull
-} as const
-
-export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
 
 
 export const QueryMode = {
@@ -2457,6 +2712,34 @@ export type ListDateTimeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaM
 
 
 /**
+ * Reference to a field of type 'Json'
+ */
+export type JsonFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Json'>
+    
+
+
+/**
+ * Reference to a field of type 'QueryMode'
+ */
+export type EnumQueryModeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'QueryMode'>
+    
+
+
+/**
+ * Reference to a field of type 'Int'
+ */
+export type IntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int'>
+    
+
+
+/**
+ * Reference to a field of type 'Int[]'
+ */
+export type ListIntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int[]'>
+    
+
+
+/**
  * Reference to a field of type 'MembershipPlan'
  */
 export type EnumMembershipPlanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'MembershipPlan'>
@@ -2492,20 +2775,6 @@ export type BooleanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel,
 
 
 /**
- * Reference to a field of type 'Int'
- */
-export type IntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int'>
-    
-
-
-/**
- * Reference to a field of type 'Int[]'
- */
-export type ListIntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int[]'>
-    
-
-
-/**
  * Reference to a field of type 'Decimal'
  */
 export type DecimalFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Decimal'>
@@ -2530,20 +2799,6 @@ export type EnumExamTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaM
  * Reference to a field of type 'ExamType[]'
  */
 export type ListEnumExamTypeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'ExamType[]'>
-    
-
-
-/**
- * Reference to a field of type 'Json'
- */
-export type JsonFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Json'>
-    
-
-
-/**
- * Reference to a field of type 'QueryMode'
- */
-export type EnumQueryModeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'QueryMode'>
     
 
 
@@ -2796,6 +3051,8 @@ export interface PrismaClientOptionsWithAdapter extends PrismaClientBaseOptions 
 export type PrismaClientOptions = PrismaClientOptionsWithAccelerateUrl | PrismaClientOptionsWithAdapter
 export type GlobalOmitConfig = {
   user?: Prisma.UserOmit
+  characterWritingState?: Prisma.CharacterWritingStateOmit
+  characterWritingOperation?: Prisma.CharacterWritingOperationOmit
   courseMembership?: Prisma.CourseMembershipOmit
   studySession?: Prisma.StudySessionOmit
   studyNote?: Prisma.StudyNoteOmit
@@ -2804,6 +3061,7 @@ export type GlobalOmitConfig = {
   exam?: Prisma.ExamOmit
   question?: Prisma.QuestionOmit
   examAttempt?: Prisma.ExamAttemptOmit
+  examQuestionPractice?: Prisma.ExamQuestionPracticeOmit
   vocabularyItem?: Prisma.VocabularyItemOmit
   vocabularyProgress?: Prisma.VocabularyProgressOmit
   pageView?: Prisma.PageViewOmit
