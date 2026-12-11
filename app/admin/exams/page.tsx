@@ -1,3 +1,4 @@
+import { AdminFormSelect } from "@/components/admin/AdminFormSelect";
 import { requireAdmin } from "@/lib/admin-auth";
 import Link from "next/link";
 import { ExamType } from "@/generated/prisma/enums";
@@ -23,20 +24,10 @@ export default async function AdminExamsPage() {
         <form action={createExamAction} className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="title" placeholder="Title (e.g. HSK 4 Full Mock)" required />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="slug" placeholder="slug (e.g. hsk-4-full-mock)" required />
-          <select className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="categoryId" required>
-            {categories.map((cat) => (
-              <option key={cat.id} value={cat.id}>
-                {cat.name}
-              </option>
-            ))}
-          </select>
-          <select className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="examType">
-            {Object.values(ExamType).map((type) => (
-              <option key={type} value={type}>
-                {type}
-              </option>
-            ))}
-          </select>
+          <AdminFormSelect name="categoryId" label="Exam category" required
+            options={categories.map(cat => ({ value: cat.id, label: cat.name }))} emptyLabel="No exam categories available" />
+          <AdminFormSelect name="examType" label="Exam type"
+            options={Object.values(ExamType).map(type => ({ value: type, label: type }))} />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" max={6} min={1} name="hskLevel" placeholder="HSK Level (1-6)" type="number" />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" defaultValue={35} min={1} name="duration" placeholder="Duration (minutes)" type="number" />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" defaultValue={0} min={0} name="price" placeholder="Price (0 for free)" type="number" />
@@ -45,7 +36,9 @@ export default async function AdminExamsPage() {
             <input defaultChecked name="allowPinyinToggle" type="checkbox" />
             Allow Pinyin Toggle
           </label>
-          <button className="rounded-full bg-vermilion-500 px-5 py-2.5 text-sm font-bold text-white hover:bg-vermilion-600" type="submit">
+          {categories.length === 0 && <p id="admin-exam-category-help" className="text-sm text-zinc-700 sm:col-span-2" role="status">An exam category is needed before an exam can be created.</p>}
+          <button className="rounded-full bg-vermilion-500 px-5 py-2.5 text-sm font-bold text-white hover:bg-vermilion-600 disabled:cursor-not-allowed disabled:opacity-60"
+            type="submit" disabled={!categories.length} aria-describedby={!categories.length ? "admin-exam-category-help" : undefined}>
             Create Exam
           </button>
         </form>

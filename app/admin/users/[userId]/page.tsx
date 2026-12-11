@@ -1,3 +1,4 @@
+import { AdminFormSelect } from "@/components/admin/AdminFormSelect";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { updateLearningAccess } from "@/app/admin/users/actions";
@@ -83,14 +84,8 @@ export default async function AdminLearnerPage({
           </>
         ) : (
           <form action={action} className="flex flex-wrap items-end gap-3">
-            <label className="grid gap-1 text-sm font-semibold">
-              Grant duration
-              <select className="rounded-xl border border-zinc-300 px-3 py-2" name="months">
-                <option value="1">1 month</option>
-                <option value="3">3 months</option>
-                <option value="6">6 months</option>
-              </select>
-            </label>
+            <AdminFormSelect name="months" label="Grant duration"
+              options={[{ value: "1", label: "1 month" }, { value: "3", label: "3 months" }, { value: "6", label: "6 months" }]} />
             <button className={buttonClass} name="operation" value="grant-membership">Record Library Grant</button>
           </form>
         )}
@@ -112,12 +107,8 @@ export default async function AdminLearnerPage({
         </ul>
         {exams.length > 0 && (
           <form action={action} className="flex flex-wrap items-end gap-3">
-            <label className="grid gap-1 text-sm font-semibold">
-              Exam with a listed price
-              <select className="rounded-xl border border-zinc-300 px-3 py-2" name="examId">
-                {exams.map((exam) => <option key={exam.id} value={exam.id}>{exam.title}</option>)}
-              </select>
-            </label>
+            <AdminFormSelect name="examId" label="Exam with a listed price"
+              options={exams.map(exam => ({ value: exam.id, label: exam.title }))} />
             <button className={buttonClass} name="operation" value="grant-exam">Record Exam Grant</button>
           </form>
         )}

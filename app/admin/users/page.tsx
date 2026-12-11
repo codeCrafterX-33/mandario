@@ -1,3 +1,4 @@
+import { AdminFormSelect } from "@/components/admin/AdminFormSelect";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Search, UsersRound } from "lucide-react";
@@ -99,15 +100,10 @@ export default async function AdminUsersPage({
               defaultValue={search} name="q" placeholder="Name, email, or Clerk ID" />
           </span>
         </label>
-        <label className="grid gap-2 text-xs font-bold text-zinc-600">
-          Filter by access grants
-          <select className={`min-h-11 rounded-xl border border-zinc-300 bg-white px-3 text-sm text-ink ${focusClass}`} defaultValue={status} name="status">
-            <option value="all">All grant states</option>
-            <option value="active">Active manual library grant</option>
-            <option value="individual">Individual exam grants</option>
-            <option value="without-access">No active manual grants</option>
-          </select>
-        </label>
+        <AdminFormSelect key={status} name="status" label="Filter by access grants" defaultValue={status} options={[
+          { value: "all", label: "All grant states" }, { value: "active", label: "Active manual library grant" },
+          { value: "individual", label: "Individual exam grants" }, { value: "without-access", label: "No active manual grants" },
+        ]} />
         <button className={`min-h-11 rounded-full bg-ink px-6 py-2 text-sm font-bold text-white hover:bg-vermilion-600 ${focusClass}`} type="submit">Apply</button>
       </form>
 

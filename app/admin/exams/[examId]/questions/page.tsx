@@ -1,3 +1,4 @@
+import { AdminFormSelect } from "@/components/admin/AdminFormSelect";
 import { requireAdmin } from "@/lib/admin-auth";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -35,20 +36,10 @@ export default async function AdminExamQuestionsPage({
       <section className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
         <h2 className="text-lg font-bold text-ink">Add Question</h2>
         <form action={createQuestionAction.bind(null, exam.id)} className="mt-4 grid gap-3 sm:grid-cols-2">
-          <select className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="section">
-            {Object.values(QuestionSection).map((sec) => (
-              <option key={sec} value={sec}>
-                {sec}
-              </option>
-            ))}
-          </select>
-          <select className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="correctAnswer">
-            {Object.values(AnswerOption).map((opt) => (
-              <option key={opt} value={opt}>
-                Correct: {opt}
-              </option>
-            ))}
-          </select>
+          <AdminFormSelect name="section" label="Question section"
+            options={Object.values(QuestionSection).map(section => ({ value: section, label: section }))} />
+          <AdminFormSelect name="correctAnswer" label="Correct answer"
+            options={Object.values(AnswerOption).map(answer => ({ value: answer, label: answer }))} />
           <textarea className="rounded-xl border border-zinc-300 px-3 py-2 text-sm sm:col-span-2" name="questionText" placeholder="Mandarin prompt / question text" required rows={2} />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="pinyin" placeholder="Pinyin (optional)" />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="englishTranslation" placeholder="English translation (optional)" />

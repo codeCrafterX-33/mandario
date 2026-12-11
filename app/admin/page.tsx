@@ -1,9 +1,18 @@
-import { requireAdmin } from "@/lib/admin-auth";
 import Link from "next/link";
+import { ArrowRight, BookOpen, Layers3, LibraryBig, ScrollText, UsersRound } from "lucide-react";
+import { requireAdmin } from "@/lib/admin-auth";
 import { activeLearningMembershipWhere } from "@/lib/learning-access-policy";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
+
+const workspaces = [
+  { label: "HSK exams", href: "/admin/exams", note: "Edit assessments and their questions.", icon: BookOpen },
+  { label: "Vocabulary", href: "/admin/vocabulary", note: "Manage words, readings, and definitions.", icon: Layers3 },
+  { label: "Users & grants", href: "/admin/users", note: "Review learners and manual grant records.", icon: UsersRound },
+  { label: "Audit logs", href: "/admin/audit-logs", note: "Read the record of administrative actions.", icon: ScrollText },
+];
+const numbers = new Intl.NumberFormat("en");
 
 export default async function AdminOverviewPage() {
   await requireAdmin();
@@ -18,25 +27,46 @@ export default async function AdminOverviewPage() {
   const metrics = [
     { label: "Learners", value: users },
     { label: "Learners with Manual Library Grants", value: activeMemberships },
-    { label: "HSK Exams & Quizzes", value: exams },
-    { label: "Exam Attempts", value: attempts },
-    { label: "Vocabulary Items", value: vocabItems },
+    { label: "HSK exams & quizzes", value: exams },
+    { label: "Exam attempts", value: attempts },
+    { label: "Vocabulary items", value: vocabItems },
   ];
 
   return (
-    <main className="mx-auto max-w-7xl px-5 py-12 sm:px-8">
-      <h1 className="text-3xl font-black text-ink">Mandario Overview</h1>
-      <Link className="mt-4 inline-block font-bold text-vermilion-600" href="/admin/users" prefetch={false}>
-        Review learners and manual grants →
-      </Link>
-      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-        {metrics.map((m) => (
-          <div className="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm" key={m.label}>
-            <p className="text-xs font-bold uppercase tracking-wider text-zinc-500">{m.label}</p>
-            <p className="mt-2 text-3xl font-black text-ink">{m.value}</p>
-          </div>
-        ))}
-      </div>
+    <main className="admin-overview">
+      <header className="admin-overview__hero">
+        <div className="admin-overview__intro">
+          <p className="admin-eyebrow">Mandario · Administration</p>
+          <h1>Admin overview</h1>
+          <p className="admin-overview__lede">Edit the Chinese curriculum, manage assessments, and review learner activity.</p>
+          <Link className="admin-overview__primary" href="/admin/lessons" prefetch={false}>
+            <LibraryBig size={17} aria-hidden="true" /> Open course lessons <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+        </div>
+        <div className="admin-overview__painting" aria-hidden="true" />
+      </header>
+
+      <section className="admin-overview__section" aria-labelledby="admin-activity-title">
+        <h2 id="admin-activity-title">Platform at a glance</h2>
+        <dl className="admin-overview__metrics">
+          {metrics.map(metric => <div key={metric.label}>
+            <dt>{metric.label}</dt><dd>{numbers.format(metric.value)}</dd>
+          </div>)}
+        </dl>
+      </section>
+
+      <section className="admin-overview__section" aria-labelledby="admin-tools-title">
+        <h2 id="admin-tools-title">Administration tools</h2>
+        <ul className="admin-overview__tools">
+          {workspaces.map(({ label, href, note, icon: Icon }) => <li key={href}>
+            <Link href={href} prefetch={false}>
+              <span className="admin-overview__tool-icon"><Icon aria-hidden="true" size={20} strokeWidth={1.6} /></span>
+              <span><strong>{label}</strong><small>{note}</small></span>
+              <ArrowRight aria-hidden="true" size={17} />
+            </Link>
+          </li>)}
+        </ul>
+      </section>
     </main>
   );
 }

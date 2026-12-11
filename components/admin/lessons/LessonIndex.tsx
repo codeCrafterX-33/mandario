@@ -34,7 +34,7 @@ export function LessonIndex() {
   const pages = Math.max(1, Math.ceil(ordered.length / pageSize));
   const current = Math.min(page, pages - 1);
   return <>
-    <header className="la-page-head"><div><p className="la-kicker">Mandario · Course authoring</p><h1>Course lessons</h1>
+    <header className="la-page-head la-catalogue-head"><div><p className="la-kicker">Mandario · Course authoring</p><h1>Course lessons</h1>
       <p>Write privately, preview each activity, and publish when it’s ready for learners.</p></div>
       <Link className="la-btn la-primary" href={track ? `/admin/lessons/new?track=${encodeURIComponent(track)}` : "/admin/lessons/new"} prefetch={false}>New lesson</Link>
     </header>
@@ -52,7 +52,7 @@ export function LessonIndex() {
             {ordered.slice(current * pageSize, (current + 1) * pageSize).map(item => <li key={item.slug}>
               <div><span className="la-small">{trackName(item.trackId)} · Unit {item.unitNumber} · Lesson {item.lessonNumber}</span>
                 <Link href={editorUrl(item.slug)} className="la-list-title" prefetch={false}>{item.title || item.slug}</Link><small>{item.slug}</small></div>
-              <span className={`la-badge ${item.hasDraft ? "la-badge-draft" : ""}`}>{stateText(item)}</span>
+              <span className={`la-badge ${item.hasDraft ? "la-badge-draft" : item.hasLive ? "" : "la-badge-neutral"}`}>{stateText(item)}</span>
             </li>)}
           </ul> : <p className="la-empty">No lessons match these filters. Try another title, course, or status.</p>}
           {pages > 1 && <nav className="la-actions" aria-label="Lesson catalogue pages">

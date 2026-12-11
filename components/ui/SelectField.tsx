@@ -4,16 +4,20 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { Check, ChevronDown } from "lucide-react";
 import styles from "./select-field.module.css";
 
-export function SelectField({ label, name, defaultValue, value: controlledValue, onValueChange, options, placeholder }: {
+export function SelectField({ label, name, defaultValue, value: controlledValue, onValueChange, options, placeholder, id: providedId, describedBy, required }: {
   label: string;
   name: string;
+  id?: string;
+  describedBy?: string;
+  required?: boolean;
   defaultValue?: string;
   value?: string;
   onValueChange?: (value: string) => void;
   placeholder?: string;
   options: Array<{ value: string; label: string }>;
 }) {
-  const id = useId();
+  const generatedId = useId();
+  const id = providedId ?? generatedId;
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const [localValue, setLocalValue] = useState(defaultValue ?? options[0]?.value ?? "");
@@ -86,6 +90,8 @@ export function SelectField({ label, name, defaultValue, value: controlledValue,
         type="button"
         role="combobox"
         aria-haspopup="listbox"
+        aria-describedby={describedBy}
+        aria-required={required || undefined}
         aria-expanded={open}
         aria-controls={`${id}-list`}
         aria-labelledby={`${id}-label ${id}-value`}

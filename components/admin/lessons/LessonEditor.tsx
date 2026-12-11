@@ -125,7 +125,7 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
     <header className="la-page-head"><div><p className="la-kicker">Mandario · Lesson editor</p>
       <h1>{form.title || (savedSlug ? "Edit lesson" : "New lesson")}</h1>
       <p>{trackName(form.trackId)}{form.number ? ` · Lesson ${form.number}` : ""}{savedSlug ? ` · ${savedSlug}` : ""}</p></div>
-      <div className="la-state"><span className="la-badge">{record?.hasLive ? record.publishedVersion == null ? "Live: original" : `Live: revision ${record.publishedVersion}` : "Not live"}</span>
+      <div className="la-state"><span className={record?.hasLive ? "la-badge" : "la-badge la-badge-neutral"}>{record?.hasLive ? record.publishedVersion == null ? "Live: original" : `Live: revision ${record.publishedVersion}` : "Not live"}</span>
         <span className="la-badge la-badge-draft">{dirty ? "Unsaved edits" : expected > 0 ? `Saved: revision ${expected}` : locked ? "Original content" : "New worksheet"}</span></div>
     </header>
     <div className="la-editor-top">
