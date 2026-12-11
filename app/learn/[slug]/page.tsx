@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { allCourseLessons } from '@/lib/chinese-course';
 import { getPublishedLessonAndNext } from '@/lib/published-course-reader';
 import { LessonStudio } from '@/components/learn/LessonStudio';
-import { characterLabCatalogue } from '@/lib/character-lab-corpus';
+import { characterLabLessonIds } from '@/lib/published-character-lab';
 import { getHskUnitCheckpointForLesson } from '@/lib/hsk-unit-checkpoints';
 import '@/components/learn/learn.css';
 
@@ -37,7 +37,7 @@ export default async function LessonPage({
   const published = await getPublishedLessonAndNext((await params).slug);
   if (!published) notFound();
   const {lesson, nextLesson, vocabularyDeckReady} = published;
-  const hasCharacterLabSet = characterLabCatalogue.some(entry => entry.lessonSlugs.includes(lesson.slug));
+  const hasCharacterLabSet = characterLabLessonIds(lesson,published.isPublished).length > 0;
   const checkpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
   const unitCheckpoint = checkpoint ? { slug: checkpoint.slug, unitNumber: checkpoint.unitNumber } : null;
   return (

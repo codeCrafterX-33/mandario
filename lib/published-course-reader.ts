@@ -49,5 +49,5 @@ export const getPublishedLessonAndNext = cache(async (slug:string) => {
   const lesson = catalog.findLesson(slug);
   const next = catalog.nextLesson(slug);
   const nextLesson = next && {slug:next.slug, title:next.title, number:next.number};
-  return lesson ? {lesson, nextLesson, vocabularyDeckReady:catalog.vocabularyDeckMatches(slug)} : undefined;
+  return lesson ? {lesson, nextLesson, isPublished:catalog.publishedSlugs.has(slug), vocabularyDeckReady:catalog.vocabularyDeckMatches(slug)} : undefined;
 });
