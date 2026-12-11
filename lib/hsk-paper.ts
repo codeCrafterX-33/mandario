@@ -71,3 +71,13 @@ export function startReadingAfterReview(config: PaperConfig, startedAtMs: number
   const transferSeconds = phase.elapsed - config.listeningSeconds;
   return { paper: { ...config, transferSeconds }, skippedSeconds: config.transferSeconds - transferSeconds };
 }
+
+/** Name only the sections actually present; a paper's HSK level isn't its coverage. */
+export function paperSectionLabel(sections: readonly string[]) {
+  const titles = ["LISTENING", "READING", "VOCABULARY", "GRAMMAR", "WRITING"]
+    .filter(section => sections.includes(section)).map(section => section.toLowerCase());
+  if (!titles.length) return "Practice paper";
+  const last = titles.pop()!;
+  const label = titles.length ? `${titles.join(", ")} and ${last}` : last;
+  return `${label[0].toUpperCase()}${label.slice(1)} practice`;
+}

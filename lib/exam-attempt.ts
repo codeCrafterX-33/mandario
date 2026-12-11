@@ -51,3 +51,15 @@ export function normalizeAttemptState({
     selectedAnswers: getAttemptAnswers(selectedAnswers),
   };
 }
+
+/** The answer sheet as accepted by the server (never a question/answer key). */
+export type ExamSheet = Pick<DatabaseAttemptState, "currentQuestionIndex" | "selectedAnswers" | "reviewQuestionIds">;
+export type AttemptWriteResult = {
+  attemptId: string;
+  status: AttemptStatus;
+  progressRevision: number;
+  accepted: boolean;
+  expiresAt?: string;
+  savedState?: ExamSheet;
+  rejectedQuestionIds?: number[];
+};
