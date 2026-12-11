@@ -30,8 +30,9 @@ async function load(userId: string | null = "learner-a", allowed = true) {
       },
     } } },
   });
-  const request = (method: string, body: unknown, origin = "https://mandario.test") => new Request("https://mandario.test/api/study-notes", { method, headers: { origin, "content-type": "application/json" }, body: JSON.stringify(body) });
-  return { route, rows, writes, request };
+  const rawRequest = (method: string, body: unknown, origin = "https://mandario.test") => new Request("https://mandario.test/api/study-notes", { method, headers: { origin, "content-type": "application/json" }, body: JSON.stringify(body) });
+  const request = (method: string, note: unknown, origin?: string) => rawRequest(method, { accountId: userId, note }, origin);
+  return { route, rows, writes, request, rawRequest };
 }
 test("notes reject anonymous, unauthorized, foreign-origin, and invalid writes", async () => {
   for (const [user, allowed, status] of [[null, true, 401], ["learner-a", false, 403]] as const) {
@@ -57,4 +58,20 @@ test("notes isolate ownership and reject stale edits and deletes", async () => {
   assert.equal((await h.route.DELETE(h.request("DELETE", { id: "other", revision: 0 }))).status, 409);
   assert.equal(h.rows.get("other")?.content, "Secret");
   assert.equal((await h.route.DELETE(h.request("DELETE", { id: draft.id, revision: 1 }))).status, 200);
+});
+
+test("a notebook stays bound to the account which opened it for every mutation", async () => {
+  const h = await load("learner-b");
+  const expected = { error: "Your account changed. Switch back to the account you opened this notebook with.", code: "ACCOUNT_CHANGED" };
+  for (const method of ["POST", "PATCH", "DELETE"] as const) {
+    const note = { ...draft, revision: 0 };
+    const response = await h.route[method](h.rawRequest(method, { accountId: "learner-a", note }));
+    assert.equal(response.status, 403);
+    assert.deepEqual(await response.json(), expected);
+    // Tabs opened before the account-bound protocol must be reloaded rather than guessed.
+    const legacy = await h.route[method](h.rawRequest(method, note));
+    assert.equal(legacy.status, 428);
+  }
+  assert.equal(h.writes.length, 0);
+  assert.equal(h.rows.size, 0);
 });

@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useId, useState } from "react";
+import { useAuth } from "@clerk/nextjs";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { SelectField } from "@/components/ui/SelectField";
@@ -16,9 +17,21 @@ function notesPageHref(page: number, lesson: string) {
   return `/profile/notes${query.size ? `?${query}` : ""}`;
 }
 
-export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageCount, totalNotes, detail = false, userId }: {
+type NotebookProps = {
   userId: string | null; notes: Note[]; lessons: { value: string; label: string }[]; initialLesson: string; enabled: boolean; page: number; pageCount: number; totalNotes: number; detail?: boolean;
-}) {
+};
+type AccountState = "ready" | "loading" | "changed";
+type PendingWrite = { method: "POST" | "PATCH" | "DELETE"; data: object };
+
+export function StudyNotes(props: NotebookProps) {
+  // Preview pages without Clerk have no account or private notebook content.
+  return props.userId ? <AccountNotebook key={props.userId} {...props} /> : <Notebook {...props} accountState="ready" />;
+}
+function AccountNotebook(props: NotebookProps) {
+  const { isLoaded, userId } = useAuth();
+  return <Notebook {...props} accountState={!isLoaded ? "loading" : userId === props.userId ? "ready" : "changed"} />;
+}
+function Notebook({ notes, lessons, initialLesson, enabled, page, pageCount, totalNotes, detail = false, userId, accountState }: NotebookProps & { accountState: AccountState }) {
   const router = useRouter();
   const editorId = useId();
   const readerId = useId();
@@ -37,6 +50,7 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
   const [message, setMessage] = useState("");
   const [error, setError] = useState(false);
   const [saveConflict, setSaveConflict] = useState(false);
+  const [blockedWrite, setBlockedWrite] = useState<PendingWrite | null>(null);
   const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
   const latest = detail ? notes[0] ?? null : null;
   const noteId = latest?.id ?? null;
@@ -46,6 +60,7 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
   const [draftReady, setDraftReady] = useState(false);
   const [draftStorageError, setDraftStorageError] = useState(false);
   useEffect(() => {
+    if (accountState !== "ready" || draftReady) return;
     try {
       const draft = draftKey ? readStudyNoteDraft(sessionStorage.getItem(draftKey), noteId) : null;
       if (draft) {
@@ -55,7 +70,7 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
       }
     } catch { setDraftStorageError(true); }
     setDraftReady(true);
-  }, [draftKey, noteId]);
+  }, [accountState, draftReady, draftKey, noteId]);
   const dirty = editing ? title !== editing.title || content !== editing.content || lesson !== (editing.lessonSlug ?? "") : Boolean(title || content);
   useEffect(() => {
     if (!dirty) return;
@@ -73,15 +88,23 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
   }, [draftReady, draftKey, dirty, id, title, content, lesson, editing]);
   function reset() {
     try { if (draftKey) sessionStorage.removeItem(draftKey); } catch { setDraftStorageError(true); } setEditing(null); setId(""); setTitle(""); setContent(""); setLesson(initialLesson); setSaveConflict(false); }
-  async function write(method: string, data: object) {
+  async function write(method: PendingWrite["method"], data: object) {
+    if (!userId || accountState !== "ready") return;
     setBusy(true); setMessage(""); setError(false);
     try {
-      const response = await fetch("/api/study-notes", { method, headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+      const response = await fetch("/api/study-notes", { method, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ accountId: userId, note: data }) });
       const result = await response.json();
       if (!response.ok) {
-        if (response.status === 409 && method === "PATCH") setSaveConflict(true);
+        if (result.code === "ACCOUNT_CHANGED" || response.status === 401) {
+          setBlockedWrite({ method, data });
+        } else if (response.status === 409 || result.code === "NOTE_INVALID") {
+          // Only the bound owner can receive a note validation or revision error.
+          setBlockedWrite(null);
+          if (response.status === 409 && method === "PATCH") setSaveConflict(true);
+        }
         throw new Error(result.error ?? "Please try again.");
       }
+      setBlockedWrite(null);
       if (method !== "DELETE" || editing?.id === (data as Note).id) reset();
       setConfirmDelete(null); setMessage(method === "DELETE" ? "Note deleted." : "Note saved.");
       if (method === "DELETE" && detail) { router.push("/profile/notes"); return; }
@@ -90,7 +113,22 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
     } catch (error) { setError(true); setMessage((error as Error).message); }
     finally { setBusy(false); }
   }
+  // Keep the original editor mounted so even an in-memory draft survives a
+  // session change. Do not render private titles, saved notes or text meanwhile.
+  if (accountState === "loading") return <p role="status">Opening notebook…</p>;
+  if (accountState === "changed" || blockedWrite) return <section className="mt-6" role="alert">
+    <p>Your account changed. Switch back to the account you opened this notebook with.</p>
+    {draftStorageError && <p>Keep this tab open to preserve your draft.</p>}
+    {blockedWrite && accountState === "ready" && <button type="button" disabled={busy} className="min-h-11 font-semibold underline"
+      onClick={() => void write(blockedWrite.method, blockedWrite.data)}>
+      {blockedWrite.method === "DELETE" ? "Retry delete" : "Retry save"}
+    </button>}
+  </section>;
   return <>
+    {detail && latest && <header className="mt-6 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+      <h1 className="min-w-0 break-words text-4xl font-black tracking-tight sm:text-5xl">{latest.title}</h1>
+      {latest.lessonSlug && <Link href={revisionBookHref(latest.lessonSlug, `/profile/notes/${latest.id}`)} className="inline-flex min-h-11 items-center text-sm font-bold text-emerald-950 underline">Open lesson revision →</Link>}
+    </header>}
     <div className="mt-6 flex flex-wrap items-center gap-3">
       <button type="button" disabled={busy} aria-expanded={editorOpen} aria-controls={editorId} onClick={() => { if (detail && notes[0] && !editing && !editorOpen) { const note = notes[0]; setEditing(note); setTitle(note.title); setContent(note.content); setLesson(note.lessonSlug ?? ""); } setEditorOpen(open => !open); }} className="min-h-11 rounded-xl bg-emerald-950 px-5 font-bold text-white disabled:opacity-50">{editorOpen ? "Hide note editor" : editing ? "Reveal note editor" : dirty ? "Continue draft" : detail ? "Edit note" : "Write a note"}</button>
       {!detail && <button type="button" aria-expanded={notesOpen} aria-controls={readerId} onClick={() => setNotesOpen(open => !open)} className="min-h-11 rounded-xl border border-[#cdbfa9] bg-[#fffaf0] px-5 font-bold text-emerald-950">{notesOpen ? "Hide saved notes" : "Reveal saved notes"}</button>}

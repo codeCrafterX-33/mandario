@@ -14,7 +14,17 @@ async function mutate(request: Request) {
     const userId = await syncCurrentClerkUser();
     if (!userId) return NextResponse.json({ error: "Sign in to save notes." }, { status: 401 });
     if (!(await canAccessLearningLibrary(userId))) return NextResponse.json({ error: "Learning access required." }, { status: 403 });
-    const body = await readBoundedJson(request);
+    // Keep note data inside the envelope: older deployments reject it as an invalid
+    // note rather than silently treating the current session as its intended owner.
+    const input = await readBoundedJson(request);
+    if (!input || typeof input !== "object" || !("accountId" in input) ||
+        typeof input.accountId !== "string" || !input.accountId || !("note" in input)) {
+      return NextResponse.json({ error: "Reload your notebook before trying again." }, { status: 428 });
+    }
+    if (input.accountId !== userId) {
+      return NextResponse.json({ code: "ACCOUNT_CHANGED", error: "Your account changed. Switch back to the account you opened this notebook with." }, { status: 403 });
+    }
+    const body = input.note;
     const slug = body && typeof body === "object" && "lessonSlug" in body && typeof body.lessonSlug === "string" ? body.lessonSlug : "";
     const lessons = request.method !== "DELETE" && slug ? await getPublishedLessonsBySlug([slug]) : null;
     let note;
@@ -25,7 +35,7 @@ async function mutate(request: Request) {
         note = { id: body.id };
       } else note = parsePersonalNote(body, value => !!lessons?.findLesson(value));
       if (request.method !== "POST") revision = noteRevision((body as Record<string, unknown>).revision);
-    } catch (error) { return NextResponse.json({ error: (error as Error).message }, { status: 400 }); }
+    } catch (error) { return NextResponse.json({ code: "NOTE_INVALID", error: (error as Error).message }, { status: 400 }); }
     if (request.method === "POST") {
       const data = note as ReturnType<typeof parsePersonalNote>;
       // Client-generated IDs make retries safe, without overwriting an existing note.
