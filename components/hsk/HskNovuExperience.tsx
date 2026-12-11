@@ -1385,9 +1385,8 @@ export function HskNovuExperience({
                   </span>
                 </h2>
                 <p className="novu-panel-body">
-                  Train with official-style <span className="novu-accent">HSK</span> exam rooms
-                  featuring section timers, listening audio labs, and automatic local progress
-                  recovery.
+                  Take an <span className="novu-accent">HSK</span> practice exam with timed
+                  sections and listening questions. Then review the answers you missed.
                 </p>
               </article>
 

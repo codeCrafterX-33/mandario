@@ -206,7 +206,7 @@ export function LessonStudio({
       lg: "Large (A+)",
       xl: "Extra Large (A++)",
     };
-    setSizeToast(`Reading size set to ${labelMap[next]} — saved across all lessons.`);
+    setSizeToast(`Text size: ${labelMap[next]}.`);
     try {
       localStorage.setItem(TEXT_SIZE_PREF_KEY, next);
     } catch {
@@ -270,6 +270,11 @@ export function LessonStudio({
     return () => observer.disconnect();
   }, [index, lesson.steps, showPinyin, textSize, progress]);
 
+  const progressNotice = saveState === "error" ? "Your changes couldn’t be saved."
+    : !accountSynced && storageError ? "Your progress may be lost when you leave this page."
+    : !ready ? "Loading your progress…"
+    : !userId ? "Progress stays on this device."
+    : null;
   const done = completedLessonSteps(lesson, progress);
   const step = lesson.steps[index];
   const lessonCompleted = ready && lesson.steps.length > 0 && done.length === lesson.steps.length;
@@ -484,20 +489,10 @@ export function LessonStudio({
             </div>
           </header>
 
-        <p className="learn-storage" role="status">
-          {saveState === "error" ? "Changes could not be synced to your account. Retry when you’re connected."
-            : saveState === "saving" ? "Saving changes…"
-            : accountSynced
-            ? "Progress synced to your account"
-            : storageError
-              ? "Storage unavailable: progress lasts for this visit only."
-              : ready
-                ? "Progress saved on this device"
-                : "Loading your trail…"}
-        </p>
+        {progressNotice && <p className="learn-storage" role="status">{progressNotice}</p>}
 
-        {wordStorageError && <p role="alert">Browser storage is unavailable for pending Word Bank changes. Keep this page open until your changes sync.</p>}
-        {loadError && <p role="alert">Your account progress could not be loaded. Your activity is kept on this device. <button type="button" onClick={() => retryLoad.current()}>Retry loading progress</button></p>}
+        {wordStorageError && <p role="alert">Your Word Bank changes aren’t saved yet. Keep this page open.</p>}
+        {loadError && <p role="alert">Couldn’t load your saved progress. <button type="button" onClick={() => retryLoad.current()}>Retry loading progress</button></p>}
         {saveState === "error" && <button type="button" onClick={retrySave}>Retry saving</button>}
 
         <nav ref={activityTrailRef} className="learn-trail" aria-label="Lesson activities">

@@ -98,9 +98,9 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
         ? { action, slug: target, expectedVersion: expected, lesson: checked.lesson }
         : { action, slug: target, expectedVersion: expected, version });
       accept(data);
-      setMessage(action === "save" ? `Draft saved as revision ${data.latestVersion}. The live lesson is unchanged.`
-        : action === "publish" ? `Published. Learners now see revision ${data.publishedVersion ?? data.latestVersion}.`
-          : `${versionName(version)} restored as draft ${data.latestVersion}. The live lesson is unchanged.`);
+      setMessage(action === "save" ? `Draft saved.`
+        : action === "publish" ? `Published for learners.`
+          : `Restored as a draft. The live lesson is unchanged.`);
       if (!slug && action === "save") router.replace(editorUrl(target), { scroll: false });
     } catch (error) { handleFailure(error); }
     finally { writing.current = false; setBusy(false); }
@@ -113,7 +113,7 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
     finally { writing.current = false; setBusy(false); }
   }
   const cancelLeave = (event: { preventDefault(): void }) => {
-    if (dirty && !window.confirm("Leave without saving your local edits?")) event.preventDefault();
+    if (dirty && !window.confirm("Leave without saving your changes?")) event.preventDefault();
   };
 
   if (loading) return <p className="la-panel" role="status">Loading lesson editor…</p>;
@@ -138,7 +138,7 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
     {failure && <section className="la-alert" role="alert"><strong>{failure}</strong>
       {issues.length > 0 && <ul>{issues.map((item, i) => <li key={i}><button className="la-issue-link" onClick={() => jump(item)}>{item}</button></li>)}</ul>}
     </section>}
-    {conflict && <section className="la-conflict" aria-label="Resolve edit conflict"><h2>Your local edits are still here</h2><p>Another change was saved first. Compare the latest version, copy any local changes you want to keep, then load the newer version before editing again.</p>
+    {conflict && <section className="la-conflict" aria-label="Resolve edit conflict"><h2>Your edits are still here</h2><p>Another change was saved first. Compare the latest version, copy any local changes you want to keep, then load the newer version before editing again.</p>
       <button type="button" disabled={busy} className="la-btn" onClick={compareLatest}>Compare with latest saved version</button>
       {latest && <><div className="la-compare"><label className="la-field">Your unsaved worksheet<textarea className="la-json" rows={8} readOnly value={checked.errors.length ? JSON.stringify(form, null, 2) : JSON.stringify(checked.lesson, null, 2)} /></label>
         <label className="la-field">Latest saved version ({latest.latestVersion})<textarea className="la-json" rows={8} readOnly value={JSON.stringify(latest.lesson, null, 2)} /></label></div>
@@ -174,7 +174,7 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
     </section>}
 
     <footer className="la-savebar"><div><strong>{busy ? "Working…" : dirty ? "Unsaved changes" : "Draft workspace"}</strong>
-      <small>{conflict ? "Resolve the version conflict before saving." : dirty ? "Save your changes before publishing." : "Saving a draft does not change the live course."}</small></div>
+      {(conflict || dirty) && <small>{conflict ? "Resolve the version conflict before saving." : "Save your changes before publishing."}</small>}</div>
       <div className="la-actions"><button className="la-btn la-primary" type="button" disabled={busy || conflict || (!dirty && expected > 0)}
         onClick={() => { setConfirm(null); void submit("save"); }}>Save draft</button>
         <button type="button" className="la-btn" disabled={!publishReady} onClick={() => setConfirm({ action: "publish", version: expected })}>Publish…</button></div>

@@ -354,9 +354,8 @@ export function VocabularyStudio({
 
   return (
     <section className="mt-10 space-y-8">
-      {progressSaveState === 'saving' && <p role="status">Saving vocabulary progress…</p>}
-      {progressSaveState === 'saved' && <p role="status">Vocabulary progress saved to your account.</p>}
-      {progressSaveState === 'recovered' && <p role="status">Saved progress checked. The previous answer may not have been recorded. You can continue now.</p>}
+      {progressSaveState === 'saving' && <p role="status">Saving answer…</p>}
+      {progressSaveState === 'recovered' && <p role="status">You can continue. Your last answer may not have been recorded.</p>}
       {progressSaveState === 'error' && <p role="alert">
         {pendingReview.current?.mayHaveReachedServer ? "We couldn’t confirm your last answer. Check saved progress before continuing." : "You’re offline. Reconnect to save your answer."}{" "}
         <button type="button" className="font-semibold underline" onClick={() => void recoverProgress()}>

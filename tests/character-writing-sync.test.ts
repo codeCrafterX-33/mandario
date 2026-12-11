@@ -71,6 +71,7 @@ test('an offline score survives remount, posts the same ID and leaves no confirm
   first.recordOutcome('火', 'ungraded', 100);
   await first.sync();
   assert.equal(first.getSnapshot().status, 'pending');
+  assert.equal(first.getSnapshot().syncDelayed, true);
   assert.equal(first.progressRef.current.水.attempts, 1);
   assert.equal(store.length, 1);
   first.stop();
@@ -78,6 +79,7 @@ test('an offline score survives remount, posts the same ID and leaves no confirm
   const second = create('A', store, server.request);
   await second.start();
   assert.equal(second.getSnapshot().status, 'synced');
+  assert.equal(second.getSnapshot().syncDelayed, false);
   assert.equal(second.progressRef.current.水.attempts, 1);
   assert.equal(store.length, 0);
   assert.equal(server.posted.length, 1);

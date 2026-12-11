@@ -161,7 +161,7 @@ export function SiteFooter() {
             </Link>
 
             <p className="mf-brand-blurb">
-              Comprehensive Mandarin Chinese lessons, timed HSK 1–6 mock exams, and daily listening &amp; character craft.
+              Mandarin lessons, listening and handwriting practice, and timed HSK 1–6 mock exams.
             </p>
 
             <ul className="mf-contact-list">

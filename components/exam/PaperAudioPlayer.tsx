@@ -68,7 +68,7 @@ export function PaperAudioPlayer({
     syncControllerRef.current = controller;
     controller.requestSeek();
 
-    const onPlaying = () => { setPlaying(true); setMessage("Playing"); };
+    const onPlaying = () => { setPlaying(true); setMessage(""); };
     const onWaiting = () => { setPlaying(false); setMessage("Loading audio…"); };
     const onMetadata = () => {
       if (Number.isFinite(audio.duration) && audio.duration > 0) setDuration(audio.duration);
@@ -124,7 +124,7 @@ export function PaperAudioPlayer({
   }, [play, sync, prepareAudio, src, startedAtMs, listeningSeconds, nowMs]);
   return <div className="rounded-2xl border border-zinc-300 bg-paper p-4">
     <p className="text-sm font-bold">Listening audio</p>
-    <p className="mt-2 text-xs leading-5 text-zinc-600" role="status">{message}</p>
+    <p className={message ? "mt-2 text-xs leading-5 text-zinc-600" : "sr-only"} role="status">{message}</p>
     <div className="mt-4" aria-label="Listening recording position at current exam time">
       <div className="mb-2 flex justify-between gap-3 text-xs font-semibold text-zinc-600">
         <span>Audio progress</span>

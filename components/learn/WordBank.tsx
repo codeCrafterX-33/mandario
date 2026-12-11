@@ -29,9 +29,8 @@ export function WordBank({ initialWords, userId }: { initialWords: SavedWordEntr
     try { localStorage.setItem(savedWordsStorageKey(userId), JSON.stringify(next)); } catch { /* Keep the deck usable without local storage. */ }
   }
   return <>
-    {wordStorageError && <p role="alert">This browser could not keep your unsynced changes. Keep this page open until they save.</p>}
+    {wordStorageError && <p role="alert">Your Word Bank changes aren’t saved yet. Keep this page open.</p>}
     {saveState === "error" && <p role="alert">Your changes could not be saved. Keep this page open. <button type="button" onClick={retrySave}>Retry saving</button></p>}
-    {saveState === "saving" && <p role="status">Saving changes…</p>}
     {ready ? <div className={styles.book}><SavedWordsDeck words={words} trackId="elementary-1" onRemove={remove} /></div> : <p role="status">Loading your word bank…</p>}
     {ready && words.length === 0 && <Link href="/vocabulary" className="mt-4 inline-flex min-h-11 items-center font-bold underline underline-offset-4">Find words to save →</Link>}
   </>;

@@ -16,13 +16,13 @@ async function editorActor() {
   const { userId } = await auth();
   if (!userId) throw new LessonEditorError(401, "Sign in to manage lessons.");
   if (!(await isCurrentUserAdmin())) throw new LessonEditorError(403, "Administrator access is required.");
-  if (!isDatabaseConfigured()) throw new LessonEditorError(503, "The lesson database is unavailable.");
+  if (!isDatabaseConfigured()) throw new LessonEditorError(503, "The lesson editor is temporarily unavailable.");
   return userId;
 }
 function failed(error: unknown) {
   if (error instanceof LessonEditorError) return json({ error: error.message, ...(error.issues && { issues: error.issues }) }, error.status);
   if (error instanceof RequestValidationError) return json({ error: error.message }, error.status);
-  return json({ error: "The lesson database could not complete this request. Keep your draft and check the latest revision before retrying." }, 503);
+  return json({ error: "Couldn’t complete the request. Keep your draft and check the latest revision before trying again." }, 503);
 }
 export async function GET(request: Request) {
   try {

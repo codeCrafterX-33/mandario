@@ -62,6 +62,6 @@ export function LessonContent({ form, section, onSection, onContent }: { form: L
         placeholder={shape === "array" ? "[]" : "{}"} onChange={e => { setFormatError(""); onContent(e.target.value); }} />
     </label>
     {formatError && <p className="la-alert" role="alert">{formatError}</p>}
-    <p className="la-help">Optional sections may be left blank. Keep existing activity IDs and registered media references. Saving checks the complete lesson, including sections you have not opened.</p>
+    <p className="la-help">Optional sections can be left blank. Keep existing activity IDs and media references.</p>
   </div>;
 }

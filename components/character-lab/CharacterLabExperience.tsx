@@ -62,7 +62,7 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
   const [results, setResults] = useState<Result[]>([]);
   const [canGrade, setCanGrade] = useState(false);
   const [now, setNow] = useState(0);
-  const { progress, progressRef, ready, status, recordOutcome, hasUndurableChanges, legacyConflict } = useCharacterWritingSync(userId, syncEnabled);
+  const { progress, progressRef, ready, status, recordOutcome, hasUndurableChanges, legacyConflict, syncDelayed } = useCharacterWritingSync(userId, syncEnabled);
   const resultRef = useRef<Result | null>(null);
   const viewHeading = useRef<HTMLHeadingElement>(null);
   const feedbackRef = useRef<HTMLDivElement>(null);
@@ -150,8 +150,8 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
 
   return (
     <div className="character-lab-app">
-      {legacyConflict && <p className="character-lab-notice" role="status">Some older writing progress couldn’t be merged. It’s still on this device; new practice can sync to your account.</p>}
-      {status === "pending" && <p className="character-lab-notice" role="status">Your latest practice is waiting to sync to your account.</p>}
+      {syncDelayed && <p className="character-lab-notice" role="status">Couldn’t sync. Your work is saved on this device.</p>}
+      {legacyConflict && <p className="character-lab-notice" role="status">Some older writing progress couldn’t be added to your account. It’s still saved on this device.</p>}
       {status === "unavailable" && <p className="character-lab-notice" role="status">{hasUndurableChanges ? "This practice isn’t saved yet. Keep this tab open until it syncs." : "Couldn’t load your saved writing progress. You can still practise."}</p>}
       {status === "disabled" && <p className="character-lab-notice">Writing progress won’t be saved in this preview.</p>}
 
@@ -174,7 +174,7 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
             <div className="character-lab-panel-head">
               <p className="character-lab-kicker">Writing progress</p>
               <h2>Your practice</h2>
-              <p>{syncEnabled ? "Writing progress syncs to your account, separate from vocabulary progress." : "Writing and vocabulary progress are separate."}</p>
+              <p>{activeLesson ? activeLesson.title : `Across HSK ${level}`}</p>
             </div>
             <dl className="character-lab-metrics">
               <div><dt>Due</dt><dd>{ready ? dueCount : "—"}</dd></div>

@@ -16,7 +16,7 @@ type StorageLike = Pick<Storage, 'length' | 'key' | 'getItem' | 'setItem' | 'rem
 type Dependencies = { storage: () => StorageLike | null; request: WritingTransport; newId: () => string };
 type Snapshot = {
   progress: CharacterWritingProgress; ready: boolean; status: CharacterWritingSyncStatus;
-  hasUndurableChanges: boolean; legacyConflict: boolean; shouldRetry: boolean;
+  hasUndurableChanges: boolean; legacyConflict: boolean; shouldRetry: boolean; syncDelayed: boolean;
 };
 type Legacy = { raw: string; progress: CharacterWritingProgress };
 const glyph = /^\p{Script=Han}$/u;
@@ -109,7 +109,7 @@ export class CharacterWritingSync {
     this.prefix = 'mandario:character-writing:pending:v1:' + JSON.stringify(accountId) + ':';
     this.ready = !this.legacyKey;
     this.snapshot = { progress: this.progressRef.current, ready: this.ready,
-      status: this.legacyKey ? 'loading' : 'disabled', hasUndurableChanges: false, legacyConflict: false, shouldRetry: false };
+      status: this.legacyKey ? 'loading' : 'disabled', hasUndurableChanges: false, legacyConflict: false, shouldRetry: false, syncDelayed: false };
   }
 
   getSnapshot = () => this.snapshot;
@@ -271,7 +271,10 @@ export class CharacterWritingSync {
     const status: CharacterWritingSyncStatus = !this.legacyKey ? 'disabled' : hasUndurableChanges ? 'unavailable'
       : pending ? 'pending' : this.failed || legacyConflict ? 'unavailable' : this.ready ? 'synced' : 'loading';
     this.progressRef.current = progress;
-    this.snapshot = { progress, status, ready: this.ready, hasUndurableChanges, legacyConflict, shouldRetry: this.failed || pending };
+    this.snapshot = {
+      progress, status, ready: this.ready, hasUndurableChanges, legacyConflict, shouldRetry: this.failed || pending,
+      syncDelayed: this.failed && pending && !hasUndurableChanges,
+    };
     this.listeners.forEach(listener => listener());
   }
 }

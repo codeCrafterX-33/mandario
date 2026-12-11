@@ -197,16 +197,15 @@ export function CourseRoadmap({
 
   return (
     <>
-      {wordStorageError && <p role="alert">Browser storage is unavailable for pending Word Bank changes. Keep this page open until your changes sync.</p>}
+      {wordStorageError && <p role="alert">Your Word Bank changes aren’t saved yet. Keep this page open.</p>}
       {saveState === "error" && <p role="alert">Your changes could not be saved. Keep this page open. <button type="button" onClick={retrySave}>Retry saving</button></p>}
-      {saveState === "saving" && <p role="status">Saving changes…</p>}
       {ready && earnedStamps > 0 && resumeLesson && (
         <div className="learn-resume-bar">
           <div>
             <p className="learn-eyebrow">YOUR STUDY TRAIL</p>
             <strong>
               {earnedStamps} of {totalStamps} stamps collected across{" "}
-              {lessons.length} live chapters
+              {lessons.length} {lessons.length === 1 ? "lesson" : "lessons"}
             </strong>
           </div>
           <Link href={`/learn/${resumeLesson.slug}`} className="learn-action" prefetch={false}>

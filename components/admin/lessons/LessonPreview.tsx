@@ -86,7 +86,7 @@ export function LessonPreview({ lesson }: { lesson: Row }) {
   const goals = strings(lesson.goals);
   const episodes = [...(isObject(lesson.listening) ? [lesson.listening] : []), ...list(lesson.listeningEpisodes)];
   return <section className="la-preview" aria-label="Private lesson preview">
-    <div className="la-preview-banner"><strong>Private preview</strong><span>No learner progress, media requests, or submissions.</span></div>
+    <div className="la-preview-banner"><strong>Private preview</strong><span>Only admins can see this preview.</span></div>
     <header className="la-preview-head"><p className="la-kicker">{trackName(value(lesson.trackId))} · Unit {num(lesson.unitNumber) ?? "—"} · Lesson {num(lesson.number) ?? "—"}</p>
       <h2>{value(lesson.title) || "Untitled lesson"}</h2><p lang="zh-CN" className="la-preview-zh">{value(lesson.chinese)}</p>
       {value(lesson.pinyin) && <p lang="zh-Latn-pinyin" className="la-pinyin">{value(lesson.pinyin)}</p>}
@@ -100,7 +100,7 @@ export function LessonPreview({ lesson }: { lesson: Row }) {
       <div className="la-actions"><button className="la-btn" disabled={index === 0} onClick={() => setPosition(index - 1)}>Previous activity</button>
         <button className="la-btn" disabled={index >= steps.length - 1} onClick={() => setPosition(index + 1)}>Next activity</button></div>
     </section></div> : <p className="la-empty">Add an activity in Content → Activity sequence to preview a learner step.</p>}
-    {episodes.length > 0 && <details className="la-media-note"><summary>Attached listening media</summary><p>Playback is off in a private preview.</p>
+    {episodes.length > 0 && <details className="la-media-note"><summary>Attached listening media</summary><p>Audio isn’t available in preview.</p>
       <ul>{episodes.map((ep, i) => <li key={i}>{first(ep, "title", "id") || `Episode ${i + 1}`}</li>)}</ul></details>}
   </section>;
 }

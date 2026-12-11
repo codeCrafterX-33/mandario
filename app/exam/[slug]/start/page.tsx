@@ -81,8 +81,8 @@ export default async function ExamStartPage({
           </span>
         </div>
         <p className="mt-5 text-sm leading-6 text-gray-400">
-          Review the exam briefing before you begin. Your answers are saved as you work,
-          and you can return to an unfinished attempt.
+          Once you start, the timer keeps running even if you leave. You can return to
+          your exam while there’s time left.
         </p>
 
         {paperConfig ? <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-5 text-sm leading-6 text-gray-300">

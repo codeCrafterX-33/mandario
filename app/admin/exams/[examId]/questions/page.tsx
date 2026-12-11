@@ -43,7 +43,7 @@ export default async function AdminExamQuestionsPage({
           <textarea className="rounded-xl border border-zinc-300 px-3 py-2 text-sm sm:col-span-2" name="questionText" placeholder="Mandarin prompt / question text" required rows={2} />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="pinyin" placeholder="Pinyin (optional)" />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="englishTranslation" placeholder="English translation (optional)" />
-          <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm sm:col-span-2" name="audioUrl" placeholder="Audio URL (optional; leave blank for zh-CN speech synthesis)" />
+          <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm sm:col-span-2" name="audioUrl" placeholder="Audio URL (optional; leave blank for Mandarin text-to-speech)" />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="optionA" placeholder="Option A" required />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="optionB" placeholder="Option B" required />
           <input className="rounded-xl border border-zinc-300 px-3 py-2 text-sm" name="optionC" placeholder="Option C" />

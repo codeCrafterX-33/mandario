@@ -100,7 +100,9 @@ export function BeginExamButton({ slug, retake, title, durationMinutes, paperCon
         </dl>
         <p className="text-sm leading-6 text-zinc-600">Your timer starts when the audio begins. Each section closes when its time ends. Your answers are saved as you work.</p>
       </> : <p className="my-5 text-sm leading-6 text-zinc-600">You have {durationMinutes} minutes. Your answers are saved as you work. Review them before you submit.</p>}
-      <p role="status" className="mt-4 text-sm text-zinc-600">{pending ? "Opening your exam…" : !ready && !error ? "Preparing your audio. Your time has not started." : paperConfig && !error ? "Audio is ready. Select Start listening when you’re ready." : ""}</p>
+      <p role="status" className={!pending && !ready && !error ? "mt-4 text-sm text-zinc-600" : "sr-only"}>
+        {pending ? "Starting exam…" : !ready && !error ? "Loading audio. Your timer hasn’t started." : paperConfig && !error ? "Audio ready." : ""}
+      </p>
       {error && <p role="alert" className="mt-3 text-sm text-red-700">{error}</p>}
       <div className="mt-6 flex flex-wrap justify-end gap-3">
         <button type="button" disabled={pending} onClick={close} className="rounded-full border border-zinc-300 px-5 py-3 text-sm font-bold disabled:opacity-50">Not yet</button>

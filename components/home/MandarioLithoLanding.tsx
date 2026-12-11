@@ -132,9 +132,8 @@ export function MandarioLithoLanding() {
               MASTER <span className="litho-text-outline">REAL</span> MANDARIN
             </h1>
             <p className="litho-subtitle" id="main-description">
-              We combine <strong>comprehensive Chinese</strong> with official-style{" "}
-              <strong>HSK mock exams</strong>, helping learners master tones, vocabulary, and{" "}
-              <strong>listening fluency.</strong>
+              Practice <strong>Mandarin tones and vocabulary</strong>, listen to conversations,
+              and get ready for test day with <strong>timed HSK mock exams.</strong>
             </p>
             <nav className="litho-hero-actions" aria-label="Exams and vocabulary">
               <Link href="/hsk-exams" prefetch={false}>
@@ -168,7 +167,7 @@ export function MandarioLithoLanding() {
                     <div>Real Exam Simulation</div>
                   </li>
                   <li>
-                    <div>Section Accuracy Breakdown</div>
+                    <div>Accuracy by Section</div>
                   </li>
                 </ul>
               </div>
@@ -177,10 +176,10 @@ export function MandarioLithoLanding() {
                 <h3>Listening</h3>
                 <ul>
                   <li>
-                    <div>Native Mandarin Audio</div>
+                    <div>Mandarin Recordings</div>
                   </li>
                   <li>
-                    <div>0.8x &amp; 1.0x Speed Lab</div>
+                    <div>Normal or Slower Playback</div>
                   </li>
                   <li>
                     <div>Dialogue Comprehension</div>
@@ -195,7 +194,7 @@ export function MandarioLithoLanding() {
                     <div>Interactive Flashcards</div>
                   </li>
                   <li>
-                    <div>Pinyin &amp; Hanzi Toggles</div>
+                    <div>Practice With or Without Pinyin</div>
                   </li>
                   <li>
                     <div>Quick Recall Quizzes</div>
@@ -233,9 +232,8 @@ export function MandarioLithoLanding() {
                 PATHWAY
               </h2>
               <p className="litho-subtitle">
-                A structured journey from <strong>HSK 1 foundations</strong> to{" "}
-                <strong>HSK 6 fluency</strong>, uniting listening drills, character recall, and{" "}
-                <strong>real mock testing</strong> in one focused studio.
+                Choose your level from <strong>HSK 1</strong> to <strong>HSK 6</strong>.
+                Study new words in context, then try a <strong>timed practice exam.</strong>
               </p>
             </div>
           </div>

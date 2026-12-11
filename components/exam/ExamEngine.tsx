@@ -397,7 +397,7 @@ export function ExamEngine({
         } else {
           setExpiredWithUnsavedChanges(true);
           setSubmitError(
-            "Time expired on the server before your latest unsaved changes finished syncing. Your local backup has been preserved.",
+            "The exam ended before your latest changes were submitted. Those changes are on this device, not in your results.",
           );
         }
         return;
@@ -539,7 +539,7 @@ export function ExamEngine({
           } else {
             setExpiredWithUnsavedChanges(true);
             setSubmitError(
-              "Time expired on the server before your latest unsaved changes finished syncing. Your local backup has been preserved.",
+              "The exam ended before your latest changes were submitted. Those changes are on this device, not in your results.",
             );
             isSubmittingRef.current = false;
             setIsSubmitting(false);
@@ -548,7 +548,7 @@ export function ExamEngine({
         }
 
         setSubmitError(
-          "A newer session updated this attempt. Your local backup was preserved—please review or retry submitting.",
+          "This exam changed elsewhere. Your answers are still on this device. Review them before submitting again.",
         );
         isSubmittingRef.current = false;
         setIsSubmitting(false);
@@ -565,7 +565,7 @@ export function ExamEngine({
         setSubmitError(
           error instanceof Error && !/unexpected response|failed to fetch|fetch failed|server components render|server action/i.test(error.message)
             ? error.message
-            : "We couldn’t submit your exam. Your answers are kept on this device. Refresh the page, then try submitting again.",
+            : "We couldn’t confirm your submission. Keep this page open, check your connection, and try again.",
         );
         isSubmittingRef.current = false;
         setIsSubmitting(false);
@@ -765,12 +765,13 @@ export function ExamEngine({
               </button>
             ) : null}
 
-            <span className="rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-bold text-zinc-700">
-              {saveStatus === "saved" && "Saved"}
-              {saveStatus === "saving" && "Saving..."}
-              {saveStatus === "offline" && "Offline backup active"}
-              {saveStatus === "conflict" && "Sync conflict"}
-            </span>
+            {(saveStatus === "offline" || saveStatus === "conflict") && (
+              <span className="rounded-full bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-900" role="status">
+                {saveStatus === "offline"
+                  ? "Your latest answers couldn’t be saved. Keep this page open and check your connection."
+                  : "This exam changed elsewhere. Review your answers before submitting."}
+              </span>
+            )}
 
             <span
               className={`inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-sm font-black ${
@@ -838,7 +839,7 @@ export function ExamEngine({
           <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
             <div className="flex items-center gap-2 font-semibold">
               <AlertTriangle size={18} />
-              Unsaved local answers from an earlier revision were found on this browser.
+              The answers on this device differ from the ones in your account. Which do you want to keep?
             </div>
             <div className="flex gap-2">
               <button
@@ -850,14 +851,14 @@ export function ExamEngine({
                 }}
                 type="button"
               >
-                Restore Local Backup
+                Use answers on this device
               </button>
               <button
                 className="rounded-full border border-amber-400 bg-white px-4 py-1.5 text-xs font-bold text-amber-900"
                 onClick={() => setRecoveryConflict(null)}
                 type="button"
               >
-                Keep Server Copy
+                Use answers in my account
               </button>
             </div>
           </div>

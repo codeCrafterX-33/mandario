@@ -78,7 +78,7 @@ export function LearningGoalForm({ tracks, trackId, targetDate, hasGoal }: GoalF
         {hasGoal ? 'Edit goal' : 'Create a goal'}
       </button>
       <div className="mt-2 flex items-center gap-3" role="status">
-        {saved && <LaoshiMessage mood="clap">Your goal is saved. Let’s take it one lesson at a time.</LaoshiMessage>}
+        {saved && <LaoshiMessage mood="clap">Goal saved.</LaoshiMessage>}
       </div>
       <dialog ref={dialog} aria-labelledby="goal-dialog-title"
         onClose={() => { setOpen(false); trigger.current?.focus(); }}

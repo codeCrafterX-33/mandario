@@ -57,8 +57,6 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
   const [saveState, setSaveState] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
   const [saveError, setSaveError] = useState('');
   const mounted = useRef(true);
-  const lastSaveToastAt = useRef(0);
-  const lastCompleteToastAt = useRef(0);
 
   const recoveryKey = recoveryScope ? JSON.stringify(['mandario:listening:v1', recoveryScope, episode.id, contentVersion, audioUrl]) : null;
   const baselineId = useRef(initialAttempt?.id ?? null);
@@ -139,11 +137,6 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
           if (body.attempt?.listeningMeta?.repeated) listening.current.repeated = true;
           backup(false);
           setMetricsTick(t => t + 1);
-          const now = Date.now();
-          if (now - lastSaveToastAt.current > 8000 && now - lastCompleteToastAt.current > 4000) {
-            lastSaveToastAt.current = now;
-            showLaoshiToast({ mood: 'tip', message: 'Progress saved to your account.', dedupeKey: 'listening-save', durationMs: 2800 });
-          }
         }
       } catch (e) {
         if (mounted.current && current === revision.current) {
@@ -242,7 +235,6 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
     if (next.length === episode.questions.length) {
       completeRef.current = true; setComplete(true); setActiveLine(null); setTab('check'); claimAudio(); scrollToPracticeTop();
       const finalScore = next.filter((answer, i) => answer === episode.questions[i].answer).length;
-      lastCompleteToastAt.current = Date.now();
       showLaoshiToast({
         mood: 'clap',
         title: 'Episode complete!',
@@ -283,10 +275,9 @@ export function ListeningPractice({ audioUrl, lineAudioUrls, episode, initialAtt
       </div>
     </div>
     {error && <p role="alert">{error}</p>}
-    <p role="status">{saveState === 'saving' ? 'Saving progress…' : saveState === 'saved' ? 'Progress saved to your account.' : ''}</p>
     {saveState === 'error' && <div role="alert"><p>{saveError}</p><button type="button" onClick={() => { if (pending.current) enqueue(pending.current); }}>Retry save</button></div>}
-    {recoveryError && <p role="alert">Browser recovery is unavailable. {canSave ? 'Keep this page open until your progress is saved.' : 'Keep this page open to retain your practice.'}</p>}
-    {!canSave && <p>Account sync is unavailable. Your practice stays in this tab for this session.</p>}
+    {recoveryError ? <p role="alert">Keep this tab open. {canSave ? 'Unsaved practice may be lost if you reload.' : 'Your practice will be lost if you reload.'}</p>
+      : !canSave && <p>Your practice stays in this tab.</p>}
     {tab === 'check' && (!complete ? <>
       <h2>Listening Check</h2>
       <LaoshiMessage>

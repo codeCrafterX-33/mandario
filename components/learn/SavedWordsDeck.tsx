@@ -101,7 +101,7 @@ export function SavedWordsDeck({
     <section className="learn-wordbank" aria-label="My Word Bank">
       <div className="learn-wordbank-head">
         <div>
-          <p className="learn-eyebrow">PERSONAL REVIEW DECK · SYNCED</p>
+          <p className="learn-eyebrow">PERSONAL REVIEW DECK</p>
           <h3>
             ★ My Word Bank · {words.length} saved {words.length === 1 ? "word" : "words"}
           </h3>
