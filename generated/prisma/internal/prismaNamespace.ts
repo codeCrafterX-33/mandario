@@ -417,6 +417,7 @@ export const ModelName = {
   CourseLessonProgress: 'CourseLessonProgress',
   SavedCourseWord: 'SavedCourseWord',
   CourseLesson: 'CourseLesson',
+  CourseLessonRevision: 'CourseLessonRevision',
   CourseAudio: 'CourseAudio',
   LearningGoal: 'LearningGoal',
   ListeningAttempt: 'ListeningAttempt'
@@ -435,7 +436,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseAudio" | "learningGoal" | "listeningAttempt"
+    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseLessonRevision" | "courseAudio" | "learningGoal" | "listeningAttempt"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -1919,6 +1920,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    CourseLessonRevision: {
+      payload: Prisma.$CourseLessonRevisionPayload<ExtArgs>
+      fields: Prisma.CourseLessonRevisionFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.CourseLessonRevisionFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.CourseLessonRevisionFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        findFirst: {
+          args: Prisma.CourseLessonRevisionFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.CourseLessonRevisionFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        findMany: {
+          args: Prisma.CourseLessonRevisionFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>[]
+        }
+        create: {
+          args: Prisma.CourseLessonRevisionCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        createMany: {
+          args: Prisma.CourseLessonRevisionCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.CourseLessonRevisionCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>[]
+        }
+        delete: {
+          args: Prisma.CourseLessonRevisionDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        update: {
+          args: Prisma.CourseLessonRevisionUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        deleteMany: {
+          args: Prisma.CourseLessonRevisionDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.CourseLessonRevisionUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.CourseLessonRevisionUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>[]
+        }
+        upsert: {
+          args: Prisma.CourseLessonRevisionUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        aggregate: {
+          args: Prisma.CourseLessonRevisionAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateCourseLessonRevision>
+        }
+        groupBy: {
+          args: Prisma.CourseLessonRevisionGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.CourseLessonRevisionGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.CourseLessonRevisionCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.CourseLessonRevisionCountAggregateOutputType> | number
+        }
+      }
+    }
     CourseAudio: {
       payload: Prisma.$CourseAudioPayload<ExtArgs>
       fields: Prisma.CourseAudioFieldRefs
@@ -2492,10 +2567,29 @@ export const CourseLessonScalarFieldEnum = {
   stepCount: 'stepCount',
   content: 'content',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  publishedRevisionId: 'publishedRevisionId'
 } as const
 
 export type CourseLessonScalarFieldEnum = (typeof CourseLessonScalarFieldEnum)[keyof typeof CourseLessonScalarFieldEnum]
+
+
+export const CourseLessonRevisionScalarFieldEnum = {
+  id: 'id',
+  slug: 'slug',
+  version: 'version',
+  kind: 'kind',
+  sourceVersion: 'sourceVersion',
+  title: 'title',
+  trackId: 'trackId',
+  lessonNumber: 'lessonNumber',
+  unitNumber: 'unitNumber',
+  content: 'content',
+  createdBy: 'createdBy',
+  createdAt: 'createdAt'
+} as const
+
+export type CourseLessonRevisionScalarFieldEnum = (typeof CourseLessonRevisionScalarFieldEnum)[keyof typeof CourseLessonRevisionScalarFieldEnum]
 
 
 export const CourseAudioScalarFieldEnum = {
@@ -2803,6 +2897,20 @@ export type ListEnumStripeEventStatusFieldRefInput<$PrismaModel> = FieldRefInput
 
 
 /**
+ * Reference to a field of type 'CourseLessonRevisionKind'
+ */
+export type EnumCourseLessonRevisionKindFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'CourseLessonRevisionKind'>
+    
+
+
+/**
+ * Reference to a field of type 'CourseLessonRevisionKind[]'
+ */
+export type ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'CourseLessonRevisionKind[]'>
+    
+
+
+/**
  * Reference to a field of type 'Float'
  */
 export type FloatFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Float'>
@@ -2986,6 +3094,7 @@ export type GlobalOmitConfig = {
   courseLessonProgress?: Prisma.CourseLessonProgressOmit
   savedCourseWord?: Prisma.SavedCourseWordOmit
   courseLesson?: Prisma.CourseLessonOmit
+  courseLessonRevision?: Prisma.CourseLessonRevisionOmit
   courseAudio?: Prisma.CourseAudioOmit
   learningGoal?: Prisma.LearningGoalOmit
   listeningAttempt?: Prisma.ListeningAttemptOmit

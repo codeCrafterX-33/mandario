@@ -45,13 +45,15 @@ const TEXT_SIZE_OPTIONS: { id: LearnTextSize; label: string; title: string }[] =
 export function LessonStudio({
   lesson,
   nextLesson = null,
+  vocabularyDeckReady = true,
   unitCheckpoint,
   initialActivity,
   hasCharacterLabSet = false,
   userId,
 }: {
   lesson: ChineseLesson;
-  nextLesson?: ChineseLesson | null;
+  nextLesson?: Pick<ChineseLesson, 'slug' | 'number' | 'title'> | null;
+  vocabularyDeckReady?: boolean;
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
   initialActivity?: string;
   hasCharacterLabSet?: boolean;
@@ -547,13 +549,18 @@ export function LessonStudio({
                 {nextLesson && <Link href={trackHref} className="learn-completion-link" prefetch={false}>Choose another lesson</Link>}
               </div>
               <p className="learn-completion-saved">Your completion stamps stay saved when you practise again.</p>
-              <Link
+              {vocabularyDeckReady ? <Link
                 href={`/vocabulary?track=${lesson.trackId ?? "elementary-1"}&lesson=${lesson.number}`}
                 className="learn-completion-link"
                 prefetch={false}
               >
                 Review this lesson’s flashcards →
-              </Link>
+              </Link> : lesson.steps.some(s => s.kind === "words") && (
+                <button type="button" className="learn-completion-link" onClick={() => {
+                  setIndex(lesson.steps.findIndex(s => s.kind === "words"));
+                  requestAnimationFrame(() => headingRef.current?.focus());
+                }}>Practise this lesson’s words →</button>
+              )}
             </div>
           </aside>
         )}

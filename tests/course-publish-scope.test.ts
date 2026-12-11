@@ -39,8 +39,14 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
         },
       },
       [path.join(root, "lib/prismadb.ts")]: { prismadb: {
+        $transaction: async (work: (tx: unknown) => Promise<unknown>) => work({
+          $queryRaw: async () => [],
+          courseLesson: {
+            findUnique: async () => null,
+            upsert: async ({ create }: { create: { trackId: string } }) => { lessonTracks.push(create.trackId); },
+          },
+        }),
         courseLesson: {
-          upsert: async ({ create }: { create: { trackId: string } }) => { lessonTracks.push(create.trackId); },
           groupBy: async () => [],
         },
         courseAudio: {

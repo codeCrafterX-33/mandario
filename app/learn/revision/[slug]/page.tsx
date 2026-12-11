@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { courseTracks, findChineseLesson } from "@/lib/chinese-course";
+import { getPublishedCourseCatalog, getPublishedLessonAndNext } from "@/lib/published-course-reader";
 import { requireRevisionAccess, revisionLibraryPath, revisionSeries, revisionTrackPath } from "@/lib/revision-library";
 import { RevisionLibraryPage, RevisionLevelShelf } from "@/components/study/RevisionShelf";
 import { RevisionBook } from "@/components/study/RevisionBook";
@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const series = revisionSeries.find(series => series.id === slug);
   if (series) return { title: `${series.title} · Lesson Revision` };
-  const lesson = findChineseLesson(slug);
+  const lesson = (await getPublishedLessonAndNext(slug))?.lesson;
   return { title: lesson ? `${lesson.title} · Revision` : "Lesson not found" };
 }
 export default async function LessonRevision({ params, searchParams }: {
@@ -21,6 +21,7 @@ export default async function LessonRevision({ params, searchParams }: {
   const series = revisionSeries.find(series => series.id === slug);
   if (series) {
     await requireRevisionAccess(`${revisionLibraryPath}/${series.id}`);
+    const {tracks:courseTracks} = await getPublishedCourseCatalog();
     return (
       <RevisionLibraryPage
         backHref={revisionLibraryPath}
@@ -28,16 +29,16 @@ export default async function LessonRevision({ params, searchParams }: {
         title={series.title}
         description={series.id === "comprehensive" ? "Open the Elementary Comprehensive I volume." : "Choose your HSK level."}
       >
-        <RevisionLevelShelf key={series.id} tracks={series.tracks} />
+        <RevisionLevelShelf key={series.id} tracks={series.tracks.map(track => courseTracks[track.id])} />
       </RevisionLibraryPage>
     );
   }
 
-  const lesson = findChineseLesson(slug);
+  const lesson = (await getPublishedLessonAndNext(slug))?.lesson;
   if (!lesson) notFound();
   const returnLink = revisionReturnLink(lesson.slug, (await searchParams).returnTo);
   await requireRevisionAccess(revisionBookHref(lesson.slug, returnLink?.href));
-  const track = courseTracks[lesson.trackId ?? "elementary-1"];
+  const track = (await getPublishedCourseCatalog(lesson.trackId)).tracks[lesson.trackId ?? "elementary-1"];
   return <main className="min-h-screen bg-paper px-5 pb-12 pt-3 text-ink sm:px-8 sm:pt-5" style={{ backgroundImage: "linear-gradient(#faf7f2cc, #faf7f2ee), url('/images/mandario/word-bank-painting.webp')", backgroundSize: "cover" }}><div className="mx-auto max-w-6xl">
     <header>
       <Link href={returnLink?.href ?? revisionTrackPath(track.id)} className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-950 underline underline-offset-4">← {returnLink?.label ?? "Lesson notebooks"}</Link>

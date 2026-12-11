@@ -10,7 +10,7 @@ import hsk4AudioManifest from '@/content/course/hsk-4/audio-manifest.json';
 import hsk5AudioManifest from '@/content/course/hsk-5/audio-manifest.json';
 import hsk6AudioManifest from '@/content/course/hsk-6/audio-manifest.json';
 import hsk3AudioManifest from '@/content/course/hsk-3/audio-manifest.json';
-import { allCourseLessons, findChineseLesson } from '@/lib/chinese-course';
+import { getPublishedCourseCatalog } from '@/lib/published-course-reader';
 import type { ListeningMeta, AssistanceMeta, SpeakingMeta } from '@/lib/listening-measurement';
 import { ListeningPractice } from './practice';
 import { EpisodeNav } from './episode-nav';
@@ -33,6 +33,7 @@ export default async function ListeningPage({ searchParams }: {
   const episodes = listeningEpisodes.filter(episode => episode.trackId === trackId);
   const episode = episodes[Number(query.episode ?? 1) - 1] ?? episodes[0];
   if (!episode) notFound();
+  const {lessons:allCourseLessons,findLesson:findChineseLesson} = await getPublishedCourseCatalog();
   const levelLabel = 'HSK ' + trackId.slice(-1);
   const lesson = episode.prerequisite ? findChineseLesson(episode.prerequisite) : undefined;
   const headerImage = listeningHeaderImage(episode, lesson?.number);

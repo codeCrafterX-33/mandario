@@ -4,7 +4,7 @@ import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { prismadb } from "@/lib/prismadb";
-import { allCourseLessons } from "@/lib/chinese-course";
+import { getPublishedCourseCatalog } from "@/lib/published-course-reader";
 import { StudyNotes } from "@/components/study/StudyNotes";
 import { revisionBookHref } from "@/lib/revision-navigation";
 
@@ -18,6 +18,7 @@ export default async function NotePage({ params }: { params: Promise<{ noteId: s
   if (!userId || !isDatabaseConfigured()) notFound();
   const note = await prismadb.personalStudyNote.findFirst({ where: { id: noteId, userId }, select: { id: true, title: true, content: true, lessonSlug: true, revision: true } });
   if (!note) notFound();
+  const {lessons:allCourseLessons} = await getPublishedCourseCatalog();
 
   return <main className="min-h-screen bg-paper px-5 py-12 text-ink sm:px-8" style={{ backgroundImage: "linear-gradient(#faf7f2cc, #faf7f2ee), url('/images/mandario/word-bank-painting.webp')", backgroundSize: "cover" }}>
     <div className="mx-auto max-w-6xl">

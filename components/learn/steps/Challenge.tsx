@@ -15,7 +15,7 @@ export function Challenge({
   onPass,
 }: {
   lesson: ChineseLesson;
-  nextLesson: ChineseLesson | null;
+  nextLesson: Pick<ChineseLesson, 'slug' | 'number' | 'title'> | null;
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
   onPass: () => void;
 }) {

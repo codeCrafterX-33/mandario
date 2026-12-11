@@ -2,7 +2,7 @@ import { assertSameOrigin, readBoundedJson, RequestValidationError } from "@/lib
 import { mergeCourseStepsAtomic } from "@/lib/course-progress-write";
 import { NextResponse } from "next/server";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
-import { findChineseLesson } from "@/lib/chinese-course";
+import { getPublishedLessonsBySlug } from "@/lib/published-course-reader";
 import type { CourseProgress } from "@/lib/chinese-course-progress";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { prismadb } from "@/lib/prismadb";
@@ -84,7 +84,7 @@ async function saveProgress(request: Request) {
   }
 
   if (body.type === "visit") {
-    const lesson = typeof body.lessonSlug === "string" ? findChineseLesson(body.lessonSlug) : undefined;
+    const lesson = typeof body.lessonSlug === "string" ? (await getPublishedLessonsBySlug([body.lessonSlug])).findLesson(body.lessonSlug) : undefined;
     if (!lesson) return NextResponse.json({ error: "Unknown lesson." }, { status: 404 });
     // Record an actual lesson opening without awarding any completion stamps.
     await mergeCourseStepsAtomic(prismadb, userId, lesson.slug, [], true);
@@ -95,7 +95,7 @@ async function saveProgress(request: Request) {
     if (typeof body.lessonSlug !== "string" || typeof body.stepId !== "string") {
       return NextResponse.json({ error: "Invalid step payload." }, { status: 400 });
     }
-    const lesson = findChineseLesson(body.lessonSlug);
+    const lesson = (await getPublishedLessonsBySlug([body.lessonSlug])).findLesson(body.lessonSlug);
     if (!lesson || !lesson.steps.some((s) => s.id === body.stepId)) {
       return NextResponse.json({ error: "Unknown lesson or step." }, { status: 404 });
     }
@@ -111,8 +111,9 @@ async function saveProgress(request: Request) {
     }
 
     const entries = Object.entries(body.progress as Record<string, unknown>);
+    const catalog = await getPublishedLessonsBySlug(entries.map(([slug]) => slug));
     for (const [slug, rawSteps] of entries) {
-      const lesson = findChineseLesson(slug);
+      const lesson = catalog.findLesson(slug);
       if (!lesson || !Array.isArray(rawSteps)) continue;
       const validIds = new Set(lesson.steps.map((s) => s.id));
       const cleanSteps = rawSteps.filter(

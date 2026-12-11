@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ExamType } from '@/generated/prisma/enums';
 import { prismadb } from '@/lib/prismadb';
+import { getPublishedCourseCatalog } from '@/lib/published-course-reader';
 import { summarizeCourseLearningProgress } from '@/lib/learning-progress-summary';
 import { listeningEpisodes } from '@/lib/listening-curriculum';
 import type { SpeakingMeta } from '@/lib/listening-measurement';
@@ -12,7 +13,7 @@ export async function LearningProgressSummary({ userId, compact = false }: {
   compact?: boolean;
 }) {
   const now = new Date();
-  const [lessonRows, practised, mastered, due, quizzes, completedListening, latestListening, latestPractice, mockExams] = await Promise.all([
+  const [lessonRows, practised, mastered, due, quizzes, completedListening, latestListening, latestPractice, mockExams, catalog] = await Promise.all([
     prismadb.courseLessonProgress.findMany({
       where: { userId },
       select: { lessonSlug: true, completedSteps: true },
@@ -48,8 +49,9 @@ export async function LearningProgressSummary({ userId, compact = false }: {
         exam: { examType: ExamType.HSK_MOCK },
       },
     }),
+    getPublishedCourseCatalog(),
   ]);
-  const progress = summarizeCourseLearningProgress(lessonRows);
+  const progress = summarizeCourseLearningProgress(lessonRows, catalog.trackList);
 
   return (
     <section className={`${styles.summary}${compact ? ` ${styles.compact}` : ''}`} aria-label="Your learning progress">
