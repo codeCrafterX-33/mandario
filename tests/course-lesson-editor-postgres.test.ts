@@ -82,6 +82,13 @@ test("editor drafts, publication, import protection, revision history, conflicts
     const fresh = "private-draft-only";
     const freshLesson = { ...lesson, number:88, slug:fresh };
     await assert.rejects(applyEditorAction(client, {action:"save",expectedVersion:0,slug:fresh,lesson:{...lesson,slug:fresh}}, "editor", audit), e => (e as {status:number;issues:string[]}).status===422 && (e as {issues:string[]}).issues.some(i=>i.includes("another lesson")));
+    // An edition can add an activity, but existing revisions must still open, restore and appear to learners.
+    lesson.steps.push({...lesson.steps[0], id:"next-edition-new-step"});
+    try {
+      assert.equal((await getEditorLesson(client,slug,1)).lesson?.title,draft.title);
+      assert.equal((await readPublishedCourseCatalog(client)).findLesson(slug)?.title,lesson.title);
+      await applyEditorAction(client,{action:"restore",slug,expectedVersion:4,version:1},"editor",audit);
+    } finally { lesson.steps.pop(); }
     const newDraft = await applyEditorAction(client, {action:"save",expectedVersion:0,slug:fresh,lesson:freshLesson}, "editor", audit);
     assert.equal(newDraft.hasLive,false); assert.equal(newDraft.publishedVersion,null);
     assert.equal(await client.courseLesson.count({where:{slug:fresh}}),0);
@@ -92,6 +99,32 @@ test("editor drafts, publication, import protection, revision history, conflicts
     assert.equal((await listEditorLessons(client)).find(row=>row.slug===fresh)?.hasLive,false);
     assert.equal((await applyEditorAction(client,{action:"publish",expectedVersion:1,slug:fresh,version:1},"editor",audit)).hasLive,true);
     assert.equal((await readPublishedCourseCatalog(client)).findLesson(fresh)?.title, freshLesson.title);
+    const update = {...freshLesson,title:"Saved after publishing"};
+    await applyEditorAction(client,{action:"save",slug:fresh,expectedVersion:2,lesson:update},"editor",audit);
+    const user = await client.user.create({data:{id:"withdraw-test-learner",email:"learner@example.invalid"}});
+    await client.courseLessonProgress.create({data:{userId:user.id,lessonSlug:fresh,completedSteps:[freshLesson.steps[0].id]}});
+    // No raw pointer clearing or unrecorded removals. A failed audit rolls the entire withdrawal back.
+    await assert.rejects(client.courseLesson.delete({where:{slug:fresh}}), /withdraw/i);
+    await assert.rejects(applyEditorAction(client,{action:"withdraw",slug:fresh,expectedVersion:3,version:2},"editor",async()=>{throw new Error("audit failed")}),/audit failed/);
+    assert.ok((await readPublishedCourseCatalog(client)).findLesson(fresh));
+    const hidden = await applyEditorAction(client,{action:"withdraw",slug:fresh,expectedVersion:3,version:2},"editor",audit);
+    assert.equal(hidden.hasLive,false); assert.equal(hidden.publishedVersion,null);
+    assert.equal(hidden.lesson?.title,update.title); assert.equal(hidden.history[0].kind,"withdraw");
+    assert.equal(await client.auditLog.count({where:{resourceId:fresh,action:"withdraw"}}),1);
+    assert.equal((await readPublishedCourseCatalog(client)).findLesson(fresh),undefined);
+    assert.ok(await client.courseLessonProgress.findFirst({where:{userId:user.id,lessonSlug:fresh}}));
+    assert.equal((await getEditorLesson(client,fresh,2)).lesson?.title,freshLesson.title);
+    await assert.rejects(applyEditorAction(client,{action:"save",expectedVersion:4,slug:fresh,lesson:{...update,steps:[]}},"editor",audit),/cannot be saved/);
+    const republished = await applyEditorAction(client,{action:"publish",slug:fresh,expectedVersion:4,version:4},"editor",audit);
+    assert.equal(republished.hasLive,true); assert.equal((await readPublishedCourseCatalog(client)).findLesson(fresh)?.title,update.title);
+    await assert.rejects(applyEditorAction(client,{action:"withdraw",slug,expectedVersion:5,version:4},"editor",audit),/bundled/i);
+    const contest = (slug:string) => applyEditorAction(client,{action:"save",expectedVersion:0,slug,lesson:{...freshLesson,number:92,slug}},"editor",audit);
+    const claims = await Promise.allSettled([contest("first-claim"),contest("second-claim")]);
+    assert.equal(claims.filter(c=>c.status==="fulfilled").length,1);
+    assert.equal(claims.find(c=>c.status==="rejected")?.reason.status,422);
+    const claimed = claims[0].status==="fulfilled"?"first-claim":"second-claim";
+    await applyEditorAction(client,{action:"save",slug:claimed,expectedVersion:1,lesson:{...freshLesson,slug:claimed,number:93}},"editor",audit);
+    await contest("third-claim");
   } finally {
     try { await db?.$disconnect(); }
     finally {

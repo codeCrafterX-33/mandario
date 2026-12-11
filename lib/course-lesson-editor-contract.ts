@@ -1,6 +1,6 @@
 import type { ChineseLesson, CourseTrackId } from "./chinese-course-types";
 
-export type LessonEditorRevisionKind = "baseline" | "draft" | "publish" | "restore";
+export type LessonEditorRevisionKind = "baseline" | "draft" | "publish" | "restore" | "withdraw";
 export type LessonEditorHistoryEntry = {
   version: number;
   kind: LessonEditorRevisionKind;
@@ -23,13 +23,15 @@ export type LessonEditorDetail = {
   latestVersion: number;
   publishedVersion: number | null;
   selectedVersion: number;
+  canWithdraw: boolean;
+  placementLocked: boolean;
   hasLive: boolean;
   lesson: ChineseLesson | null;
   history: LessonEditorHistoryEntry[];
 };
 export type LessonEditorAction =
   | { action: "save"; slug: string; expectedVersion: number; lesson: unknown }
-  | { action: "publish" | "restore"; slug: string; expectedVersion: number; version: number };
+  | { action: "publish" | "restore" | "withdraw"; slug: string; expectedVersion: number; version: number };
 
 export class LessonEditorError extends Error {
   constructor(public status: number, message: string, public issues?: string[]) { super(message); }
@@ -49,6 +51,6 @@ export function parseLessonEditorAction(value: unknown): LessonEditorAction {
   const allowed = new Set(["action", "slug", "expectedVersion", action === "save" ? "lesson" : "version"]);
   if (Object.keys(obj).some(key => !allowed.has(key))) throw new LessonEditorError(400, "The editor command has unexpected fields.");
   if (action === "save" && "lesson" in obj) return { action, slug, expectedVersion, lesson: obj.lesson };
-  if ((action === "publish" || action === "restore") && isEditorVersion(version) && (action === "restore" || version > 0)) return { action, slug, expectedVersion, version };
+  if ((action === "publish" || action === "restore" || action === "withdraw") && isEditorVersion(version) && (action === "restore" || version > 0)) return { action, slug, expectedVersion, version };
   throw new LessonEditorError(400, "Choose a saved lesson revision and a valid editor action.");
 }

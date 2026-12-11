@@ -4,7 +4,7 @@ import { SelectField } from "@/components/ui/SelectField";
 import { sections, sectionTemplates, tracks, trackName, type LessonForm, type SectionKey } from "./lesson-form";
 
 type BasicKey = Exclude<keyof LessonForm, "content" | "extra">;
-export function LessonBasics({ form, set, locked }: { form: LessonForm; set: (key: BasicKey, value: string) => void; locked: boolean }) {
+export function LessonBasics({ form, set, locked, slugLocked }: { form: LessonForm; set: (key: BasicKey, value: string) => void; locked: boolean; slugLocked:boolean }) {
   function input(key: BasicKey, label: string, type: "text" | "number" = "text", readOnly = false) {
     return <label className="la-field" key={key}>{label}
       <input id={`la-${key}`} type={type} min={type === "number" ? 1 : undefined} step={type === "number" ? 1 : undefined}
@@ -14,14 +14,14 @@ export function LessonBasics({ form, set, locked }: { form: LessonForm; set: (ke
     <header><p className="la-kicker">Lesson details</p><h2>Basics</h2><p>These details identify the lesson on the course shelf and roadmap.</p></header>
     <div className="la-form-grid">
       {input("title", "Lesson title")}
-      {input("slug", "URL slug", "text", locked)}
+      {input("slug", "URL slug", "text", slugLocked)}
       {locked
         ? <label className="la-field">Course<input id="la-trackId" value={trackName(form.trackId)} aria-describedby="la-placement-help" readOnly /></label>
         : <SelectField id="la-trackId" name="trackId" label="Course" describedBy="la-placement-help" value={form.trackId}
           options={tracks.map(id => ({ value: id, label: trackName(id) }))} onValueChange={value => set("trackId", value)} />}
       <div className="la-pair">{input("unitNumber", "Unit number", "number", locked)}{input("number", "Lesson number", "number", locked)}</div>
     </div>
-    <p id="la-placement-help" className="la-help">{locked ? "The URL and course placement are fixed so existing learner links and progress keep working." : "Use an existing unit and an unused lesson number in that course. The URL and placement are fixed after the first save."}</p>
+    <p id="la-placement-help" className="la-help">{locked ? "The URL and course placement are fixed so existing learner links and progress keep working." : "Use an existing unit and an unused lesson number in that course. You can change the placement until this lesson is first published."}</p>
     <div className="la-form-grid">
       {input("chinese", "Chinese title")}{input("pinyin", "Title pinyin")}
       <label className="la-field la-wide">Subtitle<textarea id="la-subtitle" rows={2} value={form.subtitle} onChange={e => set("subtitle", e.target.value)} /></label>

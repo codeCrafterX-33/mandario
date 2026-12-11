@@ -16,8 +16,8 @@ type WriteRevisionAudit = (tx: Tx, entry: RevisionAudit) => Promise<void>;
 const lessonRowSelect = { slug: true, content: true, publishedRevisionId: true, publishedRevision: { select: { version: true } } } as const;
 type LessonRow = Prisma.CourseLessonGetPayload<{ select: typeof lessonRowSelect }>;
 
-function validLesson(raw: unknown, slug: string, previous?: ChineseLesson): ChineseLesson {
-  const result = parseCourseLessonDraft(raw, { previous });
+function validLesson(raw: unknown, slug: string, previous?: ChineseLesson, snapshot = false): ChineseLesson {
+  const result = parseCourseLessonDraft(raw, { previous, snapshot });
   if (!result.ok) throw new LessonEditorError(422, "This lesson cannot be saved in its current form.", result.errors);
   if (result.lesson.slug !== slug) throw new LessonEditorError(422, "The lesson slug does not match the editor address.");
   return result.lesson;
@@ -28,7 +28,7 @@ function sourceLesson(slug: string, row: LessonRow | null): ChineseLesson | unde
     const bundled = findChineseLesson(slug);
     if (bundled) return bundled;
   }
-  return row ? validLesson(row.content, slug) : undefined;
+  return row ? validLesson(row.content, slug, undefined, true) : undefined;
 }
 
 async function readDetail(tx: Tx, slug: string, version?: number): Promise<LessonEditorDetail> {
@@ -45,10 +45,12 @@ async function readDetail(tx: Tx, slug: string, version?: number): Promise<Lesso
   } else {
     const revision = await tx.courseLessonRevision.findUnique({ where: { slug_version: { slug, version: selectedVersion } }, select: { content: true } });
     if (!revision) throw new LessonEditorError(404, "That lesson revision does not exist.");
-    lesson = validLesson(revision.content, slug);
+    lesson = validLesson(revision.content, slug, undefined, true);
   }
   return { slug, latestVersion, publishedVersion: row?.publishedRevision?.version ?? null, selectedVersion, history, lesson,
-    hasLive: !!row?.publishedRevisionId || !!findChineseLesson(slug) };
+    hasLive: !!row?.publishedRevisionId || (!records.some(r=>r.kind==="withdraw") && !!findChineseLesson(slug)),
+    canWithdraw: !!row?.publishedRevisionId && !records.some(r=>r.kind==="baseline"),
+    placementLocked: !!findChineseLesson(slug) || records.some(r=>r.kind==="publish" || r.kind==="baseline") };
 }
 
 export function getEditorLesson(db: PrismaClient, slug: string, version?: number) {
@@ -59,9 +61,10 @@ export async function listEditorLessons(db: PrismaClient): Promise<LessonEditorS
   const [rows, revisions] = await db.$transaction(async tx => Promise.all([
     tx.courseLesson.findMany({ select: { slug: true, title: true, trackId: true, unitNumber: true, lessonNumber: true, publishedRevision: { select: { version: true } } } }),
     // Index thumbnails and the lesson menu do not need to transport every historical JSON document.
-    tx.$queryRaw<{slug:string; title:string; trackId:string; unitNumber:number; lessonNumber:number; version:number}[]>`
-      SELECT DISTINCT ON (slug) slug, title, "trackId", "unitNumber", "lessonNumber", version
-      FROM "course_lesson_revisions" ORDER BY slug, version DESC`,
+    tx.$queryRaw<{slug:string; title:string; trackId:string; unitNumber:number; lessonNumber:number; version:number; withdrawnBefore:boolean}[]>`
+      SELECT DISTINCT ON (h.slug) h.slug, h.title, h."trackId", h."unitNumber", h."lessonNumber", h.version,
+        EXISTS (SELECT 1 FROM "course_lesson_revisions" w WHERE w.slug=h.slug AND w.kind='withdraw') AS "withdrawnBefore"
+      FROM "course_lesson_revisions" h ORDER BY h.slug, h.version DESC`,
   ]), { isolationLevel: "RepeatableRead" });
   const bySlug = new Map<string, LessonEditorSummary>();
   for (const lesson of allCourseLessons) {
@@ -74,10 +77,10 @@ export async function listEditorLessons(db: PrismaClient): Promise<LessonEditorS
     bySlug.set(r.slug, { ...r, trackId: r.trackId, latestVersion: publishedRevision?.version ?? 0, publishedVersion: publishedRevision?.version ?? null,
       hasLive: !!publishedRevision, hasDraft: false });
   }
-  for (const {version, ...r} of revisions) {
+  for (const {version,withdrawnBefore, ...r} of revisions) {
     if (!isCourseTrackId(r.trackId)) continue;
     const previous = bySlug.get(r.slug), publishedVersion = previous?.publishedVersion ?? null;
-    bySlug.set(r.slug, { ...r, trackId: r.trackId, publishedVersion, latestVersion: version, hasLive: previous?.hasLive ?? false, hasDraft: version > (publishedVersion ?? 0) });
+    bySlug.set(r.slug, { ...r, trackId: r.trackId, publishedVersion, latestVersion: version, hasLive: !!publishedVersion || (!withdrawnBefore && (previous?.hasLive ?? false)), hasDraft: version > (publishedVersion ?? 0) });
   }
   return [...bySlug.values()].sort((a,b) => courseTrackIds.indexOf(a.trackId)-courseTrackIds.indexOf(b.trackId) ||
     a.lessonNumber-b.lessonNumber || a.slug.localeCompare(b.slug));
@@ -97,7 +100,24 @@ export async function applyEditorAction(db: PrismaClient, command: LessonEditorA
       const previousVersion = head?.version ?? 0;
       if (previousVersion !== expectedVersion) throw new LessonEditorError(409, "Another edit was saved. Keep your draft and reload the latest revision before continuing.");
       const row = await tx.courseLesson.findUnique({ where: { slug }, select: lessonRowSelect });
-      const current = sourceLesson(slug, row);
+      const lastPublic = row?.publishedRevisionId ? null : await tx.courseLessonRevision.findFirst({
+        where:{slug,kind:"publish"}, orderBy:{version:"desc"}, select:{content:true}
+      });
+      const current = lastPublic ? validLesson(lastPublic.content, slug, undefined, true) : sourceLesson(slug, row);
+      if (command.action === "withdraw") {
+        if (await tx.courseLessonRevision.findFirst({where:{slug,kind:"baseline"},select:{id:true}}))
+          throw new LessonEditorError(422,"Bundled lessons cannot be withdrawn. Restore a previous revision instead.");
+        if (!row?.publishedRevision || row.publishedRevision.version !== command.version)
+          throw new LessonEditorError(409,"The live revision has changed. Reload before withdrawing.");
+        const latest = await tx.courseLessonRevision.findUniqueOrThrow({where:{slug_version:{slug,version:previousVersion}}, select:{content:true}});
+        const worksheet = validLesson(latest.content, slug, undefined, true);
+        const version = previousVersion + 1;
+        await tx.courseLessonRevision.create({data:{...revisionFields(worksheet,actorId),version,kind:"withdraw",sourceVersion:command.version}});
+        // This is only the public projection. Revisions, notes and progress have their own immutable IDs.
+        await tx.courseLesson.delete({where:{slug}});
+        await audit(tx,{slug,version,kind:"withdraw",sourceVersion:command.version});
+        return readDetail(tx,slug);
+      }
       let raw: unknown;
       const sourceVersion = command.action !== "save" ? command.version : null;
       if (command.action === "save") raw = command.lesson;
@@ -109,10 +129,18 @@ export async function applyEditorAction(db: PrismaClient, command: LessonEditorA
       }
       // Restoration does not publish. If progress steps have been added since an old revision,
       // the draft can still be recovered, but those steps must be retained before publishing it.
-      const lesson = validLesson(raw, slug, action === "restore" ? undefined : current);
+      const lesson = validLesson(raw, slug, current, action === "restore");
       const trackId = lesson.trackId ?? "elementary-1";
+      const positionError = () => new LessonEditorError(422, "Choose a different lesson number.", ["lesson.number: this position belongs to another lesson or draft."]);
+      // Drafts have no public row. Serialize reservations across different slugs as well,
+      // and look only at each draft's latest position so relocating one frees the old number.
+      await lockCourseLesson(tx,`position:${trackId}:${lesson.number}`);
+      const competing = await tx.$queryRaw<{slug:string}[]>`
+        SELECT slug FROM (SELECT DISTINCT ON (slug) slug, "trackId","lessonNumber" FROM "course_lesson_revisions" WHERE slug <> ${slug} ORDER BY slug,version DESC) head
+        WHERE "trackId" = ${trackId} AND "lessonNumber" = ${lesson.number} LIMIT 1`;
+      if (competing.length) throw positionError();
       const occupant = await tx.courseLesson.findUnique({ where: { trackId_lessonNumber: { trackId, lessonNumber: lesson.number } }, select: { slug: true } });
-      if (occupant && occupant.slug !== slug) throw new LessonEditorError(409, "Another lesson already occupies this number in the track.");
+      if (occupant && occupant.slug !== slug) throw positionError();
       if (!head && current) {
         // The first publish must be reversible too. Capture the learner-visible original before any draft can change it.
         await tx.courseLessonRevision.create({ data: { ...revisionFields(current, actorId), version: 0, kind: "baseline" }, select: { id: true } });

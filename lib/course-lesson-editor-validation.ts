@@ -90,7 +90,18 @@ const stroke: Check = (v,p,e) => {
   if (!validStrokePath(v)) error(e,p,'use complete, bounded SVG drawing commands, not an SVG document or URL');
 };
 
-const lessonSchema = fields({
+// Persisted snapshots were already approved under their original edition. Validate their
+// structure and safe media references, not the contents of the currently deployed book.
+const historicalImage: Check = (v,p,e) => {
+  if (typeof v !== 'string' || v.length > 1600 || !/^(?:\/images\/mandario\/course\/|https:\/\/res\.cloudinary\.com\/[a-zA-Z0-9_-]+\/image\/upload\/(?:v\d+\/)?mandario\/course-images\/)(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]+\.(?:webp|png|jpe?g|avif)$/.test(v)) error(e,p,'invalid course illustration');
+};
+const historicalEpisode = fields({
+  id,trackId:oneOf(courseTrackIds),title:small,prerequisite:small,lines:list(list(plain,4,4),1,200),
+  questions:list(fields({prompt:plain, options:list(plain,2,12),answer:integer(0,11),cue:plain,line:integer(0,199)}),0,100),
+  starts:list((v,p,e) => { if (typeof v!=='number' || !Number.isFinite(v) || v<0) error(e,p,'invalid start time'); },1,200),
+  audioKey:plain,lineAudioKeys:list(plain,1,200),
+}, {preListen:list(fields({chinese:small,pinyin:small,english:plain}),0,100),targetSeconds:integer(1,10800),intentCues:list(plain,0,100)});
+const makeSchema = (imageCheck:Check, episodeCheck:Check) => fields({
   slug: (v,p,e) => {
     if (typeof v !== 'string' || v.length > 96 || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v)
       || ['characters','hsk','revision','comprehensive','mandario'].includes(v) || Object.hasOwn(Object.prototype,v)) {
@@ -101,13 +112,13 @@ const lessonSchema = fields({
   title:small, chinese:small, pinyin:small, subtitle:plain, minutes:integer(1,600),
   color:oneOf(['coral','blue','jade','amber']), goals:list(plain,1,32),
   words:list(fields({hanzi:small,pinyin:small,meaning:plain,hint:plain},{
-    pos:text(128,true), acceptedPinyin:list(small,0,32), image:fields({src:imageSource,alt:small}), example,
+    pos:text(128,true), acceptedPinyin:list(small,0,32), image:fields({src:imageCheck,alt:small}), example,
   }),0,200),
   dialogue:list(line,0,150),
   steps:list(fields({id,title:small,eyebrow:small,kind:oneOf(stepKinds),intro:plain}),1,48),
   questions:list(fields({id,prompt:plain,options:list(fields({text:plain,explanation:plain}),2,12),answer:integer(0,11)},{chinese:plain}),0,80),
 },{
-  defaultPinyin:bool, listening:episode, listeningEpisodes:list(episode,0,48),
+  defaultPinyin:bool, listening:episodeCheck, listeningEpisodes:list(episodeCheck,0,48),
   texts:list(fields({title:small,lines:list(textLine,1,150)},{setting:plain}),0,20),
   grammar:list(fields({id,title:small,summary:plain,examples:list(example,1,32)},{formula:plain,watchOut:plain}),0,80),
   phonetics:fields({mode:oneOf(['tones','contrasts']),items:list(fields({
@@ -131,9 +142,14 @@ const lessonSchema = fields({
 
 export type CourseLessonDraftResult = {ok:true;lesson:ChineseLesson} | {ok:false;errors:string[]};
 
-export function parseCourseLessonDraft(value: unknown, options: {previous?: ChineseLesson} = {}): CourseLessonDraftResult {
+export function parseCourseLessonDraft(value: unknown, options: {previous?: ChineseLesson; snapshot?: boolean} = {}): CourseLessonDraftResult {
   const errors: string[] = [];
-  lessonSchema(value,'lesson',errors);
+  const previous = options.snapshot ? undefined : options.previous ?? (object(value) ? allCourseLessons.find(l => l.slug === value.slug) : undefined);
+  const approvedImages = new Set(previous?.words.flatMap(w => w.image ? [w.image.src] : []));
+  const approvedEpisodes = [previous?.listening,...previous?.listeningEpisodes ?? []].filter(Boolean);
+  const imageCheck:Check = (v,p,e) => typeof v==='string' && approvedImages.has(v) ? historicalImage(v,p,e) : imageSource(v,p,e);
+  const episodeCheck:Check = (v,p,e) => approvedEpisodes.some(old=>isDeepStrictEqual(old,v)) ? historicalEpisode(v,p,e) : episode(v,p,e);
+  makeSchema(options.snapshot ? historicalImage : imageCheck, options.snapshot ? historicalEpisode : episodeCheck)(value,'lesson',errors);
   if (errors.length) return {ok:false,errors};
   // Every property has passed the full runtime schema; check relationships next.
   const lesson = value as ChineseLesson;
@@ -141,13 +157,13 @@ export function parseCourseLessonDraft(value: unknown, options: {previous?: Chin
   const dedupe = (path:string,values:string[]) => {
     if (new Set(values).size !== values.length) invalid(path,'entries must have distinct identifiers');
   };
-  const track = courseTracks[lesson.trackId!];
-  const unit = track.units.find(u => u.number === lesson.unitNumber);
-  if (!unit) invalid('unitNumber','select an existing unit in this track');
-  const placement = track.units.flatMap(u => u.lessons).find(l => l.number === lesson.number);
-  if (placement && placement.slug !== lesson.slug) invalid('number','another lesson already has this number in the track');
-
-  const previous = options.previous ?? allCourseLessons.find(l => l.slug === lesson.slug);
+  if (!options.snapshot && !previous) {
+    const track = courseTracks[lesson.trackId!];
+    const unit = track.units.find(u => u.number === lesson.unitNumber);
+    if (!unit) invalid('unitNumber','select an existing unit in this track');
+    const placement = track.units.flatMap(u => u.lessons).find(l => l.number === lesson.number);
+    if (placement && placement.slug !== lesson.slug) invalid('number','another lesson already has this number in the track');
+  }
   if (previous) {
     for (const key of ['slug','number','unitNumber','trackId'] as const) {
       if (lesson[key] !== previous[key]) invalid(key,'an existing lesson must keep its URL and course placement');

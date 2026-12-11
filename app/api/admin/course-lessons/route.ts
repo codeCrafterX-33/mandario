@@ -40,6 +40,8 @@ export async function POST(request: Request) {
   try {
     assertSameOrigin(request);
     const actorId = await editorActor();
+    const expectedActor = request.headers.get("X-Mandario-Editor-Account");
+    if (expectedActor !== null && expectedActor !== actorId) throw new LessonEditorError(412,"The signed-in account changed. Return to your original admin account to keep editing.");
     if (request.headers.get("content-type")?.split(";")[0].trim().toLowerCase() !== "application/json") throw new LessonEditorError(415, "Send lesson changes as JSON.");
     const cmd = parseLessonEditorAction(await readBoundedJson(request, 256 * 1024));
     const requestContext = getAuditRequestContext(request);

@@ -18,14 +18,14 @@ function roadmapEntry(lesson: ChineseLesson): RoadmapLessonEntry {
 
 /** Only explicit, complete publications become visible. Never merge arbitrary
  * JSON fields into the bundle or infer publication from a draft / import row. */
-export function buildPublishedCourseCatalog(rows: readonly PublishedCourseRow[]) {
+export function buildPublishedCourseCatalog(rows: readonly PublishedCourseRow[], withdrawn:readonly string[] = []) {
   const bySlug = new Map(bundledBySlug);
   const changes = new Map<CourseTrackId, ChineseLesson[]>();
   const positions = new Set<string>();
   const publishedSlugs = new Set<string>();
   for (const row of rows) {
     if (!row.publishedRevisionId || !isCourseTrackId(row.trackId)) continue;
-    const parsed = parseCourseLessonDraft(row.content,{previous:bundledBySlug.get(row.slug)});
+    const parsed = parseCourseLessonDraft(row.content,{snapshot:true});
     if (!parsed.ok) continue;
     const l = parsed.lesson;
     if (l.slug !== row.slug || l.trackId !== row.trackId || l.number !== row.lessonNumber || l.unitNumber !== row.unitNumber) continue;
@@ -39,15 +39,23 @@ export function buildPublishedCourseCatalog(rows: readonly PublishedCourseRow[])
     bySlug.set(l.slug,l);
   }
 
+  const hidden = new Set<string>();
+  for (const slug of withdrawn) {
+    const book = bundledBySlug.get(slug);
+    if (!book || publishedSlugs.has(slug)) continue;
+    hidden.add(slug); bySlug.delete(slug);
+    const trackId=book.trackId ?? 'elementary-1';
+    if (!changes.has(trackId)) changes.set(trackId,[]);
+  }
   const tracks: Record<CourseTrackId, CourseTrack> = {...bundledTracks};
   for (const [trackId,published] of changes) {
     const base = bundledTracks[trackId];
-    const lessons = [...base.lessons.map(l => bySlug.get(l.slug)!),
+    const lessons = [...base.lessons.filter(l=>!hidden.has(l.slug)).map(l => bySlug.get(l.slug)!),
       ...published.filter(l => !bundledBySlug.has(l.slug))].sort(compareLessonPlacement);
     const units = base.units.map(unit => {
       const updated = published.filter(l => l.unitNumber === unit.number);
-      if (!updated.length) return unit;
-      const entries = new Map(unit.lessons.map(l => [l.slug,l]));
+      if (!updated.length && !unit.lessons.some(l=>hidden.has(l.slug))) return unit;
+      const entries = new Map(unit.lessons.filter(l=>!hidden.has(l.slug)).map(l => [l.slug,l]));
       for (const lesson of updated) entries.set(lesson.slug,roadmapEntry(lesson));
       return {...unit, lessons:[...entries.values()].sort((a,b) => a.number-b.number)};
     });

@@ -1,19 +1,26 @@
+import { Prisma } from '../generated/prisma/client';
 import { cache } from 'react';
 import type { CourseTrackId } from './chinese-course-types';
 import { isDatabaseConfigured } from './env-flags';
 import { prismadb } from './prismadb';
-import { buildPublishedCourseCatalog, bundledCourseCatalog } from './published-course-catalog';
+import { buildPublishedCourseCatalog, bundledCourseCatalog, type PublishedCourseRow } from './published-course-catalog';
 
 type Scope = { trackId?: CourseTrackId; slug?: { in: string[] } };
 
-export async function readPublishedCourseCatalog(db: Pick<typeof prismadb, 'courseLesson'>, scope: Scope = {}) {
-  // Imported legacy content is a partial projection; and a never-published
-  // lesson may already have drafts. Neither is a learner-visible lesson.
-  const rows = await db.courseLesson.findMany({
-    where:{...scope,publishedRevisionId:{not:null}},
-    select:{slug:true,trackId:true,lessonNumber:true,unitNumber:true,publishedRevisionId:true,content:true},
-  });
-  return rows.length ? buildPublishedCourseCatalog(rows) : bundledCourseCatalog;
+export async function readPublishedCourseCatalog(db: Pick<typeof prismadb, '$queryRaw'>, scope: Scope = {}) {
+  // One statement observes publishing/withdrawal atomically. History is never returned;
+  // only a still-current withdrawal can hide a slug a future bundle introduces.
+  if (scope.slug?.in.length===0) return bundledCourseCatalog;
+  const track = scope.trackId ? Prisma.sql`AND "trackId" = ${scope.trackId}` : Prisma.empty;
+  const slugs = scope.slug ? Prisma.sql`AND slug IN (${Prisma.join(scope.slug.in)})` : Prisma.empty;
+  const rows = await db.$queryRaw<(PublishedCourseRow & {withdrawn:boolean})[]>`
+    SELECT slug,"trackId","lessonNumber","unitNumber","publishedRevisionId",content,FALSE AS withdrawn
+    FROM "course_lessons" WHERE "publishedRevisionId" IS NOT NULL ${track} ${slugs}
+    UNION ALL
+    SELECT DISTINCT r.slug,NULL::text,NULL::integer,NULL::integer,NULL::text,NULL::jsonb,TRUE FROM "course_lesson_revisions" r
+    WHERE r.kind='withdraw' ${track} ${slugs}
+      AND NOT EXISTS (SELECT 1 FROM "course_lessons" c WHERE c.slug=r.slug AND c."publishedRevisionId" IS NOT NULL)`;
+  return rows.length ? buildPublishedCourseCatalog(rows.filter(r=>!r.withdrawn),rows.filter(r=>r.withdrawn).map(r=>r.slug)) : bundledCourseCatalog;
 }
 
 async function queryPublications(scope: Scope) {

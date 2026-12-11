@@ -4,6 +4,7 @@ import { safeTrack } from "@/components/admin/lessons/lesson-form";
 
 export const dynamic = "force-dynamic";
 export default async function NewLessonPage({ searchParams }: { searchParams: Promise<{ track?: string }> }) {
-  await requireAdmin();
-  return <LessonEditor initialTrack={safeTrack((await searchParams).track)} />;
+  const {userId}=await requireAdmin();
+  const track = safeTrack((await searchParams).track);
+  return <LessonEditor key={JSON.stringify([userId,track])} account={userId} initialTrack={track} />;
 }

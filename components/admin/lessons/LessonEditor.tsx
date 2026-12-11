@@ -7,22 +7,26 @@ import type { LessonEditorDetail, LessonEditorHistoryEntry } from "@/lib/course-
 import { editorUrl, errorText, LessonApiError, lessonDetail, previewUrl, writeLesson } from "./lesson-api";
 import { formToLesson, lessonToForm, sections, trackName, type LessonForm, type SectionKey } from "./lesson-form";
 import { LessonBasics, LessonContent } from "./LessonFormFields";
+import { editorDraftKey, readEditorDraft, writeEditorDraft, shouldGuardEditorLink } from "./lesson-recovery";
 import { LessonPreview } from "./LessonPreview";
 
 const tabs = ["Basics", "Content", "Preview", "History"] as const;
 type Tab = typeof tabs[number];
-type Confirmation = { action: "publish" | "restore"; version: number } | { action: "discard" } | null;
+type Confirmation = { action: "publish" | "restore" | "withdraw"; version: number } | { action: "discard" } | null;
 const versionName = (n: number) => n === 0 ? "Original course content" : `Revision ${n}`;
-const historyKind: Record<LessonEditorHistoryEntry["kind"], string> = { baseline: "Original", draft: "Draft saved", publish: "Published", restore: "Restored as draft" };
+const historyKind: Record<LessonEditorHistoryEntry["kind"], string> = { baseline: "Original", draft: "Draft saved", publish: "Published", restore: "Restored as draft", withdraw:"Withdrawn" };
 const stamp = (iso: string) => { const d = new Date(iso); return Number.isNaN(d.valueOf()) ? "" : d.toLocaleString(); };
 
-export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; initialTrack?: string }) {
+export function LessonEditor({ account, slug, initialTrack = "hsk-1" }: { account:string; slug?: string; initialTrack?: string }) {
   const router = useRouter();
   const initial = useMemo(() => ({ ...lessonToForm(), trackId: initialTrack }), [initialTrack]);
   const [form, setForm] = useState<LessonForm>(initial);
   const [baseline, setBaseline] = useState(() => JSON.stringify(initial));
   const [record, setRecord] = useState<LessonEditorDetail | null>(null);
-  const [loading, setLoading] = useState(!!slug);
+  const key = editorDraftKey(account,slug,initialTrack);
+  const authoredVersion = useRef(0);
+  const [recoveryBlocked,setRecoveryBlocked] = useState(false);
+  const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [attempt, setAttempt] = useState(0);
   const [tab, setTab] = useState<Tab>("Basics");
@@ -41,30 +45,65 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
   const checked = useMemo(() => formToLesson(form), [form]);
   const savedSlug = record?.slug ?? slug;
   const expected = record?.latestVersion ?? 0;
-  const locked = !!record?.lesson;
+  const locked = !!record?.placementLocked;
   const isLiveRevision = record?.publishedVersion != null && record.publishedVersion === expected;
   const publishReady = !!record?.lesson && expected > 0 && !isLiveRevision && !dirty && !conflict && !busy;
 
+  function changeForm(next:LessonForm) {
+    setMessage(""); setConfirm(null); setForm(next);
+    try {
+      writeEditorDraft(window.sessionStorage,key,JSON.stringify(next)===baseline?null:{form:next,baseVersion:authoredVersion.current});
+      setRecoveryBlocked(false);
+    } catch { setRecoveryBlocked(true); }
+  }
   function accept(data: LessonEditorDetail) {
+    // A successful save or an explicit discard can clear this tab’s recovery copy.
+    try { writeEditorDraft(window.sessionStorage,key,null); } catch { /* Ignore cleanup failure. */ }
+    authoredVersion.current = data.latestVersion;
+    setRecoveryBlocked(false);
     const next = lessonToForm(data.lesson);
     setRecord(data); setForm(next); setBaseline(JSON.stringify(next)); setLatest(null); setConflict(false);
     setFailure(""); setIssues([]); setConfirm(null);
   }
   useEffect(() => {
-    if (!slug) return;
     const abort = new AbortController();
     setLoading(true); setLoadError("");
-    lessonDetail(slug, undefined, abort.signal).then(data => {
-      if (!abort.signal.aborted) { accept(data); setLoading(false); }
-    }).catch(e => { if (!abort.signal.aborted) { setLoadError(errorText(e)); setLoading(false); } });
+    const hydrate = (data:LessonEditorDetail|null) => {
+      if (abort.signal.aborted) return;
+      const next = data?.lesson ? lessonToForm(data.lesson) : initial;
+      const base = JSON.stringify(next), version=data?.latestVersion ?? 0;
+      setRecord(data); setBaseline(base); setForm(next); setConflict(false); setLatest(null);
+      setMessage(""); setFailure(""); setIssues([]); setConfirm(null); setRecoveryBlocked(false);
+      authoredVersion.current=version;
+      try {
+        const draft=readEditorDraft(window.sessionStorage,key);
+        if (draft && JSON.stringify(draft.form)!==base) {
+          setForm(draft.form); authoredVersion.current=draft.baseVersion;
+          setConflict(draft.baseVersion!==version);
+          setMessage("Recovered your unsaved edits in this tab.");
+        }
+      } catch { setRecoveryBlocked(true); }
+      setLoading(false);
+    };
+    if (slug) lessonDetail(slug, undefined, abort.signal).then(hydrate)
+      .catch(e => { if (!abort.signal.aborted) { setLoadError(errorText(e)); setLoading(false); } });
+    else hydrate(null);
     return () => abort.abort();
-  }, [attempt, slug]);
+  }, [attempt, slug, key, initial]);
   useEffect(() => {
     if (!dirty) return;
     const guard = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
+    const guardLink = (event: MouseEvent) => {
+      if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>("a[href]") : null;
+      if (!link || link.hasAttribute("download") || !shouldGuardEditorLink(window.location.href,link.href,link.target)) return;
+      const prompt = recoveryBlocked ? "Leave without saving? This browser could not keep your edits." : "Leave the editor? Your unsaved edits will still be here when you return to this tab.";
+      if (!window.confirm(prompt)) { event.preventDefault(); event.stopPropagation(); }
+    };
     window.addEventListener("beforeunload", guard);
-    return () => window.removeEventListener("beforeunload", guard);
-  }, [dirty]);
+    document.addEventListener("click",guardLink,true);
+    return () => { window.removeEventListener("beforeunload",guard); document.removeEventListener("click",guardLink,true); };
+  }, [dirty,recoveryBlocked]);
   useEffect(() => { if (confirm) confirmHeading.current?.focus(); }, [confirm]);
   useEffect(() => { if (focus) { document.getElementById(focus)?.focus(); setFocus(""); } }, [focus]);
   function jump(issue: string) {
@@ -80,7 +119,7 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
     setIssues(error instanceof LessonApiError ? error.issues : []);
     if (error instanceof LessonApiError && error.status === 409) setConflict(true);
   }
-  async function submit(action: "save" | "publish" | "restore", version = expected) {
+  async function submit(action: "save" | "publish" | "restore" | "withdraw", version = expected) {
     if (writing.current || conflict) return;
     if (action !== "save" && dirty) return;
     setFailure(""); setIssues([]); setMessage("");
@@ -96,11 +135,11 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
       }
       const data = await writeLesson(action === "save"
         ? { action, slug: target, expectedVersion: expected, lesson: checked.lesson }
-        : { action, slug: target, expectedVersion: expected, version });
+        : { action, slug: target, expectedVersion: expected, version }, account);
       accept(data);
       setMessage(action === "save" ? `Draft saved.`
         : action === "publish" ? `Published for learners.`
-          : `Restored as a draft. The live lesson is unchanged.`);
+          : action === "withdraw" ? "Lesson withdrawn. Learner progress and revision history are preserved." : `Restored as a draft. The live lesson is unchanged.`);
       if (!slug && action === "save") router.replace(editorUrl(target), { scroll: false });
     } catch (error) { handleFailure(error); }
     finally { writing.current = false; setBusy(false); }
@@ -112,16 +151,12 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
     catch (e) { setFailure(errorText(e)); }
     finally { writing.current = false; setBusy(false); }
   }
-  const cancelLeave = (event: { preventDefault(): void }) => {
-    if (dirty && !window.confirm("Leave without saving your changes?")) event.preventDefault();
-  };
-
   if (loading) return <p className="la-panel" role="status">Loading lesson editor…</p>;
   if (loadError) return <div className="la-alert" role="alert"><p>{loadError}</p><button className="la-btn" onClick={() => setAttempt(n => n + 1)}>Retry loading lesson</button></div>;
   if (slug && !record?.lesson) return <div className="la-panel"><h1>Lesson not found</h1><p>No course lesson or draft uses this slug.</p><Link className="la-back" href="/admin/lessons" prefetch={false}>Back to course lessons</Link></div>;
 
   return <>
-    <Link className="la-back" href="/admin/lessons" prefetch={false} onClick={cancelLeave}>← Course lessons</Link>
+    <Link className="la-back" href="/admin/lessons" prefetch={false}>← Course lessons</Link>
     <header className="la-page-head"><div><p className="la-kicker">Mandario · Lesson editor</p>
       <h1>{form.title || (savedSlug ? "Edit lesson" : "New lesson")}</h1>
       <p>{trackName(form.trackId)}{form.number ? ` · Lesson ${form.number}` : ""}{savedSlug ? ` · ${savedSlug}` : ""}</p></div>
@@ -134,6 +169,7 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
       {savedSlug && <Link className="la-link" href={previewUrl(savedSlug, expected || undefined)} target="_blank" rel="noreferrer" prefetch={false}>Open saved preview ↗</Link>}
     </div>
 
+    {recoveryBlocked && dirty && <p className="la-alert" role="alert">This browser could not keep a recovery copy. Save your draft before leaving.</p>}
     {message && <p className="la-success" role="status">{message}</p>}
     {failure && <section className="la-alert" role="alert"><strong>{failure}</strong>
       {issues.length > 0 && <ul>{issues.map((item, i) => <li key={i}><button className="la-issue-link" onClick={() => jump(item)}>{item}</button></li>)}</ul>}
@@ -146,21 +182,22 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
     </section>}
 
     {confirm && <section className="la-confirm" aria-labelledby="la-confirm-title">
-      <h2 id="la-confirm-title" tabIndex={-1} ref={confirmHeading}>{confirm.action === "publish" ? "Publish this saved revision?" : confirm.action === "restore" ? "Restore this version as a draft?" : "Discard local edits?"}</h2>
+      <h2 id="la-confirm-title" tabIndex={-1} ref={confirmHeading}>{confirm.action === "publish" ? "Publish this saved revision?" : confirm.action === "restore" ? "Restore this version as a draft?" : confirm.action === "withdraw" ? "Withdraw this lesson from learners?" : "Discard local edits?"}</h2>
       <p>{confirm.action === "publish" ? `Revision ${confirm.version} of “${form.title}” will become the lesson learners see. Previous revisions stay in history.`
         : confirm.action === "restore" ? `${versionName(confirm.version)} will be copied into a new draft. Learners will not see it unless you publish it separately.`
+          : confirm.action === "withdraw" ? "Learners will no longer see this lesson. Their progress, your draft and the revision history will be kept. You can publish again later."
           : "Your current worksheet will be replaced by the latest saved lesson. Copy anything you want to keep first."}</p>
       <div className="la-actions"><button type="button" className="la-btn" disabled={busy} onClick={() => setConfirm(null)}>Cancel</button>
         <button type="button" className="la-btn la-publish" disabled={busy} onClick={() => {
           if (confirm.action === "discard") { if (latest) { accept(latest); setMessage("Latest revision loaded. Reapply the changes you want to keep."); } }
           else void submit(confirm.action, confirm.version);
-        }}>{confirm.action === "publish" ? `Publish revision ${confirm.version}` : confirm.action === "restore" ? "Confirm restore as draft" : "Discard and load latest"}</button></div>
+        }}>{confirm.action === "publish" ? `Publish revision ${confirm.version}` : confirm.action === "restore" ? "Confirm restore as draft" : confirm.action === "withdraw" ? "Confirm withdrawal" : "Discard and load latest"}</button></div>
     </section>}
 
-    {tab === "Basics" && <fieldset className="la-panel la-fieldset" disabled={busy}><LessonBasics form={form} locked={locked}
-      set={(key, v) => { setMessage(""); setConfirm(null); setForm(previous => ({ ...previous, [key]: v })); }} /></fieldset>}
+    {tab === "Basics" && <fieldset className="la-panel la-fieldset" disabled={busy}><LessonBasics form={form} locked={locked} slugLocked={!!record?.lesson}
+      set={(field, v) => changeForm({ ...form, [field]: v })} /></fieldset>}
     {tab === "Content" && <fieldset className="la-panel la-fieldset" disabled={busy}><LessonContent form={form} section={section} onSection={setSection}
-      onContent={v => { setMessage(""); setConfirm(null); setForm(previous => ({ ...previous, content: { ...previous.content, [section]: v } })); }} /></fieldset>}
+      onContent={v => changeForm({ ...form, content: { ...form.content, [section]: v } })} /></fieldset>}
     {tab === "Preview" && (checked.errors.length ? <div className="la-panel"><h2>Preview needs a few fixes</h2><ul className="la-bullets">{checked.errors.map((item, i) =>
       <li key={i}><button className="la-issue-link" onClick={() => jump(item)}>{item}</button></li>)}</ul></div> : <LessonPreview lesson={checked.lesson} />)}
     {tab === "History" && <section className="la-panel"><p className="la-kicker">Revision log</p><h2>Saved versions</h2>
@@ -177,6 +214,7 @@ export function LessonEditor({ slug, initialTrack = "hsk-1" }: { slug?: string; 
       {(conflict || dirty) && <small>{conflict ? "Resolve the version conflict before saving." : "Save your changes before publishing."}</small>}</div>
       <div className="la-actions"><button className="la-btn la-primary" type="button" disabled={busy || conflict || (!dirty && expected > 0)}
         onClick={() => { setConfirm(null); void submit("save"); }}>Save draft</button>
+        {record?.canWithdraw && record.publishedVersion != null && <button type="button" className="la-btn" disabled={dirty || busy || conflict} onClick={()=>setConfirm({action:"withdraw",version:record.publishedVersion!})}>Withdraw…</button>}
         <button type="button" className="la-btn" disabled={!publishReady} onClick={() => setConfirm({ action: "publish", version: expected })}>Publish…</button></div>
     </footer>
   </>;

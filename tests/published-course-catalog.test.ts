@@ -63,3 +63,23 @@ test('adding a lesson to an earlier unit follows the same order on the roadmap, 
   assert.equal(findCourseResume(finished(extra),catalog.lessons,catalog.trackList)?.lessonTitle, nextUnit.title);
   assert.deepEqual([...catalog.publishedSlugs], [extra.slug]);
 });
+
+test('a subsequent bundle may add steps without silently replacing the approved editorial snapshot', () => {
+  const approved = structuredClone(updated);
+  original.steps.push({...original.steps[0], id:'activity-added-in-next-edition'});
+  try {
+    const catalog = buildPublishedCourseCatalog([row(approved)]);
+    assert.equal(catalog.findLesson(original.slug)?.title, approved.title);
+    assert.deepEqual(catalog.findLesson(original.slug)?.steps, approved.steps);
+    assert.ok(catalog.publishedSlugs.has(original.slug));
+  } finally { original.steps.pop(); }
+});
+
+test('a withdrawn editor-created slug stays off a later course shelf, and a deliberate republication restores it', () => {
+  const withdrawn=[original.slug]; // simulate a later bundle that has since acquired the slug
+  const catalog=buildPublishedCourseCatalog([], withdrawn);
+  assert.equal(catalog.findLesson(original.slug),undefined);
+  assert.ok(!catalog.tracks['hsk-1'].lessons.some(l=>l.slug===original.slug));
+  assert.ok(!catalog.tracks['hsk-1'].units.some(u=>u.lessons.some(l=>l.slug===original.slug)));
+  assert.equal(buildPublishedCourseCatalog([row(updated)],withdrawn).findLesson(original.slug)?.title,updated.title);
+});

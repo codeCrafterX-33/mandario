@@ -22,8 +22,8 @@ export const lessonDetail = (slug: string, version?: number, signal?: AbortSigna
 };
 export function writeLesson(payload:
   | { action: "save"; slug: string; expectedVersion: number; lesson: Record<string, unknown> }
-  | { action: "publish" | "restore"; slug: string; expectedVersion: number; version: number }) {
-  return request<LessonEditorDetail>("", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+  | { action: "publish" | "restore" | "withdraw"; slug: string; expectedVersion: number; version: number }, account:string) {
+  return request<LessonEditorDetail>("", { method: "POST", headers: { "Content-Type": "application/json", "X-Mandario-Editor-Account": account }, body: JSON.stringify(payload) });
 }
 export const errorText = (error: unknown) => error instanceof Error ? error.message : "Couldn’t reach the lesson service. Please retry.";
 export const editorUrl = (slug: string) => `/admin/lessons/edit/${encodeURIComponent(slug)}`;

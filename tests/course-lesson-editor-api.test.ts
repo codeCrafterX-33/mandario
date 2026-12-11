@@ -55,3 +55,16 @@ test("editor rejects cross-origin, unbounded, malformed and non-JSON writes befo
   assert.equal((await route.POST(request(JSON.stringify(save)))).status, 200);
   assert.deepEqual(calls, ["index", "mutate"]);
 });
+
+test('withdrawal requires an explicit positive live revision and an expected head revision', () => {
+  const command = {action:'withdraw', slug:'my-new-lesson', version:2, expectedVersion:3};
+  assert.deepEqual(parseLessonEditorAction(command), command);
+  for (const patch of [{version:0},{version:null},{expectedVersion:null}]) {
+    assert.throws(() => parseLessonEditorAction({...command,...patch}));
+  }
+});
+test("an editor worksheet opened by a different account is not published under a changed session", async () => {
+  const {route,calls}=await routeFor("new-admin",true);
+  assert.equal((await route.POST(request(JSON.stringify(save),{"x-mandario-editor-account":"earlier-admin"}))).status,412);
+  assert.deepEqual(calls,[]);
+});

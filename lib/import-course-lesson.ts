@@ -25,7 +25,7 @@ export function importBundledCourseLesson(db: PrismaClient, lesson: ChineseLesso
   return db.$transaction(async tx => {
     await lockCourseLesson(tx, lesson.slug);
     const row = await tx.courseLesson.findUnique({ where: { slug: lesson.slug }, select: { publishedRevisionId: true } });
-    if (row?.publishedRevisionId) return false;
+    if (row?.publishedRevisionId || await tx.courseLessonRevision.findFirst({where:{slug:lesson.slug,kind:"withdraw"},select:{id:true}})) return false;
     const data = courseLessonSnapshot(lesson);
     await tx.courseLesson.upsert({ where: { slug: lesson.slug }, create: { slug: lesson.slug, ...data }, update: data });
     return true;
