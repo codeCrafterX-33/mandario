@@ -33,6 +33,7 @@ export function CourseLibraryLanding({ tracks, hsk, nextAction }: {
             Pick a structured textbook track below to open its interactive 3D shelf,
             spoken tone labs, stroke practice, and real-world checkpoints.
           </p>
+          <Link className="lib-back-link" href="/learn/placement">Find my HSK level →</Link>
         </header>
 
         <div className="lib-grid">

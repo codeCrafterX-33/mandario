@@ -2,6 +2,7 @@
 "use client";
 
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
+import { WritingReviewButton } from "./WritingReviewButton";
 import { QuestionBody } from "@/components/exam/QuestionBody";
 import { QuestionMaterialImage } from "@/components/exam/QuestionMaterialImage";
 import { QuestionOptionText } from "@/components/exam/QuestionOptionText";
@@ -14,11 +15,13 @@ import type { AnswerReviewContent } from "@/lib/answer-review-types";
 const optionLabels = ["A", "B", "C", "D", "E", "F"];
 
 export function ReviewPanel({
-  questions,
+  questions, attemptId, reviewedQuestions,
   initialQuestionId,
   answerReviews = {},
 }: {
   questions: ScoredQuestion[];
+  attemptId: string;
+  reviewedQuestions: string[];
   answerReviews?: Record<string, AnswerReviewContent>;
   initialQuestionId?: number;
 }) {
@@ -55,7 +58,7 @@ export function ReviewPanel({
           const isHighlighted = initialQuestionId === q.id;
           return (
             <GlowingExamCard variant="paper" key={q.databaseId} className={isHighlighted ? "ring-2 ring-vermilion-400" : ""}>
-            <article className="rounded-3xl p-6">
+            <article id={`question-${q.id}`} className="scroll-mt-24 rounded-3xl p-6">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
                   <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
@@ -98,6 +101,7 @@ export function ReviewPanel({
                 <p><strong>Your answer:</strong> {typeof q.selectedAnswer === "string" ? q.selectedAnswer : "No answer entered"}</p>
                 <p><strong>{q.presentation.responseMode === "TEXT_REVIEW" ? "Source reference answer" : "Expected order"}:</strong> {q.options[q.correctAnswer]}</p>
                 {q.presentation.responseMode === "TEXT_REVIEW" ? <p className="text-zinc-600">Compare the meaning, word order, and characters yourself. Valid answers can differ from the reference.</p> : null}
+                {q.section === 'WRITING' && q.status === 'review' && <WritingReviewButton attemptId={attemptId} questionId={q.databaseId} reviewed={reviewedQuestions.includes(q.databaseId)} />}
               </div> : <div className="mt-4 grid gap-2 sm:grid-cols-2">
                 {q.options.map((opt, idx) => {
                   const isCorrect = idx === q.correctAnswer;

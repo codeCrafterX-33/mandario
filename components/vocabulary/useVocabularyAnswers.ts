@@ -2,7 +2,7 @@
 import { useCallback,useEffect,useMemo,useRef,useState } from 'react';
 import { VocabularyAnswerQueue } from '@/lib/vocabulary-answer-queue';
 
-export function useVocabularyAnswers(userId:string|null, updateMastery:(id:string,level:number)=>void) {
+export function useVocabularyAnswers(userId:string|null, updateMastery:(id:string,level:number,nextReviewAt?:string|null)=>void) {
   const queue=useMemo(()=>userId ? new VocabularyAnswerQueue(userId,()=>window.localStorage) : null,[userId]);
   const [error,setError]=useState('');
   const active=useRef<VocabularyAnswerQueue|null>(null);
@@ -15,8 +15,8 @@ export function useVocabularyAnswers(userId:string|null, updateMastery:(id:strin
         if(!response.ok)throw Error(response.status===409 || response.status===401
           ? 'Return to the account where you answered to sync your progress.' : 'Your answers are saved on this device. Reconnect to sync them.');
         const body=await response.json();
-        return {operationId:body.operationId,masteryLevel:body.progress?.masteryLevel};
-      },(id,level)=>{if(active.current===queue)updateMastery(id,level)});
+        return {operationId:body.operationId,masteryLevel:body.progress?.masteryLevel,nextReviewAt:body.progress?.nextReviewAt};
+      },(id,level,nextReviewAt)=>{if(active.current===queue)updateMastery(id,level,nextReviewAt)});
       if(active.current===queue)setError('');
     } catch(e) {
       if(active.current===queue) setError(e instanceof Error && /^(Return to|Your answers)/.test(e.message) ? e.message : 'Your answers couldn’t sync. Check your connection and retry.');

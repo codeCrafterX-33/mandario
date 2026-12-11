@@ -32,7 +32,7 @@ export class VocabularyAnswerQueue {
     this.storage().setItem(this.prefix+event.operationId,JSON.stringify(event));
     return event;
   }
-  flush(send:(a:VocabularyAnswer)=>Promise<{operationId:string;masteryLevel:number}>, onAck?:(id:string,level:number)=>void):Promise<void> {
+  flush(send:(a:VocabularyAnswer)=>Promise<{operationId:string;masteryLevel:number;nextReviewAt?:string|null}>, onAck?:(id:string,level:number,nextReviewAt?:string|null)=>void):Promise<void> {
     if (this.flushing) {
       // The previous drain may have seen an empty queue immediately before this enqueue.
       return this.flushing.then(() => this.pending().length ? this.flush(send,onAck) : undefined);
@@ -44,7 +44,7 @@ export class VocabularyAnswerQueue {
         const ack=await send(event);
         if (ack.operationId!==event.operationId || !Number.isInteger(ack.masteryLevel) || ack.masteryLevel<0 || ack.masteryLevel>5) throw Error('Answer not confirmed');
         this.storage().removeItem(this.prefix+event.operationId);
-        onAck?.(event.vocabularyId,ack.masteryLevel);
+        onAck?.(event.vocabularyId,ack.masteryLevel,ack.nextReviewAt);
       }
     };
     this.flushing=drain().finally(()=>{this.flushing=null});

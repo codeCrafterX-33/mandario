@@ -344,7 +344,7 @@ export function VocabularyFlashcardCarousel({
             aria-label={
               item.hanzi +
               (showPinyin ? ", " + item.pinyin : "") +
-              (showBack ? ", " + item.english : ", select flashcard")
+              (showBack ? ", " + item.english + ", hide meaning" : selected ? ", reveal meaning" : ", select flashcard")
             }
             aria-current={selected ? "true" : undefined}
             aria-pressed={showBack}
@@ -360,7 +360,7 @@ export function VocabularyFlashcardCarousel({
             type="button"
           >
             <div className="vocab-carousel-rotor">
-              <div className="vocab-carousel-face vocab-carousel-front">
+              <div aria-hidden={showBack} className="vocab-carousel-face vocab-carousel-front">
                 <span aria-hidden="true" className="vocab-carousel-sheen" />
                 <div className="vocab-carousel-labels">
                   <span>MANDARIO · HSK {item.hskLevel}</span>
@@ -376,7 +376,7 @@ export function VocabularyFlashcardCarousel({
                 </div>
               </div>
 
-              <div className="vocab-carousel-face vocab-carousel-back">
+              <div aria-hidden={!showBack} className="vocab-carousel-face vocab-carousel-back">
                 <span aria-hidden="true" className="vocab-carousel-sheen" />
                 <div className="vocab-carousel-labels">
                   <span>MEANING</span>

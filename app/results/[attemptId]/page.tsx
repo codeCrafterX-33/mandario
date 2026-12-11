@@ -6,6 +6,7 @@ import { auth } from "@clerk/nextjs/server";
 import { ExamAttemptStatus } from "@/generated/prisma/enums";
 import { ResultsSummary } from "@/components/results/ResultsSummary";
 import { ReviewPanel } from "@/components/results/ReviewPanel";
+import { canRetryQuestion } from "@/lib/exam-review-practice";
 import { examPracticeAction } from "@/lib/exam-practice";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
@@ -35,6 +36,7 @@ export default async function ExamResultsPage({
   const attempt = await prismadb.examAttempt.findFirst({
     where: { id: attemptId, userId },
     include: {
+      questionPractice: { select: { questionId: true } },
       exam: {
         select: {
           slug: true,
@@ -121,9 +123,14 @@ export default async function ExamResultsPage({
           </section>
         )}
 
+        <nav aria-label="Exam follow-up" className="mt-6 flex flex-wrap items-center gap-4 text-sm font-bold">
+          {review.questions.some(q => canRetryQuestion(q, attempt.reviewQuestionIds)) && <Link className="inline-flex min-h-11 items-center rounded-full bg-emerald-900 px-5 text-white" prefetch={false} href={`/profile/review/retry?attempt=${attempt.id}`}>Retry my mistakes</Link>}
+          {attempt.exam.hskLevel && <Link className="inline-flex min-h-11 items-center underline" href={`/profile/progress?level=${attempt.exam.hskLevel}#hsk-readiness`}>HSK readiness by skill</Link>}
+        </nav>
+
         <Link className="mt-8 inline-flex rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${attempt.exam.slug}/start`} prefetch={false}>Retake Exam</Link>
 
-        <ReviewPanel initialQuestionId={initialQuestionId} questions={review.questions} answerReviews={Object.fromEntries(review.questions.flatMap(q => { const content = answerReviewFor(q); return content ? [[q.databaseId, content]] : []; }))} />
+        <ReviewPanel attemptId={attempt.id} reviewedQuestions={attempt.questionPractice.map(row => row.questionId)} initialQuestionId={initialQuestionId} questions={review.questions} answerReviews={Object.fromEntries(review.questions.flatMap(q => { const content = answerReviewFor(q); return content ? [[q.databaseId, content]] : []; }))} />
       </div>
     </main>
   );

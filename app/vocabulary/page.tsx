@@ -23,10 +23,10 @@ export default async function VocabularyPage({
 }) {
   const params = await searchParams;
   const dueOnly = params.due === "1";
-  const now = new Date();
   const { level, track, lesson } = parseVocabularyQuery(params);
   const activeTrack = track ?? (lesson ? "hsk-1" : undefined);
 
+  const now = new Date();
   const savedOnly = params.saved === "1";
   const scope = {track:activeTrack, level, lesson, due:dueOnly, saved:savedOnly};
   const returnUrl = vocabularyDeckHref(scope);
@@ -47,7 +47,7 @@ export default async function VocabularyPage({
   const [dbItems, savedCount] = dbEnabled ? await Promise.all([
     prismadb.vocabularyItem.findMany({
       where, orderBy:[{hskLevel:"asc"},{lessonNumber:"asc"},{orderIndex:"asc"},{createdAt:"asc"},{id:"asc"}],
-      include:{progress:userId ? {where:{userId},select:{masteryLevel:true}} : false},
+      include:{progress:userId ? {where:{userId},select:{masteryLevel:true,nextReviewAt:true}} : false},
     }),
     userId ? prismadb.savedCourseWord.count({where:{userId}}) : Promise.resolve(0),
   ]) : [[],0];
@@ -88,6 +88,10 @@ export default async function VocabularyPage({
       }))
     : dueOnly || savedOnly ? [] : buildCourseVocabularyEntries(activeTrack,lesson).filter(item=>Boolean(activeTrack) || !level || item.hskLevel===level);
 
+  const reviewAtById = Object.fromEntries(dbItems.flatMap(item => {
+    const date = item.progress?.[0]?.nextReviewAt;
+    return date ? [[item.id, date.getTime()]] : [];
+  }));
   const masteryById = Object.fromEntries(dbItems.flatMap(item=>item.progress?.length ? [[item.id,item.progress[0].masteryLevel]] : []));
   const lessonDecks = activeTrack ? {[activeTrack]:getCourseLessonDecks(activeTrack)} : {};
   const activeLessonDeck =
@@ -102,7 +106,7 @@ export default async function VocabularyPage({
       : "HSK 1–6 Flashcards & Recall";
 
   return (
-    <main className="vocab-studio-page min-h-screen bg-paper px-5 py-16 sm:px-8">
+    <main className="vocab-studio-page min-h-screen bg-paper px-5 py-9 sm:px-8 sm:py-12">
       <div className="mx-auto max-w-6xl">
         {activeLessonDeck ? (
           <Link
@@ -128,8 +132,7 @@ export default async function VocabularyPage({
           {savedOnly ? (dueOnly ? "Saved vocabulary due for review" : "Saved vocabulary") : dueOnly ? "Vocabulary due for review" : heading}
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-zinc-600">
-          Study Mandarin characters with pinyin, audio pronunciation, and real example sentences,
-          then test your recall with instant multiple-choice quizzes.
+          Study Mandarin with audio, examples, and quick recall practice.
         </p>
 
         {(dueOnly || savedOnly) && <p className="mt-4"><Link href="/vocabulary" className="font-bold underline">Browse all vocabulary</Link></p>}
@@ -138,6 +141,9 @@ export default async function VocabularyPage({
           initialLesson={lesson}
           initialTrack={activeTrack}
           key={`${userId}:${savedOnly}:${dueOnly}:${level ?? "all"}:${activeTrack ?? "all"}:${lesson ?? "all"}`}
+          initialReviewAt={reviewAtById}
+          initialReviewTime={now.getTime()}
+          initialStudyFilter={dueOnly ? "due" : savedOnly ? "saved" : "all"}
           initialMastery={masteryById}
           savedHanzi={dbEnabled && userId ? savedWords : undefined}
           userId={userId}

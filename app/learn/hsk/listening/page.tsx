@@ -83,7 +83,7 @@ export default async function ListeningPage({ searchParams }: {
               aria-current={trackId === track ? 'page' : undefined}
               className="listening-track-tab"
             >
-              HSK {track.slice(-1)}
+              <span className="listening-track-prefix">HSK</span>{' '}{track.slice(-1)}
             </Link>
           ))}
         </nav>

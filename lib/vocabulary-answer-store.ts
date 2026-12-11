@@ -9,11 +9,11 @@ export async function recordVocabularyAnswer(db:Pick<PrismaClient,'$transaction'
     // An uncommitted receipt is never visible without the counter update.
     const claim=await tx.vocabularyReviewReceipt.createMany({data:{userId,operationId,vocabularyId,correct},skipDuplicates:true});
     if (claim.count) {
-      const { masteryLevel }=await recordVocabularyProgressAtomic(tx,{userId,vocabularyId,correct});
-      return {masteryLevel};
+      const { masteryLevel, nextReviewAt }=await recordVocabularyProgressAtomic(tx,{userId,vocabularyId,correct});
+      return {masteryLevel, nextReviewAt};
     }
     const receipt=await tx.vocabularyReviewReceipt.findUniqueOrThrow({where:{userId_operationId:{userId,operationId}},select:{vocabularyId:true,correct:true}});
     if (receipt.vocabularyId!==vocabularyId || receipt.correct!==correct) throw new VocabularyReceiptConflict('This answer does not match its receipt.');
-    return tx.vocabularyProgress.findUniqueOrThrow({where:{userId_vocabularyId:{userId,vocabularyId}},select:{masteryLevel:true}});
+    return tx.vocabularyProgress.findUniqueOrThrow({where:{userId_vocabularyId:{userId,vocabularyId}},select:{masteryLevel:true,nextReviewAt:true}});
   },{isolationLevel:'ReadCommitted'});
 }

@@ -113,7 +113,7 @@ export default async function LearnPage({
         </div>
       </div>
 
-      <ContinueLearning nextAction={nextAction} />
+      <ContinueLearning nextAction={nextAction} track={activeTrack.id} />
       <BookShelfHero
         lastStudiedSlug={resume?.lastLessonSlug} initialProgress={savedProgress}
         key={`shelf-${activeTrack.id}`}

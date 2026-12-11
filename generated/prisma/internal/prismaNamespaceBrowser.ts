@@ -62,6 +62,7 @@ export const ModelName = {
   Exam: 'Exam',
   Question: 'Question',
   ExamAttempt: 'ExamAttempt',
+  ExamQuestionPractice: 'ExamQuestionPractice',
   VocabularyItem: 'VocabularyItem',
   VocabularyReviewReceipt: 'VocabularyReviewReceipt',
   VocabularyProgress: 'VocabularyProgress',
@@ -272,6 +273,15 @@ export const ExamAttemptScalarFieldEnum = {
 } as const
 
 export type ExamAttemptScalarFieldEnum = (typeof ExamAttemptScalarFieldEnum)[keyof typeof ExamAttemptScalarFieldEnum]
+
+
+export const ExamQuestionPracticeScalarFieldEnum = {
+  attemptId: 'attemptId',
+  questionId: 'questionId',
+  nextReviewAt: 'nextReviewAt'
+} as const
+
+export type ExamQuestionPracticeScalarFieldEnum = (typeof ExamQuestionPracticeScalarFieldEnum)[keyof typeof ExamQuestionPracticeScalarFieldEnum]
 
 
 export const VocabularyItemScalarFieldEnum = {

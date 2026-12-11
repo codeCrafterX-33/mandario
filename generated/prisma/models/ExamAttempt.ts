@@ -334,6 +334,7 @@ export type ExamAttemptWhereInput = {
   updatedAt?: Prisma.DateTimeFilter<"ExamAttempt"> | Date | string
   user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
   exam?: Prisma.XOR<Prisma.ExamScalarRelationFilter, Prisma.ExamWhereInput>
+  questionPractice?: Prisma.ExamQuestionPracticeListRelationFilter
 }
 
 export type ExamAttemptOrderByWithRelationInput = {
@@ -357,6 +358,7 @@ export type ExamAttemptOrderByWithRelationInput = {
   updatedAt?: Prisma.SortOrder
   user?: Prisma.UserOrderByWithRelationInput
   exam?: Prisma.ExamOrderByWithRelationInput
+  questionPractice?: Prisma.ExamQuestionPracticeOrderByRelationAggregateInput
 }
 
 export type ExamAttemptWhereUniqueInput = Prisma.AtLeast<{
@@ -384,6 +386,7 @@ export type ExamAttemptWhereUniqueInput = Prisma.AtLeast<{
   updatedAt?: Prisma.DateTimeFilter<"ExamAttempt"> | Date | string
   user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
   exam?: Prisma.XOR<Prisma.ExamScalarRelationFilter, Prisma.ExamWhereInput>
+  questionPractice?: Prisma.ExamQuestionPracticeListRelationFilter
 }, "id" | "userId_examId">
 
 export type ExamAttemptOrderByWithAggregationInput = {
@@ -455,6 +458,7 @@ export type ExamAttemptCreateInput = {
   updatedAt?: Date | string
   user: Prisma.UserCreateNestedOneWithoutAttemptsInput
   exam: Prisma.ExamCreateNestedOneWithoutAttemptsInput
+  questionPractice?: Prisma.ExamQuestionPracticeCreateNestedManyWithoutAttemptInput
 }
 
 export type ExamAttemptUncheckedCreateInput = {
@@ -476,6 +480,7 @@ export type ExamAttemptUncheckedCreateInput = {
   submittedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  questionPractice?: Prisma.ExamQuestionPracticeUncheckedCreateNestedManyWithoutAttemptInput
 }
 
 export type ExamAttemptUpdateInput = {
@@ -497,6 +502,7 @@ export type ExamAttemptUpdateInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   user?: Prisma.UserUpdateOneRequiredWithoutAttemptsNestedInput
   exam?: Prisma.ExamUpdateOneRequiredWithoutAttemptsNestedInput
+  questionPractice?: Prisma.ExamQuestionPracticeUpdateManyWithoutAttemptNestedInput
 }
 
 export type ExamAttemptUncheckedUpdateInput = {
@@ -518,6 +524,7 @@ export type ExamAttemptUncheckedUpdateInput = {
   submittedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  questionPractice?: Prisma.ExamQuestionPracticeUncheckedUpdateManyWithoutAttemptNestedInput
 }
 
 export type ExamAttemptCreateManyInput = {
@@ -681,6 +688,11 @@ export type ExamAttemptSumOrderByAggregateInput = {
   incorrectCount?: Prisma.SortOrder
 }
 
+export type ExamAttemptScalarRelationFilter = {
+  is?: Prisma.ExamAttemptWhereInput
+  isNot?: Prisma.ExamAttemptWhereInput
+}
+
 export type ExamAttemptCreateNestedManyWithoutUserInput = {
   create?: Prisma.XOR<Prisma.ExamAttemptCreateWithoutUserInput, Prisma.ExamAttemptUncheckedCreateWithoutUserInput> | Prisma.ExamAttemptCreateWithoutUserInput[] | Prisma.ExamAttemptUncheckedCreateWithoutUserInput[]
   connectOrCreate?: Prisma.ExamAttemptCreateOrConnectWithoutUserInput | Prisma.ExamAttemptCreateOrConnectWithoutUserInput[]
@@ -778,6 +790,20 @@ export type EnumExamAttemptStatusFieldUpdateOperationsInput = {
   set?: $Enums.ExamAttemptStatus
 }
 
+export type ExamAttemptCreateNestedOneWithoutQuestionPracticeInput = {
+  create?: Prisma.XOR<Prisma.ExamAttemptCreateWithoutQuestionPracticeInput, Prisma.ExamAttemptUncheckedCreateWithoutQuestionPracticeInput>
+  connectOrCreate?: Prisma.ExamAttemptCreateOrConnectWithoutQuestionPracticeInput
+  connect?: Prisma.ExamAttemptWhereUniqueInput
+}
+
+export type ExamAttemptUpdateOneRequiredWithoutQuestionPracticeNestedInput = {
+  create?: Prisma.XOR<Prisma.ExamAttemptCreateWithoutQuestionPracticeInput, Prisma.ExamAttemptUncheckedCreateWithoutQuestionPracticeInput>
+  connectOrCreate?: Prisma.ExamAttemptCreateOrConnectWithoutQuestionPracticeInput
+  upsert?: Prisma.ExamAttemptUpsertWithoutQuestionPracticeInput
+  connect?: Prisma.ExamAttemptWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ExamAttemptUpdateToOneWithWhereWithoutQuestionPracticeInput, Prisma.ExamAttemptUpdateWithoutQuestionPracticeInput>, Prisma.ExamAttemptUncheckedUpdateWithoutQuestionPracticeInput>
+}
+
 export type ExamAttemptCreateWithoutUserInput = {
   id?: string
   answers: Prisma.JsonNullValueInput | runtime.InputJsonValue
@@ -796,6 +822,7 @@ export type ExamAttemptCreateWithoutUserInput = {
   createdAt?: Date | string
   updatedAt?: Date | string
   exam: Prisma.ExamCreateNestedOneWithoutAttemptsInput
+  questionPractice?: Prisma.ExamQuestionPracticeCreateNestedManyWithoutAttemptInput
 }
 
 export type ExamAttemptUncheckedCreateWithoutUserInput = {
@@ -816,6 +843,7 @@ export type ExamAttemptUncheckedCreateWithoutUserInput = {
   submittedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  questionPractice?: Prisma.ExamQuestionPracticeUncheckedCreateNestedManyWithoutAttemptInput
 }
 
 export type ExamAttemptCreateOrConnectWithoutUserInput = {
@@ -886,6 +914,7 @@ export type ExamAttemptCreateWithoutExamInput = {
   createdAt?: Date | string
   updatedAt?: Date | string
   user: Prisma.UserCreateNestedOneWithoutAttemptsInput
+  questionPractice?: Prisma.ExamQuestionPracticeCreateNestedManyWithoutAttemptInput
 }
 
 export type ExamAttemptUncheckedCreateWithoutExamInput = {
@@ -906,6 +935,7 @@ export type ExamAttemptUncheckedCreateWithoutExamInput = {
   submittedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  questionPractice?: Prisma.ExamQuestionPracticeUncheckedCreateNestedManyWithoutAttemptInput
 }
 
 export type ExamAttemptCreateOrConnectWithoutExamInput = {
@@ -932,6 +962,106 @@ export type ExamAttemptUpdateWithWhereUniqueWithoutExamInput = {
 export type ExamAttemptUpdateManyWithWhereWithoutExamInput = {
   where: Prisma.ExamAttemptScalarWhereInput
   data: Prisma.XOR<Prisma.ExamAttemptUpdateManyMutationInput, Prisma.ExamAttemptUncheckedUpdateManyWithoutExamInput>
+}
+
+export type ExamAttemptCreateWithoutQuestionPracticeInput = {
+  id?: string
+  answers: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  questionSnapshot: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  reviewQuestionIds?: Prisma.ExamAttemptCreatereviewQuestionIdsInput | number[]
+  currentQuestionIndex?: number
+  progressRevision?: number
+  durationSeconds: number
+  startedAt?: Date | string
+  expiresAt: Date | string
+  score: runtime.Decimal | runtime.DecimalJsLike | number | string
+  correctCount: number
+  incorrectCount: number
+  status?: $Enums.ExamAttemptStatus
+  submittedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutAttemptsInput
+  exam: Prisma.ExamCreateNestedOneWithoutAttemptsInput
+}
+
+export type ExamAttemptUncheckedCreateWithoutQuestionPracticeInput = {
+  id?: string
+  userId: string
+  examId: string
+  answers: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  questionSnapshot: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  reviewQuestionIds?: Prisma.ExamAttemptCreatereviewQuestionIdsInput | number[]
+  currentQuestionIndex?: number
+  progressRevision?: number
+  durationSeconds: number
+  startedAt?: Date | string
+  expiresAt: Date | string
+  score: runtime.Decimal | runtime.DecimalJsLike | number | string
+  correctCount: number
+  incorrectCount: number
+  status?: $Enums.ExamAttemptStatus
+  submittedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ExamAttemptCreateOrConnectWithoutQuestionPracticeInput = {
+  where: Prisma.ExamAttemptWhereUniqueInput
+  create: Prisma.XOR<Prisma.ExamAttemptCreateWithoutQuestionPracticeInput, Prisma.ExamAttemptUncheckedCreateWithoutQuestionPracticeInput>
+}
+
+export type ExamAttemptUpsertWithoutQuestionPracticeInput = {
+  update: Prisma.XOR<Prisma.ExamAttemptUpdateWithoutQuestionPracticeInput, Prisma.ExamAttemptUncheckedUpdateWithoutQuestionPracticeInput>
+  create: Prisma.XOR<Prisma.ExamAttemptCreateWithoutQuestionPracticeInput, Prisma.ExamAttemptUncheckedCreateWithoutQuestionPracticeInput>
+  where?: Prisma.ExamAttemptWhereInput
+}
+
+export type ExamAttemptUpdateToOneWithWhereWithoutQuestionPracticeInput = {
+  where?: Prisma.ExamAttemptWhereInput
+  data: Prisma.XOR<Prisma.ExamAttemptUpdateWithoutQuestionPracticeInput, Prisma.ExamAttemptUncheckedUpdateWithoutQuestionPracticeInput>
+}
+
+export type ExamAttemptUpdateWithoutQuestionPracticeInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  answers?: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  questionSnapshot?: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  reviewQuestionIds?: Prisma.ExamAttemptUpdatereviewQuestionIdsInput | number[]
+  currentQuestionIndex?: Prisma.IntFieldUpdateOperationsInput | number
+  progressRevision?: Prisma.IntFieldUpdateOperationsInput | number
+  durationSeconds?: Prisma.IntFieldUpdateOperationsInput | number
+  startedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  expiresAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  score?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  correctCount?: Prisma.IntFieldUpdateOperationsInput | number
+  incorrectCount?: Prisma.IntFieldUpdateOperationsInput | number
+  status?: Prisma.EnumExamAttemptStatusFieldUpdateOperationsInput | $Enums.ExamAttemptStatus
+  submittedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutAttemptsNestedInput
+  exam?: Prisma.ExamUpdateOneRequiredWithoutAttemptsNestedInput
+}
+
+export type ExamAttemptUncheckedUpdateWithoutQuestionPracticeInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  examId?: Prisma.StringFieldUpdateOperationsInput | string
+  answers?: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  questionSnapshot?: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  reviewQuestionIds?: Prisma.ExamAttemptUpdatereviewQuestionIdsInput | number[]
+  currentQuestionIndex?: Prisma.IntFieldUpdateOperationsInput | number
+  progressRevision?: Prisma.IntFieldUpdateOperationsInput | number
+  durationSeconds?: Prisma.IntFieldUpdateOperationsInput | number
+  startedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  expiresAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  score?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  correctCount?: Prisma.IntFieldUpdateOperationsInput | number
+  incorrectCount?: Prisma.IntFieldUpdateOperationsInput | number
+  status?: Prisma.EnumExamAttemptStatusFieldUpdateOperationsInput | $Enums.ExamAttemptStatus
+  submittedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 export type ExamAttemptCreateManyUserInput = {
@@ -972,6 +1102,7 @@ export type ExamAttemptUpdateWithoutUserInput = {
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   exam?: Prisma.ExamUpdateOneRequiredWithoutAttemptsNestedInput
+  questionPractice?: Prisma.ExamQuestionPracticeUpdateManyWithoutAttemptNestedInput
 }
 
 export type ExamAttemptUncheckedUpdateWithoutUserInput = {
@@ -992,6 +1123,7 @@ export type ExamAttemptUncheckedUpdateWithoutUserInput = {
   submittedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  questionPractice?: Prisma.ExamQuestionPracticeUncheckedUpdateManyWithoutAttemptNestedInput
 }
 
 export type ExamAttemptUncheckedUpdateManyWithoutUserInput = {
@@ -1052,6 +1184,7 @@ export type ExamAttemptUpdateWithoutExamInput = {
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   user?: Prisma.UserUpdateOneRequiredWithoutAttemptsNestedInput
+  questionPractice?: Prisma.ExamQuestionPracticeUpdateManyWithoutAttemptNestedInput
 }
 
 export type ExamAttemptUncheckedUpdateWithoutExamInput = {
@@ -1072,6 +1205,7 @@ export type ExamAttemptUncheckedUpdateWithoutExamInput = {
   submittedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  questionPractice?: Prisma.ExamQuestionPracticeUncheckedUpdateManyWithoutAttemptNestedInput
 }
 
 export type ExamAttemptUncheckedUpdateManyWithoutExamInput = {
@@ -1095,6 +1229,35 @@ export type ExamAttemptUncheckedUpdateManyWithoutExamInput = {
 }
 
 
+/**
+ * Count Type ExamAttemptCountOutputType
+ */
+
+export type ExamAttemptCountOutputType = {
+  questionPractice: number
+}
+
+export type ExamAttemptCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  questionPractice?: boolean | ExamAttemptCountOutputTypeCountQuestionPracticeArgs
+}
+
+/**
+ * ExamAttemptCountOutputType without action
+ */
+export type ExamAttemptCountOutputTypeDefaultArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ExamAttemptCountOutputType
+   */
+  select?: Prisma.ExamAttemptCountOutputTypeSelect<ExtArgs> | null
+}
+
+/**
+ * ExamAttemptCountOutputType without action
+ */
+export type ExamAttemptCountOutputTypeCountQuestionPracticeArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.ExamQuestionPracticeWhereInput
+}
+
 
 export type ExamAttemptSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
@@ -1117,6 +1280,8 @@ export type ExamAttemptSelect<ExtArgs extends runtime.Types.Extensions.InternalA
   updatedAt?: boolean
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
   exam?: boolean | Prisma.ExamDefaultArgs<ExtArgs>
+  questionPractice?: boolean | Prisma.ExamAttempt$questionPracticeArgs<ExtArgs>
+  _count?: boolean | Prisma.ExamAttemptCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["examAttempt"]>
 
 export type ExamAttemptSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -1190,6 +1355,8 @@ export type ExamAttemptOmit<ExtArgs extends runtime.Types.Extensions.InternalArg
 export type ExamAttemptInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
   exam?: boolean | Prisma.ExamDefaultArgs<ExtArgs>
+  questionPractice?: boolean | Prisma.ExamAttempt$questionPracticeArgs<ExtArgs>
+  _count?: boolean | Prisma.ExamAttemptCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type ExamAttemptIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
@@ -1205,6 +1372,7 @@ export type $ExamAttemptPayload<ExtArgs extends runtime.Types.Extensions.Interna
   objects: {
     user: Prisma.$UserPayload<ExtArgs>
     exam: Prisma.$ExamPayload<ExtArgs>
+    questionPractice: Prisma.$ExamQuestionPracticePayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
@@ -1621,6 +1789,7 @@ export interface Prisma__ExamAttemptClient<T, Null = never, ExtArgs extends runt
   readonly [Symbol.toStringTag]: "PrismaPromise"
   user<T extends Prisma.UserDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserDefaultArgs<ExtArgs>>): Prisma.Prisma__UserClient<runtime.Types.Result.GetResult<Prisma.$UserPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   exam<T extends Prisma.ExamDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.ExamDefaultArgs<ExtArgs>>): Prisma.Prisma__ExamClient<runtime.Types.Result.GetResult<Prisma.$ExamPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  questionPractice<T extends Prisma.ExamAttempt$questionPracticeArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.ExamAttempt$questionPracticeArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$ExamQuestionPracticePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -2066,6 +2235,30 @@ export type ExamAttemptDeleteManyArgs<ExtArgs extends runtime.Types.Extensions.I
    * Limit how many ExamAttempts to delete.
    */
   limit?: number
+}
+
+/**
+ * ExamAttempt.questionPractice
+ */
+export type ExamAttempt$questionPracticeArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ExamQuestionPractice
+   */
+  select?: Prisma.ExamQuestionPracticeSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the ExamQuestionPractice
+   */
+  omit?: Prisma.ExamQuestionPracticeOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.ExamQuestionPracticeInclude<ExtArgs> | null
+  where?: Prisma.ExamQuestionPracticeWhereInput
+  orderBy?: Prisma.ExamQuestionPracticeOrderByWithRelationInput | Prisma.ExamQuestionPracticeOrderByWithRelationInput[]
+  cursor?: Prisma.ExamQuestionPracticeWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.ExamQuestionPracticeScalarFieldEnum | Prisma.ExamQuestionPracticeScalarFieldEnum[]
 }
 
 /**

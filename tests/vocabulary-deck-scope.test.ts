@@ -36,7 +36,7 @@ test('the signed-in lesson route sends only the requested lesson and scopes mast
     const tree=await route.default({searchParams:Promise.resolve({track:'hsk-1',lesson:'1'})});
     const props=tree.props.children.props.children.at(-1).props;
     assert.deepEqual((itemQuery as {where:unknown}).where,{archivedAt:null,trackId:'hsk-1',lessonNumber:1});
-    assert.deepEqual((itemQuery as {include:unknown}).include,{progress:{where:{userId:'learner'},select:{masteryLevel:true}}});
+    assert.deepEqual((itemQuery as {include:unknown}).include,{progress:{where:{userId:'learner'},select:{masteryLevel:true,nextReviewAt:true}}});
     assert.deepEqual(savedQuery,{where:{userId:'learner',hanzi:{in:vocabulary.map(w=>w.hanzi)}},select:{hanzi:true}});
     assert.equal(props.items.length,16);
     assert.equal(props.userId,'learner');assert.equal(props.savedCount,210);

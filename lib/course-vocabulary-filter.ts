@@ -1,5 +1,9 @@
 import { isCourseTrackId, type CourseTrackId } from "./chinese-course-types";
 
+function normalizeSearch(value: string) {
+  return value.normalize("NFD").replace(/\p{M}/gu, "").trim().toLowerCase();
+}
+
 export function filterVocabularyEntries<
   T extends {
     hskLevel: number;
@@ -19,9 +23,13 @@ export function filterVocabularyEntries<
     selectedLesson: number | "all";
     query: string;
   },
+  preferEntry?: (item: T) => boolean,
 ): T[] {
   const { selectedLevel, selectedTrack, selectedLesson, query } = options;
-  const q = query.trim().toLowerCase();
+  const q = normalizeSearch(query);
+  const matches = (item: T) => !q || [item.hanzi, item.pinyin, item.english].some(
+    value => normalizeSearch(value).includes(q),
+  );
 
   if (selectedTrack !== "all") {
     return items
@@ -30,12 +38,7 @@ export function filterVocabularyEntries<
         if (selectedLesson !== "all" && item.lessonNumber !== selectedLesson) {
           return false;
         }
-        if (!q) return true;
-        return (
-          item.hanzi.toLowerCase().includes(q) ||
-          item.pinyin.toLowerCase().includes(q) ||
-          item.english.toLowerCase().includes(q)
-        );
+        return matches(item);
       })
       .sort((a, b) => {
         const lessonDiff = (a.lessonNumber ?? 0) - (b.lessonNumber ?? 0);
@@ -57,17 +60,12 @@ export function filterVocabularyEntries<
     if (selectedLevel !== "all" && item.hskLevel !== selectedLevel) continue;
     const key = `${item.hskLevel}:${item.hanzi}`;
     const existing = deduped.get(key);
-    if (!existing || rank(item) > rank(existing)) {
+    const preferred = preferEntry?.(item) ?? false;
+    const existingPreferred = existing ? preferEntry?.(existing) ?? false : false;
+    if (!existing || (preferred !== existingPreferred ? preferred : rank(item) > rank(existing))) {
       deduped.set(key, item);
     }
   }
 
-  return Array.from(deduped.values()).filter((item) => {
-    if (!q) return true;
-    return (
-      item.hanzi.toLowerCase().includes(q) ||
-      item.pinyin.toLowerCase().includes(q) ||
-      item.english.toLowerCase().includes(q)
-    );
-  });
+  return Array.from(deduped.values()).filter(matches);
 }

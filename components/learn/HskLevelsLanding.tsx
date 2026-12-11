@@ -160,6 +160,7 @@ export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: Hsk
           <Link href="/learn" prefetch={false} className="lib-back-link">
             ← All Course Books
           </Link>
+          <Link href="/learn/placement" className="lib-back-link">Find my HSK level</Link>
           <Link
             href="/learn?track=elementary-1"
             prefetch={false}
@@ -170,7 +171,7 @@ export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: Hsk
         </div>
       </div>
 
-      <ContinueLearning nextAction={nextAction} dark />
+      <ContinueLearning nextAction={nextAction} dark track="hsk" />
       <BookShelfHero
         lastStudiedSlug={resume ? `hsk-vol-${resume.trackId.slice(-1)}` : undefined}
         key="shelf-hsk-series-dark"

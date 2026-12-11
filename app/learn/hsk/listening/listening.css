@@ -21,6 +21,36 @@
 .listening-track-tab:hover {background:#e2e9dd;border-color:var(--jade)}
 .listening-track-tab[aria-current=page] {background:#a85124;border-color:#8f421b;color:#fffaf0;box-shadow:0 2px 8px rgba(168,81,36,.24)}
 .listening-track-tab[aria-current=page]:hover {background:#8f421b;border-color:#783514}
+.listening-track-tab {column-gap:.25em}
+@media (max-width:680px) {
+  .listening-track-nav {
+    display:grid;
+    grid-auto-flow:column;
+    grid-auto-columns:minmax(0,1fr);
+    gap:2px;
+    padding:3px;
+    border:1px solid #c9baa4;
+    border-radius:.85rem;
+    background:var(--paper);
+  }
+  .listening-track-tab {
+    flex-direction:column;
+    justify-content:center;
+    min-height:48px;
+    padding:.25rem 0;
+    border-color:transparent;
+    border-radius:.6rem;
+    background:transparent;
+    font-size:1.1rem;
+    line-height:1.1;
+    font-variant-numeric:tabular-nums;
+  }
+  .listening-track-prefix {
+    font:600 .625rem/1.3 ui-monospace,monospace;
+    letter-spacing:.08em;
+  }
+  .listening-track-tab:focus-visible {outline:2px solid var(--jade);outline-offset:1px}
+}
 .listening-scene {
   margin:.7rem 0 0;display:grid;grid-template-columns:1fr 1fr;
   color:#fff9ea;background:#241e18;border-radius:1.25rem 1.25rem 0 0;overflow:hidden;

@@ -97,6 +97,11 @@ export type Question = Prisma.QuestionModel
  */
 export type ExamAttempt = Prisma.ExamAttemptModel
 /**
+ * Model ExamQuestionPractice
+ * 
+ */
+export type ExamQuestionPractice = Prisma.ExamQuestionPracticeModel
+/**
  * Model VocabularyItem
  * 
  */

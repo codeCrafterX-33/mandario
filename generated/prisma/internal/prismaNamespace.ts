@@ -408,6 +408,7 @@ export const ModelName = {
   Exam: 'Exam',
   Question: 'Question',
   ExamAttempt: 'ExamAttempt',
+  ExamQuestionPractice: 'ExamQuestionPractice',
   VocabularyItem: 'VocabularyItem',
   VocabularyReviewReceipt: 'VocabularyReviewReceipt',
   VocabularyProgress: 'VocabularyProgress',
@@ -437,7 +438,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "vocabularyItem" | "vocabularyReviewReceipt" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseLessonRevision" | "courseAudio" | "learningGoal" | "listeningAttempt"
+    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "examQuestionPractice" | "vocabularyItem" | "vocabularyReviewReceipt" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseLessonRevision" | "courseAudio" | "learningGoal" | "listeningAttempt"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -1252,6 +1253,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         count: {
           args: Prisma.ExamAttemptCountArgs<ExtArgs>
           result: runtime.Types.Utils.Optional<Prisma.ExamAttemptCountAggregateOutputType> | number
+        }
+      }
+    }
+    ExamQuestionPractice: {
+      payload: Prisma.$ExamQuestionPracticePayload<ExtArgs>
+      fields: Prisma.ExamQuestionPracticeFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.ExamQuestionPracticeFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.ExamQuestionPracticeFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        findFirst: {
+          args: Prisma.ExamQuestionPracticeFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.ExamQuestionPracticeFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        findMany: {
+          args: Prisma.ExamQuestionPracticeFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>[]
+        }
+        create: {
+          args: Prisma.ExamQuestionPracticeCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        createMany: {
+          args: Prisma.ExamQuestionPracticeCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.ExamQuestionPracticeCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>[]
+        }
+        delete: {
+          args: Prisma.ExamQuestionPracticeDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        update: {
+          args: Prisma.ExamQuestionPracticeUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        deleteMany: {
+          args: Prisma.ExamQuestionPracticeDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.ExamQuestionPracticeUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.ExamQuestionPracticeUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>[]
+        }
+        upsert: {
+          args: Prisma.ExamQuestionPracticeUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ExamQuestionPracticePayload>
+        }
+        aggregate: {
+          args: Prisma.ExamQuestionPracticeAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateExamQuestionPractice>
+        }
+        groupBy: {
+          args: Prisma.ExamQuestionPracticeGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ExamQuestionPracticeGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.ExamQuestionPracticeCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ExamQuestionPracticeCountAggregateOutputType> | number
         }
       }
     }
@@ -2510,6 +2585,15 @@ export const ExamAttemptScalarFieldEnum = {
 export type ExamAttemptScalarFieldEnum = (typeof ExamAttemptScalarFieldEnum)[keyof typeof ExamAttemptScalarFieldEnum]
 
 
+export const ExamQuestionPracticeScalarFieldEnum = {
+  attemptId: 'attemptId',
+  questionId: 'questionId',
+  nextReviewAt: 'nextReviewAt'
+} as const
+
+export type ExamQuestionPracticeScalarFieldEnum = (typeof ExamQuestionPracticeScalarFieldEnum)[keyof typeof ExamQuestionPracticeScalarFieldEnum]
+
+
 export const VocabularyItemScalarFieldEnum = {
   id: 'id',
   hskLevel: 'hskLevel',
@@ -3172,6 +3256,7 @@ export type GlobalOmitConfig = {
   exam?: Prisma.ExamOmit
   question?: Prisma.QuestionOmit
   examAttempt?: Prisma.ExamAttemptOmit
+  examQuestionPractice?: Prisma.ExamQuestionPracticeOmit
   vocabularyItem?: Prisma.VocabularyItemOmit
   vocabularyReviewReceipt?: Prisma.VocabularyReviewReceiptOmit
   vocabularyProgress?: Prisma.VocabularyProgressOmit

@@ -279,6 +279,7 @@ model ExamAttempt {
 
   user User @relation(fields: [userId], references: [id], onDelete: Restrict)
   exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
+  questionPractice ExamQuestionPractice[]
 
   @@unique([userId, examId], map: "exam_attempts_one_active_per_exam", where: raw("\"status\" = 'IN_PROGRESS'"))
   @@index([userId, examId, createdAt])
@@ -287,6 +288,18 @@ model ExamAttempt {
   @@index([submittedAt])
   @@index([expiresAt])
   @@map("exam_attempts")
+}
+
+model ExamQuestionPractice {
+  attemptId    String
+  questionId   String
+  nextReviewAt DateTime?
+
+  attempt ExamAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@id([attemptId, questionId])
+  @@index([nextReviewAt])
+  @@map("exam_question_practice")
 }
 
 model VocabularyItem {
