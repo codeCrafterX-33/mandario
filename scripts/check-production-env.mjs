@@ -1,5 +1,10 @@
 import "dotenv/config";
 
+const staging = process.argv[2] === "--staging";
+if (process.argv.length > (staging ? 3 : 2)) throw new Error("Unknown environment validation mode.");
+const target = staging ? "staging" : "production";
+const mode = staging ? "test" : "live";
+
 const requiredVariables = [
   "DATABASE_URL",
   "DIRECT_URL",
@@ -19,7 +24,7 @@ const missingVariables = requiredVariables.filter(
 
 if (missingVariables.length > 0) {
   console.error(
-    `Missing required Mandario production environment variables: ${missingVariables.join(", ")}`,
+    `Missing required Mandario ${target} environment variables: ${missingVariables.join(", ")}`,
   );
   process.exit(1);
 }
@@ -34,28 +39,28 @@ try {
 }
 
 if (appUrl.protocol !== "https:") {
-  console.error("NEXT_PUBLIC_APP_URL must use HTTPS in production.");
+  console.error(`NEXT_PUBLIC_APP_URL must use HTTPS in ${target}.`);
   process.exit(1);
 }
 
 if (["localhost", "127.0.0.1"].includes(appUrl.hostname)) {
-  console.error("NEXT_PUBLIC_APP_URL cannot point to localhost in production.");
+  console.error(`NEXT_PUBLIC_APP_URL cannot point to localhost in ${target}.`);
   process.exit(1);
 }
 
-const productionKeyRules = [
-  ["NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY", "pk_live_"],
-  ["CLERK_SECRET_KEY", "sk_live_"],
-  ["STRIPE_SECRET_KEY", "sk_live_"],
+const keyRules = [
+  ["NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY", `pk_${mode}_`],
+  ["CLERK_SECRET_KEY", `sk_${mode}_`],
+  ["STRIPE_SECRET_KEY", `sk_${mode}_`],
   ["STRIPE_WEBHOOK_SECRET", "whsec_"],
   ["CLERK_WEBHOOK_SIGNING_SECRET", "whsec_"],
 ];
 
-for (const [name, prefix] of productionKeyRules) {
+for (const [name, prefix] of keyRules) {
   if (!process.env[name].startsWith(prefix)) {
-    console.error(`${name} must be a production value beginning with ${prefix}`);
+    console.error(`${name} must be a ${target} value beginning with ${prefix}`);
     process.exit(1);
   }
 }
 
-console.log(`Mandario production environment validated for ${appUrl.origin}.`);
+console.log(`Mandario ${target} environment validated for ${appUrl.origin}.`);

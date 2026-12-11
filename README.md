@@ -33,18 +33,56 @@ npm run dev
 
 `npm run verify` runs lint, tests, Prisma schema validation, the Next.js
 production build, and type checking. GitHub Actions runs this same command
-on pull requests and pushes to `main`, with no production credentials.
+on pull requests and pushes to `main` and `codex/mandario-staging`, with no
+production credentials or deployment. A separate CI job runs every
+`*postgres.test.ts` against disposable socket-only PostgreSQL clusters.
 
-`npm run deploy:build` checks production configuration and runs verification.
-It builds the app without changing the database. Run it for the release
-candidate on staging and smoke-test sign-in, listening, and exam submission.
+**Staging**: use a staging database, isolated Clerk and Stripe **test** keys
+and staging webhooks. With the private media mount set as described below,
+run `npm run staging:build`. Smoke-test sign-in, listening (including seeking),
+and exam submission on the hosted candidate, including a real phone.
 
-Production migrations are a separate, deliberate release step. With the
-approved production environment loaded for the exact candidate,
-`npm run db:deploy` reruns the release checks before applying migrations.
-Do not wire this command into pull-request CI or a hosting build. Keep
-migrations compatible with the currently deployed app, then publish the
-verified release and run a production smoke check.
+**Production**: `npm run deploy:build` requires live-mode credentials and
+builds without changing the database. Only after approval for that exact
+candidate, `npm run db:deploy` reruns release checks before applying
+migrations. Never run it in PR CI or a hosting build. Keep migrations
+compatible with the currently deployed app.
+
+### Private exam recordings
+
+The authenticated exam route reads cloud-registered recordings through the
+existing signed proxy. The remaining recordings are too large for a traced
+serverless function; distribute them as a **separate private mount**, not in
+`public/`, `.next/static/`, or the function bundle. A release without a
+working source of those recordings is not deployable.
+
+1. From the full release checkout, make a private pack with
+   `npm run media:pack -- /private/releases/mandario-recordings-v1` (use a
+   new directory with an existing parent). Only required, registered MP3s
+   are copied, not question keys or PDFs. Contents are verified against the
+   release’s SHA-256 hashes; no files are uploaded.
+2. Provision the pack as a read-only volume or protected server directory on
+   **each** app instance. Export `MANDARIO_EXAM_MEDIA_ROOT` as its absolute
+   root. A full-tree self-host can instead point this at its installed
+   `storage/exams`. Provide that same pack at build time for the release
+   check; a copy on the build machine alone does not supply the running app.
+3. Build using the staging or production command above. With the candidate
+   artifact in its runtime environment, run
+   `node .next/mandario-private/check-media.mjs --hash`. This portable checker
+   needs only Node, the generated files beside it and the private mount.
+   `npm start` repeats the presence/size check at startup. If launching a
+   traced server directly, copy the entire generated `.next/mandario-private`
+   directory with the server and run its checker **before** `node server.js`.
+   Smoke-test a signed-in HSK 1 paper such as H10901 on the deployed candidate.
+4. A function-only host without mounts requires authenticated cloud coverage
+   for **all** papers instead. Set `MANDARIO_MEDIA_TARGET=function-only` to
+   gate that mode (automatic on Vercel). A local checkout cannot satisfy this
+   gate. Cloud entries are inventory-checked, not proof that the upstream is
+   online; verify a signed-in cloud-backed paper on the host as well.
+
+When adding or replacing a local recording, update its byte count and SHA-256
+in `content/exam-local-recordings.json` in the same change. Do not remove an
+entry until its paper is retired or has authenticated cloud delivery.
 
 ### Exam retakes
 

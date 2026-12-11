@@ -1,8 +1,9 @@
 import path from "node:path";
-import { HSK56_PAPER_CODES, hsk56PaperSlug } from "@/lib/hsk56-paper-codes";
-import { HSK2_PAPER_CODES, hsk2PaperSlug } from "@/lib/hsk2-paper-codes";
-import { HSK1_PAPER_CODES, hsk1PaperSlug } from "@/lib/hsk1-paper-codes";
-import { HSK34_PAPER_CODES, hsk34PaperSlug } from "@/lib/hsk34-paper-codes";
+import { examRecordingRoot } from "./exam-recording-root.mjs";
+import { HSK56_PAPER_CODES, hsk56PaperSlug } from "./hsk56-paper-codes";
+import { HSK2_PAPER_CODES, hsk2PaperSlug } from "./hsk2-paper-codes";
+import { HSK1_PAPER_CODES, hsk1PaperSlug } from "./hsk1-paper-codes";
+import { HSK34_PAPER_CODES, hsk34PaperSlug } from "./hsk34-paper-codes";
 
 // Explicitly registered papers only. Never expose source PDFs, transcripts, keys,
 // or a filesystem path supplied by the caller.
@@ -12,6 +13,10 @@ const paperDirectories = new Map([
   ...HSK2_PAPER_CODES.map(code => [hsk2PaperSlug(code), code.toLowerCase()] as const),
   ...HSK34_PAPER_CODES.map(code => [hsk34PaperSlug(code), code.toLowerCase()] as const),
 ]);
+export function registeredExamRecordings() {
+  return Array.from(paperDirectories, ([slug, directory]) => ({ slug, directory }));
+}
+
 const allowedFile = /^(?:listening\.mp3|(?:listening|reading|writing)-(?:choice-[1-9]\d{0,2}-[a-f]|page-[1-9]\d?|question-[1-9]\d{0,2}-[1-9]|example-[1-9]\d?)\.webp|q(?:[1-9]|[1-5]\d|60)\.webp|l11-[0-5]\.webp|l16-[0-4]\.webp|r36-[0-5]\.webp)$/;
 
 export function resolveExamMedia(slug: string, file: string) {
@@ -19,7 +24,7 @@ export function resolveExamMedia(slug: string, file: string) {
   if (!directory || !allowedFile.test(file)) return null;
   const questionNumber = /^q(\d+)/.exec(file);
   return {
-    filename: path.join(process.cwd(), "storage", "exams", directory, file),
+    filename: path.join(file === "listening.mp3" ? examRecordingRoot() : path.join(process.cwd(), "storage", "exams"), directory, file),
     isReading: file.startsWith("reading-") || file.startsWith("r36-") || Boolean(questionNumber && Number(questionNumber[1]) >= (slug.startsWith("hsk-1-") ? 21 : 36)),
     isWriting: file.startsWith("writing-"),
   };

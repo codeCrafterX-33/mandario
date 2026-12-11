@@ -21,10 +21,17 @@
     "course:publish-db": "tsx scripts/publish-course-content-db.ts",
     "env:check": "node scripts/check-production-env.mjs",
     "verify": "npm run lint && npm test && npm run db:validate && npm run build && npm run typecheck",
-    "deploy:build": "npm run env:check && npm run verify",
+    "deploy:build": "npm run env:check && npm run media:check-release && npm run verify",
     "postinstall": "prisma generate",
     "test": "node --import tsx --test tests/*.test.ts",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "postbuild": "node scripts/release-exam-media.mjs artifact",
+    "media:pack": "node scripts/release-exam-media.mjs pack",
+    "media:check-release": "node scripts/release-exam-media.mjs release-check",
+    "prestart": "node .next/mandario-private/check-media.mjs",
+    "env:check:staging": "node scripts/check-production-env.mjs --staging",
+    "staging:build": "npm run env:check:staging && npm run media:check-release && npm run verify",
+    "test:postgres": "node --import tsx --test --test-concurrency=1 tests/*postgres.test.ts"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.5.12",

@@ -49,6 +49,18 @@ body.litho-active {
   pointer-events: none;
 }
 
+.litho-static-character {
+  position: fixed;
+  top: 18vh;
+  right: 7vw;
+  z-index: -1;
+  color: rgba(217, 184, 146, .12);
+  font: 400 clamp(8rem, 40vw, 36rem)/1 "Songti SC", "Noto Serif SC", serif;
+  pointer-events: none;
+  user-select: none;
+}
+.litho-particles[data-animated="true"] .litho-static-character { display: none; }
+
 .litho-canvas {
   position: fixed;
   top: 0;

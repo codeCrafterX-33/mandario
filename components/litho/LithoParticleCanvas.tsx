@@ -1,9 +1,19 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import * as THREE from "three";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { optionalParticleRenderer } from "@/lib/optional-particle-renderer";
+
+const motionPreference = "(prefers-reduced-motion: reduce)";
+function subscribeMotion(notify: () => void) {
+  const preference = window.matchMedia(motionPreference);
+  preference.addEventListener("change", notify);
+  return () => preference.removeEventListener("change", notify);
+}
+const readMotion = () => window.matchMedia(motionPreference).matches;
+const serverMotion = () => true;
 
 const PARTICLE_VERTEX_SHADER = /* glsl */ `
   attribute vec3 position2;
@@ -173,27 +183,32 @@ export function LithoParticleCanvas({
 }: LithoParticleCanvasProps) {
   const canvasHostRef = useRef<HTMLDivElement | null>(null);
   const [char1, char2, char3] = chars;
+  const prefersReducedMotion = useSyncExternalStore(subscribeMotion, readMotion, serverMotion);
 
   useEffect(() => {
-    gsap.registerPlugin(ScrollTrigger);
+    const host = canvasHostRef.current;
+    if (!host) return;
     document.body.classList.add("litho-active");
+    const staticCleanup = () => { document.body.classList.remove("litho-active"); };
 
     const width = window.innerWidth;
     const height = window.innerHeight;
     const isMobile = width <= 768;
     const dpr = Math.min(window.devicePixelRatio || 1, isMobile ? 1 : 1.5);
     const particleCount = isMobile ? 2400 : 10000;
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    const renderer = new THREE.WebGLRenderer({
+    const renderer = optionalParticleRenderer(prefersReducedMotion, () => new THREE.WebGLRenderer({
       antialias: false,
       alpha: true,
       powerPreference: "low-power",
-    });
+    }));
+    if (!renderer) return staticCleanup;
+    gsap.registerPlugin(ScrollTrigger);
     renderer.setPixelRatio(dpr);
     renderer.setSize(width, height);
     renderer.domElement.className = "litho-canvas";
-    canvasHostRef.current?.appendChild(renderer.domElement);
+    host.appendChild(renderer.domElement);
+    host.dataset.animated = "true";
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(60, width / height, 0.1, 200);
@@ -481,7 +496,8 @@ export function LithoParticleCanvas({
       window.cancelAnimationFrame(rafId);
       window.removeEventListener("pointermove", onPointerMove);
       window.removeEventListener("resize", onResize);
-      document.body.classList.remove("litho-active");
+      delete host.dataset.animated;
+      staticCleanup();
       ownedAnimations.forEach((anim) => {
         anim.scrollTrigger?.kill();
         anim.kill();
@@ -495,7 +511,9 @@ export function LithoParticleCanvas({
       renderer.dispose();
       renderer.domElement.remove();
     };
-  }, [char1, char2, char3, rootRef, scrollMode]);
+  }, [char1, char2, char3, rootRef, scrollMode, prefersReducedMotion]);
 
-  return <div ref={canvasHostRef} />;
+  return <div ref={canvasHostRef} className="litho-particles" aria-hidden="true">
+    <span className="litho-static-character" lang="zh-CN">{char1}</span>
+  </div>;
 }
