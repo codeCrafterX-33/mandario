@@ -469,14 +469,6 @@ export type PersonalStudyNoteUncheckedUpdateManyWithoutUserNestedInput = {
   deleteMany?: Prisma.PersonalStudyNoteScalarWhereInput | Prisma.PersonalStudyNoteScalarWhereInput[]
 }
 
-export type IntFieldUpdateOperationsInput = {
-  set?: number
-  increment?: number
-  decrement?: number
-  multiply?: number
-  divide?: number
-}
-
 export type PersonalStudyNoteCreateWithoutUserInput = {
   id: string
   title: string

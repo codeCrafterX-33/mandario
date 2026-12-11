@@ -52,6 +52,8 @@ export const AnyNull = runtime.AnyNull
 
 export const ModelName = {
   User: 'User',
+  CharacterWritingState: 'CharacterWritingState',
+  CharacterWritingOperation: 'CharacterWritingOperation',
   CourseMembership: 'CourseMembership',
   StudySession: 'StudySession',
   StudyNote: 'StudyNote',
@@ -102,6 +104,27 @@ export const UserScalarFieldEnum = {
 } as const
 
 export type UserScalarFieldEnum = (typeof UserScalarFieldEnum)[keyof typeof UserScalarFieldEnum]
+
+
+export const CharacterWritingStateScalarFieldEnum = {
+  userId: 'userId',
+  progress: 'progress',
+  baseline: 'baseline',
+  revision: 'revision'
+} as const
+
+export type CharacterWritingStateScalarFieldEnum = (typeof CharacterWritingStateScalarFieldEnum)[keyof typeof CharacterWritingStateScalarFieldEnum]
+
+
+export const CharacterWritingOperationScalarFieldEnum = {
+  userId: 'userId',
+  operationId: 'operationId',
+  characterId: 'characterId',
+  outcome: 'outcome',
+  practisedAt: 'practisedAt'
+} as const
+
+export type CharacterWritingOperationScalarFieldEnum = (typeof CharacterWritingOperationScalarFieldEnum)[keyof typeof CharacterWritingOperationScalarFieldEnum]
 
 
 export const CourseMembershipScalarFieldEnum = {
@@ -442,19 +465,19 @@ export const SortOrder = {
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
 
 
+export const JsonNullValueInput = {
+  JsonNull: JsonNull
+} as const
+
+export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
+
+
 export const NullableJsonNullValueInput = {
   DbNull: DbNull,
   JsonNull: JsonNull
 } as const
 
 export type NullableJsonNullValueInput = (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput]
-
-
-export const JsonNullValueInput = {
-  JsonNull: JsonNull
-} as const
-
-export type JsonNullValueInput = (typeof JsonNullValueInput)[keyof typeof JsonNullValueInput]
 
 
 export const QueryMode = {

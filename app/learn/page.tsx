@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { PenLine } from 'lucide-react';
 import { getLearningProgressUserId } from '@/lib/clerk-user-sync';
 import { loadStudyNextProgress } from '@/lib/study-next-progress';
 import { chooseStudyAction } from '@/lib/study-next-action';
@@ -125,6 +126,15 @@ export default async function LearnPage({
 
       <main className="learn-shell">
         <div className="learn-wrap">
+          <Link href={activeTrack.id === "hsk-2" ? "/learn/characters?level=2" : "/learn/characters"} prefetch={false} className="lib-listening-banner lib-character-banner">
+            <span className="lib-listening-icon" aria-hidden="true"><PenLine size={22} /></span>
+            <span className="lib-listening-copy">
+              <span className="lib-listening-eyebrow">HSK 1 &amp; 2 · HANDWRITING</span>
+              <strong>Character Lab</strong>
+              <p>Trace characters from your HSK 1 and HSK 2 lessons, then write them from memory.</p>
+            </span>
+            <span className="lib-listening-cta">Open Character Lab →</span>
+          </Link>
           <CourseRoadmap
             key={`roadmap-${activeTrack.id}-${initialUnit ?? 'all'}`}
             units={activeTrack.units}

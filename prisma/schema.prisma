@@ -88,9 +88,38 @@ model User {
   learningGoal         LearningGoal?
   listeningAttempts    ListeningAttempt[]
   personalStudyNotes   PersonalStudyNote[]
+  characterWritingState CharacterWritingState?
 
   @@index([email])
   @@map("users")
+}
+
+// Only per-account schedules, summary grades and opaque retry IDs; never handwriting.
+model CharacterWritingState {
+  userId   String @id
+  progress Json   @default("{}")
+  // Imported browser-only history has no event IDs. Keep its starting point for late offline results.
+  baseline Json   @default("{}")
+  revision Int    @default(0)
+
+  user       User                        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  operations CharacterWritingOperation[]
+
+  @@map("character_writing_states")
+}
+
+model CharacterWritingOperation {
+  userId       String
+  operationId  String
+  characterId  String
+  outcome      String
+  practisedAt  DateTime @db.Timestamptz(3)
+
+  state CharacterWritingState @relation(fields: [userId], references: [userId], onDelete: Cascade)
+
+  @@id([userId, operationId])
+  @@index([userId, characterId])
+  @@map("character_writing_operations")
 }
 
 model CourseMembership {

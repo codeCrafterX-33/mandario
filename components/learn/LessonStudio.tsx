@@ -47,12 +47,14 @@ export function LessonStudio({
   nextLesson = null,
   unitCheckpoint,
   initialActivity,
+  hasCharacterLabSet = false,
   userId,
 }: {
   lesson: ChineseLesson;
   nextLesson?: ChineseLesson | null;
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
   initialActivity?: string;
+  hasCharacterLabSet?: boolean;
   userId: string | null;
 }) {
   const { save, saveState, retrySave, pendingWords: queuedWords, wordStorageError } = useCourseSave(userId);
@@ -576,6 +578,11 @@ export function LessonStudio({
             <PatternPlayground pattern={lesson.pattern} />
           )}
           {step.kind === "dialogue" && <Conversation lesson={lesson} savedWords={savedWords} onToggleSavedWord={handleToggleSavedWord} />}
+          {hasCharacterLabSet && (step.kind === "characters" || step.kind === "writing") && (
+            <Link href={`/learn/characters?lesson=${encodeURIComponent(lesson.slug)}`} prefetch={false} className="learn-completion-link">
+              Practise this lesson’s characters in Character Lab →
+            </Link>
+          )}
           {step.kind === "characters" && lesson.characters && (
             <CharacterLab characters={lesson.characters} />
           )}

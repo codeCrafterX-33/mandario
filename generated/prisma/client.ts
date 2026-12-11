@@ -47,6 +47,16 @@ export { Prisma }
  */
 export type User = Prisma.UserModel
 /**
+ * Model CharacterWritingState
+ * 
+ */
+export type CharacterWritingState = Prisma.CharacterWritingStateModel
+/**
+ * Model CharacterWritingOperation
+ * 
+ */
+export type CharacterWritingOperation = Prisma.CharacterWritingOperationModel
+/**
  * Model CourseMembership
  * 
  */
