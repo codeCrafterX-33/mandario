@@ -9,6 +9,13 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { registeredExamRecordings, resolveExamMedia } from '../lib/exam-media';
 
+function realQuestionImage() {
+  const image=readFileSync(resolveExamMedia('hsk-2-h20901','q1.webp')!.filename);
+  assert.equal(image.subarray(0,4).toString(),'RIFF');
+  assert.equal(image.subarray(8,12).toString(),'WEBP');
+  return image;
+}
+
 const run = (script: string, args: string[], cwd: string, env: Record<string,string>={}) => {
   const r = spawnSync(process.execPath, [script,...args], { cwd, env:{ PATH:process.env.PATH,...env }, encoding:'utf8' });
   return { code:r.status, output:r.stderr + r.stdout };
@@ -18,18 +25,23 @@ test('exact release: a separately packaged private recording is required even wi
   const dir=mkdtempSync(join(tmpdir(),'mandario-release-paths-'));
   try {
     const src=join(dir,'src'), artifact=join(dir,'artifact'), original=join(src,'storage/exams'), sidecar=join(dir,'mounted');
-    const bytes=Buffer.from('a tiny fixture recording');
+    const bytes=Buffer.from('a tiny fixture recording'), image=realQuestionImage();
     const cloud:Record<string,unknown>={};
     for(const {directory:code,slug} of registeredExamRecordings()) {
       mkdirSync(join(src,'content/exams',code),{recursive:true});
       const audioUrl='/api/exam-media/'+slug+'/listening.mp3';
-      writeFileSync(join(src,'content/exams',code,'paper.json'),JSON.stringify({code:code.toUpperCase(),slug,paperConfig:{audioUrl}}));
+      const questions=code==='h20901'?[{id:'fixture-image',section:'LISTENING',questionText:'Fixture',options:['A','B'],correctAnswer:'A',explanation:'',presentation:{number:1,part:'I',imageUrl:'/api/exam-media/hsk-2-h20901/q1.webp'}}]:[];
+      writeFileSync(join(src,'content/exams',code,'paper.json'),JSON.stringify({code:code.toUpperCase(),slug,paperConfig:{audioUrl},questions}));
       if(code!=='h10901') cloud[audioUrl]={publicId:'test/'+code,version:1,format:'mp3',resourceType:'video',bytes:18};
     }
     mkdirSync(join(original,'h10901'),{recursive:true}); writeFileSync(join(original,'h10901/listening.mp3'),bytes);
     writeFileSync(join(original,'h10901/private-answer-key.pdf'),'must never be exported');
     writeFileSync(join(src,'content/exam-cloud-media.json'),JSON.stringify(cloud));
     writeFileSync(join(src,'content/exam-local-recordings.json'),JSON.stringify({'h10901/listening.mp3':{bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex')}}));
+    mkdirSync(join(original,'h20901')); writeFileSync(join(original,'h20901/q1.webp'),image);
+    const fingerprint={bytes:image.length,sha256:createHash('sha256').update(image).digest('hex')};
+    writeFileSync(join(original,'h20901/q2.webp'),image);
+    writeFileSync(join(src,'content/exam-local-images.json'),JSON.stringify({'h20901/q1.webp':fingerprint,'h20901/q2.webp':fingerprint}));
     const release=resolve('scripts/release-exam-media.mjs');
     const make=run(release,['artifact',artifact],src);
     assert.equal(make.code,0,make.output);
@@ -39,42 +51,57 @@ test('exact release: a separately packaged private recording is required even wi
     assert.notEqual(run(release,['pack',join(src,'public')],src).code,0,'the release pack cannot be copied to a publicly served folder');
     assert.equal(existsSync(join(sidecar,'h10901/private-answer-key.pdf')),false);
     assert.equal(existsSync(join(sidecar,'h61001/listening.mp3')),false);
+    assert.deepEqual(readFileSync(join(sidecar,'h20901/q1.webp')),image);
+    assert.deepEqual(readFileSync(join(sidecar,'h20901/q2.webp')),image,'legacy image packaged without blocking an all-cloud runtime');
     const scoped={MANDARIO_EXAM_MEDIA_ROOT:sidecar};
     assert.notEqual(run(guard,[],artifact).code,0,'source file outside the actual running artifact must not satisfy the gate');
     assert.equal(run(guard,[],artifact,scoped).code,0);
     assert.notEqual(run(guard,[],artifact,{...scoped,VERCEL:'1'}).code,0,'function-only hosting must fail before promotion');
     assert.notEqual(run(release,['release-check'],src).code,0,'an unconfigured traced release must refuse the source-directory fallback');
     assert.equal(run(release,['release-check'],src,scoped).code,0);
+    writeFileSync(join(sidecar,'h20901/q1.webp'),'bad');
+    assert.notEqual(run(guard,[],artifact,scoped).code,0,'missing image data must block packaged startup');
+    writeFileSync(join(sidecar,'h20901/q1.webp'),image);
     writeFileSync(join(sidecar,'h10901/listening.mp3'),'bad');
     assert.notEqual(run(guard,[],artifact,scoped).code,0,'truncation should block startup');
     writeFileSync(join(sidecar,'h10901/listening.mp3'),Buffer.alloc(bytes.length));
     assert.notEqual(run(guard,['--hash'],artifact,scoped).code,0,'package smoke should catch corruption even with an identical size');
+    cloud['/api/exam-media/hsk-2-h20901/q1.webp']={publicId:'test/q1',version:1,format:'webp',bytes:18};
+    cloud['/api/exam-media/hsk-1-h10901/listening.mp3']={publicId:'test/h10901',version:1,format:'mp3',resourceType:'video',bytes:18};
+    writeFileSync(join(src,'content/exam-cloud-media.json'),JSON.stringify(cloud));
+    assert.equal(run(release,['release-check'],src,{MANDARIO_MEDIA_TARGET:'function-only'}).code,0,'all-cloud current and raw media needs no mount even with unused historical files');
   } finally {rmSync(dir,{recursive:true,force:true});}
 });
 
-test('actual protected resolver uses the configured server-private recording root while leaving cloud question assets independent',()=>{
+test('protected recordings and question images resolve on the same private mount',()=>{
   const old=process.env.MANDARIO_EXAM_MEDIA_ROOT;
   process.env.MANDARIO_EXAM_MEDIA_ROOT='/mnt/mandario-recordings';
   try {
     assert.equal(resolveExamMedia('hsk-1-h10901','listening.mp3')?.filename,'/mnt/mandario-recordings/h10901/listening.mp3');
-    assert.equal(resolveExamMedia('hsk-1-h10901','q1.webp')?.filename,join(process.cwd(),'storage/exams/h10901/q1.webp'));
+    assert.equal(resolveExamMedia('hsk-1-h10901','q1.webp')?.filename,'/mnt/mandario-recordings/h10901/q1.webp');
   } finally {if(old===undefined)delete process.env.MANDARIO_EXAM_MEDIA_ROOT; else process.env.MANDARIO_EXAM_MEDIA_ROOT=old;}
 });
 
-test('the protected route streams a signed-in learner’s ranged audio from a private artifact mount', async()=>{
+test('the protected route serves mounted ranged audio and exposes mounted question images only after an attempt', async()=>{
   const dir=mkdtempSync(join(tmpdir(),'mandario-private-audio-'));
   const old=process.env.MANDARIO_EXAM_MEDIA_ROOT;
   try {
+    const imageData=realQuestionImage();
     mkdirSync(join(dir,'h10901')); writeFileSync(join(dir,'h10901/listening.mp3'),'0123456789');
     process.env.MANDARIO_EXAM_MEDIA_ROOT=dir;
+    mkdirSync(join(dir,'h20901')); writeFileSync(join(dir,'h20901/q1.webp'),imageData);
+    let started=false;
     const route=await esmock.strict(resolve('app/api/exam-media/[slug]/[file]/route.ts'),{
       '@clerk/nextjs/server': { auth:async()=>({userId:'fixture-learner'}) },
       [resolve('lib/course-membership.ts')]: {canAccessLearningLibrary:async()=>true},
-      [resolve('lib/prismadb.ts')]: {prismadb:{exam:{findUnique:async()=>({id:'fixture-exam'})}}},
+      [resolve('lib/prismadb.ts')]: {prismadb:{exam:{findUnique:async()=>({id:'fixture-exam'})},$queryRaw:async()=>started?[{paper:{code:'H20901',audioUrl:'/api/exam-media/hsk-2-h20901/listening.mp3',listeningSeconds:10,transferSeconds:5,readingSeconds:10}}]:[]}},
       [resolve('lib/exam-cloud-media.ts')]: {examCloudMediaUrl:()=>null},
     });
     const res=await route.GET(new Request('http://localhost/api/exam-media/hsk-1-h10901/listening.mp3',{headers:{Range:'bytes=2-5'}}),{params:Promise.resolve({slug:'hsk-1-h10901',file:'listening.mp3'})});
     assert.equal(res.status,206);assert.equal(res.headers.get('content-range'),'bytes 2-5/10');assert.equal(await res.text(),'2345');
+    const image=()=>route.GET(new Request('http://localhost/api/exam-media/hsk-2-h20901/q1.webp'),{params:Promise.resolve({slug:'hsk-2-h20901',file:'q1.webp'})});
+    assert.equal((await image()).status,403);started=true;
+    const served=await image();assert.equal(served.status,200);assert.equal(served.headers.get('content-type'),'image/webp');assert.deepEqual(Buffer.from(await served.arrayBuffer()),imageData);
   } finally {if(old===undefined)delete process.env.MANDARIO_EXAM_MEDIA_ROOT; else process.env.MANDARIO_EXAM_MEDIA_ROOT=old; rmSync(dir,{recursive:true,force:true});}
 });
 

@@ -48,18 +48,19 @@ candidate, `npm run db:deploy` reruns release checks before applying
 migrations. Never run it in PR CI or a hosting build. Keep migrations
 compatible with the currently deployed app.
 
-### Private exam recordings
+### Private exam recordings and images
 
-The authenticated exam route reads cloud-registered recordings through the
-existing signed proxy. The remaining recordings are too large for a traced
+The authenticated exam route reads cloud-registered recordings and images through the
+existing signed proxy. The remaining media files together are too large for a traced
 serverless function; distribute them as a **separate private mount**, not in
 `public/`, `.next/static/`, or the function bundle. A release without a
-working source of those recordings is not deployable.
+working source for its paper audio and questions is not deployable.
 
 1. From the full release checkout, make a private pack with
    `npm run media:pack -- /private/releases/mandario-recordings-v1` (use a
-   new directory with an existing parent). Only required, registered MP3s
-   are copied, not question keys or PDFs. Contents are verified against the
+   new directory with an existing parent). Only registered MP3s and WebPs
+   are copied, including retained images for historical attempts. Answer keys
+   and PDFs are never copied. Contents are verified against the
    release’s SHA-256 hashes; no files are uploaded.
 2. Provision the pack as a read-only volume or protected server directory on
    **each** app instance. Export `MANDARIO_EXAM_MEDIA_ROOT` as its absolute
@@ -73,15 +74,17 @@ working source of those recordings is not deployable.
    `npm start` repeats the presence/size check at startup. If launching a
    traced server directly, copy the entire generated `.next/mandario-private`
    directory with the server and run its checker **before** `node server.js`.
-   Smoke-test a signed-in HSK 1 paper such as H10901 on the deployed candidate.
+   Smoke-test H10901 audio and the H20901 question 1 image in a signed-in attempt.
 4. A function-only host without mounts requires authenticated cloud coverage
    for **all** papers instead. Set `MANDARIO_MEDIA_TARGET=function-only` to
    gate that mode (automatic on Vercel). A local checkout cannot satisfy this
    gate. Cloud entries are inventory-checked, not proof that the upstream is
    online; verify a signed-in cloud-backed paper on the host as well.
 
-When adding or replacing a local recording, update its byte count and SHA-256
-in `content/exam-local-recordings.json` in the same change. Do not remove an
+When adding or replacing local media, update its byte count and SHA-256 in
+`content/exam-local-recordings.json` (audio) or `content/exam-local-images.json`
+(WebPs) in the same change. The gate checks both the original paper snapshots
+and the exact question presentation learners see. Do not remove an
 entry until its paper is retired or has authenticated cloud delivery.
 
 ### Exam retakes

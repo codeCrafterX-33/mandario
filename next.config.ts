@@ -32,7 +32,7 @@ function getServerActionOrigins() {
 }
 
 const nextConfig: NextConfig = {
-  // Private recordings travel on their separately verified runtime mount, not in a function.
+  // Private exam assets travel on their separately verified runtime mount, not in a function.
   outputFileTracingExcludes: {
     "/api/exam-media/[slug]/[file]": ["./storage/exams/**/*"],
   },
