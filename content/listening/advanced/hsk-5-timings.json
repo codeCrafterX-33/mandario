@@ -1,0 +1,474 @@
+{
+  "hsk5-check-before-sharing": {
+    "starts": [
+      0,
+      5.363,
+      11.303,
+      15.858,
+      21.86,
+      27.984,
+      33.707,
+      44.084,
+      53.209
+    ],
+    "targetSeconds": 65
+  },
+  "hsk5-choices-with-tradeoffs": {
+    "starts": [
+      0,
+      5.305,
+      10.307,
+      15.12,
+      21.42,
+      26.61,
+      32.518,
+      45.255,
+      58.194
+    ],
+    "targetSeconds": 64
+  },
+  "hsk5-a-review-with-evidence": {
+    "starts": [
+      0,
+      3.938,
+      7.441,
+      10.992,
+      16.994,
+      21.996,
+      28.583,
+      40.772,
+      56.461
+    ],
+    "targetSeconds": 65
+  },
+  "hsk5-a-recommendation-with-conditions": {
+    "starts": [
+      0,
+      4.064,
+      11.313,
+      15.807,
+      19.239,
+      24.491,
+      31.013,
+      46.313,
+      64.052
+    ],
+    "targetSeconds": 71
+  },
+  "hsk5-terms-of-an-internship": {
+    "starts": [
+      0,
+      4.55,
+      9.3,
+      14.176,
+      21.478,
+      25.48,
+      31.827,
+      45.377
+    ],
+    "targetSeconds": 63
+  },
+  "hsk5-a-presentation-that-landed": {
+    "starts": [
+      0,
+      4.252,
+      9.694,
+      12.238,
+      16.05,
+      20.801,
+      27.336,
+      47.337
+    ],
+    "targetSeconds": 64
+  },
+  "hsk5-feedback-in-practice": {
+    "starts": [
+      0,
+      4.252,
+      10.254,
+      13.506,
+      18.931,
+      22.732,
+      27.89,
+      45.757
+    ],
+    "targetSeconds": 63
+  },
+  "hsk5-a-schedule-with-room": {
+    "starts": [
+      0,
+      4.612,
+      9.363,
+      11.898,
+      15.325,
+      17.89,
+      24.785,
+      41.973
+    ],
+    "targetSeconds": 60
+  },
+  "hsk5-what-a-price-includes": {
+    "starts": [
+      0,
+      3.938,
+      7.563,
+      11.254,
+      17.817,
+      21.881,
+      26.478,
+      49.481
+    ],
+    "targetSeconds": 65
+  },
+  "hsk5-a-warranty-in-writing": {
+    "starts": [
+      0,
+      5.427,
+      10.429,
+      15.606,
+      23.407,
+      26.27,
+      32.24,
+      50.554
+    ],
+    "targetSeconds": 63
+  },
+  "hsk5-a-delivery-dispute": {
+    "starts": [
+      0,
+      4.503,
+      10.066,
+      13.803,
+      20.869,
+      27.558,
+      31.59,
+      53.279
+    ],
+    "targetSeconds": 68
+  },
+  "hsk5-choices-for-different-buyers": {
+    "starts": [
+      0,
+      4.127,
+      9.752,
+      14.551,
+      18.615,
+      21.982,
+      28.816,
+      48.556
+    ],
+    "targetSeconds": 64
+  },
+  "hsk5-a-rest-that-works": {
+    "starts": [
+      0,
+      4.617,
+      10.431,
+      14.231,
+      18.106,
+      22.533,
+      26.739,
+      47.804
+    ],
+    "targetSeconds": 69
+  },
+  "hsk5-practice-without-injury": {
+    "starts": [
+      0,
+      3.938,
+      9.878,
+      12.941,
+      18.432,
+      20.966,
+      26.25,
+      44.125
+    ],
+    "targetSeconds": 64
+  },
+  "hsk5-food-and-evidence": {
+    "starts": [
+      0,
+      7.567,
+      12.506,
+      16.381,
+      24.249,
+      28.062,
+      34.032,
+      54.397
+    ],
+    "targetSeconds": 71
+  },
+  "hsk5-asking-for-support": {
+    "starts": [
+      0,
+      3.552,
+      9.989,
+      13.115,
+      16.606,
+      24.534,
+      31.253,
+      54.319
+    ],
+    "targetSeconds": 73
+  },
+  "hsk5-a-small-exhibition": {
+    "starts": [
+      0,
+      5.127,
+      11.368,
+      13.909,
+      17.847,
+      23.215,
+      29.374,
+      57.124
+    ],
+    "targetSeconds": 75
+  },
+  "hsk5-notes-on-a-performance": {
+    "starts": [
+      0,
+      2.68,
+      8.556,
+      11.09,
+      16.778,
+      22.655,
+      28.374,
+      50.063
+    ],
+    "targetSeconds": 68
+  },
+  "hsk5-local-craft-new-use": {
+    "starts": [
+      0,
+      3.875,
+      7.939,
+      10.484,
+      16.486,
+      23.175,
+      28.522,
+      50.461
+    ],
+    "targetSeconds": 73
+  },
+  "hsk5-who-gets-to-tell-the-story": {
+    "starts": [
+      0,
+      5.311,
+      8.626,
+      13.995,
+      19.06,
+      21.604,
+      26.699,
+      48.576
+    ],
+    "targetSeconds": 70
+  },
+  "hsk5-a-trip-and-a-backup-plan": {
+    "starts": [
+      0,
+      3.938,
+      9.752,
+      15.055,
+      21.806,
+      25.309,
+      33.28,
+      58.096
+    ],
+    "targetSeconds": 80
+  },
+  "hsk5-an-accessible-route": {
+    "starts": [
+      0,
+      6.191,
+      10.192,
+      12.727,
+      19.4,
+      25.825,
+      33.11,
+      56.285
+    ],
+    "targetSeconds": 71
+  },
+  "hsk5-a-neighbourhood-after-rain": {
+    "starts": [
+      0,
+      5.554,
+      11.98,
+      15.855,
+      20.983,
+      24.663,
+      30.434,
+      53.248
+    ],
+    "targetSeconds": 72
+  },
+  "hsk5-a-map-with-better-signs": {
+    "starts": [
+      0,
+      4.739,
+      10.979,
+      15.792,
+      24.168,
+      27.796,
+      32.829,
+      53.018
+    ],
+    "targetSeconds": 70
+  },
+  "hsk5-where-the-river-goes": {
+    "starts": [
+      0,
+      5.363,
+      11.617,
+      14.994,
+      20.619,
+      24.485,
+      30.131,
+      51.007
+    ],
+    "targetSeconds": 72
+  },
+  "hsk5-materials-and-waste": {
+    "starts": [
+      0,
+      3.503,
+      10.568,
+      15.319,
+      22.196,
+      24.997,
+      31.47,
+      55.833
+    ],
+    "targetSeconds": 74
+  },
+  "hsk5-measuring-weather": {
+    "starts": [
+      0,
+      4.735,
+      8.862,
+      12.6,
+      21.038,
+      23.571,
+      29.604,
+      53.607
+    ],
+    "targetSeconds": 71
+  },
+  "hsk5-shared-choices": {
+    "starts": [
+      0,
+      4.064,
+      9.428,
+      11.961,
+      16.775,
+      19.964,
+      28.362,
+      53.613
+    ],
+    "targetSeconds": 72
+  },
+  "hsk5-opposing-memories": {
+    "starts": [
+      0,
+      5.61,
+      10.423,
+      12.957,
+      15.945,
+      21.37,
+      29.279,
+      52.466
+    ],
+    "targetSeconds": 67
+  },
+  "hsk5-an-apology-with-action": {
+    "starts": [
+      0,
+      5.127,
+      9.254,
+      12.07,
+      16.946,
+      19.873,
+      27.844,
+      53.409
+    ],
+    "targetSeconds": 69
+  },
+  "hsk5-deciding-together": {
+    "starts": [
+      0,
+      5.002,
+      11.004,
+      16.068,
+      21.756,
+      26.071,
+      33.231,
+      55.719
+    ],
+    "targetSeconds": 78
+  },
+  "hsk5-a-choice-told-in-retrospect": {
+    "starts": [
+      0,
+      4.74,
+      10.617,
+      14.057,
+      17.932,
+      21.609,
+      27.893,
+      47.643
+    ],
+    "targetSeconds": 70
+  },
+  "hsk5-reading-an-editorial": {
+    "starts": [
+      0,
+      6.375,
+      11.69,
+      17.181,
+      25.184,
+      27.717,
+      35.312,
+      57.188
+    ],
+    "targetSeconds": 76
+  },
+  "hsk5-noting-reasons-in-a-talk": {
+    "starts": [
+      0,
+      3.797,
+      8.348,
+      13.589,
+      18.842,
+      23.578,
+      31.225,
+      50.665
+    ],
+    "targetSeconds": 71
+  },
+  "hsk5-writing-from-keywords": {
+    "starts": [
+      0,
+      9.251,
+      14.378,
+      19.568,
+      25.193,
+      28.943,
+      36.416,
+      58.854
+    ],
+    "targetSeconds": 76
+  },
+  "hsk5-integrated-hsk5-review": {
+    "starts": [
+      0,
+      4.001,
+      8.128,
+      11.865,
+      18.858,
+      21.733,
+      28.641,
+      52.444
+    ],
+    "targetSeconds": 75
+  }
+}

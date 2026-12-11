@@ -7,7 +7,7 @@ import esmock from 'esmock';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {listeningEpisodes} from '../lib/listening-curriculum';
-import {hsk3Lessons} from '../lib/chinese-course';
+import {findChineseLesson,hsk3Lessons} from '../lib/chinese-course';
 import {validateListeningDraft,loadListeningLessons} from '../scripts/validate-listening-draft.mjs';
 
 Object.assign(globalThis,{React});
@@ -22,7 +22,7 @@ test('HSK 3 Listening Lab has one episode per lesson in order',()=>{
 });
 
 test('Each published Listening Lab episode has a distinct header asset',()=>{
- const headers=listeningEpisodes.map(e=>listeningHeaderImage(e.id));
+ const headers=listeningEpisodes.map(e=>listeningHeaderImage(e,e.prerequisite ? findChineseLesson(e.prerequisite)?.number : undefined));
  assert.equal(new Set(headers).size,listeningEpisodes.length);
  for(const header of headers) assert.ok(header&&existsSync(path.join(root,'public',header)));
 });
@@ -48,15 +48,14 @@ for(const {id} of hsk3Episodes) test(`${id} has sustained listening, evidence-ba
 test('Listening Lab selects each published level and its own recording manifest',async()=>{
  const {default:Page}=await esmock.strict(path.join(root,'app/learn/hsk/listening/page.tsx'),{
   'next/link':{default:({href,children,...props}:{href:string;children:React.ReactNode})=>React.createElement('a',{href,...props},children)},
-  '@clerk/nextjs/server':{auth:()=>{throw new Error('Unconfigured preview must not require authentication');}},
-  [path.join(root,'lib/env-flags.ts')]:{isDatabaseConfigured:()=>false,isClerkConfigured:()=>false},
+  [path.join(root,'lib/clerk-user-sync.ts')]:{getLearningProgressUserId:async()=>null},
   [path.join(root,'lib/prismadb.ts')]:{prismadb:{}},
   [path.join(root,'app/learn/hsk/listening/practice.tsx')]:{ListeningPractice:({episode,audioUrl,lineAudioUrls}:{episode:{id:string};audioUrl:string;lineAudioUrls:string[]})=>React.createElement('div',{'data-episode':episode.id,'data-audio':audioUrl,'data-lines':lineAudioUrls.join(',')})},
   [path.join(root,'app/learn/hsk/listening/episode-nav.tsx')]:{EpisodeNav:()=>null},
   [path.join(root,'components/mascot/LaoshiToast.tsx')]:{LaoshiToastViewport:()=>null},
   [path.join(root,'app/learn/hsk/listening/listening.css')]:{},
  });
- for(const track of ['hsk-1','hsk-2','hsk-3','hsk-4','unknown']){
+ for(const track of ['hsk-1','hsk-2','hsk-3','hsk-4','hsk-5','hsk-6','unknown']){
   const html=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track})}));
   const actual=track==='unknown'?'hsk-1':track;
   const episode=listeningEpisodes.find(e=>e.trackId===actual)!;
@@ -99,6 +98,6 @@ test('Listening Lab selects each published level and its own recording manifest'
  for(const [index,episode] of hsk3Episodes.slice(8).entries()){
   const html=renderToStaticMarkup(await Page({searchParams:Promise.resolve({track:'hsk-3',episode:String(index+9)})}));
   assert.ok(html.includes('data-episode="'+episode.id+'"'));
-  assert.ok(html.includes(listeningHeaderImage(episode.id)!));
+  assert.ok(html.includes(listeningHeaderImage(episode)!));
  }
 });

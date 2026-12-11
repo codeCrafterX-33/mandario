@@ -100,3 +100,17 @@ test('measured API attempts derive independence and mark prior practice server-s
   assert.equal(saved.independentScore, null);
   assert.equal((saved.listeningMeta as {repeated: boolean}).repeated, true);
 });
+
+test('listening rejects oversized streamed bodies before opening a transaction', async () => {
+  const { route, calls } = await loadRoute('learner-a');
+  let cancelled = false;
+  const body = new ReadableStream({
+    pull(controller) { controller.enqueue(new Uint8Array(32_001)); },
+    cancel() { cancelled = true; },
+  });
+  const response = await route.POST(new Request('http://localhost/api/learn/listening', { method: 'POST', body, duplex: 'half' } as RequestInit));
+  assert.equal(response.status, 413);
+  assert.equal(cancelled, true);
+  assert.deepEqual(calls, []);
+  assert.equal((await route.POST(new Request('http://localhost/api/learn/listening', { method: 'POST', body: '{' }))).status, 400);
+});

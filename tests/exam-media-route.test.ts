@@ -7,19 +7,27 @@ import esmock from "esmock";
 
 const root = process.cwd();
 const params = Promise.resolve({ slug: "h10901", file: "q1.webp" });
+const paper = {
+  code: "H10901", audioUrl: "/api/exam-media/h10901/listening.mp3",
+  listeningSeconds: 10, transferSeconds: 5, readingSeconds: 10,
+};
 async function handler(options: {
   userId?: string | null; access?: boolean; attempt?: boolean; filename?: string;
-  cloudUrl?: string | null; configError?: boolean;
+  cloudUrl?: string | null; configError?: boolean; invalidPaper?: boolean;
 } = {}) {
   const calls: string[] = [];
+  const paperQueries: Array<{ sql: string; parameters: unknown[] }> = [];
   const route = await esmock.strict(path.join(root, "app/api/exam-media/[slug]/[file]/route.ts"), {
     "@clerk/nextjs/server": { auth: async () => ({ userId: options.userId === undefined ? "learner" : options.userId }) },
     [path.join(root, "lib/prismadb.ts")]: { prismadb: {
       exam: { findUnique: async () => { calls.push("exam"); return { id: "exam" }; } },
-      examAttempt: { findFirst: async () => options.attempt === false ? null : { questionSnapshot: {} } },
+      $queryRaw: async (parts: TemplateStringsArray, ...parameters: unknown[]) => {
+        calls.push("paper");
+        paperQueries.push({ sql: parts.join("?"), parameters });
+        return options.attempt === false ? [] : [{ paper: options.invalidPaper ? null : paper }];
+      },
     } },
     [path.join(root, "lib/course-membership.ts")]: { canAccessLearningLibrary: async () => options.access !== false },
-    [path.join(root, "lib/hsk-paper.ts")]: { snapshotPaperConfig: () => ({}) },
     [path.join(root, "lib/exam-media.ts")]: { resolveExamMedia: (_slug: string, file: string) =>
       file.includes("..") ? null : { filename: options.filename ?? "/missing/mandario-media" } },
     [path.join(root, "lib/exam-cloud-media.ts")]: { examCloudMediaUrl: () => {
@@ -27,7 +35,7 @@ async function handler(options: {
       return options.cloudUrl ?? null;
     } },
   });
-  return { get: route.GET as (request: Request, context: { params: typeof params }) => Promise<Response>, calls };
+  return { get: route.GET as (request: Request, context: { params: typeof params }) => Promise<Response>, calls, paperQueries };
 }
 const request = (range?: string) => new Request("http://localhost/api/exam-media/h10901/q1.webp", {
   headers: range ? { range } : {},
@@ -44,6 +52,26 @@ test("exam media enforces access and image attempt requirements", async () => {
     assert.equal((await get(request(), { params })).status, 403);
   }
 });
+test("pre-start listening never loads the attempt or question snapshot", async () => {
+  const { get, calls } = await handler({ attempt: false });
+  const audioParams = Promise.resolve({ slug: "h10901", file: "listening.mp3" });
+  const response = await get(request(), { params: audioParams });
+  assert.equal(response.status, 404); // Media is absent in this fixture; authorization succeeded.
+  assert.deepEqual(calls, ["exam"]);
+});
+
+test("question media reads only the scoped latest attempt's paper and retains paper validation", async () => {
+  const { get, calls, paperQueries } = await handler({ invalidPaper: true });
+  const response = await get(request(), { params });
+  assert.equal(response.status, 403);
+  assert.equal(await response.text(), "Start the exam first");
+  assert.deepEqual(calls, ["exam", "paper"]);
+  assert.equal(paperQueries.length, 1);
+  assert.deepEqual(paperQueries[0].parameters, ["learner", "exam"]);
+  assert.match(paperQueries[0].sql, /SELECT "questionSnapshot"\s*->\s*'paper' AS paper/);
+  assert.match(paperQueries[0].sql, /ORDER BY "createdAt" DESC, "id" DESC\s+LIMIT 1/);
+});
+
 test("exam media rejects unregistered paths before database access", async () => {
   const { get, calls } = await handler();
   assert.equal((await get(request(), { params: Promise.resolve({ slug: "h10901", file: "../secret" }) })).status, 404);

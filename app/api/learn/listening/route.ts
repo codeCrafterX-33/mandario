@@ -1,4 +1,4 @@
-import { assertSameOrigin } from "@/lib/request-safety";
+import { assertSameOrigin, readBoundedJson, RequestValidationError } from "@/lib/request-safety";
 import { NextResponse } from 'next/server';
 import { syncCurrentClerkUser } from '@/lib/clerk-user-sync';
 import { isClerkConfigured, isDatabaseConfigured } from '@/lib/env-flags';
@@ -17,10 +17,7 @@ export async function POST(request: Request) {
   try {
     const userId = await syncCurrentClerkUser();
     if (!userId) return NextResponse.json({ error: 'Sign in to save listening progress.' }, { status: 401 });
-    const raw = await request.text();
-    if (raw.length > 64000) return NextResponse.json({ error: 'Practice update is too large.' }, { status: 413 });
-    let body: unknown;
-    try { body = JSON.parse(raw); } catch { body = null; }
+    const body = await readBoundedJson(request, 64_000);
     const submission = parseListeningSubmission(body);
     const attempt = await prismadb.$transaction(async tx => {
       // Serialize all attempts for this learner/episode as well as retries.
@@ -54,7 +51,7 @@ export async function POST(request: Request) {
       listeningMeta: attempt.listeningMeta, assistanceMeta: attempt.assistanceMeta, speakingMeta: attempt.speakingMeta,
     } });
   } catch (error) {
-    if (error instanceof ListeningProgressError) return NextResponse.json({ error: error.message }, { status: error.status });
+    if (error instanceof ListeningProgressError || error instanceof RequestValidationError) return NextResponse.json({ error: error.message }, { status: error.status });
     return NextResponse.json({ error: 'Your listening progress could not be saved. Please try again.' }, { status: 503 });
   }
 }

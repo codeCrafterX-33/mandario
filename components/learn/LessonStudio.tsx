@@ -14,7 +14,8 @@ import {
   mergeCourseProgress,
   readCourseProgress,
 } from "@/lib/chinese-course-progress";
-import { PINYIN_PREF_KEY, savedWordsStorageKey, type SavedWordEntry, toggleSavedWord } from "@/lib/chinese-tones";
+import { PINYIN_PREF_KEY, readSavedWords, savedWordsStorageKey, type SavedWordEntry, toggleSavedWord } from "@/lib/chinese-tones";
+import { applyCourseWordWrites, type CourseWordWrite } from "@/lib/course-word-outbox";
 import { revisionBookHref } from "@/lib/revision-navigation";
 
 import { PinyinProvider, RubyText } from "./steps/shared";
@@ -44,21 +45,29 @@ const TEXT_SIZE_OPTIONS: { id: LearnTextSize; label: string; title: string }[] =
 export function LessonStudio({
   lesson,
   nextLesson = null,
+  unitCheckpoint,
   initialActivity,
+  userId,
 }: {
   lesson: ChineseLesson;
   nextLesson?: ChineseLesson | null;
+  unitCheckpoint?: { slug: string; unitNumber: number } | null;
   initialActivity?: string;
+  userId: string | null;
 }) {
-  const { save, saveState, retrySave } = useCourseSave();
+  const { save, saveState, retrySave, pendingWords: queuedWords, wordStorageError } = useCourseSave(userId);
   const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
   const savedWordsRef = useRef<SavedWordEntry[]>([]);
-  const pendingWords = useRef(new Map<string, SavedWordEntry | null>());
+  const pendingWords = useRef(new Map<string, CourseWordWrite>());
   const [progress, setProgress] = useState<CourseProgress>({});
   const headingRef = useRef<HTMLHeadingElement>(null);
   const activityTrailRef = useRef<HTMLElement>(null);
   const previousIndex = useRef(0);
-  const [index, setIndex] = useState(0);
+  const [index, updateIndex] = useState(0);
+  const interacted = useRef(false);
+  const setIndex: typeof updateIndex = (value) => { interacted.current = true; updateIndex(value); };
+  const retryLoad = useRef<() => void>(() => {});
+  const [loadError, setLoadError] = useState(false);
   const [practiceRound, setPracticeRound] = useState(0);
   const [writingDraft, setWritingDraft] = useState<{ lessonSlug: string; text: string } | null>(null);
   const [writingSession, setWritingSession] = useState<{ lessonSlug: string; session: WritingSession } | null>(null);
@@ -71,7 +80,7 @@ export function LessonStudio({
   const [nudgeDismissed, setNudgeDismissed] = useState(false);
   const [hardModeToast, setHardModeToast] = useState(false);
   const [sizeToast, setSizeToast] = useState<string | null>(null);
-  const [storageUserId, setStorageUserId] = useState<string | null>(null);
+  const storageUserId = userId;
 
   useEffect(() => {
     let cancelled = false;
@@ -80,10 +89,12 @@ export function LessonStudio({
     savedWordsRef.current = [];
     setSavedWords([]);
     setAccountSynced(false);
-    setStorageUserId(null);
+    interacted.current = false;
     let saved: CourseProgress = {};
     try {
-      saved = readCourseProgress(localStorage.getItem(courseProgressStorageKey()));
+      saved = readCourseProgress(localStorage.getItem(courseProgressStorageKey(userId)));
+      savedWordsRef.current = applyCourseWordWrites(readSavedWords(localStorage.getItem(savedWordsStorageKey(userId))), queuedWords());
+      setSavedWords(savedWordsRef.current);
       const savedPinyin = localStorage.getItem(PINYIN_PREF_KEY);
       if (savedPinyin === "0") setShowPinyin(false);
       else if (savedPinyin === "1") setShowPinyin(true);
@@ -102,55 +113,70 @@ export function LessonStudio({
     const done = completedLessonSteps(lesson, saved);
     const next = lesson.steps.findIndex((s) => !done.includes(s.id));
     const requestedIndex = lesson.steps.findIndex(s => s.id === initialActivity);
-    setIndex(requestedIndex >= 0 ? requestedIndex : next < 0 ? 0 : next);
+    updateIndex(requestedIndex >= 0 ? requestedIndex : next < 0 ? 0 : next);
     setReady(true);
 
-    void fetch("/api/learn/progress")
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: { authenticated?: boolean; userId?: string; progress?: CourseProgress; savedWords?: SavedWordEntry[] } | null) => {
-        if (cancelled || !data?.authenticated) return;
-        void fetch("/api/learn/progress", {
-          method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ type: "visit", lessonSlug: lesson.slug }), keepalive: true,
-        }).catch(() => {});
-        const wordMap = new Map((data.savedWords ?? []).map(word => [word.hanzi, word]));
-        for (const [hanzi, entry] of pendingWords.current) {
-          if (entry) wordMap.set(hanzi, entry); else wordMap.delete(hanzi);
-        }
-        pendingWords.current.clear();
-        savedWordsRef.current = [...wordMap.values()];
-        setSavedWords(savedWordsRef.current);
-        setAccountSynced(true);
-        const accountKey = courseProgressStorageKey(data.userId);
-        let accountSaved: CourseProgress = {};
-        try { accountSaved = readCourseProgress(localStorage.getItem(accountKey)); } catch { setStorageError(true); }
-        accountSaved = mergeCourseProgress(accountSaved, pendingProgress.current);
-        pendingProgress.current = {};
-        setStorageUserId(data.userId ?? null);
-        const serverProgress = data.progress ?? {};
-        const merged = mergeCourseProgress(serverProgress, accountSaved);
-        setProgress(merged);
-        try {
-          localStorage.setItem(accountKey, JSON.stringify(merged));
-          localStorage.setItem(savedWordsStorageKey(data.userId), JSON.stringify(savedWordsRef.current));
-        } catch {
-          // Ignore storage error
-        }
-        // Push this account’s saved stamps and steps completed during initial loading.
-        const hasLocalExtras = Object.entries(accountSaved).some(([slug, steps]) => {
-          const remote = new Set(serverProgress[slug] ?? []);
-          return steps.some((id) => !remote.has(id));
-        });
-        if (hasLocalExtras) {
-          save({ type: "merge", progress: accountSaved });
-        }
-      })
-      .catch(() => {});
-
+    let loading = false;
+    let synced = false;
+    const load = () => {
+      if (loading || synced || cancelled || !userId) return;
+      loading = true;
+      setLoadError(false);
+      const wordsBeforeLoad = queuedWords();
+      void fetch("/api/learn/progress")
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data: { authenticated?: boolean; userId?: string; progress?: CourseProgress; savedWords?: SavedWordEntry[] } | null) => {
+          if (cancelled) return;
+          if (!data?.authenticated || data.userId !== userId) throw new Error("Account progress unavailable");
+          void fetch("/api/learn/progress", {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ type: "visit", lessonSlug: lesson.slug, expectedUserId: userId }), keepalive: true,
+          }).catch(() => {});
+          savedWordsRef.current = applyCourseWordWrites(data.savedWords ?? [], [
+            ...wordsBeforeLoad, ...queuedWords(), ...pendingWords.current.values(),
+          ]);
+          pendingWords.current.clear();
+          setSavedWords(savedWordsRef.current);
+          synced = true;
+          setAccountSynced(true);
+          const accountKey = courseProgressStorageKey(data.userId);
+          let accountSaved: CourseProgress = {};
+          try { accountSaved = readCourseProgress(localStorage.getItem(accountKey)); } catch { setStorageError(true); }
+          accountSaved = mergeCourseProgress(accountSaved, pendingProgress.current);
+          pendingProgress.current = {};
+          const serverProgress = data.progress ?? {};
+          const merged = mergeCourseProgress(serverProgress, accountSaved);
+          setProgress(merged);
+          if (!interacted.current) {
+            const next = lesson.steps.findIndex(step => !completedLessonSteps(lesson, merged).includes(step.id));
+            updateIndex(requestedIndex >= 0 ? requestedIndex : Math.max(0, next));
+          }
+          try {
+            localStorage.setItem(accountKey, JSON.stringify(merged));
+            localStorage.setItem(savedWordsStorageKey(data.userId), JSON.stringify(savedWordsRef.current));
+          } catch {
+            // Ignore storage error
+          }
+          // Push this account’s saved stamps and steps completed during initial loading.
+          const hasLocalExtras = Object.entries(accountSaved).some(([slug, steps]) => {
+            const remote = new Set(serverProgress[slug] ?? []);
+            return steps.some((id) => !remote.has(id));
+          });
+          if (hasLocalExtras) {
+            save({ type: "merge", progress: accountSaved });
+          }
+        })
+        .catch(() => { if (!cancelled) setLoadError(true); })
+        .finally(() => { loading = false; });
+    };
+    retryLoad.current = load;
+    load();
+    window.addEventListener("online", load);
     return () => {
       cancelled = true;
+      window.removeEventListener("online", load);
     };
-  }, [lesson, initialActivity]);
+  }, [lesson, initialActivity, userId, save, queuedWords]);
 
   function handleTogglePinyin() {
     setShowPinyin((prev) => {
@@ -250,15 +276,15 @@ export function LessonStudio({
     const next = toggleSavedWord(savedWordsRef.current, entry);
     savedWordsRef.current = next;
     setSavedWords(next);
-    if (!accountSynced) pendingWords.current.set(word.hanzi, alreadySaved ? null : entry);
-    if (storageUserId) {
-      try { localStorage.setItem(savedWordsStorageKey(storageUserId), JSON.stringify(next)); }
-      catch { setStorageError(true); }
-    }
-    save({ type: "word", action: alreadySaved ? "remove" : "save", word: entry });
+    const write: CourseWordWrite = { type: "word", action: alreadySaved ? "remove" : "save", word: entry };
+    if (!accountSynced) pendingWords.current.set(word.hanzi, write);
+    if (userId) save(write);
+    try { localStorage.setItem(savedWordsStorageKey(storageUserId), JSON.stringify(next)); }
+    catch { setStorageError(true); }
   }
 
   function markComplete() {
+    interacted.current = true;
     if (!accountSynced) {
       pendingProgress.current = completeLessonStep(lesson, pendingProgress.current, step.id);
     }
@@ -269,7 +295,7 @@ export function LessonStudio({
     } catch {
       setStorageError(true);
     }
-    if (accountSynced) {
+    if (userId) {
       save({ type: "step", lessonSlug: lesson.slug, stepId: step.id });
     }
   }
@@ -455,7 +481,7 @@ export function LessonStudio({
           </header>
 
         <p className="learn-storage" role="status">
-          {saveState === "error" ? "Changes could not be saved to your account. Keep this page open and retry."
+          {saveState === "error" ? "Changes could not be synced to your account. Retry when you’re connected."
             : saveState === "saving" ? "Saving changes…"
             : accountSynced
             ? "Progress synced to your account"
@@ -466,6 +492,8 @@ export function LessonStudio({
                 : "Loading your trail…"}
         </p>
 
+        {wordStorageError && <p role="alert">Browser storage is unavailable for pending Word Bank changes. Keep this page open until your changes sync.</p>}
+        {loadError && <p role="alert">Your account progress could not be loaded. Your activity is kept on this device. <button type="button" onClick={() => retryLoad.current()}>Retry loading progress</button></p>}
         {saveState === "error" && <button type="button" onClick={retrySave}>Retry saving</button>}
 
         <nav ref={activityTrailRef} className="learn-trail" aria-label="Lesson activities">
@@ -570,7 +598,7 @@ export function LessonStudio({
             />
           )}
           {step.kind === "challenge" && (
-            <Challenge lesson={lesson} nextLesson={nextLesson} onPass={markComplete} />
+            <Challenge lesson={lesson} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} onPass={markComplete} />
           )}
 
           <div className="learn-bottom">

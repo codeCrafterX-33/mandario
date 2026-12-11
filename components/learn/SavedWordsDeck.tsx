@@ -9,7 +9,7 @@ import {
   checkPinyinTyping,
   splitPinyinTokens,
 } from "@/lib/chinese-tones";
-import { resolveCourseAudioUrl } from "@/lib/course-audio";
+import { courseAudioPlaybackUrl } from "@/lib/course-audio-request";
 
 function ColoredPinyin({ text }: { text: string }) {
   const tokens = splitPinyinTokens(text);
@@ -274,7 +274,8 @@ export function SavedWordsDeck({
                   {activeAudioHanzi && (
                     <div className="learn-wordbank-audio">
                       <AudioPromptPlayer
-                        audioUrl={resolveCourseAudioUrl(activeAudioHanzi, "female", trackId)}
+                        preload="none"
+                        audioUrl={courseAudioPlaybackUrl(activeAudioHanzi, "female", trackId)}
                         speechText={activeAudioHanzi}
                         label={`Hear “${activeAudioHanzi}”`}
                       />
@@ -308,7 +309,8 @@ export function SavedWordsDeck({
 
               <div className="learn-wordbank-audio">
                 <AudioPromptPlayer
-                  audioUrl={resolveCourseAudioUrl(activeWord.hanzi, "female", trackId)}
+                  preload="none"
+                  audioUrl={courseAudioPlaybackUrl(activeWord.hanzi, "female", trackId)}
                   speechText={activeWord.hanzi}
                   label="Hear pronunciation"
                 />

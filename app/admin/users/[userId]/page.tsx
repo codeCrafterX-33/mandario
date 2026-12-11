@@ -8,17 +8,17 @@ import { prismadb } from "@/lib/prismadb";
 export const dynamic = "force-dynamic";
 
 const messages = new Map<string, string>([
-  ["membership-granted", "Full learning access granted."],
-  ["membership-revoked", "Full learning access revoked. Free exams and individual grants remain available."],
-  ["already-active", "This learner already has active full learning access."],
-  ["no-membership", "This learner has no full learning access to revoke."],
-  ["exam-granted", "Individual exam access granted."],
-  ["exam-revoked", "Individual exam grant removed. Full learning access still covers this exam when active."],
+  ["membership-granted", "Manual library grant recorded. The learner’s access is unchanged."],
+  ["membership-revoked", "Manual library grant removed. The learner still has access."],
+  ["already-active", "This learner already has an active manual library grant."],
+  ["no-membership", "This learner has no manual library grant to remove."],
+  ["exam-granted", "Exam grant recorded. The learner’s access is unchanged."],
+  ["exam-revoked", "Exam grant removed. The learner can still open this exam."],
   ["no-exam-grant", "This learner has no matching individual exam grant."],
   ["missing-exam", "This exam is no longer available."],
-  ["free-exam", "This exam is already available to every signed-in learner."],
-  ["invalid", "Choose a valid access duration or exam."],
-  ["failed", "Access could not be updated. Try again."],
+  ["free-exam", "Manual grants are not recorded for free exams."],
+  ["invalid", "Choose a valid grant duration or exam."],
+  ["failed", "The grant record could not be updated. Try again."],
 ]);
 
 const buttonClass = "rounded-full bg-ink px-4 py-2 text-sm font-bold text-white";
@@ -65,10 +65,11 @@ export default async function AdminLearnerPage({
         <h1 className="text-3xl font-black text-ink">{name || learner.email || userId}</h1>
         <p className="text-sm text-zinc-600">{learner.email ?? userId}</p>
       </header>
+      <p className="rounded-xl border border-zinc-200 bg-white p-4 text-sm text-zinc-600">All active signed-in learners can use the library and exams. These manual grant records do not change what this learner can open.</p>
       {message && <p className="rounded-xl bg-zinc-100 p-4 text-sm font-semibold" role="status">{message}</p>}
 
       <section className="space-y-4 rounded-2xl border border-zinc-200 bg-white p-6">
-        <h2 className="text-lg font-bold text-ink">Full Learning Access</h2>
+        <h2 className="text-lg font-bold text-ink">Manual Library Grants</h2>
         {learner.memberships.length ? (
           <>
             <ul className="space-y-1 text-sm text-zinc-600">
@@ -77,20 +78,20 @@ export default async function AdminLearnerPage({
               ))}
             </ul>
             <form action={action}>
-              <button className={revokeClass} name="operation" value="revoke-membership">Revoke Full Access</button>
+              <button className={revokeClass} name="operation" value="revoke-membership">Remove Library Grant</button>
             </form>
           </>
         ) : (
           <form action={action} className="flex flex-wrap items-end gap-3">
             <label className="grid gap-1 text-sm font-semibold">
-              Access duration
+              Grant duration
               <select className="rounded-xl border border-zinc-300 px-3 py-2" name="months">
                 <option value="1">1 month</option>
                 <option value="3">3 months</option>
                 <option value="6">6 months</option>
               </select>
             </label>
-            <button className={buttonClass} name="operation" value="grant-membership">Grant Full Access</button>
+            <button className={buttonClass} name="operation" value="grant-membership">Record Library Grant</button>
           </form>
         )}
       </section>
@@ -104,7 +105,7 @@ export default async function AdminLearnerPage({
               <span className="text-sm font-semibold">{exam.title}</span>
               <form action={action}>
                 <input name="examId" type="hidden" value={examId} />
-                <button aria-label={`Revoke access to ${exam.title}`} className={revokeClass} name="operation" value="revoke-exam">Revoke</button>
+                <button aria-label={`Remove grant for ${exam.title}`} className={revokeClass} name="operation" value="revoke-exam">Remove grant</button>
               </form>
             </li>
           ))}
@@ -112,12 +113,12 @@ export default async function AdminLearnerPage({
         {exams.length > 0 && (
           <form action={action} className="flex flex-wrap items-end gap-3">
             <label className="grid gap-1 text-sm font-semibold">
-              Restricted exam
+              Exam with a listed price
               <select className="rounded-xl border border-zinc-300 px-3 py-2" name="examId">
                 {exams.map((exam) => <option key={exam.id} value={exam.id}>{exam.title}</option>)}
               </select>
             </label>
-            <button className={buttonClass} name="operation" value="grant-exam">Grant Exam Access</button>
+            <button className={buttonClass} name="operation" value="grant-exam">Record Exam Grant</button>
           </form>
         )}
       </section>

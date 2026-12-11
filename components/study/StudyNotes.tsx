@@ -7,7 +7,7 @@ import { NoteReader } from "./NoteReader";
 import { StudyBook } from "./StudyBook";
 import { revisionBookHref } from "@/lib/revision-navigation";
 
-type Note = { id: string; title: string; content: string; lessonSlug: string | null; revision: number };
+import { readStudyNoteDraft, studyNoteDraftConflicts, studyNoteDraftKey, type StudyNote as Note } from "@/lib/study-note-draft";
 
 function notesPageHref(page: number, lesson: string) {
   const query = new URLSearchParams();
@@ -16,8 +16,8 @@ function notesPageHref(page: number, lesson: string) {
   return `/profile/notes${query.size ? `?${query}` : ""}`;
 }
 
-export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageCount, totalNotes, detail = false }: {
-  notes: Note[]; lessons: { value: string; label: string }[]; initialLesson: string; enabled: boolean; page: number; pageCount: number; totalNotes: number; detail?: boolean;
+export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageCount, totalNotes, detail = false, userId }: {
+  userId: string | null; notes: Note[]; lessons: { value: string; label: string }[]; initialLesson: string; enabled: boolean; page: number; pageCount: number; totalNotes: number; detail?: boolean;
 }) {
   const router = useRouter();
   const editorId = useId();
@@ -36,7 +36,26 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState(false);
+  const [saveConflict, setSaveConflict] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
+  const latest = detail ? notes[0] ?? null : null;
+  const noteId = latest?.id ?? null;
+  const staleRevision = studyNoteDraftConflicts(editing, latest);
+  const conflicts = !!editing && (saveConflict || staleRevision);
+  const draftKey = studyNoteDraftKey(userId, noteId, initialLesson);
+  const [draftReady, setDraftReady] = useState(false);
+  const [draftStorageError, setDraftStorageError] = useState(false);
+  useEffect(() => {
+    try {
+      const draft = draftKey ? readStudyNoteDraft(sessionStorage.getItem(draftKey), noteId) : null;
+      if (draft) {
+        setId(draft.id); setTitle(draft.title); setContent(draft.content);
+        setLesson(draft.lesson); setEditing(draft.editing); setEditorOpen(true);
+        setMessage("Your unsaved draft has been restored.");
+      }
+    } catch { setDraftStorageError(true); }
+    setDraftReady(true);
+  }, [draftKey, noteId]);
   const dirty = editing ? title !== editing.title || content !== editing.content || lesson !== (editing.lessonSlug ?? "") : Boolean(title || content);
   useEffect(() => {
     if (!dirty) return;
@@ -44,13 +63,25 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
     window.addEventListener("beforeunload", warn);
     return () => window.removeEventListener("beforeunload", warn);
   }, [dirty]);
-  function reset() { setEditing(null); setId(""); setTitle(""); setContent(""); setLesson(initialLesson); }
+  useEffect(() => {
+    if (!draftReady || !draftKey) return;
+    try {
+      if (dirty) sessionStorage.setItem(draftKey, JSON.stringify({ id, title, content, lesson, editing }));
+      else sessionStorage.removeItem(draftKey);
+      setDraftStorageError(false);
+    } catch { setDraftStorageError(true); }
+  }, [draftReady, draftKey, dirty, id, title, content, lesson, editing]);
+  function reset() {
+    try { if (draftKey) sessionStorage.removeItem(draftKey); } catch { setDraftStorageError(true); } setEditing(null); setId(""); setTitle(""); setContent(""); setLesson(initialLesson); setSaveConflict(false); }
   async function write(method: string, data: object) {
     setBusy(true); setMessage(""); setError(false);
     try {
       const response = await fetch("/api/study-notes", { method, headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
       const result = await response.json();
-      if (!response.ok) throw new Error(result.error ?? "Please try again.");
+      if (!response.ok) {
+        if (response.status === 409 && method === "PATCH") setSaveConflict(true);
+        throw new Error(result.error ?? "Please try again.");
+      }
       if (method !== "DELETE" || editing?.id === (data as Note).id) reset();
       setConfirmDelete(null); setMessage(method === "DELETE" ? "Note deleted." : "Note saved.");
       if (method === "DELETE" && detail) { router.push("/profile/notes"); return; }
@@ -68,19 +99,38 @@ export function StudyNotes({ notes, lessons, initialLesson, enabled, page, pageC
       </>}
       {dirty && !editorOpen && <span className="text-sm text-zinc-600">Your unsaved draft is kept while hidden.</span>}
     </div>
+    {draftStorageError && <p role="alert">Draft recovery is unavailable in this browser. Save your note before leaving this page.</p>}
     {message && <p className="mt-4" role={error ? "alert" : "status"}>{message}</p>}
     <div id={editorId} hidden={!editorOpen}>
     <StudyBook>
       <h2 className="text-2xl font-bold">{editing ? "Edit your note" : "A new page in your notebook"}</h2>
       <form className="mt-5 space-y-4" onSubmit={event => {
-        event.preventDefault(); const noteId = editing?.id || id || crypto.randomUUID(); setId(noteId);
-        void write(editing ? "PATCH" : "POST", { id: noteId, title, content, lessonSlug: lesson, revision: editing?.revision });
+        event.preventDefault();
+        const asCopy = (event.nativeEvent as SubmitEvent).submitter?.getAttribute("value") === "copy";
+        if (conflicts && !asCopy) return;
+        const targetId = asCopy ? (id && id !== editing?.id ? id : crypto.randomUUID()) : editing?.id || id || crypto.randomUUID();
+        setId(targetId);
+        void write(editing && !asCopy ? "PATCH" : "POST", { id: targetId, title, content, lessonSlug: lesson, revision: editing?.revision });
       }}>
-        <fieldset disabled={!enabled || busy} className="space-y-4 disabled:opacity-60">
+        <fieldset disabled={!enabled || busy || !draftReady} className="space-y-4 disabled:opacity-60">
           <label className="block text-sm font-semibold">Title<input required maxLength={120} value={title} onChange={e => setTitle(e.target.value)} className="mt-2 block min-h-11 w-full rounded-lg border border-[#cdbfa9] bg-white/70 px-3 font-normal" /></label>
           <SelectField label="Related lesson (optional)" name="lesson" value={lesson} onValueChange={setLesson} options={[{ value: "", label: "General study note" }, ...lessons]} />
           <label className="block text-sm font-semibold">Your note<textarea required maxLength={10000} rows={5} value={content} onChange={e => setContent(e.target.value)} placeholder="A useful pattern, a word to remember, or a question for next time…" className="mt-2 block w-full rounded-lg border border-[#cdbfa9] bg-white/70 p-3 font-normal leading-7" /></label>
-          <div className="flex flex-wrap gap-3"><button className="min-h-11 rounded-lg bg-emerald-950 px-5 font-bold text-white" type="submit">{busy ? "Saving…" : "Save note"}</button>
+          {conflicts && <div role="alert" className="space-y-2 rounded-xl border border-amber-600/50 bg-amber-50 p-4 text-sm text-amber-950">
+            <p>Your draft and the saved note have different versions. Your text is still here.</p>
+            {latest && staleRevision && <details>
+              <summary className="cursor-pointer font-semibold">View latest saved version</summary>
+              <p className="mt-2 font-bold">{latest.title}</p>
+              <p className="whitespace-pre-wrap break-words">{latest.content}</p>
+            </details>}
+            {latest && staleRevision
+              ? <button type="button" className="min-h-11 font-semibold underline" onClick={() => {
+                setEditing(latest); setId(""); setSaveConflict(false); setError(false);
+                setMessage("Draft ready to edit against the latest saved version. Your changes haven’t been saved yet.");
+              }}>Edit draft against latest version</button>
+              : <button type="button" className="min-h-11 font-semibold underline" onClick={() => router.refresh()}>Check for the latest version</button>}
+          </div>}
+          <div className="flex flex-wrap gap-3"><button className="min-h-11 rounded-lg bg-emerald-950 px-5 font-bold text-white" type="submit" value={conflicts ? "copy" : "save"}>{busy ? "Saving…" : conflicts ? "Save draft as a new note" : "Save note"}</button>
             {(dirty || editing) && <button type="button" onClick={reset} className="min-h-11 px-4 underline">Discard draft</button>}</div>
         </fieldset>
       </form>

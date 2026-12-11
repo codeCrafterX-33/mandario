@@ -6,7 +6,7 @@ import { examCloudMediaUrl } from "@/lib/exam-cloud-media";
 import { resolveExamMedia } from "@/lib/exam-media";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
-import { snapshotPaperConfig } from "@/lib/hsk-paper";
+import { parsePaperConfig } from "@/lib/hsk-paper";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -17,14 +17,21 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
   const { slug, file } = await params;
   const asset = resolveExamMedia(slug, file);
   if (!asset) return new Response("Not found", { status: 404 });
-  const exam = await prismadb.exam.findUnique({ where: { slug }, select: { id: true, paperConfig: true } });
+  const exam = await prismadb.exam.findUnique({ where: { slug }, select: { id: true } });
   if (!exam || !(await canAccessLearningLibrary(userId))) return new Response("Access required", { status: 403 });
-  const attempt = await prismadb.examAttempt.findFirst({ where: { userId, examId: exam.id },
-    orderBy: [{ createdAt: "desc" }, { id: "desc" }], select: { status: true, startedAt: true, questionSnapshot: true } });
-  const paper = attempt ? snapshotPaperConfig(attempt.questionSnapshot) : null;
-  // Listening audio can be prepared before the timed attempt begins.
-  // Question images remain protected by the learner access and attempt checks.
-  if ((!paper || !attempt) && file !== "listening.mp3") return new Response("Start the exam first", { status: 403 });
+
+  // Listening audio may be prepared before an attempt exists. For question
+  // images, read only paper metadata from the latest attempt, not its answers.
+  if (file !== "listening.mp3") {
+    const [attempt] = await prismadb.$queryRaw<Array<{ paper: unknown }>>`
+      SELECT "questionSnapshot" -> 'paper' AS paper
+      FROM "exam_attempts"
+      WHERE "userId" = ${userId} AND "examId" = ${exam.id}
+      ORDER BY "createdAt" DESC, "id" DESC
+      LIMIT 1
+    `;
+    if (!parsePaperConfig(attempt?.paper)) return new Response("Start the exam first", { status: 403 });
+  }
 
   let cloudUrl: string | null = null;
   let cloudConfigError = false;

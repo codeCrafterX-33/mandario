@@ -31,7 +31,7 @@ export default async function NotesPage({ searchParams }: { searchParams: Promis
       <p className="mt-4 text-zinc-600">Keep the words, patterns, and discoveries you want to return to. Your notebook is private to your account.</p>
       <Link href="/learn/revision" className="mt-3 inline-flex min-h-11 items-center font-bold text-emerald-950 underline">Browse lesson revision →</Link>
       {!enabled && <p role="status" className="mt-4">Sign in with your learning account to save and revisit your notes.</p>}
-      <StudyNotes page={page} pageCount={pages} totalNotes={count} notes={notes} initialLesson={initialLesson} enabled={enabled} lessons={allCourseLessons.map(lesson => ({ value: lesson.slug, label: `${lesson.trackId === "elementary-1" ? "Elementary I" : lesson.trackId?.toUpperCase().replace("-", " ")} · ${lesson.number}. ${lesson.title}` }))} />
+      <StudyNotes key={`${userId}:${initialLesson}`} userId={userId} page={page} pageCount={pages} totalNotes={count} notes={notes} initialLesson={initialLesson} enabled={enabled} lessons={allCourseLessons.map(lesson => ({ value: lesson.slug, label: `${lesson.trackId === "elementary-1" ? "Elementary I" : lesson.trackId?.toUpperCase().replace("-", " ")} · ${lesson.number}. ${lesson.title}` }))} />
 
     </div>
   </main>;

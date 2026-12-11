@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
-import { resolveCourseAudioUrl } from "@/lib/course-audio";
+import { courseAudioPlaybackUrl } from "@/lib/course-audio-request";
 import { ChineseLesson, LessonWord } from "@/lib/chinese-course";
 
 import {
@@ -273,7 +273,8 @@ export function Conversation({ lesson, savedWords, onToggleSavedWord: handleTogg
             <b>{inspectedWord.meaning}</b> — <RubyText text={inspectedWord.hint} />
           </p>
           <AudioPromptPlayer
-            audioUrl={resolveCourseAudioUrl(inspectedWord.hanzi, "female", lesson.trackId)}
+            preload="none"
+            audioUrl={courseAudioPlaybackUrl(inspectedWord.hanzi, "female", lesson.trackId)}
             speechText={inspectedWord.hanzi}
             label={`Hear “${inspectedWord.hanzi}”`}
           />

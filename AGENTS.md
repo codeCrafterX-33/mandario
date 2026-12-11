@@ -3,13 +3,13 @@
 Comprehensive Mandarin Chinese & HSK (1–6) exam preparation platform built with **Next.js 15**, **React 19**, **Tailwind CSS**, **Prisma 7** (Neon Postgres), **Clerk**, and **Stripe**.
 
 ## Stack & Commands
-- **Runtime**: Node `>=20 <23`
+- **Runtime**: Node 22, pinned in `.nvmrc` (run `nvm use`)
 - **Dev**: `npm run dev` (runs `scripts/check-local-env.mjs` first; blocks `pk_live_` / `sk_live_` keys in `.env.local`)
 - **Verify**:
   - `npm run db:validate`
   - `npm run typecheck`
   - `npm test` (`node --import tsx --test tests/*.test.ts`)
-- **Build**: `npm run build` (`prisma generate && next build`)
+- **Build**: `npm run build` (`prisma generate && next build`); `npm run verify` adds lint, tests, Prisma schema validation, and type checking. `deploy:build` never runs migrations.
 
 ## Architecture & Key Routes
 - **Root Layout & Chrome**: `app/layout.tsx` configures `Instrument_Serif`, `JetBrains_Mono`, and `ClerkProvider` (conditionally enabled via `isClerkConfigured()` in `lib/env-flags.ts`, so local preview works without Clerk keys).

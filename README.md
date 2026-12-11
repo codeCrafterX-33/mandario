@@ -15,21 +15,36 @@ Comprehensive Mandarin Chinese & HSK (1–6) exam preparation platform built wit
 Clerk sign-up creates the learner account. The Clerk webhook syncs it to Mandario, and visiting the learner dashboard after sign-up also syncs the profile. Signing in is required to start exams and save progress. Administrators retain the existing membership and individual exam grant controls in **Admin → Users & Grants**. All signed-in learners receive full learning access by default, independently of these records. The Audit Logs page records changes.
 
 ## Local Development
+
+Use the Node 22 version pinned in `.nvmrc`. With nvm installed:
+
 ```bash
+nvm install
+nvm use
 cp .env.example .env.local
-npm install
+npm ci
 npm run db:generate
 npm run db:migrate
 npm run db:seed
 npm run dev
 ```
 
-## Verification
-```bash
-npm run db:validate
-npm run typecheck
-npm test
-```
+## Verification and release
+
+`npm run verify` runs lint, tests, Prisma schema validation, the Next.js
+production build, and type checking. GitHub Actions runs this same command
+on pull requests and pushes to `main`, with no production credentials.
+
+`npm run deploy:build` checks production configuration and runs verification.
+It builds the app without changing the database. Run it for the release
+candidate on staging and smoke-test sign-in, listening, and exam submission.
+
+Production migrations are a separate, deliberate release step. With the
+approved production environment loaded for the exact candidate,
+`npm run db:deploy` reruns the release checks before applying migrations.
+Do not wire this command into pull-request CI or a hosting build. Keep
+migrations compatible with the currently deployed app, then publish the
+verified release and run a production smoke check.
 
 ### Exam retakes
 

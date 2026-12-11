@@ -1,4 +1,5 @@
-import type { ChineseLesson } from './chinese-course';
+import type { ChineseLesson } from './chinese-course-types';
+type LessonProgressShape = { slug: string; steps: ReadonlyArray<Pick<ChineseLesson['steps'][number], 'id'>> };
 export const COURSE_PROGRESS_KEY='mandario:chinese-course:v1';
 export function courseProgressStorageKey(userId?: string | null) {
   return `${COURSE_PROGRESS_KEY}:${userId ?? "anon"}`;
@@ -11,7 +12,7 @@ export function readCourseProgress(raw:string|null):CourseProgress{
     return Object.fromEntries(Object.entries(value).filter(([,v])=>Array.isArray(v)&&v.every(x=>typeof x==='string')).map(([k,v])=>[k,[...new Set(v as string[])]]));
   }catch{return {}}
 }
-export function completedLessonSteps(lesson:ChineseLesson,progress:CourseProgress){
+export function completedLessonSteps(lesson:LessonProgressShape,progress:CourseProgress){
   return lesson.steps.filter(step=>progress[lesson.slug]?.includes(step.id)).map(step=>step.id);
 }
 export function completeLessonStep(lesson:ChineseLesson,progress:CourseProgress,stepId:string):CourseProgress{

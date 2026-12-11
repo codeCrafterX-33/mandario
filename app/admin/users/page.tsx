@@ -76,7 +76,7 @@ export default async function AdminUsersPage({
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-vermilion-600">Learner operations</p>
           <h1 className="mt-3 text-4xl font-black tracking-tight text-ink">Users</h1>
-          <p className="mt-3 max-w-xl text-sm leading-6 text-zinc-600">Review learner activity and manage full learning access or individual exam grants.</p>
+          <p className="mt-3 max-w-xl text-sm leading-6 text-zinc-600">Review learner activity and manage manual grant records. All active signed-in learners can use the library and exams. These records do not change current learner access.</p>
         </div>
         <dl className="grid grid-cols-2 gap-3">
           <div className="rounded-2xl border border-zinc-200 bg-white px-5 py-4">
@@ -102,8 +102,8 @@ export default async function AdminUsersPage({
         <label className="grid gap-2 text-xs font-bold text-zinc-600">
           Filter by access grants
           <select className={`min-h-11 rounded-xl border border-zinc-300 bg-white px-3 text-sm text-ink ${focusClass}`} defaultValue={status} name="status">
-            <option value="all">All access states</option>
-            <option value="active">Active full access</option>
+            <option value="all">All grant states</option>
+            <option value="active">Active manual library grant</option>
             <option value="individual">Individual exam grants</option>
             <option value="without-access">No active manual grants</option>
           </select>
@@ -116,7 +116,7 @@ export default async function AdminUsersPage({
           <div className="px-6 py-14 text-center">
             <UsersRound aria-hidden="true" className="mx-auto text-zinc-400" size={32} />
             <h2 className="mt-4 font-bold text-ink">No matching learners</h2>
-            <p className="mt-2 text-sm text-zinc-500">Try another name or access filter.</p>
+            <p className="mt-2 text-sm text-zinc-500">Try another name or grant filter.</p>
             <Link className={`mt-5 inline-block text-sm font-bold text-vermilion-600 ${focusClass}`} href="/admin/users" prefetch={false}>Clear filters</Link>
           </div>
         ) : (
@@ -153,7 +153,7 @@ export default async function AdminUsersPage({
                       </th>
                       <td className="px-6 py-5">
                         <div className="flex flex-wrap gap-2">
-                          {membership && <span className="rounded-full bg-jade-50 px-3 py-1 text-xs font-bold text-jade-800">Full access</span>}
+                          {membership && <span className="rounded-full bg-jade-50 px-3 py-1 text-xs font-bold text-jade-800">Manual library grant</span>}
                           {grantCount > 0 && <span className="rounded-full bg-vermilion-50 px-3 py-1 text-xs font-bold text-vermilion-700">{grantCount} exam grant{grantCount === 1 ? "" : "s"}</span>}
                           {!membership && !grantCount && <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-semibold text-zinc-600">No active manual grants</span>}
                         </div>

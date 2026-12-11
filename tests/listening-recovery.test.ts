@@ -49,8 +49,7 @@ test('completion badges query only the current version of each episode', async (
   let completionWhere: { OR: { episodeId: string; contentVersion: string }[] } | undefined;
   const { default: Page } = await esmock.strict(path.join(root, 'app/learn/hsk/listening/page.tsx'), {
     'next/link': { default: () => null },
-    '@clerk/nextjs/server': { auth: async () => ({ userId: 'learner-a' }) },
-    [path.join(root, 'lib/env-flags.ts')]: { isDatabaseConfigured: () => true, isClerkConfigured: () => true },
+    [path.join(root, 'lib/clerk-user-sync.ts')]: { getLearningProgressUserId: async () => 'learner-a' },
     [path.join(root, 'lib/prismadb.ts')]: { prismadb: { listeningAttempt: {
       findFirst: async () => null,
       findMany: async ({ where }: { where: typeof completionWhere }) => { completionWhere = where; return []; },

@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { BookOpen, Hand } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import type { ChineseLesson } from "@/lib/chinese-course";
+import type { ChineseLesson } from "@/lib/chinese-course-types";
+import type { CourseLessonPreview } from "@/lib/course-preview";
 import {
   COURSE_PROGRESS_KEY,
   CourseProgress,
@@ -80,7 +81,7 @@ export type RevisionShelfBook = Pick<ChineseLesson,
   "slug" | "number" | "unitNumber" | "title" | "chinese" | "pinyin" | "color"
 >;
 
-type ShelfBook = ChineseLesson | RevisionShelfBook;
+type ShelfBook = CourseLessonPreview | RevisionShelfBook;
 
 export function BookShelfHero({
   lessons,
@@ -186,7 +187,7 @@ export function BookShelfHero({
   const blobRefs = useRef<(SVGCircleElement | null)[]>([]);
 
   const [activeIndex, setActiveIndex] = useState(initialIndex);
-  const [detailLesson, setDetailLesson] = useState<ChineseLesson | null>(null);
+  const [detailLesson, setDetailLesson] = useState<CourseLessonPreview | null>(null);
   const [progress, setProgress] = useState<CourseProgress>({});
   const [ready, setReady] = useState(false);
   const [lowEnd, setLowEnd] = useState(false);
@@ -1182,8 +1183,8 @@ export function BookShelfHero({
                   }}
                 >
                   {detailTarget.subtitle}
-                  {detailTarget.words.length > 0
-                    ? ` You’ll master ${detailTarget.words.length} key words, ${detailTarget.steps.length} interactive activities, and ${detailTarget.questions.length} situational checks.`
+                  {detailTarget.wordCount > 0
+                    ? ` You’ll master ${detailTarget.wordCount} key words, ${detailTarget.steps.length} interactive activities, and ${detailTarget.questionCount} situational checks.`
                     : ""}
                 </p>
               </div>

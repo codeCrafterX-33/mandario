@@ -1,0 +1,5 @@
+# Personal study notes after account deletion
+
+The verified Clerk account-deletion event removes identifying profile fields and leaves a tombstone to prevent a stale session or delayed event from recreating the account. Personal study notes are linked to that tombstone, so the database cascade on hard user deletion does not currently remove note text. The active-account guard blocks both personalized progress reads and the account notes routes after deletion.
+
+Decide whether deletion should immediately erase authored notes or retain them for a defined period with a documented purpose. No automatic purge, hard account deletion, or production cleanup is enabled in this change. Once the policy is confirmed, add an idempotent, account-scoped note disposition on the verified deletion path, define retention for existing tombstones and backups separately, and test replay and writes racing with deletion. Keep the tombstone rather than hard-deleting the account, and handle records that must be retained separately from free-form notes.

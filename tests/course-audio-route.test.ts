@@ -1,0 +1,78 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { resolve } from "node:path";
+import esmock from "esmock";
+import { resolveCourseAudioUrl } from "../lib/course-audio";
+import { COURSE_AUDIO_TEXT_LIMIT, courseAudioPlaybackUrl } from "../lib/course-audio-request";
+
+const request = (path: string) => new Request(new URL(path, "https://localhost"));
+
+async function audioRoute({ configured = true, userId = "learner" } = {}) {
+  let authCalls = 0;
+  const mod = await esmock.strict(resolve("app/api/learn/audio/route.ts"), {
+    "@clerk/nextjs/server": { auth: async () => { authCalls++; return { userId }; } },
+    [resolve("lib/env-flags.ts")]: { isClerkConfigured: () => configured },
+  });
+  return { GET: mod.GET as (req: Request) => Promise<Response>, authCalls: () => authCalls };
+}
+
+test("the scoped playback URL encodes audio text, role and track", () => {
+  const path = courseAudioPlaybackUrl(" 你好！ & ", "male", "hsk-6");
+  const { pathname, searchParams } = new URL(path!, "https://localhost");
+  assert.equal(pathname, "/api/learn/audio");
+  assert.equal(searchParams.get("text"), "你好！ &");
+  assert.equal(searchParams.get("track"), "hsk-6");
+  assert.equal(searchParams.get("role"), "male");
+  assert.equal(courseAudioPlaybackUrl(" "), null);
+  assert.equal(courseAudioPlaybackUrl("大".repeat(COURSE_AUDIO_TEXT_LIMIT + 1)), null);
+});
+
+test("the audio route checks auth before returning a recording and handles unavailable auth", async () => {
+  const path = courseAudioPlaybackUrl("你好！", "male", "elementary-1")!;
+  const missing = await audioRoute({ configured: false });
+  assert.equal((await missing.GET(request(path))).status, 503);
+  assert.equal(missing.authCalls(), 0);
+
+  const signedOut = await audioRoute({ userId: "" });
+  const response = await signedOut.GET(request(path));
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("location"), null);
+});
+
+test("the audio route leaves track/voice fallback precedence and published URLs unchanged", async () => {
+  const { GET } = await audioRoute();
+  for (const { text, role, track } of [
+    { text: "你好！", role: "male", track: "elementary-1" },
+    { text: "你好！", role: "male", track: "hsk-6" },
+    { text: "你好", role: "female", track: "hsk-4" },
+  ] as const) {
+    const expected = resolveCourseAudioUrl(text, role, track);
+    assert.ok(expected, `no fixture recording for ${text}`);
+    const response = await GET(request(courseAudioPlaybackUrl(text, role, track)!));
+    assert.equal(response.status, 307);
+    assert.match(response.headers.get("cache-control") ?? "", /private, no-store/);
+    assert.equal(response.headers.get("location"), expected);
+  }
+});
+
+test("unknown recordings return 404 so playback can fall back to speech", async () => {
+  const { GET } = await audioRoute();
+  const path = courseAudioPlaybackUrl("不存在的测试句子xyz", "female", "hsk-6")!;
+  const response = await GET(request(path));
+  assert.equal(response.status, 404);
+  assert.equal(response.headers.get("location"), null);
+});
+
+test("the audio route rejects out-of-scope parameters without returning an audio URL", async () => {
+  const { GET } = await audioRoute();
+  for (const params of [
+    "",
+    "?text=你好&track=other",
+    "?text=你好&role=other",
+    `?text=${"大".repeat(COURSE_AUDIO_TEXT_LIMIT + 1)}`,
+  ]) {
+    const response = await GET(request("/api/learn/audio" + params));
+    assert.equal(response.status, 400);
+    assert.equal(response.headers.get("location"), null);
+  }
+});

@@ -6,16 +6,17 @@ import { useState } from "react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import type { ChineseLesson } from "@/lib/chinese-course-types";
 import { gradeLessonAnswer } from "@/lib/chinese-course-exercises";
-import { getHskUnitCheckpointForLesson } from "@/lib/hsk-unit-checkpoints";
 import { RubyText } from "./shared";
 
 export function Challenge({
   lesson,
   nextLesson,
+  unitCheckpoint,
   onPass,
 }: {
   lesson: ChineseLesson;
   nextLesson: ChineseLesson | null;
+  unitCheckpoint?: { slug: string; unitNumber: number } | null;
   onPass: () => void;
 }) {
   const [index, setIndex] = useState(0);
@@ -24,7 +25,6 @@ export function Challenge({
 
   const question = lesson.questions[index];
   const correct = answer !== null && gradeLessonAnswer(question, answer);
-  const unitCheckpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
 
   if (finished) {
     return (

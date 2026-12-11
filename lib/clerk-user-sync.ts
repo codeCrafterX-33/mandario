@@ -1,6 +1,7 @@
 import "server-only";
 
 import { auth, currentUser } from "@clerk/nextjs/server";
+import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { upsertClerkUserProfile } from "@/lib/user-sync";
 import { prismadb } from "@/lib/prismadb";
 
@@ -33,4 +34,11 @@ export async function syncCurrentClerkUser() {
   });
 
   return active ? clerkUser.id : null;
+}
+
+// Optional personalization uses the same active-account check as progress writes.
+// Without both services, render the non-personalized view without touching either.
+export async function getLearningProgressUserId() {
+  if (!isClerkConfigured() || !isDatabaseConfigured()) return null;
+  return syncCurrentClerkUser();
 }

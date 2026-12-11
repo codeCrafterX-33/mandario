@@ -29,7 +29,7 @@ export default async function WordBankPage() {
           <h1 className="text-4xl font-black tracking-tight sm:text-5xl">My Word Bank</h1>
           <p className="mt-4 max-w-2xl text-zinc-600">Your saved words, together in one place. Turn the cards, listen to each word, and practise recalling its pinyin.</p>
         </header>
-        {userId && !accountAvailable ? <p role="status">Your saved words are currently unavailable. Please try again later.</p> : <WordBank initialWords={words} userId={userId} />}
+        {userId && !accountAvailable ? <p role="status">Your saved words are currently unavailable. Please try again later.</p> : <WordBank key={userId ?? "guest"} initialWords={words} userId={userId} />}
       </div>
     </main>
   );

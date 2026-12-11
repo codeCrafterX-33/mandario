@@ -7,7 +7,9 @@ import hsk5AudioManifest from "@/content/course/hsk-5/audio-manifest.json";
 import hsk6AudioManifest from "@/content/course/hsk-6/audio-manifest.json";
 import { hskTrackIds, type CourseTrackId } from "./chinese-course-types";
 
-export type CourseVoiceRole = "female" | "male";
+import type { CourseVoiceRole } from "./course-audio-request";
+
+export type { CourseVoiceRole } from "./course-audio-request";
 
 const manifestsByTrack: Record<CourseTrackId, Record<string, string>> = {
   "elementary-1": elementaryAudioManifest,
@@ -33,9 +35,9 @@ export function resolveCourseAudioUrl(
     : [...hskTrackIds.slice(0, index + 1).reverse(), "elementary-1"];
   for (const id of fallbackTracks) {
     const manifest = manifestsByTrack[id];
-    if (manifest[roleKey]) return manifest[roleKey];
-    if (manifest[`female:${clean}`]) return manifest[`female:${clean}`];
-    if (manifest[clean]) return manifest[clean];
+    for (const key of [roleKey, `female:${clean}`, clean]) {
+      if (Object.hasOwn(manifest, key) && manifest[key]) return manifest[key];
+    }
   }
   return null;
 }

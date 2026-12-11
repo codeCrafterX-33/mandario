@@ -6,6 +6,7 @@ import { auth } from "@clerk/nextjs/server";
 import { ExamAttemptStatus } from "@/generated/prisma/enums";
 import { ResultsSummary } from "@/components/results/ResultsSummary";
 import { ReviewPanel } from "@/components/results/ReviewPanel";
+import { examPracticeAction } from "@/lib/exam-practice";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { storedQuestionSelect } from "@/lib/exam-questions";
@@ -38,6 +39,7 @@ export default async function ExamResultsPage({
         select: {
           slug: true,
           title: true,
+          hskLevel: true,
           questions: {
             orderBy: [{ createdAt: "asc" as const }, { id: "asc" as const }],
             select: storedQuestionSelect,
@@ -64,6 +66,7 @@ export default async function ExamResultsPage({
     attempt.exam.questions,
   );
   const review = scoreExamAttempt(questions, getAttemptAnswers(attempt.answers));
+  const nextPractice = examPracticeAction(attempt.exam.hskLevel, review.questions);
   const percentage = Number(attempt.score);
   const practicePoints = listeningReadingPracticePoints(attempt.exam.slug, review);
   const listeningReadingPractice = practicePoints !== null;
@@ -104,6 +107,19 @@ export default async function ExamResultsPage({
             practicePoints={practicePoints}
           />
         </div>
+
+        {nextPractice && (
+          <section className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-emerald-900/20 bg-[#f5f9f4] p-5 sm:p-6" aria-labelledby="exam-next-practice">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-emerald-900">Recommended practice</p>
+              <h2 id="exam-next-practice" className="mt-2 text-xl font-bold text-ink">{nextPractice.title}</h2>
+              <p className="mt-1 text-sm leading-relaxed text-zinc-700">{nextPractice.detail}</p>
+            </div>
+            <Link className="inline-flex min-h-11 items-center rounded-full bg-emerald-900 px-5 py-2 text-sm font-bold text-white hover:bg-emerald-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-900" href={nextPractice.href} prefetch={false}>
+              {nextPractice.action} →
+            </Link>
+          </section>
+        )}
 
         <Link className="mt-8 inline-flex rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${attempt.exam.slug}/start`} prefetch={false}>Retake Exam</Link>
 

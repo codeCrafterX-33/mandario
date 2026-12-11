@@ -64,7 +64,7 @@ async function saveProgress(request: Request) {
     return NextResponse.json({ synced: false }, { status: 401 });
   }
 
-  const body = (await readBoundedJson(request)) as
+  const body = (await readBoundedJson(request)) as (
     | { type: "visit"; lessonSlug?: unknown }
     | { type: "step"; lessonSlug?: unknown; stepId?: unknown }
     | { type: "merge"; progress?: unknown }
@@ -73,10 +73,14 @@ async function saveProgress(request: Request) {
         action?: unknown;
         word?: { hanzi?: unknown; pinyin?: unknown; meaning?: unknown };
       }
-    | null;
+    ) & { expectedUserId?: unknown } | null;
 
   if (!body || typeof body !== "object") {
     return NextResponse.json({ error: "Invalid payload." }, { status: 400 });
+  }
+
+  if (body.expectedUserId !== undefined && body.expectedUserId !== userId) {
+    return NextResponse.json({ error: "Sign in to the original account to sync this change." }, { status: 409 });
   }
 
   if (body.type === "visit") {

@@ -1,7 +1,7 @@
 import Link from 'next/link';
-import { auth } from '@clerk/nextjs/server';
-import { isClerkConfigured, isDatabaseConfigured } from '@/lib/env-flags';
-import { prismadb } from '@/lib/prismadb';
+import { getLearningProgressUserId } from '@/lib/clerk-user-sync';
+import { loadStudyNextProgress } from '@/lib/study-next-progress';
+import { chooseStudyAction } from '@/lib/study-next-action';
 import { findCourseResume } from '@/lib/course-resume';
 import { ContinueLearning } from '@/components/learn/ContinueLearning';
 import {
@@ -12,6 +12,7 @@ import {
   isCourseTrackId,
   resolveCourseTrack,
 } from '@/lib/chinese-course';
+import { summarizeCourseLesson, summarizeCourseTrack } from '@/lib/course-preview';
 import { BookShelfHero } from '@/components/learn/BookShelfHero';
 import { CourseLibraryLanding } from '@/components/learn/CourseLibraryLanding';
 import { CourseRoadmap } from '@/components/learn/CourseRoadmap';
@@ -31,14 +32,28 @@ export default async function LearnPage({
   searchParams: Promise<{ track?: string; unit?: string }>;
 }) {
   const { track: requestedTrack, unit: requestedUnit } = await searchParams;
-  const { userId } = isClerkConfigured() ? await auth() : { userId: null };
-  const rows = userId && isDatabaseConfigured() ? await prismadb.courseLessonProgress.findMany({
-    where: { userId }, select: { lessonSlug: true, completedSteps: true, updatedAt: true },
-    orderBy: [{ updatedAt: 'desc' }, { lessonSlug: 'asc' }],
-  }) : [];
+  const userId = await getLearningProgressUserId();
+  const trackId = isCourseTrackId(requestedTrack) ? requestedTrack : undefined;
+  const tracks = trackId ? [trackId] : requestedTrack === 'hsk' ? [...hskTrackIds] : undefined;
+  const { lessons: rows, listening, vocabulary } = userId
+    ? await loadStudyNextProgress(userId, tracks)
+    : { lessons: [], listening: null, vocabulary: null };
   const savedProgress = Object.fromEntries(rows.map(row => [row.lessonSlug, row.completedSteps]));
-  const resumeFor = (tracks?: string[]) => findCourseResume(rows, allCourseLessons, courseTrackList, tracks);
-
+  const resume = findCourseResume(rows, allCourseLessons, courseTrackList, tracks);
+  const lastVisit = rows.find(row => row.lessonSlug === resume?.lastLessonSlug);
+  const startingTrack = courseTracks[trackId ?? (requestedTrack === 'hsk' ? 'hsk-1' : 'elementary-1')];
+  const firstLesson = startingTrack.lessons[0];
+  const nextAction = chooseStudyAction({
+    lesson: resume && lastVisit ? { resume, updatedAt: lastVisit.updatedAt } : null,
+    listening,
+    vocabulary,
+    firstLesson: {
+      title: firstLesson.title,
+      detail: `${startingTrack.title} · Lesson ${firstLesson.number}`,
+      href: `/learn/${firstLesson.slug}`,
+      action: 'Start lesson',
+    },
+  });
 
   if (requestedTrack === 'hsk') {
     const volumes = hskTrackIds.map(id => {
@@ -49,15 +64,24 @@ export default async function LearnPage({
         total: units.reduce((count, unit) => count + unit.lessons.length, 0),
       };
     });
-    return <HskLevelsLanding resume={resumeFor([...hskTrackIds])} volumes={volumes} />;
+    return <HskLevelsLanding resume={resume} nextAction={nextAction} volumes={volumes} />;
   }
 
   if (!isCourseTrackId(requestedTrack)) {
-    return <CourseLibraryLanding resume={resumeFor()} tracks={courseTrackList.filter((track) => track.id === 'elementary-1' || track.id === 'hsk-1')} />;
+    const hskTracks = hskTrackIds.map(id => summarizeCourseTrack(courseTracks[id]));
+    return <CourseLibraryLanding
+      nextAction={nextAction}
+      tracks={[courseTracks['elementary-1'], courseTracks['hsk-1']].map(summarizeCourseTrack)}
+      hsk={{
+        levelCount: hskTracks.length,
+        readyLessons: hskTracks.reduce((sum, track) => sum + track.readyLessons, 0),
+        totalLessons: hskTracks.reduce((sum, track) => sum + track.totalLessons, 0),
+      }}
+    />;
   }
 
   const activeTrack = resolveCourseTrack(requestedTrack);
-  const resume = resumeFor([activeTrack.id]);
+  const lessonPreviews = activeTrack.lessons.map(summarizeCourseLesson);
   const isHsk = activeTrack.id !== 'elementary-1';
   const parsedUnit = requestedUnit ? Number.parseInt(requestedUnit, 10) : Number.NaN;
   const initialUnit =
@@ -90,11 +114,11 @@ export default async function LearnPage({
         </div>
       </div>
 
-      <ContinueLearning resume={resume} />
+      <ContinueLearning nextAction={nextAction} />
       <BookShelfHero
         lastStudiedSlug={resume?.lastLessonSlug} initialProgress={savedProgress}
         key={`shelf-${activeTrack.id}`}
-        lessons={activeTrack.lessons}
+        lessons={lessonPreviews}
         topBadge={activeTrack.badge}
         brandZh={activeTrack.chineseTitle}
       />
@@ -104,7 +128,8 @@ export default async function LearnPage({
           <CourseRoadmap
             key={`roadmap-${activeTrack.id}-${initialUnit ?? 'all'}`}
             units={activeTrack.units}
-            lessons={activeTrack.lessons}
+            lessons={lessonPreviews.map(({ slug, number, title, steps }) => ({ slug, number, title, steps }))}
+            accountUserId={userId}
             trackId={activeTrack.id}
             initialUnit={initialUnit}
             syllabusEyebrow={activeTrack.syllabusEyebrow}

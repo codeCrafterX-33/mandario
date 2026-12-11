@@ -1,3 +1,5 @@
+import type { ListeningEpisode } from "@/lib/listening-curriculum";
+
 const illustrations: Readonly<Record<string, string>> = {
   'hsk1-cafe': 'hsk-1-coffee-poster',
   'hsk1-cafe-order': 'course/hsk-2/coffee',
@@ -63,8 +65,11 @@ const illustrations: Readonly<Record<string, string>> = {
   'hsk4-20-at-the-gate': 'listening/hsk4-20-at-the-gate',
 };
 
-export function listeningHeaderImage(episodeId: string) {
-  const illustration = illustrations[episodeId];
+export function listeningHeaderImage({ id, trackId }: ListeningEpisode, lessonNumber?: number) {
+  if (lessonNumber && (trackId === 'hsk-5' || trackId === 'hsk-6')) {
+    return `/images/mandario/revision/${trackId}/${String(lessonNumber).padStart(2, '0')}.webp`;
+  }
+  const illustration = illustrations[id];
   return illustration ? `/images/mandario/${illustration}.webp` : undefined;
 }
 

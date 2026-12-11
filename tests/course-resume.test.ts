@@ -38,13 +38,20 @@ test('opening a lesson with zero stamps still creates a direct resume link', () 
   assert.equal(resume.href, `/learn/${first.slug}?activity=${encodeURIComponent(first.steps[0].id)}`);
 });
 
-test('the bookshelf keeps its study-bookmark card visible before any stamps exist', async () => {
+test('the bookshelf shows a single start action before any progress exists', async () => {
   const React = await import('react');
   Object.assign(globalThis, { React });
   const { renderToStaticMarkup } = await import('react-dom/server');
   const { ContinueLearning } = await import('../components/learn/ContinueLearning');
-  const html = renderToStaticMarkup(React.createElement(ContinueLearning, { resume: null, dark: true }));
-  assert.match(html, /aria-label="Continue learning"/);
-  assert.match(html, /Your study bookmark/);
-  assert.match(html, /Open a lesson to save your place/);
+  const nextAction = {
+    title: first.title,
+    detail: 'HSK 2 · Lesson 1',
+    href: `/learn/${first.slug}`,
+    action: 'Start lesson',
+  };
+  const html = renderToStaticMarkup(React.createElement(ContinueLearning, { nextAction, dark: true }));
+  assert.match(html, /Continue Learning/);
+  assert.match(html, /Start lesson/);
+  assert.ok(html.includes(`href="${nextAction.href}"`));
+  assert.equal(html.match(/<a /g)?.length, 1);
 });

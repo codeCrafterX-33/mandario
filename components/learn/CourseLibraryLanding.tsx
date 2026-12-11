@@ -1,16 +1,20 @@
 "use client";
 
 import Link from "next/link";
-import type { CourseResume } from "@/lib/course-resume";
+import type { StudyAction } from "@/lib/study-next-action";
 import { ContinueLearning } from "./ContinueLearning";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Headphones } from "lucide-react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
-import { CourseTrack } from "@/lib/chinese-course";
+import type { CourseTrackPreview } from "@/lib/course-preview";
 import "./course-library.css";
 
-export function CourseLibraryLanding({ tracks, resume = null }: { tracks: CourseTrack[]; resume?: CourseResume | null }) {
+export function CourseLibraryLanding({ tracks, hsk, nextAction }: {
+  tracks: CourseTrackPreview[];
+  hsk: { readyLessons: number; totalLessons: number; levelCount: number };
+  nextAction: StudyAction;
+}) {
   const router = useRouter();
   const [opening, setOpening] = useState<string | null>(null);
   const navigationTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -21,7 +25,7 @@ export function CourseLibraryLanding({ tracks, resume = null }: { tracks: Course
   return (
     <main className="lib-stage">
       <div className="lib-wrap">
-        <ContinueLearning resume={resume} />
+        <ContinueLearning nextAction={nextAction} />
         <header className="lib-header">
           <p className="lib-eyebrow">MANDARIO STUDY LIBRARY</p>
           <h1>Choose your Mandarin bookshelf</h1>
@@ -34,21 +38,15 @@ export function CourseLibraryLanding({ tracks, resume = null }: { tracks: Course
         <div className="lib-grid">
           {tracks.map((track) => {
             const isHsk = track.id === "hsk-1";
-            const totalLessons = track.units.reduce(
-              (sum, unit) => sum + unit.lessons.length,
-              0,
-            );
-            const readyLessons = track.lessons.length;
+            const { readyLessons, totalLessons } = isHsk ? hsk : track;
 
             const href = isHsk ? "/learn?track=hsk" : `/learn?track=${track.id}`;
             const displayTitle = isHsk ? "Mandario HSK" : track.title;
             const displayZh = isHsk ? "实用汉语 · HSK 1–6" : track.chineseTitle;
             const displayBadge = isHsk ? "MANDARIO HSK SERIES · NEW" : track.badge;
-            const displayPill = isHsk
-              ? "HSK 1–4 complete"
-              : `${readyLessons} of ${totalLessons} lessons ready`;
+            const displayPill = `${readyLessons} of ${totalLessons} lessons ready`;
             const displayDesc = isHsk
-              ? "Six-level HSK 1–6 proficiency pathway. Study HSK 1–3 with 12 lessons per level, then explore all 20 lessons in HSK 4."
+              ? "Build your Mandarin from HSK 1 to HSK 6 with structured lessons, vocabulary, and listening practice."
               : track.subtitle;
             const ctaLabel = isHsk
               ? "Browse HSK 1–6 levels →"
@@ -98,9 +96,9 @@ export function CourseLibraryLanding({ tracks, resume = null }: { tracks: Course
                       </div>
 
                       <div className="lib-book-foot">
-                        <span>{isHsk ? "6 LEVELS" : `${track.units.length} UNITS`}</span>
+                        <span>{isHsk ? `${hsk.levelCount} LEVELS` : `${track.unitCount} UNITS`}</span>
                         <span>
-                          {isHsk ? "HSK 1–4" : `${readyLessons} / ${totalLessons} LIVE`}
+                          {`${readyLessons} / ${totalLessons} LIVE`}
                         </span>
                       </div>
                     </div>
@@ -126,7 +124,7 @@ export function CourseLibraryLanding({ tracks, resume = null }: { tracks: Course
             <Headphones size={22} />
           </span>
           <div className="lib-listening-copy">
-            <span className="lib-listening-eyebrow">HSK 1–4</span>
+            <span className="lib-listening-eyebrow">HSK 1–6</span>
             <strong>HSK Listening Lab</strong>
             <p>
               Practise real-world Mandarin conversations with comprehension checks, line-by-line replays, and Speaking Studio role-play.

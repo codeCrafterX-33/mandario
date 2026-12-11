@@ -193,8 +193,17 @@ export const hsk4Lessons: ChineseLesson[] = ([hsk4Lesson01, hsk4Lesson02, hsk4Le
   })
   .sort((a, b) => a.number - b.number);
 
-export const hsk5Lessons: ChineseLesson[] = hsk5LessonData;
-export const hsk6Lessons: ChineseLesson[] = hsk6LessonData;
+function withAdvancedListening(lessons: ChineseLesson[], trackId: "hsk-5" | "hsk-6") {
+  return lessons.map(lesson => {
+    const episodes = readyListeningEpisodes.filter(episode =>
+      episode.trackId === trackId && episode.prerequisite === lesson.slug,
+    );
+    return episodes.length ? { ...lesson, listening: episodes[0], listeningEpisodes: episodes } : lesson;
+  });
+}
+
+export const hsk5Lessons = withAdvancedListening(hsk5LessonData, "hsk-5");
+export const hsk6Lessons = withAdvancedListening(hsk6LessonData, "hsk-6");
 
 export const courseTracks: Record<CourseTrackId, CourseTrack> = {
   'hsk-5': {

@@ -7,6 +7,7 @@ type AudioPromptPlayerProps = {
   audioUrl: string | null;
   speechText: string;
   label?: string;
+  preload?: "none";
 };
 
 export function stopAudioElement(audioElement: HTMLAudioElement | null): void {
@@ -38,7 +39,7 @@ function pickBestChineseVoice(): SpeechSynthesisVoice | null {
   return [...zhVoices].sort((a, b) => scoreVoice(b) - scoreVoice(a))[0] ?? null;
 }
 
-export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track" }: AudioPromptPlayerProps) {
+export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track", preload }: AudioPromptPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackTokenRef = useRef(0);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -152,6 +153,7 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
           onEnded={() => setIsPlaying(false)}
           onError={() => setIsPlaying(false)}
           onPause={() => setIsPlaying(false)}
+          preload={preload}
           ref={audioRef}
           src={resolvedSrc}
         />

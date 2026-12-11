@@ -6,6 +6,9 @@ import { listeningEpisodes } from '../lib/listening-curriculum';
 import hsk1 from '../content/course/hsk-1/audio-manifest.json';
 import hsk2 from '../content/course/hsk-2/audio-manifest.json';
 import hsk4 from '../content/course/hsk-4/audio-manifest.json';
+import hsk5 from '../content/course/hsk-5/audio-manifest.json';
+import hsk6 from '../content/course/hsk-6/audio-manifest.json';
+import { courseTracks } from '../lib/chinese-course';
 import hsk3 from '../content/course/hsk-3/audio-manifest.json';
 
 test('cuts later in a recording remain audible after their fades', {
@@ -39,7 +42,7 @@ test('splitting rejects incomplete or invalid timestamps before cutting audio', 
 test('every listening episode maps its spoken turns to unique hosted clips and retains its full recording', () => {
   const manifests: Record<string, Record<string, string>> = { 'hsk-1': hsk1, 'hsk-2': hsk2, 'hsk-3': hsk3, 'hsk-4': hsk4 };
   const keys = new Set<string>();
-  for (const episode of listeningEpisodes) {
+  for (const episode of listeningEpisodes.filter(item => item.trackId in manifests)) {
     const urls = manifests[episode.trackId];
     assert.equal(episode.lineAudioKeys.length, episode.lines.length);
     assert.match(urls[episode.audioKey], /^https:\/\/res\.cloudinary\.com\//);
@@ -52,5 +55,42 @@ test('every listening episode maps its spoken turns to unique hosted clips and r
   }
   assert.equal(listeningEpisodes.filter(item => item.trackId === 'hsk-1').length, 13);
   assert.equal(listeningEpisodes.filter(item => item.trackId === 'hsk-1').reduce((sum, item) => sum + item.lines.length, 0), 112);
-  assert.equal(keys.size, listeningEpisodes.reduce((sum, item) => sum + item.lines.length, 0));
+  assert.equal(keys.size, listeningEpisodes.filter(item => item.trackId in manifests).reduce((sum, item) => sum + item.lines.length, 0));
 });
+
+for (const [track, manifest, count] of [['hsk-5', hsk5, 36], ['hsk-6', hsk6, 40]] as const) {
+  test(`${track} has one hosted Listening Lab episode with four evidence questions per lesson`, () => {
+    const lessons = courseTracks[track].lessons;
+    const episodes = listeningEpisodes.filter(episode => episode.trackId === track);
+    const audio: Record<string, string> = manifest;
+    assert.equal(episodes.length, count);
+    assert.deepEqual(episodes.map(episode => episode.prerequisite), lessons.map(lesson => lesson.slug));
+    assert.equal(new Set(episodes.map(episode => audio[episode.audioKey])).size, count);
+    for (const [index, episode] of episodes.entries()) {
+      const lesson = lessons[index];
+      assert.equal(lesson.listening?.id, episode.id);
+      assert.equal(episode.questions.length, 4);
+      assert.equal(new Set(episode.questions.map(question => question.prompt)).size, 4);
+      assert.ok(new Set(episode.questions.map(question => question.answer)).size > 1);
+      for (const question of episode.questions) {
+        assert.ok(episode.lines[question.line], episode.id);
+        assert.ok(question.cue);
+        assert.equal(new Set(question.options).size, 3);
+        assert.ok(question.options[question.answer]);
+      }
+      assert.equal(episode.starts.length, episode.lines.length);
+      assert.equal(episode.starts[0], 0);
+      assert.ok(episode.starts.every((start, i) => Number.isFinite(start) && (i === 0 || start > episode.starts[i - 1])));
+      assert.ok(episode.targetSeconds! > episode.starts.at(-1)!);
+      assert.match(audio[episode.audioKey], new RegExp(`^https://res\\.cloudinary\\.com/.+/mandario/listening/${track}/`));
+      const expectedKeys = lesson.texts!.flatMap(block => block.lines.map((line, i) =>
+        (i % 2 ? 'male:' : 'female:') + line.chinese.trim(),
+      ));
+      assert.deepEqual(episode.lineAudioKeys, expectedKeys);
+      for (const key of expectedKeys) {
+        assert.match(audio[key], new RegExp(`^https://res\\.cloudinary\\.com/.+/mandario/course-audio/${track}/`));
+        assert.notEqual(audio[key], audio[episode.audioKey]);
+      }
+    }
+  });
+}

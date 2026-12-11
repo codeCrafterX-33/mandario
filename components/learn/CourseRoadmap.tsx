@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { useCourseSave } from "./useCourseSave";
-import { useEffect, useState } from "react";
-import { ChineseLesson, CourseTrackId, CourseUnit } from "@/lib/chinese-course";
+import { useEffect, useRef, useState } from "react";
+import type { CourseTrackId, CourseUnit } from "@/lib/chinese-course-types";
+import type { CourseRoadmapLesson } from "@/lib/course-preview";
 import {
   courseProgressStorageKey,
   CourseProgress,
@@ -15,8 +16,8 @@ import {
   savedWordsStorageKey,
   SavedWordEntry,
   readSavedWords,
-  toggleSavedWord,
 } from "@/lib/chinese-tones";
+import { applyCourseWordWrites, type CourseWordWrite } from "@/lib/course-word-outbox";
 import { SavedWordsDeck } from "./SavedWordsDeck";
 
 type PhaseFilter = {
@@ -38,13 +39,15 @@ export function CourseRoadmap({
   lessons,
   trackId = "elementary-1",
   initialUnit,
+  accountUserId,
   syllabusEyebrow = "30-LESSON ELEMENTARY SYLLABUS",
   syllabusHeading = "Table of Contents · Six Units",
 }: {
   units: CourseUnit[];
-  lessons: ChineseLesson[];
+  lessons: CourseRoadmapLesson[];
   trackId?: CourseTrackId;
   initialUnit?: number;
+  accountUserId: string | null;
   syllabusEyebrow?: string;
   syllabusHeading?: string;
 }) {
@@ -75,24 +78,26 @@ export function CourseRoadmap({
         ? "all"
         : "phase-1";
   const [activePhase, setActivePhase] = useState<string>(defaultPhase);
-  const { save, saveState, retrySave } = useCourseSave();
-  const [storageUserId, setStorageUserId] = useState<string | null>(null);
+  const { save, saveState, retrySave, pendingWords, wordStorageError } = useCourseSave(accountUserId);
+  const removedWhileLoading = useRef(new Map<string, CourseWordWrite>());
 
   useEffect(() => {
     let cancelled = false;
     let local: CourseProgress = {};
-    let localWords: SavedWordEntry[] = [];
+    const wordsBeforeLoad = pendingWords();
+    removedWhileLoading.current.clear();
     try {
-      local = readCourseProgress(localStorage.getItem(courseProgressStorageKey()));
+      local = readCourseProgress(localStorage.getItem(courseProgressStorageKey(accountUserId)));
       setProgress(local);
-      localWords = readSavedWords(localStorage.getItem(savedWordsStorageKey()));
-      setSavedWords(localWords);
+      const localWords = readSavedWords(localStorage.getItem(savedWordsStorageKey(accountUserId)));
+      setSavedWords(applyCourseWordWrites(localWords, wordsBeforeLoad));
     } catch {
       setProgress({});
       setSavedWords([]);
     }
     setReady(true);
 
+    if (!accountUserId) return;
     void fetch("/api/learn/progress")
       .then((res) => (res.ok ? res.json() : null))
       .then(
@@ -104,12 +109,10 @@ export function CourseRoadmap({
             savedWords?: SavedWordEntry[];
           } | null,
         ) => {
-          if (cancelled || !data?.authenticated) return;
-          setStorageUserId(data.userId ?? null);
-          const progressKey = courseProgressStorageKey(data.userId);
-          const wordsKey = savedWordsStorageKey(data.userId);
+          if (cancelled || !data?.authenticated || data.userId !== accountUserId) return;
+          const progressKey = courseProgressStorageKey(accountUserId);
+          const wordsKey = savedWordsStorageKey(accountUserId);
           local = readCourseProgress(localStorage.getItem(progressKey));
-          localWords = readSavedWords(localStorage.getItem(wordsKey));
           if (data.progress) {
             const merged = mergeCourseProgress(data.progress, local);
             setProgress(merged);
@@ -123,10 +126,10 @@ export function CourseRoadmap({
             }
           }
           if (Array.isArray(data.savedWords)) {
-            const byHanzi = new Map<string, SavedWordEntry>();
-            for (const w of data.savedWords) byHanzi.set(w.hanzi, w);
-            // The account list is authoritative, including removals on other devices.
-            const mergedWords = Array.from(byHanzi.values());
+            const mergedWords = applyCourseWordWrites(data.savedWords, [
+              ...wordsBeforeLoad, ...pendingWords(), ...removedWhileLoading.current.values(),
+            ]);
+            removedWhileLoading.current.clear();
             setSavedWords(mergedWords);
             try {
               localStorage.setItem(wordsKey, JSON.stringify(mergedWords));
@@ -141,17 +144,19 @@ export function CourseRoadmap({
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [accountUserId, pendingWords, save]);
 
   const handleRemoveSavedWord = (word: SavedWordEntry) => {
-    const next = toggleSavedWord(savedWords, word);
+    const write: CourseWordWrite = { type: "word", action: "remove", word };
+    const next = applyCourseWordWrites(savedWords, [write]);
     setSavedWords(next);
+    removedWhileLoading.current.set(word.hanzi, write);
+    if (accountUserId) save(write);
     try {
-      localStorage.setItem(savedWordsStorageKey(storageUserId), JSON.stringify(next));
+      localStorage.setItem(savedWordsStorageKey(accountUserId), JSON.stringify(next));
     } catch {
       // Ignore storage error
     }
-    save({ type: "word", action: "remove", word });
   };
 
   const totalStamps = lessons.reduce(
@@ -192,6 +197,7 @@ export function CourseRoadmap({
 
   return (
     <>
+      {wordStorageError && <p role="alert">Browser storage is unavailable for pending Word Bank changes. Keep this page open until your changes sync.</p>}
       {saveState === "error" && <p role="alert">Your changes could not be saved. Keep this page open. <button type="button" onClick={retrySave}>Retry saving</button></p>}
       {saveState === "saving" && <p role="status">Saving changes…</p>}
       {ready && earnedStamps > 0 && resumeLesson && (

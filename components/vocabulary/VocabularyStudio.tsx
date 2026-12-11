@@ -250,40 +250,85 @@ export function VocabularyStudio({
     [stopAudio],
   );
 
-  const [progressSaveState, setProgressSaveState] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
-  const progressQueue = useRef(Promise.resolve());
-  const progressSaveFailed = useRef(false);
+  const [progressSaveState, setProgressSaveState] = useState<'idle' | 'saving' | 'saved' | 'error' | 'recovered'>('idle');
+  type PendingReview = { vocabularyId: string; correct: boolean; mayHaveReachedServer: boolean };
+  const pendingReview = useRef<PendingReview | null>(null);
+  const progressBusy = useRef(false);
+  const progressBlocked = progressSaveState === 'saving' || progressSaveState === 'error';
   useEffect(() => {
-    if (progressSaveState !== 'saving') return;
+    if (!progressBlocked) return;
     const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ''; };
     window.addEventListener('beforeunload', warn);
     return () => window.removeEventListener('beforeunload', warn);
-  }, [progressSaveState]);
-  const recordProgress = (vocabularyId: string, correct: boolean) => {
-    if (!isSignedIn) {
-      setMastery(prev => ({ ...prev, [vocabularyId]: correct ? Math.min((prev[vocabularyId] ?? 0) + 1, 5) : 0 }));
+  }, [progressBlocked]);
+
+  async function sendReview(review: PendingReview) {
+    if (progressBusy.current) return;
+    if (navigator.onLine === false) {
+      setProgressSaveState('error');
       return;
     }
-    // Preserve answer order; use the server's confirmed mastery rather than guessing locally.
-    progressQueue.current = progressQueue.current.then(async () => {
-      if (progressSaveFailed.current) return;
-      setProgressSaveState('saving');
-      try {
-        const response = await fetch("/api/vocabulary/progress", {
-          method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ vocabularyId, correct }), keepalive: true,
-        });
-        const body = await response.json();
-        if (!response.ok || !Number.isInteger(body.progress?.masteryLevel)) throw new Error('Save failed');
-        setMastery(prev => ({ ...prev, [vocabularyId]: body.progress.masteryLevel }));
-        setProgressSaveState('saved');
-      } catch {
-        // An interrupted response may already have committed. Never replay a counter increment.
-        progressSaveFailed.current = true;
-        setProgressSaveState('error');
-      }
-    });
-  };
+    progressBusy.current = true;
+    setProgressSaveState('saving');
+    try {
+      // Once fetch starts, even a failed response cannot tell us if the server committed.
+      review.mayHaveReachedServer = true;
+      const response = await fetch("/api/vocabulary/progress", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ vocabularyId: review.vocabularyId, correct: review.correct }), keepalive: true,
+      });
+      const body = await response.json();
+      if (!response.ok || !Number.isInteger(body.progress?.masteryLevel)) throw new Error('Save failed');
+      setMastery(prev => ({ ...prev, [review.vocabularyId]: body.progress.masteryLevel }));
+      pendingReview.current = null;
+      setProgressSaveState('saved');
+    } catch {
+      setProgressSaveState('error');
+    } finally {
+      progressBusy.current = false;
+    }
+  }
+
+  function recordProgress(vocabularyId: string, correct: boolean) {
+    if (pendingReview.current || progressBusy.current) return false;
+    if (!isSignedIn) {
+      setMastery(prev => ({ ...prev, [vocabularyId]: correct ? Math.min((prev[vocabularyId] ?? 0) + 1, 5) : 0 }));
+      return true;
+    }
+    const review = { vocabularyId, correct, mayHaveReachedServer: false };
+    pendingReview.current = review;
+    void sendReview(review);
+    return true;
+  }
+
+  async function recoverProgress() {
+    const review = pendingReview.current;
+    if (!review || progressBusy.current) return;
+    if (!review.mayHaveReachedServer) {
+      await sendReview(review);
+      return;
+    }
+    progressBusy.current = true;
+    setProgressSaveState('saving');
+    try {
+      const params = new URLSearchParams({ vocabularyId: review.vocabularyId });
+      const response = await fetch(`/api/vocabulary/progress?${params}`, { cache: "no-store" });
+      const body = await response.json();
+      if (!response.ok || (body.masteryLevel !== null && !Number.isInteger(body.masteryLevel))) throw new Error('Check failed');
+      setMastery(prev => {
+        if (body.masteryLevel !== null) return { ...prev, [review.vocabularyId]: body.masteryLevel };
+        const next = { ...prev };
+        delete next[review.vocabularyId];
+        return next;
+      });
+      pendingReview.current = null;
+      setProgressSaveState('recovered');
+    } catch {
+      setProgressSaveState('error');
+    } finally {
+      progressBusy.current = false;
+    }
+  }
 
   const trackLevel = selectedTrack.startsWith("hsk-") ? Number(selectedTrack.slice(4)) : undefined;
   const displayedLevel = selectedTrack === "elementary-1" ? selectedTrack : String(trackLevel ?? selectedLevel);
@@ -311,7 +356,13 @@ export function VocabularyStudio({
     <section className="mt-10 space-y-8">
       {progressSaveState === 'saving' && <p role="status">Saving vocabulary progress…</p>}
       {progressSaveState === 'saved' && <p role="status">Vocabulary progress saved to your account.</p>}
-      {progressSaveState === 'error' && <p role="alert">We could not confirm your latest vocabulary progress. Further answers will not be saved until you reload. <button type="button" onClick={() => window.location.reload()}>Reload saved progress</button></p>}
+      {progressSaveState === 'recovered' && <p role="status">Saved progress checked. The previous answer may not have been recorded. You can continue now.</p>}
+      {progressSaveState === 'error' && <p role="alert">
+        {pendingReview.current?.mayHaveReachedServer ? "We couldn’t confirm your last answer. Check saved progress before continuing." : "You’re offline. Reconnect to save your answer."}{" "}
+        <button type="button" className="font-semibold underline" onClick={() => void recoverProgress()}>
+          {pendingReview.current?.mayHaveReachedServer ? "Check saved progress" : "Retry saving answer"}
+        </button>
+      </p>}
       {(isSignedIn || savedHanzi) && (
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           {savedHanzi && (
@@ -533,9 +584,9 @@ export function VocabularyStudio({
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-4">
               <button
                 className="rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-zinc-700 transition hover:bg-zinc-100"
-                disabled={progressSaveState === 'saving' || progressSaveState === 'error'}
+                disabled={progressBlocked}
                 onClick={() => {
-                  void recordProgress(currentCard.id, false);
+                  if (!recordProgress(currentCard.id, false)) return;
                   setIsFlipped(false);
                   setCardIndex((prev) => (prev + 1) % filtered.length);
                 }}
@@ -545,9 +596,9 @@ export function VocabularyStudio({
               </button>
               <button
                 className="inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
-                disabled={progressSaveState === 'saving' || progressSaveState === 'error'}
+                disabled={progressBlocked}
                 onClick={() => {
-                  void recordProgress(currentCard.id, true);
+                  if (!recordProgress(currentCard.id, true)) return;
                   setIsFlipped(false);
                   setCardIndex((prev) => (prev + 1) % filtered.length);
                 }}
@@ -680,11 +731,10 @@ export function VocabularyStudio({
                           ? "border-orange-400 bg-orange-500/20 text-orange-100"
                           : "border-white/15 bg-white/10 text-white hover:bg-white/20"
                     }`}
-                    disabled={selectedQuizAnswer !== null || progressSaveState === 'saving' || progressSaveState === 'error'}
+                    disabled={selectedQuizAnswer !== null || progressBlocked}
                     key={option}
                     onClick={() => {
-                      setQuizSelection({ promptId: quizPrompt.id, option });
-                      void recordProgress(quizPrompt.id, isCorrect);
+                      if (recordProgress(quizPrompt.id, isCorrect)) setQuizSelection({ promptId: quizPrompt.id, option });
                     }}
                     type="button"
                   >
@@ -716,7 +766,9 @@ export function VocabularyStudio({
               </div>
               <button
                 className="rounded-full px-6 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
+                disabled={progressBlocked}
                 onClick={() => {
+                  if (pendingReview.current || progressBusy.current) return;
                   setQuizSelection(null);
                   setQuizIndex((prev) => (prev + 1) % filtered.length);
                   setQuizRound(round => round + 1);

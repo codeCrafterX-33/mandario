@@ -1,13 +1,14 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { auth } from '@clerk/nextjs/server';
-import { listeningEpisodes } from '@/lib/listening-curriculum';
+import { getLearningProgressUserId } from '@/lib/clerk-user-sync';
+import { listeningEpisodes, listeningEpisodeHref } from '@/lib/listening-curriculum';
 import { listeningContentVersion } from '@/lib/listening-progress';
-import { isDatabaseConfigured, isClerkConfigured } from '@/lib/env-flags';
 import { prismadb } from '@/lib/prismadb';
 import hsk1AudioManifest from '@/content/course/hsk-1/audio-manifest.json';
 import hsk2AudioManifest from '@/content/course/hsk-2/audio-manifest.json';
 import hsk4AudioManifest from '@/content/course/hsk-4/audio-manifest.json';
+import hsk5AudioManifest from '@/content/course/hsk-5/audio-manifest.json';
+import hsk6AudioManifest from '@/content/course/hsk-6/audio-manifest.json';
 import hsk3AudioManifest from '@/content/course/hsk-3/audio-manifest.json';
 import { allCourseLessons, findChineseLesson } from '@/lib/chinese-course';
 import type { ListeningMeta, AssistanceMeta, SpeakingMeta } from '@/lib/listening-measurement';
@@ -24,7 +25,7 @@ export default async function ListeningPage({ searchParams }: {
   searchParams: Promise<{ episode?: string; track?: string }>;
 }) {
   const query = await searchParams;
-  const manifests = { 'hsk-1': hsk1AudioManifest, 'hsk-2': hsk2AudioManifest, 'hsk-3': hsk3AudioManifest, 'hsk-4': hsk4AudioManifest };
+  const manifests = { 'hsk-1': hsk1AudioManifest, 'hsk-2': hsk2AudioManifest, 'hsk-3': hsk3AudioManifest, 'hsk-4': hsk4AudioManifest, 'hsk-5': hsk5AudioManifest, 'hsk-6': hsk6AudioManifest };
   const availableTracks = (Object.keys(manifests) as Array<keyof typeof manifests>).filter(track =>
     listeningEpisodes.some(episode => episode.trackId === track),
   );
@@ -33,19 +34,20 @@ export default async function ListeningPage({ searchParams }: {
   const episode = episodes[Number(query.episode ?? 1) - 1] ?? episodes[0];
   if (!episode) notFound();
   const levelLabel = 'HSK ' + trackId.slice(-1);
-  const headerImage = listeningHeaderImage(episode.id);
+  const lesson = episode.prerequisite ? findChineseLesson(episode.prerequisite) : undefined;
+  const headerImage = listeningHeaderImage(episode, lesson?.number);
   const manifest: Record<string, string> = manifests[trackId];
   const contentVersion = listeningContentVersion(episode);
-  const { userId } = isClerkConfigured() ? await auth() : { userId: null };
-  const canSave = Boolean(userId && isDatabaseConfigured());
-  const initialAttempt = canSave ? await prismadb.listeningAttempt.findFirst({
-    where: { userId: userId!, episodeId: episode.id, contentVersion },
+  const userId = await getLearningProgressUserId();
+  const canSave = Boolean(userId);
+  const initialAttempt = userId ? await prismadb.listeningAttempt.findFirst({
+    where: { userId, episodeId: episode.id, contentVersion },
     orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
     select: { id: true, firstAnswers: true, nextQuestion: true, measurementVersion: true, independentScore: true, listeningMeta: true, assistanceMeta: true, speakingMeta: true },
   }) : null;
-  const prior = canSave ? await prismadb.listeningAttempt.findFirst({ where: { userId: userId!, episodeId: episode.id }, select: { id: true } }) : null;
-  const completedAttempts = canSave ? await prismadb.listeningAttempt.findMany({
-    where: { userId: userId!, OR: episodes.map(item => ({ episodeId: item.id, contentVersion: listeningContentVersion(item) })), completedAt: { not: null } },
+  const prior = userId ? await prismadb.listeningAttempt.findFirst({ where: { userId, episodeId: episode.id }, select: { id: true } }) : null;
+  const completedAttempts = userId ? await prismadb.listeningAttempt.findMany({
+    where: { userId, OR: episodes.map(item => ({ episodeId: item.id, contentVersion: listeningContentVersion(item) })), completedAt: { not: null } },
     select: { episodeId: true },
     distinct: ['episodeId'],
   }) : [];
@@ -53,12 +55,11 @@ export default async function ListeningPage({ searchParams }: {
   const episodeNavItems = episodes.map((item, i) => ({
     id: item.id,
     audioKey: item.audioKey,
-    href: `/learn/hsk/listening?track=${trackId}&episode=${i + 1}`,
+    href: listeningEpisodeHref(trackId, item.id),
     metaLabel: `Episode ${i + 1} · ${item.prerequisite ? `Lesson ${findChineseLesson(item.prerequisite)?.number}` : 'Everyday conversation'}`,
     title: item.title,
     isCurrent: episode === item,
   }));
-  const lesson = episode.prerequisite ? findChineseLesson(episode.prerequisite) : undefined;
   const vocabularyLesson = episode.vocabularyThrough ? findChineseLesson(episode.vocabularyThrough) : lesson;
   const level = Number(trackId.slice(-1));
   const cumulative = allCourseLessons.filter(item => {

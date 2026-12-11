@@ -17,7 +17,7 @@ export default async function AdminOverviewPage() {
 
   const metrics = [
     { label: "Learners", value: users },
-    { label: "Learners with Full Access", value: activeMemberships },
+    { label: "Learners with Manual Library Grants", value: activeMemberships },
     { label: "HSK Exams & Quizzes", value: exams },
     { label: "Exam Attempts", value: attempts },
     { label: "Vocabulary Items", value: vocabItems },
@@ -27,7 +27,7 @@ export default async function AdminOverviewPage() {
     <main className="mx-auto max-w-7xl px-5 py-12 sm:px-8">
       <h1 className="text-3xl font-black text-ink">Mandario Overview</h1>
       <Link className="mt-4 inline-block font-bold text-vermilion-600" href="/admin/users" prefetch={false}>
-        Manage learner access →
+        Review learners and manual grants →
       </Link>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
         {metrics.map((m) => (

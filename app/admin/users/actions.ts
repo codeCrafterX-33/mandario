@@ -39,7 +39,7 @@ export async function updateLearningAccess(userId: string, formData: FormData) {
           outcome: AuditOutcome.SUCCESS,
           resourceId: userId,
           resourceType: "User",
-          summary: `Updated learning access for ${userId}.`,
+          summary: `Updated manual grant records for ${userId}.`,
           source: AuditSource.ADMIN,
         }, tx);
 
@@ -104,7 +104,7 @@ export async function updateLearningAccess(userId: string, formData: FormData) {
       return "invalid";
     });
   } catch (error) {
-    console.error("Learning access update failed", error);
+    console.error("Manual grant update failed", error);
     result = "failed";
   }
 

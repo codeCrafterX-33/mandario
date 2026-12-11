@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import type { CourseResume } from "@/lib/course-resume";
+import type { StudyAction } from "@/lib/study-next-action";
 import { ContinueLearning } from "./ContinueLearning";
 import { Headphones } from "lucide-react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
@@ -47,7 +48,7 @@ function makeVolumeBook(
 
 type HskVolume = { id: (typeof hskTrackIds)[number]; ready: number; total: number };
 
-export function HskLevelsLanding({ volumes, resume = null }: { volumes: HskVolume[]; resume?: CourseResume | null }) {
+export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: HskVolume[]; resume: CourseResume | null; nextAction: StudyAction }) {
   const hskVolumeBooks: ChineseLesson[] = [
     makeVolumeBook(
       1,
@@ -169,7 +170,7 @@ export function HskLevelsLanding({ volumes, resume = null }: { volumes: HskVolum
         </div>
       </div>
 
-      <ContinueLearning resume={resume} dark />
+      <ContinueLearning nextAction={nextAction} dark />
       <BookShelfHero
         lastStudiedSlug={resume ? `hsk-vol-${resume.trackId.slice(-1)}` : undefined}
         key="shelf-hsk-series-dark"
@@ -187,7 +188,7 @@ export function HskLevelsLanding({ volumes, resume = null }: { volumes: HskVolum
             <Headphones size={22} />
           </span>
           <div className="lib-listening-copy">
-            <span className="lib-listening-eyebrow">HSK 1–4</span>
+            <span className="lib-listening-eyebrow">HSK 1–6</span>
             <strong>HSK Listening Lab</strong>
             <p>
               Train your ear with real-world Mandarin conversations, guided line replays,

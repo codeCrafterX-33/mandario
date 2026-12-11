@@ -8,8 +8,8 @@ import {
   annotateChineseWithPinyin,
   splitPinyinTokens,
 } from "@/lib/chinese-tones";
-import { CourseTrackId } from "@/lib/chinese-course";
-import { CourseVoiceRole, resolveCourseAudioUrl } from "@/lib/course-audio";
+import type { CourseTrackId } from "@/lib/chinese-course-types";
+import { type CourseVoiceRole, courseAudioPlaybackUrl } from "@/lib/course-audio-request";
 
 const PinyinContext = createContext<boolean>(true);
 const TrackContext = createContext<CourseTrackId>("elementary-1");
@@ -50,7 +50,7 @@ export function Voice({
   role?: CourseVoiceRole;
 }) {
   const trackId = useCourseTrackId();
-  const audioUrl = resolveCourseAudioUrl(text, role, trackId);
+  const audioUrl = courseAudioPlaybackUrl(text, role, trackId);
   const [mobile, setMobile] = useState(false);
   const [minimized, setMinimized] = useState(false);
   const panelId = useId();
@@ -83,12 +83,8 @@ export function Voice({
           <ChevronDown size={20} aria-hidden="true" />
         </button>
       </div>}
-      <AudioPromptPlayer audioUrl={audioUrl} speechText={text} label={label} />
-      <small>
-        {audioUrl
-          ? "Listen to the Mandarin, then say it aloud"
-          : "Practice voice · listen, then say it aloud"}
-      </small>
+      <AudioPromptPlayer audioUrl={audioUrl} speechText={text} label={label} preload="none" />
+      <small>Listen to the Mandarin, then say it aloud</small>
     </div>
   );
 

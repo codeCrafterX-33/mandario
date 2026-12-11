@@ -1,3 +1,5 @@
+import { advancedListeningEpisodes } from "./advanced-listening-curriculum";
+import type { CourseTrackId } from "./chinese-course-types";
 import hsk1Cafe from '@/content/listening/hsk1-cafe.json';
 import hsk1CafeOrder from '@/content/listening/hsk1-cafe-order.json';
 import hsk1TeaTime from '@/content/listening/hsk1-tea-time.json';
@@ -63,7 +65,7 @@ import hsk4Episode20 from '@/content/listening/hsk4-20-at-the-gate.json';
 export type ListeningEpisode = Omit<typeof hsk1Cafe, 'prerequisite'> & {
   /** Optional course link; standalone scenes have an authoring vocabulary ceiling instead. */
   id: string;
-  trackId: 'hsk-1' | 'hsk-2' | 'hsk-3' | 'hsk-4';
+  trackId: Exclude<CourseTrackId, 'elementary-1'>;
   targetSeconds?: number;
   intentCues?: string[];
   preListen?: Array<{ chinese: string; pinyin: string; english: string }>;
@@ -130,8 +132,15 @@ export const listeningEpisodes: ListeningEpisode[] = [
   { ...hsk4Episode18, id: 'hsk4-18-study-with-fewer-alerts', trackId: 'hsk-4' },
   { ...hsk4Episode19, id: 'hsk4-19-a-taste-of-home', trackId: 'hsk-4' },
   { ...hsk4Episode20, id: 'hsk4-20-at-the-gate', trackId: 'hsk-4' },
+  ...advancedListeningEpisodes,
 ];
 
 export function findListeningEpisode(id: string) {
   return listeningEpisodes.find(episode => episode.id === id);
+}
+
+export function listeningEpisodeHref(trackId: ListeningEpisode['trackId'], episodeId?: string) {
+  const episodes = listeningEpisodes.filter(episode => episode.trackId === trackId);
+  const index = episodes.findIndex(episode => episode.id === episodeId);
+  return `/learn/hsk/listening?track=${trackId}${index >= 0 ? `&episode=${index + 1}` : ''}`;
 }

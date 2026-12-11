@@ -1,3 +1,5 @@
+import { auth } from "@clerk/nextjs/server";
+import { isClerkConfigured } from "@/lib/env-flags";
 import { notFound } from 'next/navigation';
 import {
   allCourseLessons,
@@ -5,6 +7,7 @@ import {
   findNextChineseLesson,
 } from '@/lib/chinese-course';
 import { LessonStudio } from '@/components/learn/LessonStudio';
+import { getHskUnitCheckpointForLesson } from '@/lib/hsk-unit-checkpoints';
 import '@/components/learn/learn.css';
 
 export function generateStaticParams() {
@@ -28,13 +31,16 @@ export default async function LessonPage({
   params: Promise<{ slug: string }>;
   searchParams?: Promise<{ activity?: string }>;
 }) {
+  const userId = isClerkConfigured() ? (await auth()).userId : null;
   const activity = (await searchParams)?.activity;
   const lesson = findChineseLesson((await params).slug);
   if (!lesson) notFound();
   const nextLesson = findNextChineseLesson(lesson.slug) ?? null;
+  const checkpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
+  const unitCheckpoint = checkpoint ? { slug: checkpoint.slug, unitNumber: checkpoint.unitNumber } : null;
   return (
     <div className="learn-page">
-      <LessonStudio lesson={lesson} nextLesson={nextLesson} initialActivity={activity} />
+      <LessonStudio key={`${userId}:${lesson.slug}:${activity ?? ""}`} userId={userId} lesson={lesson} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} initialActivity={activity} />
     </div>
   );
 }

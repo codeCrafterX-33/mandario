@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
-import { resolveCourseAudioUrl } from "@/lib/course-audio";
+import { courseAudioPlaybackUrl } from "@/lib/course-audio-request";
 import { LessonPhonetics } from "@/lib/chinese-course";
 
 import { Voice, TonePinyin, RubyText, useCourseTrackId } from "./shared";
@@ -117,7 +117,8 @@ export function PhoneticsLab({ phonetics }: { phonetics: LessonPhonetics }) {
                     <p className="learn-tip-example-en">{example.en}</p>
                     <div className="mt-2">
                       <AudioPromptPlayer
-                        audioUrl={resolveCourseAudioUrl(example.zh, "female", trackId)}
+                        preload="none"
+                        audioUrl={courseAudioPlaybackUrl(example.zh, "female", trackId)}
                         speechText={example.zh}
                         label="Hear example"
                       />
@@ -136,7 +137,8 @@ export function PhoneticsLab({ phonetics }: { phonetics: LessonPhonetics }) {
                   )}
                 </div>
                 <AudioPromptPlayer
-                  audioUrl={resolveCourseAudioUrl(phonetics.tipAudioText, "female", trackId)}
+                  preload="none"
+                  audioUrl={courseAudioPlaybackUrl(phonetics.tipAudioText, "female", trackId)}
                   speechText={phonetics.tipAudioText}
                   label="Hear example"
                 />
