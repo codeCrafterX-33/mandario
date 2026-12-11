@@ -1,4 +1,4 @@
-import type { ChineseLesson } from './chinese-course';
+import { compareLessonPlacement, type ChineseLesson } from './chinese-course-types';
 import { completedLessonSteps, type CourseProgress } from './chinese-course-progress';
 
 export type CourseResume = {
@@ -16,9 +16,9 @@ export function findCourseResume(rows: Array<{ lessonSlug: string; completedStep
     if (!last || (row.completedSteps.length > 0 && !completedLessonSteps(last, progress).length)) continue;
     const trackId = last.trackId ?? 'elementary-1';
     if (allowedTracks && !allowedTracks.includes(trackId)) continue;
-    const trackLessons = lessons.filter(l => (l.trackId ?? 'elementary-1') === trackId).sort((a, b) => a.number - b.number);
+    const trackLessons = lessons.filter(l => (l.trackId ?? 'elementary-1') === trackId).sort(compareLessonPlacement);
     const lastDone = completedLessonSteps(last, progress).length === last.steps.length;
-    const target = lastDone ? trackLessons.find(l => l.number > last.number && completedLessonSteps(l, progress).length < l.steps.length) ?? last : last;
+    const target = lastDone ? trackLessons.find(l => compareLessonPlacement(l,last) > 0 && completedLessonSteps(l, progress).length < l.steps.length) ?? last : last;
     const done = completedLessonSteps(target, progress);
     const nextStep = target.steps.find(s => !done.includes(s.id));
     return { lastLessonSlug: last.slug, trackId, trackTitle: tracks.find(t => t.id === trackId)?.title ?? trackId,

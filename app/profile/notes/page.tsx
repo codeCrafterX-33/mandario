@@ -4,19 +4,20 @@ import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { prismadb } from "@/lib/prismadb";
-import { allCourseLessons, findChineseLesson } from "@/lib/chinese-course";
+import { getPublishedCourseCatalog } from "@/lib/published-course-reader";
 import { StudyNotes } from "@/components/study/StudyNotes";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "My Study Notes", description: "Your personal Mandarin notebook for vocabulary, grammar, and lesson reflections." };
 export default async function NotesPage({ searchParams }: { searchParams: Promise<{ lesson?: string; page?: string }> }) {
   const params = await searchParams;
-  const initialLesson = params.lesson && findChineseLesson(params.lesson) ? params.lesson : "";
   const userId = isClerkConfigured() ? await syncCurrentClerkUser() : null;
   const returnQuery = new URLSearchParams();
-  if (initialLesson) returnQuery.set("lesson", initialLesson);
+  if (params.lesson && /^[a-z0-9-]{1,96}$/.test(params.lesson)) returnQuery.set("lesson", params.lesson);
   if (isClerkConfigured() && !userId) redirect(`/sign-in?redirect_url=${encodeURIComponent(`/profile/notes?${returnQuery}`)}`);
   if (userId && !(await canAccessLearningLibrary(userId))) redirect("/profile");
+  const {lessons:allCourseLessons,findLesson} = await getPublishedCourseCatalog();
+  const initialLesson = params.lesson && findLesson(params.lesson) ? params.lesson : "";
   const enabled = Boolean(userId) && isDatabaseConfigured();
   const count = enabled ? await prismadb.personalStudyNote.count({ where: { userId: userId! } }) : 0;
   const pages = Math.max(1, Math.ceil(count / 6));

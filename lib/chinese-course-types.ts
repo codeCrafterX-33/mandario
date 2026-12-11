@@ -200,6 +200,12 @@ export type ChineseLesson = {
   questions: LessonQuestion[];
 };
 
+// New lessons can be appended to an existing unit without renumbering URLs,
+// vocabulary decks or saved progress belonging to later units.
+export function compareLessonPlacement(a: Pick<ChineseLesson,'unitNumber'|'number'>, b: Pick<ChineseLesson,'unitNumber'|'number'>) {
+  return a.unitNumber-b.unitNumber || a.number-b.number;
+}
+
 export type RoadmapLessonEntry = {
   number: number;
   slug: string;

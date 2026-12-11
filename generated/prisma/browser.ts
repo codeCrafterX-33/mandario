@@ -108,6 +108,11 @@ export type SavedCourseWord = Prisma.SavedCourseWordModel
  */
 export type CourseLesson = Prisma.CourseLessonModel
 /**
+ * Model CourseLessonRevision
+ * 
+ */
+export type CourseLessonRevision = Prisma.CourseLessonRevisionModel
+/**
  * Model CourseAudio
  * 
  */

@@ -1,14 +1,14 @@
 import { auth } from "@clerk/nextjs/server";
 import { isClerkConfigured } from "@/lib/env-flags";
 import { notFound } from 'next/navigation';
-import {
-  allCourseLessons,
-  findChineseLesson,
-  findNextChineseLesson,
-} from '@/lib/chinese-course';
+import { allCourseLessons } from '@/lib/chinese-course';
+import { getPublishedLessonAndNext } from '@/lib/published-course-reader';
 import { LessonStudio } from '@/components/learn/LessonStudio';
 import { getHskUnitCheckpointForLesson } from '@/lib/hsk-unit-checkpoints';
 import '@/components/learn/learn.css';
+
+// Bundled routes seed the build; a newly published slug must also work without a deploy.
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return allCourseLessons.map(({ slug }) => ({ slug }));
@@ -19,7 +19,7 @@ export async function generateMetadata({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-  const lesson = findChineseLesson((await params).slug);
+  const lesson = (await getPublishedLessonAndNext((await params).slug))?.lesson;
   return {
     title: lesson ? `${lesson.title} · Learn Chinese` : 'Lesson not found',
   };
@@ -33,14 +33,14 @@ export default async function LessonPage({
 }) {
   const userId = isClerkConfigured() ? (await auth()).userId : null;
   const activity = (await searchParams)?.activity;
-  const lesson = findChineseLesson((await params).slug);
-  if (!lesson) notFound();
-  const nextLesson = findNextChineseLesson(lesson.slug) ?? null;
+  const published = await getPublishedLessonAndNext((await params).slug);
+  if (!published) notFound();
+  const {lesson, nextLesson, vocabularyDeckReady} = published;
   const checkpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
   const unitCheckpoint = checkpoint ? { slug: checkpoint.slug, unitNumber: checkpoint.unitNumber } : null;
   return (
     <div className="learn-page">
-      <LessonStudio key={`${userId}:${lesson.slug}:${activity ?? ""}`} userId={userId} lesson={lesson} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} initialActivity={activity} />
+      <LessonStudio key={`${userId}:${lesson.slug}:${activity ?? ""}`} userId={userId} lesson={lesson} nextLesson={nextLesson} vocabularyDeckReady={vocabularyDeckReady} unitCheckpoint={unitCheckpoint} initialActivity={activity} />
     </div>
   );
 }

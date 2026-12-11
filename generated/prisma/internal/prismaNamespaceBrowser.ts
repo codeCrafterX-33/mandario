@@ -69,6 +69,7 @@ export const ModelName = {
   CourseLessonProgress: 'CourseLessonProgress',
   SavedCourseWord: 'SavedCourseWord',
   CourseLesson: 'CourseLesson',
+  CourseLessonRevision: 'CourseLessonRevision',
   CourseAudio: 'CourseAudio',
   LearningGoal: 'LearningGoal',
   ListeningAttempt: 'ListeningAttempt'
@@ -381,10 +382,29 @@ export const CourseLessonScalarFieldEnum = {
   stepCount: 'stepCount',
   content: 'content',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  publishedRevisionId: 'publishedRevisionId'
 } as const
 
 export type CourseLessonScalarFieldEnum = (typeof CourseLessonScalarFieldEnum)[keyof typeof CourseLessonScalarFieldEnum]
+
+
+export const CourseLessonRevisionScalarFieldEnum = {
+  id: 'id',
+  slug: 'slug',
+  version: 'version',
+  kind: 'kind',
+  sourceVersion: 'sourceVersion',
+  title: 'title',
+  trackId: 'trackId',
+  lessonNumber: 'lessonNumber',
+  unitNumber: 'unitNumber',
+  content: 'content',
+  createdBy: 'createdBy',
+  createdAt: 'createdAt'
+} as const
+
+export type CourseLessonRevisionScalarFieldEnum = (typeof CourseLessonRevisionScalarFieldEnum)[keyof typeof CourseLessonRevisionScalarFieldEnum]
 
 
 export const CourseAudioScalarFieldEnum = {

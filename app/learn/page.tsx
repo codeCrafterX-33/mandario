@@ -5,13 +5,10 @@ import { chooseStudyAction } from '@/lib/study-next-action';
 import { findCourseResume } from '@/lib/course-resume';
 import { ContinueLearning } from '@/components/learn/ContinueLearning';
 import {
-  allCourseLessons,
-  courseTrackList,
-  courseTracks,
   hskTrackIds,
   isCourseTrackId,
-  resolveCourseTrack,
-} from '@/lib/chinese-course';
+} from '@/lib/chinese-course-types';
+import { getPublishedCourseCatalog } from '@/lib/published-course-reader';
 import { summarizeCourseLesson, summarizeCourseTrack } from '@/lib/course-preview';
 import { BookShelfHero } from '@/components/learn/BookShelfHero';
 import { CourseLibraryLanding } from '@/components/learn/CourseLibraryLanding';
@@ -35,9 +32,10 @@ export default async function LearnPage({
   const userId = await getLearningProgressUserId();
   const trackId = isCourseTrackId(requestedTrack) ? requestedTrack : undefined;
   const tracks = trackId ? [trackId] : requestedTrack === 'hsk' ? [...hskTrackIds] : undefined;
-  const { lessons: rows, listening, vocabulary } = userId
-    ? await loadStudyNextProgress(userId, tracks)
-    : { lessons: [], listening: null, vocabulary: null };
+  const [{tracks:courseTracks,trackList:courseTrackList,lessons:allCourseLessons}, {lessons:rows,listening,vocabulary}] = await Promise.all([
+    getPublishedCourseCatalog(trackId),
+    userId ? loadStudyNextProgress(userId, tracks) : {lessons:[],listening:null,vocabulary:null},
+  ]);
   const savedProgress = Object.fromEntries(rows.map(row => [row.lessonSlug, row.completedSteps]));
   const resume = findCourseResume(rows, allCourseLessons, courseTrackList, tracks);
   const lastVisit = rows.find(row => row.lessonSlug === resume?.lastLessonSlug);
@@ -80,7 +78,7 @@ export default async function LearnPage({
     />;
   }
 
-  const activeTrack = resolveCourseTrack(requestedTrack);
+  const activeTrack = courseTracks[requestedTrack];
   const lessonPreviews = activeTrack.lessons.map(summarizeCourseLesson);
   const isHsk = activeTrack.id !== 'elementary-1';
   const parsedUnit = requestedUnit ? Number.parseInt(requestedUnit, 10) : Number.NaN;

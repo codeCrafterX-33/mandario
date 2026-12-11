@@ -397,6 +397,13 @@ model SavedCourseWord {
   @@map("saved_course_words")
 }
 
+enum CourseLessonRevisionKind {
+  baseline
+  draft
+  publish
+  restore
+}
+
 model CourseLesson {
   id           String   @id @default(cuid())
   slug         String   @unique
@@ -415,9 +422,34 @@ model CourseLesson {
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 
+  // Null for legacy imports. Only an explicit editor publish sets or changes this pointer.
+  publishedRevisionId String?
+  publishedRevision   CourseLessonRevision? @relation(fields: [slug, publishedRevisionId], references: [slug, id], onDelete: Restrict, onUpdate: Restrict)
+
   @@unique([trackId, lessonNumber])
   @@index([trackId, unitNumber])
   @@map("course_lessons")
+}
+
+// No parent FK on slug: a brand-new draft must not create a learner-visible lesson row.
+model CourseLessonRevision {
+  id            String                   @id @default(cuid())
+  slug          String
+  version       Int
+  kind          CourseLessonRevisionKind
+  sourceVersion Int?
+  title         String
+  trackId       String
+  lessonNumber  Int
+  unitNumber    Int
+  content       Json
+  createdBy     String
+  createdAt     DateTime                 @default(now())
+  publishedIn   CourseLesson[]
+
+  @@unique([slug, version])
+  @@unique([slug, id])
+  @@map("course_lesson_revisions")
 }
 
 model CourseAudio {

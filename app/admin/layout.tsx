@@ -5,6 +5,7 @@ export const metadata = { robots: { index: false, follow: false } };
 
 const navLinks = [
   { href: "/admin", label: "Overview" },
+  { href: "/admin/lessons", label: "Course Lessons" },
   { href: "/admin/exams", label: "HSK Exams" },
   { href: "/admin/vocabulary", label: "Vocabulary" },
   { href: "/admin/users", label: "Users & Grants" },
