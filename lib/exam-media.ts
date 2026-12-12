@@ -28,3 +28,7 @@ export function resolveExamMedia(slug: string, file: string) {
     isWriting: file.startsWith("writing-"),
   };
 }
+export function isHsk20Paper(slug: string, code?: string) {
+  const registered = paperDirectories.get(slug);
+  return registered !== undefined && (code === undefined || registered === code.toLowerCase());
+}

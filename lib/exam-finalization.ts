@@ -14,6 +14,8 @@ export async function finalizeExpiredAttempt(attemptId: string, userId: string) 
       select: {
         id: true,
         answers: true,
+        currentQuestionIndex: true,
+        reviewQuestionIds: true,
         questionSnapshot: true,
         expiresAt: true,
         progressRevision: true,
@@ -34,6 +36,12 @@ export async function finalizeExpiredAttempt(attemptId: string, userId: string) 
       status: attempt.status,
       progressRevision: attempt.progressRevision,
       accepted: false,
+      expiresAt: attempt.expiresAt.toISOString(),
+      savedState: {
+        currentQuestionIndex: attempt.currentQuestionIndex,
+        reviewQuestionIds: attempt.reviewQuestionIds,
+        selectedAnswers: getAttemptAnswers(attempt.answers),
+      },
     };
     const now = new Date();
     if (attempt.status !== ExamAttemptStatus.IN_PROGRESS || attempt.expiresAt > now) {

@@ -3,7 +3,7 @@ import { completedLessonSteps, type CourseProgress } from './chinese-course-prog
 
 export type CourseResume = {
   lastLessonSlug: string; trackId: string; trackTitle: string;
-  lessonTitle: string; lessonNumber: number; completed: number; total: number;
+  lessonSlug: string; lessonTitle: string; lessonNumber: number; completed: number; total: number;
   href: string; action: string;
 };
 
@@ -22,7 +22,7 @@ export function findCourseResume(rows: Array<{ lessonSlug: string; completedStep
     const done = completedLessonSteps(target, progress);
     const nextStep = target.steps.find(s => !done.includes(s.id));
     return { lastLessonSlug: last.slug, trackId, trackTitle: tracks.find(t => t.id === trackId)?.title ?? trackId,
-      lessonTitle: target.title, lessonNumber: target.number, completed: done.length, total: target.steps.length,
+      lessonSlug: target.slug, lessonTitle: target.title, lessonNumber: target.number, completed: done.length, total: target.steps.length,
       href: `/learn/${target.slug}${nextStep ? `?activity=${encodeURIComponent(nextStep.id)}` : ''}`,
       action: !nextStep ? 'Review lesson' : target !== last ? 'Start next lesson' : 'Continue lesson' };
   }

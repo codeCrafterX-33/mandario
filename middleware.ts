@@ -16,6 +16,16 @@ const isProtectedRoute = createRouteMatcher([
   "/api/exam-media(.*)",
   "/api/profile(.*)",
   "/api/vocabulary/progress(.*)",
+  "/api/mobile/courses/:slug",
+  "/api/mobile/revision/:slug",
+  "/api/mobile/listening",
+  "/api/mobile/placement",
+  "/api/mobile/profile(.*)",
+  "/api/mobile/attempts(.*)",
+  "/api/mobile/results(.*)",
+  "/api/mobile/study-notes(.*)",
+  "/api/mobile/quick-review(.*)",
+  "/api/mobile/exams/:slug/start(.*)",
 ]);
 
 const handler = clerkMiddleware(async (auth, req) => {

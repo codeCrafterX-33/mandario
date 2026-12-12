@@ -1,0 +1,132 @@
+import { getPublishedCourseCatalog } from "@/lib/published-course-reader";
+import { getCourseVocabularyGlosses } from "@/lib/course-vocabulary";
+import {
+  mobileErrorResponse,
+  mobileJson,
+  requireMobileUserId,
+} from "@/lib/mobile-api";
+import { prismadb } from "@/lib/prismadb";
+import { quickReviewItems, recentReviewLesson } from "@/lib/quick-review";
+import {
+  assertSameOrigin,
+  readBoundedJson,
+  RequestValidationError,
+} from "@/lib/request-safety";
+import { recordVocabularyProgressAtomic } from "@/lib/vocabulary-progress";
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
+export async function GET() {
+  try {
+    const userId = await requireMobileUserId();
+    const now = new Date();
+    const [catalog, progressRows, dueRows] = await Promise.all([
+      getPublishedCourseCatalog(),
+      prismadb.courseLessonProgress.findMany({
+        where: { userId },
+        orderBy: { updatedAt: "desc" },
+        select: { lessonSlug: true, completedSteps: true },
+      }),
+      prismadb.vocabularyProgress.findMany({
+        where: { userId, nextReviewAt: { lte: now }, vocabulary: { archivedAt: null } },
+        orderBy: { nextReviewAt: "asc" },
+        take: 10,
+        select: {
+          vocabularyId: true,
+          nextReviewAt: true,
+          vocabulary: {
+            select: { hanzi: true, english: true, hskLevel: true },
+          },
+        },
+      }),
+    ]);
+
+    const glosses = getCourseVocabularyGlosses();
+    const due = dueRows
+      .filter((r) => r.nextReviewAt !== null)
+      .map((r) => ({
+        id: r.vocabularyId,
+        hanzi: r.vocabulary.hanzi,
+        english: glosses.get(r.vocabularyId) ?? r.vocabulary.english,
+        hskLevel: r.vocabulary.hskLevel,
+        dueAt: r.nextReviewAt!.toISOString(),
+      }));
+
+    const lesson =
+      recentReviewLesson(progressRows, catalog.findLesson) ?? catalog.lessons[0];
+    if (!lesson) {
+      return mobileJson({ items: [], lessonSlug: null });
+    }
+
+    const day = Math.floor(now.getTime() / 86_400_000);
+    const items = quickReviewItems(lesson, due, day);
+
+    return mobileJson({
+      lessonSlug: lesson.slug,
+      lessonTitle: lesson.title,
+      items,
+    });
+  } catch (error) {
+    return mobileErrorResponse(error, "Could not load quick review.");
+  }
+}
+
+export async function POST(request: Request) {
+  try {
+    assertSameOrigin(request);
+    const userId = await requireMobileUserId();
+    const body = (await readBoundedJson(request)) as {
+      id?: unknown;
+      dueAt?: unknown;
+      selected?: unknown;
+    } | null;
+
+    if (
+      !body ||
+      typeof body.id !== "string" ||
+      body.id.length > 200 ||
+      typeof body.selected !== "string" ||
+      body.selected.length > 1000 ||
+      typeof body.dueAt !== "string" ||
+      body.dueAt.length > 30
+    ) {
+      throw new RequestValidationError("Invalid review payload.", 400);
+    }
+
+    const due = new Date(body.dueAt);
+    if (!Number.isFinite(due.getTime()) || due > new Date()) {
+      throw new RequestValidationError("Invalid due date.", 400);
+    }
+
+    const progress = await prismadb.vocabularyProgress.findUnique({
+      where: { userId_vocabularyId: { userId, vocabularyId: body.id } },
+      select: { vocabulary: { select: { english: true } } },
+    });
+    if (!progress) {
+      throw new RequestValidationError("Vocabulary item not found.", 404);
+    }
+
+    const correct =
+      body.selected ===
+      (getCourseVocabularyGlosses().get(body.id) ?? progress.vocabulary.english);
+
+    const saved = await prismadb.$transaction(async (tx) => {
+      const claimed = await tx.vocabularyProgress.updateMany({
+        where: { userId, vocabularyId: body.id as string, nextReviewAt: due },
+        data: { nextReviewAt: null },
+      });
+      if (!claimed.count) return false;
+      await recordVocabularyProgressAtomic(tx, {
+        userId,
+        vocabularyId: body.id as string,
+        correct,
+      });
+      return true;
+    });
+
+    return mobileJson(saved ? { saved, correct } : { saved, reason: "stale" });
+  } catch (error) {
+    return mobileErrorResponse(error, "Could not save quick review answer.");
+  }
+}

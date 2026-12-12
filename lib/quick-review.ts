@@ -12,10 +12,10 @@ export type QuickReviewItem = {
   choices: string[]; answer: number; explanation: string; dueAt?: string;
 };
 
-export function recentReviewLesson(rows: { lessonSlug: string; completedSteps: string[] }[]) {
+export function recentReviewLesson(rows: { lessonSlug: string; completedSteps: string[] }[], findLesson = findChineseLesson) {
   let lastVisited: ChineseLesson | undefined;
   for (const row of rows) {
-    const lesson = findChineseLesson(row.lessonSlug);
+    const lesson = findLesson(row.lessonSlug);
     if (!lesson) continue;
     lastVisited ??= lesson;
     if (lesson.steps.some(step => ['grammar', 'pattern', 'exercises'].includes(step.kind) && row.completedSteps.includes(step.id))) return lesson;

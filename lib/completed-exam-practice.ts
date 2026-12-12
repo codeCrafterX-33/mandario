@@ -1,7 +1,7 @@
 import type { Prisma } from '@/generated/prisma/client';
 import { getAttemptAnswers } from './exam-attempt';
 import { getSnapshotQuestions, resolveAttemptQuestions } from './exam-question-snapshot';
-import { storedQuestionSelect } from './exam-questions';
+import { storedQuestionSelect, learnerExamQuestion } from './exam-questions';
 import { scoreExamAttempt } from './exam-scoring';
 import { canRetryQuestion, isRetryDue, RETRY_SET_SIZE, type RetryQuestion } from './exam-review-practice';
 import { parsePaperConfig, snapshotPaperConfig } from './hsk-paper';
@@ -15,8 +15,9 @@ export async function completedExamPractice(userId: string, where: Prisma.ExamAt
     orderBy: [{ submittedAt: 'desc' }, { id: 'desc' }], ...paging,
     select: {
       id: true, submittedAt: true, answers: true, questionSnapshot: true, reviewQuestionIds: true,
+      score: true, correctCount: true, incorrectCount: true,
       questionPractice: { select: { questionId: true, nextReviewAt: true } },
-      exam: { select: { id: true, title: true, hskLevel: true, paperConfig: true } },
+      exam: { select: { id: true, slug: true, title: true, hskLevel: true, paperConfig: true } },
     },
   });
   const legacy = [...new Set(rows.filter(row => !getSnapshotQuestions(row.questionSnapshot)).map(row => row.exam.id))];
@@ -28,6 +29,7 @@ export async function completedExamPractice(userId: string, where: Prisma.ExamAt
     const questions = resolveAttemptQuestions(row.questionSnapshot, fallback.filter(q => q.examId === row.exam.id));
     return {
       id: row.id, title: row.exam.title, level: row.exam.hskLevel, submittedAt: row.submittedAt,
+      slug: row.exam.slug, percentage: Number(row.score), correctCount: row.correctCount, incorrectCount: row.incorrectCount,
       flags: row.reviewQuestionIds, practice: new Map(row.questionPractice.map(p => [p.questionId, p])),
       paperAudio: (snapshotPaperConfig(row.questionSnapshot) ?? parsePaperConfig(row.exam.paperConfig))?.audioUrl ?? null,
       review: scoreExamAttempt(questions, getAttemptAnswers(row.answers)),
@@ -48,12 +50,10 @@ export async function loadRetrySet(userId: string, attemptId?: string) {
   function add(attempt: Attempt, q: Attempt['review']['questions'][number]) {
     if (result.length >= RETRY_SET_SIZE || seen.has(q.databaseId) || !canRetryQuestion(q, attempt.flags) || !isRetryDue(attempt.practice.get(q.databaseId), now)) return;
     seen.add(q.databaseId);
-    const { id, databaseId, question, section, options, presentation, audioUrl, pinyin } = q;
     result.push({
       attemptId: attempt.id, examTitle: attempt.title, paperAudio: attempt.paperAudio,
-      dueAt: attempt.practice.get(databaseId)?.nextReviewAt?.toISOString() ?? null,
-      id, databaseId, question, section, presentation, audioUrl, pinyin,
-      options: presentation?.responseMode === 'TEXT_EXACT' ? [] : options,
+      dueAt: attempt.practice.get(q.databaseId)?.nextReviewAt?.toISOString() ?? null,
+      ...learnerExamQuestion(q), databaseId: q.databaseId,
     });
   }
   if (due.length) {
