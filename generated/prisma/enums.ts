@@ -95,3 +95,14 @@ export const StripeEventStatus = {
 } as const
 
 export type StripeEventStatus = (typeof StripeEventStatus)[keyof typeof StripeEventStatus]
+
+
+export const CourseLessonRevisionKind = {
+  baseline: 'baseline',
+  draft: 'draft',
+  publish: 'publish',
+  restore: 'restore',
+  withdraw: 'withdraw'
+} as const
+
+export type CourseLessonRevisionKind = (typeof CourseLessonRevisionKind)[keyof typeof CourseLessonRevisionKind]

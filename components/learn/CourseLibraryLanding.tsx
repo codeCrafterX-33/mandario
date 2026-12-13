@@ -1,19 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import type { StudyAction } from "@/lib/study-next-action";
-import { ContinueLearning } from "./ContinueLearning";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Headphones, PenLine } from "lucide-react";
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
 import type { CourseTrackPreview } from "@/lib/course-preview";
+import { BOOK_NAVIGATE_MS } from "@/lib/course-chooser-motion";
 import "./course-library.css";
 
-export function CourseLibraryLanding({ tracks, hsk, nextAction }: {
+export function CourseLibraryLanding({ tracks, hsk }: {
   tracks: CourseTrackPreview[];
   hsk: { readyLessons: number; totalLessons: number; levelCount: number };
-  nextAction: StudyAction;
 }) {
   const router = useRouter();
   const [opening, setOpening] = useState<string | null>(null);
@@ -23,19 +21,7 @@ export function CourseLibraryLanding({ tracks, hsk, nextAction }: {
   }, []);
 
   return (
-    <main className="lib-stage">
-      <div className="lib-wrap">
-        <ContinueLearning nextAction={nextAction} />
-        <header className="lib-header">
-          <p className="lib-eyebrow">MANDARIO STUDY LIBRARY</p>
-          <h1>Choose your Mandarin bookshelf</h1>
-          <p>
-            Pick a structured textbook track below to open its interactive 3D shelf,
-            spoken tone labs, stroke practice, and real-world checkpoints.
-          </p>
-          <Link className="lib-back-link" href="/learn/placement">Find my HSK level →</Link>
-        </header>
-
+    <>
         <div className="lib-grid">
           {tracks.map((track) => {
             const isHsk = track.id === "hsk-1";
@@ -44,7 +30,7 @@ export function CourseLibraryLanding({ tracks, hsk, nextAction }: {
             const href = isHsk ? "/learn?track=hsk" : `/learn?track=${track.id}`;
             const displayTitle = isHsk ? "Mandario HSK" : track.title;
             const displayZh = isHsk ? "实用汉语 · HSK 1–6" : track.chineseTitle;
-            const displayBadge = isHsk ? "MANDARIO HSK SERIES · NEW" : track.badge;
+            const displayBadge = isHsk ? "MANDARIO HSK 2.0 SERIES" : track.badge;
             const displayPill = `${readyLessons} of ${totalLessons} lessons ready`;
             const displayDesc = isHsk
               ? "Build your Mandarin from HSK 1 to HSK 6 with structured lessons, vocabulary, and listening practice."
@@ -64,7 +50,7 @@ export function CourseLibraryLanding({ tracks, hsk, nextAction }: {
                   event.preventDefault();
                   if (navigationTimer.current) return;
                   setOpening(track.id);
-                  navigationTimer.current = setTimeout(() => router.push(href), 550);
+                  navigationTimer.current = setTimeout(() => router.push(href), BOOK_NAVIGATE_MS);
                 }}
               >
                 <div className="lib-book-stage" aria-hidden="true">
@@ -86,7 +72,7 @@ export function CourseLibraryLanding({ tracks, hsk, nextAction }: {
                         <span className="lib-book-vol">
                           {isHsk ? "HSK 1–6" : "MANDARIO · VOL 1"}
                         </span>
-                        {isHsk && <span className="lib-book-new">NEW</span>}
+                        {isHsk && <span className="lib-book-new">2.0</span>}
                       </div>
 
                       <div className="lib-book-center">
@@ -153,7 +139,6 @@ export function CourseLibraryLanding({ tracks, hsk, nextAction }: {
             30-lesson university classroom progression.
           </div>
         </aside>
-      </div>
-    </main>
+    </>
   );
 }

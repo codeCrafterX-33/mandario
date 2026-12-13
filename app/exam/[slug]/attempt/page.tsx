@@ -7,7 +7,7 @@ import { snapshotPaperConfig } from "@/lib/hsk-paper";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { finalizeExpiredAttempt } from "@/lib/exam-finalization";
 import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
-import { storedQuestionSelect } from "@/lib/exam-questions";
+import { learnerExamQuestion, storedQuestionSelect } from "@/lib/exam-questions";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
@@ -78,15 +78,7 @@ export default async function ExamAttemptPage({
         status: attempt.status,
       }}
       showDeveloperReset={process.env.NODE_ENV === "development"}
-      questions={questions.map((q) => ({
-        id: q.id,
-        section: q.section,
-        question: q.question,
-        pinyin: q.pinyin,
-        audioUrl: q.audioUrl,
-        options: q.options,
-        presentation: q.presentation,
-      }))}
+      questions={questions.map(learnerExamQuestion)}
       slug={exam.slug}
       title={exam.title}
     />

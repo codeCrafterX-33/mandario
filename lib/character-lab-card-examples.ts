@@ -1,4 +1,4 @@
-type CharacterLabCardExample = {
+export type CharacterLabCardExample = {
   hanzi: string;
   pinyin: string;
   meaning: string;

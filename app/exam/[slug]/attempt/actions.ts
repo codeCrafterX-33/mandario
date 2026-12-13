@@ -1,18 +1,18 @@
 "use server";
 
-import { canEditPaperSection, snapshotPaperConfig, startReadingAfterReview } from "@/lib/hsk-paper";
+import { snapshotPaperConfig, startReadingAfterReview } from "@/lib/hsk-paper";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { auth } from "@clerk/nextjs/server";
 import { ExamAttemptStatus } from "@/generated/prisma/enums";
 import {
   normalizeAttemptState,
-  type AttemptStatus,
+  type AttemptWriteResult,
   type DatabaseAttemptState,
 } from "@/lib/exam-attempt";
 import { getSnapshotQuestions, resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { scoreExamAttempt } from "@/lib/exam-scoring";
 import { finalizeExpiredAttempt } from "@/lib/exam-finalization";
-import { storedQuestionSelect, type ExamQuestion } from "@/lib/exam-questions";
+import { storedQuestionSelect, validateExamAnswers } from "@/lib/exam-questions";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 
@@ -21,17 +21,9 @@ type AttemptUpdateInput = Pick<
   | "id"
   | "currentQuestionIndex"
   | "expiresAt"
-  | "progressRevision"
   | "reviewQuestionIds"
   | "selectedAnswers"
->;
-
-type AttemptUpdateResult = {
-  attemptId: string;
-  status: AttemptStatus;
-  progressRevision: number;
-  accepted: boolean;
-};
+> & { baseRevision: number };
 
 async function requireUserId() {
   const { userId } = await auth();
@@ -50,6 +42,8 @@ async function getOwnedAttempt(attemptId: string, userId: string) {
       startedAt: true,
       durationSeconds: true,
       answers: true,
+      currentQuestionIndex: true,
+      reviewQuestionIds: true,
       exam: {
         select: {
           id: true,
@@ -79,9 +73,12 @@ async function getOwnedAttempt(attemptId: string, userId: string) {
 
 function sanitizeAttemptState(input: AttemptUpdateInput, questionCount: number) {
   if (
-    !Number.isInteger(input.progressRevision) ||
-    input.progressRevision < 1 ||
-    input.progressRevision > 2_147_483_647 ||
+    !Number.isInteger(input.baseRevision) ||
+    input.baseRevision < 0 ||
+    input.baseRevision >= 2_147_483_647 ||
+    !input.selectedAnswers ||
+    typeof input.selectedAnswers !== "object" ||
+    Array.isArray(input.selectedAnswers) ||
     !Number.isFinite(input.currentQuestionIndex) ||
     !Array.isArray(input.reviewQuestionIds)
   ) {
@@ -108,17 +105,6 @@ function sanitizeAttemptState(input: AttemptUpdateInput, questionCount: number) 
   };
 }
 
-function removeInvalidQuestionAnswers(answers: Record<number, number | string>, questions: ExamQuestion[]) {
-  for (const question of questions) {
-    const answer = answers[question.id];
-    if (answer === undefined) continue;
-    const mode = question.presentation?.responseMode;
-    if (mode ? typeof answer !== "string" : typeof answer !== "number" || answer >= question.options.length) {
-      delete answers[question.id];
-    }
-  }
-}
-
 type OwnedAttempt = Awaited<ReturnType<typeof getOwnedAttempt>>;
 
 function prepareAttemptMutation(
@@ -141,159 +127,74 @@ function prepareAttemptMutation(
     throw new Error("This attempt has no listening review period.");
   }
 
-  const previousAnswers = getAttemptAnswers(attempt.answers);
-  if (paper) {
-    // Locked sections retain only previously acknowledged answers. Client timestamps are never trusted.
-    for (const question of questions) {
-      if (!canEditPaperSection(question.section, paper, attempt.startedAt.getTime(), now.getTime())) {
-        delete sanitized.selectedAnswers[question.id];
-        if (previousAnswers[question.id] !== undefined) {
-          sanitized.selectedAnswers[question.id] = previousAnswers[question.id];
-        }
-      }
-    }
-  }
-
-  removeInvalidQuestionAnswers(sanitized.selectedAnswers, questions);
+  const rejectedQuestionIds = validateExamAnswers(
+    sanitized.selectedAnswers, getAttemptAnswers(attempt.answers), questions, paper, attempt.startedAt, now,
+  );
   const score = scoreExamAttempt(questions, sanitized.selectedAnswers);
 
-  return { sanitized, transition, score };
+  return { sanitized, transition, score, rejectedQuestionIds };
 }
 
-async function resolveFailedAttemptUpdate(
-  attemptId: string,
-  userId: string,
-): Promise<AttemptUpdateResult> {
-  const latest = await prismadb.examAttempt.findFirst({
-    where: { id: attemptId, userId },
-    select: { status: true, progressRevision: true, expiresAt: true },
-  });
-
-  if (!latest) throw new Error("Exam attempt not found.");
-  if (latest.status === ExamAttemptStatus.IN_PROGRESS && latest.expiresAt <= new Date()) {
-    return finalizeExpiredAttempt(attemptId, userId);
-  }
-
+function confirmedResult(attempt: Pick<OwnedAttempt, "id" | "status" | "progressRevision" | "expiresAt" | "answers" | "currentQuestionIndex" | "reviewQuestionIds">): AttemptWriteResult {
   return {
-    attemptId,
-    status: latest.status,
-    progressRevision: latest.progressRevision,
-    accepted: false,
+    attemptId: attempt.id, status: attempt.status, progressRevision: attempt.progressRevision,
+    expiresAt: attempt.expiresAt.toISOString(), accepted: false,
+    savedState: { selectedAnswers: getAttemptAnswers(attempt.answers), currentQuestionIndex: attempt.currentQuestionIndex, reviewQuestionIds: attempt.reviewQuestionIds },
   };
 }
 
-export async function saveAttemptProgress(
-  input: AttemptUpdateInput,
-  startReading = false,
-): Promise<AttemptUpdateResult> {
+async function mutateAttempt(input: AttemptUpdateInput, action: "save" | "reading" | "submit"): Promise<AttemptWriteResult> {
   const userId = await requireUserId();
   const attempt = await getOwnedAttempt(input.id, userId);
-
-  if (attempt.status !== ExamAttemptStatus.IN_PROGRESS || attempt.expiresAt.toISOString() !== input.expiresAt) {
-    return {
-      attemptId: attempt.id,
-      status: attempt.status,
-      progressRevision: attempt.progressRevision,
-      accepted: false,
-    };
-  }
-
   const now = new Date();
-  if (attempt.expiresAt <= now) {
-    return finalizeExpiredAttempt(attempt.id, userId);
+  if (attempt.status !== ExamAttemptStatus.IN_PROGRESS) return confirmedResult(attempt);
+  if (attempt.expiresAt <= now) return finalizeExpiredAttempt(attempt.id, userId);
+  if (input.expiresAt !== attempt.expiresAt.toISOString() || input.baseRevision !== attempt.progressRevision) {
+    return confirmedResult(attempt);
   }
 
-  const { sanitized, transition, score } = prepareAttemptMutation(attempt, input, now, startReading);
-
+  const { sanitized, transition, score, rejectedQuestionIds } = prepareAttemptMutation(attempt, input, now, action === "reading");
+  // A final submit that crossed a section deadline first acknowledges what
+  // actually counted. Keep the exam open so the learner can review and submit.
+  const final = action === "submit" && rejectedQuestionIds.length === 0;
+  const expiresAt = transition ? new Date(attempt.expiresAt.getTime() - transition.skippedSeconds * 1000) : attempt.expiresAt;
   const updated = await prismadb.examAttempt.updateMany({
     where: {
-      id: attempt.id,
-      userId,
-      status: ExamAttemptStatus.IN_PROGRESS,
-      progressRevision: attempt.progressRevision < input.progressRevision ? attempt.progressRevision : -1,
-      expiresAt: { equals: attempt.expiresAt, gt: now },
+      id: attempt.id, userId, status: ExamAttemptStatus.IN_PROGRESS,
+      progressRevision: input.baseRevision, expiresAt: { equals: attempt.expiresAt, gt: now },
     },
     data: {
       ...(transition ? {
         questionSnapshot: { ...(attempt.questionSnapshot as object), paper: transition.paper },
-        durationSeconds: attempt.durationSeconds - transition.skippedSeconds,
-        expiresAt: new Date(attempt.expiresAt.getTime() - transition.skippedSeconds * 1000),
+        durationSeconds: attempt.durationSeconds - transition.skippedSeconds, expiresAt,
       } : {}),
-      answers: sanitized.selectedAnswers,
-      currentQuestionIndex: sanitized.currentQuestionIndex,
-      progressRevision: input.progressRevision,
-      reviewQuestionIds: sanitized.reviewQuestionIds,
-      score: score.percentage,
-      correctCount: score.correctCount,
-      incorrectCount: score.incorrectCount,
+      ...(final ? { status: ExamAttemptStatus.SUBMITTED, submittedAt: now } : {}),
+      answers: sanitized.selectedAnswers, currentQuestionIndex: sanitized.currentQuestionIndex,
+      progressRevision: input.baseRevision + 1, reviewQuestionIds: sanitized.reviewQuestionIds,
+      score: score.percentage, correctCount: score.correctCount, incorrectCount: score.incorrectCount,
     },
   });
+  if (updated.count === 1) return {
+    attemptId: attempt.id, status: final ? ExamAttemptStatus.SUBMITTED : ExamAttemptStatus.IN_PROGRESS,
+    accepted: true, progressRevision: input.baseRevision + 1, expiresAt: expiresAt.toISOString(),
+    savedState: sanitized, rejectedQuestionIds,
+  };
 
-  if (updated.count === 1) {
-    return {
-      attemptId: attempt.id,
-      status: ExamAttemptStatus.IN_PROGRESS,
-      progressRevision: input.progressRevision,
-      accepted: true,
-    };
-  }
-
-  return resolveFailedAttemptUpdate(attempt.id, userId);
+  const latest = await prismadb.examAttempt.findFirst({
+    where: { id: attempt.id, userId },
+    select: { id: true, status: true, progressRevision: true, expiresAt: true, answers: true, currentQuestionIndex: true, reviewQuestionIds: true },
+  });
+  if (!latest) throw new Error("Exam attempt not found.");
+  if (latest.status === ExamAttemptStatus.IN_PROGRESS && latest.expiresAt <= new Date()) return finalizeExpiredAttempt(attempt.id,userId);
+  return confirmedResult(latest);
 }
 
-export async function submitAttempt(
-  input: AttemptUpdateInput,
-): Promise<AttemptUpdateResult> {
-  const userId = await requireUserId();
-  const attempt = await getOwnedAttempt(input.id, userId);
+export async function saveAttemptProgress(input: AttemptUpdateInput, startReading = false): Promise<AttemptWriteResult> {
+  return mutateAttempt(input, startReading ? "reading" : "save");
+}
 
-  if (attempt.status !== ExamAttemptStatus.IN_PROGRESS || attempt.expiresAt.toISOString() !== input.expiresAt) {
-    return {
-      attemptId: attempt.id,
-      status: attempt.status,
-      progressRevision: attempt.progressRevision,
-      accepted: false,
-    };
-  }
-
-  const now = new Date();
-  if (attempt.expiresAt <= now) {
-    return finalizeExpiredAttempt(attempt.id, userId);
-  }
-
-  const { sanitized, score } = prepareAttemptMutation(attempt, input, now);
-
-  const updated = await prismadb.examAttempt.updateMany({
-    where: {
-      id: attempt.id,
-      userId,
-      status: ExamAttemptStatus.IN_PROGRESS,
-      progressRevision: attempt.progressRevision < input.progressRevision ? attempt.progressRevision : -1,
-      expiresAt: { equals: attempt.expiresAt, gt: now },
-    },
-    data: {
-      answers: sanitized.selectedAnswers,
-      currentQuestionIndex: sanitized.currentQuestionIndex,
-      progressRevision: input.progressRevision,
-      reviewQuestionIds: sanitized.reviewQuestionIds,
-      score: score.percentage,
-      correctCount: score.correctCount,
-      incorrectCount: score.incorrectCount,
-      status: ExamAttemptStatus.SUBMITTED,
-      submittedAt: now,
-    },
-  });
-
-  if (updated.count === 1) {
-    return {
-      attemptId: attempt.id,
-      status: ExamAttemptStatus.SUBMITTED,
-      progressRevision: input.progressRevision,
-      accepted: true,
-    };
-  }
-
-  return resolveFailedAttemptUpdate(attempt.id, userId);
+export async function submitAttempt(input: AttemptUpdateInput): Promise<AttemptWriteResult> {
+  return mutateAttempt(input, "submit");
 }
 
 export async function resetAttemptForDevelopment(input: {

@@ -10,10 +10,12 @@ import { config } from 'dotenv';
 import { randomUUID } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { Prisma } from '../generated/prisma/client';
-import { allCourseLessons, courseTracks, type CourseTrackId } from '../lib/chinese-course';
+import { allCourseLessons, type CourseTrackId } from '../lib/chinese-course';
 import { courseTrackIds, isCourseTrackId } from '../lib/chinese-course-types';
+import { archiveRetiredCourseWords } from '../lib/admin-vocabulary-retention';
 import { buildCourseVocabularyEntries } from '../lib/course-vocabulary';
 import { getHskCheckpointCategory, hskUnitCheckpoints } from '../lib/hsk-unit-checkpoints';
+import { importBundledCourseLesson } from '../lib/import-course-lesson';
 import { prismadb } from '../lib/prismadb';
 import { collectTrackClips } from './generate-hsk-course-audio.mjs';
 
@@ -38,33 +40,8 @@ async function syncLessons() {
   const selected = lessonSlug ? lessonsToSync.filter(lesson => lesson.slug === lessonSlug) : lessonsToSync;
   if (lessonSlug && selected.length !== 1) throw new Error('Unknown lesson');
   for (const lesson of selected) {
-    const trackId: CourseTrackId = lesson.trackId ?? 'elementary-1';
-    const unitTitle =
-      courseTracks[trackId]?.units.find((u) => u.number === lesson.unitNumber)?.title ?? '';
-
-    const data = {
-      trackId,
-      lessonNumber: lesson.number,
-      unitNumber: lesson.unitNumber,
-      unitTitle,
-      title: lesson.title,
-      chineseTitle: lesson.chinese,
-      pinyinTitle: lesson.pinyin,
-      subtitle: lesson.subtitle,
-      status: 'ready',
-      wordCount: lesson.words.length,
-      stepCount: lesson.steps.length,
-      content: lesson as unknown as Prisma.InputJsonValue,
-    };
-
-    await prismadb.courseLesson.upsert({
-      where: { slug: lesson.slug },
-      create: {
-        slug: lesson.slug,
-        ...data,
-      },
-      update: data,
-    });
+    const imported = await importBundledCourseLesson(prismadb, lesson);
+    if (!imported) console.log(`Skipped editor-published lesson: ${lesson.slug}`);
   }
 }
 
@@ -176,6 +153,7 @@ async function syncVocabulary() {
       )
       ON CONFLICT ("id")
       DO UPDATE SET
+        "archivedAt" = NULL,
         "hskLevel" = EXCLUDED."hskLevel",
         "hanzi" = EXCLUDED."hanzi",
         "pinyin" = EXCLUDED."pinyin",
@@ -193,15 +171,10 @@ async function syncVocabulary() {
     `;
   }
 
-  // Prune stale course-synced vocabulary rows without touching manual seed rows (trackId IS NULL).
+  // Hide retired course words; a future re-import revives the same ID and history.
   for (const tid of tracksToSync) {
     const validIds = entries.filter((e) => e.trackId === tid).map((e) => e.id);
-    await prismadb.vocabularyItem.deleteMany({
-      where: {
-        trackId: tid,
-        id: { notIn: validIds },
-      },
-    });
+    await archiveRetiredCourseWords(prismadb, tid, validIds);
   }
 }
 

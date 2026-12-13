@@ -12,7 +12,10 @@ async function progressRoute(userId:string|null,configured=true){
   [path.join(root,'lib/course-progress-write.ts')]:{mergeCourseStepsAtomic:async(_db:unknown,userId:string,lessonSlug:string,steps:string[])=>{calls.push({operation:'progress.write',args:{create:{userId},where:{userId_lessonSlug:{userId,lessonSlug}}}});return steps;}},
   [path.join(root,'lib/clerk-user-sync.ts')]:{syncCurrentClerkUser:async()=>{calls.push({operation:'auth',args:null});return userId;}},
   [path.join(root,'lib/env-flags.ts')]:{isClerkConfigured:()=>configured,isDatabaseConfigured:()=>configured},
-  [path.join(root,'lib/chinese-course.ts')]:{findChineseLesson:(slug:string)=>slug==='hello'?{slug,steps:[{id:'practice'}]}:undefined},
+  [path.join(root,'lib/published-course-reader.ts')]:{getPublishedLessonsBySlug:async(slugs:string[])=>{
+   calls.push({operation:'catalog',args:slugs});
+   return {findLesson:(slug:string)=>slugs.includes(slug)&&slug==='hello'?{slug,steps:[{id:'practice'}]}:undefined};
+  }},
   [path.join(root,'lib/prismadb.ts')]:{prismadb:{
    courseLessonProgress:{findMany:capture('progress.read',[]),findUnique:capture('progress.find',null),upsert:capture('progress.write',{})},
    savedCourseWord:{findMany:capture('words.read',[]),upsert:capture('words.write',{}),deleteMany:capture('words.delete',{})},

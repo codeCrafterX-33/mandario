@@ -82,6 +82,7 @@ model User {
   attempts             ExamAttempt[]
   memberships          CourseMembership[]
   examGrants           ExamAccessGrant[]
+  vocabularyReviewReceipts VocabularyReviewReceipt[]
   vocabularyProgress   VocabularyProgress[]
   courseLessonProgress CourseLessonProgress[]
   savedCourseWords     SavedCourseWord[]
@@ -319,11 +320,29 @@ model VocabularyItem {
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 
+  archivedAt DateTime?
+
+  reviewReceipts VocabularyReviewReceipt[]
   progress VocabularyProgress[]
 
   @@index([hskLevel])
   @@index([trackId, lessonNumber])
   @@map("vocabulary_items")
+}
+
+model VocabularyReviewReceipt {
+  userId       String
+  operationId  String @db.Uuid
+  vocabularyId String
+  correct      Boolean
+  createdAt    DateTime @default(now())
+
+  user       User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabulary VocabularyItem @relation(fields: [vocabularyId], references: [id], onDelete: Restrict)
+
+  @@id([userId, operationId])
+  @@index([vocabularyId])
+  @@map("vocabulary_review_receipts")
 }
 
 model VocabularyProgress {
@@ -337,7 +356,7 @@ model VocabularyProgress {
   updatedAt      DateTime  @updatedAt
 
   user       User           @relation(fields: [userId], references: [id], onDelete: Cascade)
-  vocabulary VocabularyItem @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  vocabulary VocabularyItem @relation(fields: [vocabularyId], references: [id], onDelete: Restrict)
 
   @@unique([userId, vocabularyId])
   @@index([userId])
@@ -439,6 +458,14 @@ model SavedCourseWord {
   @@map("saved_course_words")
 }
 
+enum CourseLessonRevisionKind {
+  baseline
+  draft
+  publish
+  restore
+  withdraw
+}
+
 model CourseLesson {
   id           String   @id @default(cuid())
   slug         String   @unique
@@ -457,9 +484,34 @@ model CourseLesson {
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 
+  // Null for legacy imports. Only an explicit editor publish sets or changes this pointer.
+  publishedRevisionId String?
+  publishedRevision   CourseLessonRevision? @relation(fields: [slug, publishedRevisionId], references: [slug, id], onDelete: Restrict, onUpdate: Restrict)
+
   @@unique([trackId, lessonNumber])
   @@index([trackId, unitNumber])
   @@map("course_lessons")
+}
+
+// No parent FK on slug: a brand-new draft must not create a learner-visible lesson row.
+model CourseLessonRevision {
+  id            String                   @id @default(cuid())
+  slug          String
+  version       Int
+  kind          CourseLessonRevisionKind
+  sourceVersion Int?
+  title         String
+  trackId       String
+  lessonNumber  Int
+  unitNumber    Int
+  content       Json
+  createdBy     String
+  createdAt     DateTime                 @default(now())
+  publishedIn   CourseLesson[]
+
+  @@unique([slug, version])
+  @@unique([slug, id])
+  @@map("course_lesson_revisions")
 }
 
 model CourseAudio {

@@ -410,6 +410,7 @@ export const ModelName = {
   ExamAttempt: 'ExamAttempt',
   ExamQuestionPractice: 'ExamQuestionPractice',
   VocabularyItem: 'VocabularyItem',
+  VocabularyReviewReceipt: 'VocabularyReviewReceipt',
   VocabularyProgress: 'VocabularyProgress',
   PageView: 'PageView',
   AuditLog: 'AuditLog',
@@ -418,6 +419,7 @@ export const ModelName = {
   CourseLessonProgress: 'CourseLessonProgress',
   SavedCourseWord: 'SavedCourseWord',
   CourseLesson: 'CourseLesson',
+  CourseLessonRevision: 'CourseLessonRevision',
   CourseAudio: 'CourseAudio',
   LearningGoal: 'LearningGoal',
   ListeningAttempt: 'ListeningAttempt'
@@ -436,7 +438,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "examQuestionPractice" | "vocabularyItem" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseAudio" | "learningGoal" | "listeningAttempt"
+    modelProps: "user" | "characterWritingState" | "characterWritingOperation" | "courseMembership" | "studySession" | "studyNote" | "personalStudyNote" | "examCategory" | "exam" | "question" | "examAttempt" | "examQuestionPractice" | "vocabularyItem" | "vocabularyReviewReceipt" | "vocabularyProgress" | "pageView" | "auditLog" | "stripeEvent" | "examAccessGrant" | "courseLessonProgress" | "savedCourseWord" | "courseLesson" | "courseLessonRevision" | "courseAudio" | "learningGoal" | "listeningAttempt"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -1402,6 +1404,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    VocabularyReviewReceipt: {
+      payload: Prisma.$VocabularyReviewReceiptPayload<ExtArgs>
+      fields: Prisma.VocabularyReviewReceiptFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.VocabularyReviewReceiptFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.VocabularyReviewReceiptFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        findFirst: {
+          args: Prisma.VocabularyReviewReceiptFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.VocabularyReviewReceiptFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        findMany: {
+          args: Prisma.VocabularyReviewReceiptFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>[]
+        }
+        create: {
+          args: Prisma.VocabularyReviewReceiptCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        createMany: {
+          args: Prisma.VocabularyReviewReceiptCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.VocabularyReviewReceiptCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>[]
+        }
+        delete: {
+          args: Prisma.VocabularyReviewReceiptDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        update: {
+          args: Prisma.VocabularyReviewReceiptUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        deleteMany: {
+          args: Prisma.VocabularyReviewReceiptDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.VocabularyReviewReceiptUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.VocabularyReviewReceiptUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>[]
+        }
+        upsert: {
+          args: Prisma.VocabularyReviewReceiptUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VocabularyReviewReceiptPayload>
+        }
+        aggregate: {
+          args: Prisma.VocabularyReviewReceiptAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateVocabularyReviewReceipt>
+        }
+        groupBy: {
+          args: Prisma.VocabularyReviewReceiptGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VocabularyReviewReceiptGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.VocabularyReviewReceiptCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VocabularyReviewReceiptCountAggregateOutputType> | number
+        }
+      }
+    }
     VocabularyProgress: {
       payload: Prisma.$VocabularyProgressPayload<ExtArgs>
       fields: Prisma.VocabularyProgressFieldRefs
@@ -1994,6 +2070,80 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    CourseLessonRevision: {
+      payload: Prisma.$CourseLessonRevisionPayload<ExtArgs>
+      fields: Prisma.CourseLessonRevisionFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.CourseLessonRevisionFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.CourseLessonRevisionFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        findFirst: {
+          args: Prisma.CourseLessonRevisionFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.CourseLessonRevisionFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        findMany: {
+          args: Prisma.CourseLessonRevisionFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>[]
+        }
+        create: {
+          args: Prisma.CourseLessonRevisionCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        createMany: {
+          args: Prisma.CourseLessonRevisionCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        createManyAndReturn: {
+          args: Prisma.CourseLessonRevisionCreateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>[]
+        }
+        delete: {
+          args: Prisma.CourseLessonRevisionDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        update: {
+          args: Prisma.CourseLessonRevisionUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        deleteMany: {
+          args: Prisma.CourseLessonRevisionDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.CourseLessonRevisionUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateManyAndReturn: {
+          args: Prisma.CourseLessonRevisionUpdateManyAndReturnArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>[]
+        }
+        upsert: {
+          args: Prisma.CourseLessonRevisionUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$CourseLessonRevisionPayload>
+        }
+        aggregate: {
+          args: Prisma.CourseLessonRevisionAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateCourseLessonRevision>
+        }
+        groupBy: {
+          args: Prisma.CourseLessonRevisionGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.CourseLessonRevisionGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.CourseLessonRevisionCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.CourseLessonRevisionCountAggregateOutputType> | number
+        }
+      }
+    }
     CourseAudio: {
       payload: Prisma.$CourseAudioPayload<ExtArgs>
       fields: Prisma.CourseAudioFieldRefs
@@ -2460,10 +2610,22 @@ export const VocabularyItemScalarFieldEnum = {
   lessonSlug: 'lessonSlug',
   orderIndex: 'orderIndex',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  archivedAt: 'archivedAt'
 } as const
 
 export type VocabularyItemScalarFieldEnum = (typeof VocabularyItemScalarFieldEnum)[keyof typeof VocabularyItemScalarFieldEnum]
+
+
+export const VocabularyReviewReceiptScalarFieldEnum = {
+  userId: 'userId',
+  operationId: 'operationId',
+  vocabularyId: 'vocabularyId',
+  correct: 'correct',
+  createdAt: 'createdAt'
+} as const
+
+export type VocabularyReviewReceiptScalarFieldEnum = (typeof VocabularyReviewReceiptScalarFieldEnum)[keyof typeof VocabularyReviewReceiptScalarFieldEnum]
 
 
 export const VocabularyProgressScalarFieldEnum = {
@@ -2576,10 +2738,29 @@ export const CourseLessonScalarFieldEnum = {
   stepCount: 'stepCount',
   content: 'content',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  publishedRevisionId: 'publishedRevisionId'
 } as const
 
 export type CourseLessonScalarFieldEnum = (typeof CourseLessonScalarFieldEnum)[keyof typeof CourseLessonScalarFieldEnum]
+
+
+export const CourseLessonRevisionScalarFieldEnum = {
+  id: 'id',
+  slug: 'slug',
+  version: 'version',
+  kind: 'kind',
+  sourceVersion: 'sourceVersion',
+  title: 'title',
+  trackId: 'trackId',
+  lessonNumber: 'lessonNumber',
+  unitNumber: 'unitNumber',
+  content: 'content',
+  createdBy: 'createdBy',
+  createdAt: 'createdAt'
+} as const
+
+export type CourseLessonRevisionScalarFieldEnum = (typeof CourseLessonRevisionScalarFieldEnum)[keyof typeof CourseLessonRevisionScalarFieldEnum]
 
 
 export const CourseAudioScalarFieldEnum = {
@@ -2887,6 +3068,20 @@ export type ListEnumStripeEventStatusFieldRefInput<$PrismaModel> = FieldRefInput
 
 
 /**
+ * Reference to a field of type 'CourseLessonRevisionKind'
+ */
+export type EnumCourseLessonRevisionKindFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'CourseLessonRevisionKind'>
+    
+
+
+/**
+ * Reference to a field of type 'CourseLessonRevisionKind[]'
+ */
+export type ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'CourseLessonRevisionKind[]'>
+    
+
+
+/**
  * Reference to a field of type 'Float'
  */
 export type FloatFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Float'>
@@ -3063,6 +3258,7 @@ export type GlobalOmitConfig = {
   examAttempt?: Prisma.ExamAttemptOmit
   examQuestionPractice?: Prisma.ExamQuestionPracticeOmit
   vocabularyItem?: Prisma.VocabularyItemOmit
+  vocabularyReviewReceipt?: Prisma.VocabularyReviewReceiptOmit
   vocabularyProgress?: Prisma.VocabularyProgressOmit
   pageView?: Prisma.PageViewOmit
   auditLog?: Prisma.AuditLogOmit
@@ -3071,6 +3267,7 @@ export type GlobalOmitConfig = {
   courseLessonProgress?: Prisma.CourseLessonProgressOmit
   savedCourseWord?: Prisma.SavedCourseWordOmit
   courseLesson?: Prisma.CourseLessonOmit
+  courseLessonRevision?: Prisma.CourseLessonRevisionOmit
   courseAudio?: Prisma.CourseAudioOmit
   learningGoal?: Prisma.LearningGoalOmit
   listeningAttempt?: Prisma.ListeningAttemptOmit

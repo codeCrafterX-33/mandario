@@ -56,6 +56,7 @@ export type CourseLessonMinAggregateOutputType = {
   stepCount: number | null
   createdAt: Date | null
   updatedAt: Date | null
+  publishedRevisionId: string | null
 }
 
 export type CourseLessonMaxAggregateOutputType = {
@@ -74,6 +75,7 @@ export type CourseLessonMaxAggregateOutputType = {
   stepCount: number | null
   createdAt: Date | null
   updatedAt: Date | null
+  publishedRevisionId: string | null
 }
 
 export type CourseLessonCountAggregateOutputType = {
@@ -93,6 +95,7 @@ export type CourseLessonCountAggregateOutputType = {
   content: number
   createdAt: number
   updatedAt: number
+  publishedRevisionId: number
   _all: number
 }
 
@@ -127,6 +130,7 @@ export type CourseLessonMinAggregateInputType = {
   stepCount?: true
   createdAt?: true
   updatedAt?: true
+  publishedRevisionId?: true
 }
 
 export type CourseLessonMaxAggregateInputType = {
@@ -145,6 +149,7 @@ export type CourseLessonMaxAggregateInputType = {
   stepCount?: true
   createdAt?: true
   updatedAt?: true
+  publishedRevisionId?: true
 }
 
 export type CourseLessonCountAggregateInputType = {
@@ -164,6 +169,7 @@ export type CourseLessonCountAggregateInputType = {
   content?: true
   createdAt?: true
   updatedAt?: true
+  publishedRevisionId?: true
   _all?: true
 }
 
@@ -270,6 +276,7 @@ export type CourseLessonGroupByOutputType = {
   content: runtime.JsonValue
   createdAt: Date
   updatedAt: Date
+  publishedRevisionId: string | null
   _count: CourseLessonCountAggregateOutputType | null
   _avg: CourseLessonAvgAggregateOutputType | null
   _sum: CourseLessonSumAggregateOutputType | null
@@ -312,6 +319,8 @@ export type CourseLessonWhereInput = {
   content?: Prisma.JsonFilter<"CourseLesson">
   createdAt?: Prisma.DateTimeFilter<"CourseLesson"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"CourseLesson"> | Date | string
+  publishedRevisionId?: Prisma.StringNullableFilter<"CourseLesson"> | string | null
+  publishedRevision?: Prisma.XOR<Prisma.CourseLessonRevisionNullableScalarRelationFilter, Prisma.CourseLessonRevisionWhereInput> | null
 }
 
 export type CourseLessonOrderByWithRelationInput = {
@@ -331,6 +340,8 @@ export type CourseLessonOrderByWithRelationInput = {
   content?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  publishedRevisionId?: Prisma.SortOrderInput | Prisma.SortOrder
+  publishedRevision?: Prisma.CourseLessonRevisionOrderByWithRelationInput
 }
 
 export type CourseLessonWhereUniqueInput = Prisma.AtLeast<{
@@ -354,6 +365,8 @@ export type CourseLessonWhereUniqueInput = Prisma.AtLeast<{
   content?: Prisma.JsonFilter<"CourseLesson">
   createdAt?: Prisma.DateTimeFilter<"CourseLesson"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"CourseLesson"> | Date | string
+  publishedRevisionId?: Prisma.StringNullableFilter<"CourseLesson"> | string | null
+  publishedRevision?: Prisma.XOR<Prisma.CourseLessonRevisionNullableScalarRelationFilter, Prisma.CourseLessonRevisionWhereInput> | null
 }, "id" | "slug" | "trackId_lessonNumber">
 
 export type CourseLessonOrderByWithAggregationInput = {
@@ -373,6 +386,7 @@ export type CourseLessonOrderByWithAggregationInput = {
   content?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  publishedRevisionId?: Prisma.SortOrderInput | Prisma.SortOrder
   _count?: Prisma.CourseLessonCountOrderByAggregateInput
   _avg?: Prisma.CourseLessonAvgOrderByAggregateInput
   _max?: Prisma.CourseLessonMaxOrderByAggregateInput
@@ -400,11 +414,11 @@ export type CourseLessonScalarWhereWithAggregatesInput = {
   content?: Prisma.JsonWithAggregatesFilter<"CourseLesson">
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"CourseLesson"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"CourseLesson"> | Date | string
+  publishedRevisionId?: Prisma.StringNullableWithAggregatesFilter<"CourseLesson"> | string | null
 }
 
 export type CourseLessonCreateInput = {
   id?: string
-  slug: string
   trackId: string
   lessonNumber: number
   unitNumber: number
@@ -419,6 +433,7 @@ export type CourseLessonCreateInput = {
   content: Prisma.JsonNullValueInput | runtime.InputJsonValue
   createdAt?: Date | string
   updatedAt?: Date | string
+  publishedRevision?: Prisma.CourseLessonRevisionCreateNestedOneWithoutPublishedInInput
 }
 
 export type CourseLessonUncheckedCreateInput = {
@@ -438,11 +453,11 @@ export type CourseLessonUncheckedCreateInput = {
   content: Prisma.JsonNullValueInput | runtime.InputJsonValue
   createdAt?: Date | string
   updatedAt?: Date | string
+  publishedRevisionId?: string | null
 }
 
 export type CourseLessonUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  slug?: Prisma.StringFieldUpdateOperationsInput | string
   trackId?: Prisma.StringFieldUpdateOperationsInput | string
   lessonNumber?: Prisma.IntFieldUpdateOperationsInput | number
   unitNumber?: Prisma.IntFieldUpdateOperationsInput | number
@@ -457,6 +472,7 @@ export type CourseLessonUpdateInput = {
   content?: Prisma.JsonNullValueInput | runtime.InputJsonValue
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  publishedRevision?: Prisma.CourseLessonRevisionUpdateOneWithoutPublishedInNestedInput
 }
 
 export type CourseLessonUncheckedUpdateInput = {
@@ -476,6 +492,7 @@ export type CourseLessonUncheckedUpdateInput = {
   content?: Prisma.JsonNullValueInput | runtime.InputJsonValue
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  publishedRevisionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
 }
 
 export type CourseLessonCreateManyInput = {
@@ -495,11 +512,11 @@ export type CourseLessonCreateManyInput = {
   content: Prisma.JsonNullValueInput | runtime.InputJsonValue
   createdAt?: Date | string
   updatedAt?: Date | string
+  publishedRevisionId?: string | null
 }
 
 export type CourseLessonUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  slug?: Prisma.StringFieldUpdateOperationsInput | string
   trackId?: Prisma.StringFieldUpdateOperationsInput | string
   lessonNumber?: Prisma.IntFieldUpdateOperationsInput | number
   unitNumber?: Prisma.IntFieldUpdateOperationsInput | number
@@ -533,6 +550,7 @@ export type CourseLessonUncheckedUpdateManyInput = {
   content?: Prisma.JsonNullValueInput | runtime.InputJsonValue
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  publishedRevisionId?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
 }
 
 export type CourseLessonTrackIdLessonNumberCompoundUniqueInput = {
@@ -557,6 +575,7 @@ export type CourseLessonCountOrderByAggregateInput = {
   content?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  publishedRevisionId?: Prisma.SortOrder
 }
 
 export type CourseLessonAvgOrderByAggregateInput = {
@@ -582,6 +601,7 @@ export type CourseLessonMaxOrderByAggregateInput = {
   stepCount?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  publishedRevisionId?: Prisma.SortOrder
 }
 
 export type CourseLessonMinOrderByAggregateInput = {
@@ -600,6 +620,7 @@ export type CourseLessonMinOrderByAggregateInput = {
   stepCount?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  publishedRevisionId?: Prisma.SortOrder
 }
 
 export type CourseLessonSumOrderByAggregateInput = {
@@ -607,6 +628,215 @@ export type CourseLessonSumOrderByAggregateInput = {
   unitNumber?: Prisma.SortOrder
   wordCount?: Prisma.SortOrder
   stepCount?: Prisma.SortOrder
+}
+
+export type CourseLessonListRelationFilter = {
+  every?: Prisma.CourseLessonWhereInput
+  some?: Prisma.CourseLessonWhereInput
+  none?: Prisma.CourseLessonWhereInput
+}
+
+export type CourseLessonOrderByRelationAggregateInput = {
+  _count?: Prisma.SortOrder
+}
+
+export type CourseLessonCreateNestedManyWithoutPublishedRevisionInput = {
+  create?: Prisma.XOR<Prisma.CourseLessonCreateWithoutPublishedRevisionInput, Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput> | Prisma.CourseLessonCreateWithoutPublishedRevisionInput[] | Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput[]
+  connectOrCreate?: Prisma.CourseLessonCreateOrConnectWithoutPublishedRevisionInput | Prisma.CourseLessonCreateOrConnectWithoutPublishedRevisionInput[]
+  createMany?: Prisma.CourseLessonCreateManyPublishedRevisionInputEnvelope
+  connect?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+}
+
+export type CourseLessonUncheckedCreateNestedManyWithoutPublishedRevisionInput = {
+  create?: Prisma.XOR<Prisma.CourseLessonCreateWithoutPublishedRevisionInput, Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput> | Prisma.CourseLessonCreateWithoutPublishedRevisionInput[] | Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput[]
+  connectOrCreate?: Prisma.CourseLessonCreateOrConnectWithoutPublishedRevisionInput | Prisma.CourseLessonCreateOrConnectWithoutPublishedRevisionInput[]
+  createMany?: Prisma.CourseLessonCreateManyPublishedRevisionInputEnvelope
+  connect?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+}
+
+export type CourseLessonUpdateManyWithoutPublishedRevisionNestedInput = {
+  create?: Prisma.XOR<Prisma.CourseLessonCreateWithoutPublishedRevisionInput, Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput> | Prisma.CourseLessonCreateWithoutPublishedRevisionInput[] | Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput[]
+  connectOrCreate?: Prisma.CourseLessonCreateOrConnectWithoutPublishedRevisionInput | Prisma.CourseLessonCreateOrConnectWithoutPublishedRevisionInput[]
+  upsert?: Prisma.CourseLessonUpsertWithWhereUniqueWithoutPublishedRevisionInput | Prisma.CourseLessonUpsertWithWhereUniqueWithoutPublishedRevisionInput[]
+  createMany?: Prisma.CourseLessonCreateManyPublishedRevisionInputEnvelope
+  set?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+  disconnect?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+  delete?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+  connect?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+  update?: Prisma.CourseLessonUpdateWithWhereUniqueWithoutPublishedRevisionInput | Prisma.CourseLessonUpdateWithWhereUniqueWithoutPublishedRevisionInput[]
+  updateMany?: Prisma.CourseLessonUpdateManyWithWhereWithoutPublishedRevisionInput | Prisma.CourseLessonUpdateManyWithWhereWithoutPublishedRevisionInput[]
+  deleteMany?: Prisma.CourseLessonScalarWhereInput | Prisma.CourseLessonScalarWhereInput[]
+}
+
+export type CourseLessonUncheckedUpdateManyWithoutPublishedRevisionNestedInput = {
+  create?: Prisma.XOR<Prisma.CourseLessonCreateWithoutPublishedRevisionInput, Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput> | Prisma.CourseLessonCreateWithoutPublishedRevisionInput[] | Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput[]
+  connectOrCreate?: Prisma.CourseLessonCreateOrConnectWithoutPublishedRevisionInput | Prisma.CourseLessonCreateOrConnectWithoutPublishedRevisionInput[]
+  upsert?: Prisma.CourseLessonUpsertWithWhereUniqueWithoutPublishedRevisionInput | Prisma.CourseLessonUpsertWithWhereUniqueWithoutPublishedRevisionInput[]
+  createMany?: Prisma.CourseLessonCreateManyPublishedRevisionInputEnvelope
+  set?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+  disconnect?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+  delete?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+  connect?: Prisma.CourseLessonWhereUniqueInput | Prisma.CourseLessonWhereUniqueInput[]
+  update?: Prisma.CourseLessonUpdateWithWhereUniqueWithoutPublishedRevisionInput | Prisma.CourseLessonUpdateWithWhereUniqueWithoutPublishedRevisionInput[]
+  updateMany?: Prisma.CourseLessonUpdateManyWithWhereWithoutPublishedRevisionInput | Prisma.CourseLessonUpdateManyWithWhereWithoutPublishedRevisionInput[]
+  deleteMany?: Prisma.CourseLessonScalarWhereInput | Prisma.CourseLessonScalarWhereInput[]
+}
+
+export type CourseLessonCreateWithoutPublishedRevisionInput = {
+  id?: string
+  trackId: string
+  lessonNumber: number
+  unitNumber: number
+  unitTitle: string
+  title: string
+  chineseTitle: string
+  pinyinTitle: string
+  subtitle: string
+  status?: string
+  wordCount?: number
+  stepCount?: number
+  content: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type CourseLessonUncheckedCreateWithoutPublishedRevisionInput = {
+  id?: string
+  trackId: string
+  lessonNumber: number
+  unitNumber: number
+  unitTitle: string
+  title: string
+  chineseTitle: string
+  pinyinTitle: string
+  subtitle: string
+  status?: string
+  wordCount?: number
+  stepCount?: number
+  content: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type CourseLessonCreateOrConnectWithoutPublishedRevisionInput = {
+  where: Prisma.CourseLessonWhereUniqueInput
+  create: Prisma.XOR<Prisma.CourseLessonCreateWithoutPublishedRevisionInput, Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput>
+}
+
+export type CourseLessonCreateManyPublishedRevisionInputEnvelope = {
+  data: Prisma.CourseLessonCreateManyPublishedRevisionInput | Prisma.CourseLessonCreateManyPublishedRevisionInput[]
+  skipDuplicates?: boolean
+}
+
+export type CourseLessonUpsertWithWhereUniqueWithoutPublishedRevisionInput = {
+  where: Prisma.CourseLessonWhereUniqueInput
+  update: Prisma.XOR<Prisma.CourseLessonUpdateWithoutPublishedRevisionInput, Prisma.CourseLessonUncheckedUpdateWithoutPublishedRevisionInput>
+  create: Prisma.XOR<Prisma.CourseLessonCreateWithoutPublishedRevisionInput, Prisma.CourseLessonUncheckedCreateWithoutPublishedRevisionInput>
+}
+
+export type CourseLessonUpdateWithWhereUniqueWithoutPublishedRevisionInput = {
+  where: Prisma.CourseLessonWhereUniqueInput
+  data: Prisma.XOR<Prisma.CourseLessonUpdateWithoutPublishedRevisionInput, Prisma.CourseLessonUncheckedUpdateWithoutPublishedRevisionInput>
+}
+
+export type CourseLessonUpdateManyWithWhereWithoutPublishedRevisionInput = {
+  where: Prisma.CourseLessonScalarWhereInput
+  data: Prisma.XOR<Prisma.CourseLessonUpdateManyMutationInput, Prisma.CourseLessonUncheckedUpdateManyWithoutPublishedRevisionInput>
+}
+
+export type CourseLessonScalarWhereInput = {
+  AND?: Prisma.CourseLessonScalarWhereInput | Prisma.CourseLessonScalarWhereInput[]
+  OR?: Prisma.CourseLessonScalarWhereInput[]
+  NOT?: Prisma.CourseLessonScalarWhereInput | Prisma.CourseLessonScalarWhereInput[]
+  id?: Prisma.StringFilter<"CourseLesson"> | string
+  slug?: Prisma.StringFilter<"CourseLesson"> | string
+  trackId?: Prisma.StringFilter<"CourseLesson"> | string
+  lessonNumber?: Prisma.IntFilter<"CourseLesson"> | number
+  unitNumber?: Prisma.IntFilter<"CourseLesson"> | number
+  unitTitle?: Prisma.StringFilter<"CourseLesson"> | string
+  title?: Prisma.StringFilter<"CourseLesson"> | string
+  chineseTitle?: Prisma.StringFilter<"CourseLesson"> | string
+  pinyinTitle?: Prisma.StringFilter<"CourseLesson"> | string
+  subtitle?: Prisma.StringFilter<"CourseLesson"> | string
+  status?: Prisma.StringFilter<"CourseLesson"> | string
+  wordCount?: Prisma.IntFilter<"CourseLesson"> | number
+  stepCount?: Prisma.IntFilter<"CourseLesson"> | number
+  content?: Prisma.JsonFilter<"CourseLesson">
+  createdAt?: Prisma.DateTimeFilter<"CourseLesson"> | Date | string
+  updatedAt?: Prisma.DateTimeFilter<"CourseLesson"> | Date | string
+  publishedRevisionId?: Prisma.StringNullableFilter<"CourseLesson"> | string | null
+}
+
+export type CourseLessonCreateManyPublishedRevisionInput = {
+  id?: string
+  trackId: string
+  lessonNumber: number
+  unitNumber: number
+  unitTitle: string
+  title: string
+  chineseTitle: string
+  pinyinTitle: string
+  subtitle: string
+  status?: string
+  wordCount?: number
+  stepCount?: number
+  content: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type CourseLessonUpdateWithoutPublishedRevisionInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  trackId?: Prisma.StringFieldUpdateOperationsInput | string
+  lessonNumber?: Prisma.IntFieldUpdateOperationsInput | number
+  unitNumber?: Prisma.IntFieldUpdateOperationsInput | number
+  unitTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  title?: Prisma.StringFieldUpdateOperationsInput | string
+  chineseTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  pinyinTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  subtitle?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.StringFieldUpdateOperationsInput | string
+  wordCount?: Prisma.IntFieldUpdateOperationsInput | number
+  stepCount?: Prisma.IntFieldUpdateOperationsInput | number
+  content?: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type CourseLessonUncheckedUpdateWithoutPublishedRevisionInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  trackId?: Prisma.StringFieldUpdateOperationsInput | string
+  lessonNumber?: Prisma.IntFieldUpdateOperationsInput | number
+  unitNumber?: Prisma.IntFieldUpdateOperationsInput | number
+  unitTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  title?: Prisma.StringFieldUpdateOperationsInput | string
+  chineseTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  pinyinTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  subtitle?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.StringFieldUpdateOperationsInput | string
+  wordCount?: Prisma.IntFieldUpdateOperationsInput | number
+  stepCount?: Prisma.IntFieldUpdateOperationsInput | number
+  content?: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type CourseLessonUncheckedUpdateManyWithoutPublishedRevisionInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  trackId?: Prisma.StringFieldUpdateOperationsInput | string
+  lessonNumber?: Prisma.IntFieldUpdateOperationsInput | number
+  unitNumber?: Prisma.IntFieldUpdateOperationsInput | number
+  unitTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  title?: Prisma.StringFieldUpdateOperationsInput | string
+  chineseTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  pinyinTitle?: Prisma.StringFieldUpdateOperationsInput | string
+  subtitle?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.StringFieldUpdateOperationsInput | string
+  wordCount?: Prisma.IntFieldUpdateOperationsInput | number
+  stepCount?: Prisma.IntFieldUpdateOperationsInput | number
+  content?: Prisma.JsonNullValueInput | runtime.InputJsonValue
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
 
@@ -628,6 +858,8 @@ export type CourseLessonSelect<ExtArgs extends runtime.Types.Extensions.Internal
   content?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  publishedRevisionId?: boolean
+  publishedRevision?: boolean | Prisma.CourseLesson$publishedRevisionArgs<ExtArgs>
 }, ExtArgs["result"]["courseLesson"]>
 
 export type CourseLessonSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -647,6 +879,8 @@ export type CourseLessonSelectCreateManyAndReturn<ExtArgs extends runtime.Types.
   content?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  publishedRevisionId?: boolean
+  publishedRevision?: boolean | Prisma.CourseLesson$publishedRevisionArgs<ExtArgs>
 }, ExtArgs["result"]["courseLesson"]>
 
 export type CourseLessonSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
@@ -666,6 +900,8 @@ export type CourseLessonSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.
   content?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  publishedRevisionId?: boolean
+  publishedRevision?: boolean | Prisma.CourseLesson$publishedRevisionArgs<ExtArgs>
 }, ExtArgs["result"]["courseLesson"]>
 
 export type CourseLessonSelectScalar = {
@@ -685,13 +921,25 @@ export type CourseLessonSelectScalar = {
   content?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  publishedRevisionId?: boolean
 }
 
-export type CourseLessonOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "slug" | "trackId" | "lessonNumber" | "unitNumber" | "unitTitle" | "title" | "chineseTitle" | "pinyinTitle" | "subtitle" | "status" | "wordCount" | "stepCount" | "content" | "createdAt" | "updatedAt", ExtArgs["result"]["courseLesson"]>
+export type CourseLessonOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "slug" | "trackId" | "lessonNumber" | "unitNumber" | "unitTitle" | "title" | "chineseTitle" | "pinyinTitle" | "subtitle" | "status" | "wordCount" | "stepCount" | "content" | "createdAt" | "updatedAt" | "publishedRevisionId", ExtArgs["result"]["courseLesson"]>
+export type CourseLessonInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  publishedRevision?: boolean | Prisma.CourseLesson$publishedRevisionArgs<ExtArgs>
+}
+export type CourseLessonIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  publishedRevision?: boolean | Prisma.CourseLesson$publishedRevisionArgs<ExtArgs>
+}
+export type CourseLessonIncludeUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  publishedRevision?: boolean | Prisma.CourseLesson$publishedRevisionArgs<ExtArgs>
+}
 
 export type $CourseLessonPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "CourseLesson"
-  objects: {}
+  objects: {
+    publishedRevision: Prisma.$CourseLessonRevisionPayload<ExtArgs> | null
+  }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
     slug: string
@@ -709,6 +957,7 @@ export type $CourseLessonPayload<ExtArgs extends runtime.Types.Extensions.Intern
     content: runtime.JsonValue
     createdAt: Date
     updatedAt: Date
+    publishedRevisionId: string | null
   }, ExtArgs["result"]["courseLesson"]>
   composites: {}
 }
@@ -1103,6 +1352,7 @@ readonly fields: CourseLessonFieldRefs;
  */
 export interface Prisma__CourseLessonClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
+  publishedRevision<T extends Prisma.CourseLesson$publishedRevisionArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.CourseLesson$publishedRevisionArgs<ExtArgs>>): Prisma.Prisma__CourseLessonRevisionClient<runtime.Types.Result.GetResult<Prisma.$CourseLessonRevisionPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1148,6 +1398,7 @@ export interface CourseLessonFieldRefs {
   readonly content: Prisma.FieldRef<"CourseLesson", 'Json'>
   readonly createdAt: Prisma.FieldRef<"CourseLesson", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"CourseLesson", 'DateTime'>
+  readonly publishedRevisionId: Prisma.FieldRef<"CourseLesson", 'String'>
 }
     
 
@@ -1164,6 +1415,10 @@ export type CourseLessonFindUniqueArgs<ExtArgs extends runtime.Types.Extensions.
    * Omit specific fields from the CourseLesson
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
   /**
    * Filter, which CourseLesson to fetch.
    */
@@ -1183,6 +1438,10 @@ export type CourseLessonFindUniqueOrThrowArgs<ExtArgs extends runtime.Types.Exte
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
   /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
+  /**
    * Filter, which CourseLesson to fetch.
    */
   where: Prisma.CourseLessonWhereUniqueInput
@@ -1200,6 +1459,10 @@ export type CourseLessonFindFirstArgs<ExtArgs extends runtime.Types.Extensions.I
    * Omit specific fields from the CourseLesson
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
   /**
    * Filter, which CourseLesson to fetch.
    */
@@ -1249,6 +1512,10 @@ export type CourseLessonFindFirstOrThrowArgs<ExtArgs extends runtime.Types.Exten
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
   /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
+  /**
    * Filter, which CourseLesson to fetch.
    */
   where?: Prisma.CourseLessonWhereInput
@@ -1296,6 +1563,10 @@ export type CourseLessonFindManyArgs<ExtArgs extends runtime.Types.Extensions.In
    * Omit specific fields from the CourseLesson
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
   /**
    * Filter, which CourseLessons to fetch.
    */
@@ -1345,6 +1616,10 @@ export type CourseLessonCreateArgs<ExtArgs extends runtime.Types.Extensions.Inte
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
   /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
+  /**
    * The data needed to create a CourseLesson.
    */
   data: Prisma.XOR<Prisma.CourseLessonCreateInput, Prisma.CourseLessonUncheckedCreateInput>
@@ -1378,6 +1653,10 @@ export type CourseLessonCreateManyAndReturnArgs<ExtArgs extends runtime.Types.Ex
    */
   data: Prisma.CourseLessonCreateManyInput | Prisma.CourseLessonCreateManyInput[]
   skipDuplicates?: boolean
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonIncludeCreateManyAndReturn<ExtArgs> | null
 }
 
 /**
@@ -1392,6 +1671,10 @@ export type CourseLessonUpdateArgs<ExtArgs extends runtime.Types.Extensions.Inte
    * Omit specific fields from the CourseLesson
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
   /**
    * The data needed to update a CourseLesson.
    */
@@ -1444,6 +1727,10 @@ export type CourseLessonUpdateManyAndReturnArgs<ExtArgs extends runtime.Types.Ex
    * Limit how many CourseLessons to update.
    */
   limit?: number
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonIncludeUpdateManyAndReturn<ExtArgs> | null
 }
 
 /**
@@ -1458,6 +1745,10 @@ export type CourseLessonUpsertArgs<ExtArgs extends runtime.Types.Extensions.Inte
    * Omit specific fields from the CourseLesson
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
   /**
    * The filter to search for the CourseLesson to update in case it exists.
    */
@@ -1485,6 +1776,10 @@ export type CourseLessonDeleteArgs<ExtArgs extends runtime.Types.Extensions.Inte
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
   /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
+  /**
    * Filter which CourseLesson to delete.
    */
   where: Prisma.CourseLessonWhereUniqueInput
@@ -1505,6 +1800,25 @@ export type CourseLessonDeleteManyArgs<ExtArgs extends runtime.Types.Extensions.
 }
 
 /**
+ * CourseLesson.publishedRevision
+ */
+export type CourseLesson$publishedRevisionArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the CourseLessonRevision
+   */
+  select?: Prisma.CourseLessonRevisionSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the CourseLessonRevision
+   */
+  omit?: Prisma.CourseLessonRevisionOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonRevisionInclude<ExtArgs> | null
+  where?: Prisma.CourseLessonRevisionWhereInput
+}
+
+/**
  * CourseLesson without action
  */
 export type CourseLessonDefaultArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
@@ -1516,4 +1830,8 @@ export type CourseLessonDefaultArgs<ExtArgs extends runtime.Types.Extensions.Int
    * Omit specific fields from the CourseLesson
    */
   omit?: Prisma.CourseLessonOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CourseLessonInclude<ExtArgs> | null
 }

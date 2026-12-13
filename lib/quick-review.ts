@@ -1,7 +1,11 @@
 import { findChineseLesson } from './chinese-course';
 import { grammarPractice } from './course-practice';
-import type { ChineseLesson } from './chinese-course-types';
+import { hskTrackIds, isCourseTrackId, type ChineseLesson } from './chinese-course-types';
 import { buildVocabularyQuizOptions } from './vocabulary-quiz';
+
+export function quickReviewTracks(track: unknown) {
+  return isCourseTrackId(track) ? [track] : track === 'hsk' ? [...hskTrackIds] : undefined;
+}
 
 export type DueReviewWord = {
   id: string; hanzi: string; english: string; hskLevel: number; dueAt: string;
@@ -12,10 +16,10 @@ export type QuickReviewItem = {
   choices: string[]; answer: number; explanation: string; dueAt?: string;
 };
 
-export function recentReviewLesson(rows: { lessonSlug: string; completedSteps: string[] }[]) {
+export function recentReviewLesson(rows: { lessonSlug: string; completedSteps: string[] }[], findLesson = findChineseLesson) {
   let lastVisited: ChineseLesson | undefined;
   for (const row of rows) {
-    const lesson = findChineseLesson(row.lessonSlug);
+    const lesson = findLesson(row.lessonSlug);
     if (!lesson) continue;
     lastVisited ??= lesson;
     if (lesson.steps.some(step => ['grammar', 'pattern', 'exercises'].includes(step.kind) && row.completedSteps.includes(step.id))) return lesson;

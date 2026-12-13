@@ -5,7 +5,11 @@ import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useClerk, useUser } from "@clerk/nextjs";
-import { BarChart3, BookOpen, ChevronDown, ClipboardList, GraduationCap, Headphones, Home, Layers, ListChecks, LogOut, Menu, PenLine, Settings, ShieldCheck, UserRound } from "lucide-react";
+import {
+  BarChart3, BookOpen, Brain, ChevronDown, ChevronRight, ClipboardList, GraduationCap, Headphones,
+  Home, Layers, Library, ListChecks, LogIn, LogOut, Menu, NotebookPen, PenLine, Settings,
+  ShieldCheck, Target, UserRound, UserRoundPlus,
+} from "lucide-react";
 import gsap from "gsap";
 import "./litho-header.css";
 
@@ -100,18 +104,36 @@ function HeaderView({
       { duration: 0.45, ease: "back.out(1.7)", autoAlpha: 0, y: -40, stagger: { amount: 0.18 } }, 0);
 
     let open = false;
+    let hoverOnly = false;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const setOpen = (value: boolean) => {
+      if (open === value) return;
       open = value;
       trigger.setAttribute("aria-expanded", String(value));
       list.inert = !value;
-      if (value) menuTl.play();
-      else menuTl.reverse();
+      if (value) {
+        list.scrollTop = 0;
+        menuTl.play();
+      } else {
+        hoverOnly = false;
+        menuTl.reverse();
+      }
+      if (reduced) menuTl.progress(value ? 1 : 0);
     };
-    const onEnter = () => { if (!isMobile) setOpen(true); };
+    const onEnter = (event: PointerEvent) => {
+      if (!isMobile && !open && event.pointerType === "mouse") {
+        hoverOnly = true;
+        setOpen(true);
+      }
+    };
     const onLeave = () => {
       if (!isMobile && !parent.contains(document.activeElement)) setOpen(false);
     };
-    const onClick = () => setOpen(!open);
+    const onClick = () => {
+      // The first click following a hover should keep the menu open.
+      if (hoverOnly) hoverOnly = false;
+      else setOpen(!open);
+    };
     const onFocus = (event: FocusEvent) => {
       if (event.target !== trigger) setOpen(true);
     };
@@ -141,11 +163,12 @@ function HeaderView({
     };
     const onItemClick = (event: MouseEvent) => {
       if (event.target instanceof Element && event.target.closest("a, button")) {
+        if (event.target.closest(".litho-close")) trigger.focus();
         setOpen(false);
       }
     };
 
-    parent.addEventListener("mouseenter", onEnter);
+    parent.addEventListener("pointerenter", onEnter);
     parent.addEventListener("mouseleave", onLeave);
     trigger.addEventListener("click", onClick);
     parent.addEventListener("focusin", onFocus);
@@ -154,7 +177,7 @@ function HeaderView({
     list.addEventListener("click", onItemClick);
     document.addEventListener("pointerdown", onOutside);
     return () => {
-      parent.removeEventListener("mouseenter", onEnter);
+      parent.removeEventListener("pointerenter", onEnter);
       parent.removeEventListener("mouseleave", onLeave);
       trigger.removeEventListener("click", onClick);
       parent.removeEventListener("focusin", onFocus);
@@ -166,22 +189,38 @@ function HeaderView({
     };
   }, [pathname, isMobile, hasAccount]);
 
-  const links = [
-    { href: isHome ? "#home" : "/", label: "Home", icon: Home },
-    ...(isHome ? [{ href: "#craft", label: "Curriculum", icon: BookOpen }, { href: "#guild", label: "HSK Pathway", icon: GraduationCap }] : []),
-    { href: "/hsk-exams", label: "HSK Exams", icon: ClipboardList },
-    { href: "/learn", label: "Learn Chinese", icon: BookOpen },
-    { href: "/learn/hsk/listening", label: "Listening Lab", icon: Headphones },
-    { href: "/learn/characters", label: "Character Lab", icon: PenLine },
-    { href: "/quizzes", label: "Quizzes", icon: ListChecks },
-    { href: "/vocabulary", label: "Vocabulary", icon: Layers },
-    ...(account ? [
-      { href: "/profile", label: "Learning dashboard", icon: UserRound },
+  // Mirror the app's StudyMenu; on web, /profile is the dashboard itself.
+  const groups = [
+    { title: "Learn", links: [
+      { href: isHome ? "#home" : "/", label: "Home", icon: Home },
+      { href: "/learn", label: "Learn Chinese", icon: BookOpen },
+      { href: "/learn/hsk/listening", label: "Listening Lab", icon: Headphones },
+      { href: "/learn/characters", label: "Character Lab", icon: PenLine },
+      { href: "/vocabulary", label: "Vocabulary", icon: Layers },
+      ...(isHome ? [
+        { href: "#craft", label: "Curriculum", icon: BookOpen },
+        { href: "#guild", label: "HSK Pathway", icon: GraduationCap },
+      ] : []),
+    ] },
+    { title: "Practice", links: [
+      { href: "/hsk-exams", label: "HSK Exams", icon: ClipboardList },
+      { href: "/quizzes", label: "Quizzes", icon: ListChecks },
+      { href: "/learn/quick-review", label: "Quick Review", icon: Brain },
+      { href: "/learn/revision", label: "Lesson Revision", icon: Library },
+    ] },
+    ...(account ? [{ title: "Your learning", links: [
       { href: "/profile/progress", label: "Your progress", icon: BarChart3 },
+      { href: "/profile#learning-goal-heading", label: "Learning goal", icon: Target },
       { href: "/profile/review", label: "Review queue", icon: ListChecks },
+      { href: "/profile/notes", label: "Study notes", icon: NotebookPen },
+    ] }] : []),
+    { title: "Account", links: account ? [
       { href: "/profile/settings", label: "Account settings", icon: Settings },
       ...(account.isAdmin ? [{ href: "/admin", label: "Admin dashboard", icon: ShieldCheck }] : []),
-    ] : []),
+    ] : isAccountLoading ? [] : [
+      { href: "/sign-in", label: "Sign in", icon: LogIn },
+      { href: "/sign-up", label: "Join", icon: UserRoundPlus },
+    ] },
   ];
 
   return (
@@ -215,30 +254,55 @@ function HeaderView({
                   </>
                 ) : <Menu aria-hidden="true" size={24} />}
               </button>
-              <ul aria-label={account ? "Account and navigation" : "Site navigation"} className="litho-dropdown" id={menuId}>
+              <ul aria-label={account ? "Account and navigation" : "Site navigation"} className="litho-dropdown" id={menuId} data-lenis-prevent>
                 {account && (
-                  <li className="litho-menu-identity">
-                    <strong>{account.name}</strong>
-                    <span>{account.email}</span>
+                  <li className="litho-menu-dashboard">
+                    <Link href="/profile" prefetch={false} aria-current={pathname === "/profile" ? "page" : undefined}>
+                      <BarChart3 aria-hidden="true" className="litho-menu-icon" size={21} />
+                      Learning Dashboard
+                      <ChevronRight aria-hidden="true" className="litho-menu-icon" size={17} />
+                    </Link>
                   </li>
                 )}
-                {links.map(({ href, label, icon: Icon }) => (
-                  <li key={href}><Link aria-current={pathname === href ? "page" : undefined} href={href} prefetch={false}><Icon aria-hidden="true" className="litho-menu-icon" size={18} />{label}</Link></li>
-                ))}
-                {account && (
-                  <li>
-                    <button className="litho-menu-logout" disabled={isSigningOut} onClick={async () => {
-                      setIsSigningOut(true);
-                      setSignOutError(null);
-                      try { await onSignOut?.(); } catch {
-                        setIsSigningOut(false);
-                        setSignOutError("Could not log out. Please try again.");
-                      }
-                    }} type="button"><LogOut aria-hidden="true" className="litho-menu-icon" size={18} />{isSigningOut ? "Logging out…" : "Log out"}</button>
-                  </li>
-                )}
-                {signOutError && <li className="litho-menu-error" role="alert">{signOutError}</li>}
-                <li className="litho-close"><button type="button">close</button></li>
+                {groups.map(({ title, links }, index) => {
+                  const labelId = `${menuId}-group-${index}`;
+                  const isAccount = title === "Account";
+                  return (
+                    <li className="litho-menu-group" key={title}>
+                      <h2 className="litho-menu-heading" id={labelId}>{title}</h2>
+                      {isAccount && account && (
+                        <div className="litho-menu-identity">
+                          <strong>{account.name}</strong>
+                          <span>{account.email}</span>
+                        </div>
+                      )}
+                      {isAccount && isAccountLoading && <span role="status" className="litho-menu-loading">Loading account…</span>}
+                      <ul aria-labelledby={labelId}>
+                        {links.map(({ href, label, icon: Icon }) => (
+                          <li key={href}>
+                            <Link aria-current={pathname === href || href === "#home" ? "page" : undefined} href={href} prefetch={false}>
+                              <Icon aria-hidden="true" className="litho-menu-icon" size={18} />{label}
+                            </Link>
+                          </li>
+                        ))}
+                        {isAccount && account && (
+                          <li>
+                            <button className="litho-menu-logout" disabled={isSigningOut} onClick={async () => {
+                              setIsSigningOut(true);
+                              setSignOutError(null);
+                              try { await onSignOut?.(); } catch {
+                                setIsSigningOut(false);
+                                setSignOutError("Could not log out. Please try again.");
+                              }
+                            }} type="button"><LogOut aria-hidden="true" className="litho-menu-icon" size={18} />{isSigningOut ? "Logging out…" : "Log out"}</button>
+                          </li>
+                        )}
+                        {isAccount && signOutError && <li className="litho-menu-error" role="alert">{signOutError}</li>}
+                      </ul>
+                    </li>
+                  );
+                })}
+                <li className="litho-close"><button type="button">Close menu</button></li>
               </ul>
             </li>
           </ul>

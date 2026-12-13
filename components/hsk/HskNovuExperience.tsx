@@ -1312,14 +1312,14 @@ export function HskNovuExperience({
             <div className="novu-copy novu-copy-1">
               <span className="novu-line">
                 <span>
-                  <strong>OFFICIAL TIMED,</strong> READY
+                  <strong>TIMED PRACTICE</strong>
                 </span>
               </span>
               <span className="novu-line">
-                <span>TO BENCHMARK YOUR</span>
+                <span>FOR LISTENING</span>
               </span>
               <span className="novu-line">
-                <span>MANDARIN</span>
+                <span>AND READING</span>
               </span>
             </div>
 
@@ -1344,7 +1344,7 @@ export function HskNovuExperience({
             </div>
 
             <div className="novu-label novu-tag">
-              <span>HSK2026.</span>
+              <span>HSK 2.0</span>
               <svg
                 aria-hidden="true"
                 className="novu-tag-arrow"
@@ -1385,9 +1385,8 @@ export function HskNovuExperience({
                   </span>
                 </h2>
                 <p className="novu-panel-body">
-                  Train with official-style <span className="novu-accent">HSK</span> exam rooms
-                  featuring section timers, listening audio labs, and automatic local progress
-                  recovery.
+                  The <span className="novu-accent">HSK 2.0</span> archive includes full papers
+                  for levels 1 and 2. Levels 3–6 cover listening and reading only, without writing.
                 </p>
               </article>
 
@@ -1395,16 +1394,15 @@ export function HskNovuExperience({
                 <div className="novu-panel-label">2 /</div>
                 <h2 className="novu-panel-heading">
                   <span className="novu-line">
-                    <span>MASTER THE</span>
+                    <span>REVIEW YOUR</span>
                   </span>
                   <span className="novu-line">
-                    <span>FULL PATHWAY</span>
+                    <span>ANSWERS</span>
                   </span>
                 </h2>
                 <p className="novu-panel-body">
-                  Move from 150 beginner characters to advanced fluency. Review every{" "}
-                  <span className="novu-accent">MANDARIO</span> attempt with instant pinyin and
-                  grammar breakdowns.
+                  Check your <span className="novu-accent">practice score</span> for each section
+                  and revisit the questions you missed.
                 </p>
               </article>
 

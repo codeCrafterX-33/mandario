@@ -1,4 +1,4 @@
-import { isAttemptAnswer, type DatabaseAttemptState, type AttemptAnswer } from "@/lib/exam-attempt";
+import { isAttemptAnswer, type DatabaseAttemptState, type AttemptAnswer, type ExamSheet } from "@/lib/exam-attempt";
 
 export type LocalAttemptState = {
   version: 2;
@@ -74,7 +74,7 @@ export function getAttemptRecovery(
   if (
     !backup ||
     backup.attemptId !== initial.id ||
-    backup.expiresAt !== initial.expiresAt ||
+    Date.parse(backup.expiresAt) < Date.parse(initial.expiresAt) ||
     initial.status !== "IN_PROGRESS" ||
     Date.parse(initial.expiresAt) <= now ||
     getProgressSnapshot(backup) === getProgressSnapshot(initial)
@@ -82,5 +82,19 @@ export function getAttemptRecovery(
     return { backup: null, conflict: false };
   }
 
-  return { backup, conflict: backup.baseRevision !== initial.progressRevision };
+  return { backup, conflict: backup.expiresAt !== initial.expiresAt || backup.baseRevision !== initial.progressRevision };
+}
+
+/** Keep the saved version of every answer unless the learner explicitly opts
+ * into the device's version. Existing answers are never removed wholesale. */
+export function reconcileExamAnswers(saved: ExamSheet, local: ExamSheet, selectedIds: readonly number[]): ExamSheet {
+  const selectedAnswers = { ...saved.selectedAnswers };
+  for (const id of selectedIds) {
+    const answer = local.selectedAnswers[id];
+    if (answer !== undefined) selectedAnswers[id] = answer;
+  }
+  return {
+    currentQuestionIndex: local.currentQuestionIndex, selectedAnswers,
+    reviewQuestionIds: [...new Set([...saved.reviewQuestionIds, ...local.reviewQuestionIds])].sort((a,b) => a-b),
+  };
 }

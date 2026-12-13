@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import { WebScreenSkeleton } from "@/components/ui/WebScreenSkeleton";
 import Link from "next/link";
 import { HskReadiness } from "@/components/profile/HskReadiness";
 import { LearningProgressSummary } from "@/components/profile/LearningProgressSummary";
@@ -20,30 +22,7 @@ export default async function ProfileProgressPage({ searchParams }: {
 
   const now = new Date();
   const filter = parseExamHistoryQuery(await searchParams);
-  const where = examHistoryWhere(userId, filter.status, filter.level, now);
-  const [matchingCount, completedCount, activeCount, expiredCount] = await Promise.all([
-    prismadb.examAttempt.count({ where }),
-    prismadb.examAttempt.count({ where: examHistoryWhere(userId, "completed", null, now) }),
-    prismadb.examAttempt.count({ where: examHistoryWhere(userId, "active", null, now) }),
-    prismadb.examAttempt.count({ where: examHistoryWhere(userId, "expired", null, now) }),
-  ]);
-  const summary = { completed: completedCount, active: activeCount, expired: expiredCount };
-  const totalCount = completedCount + activeCount + expiredCount;
-  const totalPages = Math.max(1, Math.ceil(matchingCount / EXAM_HISTORY_PAGE_SIZE));
-  const page = Math.min(filter.page, totalPages);
-  const attempts = await prismadb.examAttempt.findMany({
-    where,
-    orderBy: [{ updatedAt: "desc" }, { id: "desc" }],
-    skip: (page - 1) * EXAM_HISTORY_PAGE_SIZE,
-    take: EXAM_HISTORY_PAGE_SIZE,
-    select: {
-      id: true, status: true, score: true, correctCount: true, expiresAt: true,
-      exam: { select: { title: true, slug: true, hskLevel: true } },
-    },
-  });
-  const pageHref = (target: number) => `/profile/progress?${new URLSearchParams({
-    status: filter.status, level: filter.level?.toString() ?? "all", page: String(target),
-  })}#exam-history-heading`;
+  const totals = readAttemptSummary(userId, now);
 
   return (
     <main className={styles.page}>
@@ -63,22 +42,14 @@ export default async function ProfileProgressPage({ searchParams }: {
           </Link>
         </header>
 
-        <LearningProgressSummary userId={userId} />
+        <Suspense fallback={<WebScreenSkeleton variant="dashboard" label="Loading your learning progress" />}>
+          <LearningProgressSummary userId={userId} />
+        </Suspense>
         <HskReadiness userId={userId} selectedLevel={filter.level} />
 
-        <section className={styles.summary} aria-label="Quiz and exam attempt summary">
-          {[
-            { label: "Completed", value: summary.completed, icon: Check },
-            { label: "In progress", value: summary.active, icon: BookOpen },
-            { label: "To finalize", value: summary.expired, icon: Clock3 },
-          ].map(({ label, value, icon: Icon }) => (
-            <div key={label} className={styles.stat}>
-              <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
-              <span className={styles.statValue}>{String(value).padStart(2, "0")}</span>
-              <span className={styles.statLabel}>{label}</span>
-            </div>
-          ))}
-        </section>
+        <Suspense fallback={<WebScreenSkeleton variant="summary" label="Loading exam totals" className="mb-10" />}>
+          <AttemptSummary totals={totals} />
+        </Suspense>
 
         <section aria-labelledby="exam-history-heading">
           <div className={styles.listHeading}>
@@ -109,62 +80,130 @@ export default async function ProfileProgressPage({ searchParams }: {
               <Link href="/profile/progress#exam-history-heading" prefetch={false} className={styles.reset}>Clear filters</Link>
             )}
           </form>
-          <p className={styles.resultCount} role="status">
-            {matchingCount === 0 ? "No matching attempts" : `Showing ${(page - 1) * EXAM_HISTORY_PAGE_SIZE + 1}–${Math.min(page * EXAM_HISTORY_PAGE_SIZE, matchingCount)} of ${matchingCount} attempts`}
-          </p>
-          {attempts.length === 0 ? (
-            <LaoshiMessage>
-              <p>{totalCount === 0 ? "Start a quiz or exam and you’ll see your attempt here." : "No attempts match these filters. Try another status or HSK level."}</p>
-              <Link className={`${styles.action} mt-3`} href={totalCount === 0 ? "/hsk-exams" : "/profile/progress#exam-history-heading"} prefetch={false}>
-                {totalCount === 0 ? "Browse HSK Exams" : "Clear filters"} <ArrowUpRight size={16} aria-hidden="true" />
-              </Link>
-            </LaoshiMessage>
-          ) : (
-            <ul className={styles.list}>
-              {attempts.map((attempt) => {
-                const completed = attempt.status !== "IN_PROGRESS";
-                const expired = !completed && attempt.expiresAt <= now;
-                const status = completed ? "completed" : expired ? "expired" : "active";
-                return (
-                  <li className={styles.card} key={attempt.id}>
-                    <div className={styles.level} aria-label={attempt.exam.hskLevel ? `HSK level ${attempt.exam.hskLevel}` : "Exam"}>
-                      <span>{attempt.exam.hskLevel ? "HSK" : "EXAM"}</span>
-                      <strong>{attempt.exam.hskLevel ?? "—"}</strong>
-                    </div>
-                    <div className={styles.details}>
-                      <span className={`${styles.status} ${styles[status]}`}>
-                        <span aria-hidden="true" />
-                        {completed ? "Completed" : expired ? "Time ended" : "In progress"}
-                      </span>
-                      <h3>{attempt.exam.title}</h3>
-                      <p>{completed
-                        ? `Score: ${Number(attempt.score)}% · ${attempt.correctCount} correct`
-                        : expired ? "Ready to finalize your results"
-                        : `Deadline: ${attempt.expiresAt.toISOString().slice(0, 16).replace("T", " ")} UTC`}</p>
-                    </div>
-                    <Link
-                      className={styles.action}
-                      href={attempt.status === "IN_PROGRESS" ? `/exam/${attempt.exam.slug}/attempt` : `/results/${attempt.id}`}
-                      aria-label={`${completed ? "View results for" : expired ? "Finalize results for" : "Resume"} ${attempt.exam.title}`}
-                      prefetch={false}
-                    >
-                      {completed ? "View Results" : expired ? "Finalize Results" : "Resume"}
-                      <ArrowUpRight size={16} aria-hidden="true" />
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          )}
-          {totalPages > 1 && (
-            <nav className={styles.pagination} aria-label="Exam history pages">
-              {page > 1 ? <Link href={pageHref(page - 1)} prefetch={false}>← Previous</Link> : <span aria-disabled="true">← Previous</span>}
-              <span aria-current="page">Page {page} of {totalPages}</span>
-              {page < totalPages ? <Link href={pageHref(page + 1)} prefetch={false}>Next →</Link> : <span aria-disabled="true">Next →</span>}
-            </nav>
-          )}
+          <Suspense
+            key={`${filter.status}:${filter.level}:${filter.page}`}
+            fallback={<WebScreenSkeleton variant="list" label="Loading exam history" className="mt-6" />}
+          >
+            <ExamHistory userId={userId} filter={filter} now={now} totals={totals} />
+          </Suspense>
         </section>
       </div>
     </main>
+  );
+}
+
+async function readAttemptSummary(userId: string, now: Date) {
+  const [completed, active, expired] = await Promise.all([
+    prismadb.examAttempt.count({ where: examHistoryWhere(userId, "completed", null, now) }),
+    prismadb.examAttempt.count({ where: examHistoryWhere(userId, "active", null, now) }),
+    prismadb.examAttempt.count({ where: examHistoryWhere(userId, "expired", null, now) }),
+  ]);
+  return { completed, active, expired };
+}
+
+type AttemptTotals = ReturnType<typeof readAttemptSummary>;
+
+async function AttemptSummary({ totals }: { totals: AttemptTotals }) {
+  const summary = await totals;
+  return (
+    <section className={styles.summary} aria-label="Quiz and exam attempt summary">
+      {[
+        { label: "Completed", value: summary.completed, icon: Check },
+        { label: "In progress", value: summary.active, icon: BookOpen },
+        { label: "To finalize", value: summary.expired, icon: Clock3 },
+      ].map(({ label, value, icon: Icon }) => (
+        <div key={label} className={styles.stat}>
+          <Icon size={18} strokeWidth={1.5} aria-hidden="true" />
+          <span className={styles.statValue}>{String(value).padStart(2, "0")}</span>
+          <span className={styles.statLabel}>{label}</span>
+        </div>
+      ))}
+    </section>
+  );
+}
+
+async function ExamHistory({ userId, filter, now, totals }: {
+  userId: string;
+  filter: ReturnType<typeof parseExamHistoryQuery>;
+  now: Date;
+  totals: AttemptTotals;
+}) {
+  const where = examHistoryWhere(userId, filter.status, filter.level, now);
+  const matchingCount = await prismadb.examAttempt.count({ where });
+  const totalPages = Math.max(1, Math.ceil(matchingCount / EXAM_HISTORY_PAGE_SIZE));
+  const page = Math.min(filter.page, totalPages);
+  const attempts = await prismadb.examAttempt.findMany({
+    where,
+    orderBy: [{ updatedAt: "desc" }, { id: "desc" }],
+    skip: (page - 1) * EXAM_HISTORY_PAGE_SIZE,
+    take: EXAM_HISTORY_PAGE_SIZE,
+    select: {
+      id: true, status: true, score: true, correctCount: true, expiresAt: true,
+      exam: { select: { title: true, slug: true, hskLevel: true } },
+    },
+  });
+  const pageHref = (target: number) => `/profile/progress?${new URLSearchParams({
+    status: filter.status, level: filter.level?.toString() ?? "all", page: String(target),
+  })}#exam-history-heading`;
+
+  // A populated page can be shown without waiting for the aggregate counts.
+  const noAttempts = attempts.length === 0 && Object.values(await totals).every(count => count === 0);
+  return (
+    <>
+      <p className={styles.resultCount} role="status">
+        {matchingCount === 0 ? "No matching attempts" : `Showing ${(page - 1) * EXAM_HISTORY_PAGE_SIZE + 1}–${Math.min(page * EXAM_HISTORY_PAGE_SIZE, matchingCount)} of ${matchingCount} attempts`}
+      </p>
+      {attempts.length === 0 ? (
+        <LaoshiMessage>
+          <p>{noAttempts ? "Start a quiz or exam and you’ll see your attempt here." : "No attempts match these filters. Try another status or HSK level."}</p>
+          <Link className={`${styles.action} mt-3`} href={noAttempts ? "/hsk-exams" : "/profile/progress#exam-history-heading"} prefetch={false}>
+            {noAttempts ? "Browse HSK Exams" : "Clear filters"} <ArrowUpRight size={16} aria-hidden="true" />
+          </Link>
+        </LaoshiMessage>
+      ) : (
+        <ul className={styles.list}>
+          {attempts.map((attempt) => {
+            const completed = attempt.status !== "IN_PROGRESS";
+            const expired = !completed && attempt.expiresAt <= now;
+            const status = completed ? "completed" : expired ? "expired" : "active";
+            return (
+              <li className={styles.card} key={attempt.id}>
+                <div className={styles.level} aria-label={attempt.exam.hskLevel ? `HSK level ${attempt.exam.hskLevel}` : "Exam"}>
+                  <span>{attempt.exam.hskLevel ? "HSK" : "EXAM"}</span>
+                  <strong>{attempt.exam.hskLevel ?? "—"}</strong>
+                </div>
+                <div className={styles.details}>
+                  <span className={`${styles.status} ${styles[status]}`}>
+                    <span aria-hidden="true" />
+                    {completed ? "Completed" : expired ? "Time ended" : "In progress"}
+                  </span>
+                  <h3>{attempt.exam.title}</h3>
+                  <p>{completed
+                    ? `Score: ${Number(attempt.score)}% · ${attempt.correctCount} correct`
+                    : expired ? "Ready to finalize your results"
+                    : `Deadline: ${attempt.expiresAt.toISOString().slice(0, 16).replace("T", " ")} UTC`}</p>
+                </div>
+                <Link
+                  className={styles.action}
+                  href={attempt.status === "IN_PROGRESS" ? `/exam/${attempt.exam.slug}/attempt` : `/results/${attempt.id}`}
+                  aria-label={`${completed ? "View results for" : expired ? "Finalize results for" : "Resume"} ${attempt.exam.title}`}
+                  prefetch={false}
+                >
+                  {completed ? "View Results" : expired ? "Finalize Results" : "Resume"}
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      {totalPages > 1 && (
+        <nav className={styles.pagination} aria-label="Exam history pages">
+          {page > 1 ? <Link href={pageHref(page - 1)} prefetch={false}>← Previous</Link> : <span aria-disabled="true">← Previous</span>}
+          <span aria-current="page">Page {page} of {totalPages}</span>
+          {page < totalPages ? <Link href={pageHref(page + 1)} prefetch={false}>Next →</Link> : <span aria-disabled="true">Next →</span>}
+        </nav>
+      )}
+    </>
   );
 }

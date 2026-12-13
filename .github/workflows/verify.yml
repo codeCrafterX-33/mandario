@@ -24,4 +24,5 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - run: npm run litho:native:check
       - run: npm run verify

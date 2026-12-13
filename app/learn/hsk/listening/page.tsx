@@ -1,16 +1,13 @@
+import { Suspense, use } from 'react';
 import Link from 'next/link';
+import { WebScreenSkeleton } from '@/components/ui/WebScreenSkeleton';
 import { notFound } from 'next/navigation';
 import { getLearningProgressUserId } from '@/lib/clerk-user-sync';
-import { listeningEpisodes, listeningEpisodeHref } from '@/lib/listening-curriculum';
+import { listeningEpisodes, listeningEpisodeHref, type ListeningEpisode } from '@/lib/listening-curriculum';
+import { listeningMedia, listeningVocabulary } from '@/lib/listening-media';
 import { listeningContentVersion } from '@/lib/listening-progress';
 import { prismadb } from '@/lib/prismadb';
-import hsk1AudioManifest from '@/content/course/hsk-1/audio-manifest.json';
-import hsk2AudioManifest from '@/content/course/hsk-2/audio-manifest.json';
-import hsk4AudioManifest from '@/content/course/hsk-4/audio-manifest.json';
-import hsk5AudioManifest from '@/content/course/hsk-5/audio-manifest.json';
-import hsk6AudioManifest from '@/content/course/hsk-6/audio-manifest.json';
-import hsk3AudioManifest from '@/content/course/hsk-3/audio-manifest.json';
-import { allCourseLessons, findChineseLesson } from '@/lib/chinese-course';
+import { findChineseLesson } from '@/lib/chinese-course';
 import type { ListeningMeta, AssistanceMeta, SpeakingMeta } from '@/lib/listening-measurement';
 import { ListeningPractice } from './practice';
 import { EpisodeNav } from './episode-nav';
@@ -25,10 +22,7 @@ export default async function ListeningPage({ searchParams }: {
   searchParams: Promise<{ episode?: string; track?: string }>;
 }) {
   const query = await searchParams;
-  const manifests = { 'hsk-1': hsk1AudioManifest, 'hsk-2': hsk2AudioManifest, 'hsk-3': hsk3AudioManifest, 'hsk-4': hsk4AudioManifest, 'hsk-5': hsk5AudioManifest, 'hsk-6': hsk6AudioManifest };
-  const availableTracks = (Object.keys(manifests) as Array<keyof typeof manifests>).filter(track =>
-    listeningEpisodes.some(episode => episode.trackId === track),
-  );
+  const availableTracks = Array.from(new Set(listeningEpisodes.map((episode) => episode.trackId)));
   const trackId = availableTracks.find(track => track === query.track) ?? 'hsk-1';
   const episodes = listeningEpisodes.filter(episode => episode.trackId === trackId);
   const episode = episodes[Number(query.episode ?? 1) - 1] ?? episodes[0];
@@ -36,40 +30,8 @@ export default async function ListeningPage({ searchParams }: {
   const levelLabel = 'HSK ' + trackId.slice(-1);
   const lesson = episode.prerequisite ? findChineseLesson(episode.prerequisite) : undefined;
   const headerImage = listeningHeaderImage(episode, lesson?.number);
-  const manifest: Record<string, string> = manifests[trackId];
-  const contentVersion = listeningContentVersion(episode);
   const userId = await getLearningProgressUserId();
-  const canSave = Boolean(userId);
-  const initialAttempt = userId ? await prismadb.listeningAttempt.findFirst({
-    where: { userId, episodeId: episode.id, contentVersion },
-    orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
-    select: { id: true, firstAnswers: true, nextQuestion: true, measurementVersion: true, independentScore: true, listeningMeta: true, assistanceMeta: true, speakingMeta: true },
-  }) : null;
-  const prior = userId ? await prismadb.listeningAttempt.findFirst({ where: { userId, episodeId: episode.id }, select: { id: true } }) : null;
-  const completedAttempts = userId ? await prismadb.listeningAttempt.findMany({
-    where: { userId, OR: episodes.map(item => ({ episodeId: item.id, contentVersion: listeningContentVersion(item) })), completedAt: { not: null } },
-    select: { episodeId: true },
-    distinct: ['episodeId'],
-  }) : [];
-  const completedIds = completedAttempts.map(item => item.episodeId);
-  const episodeNavItems = episodes.map((item, i) => ({
-    id: item.id,
-    audioKey: item.audioKey,
-    href: listeningEpisodeHref(trackId, item.id),
-    metaLabel: `Episode ${i + 1} · ${item.prerequisite ? `Lesson ${findChineseLesson(item.prerequisite)?.number}` : 'Everyday conversation'}`,
-    title: item.title,
-    isCurrent: episode === item,
-  }));
-  const vocabularyLesson = episode.vocabularyThrough ? findChineseLesson(episode.vocabularyThrough) : lesson;
-  const level = Number(trackId.slice(-1));
-  const cumulative = allCourseLessons.filter(item => {
-    if (!item.trackId?.startsWith('hsk-')) return false;
-    const itemLevel = Number(item.trackId.slice(-1));
-    return itemLevel < level || (itemLevel === level && item.number <= (vocabularyLesson?.number ?? 0));
-  });
-  const text = episode.lines.map(line => line[1]).join('');
-  const words = Array.from(new Map(cumulative.flatMap(item => item.words).filter(word => text.includes(word.hanzi)).map(word => [word.hanzi, word])).values());
-  const resume = initialAttempt ? { ...initialAttempt, listeningMeta: initialAttempt.listeningMeta as ListeningMeta | null, assistanceMeta: initialAttempt.assistanceMeta as AssistanceMeta | null, speakingMeta: initialAttempt.speakingMeta as SpeakingMeta | null } : null;
+  const progress = userId ? loadProgress(userId, episode, episodes) : null;
   return (
     <main className="listening-lab">
       <div className="listening-shell">
@@ -96,25 +58,82 @@ export default async function ListeningPage({ searchParams }: {
           <div className="listening-scene-copy">
           <div className="listening-scene-meta">
             <p className="listening-level">{levelLabel} · Listening Lab</p>
-            {completedIds.includes(episode.id) && (
-              <span className="listening-scene-sticker"><span aria-hidden="true">✓</span> Completed</span>
-            )}
+            {progress && <Suspense fallback={null}>
+              <CompletedSticker pending={progress} episodeId={episode.id} />
+            </Suspense>}
           </div>
           <h1>{episode.title}</h1>
           <p className="listening-scene-lesson">{lesson ? `Lesson ${lesson.number} · ${lesson.title}` : 'Everyday conversations'}</p>
           </div>
         </header>
-        <ListeningLayout episodes={<EpisodeNav items={episodeNavItems} initialCompletedIds={completedIds} />}>
-          <div className="listening-workspace">
-            <ListeningPractice key={`${userId ?? "anon"}:${episode.id}:${contentVersion}`} recoveryScope={userId ?? "anon"} episode={episode}
-              initialAttempt={resume} canSave={canSave} contentVersion={contentVersion} words={words} previouslyPractised={Boolean(prior)}
-              audioUrl={manifest[episode.audioKey]}
-              lineAudioUrls={episode.lineAudioKeys.map(key => manifest[key])} />
-            {episode.prerequisite && <Link className="listening-related" href={'/learn/' + episode.prerequisite}>Practise the lesson vocabulary →</Link>}
+        <Suspense key={episode.id} fallback={
+          <div className="listening-layout">
+            <WebScreenSkeleton variant="list" className="p-4 max-[681px]:hidden" label="Loading episodes" decorative />
+            <WebScreenSkeleton variant="practice" className="listening-workspace" label="Loading listening practice…" />
           </div>
-        </ListeningLayout>
+        }>
+          <EpisodeWorkspace episode={episode} episodes={episodes} userId={userId} pending={progress} />
+        </Suspense>
       </div>
       <LaoshiToastViewport />
     </main>
+  );
+}
+
+// One account read shared by the sticker and workspace. The level links and
+// scene remain usable while the saved attempt and completion badges arrive.
+async function loadProgress(userId: string, episode: ListeningEpisode, episodes: ListeningEpisode[]) {
+  const contentVersion = listeningContentVersion(episode);
+  const [initialAttempt, prior, completedAttempts] = await Promise.all([
+    prismadb.listeningAttempt.findFirst({
+      where: { userId, episodeId: episode.id, contentVersion },
+      orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
+      select: { id: true, firstAnswers: true, nextQuestion: true, measurementVersion: true, independentScore: true, listeningMeta: true, assistanceMeta: true, speakingMeta: true },
+    }),
+    prismadb.listeningAttempt.findFirst({ where: { userId, episodeId: episode.id }, select: { id: true } }),
+    prismadb.listeningAttempt.findMany({
+      where: { userId, OR: episodes.map(item => ({ episodeId: item.id, contentVersion: listeningContentVersion(item) })), completedAt: { not: null } },
+      select: { episodeId: true },
+      distinct: ['episodeId'],
+    }),
+  ]);
+  const resume = initialAttempt ? { ...initialAttempt, listeningMeta: initialAttempt.listeningMeta as ListeningMeta | null, assistanceMeta: initialAttempt.assistanceMeta as AssistanceMeta | null, speakingMeta: initialAttempt.speakingMeta as SpeakingMeta | null } : null;
+  return { resume, previouslyPractised: Boolean(prior), completedIds: completedAttempts.map(item => item.episodeId) };
+}
+
+type PendingProgress = ReturnType<typeof loadProgress>;
+
+function CompletedSticker({ pending, episodeId }: { pending: PendingProgress; episodeId: string }) {
+  return use(pending).completedIds.includes(episodeId)
+    ? <span className="listening-scene-sticker"><span aria-hidden="true">✓</span> Completed</span>
+    : null;
+}
+
+function EpisodeWorkspace({ episode, episodes, userId, pending }: {
+  episode: ListeningEpisode; episodes: ListeningEpisode[]; userId: string | null; pending: PendingProgress | null;
+}) {
+  const progress = pending ? use(pending) : null;
+  const { trackId } = episode;
+  const contentVersion = listeningContentVersion(episode);
+  const media = listeningMedia(episode);
+  const episodeNavItems = episodes.map((item, i) => ({
+    id: item.id,
+    audioKey: item.audioKey,
+    href: listeningEpisodeHref(trackId, item.id),
+    metaLabel: `Episode ${i + 1} · ${item.prerequisite ? `Lesson ${findChineseLesson(item.prerequisite)?.number}` : 'Everyday conversation'}`,
+    title: item.title,
+    isCurrent: episode === item,
+  }));
+  const words = listeningVocabulary(episode);
+  return (
+    <ListeningLayout episodes={<EpisodeNav items={episodeNavItems} initialCompletedIds={progress?.completedIds ?? []} />}>
+      <div className="listening-workspace">
+        <ListeningPractice key={`${userId ?? "anon"}:${episode.id}:${contentVersion}`} recoveryScope={userId ?? "anon"} episode={episode}
+          initialAttempt={progress?.resume ?? null} canSave={Boolean(userId)} contentVersion={contentVersion} words={words} previouslyPractised={progress?.previouslyPractised ?? false}
+          audioUrl={media.audioUrl}
+          lineAudioUrls={media.lineAudioUrls} />
+        {episode.prerequisite && <Link className="listening-related" href={'/learn/' + episode.prerequisite}>Practise the lesson vocabulary →</Link>}
+      </div>
+    </ListeningLayout>
   );
 }

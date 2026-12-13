@@ -47,7 +47,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ saved: true, attempt: {
       id: attempt.id, firstAnswers: attempt.firstAnswers, nextQuestion: attempt.nextQuestion,
       correctCount: attempt.correctCount, questionCount: attempt.questionCount,
-      completedAt: attempt.completedAt, measurementVersion: attempt.measurementVersion, independentScore: attempt.independentScore,
+      completedAt: attempt.completedAt, updatedAt: attempt.updatedAt, measurementVersion: attempt.measurementVersion, independentScore: attempt.independentScore,
       listeningMeta: attempt.listeningMeta, assistanceMeta: attempt.assistanceMeta, speakingMeta: attempt.speakingMeta,
     } });
   } catch (error) {

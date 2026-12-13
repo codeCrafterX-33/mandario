@@ -38,7 +38,7 @@ const LEVEL_SEALS: Record<number, string> = {
 };
 
 const DRILL_META: Record<ExamType, { label: string; icon: typeof Headphones }> = {
-  [ExamType.HSK_MOCK]: { label: "Full HSK Mock", icon: Sparkles },
+  [ExamType.HSK_MOCK]: { label: "HSK Practice", icon: Sparkles },
   [ExamType.LISTENING_QUIZ]: { label: "Listening Drill", icon: Headphones },
   [ExamType.READING_QUIZ]: { label: "Reading & Grammar", icon: BookOpen },
   [ExamType.VOCABULARY_QUIZ]: { label: "Vocabulary Quiz", icon: Sparkles },
@@ -83,7 +83,7 @@ export function QuizzesDesk({
             <h1>Focused Chinese Quizzes</h1>
             <p>
               Timed 5-minute unit test booklets and targeted skill drills designed to bridge your
-              Mandario lessons and full-length HSK mock exams.
+              Mandario lessons and timed HSK practice papers.
             </p>
           </div>
           <div className="qdesk-stats">

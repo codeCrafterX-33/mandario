@@ -433,6 +433,33 @@ export type EnumExamAttemptStatusWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedEnumExamAttemptStatusFilter<$PrismaModel>
 }
 
+export type UuidFilter<$PrismaModel = never> = {
+  equals?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  in?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  notIn?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  lt?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  lte?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  gt?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  gte?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  mode?: Prisma.QueryMode
+  not?: Prisma.NestedUuidFilter<$PrismaModel> | string
+}
+
+export type UuidWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  in?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  notIn?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  lt?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  lte?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  gt?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  gte?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  mode?: Prisma.QueryMode
+  not?: Prisma.NestedUuidWithAggregatesFilter<$PrismaModel> | string
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedStringFilter<$PrismaModel>
+  _max?: Prisma.NestedStringFilter<$PrismaModel>
+}
+
 export type EnumAuditOutcomeFilter<$PrismaModel = never> = {
   equals?: $Enums.AuditOutcome | Prisma.EnumAuditOutcomeFieldRefInput<$PrismaModel>
   in?: $Enums.AuditOutcome[] | Prisma.ListEnumAuditOutcomeFieldRefInput<$PrismaModel>
@@ -482,6 +509,23 @@ export type EnumStripeEventStatusWithAggregatesFilter<$PrismaModel = never> = {
   _count?: Prisma.NestedIntFilter<$PrismaModel>
   _min?: Prisma.NestedEnumStripeEventStatusFilter<$PrismaModel>
   _max?: Prisma.NestedEnumStripeEventStatusFilter<$PrismaModel>
+}
+
+export type EnumCourseLessonRevisionKindFilter<$PrismaModel = never> = {
+  equals?: $Enums.CourseLessonRevisionKind | Prisma.EnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  in?: $Enums.CourseLessonRevisionKind[] | Prisma.ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  notIn?: $Enums.CourseLessonRevisionKind[] | Prisma.ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumCourseLessonRevisionKindFilter<$PrismaModel> | $Enums.CourseLessonRevisionKind
+}
+
+export type EnumCourseLessonRevisionKindWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.CourseLessonRevisionKind | Prisma.EnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  in?: $Enums.CourseLessonRevisionKind[] | Prisma.ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  notIn?: $Enums.CourseLessonRevisionKind[] | Prisma.ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumCourseLessonRevisionKindWithAggregatesFilter<$PrismaModel> | $Enums.CourseLessonRevisionKind
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumCourseLessonRevisionKindFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumCourseLessonRevisionKindFilter<$PrismaModel>
 }
 
 export type NestedStringFilter<$PrismaModel = never> = {
@@ -862,6 +906,31 @@ export type NestedEnumExamAttemptStatusWithAggregatesFilter<$PrismaModel = never
   _max?: Prisma.NestedEnumExamAttemptStatusFilter<$PrismaModel>
 }
 
+export type NestedUuidFilter<$PrismaModel = never> = {
+  equals?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  in?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  notIn?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  lt?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  lte?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  gt?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  gte?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedUuidFilter<$PrismaModel> | string
+}
+
+export type NestedUuidWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  in?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  notIn?: string[] | Prisma.ListStringFieldRefInput<$PrismaModel>
+  lt?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  lte?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  gt?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  gte?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedUuidWithAggregatesFilter<$PrismaModel> | string
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedStringFilter<$PrismaModel>
+  _max?: Prisma.NestedStringFilter<$PrismaModel>
+}
+
 export type NestedEnumAuditOutcomeFilter<$PrismaModel = never> = {
   equals?: $Enums.AuditOutcome | Prisma.EnumAuditOutcomeFieldRefInput<$PrismaModel>
   in?: $Enums.AuditOutcome[] | Prisma.ListEnumAuditOutcomeFieldRefInput<$PrismaModel>
@@ -911,6 +980,23 @@ export type NestedEnumStripeEventStatusWithAggregatesFilter<$PrismaModel = never
   _count?: Prisma.NestedIntFilter<$PrismaModel>
   _min?: Prisma.NestedEnumStripeEventStatusFilter<$PrismaModel>
   _max?: Prisma.NestedEnumStripeEventStatusFilter<$PrismaModel>
+}
+
+export type NestedEnumCourseLessonRevisionKindFilter<$PrismaModel = never> = {
+  equals?: $Enums.CourseLessonRevisionKind | Prisma.EnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  in?: $Enums.CourseLessonRevisionKind[] | Prisma.ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  notIn?: $Enums.CourseLessonRevisionKind[] | Prisma.ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumCourseLessonRevisionKindFilter<$PrismaModel> | $Enums.CourseLessonRevisionKind
+}
+
+export type NestedEnumCourseLessonRevisionKindWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.CourseLessonRevisionKind | Prisma.EnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  in?: $Enums.CourseLessonRevisionKind[] | Prisma.ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  notIn?: $Enums.CourseLessonRevisionKind[] | Prisma.ListEnumCourseLessonRevisionKindFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedEnumCourseLessonRevisionKindWithAggregatesFilter<$PrismaModel> | $Enums.CourseLessonRevisionKind
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumCourseLessonRevisionKindFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumCourseLessonRevisionKindFilter<$PrismaModel>
 }
 
 

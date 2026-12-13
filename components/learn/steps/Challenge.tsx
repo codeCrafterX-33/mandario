@@ -8,15 +8,23 @@ import type { ChineseLesson } from "@/lib/chinese-course-types";
 import { gradeLessonAnswer } from "@/lib/chinese-course-exercises";
 import { RubyText } from "./shared";
 
+export type NextLesson = Pick<ChineseLesson, "slug" | "title" | "number">;
+
 export function Challenge({
   lesson,
   nextLesson,
   unitCheckpoint,
+  vocabularyDeckReady,
+  completedSteps,
+  onContinue,
   onPass,
 }: {
   lesson: ChineseLesson;
-  nextLesson: ChineseLesson | null;
+  nextLesson: NextLesson | null;
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
+  vocabularyDeckReady: boolean;
+  completedSteps: string[];
+  onContinue: (index: number) => void;
   onPass: () => void;
 }) {
   const [index, setIndex] = useState(0);
@@ -27,6 +35,20 @@ export function Challenge({
   const correct = answer !== null && gradeLessonAnswer(question, answer);
 
   if (finished) {
+    const unfinished = lesson.steps.findIndex(step => !completedSteps.includes(step.id));
+    if (unfinished >= 0) {
+      return (
+        <div className="learn-celebrate">
+          <LaoshiMascot size="sm" />
+          <h3>Checkpoint passed!</h3>
+          <p>You earned the checkpoint stamp. Finish the remaining activities to complete this lesson.</p>
+          <button className="learn-action" type="button" onClick={() => onContinue(unfinished)}>
+            Continue: {lesson.steps[unfinished].title} →
+          </button>
+        </div>
+      );
+    }
+
     return (
       <div className="learn-celebrate learn-celebrate-seal">
         <div className="learn-seal-stage" aria-hidden="true">
@@ -107,13 +129,13 @@ export function Challenge({
           >
             Play the mission again
           </button>
-          <Link
+          {vocabularyDeckReady && <Link
             href={`/vocabulary?track=${lesson.trackId ?? "elementary-1"}&lesson=${lesson.number}`}
             className="learn-secondary-btn"
             prefetch={false}
           >
             Practice these words in Flashcards →
-          </Link>
+          </Link>}
           {unitCheckpoint && (
             <Link
               href={`/exam/${unitCheckpoint.slug}`}

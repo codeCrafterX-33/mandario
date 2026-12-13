@@ -46,7 +46,7 @@ function makeVolumeBook(
   };
 }
 
-type HskVolume = { id: (typeof hskTrackIds)[number]; ready: number; total: number };
+type HskVolume = { id: (typeof hskTrackIds)[number]; ready: number; total: number; cardCoverage: string | null };
 
 export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: HskVolume[]; resume: CourseResume | null; nextAction: StudyAction }) {
   const hskVolumeBooks: ChineseLesson[] = [
@@ -54,7 +54,7 @@ export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: Hsk
       1,
       "hsk-vol-1",
       "实用汉语 一级",
-      "HSK 1 · 150 words",
+      "HSK 1 · 150 core words",
       "Mandario HSK 1",
       "Greetings, numbers, clock times, family, neighborhood spots, and daily essentials.",
       "coral",
@@ -110,13 +110,13 @@ export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: Hsk
       5,
       "hsk-vol-5",
       "实用汉语 五级",
-      "HSK 5 · 2,500 words",
+      "HSK 5 · Advanced",
       "Mandario HSK 5",
       "Compare near-synonyms, read longer texts, and choose words that suit the context.",
       "coral",
       [
-        "2,500 cumulative words & 词语辨析 synonym comparisons",
-        "Long-form reading, essays, and formal register",
+        "HSK 5 target: 2,500 words across levels 1–5",
+        volumes.find(volume => volume.id === "hsk-5")?.cardCoverage ?? "Long-form reading, essays, and formal register",
         "Listen for the details that support a point of view",
       ],
     ),
@@ -124,13 +124,13 @@ export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: Hsk
       6,
       "hsk-vol-6",
       "实用汉语 六级",
-      "HSK 6 · 5,000+ words",
+      "HSK 6 · Mastery",
       "Mandario HSK 6",
       "Interpret advanced texts, recognize an author’s stance, and practise summarizing.",
       "blue",
       [
-        "5,000+ words & advanced literary/news comprehension",
-        "Read and summarize an account in your own words",
+        "HSK 6 target: 5,000+ words across levels 1–6",
+        volumes.find(volume => volume.id === "hsk-6")?.cardCoverage ?? "Read and summarize an account in your own words",
         "Distinguish evidence, inference, and opinion",
       ],
     ),
@@ -150,27 +150,7 @@ export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: Hsk
   }));
 
   return (
-    <div className="learn-page">
-      <div className="lib-track-topbar lib-track-topbar-dark">
-        <div
-          className="lib-track-topbar-inner"
-          role="navigation"
-          aria-label="Course library navigation"
-        >
-          <Link href="/learn" prefetch={false} className="lib-back-link">
-            ← All Course Books
-          </Link>
-          <Link href="/learn/placement" className="lib-back-link">Find my HSK level</Link>
-          <Link
-            href="/learn?track=elementary-1"
-            prefetch={false}
-            className="lib-switch-link"
-          >
-            Switch to Elementary Comprehensive I →
-          </Link>
-        </div>
-      </div>
-
+    <>
       <ContinueLearning nextAction={nextAction} dark track="hsk" />
       <BookShelfHero
         lastStudiedSlug={resume ? `hsk-vol-${resume.trackId.slice(-1)}` : undefined}
@@ -178,7 +158,7 @@ export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: Hsk
         theme="dark"
         lessons={hskVolumeBooks}
         volumeMeta={volumeMeta}
-        topBadge="MANDARIO HSK SERIES"
+        topBadge="MANDARIO HSK 2.0 SERIES"
         brandZh="实用汉语 · HSK 1–6"
         liveBadge={`${volumes.reduce((count, volume) => count + volume.ready, 0)} LESSONS AVAILABLE`}
       />
@@ -207,6 +187,6 @@ export function HskLevelsLanding({ volumes, resume, nextAction }: { volumes: Hsk
           </div>
         </aside>
       </div>
-    </div>
+    </>
   );
 }

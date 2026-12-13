@@ -111,6 +111,7 @@
   .vocab-studio-page h1 + p { margin-top: .45rem; font-size: .9375rem; line-height: 1.5; }
   .vocab-studio-search { flex-basis: 100%; }
   .vocab-study-modes { width: 100%; justify-content: space-between; }
+  .vocab-study-modes [role="group"] { flex-wrap: wrap; justify-content: center; }
   .vocab-study-modes button { padding-inline: .65rem; }
   .vocab-studio-controls { padding: .75rem; }
   .vocab-review-filters { gap: .3rem; }
@@ -335,10 +336,15 @@
 
 .vocab-carousel-stage {
   position: relative;
+  /* Overlay the cards while allowing wrapped text to size the row. */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  padding-block: 14px;
   touch-action: pan-y pinch-zoom;
   user-select: none;
   width: 100%;
-  height: clamp(290px, 29vw, 330px);
+  min-height: clamp(290px, 29vw, 330px);
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 22px 22px 0 0;
@@ -354,12 +360,11 @@
 }
 
 .vocab-carousel-card {
-  position: absolute;
-  top: 50%;
-  left: 50%;
+  position: relative;
+  grid-area: 1 / 1;
+  min-width: 0;
   display: block;
   width: min(70%, 420px);
-  aspect-ratio: 1.55;
   padding: 0;
   border: 0;
   border-radius: 22px;
@@ -378,8 +383,8 @@
 }
 
 .vocab-carousel-rotor {
-  position: absolute;
-  inset: 0;
+  position: relative;
+  container-type: inline-size;
   border-radius: inherit;
   transform-style: preserve-3d;
   transition: transform 280ms ease-out;
@@ -396,6 +401,7 @@
   flex-direction: column;
   justify-content: space-between;
   overflow: hidden;
+  overflow-wrap: anywhere;
   padding: clamp(20px, 4vw, 30px);
   border: 1px solid rgba(255, 255, 255, 0.24);
   border-radius: inherit;
@@ -407,6 +413,8 @@
 }
 
 .vocab-carousel-front {
+  position: relative;
+  min-height: calc(100cqi / 1.55);
   transform: translateZ(3px);
 }
 
@@ -446,6 +454,7 @@
 
 .vocab-carousel-word {
   position: relative;
+  container-type: inline-size;
   z-index: 1;
   display: flex;
   flex-direction: column;
@@ -455,7 +464,7 @@
 }
 
 .vocab-carousel-hanzi {
-  font-size: clamp(3.6rem, 12vw, 6rem);
+  font-size: clamp(2rem, calc(97cqi / var(--hanzi-count)), clamp(3.6rem, 12vw, 6rem));
   font-weight: 800;
   line-height: 1;
   text-shadow: 0 8px 30px rgba(0, 0, 0, 0.24);
@@ -576,15 +585,16 @@
 
 @media (max-width: 640px) {
   .vocab-carousel-stage {
-    height: clamp(192px, 62vw, 280px);
+    min-height: clamp(192px, 62vw, 280px);
     border-radius: 17px 17px 0 0;
   }
 
   .vocab-carousel-card {
     width: min(82%, 356px);
-    aspect-ratio: 1.5;
     border-radius: 18px;
   }
+
+  .vocab-carousel-front { min-height: calc(100cqi / 1.5); }
 
   .vocab-carousel-labels,
   .vocab-carousel-prompt {

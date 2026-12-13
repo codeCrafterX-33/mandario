@@ -7,12 +7,15 @@
     radial-gradient(ellipse at 95% 75%,rgba(94,66,40,.16),transparent 48%),
     repeating-linear-gradient(0deg,rgba(87,61,36,.025) 0,rgba(87,61,36,.025) 1px,transparent 1px,transparent 4px),
     linear-gradient(135deg,rgba(238,227,207,.91),rgba(229,213,189,.87) 60%,rgba(238,226,204,.92)),
-    url('/images/mandario/hsk-1-coffee-poster.webp');
+    var(--listening-backdrop, none);
   background-size:auto,auto,auto,cover,cover;
   background-position:center;
   /* Keep the painting stable when practice content changes the page height. */
   background-attachment:fixed;
   padding:clamp(1.4rem,4vw,3rem) clamp(1rem,5vw,4rem) 5rem;
+}
+@media (min-width:681px) {
+  .listening-lab {--listening-backdrop:url('/images/mandario/hsk-1-coffee-poster.webp')}
 }
 .listening-shell {max-width:70rem;margin:auto}
 .listening-back,.listening-related {display:inline-block;color:var(--jade);text-decoration:underline;text-underline-offset:.25em;padding:.65rem 0}

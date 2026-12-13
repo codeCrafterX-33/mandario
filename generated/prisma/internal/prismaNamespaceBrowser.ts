@@ -64,6 +64,7 @@ export const ModelName = {
   ExamAttempt: 'ExamAttempt',
   ExamQuestionPractice: 'ExamQuestionPractice',
   VocabularyItem: 'VocabularyItem',
+  VocabularyReviewReceipt: 'VocabularyReviewReceipt',
   VocabularyProgress: 'VocabularyProgress',
   PageView: 'PageView',
   AuditLog: 'AuditLog',
@@ -72,6 +73,7 @@ export const ModelName = {
   CourseLessonProgress: 'CourseLessonProgress',
   SavedCourseWord: 'SavedCourseWord',
   CourseLesson: 'CourseLesson',
+  CourseLessonRevision: 'CourseLessonRevision',
   CourseAudio: 'CourseAudio',
   LearningGoal: 'LearningGoal',
   ListeningAttempt: 'ListeningAttempt'
@@ -298,10 +300,22 @@ export const VocabularyItemScalarFieldEnum = {
   lessonSlug: 'lessonSlug',
   orderIndex: 'orderIndex',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  archivedAt: 'archivedAt'
 } as const
 
 export type VocabularyItemScalarFieldEnum = (typeof VocabularyItemScalarFieldEnum)[keyof typeof VocabularyItemScalarFieldEnum]
+
+
+export const VocabularyReviewReceiptScalarFieldEnum = {
+  userId: 'userId',
+  operationId: 'operationId',
+  vocabularyId: 'vocabularyId',
+  correct: 'correct',
+  createdAt: 'createdAt'
+} as const
+
+export type VocabularyReviewReceiptScalarFieldEnum = (typeof VocabularyReviewReceiptScalarFieldEnum)[keyof typeof VocabularyReviewReceiptScalarFieldEnum]
 
 
 export const VocabularyProgressScalarFieldEnum = {
@@ -414,10 +428,29 @@ export const CourseLessonScalarFieldEnum = {
   stepCount: 'stepCount',
   content: 'content',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  publishedRevisionId: 'publishedRevisionId'
 } as const
 
 export type CourseLessonScalarFieldEnum = (typeof CourseLessonScalarFieldEnum)[keyof typeof CourseLessonScalarFieldEnum]
+
+
+export const CourseLessonRevisionScalarFieldEnum = {
+  id: 'id',
+  slug: 'slug',
+  version: 'version',
+  kind: 'kind',
+  sourceVersion: 'sourceVersion',
+  title: 'title',
+  trackId: 'trackId',
+  lessonNumber: 'lessonNumber',
+  unitNumber: 'unitNumber',
+  content: 'content',
+  createdBy: 'createdBy',
+  createdAt: 'createdAt'
+} as const
+
+export type CourseLessonRevisionScalarFieldEnum = (typeof CourseLessonRevisionScalarFieldEnum)[keyof typeof CourseLessonRevisionScalarFieldEnum]
 
 
 export const CourseAudioScalarFieldEnum = {

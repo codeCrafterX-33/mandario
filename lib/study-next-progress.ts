@@ -23,7 +23,7 @@ export async function loadStudyNextProgress(userId: string, tracks?: CourseTrack
       select: { episodeId: true, completedAt: true, firstAnswers: true, listeningMeta: true, updatedAt: true },
     }) : [],
     prismadb.vocabularyProgress.findFirst({
-      where: { userId, nextReviewAt: { lte: new Date() }, ...(tracks && { vocabulary: { trackId: { in: tracks } } }) },
+      where: { userId, nextReviewAt: { lte: new Date() }, vocabulary: { archivedAt:null, ...(tracks && {trackId:{in:tracks}}) } },
       orderBy: [{ updatedAt: 'desc' }, { vocabularyId: 'asc' }],
       select: { updatedAt: true, vocabulary: { select: { trackId: true } } },
     }),

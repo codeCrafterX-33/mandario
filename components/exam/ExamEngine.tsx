@@ -16,12 +16,13 @@ import { ExamPaintedBackground } from "./ExamPaintedBackground";
 import { canEditPaperSection, getPaperPhase, type PaperConfig, type QuestionPresentation } from "@/lib/hsk-paper";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
 import {
+  reconcileExamAnswers,
   createLocalAttemptState,
   getAttemptRecovery,
   getProgressSnapshot,
-  type LocalAttemptState,
+  parseLocalAttemptState,
 } from "@/lib/exam-attempt-storage";
-import type { DatabaseAttemptState } from "@/lib/exam-attempt";
+import type { AttemptWriteResult, DatabaseAttemptState, ExamSheet } from "@/lib/exam-attempt";
 import {
   getAutosaveDebounceMs,
   getSubmissionFailureAction,
@@ -57,8 +58,24 @@ type ExamEngineProps = {
   questions: MockQuestion[];
 };
 
+type ExamConflict = { local: ExamSheet; saved: ExamSheet; revision: number; deadlineChanged: boolean };
 const optionLabels = ["A", "B", "C", "D", "E", "F"];
 const LEAVE_EXAM_WARNING = "Your exam timer will continue while you’re away.";
+
+function hasUnconfirmedAnswers(sheet: ExamSheet, result: AttemptWriteResult, lastSnapshot: string) {
+  if (!result.savedState) return getProgressSnapshot(sheet) !== lastSnapshot;
+  return JSON.stringify(sheet.selectedAnswers) !== JSON.stringify(result.savedState.selectedAnswers);
+}
+
+// The shared recovery slot may already hold a newer draft from another tab.
+function removeMatchingDraft(key: string, sheet: ExamSheet) {
+  try {
+    const stored = parseLocalAttemptState(window.localStorage.getItem(key));
+    if (stored && getProgressSnapshot(stored) === getProgressSnapshot(sheet)) {
+      window.localStorage.removeItem(key);
+    }
+  } catch { /* Storage is optional. */ }
+}
 
 function formatClock(totalSeconds: number) {
   const mins = Math.floor(totalSeconds / 60);
@@ -117,7 +134,12 @@ export function ExamEngine({
   const [isFinalized, setIsFinalized] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [expiredWithUnsavedChanges, setExpiredWithUnsavedChanges] = useState(false);
-  const [recoveryConflict, setRecoveryConflict] = useState<LocalAttemptState | null>(null);
+  const [readingError, setReadingError] = useState<string | null>(null);
+  const [lockedAnswers, setLockedAnswers] = useState<number[]>([]);
+  const [recoveryConflict, setRecoveryConflict] = useState<ExamConflict | null>(null);
+  const [reapplyIds, setReapplyIds] = useState<number[]>([]);
+  const [backupReady, setBackupReady] = useState(false);
+  const conflictRef = useRef<ExamConflict | null>(null);
   const [saveStatus, setSaveStatus] = useState<"saved" | "saving" | "offline" | "conflict">("saved");
 
 
@@ -131,7 +153,13 @@ export function ExamEngine({
   const sourcePageImages = currentQuestion?.presentation?.imageUrls ?? [];
   const sourcePageImage = sourcePageImages.length > 0;
   const binarySourceQuestion = Boolean(currentQuestion?.presentation && currentQuestion.options.length === 2);
-  const goToQuestion = (index: number) => { if (index >= 0 && index < questions.length) setCurrentQuestionIndex(index); };
+  const questionHeading = useRef<HTMLHeadingElement>(null);
+  const goToQuestion = (index: number) => {
+    if (!questions[index]) return;
+    setCurrentQuestionIndex(index);
+    // Move back to the prompt after explicit navigation, not on initial load or autosave.
+    requestAnimationFrame(() => questionHeading.current?.focus());
+  };
 
   useEffect(() => {
     if (paperConfig && paperPhase?.phase !== "LISTENING") {
@@ -180,19 +208,16 @@ export function ExamEngine({
     }
   }, [isExamSessionActive, displayIndex, questions]);
 
-  const attemptSnapshot = useMemo(
-    () =>
-      getProgressSnapshot({
-        currentQuestionIndex,
-        reviewQuestionIds: Array.from(reviewQuestionIds).sort((a, b) => a - b),
-        selectedAnswers,
-      }),
-    [currentQuestionIndex, reviewQuestionIds, selectedAnswers],
-  );
-
-  const lastSavedSnapshot = useRef(attemptSnapshot);
-  const nextProgressRevision = useRef(initialAttempt.progressRevision);
+  const sheet = useMemo<ExamSheet>(() => ({
+    currentQuestionIndex, reviewQuestionIds: [...reviewQuestionIds].sort((a,b)=>a-b), selectedAnswers,
+  }), [currentQuestionIndex, reviewQuestionIds, selectedAnswers]);
+  const attemptSnapshot = useMemo(() => getProgressSnapshot(sheet), [sheet]);
+  const latestSheet = useRef(sheet);
+  useEffect(() => { latestSheet.current = sheet; }, [sheet]);
+  const lastSavedSnapshot = useRef(getProgressSnapshot(initialAttempt));
   const lastAcceptedRevision = useRef(initialAttempt.progressRevision);
+  const [ackRevision, setAckRevision] = useState(initialAttempt.progressRevision);
+  const autosaveDone = useRef<Promise<void> | null>(null);
   const autosaveTimerRef = useRef<number | null>(null);
   const autosaveInFlightRef = useRef(false);
   const autosaveQueuedRef = useRef(false);
@@ -238,7 +263,7 @@ export function ExamEngine({
     }
   };
 
-  const isEditingLocked = isAttemptEditingLocked({
+  const isEditingLocked = Boolean(recoveryConflict) || isAttemptEditingLocked({
     remainingSeconds,
     isSubmitting,
     isFinalized,
@@ -247,7 +272,7 @@ export function ExamEngine({
   });
 
   const canEditNow = useCallback(() => {
-    if (isResettingRef.current) return false;
+    if (isResettingRef.current || conflictRef.current) return false;
     const nowMs = getNowMs();
     const locked = isAttemptEditingLocked({
       remainingSeconds: getRemainingSecondsFromDeadline(deadlineMs, nowMs),
@@ -304,59 +329,115 @@ export function ExamEngine({
     [canEditNow],
   );
 
-  const restoreBackup = useCallback(
-    (backup: LocalAttemptState) => {
-      if (!canEditNow()) return;
-      setCurrentQuestionIndex(
-        Math.min(backup.currentQuestionIndex, Math.max(questions.length - 1, 0)),
-      );
-      setSelectedAnswers(backup.selectedAnswers);
-      setReviewQuestionIds(new Set(backup.reviewQuestionIds));
-    },
-    [canEditNow, questions.length],
-  );
+  const applySheet = useCallback((state: ExamSheet) => {
+    setCurrentQuestionIndex(Math.min(state.currentQuestionIndex, Math.max(questions.length - 1, 0)));
+    setSelectedAnswers(state.selectedAnswers);
+    setReviewQuestionIds(new Set(state.reviewQuestionIds));
+    latestSheet.current = state;
+  }, [questions.length]);
 
+  const openConflict = useCallback((conflict: ExamConflict) => {
+    conflictRef.current = conflict;
+    setRecoveryConflict(conflict);
+    setReapplyIds(Object.keys(conflict.local.selectedAnswers).map(Number).filter(id => conflict.saved.selectedAnswers[id] === undefined));
+    setSaveStatus("conflict");
+    setIsSubmitModalOpen(false);
+    setIsReadingConfirmOpen(false);
+    setSubmitError(null);
+    setReadingError(null);
+  }, []);
+  const reconcileConflict = useCallback((result: AttemptWriteResult) => {
+    if (!result.savedState) return;
+    // A response can be lost after commit. Identical state is already
+    // reconciled; never ask the learner to choose between the same answers.
+    if (result.expiresAt === initialAttempt.expiresAt && getProgressSnapshot(result.savedState) === getProgressSnapshot(latestSheet.current)) {
+      lastAcceptedRevision.current = result.progressRevision;
+      lastSavedSnapshot.current = getProgressSnapshot(result.savedState);
+      setAckRevision(result.progressRevision);
+      setSaveStatus("saved");
+      return;
+    }
+    openConflict({ local: latestSheet.current, saved: result.savedState, revision: result.progressRevision,
+      deadlineChanged: result.expiresAt !== initialAttempt.expiresAt });
+  }, [initialAttempt.expiresAt, openConflict]);
+
+  const loadedBackup = useRef(false);
   useEffect(() => {
+    if (loadedBackup.current) return;
+    loadedBackup.current = true;
     try {
-      const raw = window.localStorage.getItem(attemptStorageKey);
+      // Prefer this tab's draft. Another tab can update the cross-session backup.
+      let raw: string | null = null;
+      try { raw = window.sessionStorage.getItem(attemptStorageKey); } catch { /* optional */ }
+      if (!raw) { try { raw = window.localStorage.getItem(attemptStorageKey); } catch { /* optional */ } }
       const recovery = getAttemptRecovery(initialAttempt, raw, getNowMs());
       if (recovery.backup) {
-        if (recovery.conflict) {
-          setRecoveryConflict(recovery.backup);
-        } else {
-          restoreBackup(recovery.backup);
-        }
+        if (recovery.conflict) openConflict({ local: recovery.backup, saved: initialAttempt, revision: initialAttempt.progressRevision, deadlineChanged: false });
+        else applySheet(recovery.backup);
       }
-    } catch {
-      // Ignore storage errors in restricted environments
-    }
-  }, [attemptStorageKey, initialAttempt, restoreBackup, getNowMs]);
+    } catch { /* Storage can be unavailable. */ }
+    setBackupReady(true);
+  }, [attemptStorageKey, initialAttempt, applySheet, getNowMs, openConflict]);
 
   useEffect(() => {
-    try {
-      const localState = createLocalAttemptState({
-        attemptId: initialAttempt.id,
-        expiresAt: initialAttempt.expiresAt,
-        baseRevision: lastAcceptedRevision.current,
-        currentQuestionIndex,
-        selectedAnswers,
-        reviewQuestionIds: Array.from(reviewQuestionIds).sort((a, b) => a - b),
-      });
-      window.localStorage.setItem(attemptStorageKey, JSON.stringify(localState));
-    } catch {
-      // Ignore storage errors
+    if (!backupReady || conflictRef.current || isFinalizedRef.current) return;
+    const localState = createLocalAttemptState({
+      attemptId: initialAttempt.id, expiresAt: initialAttempt.expiresAt, baseRevision: ackRevision, ...sheet,
+    });
+    const raw = JSON.stringify(localState);
+    if (attemptSnapshot !== lastSavedSnapshot.current) {
+      try { window.sessionStorage.setItem(attemptStorageKey, raw); } catch { /* optional */ }
+      try { window.localStorage.setItem(attemptStorageKey, raw); } catch { /* optional */ }
+    } else {
+      try { window.sessionStorage.removeItem(attemptStorageKey); } catch { /* optional */ }
+      removeMatchingDraft(attemptStorageKey, sheet);
     }
-  }, [
-    attemptStorageKey,
-    currentQuestionIndex,
-    initialAttempt.expiresAt,
-    initialAttempt.id,
-    reviewQuestionIds,
-    selectedAnswers,
-  ]);
+  }, [backupReady, attemptStorageKey, ackRevision, attemptSnapshot, sheet, initialAttempt.expiresAt, initialAttempt.id]);
+
+  function canReapply(id: number) {
+    const question = questions.find(item => item.id === id);
+    return Boolean(question && (!paperConfig || canEditPaperSection(question.section, paperConfig, startedAtMs, getNowMs())));
+  }
+
+  function chooseConflictAnswers(merge: boolean) {
+    const conflict = conflictRef.current;
+    if (!conflict || conflict.deadlineChanged || isFinalizedRef.current || hasExpiredRef.current) return;
+    removeMatchingDraft(attemptStorageKey, conflict.local);
+    lastAcceptedRevision.current = conflict.revision;
+    setAckRevision(conflict.revision);
+    lastSavedSnapshot.current = getProgressSnapshot(conflict.saved);
+    applySheet(merge ? reconcileExamAnswers(conflict.saved, conflict.local, reapplyIds.filter(canReapply)) : conflict.saved);
+    conflictRef.current = null;
+    setRecoveryConflict(null);
+    setSaveStatus("saved");
+  }
+
+  const acknowledge = useCallback((result: AttemptWriteResult) => {
+    if (!result.savedState) return;
+    const saved = result.savedState;
+    lastAcceptedRevision.current = result.progressRevision;
+    setAckRevision(result.progressRevision);
+    lastSavedSnapshot.current = getProgressSnapshot(saved);
+    const rejected = result.rejectedQuestionIds ?? [];
+    if (rejected.length) {
+      setLockedAnswers(previous => [...new Set([...previous, ...rejected])].sort((a,b)=>a-b));
+      // Preserve any unrelated answers the learner entered while awaiting this save.
+      const canonicalLockedAnswers = (current: ExamSheet["selectedAnswers"]) => {
+        const next = { ...current };
+        for (const id of rejected) {
+          if (saved.selectedAnswers[id] === undefined) delete next[id];
+          else next[id] = saved.selectedAnswers[id];
+        }
+        return next;
+      };
+      latestSheet.current = {...latestSheet.current, selectedAnswers: canonicalLockedAnswers(latestSheet.current.selectedAnswers)};
+      setSelectedAnswers(canonicalLockedAnswers);
+    }
+    setSaveStatus("saved");
+  }, []);
 
   const flushAutosave = useCallback(async () => {
-    if (isFinalizedRef.current || isSubmittingRef.current || isResettingRef.current || recoveryConflict) {
+    if (isFinalizedRef.current || isSubmittingRef.current || isResettingRef.current || conflictRef.current) {
       return;
     }
     if (attemptSnapshot === lastSavedSnapshot.current) {
@@ -370,15 +451,15 @@ export function ExamEngine({
     autosaveInFlightRef.current = true;
     autosaveQueuedRef.current = false;
     setSaveStatus("saving");
-    const targetRevision = nextProgressRevision.current + 1;
-    nextProgressRevision.current = targetRevision;
+    let finishAutosave!: () => void;
+    autosaveDone.current = new Promise<void>(resolve => { finishAutosave = resolve; });
 
     try {
       const result = await saveAttemptProgress({
         id: initialAttempt.id,
         expiresAt: initialAttempt.expiresAt,
         currentQuestionIndex,
-        progressRevision: targetRevision,
+        baseRevision: lastAcceptedRevision.current,
         reviewQuestionIds: Array.from(reviewQuestionIds),
         selectedAnswers,
       });
@@ -386,34 +467,33 @@ export function ExamEngine({
       if (isTerminalAttemptStatus(result.status)) {
         isFinalizedRef.current = true;
         setIsFinalized(true);
-        const hasUnsavedLocalChanges = attemptSnapshot !== lastSavedSnapshot.current;
+        const hasUnsavedLocalChanges = hasUnconfirmedAnswers(latestSheet.current, result, lastSavedSnapshot.current);
         if (shouldClearLocalAttemptBackup(result, hasUnsavedLocalChanges)) {
           try {
-            window.localStorage.removeItem(attemptStorageKey);
+            removeMatchingDraft(attemptStorageKey, latestSheet.current);
+            window.sessionStorage.removeItem(attemptStorageKey);
           } catch {
             // Ignore
           }
           router.push(`/results/${initialAttempt.id}`);
         } else {
+          setIsSubmitModalOpen(false);
           setExpiredWithUnsavedChanges(true);
           setSubmitError(
-            "Time expired on the server before your latest unsaved changes finished syncing. Your local backup has been preserved.",
+            "The exam ended before your latest changes were submitted. Those changes are on this device, not in your results.",
           );
         }
         return;
       }
 
-      if (result.accepted) {
-        lastSavedSnapshot.current = attemptSnapshot;
-        lastAcceptedRevision.current = result.progressRevision;
-        setSaveStatus("saved");
-      } else if (result.progressRevision > lastAcceptedRevision.current) {
-        setSaveStatus("conflict");
-      }
+      if (result.accepted) acknowledge(result);
+      else reconcileConflict(result);
     } catch {
       setSaveStatus("offline");
     } finally {
       autosaveInFlightRef.current = false;
+      autosaveDone.current = null;
+      finishAutosave();
       if (autosaveQueuedRef.current && !isFinalizedRef.current && !isSubmittingRef.current) {
         autosaveQueuedRef.current = false;
         void flushAutosaveRef.current();
@@ -425,7 +505,8 @@ export function ExamEngine({
     currentQuestionIndex,
     initialAttempt.id,
     initialAttempt.expiresAt,
-    recoveryConflict,
+    acknowledge,
+    reconcileConflict,
     reviewQuestionIds,
     router,
     selectedAnswers,
@@ -435,6 +516,12 @@ export function ExamEngine({
   useEffect(() => {
     flushAutosaveRef.current = flushAutosave;
   }, [flushAutosave]);
+
+  useEffect(() => {
+    const retry = () => { void flushAutosaveRef.current(); };
+    window.addEventListener("online", retry);
+    return () => window.removeEventListener("online", retry);
+  }, []);
 
   useEffect(() => {
     if (
@@ -467,7 +554,7 @@ export function ExamEngine({
         autosaveTimerRef.current = null;
       }
     };
-  }, [attemptSnapshot, deadlineMs, flushAutosave, recoveryConflict, getNowMs, paperConfig, startedAtMs]);
+  }, [ackRevision, attemptSnapshot, deadlineMs, flushAutosave, recoveryConflict, getNowMs, paperConfig, startedAtMs]);
 
   const scheduleExpiredRetry = useCallback(() => {
     if (isFinalizedRef.current || retryTimerRef.current !== null) return;
@@ -489,7 +576,7 @@ export function ExamEngine({
 
   const handleFinalSubmit = useCallback(
     async (trigger: "manual" | "auto" = "manual") => {
-      if (isFinalizedRef.current || isResettingRef.current) return;
+      if (isFinalizedRef.current || isResettingRef.current || (conflictRef.current && trigger !== "auto")) return;
       if (autosaveTimerRef.current !== null) {
         window.clearTimeout(autosaveTimerRef.current);
         autosaveTimerRef.current = null;
@@ -507,25 +594,26 @@ export function ExamEngine({
       }
       setIsSubmitting(true);
       setSubmitError(null);
-      const targetRevision = nextProgressRevision.current + 1;
-      nextProgressRevision.current = targetRevision;
 
       try {
+        if (autosaveDone.current) await autosaveDone.current;
+        if (isFinalizedRef.current || (conflictRef.current && trigger !== "auto")) {
+          isSubmittingRef.current = false; setIsSubmitting(false); return;
+        }
+        const currentSheet = latestSheet.current;
         const result = await submitAttempt({
-          id: initialAttempt.id,
-          expiresAt: initialAttempt.expiresAt,
-          currentQuestionIndex,
-          progressRevision: targetRevision,
-          reviewQuestionIds: Array.from(reviewQuestionIds),
-          selectedAnswers,
+          ...currentSheet, id: initialAttempt.id, expiresAt: initialAttempt.expiresAt,
+          // At expiry a conflicted tab may finalize only the server's existing sheet.
+          baseRevision: conflictRef.current ? -1 : lastAcceptedRevision.current,
         });
 
-        const hasUnsavedLocalChanges = attemptSnapshot !== lastSavedSnapshot.current;
+        const hasUnsavedLocalChanges = hasUnconfirmedAnswers(conflictRef.current?.local ?? currentSheet, result, lastSavedSnapshot.current);
         if (shouldClearLocalAttemptBackup(result, hasUnsavedLocalChanges)) {
           isFinalizedRef.current = true;
           setIsFinalized(true);
           try {
-            window.localStorage.removeItem(attemptStorageKey);
+            removeMatchingDraft(attemptStorageKey, currentSheet);
+            window.sessionStorage.removeItem(attemptStorageKey);
           } catch {
             // Ignore
           }
@@ -537,9 +625,10 @@ export function ExamEngine({
           if (result.accepted || !hasUnsavedLocalChanges) {
             router.push(`/results/${initialAttempt.id}`);
           } else {
+            setIsSubmitModalOpen(false);
             setExpiredWithUnsavedChanges(true);
             setSubmitError(
-              "Time expired on the server before your latest unsaved changes finished syncing. Your local backup has been preserved.",
+              "The exam ended before your latest changes were submitted. Those changes are on this device, not in your results.",
             );
             isSubmittingRef.current = false;
             setIsSubmitting(false);
@@ -547,25 +636,21 @@ export function ExamEngine({
           return;
         }
 
-        setSubmitError(
-          "A newer session updated this attempt. Your local backup was preserved—please review or retry submitting.",
-        );
+        if (result.accepted) {
+          acknowledge(result);
+          setIsSubmitModalOpen(false);
+        } else {
+          reconcileConflict(result);
+          if (!conflictRef.current) setSubmitError("Your answers are saved. Confirm submission to finish the exam.");
+        }
         isSubmittingRef.current = false;
         setIsSubmitting(false);
-        if (
-          getSubmissionFailureAction({
-            hasExpired: hasExpiredRef.current,
-            hasPendingAutoSubmit: pendingAutoSubmitRef.current,
-          }) === "retry_expired"
-        ) {
-          scheduleExpiredRetry();
-        }
-        router.refresh();
+        if (trigger === "auto" || hasExpiredRef.current) scheduleExpiredRetry();
       } catch (error) {
         setSubmitError(
           error instanceof Error && !/unexpected response|failed to fetch|fetch failed|server components render|server action/i.test(error.message)
             ? error.message
-            : "We couldn’t submit your exam. Your answers are kept on this device. Refresh the page, then try submitting again.",
+            : "We couldn’t confirm your submission. Keep this page open, check your connection, and try again.",
         );
         isSubmittingRef.current = false;
         setIsSubmitting(false);
@@ -580,35 +665,42 @@ export function ExamEngine({
       }
     },
     [
-      attemptSnapshot,
-      attemptStorageKey,
-      currentQuestionIndex,
-      initialAttempt.id,
-      initialAttempt.expiresAt,
-      reviewQuestionIds,
-      router,
-      scheduleExpiredRetry,
-      selectedAnswers,
+      acknowledge, attemptStorageKey, initialAttempt.id, initialAttempt.expiresAt,
+      reconcileConflict, router, scheduleExpiredRetry,
     ],
   );
 
   async function handleStartReading() {
-    if (isSubmittingRef.current || isStartingReading) return;
+    if (isSubmittingRef.current || isStartingReading || conflictRef.current) return;
     isSubmittingRef.current = true;
     setIsStartingReading(true);
     setIsSubmitting(true);
-    setSubmitError(null);
+    setReadingError(null);
     if (autosaveTimerRef.current !== null) window.clearTimeout(autosaveTimerRef.current);
     try {
+      if (autosaveDone.current) await autosaveDone.current;
+      if (isFinalizedRef.current || conflictRef.current) {
+        isSubmittingRef.current = false; setIsSubmitting(false); setIsStartingReading(false); return;
+      }
       const result = await saveAttemptProgress({
-        id: initialAttempt.id, expiresAt: initialAttempt.expiresAt,
-        currentQuestionIndex, progressRevision: ++nextProgressRevision.current,
-        reviewQuestionIds: Array.from(reviewQuestionIds), selectedAnswers,
+        ...latestSheet.current, id: initialAttempt.id, expiresAt: initialAttempt.expiresAt,
+        baseRevision: lastAcceptedRevision.current,
       }, true);
-      if (!result.accepted) throw new Error("Your attempt changed in another session. Refresh before continuing.");
+      if (isTerminalAttemptStatus(result.status)) {
+        window.location.reload();
+        return;
+      }
+      if (!result.accepted) {
+        reconcileConflict(result);
+        if (!conflictRef.current) {
+          setIsReadingConfirmOpen(false);
+          setReadingError("Your answers are saved. Retry to start reading.");
+        }
+        isSubmittingRef.current = false; setIsSubmitting(false); setIsStartingReading(false); return;
+      }
       window.location.reload();
-    } catch (error) {
-      setSubmitError(error instanceof Error ? error.message : "Could not start reading. Try again.");
+    } catch {
+      setReadingError("Reading couldn’t start. Try again, or wait for review time to end.");
       isSubmittingRef.current = false;
       setIsStartingReading(false);
       setIsSubmitting(false);
@@ -726,6 +818,7 @@ export function ExamEngine({
 
   const summary = getSubmissionSummary(questions.length, selectedAnswers);
   const isFlagged = reviewQuestionIds.has(currentQuestion.id);
+  const answerLocked = isEditingLocked || !questionAvailable(displayIndex);
 
   return (
     <main className="exam-attempt-page relative isolate min-h-screen bg-paper px-4 py-8 sm:px-8" data-exam-slug={slug}>
@@ -765,12 +858,14 @@ export function ExamEngine({
               </button>
             ) : null}
 
-            <span className="rounded-full bg-zinc-100 px-3 py-1.5 text-xs font-bold text-zinc-700">
-              {saveStatus === "saved" && "Saved"}
-              {saveStatus === "saving" && "Saving..."}
-              {saveStatus === "offline" && "Offline backup active"}
-              {saveStatus === "conflict" && "Sync conflict"}
-            </span>
+            {(saveStatus === "offline" || saveStatus === "conflict") && (
+              <span className="rounded-full bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-900" role="status">
+                {saveStatus === "offline"
+                  ? "Your latest answers couldn’t be saved. Keep this page open and check your connection."
+                  : "This exam changed elsewhere. Review your answers before submitting."}
+                {saveStatus === "offline" && <button type="button" className="ml-2 font-bold underline" disabled={isEditingLocked} onClick={() => void flushAutosaveRef.current()}>Retry saving answers</button>}
+              </span>
+            )}
 
             <span
               className={`inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-sm font-black ${
@@ -803,6 +898,14 @@ export function ExamEngine({
           {paperPhase.phase === "TRANSFER" ? <button type="button" className="rounded-full bg-jade-600 px-5 py-2 text-sm font-bold text-white disabled:opacity-50" disabled={isEditingLocked || isStartingReading || Boolean(recoveryConflict)} onClick={() => setIsReadingConfirmOpen(true)}>Start reading now →</button> : null}
           {paperPhase.phase === "LISTENING" ? <PaperAudioPlayer src={paperConfig.audioUrl} startedAtMs={startedAtMs} listeningSeconds={paperConfig.listeningSeconds} clockOffsetMs={clockOffsetMs} /> : null}
         </section></GlowingExamCard> : null}
+
+        {readingError && paperPhase?.phase === "TRANSFER" && <div className="mt-4 flex flex-wrap items-center gap-4 rounded-2xl bg-amber-50 p-4 text-amber-900" role="alert">
+          <span>{readingError}</span><button type="button" className="font-bold underline" disabled={isEditingLocked || isStartingReading} onClick={() => void handleStartReading()}>Retry starting reading</button>
+        </div>}
+        {lockedAnswers.length > 0 && <div className="mt-4 rounded-2xl bg-amber-50 p-4 text-amber-900" role="alert">
+          Changes to {lockedAnswers.length === 1 ? "question" : "questions"} {lockedAnswers.join(", ")} arrived after the section closed. The answers shown are the ones that count.
+          <button type="button" className="ml-3 font-bold underline" onClick={() => setLockedAnswers([])}>Dismiss</button>
+        </div>}
 
         {submitError && !isSubmitModalOpen ? (
           <div
@@ -838,27 +941,29 @@ export function ExamEngine({
           <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
             <div className="flex items-center gap-2 font-semibold">
               <AlertTriangle size={18} />
-              Unsaved local answers from an earlier revision were found on this browser.
+              {recoveryConflict.deadlineChanged ? "The exam timer changed in another session. Reload to continue with the current timer." : "This exam changed elsewhere. Compare the answers and choose which changes to keep."}
             </div>
+            {!recoveryConflict.deadlineChanged && <fieldset className="w-full space-y-1">
+              <legend className="sr-only">Device answers to apply</legend>
+              {Object.entries(recoveryConflict.local.selectedAnswers).filter(([key, value]) => value !== recoveryConflict.saved.selectedAnswers[Number(key)]).map(([key, local]) => {
+                const id = Number(key);
+                const saved = recoveryConflict.saved.selectedAnswers[id];
+                const format = (value: typeof saved | undefined) => typeof value === "number" ? optionLabels[value] : value ?? "unanswered";
+                const editable = canReapply(id);
+                return <label key={key} className="flex items-start gap-2">
+                  <input type="checkbox" checked={editable && reapplyIds.includes(id)} disabled={!editable} onChange={event => {
+                    const checked = event.target.checked;
+                    setReapplyIds(ids => checked ? [...ids, id] : ids.filter(old => old !== id));
+                  }} />
+                  <span>Question {id}: saved {format(saved)}; this device {format(local)}{editable ? "." : ". Section closed."}</span>
+                </label>;
+              })}
+            </fieldset>}
             <div className="flex gap-2">
-              <button
-                className="rounded-full bg-amber-900 px-4 py-1.5 text-xs font-bold text-white disabled:cursor-not-allowed disabled:opacity-50"
-                disabled={isEditingLocked}
-                onClick={() => {
-                  restoreBackup(recoveryConflict);
-                  setRecoveryConflict(null);
-                }}
-                type="button"
-              >
-                Restore Local Backup
-              </button>
-              <button
-                className="rounded-full border border-amber-400 bg-white px-4 py-1.5 text-xs font-bold text-amber-900"
-                onClick={() => setRecoveryConflict(null)}
-                type="button"
-              >
-                Keep Server Copy
-              </button>
+              {recoveryConflict.deadlineChanged ? <button type="button" className="font-bold underline" onClick={() => window.location.reload()}>Reload exam</button> : <>
+                <button type="button" className="rounded-full bg-amber-900 px-4 py-1.5 text-xs font-bold text-white" onClick={() => chooseConflictAnswers(true)}>Apply selected answers</button>
+                <button type="button" className="rounded-full border border-amber-400 bg-white px-4 py-1.5 text-xs font-bold" onClick={() => chooseConflictAnswers(false)}>Keep saved answers</button>
+              </>}
             </div>
           </div>
         ) : null}
@@ -869,9 +974,9 @@ export function ExamEngine({
           <section className="rounded-3xl p-6 sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2">
-                <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
+                <h2 ref={questionHeading} tabIndex={-1} className="scroll-mt-24 rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
                   Question {displayIndex + 1} of {questions.length}
-                </span>
+                </h2>
                 <span className="rounded-full bg-vermilion-50 px-3 py-1 text-xs font-bold text-vermilion-700">
                   {currentQuestion.section}
                 </span>
@@ -883,12 +988,13 @@ export function ExamEngine({
                     ? "bg-amber-100 text-amber-800"
                     : "border border-zinc-200 text-zinc-600 hover:bg-zinc-50"
                 }`}
+                aria-pressed={isFlagged}
                 disabled={isEditingLocked}
                 onClick={() => handleToggleReviewFlag(currentQuestion.id)}
                 type="button"
               >
-                <Flag size={13} />
-                {isFlagged ? "Flagged" : "Flag for review"}
+                <Flag size={13} aria-hidden="true" fill={isFlagged ? "currentColor" : "none"} />
+                Flag for review
               </button>
             </div>
 
@@ -931,37 +1037,47 @@ export function ExamEngine({
               <label className="mb-2 block text-sm font-bold text-ink" htmlFor={`answer-${currentQuestion.id}`}>
                 {currentQuestion.presentation.responseMode === "TEXT_EXACT" ? "Enter the order of A, B, C" : "Write your answer in Chinese"}
               </label>
-              <textarea id={`answer-${currentQuestion.id}`} className="min-h-24 w-full rounded-2xl border border-zinc-300 bg-white p-4 text-base text-ink focus:border-vermilion-500 focus:outline-none focus:ring-2 focus:ring-vermilion-200 disabled:opacity-60" maxLength={500} disabled={isEditingLocked || !questionAvailable(displayIndex)} value={typeof selectedAnswers[currentQuestion.id] === "string" ? selectedAnswers[currentQuestion.id] as string : ""} onChange={event => handleTextAnswer(currentQuestion.id, event.target.value)} />
+              <textarea id={`answer-${currentQuestion.id}`} className="min-h-24 w-full rounded-2xl border border-zinc-300 bg-white p-4 text-base text-ink focus:border-vermilion-500 focus:outline-none focus:ring-2 focus:ring-vermilion-200 disabled:opacity-60" maxLength={500} disabled={answerLocked} value={typeof selectedAnswers[currentQuestion.id] === "string" ? selectedAnswers[currentQuestion.id] as string : ""} onChange={event => handleTextAnswer(currentQuestion.id, event.target.value)} />
               {currentQuestion.presentation.responseMode === "TEXT_REVIEW" ? <p className="mt-2 text-xs text-zinc-600">Review your written response with the answer guide after submission.</p> : null}
-            </div> : <div className={currentQuestion.presentation?.optionImages ? "mt-6 grid gap-3 sm:grid-cols-2" : "mt-6 space-y-3"}>
+            </div> : <fieldset className={`mt-6 grid min-w-0 grid-cols-1 gap-3 ${currentQuestion.presentation?.optionImages ? "sm:grid-cols-2" : ""}`}>
+              <legend className="sr-only">Question {displayIndex + 1}: choose one answer</legend>
               {currentQuestion.options.map((option, optionIdx) => {
                 const isSelected = selectedAnswers[currentQuestion.id] === optionIdx;
                 return (
-                  <button
-                    className={`flex w-full items-start gap-3.5 rounded-2xl border p-4 text-left transition disabled:cursor-not-allowed disabled:opacity-60 ${
+                  <label
+                    className={`flex w-full items-start gap-3.5 rounded-2xl border p-4 text-left transition focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-ink ${
+                      answerLocked ? "cursor-not-allowed opacity-60" : "cursor-pointer"
+                    } ${
                       isSelected
                         ? "border-vermilion-500 bg-vermilion-50/70 ring-2 ring-vermilion-200"
                         : "border-zinc-200 bg-white hover:border-zinc-300 hover:bg-zinc-50"
                     }`}
-                    disabled={isEditingLocked || !questionAvailable(displayIndex)}
                     key={`${currentQuestion.id}-${optionIdx}`}
-                    onClick={() => handleSelectAnswer(currentQuestion.id, optionIdx)}
-                    type="button"
                   >
+                    <input
+                      type="radio"
+                      className="sr-only"
+                      name={`answer-${currentQuestion.id}`}
+                      value={optionIdx}
+                      checked={isSelected}
+                      disabled={answerLocked}
+                      onChange={() => handleSelectAnswer(currentQuestion.id, optionIdx)}
+                    />
                     <span
-                      className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-black ${
+                      className={`relative inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-black ${
                         isSelected
                           ? "bg-vermilion-500 text-white"
                           : "bg-zinc-100 text-zinc-700"
                       }`}
                     >
                       {optionLabels[optionIdx]}
+                      {isSelected && <CheckCircle2 aria-hidden="true" className="absolute -right-1.5 -top-1.5 rounded-full bg-white text-vermilion-600" size={15} />}
                     </span>
-                    <span className="whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : sourcePageImage && !binarySourceQuestion ? <span className="sr-only">{option}</span> : <QuestionOptionText showPinyin={showPinyin} text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
-                  </button>
+                    <span className="min-w-0 whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : sourcePageImage && !binarySourceQuestion ? <span className="sr-only">{option}</span> : <QuestionOptionText showPinyin={showPinyin} text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
+                  </label>
                 );
               })}
-            </div>}
+            </fieldset>}
 
             <div className="mt-8 flex items-center justify-between border-t border-zinc-100 pt-6">
               <button
@@ -1022,6 +1138,8 @@ export function ExamEngine({
                           : "bg-zinc-100 text-zinc-600 hover:bg-zinc-200"
                     }`}
                     key={question.id}
+                    aria-current={isCurrent ? "step" : undefined}
+                    aria-label={`Question ${idx + 1}, ${answered ? "answered" : "unanswered"}${flagged ? ", flagged" : ""}`}
                     disabled={isSubmitting}
                     onClick={() => goToQuestion(idx)}
                     type="button"

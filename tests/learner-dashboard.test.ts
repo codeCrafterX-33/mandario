@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { summarizeLearnerProgress } from "../lib/learner-dashboard";
+import { summarizeHskLearningPath, summarizeLearnerProgress } from "../lib/learner-dashboard";
 
 test("dashboard averages completed results and separates active and expired attempts", () => {
   const now = new Date("2026-11-30T00:00:00Z");
@@ -16,4 +16,15 @@ test("dashboard averages completed results and separates active and expired atte
   assert.deepEqual(summarizeLearnerProgress([], now), {
     completed: 0, active: 0, expired: 0, averageScore: null, bestScore: null,
   });
+});
+
+test("HSK learning path counts distinct completed papers and suggests the next untouched mock", () => {
+  const exams = ["completed", "active", "next"].map((id) => ({ id, slug: id, hskLevel: 1, examType: "HSK_MOCK" }));
+  const path = summarizeHskLearningPath([...exams, { id: "quiz", slug: "quiz", hskLevel: 1, examType: "QUIZ" }], [
+    { examId: "completed", status: "SUBMITTED" },
+    { examId: "completed", status: "AUTO_SUBMITTED" },
+    { examId: "active", status: "IN_PROGRESS" },
+  ]);
+  assert.deepEqual(path[0], { level: 1, total: 3, completed: 1, nextSlug: "next" });
+  assert.equal(path.length, 6);
 });

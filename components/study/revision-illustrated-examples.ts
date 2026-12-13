@@ -90,3 +90,98 @@ export const hsk3Illustrations: Partial<Record<string, LessonIllustration>> = {
   "hsk3-learning-that-travels": example("course/hsk-3/study.webp", "Two friends work with books and notebooks at a quiet table.", "我的词典被弟弟拿走了。", "Wǒ de cídiǎn bèi dìdi názǒu le.", "My younger brother took my dictionary.", square),
   "hsk3-tell-the-whole-story": example("course/hsk-3/nature.webp", "Two friends look out over a quiet river in a park.", "为了身体健康，我每天都去公园散步。", "Wèile shēntǐ jiànkāng, wǒ měitiān dōu qù gōngyuán sànbù.", "To stay healthy, I go for a walk in the park every day.", square),
 };
+
+const lessonIllustrations: Partial<Record<string, LessonIllustration>> = {
+  "hsk1-first-connections": {
+    src: "first-greeting.webp",
+    alt: "Two people meeting outside a classroom smile and wave to each other.",
+    captions: [
+      { zh: "你好！认识你很高兴。", pinyin: "Nǐ hǎo! Rènshi nǐ hěn gāoxìng.", en: "Hello! Nice to meet you." },
+    ],
+  },
+  "hsk1-people-and-places": {
+    src: "teacher-and-student.webp",
+    alt: "A teacher with an open book stands at the front of a classroom while a student listens from his desk.",
+    captions: [
+      { zh: "他是老师，我是学生。", pinyin: "Tā shì lǎoshī, wǒ shì xuésheng.", en: "He’s the teacher, and I’m a student." },
+    ],
+  },
+  "hsk1-cafe-and-numbers": {
+    src: "cafe-measure-words.webp",
+    alt: "A cup of tea on the left and a bowl of cooked rice on the right.",
+    captions: [
+      { zh: "一杯茶", pinyin: "yì bēi chá", en: "a cup of tea" },
+      { zh: "一碗米饭", pinyin: "yì wǎn mǐfàn", en: "a bowl of rice" },
+    ],
+  },
+  "hsk1-dates-and-time": {
+    src: "meetup-time.webp",
+    alt: "A desk calendar sits beside an analog clock showing two o’clock.",
+    captions: [
+      { zh: "明天两点见。", pinyin: "Míngtiān liǎng diǎn jiàn.", en: "See you tomorrow at two." },
+    ],
+  },
+  "hsk1-family-and-age": {
+    src: "family-of-four.webp",
+    alt: "Two parents sit together with their two children.",
+    captions: [
+      { zh: "我家有四口人。", pinyin: "Wǒ jiā yǒu sì kǒu rén.", en: "There are four people in my family." },
+    ],
+  },
+  "hsk1-around-the-neighborhood": {
+    src: "desk-position-words.webp",
+    alt: "A red book on a wooden desk, a teal backpack under the desk, and a pencil inside the backpack.",
+    captions: [
+      { zh: "书在桌子上。", pinyin: "Shū zài zhuōzi shàng.", en: "The book is on the desk." },
+      { zh: "书包在桌子下。", pinyin: "Shūbāo zài zhuōzi xià.", en: "The backpack is under the desk." },
+      { zh: "铅笔在书包里。", pinyin: "Qiānbǐ zài shūbāo lǐ.", en: "The pencil is inside the backpack." },
+    ],
+  },
+  "hsk1-shopping-and-fruit": {
+    src: "near-and-far-apples.webp",
+    alt: "A shopper points to one apple nearby. A basket of apples sits farther away.",
+    captions: [
+      { zh: "这个苹果", pinyin: "zhège píngguǒ", en: "this apple" },
+      { zh: "那些苹果", pinyin: "nàxiē píngguǒ", en: "those apples" },
+    ],
+  },
+  "hsk1-skills-and-languages": {
+    src: "writing-characters.webp",
+    alt: "A learner practices writing characters in a grid notebook.",
+    captions: [
+      { zh: "我会写汉字。", pinyin: "Wǒ huì xiě Hànzì.", en: "I can write Chinese characters." },
+    ],
+  },
+  "hsk1-daily-routine": {
+    src: "phone-call.webp",
+    alt: "A man is talking on the phone while sitting by a window.",
+    captions: [
+      { zh: "他正在打电话。", pinyin: "Tā zhèngzài dǎ diànhuà.", en: "He’s on the phone right now." },
+    ],
+  },
+  "hsk1-weather-and-seasons": {
+    src: "rainy-day.webp",
+    alt: "A person in a warm coat and scarf walks through the rain under an umbrella.",
+    captions: [
+      { zh: "今天下雨，多穿一点儿。", pinyin: "Jīntiān xiàyǔ, duō chuān yìdiǎnr.", en: "It’s raining today. Wear an extra layer." },
+    ],
+  },
+  "hsk1-getting-around": {
+    src: "taxi-to-the-station.webp",
+    alt: "A yellow taxi arrives at a station with a passenger train behind it.",
+    captions: [
+      { zh: "我坐出租车去火车站。", pinyin: "Wǒ zuò chūzūchē qù huǒchēzhàn.", en: "I’m taking a taxi to the train station." },
+    ],
+  },
+  "hsk1-completed-days": {
+    src: "finished-work.webp",
+    alt: "A learner closes his book after putting down his pen. His worksheet is complete.",
+    captions: [
+      { zh: "我做完了。", pinyin: "Wǒ zuò wán le.", en: "I’ve finished." },
+    ],
+  },
+};
+
+export function revisionLessonIllustration(slug: string): LessonIllustration | undefined {
+  return lessonIllustrations[slug] ?? elementaryIllustrations[slug] ?? hsk2Illustrations[slug] ?? hsk3Illustrations[slug];
+}

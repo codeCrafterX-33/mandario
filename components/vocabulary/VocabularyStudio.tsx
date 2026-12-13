@@ -1,6 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useVocabularyAnswers } from "./useVocabularyAnswers";
+import { vocabularyDeckHref, type VocabularyDeckScope } from "@/lib/vocabulary-deck-scope";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -66,13 +69,13 @@ type VocabularyStudioProps = {
   fixedLevel?: number;
   initialTrack?: CourseTrackId;
   initialLesson?: number;
-  lessonDecks?: Record<CourseTrackId, CourseLessonDeck[]>;
+  lessonDecks?: Partial<Record<CourseTrackId, CourseLessonDeck[]>>;
   items: VocabEntry[];
   initialMastery: Record<string, number>;
+  userId: string | null; dueOnly?:boolean; savedOnly?:boolean; savedCount?:number;
   initialReviewAt: Record<string, number>;
   initialReviewTime: number;
   initialStudyFilter: VocabularyStudyFilter;
-  isSignedIn: boolean;
   savedHanzi?: string[];
 };
 
@@ -115,18 +118,19 @@ export function VocabularyStudio({
   initialReviewTime,
   initialStudyFilter,
   initialTrack,
-  isSignedIn,
+  userId, dueOnly, savedOnly, savedCount=0,
   savedHanzi,
   items,
   lessonDecks,
 }: VocabularyStudioProps) {
-  const [selectedLevel, setSelectedLevel] = useState<number | "all">(fixedLevel ?? "all");
-  const [selectedTrack, setSelectedTrack] = useState<CourseTrackId | "all">(
-    initialTrack ?? "all",
-  );
-  const [selectedLesson, setSelectedLesson] = useState<number | "all">(
-    initialLesson ?? "all",
-  );
+  const isSignedIn=Boolean(userId);
+  const router=useRouter();
+  const selectedLevel=fixedLevel ?? "all";
+  const selectedTrack=initialTrack ?? "all";
+  const selectedLesson=initialLesson ?? "all";
+  function changeDeck(next:VocabularyDeckScope) {
+    router.push(vocabularyDeckHref({...next,due:dueOnly,saved:savedOnly}),{scroll:false});
+  }
   const [query, setQuery] = useState("");
   const [mode, setMode] = useState<"flashcards" | "quiz">("flashcards");
   const [showPinyin, setShowPinyin] = useState(true);
@@ -164,7 +168,7 @@ export function VocabularyStudio({
 
   const filterOptions = useMemo(() => ({
     selectedLevel, selectedTrack, selectedLesson, query,
-  }), [selectedLevel, selectedTrack, selectedLesson, query]);
+  } as const), [selectedLevel, selectedTrack, selectedLesson, query]);
   const studyProgress = useMemo(() => ({ mastery, dueIds, savedWords }), [mastery, dueIds, savedWords]);
 
   const filtered = useMemo(() => selectVocabularyStudyDeck(items, filterOptions, studyFilter, studyProgress),
@@ -176,7 +180,7 @@ export function VocabularyStudio({
     [items, studyProgress, browseScope]);
 
   const activeTrackDecks =
-    selectedTrack !== "all" && lessonDecks ? lessonDecks[selectedTrack] : [];
+    selectedTrack !== "all" && lessonDecks ? lessonDecks[selectedTrack] ?? [] : [];
   const activeLessonMeta =
     selectedTrack !== "all" && selectedLesson !== "all"
       ? activeTrackDecks.find((d) => d.number === selectedLesson) ?? null
@@ -207,7 +211,7 @@ export function VocabularyStudio({
       const response = await fetch("/api/learn/progress", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ type: "word", action, word: { hanzi: key, pinyin: card.pinyin, meaning: card.english } }),
+        body: JSON.stringify({ type: "word", expectedUserId:userId, action, word: { hanzi: key, pinyin: card.pinyin, meaning: card.english } }),
         keepalive: true,
       });
       const result = await response.json();
@@ -219,8 +223,8 @@ export function VocabularyStudio({
         else next.delete(key);
         return next;
       });
-    } catch {
-      setWordSaveError("Could not update your Word Bank. Try again.");
+    } catch (error) {
+      setWordSaveError(error instanceof Error && /word bank is full/i.test(error.message) ? error.message : "Could not update your Word Bank. Try again.");
     } finally {
       setSavingWord(false);
     }
@@ -298,109 +302,29 @@ export function VocabularyStudio({
     [stopAudio],
   );
 
-  const [progressSaveState, setProgressSaveState] = useState<'idle' | 'saving' | 'saved' | 'error' | 'recovered'>('idle');
-  type PendingReview = { vocabularyId: string; correct: boolean; mayHaveReachedServer: boolean };
-  const pendingReview = useRef<PendingReview | null>(null);
-  const progressBusy = useRef(false);
-  const progressBlocked = progressSaveState === 'saving' || progressSaveState === 'error';
-  useEffect(() => {
-    if (!progressBlocked) return;
-    const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ''; };
-    window.addEventListener('beforeunload', warn);
-    return () => window.removeEventListener('beforeunload', warn);
-  }, [progressBlocked]);
-
-  function updateDue(vocabularyId: string, nextReviewAt: string | null | undefined) {
-    if (nextReviewAt === undefined) return;
-    const instant = typeof nextReviewAt === "string" ? Date.parse(nextReviewAt) : NaN;
-    setReviewAtById(previous => {
-      if (Number.isFinite(instant)) return { ...previous, [vocabularyId]: instant };
-      if (!Object.hasOwn(previous, vocabularyId)) return previous;
-      const next = { ...previous };
-      delete next[vocabularyId];
-      return next;
-    });
-    setReviewTime(Date.now());
-  }
-
-  async function sendReview(review: PendingReview) {
-    if (progressBusy.current) return;
-    if (navigator.onLine === false) {
-      setProgressSaveState('error');
-      return;
-    }
-    progressBusy.current = true;
-    setProgressSaveState('saving');
-    try {
-      // Once fetch starts, even a failed response cannot tell us if the server committed.
-      review.mayHaveReachedServer = true;
-      const response = await fetch("/api/vocabulary/progress", {
-        method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ vocabularyId: review.vocabularyId, correct: review.correct }), keepalive: true,
-      });
-      const body = await response.json();
-      if (!response.ok || !Number.isInteger(body.progress?.masteryLevel)) throw new Error('Save failed');
-      setMastery(prev => ({ ...prev, [review.vocabularyId]: body.progress.masteryLevel }));
-      updateDue(review.vocabularyId, body.progress.nextReviewAt);
-      pendingReview.current = null;
-      setProgressSaveState('saved');
-    } catch {
-      setProgressSaveState('error');
-    } finally {
-      progressBusy.current = false;
-    }
-  }
-
-  function recordProgress(vocabularyId: string, correct: boolean) {
-    if (pendingReview.current || progressBusy.current) return false;
-    if (!isSignedIn) {
-      setMastery(prev => ({ ...prev, [vocabularyId]: correct ? Math.min((prev[vocabularyId] ?? 0) + 1, 5) : 0 }));
-      return true;
-    }
-    const review = { vocabularyId, correct, mayHaveReachedServer: false };
-    pendingReview.current = review;
-    void sendReview(review);
-    return true;
-  }
-
-  async function recoverProgress() {
-    const review = pendingReview.current;
-    if (!review || progressBusy.current) return;
-    if (!review.mayHaveReachedServer) {
-      await sendReview(review);
-      return;
-    }
-    progressBusy.current = true;
-    setProgressSaveState('saving');
-    try {
-      const params = new URLSearchParams({ vocabularyId: review.vocabularyId });
-      const response = await fetch(`/api/vocabulary/progress?${params}`, { cache: "no-store" });
-      const body = await response.json();
-      if (!response.ok || (body.masteryLevel !== null && !Number.isInteger(body.masteryLevel))) throw new Error('Check failed');
-      setMastery(prev => {
-        if (body.masteryLevel !== null) return { ...prev, [review.vocabularyId]: body.masteryLevel };
-        const next = { ...prev };
-        delete next[review.vocabularyId];
+  const updateMastery = useCallback((id: string, level: number, nextReviewAt?: string | null) => {
+    setMastery(previous => ({ ...previous, [id]: level }));
+    if (nextReviewAt !== undefined) {
+      setReviewAtById(previous => {
+        const next = { ...previous };
+        if (nextReviewAt) next[id] = Date.parse(nextReviewAt);
+        else delete next[id];
         return next;
       });
-      updateDue(review.vocabularyId, body.nextReviewAt);
-      pendingReview.current = null;
-      setProgressSaveState('recovered');
-    } catch {
-      setProgressSaveState('error');
-    } finally {
-      progressBusy.current = false;
+      setReviewTime(Date.now());
     }
+  }, []);
+  const answers=useVocabularyAnswers(userId,updateMastery);
+  function recordProgress(vocabularyId:string,correct:boolean) {
+    if(isSignedIn) return answers.record(vocabularyId,correct);
+    setMastery(prev=>({...prev,[vocabularyId]:correct?Math.min((prev[vocabularyId]??0)+1,5):0}));
+    return true;
   }
 
   const trackLevel = selectedTrack.startsWith("hsk-") ? Number(selectedTrack.slice(4)) : undefined;
   const displayedLevel = selectedTrack === "elementary-1" ? selectedTrack : String(trackLevel ?? selectedLevel);
-  const levelOptions = fixedLevel
-    ? [fixedLevel]
-    : [...new Set([...items.map(item => item.hskLevel), ...(trackLevel ? [trackLevel] : [])])].sort((a, b) => a - b);
-  const deckOptions = LESSON_DECK_OPTIONS.filter(({ id }) =>
-    !fixedLevel || id === "all" || id === `hsk-${fixedLevel}` || (fixedLevel === 1 && id === "elementary-1"),
-  );
+  const levelOptions = [1,2,3,4,5,6];
+  const deckOptions = LESSON_DECK_OPTIONS;
 
   function resetStudySelection() {
     setCardIndex(0);
@@ -445,14 +369,8 @@ export function VocabularyStudio({
 
   return (
     <section className="vocab-studio mt-5 space-y-5">
-      {progressSaveState === 'saving' && <p role="status">Saving vocabulary progress…</p>}
-      {progressSaveState === 'saved' && <p role="status">Vocabulary progress saved to your account.</p>}
-      {progressSaveState === 'recovered' && <p role="status">Saved progress checked. The previous answer may not have been recorded. You can continue now.</p>}
-      {progressSaveState === 'error' && <p role="alert">
-        {pendingReview.current?.mayHaveReachedServer ? "We couldn’t confirm your last answer. Check saved progress before continuing." : "You’re offline. Reconnect to save your answer."}{" "}
-        <button type="button" className="font-semibold underline" onClick={() => void recoverProgress()}>
-          {pendingReview.current?.mayHaveReachedServer ? "Check saved progress" : "Retry saving answer"}
-        </button>
+      {answers.error && <p role="alert">{answers.error}{" "}
+        <button type="button" className="font-semibold underline" onClick={()=>void answers.retry()}>Retry sync</button>
       </p>}
       <div className="vocab-study-header">
         <div className="flex flex-wrap items-center gap-2.5">
@@ -472,7 +390,7 @@ export function VocabularyStudio({
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             {savedHanzi && (
               <Link href="/vocabulary/word-bank" prefetch={false} className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-ink underline underline-offset-4">
-                <Bookmark size={16} aria-hidden="true" /> My Word Bank ({savedWords.size} saved)
+                <Bookmark size={16} aria-hidden="true" /> My Word Bank ({savedCount + savedWords.size - new Set(savedHanzi).size} saved)
               </Link>
             )}
             {isSignedIn && (
@@ -546,16 +464,13 @@ export function VocabularyStudio({
             name="level"
             value={displayedLevel}
             options={[
-              ...(!fixedLevel ? [{ value: "all", label: "All levels" }] : []),
+              { value: "all", label: "All levels" },
               ...levelOptions.map(level => ({ value: String(level), label: `HSK ${level}` })),
               ...(selectedTrack === "elementary-1" ? [{ value: "elementary-1", label: "Elementary I" }] : []),
             ]}
             onValueChange={value => {
               if (value === displayedLevel) return;
-              setSelectedLevel(value === "all" ? "all" : Number(value));
-              setSelectedTrack("all");
-              setSelectedLesson("all");
-              resetStudySelection();
+              changeDeck({level:value==="all" ? undefined : Number(value)});
             }}
           />
 
@@ -568,11 +483,7 @@ export function VocabularyStudio({
               onValueChange={value => {
                 const track = LESSON_DECK_OPTIONS.find(option => option.id === value)?.id;
                 if (!track) return;
-                setSelectedTrack(track);
-                setSelectedLesson("all");
-                if (track !== "all") setSelectedLevel("all");
-                else if (fixedLevel) setSelectedLevel(fixedLevel);
-                resetStudySelection();
+                changeDeck({track:track==="all" ? undefined : track});
               }}
             />
           )}
@@ -587,8 +498,7 @@ export function VocabularyStudio({
                 ...activeTrackDecks.map(deck => ({ value: String(deck.number), label: `${deck.number}. ${deck.title}` })),
               ]}
               onValueChange={value => {
-                setSelectedLesson(value === "all" ? "all" : Number(value));
-                resetStudySelection();
+                changeDeck({track:initialTrack,lesson:value==="all"?undefined:Number(value)});
               }}
             />
           )}
@@ -701,7 +611,6 @@ export function VocabularyStudio({
               <span className="vocab-carousel-grade-label" aria-hidden="true">Rate your recall</span>
               <button
                 className="rounded-full border border-zinc-200 bg-white px-4 py-2.5 text-sm font-bold text-zinc-700 transition hover:bg-zinc-100"
-                disabled={progressBlocked}
                 onClick={() => rateCard(false)}
                 type="button"
               >
@@ -709,7 +618,6 @@ export function VocabularyStudio({
               </button>
               <button
                 className="inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
-                disabled={progressBlocked}
                 onClick={() => rateCard(true)}
                 style={{ backgroundColor: activeCardTheme.accent }}
                 type="button"
@@ -845,7 +753,7 @@ export function VocabularyStudio({
                           ? "border-orange-400 bg-orange-500/20 text-orange-100"
                           : "border-white/15 bg-white/10 text-white hover:bg-white/20"
                     }`}
-                    disabled={selectedQuizAnswer !== null || progressBlocked}
+                    disabled={selectedQuizAnswer !== null}
                     key={option}
                     onClick={() => {
                       if (recordProgress(quizPrompt.id, isCorrect)) setQuizSelection({ promptId: quizPrompt.id, option });
@@ -881,9 +789,7 @@ export function VocabularyStudio({
               </div>
               <button
                 className="rounded-full px-6 py-2.5 text-sm font-extrabold text-slate-900 transition hover:opacity-90"
-                disabled={progressBlocked}
                 onClick={() => {
-                  if (pendingReview.current || progressBusy.current) return;
                   const remaining = filtered.findIndex(item => item.id === quizPrompt.id);
                   setQuizSelection(null);
                   setQuizIndex(remaining >= 0 ? (remaining + 1) % filtered.length : activeQuizIndex);

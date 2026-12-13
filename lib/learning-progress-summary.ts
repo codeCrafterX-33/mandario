@@ -1,17 +1,15 @@
-import { allCourseLessons, courseTrackList } from './chinese-course';
+import { courseTrackList } from './chinese-course';
 import { completedLessonSteps, type CourseProgress } from './chinese-course-progress';
 
 type SavedLessonProgress = { lessonSlug: string; completedSteps: string[] };
 
-export function summarizeCourseLearningProgress(rows: SavedLessonProgress[]) {
+export function summarizeCourseLearningProgress(rows: SavedLessonProgress[], activeTracks = courseTrackList) {
   const saved: CourseProgress = Object.fromEntries(
     rows.map(row => [row.lessonSlug, row.completedSteps]),
   );
 
-  const tracks = courseTrackList.map(track => {
-    const lessons = allCourseLessons.filter(lesson =>
-      (lesson.trackId ?? 'elementary-1') === track.id,
-    );
+  const tracks = activeTracks.map(track => {
+    const lessons = track.lessons;
     const lessonProgress = lessons.map(lesson => {
       const completedSteps = completedLessonSteps(lesson, saved).length;
       return {

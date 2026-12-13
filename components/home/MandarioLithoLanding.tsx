@@ -8,6 +8,10 @@ import { SplitText } from "gsap/SplitText";
 import { LithoParticleCanvas } from "@/components/litho/LithoParticleCanvas";
 import { useFitHeroTitle } from "@/components/litho/useFitHeroTitle";
 
+function pathwayLevel(level: number, role: string) {
+  return { label: `HSK ${level}`, role, href: `/hsk-exams/level-${level}`, outline: level % 2 === 0 };
+}
+
 function MarqueeItems({ items }: { items: { label: string; role: string; href: string; outline: boolean }[] }) {
   return Array.from({ length: 4 }, (_, copy) => <Fragment key={copy}>
     {items.map(item => <span className="litho-member" key={item.label} aria-hidden={copy > 0 ? true : undefined}>
@@ -137,7 +141,7 @@ export function MandarioLithoLanding() {
               <strong>listening fluency.</strong>
             </p>
             <nav className="litho-hero-actions" aria-label="Exams and vocabulary">
-              <Link href="/hsk-exams" prefetch={false}>
+              <Link href="/exam/free-hsk-1-mock" prefetch={false}>
                 <span>Take a Free HSK Mock</span><span aria-hidden="true"> →</span>
               </Link>
               <Link href="/vocabulary" prefetch={false}>
@@ -242,7 +246,10 @@ export function MandarioLithoLanding() {
 
           <div className="litho-ov">
             <h3 className="litho-strip-row litho-strip first" data-duration="32">
-              <MarqueeItems items={[{"label": "HSK 1", "role": "150 Core Words", "href": "/hsk-exams", "outline": false}, {"label": "HSK 2", "role": "300 Words", "href": "/hsk-exams", "outline": true}, {"label": "HSK 3", "role": "600 Words", "href": "/hsk-exams", "outline": false}, {"label": "HSK 4", "role": "1,200 Words", "href": "/hsk-exams", "outline": true}]} />
+              <MarqueeItems items={[
+                pathwayLevel(1, "150 Core Words"), pathwayLevel(2, "300 Words"),
+                pathwayLevel(3, "600 Words"), pathwayLevel(4, "1,200 Words"),
+              ]} />
             </h3>
 
             <h3 className="litho-strip-row litho-strip" data-direction="reverse" data-duration="35">
@@ -250,7 +257,11 @@ export function MandarioLithoLanding() {
             </h3>
 
             <h3 className="litho-strip-row litho-strip" data-duration="30">
-              <MarqueeItems items={[{"label": "HSK 5", "role": "2,500 Words", "href": "/hsk-exams", "outline": false}, {"label": "HSK 6", "role": "5,000+ Words", "href": "/hsk-exams", "outline": true}, {"label": "Your Dashboard", "role": "Track Progress", "href": "/profile", "outline": false}, {"label": "Free Mock", "role": "Start Today", "href": "/exam/free-hsk-1-mock", "outline": true}]} />
+              <MarqueeItems items={[
+                pathwayLevel(5, "2,500 Words"), pathwayLevel(6, "5,000+ Words"),
+                { label: "Your Dashboard", role: "Track Progress", href: "/profile", outline: false },
+                { label: "Free Mock", role: "Start Today", href: "/exam/free-hsk-1-mock", outline: true },
+              ]} />
             </h3>
           </div>
         </section>

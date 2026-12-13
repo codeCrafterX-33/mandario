@@ -5,6 +5,7 @@ import { useCourseSave } from "./useCourseSave";
 import { useEffect, useRef, useState } from "react";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
+import { WebScreenSkeleton } from "@/components/ui/WebScreenSkeleton";
 import { ChineseLesson } from "@/lib/chinese-course";
 import {
   courseProgressStorageKey,
@@ -28,7 +29,7 @@ import { CharacterLab } from "./steps/CharacterLab";
 import { SentenceBuilder } from "./steps/SentenceBuilder";
 import { ExerciseWorkbook } from "./steps/ExerciseWorkbook";
 import { DailyPhrases } from "./steps/DailyPhrases";
-import { Challenge } from "./steps/Challenge";
+import { Challenge, type NextLesson } from "./steps/Challenge";
 import { WritingPractice, type WritingSession } from "./steps/WritingPractice";
 
 const PINYIN_NUDGE_DISMISSED_KEY = "mandario:pinyin-nudge-dismissed:v1";
@@ -47,13 +48,15 @@ export function LessonStudio({
   nextLesson = null,
   unitCheckpoint,
   initialActivity,
+  vocabularyDeckReady = true,
   hasCharacterLabSet = false,
   userId,
 }: {
   lesson: ChineseLesson;
-  nextLesson?: ChineseLesson | null;
+  nextLesson?: NextLesson | null;
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
   initialActivity?: string;
+  vocabularyDeckReady?: boolean;
   hasCharacterLabSet?: boolean;
   userId: string | null;
 }) {
@@ -65,7 +68,7 @@ export function LessonStudio({
   const headingRef = useRef<HTMLHeadingElement>(null);
   const activityTrailRef = useRef<HTMLElement>(null);
   const previousIndex = useRef(0);
-  const [index, updateIndex] = useState(0);
+  const [index, updateIndex] = useState(() => Math.max(0, lesson.steps.findIndex(step => step.id === initialActivity)));
   const interacted = useRef(false);
   const setIndex: typeof updateIndex = (value) => { interacted.current = true; updateIndex(value); };
   const retryLoad = useRef<() => void>(() => {});
@@ -271,6 +274,9 @@ export function LessonStudio({
   const done = completedLessonSteps(lesson, progress);
   const step = lesson.steps[index];
   const lessonCompleted = ready && lesson.steps.length > 0 && done.length === lesson.steps.length;
+  // The lesson is ready on the server. Only the stamp count depends on the
+  // browser/account read, and any stamps already on this device are usable.
+  const progressPending = !ready || Boolean(userId && !accountSynced && !loadError && !done.length);
 
   function handleToggleSavedWord(word: SavedWordEntry) {
     const entry = { hanzi: word.hanzi, pinyin: word.pinyin, meaning: word.meaning };
@@ -477,8 +483,12 @@ export function LessonStudio({
               </p>
             </div>
             <div className="learn-stamp">
-              {done.length}
-              <span>{lessonCompleted ? "✓ Completed" : `of ${lesson.steps.length} stamps`}</span>
+              {progressPending ? (
+                <WebScreenSkeleton variant="stamp" label="Loading stamps" className="w-full" decorative />
+              ) : <>
+                {done.length}
+                <span>{lessonCompleted ? "✓ Completed" : `of ${lesson.steps.length} stamps`}</span>
+              </>}
             </div>
           </header>
 
@@ -489,9 +499,9 @@ export function LessonStudio({
             ? "Progress synced to your account"
             : storageError
               ? "Storage unavailable: progress lasts for this visit only."
-              : ready
-                ? "Progress saved on this device"
-                : "Loading your trail…"}
+              : progressPending
+                ? <><span className="sr-only">Loading your trail…</span><WebScreenSkeleton variant="line" label="Loading your trail…" decorative /></>
+                : "Progress saved on this device"}
         </p>
 
         {wordStorageError && <p role="alert">Browser storage is unavailable for pending Word Bank changes. Keep this page open until your changes sync.</p>}
@@ -547,13 +557,13 @@ export function LessonStudio({
                 {nextLesson && <Link href={trackHref} className="learn-completion-link" prefetch={false}>Choose another lesson</Link>}
               </div>
               <p className="learn-completion-saved">Your completion stamps stay saved when you practise again.</p>
-              <Link
+              {vocabularyDeckReady && <Link
                 href={`/vocabulary?track=${lesson.trackId ?? "elementary-1"}&lesson=${lesson.number}`}
                 className="learn-completion-link"
                 prefetch={false}
               >
                 Review this lesson’s flashcards →
-              </Link>
+              </Link>}
             </div>
           </aside>
         )}
@@ -605,7 +615,15 @@ export function LessonStudio({
             />
           )}
           {step.kind === "challenge" && (
-            <Challenge lesson={lesson} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} onPass={markComplete} />
+            <Challenge
+              lesson={lesson}
+              nextLesson={nextLesson}
+              unitCheckpoint={unitCheckpoint}
+              vocabularyDeckReady={vocabularyDeckReady}
+              completedSteps={done}
+              onContinue={setIndex}
+              onPass={markComplete}
+            />
           )}
 
           <div className="learn-bottom">
@@ -631,7 +649,7 @@ export function LessonStudio({
               </button>
             )}
 
-            {step.kind === "challenge" && done.includes(step.id) && (
+            {step.kind === "challenge" && lessonCompleted && (
               <Link href={trackHref} className="learn-action" prefetch={false}>
                 {isHsk ? `Back to ${trackLabel} →` : "Back to adventures →"}
               </Link>

@@ -25,13 +25,16 @@ export async function GET(request: Request) {
   const recording = resolveCourseAudioUrl(text, role, isCourseTrackId(track) ? track : undefined);
   if (!recording) return new Response(null, { status: 404, headers: noStore });
 
+  const respond = (location: string) => query.get("format") === "url"
+    ? Response.json({ url: location }, { headers: noStore })
+    : new Response(null, { status: 307, headers: { ...noStore, Location: location } });
   const url = new URL(recording, "https://mandario.invalid");
   if (url.origin === "https://mandario.invalid" && url.pathname.startsWith("/audio/")) {
     if (!url.search) url.searchParams.set("v", "2");
-    return new Response(null, { status: 307, headers: { ...noStore, Location: url.pathname + url.search } });
+    return respond(url.pathname + url.search);
   }
   if (!recording.startsWith("https://") || url.protocol !== "https:") {
     return new Response(null, { status: 404, headers: noStore });
   }
-  return new Response(null, { status: 307, headers: { ...noStore, Location: url.href } });
+  return respond(url.href);
 }

@@ -76,3 +76,15 @@ test("the audio route rejects out-of-scope parameters without returning an audio
     assert.equal(response.headers.get("location"), null);
   }
 });
+
+test("native audio URL lookup uses the same published recording and requires a session", async () => {
+  const path = courseAudioPlaybackUrl("你好！", "male", "elementary-1")!;
+  const { GET } = await audioRoute();
+  const redirect = await GET(request(path));
+  const response = await GET(request(`${path}&format=url`));
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { url: redirect.headers.get("location") });
+  assert.match(response.headers.get("cache-control") ?? "", /private, no-store/);
+  const signedOut = await audioRoute({ userId: "" });
+  assert.equal((await signedOut.GET(request(`${path}&format=url`))).status, 401);
+});

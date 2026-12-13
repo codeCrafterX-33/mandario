@@ -14,6 +14,12 @@ const paperDirectories = new Map([
 ]);
 const allowedFile = /^(?:listening\.mp3|(?:listening|reading|writing)-(?:choice-[1-9]\d{0,2}-[a-f]|page-[1-9]\d?|question-[1-9]\d{0,2}-[1-9]|example-[1-9]\d?)\.webp|q(?:[1-9]|[1-5]\d|60)\.webp|l11-[0-5]\.webp|l16-[0-4]\.webp|r36-[0-5]\.webp)$/;
 
+// Only the registered archive is known to follow the HSK 2.0 format.
+export function isHsk20Paper(slug: string, code?: string) {
+  const registered = paperDirectories.get(slug);
+  return registered !== undefined && (code === undefined || registered === code.toLowerCase());
+}
+
 export function resolveExamMedia(slug: string, file: string) {
   const directory = paperDirectories.get(slug);
   if (!directory || !allowedFile.test(file)) return null;

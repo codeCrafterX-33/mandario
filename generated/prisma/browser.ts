@@ -83,6 +83,11 @@ export type ExamQuestionPractice = Prisma.ExamQuestionPracticeModel
  */
 export type VocabularyItem = Prisma.VocabularyItemModel
 /**
+ * Model VocabularyReviewReceipt
+ * 
+ */
+export type VocabularyReviewReceipt = Prisma.VocabularyReviewReceiptModel
+/**
  * Model VocabularyProgress
  * 
  */
@@ -122,6 +127,11 @@ export type SavedCourseWord = Prisma.SavedCourseWordModel
  * 
  */
 export type CourseLesson = Prisma.CourseLessonModel
+/**
+ * Model CourseLessonRevision
+ * 
+ */
+export type CourseLessonRevision = Prisma.CourseLessonRevisionModel
 /**
  * Model CourseAudio
  * 

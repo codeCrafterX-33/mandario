@@ -3,7 +3,7 @@ import { nativeHsk2ListeningChoices } from "@/lib/hsk2-native-listening-choices"
 import { focusedQuestionMedia } from "@/lib/hsk-question-media";
 import { h21004ReadingPresentation } from "@/lib/h21004-reading";
 import { h21004ListeningOptions } from "@/lib/h21004-listening-options";
-import { parseQuestionPresentation, type QuestionPresentation } from "@/lib/hsk-paper";
+import { canEditPaperSection, parseQuestionPresentation, type PaperConfig, type QuestionPresentation } from "@/lib/hsk-paper";
 import { AnswerOption, QuestionSection } from "@/generated/prisma/enums";
 
 export type StoredQuestion = {
@@ -37,6 +37,12 @@ export type ExamQuestion = {
   correctAnswer: number;
   explanation: string;
 };
+
+export function learnerExamQuestion({ id, section, question, pinyin, audioUrl, options, presentation }: Pick<ExamQuestion,
+  "id" | "section" | "question" | "pinyin" | "audioUrl" | "options" | "presentation"
+>) {
+  return { id, section, question, pinyin, audioUrl, presentation, options: presentation?.responseMode ? [] : options };
+}
 
 const answerIndexes: Record<AnswerOption, number> = {
   [AnswerOption.A]: 0,
@@ -140,4 +146,25 @@ export function mapStoredQuestions(questions: StoredQuestion[]): ExamQuestion[] 
       presentation,
     });
   });
+}
+
+/** Enforce section locks against the server clock before scoring either client's sheet. */
+export function validateExamAnswers(answers: Record<number, number | string>, previous: Record<number, number | string>,
+  questions: ExamQuestion[], paper: PaperConfig | null, startedAt: Date, now: Date) {
+  const rejected: number[] = [];
+  for (const question of questions) {
+    const id = question.id;
+    if (paper && !canEditPaperSection(question.section, paper, startedAt.getTime(), now.getTime())) {
+      if (answers[id] !== previous[id]) rejected.push(id);
+      if (previous[id] === undefined) delete answers[id];
+      else answers[id] = previous[id];
+    }
+    const answer = answers[id];
+    if (answer === undefined) continue;
+    const valid = question.presentation?.responseMode
+      ? typeof answer === "string"
+      : typeof answer === "number" && answer < question.options.length;
+    if (!valid) delete answers[id];
+  }
+  return rejected;
 }

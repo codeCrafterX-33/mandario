@@ -26,3 +26,10 @@ public/audio/
 
 # Personal photo references for lesson illustrations
 /reference-assets/people/
+
+# React Native / Expo mobile app
+mobile/.expo/
+mobile/dist/
+mobile/ios/
+mobile/android/
+mobile/.env.local

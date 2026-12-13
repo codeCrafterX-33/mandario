@@ -2,10 +2,12 @@ import { assertSameOrigin, readBoundedJson, RequestValidationError } from "@/lib
 import { mergeCourseStepsAtomic } from "@/lib/course-progress-write";
 import { NextResponse } from "next/server";
 import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
-import { findChineseLesson } from "@/lib/chinese-course";
+import { getPublishedLessonsBySlug } from "@/lib/published-course-reader";
 import type { CourseProgress } from "@/lib/chinese-course-progress";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { prismadb } from "@/lib/prismadb";
+
+class WordBankCapacityError extends Error {}
 
 export const runtime = "nodejs";
 
@@ -49,6 +51,7 @@ export async function POST(request: Request) {
     assertSameOrigin(request);
     return await saveProgress(request);
   } catch (error) {
+    if (error instanceof WordBankCapacityError) return NextResponse.json({code:"WORD_BANK_FULL",error:"Your Word Bank is full. Remove a word before saving another."},{status:409});
     if (error instanceof RequestValidationError) return NextResponse.json({ error: error.message }, { status: error.status });
     return NextResponse.json({ error: "Your progress could not be saved. Please try again." }, { status: 503 });
   }
@@ -84,7 +87,7 @@ async function saveProgress(request: Request) {
   }
 
   if (body.type === "visit") {
-    const lesson = typeof body.lessonSlug === "string" ? findChineseLesson(body.lessonSlug) : undefined;
+    const lesson = typeof body.lessonSlug === "string" ? (await getPublishedLessonsBySlug([body.lessonSlug])).findLesson(body.lessonSlug) : undefined;
     if (!lesson) return NextResponse.json({ error: "Unknown lesson." }, { status: 404 });
     // Record an actual lesson opening without awarding any completion stamps.
     await mergeCourseStepsAtomic(prismadb, userId, lesson.slug, [], true);
@@ -95,7 +98,7 @@ async function saveProgress(request: Request) {
     if (typeof body.lessonSlug !== "string" || typeof body.stepId !== "string") {
       return NextResponse.json({ error: "Invalid step payload." }, { status: 400 });
     }
-    const lesson = findChineseLesson(body.lessonSlug);
+    const lesson = (await getPublishedLessonsBySlug([body.lessonSlug])).findLesson(body.lessonSlug);
     if (!lesson || !lesson.steps.some((s) => s.id === body.stepId)) {
       return NextResponse.json({ error: "Unknown lesson or step." }, { status: 404 });
     }
@@ -111,8 +114,9 @@ async function saveProgress(request: Request) {
     }
 
     const entries = Object.entries(body.progress as Record<string, unknown>);
+    const catalog = await getPublishedLessonsBySlug(entries.map(([slug]) => slug));
     for (const [slug, rawSteps] of entries) {
-      const lesson = findChineseLesson(slug);
+      const lesson = catalog.findLesson(slug);
       if (!lesson || !Array.isArray(rawSteps)) continue;
       const validIds = new Set(lesson.steps.map((s) => s.id));
       const cleanSteps = rawSteps.filter(
@@ -153,7 +157,7 @@ async function saveProgress(request: Request) {
       await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`saved-words:${userId}`}))`;
       const existing = await tx.savedCourseWord.findUnique({ where: { userId_hanzi: { userId, hanzi } }, select: { id: true } });
       if (!existing && await tx.savedCourseWord.count({ where: { userId } }) >= 2_000) {
-        throw new RequestValidationError("Your word bank is full. Remove a word before saving another.", 409);
+        throw new WordBankCapacityError();
       }
       await tx.savedCourseWord.upsert({
         where: { userId_hanzi: { userId, hanzi } },

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import type { CSSProperties, KeyboardEvent, PointerEvent, TouchEvent } from "react";
 import type { VocabEntry } from "./VocabularyStudio";
 import { themeForLevel } from "./vocabulary-theme";
@@ -47,6 +47,7 @@ export function VocabularyFlashcardCarousel({
   const wakeRef = useRef<() => void>(() => {});
   const stageRef = useRef<HTMLDivElement | null>(null);
   const cardRefs = useRef(new Map<string, HTMLButtonElement>());
+  const focusTarget = useRef<string | null>(null);
   const progressRef = useRef(activeIndex);
   const targetIndexRef = useRef(activeIndex);
   const swipeRef = useRef<Swipe | null>(null);
@@ -158,7 +159,7 @@ export function VocabularyFlashcardCarousel({
         card.style.setProperty("--mx", String(((motion.x + 1) / 2) * 100) + "%");
         card.style.setProperty("--my", String(((motion.y + 1) / 2) * 100) + "%");
         card.style.transform =
-          "translate(-50%, -50%) translateX(" +
+          "translateX(" +
           x.toFixed(2) +
           "px) translateZ(" +
           z.toFixed(2) +
@@ -243,6 +244,7 @@ export function VocabularyFlashcardCarousel({
       const direction = dx < 0 ? 1 : -1;
       const next = (activeIndex + direction + items.length) % items.length;
       targetIndexRef.current = next;
+      if (stageRef.current?.contains(document.activeElement)) focusTarget.current = items[next].id;
       onSelect(next);
     }
     wakeRef.current();
@@ -292,14 +294,28 @@ export function VocabularyFlashcardCarousel({
     wakeRef.current();
   };
 
-  const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
-    if (event.key === "ArrowLeft") {
-      event.preventDefault();
-      onSelect((activeIndex - 1 + items.length) % items.length);
-    } else if (event.key === "ArrowRight") {
-      event.preventDefault();
-      onSelect((activeIndex + 1) % items.length);
+  useLayoutEffect(() => {
+    const id = focusTarget.current;
+    if (id === null) return;
+    focusTarget.current = null;
+    const card = cardRefs.current.get(id);
+    if (!card || items[activeIndex]?.id !== id) return;
+    // Fast key repeats can outrun the spring and reach a still-hidden card.
+    if (card.style.visibility === "hidden") {
+      progressRef.current = activeIndex;
+      card.style.visibility = "visible";
     }
+    card.focus({ preventScroll: true });
+  }, [activeIndex, items]);
+
+  const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    if (event.altKey || event.ctrlKey || event.metaKey || items.length < 2) return;
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    const direction = event.key === "ArrowLeft" ? -1 : 1;
+    const next = (activeIndex + direction + items.length) % items.length;
+    focusTarget.current = items[next].id;
+    onSelect(next);
   };
 
   return (
@@ -337,6 +353,7 @@ export function VocabularyFlashcardCarousel({
         const cardStyle = {
           "--card-background": theme.bg,
           "--accent": theme.accent,
+          "--hanzi-count": Math.max(3, Array.from(item.hanzi).length),
         } as CSSProperties;
 
         return (
@@ -348,6 +365,7 @@ export function VocabularyFlashcardCarousel({
             }
             aria-current={selected ? "true" : undefined}
             aria-pressed={showBack}
+            tabIndex={selected ? 0 : -1}
             className={"vocab-carousel-card" + (showBack ? " is-flipped" : "")}
             data-vocab-index={index}
             key={item.id}
@@ -376,7 +394,7 @@ export function VocabularyFlashcardCarousel({
                 </div>
               </div>
 
-              <div aria-hidden={!showBack} className="vocab-carousel-face vocab-carousel-back">
+              <div aria-hidden={!showBack} inert={!showBack} className="vocab-carousel-face vocab-carousel-back">
                 <span aria-hidden="true" className="vocab-carousel-sheen" />
                 <div className="vocab-carousel-labels">
                   <span>MEANING</span>
