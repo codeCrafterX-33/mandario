@@ -17,17 +17,74 @@ export function pacificQuotaDay(now = new Date()) {
 
 export function buildListeningRequest(episode, model) {
   if (!LISTENING_TTS_MODELS.includes(model)) throw new Error('Only the two configured free-tier TTS models are supported.');
-  return buildGeminiTtsRequest({
+  const request = buildGeminiTtsRequest({
     model,
     turns: episode.lines,
     voice: [{ speaker: 'Lin', voice: 'Fola' }, { speaker: 'Chen', voice: 'Puck' }],
     style: 'Speak natural standard Mandarin at a calm, clear learner-friendly conversational pace. Briefly pause between speakers. Read only the supplied dialogue.',
   });
+  let boundary = 0;
+  for (const scene of episode.episodes?.slice(0, -1) ?? []) {
+    boundary += scene.turns;
+    request.input[0].content[boundary].annotations[0].style += ' Pause for two seconds before starting this new scene.';
+  }
+  return request;
+}
+
+export function buildWordRequest(words, model) {
+  if (!LISTENING_TTS_MODELS.includes(model)) throw new Error('Unsupported model.');
+  if (!Array.isArray(words) || !words.length || words.length > 40) throw new Error('Expected 1–40 vocabulary items.');
+  const request = buildGeminiTtsRequest({ model, voice: 'Fola', text: '' });
+  request.input[0].content = words.map(({ hanzi, pinyin }) => {
+    if (typeof hanzi !== 'string' || !/^(?=.*\p{Script=Han})[\p{Script=Han}…]+$/u.test(hanzi) ||
+        typeof pinyin !== 'string' || !/^(?=.*\p{Script=Latin})[\p{Script=Latin}\p{M} …'/]+$/u.test(pinyin)) {
+      throw new Error('Invalid word or pronunciation for ' + hanzi);
+    }
+    const style = 'Read this Mandarin vocabulary item once in isolation, clearly and naturally. ' +
+      'Use the pronunciation ' + pinyin + '. Leave one second of silence after the item. Read only the Chinese.';
+    return { type: 'text', text: hanzi, annotations: [{ type: 'speech_metadata', style }] };
+  });
+  return request;
 }
 
 function checkpoint(state) {
   writeFileSync(statePath + '.tmp', JSON.stringify(state, null, 2) + '\n');
   renameSync(statePath + '.tmp', statePath);
+}
+
+// One take can contain up to four adjacent advanced episodes. Keep the original
+// lesson IDs and turn counts for transcript alignment and replay cuts.
+export function advancedTake(id) {
+  const match = /^hsk([56])-(\d{2})(?:-(\d{2}))?$/.exec(id);
+  if (!match) throw new Error('Expected an advanced batch such as hsk5-01-02.');
+  const [, level, first, last = first] = match;
+  const count = Number(last) - Number(first) + 1;
+  if (count < 1 || count > 4) throw new Error('Expected one to four consecutive lessons.');
+  const lines = [];
+  const episodes = [];
+  for (let i = 0; i < count; i++) {
+    const number = String(Number(first) + i).padStart(2, '0');
+    const file = `content/course/hsk-${level}/lessons/lesson-${number}.json`;
+    const lesson = JSON.parse(readFileSync(file, 'utf8'));
+    const turns = lesson.texts.flatMap(block => block.lines.map((line, index) => {
+      if (!line.chinese?.trim()) throw new Error('Empty turn in ' + lesson.slug);
+      return [index % 2 ? 'Chen' : 'Lin', line.chinese.trim()];
+    }));
+    if (!turns.length) throw new Error('Empty lesson ' + lesson.slug);
+    episodes.push({ id: lesson.slug + '-lab', turns: turns.length });
+    lines.push(...turns);
+  }
+  return { lines, episodes };
+}
+
+function readDraft(id, lessons) {
+  const contentPath = ['content/listening/' + id + '.json', 'content/listening/drafts/' + id + '.json'].find(existsSync);
+  if (!contentPath) throw new Error('Unknown episode: ' + id);
+  const episode = JSON.parse(readFileSync(contentPath, 'utf8'));
+  const validation = validateListeningDraft(episode, lessons);
+  if (validation.errors.length) throw new Error(id + ': ' + validation.errors.join(' '));
+  for (const warning of validation.warnings) console.warn(id + ': ' + warning);
+  return episode;
 }
 
 async function main() {
@@ -41,7 +98,10 @@ async function main() {
   if (!dryRun && !process.env.GEMINI_API_KEY) throw new Error('GEMINI_API_KEY is required.');
   if (!LISTENING_TTS_MODELS.includes(model)) throw new Error('Unsupported model.');
   if (!dryRun) mkdirSync('tmp/listening', { recursive: true });
-  const lessons = loadListeningLessons();
+  const advanced = args.includes('--advanced');
+  const vocabulary = args.includes('--words');
+  if (advanced && vocabulary) throw new Error('Select either advanced conversations or vocabulary.');
+  const lessons = advanced || vocabulary ? [] : loadListeningLessons();
   // A single writer owns quota accounting and take publication. A crashed lock must be reviewed, never auto-deleted.
   const lockPath = statePath + '.lock';
   const lock = dryRun ? null : openSync(lockPath, 'wx');
@@ -50,13 +110,10 @@ async function main() {
 
   for (const id of ids) {
     if (!/^[a-z0-9-]+$/.test(id)) throw new Error('Invalid episode identifier.');
-    const contentPath = ['content/listening/' + id + '.json', 'content/listening/drafts/' + id + '.json'].find(existsSync);
-    if (!contentPath) throw new Error('Unknown episode: ' + id);
-    const episode = JSON.parse(readFileSync(contentPath, 'utf8'));
-    const validation = validateListeningDraft(episode, lessons);
-    if (validation.errors.length) throw new Error(id + ': ' + validation.errors.join(' '));
-    for (const warning of validation.warnings) console.warn(id + ': ' + warning);
-    const request = buildListeningRequest(episode, model);
+    if (vocabulary && !/^words-\d{3}(-\d+)?$/.test(id)) throw new Error('Expected a vocabulary batch ID.');
+    const episode = vocabulary ? { words: JSON.parse(readFileSync('tmp/listening/words/' + id + '.json', 'utf8')) }
+      : advanced ? advancedTake(id) : readDraft(id, lessons);
+    const request = vocabulary ? buildWordRequest(episode.words, model) : buildListeningRequest(episode, model);
     const hash = createHash('sha256').update(JSON.stringify(request)).digest('hex');
     const key = id + '/' + revision;
     const output = 'tmp/listening/takes/' + key + '.wav';
@@ -89,7 +146,10 @@ async function main() {
     writeFileSync(output + '.tmp', Buffer.from(audio, 'base64'));
     renameSync(output + '.tmp', output);
     state.completed[key] = { hash, model, output };
-    writeFileSync(output + '.json', JSON.stringify({ episodeId: id, revision, hash, model, createdAt: new Date().toISOString(), request }, null, 2) + '\n');
+    writeFileSync(output + '.json', JSON.stringify({
+      episodeId: id, episodes: episode.episodes, words: episode.words, revision, hash, model,
+      createdAt: new Date().toISOString(), request,
+    }, null, 2) + '\n');
     checkpoint(state);
     console.log(id + ': recorded with ' + model);
   }

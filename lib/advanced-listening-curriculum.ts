@@ -10,7 +10,9 @@ import {
 import type { ChineseLesson } from "@/lib/chinese-course-types";
 import type { ListeningEpisode } from "@/lib/listening-curriculum";
 
-type Timing = Pick<ListeningEpisode, "starts" | "targetSeconds">;
+type Timing = Pick<ListeningEpisode, "starts" | "targetSeconds"> & {
+  lineAudioKeys?: string[];
+};
 
 function episodesFor(
   trackId: "hsk-5" | "hsk-6",
@@ -27,7 +29,12 @@ function episodesFor(
       transcript: [line.speaker === "You" ? "Chen" : line.speaker, line.chinese, line.pinyin, line.english],
       key: (index % 2 ? "male:" : "female:") + line.chinese.trim(),
     })));
-    if (timing.starts.length !== turns.length) throw new Error("Listening timestamps are out of sync for " + lesson.slug);
+    // Legacy assemblies used course lines. A recorded dialogue has its own
+    // replay cuts, which must move together with its reviewed timestamps.
+    const lineAudioKeys = timing.lineAudioKeys ?? turns.map(turn => turn.key);
+    if (timing.starts.length !== turns.length || lineAudioKeys.length !== turns.length) {
+      throw new Error("Listening audio is out of sync for " + lesson.slug);
+    }
     return [{
       ...timing,
       id: lesson.slug + "-lab",
@@ -36,7 +43,7 @@ function episodesFor(
       title: lesson.title,
       audioKey: "dialogue:" + lesson.slug + "-lab",
       lines: turns.map(turn => turn.transcript),
-      lineAudioKeys: turns.map(turn => turn.key),
+      lineAudioKeys,
       questions,
     }];
   });

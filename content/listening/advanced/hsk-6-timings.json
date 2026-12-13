@@ -2,525 +2,929 @@
   "hsk6-a-trial-in-the-market": {
     "starts": [
       0,
-      6.128,
-      15.441,
-      20.694,
-      25.933,
-      29.545,
-      37.701,
-      54.265,
-      70.641
+      4.805,
+      12.561,
+      17.86,
+      23.337,
+      26.591,
+      31.33,
+      47.065,
+      60.087
     ],
-    "targetSeconds": 84
+    "targetSeconds": 72,
+    "lineAudioKeys": [
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-01",
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-02",
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-03",
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-04",
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-05",
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-06",
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-07",
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-08",
+      "dialogue:hsk6-a-trial-in-the-market-lab-line-09"
+    ]
   },
   "hsk6-what-the-comparison-proves": {
     "starts": [
       0,
-      6.183,
-      12.547,
-      19.361,
-      24.79,
-      29.917,
-      36.453,
-      49.82,
-      65.446
+      5.455,
+      11.929,
+      17.262,
+      22.111,
+      26.273,
+      30.374,
+      42.297,
+      55.263
     ],
-    "targetSeconds": 74
+    "targetSeconds": 63,
+    "lineAudioKeys": [
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-01",
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-02",
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-03",
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-04",
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-05",
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-06",
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-07",
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-08",
+      "dialogue:hsk6-what-the-comparison-proves-lab-line-09"
+    ]
   },
   "hsk6-following-a-public-decision": {
     "starts": [
       0,
-      4.939,
-      9.427,
-      13.366,
-      19.368,
-      23.17,
-      28.266,
-      49.519,
-      62.395
+      4.144,
+      8.069,
+      11.415,
+      16.73,
+      20.829,
+      25.266,
+      44.102,
+      55.918
     ],
-    "targetSeconds": 71
+    "targetSeconds": 64,
+    "lineAudioKeys": [
+      "dialogue:hsk6-following-a-public-decision-lab-line-01",
+      "dialogue:hsk6-following-a-public-decision-lab-line-02",
+      "dialogue:hsk6-following-a-public-decision-lab-line-03",
+      "dialogue:hsk6-following-a-public-decision-lab-line-04",
+      "dialogue:hsk6-following-a-public-decision-lab-line-05",
+      "dialogue:hsk6-following-a-public-decision-lab-line-06",
+      "dialogue:hsk6-following-a-public-decision-lab-line-07",
+      "dialogue:hsk6-following-a-public-decision-lab-line-08",
+      "dialogue:hsk6-following-a-public-decision-lab-line-09"
+    ]
   },
   "hsk6-reading-the-balance-of-views": {
     "starts": [
       0,
-      5.19,
-      11.192,
-      17.006,
-      23.632,
-      29.123,
-      35.282,
-      51.909,
-      69.348
+      5.386,
+      10.054,
+      15.794,
+      20.282,
+      25.342,
+      30.163,
+      43.902,
+      57.721
     ],
-    "targetSeconds": 77
+    "targetSeconds": 65,
+    "lineAudioKeys": [
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-01",
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-02",
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-03",
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-04",
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-05",
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-06",
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-07",
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-08",
+      "dialogue:hsk6-reading-the-balance-of-views-lab-line-09"
+    ]
   },
   "hsk6-who-owns-the-outcome": {
     "starts": [
       0,
-      4.503,
-      8.819,
-      14.059,
-      21.125,
-      25.063,
-      32.595,
-      55.97
+      4.256,
+      8.745,
+      13.32,
+      19.525,
+      22.918,
+      27.563,
+      48.819
     ],
-    "targetSeconds": 78
+    "targetSeconds": 69,
+    "lineAudioKeys": [
+      "dialogue:hsk6-who-owns-the-outcome-lab-line-01",
+      "dialogue:hsk6-who-owns-the-outcome-lab-line-02",
+      "dialogue:hsk6-who-owns-the-outcome-lab-line-03",
+      "dialogue:hsk6-who-owns-the-outcome-lab-line-04",
+      "dialogue:hsk6-who-owns-the-outcome-lab-line-05",
+      "dialogue:hsk6-who-owns-the-outcome-lab-line-06",
+      "dialogue:hsk6-who-owns-the-outcome-lab-line-07",
+      "dialogue:hsk6-who-owns-the-outcome-lab-line-08"
+    ]
   },
   "hsk6-changing-a-practice-blind-spot": {
     "starts": [
       0,
-      6.238,
-      11.554,
-      15.046,
-      24.098,
-      28.476,
-      33.948,
-      56.7
+      5.153,
+      10.053,
+      13.534,
+      20.536,
+      25.061,
+      28.58,
+      49.544
     ],
-    "targetSeconds": 87
+    "targetSeconds": 77,
+    "lineAudioKeys": [
+      "dialogue:hsk6-changing-a-practice-blind-spot-lab-line-01",
+      "dialogue:hsk6-changing-a-practice-blind-spot-lab-line-02",
+      "dialogue:hsk6-changing-a-practice-blind-spot-lab-line-03",
+      "dialogue:hsk6-changing-a-practice-blind-spot-lab-line-04",
+      "dialogue:hsk6-changing-a-practice-blind-spot-lab-line-05",
+      "dialogue:hsk6-changing-a-practice-blind-spot-lab-line-06",
+      "dialogue:hsk6-changing-a-practice-blind-spot-lab-line-07",
+      "dialogue:hsk6-changing-a-practice-blind-spot-lab-line-08"
+    ]
   },
   "hsk6-behind-an-internal-audit": {
     "starts": [
       0,
-      5.127,
-      10.69,
-      14.429,
-      21.93,
-      24.672,
-      31.894,
-      54.147
+      4.56,
+      9.272,
+      12.626,
+      18.219,
+      21.15,
+      26.593,
+      46.996
     ],
-    "targetSeconds": 74
+    "targetSeconds": 63,
+    "lineAudioKeys": [
+      "dialogue:hsk6-behind-an-internal-audit-lab-line-01",
+      "dialogue:hsk6-behind-an-internal-audit-lab-line-02",
+      "dialogue:hsk6-behind-an-internal-audit-lab-line-03",
+      "dialogue:hsk6-behind-an-internal-audit-lab-line-04",
+      "dialogue:hsk6-behind-an-internal-audit-lab-line-05",
+      "dialogue:hsk6-behind-an-internal-audit-lab-line-06",
+      "dialogue:hsk6-behind-an-internal-audit-lab-line-07",
+      "dialogue:hsk6-behind-an-internal-audit-lab-line-08"
+    ]
   },
   "hsk6-when-trust-must-be-rebuilt": {
     "starts": [
       0,
-      7.438,
-      12.44,
-      17.755,
-      23.008,
-      25.869,
-      32.09,
-      53.155
+      8.107,
+      12.83,
+      19.236,
+      23.655,
+      26.501,
+      31.57,
+      49.766
     ],
-    "targetSeconds": 76
+    "targetSeconds": 67,
+    "lineAudioKeys": [
+      "dialogue:hsk6-when-trust-must-be-rebuilt-lab-line-01",
+      "dialogue:hsk6-when-trust-must-be-rebuilt-lab-line-02",
+      "dialogue:hsk6-when-trust-must-be-rebuilt-lab-line-03",
+      "dialogue:hsk6-when-trust-must-be-rebuilt-lab-line-04",
+      "dialogue:hsk6-when-trust-must-be-rebuilt-lab-line-05",
+      "dialogue:hsk6-when-trust-must-be-rebuilt-lab-line-06",
+      "dialogue:hsk6-when-trust-must-be-rebuilt-lab-line-07",
+      "dialogue:hsk6-when-trust-must-be-rebuilt-lab-line-08"
+    ]
   },
   "hsk6-costs-that-move": {
     "starts": [
       0,
-      4.677,
-      9.678,
-      14.617,
-      18.171,
-      23.535,
-      29.631,
-      52.809
+      4.128,
+      9.755,
+      14.27,
+      17.798,
+      23.056,
+      28.036,
+      51.205
     ],
-    "targetSeconds": 73
+    "targetSeconds": 70,
+    "lineAudioKeys": [
+      "dialogue:hsk6-costs-that-move-lab-line-01",
+      "dialogue:hsk6-costs-that-move-lab-line-02",
+      "dialogue:hsk6-costs-that-move-lab-line-03",
+      "dialogue:hsk6-costs-that-move-lab-line-04",
+      "dialogue:hsk6-costs-that-move-lab-line-05",
+      "dialogue:hsk6-costs-that-move-lab-line-06",
+      "dialogue:hsk6-costs-that-move-lab-line-07",
+      "dialogue:hsk6-costs-that-move-lab-line-08"
+    ]
   },
   "hsk6-the-terms-of-an-agreement": {
     "starts": [
       0,
-      4.315,
-      10.443,
-      14.872,
-      21.623,
-      25.561,
-      33.407,
-      56.284
+      3.896,
+      8.557,
+      12.81,
+      18.728,
+      22.597,
+      27.436,
+      44.802
     ],
-    "targetSeconds": 79
+    "targetSeconds": 64,
+    "lineAudioKeys": [
+      "dialogue:hsk6-the-terms-of-an-agreement-lab-line-01",
+      "dialogue:hsk6-the-terms-of-an-agreement-lab-line-02",
+      "dialogue:hsk6-the-terms-of-an-agreement-lab-line-03",
+      "dialogue:hsk6-the-terms-of-an-agreement-lab-line-04",
+      "dialogue:hsk6-the-terms-of-an-agreement-lab-line-05",
+      "dialogue:hsk6-the-terms-of-an-agreement-lab-line-06",
+      "dialogue:hsk6-the-terms-of-an-agreement-lab-line-07",
+      "dialogue:hsk6-the-terms-of-an-agreement-lab-line-08"
+    ]
   },
   "hsk6-looking-beyond-a-price": {
     "starts": [
       0,
-      4.737,
-      9.044,
-      11.578,
-      18.518,
-      22.519,
-      28.417,
-      54.107
+      4.796,
+      9.545,
+      11.768,
+      17.451,
+      21.08,
+      25.825,
+      48.69
     ],
-    "targetSeconds": 76
+    "targetSeconds": 68,
+    "lineAudioKeys": [
+      "dialogue:hsk6-looking-beyond-a-price-lab-line-01",
+      "dialogue:hsk6-looking-beyond-a-price-lab-line-02",
+      "dialogue:hsk6-looking-beyond-a-price-lab-line-03",
+      "dialogue:hsk6-looking-beyond-a-price-lab-line-04",
+      "dialogue:hsk6-looking-beyond-a-price-lab-line-05",
+      "dialogue:hsk6-looking-beyond-a-price-lab-line-06",
+      "dialogue:hsk6-looking-beyond-a-price-lab-line-07",
+      "dialogue:hsk6-looking-beyond-a-price-lab-line-08"
+    ]
   },
   "hsk6-reserves-and-scarcity": {
     "starts": [
       0,
-      5.064,
-      13.817,
-      18.258,
-      23.749,
-      27.427,
-      35.196,
-      58.198
+      5.438,
+      11.096,
+      15.013,
+      19.097,
+      22.466,
+      27.31,
+      50.869
     ],
-    "targetSeconds": 75
+    "targetSeconds": 69,
+    "lineAudioKeys": [
+      "dialogue:hsk6-reserves-and-scarcity-lab-line-01",
+      "dialogue:hsk6-reserves-and-scarcity-lab-line-02",
+      "dialogue:hsk6-reserves-and-scarcity-lab-line-03",
+      "dialogue:hsk6-reserves-and-scarcity-lab-line-04",
+      "dialogue:hsk6-reserves-and-scarcity-lab-line-05",
+      "dialogue:hsk6-reserves-and-scarcity-lab-line-06",
+      "dialogue:hsk6-reserves-and-scarcity-lab-line-07",
+      "dialogue:hsk6-reserves-and-scarcity-lab-line-08"
+    ]
   },
   "hsk6-from-observation-to-method": {
     "starts": [
       0,
-      7.304,
-      13.993,
-      16.526,
-      23.278,
-      26.891,
-      32.799,
-      58.489
+      6.473,
+      13.282,
+      15.276,
+      20.049,
+      23.802,
+      28.334,
+      48.937
     ],
-    "targetSeconds": 80
+    "targetSeconds": 69,
+    "lineAudioKeys": [
+      "dialogue:hsk6-from-observation-to-method-lab-line-01",
+      "dialogue:hsk6-from-observation-to-method-lab-line-02",
+      "dialogue:hsk6-from-observation-to-method-lab-line-03",
+      "dialogue:hsk6-from-observation-to-method-lab-line-04",
+      "dialogue:hsk6-from-observation-to-method-lab-line-05",
+      "dialogue:hsk6-from-observation-to-method-lab-line-06",
+      "dialogue:hsk6-from-observation-to-method-lab-line-07",
+      "dialogue:hsk6-from-observation-to-method-lab-line-08"
+    ]
   },
   "hsk6-a-prototype-disagrees": {
     "starts": [
       0,
-      4.813,
-      9.366,
-      15.306,
-      20.496,
-      25.986,
-      31.699,
-      57.138
+      4.647,
+      8.608,
+      14.206,
+      18.653,
+      24.245,
+      28.466,
+      49.286
     ],
-    "targetSeconds": 74
+    "targetSeconds": 65,
+    "lineAudioKeys": [
+      "dialogue:hsk6-a-prototype-disagrees-lab-line-01",
+      "dialogue:hsk6-a-prototype-disagrees-lab-line-02",
+      "dialogue:hsk6-a-prototype-disagrees-lab-line-03",
+      "dialogue:hsk6-a-prototype-disagrees-lab-line-04",
+      "dialogue:hsk6-a-prototype-disagrees-lab-line-05",
+      "dialogue:hsk6-a-prototype-disagrees-lab-line-06",
+      "dialogue:hsk6-a-prototype-disagrees-lab-line-07",
+      "dialogue:hsk6-a-prototype-disagrees-lab-line-08"
+    ]
   },
   "hsk6-data-without-context": {
     "starts": [
       0,
-      6.191,
-      13.629,
-      21.129,
-      25.056,
-      27.684,
-      34.157,
-      57.968
+      6.193,
+      12.81,
+      18.891,
+      23.086,
+      25.933,
+      30.815,
+      52.414
     ],
-    "targetSeconds": 78
+    "targetSeconds": 70,
+    "lineAudioKeys": [
+      "dialogue:hsk6-data-without-context-lab-line-01",
+      "dialogue:hsk6-data-without-context-lab-line-02",
+      "dialogue:hsk6-data-without-context-lab-line-03",
+      "dialogue:hsk6-data-without-context-lab-line-04",
+      "dialogue:hsk6-data-without-context-lab-line-05",
+      "dialogue:hsk6-data-without-context-lab-line-06",
+      "dialogue:hsk6-data-without-context-lab-line-07",
+      "dialogue:hsk6-data-without-context-lab-line-08"
+    ]
   },
   "hsk6-an-unexpected-result": {
     "starts": [
       0,
-      5.305,
-      10.993,
-      15.308,
-      23.422,
-      27.159,
-      33.87,
-      55.747
+      5.42,
+      10.037,
+      13.928,
+      20.812,
+      23.735,
+      29.844,
+      50.158
     ],
-    "targetSeconds": 81
+    "targetSeconds": 73,
+    "lineAudioKeys": [
+      "dialogue:hsk6-an-unexpected-result-lab-line-01",
+      "dialogue:hsk6-an-unexpected-result-lab-line-02",
+      "dialogue:hsk6-an-unexpected-result-lab-line-03",
+      "dialogue:hsk6-an-unexpected-result-lab-line-04",
+      "dialogue:hsk6-an-unexpected-result-lab-line-05",
+      "dialogue:hsk6-an-unexpected-result-lab-line-06",
+      "dialogue:hsk6-an-unexpected-result-lab-line-07",
+      "dialogue:hsk6-an-unexpected-result-lab-line-08"
+    ]
   },
   "hsk6-whose-riverbank": {
     "starts": [
       0,
-      6.689,
-      12.99,
-      17.929,
-      24.045,
-      28.656,
-      35.004,
-      61.801
+      5.344,
+      10.291,
+      15.153,
+      19.807,
+      24.131,
+      28.534,
+      50.715
     ],
-    "targetSeconds": 80
+    "targetSeconds": 67,
+    "lineAudioKeys": [
+      "dialogue:hsk6-whose-riverbank-lab-line-01",
+      "dialogue:hsk6-whose-riverbank-lab-line-02",
+      "dialogue:hsk6-whose-riverbank-lab-line-03",
+      "dialogue:hsk6-whose-riverbank-lab-line-04",
+      "dialogue:hsk6-whose-riverbank-lab-line-05",
+      "dialogue:hsk6-whose-riverbank-lab-line-06",
+      "dialogue:hsk6-whose-riverbank-lab-line-07",
+      "dialogue:hsk6-whose-riverbank-lab-line-08"
+    ]
   },
   "hsk6-the-cost-of-prevention": {
     "starts": [
       0,
-      4.813,
-      9.492,
-      12.618,
-      17.494,
-      23.37,
-      30.894,
-      53.457
+      4.198,
+      8.182,
+      12.017,
+      16.191,
+      21.568,
+      26.674,
+      46.812
     ],
-    "targetSeconds": 78
+    "targetSeconds": 66,
+    "lineAudioKeys": [
+      "dialogue:hsk6-the-cost-of-prevention-lab-line-01",
+      "dialogue:hsk6-the-cost-of-prevention-lab-line-02",
+      "dialogue:hsk6-the-cost-of-prevention-lab-line-03",
+      "dialogue:hsk6-the-cost-of-prevention-lab-line-04",
+      "dialogue:hsk6-the-cost-of-prevention-lab-line-05",
+      "dialogue:hsk6-the-cost-of-prevention-lab-line-06",
+      "dialogue:hsk6-the-cost-of-prevention-lab-line-07",
+      "dialogue:hsk6-the-cost-of-prevention-lab-line-08"
+    ]
   },
   "hsk6-measuring-recovery": {
     "starts": [
       0,
-      5.253,
-      11.69,
-      14.754,
-      21.379,
-      26.381,
-      35.471,
-      62.458
+      5.047,
+      10.771,
+      14.67,
+      20.158,
+      25.19,
+      30.724,
+      55.365
     ],
-    "targetSeconds": 80
+    "targetSeconds": 70,
+    "lineAudioKeys": [
+      "dialogue:hsk6-measuring-recovery-lab-line-01",
+      "dialogue:hsk6-measuring-recovery-lab-line-02",
+      "dialogue:hsk6-measuring-recovery-lab-line-03",
+      "dialogue:hsk6-measuring-recovery-lab-line-04",
+      "dialogue:hsk6-measuring-recovery-lab-line-05",
+      "dialogue:hsk6-measuring-recovery-lab-line-06",
+      "dialogue:hsk6-measuring-recovery-lab-line-07",
+      "dialogue:hsk6-measuring-recovery-lab-line-08"
+    ]
   },
   "hsk6-resources-across-generations": {
     "starts": [
       0,
-      6.379,
-      14.491,
-      20.044,
-      26.172,
-      31.111,
-      39.706,
-      64.759
+      5.667,
+      11.92,
+      17.394,
+      22.104,
+      25.897,
+      32.261,
+      52.939
     ],
-    "targetSeconds": 88
+    "targetSeconds": 71,
+    "lineAudioKeys": [
+      "dialogue:hsk6-resources-across-generations-lab-line-01",
+      "dialogue:hsk6-resources-across-generations-lab-line-02",
+      "dialogue:hsk6-resources-across-generations-lab-line-03",
+      "dialogue:hsk6-resources-across-generations-lab-line-04",
+      "dialogue:hsk6-resources-across-generations-lab-line-05",
+      "dialogue:hsk6-resources-across-generations-lab-line-06",
+      "dialogue:hsk6-resources-across-generations-lab-line-07",
+      "dialogue:hsk6-resources-across-generations-lab-line-08"
+    ]
   },
   "hsk6-the-scope-of-a-recommendation": {
     "starts": [
       0,
-      5.19,
-      11.506,
-      14.244,
-      18.119,
-      23.184,
-      30.709,
-      54.775
+      5.619,
+      11.003,
+      14.186,
+      17.873,
+      22.665,
+      27.418,
+      50.076
     ],
-    "targetSeconds": 78
+    "targetSeconds": 69,
+    "lineAudioKeys": [
+      "dialogue:hsk6-the-scope-of-a-recommendation-lab-line-01",
+      "dialogue:hsk6-the-scope-of-a-recommendation-lab-line-02",
+      "dialogue:hsk6-the-scope-of-a-recommendation-lab-line-03",
+      "dialogue:hsk6-the-scope-of-a-recommendation-lab-line-04",
+      "dialogue:hsk6-the-scope-of-a-recommendation-lab-line-05",
+      "dialogue:hsk6-the-scope-of-a-recommendation-lab-line-06",
+      "dialogue:hsk6-the-scope-of-a-recommendation-lab-line-07",
+      "dialogue:hsk6-the-scope-of-a-recommendation-lab-line-08"
+    ]
   },
   "hsk6-decisions-under-pressure": {
     "starts": [
       0,
-      6.613,
-      15.852,
-      20.167,
-      26.609,
-      30.861,
-      37.263,
-      61.203
+      6.331,
+      12.959,
+      17.055,
+      22.079,
+      26.74,
+      30.822,
+      51.933
     ],
-    "targetSeconds": 79
+    "targetSeconds": 70,
+    "lineAudioKeys": [
+      "dialogue:hsk6-decisions-under-pressure-lab-line-01",
+      "dialogue:hsk6-decisions-under-pressure-lab-line-02",
+      "dialogue:hsk6-decisions-under-pressure-lab-line-03",
+      "dialogue:hsk6-decisions-under-pressure-lab-line-04",
+      "dialogue:hsk6-decisions-under-pressure-lab-line-05",
+      "dialogue:hsk6-decisions-under-pressure-lab-line-06",
+      "dialogue:hsk6-decisions-under-pressure-lab-line-07",
+      "dialogue:hsk6-decisions-under-pressure-lab-line-08"
+    ]
   },
   "hsk6-care-as-shared-work": {
     "starts": [
       0,
-      4.441,
-      11.381,
-      17.194,
-      23.437,
-      29.439,
-      34.66,
-      58.847
+      4.288,
+      10.363,
+      15.09,
+      20.406,
+      25.268,
+      28.705,
+      50.97
     ],
-    "targetSeconds": 79
+    "targetSeconds": 66,
+    "lineAudioKeys": [
+      "dialogue:hsk6-care-as-shared-work-lab-line-01",
+      "dialogue:hsk6-care-as-shared-work-lab-line-02",
+      "dialogue:hsk6-care-as-shared-work-lab-line-03",
+      "dialogue:hsk6-care-as-shared-work-lab-line-04",
+      "dialogue:hsk6-care-as-shared-work-lab-line-05",
+      "dialogue:hsk6-care-as-shared-work-lab-line-06",
+      "dialogue:hsk6-care-as-shared-work-lab-line-07",
+      "dialogue:hsk6-care-as-shared-work-lab-line-08"
+    ]
   },
   "hsk6-the-gaps-in-a-survey": {
     "starts": [
       0,
-      5.751,
-      12.942,
-      15.477,
-      21.78,
-      28.096,
-      37.186,
-      63.742
+      6.691,
+      13.097,
+      15.839,
+      21.465,
+      27.682,
+      34.444,
+      58.09
     ],
-    "targetSeconds": 89
+    "targetSeconds": 77,
+    "lineAudioKeys": [
+      "dialogue:hsk6-the-gaps-in-a-survey-lab-line-01",
+      "dialogue:hsk6-the-gaps-in-a-survey-lab-line-02",
+      "dialogue:hsk6-the-gaps-in-a-survey-lab-line-03",
+      "dialogue:hsk6-the-gaps-in-a-survey-lab-line-04",
+      "dialogue:hsk6-the-gaps-in-a-survey-lab-line-05",
+      "dialogue:hsk6-the-gaps-in-a-survey-lab-line-06",
+      "dialogue:hsk6-the-gaps-in-a-survey-lab-line-07",
+      "dialogue:hsk6-the-gaps-in-a-survey-lab-line-08"
+    ]
   },
   "hsk6-an-object-with-two-histories": {
     "starts": [
       0,
-      10.502,
-      15.991,
-      20.118,
-      26.183,
-      31.373,
-      36.331,
-      59.397
+      8.52,
+      14.585,
+      19.311,
+      25.36,
+      30.325,
+      34.27,
+      56.833
     ],
-    "targetSeconds": 80
+    "targetSeconds": 79,
+    "lineAudioKeys": [
+      "dialogue:hsk6-an-object-with-two-histories-lab-line-01",
+      "dialogue:hsk6-an-object-with-two-histories-lab-line-02",
+      "dialogue:hsk6-an-object-with-two-histories-lab-line-03",
+      "dialogue:hsk6-an-object-with-two-histories-lab-line-04",
+      "dialogue:hsk6-an-object-with-two-histories-lab-line-05",
+      "dialogue:hsk6-an-object-with-two-histories-lab-line-06",
+      "dialogue:hsk6-an-object-with-two-histories-lab-line-07",
+      "dialogue:hsk6-an-object-with-two-histories-lab-line-08"
+    ]
   },
   "hsk6-an-exhibition-without-a-label": {
     "starts": [
       0,
-      4.939,
-      11.255,
-      15.059,
-      23.87,
-      28.373,
-      35.143,
-      55.579
+      6.56,
+      13.199,
+      17.127,
+      23.543,
+      28.46,
+      32.921,
+      49.982
     ],
-    "targetSeconds": 82
+    "targetSeconds": 72,
+    "lineAudioKeys": [
+      "dialogue:hsk6-an-exhibition-without-a-label-lab-line-01",
+      "dialogue:hsk6-an-exhibition-without-a-label-lab-line-02",
+      "dialogue:hsk6-an-exhibition-without-a-label-lab-line-03",
+      "dialogue:hsk6-an-exhibition-without-a-label-lab-line-04",
+      "dialogue:hsk6-an-exhibition-without-a-label-lab-line-05",
+      "dialogue:hsk6-an-exhibition-without-a-label-lab-line-06",
+      "dialogue:hsk6-an-exhibition-without-a-label-lab-line-07",
+      "dialogue:hsk6-an-exhibition-without-a-label-lab-line-08"
+    ]
   },
   "hsk6-context-changes-the-reading": {
     "starts": [
       0,
-      5.064,
-      13.056,
-      16.994,
-      21.933,
-      26.499,
-      34.094,
-      61.022
+      5.83,
+      11.282,
+      15.787,
+      20.862,
+      25.847,
+      31.911,
+      58.381
     ],
-    "targetSeconds": 81
+    "targetSeconds": 75,
+    "lineAudioKeys": [
+      "dialogue:hsk6-context-changes-the-reading-lab-line-01",
+      "dialogue:hsk6-context-changes-the-reading-lab-line-02",
+      "dialogue:hsk6-context-changes-the-reading-lab-line-03",
+      "dialogue:hsk6-context-changes-the-reading-lab-line-04",
+      "dialogue:hsk6-context-changes-the-reading-lab-line-05",
+      "dialogue:hsk6-context-changes-the-reading-lab-line-06",
+      "dialogue:hsk6-context-changes-the-reading-lab-line-07",
+      "dialogue:hsk6-context-changes-the-reading-lab-line-08"
+    ]
   },
   "hsk6-retelling-an-oral-history": {
     "starts": [
       0,
-      4.939,
-      13.754,
-      20.368,
-      26.622,
-      29.154,
-      36.686,
-      61.501
+      4.549,
+      9.823,
+      15.666,
+      19.81,
+      21.684,
+      26.723,
+      50.168
     ],
-    "targetSeconds": 83
+    "targetSeconds": 67,
+    "lineAudioKeys": [
+      "dialogue:hsk6-retelling-an-oral-history-lab-line-01",
+      "dialogue:hsk6-retelling-an-oral-history-lab-line-02",
+      "dialogue:hsk6-retelling-an-oral-history-lab-line-03",
+      "dialogue:hsk6-retelling-an-oral-history-lab-line-04",
+      "dialogue:hsk6-retelling-an-oral-history-lab-line-05",
+      "dialogue:hsk6-retelling-an-oral-history-lab-line-06",
+      "dialogue:hsk6-retelling-an-oral-history-lab-line-07",
+      "dialogue:hsk6-retelling-an-oral-history-lab-line-08"
+    ]
   },
   "hsk6-an-article-with-a-frame": {
     "starts": [
       0,
-      8.564,
-      14.378,
-      19.442,
-      26.319,
-      31.509,
-      39.92,
-      63.421
+      7.835,
+      13.073,
+      17.862,
+      23.694,
+      28.376,
+      34.662,
+      55.616
     ],
-    "targetSeconds": 84
+    "targetSeconds": 72,
+    "lineAudioKeys": [
+      "dialogue:hsk6-an-article-with-a-frame-lab-line-01",
+      "dialogue:hsk6-an-article-with-a-frame-lab-line-02",
+      "dialogue:hsk6-an-article-with-a-frame-lab-line-03",
+      "dialogue:hsk6-an-article-with-a-frame-lab-line-04",
+      "dialogue:hsk6-an-article-with-a-frame-lab-line-05",
+      "dialogue:hsk6-an-article-with-a-frame-lab-line-06",
+      "dialogue:hsk6-an-article-with-a-frame-lab-line-07",
+      "dialogue:hsk6-an-article-with-a-frame-lab-line-08"
+    ]
   },
   "hsk6-words-that-carry-judgment": {
     "starts": [
       0,
-      8.501,
-      15.504,
-      22.067,
-      27.131,
-      31.007,
-      37.166,
-      61.279
+      7.777,
+      13.768,
+      20.922,
+      26.24,
+      30.407,
+      34.448,
+      56.245
     ],
-    "targetSeconds": 85
+    "targetSeconds": 76,
+    "lineAudioKeys": [
+      "dialogue:hsk6-words-that-carry-judgment-lab-line-01",
+      "dialogue:hsk6-words-that-carry-judgment-lab-line-02",
+      "dialogue:hsk6-words-that-carry-judgment-lab-line-03",
+      "dialogue:hsk6-words-that-carry-judgment-lab-line-04",
+      "dialogue:hsk6-words-that-carry-judgment-lab-line-05",
+      "dialogue:hsk6-words-that-carry-judgment-lab-line-06",
+      "dialogue:hsk6-words-that-carry-judgment-lab-line-07",
+      "dialogue:hsk6-words-that-carry-judgment-lab-line-08"
+    ]
   },
   "hsk6-the-counterargument": {
     "starts": [
       0,
-      4.378,
-      11.129,
-      16.382,
-      23.62,
-      29.05,
-      34.758,
-      58.808
+      4.494,
+      9.665,
+      14.404,
+      20.136,
+      24.662,
+      28.709,
+      47.634
     ],
-    "targetSeconds": 80
+    "targetSeconds": 69,
+    "lineAudioKeys": [
+      "dialogue:hsk6-the-counterargument-lab-line-01",
+      "dialogue:hsk6-the-counterargument-lab-line-02",
+      "dialogue:hsk6-the-counterargument-lab-line-03",
+      "dialogue:hsk6-the-counterargument-lab-line-04",
+      "dialogue:hsk6-the-counterargument-lab-line-05",
+      "dialogue:hsk6-the-counterargument-lab-line-06",
+      "dialogue:hsk6-the-counterargument-lab-line-07",
+      "dialogue:hsk6-the-counterargument-lab-line-08"
+    ]
   },
   "hsk6-what-a-headline-leaves-out": {
     "starts": [
       0,
-      6.814,
-      13.315,
-      17.504,
-      25.07,
-      31.135,
-      37.105,
-      58.982
+      7.136,
+      12.925,
+      17.151,
+      22.836,
+      29.25,
+      34.089,
+      54.5
     ],
-    "targetSeconds": 80
+    "targetSeconds": 73,
+    "lineAudioKeys": [
+      "dialogue:hsk6-what-a-headline-leaves-out-lab-line-01",
+      "dialogue:hsk6-what-a-headline-leaves-out-lab-line-02",
+      "dialogue:hsk6-what-a-headline-leaves-out-lab-line-03",
+      "dialogue:hsk6-what-a-headline-leaves-out-lab-line-04",
+      "dialogue:hsk6-what-a-headline-leaves-out-lab-line-05",
+      "dialogue:hsk6-what-a-headline-leaves-out-lab-line-06",
+      "dialogue:hsk6-what-a-headline-leaves-out-lab-line-07",
+      "dialogue:hsk6-what-a-headline-leaves-out-lab-line-08"
+    ]
   },
   "hsk6-boundaries-of-a-reform": {
     "starts": [
       0,
-      4.738,
-      13.038,
-      15.573,
-      19.139,
-      22.816,
-      33.026,
-      60.518
+      4.229,
+      11.302,
+      13.595,
+      16.639,
+      20.352,
+      26.898,
+      50.739
     ],
-    "targetSeconds": 82
+    "targetSeconds": 69,
+    "lineAudioKeys": [
+      "dialogue:hsk6-boundaries-of-a-reform-lab-line-01",
+      "dialogue:hsk6-boundaries-of-a-reform-lab-line-02",
+      "dialogue:hsk6-boundaries-of-a-reform-lab-line-03",
+      "dialogue:hsk6-boundaries-of-a-reform-lab-line-04",
+      "dialogue:hsk6-boundaries-of-a-reform-lab-line-05",
+      "dialogue:hsk6-boundaries-of-a-reform-lab-line-06",
+      "dialogue:hsk6-boundaries-of-a-reform-lab-line-07",
+      "dialogue:hsk6-boundaries-of-a-reform-lab-line-08"
+    ]
   },
   "hsk6-negotiation-after-a-setback": {
     "starts": [
       0,
-      5.002,
-      11.004,
-      16.566,
-      23.255,
-      26.932,
-      32.651,
-      60.778
+      5.363,
+      10.526,
+      15.492,
+      21.497,
+      25.307,
+      29.312,
+      50.736
     ],
-    "targetSeconds": 80
+    "targetSeconds": 67,
+    "lineAudioKeys": [
+      "dialogue:hsk6-negotiation-after-a-setback-lab-line-01",
+      "dialogue:hsk6-negotiation-after-a-setback-lab-line-02",
+      "dialogue:hsk6-negotiation-after-a-setback-lab-line-03",
+      "dialogue:hsk6-negotiation-after-a-setback-lab-line-04",
+      "dialogue:hsk6-negotiation-after-a-setback-lab-line-05",
+      "dialogue:hsk6-negotiation-after-a-setback-lab-line-06",
+      "dialogue:hsk6-negotiation-after-a-setback-lab-line-07",
+      "dialogue:hsk6-negotiation-after-a-setback-lab-line-08"
+    ]
   },
   "hsk6-limits-on-a-forecast": {
     "starts": [
       0,
-      4.553,
-      11.608,
-      14.152,
-      21.724,
-      25.526,
-      31.061,
-      52.875
+      5.731,
+      12.18,
+      14.509,
+      20.988,
+      24.354,
+      28.423,
+      46.89
     ],
-    "targetSeconds": 76
+    "targetSeconds": 65,
+    "lineAudioKeys": [
+      "dialogue:hsk6-limits-on-a-forecast-lab-line-01",
+      "dialogue:hsk6-limits-on-a-forecast-lab-line-02",
+      "dialogue:hsk6-limits-on-a-forecast-lab-line-03",
+      "dialogue:hsk6-limits-on-a-forecast-lab-line-04",
+      "dialogue:hsk6-limits-on-a-forecast-lab-line-05",
+      "dialogue:hsk6-limits-on-a-forecast-lab-line-06",
+      "dialogue:hsk6-limits-on-a-forecast-lab-line-07",
+      "dialogue:hsk6-limits-on-a-forecast-lab-line-08"
+    ]
   },
   "hsk6-a-synthesis-of-different-views": {
     "starts": [
       0,
-      6.751,
-      13.807,
-      17.745,
-      25.316,
-      32.193,
-      41.165,
-      64.346
+      7.206,
+      13.389,
+      17.189,
+      22.562,
+      27.555,
+      33.29,
+      52.295
     ],
-    "targetSeconds": 90
+    "targetSeconds": 72,
+    "lineAudioKeys": [
+      "dialogue:hsk6-a-synthesis-of-different-views-lab-line-01",
+      "dialogue:hsk6-a-synthesis-of-different-views-lab-line-02",
+      "dialogue:hsk6-a-synthesis-of-different-views-lab-line-03",
+      "dialogue:hsk6-a-synthesis-of-different-views-lab-line-04",
+      "dialogue:hsk6-a-synthesis-of-different-views-lab-line-05",
+      "dialogue:hsk6-a-synthesis-of-different-views-lab-line-06",
+      "dialogue:hsk6-a-synthesis-of-different-views-lab-line-07",
+      "dialogue:hsk6-a-synthesis-of-different-views-lab-line-08"
+    ]
   },
   "hsk6-reconstructing-a-chronology": {
     "starts": [
       0,
-      5.316,
-      12.565,
-      17.441,
-      24.879,
-      29.306,
-      35.706,
-      56.456
+      4.499,
+      10.364,
+      14.564,
+      19.78,
+      23.723,
+      28.963,
+      48.937
     ],
-    "targetSeconds": 85
+    "targetSeconds": 71,
+    "lineAudioKeys": [
+      "dialogue:hsk6-reconstructing-a-chronology-lab-line-01",
+      "dialogue:hsk6-reconstructing-a-chronology-lab-line-02",
+      "dialogue:hsk6-reconstructing-a-chronology-lab-line-03",
+      "dialogue:hsk6-reconstructing-a-chronology-lab-line-04",
+      "dialogue:hsk6-reconstructing-a-chronology-lab-line-05",
+      "dialogue:hsk6-reconstructing-a-chronology-lab-line-06",
+      "dialogue:hsk6-reconstructing-a-chronology-lab-line-07",
+      "dialogue:hsk6-reconstructing-a-chronology-lab-line-08"
+    ]
   },
   "hsk6-capturing-cause-and-effect": {
     "starts": [
       0,
-      7.878,
-      13.817,
-      17.558,
-      23.863,
-      26.428,
-      35.149,
-      65.151
+      7.306,
+      11.4,
+      15.279,
+      19.757,
+      22.154,
+      26.984,
+      52.136
     ],
-    "targetSeconds": 92
+    "targetSeconds": 78,
+    "lineAudioKeys": [
+      "dialogue:hsk6-capturing-cause-and-effect-lab-line-01",
+      "dialogue:hsk6-capturing-cause-and-effect-lab-line-02",
+      "dialogue:hsk6-capturing-cause-and-effect-lab-line-03",
+      "dialogue:hsk6-capturing-cause-and-effect-lab-line-04",
+      "dialogue:hsk6-capturing-cause-and-effect-lab-line-05",
+      "dialogue:hsk6-capturing-cause-and-effect-lab-line-06",
+      "dialogue:hsk6-capturing-cause-and-effect-lab-line-07",
+      "dialogue:hsk6-capturing-cause-and-effect-lab-line-08"
+    ]
   },
   "hsk6-keeping-an-authors-stance": {
     "starts": [
       0,
-      8.178,
-      16.415,
-      19.73,
-      28.671,
-      31.797,
-      40.644,
-      67.832
+      6.167,
+      11.57,
+      14.556,
+      21.35,
+      24.334,
+      31.766,
+      53.842
     ],
-    "targetSeconds": 91
+    "targetSeconds": 76,
+    "lineAudioKeys": [
+      "dialogue:hsk6-keeping-an-authors-stance-lab-line-01",
+      "dialogue:hsk6-keeping-an-authors-stance-lab-line-02",
+      "dialogue:hsk6-keeping-an-authors-stance-lab-line-03",
+      "dialogue:hsk6-keeping-an-authors-stance-lab-line-04",
+      "dialogue:hsk6-keeping-an-authors-stance-lab-line-05",
+      "dialogue:hsk6-keeping-an-authors-stance-lab-line-06",
+      "dialogue:hsk6-keeping-an-authors-stance-lab-line-07",
+      "dialogue:hsk6-keeping-an-authors-stance-lab-line-08"
+    ]
   },
   "hsk6-integrated-hsk6-review": {
     "starts": [
       0,
-      5.127,
-      10.568,
-      16.873,
-      20.677,
-      27.429,
-      34.525,
-      50.214
+      4.84,
+      10.292,
+      16.152,
+      19.945,
+      25.76,
+      31.164,
+      45.514
     ],
-    "targetSeconds": 65
+    "targetSeconds": 59,
+    "lineAudioKeys": [
+      "dialogue:hsk6-integrated-hsk6-review-lab-line-01",
+      "dialogue:hsk6-integrated-hsk6-review-lab-line-02",
+      "dialogue:hsk6-integrated-hsk6-review-lab-line-03",
+      "dialogue:hsk6-integrated-hsk6-review-lab-line-04",
+      "dialogue:hsk6-integrated-hsk6-review-lab-line-05",
+      "dialogue:hsk6-integrated-hsk6-review-lab-line-06",
+      "dialogue:hsk6-integrated-hsk6-review-lab-line-07",
+      "dialogue:hsk6-integrated-hsk6-review-lab-line-08"
+    ]
   }
 }

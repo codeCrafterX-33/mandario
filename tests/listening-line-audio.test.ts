@@ -83,12 +83,17 @@ for (const [track, manifest, count] of [['hsk-5', hsk5, 36], ['hsk-6', hsk6, 40]
       assert.ok(episode.starts.every((start, i) => Number.isFinite(start) && (i === 0 || start > episode.starts[i - 1])));
       assert.ok(episode.targetSeconds! > episode.starts.at(-1)!);
       assert.match(audio[episode.audioKey], new RegExp(`^https://res\\.cloudinary\\.com/.+/mandario/listening/${track}/`));
-      const expectedKeys = lesson.texts!.flatMap(block => block.lines.map((line, i) =>
-        (i % 2 ? 'male:' : 'female:') + line.chinese.trim(),
-      ));
+      const dedicated = audio[episode.audioKey].includes('-lab-gem1-');
+      const expectedKeys = dedicated
+        ? episode.lines.map((_, i) => `dialogue:${episode.id}-line-${String(i + 1).padStart(2, '0')}`)
+        : lesson.texts!.flatMap(block => block.lines.map((line, i) =>
+          (i % 2 ? 'male:' : 'female:') + line.chinese.trim(),
+        ));
       assert.deepEqual(episode.lineAudioKeys, expectedKeys);
       for (const key of expectedKeys) {
-        assert.match(audio[key], new RegExp(`^https://res\\.cloudinary\\.com/.+/mandario/course-audio/${track}/`));
+        const folder = dedicated ? 'listening' : 'course-audio';
+        assert.match(audio[key], new RegExp(`^https://res\\.cloudinary\\.com/.+/mandario/${folder}/${track}/`));
+        if (dedicated) assert.match(audio[key], /-line-\d{2}-[a-f0-9]{12}\.mp3$/);
         assert.notEqual(audio[key], audio[episode.audioKey]);
       }
     }

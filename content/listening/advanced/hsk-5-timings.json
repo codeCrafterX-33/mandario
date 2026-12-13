@@ -2,162 +2,286 @@
   "hsk5-check-before-sharing": {
     "starts": [
       0,
-      5.363,
-      11.303,
-      15.858,
-      21.86,
-      27.984,
-      33.707,
-      44.084,
-      53.209
+      4.58,
+      9.351,
+      13.375,
+      18.626,
+      24.263,
+      28.478,
+      40.605,
+      49.119
     ],
-    "targetSeconds": 65
+    "targetSeconds": 60,
+    "lineAudioKeys": [
+      "dialogue:hsk5-check-before-sharing-lab-line-01",
+      "dialogue:hsk5-check-before-sharing-lab-line-02",
+      "dialogue:hsk5-check-before-sharing-lab-line-03",
+      "dialogue:hsk5-check-before-sharing-lab-line-04",
+      "dialogue:hsk5-check-before-sharing-lab-line-05",
+      "dialogue:hsk5-check-before-sharing-lab-line-06",
+      "dialogue:hsk5-check-before-sharing-lab-line-07",
+      "dialogue:hsk5-check-before-sharing-lab-line-08",
+      "dialogue:hsk5-check-before-sharing-lab-line-09"
+    ]
   },
   "hsk5-choices-with-tradeoffs": {
     "starts": [
       0,
-      5.305,
-      10.307,
-      15.12,
-      21.42,
-      26.61,
-      32.518,
-      45.255,
-      58.194
+      5.246,
+      9.281,
+      13.672,
+      19.351,
+      24.076,
+      27.95,
+      38.898,
+      51.237
     ],
-    "targetSeconds": 64
+    "targetSeconds": 56,
+    "lineAudioKeys": [
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-01",
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-02",
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-03",
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-04",
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-05",
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-06",
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-07",
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-08",
+      "dialogue:hsk5-choices-with-tradeoffs-lab-line-09"
+    ]
   },
   "hsk5-a-review-with-evidence": {
     "starts": [
       0,
-      3.938,
-      7.441,
-      10.992,
-      16.994,
-      21.996,
-      28.583,
-      40.772,
-      56.461
+      4.218,
+      8.171,
+      12.217,
+      16.746,
+      21.47,
+      26.056,
+      36.973,
+      51.249
     ],
-    "targetSeconds": 65
+    "targetSeconds": 59,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-review-with-evidence-lab-line-01",
+      "dialogue:hsk5-a-review-with-evidence-lab-line-02",
+      "dialogue:hsk5-a-review-with-evidence-lab-line-03",
+      "dialogue:hsk5-a-review-with-evidence-lab-line-04",
+      "dialogue:hsk5-a-review-with-evidence-lab-line-05",
+      "dialogue:hsk5-a-review-with-evidence-lab-line-06",
+      "dialogue:hsk5-a-review-with-evidence-lab-line-07",
+      "dialogue:hsk5-a-review-with-evidence-lab-line-08",
+      "dialogue:hsk5-a-review-with-evidence-lab-line-09"
+    ]
   },
   "hsk5-a-recommendation-with-conditions": {
     "starts": [
       0,
-      4.064,
-      11.313,
-      15.807,
-      19.239,
-      24.491,
-      31.013,
-      46.313,
-      64.052
+      4.645,
+      10.539,
+      14.975,
+      17.69,
+      23.392,
+      28.084,
+      41.171,
+      58.045
     ],
-    "targetSeconds": 71
+    "targetSeconds": 64,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-01",
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-02",
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-03",
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-04",
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-05",
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-06",
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-07",
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-08",
+      "dialogue:hsk5-a-recommendation-with-conditions-lab-line-09"
+    ]
   },
   "hsk5-terms-of-an-internship": {
     "starts": [
       0,
-      4.55,
-      9.3,
-      14.176,
-      21.478,
-      25.48,
-      31.827,
-      45.377
+      4.805,
+      9.269,
+      13.379,
+      20.929,
+      24.49,
+      28.135,
+      40.399
     ],
-    "targetSeconds": 63
+    "targetSeconds": 56,
+    "lineAudioKeys": [
+      "dialogue:hsk5-terms-of-an-internship-lab-line-01",
+      "dialogue:hsk5-terms-of-an-internship-lab-line-02",
+      "dialogue:hsk5-terms-of-an-internship-lab-line-03",
+      "dialogue:hsk5-terms-of-an-internship-lab-line-04",
+      "dialogue:hsk5-terms-of-an-internship-lab-line-05",
+      "dialogue:hsk5-terms-of-an-internship-lab-line-06",
+      "dialogue:hsk5-terms-of-an-internship-lab-line-07",
+      "dialogue:hsk5-terms-of-an-internship-lab-line-08"
+    ]
   },
   "hsk5-a-presentation-that-landed": {
     "starts": [
       0,
-      4.252,
-      9.694,
-      12.238,
-      16.05,
-      20.801,
-      27.336,
-      47.337
+      5.297,
+      10.403,
+      12.289,
+      15.79,
+      20.263,
+      24.111,
+      43.669
     ],
-    "targetSeconds": 64
+    "targetSeconds": 62,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-presentation-that-landed-lab-line-01",
+      "dialogue:hsk5-a-presentation-that-landed-lab-line-02",
+      "dialogue:hsk5-a-presentation-that-landed-lab-line-03",
+      "dialogue:hsk5-a-presentation-that-landed-lab-line-04",
+      "dialogue:hsk5-a-presentation-that-landed-lab-line-05",
+      "dialogue:hsk5-a-presentation-that-landed-lab-line-06",
+      "dialogue:hsk5-a-presentation-that-landed-lab-line-07",
+      "dialogue:hsk5-a-presentation-that-landed-lab-line-08"
+    ]
   },
   "hsk5-feedback-in-practice": {
     "starts": [
       0,
-      4.252,
-      10.254,
-      13.506,
-      18.931,
-      22.732,
-      27.89,
-      45.757
+      4.157,
+      9.801,
+      12.695,
+      17.931,
+      21.375,
+      25.054,
+      41.629
     ],
-    "targetSeconds": 63
+    "targetSeconds": 56,
+    "lineAudioKeys": [
+      "dialogue:hsk5-feedback-in-practice-lab-line-01",
+      "dialogue:hsk5-feedback-in-practice-lab-line-02",
+      "dialogue:hsk5-feedback-in-practice-lab-line-03",
+      "dialogue:hsk5-feedback-in-practice-lab-line-04",
+      "dialogue:hsk5-feedback-in-practice-lab-line-05",
+      "dialogue:hsk5-feedback-in-practice-lab-line-06",
+      "dialogue:hsk5-feedback-in-practice-lab-line-07",
+      "dialogue:hsk5-feedback-in-practice-lab-line-08"
+    ]
   },
   "hsk5-a-schedule-with-room": {
     "starts": [
       0,
-      4.612,
-      9.363,
-      11.898,
-      15.325,
-      17.89,
-      24.785,
-      41.973
+      4.716,
+      8.171,
+      10.183,
+      13.814,
+      16.581,
+      20.686,
+      36.198
     ],
-    "targetSeconds": 60
+    "targetSeconds": 51,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-schedule-with-room-lab-line-01",
+      "dialogue:hsk5-a-schedule-with-room-lab-line-02",
+      "dialogue:hsk5-a-schedule-with-room-lab-line-03",
+      "dialogue:hsk5-a-schedule-with-room-lab-line-04",
+      "dialogue:hsk5-a-schedule-with-room-lab-line-05",
+      "dialogue:hsk5-a-schedule-with-room-lab-line-06",
+      "dialogue:hsk5-a-schedule-with-room-lab-line-07",
+      "dialogue:hsk5-a-schedule-with-room-lab-line-08"
+    ]
   },
   "hsk5-what-a-price-includes": {
     "starts": [
       0,
-      3.938,
-      7.563,
-      11.254,
-      17.817,
-      21.881,
-      26.478,
-      49.481
+      2.895,
+      6.377,
+      9.787,
+      15.457,
+      19.429,
+      22.448,
+      41.745
     ],
-    "targetSeconds": 65
+    "targetSeconds": 54,
+    "lineAudioKeys": [
+      "dialogue:hsk5-what-a-price-includes-lab-line-01",
+      "dialogue:hsk5-what-a-price-includes-lab-line-02",
+      "dialogue:hsk5-what-a-price-includes-lab-line-03",
+      "dialogue:hsk5-what-a-price-includes-lab-line-04",
+      "dialogue:hsk5-what-a-price-includes-lab-line-05",
+      "dialogue:hsk5-what-a-price-includes-lab-line-06",
+      "dialogue:hsk5-what-a-price-includes-lab-line-07",
+      "dialogue:hsk5-what-a-price-includes-lab-line-08"
+    ]
   },
   "hsk5-a-warranty-in-writing": {
     "starts": [
       0,
-      5.427,
-      10.429,
-      15.606,
-      23.407,
-      26.27,
-      32.24,
-      50.554
+      4.72,
+      9.792,
+      14.251,
+      19.815,
+      22.477,
+      26.319,
+      40.709
     ],
-    "targetSeconds": 63
+    "targetSeconds": 53,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-warranty-in-writing-lab-line-01",
+      "dialogue:hsk5-a-warranty-in-writing-lab-line-02",
+      "dialogue:hsk5-a-warranty-in-writing-lab-line-03",
+      "dialogue:hsk5-a-warranty-in-writing-lab-line-04",
+      "dialogue:hsk5-a-warranty-in-writing-lab-line-05",
+      "dialogue:hsk5-a-warranty-in-writing-lab-line-06",
+      "dialogue:hsk5-a-warranty-in-writing-lab-line-07",
+      "dialogue:hsk5-a-warranty-in-writing-lab-line-08"
+    ]
   },
   "hsk5-a-delivery-dispute": {
     "starts": [
       0,
-      4.503,
-      10.066,
-      13.803,
-      20.869,
-      27.558,
-      31.59,
-      53.279
+      4.376,
+      8.774,
+      12.296,
+      17.905,
+      23.176,
+      25.464,
+      43.771
     ],
-    "targetSeconds": 68
+    "targetSeconds": 57,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-delivery-dispute-lab-line-01",
+      "dialogue:hsk5-a-delivery-dispute-lab-line-02",
+      "dialogue:hsk5-a-delivery-dispute-lab-line-03",
+      "dialogue:hsk5-a-delivery-dispute-lab-line-04",
+      "dialogue:hsk5-a-delivery-dispute-lab-line-05",
+      "dialogue:hsk5-a-delivery-dispute-lab-line-06",
+      "dialogue:hsk5-a-delivery-dispute-lab-line-07",
+      "dialogue:hsk5-a-delivery-dispute-lab-line-08"
+    ]
   },
   "hsk5-choices-for-different-buyers": {
     "starts": [
       0,
-      4.127,
-      9.752,
-      14.551,
-      18.615,
-      21.982,
-      28.816,
-      48.556
+      3.875,
+      9.1,
+      12.825,
+      16.734,
+      20.205,
+      24.691,
+      40.537
     ],
-    "targetSeconds": 64
+    "targetSeconds": 52,
+    "lineAudioKeys": [
+      "dialogue:hsk5-choices-for-different-buyers-lab-line-01",
+      "dialogue:hsk5-choices-for-different-buyers-lab-line-02",
+      "dialogue:hsk5-choices-for-different-buyers-lab-line-03",
+      "dialogue:hsk5-choices-for-different-buyers-lab-line-04",
+      "dialogue:hsk5-choices-for-different-buyers-lab-line-05",
+      "dialogue:hsk5-choices-for-different-buyers-lab-line-06",
+      "dialogue:hsk5-choices-for-different-buyers-lab-line-07",
+      "dialogue:hsk5-choices-for-different-buyers-lab-line-08"
+    ]
   },
   "hsk5-a-rest-that-works": {
     "starts": [
@@ -175,288 +299,508 @@
   "hsk5-practice-without-injury": {
     "starts": [
       0,
-      3.938,
-      9.878,
-      12.941,
-      18.432,
-      20.966,
-      26.25,
-      44.125
+      4.183,
+      9.472,
+      13.134,
+      17.714,
+      20.003,
+      23.583,
+      38.791
     ],
-    "targetSeconds": 64
+    "targetSeconds": 59,
+    "lineAudioKeys": [
+      "dialogue:hsk5-practice-without-injury-lab-line-01",
+      "dialogue:hsk5-practice-without-injury-lab-line-02",
+      "dialogue:hsk5-practice-without-injury-lab-line-03",
+      "dialogue:hsk5-practice-without-injury-lab-line-04",
+      "dialogue:hsk5-practice-without-injury-lab-line-05",
+      "dialogue:hsk5-practice-without-injury-lab-line-06",
+      "dialogue:hsk5-practice-without-injury-lab-line-07",
+      "dialogue:hsk5-practice-without-injury-lab-line-08"
+    ]
   },
   "hsk5-food-and-evidence": {
     "starts": [
       0,
-      7.567,
-      12.506,
-      16.381,
-      24.249,
-      28.062,
-      34.032,
-      54.397
+      8.276,
+      13.757,
+      18.709,
+      25.195,
+      28.597,
+      32.786,
+      51.126
     ],
-    "targetSeconds": 71
+    "targetSeconds": 67,
+    "lineAudioKeys": [
+      "dialogue:hsk5-food-and-evidence-lab-line-01",
+      "dialogue:hsk5-food-and-evidence-lab-line-02",
+      "dialogue:hsk5-food-and-evidence-lab-line-03",
+      "dialogue:hsk5-food-and-evidence-lab-line-04",
+      "dialogue:hsk5-food-and-evidence-lab-line-05",
+      "dialogue:hsk5-food-and-evidence-lab-line-06",
+      "dialogue:hsk5-food-and-evidence-lab-line-07",
+      "dialogue:hsk5-food-and-evidence-lab-line-08"
+    ]
   },
   "hsk5-asking-for-support": {
     "starts": [
       0,
-      3.552,
-      9.989,
-      13.115,
-      16.606,
-      24.534,
-      31.253,
-      54.319
+      3.863,
+      8.481,
+      11.759,
+      15.995,
+      21.776,
+      28.171,
+      46.076
     ],
-    "targetSeconds": 73
+    "targetSeconds": 64,
+    "lineAudioKeys": [
+      "dialogue:hsk5-asking-for-support-lab-line-01",
+      "dialogue:hsk5-asking-for-support-lab-line-02",
+      "dialogue:hsk5-asking-for-support-lab-line-03",
+      "dialogue:hsk5-asking-for-support-lab-line-04",
+      "dialogue:hsk5-asking-for-support-lab-line-05",
+      "dialogue:hsk5-asking-for-support-lab-line-06",
+      "dialogue:hsk5-asking-for-support-lab-line-07",
+      "dialogue:hsk5-asking-for-support-lab-line-08"
+    ]
   },
   "hsk5-a-small-exhibition": {
     "starts": [
       0,
-      5.127,
-      11.368,
-      13.909,
-      17.847,
-      23.215,
-      29.374,
-      57.124
+      5.541,
+      10.827,
+      13.53,
+      17.913,
+      22.593,
+      27.294,
+      50.563
     ],
-    "targetSeconds": 75
+    "targetSeconds": 66,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-small-exhibition-lab-line-01",
+      "dialogue:hsk5-a-small-exhibition-lab-line-02",
+      "dialogue:hsk5-a-small-exhibition-lab-line-03",
+      "dialogue:hsk5-a-small-exhibition-lab-line-04",
+      "dialogue:hsk5-a-small-exhibition-lab-line-05",
+      "dialogue:hsk5-a-small-exhibition-lab-line-06",
+      "dialogue:hsk5-a-small-exhibition-lab-line-07",
+      "dialogue:hsk5-a-small-exhibition-lab-line-08"
+    ]
   },
   "hsk5-notes-on-a-performance": {
     "starts": [
       0,
-      2.68,
-      8.556,
-      11.09,
-      16.778,
-      22.655,
-      28.374,
-      50.063
+      3.005,
+      8.24,
+      10.675,
+      15.219,
+      20.099,
+      23.935,
+      43.998
     ],
-    "targetSeconds": 68
+    "targetSeconds": 61,
+    "lineAudioKeys": [
+      "dialogue:hsk5-notes-on-a-performance-lab-line-01",
+      "dialogue:hsk5-notes-on-a-performance-lab-line-02",
+      "dialogue:hsk5-notes-on-a-performance-lab-line-03",
+      "dialogue:hsk5-notes-on-a-performance-lab-line-04",
+      "dialogue:hsk5-notes-on-a-performance-lab-line-05",
+      "dialogue:hsk5-notes-on-a-performance-lab-line-06",
+      "dialogue:hsk5-notes-on-a-performance-lab-line-07",
+      "dialogue:hsk5-notes-on-a-performance-lab-line-08"
+    ]
   },
   "hsk5-local-craft-new-use": {
     "starts": [
       0,
-      3.875,
-      7.939,
-      10.484,
-      16.486,
-      23.175,
-      28.522,
-      50.461
+      3.267,
+      7.825,
+      10.392,
+      16.578,
+      21.349,
+      24.756,
+      46.199
     ],
-    "targetSeconds": 73
+    "targetSeconds": 67,
+    "lineAudioKeys": [
+      "dialogue:hsk5-local-craft-new-use-lab-line-01",
+      "dialogue:hsk5-local-craft-new-use-lab-line-02",
+      "dialogue:hsk5-local-craft-new-use-lab-line-03",
+      "dialogue:hsk5-local-craft-new-use-lab-line-04",
+      "dialogue:hsk5-local-craft-new-use-lab-line-05",
+      "dialogue:hsk5-local-craft-new-use-lab-line-06",
+      "dialogue:hsk5-local-craft-new-use-lab-line-07",
+      "dialogue:hsk5-local-craft-new-use-lab-line-08"
+    ]
   },
   "hsk5-who-gets-to-tell-the-story": {
     "starts": [
       0,
-      5.311,
-      8.626,
-      13.995,
-      19.06,
-      21.604,
-      26.699,
-      48.576
+      5.523,
+      8.863,
+      15.056,
+      20.178,
+      22.863,
+      27.651,
+      47.189
     ],
-    "targetSeconds": 70
+    "targetSeconds": 69,
+    "lineAudioKeys": [
+      "dialogue:hsk5-who-gets-to-tell-the-story-lab-line-01",
+      "dialogue:hsk5-who-gets-to-tell-the-story-lab-line-02",
+      "dialogue:hsk5-who-gets-to-tell-the-story-lab-line-03",
+      "dialogue:hsk5-who-gets-to-tell-the-story-lab-line-04",
+      "dialogue:hsk5-who-gets-to-tell-the-story-lab-line-05",
+      "dialogue:hsk5-who-gets-to-tell-the-story-lab-line-06",
+      "dialogue:hsk5-who-gets-to-tell-the-story-lab-line-07",
+      "dialogue:hsk5-who-gets-to-tell-the-story-lab-line-08"
+    ]
   },
   "hsk5-a-trip-and-a-backup-plan": {
     "starts": [
       0,
-      3.938,
-      9.752,
-      15.055,
-      21.806,
-      25.309,
-      33.28,
-      58.096
+      3.21,
+      9.028,
+      13.893,
+      18.955,
+      22.889,
+      27.918,
+      47.838
     ],
-    "targetSeconds": 80
+    "targetSeconds": 65,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-trip-and-a-backup-plan-lab-line-01",
+      "dialogue:hsk5-a-trip-and-a-backup-plan-lab-line-02",
+      "dialogue:hsk5-a-trip-and-a-backup-plan-lab-line-03",
+      "dialogue:hsk5-a-trip-and-a-backup-plan-lab-line-04",
+      "dialogue:hsk5-a-trip-and-a-backup-plan-lab-line-05",
+      "dialogue:hsk5-a-trip-and-a-backup-plan-lab-line-06",
+      "dialogue:hsk5-a-trip-and-a-backup-plan-lab-line-07",
+      "dialogue:hsk5-a-trip-and-a-backup-plan-lab-line-08"
+    ]
   },
   "hsk5-an-accessible-route": {
     "starts": [
       0,
-      6.191,
-      10.192,
-      12.727,
-      19.4,
-      25.825,
-      33.11,
-      56.285
+      6.428,
+      9.86,
+      12.377,
+      18.333,
+      22.618,
+      27.23,
+      49.002
     ],
-    "targetSeconds": 71
+    "targetSeconds": 63,
+    "lineAudioKeys": [
+      "dialogue:hsk5-an-accessible-route-lab-line-01",
+      "dialogue:hsk5-an-accessible-route-lab-line-02",
+      "dialogue:hsk5-an-accessible-route-lab-line-03",
+      "dialogue:hsk5-an-accessible-route-lab-line-04",
+      "dialogue:hsk5-an-accessible-route-lab-line-05",
+      "dialogue:hsk5-an-accessible-route-lab-line-06",
+      "dialogue:hsk5-an-accessible-route-lab-line-07",
+      "dialogue:hsk5-an-accessible-route-lab-line-08"
+    ]
   },
   "hsk5-a-neighbourhood-after-rain": {
     "starts": [
       0,
-      5.554,
-      11.98,
-      15.855,
-      20.983,
-      24.663,
-      30.434,
-      53.248
+      3.866,
+      9.292,
+      13.667,
+      18.906,
+      22.331,
+      27.082,
+      46.085
     ],
-    "targetSeconds": 72
+    "targetSeconds": 66,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-neighbourhood-after-rain-lab-line-01",
+      "dialogue:hsk5-a-neighbourhood-after-rain-lab-line-02",
+      "dialogue:hsk5-a-neighbourhood-after-rain-lab-line-03",
+      "dialogue:hsk5-a-neighbourhood-after-rain-lab-line-04",
+      "dialogue:hsk5-a-neighbourhood-after-rain-lab-line-05",
+      "dialogue:hsk5-a-neighbourhood-after-rain-lab-line-06",
+      "dialogue:hsk5-a-neighbourhood-after-rain-lab-line-07",
+      "dialogue:hsk5-a-neighbourhood-after-rain-lab-line-08"
+    ]
   },
   "hsk5-a-map-with-better-signs": {
     "starts": [
       0,
-      4.739,
-      10.979,
-      15.792,
-      24.168,
-      27.796,
-      32.829,
-      53.018
+      4.226,
+      9.604,
+      14.091,
+      19.823,
+      23.769,
+      27.794,
+      45.253
     ],
-    "targetSeconds": 70
+    "targetSeconds": 62,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-map-with-better-signs-lab-line-01",
+      "dialogue:hsk5-a-map-with-better-signs-lab-line-02",
+      "dialogue:hsk5-a-map-with-better-signs-lab-line-03",
+      "dialogue:hsk5-a-map-with-better-signs-lab-line-04",
+      "dialogue:hsk5-a-map-with-better-signs-lab-line-05",
+      "dialogue:hsk5-a-map-with-better-signs-lab-line-06",
+      "dialogue:hsk5-a-map-with-better-signs-lab-line-07",
+      "dialogue:hsk5-a-map-with-better-signs-lab-line-08"
+    ]
   },
   "hsk5-where-the-river-goes": {
     "starts": [
       0,
-      5.363,
-      11.617,
-      14.994,
-      20.619,
-      24.485,
-      30.131,
-      51.007
+      4.916,
+      10.127,
+      13.878,
+      18.342,
+      22.493,
+      26.586,
+      45.472
     ],
-    "targetSeconds": 72
+    "targetSeconds": 63,
+    "lineAudioKeys": [
+      "dialogue:hsk5-where-the-river-goes-lab-line-01",
+      "dialogue:hsk5-where-the-river-goes-lab-line-02",
+      "dialogue:hsk5-where-the-river-goes-lab-line-03",
+      "dialogue:hsk5-where-the-river-goes-lab-line-04",
+      "dialogue:hsk5-where-the-river-goes-lab-line-05",
+      "dialogue:hsk5-where-the-river-goes-lab-line-06",
+      "dialogue:hsk5-where-the-river-goes-lab-line-07",
+      "dialogue:hsk5-where-the-river-goes-lab-line-08"
+    ]
   },
   "hsk5-materials-and-waste": {
     "starts": [
       0,
-      3.503,
-      10.568,
-      15.319,
-      22.196,
-      24.997,
-      31.47,
-      55.833
+      3.085,
+      9.638,
+      14.942,
+      20.845,
+      25.251,
+      30.659,
+      55.578
     ],
-    "targetSeconds": 74
+    "targetSeconds": 72,
+    "lineAudioKeys": [
+      "dialogue:hsk5-materials-and-waste-lab-line-01",
+      "dialogue:hsk5-materials-and-waste-lab-line-02",
+      "dialogue:hsk5-materials-and-waste-lab-line-03",
+      "dialogue:hsk5-materials-and-waste-lab-line-04",
+      "dialogue:hsk5-materials-and-waste-lab-line-05",
+      "dialogue:hsk5-materials-and-waste-lab-line-06",
+      "dialogue:hsk5-materials-and-waste-lab-line-07",
+      "dialogue:hsk5-materials-and-waste-lab-line-08"
+    ]
   },
   "hsk5-measuring-weather": {
     "starts": [
       0,
-      4.735,
-      8.862,
-      12.6,
-      21.038,
-      23.571,
-      29.604,
-      53.607
+      4.787,
+      9.47,
+      12.985,
+      19.28,
+      22.235,
+      26.215,
+      47.534
     ],
-    "targetSeconds": 71
+    "targetSeconds": 63,
+    "lineAudioKeys": [
+      "dialogue:hsk5-measuring-weather-lab-line-01",
+      "dialogue:hsk5-measuring-weather-lab-line-02",
+      "dialogue:hsk5-measuring-weather-lab-line-03",
+      "dialogue:hsk5-measuring-weather-lab-line-04",
+      "dialogue:hsk5-measuring-weather-lab-line-05",
+      "dialogue:hsk5-measuring-weather-lab-line-06",
+      "dialogue:hsk5-measuring-weather-lab-line-07",
+      "dialogue:hsk5-measuring-weather-lab-line-08"
+    ]
   },
   "hsk5-shared-choices": {
     "starts": [
       0,
-      4.064,
-      9.428,
-      11.961,
-      16.775,
-      19.964,
-      28.362,
-      53.613
+      4.511,
+      9.051,
+      10.851,
+      16.762,
+      19.652,
+      25.761,
+      45.416
     ],
-    "targetSeconds": 72
+    "targetSeconds": 62,
+    "lineAudioKeys": [
+      "dialogue:hsk5-shared-choices-lab-line-01",
+      "dialogue:hsk5-shared-choices-lab-line-02",
+      "dialogue:hsk5-shared-choices-lab-line-03",
+      "dialogue:hsk5-shared-choices-lab-line-04",
+      "dialogue:hsk5-shared-choices-lab-line-05",
+      "dialogue:hsk5-shared-choices-lab-line-06",
+      "dialogue:hsk5-shared-choices-lab-line-07",
+      "dialogue:hsk5-shared-choices-lab-line-08"
+    ]
   },
   "hsk5-opposing-memories": {
     "starts": [
       0,
-      5.61,
-      10.423,
-      12.957,
-      15.945,
-      21.37,
-      29.279,
-      52.466
+      5.38,
+      9.983,
+      11.985,
+      13.869,
+      17.986,
+      22.535,
+      44.917
     ],
-    "targetSeconds": 67
+    "targetSeconds": 61,
+    "lineAudioKeys": [
+      "dialogue:hsk5-opposing-memories-lab-line-01",
+      "dialogue:hsk5-opposing-memories-lab-line-02",
+      "dialogue:hsk5-opposing-memories-lab-line-03",
+      "dialogue:hsk5-opposing-memories-lab-line-04",
+      "dialogue:hsk5-opposing-memories-lab-line-05",
+      "dialogue:hsk5-opposing-memories-lab-line-06",
+      "dialogue:hsk5-opposing-memories-lab-line-07",
+      "dialogue:hsk5-opposing-memories-lab-line-08"
+    ]
   },
   "hsk5-an-apology-with-action": {
     "starts": [
       0,
-      5.127,
-      9.254,
-      12.07,
-      16.946,
-      19.873,
-      27.844,
-      53.409
+      5.301,
+      9.745,
+      12.299,
+      16.713,
+      20.072,
+      25.889,
+      46.548
     ],
-    "targetSeconds": 69
+    "targetSeconds": 61,
+    "lineAudioKeys": [
+      "dialogue:hsk5-an-apology-with-action-lab-line-01",
+      "dialogue:hsk5-an-apology-with-action-lab-line-02",
+      "dialogue:hsk5-an-apology-with-action-lab-line-03",
+      "dialogue:hsk5-an-apology-with-action-lab-line-04",
+      "dialogue:hsk5-an-apology-with-action-lab-line-05",
+      "dialogue:hsk5-an-apology-with-action-lab-line-06",
+      "dialogue:hsk5-an-apology-with-action-lab-line-07",
+      "dialogue:hsk5-an-apology-with-action-lab-line-08"
+    ]
   },
   "hsk5-deciding-together": {
     "starts": [
       0,
-      5.002,
-      11.004,
-      16.068,
-      21.756,
-      26.071,
-      33.231,
-      55.719
+      4.183,
+      10.248,
+      14.522,
+      19.045,
+      23.091,
+      27.876,
+      47.202
     ],
-    "targetSeconds": 78
+    "targetSeconds": 67,
+    "lineAudioKeys": [
+      "dialogue:hsk5-deciding-together-lab-line-01",
+      "dialogue:hsk5-deciding-together-lab-line-02",
+      "dialogue:hsk5-deciding-together-lab-line-03",
+      "dialogue:hsk5-deciding-together-lab-line-04",
+      "dialogue:hsk5-deciding-together-lab-line-05",
+      "dialogue:hsk5-deciding-together-lab-line-06",
+      "dialogue:hsk5-deciding-together-lab-line-07",
+      "dialogue:hsk5-deciding-together-lab-line-08"
+    ]
   },
   "hsk5-a-choice-told-in-retrospect": {
     "starts": [
       0,
-      4.74,
-      10.617,
-      14.057,
-      17.932,
-      21.609,
-      27.893,
-      47.643
+      4.227,
+      8.928,
+      13.561,
+      17.212,
+      21.65,
+      26.597,
+      45.033
     ],
-    "targetSeconds": 70
+    "targetSeconds": 65,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-choice-told-in-retrospect-lab-line-01",
+      "dialogue:hsk5-a-choice-told-in-retrospect-lab-line-02",
+      "dialogue:hsk5-a-choice-told-in-retrospect-lab-line-03",
+      "dialogue:hsk5-a-choice-told-in-retrospect-lab-line-04",
+      "dialogue:hsk5-a-choice-told-in-retrospect-lab-line-05",
+      "dialogue:hsk5-a-choice-told-in-retrospect-lab-line-06",
+      "dialogue:hsk5-a-choice-told-in-retrospect-lab-line-07",
+      "dialogue:hsk5-a-choice-told-in-retrospect-lab-line-08"
+    ]
   },
   "hsk5-reading-an-editorial": {
     "starts": [
       0,
-      6.375,
-      11.69,
-      17.181,
-      25.184,
-      27.717,
-      35.312,
-      57.188
+      5.478,
+      9.96,
+      14.012,
+      19.562,
+      21.66,
+      27.712,
+      44.792
     ],
-    "targetSeconds": 76
+    "targetSeconds": 60,
+    "lineAudioKeys": [
+      "dialogue:hsk5-reading-an-editorial-lab-line-01",
+      "dialogue:hsk5-reading-an-editorial-lab-line-02",
+      "dialogue:hsk5-reading-an-editorial-lab-line-03",
+      "dialogue:hsk5-reading-an-editorial-lab-line-04",
+      "dialogue:hsk5-reading-an-editorial-lab-line-05",
+      "dialogue:hsk5-reading-an-editorial-lab-line-06",
+      "dialogue:hsk5-reading-an-editorial-lab-line-07",
+      "dialogue:hsk5-reading-an-editorial-lab-line-08"
+    ]
   },
   "hsk5-noting-reasons-in-a-talk": {
     "starts": [
       0,
-      3.797,
-      8.348,
-      13.589,
-      18.842,
-      23.578,
-      31.225,
-      50.665
+      3.684,
+      9.101,
+      14.175,
+      18.532,
+      23.256,
+      29.46,
+      47.607
     ],
-    "targetSeconds": 71
+    "targetSeconds": 67,
+    "lineAudioKeys": [
+      "dialogue:hsk5-noting-reasons-in-a-talk-lab-line-01",
+      "dialogue:hsk5-noting-reasons-in-a-talk-lab-line-02",
+      "dialogue:hsk5-noting-reasons-in-a-talk-lab-line-03",
+      "dialogue:hsk5-noting-reasons-in-a-talk-lab-line-04",
+      "dialogue:hsk5-noting-reasons-in-a-talk-lab-line-05",
+      "dialogue:hsk5-noting-reasons-in-a-talk-lab-line-06",
+      "dialogue:hsk5-noting-reasons-in-a-talk-lab-line-07",
+      "dialogue:hsk5-noting-reasons-in-a-talk-lab-line-08"
+    ]
   },
   "hsk5-writing-from-keywords": {
     "starts": [
       0,
-      9.251,
-      14.378,
-      19.568,
-      25.193,
-      28.943,
-      36.416,
-      58.854
+      7.466,
+      11.987,
+      18.054,
+      23.535,
+      27.058,
+      30.825,
+      52.923
     ],
-    "targetSeconds": 76
+    "targetSeconds": 69,
+    "lineAudioKeys": [
+      "dialogue:hsk5-writing-from-keywords-lab-line-01",
+      "dialogue:hsk5-writing-from-keywords-lab-line-02",
+      "dialogue:hsk5-writing-from-keywords-lab-line-03",
+      "dialogue:hsk5-writing-from-keywords-lab-line-04",
+      "dialogue:hsk5-writing-from-keywords-lab-line-05",
+      "dialogue:hsk5-writing-from-keywords-lab-line-06",
+      "dialogue:hsk5-writing-from-keywords-lab-line-07",
+      "dialogue:hsk5-writing-from-keywords-lab-line-08"
+    ]
   },
   "hsk5-integrated-hsk5-review": {
     "starts": [

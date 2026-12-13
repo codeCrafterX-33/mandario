@@ -37,6 +37,36 @@ function writeJson(filename, value) {
   renameSync(filename + '.tmp', filename);
 }
 
+export function splitListeningLines(id, episode, source, manifest) {
+  const track = episode.trackId ?? 'hsk-1';
+  const audioDir = path.dirname(source);
+  const duration = durationOf(source);
+  const ranges = listeningLineRanges(episode, duration);
+  const sourceHash = createHash('sha256').update(readFileSync(source)).digest('hex');
+  const lineAudioKeys = [];
+
+  ranges.forEach(({ start, end }, index) => {
+    const number = String(index + 1).padStart(2, '0');
+    const hash = createHash('sha256').update(sourceHash + ':' + start + ':' + end + ':v2').digest('hex').slice(0, 12);
+    const clipName = id + '-line-' + number + '-' + hash + '.mp3';
+    const output = path.join(audioDir, clipName);
+    if (!existsSync(output)) {
+      execFileSync('ffmpeg', [
+        '-y', '-v', 'error', '-i', source,
+        '-af', listeningClipFilter(start, end),
+        '-map_metadata', '-1', '-ar', '48000', '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '192k', output,
+      ]);
+    }
+    if (Math.abs(durationOf(output) - (end - start)) > 0.12) {
+      throw new Error('Unexpected duration for ' + clipName);
+    }
+    const key = 'dialogue:' + id + '-line-' + number;
+    if (!manifest[key]?.endsWith('/' + clipName)) manifest[key] = '/audio/' + track + '/' + clipName;
+    lineAudioKeys.push(key);
+  });
+  return lineAudioKeys;
+}
+
 function main() {
   const contentDir = path.join(root, 'content/listening');
   const ids = process.argv.slice(2);
@@ -57,31 +87,8 @@ function main() {
     const fullUrl = manifest[episode.audioKey];
     if (!fullUrl) throw new Error('Missing recording for ' + id);
     const source = path.join(root, 'public/audio', track, path.basename(fullUrl));
-    const duration = durationOf(source);
-    const ranges = listeningLineRanges(episode, duration);
-    const sourceHash = createHash('sha256').update(readFileSync(source)).digest('hex');
-    const lineAudioKeys = [];
-
-    ranges.forEach(({ start, end }, index) => {
-      const number = String(index + 1).padStart(2, '0');
-      const hash = createHash('sha256').update(sourceHash + ':' + start + ':' + end + ':v2').digest('hex').slice(0, 12);
-      const clipName = id + '-line-' + number + '-' + hash + '.mp3';
-      const output = path.join(root, 'public/audio', track, clipName);
-      if (!existsSync(output)) {
-        execFileSync('ffmpeg', [
-          '-y', '-v', 'error', '-i', source,
-          '-af', listeningClipFilter(start, end),
-          '-map_metadata', '-1', '-ar', '48000', '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '192k', output,
-        ]);
-      }
-      if (Math.abs(durationOf(output) - (end - start)) > 0.12) {
-        throw new Error('Unexpected duration for ' + clipName);
-      }
-      const key = 'dialogue:' + id + '-line-' + number;
-      if (!manifest[key]?.endsWith('/' + clipName)) manifest[key] = '/audio/' + track + '/' + clipName;
-      lineAudioKeys.push(key);
-      total++;
-    });
+    const lineAudioKeys = splitListeningLines(id, episode, source, manifest);
+    total += lineAudioKeys.length;
 
     // Publish additional manifest entries before making the episode refer to them.
     writeJson(manifestPath, manifest);

@@ -28,6 +28,9 @@ for (const track of requested.length ? requested : tracks) {
   const courseDir = path.join('content/course', track);
   const manifestPath = path.join(courseDir, 'audio-manifest.json');
   const manifest = readJson(manifestPath);
+  if (Object.keys(manifest).some(key => key.startsWith('dialogue:') && key.includes('-lab-line-'))) {
+    throw new Error(track + ' uses dedicated dialogue recordings. Rebuilding from lesson audio would replace the reviewed takes.');
+  }
   const audioDir = path.join('public/audio', track);
   const lessonsDir = path.join(courseDir, 'lessons');
   const lessons = readdirSync(lessonsDir).filter(name => /^lesson-\d+\.json$/.test(name))
