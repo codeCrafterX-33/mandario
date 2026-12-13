@@ -4,7 +4,10 @@ import { useRef } from "react";
 import type { LessonWritingTask } from "@/lib/chinese-course-types";
 import { useExamTimer } from "@/components/exam/useExamTimer";
 
-import type { WritingSession } from '@/lib/lesson-writing-draft';
+import { countWrittenHanzi, startWritingSession, writingLimits, writingPhase } from "@/lib/lesson-writing-session";
+import type { WritingSession } from "@/lib/lesson-writing-draft";
+
+export type { WritingSession } from "@/lib/lesson-writing-draft";
 
 function WritingCountdown({ deadlineMs, phase, onExpire }: {
   deadlineMs: number;
@@ -27,12 +30,12 @@ export function WritingPractice({ task, draft, onDraftChange, session, onSession
   session: WritingSession | null;
   onSessionChange: (session: WritingSession) => void;
 }) {
-  const limits = task.source ? task.timeLimits : undefined;
-  const phase = session?.phase ?? (limits ? "ready" : task.source && !draft ? "read" : "write");
+  const limits = writingLimits(task);
+  const phase = writingPhase(task, draft, session);
   const editor = useRef<HTMLTextAreaElement>(null);
   const review = useRef<HTMLHeadingElement>(null);
   const passage = useRef<HTMLHeadingElement>(null);
-  const length = (draft.match(/\p{Script=Han}/gu) ?? []).length;
+  const length = countWrittenHanzi(draft);
   const deadlineMs = session && session.phase !== "review" ? session.deadlineMs : undefined;
 
   function startReading() {
@@ -42,14 +45,12 @@ export function WritingPractice({ task, draft, onDraftChange, session, onSession
   }
 
   function beginWriting(phaseEndMs?: number) {
-    const writingDeadline = limits && phaseEndMs !== undefined
-      ? phaseEndMs + limits.writingSeconds * 1000
-      : undefined;
-    if (writingDeadline !== undefined && writingDeadline <= Date.now()) {
+    const next = startWritingSession(task, Date.now(), phaseEndMs);
+    if (next.phase === "review") {
       compareDraft();
       return;
     }
-    onSessionChange({ phase: "write", deadlineMs: writingDeadline });
+    onSessionChange(next);
     requestAnimationFrame(() => editor.current?.focus());
   }
 

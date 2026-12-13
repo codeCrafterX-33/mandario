@@ -6,6 +6,7 @@ import { BookOpen, Hand } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ChineseLesson } from "@/lib/chinese-course-types";
 import type { CourseLessonPreview } from "@/lib/course-preview";
+import type { CourseResume } from "@/lib/course-resume";
 import {
   COURSE_PROGRESS_KEY,
   CourseProgress,
@@ -13,6 +14,7 @@ import {
   readCourseProgress,
 } from "@/lib/chinese-course-progress";
 import "./book-shelf.css";
+import { advanceShelf, bookPose, mod, shelfDistance, smoothstep } from "@/mobile/src/features/learn/shelfMath";
 
 const COVER_ART_URL =
   "/images/mandario/learn-study-painting.webp";
@@ -33,22 +35,6 @@ type ShelfTab = {
   unit: number;
   lessonIndex: number;
 };
-
-function smoothstep(x: number): number {
-  const c = Math.max(0, Math.min(1, x));
-  return c * c * (3 - 2 * c);
-}
-
-function stepB(r: number): number {
-  if (Math.abs(r) < 1) {
-    return (r + Math.sin(Math.PI * r) / Math.PI) / 2;
-  }
-  return r > 0 ? 0.5 : -0.5;
-}
-
-function mod(n: number, m: number): number {
-  return ((n % m) + m) % m;
-}
 
 function detectLowEndDevice(): boolean {
   if (typeof window === "undefined") return false;
@@ -92,6 +78,7 @@ export function BookShelfHero({
   theme = "paper",
   revisionShelf,
   lastStudiedSlug,
+  resume,
   initialProgress,
 }: {
   lessons: ShelfBook[];
@@ -102,13 +89,14 @@ export function BookShelfHero({
   theme?: "paper" | "dark";
   revisionShelf?: "levels" | "notebooks";
   lastStudiedSlug?: string;
+  resume?: CourseResume | null;
   initialProgress?: CourseProgress;
 }) {
   const router = useRouter();
   const count = lessons.length;
   const notebooks = revisionShelf === "notebooks";
   const singleVolume = revisionShelf === "levels" && count === 1;
-  const initialIndex = Math.max(0, lessons.findIndex(l => l.slug === lastStudiedSlug));
+  const initialIndex = Math.max(0, lessons.findIndex(l => l.slug === (resume?.lessonSlug ?? lastStudiedSlug)));
   const repeatFactor = Math.max(3, Math.ceil(18 / Math.max(count, 1)));
   const totalCopies = singleVolume ? 1 : count * repeatFactor;
   const shelfTabs = useMemo<ShelfTab[]>(() => {
@@ -188,8 +176,8 @@ export function BookShelfHero({
 
   const [activeIndex, setActiveIndex] = useState(initialIndex);
   const [detailLesson, setDetailLesson] = useState<CourseLessonPreview | null>(null);
-  const [progress, setProgress] = useState<CourseProgress>({});
-  const [ready, setReady] = useState(false);
+  const [progress, setProgress] = useState<CourseProgress>(initialProgress ?? {});
+  const [ready, setReady] = useState(initialProgress !== undefined);
   const [lowEnd, setLowEnd] = useState(false);
   const [showSwipeHint, setShowSwipeHint] = useState(false);
   const interactedWithShelf = useRef(false);
@@ -378,7 +366,7 @@ export function BookShelfHero({
     let activeV = mod(Math.round(st.s), totalCopies);
     let bestDist = Infinity;
     for (let v = 0; v < totalCopies; v++) {
-      const r = mod(v - st.s + totalCopies / 2, totalCopies) - totalCopies / 2;
+      const r = shelfDistance(v, st.s, totalCopies);
       if (Math.abs(r) < bestDist) {
         bestDist = Math.abs(r);
         activeV = v;
@@ -492,7 +480,7 @@ export function BookShelfHero({
     let activeV = mod(Math.round(st.s), totalCopies);
     let bestDist = Infinity;
     for (let v = 0; v < totalCopies; v++) {
-      const r = mod(v - st.s + totalCopies / 2, totalCopies) - totalCopies / 2;
+      const r = shelfDistance(v, st.s, totalCopies);
       if (Math.abs(r) < bestDist) {
         bestDist = Math.abs(r);
         activeV = v;
@@ -580,14 +568,8 @@ export function BookShelfHero({
       let needsMoreFrames = false;
 
       // Spring scroll
-      const k = st.reducedMotion ? 100 : st.dragging ? 18 : 5.2;
-      const diff = st.T - st.s;
-      if (Math.abs(diff) < 1e-4) {
-        st.s = st.T;
-      } else {
-        st.s += diff * (1 - Math.exp(-k * dt));
-        needsMoreFrames = true;
-      }
+      st.s = advanceShelf(st.s, st.T, dt * 1000, st.dragging, st.reducedMotion);
+      if (st.s !== st.T) needsMoreFrames = true;
 
       // Normalize loop
       if (Math.abs(st.s) > count * 4) {
@@ -634,14 +616,14 @@ export function BookShelfHero({
 
       const liftEase = st.reducedMotion ? 1 : 1 - Math.exp(-12 * dt);
 
+      const dimensions = { height: st.H, spine: st.ws, depth: st.d, gap: st.gap };
       for (let v = 0; v < totalCopies; v++) {
         const el = tapeRefs.current[v];
         if (!el) continue;
 
-        const r = mod(v - st.s + totalCopies / 2, totalCopies) - totalCopies / 2;
-        const x =
-          r * (st.ws + st.gap) +
-          (st.d - st.ws + 1.6 * st.gap) * stepB(r);
+        const r = shelfDistance(v, st.s, totalCopies);
+        const pose = bookPose(r, dimensions);
+        const x = pose.x;
 
         if (Math.abs(x) > W / 2 + 1.5 * st.d) {
           if (st.visibleFlags[v] !== 0) {
@@ -655,7 +637,7 @@ export function BookShelfHero({
           st.visibleFlags[v] = 1;
         }
 
-        const o = smoothstep(Math.max(0, 1 - Math.abs(r)));
+        const o = pose.open;
         const liftTarget = !st.lowEnd && st.hover === v && Math.abs(r) > 0.5 ? 1 : 0;
         const liftDelta = liftTarget - st.lifts[v];
         if (Math.abs(liftDelta) > 0.002) {
@@ -668,12 +650,12 @@ export function BookShelfHero({
 
         const rotY = -90 * o + st.tiltY * o;
         const rotX = st.tiltX * o;
-        const rotZ = -4.5 * o;
-        const z = o * 0.2 * st.H;
-        const y = -o * 0.025 * st.H - lift * 0.045 * st.H;
+        const rotZ = pose.roll;
+        const z = pose.z;
+        const y = pose.y - lift * 0.045 * st.H;
 
         el.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, ${z.toFixed(2)}px) rotateZ(${rotZ.toFixed(2)}deg) rotateX(${rotX.toFixed(2)}deg) rotateY(${rotY.toFixed(2)}deg)`;
-        el.style.zIndex = String(Math.round(100 - Math.abs(r) * 4));
+        el.style.zIndex = String(pose.layer);
 
         const spShade = spineShadeRefs.current[v];
         const cvShade = coverShadeRefs.current[v];
@@ -790,7 +772,7 @@ export function BookShelfHero({
       st.suppressClick = false;
       return;
     }
-    const r = mod(v - st.s + totalCopies / 2, totalCopies) - totalCopies / 2;
+    const r = shelfDistance(v, st.s, totalCopies);
     if (Math.abs(r) < 0.5) {
       openDetail();
     } else {
@@ -847,7 +829,14 @@ export function BookShelfHero({
     }, 160);
   };
 
+  function lessonHref(book: ShelfBook) {
+    return book.slug === resume?.lessonSlug ? resume.href : `/learn/${book.slug}`;
+  }
+
   const activeLesson = lessons[activeIndex] ?? lessons[0];
+  const activeDone = activeLesson && "steps" in activeLesson ? completedLessonSteps(activeLesson, progress).length : 0;
+  const activeAction = activeDone === 0 ? "START"
+    : "steps" in activeLesson && activeDone === activeLesson.steps.length ? "REVIEW" : "CONTINUE";
   const activeVolumeMeta = activeLesson ? volumeMeta?.[activeLesson.slug] : undefined;
   const detailTarget = detailLesson ?? (activeLesson && "steps" in activeLesson ? activeLesson : null);
   const detailVolumeMeta = detailTarget ? volumeMeta?.[detailTarget.slug] : undefined;
@@ -1089,11 +1078,11 @@ export function BookShelfHero({
             )
           ) : (
             <Link
-              href={`/learn/${activeLesson.slug}`}
+              href={lessonHref(activeLesson)}
               className="bs-lbl bs-box bs-start-btn"
               prefetch={false}
             >
-              START LESSON {activeLesson.number} →
+              {activeAction} LESSON {activeLesson.number} →
             </Link>
           ))}
       </div>}
@@ -1228,11 +1217,13 @@ export function BookShelfHero({
                     )
                   ) : (
                     <Link
-                      href={`/learn/${detailTarget.slug}`}
+                      href={lessonHref(detailTarget)}
                       className="bs-lbl bs-detail-watch"
                       prefetch={false}
                     >
-                      OPEN LESSON / 开始学习 →
+                      {detailDone > 0 && detailDone === detailTarget.steps.length
+                        ? "REVIEW LESSON / 复习课文 →"
+                        : detailDone > 0 ? "CONTINUE LESSON / 继续学习 →" : "OPEN LESSON / 开始学习 →"}
                     </Link>
                   )}
                 </div>

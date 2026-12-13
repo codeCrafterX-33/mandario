@@ -5,6 +5,7 @@ import { useCourseSave } from "./useCourseSave";
 import { useEffect, useRef, useState } from "react";
 
 import { LaoshiMascot } from "@/components/mascot/LaoshiMascot";
+import { WebScreenSkeleton } from "@/components/ui/WebScreenSkeleton";
 import { ChineseLesson } from "@/lib/chinese-course";
 import {
   courseProgressStorageKey,
@@ -28,7 +29,7 @@ import { CharacterLab } from "./steps/CharacterLab";
 import { SentenceBuilder } from "./steps/SentenceBuilder";
 import { ExerciseWorkbook } from "./steps/ExerciseWorkbook";
 import { DailyPhrases } from "./steps/DailyPhrases";
-import { Challenge } from "./steps/Challenge";
+import { Challenge, type NextLesson } from "./steps/Challenge";
 import { LessonWritingActivity } from "./steps/LessonWritingActivity";
 import { activeWritingKey, writingDraftKey } from "@/lib/lesson-writing-draft";
 
@@ -46,17 +47,17 @@ const TEXT_SIZE_OPTIONS: { id: LearnTextSize; label: string; title: string }[] =
 export function LessonStudio({
   lesson,
   nextLesson = null,
-  vocabularyDeckReady = true,
   unitCheckpoint,
   initialActivity,
+  vocabularyDeckReady = true,
   hasCharacterLabSet = false,
   userId,
 }: {
   lesson: ChineseLesson;
-  nextLesson?: Pick<ChineseLesson, 'slug' | 'number' | 'title'> | null;
-  vocabularyDeckReady?: boolean;
+  nextLesson?: NextLesson | null;
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
   initialActivity?: string;
+  vocabularyDeckReady?: boolean;
   hasCharacterLabSet?: boolean;
   userId: string | null;
 }) {
@@ -68,7 +69,7 @@ export function LessonStudio({
   const headingRef = useRef<HTMLHeadingElement>(null);
   const activityTrailRef = useRef<HTMLElement>(null);
   const previousIndex = useRef(0);
-  const [index, updateIndex] = useState(0);
+  const [index, updateIndex] = useState(() => Math.max(0, lesson.steps.findIndex(step => step.id === initialActivity)));
   const interacted = useRef(false);
   const writingPlace = activeWritingKey(userId, lesson.slug);
   const setIndex: typeof updateIndex = (value) => {
@@ -284,12 +285,14 @@ export function LessonStudio({
 
   const progressNotice = saveState === "error" ? (wordSaveError || "Your changes couldn’t be saved.")
     : !accountSynced && storageError ? "Your progress may be lost when you leave this page."
-    : !ready ? "Loading your progress…"
-    : !userId ? "Progress stays on this device."
+    : ready && !userId ? "Progress stays on this device."
     : null;
   const done = completedLessonSteps(lesson, progress);
   const step = lesson.steps[index];
   const lessonCompleted = ready && lesson.steps.length > 0 && done.length === lesson.steps.length;
+  // The lesson is ready on the server. Only the stamp count depends on the
+  // browser/account read, and any stamps already on this device are usable.
+  const progressPending = !ready || Boolean(userId && !accountSynced && !loadError && !done.length);
 
   function handleToggleSavedWord(word: SavedWordEntry) {
     const entry = { hanzi: word.hanzi, pinyin: word.pinyin, meaning: word.meaning };
@@ -503,12 +506,20 @@ export function LessonStudio({
               </p>
             </div>
             <div className="learn-stamp">
-              {done.length}
-              <span>{lessonCompleted ? "✓ Completed" : `of ${lesson.steps.length} stamps`}</span>
+              {progressPending ? (
+                <WebScreenSkeleton variant="stamp" label="Loading stamps" className="w-full" decorative />
+              ) : <>
+                {done.length}
+                <span>{lessonCompleted ? "✓ Completed" : `of ${lesson.steps.length} stamps`}</span>
+              </>}
             </div>
           </header>
 
-        {progressNotice && <p className="learn-storage" role="status">{progressNotice}</p>}
+        {progressNotice ? (
+          <p className="learn-storage" role="status">{progressNotice}</p>
+        ) : progressPending && (
+          <WebScreenSkeleton variant="line" className="learn-storage" label="Loading your progress…" />
+        )}
 
         {wordStorageError && <p role="alert">Your Word Bank changes aren’t saved yet. Keep this page open.</p>}
         {loadError && <p role="alert">Couldn’t load your saved progress. <button type="button" onClick={() => retryLoad.current()}>Retry loading progress</button></p>}
@@ -619,7 +630,16 @@ export function LessonStudio({
               onEngage={() => { interacted.current = true; }} />
           )}
           {step.kind === "challenge" && (
-            <Challenge lesson={lesson} vocabularyDeckReady={vocabularyDeckReady} onOpenWordPocket={wordStepIndex >= 0 ? openWordPocket : undefined} nextLesson={nextLesson} unitCheckpoint={unitCheckpoint} onPass={markComplete} />
+            <Challenge
+              lesson={lesson}
+              nextLesson={nextLesson}
+              unitCheckpoint={unitCheckpoint}
+              vocabularyDeckReady={vocabularyDeckReady}
+              onOpenWordPocket={wordStepIndex >= 0 ? openWordPocket : undefined}
+              completedSteps={done}
+              onContinue={setIndex}
+              onPass={markComplete}
+            />
           )}
 
           <div className="learn-bottom">
@@ -645,7 +665,7 @@ export function LessonStudio({
               </button>
             )}
 
-            {step.kind === "challenge" && done.includes(step.id) && (
+            {step.kind === "challenge" && lessonCompleted && (
               <Link href={trackHref} className="learn-action" prefetch={false}>
                 {isHsk ? `Back to ${trackLabel} →` : "Back to adventures →"}
               </Link>

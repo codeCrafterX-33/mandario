@@ -62,6 +62,21 @@ type ExamConflict = { local: ExamSheet; saved: ExamSheet; revision: number; dead
 const optionLabels = ["A", "B", "C", "D", "E", "F"];
 const LEAVE_EXAM_WARNING = "Your exam timer will continue while you’re away.";
 
+function hasUnconfirmedAnswers(sheet: ExamSheet, result: AttemptWriteResult, lastSnapshot: string) {
+  if (!result.savedState) return getProgressSnapshot(sheet) !== lastSnapshot;
+  return JSON.stringify(sheet.selectedAnswers) !== JSON.stringify(result.savedState.selectedAnswers);
+}
+
+// The shared recovery slot may already hold a newer draft from another tab.
+function removeMatchingDraft(key: string, sheet: ExamSheet) {
+  try {
+    const stored = parseLocalAttemptState(window.localStorage.getItem(key));
+    if (stored && getProgressSnapshot(stored) === getProgressSnapshot(sheet)) {
+      window.localStorage.removeItem(key);
+    }
+  } catch { /* Storage is optional. */ }
+}
+
 function formatClock(totalSeconds: number) {
   const mins = Math.floor(totalSeconds / 60);
   const secs = totalSeconds % 60;
@@ -138,7 +153,13 @@ export function ExamEngine({
   const sourcePageImages = currentQuestion?.presentation?.imageUrls ?? [];
   const sourcePageImage = sourcePageImages.length > 0;
   const binarySourceQuestion = Boolean(currentQuestion?.presentation && currentQuestion.options.length === 2);
-  const goToQuestion = (index: number) => { if (index >= 0 && index < questions.length) setCurrentQuestionIndex(index); };
+  const questionHeading = useRef<HTMLHeadingElement>(null);
+  const goToQuestion = (index: number) => {
+    if (!questions[index]) return;
+    setCurrentQuestionIndex(index);
+    // Move back to the prompt after explicit navigation, not on initial load or autosave.
+    requestAnimationFrame(() => questionHeading.current?.focus());
+  };
 
   useEffect(() => {
     if (paperConfig && paperPhase?.phase !== "LISTENING") {
@@ -369,11 +390,7 @@ export function ExamEngine({
       try { window.localStorage.setItem(attemptStorageKey, raw); } catch { /* optional */ }
     } else {
       try { window.sessionStorage.removeItem(attemptStorageKey); } catch { /* optional */ }
-      // Remove only an acknowledged shared draft, never another tab's changes.
-      try {
-        const stored = parseLocalAttemptState(window.localStorage.getItem(attemptStorageKey));
-        if (stored && getProgressSnapshot(stored) === attemptSnapshot) window.localStorage.removeItem(attemptStorageKey);
-      } catch { /* optional */ }
+      removeMatchingDraft(attemptStorageKey, sheet);
     }
   }, [backupReady, attemptStorageKey, ackRevision, attemptSnapshot, sheet, initialAttempt.expiresAt, initialAttempt.id]);
 
@@ -385,6 +402,7 @@ export function ExamEngine({
   function chooseConflictAnswers(merge: boolean) {
     const conflict = conflictRef.current;
     if (!conflict || conflict.deadlineChanged || isFinalizedRef.current || hasExpiredRef.current) return;
+    removeMatchingDraft(attemptStorageKey, conflict.local);
     lastAcceptedRevision.current = conflict.revision;
     setAckRevision(conflict.revision);
     lastSavedSnapshot.current = getProgressSnapshot(conflict.saved);
@@ -449,16 +467,17 @@ export function ExamEngine({
       if (isTerminalAttemptStatus(result.status)) {
         isFinalizedRef.current = true;
         setIsFinalized(true);
-        const hasUnsavedLocalChanges = getProgressSnapshot(latestSheet.current) !== lastSavedSnapshot.current;
+        const hasUnsavedLocalChanges = hasUnconfirmedAnswers(latestSheet.current, result, lastSavedSnapshot.current);
         if (shouldClearLocalAttemptBackup(result, hasUnsavedLocalChanges)) {
           try {
-            window.localStorage.removeItem(attemptStorageKey);
+            removeMatchingDraft(attemptStorageKey, latestSheet.current);
             window.sessionStorage.removeItem(attemptStorageKey);
           } catch {
             // Ignore
           }
           router.push(`/results/${initialAttempt.id}`);
         } else {
+          setIsSubmitModalOpen(false);
           setExpiredWithUnsavedChanges(true);
           setSubmitError(
             "The exam ended before your latest changes were submitted. Those changes are on this device, not in your results.",
@@ -535,7 +554,7 @@ export function ExamEngine({
         autosaveTimerRef.current = null;
       }
     };
-  }, [attemptSnapshot, deadlineMs, flushAutosave, recoveryConflict, getNowMs, paperConfig, startedAtMs]);
+  }, [ackRevision, attemptSnapshot, deadlineMs, flushAutosave, recoveryConflict, getNowMs, paperConfig, startedAtMs]);
 
   const scheduleExpiredRetry = useCallback(() => {
     if (isFinalizedRef.current || retryTimerRef.current !== null) return;
@@ -583,17 +602,17 @@ export function ExamEngine({
         }
         const currentSheet = latestSheet.current;
         const result = await submitAttempt({
-          id: initialAttempt.id, expiresAt: initialAttempt.expiresAt,
+          ...currentSheet, id: initialAttempt.id, expiresAt: initialAttempt.expiresAt,
           // At expiry a conflicted tab may finalize only the server's existing sheet.
-          baseRevision: conflictRef.current ? -1 : lastAcceptedRevision.current, ...currentSheet,
+          baseRevision: conflictRef.current ? -1 : lastAcceptedRevision.current,
         });
 
-        const hasUnsavedLocalChanges = !!conflictRef.current || getProgressSnapshot(currentSheet) !== lastSavedSnapshot.current;
+        const hasUnsavedLocalChanges = hasUnconfirmedAnswers(conflictRef.current?.local ?? currentSheet, result, lastSavedSnapshot.current);
         if (shouldClearLocalAttemptBackup(result, hasUnsavedLocalChanges)) {
           isFinalizedRef.current = true;
           setIsFinalized(true);
           try {
-            window.localStorage.removeItem(attemptStorageKey);
+            removeMatchingDraft(attemptStorageKey, currentSheet);
             window.sessionStorage.removeItem(attemptStorageKey);
           } catch {
             // Ignore
@@ -606,6 +625,7 @@ export function ExamEngine({
           if (result.accepted || !hasUnsavedLocalChanges) {
             router.push(`/results/${initialAttempt.id}`);
           } else {
+            setIsSubmitModalOpen(false);
             setExpiredWithUnsavedChanges(true);
             setSubmitError(
               "The exam ended before your latest changes were submitted. Those changes are on this device, not in your results.",
@@ -663,8 +683,8 @@ export function ExamEngine({
         isSubmittingRef.current = false; setIsSubmitting(false); setIsStartingReading(false); return;
       }
       const result = await saveAttemptProgress({
-        id: initialAttempt.id, expiresAt: initialAttempt.expiresAt,
-        baseRevision: lastAcceptedRevision.current, ...latestSheet.current,
+        ...latestSheet.current, id: initialAttempt.id, expiresAt: initialAttempt.expiresAt,
+        baseRevision: lastAcceptedRevision.current,
       }, true);
       if (isTerminalAttemptStatus(result.status)) {
         window.location.reload();
@@ -798,6 +818,7 @@ export function ExamEngine({
 
   const summary = getSubmissionSummary(questions.length, selectedAnswers);
   const isFlagged = reviewQuestionIds.has(currentQuestion.id);
+  const answerLocked = isEditingLocked || !questionAvailable(displayIndex);
 
   return (
     <main className="exam-attempt-page relative isolate min-h-screen bg-paper px-4 py-8 sm:px-8" data-exam-slug={slug}>
@@ -953,9 +974,9 @@ export function ExamEngine({
           <section className="rounded-3xl p-6 sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2">
-                <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
+                <h2 ref={questionHeading} tabIndex={-1} className="scroll-mt-24 rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
                   Question {displayIndex + 1} of {questions.length}
-                </span>
+                </h2>
                 <span className="rounded-full bg-vermilion-50 px-3 py-1 text-xs font-bold text-vermilion-700">
                   {currentQuestion.section}
                 </span>
@@ -967,12 +988,13 @@ export function ExamEngine({
                     ? "bg-amber-100 text-amber-800"
                     : "border border-zinc-200 text-zinc-600 hover:bg-zinc-50"
                 }`}
+                aria-pressed={isFlagged}
                 disabled={isEditingLocked}
                 onClick={() => handleToggleReviewFlag(currentQuestion.id)}
                 type="button"
               >
-                <Flag size={13} />
-                {isFlagged ? "Flagged" : "Flag for review"}
+                <Flag size={13} aria-hidden="true" fill={isFlagged ? "currentColor" : "none"} />
+                Flag for review
               </button>
             </div>
 
@@ -1015,37 +1037,47 @@ export function ExamEngine({
               <label className="mb-2 block text-sm font-bold text-ink" htmlFor={`answer-${currentQuestion.id}`}>
                 {currentQuestion.presentation.responseMode === "TEXT_EXACT" ? "Enter the order of A, B, C" : "Write your answer in Chinese"}
               </label>
-              <textarea id={`answer-${currentQuestion.id}`} className="min-h-24 w-full rounded-2xl border border-zinc-300 bg-white p-4 text-base text-ink focus:border-vermilion-500 focus:outline-none focus:ring-2 focus:ring-vermilion-200 disabled:opacity-60" maxLength={500} disabled={isEditingLocked || !questionAvailable(displayIndex)} value={typeof selectedAnswers[currentQuestion.id] === "string" ? selectedAnswers[currentQuestion.id] as string : ""} onChange={event => handleTextAnswer(currentQuestion.id, event.target.value)} />
+              <textarea id={`answer-${currentQuestion.id}`} className="min-h-24 w-full rounded-2xl border border-zinc-300 bg-white p-4 text-base text-ink focus:border-vermilion-500 focus:outline-none focus:ring-2 focus:ring-vermilion-200 disabled:opacity-60" maxLength={500} disabled={answerLocked} value={typeof selectedAnswers[currentQuestion.id] === "string" ? selectedAnswers[currentQuestion.id] as string : ""} onChange={event => handleTextAnswer(currentQuestion.id, event.target.value)} />
               {currentQuestion.presentation.responseMode === "TEXT_REVIEW" ? <p className="mt-2 text-xs text-zinc-600">Review your written response with the answer guide after submission.</p> : null}
-            </div> : <div className={currentQuestion.presentation?.optionImages ? "mt-6 grid gap-3 sm:grid-cols-2" : "mt-6 space-y-3"}>
+            </div> : <fieldset className={`mt-6 grid min-w-0 grid-cols-1 gap-3 ${currentQuestion.presentation?.optionImages ? "sm:grid-cols-2" : ""}`}>
+              <legend className="sr-only">Question {displayIndex + 1}: choose one answer</legend>
               {currentQuestion.options.map((option, optionIdx) => {
                 const isSelected = selectedAnswers[currentQuestion.id] === optionIdx;
                 return (
-                  <button
-                    className={`flex w-full items-start gap-3.5 rounded-2xl border p-4 text-left transition disabled:cursor-not-allowed disabled:opacity-60 ${
+                  <label
+                    className={`flex w-full items-start gap-3.5 rounded-2xl border p-4 text-left transition focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-ink ${
+                      answerLocked ? "cursor-not-allowed opacity-60" : "cursor-pointer"
+                    } ${
                       isSelected
                         ? "border-vermilion-500 bg-vermilion-50/70 ring-2 ring-vermilion-200"
                         : "border-zinc-200 bg-white hover:border-zinc-300 hover:bg-zinc-50"
                     }`}
-                    disabled={isEditingLocked || !questionAvailable(displayIndex)}
                     key={`${currentQuestion.id}-${optionIdx}`}
-                    onClick={() => handleSelectAnswer(currentQuestion.id, optionIdx)}
-                    type="button"
                   >
+                    <input
+                      type="radio"
+                      className="sr-only"
+                      name={`answer-${currentQuestion.id}`}
+                      value={optionIdx}
+                      checked={isSelected}
+                      disabled={answerLocked}
+                      onChange={() => handleSelectAnswer(currentQuestion.id, optionIdx)}
+                    />
                     <span
-                      className={`inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-black ${
+                      className={`relative inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-black ${
                         isSelected
                           ? "bg-vermilion-500 text-white"
                           : "bg-zinc-100 text-zinc-700"
                       }`}
                     >
                       {optionLabels[optionIdx]}
+                      {isSelected && <CheckCircle2 aria-hidden="true" className="absolute -right-1.5 -top-1.5 rounded-full bg-white text-vermilion-600" size={15} />}
                     </span>
-                    <span className="whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : sourcePageImage && !binarySourceQuestion ? <span className="sr-only">{option}</span> : <QuestionOptionText showPinyin={showPinyin} text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
-                  </button>
+                    <span className="min-w-0 whitespace-pre-line pt-0.5 text-base font-medium text-ink">{currentQuestion.presentation?.optionImages?.[optionIdx] ? <img src={currentQuestion.presentation.optionImages[optionIdx]} alt={option} className="h-36 max-w-full object-contain" /> : sourcePageImage && !binarySourceQuestion ? <span className="sr-only">{option}</span> : <QuestionOptionText showPinyin={showPinyin} text={option} pinyin={currentQuestion.presentation?.optionPinyin?.[optionIdx]} segments={currentQuestion.presentation?.optionRuby?.[optionIdx]} />}</span>
+                  </label>
                 );
               })}
-            </div>}
+            </fieldset>}
 
             <div className="mt-8 flex items-center justify-between border-t border-zinc-100 pt-6">
               <button
@@ -1106,6 +1138,8 @@ export function ExamEngine({
                           : "bg-zinc-100 text-zinc-600 hover:bg-zinc-200"
                     }`}
                     key={question.id}
+                    aria-current={isCurrent ? "step" : undefined}
+                    aria-label={`Question ${idx + 1}, ${answered ? "answered" : "unanswered"}${flagged ? ", flagged" : ""}`}
                     disabled={isSubmitting}
                     onClick={() => goToQuestion(idx)}
                     type="button"

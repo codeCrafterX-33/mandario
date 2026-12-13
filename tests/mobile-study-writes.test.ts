@@ -65,3 +65,26 @@ test("Quick Review only reports a save for the first claim of a due word", async
   assert.deepEqual(await (await answer()).json(), { saved: false, reason: "stale" });
   assert.equal(reviews, 1);
 });
+
+test("mobile Quick Review only queries the chosen track; an HSK2 starter never falls back to Elementary", async () => {
+  const scopes: unknown[] = [];
+  const quick = await studyRoute("quick-review", {
+    $queryRaw: async () => [],
+    courseLessonProgress: { findMany: async ({ where }: { where: { lessonSlug: { in: string[] } } }) => {
+      assert.ok(where.lessonSlug.in.length > 0);
+      assert.ok(where.lessonSlug.in.every(slug => slug.startsWith("hsk2-")));
+      return [];
+    } },
+    vocabularyProgress: { findMany: async ({ where, take }: { where: { vocabulary: unknown }; take: number }) => {
+      assert.equal(take, 3);
+      scopes.push(where.vocabulary);
+      return [];
+    } },
+  });
+  const response = await quick.GET(new Request("https://example.test/api/mobile/quick-review?track=hsk-2"));
+  assert.equal(response.status, 200);
+  assert.deepEqual(scopes, [{ archivedAt: null, trackId: { in: ["hsk-2"] } }]);
+  const data = await response.json();
+  assert.match(data.lessonSlug, /^hsk2-/);
+  assert.ok(data.items.length > 0);
+});

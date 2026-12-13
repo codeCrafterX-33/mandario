@@ -1,6 +1,8 @@
 import { completedExamPractice } from "@/lib/completed-exam-practice";
+import { examPracticeAction } from "@/lib/exam-practice";
 import { canRetryQuestion } from "@/lib/exam-review-practice";
 import { listeningReadingPracticePoints } from "@/lib/exam-scoring";
+import { answerReviewFor } from "@/lib/hsk-answer-review";
 import {
   mobileErrorResponse,
   mobileJson,
@@ -37,6 +39,12 @@ export async function GET(
           : practicePoints === null ? attempt.percentage >= 60 : practicePoints >= 120,
         retryAvailable: attempt.review.questions.some(q => canRetryQuestion(q, attempt.flags)),
         reviewedQuestionIds: [...attempt.practice.keys()],
+        nextPractice: examPracticeAction(attempt.level, attempt.review.questions),
+        // Only completed, owned attempts may include the answer key and transcript.
+        answerReviews: Object.fromEntries(attempt.review.questions.flatMap(q => {
+          const review = answerReviewFor(q);
+          return review ? [[q.databaseId, review]] : [];
+        })),
       },
     });
   } catch (error) {

@@ -1,6 +1,7 @@
 import { ExamType } from "@/generated/prisma/enums";
 import { prismadb } from "@/lib/prismadb";
 import { summarizeCourseLearningProgress } from "@/lib/learning-progress-summary";
+import { getPublishedCourseCatalog } from "@/lib/published-course-reader";
 import { listeningEpisodes } from "@/lib/listening-curriculum";
 import type { SpeakingMeta } from "@/lib/listening-measurement";
 import { listeningContentVersion } from "@/lib/listening-progress";
@@ -17,6 +18,7 @@ export async function readLearningProgress(userId: string) {
     latestListening,
     latestPractice,
     mockExams,
+    catalog,
   ] = await Promise.all([
     prismadb.courseLessonProgress.findMany({
       where: { userId },
@@ -75,8 +77,9 @@ export async function readLearningProgress(userId: string) {
         exam: { examType: ExamType.HSK_MOCK },
       },
     }),
+    getPublishedCourseCatalog(),
   ]);
-  const progress = summarizeCourseLearningProgress(lessonRows);
+  const progress = summarizeCourseLearningProgress(lessonRows, catalog.trackList);
 
   const speaking = latestPractice?.speakingMeta as SpeakingMeta | null;
   return {

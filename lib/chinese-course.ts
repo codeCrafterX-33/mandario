@@ -207,7 +207,7 @@ export const hsk6Lessons = withAdvancedListening(hsk6LessonData, "hsk-6");
 
 export const courseTracks: Record<CourseTrackId, CourseTrack> = {
   'hsk-5': {
-    id: 'hsk-5', badge: 'MANDARIO HSK 5', title: 'Mandario HSK 5',
+    id: 'hsk-5', badge: 'HSK 2.0 · LEVEL 5', title: 'Mandario HSK 5',
     chineseTitle: '实用汉语 · HSK 5 级',
     subtitle: 'Read longer texts and choose precise words for everyday and formal situations',
     syllabusEyebrow: 'HSK 5 SYLLABUS',
@@ -217,7 +217,7 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
     units: hsk5ManifestData.units as CourseUnit[], lessons: hsk5Lessons,
   },
   'hsk-6': {
-    id: 'hsk-6', badge: 'MANDARIO HSK 6', title: 'Mandario HSK 6',
+    id: 'hsk-6', badge: 'HSK 2.0 · LEVEL 6', title: 'Mandario HSK 6',
     chineseTitle: '实用汉语 · HSK 6 级',
     subtitle: 'Interpret complex texts, weigh evidence, and summarize in your own words',
     syllabusEyebrow: 'HSK 6 SYLLABUS',
@@ -227,7 +227,7 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
     units: hsk6ManifestData.units as CourseUnit[], lessons: hsk6Lessons,
   },
   'hsk-4': {
-    id: 'hsk-4', badge: 'MANDARIO HSK 4', title: 'Mandario HSK 4',
+    id: 'hsk-4', badge: 'HSK 2.0 · LEVEL 4', title: 'Mandario HSK 4',
     chineseTitle: '实用汉语 · HSK 4 级',
     subtitle: 'Express nuanced opinions, workplace ideas, and connected discourse',
     syllabusEyebrow: '20-LESSON HSK 4 SYLLABUS',
@@ -237,7 +237,7 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
     units: hsk4Units, lessons: hsk4Lessons,
   },
   'hsk-3': {
-    id: 'hsk-3', badge: 'MANDARIO HSK 3', title: 'Mandario HSK 3',
+    id: 'hsk-3', badge: 'HSK 2.0 · LEVEL 3', title: 'Mandario HSK 3',
     chineseTitle: '实用汉语 · HSK 3 级',
     subtitle: 'Connect ideas and handle everyday life with confidence',
     syllabusEyebrow: '12-LESSON HSK 3 SYLLABUS',
@@ -247,7 +247,7 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
     units: hsk3Units, lessons: hsk3Lessons,
   },
   'hsk-2': {
-    id: 'hsk-2', badge: 'MANDARIO HSK 2', title: 'Mandario HSK 2',
+    id: 'hsk-2', badge: 'HSK 2.0 · LEVEL 2', title: 'Mandario HSK 2',
     chineseTitle: '实用汉语 · HSK 2 级',
     subtitle: 'Build on HSK 1 with richer everyday conversations',
     syllabusEyebrow: '12-LESSON HSK 2 SYLLABUS',
@@ -272,7 +272,7 @@ export const courseTracks: Record<CourseTrackId, CourseTrack> = {
   },
   'hsk-1': {
     id: 'hsk-1',
-    badge: 'MANDARIO HSK 1 · NEW',
+    badge: 'HSK 2.0 · LEVEL 1',
     title: 'Mandario HSK 1',
     chineseTitle: '实用汉语 · HSK 1 级',
     subtitle: '12-mission real-world pathway to HSK 1 fluency',

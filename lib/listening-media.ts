@@ -20,10 +20,14 @@ export function listeningMedia(episode: ListeningEpisode) {
   };
 }
 
-export function listeningVocabulary(episode: ListeningEpisode) {
-  const vocabularyLesson = episode.vocabularyThrough ? findChineseLesson(episode.vocabularyThrough) : episode.prerequisite ? findChineseLesson(episode.prerequisite) : undefined;
+export function listeningVocabulary(
+  episode: ListeningEpisode,
+  catalog = { lessons: allCourseLessons, findLesson: findChineseLesson },
+) {
+  const through = episode.vocabularyThrough || episode.prerequisite;
+  const vocabularyLesson = through ? catalog.findLesson(through) : undefined;
   const level = Number(episode.trackId.slice(-1));
-  const cumulative = allCourseLessons.filter(item => {
+  const cumulative = catalog.lessons.filter(item => {
     if (!item.trackId?.startsWith('hsk-')) return false;
     const itemLevel = Number(item.trackId.slice(-1));
     return itemLevel < level || (itemLevel === level && item.number <= (vocabularyLesson?.number ?? 0));

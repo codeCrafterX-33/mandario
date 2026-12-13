@@ -6,18 +6,10 @@ import { useEffect, useRef } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { HskLevelArt } from "./HskLevelArt";
 import "./hsk-depth.css";
+import { advanceDepth, depthPose, wrapLevel as wrap } from "@/mobile/src/features/hsk/depthMotion";
 
 const tiers = ["Foundation", "Elementary", "Intermediate", "Upper intermediate", "Advanced", "Mastery"];
 const hanzi = ["一", "二", "三", "四", "五", "六"];
-const wrap = (n: number) => ((n % 6) + 6) % 6;
-const stops = {
-  x: [117, 73, 48, 32, 21, 12, 5],
-  y: [59, 52, 48, 45, 43, 42, 41],
-  scale: [1.35, 1, .72, .53, .39, .28, .18],
-  blur: [0, 0, 1, 3, 5, 8, 12],
-  opacity: [0, 1, 1, 1, .8, .45, 0],
-};
-
 export function HskDepthExplorer({ active, onLevelChange }: { active: number; onLevelChange: (level: number) => void }) {
   const router = useRouter();
   const stage = useRef<HTMLDivElement>(null);
@@ -52,22 +44,18 @@ export function HskDepthExplorer({ active, onLevelChange }: { active: number; on
       frame = 0;
       const dt = Math.min(50, now - last || 16);
       last = now;
-      position.current = motion.matches ? target.current : position.current + (target.current - position.current) * (1 - Math.exp(-dt * .0072));
-      if (Math.abs(target.current - position.current) < .0004) position.current = target.current;
+      position.current = advanceDepth(position.current, target.current, dt, motion.matches);
       const p = position.current;
       books.current.forEach((book, i) => {
         if (!book) return;
-        let depth = wrap(i - p);
-        if (depth > 5) depth -= 6;
-        const k = depth + 1, a = Math.floor(k), b = Math.min(6, a + 1), t = k - a;
-        const mix = (values: number[]) => values[a] + (values[b] - values[a]) * t;
-        book.style.left = `${mix(stops.x)}%`;
-        book.style.top = `${mix(stops.y)}%`;
-        book.style.transform = `translate(-50%, -50%) scale(${mix(stops.scale)}) rotate(-7deg)`;
-        book.style.filter = `blur(${mix(stops.blur)}px)`;
-        book.style.opacity = `${mix(stops.opacity)}`;
-        book.style.zIndex = `${100 - Math.round(depth * 10)}`;
-        book.style.pointerEvents = depth > 4.5 || depth < -.7 ? "none" : "auto";
+        const pose = depthPose(i, p);
+        book.style.left = `${pose.x}%`;
+        book.style.top = `${pose.y}%`;
+        book.style.transform = `translate(-50%, -50%) scale(${pose.scale}) rotate(-7deg)`;
+        book.style.filter = `blur(${pose.blur}px)`;
+        book.style.opacity = String(pose.opacity);
+        book.style.zIndex = String(pose.layer);
+        book.style.pointerEvents = pose.depth > 4.5 || pose.depth < -.7 ? "none" : "auto";
       });
       onLevelChange(wrap(Math.round(p)));
       if (position.current !== target.current) frame = requestAnimationFrame(paint);

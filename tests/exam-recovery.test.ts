@@ -56,3 +56,12 @@ test("ignores backups for completed or expired attempts", () => {
   const submitted = getAttemptRecovery({ ...baseAttempt, status: "SUBMITTED" }, JSON.stringify(local));
   assert.equal(submitted.backup, null);
 });
+
+test("an early reading transition offers the previous deadline's draft for comparison", () => {
+  const draft = createLocalAttemptState({ ...baseAttempt, attemptId: baseAttempt.id, baseRevision: 2, selectedAnswers: { 3: 1 } });
+  const shortened = { ...baseAttempt, expiresAt: "2098-12-31T23:59:00.000Z", progressRevision: 3 };
+  const recovery = getAttemptRecovery(shortened, JSON.stringify(draft));
+  assert.deepEqual(recovery.backup?.selectedAnswers, { 3: 1 });
+  assert.equal(recovery.conflict, true);
+  assert.equal(getAttemptRecovery(baseAttempt, JSON.stringify({ ...draft, expiresAt: shortened.expiresAt })).backup, null);
+});

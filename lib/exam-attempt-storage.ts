@@ -74,7 +74,7 @@ export function getAttemptRecovery(
   if (
     !backup ||
     backup.attemptId !== initial.id ||
-    backup.expiresAt !== initial.expiresAt ||
+    Date.parse(backup.expiresAt) < Date.parse(initial.expiresAt) ||
     initial.status !== "IN_PROGRESS" ||
     Date.parse(initial.expiresAt) <= now ||
     getProgressSnapshot(backup) === getProgressSnapshot(initial)
@@ -82,7 +82,7 @@ export function getAttemptRecovery(
     return { backup: null, conflict: false };
   }
 
-  return { backup, conflict: backup.baseRevision !== initial.progressRevision };
+  return { backup, conflict: backup.expiresAt !== initial.expiresAt || backup.baseRevision !== initial.progressRevision };
 }
 
 /** Keep the saved version of every answer unless the learner explicitly opts

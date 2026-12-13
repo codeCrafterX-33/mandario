@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { WebScreenSkeleton } from "@/components/ui/WebScreenSkeleton";
 import { SelectField } from "@/components/ui/SelectField";
 import type { CharacterLabEntry, CharacterLabLevel } from "@/lib/character-lab-corpus";
 import {
@@ -163,15 +164,16 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
           <div className="character-lab-panel">
             <div className="character-lab-panel-head">
               <p className="character-lab-kicker">Your next session</p>
-              <h2 ref={viewHeading} tabIndex={-1}>{dueCount ? "Review your characters" : newCount ? "Learn a few strokes" : "Practise ahead"}</h2>
-              <p>{dueCount ? "Start with characters due for review, then make room for something new." : newCount ? "Learn the shape and stroke order before trying it on a blank grid." : "Nothing is due right now. You can still practise a few characters from this lesson."}</p>
+              {ready ? <>
+                <h2 ref={viewHeading} tabIndex={-1}>{dueCount ? "Review your characters" : newCount ? "Learn a few strokes" : "Practise ahead"}</h2>
+                <p>{dueCount ? "Start with characters due for review, then make room for something new." : newCount ? "Learn the shape and stroke order before trying it on a blank grid." : "Nothing is due right now. You can still practise a few characters from this lesson."}</p>
+              </> : <WebScreenSkeleton variant="session" className="mt-3" label="Loading writing progress…" />}
             </div>
-            <button type="button" className="character-lab-primary" disabled={!ready || !sessionPreview.length}
+            {ready && <button type="button" className="character-lab-primary" disabled={!sessionPreview.length}
               onClick={() => start(createCharacterWritingSession(scopeIds, progressRef.current, Date.now()))}>
-              {!ready ? "Loading writing progress…" : sessionPreview.length > 1
-                ? `Start a ${sessionPreview.length}-character session`
+              {sessionPreview.length > 1 ? `Start a ${sessionPreview.length}-character session`
                 : sessionPreview.length === 1 ? "Practise this character" : "No characters in this set"}
-            </button>
+            </button>}
           </div>
           <div className="character-lab-panel">
             <div className="character-lab-panel-head">
@@ -180,9 +182,9 @@ export function CharacterLabExperience({ catalogue, levelOrder, initialLevel = 1
               <p>{activeLesson ? activeLesson.title : `Across HSK ${level}`}</p>
             </div>
             <dl className="character-lab-metrics">
-              <div><dt>Due</dt><dd>{ready ? dueCount : "—"}</dd></div>
-              <div><dt>New</dt><dd>{ready ? newCount : "—"}</dd></div>
-              <div><dt>Practised</dt><dd>{ready ? practisedCount : "—"}</dd></div>
+              {Object.entries({ Due: dueCount, New: newCount, Practised: practisedCount }).map(([label, count]) => (
+                <div key={label}><dt>{label}</dt><dd>{ready ? count : <WebScreenSkeleton variant="line" label="Loading count" decorative />}</dd></div>
+              ))}
             </dl>
           </div>
         </section>

@@ -42,19 +42,32 @@ function pickBestChineseVoice(): SpeechSynthesisVoice | null {
 export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track", preload }: AudioPromptPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackTokenRef = useRef(0);
-  const [isPlaying, setIsPlaying] = useState(false);
+  const sourceRef = useRef<"recording" | "speech" | null>(null);
+  const [playback, setPlayback] = useState<"idle" | "loading" | "playing" | "retry">("idle");
   const [playbackRate, setPlaybackRate] = useState<0.8 | 1>(1);
   const [playCount, setPlayCount] = useState(0);
   const [speechSupported, setSpeechSupported] = useState(false);
 
   const stopPlayback = useCallback((capturedAudio?: HTMLAudioElement | null) => {
     playbackTokenRef.current += 1;
+    sourceRef.current = null;
     stopAudioElement(capturedAudio ?? audioRef.current);
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
-    setIsPlaying(false);
+    setPlayback("idle");
   }, []);
+
+  useEffect(() => {
+    if (playback !== "loading") return;
+    const token = playbackTokenRef.current;
+    const timeout = setTimeout(() => {
+      if (playbackTokenRef.current !== token) return;
+      stopPlayback();
+      setPlayback("retry");
+    }, 10_000);
+    return () => clearTimeout(timeout);
+  }, [playback, stopPlayback]);
 
   useEffect(() => {
     const capturedAudio = audioRef.current;
@@ -70,11 +83,13 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
     (token: number) => {
       if (typeof window === "undefined" || !("speechSynthesis" in window)) {
         if (playbackTokenRef.current === token) {
-          setIsPlaying(false);
+          sourceRef.current = null;
+          setPlayback("retry");
         }
         return;
       }
 
+      sourceRef.current = "speech";
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(speechText);
       const bestVoice = pickBestChineseVoice();
@@ -83,25 +98,46 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
       }
       utterance.lang = bestVoice?.lang || "zh-CN";
       utterance.rate = playbackRate;
+      utterance.onstart = () => {
+        if (playbackTokenRef.current !== token) return;
+        setPlayback("playing");
+        setPlayCount((prev) => prev + 1);
+      };
       utterance.onend = () => {
         if (playbackTokenRef.current === token) {
-          setIsPlaying(false);
+          sourceRef.current = null;
+          setPlayback("idle");
         }
       };
       utterance.onerror = () => {
         if (playbackTokenRef.current === token) {
-          setIsPlaying(false);
+          sourceRef.current = null;
+          setPlayback("retry");
         }
       };
-      setIsPlaying(true);
-      setPlayCount((prev) => prev + 1);
+      setPlayback("loading");
       window.speechSynthesis.speak(utterance);
     },
     [playbackRate, speechText],
   );
 
+  function recordingFailed(token: number) {
+    if (token !== playbackTokenRef.current || sourceRef.current !== "recording") return;
+    if (speechSupported) startSpeechFallback(token);
+    else {
+      sourceRef.current = null;
+      setPlayback("retry");
+    }
+  }
+
+  function finishRecording() {
+    if (sourceRef.current !== "recording") return;
+    sourceRef.current = null;
+    setPlayback("idle");
+  }
+
   const handleTogglePlay = () => {
-    if (isPlaying) {
+    if (playback === "playing" || playback === "loading") {
       stopPlayback();
       return;
     }
@@ -111,27 +147,21 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
 
     if (audioUrl && audioRef.current) {
       const audioElement = audioRef.current;
+      sourceRef.current = "recording";
+      if (playback === "retry" || audioElement.error) audioElement.load();
       audioElement.playbackRate = playbackRate;
       audioElement.currentTime = 0;
-      setIsPlaying(true);
+      setPlayback("loading");
 
       const playPromise = audioElement.play();
       if (playPromise && typeof playPromise.then === "function") {
         void playPromise
           .then(() => {
-            if (playbackTokenRef.current !== token) {
-              stopAudioElement(audioElement);
-              return;
-            }
+            // A late resolution belongs to an older attempt on this same element.
+            if (playbackTokenRef.current !== token || sourceRef.current !== "recording") return;
             setPlayCount((prev) => prev + 1);
           })
-          .catch(() => {
-            if (playbackTokenRef.current !== token) return;
-            setIsPlaying(false);
-            if (speechSupported) {
-              startSpeechFallback(token);
-            }
-          });
+          .catch(() => recordingFailed(token));
       } else {
         setPlayCount((prev) => prev + 1);
       }
@@ -150,9 +180,11 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
     <div className="audio-prompt-controls mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-vermilion-200 bg-vermilion-50/70 px-4 py-3">
       {resolvedSrc ? (
         <audio
-          onEnded={() => setIsPlaying(false)}
-          onError={() => setIsPlaying(false)}
-          onPause={() => setIsPlaying(false)}
+          onPlaying={() => { if (sourceRef.current === "recording") setPlayback("playing"); }}
+          onWaiting={() => { if (sourceRef.current === "recording") setPlayback("loading"); }}
+          onEnded={finishRecording}
+          onError={() => recordingFailed(playbackTokenRef.current)}
+          onPause={() => { if (audioRef.current?.paused) finishRecording(); }}
           preload={preload}
           ref={audioRef}
           src={resolvedSrc}
@@ -166,8 +198,8 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
           onClick={handleTogglePlay}
           type="button"
         >
-          {isPlaying ? <Pause size={14} /> : <Play size={14} />}
-          {isPlaying ? "Pause Audio" : label}
+          {playback === "playing" || playback === "loading" ? <Pause size={14} /> : <Play size={14} />}
+          {playback === "loading" ? "Cancel loading" : playback === "retry" ? "Retry audio" : playback === "playing" ? "Pause Audio" : label}
         </button>
         <span className="audio-prompt-count inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-600">
           <Volume2 size={14} />
@@ -175,6 +207,7 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
         </span>
       </div>
 
+      {playback === "retry" && <span role="status" className="text-xs">Audio couldn’t load. Try again.</span>}
       <div className="audio-prompt-speed flex items-center gap-1.5">
         <span className="text-xs font-semibold text-zinc-500">Speed:</span>
         {([0.8, 1] as const).map((rate) => (

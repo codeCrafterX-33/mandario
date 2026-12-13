@@ -1,7 +1,11 @@
 import { findChineseLesson } from './chinese-course';
 import { grammarPractice } from './course-practice';
-import type { ChineseLesson } from './chinese-course-types';
+import { hskTrackIds, isCourseTrackId, type ChineseLesson } from './chinese-course-types';
 import { buildVocabularyQuizOptions } from './vocabulary-quiz';
+
+export function quickReviewTracks(track: unknown) {
+  return isCourseTrackId(track) ? [track] : track === 'hsk' ? [...hskTrackIds] : undefined;
+}
 
 export type DueReviewWord = {
   id: string; hanzi: string; english: string; hskLevel: number; dueAt: string;

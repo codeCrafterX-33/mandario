@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import path from "node:path";
 import esmock from "esmock";
+import { buildPublishedCourseCatalog, bundledCourseCatalog } from "../lib/published-course-catalog";
 
 const root = process.cwd();
 
@@ -12,6 +13,7 @@ async function loadMobileRoute(
     clerkConfigured?: boolean;
     dbConfigured?: boolean;
     hasAccess?: boolean;
+    listeningCatalog?: () => typeof bundledCourseCatalog;
   } = {},
 ) {
   const {
@@ -44,6 +46,11 @@ async function loadMobileRoute(
       mocks,
     ),
     ...mocks,
+    ...(relativePath === "app/api/mobile/listening/route.ts" && {
+      [path.join(root, "lib/published-course-reader.ts")]: {
+        getPublishedCourseCatalog: async () => options.listeningCatalog?.() ?? bundledCourseCatalog,
+      },
+    }),
   });
 }
 
@@ -117,10 +124,12 @@ test("GET /api/mobile/bootstrap returns preview overview when unconfigured", asy
   assert.equal(res.status, 200);
   const body = (await res.json()) as {
     previewMode: boolean;
+    lastLessonSlug: string | null;
     nextAction: { title: string; href: string };
     stats: Record<string, unknown>;
   };
   assert.equal(body.previewMode, true);
+  assert.equal(body.lastLessonSlug, null);
   assert.ok(body.nextAction && typeof body.nextAction.title === "string");
   assert.ok(body.stats && typeof body.stats === "object");
 });
@@ -159,13 +168,14 @@ for (const path of ["courses/[slug]", "revision/[slug]", "listening", "placement
 }
 
 test("authenticated mobile listening provides playable episode and line media with inspectable vocabulary", async () => {
+  let catalog = bundledCourseCatalog;
   const route = await loadMobileRoute("app/api/mobile/listening/route.ts", {
-    clerkConfigured: true, dbConfigured: true, userId: "learner",
+    clerkConfigured: true, dbConfigured: true, userId: "learner", listeningCatalog: () => catalog,
   });
   const res = await route.GET();
   assert.equal(res.status, 200);
   const { episodes } = await res.json() as {
-    episodes: Array<{ id: string; audioUrl: string; contentVersion: string; transcript: Array<{
+    episodes: Array<{ id: string; lessonLabel: string; audioUrl: string; contentVersion: string; transcript: Array<{
       zh: string; audioUrl: string; ruby: Array<{ char: string; pinyin: string | null; tone: number | null }>; tokens: Array<{ text: string; word?: { meaning: string } }>;
     }> }>;
   };
@@ -179,4 +189,14 @@ test("authenticated mobile listening provides playable episode and line media wi
   }
   assert.ok(episode.transcript.some((line) => line.ruby.some(({ pinyin, tone }) => pinyin && tone && tone >= 1 && tone <= 5)));
   assert.ok(episode.transcript.some((line) => line.tokens.some((token) => token.word?.meaning)));
+
+  assert.match(episode.lessonLabel, /^Lesson /);
+  assert.ok(episode.transcript.some((line) => line.tokens.some((token) => token.text === "茶" && token.word)));
+  catalog = buildPublishedCourseCatalog([], ["hsk1-cafe-and-numbers"]);
+  const updated = await (await route.GET()).json() as { episodes: typeof episodes };
+  const withdrawn = updated.episodes.find(({ id }) => id === episode.id);
+  assert.equal(withdrawn?.lessonLabel, "Everyday conversations");
+  assert.equal(withdrawn?.audioUrl, episode.audioUrl);
+  // Common words like 我 are always available. 茶 is provided by this lesson.
+  assert.ok(withdrawn?.transcript.every((line) => line.tokens.every((token) => token.text !== "茶" || !token.word)));
 });

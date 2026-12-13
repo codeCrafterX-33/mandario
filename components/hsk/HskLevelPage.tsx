@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { prismadb } from "@/lib/prismadb";
 import { auth } from "@clerk/nextjs/server";
 import { getExamCardProgress } from "@/lib/exam-card-progress";
+import { isHsk20Paper } from "@/lib/exam-media";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { previewCategories } from "@/lib/preview-data";
 import type { HskExamSummary } from "./HskNovuExperience";
@@ -38,7 +39,11 @@ export async function HskLevelPage({ level }: { level: number }) {
   }));
 
   const hasStudyScene = level >= 1 && level <= 5;
-  const fullExams = cards.filter(exam => exam.examType === ExamType.HSK_MOCK);
+  const papers = cards.filter(exam => exam.examType === ExamType.HSK_MOCK);
+  const archiveOnly = papers.length > 0 && papers.every(paper => isHsk20Paper(paper.slug));
+  const listeningReadingOnly = level >= 3 && papers.length > 0 && papers.every(({ subjects }) =>
+    subjects.length === 2 && subjects.includes("Listening") && subjects.includes("Reading"),
+  );
   const quizzes = cards.filter(exam => exam.examType !== ExamType.HSK_MOCK);
 
   return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}${level === 5 ? " has-calligraphy-header" : ""}`}>
@@ -46,7 +51,7 @@ export async function HskLevelPage({ level }: { level: number }) {
     <header className={`hsk-level-heading${hasStudyScene ? " has-study-scene" : ""}`}>
       {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : level === 4 ? 4 : level === 5 ? 5 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link></> : null}
       <div className="hsk-level-hero-copy">
-        <p className="hsk-level-eyebrow">MANDARIO / EXAM STUDIO / {level}</p>
+        <p className="hsk-level-eyebrow">MANDARIO / {archiveOnly ? "HSK 2.0" : "EXAM STUDIO"} / {level}</p>
         <h1>HSK {level}<span>{tiers[level - 1]}</span></h1>
         {hasStudyScene ? <p className="hsk-level-hero-description">A little practice. A little progress.<br />Find your next Mandarin challenge below.</p> : null}
       </div>
@@ -56,10 +61,10 @@ export async function HskLevelPage({ level }: { level: number }) {
     <div className={`hsk-level-catalog hsk-level-catalog-painted hsk-level-catalog-${level}`}>
       <div className="hsk-level-catalog-painting" aria-hidden="true" />
     <section aria-labelledby="level-exams-title" className="hsk-level-directory">
-      <div className="hsk-level-directory-head"><h2 id="level-exams-title">Full HSK exams <span>({fullExams.length})</span></h2></div>
-      {fullExams.length ? <HskExamCatalog key={level} exams={fullExams.map(exam => ({ ...exam, price: Number(exam.price) }))} /> : (
+      <div className="hsk-level-directory-head"><h2 id="level-exams-title">{listeningReadingOnly ? "Listening and reading practice" : "HSK practice papers"} <span>({papers.length})</span></h2></div>
+      {papers.length ? <HskExamCatalog key={level} exams={papers} /> : (
         <LaoshiMessage>
-          <p>There are no full HSK {level} papers available yet. Try a paper from another level.</p>
+          <p>There are no HSK {level} practice papers available yet. Try a paper from another level.</p>
           <Link className="inline-flex min-h-11 items-center gap-2 font-bold underline underline-offset-4" href="/hsk-exams#partners" prefetch={false}>
             Explore levels <ArrowRight size={16} aria-hidden="true" />
           </Link>

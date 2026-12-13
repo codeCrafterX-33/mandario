@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { resolve } from "node:path";
 import test from "node:test";
 import esmock from "esmock";
+import { createAttemptSync, type AttemptDraft } from "../mobile/src/features/exam/attemptSync";
 
 const questions = ["one", "two"].map((id) => ({
   id, section: "READING", questionText: id, pinyin: null, englishTranslation: null,
@@ -99,6 +100,38 @@ test("two devices: neither navigation nor submission can replay a rejected sheet
     assert.equal(rows[0].status, "IN_PROGRESS");
     assert.equal(rows[0].progressRevision, 1);
   }
+});
+
+test("a reopened device merges only chosen changes against a fresh server revision, never a second race", async () => {
+  const { get, write, rows } = await fixture();
+  const initial = await get();
+  const backups: Array<AttemptDraft | null> = [];
+  const send = async (kind: string, body: AttemptDraft) => {
+    assert.equal(kind, "save");
+    assert.equal("baseSheet" in body, false, "the device baseline must not be sent to the server");
+    return write(body);
+  };
+  const first = createAttemptSync(initial, null, send, draft => backups.push(draft));
+  first.edit({ selectedAnswers: { 2: 1 } });
+  assert.deepEqual(backups.at(-1)?.baseSheet?.selectedAnswers, {});
+  await write({ baseRevision: 0, selectedAnswers: { 1: 0 }, reviewQuestionIds: [1] });
+  assert.equal(await first.flush("save"), "conflict");
+  first.dispose();
+  const original = backups.at(-1)!;
+  const resumed = createAttemptSync(await get(), structuredClone(original), send, draft => backups.push(draft));
+  const changes = resumed.compare(await get())!;
+  assert.deepEqual(changes.map(row => [row.key, row.localOnly]), [["answer:2", true]]);
+  await write({ baseRevision: 1, selectedAnswers: { 1: 1 }, reviewQuestionIds: [1] });
+  assert.equal(await resumed.reconcile(["answer:2"], Date.now()), "conflict");
+  assert.equal(backups.at(-1), original);
+  assert.deepEqual(rows[0].answers, { 1: 1 });
+  assert.equal(await resumed.reconcile(["answer:2"], Date.now()), "ignored");
+  resumed.compare(await get());
+  assert.equal(await resumed.reconcile(["answer:2"], Date.now()), "saved");
+  assert.equal(backups.at(-1), null);
+  assert.equal(rows[0].progressRevision, 3);
+  assert.deepEqual(rows[0].answers, { 1: 1, 2: 1 });
+  assert.deepEqual(rows[0].reviewQuestionIds, [1]);
 });
 
 test("reject unbased legacy writes and invalid revisions without clearing stored work", async () => {

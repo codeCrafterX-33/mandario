@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Mandario",
+    "slug": "mandario",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "mandario",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIApplicationSceneManifest": {
+          "UIApplicationSupportsMultipleScenes": false,
+          "UISceneConfigurations": {
+            "UIWindowSceneSessionRoleApplication": [
+              { "UISceneDelegateClassName": "$(PRODUCT_MODULE_NAME).MandarioSceneDelegate" }
+            ]
+          }
+        },
+        "NSMicrophoneUsageDescription": "Record your voice for Mandarin listening and speaking practice."
+      },
+      "bundleIdentifier": "com.mandario.app"
+    },
+    "android": {
+      "permissions": ["android.permission.RECORD_AUDIO"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#120f0b"
+      },
+      "package": "com.mandario.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#faf7f2",
+          "image": "./assets/mandario-logo.png",
+          "imageWidth": 224,
+          "resizeMode": "contain",
+          "android": { "imageWidth": 180 }
+        }
+      ],
+      "./scripts/withPodMinimum.js",
+      "./scripts/withIosScene.js",
+      "./scripts/withSimulatorKeychain.js",
+      "expo-font",
+      "expo-secure-store",
+      "expo-audio",
+      "expo-video",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

@@ -120,6 +120,7 @@ export async function GET() {
       recentAttempts: attempts.slice(0, 10).map((a) => ({
         id: a.id,
         status: a.status,
+        expiresAt: a.expiresAt.toISOString(),
         score: Number(a.score),
         submittedAt: a.submittedAt ? a.submittedAt.toISOString() : null,
         updatedAt: a.updatedAt.toISOString(),

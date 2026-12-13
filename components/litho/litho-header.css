@@ -22,6 +22,11 @@
   box-sizing: border-box;
 }
 
+/* Leave room for the fixed header when following the menu's goal shortcut. */
+#learning-goal-heading {
+  scroll-margin-top: 7rem;
+}
+
 :where(#main-header) ul {
   list-style: none;
   margin: 0;
@@ -97,98 +102,116 @@
   border: 0;
 }
 
-.litho-dropdown {
+#main-header .litho-dropdown {
   position: absolute;
   top: 100%;
   right: 0;
-  width: max-content;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: max-content;
+  align-items: start;
+  align-content: start;
+  gap: 1.25rem;
+  width: min(35rem, 75vw);
+  max-height: calc(100dvh - 76px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1rem;
+  color: #f5ead9;
+  background: rgba(18, 15, 11, 0.98);
+  border: 1px solid rgba(244, 236, 226, 0.14);
+  border-radius: 0.85rem;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
   opacity: 0;
   visibility: hidden;
 }
 
+/* Signed out: nest the shorter Practice and Account lists alongside Learn. */
 @media (min-width: 1024px) {
-  #main-header .litho-dropdown {
-    width: 260px;
-    min-width: 260px;
-    align-items: stretch;
-    gap: 0.2rem;
-    background: rgba(12, 10, 7, 0.96);
-    border: 1px solid rgba(244, 236, 226, 0.14);
-    border-radius: 0.85rem;
-    padding: 0.85rem;
-    margin-top: 0;
-    max-height: calc(100dvh - 76px);
-    overflow-y: auto;
-    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-  }
-
-  #main-header .litho-dropdown li {
-    width: 100%;
-  }
-
-  #main-header .litho-dropdown li a,
-  #main-header .litho-dropdown li button {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    width: 100%;
-    padding: 0.75rem 1.1rem;
-    border-radius: 0.5rem;
-    font-size: 0.95rem;
-    font-weight: 500;
-    letter-spacing: 0.03em;
-    white-space: nowrap;
-    transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
-  }
-
-  #main-header .litho-dropdown li a:hover,
-  #main-header .litho-dropdown li button:hover {
-    background: rgba(244, 236, 226, 0.09);
-    color: #ffffff;
-    transform: translateX(4px);
+  .litho-menu-group:first-child {
+    grid-row: span 2;
   }
 }
 
-.litho-dropdown li.litho-close {
+.litho-menu-dashboard {
+  grid-column: 1 / -1;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(244, 236, 226, 0.16);
+}
+
+#main-header .litho-menu-heading {
+  margin: 0 0 0.3rem;
+  padding-left: 0.75rem;
+  color: #cbbba5;
+  font: 500 0.72rem/1.5 ui-monospace, monospace;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+}
+
+#main-header .litho-dropdown :is(a, button) {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 0.75rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: transparent;
+  color: inherit;
+  font: 500 0.95rem/1.35 "Montserrat Variable", sans-serif;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+#main-header .litho-menu-dashboard a {
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+
+.litho-menu-dashboard .litho-menu-icon:last-child {
+  margin-left: auto;
+}
+
+.litho-menu-icon {
+  flex-shrink: 0;
+}
+
+#main-header .litho-dropdown :is(a, button):is(:hover, :focus-visible) {
+  background: rgba(244, 236, 226, 0.09);
+}
+
+#main-header .litho-dropdown a[aria-current="page"] {
+  background: #342820;
+  color: #ffae8d;
+}
+
+.litho-dropdown .litho-close {
   display: none;
 }
 
 @media (max-width: 1023px) {
-  .litho-dropdown {
+  #main-header .litho-dropdown {
     position: fixed;
-    top: 64px;
-    left: 0;
-    right: 0;
-    height: calc(100dvh - 64px);
-    overflow-y: auto;
+    inset: 64px 0 0;
     width: 100%;
-    padding-top: 1.5rem;
-    padding-right: 1rem;
+    max-height: none;
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+    border: none;
+    border-radius: 0;
   }
 
-  .litho-dropdown li {
-    transition: padding-right 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  #main-header .litho-dropdown :is(a, button) {
+    min-height: 46px;
+    font-size: 1rem;
   }
 
-  .litho-dropdown li:hover {
-    padding-right: 1rem;
-  }
-
-  .litho-dropdown li a {
+  .litho-dropdown .litho-close {
     display: block;
-    padding: 1rem 0;
-  }
-
-  .litho-dropdown li.litho-close {
-    display: block;
-    margin-top: 2.5rem;
-    text-decoration: underline;
-    cursor: pointer;
+    border-top: 1px solid rgba(244, 236, 226, 0.16);
+    padding-top: 0.6rem;
   }
 }
 
@@ -243,7 +266,18 @@
   height: 40px;
 }
 
-@media (max-width: 767px) {
+@media (min-width: 1024px) and (max-width: 1250px) {
+  .litho-nav-list {
+    gap: 1rem;
+    font-size: 0.925rem;
+  }
+
+  .litho-nav-actions {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 1023px) {
   .litho-primary-link {
     display: none;
   }
@@ -265,6 +299,20 @@
   .litho-logo {
     font-size: 18px;
     letter-spacing: 0.08em;
+  }
+}
+
+@media (max-width: 359px) {
+  #main-header nav {
+    padding-inline: 0.625rem;
+  }
+
+  .litho-logo {
+    font-size: 16px;
+  }
+
+  .litho-account-loading {
+    width: 115px;
   }
 }
 
@@ -297,26 +345,16 @@
   outline-offset: -2px;
 }
 
-#main-header .litho-dropdown button {
-  background: transparent;
-  color: inherit;
-  border: 0;
-  cursor: pointer;
-  font-family: inherit;
-  text-align: left;
-}
-
 #main-header .litho-dropdown button:disabled {
   opacity: 0.6;
   cursor: wait;
 }
 
-.litho-menu-identity {
+.litho-menu-identity,
+.litho-menu-loading {
   display: grid;
-  gap: 0.4rem;
-  padding: 0.65rem 1.1rem 1rem;
-  border-bottom: 1px solid rgba(244, 236, 226, 0.16);
-  margin-bottom: 0.3rem;
+  gap: 0.25rem;
+  padding: 0.55rem 0.75rem;
   font-size: 0.9rem;
   overflow-wrap: anywhere;
   white-space: normal;
@@ -331,38 +369,4 @@
   padding: 0.75rem;
   color: #ffab91;
   font-size: 0.8rem;
-}
-
-@media (max-width: 1023px) {
-  #main-header .litho-dropdown {
-    align-items: flex-end;
-    padding-bottom: 1.5rem;
-  }
-
-  #main-header .litho-dropdown li {
-    max-width: 100%;
-  }
-
-  #main-header .litho-dropdown li a,
-  #main-header .litho-dropdown li button {
-    padding: 0.75rem 0;
-    min-height: 44px;
-    font-size: 1rem;
-  }
-
-  .litho-menu-identity {
-    text-align: right;
-    padding-right: 0;
-  }
-}
-
-#main-header .litho-dropdown li a,
-#main-header .litho-dropdown .litho-menu-logout {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-}
-
-.litho-menu-icon {
-  flex-shrink: 0;
 }

@@ -4,6 +4,7 @@ import { useAuth } from "@clerk/nextjs";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { SelectField } from "@/components/ui/SelectField";
+import { WebScreenSkeleton } from "@/components/ui/WebScreenSkeleton";
 import { NoteReader } from "./NoteReader";
 import { StudyBook } from "./StudyBook";
 import { revisionBookHref } from "@/lib/revision-navigation";
@@ -115,7 +116,7 @@ function Notebook({ notes, lessons, initialLesson, enabled, page, pageCount, tot
   }
   // Keep the original editor mounted so even an in-memory draft survives a
   // session change. Do not render private titles, saved notes or text meanwhile.
-  if (accountState === "loading") return <p role="status">Opening notebook…</p>;
+  if (accountState === "loading") return <WebScreenSkeleton variant={detail ? "reader" : "list"} className="mt-6" label="Opening notebook" />;
   if (accountState === "changed" || blockedWrite) return <section className="mt-6" role="alert">
     <p>Your account changed. Switch back to the account you opened this notebook with.</p>
     {draftStorageError && <p>Keep this tab open to preserve your draft.</p>}

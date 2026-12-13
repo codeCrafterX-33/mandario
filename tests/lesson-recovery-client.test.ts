@@ -65,7 +65,7 @@ async function harness(initialActivity?: string, lesson = chineseLessons[0], sto
   const { LessonStudio } = await esmock.strict(path.join(root, 'components/learn/LessonStudio.tsx'), mock);
   const render = () => { cursor = 0; const tree = LessonStudio({ lesson, userId, initialActivity }); const pending = effects; effects = []; pending.forEach(effect => effect()); return tree; };
   const settle = () => new Promise(resolve => setImmediate(resolve));
-  type MockProps = { children?: React.ReactNode; role?: string; className?: string; onClick?: () => void };
+  type MockProps = { children?: React.ReactNode; role?: string; variant?: string; className?: string; onClick?: () => void };
   const nodes = (tree: React.ReactNode): React.ReactElement<MockProps>[] => Array.isArray(tree)
     ? tree.flatMap(nodes) : React.isValidElement<MockProps>(tree) ? [tree, ...nodes(tree.props.children)] : [];
   const active = (tree: React.ReactNode) => nodes(tree).find(n => n.props.className === 'learn-panel')?.key;
@@ -75,6 +75,27 @@ async function harness(initialActivity?: string, lesson = chineseLessons[0], sto
     restore() { for (const [key, descriptor] of Object.entries(old)) { if (descriptor) Object.defineProperty(globalThis, key, descriptor); else Reflect.deleteProperty(globalThis, key); } },
   };
 }
+
+test('only progress waits; a deep-linked activity and Back are ready before sync and on retry', async () => {
+  const step = chineseLessons[0].steps[1].id;
+  const h = await harness(step);
+  try {
+    const render = () => {
+      const tree = h.render();
+      assert.equal(h.active(tree), `${step}-0`);
+      assert.ok(h.nodes(tree).some(n => n.props.className === 'learn-back'));
+      return h.nodes(tree).some(n => n.props.variant === 'stamp');
+    };
+    assert.equal(render(), true);
+    await h.settle();
+    assert.equal(render(), false); // Offline: reveal device state and retry.
+    h.retry();
+    assert.equal(render(), true);
+    h.resolve({ [h.lesson.slug]: [h.lesson.steps[0].id] });
+    await h.settle();
+    assert.equal(render(), false);
+  } finally { h.restore(); }
+});
 
 test('failed lesson load keeps new stamps account-scoped and retries without moving the learner', async () => {
   const h = await harness();

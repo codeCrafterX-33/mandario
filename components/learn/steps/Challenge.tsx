@@ -8,19 +8,25 @@ import type { ChineseLesson } from "@/lib/chinese-course-types";
 import { gradeLessonAnswer } from "@/lib/chinese-course-exercises";
 import { RubyText } from "./shared";
 
+export type NextLesson = Pick<ChineseLesson, "slug" | "title" | "number">;
+
 export function Challenge({
   lesson,
   nextLesson,
   unitCheckpoint,
-  onPass,
   vocabularyDeckReady,
+  completedSteps,
+  onContinue,
+  onPass,
   onOpenWordPocket,
 }: {
   lesson: ChineseLesson;
-  nextLesson: Pick<ChineseLesson, 'slug' | 'number' | 'title'> | null;
+  nextLesson: NextLesson | null;
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
-  onPass: () => void;
   vocabularyDeckReady: boolean;
+  completedSteps?: readonly string[];
+  onContinue?: (index: number) => void;
+  onPass: () => void;
   onOpenWordPocket?: () => void;
 }) {
   const [index, setIndex] = useState(0);
@@ -31,6 +37,20 @@ export function Challenge({
   const correct = answer !== null && gradeLessonAnswer(question, answer);
 
   if (finished) {
+    const unfinished = completedSteps ? lesson.steps.findIndex(step => !completedSteps.includes(step.id)) : -1;
+    if (unfinished >= 0 && onContinue) {
+      return (
+        <div className="learn-celebrate">
+          <LaoshiMascot size="sm" />
+          <h3>Checkpoint passed!</h3>
+          <p>You earned the checkpoint stamp. Finish the remaining activities to complete this lesson.</p>
+          <button className="learn-action" type="button" onClick={() => onContinue(unfinished)}>
+            Continue: {lesson.steps[unfinished].title} →
+          </button>
+        </div>
+      );
+    }
+
     return (
       <div className="learn-celebrate learn-celebrate-seal">
         <div className="learn-seal-stage" aria-hidden="true">

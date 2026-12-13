@@ -1,4 +1,7 @@
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import type { CourseTrackId } from "@/lib/chinese-course-types";
+import { WebScreenSkeleton } from "@/components/ui/WebScreenSkeleton";
 import { getPublishedCourseCatalog } from "@/lib/published-course-reader";
 import { RevisionLibraryPage, RevisionNotebookShelf } from "@/components/study/RevisionShelf";
 import { requireRevisionAccess, revisionLibraryPath, revisionSeries, revisionTrackPath } from "@/lib/revision-library";
@@ -17,7 +20,6 @@ export default async function RevisionLevel({ params }: Props) {
   const track = series?.tracks.find(track => track.id === level);
   if (!series || !track) notFound();
   await requireRevisionAccess(revisionTrackPath(track.id));
-  const publishedTrack = (await getPublishedCourseCatalog(track.id)).tracks[track.id];
 
   return (
     <RevisionLibraryPage
@@ -26,7 +28,14 @@ export default async function RevisionLevel({ params }: Props) {
       title={track.title}
       description="Choose a lesson notebook to open its revision book."
     >
-      <RevisionNotebookShelf key={track.id} track={publishedTrack} />
+      <Suspense key={track.id} fallback={<WebScreenSkeleton variant="shelf" label="Loading lesson notebooks…" />}>
+        <PublishedNotebooks trackId={track.id} />
+      </Suspense>
     </RevisionLibraryPage>
   );
+}
+
+async function PublishedNotebooks({ trackId }: { trackId: CourseTrackId }) {
+  const { tracks } = await getPublishedCourseCatalog(trackId);
+  return <RevisionNotebookShelf track={tracks[trackId]} />;
 }

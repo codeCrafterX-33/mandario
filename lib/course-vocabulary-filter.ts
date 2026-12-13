@@ -57,7 +57,8 @@ export function filterVocabularyEntries<
 
   const deduped = new Map<string, T>();
   for (const item of items) {
-    if (selectedLevel !== "all" && item.hskLevel !== selectedLevel) continue;
+    // Elementary I shares a stored level with HSK 1, not its syllabus.
+    if (selectedLevel !== "all" && (item.hskLevel !== selectedLevel || item.trackId === "elementary-1")) continue;
     const key = `${item.hskLevel}:${item.hanzi}`;
     const existing = deduped.get(key);
     const preferred = preferEntry?.(item) ?? false;

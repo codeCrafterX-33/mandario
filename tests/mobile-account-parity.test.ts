@@ -65,18 +65,24 @@ test("bootstrap uses web completion counts and resumes the right track and activ
     const summary = await get(track);
     const expected = findCourseResume(rows, allCourseLessons, courseTrackList, track ? [track] : undefined)!;
     assert.equal(summary.stats.completedLessons, summarizeCourseLearningProgress(rows).completedLessons);
+    assert.equal(summary.lastLessonSlug, expected.lastLessonSlug);
     assert.equal(summary.nextAction.href, expected.href);
     assert.equal(summary.nextAction.action, expected.action);
   }
+  assert.equal((await get("hsk")).lastLessonSlug, rows[2].lessonSlug, "a zero-stamp visit still counts");
   rows[0].completedSteps = first.steps.map(step => step.id);
   const after = await get("hsk-2");
   assert.equal(after.stats.completedLessons, 1);
+  assert.equal(after.lastLessonSlug, first.slug);
   assert.equal(after.nextAction.action, "Start next lesson");
   assert.equal(after.nextAction.href, findCourseResume(rows, allCourseLessons, courseTrackList, ["hsk-2"])!.href);
-  assert.equal((await get("hsk-5")).nextAction.href, "/learn/" + courseTracks["hsk-5"].lessons[0].slug);
+  const untouched = await get("hsk-5");
+  assert.equal(untouched.nextAction.href, "/learn/" + courseTracks["hsk-5"].lessons[0].slug);
+  assert.equal(untouched.lastLessonSlug, null);
   due = true;
   const dashboard = await get("hsk-2");
   assert.equal(dashboard.nextAction.href, "/vocabulary?due=1&track=hsk-2");
+  assert.equal(dashboard.lastLessonSlug, first.slug);
   assert.deepEqual(dashboard.courseAction, after.nextAction);
   assert.equal(dashboard.stats.dueWords, 3);
   assert.equal(dashboard.activeExam.attemptId, "active");

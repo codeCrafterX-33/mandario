@@ -1,6 +1,6 @@
 "use server";
 
-import { canEditPaperSection, snapshotPaperConfig, startReadingAfterReview } from "@/lib/hsk-paper";
+import { snapshotPaperConfig, startReadingAfterReview } from "@/lib/hsk-paper";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { auth } from "@clerk/nextjs/server";
 import { ExamAttemptStatus } from "@/generated/prisma/enums";
@@ -12,7 +12,7 @@ import {
 import { getSnapshotQuestions, resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { scoreExamAttempt } from "@/lib/exam-scoring";
 import { finalizeExpiredAttempt } from "@/lib/exam-finalization";
-import { storedQuestionSelect, type ExamQuestion } from "@/lib/exam-questions";
+import { storedQuestionSelect, validateExamAnswers } from "@/lib/exam-questions";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { prismadb } from "@/lib/prismadb";
 
@@ -73,6 +73,12 @@ async function getOwnedAttempt(attemptId: string, userId: string) {
 
 function sanitizeAttemptState(input: AttemptUpdateInput, questionCount: number) {
   if (
+    !Number.isInteger(input.baseRevision) ||
+    input.baseRevision < 0 ||
+    input.baseRevision >= 2_147_483_647 ||
+    !input.selectedAnswers ||
+    typeof input.selectedAnswers !== "object" ||
+    Array.isArray(input.selectedAnswers) ||
     !Number.isFinite(input.currentQuestionIndex) ||
     !Array.isArray(input.reviewQuestionIds)
   ) {
@@ -99,17 +105,6 @@ function sanitizeAttemptState(input: AttemptUpdateInput, questionCount: number) 
   };
 }
 
-function removeInvalidQuestionAnswers(answers: Record<number, number | string>, questions: ExamQuestion[]) {
-  for (const question of questions) {
-    const answer = answers[question.id];
-    if (answer === undefined) continue;
-    const mode = question.presentation?.responseMode;
-    if (mode ? typeof answer !== "string" : typeof answer !== "number" || answer >= question.options.length) {
-      delete answers[question.id];
-    }
-  }
-}
-
 type OwnedAttempt = Awaited<ReturnType<typeof getOwnedAttempt>>;
 
 function prepareAttemptMutation(
@@ -132,22 +127,9 @@ function prepareAttemptMutation(
     throw new Error("This attempt has no listening review period.");
   }
 
-  const previousAnswers = getAttemptAnswers(attempt.answers);
-  const rejectedQuestionIds: number[] = [];
-  if (paper) {
-    // Locked sections retain only previously acknowledged answers. Client timestamps are never trusted.
-    for (const question of questions) {
-      if (!canEditPaperSection(question.section, paper, attempt.startedAt.getTime(), now.getTime())) {
-        if (sanitized.selectedAnswers[question.id] !== previousAnswers[question.id]) rejectedQuestionIds.push(question.id);
-        delete sanitized.selectedAnswers[question.id];
-        if (previousAnswers[question.id] !== undefined) {
-          sanitized.selectedAnswers[question.id] = previousAnswers[question.id];
-        }
-      }
-    }
-  }
-
-  removeInvalidQuestionAnswers(sanitized.selectedAnswers, questions);
+  const rejectedQuestionIds = validateExamAnswers(
+    sanitized.selectedAnswers, getAttemptAnswers(attempt.answers), questions, paper, attempt.startedAt, now,
+  );
   const score = scoreExamAttempt(questions, sanitized.selectedAnswers);
 
   return { sanitized, transition, score, rejectedQuestionIds };

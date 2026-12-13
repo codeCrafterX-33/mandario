@@ -1,5 +1,4 @@
-import { revisionLessonIllustration } from "@/components/study/revision-illustrated-examples";
-import { upperLevelPatternIllustration } from "@/components/study/revision-upper-level-illustrations";
+import { revisionMaterials } from "@/components/study/revision-materials";
 import { getPublishedLessonAndNext } from "@/lib/published-course-reader";
 import { requireMobileUserId, mobileErrorResponse, mobileJson } from "@/lib/mobile-api";
 
@@ -18,8 +17,12 @@ export async function GET(
     if (!lesson) {
       return mobileJson({ error: "Revision sheet not found." }, 404);
     }
-    const illustration = revisionLessonIllustration(slug) ?? upperLevelPatternIllustration(lesson);
-    return mobileJson({ lesson, illustration: illustration ?? null });
+    const { illustration, vocabulary, glossary, grammarIllustrations } = revisionMaterials(lesson);
+    return mobileJson({
+      lesson, illustration: illustration ?? null, grammarIllustrations,
+      supplement: vocabulary.slice(lesson.words.length),
+      glossary: glossary ? Object.fromEntries(glossary) : null,
+    });
   } catch (error) {
     return mobileErrorResponse(error, "Could not load revision sheet.");
   }

@@ -5,6 +5,7 @@ import { useCourseSave } from "./useCourseSave";
 import { useEffect, useRef, useState } from "react";
 import type { CourseTrackId, CourseUnit } from "@/lib/chinese-course-types";
 import type { CourseRoadmapLesson } from "@/lib/course-preview";
+import type { CourseResume } from "@/lib/course-resume";
 import {
   courseProgressStorageKey,
   CourseProgress,
@@ -19,6 +20,7 @@ import {
 } from "@/lib/chinese-tones";
 import { applyCourseWordWrites, type CourseWordWrite } from "@/lib/course-word-outbox";
 import { SavedWordsDeck } from "./SavedWordsDeck";
+import { WebScreenSkeleton } from "@/components/ui/WebScreenSkeleton";
 
 type PhaseFilter = {
   id: string;
@@ -40,6 +42,8 @@ export function CourseRoadmap({
   trackId = "elementary-1",
   initialUnit,
   accountUserId,
+  resume,
+  initialProgress,
   syllabusEyebrow = "30-LESSON ELEMENTARY SYLLABUS",
   syllabusHeading = "Table of Contents · Six Units",
 }: {
@@ -48,6 +52,8 @@ export function CourseRoadmap({
   trackId?: CourseTrackId;
   initialUnit?: number;
   accountUserId: string | null;
+  resume: CourseResume | null;
+  initialProgress: CourseProgress;
   syllabusEyebrow?: string;
   syllabusHeading?: string;
 }) {
@@ -68,9 +74,9 @@ export function CourseRoadmap({
           { id: "all", label: `All ${totalUnitLessons} Lessons` },
         ]
       : ELEMENTARY_PHASE_FILTERS;
-  const [progress, setProgress] = useState<CourseProgress>({});
+  const [progress, setProgress] = useState<CourseProgress>(initialProgress);
   const [savedWords, setSavedWords] = useState<SavedWordEntry[]>([]);
-  const [ready, setReady] = useState(false);
+  const [wordBankState, setWordBankState] = useState<"loading" | "ready" | "unavailable">("loading");
   const defaultPhase =
     initialUnit && phaseFilters.some((f) => f.id === `unit-${initialUnit}`)
       ? `unit-${initialUnit}`
@@ -88,16 +94,19 @@ export function CourseRoadmap({
     removedWhileLoading.current.clear();
     try {
       local = readCourseProgress(localStorage.getItem(courseProgressStorageKey(accountUserId)));
-      setProgress(local);
+      setProgress(mergeCourseProgress(initialProgress, local));
       const localWords = readSavedWords(localStorage.getItem(savedWordsStorageKey(accountUserId)));
-      setSavedWords(applyCourseWordWrites(localWords, wordsBeforeLoad));
+      const cached = applyCourseWordWrites(localWords, wordsBeforeLoad);
+      setSavedWords(cached);
+      if (cached.length) setWordBankState("ready");
     } catch {
-      setProgress({});
+      setProgress(initialProgress);
       setSavedWords([]);
     }
-    setReady(true);
-
-    if (!accountUserId) return;
+    if (!accountUserId) {
+      setWordBankState("ready");
+      return;
+    }
     void fetch("/api/learn/progress")
       .then((res) => (res.ok ? res.json() : null))
       .then(
@@ -109,10 +118,13 @@ export function CourseRoadmap({
             savedWords?: SavedWordEntry[];
           } | null,
         ) => {
-          if (cancelled || !data?.authenticated || data.userId !== accountUserId) return;
+          if (cancelled) return;
+          if (!data?.authenticated || data.userId !== accountUserId) throw new Error("Word bank unavailable");
           const progressKey = courseProgressStorageKey(accountUserId);
           const wordsKey = savedWordsStorageKey(accountUserId);
-          local = readCourseProgress(localStorage.getItem(progressKey));
+          try {
+            local = readCourseProgress(localStorage.getItem(progressKey));
+          } catch { /* The account deck remains usable without browser storage. */ }
           if (data.progress) {
             const merged = mergeCourseProgress(data.progress, local);
             setProgress(merged);
@@ -131,20 +143,25 @@ export function CourseRoadmap({
             ]);
             removedWhileLoading.current.clear();
             setSavedWords(mergedWords);
+            setWordBankState("ready");
             try {
               localStorage.setItem(wordsKey, JSON.stringify(mergedWords));
             } catch {
               // Ignore storage error
             }
+          } else {
+            throw new Error("Word bank unavailable");
           }
         },
       )
-      .catch(() => {});
+      .catch(() => {
+        if (!cancelled) setWordBankState(state => state === "ready" ? state : "unavailable");
+      });
 
     return () => {
       cancelled = true;
     };
-  }, [accountUserId, pendingWords, save]);
+  }, [accountUserId, initialProgress, pendingWords, save]);
 
   const handleRemoveSavedWord = (word: SavedWordEntry) => {
     const write: CourseWordWrite = { type: "word", action: "remove", word };
@@ -168,16 +185,19 @@ export function CourseRoadmap({
     0,
   );
 
-  const resumeLesson =
-    lessons.find((lesson) => {
-      const done = completedLessonSteps(lesson, progress).length;
-      return done > 0 && done < lesson.steps.length;
-    }) ??
-    lessons.find(
-      (lesson) =>
-        completedLessonSteps(lesson, progress).length < lesson.steps.length,
-    ) ??
-    lessons[0];
+  // Only infer a target from device stamps when there's no saved course history.
+  const localLesson = !resume && earnedStamps > 0
+    ? lessons.find(lesson => {
+        const done = completedLessonSteps(lesson, progress).length;
+        return done > 0 && done < lesson.steps.length;
+      }) ?? lessons.find(lesson => completedLessonSteps(lesson, progress).length < lesson.steps.length)
+    : undefined;
+  const trail = resume ?? (localLesson && {
+    href: `/learn/${localLesson.slug}`,
+    action: "Continue lesson",
+    lessonNumber: localLesson.number,
+    lessonTitle: localLesson.title,
+  });
 
   const selectedFilter =
     phaseFilters.find((f) => f.id === activePhase) ?? phaseFilters[0];
@@ -199,7 +219,7 @@ export function CourseRoadmap({
     <>
       {wordStorageError && <p role="alert">Your Word Bank changes aren’t saved yet. Keep this page open.</p>}
       {saveState === "error" && <p role="alert">{wordSaveError || "Your changes could not be saved. Keep this page open."} <button type="button" onClick={retrySave}>Retry saving</button></p>}
-      {ready && earnedStamps > 0 && resumeLesson && (
+      {earnedStamps > 0 && trail && (
         <div className="learn-resume-bar">
           <div>
             <p className="learn-eyebrow">YOUR STUDY TRAIL</p>
@@ -208,8 +228,8 @@ export function CourseRoadmap({
               {lessons.length} {lessons.length === 1 ? "lesson" : "lessons"}
             </strong>
           </div>
-          <Link href={`/learn/${resumeLesson.slug}`} className="learn-action" prefetch={false}>
-            Continue Lesson {resumeLesson.number}: {resumeLesson.title} →
+          <Link href={trail.href} className="learn-action" prefetch={false}>
+            {trail.action} {trail.lessonNumber}: {trail.lessonTitle} →
           </Link>
         </div>
       )}
@@ -241,7 +261,11 @@ export function CourseRoadmap({
       </nav>
       <div id="word-bank" className="scroll-mt-24">
         <Link href="/vocabulary/word-bank" prefetch={false} className="mb-3 inline-flex min-h-11 items-center font-bold underline underline-offset-4">View all saved words →</Link>
-        {ready && (
+        {wordBankState === "loading" ? (
+          <WebScreenSkeleton variant="cards" label="Loading your saved words…" />
+        ) : wordBankState === "unavailable" ? (
+          <p role="alert">Your saved words couldn’t load. Try the full Word Bank above.</p>
+        ) : (
           <SavedWordsDeck
             words={savedWords}
             trackId={trackId}
@@ -299,7 +323,7 @@ export function CourseRoadmap({
               {unit.lessons.map((entry) => {
                 const match = lessons.find((l) => l.slug === entry.slug);
                 const doneCount =
-                  ready && match
+                  match
                     ? completedLessonSteps(match, progress).length
                     : 0;
                 const totalCount = match?.steps.length ?? 0;
@@ -323,9 +347,9 @@ export function CourseRoadmap({
                     <div className="learn-roadmap-status">
                       {entry.status === "ready" ? (
                         <span className="learn-status-ready">
-                          {ready && totalCount > 0 && doneCount === totalCount
+                          {totalCount > 0 && doneCount === totalCount
                             ? "✓ Done"
-                            : ready && doneCount > 0
+                            : doneCount > 0
                               ? `${doneCount}/${totalCount}`
                               : "Play ↗"}
                         </span>

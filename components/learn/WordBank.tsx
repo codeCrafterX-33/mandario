@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { SavedWordsDeck } from "./SavedWordsDeck";
+import { WebScreenSkeleton } from "@/components/ui/WebScreenSkeleton";
 import styles from "./word-bank.module.css";
 import { useCourseSave } from "./useCourseSave";
 import { applyCourseWordWrites } from "@/lib/course-word-outbox";
@@ -31,7 +32,8 @@ export function WordBank({ initialWords, userId }: { initialWords: SavedWordEntr
   return <>
     {wordStorageError && <p role="alert">Your Word Bank changes aren’t saved yet. Keep this page open.</p>}
     {saveState === "error" && <p role="alert">{wordSaveError || "Your changes could not be saved. Keep this page open."} <button type="button" onClick={retrySave}>Retry saving</button></p>}
-    {ready ? <div className={styles.book}><SavedWordsDeck words={words} trackId="elementary-1" onRemove={remove} /></div> : <p role="status">Loading your word bank…</p>}
+    {ready ? <div className={styles.book}><SavedWordsDeck words={words} trackId="elementary-1" onRemove={remove} /></div>
+      : <WebScreenSkeleton variant="cards" label="Loading your word bank…" />}
     {ready && words.length === 0 && <Link href="/vocabulary" className="mt-4 inline-flex min-h-11 items-center font-bold underline underline-offset-4">Find words to save →</Link>}
   </>;
 }

@@ -1,11 +1,12 @@
 import { courseTrackList } from "@/lib/chinese-course";
 import {
   buildCourseVocabularyEntries,
-  filterVocabularyEntries,
   getCourseLessonDecks,
   getCourseVocabularyGlosses,
   parseVocabularyQuery,
 } from "@/lib/course-vocabulary";
+import { hskTrackIds } from "@/lib/chinese-course-types";
+import { selectVocabularyStudyDeck } from "@/lib/vocabulary-study-view";
 import { isDatabaseConfigured } from "@/lib/env-flags";
 import {
   getOptionalMobileUserId,
@@ -27,21 +28,37 @@ export async function GET(request: Request) {
       due: url.searchParams.get("due") ?? undefined,
     };
     const dueOnly = params.due === "1";
+    const savedOnly = url.searchParams.get("saved") === "1";
+    const newOnly = url.searchParams.get("new") === "1";
+    const history = !dueOnly && url.searchParams.get("history") === "1";
+    const bankOnly = url.searchParams.get("bank") === "1";
     const { level, track, lesson } = parseVocabularyQuery(params);
     const activeTrack = track ?? (lesson ? "hsk-1" : undefined);
 
     const userId = await getOptionalMobileUserId();
+    if (bankOnly) {
+      const savedWords = userId ? await prismadb.savedCourseWord.findMany({
+        where: { userId }, orderBy: { createdAt: "desc" },
+        select: { hanzi: true, pinyin: true, meaning: true },
+      }) : [];
+      return mobileJson({ items: [], savedWords, decks: [], previewMode: !userId });
+    }
     const dbEnabled = isDatabaseConfigured();
 
     const [dbItems, progressRows, savedWordRows] = dbEnabled
       ? await Promise.all([
           prismadb.vocabularyItem.findMany({
-            where: { archivedAt: null, ...(level && !activeTrack && { hskLevel: level }) },
+            where: {
+              ...(history ? { progress: { some: { userId: userId ?? "" } } } : { archivedAt: null }),
+              ...(activeTrack ? { trackId: activeTrack } : level ? { hskLevel: level } : {}),
+              ...(lesson && { lessonNumber: lesson }),
+            },
             orderBy: [
               { hskLevel: "asc" },
               { lessonNumber: "asc" },
               { orderIndex: "asc" },
               { createdAt: "asc" },
+              { id: "asc" },
             ],
           }),
           userId
@@ -56,7 +73,7 @@ export async function GET(request: Request) {
                 },
               })
             : Promise.resolve([]),
-          userId
+          userId && !history
             ? prismadb.savedCourseWord.findMany({
                 where: { userId },
                 orderBy: { createdAt: "desc" },
@@ -99,6 +116,8 @@ export async function GET(request: Request) {
           exampleEnglish: item.exampleEnglish,
           audioUrl: item.audioUrl,
           trackId: item.trackId,
+          orderIndex: item.orderIndex,
+          ...(history && { archived: !!item.archivedAt }),
           lessonNumber: item.lessonNumber,
           lessonSlug: item.lessonSlug,
           lessonTitle:
@@ -108,33 +127,38 @@ export async function GET(request: Request) {
               : null,
           progress: progressMap.get(item.id) ?? null,
         }))
-      : buildCourseVocabularyEntries().map((item) => ({
+      : buildCourseVocabularyEntries(activeTrack, lesson).map((item) => ({
           ...item,
           progress: progressMap.get(item.id) ?? null,
         }));
 
     const now = Date.now();
-    const scopedItems = rawItems.filter((item) => {
-      if (level && item.hskLevel !== level) return false;
-      if (activeTrack && item.trackId !== activeTrack) return false;
-      if (lesson && item.lessonNumber !== lesson) return false;
-      if (dueOnly) {
-        const nextReview = item.progress?.nextReviewAt
-          ? Date.parse(item.progress.nextReviewAt)
-          : null;
-        if (nextReview === null || nextReview > now) return false;
-      }
-      return true;
-    });
-
-    const items = level && !activeTrack && !dueOnly
-      ? filterVocabularyEntries(scopedItems, { selectedLevel: level, selectedTrack: "all", selectedLesson: "all", query: "" })
-      : scopedItems.filter(item => !level || activeTrack || item.trackId !== "elementary-1");
+    const state = {
+      mastery: Object.fromEntries(progressRows.map(p => [p.vocabularyId, p.masteryLevel])),
+      dueIds: new Set(progressRows.filter(p => p.nextReviewAt && p.nextReviewAt.getTime() <= now).map(p => p.vocabularyId)),
+      savedWords: new Set(savedWordRows.map(w => w.hanzi)),
+    };
+    // History is a ledger of lesson IDs (including retired words), not a
+    // deduplicated deck. Never use its archived cards as fresh review prompts.
+    const items = history
+      ? rawItems.filter(item => item.progress && (activeTrack ? item.trackId === activeTrack : !level || item.hskLevel === level)
+        && (!lesson || item.lessonNumber === lesson))
+      : selectVocabularyStudyDeck(
+          savedOnly ? rawItems.filter(item => state.savedWords.has(item.hanzi)) : rawItems,
+          {
+            selectedLevel: activeTrack ? "all" : level ?? "all",
+            selectedTrack: activeTrack ?? "all",
+            selectedLesson: lesson ?? "all",
+            query: "",
+          },
+          dueOnly ? "due" : savedOnly ? "saved" : newOnly ? "new" : "all",
+          state,
+        );
 
     return mobileJson({
       items,
       savedWords: savedWordRows,
-      decks: getCourseLessonDecks(activeTrack ?? "hsk-1"),
+      decks: getCourseLessonDecks(activeTrack ?? hskTrackIds[(level ?? 1) - 1]),
       previewMode: !userId || !dbEnabled,
     });
   } catch (error) {

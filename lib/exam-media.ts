@@ -17,6 +17,11 @@ export function registeredExamRecordings() {
   return Array.from(paperDirectories, ([slug, directory]) => ({ slug, directory }));
 }
 
+// Only the registered archive is known to follow the HSK 2.0 format.
+export function isHsk20Paper(slug: string, code?: string) {
+  const registered = paperDirectories.get(slug);
+  return registered !== undefined && (code === undefined || registered === code.toLowerCase());
+}
 
 export function resolveExamMedia(slug: string, file: string) {
   const directory = paperDirectories.get(slug);
@@ -27,8 +32,4 @@ export function resolveExamMedia(slug: string, file: string) {
     isReading: file.startsWith("reading-") || file.startsWith("r36-") || Boolean(questionNumber && Number(questionNumber[1]) >= (slug.startsWith("hsk-1-") ? 21 : 36)),
     isWriting: file.startsWith("writing-"),
   };
-}
-export function isHsk20Paper(slug: string, code?: string) {
-  const registered = paperDirectories.get(slug);
-  return registered !== undefined && (code === undefined || registered === code.toLowerCase());
 }

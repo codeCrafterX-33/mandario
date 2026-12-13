@@ -105,16 +105,27 @@ test("a lost save acknowledgement reconciles in the open tab; two-device differe
     let tree:React.ReactNode;
     function render(){let guard=0;while(dirty){assert.ok(guard++<12,"render settled");dirty=false;cursor=0;tree=ExamEngine({initialAttempt:input,slug:"test",title:"Test",categoryTitle:"Test",durationSeconds:120,questions,showDeveloperReset:false,allowPinyinToggle:false});const queue=effects;effects=[];queue.forEach(fn=>fn());}return tree;}
     async function settle(){ await new Promise(r=>setImmediate(r)); render(); }
+    async function chooseAnswer(value: number) {
+      const radio = nodes(render()).find(node => {
+        const props = node.props as { type?: string; value?: number };
+        return node.type === "input" && props.type === "radio" && props.value === value;
+      });
+      assert.ok(radio, "missing answer " + value);
+      const props = radio.props as { disabled: boolean; onChange(): void };
+      assert.equal(props.disabled, false);
+      props.onChange();
+      await settle();
+    }
     async function click(label:string){const button=nodes(render()).find(n=>n.type==="button" && textOf(n.props.children)===label);assert.ok(button?.props.onClick,"missing "+label);await button.props.onClick();await settle();}
     async function fireAutosave(){const work=[...timers.values()];timers.clear();work.forEach(fn=>fn());await settle();}
-    await click("A");await fireAutosave();
+    await chooseAnswer(0);await fireAutosave();
     assert.equal(revision,1);assert.match(textOf(render()),/Retry saving answers/);
     await click("Retry saving answers");
     assert.deepEqual(received,[0,0]);assert.doesNotMatch(textOf(render()),/Compare the answers|Retry saving answers/);
     assert.deepEqual(answers,{1:0});
     // A second device changes the same answer and answers another question.
     answers[1]=2;answers[2]=1;revision++;
-    await click("B");await fireAutosave();
+    await chooseAnswer(1);await fireAutosave();
     assert.match(textOf(render()),/Compare the answers/);
     assert.deepEqual(answers,{1:2,2:1});
     const checkbox=nodes(render()).find(n=>n.type==="input" && (n.props as {type?:string}).type==="checkbox");

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
-import type { RevisionSection } from "./revision-content";
+import type { RevisionSection } from "./revision-sections";
 import { paginateRevisionBlocks, type RevisionPage } from "@/lib/revision-pagination";
 import { BookReader } from "./StudyBook";
 import { pageOffsets } from "@/lib/book-spread";
@@ -23,7 +23,12 @@ function RevisionHeading({ label, title }: { label: string; title: string }) {
   </header>;
 }
 
-export function RevisionBook({ lessonSlug, title, label, sections }: { lessonSlug: string; title: string; label: string; sections: RevisionSection[] }) {
+export function RevisionBook({ lessonSlug, title, label, sections, bookmarkStore, onReadingChange, keepBookmarkInReadingMode }: {
+  lessonSlug: string; title: string; label: string; sections: RevisionSection[];
+  onReadingChange?: (active: boolean) => void;
+  keepBookmarkInReadingMode?: boolean;
+  bookmarkStore?: Parameters<typeof useBookNavigation>[2];
+}) {
   const measureRef = useRef<HTMLDivElement>(null);
   const [{ pages, capacities }, setLayout] = useState<{ pages: RevisionPage[]; capacities: number[] }>({ pages: [], capacities: [] });
   const offsets = useMemo(() => {
@@ -31,7 +36,7 @@ export function RevisionBook({ lessonSlug, title, label, sections }: { lessonSlu
     return pages.map(({ section, start, continuation }) =>
       starts[section] + start + (continuation ? continuation.column / continuation.count : 0));
   }, [pages, sections]);
-  const book = useBookNavigation(offsets, `revision:${lessonSlug}`);
+  const book = useBookNavigation(offsets, `revision:${lessonSlug}`, bookmarkStore);
   useEffect(() => {
     const measure = measureRef.current;
     if (!measure) return;
@@ -83,7 +88,7 @@ export function RevisionBook({ lessonSlug, title, label, sections }: { lessonSlu
       </div>
     </div>;
   }
-  return <BookReader book={book} title={title} pageCount={pages.length}
+  return <BookReader keepBookmarkInReadingMode={keepBookmarkInReadingMode} onReadingChange={onReadingChange} book={book} title={title} pageCount={pages.length}
       toolbar={<fieldset disabled={book.busy || !pages.length} className="relative z-20 min-w-0 w-full sm:w-72 disabled:opacity-50 [--select-accent:#175a67] [--select-active-bg:#e3efeb]">
         <SelectField
           label="Contents"

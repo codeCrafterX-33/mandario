@@ -1,4 +1,6 @@
 import { getPublishedCourseCatalog } from "@/lib/published-course-reader";
+import { bundledCourseCatalog } from "@/lib/published-course-catalog";
+import { mobileRoadmap } from "@/lib/mobile-course-roadmap";
 import { isDatabaseConfigured } from "@/lib/env-flags";
 import {
   getOptionalMobileUserId,
@@ -45,6 +47,9 @@ export async function GET() {
       chineseTitle: track.chineseTitle,
       subtitle: track.subtitle,
       lessonCount: track.lessons.length,
+      // Native ships a compact copy for the original editions. A published
+      // change or withdrawal must take priority over that bundled metadata.
+      ...(track !== bundledCourseCatalog.tracks[track.id] && { roadmap: mobileRoadmap(track) }),
       totalLessons: track.units.reduce((count, unit) => count + unit.lessons.length, 0),
       units: track.units.map((u) => ({
         number: u.number,

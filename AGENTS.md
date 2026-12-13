@@ -10,6 +10,15 @@ Comprehensive Mandarin Chinese & HSK (1–6) exam preparation platform built wit
   - `npm run typecheck`
   - `npm test` (`node --import tsx --test tests/*.test.ts`)
 - **Build**: `npm run build` (`prisma generate && next build`); `npm run verify` adds lint, tests, Prisma schema validation, and type checking. `deploy:build` never runs migrations.
+- **Mobile (`mobile/`)**:
+  - Dev: `cd mobile && npx expo start` (requires `npm run dev` running in repo root; configure `mobile/.env.local` from `mobile/.env.example`)
+  - Verify: `npm --prefix mobile run typecheck` and `npm --prefix mobile test`
+
+## Mobile App (`mobile/`)
+- **Stack & Isolation**: React Native (**Expo + Expo Router**, TypeScript) for iOS & Android inside `mobile/`. Isolated from root Next.js builds (`mobile/**` is ignored in `eslint.config.mjs` and excluded from root `tsconfig.json`).
+- **Backend Mobile API (`app/api/mobile/*`)**: Thin JSON endpoints backed by `lib/mobile-api.ts` and existing `lib/*` domain logic (`bootstrap`, `courses`, `courses/[slug]`, `vocabulary`, `quizzes`, `exams`, `exams/[slug]`, `exams/[slug]/start`, `attempts/[attemptId]`, `results/[attemptId]`, `listening`, `characters`, `quick-review`, `placement`, `revision`, `revision/[slug]`, `profile`, `profile/goal`, `profile/review`, `profile/review/retry`, `study-notes`), alongside existing `/api/learn/*`, `/api/vocabulary/progress`, `/api/study-notes`, and `/api/exam-media/*`. Private routes are protected in `middleware.ts` with Clerk Bearer JWT auth; catalog routes keep preview-mode fallbacks.
+- **1:1 Web Design Worlds (`mobile/src/theme/tokens.ts`)**: Mirrors all three web surfaces — **LITHO Dark** (`#120f0b` + dot-grain) on Home, **NOVU Stone** (`#e9e6e1` + `mandario-hsk-orbit.mp4`) on HSK Exams, and **Paper & Ink** (`#faf7f2`, vermilion `#c83e2b`, jade `#24826b`, `Instrument Serif`, `JetBrains Mono`, painted backdrops, `LaoshiMessage`) on Learn, Vocabulary, Character Lab, Listening, Quizzes, Results, and Profile.
+- **Key Mobile Modules**: `mobile/app/` (26 screens across 5 adaptive tabs + studios), `mobile/src/auth/AuthProvider.tsx` (`@clerk/clerk-expo` + `expo-secure-store` with Preview Mode fallback), `mobile/src/api/client.ts`, `mobile/src/audio/useMandarioAudio.ts` (`expo-audio` + `zh-CN` `expo-speech` fallback), `mobile/src/features/learn/LessonStepView.tsx`, `mobile/src/features/exam/attemptRecovery.ts`, and `mobile/src/features/characters/StrokeCanvas.tsx`.
 
 ## Architecture & Key Routes
 - **Root Layout & Chrome**: `app/layout.tsx` configures `Instrument_Serif`, `JetBrains_Mono`, and `ClerkProvider` (conditionally enabled via `isClerkConfigured()` in `lib/env-flags.ts`, so local preview works without Clerk keys).

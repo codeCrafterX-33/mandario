@@ -6,7 +6,7 @@ import {
   requireMobileUserId,
 } from "@/lib/mobile-api";
 import { prismadb } from "@/lib/prismadb";
-import { quickReviewItems, recentReviewLesson } from "@/lib/quick-review";
+import { quickReviewItems, quickReviewTracks, recentReviewLesson } from "@/lib/quick-review";
 import {
   assertSameOrigin,
   readBoundedJson,
@@ -17,44 +17,36 @@ import { recordVocabularyProgressAtomic } from "@/lib/vocabulary-progress";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-export async function GET() {
+export async function GET(request: Request) {
   try {
     const userId = await requireMobileUserId();
     const now = new Date();
-    const [catalog, progressRows, dueRows] = await Promise.all([
-      getPublishedCourseCatalog(),
+    const tracks = quickReviewTracks(new URL(request.url).searchParams.get("track"));
+    const catalog = await getPublishedCourseCatalog(tracks?.length === 1 ? tracks[0] : undefined);
+    const scopedLessons = catalog.lessons.filter(lesson => !tracks || tracks.includes(lesson.trackId ?? "elementary-1"));
+    const [progressRows, dueRows] = await Promise.all([
       prismadb.courseLessonProgress.findMany({
-        where: { userId },
-        orderBy: { updatedAt: "desc" },
+        where: { userId, lessonSlug: { in: scopedLessons.map(lesson => lesson.slug) } },
+        orderBy: [{ updatedAt: "desc" }, { lessonSlug: "asc" }],
         select: { lessonSlug: true, completedSteps: true },
       }),
       prismadb.vocabularyProgress.findMany({
-        where: { userId, nextReviewAt: { lte: now }, vocabulary: { archivedAt: null } },
-        orderBy: { nextReviewAt: "asc" },
-        take: 10,
-        select: {
-          vocabularyId: true,
-          nextReviewAt: true,
-          vocabulary: {
-            select: { hanzi: true, english: true, hskLevel: true },
-          },
-        },
+        where: { userId, nextReviewAt: { lte: now }, vocabulary: {
+          archivedAt: null, ...(tracks && { trackId: { in: tracks } }),
+        } },
+        orderBy: [{ nextReviewAt: "asc" }, { vocabularyId: "asc" }],
+        take: 3,
+        select: { nextReviewAt: true, vocabulary: {
+          select: { id: true, hanzi: true, english: true, hskLevel: true, lessonSlug: true },
+        } },
       }),
     ]);
-
     const glosses = getCourseVocabularyGlosses();
-    const due = dueRows
-      .filter((r) => r.nextReviewAt !== null)
-      .map((r) => ({
-        id: r.vocabularyId,
-        hanzi: r.vocabulary.hanzi,
-        english: glosses.get(r.vocabularyId) ?? r.vocabulary.english,
-        hskLevel: r.vocabulary.hskLevel,
-        dueAt: r.nextReviewAt!.toISOString(),
-      }));
-
-    const lesson =
-      recentReviewLesson(progressRows, catalog.findLesson) ?? catalog.lessons[0];
+    const due = dueRows.flatMap(({ vocabulary, nextReviewAt }) => nextReviewAt ? [{
+      ...vocabulary, english: glosses.get(vocabulary.id) ?? vocabulary.english, dueAt: nextReviewAt.toISOString(),
+    }] : []);
+    const lesson = recentReviewLesson(progressRows, catalog.findLesson) ??
+      scopedLessons.find(item => item.slug === due[0]?.lessonSlug) ?? scopedLessons[0];
     if (!lesson) {
       return mobileJson({ items: [], lessonSlug: null });
     }
@@ -113,7 +105,7 @@ export async function POST(request: Request) {
 
     const saved = await prismadb.$transaction(async (tx) => {
       const claimed = await tx.vocabularyProgress.updateMany({
-        where: { userId, vocabularyId: body.id as string, nextReviewAt: due },
+        where: { userId, vocabularyId: body.id as string, nextReviewAt: due, vocabulary: { archivedAt: null } },
         data: { nextReviewAt: null },
       });
       if (!claimed.count) return false;

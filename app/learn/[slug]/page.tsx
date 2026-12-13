@@ -42,7 +42,7 @@ export default async function LessonPage({
   const unitCheckpoint = checkpoint ? { slug: checkpoint.slug, unitNumber: checkpoint.unitNumber } : null;
   return (
     <div className="learn-page">
-      <LessonStudio key={`${userId}:${lesson.slug}:${activity ?? ""}`} userId={userId} lesson={lesson} nextLesson={nextLesson} vocabularyDeckReady={vocabularyDeckReady} hasCharacterLabSet={hasCharacterLabSet} unitCheckpoint={unitCheckpoint} initialActivity={activity} />
+      <LessonStudio key={`${userId}:${lesson.slug}:${activity ?? ""}`} userId={userId} lesson={lesson} nextLesson={nextLesson ?? null} vocabularyDeckReady={vocabularyDeckReady} hasCharacterLabSet={hasCharacterLabSet} unitCheckpoint={unitCheckpoint} initialActivity={activity} />
     </div>
   );
 }

@@ -14,6 +14,8 @@ type ReaderProps = {
   coverLabel?: string;
   pagerLabel: string;
   toolbar?: ReactNode;
+  onReadingChange?: (active: boolean) => void;
+  keepBookmarkInReadingMode?: boolean;
   pageCount: number;
   measure: ReactNode;
   renderPage: (index: number) => ReactNode;
@@ -23,7 +25,7 @@ export function StudyBook({ children }: { children: ReactNode }) {
   return <div className={styles.book}><div className={styles.page}>{children}</div></div>;
 }
 
-export function BookReader({ book, title, coverLabel = "Study notebook", pagerLabel, pageCount, measure, renderPage, toolbar }: ReaderProps) {
+export function BookReader({ book, title, coverLabel = "Study notebook", pagerLabel, pageCount, measure, renderPage, toolbar, onReadingChange, keepBookmarkInReadingMode = false }: ReaderProps) {
   const { opened, closing, turn, spread } = book;
   const closed = !opened;
   const readerRef = useRef<HTMLDivElement>(null);
@@ -155,7 +157,7 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
     className={animation.readingDialog}
     role={reading ? undefined : "presentation"}
     aria-label={reading ? title : undefined}
-    onClose={() => setReading(false)}
+    onClose={() => { setReading(false); onReadingChange?.(false); }}
     onKeyDown={event => {
       if (!reading || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       if ((event.target as HTMLElement).closest('[role="combobox"]')) return;
@@ -190,6 +192,7 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
       {toolbar ? <button type="button" ref={readingButtonRef} disabled={book.busy || !pageCount} onClick={() => {
         dialogRef.current?.showModal();
         setReading(true);
+        onReadingChange?.(true);
       }} className="min-h-11 rounded-lg border border-vermilion-600 bg-vermilion-600 px-2 text-xs font-bold text-white hover:border-vermilion-700 hover:bg-vermilion-700 disabled:opacity-50 sm:px-3 sm:text-sm">
         Reading mode
       </button> : <button type="button" aria-pressed={expanded} onClick={() => setExpanded(value => !value)} className="min-h-11 rounded-lg border border-[#cdbfa9] bg-[#fffaf0] px-2 text-xs font-bold text-emerald-950 sm:px-3 sm:text-sm">
@@ -198,7 +201,7 @@ export function BookReader({ book, title, coverLabel = "Study notebook", pagerLa
       </div>
     </div>}
     <div ref={book.swipeSurface} {...book.swipeHandlers} className={`${styles.book} ${animation.readerBook} ${closed ? animation.closed : `${animation.opening} ${animation.spread} ${closing ? animation.closing : ""}`}`}>
-      {opened && !reading && pageCount > 0 && <button type="button" aria-label="Bookmark this page" aria-pressed={book.bookmarked} title={book.bookmarked ? "Remove bookmark" : "Bookmark this page"} disabled={book.busy} onClick={book.toggleBookmark} className={animation.bookmark} />}
+      {opened && (!reading || keepBookmarkInReadingMode) && pageCount > 0 && <button type="button" aria-label="Bookmark this page" aria-pressed={book.bookmarked} title={book.bookmarked ? "Remove bookmark" : "Bookmark this page"} disabled={book.busy} onClick={book.toggleBookmark} className={animation.bookmark} />}
       {opened && <>
         <div aria-hidden="true" className={animation.leftStack} data-turned-pages={turned}>{Array.from({ length: leftCount }, (_, index) => <span key={index} style={{ transform: `translate(${-2 * (index + 1)}px, ${index + 1}px)` }} />)}</div>
         <div aria-hidden="true" className={animation.rightStack}>{Array.from({ length: rightCount }, (_, index) => <span key={index} style={{ transform: `translate(${2 * (index + 1)}px, ${index + 1}px)` }} />)}</div>

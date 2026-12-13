@@ -1,4 +1,6 @@
 import { getPublishedLessonAndNext } from "@/lib/published-course-reader";
+import { getHskUnitCheckpointForLesson } from "@/lib/hsk-unit-checkpoints";
+import { characterLabLessonIds } from "@/lib/published-character-lab";
 import {
   requireMobileUserId,
   mobileErrorResponse,
@@ -34,8 +36,12 @@ export async function GET(
       }),
     ]);
 
+    const checkpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
     return mobileJson({
       lesson,
+      vocabularyDeckReady: publication.vocabularyDeckReady,
+      hasCharacterLabSet: characterLabLessonIds(lesson, publication.isPublished).length > 0,
+      unitCheckpoint: checkpoint ? { slug: checkpoint.slug, unitNumber: checkpoint.unitNumber } : null,
       nextLessonSlug: publication.nextLesson?.slug ?? null,
       completedSteps: row?.completedSteps ?? [],
       savedWords: saved,

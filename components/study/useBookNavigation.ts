@@ -14,17 +14,21 @@ function subscribeLayout(update: () => void) {
 type Phase = "closed" | "opening" | "open" | "turning" | "closing";
 
 /** The same opening, closing and gesture rules serve notes and lesson revision. */
-export function useBookNavigation(offsets: number[], bookmarkKey: string) {
+export function useBookNavigation(
+  offsets: number[],
+  bookmarkKey: string,
+  bookmarkStore?: Pick<Storage, "getItem" | "setItem" | "removeItem">,
+) {
   const [phase, setPhase] = useState<Phase>("closed");
   const storageKey = `mandario:book-bookmark:${bookmarkKey}`;
   const [bookmark, setBookmark] = useState<number | null>(null);
   useEffect(() => {
     try {
-      const saved = localStorage.getItem(storageKey);
+      const saved = (bookmarkStore ?? localStorage).getItem(storageKey);
       const value = saved === null ? NaN : Number(saved);
-      setBookmark(Number.isSafeInteger(value) && value >= 0 ? value : null);
+      setBookmark(Number.isFinite(value) && value >= 0 && value <= Number.MAX_SAFE_INTEGER ? value : null);
     } catch { setBookmark(null); }
-  }, [storageKey]);
+  }, [storageKey, bookmarkStore]);
   const [anchor, setAnchor] = useState(0);
   const wide = useSyncExternalStore(subscribeLayout, () => window.matchMedia(wideQuery).matches, () => false);
   const pageCount = offsets.length;
@@ -62,8 +66,9 @@ export function useBookNavigation(offsets: number[], bookmarkKey: string) {
     const value = bookmarked ? null : offsets[current];
     if (value === undefined) return;
     try {
-      if (value === null) localStorage.removeItem(storageKey);
-      else localStorage.setItem(storageKey, String(value));
+      const storage = bookmarkStore ?? localStorage;
+      if (value === null) storage.removeItem(storageKey);
+      else storage.setItem(storageKey, String(value));
     } catch { return; }
     setBookmark(value);
   }

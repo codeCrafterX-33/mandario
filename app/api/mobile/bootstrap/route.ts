@@ -55,6 +55,7 @@ export async function GET(request: Request) {
           savedWordsCount: 0,
           completedLessons: 0,
         },
+        lastLessonSlug: null,
         nextAction: defaultNextAction,
       });
     }
@@ -141,6 +142,7 @@ export async function GET(request: Request) {
               : null,
           }
         : null,
+      lastLessonSlug: resume?.lastLessonSlug ?? null,
       courseAction: chooseStudyAction({ lesson, listening: null, vocabulary: null, firstLesson: defaultNextAction }),
       activeExam: active && accessGranted ? {
         attemptId: active.id, slug: active.exam.slug, title: active.exam.title,

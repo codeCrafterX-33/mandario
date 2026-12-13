@@ -85,7 +85,7 @@ test('an unconfirmed listening completion survives another-attempt clicks until 
   try {
     for(const canSave of [true,false]) {
       const h=harness(), {ListeningPractice}=await esmock.strict(path.join(root,'app/learn/hsk/listening/practice.tsx'),{
-        react:h.hooks,[path.join(root,'components/ui/SelectField.tsx')]:{SelectField:()=>null},[path.join(root,'components/mascot/LaoshiMessage.tsx')]:{LaoshiMessage:()=>null},[path.join(root,'app/learn/hsk/listening/transcript.tsx')]:{TranscriptLine:()=>null,WordInspector:()=>null},[path.join(root,'app/learn/hsk/listening/speaking-studio.tsx')]:{SpeakingStudio:()=>null},[path.join(root,'components/mascot/laoshi-toast-bus.ts')]:{showLaoshiToast(){}},
+        react:{...h.hooks, lazy:React.lazy, Suspense:React.Suspense},[path.join(root,'components/ui/SelectField.tsx')]:{SelectField:()=>null},[path.join(root,'components/mascot/LaoshiMessage.tsx')]:{LaoshiMessage:()=>null},[path.join(root,'app/learn/hsk/listening/transcript.tsx')]:{TranscriptLine:()=>null,WordInspector:()=>null},[path.join(root,'app/learn/hsk/listening/speaking-studio.tsx')]:{SpeakingStudio:()=>null},[path.join(root,'components/mascot/laoshi-toast-bus.ts')]:{showLaoshiToast(){}},
       });
       const props={episode,initialAttempt:{id:'11111111-1111-4111-8111-111111111111', firstAnswers:episode.questions.map(q=>q.answer), nextQuestion:episode.questions.length, measurementVersion:1,independentScore:1,listeningMeta:null,assistanceMeta:null,speakingMeta:null},canSave,contentVersion,words:[],previouslyPractised:false,recoveryScope:canSave?'a':'guest',audioUrl:'audio',lineAudioUrls:[]};
       function button(label:string) {return nodes(h.render(()=>ListeningPractice(props))).find(n=>n.type==='button' && textOf(n.props.children)===label);}
