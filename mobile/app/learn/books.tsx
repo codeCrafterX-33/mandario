@@ -31,6 +31,10 @@ export default function CourseBooksScreen() {
   if (!isLessonTrack(track)) return <Redirect href="/(tabs)/learn" />;
   const hsk = track !== "elementary-1";
   const parent = bookshelfParent(track);
+  const preferredSlug = resume?.slug ?? lastStudied?.slug;
+  const reviewUnit = unit ? page?.lessons.filter(lesson => String(lesson.unitNumber) === unit) : undefined;
+  const initialSlug = reviewUnit?.length && !reviewUnit.some(lesson => lesson.slug === preferredSlug)
+    ? reviewUnit[0].slug : preferredSlug;
   const fromParent = previous.label === (hsk ? "HSK Levels" : "Learn Chinese");
   function openLesson(slug: string) {
     const activity = resume?.slug === slug ? resume.activity : undefined;
@@ -65,7 +69,7 @@ export default function CourseBooksScreen() {
           <Text style={s.loading}>Lessons for this volume are coming soon.</Text>
         ) : (
           <>
-            <BookShelfHero key={track} lessons={page.lessons} initialSlug={resume?.slug ?? lastStudied?.slug}
+            <BookShelfHero key={track} lessons={page.lessons} initialSlug={initialSlug}
               lastStudiedSlug={lastStudied?.slug} progress={page.progress} topBadge={activeTrack?.badge}
               brandZh={activeTrack?.chineseTitle} onSelectLesson={openLesson} />
             <View style={s.section}>

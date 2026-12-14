@@ -232,19 +232,22 @@
   transform: translate(3px, 4px);
 }
 
-.qdesk-booklet[data-level="1"] {
+.qdesk-booklet[data-level="1"],
+.qdesk-booklet[data-level="4"] {
   --accent: #c84b31;
   --accent-soft: #fdf0ec;
   --accent-border: #e9bfb3;
 }
 
-.qdesk-booklet[data-level="2"] {
+.qdesk-booklet[data-level="2"],
+.qdesk-booklet[data-level="5"] {
   --accent: #1f7a68;
   --accent-soft: #eaf6f2;
   --accent-border: #b3ddd1;
 }
 
-.qdesk-booklet[data-level="3"] {
+.qdesk-booklet[data-level="3"],
+.qdesk-booklet[data-level="6"] {
   --accent: #2b5c8f;
   --accent-soft: #edf3fa;
   --accent-border: #b9cde6;

@@ -1,10 +1,14 @@
 import hsk2CheckpointData from "@/content/course/hsk-2/unit-checkpoints.json";
 import hsk3CheckpointData from "@/content/course/hsk-3/unit-checkpoints.json";
+import hsk4CheckpointData from "@/content/course/hsk-4/unit-checkpoints.json";
+import hsk5CheckpointData from "@/content/course/hsk-5/unit-checkpoints.json";
+import hsk6CheckpointData from "@/content/course/hsk-6/unit-checkpoints.json";
 import { AnswerOption, ExamType, QuestionSection } from "@/generated/prisma/enums";
 import { resolveCourseAudioUrl } from "./course-audio";
 import type { QuestionPresentation } from "./hsk-paper";
 
 export type HskUnitCheckpointQuestion = {
+  sourceLessonSlug?: string;
   section: QuestionSection;
   questionText: string;
   pinyin: string;
@@ -25,11 +29,11 @@ export type HskUnitCheckpoint = {
   slug: string;
   title: string;
   description: string;
-  unitNumber: 1 | 2 | 3;
+  unitNumber: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
   lessonRange: string;
-  endLessonNumber: 4 | 8 | 12;
+  endLessonNumber: 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 | 40;
   categorySlug: string;
-  hskLevel: 1 | 2 | 3;
+  hskLevel: 1 | 2 | 3 | 4 | 5 | 6;
   examType: ExamType;
   price: 0;
   duration: 5;
@@ -42,7 +46,7 @@ type RawCheckpointQuestion = Omit<HskUnitCheckpointQuestion, "audioUrl" | "prese
 
 function withResolvedAudio(
   questions: RawCheckpointQuestion[],
-  trackId: "hsk-1" | "hsk-2" | "hsk-3" = "hsk-1",
+  trackId: `hsk-${HskUnitCheckpoint["hskLevel"]}` = "hsk-1",
 ): HskUnitCheckpointQuestion[] {
   return questions.map((q, idx) => ({
     ...q,
@@ -656,18 +660,26 @@ export const hskUnitCheckpoints: HskUnitCheckpoint[] = [
       },
     ]),
   },
-  ...hsk2CheckpointData.map((checkpoint) => ({
+  ...[
+    ...hsk2CheckpointData,
+    ...hsk3CheckpointData,
+    ...hsk4CheckpointData,
+    ...hsk5CheckpointData,
+    ...hsk6CheckpointData,
+  ].map((checkpoint) => ({
     ...checkpoint,
-    questions: withResolvedAudio(checkpoint.questions as RawCheckpointQuestion[], "hsk-2"),
-  } as HskUnitCheckpoint)),
-  ...hsk3CheckpointData.map((checkpoint) => ({
-    ...checkpoint,
-    questions: withResolvedAudio(checkpoint.questions as RawCheckpointQuestion[], "hsk-3"),
+    questions: withResolvedAudio(
+      checkpoint.questions as RawCheckpointQuestion[],
+      `hsk-${checkpoint.hskLevel as HskUnitCheckpoint["hskLevel"]}`,
+    ),
   } as HskUnitCheckpoint)),
 ];
 
-export function getHskCheckpointCategory(hskLevel: 1 | 2 | 3) {
-  return hskLevel === 3
+export function getHskCheckpointCategory(hskLevel: HskUnitCheckpoint["hskLevel"]) {
+  if (hskLevel >= 5) {
+    return { slug: "hsk-5-6", name: "HSK 5–6 Advanced", description: "Advanced Mandarin listening and reading practice.", hskLevel: 5 };
+  }
+  return hskLevel >= 3
     ? { slug: "hsk-3-4", name: "HSK 3–4 Intermediate", description: "Intermediate HSK exams and practice.", hskLevel: 3 }
     : { slug: "hsk-1-2", name: "HSK 1–2 Foundations", description: "Beginner HSK mock exams and drills covering everyday Mandarin, tones, and core 300 words.", hskLevel: 1 };
 }
@@ -682,9 +694,7 @@ export function getHskUnitCheckpointForLesson(
   trackId: string | undefined,
   lessonNumber: number,
 ): HskUnitCheckpoint | null {
-  if (trackId !== "hsk-1" && trackId !== "hsk-2" && trackId !== "hsk-3") return null;
-  const hskLevel = trackId === "hsk-3" ? 3 : trackId === "hsk-2" ? 2 : 1;
   return (
-    hskUnitCheckpoints.find((cp) => cp.hskLevel === hskLevel && cp.endLessonNumber === lessonNumber) ?? null
+    hskUnitCheckpoints.find((cp) => `hsk-${cp.hskLevel}` === trackId && cp.endLessonNumber === lessonNumber) ?? null
   );
 }

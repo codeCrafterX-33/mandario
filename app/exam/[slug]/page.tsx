@@ -5,6 +5,8 @@ import { ArrowRight, Clock, Layers, ShieldCheck } from "lucide-react";
 import { ExamType } from "@/generated/prisma/enums";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { findHskUnitCheckpointBySlug } from "@/lib/hsk-unit-checkpoints";
+import { isDatabaseConfigured } from "@/lib/env-flags";
+import { previewCheckpointExam } from "@/lib/preview-data";
 import { prismadb } from "@/lib/prismadb";
 import { ExamPaintedBackground } from "@/components/exam/ExamPaintedBackground";
 import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
@@ -17,7 +19,9 @@ export default async function ExamDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const exam = await prismadb.exam.findUnique({
+  const checkpoint = findHskUnitCheckpointBySlug(slug);
+  const preview = checkpoint && !isDatabaseConfigured() ? previewCheckpointExam(checkpoint) : null;
+  const exam = preview ?? await prismadb.exam.findUnique({
     where: { slug },
     include: {
       category: { select: { name: true, slug: true } },
@@ -28,7 +32,7 @@ export default async function ExamDetailPage({
     notFound();
   }
 
-  const { userId } = await auth();
+  const userId = preview ? null : (await auth()).userId;
   const isFree = Number(exam.price) === 0;
   const hasAccess = userId && (await canAccessLearningLibrary(userId));
   const existingAttempt = userId && hasAccess
@@ -39,7 +43,7 @@ export default async function ExamDetailPage({
       })
     : null;
 
-  const isCheckpoint = Boolean(findHskUnitCheckpointBySlug(exam.slug));
+  const isCheckpoint = Boolean(checkpoint);
   const isQuiz = exam.examType !== ExamType.HSK_MOCK;
   const backHref = isQuiz
     ? "/quizzes"
@@ -108,7 +112,18 @@ export default async function ExamDetailPage({
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-white/10 pt-8">
-            {existingAttempt && existingAttempt.status !== "IN_PROGRESS" ? (
+            {preview && checkpoint ? (
+              <>
+                <p className="text-sm text-gray-300">Preview only. Timed checkpoints require a connected account.</p>
+                <Link
+                  className="inline-flex items-center gap-2 rounded-full bg-jade-600 px-7 py-3.5 text-base font-bold text-white transition hover:bg-jade-700"
+                  href={`/learn?track=hsk-${checkpoint.hskLevel}&unit=${checkpoint.unitNumber}#syllabus`}
+                  prefetch={false}
+                >
+                  Review lessons <ArrowRight size={18} />
+                </Link>
+              </>
+            ) : existingAttempt && existingAttempt.status !== "IN_PROGRESS" ? (
               <Link
                 className="inline-flex items-center gap-2 rounded-full bg-jade-600 px-7 py-3.5 text-base font-bold text-white transition hover:bg-jade-700"
                 href={`/results/${existingAttempt.id}`}

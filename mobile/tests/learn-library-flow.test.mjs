@@ -482,3 +482,22 @@ test("course chooser and HSK levels stay browsable while Continue Learning loads
     assert.ok(!ui.all("view").some(v => v.accessibilityState?.busy));
   }
 });
+
+test("Review lessons for HSK 6 Unit 10 opens the correct shelf and filters the syllabus despite an earlier resume", async t => {
+  const { default: { units, title } } = await import("../../content/course/hsk-6/manifest.json", { with: { type: "json" } });
+  const lessons = units.flatMap(u => u.lessons.map(item => ({
+    ...item, unitNumber: u.number, color: u.color, minutes: 35, wordCount: 20, stepCount: 9,
+  })));
+  const action = { title: lessons[0].title, detail: title, action: "Continue lesson", href: "/learn/" + lessons[0].slug };
+  const destination = courseRoutes.courseLibraryDestination("hsk-6", "10");
+  assert.deepEqual(destination, { pathname: "/learn/books", params: { track: "hsk-6", unit: "10" } });
+  const ui = await library(t, "learn/books", {
+    params: destination.params, overview: { authenticated: true, lastLessonSlug: lessons[0].slug, nextAction: action, courseAction: action },
+    courses: { tracks: [{ id: "hsk-6", title, units, lessons, totalLessons: 40, lessonCount: 40 }], progress: {} },
+  });
+  assert.equal(ui.button(/^Unit 10 · L37–40$/).accessibilityState.selected, true);
+  assert.ok(ui.button(/^Lesson 37: /) && ui.button(/^Lesson 40: /) && !ui.button(/^Lesson 36: /));
+  assert.ok(ui.button(/^Preview Reconstructing a chronology$/)?.accessible);
+  await ui.press(/^START LESSON 37/);
+  assert.deepEqual(ui.routes, [{ pathname: "/learn/[slug]", params: { slug: lessons[36].slug, from: "books" } }]);
+});

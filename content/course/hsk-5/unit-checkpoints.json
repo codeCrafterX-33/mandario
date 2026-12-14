@@ -1,0 +1,2279 @@
+[
+  {
+    "slug": "hsk-5-unit-1-checkpoint",
+    "title": "HSK 5 Unit 1 Checkpoint · Lessons 1–4",
+    "description": "Check what a source can prove, weigh a trial plan and decide when to act.",
+    "unitNumber": 1,
+    "lessonRange": "Lessons 1–4",
+    "endLessonNumber": 4,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-check-before-sharing",
+        "audioText": "一篇报道说，某条线路的晚班车经常严重晚点。编辑查了原始记录，发现统计表只记录了周末的数据。",
+        "questionText": "编辑发现，这份统计表的范围有什么限制？",
+        "pinyin": "biān jí fā xiàn， zhè fèn tǒng jì biǎo de fàn wéi yǒu shén me xiàn zhì？",
+        "englishTranslation": "What limitation did the editor find in the figures?",
+        "optionA": "只统计了周末",
+        "optionB": "只记录了早班车",
+        "optionC": "只算了工作日",
+        "optionD": "只调查了乘客人数",
+        "optionPinyin": [
+          "zhǐ tǒng jì le zhōu mò",
+          "zhǐ jì lù le zǎo bān chē",
+          "zhǐ suàn le gōng zuò rì",
+          "zhǐ diào chá le chéng kè rén shù"
+        ],
+        "correctAnswer": "A",
+        "explanation": "只记录了周末的数据 limits the sample to weekends. The figures cannot establish how often the evening bus is late on weekdays."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-choices-with-tradeoffs",
+        "audioText": "与其马上改成每天开放，不如先试两个晚上。",
+        "questionText": "说话人建议怎样试办？",
+        "pinyin": "shuō huà rén jiàn yì zěn yàng shì bàn？",
+        "englishTranslation": "What does the speaker propose as a trial?",
+        "optionA": "先选两个晚上开放",
+        "optionB": "每晚都延长两小时",
+        "optionC": "先连续开放两个星期",
+        "optionD": "只在周末的白天开放",
+        "optionPinyin": [
+          "xiān xuǎn liǎng gè wǎn shang kāi fàng",
+          "měi wǎn dōu yán cháng liǎng xiǎo shí",
+          "xiān lián xù kāi fàng liǎng gè xīng qī",
+          "zhǐ zài zhōu mò de bái tiān kāi fàng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "与其…不如 marks the second plan as preferable. 两个晚上 means two evenings, not two extra hours every evening."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-a-recommendation-with-conditions",
+        "audioText": "门口的值班员每十五分钟记一次，晚上发给场地负责人。",
+        "questionText": "值班员多久记一次？",
+        "pinyin": "zhí bān yuán duō jiǔ jì yí cì？",
+        "englishTranslation": "How often does the attendant make an entry?",
+        "optionA": "每天晚上一次",
+        "optionB": "每隔半小时",
+        "optionC": "每隔一小时",
+        "optionD": "每隔一刻钟",
+        "optionPinyin": [
+          "měi tiān wǎn shang yí cì",
+          "měi gé bàn xiǎo shí",
+          "měi gé yì xiǎo shí",
+          "měi gé yí kè zhōng"
+        ],
+        "correctAnswer": "D",
+        "explanation": "每十五分钟记一次 means one entry every quarter of an hour. 晚上 is when the record is sent, not when each entry is made."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-a-review-with-evidence",
+        "questionText": "小秦把“这家店总让人久等”改成了“周六中午等了半小时，点菜却只用了两分钟”。\n改写后，读者能分清什么？",
+        "pinyin": "xiǎo qín bǎ“zhè jiā diàn zǒng ràng rén jiǔ děng” gǎi chéng le“zhōu liù zhōng wǔ děng le bàn xiǎo shí， diǎn cài què zhǐ yòng le liǎng fēn zhōng”。\ngǎi xiě hòu， dú zhě néng fēn qīng shén me？",
+        "englishTranslation": "What distinction can a reader make after the revision?",
+        "optionA": "周末和工作日的客流差别",
+        "optionB": "哪道菜最受欢迎",
+        "optionC": "等候和点菜各用了多久",
+        "optionD": "每天最忙的是哪个时段",
+        "optionPinyin": [
+          "zhōu mò hé gōng zuò rì de kè liú chā bié",
+          "nǎ dào cài zuì shòu huān yíng",
+          "děng hòu hé diǎn cài gè yòng le duō jiǔ",
+          "měi tiān zuì máng de shì nǎ gè shí duàn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "等了半小时 describes waiting, while 点菜却只用了两分钟 separates the ordering time. One visit cannot establish a daily pattern."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-check-before-sharing",
+        "questionText": "据说公园下月要收费。记者查到的文件却写着“正在征求意见”，并没有公布票价。\n哪条标题最符合文件内容？",
+        "pinyin": "jù shuō gōng yuán xià yuè yào shōu fèi。 jì zhě chá dào de wén jiàn què xiě zhe“zhèng zài zhēng qiú yì jiàn”， bìng méi yǒu gōng bù piào jià。\nnǎ tiáo biāo tí zuì fú hé wén jiàn nèi róng？",
+        "englishTranslation": "Which headline best reflects the document?",
+        "optionA": "公园下月开始售票",
+        "optionB": "记者证实公园免费开放",
+        "optionC": "公园已公布两种票价",
+        "optionD": "公园收费方案仍在讨论",
+        "optionPinyin": [
+          "gōng yuán xià yuè kāi shǐ shòu piào",
+          "jì zhě zhèng shí gōng yuán miǎn fèi kāi fàng",
+          "gōng yuán yǐ gōng bù liǎng zhǒng piào jià",
+          "gōng yuán shōu fèi fāng àn réng zài tǎo lùn"
+        ],
+        "correctAnswer": "D",
+        "explanation": "据说 introduces an unverified claim. 正在征求意见 tells us the proposal is still open for discussion, not that a fee has been set."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-choices-with-tradeoffs",
+        "questionText": "自习室添了十张桌子，晚上来的人却没增加。访谈显示，附近的店员下班时，自习室早已关门。\n先试哪项调整最有针对性？",
+        "pinyin": "zì xí shì tiān le shí zhāng zhuō zi， wǎn shang lái de rén què méi zēng jiā。 fǎng tán xiǎn shì， fù jìn de diàn yuán xià bān shí， zì xí shì zǎo yǐ guān mén。\nxiān shì nǎ xiàng tiáo zhěng zuì yǒu zhēn duì xìng？",
+        "englishTranslation": "Which change would best address the finding?",
+        "optionA": "再添一批桌子",
+        "optionB": "缩短店员的午休",
+        "optionC": "推迟关门时间",
+        "optionD": "增加白天的座位",
+        "optionPinyin": [
+          "zài tiān yì pī zhuō zi",
+          "suō duǎn diàn yuán de wǔ xiū",
+          "tuī chí guān mén shí jiān",
+          "zēng jiā bái tiān de zuò wèi"
+        ],
+        "correctAnswer": "C",
+        "explanation": "下班时…早已关门 identifies a mismatch in hours. More seats would not help staff who arrive after closing."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-review-with-evidence",
+        "questionText": "只听了买方的意见就评价整笔交易，未免太___了。",
+        "pinyin": "zhǐ tīng le mǎi fāng de yì jiàn jiù píng jià zhěng bǐ jiāo yì， wèi miǎn tài ___ le。",
+        "englishTranslation": "Which word describes a judgment based on only one side?",
+        "optionA": "明显",
+        "optionB": "片面",
+        "optionC": "具体",
+        "optionD": "实用",
+        "optionPinyin": [
+          "míng xiǎn",
+          "piàn miàn",
+          "jù tǐ",
+          "shí yòng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "片面 means one-sided. An opinion can be 具体 (specific) and still ignore what the seller has to say."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-recommendation-with-conditions",
+        "questionText": "大厅维修期间，东门只作___入口，完工后仍走正门。",
+        "pinyin": "dà tīng wéi xiū qī jiān， dōng mén zhǐ zuò ___ rù kǒu， wán gōng hòu réng zǒu zhèng mén。",
+        "englishTranslation": "Which adjective fits the entrance used during repairs?",
+        "optionA": "持续",
+        "optionB": "临时",
+        "optionC": "正式",
+        "optionD": "固定",
+        "optionPinyin": [
+          "chí xù",
+          "lín shí",
+          "zhèng shì",
+          "gù dìng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "临时 describes an arrangement with a limited life. 完工后仍走正门 gives its end point."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-choices-with-tradeoffs",
+        "questionText": "新系统每小时能处理的订单翻了一倍，说明工作___提高了。",
+        "pinyin": "xīn xì tǒng měi xiǎo shí néng chǔ lǐ de dìng dān fān le yí bèi， shuō míng gōng zuò ___ tí gāo le。",
+        "englishTranslation": "Which measure has improved if more orders can be processed per hour?",
+        "optionA": "成本",
+        "optionB": "投入",
+        "optionC": "需求",
+        "optionD": "效率",
+        "optionPinyin": [
+          "chéng běn",
+          "tóu rù",
+          "xū qiú",
+          "xiào lǜ"
+        ],
+        "correctAnswer": "D",
+        "explanation": "效率 is output relative to time or effort. Orders processed per hour measure efficiency, not customer demand."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-check-before-sharing",
+        "questionText": "___车站公布的记录，昨天最后一班车准点发出。",
+        "pinyin": "___ chē zhàn gōng bù de jì lù， zuó tiān zuì hòu yì bān chē zhǔn diǎn fā chū。",
+        "englishTranslation": "Introduce the named source of the departure information.",
+        "optionA": "据",
+        "optionB": "据说",
+        "optionC": "尽管",
+        "optionD": "与其",
+        "optionPinyin": [
+          "jù",
+          "jù shuō",
+          "jǐn guǎn",
+          "yǔ qí"
+        ],
+        "correctAnswer": "A",
+        "explanation": "据 directly introduces a named source, here 车站公布的记录. 据说 introduces a reported claim rather than taking this noun phrase."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-a-review-with-evidence",
+        "questionText": "从等候时间___，新办法比原来的办法更有效。",
+        "pinyin": "cóng děng hòu shí jiān ___， xīn bàn fǎ bǐ yuán lái de bàn fǎ gèng yǒu xiào。",
+        "englishTranslation": "Complete the construction that limits an assessment to one aspect.",
+        "optionA": "以后",
+        "optionB": "来看",
+        "optionC": "以来",
+        "optionD": "出来",
+        "optionPinyin": [
+          "yǐ hòu",
+          "lái kàn",
+          "yǐ lái",
+          "chū lái"
+        ],
+        "correctAnswer": "B",
+        "explanation": "从…来看 sets the basis for a judgment. Here the comparison concerns waiting time alone."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-a-recommendation-with-conditions",
+        "questionText": "___报名人数超过上限，系统就会自动关闭报名通道。",
+        "pinyin": "___ bào míng rén shù chāo guò shàng xiàn， xì tǒng jiù huì zì dòng guān bì bào míng tōng dào。",
+        "englishTranslation": "Mark the event that triggers the automatic response.",
+        "optionA": "尽管",
+        "optionB": "除非",
+        "optionC": "一旦",
+        "optionD": "与其",
+        "optionPinyin": [
+          "jǐn guǎn",
+          "chú fēi",
+          "yí dàn",
+          "yǔ qí"
+        ],
+        "correctAnswer": "C",
+        "explanation": "一旦…就… gives a trigger and its immediate consequence. 除非 would mean ‘unless’ and would normally require a different consequence."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-5-unit-2-checkpoint",
+    "title": "HSK 5 Unit 2 Checkpoint · Lessons 5–8",
+    "description": "Check internship terms, interpret a presentation, apply feedback and adjust a project schedule.",
+    "unitNumber": 2,
+    "lessonRange": "Lessons 5–8",
+    "endLessonNumber": 8,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-terms-of-an-internship",
+        "audioText": "能把周三的安排写进确认邮件吗？",
+        "questionText": "说话人希望对方用什么方式确认安排？",
+        "pinyin": "shuō huà rén xī wàng duì fāng yòng shén me fāng shì què rèn ān pái？",
+        "englishTranslation": "How does the speaker want the arrangement confirmed?",
+        "optionA": "给学校打电话",
+        "optionB": "在邮件里写明",
+        "optionC": "当面再谈一次",
+        "optionD": "在培训会上宣布",
+        "optionPinyin": [
+          "gěi xué xiào dǎ diàn huà",
+          "zài yóu jiàn lǐ xiě míng",
+          "dāng miàn zài tán yí cì",
+          "zài péi xùn huì shàng xuān bù"
+        ],
+        "correctAnswer": "B",
+        "explanation": "写进确认邮件 asks for the arrangement in writing by email. 周三 identifies the day being discussed, not a meeting date for confirmation."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-a-presentation-that-landed",
+        "audioText": "第一张图放了四种颜色，我怕听众找不到重点。",
+        "questionText": "说话人担心第一张图会造成什么问题？",
+        "pinyin": "shuō huà rén dān xīn dì yī zhāng tú huì zào chéng shén me wèn tí？",
+        "englishTranslation": "What problem does the speaker foresee with the first chart?",
+        "optionA": "听众看不清日期",
+        "optionB": "图表缺少一种颜色",
+        "optionC": "图里的记录不完整",
+        "optionD": "听众抓不住重点",
+        "optionPinyin": [
+          "tīng zhòng kàn bù qīng rì qī",
+          "tú biǎo quē shǎo yì zhǒng yán sè",
+          "tú lǐ de jì lù bù wán zhěng",
+          "tīng zhòng zhuā bú zhù zhòng diǎn"
+        ],
+        "correctAnswer": "D",
+        "explanation": "四种颜色 is the design choice. 我怕听众找不到重点 names its possible effect: the audience may miss the main point."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-feedback-in-practice",
+        "audioText": "那我周四重录两分钟，请你再听一遍。",
+        "questionText": "周四，说话人打算怎么做？",
+        "pinyin": "zhōu sì， shuō huà rén dǎ suàn zěn me zuò？",
+        "englishTranslation": "What does the speaker plan to do on Thursday?",
+        "optionA": "背熟整篇稿子，再上台",
+        "optionB": "录下两次完整的演讲",
+        "optionC": "请对方录一段示范",
+        "optionD": "重录一小段，请对方再听",
+        "optionPinyin": [
+          "bèi shú zhěng piān gǎo zi， zài shàng tái",
+          "lù xià liǎng cì wán zhěng de yǎn jiǎng",
+          "qǐng duì fāng lù yí duàn shì fàn",
+          "chóng lù yì xiǎo duàn， qǐng duì fāng zài tīng"
+        ],
+        "correctAnswer": "D",
+        "explanation": "重录两分钟 sets the length of the new recording. 请你再听一遍 asks for another round of feedback, not a model recording."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-a-schedule-with-room",
+        "questionText": "手册的封面还得等客户确认，内页已经定稿。小吴先把内页发去印刷，给封面留出一天。\n小吴这样安排的目的是什么？",
+        "pinyin": "shǒu cè de fēng miàn hái děi děng kè hù què rèn， nèi yè yǐ jīng dìng gǎo。 xiǎo wú xiān bǎ nèi yè fā qù yìn shuā， gěi fēng miàn liú chū yì tiān。\nxiǎo wú zhè yàng ān pái de mù dì shì shén me？",
+        "englishTranslation": "Why has Wu split up the work?",
+        "optionA": "让客户重新写内页",
+        "optionB": "让已确定的工作先进行",
+        "optionC": "把封面改成两页",
+        "optionD": "等所有内容定稿再印",
+        "optionPinyin": [
+          "ràng kè hù chóng xīn xiě nèi yè",
+          "ràng yǐ què dìng de gōng zuò xiān jìn xíng",
+          "bǎ fēng miàn gǎi chéng liǎng yè",
+          "děng suǒ yǒu nèi róng dìng gǎo zài yìn"
+        ],
+        "correctAnswer": "B",
+        "explanation": "先把内页发去印刷 lets approved work proceed while the cover is pending. The extra day is reserved for the unresolved part."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-terms-of-an-internship",
+        "questionText": "公司答应每周给小舒半天时间回校，但合同里只写了每周的总工时。小舒还没签字。\n她最需要请公司补充哪一项？",
+        "pinyin": "gōng sī dā ying měi zhōu gěi xiǎo shū bàn tiān shí jiān huí xiào， dàn hé tong lǐ zhǐ xiě le měi zhōu de zǒng gōng shí。 xiǎo shū hái méi qiān zì。\ntā zuì xū yào qǐng gōng sī bǔ chōng nǎ yí xiàng？",
+        "englishTranslation": "What detail should Shu ask the company to add?",
+        "optionA": "学校的上课地点",
+        "optionB": "每周回校的时间安排",
+        "optionC": "合同上已有的总工时",
+        "optionD": "同事参加培训的次数",
+        "optionPinyin": [
+          "xué xiào de shàng kè dì diǎn",
+          "měi zhōu huí xiào de shí jiān ān pái",
+          "hé tong shàng yǐ yǒu de zǒng gōng shí",
+          "tóng shì cān jiā péi xùn de cì shù"
+        ],
+        "correctAnswer": "B",
+        "explanation": "The agreement about 半天时间回校 is missing from the written terms. Total hours do not specify when she can return to class."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-feedback-in-practice",
+        "questionText": "老师建议小文放慢语速。第二次演讲后，听众都能复述主要内容，却仍有一半人记错日期。\n小文接下来最该练习什么？",
+        "pinyin": "lǎo shī jiàn yì xiǎo wén fàng màn yǔ sù。 dì èr cì yǎn jiǎng hòu， tīng zhòng dōu néng fù shù zhǔ yào nèi róng， què réng yǒu yí bàn rén jì cuò rì qī。\nxiǎo wén jiē xià lái zuì gāi liàn xí shén me？",
+        "englishTranslation": "What should Wen work on next?",
+        "optionA": "把所有例子删掉",
+        "optionB": "把演讲时间减半",
+        "optionC": "把关键日期说清楚",
+        "optionD": "重新选择演讲主题",
+        "optionPinyin": [
+          "bǎ suǒ yǒu lì zi shān diào",
+          "bǎ yǎn jiǎng shí jiān jiǎn bàn",
+          "bǎ guān jiàn rì qī shuō qīng chǔ",
+          "chóng xīn xuǎn zé yǎn jiǎng zhǔ tí"
+        ],
+        "correctAnswer": "C",
+        "explanation": "听众都能复述主要内容 shows that the main message got through. 记错日期 singles out the remaining problem."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-schedule-with-room",
+        "questionText": "演出前突然停电，值班员得先___这个紧急问题。",
+        "pinyin": "yǎn chū qián tū rán tíng diàn， zhí bān yuán děi xiān ___ zhè ge jǐn jí wèn tí。",
+        "englishTranslation": "Choose the verb that goes with an urgent problem.",
+        "optionA": "处理",
+        "optionB": "安排",
+        "optionC": "恢复",
+        "optionD": "耽误",
+        "optionPinyin": [
+          "chǔ lǐ",
+          "ān pái",
+          "huī fù",
+          "dān wù"
+        ],
+        "correctAnswer": "A",
+        "explanation": "处理问题 means to deal with a problem. 安排 usually takes a schedule, task or person, not an unexpected fault."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-terms-of-an-internship",
+        "questionText": "实习结束后，只有通过考核的人才有申请正式岗位的___。",
+        "pinyin": "shí xí jié shù hòu， zhǐ yǒu tōng guò kǎo hé de rén cái yǒu shēn qǐng zhèng shì gǎng wèi de ___。",
+        "englishTranslation": "Which noun describes eligibility to apply for the position?",
+        "optionA": "待遇",
+        "optionB": "手续",
+        "optionC": "资格",
+        "optionD": "纪律",
+        "optionPinyin": [
+          "dài yù",
+          "shǒu xù",
+          "zī gé",
+          "jì lǜ"
+        ],
+        "correctAnswer": "C",
+        "explanation": "有…的资格 means to be eligible to do something. 手续 are the procedures an applicant follows, not the right to apply."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-presentation-that-landed",
+        "questionText": "两次调查的结果都___，听众更容易记住带有实例的说明。",
+        "pinyin": "liǎng cì diào chá de jié guǒ dōu ___， tīng zhòng gèng róng yì jì zhù dài yǒu shí lì de shuō míng。",
+        "englishTranslation": "Choose the verb that presents a finding from evidence.",
+        "optionA": "表明",
+        "optionB": "表达",
+        "optionC": "表现",
+        "optionD": "表演",
+        "optionPinyin": [
+          "biǎo míng",
+          "biǎo dá",
+          "biǎo xiàn",
+          "biǎo yǎn"
+        ],
+        "correctAnswer": "A",
+        "explanation": "结果表明 introduces what the results indicate. 表达 is used when someone conveys a feeling or idea."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-a-presentation-that-landed",
+        "questionText": "上午的数据已经核对过了，___下午的情况，还得等另一份记录。",
+        "pinyin": "shàng wǔ de shù jù yǐ jīng hé duì guò le， ___ xià wǔ de qíng kuàng， hái děi děng lìng yí fèn jì lù。",
+        "englishTranslation": "Introduce the afternoon as a separate matter.",
+        "optionA": "由于",
+        "optionB": "即使",
+        "optionC": "至于",
+        "optionD": "除非",
+        "optionPinyin": [
+          "yóu yú",
+          "jí shǐ",
+          "zhì yú",
+          "chú fēi"
+        ],
+        "correctAnswer": "C",
+        "explanation": "至于 shifts attention to a separate topic after the morning figures have been settled. 由于 would introduce a cause."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-feedback-in-practice",
+        "questionText": "老师没有替我改稿，而是鼓励___自己找出最难懂的一段。",
+        "pinyin": "lǎo shī méi yǒu tì wǒ gǎi gǎo， ér shì gǔ lì ___ zì jǐ zhǎo chū zuì nán dǒng de yí duàn。",
+        "englishTranslation": "Place the person being encouraged before the action.",
+        "optionA": "给我",
+        "optionB": "对我",
+        "optionC": "向我",
+        "optionD": "我",
+        "optionPinyin": [
+          "gěi wǒ",
+          "duì wǒ",
+          "xiàng wǒ",
+          "wǒ"
+        ],
+        "correctAnswer": "D",
+        "explanation": "鼓励 directly takes the person who is to act: 鼓励我自己找出…. The person does not need a preposition."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-a-schedule-with-room",
+        "questionText": "印刷厂五点下班，我们得___时间把最后几页核对完。",
+        "pinyin": "yìn shuā chǎng wǔ diǎn xià bān， wǒ men děi ___ shí jiān bǎ zuì hòu jǐ yè hé duì wán。",
+        "englishTranslation": "Complete the expression for making the most of the remaining time.",
+        "optionA": "抓紧",
+        "optionB": "赶紧",
+        "optionC": "紧急",
+        "optionD": "赶快",
+        "optionPinyin": [
+          "zhuā jǐn",
+          "gǎn jǐn",
+          "jǐn jí",
+          "gǎn kuài"
+        ],
+        "correctAnswer": "A",
+        "explanation": "抓紧时间 means to make full use of available time. 赶紧 and 赶快 can precede a verb but cannot take 时间 as an object."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-5-unit-3-checkpoint",
+    "title": "HSK 5 Unit 3 Checkpoint · Lessons 9–12",
+    "description": "Compare repair prices, read warranty terms, resolve a mistaken delivery and judge the value of a discount.",
+    "unitNumber": 3,
+    "lessonRange": "Lessons 9–12",
+    "endLessonNumber": 12,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-what-a-price-includes",
+        "audioText": "人工费按小时还是按次收？",
+        "questionText": "顾客想弄清人工费的哪一点？",
+        "pinyin": "gù kè xiǎng nòng qīng rén gōng fèi de nǎ yì diǎn？",
+        "englishTranslation": "What does the customer want to clarify about labor charges?",
+        "optionA": "能不能分期付款",
+        "optionB": "什么时候可以退款",
+        "optionC": "按什么单位收费",
+        "optionD": "零件是否免费",
+        "optionPinyin": [
+          "néng bu néng fēn qī fù kuǎn",
+          "shén me shí hòu kě yǐ tuì kuǎn",
+          "àn shén me dān wèi shōu fèi",
+          "líng jiàn shì fǒu miǎn fèi"
+        ],
+        "correctAnswer": "C",
+        "explanation": "按小时还是按次 contrasts charging by the hour with charging per visit. The question is about the billing unit, not the parts."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-a-warranty-in-writing",
+        "audioText": "上个月换过的电机又停了，维修单写着保修三个月。",
+        "questionText": "顾客为什么提到上个月的维修？",
+        "pinyin": "gù kè wèi shén me tí dào shàng gè yuè de wéi xiū？",
+        "englishTranslation": "Why does the customer mention last month’s repair?",
+        "optionA": "电机一直没换，保修期已经过了",
+        "optionB": "维修单丢了，想申请补办",
+        "optionC": "电机还能用，想延长保修期",
+        "optionD": "换过的电机又停了，还在保修期内",
+        "optionPinyin": [
+          "diàn jī yì zhí méi huàn， bǎo xiū qī yǐ jīng guò le",
+          "wéi xiū dān diū le， xiǎng shēn qǐng bǔ bàn",
+          "diàn jī hái néng yòng， xiǎng yán cháng bǎo xiū qī",
+          "huàn guò de diàn jī yòu tíng le， hái zài bǎo xiū qī nèi"
+        ],
+        "correctAnswer": "D",
+        "explanation": "上个月 places the replacement within the stated three-month warranty. 又停了 tells us the fault has returned."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-a-delivery-dispute",
+        "audioText": "那我接受换货。请发邮件确认送达时间和退货运费。",
+        "questionText": "顾客同意换货后，还要求商家确认什么？",
+        "pinyin": "gù kè tóng yì huàn huò hòu， hái yāo qiú shāng jiā què rèn shén me？",
+        "englishTranslation": "What does the customer still want confirmed after agreeing to an exchange?",
+        "optionA": "付款日期和商品价格",
+        "optionB": "库存数量和产品颜色",
+        "optionC": "退款金额和到账时间",
+        "optionD": "到货时间和退货运费",
+        "optionPinyin": [
+          "fù kuǎn rì qī hé shāng pǐn jià gé",
+          "kù cún shù liàng hé chǎn pǐn yán sè",
+          "tuì kuǎn jīn é hé dào zhàng shí jiān",
+          "dào huò shí jiān hé tuì huò yùn fèi"
+        ],
+        "correctAnswer": "D",
+        "explanation": "送达时间 is when the replacement will arrive. 退货运费 is the cost of sending the original item back."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-choices-for-different-buyers",
+        "questionText": "店里买三瓶送一瓶。小林每月用一瓶，家里还有两瓶，新货两个月后就过期。\n为什么他决定暂时不买？",
+        "pinyin": "diàn lǐ mǎi sān píng sòng yì píng。 xiǎo lín měi yuè yòng yì píng， jiā lǐ hái yǒu liǎng píng， xīn huò liǎng gè yuè hòu jiù guò qī。\nwèi shén me tā jué dìng zàn shí bù mǎi？",
+        "englishTranslation": "Why does Lin decide not to buy the special offer?",
+        "optionA": "现有的已经够用，买了可能浪费",
+        "optionB": "他每月要用四瓶",
+        "optionC": "促销只对老顾客开放",
+        "optionD": "赠品比单买还贵",
+        "optionPinyin": [
+          "xiàn yǒu de yǐ jīng gòu yòng， mǎi le kě néng làng fèi",
+          "tā měi yuè yào yòng sì píng",
+          "cù xiāo zhǐ duì lǎo gù kè kāi fàng",
+          "zèng pǐn bǐ dān mǎi hái guì"
+        ],
+        "correctAnswer": "A",
+        "explanation": "Two bottles cover the next two months. The new stock expires by then, so a lower price per bottle need not mean a saving."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-what-a-price-includes",
+        "questionText": "甲店报价六十元，另收三十元上门费。乙店报价八十元，已经包括上门费。两家都不用换零件。\n哪家实际收费较低？",
+        "pinyin": "jiǎ diàn bào jià liù shí yuán， lìng shōu sān shí yuán shàng mén fèi。 yǐ diàn bào jià bā shí yuán， yǐ jīng bāo kuò shàng mén fèi。 liǎng jiā dōu bú yòng huàn líng jiàn。\nnǎ jiā shí jì shōu fèi jiào dī？",
+        "englishTranslation": "Which shop charges less in total?",
+        "optionA": "甲店少收二十元",
+        "optionB": "甲店少收十元",
+        "optionC": "两家收费一样",
+        "optionD": "乙店少收十元",
+        "optionPinyin": [
+          "jiǎ diàn shǎo shōu èr shí yuán",
+          "jiǎ diàn shǎo shōu shí yuán",
+          "liǎng jiā shōu fèi yí yàng",
+          "yǐ diàn shǎo shōu shí yuán"
+        ],
+        "correctAnswer": "D",
+        "explanation": "Shop A adds a 30-yuan visit to its 60-yuan quote, for 90 yuan. Shop B includes the visit in its 80-yuan quote."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-a-warranty-in-writing",
+        "questionText": "维修单注明：“一年内免费更换故障零件，人工费另算。”半年后，店里换了零件，只收了人工费。\n这次收费符合哪条约定？",
+        "pinyin": "wéi xiū dān zhù míng：“yì nián nèi miǎn fèi gēng huàn gù zhàng líng jiàn， rén gōng fèi lìng suàn。” bàn nián hòu， diàn lǐ huàn le líng jiàn， zhǐ shōu le rén gōng fèi。\nzhè cì shōu fèi fú hé nǎ tiáo yuē dìng？",
+        "englishTranslation": "Which interpretation of the written terms fits this bill?",
+        "optionA": "零件免费，人工另收费",
+        "optionB": "人工免费，零件另收费",
+        "optionC": "半年内两项都免费",
+        "optionD": "一年后才能免费换零件",
+        "optionPinyin": [
+          "líng jiàn miǎn fèi， rén gōng lìng shōu fèi",
+          "rén gōng miǎn fèi， líng jiàn lìng shōu fèi",
+          "bàn nián nèi liǎng xiàng dōu miǎn fèi",
+          "yì nián hòu cái néng miǎn fèi huàn líng jiàn"
+        ],
+        "correctAnswer": "A",
+        "explanation": "免费 modifies 更换故障零件, while 人工费另算 expressly separates the labor charge. The one-year period has not expired."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-delivery-dispute",
+        "questionText": "商家已同意退货，货款也会原路退回。小郭正在等这笔___到账。",
+        "pinyin": "shāng jiā yǐ tóng yì tuì huò， huò kuǎn yě huì yuán lù tuì huí。 xiǎo guō zhèng zài děng zhè bǐ ___ dào zhàng。",
+        "englishTranslation": "Which payment is Guo waiting to receive?",
+        "optionA": "损失",
+        "optionB": "证据",
+        "optionC": "退款",
+        "optionD": "维修",
+        "optionPinyin": [
+          "sǔn shī",
+          "zhèng jù",
+          "tuì kuǎn",
+          "wéi xiū"
+        ],
+        "correctAnswer": "C",
+        "explanation": "退款 is money returned to the buyer. 原路退回 means it is going back through the original payment method."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-choices-for-different-buyers",
+        "questionText": "小包装虽然单价高些，却能在过期前用完，对我来说反而更___。",
+        "pinyin": "xiǎo bāo zhuāng suī rán dān jià gāo xiē， què néng zài guò qī qián yòng wán， duì wǒ lái shuō fǎn ér gèng ___。",
+        "englishTranslation": "Which word expresses better value for this particular customer?",
+        "optionA": "浪费",
+        "optionB": "划算",
+        "optionC": "畅销",
+        "optionD": "昂贵",
+        "optionPinyin": [
+          "làng fèi",
+          "huá suàn",
+          "chàng xiāo",
+          "áng guì"
+        ],
+        "correctAnswer": "B",
+        "explanation": "划算 weighs the benefit against the total cost. A higher unit price can still be worthwhile if it avoids waste."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-warranty-in-writing",
+        "questionText": "请___原始收据，申请保修时要出示。",
+        "pinyin": "qǐng ___ yuán shǐ shōu jù， shēn qǐng bǎo xiū shí yào chū shì。",
+        "englishTranslation": "Choose the verb for keeping a document for future use.",
+        "optionA": "保持",
+        "optionB": "保留",
+        "optionC": "保证",
+        "optionD": "保障",
+        "optionPinyin": [
+          "bǎo chí",
+          "bǎo liú",
+          "bǎo zhèng",
+          "bǎo zhàng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "保留收据 means to keep a receipt. 保持 applies to a state, such as 保持联系, rather than a physical document."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-what-a-price-includes",
+        "questionText": "这项服务不看用了多久，只___次数收费。",
+        "pinyin": "zhè xiàng fú wù bú kàn yòng le duō jiǔ， zhǐ ___ cì shù shōu fèi。",
+        "englishTranslation": "Introduce the unit used to calculate the charge.",
+        "optionA": "凭",
+        "optionB": "向",
+        "optionC": "按",
+        "optionD": "把",
+        "optionPinyin": [
+          "píng",
+          "xiàng",
+          "àn",
+          "bǎ"
+        ],
+        "correctAnswer": "C",
+        "explanation": "按次数收费 means to charge by the number of visits or uses. 凭 usually points to a document or other proof."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-a-delivery-dispute",
+        "questionText": "商家送错了货，给顾客___了损失，后来又按约定赔偿了这笔损失。",
+        "pinyin": "shāng jiā sòng cuò le huò， gěi gù kè ___ le sǔn shī， hòu lái yòu àn yuē dìng péi cháng le zhè bǐ sǔn shī。",
+        "englishTranslation": "Complete the expression describing the cause of the loss.",
+        "optionA": "申请",
+        "optionB": "造成",
+        "optionC": "登记",
+        "optionD": "更换",
+        "optionPinyin": [
+          "shēn qǐng",
+          "zào chéng",
+          "dēng jì",
+          "gēng huàn"
+        ],
+        "correctAnswer": "B",
+        "explanation": "给某人造成损失 describes causing someone a loss. The later 赔偿 describes making good that loss."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-choices-for-different-buyers",
+        "questionText": "___每天都要打印材料的办公室而言，大包装比较合适。",
+        "pinyin": "___ měi tiān dōu yào dǎ yìn cái liào de bàn gōng shì ér yán， dà bāo zhuāng bǐ jiào hé shì。",
+        "englishTranslation": "Complete the frame that introduces the buyer’s perspective.",
+        "optionA": "对",
+        "optionB": "从",
+        "optionC": "把",
+        "optionD": "由",
+        "optionPinyin": [
+          "duì",
+          "cóng",
+          "bǎ",
+          "yóu"
+        ],
+        "correctAnswer": "A",
+        "explanation": "对…而言 means ‘from the point of view of…’. Here it restricts the recommendation to an office that prints every day."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-5-unit-4-checkpoint",
+    "title": "HSK 5 Unit 4 Checkpoint · Lessons 13–16",
+    "description": "Plan sustainable breaks, interpret training feedback, compare food labels and respond to a request for help.",
+    "unitNumber": 4,
+    "lessonRange": "Lessons 13–16",
+    "endLessonNumber": 16,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-a-rest-that-works",
+        "audioText": "下午三点以后我特别容易看漏表格里的数字。",
+        "questionText": "说话人下午三点以后容易出什么差错？",
+        "pinyin": "shuō huà rén xià wǔ sān diǎn yǐ hòu róng yì chū shén me chā cuò？",
+        "englishTranslation": "What mistake tends to happen after three in the afternoon?",
+        "optionA": "把表格发错了人",
+        "optionB": "算错休息时间",
+        "optionC": "忘记保存文件",
+        "optionD": "漏看表格中的数字",
+        "optionPinyin": [
+          "bǎ biǎo gé fā cuò le rén",
+          "suàn cuò xiū xi shí jiān",
+          "wàng jì bǎo cún wén jiàn",
+          "lòu kàn biǎo gé zhōng de shù zì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "看漏 means to miss something while looking through it. The speaker overlooks some numbers, rather than calculating them incorrectly."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-practice-without-injury",
+        "audioText": "我到最后几次就很难保持平衡。",
+        "questionText": "练习到什么阶段，说话人容易失去平衡？",
+        "pinyin": "liàn xí dào shén me jiē duàn， shuō huà rén róng yì shī qù píng héng？",
+        "englishTranslation": "At what point in the exercise does the speaker struggle to stay balanced?",
+        "optionA": "刚开始的时候",
+        "optionB": "休息以后",
+        "optionC": "快做完的时候",
+        "optionD": "换动作之前",
+        "optionPinyin": [
+          "gāng kāi shǐ de shí hòu",
+          "xiū xi yǐ hòu",
+          "kuài zuò wán de shí hòu",
+          "huàn dòng zuò zhī qián"
+        ],
+        "correctAnswer": "C",
+        "explanation": "到最后几次 locates the problem in the last few repetitions. The speaker does not say it occurs throughout the exercise."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-asking-for-support",
+        "audioText": "现在没空，未必是不能帮你。你希望我只听，还是一起想办法？",
+        "questionText": "说话人想让对方选择哪两种帮助方式？",
+        "pinyin": "shuō huà rén xiǎng ràng duì fāng xuǎn zé nǎ liǎng zhǒng bāng zhù fāng shì？",
+        "englishTranslation": "Which two kinds of support does the speaker offer?",
+        "optionA": "现在见面，或明天打电话",
+        "optionB": "自己去开会，或请同事代替",
+        "optionC": "写封信，或发条消息",
+        "optionD": "听对方说，或一起想办法",
+        "optionPinyin": [
+          "xiàn zài jiàn miàn， huò míng tiān dǎ diàn huà",
+          "zì jǐ qù kāi huì， huò qǐng tóng shì dài tì",
+          "xiě fēng xìn， huò fā tiáo xiāo xi",
+          "tīng duì fāng shuō， huò yì qǐ xiǎng bàn fǎ"
+        ],
+        "correctAnswer": "D",
+        "explanation": "只听 and 一起想办法 distinguish listening from helping to solve a problem. 现在没空 is about availability, not a refusal."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-food-and-evidence",
+        "questionText": "甲饮料每百毫升含糖四克，乙饮料每百毫升含糖六克。小安喝了两百毫升甲，小高只喝了一百毫升乙。\n谁实际摄入的糖更多？",
+        "pinyin": "jiǎ yǐn liào měi bǎi háo shēng hán táng sì kè， yǐ yǐn liào měi bǎi háo shēng hán táng liù kè。 xiǎo ān hē le liǎng bǎi háo shēng jiǎ， xiǎo gāo zhǐ hē le yì bǎi háo shēng yǐ。\nshuí shí jì shè rù de táng gèng duō？",
+        "englishTranslation": "Who actually consumed more sugar?",
+        "optionA": "小高多摄入两克",
+        "optionB": "两人一样多",
+        "optionC": "小安多摄入两克",
+        "optionD": "小安多摄入四克",
+        "optionPinyin": [
+          "xiǎo gāo duō shè rù liǎng kè",
+          "liǎng rén yí yàng duō",
+          "xiǎo ān duō shè rù liǎng kè",
+          "xiǎo ān duō shè rù sì kè"
+        ],
+        "correctAnswer": "C",
+        "explanation": "小安 drank twice the listed volume, so the amount was eight grams. 小高 drank one listed portion, or six grams."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-a-rest-that-works",
+        "questionText": "午休后，小田先用五分钟标出要核对的项目。虽然开始得晚了些，她却比过去早十分钟交表，漏项也少了。\n哪一项有记录支持？",
+        "pinyin": "wǔ xiū hòu， xiǎo tián xiān yòng wǔ fēn zhōng biāo chū yào hé duì de xiàng mù。 suī rán kāi shǐ de wǎn le xiē， tā què bǐ guò qù zǎo shí fēn zhōng jiāo biǎo， lòu xiàng yě shǎo le。\nnǎ yí xiàng yǒu jì lù zhī chí？",
+        "englishTranslation": "Which conclusion is supported by this account?",
+        "optionA": "她取消了午休来赶进度",
+        "optionB": "准备花了时间，却减少了遗漏",
+        "optionC": "她把核对任务交给了别人",
+        "optionD": "交表时间比过去晚了十分钟",
+        "optionPinyin": [
+          "tā qǔ xiāo le wǔ xiū lái gǎn jìn dù",
+          "zhǔn bèi huā le shí jiān， què jiǎn shǎo le yí lòu",
+          "tā bǎ hé duì rèn wù jiāo gěi le bié rén",
+          "jiāo biǎo shí jiān bǐ guò qù wǎn le shí fēn zhōng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "先用五分钟 describes a small investment in preparation. 漏项也少了 and 早十分钟交表 show fewer omissions and earlier delivery."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-practice-without-injury",
+        "questionText": "小队规定，只有连续两次练习都能把动作做稳，才增加下一次的强度。阿青上次还站不稳，这次已经能做稳了。\n按规定，下次该怎么安排？",
+        "pinyin": "xiǎo duì guī dìng， zhǐ yǒu lián xù liǎng cì liàn xí dōu néng bǎ dòng zuò zuò wěn， cái zēng jiā xià yí cì de qiáng dù。 ā qīng shàng cì hái zhàn bù wěn， zhè cì yǐ jīng néng zuò wěn le。\nàn guī dìng， xià cì gāi zěn me ān pái？",
+        "englishTranslation": "Under the team’s rule, what should happen at the next session?",
+        "optionA": "先按原来的强度再练一次",
+        "optionB": "马上把强度加倍",
+        "optionC": "取消所有练习",
+        "optionD": "只看别人练了几组",
+        "optionPinyin": [
+          "xiān àn yuán lái de qiáng dù zài liàn yí cì",
+          "mǎ shàng bǎ qiáng dù jiā bèi",
+          "qǔ xiāo suǒ yǒu liàn xí",
+          "zhǐ kàn bié rén liàn le jǐ zǔ"
+        ],
+        "correctAnswer": "A",
+        "explanation": "只有连续两次…才… requires two stable sessions in a row. 阿青 has completed just one such session."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-food-and-evidence",
+        "questionText": "选购酸奶时，小邓不只看配料里有没有糖，还想知道每百克里糖的___。",
+        "pinyin": "xuǎn gòu suān nǎi shí， xiǎo dèng bù zhǐ kàn pèi liào lǐ yǒu méi yǒu táng， hái xiǎng zhī dào měi bǎi kè lǐ táng de ___。",
+        "englishTranslation": "What information does Deng want beyond whether sugar is present?",
+        "optionA": "成分",
+        "optionB": "含量",
+        "optionC": "营养",
+        "optionD": "依据",
+        "optionPinyin": [
+          "chéng fèn",
+          "hán liàng",
+          "yíng yǎng",
+          "yī jù"
+        ],
+        "correctAnswer": "B",
+        "explanation": "含量 tells how much of a substance is present in a given amount. A list of 成分 names the ingredients but does not necessarily give their quantities."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-asking-for-support",
+        "questionText": "她没急着给建议，而是耐心地___朋友的诉说。",
+        "pinyin": "tā méi jí zhe gěi jiàn yì， ér shì nài xīn de ___ péng yǒu de sù shuō。",
+        "englishTranslation": "Which verb describes giving a friend one’s full attention?",
+        "optionA": "拒绝",
+        "optionB": "打断",
+        "optionC": "倾听",
+        "optionD": "承担",
+        "optionPinyin": [
+          "jù jué",
+          "dǎ duàn",
+          "qīng tīng",
+          "chéng dān"
+        ],
+        "correctAnswer": "C",
+        "explanation": "倾听 means to listen attentively. 没急着给建议 emphasizes hearing the friend out before proposing anything."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-rest-that-works",
+        "questionText": "窗口必须随时有人值班，所以两位同事商量好___休息。",
+        "pinyin": "chuāng kǒu bì xū suí shí yǒu rén zhí bān， suǒ yǐ liǎng wèi tóng shì shāng liang hǎo ___ xiū xi。",
+        "englishTranslation": "How can both staff members take a break while keeping the desk staffed?",
+        "optionA": "同时",
+        "optionB": "轮流",
+        "optionC": "集中",
+        "optionD": "反复",
+        "optionPinyin": [
+          "tóng shí",
+          "lún liú",
+          "jí zhōng",
+          "fǎn fù"
+        ],
+        "correctAnswer": "B",
+        "explanation": "轮流休息 means taking turns. It leaves one person on duty while the other rests."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-practice-without-injury",
+        "questionText": "练习时请___身体平衡，不要急着加快速度。",
+        "pinyin": "liàn xí shí qǐng ___ shēn tǐ píng héng， bú yào jí zhe jiā kuài sù dù。",
+        "englishTranslation": "Choose the verb that goes with maintaining a state.",
+        "optionA": "保持",
+        "optionB": "坚持",
+        "optionC": "反复",
+        "optionD": "预防",
+        "optionPinyin": [
+          "bǎo chí",
+          "jiān chí",
+          "fǎn fù",
+          "yù fáng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "保持平衡 describes maintaining balance. 坚持 would naturally go with an activity, such as 坚持练习."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-food-and-evidence",
+        "questionText": "两款饼干每份的重量不同，___不能只看每份的含糖量来判断哪款每百克含糖更少。",
+        "pinyin": "liǎng kuǎn bǐng gān měi fèn de zhòng liàng bù tóng， ___ bù néng zhǐ kàn měi fèn de hán táng liàng lái pàn duàn nǎ kuǎn měi bǎi kè hán táng gèng shǎo。",
+        "englishTranslation": "Introduce the result of the difference in serving weights.",
+        "optionA": "因此",
+        "optionB": "由于",
+        "optionC": "除非",
+        "optionD": "尽管",
+        "optionPinyin": [
+          "yīn cǐ",
+          "yóu yú",
+          "chú fēi",
+          "jǐn guǎn"
+        ],
+        "correctAnswer": "A",
+        "explanation": "因此 introduces the consequence of the different serving weights. 由于 would mark the cause instead."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-asking-for-support",
+        "questionText": "他晚些时候才回复，___就是不愿意帮忙，也许只是没看到消息。",
+        "pinyin": "tā wǎn xiē shí hòu cái huí fù， ___ jiù shì bú yuàn yì bāng máng， yě xǔ zhǐ shì méi kàn dào xiāo xi。",
+        "englishTranslation": "Question the assumption that a late reply proves unwillingness.",
+        "optionA": "必定",
+        "optionB": "果然",
+        "optionC": "难怪",
+        "optionD": "未必",
+        "optionPinyin": [
+          "bì dìng",
+          "guǒ rán",
+          "nán guài",
+          "wèi bì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "未必 means ‘not necessarily’. The alternative explanation after 也许 shows why the conclusion is uncertain."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-5-unit-5-checkpoint",
+    "title": "HSK 5 Unit 5 Checkpoint · Lessons 17–20",
+    "description": "Interpret exhibit labels, connect stage choices with their effects, adapt an old craft and compare firsthand accounts.",
+    "unitNumber": 5,
+    "lessonRange": "Lessons 17–20",
+    "endLessonNumber": 20,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-a-small-exhibition",
+        "audioText": "那就把已知的写在标签上，再注明年代未确认。",
+        "questionText": "说话人建议怎样写标签？",
+        "pinyin": "shuō huà rén jiàn yì zěn yàng xiě biāo qiān？",
+        "englishTranslation": "How should the label deal with the object’s history?",
+        "optionA": "等年代确定后再写全部内容",
+        "optionB": "写明已知情况，注明年代待查",
+        "optionC": "先填一个大概的年份",
+        "optionD": "只写物品的年代",
+        "optionPinyin": [
+          "děng nián dài què dìng hòu zài xiě quán bù nèi róng",
+          "xiě míng yǐ zhī qíng kuàng， zhù míng nián dài dài chá",
+          "xiān tián yí gè dà gài de nián fèn",
+          "zhǐ xiě wù pǐn de nián dài"
+        ],
+        "correctAnswer": "B",
+        "explanation": "把已知的写在标签上 preserves what is known, and 年代未确认 marks the date as unresolved."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-notes-on-a-performance",
+        "audioText": "这不仅推动了情节，还让观众感觉到人物越来越着急。",
+        "questionText": "除了推动情节，这个片段还产生了什么效果？",
+        "pinyin": "chú le tuī dòng qíng jié， zhè ge piàn duàn hái chǎn shēng le shén me xiào guǒ？",
+        "englishTranslation": "Besides moving the plot forward, what effect did the scene have?",
+        "optionA": "让观众忘记了人物的身份",
+        "optionB": "使演出提前结束",
+        "optionC": "让观众感到人物越来越着急",
+        "optionD": "使演员有时间换衣服",
+        "optionPinyin": [
+          "ràng guān zhòng wàng jì le rén wù de shēn fèn",
+          "shǐ yǎn chū tí qián jié shù",
+          "ràng guān zhòng gǎn dào rén wù yuè lái yuè zháo jí",
+          "shǐ yǎn yuán yǒu shí jiān huàn yī fu"
+        ],
+        "correctAnswer": "C",
+        "explanation": "还 introduces a second effect. 越来越着急 describes a character’s growing anxiety as perceived by the audience."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-local-craft-new-use",
+        "audioText": "提手也要试试。空袋提着都觉得细，何况装满水果。",
+        "questionText": "为什么说话人想试一试提手？",
+        "pinyin": "wèi shén me shuō huà rén xiǎng shì yi shì tí shǒu？",
+        "englishTranslation": "Why does the speaker want to test the handles?",
+        "optionA": "空袋已经装不下水果",
+        "optionB": "原有图案容易掉色",
+        "optionC": "装满水果后袋口太宽",
+        "optionD": "空袋提着就觉得提手细",
+        "optionPinyin": [
+          "kōng dài yǐ jīng zhuāng bú xià shuǐ guǒ",
+          "yuán yǒu tú àn róng yì diào sè",
+          "zhuāng mǎn shuǐ guǒ hòu dài kǒu tài kuān",
+          "kōng dài tí zhe jiù jué de tí shǒu xì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "空袋…都觉得细 establishes the worry even without a load. 何况 suggests that adding fruit will make the problem more obvious."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-who-gets-to-tell-the-story",
+        "questionText": "师傅说修鞋摊冬天搬到了桥边，老顾客却记得是春天。两人都说搬摊那天借了邻居的车。\n哪项细节得到了两人的共同确认？",
+        "pinyin": "shī fu shuō xiū xié tān dōng tiān bān dào le qiáo biān， lǎo gù kè què jì de shì chūn tiān。 liǎng rén dōu shuō bān tān nà tiān jiè le lín jū de chē。\nnǎ xiàng xì jié dé dào le liǎng rén de gòng tóng què rèn？",
+        "englishTranslation": "Which detail do both accounts support?",
+        "optionA": "搬摊那天是春天",
+        "optionB": "搬摊时借过邻居的车",
+        "optionC": "搬摊那天是冬天",
+        "optionD": "车是师傅自己买的",
+        "optionPinyin": [
+          "bān tān nà tiān shì chūn tiān",
+          "bān tān shí jiè guò lín jū de chē",
+          "bān tān nà tiān shì dōng tiān",
+          "chē shì shī fu zì jǐ mǎi de"
+        ],
+        "correctAnswer": "B",
+        "explanation": "两人都说 signals agreement about borrowing the vehicle. The season is the point on which the accounts differ."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-a-small-exhibition",
+        "questionText": "展柜里有一张一九八〇年拍的照片，照片中的木椅今天也在展出。有人据此说木椅是一九八〇年做的。\n照片能证明什么？",
+        "pinyin": "zhǎn guì lǐ yǒu yì zhāng yī jiǔ bā líng nián pāi de zhào piàn， zhào piàn zhōng de mù yǐ jīn tiān yě zài zhǎn chū。 yǒu rén jù cǐ shuō mù yǐ shì yī jiǔ bā líng nián zuò de。\nzhào piàn néng zhèng míng shén me？",
+        "englishTranslation": "What can the photograph establish about the chair?",
+        "optionA": "拍照时这把椅子已经存在",
+        "optionB": "椅子就是拍照那年做的",
+        "optionC": "木椅从未修复过",
+        "optionD": "拍照的人做了这把椅子",
+        "optionPinyin": [
+          "pāi zhào shí zhè bǎ yǐ zi yǐ jīng cún zài",
+          "yǐ zi jiù shì pāi zhào nà nián zuò de",
+          "mù yǐ cóng wèi xiū fù guò",
+          "pāi zhào de rén zuò le zhè bǎ yǐ zi"
+        ],
+        "correctAnswer": "A",
+        "explanation": "A dated photo puts the chair in existence by that date. It cannot distinguish a new chair from one made many years earlier."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-local-craft-new-use",
+        "questionText": "老师傅换了更结实的线，却没有改祖母教他的收边方法。他说：“袋子要能用得久，也要让人看得出是谁教我的。”\n这段话体现了怎样的选择？",
+        "pinyin": "lǎo shī fu huàn le gèng jiē shi de xiàn， què méi yǒu gǎi zǔ mǔ jiāo tā de shōu biān fāng fǎ。 tā shuō：“dài zi yào néng yòng de jiǔ， yě yào ràng rén kàn de chū shì shuí jiāo wǒ de。”\nzhè duàn huà tǐ xiàn le zěn yàng de xuǎn zé？",
+        "englishTranslation": "What choice has the craftsperson made?",
+        "optionA": "照搬旧材料，改变收边方法",
+        "optionB": "放弃实用性，只考虑外观",
+        "optionC": "统一所有布袋的图案",
+        "optionD": "改良材料，保留传统手艺",
+        "optionPinyin": [
+          "zhào bān jiù cái liào， gǎi biàn shōu biān fāng fǎ",
+          "fàng qì shí yòng xìng， zhǐ kǎo lǜ wài guān",
+          "tǒng yī suǒ yǒu bù dài de tú àn",
+          "gǎi liáng cái liào， bǎo liú chuán tǒng shǒu yì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "更结实的线 is a change in material, whereas 没有改…收边方法 preserves the technique passed down in the family."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-notes-on-a-performance",
+        "questionText": "鼓声起初很慢，后来越来越快，演员的脚步也跟着变快。这里变化最明显的是___。",
+        "pinyin": "gǔ shēng qǐ chū hěn màn， hòu lái yuè lái yuè kuài， yǎn yuán de jiǎo bù yě gēn zhe biàn kuài。 zhè lǐ biàn huà zuì míng xiǎn de shì ___。",
+        "englishTranslation": "Which aspect of the performance changes most clearly?",
+        "optionA": "舞台",
+        "optionB": "观众",
+        "optionC": "情节",
+        "optionD": "节奏",
+        "optionPinyin": [
+          "wǔ tái",
+          "guān zhòng",
+          "qíng jié",
+          "jié zòu"
+        ],
+        "correctAnswer": "D",
+        "explanation": "节奏 is the pace or rhythm, illustrated by the accelerating drumbeat and footsteps. The setting and audience need not have changed."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-who-gets-to-tell-the-story",
+        "questionText": "采访稿中加了引号的那句话没有改过一个字，保留的是受访者的___。",
+        "pinyin": "cǎi fǎng gǎo zhōng jiā le yǐn hào de nà jù huà méi yǒu gǎi guò yí gè zì， bǎo liú de shì shòu fǎng zhě de ___。",
+        "englishTranslation": "What does a word-for-word quotation preserve?",
+        "optionA": "语气",
+        "optionB": "回忆",
+        "optionC": "原话",
+        "optionD": "来源",
+        "optionPinyin": [
+          "yǔ qì",
+          "huí yì",
+          "yuán huà",
+          "lái yuán"
+        ],
+        "correctAnswer": "C",
+        "explanation": "原话 means the exact words someone used. A written quotation can preserve the wording without reproducing the speaker’s tone of voice."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-small-exhibition",
+        "questionText": "这只旧钟坏了多年，经过师傅的___，现在又能准时报时了。",
+        "pinyin": "zhè zhī jiù zhōng huài le duō nián， jīng guò shī fu de ___， xiàn zài yòu néng zhǔn shí bào shí le。",
+        "englishTranslation": "Which intervention made the old clock work again?",
+        "optionA": "收藏",
+        "optionB": "陈列",
+        "optionC": "修复",
+        "optionD": "纪念",
+        "optionPinyin": [
+          "shōu cáng",
+          "chén liè",
+          "xiū fù",
+          "jì niàn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "修复 means to restore a damaged object. Collecting or displaying the clock would not in itself make it work again."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-notes-on-a-performance",
+        "questionText": "这段独白不仅交代了人物的过去，___解释了他为什么离开家乡。",
+        "pinyin": "zhè duàn dú bái bù jǐn jiāo dài le rén wù de guò qù， ___ jiě shì le tā wèi shén me lí kāi jiā xiāng。",
+        "englishTranslation": "Add a second function of the monologue to the first.",
+        "optionA": "还",
+        "optionB": "却",
+        "optionC": "才",
+        "optionD": "否则",
+        "optionPinyin": [
+          "hái",
+          "què",
+          "cái",
+          "fǒu zé"
+        ],
+        "correctAnswer": "A",
+        "explanation": "不仅…还… presents two contributions: revealing the past and explaining the departure. Neither is an exception to the other."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-local-craft-new-use",
+        "questionText": "这根线连空袋子的重量都承受不了，___装满书的袋子呢？",
+        "pinyin": "zhè gēn xiàn lián kōng dài zi de zhòng liàng dōu chéng shòu bù liǎo， ___ zhuāng mǎn shū de dài zi ne？",
+        "englishTranslation": "Introduce the more demanding case in this rhetorical question.",
+        "optionA": "何况",
+        "optionB": "尽管",
+        "optionC": "于是",
+        "optionD": "既然",
+        "optionPinyin": [
+          "hé kuàng",
+          "jǐn guǎn",
+          "yú shì",
+          "jì rán"
+        ],
+        "correctAnswer": "A",
+        "explanation": "何况 means ‘let alone’. If the thread cannot support an empty bag, it is even less likely to hold one filled with books."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-who-gets-to-tell-the-story",
+        "questionText": "自从展览开幕___，已经有十多位居民来补充自己的故事。",
+        "pinyin": "zì cóng zhǎn lǎn kāi mù ___， yǐ jīng yǒu shí duō wèi jū mín lái bǔ chōng zì jǐ de gù shì。",
+        "englishTranslation": "Complete the expression for the period from opening day up to now.",
+        "optionA": "之前",
+        "optionB": "以来",
+        "optionC": "为止",
+        "optionD": "期间",
+        "optionPinyin": [
+          "zhī qián",
+          "yǐ lái",
+          "wéi zhǐ",
+          "qī jiān"
+        ],
+        "correctAnswer": "B",
+        "explanation": "自从…以来 marks an interval extending from a past event to the present. 已经 reports the accumulated visits during that interval."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-5-unit-6-checkpoint",
+    "title": "HSK 5 Unit 6 Checkpoint · Lessons 21–24",
+    "description": "Connect travel arrangements, find an accessible route and interpret changes to transport and signs.",
+    "unitNumber": 6,
+    "lessonRange": "Lessons 21–24",
+    "endLessonNumber": 24,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-a-trip-and-a-backup-plan",
+        "audioText": "从车站到旅馆的车十点开，万一列车晚点怎么办？",
+        "questionText": "说话人担心列车晚点会影响哪一段行程？",
+        "pinyin": "shuō huà rén dān xīn liè chē wǎn diǎn huì yǐng xiǎng nǎ yí duàn xíng chéng？",
+        "englishTranslation": "Which connection might be affected by a late train?",
+        "optionA": "从旅馆到机场的车",
+        "optionB": "从家到车站的车",
+        "optionC": "从车站到旅馆的车",
+        "optionD": "从机场到旅馆的车",
+        "optionPinyin": [
+          "cóng lǚ guǎn dào jī chǎng de chē",
+          "cóng jiā dào chē zhàn de chē",
+          "cóng chē zhàn dào lǚ guǎn de chē",
+          "cóng jī chǎng dào lǚ guǎn de chē"
+        ],
+        "correctAnswer": "C",
+        "explanation": "从车站到旅馆 identifies the next leg. The ten o’clock departure is what makes a late train a problem."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-an-accessible-route",
+        "audioText": "导航说北门最近，可是我推婴儿车，那里有坡道吗？",
+        "questionText": "虽然北门最近，说话人为什么还要问路？",
+        "pinyin": "suī rán běi mén zuì jìn， shuō huà rén wèi shén me hái yào wèn lù？",
+        "englishTranslation": "Why does the speaker ask about the nearest entrance?",
+        "optionA": "带着行李，想找寄存处",
+        "optionB": "推着婴儿车，得确认有没有坡道",
+        "optionC": "赶时间，想找最近的车站",
+        "optionD": "带着孩子，想避开施工区",
+        "optionPinyin": [
+          "dài zhe xíng li， xiǎng zhǎo jì cún chù",
+          "tuī zhe yīng ér chē， děi què rèn yǒu méi yǒu pō dào",
+          "gǎn shí jiān， xiǎng zhǎo zuì jìn de chē zhàn",
+          "dài zhe hái zi， xiǎng bì kāi shī gōng qū"
+        ],
+        "correctAnswer": "B",
+        "explanation": "推婴儿车 explains the need for a 坡道, or ramp. Distance alone cannot tell the speaker whether the route is usable."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-a-map-with-better-signs",
+        "audioText": "我们请没来过的两个人按新标志走一次。",
+        "questionText": "说话人打算请谁试走这条路线？",
+        "pinyin": "shuō huà rén dǎ suàn qǐng shuí shì zǒu zhè tiáo lù xiàn？",
+        "englishTranslation": "Who will be asked to try the route?",
+        "optionA": "两位设计标志的人",
+        "optionB": "两个天天经过的居民",
+        "optionC": "两名负责指路的志愿者",
+        "optionD": "两个没来过这里的人",
+        "optionPinyin": [
+          "liǎng wèi shè jì biāo zhì de rén",
+          "liǎng gè tiān tiān jīng guò de jū mín",
+          "liǎng míng fù zé zhǐ lù de zhì yuàn zhě",
+          "liǎng gè méi lái guò zhè lǐ de rén"
+        ],
+        "correctAnswer": "D",
+        "explanation": "没来过 describes first-time visitors. They have to follow the signs without relying on previous knowledge."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-a-neighbourhood-after-rain",
+        "questionText": "通知说：“原站台已清理完毕，车辆仍在超市门口临时停靠。待前方路段恢复通行后再迁回。”\n现在乘客应该到哪里等车？",
+        "pinyin": "tōng zhī shuō：“yuán zhàn tái yǐ qīng lǐ wán bì， chē liàng réng zài chāo shì mén kǒu lín shí tíng kào。 dài qián fāng lù duàn huī fù tōng xíng hòu zài qiān huí。”\nxiàn zài chéng kè yīng gāi dào nǎ lǐ děng chē？",
+        "englishTranslation": "Where should passengers wait for the bus now?",
+        "optionA": "超市门口",
+        "optionB": "原站台",
+        "optionC": "封闭路段中间",
+        "optionD": "超市后门",
+        "optionPinyin": [
+          "chāo shì mén kǒu",
+          "yuán zhàn tái",
+          "fēng bì lù duàn zhōng jiān",
+          "chāo shì hòu mén"
+        ],
+        "correctAnswer": "A",
+        "explanation": "仍在…停靠 gives the current stop. 待…后再迁回 makes the return conditional on reopening the road, not just cleaning the platform."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-a-trip-and-a-backup-plan",
+        "questionText": "小杨预订了去西安的车票。旅馆下午六点停止办理入住，列车预计晚上七点才到，他给前台打了电话。\n他最有必要确认什么？",
+        "pinyin": "xiǎo yáng yù dìng le qù xī ān de chē piào。 lǚ guǎn xià wǔ liù diǎn tíng zhǐ bàn lǐ rù zhù， liè chē yù jì wǎn shang qī diǎn cái dào， tā gěi qián tái dǎ le diàn huà。\ntā zuì yǒu bì yào què rèn shén me？",
+        "englishTranslation": "What does Yang most need to confirm with reception?",
+        "optionA": "车票上有没有座位号",
+        "optionB": "车站有几个出口",
+        "optionC": "能否在停止办理后入住",
+        "optionD": "列车上是否提供晚饭",
+        "optionPinyin": [
+          "chē piào shàng yǒu méi yǒu zuò wèi hào",
+          "chē zhàn yǒu jǐ gè chū kǒu",
+          "néng fǒu zài tíng zhǐ bàn lǐ hòu rù zhù",
+          "liè chē shàng shì fǒu tí gōng wǎn fàn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "The expected arrival is an hour after reception stops check-in. A late arrival arrangement addresses that specific conflict."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-an-accessible-route",
+        "questionText": "广场东侧的坡道正在维修。告示写着：“步行可走南门台阶，轮椅请沿围墙向西绕行一百米。”\n哪位访客最需要绕行？",
+        "pinyin": "guǎng chǎng dōng cè de pō dào zhèng zài wéi xiū。 gào shì xiě zhe：“bù xíng kě zǒu nán mén tái jiē， lún yǐ qǐng yán wéi qiáng xiàng xī rào xíng yì bǎi mǐ。”\nnǎ wèi fǎng kè zuì xū yào rào xíng？",
+        "englishTranslation": "Which visitor most needs to take the detour?",
+        "optionA": "步行从南门进场的人",
+        "optionB": "使用轮椅的访客",
+        "optionC": "正在南门等朋友的人",
+        "optionD": "负责维修坡道的工人",
+        "optionPinyin": [
+          "bù xíng cóng nán mén jìn chǎng de rén",
+          "shǐ yòng lún yǐ de fǎng kè",
+          "zhèng zài nán mén děng péng yǒu de rén",
+          "fù zé wéi xiū pō dào de gōng rén"
+        ],
+        "correctAnswer": "B",
+        "explanation": "轮椅请…绕行 expressly directs wheelchair users west while the eastern ramp is under repair. The southern route has steps."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-neighbourhood-after-rain",
+        "questionText": "大雨过后，下水道被落叶堵住了。工人赶来___下水道，路面的水才慢慢退去。",
+        "pinyin": "dà yǔ guò hòu， xià shuǐ dào bèi luò yè dǔ zhù le。 gōng rén gǎn lái ___ xià shuǐ dào， lù miàn de shuǐ cái màn màn tuì qù。",
+        "englishTranslation": "Which action allowed water to drain from the road?",
+        "optionA": "维持",
+        "optionB": "疏通",
+        "optionC": "绕行",
+        "optionD": "通知",
+        "optionPinyin": [
+          "wéi chí",
+          "shū tōng",
+          "rào xíng",
+          "tōng zhī"
+        ],
+        "correctAnswer": "B",
+        "explanation": "疏通 means to clear a blockage. It directly reverses the problem in 被落叶堵住了."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-map-with-better-signs",
+        "questionText": "志愿者把路口那座红色钟楼当作___，让游客看到钟楼就向左转。",
+        "pinyin": "zhì yuàn zhě bǎ lù kǒu nà zuò hóng sè zhōng lóu dàng zuò ___， ràng yóu kè kàn dào zhōng lóu jiù xiàng zuǒ zhuǎn。",
+        "englishTranslation": "What role does the clock tower play in these directions?",
+        "optionA": "符号",
+        "optionB": "路线",
+        "optionC": "距离",
+        "optionD": "地标",
+        "optionPinyin": [
+          "fú hào",
+          "lù xiàn",
+          "jù lí",
+          "dì biāo"
+        ],
+        "correctAnswer": "D",
+        "explanation": "A 地标 is a recognizable physical landmark used for orientation. A 符号 would be a symbol such as an arrow on a map."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-trip-and-a-backup-plan",
+        "questionText": "暴雨使上午的航班___了两小时，飞机中午才起飞。",
+        "pinyin": "bào yǔ shǐ shàng wǔ de háng bān ___ le liǎng xiǎo shí， fēi jī zhōng wǔ cái qǐ fēi。",
+        "englishTranslation": "What happened to the flight that finally took off at noon?",
+        "optionA": "延误",
+        "optionB": "取消",
+        "optionC": "预订",
+        "optionD": "衔接",
+        "optionPinyin": [
+          "yán wù",
+          "qǔ xiāo",
+          "yù dìng",
+          "xián jiē"
+        ],
+        "correctAnswer": "A",
+        "explanation": "延误了两小时 describes a two-hour delay. 才起飞 confirms the flight took place, so 取消 would contradict the final clause."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-an-accessible-route",
+        "questionText": "___反复出现的问路问题，服务台重新画了一张路线图。",
+        "pinyin": "___ fǎn fù chū xiàn de wèn lù wèn tí， fú wù tái chóng xīn huà le yì zhāng lù xiàn tú。",
+        "englishTranslation": "Introduce the specific problem the new map was designed to address.",
+        "optionA": "尽管",
+        "optionB": "自从",
+        "optionC": "除非",
+        "optionD": "针对",
+        "optionPinyin": [
+          "jǐn guǎn",
+          "zì cóng",
+          "chú fēi",
+          "zhēn duì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "针对 identifies the problem a measure targets. Here the repeated requests for directions prompted the redesign."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-a-neighbourhood-after-rain",
+        "questionText": "大桥封闭了三天，今天上午终于___通行。",
+        "pinyin": "dà qiáo fēng bì le sān tiān， jīn tiān shàng wǔ zhōng yú ___ tōng xíng。",
+        "englishTranslation": "Choose the verb for a service becoming available again.",
+        "optionA": "维持",
+        "optionB": "采取",
+        "optionC": "恢复",
+        "optionD": "堵塞",
+        "optionPinyin": [
+          "wéi chí",
+          "cǎi qǔ",
+          "huī fù",
+          "dǔ sè"
+        ],
+        "correctAnswer": "C",
+        "explanation": "恢复通行 means that traffic can pass again after an interruption. 维持 would imply that passage continued without a break."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-a-map-with-better-signs",
+        "questionText": "路牌上红色的箭头比灰色的箭头___得多，隔着马路也看得见。",
+        "pinyin": "lù pái shàng hóng sè de jiàn tóu bǐ huī sè de jiàn tóu ___ de duō， gé zhe mǎ lù yě kàn de jiàn。",
+        "englishTranslation": "Compare how easily two arrows can be seen from a distance.",
+        "optionA": "明显",
+        "optionB": "明确",
+        "optionC": "统一",
+        "optionD": "缩短",
+        "optionPinyin": [
+          "míng xiǎn",
+          "míng què",
+          "tǒng yī",
+          "suō duǎn"
+        ],
+        "correctAnswer": "A",
+        "explanation": "明显得多 means much more noticeable. 隔着马路也看得见 tells us how visible the arrow is, not how clearly it gives directions."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-5-unit-7-checkpoint",
+    "title": "HSK 5 Unit 7 Checkpoint · Lessons 25–28",
+    "description": "Read river observations, reuse materials, distinguish forecasts from measurements and evaluate an energy-saving rule.",
+    "unitNumber": 7,
+    "lessonRange": "Lessons 25–28",
+    "endLessonNumber": 28,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-where-the-river-goes",
+        "audioText": "那我们在上游和河口各记一次水位？",
+        "questionText": "按说话人的建议，水位应该在哪里记录？",
+        "pinyin": "àn shuō huà rén de jiàn yì， shuǐ wèi yīng gāi zài nǎ lǐ jì lù？",
+        "englishTranslation": "Where does the speaker propose recording the water level?",
+        "optionA": "只在桥的两侧",
+        "optionB": "河口同一个点测两次",
+        "optionC": "只在上游设两个点",
+        "optionD": "上游和河口各一个点",
+        "optionPinyin": [
+          "zhǐ zài qiáo de liǎng cè",
+          "hé kǒu tóng yí gè diǎn cè liǎng cì",
+          "zhǐ zài shàng yóu shè liǎng gè diǎn",
+          "shàng yóu hé hé kǒu gè yí gè diǎn"
+        ],
+        "correctAnswer": "D",
+        "explanation": "上游和河口 lists two distinct locations. 各记一次 means once at each one, not twice at the same site."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-materials-and-waste",
+        "audioText": "我想用几个旧箱子装新书，破损的也能用吗？",
+        "questionText": "说话人对旧箱子有什么疑问？",
+        "pinyin": "shuō huà rén duì jiù xiāng zi yǒu shén me yí wèn？",
+        "englishTranslation": "What does the speaker want to know about the old boxes?",
+        "optionA": "有破损的能否装新书",
+        "optionB": "新书是否都要回收",
+        "optionC": "完整的能否全部卖掉",
+        "optionD": "装书的箱子放在哪里",
+        "optionPinyin": [
+          "yǒu pò sǔn de néng fǒu zhuāng xīn shū",
+          "xīn shū shì fǒu dōu yào huí shōu",
+          "wán zhěng de néng fǒu quán bù mài diào",
+          "zhuāng shū de xiāng zi fàng zài nǎ lǐ"
+        ],
+        "correctAnswer": "A",
+        "explanation": "破损的也能用吗 asks whether the damaged cartons will work too. 装新书 gives the proposed use."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-measuring-weather",
+        "audioText": "昨天说不会下雨，今天怎么又预计下午有小雨？",
+        "questionText": "跟昨天听到的相比，今天的预报有什么变化？",
+        "pinyin": "gēn zuó tiān tīng dào de xiāng bǐ， jīn tiān de yù bào yǒu shén me biàn huà？",
+        "englishTranslation": "How does today’s forecast differ from what the speaker heard yesterday?",
+        "optionA": "从小雨改为全天有大雨",
+        "optionB": "从早晨下雨改为夜里下雨",
+        "optionC": "从下午下雨改为全天无雨",
+        "optionD": "从无雨改为下午可能有小雨",
+        "optionPinyin": [
+          "cóng xiǎo yǔ gǎi wéi quán tiān yǒu dà yǔ",
+          "cóng zǎo chén xià yǔ gǎi wéi yè lǐ xià yǔ",
+          "cóng xià wǔ xià yǔ gǎi wéi quán tiān wú yǔ",
+          "cóng wú yǔ gǎi wéi xià wǔ kě néng yǒu xiǎo yǔ"
+        ],
+        "correctAnswer": "D",
+        "explanation": "昨天说不会下雨 contrasts with 今天…预计下午有小雨. 预计 describes an expectation, not rain already observed."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-shared-choices",
+        "questionText": "图书馆改为按区关灯后，用电量下降了。不过当月闭馆维修了五天，馆长说还不能急着下结论。\n馆长担心什么？",
+        "pinyin": "tú shū guǎn gǎi wéi àn qū guān dēng hòu， yòng diàn liàng xià jiàng le。 bú guò dāng yuè bì guǎn wéi xiū le wǔ tiān， guǎn zhǎng shuō hái bù néng jí zhe xià jié lùn。\nguǎn zhǎng dān xīn shén me？",
+        "englishTranslation": "What is the director concerned about?",
+        "optionA": "图书馆没有记录用电量",
+        "optionB": "新规则导致维修时间延长",
+        "optionC": "分区关灯已经被取消",
+        "optionD": "闭馆也可能使耗电量下降",
+        "optionPinyin": [
+          "tú shū guǎn méi yǒu jì lù yòng diàn liàng",
+          "xīn guī zé dǎo zhì wéi xiū shí jiān yán cháng",
+          "fēn qū guān dēng yǐ jīng bèi qǔ xiāo",
+          "bì guǎn yě kě néng shǐ hào diàn liàng xià jiàng"
+        ],
+        "correctAnswer": "D",
+        "explanation": "闭馆维修了五天 gives another plausible reason for the decline. The figures alone cannot isolate the effect of the lighting rule."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-where-the-river-goes",
+        "questionText": "上午河口的水往海里流，下午潮水上涨时，河口的水却往回流。上游两次观察到的流向相同。\n哪句话符合这两次观察？",
+        "pinyin": "shàng wǔ hé kǒu de shuǐ wǎng hǎi lǐ liú， xià wǔ cháo shuǐ shàng zhǎng shí， hé kǒu de shuǐ què wǎng huí liú。 shàng yóu liǎng cì guān chá dào de liú xiàng xiāng tóng。\nnǎ jù huà fú hé zhè liǎng cì guān chá？",
+        "englishTranslation": "Which statement is supported by the two observations?",
+        "optionA": "只有河口观察到流向改变",
+        "optionB": "整条河的水都往回流",
+        "optionC": "上游的水位一直没变",
+        "optionD": "河口每天只改变一次流向",
+        "optionPinyin": [
+          "zhǐ yǒu hé kǒu guān chá dào liú xiàng gǎi biàn",
+          "zhěng tiáo hé de shuǐ dōu wǎng huí liú",
+          "shàng yóu de shuǐ wèi yì zhí méi biàn",
+          "hé kǒu měi tiān zhǐ gǎi biàn yí cì liú xiàng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "上游…流向相同 rules out a change there. The observations concern direction, not water level or how often it changes each day."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-measuring-weather",
+        "questionText": "预报说降雨概率为八成。到傍晚，学校的雨量杯里没有水，城南站点却记录了五毫米降雨。\n哪种说法最准确？",
+        "pinyin": "yù bào shuō jiàng yǔ gài lǜ wéi bā chéng。 dào bàng wǎn， xué xiào de yǔ liàng bēi lǐ méi yǒu shuǐ， chéng nán zhàn diǎn què jì lù le wǔ háo mǐ jiàng yǔ。\nnǎ zhǒng shuō fǎ zuì zhǔn què？",
+        "englishTranslation": "Which description most accurately reports these figures?",
+        "optionA": "全市已有八成地区下了雨",
+        "optionB": "两处记录不同，八成指的是概率",
+        "optionC": "学校测到了八毫米降雨",
+        "optionD": "城南的降雨概率只有五成",
+        "optionPinyin": [
+          "quán shì yǐ yǒu bā chéng dì qū xià le yǔ",
+          "liǎng chù jì lù bù tóng， bā chéng zhǐ de shì gài lǜ",
+          "xué xiào cè dào le bā háo mǐ jiàng yǔ",
+          "chéng nán de jiàng yǔ gài lǜ zhǐ yǒu wǔ chéng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "八成 describes probability, whereas 五毫米 is a measured amount at one station. Neither figure gives the share of the city that received rain."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-materials-and-waste",
+        "questionText": "展览结束后，志愿者先把玻璃、金属和纸张分开放好，再交给回收站。第一步是___。",
+        "pinyin": "zhǎn lǎn jié shù hòu， zhì yuàn zhě xiān bǎ bō li、 jīn shǔ hé zhǐ zhāng fēn kāi fàng hǎo， zài jiāo gěi huí shōu zhàn。 dì yī bù shì ___。",
+        "englishTranslation": "What do the volunteers do first with the used materials?",
+        "optionA": "分类",
+        "optionB": "污染",
+        "optionC": "破损",
+        "optionD": "节省",
+        "optionPinyin": [
+          "fēn lèi",
+          "wū rǎn",
+          "pò sǔn",
+          "jié shěng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "分类 means sorting items into groups, here according to the material they are made of. 回收 follows that sorting step."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-shared-choices",
+        "questionText": "电脑关机后，旁边的打印机还亮着灯。最后离开的人要记得切断打印机的___。",
+        "pinyin": "diàn nǎo guān jī hòu， páng biān de dǎ yìn jī hái liàng zhe dēng。 zuì hòu lí kāi de rén yào jì de qiē duàn dǎ yìn jī de ___。",
+        "englishTranslation": "What does the last person need to switch off on the printer?",
+        "optionA": "照明",
+        "optionB": "电源",
+        "optionC": "区域",
+        "optionD": "效果",
+        "optionPinyin": [
+          "zhào míng",
+          "diàn yuán",
+          "qū yù",
+          "xiào guǒ"
+        ],
+        "correctAnswer": "B",
+        "explanation": "切断电源 means to disconnect the power supply. A lit indicator is the clue that the printer may still be receiving power."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-where-the-river-goes",
+        "questionText": "洪水过后，细沙和泥土留在田里。调查员要测量这层___有多厚。",
+        "pinyin": "hóng shuǐ guò hòu， xì shā hé ní tǔ liú zài tián lǐ。 diào chá yuán yào cè liáng zhè céng ___ yǒu duō hòu。",
+        "englishTranslation": "Which material did the flood leave on the field?",
+        "optionA": "潮水",
+        "optionB": "河口",
+        "optionC": "泥沙",
+        "optionD": "水位",
+        "optionPinyin": [
+          "cháo shuǐ",
+          "hé kǒu",
+          "ní shā",
+          "shuǐ wèi"
+        ],
+        "correctAnswer": "C",
+        "explanation": "泥沙 combines mud and sand carried by water. The question concerns the layer left behind after the flood, not the height of the water."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-materials-and-waste",
+        "questionText": "把废纸运走只能暂时腾出空间，不能从根本上___纸张浪费的问题。",
+        "pinyin": "bǎ fèi zhǐ yùn zǒu zhǐ néng zàn shí téng chū kōng jiān， bù néng cóng gēn běn shàng ___ zhǐ zhāng làng fèi de wèn tí。",
+        "englishTranslation": "Choose the verb for dealing with the underlying problem completely.",
+        "optionA": "使用",
+        "optionB": "解决",
+        "optionC": "分类",
+        "optionD": "利用",
+        "optionPinyin": [
+          "shǐ yòng",
+          "jiě jué",
+          "fēn lèi",
+          "lì yòng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "解决问题 means to solve a problem. 从根本上 makes clear that removing waste is not the same as preventing it."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-measuring-weather",
+        "questionText": "新规定说：“风力达到六级或超过六级就停航。”也就是说，风力在六级___就停航。",
+        "pinyin": "xīn guī dìng shuō：“fēng lì dá dào liù jí huò chāo guò liù jí jiù tíng háng。” yě jiù shì shuō， fēng lì zài liù jí ___ jiù tíng háng。",
+        "englishTranslation": "Select the expression that includes level six and all higher levels.",
+        "optionA": "以下",
+        "optionB": "以内",
+        "optionC": "以上",
+        "optionD": "左右",
+        "optionPinyin": [
+          "yǐ xià",
+          "yǐ nèi",
+          "yǐ shàng",
+          "zuǒ yòu"
+        ],
+        "correctAnswer": "C",
+        "explanation": "六级以上 includes level six and stronger winds. 左右 means approximately and would blur the threshold."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-shared-choices",
+        "questionText": "这个办法能减少浪费，操作起来也不难，很___试一试。",
+        "pinyin": "zhè gè bàn fǎ néng jiǎn shǎo làng fèi， cāo zuò qǐ lái yě bù nán， hěn ___ shì yi shì。",
+        "englishTranslation": "Evaluate the idea on its merits rather than stating an intention.",
+        "optionA": "打算",
+        "optionB": "必须",
+        "optionC": "值得",
+        "optionD": "准备",
+        "optionPinyin": [
+          "dǎ suàn",
+          "bì xū",
+          "zhí de",
+          "zhǔn bèi"
+        ],
+        "correctAnswer": "C",
+        "explanation": "很值得试一试 means it is well worth a try. 打算 would describe a person’s intention, not the merits of a proposal."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-5-unit-8-checkpoint",
+    "title": "HSK 5 Unit 8 Checkpoint · Lessons 29–32",
+    "description": "Reconcile conflicting memories, repair a mistake, negotiate a compromise and review a past decision.",
+    "unitNumber": 8,
+    "lessonRange": "Lessons 29–32",
+    "endLessonNumber": 32,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-opposing-memories",
+        "audioText": "我跟着志愿者从西门进的，没看见东门外的队。",
+        "questionText": "说话人为什么没看见排队的人？",
+        "pinyin": "shuō huà rén wèi shén me méi kàn jiàn pái duì de rén？",
+        "englishTranslation": "Why did the speaker miss the queue?",
+        "optionA": "买完票就离开了现场",
+        "optionB": "跟着志愿者从另一个门进了场",
+        "optionC": "到达时电影已经放完了",
+        "optionD": "在东门等朋友，没进场",
+        "optionPinyin": [
+          "mǎi wán piào jiù lí kāi le xiàn chǎng",
+          "gēn zhe zhì yuàn zhě cóng lìng yí gè mén jìn le chǎng",
+          "dào dá shí diàn yǐng yǐ jīng fàng wán le",
+          "zài dōng mén děng péng yǒu， méi jìn chǎng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "The speaker entered through 西门, while the queue was outside 东门. A different route explains why the line was not visible."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-an-apology-with-action",
+        "audioText": "既然新时间已经确定，我就给所有报名者发更正，再逐个确认。",
+        "questionText": "发出更正以后，说话人还打算做什么？",
+        "pinyin": "fā chū gēng zhèng yǐ hòu， shuō huà rén hái dǎ suàn zuò shén me？",
+        "englishTranslation": "What further action is planned after sending the correction?",
+        "optionA": "逐一跟报名者确认",
+        "optionB": "再投票选一次时间",
+        "optionC": "只通知已经到场的人",
+        "optionD": "把报名时间推迟一周",
+        "optionPinyin": [
+          "zhú yī gēn bào míng zhě què rèn",
+          "zài tóu piào xuǎn yí cì shí jiān",
+          "zhǐ tōng zhī yǐ jīng dào chǎng de rén",
+          "bǎ bào míng shí jiān tuī chí yì zhōu"
+        ],
+        "correctAnswer": "A",
+        "explanation": "再逐个确认 means following up one by one. Sending a group correction is only the first step."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-deciding-together",
+        "audioText": "能不能提前半小时开始，不把结束时间拖得太晚？",
+        "questionText": "关于排练时间，这项建议想解决什么问题？",
+        "pinyin": "guān yú pái liàn shí jiān， zhè xiàng jiàn yì xiǎng jiě jué shén me wèn tí？",
+        "englishTranslation": "What scheduling issue is this rehearsal suggestion intended to resolve?",
+        "optionA": "排练地点离车站太远",
+        "optionB": "参加排练的人太少",
+        "optionC": "每次排练的内容太多",
+        "optionD": "排练结束得太晚",
+        "optionPinyin": [
+          "pái liàn dì diǎn lí chē zhàn tài yuǎn",
+          "cān jiā pái liàn de rén tài shǎo",
+          "měi cì pái liàn de nèi róng tài duō",
+          "pái liàn jié shù de tài wǎn"
+        ],
+        "correctAnswer": "D",
+        "explanation": "提前半小时开始 is the proposed means. 不把结束时间拖得太晚 gives the purpose: avoiding a late finish."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-a-choice-told-in-retrospect",
+        "questionText": "停电时，负责人只知道楼下有空房，却不知道能坐多少人。他先暂停演出，等确认座位够了才让大家下楼。\n他没有立即换场地的原因是什么？",
+        "pinyin": "tíng diàn shí， fù zé rén zhǐ zhī dào lóu xià yǒu kōng fáng， què bù zhī dào néng zuò duō shǎo rén。 tā xiān zàn tíng yǎn chū， děng què rèn zuò wèi gòu le cái ràng dà jiā xià lóu。\ntā méi yǒu lì jí huàn chǎng dì de yuán yīn shì shén me？",
+        "englishTranslation": "Why did the organizer wait before moving the audience?",
+        "optionA": "楼下的房间已经有人用",
+        "optionB": "演员拒绝换地方",
+        "optionC": "新场地的容量还没确认",
+        "optionD": "楼上已经恢复供电",
+        "optionPinyin": [
+          "lóu xià de fáng jiān yǐ jīng yǒu rén yòng",
+          "yǎn yuán jù jué huàn dì fang",
+          "xīn chǎng dì de róng liàng hái méi què rèn",
+          "lóu shàng yǐ jīng huī fù gōng diàn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "有空房 confirms availability, not capacity. 等确认座位够了才… shows exactly which information had been missing."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-opposing-memories",
+        "questionText": "小胡说自己六点到门口时大门还关着，小周却说六点已经入场。后来发现，小胡看的是慢了十分钟的表，小周走的是侧门。\n哪项事实仍需核实？",
+        "pinyin": "xiǎo hú shuō zì jǐ liù diǎn dào mén kǒu shí dà mén hái guān zhe， xiǎo zhōu què shuō liù diǎn yǐ jīng rù chǎng。 hòu lái fā xiàn， xiǎo hú kàn de shì màn le shí fēn zhōng de biǎo， xiǎo zhōu zǒu de shì cè mén。\nnǎ xiàng shì shí réng xū hé shí？",
+        "englishTranslation": "Which point still needs to be checked?",
+        "optionA": "小周走的是哪个门",
+        "optionB": "小胡的表慢了多久",
+        "optionC": "大门究竟几点打开",
+        "optionD": "小胡到门口时表上是几点",
+        "optionPinyin": [
+          "xiǎo zhōu zǒu de shì nǎ gè mén",
+          "xiǎo hú de biǎo màn le duō jiǔ",
+          "dà mén jiū jìng jǐ diǎn dǎ kāi",
+          "xiǎo hú dào mén kǒu shí biǎo shàng shì jǐ diǎn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "The route and clock differences are known. Neither witness saw the main door open, so its exact opening time is still unconfirmed."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-deciding-together",
+        "questionText": "八个人赞成周五开会，两个人反对。主持人一问才知道，这两人周五要值班，而会议需要他们汇报数据。\n哪种做法最能回应少数人的顾虑？",
+        "pinyin": "bā gè rén zàn chéng zhōu wǔ kāi huì， liǎng gè rén fǎn duì。 zhǔ chí rén yí wèn cái zhī dào， zhè liǎng rén zhōu wǔ yào zhí bān， ér huì yì xū yào tā men huì bào shù jù。\nnǎ zhǒng zuò fǎ zuì néng huí yìng shǎo shù rén de gù lǜ？",
+        "englishTranslation": "What would best address the minority’s concern?",
+        "optionA": "商量一个汇报人也能参加的时间",
+        "optionB": "按原票数直接决定时间",
+        "optionC": "取消两人的汇报资格",
+        "optionD": "只请赞成的人再投一次票",
+        "optionPinyin": [
+          "shāng liang yí gè huì bào rén yě néng cān jiā de shí jiān",
+          "àn yuán piào shù zhí jiē jué dìng shí jiān",
+          "qǔ xiāo liǎng rén de huì bào zī gé",
+          "zhǐ qǐng zàn chéng de rén zài tóu yí cì piào"
+        ],
+        "correctAnswer": "A",
+        "explanation": "The two people object because they are on duty and also have to present the data. A new time addresses both the scheduling conflict and the meeting’s purpose."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-an-apology-with-action",
+        "questionText": "负责人先___了自己的错误，随后提出了补救办法。",
+        "pinyin": "fù zé rén xiān ___ le zì jǐ de cuò wù， suí hòu tí chū le bǔ jiù bàn fǎ。",
+        "englishTranslation": "Choose the verb for acknowledging one’s own mistake.",
+        "optionA": "认可",
+        "optionB": "赞成",
+        "optionC": "承认",
+        "optionD": "提醒",
+        "optionPinyin": [
+          "rèn kě",
+          "zàn chéng",
+          "chéng rèn",
+          "tí xǐng"
+        ],
+        "correctAnswer": "C",
+        "explanation": "承认错误 means to admit a mistake. 认可 means to accept or approve something, for example a proposed solution."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-a-choice-told-in-retrospect",
+        "questionText": "小李翻出当年的记录，重新想一想自己为什么那样决定。这是在___过去的选择。",
+        "pinyin": "xiǎo lǐ fān chū dāng nián de jì lù， chóng xīn xiǎng yi xiǎng zì jǐ wèi shén me nà yàng jué dìng。 zhè shì zài ___ guò qù de xuǎn zé。",
+        "englishTranslation": "Which verb describes looking back on a past decision?",
+        "optionA": "耽误",
+        "optionB": "回顾",
+        "optionC": "预测",
+        "optionD": "推迟",
+        "optionPinyin": [
+          "dān wù",
+          "huí gù",
+          "yù cè",
+          "tuī chí"
+        ],
+        "correctAnswer": "B",
+        "explanation": "回顾 refers to looking back and reflecting on something that happened. The decision is already in the past."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-opposing-memories",
+        "questionText": "两人都记得那天下了雨，可谁也拿不出照片或记录来___这一点。",
+        "pinyin": "liǎng rén dōu jì de nà tiān xià le yǔ， kě shuí yě ná bù chū zhào piàn huò jì lù lái ___ zhè yì diǎn。",
+        "englishTranslation": "Which verb describes using records to establish that a recollection is true?",
+        "optionA": "误会",
+        "optionB": "保留",
+        "optionC": "回忆",
+        "optionD": "证实",
+        "optionPinyin": [
+          "wù huì",
+          "bǎo liú",
+          "huí yì",
+          "zhèng shí"
+        ],
+        "correctAnswer": "D",
+        "explanation": "证实 means to verify a claim with evidence. 回忆 describes recalling the event, which both people have already done."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-an-apology-with-action",
+        "questionText": "我们核对过了。___通知里的日期写错了，就应该尽快发更正通知。",
+        "pinyin": "wǒ men hé duì guò le。 ___ tōng zhī lǐ de rì qī xiě cuò le， jiù yīng gāi jǐn kuài fā gēng zhèng tōng zhī。",
+        "englishTranslation": "Introduce a fact already accepted as the reason for taking action.",
+        "optionA": "以免",
+        "optionB": "既然",
+        "optionC": "尽管",
+        "optionD": "除非",
+        "optionPinyin": [
+          "yǐ miǎn",
+          "jì rán",
+          "jǐn guǎn",
+          "chú fēi"
+        ],
+        "correctAnswer": "B",
+        "explanation": "既然…就… uses a confirmed fact as the reason for action. 以免 would give a problem to avoid, but the mistake has already been made."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-deciding-together",
+        "questionText": "别急着按票数决定，___还有两位同学没有机会说明理由。",
+        "pinyin": "bié jí zhe àn piào shù jué dìng， ___ hái yǒu liǎng wèi tóng xué méi yǒu jī huì shuō míng lǐ yóu。",
+        "englishTranslation": "Supply the reminder that justifies waiting before deciding.",
+        "optionA": "毕竟",
+        "optionB": "到底",
+        "optionC": "于是",
+        "optionD": "以便",
+        "optionPinyin": [
+          "bì jìng",
+          "dào dǐ",
+          "yú shì",
+          "yǐ biàn"
+        ],
+        "correctAnswer": "A",
+        "explanation": "毕竟 introduces a fact the listeners should bear in mind. 到底 would press for clarification rather than supply a reason."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-a-choice-told-in-retrospect",
+        "questionText": "起初大家想取消演出，商量了半个小时，___决定改到室内举行。",
+        "pinyin": "qǐ chū dà jiā xiǎng qǔ xiāo yǎn chū， shāng liang le bàn gè xiǎo shí， ___ jué dìng gǎi dào shì nèi jǔ xíng。",
+        "englishTranslation": "Contrast the initial plan with the decision reached after discussion.",
+        "optionA": "起初",
+        "optionB": "事先",
+        "optionC": "平时",
+        "optionD": "最终",
+        "optionPinyin": [
+          "qǐ chū",
+          "shì xiān",
+          "píng shí",
+          "zuì zhōng"
+        ],
+        "correctAnswer": "D",
+        "explanation": "起初 sets out the first idea. 最终 signals the decision reached at the end of the discussion, which differs from that idea."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-5-unit-9-checkpoint",
+    "title": "HSK 5 Unit 9 Checkpoint · Lessons 33–36",
+    "description": "Identify a writer’s position, follow a speaker’s reasons and turn linked evidence into a clear proposal.",
+    "unitNumber": 9,
+    "lessonRange": "Lessons 33–36",
+    "endLessonNumber": 36,
+    "categorySlug": "hsk-5-6",
+    "hskLevel": 5,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-reading-an-editorial",
+        "audioText": "这篇评论说应该延长图书馆开放时间。它用的是什么证据？",
+        "questionText": "说话人想进一步了解这篇评论的哪一方面？",
+        "pinyin": "shuō huà rén xiǎng jìn yí bù liǎo jiě zhè piān píng lùn de nǎ yì fāng miàn？",
+        "englishTranslation": "What does the speaker want to know about the commentary?",
+        "optionA": "作者每周去几次图书馆",
+        "optionB": "评论在哪家报纸发表",
+        "optionC": "建议背后有什么证据",
+        "optionD": "图书馆几点正式关门",
+        "optionPinyin": [
+          "zuò zhě měi zhōu qù jǐ cì tú shū guǎn",
+          "píng lùn zài nǎ jiā bào zhǐ fā biǎo",
+          "jiàn yì bèi hòu yǒu shén me zhèng jù",
+          "tú shū guǎn jǐ diǎn zhèng shì guān mén"
+        ],
+        "correctAnswer": "C",
+        "explanation": "它用的是什么证据 asks for the support behind a proposal. The proposal to extend opening hours is already known."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-noting-reasons-in-a-talk",
+        "audioText": "她说午饭后很多人同时来到，上午却比较空。",
+        "questionText": "根据发言，来办事的人在什么时候比较集中？",
+        "pinyin": "gēn jù fā yán， lái bàn shì de rén zài shén me shí hòu bǐ jiào jí zhōng？",
+        "englishTranslation": "According to the speaker, when do many people arrive together?",
+        "optionA": "上午刚开门时",
+        "optionB": "晚饭以后",
+        "optionC": "临近下班时",
+        "optionD": "午饭以后",
+        "optionPinyin": [
+          "shàng wǔ gāng kāi mén shí",
+          "wǎn fàn yǐ hòu",
+          "lín jìn xià bān shí",
+          "wǔ fàn yǐ hòu"
+        ],
+        "correctAnswer": "D",
+        "explanation": "午饭后很多人同时来到 identifies the busy period. 上午却比较空 supplies a contrast with the quieter morning."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk5-writing-from-keywords",
+        "audioText": "那我可以写她发现缺少一张表，就及时联系老师。",
+        "questionText": "故事里的人为什么要联系老师？",
+        "pinyin": "gù shì lǐ de rén wèi shén me yào lián xì lǎo shī？",
+        "englishTranslation": "Why does the person in the proposed story contact the teacher?",
+        "optionA": "收到两份相同的表",
+        "optionB": "不清楚老师的姓名",
+        "optionC": "想换一个写作题目",
+        "optionD": "发现少了一张表",
+        "optionPinyin": [
+          "shōu dào liǎng fèn xiāng tóng de biǎo",
+          "bù qīng chǔ lǎo shī de xìng míng",
+          "xiǎng huàn yí gè xiě zuò tí mù",
+          "fā xiàn shǎo le yì zhāng biǎo"
+        ],
+        "correctAnswer": "D",
+        "explanation": "发现缺少一张表 provides the problem that motivates 及时联系老师. The speaker is suggesting a cause-and-action sequence."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-integrated-hsk5-review",
+        "questionText": "试用网上填表后，平均等候时间缩短了。可是不会上网的老人比以前等得更久。负责人准备调整方案。\n哪项调整最能回应这个问题？",
+        "pinyin": "shì yòng wǎng shàng tián biǎo hòu， píng jūn děng hòu shí jiān suō duǎn le。 kě shì bú huì shàng wǎng de lǎo rén bǐ yǐ qián děng de gèng jiǔ。 fù zé rén zhǔn bèi tiáo zhěng fāng àn。\nnǎ xiàng tiáo zhěng zuì néng huí yìng zhè ge wèn tí？",
+        "englishTranslation": "Which change best addresses the problem revealed by the trial?",
+        "optionA": "只公布全体的平均时间",
+        "optionB": "保留网上填表，增设现场协助",
+        "optionC": "要求所有人提前上网填表",
+        "optionD": "取消对老年人等候时间的记录",
+        "optionPinyin": [
+          "zhǐ gōng bù quán tǐ de píng jūn shí jiān",
+          "bǎo liú wǎng shàng tián biǎo， zēng shè xiàn chǎng xié zhù",
+          "yāo qiú suǒ yǒu rén tí qián shàng wǎng tián biǎo",
+          "qǔ xiāo duì lǎo nián rén děng hòu shí jiān de jì lù"
+        ],
+        "correctAnswer": "B",
+        "explanation": "The average hides a longer wait for one group. 现场协助 would help those visitors without removing the online option that works for others."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-reading-an-editorial",
+        "questionText": "一篇评论写道：“上月四个周五，阅览室都坐满了。我建议先在周五多开放一小时，其他日子等收集到数据再说。”\n作者的立场是什么？",
+        "pinyin": "yì piān píng lùn xiě dào：“shàng yuè sì gè zhōu wǔ， yuè lǎn shì dōu zuò mǎn le。 wǒ jiàn yì xiān zài zhōu wǔ duō kāi fàng yì xiǎo shí， qí tā rì zi děng shōu jí dào shù jù zài shuō。”\nzuò zhě de lì chǎng shì shén me？",
+        "englishTranslation": "What position does the writer take?",
+        "optionA": "先在有依据的日子试行",
+        "optionB": "每天都延长开放时间",
+        "optionC": "等所有数据收齐后再作任何改变",
+        "optionD": "周五减少一个小时的开放时间",
+        "optionPinyin": [
+          "xiān zài yǒu yī jù de rì zi shì xíng",
+          "měi tiān dōu yán cháng kāi fàng shí jiān",
+          "děng suǒ yǒu shù jù shōu qí hòu zài zuò rèn hé gǎi biàn",
+          "zhōu wǔ jiǎn shǎo yí gè xiǎo shí de kāi fàng shí jiān"
+        ],
+        "correctAnswer": "A",
+        "explanation": "先在周五 limits the proposed change to the days supported by observations. 其他日子…再说 leaves other days undecided."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk5-writing-from-keywords",
+        "questionText": "小周把“报名很顺利”写在第一句，下一句却说自己还缺材料。老师建议先交代困难，再写解决过程。\n哪一句最适合接在“材料不全”之后？",
+        "pinyin": "xiǎo zhōu bǎ“bào míng hěn shùn lì” xiě zài dì yī jù， xià yí jù què shuō zì jǐ hái quē cái liào。 lǎo shī jiàn yì xiān jiāo dài kùn nán， zài xiě jiě jué guò chéng。\nnǎ yí jù zuì shì hé jiē zài“cái liào bù quán” zhī hòu？",
+        "englishTranslation": "Which sentence best connects the problem to the solution?",
+        "optionA": "她上个月就领到了结业证。",
+        "optionB": "报名顺利结束，她还没有发现问题。",
+        "optionC": "她马上联系老师，问清了补交办法。",
+        "optionD": "她一直很喜欢学校的风景。",
+        "optionPinyin": [
+          "tā shàng gè yuè jiù lǐng dào le jié yè zhèng。",
+          "bào míng shùn lì jié shù， tā hái méi yǒu fā xiàn wèn tí。",
+          "tā mǎ shàng lián xì lǎo shī， wèn qīng le bǔ jiāo bàn fǎ。",
+          "tā yì zhí hěn xǐ huan xué xiào de fēng jǐng。"
+        ],
+        "correctAnswer": "C",
+        "explanation": "联系老师 and 问清了补交办法 bridge the missing material and the eventual outcome. Jumping to success would leave the problem unexplained."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-noting-reasons-in-a-talk",
+        "questionText": "听讲座时，小苏没抄每一句话，只记下各段的___，课后再整理成提纲。",
+        "pinyin": "tīng jiǎng zuò shí， xiǎo sū méi chāo měi yí jù huà， zhǐ jì xià gè duàn de ___， kè hòu zài zhěng lǐ chéng tí gāng。",
+        "englishTranslation": "What did Su record instead of copying every sentence?",
+        "optionA": "要点",
+        "optionB": "结尾",
+        "optionC": "语气",
+        "optionD": "顺序",
+        "optionPinyin": [
+          "yào diǎn",
+          "jié wěi",
+          "yǔ qì",
+          "shùn xù"
+        ],
+        "correctAnswer": "A",
+        "explanation": "要点 are the central ideas used to build an outline. A paragraph’s 结尾 is only its ending and need not contain its main point."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-integrated-hsk5-review",
+        "questionText": "新办法试行一周后，服务中心向前来办事的居民收集___，想知道哪些地方还不方便。",
+        "pinyin": "xīn bàn fǎ shì xíng yì zhōu hòu， fú wù zhōng xīn xiàng qián lái bàn shì de jū mín shōu jí ___， xiǎng zhī dào nǎ xiē dì fang hái bù fāng biàn。",
+        "englishTranslation": "What does the center seek from people who have tried the new process?",
+        "optionA": "方案",
+        "optionB": "反馈",
+        "optionC": "流程",
+        "optionD": "窗口",
+        "optionPinyin": [
+          "fāng àn",
+          "fǎn kuì",
+          "liú chéng",
+          "chuāng kǒu"
+        ],
+        "correctAnswer": "B",
+        "explanation": "收集反馈 means to gather responses about the experience. The aim is to hear what remains inconvenient after the trial."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk5-reading-an-editorial",
+        "questionText": "“把开放时间延长到晚上九点”是作者提出的___，目前馆方还没决定是否接受。",
+        "pinyin": "“bǎ kāi fàng shí jiān yán cháng dào wǎn shang jiǔ diǎn” shì zuò zhě tí chū de ___， mù qián guǎn fāng hái méi jué dìng shì fǒu jiē shòu。",
+        "englishTranslation": "What is the proposal’s status before the library has made a decision?",
+        "optionA": "事实",
+        "optionB": "限制",
+        "optionC": "范围",
+        "optionD": "建议",
+        "optionPinyin": [
+          "shì shí",
+          "xiàn zhì",
+          "fàn wéi",
+          "jiàn yì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "建议 is a recommendation that can be accepted or rejected. 还没决定 makes clear it is not an established fact."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-noting-reasons-in-a-talk",
+        "questionText": "请用表示总结的词语填空：\n___，我们建议先在午后增开一个窗口，试行一周后再决定是否保留。",
+        "pinyin": "qǐng yòng biǎo shì zǒng jié de cí yǔ tián kòng：\n___， wǒ men jiàn yì xiān zài wǔ hòu zēng kāi yí gè chuāng kǒu， shì xíng yì zhōu hòu zài jué dìng shì fǒu bǎo liú。",
+        "englishTranslation": "Signal that the speaker is summing up the proposal.",
+        "optionA": "尽管如此",
+        "optionB": "除此以外",
+        "optionC": "总的来说",
+        "optionD": "万一",
+        "optionPinyin": [
+          "jǐn guǎn rú cǐ",
+          "chú cǐ yǐ wài",
+          "zǒng de lái shuō",
+          "wàn yī"
+        ],
+        "correctAnswer": "C",
+        "explanation": "总的来说 introduces a summary of the recommendation. 除此以外 would add another point instead of summing up the proposal."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-writing-from-keywords",
+        "questionText": "小蔡发现申请表上少了一处签名，___立刻联系了负责人，结果当天就补齐了材料。",
+        "pinyin": "xiǎo cài fā xiàn shēn qǐng biǎo shàng shǎo le yí chù qiān míng， ___ lì kè lián xì le fù zé rén， jié guǒ dāng tiān jiù bǔ qí le cái liào。",
+        "englishTranslation": "Connect a newly discovered problem to the action it prompted.",
+        "optionA": "于是",
+        "optionB": "尽管",
+        "optionC": "除非",
+        "optionD": "否则",
+        "optionPinyin": [
+          "yú shì",
+          "jǐn guǎn",
+          "chú fēi",
+          "fǒu zé"
+        ],
+        "correctAnswer": "A",
+        "explanation": "于是 introduces the response to discovering the missing signature. 结果 then marks the successful outcome."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk5-integrated-hsk5-review",
+        "questionText": "工作人员先___了登记流程，把原来的三张表合成一张，随后又改善了等候区的条件。",
+        "pinyin": "gōng zuò rén yuán xiān ___ le dēng jì liú chéng， bǎ yuán lái de sān zhāng biǎo hé chéng yì zhāng， suí hòu yòu gǎi shàn le děng hòu qū de tiáo jiàn。",
+        "englishTranslation": "Choose the verb that describes refining a procedure.",
+        "optionA": "延长",
+        "optionB": "改进",
+        "optionC": "恢复",
+        "optionD": "维持",
+        "optionPinyin": [
+          "yán cháng",
+          "gǎi jìn",
+          "huī fù",
+          "wéi chí"
+        ],
+        "correctAnswer": "B",
+        "explanation": "改进流程 means refining how a task is done. 改善条件 describes improving the conditions people experience, as in the second half."
+      }
+    ]
+  }
+]

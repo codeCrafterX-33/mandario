@@ -48,7 +48,7 @@ test("a failed fetch removes the skeleton and a retry restores the quiz catalog"
   assert.deepEqual(ui.busyLabels(), []);
   first = false;
   await ui.press(/Try again/);
-  assert.match(ui.text(), /UNIT CHECKPOINTS/);
+  assert.match(ui.text(), /No quizzes are available yet/);
 });
 
 test("course totals and exam history resolve independently without hiding filters", async t => {

@@ -109,3 +109,65 @@ test("quiz checkpoints link to their exact lessons, and a failed load offers ret
   await ui.press(/Review lessons/);
   assert.deepEqual(ui.routes, [{ pathname: "/(tabs)/learn", params: { track: "hsk-2", unit: "4" } }]);
 });
+
+test("quizzes preserve the chosen level across drills and reveal the full topic list", async t => {
+  const ui = await mount(t, "quizzes/index", { level: "2" }, async () => ({
+    checkpoints: [1, 2].map(level => ({
+      id: String(level), slug: `hsk-${level}-unit-1-checkpoint`, hskLevel: level, unitNumber: 1,
+      title: "Unit 1", lessonRange: "Lessons 1–4", description: "Practise 会 and 能.",
+      subjects: ["Listening"], duration: 5, questionCount: 12,
+    })),
+    skillDrills: [{ id: "d", slug: "reading", title: "Reading", categoryName: "HSK 2", duration: 10, questionCount: 5, isFree: true }],
+  }));
+  assert.equal(ui.button(/^HSK 2$/).accessibilityState.selected, true);
+  assert.doesNotMatch(ui.text(), /Greetings|Practise/);
+  await ui.press(/^Topics$/);
+  assert.match(ui.text(), /Practise 会 and 能/);
+  await ui.press(/^Topics$/);
+  assert.doesNotMatch(ui.text(), /Practise/);
+  await ui.press(/^HSK 1$/);
+  await ui.press(/^Skill drills$/);
+  await ui.press(/Start drill/);
+  await ui.press(/^Unit checkpoints$/);
+  assert.equal(ui.button(/^HSK 1$/).accessibilityState.selected, true);
+  await ui.press(/^Start quiz$/);
+  assert.deepEqual(ui.routes, ["/exam/reading", "/exam/hsk-1-unit-1-checkpoint"]);
+});
+
+test("all 24 advanced booklets have local art, with compact review and start for HSK 6 Unit 10", async t => {
+  const { existsSync } = await import("node:fs");
+  const checkpoints = [4, 5, 6].flatMap(level =>
+    Array.from({ length: [5, 9, 10][level - 4] }, (_, n) => {
+      const slug = `hsk-${level}-unit-${n + 1}-checkpoint`;
+      return {
+        id: slug, slug, hskLevel: level, unitNumber: n + 1, title: "Fallback booklet",
+        lessonRange: `Lessons ${n * 4 + 1}–${n * 4 + 4}`, subjects: ["Listening", "Reading", "Vocabulary", "Grammar"],
+        description: "Review this unit.", duration: 5, questionCount: 12,
+      };
+    }));
+  const load = async () => ({ checkpoints, skillDrills: [] });
+  const regular = await mount(t, "quizzes/index", {}, load);
+  assert.doesNotMatch(regular.text(), /Fallback booklet/);
+  const pictures = regular.all("image").filter(image => image.source?.uri?.includes("/images/mandario/course/"));
+  assert.equal(pictures.length, checkpoints.length);
+  for (const picture of pictures) {
+    const asset = new URL(picture.source.uri).pathname;
+    assert.ok(existsSync(new URL("../../public" + asset, import.meta.url)), asset);
+  }
+
+  const routes = [];
+  const ui = await screen(t, "quizzes/index", load, {
+    "expo-router": { useLocalSearchParams: () => ({ level: "6" }), useRouter: () => ({ push: route => routes.push(route) }) },
+    "react-native": { useWindowDimensions: () => ({ width: 320, height: 650, fontScale: 2 }) },
+  });
+  assert.equal(ui.button(/^HSK 6$/).accessibilityState.selected, true);
+  assert.match(ui.text(), /HSK 6 · Unit 10 Comprehension & summary Lessons 37–40/);
+  assert.doesNotMatch(ui.text(), /HSK [45] · Unit/);
+  assert.ok(!ui.all("image").some(image => image.source?.uri?.includes("/images/mandario/course/")));
+  await ui.press(/^Review lessons for HSK 6 · Unit 10$/);
+  await ui.press(/^Start quiz for HSK 6 · Unit 10$/);
+  assert.deepEqual(routes, [
+    { pathname: "/(tabs)/learn", params: { track: "hsk-6", unit: "10" } },
+    "/exam/hsk-6-unit-10-checkpoint",
+  ]);
+});

@@ -8,6 +8,7 @@ import * as query from "@tanstack/react-query";
 import ts from "typescript";
 import * as theme from "../src/theme/tokens.ts";
 import * as pinyinTyping from "../../lib/pinyin-typing.ts";
+import * as quizBookletOrder from "../../lib/quiz-booklet-order.ts";
 import * as lessonPattern from "../../lib/lesson-pattern.ts";
 
 // Exercise the actual Expo screen, hooks and query cache without a simulator.
@@ -70,6 +71,7 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     "react-native-safe-area-context": { useSafeAreaInsets: () => ({ top: 0, bottom: 0 }) },
     "../../../../lib/pinyin-typing": pinyinTyping,
     "../../../../lib/lesson-pattern": lessonPattern,
+    "../../../lib/quiz-booklet-order": quizBookletOrder,
     "@/components/LaoshiMessage": {LaoshiMessage: native("message"), LaoshiMascot: native("mascot")},
     "@/features/hsk/StudyMotion": {StudyMotion: native("motion")},
     "@/features/hsk/ExamIntro": {ExamIntro: native("intro")},
@@ -92,6 +94,9 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     modules["../../../../lib/pinyin-segments"] = loadModule("../../lib/pinyin-segments.ts", { "./pinyin-typing": pinyinTyping });
     modules["./CoursePinyinText"] = loadModule("../src/features/learn/CoursePinyinText.tsx", modules);
     modules["@/features/learn/CoursePinyinText"] = modules["./CoursePinyinText"];
+  }
+  if (route === "quizzes/index") {
+    Object.assign(icons, { BookOpen: () => null, ArrowRight: () => null, Clock3: () => null, ListChecks: () => null });
   }
   const menu = components["@/components/StudyMenu"];
   if (menu) modules["@/components/StudyMenu"] = loadModule(menu, modules);

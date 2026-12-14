@@ -1,6 +1,6 @@
 import { ExamType } from "@/generated/prisma/enums";
 import { isDatabaseConfigured } from "@/lib/env-flags";
-import { findHskUnitCheckpointBySlug } from "@/lib/hsk-unit-checkpoints";
+import { quizCatalog } from "@/lib/quiz-catalog";
 import { mobileErrorResponse, mobileJson } from "@/lib/mobile-api";
 import { previewQuizzes } from "@/lib/preview-data";
 import { prismadb } from "@/lib/prismadb";
@@ -27,43 +27,7 @@ export async function GET() {
         })
       : previewQuizzes;
 
-    const checkpoints = [];
-    const skillDrills = [];
-
-    for (const quiz of quizzes) {
-      const cp = findHskUnitCheckpointBySlug(quiz.slug);
-      if (cp) {
-        checkpoints.push({
-          id: quiz.id,
-          slug: quiz.slug,
-          title: quiz.title,
-          description: cp.description,
-          hskLevel: cp.hskLevel,
-          unitNumber: cp.unitNumber,
-          lessonRange: cp.lessonRange,
-          duration: quiz.duration,
-          questionCount: quiz.questionCount,
-          subjects: cp.subjects,
-        });
-      } else {
-        skillDrills.push({
-          id: quiz.id,
-          slug: quiz.slug,
-          title: quiz.title,
-          examType: quiz.examType,
-          categoryName: quiz.category.name,
-          duration: quiz.duration,
-          questionCount: quiz.questionCount,
-          isFree: Number(quiz.price) === 0,
-        });
-      }
-    }
-
-    return mobileJson({
-      checkpoints,
-      skillDrills,
-      previewMode: !dbEnabled,
-    });
+    return mobileJson({ ...quizCatalog(quizzes), previewMode: !dbEnabled });
   } catch (error) {
     return mobileErrorResponse(error, "Could not load quizzes.");
   }

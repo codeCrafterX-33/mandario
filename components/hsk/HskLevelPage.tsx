@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { prismadb } from "@/lib/prismadb";
 import { auth } from "@clerk/nextjs/server";
+import { orderUnitBooklets } from "@/lib/quiz-booklet-order";
 import { getExamCardProgress } from "@/lib/exam-card-progress";
 import { isHsk20Paper } from "@/lib/exam-media";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
@@ -44,7 +45,7 @@ export async function HskLevelPage({ level }: { level: number }) {
   const listeningReadingOnly = level >= 3 && papers.length > 0 && papers.every(({ subjects }) =>
     subjects.length === 2 && subjects.includes("Listening") && subjects.includes("Reading"),
   );
-  const quizzes = cards.filter(exam => exam.examType !== ExamType.HSK_MOCK);
+  const quizzes = orderUnitBooklets(cards.filter(exam => exam.examType !== ExamType.HSK_MOCK));
 
   return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}${level === 5 ? " has-calligraphy-header" : ""}`}>
     {!hasStudyScene ? <Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link> : null}

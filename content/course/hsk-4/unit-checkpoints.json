@@ -1,0 +1,1267 @@
+[
+  {
+    "slug": "hsk-4-unit-1-checkpoint",
+    "title": "HSK 4 Unit 1 Checkpoint · Lessons 1–4",
+    "description": "Read between the lines in conversations about friendship, job interviews and the choices people make at work.",
+    "unitNumber": 1,
+    "lessonRange": "Lessons 1–4",
+    "endLessonNumber": 4,
+    "categorySlug": "hsk-3-4",
+    "hskLevel": 4,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-simple-connections",
+        "audioText": "说得对。我刚想起一件事，我爸脾气特别好，从来不对我妈大声说话。",
+        "questionText": "爸爸跟妈妈说话时有什么习惯？",
+        "pinyin": "bà ba gēn mā ma shuō huà shí yǒu shén me xí guàn？",
+        "englishTranslation": "What habit does the father have when speaking to the mother?",
+        "optionA": "总是开玩笑",
+        "optionB": "常常谈工作",
+        "optionC": "从来不大声说话",
+        "optionD": "只谈自己的爱好",
+        "optionPinyin": [
+          "zǒng shì kāi wán xiào",
+          "cháng cháng tán gōng zuò",
+          "cóng lái bú dà shēng shuō huà",
+          "zhǐ tán zì jǐ de ài hào"
+        ],
+        "correctAnswer": "C",
+        "explanation": "从来不对我妈大声说话 means he never raises his voice to her. The speaker gives this as an example of his good temper."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-friends-who-stay",
+        "audioText": "是啊，尽管平时大家都很忙，联系却一直没停。",
+        "questionText": "大家都很忙，什么事一直没变？",
+        "pinyin": "dà jiā dōu hěn máng， shén me shì yì zhí méi biàn？",
+        "englishTranslation": "What has remained the same despite everyone being busy?",
+        "optionA": "他们一直有联系",
+        "optionB": "他们还在一起上课",
+        "optionC": "他们还每天见面",
+        "optionD": "他们还在同一家公司工作",
+        "optionPinyin": [
+          "tā men yì zhí yǒu lián xì",
+          "tā men hái zài yì qǐ shàng kè",
+          "tā men hái měi tiān jiàn miàn",
+          "tā men hái zài tóng yì jiā gōng sī gōng zuò"
+        ],
+        "correctAnswer": "A",
+        "explanation": "联系却一直没停 means they have kept in touch. It says nothing about meeting in person every day."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-work-with-purpose",
+        "audioText": "我以为你今天还得加班，原来你早就把任务完成了！",
+        "questionText": "说话人一开始以为对方今天还得做什么？",
+        "pinyin": "shuō huà rén yì kāi shǐ yǐ wéi duì fāng jīn tiān hái děi zuò shén me？",
+        "englishTranslation": "What did the speaker first think the other person would still have to do today?",
+        "optionA": "跟经理见面",
+        "optionB": "出差",
+        "optionC": "重新安排工作",
+        "optionD": "加班",
+        "optionPinyin": [
+          "gēn jīng lǐ jiàn miàn",
+          "chū chāi",
+          "chóng xīn ān pái gōng zuò",
+          "jiā bān"
+        ],
+        "correctAnswer": "D",
+        "explanation": "以为 introduces the mistaken expectation of overtime. 原来 introduces the discovery that the task was already finished."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-simple-connections",
+        "questionText": "小林爱开玩笑，可是朋友一说不喜欢这样的笑话，他就不说了。小林这样做说明了什么？",
+        "pinyin": "xiǎo lín ài kāi wán xiào， kě shì péng you yì shuō bù xǐ huan zhè yàng de xiào huà， tā jiù bù shuō le。 xiǎo lín zhè yàng zuò shuō míng le shén me？",
+        "englishTranslation": "Xiaolin loves joking, but as soon as a friend says they dislike that kind of joke, he stops. What does this show?",
+        "optionA": "他不太喜欢朋友",
+        "optionB": "他尊重朋友的意见",
+        "optionC": "他觉得朋友不诚实",
+        "optionD": "他不想再见朋友",
+        "optionPinyin": [
+          "tā bú tài xǐ huan péng you",
+          "tā zūn zhòng péng you de yì jiàn",
+          "tā jué de péng you bù chéng shí",
+          "tā bù xiǎng zài jiàn péng you"
+        ],
+        "correctAnswer": "B",
+        "explanation": "He changes his behavior as soon as he hears how his friend feels. That shows respect, not a wish to end the friendship."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-first-impressions",
+        "questionText": "通知上说：“请提前十分钟到，带上两份材料。”小高九点去应聘。他应该怎么做？",
+        "pinyin": "tōng zhī shàng shuō： “qǐng tí qián shí fēn zhōng dào， dài shàng liǎng fèn cái liào。” xiǎo gāo jiǔ diǎn qù yìng pìn。 tā yīng gāi zěn me zuò？",
+        "englishTranslation": "The notice says to arrive ten minutes early and bring two copies of your materials. Gao has a nine o’clock interview. What should he do?",
+        "optionA": "八点五十分到，带上两份材料",
+        "optionB": "九点到，带上两份材料",
+        "optionC": "八点五十分到，只带一份材料",
+        "optionD": "九点十分到，带上两份材料",
+        "optionPinyin": [
+          "bā diǎn wǔ shí fēn dào， dài shàng liǎng fèn cái liào",
+          "jiǔ diǎn dào， dài shàng liǎng fèn cái liào",
+          "bā diǎn wǔ shí fēn dào， zhǐ dài yí fèn cái liào",
+          "jiǔ diǎn shí fēn dào， dài shàng liǎng fèn cái liào"
+        ],
+        "correctAnswer": "A",
+        "explanation": "Ten minutes before nine is 8:50. 两份材料 requires two copies of the materials, not just one."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-work-with-purpose",
+        "questionText": "两份工作，一份工资高，另一份能跟有经验的经理学习。小李说：“我刚毕业，先学会怎么把工作做好更重要。”他最可能选哪一份？",
+        "pinyin": "liǎng fèn gōng zuò， yí fèn gōng zī gāo， lìng yí fèn néng gēn yǒu jīng yàn de jīng lǐ xué xí。 xiǎo lǐ shuō： “wǒ gāng bì yè， xiān xué huì zěn me bǎ gōng zuò zuò hǎo gèng zhòng yào。” tā zuì kě néng xuǎn nǎ yí fèn？",
+        "englishTranslation": "One job pays more; the other lets Li learn from an experienced manager. He has just graduated and values learning to do the job well first. Which is he most likely to choose?",
+        "optionA": "工资高的",
+        "optionB": "不用加班的",
+        "optionC": "能跟经理学习的",
+        "optionD": "离家近的",
+        "optionPinyin": [
+          "gōng zī gāo de",
+          "bú yòng jiā bān de",
+          "néng gēn jīng lǐ xué xí de",
+          "lí jiā jìn de"
+        ],
+        "correctAnswer": "C",
+        "explanation": "先学会…更重要 puts learning first. Only the second job explicitly offers a chance to learn from the manager."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-friends-who-stay",
+        "questionText": "我以为她生气了，其实她只是太累了。原来是个___。",
+        "pinyin": "wǒ yǐ wéi tā shēng qì le， qí shí tā zhǐ shì tài lèi le。 yuán lái shì gè ___。",
+        "englishTranslation": "I thought she was angry, but she was just tired. It turned out to be a ___.",
+        "optionA": "主意",
+        "optionB": "约会",
+        "optionC": "笑话",
+        "optionD": "误会",
+        "optionPinyin": [
+          "zhǔ yi",
+          "yuē huì",
+          "xiào huà",
+          "wù huì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "What the speaker thought and what actually happened differ. 误会 names that misunderstanding, while 笑话 would be a joke."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-first-impressions",
+        "questionText": "经理想知道你在大学学的是什么。请在表格上写下你的___。",
+        "pinyin": "jīng lǐ xiǎng zhī dào nǐ zài dà xué xué de shì shén me。 qǐng zài biǎo gé shàng xiě xià nǐ de ___。",
+        "englishTranslation": "The manager wants to know what you studied at university. Write your ___ on the form.",
+        "optionA": "性格",
+        "optionB": "专业",
+        "optionC": "工资",
+        "optionD": "爱好",
+        "optionPinyin": [
+          "xìng gé",
+          "zhuān yè",
+          "gōng zī",
+          "ài hào"
+        ],
+        "correctAnswer": "B",
+        "explanation": "专业 is the subject someone studies at university, not a personal interest or a salary."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-work-with-purpose",
+        "questionText": "每个月的工资都一样。工作做得特别好时，公司还会多发一笔钱，这笔钱叫___。",
+        "pinyin": "měi gè yuè de gōng zī dōu yí yàng。 gōng zuò zuò de tè bié hǎo shí， gōng sī hái huì duō fā yì bǐ qián， zhè bǐ qián jiào ___。",
+        "englishTranslation": "The monthly salary stays the same. The extra money paid for particularly good work is called a ___.",
+        "optionA": "工资",
+        "optionB": "奖金",
+        "optionC": "任务",
+        "optionD": "计划",
+        "optionPinyin": [
+          "gōng zī",
+          "jiǎng jīn",
+          "rèn wù",
+          "jì huà"
+        ],
+        "correctAnswer": "B",
+        "explanation": "奖金 is a bonus for performance. 工资 is the regular pay, which stays the same here."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-simple-connections",
+        "questionText": "___两个人的性格不一样，他们也可以成为好朋友。",
+        "pinyin": "___ liǎng gè rén de xìng gé bù yí yàng， tā men yě kě yǐ chéng wéi hǎo péng you。",
+        "englishTranslation": "___ two people have different personalities, they can still become good friends.",
+        "optionA": "即使",
+        "optionB": "按照",
+        "optionC": "为了",
+        "optionD": "另外",
+        "optionPinyin": [
+          "jí shǐ",
+          "àn zhào",
+          "wèi le",
+          "lìng wài"
+        ],
+        "correctAnswer": "A",
+        "explanation": "即使…也… introduces a condition that does not change the outcome: different personalities need not prevent friendship."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-friends-who-stay",
+        "questionText": "尽管小李搬到了很远的地方，我们俩___比以前更常见面了。",
+        "pinyin": "jǐn guǎn xiǎo lǐ bān dào le hěn yuǎn de dì fāng， wǒ men liǎ ___ bǐ yǐ qián gèng cháng jiàn miàn le。",
+        "englishTranslation": "Although Li moved far away, the two of us ___ see each other more often than before.",
+        "optionA": "才",
+        "optionB": "就",
+        "optionC": "却",
+        "optionD": "先",
+        "optionPinyin": [
+          "cái",
+          "jiù",
+          "què",
+          "xiān"
+        ],
+        "correctAnswer": "C",
+        "explanation": "尽管 introduces an obstacle. 却 marks the unexpected contrast: greater distance but more frequent meetings."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-first-impressions",
+        "questionText": "___谁来应聘，我们都会问这两个问题。",
+        "pinyin": "___ shéi lái yìng pìn， wǒ men dōu huì wèn zhè liǎng gè wèn tí。",
+        "englishTranslation": "___ comes for an interview, we will ask these same two questions.",
+        "optionA": "尽管",
+        "optionB": "本来",
+        "optionC": "首先",
+        "optionD": "不管",
+        "optionPinyin": [
+          "jǐn guǎn",
+          "běn lái",
+          "shǒu xiān",
+          "bù guǎn"
+        ],
+        "correctAnswer": "D",
+        "explanation": "不管谁…都… means the same rule applies whoever the applicant is. 尽管 needs a stated fact rather than 谁 here."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-4-unit-2-checkpoint",
+    "title": "HSK 4 Unit 2 Checkpoint · Lessons 5–8",
+    "description": "Compare prices, spot a mistake on a form and work out which everyday habits help people feel better.",
+    "unitNumber": 2,
+    "lessonRange": "Lessons 5–8",
+    "endLessonNumber": 8,
+    "categorySlug": "hsk-3-4",
+    "hskLevel": 4,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-choosing-wisely",
+        "audioText": "你看，这家店今天打折，广告说便宜了百分之三十！",
+        "questionText": "按广告上的价格，原来一百块的东西今天卖多少钱？",
+        "pinyin": "àn guǎng gào shàng de jià gé， yuán lái yì bǎi kuài de dōng xi jīn tiān mài duō shǎo qián？",
+        "englishTranslation": "At the advertised discount, how much would an item that used to cost 100 yuan cost today?",
+        "optionA": "三十块",
+        "optionB": "七十块",
+        "optionC": "八十块",
+        "optionD": "一百三十块",
+        "optionPinyin": [
+          "sān shí kuài",
+          "qī shí kuài",
+          "bā shí kuài",
+          "yì bǎi sān shí kuài"
+        ],
+        "correctAnswer": "B",
+        "explanation": "便宜了百分之三十 gives the reduction, not the new price. Taking 30 yuan off 100 leaves 70 yuan."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-value-and-quality",
+        "audioText": "打扰一下，我刚才重新检查了一遍表格，发现其中有两个数字错了。",
+        "questionText": "再看一遍表格后，说话人发现了什么？",
+        "pinyin": "zài kàn yí biàn biǎo gé hòu， shuō huà rén fā xiàn le shén me？",
+        "englishTranslation": "What did the speaker discover on checking the form again?",
+        "optionA": "少了一张表格",
+        "optionB": "两个名字写错了",
+        "optionC": "时间写错了",
+        "optionD": "有两个数字不对",
+        "optionPinyin": [
+          "shǎo le yì zhāng biǎo gé",
+          "liǎng gè míng zi xiě cuò le",
+          "shí jiān xiě cuò le",
+          "yǒu liǎng gè shù zì bú duì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "其中有两个数字错了 identifies two incorrect numbers, not two names or missing forms."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-care-for-yourself",
+        "audioText": "是啊，出一点儿汗以后，晚上睡得很香，早上醒来也不困。",
+        "questionText": "出汗以后，说话人第二天早上有什么感觉？",
+        "pinyin": "chū hàn yǐ hòu， shuō huà rén dì èr tiān zǎo shàng yǒu shén me gǎn jué？",
+        "englishTranslation": "How does the speaker feel the morning after working up a sweat?",
+        "optionA": "醒来不觉得困",
+        "optionB": "比平时更累",
+        "optionC": "肚子有点儿疼",
+        "optionD": "还是想睡觉",
+        "optionPinyin": [
+          "xǐng lái bù jué de kùn",
+          "bǐ píng shí gèng lèi",
+          "dù zi yǒu diǎn er téng",
+          "hái shì xiǎng shuì jiào"
+        ],
+        "correctAnswer": "A",
+        "explanation": "早上醒来也不困 describes waking without feeling sleepy. 睡得很香 refers to the night before."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-choosing-wisely",
+        "questionText": "这双鞋打折以后只要一百块，可是穿着走了一会儿，脚就疼了。小林最后没买。为什么？",
+        "pinyin": "zhè shuāng xié dǎ zhé yǐ hòu zhǐ yào yì bǎi kuài， kě shì chuān zhe zǒu le yí huì er， jiǎo jiù téng le。 xiǎo lín zuì hòu méi mǎi。 wèi shén me？",
+        "englishTranslation": "These shoes cost just 100 yuan on sale, but after a short walk Lin’s feet hurt. Why did Lin decide not to buy them?",
+        "optionA": "打折的时间过了",
+        "optionB": "她没带现金",
+        "optionC": "鞋穿着不舒服",
+        "optionD": "她不喜欢鞋的颜色",
+        "optionPinyin": [
+          "dǎ zhé de shí jiān guò le",
+          "tā méi dài xiàn jīn",
+          "xié chuān zhe bù shū fu",
+          "tā bù xǐ huan xié de yán sè"
+        ],
+        "correctAnswer": "C",
+        "explanation": "The low price was attractive, but 脚就疼了 tells us the shoes hurt her feet. Nothing suggests a payment problem."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-care-for-yourself",
+        "questionText": "小李八点上班，走到公司要二十分钟。今天七点五十分他才醒，只好坐出租车。他为什么不走路？",
+        "pinyin": "xiǎo lǐ bā diǎn shàng bān， zǒu dào gōng sī yào èr shí fēn zhōng。 jīn tiān qī diǎn wǔ shí fēn tā cái xǐng， zhǐ hǎo zuò chū zū chē。 tā wèi shén me bù zǒu lù？",
+        "englishTranslation": "Li starts work at eight. The walk takes twenty minutes. Today he woke at 7:50 and had to take a taxi. Why did he not walk?",
+        "optionA": "公司搬家了",
+        "optionB": "他肚子不舒服",
+        "optionC": "他想多睡半个小时",
+        "optionD": "走路来不及了",
+        "optionPinyin": [
+          "gōng sī bān jiā le",
+          "tā dù zi bù shū fu",
+          "tā xiǎng duō shuì bàn gè xiǎo shí",
+          "zǒu lù lái bu jí le"
+        ],
+        "correctAnswer": "D",
+        "explanation": "There are only ten minutes left before work. A twenty-minute walk would make him late, so 来不及 fits."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-notice-the-good",
+        "questionText": "我本来心情不好。朋友带我去河边，没说几句话，只陪我坐了十分钟。我回家时已经轻松多了。是什么让我放松了？",
+        "pinyin": "wǒ běn lái xīn qíng bù hǎo。 péng you dài wǒ qù hé biān， méi shuō jǐ jù huà， zhǐ péi wǒ zuò le shí fēn zhōng。 wǒ huí jiā shí yǐ jīng qīng sōng duō le。 shì shén me ràng wǒ fàng sōng le？",
+        "englishTranslation": "I was in a bad mood. A friend took me to the river, said very little and sat with me for ten minutes. I felt much more relaxed by the time I went home. What helped?",
+        "optionA": "朋友安静地陪着我",
+        "optionB": "朋友给我讲了很多笑话",
+        "optionC": "我一个人去了公园",
+        "optionD": "我在河边跑了十分钟",
+        "optionPinyin": [
+          "péng you ān jìng de péi zhe wǒ",
+          "péng you gěi wǒ jiǎng le hěn duō xiào huà",
+          "wǒ yí gè rén qù le gōng yuán",
+          "wǒ zài hé biān pǎo le shí fēn zhōng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "没说几句话 and 陪我坐了十分钟 point to quiet company, not a long conversation or exercise."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-choosing-wisely",
+        "questionText": "我把钱给了售货员，正等她找我___的时候，电话响了。",
+        "pinyin": "wǒ bǎ qián gěi le shòu huò yuán， zhèng děng tā zhǎo wǒ ___ de shí hou， diàn huà xiǎng le。",
+        "englishTranslation": "I handed the cashier my money. While I was waiting for her to give me my ___, the phone rang.",
+        "optionA": "价格",
+        "optionB": "零钱",
+        "optionC": "广告",
+        "optionD": "工资",
+        "optionPinyin": [
+          "jià gé",
+          "líng qián",
+          "guǎng gào",
+          "gōng zī"
+        ],
+        "correctAnswer": "B",
+        "explanation": "找零钱 means to give change after a cash payment. 价格 is the price of the item, not money returned to the customer."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-value-and-quality",
+        "questionText": "这两件衬衫颜色、大小都一样，可是一件洗了两次就坏了，另一件穿了两年还很好。差别在___。",
+        "pinyin": "zhè liǎng jiàn chèn shān yán sè、 dà xiǎo dōu yí yàng， kě shì yí jiàn xǐ le liǎng cì jiù huài le， lìng yí jiàn chuān le liǎng nián hái hěn hǎo。 chā bié zài ___。",
+        "englishTranslation": "These two shirts are the same color and size. One fell apart after two washes; the other is still fine after two years. The difference is in the ___.",
+        "optionA": "数量",
+        "optionB": "价格",
+        "optionC": "质量",
+        "optionD": "颜色",
+        "optionPinyin": [
+          "shù liàng",
+          "jià gé",
+          "zhì liàng",
+          "yán sè"
+        ],
+        "correctAnswer": "C",
+        "explanation": "The comparison is about how well the shirts last. 质量 means quality; 数量 would count how many shirts there are."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-notice-the-good",
+        "questionText": "这次旅行我最喜欢的是窗外的___：远处有山，山下有一条小河。",
+        "pinyin": "zhè cì lǚ xíng wǒ zuì xǐ huan de shì chuāng wài de ___： yuǎn chù yǒu shān， shān xià yǒu yì tiáo xiǎo hé。",
+        "englishTranslation": "My favorite part of the trip was the ___ outside the window: distant mountains and a little river below.",
+        "optionA": "景色",
+        "optionB": "方向",
+        "optionC": "心情",
+        "optionD": "方式",
+        "optionPinyin": [
+          "jǐng sè",
+          "fāng xiàng",
+          "xīn qíng",
+          "fāng shì"
+        ],
+        "correctAnswer": "A",
+        "explanation": "景色 refers to what can be seen in a landscape. The mountains and river describe the view, not a direction."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-value-and-quality",
+        "questionText": "这家店有十种茶，___三种是免费的，另外七种要花钱。",
+        "pinyin": "zhè jiā diàn yǒu shí zhǒng chá， ___ sān zhǒng shì miǎn fèi de， lìng wài qī zhǒng yào huā qián。",
+        "englishTranslation": "This shop has ten kinds of tea, ___ three are free and the other seven cost money.",
+        "optionA": "另外",
+        "optionB": "超过",
+        "optionC": "重新",
+        "optionD": "其中",
+        "optionPinyin": [
+          "lìng wài",
+          "chāo guò",
+          "chóng xīn",
+          "qí zhōng"
+        ],
+        "correctAnswer": "D",
+        "explanation": "其中 picks out three members of the ten already mentioned. 另外 would suggest additional kinds, not a subset."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-care-for-yourself",
+        "questionText": "___你明天还咳嗽，就别去打球了。",
+        "pinyin": "___ nǐ míng tiān hái ké sou， jiù bié qù dǎ qiú le。",
+        "englishTranslation": "___ you are still coughing tomorrow, skip the game.",
+        "optionA": "虽然",
+        "optionB": "要是",
+        "optionC": "按照",
+        "optionD": "不但",
+        "optionPinyin": [
+          "suī rán",
+          "yào shì",
+          "àn zhào",
+          "bú dàn"
+        ],
+        "correctAnswer": "B",
+        "explanation": "要是 pairs with 就 to make the advice conditional. Whether the cough will continue tomorrow is still unknown."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-notice-the-good",
+        "questionText": "___每天有十分钟的时间，我就能去楼下走一走。",
+        "pinyin": "___ měi tiān yǒu shí fēn zhōng de shí jiān， wǒ jiù néng qù lóu xià zǒu yi zǒu。",
+        "englishTranslation": "___ I have ten minutes each day, I can go downstairs for a short walk.",
+        "optionA": "只有",
+        "optionB": "不管",
+        "optionC": "只要",
+        "optionD": "除了",
+        "optionPinyin": [
+          "zhǐ yǒu",
+          "bù guǎn",
+          "zhǐ yào",
+          "chú le"
+        ],
+        "correctAnswer": "C",
+        "explanation": "只要…就… makes ten minutes sufficient. 只有 normally pairs with 才 to express a necessary condition instead."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-4-unit-3-checkpoint",
+    "title": "HSK 4 Unit 3 Checkpoint · Lessons 9–12",
+    "description": "Listen for encouragement, interpret survey results and decide what careful readers and translators should do.",
+    "unitNumber": 3,
+    "lessonRange": "Lessons 9–12",
+    "endLessonNumber": 12,
+    "categorySlug": "hsk-3-4",
+    "hskLevel": 4,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-after-the-rain",
+        "audioText": "刚才的比赛虽然输了一点点，可是你打得非常勇敢！",
+        "questionText": "说话人觉得对方刚才打得怎么样？",
+        "pinyin": "shuō huà rén jué de duì fāng gāng cái dǎ de zěn me yàng？",
+        "englishTranslation": "How does the speaker assess the other person’s performance just now?",
+        "optionA": "赢得很容易",
+        "optionB": "输得太多了",
+        "optionC": "差一点儿就输了",
+        "optionD": "虽然输了，但是很勇敢",
+        "optionPinyin": [
+          "yíng de hěn róng yì",
+          "shū de tài duō le",
+          "chà yì diǎn er jiù shū le",
+          "suī rán shū le， dàn shì hěn yǒng gǎn"
+        ],
+        "correctAnswer": "D",
+        "explanation": "输了一点点 means a narrow loss, not a narrow win. 可是 introduces the speaker’s praise for the player’s courage."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-what-makes-us-happy",
+        "audioText": "你总结的重点非常清楚，我完全接受你的建议。",
+        "questionText": "听了对方的总结，说话人有什么反应？",
+        "pinyin": "tīng le duì fāng de zǒng jié， shuō huà rén yǒu shén me fǎn yìng？",
+        "englishTranslation": "How does the speaker respond to the other person’s summary?",
+        "optionA": "希望再听一遍",
+        "optionB": "不同意对方的看法",
+        "optionC": "愿意接受对方的建议",
+        "optionD": "还不知道重点是什么",
+        "optionPinyin": [
+          "xī wàng zài tīng yí biàn",
+          "bù tóng yì duì fāng de kàn fǎ",
+          "yuàn yì jiē shòu duì fāng de jiàn yì",
+          "hái bù zhī dào zhòng diǎn shì shén me"
+        ],
+        "correctAnswer": "C",
+        "explanation": "完全接受你的建议 expresses full agreement with the suggestion. The speaker also says the main points were clear."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-reading-with-depth",
+        "audioText": "这本小说最近特别火，连我平时不爱看书的哥哥都读完了！",
+        "questionText": "哥哥做了什么，让说话人觉得这本书很受欢迎？",
+        "pinyin": "gē ge zuò le shén me， ràng shuō huà rén jué de zhè běn shū hěn shòu huān yíng？",
+        "englishTranslation": "What did the older brother do that made the speaker think the book was popular?",
+        "optionA": "给朋友买了好几本",
+        "optionB": "平时不爱看书，却读完了这本书",
+        "optionC": "刚读了几页就不看了",
+        "optionD": "请作家来家里做客",
+        "optionPinyin": [
+          "gěi péng you mǎi le hǎo jǐ běn",
+          "píng shí bú ài kàn shū， què dú wán le zhè běn shū",
+          "gāng dú le jǐ yè jiù bú kàn le",
+          "qǐng zuò jiā lái jiā lǐ zuò kè"
+        ],
+        "correctAnswer": "B",
+        "explanation": "连…都… singles out an unlikely reader. Even the brother who usually dislikes reading finished the novel."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-what-makes-us-happy",
+        "questionText": "调查中，十位同学都说健康很重要，可是其中只有两位每天运动。调查结果说明了什么？",
+        "pinyin": "diào chá zhōng， shí wèi tóng xué dōu shuō jiàn kāng hěn zhòng yào， kě shì qí zhōng zhǐ yǒu liǎng wèi měi tiān yùn dòng。 diào chá jié guǒ shuō míng le shén me？",
+        "englishTranslation": "In a survey all ten students said health mattered, but only two exercised daily. What do the results show?",
+        "optionA": "重视健康的人不一定每天运动",
+        "optionB": "一半的人每天运动",
+        "optionC": "只有两个人重视健康",
+        "optionD": "没有人每天运动",
+        "optionPinyin": [
+          "zhòng shì jiàn kāng de rén bù yí dìng měi tiān yùn dòng",
+          "yí bàn de rén měi tiān yùn dòng",
+          "zhǐ yǒu liǎng gè rén zhòng shì jiàn kāng",
+          "méi yǒu rén měi tiān yùn dòng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "All ten value health, but only two report daily exercise. The remaining eight are a majority, not half the group."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-reading-with-depth",
+        "questionText": "书店周六有两次读书活动。上午作家介绍新书，下午读者可以向他提问题。小林想问他为什么这样写故事，什么时候去最合适？",
+        "pinyin": "shū diàn zhōu liù yǒu liǎng cì dú shū huó dòng。 shàng wǔ zuò jiā jiè shào xīn shū， xià wǔ dú zhě kě yǐ xiàng tā tí wèn tí。 xiǎo lín xiǎng wèn tā wèi shén me zhè yàng xiě gù shi， shén me shí hou qù zuì hé shì？",
+        "englishTranslation": "A bookshop has two sessions on Saturday. The author introduces his book in the morning and takes questions in the afternoon. Lin wants to ask why he wrote the story that way. When should Lin go?",
+        "optionA": "周五下午",
+        "optionB": "周六上午",
+        "optionC": "周日早上",
+        "optionD": "周六下午",
+        "optionPinyin": [
+          "zhōu wǔ xià wǔ",
+          "zhōu liù shàng wǔ",
+          "zhōu rì zǎo shàng",
+          "zhōu liù xià wǔ"
+        ],
+        "correctAnswer": "D",
+        "explanation": "The introduction and the chance to ask questions are different sessions. 下午读者可以向他提问题 places the second on Saturday afternoon."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-seeing-with-care",
+        "questionText": "小高写下了“他不想来”。小林说：“这样写不准确。他想来，可是工作太忙，没时间。”小高应该怎么改？",
+        "pinyin": "xiǎo gāo xiě xià le “tā bù xiǎng lái”。 xiǎo lín shuō： “zhè yàng xiě bù zhǔn què。 tā xiǎng lái， kě shì gōng zuò tài máng， méi shí jiān。” xiǎo gāo yīng gāi zěn me gǎi？",
+        "englishTranslation": "Gao wrote, “He does not want to come.” Lin says this is inaccurate: he wants to come but is too busy at work. How should Gao revise the sentence?",
+        "optionA": "他想来，可是来不了",
+        "optionB": "他没工作，不想来",
+        "optionC": "他有时间，却不想来",
+        "optionD": "他不想来，也不会来",
+        "optionPinyin": [
+          "tā xiǎng lái， kě shì lái bu liǎo",
+          "tā méi gōng zuò， bù xiǎng lái",
+          "tā yǒu shí jiān， què bù xiǎng lái",
+          "tā bù xiǎng lái， yě bú huì lái"
+        ],
+        "correctAnswer": "A",
+        "explanation": "想来 shows willingness; 来不了 expresses inability. The problem is his schedule, not his wishes."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-after-the-rain",
+        "questionText": "小李原来怕自己做不好，成功了几次以后，他对自己越来越有___了。",
+        "pinyin": "xiǎo lǐ yuán lái pà zì jǐ zuò bù hǎo， chéng gōng le jǐ cì yǐ hòu， tā duì zì jǐ yuè lái yuè yǒu ___ le。",
+        "englishTranslation": "Li used to worry he would do poorly. After several successes, he has more and more ___ in himself.",
+        "optionA": "困难",
+        "optionB": "压力",
+        "optionC": "信心",
+        "optionD": "怀疑",
+        "optionPinyin": [
+          "kùn nán",
+          "yā lì",
+          "xìn xīn",
+          "huái yí"
+        ],
+        "correctAnswer": "C",
+        "explanation": "对自己有信心 means to have confidence in oneself. The successes help Li move past doubt."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-what-makes-us-happy",
+        "questionText": "为了了解同学们平时怎么放松，我们问了全班同学，还把大家的回答写了下来。这是一次___。",
+        "pinyin": "wèi le liǎo jiě tóng xué men píng shí zěn me fàng sōng， wǒ men wèn le quán bān tóng xué， hái bǎ dà jiā de huí dá xiě le xià lái。 zhè shì yí cì ___。",
+        "englishTranslation": "To find out how our classmates relax, we asked the whole class and recorded their answers. This was a ___.",
+        "optionA": "考试",
+        "optionB": "调查",
+        "optionC": "比赛",
+        "optionD": "聚会",
+        "optionPinyin": [
+          "kǎo shì",
+          "diào chá",
+          "bǐ sài",
+          "jù huì"
+        ],
+        "correctAnswer": "B",
+        "explanation": "A 调查 gathers information from people to answer a question. Here the class is asked about habits rather than tested."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-seeing-with-care",
+        "questionText": "地图上只画了一条路。你能告诉我在哪儿下车、怎么走、要走多久吗？请说得___一点儿。",
+        "pinyin": "dì tú shàng zhǐ huà le yì tiáo lù。 nǐ néng gào su wǒ zài nǎ er xià chē、 zěn me zǒu、 yào zǒu duō jiǔ ma？ qǐng shuō de ___ yì diǎn er。",
+        "englishTranslation": "The map only shows a road. Where do I get off, which way do I walk, and for how long? Please be a little more ___.",
+        "optionA": "简单",
+        "optionB": "大声",
+        "optionC": "轻松",
+        "optionD": "详细",
+        "optionPinyin": [
+          "jiǎn dān",
+          "dà shēng",
+          "qīng sōng",
+          "xiáng xì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "The speaker asks for several missing details, so 详细 fits. Louder speech would not supply the missing information."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-after-the-rain",
+        "questionText": "就因为这次没赢，___你就要放弃吗？",
+        "pinyin": "jiù yīn wèi zhè cì méi yíng， ___ nǐ jiù yào fàng qì ma？",
+        "englishTranslation": "Just because you did not win this time, ___ you really going to give up?",
+        "optionA": "结果",
+        "optionB": "难道",
+        "optionC": "通过",
+        "optionD": "比如",
+        "optionPinyin": [
+          "jié guǒ",
+          "nán dào",
+          "tōng guò",
+          "bǐ rú"
+        ],
+        "correctAnswer": "B",
+        "explanation": "难道…吗？ challenges the idea of giving up. The speaker expects that a single loss should not end the effort."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-reading-with-depth",
+        "questionText": "请把这本书还给图书馆，___别的同学就没办法借了。",
+        "pinyin": "qǐng bǎ zhè běn shū huán gěi tú shū guǎn， ___ bié de tóng xué jiù méi bàn fǎ jiè le。",
+        "englishTranslation": "Please return this book to the library, ___ other students will not be able to borrow it.",
+        "optionA": "否则",
+        "optionB": "同时",
+        "optionC": "比如",
+        "optionD": "然而",
+        "optionPinyin": [
+          "fǒu zé",
+          "tóng shí",
+          "bǐ rú",
+          "rán ér"
+        ],
+        "correctAnswer": "A",
+        "explanation": "否则 means “otherwise”: the consequence follows if the book is not returned, not if it is returned."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-seeing-with-care",
+        "questionText": "这本小说___难，我也要自己先读一遍。",
+        "pinyin": "zhè běn xiǎo shuō ___ nán， wǒ yě yào zì jǐ xiān dú yí biàn。",
+        "englishTranslation": "___ difficult this novel is, I still want to try reading it through on my own first.",
+        "optionA": "才",
+        "optionB": "正好",
+        "optionC": "再",
+        "optionD": "并且",
+        "optionPinyin": [
+          "cái",
+          "zhèng hǎo",
+          "zài",
+          "bìng qiě"
+        ],
+        "correctAnswer": "C",
+        "explanation": "再…也… sets a condition without changing the decision: no matter how difficult the novel is, the reader will try."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-4-unit-4-checkpoint",
+    "title": "HSK 4 Unit 4 Checkpoint · Lessons 13–16",
+    "description": "Follow plans for a show, make sense of a recycling notice and choose words that encourage a learner or help a neighbor.",
+    "unitNumber": 4,
+    "lessonRange": "Lessons 13–16",
+    "endLessonNumber": 16,
+    "categorySlug": "hsk-3-4",
+    "hskLevel": 4,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-tradition-and-taste",
+        "audioText": "下周的社区文化活动，咱们先排一下节目顺序吧。",
+        "questionText": "为了准备下周的活动，他们现在要先做什么？",
+        "pinyin": "wèi le zhǔn bèi xià zhōu de huó dòng， tā men xiàn zài yào xiān zuò shén me？",
+        "englishTranslation": "What do they plan to do first to prepare for next week’s event?",
+        "optionA": "安排节目顺序",
+        "optionB": "去入口处排队",
+        "optionC": "请大家喝茶",
+        "optionD": "跟演员一起表演",
+        "optionPinyin": [
+          "ān pái jié mù shùn xù",
+          "qù rù kǒu chù pái duì",
+          "qǐng dà jiā hē chá",
+          "gēn yǎn yuán yì qǐ biǎo yǎn"
+        ],
+        "correctAnswer": "A",
+        "explanation": "排一下节目顺序 means to put the acts in order. Here 排 refers to the program, not people lining up."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-caring-for-earth",
+        "audioText": "我也是。另外我出门还会自带水杯、勺子什么的，这样既干净又节约。",
+        "questionText": "说话人为什么自己带水杯和勺子？",
+        "pinyin": "shuō huà rén wèi shén me zì jǐ dài shuǐ bēi hé sháo zi？",
+        "englishTranslation": "Why does the speaker bring a cup and a spoon?",
+        "optionA": "怕忘了吃饭",
+        "optionB": "想送给朋友",
+        "optionC": "觉得店里的太小",
+        "optionD": "这样既干净又节约",
+        "optionPinyin": [
+          "pà wàng le chī fàn",
+          "xiǎng sòng gěi péng you",
+          "jué de diàn lǐ de tài xiǎo",
+          "zhè yàng jì gān jìng yòu jié yuē"
+        ],
+        "correctAnswer": "D",
+        "explanation": "既干净又节约 gives two reasons: keeping things clean and avoiding waste. Both are benefits of bringing personal items."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-everyday-kindness",
+        "audioText": "这箱子可真重，你一个人恐怕抬不动，咱们俩一起抬吧。",
+        "questionText": "说话人打算怎么帮对方？",
+        "pinyin": "shuō huà rén dǎ suàn zěn me bāng duì fāng？",
+        "englishTranslation": "How does the speaker plan to help the other person?",
+        "optionA": "再找一个箱子",
+        "optionB": "两个人一起抬",
+        "optionC": "把箱子里的东西拿出来",
+        "optionD": "请对方在沙发上休息",
+        "optionPinyin": [
+          "zài zhǎo yí gè xiāng zi",
+          "liǎng gè rén yì qǐ tái",
+          "bǎ xiāng zi lǐ de dōng xi ná chū lái",
+          "qǐng duì fāng zài shā fā shàng xiū xi"
+        ],
+        "correctAnswer": "B",
+        "explanation": "The box is too heavy for one person. 咱们俩一起抬 is an offer to lift it together, not to find someone else."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-tradition-and-taste",
+        "questionText": "昨天的演出先是京剧，然后是钢琴表演。小高到的时候，大家正在听钢琴。小高错过了哪个节目？",
+        "pinyin": "zuó tiān de yǎn chū xiān shì jīng jù， rán hòu shì gāng qín biǎo yǎn。 xiǎo gāo dào de shí hou， dà jiā zhèng zài tīng gāng qín。 xiǎo gāo cuò guò le nǎ gè jié mù？",
+        "englishTranslation": "Yesterday’s show opened with Beijing opera, followed by a piano performance. Gao arrived during the piano music. What did Gao miss?",
+        "optionA": "两个节目都错过了",
+        "optionB": "钢琴表演",
+        "optionC": "京剧表演",
+        "optionD": "两个节目都没错过",
+        "optionPinyin": [
+          "liǎng gè jié mù dōu cuò guò le",
+          "gāng qín biǎo yǎn",
+          "jīng jù biǎo yǎn",
+          "liǎng gè jié mù dōu méi cuò guò"
+        ],
+        "correctAnswer": "C",
+        "explanation": "先是京剧，然后是钢琴表演 gives the order. The opera was already over when Gao arrived."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-caring-for-earth",
+        "questionText": "公园里有两个垃圾桶。门口的只收旧报纸，桥边的只收塑料瓶。小林喝完水，手里还拿着空的塑料瓶。她应该去哪儿？",
+        "pinyin": "gōng yuán lǐ yǒu liǎng gè lā jī tǒng。 mén kǒu de zhǐ shōu jiù bào zhǐ， qiáo biān de zhǐ shōu sù liào píng。 xiǎo lín hē wán shuǐ， shǒu lǐ hái ná zhe kōng de sù liào píng。 tā yīng gāi qù nǎ er？",
+        "englishTranslation": "The bin at the park entrance takes only old newspapers. The one by the bridge takes only plastic bottles. Lin has an empty plastic water bottle. Where should she go?",
+        "optionA": "桥边",
+        "optionB": "门口",
+        "optionC": "车站",
+        "optionD": "森林里",
+        "optionPinyin": [
+          "qiáo biān",
+          "mén kǒu",
+          "chē zhàn",
+          "sēn lín lǐ"
+        ],
+        "correctAnswer": "A",
+        "explanation": "Only the bin by the bridge takes 塑料瓶. The one at the entrance is reserved for newspapers."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-guiding-young-learners",
+        "questionText": "小李把答案写错了。老师没有马上告诉他怎么改，而是问：“你再读一遍题，刚才哪个字没看见？”老师希望他怎么做？",
+        "pinyin": "xiǎo lǐ bǎ dá àn xiě cuò le。 lǎo shī méi yǒu mǎ shàng gào su tā zěn me gǎi， ér shì wèn： “nǐ zài dú yí biàn tí， gāng cái nǎ gè zì méi kàn jiàn？” lǎo shī xī wàng tā zěn me zuò？",
+        "englishTranslation": "Li wrote the wrong answer. Instead of correcting it, the teacher asks him to read the question again and see which character he overlooked. What does the teacher want him to do?",
+        "optionA": "马上问别人答案",
+        "optionB": "自己找出问题",
+        "optionC": "把答案写大一点儿",
+        "optionD": "等老师告诉他答案",
+        "optionPinyin": [
+          "mǎ shàng wèn bié rén dá àn",
+          "zì jǐ zhǎo chū wèn tí",
+          "bǎ dá àn xiě dà yì diǎn er",
+          "děng lǎo shī gào su tā dá àn"
+        ],
+        "correctAnswer": "B",
+        "explanation": "The teacher directs Li back to the question so he can spot the missed character himself rather than wait for the answer."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-tradition-and-taste",
+        "questionText": "演员还没上台，台下的___已经坐好了，都在等演出开始。",
+        "pinyin": "yǎn yuán hái méi shàng tái， tái xià de ___ yǐ jīng zuò hǎo le， dōu zài děng yǎn chū kāi shǐ。",
+        "englishTranslation": "The performers have not yet come on stage, but the ___ are already seated below, waiting for the show to begin.",
+        "optionA": "售货员",
+        "optionB": "观众",
+        "optionC": "作家",
+        "optionD": "导游",
+        "optionPinyin": [
+          "shòu huò yuán",
+          "guān zhòng",
+          "zuò jiā",
+          "dǎo yóu"
+        ],
+        "correctAnswer": "B",
+        "explanation": "观众 are the people watching a performance. 台下 places them in front of the stage, not among the performers."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-guiding-young-learners",
+        "questionText": "这是一篇明天上课才学的文章。老师请大家今晚先读一遍，做好___。",
+        "pinyin": "zhè shì yì piān míng tiān shàng kè cái xué de wén zhāng。 lǎo shī qǐng dà jiā jīn wǎn xiān dú yí biàn， zuò hǎo ___。",
+        "englishTranslation": "The class will study this article for the first time tomorrow. The teacher asks everyone to read it tonight as ___.",
+        "optionA": "复习",
+        "optionB": "翻译",
+        "optionC": "填空",
+        "optionD": "预习",
+        "optionPinyin": [
+          "fù xí",
+          "fān yì",
+          "tián kòng",
+          "yù xí"
+        ],
+        "correctAnswer": "D",
+        "explanation": "Reading before the first class on a text is 预习. 复习 would mean going back over material already studied."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-everyday-kindness",
+        "questionText": "出发前两天，导游给大家打电话，___大家别忘了带上护照。",
+        "pinyin": "chū fā qián liǎng tiān， dǎo yóu gěi dà jiā dǎ diàn huà， ___ dà jiā bié wàng le dài shàng hù zhào。",
+        "englishTranslation": "Two days before departure, the guide called to ___ everyone not to forget their passports.",
+        "optionA": "表扬",
+        "optionB": "提供",
+        "optionC": "提醒",
+        "optionD": "原谅",
+        "optionPinyin": [
+          "biǎo yáng",
+          "tí gōng",
+          "tí xǐng",
+          "yuán liàng"
+        ],
+        "correctAnswer": "C",
+        "explanation": "提醒大家别忘了… means to remind everyone not to forget something. 提供 is used for supplying something instead."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-caring-for-earth",
+        "questionText": "___我们都带了自己的水杯，就不用再买水杯了。",
+        "pinyin": "___ wǒ men dōu dài le zì jǐ de shuǐ bēi， jiù bú yòng zài mǎi shuǐ bēi le。",
+        "englishTranslation": "___ we have all brought our own cups, there is no need to buy more.",
+        "optionA": "既然",
+        "optionB": "无论",
+        "optionC": "不管",
+        "optionD": "随着",
+        "optionPinyin": [
+          "jì rán",
+          "wú lùn",
+          "bù guǎn",
+          "suí zhe"
+        ],
+        "correctAnswer": "A",
+        "explanation": "既然…就… draws a conclusion from an established fact: everyone already has a cup."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-guiding-young-learners",
+        "questionText": "从家到学校要走二十分钟___，有时快一点儿，有时慢一点儿。",
+        "pinyin": "cóng jiā dào xué xiào yào zǒu èr shí fēn zhōng ___， yǒu shí kuài yì diǎn er， yǒu shí màn yì diǎn er。",
+        "englishTranslation": "The walk from home to school takes twenty minutes ___, sometimes a little more or less.",
+        "optionA": "大概",
+        "optionB": "差不多",
+        "optionC": "大约",
+        "optionD": "左右",
+        "optionPinyin": [
+          "dà gài",
+          "chà bu duō",
+          "dà yuē",
+          "zuǒ yòu"
+        ],
+        "correctAnswer": "D",
+        "explanation": "左右 comes after the time expression 二十分钟. 大概, 差不多 and 大约 normally come before it."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-everyday-kindness",
+        "questionText": "我们班的人都很热心。___小高来说，他每天都帮助新同学。",
+        "pinyin": "wǒ men bān de rén dōu hěn rè xīn。 ___ xiǎo gāo lái shuō， tā měi tiān dōu bāng zhù xīn tóng xué。",
+        "englishTranslation": "Everyone in our class is helpful. ___ Gao, for instance: he helps new classmates every day.",
+        "optionA": "让",
+        "optionB": "向",
+        "optionC": "拿",
+        "optionD": "把",
+        "optionPinyin": [
+          "ràng",
+          "xiàng",
+          "ná",
+          "bǎ"
+        ],
+        "correctAnswer": "C",
+        "explanation": "拿…来说 introduces a specific example of a general point. Gao’s daily help illustrates what the class is like."
+      }
+    ]
+  },
+  {
+    "slug": "hsk-4-unit-5-checkpoint",
+    "title": "HSK 4 Unit 5 Checkpoint · Lessons 17–20",
+    "description": "Choose a safer walking route, follow instructions online, compare flavors and make sense of changing travel plans.",
+    "unitNumber": 5,
+    "lessonRange": "Lessons 17–20",
+    "endLessonNumber": 20,
+    "categorySlug": "hsk-3-4",
+    "hskLevel": 4,
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-living-with-nature",
+        "audioText": "不过下雨后山路有点儿危险，今天还是平路散步更安全。",
+        "questionText": "说话人觉得今天走哪种路更合适？",
+        "pinyin": "shuō huà rén jué de jīn tiān zǒu nǎ zhǒng lù gèng hé shì？",
+        "englishTranslation": "What kind of path does the speaker think would be more suitable today?",
+        "optionA": "山上的小路",
+        "optionB": "比较平的路",
+        "optionC": "上山最近的路",
+        "optionD": "刚下过雨的山路",
+        "optionPinyin": [
+          "shān shàng de xiǎo lù",
+          "bǐ jiào píng de lù",
+          "shàng shān zuì jìn de lù",
+          "gāng xià guò yǔ de shān lù"
+        ],
+        "correctAnswer": "B",
+        "explanation": "The speaker says the mountain paths can be dangerous after rain. 平路 is the safer, level route for today’s walk."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-tools-and-technology",
+        "audioText": "那就太好了。对了，不知道经理是否收到了我们打印的文件？",
+        "questionText": "说话人还不清楚哪件事？",
+        "pinyin": "shuō huà rén hái bù qīng chu nǎ jiàn shì？",
+        "englishTranslation": "What is the speaker still unsure about?",
+        "optionA": "谁打印了文件",
+        "optionB": "电脑能不能修好",
+        "optionC": "经理收到文件没有",
+        "optionD": "文件放在哪张桌子上",
+        "optionPinyin": [
+          "shéi dǎ yìn le wén jiàn",
+          "diàn nǎo néng bu néng xiū hǎo",
+          "jīng lǐ shōu dào wén jiàn méi yǒu",
+          "wén jiàn fàng zài nǎ zhāng zhuō zi shàng"
+        ],
+        "correctAnswer": "C",
+        "explanation": "是否 introduces a yes-or-no question about receipt. The files were printed; the speaker wonders whether the manager received them."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "hsk4-flavors-of-home",
+        "audioText": "你尝出来了吗？这次我少放了点儿盐，还加了一点儿新鲜葡萄汁。",
+        "questionText": "这次做菜时，说话人做了什么改变？",
+        "pinyin": "zhè cì zuò cài shí， shuō huà rén zuò le shén me gǎi biàn？",
+        "englishTranslation": "What did the speaker change in the recipe this time?",
+        "optionA": "多放盐，少放葡萄汁",
+        "optionB": "多放盐，不放葡萄汁",
+        "optionC": "一点儿盐也没放",
+        "optionD": "少放盐，加了葡萄汁",
+        "optionPinyin": [
+          "duō fàng yán， shǎo fàng pú tao zhī",
+          "duō fàng yán， bú fàng pú tao zhī",
+          "yì diǎn er yán yě méi fàng",
+          "shǎo fàng yán， jiā le pú tao zhī"
+        ],
+        "correctAnswer": "D",
+        "explanation": "少放了点儿盐 means less salt, not no salt. 还加了一点儿 adds a second change: a little fresh grape juice."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-living-with-nature",
+        "questionText": "山上比山下低十度。小李在山下穿着衬衫，觉得正好。出发前朋友却叫他多带件厚衣服。为什么？",
+        "pinyin": "shān shàng bǐ shān xià dī shí dù。 xiǎo lǐ zài shān xià chuān zhe chèn shān， jué de zhèng hǎo。 chū fā qián péng you què jiào tā duō dài jiàn hòu yī fu。 wèi shén me？",
+        "englishTranslation": "It is ten degrees cooler up the mountain. Li is comfortable in a shirt at the foot of the mountain. Why does a friend tell him to bring an extra layer?",
+        "optionA": "山下的风太大",
+        "optionB": "山上的温度更高",
+        "optionC": "到山上可能会冷",
+        "optionD": "山下已经下雪了",
+        "optionPinyin": [
+          "shān xià de fēng tài dà",
+          "shān shàng de wēn dù gèng gāo",
+          "dào shān shàng kě néng huì lěng",
+          "shān xià yǐ jīng xià xuě le"
+        ],
+        "correctAnswer": "C",
+        "explanation": "低十度 compares the temperature at the top with the warmer base. A shirt that feels right below may not be enough higher up."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-tools-and-technology",
+        "questionText": "网站上写着：“先选好座位，接着写下手机号码。收到短信后，再按短信里的方法付款。”小高刚写好号码，接下来该做什么？",
+        "pinyin": "wǎng zhàn shàng xiě zhe： “xiān xuǎn hǎo zuò wèi， jiē zhe xiě xià shǒu jī hào mǎ。 shōu dào duǎn xìn hòu， zài àn duǎn xìn lǐ de fāng fǎ fù kuǎn。” xiǎo gāo gāng xiě hǎo hào mǎ， jiē xià lái gāi zuò shén me？",
+        "englishTranslation": "A website says: “Choose a seat, then enter your mobile number. Once you receive a text, pay as directed in it.” Gao has just entered his number. What should he do next?",
+        "optionA": "马上付款",
+        "optionB": "等短信",
+        "optionC": "再选一个座位",
+        "optionD": "更改密码",
+        "optionPinyin": [
+          "mǎ shàng fù kuǎn",
+          "děng duǎn xìn",
+          "zài xuǎn yí gè zuò wèi",
+          "gēng gǎi mì mǎ"
+        ],
+        "correctAnswer": "B",
+        "explanation": "收到短信后，再… puts the message before payment. Gao has already chosen a seat and entered his number."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "hsk4-views-along-the-way",
+        "questionText": "小林本来要坐上午九点的飞机。到了机场才知道，这个航班要晚两个小时起飞。他马上告诉来接他的朋友：“你也晚两个小时来吧。”现在飞机几点起飞？",
+        "pinyin": "xiǎo lín běn lái yào zuò shàng wǔ jiǔ diǎn de fēi jī。 dào le jī chǎng cái zhī dào， zhè ge háng bān yào wǎn liǎng gè xiǎo shí qǐ fēi。 tā mǎ shàng gào su lái jiē tā de péng you： “nǐ yě wǎn liǎng gè xiǎo shí lái ba。” xiàn zài fēi jī jǐ diǎn qǐ fēi？",
+        "englishTranslation": "Lin planned to take the 9 a.m. flight. At the airport he learned it would leave two hours late, so he told his friend to come two hours later too. What is the new departure time?",
+        "optionA": "上午七点",
+        "optionB": "上午九点",
+        "optionC": "下午一点",
+        "optionD": "上午十一点",
+        "optionPinyin": [
+          "shàng wǔ qī diǎn",
+          "shàng wǔ jiǔ diǎn",
+          "xià wǔ yī diǎn",
+          "shàng wǔ shí yī diǎn"
+        ],
+        "correctAnswer": "D",
+        "explanation": "Nine plus two hours is eleven. The instruction to the friend refers to the same delay, not a second two-hour change."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-tools-and-technology",
+        "questionText": "我手里只有一张表格，电脑里没有。请帮我把这张表格___两份。",
+        "pinyin": "wǒ shǒu lǐ zhǐ yǒu yì zhāng biǎo gé， diàn nǎo lǐ méi yǒu。 qǐng bāng wǒ bǎ zhè zhāng biǎo gé ___ liǎng fèn。",
+        "englishTranslation": "I only have a paper form and no digital file. Please ___ two copies of it for me.",
+        "optionA": "复印",
+        "optionB": "打印",
+        "optionC": "修理",
+        "optionD": "整理",
+        "optionPinyin": [
+          "fù yìn",
+          "dǎ yìn",
+          "xiū lǐ",
+          "zhěng lǐ"
+        ],
+        "correctAnswer": "A",
+        "explanation": "复印 makes a copy of an existing paper original. 打印 would normally produce a paper copy from a digital file."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-flavors-of-home",
+        "questionText": "汤里的盐放多了，喝起来太___了，得再加点儿水。",
+        "pinyin": "tāng lǐ de yán fàng duō le， hē qǐ lái tài ___ le， děi zài jiā diǎn er shuǐ。",
+        "englishTranslation": "There is too much salt in the soup. It tastes too ___ and needs a little more water.",
+        "optionA": "咸",
+        "optionB": "酸",
+        "optionC": "辣",
+        "optionD": "苦",
+        "optionPinyin": [
+          "xián",
+          "suān",
+          "là",
+          "kǔ"
+        ],
+        "correctAnswer": "A",
+        "explanation": "Too much 盐 makes soup 咸, salty. 酸 describes a sour taste, 辣 a spicy one and 苦 a bitter one."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "hsk4-views-along-the-way",
+        "questionText": "机场的工作人员说：“您已经办好了手续。这是您的___，上面有您的座位号。”",
+        "pinyin": "jī chǎng de gōng zuò rén yuán shuō： “nín yǐ jīng bàn hǎo le shǒu xù。 zhè shì nín de ___， shàng miàn yǒu nín de zuò wèi hào。”",
+        "englishTranslation": "The airport employee says, “You are checked in. Here is your ___, with your seat number on it.”",
+        "optionA": "签证",
+        "optionB": "护照",
+        "optionC": "地址",
+        "optionD": "登机牌",
+        "optionPinyin": [
+          "qiān zhèng",
+          "hù zhào",
+          "dì zhǐ",
+          "dēng jī pái"
+        ],
+        "correctAnswer": "D",
+        "explanation": "登机牌 is the boarding pass issued at check-in. A passport or visa does not show the seat assigned for a flight."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-living-with-nature",
+        "questionText": "上个周末我去了一___郊区，回来后一直想再去。",
+        "pinyin": "shàng gè zhōu mò wǒ qù le yí ___ jiāo qū， huí lái hòu yì zhí xiǎng zài qù。",
+        "englishTranslation": "Last weekend I made one ___ to the countryside and have wanted to go again ever since.",
+        "optionA": "双",
+        "optionB": "场",
+        "optionC": "趟",
+        "optionD": "份",
+        "optionPinyin": [
+          "shuāng",
+          "chǎng",
+          "tàng",
+          "fèn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "趟 counts a journey. 去了一趟郊区 describes making one trip to the outskirts and returning."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-flavors-of-home",
+        "questionText": "这道汤好喝，关键不在于盐放得多，而___西红柿特别新鲜。",
+        "pinyin": "zhè dào tāng hǎo hē， guān jiàn bú zài yú yán fàng de duō， ér ___ xī hóng shì tè bié xīn xiān。",
+        "englishTranslation": "The secret to this delicious soup lies not in using lots of salt, but ___ using especially fresh tomatoes.",
+        "optionA": "对于",
+        "optionB": "在于",
+        "optionC": "由于",
+        "optionD": "为了",
+        "optionPinyin": [
+          "duì yú",
+          "zài yú",
+          "yóu yú",
+          "wèi le"
+        ],
+        "correctAnswer": "B",
+        "explanation": "不在于…而在于… rules out one explanation and identifies the real one: fresh tomatoes rather than extra salt."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "hsk4-views-along-the-way",
+        "questionText": "火车一到站，大家___站了起来，准备下车。",
+        "pinyin": "huǒ chē yí dào zhàn， dà jiā ___ zhàn le qǐ lái， zhǔn bèi xià chē。",
+        "englishTranslation": "___ the train reached the station, everyone stood up and got ready to get off.",
+        "optionA": "就",
+        "optionB": "还",
+        "optionC": "再",
+        "optionD": "也",
+        "optionPinyin": [
+          "jiù",
+          "hái",
+          "zài",
+          "yě"
+        ],
+        "correctAnswer": "A",
+        "explanation": "一…就… links two events in immediate succession. People stood up as soon as the train arrived."
+      }
+    ]
+  }
+]

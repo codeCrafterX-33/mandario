@@ -1,5 +1,5 @@
 import { getPublishedLessonAndNext } from "@/lib/published-course-reader";
-import { getHskUnitCheckpointForLesson } from "@/lib/hsk-unit-checkpoints";
+import { publishedUnitCheckpoint } from "@/lib/published-unit-checkpoint";
 import { characterLabLessonIds } from "@/lib/published-character-lab";
 import {
   requireMobileUserId,
@@ -24,7 +24,7 @@ export async function GET(
       return mobileJson({ error: "Lesson not found." }, 404);
     }
 
-    const [row, saved] = await Promise.all([
+    const [row, saved, unitCheckpoint] = await Promise.all([
       prismadb.courseLessonProgress.findUnique({
         where: { userId_lessonSlug: { userId, lessonSlug: lesson.slug } },
         select: { completedSteps: true },
@@ -34,14 +34,14 @@ export async function GET(
         orderBy: { createdAt: "desc" },
         select: { hanzi: true, pinyin: true, meaning: true },
       }),
+      publishedUnitCheckpoint(lesson.trackId, lesson.number),
     ]);
 
-    const checkpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
     return mobileJson({
       lesson,
       vocabularyDeckReady: publication.vocabularyDeckReady,
       hasCharacterLabSet: characterLabLessonIds(lesson, publication.isPublished).length > 0,
-      unitCheckpoint: checkpoint ? { slug: checkpoint.slug, unitNumber: checkpoint.unitNumber } : null,
+      unitCheckpoint,
       nextLessonSlug: publication.nextLesson?.slug ?? null,
       completedSteps: row?.completedSteps ?? [],
       savedWords: saved,

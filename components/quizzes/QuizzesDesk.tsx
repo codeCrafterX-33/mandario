@@ -35,6 +35,8 @@ const LEVEL_SEALS: Record<number, string> = {
   2: "二级",
   3: "三级",
   4: "四级",
+  5: "五级",
+  6: "六级",
 };
 
 const DRILL_META: Record<ExamType, { label: string; icon: typeof Headphones }> = {

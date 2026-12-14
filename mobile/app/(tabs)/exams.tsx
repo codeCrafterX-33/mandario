@@ -1,5 +1,6 @@
 import {deviceWeb} from "@/api/deviceWeb";
 import { StudyMotion } from "@/features/hsk/StudyMotion";
+import { orderUnitBooklets } from "../../../lib/quiz-booklet-order";
 import { ExamIntro } from "@/features/hsk/ExamIntro";
 import { LaoshiMessage } from "@/components/LaoshiMessage";
 import { usePreviousPage } from "@/components/usePreviousPage";
@@ -94,7 +95,7 @@ export default function ExamsScreen() {
     .filter((e) => !selectedLevel || e.hskLevel === selectedLevel)
     .sort((a, b) => a.price - b.price || a.title.localeCompare(b.title));
   const papers = exams.filter((e) => e.examType === "HSK_MOCK");
-  const quizzes = exams.filter((e) => e.examType !== "HSK_MOCK");
+  const quizzes = orderUnitBooklets(exams.filter((e) => e.examType !== "HSK_MOCK"));
   const archive =
     papers.length > 0 && papers.every((e) => e.paper?.edition === "HSK 2.0");
   const readingOnly =

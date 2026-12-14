@@ -4,17 +4,17 @@
  *
  * Usage:
  *   npm run course:publish-db
+ *   npm run course:publish-db -- --new-checkpoints-only --track=hsk-4
  */
 
 import { config } from 'dotenv';
 import { randomUUID } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { Prisma } from '../generated/prisma/client';
 import { allCourseLessons, type CourseTrackId } from '../lib/chinese-course';
 import { courseTrackIds, isCourseTrackId } from '../lib/chinese-course-types';
 import { archiveRetiredCourseWords } from '../lib/admin-vocabulary-retention';
 import { buildCourseVocabularyEntries } from '../lib/course-vocabulary';
-import { getHskCheckpointCategory, hskUnitCheckpoints } from '../lib/hsk-unit-checkpoints';
+import { syncUnitCheckpoints } from '../lib/publish-unit-checkpoints';
 import { importBundledCourseLesson } from '../lib/import-course-lesson';
 import { prismadb } from '../lib/prismadb';
 import { collectTrackClips } from './generate-hsk-course-audio.mjs';
@@ -178,109 +178,16 @@ async function syncVocabulary() {
   }
 }
 
-async function syncUnitCheckpoints(): Promise<number> {
-  if (requestedTrack && !['hsk-1', 'hsk-2', 'hsk-3'].includes(requestedTrack)) {
-    return 0;
-  }
-
-  const checkpoints = hskUnitCheckpoints.filter(checkpoint => !requestedTrack || `hsk-${checkpoint.hskLevel}` === requestedTrack);
-  const categories = new Map<string, { id: string }>();
-  for (const checkpoint of checkpoints) {
-    const categoryData = getHskCheckpointCategory(checkpoint.hskLevel);
-    if (checkpoint.categorySlug !== categoryData.slug) throw new Error('Checkpoint category does not match its HSK level');
-    let category = categories.get(categoryData.slug);
-    if (!category) {
-      category = await prismadb.examCategory.upsert({
-        where: { slug: categoryData.slug }, create: categoryData, update: {}, select: { id: true },
-      });
-      categories.set(categoryData.slug, category);
-    }
-    const exam = await prismadb.exam.upsert({
-      where: { slug: checkpoint.slug },
-      create: {
-        categoryId: category.id,
-        title: checkpoint.title,
-        slug: checkpoint.slug,
-        price: 0,
-        duration: checkpoint.duration,
-        questionCount: checkpoint.questions.length,
-        subjects: checkpoint.subjects,
-        hskLevel: checkpoint.hskLevel,
-        examType: checkpoint.examType,
-        allowPinyinToggle: checkpoint.allowPinyinToggle,
-      },
-      update: {
-        categoryId: category.id,
-        title: checkpoint.title,
-        price: 0,
-        duration: checkpoint.duration,
-        questionCount: checkpoint.questions.length,
-        subjects: checkpoint.subjects,
-        hskLevel: checkpoint.hskLevel,
-        examType: checkpoint.examType,
-        allowPinyinToggle: checkpoint.allowPinyinToggle,
-      },
-      select: { id: true },
-    });
-
-    const validQuestionIds: string[] = [];
-    for (let idx = 0; idx < checkpoint.questions.length; idx++) {
-      const q = checkpoint.questions[idx];
-      const qId = `${checkpoint.slug}:q${String(idx + 1).padStart(2, '0')}`;
-      validQuestionIds.push(qId);
-
-      await prismadb.question.upsert({
-        where: { id: qId },
-        create: {
-          id: qId,
-          examId: exam.id,
-          section: q.section,
-          questionText: q.questionText,
-          pinyin: q.pinyin,
-          englishTranslation: q.englishTranslation,
-          audioUrl: q.audioUrl,
-          optionA: q.optionA,
-          optionB: q.optionB,
-          optionC: q.optionC,
-          optionD: q.optionD,
-          optionE: '',
-          optionF: '',
-          presentation: q.presentation ? (q.presentation as unknown as Prisma.InputJsonValue) : Prisma.DbNull,
-          correctAnswer: q.correctAnswer,
-          explanation: q.explanation,
-        },
-        update: {
-          examId: exam.id,
-          section: q.section,
-          questionText: q.questionText,
-          pinyin: q.pinyin,
-          englishTranslation: q.englishTranslation,
-          audioUrl: q.audioUrl,
-          optionA: q.optionA,
-          optionB: q.optionB,
-          optionC: q.optionC,
-          optionD: q.optionD,
-          optionE: '',
-          optionF: '',
-          presentation: q.presentation ? (q.presentation as unknown as Prisma.InputJsonValue) : Prisma.DbNull,
-          correctAnswer: q.correctAnswer,
-          explanation: q.explanation,
-        },
-      });
-    }
-
-    await prismadb.question.deleteMany({
-      where: {
-        examId: exam.id,
-        id: { notIn: validQuestionIds },
-      },
-    });
-  }
-
-  return checkpoints.length;
-}
-
 async function main() {
+  if (process.argv.includes('--new-checkpoints-only')) {
+    if (!requestedTrack || !['hsk-4', 'hsk-5', 'hsk-6'].includes(requestedTrack) ||
+        process.argv.slice(2).length !== 2) {
+      throw new Error('--new-checkpoints-only requires exactly one --track=hsk-4, --track=hsk-5 or --track=hsk-6');
+    }
+    const inserted = await syncUnitCheckpoints(prismadb, requestedTrack, 'insert-missing');
+    console.log(JSON.stringify({ ok: true, requestedTrack, inserted }));
+    return;
+  }
   const manifests = new Map<CourseTrackId, Record<string, string>>();
   for (const trackId of tracksToSync) {
     const advanced = trackId === 'hsk-5' || trackId === 'hsk-6';
@@ -308,7 +215,7 @@ async function main() {
   if (lessonSlug) return;
   await syncAudio(manifests);
   await syncVocabulary();
-  const unitCheckpointsCount = await syncUnitCheckpoints();
+  const unitCheckpointsCount = await syncUnitCheckpoints(prismadb, requestedTrack, 'sync');
 
   const lessonsByTrack = await prismadb.courseLesson.groupBy({
     by: ['trackId'],

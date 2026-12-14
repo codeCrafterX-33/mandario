@@ -1,102 +1,249 @@
 import React, { useState } from "react";
-import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from "react-native";
+import { Image } from "expo-image";
 import { StatusBar } from "expo-status-bar";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useQuery } from "@tanstack/react-query";
-import { apiFetch } from "@/api/client";
+import { ArrowRight, BookOpen, ChevronDown, Clock3, ListChecks } from "lucide-react-native";
+import { apiFetch, assetUrl } from "@/api/client";
 import type { MobileQuizzesResponse } from "@/api/types";
 import { StudioHeader } from "@/components/StudioHeader";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
-import { FONTS, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
+import { FONTS, HEADER_TARGET, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
+
+type Checkpoint = MobileQuizzesResponse["checkpoints"][number];
+type Drill = MobileQuizzesResponse["skillDrills"][number];
+
+// Short catalog titles for the published booklets. New quizzes use their API copy.
+const booklets: Record<string, [string, string]> = {
+  "hsk-1-unit-1-checkpoint": ["Greetings & café orders", "hsk-2/coffee"],
+  "hsk-1-unit-2-checkpoint": ["Family & shopping", "hsk-2/market"],
+  "hsk-1-unit-3-checkpoint": ["Weather & transport", "hsk-2/weather"],
+  "hsk-2-unit-1-checkpoint": ["Routines & study plans", "hsk-2/classroom"],
+  "hsk-2-unit-2-checkpoint": ["Directions & travel", "hsk-2/transit"],
+  "hsk-2-unit-3-checkpoint": ["Reasons & contrasts", "hsk-2/opinion"],
+  "hsk-3-unit-1-checkpoint": ["Meeting & welcoming guests", "hsk-3/meeting"],
+  "hsk-3-unit-2-checkpoint": ["Health & comparisons", "hsk-3/wellness"],
+  "hsk-3-unit-3-checkpoint": ["Journeys & celebrations", "hsk-3/journey"],
+  "hsk-4-unit-1-checkpoint": ["Work & first impressions", "hsk-3/hosting"],
+  "hsk-4-unit-2-checkpoint": ["Everyday choices & health", "hsk-2/running"],
+  "hsk-4-unit-3-checkpoint": ["Resilience & reading", "hsk-3/study"],
+  "hsk-4-unit-4-checkpoint": ["Culture & growing up", "hsk-3/courtyard"],
+  "hsk-4-unit-5-checkpoint": ["Nature & technology", "hsk-3/nature"],
+  "hsk-5-unit-1-checkpoint": ["Evidence & decisions", "hsk-3/solving"],
+  "hsk-5-unit-2-checkpoint": ["Learning & feedback", "hsk-3/practice"],
+  "hsk-5-unit-3-checkpoint": ["Customers & value", "hsk-3/shopping"],
+  "hsk-5-unit-4-checkpoint": ["Health & habits", "hsk-2/health"],
+  "hsk-5-unit-5-checkpoint": ["Culture & creativity", "hsk-2/dancing"],
+  "hsk-5-unit-6-checkpoint": ["Cities & journeys", "hsk-2/ferry"],
+  "hsk-5-unit-7-checkpoint": ["Land, energy & change", "hsk-3/seasons"],
+  "hsk-5-unit-8-checkpoint": ["Relationships & values", "hsk-3/neighbors"],
+  "hsk-5-unit-9-checkpoint": ["Sources & arguments", "hsk-2/suggestion"],
+  "hsk-6-unit-1-checkpoint": ["Evidence & public debate", "hsk-2/opinion"],
+  "hsk-6-unit-2-checkpoint": ["Work & accountability", "hsk-3/meeting"],
+  "hsk-6-unit-3-checkpoint": ["Markets & resources", "hsk-2/market"],
+  "hsk-6-unit-4-checkpoint": ["Science & method", "hsk-3/solving"],
+  "hsk-6-unit-5-checkpoint": ["Land & infrastructure", "hsk-2/transit"],
+  "hsk-6-unit-6-checkpoint": ["Health & social support", "hsk-3/wellness"],
+  "hsk-6-unit-7-checkpoint": ["Culture & history", "hsk-3/courtyard"],
+  "hsk-6-unit-8-checkpoint": ["Media & language", "hsk-3/understanding"],
+  "hsk-6-unit-9-checkpoint": ["Renewal & negotiation", "hsk-2/together"],
+  "hsk-6-unit-10-checkpoint": ["Comprehension & summary", "hsk-3/study"],
+};
+
+function QuizDetails({ quiz }: { quiz: Checkpoint | Drill }) {
+  return (
+    <View style={styles.details}>
+      <View style={styles.fact}>
+        <ListChecks size={SPACING.lg} color={PAPER_THEME.muted} />
+        <Text style={styles.meta}>
+          {quiz.questionCount} {quiz.questionCount === 1 ? "question" : "questions"}
+        </Text>
+      </View>
+      <View style={styles.fact}>
+        <Clock3 size={SPACING.lg} color={PAPER_THEME.muted} />
+        <Text style={styles.meta}>{quiz.duration} min</Text>
+      </View>
+    </View>
+  );
+}
+
+function CheckpointCard({ quiz, showSubjects }: { quiz: Checkpoint; showSubjects: boolean }) {
+  const [expanded, setExpanded] = useState(false);
+  const router = useRouter();
+  const { width, fontScale = 1 } = useWindowDimensions();
+  const compact = width / fontScale < 360;
+  const [title, art] = booklets[quiz.slug] ?? [quiz.title];
+  const unit = `HSK ${quiz.hskLevel} · Unit ${quiz.unitNumber}`;
+  const start = () => router.push(`/exam/${quiz.slug}` as never);
+
+  return (
+    <View style={styles.card}>
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={`${unit}, ${title}, ${quiz.lessonRange}. ${quiz.questionCount} questions, ${quiz.duration} minutes. Open checkpoint`}
+        style={({ pressed }) => [styles.intro, pressed && styles.pressed]}
+        onPress={start}
+      >
+        <View style={styles.copy}>
+          <Text style={styles.unit}>{unit}</Text>
+          <Text style={styles.title}>{title}</Text>
+          <Text style={styles.meta}>{quiz.lessonRange}</Text>
+        </View>
+        {art && !compact && (
+          <Image
+            accessible={false}
+            style={styles.art}
+            source={{ uri: assetUrl(`/images/mandario/course/${art}.webp`) }}
+          />
+        )}
+      </Pressable>
+      <View style={styles.summary}>
+        <QuizDetails quiz={quiz} />
+        {!!quiz.description && (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityState={{ expanded }}
+            accessibilityLabel={`Topics for ${unit}`}
+            onPress={() => setExpanded((value) => !value)}
+            style={({ pressed }) => [styles.topics, pressed && styles.pressed]}
+          >
+            <Text style={styles.topicLabel}>Topics</Text>
+            <ChevronDown size={SPACING.lg} color={PAPER_THEME.jade[700]} style={expanded && styles.up} />
+          </Pressable>
+        )}
+      </View>
+      {showSubjects && quiz.subjects.length > 0 && (
+        <Text style={styles.meta}>{quiz.subjects.join(" · ")}</Text>
+      )}
+      {expanded && <Text style={styles.description}>{quiz.description}</Text>}
+      <View style={[styles.actions, compact && styles.stacked]}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={`Review lessons for ${unit}`}
+          style={({ pressed }) => [styles.button, pressed && styles.pressed]}
+          onPress={() =>
+            router.push({
+              pathname: "/(tabs)/learn",
+              params: { track: `hsk-${quiz.hskLevel}`, unit: String(quiz.unitNumber) },
+            })
+          }
+        >
+          <BookOpen size={SPACING.lg} color={PAPER_THEME.ink} />
+          <Text style={styles.buttonText}>Review lessons</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={`Start quiz for ${unit}`}
+          style={({ pressed }) => [styles.button, styles.start, pressed && styles.pressed]}
+          onPress={start}
+        >
+          <Text style={[styles.buttonText, styles.white]}>Start quiz</Text>
+          <ArrowRight size={SPACING.lg} color={PAPER_THEME.cardSolid} />
+        </Pressable>
+      </View>
+    </View>
+  );
+}
 
 export default function QuizzesScreen() {
   const router = useRouter();
   const { level } = useLocalSearchParams<{ level?: string }>();
   const [manualLevel, setManualLevel] = useState<number | null>();
-
+  const [section, setSection] = useState<"Unit checkpoints" | "Skill drills">();
   const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["mobile-quizzes"],
     queryFn: () => apiFetch<MobileQuizzesResponse>("/api/mobile/quizzes"),
   });
 
-  const levels = [...new Set(data?.checkpoints.map(cp => cp.hskLevel))].sort((a, b) => a - b);
+  const levels = [...new Set(data?.checkpoints.map((cp) => cp.hskLevel))].sort((a, b) => a - b);
   const requested = manualLevel === undefined ? Number(level) : manualLevel;
   const levelFilter = requested && levels.includes(requested) ? requested : null;
   const checkpoints = (data?.checkpoints ?? []).filter(
-    (c) => levelFilter === null || c.hskLevel === levelFilter,
+    (cp) => levelFilter === null || cp.hskLevel === levelFilter,
   );
   const drills = data?.skillDrills ?? [];
+  const showDrills = drills.length > 0 && (!levels.length || section === "Skill drills");
+  const subjects = checkpoints[0]?.subjects.join(" · ");
+  const sharedSubjects = !!subjects && checkpoints.every((cp) => cp.subjects.join(" · ") === subjects);
 
   return (
     <View style={styles.root}>
       <StatusBar style="dark" />
-      <StudioHeader eyebrow="CHECKPOINTS & DRILLS" title="Focused Chinese Quizzes" />
-      <ScrollView contentContainerStyle={styles.content}>
-        <ScrollView
-          horizontal
-          showsHorizontalScrollIndicator={false}
-          contentContainerStyle={{ gap: 8 }}
-        >
-          {[null, ...levels].map((lvl) => {
-            const active = lvl === levelFilter;
+      <StudioHeader title="Quizzes" />
+      {levels.length > 0 && drills.length > 0 && (
+        <View style={styles.tabs} accessibilityRole="tablist">
+          {(["Unit checkpoints", "Skill drills"] as const).map((label) => {
+            const active = showDrills === (label === "Skill drills");
             return (
               <Pressable
-                key={String(lvl)}
-                accessibilityRole="button"
+                key={label}
+                accessibilityRole="tab"
                 accessibilityState={{ selected: active }}
-                style={[styles.pill, active && styles.pillActive]}
-                onPress={() => setManualLevel(lvl)}
+                onPress={() => setSection(label)}
+                style={({ pressed }) => [styles.tab, active && styles.selectedTab, pressed && styles.pressed]}
               >
-                <Text style={[styles.pillText, active && styles.pillTextActive]}>
-                  {lvl === null ? "All HSK" : `HSK ${lvl}`}
-                </Text>
+                <Text style={[styles.tabText, active && styles.selectedText]}>{label}</Text>
               </Pressable>
             );
           })}
-        </ScrollView>
-
+        </View>
+      )}
+      <ScrollView key={showDrills ? "drills" : "units"} contentContainerStyle={styles.content}>
         {isError ? (
           <Pressable accessibilityRole="button" style={styles.card} onPress={() => void refetch()}>
-            <Text style={styles.cardTitle}>Couldn’t load quizzes. Try again</Text>
+            <Text style={styles.title}>Couldn’t load quizzes. Try again</Text>
           </Pressable>
         ) : isLoading ? (
           <ScreenSkeleton variant="cards" label="Loading quizzes" />
+        ) : showDrills ? (
+          drills.map((d) => (
+            <Pressable
+              key={d.id}
+              accessibilityRole="button"
+              style={({ pressed }) => [styles.card, pressed && styles.pressed]}
+              onPress={() => router.push(`/exam/${d.slug}` as never)}
+            >
+              <Text style={styles.unit}>
+                {d.categoryName} · {d.isFree ? "Free" : "Included"}
+              </Text>
+              <Text style={styles.title}>{d.title}</Text>
+              <QuizDetails quiz={d} />
+              <View style={[styles.button, styles.start]}>
+                <Text style={[styles.buttonText, styles.white]}>Start drill</Text>
+                <ArrowRight size={SPACING.lg} color={PAPER_THEME.cardSolid} />
+              </View>
+            </Pressable>
+          ))
+        ) : !checkpoints.length ? (
+          <Text style={styles.meta}>No quizzes are available yet.</Text>
         ) : (
           <>
-            <Text style={styles.sectionLabel}>UNIT CHECKPOINTS</Text>
+            <View style={styles.filters}>
+              {[null, ...levels].map((lvl) => {
+                const active = lvl === levelFilter;
+                return (
+                  <Pressable
+                    key={String(lvl)}
+                    accessibilityRole="button"
+                    accessibilityState={{ selected: active }}
+                    style={({ pressed }) => [
+                      styles.filter,
+                      active && styles.activeFilter,
+                      pressed && styles.pressed,
+                    ]}
+                    onPress={() => setManualLevel(lvl)}
+                  >
+                    <Text style={[styles.buttonText, active && styles.white]}>
+                      {lvl === null ? "All HSK" : `HSK ${lvl}`}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+            {sharedSubjects ? <Text style={styles.subjects}>{subjects}</Text> : null}
             {checkpoints.map((cp) => (
-              <View key={cp.id} style={styles.card}>
-                <Pressable accessibilityRole="button" onPress={() => router.push(`/exam/${cp.slug}` as never)}>
-                  <Text style={styles.eyebrow}>
-                    HSK {cp.hskLevel} · UNIT {cp.unitNumber} · {cp.duration} MIN
-                  </Text>
-                  <Text style={styles.cardTitle}>{cp.title}</Text>
-                  <Text style={styles.muted}>{cp.lessonRange}</Text>
-                  <Text style={styles.muted}>{cp.questionCount} questions · {cp.subjects.join(" / ")}</Text>
-                  <Text style={styles.muted}>{cp.description}</Text>
-                  <Text style={styles.eyebrow}>Start checkpoint →</Text>
-                </Pressable>
-                <Pressable accessibilityRole="button" style={styles.action}
-                  onPress={() => router.push({ pathname: "/(tabs)/learn", params: { track: `hsk-${cp.hskLevel}`, unit: String(cp.unitNumber) } })}>
-                  <Text style={styles.pillText}>Review lessons →</Text>
-                </Pressable>
-              </View>
-            ))}
-
-            <Text style={styles.sectionLabel}>SKILL DRILLS</Text>
-            {drills.map((d) => (
-              <Pressable
-                key={d.id}
-                accessibilityRole="button"
-                style={styles.card}
-                onPress={() => router.push(`/exam/${d.slug}` as never)}
-              >
-                <Text style={styles.eyebrow}>
-                  {d.categoryName} · {d.questionCount} QUESTIONS · {d.isFree ? "Free" : "Included"}
-                </Text>
-                <Text style={styles.cardTitle}>{d.title}</Text>
-                <Text style={styles.muted}>{d.duration} min</Text>
-              </Pressable>
+              <CheckpointCard key={cp.id} quiz={cp} showSubjects={!sharedSubjects} />
             ))}
           </>
         )}
@@ -106,36 +253,102 @@ export default function QuizzesScreen() {
 }
 
 const styles = StyleSheet.create({
-  action: { minHeight: 44, justifyContent: "center" },
   root: { flex: 1, backgroundColor: PAPER_THEME.bg },
-  content: { padding: SPACING.xl, gap: SPACING.md, paddingBottom: 48 },
-  pill: {
-    paddingHorizontal: 14,
-    paddingVertical: 8,
+  content: {
+    padding: SPACING.lg,
+    gap: SPACING.lg,
+    paddingBottom: HEADER_TARGET,
+    width: "100%",
+    maxWidth: 640,
+    alignSelf: "center",
+  },
+  tabs: {
+    flexDirection: "row",
+    borderBottomWidth: 1,
+    borderColor: PAPER_THEME.border,
+    paddingHorizontal: SPACING.lg,
+  },
+  tab: {
+    flex: 1,
+    minHeight: HEADER_TARGET,
+    paddingVertical: SPACING.md,
+    justifyContent: "center",
+    borderBottomWidth: 2,
+    borderColor: "transparent",
+  },
+  selectedTab: { borderColor: PAPER_THEME.vermilion[500] },
+  tabText: { fontFamily: FONTS.outfitSemiBold, fontSize: 16, textAlign: "center", color: PAPER_THEME.muted },
+  selectedText: { color: PAPER_THEME.vermilion[600] },
+  filters: { flexDirection: "row", flexWrap: "wrap", gap: SPACING.sm },
+  filter: {
+    flexGrow: 1,
+    minHeight: HEADER_TARGET,
+    paddingHorizontal: SPACING.sm,
+    justifyContent: "center",
     borderRadius: RADII.pill,
     borderWidth: 1,
-    borderColor: PAPER_THEME.border,
-    backgroundColor: PAPER_THEME.card,
+    borderColor: PAPER_THEME.borderStrong,
   },
-  pillActive: { backgroundColor: PAPER_THEME.ink, borderColor: PAPER_THEME.ink },
-  pillText: { fontFamily: FONTS.monoMedium, fontSize: 12, color: PAPER_THEME.ink },
-  pillTextActive: { color: "#fff" },
-  sectionLabel: {
-    fontFamily: FONTS.monoBold,
-    fontSize: 11,
-    letterSpacing: 1.5,
-    color: PAPER_THEME.vermilion[600],
-    marginTop: SPACING.sm,
-  },
+  activeFilter: { backgroundColor: PAPER_THEME.ink },
+  subjects: { textAlign: "center", fontFamily: FONTS.outfit, fontSize: 14, color: PAPER_THEME.muted },
   card: {
-    backgroundColor: PAPER_THEME.cardSolid,
+    padding: SPACING.lg,
+    gap: SPACING.md,
     borderRadius: RADII.lg,
     borderWidth: 1,
     borderColor: PAPER_THEME.border,
-    padding: SPACING.lg,
-    gap: 4,
+    backgroundColor: PAPER_THEME.cardSolid,
   },
-  eyebrow: { fontFamily: FONTS.mono, fontSize: 10, color: PAPER_THEME.subtle },
-  cardTitle: { fontFamily: FONTS.serif, fontSize: 22, color: PAPER_THEME.ink },
-  muted: { fontFamily: FONTS.outfit, fontSize: 13, color: PAPER_THEME.muted },
+  intro: { flexDirection: "row", gap: SPACING.md, alignItems: "center" },
+  copy: { flex: 1, gap: SPACING.xs },
+  art: { width: HEADER_TARGET * 2, aspectRatio: 1, borderRadius: RADII.md },
+  unit: {
+    fontFamily: FONTS.monoBold,
+    fontSize: 12,
+    textTransform: "uppercase",
+    color: PAPER_THEME.vermilion[600],
+  },
+  title: { fontFamily: FONTS.serif, fontSize: 28, color: PAPER_THEME.ink },
+  meta: { flexShrink: 1, fontFamily: FONTS.outfit, fontSize: 15, color: PAPER_THEME.muted },
+  summary: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    alignItems: "center",
+    justifyContent: "space-between",
+    marginVertical: -SPACING.sm,
+    minHeight: HEADER_TARGET,
+  },
+  topics: { flexDirection: "row", alignItems: "center", gap: SPACING.xs, minHeight: HEADER_TARGET },
+  topicLabel: { fontFamily: FONTS.outfitMedium, fontSize: 15, color: PAPER_THEME.jade[700] },
+  up: { transform: [{ rotate: "180deg" }] },
+  description: { fontFamily: FONTS.outfit, fontSize: 15, lineHeight: 22, color: PAPER_THEME.muted },
+  details: { flexDirection: "row", flexWrap: "wrap", gap: SPACING.lg, flexShrink: 1 },
+  fact: { flexShrink: 1, flexDirection: "row", alignItems: "center", gap: SPACING.sm },
+  actions: {
+    flexDirection: "row",
+    gap: SPACING.sm,
+    paddingTop: SPACING.md,
+    borderTopWidth: 1,
+    borderColor: PAPER_THEME.border,
+  },
+  stacked: { flexDirection: "column-reverse" },
+  button: {
+    flexGrow: 1,
+    flexDirection: "row",
+    minHeight: HEADER_TARGET,
+    alignItems: "center",
+    justifyContent: "center",
+    gap: SPACING.sm,
+    paddingHorizontal: SPACING.sm,
+  },
+  buttonText: {
+    flexShrink: 1,
+    fontFamily: FONTS.outfitSemiBold,
+    fontSize: 15,
+    color: PAPER_THEME.ink,
+    textAlign: "center",
+  },
+  start: { backgroundColor: PAPER_THEME.vermilion[500], borderRadius: RADII.pill },
+  white: { color: PAPER_THEME.cardSolid },
+  pressed: { opacity: 0.7 },
 });

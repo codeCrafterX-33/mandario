@@ -91,6 +91,7 @@ declare module "expo-image" {
   export const Image: React.FC<{
     source: string | number | { uri: string; headers?: Record<string, string> };
     style?: StyleProp<ImageStyle>;
+    accessible?: boolean;
     contentPosition?: { left?: `${number}%`; top?: `${number}%` } | "center" | "top" | "bottom" | "left" | "right";
     contentFit?: "cover" | "contain" | "fill" | "none" | "scale-down";
     accessibilityLabel?: string;

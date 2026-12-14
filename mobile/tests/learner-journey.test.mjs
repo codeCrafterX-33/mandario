@@ -124,7 +124,7 @@ async function mountLesson(t, kind, initial = [], stored = null, connection = {}
   const completedSteps = [...initial];
   const route = loadModule("../../app/api/mobile/courses/[slug]/route.ts", {
     "@/lib/mobile-api": mobileApi,
-    "@/lib/hsk-unit-checkpoints": { getHskUnitCheckpointForLesson: () => null },
+    "@/lib/published-unit-checkpoint": { publishedUnitCheckpoint: async () => null },
     "@/lib/published-character-lab": { characterLabLessonIds: () => [] },
     "@/lib/published-course-reader": {
       getPublishedLessonAndNext: async slug => slug === lesson.slug ? { lesson, nextLesson: next } : undefined,

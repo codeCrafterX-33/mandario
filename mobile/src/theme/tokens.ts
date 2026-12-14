@@ -93,6 +93,9 @@ export const COURSE_COLORS = {
   amber: { bg: "#fffbeb", border: "#fde68a", text: "#b45309", dot: "#d97706" },
 } as const;
 
+// Equal outer controls keep screen titles centered, including on compact phones.
+export const HEADER_TARGET = 48;
+
 export const SPACING = {
   xs: 4,
   sm: 8,

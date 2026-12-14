@@ -1,13 +1,13 @@
 import { isDatabaseConfigured } from "@/lib/env-flags";
 import { parsePaperConfig } from "@/lib/hsk-paper";
-import { findHskUnitCheckpointBySlug, getHskCheckpointCategory } from "@/lib/hsk-unit-checkpoints";
+import { findHskUnitCheckpointBySlug } from "@/lib/hsk-unit-checkpoints";
 import { mobileExamSelect, mobileExamSummary } from "@/lib/mobile-exam-catalog";
 import {
   getOptionalMobileUserId,
   mobileErrorResponse,
   mobileJson,
 } from "@/lib/mobile-api";
-import { previewCategories } from "@/lib/preview-data";
+import { previewCategories, previewCheckpointExam } from "@/lib/preview-data";
 import { prismadb } from "@/lib/prismadb";
 
 export const runtime = "nodejs";
@@ -36,15 +36,8 @@ export async function GET(
       }
       const checkpoint = findHskUnitCheckpointBySlug(slug);
       if (!checkpoint) return mobileJson({ error: "Exam not found." }, 404);
-      const category = getHskCheckpointCategory(checkpoint.hskLevel);
       return mobileJson({
-        exam: {
-          id: slug, slug, title: checkpoint.title, price: checkpoint.price,
-          hskLevel: checkpoint.hskLevel, duration: checkpoint.duration,
-          questionCount: checkpoint.questions.length, examType: checkpoint.examType,
-          allowPinyinToggle: checkpoint.allowPinyinToggle, subjects: checkpoint.subjects,
-          category: { name: category.name, slug: category.slug }, paper: null,
-        },
+        exam: { ...previewCheckpointExam(checkpoint), paper: null },
         activeAttempt: null,
         listening: null,
         previewMode: true,

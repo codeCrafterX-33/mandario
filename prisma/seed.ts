@@ -3,6 +3,7 @@ import { config } from "dotenv";
 config({ path: [".env.local", ".env"], quiet: true });
 import { AnswerOption, ExamType, QuestionSection } from "../generated/prisma/enums";
 import { prismadb as prisma } from "../lib/prismadb";
+import { syncUnitCheckpoints } from "../lib/publish-unit-checkpoints";
 
 const categories = [
   {
@@ -347,6 +348,8 @@ async function main() {
       });
     }
   }
+
+  await syncUnitCheckpoints(prisma, null, "insert-missing");
 
   const existingVocabCount = await prisma.vocabularyItem.count();
   if (existingVocabCount === 0) {

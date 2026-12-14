@@ -5,7 +5,7 @@ import { allCourseLessons } from '@/lib/chinese-course';
 import { getPublishedLessonAndNext } from '@/lib/published-course-reader';
 import { LessonStudio } from '@/components/learn/LessonStudio';
 import { characterLabLessonIds } from '@/lib/published-character-lab';
-import { getHskUnitCheckpointForLesson } from '@/lib/hsk-unit-checkpoints';
+import { publishedUnitCheckpoint } from '@/lib/published-unit-checkpoint';
 import '@/components/learn/learn.css';
 
 // Bundled routes seed the build; a newly published slug must also work without a deploy.
@@ -38,8 +38,7 @@ export default async function LessonPage({
   if (!published) notFound();
   const {lesson, nextLesson, vocabularyDeckReady} = published;
   const hasCharacterLabSet = characterLabLessonIds(lesson,published.isPublished).length > 0;
-  const checkpoint = getHskUnitCheckpointForLesson(lesson.trackId, lesson.number);
-  const unitCheckpoint = checkpoint ? { slug: checkpoint.slug, unitNumber: checkpoint.unitNumber } : null;
+  const unitCheckpoint = await publishedUnitCheckpoint(lesson.trackId, lesson.number);
   return (
     <div className="learn-page">
       <LessonStudio key={`${userId}:${lesson.slug}:${activity ?? ""}`} userId={userId} lesson={lesson} nextLesson={nextLesson ?? null} vocabularyDeckReady={vocabularyDeckReady} hasCharacterLabSet={hasCharacterLabSet} unitCheckpoint={unitCheckpoint} initialActivity={activity} />

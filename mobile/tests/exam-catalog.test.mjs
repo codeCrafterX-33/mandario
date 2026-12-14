@@ -110,7 +110,11 @@ test("quiz tabs reflect available checkpoints and fall back from a missing level
   assert.ok(!ui.button(/^HSK 6$/));
   assert.match(ui.text(), /Introductions/);
   assert.match(ui.text(), /8 questions/i);
+  await ui.press(/^Skill drills$/);
+  assert.doesNotMatch(ui.text(), /Introductions/);
   assert.match(ui.text(), /Free/);
+  await ui.press(/^Unit checkpoints$/);
+  assert.match(ui.text(), /Introductions/);
 });
 
 test("the HSK Exams landing header shows the Mandario home wordmark without replacing the level back link", async t => {
@@ -157,4 +161,22 @@ test("the directory expands by six and routes to the learner's attempt or result
   assert.deepEqual(destination,{pathname:"/results/[attemptId]",params:{attemptId:"b"}});
   await ui.press(/Show fewer/);
   assert.doesNotMatch(ui.text(),/Paper 7/);
+});
+
+test("HSK 6 checkpoints are ordered by unit, not counted as mock papers, and open as quizzes", async t => {
+  const paper = { ...partial, title: "H61000", hskLevel: 6, slug: "hsk-6-h61000", subjects: ["Listening", "Reading"] };
+  const units = [1, 10, 2].map(unit => ({
+    ...sample, id: String(unit), title: `HSK 6 Unit ${unit} Checkpoint`,
+    slug: `hsk-6-unit-${unit}-checkpoint`, hskLevel: 6, examType: "READING_QUIZ", duration: 5, questionCount: 12,
+  }));
+  const ui = await mount(t, "(tabs)/exams", { level: "6" }, {
+    categories: [{ ...categories[1], exams: [paper, ...units] }],
+  });
+  assert.match(ui.text(), /Showing 1 of 1/);
+  assert.match(ui.text(), /Skill quizzes \(3\)/);
+  assert.match(ui.text(), /Unit 1 Checkpoint.*Unit 2 Checkpoint.*Unit 10 Checkpoint/);
+  const exam = units[1];
+  const overview = await mount(t, "exam/[slug]/index", { slug: exam.slug }, { exam, listening: null });
+  assert.ok(overview.button(/^Begin quiz$/));
+  assert.doesNotMatch(overview.text(), /HSK 2\.0|timed exam/i);
 });
