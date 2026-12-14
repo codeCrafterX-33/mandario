@@ -114,6 +114,7 @@ export default function ExamDetailScreen() {
   const exam = data?.exam;
   const paper = exam?.paper;
   const isQuiz = exam?.examType?.endsWith("_QUIZ");
+  const textbookQuiz = isQuiz && !exam?.hskLevel;
   const sections = paper ? [
     paper.listeningCount && `${paper.listeningCount} listening`,
     paper.readingCount && `${paper.readingCount} reading`,
@@ -129,15 +130,15 @@ export default function ExamDetailScreen() {
         title={exam?.title ?? "Exam Overview"}
       />
       <ScrollView contentContainerStyle={styles.content}>
-        <View style={styles.hero}>
+        <View style={textbookQuiz ? [styles.hero, styles.quizHero] : styles.hero}>
           <Image
             source={{ uri: assetUrl("/images/mandario/exam-intro-landscape.webp") }}
             style={StyleSheet.absoluteFill}
             contentFit="cover"
           />
-          {exam && <View style={styles.heroOverlay}>
+          {exam && <View style={[styles.heroOverlay, textbookQuiz && styles.quizOverlay]}>
             <Text style={styles.heroLevel}>
-              {exam.hskLevel ? `HSK LEVEL ${exam.hskLevel}` : "MOCK EXAM"}
+              {exam.hskLevel ? `HSK LEVEL ${exam.hskLevel}` : isQuiz ? exam.slug.endsWith("-checkpoint") ? "CHECKPOINT" : "QUIZ" : "MOCK EXAM"}
             </Text>
             <Text style={styles.heroTitle}>{exam.title}</Text>
           </View>}
@@ -212,6 +213,8 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: NOVU_THEME.line,
   },
+  quizHero: { height: "auto", minHeight: 170 },
+  quizOverlay: { flex: 0, flexGrow: 1, flexBasis: "auto" },
   heroOverlay: {
     flex: 1,
     justifyContent: "flex-end",

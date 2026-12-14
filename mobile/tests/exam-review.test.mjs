@@ -98,7 +98,7 @@ test("retry keeps a stable round while refreshing caches, reports cleared count 
 
 test("quiz checkpoints link to their exact lessons, and a failed load offers retry", async t => {
   let offline = true;
-  const ui = await mount(t, "quizzes/index", {}, async () => {
+  const ui = await mount(t, "quizzes/index", { track: "hsk" }, async () => {
     if (offline) throw new Error("offline");
     return { checkpoints: [{ id: "a", slug: "cp", hskLevel: 2, unitNumber: 4, lessonRange: "Lessons 13–16",
       title: "Checkpoint four", subjects: ["Listening"], duration: 5, questionCount: 4 }], skillDrills: [] };
@@ -146,7 +146,7 @@ test("all 24 advanced booklets have local art, with compact review and start for
       };
     }));
   const load = async () => ({ checkpoints, skillDrills: [] });
-  const regular = await mount(t, "quizzes/index", {}, load);
+  const regular = await mount(t, "quizzes/index", { track: "hsk" }, load);
   assert.doesNotMatch(regular.text(), /Fallback booklet/);
   const pictures = regular.all("image").filter(image => image.source?.uri?.includes("/images/mandario/course/"));
   assert.equal(pictures.length, checkpoints.length);

@@ -370,19 +370,22 @@ export type MobileAttemptResponse = {
   }>;
 };
 
+type QuizCheckpoint = {
+  id: string;
+  slug: string;
+  title: string;
+  description: string;
+  unitNumber: number;
+  lessonRange: string;
+  duration: number;
+  questionCount: number;
+  subjects: string[];
+};
+
 export type MobileQuizzesResponse = {
-  checkpoints: Array<{
-    id: string;
-    slug: string;
-    title: string;
-    description: string;
-    hskLevel: number;
-    unitNumber: number;
-    lessonRange: string;
-    duration: number;
-    questionCount: number;
-    subjects: string[];
-  }>;
+  checkpoints: Array<QuizCheckpoint & { hskLevel: number }>;
+  // Older servers only publish HSK checkpoints. Missing does not mean HSK 1.
+  elementaryCheckpoints?: Array<QuizCheckpoint & { trackId?: "elementary-1" }>;
   skillDrills: Array<{
     id: string;
     slug: string;

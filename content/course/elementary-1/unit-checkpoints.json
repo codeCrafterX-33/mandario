@@ -1,0 +1,1520 @@
+[
+  {
+    "slug": "elementary-1-unit-1-checkpoint",
+    "title": "Elementary Comprehensive I Unit 1 Checkpoint · First Words & Sounds",
+    "description": "Meet classmates, introduce a teacher and count the people in a family. Listen for names and nationalities.",
+    "unitNumber": 1,
+    "lessonRange": "Lessons 1–5",
+    "endLessonNumber": 5,
+    "categorySlug": "elementary-comprehensive-i",
+    "trackId": "elementary-1",
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "your-first-hello",
+        "audioText": "我也很好！谢谢老师！",
+        "questionText": "同学对谁说“谢谢”？",
+        "pinyin": "tóng xué duì shéi shuō “xiè xie”？",
+        "englishTranslation": "Who is the classmate thanking?",
+        "optionA": "朋友",
+        "optionB": "老师",
+        "optionC": "爸爸",
+        "optionD": "姐姐",
+        "optionPinyin": [
+          "péng you",
+          "lǎo shī",
+          "bà ba",
+          "jiě jie"
+        ],
+        "correctAnswer": "B",
+        "explanation": "The classmate finishes with 谢谢老师. The word after 谢谢 tells you who receives the thanks."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "where-are-you-from",
+        "audioText": "我是中国人。他是我的朋友。",
+        "questionText": "说话的人是哪国人？",
+        "pinyin": "shuō huà de rén shì nǎ guó rén？",
+        "englishTranslation": "What is the speaker’s nationality?",
+        "optionA": "英国人",
+        "optionB": "美国人",
+        "optionC": "日本人",
+        "optionD": "中国人",
+        "optionPinyin": [
+          "yīng guó rén",
+          "měi guó rén",
+          "rì běn rén",
+          "zhōng guó rén"
+        ],
+        "correctAnswer": "D",
+        "explanation": "我是中国人 gives the speaker’s own nationality. 他 in the next sentence refers to a friend, not to the speaker."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "do-you-study-chinese",
+        "audioText": "你的汉语发音很好！",
+        "questionText": "什么很好？",
+        "pinyin": "shén me hěn hǎo？",
+        "englishTranslation": "What does the speaker praise?",
+        "optionA": "汉语发音",
+        "optionB": "英语课",
+        "optionC": "汉字",
+        "optionD": "名字",
+        "optionPinyin": [
+          "hàn yǔ fā yīn",
+          "yīng yǔ kè",
+          "hàn zì",
+          "míng zi"
+        ],
+        "correctAnswer": "A",
+        "explanation": "发音 means pronunciation. The speaker praises how the other person sounds in Chinese, not their writing."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "where-are-you-from",
+        "questionText": "我是英国人。我的朋友是美国人。\n谁是美国人？",
+        "pinyin": "wǒ shì yīng guó rén。 wǒ de péng you shì měi guó rén。\nshéi shì měi guó rén？",
+        "englishTranslation": "Who is American?",
+        "optionA": "我",
+        "optionB": "我和我的朋友",
+        "optionC": "我的朋友",
+        "optionD": "我的老师",
+        "optionPinyin": [
+          "wǒ",
+          "wǒ hé wǒ de péng you",
+          "wǒ de péng you",
+          "wǒ de lǎo shī"
+        ],
+        "correctAnswer": "C",
+        "explanation": "我的朋友 is the subject of the second sentence. The first person is British; the friend is American."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "whats-your-name",
+        "questionText": "李女士是老师，陈先生是学生。\n谁是学生？",
+        "pinyin": "lǐ nǚ shì shì lǎo shī， chén xiān sheng shì xué shēng。\nshéi shì xué shēng？",
+        "englishTranslation": "Who is the student?",
+        "optionA": "陈先生",
+        "optionB": "李女士",
+        "optionC": "陈女士",
+        "optionD": "李先生",
+        "optionPinyin": [
+          "chén xiān sheng",
+          "lǐ nǚ shì",
+          "chén nǚ shì",
+          "lǐ xiān sheng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "陈先生 comes before 是学生. 李女士 is the teacher. Check both the surname and the title."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "meet-the-family",
+        "questionText": "我家有爸爸、妈妈、两个弟弟和我。\n我家有几口人？",
+        "pinyin": "wǒ jiā yǒu bà ba、 mā ma、 liǎng gè dì di hé wǒ。\nwǒ jiā yǒu jǐ kǒu rén？",
+        "englishTranslation": "How many people are in the speaker’s family?",
+        "optionA": "两口人",
+        "optionB": "三口人",
+        "optionC": "四口人",
+        "optionD": "五口人",
+        "optionPinyin": [
+          "liǎng kǒu rén",
+          "sān kǒu rén",
+          "sì kǒu rén",
+          "wǔ kǒu rén"
+        ],
+        "correctAnswer": "D",
+        "explanation": "Count both parents, both younger brothers and the speaker. 两个弟弟 is two people, and 和我 adds one more."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "your-first-hello",
+        "questionText": "老师：“请坐！”\n学生：“___，老师！”",
+        "pinyin": "lǎo shī： “qǐng zuò！”\nxué shēng： “___， lǎo shī！”",
+        "englishTranslation": "How should the student respond to the teacher’s invitation to sit down?",
+        "optionA": "请进",
+        "optionB": "谢谢",
+        "optionC": "再见",
+        "optionD": "请坐",
+        "optionPinyin": [
+          "qǐng jìn",
+          "xiè xie",
+          "zài jiàn",
+          "qǐng zuò"
+        ],
+        "correctAnswer": "B",
+        "explanation": "谢谢 acknowledges the invitation politely. 请进 invites someone in, and 再见 is used when leaving."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "whats-your-name",
+        "questionText": "我姓陈，叫陈明。“陈明”是我的___。",
+        "pinyin": "wǒ xìng chén， jiào chén míng。 “chén míng” shì wǒ de ___。",
+        "englishTranslation": "What does Chen Ming tell us after 叫?",
+        "optionA": "同学",
+        "optionB": "朋友",
+        "optionC": "名字",
+        "optionD": "老师",
+        "optionPinyin": [
+          "tóng xué",
+          "péng you",
+          "míng zi",
+          "lǎo shī"
+        ],
+        "correctAnswer": "C",
+        "explanation": "姓 introduces just the family name, 陈. The full name that follows 叫 is 陈明, so 名字 fits."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "do-you-study-chinese",
+        "questionText": "请老师___一个“好”字。",
+        "pinyin": "qǐng lǎo shī ___ yí gè “hǎo” zì。",
+        "englishTranslation": "Which action puts a character on paper?",
+        "optionA": "写",
+        "optionB": "听",
+        "optionC": "坐",
+        "optionD": "进",
+        "optionPinyin": [
+          "xiě",
+          "tīng",
+          "zuò",
+          "jìn"
+        ],
+        "correctAnswer": "A",
+        "explanation": "写 is the action used to put a character on paper. 听 means to listen, not to form a character."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "where-are-you-from",
+        "questionText": "李先生是英国人。陈先生___？他是哪国人？",
+        "pinyin": "lǐ xiān sheng shì yīng guó rén。 chén xiān sheng ___？ tā shì nǎ guó rén？",
+        "englishTranslation": "Turn the same question back to Mr. Chen.",
+        "optionA": "的",
+        "optionB": "都",
+        "optionC": "呢",
+        "optionD": "很",
+        "optionPinyin": [
+          "de",
+          "dōu",
+          "ne",
+          "hěn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "陈先生呢？ turns the same topic back to Mr. Chen. The final question spells out what the speaker wants to know."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "whats-your-name",
+        "questionText": "我认识那___英国老师。",
+        "pinyin": "wǒ rèn shi nà ___ yīng guó lǎo shī。",
+        "englishTranslation": "Choose the respectful measure word for the teacher.",
+        "optionA": "口",
+        "optionB": "家",
+        "optionC": "人",
+        "optionD": "位",
+        "optionPinyin": [
+          "kǒu",
+          "jiā",
+          "rén",
+          "wèi"
+        ],
+        "correctAnswer": "D",
+        "explanation": "位 is a respectful measure word for a person. 那位英国老师 points politely to that teacher."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "meet-the-family",
+        "questionText": "我家有爸爸、妈妈、哥哥和我。我有哥哥，___姐姐。",
+        "pinyin": "wǒ jiā yǒu bà ba、 mā ma、 gē ge hé wǒ。 wǒ yǒu gē ge， ___ jiě jie。",
+        "englishTranslation": "Complete the description using the family members listed.",
+        "optionA": "不是",
+        "optionB": "没有",
+        "optionC": "不",
+        "optionD": "都",
+        "optionPinyin": [
+          "bú shì",
+          "méi yǒu",
+          "bù",
+          "dōu"
+        ],
+        "correctAnswer": "B",
+        "explanation": "Use 没有 for something you do not have. 不是 would deny being someone, rather than having a sibling."
+      }
+    ]
+  },
+  {
+    "slug": "elementary-1-unit-2-checkpoint",
+    "title": "Elementary Comprehensive I Unit 2 Checkpoint · City Life & Plans",
+    "description": "Shop for fruit, find the right building and work out when to meet for a birthday or a weekend outing.",
+    "unitNumber": 2,
+    "lessonRange": "Lessons 6–10",
+    "endLessonNumber": 10,
+    "categorySlug": "elementary-comprehensive-i",
+    "trackId": "elementary-1",
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "at-the-fruit-market",
+        "audioText": "四块五一斤，很新鲜。",
+        "questionText": "一斤要多少钱？",
+        "pinyin": "yì jīn yào duō shǎo qián？",
+        "englishTranslation": "How much does one jin cost?",
+        "optionA": "四块五毛",
+        "optionB": "五块四毛",
+        "optionC": "四十五块",
+        "optionD": "五毛",
+        "optionPinyin": [
+          "sì kuài wǔ máo",
+          "wǔ kuài sì máo",
+          "sì shí wǔ kuài",
+          "wǔ máo"
+        ],
+        "correctAnswer": "A",
+        "explanation": "In a price, 四块五 is short for 四块五毛, or 4.50 yuan. 四十五块 would be 45 yuan."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "calendar-club",
+        "audioText": "明天是你的生日，对吗？",
+        "questionText": "她问的是哪一天？",
+        "pinyin": "tā wèn de shì nǎ yì tiān？",
+        "englishTranslation": "Which day does the speaker mention in the birthday question?",
+        "optionA": "今天",
+        "optionB": "昨天",
+        "optionC": "明天",
+        "optionD": "后天",
+        "optionPinyin": [
+          "jīn tiān",
+          "zuó tiān",
+          "míng tiān",
+          "hòu tiān"
+        ],
+        "correctAnswer": "C",
+        "explanation": "明天 means tomorrow. 对吗 asks for confirmation, so we know the day being suggested, not whether the guess is right."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "weekend-plans",
+        "audioText": "我们去西山公园爬山，你去不去？",
+        "questionText": "他们想去哪儿爬山？",
+        "pinyin": "tā men xiǎng qù nǎr pá shān？",
+        "englishTranslation": "Where do they plan to go hiking?",
+        "optionA": "图书馆",
+        "optionB": "西山公园",
+        "optionC": "超市",
+        "optionD": "书店",
+        "optionPinyin": [
+          "tú shū guǎn",
+          "xī shān gōng yuán",
+          "chāo shì",
+          "shū diàn"
+        ],
+        "correctAnswer": "B",
+        "explanation": "西山公园 names the destination. 爬山 explains what the group plans to do there."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "finding-your-way",
+        "questionText": "书店对面是银行，银行旁边是邮局。\n什么地方在书店对面？",
+        "pinyin": "shū diàn duì miàn shì yín háng， yín háng páng biān shì yóu jú。\nshén me dì fang zài shū diàn duì miàn？",
+        "englishTranslation": "Which place is across from the bookshop?",
+        "optionA": "邮局",
+        "optionB": "图书馆",
+        "optionC": "超市",
+        "optionD": "银行",
+        "optionPinyin": [
+          "yóu jú",
+          "tú shū guǎn",
+          "chāo shì",
+          "yín háng"
+        ],
+        "correctAnswer": "D",
+        "explanation": "对面 means directly opposite, while 旁边 means next to. It is the bank that faces the bookshop."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "calendar-club",
+        "questionText": "今天五月九号。明天是李老师的生日。\n李老师的生日是几月几号？",
+        "pinyin": "jīn tiān wǔ yuè jiǔ hào。 míng tiān shì lǐ lǎo shī de shēng rì。\nlǐ lǎo shī de shēng rì shì jǐ yuè jǐ hào？",
+        "englishTranslation": "When is Teacher Li’s birthday?",
+        "optionA": "五月十号",
+        "optionB": "五月八号",
+        "optionC": "五月九号",
+        "optionD": "六月十号",
+        "optionPinyin": [
+          "wǔ yuè shí hào",
+          "wǔ yuè bā hào",
+          "wǔ yuè jiǔ hào",
+          "liù yuè shí hào"
+        ],
+        "correctAnswer": "A",
+        "explanation": "明天 moves the date forward one day, from May 9 to May 10. The month stays the same."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "todays-schedule",
+        "questionText": "上午九点上课。老师说：“请在上课前一刻到教室。”\n老师请同学们几点到？",
+        "pinyin": "shàng wǔ jiǔ diǎn shàng kè。 lǎo shī shuō： “qǐng zài shàng kè qián yí kè dào jiào shì。”\nlǎo shī qǐng tóng xué men jǐ diǎn dào？",
+        "englishTranslation": "When does the teacher ask the students to arrive?",
+        "optionA": "九点一刻",
+        "optionB": "八点半",
+        "optionC": "八点四十五分",
+        "optionD": "九点",
+        "optionPinyin": [
+          "jiǔ diǎn yí kè",
+          "bā diǎn bàn",
+          "bā diǎn sì shí wǔ fēn",
+          "jiǔ diǎn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "一刻 lasts fifteen minutes, and 前 puts it before class. Fifteen minutes before nine is 8:45, not 9:15."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "at-the-fruit-market",
+        "questionText": "这个苹果十块一个，那两个一共五块。这个苹果太___了！",
+        "pinyin": "zhè ge píng guǒ shí kuài yí gè， nà liǎng gè yí gòng wǔ kuài。 zhè ge píng guǒ tài ___ le！",
+        "englishTranslation": "Which word fits the price comparison?",
+        "optionA": "甜",
+        "optionB": "忙",
+        "optionC": "难",
+        "optionD": "贵",
+        "optionPinyin": [
+          "tián",
+          "máng",
+          "nán",
+          "guì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "One apple costs more than the other two together. 贵 describes the high price; 甜 describes taste."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "finding-your-way",
+        "questionText": "我想买一本汉语书。请问，___在哪儿？",
+        "pinyin": "wǒ xiǎng mǎi yì běn hàn yǔ shū。 qǐng wèn， ___ zài nǎr？",
+        "englishTranslation": "Where would you go to buy a Chinese book?",
+        "optionA": "银行",
+        "optionB": "书店",
+        "optionC": "邮局",
+        "optionD": "图书馆",
+        "optionPinyin": [
+          "yín háng",
+          "shū diàn",
+          "yóu jú",
+          "tú shū guǎn"
+        ],
+        "correctAnswer": "B",
+        "explanation": "买 means to buy. A 书店 sells books, whereas a 图书馆 is a library where people read or borrow them."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "weekend-plans",
+        "questionText": "爬山有点儿累，我们不走了，坐下来___一下吧。",
+        "pinyin": "pá shān yǒu diǎnr lèi， wǒ men bù zǒu le， zuò xià lái ___ yí xià ba。",
+        "englishTranslation": "Which action makes sense when the walkers are tired?",
+        "optionA": "休息",
+        "optionB": "起床",
+        "optionC": "上课",
+        "optionD": "爬山",
+        "optionPinyin": [
+          "xiū xi",
+          "qǐ chuáng",
+          "shàng kè",
+          "pá shān"
+        ],
+        "correctAnswer": "A",
+        "explanation": "累 tells you the walkers are tired. 休息一下 means to take a short rest before going on."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "finding-your-way",
+        "questionText": "学校旁边有一家书店，书店里___很多汉语书。",
+        "pinyin": "xué xiào páng biān yǒu yì jiā shū diàn， shū diàn lǐ ___ hěn duō hàn yǔ shū。",
+        "englishTranslation": "Introduce what is inside the bookshop.",
+        "optionA": "在",
+        "optionB": "想",
+        "optionC": "都",
+        "optionD": "有",
+        "optionPinyin": [
+          "zài",
+          "xiǎng",
+          "dōu",
+          "yǒu"
+        ],
+        "correctAnswer": "D",
+        "explanation": "A place followed by 有 introduces what is there: 书店里有很多汉语书. 在 instead tells you where a known thing is."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "todays-schedule",
+        "questionText": "我先去超市买水果，___去银行找妈妈。",
+        "pinyin": "wǒ xiān qù chāo shì mǎi shuǐ guǒ， ___ qù yín háng zhǎo mā ma。",
+        "englishTranslation": "Connect the first stop to the next one.",
+        "optionA": "后面",
+        "optionB": "差",
+        "optionC": "然后",
+        "optionD": "点",
+        "optionPinyin": [
+          "hòu miàn",
+          "chà",
+          "rán hòu",
+          "diǎn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "先 sets up the first step. 然后 introduces the next action, while 后面 refers to a position behind something."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "weekend-plans",
+        "questionText": "这个苹果甜___甜？",
+        "pinyin": "zhè ge píng guǒ tián ___ tián？",
+        "englishTranslation": "Complete the yes-or-no question about the apple’s sweetness.",
+        "optionA": "没",
+        "optionB": "不",
+        "optionC": "也",
+        "optionD": "很",
+        "optionPinyin": [
+          "méi",
+          "bù",
+          "yě",
+          "hěn"
+        ],
+        "correctAnswer": "B",
+        "explanation": "Put 不 between the two copies of the adjective: 甜不甜 asks whether the apple is sweet."
+      }
+    ]
+  },
+  {
+    "slug": "elementary-1-unit-3-checkpoint",
+    "title": "Elementary Comprehensive I Unit 3 Checkpoint · Campus & Daily Routines",
+    "description": "Follow a lunch order, compare two homes and fit a part-time job around a class schedule.",
+    "unitNumber": 3,
+    "lessonRange": "Lessons 11–15",
+    "endLessonNumber": 15,
+    "categorySlug": "elementary-comprehensive-i",
+    "trackId": "elementary-1",
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "lunch-on-campus",
+        "audioText": "谢谢，下午我给你打电话！",
+        "questionText": "她什么时候打电话？",
+        "pinyin": "tā shén me shí hou dǎ diàn huà？",
+        "englishTranslation": "When does the speaker say she will call?",
+        "optionA": "早上",
+        "optionB": "中午",
+        "optionC": "下午",
+        "optionD": "晚上",
+        "optionPinyin": [
+          "zǎo shang",
+          "zhōng wǔ",
+          "xià wǔ",
+          "wǎn shang"
+        ],
+        "correctAnswer": "C",
+        "explanation": "The speaker places 下午 before 我给你打电话. That sets the call in the afternoon, not at noon or in the evening."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "tea-or-coffee",
+        "audioText": "欢迎光临！请问您喝茶还是咖啡？",
+        "questionText": "她问客人想喝什么？",
+        "pinyin": "tā wèn kè rén xiǎng hē shén me？",
+        "englishTranslation": "Which two drinks does the speaker offer the customer?",
+        "optionA": "茶和牛奶",
+        "optionB": "茶和咖啡",
+        "optionC": "果汁和咖啡",
+        "optionD": "牛奶和果汁",
+        "optionPinyin": [
+          "chá hé niú nǎi",
+          "chá hé kā fēi",
+          "guǒ zhī hé kā fēi",
+          "niú nǎi hé guǒ zhī"
+        ],
+        "correctAnswer": "B",
+        "explanation": "The choice is 喝茶还是咖啡. Listen for the two drinks on either side of 还是."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "new-sweater",
+        "audioText": "这么便宜！我一下课就去看看。",
+        "questionText": "她想什么时候去看看？",
+        "pinyin": "tā xiǎng shén me shí hou qù kàn kan？",
+        "englishTranslation": "When does the speaker intend to go and have a look?",
+        "optionA": "上课前",
+        "optionB": "上课的时候",
+        "optionC": "下课后一个小时",
+        "optionD": "下课后马上去",
+        "optionPinyin": [
+          "shàng kè qián",
+          "shàng kè de shí hou",
+          "xià kè hòu yí gè xiǎo shí",
+          "xià kè hòu mǎ shàng qù"
+        ],
+        "correctAnswer": "D",
+        "explanation": "一下课就… means as soon as class ends. The speaker plans to go right away rather than wait an hour."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "lunch-on-campus",
+        "questionText": "早上我在宿舍吃包子，中午去食堂吃饺子，晚上和朋友在饭馆吃面条。\n我在哪儿吃饺子？",
+        "pinyin": "zǎo shang wǒ zài sù shè chī bāo zi， zhōng wǔ qù shí táng chī jiǎo zi， wǎn shang hé péng you zài fàn guǎn chī miàn tiáo。\nwǒ zài nǎr chī jiǎo zi？",
+        "englishTranslation": "Where does the speaker eat dumplings?",
+        "optionA": "食堂",
+        "optionB": "饭馆",
+        "optionC": "宿舍",
+        "optionD": "教室",
+        "optionPinyin": [
+          "shí táng",
+          "fàn guǎn",
+          "sù shè",
+          "jiào shì"
+        ],
+        "correctAnswer": "A",
+        "explanation": "中午去食堂吃饺子 links the canteen to the dumplings. The dorm is where the speaker has buns, and the restaurant is for noodles."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "a-new-apartment",
+        "questionText": "我上个月搬家了。以前从家走到学校要半个小时，现在十分钟就到了。\n现在从家走到学校要几分钟？",
+        "pinyin": "wǒ shàng gè yuè bān jiā le。 yǐ qián cóng jiā zǒu dào xué xiào yào bàn gè xiǎo shí， xiàn zài shí fēn zhōng jiù dào le。\nxiàn zài cóng jiā zǒu dào xué xiào yào jǐ fēn zhōng？",
+        "englishTranslation": "How many minutes does it take to walk from home to school now?",
+        "optionA": "五分钟",
+        "optionB": "十五分钟",
+        "optionC": "三十分钟",
+        "optionD": "十分钟",
+        "optionPinyin": [
+          "wǔ fēn zhōng",
+          "shí wǔ fēn zhōng",
+          "sān shí fēn zhōng",
+          "shí fēn zhōng"
+        ],
+        "correctAnswer": "D",
+        "explanation": "以前 refers to the old home, a half-hour walk away. 现在十分钟就到了 gives the new walking time."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "student-jobs",
+        "questionText": "小李星期一到星期五都上课。周末，他上午做英语家教，下午在咖啡馆打工。\n星期六上午他做什么？",
+        "pinyin": "xiǎo lǐ xīng qī yī dào xīng qī wǔ dōu shàng kè。 zhōu mò， tā shàng wǔ zuò yīng yǔ jiā jiào， xià wǔ zài kā fēi guǎn dǎ gōng。\nxīng qī liù shàng wǔ tā zuò shén me？",
+        "englishTranslation": "What does Li do on Saturday morning?",
+        "optionA": "去上课",
+        "optionB": "做英语家教",
+        "optionC": "在咖啡馆打工",
+        "optionD": "在图书馆学习",
+        "optionPinyin": [
+          "qù shàng kè",
+          "zuò yīng yǔ jiā jiào",
+          "zài kā fēi guǎn dǎ gōng",
+          "zài tú shū guǎn xué xí"
+        ],
+        "correctAnswer": "B",
+        "explanation": "Saturday is part of 周末. 上午 goes with the tutoring job; the café shift is in the afternoon."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "lunch-on-campus",
+        "questionText": "我想给新同学打电话。请给我他的手机___。",
+        "pinyin": "wǒ xiǎng gěi xīn tóng xué dǎ diàn huà。 qǐng gěi wǒ tā de shǒu jī ___。",
+        "englishTranslation": "What information is missing before the speaker can call the new classmate?",
+        "optionA": "号码",
+        "optionB": "时间",
+        "optionC": "安排",
+        "optionD": "颜色",
+        "optionPinyin": [
+          "hào mǎ",
+          "shí jiān",
+          "ān pái",
+          "yán sè"
+        ],
+        "correctAnswer": "A",
+        "explanation": "手机号码 is a mobile phone number. The caller needs the number, not a description of the phone."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "a-new-apartment",
+        "questionText": "这个房间一个月九百块。九百块是一个月的___。",
+        "pinyin": "zhè ge fáng jiān yí gè yuè jiǔ bǎi kuài。 jiǔ bǎi kuài shì yí gè yuè de ___。",
+        "englishTranslation": "What does the monthly payment cover?",
+        "optionA": "房间",
+        "optionB": "厨房",
+        "optionC": "房租",
+        "optionD": "地铁",
+        "optionPinyin": [
+          "fáng jiān",
+          "chú fáng",
+          "fáng zū",
+          "dì tiě"
+        ],
+        "correctAnswer": "C",
+        "explanation": "一个月九百块 is the charge for a month in the room. 房租 means rent, while 房间 and 厨房 name parts of a home."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "new-sweater",
+        "questionText": "我想用银行卡买这件毛衣。请问，这儿可以___吗？",
+        "pinyin": "wǒ xiǎng yòng yín háng kǎ mǎi zhè jiàn máo yī。 qǐng wèn， zhèr kě yǐ ___ ma？",
+        "englishTranslation": "Which payment method is the customer asking about?",
+        "optionA": "打折",
+        "optionB": "拍照",
+        "optionC": "刷卡",
+        "optionD": "试一下",
+        "optionPinyin": [
+          "dǎ zhé",
+          "pāi zhào",
+          "shuā kǎ",
+          "shì yí xià"
+        ],
+        "correctAnswer": "C",
+        "explanation": "A 银行卡 is a bank card. 刷卡 means to pay by card, while 打折 changes the price rather than the payment method."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "tea-or-coffee",
+        "questionText": "中午你吃面条___吃饺子？",
+        "pinyin": "zhōng wǔ nǐ chī miàn tiáo ___ chī jiǎo zi？",
+        "englishTranslation": "Complete the question that asks someone to choose between two lunch dishes.",
+        "optionA": "离",
+        "optionB": "还是",
+        "optionC": "一下",
+        "optionD": "已经",
+        "optionPinyin": [
+          "lí",
+          "hái shì",
+          "yí xià",
+          "yǐ jīng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "还是 links two alternatives in a direct question. The listener is choosing between noodles and dumplings."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "a-new-apartment",
+        "questionText": "我昨天买了一件白毛衣，今天___买了一件。",
+        "pinyin": "wǒ zuó tiān mǎi le yí jiàn bái máo yī， jīn tiān ___ mǎi le yí jiàn。",
+        "englishTranslation": "Show that a completed purchase happened a second time.",
+        "optionA": "又",
+        "optionB": "再",
+        "optionC": "从",
+        "optionD": "离",
+        "optionPinyin": [
+          "yòu",
+          "zài",
+          "cóng",
+          "lí"
+        ],
+        "correctAnswer": "A",
+        "explanation": "今天…买了一件 describes a second completed purchase. 又 marks that repetition. 再 would look ahead to another purchase."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "student-jobs",
+        "questionText": "上了一个月汉语课，我学了很多菜名。现在我___用汉语点菜了。",
+        "pinyin": "shàng le yí gè yuè hàn yǔ kè， wǒ xué le hěn duō cài míng。 xiàn zài wǒ ___ yòng hàn yǔ diǎn cài le。",
+        "englishTranslation": "Which word marks a skill the speaker has learned?",
+        "optionA": "从",
+        "optionB": "同意",
+        "optionC": "支持",
+        "optionD": "会",
+        "optionPinyin": [
+          "cóng",
+          "tóng yì",
+          "zhī chí",
+          "huì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "The speaker has learned the names of dishes in class. 会 before 用汉语点菜 shows an acquired skill: ordering food in Chinese."
+      }
+    ]
+  },
+  {
+    "slug": "elementary-1-unit-4-checkpoint",
+    "title": "Elementary Comprehensive I Unit 4 Checkpoint · Stories & Results",
+    "description": "Choose a gift, compare study habits and follow everyday exchanges about time, repairs and deliveries.",
+    "unitNumber": 4,
+    "lessonRange": "Lessons 16–20",
+    "endLessonNumber": 20,
+    "categorySlug": "elementary-comprehensive-i",
+    "trackId": "elementary-1",
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "picking-a-gift",
+        "audioText": "他不太喜欢吃甜的，可是他特别喜欢喝茶。",
+        "questionText": "他特别喜欢做什么？",
+        "pinyin": "tā tè bié xǐ huan zuò shén me？",
+        "englishTranslation": "What does he especially enjoy doing?",
+        "optionA": "吃巧克力",
+        "optionB": "喝茶",
+        "optionC": "喝咖啡",
+        "optionD": "买花",
+        "optionPinyin": [
+          "chī qiǎo kè lì",
+          "hē chá",
+          "hē kā fēi",
+          "mǎi huā"
+        ],
+        "correctAnswer": "B",
+        "explanation": "特别喜欢喝茶 describes a strong preference for tea. 不太喜欢吃甜的 means he is not very fond of sweet things."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "four-hours-online",
+        "audioText": "真会安排时间！我昨天等朋友等了二十分钟，我们就一起去喝咖啡了。",
+        "questionText": "说话人等了二十分钟，后来做了什么？",
+        "pinyin": "shuō huà rén děng le èr shí fēn zhōng， hòu lái zuò le shén me？",
+        "englishTranslation": "What did the speaker do after waiting twenty minutes?",
+        "optionA": "跟朋友去喝咖啡",
+        "optionB": "去上网查资料",
+        "optionC": "在家写作业",
+        "optionD": "跟朋友去看电影",
+        "optionPinyin": [
+          "gēn péng you qù hē kā fēi",
+          "qù shàng wǎng chá zī liào",
+          "zài jiā xiě zuò yè",
+          "gēn péng you qù kàn diàn yǐng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "等朋友等了二十分钟 tells us how long the wait lasted. 就一起去喝咖啡了 says what the two friends did next."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "food-delivery",
+        "audioText": "您好，您的外卖送到了！请问放在哪儿？",
+        "questionText": "外卖到了，送外卖的人想知道什么？",
+        "pinyin": "wài mài dào le， sòng wài mài de rén xiǎng zhī dào shén me？",
+        "englishTranslation": "What does the delivery person want to know after arriving?",
+        "optionA": "客人要点什么菜",
+        "optionB": "把外卖放在哪里",
+        "optionC": "什么时候出发",
+        "optionD": "客人喜欢什么味道",
+        "optionPinyin": [
+          "kè rén yào diǎn shén me cài",
+          "bǎ wài mài fàng zài nǎ lǐ",
+          "shén me shí hou chū fā",
+          "kè rén xǐ huan shén me wèi dao"
+        ],
+        "correctAnswer": "B",
+        "explanation": "送到了 tells us the order has arrived. 放在哪儿 asks where to leave it, not what the customer wants to order."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "speaking-and-listening",
+        "questionText": "小文说：“我才学了两个月汉语，口语进步很快，可是写汉字还很慢。”\n小文做什么还很慢？",
+        "pinyin": "xiǎo wén shuō：“wǒ cái xué le liǎng gè yuè hàn yǔ， kǒu yǔ jìn bù hěn kuài， kě shì xiě hàn zì hái hěn màn。”\nxiǎo wén zuò shén me hái hěn màn？",
+        "englishTranslation": "What does Wen still do slowly?",
+        "optionA": "说英语",
+        "optionB": "读课文",
+        "optionC": "做早饭",
+        "optionD": "写汉字",
+        "optionPinyin": [
+          "shuō yīng yǔ",
+          "dú kè wén",
+          "zuò zǎo fàn",
+          "xiě hàn zì"
+        ],
+        "correctAnswer": "D",
+        "explanation": "可是 introduces the contrast. 小文 has made rapid progress in speaking, but 写汉字还很慢 says that writing characters is still slow."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "fixing-the-heater",
+        "questionText": "上午师傅来修暖气。下午我回家，房间还是很冷。妈妈说：“还没修好，他明天再来。”\n师傅明天为什么还要来？",
+        "pinyin": "shàng wǔ shī fu lái xiū nuǎn qì。 xià wǔ wǒ huí jiā， fáng jiān hái shi hěn lěng。 mā ma shuō：“hái méi xiū hǎo， tā míng tiān zài lái。”\nshī fu míng tiān wèi shén me hái yào lái？",
+        "englishTranslation": "Why is the repair technician coming back tomorrow?",
+        "optionA": "窗户坏了",
+        "optionB": "妈妈没带钥匙",
+        "optionC": "暖气还没修好",
+        "optionD": "房间太热了",
+        "optionPinyin": [
+          "chuāng hu huài le",
+          "mā ma méi dài yào shi",
+          "nuǎn qì hái méi xiū hǎo",
+          "fáng jiān tài rè le"
+        ],
+        "correctAnswer": "C",
+        "explanation": "修 is the work of repairing; 修好 is the successful result. 还没修好 means the technician has worked on the heating but has not fixed it yet."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "picking-a-gift",
+        "questionText": "奶奶送我一条围巾，我送奶奶一盒茶叶。妹妹问：“我的礼物呢？”\n谁收到了茶叶？",
+        "pinyin": "nǎi nai sòng wǒ yì tiáo wéi jīn， wǒ sòng nǎi nai yì hé chá yè。 mèi mei wèn：“wǒ de lǐ wù ne？”\nshuí shōu dào le chá yè？",
+        "englishTranslation": "Who received the tea?",
+        "optionA": "奶奶",
+        "optionB": "妹妹",
+        "optionC": "我",
+        "optionD": "妈妈",
+        "optionPinyin": [
+          "nǎi nai",
+          "mèi mei",
+          "wǒ",
+          "mā ma"
+        ],
+        "correctAnswer": "A",
+        "explanation": "In 我送奶奶一盒茶叶, the person immediately after 送 is the recipient. 奶奶 received the tea, while the speaker received the scarf."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "speaking-and-listening",
+        "questionText": "我想提高___，所以每天闭上眼睛，听一段中文对话。",
+        "pinyin": "wǒ xiǎng tí gāo ___， suǒ yǐ měi tiān bì shàng yǎn jing， tīng yí duàn zhōng wén duì huà。",
+        "englishTranslation": "Which skill is the speaker training with eyes closed?",
+        "optionA": "写作",
+        "optionB": "听力",
+        "optionC": "阅读",
+        "optionD": "口语",
+        "optionPinyin": [
+          "xiě zuò",
+          "tīng lì",
+          "yuè dú",
+          "kǒu yǔ"
+        ],
+        "correctAnswer": "B",
+        "explanation": "听力 is listening comprehension. The learner listens to a conversation without reading, writing or speaking."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "four-hours-online",
+        "questionText": "这个字我不认识，想用手机___一下。",
+        "pinyin": "zhè ge zì wǒ bú rèn shi， xiǎng yòng shǒu jī ___ yí xià。",
+        "englishTranslation": "Which action can help with an unfamiliar character?",
+        "optionA": "等",
+        "optionB": "放松",
+        "optionC": "查",
+        "optionD": "锻炼",
+        "optionPinyin": [
+          "děng",
+          "fàng sōng",
+          "chá",
+          "duàn liàn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "查一下 means to look something up. 用手机 tells us what the learner will use to do it."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "fixing-the-heater",
+        "questionText": "门锁上了，我在包里找了半天，还是没找到开门的___。",
+        "pinyin": "mén suǒ shàng le， wǒ zài bāo lǐ zhǎo le bàn tiān， hái shi méi zhǎo dào kāi mén de ___。",
+        "englishTranslation": "Which item for opening the door is missing?",
+        "optionA": "暖气",
+        "optionB": "窗户",
+        "optionC": "围巾",
+        "optionD": "钥匙",
+        "optionPinyin": [
+          "nuǎn qì",
+          "chuāng hu",
+          "wéi jīn",
+          "yào shi"
+        ],
+        "correctAnswer": "D",
+        "explanation": "钥匙 is a key. 门锁上了 tells us why the speaker needs to find it before going inside."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "four-hours-online",
+        "questionText": "我下午三点开始写作业，四点写完。我一共写了___作业。",
+        "pinyin": "wǒ xià wǔ sān diǎn kāi shǐ xiě zuò yè， sì diǎn xiě wán。 wǒ yí gòng xiě le ___ zuò yè。",
+        "englishTranslation": "Complete the sentence with the time spent doing homework.",
+        "optionA": "三点钟",
+        "optionB": "四点钟",
+        "optionC": "一点钟",
+        "optionD": "一个小时的",
+        "optionPinyin": [
+          "sān diǎn zhōng",
+          "sì diǎn zhōng",
+          "yì diǎn zhōng",
+          "yí gè xiǎo shí de"
+        ],
+        "correctAnswer": "D",
+        "explanation": "From three to four is one hour. 写了一个小时的作业 puts the duration after 写了 and before the object 作业."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "fixing-the-heater",
+        "questionText": "我在门外叫了他两次，可他戴着耳机，一声也没听___。",
+        "pinyin": "wǒ zài mén wài jiào le tā liǎng cì， kě tā dài zhe ěr jī， yì shēng yě méi tīng ___。",
+        "englishTranslation": "Add the result that would mean the sound reached him.",
+        "optionA": "开",
+        "optionB": "上",
+        "optionC": "见",
+        "optionD": "遍",
+        "optionPinyin": [
+          "kāi",
+          "shàng",
+          "jiàn",
+          "biàn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "听见 means to hear a sound. 一声也没听见 means he did not hear even one call."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "food-delivery",
+        "questionText": "我们的教室又大___干净，大家都喜欢在这里学习。",
+        "pinyin": "wǒ men de jiào shì yòu dà ___ gān jìng， dà jiā dōu xǐ huan zài zhè lǐ xué xí。",
+        "englishTranslation": "Complete the pattern that joins two qualities of the classroom.",
+        "optionA": "又",
+        "optionB": "才",
+        "optionC": "就",
+        "optionD": "把",
+        "optionPinyin": [
+          "yòu",
+          "cái",
+          "jiù",
+          "bǎ"
+        ],
+        "correctAnswer": "A",
+        "explanation": "又…又… pairs two qualities of one thing. The classroom is both large and clean."
+      }
+    ]
+  },
+  {
+    "slug": "elementary-1-unit-5-checkpoint",
+    "title": "Elementary Comprehensive I Unit 5 Checkpoint · Actions & Comparisons",
+    "description": "Sort out a bag mix-up, make plans for cold weather and follow a parcel on its way home.",
+    "unitNumber": 5,
+    "lessonRange": "Lessons 21–25",
+    "endLessonNumber": 25,
+    "categorySlug": "elementary-comprehensive-i",
+    "trackId": "elementary-1",
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "put-it-on-the-table",
+        "audioText": "真细心！我还把桌上的水果洗干净了，路上吃。",
+        "questionText": "说话人打算什么时候吃洗好的水果？",
+        "pinyin": "shuō huà rén dǎ suàn shén me shí hou chī xǐ hǎo de shuǐ guǒ？",
+        "englishTranslation": "When does the speaker plan to eat the fruit?",
+        "optionA": "出发以前",
+        "optionB": "在路上",
+        "optionC": "吃早饭时",
+        "optionD": "到家以后",
+        "optionPinyin": [
+          "chū fā yǐ qián",
+          "zài lù shang",
+          "chī zǎo fàn shí",
+          "dào jiā yǐ hòu"
+        ],
+        "correctAnswer": "B",
+        "explanation": "路上吃 gives the purpose of washing the fruit now: it will be ready to eat on the way."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "the-red-bicycle",
+        "audioText": "糟了，我的自行车不见了！我明明停在楼下了。",
+        "questionText": "说话人记得自己把自行车停在哪里了？",
+        "pinyin": "shuō huà rén jì de zì jǐ bǎ zì xíng chē tíng zài nǎ lǐ le？",
+        "englishTranslation": "Where does the speaker remember parking the bicycle?",
+        "optionA": "车站",
+        "optionB": "商店门口",
+        "optionC": "楼下",
+        "optionD": "学校里面",
+        "optionPinyin": [
+          "chē zhàn",
+          "shāng diàn mén kǒu",
+          "lóu xià",
+          "xué xiào lǐ miàn"
+        ],
+        "correctAnswer": "C",
+        "explanation": "明明停在楼下了 expresses confidence about where the bike was left. 不见了 means the speaker cannot find it now."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "winter-is-here",
+        "audioText": "听说晚上还会下雪！你多穿一件大衣吧。",
+        "questionText": "说话人听说什么时候会下雪？",
+        "pinyin": "shuō huà rén tīng shuō shén me shí hou huì xià xuě？",
+        "englishTranslation": "When does the speaker say it may snow?",
+        "optionA": "中午",
+        "optionB": "明天早上",
+        "optionC": "后天上午",
+        "optionD": "晚上",
+        "optionPinyin": [
+          "zhōng wǔ",
+          "míng tiān zǎo shang",
+          "hòu tiān shàng wǔ",
+          "wǎn shang"
+        ],
+        "correctAnswer": "D",
+        "explanation": "晚上还会下雪 puts the expected snow in the evening. The suggestion to wear another coat follows that forecast."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "a-parcel-from-home",
+        "questionText": "小林把包裹寄到了学校。妹妹今天没空，明天才去取。她说：“拿到以后，我就给你打电话。”\n妹妹什么时候给小林打电话？",
+        "pinyin": "xiǎo lín bǎ bāo guǒ jì dào le xué xiào。 mèi mei jīn tiān méi kòng， míng tiān cái qù qǔ。 tā shuō：“ná dào yǐ hòu， wǒ jiù gěi nǐ dǎ diàn huà。”\nmèi mei shén me shí hou gěi xiǎo lín dǎ diàn huà？",
+        "englishTranslation": "When will the younger sister call Lin?",
+        "optionA": "取到包裹以后",
+        "optionB": "寄包裹以前",
+        "optionC": "今天下午",
+        "optionD": "去学校以前",
+        "optionPinyin": [
+          "qǔ dào bāo guǒ yǐ hòu",
+          "jì bāo guǒ yǐ qián",
+          "jīn tiān xià wǔ",
+          "qù xué xiào yǐ qián"
+        ],
+        "correctAnswer": "A",
+        "explanation": "拿到以后 means after she has collected it. The parcel has been sent, but she cannot collect it until tomorrow."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "lost-in-conversation",
+        "questionText": "我跟奶奶说普通话，她明白我的意思。她跟我说家乡的方言，我常常请爸爸帮我翻译。\n谁需要爸爸帮忙翻译？",
+        "pinyin": "wǒ gēn nǎi nai shuō pǔ tōng huà， tā míng bai wǒ de yì si。 tā gēn wǒ shuō jiā xiāng de fāng yán， wǒ cháng cháng qǐng bà ba bāng wǒ fān yì。\nshuí xū yào bà ba bāng máng fān yì？",
+        "englishTranslation": "Who needs Dad to help translate?",
+        "optionA": "我",
+        "optionB": "奶奶",
+        "optionC": "哥哥",
+        "optionD": "妈妈",
+        "optionPinyin": [
+          "wǒ",
+          "nǎi nai",
+          "gē ge",
+          "mā ma"
+        ],
+        "correctAnswer": "A",
+        "explanation": "奶奶 understands the speaker’s Mandarin. 我常常请爸爸帮我翻译 tells us that the speaker needs help with the dialect."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "the-red-bicycle",
+        "questionText": "小林说：“这两辆自行车，一辆是我哥哥的，一辆是我的。哥哥的很新，停在树下。我的比较旧，停在门口。”\n哪辆车是小林的？",
+        "pinyin": "xiǎo lín shuō：“zhè liǎng liàng zì xíng chē， yí liàng shì wǒ gē ge de， yí liàng shì wǒ de。 gē ge de hěn xīn， tíng zài shù xià。 wǒ de bǐ jiào jiù， tíng zài mén kǒu。”\nnǎ liàng chē shì xiǎo lín de？",
+        "englishTranslation": "Which bicycle belongs to Lin?",
+        "optionA": "门口那辆旧的",
+        "optionB": "树下那辆新的",
+        "optionC": "门口那辆新的",
+        "optionD": "树下那辆旧的",
+        "optionPinyin": [
+          "mén kǒu nà liàng jiù de",
+          "shù xià nà liàng xīn de",
+          "mén kǒu nà liàng xīn de",
+          "shù xià nà liàng jiù de"
+        ],
+        "correctAnswer": "A",
+        "explanation": "我的 stands for 我的自行车. The owner describes it as older and parked at the entrance, unlike the brother’s new bicycle."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "put-it-on-the-table",
+        "questionText": "书架上有一本___，不认识的字可以在里面查。",
+        "pinyin": "shū jià shàng yǒu yì běn ___， bú rèn shi de zì kě yǐ zài lǐ miàn chá。",
+        "englishTranslation": "Which book can you use to look up unfamiliar characters?",
+        "optionA": "护照",
+        "optionB": "钱包",
+        "optionC": "袋子",
+        "optionD": "词典",
+        "optionPinyin": [
+          "hù zhào",
+          "qián bāo",
+          "dài zi",
+          "cí diǎn"
+        ],
+        "correctAnswer": "D",
+        "explanation": "词典 is a dictionary. Both 一本, the measure for a book, and 查, to look something up, fit this choice."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "winter-is-here",
+        "questionText": "明天会不会下雪？我们先听听___，再决定去不去爬山。",
+        "pinyin": "míng tiān huì bu huì xià xuě？ wǒ men xiān tīng tīng ___， zài jué dìng qù bu qù pá shān。",
+        "englishTranslation": "What should the friends listen to before deciding whether to hike?",
+        "optionA": "生日歌",
+        "optionB": "普通话",
+        "optionC": "音乐",
+        "optionD": "天气预报",
+        "optionPinyin": [
+          "shēng rì gē",
+          "pǔ tōng huà",
+          "yīn yuè",
+          "tiān qì yù bào"
+        ],
+        "correctAnswer": "D",
+        "explanation": "天气预报 is the weather forecast. The friends need information about tomorrow’s snow before making plans."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "a-parcel-from-home",
+        "questionText": "这张___一面是家乡的风景，另一面可以写地址，写好就能寄了。",
+        "pinyin": "zhè zhāng ___ yí miàn shì jiā xiāng de fēng jǐng， lìng yí miàn kě yǐ xiě dì zhǐ， xiě hǎo jiù néng jì le。",
+        "englishTranslation": "Which item can be mailed with a picture on one side and an address on the other?",
+        "optionA": "包裹",
+        "optionB": "箱子",
+        "optionC": "明信片",
+        "optionD": "零食",
+        "optionPinyin": [
+          "bāo guǒ",
+          "xiāng zi",
+          "míng xìn piàn",
+          "líng shí"
+        ],
+        "correctAnswer": "C",
+        "explanation": "明信片 is a postcard. The picture, the space for an address and the measure word 张 all fit a card."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "put-it-on-the-table",
+        "questionText": "出门以前，请___桌上的护照放进包里。",
+        "pinyin": "chū mén yǐ qián， qǐng ___ zhuō shàng de hù zhào fàng jìn bāo lǐ。",
+        "englishTranslation": "Move the specific object before the action that changes its location.",
+        "optionA": "比",
+        "optionB": "把",
+        "optionC": "跟",
+        "optionD": "从",
+        "optionPinyin": [
+          "bǐ",
+          "bǎ",
+          "gēn",
+          "cóng"
+        ],
+        "correctAnswer": "B",
+        "explanation": "把 introduces the object 桌上的护照 before the action 放进包里, which tells us where to put it."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "a-parcel-from-home",
+        "questionText": "我在教室外面等你。请你从教室里把箱子搬出___，交给我。",
+        "pinyin": "wǒ zài jiào shì wài miàn děng nǐ。 qǐng nǐ cóng jiào shì lǐ bǎ xiāng zi bān chū ___， jiāo gěi wǒ。",
+        "englishTranslation": "Complete the direction of movement toward the waiting speaker.",
+        "optionA": "去",
+        "optionB": "上",
+        "optionC": "来",
+        "optionD": "下",
+        "optionPinyin": [
+          "qù",
+          "shàng",
+          "lái",
+          "xià"
+        ],
+        "correctAnswer": "C",
+        "explanation": "The speaker is outside and wants to receive the box. 搬出来 is movement out toward the speaker, while 搬出去 would take it away."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "lost-in-conversation",
+        "questionText": "老师说得慢，我听___懂；他说得太快，我就听不懂了。",
+        "pinyin": "lǎo shī shuō de màn， wǒ tīng ___ dǒng； tā shuō de tài kuài， wǒ jiù tīng bù dǒng le。",
+        "englishTranslation": "Complete the first clause to show that understanding is possible.",
+        "optionA": "的",
+        "optionB": "得",
+        "optionC": "地",
+        "optionD": "着",
+        "optionPinyin": [
+          "de",
+          "de",
+          "de",
+          "zhe"
+        ],
+        "correctAnswer": "B",
+        "explanation": "听得懂 means the listener can understand. It is the positive counterpart of 听不懂 in the second clause."
+      }
+    ]
+  },
+  {
+    "slug": "elementary-1-unit-6-checkpoint",
+    "title": "Elementary Comprehensive I Unit 6 Checkpoint · Experiences & Fluency",
+    "description": "Follow holiday plans, catch the point of a phone call and tell a past experience from a future plan.",
+    "unitNumber": 6,
+    "lessonRange": "Lessons 26–30",
+    "endLessonNumber": 30,
+    "categorySlug": "elementary-comprehensive-i",
+    "trackId": "elementary-1",
+    "examType": "READING_QUIZ",
+    "price": 0,
+    "duration": 5,
+    "allowPinyinToggle": true,
+    "subjects": [
+      "Listening",
+      "Reading",
+      "Vocabulary",
+      "Grammar"
+    ],
+    "questions": [
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "holidays-are-coming",
+        "audioText": "没问题！要是现在订，价格还比较便宜。",
+        "questionText": "按说话人的意思，什么时候订比较便宜？",
+        "pinyin": "àn shuō huà rén de yì si， shén me shí hou dìng bǐ jiào pián yi？",
+        "englishTranslation": "According to the speaker, when is it cheaper to book?",
+        "optionA": "明年",
+        "optionB": "放假以后",
+        "optionC": "现在",
+        "optionD": "下个月",
+        "optionPinyin": [
+          "míng nián",
+          "fàng jià yǐ hòu",
+          "xiàn zài",
+          "xià gè yuè"
+        ],
+        "correctAnswer": "C",
+        "explanation": "要是现在订 introduces the condition for a cheaper price. The speaker makes no promise about the price later."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "right-in-the-middle",
+        "audioText": "喂，我刚才给你打电话，你怎么没接？在忙什么呢？",
+        "questionText": "说话人刚才做了什么？",
+        "pinyin": "shuō huà rén gāng cái zuò le shén me？",
+        "englishTranslation": "What did the speaker do a little earlier?",
+        "optionA": "去对方家做饭",
+        "optionB": "给对方打了电话",
+        "optionC": "跟对方一起开会",
+        "optionD": "接了对方的电话",
+        "optionPinyin": [
+          "qù duì fāng jiā zuò fàn",
+          "gěi duì fāng dǎ le diàn huà",
+          "gēn duì fāng yì qǐ kāi huì",
+          "jiē le duì fāng de diàn huà"
+        ],
+        "correctAnswer": "B",
+        "explanation": "我刚才给你打电话 makes the speaker the caller. 你怎么没接 tells us that the other person did not answer."
+      },
+      {
+        "section": "LISTENING",
+        "sourceLessonSlug": "the-great-wall",
+        "audioText": "我们今天在博物馆参观了三个多小时，累不累？",
+        "questionText": "他们今天在博物馆参观了多长时间？",
+        "pinyin": "tā men jīn tiān zài bó wù guǎn cān guān le duō cháng shí jiān？",
+        "englishTranslation": "How long did they spend at the museum today?",
+        "optionA": "不到一个小时",
+        "optionB": "三个多小时",
+        "optionC": "三十分钟",
+        "optionD": "一整天",
+        "optionPinyin": [
+          "bú dào yí gè xiǎo shí",
+          "sān gè duō xiǎo shí",
+          "sān shí fēn zhōng",
+          "yì zhěng tiān"
+        ],
+        "correctAnswer": "B",
+        "explanation": "三个多小时 means a little over three hours. 多 comes after 个 and before 小时 in this expression."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "a-great-evening",
+        "questionText": "晚会开始前，小雨很紧张。上台以后，她看到朋友们都在笑，就不紧张了，还唱了两首歌。\n小雨什么时候不紧张了？",
+        "pinyin": "wǎn huì kāi shǐ qián， xiǎo yǔ hěn jǐn zhāng。 shàng tái yǐ hòu， tā kàn dào péng you men dōu zài xiào， jiù bù jǐn zhāng le， hái chàng le liǎng shǒu gē。\nxiǎo yǔ shén me shí hou bù jǐn zhāng le？",
+        "englishTranslation": "When did Yu stop feeling nervous?",
+        "optionA": "上台看到朋友们的时候",
+        "optionB": "晚会开始以前",
+        "optionC": "在家练习的时候",
+        "optionD": "第二天早上",
+        "optionPinyin": [
+          "shàng tái kàn dào péng you men de shí hou",
+          "wǎn huì kāi shǐ yǐ qián",
+          "zài jiā liàn xí de shí hou",
+          "dì èr tiān zǎo shang"
+        ],
+        "correctAnswer": "A",
+        "explanation": "上台以后 sets the time. 看到朋友们都在笑 explains what made her relax once she was on stage."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "looking-back",
+        "questionText": "我以前在北京做过志愿者，吃过烤鸭，可是从来没看过京剧。下次去北京，我一定要去看。\n哪件事是我下次想做的？",
+        "pinyin": "wǒ yǐ qián zài běi jīng zuò guo zhì yuàn zhě， chī guo kǎo yā， kě shì cóng lái méi kàn guo jīng jù。 xià cì qù běi jīng， wǒ yí dìng yào qù kàn。\nnǎ jiàn shì shì wǒ xià cì xiǎng zuò de？",
+        "englishTranslation": "Which experience is the speaker planning for the next visit?",
+        "optionA": "第一次吃烤鸭",
+        "optionB": "第一次做志愿者",
+        "optionC": "学做烤鸭",
+        "optionD": "看京剧",
+        "optionPinyin": [
+          "dì yī cì chī kǎo yā",
+          "dì yī cì zuò zhì yuàn zhě",
+          "xué zuò kǎo yā",
+          "kàn jīng jù"
+        ],
+        "correctAnswer": "D",
+        "explanation": "吃过 and 做过 mark past experiences. 从来没看过京剧 identifies the experience still missing, and 下次 gives the plan."
+      },
+      {
+        "section": "READING",
+        "sourceLessonSlug": "holidays-are-coming",
+        "questionText": "小安说：“要是姐姐能回家，我们就在家一起过节。要是她不能回来，我就坐火车去看她。”今天姐姐说她买到回家的票了。\n按原来的打算，小安会在哪里过节？",
+        "pinyin": "xiǎo ān shuō：“yào shi jiě jie néng huí jiā， wǒ men jiù zài jiā yì qǐ guò jié。 yào shi tā bù néng huí lái， wǒ jiù zuò huǒ chē qù kàn tā。” jīn tiān jiě jie shuō tā mǎi dào huí jiā de piào le。\nàn yuán lái de dǎ suàn， xiǎo ān huì zài nǎ lǐ guò jié？",
+        "englishTranslation": "Under the original plan, where will An spend the holiday now?",
+        "optionA": "在火车上",
+        "optionB": "在学校里",
+        "optionC": "在机场",
+        "optionD": "在家里",
+        "optionPinyin": [
+          "zài huǒ chē shàng",
+          "zài xué xiào lǐ",
+          "zài jī chǎng",
+          "zài jiā lǐ"
+        ],
+        "correctAnswer": "D",
+        "explanation": "The sister has a ticket home, so the first condition applies: 我们就在家一起过节. The train trip was only the alternative."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "the-great-wall",
+        "questionText": "在博物馆里，___带我们参观了三个展厅，还介绍了这里的历史。",
+        "pinyin": "zài bó wù guǎn lǐ， ___ dài wǒ men cān guān le sān gè zhǎn tīng， hái jiè shào le zhè lǐ de lì shǐ。",
+        "englishTranslation": "Who leads the group and explains the museum’s history?",
+        "optionA": "导游",
+        "optionB": "风景",
+        "optionC": "文化",
+        "optionD": "长城",
+        "optionPinyin": [
+          "dǎo yóu",
+          "fēng jǐng",
+          "wén huà",
+          "cháng chéng"
+        ],
+        "correctAnswer": "A",
+        "explanation": "A 导游 is a guide who takes visitors around and introduces what they see. 历史 is the topic being explained."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "right-in-the-middle",
+        "questionText": "上课时，我把老师讲的生词都写在本子上。下课后，我就看这些___复习。",
+        "pinyin": "shàng kè shí， wǒ bǎ lǎo shī jiǎng de shēng cí dōu xiě zài běn zi shàng。 xià kè hòu， wǒ jiù kàn zhè xiē ___ fù xí。",
+        "englishTranslation": "What does the learner read to review what the teacher explained?",
+        "optionA": "字幕",
+        "optionB": "比赛",
+        "optionC": "笔记",
+        "optionD": "节目",
+        "optionPinyin": [
+          "zì mù",
+          "bǐ sài",
+          "bǐ jì",
+          "jié mù"
+        ],
+        "correctAnswer": "C",
+        "explanation": "笔记 are notes made while listening or studying. 字幕 are captions shown on a screen, not words copied into a notebook."
+      },
+      {
+        "section": "VOCABULARY",
+        "sourceLessonSlug": "a-great-evening",
+        "questionText": "表演结束了，大家都在鼓掌。台上的同学听到___，笑了起来。",
+        "pinyin": "biǎo yǎn jié shù le， dà jiā dōu zài gǔ zhǎng。 tái shàng de tóng xué tīng dào ___， xiào le qǐ lái。",
+        "englishTranslation": "What sound does the student hear after the performance?",
+        "optionA": "歌声",
+        "optionB": "掌声",
+        "optionC": "电话",
+        "optionD": "音乐",
+        "optionPinyin": [
+          "gē shēng",
+          "zhǎng shēng",
+          "diàn huà",
+          "yīn yuè"
+        ],
+        "correctAnswer": "B",
+        "explanation": "鼓掌 is the action of clapping. 掌声 is the sound of that applause, which the student can hear from the stage."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "right-in-the-middle",
+        "questionText": "比赛开始了。小刚一边看比赛，___给朋友发消息。",
+        "pinyin": "bǐ sài kāi shǐ le。 xiǎo gāng yì biān kàn bǐ sài， ___ gěi péng you fā xiāo xi。",
+        "englishTranslation": "Complete the pattern for two actions taking place at the same time.",
+        "optionA": "一边",
+        "optionB": "以后",
+        "optionC": "以前",
+        "optionD": "为了",
+        "optionPinyin": [
+          "yì biān",
+          "yǐ hòu",
+          "yǐ qián",
+          "wèi le"
+        ],
+        "correctAnswer": "A",
+        "explanation": "一边…一边… pairs two actions in progress. 小刚 watches the match and messages a friend at the same time."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "a-great-evening",
+        "questionText": "今天的主持人说话说___很清楚，大家都听懂了。",
+        "pinyin": "jīn tiān de zhǔ chí rén shuō huà shuō ___ hěn qīng chu， dà jiā dōu tīng dǒng le。",
+        "englishTranslation": "Connect the repeated verb to a description of how the host spoke.",
+        "optionA": "的",
+        "optionB": "地",
+        "optionC": "得",
+        "optionD": "过",
+        "optionPinyin": [
+          "de",
+          "de",
+          "de",
+          "guo"
+        ],
+        "correctAnswer": "C",
+        "explanation": "In 说话说得很清楚, 说 is repeated after its object and 得 introduces how clearly the host spoke."
+      },
+      {
+        "section": "GRAMMAR",
+        "sourceLessonSlug": "looking-back",
+        "questionText": "我现在在银行工作，以前在小学当___两年老师。",
+        "pinyin": "wǒ xiàn zài zài yín háng gōng zuò， yǐ qián zài xiǎo xué dāng ___ liǎng nián lǎo shī。",
+        "englishTranslation": "Mark teaching as a past experience rather than the speaker’s present job.",
+        "optionA": "着",
+        "optionB": "得",
+        "optionC": "地",
+        "optionD": "过",
+        "optionPinyin": [
+          "zhe",
+          "de",
+          "de",
+          "guo"
+        ],
+        "correctAnswer": "D",
+        "explanation": "当过两年老师 presents two years of teaching as a past experience. 现在在银行工作 tells us that the speaker has a different job now."
+      }
+    ]
+  }
+]

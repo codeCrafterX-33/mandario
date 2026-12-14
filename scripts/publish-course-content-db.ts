@@ -5,6 +5,7 @@
  * Usage:
  *   npm run course:publish-db
  *   npm run course:publish-db -- --new-checkpoints-only --track=hsk-4
+ *   npm run course:publish-db -- --new-checkpoints-only --track=elementary-1
  */
 
 import { config } from 'dotenv';
@@ -180,9 +181,9 @@ async function syncVocabulary() {
 
 async function main() {
   if (process.argv.includes('--new-checkpoints-only')) {
-    if (!requestedTrack || !['hsk-4', 'hsk-5', 'hsk-6'].includes(requestedTrack) ||
+    if (!requestedTrack || !['elementary-1', 'hsk-4', 'hsk-5', 'hsk-6'].includes(requestedTrack) ||
         process.argv.slice(2).length !== 2) {
-      throw new Error('--new-checkpoints-only requires exactly one --track=hsk-4, --track=hsk-5 or --track=hsk-6');
+      throw new Error('--new-checkpoints-only requires exactly one --track=elementary-1, --track=hsk-4, --track=hsk-5 or --track=hsk-6');
     }
     const inserted = await syncUnitCheckpoints(prismadb, requestedTrack, 'insert-missing');
     console.log(JSON.stringify({ ok: true, requestedTrack, inserted }));

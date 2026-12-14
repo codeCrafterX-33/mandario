@@ -1,6 +1,7 @@
 import { HskNovuExperience } from "@/components/hsk/HskNovuExperience";
 import { isDatabaseConfigured } from "@/lib/env-flags";
 import { previewCategories } from "@/lib/preview-data";
+import { elementaryCategory } from "@/lib/unit-checkpoints";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
@@ -18,6 +19,7 @@ export default async function HskExamsPage({
       : undefined;
   const categories = isDatabaseConfigured()
     ? await prismadb.examCategory.findMany({
+        where: { slug: { not: elementaryCategory.slug } },
         orderBy: [{ hskLevel: "asc" }, { name: "asc" }],
         include: {
           exams: {

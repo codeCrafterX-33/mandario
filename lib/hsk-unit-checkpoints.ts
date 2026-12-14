@@ -4,6 +4,7 @@ import hsk4CheckpointData from "@/content/course/hsk-4/unit-checkpoints.json";
 import hsk5CheckpointData from "@/content/course/hsk-5/unit-checkpoints.json";
 import hsk6CheckpointData from "@/content/course/hsk-6/unit-checkpoints.json";
 import { AnswerOption, ExamType, QuestionSection } from "@/generated/prisma/enums";
+import type { CourseTrackId } from "./chinese-course-types";
 import { resolveCourseAudioUrl } from "./course-audio";
 import type { QuestionPresentation } from "./hsk-paper";
 
@@ -42,11 +43,11 @@ export type HskUnitCheckpoint = {
   questions: HskUnitCheckpointQuestion[];
 };
 
-type RawCheckpointQuestion = Omit<HskUnitCheckpointQuestion, "audioUrl" | "presentation">;
+export type RawCheckpointQuestion = Omit<HskUnitCheckpointQuestion, "audioUrl" | "presentation">;
 
-function withResolvedAudio(
+export function withResolvedAudio(
   questions: RawCheckpointQuestion[],
-  trackId: `hsk-${HskUnitCheckpoint["hskLevel"]}` = "hsk-1",
+  trackId: CourseTrackId = "hsk-1",
 ): HskUnitCheckpointQuestion[] {
   return questions.map((q, idx) => ({
     ...q,

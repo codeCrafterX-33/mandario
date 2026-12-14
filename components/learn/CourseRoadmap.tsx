@@ -58,8 +58,11 @@ export function CourseRoadmap({
   syllabusHeading?: string;
 }) {
   const totalUnitLessons = units.reduce((sum, u) => sum + u.lessons.length, 0);
+  // Elementary normally groups two units per phase. A checkpoint review link
+  // should open exactly its five lessons, not the default first ten.
+  const useUnitFilters = trackId !== "elementary-1" || units.some(unit => unit.number === initialUnit);
   const phaseFilters: PhaseFilter[] =
-    trackId !== "elementary-1"
+    useUnitFilters
       ? [
           ...units.map((u) => {
             const first = u.lessons[0]?.number;
@@ -212,7 +215,7 @@ export function CourseRoadmap({
     ? Number.parseInt(trackId.slice(4), 10)
     : null;
   const vocabHref = `/vocabulary?track=${trackId}`;
-  const quizzesHref = hskLevel ? `/quizzes?level=${hskLevel}` : "/quizzes";
+  const quizzesHref = hskLevel ? `/quizzes?level=${hskLevel}` : "/quizzes?track=elementary-1";
   const mockExamsHref = hskLevel ? `/hsk-exams?level=${hskLevel}` : "/hsk-exams";
 
   return (
@@ -283,7 +286,7 @@ export function CourseRoadmap({
           <p className="learn-eyebrow">{syllabusEyebrow}</p>
           <h2>{syllabusHeading}</h2>
         </div>
-        <div className="learn-phase-tabs" role="tablist" aria-label="Filter syllabus by phase">
+        <div className="learn-phase-tabs" role="tablist" aria-label={useUnitFilters ? "Filter syllabus by unit" : "Filter syllabus by phase"}>
           {phaseFilters.map((filter) => (
             <button
               key={filter.id}

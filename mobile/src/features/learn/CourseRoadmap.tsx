@@ -41,8 +41,9 @@ export function CourseStudyTools({ page, track, resumeSlug, courseAction, onLess
     },
     {
       scope: "COMPANION · DRILLS", title: "Practice Quizzes",
-      description: "Quick listening, reading, and tone checks between chapters.", cta: "Take a quiz →",
-      href: level ? { pathname: "/quizzes", params: { level } } : "/quizzes",
+      description: level ? "Quick listening, reading, and tone checks between chapters."
+        : "Review the lessons in each unit and take its checkpoint.", cta: "Take a quiz →",
+      href: level ? { pathname: "/quizzes", params: { level } } : { pathname: "/quizzes", params: { track } },
     },
     {
       scope: "YOUR PATH · HSK 1–6", title: "HSK Mock Exams",
@@ -153,7 +154,14 @@ function UnitCard({ unit, onLesson, track, wide }: { unit: Unit; onLesson: PickL
 export function CourseSyllabus({ page, track, initialUnit, onLesson }: {
   page: CoursePage; track: LessonTrack; initialUnit?: string; onLesson: PickLesson;
 }) {
-  const { filters } = page;
+  // The textbook normally groups pairs of units by phase. A workbook link
+  // must open the requested five lessons, not the earlier half of the phase.
+  const all = page.filters[page.filters.length - 1];
+  const splitPhase = page.elementary && page.filters.some(f => f.key !== 0 &&
+    f.units.length > 1 && f.units.some(u => String(u.number) === initialUnit));
+  const filters = splitPhase ? [...all.units.map(unit => ({
+    key: unit.number, units: [unit], label: `Unit ${unit.number} · L${unit.first}–${unit.last}`,
+  })), all] : page.filters;
   const { width, fontScale = 1 } = useWindowDimensions();
   const wide = width > 650 && fontScale <= 1.2;
   const [selected, setSelected] = useState(() =>
@@ -165,7 +173,9 @@ export function CourseSyllabus({ page, track, initialUnit, onLesson }: {
       <View>
         <Text style={s.eyebrow}>{page.eyebrow}</Text>
         <Text style={s.heading} accessibilityRole="header">{page.heading}</Text>
-        <View style={s.filters} accessibilityRole="tablist" accessibilityLabel="Filter syllabus by phase">
+        <View style={s.filters} accessibilityRole="tablist" accessibilityLabel={
+          page.elementary && !splitPhase ? "Filter syllabus by phase" : "Filter syllabus by unit"
+        }>
           {filters.map(f => (
             <Pressable key={f.key} accessibilityRole="tab" accessibilityState={{ selected: f === current }}
               onPress={() => setSelected(f.key)} style={[s.filter, f === current && s.chosen]}>

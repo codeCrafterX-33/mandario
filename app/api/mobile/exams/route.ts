@@ -8,6 +8,7 @@ import {
   mobileJson,
 } from "@/lib/mobile-api";
 import { previewCategories } from "@/lib/preview-data";
+import { elementaryCategory } from "@/lib/unit-checkpoints";
 import { prismadb } from "@/lib/prismadb";
 
 export const runtime = "nodejs";
@@ -31,6 +32,7 @@ export async function GET() {
 
     const [categories, attempts] = await Promise.all([
       prismadb.examCategory.findMany({
+        where: { slug: { not: elementaryCategory.slug } },
         orderBy: [{ hskLevel: "asc" }, { name: "asc" }],
         include: {
           exams: {

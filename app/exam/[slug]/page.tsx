@@ -4,7 +4,7 @@ import { auth } from "@clerk/nextjs/server";
 import { ArrowRight, Clock, Layers, ShieldCheck } from "lucide-react";
 import { ExamType } from "@/generated/prisma/enums";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
-import { findHskUnitCheckpointBySlug } from "@/lib/hsk-unit-checkpoints";
+import { checkpointReviewHref, findUnitCheckpointBySlug } from "@/lib/unit-checkpoints";
 import { isDatabaseConfigured } from "@/lib/env-flags";
 import { previewCheckpointExam } from "@/lib/preview-data";
 import { prismadb } from "@/lib/prismadb";
@@ -19,7 +19,7 @@ export default async function ExamDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const checkpoint = findHskUnitCheckpointBySlug(slug);
+  const checkpoint = findUnitCheckpointBySlug(slug);
   const preview = checkpoint && !isDatabaseConfigured() ? previewCheckpointExam(checkpoint) : null;
   const exam = preview ?? await prismadb.exam.findUnique({
     where: { slug },
@@ -45,8 +45,9 @@ export default async function ExamDetailPage({
 
   const isCheckpoint = Boolean(checkpoint);
   const isQuiz = exam.examType !== ExamType.HSK_MOCK;
+  const quizTrack = checkpoint?.hskLevel === null ? "elementary-1" : "hsk";
   const backHref = isQuiz
-    ? "/quizzes"
+    ? `/quizzes?track=${quizTrack}`
     : exam.hskLevel
       ? `/hsk-exams/level-${exam.hskLevel}`
       : `/hsk-exams/${exam.category.slug}`;
@@ -117,7 +118,7 @@ export default async function ExamDetailPage({
                 <p className="text-sm text-gray-300">Preview only. Timed checkpoints require a connected account.</p>
                 <Link
                   className="inline-flex items-center gap-2 rounded-full bg-jade-600 px-7 py-3.5 text-base font-bold text-white transition hover:bg-jade-700"
-                  href={`/learn?track=hsk-${checkpoint.hskLevel}&unit=${checkpoint.unitNumber}#syllabus`}
+                  href={checkpointReviewHref(checkpoint)}
                   prefetch={false}
                 >
                   Review lessons <ArrowRight size={18} />

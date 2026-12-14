@@ -8,6 +8,7 @@ import { ResultsSummary } from "@/components/results/ResultsSummary";
 import { ReviewPanel } from "@/components/results/ReviewPanel";
 import { canRetryQuestion } from "@/lib/exam-review-practice";
 import { examPracticeAction } from "@/lib/exam-practice";
+import { checkpointReviewHref, findUnitCheckpointBySlug } from "@/lib/unit-checkpoints";
 import { getAttemptAnswers } from "@/lib/exam-attempt";
 import { resolveAttemptQuestions } from "@/lib/exam-question-snapshot";
 import { storedQuestionSelect } from "@/lib/exam-questions";
@@ -68,6 +69,8 @@ export default async function ExamResultsPage({
     attempt.exam.questions,
   );
   const review = scoreExamAttempt(questions, getAttemptAnswers(attempt.answers));
+  const checkpoint = findUnitCheckpointBySlug(attempt.exam.slug);
+  const elementary = checkpoint?.hskLevel === null ? checkpoint : null;
   const nextPractice = examPracticeAction(attempt.exam.hskLevel, review.questions);
   const percentage = Number(attempt.score);
   const practicePoints = listeningReadingPracticePoints(attempt.exam.slug, review);
@@ -80,8 +83,8 @@ export default async function ExamResultsPage({
   return (
     <main className="results-page min-h-screen px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
       <div className="mx-auto max-w-6xl">
-        <Link className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700" href="/hsk-exams" prefetch={false}>
-          ← Back to HSK Exams
+        <Link className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700" href={elementary ? "/quizzes?track=elementary-1" : "/hsk-exams"} prefetch={false}>
+          ← Back to {elementary ? "Elementary quizzes" : "HSK Exams"}
         </Link>
 
         <header className="mt-6">
@@ -124,6 +127,7 @@ export default async function ExamResultsPage({
         )}
 
         <nav aria-label="Exam follow-up" className="mt-6 flex flex-wrap items-center gap-4 text-sm font-bold">
+          {elementary && <Link className="inline-flex min-h-11 items-center underline" href={checkpointReviewHref(elementary)} prefetch={false}>Review Unit {elementary.unitNumber} lessons</Link>}
           {review.questions.some(q => canRetryQuestion(q, attempt.reviewQuestionIds)) && <Link className="inline-flex min-h-11 items-center rounded-full bg-emerald-900 px-5 text-white" prefetch={false} href={`/profile/review/retry?attempt=${attempt.id}`}>Retry my mistakes</Link>}
           {attempt.exam.hskLevel && <Link className="inline-flex min-h-11 items-center underline" href={`/profile/progress?level=${attempt.exam.hskLevel}#hsk-readiness`}>HSK readiness by skill</Link>}
         </nav>

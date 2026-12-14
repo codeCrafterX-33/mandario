@@ -501,3 +501,35 @@ test("Review lessons for HSK 6 Unit 10 opens the correct shelf and filters the s
   await ui.press(/^START LESSON 37/);
   assert.deepEqual(ui.routes, [{ pathname: "/learn/[slug]", params: { slug: lessons[36].slug, from: "books" } }]);
 });
+
+test("Elementary workbook review isolates Unit 6 on the shelf and syllabus without updating lesson progress", async t => {
+  const { default: { units } } = await import("../../content/course/elementary-1/manifest.json", { with: { type: "json" } });
+  const lessons = units.flatMap(u => u.lessons.map(item => ({
+    ...item, unitNumber: u.number, color: u.color, minutes: 25, wordCount: 16, stepCount: 9,
+  })));
+  const courses = { tracks: [{ ...tracks[0], units, lessons }], progress: {} };
+  const action = { title: lessons[0].title, action: "Continue lesson", href: "/learn/" + lessons[0].slug };
+  const overview = { authenticated: true, lastLessonSlug: lessons[0].slug, nextAction: action, courseAction: action };
+  const destination = courseRoutes.courseLibraryDestination("elementary-1", "6");
+  assert.deepEqual(destination, { pathname: "/learn/books", params: { track: "elementary-1", unit: "6" } });
+  const ui = await library(t, "learn/books", { params: destination.params, courses, overview });
+  assert.equal(ui.button(/^UNIT 6 · L26–30$/).accessibilityState.selected, true);
+  assert.ok(ui.button(/^Preview Holidays are coming$/)?.accessible);
+  assert.equal(ui.button(/^Unit 6 · L26–30$/).accessibilityState.selected, true);
+  assert.deepEqual(ui.all("button").flatMap(b => {
+    const match = /^Lesson (\d+): /.exec(b.accessibilityLabel);
+    return match ? [Number(match[1])] : [];
+  }), [26, 27, 28, 29, 30]);
+  assert.deepEqual(ui.requests.sort(), ["/api/mobile/bootstrap?track=elementary-1", "/api/mobile/courses"]);
+  assert.deepEqual(ui.routes, []);
+  await ui.press(/^Unit 1 · L1–5$/);
+  assert.ok(ui.button(/^Lesson 1: /) && !ui.button(/^Lesson 6: /));
+  await ui.press(/^All 30 Lessons$/);
+  assert.ok(ui.button(/^Lesson 1: /) && ui.button(/^Lesson 30: /));
+
+  const plain = await library(t, "learn/books", { params: { track: "elementary-1" }, courses, overview });
+  assert.equal(plain.button(/^Phase 1 · L1–10$/).accessibilityState.selected, true);
+  assert.ok(plain.button(/^Lesson 1: /) && plain.button(/^Lesson 10: /) && !plain.button(/^Lesson 11: /));
+  await plain.press(/^Practice Quizzes$/);
+  assert.deepEqual(plain.routes, [{ pathname: "/quizzes", params: { track: "elementary-1" } }]);
+});

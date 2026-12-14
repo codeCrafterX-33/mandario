@@ -42,7 +42,9 @@ test("tools keep navigation while waiting, then show real results, not placehold
 test("a failed fetch removes the skeleton and a retry restores the quiz catalog", async t => {
   const request = Promise.withResolvers();
   let first = true;
-  const ui = await mount(t, "quizzes/index", () => first ? request.promise : { checkpoints: [], skillDrills: [] });
+  const ui = await mount(t, "quizzes/index", () => first ? request.promise : { checkpoints: [], skillDrills: [] }, {
+    "expo-router": { useLocalSearchParams: () => ({ track: "hsk" }), useRouter: () => ({}) },
+  });
   assert.deepEqual(ui.busyLabels(), ["Loading quizzes"]);
   await act(async () => request.reject(new Error("offline")));
   assert.deepEqual(ui.busyLabels(), []);

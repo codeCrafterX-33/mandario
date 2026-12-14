@@ -109,6 +109,7 @@ test("DB-backed web and mobile catalogs order units numerically, preserve drills
   const mocks = dbMock({ exam: { findMany: async () => quizzes } });
   const { QuizzesDesk } = await esmock.strict(resolve("components/quizzes/QuizzesDesk.tsx"), {
     [resolve("components/quizzes/quizzes-desk.css")]: {},
+    "next/image": { default: (props: React.ImgHTMLAttributes<HTMLImageElement>) => React.createElement("img", props) },
   });
   const { default: page } = await esmock.strict(resolve("app/quizzes/page.tsx"), {
     ...mocks, [resolve("components/quizzes/QuizzesDesk.tsx")]: { QuizzesDesk },
@@ -126,6 +127,11 @@ test("DB-backed web and mobile catalogs order units numerically, preserve drills
   assert.deepEqual(api.checkpoints.map((cp: { slug: string }) => cp.slug), hskUnitCheckpoints.map(cp => cp.slug));
   assert.deepEqual([...html.matchAll(/HSK 6 · Unit (\d+)/g)].map(match => Number(match[1])), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
   assert.match(html, /六级/);
+  assert.match(html, /aria-label="HSK 6, 10 checkpoints" aria-selected="true"/);
+  assert.match(html, /Comprehension &amp; summary/);
+  assert.match(html, /Lessons 37–40/);
+  assert.ok(html.includes('href="#skill-drills"'));
+  for (const drill of api.skillDrills) assert.ok(html.includes(`href="/exam/${drill.slug}"`));
   assert.ok(html.includes(`href="/exam/${slug}"`));
   assert.ok(html.includes('href="/learn?track=hsk-6&amp;unit=10#syllabus"'));
   assert.doesNotMatch(JSON.stringify(api), /"questions"|sourceLessonSlug|audioText|correctAnswer|explanation/);

@@ -4,7 +4,7 @@ import path from "node:path";
 import esmock from "esmock";
 
 const unitCounts = {
-  "hsk-1": 3, "hsk-2": 3, "hsk-3": 3, "hsk-4": 5, "hsk-5": 9, "hsk-6": 10, "elementary-1": 0,
+  "hsk-1": 3, "hsk-2": 3, "hsk-3": 3, "hsk-4": 5, "hsk-5": 9, "hsk-6": 10, "elementary-1": 6,
 };
 for (const [track, unitCount] of Object.entries(unitCounts)) {
 test(`${track} publishing reads and mutates only the requested track`, async () => {
@@ -107,7 +107,8 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
     assert.deepEqual(audioTracks, [track]);
     assert.deepEqual(cleanupTracks, [track]);
     assert.deepEqual(vocabArchiveTracks, [track]);
-    const category = ["hsk-5", "hsk-6"].includes(track) ? "hsk-5-6"
+    const category = track === "elementary-1" ? "elementary-comprehensive-i"
+      : ["hsk-5", "hsk-6"].includes(track) ? "hsk-5-6"
       : ["hsk-3", "hsk-4"].includes(track) ? "hsk-3-4" : "hsk-1-2";
     assert.deepEqual(categorySlugs, unitCount ? [category] : []);
     assert.deepEqual(syncedCheckpointSlugs, Array.from({ length: unitCount }, (_, i) => `${track}-unit-${i + 1}-checkpoint`));
@@ -121,12 +122,13 @@ test(`${track} publishing reads and mutates only the requested track`, async () 
 
 }
 
-test("new-checkpoints-only bypasses all course syncs, never rewrites an existing quiz, and uses nested inserts", async () => {
+for (const [track, category] of [["hsk-6", "hsk-5-6"], ["elementary-1", "elementary-comprehensive-i"]] as const) {
+test(`${track} new-checkpoints-only bypasses all course syncs, never rewrites an existing quiz, and uses nested inserts`, async () => {
   const originalArgv = process.argv;
-  const db = new Set(["hsk-6-unit-4-checkpoint"]);
+  const db = new Set([`${track}-unit-4-checkpoint`]);
   const inserted: string[] = [];
   try {
-    process.argv = [originalArgv[0], "publish-course-content-db.ts", "--new-checkpoints-only", "--track=hsk-6"];
+    process.argv = [originalArgv[0], "publish-course-content-db.ts", "--new-checkpoints-only", `--track=${track}`];
     const done = Promise.withResolvers<void>();
     await esmock.strict(path.resolve("scripts/publish-course-content-db.ts"), {
       dotenv: { config: () => ({}) },
@@ -136,7 +138,7 @@ test("new-checkpoints-only bypasses all course syncs, never rewrites an existing
           findUnique: async ({ where }: { where: { slug: string } }) => db.has(where.slug) ? { id: "existing" } : null,
           create: async ({ data }: { data: { slug: string; category: { connectOrCreate: { where: { slug: string } } }; questions: { create: { id: string }[] } } }) => {
             assert.ok(!db.has(data.slug));
-            assert.equal(data.category.connectOrCreate.where.slug, "hsk-5-6");
+            assert.equal(data.category.connectOrCreate.where.slug, category);
             assert.equal(data.questions.create.length, 12);
             assert.equal(data.questions.create[0].id, `${data.slug}:q01`);
             assert.equal(data.questions.create[11].id, `${data.slug}:q12`);
@@ -149,8 +151,10 @@ test("new-checkpoints-only bypasses all course syncs, never rewrites an existing
       } },
     });
     await done.promise;
-    assert.deepEqual(inserted, [1, 2, 3, 5, 6, 7, 8, 9, 10].map(unit => `hsk-6-unit-${unit}-checkpoint`));
+    assert.deepEqual(inserted, Array.from({ length: unitCounts[track] }, (_, i) => i + 1)
+      .filter(unit => unit !== 4).map(unit => `${track}-unit-${unit}-checkpoint`));
   } finally {
     process.argv = originalArgv;
   }
 });
+}

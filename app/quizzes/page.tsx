@@ -4,20 +4,25 @@ import { quizCatalog } from "@/lib/quiz-catalog";
 import { previewQuizzes } from "@/lib/preview-data";
 import { prismadb } from "@/lib/prismadb";
 import { QuizzesDesk } from "@/components/quizzes/QuizzesDesk";
+import elementary from "@/content/course/elementary-1/manifest.json";
 
 export const dynamic = "force-dynamic";
+
+// A course unit can be reviewed before its quiz is published. Only the public
+// unit index crosses the server boundary, never the lessons or question bank.
+const elementaryUnits = elementary.units.map(({ number, title, subtitle, lessons }) => ({
+  unitNumber: number,
+  title,
+  description: subtitle,
+  lessonRange: `Lessons ${lessons[0].number}–${lessons[lessons.length - 1].number}`,
+}));
 
 export default async function QuizzesPage({
   searchParams,
 }: {
-  searchParams: Promise<{ level?: string }>;
+  searchParams: Promise<{ level?: string; track?: string }>;
 }) {
-  const { level: requestedLevel } = await searchParams;
-  const parsedLevel = requestedLevel ? Number.parseInt(requestedLevel, 10) : Number.NaN;
-  const initialLevel =
-    Number.isInteger(parsedLevel) && parsedLevel >= 1 && parsedLevel <= 6
-      ? parsedLevel
-      : undefined;
+  const { level, track } = await searchParams;
   const quizzes = isDatabaseConfigured()
     ? await prismadb.exam.findMany({
         where: {
@@ -30,5 +35,12 @@ export default async function QuizzesPage({
       })
     : previewQuizzes;
 
-  return <QuizzesDesk {...quizCatalog(quizzes)} initialLevel={initialLevel} />;
+  return (
+    <QuizzesDesk
+      {...quizCatalog(quizzes)}
+      initialLevel={level ? Number(level) : undefined}
+      initialTrack={track}
+      elementaryUnits={elementaryUnits}
+    />
+  );
 }

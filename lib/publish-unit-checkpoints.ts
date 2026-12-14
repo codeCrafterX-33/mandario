@@ -1,11 +1,11 @@
 import { Prisma, type PrismaClient } from "../generated/prisma/client";
 import type { CourseTrackId } from "./chinese-course-types";
-import { getHskCheckpointCategory, hskUnitCheckpoints, type HskUnitCheckpoint } from "./hsk-unit-checkpoints";
+import { checkpointCategory, checkpointTrack, unitCheckpoints, type UnitCheckpoint } from "./unit-checkpoints";
 
 type CheckpointStore = Pick<PrismaClient, "examCategory" | "exam" | "question">;
 
 // Keep course provenance, raw scripts and authoring fields out of Question.
-function storedQuestions(checkpoint: HskUnitCheckpoint) {
+function storedQuestions(checkpoint: UnitCheckpoint) {
   return checkpoint.questions.map((q, index) => ({
     id: `${checkpoint.slug}:q${String(index + 1).padStart(2, "0")}`,
     section: q.section,
@@ -30,10 +30,10 @@ export async function syncUnitCheckpoints(
   requestedTrack: CourseTrackId | null,
   mode: "sync" | "insert-missing",
 ): Promise<number> {
-  const checkpoints = hskUnitCheckpoints.filter(cp => !requestedTrack || `hsk-${cp.hskLevel}` === requestedTrack);
+  const checkpoints = unitCheckpoints.filter(cp => !requestedTrack || checkpointTrack(cp) === requestedTrack);
   for (const cp of checkpoints) {
-    if (cp.categorySlug !== getHskCheckpointCategory(cp.hskLevel).slug) {
-      throw new Error(`Checkpoint category does not match its HSK level: ${cp.slug}`);
+    if (cp.categorySlug !== checkpointCategory(cp).slug) {
+      throw new Error(`Checkpoint category does not match its course: ${cp.slug}`);
     }
     if (cp.questions.length !== 12 || cp.questions.some(q => q.section === "LISTENING" && !q.audioUrl)) {
       throw new Error(`Incomplete checkpoint or missing listening audio: ${cp.slug}`);
@@ -43,7 +43,7 @@ export async function syncUnitCheckpoints(
   const categories = new Map<string, { id: string }>();
   let count = 0;
   for (const cp of checkpoints) {
-    const categoryData = getHskCheckpointCategory(cp.hskLevel);
+    const categoryData = checkpointCategory(cp);
     const fields = {
       title: cp.title,
       price: cp.price,

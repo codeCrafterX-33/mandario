@@ -1,6 +1,6 @@
 import { isDatabaseConfigured } from "@/lib/env-flags";
 import { parsePaperConfig } from "@/lib/hsk-paper";
-import { findHskUnitCheckpointBySlug } from "@/lib/hsk-unit-checkpoints";
+import { findUnitCheckpointBySlug } from "@/lib/unit-checkpoints";
 import { mobileExamSelect, mobileExamSummary } from "@/lib/mobile-exam-catalog";
 import {
   getOptionalMobileUserId,
@@ -34,7 +34,7 @@ export async function GET(
           });
         }
       }
-      const checkpoint = findHskUnitCheckpointBySlug(slug);
+      const checkpoint = findUnitCheckpointBySlug(slug);
       if (!checkpoint) return mobileJson({ error: "Exam not found." }, 404);
       return mobileJson({
         exam: { ...previewCheckpointExam(checkpoint), paper: null },

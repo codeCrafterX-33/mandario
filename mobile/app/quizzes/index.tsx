@@ -11,7 +11,9 @@ import { StudioHeader } from "@/components/StudioHeader";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
 import { FONTS, HEADER_TARGET, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
-type Checkpoint = MobileQuizzesResponse["checkpoints"][number];
+type HskCheckpoint = MobileQuizzesResponse["checkpoints"][number];
+type ElementaryCheckpoint = NonNullable<MobileQuizzesResponse["elementaryCheckpoints"]>[number];
+type Checkpoint = HskCheckpoint | ElementaryCheckpoint;
 type Drill = MobileQuizzesResponse["skillDrills"][number];
 
 // Short catalog titles for the published booklets. New quizzes use their API copy.
@@ -51,6 +53,69 @@ const booklets: Record<string, [string, string]> = {
   "hsk-6-unit-10-checkpoint": ["Comprehension & summary", "hsk-3/study"],
 };
 
+const courses = {
+  hsk: { title: "Mandario HSK 1–6", chinese: "实用汉语", art: "hsk-3/neighbors" },
+  "elementary-1": { title: "Elementary Comprehensive I", chinese: "发展汉语", art: "hsk-2/classroom" },
+} as const;
+type Course = keyof typeof courses;
+
+// Review stays available for these textbook units on pre-checkpoint servers.
+// These labels and ranges are checked against the public course manifest.
+// Never construct a quiz link or question count from this list.
+const textbook = [
+  { unitNumber: 1, title: "First Words & Sounds", lessonRange: "Lessons 1–5", art: "hsk-3/meeting" },
+  { unitNumber: 2, title: "City Life & Plans", lessonRange: "Lessons 6–10", art: "hsk-2/transit" },
+  { unitNumber: 3, title: "Campus & Daily Routines", lessonRange: "Lessons 11–15", art: "hsk-2/dining" },
+  { unitNumber: 4, title: "Stories & Results", lessonRange: "Lessons 16–20", art: "hsk-2/gifts" },
+  { unitNumber: 5, title: "Actions & Comparisons", lessonRange: "Lessons 21–25", art: "hsk-2/weather" },
+  { unitNumber: 6, title: "Experiences & Fluency", lessonRange: "Lessons 26–30", art: "hsk-3/journey" },
+];
+
+function countLabel(count: number, noun: string) {
+  return `${count} ${noun}${count === 1 ? "" : "s"}`;
+}
+
+function CourseChooser({ data }: { data?: MobileQuizzesResponse }) {
+  const router = useRouter();
+  const { width, fontScale = 1 } = useWindowDimensions();
+  const stacked = width / fontScale < 360;
+  const elementaryCount = data?.elementaryCheckpoints?.length ?? 0;
+  return (
+    <>
+      <Text accessibilityRole="header" style={styles.title}>Choose the course you’re studying.</Text>
+      {(["hsk", "elementary-1"] as const).map(track => {
+        const { title, art, chinese } = courses[track];
+        const summary = track === "hsk"
+          ? data && [countLabel(data.checkpoints.length, "checkpoint"),
+              countLabel(data.skillDrills.length, "skill drill")].join(" · ")
+          : data && (elementaryCount ? countLabel(elementaryCount, "checkpoint") : "Review lessons by unit");
+        return (
+          <Pressable
+            key={track}
+            accessibilityRole="link"
+            accessibilityLabel={`${title}. Open workbook`}
+            accessibilityHint={summary}
+            style={({ pressed }) => [styles.card, !stacked && styles.intro, pressed && styles.pressed]}
+            onPress={() => router.push({ pathname: "/quizzes", params: { track } })}
+          >
+            <Image accessible={false} style={styles.art} source={{ uri: assetUrl(`/images/mandario/course/${art}.webp`) }} />
+            <View style={[styles.courseCopy, !stacked && styles.copy]}>
+              <Text style={styles.unit}>{chinese}</Text>
+              <Text style={styles.title}>{title}</Text>
+              {summary ? <Text style={styles.meta}>{summary}</Text>
+                : <ScreenSkeleton variant="line" label="Loading quiz counts" decorative />}
+              <View style={styles.open}>
+                <Text style={styles.topicLabel}>Open workbook</Text>
+                <ArrowRight size={SPACING.lg} color={PAPER_THEME.jade[700]} />
+              </View>
+            </View>
+          </Pressable>
+        );
+      })}
+    </>
+  );
+}
+
 function QuizDetails({ quiz }: { quiz: Checkpoint | Drill }) {
   return (
     <View style={styles.details}>
@@ -68,37 +133,49 @@ function QuizDetails({ quiz }: { quiz: Checkpoint | Drill }) {
   );
 }
 
-function CheckpointCard({ quiz, showSubjects }: { quiz: Checkpoint; showSubjects: boolean }) {
+type WorkbookRow = {
+  title: string;
+  art?: string;
+  lessonRange: string;
+  unitNumber: number;
+  quiz?: Checkpoint;
+};
+
+function CheckpointCard({ row, showSubjects }: { row: WorkbookRow; showSubjects: boolean }) {
   const [expanded, setExpanded] = useState(false);
   const router = useRouter();
   const { width, fontScale = 1 } = useWindowDimensions();
   const compact = width / fontScale < 360;
-  const [title, art] = booklets[quiz.slug] ?? [quiz.title];
-  const unit = `HSK ${quiz.hskLevel} · Unit ${quiz.unitNumber}`;
-  const start = () => router.push(`/exam/${quiz.slug}` as never);
+  const { title, art, lessonRange, unitNumber, quiz } = row;
+  const level = quiz && "hskLevel" in quiz ? quiz.hskLevel : null;
+  const unit = `${level ? `HSK ${level}` : "Elementary I"} · Unit ${unitNumber}`;
+  const start = () => { if (quiz) router.push(`/exam/${quiz.slug}` as never); };
+  const intro = (
+    <>
+      <View style={styles.copy}>
+        <Text style={styles.unit}>{unit}</Text>
+        <Text style={styles.title}>{title}</Text>
+        <Text style={styles.meta}>{lessonRange}</Text>
+      </View>
+      {art && !compact && (
+        <Image accessible={false} style={styles.art} source={{ uri: assetUrl(`/images/mandario/course/${art}.webp`) }} />
+      )}
+    </>
+  );
 
   return (
     <View style={styles.card}>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={`${unit}, ${title}, ${quiz.lessonRange}. ${quiz.questionCount} questions, ${quiz.duration} minutes. Open checkpoint`}
-        style={({ pressed }) => [styles.intro, pressed && styles.pressed]}
-        onPress={start}
-      >
-        <View style={styles.copy}>
-          <Text style={styles.unit}>{unit}</Text>
-          <Text style={styles.title}>{title}</Text>
-          <Text style={styles.meta}>{quiz.lessonRange}</Text>
-        </View>
-        {art && !compact && (
-          <Image
-            accessible={false}
-            style={styles.art}
-            source={{ uri: assetUrl(`/images/mandario/course/${art}.webp`) }}
-          />
-        )}
-      </Pressable>
-      <View style={styles.summary}>
+      {quiz ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={`${unit}, ${title}, ${lessonRange}. ${quiz.questionCount} questions, ${quiz.duration} minutes. Open checkpoint`}
+          style={({ pressed }) => [styles.intro, pressed && styles.pressed]}
+          onPress={start}
+        >
+          {intro}
+        </Pressable>
+      ) : <View style={styles.intro}>{intro}</View>}
+      {quiz && <View style={styles.summary}>
         <QuizDetails quiz={quiz} />
         {!!quiz.description && (
           <Pressable
@@ -112,11 +189,11 @@ function CheckpointCard({ quiz, showSubjects }: { quiz: Checkpoint; showSubjects
             <ChevronDown size={SPACING.lg} color={PAPER_THEME.jade[700]} style={expanded && styles.up} />
           </Pressable>
         )}
-      </View>
-      {showSubjects && quiz.subjects.length > 0 && (
+      </View>}
+      {quiz && showSubjects && quiz.subjects.length > 0 && (
         <Text style={styles.meta}>{quiz.subjects.join(" · ")}</Text>
       )}
-      {expanded && <Text style={styles.description}>{quiz.description}</Text>}
+      {quiz && expanded && <Text style={styles.description}>{quiz.description}</Text>}
       <View style={[styles.actions, compact && styles.stacked]}>
         <Pressable
           accessibilityRole="button"
@@ -125,14 +202,14 @@ function CheckpointCard({ quiz, showSubjects }: { quiz: Checkpoint; showSubjects
           onPress={() =>
             router.push({
               pathname: "/(tabs)/learn",
-              params: { track: `hsk-${quiz.hskLevel}`, unit: String(quiz.unitNumber) },
+              params: { track: level ? `hsk-${level}` : "elementary-1", unit: String(unitNumber) },
             })
           }
         >
           <BookOpen size={SPACING.lg} color={PAPER_THEME.ink} />
           <Text style={styles.buttonText}>Review lessons</Text>
         </Pressable>
-        <Pressable
+        {quiz && <Pressable
           accessibilityRole="button"
           accessibilityLabel={`Start quiz for ${unit}`}
           style={({ pressed }) => [styles.button, styles.start, pressed && styles.pressed]}
@@ -140,15 +217,22 @@ function CheckpointCard({ quiz, showSubjects }: { quiz: Checkpoint; showSubjects
         >
           <Text style={[styles.buttonText, styles.white]}>Start quiz</Text>
           <ArrowRight size={SPACING.lg} color={PAPER_THEME.cardSolid} />
-        </Pressable>
+        </Pressable>}
       </View>
     </View>
   );
 }
 
 export default function QuizzesScreen() {
+  const { track, level } = useLocalSearchParams<{ track?: string; level?: string }>();
+  // Existing links from an HSK course open its level directly.
+  const course: Course | undefined = track === "elementary-1" ? track
+    : track === "hsk" || (typeof level === "string" && /^[1-6]$/.test(level)) ? "hsk" : undefined;
+  return <QuizCatalog key={`${course}:${level}`} course={course} level={level} />;
+}
+
+function QuizCatalog({ course, level }: { course?: Course; level?: string }) {
   const router = useRouter();
-  const { level } = useLocalSearchParams<{ level?: string }>();
   const [manualLevel, setManualLevel] = useState<number | null>();
   const [section, setSection] = useState<"Unit checkpoints" | "Skill drills">();
   const { data, isLoading, isError, refetch } = useQuery({
@@ -156,21 +240,29 @@ export default function QuizzesScreen() {
     queryFn: () => apiFetch<MobileQuizzesResponse>("/api/mobile/quizzes"),
   });
 
-  const levels = [...new Set(data?.checkpoints.map((cp) => cp.hskLevel))].sort((a, b) => a - b);
+  const hsk = course === "hsk";
+  const levels = hsk ? [...new Set(data?.checkpoints.map((cp) => cp.hskLevel))].sort((a, b) => a - b) : [];
   const requested = manualLevel === undefined ? Number(level) : manualLevel;
   const levelFilter = requested && levels.includes(requested) ? requested : null;
-  const checkpoints = (data?.checkpoints ?? []).filter(
-    (cp) => levelFilter === null || cp.hskLevel === levelFilter,
-  );
-  const drills = data?.skillDrills ?? [];
+  const drills = hsk ? data?.skillDrills ?? [] : [];
   const showDrills = drills.length > 0 && (!levels.length || section === "Skill drills");
-  const subjects = checkpoints[0]?.subjects.join(" · ");
-  const sharedSubjects = !!subjects && checkpoints.every((cp) => cp.subjects.join(" · ") === subjects);
+  const elementary = data?.elementaryCheckpoints ?? [];
+  const rows: WorkbookRow[] = hsk
+    ? (data?.checkpoints ?? []).filter(cp => levelFilter === null || cp.hskLevel === levelFilter).map(quiz => {
+        const [title, art] = booklets[quiz.slug] ?? [quiz.title];
+        return { quiz, title, art, unitNumber: quiz.unitNumber, lessonRange: quiz.lessonRange };
+      })
+    : textbook.map(unit => {
+        const quiz = elementary.find(cp => cp.unitNumber === unit.unitNumber);
+        return { ...unit, quiz, lessonRange: quiz?.lessonRange ?? unit.lessonRange };
+      });
+  const subjects = rows[0]?.quiz?.subjects.join(" · ");
+  const sharedSubjects = !!subjects && rows.every(row => row.quiz?.subjects.join(" · ") === subjects);
 
   return (
     <View style={styles.root}>
       <StatusBar style="dark" />
-      <StudioHeader title="Quizzes" />
+      <StudioHeader eyebrow={course && "Quizzes"} title={course ? courses[course].title : "Quizzes"} />
       {levels.length > 0 && drills.length > 0 && (
         <View style={styles.tabs} accessibilityRole="tablist">
           {(["Unit checkpoints", "Skill drills"] as const).map((label) => {
@@ -191,9 +283,11 @@ export default function QuizzesScreen() {
       )}
       <ScrollView key={showDrills ? "drills" : "units"} contentContainerStyle={styles.content}>
         {isError ? (
-          <Pressable accessibilityRole="button" style={styles.card} onPress={() => void refetch()}>
+          <Pressable accessibilityRole="button" style={({ pressed }) => [styles.card, pressed && styles.pressed]} onPress={() => void refetch()}>
             <Text style={styles.title}>Couldn’t load quizzes. Try again</Text>
           </Pressable>
+        ) : !course ? (
+          <CourseChooser data={data} />
         ) : isLoading ? (
           <ScreenSkeleton variant="cards" label="Loading quizzes" />
         ) : showDrills ? (
@@ -215,11 +309,11 @@ export default function QuizzesScreen() {
               </View>
             </Pressable>
           ))
-        ) : !checkpoints.length ? (
+        ) : !rows.length ? (
           <Text style={styles.meta}>No quizzes are available yet.</Text>
         ) : (
           <>
-            <View style={styles.filters}>
+            {hsk && <View style={styles.filters}>
               {[null, ...levels].map((lvl) => {
                 const active = lvl === levelFilter;
                 return (
@@ -240,10 +334,16 @@ export default function QuizzesScreen() {
                   </Pressable>
                 );
               })}
-            </View>
+            </View>}
+            {!hsk && elementary.length < rows.length && (
+              <Text style={styles.description}>
+                {elementary.length ? "Some checkpoints aren’t available yet." : "Elementary checkpoints aren’t available yet."}
+                {" "}You can still review the lessons in each unit.
+              </Text>
+            )}
             {sharedSubjects ? <Text style={styles.subjects}>{subjects}</Text> : null}
-            {checkpoints.map((cp) => (
-              <CheckpointCard key={cp.id} quiz={cp} showSubjects={!sharedSubjects} />
+            {rows.map(row => (
+              <CheckpointCard key={row.quiz?.id ?? row.unitNumber} row={row} showSubjects={!sharedSubjects} />
             ))}
           </>
         )}
@@ -301,6 +401,9 @@ const styles = StyleSheet.create({
   },
   intro: { flexDirection: "row", gap: SPACING.md, alignItems: "center" },
   copy: { flex: 1, gap: SPACING.xs },
+  courseCopy: { gap: SPACING.sm },
+  open: { flexDirection: "row", alignItems: "center", gap: SPACING.sm },
+
   art: { width: HEADER_TARGET * 2, aspectRatio: 1, borderRadius: RADII.md },
   unit: {
     fontFamily: FONTS.monoBold,
@@ -319,7 +422,7 @@ const styles = StyleSheet.create({
     minHeight: HEADER_TARGET,
   },
   topics: { flexDirection: "row", alignItems: "center", gap: SPACING.xs, minHeight: HEADER_TARGET },
-  topicLabel: { fontFamily: FONTS.outfitMedium, fontSize: 15, color: PAPER_THEME.jade[700] },
+  topicLabel: { flexShrink: 1, fontFamily: FONTS.outfitMedium, fontSize: 15, color: PAPER_THEME.jade[700] },
   up: { transform: [{ rotate: "180deg" }] },
   description: { fontFamily: FONTS.outfit, fontSize: 15, lineHeight: 22, color: PAPER_THEME.muted },
   details: { flexDirection: "row", flexWrap: "wrap", gap: SPACING.lg, flexShrink: 1 },

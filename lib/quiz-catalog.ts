@@ -1,5 +1,5 @@
 import type { ExamType } from "@/generated/prisma/enums";
-import { findHskUnitCheckpointBySlug } from "./hsk-unit-checkpoints";
+import { findUnitCheckpointBySlug } from "./unit-checkpoints";
 
 type ListedQuiz = {
   id: string;
@@ -16,13 +16,19 @@ type ListedQuiz = {
 // to either the web client component or the mobile catalog response.
 export function quizCatalog(quizzes: readonly ListedQuiz[]) {
   const checkpoints = [];
+  const elementaryCheckpoints = [];
   const skillDrills = [];
   for (const quiz of quizzes) {
     const { id, slug, title, duration, questionCount } = quiz;
-    const checkpoint = findHskUnitCheckpointBySlug(slug);
+    const checkpoint = findUnitCheckpointBySlug(slug);
     if (checkpoint) {
       const { description, hskLevel, unitNumber, lessonRange, subjects } = checkpoint;
-      checkpoints.push({ id, slug, title, duration, questionCount, description, hskLevel, unitNumber, lessonRange, subjects });
+      const summary = { id, slug, title, duration, questionCount, description, unitNumber, lessonRange, subjects };
+      if (hskLevel === null) {
+        elementaryCheckpoints.push({ ...summary, trackId: "elementary-1" as const });
+      } else {
+        checkpoints.push({ ...summary, hskLevel });
+      }
     } else {
       skillDrills.push({
         id, slug, title, duration, questionCount, examType: quiz.examType,
@@ -32,5 +38,6 @@ export function quizCatalog(quizzes: readonly ListedQuiz[]) {
   }
   // Database title order puts Unit 10 between 1 and 2. Preserve drill ordering.
   checkpoints.sort((a, b) => a.hskLevel - b.hskLevel || a.unitNumber - b.unitNumber);
-  return { checkpoints, skillDrills };
+  elementaryCheckpoints.sort((a, b) => a.unitNumber - b.unitNumber);
+  return { checkpoints, elementaryCheckpoints, skillDrills };
 }

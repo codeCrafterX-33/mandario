@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { HskNovuExperience } from "@/components/hsk/HskNovuExperience";
 import { isDatabaseConfigured } from "@/lib/env-flags";
 import { previewCategories } from "@/lib/preview-data";
+import { elementaryCategory } from "@/lib/unit-checkpoints";
 import { prismadb } from "@/lib/prismadb";
 
 export const dynamic = "force-dynamic";
@@ -13,6 +14,7 @@ export default async function HskCategoryPage({
   params: Promise<{ category: string }>;
 }) {
   const { category: slug } = await params;
+  if (slug === elementaryCategory.slug) notFound();
 
   const levelMatch = /^level-([1-6])$/.exec(slug);
   if (levelMatch) return <HskLevelPage level={Number(levelMatch[1])} />;
@@ -39,6 +41,7 @@ export default async function HskCategoryPage({
           },
         }),
         prismadb.examCategory.findMany({
+          where: { slug: { not: elementaryCategory.slug } },
           orderBy: [{ hskLevel: "asc" }, { name: "asc" }],
           select: {
             id: true,
