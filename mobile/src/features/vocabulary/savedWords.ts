@@ -1,8 +1,33 @@
-import type { QueryClient } from "@tanstack/react-query";
+import { useMutationState, type QueryClient } from "@tanstack/react-query";
+import { useMemo } from "react";
 import type { apiFetch } from "@/api/client";
 import type { MobileVocabularyResponse } from "@/api/types";
 
 type Word = MobileVocabularyResponse["savedWords"][number];
+export type BookmarkIntent = { word: Word; remove: boolean };
+export const bookmarkKey = ["studio-bookmark"] as const;
+
+// AccountQueries creates a separate client per user. The intent lives only for
+// the request, so a failed write never restores a stale snapshot over other edits.
+export function useStudioBookmarks(confirmed?: Word[]) {
+  const pending = useMutationState({
+    filters: { mutationKey: bookmarkKey, status: "pending" },
+    select: mutation => mutation.state.variables as BookmarkIntent,
+  });
+  return useMemo(() => {
+    const busy = new Set(pending.map(({ word }) => word.hanzi));
+    const words = !pending.length ? confirmed ?? [] : [
+      ...pending.filter(intent => !intent.remove).map(intent => intent.word).reverse(),
+      ...(confirmed ?? []).filter(word => !busy.has(word.hanzi)),
+    ];
+    return { words, busy };
+  }, [confirmed, pending]);
+}
+
+export function bookmarkInFlight(client: QueryClient, hanzi: string) {
+  return client.isMutating({ mutationKey: bookmarkKey, predicate: mutation =>
+    (mutation.state.variables as BookmarkIntent).word.hanzi === hanzi }) > 0;
+}
 
 export async function updateSavedWord(
   client: QueryClient,

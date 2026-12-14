@@ -5,6 +5,7 @@ declare module "expo-router" {
   export function useRouter(): {
     push: (href: Href) => void;
     replace: (href: Href) => void;
+    dismissTo: (href: Href) => void;
     back: () => void;
     canGoBack: () => boolean;
   };
@@ -14,6 +15,7 @@ declare module "expo-router" {
     Screen: React.FC<{ name: string; options?: Record<string, unknown> }>;
   };
   export const Tabs: React.FC<{
+    tabBar?: (props: import("@react-navigation/bottom-tabs").BottomTabBarProps) => React.ReactNode;
     screenOptions?: ((props: { route: { name: string } }) => Record<string, unknown>) | Record<string, unknown>;
     screenListeners?: Record<string, () => void>;
     children?: React.ReactNode;
@@ -47,7 +49,11 @@ declare module "@clerk/clerk-expo" {
   };
   export function useUser(): {
     user: {
+      id: string;
+      hasImage: boolean;
+      imageUrl: string;
       firstName?: string | null;
+      fullName?: string | null;
       lastName?: string | null;
       primaryEmailAddress?: { emailAddress: string } | null;
       update: (profile: { firstName?: string; lastName?: string }) => Promise<unknown>;
@@ -91,7 +97,10 @@ declare module "expo-image" {
   export const Image: React.FC<{
     source: string | number | { uri: string; headers?: Record<string, string> };
     style?: StyleProp<ImageStyle>;
+    cachePolicy?: "none" | "disk" | "memory" | "memory-disk";
+    testID?: string;
     accessible?: boolean;
+    onLoad?: () => void;
     contentPosition?: { left?: `${number}%`; top?: `${number}%` } | "center" | "top" | "bottom" | "left" | "right";
     contentFit?: "cover" | "contain" | "fill" | "none" | "scale-down";
     accessibilityLabel?: string;

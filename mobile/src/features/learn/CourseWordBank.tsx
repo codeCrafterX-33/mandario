@@ -11,7 +11,7 @@ import type { MobileVocabularyResponse } from "@/api/types";
 import { useMandarioAuth } from "@/auth/AuthProvider";
 import { LaoshiMessage } from "@/components/LaoshiMessage";
 import { useLessonPlayback } from "@/features/learn/useLessonPlayback";
-import { updateSavedWord } from "@/features/vocabulary/savedWords";
+import { updateSavedWord, useStudioBookmarks } from "@/features/vocabulary/savedWords";
 import { FONTS } from "@/theme/tokens";
 
 type Word = MobileVocabularyResponse["savedWords"][number];
@@ -124,7 +124,7 @@ function deckTransition(opening: boolean) {
 const grow = deckTransition(true);
 const shrink = deckTransition(false);
 
-function Deck({ words, trackId, onPageChange }: { words: Word[]; trackId: string; onPageChange?: () => void }) {
+function Deck({ words, pendingWords, trackId, onPageChange }: { words: Word[]; pendingWords: Set<string>; trackId: string; onPageChange?: () => void }) {
   const reduced = useReducedMotion();
   const { width, fontScale = 1 } = useWindowDimensions();
   const wide = width > 650 && fontScale <= 1.2;
@@ -231,7 +231,7 @@ function Deck({ words, trackId, onPageChange }: { words: Word[]; trackId: string
             <View style={wide ? s.grid : s.cards}>
               {visible.map(word => <FlipCard key={word.hanzi} wide={wide} word={word} flipped={flipped.has(word.hanzi)}
                 frontPinyin={frontPinyin} toggle={() => toggle(word)}
-                removing={removal.isPending} remove={() => remove(word)} />)}
+                removing={removal.isPending || pendingWords.has(word.hanzi)} remove={() => remove(word)} />)}
             </View>
             {pages > 1 && (
               <View style={s.between} accessibilityLabel="Word bank pages">
@@ -304,14 +304,15 @@ export function CourseWordBank({ trackId = "hsk-1", onPageChange }: Props) {
       return response;
     },
   });
-  const words = signedIn && !isError && data && !data.previewMode ? data.savedWords : undefined;
+  const { words: savedWords, busy: pendingWords } = useStudioBookmarks(data?.savedWords);
+  const words = signedIn && !isError && data && !data.previewMode ? savedWords : undefined;
   return (
     <View style={s.section}>
       {signedIn && <Pressable accessibilityRole="link" style={s.link} onPress={() => router.push(bankRoute)}>
         <Text style={s.linkText}>View all saved words →</Text>
       </Pressable>}
       <View style={[s.deck, words?.length === 0 && s.empty]}>
-        {words?.length ? <Deck key={userId} words={words} trackId={trackId} onPageChange={onPageChange} /> : (
+        {words?.length ? <Deck key={userId} words={words} pendingWords={pendingWords} trackId={trackId} onPageChange={onPageChange} /> : (
           <>
             <View>
               <Text style={s.eyebrow}>PERSONAL REVIEW DECK</Text>

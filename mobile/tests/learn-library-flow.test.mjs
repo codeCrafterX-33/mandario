@@ -248,9 +248,14 @@ test("Learn places both full-card practice actions after the books and keeps onl
 test("Level and course shelves keep both practice routes; only the course promotes Character Lab", async t => {
   for (const route of ["learn/levels", "learn/books"]) {
     const ui = await library(t, route, { params: { track: "hsk-2" } });
-    assert.doesNotMatch(ui.text(), /Open Listening Lab/);
+    if (route === "learn/levels") {
+      assert.match(ui.text(), /Train your ear with real-world Mandarin/);
+      assert.match(ui.text(), /Open Listening Lab →[\s\S]*Begin with HSK 1:/);
+      assert.ok(!ui.button(/^Listening$/));
+      assert.ok(ui.all("mascot").some(m => m.compact && m.mood === "tip"));
+    } else assert.doesNotMatch(ui.text(), /Open Listening Lab/);
     assert.equal(Boolean(ui.button(/Open Character Lab/)), route === "learn/books");
-    await ui.press(/^Listening$/);
+    await ui.press(route === "learn/levels" ? /HSK Listening Lab/ : /^Listening$/);
     await ui.press(route === "learn/levels" ? /^Character Lab$/ : /Open Character Lab/);
     assert.deepEqual(ui.routes, ["/learn/hsk/listening", route === "learn/levels"
       ? "/learn/characters" : { pathname: "/learn/characters", params: { level: "2" } }]);
@@ -417,6 +422,18 @@ test("An in-progress listening episode on the same track survives native navigat
   } });
   await ui.press(/Continue listening/i);
   assert.deepEqual(ui.routes, [{ pathname: "/learn/hsk/listening", params: { track: "hsk-2", episode: "6" } }]);
+});
+
+test("Elementary uses a short, wrappable CTA while keeping the course and progress in its spoken label", async t => {
+  const ui = await library(t, "(tabs)/learn", { width: 320 });
+  assert.match(ui.text(), /Open bookshelf →/);
+  assert.doesNotMatch(ui.text(), /Open Elementary Comprehensive I bookshelf/);
+  const cta = ui.all("text").find(node => node.children?.[0] === "Open bookshelf");
+  assert.equal(cta.numberOfLines, undefined);
+  assert.notEqual(cta.allowFontScaling, false);
+  assert.match(ui.text(), /Browse HSK 1–6 levels →/);
+  await ui.press(/^Open Elementary Comprehensive I bookshelf, 30 of 30 lessons ready$/);
+  assert.deepEqual(ui.routes, [{ pathname: "/learn/books", params: { track: "elementary-1", from: "library" } }]);
 });
 
 test("Cover turn navigates once at 550 ms, after a 500 ms hinge animation", async t => {

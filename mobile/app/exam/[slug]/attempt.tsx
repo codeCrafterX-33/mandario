@@ -4,6 +4,7 @@ import {
   Alert,
   AppState,
   Modal,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -11,6 +12,10 @@ import {
   TextInput,
   View,
 } from "react-native";
+import { useReducedMotion } from "react-native-reanimated";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { checkpointEnglish } from "@/features/exam/elementaryPromptEnglish";
+import { CheckpointHeader, CheckpointQuestion, CheckpointSkeleton, CheckpointTools, checkpointStyles, elementaryUnit, useCheckpointLayout } from "@/features/exam/ElementaryCheckpoint";
 import { StatusBar } from "expo-status-bar";
 import { useIsFocused } from "@react-navigation/native";
 import { createAudioPlayer, setAudioModeAsync } from "expo-audio";
@@ -28,6 +33,7 @@ import {
   storeLocalAttemptBackup,
 } from "@/features/exam/attemptRecovery";
 import { createAttemptSync, type AttemptDifference, type AttemptSheet, type WriteKind, type WriteResult } from "@/features/exam/attemptSync";
+import { ExamPainting } from "@/features/exam/GlowingExamCard";
 import { ExamQuestionContent, ExamOptionContent } from "@/features/exam/ExamQuestionContent";
 import { examMode, followPaper, paperSource, takePlayback, type PlaybackState } from "@/features/exam/timedPaper";
 import { FONTS, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
@@ -55,6 +61,13 @@ function ExamAttemptRoute() {
     ),
   });
   if (attemptId) return <ExamAttemptScreen key={`${userId}:${attemptId}:${generation}`} reload={reload} />;
+  const unit = elementaryUnit(slug);
+  if (unit && exam.isPending && userId) return <View style={styles.root}>
+    <StatusBar style="dark" />
+    <ExamPainting attempt />
+    <CheckpointHeader unit={unit} />
+    <CheckpointSkeleton />
+  </View>;
   if (exam.isPending && userId && slug) return <View style={styles.root}>
     <StudioHeader title="Exam paper" eyebrow="HSK SIMULATION" />
     <ScreenSkeleton variant="exam" label="Finding your exam" style={styles.content} />
@@ -66,7 +79,10 @@ function ExamAttemptRoute() {
 }
 
 function ExamAttemptScreen({ reload }: { reload: () => void }) {
-  const { attemptId } = useLocalSearchParams<{ attemptId: string }>();
+  const { slug, attemptId } = useLocalSearchParams<{ slug: string; attemptId: string }>();
+  const reduced = useReducedMotion();
+  const { large } = useCheckpointLayout();
+  const { bottom } = useSafeAreaInsets();
   const router = useRouter();
   const { userId, getToken } = useMandarioAuth();
   const { play, stop } = useMandarioAudio();
@@ -75,12 +91,14 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
   const [sheet, setSheet] = useState<AttemptSheet>({ selectedAnswers: {}, reviewQuestionIds: [], currentQuestionIndex: 0 });
   const { selectedAnswers: answers, reviewQuestionIds: reviewIds, currentQuestionIndex: currentIdx } = sheet;
   const [pinyinPreference, setShowPinyin] = useState(true);
+  const [showEnglish, setShowEnglish] = useState(false);
   const showPinyin = Boolean(data?.exam.allowPinyinToggle && pinyinPreference);
   const [navOpen, setNavOpen] = useState(false);
   const focused = useIsFocused();
   const [foreground, setForeground] = useState(AppState.currentState == null || AppState.currentState === "active");
   const [audioState, setAudioState] = useState<PlaybackState>("loading");
   const [audioRetry, setAudioRetry] = useState(0);
+  const handledRetry = useRef(0);
   const [submitting, setSubmitting] = useState(false);
   const [endedWithDraft, setEndedWithDraft] = useState(false);
   const [sectionNotice, setSectionNotice] = useState(false);
@@ -263,8 +281,13 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
     if (!data?.paper || !paperAudio) return;
     const { listeningSeconds } = data.paper;
     const elapsed = () => (serverTime() - Date.parse(data.startedAt)) / 1000;
-    let cancelled = false;
+    const retry = handledRetry.current !== audioRetry;
+    handledRetry.current = audioRetry;
+    const control = new AbortController();
+    const { signal } = control;
     let dispose: (() => void) | undefined;
+    let discardFile: (() => void) | undefined;
+    const discard = () => { discardFile?.(); discardFile = undefined; };
     const listen = async () => {
       setAudioState("loading");
       const continuing = takePlayback(attemptId, paperAudio);
@@ -273,14 +296,26 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
         return;
       }
       const token = await getToken();
-      if (cancelled) return;
+      if (signal.aborted) return;
       await setAudioModeAsync(examMode);
-      if (cancelled || elapsed() >= listeningSeconds) return;
-      const player = createAudioPlayer(paperSource(paperAudio, token, assetUrl), 250);
-      dispose = followPaper(player, false, elapsed, listeningSeconds, setAudioState);
+      if (signal.aborted || elapsed() >= listeningSeconds) return;
+      const source = paperSource(paperAudio, token, assetUrl);
+      let localUri: string | undefined;
+      if (retry && Platform.OS === "ios") {
+        const { preparePaperRetry } = await import("@/features/exam/paperRetry");
+        const file = await preparePaperRetry(source, signal);
+        discardFile = file?.discard;
+        if (signal.aborted || elapsed() >= listeningSeconds) return discard();
+        localUri = file?.uri;
+      }
+      const player = createAudioPlayer(localUri ? { uri: localUri } : source, 250);
+      dispose = followPaper(player, false, elapsed, listeningSeconds, (state) => {
+        if (state === "ended" || state === "unavailable") discard();
+        if (!signal.aborted) setAudioState(state);
+      });
     };
-    void listen().catch(() => { if (!cancelled) setAudioState("unavailable"); });
-    return () => { cancelled = true; dispose?.(); };
+    void listen().catch(() => { discard(); if (!signal.aborted) setAudioState("unavailable"); });
+    return () => { control.abort(); dispose?.(); discard(); };
   }, [attemptId, data, paperAudio, getToken, focused, foreground, isError, serverTime, audioRetry]);
 
   function confirmLoadSavedAnswers() {
@@ -378,10 +413,24 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
       : [...flags, question.id] });
   };
 
+  // Route slugs are enough for a pending title, never for identifying a loaded attempt.
+  const unit = data?.paper || data?.paperPhases || (question?.presentation &&
+    Object.keys(question.presentation).some(key => !["number", "part", "optionPinyin"].includes(key)) || question?.presentation?.part)
+    ? undefined : elementaryUnit(data ? data.exam.slug : slug);
+  const english = unit && data && question ? checkpointEnglish(data.exam.slug, question) : undefined;
+  const playQuestion = () => question && play({
+    url: question.audioUrl,
+    headers: question.audioUrl?.startsWith("/api/exam-media/") ? mediaAuth : undefined,
+    text: question.question,
+  });
+
   return (
     <View style={styles.root}>
       <StatusBar style="dark" />
-      <StudioHeader
+      <ExamPainting attempt />
+      {unit ? <CheckpointHeader unit={unit} fullTitle={data?.exam.title}
+        clock={displayClock !== null ? formatClock(displayClock) : undefined} /> : <StudioHeader
+        transparent
         eyebrow={
           displayClock !== null
             ? `${phase?.name ?? question?.section ?? "EXAM"} · ${formatClock(displayClock)}`
@@ -389,22 +438,27 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
         }
         title={data?.exam.title ?? "Exam paper"}
         right={
-          <Pressable accessibilityRole="button" accessibilityLabel="Question navigator" disabled={!question} onPress={() => setNavOpen(true)} hitSlop={8}>
+          <Pressable accessibilityRole="button" accessibilityLabel="Question navigator" disabled={!question} onPress={() => setNavOpen(true)} style={styles.navigatorButton}>
             <Grid color={PAPER_THEME.ink} size={20} />
           </Pressable>
         }
-      />
+      />}
 
       {!data && !isError ? (
-        <ScreenSkeleton variant="exam" label="Loading exam paper" style={styles.content} />
+        unit ? <CheckpointSkeleton /> : <ScreenSkeleton variant="exam" label="Loading exam paper" style={styles.content} />
       ) : !data || !question ? (
         <View style={styles.center}>
           <Text style={styles.muted}>Couldn’t load the exam paper.</Text>
           <Pressable onPress={reload} accessibilityRole="button"><Text style={styles.linkText}>Try again</Text></Pressable>
         </View>
       ) : (
-        <ScrollView contentContainerStyle={styles.content}>
-          <View style={styles.metaBar}>
+        <ScrollView key={unit ? question.id : undefined} contentContainerStyle={unit
+          ? [checkpointStyles.content, { paddingBottom: Math.max(bottom + SPACING.lg, SPACING.xxl) }] : styles.content}>
+          {unit ? <CheckpointTools section={question.section} index={currentIdx} count={data.questions.length}
+            openNavigator={() => setNavOpen(true)} allowPinyin={data.exam.allowPinyinToggle} showPinyin={showPinyin}
+            allowEnglish={!!english} showEnglish={showEnglish} toggleEnglish={() => setShowEnglish(v => !v)}
+            togglePinyin={() => setShowPinyin(v => !v)} toggleFlag={toggleFlag} flagged={reviewIds.includes(question.id)}
+            disabled={submitting || blocked || expired} /> : <View style={styles.metaBar}>
             <Text style={styles.metaText}>
               Question {currentIdx + 1} of {data.questions.length}
             </Text>
@@ -427,7 +481,7 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
                 />
               </Pressable>
             </View>
-          </View>
+          </View>}
 
           {storageError && <Text accessibilityLiveRegion="polite" style={styles.muted}>Device recovery is unavailable. Keep the exam open until your answers sync.</Text>}
           {!!message && <Text accessibilityLiveRegion="polite" style={styles.muted}>{message}</Text>}
@@ -457,7 +511,12 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
             </Pressable>
           ) : null}
           {!blocked && phase?.name === "TRANSFER" && <Pressable style={styles.secondaryBtn} accessibilityRole="button" disabled={submitting} onPress={() => setConfirmation("reading")}><Text style={styles.secondaryBtnText}>Start reading</Text></Pressable>}
-          <View style={styles.card}>
+          {unit ? <>
+            {locked && <Text style={styles.muted}>Time is up. Answers are locked.</Text>}
+            <CheckpointQuestion question={question} showPinyin={showPinyin} english={showEnglish ? english : undefined} selected={answers[question.id]}
+              disabled={locked || submitting || blocked} onSelect={selectAnswer}
+              onPlay={!expired && (question.audioUrl || question.section === "LISTENING") ? playQuestion : undefined} />
+          </> : <View style={styles.card}>
             {locked && <Text style={styles.muted}>{expired ? "Time is up. Answers are locked." : "This section is closed for editing."}</Text>}
             {paperAudio && (
               <View style={styles.audioBar}>
@@ -476,13 +535,7 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
             {!expired && !data.paper && (question.audioUrl || question.section === "LISTENING") ? (
               <Pressable
                 style={styles.audioBar}
-                onPress={() =>
-                  play({
-                    url: question.audioUrl,
-                    headers: question.audioUrl?.startsWith("/api/exam-media/") ? mediaAuth : undefined,
-                    text: question.question,
-                  })
-                }
+                onPress={playQuestion}
               >
                 <Volume2 color={PAPER_THEME.vermilion[600]} size={18} />
                 <Text style={styles.audioLabel}>Play listening audio</Text>
@@ -533,11 +586,13 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
                 })}
               </View>
             )}
-          </View>
+          </View>}
 
-          <View style={styles.navRow}>
+          <View style={unit ? [checkpointStyles.nav, large && checkpointStyles.navStack] : styles.navRow}>
             <Pressable
-              style={styles.secondaryBtn}
+              style={unit ? ({ pressed }) => [styles.secondaryBtn, checkpointStyles.action, large && checkpointStyles.block,
+                currentIdx === 0 && checkpointStyles.inactive, pressed && checkpointStyles.pressed] : styles.secondaryBtn}
+              accessibilityRole="button" accessibilityState={{ disabled: currentIdx === 0 }}
               disabled={currentIdx === 0}
               onPress={() => navigateTo(currentIdx - 1)}
             >
@@ -545,14 +600,18 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
             </Pressable>
             {currentIdx < data.questions.length - 1 ? (
               <Pressable
-                style={styles.primaryBtn}
+                style={unit ? ({ pressed }) => [styles.primaryBtn, checkpointStyles.action, large && checkpointStyles.block,
+                  pressed && checkpointStyles.pressed] : styles.primaryBtn}
+                accessibilityRole="button"
                 onPress={() => navigateTo(currentIdx + 1)}
               >
                 <Text style={styles.primaryBtnText}>Next</Text>
               </Pressable>
             ) : (
               <Pressable
-                style={[styles.primaryBtn, { backgroundColor: PAPER_THEME.jade[500] }]}
+                style={unit ? ({ pressed }) => [styles.primaryBtn, checkpointStyles.action, checkpointStyles.submit,
+                  large && checkpointStyles.block, (pressed || submitting || blocked || expired) && checkpointStyles.pressed]
+                  : [styles.primaryBtn, { backgroundColor: PAPER_THEME.jade[500] }]}
                 accessibilityRole="button"
                 onPress={() => setConfirmation("submit")}
                 disabled={submitting || blocked || expired}
@@ -614,10 +673,11 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
           </View>
         </View>
       </Modal>
-      <Modal visible={navOpen} animationType="slide" transparent onRequestClose={() => setNavOpen(false)}>
+      <Modal visible={navOpen} animationType={unit && reduced ? "none" : "slide"} transparent onRequestClose={() => setNavOpen(false)}>
         <View style={styles.modalBackdrop}>
           <View style={styles.modalSheet}>
             <Text style={styles.modalTitle}>Question Navigator</Text>
+            {unit && <Text style={styles.muted}>{data?.exam.title}</Text>}
             <ScrollView contentContainerStyle={styles.grid}>
               {(data?.questions ?? []).map((q, idx) => {
                 const answered = answers[q.id] !== undefined;
@@ -630,6 +690,7 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
                     accessibilityState={{ selected: idx === currentIdx }}
                     style={[
                       styles.gridCell,
+                      unit && checkpointStyles.gridCell,
                       answered && styles.gridCellAnswered,
                       flagged && styles.gridCellFlagged,
                     ]}
@@ -644,7 +705,8 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
               })}
             </ScrollView>
             <Pressable
-              style={styles.dialogButton}
+              style={unit ? checkpointStyles.close : styles.dialogButton}
+              accessibilityRole="button"
               onPress={() => setNavOpen(false)}
             >
               <Text style={styles.secondaryBtnText}>Close</Text>
@@ -658,6 +720,7 @@ function ExamAttemptScreen({ reload }: { reload: () => void }) {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: PAPER_THEME.bg },
+  navigatorButton: { width: 44, height: 44, alignItems: "center", justifyContent: "center" },
   center: { flex: 1, alignItems: "center", justifyContent: "center" },
   content: { padding: SPACING.xl, gap: SPACING.lg, paddingBottom: 48 },
   metaBar: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },

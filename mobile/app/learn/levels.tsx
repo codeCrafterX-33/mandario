@@ -7,11 +7,12 @@ import {
   BookShelfHero,
   type ShelfBookItem,
 } from "@/features/learn/BookShelfHero";
-import { CourseTools } from "@/features/learn/CourseTools";
+import { LaoshiMascot } from "@/components/LaoshiMessage";
+import { CourseTools, HskListeningBanner } from "@/features/learn/CourseTools";
 import { ContinueLearning } from "@/features/learn/ContinueLearning";
 import { buildHskVolumes } from "@/features/learn/courseRoutes";
 import { useCourseLibrary } from "@/features/learn/useCourseLibrary";
-import { FONTS, SPACING } from "@/theme/tokens";
+import { HEADER_TARGET, FONTS, SPACING } from "@/theme/tokens";
 
 // Match the six published HskLevelsLanding covers. Counts come from the live catalog.
 const covers = [
@@ -114,7 +115,7 @@ export default function HskLevelsScreen() {
     <View style={styles.root}>
       <FixedStudyHeader topPadding={SPACING.lg} color="#f6efe0">
         <Pressable accessibilityRole="button" style={styles.headerBack} onPress={previous.goBack}>
-          <Text style={styles.link}>← {previous.label}</Text>
+          <Text style={styles.backText}><Text style={styles.arrow}>←</Text> {previous.label}</Text>
         </Pressable>
       </FixedStudyHeader>
       <ScrollView contentContainerStyle={styles.content}>
@@ -154,7 +155,16 @@ export default function HskLevelsScreen() {
             })
           }
         />
-        <CourseTools track="hsk" />
+        <View style={styles.footer}>
+          <HskListeningBanner />
+          <View style={styles.tip}>
+            <LaoshiMascot compact mood="tip" />
+            <Text style={styles.tipText}>
+              <Text style={styles.emphasis}>Begin with HSK 1:</Text> Select <Text style={styles.emphasis}>HSK 1</Text> on the shelf above to start building real-world Mandarin with native-speed audio, tone training, and interactive stroke practice.
+            </Text>
+          </View>
+          <CourseTools track="hsk" />
+        </View>
       </ScrollView>
     </View>
   );
@@ -162,8 +172,18 @@ export default function HskLevelsScreen() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: "#120f0b" },
-  headerBack: { alignSelf: "flex-start", minHeight: 44, justifyContent: "center" },
+  backText: { fontFamily: FONTS.outfitSemiBold, fontSize: 16, color: "#f6efe0" },
+  arrow: { fontSize: 22 },
+  headerBack: { alignSelf: "flex-start", minWidth: HEADER_TARGET, minHeight: HEADER_TARGET, justifyContent: "center" },
   content: { paddingBottom: SPACING.xxxl },
+  footer: { paddingHorizontal: 22, paddingTop: 12, gap: 16 },
+  tip: {
+    flexDirection: "row", alignItems: "center", gap: 14, paddingVertical: 14, paddingHorizontal: 18,
+    maxWidth: 700, width: "100%", alignSelf: "center", borderRadius: 20, borderWidth: 1,
+    backgroundColor: "rgba(255,250,240,.05)", borderColor: "rgba(217,181,116,.24)",
+  },
+  tipText: { flex: 1, fontFamily: FONTS.outfit, color: "#e2d5bd", fontSize: 14, lineHeight: 21 },
+  emphasis: { fontFamily: FONTS.outfitBold, color: "#fffaf0" },
   back: { paddingHorizontal: SPACING.xl, paddingVertical: 12 },
   link: { fontFamily: FONTS.outfitSemiBold, color: "#f6efe0" },
 });

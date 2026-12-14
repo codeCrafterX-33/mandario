@@ -4,7 +4,9 @@ import { screen } from "./study-screen-host.mjs";
 import { createAttemptSync } from "../src/features/exam/attemptSync.ts";
 import * as timedPaper from "../src/features/exam/timedPaper.ts";
 
-async function questionScreen(t, question, allowPinyinToggle = false) {
+const questionImages = ui => ui.all("image").filter(v => v.source !== 103);
+
+async function questionScreen(t, question, allowPinyinToggle = false, dimensions) {
   const now = Date.now();
   const server = {
     attemptId: "sample", status: "IN_PROGRESS", serverNow: now, progressRevision: 0,
@@ -15,15 +17,53 @@ async function questionScreen(t, question, allowPinyinToggle = false) {
   };
   return screen(t, "exam/[slug]/attempt", async () => server, {
     "expo-router": { useLocalSearchParams: () => ({ attemptId: "sample" }), useRouter: () => ({}) },
-    "react-native": { AppState: { currentState: "active", addEventListener: () => ({ remove() {} }) } },
-    "lucide-react-native": { Flag: () => null, Grid: () => null, Volume2: () => null },
+    "react-native": {
+      AppState: { currentState: "active", addEventListener: () => ({ remove() {} }) },
+      ...(dimensions && { useWindowDimensions: () => dimensions }),
+    },
+    "./usePreviousPage": { usePreviousPage: () => ({ label: "HSK 1", goBack() {} }) },
+    "lucide-react-native": { ChevronLeft: () => null, Flag: () => null, Grid: () => null, Volume2: () => null },
     "@react-navigation/native": { useIsFocused: () => true },
     "expo-audio": { createAudioPlayer: () => assert.fail("Unexpected audio"), setAudioModeAsync: async () => {} },
     "@/features/exam/attemptSync": { createAttemptSync },
     "@/features/exam/timedPaper": timedPaper,
     "@/features/exam/attemptRecovery": { readLocalAttemptBackup: async () => null, storeLocalAttemptBackup: async () => {} },
-  }, { "@/features/exam/ExamQuestionContent": "../src/features/exam/ExamQuestionContent.tsx" });
+  }, {
+    "@/features/exam/ExamQuestionContent": "../src/features/exam/ExamQuestionContent.tsx",
+    ...(dimensions && { "@/components/StudioHeader": "../src/components/StudioHeader.tsx" }),
+  });
 }
+
+test("timed exam centers its title without crowding the question grid, Back or menu", async t => {
+  for (const width of [320, 430]) {
+    const ui = await questionScreen(t, { question: "Read and choose." }, false, { width, height: 844, fontScale: 1 });
+    const painting = ui.all("view").find(v => v.testID === "exam-attempt-painting");
+    assert.equal(painting.pointerEvents, "none");
+    assert.equal(painting.accessibilityElementsHidden, true);
+    assert.equal(painting.importantForAccessibility, "no-hide-descendants");
+    const [background] = ui.all("image");
+    assert.equal(background.source, 103, "native pine landscape");
+    assert.equal(Object.assign({}, ...background.style).left, 0);
+    assert.equal(background.resizeMode, "cover");
+    const frame = Object.assign({}, ...background.style);
+    assert.equal(frame.opacity, 0.7, "match the phone web pine opacity");
+    assert.ok(frame.width > width, "portrait crops the painted left margin rather than blank center");
+    const wash = Object.assign({}, ...painting.children.at(-1).props.style).experimental_backgroundImage;
+    assert.match(wash, /bd 10%.*bd 21%.*38 100%/, "stronger wash behind the clock, 22% over the lower painting");
+    const title = ui.all("text").find(v => v.accessibilityRole === "header" && v.children === "Practice");
+    assert.equal(Object.assign({}, ...title.style).textAlign, "center");
+    const grid = ui.button(/^Question navigator$/);
+    assert.ok(grid.style.width >= 44 && grid.style.height >= 44);
+    assert.ok(ui.button(/^Back to HSK 1$/));
+    assert.equal(ui.all("menu").length, 1);
+    const toolbar = ui.all("view").find(v => v.children?.[0]?.props?.children?.props?.accessibilityLabel === "Back to HSK 1");
+    const [left, middle, right] = toolbar.children;
+    if (width === 320) assert.equal(middle, null, "narrow title gets its own row");
+    else assert.equal(left.props.style.width, Object.assign({}, ...right.props.style).width, "grid and menu balanced");
+    await ui.press(/^Question navigator$/);
+    assert.ok(ui.button(/^Question 1, unanswered$/));
+  }
+});
 
 test("H20901 Q46 keeps the task, passage and true/false statement distinct", async t => {
   const ui = await questionScreen(t, {
@@ -53,7 +93,7 @@ test("H10901 Q21 presents the real picture separately from the optional worked e
       body: [{ text: "写", pinyin: "xiě" }],
     },
   });
-  assert.deepEqual(ui.all("image").map(v => v.source), [{
+  assert.deepEqual(questionImages(ui).map(v => v.source), [{
     uri: "https://example.test" + media + "reading-choice-21-a.webp",
     headers: { Authorization: "Bearer session-test" },
   }]);
@@ -61,9 +101,9 @@ test("H10901 Q21 presents the real picture separately from the optional worked e
   assert.doesNotMatch(ui.text(), /xiě/);
   await ui.press(/view worked example/i);
   assert.match(ui.text(), /not a question to answer/i);
-  assert.equal(ui.all("image").length, 2);
+  assert.equal(questionImages(ui).length, 2);
   await ui.press(/hide worked example/i);
-  assert.equal(ui.all("image").length, 1);
+  assert.equal(questionImages(ui).length, 1);
 });
 
 test("H20901 Q21 hides option pinyin when the paper disables it", async t => {
@@ -97,7 +137,7 @@ test("six picture choices keep their order without sending session headers to ex
   const ui = await questionScreen(t, {
     question: "Choose the matching picture.", options, presentation: { optionImages },
   });
-  const images = ui.all("image");
+  const images = questionImages(ui);
   assert.deepEqual(images.map(v => v.source.uri), optionImages.map(src => new URL(src, "https://example.test").href));
   assert.equal(images[0].source.headers.Authorization, "Bearer session-test");
   assert.equal(images[5].source.headers, undefined);

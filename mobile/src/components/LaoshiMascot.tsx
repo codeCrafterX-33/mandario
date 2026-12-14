@@ -26,7 +26,7 @@ const sparks = [
   { top: "38%", right: "9%", width: 6, height: 6, backgroundColor: "#b53a2a" },
 ] as const;
 
-export function LaoshiMascot({ celebrate, mood = celebrate ? "clap" : "tip", compact = false }: Feedback & { compact?: boolean }) {
+export function LaoshiMascot({ celebrate, mood = celebrate ? "clap" : "tip", compact = false, size }: Feedback & { compact?: boolean; size?: number }) {
   const [reduced, setReduced] = React.useState(useReducedMotion());
   const focused = useIsFocused();
   const [appState, setAppState] = React.useState(AppState.currentState);
@@ -91,7 +91,7 @@ export function LaoshiMascot({ celebrate, mood = celebrate ? "clap" : "tip", com
   ] : [{ translateY: motion.interpolate({ inputRange: [0, 1], outputRange: [0, clap ? -4 : -3] }) }];
   return (
     <Animated.View accessible accessibilityRole="image" accessibilityLabel="Logan Laoshi"
-      style={[styles.mascot, compact && styles.mascotCompact, canAnimate && {
+      style={[styles.mascot, compact && styles.mascotCompact, size != null && { width: size, height: size }, canAnimate && {
         opacity: entry, transform: [
           { translateY: entry.interpolate({ inputRange: [0, 1], outputRange: [10, 0] }) },
           { scale: entry.interpolate({ inputRange: [0, 1], outputRange: [0.88, 1] }) },

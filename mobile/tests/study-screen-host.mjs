@@ -7,7 +7,9 @@ import { createRoot } from "react-dom/client";
 import * as query from "@tanstack/react-query";
 import ts from "typescript";
 import * as theme from "../src/theme/tokens.ts";
+import * as tabClearance from "../src/components/tabClearance.ts";
 import * as pinyinTyping from "../../lib/pinyin-typing.ts";
+import * as carousel from "../../lib/vocabulary-carousel.ts";
 import * as quizBookletOrder from "../../lib/quiz-booklet-order.ts";
 import * as lessonPattern from "../../lib/lesson-pattern.ts";
 
@@ -45,8 +47,17 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     return kind === "text" ? null : props.children;
   };
   const getToken = async () => "session-test";
-  const audio = { play: input => plays.push(input), stop() {}, isPlaying: false };
-  const icons = { Check:()=>null, ChevronDown:()=>null, Pause:()=>null, Play:()=>null, Volume2:()=>null };
+  const audio = { play: input => plays.push(input), stop() {}, isPlaying: false, togglePause: () => false, changeRate() {} };
+  // Capture the real screen's gesture configuration and worklet callbacks.
+  // Native hit-testing and arbitration are exercised separately on the device.
+  const recognizer = kind => {
+    const handler = { kind, config: {} };
+    for (const prop of ["enabled", "onStart", "onFinalize", "maxDistance", "maxPointers", "activeOffsetX", "failOffsetY", "onBegin", "onUpdate", "onEnd"]) {
+      handler[prop] = value => { handler.config[prop] = value; return handler; };
+    }
+    return handler;
+  };
+  const icons = { Eye:()=>null, EyeOff:()=>null, LockKeyhole:()=>null, UserRound:()=>null, X:()=>null, Search:()=>null, Check:()=>null, ChevronDown:()=>null, Pause:()=>null, Play:()=>null, Volume2:()=>null };
   const modules = {
     "@tanstack/react-query": query,
     "@/components/usePreviousPage": {usePreviousPage: () => ({label:"Home",goBack() {}})},
@@ -60,11 +71,22 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     "@/features/home/practice": { recordPractice() {} },
     "expo-haptics": { selectionAsync: async () => {}, notificationAsync: async () => {}, NotificationFeedbackType: { Success: "success" } },
     "react-native-reanimated": { __esModule: true, default: { View: native("view") }, useReducedMotion: () => true },
+    "react-native-gesture-handler": {
+      GestureDetector: native("gesture"),
+      Gesture: {
+        Pan: () => recognizer("pan"), Tap: () => recognizer("tap"),
+        Exclusive: (...handlers) => ({ kind: "exclusive", handlers }),
+      },
+    },
     "expo-status-bar": { StatusBar: () => null },
     "expo-router": { useLocalSearchParams: () => ({}) },
     "@react-navigation/native": { useFocusEffect: callback => React.useEffect(callback, [callback]) },
     "expo-crypto": { randomUUID },
     "expo-image": { Image: native("image") },
+    "../../assets/mandario-logo.png": 1,
+    "../../../assets/learn-study-painting.webp": 105,
+    "../../assets/learn-study-painting.webp": 105,
+    "@/auth/SignInArt": { GoogleMark: () => null, SignInLandscape: () => null },
     "@/auth/AuthProvider": { useMandarioAuth: () => ({ getToken, userId: "learner", isSignedIn: true }) },
     "@/auth/withLearningAccess": { withLearningAccess: component => component },
     "lucide-react-native": new Proxy(icons, { get: (target, key) => iconOverrides?.[key] ?? target[key] }),
@@ -75,28 +97,95 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     "@/components/LaoshiMessage": {LaoshiMessage: native("message"), LaoshiMascot: native("mascot")},
     "@/features/hsk/StudyMotion": {StudyMotion: native("motion")},
     "@/features/hsk/ExamIntro": {ExamIntro: native("intro")},
+    "@/features/exam/examLotus": {warmExamLotus: async () => 102},
     "@/components/StudyMenu": {StudyMenu: native("menu")},
+    "@/features/learn/RevisionWebReader": { NoteBookReader: props => props.fallback },
     "@/components/StudioHeader": { StudioHeader: () => null },
     "@/features/characters/StrokeCanvas": { StrokeCanvas: native("canvas") },
     "@/theme/tokens": theme,
+    "@/components/tabClearance": tabClearance,
     "@/api/deviceWeb": {},
     "@/api/client": { apiFetch, assetUrl: path => new URL(path, "https://example.test").href },
     "@/audio/useMandarioAudio": { useMandarioAudio: () => audio },
     ...otherOverrides,
   };
+  modules["@/components/HeaderPainting"] = loadModule("../src/components/HeaderPainting.tsx", {
+    ...modules,
+    "../../assets/learn-study-painting.webp": 105,
+    "react-native-svg": new Proxy({__esModule:true}, { get: (target, key) => target[key] ?? (() => null) }),
+  });
   modules["@/components/ScreenSkeleton"] = loadModule("../src/components/ScreenSkeleton.tsx", modules);
   modules["@/features/exam/QuestionPicture"] = loadModule("../src/features/exam/QuestionPicture.tsx", modules);
   modules["@/features/learn/lessonPresentation"] = loadModule("../src/features/learn/lessonPresentation.ts", modules);
   modules["@/features/learn/LessonAudioDock"] = loadModule("../src/features/learn/LessonAudioDock.tsx", modules);
-  if (route === "learn/[slug]") {
+  if (route === "(tabs)/learn") modules["@/components/StudyPainting"] = { StudyPainting: native("painting") };
+  if (route === "(tabs)/vocabulary") {
+    Object.assign(icons, { ArrowRight:()=>null, ArrowLeft:()=>null, RotateCw:()=>null });
+    modules["react-native-svg"] = new Proxy({__esModule:true}, { get: (target, key) => target[key] ?? (() => null) });
+    modules["@/components/StudyPainting"] = loadModule("../src/components/StudyPainting.tsx", {
+      ...modules, "../../assets/learn-study-painting.webp": 1,
+    });
+    modules["react-native-reanimated"] = {
+      runOnJS: fn => fn, useFrameCallback: () => ({setActive() {}}),
+      withTiming: value => value, Easing: {bezier: () => null},
+      ...modules["react-native-reanimated"],
+      useSharedValue: value => React.useRef({ value, get() { return this.value; }, set(v) { this.value = v; } }).current,
+    };
+    modules["../../../lib/vocabulary-carousel"] = modules["../../../../lib/vocabulary-carousel"] = carousel;
+    modules["@/features/vocabulary/VocabularyFlashcardCarousel"] =
+      loadModule("../src/features/vocabulary/VocabularyFlashcardCarousel.tsx", modules);
+    modules["@/features/vocabulary/VocabularyDeck"] = loadModule("../src/features/vocabulary/VocabularyDeck.tsx", modules);
+    modules["@/features/vocabulary/VocabularyFilters"] = loadModule("../src/features/vocabulary/VocabularyFilters.tsx", modules);
+  }
+  if (route === "exam/[slug]/index" || route === "exam/[slug]/start") {
+    modules["../../../../lib/hsk-paper-time"] = loadModule("../../lib/hsk-paper-time.ts", modules);
+    modules["@/features/exam/paperTime"] = loadModule("../src/features/exam/paperTime.ts", modules);
+    modules["@/features/exam/useExamEntry"] = loadModule("../src/features/exam/useExamEntry.ts", modules);
+  }
+  if (route === "exam/[slug]/index" || route === "exam/[slug]/start" || route === "exam/[slug]/attempt") {
+    Object.assign(icons, { ArrowRight: () => null, Clock: () => null, Layers: () => null, ShieldCheck: () => null });
+    modules["react-native-svg"] = new Proxy({__esModule:true}, { get: (target, key) => target[key] ?? (() => null) });
+    modules["@/features/exam/GlowingExamCard"] = loadModule("../src/features/exam/GlowingExamCard.tsx", {
+      ...modules, "../../../assets/exam-intro-landscape.webp": 101,
+      "../../../assets/exam-intro-landscape-native.png": 103,
+      "./examLotusFrame.generated": loadModule("../src/features/exam/examLotusFrame.generated.ts"),
+      "./examLotus": otherOverrides["@/features/exam/examLotus"] ?? loadModule("../src/features/exam/examLotus.ts", {
+        "../../../assets/exam-start-lotus.png": 102,
+        "react-native": { Image: { resolveAssetSource: () => ({ uri: "file:///bundled.png" }) } },
+        "expo-asset": { Asset: { fromModule: () => assert.fail("A packaged painting needs no download") } },
+      }),
+      "react-native": {
+        Platform: { OS: "ios" },
+        Image: Object.assign(native("image"), { resolveAssetSource: id =>
+          id === 102 ? { width: 1536, height: 1024 } : { width: 1672, height: 941 } }),
+        ...modules["react-native"],
+      },
+    });
+  }
+  if (route === "learn/quick-review") {
+    modules["react-native"].Switch = native("switch");
+    modules["react-native-svg"] = new Proxy({ __esModule: true }, { get: (target, key) => target[key] ?? (() => null) });
+    modules["@/components/StudyPainting"] = loadModule("../src/components/StudyPainting.tsx", modules);
+  }
+  if (route === "learn/[slug]" || route === "learn/quick-review") {
     modules["@/features/learn/useLessonPlayback"] = loadModule("../src/features/learn/useLessonPlayback.ts", modules);
     modules["@/features/learn/LessonActivitySelector"] = loadModule("../src/features/learn/LessonActivitySelector.tsx", modules);
     modules["../../../../lib/pinyin-segments"] = loadModule("../../lib/pinyin-segments.ts", { "./pinyin-typing": pinyinTyping });
     modules["./CoursePinyinText"] = loadModule("../src/features/learn/CoursePinyinText.tsx", modules);
     modules["@/features/learn/CoursePinyinText"] = modules["./CoursePinyinText"];
   }
+  if (route === "profile/goal") Object.assign(icons, { Library: () => null, BookOpen: () => null, ChevronLeft: () => null, ChevronRight: () => null });
+  if (route === "learn/dashboard") {
+    modules["@/components/LaoshiMascot"] = { LaoshiMascot: native("mascot") };
+    Object.assign(icons, { ListChecks: () => null, NotebookPen: () => null, Library: () => null, BookMarked: () => null });
+  }
   if (route === "quizzes/index") {
     Object.assign(icons, { BookOpen: () => null, ArrowRight: () => null, Clock3: () => null, ListChecks: () => null });
+  }
+  if (route === "(tabs)/profile") {
+    Object.assign(icons, { User: native("person"), ArrowRight: () => null, ChevronRight: () => null });
+    modules["react-native-svg"] ??= new Proxy({__esModule:true}, { get: (target, key) => target[key] ?? (() => null) });
+    modules["@/components/ProfileAvatar"] = loadModule("../src/components/ProfileAvatar.tsx", modules);
   }
   const menu = components["@/components/StudyMenu"];
   if (menu) modules["@/components/StudyMenu"] = loadModule(menu, modules);
@@ -105,6 +194,33 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
   });
   for (const [name, path] of Object.entries(components)) {
     if (name !== "@/components/StudyMenu") modules[name] = loadModule(path, modules);
+  }
+  if (route === "learn/listening" || route === "learn/hsk/listening") {
+    modules["react-native"].ActivityIndicator ??= native("spinner");
+    Object.assign(icons, { Volume1: () => null, VolumeX: () => null, PanelLeftClose: () => null, PanelLeftOpen: () => null, Square: () => null });
+    modules["react-native"].Platform ??= { OS: "ios" };
+    modules["react-native-svg"] = new Proxy({__esModule:true}, { get: (target, key) => target[key] ?? (() => null) });
+    const animation = { duration: () => animation, easing: () => animation };
+    modules["react-native-reanimated"] = {
+      ...modules["react-native-reanimated"],
+      default: { ScrollView: native("scroll"), View: native("view") },
+      FadeInUp: animation, LinearTransition: animation,
+      useSharedValue: value => React.useRef({value, get() { return this.value; }, set(v) { this.value = v; }}).current,
+      useAnimatedStyle: fn => fn(), useAnimatedScrollHandler: fn => fn, useAnimatedReaction() {}, Easing: { bezier: () => null }, runOnJS: fn => fn,
+    };
+    modules["@/features/listening/ConversationVolume"] = loadModule("../src/features/listening/ConversationVolume.tsx", modules);
+    modules["@/features/listening/ListeningLab"] = loadModule("../src/features/listening/ListeningLab.tsx", modules);
+    if (route === "learn/hsk/listening") modules["../listening"] = loadModule("../app/learn/listening.tsx", modules);
+  }
+  if (route === "learn/dashboard" || route === "profile/goal") {
+    modules["@/components/StudyWelcome"] = loadModule("../src/components/StudyWelcome.tsx", {
+      ...modules, "@/components/LaoshiMascot": { LaoshiMascot: native("mascot") },
+    });
+  }
+  if (route === "exam/[slug]/attempt") {
+    modules["react-native"].Switch ??= native("switch");
+    modules["@/features/exam/elementaryPromptEnglish"] = loadModule("../src/features/exam/elementaryPromptEnglish.ts");
+    modules["@/features/exam/ElementaryCheckpoint"] = loadModule("../src/features/exam/ElementaryCheckpoint.tsx", modules);
   }
   const exports = loadModule(`../app/${route}.tsx`, modules);
   const root = createRoot({ nodeType: 1, tagName: "DIV", addEventListener() {}, ownerDocument: { addEventListener() {} } });

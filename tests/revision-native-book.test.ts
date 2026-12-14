@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import postcss from "postcss";
 import { renderToStaticMarkup } from "react-dom/server";
+import { REVISION_NATIVE_HTML } from "../mobile/src/features/learn/revisionNativeDocument.generated";
 import { allCourseLessons } from "../lib/chinese-course";
 import { revisionSections } from "../components/study/revision-content";
 import { revisionMaterials } from "../components/study/revision-materials";
@@ -20,6 +23,42 @@ test("the bundled reader uses every web revision section and block, including il
     [title, blocks.map(({ id, content }) => [id, renderToStaticMarkup(content)])]);
   assert.deepEqual(markup(mobile), markup(web));
   assert.equal(mobile[0].title, "What to remember");
+});
+
+test("web and bundled single pages project from the same camera and keep the original turn and return", () => {
+  const web = readFileSync(new URL("../components/study/study-book.module.css", import.meta.url), "utf8");
+  const bundled = REVISION_NATIVE_HTML.split("<style>")[1].split("</style>")[0];
+  for (const css of [web, bundled]) {
+    const sheet = postcss.parse(css);
+    const turns = new Map<string, string>();
+    sheet.walkDecls("animation", rule => {
+      const [name, ...timing] = rule.value.split(/\s+/);
+      turns.set(name, timing.join(" "));
+    });
+    const paths: number[][] = [];
+    sheet.walkAtRules("keyframes", frames => {
+      const angles: number[] = [];
+      frames.walkDecls("transform", rule => {
+        if (!rule.value.includes("var(--leaf-projection")) return;
+        angles.push(Number(rule.value.match(/rotateY\((-?\d+)/)?.[1]));
+      });
+      if (!angles.length) return;
+      assert.equal(turns.get(frames.params), "1.25s cubic-bezier(.22,.7,.25,1) both");
+      paths.push(angles);
+    });
+    assert.deepEqual(paths, [[0, -88], [-88, 0]]);
+    assert.match(css, /--book-depth:\s*1800px/);
+    const narrow: string[] = [];
+    sheet.walkAtRules("media", media => {
+      if (!/max-width:\s*1023px/.test(media.params)) return;
+      media.walkDecls("--leaf-projection", rule => {
+        assert.match(rule.parent!.toString(), /perspective:\s*none/);
+        narrow.push(rule.value);
+      });
+    });
+    assert.equal(narrow.length, 1);
+    assert.match(narrow[0], /^translate\(.+?\)\s+perspective\(var\(--book-depth\)\)\s+translate\(/s);
+  }
 });
 
 test("both legacy native IDs and web continuation offsets resume the correct block", () => {

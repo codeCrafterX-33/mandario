@@ -3,6 +3,9 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import test from "node:test";
 import esmock from "esmock";
+import { registeredExamRecordings } from "../lib/exam-media";
+import { formatPaperTime, paperDuration, withOneHourPaperDuration } from "../lib/hsk-paper";
+import { examDuration, paperTiming } from "../mobile/src/features/exam/paperTime";
 
 function archive(code: string) {
   const source = JSON.parse(readFileSync(`content/exams/${code}/paper.json`, "utf8"));
@@ -65,6 +68,7 @@ test("mobile list and detail agree on HSK 2.0 full papers and listening/reading-
     assert.deepEqual(detail.exam.paper, summary.paper);
     assert.deepEqual(detail.listening, {
       audioUrl: sample.paperConfig.audioUrl, listeningSeconds: sample.paperConfig.listeningSeconds,
+      transferSeconds: sample.paperConfig.transferSeconds, readingSeconds: sample.paperConfig.readingSeconds,
     });
     assert.doesNotMatch(JSON.stringify([summary, detail]), /paperConfig|sourceDigest|"questions"|correctAnswer/);
   }
@@ -113,5 +117,31 @@ test("short preview samples do not claim to be full archive exams", async () => 
     assert.equal(listed.title, exam.title);
     assert.doesNotMatch(exam.title, /full|comprehensive/i);
     assert.equal(exam.paper, null);
+  }
+});
+
+test("the mobile confirmation matches web timing for every registered paper, including older API responses", async () => {
+  const samples = registeredExamRecordings().map(({ directory }) => {
+    const sample = archive(directory);
+    if (sample.hskLevel === 2) sample.paperConfig = withOneHourPaperDuration(sample.paperConfig);
+    sample.duration = Math.ceil(paperDuration(sample.paperConfig) / 60);
+    return sample;
+  });
+  const api = await catalog(samples);
+  for (const sample of samples) {
+    const detail = await (await api.detail(sample.slug)).json();
+    const { audioUrl, listeningSeconds, transferSeconds, readingSeconds } = sample.paperConfig;
+    const expected = formatPaperTime(paperDuration(sample.paperConfig));
+    const legacy = { ...detail, listening: { audioUrl, listeningSeconds } };
+    for (const payload of [detail, legacy]) {
+      const timing = paperTiming(payload);
+      assert.ok(timing, sample.slug);
+      assert.equal(timing.listeningSeconds, listeningSeconds, sample.slug);
+      assert.equal(timing.transferSeconds, transferSeconds, sample.slug);
+      assert.equal(timing.readingSeconds, readingSeconds, sample.slug);
+      assert.equal(examDuration(payload), expected, sample.slug);
+    }
+    assert.doesNotMatch(JSON.stringify(detail), /sourceDigest|correctAnswer|_count/);
+    if (sample.slug === "hsk-1-h10902") assert.equal(expected, "34 min 32 sec");
   }
 });

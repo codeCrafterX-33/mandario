@@ -26,7 +26,7 @@ import type { MobileCharactersResponse } from "@/api/types";
 import { useMandarioAuth } from "@/auth/AuthProvider";
 import { StrokeCanvas, type StrokeData } from "@/features/characters/StrokeCanvas";
 import { recordPractice } from "@/features/home/practice";
-import { FONTS } from "@/theme/tokens";
+import { HEADER_TARGET, FONTS } from "@/theme/tokens";
 
 type Entry = MobileCharactersResponse["catalogue"][number];
 type Progress = Record<string, { nextReviewAt: number }>;
@@ -225,12 +225,11 @@ function LabHeader({ back, locked }: { back?: () => void; locked?: boolean }) {
     >
       <Pressable
         accessibilityRole="button"
-        hitSlop={10}
         disabled={locked}
-        style={{ flexShrink: 1 }}
+        style={{ flexShrink: 1, minWidth: HEADER_TARGET, minHeight: HEADER_TARGET, justifyContent: "center" }}
         onPress={back ?? previous.goBack}
       >
-        <Text style={s.white}>← {back ? "Character Lab" : previous.label}</Text>
+        <Text style={s.white}><Text style={{ fontSize: 22 }}>←</Text> {back ? "Character Lab" : previous.label}</Text>
       </Pressable>
       <StudyMenu color="#fff5e7" />
     </View>

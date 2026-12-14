@@ -1,36 +1,33 @@
+import { StudyPainting } from "@/components/StudyPainting";
 import { FixedStudyHeader } from "@/components/FixedStudyHeader";
+import { useTabScrollInsets } from "@/components/tabClearance";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
 import { recordPractice } from "@/features/home/practice";
-import React, { useEffect, useMemo, useRef, useState } from "react";
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { randomUUID } from "expo-crypto";
 import { StatusBar } from "expo-status-bar";
 import { useLocalSearchParams, useRouter } from "expo-router";
+import { useFocusEffect } from "@react-navigation/native";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Bookmark, Volume2 } from "lucide-react-native";
+import { ArrowLeft, ArrowRight, Bookmark, RotateCw, Volume2 } from "lucide-react-native";
 import * as Haptics from "expo-haptics";
-import Animated, {
-  interpolate,
-  useAnimatedStyle,
-  useSharedValue,
-  withSpring,
-} from "react-native-reanimated";
+import { useReducedMotion } from "react-native-reanimated";
+import { vocabularyMasteryLabel } from "../../../lib/vocabulary-carousel";
+import { VocabularyFlashcardCarousel } from "@/features/vocabulary/VocabularyFlashcardCarousel";
 import { apiFetch } from "@/api/client";
 import { buildVocabularyQuizOptions } from "../../../lib/vocabulary-quiz";
 import type { MobileVocabularyItem, MobileVocabularyResponse } from "@/api/types";
 import { useMandarioAuth } from "@/auth/AuthProvider";
 import { useMandarioAudio } from "@/audio/useMandarioAudio";
-import { updateSavedWord } from "@/features/vocabulary/savedWords";
+import { bookmarkInFlight, bookmarkKey, type BookmarkIntent, updateSavedWord, useStudioBookmarks } from "@/features/vocabulary/savedWords";
 import { FONTS, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
-const HSK_LEVELS = [1, 2, 3, 4, 5, 6] as const;
+import { VocabularyDeck, DECK_PAGE_SIZE } from "@/features/vocabulary/VocabularyDeck";
+import { VocabularyFilters } from "@/features/vocabulary/VocabularyFilters";
 
-// The web carousel's HSK ink/accent pairs, without browser CSS gradients.
-const LEVEL_INK = [
-  ["#0d3a2f", "#34d399"], ["#3f290b", "#fbbf24"], ["#132c52", "#60a5fa"],
-  ["#321847", "#f472b6"], ["#134e4a", "#5eead4"], ["#134e4a", "#5eead4"],
-];
 type Filter = "all" | "saved" | "new" | "due";
 type Rating = { operationId: string; expectedUserId: string; vocabularyId: string; correct: boolean };
 type Answer = { prompt: MobileVocabularyItem; option: string; options: string[] };
@@ -55,52 +52,36 @@ export default function VocabularyScreen() {
 
 function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string; initialFilter: Filter; savedDue: boolean }) {
   const router = useRouter();
+  const tabInsets = useTabScrollInsets();
+  const { width } = useWindowDimensions();
+  const { left = 0, right = 0 } = useSafeAreaInsets();
+  const phone = width <= 640;
+  const gutters = { paddingLeft: Math.max(SPACING.xl, left), paddingRight: Math.max(SPACING.xl, right) };
+  // Expand the gesture host too, so the exposed side cards accept edge taps.
+  const inset = { marginLeft: gutters.paddingLeft - left, marginRight: gutters.paddingRight - right };
+  const bleed = phone && { marginLeft: -inset.marginLeft, marginRight: -inset.marginRight };
   const queryClient = useQueryClient();
   const { getToken, isSignedIn, userId } = useMandarioAuth();
-  const { play } = useMandarioAudio();
+  const { play, prepare } = useMandarioAudio();
   const [scope, setScope] = useState(initialScope);
   const [filter, setFilter] = useState<Filter>(initialFilter);
   const dueOnly = filter === "due";
+  const reducedMotion = useReducedMotion();
   const [query, setQuery] = useState("");
   const [quiz, setQuiz] = useState(false);
   const [round, setRound] = useState(0);
   const [answer, setAnswer] = useState<Answer>();
   const pendingChoice = useRef<Answer | undefined>(undefined);
-  const [browsePage, setBrowsePage] = useState<number | null>(null);
-  const [base, lesson] = scope.split("&lesson=");
-  const track = base.startsWith("track=") ? base.slice(6) : base ? "hsk-" + base.slice(6) : "";
+  const [browsePage, setBrowsePage] = useState(0);
+  const scroll = useRef<ScrollView>(null);
+  const cardTop = useRef(0);
   const [showPinyin, setShowPinyin] = useState(true);
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
-  const flip = useSharedValue(0);
-  const slide = useSharedValue(0);
-  const slideStyle = useAnimatedStyle(() => ({ transform: [{ translateX: slide.value }] }));
-  const start = useRef<{x: number; y: number} | null>(null);
-  const swiped = useRef(false);
-
-  const toggleFlip = () => {
-    if (swiped.current) { swiped.current = false; return; }
-    const next = !revealed;
-    setRevealed(next);
-    flip.value = withSpring(next ? 180 : 0, { damping: 16, stiffness: 140 });
-    Haptics.selectionAsync().catch(() => {});
-  };
-
-  const frontFlipStyle = useAnimatedStyle(() => ({
-    transform: [
-      { perspective: 1200 },
-      { rotateY: `${flip.value}deg` },
-    ],
-    opacity: interpolate(flip.value, [0, 89, 90, 180], [1, 1, 0, 0]),
-  }));
-
-  const backFlipStyle = useAnimatedStyle(() => ({
-    transform: [
-      { perspective: 1200 },
-      { rotateY: `${flip.value - 180}deg` },
-    ],
-    opacity: interpolate(flip.value, [0, 89, 90, 180], [0, 0, 1, 1]),
-  }));
+  const toggleFlip = useCallback(() => {
+    setRevealed(previous => !previous);
+    void Haptics.selectionAsync().catch(() => {});
+  }, []);
 
   const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["mobile-vocabulary", scope, dueOnly, userId],
@@ -115,7 +96,8 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
     },
   });
 
-  const savedSet = useMemo(() => new Set(data?.savedWords.map(w => w.hanzi)), [data]);
+  const { words, busy: pendingWords } = useStudioBookmarks(data?.savedWords);
+  const savedSet = useMemo(() => new Set(words.map(w => w.hanzi)), [words]);
   const items = useMemo(() => {
     const search = normalize(query);
     const seen = new Set<string>();
@@ -129,9 +111,16 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
       return true;
     });
   }, [data, query, filter, savedSet, savedDue]);
-  const current = items[index % Math.max(items.length, 1)];
+  const activeIndex = index % Math.max(items.length, 1);
+  const current = items[activeIndex];
+  const clip = isSignedIn && !quiz && !isLoading && !isError && !data?.previewMode
+    ? current?.audioUrl : undefined;
+  useFocusEffect(useCallback(() => {
+    if (clip) return prepare(clip);
+  }, [clip, prepare]));
+  useEffect(() => { setBrowsePage(Math.floor(activeIndex / DECK_PAGE_SIZE)); }, [activeIndex]);
   const prompt = answer?.prompt ?? current;
-  const [ink, accent] = LEVEL_INK[(prompt?.hskLevel ?? 1)-1] ?? LEVEL_INK[0];
+  const isSaved = !!current && savedSet.has(current.hanzi);
   const quizOptions = useMemo(() => !quiz ? [] : answer?.options ??
     buildVocabularyQuizOptions(prompt ?? null, items, data?.items ?? [], round).options,
     [quiz, answer, prompt, items, data, round]);
@@ -157,19 +146,52 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
     return () => { active = false; };
   }, [storagePrefix, userId, storageRead]);
   const [message, setMessage] = useState("");
+  // Browsing is local. A pending receipt or storage recovery must only lock writes.
+  const navigationRevision = useRef(0);
+  const [bookmarkError, setBookmarkError] = useState("");
   const bookmark = useMutation({
-    mutationFn: async () => {
-      if (!current || !isSignedIn) throw new Error("Sign in to save words.");
-      await updateSavedWord(queryClient, apiFetch, await getToken(), savedSet.has(current.hanzi) ? "remove" : "save", {
-        hanzi: current.hanzi, pinyin: current.pinyin, meaning: current.english,
+    mutationKey: bookmarkKey,
+    networkMode: "always",
+    onError: (error, { word }) => {
+      setBookmarkError(word.hanzi + ": " + (/word bank/i.test(error.message)
+        ? error.message : "Couldn’t confirm the bookmark. Try again."));
+    },
+    mutationFn: async ({ word, remove }: BookmarkIntent) => {
+      if (!isSignedIn) throw new Error("Sign in to save words.");
+      const controller = new AbortController();
+      let timeout: ReturnType<typeof setTimeout> | undefined;
+      const deadline = new Promise<never>((_, reject) => {
+        timeout = setTimeout(() => {
+          controller.abort();
+          reject(new Error("Bookmark timed out"));
+        }, 15000);
       });
+      try {
+        // A token arriving after the deadline must not start a late write.
+        const token = await Promise.race([getToken(), deadline]);
+        await updateSavedWord(queryClient, async <T,>(path: string, options?: Parameters<typeof apiFetch>[1]) => {
+          try {
+            return await Promise.race([apiFetch<T>(path, { ...options, signal: controller.signal }), deadline]);
+          } catch (error) {
+            // A lost response doesn't tell us whether the server committed.
+            for (const key of ["mobile-vocabulary", "mobile-word-bank"]) {
+              void queryClient.invalidateQueries({ queryKey: [key] });
+            }
+            throw error;
+          }
+        }, token, remove ? "remove" : "save", word);
+      } finally {
+        clearTimeout(timeout);
+      }
     },
   });
-  const blocked = !storageReady || saving || !!uncertain || bookmark.isPending;
-  const resetFlip = () => {
+  const bookmarkPending = !!current && pendingWords.has(current.hanzi);
+  const bookmarkDisabled = !isSignedIn || bookmarkPending;
+  const singleCard = items.length < 2;
+  const blocked = !storageReady || saving || !!uncertain;
+  const resetFlip = useCallback(() => {
     setRevealed(false);
-    flip.value = 0;
-  };
+  }, []);
 
   function resetStudy() {
     setIndex(0);
@@ -177,35 +199,28 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
     pendingChoice.current = undefined;
     resetFlip();
     setMessage("");
-    setBrowsePage(null);
-    bookmark.reset();
+    setBrowsePage(0);
   }
   function changeScope(next: string) {
     setScope(next);
     setQuery("");
     resetStudy();
   }
-  const move = (direction: number) => {
-    if (blocked || items.length < 2) return;
+  const move = useCallback((direction: number) => {
+    if (singleCard) return;
+    navigationRevision.current++;
     resetFlip();
-    setIndex((index + items.length + direction) % items.length);
-    slide.value = direction * 64;
-    slide.value = withSpring(0, { damping: 19, stiffness: 170 });
+    setIndex(previous => (previous + items.length + direction) % items.length);
     void Haptics.selectionAsync().catch(() => {});
-  };
-  function pill(label: string, active: boolean, press: () => void) {
-    return <Pressable key={label} accessibilityRole="button" accessibilityState={{ selected: active, disabled: blocked }}
-      disabled={blocked} onPress={press} style={[styles.pill, active && styles.pillActive]}>
-      <Text style={[styles.pillText, active && styles.pillTextActive]}>{label}</Text>
-    </Pressable>;
-  }
+  }, [items.length, resetFlip, singleCard]);
+
   const refreshProgress = async () => {
     for (const key of ["mobile-quick-review", "mobile-vocab-progress", "mobile-profile", "mobile-bootstrap"]) {
       void queryClient.invalidateQueries({ queryKey: [key] });
     }
     await queryClient.invalidateQueries({ queryKey: ["mobile-vocabulary"] });
   };
-  const submitRating = async (rating: Rating, token: string) => {
+  const submitRating = async (rating: Rating, token: string, revision: number) => {
     const result = await apiFetch<{ operationId: string; progress: { masteryLevel: number } }>("/api/vocabulary/progress", {
       method: "POST", token, body: rating,
     });
@@ -219,7 +234,7 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
       // Due/New may shed this card on refresh; hold its original options until Next.
       setAnswer(pendingChoice.current);
       pendingChoice.current = undefined;
-    } else if (current?.id === rating.vocabularyId) {
+    } else if (revision === navigationRevision.current && current?.id === rating.vocabularyId) {
       resetFlip();
       if (!dueOnly && filter !== "new") setIndex((index + 1) % items.length);
     }
@@ -241,6 +256,7 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
       }
       return;
     }
+    const revision = navigationRevision.current;
     busy.current = true;
     setSaving(true);
     setMessage("");
@@ -254,7 +270,7 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
       await AsyncStorage.setItem(storagePrefix + rating.operationId, JSON.stringify(rating));
       pendingChoice.current = choice;
       setUncertain(rating);
-      await submitRating(rating, token);
+      await submitRating(rating, token, revision);
     } catch {
       setMessage("Couldn’t confirm your answer. Please try again.");
     } finally {
@@ -265,12 +281,13 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
 
   const retryRating = async () => {
     if (!uncertain || busy.current) return;
+    const revision = navigationRevision.current;
     busy.current = true;
     setSaving(true);
     try {
       const token = await getToken();
       if (!token) throw Error("Sign in required");
-      await submitRating(uncertain, token);
+      await submitRating(uncertain, token, revision);
     } catch {
       setMessage("Couldn’t confirm your answer. Please try again.");
     } finally {
@@ -281,91 +298,26 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
 
   return (
     <View style={styles.root}>
+      <StudyPainting page="vocabulary" />
       <StatusBar style="dark" />
-      <FixedStudyHeader topPadding={SPACING.lg}>
-        <Text style={styles.kicker}>SPACED REPETITION DECK</Text>
-      </FixedStudyHeader>
+      <FixedStudyHeader title="Vocabulary Studio" titleSize={34} />
       <ScrollView
+        ref={scroll}
+        {...tabInsets}
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={styles.content}
+        contentContainerStyle={[styles.content, gutters]}
         showsVerticalScrollIndicator={false}
       >
-        <Text accessibilityRole="header" style={styles.title}>Vocabulary Studio</Text>
-
-        <ScrollView
-          horizontal
-          showsHorizontalScrollIndicator={false}
-          contentContainerStyle={styles.filterRow}
-        >
-          <Pressable
-            accessibilityRole="button"
-            style={styles.toolPill}
-            onPress={() => router.push("/vocabulary/word-bank")}
-          >
-            <Text style={styles.toolPillText}>Word Bank</Text>
-          </Pressable>
-          <Pressable
-            accessibilityRole="button"
-            style={styles.toolPill}
-            onPress={() => router.push(scope ? `/vocabulary/progress?${scope}` : "/vocabulary/progress")}
-          >
-            <Text style={styles.toolPillText}>Progress</Text>
-          </Pressable>
-          <Pressable
-            accessibilityRole="button"
-            style={styles.toolPill}
-            onPress={() => router.push("/quizzes")}
-          >
-            <Text style={styles.toolPillText}>Quizzes</Text>
-          </Pressable>
-          <Pressable
-            accessibilityRole="switch"
-            accessibilityState={{ checked: showPinyin }}
-            style={styles.toolPill}
-            onPress={() => setShowPinyin((v) => !v)}
-          >
-            <Text style={styles.toolPillText}>
-              {showPinyin ? "Pinyin: On" : "Pinyin: Off"}
-            </Text>
-          </Pressable>
-        </ScrollView>
-
-        <ScrollView
-          horizontal
-          showsHorizontalScrollIndicator={false}
-          contentContainerStyle={styles.filterRow}
-        >
-          {pill("All levels", !scope, () => changeScope(""))}
-          {HSK_LEVELS.map(lvl => pill("HSK " + lvl, track === "hsk-" + lvl, () => changeScope("level=" + lvl)))}
-          {pill("Elementary I", track === "elementary-1", () => changeScope("track=elementary-1"))}
-        </ScrollView>
-        {track && !!data?.decks?.length && (
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.filterRow}>
-            {pill("All lessons", !lesson, () => changeScope(base))}
-            {data.decks.map(d => pill("Lesson " + d.number, String(d.number) === lesson,
-              () => changeScope("track=" + track + "&lesson=" + d.number)))}
-          </ScrollView>
-        )}
-        <TextInput
-          style={styles.search}
-          accessibilityLabel="Search vocabulary"
-          placeholder="Search hanzi, pinyin, or English"
-          placeholderTextColor={PAPER_THEME.subtle}
-          autoCapitalize="none"
-          editable={!blocked}
-          value={query}
-          onChangeText={value => {setQuery(value); resetStudy();}}
+        <VocabularyFilters
+          scope={scope} decks={data?.decks} filter={filter} savedDue={savedDue}
+          signedIn={!!isSignedIn} blocked={blocked} reduced={reducedMotion}
+          query={query} quiz={quiz} showPinyin={showPinyin}
+          onScope={changeScope}
+          onSearch={value => { setQuery(value); resetStudy(); }}
+          onPinyin={() => setShowPinyin(value => !value)}
+          onFilter={value => { setFilter(value); resetStudy(); }}
+          onMode={value => { setQuiz(value); resetStudy(); }}
         />
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.filterRow}>
-          {pill("All words", filter === "all", () => {setFilter("all"); resetStudy();})}
-          {pill(savedDue ? "Saved due" : "Due only", dueOnly, () => {setFilter(dueOnly ? "all" : "due"); resetStudy();})}
-          {isSignedIn && pill("Saved", filter === "saved", () => {setFilter("saved"); resetStudy();})}
-          {pill("New", filter === "new", () => {setFilter("new"); resetStudy();})}
-        </ScrollView>
-        <View style={styles.actionRow}>
-          {pill("Flashcards", !quiz, () => {setQuiz(false); resetStudy();})}
-          {pill("Quick Quiz", quiz, () => {setQuiz(true); resetStudy();})}
-        </View>
 
         {!isSignedIn && <Text style={styles.muted}>Sign in to save your answers and see due cards.</Text>}
         {saving ? <Text accessibilityLiveRegion="polite" style={styles.muted}>{uncertain ? "Checking progress…" : "Saving your answer…"}</Text>
@@ -374,8 +326,8 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
           <Text style={styles.muted}>Retry saving your last answer</Text>
         </Pressable>}
         {!storageReady && !!message && <Pressable accessibilityRole="button" onPress={() => retryStorageRead(value => value + 1)}><Text style={styles.muted}>Retry loading saved answers</Text></Pressable>}
-        {bookmark.isError && <Text accessibilityLiveRegion="polite" style={styles.muted}>
-          {/word bank/i.test(bookmark.error.message) ? bookmark.error.message : "Couldn’t confirm the bookmark. Try again."}
+        {!!bookmarkError && <Text accessibilityLiveRegion="polite" style={styles.muted}>
+          {bookmarkError}
         </Text>}
         {isLoading ? (
           <ScreenSkeleton variant={quiz ? "practice" : "flashcard"} label={quiz ? "Loading quick quiz" : "Loading flashcards"} />
@@ -415,139 +367,87 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
             </>}
           </View>
         ) : current ? (
-          <View style={styles.deckWrap}>
-            <Animated.View style={slideStyle}>
-            <Pressable style={styles.flipStage} accessibilityRole="button"
-              accessibilityLabel={current.hanzi + (showPinyin ? ", " + current.pinyin : "") +
-                (revealed ? ", " + current.english + ", hide meaning" : ", reveal meaning")}
-              accessibilityState={{expanded: revealed}}
-              onTouchStart={event => {
-                const { pageX, pageY } = event.nativeEvent;
-                start.current = { x: pageX, y: pageY };
-                swiped.current = false;
-              }}
-              onTouchMove={event => {
-                if (!start.current || blocked || items.length < 2) return;
-                const dx = event.nativeEvent.pageX - start.current.x;
-                const dy = event.nativeEvent.pageY - start.current.y;
-                if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy)) {
-                  swiped.current = true;
-                  slide.value = Math.max(-100, Math.min(100, dx * 0.6));
-                }
-              }}
-              onTouchCancel={() => { start.current = null; slide.value = withSpring(0); }}
-              onTouchEnd={event => {
-                const dx = event.nativeEvent.pageX - (start.current?.x ?? event.nativeEvent.pageX);
-                start.current = null;
-                if (swiped.current && Math.abs(dx) >= 44) move(dx > 0 ? -1 : 1);
-                else slide.value = withSpring(0);
-              }}
-              onPress={toggleFlip}>
-              <Animated.View
-                pointerEvents={revealed ? "none" : "auto"}
-                accessibilityElementsHidden={revealed}
-                importantForAccessibility={revealed ? "no-hide-descendants" : "auto"}
-                style={[styles.card, {backgroundColor: ink}, revealed && styles.flipFace, frontFlipStyle]}
-              >
-                <View style={styles.cardTop}>
-                  <Text style={[styles.cardMeta, {color: accent}]}>MANDARIO · HSK {current.hskLevel}</Text>
-                  <Text style={styles.cardMeta}>{current.partOfSpeech ?? "VOCABULARY"}</Text>
-                </View>
-                <Text numberOfLines={1} adjustsFontSizeToFit style={styles.hanzi}>{current.hanzi}</Text>
-                {showPinyin ? (
-                  <Text style={[styles.pinyin, {color: accent}]}>{current.pinyin}</Text>
-                ) : null}
-                <Text style={styles.tapHint}>Tap to reveal · Swipe to browse</Text>
-              </Animated.View>
-
-              <Animated.View
-                pointerEvents={revealed ? "auto" : "none"}
-                accessibilityElementsHidden={!revealed}
-                importantForAccessibility={!revealed ? "no-hide-descendants" : "auto"}
-                style={[styles.card, {backgroundColor: ink}, !revealed && styles.flipFace, backFlipStyle]}
-              >
-                <View style={styles.cardTop}>
-                  <Text style={[styles.cardMeta, {color: accent}]}>
-                    {current.hanzi}{showPinyin ? " · " + current.pinyin : ""}
+          <View style={[styles.deckWrap, bleed]} onLayout={event => { cardTop.current = event.nativeEvent.layout.y; }}>
+            <View style={!phone && styles.study}>
+              <VocabularyFlashcardCarousel edgeWidth={phone ? width - left - right : undefined} items={items} activeIndex={activeIndex} showPinyin={showPinyin}
+                revealed={revealed} reduced={reducedMotion} onMove={move} onFlip={toggleFlip} />
+              <View style={[styles.toolbar, phone && styles.study, phone && styles.phoneToolbar, phone && inset]}>
+                <View style={styles.nav}>
+                  <Pressable accessibilityRole="button" accessibilityLabel="Previous flashcard"
+                    accessibilityState={{ disabled: singleCard }}
+                    style={({ pressed }) => [styles.navButton, (singleCard || pressed) && styles.pressed]}
+                    disabled={singleCard} onPress={() => move(-1)}>
+                    <ArrowLeft color={PAPER_THEME.ink} size={17} />
+                  </Pressable>
+                  <Text style={styles.navCount} accessibilityLiveRegion="polite">
+                    Card {(index % items.length) + 1} / {items.length} · {vocabularyMasteryLabel(current.progress?.masteryLevel)}
                   </Text>
-                  <Text style={styles.cardMeta}>MEANING</Text>
+                  <Pressable accessibilityRole="button" accessibilityLabel="Next flashcard"
+                    accessibilityState={{ disabled: singleCard }}
+                    style={({ pressed }) => [styles.navButton, (singleCard || pressed) && styles.pressed]}
+                    disabled={singleCard} onPress={() => move(1)}>
+                    <ArrowRight color={PAPER_THEME.ink} size={17} />
+                  </Pressable>
                 </View>
-                <View style={styles.answerBox}>
-                  <Text style={[styles.english, {color: "#ffffff"}]}>{current.english}</Text>
-                  {current.exampleHanzi ? (
-                    <Text style={styles.example}>{current.exampleHanzi}</Text>
-                  ) : null}
-                  {showPinyin && current.examplePinyin && <Text style={styles.exampleEn}>{current.examplePinyin}</Text>}
-                  {current.exampleEnglish ? (
-                    <Text style={styles.exampleEn}>
-                      {current.exampleEnglish}
-                    </Text>
-                  ) : null}
+                <View style={styles.actions}>
+                  <Pressable accessibilityRole="button" accessibilityLabel={"Hear " + current.hanzi}
+                    style={({ pressed }) => [styles.tool, pressed && styles.pressed]}
+                    onPress={() => play({ url: current.audioUrl, text: current.hanzi })}>
+                    <Volume2 color={PAPER_THEME.ink} size={15} />
+                    <Text style={styles.toolText}>Listen</Text>
+                  </Pressable>
+                  <Pressable accessibilityRole="button" accessibilityLabel={revealed ? "Hide meaning" : "Reveal meaning"}
+                    accessibilityState={{ expanded: revealed }} onPress={toggleFlip}
+                    style={({ pressed }) => [styles.tool, revealed ? styles.hide : styles.reveal, pressed && styles.pressed]}>
+                    <RotateCw color={revealed ? "#244534" : "#fff"} size={15} />
+                    <Text style={[styles.toolText, { color: revealed ? "#244534" : "#fff" }]}>{revealed ? "Hide" : "Reveal"}</Text>
+                  </Pressable>
+                  <Pressable accessibilityRole="button"
+                    style={({ pressed }) => [styles.tool, isSaved && styles.saved, (bookmarkDisabled || pressed) && styles.pressed]}
+                    accessibilityState={{ selected: isSaved, disabled: bookmarkDisabled, busy: bookmarkPending }}
+                    disabled={bookmarkDisabled}
+                    accessibilityLabel={(isSaved ? "Remove " : "Save ") + current.hanzi}
+                    onPress={() => {
+                      if (bookmarkDisabled || bookmarkInFlight(queryClient, current.hanzi)) return;
+                      setBookmarkError("");
+                      bookmark.mutate({
+                        word: { hanzi: current.hanzi, pinyin: current.pinyin, meaning: current.english },
+                        remove: isSaved,
+                      });
+                    }}>
+                    <Bookmark color={PAPER_THEME.ink} fill={isSaved ? PAPER_THEME.ink : "transparent"} size={15} />
+                    <Text style={styles.toolText}>{isSaved ? "Saved" : "Save"}</Text>
+                  </Pressable>
                 </View>
-                <Text style={styles.tapHint}>Tap to flip back</Text>
-              </Animated.View>
-            </Pressable>
-            </Animated.View>
-            <View style={styles.nav}>
-              <Pressable accessibilityRole="button" accessibilityLabel="Previous flashcard"
-                style={styles.navButton} disabled={blocked || items.length < 2} onPress={() => move(-1)}>
-                <Text style={styles.english}>←</Text>
-              </Pressable>
-              <Pressable accessibilityRole="button" style={styles.audioBtn} accessibilityLabel={"Hear " + current.hanzi}
-                onPress={() => play({ url: current.audioUrl, text: current.hanzi })}>
-                <Volume2 color={PAPER_THEME.vermilion[600]} size={19} />
-              </Pressable>
-              <Text style={styles.navCount} accessibilityLiveRegion="polite">
-                {(index % items.length) + 1} / {items.length}{"\n"}{current.progress ? "Mastery " + current.progress.masteryLevel + "/5" : "New word"}
-              </Text>
-              <Pressable accessibilityRole="button" style={styles.audioBtn}
-                accessibilityState={{ selected: savedSet.has(current.hanzi), disabled: blocked || !isSignedIn }}
-                disabled={blocked || !isSignedIn}
-                accessibilityLabel={(savedSet.has(current.hanzi) ? "Remove " : "Save ") + current.hanzi}
-                onPress={() => bookmark.mutate()}>
-                <Bookmark color={savedSet.has(current.hanzi) ? PAPER_THEME.jade[600] : PAPER_THEME.subtle}
-                  fill={savedSet.has(current.hanzi) ? PAPER_THEME.jade[600] : "transparent"} size={19} />
-              </Pressable>
-              <Pressable accessibilityRole="button" accessibilityLabel="Next flashcard"
-                style={styles.navButton} disabled={blocked || items.length < 2} onPress={() => move(1)}>
-                <Text style={styles.english}>→</Text>
-              </Pressable>
-            </View>
-            <View style={styles.actionRow}>
-              <Pressable
-                accessibilityRole="button"
-                style={styles.secondaryBtn}
-                disabled={blocked}
-                onPress={() => handleRate(false)}
-              >
-                <Text style={styles.secondaryBtnText}>Still learning</Text>
-              </Pressable>
-              <Pressable
-                accessibilityRole="button"
-                style={styles.primaryBtn}
-                disabled={blocked}
-                onPress={() => handleRate(true)}
-              >
-                <Text style={styles.primaryBtnText}>Got it</Text>
-              </Pressable>
-            </View>
-            {pill(browsePage === null ? "Browse deck" : "Hide deck", browsePage !== null, () =>
-              setBrowsePage(browsePage === null ? Math.floor(index / 12) : null))}
-            {browsePage !== null && <View style={styles.deckList}>
-              {items.slice(browsePage * 12, browsePage * 12 + 12).map((word, offset) => (
-                <Pressable key={word.id} accessibilityRole="button" disabled={blocked}
-                  accessibilityState={{selected: word.id === current.id}}
-                  onPress={() => {resetFlip(); setIndex(browsePage * 12 + offset); setBrowsePage(null);}}
-                  style={[styles.option, word.id === current.id && styles.correct]}>
-                  <Text style={styles.secondaryBtnText}>{word.hanzi}{showPinyin ? " · " + word.pinyin : ""}</Text>
-                  <Text style={styles.muted}>{word.progress ? word.progress.masteryLevel + "/5" : "New"}</Text>
-                </Pressable>
-              ))}
-              <View style={styles.actionRow}>
-                {browsePage > 0 && pill("Previous page", false, () => setBrowsePage(browsePage-1))}
-                {(browsePage+1)*12 < items.length && pill("Next page", false, () => setBrowsePage(browsePage+1))}
               </View>
-            </View>}
+            </View>
+            <View style={[styles.deckWrap, phone && inset]}>
+              <View style={styles.actionRow}>
+                <Pressable
+                  accessibilityRole="button"
+                  style={({ pressed }) => [styles.secondaryBtn, (pressed || blocked) && styles.pressed]}
+                  disabled={blocked}
+                  onPress={() => handleRate(false)}
+                >
+                  <Text style={styles.secondaryBtnText}>Still learning</Text>
+                </Pressable>
+                <Pressable
+                  accessibilityRole="button"
+                  style={({ pressed }) => [styles.primaryBtn, (pressed || blocked) && styles.pressed]}
+                  disabled={blocked}
+                  onPress={() => handleRate(true)}
+                >
+                  <Text style={styles.primaryBtnText}>Got it</Text>
+                </Pressable>
+              </View>
+              <VocabularyDeck items={items} activeIndex={activeIndex} page={browsePage} onPage={setBrowsePage}
+                showPinyin={showPinyin} onSelect={next => {
+                  navigationRevision.current++;
+                  resetFlip();
+                  setIndex(next);
+                  scroll.current?.scrollTo({ y: Math.max(0, cardTop.current - SPACING.sm), animated: !reducedMotion });
+                }} />
+            </View>
           </View>
         ) : (
           <Text style={styles.muted}>
@@ -559,6 +459,29 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
               : "No vocabulary items for this level yet."}
           </Text>
         )}
+        <View style={styles.tools}>
+          <Pressable
+            accessibilityRole="button"
+            style={({ pressed }) => [styles.toolLink, pressed && styles.pressed]}
+            onPress={() => router.push("/vocabulary/word-bank")}
+          >
+            <Text style={styles.toolLinkText}>Word Bank</Text>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            style={({ pressed }) => [styles.toolLink, pressed && styles.pressed]}
+            onPress={() => router.push(scope ? `/vocabulary/progress?${scope}` : "/vocabulary/progress")}
+          >
+            <Text style={styles.toolLinkText}>Progress</Text>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            style={({ pressed }) => [styles.toolLink, pressed && styles.pressed]}
+            onPress={() => router.push("/quizzes")}
+          >
+            <Text style={styles.toolLinkText}>Quizzes</Text>
+          </Pressable>
+        </View>
       </ScrollView>
     </View>
   );
@@ -566,102 +489,42 @@ function Deck({ initialScope, initialFilter, savedDue }: { initialScope: string;
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: PAPER_THEME.bg },
-  content: { paddingHorizontal: SPACING.xl, paddingTop: SPACING.xs, paddingBottom: SPACING.xxxl, gap: SPACING.md },
+  content: { paddingTop: SPACING.xs, paddingBottom: SPACING.xxxl, gap: SPACING.md },
   kicker: {
     fontFamily: FONTS.monoBold,
     fontSize: 11,
     letterSpacing: 1.6,
     color: PAPER_THEME.vermilion[600],
   },
-  title: { fontFamily: FONTS.serif, fontSize: 34, color: PAPER_THEME.ink },
-  filterRow: { gap: SPACING.sm },
-  toolPill: {
-    minHeight: 44,
-    justifyContent: "center",
-    paddingHorizontal: 12,
-    paddingVertical: 7,
-    borderRadius: RADII.pill,
-    borderWidth: 1,
-    borderColor: PAPER_THEME.borderStrong,
-    backgroundColor: PAPER_THEME.cardSolid,
-  },
-  toolPillText: { fontFamily: FONTS.monoMedium, fontSize: 11, color: PAPER_THEME.ink },
-  pill: {
-    minHeight: 44,
-    justifyContent: "center",
-    paddingHorizontal: 14,
-    paddingVertical: 8,
-    borderRadius: RADII.pill,
-    borderWidth: 1,
-    borderColor: PAPER_THEME.border,
-    backgroundColor: PAPER_THEME.card,
-  },
-  pillActive: {
-    backgroundColor: PAPER_THEME.vermilion[500],
-    borderColor: PAPER_THEME.vermilion[500],
-  },
-  pillText: { fontFamily: FONTS.monoMedium, fontSize: 12, color: PAPER_THEME.ink },
-  pillTextActive: { color: "#ffffff" },
+  tools: { flexDirection: "row", flexWrap: "wrap", justifyContent: "space-around", gap: SPACING.sm },
+  toolLink: { minHeight: 44, justifyContent: "center", paddingHorizontal: SPACING.sm },
+  toolLinkText: { fontFamily: FONTS.outfitSemiBold, fontSize: 14, color: PAPER_THEME.vermilion[600] },
+  pressed: { opacity: 0.65 },
   muted: { fontFamily: FONTS.outfit, fontSize: 14, color: PAPER_THEME.muted },
-  search: { borderRadius: RADII.pill, borderWidth: 1, borderColor: PAPER_THEME.borderStrong,
-    paddingHorizontal: SPACING.lg, minHeight: 44, color: PAPER_THEME.ink, backgroundColor: PAPER_THEME.cardSolid },
-  nav: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
-  navCount: { flex: 1, textAlign: "center", fontSize: 13, color: PAPER_THEME.muted, fontFamily: FONTS.outfit },
-  navButton: { minWidth: 44, minHeight: 44, justifyContent: "center", borderRadius: RADII.pill, backgroundColor: PAPER_THEME.cardSolid },
+  study: { borderWidth: 1, borderRadius: 18, borderColor: "#d6d2c7", backgroundColor: "#fffdfa" },
+  phoneToolbar: { borderTopWidth: 0, borderTopLeftRadius: 0, borderTopRightRadius: 0 },
+  toolbar: { padding: SPACING.sm, gap: 6 },
+  nav: { flexDirection: "row", justifyContent: "center", alignItems: "center", gap: 3 },
+  navCount: { minWidth: 112, flexShrink: 1, textAlign: "center", fontSize: 12, color: "#52525b", fontFamily: FONTS.outfitBold },
+  navButton: { width: 44, height: 44, alignItems: "center", justifyContent: "center", borderRadius: RADII.pill,
+    backgroundColor: "#fff", borderWidth: 1, borderColor: "#e4e4e7" },
+  actions: { flexDirection: "row", flexWrap: "wrap", gap: 7 },
+  tool: { minHeight: 44, flexGrow: 1, flexBasis: 80, flexDirection: "row", alignItems: "center", justifyContent: "center",
+    paddingVertical: SPACING.sm, paddingHorizontal: SPACING.xs, gap: 6, borderRadius: RADII.pill,
+    borderWidth: 1, borderColor: "#e4e4e7", backgroundColor: "#fff" },
+  toolText: { color: PAPER_THEME.ink, fontSize: 13, fontFamily: FONTS.outfitBold, flexShrink: 1 },
+  reveal: { backgroundColor: "#195340", borderColor: "#195340" },
+  hide: { backgroundColor: "#e3eee5", borderColor: "#e3eee5" },
+  saved: { backgroundColor: "#f0fdfa", borderColor: "#0f766e" },
   quiz: { padding: SPACING.xl, gap: SPACING.md, backgroundColor: PAPER_THEME.cardSolid, borderRadius: RADII.xl },
   quizPrompt: { fontSize: 40, color: PAPER_THEME.ink, fontWeight: "600" },
   option: { flexDirection: "row", justifyContent: "space-between", gap: SPACING.md,
     borderWidth: 1, borderColor: PAPER_THEME.border, padding: SPACING.lg, borderRadius: RADII.lg, minHeight: 48 },
   correct: { borderColor: PAPER_THEME.jade[500], backgroundColor: PAPER_THEME.jade[50] },
   incorrect: { borderColor: PAPER_THEME.vermilion[500], backgroundColor: PAPER_THEME.vermilion[50] },
-  deckList: { gap: SPACING.sm },
   deckWrap: { gap: SPACING.md },
-  flipStage: { minHeight: 284 },
-  flipFace: {
-    ...StyleSheet.absoluteFillObject,
-    backfaceVisibility: "hidden",
-  },
-  card: {
-    minHeight: 284,
-    backfaceVisibility: "hidden",
-    gap: SPACING.lg,
-    backgroundColor: PAPER_THEME.cardSolid,
-    borderRadius: RADII.xl,
-    borderWidth: 1,
-    borderColor: PAPER_THEME.border,
-    padding: SPACING.xxl,
-    justifyContent: "space-between",
-    alignItems: "center",
-  },
-  cardTop: {
-    width: "100%",
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
-  },
-  cardMeta: { flexShrink: 1, fontFamily: FONTS.mono, fontSize: 11, color: "#e4e4e7" },
-  audioBtn: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
-    backgroundColor: PAPER_THEME.vermilion[50],
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  hanzi: { fontSize: 56, fontWeight: "600", color: "#ffffff", marginTop: SPACING.lg },
   pinyin: { fontFamily: FONTS.monoMedium, fontSize: 18, color: PAPER_THEME.vermilion[600], marginBottom: SPACING.md },
-  answerBox: {
-    width: "100%",
-    borderTopWidth: 1,
-    borderTopColor: "rgba(255,255,255,0.23)",
-    paddingTop: SPACING.md,
-    alignItems: "center",
-    gap: 6,
-  },
   english: { flexShrink: 1, fontFamily: FONTS.outfitSemiBold, fontSize: 18, color: PAPER_THEME.ink, textAlign: "center" },
-  example: { fontSize: 17, color: "#ffffff", textAlign: "center" },
-  exampleEn: { fontFamily: FONTS.outfit, fontSize: 14, color: "#e4e4e7", textAlign: "center" },
-  tapHint: { fontFamily: FONTS.mono, fontSize: 11, color: "#e4e4e7", textAlign: "center" },
   actionRow: { flexDirection: "row", gap: SPACING.md },
   secondaryBtn: {
     flex: 1,

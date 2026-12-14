@@ -61,6 +61,9 @@ export const LITHO_THEME = {
 } as const;
 
 export const NOVU_THEME = {
+  tapInk: "#28261f",
+  tapHand: "#fff8ea",
+  tapRing: "#bd4938",
   bg: "#e9e6e1",
   ink: "#0b0b0b",
   mute: "#77736d",
@@ -112,4 +115,32 @@ export const RADII = {
   lg: 22,
   xl: 28,
   pill: 999,
+} as const;
+
+// HSK Listening Lab — the tape / transcript palette in app/learn/hsk/listening/listening.css.
+export const LISTENING_THEME = {
+  backdrop: "#e7dac5",
+  ink: "#29251e",
+  muted: "#685f52",
+  paper: "#fffaf0",
+  margin: "#f5efe3",
+  card: "#fffdf7",
+  rule: "#d6ccbb",
+  control: "#9c9888",
+  jade: "#254e41",
+  sage: "#e2e9dd",
+  sageBorder: "#b5cbb8",
+  clay: "#a85124",
+  clayBorder: "#8f421b",
+  night: "#241e18",
+  ivory: "#fff9ea",
+  honey: "#f5d6a1",
+  tape: "#eee4d1",
+  tapeBorder: "#c9bda7",
+  tapeEdge: "#b8aa91",
+  spool: "#39382f",
+  missed: "#8a4b14",
+  missedBg: "#fdf2e4",
+  wrong: "#943828",
+  tones: ["", "#c0392b", "#b76312", "#257447", "#2854a8", "#766456"],
 } as const;

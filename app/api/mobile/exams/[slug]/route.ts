@@ -48,6 +48,7 @@ export async function GET(
       where: { slug },
       select: {
         ...mobileExamSelect,
+        ...(userId ? { _count: { select: { attempts: { where: { userId } } } } } : {}),
         questions: { select: { section: true } },
         category: { select: { name: true, slug: true } },
       },
@@ -69,11 +70,17 @@ export async function GET(
         })
       : null;
 
-    const { questions, ...summary } = exam;
+    const { questions, _count, ...summary } = exam;
     const paper = parsePaperConfig(exam.paperConfig);
     return mobileJson({
       exam: mobileExamSummary(summary, questions),
-      listening: paper ? { audioUrl: paper.audioUrl, listeningSeconds: paper.listeningSeconds } : null,
+      // Whitelist only learner-facing fields, never the internal source digest.
+      listening: paper ? {
+        audioUrl: paper.audioUrl, listeningSeconds: paper.listeningSeconds,
+        transferSeconds: paper.transferSeconds, readingSeconds: paper.readingSeconds,
+        writingSeconds: paper.writingSeconds,
+      } : null,
+      hasPreviousAttempt: Boolean(activeAttempt || _count?.attempts),
       activeAttempt: activeAttempt
         ? {
             attemptId: activeAttempt.id,

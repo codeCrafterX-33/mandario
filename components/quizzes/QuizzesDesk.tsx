@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore, type KeyboardEvent } from "react";
+import { Suspense, use, useEffect, useState, useSyncExternalStore, type KeyboardEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -8,14 +8,17 @@ import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, BookOpen, ChevronDown, Headp
 import { ExamType } from "@/generated/prisma/enums";
 import type { quizCatalog } from "@/lib/quiz-catalog";
 import { booklets, elementaryPlates } from "./booklets";
+import { PendingQuizCounts, PendingWorkbook, PendingWorkbookDetails } from "./QuizLoading";
 import "./quizzes-desk.css";
 
 type Catalog = ReturnType<typeof quizCatalog>;
+type CatalogSource = Catalog | Promise<Catalog>;
 export type CheckpointCardData = Catalog["checkpoints"][number];
 export type SkillDrillCardData = Catalog["skillDrills"][number];
 type ElementaryQuiz = Catalog["elementaryCheckpoints"][number];
 type ElementaryUnit = Pick<ElementaryQuiz, "title" | "lessonRange" | "description"> & { unitNumber: number };
-type DeskProps = Catalog & {
+type DeskProps = {
+  catalog: CatalogSource;
   initialLevel?: number;
   initialTrack?: string;
   elementaryUnits: ElementaryUnit[];
@@ -23,6 +26,10 @@ type DeskProps = Catalog & {
 type Filter = "all" | number;
 
 const levelNames = ["", "一级", "二级", "三级", "四级", "五级", "六级"];
+
+function useCatalog(catalog: CatalogSource) {
+  return "then" in catalog ? use(catalog) : catalog;
+}
 
 function checkpointDetails(quiz: CheckpointCardData | ElementaryQuiz) {
   const { duration, questionCount, subjects } = quiz;
@@ -34,22 +41,28 @@ function countLabel(count: number, singular: string) {
   return `${count} ${singular}${count === 1 ? "" : "s"}`;
 }
 
-function CoursePicker({ checkpoints, elementaryCheckpoints, elementaryUnits, skillDrills }: DeskProps) {
+function QuizCounts({ catalog, elementary }: { catalog: CatalogSource; elementary: boolean }) {
+  const { checkpoints, elementaryCheckpoints, skillDrills } = useCatalog(catalog);
+  if (elementary) {
+    return <> · {elementaryCheckpoints.length ? countLabel(elementaryCheckpoints.length, "checkpoint") : "Lesson review only"}</>;
+  }
+  return (
+    <>
+      {checkpoints.length > 0 && <> · {countLabel(checkpoints.length, "checkpoint")}</>}
+      {skillDrills.length > 0 && <> · {countLabel(skillDrills.length, "skill drill")}</>}
+    </>
+  );
+}
+
+function CoursePicker({ catalog, elementaryUnits }: DeskProps) {
   const courses = [
     {
       track: "hsk", title: "Mandario HSK", chinese: "实用汉语", illustration: "hsk-3/neighbors",
-      details: [
-        "HSK 1–6",
-        checkpoints.length && countLabel(checkpoints.length, "checkpoint"),
-        skillDrills.length && countLabel(skillDrills.length, "skill drill"),
-      ].filter(Boolean).join(" · "),
+      details: "HSK 1–6",
     },
     {
       track: "elementary-1", title: "Elementary Comprehensive I", chinese: "发展汉语", illustration: "hsk-2/classroom",
-      details: [
-        countLabel(elementaryUnits.length, "textbook unit"),
-        elementaryCheckpoints.length ? countLabel(elementaryCheckpoints.length, "checkpoint") : "Lesson review only",
-      ].join(" · "),
+      details: countLabel(elementaryUnits.length, "textbook unit"),
     },
   ];
   return (
@@ -73,7 +86,12 @@ function CoursePicker({ checkpoints, elementaryCheckpoints, elementaryUnits, ski
             />
             <div className="qdesk-course-name">
               <h2><span className="qdesk-seal" lang="zh-Hans" aria-hidden>{chinese}</span>{title}</h2>
-              <p>{details}</p>
+              <p>
+                {details}
+                <Suspense fallback={<PendingQuizCounts elementary={track === "elementary-1"} />}>
+                  <QuizCounts catalog={catalog} elementary={track === "elementary-1"} />
+                </Suspense>
+              </p>
             </div>
             <span className="qdesk-open">Open workbook <ArrowRight size={18} aria-hidden /></span>
           </Link>
@@ -83,7 +101,18 @@ function CoursePicker({ checkpoints, elementaryCheckpoints, elementaryUnits, ski
   );
 }
 
-function WorkbookHeader({ elementary = false, details }: { elementary?: boolean; details: string }) {
+type WorkbookProps = { elementary: boolean; catalog: CatalogSource };
+
+function WorkbookDetails({ elementary, catalog }: WorkbookProps) {
+  const { elementaryCheckpoints, checkpoints } = useCatalog(catalog);
+  if (elementary && !elementaryCheckpoints.length) {
+    return <p>Quizzes aren’t available yet. You can still review each unit’s lessons.</p>;
+  }
+  const details = sharedDetails(elementary ? elementaryCheckpoints : checkpoints);
+  return details ? <p>{details}</p> : null;
+}
+
+function WorkbookHeader({ elementary, catalog }: WorkbookProps) {
   return (
     <>
       <nav className="qdesk-browse" aria-label="Course navigation">
@@ -95,7 +124,9 @@ function WorkbookHeader({ elementary = false, details }: { elementary?: boolean;
       <header className="qdesk-cover">
         <div>
           <h1>{elementary ? "Elementary Comprehensive I" : "Mandario HSK quizzes"}</h1>
-          {details && <p>{details}</p>}
+          <Suspense fallback={<PendingWorkbookDetails />}>
+            <WorkbookDetails elementary={elementary} catalog={catalog} />
+          </Suspense>
         </div>
       </header>
     </>
@@ -293,36 +324,43 @@ function sharedDetails(quizzes: (CheckpointCardData | ElementaryQuiz)[]) {
   return first && quizzes.every(quiz => checkpointDetails(quiz) === first) ? first : "";
 }
 
-function ElementaryWorkbook({ elementaryUnits, elementaryCheckpoints }: DeskProps) {
+function ElementaryWorkbook({ elementaryUnits, catalog }: DeskProps) {
+  const { elementaryCheckpoints } = useCatalog(catalog);
   const available = new Map<number, ElementaryQuiz>(elementaryCheckpoints.map(quiz => [quiz.unitNumber, quiz]));
   const details = sharedDetails(elementaryCheckpoints);
   return (
-    <>
-      <WorkbookHeader elementary details={available.size ? details : "Quizzes aren’t available yet. You can still review each unit’s lessons."} />
-      <div className="qdesk-workbook qdesk-elementary">
-        <div className="qdesk-pages">
-          <section className="qdesk-section" aria-labelledby="elementary-units">
-            <header>
-              <h2 id="elementary-units"><span className="qdesk-seal" lang="zh-Hans" aria-hidden>综合</span> Unit checkpoints</h2>
-            </header>
-            <ul>
-              {elementaryUnits.map(unit => (
-                <CheckpointRow
-                  key={unit.unitNumber}
-                  quiz={{ ...unit, checkpoint: available.get(unit.unitNumber) }}
-                  showDetails={!details}
-                  showUnavailable={available.size > 0}
-                />
-              ))}
-            </ul>
-          </section>
-        </div>
+    <div className="qdesk-workbook qdesk-elementary">
+      <div className="qdesk-pages">
+        <section className="qdesk-section" aria-labelledby="elementary-units">
+          <header>
+            <h2 id="elementary-units"><span className="qdesk-seal" lang="zh-Hans" aria-hidden>综合</span> Unit checkpoints</h2>
+          </header>
+          <ul>
+            {elementaryUnits.map(unit => (
+              <CheckpointRow
+                key={unit.unitNumber}
+                quiz={{ ...unit, checkpoint: available.get(unit.unitNumber) }}
+                showDetails={!details}
+                showUnavailable={available.size > 0}
+              />
+            ))}
+          </ul>
+        </section>
       </div>
-    </>
+    </div>
   );
 }
 
-function HskWorkbook({ checkpoints, skillDrills, requested }: DeskProps & { requested?: number }) {
+function HskWorkbook({ catalog, requested, jumpTo }: {
+  catalog: CatalogSource;
+  requested?: number;
+  jumpTo?: string;
+}) {
+  const { checkpoints, skillDrills } = useCatalog(catalog);
+  // A bookmarked fragment can only scroll once the requested section exists.
+  useEffect(() => {
+    if (jumpTo) document.getElementById(jumpTo)?.scrollIntoView();
+  }, [jumpTo]);
   const groups = new Map<number, CheckpointCardData[]>();
   for (const quiz of checkpoints) {
     const group = groups.get(quiz.hskLevel) ?? [];
@@ -334,32 +372,29 @@ function HskWorkbook({ checkpoints, skillDrills, requested }: DeskProps & { requ
   const hasIndex = groups.size > 0;
 
   return (
-    <>
-      <WorkbookHeader details={details} />
-      <div className="qdesk-workbook" id="quiz-index">
+    <div className="qdesk-workbook" id="quiz-index">
+      {hasIndex && (
+        <LevelIndex groups={groups} selected={selected} count={checkpoints.length} drills={skillDrills.length} />
+      )}
+      <div className="qdesk-pages">
         {hasIndex && (
-          <LevelIndex groups={groups} selected={selected} count={checkpoints.length} drills={skillDrills.length} />
+          <div role="tabpanel" id="checkpoint-list" aria-labelledby={`filter-${selected}`}>
+            {[...groups].map(([level, entries]) => selected === "all" || selected === level ? (
+              <section className="qdesk-section" aria-labelledby={`hsk-${level}`} key={level}>
+                <header>
+                  <h2 id={`hsk-${level}`}><span className="qdesk-seal" lang="zh-Hans" aria-hidden>{levelNames[level]}</span> HSK {level}</h2>
+                </header>
+                <ul>
+                  {entries.map(quiz => <CheckpointRow key={quiz.id} quiz={quiz} showDetails={!details} />)}
+                </ul>
+              </section>
+            ) : null)}
+          </div>
         )}
-        <div className="qdesk-pages">
-          {hasIndex && (
-            <div role="tabpanel" id="checkpoint-list" aria-labelledby={`filter-${selected}`}>
-              {[...groups].map(([level, entries]) => selected === "all" || selected === level ? (
-                <section className="qdesk-section" aria-labelledby={`hsk-${level}`} key={level}>
-                  <header>
-                    <h2 id={`hsk-${level}`}><span className="qdesk-seal" lang="zh-Hans" aria-hidden>{levelNames[level]}</span> HSK {level}</h2>
-                  </header>
-                  <ul>
-                    {entries.map(quiz => <CheckpointRow key={quiz.id} quiz={quiz} showDetails={!details} />)}
-                  </ul>
-                </section>
-              ) : null)}
-            </div>
-          )}
-          {skillDrills.length > 0 && <Drills drills={skillDrills} hasIndex={hasIndex} />}
-          {!hasIndex && !skillDrills.length && <p>No quizzes are available yet. Visit the HSK bookshelves to study a lesson.</p>}
-        </div>
+        {skillDrills.length > 0 && <Drills drills={skillDrills} hasIndex={hasIndex} />}
+        {!hasIndex && !skillDrills.length && <p>No quizzes are available yet. Visit the HSK bookshelves to study a lesson.</p>}
       </div>
-    </>
+    </div>
   );
 }
 
@@ -377,18 +412,25 @@ export function QuizzesDesk(props: DeskProps) {
   // drills below the HSK index, even when the initial HTML is the chooser.
   const hash = useSyncExternalStore(subscribeToFragment, () => window.location.hash, () => "");
   const legacyJump = !track && !hasLevel && /^#(skill-drills|quiz-drills|quiz-index|hsk-[1-6])$/.test(hash);
-  useEffect(() => {
-    if (legacyJump) document.getElementById(hash.slice(1))?.scrollIntoView();
-  }, [hash, legacyJump]);
+  const elementary = track === "elementary-1";
+  const workbook = elementary || track === "hsk" || hasLevel || legacyJump;
 
   return (
     <main className="qdesk-stage">
       <div className="qdesk-wrap">
-        {track === "elementary-1"
-          ? <ElementaryWorkbook {...props} />
-          : track === "hsk" || hasLevel || legacyJump
-            ? <HskWorkbook {...props} requested={requested} />
-            : <CoursePicker {...props} />}
+        {workbook ? (
+          <>
+            <WorkbookHeader catalog={props.catalog} elementary={elementary} />
+            <Suspense
+              key={elementary ? "elementary-1" : "hsk"}
+              fallback={<PendingWorkbook elementary={elementary} level={hasLevel ? requested : undefined} />}
+            >
+              {elementary
+                ? <ElementaryWorkbook {...props} />
+                : <HskWorkbook catalog={props.catalog} requested={requested} jumpTo={legacyJump ? hash.slice(1) : undefined} />}
+            </Suspense>
+          </>
+        ) : <CoursePicker {...props} />}
       </div>
     </main>
   );

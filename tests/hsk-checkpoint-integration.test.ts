@@ -118,11 +118,13 @@ test("DB-backed web and mobile catalogs order units numerically, preserve drills
     ...mocks, [resolve("lib/mobile-api.ts")]: mobileApi,
   });
   const element = await page({ searchParams: Promise.resolve({ level: "6" }) });
-  const html = renderToStaticMarkup(element);
+  const catalog = await element.props.catalog;
+  const html = renderToStaticMarkup(React.cloneElement(element, { catalog }));
   const api = await (await mobile.GET()).json();
   assert.equal(api.previewMode, false);
-  assert.deepEqual(api.checkpoints, element.props.checkpoints);
-  assert.deepEqual(api.skillDrills, element.props.skillDrills);
+  assert.deepEqual(api.checkpoints, catalog.checkpoints);
+  assert.deepEqual(api.skillDrills, catalog.skillDrills);
+  assert.deepEqual(api.elementaryCheckpoints, catalog.elementaryCheckpoints);
   assert.deepEqual(api.skillDrills.map((d: { slug: string }) => d.slug), ["hsk-1-listening-drill", "hsk-2-reading-grammar-quiz"]);
   assert.deepEqual(api.checkpoints.map((cp: { slug: string }) => cp.slug), hskUnitCheckpoints.map(cp => cp.slug));
   assert.deepEqual([...html.matchAll(/HSK 6 · Unit (\d+)/g)].map(match => Number(match[1])), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);

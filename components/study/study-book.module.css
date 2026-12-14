@@ -4,7 +4,7 @@
   margin-inline: auto;
   perspective: 1800px;
 }
-.opening { perspective: 1800px; }
+.opening { --book-depth: 1800px; perspective: var(--book-depth); }
 .spread { display: grid; grid-template-columns: minmax(0, 1fr); }
 .readerBook.spread {
   --book-top: 8px;
@@ -92,14 +92,14 @@
   to { transform: rotateY(0deg); opacity: 1; visibility: visible; }
 }
 @keyframes next-page {
-  from { transform: rotateY(0deg); opacity: 1; }
+  from { transform: var(--leaf-projection, ) rotateY(0deg); opacity: 1; }
   80% { opacity: 1; }
-  to { transform: rotateY(-88deg); opacity: 0; }
+  to { transform: var(--leaf-projection, ) rotateY(-88deg); opacity: 0; }
 }
 @keyframes previous-page {
-  from { transform: rotateY(-88deg); opacity: 0; }
+  from { transform: var(--leaf-projection, ) rotateY(-88deg); opacity: 0; }
   20% { opacity: 1; }
-  to { transform: rotateY(0deg); opacity: 1; }
+  to { transform: var(--leaf-projection, ) rotateY(0deg); opacity: 1; }
 }
 
 @media (min-width: 1024px) {
@@ -319,4 +319,16 @@
 
 @media (max-width: 1023px) {
   .expandedReader .spread { overflow: clip; overflow-clip-margin: 8px; }
+  /* WebKit can flatten ancestor perspective when the reader clips the page.
+     Project the single leaf around the same book center, measured from its
+     left-center hinge. Only the 180° desktop spread needs a second face. */
+  .opening:has(.turnSheet) {
+    perspective: none;
+    --eye-x: calc(50% + (var(--book-right) - var(--book-left)) / 2);
+    --eye-y: calc((var(--book-bottom) - var(--book-top)) / 2);
+    --leaf-projection: translate(var(--eye-x), var(--eye-y)) perspective(var(--book-depth))
+      translate(calc(-1 * var(--eye-x)), calc(-1 * var(--eye-y)));
+  }
+  .turnSheet { transform-style: flat; }
+  .turnSheet .sheetBack { display: none; }
 }

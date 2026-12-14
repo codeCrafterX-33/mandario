@@ -1,15 +1,15 @@
+import { StudyPainting } from "@/components/StudyPainting";
 import React from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
-import { Image as ExpoImage } from "expo-image";
 import { Redirect, useLocalSearchParams, useRouter } from "expo-router";
 import { LaoshiMessage } from "@/components/LaoshiMessage";
 import { FixedStudyHeader } from "@/components/FixedStudyHeader";
+import { useTabScrollInsets } from "@/components/tabClearance";
 import { ContinueLearning } from "@/features/learn/ContinueLearning";
 import { CourseChooser } from "@/features/learn/CourseChooser";
 import { CourseTools } from "@/features/learn/CourseTools";
 import { courseLibraryDestination } from "@/features/learn/courseRoutes";
 import { useCourseLibrary } from "@/features/learn/useCourseLibrary";
-import { assetUrl } from "@/api/client";
 import { FONTS, SPACING } from "@/theme/tokens";
 
 export default function LearnScreen() {
@@ -21,13 +21,13 @@ export default function LearnScreen() {
 
 function CourseLibrary() {
   const router = useRouter();
+  const tabInsets = useTabScrollInsets();
   const { data, isError, refetch, study } = useCourseLibrary();
   return (
     <View style={styles.root}>
-      <ExpoImage source={{ uri: assetUrl("/images/mandario/learn-study-painting.webp") }} style={StyleSheet.absoluteFill} contentFit="cover" contentPosition="top" />
-      <View style={styles.wash} />
-      <FixedStudyHeader maxWidth={1080} horizontalPadding={22} />
-      <ScrollView contentContainerStyle={styles.content}>
+      <StudyPainting page="learn" />
+      <FixedStudyHeader title="Learn" maxWidth={1080} horizontalPadding={22} />
+      <ScrollView {...tabInsets} contentContainerStyle={styles.content}>
         <ContinueLearning study={study} />
         <Pressable accessibilityRole="button" accessibilityLabel="Learning Dashboard"
           style={({ pressed }) => [styles.dashboard, pressed && styles.dashboardPressed]}
@@ -61,7 +61,6 @@ function CourseLibrary() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: "#f7f1e3" },
-  wash: { ...StyleSheet.absoluteFillObject, backgroundColor: "rgba(247,241,227,.48)" },
   content: { maxWidth: 1080, width: "100%", alignSelf: "center", paddingHorizontal: 22, paddingTop: SPACING.lg, paddingBottom: 72, gap: 16 },
   dashboard: {
     minHeight: 44, flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 12,

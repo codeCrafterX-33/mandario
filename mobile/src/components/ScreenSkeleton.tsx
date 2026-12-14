@@ -1,8 +1,8 @@
 import React from "react";
 import { StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
-import { PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
+import { HEADER_TARGET, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
-type Variant = "lesson" | "shelf" | "dashboard" | "list" | "cards" | "reader" | "exam" | "profile" | "practice"
+type Variant = "lesson" | "shelf" | "dashboard" | "list" | "cards" | "note" | "noteCover" | "review" | "reader" | "exam" | "profile" | "practice"
   | "activity" | "grid" | "flashcard" | "line" | "summary" | "listening" | "characters";
 
 type Props = {
@@ -21,6 +21,8 @@ const light = "rgba(255,247,230,0.22)";
 function Bar({ w = "100%", h = 12, color = ink }: { w?: ViewStyle["width"]; h?: number; color?: string }) {
   return <View style={{ width: w, height: h, borderRadius: Math.min(12, h / 2), backgroundColor: color }} />;
 }
+
+export { Bar as SkeletonBar };
 
 function Summary({ dark = false }: { dark?: boolean }) {
   return <View style={s.stack}>
@@ -106,6 +108,29 @@ function Book({ shelf }: { shelf: boolean }) {
 
 function Layout({ variant, count, tone }: Props) {
   switch (variant) {
+    case "review": return <>
+      <Bar h={HEADER_TARGET} color={seal} />
+      {[0, 1, 2].map(i => <View key={i} style={s.panel}>
+        <View style={[s.row, s.spread]}><Bar w="52%" /><Bar w="18%" color={seal} /></View>
+        <Bar color={paper} /><Bar w="68%" color={paper} />
+        <Bar w="56%" h={SPACING.xxl} />
+        <View style={[s.row, s.spread, s.compact]}><Bar w="32%" color={jade} /><Bar w="28%" /></View>
+      </View>)}
+    </>;
+    case "note":
+    case "noteCover": return <View style={s.note}>
+      {variant === "note" && <View style={s.noteTabs}>
+        <Bar w={HEADER_TARGET} color={jade} /><Bar w={HEADER_TARGET} color={paper} />
+      </View>}
+      <View style={s.fill}>
+        <View style={s.noteCover}>
+          <Bar w="48%" h={SPACING.sm} color={light} />
+          <Bar w="16%" h={2} color={light} />
+          <Bar w="34%" h={SPACING.xl} color={light} />
+          <Bar w="26%" h={SPACING.sm} color={light} />
+        </View>
+      </View>
+    </View>;
     case "line": return <View style={s.line}><Bar w="48%" color={tone === "dark" ? light : ink} /></View>;
     case "summary": return <Summary dark={tone === "dark"} />;
     case "list": return <Rows count={count ?? 4} dark={tone === "dark"} />;
@@ -164,13 +189,14 @@ function Layout({ variant, count, tone }: Props) {
 // Static ink on paper: no timers, moving gradients or delayed handoff to real content.
 // Expose the wait as one item, never as dozens of fake tappable controls.
 export function ScreenSkeleton(props: Props) {
+  const note = props.variant === "note" || props.variant === "noteCover";
   return (
     <View accessible={!props.decorative} accessibilityRole={props.decorative ? undefined : "progressbar"}
       accessibilityState={props.decorative ? undefined : { busy: true }}
       accessibilityLabel={props.decorative ? undefined : props.label}
       accessibilityLiveRegion={props.decorative ? "none" : "polite"} pointerEvents="none"
-      style={[s.root, props.style]}>
-      <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={s.layout}>
+      style={[s.root, note && s.fill, props.style]}>
+      <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={[s.layout, note && s.fill]}>
         <Layout {...props} />
       </View>
     </View>
@@ -180,6 +206,12 @@ export function ScreenSkeleton(props: Props) {
 const s = StyleSheet.create({
   root: { alignSelf: "stretch" },
   layout: { gap: 14 },
+  note: { flex: 1, paddingHorizontal: SPACING.xl },
+  noteTabs: { flexDirection: "row", alignItems: "center", justifyContent: "space-around", marginTop: SPACING.md,
+    height: HEADER_TARGET + 1, borderBottomWidth: 1, borderColor: PAPER_THEME.border },
+  noteCover: { width: "100%", height: "65%", maxWidth: 576, maxHeight: 576, marginTop: SPACING.xxxl,
+    alignSelf: "center", alignItems: "center", justifyContent: "center", gap: SPACING.xl,
+    borderRadius: RADII.sm, backgroundColor: jade },
   line: { height: 23, justifyContent: "center" },
   row: { flexDirection: "row", gap: 10, alignItems: "center" },
   spread: { justifyContent: "space-between" },

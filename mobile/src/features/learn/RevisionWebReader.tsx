@@ -42,9 +42,22 @@ export function RevisionWebReader(props: Props) {
   return <EmbeddedBook key={JSON.stringify([props.owner ?? null, props.lesson.slug])} WebView={WebView} {...props} />;
 }
 
-function EmbeddedBook({ lesson, owner, illustration, grammarIllustrations, supplement, glossary, backLabel, onBack, onPractise, onNotes, onReadingModeChange, WebView }: Props & { WebView: WebViewComponent }) {
+type NoteProps = {
+  note: { title: string; pages: readonly { id: string; text: string }[] };
+  bookmarkKey: string;
+  onReadingModeChange: Props["onReadingModeChange"];
+  fallback: React.ReactNode;
+};
+
+export function NoteBookReader(props: NoteProps) {
+  const WebView = useMemo(getNativeWebView, []);
+  return WebView ? <EmbeddedBook WebView={WebView} {...props} /> : props.fallback;
+}
+
+function EmbeddedBook(props: (Props | NoteProps) & { WebView: WebViewComponent }) {
+  const { WebView, onReadingModeChange } = props;
   const web = useRef<WebViewHandle>(null);
-  const bookmarkKey = `mandario:revision-bookmark:${owner ?? "preview"}:${lesson.slug}`;
+  const bookmarkKey = "note" in props ? props.bookmarkKey : `mandario:revision-bookmark:${props.owner ?? "preview"}:${props.lesson.slug}`;
   const currentBookmark = useRef<string | null>(null);
   const writeQueue = useRef(Promise.resolve());
   const [loadedBookmark, setLoadedBookmark] = useState(false);
@@ -75,8 +88,6 @@ function EmbeddedBook({ lesson, owner, illustration, grammarIllustrations, suppl
     return () => clearTimeout(timeout);
   }, [loadedBookmark, ready, error, retry, fail]);
 
-  const track = lesson.trackId?.startsWith("hsk-") ? "Mandario HSK " + lesson.trackId.slice(4) : "Elementary Comprehensive I";
-  const label = `${track} · Lesson ${lesson.number}`;
   const assetOrigin = publicRevisionAssetOrigin(assetUrl("/")) ?? "https://images.invalid";
   const source = useMemo(() => ({
     html: REVISION_NATIVE_HTML.replaceAll("__MANDARIO_REVISION_ASSET_ORIGIN__", assetOrigin),
@@ -84,6 +95,13 @@ function EmbeddedBook({ lesson, owner, illustration, grammarIllustrations, suppl
   }), [assetOrigin]);
 
   function mount() {
+    if ("note" in props) {
+      web.current?.injectJavaScript(buildRevisionMount({ note: props.note, bookmark: currentBookmark.current }));
+      return;
+    }
+    const { lesson, illustration, grammarIllustrations, supplement, glossary, backLabel } = props;
+    const track = lesson.trackId?.startsWith("hsk-") ? "Mandario HSK " + lesson.trackId.slice(4) : "Elementary Comprehensive I";
+    const label = `${track} · Lesson ${lesson.number}`;
     web.current?.injectJavaScript(buildRevisionMount({
       lesson, illustration, grammarIllustrations, supplement, glossary, label,
       bookmark: currentBookmark.current, assetOrigin, backLabel,
@@ -105,9 +123,9 @@ function EmbeddedBook({ lesson, owner, illustration, grammarIllustrations, suppl
     if (!readyRef.current) return;
     switch (message.type) {
       case "reading": onReadingModeChange(message.active); return;
-      case "back": onBack(); return;
-      case "practice": onPractise(); return;
-      case "notes": onNotes(); return;
+      case "back": if ("lesson" in props) props.onBack(); return;
+      case "practice": if ("lesson" in props) props.onPractise(); return;
+      case "notes": if ("lesson" in props) props.onNotes(); return;
       case "speak": void play({ text: message.text }); return;
       case "bookmark": {
         const value = message.value;
@@ -120,6 +138,7 @@ function EmbeddedBook({ lesson, owner, illustration, grammarIllustrations, suppl
     }
   }
 
+  if (error && "note" in props) return props.fallback;
   if (error) return <View style={styles.message}>
     <Text accessibilityRole="alert" style={styles.title}>The revision book couldn’t open.</Text>
     <Pressable accessibilityRole="button" onPress={() => {
@@ -133,7 +152,7 @@ function EmbeddedBook({ lesson, owner, illustration, grammarIllustrations, suppl
       key={retry}
       ref={web}
       source={source}
-      accessibilityLabel={`${lesson.title} revision book`}
+      accessibilityLabel={"note" in props ? props.note.title : `${props.lesson.title} revision book`}
       originWhitelist={["*"]}
       onShouldStartLoadWithRequest={(request) => isRevisionDocument(request.url)}
       javaScriptEnabled
@@ -160,7 +179,9 @@ function EmbeddedBook({ lesson, owner, illustration, grammarIllustrations, suppl
       style={styles.web}
     />}
     {!ready && <View pointerEvents="none" style={styles.loading}>
-      <ScreenSkeleton variant="reader" label="Loading revision book" style={styles.reader} />
+      {"note" in props
+        ? <ScreenSkeleton variant="noteCover" label="Loading study note" />
+        : <ScreenSkeleton variant="reader" label="Loading revision book" style={styles.reader} />}
     </View>}
     {bookmarkError && <View style={styles.notice}>
       <Text accessibilityRole="alert" style={styles.title}>Couldn’t save this bookmark on your device.</Text>

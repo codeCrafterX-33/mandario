@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { test } from "node:test";
+import { act } from "react";
 import textbook from "../../content/course/elementary-1/manifest.json" with { type: "json" };
 import records from "../../content/course/elementary-1/unit-checkpoints.json" with { type: "json" };
 import { screen } from "./study-screen-host.mjs";
@@ -20,13 +21,85 @@ async function open(t, params, data = catalog, width = 390) {
   const ui = await screen(t, "quizzes/index", async (path, options) => {
     assert.equal(path, "/api/mobile/quizzes");
     assert.equal(options, undefined);
-    return data;
+    return typeof data === "function" ? data() : data;
   }, {
     "expo-router": { useLocalSearchParams: () => params, useRouter: () => ({ push: href => routes.push(href) }) },
     "react-native": { useWindowDimensions: () => ({ width, height: 650, fontScale: width === 320 ? 2 : 1 }) },
-  });
+    "./usePreviousPage": { usePreviousPage: () => ({ label: "Study", goBack: () => routes.push("back") }) },
+    "lucide-react-native": { ChevronLeft: () => null },
+  }, { "@/components/StudioHeader": "../src/components/StudioHeader.tsx" });
   return { ...ui, routes };
 }
+
+const illustrations = ui => ui.all("image").map(image => image.source?.uri)
+  .filter(uri => uri?.includes("/images/mandario/course/"));
+
+test("while totals load, both course links, their paintings and navigation work, even on a failed request", async t => {
+  const request = Promise.withResolvers();
+  const ui = await open(t, {}, request.promise, 320);
+  assert.ok(ui.button(/^Back to Study$/));
+  assert.equal(ui.all("menu").length, 1);
+  assert.deepEqual(ui.busyLabels(), []);
+  assert.match(ui.text(), /Choose the course/);
+  const counts = ui.all("view").filter(v => v.testID === "quiz-count-loading");
+  assert.equal(counts.length, 2);
+  assert.ok(counts.every(v => v.accessibilityElementsHidden && v.pointerEvents === "none"));
+  const art = illustrations(ui);
+  assert.match(art[0], /hsk-3\/neighbors.webp/);
+  assert.match(art[1], /hsk-2\/classroom.webp/);
+  await ui.press(/^Mandario HSK 1–6\. Open workbook$/);
+  await act(async () => request.reject(new Error("offline")));
+  assert.deepEqual(illustrations(ui), art);
+  assert.ok(!ui.all("view").some(v => v.testID === "quiz-count-loading"));
+  assert.ok(ui.button(/Try again/));
+  await ui.press(/^Elementary Comprehensive I\. Open workbook$/);
+  assert.deepEqual(ui.routes.map(route => route.params.track), ["hsk", "elementary-1"]);
+});
+
+test("pending workbooks retain real course headers and first illustrations, with no fake controls or progress", async t => {
+  for (const [params, heading, art, width] of [
+    [{ track: "hsk" }, "Mandario HSK 1–6", "hsk-2/coffee", 390],
+    [{ level: "6" }, "Mandario HSK 1–6", "hsk-2/opinion", 390],
+    [{ track: "elementary-1" }, "Elementary Comprehensive I", "hsk-3/meeting", 390],
+    [{ track: "elementary-1" }, "Elementary Comprehensive I", null, 320],
+    [{ level: "1" }, "Mandario HSK 1–6", null, 320],
+  ]) {
+    const request = Promise.withResolvers();
+    const ui = await open(t, params, request.promise, width);
+    assert.ok(ui.text().includes(heading));
+    assert.ok(ui.button(/^Back to Study$/));
+    assert.equal(ui.all("menu").length, 1);
+    assert.equal(ui.all("button").length, 1);
+    assert.deepEqual(ui.busyLabels(), ["Loading quizzes"]);
+    assert.equal(ui.all("view").find(v => v.accessibilityRole === "progressbar").pointerEvents, "none");
+    assert.equal(ui.all("view").filter(v => v.testID === "quiz-unit-loading").length, 3);
+    assert.equal(ui.all("view").some(v => v.testID === "quiz-levels-loading"), params.track !== "elementary-1");
+    assert.doesNotMatch(ui.text(), /not available|aren’t available|Start quiz|Review lessons|questions|Skill drills/);
+    if (art) assert.ok(illustrations(ui)[0].endsWith(art + ".webp"));
+    else assert.deepEqual(illustrations(ui), []);
+    const checkpoints = params.level === "6"
+      ? [{ ...catalog.checkpoints[0], hskLevel: 6, slug: "hsk-6-unit-1-checkpoint" }] : catalog.checkpoints;
+    await act(async () => request.resolve({ ...catalog, checkpoints }));
+    assert.deepEqual(ui.busyLabels(), []);
+    assert.ok(ui.text().includes(heading));
+    assert.ok(ui.button(/^Start quiz for /));
+    assert.ok(!ui.all("view").some(v => v.testID === "quiz-unit-loading"));
+    if (art) assert.ok(illustrations(ui)[0].endsWith(art + ".webp"));
+    else assert.deepEqual(illustrations(ui), []);
+  }
+});
+
+test("refreshing a loaded workbook never covers the existing units with placeholders", async t => {
+  const request = Promise.withResolvers();
+  let first = true;
+  const ui = await open(t, { track: "elementary-1" }, () => first ? catalog : request.promise);
+  first = false;
+  await act(async () => { void ui.client.invalidateQueries({ queryKey: ["mobile-quizzes"] }); });
+  assert.deepEqual(ui.busyLabels(), []);
+  assert.ok(ui.button(/^Review lessons for Elementary I · Unit 6$/));
+  await act(async () => request.resolve(catalog));
+  assert.ok(ui.button(/^Start quiz for Elementary I · Unit 6$/));
+});
 
 test("Quizzes opens two whole-cover course links with readable, wrapping labels at 320pt and 200%", async t => {
   const ui = await open(t, {}, catalog, 320);

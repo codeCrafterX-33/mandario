@@ -1,19 +1,19 @@
+import { StudyWelcome } from "@/components/StudyWelcome";
 import { DashboardHeader } from "@/components/DashboardHeader";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
 import React from "react";
-import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from "react-native";
 import { StatusBar } from "expo-status-bar";
 import { Image } from "expo-image";
-import { ArrowUpRight, BookOpen } from "lucide-react-native";
-import Svg, { Defs, LinearGradient, Rect, Stop } from "react-native-svg";
-import Animated, { Easing, FadeInDown, useReducedMotion } from "react-native-reanimated";
+import { ArrowUpRight, BookOpen, NotebookPen, Library, ListChecks, BookMarked } from "lucide-react-native";
 import { useRouter } from "expo-router";
 import { useQuery } from "@tanstack/react-query";
 import { apiFetch, assetUrl } from "@/api/client";
 import type { MobileProfileResponse } from "@/api/types";
 import { useMandarioAuth } from "@/auth/AuthProvider";
+import { LaoshiMascot } from "@/components/LaoshiMascot";
 import { LaoshiSpeechBubble } from "@/components/LaoshiSpeechBubble";
-import { FONTS, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
+import { FONTS, HEADER_TARGET, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
 type Dashboard = Omit<MobileProfileResponse, "recentAttempts"> & {
   recentAttempts: (MobileProfileResponse["recentAttempts"][number] & { expiresAt?: string })[];
@@ -23,7 +23,7 @@ function CourseProgress({ label, completed, total }: { label: string; completed:
   return (
     <View accessible accessibilityRole="progressbar" accessibilityLabel={label}
       accessibilityValue={{ min: 0, max: Math.max(1, total), now: completed }} style={styles.courseBar}>
-      <View style={[styles.courseFill, { width: `${100 * completed / Math.max(1, total)}%` }]} />
+      <View style={[styles.courseFill, { minWidth: completed > 0 ? SPACING.xs : 0, width: `${100 * completed / Math.max(1, total)}%` }]} />
     </View>
   );
 }
@@ -42,9 +42,10 @@ function DashboardLink({ label, onPress, light = false, hint }: {
 }
 
 export default function LearningDashboard() {
-  const reduced = useReducedMotion();
+  const { width, fontScale = 1 } = useWindowDimensions();
+  const compact = width / fontScale < 360;
   const router = useRouter();
-  const { isConfigured, isLoaded, isSignedIn, userId, firstName, getToken } = useMandarioAuth();
+  const { isLoaded, isSignedIn, userId, firstName, getToken } = useMandarioAuth();
   const signedIn = isLoaded !== false && isSignedIn && Boolean(userId);
   const { data, isLoading, isError, refetch } = useQuery({
     queryKey: ["mobile-profile", userId],
@@ -59,10 +60,22 @@ export default function LearningDashboard() {
       return result;
     },
   });
-  const profile = signedIn && data?.fullAccess !== false ? data : undefined;
+  if (!signedIn) return (
+    <StudyWelcome title="Your study space" returnTo="/learn/dashboard"
+      invitation="Sign in to continue your lessons, set an HSK goal and track your exam scores.">
+      <DashboardHeader />
+    </StudyWelcome>
+  );
+
+  const profile = data?.fullAccess !== false ? data : undefined;
   const summary = profile?.summary;
   const goalTrack = summary?.progress.tracks.find(track => track.id === profile?.learningGoal?.trackId);
-  const goalLesson = goalTrack?.resumeLesson;
+  const tracks = summary?.progress.tracks ?? [];
+  const current = goalTrack?.resumeLesson ? goalTrack
+    : tracks.find(track => track.inProgress && track.resumeLesson)
+      ?? tracks.find(track => track.completedSteps > 0 && track.resumeLesson)
+      ?? tracks.find(track => track.resumeLesson);
+  const lesson = current?.resumeLesson;
   const targetDate = profile?.learningGoal?.targetDate
     ? new Date(profile.learningGoal.targetDate).toLocaleDateString("en", { dateStyle: "medium", timeZone: "UTC" })
     : null;
@@ -100,13 +113,13 @@ export default function LearningDashboard() {
   const featuredAction = resume ? resumeExpired ? "Finalize results" : "Resume exam" : nextExam ? "Open exam" : "Explore HSK exams";
 
   return (
-    <View style={styles.root}>
+    <View key={fontScale} style={styles.root}>
       <StatusBar style="dark" />
       <Image
         source={{
           uri: assetUrl("/images/mandario/profile-ink-landscape.webp"),
         }}
-        style={styles.backdrop}
+        contentPosition={{ left: "80%" }} style={styles.backdrop}
         accessibilityLabel=""
         contentFit="cover"
       />
@@ -115,31 +128,23 @@ export default function LearningDashboard() {
       <DashboardHeader />
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
         <View style={styles.header}>
-          <Text style={styles.kicker}>YOUR LEARNING DASHBOARD</Text>
+
           <Text accessibilityRole="header" style={styles.title}>
-            {signedIn ? firstName ? "Welcome, " + firstName + "." : "Welcome back." : "Your study space"}
+            {firstName ? "Welcome, " + firstName + "." : "Welcome back."}
           </Text>
+          {summary && <Text style={styles.body}>
+            {summary.progress.completedLessons} of {summary.progress.totalLessons} lessons completed · {summary.progress.completedSteps} steps
+          </Text>}
         </View>
-        {(!signedIn || isError || data?.fullAccess === false) && (
-          <LaoshiSpeechBubble message={
-            isLoaded === false ? "Checking your account…"
-              : !signedIn && !isConfigured ? "Sign-in is unavailable in this preview. You’ll need to sign in before you can start learning."
-              : !signedIn ? "Let’s pick up where you left off. Sign in to see your lessons, goals, and exam progress."
-              : isError ? "Your latest progress is unavailable."
-              : "Learning access is unavailable for this account."
-          } />
+        {(isError || data?.fullAccess === false) && (
+          <LaoshiSpeechBubble message={isError ? "Your latest progress is unavailable."
+            : "Learning access is unavailable for this account."} />
         )}
-        {isLoaded !== false && !signedIn && isConfigured && (
-          <Pressable accessibilityRole="button" style={styles.signInBtn}
-            onPress={() => router.push({ pathname: "/(auth)/sign-in", params: { returnTo: "/learn/dashboard" } })}>
-            <Text style={styles.signInText}>Sign in to Mandario</Text>
-          </Pressable>
-        )}
-        {signedIn && data?.fullAccess === false && <Pressable accessibilityRole="link" style={styles.action}
+        {data?.fullAccess === false && <Pressable accessibilityRole="link" style={styles.action}
           onPress={() => router.push("/(tabs)/profile")}>
           <Text style={styles.link}>Check account access →</Text>
         </Pressable>}
-        {signedIn && isError && (
+        {isError && (
           <Pressable accessibilityRole="button" onPress={() => void refetch()}>
             <Text style={styles.link}>
               {profile
@@ -149,33 +154,51 @@ export default function LearningDashboard() {
             </Text>
           </Pressable>
         )}
-        {signedIn && data?.fullAccess !== false && (
+        {current && lesson && (
+          <View style={styles.lesson}>
+            <Image source={require("../../assets/learn-study-painting.webp")} accessible={false}
+              contentFit="cover" contentPosition="top" style={[styles.backdrop, styles.studyPrint]} />
+            <View style={styles.lessonRow}>
+              <View style={styles.lessonCopy}>
+                <Text style={styles.trackName}>{current.title}</Text>
+                <Text accessibilityRole="header" style={styles.lessonTitle}>{lesson.title}</Text>
+                <Text style={styles.lessonMeta}>{current.completedSteps} of {current.totalSteps} course steps completed</Text>
+              </View>
+              {!compact && <LaoshiMascot mood="tip" size={HEADER_TARGET * 2} />}
+            </View>
+            <CourseProgress label={current.title + " step progress"} completed={current.completedSteps} total={current.totalSteps} />
+            <Pressable accessibilityRole="button" accessibilityLabel={"Continue with " + lesson.title}
+              style={({pressed}) => [styles.signInBtn, styles.resumeButton, pressed && styles.pressedCta]}
+              onPress={() => router.push({ pathname: "/learn/[slug]", params: { slug: lesson.slug } })}>
+              <Text style={styles.signInText}>{current.inProgress || current.completedSteps ? "Continue learning" : "Start lesson"}</Text>
+            </Pressable>
+          </View>
+        )}
+        {data?.fullAccess !== false && (
           <View style={styles.shortcuts}>
             {([
-              ["Your progress", "/profile/progress", "Your progress, HSK readiness and exam history"],
-              ["Review queue", "/profile/review", "Review queue, missed and flagged questions"],
-              ["My Study Notes", "/profile/notes", "My Study Notes"],
-              ["Lesson revision", "/learn/revision", "Lesson revision library"],
-              ["Word Bank", "/vocabulary/word-bank", "Word Bank, saved words"],
-            ] as const).map(([label, href, spokenLabel]) => (
+              ["Review", "/profile/review", "Review queue", ListChecks],
+              ["Notes", "/profile/notes", "My Study Notes", NotebookPen],
+              ["Revision", "/learn/revision", "Lesson revision", Library],
+              ["Word Bank", "/vocabulary/word-bank", "Word Bank, saved words", BookMarked],
+            ] as const).map(([label, href, spokenLabel, Icon]) => (
               <Pressable key={href} accessibilityRole="link" accessibilityLabel={spokenLabel}
-                style={styles.shortcut} onPress={() => router.push(href)}>
+                style={({pressed}) => [styles.shortcut, compact && styles.wideShortcut, pressed && styles.pressedCta]}
+                onPress={() => router.push(href)}>
+                <Icon size={SPACING.xxl} color={PAPER_THEME.jade[700]} accessible={false} />
                 <Text style={styles.shortcutText}>{label}</Text>
               </Pressable>
             ))}
           </View>
         )}
-        {signedIn && isLoading && <ScreenSkeleton variant="dashboard" label="Loading your saved progress" />}
+        {isLoading && <ScreenSkeleton variant="dashboard" label="Loading your saved progress" />}
         {profile && (
           <>
             <View style={[styles.panel, styles.goalCard]}>
-              <Text style={styles.goalKicker}>YOUR LEARNING GOAL</Text>
               <Text accessibilityRole="header" style={styles.goalTitle}>
-                {profile.learningGoal ? "Complete " + (goalTrack?.title ?? profile.learningGoal.trackId) : "Choose your next learning goal"}
+                {profile.learningGoal ? "Complete " + (goalTrack?.title ?? profile.learningGoal.trackId) : "Set a study goal"}
               </Text>
-              {!profile.learningGoal && (
-                <LaoshiSpeechBubble message="Choose a course you’d like to finish. I’ll help you keep track, one lesson at a time." />
-              )}
+              {!profile.learningGoal && <Text style={styles.body}>Choose a course and a target date to track your pace.</Text>}
               {goalTrack && goalTrack.totalLessons > 0 && <>
                 <Text style={styles.body}>
                   {goalTrack.completedLessons} of {goalTrack.totalLessons} lessons completed
@@ -184,27 +207,21 @@ export default function LearningDashboard() {
                 <CourseProgress label={goalTrack.title + " goal progress"} completed={goalTrack.completedLessons} total={goalTrack.totalLessons} />
                 {goalTrack.completedLessons === goalTrack.totalLessons
                   ? <LaoshiSpeechBubble mood="clap" message="You’ve completed your course goal. Ready to choose your next course?" />
-                  : goalLesson && <Pressable accessibilityRole="link" style={styles.textAction}
-                    onPress={() => router.push({ pathname: "/learn/[slug]", params: { slug: goalLesson.slug } })}>
-                    <Text style={styles.progressLink}>Continue with {goalLesson.title} →</Text>
-                  </Pressable>}
+                  : null}
               </>}
               {targetDate && !goalTrack?.totalLessons && <Text style={styles.body}>Target {targetDate}</Text>}
               <Pressable accessibilityRole="button" style={styles.goalButton} onPress={() => router.push("/profile/goal")}>
                 <Text style={styles.goalButtonText}>{profile.learningGoal ? "Edit goal" : "Create a goal"}</Text>
               </Pressable>
             </View>
+            <View style={styles.progressHeading}>
+              <Text accessibilityRole="header" style={styles.progressTitle}>Your courses</Text>
+              <Pressable style={styles.textAction} accessibilityRole="link"
+                accessibilityLabel="View your progress, HSK readiness and exam history" onPress={() => router.push("/profile/progress")}>
+                <Text style={styles.progressLink}>View your progress →</Text>
+              </Pressable>
+            </View>
             {summary && (
-              <>
-                <View style={styles.progressHeading}>
-                  <Text accessibilityRole="header" style={styles.progressTitle}>Your learning progress</Text>
-                  <Text style={styles.body}>
-                    {summary.progress.completedLessons} of {summary.progress.totalLessons} lessons completed · {summary.progress.completedSteps} learning steps finished
-                  </Text>
-                  <Pressable style={styles.textAction} accessibilityRole="link" onPress={() => router.push("/profile/progress")}>
-                    <Text style={styles.progressLink}>View your progress →</Text>
-                  </Pressable>
-                </View>
                 <View style={styles.courses}>
                   {summary.progress.tracks.map(track => (
                     <View key={track.id} style={[styles.panel, styles.paperCard, styles.courseCard]}>
@@ -228,33 +245,14 @@ export default function LearningDashboard() {
                     </View>
                   ))}
                 </View>
-              </>
             )}
+            <Text accessibilityRole="header" style={styles.sectionTitle}>Exam performance</Text>
             <View style={styles.metricsGrid}>
               {metrics.map(({label, value}) => (
-                <Animated.View key={label} style={styles.metricCard}
-                  entering={reduced ? undefined : FadeInDown.duration(800).delay(100)
-                    .easing(Easing.out(Easing.cubic)).withInitialValues({
-                      opacity: 0, transform: [{ translateY: 30 }],
-                    })}>
-                  <View style={StyleSheet.absoluteFill} pointerEvents="none"
-                    accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-                    <Svg width="100%" height="100%">
-                      <Defs>
-                        <LinearGradient id="metricGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-                          <Stop offset="0" stopColor="#E44747" />
-                          <Stop offset="0.52" stopColor="#F3B6B6" />
-                          <Stop offset="1" stopColor="#C93636" />
-                        </LinearGradient>
-                      </Defs>
-                      <Rect width="100%" height="100%" rx={RADII.lg} fill="url(#metricGlow)" />
-                    </Svg>
-                  </View>
-                  <View style={styles.metricInner}>
-                    <Text style={styles.metricValue}>{value}</Text>
-                    <Text style={styles.metricLabel}>{label}</Text>
-                  </View>
-                </Animated.View>
+                <View key={label} style={[styles.metricCard, compact && styles.fullMetric]}>
+                  <Text style={styles.metricValue}>{value}</Text>
+                  <Text style={styles.metricLabel}>{label}</Text>
+                </View>
               ))}
             </View>
 
@@ -383,53 +381,47 @@ const styles = StyleSheet.create({
   },
   backdropWash: {
     ...StyleSheet.absoluteFillObject,
-    backgroundColor: "rgba(250, 247, 242, 0.20)",
+    backgroundColor: PAPER_THEME.bg, opacity: 0.65,
   },
   content: {
-    paddingHorizontal: SPACING.lg,
+    width: "100%", maxWidth: 640, alignSelf: "center", paddingHorizontal: SPACING.lg,
     paddingTop: SPACING.xl,
     paddingBottom: SPACING.xxxl + SPACING.lg,
     gap: SPACING.xl,
   },
-  shortcuts: {
-    flexDirection: "row", flexWrap: "wrap", columnGap: SPACING.xl, marginVertical: -SPACING.sm,
-  },
-  shortcut: { minHeight: 44, maxWidth: "100%", justifyContent: "center" },
-  shortcutText: { fontFamily: FONTS.outfitBold, fontSize: 14, color: PAPER_THEME.vermilion[600] },
-  header: {
-    gap: SPACING.sm,
-    borderBottomWidth: 1,
-    borderBottomColor: PAPER_THEME.borderStrong,
-    paddingBottom: SPACING.xl,
-  },
-  kicker: { fontFamily: FONTS.archivoBold, fontSize: 12, letterSpacing: 2.2, color: PAPER_THEME.vermilion[600] },
-  title: { fontFamily: FONTS.archivoBlack, fontSize: 36, letterSpacing: -1, color: PAPER_THEME.ink },
-  goalCard: {
-    backgroundColor: PAPER_THEME.bg, borderColor: PAPER_THEME.jade[200],
-    padding: SPACING.xl, gap: SPACING.lg, borderRadius: RADII.lg,
-    shadowColor: PAPER_THEME.ink, shadowRadius: 3, shadowOpacity: 0.05,
-    shadowOffset: { width: 0, height: 2 }, elevation: 1,
-  },
-  goalKicker: { fontFamily: FONTS.archivoBold, fontSize: 12, letterSpacing: 1.3, color: PAPER_THEME.jade[700] },
-  goalTitle: { fontFamily: FONTS.archivoBold, fontSize: 24, color: PAPER_THEME.ink },
+  lesson: { backgroundColor: PAPER_THEME.cardSolid, borderRadius: RADII.lg, overflow: "hidden", padding: SPACING.xl, gap: SPACING.lg },
+  lessonRow: { flexDirection: "row", alignItems: "center" },
+  lessonCopy: { flex: 1, gap: SPACING.sm },
+  trackName: { fontFamily: FONTS.outfitSemiBold, fontSize: 15, color: PAPER_THEME.jade[700] },
+  lessonTitle: { fontFamily: FONTS.serif, fontSize: 32, color: PAPER_THEME.ink },
+  lessonMeta: { fontFamily: FONTS.outfit, fontSize: 15, color: PAPER_THEME.ink },
+  resumeButton: { marginTop: 0 },
+  shortcuts: { flexDirection: "row", flexWrap: "wrap", rowGap: SPACING.md, paddingVertical: SPACING.sm },
+  shortcut: { width: "25%", minHeight: HEADER_TARGET, alignItems: "center", gap: SPACING.sm },
+  wideShortcut: { width: "50%" },
+  shortcutText: { fontFamily: FONTS.outfitMedium, fontSize: 14, textAlign: "center", color: PAPER_THEME.ink },
+  header: { gap: SPACING.xs },
+  title: { fontFamily: FONTS.serif, fontSize: 40, color: PAPER_THEME.ink },
+  goalCard: { backgroundColor: PAPER_THEME.card, padding: SPACING.xl, gap: SPACING.sm },
+  goalTitle: { fontFamily: FONTS.serif, fontSize: 28, color: PAPER_THEME.ink },
   goalButton: {
     alignSelf: "flex-start", alignItems: "center", justifyContent: "center",
     backgroundColor: PAPER_THEME.cardSolid, borderColor: PAPER_THEME.jade[700],
     borderWidth: 1, borderRadius: RADII.pill, minHeight: 44, paddingHorizontal: SPACING.xl, paddingVertical: SPACING.sm,
   },
   goalButtonText: { fontFamily: FONTS.outfitBold, fontSize: 14, color: PAPER_THEME.jade[700] },
-  progressHeading: { gap: SPACING.sm, marginTop: SPACING.sm },
-  progressTitle: { fontFamily: FONTS.serif, fontSize: 32, color: "#292b24" },
+  progressHeading: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between" },
+  progressTitle: { fontFamily: FONTS.serif, fontSize: 32, color: PAPER_THEME.ink },
   textAction: { alignSelf: "flex-start", minHeight: 44, justifyContent: "center" },
-  progressLink: { fontFamily: FONTS.outfitSemiBold, fontSize: 16, lineHeight: 24, textDecorationLine: "underline", color: "#254e41" },
-  body: { fontFamily: FONTS.outfit, fontSize: 16, lineHeight: 25, color: "#5e6258" },
+  progressLink: { fontFamily: FONTS.outfitSemiBold, fontSize: 16, lineHeight: 24, textDecorationLine: "underline", color: PAPER_THEME.jade[700] },
+  body: { fontFamily: FONTS.outfit, fontSize: 16, lineHeight: 25, color: PAPER_THEME.muted },
   courses: { flexDirection: "row", flexWrap: "wrap", gap: SPACING.lg },
   courseCard: { flexBasis: 232, flexGrow: 1, minWidth: 0 },
-  paperCard: { backgroundColor: "#fffcf5", borderColor: "#d9d6c9", borderRadius: RADII.md, gap: SPACING.md },
-  courseTitle: { fontFamily: FONTS.archivoBold, fontSize: 17, color: "#292b24" },
-  completedCount: { fontFamily: FONTS.serif, fontSize: 32, lineHeight: 36, color: "#254e41" },
+  paperCard: { backgroundColor: PAPER_THEME.card, borderColor: PAPER_THEME.border, borderRadius: RADII.md, gap: SPACING.md },
+  courseTitle: { fontFamily: FONTS.outfitSemiBold, fontSize: 17, color: PAPER_THEME.ink },
+  completedCount: { fontFamily: FONTS.serif, fontSize: 32, lineHeight: 36, color: PAPER_THEME.jade[700] },
   courseBar: { height: 10, borderRadius: RADII.pill, backgroundColor: PAPER_THEME.border, overflow: "hidden" },
-  courseFill: { height: "100%", backgroundColor: "#356a54" },
+  courseFill: { height: "100%", backgroundColor: PAPER_THEME.jade[600] },
   panel: {
     backgroundColor: PAPER_THEME.cardSolid,
     borderWidth: 1,
@@ -438,31 +430,24 @@ const styles = StyleSheet.create({
     padding: SPACING.lg,
     gap: 8,
   },
-  sectionTitle: { color: PAPER_THEME.ink, fontFamily: FONTS.archivoBlack, fontSize: 24, letterSpacing: -0.4 },
-  metricsGrid: { flexDirection: "row", flexWrap: "wrap", gap: 14, marginBottom: SPACING.lg },
-  metricCard: {
-    flexBasis: "46%", flexGrow: 1, minWidth: 0, padding: 2.5, borderRadius: RADII.lg,
-    backgroundColor: "#e44747", shadowColor: "#e44747", shadowRadius: 13,
-    shadowOpacity: 0.42, shadowOffset: { width: 0, height: 2 }, elevation: 5,
-  },
-  metricInner: {
-    flex: 1, minHeight: 110, borderRadius: RADII.lg - 2.5, padding: SPACING.lg,
-    gap: SPACING.md, justifyContent: "space-between", backgroundColor: "#1a1a1c",
-  },
-  metricValue: { fontFamily: FONTS.archivoBlack, fontSize: 32, letterSpacing: -0.6, color: "#fff" },
-  metricLabel: { fontFamily: FONTS.outfit, fontSize: 14, lineHeight: 19, color: "#d4d4d8" },
+  sectionTitle: { color: PAPER_THEME.ink, fontFamily: FONTS.serif, fontSize: 32 },
+  metricsGrid: { flexDirection: "row", flexWrap: "wrap", rowGap: SPACING.lg, padding: SPACING.lg, backgroundColor: PAPER_THEME.card, borderRadius: RADII.lg },
+  metricCard: { width: "50%", paddingHorizontal: SPACING.sm },
+  fullMetric: { width: "100%" },
+  metricValue: { fontFamily: FONTS.serif, fontSize: 36, color: PAPER_THEME.jade[700] },
+  metricLabel: { fontFamily: FONTS.outfit, fontSize: 15, color: PAPER_THEME.muted },
   featuredCard: {
     backgroundColor: PAPER_THEME.ink, borderRadius: RADII.lg, padding: SPACING.xxl, gap: SPACING.md,
   },
-  featuredKicker: { fontFamily: FONTS.archivoBold, fontSize: 12, letterSpacing: 2.2, color: "#fdba74" },
-  featuredTitle: { fontFamily: FONTS.archivoBold, fontSize: 24, letterSpacing: -0.3, color: PAPER_THEME.bg },
+  featuredKicker: { fontFamily: FONTS.outfitSemiBold, fontSize: 12, letterSpacing: 2.2, color: "#fdba74" },
+  featuredTitle: { fontFamily: FONTS.outfitSemiBold, fontSize: 24, letterSpacing: -0.3, color: PAPER_THEME.bg },
   featuredBody: { fontFamily: FONTS.outfit, fontSize: 15, lineHeight: 22, color: "#d4d4d8" },
   webCard: {
     borderWidth: 1, borderColor: "#e4e4e7", borderRadius: RADII.lg, padding: SPACING.xl, gap: SPACING.md,
     backgroundColor: "rgba(255, 255, 255, 0.86)", shadowColor: PAPER_THEME.ink,
     shadowOpacity: 0.05, shadowRadius: 3, shadowOffset: { width: 0, height: 2 }, elevation: 1,
   },
-  webCardTitle: { fontFamily: FONTS.archivoBold, fontSize: 20, color: PAPER_THEME.ink },
+  webCardTitle: { fontFamily: FONTS.outfitSemiBold, fontSize: 20, color: PAPER_THEME.ink },
   webCardBody: { fontFamily: FONTS.outfit, fontSize: 15, lineHeight: 22, color: PAPER_THEME.muted },
   cta: {
     alignSelf: "flex-start", flexDirection: "row", alignItems: "center", gap: SPACING.sm,
@@ -481,18 +466,14 @@ const styles = StyleSheet.create({
   progressFill: { height: "100%", backgroundColor: PAPER_THEME.vermilion[500] },
   historyHeader: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", columnGap: SPACING.lg, justifyContent: "space-between" },
   historyRow: { paddingTop: SPACING.lg, borderTopWidth: 1, borderTopColor: PAPER_THEME.border, gap: SPACING.xs },
-  historyTitle: { fontFamily: FONTS.archivoBold, fontSize: 16, color: PAPER_THEME.ink },
+  historyTitle: { fontFamily: FONTS.outfitSemiBold, fontSize: 16, color: PAPER_THEME.ink },
+  studyPrint: { opacity: 0.48 },
   signInBtn: {
-    backgroundColor: PAPER_THEME.vermilion[500],
-    borderRadius: RADII.pill,
-    paddingVertical: 15,
-    alignItems: "center",
+    alignSelf: "stretch", minHeight: HEADER_TARGET, marginTop: SPACING.lg,
+    backgroundColor: PAPER_THEME.vermilion[500], borderRadius: RADII.pill,
+    padding: SPACING.lg, alignItems: "center", justifyContent: "center",
   },
-  signInText: {
-    fontFamily: FONTS.outfitSemiBold,
-    fontSize: 15,
-    color: "#ffffff",
-  },
+  signInText: { fontFamily: FONTS.outfitSemiBold, fontSize: 16, color: PAPER_THEME.cardSolid, textAlign: "center" },
   action: {
     backgroundColor: PAPER_THEME.card,
     borderRadius: RADII.pill,

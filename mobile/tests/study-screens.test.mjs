@@ -25,7 +25,7 @@ test("Character Lab loads published strokes and retries the same operation until
     "@react-native-async-storage/async-storage": writingStorage,
     "react-native-safe-area-context": { useSafeAreaInsets: () => ({ top: 0, bottom: 0 }) },
   });
-  assert.ok(ui.button(/^← Home$/));
+  assert.ok(ui.button(/^← Home$/).style.minHeight >= 48);
   assert.equal(ui.all("menu").length, 1);
   assert.equal(ui.all("canvas").length, 0);
   await ui.press(/Practise 人/);

@@ -20,9 +20,11 @@ async function dashboard(t, overrides = {}) {
 
 test("Logan invites learners to sign in and the only dashboard action returns there after authentication", async t => {
   const { ui, routes } = await dashboard(t);
-  const message = "Let’s pick up where you left off. Sign in to see your lessons, goals, and exam progress.";
-  assert.ok(ui.text().includes(message));
-  assert.ok(ui.all("view").some(view => view.accessibilityLabel === "Logan Laoshi: " + message));
+  assert.match(ui.text(), /Sign in to continue your lessons, set an HSK goal and track your exam scores/);
+  assert.equal(ui.all("mascot")[0].mood, "tip");
+  assert.match(ui.text(), /你好！ Nǐ hǎo!/);
+  assert.ok(ui.all("view").some(view => view.accessibilityLabel === "Logan Laoshi: 你好！ Hello!"));
+  assert.doesNotMatch(ui.text(), /YOUR LEARNING DASHBOARD/);
   assert.equal(ui.all("button").length, 1);
   await ui.press(/^Sign in to Mandario$/);
   assert.deepEqual(routes, [{ pathname: "/(auth)/sign-in", params: { returnTo: "/learn/dashboard" } }]);
@@ -40,4 +42,16 @@ test("a preview without sign-in does not suggest that lessons are available", as
   assert.match(ui.text(), /Sign-in is unavailable/);
   assert.doesNotMatch(ui.text(), /explore|guest/i);
   assert.equal(ui.all("button").length, 0);
+});
+
+test("signed-out goal editor invites sign-in with an exact return path and no private reads", async t => {
+  const routes = [];
+  const ui = await screen(t, "profile/goal", () => assert.fail("private read"), {
+    "@/auth/AuthProvider": { useMandarioAuth: () => ({ isLoaded: true, isConfigured: true, isSignedIn: false }) },
+    "expo-router": { useRouter: () => ({ push: path => routes.push(path) }) },
+  });
+  assert.match(ui.text(), /Plan your studies/);
+  assert.ok(!ui.button(/Save goal/));
+  await ui.press(/^Sign in to Mandario$/);
+  assert.deepEqual(routes, [{ pathname: "/(auth)/sign-in", params: { returnTo: "/profile/goal" } }]);
 });

@@ -317,7 +317,14 @@ export type MobileExamsResponse = {
 
 export type MobileExamDetailResponse = {
   exam: MobileExamSummary & { category: { name: string; slug: string } };
-  listening: { audioUrl: string; listeningSeconds: number } | null;
+  listening: {
+    audioUrl: string;
+    listeningSeconds: number;
+    transferSeconds?: number;
+    readingSeconds?: number;
+    writingSeconds?: number;
+  } | null;
+  hasPreviousAttempt?: boolean;
   activeAttempt: { attemptId: string; expiresAt: string } | null;
   previewMode: boolean;
 };
@@ -421,6 +428,7 @@ export type MobileQuickReviewResponse = {
     kind: string;
     prompt: string;
     sentence?: string;
+    pinyin?: string;
     choices: string[];
     answer: number;
     explanation: string;

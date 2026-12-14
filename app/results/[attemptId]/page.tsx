@@ -1,3 +1,4 @@
+import { reviewLanguage } from "@/lib/review-language";
 import "@/components/results/results-page.css";
 import { snapshotPaperConfig } from "@/lib/hsk-paper";
 import Link from "next/link";
@@ -81,7 +82,7 @@ export default async function ExamResultsPage({
     : undefined;
 
   return (
-    <main className="results-page min-h-screen px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+    <main className="results-page min-h-screen px-4 pt-8 pb-16 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <Link className="text-sm font-bold text-vermilion-600 hover:text-vermilion-700" href={elementary ? "/quizzes?track=elementary-1" : "/hsk-exams"} prefetch={false}>
           ← Back to {elementary ? "Elementary quizzes" : "HSK Exams"}
@@ -91,7 +92,7 @@ export default async function ExamResultsPage({
           <p className="text-xs font-bold uppercase tracking-widest text-vermilion-600">
             Exam Results
           </p>
-          <h1 className="mt-2 text-3xl font-black text-ink sm:text-5xl">
+          <h1 className="mt-2 font-serif text-4xl text-ink sm:text-5xl">
             {attempt.exam.title}
           </h1>
         </header>
@@ -113,28 +114,27 @@ export default async function ExamResultsPage({
           />
         </div>
 
+        <nav aria-label="Exam follow-up" className="mt-6 flex flex-wrap items-center gap-4 text-sm font-bold">
+          {elementary && <Link className="inline-flex min-h-11 items-center underline" href={checkpointReviewHref(elementary)} prefetch={false}>Review Unit {elementary.unitNumber} lessons</Link>}
+          {review.questions.some(q => canRetryQuestion(q, attempt.reviewQuestionIds)) && <Link className="inline-flex min-h-11 items-center rounded-full bg-vermilion-600 px-5 text-white hover:bg-vermilion-700" prefetch={false} href={`/profile/review/retry?attempt=${attempt.id}`}>Retry my mistakes</Link>}
+          {attempt.exam.hskLevel && <Link className="inline-flex min-h-11 items-center underline" href={`/profile/progress?level=${attempt.exam.hskLevel}#hsk-readiness`}>HSK readiness by skill</Link>}
+          <Link className="inline-flex min-h-11 items-center underline" href={`/exam/${attempt.exam.slug}/start`} prefetch={false}>Retake Exam</Link>
+        </nav>
+
         {nextPractice && (
-          <section className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-emerald-900/20 bg-[#f5f9f4] p-5 sm:p-6" aria-labelledby="exam-next-practice">
+          <section className="mt-4 flex flex-wrap items-center justify-between gap-4 border-y border-emerald-900/20 bg-paper/80 p-4" aria-labelledby="exam-next-practice">
             <div>
               <p className="text-xs font-bold uppercase tracking-widest text-emerald-900">Recommended practice</p>
               <h2 id="exam-next-practice" className="mt-2 text-xl font-bold text-ink">{nextPractice.title}</h2>
               <p className="mt-1 text-sm leading-relaxed text-zinc-700">{nextPractice.detail}</p>
             </div>
-            <Link className="inline-flex min-h-11 items-center rounded-full bg-emerald-900 px-5 py-2 text-sm font-bold text-white hover:bg-emerald-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-900" href={nextPractice.href} prefetch={false}>
+            <Link className="inline-flex min-h-11 items-center text-sm font-bold text-jade-800 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-900" href={nextPractice.href} prefetch={false}>
               {nextPractice.action} →
             </Link>
           </section>
         )}
 
-        <nav aria-label="Exam follow-up" className="mt-6 flex flex-wrap items-center gap-4 text-sm font-bold">
-          {elementary && <Link className="inline-flex min-h-11 items-center underline" href={checkpointReviewHref(elementary)} prefetch={false}>Review Unit {elementary.unitNumber} lessons</Link>}
-          {review.questions.some(q => canRetryQuestion(q, attempt.reviewQuestionIds)) && <Link className="inline-flex min-h-11 items-center rounded-full bg-emerald-900 px-5 text-white" prefetch={false} href={`/profile/review/retry?attempt=${attempt.id}`}>Retry my mistakes</Link>}
-          {attempt.exam.hskLevel && <Link className="inline-flex min-h-11 items-center underline" href={`/profile/progress?level=${attempt.exam.hskLevel}#hsk-readiness`}>HSK readiness by skill</Link>}
-        </nav>
-
-        <Link className="mt-8 inline-flex rounded-full bg-[#e44747] px-7 py-3.5 font-bold text-white" href={`/exam/${attempt.exam.slug}/start`} prefetch={false}>Retake Exam</Link>
-
-        <ReviewPanel attemptId={attempt.id} reviewedQuestions={attempt.questionPractice.map(row => row.questionId)} initialQuestionId={initialQuestionId} questions={review.questions} answerReviews={Object.fromEntries(review.questions.flatMap(q => { const content = answerReviewFor(q); return content ? [[q.databaseId, content]] : []; }))} />
+        <ReviewPanel languages={Object.fromEntries(review.questions.map(q => [q.databaseId, reviewLanguage(q)]))} attemptId={attempt.id} reviewedQuestions={attempt.questionPractice.map(row => row.questionId)} initialQuestionId={initialQuestionId} questions={review.questions} answerReviews={Object.fromEntries(review.questions.flatMap(q => { const content = answerReviewFor(q); return content ? [[q.databaseId, content]] : []; }))} />
       </div>
     </main>
   );

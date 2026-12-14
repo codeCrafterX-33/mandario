@@ -1,9 +1,10 @@
 import { QuestionSection } from "@/generated/prisma/enums";
+import { ONE_HOUR_PAPER_SECONDS, type PaperTiming } from "./hsk-paper-time";
+export { ONE_HOUR_PAPER_SECONDS, paperDuration, formatPaperTime } from "./hsk-paper-time";
 
-export type PaperConfig = { code: string; audioUrl: string; listeningSeconds: number; transferSeconds: number; readingSeconds: number; writingSeconds?: number };
+export type PaperConfig = PaperTiming & { code: string; audioUrl: string };
 export type RubySegment = { text: string; pinyin?: string };
 export type QuestionPresentation = { number: number; part: string; choiceCount?: number; imageUrl?: string; imageUrls?: string[]; exampleImages?: string[]; optionImages?: string[]; optionPinyin?: string[]; body?: RubySegment[]; statement?: RubySegment[]; optionRuby?: RubySegment[][]; responseMode?: "TEXT_EXACT" | "TEXT_REVIEW" };
-export const ONE_HOUR_PAPER_SECONDS = 60 * 60;
 
 export function parsePaperConfig(value: unknown): PaperConfig | null {
   if (!value || typeof value !== "object") return null;
@@ -32,18 +33,10 @@ export function parseQuestionPresentation(value: unknown): QuestionPresentation 
   if (v.responseMode !== undefined && v.responseMode !== "TEXT_EXACT" && v.responseMode !== "TEXT_REVIEW") return null;
   return v as QuestionPresentation;
 }
-export function paperDuration(config: PaperConfig) { return config.listeningSeconds + config.transferSeconds + config.readingSeconds + (config.writingSeconds ?? 0); }
 export function withOneHourPaperDuration(config: PaperConfig): PaperConfig {
   const readingSeconds = ONE_HOUR_PAPER_SECONDS - config.listeningSeconds - config.transferSeconds;
   if (readingSeconds <= 0) throw new Error("Listening and transfer phases must fit within the one-hour paper timer");
   return { ...config, readingSeconds };
-}
-export function formatPaperTime(seconds: number) {
-  const minutes = Math.floor(seconds / 60);
-  const remainingSeconds = seconds % 60;
-  if (remainingSeconds === 0) return `${minutes} min`;
-  if (minutes === 0) return `${remainingSeconds} sec`;
-  return `${minutes} min ${remainingSeconds} sec`;
 }
 export function getPaperPhase(config: PaperConfig, startedAtMs: number, nowMs = Date.now()) {
   const elapsed = Math.max(0, Math.floor((nowMs - startedAtMs) / 1000));

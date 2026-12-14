@@ -26,12 +26,7 @@ export function getVocabularyReviewSchedule(reviewAtById: Readonly<Record<string
   return { dueIds, nextDueAt };
 }
 
-export function vocabularyMasteryLabel(masteryLevel: number | undefined) {
-  if (masteryLevel === undefined) return "New";
-  if (masteryLevel >= 5) return "Mastered";
-  if (masteryLevel >= 3) return "Familiar";
-  return "Learning";
-}
+export { vocabularyMasteryLabel } from "./vocabulary-carousel";
 
 function wordBankKey(hanzi: string) {
   return hanzi.trim().slice(0, 32);

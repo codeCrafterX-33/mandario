@@ -18,7 +18,7 @@ import { useMandarioAuth } from "@/auth/AuthProvider";
 import { useMandarioAudio } from "@/audio/useMandarioAudio";
 import { StudioHeader } from "@/components/StudioHeader";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
-import { updateSavedWord } from "@/features/vocabulary/savedWords";
+import { updateSavedWord, useStudioBookmarks } from "@/features/vocabulary/savedWords";
 import { FONTS, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
 type Word = MobileVocabularyResponse["savedWords"][number];
@@ -102,16 +102,17 @@ export default function WordBankScreen() {
     },
   });
 
+  const { words: savedWords, busy: pendingWords } = useStudioBookmarks(data?.savedWords);
   const words = useMemo(() => {
     const q = normalize(search);
-    return (data?.savedWords ?? []).filter(
+    return savedWords.filter(
       (w) =>
         !q ||
         w.hanzi.includes(q) ||
         normalize(w.pinyin).includes(q) ||
         w.meaning.toLowerCase().includes(q),
     );
-  }, [data, search]);
+  }, [savedWords, search]);
 
   const allFlipped = words.every(word => flipped.has(word.hanzi));
   const removeWord = useMutation({
@@ -133,11 +134,11 @@ export default function WordBankScreen() {
           />
           <View style={styles.heroOverlay}>
             <Text style={styles.heroTitle}>{available
-              ? `${data.savedWords.length} saved ${data.savedWords.length === 1 ? "word" : "words"}` : "Word Bank"}</Text>
+              ? `${savedWords.length} saved ${savedWords.length === 1 ? "word" : "words"}` : "Word Bank"}</Text>
           </View>
         </View>
 
-        {available && data.savedWords.length > 0 && <View style={styles.controls}>
+        {available && savedWords.length > 0 && <View style={styles.controls}>
           {modes.map(label => <Pressable key={label} accessibilityRole="button"
             accessibilityState={{ selected: mode === label }}
             onPress={() => {setMode(label); setFlipped(new Set()); setSearch("");}}
@@ -172,12 +173,12 @@ export default function WordBankScreen() {
           : !available ? <Pressable accessibilityRole="button" onPress={() => void refetch()}>
             <Text style={styles.muted}>Couldn’t load your saved words. Try again</Text>
           </Pressable>
-          : data.savedWords.length === 0 ? (
+          : savedWords.length === 0 ? (
           <Text style={styles.muted}>
             Bookmark words in any lesson or flashcard deck to build your personal Word Bank.
           </Text>
         ) : mode === "Type Pinyin" ? (
-          <Drill key={JSON.stringify(data.savedWords)} words={data.savedWords} />
+          <Drill key={JSON.stringify(savedWords)} words={savedWords} />
         ) : !words.length ? <Text style={styles.muted}>No matching words. Try a different search.</Text> : (
           words.map((w) => (
             <View key={w.hanzi} style={styles.card}>
@@ -213,7 +214,7 @@ export default function WordBankScreen() {
                 style={styles.iconBtn}
                 accessibilityRole="button"
                 accessibilityLabel={`Remove ${w.hanzi}`}
-                disabled={removeWord.isPending}
+                disabled={removeWord.isPending || pendingWords.has(w.hanzi)}
                 onPress={() => removeWord.mutate(w)}
               >
                 <Trash2 color={PAPER_THEME.subtle} size={18} />

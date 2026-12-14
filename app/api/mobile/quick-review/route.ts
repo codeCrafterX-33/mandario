@@ -37,7 +37,7 @@ export async function GET(request: Request) {
         orderBy: [{ nextReviewAt: "asc" }, { vocabularyId: "asc" }],
         take: 3,
         select: { nextReviewAt: true, vocabulary: {
-          select: { id: true, hanzi: true, english: true, hskLevel: true, lessonSlug: true },
+          select: { id: true, hanzi: true, pinyin: true, english: true, hskLevel: true, lessonSlug: true },
         } },
       }),
     ]);

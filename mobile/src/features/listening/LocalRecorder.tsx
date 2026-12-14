@@ -11,6 +11,18 @@ import { deleteAsync } from "expo-file-system";
 import { stopMandarioAudio, useMandarioAudio } from "@/audio/useMandarioAudio";
 import { FONTS, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
+// Recording mode belongs to the audio session, not an individual recorder.
+let modeOwner: symbol | undefined;
+async function restorePlayback(owner: symbol) {
+  if (modeOwner !== owner) return;
+  modeOwner = undefined;
+  await setAudioModeAsync({ allowsRecording: false }).catch(() => {});
+}
+
+function discard(uri?: string) {
+  if (uri) void deleteAsync(uri, { idempotent: true }).catch(() => {});
+}
+
 export function LocalRecorder({ modelUrl, modelText, rate, onRecordingChange, onRecorded }: {
   modelUrl?: string; modelText: string; rate?: number; onRecordingChange: (active: boolean) => void; onRecorded?: () => void;
 }) {
@@ -27,32 +39,36 @@ export function LocalRecorder({ modelUrl, modelText, rate, onRecordingChange, on
   const mounted = useRef(true);
   const generation = useRef(0);
   const hasRecorded = useRef(false);
+  const owner = useRef(Symbol("speaking practice"));
+  const starting = useRef(false);
+  const active = useRef(false);
+  const draft = useRef<string | undefined>(undefined);
   const finishing = useRef(false);
   useEffect(() => { onRecordingChange(recording || busy); }, [recording, busy, onRecordingChange]);
   useEffect(() => () => onRecordingChange(false), [onRecordingChange]);
 
   const finish = useCallback(async () => {
-    if (finishing.current) return;
+    if (!mounted.current || !active.current || finishing.current) return;
     finishing.current = true;
     const current = generation.current;
     try {
-      if (recorder.isRecording) await recorder.stop();
-      const take = recorder.uri;
-      if (!mounted.current || current !== generation.current) {
-        if (take) void deleteAsync(take, { idempotent: true }).catch(() => {});
-        return;
-      }
+      await recorder.stop();
+      // Navigation can release the native object while stop() is in flight.
+      if (!mounted.current || current !== generation.current) return;
+      const take = draft.current;
       if (take) {
-        if (saved.current && saved.current !== take) void deleteAsync(saved.current, { idempotent: true }).catch(() => {});
+        if (saved.current !== take) discard(saved.current);
         saved.current = take;
+        draft.current = undefined;
         setUri(take);
         recordedCallback.current?.();
       }
     } catch {
       if (mounted.current) setError("Couldn’t finish the recording.");
     } finally {
-      await setAudioModeAsync({ allowsRecording: false }).catch(() => {});
+      await restorePlayback(owner.current);
       finishing.current = false;
+      active.current = false;
       hasRecorded.current = false;
       if (mounted.current) { setRecording(false); setBusy(false); }
     }
@@ -61,9 +77,9 @@ export function LocalRecorder({ modelUrl, modelText, rate, onRecordingChange, on
   useEffect(() => {
     mounted.current = true;
     const listener = AppState.addEventListener("change", (status) => {
-      if (status !== "background") return;
+      if (status !== "background" || !mounted.current) return;
       stopPlayback();
-      if (recorder.isRecording) void finish();
+      if (active.current) void finish();
       else generation.current += 1;
     });
     return () => {
@@ -71,10 +87,15 @@ export function LocalRecorder({ modelUrl, modelText, rate, onRecordingChange, on
       generation.current += 1;
       listener.remove();
       stopPlayback();
-      if (recorder.isRecording) void finish();
-      if (saved.current) void deleteAsync(saved.current, { idempotent: true }).catch(() => {});
+      // useAudioRecorder has already stopped/released its native object.
+      // Only consult JS-owned state here, including the in-flight take.
+      active.current = false;
+      void restorePlayback(owner.current);
+      if (draft.current !== saved.current) discard(draft.current);
+      discard(saved.current);
+      saved.current = draft.current = undefined;
     };
-  }, [finish, recorder, stopPlayback]);
+  }, [finish, stopPlayback]);
 
   useEffect(() => {
     if (state.isRecording) hasRecorded.current = true;
@@ -91,7 +112,8 @@ export function LocalRecorder({ modelUrl, modelText, rate, onRecordingChange, on
   }, [finish, recording]);
 
   async function record() {
-    if (busy || recording) return;
+    if (!mounted.current || starting.current || active.current || busy || recording) return;
+    starting.current = true;
     const request = ++generation.current;
     setBusy(true);
     setError("");
@@ -100,19 +122,27 @@ export function LocalRecorder({ modelUrl, modelText, rate, onRecordingChange, on
       const permission = await requestRecordingPermissionsAsync();
       if (!mounted.current || request !== generation.current) return;
       if (!permission.granted) { setError("Allow microphone access to record your response."); return; }
+      modeOwner = owner.current;
       await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
+      if (!mounted.current || request !== generation.current) return;
       await recorder.prepareToRecordAsync();
-      if (!mounted.current || request !== generation.current) {
-        await setAudioModeAsync({ allowsRecording: false });
+      if (!mounted.current) return;
+      const path = recorder.uri;
+      if (draft.current !== path && draft.current !== saved.current) discard(draft.current);
+      draft.current = path || undefined;
+      if (request !== generation.current) {
+        await recorder.stop().catch(() => {});
         return;
       }
       recorder.record();
       if (!recorder.isRecording) throw new Error("Recording did not start");
+      active.current = true;
       setRecording(true);
     } catch {
-      await setAudioModeAsync({ allowsRecording: false }).catch(() => {});
-      if (mounted.current) setError("The microphone couldn’t start. Please try again.");
+      if (mounted.current && request === generation.current) setError("The microphone couldn’t start. Please try again.");
     } finally {
+      if (!active.current) await restorePlayback(owner.current);
+      starting.current = false;
       if (mounted.current) setBusy(false);
     }
   }

@@ -1,21 +1,39 @@
 import { StudyMenu } from "@/components/StudyMenu";
+import { HeaderPainting } from "@/components/HeaderPainting";
 import React from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { Pressable, StyleSheet, Text, useWindowDimensions, View } from "react-native";
 import { usePreviousPage } from "./usePreviousPage";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ChevronLeft } from "lucide-react-native";
-import { FONTS, LITHO_THEME, NOVU_THEME, PAPER_THEME, SPACING } from "@/theme/tokens";
+import { HEADER_TARGET, FONTS, LITHO_THEME, NOVU_THEME, PAPER_THEME, SPACING } from "@/theme/tokens";
 
 type Props = {
   eyebrow?: string;
   title: string;
+  /** Announce the complete name when the visible navigation title is abbreviated. */
+  titleLabel?: string;
+  /** Return to this destination even when the studio was opened via a deep link. */
+  backTarget?: { routeName: string; label: string; goBack: () => void };
   variant?: "paper" | "novu" | "litho";
+  transparent?: boolean;
+  /** Retain a solid bar on screens with their own full-bleed paper treatment. */
+  plain?: boolean;
   right?: React.ReactNode;
 };
 
-export function StudioHeader({ eyebrow, title, variant = "paper", right }: Props) {
+export function StudioHeader({ eyebrow, title, titleLabel, backTarget, variant = "paper", transparent, plain, right }: Props) {
   const previous = usePreviousPage(title);
+  const backLabel = backTarget?.label ?? previous.label;
+  const goBack = backTarget && previous.routeName !== backTarget.routeName ? backTarget.goBack : previous.goBack;
   const insets = useSafeAreaInsets();
+  const { width, fontScale = 1 } = useWindowDimensions();
+  const paddingHorizontal = Math.max(SPACING.md, insets.left ?? 0, insets.right ?? 0);
+  const sideWidth = right ? 2 * CONTROL_SIZE + SPACING.sm : CONTROL_SIZE;
+  // Keep the title on the screen's centerline, even with a second action.
+  // At large text sizes give it its own row rather than squeeze the controls.
+  const stacked = width - 2 * (paddingHorizontal + sideWidth + SPACING.sm) < 140 * fontScale;
+  // On small screens, the vermilion label can reach the ink at the edges.
+  const quietPrint = stacked || width < 360 * fontScale || insets.top < SPACING.lg;
 
   const palette =
     variant === "litho"
@@ -42,88 +60,74 @@ export function StudioHeader({ eyebrow, title, variant = "paper", right }: Props
             icon: PAPER_THEME.ink,
           };
 
+  const heading = (
+    <View style={stacked ? styles.stacked : styles.inline}>
+      {eyebrow ? (
+        <Text style={[styles.eyebrow, { color: palette.eyebrow }]}>{eyebrow}</Text>
+      ) : null}
+      <Text
+        accessibilityRole="header"
+        accessibilityLabel={titleLabel}
+        style={[
+          styles.title,
+          { color: palette.title, fontFamily: variant === "novu" ? FONTS.archivoBold : FONTS.serif },
+        ]}
+      >
+        {title}
+      </Text>
+    </View>
+  );
+
   return (
     <View
       style={[
         styles.wrap,
         {
           paddingTop: insets.top + SPACING.sm,
-          backgroundColor: palette.bg,
+          paddingHorizontal,
+          backgroundColor: transparent ? "transparent" : palette.bg,
           borderBottomColor: palette.border,
         },
       ]}
     >
-      <Pressable
-        onPress={previous.goBack}
-        hitSlop={10}
-        style={styles.backBtn}
-        accessibilityRole="button"
-        accessibilityLabel={"Back to " + previous.label}
-      >
-        <ChevronLeft color={palette.icon} size={19} />
-        <Text
-          numberOfLines={2}
-          style={{ flexShrink: 1, fontFamily: FONTS.outfitSemiBold, fontSize: 14, color: palette.icon }}
-        >
-          {previous.label}
-        </Text>
-      </Pressable>
-      <View style={styles.center}>
-        {eyebrow ? (
-          <Text style={[styles.eyebrow, { color: palette.eyebrow }]} numberOfLines={1}>
-            {eyebrow}
-          </Text>
-        ) : null}
-        <Text
-          style={[
-            styles.title,
-            {
-              color: palette.title,
-              fontFamily: variant === "novu" ? FONTS.archivoBold : FONTS.serif,
-            },
-          ]}
-          numberOfLines={1}
-        >
-          {title}
-        </Text>
+      {variant === "paper" && !transparent && !plain && <HeaderPainting quiet={quietPrint} />}
+      <View style={styles.row}>
+        <View style={{ width: stacked ? CONTROL_SIZE : sideWidth }}>
+          <Pressable
+            onPress={goBack}
+            style={styles.iconSlot}
+            accessibilityRole="button"
+            accessibilityLabel={"Back to " + backLabel}
+          >
+            <ChevronLeft color={palette.icon} size={24} />
+          </Pressable>
+        </View>
+        {stacked ? null : heading}
+        <View style={[styles.actions, { width: sideWidth }]}>
+          {right}
+          <StudyMenu color={palette.icon} />
+        </View>
       </View>
-      <View style={styles.right}>{right}<StudyMenu color={palette.icon} /></View>
+      {stacked ? heading : null}
     </View>
   );
 }
 
+const CONTROL_SIZE = HEADER_TARGET;
+
 const styles = StyleSheet.create({
-  wrap: {
-    flexDirection: "row",
-    alignItems: "center",
-    paddingHorizontal: SPACING.md,
-    paddingBottom: SPACING.md,
-    borderBottomWidth: 1,
-    gap: SPACING.sm,
-  },
-  backBtn: {
-    maxWidth: "40%",
-    flexDirection: "row",
-    minHeight: 44,
-    borderRadius: 18,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  center: {
-    flex: 1,
-    gap: 1,
-  },
+  wrap: { paddingBottom: SPACING.md, borderBottomWidth: 1 },
+  row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: SPACING.sm },
+  iconSlot: { width: CONTROL_SIZE, height: CONTROL_SIZE, alignItems: "center", justifyContent: "center" },
+  actions: { flexDirection: "row", alignItems: "center", gap: SPACING.sm },
+  inline: { flex: 1, minWidth: 0, gap: 1 },
+  stacked: { gap: 1 },
   eyebrow: {
     fontFamily: FONTS.monoBold,
     fontSize: 10,
     letterSpacing: 1.4,
     textTransform: "uppercase",
+    textAlign: "center",
   },
-  title: {
-    fontSize: 22,
-  },
-  right: {
-    flexDirection:"row",gap:8,
-    alignItems: "center",
-  },
+  title: { fontSize: 22, textAlign: "center" },
 });

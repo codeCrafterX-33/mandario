@@ -16,7 +16,7 @@ import { CourseStudyTools, CourseSyllabus } from "@/features/learn/CourseRoadmap
 import { CourseWordBank } from "@/features/learn/CourseWordBank";
 import { coursePage } from "@/features/learn/coursePage";
 import { bookshelfParent, isLessonTrack } from "@/features/learn/courseRoutes";
-import { FONTS } from "@/theme/tokens";
+import { HEADER_TARGET, FONTS } from "@/theme/tokens";
 
 export default function CourseBooksScreen() {
   const router = useRouter();
@@ -95,9 +95,9 @@ const s = StyleSheet.create({
   wash: { ...StyleSheet.absoluteFillObject, backgroundColor: "rgba(250,245,233,.72)" },
   topbar: { backgroundColor: "rgba(247,241,227,.92)", borderBottomColor: "#dfd4bf", borderBottomWidth: 1, paddingBottom: 8 },
   nav: { flexDirection: "row", alignItems: "center", flexWrap: "wrap", justifyContent: "space-between", columnGap: 8 },
-  back: { justifyContent: "center", minHeight: 44, maxWidth: "100%" },
+  back: { justifyContent: "center", minHeight: HEADER_TARGET, minWidth: HEADER_TARGET, maxWidth: "100%" },
   backLabel: {
-    color: "#28261f", fontFamily: FONTS.archivoBold, fontSize: 13, paddingVertical: 6, paddingHorizontal: 12,
+    color: "#28261f", fontFamily: FONTS.archivoBold, fontSize: 14, paddingVertical: 8, paddingHorizontal: 12,
     borderColor: "#d5cbb9", backgroundColor: "#fffaf0", borderWidth: 1, borderRadius: 99, overflow: "hidden",
   },
   switch: { minHeight: 44, maxWidth: "100%", justifyContent: "center" },

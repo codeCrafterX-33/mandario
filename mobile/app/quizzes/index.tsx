@@ -8,7 +8,7 @@ import { ArrowRight, BookOpen, ChevronDown, Clock3, ListChecks } from "lucide-re
 import { apiFetch, assetUrl } from "@/api/client";
 import type { MobileQuizzesResponse } from "@/api/types";
 import { StudioHeader } from "@/components/StudioHeader";
-import { ScreenSkeleton } from "@/components/ScreenSkeleton";
+import { SkeletonBar } from "@/components/ScreenSkeleton";
 import { FONTS, HEADER_TARGET, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
 type HskCheckpoint = MobileQuizzesResponse["checkpoints"][number];
@@ -75,7 +75,7 @@ function countLabel(count: number, noun: string) {
   return `${count} ${noun}${count === 1 ? "" : "s"}`;
 }
 
-function CourseChooser({ data }: { data?: MobileQuizzesResponse }) {
+function CourseChooser({ data, pending }: { data?: MobileQuizzesResponse; pending: boolean }) {
   const router = useRouter();
   const { width, fontScale = 1 } = useWindowDimensions();
   const stacked = width / fontScale < 360;
@@ -102,8 +102,12 @@ function CourseChooser({ data }: { data?: MobileQuizzesResponse }) {
             <View style={[styles.courseCopy, !stacked && styles.copy]}>
               <Text style={styles.unit}>{chinese}</Text>
               <Text style={styles.title}>{title}</Text>
-              {summary ? <Text style={styles.meta}>{summary}</Text>
-                : <ScreenSkeleton variant="line" label="Loading quiz counts" decorative />}
+              {summary ? <Text style={styles.meta}>{summary}</Text> : pending && (
+                <View testID="quiz-count-loading" pointerEvents="none" accessibilityElementsHidden
+                  importantForAccessibility="no-hide-descendants" style={{ justifyContent: "center", minHeight: SPACING.xl * fontScale }}>
+                  <SkeletonBar w={track === "hsk" ? "85%" : "48%"} h={SPACING.md * fontScale} />
+                </View>
+              )}
               <View style={styles.open}>
                 <Text style={styles.topicLabel}>Open workbook</Text>
                 <ArrowRight size={SPACING.lg} color={PAPER_THEME.jade[700]} />
@@ -113,6 +117,63 @@ function CourseChooser({ data }: { data?: MobileQuizzesResponse }) {
         );
       })}
     </>
+  );
+}
+
+// The route and its illustrations are known. Wait for publication data before
+// exposing any level filters, lessons, quiz starts or progress to accessibility.
+function WorkbookSkeleton({ course, level }: { course: Course; level?: string }) {
+  const { width, fontScale = 1 } = useWindowDimensions();
+  const compact = width / fontScale < 360;
+  const hsk = course === "hsk";
+  const requested = level && /^[1-6]$/.test(level) ? level : "1";
+  return (
+    <View accessible accessibilityRole="progressbar" accessibilityState={{ busy: true }}
+      accessibilityLabel="Loading quizzes" accessibilityLiveRegion="polite" pointerEvents="none">
+      <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={styles.pendingRows}>
+        {hsk && (
+          <>
+            <View style={[styles.tabs, styles.pendingTabs]}>
+              <SkeletonBar w="38%" h={SPACING.md * fontScale} />
+              <SkeletonBar w="28%" h={SPACING.md * fontScale} />
+            </View>
+            <View style={styles.filters} testID="quiz-levels-loading">
+              {[0, 1, 2, 3, 4, 5, 6].map(i => (
+                <View key={i} style={[styles.filter, styles.pendingFilter,
+                  { flexBasis: (HEADER_TARGET + (i ? SPACING.md : SPACING.xxl)) * fontScale }]}>
+                  <SkeletonBar w="68%" h={SPACING.sm * fontScale} />
+                </View>
+              ))}
+            </View>
+          </>
+        )}
+        <View style={styles.pendingSubjects}><SkeletonBar w="72%" h={SPACING.md * fontScale} /></View>
+        {[1, 2, 3].map(unit => {
+          const art = hsk ? booklets[`hsk-${requested}-unit-${unit}-checkpoint`]?.[1] : textbook[unit - 1]?.art;
+          return (
+            <View key={unit} style={styles.card} testID="quiz-unit-loading">
+              <View style={styles.intro}>
+                <View style={[styles.copy, styles.courseCopy]}>
+                  <SkeletonBar w="46%" h={SPACING.sm * fontScale} />
+                  <SkeletonBar w={unit === 2 ? "74%" : "92%"} h={SPACING.xxl * fontScale} />
+                  <SkeletonBar w="38%" h={SPACING.md * fontScale} />
+                </View>
+                {art && !compact && (
+                  <Image accessible={false} style={styles.art} source={{ uri: assetUrl(`/images/mandario/course/${art}.webp`) }} />
+                )}
+              </View>
+              <View style={styles.summary}>
+                <SkeletonBar w="30%" /><SkeletonBar w="16%" /><SkeletonBar w="20%" />
+              </View>
+              <View style={[styles.actions, compact && styles.stacked]}>
+                <View style={styles.pendingAction}><SkeletonBar w="60%" /></View>
+                <View style={styles.pendingAction}><SkeletonBar w="46%" /></View>
+              </View>
+            </View>
+          );
+        })}
+      </View>
+    </View>
   );
 }
 
@@ -235,7 +296,7 @@ function QuizCatalog({ course, level }: { course?: Course; level?: string }) {
   const router = useRouter();
   const [manualLevel, setManualLevel] = useState<number | null>();
   const [section, setSection] = useState<"Unit checkpoints" | "Skill drills">();
-  const { data, isLoading, isError, refetch } = useQuery({
+  const { data, isPending, isError, refetch } = useQuery({
     queryKey: ["mobile-quizzes"],
     queryFn: () => apiFetch<MobileQuizzesResponse>("/api/mobile/quizzes"),
   });
@@ -262,7 +323,11 @@ function QuizCatalog({ course, level }: { course?: Course; level?: string }) {
   return (
     <View style={styles.root}>
       <StatusBar style="dark" />
-      <StudioHeader eyebrow={course && "Quizzes"} title={course ? courses[course].title : "Quizzes"} />
+      {!course && (
+        <Image source={require("../../assets/learn-study-painting.webp")} accessible={false}
+          contentFit="cover" contentPosition={{ left: "12%" }} style={[StyleSheet.absoluteFill, styles.painting]} />
+      )}
+      <StudioHeader transparent={!course} eyebrow={course && "Quizzes"} title={course ? courses[course].title : "Quizzes"} />
       {levels.length > 0 && drills.length > 0 && (
         <View style={styles.tabs} accessibilityRole="tablist">
           {(["Unit checkpoints", "Skill drills"] as const).map((label) => {
@@ -282,14 +347,13 @@ function QuizCatalog({ course, level }: { course?: Course; level?: string }) {
         </View>
       )}
       <ScrollView key={showDrills ? "drills" : "units"} contentContainerStyle={styles.content}>
-        {isError ? (
+        {!course && <CourseChooser data={data} pending={isPending} />}
+        {isError && !data ? (
           <Pressable accessibilityRole="button" style={({ pressed }) => [styles.card, pressed && styles.pressed]} onPress={() => void refetch()}>
             <Text style={styles.title}>Couldn’t load quizzes. Try again</Text>
           </Pressable>
-        ) : !course ? (
-          <CourseChooser data={data} />
-        ) : isLoading ? (
-          <ScreenSkeleton variant="cards" label="Loading quizzes" />
+        ) : !course ? null : isPending ? (
+          <WorkbookSkeleton course={course} level={level} />
         ) : showDrills ? (
           drills.map((d) => (
             <Pressable
@@ -353,6 +417,7 @@ function QuizCatalog({ course, level }: { course?: Course; level?: string }) {
 }
 
 const styles = StyleSheet.create({
+  painting: { opacity: 0.28, pointerEvents: "none" },
   root: { flex: 1, backgroundColor: PAPER_THEME.bg },
   content: {
     padding: SPACING.lg,
@@ -403,6 +468,17 @@ const styles = StyleSheet.create({
   copy: { flex: 1, gap: SPACING.xs },
   courseCopy: { gap: SPACING.sm },
   open: { flexDirection: "row", alignItems: "center", gap: SPACING.sm },
+  pendingRows: { gap: SPACING.lg },
+  pendingTabs: {
+    minHeight: HEADER_TARGET,
+    marginTop: -SPACING.lg,
+    marginHorizontal: -SPACING.lg,
+    alignItems: "center",
+    justifyContent: "space-around",
+  },
+  pendingFilter: { alignItems: "center", maxWidth: "100%" },
+  pendingSubjects: { alignItems: "center", justifyContent: "center", minHeight: SPACING.lg },
+  pendingAction: { flexGrow: 1, minHeight: HEADER_TARGET, alignItems: "center", justifyContent: "center" },
 
   art: { width: HEADER_TARGET * 2, aspectRatio: 1, borderRadius: RADII.md },
   unit: {

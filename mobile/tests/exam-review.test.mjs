@@ -47,7 +47,7 @@ test("results open the requested writing question, show the guide and restore ri
   assert.match(ui.text(), /yǐ/);
   assert.match(ui.text(), /Remember the context/);
   assert.match(ui.text(), /tea/);
-  assert.equal(ui.all("image")[0].source.headers.Authorization, "Bearer session-test");
+  assert.equal(ui.all("image").find(image => image.source.uri?.endsWith("option.webp")).source.headers.Authorization, "Bearer session-test");
   await ui.press(/Open Listening Lab/);
   await ui.press(/HSK readiness by skill/);
   assert.deepEqual(ui.routes, ["/learn/hsk/listening?track=hsk-3", { pathname: "/profile/progress", params: { level: "3" } }]);

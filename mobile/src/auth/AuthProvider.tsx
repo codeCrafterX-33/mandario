@@ -35,7 +35,9 @@ export type MandarioAuthState = {
   isSignedIn: boolean;
   userId: string | null;
   firstName: string | null;
+  fullName?: string;
   email: string | null;
+  avatarUrl?: string;
   getToken: () => Promise<string | null>;
   signOut: () => Promise<void>;
 };
@@ -55,6 +57,14 @@ const AuthContext = createContext<MandarioAuthState>({
 function ClerkAuthBridge({ children }: { children: React.ReactNode }) {
   const { isLoaded, isSignedIn, userId, getToken, signOut } = useClerkAuth();
   const { user } = useUser();
+  // Clerk supplies a generated initials URL even when a learner has no photo.
+  // Its user and session hooks can briefly disagree while accounts change.
+  const account = isLoaded && isSignedIn && userId && user?.id === userId ? user : null;
+  const avatarUrl = account?.hasImage && account.imageUrl?.startsWith("https://") ? account.imageUrl : undefined;
+  const firstName = account?.firstName?.trim() || null;
+  const fullName = account?.fullName?.trim() ||
+    (firstName ? [firstName, account?.lastName?.trim()].filter(Boolean).join(" ") : undefined);
+  const email = account?.primaryEmailAddress?.emailAddress ?? null;
 
   const value = useMemo<MandarioAuthState>(
     () => ({
@@ -63,8 +73,10 @@ function ClerkAuthBridge({ children }: { children: React.ReactNode }) {
       isLoaded,
       isSignedIn: Boolean(isSignedIn),
       userId: userId ?? null,
-      firstName: user?.firstName ?? null,
-      email: user?.primaryEmailAddress?.emailAddress ?? null,
+      avatarUrl,
+      firstName,
+      fullName,
+      email,
       getToken: async () => {
         try {
           return await getToken();
@@ -76,7 +88,7 @@ function ClerkAuthBridge({ children }: { children: React.ReactNode }) {
         await signOut();
       },
     }),
-    [isLoaded, isSignedIn, userId, user, getToken, signOut],
+    [isLoaded, isSignedIn, userId, firstName, fullName, email, avatarUrl, getToken, signOut],
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

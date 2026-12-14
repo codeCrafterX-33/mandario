@@ -30,13 +30,15 @@ const tools = [
 function PracticeCard({ lab, course, onPress }: { lab: typeof labs[number]; course?: boolean; onPress: () => void }) {
   const { width, fontScale = 1 } = useWindowDimensions();
   const { Icon, scope, title, cta, colors, stop, button } = lab;
-  const description = course
+  const description = course && lab.label === "Listening"
+    ? "Train your ear with real-world Mandarin conversations, guided line replays, transcript review, and Speaking Studio role-play."
+    : course
     ? "Trace characters from your HSK 1 and HSK 2 lessons, then write them from memory."
     : lab.description;
   const stack = width < 360 || fontScale > 1.2;
   return (
     <Pressable accessible accessibilityRole="button" accessibilityLabel={`${title}, ${scope}. ${description}`}
-      onPress={onPress} style={({ pressed }) => [styles.card, { backgroundColor: colors[1] }, pressed && styles.pressed]}>
+      onPress={onPress} style={({ pressed }) => [styles.card, { backgroundColor: colors[1] }, course && lab.label === "Listening" && styles.darkBorder, pressed && styles.pressed]}>
       <View style={StyleSheet.absoluteFill} pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
         <Svg width="100%" height="100%">
           <Defs>
@@ -64,6 +66,11 @@ function PracticeCard({ lab, course, onPress }: { lab: typeof labs[number]; cour
   );
 }
 
+export function HskListeningBanner() {
+  const router = useRouter();
+  return <PracticeCard lab={labs[0]} course onPress={() => router.push(labs[0].href)} />;
+}
+
 export function CourseCharacterBanner({ track }: { track: StudyScope }) {
   const router = useRouter();
   return <PracticeCard lab={labs[1]} course onPress={() => router.push(track === "hsk-2"
@@ -81,7 +88,8 @@ export function CourseTools({ track, showPracticeCards = false, belowRoadmap = f
   };
   const shortcuts = belowRoadmap
     ? tools.filter(tool => tool.label !== "Character Lab" && tool.label !== "Revision")
-    : showPracticeCards ? tools.filter(tool => !("Icon" in tool)) : tools;
+    : showPracticeCards ? tools.filter(tool => !("Icon" in tool))
+    : track === "hsk" ? tools.filter(tool => tool.label !== "Listening") : tools;
   return (
     <>
       {showPracticeCards && labs.map(lab => (
@@ -103,6 +111,7 @@ const styles = StyleSheet.create({
     width: "100%", maxWidth: 780, alignSelf: "center", padding: 18, gap: 14, overflow: "hidden",
     borderRadius: 18, borderWidth: 1, borderColor: "rgba(36,32,26,.32)",
   },
+  darkBorder: { borderColor: "rgba(245,214,161,.42)" },
   pressed: { borderColor: "#f5d6a1" },
   content: { flexDirection: "row", alignItems: "center", gap: 14 },
   stacked: { gap: 10 },

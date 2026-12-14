@@ -1,7 +1,8 @@
 /* eslint-disable @next/next/no-img-element -- Exam review crops use authenticated media URLs and variable intrinsic dimensions; preserve direct requests and natural sizing. */
 "use client";
 
-import { GlowingExamCard } from "@/components/exam/GlowingExamCard";
+
+import { AnswerExplanation } from "./AnswerExplanation";
 import { WritingReviewButton } from "./WritingReviewButton";
 import { QuestionBody } from "@/components/exam/QuestionBody";
 import { QuestionMaterialImage } from "@/components/exam/QuestionMaterialImage";
@@ -15,17 +16,18 @@ import type { AnswerReviewContent } from "@/lib/answer-review-types";
 const optionLabels = ["A", "B", "C", "D", "E", "F"];
 
 export function ReviewPanel({
-  questions, attemptId, reviewedQuestions,
+  languages = {}, questions, attemptId, reviewedQuestions,
   initialQuestionId,
   answerReviews = {},
 }: {
+  languages?: Record<string, ReturnType<typeof import("@/lib/review-language").reviewLanguage>>;
   questions: ScoredQuestion[];
   attemptId: string;
   reviewedQuestions: string[];
   answerReviews?: Record<string, AnswerReviewContent>;
   initialQuestionId?: number;
 }) {
-  const [filter, setFilter] = useState<"all" | "incorrect" | "correct">("all");
+  const [filter, setFilter] = useState<"all" | ScoredQuestion["status"]>("all");
   const filtered = questions.filter((q) =>
     filter === "all" ? true : q.status === filter,
   );
@@ -33,32 +35,34 @@ export function ReviewPanel({
   return (
     <section className="mt-10 space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 className="text-2xl font-black text-ink">Answer &amp; Pinyin Review</h2>
-        <div className="flex gap-2">
-          {(["all", "incorrect", "correct"] as const).map((mode) => (
+        <h2 className="text-3xl font-serif text-ink">Answer &amp; Pinyin Review</h2>
+        <div className="flex flex-wrap gap-2">
+          {(["all", "incorrect", "correct", "unanswered", "review"] as const).filter(mode => mode !== "review" || questions.some(q => q.status === mode)).map((mode) => (
             <button
-              className={`rounded-full px-4 py-1.5 text-xs font-bold capitalize transition ${
+              className={`min-h-11 rounded-full px-4 py-2 text-sm font-bold capitalize transition ${
                 filter === mode
                   ? "bg-ink text-white"
                   : "border border-zinc-300 bg-white text-zinc-700 hover:bg-zinc-50"
               }`}
+              aria-pressed={filter === mode}
               key={mode}
               onClick={() => setFilter(mode)}
               type="button"
             >
-              {mode}
+              {mode === "review" ? "Self-review" : mode}
             </button>
           ))}
         </div>
       </div>
 
       <div className="space-y-5">
+        {!filtered.length && <p role="status" className="rounded-xl bg-white p-5">No questions match this filter.</p>}
         {filtered.map((q) => {
+          const language = languages[q.databaseId];
           const bilingual = answerReviews[q.databaseId];
           const isHighlighted = initialQuestionId === q.id;
           return (
-            <GlowingExamCard variant="paper" key={q.databaseId} className={isHighlighted ? "ring-2 ring-vermilion-400" : ""}>
-            <article id={`question-${q.id}`} className="scroll-mt-24 rounded-3xl p-6">
+            <article key={q.databaseId} id={`question-${q.id}`} className={`scroll-mt-24 rounded-2xl border border-stone-300 bg-white p-4 sm:p-6 [overflow-wrap:anywhere] ${isHighlighted ? "ring-2 ring-vermilion-400" : ""}`}>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
                   <span className="rounded-full bg-zinc-100 px-3 py-1 text-xs font-bold text-zinc-700">
@@ -87,11 +91,11 @@ export function ReviewPanel({
               </div>
 
               <p className="mt-4 text-lg font-bold text-ink">{q.question}</p>
-              {q.pinyin ? (
-                <p className="mt-1 text-sm font-medium text-vermilion-600">{q.pinyin}</p>
+              {language?.prompt || q.pinyin ? (
+                <p className="mt-1 text-base leading-relaxed text-vermilion-700" lang="zh-Latn">{language?.prompt || q.pinyin}</p>
               ) : null}
-              {q.englishTranslation ? (
-                <p className="mt-1 text-sm text-zinc-500">{q.englishTranslation}</p>
+              {language?.english || q.englishTranslation ? (
+                <p className="mt-1 text-base text-zinc-600" lang="en">{language?.english || q.englishTranslation}</p>
               ) : null}
 
               {q.presentation?.body && <QuestionBody presentation={q.presentation} />}
@@ -118,30 +122,21 @@ export function ReviewPanel({
                       key={idx}
                     >
                       <span className="mr-2 font-black">{optionLabels[idx]}.</span>
-                      {q.presentation?.optionImages?.[idx] ? <img src={q.presentation.optionImages[idx]} alt={opt} className="mt-2 h-28 object-contain" /> : <QuestionOptionText text={opt} pinyin={q.presentation?.optionPinyin?.[idx]} segments={q.presentation?.optionRuby?.[idx]} />}
+                      {q.presentation?.optionImages?.[idx] ? <img src={q.presentation.optionImages[idx]} alt={opt} className="mt-2 h-28 object-contain" /> : <QuestionOptionText text={opt} pinyin={language?.options[idx]?.reading || q.presentation?.optionPinyin?.[idx]} segments={q.presentation?.optionRuby?.[idx]} />}
+                      {language?.options[idx]?.english && <p lang="en" className="mt-1 font-normal">{language.options[idx].english}</p>}
+                      {(isCorrect || isSelected) && <span className="mt-1 block text-xs font-bold">{isCorrect ? (isSelected ? "Correct · Your answer" : "Correct answer") : "Your answer"}</span>}
                     </div>
                   );
                 })}
               </div>}
 
-              {bilingual ? <div className="mt-5 space-y-4 rounded-2xl border border-jade-100 bg-jade-50/40 p-4">
-                <h3 className="font-bold text-ink">Understand the answer</h3>
-                <p className="text-sm text-zinc-700">{bilingual.guide}</p>
-                {bilingual.units.map((unit, index) => <div className="space-y-2 border-t border-jade-100 pt-3" key={index}>
-                  <h4 className="text-xs font-bold uppercase tracking-wide text-jade-800">{({ transcript: "Listening transcript", passage: "Reading passage", choices: "Answer choices", statement: "Question statement", answer: "Correct answer meaning", completed: "Text with the correct answer" } as Record<string, string>)[unit.role] ?? "Source text"}</h4>
-                  <p className="whitespace-pre-line leading-relaxed" lang="zh-Hans">{unit.chinese}</p>
-                  <p className="whitespace-pre-line text-sm leading-relaxed text-vermilion-700" lang="zh-Latn">{unit.pinyin}</p>
-                  <p className="whitespace-pre-line text-sm leading-relaxed text-zinc-700" lang="en"><strong>English (automatic): </strong>{unit.english}</p>
-                </div>)}
-                <p className="text-xs text-zinc-500">English translations and pinyin are generated automatically; compare them with the original Chinese and paper images.{bilingual.machineTranscript ? " This listening transcript was generated from audio and may contain recognition errors." : ""}</p>
-                {bilingual.transcriptPending ? <p className="text-sm text-amber-800">A reliable transcript is still being prepared for this recording.</p> : null}
-              </div> : null}
+              {language?.recording && <p lang="en" className="mt-3 text-zinc-700"><strong>Recording in English</strong> · {language.recording}</p>}
+              {bilingual && <AnswerExplanation bilingual={bilingual} />}
               <div className="mt-4 rounded-2xl bg-paper p-4 text-sm leading-6 text-zinc-700">
                 <span className="font-bold text-ink">Explanation: </span>
                 {q.explanation}
               </div>
             </article>
-            </GlowingExamCard>
           );
         })}
       </div>

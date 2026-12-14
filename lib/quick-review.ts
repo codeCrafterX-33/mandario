@@ -8,11 +8,11 @@ export function quickReviewTracks(track: unknown) {
 }
 
 export type DueReviewWord = {
-  id: string; hanzi: string; english: string; hskLevel: number; dueAt: string;
+  id: string; hanzi: string; pinyin?: string; english: string; hskLevel: number; dueAt: string;
 };
 
 export type QuickReviewItem = {
-  id: string; kind: string; prompt: string; sentence?: string;
+  id: string; kind: string; prompt: string; sentence?: string; pinyin?: string;
   choices: string[]; answer: number; explanation: string; dueAt?: string;
 };
 
@@ -30,7 +30,7 @@ export function recentReviewLesson(rows: { lessonSlug: string; completedSteps: s
 export function quickReviewItems(lesson: ChineseLesson, due: DueReviewWord[], day: number) {
   const level = Number(lesson.trackId?.slice(-1)) || 1;
   const pool = lesson.words.map(word => ({
-    id: word.hanzi, hanzi: word.hanzi, hskLevel: level, english: word.meaning,
+    id: word.hanzi, hanzi: word.hanzi, pinyin: word.pinyin, hskLevel: level, english: word.meaning,
   }));
   const offset = day % pool.length;
   const words = due.length ? due.slice(0, 3) : [...pool.slice(offset), ...pool.slice(0, offset)].slice(0, 3);
@@ -41,7 +41,7 @@ export function quickReviewItems(lesson: ChineseLesson, due: DueReviewWord[], da
     const dueAt = 'dueAt' in word ? word.dueAt as string : undefined;
     items.push({
       id: word.id, kind: dueAt ? 'Due vocabulary' : 'Lesson vocabulary', prompt: 'What does this word mean?',
-      sentence: word.hanzi, choices: options, answer: options.indexOf(word.english),
+      sentence: word.hanzi, pinyin: word.pinyin, choices: options, answer: options.indexOf(word.english),
       explanation: `${word.hanzi} · ${word.english}`, dueAt,
     });
   }

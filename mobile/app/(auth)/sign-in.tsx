@@ -9,17 +9,28 @@ import {
   Text,
   TextInput,
   View,
+  useWindowDimensions,
 } from "react-native";
 import { Redirect, useLocalSearchParams, useRouter } from "expo-router";
 import { useSignIn, useSSO } from "@clerk/clerk-expo";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { SafeAreaProvider, useSafeAreaInsets } from "react-native-safe-area-context";
 import { useMandarioAuth } from "@/auth/AuthProvider";
 import { nativeReturnPath } from "@/auth/nativeReturnPath";
-import { FONTS, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
+import { Image } from "expo-image";
+import { Eye, EyeOff, LockKeyhole, UserRound, X } from "lucide-react-native";
+import { GoogleMark, SignInLandscape } from "@/auth/SignInArt";
+import { usePreviousPage } from "@/components/usePreviousPage";
+import { FONTS, HEADER_TARGET, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
 export default function SignInScreen() {
   const { isConfigured } = useMandarioAuth();
-  return isConfigured ? <ClerkForm /> : <Redirect href="/(tabs)/profile" />;
+  return isConfigured ? (
+    <SafeAreaProvider>
+      <ClerkForm />
+    </SafeAreaProvider>
+  ) : (
+    <Redirect href="/(tabs)/profile" />
+  );
 }
 
 function ClerkForm() {
@@ -34,39 +45,59 @@ function ClerkForm() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const challenge = useRef<Awaited<ReturnType<typeof signIn.create>> | null>(null);
-  const [verification, setVerification] = useState<"first" | "email_code" | "phone_code" | "totp" | "backup_code">();
+  const [verification, setVerification] = useState<
+    "first" | "email_code" | "phone_code" | "totp" | "backup_code"
+  >();
   const [code, setCode] = useState("");
   const [error, setError] = useState<string | null>(null);
-  const [submitting, setSubmitting] = useState(false);
+  const [pending, setPending] = useState<"signIn" | "code" | null>(null);
+  const busy = startingGoogle || pending !== null;
+  const [visible, setVisible] = useState(false);
+  const [focused, setFocused] = useState<"email" | "password" | "code">();
+  const passwordInput = useRef<TextInput>(null);
+  const { goBack } = usePreviousPage("Sign in");
+  const { height } = useWindowDimensions();
 
   const handleSignIn = async () => {
+    if (busy) return;
     if (!isLoaded) return setError(waitingForSignIn);
-    if (!verification && (!email.trim() || !password)) return setError("Enter your email and password to sign in.");
-    setSubmitting(true);
+    if (!verification && (!email.trim() || !password))
+      return setError("Enter your email or username and your password.");
+    if (verification && !code.trim()) return setError("Enter your verification code.");
+    setPending("signIn");
     setError(null);
     try {
-      const attempt = !challenge.current || !verification
-        ? await signIn.create({ strategy: "password", identifier: email.trim(), password })
-        : verification === "first"
-          ? await challenge.current.attemptFirstFactor({ strategy: "email_code", code: code.trim() })
-          : await challenge.current.attemptSecondFactor({ strategy: verification, code: code.trim() });
+      const attempt =
+        !challenge.current || !verification
+          ? await signIn.create({ strategy: "password", identifier: email.trim(), password })
+          : verification === "first"
+            ? await challenge.current.attemptFirstFactor({ strategy: "email_code", code: code.trim() })
+            : await challenge.current.attemptSecondFactor({ strategy: verification, code: code.trim() });
       if (attempt.status === "complete") {
         await setActive({ session: attempt.createdSessionId });
       } else if (["needs_second_factor", "needs_client_trust"].includes(attempt.status ?? "")) {
         const factors = attempt.supportedSecondFactors ?? [];
-        const factor = factors.find(item => item.strategy === "totp") ??
-          factors.find(item => item.strategy === "phone_code") ??
-          factors.find(item => item.strategy === "email_code") ??
-          factors.find(item => item.strategy === "backup_code");
+        const factor =
+          factors.find((item) => item.strategy === "totp") ??
+          factors.find((item) => item.strategy === "phone_code") ??
+          factors.find((item) => item.strategy === "email_code") ??
+          factors.find((item) => item.strategy === "backup_code");
         if (!factor) {
           setError("Use the website to complete verification for this account.");
           return;
         }
-        challenge.current = factor.strategy === "email_code"
-          ? await attempt.prepareSecondFactor({ strategy: "email_code", emailAddressId: factor.emailAddressId })
-          : factor.strategy === "phone_code"
-            ? await attempt.prepareSecondFactor({ strategy: "phone_code", phoneNumberId: factor.phoneNumberId })
-            : attempt;
+        challenge.current =
+          factor.strategy === "email_code"
+            ? await attempt.prepareSecondFactor({
+                strategy: "email_code",
+                emailAddressId: factor.emailAddressId,
+              })
+            : factor.strategy === "phone_code"
+              ? await attempt.prepareSecondFactor({
+                  strategy: "phone_code",
+                  phoneNumberId: factor.phoneNumberId,
+                })
+              : attempt;
         setCode("");
         setPassword("");
         setVerification(factor.strategy);
@@ -74,19 +105,17 @@ function ClerkForm() {
         setError("Sign-in needs another step. Try signing in on the website.");
       }
     } catch (err) {
-      setError(
-        err instanceof Error ? err.message : "Could not sign in. Try again.",
-      );
+      setError(err instanceof Error ? err.message : "Could not sign in. Try again.");
     } finally {
-      setSubmitting(false);
+      setPending(null);
     }
   };
 
   const sendEmailCode = async () => {
+    if (busy) return;
     if (!isLoaded) return setError(waitingForSignIn);
     if (!email.trim()) return setError("Enter your email address first.");
-    if (submitting) return;
-    setSubmitting(true);
+    setPending("code");
     setError(null);
     try {
       challenge.current = await signIn.create({ strategy: "email_code", identifier: email.trim() });
@@ -95,13 +124,13 @@ function ClerkForm() {
     } catch (err) {
       setError(err instanceof Error ? err.message : "Couldn’t send a code. Try again.");
     } finally {
-      setSubmitting(false);
+      setPending(null);
     }
   };
 
   const continueWithGoogle = async () => {
+    if (busy) return;
     if (!isLoaded) return setError(waitingForSignIn);
-    if (startingGoogle) return;
     setStartingGoogle(true);
     setError(null);
     try {
@@ -113,63 +142,184 @@ function ClerkForm() {
 
   if (isSignedIn) return <Redirect href={destination ?? "/(tabs)"} />;
 
+  const codeLabel =
+    verification === "totp"
+      ? "Authenticator code"
+      : verification === "backup_code"
+        ? "Backup code"
+        : verification === "phone_code"
+          ? "Text message code"
+          : "Email verification code";
+  const PasswordIcon = visible ? EyeOff : Eye;
+
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === "ios" ? "padding" : undefined}>
-      <ScrollView style={styles.root} keyboardShouldPersistTaps="handled" contentContainerStyle={[styles.content, { paddingTop: insets.top + SPACING.xxl }]}>
-        <Text style={styles.kicker}>MANDARIO ACCOUNT</Text>
-        <Text style={styles.title}>{verification ? "Verify sign-in" : "Sign in"}</Text>
-
-        <View style={styles.form}>
-          {verification ? (
-            <TextInput style={styles.input} placeholder={verification === "totp" ? "Authenticator code" : verification === "backup_code" ? "Backup code" : verification === "phone_code" ? "Text message code" : "Email verification code"} keyboardType={verification === "backup_code" ? "default" : "number-pad"}
-              textContentType="oneTimeCode" value={code} onChangeText={setCode} />
-          ) : <>
-            <Pressable
-              style={styles.googleBtn}
-              accessibilityRole="button"
-              disabled={startingGoogle}
-              onPress={() => void continueWithGoogle()}
-            >
-              <Text style={styles.googleText}>{startingGoogle ? "Connecting…" : "Continue with Google"}</Text>
-            </Pressable>
-            <TextInput
-              style={styles.input}
-              placeholder="Email or username"
-              placeholderTextColor={PAPER_THEME.subtle}
-              autoCapitalize="none"
-                autoCorrect={false}
-              keyboardType="email-address"
-              value={email}
-              onChangeText={setEmail}
-            />
-            <TextInput
-              style={styles.input}
-              placeholder="Password"
-              placeholderTextColor={PAPER_THEME.subtle}
-              secureTextEntry
-              value={password}
-              onChangeText={setPassword}
-            />
-          </>}
-          {error ? <Text style={styles.error}>{error}</Text> : null}
-
+    <KeyboardAvoidingView style={styles.root} behavior={Platform.OS === "ios" ? "padding" : undefined}>
+      <ScrollView
+        keyboardShouldPersistTaps="handled"
+        keyboardDismissMode="on-drag"
+        contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + SPACING.lg }]}
+      >
+        <View style={styles.page}>
+          <SignInLandscape />
           <Pressable
-            style={styles.primaryBtn}
             accessibilityRole="button"
-            onPress={handleSignIn}
-            disabled={submitting}
+            accessibilityLabel="Close sign-in"
+            onPress={goBack}
+            style={({ pressed }) => [
+              styles.close,
+              { top: insets.top + SPACING.sm },
+              pressed && styles.pressed,
+            ]}
           >
-            <Text style={styles.primaryBtnText}>
-              {submitting ? "Signing in…" : verification ? "Verify & sign in" : "Sign in"}
-            </Text>
+            <X size={SPACING.xl} color={PAPER_THEME.ink} />
           </Pressable>
-
-          {!verification && <Pressable accessibilityRole="button" disabled={submitting} onPress={sendEmailCode}>
-            <Text style={styles.link}>Email me a sign-in code</Text>
-          </Pressable>}
-
-          <Pressable onPress={() => router.replace({ pathname: "/(auth)/sign-up", params: { returnTo: destination } })}>
-            <Text style={styles.link}>Need an account? Create one</Text>
+          <View
+            style={[
+              styles.heading,
+              {
+                paddingTop: Math.max(
+                  insets.top + HEADER_TARGET + SPACING.lg,
+                  height < 750 ? SPACING.xxxl * 2 : SPACING.xxxl * 4,
+                ),
+              },
+            ]}
+          >
+            <Image
+              accessibilityLabel="Mandario"
+              accessible
+              source={require("../../assets/mandario-logo.png")}
+              contentFit="contain"
+              style={styles.logo}
+            />
+            <Text accessibilityRole="header" style={styles.title}>
+              {verification ? "Verify sign-in" : "Sign in"}
+            </Text>
+          </View>
+          <View style={styles.form}>
+            {verification ? (
+              <View style={styles.field}>
+                <Text style={styles.label}>{codeLabel}</Text>
+                <TextInput
+                  key={verification}
+                  accessibilityLabel={codeLabel}
+                  style={[styles.box, styles.input, focused === "code" && styles.focus]}
+                  onFocus={() => setFocused("code")}
+                  onBlur={() => setFocused(undefined)}
+                  keyboardType={verification === "backup_code" ? "default" : "number-pad"}
+                  autoCapitalize="none"
+                  autoCorrect={false}
+                  textContentType="oneTimeCode"
+                  value={code}
+                  onChangeText={setCode}
+                  onSubmitEditing={handleSignIn}
+                />
+              </View>
+            ) : (
+              <>
+                <Pressable
+                  accessibilityRole="button"
+                  disabled={busy}
+                  onPress={continueWithGoogle}
+                  style={({ pressed }) => [styles.box, styles.google, (pressed || busy) && styles.pressed]}
+                >
+                  <GoogleMark />
+                  <Text style={styles.buttonText}>
+                    {startingGoogle ? "Connecting…" : "Continue with Google"}
+                  </Text>
+                </Pressable>
+                <View style={styles.divider}>
+                  <View style={styles.rule} />
+                  <Text style={styles.secondary}>or</Text>
+                  <View style={styles.rule} />
+                </View>
+                <View style={styles.field}>
+                  <Text style={styles.label}>Email or username</Text>
+                  <View style={[styles.box, focused === "email" && styles.focus]}>
+                    <UserRound color={PAPER_THEME.muted} size={SPACING.xl} />
+                    <TextInput
+                      style={styles.input}
+                      accessibilityLabel="Email or username"
+                      autoComplete="username"
+                      autoCapitalize="none"
+                      autoCorrect={false}
+                      keyboardType="email-address"
+                      returnKeyType="next"
+                      onSubmitEditing={() => passwordInput.current?.focus()}
+                      onFocus={() => setFocused("email")}
+                      onBlur={() => setFocused(undefined)}
+                      value={email}
+                      onChangeText={setEmail}
+                    />
+                  </View>
+                </View>
+                <View style={styles.field}>
+                  <Text style={styles.label}>Password</Text>
+                  <View style={[styles.box, styles.password, focused === "password" && styles.focus]}>
+                    <LockKeyhole color={PAPER_THEME.muted} size={SPACING.xl} />
+                    <TextInput
+                      ref={passwordInput}
+                      style={styles.input}
+                      accessibilityLabel="Password"
+                      autoComplete="current-password"
+                      autoCapitalize="none"
+                      autoCorrect={false}
+                      secureTextEntry={!visible}
+                      value={password}
+                      onChangeText={setPassword}
+                      onFocus={() => setFocused("password")}
+                      onBlur={() => setFocused(undefined)}
+                      returnKeyType="go"
+                      onSubmitEditing={handleSignIn}
+                    />
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={visible ? "Hide password" : "Show password"}
+                      onPress={() => setVisible((value) => !value)}
+                      style={({ pressed }) => [styles.icon, pressed && styles.pressed]}
+                    >
+                      <PasswordIcon color={PAPER_THEME.muted} size={SPACING.xl} />
+                    </Pressable>
+                  </View>
+                </View>
+              </>
+            )}
+            {error ? (
+              <Text accessibilityRole="alert" accessibilityLiveRegion="polite" style={styles.error}>
+                {error}
+              </Text>
+            ) : null}
+            <Pressable
+              accessibilityRole="button"
+              onPress={handleSignIn}
+              disabled={busy}
+              style={({ pressed }) => [styles.primary, (pressed || busy) && styles.pressed]}
+            >
+              <Text style={[styles.buttonText, styles.white]}>
+                {pending === "signIn" ? "Signing in…" : verification ? "Verify & sign in" : "Sign in"}
+              </Text>
+            </Pressable>
+            {!verification && (
+              <Pressable
+                accessibilityRole="button"
+                disabled={busy}
+                onPress={sendEmailCode}
+                style={({ pressed }) => [styles.action, (pressed || busy) && styles.pressed]}
+              >
+                <Text style={styles.label}>
+                  {pending === "code" ? "Sending code…" : "Email me a sign-in code"}
+                </Text>
+              </Pressable>
+            )}
+          </View>
+          <Pressable
+            accessibilityRole="link"
+            disabled={busy}
+            style={({ pressed }) => [styles.action, styles.footer, pressed && styles.pressed]}
+            onPress={() => router.replace({ pathname: "/(auth)/sign-up", params: { returnTo: destination } })}
+          >
+            <Text style={styles.secondary}>
+              New to Mandario? <Text style={styles.link}>Create an account</Text>
+            </Text>
           </Pressable>
         </View>
       </ScrollView>
@@ -178,71 +328,76 @@ function ClerkForm() {
 }
 
 const styles = StyleSheet.create({
-  root: {
-    flex: 1,
-    backgroundColor: PAPER_THEME.bg,
+  root: { flex: 1, backgroundColor: PAPER_THEME.bg },
+  content: { flexGrow: 1, alignItems: "center" },
+  page: { flexGrow: 1, width: "100%", maxWidth: HEADER_TARGET * 11 },
+  close: {
+    position: "absolute",
+    right: SPACING.md,
+    width: HEADER_TARGET,
+    height: HEADER_TARGET,
+    alignItems: "center",
+    justifyContent: "center",
+    borderRadius: RADII.pill,
+    backgroundColor: PAPER_THEME.card,
   },
-  content: {
-    paddingHorizontal: SPACING.xl,
-    paddingBottom: SPACING.xl,
+  heading: {
+    alignItems: "center",
+    gap: SPACING.xs,
+    paddingHorizontal: SPACING.xxl,
+    paddingBottom: SPACING.xxl,
+  },
+  logo: { width: HEADER_TARGET * 3, height: SPACING.xxxl },
+  title: { textAlign: "center", fontFamily: FONTS.serif, fontSize: 48, color: PAPER_THEME.ink },
+  form: { paddingHorizontal: SPACING.xxl, gap: SPACING.lg },
+  field: { gap: SPACING.sm },
+  label: { fontFamily: FONTS.outfitMedium, fontSize: 15, color: PAPER_THEME.ink },
+  box: {
+    flexDirection: "row",
+    alignItems: "center",
     gap: SPACING.md,
-  },
-  kicker: {
-    fontFamily: FONTS.monoBold,
-    fontSize: 11,
-    letterSpacing: 1.6,
-    color: PAPER_THEME.vermilion[600],
-  },
-  title: {
-    fontFamily: FONTS.serif,
-    fontSize: 38,
-    color: PAPER_THEME.ink,
-    marginBottom: SPACING.md,
-  },
-  form: {
-    gap: SPACING.md,
-  },
-  input: {
     backgroundColor: PAPER_THEME.cardSolid,
     borderWidth: 1,
     borderColor: PAPER_THEME.borderStrong,
     borderRadius: RADII.md,
     paddingHorizontal: SPACING.lg,
-    paddingVertical: 14,
+  },
+  focus: { borderColor: PAPER_THEME.vermilion[500] },
+  input: {
+    flexGrow: 1,
+    flexShrink: 1,
+    minHeight: HEADER_TARGET,
+    paddingVertical: SPACING.md,
     fontFamily: FONTS.outfit,
-    fontSize: 15,
+    fontSize: 16,
     color: PAPER_THEME.ink,
   },
-  error: {
-    fontFamily: FONTS.outfit,
-    fontSize: 13,
-    color: PAPER_THEME.vermilion[600],
-  },
-  googleBtn: {
-    paddingVertical: 12,
-    borderWidth: 1,
-    borderColor: PAPER_THEME.borderStrong,
-    alignItems: "center",
-    borderRadius: RADII.pill,
-  },
-  googleText: { fontFamily: FONTS.outfitSemiBold, color: PAPER_THEME.ink },
-  primaryBtn: {
+  password: { paddingRight: SPACING.xs },
+  icon: { width: HEADER_TARGET, height: HEADER_TARGET, justifyContent: "center", alignItems: "center" },
+  error: { fontFamily: FONTS.outfitMedium, fontSize: 14, color: PAPER_THEME.vermilion[600] },
+  google: { justifyContent: "center", minHeight: HEADER_TARGET, paddingVertical: SPACING.md },
+  divider: { flexDirection: "row", alignItems: "center", gap: SPACING.lg },
+  rule: { flex: 1, height: 1, backgroundColor: PAPER_THEME.borderStrong },
+  primary: {
     backgroundColor: PAPER_THEME.vermilion[500],
-    borderRadius: RADII.pill,
-    paddingVertical: 15,
+    borderRadius: RADII.md,
+    marginTop: SPACING.sm,
+    minHeight: HEADER_TARGET,
+    padding: SPACING.lg,
     alignItems: "center",
-    marginTop: SPACING.sm,
+    justifyContent: "center",
   },
-  primaryBtnText: {
-    fontFamily: FONTS.outfitSemiBold,
-    fontSize: 15,
-    color: "#ffffff",
-  },
-  link: {
-    fontFamily: FONTS.outfitMedium,
-    fontSize: 14,
-    color: PAPER_THEME.vermilion[600],
+  buttonText: {
+    flexShrink: 1,
     textAlign: "center",
-    marginTop: SPACING.sm,
+    fontFamily: FONTS.outfitSemiBold,
+    fontSize: 16,
+    color: PAPER_THEME.ink,
   },
+  white: { color: PAPER_THEME.cardSolid },
+  action: { minHeight: HEADER_TARGET, alignItems: "center", justifyContent: "center" },
+  secondary: { textAlign: "center", fontFamily: FONTS.outfit, fontSize: 15, color: PAPER_THEME.muted },
+  link: { fontFamily: FONTS.outfitSemiBold, color: PAPER_THEME.vermilion[600] },
+  footer: { marginTop: "auto", paddingHorizontal: SPACING.xxl, paddingVertical: SPACING.lg },
+  pressed: { opacity: 0.65 },
 });

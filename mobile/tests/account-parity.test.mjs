@@ -41,16 +41,23 @@ test("goal editor starts from the saved goal and keeps the date when only the tr
     assert.equal(url, "/api/mobile/profile");
     return { learningGoal };
   }, native());
-  assert.equal(ui.all("input")[0].value, "2028-02-29");
-  assert.equal(ui.button(/^HSK-5$/).accessibilityState.selected, true);
-  await ui.press(/^HSK-4$/);
+  assert.equal(ui.button(/February 29, 2028/).accessibilityState.selected, true);
+  assert.equal(ui.button(/^HSK 5$/).accessibilityState.selected, true);
+  await ui.press(/^HSK 4$/);
   await ui.press(/Save goal/);
   assert.deepEqual(writes, [{ trackId: "hsk-4", targetDate: "2028-02-29" }]);
   assert.match(ui.text(), /goal is saved/i);
-  await act(async () => ui.all("input")[0].onChangeText(""));
+  await ui.press(/Next month/);
+  await ui.press(/March 1, 2028/);
+  assert.equal(ui.button(/March 1, 2028/).accessibilityState.selected, true);
+  await ui.press(/Save goal/);
+  assert.deepEqual(writes[1], { trackId: "hsk-4", targetDate: "2028-03-01" });
+  await ui.press(/Previous month/);
+  assert.ok(ui.button(/February 29, 2028/));
+  await ui.press(/Clear date/);
   assert.doesNotMatch(ui.text(), /goal is saved/i);
   await ui.press(/Save goal/);
-  assert.deepEqual(writes[1], { trackId: "hsk-4", targetDate: null });
+  assert.deepEqual(writes[2], { trackId: "hsk-4", targetDate: null });
 });
 
 test("a failed goal read cannot overwrite the account with defaults", async t => {
@@ -177,13 +184,12 @@ test("Due only ratings wait for confirmation and the next card isn't skipped whe
     }
     return deck(...ids);
   }, native());
-  await ui.press(/^Due only$/);
+  await ui.press(/^Due$/);
   await act(async () => { ui.button(/^Got it$/).onPress(); });
   assert.match(ui.text(), /glyph1/);
   assert.ok(!ui.button(/^Got it$/));
   await act(async () => release());
-  assert.match(ui.text(), /glyph2/);
-  assert.doesNotMatch(ui.text(), /glyph3/);
+  assert.match(ui.all("view").find(v => v.onAccessibilityTap && v.accessibilityState.selected).accessibilityLabel, /^glyph2,/);
 });
 
 test("a lost vocabulary response retries the same account-bound operation and verifies the receipt", async t => {
@@ -292,6 +298,7 @@ test("a conflicting note draft keeps its text, refreshes and lets the learner co
     ...native({ noteId: "n" }),
     "@react-native-async-storage/async-storage": { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
   });
+  await ui.press(/^Edit$/);
   const content = () => ui.all("input").find(inp => inp.accessibilityLabel === "Note content");
   await act(async () => content().onChangeText("Draft"));
   await ui.press(/Save changes/);
@@ -321,6 +328,7 @@ test("a deleted note can be saved as a separate copy after a failed conflict ref
       getItem: async () => null, setItem: async () => {}, removeItem: async () => { cleared = true; },
     },
   });
+  await ui.press(/^Edit$/);
   await act(async () => ui.all("input").find(input => input.accessibilityLabel === "Note content").onChangeText("My draft"));
   await ui.press(/Save changes/);
   assert.ok(!ui.button(/Save changes/));
@@ -341,7 +349,7 @@ test("cached results authorize protected pictures without fetching the report ag
     ...native({ attemptId: "a1" }),
     "@tanstack/react-query": { useQuery: () => ({ data: cached }), useQueryClient: () => ({}) },
   });
-  assert.equal(ui.all("image")[0].source.headers.Authorization, "Bearer session-test");
+  assert.equal(ui.all("image").find(image => image.source.uri?.endsWith("picture.jpg")).source.headers.Authorization, "Bearer session-test");
 });
 
 
@@ -370,6 +378,7 @@ test("email sign-in continues to an authenticator challenge and activates the ve
     attemptSecondFactor: async input => { assert.deepEqual(input, { strategy: "totp", code: "222222" }); return { status: "complete", createdSessionId: "verified" }; } };
   const ui = await screen(t, "(auth)/sign-in", async () => {}, {
     ...native(),
+    "react-native-safe-area-context": { SafeAreaProvider: ({ children }) => children, useSafeAreaInsets: () => ({ top: 0, bottom: 0 }) },
     "react-native": { KeyboardAvoidingView: ({ children }) => children, Platform: { OS: "ios" } },
     "expo-router": { useLocalSearchParams: () => ({}), useRouter: () => ({ replace() {} }) },
     "@/auth/nativeReturnPath": { nativeReturnPath: value => value },
@@ -380,7 +389,12 @@ test("email sign-in continues to an authenticator challenge and activates the ve
       signIn: { create: async () => ({ attemptFirstFactor: async () => second }) },
     }) },
   });
-  const fill = async (label, value) => act(async () => ui.all("input").find(input => input.placeholder === label).onChangeText(value));
+  const fill = async (label, value) => act(async () => ui.all("input").find(input => input.accessibilityLabel === label).onChangeText(value));
+  await ui.press(/Email me a sign-in code/);
+  assert.match(ui.text(), /Enter your email address first/);
+  assert.equal(ui.all("input")[1].secureTextEntry, true);
+  await act(async () => ui.all("button").find(b => b.accessibilityLabel === "Show password").onPress());
+  assert.equal(ui.all("input")[1].secureTextEntry, false);
   await fill("Email or username", "learner@example.test");
   await ui.press(/Email me a sign-in code/);
   await fill("Email verification code", "111111");
@@ -389,4 +403,26 @@ test("email sign-in continues to an authenticator challenge and activates the ve
   await fill("Authenticator code", "222222");
   await ui.press(/Verify & sign in/);
   assert.equal(activated, "verified");
+});
+
+test("new goals require a path and only Mandario HSK asks for a level", async t => {
+  const writes = [];
+  const ui = await screen(t, "profile/goal", async (_, options) => {
+    if (!options.method) return { learningGoal: null };
+    writes.push(options.body);
+    return { saved: true, learningGoal: options.body };
+  }, native());
+  assert.ok(!ui.button(/^HSK 1$/));
+  assert.ok(!ui.button(/Save goal/));
+  await ui.press(/^Mandario HSK$/);
+  assert.ok(!ui.button(/Save goal/));
+  for (let i = 1; i <= 6; i++) assert.ok(ui.button(new RegExp("^HSK " + i + "$")));
+  await ui.press(/^HSK 3$/);
+  await ui.press(/^Elementary Comprehensive I$/);
+  assert.ok(!ui.button(/^HSK 3$/));
+  await ui.press(/^Mandario HSK$/);
+  assert.equal(ui.button(/^HSK 3$/).accessibilityState.selected, true);
+  await ui.press(/^Elementary Comprehensive I$/);
+  await ui.press(/Save goal/);
+  assert.deepEqual(writes, [{trackId:"elementary-1",targetDate:null}]);
 });

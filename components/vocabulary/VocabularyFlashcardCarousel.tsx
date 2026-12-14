@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import type { CSSProperties, KeyboardEvent, PointerEvent, TouchEvent } from "react";
 import type { VocabEntry } from "./VocabularyStudio";
+import { carouselDrag, carouselPose, carouselRadius, carouselStep, carouselWindow, wrappedOffset } from "../../lib/vocabulary-carousel";
 import { themeForLevel } from "./vocabulary-theme";
 
 type VocabularyFlashcardCarouselProps = {
@@ -29,13 +30,6 @@ type Swipe = {
   direction: "horizontal" | "vertical" | null;
 };
 
-const CARD_OFFSETS = [-3, -2, -1, 0, 1, 2, 3];
-
-function wrappedOffset(offset: number, count: number) {
-  if (count < 1) return 0;
-  return ((offset + count / 2) % count + count) % count - count / 2;
-}
-
 export function VocabularyFlashcardCarousel({
   activeIndex,
   isFlipped,
@@ -58,14 +52,7 @@ export function VocabularyFlashcardCarousel({
   const motionRef = useRef<CarouselMotion>({ x: 0, y: 0, targetX: 0, targetY: 0 });
 
   const collectionKey = (items[0]?.id ?? "") + ":" + (items.at(-1)?.id ?? "") + ":" + items.length;
-  const visibleItems = useMemo(() => {
-    const unique = new Map<number, VocabEntry>();
-    for (const offset of CARD_OFFSETS) {
-      const index = (activeIndex + offset + items.length) % items.length;
-      if (items[index]) unique.set(index, items[index]);
-    }
-    return [...unique.entries()].map(([index, item]) => ({ index, item }));
-  }, [activeIndex, items]);
+  const visibleItems = useMemo(() => carouselWindow(items, activeIndex), [activeIndex, items]);
 
   const moveSwipe = useCallback((clientX: number, clientY: number, width: number) => {
     const swipe = swipeRef.current;
@@ -79,8 +66,7 @@ export function VocabularyFlashcardCarousel({
     if (swipe.direction !== "horizontal") return false;
 
     suppressClickRef.current = true;
-    const travel = Math.min(width * 0.5, 280);
-    dragOffsetRef.current = Math.max(-0.9, Math.min(0.9, -dx / travel));
+    dragOffsetRef.current = carouselDrag(dx, width);
     motionRef.current.targetX = 0;
     motionRef.current.targetY = 0;
     wakeRef.current();
@@ -115,22 +101,20 @@ export function VocabularyFlashcardCarousel({
 
       const motion = motionRef.current;
       const target = targetIndexRef.current + dragOffsetRef.current;
-      const targetDistance = wrappedOffset(target - progressRef.current, count);
       if (reducedMotion.matches) {
         progressRef.current = targetIndexRef.current;
         motion.x = 0;
         motion.y = 0;
       } else {
-        // Match the bookshelf's quick drag response and eased release.
-        const spring = swipeRef.current?.direction === "horizontal" ? 18 : 5.2;
-        progressRef.current += targetDistance * (1 - Math.exp(-spring * elapsed));
-        if (Math.abs(targetDistance) < 0.001) progressRef.current = target;
+        progressRef.current = carouselStep(
+          progressRef.current, target, count, elapsed, swipeRef.current?.direction === "horizontal",
+        );
         motion.x += (motion.targetX - motion.x) * 0.08;
         motion.y += (motion.targetY - motion.y) * 0.08;
       }
 
       const narrow = narrowLayout.matches;
-      const radius = Math.min(stage.clientWidth * (narrow ? 0.69 : 0.74), 520);
+      const radius = carouselRadius(stage.clientWidth, narrow);
       for (const card of cardRefs.current.values()) {
         const index = Number(card.dataset.vocabIndex);
         const offset = wrappedOffset(index - progressRef.current, count);
@@ -141,21 +125,14 @@ export function VocabularyFlashcardCarousel({
           continue;
         }
 
-        const angle = offset * 42;
-        const radians = (angle * Math.PI) / 180;
-        const x = Math.sin(radians) * radius;
-        const z = Math.cos(radians) * radius - radius;
-        const centerFactor = Math.max(0, 1 - distance);
-        // Recede neighboring cards on phones so their edges do not form a single band.
-        const scale = narrow ? 0.82 + 0.18 * centerFactor : 1;
+        const { angle, x, z, centerFactor, scale, opacity, zIndex } = carouselPose(offset, radius, narrow);
         const tiltX = -motion.y * 9 * centerFactor;
         const tiltY = motion.x * 12 * centerFactor;
-        const opacity = Math.min(1, Math.max(0, (2.85 - distance) * 2));
 
         card.style.visibility = "visible";
         card.style.pointerEvents = distance < 2.55 ? "auto" : "none";
         card.style.opacity = String(opacity);
-        card.style.zIndex = String(100 - Math.round(distance * 10));
+        card.style.zIndex = String(zIndex);
         card.style.setProperty("--mx", String(((motion.x + 1) / 2) * 100) + "%");
         card.style.setProperty("--my", String(((motion.y + 1) / 2) * 100) + "%");
         card.style.transform =

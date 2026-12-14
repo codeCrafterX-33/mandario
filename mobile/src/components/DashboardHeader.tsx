@@ -4,7 +4,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ChevronLeft } from "lucide-react-native";
 import { StudyMenu } from "@/components/StudyMenu";
 import { usePreviousPage } from "@/components/usePreviousPage";
-import { FONTS, PAPER_THEME, SPACING } from "@/theme/tokens";
+import { HEADER_TARGET, FONTS, PAPER_THEME, SPACING } from "@/theme/tokens";
 
 const title = "Learning Dashboard";
 
@@ -14,7 +14,7 @@ export function DashboardHeader() {
   const paddingHorizontal = Math.max(SPACING.md, insets.left, insets.right);
 
   return (
-    <View style={[styles.row, { paddingTop: insets.top + SPACING.sm, paddingHorizontal }]}>
+    <View testID="dashboard-header" style={[styles.row, { paddingTop: insets.top + SPACING.sm, paddingHorizontal }]}>
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={`Back to ${previous.label}`}
@@ -36,10 +36,11 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     paddingBottom: SPACING.sm,
-    backgroundColor: PAPER_THEME.bg,
+    // The dashboard's ink landscape already covers the entire safe area.
+    backgroundColor: "transparent",
     borderBottomWidth: 1,
     borderBottomColor: PAPER_THEME.border,
   },
-  side: { width: 44, height: 44, justifyContent: "center", alignItems: "center" },
+  side: { width: HEADER_TARGET, height: HEADER_TARGET, justifyContent: "center", alignItems: "center" },
   title: { flex: 1, textAlign: "center", fontFamily: FONTS.serif, fontSize: 24, color: PAPER_THEME.ink },
 });

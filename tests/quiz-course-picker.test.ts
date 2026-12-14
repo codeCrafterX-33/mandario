@@ -10,7 +10,7 @@ import { previewQuizzes } from "../lib/preview-data";
 Object.assign(globalThis, { React });
 const desk = resolve("components/quizzes/QuizzesDesk.tsx");
 
-async function renderCatalog(rows = previewQuizzes) {
+async function loadPage(findMany: () => Promise<typeof previewQuizzes>, configured = true) {
   const { QuizzesDesk } = await esmock.strict(desk, {
     [resolve("components/quizzes/quizzes-desk.css")]: {},
     "next/image": {
@@ -19,15 +19,53 @@ async function renderCatalog(rows = previewQuizzes) {
   });
   const { default: page } = await esmock.strict(resolve("app/quizzes/page.tsx"), {
     [desk]: { QuizzesDesk },
-    [resolve("lib/env-flags.ts")]: { isDatabaseConfigured: () => true },
-    [resolve("lib/prismadb.ts")]: { prismadb: { exam: { findMany: async () => rows } } },
+    [resolve("lib/env-flags.ts")]: { isDatabaseConfigured: () => configured },
+    [resolve("lib/prismadb.ts")]: { prismadb: { exam: { findMany } } },
   });
+  return page;
+}
+
+async function renderCatalog(rows = previewQuizzes) {
+  const page = await loadPage(async () => rows);
   return async (params: { level?: string; track?: string } = {}) => {
     const element = await page({ searchParams: Promise.resolve(params) });
-    assert.doesNotMatch(JSON.stringify(element.props), /audioText|sourceLessonSlug|correctAnswer|explanation/);
-    return renderToStaticMarkup(element);
+    const props = { ...element.props, catalog: await element.props.catalog };
+    assert.doesNotMatch(JSON.stringify(props), /audioText|sourceLessonSlug|correctAnswer|explanation/);
+    return renderToStaticMarkup(React.cloneElement(element, props));
   };
 }
+
+test("pending data leaves course artwork and navigation usable and never exposes fake actions", async () => {
+  const page = await loadPage(() => new Promise(() => {}));
+  const render = async (params: { track?: string; level?: string }) =>
+    renderToStaticMarkup(await page({ searchParams: Promise.resolve(params) }));
+  const picker = await render({});
+  assert.equal(picker.match(/data-skeleton="quiz-counts"/g)?.length, 2);
+  assert.equal(picker.match(/<img /g)?.length, 2);
+  assert.equal(picker.match(/Open workbook/g)?.length, 2);
+  assert.equal(picker.match(/role="status"/g)?.length, 1);
+  assert.doesNotMatch(picker, /Lesson review only|checkpoints|Start quiz/);
+  for (const params of [{ track: "hsk" }, { level: "5" }, { track: "elementary-1", level: "3" }]) {
+    const html = await render(params);
+    const elementary = params.track === "elementary-1";
+    assert.ok(html.includes(`data-skeleton="quiz-${elementary ? "elementary" : "hsk"}"`));
+    assert.ok(html.includes(`href="/learn?track=${elementary ? "elementary-1" : "hsk"}"`));
+    assert.ok(html.includes('href="/quizzes"'));
+    assert.equal(html.match(/<a /g)?.length, 2);
+    assert.equal(html.match(/role="status"/g)?.length, 1);
+    if (params.level === "5") assert.match(html, /Loading HSK 5 checkpoints/);
+    assert.doesNotMatch(html, /<button|<summary|tabindex|\/exam\/|Start quiz|unavailable|available yet/i);
+  }
+});
+
+test("the no-database preview renders immediately without any loading state", async () => {
+  const page = await loadPage(async () => assert.fail("unexpected database access"), false);
+  for (const params of [{}, { track: "elementary-1" }, { level: "6" }]) {
+    const html = renderToStaticMarkup(await page({ searchParams: Promise.resolve(params) }));
+    assert.doesNotMatch(html, /data-skeleton|role="status"/);
+    assert.equal(html.match(/Start quiz for/g)?.length ?? 0, params.track ? 6 : params.level ? 10 : 0);
+  }
+});
 
 test("the quiz landing page offers only two workbooks; old HSK links keep their filters and drills", async () => {
   const render = await renderCatalog();

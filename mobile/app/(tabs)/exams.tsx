@@ -1,13 +1,17 @@
 import {deviceWeb} from "@/api/deviceWeb";
 import { StudyMotion } from "@/features/hsk/StudyMotion";
-import { orderUnitBooklets } from "../../../lib/quiz-booklet-order";
 import { ExamIntro } from "@/features/hsk/ExamIntro";
+import { orderUnitBooklets } from "../../../lib/quiz-booklet-order";
+import { warmExamLotus } from "@/features/exam/examLotus";
 import { LaoshiMessage } from "@/components/LaoshiMessage";
 import { usePreviousPage } from "@/components/usePreviousPage";
 import { FixedStudyHeader } from "@/components/FixedStudyHeader";
+import { useTabScrollInsets } from "@/components/tabClearance";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
 import React, { useEffect, useState } from "react";
 import {
+  AppState,
+  type AppStateStatus,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -26,10 +30,11 @@ import { apiFetch, assetUrl } from "@/api/client";
 import type { MobileExamsResponse } from "@/api/types";
 import { useMandarioAuth } from "@/auth/AuthProvider";
 import { HskDepthExplorer } from "@/features/hsk/HskDepthExplorer";
-import { FONTS, NOVU_THEME, RADII, SPACING } from "@/theme/tokens";
+import { HEADER_TARGET, FONTS, NOVU_THEME, RADII, SPACING } from "@/theme/tokens";
 
 export default function ExamsScreen() {
   const { width } = useWindowDimensions();
+  const tabInsets = useTabScrollInsets();
   const router = useRouter();
   const { getToken, userId } = useMandarioAuth();
 
@@ -109,6 +114,9 @@ export default function ExamsScreen() {
         e.subjects.includes("Reading"),
     );
   const directory = !!(selectedLevel || category || all);
+  useEffect(() => {
+    if (directory) void warmExamLotus();
+  }, [directory]);
   const link = (label: string, action: () => void) => (
     <Pressable
       accessibilityRole="button"
@@ -228,13 +236,13 @@ export default function ExamsScreen() {
   return (
     <View style={styles.root}>
       <StatusBar style="dark" />
-      <FixedStudyHeader topPadding={SPACING.lg}>
-        {selectedLevel
-          ? link(
-              "← " + (category ? previous.label : "All HSK levels"),
-              category ? previous.goBack : () => router.replace("/(tabs)/exams"),
-            )
-          : category ? link("← " + previous.label, previous.goBack) : (
+      <FixedStudyHeader topPadding={SPACING.lg} painting="novu">
+        {selectedLevel || category ? (
+          <Pressable accessibilityRole="button" style={styles.headerBack}
+            onPress={category ? previous.goBack : () => router.replace("/(tabs)/exams")}>
+            <Text style={styles.examTitle}><Text style={styles.backArrow}>←</Text> {category ? previous.label : "All HSK levels"}</Text>
+          </Pressable>
+        ) : (
             <Pressable accessibilityRole="link" accessibilityLabel="Mandario home"
               style={styles.brand} onPress={() => router.push("/(tabs)")}>
               <Text style={styles.wordmark} numberOfLines={1} adjustsFontSizeToFit>MANDARI</Text>
@@ -243,6 +251,7 @@ export default function ExamsScreen() {
           )}
       </FixedStudyHeader>
       <ScrollView
+        {...tabInsets}
         ref={scroll}
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
@@ -705,6 +714,8 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#bbaa8c",
   },
+  headerBack: { minHeight: HEADER_TARGET, minWidth: HEADER_TARGET, justifyContent: "center" },
+  backArrow: { fontSize: 22 },
   examTitle: {
     fontFamily: FONTS.archivoSemiBold,
     fontSize: 15,
@@ -725,8 +736,18 @@ function HeaderVideo({ uri, paused }: { uri: string; paused: boolean }) {
     p.muted = true;
   });
   useEffect(() => {
-    if (focused && !paused) player.play();
-    else player.pause();
+    if (!focused || paused) {
+      player.pause();
+      return;
+    }
+    // iOS pauses the player in the background without changing tab focus.
+    const syncPlayback = (state: AppStateStatus | null) => {
+      if (state == null || state === "active") player.play();
+      else player.pause();
+    };
+    const subscription = AppState.addEventListener("change", syncPlayback);
+    syncPlayback(AppState.currentState);
+    return () => subscription.remove();
   }, [focused, paused, player]);
   return (
     <VideoView

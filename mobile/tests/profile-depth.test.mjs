@@ -114,6 +114,7 @@ test("new draft survives malformed saves and remount, keeps its id and lesson, t
   assert.deepEqual(writes[2], writes[0]);
   assert.equal(writes[2].note.lessonSlug, "tea");
   assert.equal(values.size, 0);
+  await resumed.press(/^New note$/);
   assert.equal(resumed.all("input").find(x => x.accessibilityLabel === "Note content").value, "");
 });
 
@@ -128,6 +129,13 @@ test("notes show retry on read failure, page in sixes and offer the original les
   await ui.press(/Try again/);
   await ui.press(/Next page/);
   assert.match(ui.text(), /Page 2 of 2/);
+  assert.equal(ui.all("input").length, 0);
+  await ui.press(/^New note$/);
+  await fill(ui, "Note content", "你好");
+  await ui.press(/^Show notes$/);
+  await ui.press(/^Resume draft$/);
+  assert.equal(ui.all("input").find(x => x.accessibilityLabel === "Note content").value, "你好");
+  await ui.press(/^Show notes$/);
   await ui.press(/Open lesson revision/);
   assert.deepEqual(pushes[0], {pathname:"/learn/revision/[slug]", params:{ slug:"tea" }});
 });
@@ -141,6 +149,7 @@ test("a new note can be bound to a published lesson and unbound without changing
     if (options.method === "POST") { saved = options.body.note; return {saved:true}; }
     return { notes:[] };
   }, { ...native(), "@react-native-async-storage/async-storage": storageFor(new Map()) });
+  await ui.press(/^New note$/);
   await fill(ui, "Note title…", "My words");
   await fill(ui, "Write grammar reminders, phrases, or exam notes…", "茶");
   await ui.press(/Related lesson/);
@@ -174,6 +183,7 @@ test("note detail reads the entire saved book, not a clipped list preview, and p
   assert.match(pages[0].key, /learner.*note-1/);
   assert.ok(pages[0].parts.length > 1);
   assert.equal(pages[0].parts.join(""), content);
+  await ui.press(/^Edit$/);
   await ui.press(/Related lesson/);
   await ui.press(/^General study note$/);
   assert.equal(JSON.parse([...values.values()][0]).lessonSlug, null);
@@ -205,8 +215,8 @@ test("saved-note and revision book share page navigation; the learner's bookmark
     ...native({noteId:note.id}),
     "@react-native-async-storage/async-storage": storageFor(values),
     "react-native": { PanResponder: { create: listeners => ({panHandlers: listeners}) } },
-    "lucide-react-native": { Bookmark: () => null, ChevronLeft: () => null, ChevronRight: () => null },
-    "react-native-svg": { __esModule: true, default: () => null },
+    "lucide-react-native": { ChevronsUp: () => null, ChevronDown: () => null, Hand: () => null, Bookmark: () => null, ChevronLeft: () => null, ChevronRight: () => null },
+    "react-native-svg": { __esModule: true, default: () => null, Rect: () => null, Defs: () => null, LinearGradient: () => null, Stop: () => null, Path: () => null },
   }, {
     "@/features/learn/RevisionBookShell": "../src/features/learn/RevisionBookShell.tsx",
     "@/features/profile/NoteLessonPicker": "../src/features/profile/NoteLessonPicker.tsx",
@@ -219,6 +229,7 @@ test("saved-note and revision book share page navigation; the learner's bookmark
   await ui.press(/^Close book$/);
   await ui.press(/Resume bookmark/);
   assert.match(ui.text(), /Page 2 of 2/);
+  await ui.press(/^Edit$/);
   assert.equal(ui.all("input").find(x => x.accessibilityLabel === "Note content").value, content);
 });
 
@@ -230,6 +241,7 @@ test("late acknowledgement on another mounted screen cannot erase a newer draft"
     options.method === "POST" ? posted : {notes:[]},
     { ...native(), "@react-native-async-storage/async-storage": storageFor(values) });
   const old = await mount();
+  await old.press(/^New note$/);
   await fill(old, "Note title…", "Tea");
   await fill(old, "Note content", "Original");
   await act(async () => { void old.button(/Save note/).onPress(); });
@@ -249,6 +261,7 @@ test("conflicting id on a newer draft requires an explicit save-as-copy and keep
     if (writes.length === 1) throw Object.assign(new Error("already saved"), {status:409});
     return { saved: writes.length === 3 };
   }, { ...native(), "@react-native-async-storage/async-storage": storageFor(values) });
+  await ui.press(/^New note$/);
   await fill(ui, "Note title…", "Tea");
   await fill(ui, "Note content", "More work");
   await ui.press(/Save note/);

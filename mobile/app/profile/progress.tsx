@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Image } from "expo-image";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useQuery } from "@tanstack/react-query";
 import { apiFetch } from "@/api/client";
@@ -8,7 +9,7 @@ import { useMandarioAuth } from "@/auth/AuthProvider";
 import { withLearningAccess } from "@/auth/withLearningAccess";
 import { StudioHeader } from "@/components/StudioHeader";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
-import { FONTS, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
+import { FONTS, HEADER_TARGET, PAPER_THEME, RADII, SPACING } from "@/theme/tokens";
 
 type History = {
   page: number;
@@ -47,53 +48,60 @@ function SkillReport({ report }: { report: NonNullable<History["readiness"]> }) 
 
   return (
     <View style={styles.report}>
-      <Text accessibilityRole="header" style={styles.title}>HSK {level} readiness by skill</Text>
+      <Text accessibilityRole="header" style={styles.title}>HSK {level} readiness</Text>
       {!mockCount ? (
         <>
           <Text style={styles.body}>Complete an HSK {level} mock to see how you did in each skill.</Text>
           <Pressable accessibilityRole="link" onPress={() => router.push({
             pathname: "/hsk-exams/[category]", params: { category: "level-" + level },
-          })}><Text style={styles.link}>Browse HSK {level} mocks →</Text></Pressable>
+          })}><Text style={styles.link}>Browse HSK {level} mocks</Text></Pressable>
         </>
       ) : (
         <>
-          <Text style={styles.body}>Based on your {mockCount} most recent completed {mockCount === 1 ? "mock" : "mocks"}.</Text>
+          <Text style={styles.body}>Your last {mockCount === 1 ? "completed mock" : mockCount + " completed mocks"}</Text>
           {skills.map(({ skill, correct, total, history }) => {
             const listening = skill === "LISTENING";
             const name = listening ? "Listening" : "Reading";
             const visible = expanded === skill;
-            return <View key={skill} style={styles.card}>
-              <Text style={styles.title}>{name}</Text>
-              <Text style={styles.body}>{total
-                ? Math.round(100 * correct / total) + "% · " + correct + " of " + total + " correct"
-                : "No questions in these mocks."}</Text>
-              {history.length > 0 && <Pressable accessibilityRole="button"
-                accessibilityLabel={name + " accuracy by mock"} accessibilityState={{ expanded: visible }}
-                onPress={() => setExpanded(visible ? undefined : skill)}>
-                <Text style={styles.body}>Accuracy by mock {visible ? "−" : "+"}</Text>
-              </Pressable>}
+            const percent = total ? Math.round(100 * correct / total) : null;
+            return <View key={skill} style={styles.skill}>
+              <View style={styles.row}>
+                <Text style={styles.name}>{name}</Text>
+                {percent !== null && <Text style={styles.score}>{percent}%</Text>}
+              </View>
+              {percent !== null && <View style={styles.track}>
+                <View style={[styles.fill, { width: `${percent}%` }]} />
+              </View>}
+              <Text style={styles.body}>{total ? correct + " of " + total + " correct" : "No questions in these mocks."}</Text>
+              <View style={styles.row}>
+                {history.length > 0 && <Pressable accessibilityRole="button"
+                  accessibilityLabel={name + " accuracy by mock"} accessibilityState={{ expanded: visible }}
+                  onPress={() => setExpanded(visible ? undefined : skill)}>
+                  <Text style={styles.link}>{visible ? "Hide scores" : "Scores by mock"}</Text>
+                </Pressable>}
+                <Pressable accessibilityRole="link" onPress={() => listening
+                  ? router.push({ pathname: "/learn/hsk/listening", params: { track: practice.track } })
+                  : rehearse(practice.readingActivity)}>
+                  <Text style={styles.link}>Practise {listening ? "listening" : "reading"}</Text>
+                </Pressable>
+              </View>
               {visible && history.map(point => (
                 <Pressable key={point.id} accessibilityRole="link"
                   onPress={() => router.push({ pathname: "/results/[attemptId]", params: { attemptId: point.id } })}>
-                  <Text style={styles.link}>{point.title} · {point.percent}% →</Text>
+                  <Text style={styles.link}>{point.title} · {point.percent}%</Text>
                 </Pressable>
               ))}
-              <Pressable accessibilityRole="link" onPress={() => listening
-                ? router.push({ pathname: "/learn/hsk/listening", params: { track: practice.track } })
-                : rehearse(practice.readingActivity)}>
-                <Text style={styles.link}>Practise {listening ? "listening" : "reading"} →</Text>
-              </Pressable>
             </View>;
           })}
-          <View style={styles.card}>
-            <Text style={styles.title}>Writing</Text>
+          <View style={styles.skill}>
+            <Text style={styles.name}>Writing</Text>
             <Text style={styles.body}>{writing.reviewed + writing.pending + writing.unanswered
               ? writing.reviewed + " reviewed · " + writing.pending + " to review · " + writing.unanswered + " left blank"
-              : "These mocks have no writing responses to review."}</Text>
+              : "No writing responses to review."}</Text>
             <Pressable accessibilityRole="link" onPress={() => next
               ? router.push({ pathname: "/results/[attemptId]", params: { attemptId: next[1], question: next[2] } })
               : rehearse(practice.writingActivity)}>
-              <Text style={styles.link}>{next ? "Review your next response" : "Practise writing"} →</Text>
+              <Text style={styles.link}>{next ? "Review your next response" : "Practise writing"}</Text>
             </Pressable>
           </View>
         </>
@@ -128,17 +136,21 @@ function ProgressScreen() {
 
   return (
     <View style={styles.root}>
-      <StudioHeader eyebrow="EXAM HISTORY" title="Learning Progress" />
+      <Image source={require("../../assets/learn-study-painting.webp")} accessible={false}
+        contentFit="cover" contentPosition={{ left: "12%" }} style={[StyleSheet.absoluteFill, styles.painting]} />
+      <StudioHeader transparent title="Learning Progress" />
       <ScrollView contentContainerStyle={styles.content}>
-        {userId && (overview.isLoading ? <ScreenSkeleton variant="line" label="Loading your course progress" />
+        <View style={styles.row}>
+          <Text accessibilityRole="header" style={styles.title}>HSK level</Text>
+          {userId && (overview.isLoading ? <ScreenSkeleton variant="line" label="Loading your course progress" />
           : overview.isError || lessons == null ? <Pressable accessibilityRole="button" onPress={() => void overview.refetch()}>
             <Text style={styles.body}>Couldn’t load course progress. Try again</Text>
-          </Pressable> : <Text style={styles.title}>{lessons} {lessons === 1 ? "lesson" : "lessons"} completed</Text>)}
-        <Text accessibilityRole="header" style={styles.title}>HSK level</Text>
-        <View style={styles.filters}>
+          </Pressable> : <Text style={styles.body}>{lessons} {lessons === 1 ? "lesson" : "lessons"} completed</Text>)}
+        </View>
+        <View style={styles.levels}>
           {["all", "1", "2", "3", "4", "5", "6"].map((value) => (
-            <Pressable key={value} accessibilityRole="button" accessibilityState={{ selected: value === level }} style={[styles.pill, value === level && styles.selected]} onPress={() => { setPage(1); setLevel(value); }}>
-              <Text style={styles.label}>{value === "all" ? "All HSK" : `HSK ${value}`}</Text>
+            <Pressable key={value} accessibilityRole="button" accessibilityLabel={value === "all" ? "All HSK" : `HSK ${value}`} accessibilityState={{ selected: value === level }} style={[styles.level, value === level && styles.selected]} onPress={() => { setPage(1); setLevel(value); }}>
+              <Text style={[styles.label, value === level && styles.active]}>{value === "all" ? "All" : value}</Text>
             </Pressable>
           ))}
         </View>
@@ -148,7 +160,7 @@ function ProgressScreen() {
         <View style={styles.filters}>
           {statuses.map((value) => (
             <Pressable key={value} accessibilityRole="button" accessibilityState={{ selected: value === status }} style={[styles.pill, value === status && styles.selected]} onPress={() => { setPage(1); setStatus(value); }}>
-              <Text style={styles.label}>{value}</Text>
+              <Text style={[styles.label, value === status && styles.active]}>{value}</Text>
             </Pressable>
           ))}
           {(status !== "all" || level !== "all") && <Pressable accessibilityRole="button"
@@ -168,11 +180,11 @@ function ProgressScreen() {
               finished ? { pathname: "/results/[attemptId]", params: { attemptId: attempt.id } }
               : { pathname: "/exam/[slug]/attempt", params: { slug: attempt.exam.slug, attemptId: attempt.id } },
             )}>
-              <Text style={styles.title}>{attempt.exam.title}</Text>
+              <Text style={styles.name}>{attempt.exam.title}</Text>
               <Text style={styles.body}>{finished
                 ? attempt.score + "%" + (attempt.correctCount == null ? "" : " · " + attempt.correctCount + " correct")
                 : active ? "Deadline: " + attempt.expiresAt.slice(0, 16).replace("T", " ") + " UTC" : "Time ended · Results pending"}</Text>
-              <Text style={styles.link}>{finished ? "View results" : active ? "Resume" : "Finalize results"} →</Text>
+              <Text style={styles.action}>{finished ? "View results" : active ? "Resume" : "Finalize results"}</Text>
             </Pressable>
           );
         })}
@@ -191,14 +203,25 @@ export default withLearningAccess(ProgressScreen);
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: PAPER_THEME.bg },
-  content: { padding: SPACING.xl, gap: SPACING.lg, paddingBottom: 48 },
-  report: { backgroundColor: "#f2ecde", borderRadius: RADII.lg, padding: SPACING.md, gap: SPACING.md },
-  link: { color: PAPER_THEME.jade[700], fontFamily: FONTS.outfitSemiBold, paddingVertical: SPACING.sm },
-  filters: { flexDirection: "row", flexWrap: "wrap", gap: 8, alignItems: "center" },
-  pill: { borderWidth: 1, borderColor: PAPER_THEME.borderStrong, borderRadius: RADII.pill, paddingHorizontal: 12, paddingVertical: 8 },
-  selected: { backgroundColor: PAPER_THEME.jade[100] },
-  label: { color: PAPER_THEME.ink, fontFamily: FONTS.outfit, textTransform: "capitalize" },
-  card: { padding: SPACING.lg, borderWidth: 1, borderColor: PAPER_THEME.border, borderRadius: RADII.lg, backgroundColor: PAPER_THEME.cardSolid, gap: 6 },
-  title: { fontFamily: FONTS.serif, fontSize: 25, color: PAPER_THEME.ink },
-  body: { fontFamily: FONTS.outfit, color: PAPER_THEME.muted },
+  painting: { opacity: 0.28, pointerEvents: "none" },
+  content: { padding: SPACING.lg, gap: SPACING.md, paddingBottom: HEADER_TARGET, maxWidth: 640, width: "100%", alignSelf: "center" },
+  row: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", columnGap: SPACING.sm },
+  report: { backgroundColor: PAPER_THEME.cardSolid, borderRadius: RADII.lg, padding: SPACING.lg, paddingBottom: SPACING.xs, gap: SPACING.xs },
+  skill: { borderTopWidth: 1, borderColor: PAPER_THEME.border, paddingTop: SPACING.md, marginTop: SPACING.sm, gap: SPACING.xs },
+  track: { height: SPACING.sm, borderRadius: RADII.pill, backgroundColor: PAPER_THEME.border, overflow: "hidden", marginVertical: SPACING.xs },
+  fill: { height: "100%", backgroundColor: PAPER_THEME.jade[600], borderRadius: RADII.pill },
+  score: { color: PAPER_THEME.jade[700], fontFamily: FONTS.outfitSemiBold, fontSize: 20, fontVariant: ["tabular-nums"] },
+  levels: { flexDirection: "row", flexWrap: "wrap", backgroundColor: PAPER_THEME.card, borderRadius: RADII.md },
+  level: { flexGrow: 1, minWidth: 44, minHeight: HEADER_TARGET, justifyContent: "center", alignItems: "center", borderRadius: RADII.md },
+  filters: { flexDirection: "row", flexWrap: "wrap", gap: SPACING.xs, alignItems: "center", justifyContent: "space-between" },
+  pill: { flexGrow: 1, minHeight: HEADER_TARGET, alignItems: "center", justifyContent: "center", backgroundColor: PAPER_THEME.card, borderRadius: RADII.md, paddingHorizontal: SPACING.sm },
+  selected: { backgroundColor: PAPER_THEME.jade[700] },
+  label: { color: PAPER_THEME.ink, fontFamily: FONTS.outfitSemiBold, fontSize: 15, textTransform: "capitalize" },
+  active: { color: PAPER_THEME.cardSolid },
+  card: { padding: SPACING.lg, borderRadius: RADII.md, backgroundColor: PAPER_THEME.cardSolid, gap: SPACING.sm },
+  title: { fontFamily: FONTS.serif, fontSize: 30, color: PAPER_THEME.ink },
+  name: { fontFamily: FONTS.outfitSemiBold, fontSize: 18, color: PAPER_THEME.ink },
+  body: { fontFamily: FONTS.outfit, fontSize: 15, lineHeight: 21, color: PAPER_THEME.muted },
+  link: { minHeight: HEADER_TARGET, paddingVertical: SPACING.md, color: PAPER_THEME.jade[700], fontFamily: FONTS.outfitSemiBold, fontSize: 15 },
+  action: { color: PAPER_THEME.jade[700], fontFamily: FONTS.outfitSemiBold, fontSize: 15 },
 });

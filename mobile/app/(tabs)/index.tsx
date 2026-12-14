@@ -21,6 +21,7 @@ import { apiFetch } from "@/api/client";
 import type { MobileBootstrapResponse } from "@/api/types";
 import { useMandarioAuth } from "@/auth/AuthProvider";
 import { LithoGrainBackdrop } from "@/components/LithoGrainBackdrop";
+import { useTabScrollInsets } from "@/components/tabClearance";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
 import { LithoHomeBackdrop, useHomeReducedMotion } from "@/features/home/LithoHomeBackdrop";
 import { HOME_MORPH_HEIGHTS } from "@/features/home/lithoMotion";
@@ -29,6 +30,8 @@ import { FONTS, LITHO_THEME, RADII, SPACING } from "@/theme/tokens";
 
 export default function HomeScreen() {
   const insets = useSafeAreaInsets();
+  const tabInsets = useTabScrollInsets();
+  const tabHeight = tabInsets.contentInset?.bottom ?? 0;
   const router = useRouter();
   const scroll = useSharedValue(0);
   const dimensions = useWindowDimensions();
@@ -105,7 +108,7 @@ export default function HomeScreen() {
     },
   ];
 
-  const maxScroll = Math.max(0, contentHeight - viewport.height);
+  const maxScroll = Math.max(0, contentHeight + tabHeight - viewport.height);
   const glyphRange = Math.max(1, Math.min(viewport.height * HOME_MORPH_HEIGHTS, maxScroll));
   const jump = (y: number) => panel.current?.scrollTo({ y, animated: !reduced });
 
@@ -119,6 +122,7 @@ export default function HomeScreen() {
       <LithoHomeHeader signedIn={isSignedIn} configured={isConfigured} top={insets.top}
         onHome={() => jump(0)} onPlan={() => jump(Math.max(0, plan.current - insets.top - 56))} />
       <Animated.ScrollView
+        {...tabInsets}
         ref={panel}
         onScroll={updateScroll}
         onLayout={({ nativeEvent: { layout: { width, height } } }) => {
@@ -129,7 +133,7 @@ export default function HomeScreen() {
         showsVerticalScrollIndicator={false}
       >
         <LithoLanding scroll={scroll} reduced={reduced} top={insets.top}
-          width={viewport.width || dimensions.width} height={viewport.height || dimensions.height} />
+          width={viewport.width || dimensions.width} height={(viewport.height || dimensions.height) - tabHeight} />
         <View style={styles.content} onLayout={event => { plan.current = event.nativeEvent.layout.y; }}>
           {isSignedIn && (
             <View style={styles.hero}>

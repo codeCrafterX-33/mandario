@@ -89,7 +89,7 @@ test("full-screen reading hides the pinned Back link and drawer without reloadin
   const ui = await open(t);
   const document = ui.frame().source;
   assert.ok(!ui.button(/^Mandario home$/));
-  assert.ok(ui.button(/^Back to lesson$/));
+  assert.ok(ui.button(/^Back to lesson$/).style.minHeight >= 48);
   assert.equal(ui.all("menu").length, 1);
   await ui.message({ type: "ready" });
   await ui.message({ type: "reading", active: true });
@@ -132,4 +132,32 @@ test("a development build without the native reader opens the lesson route witho
   assert.match(ui.text(), /This build needs an update to open the revision book/);
   assert.ok(ui.button(/^Back to lesson$/));
   assert.equal(ui.all("button").length, 1);
+});
+
+test("study notes keep the note loading state until the shared reader is ready", async t => {
+  const note = { id: "tea", title: "茶", content: "你好 </script>\nchá", revision: 1, lessonSlug: null };
+  let frame, launch;
+  const ui = await screen(t, "profile/notes/[noteId]", async () => ({ notes: [note] }), {
+    "expo-router": { useLocalSearchParams: () => ({ noteId: note.id }), useRouter: () => ({}) },
+    "@/features/profile/NoteLessonPicker": { NoteLessonPicker: () => null },
+    "@/features/learn/RevisionBookShell": { RevisionBookShell: () => null },
+    "./revisionWebBridge": bridge,
+    "./revisionNativeDocument.generated": { REVISION_NATIVE_HTML: "<html></html>" },
+    "@react-native-async-storage/async-storage": { getItem: async key => key === "mandario:note-page:learner:tea" ? "0" : null },
+    "react-native": { TurboModuleRegistry: { get: () => ({}) } },
+    "react-native-webview": { WebView(props) {
+      frame = props;
+      React.useImperativeHandle(props.ref, () => ({ injectJavaScript: js => { launch = js; } }));
+      return null;
+    } },
+  }, { "@/features/learn/RevisionWebReader": "../src/features/learn/RevisionWebReader.tsx" });
+  assert.deepEqual(ui.busyLabels(), ["Loading study note"]);
+  await act(async () => frame.onLoadEnd());
+  assert.match(launch, /你好/);
+  assert.match(launch, /"bookmark":"0"/);
+  assert.doesNotMatch(launch, /<\/script>|session-test/);
+  await act(async () => frame.onMessage({ nativeEvent: { url: bridge.REVISION_DOCUMENT_ORIGIN, data: '{"type":"ready"}' } }));
+  assert.deepEqual(ui.busyLabels(), []);
+  await ui.press(/^Edit$/);
+  assert.equal(ui.all("input")[1].value, note.content);
 });

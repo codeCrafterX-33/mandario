@@ -87,4 +87,26 @@ test("mobile Quick Review only queries the chosen track; an HSK2 starter never f
   const data = await response.json();
   assert.match(data.lessonSlug, /^hsk2-/);
   assert.ok(data.items.length > 0);
+  assert.ok(data.items.some((item: { kind: string; pinyin?: string }) => item.kind === "Lesson vocabulary" && item.pinyin));
+});
+
+test("Quick Review takes a due reading from its exact vocabulary record and never supplies a completed grammar reading", async () => {
+  const quick = await studyRoute("quick-review", {
+    $queryRaw: async () => [],
+    courseLessonProgress: { findMany: async () => [] },
+    vocabularyProgress: { findMany: async ({ select }: { select: { vocabulary: { select: { pinyin: boolean } } } }) => {
+      assert.equal(select.vocabulary.select.pinyin, true);
+      return [{ nextReviewAt: new Date("2026-01-01T00:00:00Z"), vocabulary: {
+        id: "return-word", hanzi: "还", pinyin: "huán", english: "to return", hskLevel: 2,
+      } }];
+    } },
+  });
+  const response = await quick.GET(new Request("https://example.test/api/mobile/quick-review?track=hsk-2"));
+  assert.equal(response.status, 200);
+  const { items } = await response.json();
+  assert.equal(items[0].sentence, "还");
+  assert.equal(items[0].pinyin, "huán");
+  assert.equal(items[1].kind, "Grammar");
+  assert.match(items[1].sentence, /＿＿/);
+  assert.ok(!("pinyin" in items[1]));
 });

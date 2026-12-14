@@ -29,13 +29,18 @@ function setup(overrides = {}) {
 
 test("Profile contains identity, checked access, settings, sign out and one dashboard shortcut, never learner cards", async t => {
   let signOuts = 0;
-  const {routes, native} = setup({ signOut: async () => { signOuts++; } });
+  const {routes, native} = setup({ fullName: "Mei Lin", signOut: async () => { signOuts++; } });
   const ui = await screen(t, "(tabs)/profile", async (url, {token}) => {
     assert.equal(url, "/api/mobile/bootstrap");
     assert.equal(token, "learner-token");
     return { authenticated:true, previewMode:false, accessGranted:true, user:{id:"learner"} };
   }, native);
-  assert.match(ui.text(), /Mei/);
+  assert.ok(ui.all("text").some(v => v.accessibilityRole === "header" && v.children === "Mei Lin"));
+  const landscape = ui.all("image").find(i => i.testID === "profile-folio-landscape");
+  assert.equal(landscape.contentPosition, "right");
+  assert.equal(landscape.contentFit, "cover");
+  assert.match(landscape.source.uri, /profile-ink-landscape\.webp$/);
+  assert.ok(ui.all("view").some(v => v.testID === "profile-access-stamp"));
   assert.match(ui.text(), /mei@example.test/);
   assert.match(ui.text(), /Learning access.*active/i);
   assert.doesNotMatch(ui.text(), /Completed exams|HSK learning path|learning goal|Review Queue|Study notes|lessons completed/i);
@@ -85,17 +90,27 @@ const learner = {
   },
 };
 
-test("dashboard follows the web order: welcome, compact shortcuts, Logan's goal, courses, then exam performance", async t => {
+test("dashboard prioritizes the active lesson, tools and goal before the course list", async t => {
   const {routes, native} = setup();
+  native["react-native-safe-area-context"] = { useSafeAreaInsets: () => ({ top: 63, bottom: 0, left: 0, right: 0 }) };
   const ui = await screen(t, "learn/dashboard", async () => learner, native);
+  const bar = Object.assign({}, ...ui.all("view").find(v => v.testID === "dashboard-header").style);
+  assert.equal(bar.paddingTop, 63 + 8);
+  assert.equal(bar.backgroundColor, "transparent");
+  assert.equal(ui.all("image").filter(i => i.source.uri?.endsWith("/profile-ink-landscape.webp")).length, 1);
+  assert.equal(ui.all("view").some(v => v.testID === "studio-header-painting"), false);
   const header = ui.all("text").filter(v => v.accessibilityRole === "header" && v.children === "Learning Dashboard");
   assert.equal(header.length, 1);
   assert.equal(header[0].style.textAlign, "center");
-  assert.match(ui.text(), /Welcome, Mei\. Your progress Review queue My Study Notes Lesson revision Word Bank YOUR LEARNING GOAL Choose your next learning goal Logan Laoshi Choose a course you’d like to finish\. I’ll help you keep track, one lesson at a time\. Create a goal Your learning progress 12 of 30 lessons completed · 71 learning steps finished .*HSK One.*HSK Two.*Buying tea.*4 Completed exams.*Your next mock/);
+  const back = ui.button(/^Back to Home$/);
+  assert.ok(back.style.width >= 48 && back.style.height >= 48);
+  assert.match(ui.text(), /Welcome, Mei.*12 of 30 lessons completed · 71 steps.*HSK Two Buying tea.*Continue learning Review Notes Revision Word Bank Set a study goal.*Create a goal Your courses.*HSK One.*HSK Two.*Buying tea.*4 Completed exams.*Your next mock/);
+  await ui.press(/^Continue learning$/);
+  assert.deepEqual(routes.shift(), {pathname:"/learn/[slug]",params:{slug:"tea"}});
   assert.doesNotMatch(ui.text(), /Admin dashboard|Account settings|available across devices/i);
   assert.deepEqual(ui.all("view").filter(v => v.accessibilityRole === "progressbar")
     .map(v => [v.accessibilityLabel, v.accessibilityValue.now, v.accessibilityValue.max]), [
-      ["HSK One completed lessons", 10, 10], ["HSK Two completed lessons", 2, 20],
+      ["HSK Two step progress", 11, 100], ["HSK One completed lessons", 10, 10], ["HSK Two completed lessons", 2, 20],
     ]);
   for (const label of [/Create a goal/, /View your progress/, /Revisit this course/, /Resume · Buying tea/, /Lesson revision/, /View vocabulary progress/, /Explore exam papers/]) {
     await ui.press(label);
@@ -147,7 +162,7 @@ test("a completed goal shows Logan’s congratulations and permits editing inste
   const ui = await screen(t, "learn/dashboard", async () => ({
     ...learner, learningGoal: {trackId:"hsk-1", targetDate:"2027-05-06"},
   }), native);
-  assert.match(ui.text(), /Complete HSK One 10 of 10 lessons completed · Target May 6, 2027.*Logan Laoshi You’ve completed your course goal.*Edit goal.*Your learning progress/);
+  assert.match(ui.text(), /Complete HSK One 10 of 10 lessons completed · Target May 6, 2027.*Logan Laoshi You’ve completed your course goal.*Edit goal.*Your courses/);
   assert.doesNotMatch(ui.text(), /Choose a course|Create a goal/);
   await ui.press(/Edit goal/);
   assert.deepEqual(routes, ["/profile/goal"]);
@@ -157,6 +172,7 @@ test("preview access never looks verified, and a failed sign out leaves a retrya
   const {native} = setup({ signOut: async () => { throw new Error("offline"); } });
   const ui = await screen(t, "(tabs)/profile", async () => ({authenticated:false, previewMode:true, accessGranted:true}), native);
   assert.doesNotMatch(ui.text(), /Learning access.*active/i);
+  assert.ok(!ui.all("view").some(v => v.testID === "profile-access-stamp"));
   assert.ok(ui.button(/Try again/i));
   await ui.press(/^Sign out$/);
   assert.match(ui.text(), /couldn’t sign out/i);
@@ -179,4 +195,37 @@ test("a preview without Clerk explains sign-in is unavailable and never offers a
   assert.match(ui.text(), /Sign.in is unavailable/i);
   assert.ok(!ui.button(/Sign in|Explore lessons|guest/i));
   assert.deepEqual(routes, []);
+});
+
+test("compact Profile keeps long identity, access and 48pt actions at large type", async t => {
+  const fullName = "王小明 · A very long learner family name";
+  const email = "long.address.for.testing@example.test";
+  const {native} = setup({ fullName, email });
+  const ui = await screen(t, "(tabs)/profile", async () => ({
+    authenticated:true, previewMode:false, accessGranted:false, user:{id:"learner"},
+  }), { ...native, "react-native": {useWindowDimensions: () => ({width:320, height:568, fontScale:2})} });
+  assert.ok(ui.all("view").some(view => view.testID === "profile-account-panel"));
+  assert.ok(ui.all("text").some(v => v.children === fullName && v.accessibilityRole === "header" && !v.numberOfLines));
+  assert.ok(ui.all("text").some(v => v.children === email && v.selectable && !v.numberOfLines));
+  assert.match(ui.text(), /Learning access Not active.*Learning Dashboard.*Account settings.*Sign out/);
+  assert.ok(!ui.all("view").some(v => v.testID === "profile-access-stamp"));
+  for (const name of [/Learning Dashboard/, /Account settings/, /^Sign out$/]) {
+    const action = ui.button(name);
+    const style = pressed => Object.assign({}, ...action.style({pressed}));
+    assert.ok(style(false).minHeight >= 48);
+    assert.ok(style(true).opacity < 1);
+  }
+});
+
+test("profile omits a stale access seal and never derives a missing name from the email", async t => {
+  const { native } = setup({firstName:null, fullName:" ", email:"example.learner@example.test"});
+  const ui = await screen(t, "(tabs)/profile", async () => ({
+    authenticated:true, previewMode:false, accessGranted:true, user:{id:"other"},
+  }), { ...native, "react-native": {useWindowDimensions: () => ({width:812, height:375, fontScale:1})},
+    "react-native-safe-area-context": {useSafeAreaInsets: () => ({left:44, right:20, top:0, bottom:21})} });
+  const content = Object.assign({}, ...ui.all("scroll")[0].contentContainerStyle);
+  assert.deepEqual([content.paddingLeft, content.paddingRight], [44, 20]);
+  assert.ok(ui.all("text").some(v => v.accessibilityRole === "header" && v.children === "Your account"));
+  assert.ok(ui.button(/Try again/));
+  assert.ok(!ui.all("view").some(v => v.testID === "profile-access-stamp"));
 });

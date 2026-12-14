@@ -2,6 +2,17 @@
 
 Comprehensive Mandarin Chinese & HSK (1–6) exam preparation platform built with **Next.js 15**, **React 19**, **Tailwind CSS**, **Prisma 7** (Neon Postgres), **Clerk**, and **Stripe**.
 
+## Design guide for future UI work
+
+Before writing UI code, read all four global skills in full at `~/.agents/skills/<name>/SKILL.md`. Inspect the target screen, adjacent components and shared tokens. Resolve design conflicts in favor of Mandario's existing brand first, then `impeccable`.
+
+- **`ui-ux-pro-max`** selects style, palette and type pairing only when no design system exists. Mandario already has one. Preserve LITHO Dark, NOVU Stone and Paper & Ink as coordinated themes. Reuse `mobile/src/theme/tokens.ts` and the corresponding web styles. Extend shared scales when necessary. No one-off colors, sizes or fonts.
+- **`impeccable`** guides design and implementation of every screen and component. Identify the learner's task and primary action, then establish hierarchy, layout, typography, spacing and copy. Use actual course content and real learner data. Show an honest empty state when data is missing. Never invent progress or use filler text.
+- **`animate-expo`** governs all Expo motion, gestures, sheets, transitions and haptics. Check frequency and purpose first. Prefer native behavior, support reduced motion and keep feedback usable without haptics. Distinguish simulator checks from release testing on physical devices.
+- **`no-ai-design-slop`** is the final check for each changed screen. Inspect the rendered flow at relevant sizes and states, including long Chinese text, pinyin and scaled type where applicable. Remove redundant decoration, competing actions and generic copy. Correct clipping, contrast and interaction issues, then recheck. Preserve intentional brand features.
+
+Finish with one short note per changed screen naming what `no-ai-design-slop` flagged and what changed. If nothing was flagged, say so. Disclose any unverified states or missing visual checks.
+
 ## Stack & Commands
 - **Runtime**: Node 22, pinned in `.nvmrc` (run `nvm use`)
 - **Dev**: `npm run dev` (runs `scripts/check-local-env.mjs` first; blocks `pk_live_` / `sk_live_` keys in `.env.local`)

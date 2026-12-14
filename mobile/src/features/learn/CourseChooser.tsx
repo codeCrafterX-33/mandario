@@ -131,7 +131,7 @@ export function CourseChooser({ tracks }: { tracks?: CourseTrackSummary[] }) {
       edition: "MANDARIO · VOL 1",
       badge: elementary?.badge ?? "ELEMENTARY COMPREHENSIVE I",
       description: elementary?.subtitle ?? "30-lesson structured pathway from first tones to everyday fluency",
-      cta: `Open ${elementary?.title ?? "Elementary Comprehensive I"} bookshelf`,
+      cta: "Open bookshelf",
       ready: elementary?.lessonCount,
       total: elementary?.totalLessons ?? elementary?.lessonCount,
       scope: `${elementary?.units.length ?? 6} UNITS`,
@@ -152,9 +152,10 @@ export function CourseChooser({ tracks }: { tracks?: CourseTrackSummary[] }) {
     <View style={s.grid}>
       {courseChooserTracks.map(id => {
         const book = books[id];
+        const action = id === "elementary-1" ? `Open ${book.title} bookshelf` : book.cta;
         const count = book.ready != null ? `${book.ready} of ${book.total} lessons ready` : undefined;
         return (
-          <Pressable key={id} accessibilityRole="button" accessibilityLabel={count ? `${book.cta}, ${count}` : book.cta}
+          <Pressable key={id} accessibilityRole="button" accessibilityLabel={count ? `${action}, ${count}` : action}
             accessibilityState={{ busy: opening === id, disabled: !!opening }} disabled={!!opening}
             onPress={() => choose(id)} style={({ pressed }) => [s.card, pressed && s.pressed]}>
             <Cover id={id} book={book} opening={opening === id} animate={focused && !reduced} />

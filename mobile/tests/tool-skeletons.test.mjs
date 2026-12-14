@@ -70,16 +70,16 @@ test("refetch leaves the goal editor and draft visible without enabling a stale 
   let request = Promise.withResolvers();
   const ui = await mount(t, "profile/goal", () => request.promise);
   assert.deepEqual(ui.busyLabels(), ["Loading your goal"]);
-  const data = { learningGoal: { trackId: "hsk-3", targetDate: null } };
+  const data = { learningGoal: { trackId: "hsk-3", targetDate: "2027-05-01" } };
   await act(async () => request.resolve(data));
-  await act(async () => ui.all("input")[0].onChangeText("2027-05-17"));
+  await ui.press(/May 17, 2027/);
   request = Promise.withResolvers();
   await act(async () => { void ui.client.invalidateQueries({ queryKey: ["mobile-profile"] }); });
   assert.deepEqual(ui.busyLabels(), []);
-  assert.equal(ui.all("input")[0].value, "2027-05-17");
+  assert.equal(ui.button(/May 17, 2027/).accessibilityState.selected, true);
   assert.ok(!ui.button(/Save goal/));
   await act(async () => request.resolve(data));
-  assert.equal(ui.all("input")[0].value, "2027-05-17");
+  assert.equal(ui.button(/May 17, 2027/).accessibilityState.selected, true);
   assert.ok(ui.button(/Save goal/));
 });
 

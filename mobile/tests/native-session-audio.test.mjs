@@ -232,6 +232,37 @@ async function playbackHarness(t) {
   return { owners, events, clips, speeches, stops, stopMandarioAudio, unmount: () => render(() => null) };
 }
 
+test("preparation is public-only, cancels on blur or unmount and retries failed buffers on tap", async t => {
+  t.mock.timers.enable({ apis: ["setTimeout"] });
+  const { owners, events, clips, unmount } = await playbackHarness(t);
+  const url = "https://res.cloudinary.com/test/video/upload/v1/mandario/course-audio/hsk-1/word.mp3";
+  for (const uri of ["file:///take.mp3", "/api/exam-media/audio", url + "?signed=1", url.replace("course-audio", "listening")]) {
+    owners[0].prepare(uri);
+    t.mock.timers.tick(500);
+  }
+  const blur = owners[0].prepare(url);
+  blur();
+  t.mock.timers.tick(500);
+  assert.equal(clips.length, 0);
+  owners[0].prepare(url);
+  t.mock.timers.tick(500);
+  assert.equal(clips.length, 1);
+  assert.equal(owners[0].isPlaying, false);
+  clips[0].currentStatus = { playbackState: "failed" };
+  let starts = 0;
+  await act(async () => owners[0].play({ url, text: "一", onStarted: () => starts++ }));
+  assert.equal(clips.length, 2);
+  assert.deepEqual(events, ["remove " + url, "play " + url]);
+  assert.equal(starts, 0);
+  await act(async () => clips[1].notify({ playing: true }));
+  assert.equal(starts, 1);
+  owners[1].prepare(url);
+  t.mock.timers.tick(500);
+  assert.equal(clips.length, 3);
+  await unmount();
+  assert.deepEqual(events.slice(2), ["pause " + url, "remove " + url, "remove " + url]);
+});
+
 test("replacing a buffering clip pauses it before unregistering, across controls and on unmount", async t => {
   const { owners, events, clips, unmount } = await playbackHarness(t);
   await act(async () => owners[0].play({ url: "/first", text: "我", onFinished: () => assert.fail("stale completion") }));

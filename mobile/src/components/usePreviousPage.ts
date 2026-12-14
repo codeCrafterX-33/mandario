@@ -27,6 +27,8 @@ export function usePreviousPage(title: string) {
       ? tabs[getFocusedRouteNameFromRoute(previous) ?? "index"]
       : previous && titles.get(previous.key);
   return {
+    routeName: previous?.name,
+    routeSlug: previous?.params && "slug" in previous.params ? previous.params.slug : undefined,
     label: label ?? "Home",
     goBack: () => (previous && router.canGoBack() ? router.back() : router.replace("/(tabs)")),
   };

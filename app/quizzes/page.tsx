@@ -17,27 +17,30 @@ const elementaryUnits = elementary.units.map(({ number, title, subtitle, lessons
   lessonRange: `Lessons ${lessons[0].number}–${lessons[lessons.length - 1].number}`,
 }));
 
+// Stream one public projection. The illustrated course links and workbook
+// navigation do not depend on this query, and the preview is already ready.
+async function publishedCatalog() {
+  const quizzes = await prismadb.exam.findMany({
+    where: {
+      examType: {
+        in: [ExamType.LISTENING_QUIZ, ExamType.READING_QUIZ, ExamType.VOCABULARY_QUIZ],
+      },
+    },
+    orderBy: [{ hskLevel: "asc" }, { title: "asc" }],
+    include: { category: { select: { name: true } } },
+  });
+  return quizCatalog(quizzes);
+}
+
 export default async function QuizzesPage({
   searchParams,
 }: {
   searchParams: Promise<{ level?: string; track?: string }>;
 }) {
   const { level, track } = await searchParams;
-  const quizzes = isDatabaseConfigured()
-    ? await prismadb.exam.findMany({
-        where: {
-          examType: {
-            in: [ExamType.LISTENING_QUIZ, ExamType.READING_QUIZ, ExamType.VOCABULARY_QUIZ],
-          },
-        },
-        orderBy: [{ hskLevel: "asc" }, { title: "asc" }],
-        include: { category: { select: { name: true } } },
-      })
-    : previewQuizzes;
-
   return (
     <QuizzesDesk
-      {...quizCatalog(quizzes)}
+      catalog={isDatabaseConfigured() ? publishedCatalog() : quizCatalog(previewQuizzes)}
       initialLevel={level ? Number(level) : undefined}
       initialTrack={track}
       elementaryUnits={elementaryUnits}

@@ -286,15 +286,25 @@
   "hsk5-a-rest-that-works": {
     "starts": [
       0,
-      4.617,
-      10.431,
-      14.231,
-      18.106,
-      22.533,
-      26.739,
-      47.804
+      4.324,
+      9.937,
+      13.376,
+      17.516,
+      21.329,
+      24.329,
+      43.842
     ],
-    "targetSeconds": 69
+    "targetSeconds": 63,
+    "lineAudioKeys": [
+      "dialogue:hsk5-a-rest-that-works-lab-line-01",
+      "dialogue:hsk5-a-rest-that-works-lab-line-02",
+      "dialogue:hsk5-a-rest-that-works-lab-line-03",
+      "dialogue:hsk5-a-rest-that-works-lab-line-04",
+      "dialogue:hsk5-a-rest-that-works-lab-line-05",
+      "dialogue:hsk5-a-rest-that-works-lab-line-06",
+      "dialogue:hsk5-a-rest-that-works-lab-line-07",
+      "dialogue:hsk5-a-rest-that-works-lab-line-08"
+    ]
   },
   "hsk5-practice-without-injury": {
     "starts": [
@@ -805,14 +815,24 @@
   "hsk5-integrated-hsk5-review": {
     "starts": [
       0,
-      4.001,
-      8.128,
-      11.865,
-      18.858,
-      21.733,
-      28.641,
-      52.444
+      3.642,
+      7.883,
+      11.702,
+      17.569,
+      20.793,
+      24.78,
+      45.477
     ],
-    "targetSeconds": 75
+    "targetSeconds": 64,
+    "lineAudioKeys": [
+      "dialogue:hsk5-integrated-hsk5-review-lab-line-01",
+      "dialogue:hsk5-integrated-hsk5-review-lab-line-02",
+      "dialogue:hsk5-integrated-hsk5-review-lab-line-03",
+      "dialogue:hsk5-integrated-hsk5-review-lab-line-04",
+      "dialogue:hsk5-integrated-hsk5-review-lab-line-05",
+      "dialogue:hsk5-integrated-hsk5-review-lab-line-06",
+      "dialogue:hsk5-integrated-hsk5-review-lab-line-07",
+      "dialogue:hsk5-integrated-hsk5-review-lab-line-08"
+    ]
   }
 }
