@@ -33,7 +33,7 @@ function Pinyin({ text }: {text: string}) {
 }
 
 function Drill({ words }: {words: Word[]}) {
-  const { play } = useMandarioAudio();
+  const { play } = useMandarioAudio("words");
   const [index, setIndex] = useState(0);
   const [typed, setTyped] = useState("");
   const [feedback, setFeedback] = useState<ReturnType<typeof checkPinyinTyping>>();
@@ -81,7 +81,7 @@ function Drill({ words }: {words: Word[]}) {
 
 export default function WordBankScreen() {
   const { getToken, isSignedIn } = useMandarioAuth();
-  const { play } = useMandarioAudio();
+  const { play } = useMandarioAudio("words");
   const queryClient = useQueryClient();
   const [search, setSearch] = useState("");
   const [mode, setMode] = useState<Mode>("List");

@@ -53,7 +53,7 @@ export function RevisionReader({ lesson, illustration, owner, supplement, glossa
   owner?: string | null;
 }) {
   const pages = useMemo(() => bookPages(lesson, supplement), [lesson, supplement]);
-  const { play } = useMandarioAudio();
+  const { play } = useMandarioAudio("words");
   const { phonetics, pattern } = lesson;
   const standaloneIllustration = !pattern && !grammarIllustrations?.some(art => art.detail?.src === illustration?.src)
     ? illustration : null;

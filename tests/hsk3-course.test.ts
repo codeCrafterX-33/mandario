@@ -89,7 +89,7 @@ test('All HSK 3 playback combinations have independent published recordings and 
   assert.equal(Object.keys(manifest).filter(key => !key.startsWith('dialogue:')).length, clips.length);
   for (const {role, text} of clips) {
     const url = manifest[`${role}:${text}`];
-    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-3\/hsk3-.*\.mp3$/);
+    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-3\/(?:hsk3-.*|word-gemini-[a-f0-9]{24})\.mp3$/);
     assert.equal(resolveCourseAudioUrl(text, role, 'hsk-3'), url);
   }
   const entries = buildCourseVocabularyEntries('hsk-3');

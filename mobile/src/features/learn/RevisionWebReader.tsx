@@ -66,7 +66,7 @@ function EmbeddedBook(props: (Props | NoteProps) & { WebView: WebViewComponent }
   const [error, setError] = useState(false);
   const [retry, setRetry] = useState(0);
   const [bookmarkError, setBookmarkError] = useState(false);
-  const { play, stop } = useMandarioAudio();
+  const { play, stop } = useMandarioAudio("words");
   useFocusEffect(useCallback(() => stop, [stop]));
   const fail = useCallback(() => {
     readyRef.current = false;

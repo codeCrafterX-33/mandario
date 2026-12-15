@@ -311,7 +311,7 @@ test('Every HSK 2 playback clip is published to its own Cloudinary namespace', a
   assert.ok(clips.length > 150);
   for (const {role, text} of clips) {
     const url = manifest[`${role}:${text}`];
-    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-2\/hsk2-.*\.mp3$/);
+    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-2\/(?:hsk2-.*|word-gemini-[a-f0-9]{24})\.mp3$/);
     assert.equal(resolveCourseAudioUrl(text, role, 'hsk-2'), url);
   }
 });

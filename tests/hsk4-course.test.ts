@@ -123,7 +123,7 @@ test('HSK 4 vocabulary decks, Cloudinary audio manifest, and query parsing work 
   assert.equal(Object.keys(manifest).filter(key => !key.startsWith('dialogue:')).length, clips.length);
   for (const { role, text } of clips) {
     const url = manifest[`${role}:${text}`];
-    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-4\/hsk4-.*\.mp3$/);
+    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-4\/(?:hsk4-.*|word-gemini-[a-f0-9]{24})\.mp3$/);
     assert.equal(resolveCourseAudioUrl(text, role, 'hsk-4'), url);
   }
   const entries = buildCourseVocabularyEntries('hsk-4');

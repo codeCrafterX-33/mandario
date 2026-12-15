@@ -218,7 +218,7 @@ test('tone detection, pinyin typing recall, dialogue word segmentation, and save
   assert.ok(
     helloAudio &&
       (helloAudio.startsWith('/audio/course/f-') ||
-        /^https:\/\/res\.cloudinary\.com\/.+\/course-audio\/(?:course-hd\d+-)?f-[a-f0-9]+\.mp3$/.test(helloAudio)),
+        /^https:\/\/res\.cloudinary\.com\/.+\/course-audio\/word-gemini-[a-f0-9]{24}\.mp3$/.test(helloAudio)),
   );
   const maleLine = resolveCourseAudioUrl('你好！', 'male');
   assert.ok(

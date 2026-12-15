@@ -19,12 +19,12 @@ globalThis.IS_REACT_ACT_ENVIRONMENT = true;
 globalThis.window = { HTMLIFrameElement: class {} };
 const { QueryClient, QueryClientProvider, notifyManager } = query;
 notifyManager.setScheduler(queueMicrotask);
-const require = createRequire(import.meta.url);
 const read = path => readFileSync(new URL(path, import.meta.url), "utf8");
 const words = node => Array.isArray(node) ? node.map(words).join("")
   : React.isValidElement(node) ? words(node.props.children) : String(node ?? "");
 
 export function loadModule(path, modules = {}) {
+  const require = createRequire(new URL(path, import.meta.url));
   const compiled = ts.transpileModule(read(path), { fileName: path, compilerOptions: {
     target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, esModuleInterop: true,
   } });

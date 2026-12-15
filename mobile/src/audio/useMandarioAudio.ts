@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import * as Speech from "expo-speech";
 import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from "expo-audio";
+import wordRecordings from "./word-recordings.json";
 import { assetUrl } from "@/api/client";
 
 type PlayOptions = {
@@ -47,7 +48,7 @@ export function stopMandarioAudio() {
   activePlayback?.();
 }
 
-export function useMandarioAudio() {
+export function useMandarioAudio(source?: "words") {
   const [isPlaying, setIsPlaying] = useState(false);
   const [owner] = useState<Owner>(() => ({}));
 
@@ -169,6 +170,10 @@ export function useMandarioAudio() {
       });
     }
 
+    if (!url && source === "words" && !headers && !transport) {
+      const word = text.trim();
+      if (Object.hasOwn(wordRecordings, word)) url = wordRecordings[word as keyof typeof wordRecordings];
+    }
     if (!url) return speak();
     let abortRecording = pending;
     try {
@@ -252,7 +257,7 @@ export function useMandarioAudio() {
       abortRecording();
       speak();
     }
-  }, [owner, stop]);
+  }, [owner, stop, source]);
 
   return { play, stop, isPlaying, prepare, togglePause, changeRate };
 }

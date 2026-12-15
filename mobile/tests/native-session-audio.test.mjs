@@ -335,3 +335,26 @@ test("if stopping speech fails, a replacement fails safely and a later retry sti
   await act(async () => owners[0].play({ url: "/next", text: "他" }));
   assert.deepEqual(events, ["speak 我", "play /next"]);
 });
+
+test("word playback uses a hosted reading, preserves explicit clips and falls back for unknown text", async t => {
+  const render = renderRoot(t);
+  const events = [];
+  const { useMandarioAudio } = loadModule("../src/audio/useMandarioAudio.ts", {
+    "expo-audio": {
+      setAudioModeAsync: async () => {},
+      createAudioPlayer: source => ({
+        addListener: () => ({ remove() {} }), remove() {}, setPlaybackRate() {}, pause() {},
+        play: () => events.push(source.uri),
+      }),
+    },
+    "expo-speech": { speak: text => events.push(text), stop: async () => {} },
+    "@/api/client": { assetUrl: path => path },
+  });
+  let audio;
+  await render(() => { audio = useMandarioAudio("words"); return null; });
+  for (const input of [{ text: "你好" }, { text: "你好", url: "/explicit.mp3" }, { text: "未收录的例句。" }]) {
+    await act(async () => { await audio.play(input); });
+  }
+  assert.match(events[0], /\/mandario\/course-audio\/word-gemini-[a-f0-9]{24}\.mp3$/);
+  assert.deepEqual(events.slice(1), ["/explicit.mp3", "未收录的例句。"]);
+});
