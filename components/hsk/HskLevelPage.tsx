@@ -39,7 +39,7 @@ export async function HskLevelPage({ level }: { level: number }) {
     progress: getExamCardProgress(attempts.filter(attempt => attempt.examId === exam.id), now),
   }));
 
-  const hasStudyScene = level >= 1 && level <= 5;
+  const hasStudyScene = level >= 1 && level <= 6;
   const papers = cards.filter(exam => exam.examType === ExamType.HSK_MOCK);
   const archiveOnly = papers.length > 0 && papers.every(paper => isHsk20Paper(paper.slug));
   const listeningReadingOnly = level >= 3 && papers.length > 0 && papers.every(({ subjects }) =>
@@ -47,14 +47,14 @@ export async function HskLevelPage({ level }: { level: number }) {
   );
   const quizzes = orderUnitBooklets(cards.filter(exam => exam.examType !== ExamType.HSK_MOCK));
 
-  return <main className={`novu-page hsk-level-page${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}${level === 5 ? " has-calligraphy-header" : ""}`}>
+  return <main className={`novu-page hsk-level-page${level === 6 ? " has-listening-header" : ""}${hasStudyScene ? " has-study-header" : ""}${level === 1 || level === 3 || level === 6 ? " has-video-header" : ""}${level === 4 ? " has-portrait-header" : ""}${level === 5 ? " has-calligraphy-header" : ""}`}>
     {!hasStudyScene ? <Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link> : null}
     <header className={`hsk-level-heading${hasStudyScene ? " has-study-scene" : ""}`}>
-      {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : level === 4 ? 4 : level === 5 ? 5 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link></> : null}
+      {hasStudyScene ? <><HskStudyScene level={level === 1 ? 1 : level === 3 ? 3 : level === 4 ? 4 : level === 5 ? 5 : level === 6 ? 6 : 2} /><Link className="hsk-level-back" href="/hsk-exams#partners" prefetch={false}><ArrowLeft size={16} /> All HSK levels</Link></> : null}
       <div className="hsk-level-hero-copy">
         <p className="hsk-level-eyebrow">MANDARIO / {archiveOnly ? "HSK 2.0" : "EXAM STUDIO"} / {level}</p>
         <h1>HSK {level}<span>{tiers[level - 1]}</span></h1>
-        {hasStudyScene ? <p className="hsk-level-hero-description">A little practice. A little progress.<br />Find your next Mandarin challenge below.</p> : null}
+        {hasStudyScene ? <p className="hsk-level-hero-description">{level === 6 ? "Practice HSK 6 listening and reading with past exam papers." : <>A little practice. A little progress.<br />Find your next Mandarin challenge below.</>}</p> : null}
       </div>
       {!hasStudyScene ? <p>Choose your next exam.<br />Practice with a timer, save your progress, and review your results.</p> : null}
     </header>

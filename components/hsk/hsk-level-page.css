@@ -51,6 +51,7 @@
 }
 @media(max-width:700px){
   .has-video-header .hsk-video-art{mask-image:linear-gradient(0deg,#000 0%,#000 86%,transparent 100%);-webkit-mask-image:linear-gradient(0deg,#000 0%,#000 86%,transparent 100%)}
+  .has-listening-header .has-study-scene{min-height:0;padding-bottom:calc(63vw + 24px)}
 }
 .has-portrait-header .has-study-scene{min-height:clamp(430px,62svh,540px)}
 .has-portrait-header .hsk-garden-art{inset:0 0 0 auto;width:60%;height:100%;aspect-ratio:auto;transform:none;mask-image:none;-webkit-mask-image:none}
