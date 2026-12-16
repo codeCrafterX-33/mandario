@@ -1,5 +1,6 @@
 // Pure pinyin rendering and recall rules used on web and Expo. No dictionaries or platform dependencies.
 export type MandarinTone = 1 | 2 | 3 | 4 | 5;
+export const PINYIN_PREF_KEY = "mandario:show-pinyin:v1";
 export const mandarinToneColors = ["#6b655c", "#bd4938", "#b86b14", "#246e55", "#175a67", "#6b655c"] as const;
 
 const TONE_1_CHARS = new Set(["ā", "ē", "ī", "ō", "ū", "ǖ", "Ā", "Ē", "Ī", "Ō", "Ū", "Ǖ"]);

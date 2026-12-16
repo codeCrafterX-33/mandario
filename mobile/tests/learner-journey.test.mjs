@@ -126,6 +126,7 @@ async function mountLesson(t, kind, initial = [], stored = null, connection = {}
     "@/lib/mobile-api": mobileApi,
     "@/lib/published-unit-checkpoint": { publishedUnitCheckpoint: async () => null },
     "@/lib/published-character-lab": { characterLabLessonIds: () => [] },
+    "@/lib/lesson-character-drills": { lessonCharacterDrills: () => ({words: {}}) },
     "@/lib/published-course-reader": {
       getPublishedLessonAndNext: async slug => slug === lesson.slug ? { lesson, nextLesson: next } : undefined,
     },

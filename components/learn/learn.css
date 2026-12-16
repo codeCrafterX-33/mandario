@@ -3416,8 +3416,20 @@
 /* Equal study cards retain their shape on both sides of a flip. */
 .learn-word-slot {
   display: flex;
+  flex-direction: column;
+  scroll-margin-block-start: 6rem;
   min-width: 0;
 }
+.learn-panel .learn-drill-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: .35rem;
+  margin-block-end: .5rem;
+}
+.learn-word-slot .learn-drill-link { align-self: center; margin-block-end: 0; }
+.learn-drill-link:hover { color: var(--accent); }
+.learn-drill-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .learn-word-slot > .learn-word-card {
   flex: 1;
 }

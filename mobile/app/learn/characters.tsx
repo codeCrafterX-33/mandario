@@ -2,11 +2,13 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { StudyMenu } from "@/components/StudyMenu";
 import { ScreenSkeleton } from "@/components/ScreenSkeleton";
 import { usePreviousPage } from "@/components/usePreviousPage";
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
   Modal,
+  Share,
   useWindowDimensions,
   Linking,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -14,19 +16,29 @@ import {
   TextInput,
   View,
 } from "react-native";
-import { Check, ChevronDown } from "lucide-react-native";
+import { ArrowRight, BookOpen, Check, ChevronDown, Download, Printer, Square, Volume2 } from "lucide-react-native";
 import { Image } from "expo-image";
 import { StatusBar } from "expo-status-bar";
-import { useLocalSearchParams } from "expo-router";
+import { useLocalSearchParams, useRouter, type Href } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { randomUUID } from "expo-crypto";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { apiFetch, assetUrl } from "@/api/client";
-import type { MobileCharactersResponse } from "@/api/types";
+import type { MobileCharactersResponse, MobileLessonResponse } from "@/api/types";
+import { withLearningAccess } from "@/auth/withLearningAccess";
+import { drillHref, drillWorksheetHref, parseDrill, resolveDrill, type CharacterDrill } from "../../../lib/character-drill";
 import { useMandarioAuth } from "@/auth/AuthProvider";
 import { StrokeCanvas, type StrokeData } from "@/features/characters/StrokeCanvas";
+import { CharacterScriptComparison } from "@/features/characters/CharacterScriptComparison";
+import { SyllableBreakdown, useCharacterPinyin } from "@/features/characters/SyllableBreakdown";
+import { practiceRecording, verifiedRadical, type PracticeRecording } from "../../../lib/character-board-info";
+import { characterRecording } from "../../../lib/character-audio";
+import { searchCharacterLab } from "../../../lib/character-lab-search";
+import { CHARACTER_LAB_GUIDE_PATH, CHARACTER_LAB_GUIDE_TITLE } from "../../../lib/character-lab-guide";
+import { strokeGifHref, worksheetHref, worksheetLocalDay } from "../../../lib/worksheet-input";
+import { useMandarioAudio } from "@/audio/useMandarioAudio";
 import { recordPractice } from "@/features/home/practice";
-import { HEADER_TARGET, FONTS } from "@/theme/tokens";
+import { HEADER_TARGET, FONTS, PAPER_THEME } from "@/theme/tokens";
 
 type Entry = MobileCharactersResponse["catalogue"][number];
 type Progress = Record<string, { nextReviewAt: number }>;
@@ -50,7 +62,6 @@ const instructions = {
   trace: "Follow the guide with your finger or stylus. Take your time with each stroke.",
   write: "Use the meaning and pinyin to recall the character. The outline is hidden.",
 };
-const normalize = (text: string) => text.normalize("NFD").replace(/\p{M}/gu, "").trim().toLowerCase();
 const endpoint = "/api/learn/characters/progress";
 
 function Button({ label, press, disabled = false }: { label: string; press: () => void; disabled?: boolean }) {
@@ -127,6 +138,7 @@ function Select({
                 <Pressable
                   key={id}
                   accessibilityRole="button"
+                  accessibilityLabel={title}
                   accessibilityState={{ selected: id === value }}
                   style={({ pressed }) => [
                     s.row,
@@ -164,14 +176,39 @@ function Select({
   );
 }
 
-export default function CharacterLabScreen() {
-  const { userId } = useMandarioAuth();
-  const params = useLocalSearchParams<{ level?: string; lesson?: string }>();
+export default withLearningAccess(CharacterLabScreen);
+
+function CharacterLabScreen() {
+  const { userId, getToken } = useMandarioAuth();
+  const params = useLocalSearchParams<{ level?: string; lesson?: string; drill?: string }>();
+  const requested = parseDrill(params);
+  const source = useQuery({
+    queryKey: ["mobile-lesson", userId, requested?.lesson],
+    enabled: !!requested,
+    queryFn: async () => apiFetch<MobileLessonResponse>("/api/mobile/courses/" + encodeURIComponent(requested!.lesson), {
+      token: await getToken(),
+    }),
+    retry: false,
+  });
   const catalogue = useQuery({
     queryKey: ["mobile-characters"],
     queryFn: () => apiFetch<MobileCharactersResponse>("/api/mobile/characters"),
   });
-
+  const resolved = resolveDrill(params, source.data?.lesson, source.data?.characterDrills);
+  const drill = resolved?.prompts.every(p => catalogue.data?.catalogue.some(c => c.id === p.id)) ? resolved : null;
+  const missingLesson = !!source.error && "status" in source.error && source.error.status === 404;
+  const waitingForLesson = !!requested && !source.data && !missingLesson;
+  const waiting = catalogue.isPending || (waitingForLesson && source.isPending);
+  const previous = usePreviousPage("Character Lab");
+  const router = useRouter();
+  const backLabel = drill ? "Back to lesson" : previous.label;
+  const leave = !drill ? previous.goBack : () => {
+    if (previous.routeName === "learn/[slug]" && previous.routeSlug === drill.params.lesson) previous.goBack();
+    else router.replace({
+      pathname: "/learn/[slug]",
+      params: {slug: drill.params.lesson, activity: drill.activity, ...(drill.word ? {word: drill.word} : {})},
+    });
+  };
   return (
     <View style={{ flex: 1, backgroundColor: "#faf7f0" }}>
       <StatusBar style="light" />
@@ -181,15 +218,22 @@ export default function CharacterLabScreen() {
         contentFit="cover"
         style={[StyleSheet.absoluteFill, { opacity: 0.4 }]}
       />
-      {catalogue.data ? (
-        <Lab key={JSON.stringify([userId, params.level, params.lesson])} data={catalogue.data} {...params} />
+      {catalogue.data && !waitingForLesson ? (
+        <Lab key={JSON.stringify([userId, params.level, params.lesson, drill?.params.drill])} data={catalogue.data}
+          backLabel={backLabel} leave={leave} level={params.level} lesson={params.lesson} drill={drill} invalid={params.drill !== undefined && !drill} />
       ) : (
         <>
-          <LabHeader />
+          <LabHeader label={backLabel} back={leave} />
           <ScrollView contentContainerStyle={s.content}>
             <Text style={s.kicker}>━━ MANDARIO · WRITING PRACTICE</Text>
             <Text accessibilityRole="header" style={[s.title, { fontSize: 42 }]}>Character Lab</Text>
-            {catalogue.isPending ? (
+            {!requested && <>
+              <LabGuideLink />
+              <WorksheetTool href={worksheetHref()} label="Make a handwriting worksheet" />
+            </>}
+            {waiting ? requested ? (
+              <ScreenSkeleton label="Preparing your writing drill" variant="grid" />
+            ) : (
               <>
                 <Text style={s.body}>Watch the stroke order, trace the shape, then write it without looking.</Text>
                 <ScreenSkeleton label="Loading characters" variant="characters" />
@@ -197,7 +241,10 @@ export default function CharacterLabScreen() {
             ) : (
               <View style={s.panel}>
                 <Text accessibilityRole="alert" style={s.text}>Couldn’t load Character Lab.</Text>
-                <Button label="Try again" press={() => void catalogue.refetch()} />
+                <Button label="Try again" press={() => {
+                  if (!catalogue.data) void catalogue.refetch();
+                  if (waitingForLesson) void source.refetch();
+                }} />
               </View>
             )}
           </ScrollView>
@@ -207,8 +254,78 @@ export default function CharacterLabScreen() {
   );
 }
 
-function LabHeader({ back, locked }: { back?: () => void; locked?: boolean }) {
-  const previous = usePreviousPage("Character Lab");
+function LabGuideLink() {
+  const router = useRouter();
+  return <Pressable accessibilityRole="link" style={({ pressed }) => [s.guideLink, pressed && { opacity: .7 }]}
+    onPress={() => router.push(CHARACTER_LAB_GUIDE_PATH)}>
+    <BookOpen aria-hidden size={16} color={green} />
+    <Text style={[s.back, { flexShrink: 1 }]}>{CHARACTER_LAB_GUIDE_TITLE}</Text>
+  </Pressable>;
+}
+
+function GifTool({ characters }: { characters: string }) {
+  const href = Platform.OS === "ios" ? strokeGifHref(characters) : worksheetHref({ characters }) + "#stroke-gif";
+  return <WorksheetTool href={href} label="Download animated GIF" gif />;
+}
+
+function WorksheetTool({ href, label, gif = false }: { href: string; label: string; gif?: boolean }) {
+  const router = useRouter();
+  const browser = Platform.OS !== "ios";
+  const [error, setError] = useState("");
+  async function open() {
+    setError("");
+    try {
+      if (!browser) {
+        router.push(href as Href);
+        return;
+      }
+      const page = new URL(assetUrl(href));
+      if (!gif) page.searchParams.set("day",worksheetLocalDay());
+      await Linking.openURL(page.toString());
+    } catch {
+      setError(gif ? "Couldn’t open the GIF tool. Try again." : "Couldn’t open the worksheet. Try again.");
+    }
+  }
+  return <View style={{ flexShrink: 1, alignItems: "flex-start" }}>
+    <Pressable accessibilityRole="link" accessibilityLabel={label} accessibilityHint={browser ? "Opens in a browser" : undefined}
+      onPress={() => void open()} style={({ pressed }) => [s.worksheetLink, pressed && { opacity: .82 }]}>
+      {gif ? <>
+        <Download aria-hidden size={17} color={green} />
+        <View style={{ flexShrink: 1 }}>
+          <Text style={s.link}>{label}</Text>
+          {browser && <Text style={s.small}>Opens in browser</Text>}
+        </View>
+      </> : <>
+        <Printer aria-hidden size={17} color={green} />
+        <Text style={[s.link, { flexShrink: 1 }]}>{label}</Text>
+      </>}
+    </Pressable>
+    {error ? <Text accessibilityRole="alert" style={s.body}>{error}</Text> : null}
+  </View>;
+}
+
+function DrillTools({ drill, mode }: { drill: CharacterDrill; mode: Mode }) {
+  const [error, setError] = useState("");
+  const start = mode === "write" ? "memory" : "trace";
+  async function share() {
+    setError("");
+    try {
+      await Share.share({message: assetUrl(drillHref(drill.params, start))});
+    } catch {
+      setError("Couldn’t share the drill. Try again.");
+    }
+  }
+  return <View style={[s.row, { flexWrap: "wrap", marginRight: "auto" }]}>
+    <WorksheetTool href={drillWorksheetHref(drill.params, start)} label="Print handwriting worksheet" />
+    {mode === "watch" && <GifTool characters={drill.prompts.map(prompt=>prompt.id).join("")} />}
+    <Pressable accessibilityRole="button" style={s.toolLink} onPress={() => void share()}>
+      <Text style={s.back}>Share drill</Text>
+    </Pressable>
+    {error ? <Text accessibilityRole="alert" style={s.body}>{error}</Text> : null}
+  </View>;
+}
+
+function LabHeader({ back, locked, label }: { back?: () => void; locked?: boolean; label?: string }) {
   const insets = useSafeAreaInsets();
   return (
     <View
@@ -227,9 +344,9 @@ function LabHeader({ back, locked }: { back?: () => void; locked?: boolean }) {
         accessibilityRole="button"
         disabled={locked}
         style={{ flexShrink: 1, minWidth: HEADER_TARGET, minHeight: HEADER_TARGET, justifyContent: "center" }}
-        onPress={back ?? previous.goBack}
+        onPress={back}
       >
-        <Text style={s.white}><Text style={{ fontSize: 22 }}>←</Text> {back ? "Character Lab" : previous.label}</Text>
+        <Text style={s.white}><Text style={{ fontSize: 22 }}>←</Text> {label}</Text>
       </Pressable>
       <StudyMenu color="#fff5e7" />
     </View>
@@ -240,23 +357,44 @@ function Lab({
   data,
   level: initial,
   lesson,
+  drill,
+  invalid,
+  leave,
+  backLabel,
 }: {
   data: MobileCharactersResponse;
+  drill: CharacterDrill | null;
+  invalid: boolean;
+  leave: () => void;
+  backLabel: string;
   level?: string;
   lesson?: string;
 }) {
   const { getToken, userId } = useMandarioAuth();
   const client = useQueryClient();
+  const router = useRouter();
   const browseOffset = useRef(0);
   const scroll = useRef<ScrollView>(null);
   const linked = data.catalogue.flatMap((c) => c.lessons).find((l) => l.slug === lesson);
-  const [level, setLevel] = useState<1 | 2>((linked?.level ?? Number(initial)) === 2 ? 2 : 1);
+  const levelOrder = data.syllabusOrder ?? data.levelOrder;
+  const availableLevels = Object.keys(levelOrder).map(Number);
+  const [level, setLevel] = useState(linked?.level ?? (availableLevels.includes(Number(initial)) ? Number(initial) : 1));
   const [scope, setScope] = useState(linked?.slug ?? "");
   const [search, setSearch] = useState("");
-  const [session, setSession] = useState<Entry[]>([]);
+  const [strokeFilter, setStrokeFilter] = useState("");
+  const [radicalFilter, setRadicalFilter] = useState("");
+  const [sort, setSort] = useState("");
+  const [audioError, setAudioError] = useState(false);
+  const pronunciation = useMandarioAudio();
+  const { width, fontScale } = useWindowDimensions();
+  const [cardLimit, setCardLimit] = useState(48);
+  const byId = useMemo(() => new Map(data.catalogue.map(c => [c.id, c])), [data.catalogue]);
+  const [session, setSession] = useState<Entry[]>(() =>
+    drill?.prompts.map(prompt => ({...byId.get(prompt.id)!, ...prompt})) ?? []);
+  const startingMode = drill?.mode === "memory" ? "write" : drill?.mode;
   const [results, setResults] = useState<Outcome[]>([]);
   const [index, setIndex] = useState(0);
-  const [mode, setMode] = useState<Mode>("watch");
+  const [mode, setMode] = useState<Mode>(startingMode ?? "watch");
   const [drawing, setDrawing] = useState(false);
   const [paper, setPaper] = useState(false);
 
@@ -277,17 +415,21 @@ function Lab({
       ).progress,
   });
   const saved = progress.data ?? {};
-  const byId = new Map(data.catalogue.map((c) => [c.id, c]));
-  const entries = data.levelOrder[level].map((id) => byId.get(id)).filter((c) => c !== undefined);
-  const lessons = [
-    ...new Map(
-      entries.flatMap((c) => c.lessons.filter((l) => l.level === level).map((l) => [l.slug, l] as const)),
-    ).values(),
-  ].sort((a, b) => a.number - b.number);
-  const scoped = entries.filter((c) => !scope || c.lessons.some((l) => l.slug === scope && l.level === level));
-  const visible = scoped.filter((c) =>
-    normalize(c.hanzi + " " + c.pinyin + " " + c.meaning).includes(normalize(search)),
-  );
+  const entries = useMemo(() => (levelOrder[level] ?? []).flatMap(id => {
+    const entry = byId.get(id);
+    return entry ? [entry] : [];
+  }), [byId, levelOrder, level]);
+  const lessons = useMemo(() => [...new Map(
+    data.catalogue.flatMap(c => c.lessons.filter(l => l.level === level).map(l => [l.slug, l] as const)),
+  ).values()].sort((a, b) => a.number - b.number), [data.catalogue, level]);
+  const scoped = useMemo(() => scope ? data.catalogue.flatMap(c => {
+    if (!c.lessons.some(l => l.slug === scope && l.level === level)) return [];
+    return [{ ...c, ...c.lessonSenses?.[scope] }];
+  }) : entries, [data.catalogue, entries, level, scope]);
+  const strokeCounts = [...new Set(scoped.map(c => c.strokeCount))].sort((a, b) => a - b);
+  const radicals = [...new Set(scoped.flatMap(c => c.radical ? [c.radical] : []))].sort();
+  const visible = searchCharacterLab(scoped, search, strokeFilter, radicalFilter, sort === "strokes");
+  const displayedCount = Math.min(visible.length, cardLimit);
   const fresh = scoped.filter((c) => !saved[c.id]);
   const practised = scoped
     .filter((c) => saved[c.id])
@@ -295,6 +437,9 @@ function Lab({
   const due = practised.filter((c) => saved[c.id].nextReviewAt <= now);
   const plan = [...due.slice(0, fresh.length ? 4 : 5), ...fresh, ...practised.slice(due.length)].slice(0, 5);
   const current = session[index];
+  const boardAudio = mode !== "write" && current ? practiceRecording(current, drill) : undefined;
+  const boardRadical = mode !== "write" ? verifiedRadical(current?.radical) : undefined;
+  const radicalCaption = boardRadical ? <Text style={s.boardRadical}>Radical <Text style={s.boardGlyph}>{boardRadical}</Text></Text> : null;
   const result = results[index];
   const retries = session.filter((_, i) => results[i] === "missed" || results[i] === "assisted");
   const guide = useQuery({
@@ -390,12 +535,19 @@ function Lab({
   }, [userId, prefix, replay, loading, recheck, data.catalogue]);
   const locked = save.isPending || save.isError;
   const notReady = loading || recovering || readFailed || locked;
+  const awaitingProgress = !!drill && !result && notReady;
+  function stopPracticeAudio() {
+    pronunciation.stop();
+    setAudioError(false);
+  }
+
   function open(cards: Entry[], position = 0) {
+    stopPracticeAudio();
     if (position === 0) setResults([]);
     setSession(cards);
     setIndex(position);
     completed.current = false;
-    setMode(cards[position] && saved[cards[position].id] ? "write" : "watch");
+    setMode(startingMode ?? (cards[position] && saved[cards[position].id] ? "write" : "watch"));
     setPaper(false);
     setDrawing(false);
     save.reset();
@@ -413,6 +565,7 @@ function Lab({
   }
   const change = (next: Mode) => {
     if (!result && mode !== next) {
+      stopPracticeAudio();
       setMode(next);
       setPaper(false);
       setDrawing(false);
@@ -421,7 +574,8 @@ function Lab({
   const written = results.filter((r) => r === "unaided").length;
   return (
     <>
-      <LabHeader back={session.length ? () => open([]) : undefined} locked={!!session.length && locked} />
+      <LabHeader back={session.length && !drill ? () => open([]) : leave}
+        label={session.length && !drill ? "Character Lab" : backLabel} locked={!!session.length && !awaitingProgress && locked} />
       <ScrollView
         ref={scroll}
         key={session.length ? "practice" : "browse"}
@@ -442,9 +596,12 @@ function Lab({
       >
         {!session.length && <Text style={s.kicker}>━━ MANDARIO · WRITING PRACTICE</Text>}
         <Text accessibilityRole="header" style={[s.title, { fontSize: session.length ? 30 : 42 }]}>
-          Character Lab
+          {drill?.title ?? "Character Lab"}
         </Text>
-        {!session.length ? (
+        {invalid && <Text accessibilityLiveRegion="polite" style={s.body}>
+          This drill is unavailable. Choose a character below or reopen the lesson for a fresh link.
+        </Text>}
+        {(!session.length || awaitingProgress) && (
           <>
             {readFailed && <>
               <Text accessibilityLiveRegion="polite" style={s.body}>Couldn’t read saved practice on this device.</Text>
@@ -455,7 +612,15 @@ function Lab({
               <Text accessibilityLiveRegion="polite" style={s.body}>Your previous writing result is still on this device.</Text>
               <Button label="Retry saving" press={() => replay(save.variables, { onSuccess: () => setRecheck(n => n + 1) })} />
             </>}
+          </>
+        )}
+        {awaitingProgress ? (
+          loading || recovering ? <ScreenSkeleton variant="grid" label="Preparing your writing drill" /> : null
+        ) : !session.length ? (
+          <>
             <Text style={s.body}>Watch the stroke order, trace the shape, then write it without looking.</Text>
+            <LabGuideLink />
+            <WorksheetTool href={worksheetHref()} label="Make a handwriting worksheet" />
             <Image
               source={{ uri: assetUrl("/images/mandario/revision/writing-characters.webp") }}
               contentFit="cover"
@@ -507,64 +672,78 @@ function Lab({
                 </View>
               </View>
             </>}
-            <Text style={s.kicker}>
-              HSK {level} · {lessons.length} LESSONS
-            </Text>
             <Text style={s.title}>Browse characters</Text>
-            <Text style={s.body}>See each character in a phrase. Choose a card to practise writing it.</Text>
+            <Text style={s.body}>Find a character and choose a card to practise writing it.</Text>
+            <Pressable accessibilityRole="link" style={s.toolLink} onPress={() => router.push("/learn/characters/tones")}>
+              <Text style={s.back}>Tone contrast</Text>
+            </Pressable>
             <View style={s.rule} />
             <Select
               label="HSK level"
               value={String(level)}
-              options={[
-                ["1", "HSK 1"],
-                ["2", "HSK 2"],
-              ]}
+              options={availableLevels.map(level => [String(level), `HSK ${level}`])}
               choose={(v) => {
                 if (+v !== level) {
-                  setLevel(v === "2" ? 2 : 1);
+                  setLevel(Number(v));
                   setScope("");
+                  setStrokeFilter("");
+                  setRadicalFilter("");
+                  setCardLimit(48);
                 }
               }}
             />
-            <Select
+            {lessons.length > 0 && <Select
               label="Lesson"
               value={scope}
               options={[
-                ["", "All HSK " + level + " lessons"],
+                ["", "All HSK " + level + " characters"],
                 ...lessons.map((l) => [l.slug, l.number + ". " + l.title] as [string, string]),
               ]}
-              choose={setScope}
+              choose={value => { setScope(value); setStrokeFilter(""); setRadicalFilter(""); setCardLimit(48); }}
+            />}
+            <Select
+              label="Stroke count"
+              value={strokeFilter}
+              options={[["", "Any stroke count"], ...strokeCounts.map(count =>
+                [String(count), `${count} ${count === 1 ? "stroke" : "strokes"}`] as [string, string])]}
+              choose={value => { setStrokeFilter(value); setCardLimit(48); }}
+            />
+            <Select label="Radical" value={radicalFilter}
+              options={[["", "All radicals"], ...radicals.map(radical => [radical, radical] as [string, string])]}
+              choose={value => { setRadicalFilter(value); setCardLimit(48); }}
+            />
+            <Select label="Sort" value={sort} options={[["", "HSK order"], ["strokes", "Fewest strokes"]]}
+              choose={value => { setSort(value); setCardLimit(48); }}
             />
             <Text style={s.bold}>Search characters</Text>
             <TextInput
               style={[s.field, s.text]}
               value={search}
-              onChangeText={setSearch}
+              onChangeText={value => { setSearch(value); setCardLimit(48); }}
               accessibilityLabel="Search characters"
               placeholderTextColor="#635f54"
               placeholder="Hanzi, pinyin, or meaning"
             />
             <Text style={[s.small, s.field]}>
-              Showing {visible.length}
-              {search.trim() && " of " + scoped.length} characters{" "}
+              Showing {displayedCount}
+              {displayedCount !== scoped.length && " of " + scoped.length} characters{" "}
               {scope
                 ? "in " + lessons.find((l) => l.slug === scope)?.title
-                : "across all HSK " + level + " lessons"}
+                : "in HSK " + level}
               .
             </Text>
+            {audioError && <Text style={s.body} accessibilityLiveRegion="polite">
+              Mandarin audio is unavailable. Check the speech voices on your device and try again.
+            </Text>}
             <View style={s.tiles}>
-              {visible.map((c) => {
-                const example = data.examples?.[level]?.[c.hanzi];
+              {visible.slice(0, cardLimit).map((c) => {
+                const sense = c.lessonSenses?.[scope];
+                const example = sense?.cardExample ?? data.examples?.[level]?.[c.hanzi] ?? c.vocabularyExample;
+                const label = loading || progress.isError || !saved[c.id]
+                  ? "Practise"
+                  : saved[c.id].nextReviewAt <= now ? "Due for review" : "Practised";
                 return (
-                  <Pressable
-                    key={c.id}
-                    accessibilityRole="button"
-                    accessibilityLabel={`Practise ${c.hanzi} ${c.pinyin} ${c.meaning}`}
-                    disabled={notReady}
-                    style={s.tile}
-                    onPress={() => open([c])}
-                  >
+                  <View key={c.id} style={[s.tile, (width < 360 || fontScale > 1.2) && s.fullTile]}>
                     <View style={s.row}>
                       <View style={s.glyph}>
                         <View style={s.horizontal} />
@@ -578,33 +757,46 @@ function Lab({
                     </View>
                     {example && (
                       <View style={s.example}>
-                        {example.supplemental && <Text style={s.small}>Extra example</Text>}
-                        <Text style={{ fontSize: 18, color: ink }}>{example.hanzi}</Text>
-                        <Text style={s.small}>{example.pinyin}</Text>
+                        <View style={s.exampleReading}>
+                          <Text style={{ fontSize: 18, color: ink }}>{example.hanzi}</Text>
+                          <Text style={s.small}>{example.pinyin}</Text>
+                        </View>
                         <Text style={s.text}>{example.meaning}</Text>
                       </View>
                     )}
-                    <View style={[s.row, { marginTop: "auto", justifyContent: "space-between" }]}>
-                      <Text style={s.link}>
-                        {loading || progress.isError
-                          ? "Practise"
-                          : !saved[c.id]
-                            ? "New"
-                            : saved[c.id].nextReviewAt <= now
-                              ? "Due for review"
-                              : "Practised"}
-                      </Text>
-                      <Text style={s.link}>→</Text>
+                    <Text style={s.small}>
+                      {c.radical ? `Radical: ${c.radical} · ` : ""}{c.strokeCount} {c.strokeCount === 1 ? "stroke" : "strokes"}
+                    </Text>
+                    <View style={s.cardActions}>
+                      <Pressable accessibilityRole="button" accessibilityLabel={`Hear ${c.hanzi} in Mandarin`}
+                        style={s.audioAction} onPress={() => {
+                          setAudioError(false);
+                          void pronunciation.play({ url: characterRecording(c.hanzi, c.pinyin), text: c.hanzi, onError: () => setAudioError(true) });
+                        }}>
+                        <Volume2 size={18} color={green} />
+                      </Pressable>
+                      <Pressable accessibilityRole="button" accessibilityLabel={`${label} ${c.hanzi}, ${c.pinyin}, ${c.meaning}`}
+                        disabled={notReady} style={[s.practiceAction, notReady && s.practiceActionDisabled]} onPress={() => open([c])}>
+                        <Text style={[s.link, s.practiceLabel]}>{label} {c.hanzi}</Text>
+                        <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+                          <ArrowRight color={PAPER_THEME.cardSolid} size={14} />
+                        </View>
+                      </Pressable>
                     </View>
-                  </Pressable>
+                  </View>
                 );
               })}
             </View>
+            {visible.length === 0 && <Text style={s.body}>No matches. Try a different search or filter.</Text>}
+            {visible.length > cardLimit && <Button label="Show more characters" press={() => setCardLimit(limit => limit + 48)} />}
           </>
         ) : current ? (
           <>
             <View style={s.rule} />
-            <View style={[s.row, { justifyContent: "flex-end" }]}>
+            <View style={[s.row, { justifyContent: "flex-end", flexWrap: "wrap" }]}>
+              {drill ? <DrillTools drill={drill} mode={mode} />
+                : mode !== "write" && <WorksheetTool href={worksheetHref({characters:current.hanzi})} label="Print worksheet" />}
+              {!drill && mode === "watch" && <GifTool characters={current.hanzi} />}
               <Text style={s.bold}>
                 {index + 1} of {session.length}
               </Text>
@@ -623,7 +815,7 @@ function Lab({
                 CHARACTER {index + 1} · {current.strokeCount} STROKES
               </Text>
               <Text style={s.title}>{modes[mode]}</Text>
-              <View style={s.tabs}>
+              <View style={[s.tabs, width / fontScale < 280 && { flexDirection: "column" }]}>
                 {(Object.keys(modes) as Mode[]).map((m) => (
                   <Pressable
                     key={m}
@@ -637,14 +829,24 @@ function Lab({
                   </Pressable>
                 ))}
               </View>
-              <View style={s.row}>
+              <View style={[s.row, {flexWrap:"wrap"}]}>
                 {mode !== "write" && <Text style={{ fontSize: 30, color: ink }}>{current.hanzi}</Text>}
                 <Text style={[s.bold, { fontSize: 18, flexShrink: 1 }]}>{current.meaning}</Text>
-                <Text style={s.green}>{current.pinyin}</Text>
+                {mode === "write" && <Text style={s.green}>{current.pinyin}</Text>}
               </View>
               <Text style={s.body}>{instructions[mode]}</Text>
+              {mode !== "write" && <SyllableBreakdown pinyin={current.pinyin} />}
+              {mode !== "write" && <CharacterScriptComparison key={current.id} character={current} word={drill?.word} onOpen={stopPracticeAudio} />}
             </View>
             <View style={s.panel} pointerEvents={result ? "none" : "auto"}>
+              {mode !== "write" && <BoardReading pinyin={current.pinyin} recording={boardAudio}
+                playing={pronunciation.isPlaying} error={audioError}
+                onPress={() => {
+                  if (!boardAudio) return;
+                  if (pronunciation.isPlaying) return stopPracticeAudio();
+                  setAudioError(false);
+                  void pronunciation.play({url: boardAudio.url, text: "", onError: () => setAudioError(true)});
+                }} />}
               {paper || guide.isError ? (
                 <>
                   <Text style={s.body}>
@@ -654,6 +856,7 @@ function Lab({
                   </Text>
                   <StrokeCanvas
                     key={"free" + current.id + mode}
+                    caption={radicalCaption}
                     reference={current.hanzi}
                     mode={mode}
                     onDrawing={setDrawing}
@@ -665,6 +868,7 @@ function Lab({
               ) : guide.data ? (
                 <StrokeCanvas
                   key={current.id + mode}
+                  caption={radicalCaption}
                   data={guide.data}
                   mode={mode}
                   onDrawing={setDrawing}
@@ -742,7 +946,7 @@ function Lab({
             {retries.length > 0 && (
               <Button label="Retry missed or assisted characters" press={() => open(retries)} />
             )}
-            <Button label="Back to Character Lab" press={() => open([])} />
+            {drill ? <Button label="Back to lesson" press={leave} /> : <Button label="Back to Character Lab" press={() => open([])} />}
           </View>
         )}
         <Pressable
@@ -823,7 +1027,7 @@ const s = StyleSheet.create({
     paddingHorizontal: 16,
   },
   field: { backgroundColor: white, borderRadius: 8, borderWidth: 1, borderColor: "#bfb5a4", padding: 12 },
-  tiles: { flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", rowGap: 10 },
+  tiles: { alignItems: "stretch", flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", rowGap: 10 },
   tile: {
     width: "48.8%",
     gap: 10,
@@ -832,6 +1036,33 @@ const s = StyleSheet.create({
     borderRadius: 12,
     borderColor: border,
     borderWidth: 1,
+  },
+  fullTile: { width: "100%" },
+  exampleReading: { flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", columnGap: 6 },
+  cardActions: { marginTop: "auto", flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center" },
+  audioAction: { width: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
+  boardReading: {flexDirection: "row", flexWrap:"wrap", alignItems: "center", justifyContent: "center", gap: 8},
+  boardPinyin: {fontSize: 19, fontFamily: FONTS.outfitSemiBold, color: green, flexShrink: 1, textAlign: "center"},
+  boardNotice: {textAlign: "center"},
+  boardRadical: {textAlign: "center", fontSize: 13, color: ink},
+  boardGlyph: {fontSize: 19, fontWeight: "600", color: green},
+  practiceLabel: { color: PAPER_THEME.cardSolid, flexShrink: 1, textAlign: "center" },
+  practiceAction: { minHeight: 44, flexDirection: "row", alignItems: "center", gap: 6, justifyContent: "center", flexShrink: 1, backgroundColor: PAPER_THEME.vermilion[700], borderRadius: 9, paddingVertical: 10, paddingHorizontal: 12 },
+  practiceActionDisabled: { opacity: 0.55 },
+  toolLink: { minHeight: HEADER_TARGET, justifyContent: "center", alignSelf: "flex-start", maxWidth: "100%" },
+  guideLink: { flexDirection: "row", alignItems: "center", gap: 8, minHeight: HEADER_TARGET, alignSelf: "flex-start" },
+  worksheetLink: {
+    minHeight: HEADER_TARGET,
+    maxWidth: "100%",
+    borderWidth: 1,
+    borderColor: green,
+    borderRadius: 10,
+    backgroundColor: white,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+    paddingHorizontal: 13,
+    paddingVertical: 9,
   },
   glyph: {
     height: 46,
@@ -857,3 +1088,22 @@ const s = StyleSheet.create({
   },
   tab: { flex: 1, alignItems: "center", justifyContent: "center", minHeight: 44, borderRadius: 9 },
 });
+
+function BoardReading({pinyin, recording, playing, error, onPress}: {
+  pinyin: string; recording?: PracticeRecording; playing: boolean; error: boolean; onPress: () => void;
+}) {
+  const showPinyin = useCharacterPinyin();
+  if (!showPinyin && !recording) return null;
+  return <View>
+    <View style={s.boardReading}>
+      {showPinyin && <Text style={s.boardPinyin}>{pinyin}</Text>}
+      {recording && <Pressable accessibilityRole="button"
+        accessibilityLabel={(playing ? "Stop " : "Hear ") + recording.text + " in Mandarin"}
+        style={({pressed}) => [s.audioAction, pressed && {opacity: .65}]} onPress={onPress}>
+        {playing ? <Square size={15} color={green} fill={green} /> : <Volume2 size={18} color={green} />}
+      </Pressable>}
+      {recording?.word && <Text style={s.small}>In {recording.text}</Text>}
+    </View>
+    {error && <Text accessibilityLiveRegion="polite" style={[s.small,s.boardNotice]}>Couldn’t play the recording. Try again.</Text>}
+  </View>;
+}

@@ -33,7 +33,7 @@ test("the twelfth authored HSK 1 lesson links to its own writing set and all les
     let menu: { value: string; options: Array<{ value: string; label: string }> } | undefined;
     const rendered: string[] = [];
     const exp = await esmock.strict(path.resolve("components/character-lab/CharacterLabExperience.tsx"), {
-      [path.resolve("components/ui/SelectField.tsx")]: { SelectField: (props: NonNullable<typeof menu>) => { menu = props; return null; } },
+      [path.resolve("components/ui/SelectField.tsx")]: { SelectField: (props: NonNullable<typeof menu>) => { if ((props as { name?: string }).name === "lesson") menu = props; return null; } },
       [path.resolve("components/character-lab/CharacterPracticePad.tsx")]: { CharacterPracticePad: () => null },
       [path.resolve("components/character-lab/CharacterBrowseCard.tsx")]: {
         CharacterBrowseCard: ({ character }: { character: CharacterLabEntry }) => { rendered.push(character.hanzi); return null; },
@@ -46,6 +46,7 @@ test("the twelfth authored HSK 1 lesson links to its own writing set and all les
       [path.resolve("lib/clerk-user-sync.ts")]: { syncCurrentClerkUser: () => { throw Error("Unexpected database use"); } },
       [path.resolve("components/character-lab/CharacterLabExperience.tsx")]: { CharacterLabExperience: exp.CharacterLabExperience },
       [path.resolve("components/character-lab/character-lab.css")]: {},
+      [path.resolve("components/character-lab/character-script-comparison.css")]: {},
     });
     async function open(scope?: string) {
       rendered.length = 0;
@@ -62,9 +63,9 @@ test("the twelfth authored HSK 1 lesson links to its own writing set and all les
     const overview = await open();
     assert.equal(rendered.length, 48);
     assert.equal(menu?.value, "");
-    assert.equal(menu?.options[0]?.label, "All HSK 1 lessons");
+    assert.equal(menu?.options[0]?.label, "All HSK 1 characters");
     assert.equal(menu?.options.length, 13); // All plus each of the twelve authored lessons.
-    assert.match(overview, /48 characters/);
+    assert.match(overview, /48 of 174 characters/);
 
     identity = null;
     const returnTo = `/learn/characters?lesson=${encodeURIComponent(lesson.slug)}`;

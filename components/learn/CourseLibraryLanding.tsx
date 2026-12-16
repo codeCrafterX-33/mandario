@@ -123,9 +123,9 @@ export function CourseLibraryLanding({ tracks, hsk }: {
         <Link href="/learn/characters" prefetch={false} className="lib-listening-banner lib-character-banner">
           <span className="lib-listening-icon" aria-hidden="true"><PenLine size={22} /></span>
           <div className="lib-listening-copy">
-            <span className="lib-listening-eyebrow">HSK 1 &amp; 2 · HANDWRITING</span>
+            <span className="lib-listening-eyebrow">HSK 1–6 · HANDWRITING</span>
             <strong>Character Lab</strong>
-            <p>Watch the stroke order, trace, and write from memory using characters from your HSK 1 and HSK 2 lessons.</p>
+            <p>Watch stroke order, trace characters, and write from memory across HSK 1–6.</p>
           </div>
           <span className="lib-listening-cta">Open Character Lab →</span>
         </Link>

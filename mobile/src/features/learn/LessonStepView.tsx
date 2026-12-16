@@ -2,6 +2,7 @@ import React, { useMemo, useState } from "react";
 import { AppState, Platform, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { segmentDialogueTokens } from "../../../../lib/dialogue-words";
+import { drillParams, type LessonCharacterDrills } from "../../../../lib/character-drill";
 import { renderPatternSentence } from "../../../../lib/lesson-pattern";
 import { splitPinyinTokens } from "../../../../lib/pinyin-typing";
 import { advanceWritingClock, countWrittenHanzi, readWritingDraft, startWritingSession, writingLimits, writingPhase } from "../../../../lib/lesson-writing-session";
@@ -25,6 +26,9 @@ type Props = {
   playback: LessonPlayback;
   writingOwner?: string | null;
   hasCharacterLabSet?: boolean;
+  characterDrills?: LessonCharacterDrills;
+  initialWord?: string;
+  onWordReady?: (offset: number) => void;
   onPass: () => void;
   onToggleSaveWord: (word: {
     hanzi: string;
@@ -55,6 +59,9 @@ export function LessonStepView({
   playback,
   writingOwner,
   hasCharacterLabSet,
+  characterDrills,
+  initialWord,
+  onWordReady,
   onPass,
   onToggleSaveWord,
 }: Props) {
@@ -63,7 +70,8 @@ export function LessonStepView({
   const { start, cancel: stopPrompt } = playback;
   const [sceneIndex, setSceneIndex] = useState(0);
   const [selectedLine, setSelectedLine] = useState(0);
-  const [selectedText, setSelectedText] = useState<string>();
+  const [selectedText, setSelectedText] = useState<string | undefined>(initialWord);
+  const sectionY = React.useRef(0);
   const [englishHints, setEnglishHints] = useState(true);
   const [withColors, setWithColors] = useState(false);
   const [rolePlay, setRolePlay] = useState(false);
@@ -105,6 +113,20 @@ export function LessonStepView({
   }
   useAudioPrompt(onAudioPrompt, prompt);
 
+  function exerciseLink(word?: string) {
+    const exercise = word ? characterDrills?.words[word] : characterDrills?.set;
+    if (!exercise || exercise.activity !== step.id) return null;
+    const label = word ? `Write ${word}` : "Practise this lesson’s characters";
+    return <Pressable accessibilityRole="link" accessibilityLabel={label}
+      style={({pressed}) => [styles.drillLink, pressed && { opacity: 0.7 }]}
+      onPress={() => {
+        stopPrompt();
+        router.push({ pathname: "/learn/characters", params: drillParams(lesson.slug, exercise, word) });
+      }}>
+      <Text style={styles.drillLabel}>{label} →</Text>
+    </Pressable>;
+  }
+
   const playCourseText = (text: string, role: "female" | "male" = "female") => {
     if (step.kind === "words" || step.kind === "grammar" || step.kind === "phrases" || step.kind === "characters") {
       setSelectedText(text);
@@ -118,11 +140,16 @@ export function LessonStepView({
 
   if (step.kind === "words") {
     return (
-      <View style={styles.section}>
+      <View style={styles.section} onLayout={e => { sectionY.current = e.nativeEvent.layout.y; }}>
+        {exerciseLink()}
         {lesson.words.map((word) => {
           const isSaved = savedHanzi.has(word.hanzi);
           return (
-            <View key={word.hanzi} style={styles.card}>
+            <View key={word.hanzi} style={styles.card}
+              onLayout={initialWord !== word.hanzi ? undefined : event => {
+                const y = event.nativeEvent.layout.y;
+                requestAnimationFrame(() => onWordReady?.(sectionY.current + y));
+              }}>
               <View style={styles.rowBetween}>
                 <View style={{ flex: 1 }}>
                   <Text style={styles.hanziLg}>{word.hanzi}</Text>
@@ -182,6 +209,7 @@ export function LessonStepView({
                   <Text style={styles.muted}>{word.example.en}</Text>
                 </Pressable>
               ) : null}
+              {exerciseLink(word.hanzi)}
             </View>
           );
         })}
@@ -326,6 +354,7 @@ export function LessonStepView({
   if (step.kind === "characters" && lesson.characters) {
     return (
       <View style={styles.section}>
+        {exerciseLink()}
         {lesson.characters.map((ch) => (
           <View key={ch.hanzi} style={styles.card}>
             <View style={styles.rowBetween}>
@@ -334,7 +363,7 @@ export function LessonStepView({
                 <Text style={styles.hanziLg}>{ch.hanzi}</Text>
                 <Volume2 size={18} color="#175a67" />
               </Pressable>
-              {hasCharacterLabSet !== false && (lesson.trackId === "hsk-1" || lesson.trackId === "hsk-2") && <Pressable
+              {!characterDrills?.set && lesson.trackId?.startsWith("hsk-") && (hasCharacterLabSet ?? (lesson.trackId === "hsk-1" || lesson.trackId === "hsk-2")) && <Pressable
                 style={styles.togglePill}
                 accessibilityRole="button"
                 onPress={() => router.push({ pathname: "/learn/characters", params: { level: lesson.trackId!.slice(-1), lesson: lesson.slug } })}
@@ -581,6 +610,8 @@ export function LessonStepView({
 
 const baseStyles = StyleSheet.create({
   section: { gap: SPACING.md },
+  drillLink: { alignSelf: "flex-start", minHeight: 48, justifyContent: "center", maxWidth: "100%" },
+  drillLabel: { fontFamily: FONTS.outfitSemiBold, color: PAPER_THEME.jade[700], fontSize: 16, textDecorationLine: "underline" },
   card: {
     backgroundColor: PAPER_THEME.cardSolid,
     borderRadius: RADII.lg,

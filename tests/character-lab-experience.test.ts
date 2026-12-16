@@ -119,7 +119,7 @@ test("level and lesson filters scope sessions, preserve search and share only th
     const pad = (tree: React.ReactNode) => walk(tree).find(node => node.type === Pad)?.props;
     render(); // read account-scoped storage
     const count = () => textOf(walk(render()).find(node => node.props.className === "character-lab-count"));
-    assert.equal(count(), "Showing 2 characters across all HSK 1 lessons.");
+    assert.equal(count(), "Showing 2 characters in HSK 1.");
     const getFilter = (name: string) => walk(render()).find(node => node.type === LessonFilter && node.props.name === name);
     const filter = getFilter("lesson");
     assert.ok(filter?.props.onValueChange);
@@ -131,7 +131,7 @@ test("level and lesson filters scope sessions, preserve search and share only th
     assert.equal(count(), `Showing 0 of 1 character in ${lesson.title}.`);
     assert.equal(walk(render()).filter(node => node.type === BrowseCard).length, 0);
     search.props.onChange({ target: { value: selected.hanzi } });
-    assert.equal(count(), `Showing 1 of 1 character in ${lesson.title}.`);
+    assert.equal(count(), `Showing 1 character in ${lesson.title}.`);
     const cards = walk(render()).filter(node => node.type === BrowseCard);
     assert.equal(cards.length, 1);
     assert.equal(cards[0].props.character?.meaning, "published meaning");
@@ -159,7 +159,7 @@ test("level and lesson filters scope sessions, preserve search and share only th
     levelFilter.props.onValueChange("2");
     assert.equal(getFilter("lesson")?.props.value, "", "a lesson from HSK 1 must not remain selected");
     assert.ok(getFilter("lesson")?.props.options?.every(option => !option.value || option.value.startsWith("hsk2-")));
-    assert.equal(count(), "Showing 1 of 2 characters across all HSK 2 lessons.", "preserve the search, not the old lesson");
+    assert.equal(count(), "Showing 1 of 2 characters in HSK 2.", "preserve the search, not the old lesson");
     const sharedCard = walk(render()).find(node => node.type === BrowseCard);
     assert.equal(sharedCard?.props.character?.cardExample?.hanzi, characterLabHsk2CardExamples[selected.hanzi].hanzi, "shared cards must take their example from the selected level");
     assert.ok(sharedCard?.props.onPractise);

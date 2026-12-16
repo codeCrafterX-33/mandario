@@ -1,0 +1,72 @@
+/* A separate, read-only guide keeps the original writing surface intact. */
+.script-compare {
+  margin: auto;
+  width: min(29rem, calc(100% - 20px));
+  max-height: calc(100dvh - 2rem);
+  padding: 0 min(4vw, 1rem) 1rem;
+  color: var(--cl-ink);
+  background: var(--cl-sheet);
+  border: 1px solid var(--cl-rule);
+  border-radius: .85rem;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+.script-compare::backdrop { background: rgb(24 24 27 / 55%); }
+.script-compare header, .script-compare li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.script-compare header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--cl-sheet);
+  padding-block: .4rem;
+}
+.script-compare h3 { font: 500 clamp(1.125rem, 7.5vw, 1.85rem)/1.1 var(--cl-title); }
+.script-compare header button { min-width: 2.75rem; }
+.script-compare__forms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.script-compare__forms button {
+  flex: 1 1 7rem;
+  padding: .55rem;
+  border: 2px solid var(--cl-rule);
+  border-radius: .65rem;
+  color: var(--cl-muted);
+  font-size: .875rem;
+}
+.script-compare__forms button[aria-pressed="true"] {
+  background: var(--cl-paper);
+  border-color: var(--cl-jade);
+  color: var(--cl-jade);
+  font-weight: 650;
+}
+.script-compare__forms strong {
+  display: block;
+  color: var(--cl-ink);
+  font: 500 2.5rem/1.3 var(--cl-hanzi);
+}
+.script-compare > p { color: var(--cl-muted); margin-block: .5rem; }
+.script-compare ul { container-type: inline-size; margin-block: .5rem; list-style: none; padding: 0; }
+.script-compare li { padding-block: .4rem; }
+.script-compare li + li { border-top: 1px solid var(--cl-rule); }
+.script-compare li div { min-width: 0; }
+.script-compare li strong { font: 500 1.25rem/1.4 var(--cl-hanzi); }
+.script-compare li span { color: var(--cl-muted); display: block; font-size: .9rem; }
+.script-compare li span[lang] { color: var(--cl-jade); display: inline-block; margin-inline-start: .55rem; }
+.script-compare .char-pad__grid { width: 100%; aspect-ratio: 1; max-width: 13rem; }
+.script-compare .character-lab-audio { min-width: 2.75rem; min-height: 2.75rem; }
+@container (max-width: 18rem) {
+  .script-compare li span[lang] { display: block; margin-inline-start: 0; }
+}
+@media (forced-colors: active) {
+  .script-compare__forms button[aria-pressed="true"] { outline: 2px solid Highlight; outline-offset: -5px; }
+}
+@media (hover: hover) {
+  .script-compare__forms button:hover { border-color: var(--cl-jade); }
+}

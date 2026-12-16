@@ -14,3 +14,17 @@ Public License; there is no warranty. See the accompanying full license:
 Hanzi Writer Data: https://github.com/chanind/hanzi-writer-data
 Make Me a Hanzi: https://github.com/skishore/makemeahanzi
 Source release: https://registry.npmjs.org/hanzi-writer-data/-/hanzi-writer-data-2.0.1.tgz
+
+Character coverage is derived from the 2012 Hanban HSK 1–6 vocabulary
+transcribed by HSK东西 (https://hskhsk.com/word-lists). Each character is
+assigned to the earliest level whose vocabulary contains it.
+
+Additional Mandarin readings and character glosses are from Unicode Unihan
+17.0.0 (https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip).
+See /character-lab/strokes/UNICODE-LICENSE.txt for the Unicode Data Files license.
+
+Radical assignments are from Unicode Unihan 17.0.0. Example headwords,
+readings and short English glosses include adaptations of CC-CEDICT,
+published by MDBG and licensed under CC BY-SA 4.0.
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+https://creativecommons.org/licenses/by-sa/4.0/

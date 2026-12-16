@@ -8,6 +8,10 @@ import * as query from "@tanstack/react-query";
 import ts from "typescript";
 import * as theme from "../src/theme/tokens.ts";
 import * as tabClearance from "../src/components/tabClearance.ts";
+import * as characterLabSearch from "../../lib/character-lab-search.ts";
+import * as characterDrill from "../../lib/character-drill.ts";
+import * as characterGuide from "../../lib/character-lab-guide.ts";
+import * as worksheetInput from "../../lib/worksheet-input.ts";
 import * as pinyinTyping from "../../lib/pinyin-typing.ts";
 import * as carousel from "../../lib/vocabulary-carousel.ts";
 import * as quizBookletOrder from "../../lib/quiz-booklet-order.ts";
@@ -46,6 +50,7 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     });
     return kind === "text" ? null : props.children;
   };
+  const Canvas = native("canvas");
   const getToken = async () => "session-test";
   const audio = { play: input => plays.push(input), stop() {}, isPlaying: false, togglePause: () => false, changeRate() {} };
   // Capture the real screen's gesture configuration and worklet callbacks.
@@ -57,11 +62,13 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     }
     return handler;
   };
-  const icons = { Eye:()=>null, EyeOff:()=>null, LockKeyhole:()=>null, UserRound:()=>null, X:()=>null, Search:()=>null, Check:()=>null, ChevronDown:()=>null, Pause:()=>null, Play:()=>null, Volume2:()=>null };
+  const icons = { Eye:()=>null, EyeOff:()=>null, LockKeyhole:()=>null, UserRound:()=>null, X:()=>null, Search:()=>null, Check:()=>null, ChevronDown:()=>null, Pause:()=>null, Play:()=>null, Volume2:()=>null, Square:()=>null, Printer:()=>null, Film:()=>null, Download:()=>null, BookOpen:()=>null, ArrowRight:()=>null, ExternalLink:()=>null };
   const modules = {
     "@tanstack/react-query": query,
     "@/components/usePreviousPage": {usePreviousPage: () => ({label:"Home",goBack() {}})},
     "react-native": {
+      ...(route === "learn/characters" || route.startsWith("learn/characters/") ? {Platform:{OS:"ios"}} : {}),
+      ...(["learn/characters/worksheet","learn/characters/gif"].includes(route) ? {Keyboard:{dismiss() {}},findNodeHandle:()=>42,Switch:native("switch")} : {}),
       useWindowDimensions: () => ({width:390,height:844}),
       View: native("view"), ScrollView: native("scroll"), Text: native("text"),
       Pressable: native("button"), TextInput: native("input"), StyleSheet: { create: styles => styles },
@@ -79,7 +86,6 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
       },
     },
     "expo-status-bar": { StatusBar: () => null },
-    "expo-router": { useLocalSearchParams: () => ({}) },
     "@react-navigation/native": { useFocusEffect: callback => React.useEffect(callback, [callback]) },
     "expo-crypto": { randomUUID },
     "expo-image": { Image: native("image") },
@@ -91,6 +97,14 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     "@/auth/withLearningAccess": { withLearningAccess: component => component },
     "lucide-react-native": new Proxy(icons, { get: (target, key) => iconOverrides?.[key] ?? target[key] }),
     "react-native-safe-area-context": { useSafeAreaInsets: () => ({ top: 0, bottom: 0 }) },
+    "../../../lib/character-lab-search": characterLabSearch,
+    "../../../lib/character-drill": characterDrill,
+    "../../../lib/worksheet-input": worksheetInput,
+    "../../../../lib/character-drill": characterDrill,
+    "../../../../lib/worksheet-input": worksheetInput,
+    "../../../lib/character-lab-guide": characterGuide,
+    "../../../../lib/character-lab-guide": characterGuide,
+    "../../../assets/mascot/laoshi-tip.webp": 1,
     "../../../../lib/pinyin-typing": pinyinTyping,
     "../../../../lib/lesson-pattern": lessonPattern,
     "../../../lib/quiz-booklet-order": quizBookletOrder,
@@ -101,13 +115,14 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     "@/components/StudyMenu": {StudyMenu: native("menu")},
     "@/features/learn/RevisionWebReader": { NoteBookReader: props => props.fallback },
     "@/components/StudioHeader": { StudioHeader: () => null },
-    "@/features/characters/StrokeCanvas": { StrokeCanvas: native("canvas") },
+    "@/features/characters/StrokeCanvas": { StrokeCanvas: props => React.createElement(Canvas, props, props.caption) },
     "@/theme/tokens": theme,
     "@/components/tabClearance": tabClearance,
     "@/api/deviceWeb": {},
     "@/api/client": { apiFetch, assetUrl: path => new URL(path, "https://example.test").href },
     "@/audio/useMandarioAudio": { useMandarioAudio: () => audio },
     ...otherOverrides,
+    "expo-router": { useLocalSearchParams: () => ({}), useRouter: () => ({}), ...otherOverrides["expo-router"] },
   };
   modules["@/components/HeaderPainting"] = loadModule("../src/components/HeaderPainting.tsx", {
     ...modules,
@@ -115,8 +130,30 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     "react-native-svg": new Proxy({__esModule:true}, { get: (target, key) => target[key] ?? (() => null) }),
   });
   modules["@/components/ScreenSkeleton"] = loadModule("../src/components/ScreenSkeleton.tsx", modules);
+  if (route === "learn/characters/worksheet" || route === "learn/characters/gif") {
+    Object.assign(icons, {Share2:()=>null, ChevronLeft:()=>null, ChevronRight:()=>null, Plus:()=>null, Minus:()=>null});
+    modules["../../../../lib/worksheet-request"] = loadModule("../../lib/worksheet-request.ts", {
+      "./character-drill": characterDrill, "./worksheet-input": worksheetInput,
+    });
+    modules["@/features/characters/useWorksheetRead"] = loadModule("../src/features/characters/useWorksheetRead.ts", modules);
+  }
+  if (route === "learn/characters") {
+    const audio = loadModule("../../lib/character-audio.ts");
+    modules["../../../lib/character-audio"] = audio;
+    modules["../../../lib/character-board-info"] = loadModule("../../lib/character-board-info.ts", {"./character-audio":audio});
+    modules["../../../../lib/character-script-comparison"] = loadModule("../../lib/character-script-comparison.ts", { "./character-audio": audio });
+    modules["@/features/characters/CharacterScriptComparison"] = loadModule("../src/features/characters/CharacterScriptComparison.tsx", modules);
+  }
   modules["@/features/exam/QuestionPicture"] = loadModule("../src/features/exam/QuestionPicture.tsx", modules);
   modules["@/features/learn/lessonPresentation"] = loadModule("../src/features/learn/lessonPresentation.ts", modules);
+  if (route === "learn/characters") {
+    modules["@react-native-async-storage/async-storage"] = {
+      getItem: async () => null, ...modules["@react-native-async-storage/async-storage"],
+    };
+    modules["../../../../lib/pinyin-syllable"] = loadModule("../../lib/pinyin-syllable.ts");
+    modules["@/features/characters/SyllableBreakdown"] =
+      loadModule("../src/features/characters/SyllableBreakdown.tsx", modules);
+  }
   modules["@/features/learn/LessonAudioDock"] = loadModule("../src/features/learn/LessonAudioDock.tsx", modules);
   if (route === "(tabs)/learn") modules["@/components/StudyPainting"] = { StudyPainting: native("painting") };
   if (route === "(tabs)/vocabulary") {

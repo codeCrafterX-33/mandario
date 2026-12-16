@@ -14,8 +14,8 @@ const labs = [
   },
   {
     label: "Character Lab", href: "/learn/characters", Icon: PenLine,
-    scope: "HSK 1 & 2 · HANDWRITING", title: "Character Lab", cta: "Open Character Lab",
-    description: "Watch the stroke order, trace, and write from memory using characters from your HSK 1 and HSK 2 lessons.",
+    scope: "HSK 1–6 · HANDWRITING", title: "Character Lab", cta: "Open Character Lab",
+    description: "Watch stroke order, trace characters, and write from memory across HSK 1–6.",
     colors: ["#603627", "#492b22", "#2d211c"], stop: "0.58", button: "#9b4327",
   },
 ] as const;
@@ -33,7 +33,7 @@ function PracticeCard({ lab, course, onPress }: { lab: typeof labs[number]; cour
   const description = course && lab.label === "Listening"
     ? "Train your ear with real-world Mandarin conversations, guided line replays, transcript review, and Speaking Studio role-play."
     : course
-    ? "Trace characters from your HSK 1 and HSK 2 lessons, then write them from memory."
+    ? "Trace characters from HSK 1–6, then write them from memory."
     : lab.description;
   const stack = width < 360 || fontScale > 1.2;
   return (
@@ -73,8 +73,8 @@ export function HskListeningBanner() {
 
 export function CourseCharacterBanner({ track }: { track: StudyScope }) {
   const router = useRouter();
-  return <PracticeCard lab={labs[1]} course onPress={() => router.push(track === "hsk-2"
-    ? { pathname: "/learn/characters", params: { level: "2" } } : "/learn/characters")} />;
+  return <PracticeCard lab={labs[1]} course onPress={() => router.push(track.startsWith("hsk-")
+    ? { pathname: "/learn/characters", params: { level: track.slice(-1) } } : "/learn/characters")} />;
 }
 
 export function CourseTools({ track, showPracticeCards = false, belowRoadmap = false }: {
@@ -83,7 +83,7 @@ export function CourseTools({ track, showPracticeCards = false, belowRoadmap = f
   const router = useRouter();
   const destination = (href: Href): Href => {
     if (href === "/learn/quick-review" && track) return { pathname: href, params: { track } };
-    if (href === "/learn/characters" && track === "hsk-2") return { pathname: href, params: { level: "2" } };
+    if (href === "/learn/characters" && track?.startsWith("hsk-")) return { pathname: href, params: { level: track.slice(-1) } };
     return href;
   };
   const shortcuts = belowRoadmap

@@ -63,7 +63,7 @@ test("known characters open from memory; a repeated callback produces a single r
     posts.push(body);
     return {acceptedOperationIds:[body.attempts[0].operationId],progress};
   },progress);
-  await ui.press(/Practise 人/);
+  await ui.press(/Due for review 人/);
   const [canvas] = ui.all("canvas");
   assert.equal(canvas.mode, "write");
   await act(async () => {canvas.onComplete(false);canvas.onComplete(false);});
@@ -96,6 +96,6 @@ test("a lost writing receipt is replayed across remount with the same ID only fo
   const reopened = await lab(t,store,"first",submit);
   assert.deepEqual(posts,[saved,saved]);
   assert.equal(disk.size,0);
-  await reopened.press(/Practise 人/);
+  await reopened.press(/Due for review 人/);
   assert.equal(reopened.all("canvas")[0].mode,"write");
 });

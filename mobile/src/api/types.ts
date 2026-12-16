@@ -1,3 +1,5 @@
+import type { LessonCharacterDrills } from "../../../lib/character-drill";
+
 export type MobileBootstrapResponse = {
   clerkConfigured: boolean;
   databaseConfigured: boolean;
@@ -246,6 +248,7 @@ export type MobileLessonResponse = {
   unitCheckpoint?: { slug: string; unitNumber: number } | null;
   vocabularyDeckReady?: boolean;
   hasCharacterLabSet?: boolean;
+  characterDrills?: LessonCharacterDrills;
   lesson: MobileLesson;
   completedSteps: string[];
   savedWords: Array<{ hanzi: string; pinyin: string; meaning: string }>;
@@ -524,8 +527,10 @@ export type MobileListeningResponse = {
   previewMode: boolean;
 };
 
+type MobileCharacterExample = { hanzi: string; meaning: string; pinyin: string; supplemental?: boolean };
+
 export type MobileCharactersResponse = {
-  examples?: Record<1 | 2, Record<string, { hanzi: string; meaning: string; pinyin: string; supplemental?: boolean }>>;
+  examples?: Partial<Record<number, Record<string, MobileCharacterExample>>>;
   catalogue: Array<{
     id: string;
     hanzi: string;
@@ -533,9 +538,13 @@ export type MobileCharactersResponse = {
     meaning: string;
     strokeDataUrl: string;
     strokeCount: number;
+    radical?: string;
+    vocabularyExample?: MobileCharacterExample;
+    lessonSenses?: Record<string, { pinyin: string; meaning: string; cardExample: MobileCharacterExample | null }>;
     lessons: Array<{ level: number; slug: string; number: number; title: string }>;
   }>;
-  levelOrder: { 1: string[]; 2: string[] };
+  levelOrder: Record<number, string[]>;
+  syllabusOrder?: Record<number, string[]>;
 };
 
 export type MobileStudyNotesResponse = {

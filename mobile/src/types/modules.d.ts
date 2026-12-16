@@ -100,7 +100,9 @@ declare module "expo-image" {
     cachePolicy?: "none" | "disk" | "memory" | "memory-disk";
     testID?: string;
     accessible?: boolean;
-    onLoad?: () => void;
+    ref?: React.Ref<{ startAnimating: () => Promise<void>; stopAnimating: () => Promise<void> }>;
+    autoplay?: boolean;
+    onLoad?: (event: { source: { isAnimated?: boolean } }) => void;
     contentPosition?: { left?: `${number}%`; top?: `${number}%` } | "center" | "top" | "bottom" | "left" | "right";
     contentFit?: "cover" | "contain" | "fill" | "none" | "scale-down";
     accessibilityLabel?: string;

@@ -14,6 +14,10 @@ const papers = new Set([
 // include it in the path. Normalize both before the native router parses them.
 // Only a registered bare paper can be recovered, and only to its overview.
 export function redirectSystemPath({ path }: { path: string; initial: boolean }) {
+  // For the same reason, a cold writing-drill handoff can lose "learn".
+  // Only recover this exact route; the lesson API validates the exercise.
+  const characters = /^(?:mandario:\/\/\/?|\/?)(?:learn\/)?characters\/?(\?[^#]*)$/.exec(path);
+  if (characters && new URLSearchParams(characters[1]).has("drill")) return "/learn/characters" + characters[1];
   const match = /^(?:mandario:\/\/\/?|\/?)(exam\/)?(hsk-[1-6]-[a-z0-9-]+)(\/(?:start|attempt))?\/?([?#].*)?$/.exec(path);
   if (!match || !papers.has(match[2]) || (!match[1] && match[3])) return path;
   return "/exam/" + match[2] + (match[3] ?? "") + (match[4] ?? "");

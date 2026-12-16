@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { courseTracks, type ChineseLesson } from '../lib/chinese-course';
-import { characterLabCatalogue, characterLabCatalogueByLevel } from '../lib/character-lab-corpus';
-import { buildPublishedCourseCatalog } from '../lib/published-course-catalog';
+import { characterLabCatalogue, characterLabLevelOrder } from '../lib/character-lab-corpus';
+import { buildPublishedCourseCatalog, bundledCourseCatalog } from '../lib/published-course-catalog';
 import { characterLabLessonIds, projectPublishedCharacterLab } from '../lib/published-character-lab';
 
 const base = courseTracks['hsk-1'].lessons[0];
@@ -15,8 +15,8 @@ function withGlyph(target = glyph.hanzi): ChineseLesson {
 test('draft-only and imported content cannot modify Character Lab lesson links, order or grades', () => {
   const draft = withGlyph();
   const {catalogue, levelOrder} = projectPublishedCharacterLab([buildPublishedCourseCatalog([makeRow(draft,null)])]);
-  assert.deepEqual(catalogue,characterLabCatalogue);
-  assert.deepEqual(levelOrder[1],characterLabCatalogueByLevel[1].map(e=>e.id));
+  assert.deepEqual(catalogue,projectPublishedCharacterLab([bundledCourseCatalog]).catalogue);
+  assert.deepEqual(levelOrder[1],characterLabLevelOrder[1]);
   assert.deepEqual(characterLabLessonIds(draft,false),[]);
 });
 
@@ -30,9 +30,9 @@ test('a new HSK lesson can attach registered glyphs across levels, never its edi
   assert.equal(linked.strokeCount,glyph.strokeCount);
   assert.equal(catalogue.length,characterLabCatalogue.length);
   assert.deepEqual(characterLabLessonIds(newLesson,true),[glyph.id]);
-  assert.equal(levelOrder[1].at(-1),glyph.id);
+  assert.deepEqual(levelOrder, characterLabLevelOrder);
   assert.equal(catalogue.some(c=>c.hanzi==='龘'),false);
-  assert.deepEqual(characterLabLessonIds({...newLesson,trackId:'hsk-3'},true),[]);
+  assert.deepEqual(characterLabLessonIds({...newLesson,trackId:'hsk-3'},true),[glyph.id]);
 });
 
 test('a republished lesson refreshes its title and removes unsupported old links without removing a glyph or mutating the original', () => {
@@ -63,6 +63,7 @@ test('the learner route and Character Lab resolve the same explicitly published 
       [resolve('lib/clerk-user-sync.ts')]:{syncCurrentClerkUser:async ()=>{throw Error('unexpected account mutation');}},
       [resolve('components/character-lab/CharacterLabExperience.tsx')]:{CharacterLabExperience:()=>null},
       [resolve('components/character-lab/character-lab.css')]:{},
+      [resolve('components/character-lab/character-script-comparison.css')]:{},
     });
     const tree = await lab.default({searchParams:Promise.resolve({lesson:newLesson.slug})});
     const props = tree.props.children[1].props.children.find((item:{props?:{catalogue?:unknown}})=>item?.props?.catalogue)?.props;

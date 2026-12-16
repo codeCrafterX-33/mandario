@@ -1,0 +1,25 @@
+{
+  "package": "hanzi-writer-data",
+  "version": "2.0.1",
+  "tarball": "https://registry.npmjs.org/hanzi-writer-data/-/hanzi-writer-data-2.0.1.tgz",
+  "integrity": "sha512-nbQwM+MaryGoq7pBMIZLCd3lFq03nXuJuwku1+6UbjL58uU+9OULVcMkoNvNuJSoIV7f1bbPRfD4D/LQa5S7qg==",
+  "gitCommit": "ad1a9905cada18d07630acc27d438b070d753ec0",
+  "sha256ByOriginalFilename": {
+    "國.json": "44bda532edf156094aaa540354d907826cdcf32a5011c42b6a665816e14b7dde",
+    "們.json": "7e3488e884ac89b1f35fa57e7e5d94782f38c57ac8a5b0ec9f1c11ffdac98207",
+    "裡.json": "c9ae7c02ca1fd9efd34401173f912846462717c999ca3e587ace9b6cd62c0d87",
+    "書.json": "fd2cd069be927655d223dc69eaeda5b52645d7067306682dfcd5c46539e20150",
+    "買.json": "8bf09a85459ab8b7f0d2ce3dce1d9f0f3b7c8f6ee08943a949c9fddcb0efd173",
+    "會.json": "fc2c7b8718dc4883b54e3a3a491faa05ff7798d3d521c2ffc043fd70ba4f405f",
+    "說.json": "d1e1609e49de2e5e5760d2f8f8ca31eb45cffe515d4a5e9d1ca4ef1dfb3b5a8d",
+    "寫.json": "f618702f56aa817cd1802e46d85ed6215de8e9863f7d5dd50fe8663c9ee8e42f",
+    "電.json": "54d46e18a2f13ae3fbfb071f8e4588cfaae3d4d6b0db7677fe98915324430954",
+    "氣.json": "9ef56c3fa4a73ef597271f92f2d51f33fe054007124553fdc6e93d5263e4a4d1",
+    "車.json": "4aac763ff988798714781a80b8a624c7fd9d206a82707d2d93e8188983df5f83",
+    "開.json": "52c3bd395af7dfd259b7924c5d20de72254e06e57a19ac0096fbbd6dd5686217",
+    "見.json": "43a54a4fbe49fde8bc75aec97670d9ee1ce041697fffb7f65b5b02481fcd8c8c",
+    "問.json": "4e7b13cc3135e205ff2b917bf2c558f58910c3d708391b0e947e1f98d590953a",
+    "沒.json": "434f0dbca19422052146d78858e054e23a50f5c786d8a65e89710a66f5ba41e9",
+    "學.json": "ab2653b570880be03085a81bb599d9ee47b34d75821474c900bb93f7f5afd60a"
+  }
+}

@@ -12,11 +12,16 @@ import {
 } from "@/lib/chinese-tones";
 
 import { Voice, TonePinyin, ToneLegend, RubyText } from "./shared";
+import { CharacterDrillLink } from "../CharacterDrillLink";
+import type { LessonCharacterDrills } from "@/lib/character-drill";
 
-export function WordPocket({ lesson, savedWords, onToggleSavedWord: handleToggleSave }: { lesson: ChineseLesson; savedWords: SavedWordEntry[]; onToggleSavedWord: (word: LessonWord) => void }) {
+export function WordPocket({ lesson, savedWords, characterDrills, initialWord, onToggleSavedWord: handleToggleSave }: {
+  lesson: ChineseLesson; savedWords: SavedWordEntry[]; onToggleSavedWord: (word: LessonWord) => void;
+  characterDrills?: LessonCharacterDrills; initialWord?: string;
+}) {
   const [tab, setTab] = useState<"explore" | "type">("explore");
   const [open, setOpen] = useState<string[]>([]);
-  const [selected, setSelected] = useState(lesson.words[0]?.hanzi ?? "");
+  const [selected, setSelected] = useState(initialWord ?? lesson.words[0]?.hanzi ?? "");
   const allOpen = open.length === lesson.words.length;
 
 
@@ -79,7 +84,7 @@ export function WordPocket({ lesson, savedWords, onToggleSavedWord: handleToggle
               const isOpen = open.includes(word.hanzi);
               const isSaved = savedWords.some((w) => w.hanzi === word.hanzi);
               return (
-                <div key={word.hanzi} className="learn-word-slot">
+                <div key={word.hanzi} id={"word-" + word.hanzi} className="learn-word-slot">
                   <button
                     type="button"
                     className={`learn-word-card ${isOpen ? "learn-word-card-flipped" : ""}`}
@@ -153,6 +158,7 @@ export function WordPocket({ lesson, savedWords, onToggleSavedWord: handleToggle
                     <span aria-hidden="true">{isSaved ? "★" : "☆"}</span>
                     <span>{isSaved ? "Saved" : "Save"}</span>
                   </button>
+                  <CharacterDrillLink slug={lesson.slug} drills={characterDrills} word={word.hanzi} />
                 </div>
               );
             })}

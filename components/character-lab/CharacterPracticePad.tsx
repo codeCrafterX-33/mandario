@@ -2,9 +2,11 @@
 
 import type Writer from "hanzi-writer";
 import type { QuizOptions } from "hanzi-writer";
-import { useEffect, useId, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
+import { useEffect, useId, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 
 import { normalizeStrokes, resultForPad, shouldAutoScore, type LocalStrokeData, type PadMode, type PadResult } from "@/lib/character-practice-pad";
+import { buildXray, inspectXray, type XrayControl, type XraySelection } from "@/lib/character-xray";
+import { StrokeXrayLayer } from "./StrokeXrayLayer";
 
 export type CharacterPracticePadProps = {
   character: { hanzi: string; strokeData?: LocalStrokeData | null; strokeDataUrl?: string; paths?: readonly string[] };
@@ -12,6 +14,7 @@ export type CharacterPracticePadProps = {
   onComplete?: (result: PadResult) => void;
   onAvailabilityChange?: (available: boolean) => void;
   managedFlow?: boolean;
+  caption?: ReactNode;
 };
 
 const SIZE = 280;
@@ -23,7 +26,7 @@ const pointOnPad = (node: Element, clientX: number, clientY: number) => {
 
 /** Writer 3.x attaches anonymous end handlers to document with no teardown API.
  * Scope its input adapter to this SVG and use pointer capture for pen, mouse and touch. */
-function scopedWriter(Base: typeof Writer, signal: AbortSignal) {
+function scopedWriter(Base: typeof Writer, signal: AbortSignal, setDrawing: (active: boolean) => void) {
   return class PadWriter extends Base {
     override _setupListeners() {
       const target = this.target;
@@ -37,6 +40,7 @@ function scopedWriter(Base: typeof Writer, signal: AbortSignal) {
         if (!e.isPrimary || e.button !== 0 || active !== null) return;
         active = e.pointerId;
         svg.setPointerCapture(active);
+        setDrawing(true);
         cb(bound(e));
       }, { signal });
       target.addPointerMoveListener = cb => svg.addEventListener("pointermove", e => {
@@ -46,6 +50,7 @@ function scopedWriter(Base: typeof Writer, signal: AbortSignal) {
         const finish = (e: PointerEvent) => {
           if (e.pointerId !== active) return;
           active = null;
+          setDrawing(false);
           cb();
         };
         svg.addEventListener("pointerup", finish, { signal });
@@ -67,12 +72,13 @@ export function CharacterPracticePad(props: CharacterPracticePadProps) {
   return <PadAttempt key={props.character.hanzi + ":" + props.mode} {...props} />;
 }
 
-function PadAttempt({ character: { hanzi, strokeData, strokeDataUrl }, mode, onComplete, onAvailabilityChange, managedFlow = false }: CharacterPracticePadProps) {
+function PadAttempt({ character: { hanzi, strokeData, strokeDataUrl }, mode, onComplete, onAvailabilityChange, managedFlow = false, caption }: CharacterPracticePadProps) {
   const host = useRef<HTMLDivElement>(null);
   const writer = useRef<Writer | null>(null);
   const beginQuiz = useRef<(() => Promise<void>) | null>(null);
   const callback = useRef({ onComplete, onAvailabilityChange });
   const delivered = useRef(false);
+  const drawing = useRef(false);
   const [ready, setReady] = useState<"loading" | "ready" | "unavailable">("loading");
   const [paper, setPaper] = useState(false);
   const [total, setTotal] = useState(0);
@@ -85,9 +91,13 @@ function PadAttempt({ character: { hanzi, strokeData, strokeDataUrl }, mode, onC
   const [nextStep, setNextStep] = useState(0);
   const [inkVersion, setInkVersion] = useState(0);
   const description = useId();
+  const gridId = useId();
   const free = ready === "unavailable" || paper;
   const usable = ready === "ready" && !paper;
   const watch = mode === "watch";
+  const [xray, setXray] = useState<ReturnType<typeof buildXray>>(null);
+  const [selection, setSelection] = useState<XraySelection | null>(null);
+  const { frame, controls: [guideToggle, ...options], steps } = inspectXray(usable ? xray : null, play, selection);
 
   useEffect(() => { callback.current = { onComplete, onAvailabilityChange }; }, [onComplete, onAvailabilityChange]);
   useEffect(() => { callback.current.onAvailabilityChange?.(usable); }, [usable]);
@@ -102,7 +112,7 @@ function PadAttempt({ character: { hanzi, strokeData, strokeDataUrl }, mode, onC
       const [module, data] = await Promise.all([import("hanzi-writer"), loadStrokes(strokeData, strokeDataUrl, signal)]);
       if (signal.aborted) return;
       if (!data) throw Error("Missing stroke medians");
-      const BoundWriter = scopedWriter(module.default, signal);
+      const BoundWriter = scopedWriter(module.default, signal, active => { drawing.current = active; });
       instance = new BoundWriter(node!, {
         width: SIZE, height: SIZE, padding: 21,
         charDataLoader: () => data, showCharacter: false, showOutline: mode !== "memory",
@@ -119,6 +129,7 @@ function PadAttempt({ character: { hanzi, strokeData, strokeDataUrl }, mode, onC
       await instance.setCharacter(hanzi);
       if (signal.aborted) return;
       setTotal(data.strokes.length);
+      setXray(buildXray(mode, data));
       writer.current = instance;
 
       const options: Partial<QuizOptions> = {
@@ -143,6 +154,7 @@ function PadAttempt({ character: { hanzi, strokeData, strokeDataUrl }, mode, onC
     void setup().catch(() => { if (!signal.aborted) setReady("unavailable"); });
     return () => {
       controller.abort();
+      drawing.current = false;
       writer.current = null;
       beginQuiz.current = null;
       if (instance) {
@@ -203,21 +215,35 @@ function PadAttempt({ character: { hanzi, strokeData, strokeDataUrl }, mode, onC
     : done ? (mode === "trace" ? "Trace complete. Try the character from memory next." : "Character complete.")
     : notice || (watch ? "Watch the whole character or examine one stroke at a time." : "Stroke " + Math.min(correct + 1, total) + " of " + total + (mode === "trace" ? ". Follow the outline." : ". Write from memory."));
 
+  function inspectionButton(control: XrayControl, target?: string) {
+    return <button type="button" key={control.label} aria-pressed={control.pressed} aria-controls={target} disabled={control.disabled}
+      className={control.pressed ? "char-pad__action char-pad__action--primary" : "char-pad__action"}
+      onClick={() => { if (!drawing.current) setSelection(control.next); }}>
+      {target ? <span>Stroke order <span style={{ whiteSpace: "nowrap" }}>X-ray</span></span> : control.label}
+    </button>;
+  }
+
   return <div className="char-pad">
-    <div className="char-pad__grid" role="group" aria-label="Character writing grid" aria-describedby={description}
+    <div id={gridId} className="char-pad__grid" role="group" aria-label={frame ? "Stroke order guide" : "Character writing grid"} aria-describedby={description}
       style={{ aspectRatio: "1", position: "relative", width: "100%" }}>
       <div aria-hidden="true" style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>
         <svg viewBox="0 0 280 280" width="100%" height="100%" fill="none" stroke="currentColor" opacity=".18" strokeDasharray="4 5" aria-hidden="true"><path d="M0 0l280 280M280 0L0 280M0 140h280M140 0v280" /></svg>
       </div>
       <div ref={host} className="char-pad__surface" aria-hidden="true"
-        style={{ position: "absolute", inset: 0, touchAction: watch ? "auto" : "none", display: free ? "none" : undefined }} />
+        style={{ position: "absolute", inset: 0, touchAction: watch ? "auto" : "none", display: free ? "none" : undefined,
+          visibility: frame ? "hidden" : undefined }} />
+      {frame && <StrokeXrayLayer frame={frame} />}
       {free && <FreeGrid key={inkVersion} hanzi={hanzi} showReference={mode !== "memory" || hinted} />}
     </div>
-    <p id={description} className="char-pad__status" role="status">{status}
-      {usable && !watch && !done && hinted ? " Hint used." : ""}
+    {mode !== "memory" && caption}
+    {guideToggle && inspectionButton(guideToggle, gridId)}
+    <p id={description} className="char-pad__status" role="status">{frame?.status ?? status}
+      {!frame && usable && !watch && !done && hinted ? " Hint used." : ""}
     </p>
     <div className="char-pad__controls">
-      {watch && usable && <>
+      {options.map(control => inspectionButton(control))}
+      {steps.length > 0 && <div className="char-pad__controls">{steps.map(control => inspectionButton(control))}</div>}
+      {watch && usable && !frame && <>
         <button type="button" className="char-pad__action" disabled={play === "step"} onClick={togglePlay}>
           {play === "paused" ? "Resume" : play === "playing" ? "Pause" : play === "played" ? "Replay strokes" : "Play strokes"}
         </button>
@@ -225,14 +251,14 @@ function PadAttempt({ character: { hanzi, strokeData, strokeDataUrl }, mode, onC
           {nextStep > 0 && nextStep % total === 0 ? "Repeat first stroke" : "Show stroke " + (nextStep % total + 1)}
         </button>
       </>}
-      {!watch && usable && !done && <button type="button" className="char-pad__action" onClick={hint}>Hint: show next stroke</button>}
+      {!frame && !watch && usable && !done && <button type="button" className="char-pad__action" onClick={hint}>Hint: show next stroke</button>}
       {!watch && free && mode === "memory" && !hinted && <button type="button" className="char-pad__action" onClick={() => setHinted(true)}>Reveal reference</button>}
-      {!watch && (usable || free) && <button type="button" className="char-pad__action" onClick={clear}>{done ? "Write again" : "Clear grid"}</button>}
-      {!managedFlow && ((watch && (usable || free)) || done || free) && <button type="button" className="char-pad__action char-pad__action--primary" onClick={finish}>
+      {!frame && !watch && (usable || free) && <button type="button" className="char-pad__action" onClick={clear}>{done ? "Write again" : "Clear grid"}</button>}
+      {!frame && !managedFlow && ((watch && (usable || free)) || done || free) && <button type="button" className="char-pad__action char-pad__action--primary" onClick={finish}>
         {watch ? "Continue to tracing" : free ? "Continue ungraded" : mode === "trace" ? "Write from memory" : "Continue"}
       </button>}
     </div>
-    {!watch && !free && !done && <button type="button" className="char-pad__aux" onClick={() => { setPaper(true); setNotice(""); }}>Practise on paper instead</button>}
+    {!frame && !watch && !free && !done && <button type="button" className="char-pad__aux" onClick={() => { setPaper(true); setNotice(""); }}>Practise on paper instead</button>}
   </div>;
 }
 

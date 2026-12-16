@@ -22,6 +22,8 @@ import { revisionBookHref } from "@/lib/revision-navigation";
 import { PinyinProvider, RubyText } from "./steps/shared";
 import { PhoneticsLab } from "./steps/PhoneticsLab";
 import { WordPocket } from "./steps/WordPocket";
+import { CharacterDrillLink } from "./CharacterDrillLink";
+import type { LessonCharacterDrills } from "@/lib/character-drill";
 import { GrammarNotes } from "./steps/GrammarNotes";
 import { PatternPlayground } from "./steps/PatternPlayground";
 import { Conversation } from "./steps/Conversation";
@@ -51,6 +53,8 @@ export function LessonStudio({
   initialActivity,
   vocabularyDeckReady = true,
   hasCharacterLabSet = false,
+  characterDrills,
+  initialWord,
   userId,
 }: {
   lesson: ChineseLesson;
@@ -59,6 +63,8 @@ export function LessonStudio({
   initialActivity?: string;
   vocabularyDeckReady?: boolean;
   hasCharacterLabSet?: boolean;
+  characterDrills?: LessonCharacterDrills;
+  initialWord?: string;
   userId: string | null;
 }) {
   const { save, saveState, retrySave, pendingWords: queuedWords, wordStorageError, wordSaveError } = useCourseSave(userId);
@@ -250,11 +256,15 @@ export function LessonStudio({
 
   useEffect(() => {
     if (previousIndex.current !== index) {
-      headingRef.current?.focus({ preventScroll: true });
-      headingRef.current?.scrollIntoView({ block: "start" });
+      // A shared word drill returns to the matching card, not the start of
+      // the word collection. Normal activity switches keep the heading focus.
+      const word = initialWord && !interacted.current ? document.getElementById("word-" + initialWord) : null;
+      const target = word?.querySelector<HTMLButtonElement>(".learn-word-card") ?? headingRef.current;
+      target?.focus({ preventScroll: true });
+      (word || target)?.scrollIntoView({ block: "start" });
       previousIndex.current = index;
     }
-  }, [index]);
+  }, [index, initialWord]);
 
   useEffect(() => {
     const trail = activityTrailRef.current;
@@ -599,7 +609,9 @@ export function LessonStudio({
           {step.kind === "phonetics" && lesson.phonetics && (
             <PhoneticsLab phonetics={lesson.phonetics} />
           )}
-          {step.kind === "words" && <WordPocket lesson={lesson} savedWords={savedWords} onToggleSavedWord={handleToggleSavedWord} />}
+          {characterDrills?.set?.activity === step.id && <CharacterDrillLink slug={lesson.slug} drills={characterDrills} />}
+          {step.kind === "words" && <WordPocket lesson={lesson} characterDrills={characterDrills} initialWord={initialWord}
+            savedWords={savedWords} onToggleSavedWord={handleToggleSavedWord} />}
           {step.kind === "grammar" && lesson.grammar && (
             <GrammarNotes points={lesson.grammar} />
           )}
@@ -607,7 +619,7 @@ export function LessonStudio({
             <PatternPlayground pattern={lesson.pattern} />
           )}
           {step.kind === "dialogue" && <Conversation lesson={lesson} savedWords={savedWords} onToggleSavedWord={handleToggleSavedWord} />}
-          {hasCharacterLabSet && (step.kind === "characters" || step.kind === "writing") && (
+          {!characterDrills?.set && hasCharacterLabSet && (step.kind === "characters" || step.kind === "writing") && (
             <Link href={`/learn/characters?lesson=${encodeURIComponent(lesson.slug)}`} prefetch={false} className="learn-completion-link">
               Practise this lesson’s characters in Character Lab →
             </Link>

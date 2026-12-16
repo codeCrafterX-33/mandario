@@ -129,16 +129,49 @@ test("Character Lab keeps lesson and search filters, opens a single card, and pr
   assert.ok(ui.text().includes(glyph.meaning));
   assert.match(ui.text(),/1 of 5/);
   await ui.press(/← Character Lab/);
-  await ui.press(/All HSK 1 lessons/);
+  await ui.press(/All HSK 1 characters/);
   await ui.press(/1\. First connections/);
   await act(async()=>ui.all("input")[0].onChangeText("ren"));
   assert.ok(ui.button(/Practise 人/));
   assert.ok(!ui.button(/Practise 你/));
+  await ui.press(/Hear 人 in Mandarin/);
+  assert.equal(ui.plays.at(-1)?.text, "人");
+  assert.match(ui.plays.at(-1)?.url, /\/word-gemini-[a-f0-9]{24}\.mp3$/);
   await ui.press(/Practise 人/);
   assert.match(ui.text(),/1 of 1/);
   await ui.press(/← Character Lab/);
   assert.equal(ui.all("input")[0].value,"ren");
   assert.ok(ui.button(/1\. First connections/));
+});
+
+test("Character Lab opens an HSK 6 glyph from the syllabus and filters by strokes", async t => {
+  const glyph = characterLabCatalogue.find(c => c.hanzi === "逼");
+  const ui = await screen(t, "learn/characters", async url => {
+    if (url === "/api/mobile/characters") return {
+      catalogue: [glyph],
+      levelOrder: { 1: [], 2: [] },
+      syllabusOrder: { 1: [], 2: [], 3: [], 4: [], 5: [], 6: [glyph.id] },
+    };
+    if (url.startsWith("/api/learn/characters/progress?")) return { progress: {} };
+    assert.equal(url, glyph.strokeDataUrl);
+    return JSON.parse(read("../../public" + url));
+  }, {
+    "expo-router": { useLocalSearchParams: () => ({ level: "6" }), useRouter: () => ({}) },
+    "@react-native-async-storage/async-storage": writingStorage,
+    "react-native-safe-area-context": { useSafeAreaInsets: () => ({ top: 0, bottom: 0 }) },
+  });
+
+  assert.ok(ui.button(/HSK level, HSK 6/));
+  await ui.press(/Any stroke count/);
+  assert.ok(ui.button(/^12 strokes$/), ui.text());
+  await ui.press(/^12 strokes$/);
+  await ui.press(/Practise 逼/);
+  assert.match(ui.text(), /CHARACTER 1 · 12 STROKES/);
+  assert.equal(ui.all("canvas")[0].mode, "watch");
+  await ui.press(/^Trace$/);
+  assert.equal(ui.all("canvas")[0].mode, "trace");
+  await ui.press(/^From memory$/);
+  assert.equal(ui.all("canvas")[0].mode, "write");
 });
 
 test("Quick Review uses the selected course and only commits the final choice after Check answer", async t => {

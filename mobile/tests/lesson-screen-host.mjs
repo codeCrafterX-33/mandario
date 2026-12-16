@@ -15,7 +15,7 @@ export async function openLesson(t, track, number, kind = "pattern", options = {
   const stampRequests = [];
   const storage = new Map();
   const ui = await screen(t, "learn/[slug]", async (path, { body }) => {
-    if (path === "/api/mobile/courses/" + lesson.slug) return { lesson, completedSteps: [], savedWords: [] };
+    if (path === "/api/mobile/courses/" + lesson.slug) return { lesson, completedSteps: [], savedWords: [], ...options.data };
     if (path === "/api/learn/progress") {
       if (body.type === "step") stampRequests.push(body.stepId);
       return { synced: true, completedSteps: [...stampRequests] };

@@ -1,7 +1,9 @@
+import hskRows from '../content/character-lab/hsk-2012.json' with { type: 'json' };
 import type { CharacterLabCardExample } from './character-lab-card-examples';
+import type { CharacterLabLevel } from './character-lab-levels';
+export type { CharacterLabLevel } from './character-lab-levels';
 
 /** Learning metadata only: each outline file is loaded on demand, never in the catalogue bundle. */
-export type CharacterLabLevel = 1 | 2;
 export type CharacterLabLesson = {
   readonly level: CharacterLabLevel;
   readonly number: number;
@@ -16,6 +18,7 @@ export type CharacterLessonSense = {
 export type CharacterLabEntry = {
   readonly lessonSenses?: Readonly<Record<string,CharacterLessonSense>>;
   readonly id: string;
+  readonly syllabusLevel?: CharacterLabLevel;
   readonly hanzi: string;
   readonly pinyin: string;
   readonly meaning: string;
@@ -24,6 +27,8 @@ export type CharacterLabEntry = {
   readonly levels: readonly CharacterLabLevel[];
   readonly lessons: readonly CharacterLabLesson[];
   readonly lessonSlugs: readonly string[];
+  readonly radical?: string;
+  readonly vocabularyExample?: CharacterLabCardExample;
   readonly strokeCount: number;
   readonly strokeDataUrl: string;
 };
@@ -189,10 +194,33 @@ for (const level of [1, 2] as const) {
   }
 }
 
-export const characterLabCatalogue: readonly CharacterLabEntry[] = [...entries.values()];
+type SyllabusRow = [hanzi: string, level: CharacterLabLevel, pinyin: string, meaning: string, strokeCount: number, radical: string, example: [string, string, string]];
+const syllabusEntries = (hskRows as SyllabusRow[]).map(([hanzi, level, pinyin, meaning, strokeCount, radical, [exampleHanzi, examplePinyin, exampleMeaning]]) => {
+  const authored = entries.get(hanzi);
+  return {
+    id: hanzi, hanzi, level, levels: [level], pinyin, meaning, strokeCount,
+    lessons: [], lessonSlugs: [],
+    strokeDataUrl: `/character-lab/strokes/${hanzi.codePointAt(0)!.toString(16)}.json`,
+    ...authored,
+    syllabusLevel: level, radical,
+    vocabularyExample: { hanzi: exampleHanzi, pinyin: examplePinyin, meaning: exampleMeaning },
+  } satisfies CharacterLabEntry;
+});
+const syllabusById = new Map(syllabusEntries.map(entry => [entry.id, entry]));
+const authoredIds = new Set(entries.keys());
+
+export const characterLabCatalogue: readonly CharacterLabEntry[] = [
+  ...[...entries.keys()].map(id => syllabusById.get(id)!),
+  ...syllabusEntries.filter(entry => !authoredIds.has(entry.id)),
+];
+
+export const characterLabLevelOrder: Record<CharacterLabLevel, string[]> = {
+  1: [], 2: [], 3: [], 4: [], 5: [], 6: [],
+};
+for (const entry of syllabusEntries) characterLabLevelOrder[entry.syllabusLevel].push(entry.id);
 
 // Keep each course's own teaching order, even for glyphs first seen in another course.
-export const characterLabCatalogueByLevel: Readonly<Record<CharacterLabLevel, readonly CharacterLabEntry[]>> = {
-  1: hsk1Rows.map(([hanzi]) => entries.get(hanzi)!),
-  2: hsk2Rows.map(([hanzi]) => entries.get(hanzi)!),
+export const characterLabCatalogueByLevel: Readonly<Record<1 | 2, readonly CharacterLabEntry[]>> = {
+  1: hsk1Rows.map(([hanzi]) => syllabusById.get(hanzi)!),
+  2: hsk2Rows.map(([hanzi]) => syllabusById.get(hanzi)!),
 };

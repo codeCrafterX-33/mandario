@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { characterLabCatalogue } from "../lib/character-lab-corpus";
+import { characterLabCatalogue, characterLabCatalogueByLevel } from "../lib/character-lab-corpus";
 import * as examples from "../lib/character-lab-card-examples";
 
 type Line = { hanzi: string; pinyin: string };
@@ -87,7 +87,7 @@ test("HSK 2 has one example per authored writing target and every course example
 test("browse cards cover exactly their catalogue levels, with distinct uses for shared characters", () => {
   const byLevel = { 1: characterLabCardExamples, 2: examples.characterLabHsk2CardExamples };
   for (const level of [1, 2] as const) {
-    const cards = characterLabCatalogue.filter(c => c.levels.includes(level));
+    const cards = characterLabCatalogueByLevel[level];
     assert.deepEqual(Object.keys(byLevel[level]).sort(), cards.map(c => c.hanzi).sort());
     for (const { hanzi } of cards) {
       const example = byLevel[level][hanzi];

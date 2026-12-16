@@ -11,9 +11,11 @@ import Animated, {
   withTiming,
 } from "react-native-reanimated";
 import { gradeStroke, strokeMotion, type Point } from "./strokeMatch";
-import { FONTS } from "@/theme/tokens";
+import { FONTS, HEADER_TARGET, PAPER_THEME } from "@/theme/tokens";
+import { buildXray, inspectXray, type XrayControl, type XraySelection } from "../../../../lib/character-xray";
+import { StrokeXrayLayer } from "./StrokeXrayLayer";
 
-export type StrokeData = { strokes: string[]; medians: Point[][] };
+export type StrokeData = { strokes: string[]; medians: Point[][]; radStrokes?: number[] };
 type Props = {
   data?: StrokeData;
   reference?: string;
@@ -21,6 +23,7 @@ type Props = {
   onComplete: (assisted: boolean) => void;
   onPaper: () => void;
   onDrawing: (drawing: boolean) => void;
+  caption?: React.ReactNode;
 };
 const Brush = Animated.createAnimatedComponent(Path);
 const Tip = Animated.createAnimatedComponent(Circle);
@@ -105,6 +108,7 @@ export function StrokeCanvas({
   onComplete,
   onPaper,
   onDrawing,
+  caption,
 }: Props) {
   const [count, setCount] = useState(0);
   const [next, setNext] = useState(0);
@@ -119,6 +123,9 @@ export function StrokeCanvas({
   const [marks, setMarks] = useState<Point[][]>([]);
   const [revealed, setRevealed] = useState(false);
   const watch = mode === "watch";
+  const xray = useMemo(() => buildXray(mode, data), [mode, data]);
+  const [selection, setSelection] = useState<XraySelection | null>(null);
+  const { frame, controls: [guideToggle, ...options], steps } = inspectXray(xray, play, selection);
   const done = !free && count === total;
   const single = play === "step";
   const running = play === "playing" || play === "paused";
@@ -133,7 +140,7 @@ export function StrokeCanvas({
     onDrawing(false);
   };
   const responder = PanResponder.create({
-    onStartShouldSetPanResponder: () => !watch && !done && !single,
+    onStartShouldSetPanResponder: () => !frame && !watch && !done && !single,
     onPanResponderTerminationRequest: () => false,
     onPanResponderGrant: ({ nativeEvent: e }) => {
       onDrawing(true);
@@ -178,6 +185,27 @@ export function StrokeCanvas({
       </Pressable>
     );
   }
+  function inspectionButton(control: XrayControl, disclosure = false) {
+    return (
+      <Pressable
+        key={control.label}
+        accessibilityRole="button"
+        accessibilityLabel={control.label}
+        accessibilityState={{ selected: control.pressed, disabled: control.disabled,
+          ...(disclosure && { expanded: control.pressed }) }}
+        disabled={control.disabled}
+        onPress={() => { if (!ink.current.length) setSelection(control.next); }}
+        style={({ pressed }) => [
+          s.button, control.pressed && s.selected,
+          (pressed || control.disabled) && { opacity: 0.6 },
+        ]}
+      >
+        <Text style={[s.action, control.pressed && s.selectedAction]}>
+          {disclosure ? control.label.replace("X-ray", "X‑ray") : control.label}
+        </Text>
+      </Pressable>
+    );
+  }
   return (
     <>
       <View
@@ -185,8 +213,8 @@ export function StrokeCanvas({
         onLayout={(e) => {
           size.current = e.nativeEvent.layout.width;
         }}
-        accessibilityLabel="Character writing grid"
-        {...responder.panHandlers}
+        accessibilityLabel={frame ? "Stroke order guide" : "Character writing grid"}
+        {...(frame ? {} : responder.panHandlers)}
       >
         <Svg pointerEvents="none" width="100%" height="100%" viewBox="0 0 280 280">
           <Path d="M0 0L280 280M280 0L0 280M140 0V280M0 140H280" stroke="#dfdbce" strokeDasharray="4 5" />
@@ -195,7 +223,8 @@ export function StrokeCanvas({
               {reference}
             </SvgText>
           )}
-          <G transform="translate(21 21) scale(0.232421875 -0.232421875) translate(0 -900)">
+          {frame && <StrokeXrayLayer frame={frame} />}
+          {!frame && <G transform="translate(21 21) scale(0.232421875 -0.232421875) translate(0 -900)">
             {mode !== "write" && data.strokes.map((d, i) => <Path key={i} d={d} fill="#8a8778" />)}
             {data.strokes.slice(0, count).map((d, i) => (
               <Path key={"done" + i} d={d} fill="#204b4b" />
@@ -239,9 +268,10 @@ export function StrokeCanvas({
                 strokeLinejoin="round"
               />
             )}
-          </G>
+          </G>}
         </Svg>
       </View>
+      {mode !== "write" && caption}
       {free ? (
         <View style={s.row}>
           {mode === "write" && !revealed && button("Reveal reference", () => setRevealed(true))}
@@ -249,8 +279,9 @@ export function StrokeCanvas({
         </View>
       ) : (
         <>
+          {guideToggle && <View style={s.row}>{inspectionButton(guideToggle, true)}</View>}
           <Text style={s.status} accessibilityLiveRegion="polite">
-            {notice ||
+            {frame?.status || notice ||
               (watch
                 ? "Watch the whole character or examine one stroke at a time."
                 : done
@@ -260,7 +291,9 @@ export function StrokeCanvas({
                   : `Stroke ${count + 1} of ${total}. ${mode === "trace" ? "Follow the outline." : "Write from memory."}`)}
           </Text>
           <View style={s.row}>
-            {watch ? (
+            {options.map(control => inspectionButton(control))}
+            {steps.length > 0 && <View style={s.row}>{steps.map(control => inspectionButton(control))}</View>}
+            {frame ? null : watch ? (
               <>
                 {button(
                   play === "paused" ? "Resume" : running ? "Pause" : done ? "Replay strokes" : "Play strokes",
@@ -326,7 +359,12 @@ const s = StyleSheet.create({
     overflow: "hidden",
   },
   status: { color: "#635f54", fontFamily: FONTS.outfit, fontSize: 15, textAlign: "center" },
-  row: { flexDirection: "row", flexWrap: "wrap", gap: 8, justifyContent: "center" },
-  button: { padding: 12, borderRadius: 10, borderWidth: 1, borderColor: "#d8cfbf" },
+  row: { flexDirection: "row", flexWrap: "wrap", gap: 8, justifyContent: "center", maxWidth: "100%" },
+  button: {
+    padding: 12, borderRadius: 10, borderWidth: 1, borderColor: "#d8cfbf",
+    maxWidth: "100%", minHeight: HEADER_TARGET, justifyContent: "center",
+  },
+  selected: { backgroundColor: PAPER_THEME.jade[700], borderColor: PAPER_THEME.jade[700] },
+  selectedAction: { color: PAPER_THEME.cardSolid },
   action: { fontFamily: FONTS.outfitSemiBold, color: "#224e41", fontSize: 15 },
 });

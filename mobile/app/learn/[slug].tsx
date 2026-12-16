@@ -32,7 +32,7 @@ const lessonSerif = Platform?.OS === "android" ? "serif" : "Georgia";
 export default withLearningAccess(LessonStudioScreen);
 
 function LessonStudioScreen() {
-  const { slug, activity, from } = useLocalSearchParams<{ slug: string; activity?: string; from?: string }>();
+  const { slug, activity, from, word } = useLocalSearchParams<{ slug: string; activity?: string; from?: string; word?: string }>();
   const { userId, getToken } = useMandarioAuth();
   const router = useRouter();
   const { data, isPending, refetch } = useQuery({
@@ -62,7 +62,8 @@ function LessonStudioScreen() {
       {data?.lesson && !data.lesson.steps?.length ? (
         <View style={styles.content}><Text style={styles.body}>No activities are available for this lesson yet.</Text></View>
       ) : data?.lesson ? (
-        <Lesson key={`${userId}:${slug}:${activity ?? ""}`} data={data} activity={activity} from={from}
+        <Lesson key={`${userId}:${slug}:${activity ?? ""}:${word ?? ""}`} data={data} activity={activity} from={from}
+          initialWord={activity && typeof word === "string" && data.characterDrills?.words[word]?.activity === activity ? word : undefined}
           trackLabel={trackLabel} backToShelf={backToShelf} />
       ) : (
         <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
@@ -79,7 +80,8 @@ function LessonStudioScreen() {
   );
 }
 
-function Lesson({ data, activity, from, trackLabel, backToShelf }: {
+function Lesson({ data, activity, from, trackLabel, backToShelf, initialWord }: {
+  initialWord?: string;
   data: MobileLessonResponse; activity?: string; from?: string; trackLabel: string; backToShelf: () => void;
 }) {
   const reduced = useReducedMotion();
@@ -91,6 +93,7 @@ function Lesson({ data, activity, from, trackLabel, backToShelf }: {
   const lessonQuery = ["mobile-lesson", userId, lesson.slug];
   const scroll = useRef<ScrollView>(null);
   const panelY = useRef(0);
+  const [pendingWord, setPendingWord] = useState(initialWord);
   const storageQueue = useRef(Promise.resolve());
   const serverStamps = useRef(data.completedSteps);
   const latest = useRef({ activity: "", stamps: [] as string[] });
@@ -360,6 +363,11 @@ function Lesson({ data, activity, from, trackLabel, backToShelf }: {
             <CourseRubyText text={step.intro} showPinyin={pinyin && step.kind === "grammar"}
               style={{ ...styles.body, fontSize: 15 * scale, lineHeight: 24 * scale }} readingSize={12 * scale} />
             <LessonStepView key={`${step.id}:${round}`} lesson={lesson} step={step} savedHanzi={savedWords}
+              characterDrills={data.characterDrills} initialWord={step.id === activity ? pendingWord : undefined}
+              onWordReady={(offset) => {
+                setPendingWord(undefined);
+                scroll.current?.scrollTo({ y: panelY.current + offset, animated: false });
+              }}
               showPinyin={pinyin} largeText={size !== "md"} extraLargeText={size === "xl"} onAudioPrompt={publishAudio}
               playback={playback} writingOwner={userId} hasCharacterLabSet={data.hasCharacterLabSet} onToggleSaveWord={toggleWord} onPass={() => select(step.id, step.id)} />
             {step.kind === "challenge" && stamps.includes(step.id) && firstMissing && (

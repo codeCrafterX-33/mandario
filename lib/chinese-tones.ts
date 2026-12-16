@@ -3,7 +3,7 @@ import { pinyinSegments, type RubySegment } from "./pinyin-segments";
 export type { RubySegment } from "./pinyin-segments";
 export { checkPinyinTyping, detectPinyinTone, splitPinyinTokens, type MandarinTone, type PinyinRenderToken } from "./pinyin-typing";
 
-export const PINYIN_PREF_KEY = "mandario:show-pinyin:v1";
+export { PINYIN_PREF_KEY } from "./pinyin-typing";
 
 export { segmentDialogueTokens, type DialogueToken } from "./dialogue-words";
 

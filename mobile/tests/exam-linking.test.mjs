@@ -20,6 +20,18 @@ const { getUrlWithReactNavigationConcessions } = require("expo-router/build/fork
 const { resolveHref } = require("expo-router/build/link/href.js");
 const slug = "hsk-1-h11004";
 
+test("the app handoff retains an ordered drill on both warm and cold opens", () => {
+  const query = "?lesson=hsk1-first-connections&drill=v1.trace.word." + encodeURIComponent("你好");
+  for (const initial of [true, false]) {
+    for (const prefix of ["mandario:///learn/", "mandario://learn/", "/learn/", "/"]) {
+      const href = redirectSystemPath({path: prefix + "characters" + query, initial});
+      assert.equal(href, "/learn/characters" + query);
+      const parsed = getUrlWithReactNavigationConcessions(initial ? href : extractExpoPathFromURL([], href));
+      assert.equal(parsed.nonstandardPathname, "learn/characters/");
+    }
+  }
+});
+
 test("native exam links retain the exam segment on startup, reload and warm open", () => {
   for (const paper of [slug, "hsk-2-sample-hsk2", "hsk-3-h31553b", "hsk-4-h41005", "hsk-5-h51001", "hsk-6-h61000"]) {
     for (const initial of [true, false]) {

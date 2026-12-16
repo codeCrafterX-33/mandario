@@ -218,12 +218,12 @@ function courseShelf(
 
       <main className="learn-shell">
         <div className="learn-wrap">
-          <Link href={activeTrack.id === "hsk-2" ? "/learn/characters?level=2" : "/learn/characters"} prefetch={false} className="lib-listening-banner lib-character-banner">
+          <Link href={activeTrack.id.startsWith("hsk-") ? `/learn/characters?level=${activeTrack.id.slice(-1)}` : "/learn/characters"} prefetch={false} className="lib-listening-banner lib-character-banner">
             <span className="lib-listening-icon" aria-hidden="true"><PenLine size={22} /></span>
             <span className="lib-listening-copy">
-              <span className="lib-listening-eyebrow">HSK 1 &amp; 2 · HANDWRITING</span>
+              <span className="lib-listening-eyebrow">HSK 1–6 · HANDWRITING</span>
               <strong>Character Lab</strong>
-              <p>Trace characters from your HSK 1 and HSK 2 lessons, then write them from memory.</p>
+              <p>Trace characters from HSK 1–6, then write them from memory.</p>
             </span>
             <span className="lib-listening-cta">Open Character Lab →</span>
           </Link>

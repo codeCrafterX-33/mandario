@@ -232,7 +232,7 @@ test("Learn begins with the server's next activity, with review and reduced-moti
 
 test("Learn places both full-card practice actions after the books and keeps only the other shortcuts", async t => {
   const ui = await library(t, "(tabs)/learn");
-  assert.match(ui.text(), /Browse HSK 1–6 levels → HSK 1–6 HSK Listening Lab .*Speaking Studio role-play\. Open Listening Lab → HSK 1 & 2 · HANDWRITING Character Lab .*stroke order, trace, and write from memory.*Open Character Lab → Placement Quick Review Revision/);
+  assert.match(ui.text(), /Browse HSK 1–6 levels → HSK 1–6 HSK Listening Lab .*Speaking Studio role-play\. Open Listening Lab → HSK 1–6 · HANDWRITING Character Lab .*stroke order, trace characters, and write from memory.*Open Character Lab → Placement Quick Review Revision/);
   for (const [title, cta] of [[/HSK Listening Lab/, /Open Listening Lab →/], [/Character Lab/, /Open Character Lab →/]]) {
     const card = ui.button(title);
     assert.equal(card.accessibilityRole, "button");

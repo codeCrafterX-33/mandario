@@ -1,0 +1,95 @@
+.character-lab-shell.tone-desk {
+  max-width: 46rem;
+}
+.tone-desk h1 {
+  margin-block: 1rem 1.5rem;
+  text-align: center;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -.03em;
+}
+.tone-sheet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  border: 1px solid var(--cl-rule);
+  border-radius: 1rem;
+  background: var(--cl-sheet);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.tone-sheet p { color: var(--cl-muted); max-width: 40ch; }
+.tone-sheet .tone-position {
+  font-size: .875rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: var(--cl-seal);
+}
+.tone-action, .tone-contour, .tone-hear {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  font-weight: 650;
+}
+.tone-sheet svg { flex-shrink: 0; }
+.tone-action {
+  padding: .75rem 1.5rem;
+  min-height: 3rem;
+  border-radius: .75rem;
+  color: var(--cl-sheet);
+  background-color: var(--cl-jade);
+}
+.tone-pair {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.25rem), 1fr));
+  gap: .75rem;
+}
+.tone-choice {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: .25rem;
+  min-height: 6rem;
+  padding: 1rem .75rem;
+  border: 1px solid var(--cl-rule);
+  border-radius: .75rem;
+  color: var(--cl-muted);
+  background: var(--cl-paper);
+  line-height: 1.4;
+}
+.tone-contour { color: var(--cl-ink); font-size: 1.125rem; }
+.tone-contour svg, .tone-hear { color: var(--cl-jade); }
+.tone-sheet button.tone-choice:disabled { opacity: 1; border-style: dashed; }
+.tone-choice[data-heard] { border-color: var(--cl-jade); background: #effaf6; }
+.tone-glyph { margin-top: .5rem; font: 3rem/1.1 var(--cl-hanzi); color: var(--cl-ink); }
+.tone-reading { font-weight: 600; font-size: 1.25rem; color: var(--cl-ink); }
+.tone-hear { margin-top: auto; padding-top: .75rem; }
+.tone-hint { font-size: .9375rem; }
+.tone-sheet .tone-alert { color: var(--cl-seal); }
+.tone-loading > span, .tone-loading .tone-pair > span {
+  width: 100%;
+  height: 6rem;
+  border-radius: .75rem;
+  background: var(--cl-rule);
+  opacity: .6;
+}
+.tone-loading > span:nth-child(1) { width: 8rem; height: 1rem; }
+.tone-loading > span:nth-child(2) { width: 75%; height: 2rem; }
+.tone-loading > span:nth-child(3) { width: min(100%, 12rem); height: 3rem; }
+@media (max-width: 32rem) {
+  .tone-choice { padding-inline: .5rem; }
+  .tone-contour { font-size: 1rem; gap: .25rem; }
+  .tone-contour svg { width: 1.25rem; }
+}
+@media (hover: hover) {
+  .tone-choice:not(:disabled):hover { border-color: var(--cl-jade); }
+  .tone-action:hover { background: var(--cl-ink); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tone-choice, .tone-action { transition: border-color 120ms ease-out, background-color 120ms ease-out; }
+}

@@ -1,6 +1,7 @@
 import { getPublishedLessonAndNext } from "@/lib/published-course-reader";
 import { publishedUnitCheckpoint } from "@/lib/published-unit-checkpoint";
 import { characterLabLessonIds } from "@/lib/published-character-lab";
+import { lessonCharacterDrills } from "@/lib/lesson-character-drills";
 import {
   requireMobileUserId,
   mobileErrorResponse,
@@ -41,6 +42,7 @@ export async function GET(
       lesson,
       vocabularyDeckReady: publication.vocabularyDeckReady,
       hasCharacterLabSet: characterLabLessonIds(lesson, publication.isPublished).length > 0,
+      characterDrills: lessonCharacterDrills(lesson),
       unitCheckpoint,
       nextLessonSlug: publication.nextLesson?.slug ?? null,
       completedSteps: row?.completedSteps ?? [],

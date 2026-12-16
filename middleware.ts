@@ -19,6 +19,7 @@ const isProtectedRoute = createRouteMatcher([
   "/api/mobile/courses/:slug",
   "/api/mobile/revision/:slug",
   "/api/mobile/listening",
+  "/api/mobile/characters/worksheet(.*)",
   "/api/mobile/placement",
   "/api/mobile/profile(.*)",
   "/api/mobile/attempts(.*)",

@@ -1,0 +1,111 @@
+.character-guide-page > .character-lab-backdrop {
+  opacity: .7;
+}
+.character-guide {
+  width: min(100%, 54rem);
+}
+.character-guide__heading {
+  padding-block: .625rem clamp(1.125rem, 4vw, 2rem);
+}
+.character-guide__heading h1 {
+  margin-block: .25rem .75rem;
+  font-size: clamp(2rem, 7vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: -.035em;
+}
+.character-guide__coach {
+  display: flex;
+  align-items: center;
+  gap: .625rem;
+  max-width: 38rem;
+  color: var(--cl-muted);
+}
+.character-guide__coach img {
+  flex: none;
+  height: auto;
+}
+.character-guide__coach strong {
+  display: block;
+  color: var(--cl-ink);
+  font-size: .875rem;
+}
+.character-guide__index {
+  border: 1px solid var(--cl-rule);
+  border-radius: .875rem;
+  background: var(--cl-sheet);
+}
+.character-guide__index details + details {
+  border-top: 1px solid var(--cl-rule);
+}
+.character-guide__index summary {
+  display: block;
+  min-height: 3rem;
+  padding: .75rem clamp(.875rem, 3vw, 1.375rem);
+  list-style: none;
+  cursor: pointer;
+  scroll-margin-block: 5.5rem 1rem;
+}
+.character-guide__index summary::-webkit-details-marker { display: none; }
+.character-guide__index summary:focus-visible {
+  outline: 2px solid var(--cl-focus);
+  outline-offset: -3px;
+  border-radius: .75rem;
+}
+.character-guide__index summary:hover,
+.character-guide__index details[open] > summary {
+  color: var(--cl-jade);
+}
+.character-guide__topic > svg,
+.character-guide__link > svg {
+  flex: none;
+}
+.character-guide__index details[open] summary > svg { transform: rotate(180deg); }
+.character-guide__index .character-guide__topic {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-width: 0;
+  font-size: clamp(1.42rem, 3.8vw, 1.85rem);
+  text-wrap: wrap;
+}
+.character-guide__teaser {
+  display: block;
+  margin-top: .125rem;
+  font: 400 1rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: normal;
+}
+.character-guide__teaser,
+.character-guide__entry > p {
+  color: var(--cl-muted);
+}
+.character-guide__entry {
+  display: grid;
+  gap: .62rem;
+  max-width: 67ch;
+  padding: .25rem clamp(.875rem, 3vw, 1.375rem) .875rem;
+}
+.character-guide__entry strong {
+  color: var(--cl-ink);
+}
+.character-guide__example {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  padding-block: .5rem;
+  border-block: 1px solid var(--cl-rule);
+}
+.character-guide__example > div { flex: 1 1 10rem; }
+.character-guide__glyph {
+  display: grid;
+  place-items: center;
+  min-width: 2.5rem;
+  color: var(--cl-seal);
+  font: 400 2.4rem/1.25 var(--cl-hanzi);
+}
+.character-guide__link {
+  justify-self: start;
+  gap: .4rem;
+  min-height: 3rem;
+}
