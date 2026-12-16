@@ -128,8 +128,14 @@ test('HSK 4 vocabulary decks, Cloudinary audio manifest, and query parsing work 
   }
   const entries = buildCourseVocabularyEntries('hsk-4');
   assert.equal(entries.length, 600);
-  assert.ok(entries.every(entry => entry.hskLevel === 4 && entry.trackId === 'hsk-4' && entry.audioUrl?.includes('/hsk-4/')));
+  assert.ok(entries.every(entry => entry.hskLevel === 4 && entry.trackId === 'hsk-4' && sourceAudioUrl(entry.audioUrl)?.includes('/hsk-4/')));
   assert.deepEqual(getCourseLessonDecks('hsk-4').map(deck => deck.number), Array.from({ length: 20 }, (_, i) => i + 1));
   assert.deepEqual(parseVocabularyQuery({ track: 'hsk-4', lesson: '20' }), { track: 'hsk-4', lesson: 20, level: undefined });
   assert.equal(parseVocabularyQuery({ track: 'hsk-4', lesson: '21' }).lesson, undefined);
 });
+
+function sourceAudioUrl(url: string | null) {
+  return url?.startsWith("/api/audio/vocabulary?")
+    ? new URL(url, "https://mandario.test").searchParams.get("clip")
+    : url;
+}

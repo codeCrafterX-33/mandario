@@ -1,3 +1,4 @@
+import { directVocabularyPlaybackUrl, vocabularyPlaybackUrl } from "./r2-vocabulary";
 import { courseTracks, type CourseTrackId } from "./chinese-course";
 import { hskTrackIds, isCourseTrackId } from "./chinese-course-types";
 import { resolveCourseAudioUrl } from "./course-audio";
@@ -19,6 +20,25 @@ export type CourseVocabularyRecord = {
   lessonTitle: string | null;
   orderIndex: number;
 };
+
+export function resolveStoredVocabularyPlayback(
+  item: Pick<CourseVocabularyRecord, "hanzi" | "pinyin" | "audioUrl">,
+): string | null {
+  if (item.audioUrl) return directVocabularyPlaybackUrl(item.audioUrl);
+
+  // Loose cards can share a taught clip only when the full reading agrees.
+  const normalize = (pinyin: string) => pinyin.normalize("NFC").replace(/\s/g, "").toLowerCase();
+  const reading = normalize(item.pinyin);
+  for (const track of [...hskTrackIds, "elementary-1"] as const) {
+    const taught = courseTracks[track].lessons.some(lesson =>
+      lesson.words?.some(word => word.hanzi === item.hanzi && normalize(word.pinyin) === reading));
+    if (taught) {
+      const url = resolveCourseAudioUrl(item.hanzi, "female", track);
+      if (url) return directVocabularyPlaybackUrl(url);
+    }
+  }
+  return null;
+}
 
 export type CourseLessonDeck = {
   number: number;
@@ -65,7 +85,7 @@ export function buildCourseVocabularyEntries(
           exampleHanzi: word.example?.zh ?? null,
           examplePinyin: word.example?.pinyin ?? null,
           exampleEnglish: word.example?.en ?? null,
-          audioUrl: resolveCourseAudioUrl(word.hanzi, "female", tid) ?? null,
+          audioUrl: vocabularyPlaybackUrl(resolveCourseAudioUrl(word.hanzi, "female", tid) ?? "") || null,
           trackId: tid,
           lessonNumber: lesson.number,
           lessonSlug: lesson.slug,

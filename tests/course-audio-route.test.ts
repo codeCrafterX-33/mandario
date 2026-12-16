@@ -5,6 +5,8 @@ import esmock from "esmock";
 import { resolveCourseAudioUrl } from "../lib/course-audio";
 import { COURSE_AUDIO_TEXT_LIMIT, courseAudioPlaybackUrl } from "../lib/course-audio-request";
 
+import { vocabularyPlaybackUrl } from "../lib/r2-vocabulary";
+
 const request = (path: string) => new Request(new URL(path, "https://localhost"));
 
 async function audioRoute({ configured = true, userId = "learner" } = {}) {
@@ -39,7 +41,7 @@ test("the audio route checks auth before returning a recording and handles unava
   assert.equal(response.headers.get("location"), null);
 });
 
-test("the audio route leaves track/voice fallback precedence and published URLs unchanged", async () => {
+test("the audio route preserves track and voice precedence and routes migrated clips through vocabulary playback", async () => {
   const { GET } = await audioRoute();
   for (const { text, role, track } of [
     { text: "你好！", role: "male", track: "elementary-1" },
@@ -51,7 +53,7 @@ test("the audio route leaves track/voice fallback precedence and published URLs 
     const response = await GET(request(courseAudioPlaybackUrl(text, role, track)!));
     assert.equal(response.status, 307);
     assert.match(response.headers.get("cache-control") ?? "", /private, no-store/);
-    assert.equal(response.headers.get("location"), expected);
+    assert.equal(response.headers.get("location"), vocabularyPlaybackUrl(expected));
   }
 });
 

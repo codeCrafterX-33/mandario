@@ -136,7 +136,7 @@ test("Character Lab keeps lesson and search filters, opens a single card, and pr
   assert.ok(!ui.button(/Practise 你/));
   await ui.press(/Hear 人 in Mandarin/);
   assert.equal(ui.plays.at(-1)?.text, "人");
-  assert.match(ui.plays.at(-1)?.url, /\/word-gemini-[a-f0-9]{24}\.mp3$/);
+  assert.match(new URL(ui.plays.at(-1)?.url, "https://mandario.test").searchParams.get("clip") ?? ui.plays.at(-1)?.url, /\/word-gemini-[a-f0-9]{24}\.mp3$/);
   await ui.press(/Practise 人/);
   assert.match(ui.text(),/1 of 1/);
   await ui.press(/← Character Lab/);

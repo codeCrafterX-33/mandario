@@ -4,6 +4,7 @@ import {
   getCourseLessonDecks,
   getCourseVocabularyGlosses,
   parseVocabularyQuery,
+  resolveStoredVocabularyPlayback,
 } from "@/lib/course-vocabulary";
 import { hskTrackIds } from "@/lib/chinese-course-types";
 import { selectVocabularyStudyDeck } from "@/lib/vocabulary-study-view";
@@ -114,7 +115,7 @@ export async function GET(request: Request) {
           exampleHanzi: item.exampleHanzi,
           examplePinyin: item.examplePinyin,
           exampleEnglish: item.exampleEnglish,
-          audioUrl: item.audioUrl,
+          audioUrl: resolveStoredVocabularyPlayback(item),
           trackId: item.trackId,
           orderIndex: item.orderIndex,
           ...(history && { archived: !!item.archivedAt }),

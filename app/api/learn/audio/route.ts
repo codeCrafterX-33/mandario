@@ -1,3 +1,4 @@
+import { vocabularyPlaybackUrl } from "@/lib/r2-vocabulary";
 import { auth } from "@clerk/nextjs/server";
 import { isCourseTrackId } from "@/lib/chinese-course-types";
 import { resolveCourseAudioUrl } from "@/lib/course-audio";
@@ -36,5 +37,5 @@ export async function GET(request: Request) {
   if (!recording.startsWith("https://") || url.protocol !== "https:") {
     return new Response(null, { status: 404, headers: noStore });
   }
-  return respond(url.href);
+  return respond(vocabularyPlaybackUrl(url.href));
 }

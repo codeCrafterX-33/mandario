@@ -24,7 +24,7 @@ for (const [trackId, plannedLessons, headwords] of [['hsk-5', 36, 1300], ['hsk-6
       assert.equal(findChineseLesson(lesson.slug), lesson);
       assert.equal(findNextChineseLesson(lesson.slug)?.slug, lessons[index + 1]?.slug);
       assert.deepEqual(parseVocabularyQuery({ track: trackId, lesson: String(lesson.number) }), { track: trackId, level: undefined, lesson: lesson.number });
-      assert.ok(entries.some(entry => entry.hskLevel === level && entry.lessonSlug === lesson.slug && entry.audioUrl?.includes(`/${trackId}/`)));
+      assert.ok(entries.some(entry => entry.hskLevel === level && entry.lessonSlug === lesson.slug && sourceAudioUrl(entry.audioUrl)?.includes(`/${trackId}/`)));
     }
     for (const lesson of roadmap.filter(item => item.status === 'coming-soon')) {
       assert.equal(findChineseLesson(lesson.slug), undefined);
@@ -67,4 +67,10 @@ for (const [trackId, plannedLessons, headwords] of [['hsk-5', 36, 1300], ['hsk-6
       assert.equal(resolveCourseAudioUrl(text, role, trackId), url);
     }
   });
+}
+
+function sourceAudioUrl(url: string | null) {
+  return url?.startsWith("/api/audio/vocabulary?")
+    ? new URL(url, "https://mandario.test").searchParams.get("clip")
+    : url;
 }

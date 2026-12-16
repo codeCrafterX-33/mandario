@@ -94,7 +94,7 @@ test('All HSK 3 playback combinations have independent published recordings and 
   }
   const entries = buildCourseVocabularyEntries('hsk-3');
   assert.equal(entries.length, hsk3Lessons.reduce((sum, lesson) => sum + lesson.words.length, 0));
-  assert.ok(entries.every(entry => entry.hskLevel === 3 && entry.trackId === 'hsk-3' && entry.audioUrl?.includes('/hsk-3/')));
+  assert.ok(entries.every(entry => entry.hskLevel === 3 && entry.trackId === 'hsk-3' && sourceAudioUrl(entry.audioUrl)?.includes('/hsk-3/')));
   assert.deepEqual(getCourseLessonDecks('hsk-3').map(deck => deck.number), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
   assert.deepEqual(parseVocabularyQuery({track: 'hsk-3', lesson: '4'}), {track: 'hsk-3', lesson: 4, level: undefined});
   assert.equal(parseVocabularyQuery({track: 'hsk-3', lesson: '13'}).lesson, undefined);
@@ -168,3 +168,9 @@ test('Completed HSK 3 teaches the reviewed grammar through real explanations and
   const comparisons = hsk3Lessons[4].grammar!.find(point => point.title.startsWith('How much more'))!;
   for (const marker of ['一点儿','一些','得多','多了']) assert.ok(comparisons.examples.some(example => example.zh.includes(marker)), `Missing taught comparison form: ${marker}`);
 });
+
+function sourceAudioUrl(url: string | null) {
+  return url?.startsWith("/api/audio/vocabulary?")
+    ? new URL(url, "https://mandario.test").searchParams.get("clip")
+    : url;
+}

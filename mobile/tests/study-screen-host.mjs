@@ -138,10 +138,11 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
     modules["@/features/characters/useWorksheetRead"] = loadModule("../src/features/characters/useWorksheetRead.ts", modules);
   }
   if (route === "learn/characters") {
-    const audio = loadModule("../../lib/character-audio.ts");
+    const r2 = loadModule("../../lib/r2-vocabulary.ts");
+    const audio = loadModule("../../lib/character-audio.ts", { "./r2-vocabulary": r2 });
     modules["../../../lib/character-audio"] = audio;
     modules["../../../lib/character-board-info"] = loadModule("../../lib/character-board-info.ts", {"./character-audio":audio});
-    modules["../../../../lib/character-script-comparison"] = loadModule("../../lib/character-script-comparison.ts", { "./character-audio": audio });
+    modules["../../../../lib/character-script-comparison"] = loadModule("../../lib/character-script-comparison.ts", { "./character-audio": audio, "./r2-vocabulary": r2 });
     modules["@/features/characters/CharacterScriptComparison"] = loadModule("../src/features/characters/CharacterScriptComparison.tsx", modules);
   }
   modules["@/features/exam/QuestionPicture"] = loadModule("../src/features/exam/QuestionPicture.tsx", modules);

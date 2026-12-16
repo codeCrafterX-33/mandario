@@ -355,6 +355,8 @@ test("word playback uses a hosted reading, preserves explicit clips and falls ba
   for (const input of [{ text: "你好" }, { text: "你好", url: "/explicit.mp3" }, { text: "未收录的例句。" }]) {
     await act(async () => { await audio.play(input); });
   }
-  assert.match(events[0], /\/mandario\/course-audio\/word-gemini-[a-f0-9]{24}\.mp3$/);
+  const vocabularyUrl = new URL(events[0], "https://mandario.test");
+  assert.equal(vocabularyUrl.pathname, "/api/audio/vocabulary");
+  assert.match(vocabularyUrl.searchParams.get("key"), /^vocabulary\/[a-f0-9]{64}\.mp3$/);
   assert.deepEqual(events.slice(1), ["/explicit.mp3", "未收录的例句。"]);
 });

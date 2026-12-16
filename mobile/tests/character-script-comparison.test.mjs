@@ -35,7 +35,7 @@ test("the sheet shows the right strokes and exact Mandarin clip, and leaves trac
   assert.ok(ui.all("canvas").some(c => c.data.strokes.length === 7 && c.mode === "watch"));
   assert.ok(ui.all("canvas").some(c => c.data.strokes.length === 4 && c.mode === "trace"));
   await ui.press(/Hear 出租车/);
-  assert.match(ui.plays[0].url, /hsk-1\/word-gemini-5d49f1d00b42189b3780debb\.mp3$/);
+  assert.match(new URL(ui.plays[0].url, "https://mandario.test").searchParams.get("clip") ?? ui.plays[0].url, /hsk-1\/word-gemini-5d49f1d00b42189b3780debb\.mp3$/);
   assert.equal(ui.plays[0].text, "", "no fallback that could read a different sense");
   await ui.press(/Close comparison/);
   assert.equal(ui.all("canvas").length, 1);
@@ -52,7 +52,7 @@ test("the readings of 大 are word-specific, not a pronunciation of the isolated
   assert.match(ui.text(), /dàifu/);
   assert.equal(ui.button(/Hear 大学 in Mandarin/), undefined);
   await ui.press(/Hear 大夫/);
-  assert.match(ui.plays[0].url, /hsk-4\/word-gemini-644071cb4e5228809b7cf7c0\.mp3$/);
+  assert.match(new URL(ui.plays[0].url, "https://mandario.test").searchParams.get("clip") ?? ui.plays[0].url, /hsk-4\/word-gemini-644071cb4e5228809b7cf7c0\.mp3$/);
   assert.equal(ui.all("canvas").length, 1);
 });
 

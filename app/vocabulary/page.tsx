@@ -9,6 +9,7 @@ import {
   getCourseLessonDecks,
   getCourseVocabularyGlosses,
   parseVocabularyQuery,
+  resolveStoredVocabularyPlayback,
 } from "@/lib/course-vocabulary";
 import { VocabularyStudio, type VocabEntry } from "@/components/vocabulary/VocabularyStudio";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
@@ -76,7 +77,7 @@ export default async function VocabularyPage({
         exampleHanzi: item.exampleHanzi,
         examplePinyin: item.examplePinyin,
         exampleEnglish: item.exampleEnglish,
-        audioUrl: item.audioUrl,
+        audioUrl: resolveStoredVocabularyPlayback(item),
         trackId: item.trackId,
         lessonNumber: item.lessonNumber,
         lessonSlug: item.lessonSlug,

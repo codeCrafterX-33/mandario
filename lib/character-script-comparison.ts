@@ -1,3 +1,4 @@
+import { vocabularyPlaybackUrl } from "./r2-vocabulary";
 import { characterRecording } from "./character-audio";
 
 // These are whole-word Mandarin readings, not a script converter. Restrict a
@@ -42,7 +43,11 @@ const recordings: Readonly<Partial<Record<string, string>>> = {
 };
 
 function context([simplified, traditional, pinyin, meaning]: Example) {
-  return { simplified, traditional, pinyin, meaning, audio: characterRecording(simplified, pinyin) ?? recordings[simplified] };
+  const fallback = recordings[simplified];
+  return {
+    simplified, traditional, pinyin, meaning,
+    audio: characterRecording(simplified, pinyin) ?? (fallback ? vocabularyPlaybackUrl(fallback) : undefined),
+  };
 }
 
 function form(hanzi: string, strokeCount: number, traditional: boolean) {
