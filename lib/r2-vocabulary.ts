@@ -1,3 +1,4 @@
+import characters from "./r2-character-recordings.json" with { type: "json" };
 import objects from "./r2-vocabulary-objects.json" with { type: "json" };
 import migrated from "./r2-existing-audio-objects.json" with { type: "json" };
 
@@ -19,13 +20,18 @@ export function vocabularyPlaybackUrl(recording: string): string {
 const playableKeys = new Set([
   ...Object.entries(objects).map(([prefix, suffix]) => `vocabulary/${prefix}${suffix}.mp3`),
   ...Object.values(migrated),
+  ...Object.values(characters),
 ]);
 
 export function isPlayableAudioKey(key: string): boolean {
   return playableKeys.has(key);
 }
 
+export function audioObjectPlaybackUrl(key: string): string {
+  return "/api/audio/vocabulary?" + new URLSearchParams({ key });
+}
+
 export function directVocabularyPlaybackUrl(recording: string): string {
   const key = vocabularyObjectKey(recording);
-  return key ? "/api/audio/vocabulary?" + new URLSearchParams({ key }) : recording;
+  return key ? audioObjectPlaybackUrl(key) : recording;
 }
