@@ -90,3 +90,29 @@ test("native audio URL lookup uses the same published recording and requires a s
   const signedOut = await audioRoute({ userId: "" });
   assert.equal((await signedOut.GET(request(`${path}&format=url`))).status, 401);
 });
+
+test("direct course R2 playback requires an allowlisted Elementary key", async () => {
+  const validKey = "course/elementary-1/" + "a".repeat(64) + ".mp3";
+  const url = (key: string) => "/api/audio/vocabulary?" + new URLSearchParams({ key });
+  let recording = url(validKey);
+  const audio = await esmock.strict(resolve("app/api/learn/audio/route.ts"), {
+    "@clerk/nextjs/server": { auth: async () => ({ userId: "learner" }) },
+    [resolve("lib/env-flags.ts")]: { isClerkConfigured: () => true },
+    [resolve("lib/course-audio.ts")]: { resolveCourseAudioUrl: () => recording },
+    [resolve("lib/r2-vocabulary.ts")]: {
+      audioObjectPlaybackUrl: url,
+      isPlayableAudioKey: (key: string) => key === validKey,
+      vocabularyPlaybackUrl: (url: string) => url,
+    },
+  });
+  const path = courseAudioPlaybackUrl("你好！", "female", "elementary-1")!;
+  const web = await audio.GET(request(path));
+  assert.equal(web.status, 307);
+  assert.equal(web.headers.get("location"), url(validKey));
+  const native = await audio.GET(request(path + "&format=url"));
+  assert.deepEqual(await native.json(), { url: url(validKey) });
+  for (const key of [validKey.replace(/a{64}/, "b".repeat(64)), "characters/review/other.mp3"]) {
+    recording = url(key);
+    assert.equal((await audio.GET(request(path))).status, 404);
+  }
+});
