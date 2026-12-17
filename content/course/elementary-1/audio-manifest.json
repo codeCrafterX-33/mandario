@@ -891,7 +891,7 @@
   "female:我没听见你说什么。": "/api/audio/vocabulary?key=course%2Felementary-1%2F656f4c29ca169966ce14041eeb0448591c8864f496db5530470c7daf79584ccf.mp3",
   "female:我没有哥哥，也没有弟弟。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796319815/mandario/course-audio/course-hd4-f-a970252409c8.mp3",
   "female:我没有哥哥。": "/api/audio/vocabulary?key=course%2Felementary-1%2F3c697e3c26961dda5540d62b4d2a963e2a934ea51abb3a414beb3c2edaf77c34.mp3",
-  "female:我没有弟弟。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796319815/mandario/course-audio/course-hd4-f-d724ef8775d6.mp3",
+  "female:我没有弟弟。": "/api/audio/vocabulary?key=course%2Felementary-1%2F58e6d58efdef0f2c47876ceb9e9647461b2a028442d76b604ee0091bdc9a11dd.mp3",
   "female:我爸爸是医生。": "/api/audio/vocabulary?key=course%2Felementary-1%2F23922cf07f333c61319ffa3d48e31c97f3c881ab2ed73adac6fc7ec4301400cc.mp3",
   "female:我现在说汉语越来越有信心了。": "/api/audio/vocabulary?key=course%2Felementary-1%2F9c7b193e57b5a2ae821c356842524b34b4e87299ea421e9a75f51b3c9998ed4e.mp3",
   "female:我用电脑写作业。": "/api/audio/vocabulary?key=course%2Felementary-1%2Fa3d6f58ec73b05ec541a65130779189e7daeeb9ce7ad0a5923dfff216fc83fd7.mp3",
@@ -2250,5 +2250,7 @@
   "female:今天八月二十一号。": "/api/audio/vocabulary?key=course%2Felementary-1%2Fde522db646da195b5e33252f141a6a5d0e4f1f8da2392dda30fc49e254063795.mp3",
   "female:今天八月十五号。": "/api/audio/vocabulary?key=course%2Felementary-1%2Fe84895cb25883bd890884b3bc6cfc68d5480a293d64eae41d9fd1ad8a1792b3c.mp3",
   "female:我能安排好时间。": "/api/audio/vocabulary?key=course%2Felementary-1%2F317e4768d73f13abda52847da84f49c62dc9b9042c0c82dc0b29297ffd78e5f2.mp3",
-  "female:你去过北京烤鸭。": "/api/audio/vocabulary?key=course%2Felementary-1%2Fc05bf3838853eb47181ed7d030c6c8bcda9b7d1953d4e03179d96b0570ba4186.mp3"
+  "female:你去过北京烤鸭。": "/api/audio/vocabulary?key=course%2Felementary-1%2Fc05bf3838853eb47181ed7d030c6c8bcda9b7d1953d4e03179d96b0570ba4186.mp3",
+  "female:今天五月十五号。": "/api/audio/vocabulary?key=course%2Felementary-1%2Ffec5d70919ec04423bcb3f1a72b1981cf462752b307405dc35c8e381b9600fc9.mp3",
+  "female:我晚上两点半上课。": "/api/audio/vocabulary?key=course%2Felementary-1%2F6688264f5437f895a744daab6cd7fb0d4ef42dffbbe6876b141949e6a69c512d.mp3"
 }
