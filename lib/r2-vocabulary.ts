@@ -1,4 +1,5 @@
 import elementaryAudio from "../content/course/elementary-1/audio-manifest.json" with { type: "json" };
+import hsk1Audio from "../content/course/hsk-1/audio-manifest.json" with { type: "json" };
 import characters from "./r2-character-recordings.json" with { type: "json" };
 import objects from "./r2-vocabulary-objects.json" with { type: "json" };
 import migrated from "./r2-existing-audio-objects.json" with { type: "json" };
@@ -19,8 +20,8 @@ export function vocabularyPlaybackUrl(recording: string): string {
 
 
 const courseKeys = new Set<string>();
-for (const recording of Object.values(elementaryAudio)) {
-  const key = recording.match(/^\/api\/audio\/vocabulary\?key=(course%2Felementary-1%2F[a-f0-9]{64}\.mp3)$/)?.[1];
+for (const recording of [...Object.values(elementaryAudio), ...Object.values(hsk1Audio)]) {
+  const key = recording.match(/^\/api\/audio\/vocabulary\?key=(course%2F(?:elementary-1|hsk-1)%2F[a-f0-9]{64}\.mp3)$/)?.[1];
   if (key) courseKeys.add(decodeURIComponent(key));
 }
 
