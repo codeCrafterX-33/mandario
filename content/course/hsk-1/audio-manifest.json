@@ -82,7 +82,7 @@
   "female:他今年多大？": "/api/audio/vocabulary?key=course%2Fhsk-1%2F807e68e7bbd4320d1594790f0e65d57fd642b0beb5b4585f8079d31d1dd6f718.mp3",
   "female:他会说汉语。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318246/mandario/course-audio/hsk-1/hsk1-hd4-f-b1577d37044e.mp3",
   "female:他儿子五岁。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318246/mandario/course-audio/hsk-1/hsk1-hd4-f-ea922158465f.mp3",
-  "female:他六岁。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318246/mandario/course-audio/hsk-1/hsk1-hd4-f-972afda1fd6e.mp3",
+  "female:他六岁。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F83b2b345146479f85d0edeb285d04ab38d1a01b73afa97133c686537bee769db.mp3",
   "female:他回答了我的问题。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318246/mandario/course-audio/hsk-1/hsk1-hd4-f-f03db2f6f889.mp3",
   "female:他在医院里。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318246/mandario/course-audio/hsk-1/hsk1-hd4-f-921248f6d22a.mp3",
   "female:他坐飞机去北京。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318246/mandario/course-audio/hsk-1/hsk1-hd4-f-0cc7ef38f710.mp3",
@@ -489,7 +489,7 @@
   "female:猫": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353173/mandario/course-audio/hsk-1/word-gemini-7ac7debf3c0fcd9123576b50.mp3",
   "female:猫在椅子下。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318280/mandario/course-audio/hsk-1/hsk1-hd4-f-ae6883667307.mp3",
   "female:现在": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353171/mandario/course-audio/hsk-1/word-gemini-39e70f36dc7387245c557b45.mp3",
-  "female:现在两点十分，我们星期六见面。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318281/mandario/course-audio/hsk-1/hsk1-hd4-f-84b7dffa401f.mp3",
+  "female:现在两点十分，我们星期六见面。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Facc915911451c9686f4e73e243e668409acd6b05b7294e2b2d3db4af8dd60eb5.mp3",
   "female:现在两点十分。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318281/mandario/course-audio/hsk-1/hsk1-hd4-f-628215e0fe8a.mp3",
   "female:现在九点十分。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318282/mandario/course-audio/hsk-1/hsk1-hd4-f-14ddb7c8624a.mp3",
   "female:现在八点。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F6cc6e7cfd47cdd75b50f168f300d9f07dd0d3417957ff2f8e876fdeeda57c59c.mp3",
@@ -522,7 +522,7 @@
   "female:菜": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353177/mandario/course-audio/hsk-1/word-gemini-390a4484a9804c262335e0e0.mp3",
   "female:衣服": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353176/mandario/course-audio/hsk-1/word-gemini-7f9614cecc492a02cde4ccf1.mp3",
   "female:见": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318285/mandario/course-audio/hsk-1/hsk1-hd4-f-270965c98e31.mp3",
-  "female:见 / 七": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318285/mandario/course-audio/hsk-1/hsk1-hd4-f-4c38c4d64ae7.mp3",
+  "female:见 / 七": "/api/audio/vocabulary?key=course%2Fhsk-1%2Ffa52ba8faef35b5f2860527a4a92396d83054f793b19e082888283bc7252ba72.mp3",
   "female:见面": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353172/mandario/course-audio/hsk-1/word-gemini-94f98bf31db773162c457121.mp3",
   "female:觉得": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353181/mandario/course-audio/hsk-1/word-gemini-ab0de106a803322b348c30af.mp3",
   "female:认识": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353167/mandario/course-audio/hsk-1/word-gemini-103c9af41957a11ab6b178cb.mp3",
@@ -830,5 +830,8 @@
   "female:星期六两点林安见面。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F67c0d31d4c68233a331fc510c0bc79f7d19dfe2eb7f7a34b34b952132780073c.mp3",
   "female:星期六六点十分我们见面。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F0abcaeaa0b7e028826f2fbc0348ee4e7a9e0ff969cb9e2a7c9b3a31d5e581461.mp3",
   "female:我不是中国人。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F3da39b993d66d5a56f67ef2ed1db87679a6701669b57e5c3089cf489bfd742c4.mp3",
-  "female:星期六九点我们去喝茶。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fcfe629214cffdebf21258f6d6dff5ff2a2552abed2bf90e32b8ac09d3a5f61d1.mp3"
+  "female:星期六九点我们去喝茶。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fcfe629214cffdebf21258f6d6dff5ff2a2552abed2bf90e32b8ac09d3a5f61d1.mp3",
+  "female:星期六两点我们去喝茶。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fb9dd3592e4eb6a2517f2dbb8af6be8b71da9c6d523b076ac75043db244dfbc68.mp3",
+  "female:星期六六点十分林安去喝茶。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F1b48774419c53a7aaf9a3dc103e5e69df5ccbcee0f7ab1f06efb0767da4a9e1c.mp3",
+  "female:星期六六点十分林安见面。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F2d228a3eb08db2aefc6b4a4c091ac1e0607a08b97352d4b726be44c0f58e54a6.mp3"
 }
