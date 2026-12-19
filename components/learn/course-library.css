@@ -24,6 +24,13 @@
   margin-block: 0 0.5rem;
 }
 
+@media (max-width: 480px) {
+  .mini-course-lesson .learn-lesson-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
 .mini-course-lesson .learn-trail {
   margin-block: 1rem;
 }

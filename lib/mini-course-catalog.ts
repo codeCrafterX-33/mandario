@@ -1,3 +1,4 @@
+import familyRelationships from "../content/course/mini-courses/family-and-relationships.json";
 import sentenceStructure from "../content/course/mini-courses/chinese-sentence-structure.json";
 import orderingFood from "../content/course/mini-courses/ordering-food.json";
 import moneyAndShopping from "../content/course/mini-courses/money-and-shopping.json";
@@ -178,7 +179,27 @@ export const sentenceStructureCourse = {
   chapters: sentenceStructure,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse] as const;
+export const familyRelationshipsCourse = {
+  id: "family-and-relationships",
+  title: "Family and Relationships",
+  description: "Talk about your household, name relatives and introduce people in Mandarin.",
+  intro: "Start with the people in your household, then introduce family and friends using a photo.",
+  tip: "Think of a family photo. Name two people in it and say how you know them.",
+  review: "Choose a photo and introduce three people in it, then ask a friend to do the same.",
+  audioRoot: "/mini-courses/family-and-relationships",
+  pendingEntries: [
+    "family-siblings-05",
+    "family-grandparents-03",
+    "family-grandparents-04",
+    "family-grandparents-05",
+    "family-introductions-03",
+    "family-introductions-04",
+    "family-introductions-05"
+  ],
+  chapters: familyRelationships,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

@@ -107,6 +107,19 @@ const reading: Record<string, string[]> = {
     "sentence-yes-no|Which option uses verb repetition?|你看不看书？|你看书吗？|你看什么书？|看不看 repeats the verb around 不.",
     "sentence-question-words|Replace 茶 with a question word in 你喝茶 to ask what someone drinks.|你喝什么？|什么喝茶？|你在哪里？|Leave the verb in place and put 什么 where the object goes.",
   ],
+  "family-and-relationships": [
+    "family-household|Which question asks how many people are in someone’s family?|你家有几口人？|这是谁？|你有妹妹吗？|几口人 asks for the number of people in the household.",
+    "family-household|你家有四口人。 How many people are in the household?|Four|Three|Five|四 means four and 口 counts members of the household.",
+    "family-siblings|Which word names your older sister?|姐姐|妹妹|哥哥|姐姐 is an older sister. 妹妹 is a younger sister.",
+    "family-siblings|Your brother is younger than you. What do you call him?|弟弟|哥哥|儿子|弟弟 names a younger brother.",
+    "family-grandparents|Who is 爷爷 in the terms taught here?|Father’s father|Mother’s father|Father’s mother|爷爷 usually refers to the father’s father.",
+    "family-grandparents|How do you introduce your mother’s mother?|这是我外婆。|这是我外公。|这是我爷爷。|外婆 is the mother’s mother in the terms taught here.",
+    "family-partners|What does 她有一个儿子 mean?|She has a son.|She has a daughter.|She has a younger brother.|儿子 means son.",
+    "family-partners|Which phrase says they have two children?|他们有两个孩子。|他们有一个女儿。|他们有两个弟弟。|两个 is two and 孩子 means children.",
+    "family-introductions|How do you ask who someone is in a photo?|这是谁？|你家有几口人？|这是我哥哥。|谁 asks who. 这 refers to the person you are pointing to.",
+    "family-introductions|Which sentence introduces a friend?|这是我的朋友。|这是我妈妈。|这是我爷爷。|朋友 means friend.",
+    "family-introductions|Which phrase means my older sister?|我姐姐|我妹妹|我哥哥|Use 我 before a close family relationship. 姐姐 means older sister.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -117,6 +130,7 @@ const listening: Record<string, string[]> = {
   "money-and-shopping": ["shop-prices", "shop-compare", "shop-discounts", "shop-payment"],
   "ordering-food": ["food-menu", "food-drinks", "food-taste", "food-bill"],
   "chinese-sentence-structure": ["sentence-predicates", "sentence-time", "sentence-place", "sentence-question-words"],
+  "family-and-relationships": ["family-household", "family-siblings", "family-grandparents", "family-introductions"],
 };
 
 export function miniCourseQuiz(courseId: string) {

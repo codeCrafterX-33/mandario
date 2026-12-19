@@ -1,0 +1,292 @@
+[
+  {
+    "id": "family-household",
+    "title": "Talk about your household",
+    "guide": [
+      "Use 家 for home or family. Ask 你家有几口人？ to find out how many people are in someone’s family.",
+      "口 is commonly used to count members of a household. The reply 我家有三口人 means there are three people in my family."
+    ],
+    "examples": [
+      [
+        "Home or family",
+        "家",
+        "jiā"
+      ],
+      [
+        "Dad",
+        "爸爸",
+        "bà ba"
+      ],
+      [
+        "Mum",
+        "妈妈",
+        "mā ma"
+      ],
+      [
+        "How many people are in your family?",
+        "你家有几口人",
+        "nǐ jiā yǒu jǐ kǒu rén"
+      ],
+      [
+        "There are three people in my family",
+        "我家有三口人",
+        "wǒ jiā yǒu sān kǒu rén"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which reply gives the size of a family?",
+        "options": [
+          "我家有三口人",
+          "这是我妈妈",
+          "我有一个姐姐"
+        ],
+        "answer": "我家有三口人",
+        "feedback": "三口人 counts the people in the household."
+      },
+      {
+        "prompt": "Listen. Who is it?",
+        "clip": "爸爸",
+        "options": [
+          "Mum",
+          "Dad",
+          "An older brother"
+        ],
+        "answer": "Dad",
+        "feedback": "爸爸 means dad."
+      }
+    ]
+  },
+  {
+    "id": "family-siblings",
+    "title": "Name older and younger siblings",
+    "guide": [
+      "哥哥 and 姐姐 name an older brother and older sister. 弟弟 and 妹妹 name a younger brother and younger sister.",
+      "Use 我有一个姐姐 to say you have one older sister. 我没有兄弟姐妹 says you have no brothers or sisters."
+    ],
+    "examples": [
+      [
+        "Older brother",
+        "哥哥",
+        "gē ge"
+      ],
+      [
+        "Older sister",
+        "姐姐",
+        "jiě jie"
+      ],
+      [
+        "Younger brother",
+        "弟弟",
+        "dì di"
+      ],
+      [
+        "Younger sister",
+        "妹妹",
+        "mèi mei"
+      ],
+      [
+        "I have an older sister",
+        "我有一个姐姐",
+        "wǒ yǒu yí ge jiě jie"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which word names a younger brother?",
+        "options": [
+          "弟弟",
+          "哥哥",
+          "妹妹"
+        ],
+        "answer": "弟弟",
+        "feedback": "弟弟 names a younger brother. 哥哥 names an older brother."
+      },
+      {
+        "prompt": "Listen. Which relative did you hear?",
+        "clip": "妹妹",
+        "options": [
+          "Older sister",
+          "Younger sister",
+          "Younger brother"
+        ],
+        "answer": "Younger sister",
+        "feedback": "妹妹 means younger sister."
+      }
+    ]
+  },
+  {
+    "id": "family-grandparents",
+    "title": "Name grandparents",
+    "guide": [
+      "In many mainland families, 爷爷 and 奶奶 refer to your father’s parents. 外公 and 外婆 refer to your mother’s parents.",
+      "Families use regional alternatives. You may also hear 姥爷 and 姥姥 for a mother’s parents, especially in northern China."
+    ],
+    "examples": [
+      [
+        "Father’s father",
+        "爷爷",
+        "yé ye"
+      ],
+      [
+        "Father’s mother",
+        "奶奶",
+        "nǎi nai"
+      ],
+      [
+        "Mother’s father",
+        "外公",
+        "wài gōng"
+      ],
+      [
+        "Mother’s mother",
+        "外婆",
+        "wài pó"
+      ],
+      [
+        "This is my maternal grandmother",
+        "这是我外婆",
+        "zhè shì wǒ wài pó"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which word commonly names your mother’s father?",
+        "options": [
+          "外公",
+          "爷爷",
+          "外婆"
+        ],
+        "answer": "外公",
+        "feedback": "外公 names your mother’s father."
+      },
+      {
+        "prompt": "Listen. Which relative did you hear?",
+        "clip": "奶奶",
+        "options": [
+          "Mother’s mother",
+          "Father’s mother",
+          "Father’s father"
+        ],
+        "answer": "Father’s mother",
+        "feedback": "奶奶 commonly names your father’s mother."
+      }
+    ]
+  },
+  {
+    "id": "family-partners",
+    "title": "Talk about partners and children",
+    "guide": [
+      "丈夫 and 妻子 mean husband and wife. You may hear 老公 and 老婆 in everyday conversation. Choose a term that fits the person and setting.",
+      "孩子 means child or children. 儿子 means son and 女儿 means daughter. Use 有 to say how many children someone has."
+    ],
+    "examples": [
+      [
+        "Husband",
+        "丈夫",
+        "zhàng fu"
+      ],
+      [
+        "Wife",
+        "妻子",
+        "qī zi"
+      ],
+      [
+        "Child",
+        "孩子",
+        "hái zi"
+      ],
+      [
+        "Son",
+        "儿子",
+        "ér zi"
+      ],
+      [
+        "Daughter",
+        "女儿",
+        "nǚ ér"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which word means daughter?",
+        "options": [
+          "女儿",
+          "儿子",
+          "妻子"
+        ],
+        "answer": "女儿",
+        "feedback": "女儿 means daughter. 儿子 means son."
+      },
+      {
+        "prompt": "Listen. Which family member did you hear?",
+        "clip": "孩子",
+        "options": [
+          "A husband",
+          "A child",
+          "A wife"
+        ],
+        "answer": "A child",
+        "feedback": "孩子 can refer to one child or to children, depending on context."
+      }
+    ]
+  },
+  {
+    "id": "family-introductions",
+    "title": "Introduce people in a photo",
+    "guide": [
+      "Start an introduction with 这是. 这是我妈妈 means this is my mum. You can often omit 的 between a pronoun and a close family relationship.",
+      "Ask 这是谁？ to find out who someone is. Use 我的朋友 to describe a friend and 我姐姐 to describe your older sister."
+    ],
+    "examples": [
+      [
+        "Friend",
+        "朋友",
+        "péng you"
+      ],
+      [
+        "Relative",
+        "亲戚",
+        "qīn qi"
+      ],
+      [
+        "Who is this?",
+        "这是谁",
+        "zhè shì shéi"
+      ],
+      [
+        "This is my mum",
+        "这是我妈妈",
+        "zhè shì wǒ mā ma"
+      ],
+      [
+        "This is my friend",
+        "这是我的朋友",
+        "zhè shì wǒ de péng you"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence introduces your mum?",
+        "options": [
+          "这是我妈妈",
+          "这是谁？",
+          "这是我的朋友"
+        ],
+        "answer": "这是我妈妈",
+        "feedback": "这是 begins the introduction and 我妈妈 identifies your mum."
+      },
+      {
+        "prompt": "Listen. What relationship was named?",
+        "clip": "朋友",
+        "options": [
+          "Child",
+          "Friend",
+          "Grandparent"
+        ],
+        "answer": "Friend",
+        "feedback": "朋友 means friend. 亲戚 means relative."
+      }
+    ]
+  }
+]

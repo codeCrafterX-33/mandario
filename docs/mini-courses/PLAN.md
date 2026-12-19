@@ -23,7 +23,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 - Check unlock eligibility and score on the server. Save each attempt, best score and passing status in the signed-in learner’s database progress.
 - Show the course stamp on the completion screen and on the course card in Learn and Mini-courses. Celebrate a first pass and respect reduced motion.
 - Verify quiz locking, failed saves, pass and fail, retries, repeat visits and account switches on web and Expo.
-- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The eight existing final quizzes reuse 32 recordings and require no additional clips.
+- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The nine existing final quizzes reuse 36 recordings and require no additional clips.
 | Final quiz | Reused listening clips |
 | --- | --- |
 | Chinese Numbers | Chapter practice clips for digits, tens, hundreds and thousands |
@@ -34,6 +34,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 | Money and Shopping | Chapter practice clips for 钱、便宜、打折 and 现金 |
 | Ordering Food | Chapter practice clips for 菜单、咖啡、辣 and 现金 |
 | Chinese Sentence Structure | Chapter practice clips for 是、明天、在 and 什么 |
+| Family and Relationships | Chapter practice clips for 爸爸、妹妹、奶奶 and 朋友 |
 
 
 ## First eight courses
@@ -51,11 +52,11 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 
 ## Additional recommended mini-courses
 
-These proposals have chapter counts and learning goals. Their build order is open.
+This list tracks the remaining recommendations and completed courses beyond the first eight.
 
 | Course | Chapters | Learner goal |
 | --- | ---: | --- |
-| Family and Relationships | 5 | Name family members and relatives and introduce them to others. |
+| Family and Relationships | 5 | Built with its final quiz. Name relatives and introduce people in a photo. [Audio handoff](../family-and-relationships-audio-handoff.md). |
 | Asking for Directions | 5 | Ask about locations and distances, choose transport and follow directions. |
 | Chinese Radicals | 8 | Recognise characters by identifying familiar radicals and other components. |
 | Colours and Descriptions | 5 | Describe and compare objects by colour, size and shape. |
@@ -79,7 +80,7 @@ The chapter counts and build order for these seven proposals are still open.
 
 ## Teaching references by course
 
-Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the eight built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
+Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the nine built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
 
 Local PDFs live in `reference-assets/mini-courses/` and are ignored by Git. Use the linked sources to restore them on another machine.
 
