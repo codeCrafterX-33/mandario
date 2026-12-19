@@ -6,6 +6,7 @@ import { getPublishedLessonsBySlug } from "@/lib/published-course-reader";
 import type { CourseProgress } from "@/lib/chinese-course-progress";
 import { isClerkConfigured, isDatabaseConfigured } from "@/lib/env-flags";
 import { prismadb } from "@/lib/prismadb";
+import { findMiniCourse, miniCourseProgressSlug } from "@/lib/mini-course-catalog";
 
 class WordBankCapacityError extends Error {}
 
@@ -70,6 +71,7 @@ async function saveProgress(request: Request) {
   const body = (await readBoundedJson(request)) as (
     | { type: "visit"; lessonSlug?: unknown }
     | { type: "step"; lessonSlug?: unknown; stepId?: unknown }
+    | { type: "mini-course-stamp"; courseId?: unknown; chapterId?: unknown; answers?: unknown }
     | { type: "merge"; progress?: unknown }
     | {
         type: "word";
@@ -106,6 +108,22 @@ async function saveProgress(request: Request) {
     const nextSteps = await mergeCourseStepsAtomic(prismadb, userId, lesson.slug, [body.stepId], true);
 
     return NextResponse.json({ synced: true, completedSteps: nextSteps });
+  }
+
+  if (body.type === "mini-course-stamp") {
+    const { courseId } = body;
+    if (typeof courseId !== "string") {
+      return NextResponse.json({ error: "Unknown mini-course." }, { status: 400 });
+    }
+    const chapter = findMiniCourse(courseId)?.find(({ id }) => id === body.chapterId);
+    const answers = body.answers;
+    if (!chapter || !Array.isArray(answers) || answers.length !== chapter.questions.length ||
+        !chapter.questions.every((question, index) => answers[index] === question.answer)) {
+      return NextResponse.json({ error: "Answer all chapter questions correctly to collect this stamp." }, { status: 400 });
+    }
+
+    const completedSteps = await mergeCourseStepsAtomic(prismadb, userId, miniCourseProgressSlug(courseId), [chapter.id]);
+    return NextResponse.json({ synced: true, completedSteps });
   }
 
   if (body.type === "merge") {

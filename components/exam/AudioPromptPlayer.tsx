@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { type ReactNode, useCallback, useEffect, useRef, useState } from "react";
 import { Pause, Play, Volume2 } from "lucide-react";
 
 type AudioPromptPlayerProps = {
@@ -8,7 +8,12 @@ type AudioPromptPlayerProps = {
   speechText: string;
   label?: string;
   preload?: "none";
+  compactContent?: ReactNode;
+  playbackGroup?: string;
+  onRecordingTime?: (seconds: number | null) => void;
 };
+
+const groupPlayback = new Map<string, () => void>();
 
 export function stopAudioElement(audioElement: HTMLAudioElement | null): void {
   if (!audioElement) return;
@@ -39,7 +44,7 @@ function pickBestChineseVoice(): SpeechSynthesisVoice | null {
   return [...zhVoices].sort((a, b) => scoreVoice(b) - scoreVoice(a))[0] ?? null;
 }
 
-export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track", preload }: AudioPromptPlayerProps) {
+export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track", preload, compactContent, playbackGroup, onRecordingTime }: AudioPromptPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackTokenRef = useRef(0);
   const sourceRef = useRef<"recording" | "speech" | null>(null);
@@ -48,11 +53,18 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
   const [playCount, setPlayCount] = useState(0);
   const [speechSupported, setSpeechSupported] = useState(false);
 
+  useEffect(() => {
+    onRecordingTime?.(playback === "playing" && sourceRef.current === "recording"
+      ? audioRef.current?.currentTime ?? null
+      : null);
+  }, [playback, onRecordingTime]);
+
   const stopPlayback = useCallback((capturedAudio?: HTMLAudioElement | null) => {
     playbackTokenRef.current += 1;
+    const wasSpeaking = sourceRef.current === "speech";
     sourceRef.current = null;
     stopAudioElement(capturedAudio ?? audioRef.current);
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+    if (wasSpeaking && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
     setPlayback("idle");
@@ -75,9 +87,12 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
       typeof window !== "undefined" && "speechSynthesis" in window,
     );
     return () => {
+      if (playbackGroup && groupPlayback.get(playbackGroup) === stopPlayback) {
+        groupPlayback.delete(playbackGroup);
+      }
       stopPlayback(capturedAudio);
     };
-  }, [audioUrl, speechText, stopPlayback]);
+  }, [audioUrl, speechText, stopPlayback, playbackGroup]);
 
   const startSpeechFallback = useCallback(
     (token: number) => {
@@ -143,6 +158,11 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
     }
 
     stopPlayback();
+    if (playbackGroup) {
+      const previous = groupPlayback.get(playbackGroup);
+      if (previous !== stopPlayback) previous?.();
+      groupPlayback.set(playbackGroup, stopPlayback);
+    }
     const token = playbackTokenRef.current;
 
     if (audioUrl && audioRef.current) {
@@ -176,20 +196,47 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
       ? `${audioUrl}?v=2`
       : audioUrl;
 
+  const recording = resolvedSrc ? (
+    <audio
+      onPlaying={() => { if (sourceRef.current === "recording") setPlayback("playing"); }}
+      onWaiting={() => { if (sourceRef.current === "recording") setPlayback("loading"); }}
+      onTimeUpdate={onRecordingTime ? (event) => {
+        if (playback === "playing" && sourceRef.current === "recording") {
+          onRecordingTime(event.currentTarget.currentTime);
+        }
+      } : undefined}
+      onEnded={finishRecording}
+      onError={() => recordingFailed(playbackTokenRef.current)}
+      onPause={() => { if (audioRef.current?.paused) finishRecording(); }}
+      preload={preload}
+      ref={audioRef}
+      src={resolvedSrc}
+    />
+  ) : null;
+
+  if (compactContent != null) {
+    const active = playback === "playing" || playback === "loading";
+    return (
+      <>
+        {recording}
+        <button
+          type="button"
+          aria-label={active ? `Stop ${speechText}` : label}
+          disabled={!audioUrl && !speechSupported}
+          onClick={handleTogglePlay}
+          className="inline-flex min-h-11 max-w-full items-center gap-2 rounded-lg text-left text-ink hover:text-vermilion-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermilion-600 disabled:opacity-60"
+        >
+          {compactContent}
+          {active ? <Pause size={16} aria-hidden="true" className="shrink-0" /> : <Volume2 size={16} aria-hidden="true" className="shrink-0 text-vermilion-600" />}
+        </button>
+        {playback === "retry" && <p role="status" className="text-xs">Audio couldn’t load. Try again.</p>}
+      </>
+    );
+  }
+
   return (
     <div className="audio-prompt-controls mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-vermilion-200 bg-vermilion-50/70 px-4 py-3">
-      {resolvedSrc ? (
-        <audio
-          onPlaying={() => { if (sourceRef.current === "recording") setPlayback("playing"); }}
-          onWaiting={() => { if (sourceRef.current === "recording") setPlayback("loading"); }}
-          onEnded={finishRecording}
-          onError={() => recordingFailed(playbackTokenRef.current)}
-          onPause={() => { if (audioRef.current?.paused) finishRecording(); }}
-          preload={preload}
-          ref={audioRef}
-          src={resolvedSrc}
-        />
-      ) : null}
+      {recording}
 
       <div className="audio-prompt-main flex items-center gap-3">
         <button

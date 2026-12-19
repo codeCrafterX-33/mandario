@@ -1,3 +1,4 @@
+import miniCourseAudio from "../content/course/mini-courses/chinese-numbers-audio.json" with { type: "json" };
 import elementaryAudio from "../content/course/elementary-1/audio-manifest.json" with { type: "json" };
 import hsk1Audio from "../content/course/hsk-1/audio-manifest.json" with { type: "json" };
 import characters from "./r2-character-recordings.json" with { type: "json" };
@@ -5,6 +6,7 @@ import objects from "./r2-vocabulary-objects.json" with { type: "json" };
 import migrated from "./r2-existing-audio-objects.json" with { type: "json" };
 
 export function vocabularyObjectKey(recording: string): string | undefined {
+  if (Object.hasOwn(miniCourseAudio, recording)) return (miniCourseAudio as Record<string, string>)[recording];
   if (Object.hasOwn(migrated, recording)) return (migrated as Record<string, string>)[recording];
   const id = recording.match(/^https:\/\/res\.cloudinary\.com\/dt4lwkxz4\/video\/upload\/v\d+\/mandario\/course-audio\/(?:hsk-[1-6]\/)?word-gemini-([a-f0-9]{24})\.mp3$/)?.[1];
   if (id && Object.hasOwn(objects, id)) {
@@ -27,6 +29,7 @@ for (const recording of [...Object.values(elementaryAudio), ...Object.values(hsk
 
 const playableKeys = new Set([
   ...courseKeys,
+  ...Object.values(miniCourseAudio),
   ...Object.entries(objects).map(([prefix, suffix]) => `vocabulary/${prefix}${suffix}.mp3`),
   ...Object.values(migrated),
   ...Object.values(characters),

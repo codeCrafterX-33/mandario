@@ -1,0 +1,52 @@
+[
+  {
+    "id": "digits",
+    "title": "Count from 0 to 10",
+    "guide": ["Learn the digits in order, then cover the meanings and say each digit aloud.", "Listen for the difference between 四, which has a falling tone, and 十, which has a rising tone."],
+    "examples": [["0","零","líng"],["1","一","yī"],["2","二","èr"],["3","三","sān"],["4","四","sì"],["5","五","wǔ"],["6","六","liù"],["7","七","qī"],["8","八","bā"],["9","九","jiǔ"],["10","十","shí"]],
+    "questions": [
+      {"prompt":"Which character means 8?", "options":["六","八","九"],"answer":"八","feedback":"八 (bā) means eight. 六 is six and 九 is nine."},
+      {"prompt":"Listen. Which number did you hear?", "clip":"七","options":["4","7","10"],"answer":"7","feedback":"七 (qī) means seven."}
+    ]
+  },
+  {
+    "id": "tens",
+    "title": "Build numbers from 11 to 99",
+    "guide": ["For 11–19, start with 十 and add the ones digit. 十六 is ten plus six.", "For 20–99, put the number of tens before 十, then add the ones digit if there is one. 三十五 is three tens plus five. For an exact multiple such as 二十, stop at 十."],
+    "examples": [["11","十一","shí yī"],["16","十六","shí liù"],["20","二十","èr shí"],["35","三十五","sān shí wǔ"],["99","九十九","jiǔ shí jiǔ"]],
+    "questions": [
+      {"prompt":"How do you say 47?", "options":["四十七","七十四","四十"],"answer":"四十七","feedback":"四十七 is four tens plus seven."},
+      {"prompt":"Listen. Which number did you hear?", "clip":"六十二","options":["26","60","62"],"answer":"62","feedback":"六十二 is six tens plus two."}
+    ]
+  },
+  {
+    "id": "hundreds",
+    "title": "Read hundreds and missing places",
+    "guide": ["Say how many hundreds you have, then 百, then the rest. In 116, say 一百一十六 and include 一 before 十.", "Say 零 once to bridge a missing place when a nonzero digit follows. In 105, the tens place is missing. In 150, the final zero is silent. Use 二 in digit strings and in 二十. For 200, both 二百 and 两百 are possible. 两百 is common in speech."],
+    "examples": [["100","一百","yì bǎi"],["105","一百零五","yì bǎi líng wǔ"],["116","一百一十六","yì bǎi yì shí liù"],["150","一百五十","yì bǎi wǔ shí"],["200","两百","liǎng bǎi"]],
+    "questions": [
+      {"prompt":"Which number needs 零 when spoken?", "options":["125","120","102"],"answer":"102","feedback":"102 is 一百零二. 零 bridges the missing tens place."},
+      {"prompt":"Listen. Which number did you hear?", "clip":"三百四十","options":["304","314","340"],"answer":"340","feedback":"三百四十 is three hundreds plus four tens."}
+    ]
+  },
+  {
+    "id": "thousands",
+    "title": "Build numbers into the thousands",
+    "guide": ["Start with the thousands digit and 千. Work down through 百, 十 and the ones digit.", "Use one 零 for a gap, even when two places are missing. Compare 1,040 and 1,005. Leave trailing zeros silent."],
+    "examples": [["1,000","一千","yì qiān"],["1,005","一千零五","yì qiān líng wǔ"],["1,040","一千零四十","yì qiān líng sì shí"],["2,350","两千三百五十","liǎng qiān sān bǎi wǔ shí"]],
+    "questions": [
+      {"prompt":"How do you say 3,008?", "options":["三千八百","三千零八","三千零八十"],"answer":"三千零八","feedback":"One 零 bridges the missing hundreds and tens."},
+      {"prompt":"Listen. Which number did you hear?", "clip":"五千零六十","options":["5,006","5,060","5,600"],"answer":"5,060","feedback":"五千零六十 is five thousand plus sixty. The hundreds place is missing."}
+    ]
+  },
+  {
+    "id": "everyday",
+    "title": "Use numbers in everyday Mandarin",
+    "guide": ["For quantities, put the number before the measure word. 两 is usual for two before a measure word, as in 两杯茶. Use 二 in dates such as 二月 and in numbers such as 二十二.", "Use 点 for the hour and 半 for half past. For prices, 元 (or 块 in conversation) means yuan. When reading an ID or phone number, say each digit separately. 一 is often pronounced yāo in phone numbers for clarity."],
+    "examples": [["Two cups of tea","两杯茶","liǎng bēi chá"],["February 12","二月十二日","èr yuè shí èr rì"],["2:30","两点半","liǎng diǎn bàn"],["¥35","三十五元","sān shí wǔ yuán"],["Digits 108","幺零八","yāo líng bā"]],
+    "questions": [
+      {"prompt":"How would you order two cups of tea?", "options":["二十杯茶","两杯茶","十二杯茶"],"answer":"两杯茶","feedback":"Use 两 before the measure word 杯 when asking for two cups."},
+      {"prompt":"Listen to the price. How much is it?", "clip":"四十八块","options":["¥18","¥40","¥48"],"answer":"¥48","feedback":"四十八块 is forty-eight yuan. 块 is commonly used in conversation."}
+    ]
+  }
+]
