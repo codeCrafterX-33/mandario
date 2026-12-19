@@ -206,7 +206,7 @@ export const survivalChineseCourse = {
   tip: "Read a phrase aloud first. Then practise showing it on your phone as a backup.",
   review: "Rehearse asking a taxi driver to go to your hotel and asking reception to speak more slowly.",
   audioRoot: "/mini-courses/survival-chinese",
-  pendingEntries: ["survival-taxi-03", "survival-hotel-02", "survival-food-03", "survival-food-04", "survival-clarify-03", "survival-clarify-04", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
+  pendingEntries: ["survival-taxi-03", "survival-hotel-02", "survival-food-03", "survival-clarify-03", "survival-clarify-04", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
   chapters: survivalChinese,
 };
 
