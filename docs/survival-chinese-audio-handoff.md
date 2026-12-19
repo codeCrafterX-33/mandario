@@ -65,3 +65,7 @@ Mainland China emergency numbers were checked against [Shanghai Municipal Govern
 - `entries/survival-transport-04.mp3` · 我要一张票 · Gemini batch 182 · `b56933e84d9bb3f80d3fc58cbe0532423a68f09b6655f67f185daa4d2bf6354f`
 - `entries/survival-clarify-02.mp3` · 我没听懂 · Gemini batch 183 · `ad126b937aa005fad2c85e14d44a6cdb7c805a23ab30401fa8e124553ed4cf14`
 - `entries/survival-urgent-03.mp3` · 请帮帮我 · Gemini batch 182 · `1948d89bd8e448f923b89551251ec45b9b9c7093649d601976c41be4001be829`
+
+## Verified Gemini batch publication
+
+- `entries/survival-transport-05.mp3` · 地铁站在哪里 · reused Gemini recording from `public/mini-courses/asking-for-directions/entries/directions-places-04.mp3` · `6638a95bfee832da98a2c7da5e14a07143359133c8c73d91519385034ad84810`

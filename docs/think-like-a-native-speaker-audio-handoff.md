@@ -43,3 +43,8 @@ The final quiz uses the ready practice clips for requests, reassurance, agreeing
 - `entries/register-decline-03.mp3` · 改天吧 · Gemini batch 186 · `5832d532b23ac98d4683b006646480cc0581cf35bb46215281358b6a8c415e4f`
 - `entries/register-repair-02.mp3` · 我没听清 · Gemini batch 186 · `643c903988744ae0b27c31b0adac1ab265ed5ab6a9a85820ccb3fa5668ba65b6`
 - `entries/register-repair-04.mp3` · 可以说慢一点吗？ · Gemini batch 186 · `b7cccdbb488ca306bb1df7e1ab40947e5e8301676a574eba1dc9b1dcf1706062`
+
+## Verified Gemini batch publication
+
+- `entries/register-requests-02.mp3` · 不好意思 · reused Gemini recording from `public/mini-courses/everyday-chinese-expressions/entries/expressions-sorry-02.mp3` · `9f4d843fcfed1790320e1d51fff80f4ed86e1f97b05a39ebe4d720410b1bdc8f`
+- `entries/register-agree-04.mp3` · 没问题 · reused Gemini recording from `public/mini-courses/everyday-chinese-expressions/entries/expressions-agree-04.mp3` · `8b9351ff6f32ad640327b4cb6d823af316917bb25f6f4f82f185c7ef3172f394`

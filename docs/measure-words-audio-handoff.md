@@ -47,3 +47,7 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/point-and-ask-01.mp3` to `point-and-ask-practice.mp3` for 多少. Ready.
 
 The final quiz uses the ready practice clips for books and sheets, containers, animals and guests, and pointing and asking. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/clothing-01.mp3` · 一件衣服 · reused Gemini recording from `public/mini-courses/money-and-shopping/entries/shop-quantities-04.mp3` · `45ba722c4da74bd1d11428b414d771c32cd76026b04cff8b135d6791f892e7e2`

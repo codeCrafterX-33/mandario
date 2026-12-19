@@ -71,3 +71,17 @@ Batch `conversations-161/gemini-v1` returned the nine remaining candidates along
 - `neutral-practice.mp3` and `entries/neutral-04.mp3` reuse the exact Gemini take already in the final quiz. SHA-256 `a48233475f919b384fd4d527c054909142f91066e7f01bbb43bcbbefb3fa58f8`.
 
 The other staged tone cuts still require listening review before release.
+
+## Verified Gemini batch publication
+
+- `entries/four-tones-01.mp3` · 妈 · reused Gemini recording from `public/mini-courses/mastering-pinyin/entries/syllables-01.mp3` · `2b29d3c49b762bd24e4055b93d970ea5ffd1a1df5d974dc4bdf6ae469043ae16`
+- `entries/low-02.mp3` · 好 · reused Gemini recording from `public/mini-courses/mastering-pinyin/entries/syllables-05.mp3` · `175f55e612805ab2a6c93e13919260e8ec2c9f5f2126f57050e6fff6c542d903`
+- `entries/low-03.mp3` · 老师 · reused Gemini recording from `public/mini-courses/chinese-without-translation/entries/picture-people-01.mp3` · `c9d391f6170a948017ac012e097a048a678dc0eeb7810e72ee3d597d6a48965a`
+- `entries/falling-01.mp3` · 买 · reused Gemini recording from `public/mini-courses/mastering-pinyin/entries/glides-01.mp3` · `8834bda4dde552af0152b5fc6aa83aad3cd586fdd4b9b133fce58ffb27b72fce`
+- `entries/falling-05.mp3` · 小 · reused Gemini recording from `public/mini-courses/mastering-pinyin/entries/front-06.mp3` · `ac8d32c8f73093d8dce68ca22cdb68bd06fa6bda18b2b3fec05ce60db3c91221`
+- `entries/falling-06.mp3` · 笑 · reused Gemini recording from `public/mini-courses/chinese-internet-slang/entries/slang-laughter-02.mp3` · `f45b60036f50c0283b1d9112299cf94968978d180674fb789fdd3adb6234ad0a`
+- `entries/neutral-01.mp3` · 妈妈 · reused Gemini recording from `public/mini-courses/family-and-relationships/entries/family-household-03.mp3` · `52b882618eac5826d7d102d6d8cd880f5d7b21cd4713a6e2c39ea2203f117e1f`
+- `entries/neutral-02.mp3` · 爸爸 · reused Gemini recording from `public/mini-courses/family-and-relationships/entries/family-household-02.mp3` · `0daa7ab1673e4791453851a7b94f2a802c6dcc444565e2348153a012aad0d083`
+- `entries/neutral-03.mp3` · 姐姐 · reused Gemini recording from `public/mini-courses/family-and-relationships/entries/family-siblings-02.mp3` · `6c2a93aa15361c8177527196008bec0296176a6ec36e1b6a935962e58c71f18b`
+- `entries/neutral-05.mp3` · 弟弟 · reused Gemini recording from `public/mini-courses/family-and-relationships/entries/family-siblings-03.mp3` · `9188233af3732ee0dd863e02486aa324172ae8b65896a848597029bfdc0778c4`
+- `entries/changes-01.mp3` · 你好 · reused Gemini recording from `public/mini-courses/everyday-chinese-expressions/entries/expressions-greet-01.mp3` · `5fcba7d88ffac8856d7efe373075df55bbabcdd619e09e8ce88c7dc9484b5afb`

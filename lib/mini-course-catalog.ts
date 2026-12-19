@@ -40,7 +40,7 @@ export const tonesCourse = {
   tip: "Move your finger along each pitch line as you speak. Then look away and try the same sound again.",
   review: "Try saying hello and ordering a cup of tea. Listen for the changes in your voice.",
   audioRoot: "/mini-courses/chinese-tones",
-  pendingEntries: ["four-tones-01", "four-tones-02", "four-tones-04", "level-rising-02", "level-rising-03", "level-rising-04", "level-rising-05", "level-rising-06", "low-01", "low-02", "low-03", "low-04", "falling-01", "falling-02", "falling-03", "falling-04", "falling-05", "falling-06", "neutral-01", "neutral-02", "neutral-03", "neutral-05", "changes-01", "changes-02", "changes-03", "changes-04", "changes-05", "changes-06"],
+  pendingEntries: ["four-tones-02", "four-tones-04", "level-rising-02", "level-rising-03", "level-rising-04", "level-rising-05", "level-rising-06", "low-01", "low-04", "falling-02", "falling-03", "falling-04", "changes-02", "changes-03", "changes-04", "changes-05", "changes-06"],
   pendingPractice: ["falling", "changes"],
   chapters: chineseTones,
 };
@@ -77,30 +77,7 @@ export const measureWordsCourse = {
   tip: "Look around you and pick three things to count. Say the number, the measure word, then the thing.",
   review: "Try ordering two drinks and asking for three tickets in Mandarin.",
   audioRoot: "/mini-courses/measure-words",
-  pendingEntries: [
-    "classifier-basics-03",
-    "classifier-basics-04",
-    "classifier-basics-05",
-    "books-and-sheets-03",
-    "books-and-sheets-04",
-    "books-and-sheets-05",
-    "containers-02",
-    "containers-03",
-    "containers-04",
-    "clothing-01",
-    "clothing-02",
-    "clothing-03",
-    "clothing-04",
-    "clothing-05",
-    "animals-and-guests-02",
-    "animals-and-guests-03",
-    "animals-and-guests-04",
-    "animals-and-guests-05",
-    "point-and-ask-02",
-    "point-and-ask-03",
-    "point-and-ask-04",
-    "point-and-ask-05"
-  ],
+  pendingEntries: ["classifier-basics-03", "classifier-basics-04", "classifier-basics-05", "books-and-sheets-03", "books-and-sheets-04", "books-and-sheets-05", "containers-02", "containers-03", "containers-04", "clothing-02", "clothing-03", "clothing-04", "clothing-05", "animals-and-guests-02", "animals-and-guests-03", "animals-and-guests-04", "animals-and-guests-05", "point-and-ask-02", "point-and-ask-03", "point-and-ask-04", "point-and-ask-05"],
   pendingPractice: ["classifier-basics", "clothing"],
   chapters: measureWords,
 };
@@ -236,7 +213,7 @@ export const survivalChineseCourse = {
   tip: "Read a phrase aloud first. Then practise showing it on your phone as a backup.",
   review: "Rehearse asking a taxi driver to go to your hotel and asking reception to speak more slowly.",
   audioRoot: "/mini-courses/survival-chinese",
-  pendingEntries: ["survival-taxi-03", "survival-hotel-02", "survival-transport-05", "survival-food-03", "survival-food-04", "survival-clarify-03", "survival-clarify-04", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
+  pendingEntries: ["survival-taxi-03", "survival-hotel-02", "survival-food-03", "survival-food-04", "survival-clarify-03", "survival-clarify-04", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
   chapters: survivalChinese,
 };
 
@@ -272,7 +249,7 @@ export const chineseWithoutTranslationCourse = {
   tip: "Before you look at the options, try naming one thing you see in Mandarin.",
   review: "Look around you and say one thing, one colour and one action in Mandarin.",
   audioRoot: "/mini-courses/chinese-without-translation",
-  pendingEntries: ["picture-colours-01", "picture-colours-02", "picture-actions-01", "picture-actions-02", "picture-actions-03", "picture-actions-04"],
+  pendingEntries: ["picture-colours-01", "picture-colours-02", "picture-actions-01", "picture-actions-03", "picture-actions-04"],
   pendingPractice: ["picture-actions"],
   chapters: chineseWithoutTranslation,
 };
@@ -285,7 +262,7 @@ export const nativeSpeakerCourse = {
   tip: "Picture who you are talking to. Try the same request with a friend and with someone you’ve just met.",
   review: "Imagine you missed a direction someone gave you. Ask them to repeat it, then thank them.",
   audioRoot: "/mini-courses/think-like-a-native-speaker",
-  pendingEntries: ["register-requests-02", "register-requests-04", "register-agree-02", "register-agree-04", "register-decline-04", "register-repair-03"],
+  pendingEntries: ["register-requests-04", "register-agree-02", "register-decline-04", "register-repair-03"],
 
   chapters: nativeSpeaker,
 };
