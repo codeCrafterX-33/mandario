@@ -65,7 +65,6 @@ export const timeAndDatesCourse = {
   tip: "Look at the clock and say the time in Mandarin. Now imagine a friend asks when you’re free tomorrow.",
   review: "Try inviting a friend to meet this weekend. Give the day, time of day and hour in that order.",
   audioRoot: "/mini-courses/time-and-dates",
-  pendingEntries: ["birthdays-02"],
   chapters: timeAndDates,
 };
 
@@ -77,8 +76,7 @@ export const measureWordsCourse = {
   tip: "Look around you and pick three things to count. Say the number, the measure word, then the thing.",
   review: "Try ordering two drinks and asking for three tickets in Mandarin.",
   audioRoot: "/mini-courses/measure-words",
-  pendingEntries: ["classifier-basics-05", "books-and-sheets-03", "clothing-02", "clothing-05", "animals-and-guests-04", "animals-and-guests-05", "point-and-ask-02", "point-and-ask-03", "point-and-ask-04", "point-and-ask-05"],
-  pendingPractice: ["clothing"],
+  pendingEntries: ["classifier-basics-05", "books-and-sheets-03", "clothing-02", "point-and-ask-02", "point-and-ask-03", "point-and-ask-04", "point-and-ask-05"],
   chapters: measureWords,
 };
 
@@ -109,7 +107,7 @@ export const orderingFoodCourse = {
   tip: "Pick a dish and a drink. Say how many servings you want before you practise the whole order.",
   review: "Try ordering a meal, asking about an ingredient and asking for the bill.",
   audioRoot: "/mini-courses/ordering-food",
-  pendingEntries: ["food-menu-05", "food-drinks-05", "food-ingredients-02"],
+  pendingEntries: ["food-drinks-05", "food-ingredients-02"],
   chapters: orderingFood,
 };
 
@@ -121,7 +119,7 @@ export const sentenceStructureCourse = {
   tip: "Say who is doing the action. Add the time and place before you say what they are doing.",
   review: "Try saying what you did yesterday, where you did it and one question about tomorrow.",
   audioRoot: "/mini-courses/chinese-sentence-structure",
-  pendingEntries: ["sentence-order-03", "sentence-predicates-03", "sentence-time-03", "sentence-time-04", "sentence-place-03", "sentence-negatives-04", "sentence-yes-no-04"],
+  pendingEntries: ["sentence-order-03", "sentence-predicates-03", "sentence-time-03", "sentence-time-04", "sentence-place-03", "sentence-negatives-04"],
   chapters: sentenceStructure,
 };
 
@@ -133,7 +131,6 @@ export const familyRelationshipsCourse = {
   tip: "Think of a family photo. Name two people in it and say how you know them.",
   review: "Choose a photo and introduce three people in it, then ask a friend to do the same.",
   audioRoot: "/mini-courses/family-and-relationships",
-  pendingEntries: ["family-grandparents-04"],
   chapters: familyRelationships,
 };
 
@@ -145,7 +142,7 @@ export const askingForDirectionsCourse = {
   tip: "Think of a route from your home to a nearby shop. Try saying when to turn and how far to walk.",
   review: "Practise asking for the nearest metro station and giving directions back to your home.",
   audioRoot: "/mini-courses/asking-for-directions",
-  pendingEntries: ["directions-turns-05", "directions-transport-04"],
+  pendingEntries: ["directions-turns-05"],
   chapters: askingForDirections,
 };
 
@@ -169,7 +166,6 @@ export const coloursDescriptionsCourse = {
   tip: "Pick two objects you can see. Say their colours and compare their sizes.",
   review: "Describe something without naming it. Ask a friend to guess which object it is.",
   audioRoot: "/mini-courses/colours-and-descriptions",
-  pendingEntries: ["colours-basic-04"],
 
   chapters: coloursDescriptions,
 };
@@ -182,7 +178,7 @@ export const everydayExpressionsCourse = {
   tip: "Say each expression as if someone were in front of you. Try saying it to a friend, then to a stranger.",
   review: "Try a short exchange with a greeting, a polite request and a thank-you.",
   audioRoot: "/mini-courses/everyday-chinese-expressions",
-  pendingEntries: ["expressions-thanks-03", "expressions-request-04", "expressions-request-05", "expressions-react-03", "expressions-react-04"],
+  pendingEntries: ["expressions-react-03", "expressions-react-04"],
   chapters: everydayExpressions,
 };
 
@@ -194,7 +190,7 @@ export const internetSlangCourse = {
   tip: "Before you interpret a string of digits as slang, look at what the person was replying to.",
   review: "Pick one abbreviation and explain its meaning, the tone it conveys and who might recognise it.",
   audioRoot: "/mini-courses/chinese-internet-slang",
-  pendingEntries: ["slang-laughter-01", "slang-laughter-03", "slang-praise-02", "slang-initials-01", "slang-initials-02"],
+  pendingEntries: ["slang-praise-02", "slang-initials-02"],
   chapters: internetSlang,
 };
 
@@ -206,7 +202,7 @@ export const survivalChineseCourse = {
   tip: "Read a phrase aloud first. Then practise showing it on your phone as a backup.",
   review: "Rehearse asking a taxi driver to go to your hotel and asking reception to speak more slowly.",
   audioRoot: "/mini-courses/survival-chinese",
-  pendingEntries: ["survival-taxi-03", "survival-hotel-02", "survival-food-03", "survival-clarify-03", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
+  pendingEntries: ["survival-taxi-03", "survival-food-03", "survival-clarify-03", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
   chapters: survivalChinese,
 };
 
@@ -218,7 +214,7 @@ export const chineseHomophonesCourse = {
   tip: "Compare 在 and 再 aloud. Then say each in a full sentence and notice what gives its meaning away.",
   review: "Write two short phrases that share one sound but have different meanings.",
   audioRoot: "/mini-courses/chinese-homophones",
-  pendingEntries: ["homophones-zai-04", "homophones-zuo-04", "homophones-shu-04"],
+  pendingEntries: ["homophones-shu-04"],
   chapters: chineseHomophones,
 };
 
@@ -242,7 +238,7 @@ export const chineseWithoutTranslationCourse = {
   tip: "Before you look at the options, try naming one thing you see in Mandarin.",
   review: "Look around you and say one thing, one colour and one action in Mandarin.",
   audioRoot: "/mini-courses/chinese-without-translation",
-  pendingEntries: ["picture-colours-01", "picture-colours-02", "picture-actions-01", "picture-actions-03", "picture-actions-04"],
+  pendingEntries: ["picture-colours-02", "picture-actions-01", "picture-actions-03", "picture-actions-04"],
   pendingPractice: ["picture-actions"],
   chapters: chineseWithoutTranslation,
 };
@@ -255,7 +251,7 @@ export const nativeSpeakerCourse = {
   tip: "Picture who you are talking to. Try the same request with a friend and with someone you’ve just met.",
   review: "Imagine you missed a direction someone gave you. Ask them to repeat it, then thank them.",
   audioRoot: "/mini-courses/think-like-a-native-speaker",
-  pendingEntries: ["register-requests-04", "register-agree-02", "register-decline-04"],
+  pendingEntries: ["register-agree-02", "register-decline-04"],
 
   chapters: nativeSpeaker,
 };
@@ -280,7 +276,7 @@ export const listeningBootcampCourse = {
   tip: "Before pressing play, decide what you’re listening for. Try catching who, when or why before opening the transcript.",
   review: "Replay the longest passage at normal speed and give a one-sentence summary before checking the transcript.",
   audioRoot: "/mini-courses/chinese-listening-bootcamp",
-  pendingEntries: ["bootcamp-route-03", "bootcamp-interview-03"],
+  pendingEntries: ["bootcamp-interview-03"],
   chapters: listeningBootcamp,
 };
 
@@ -292,7 +288,7 @@ export const internationalStudentsCourse = {
   tip: "Choose one place you expect to visit on campus. Try asking where it is and when it opens.",
   review: "Practise asking where to check in, which room your class is in and when your assignment is due.",
   audioRoot: "/mini-courses/chinese-for-international-students",
-  pendingEntries: ["campus-registration-03", "campus-dorm-02", "campus-services-04", "campus-class-01", "campus-coursework-01"],
+  pendingEntries: ["campus-registration-03", "campus-dorm-02", "campus-class-01", "campus-coursework-01"],
   chapters: internationalStudents,
 };
 

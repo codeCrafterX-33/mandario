@@ -1,6 +1,22 @@
 // Example start times in seconds for the bundled chapter MP3s.
 // Update these boundaries when replacing a chapter recording.
 const exampleStarts: Record<string, readonly number[]> = {
+  "birthdays": [0.0,1.368,2.628,4.518],
+  "animals-and-guests": [0.0,1.128,2.743,4.353,5.808],
+  "food-menu": [0.0,1.44,2.736,4.104,5.28],
+  "sentence-yes-no": [0.0,1.344,3.264,5.294],
+  "family-grandparents": [0.0,1.296,3.24,4.575,5.745],
+  "directions-transport": [0.0,1.296,3.12,4.848,6.053],
+  "colours-basic": [0.0,1.2,2.16,3.264,4.494],
+  "expressions-thanks": [0.0,1.224,2.568],
+  "expressions-request": [0.0,1.248,2.544,3.768,4.818],
+  "slang-laughter": [0.0,1.21,2.242,3.797],
+  "survival-hotel": [0.0,1.392,2.392,4.412],
+  "homophones-zai": [0.0,0.96,2.016,3.646],
+  "homophones-zuo": [0.0,0.96,2.463791666666667,3.5637916666666665],
+  "register-requests": [0.0,1.248,3.033,5.148],
+  "bootcamp-route": [0.0,4.54,7.46375],
+  "campus-services": [0.0,2.522,5.982,11.072],
   "picture-people": [0.0, 1.368, 2.928, 4.296],
   "register-reassure": [0.0, 1.368, 2.64, 3.984],
   "register-repair": [0,1.368,2.943,4.728],
