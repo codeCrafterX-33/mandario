@@ -1625,5 +1625,252 @@
       "recording": "/api/audio/vocabulary?key=characters%2Freview%2F7f9e91df28970ddf8c6a4500317e9a41a4f5ca63bd33c7b0d1894f52bfec29b4.mp3",
       "verification": "reused"
     }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "勿",
+    "pinyin": "wù",
+    "english": "do not (formal notices and instructions)",
+    "partOfSpeech": "adverb",
+    "audio": {
+      "hanzi": "勿",
+      "pinyin": "wù",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F7492f8b57ca13dd7b76dd9cd16f21296beb0c2347e38a3ba45ce14fe74968fbf.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "官",
+    "pinyin": "guān",
+    "english": "someone holding a position of public authority",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "官",
+      "pinyin": "guān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F5a96fd34b488af7bce5852f6735f8c4721550de550e4b0c9ff5fbde8d0d13a7f.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "抄",
+    "pinyin": "chāo",
+    "english": "write out a copy of what is already written",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "抄",
+      "pinyin": "chāo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F5caac41b3c0c417186f49f33176ec45240582096050c14ad298d4cce99863977.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "数",
+    "pinyin": "shù",
+    "english": "a number; several things, people, or times",
+    "partOfSpeech": "noun; determiner",
+    "audio": {
+      "hanzi": "数",
+      "pinyin": "shù",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F00f5f7a8f3ac8216814b18942dc73f7cb10675fef1b9f8d0813b73d3048de5ba.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "洞",
+    "pinyin": "dòng",
+    "english": "a hole, hollow, or natural cave",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "洞",
+      "pinyin": "dòng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F26eb78142ad646e02ba1939fc51b14e13dbf31ff4cc123d89bd70aba557c3c37.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "醋",
+    "pinyin": "cù",
+    "english": "a sour liquid seasoning made by fermentation",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "醋",
+      "pinyin": "cù",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F5aee5833572316522719bac509cb9315c0e3adfeaa39e02f12f397536c4ccf32.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "捎",
+    "pinyin": "shāo",
+    "english": "bring something along for someone on the way",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "捎",
+      "pinyin": "shāo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fa2abbcd46c6d1575e67f34e67dfd099e73dcd0f0eb6dc26739edfd415a5d5f18.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "渣",
+    "pinyin": "zhā",
+    "english": "solid bits left after something is processed or drained",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "渣",
+      "pinyin": "zhā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ffb638826f1b6803ad96a2a10f08918748349b3b3af453ac39bd7f26b81687053.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "溪",
+    "pinyin": "xī",
+    "english": "a small natural stream",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "溪",
+      "pinyin": "xī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fd11f7e94d23382d74fb222b190763b5f5ac847d840c414be7d08ae7e9c70fdf5.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "番",
+    "pinyin": "fān",
+    "english": "counter for a distinct round of effort, discussion, or experience",
+    "partOfSpeech": "measure word",
+    "audio": {
+      "hanzi": "番",
+      "pinyin": "fān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F911f6825dce51478dcdea5de93805909095db684818bdbeb585d9b921aa7e3f1.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "磕",
+    "pinyin": "kē",
+    "english": "bump against a hard surface",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "磕",
+      "pinyin": "kē",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F044e88beea058633c52a1a71a787c5649901926c69d0e91881dc8e430b6e760e.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "茎",
+    "pinyin": "jīng",
+    "english": "the part of a plant that supports its leaves or flowers",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "茎",
+      "pinyin": "jīng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fef5535e93eb3663603be03a43d07c5ab73e9f17da79cab7b40c3ed84e88bafb8.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "除",
+    "pinyin": "chú",
+    "english": "apart from; remove; divide one number by another",
+    "partOfSpeech": "preposition; verb",
+    "audio": {
+      "hanzi": "除",
+      "pinyin": "chú",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F8c650d900c70b8f725f47e4a15826abfa67f4213a903fa5e42dcfc667fb280b9.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "彼此",
+    "pinyin": "bǐ cǐ",
+    "english": "one another, referring to both sides of a relationship",
+    "partOfSpeech": "pronoun",
+    "audio": {
+      "hanzi": "彼此",
+      "pinyin": "bǐ cǐ",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F9066c8b984bed0c790dc32bb99928534c799d87ae0302c4ab160214170ec36a7.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "必要",
+    "pinyin": "bì yào",
+    "english": "needed for a purpose, not merely optional",
+    "partOfSpeech": "adjective",
+    "audio": {
+      "hanzi": "必要",
+      "pinyin": "bì yào",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F27890fa477c07adcba4f2aa57f88496aa8ab8ca815228c62fa0406d97454e732.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "玻璃",
+    "pinyin": "bō li",
+    "english": "the hard transparent material used in windows and many containers",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "玻璃",
+      "pinyin": "bō li",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F059d9eae537d3417379ffdcab6785524ebd3e83a28170f83108e0a04fe18abeb.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "脖子",
+    "pinyin": "bó zi",
+    "english": "the part of the body between the head and shoulders",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "脖子",
+      "pinyin": "bó zi",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2Fff233451439d9a41dd75de7218dce182e9b87a4d40db53c290d1fcca047d5831.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "爱戴",
+    "pinyin": "ài dài",
+    "english": "feel affection and respect for someone, especially a person people look up to",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "爱戴",
+      "pinyin": "ài dài",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F9574ea85ad31bf0ac945eca9b3b71293017414920711e70045dad87eaaca4f44.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "按摩",
+    "pinyin": "àn mó",
+    "english": "rub or press the body, usually to relieve tension; a session of this treatment",
+    "partOfSpeech": "verb; noun",
+    "audio": {
+      "hanzi": "按摩",
+      "pinyin": "àn mó",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F32e421dbd03f9ab36f0e78672a2642dbe9c418f0803ea548ef1d3eedf3ab3e2c.mp3",
+      "verification": "generated"
+    }
   }
 ]

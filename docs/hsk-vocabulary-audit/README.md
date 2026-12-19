@@ -4,6 +4,8 @@ Baseline: `42b060a3757c009aeb1e677a508ca9bf2570119f`. This is a **before-change 
 
 For the subsequent fix, live results and release limits, see [the repair report](FIX-REPORT.md).
 
+For verified follow-on rollouts, see [release progress](RELEASE-PROGRESS.md).
+
 ## PDF evidence
 
 HSK 1–4 are cumulative. The previous PDF’s headings were compared row by row with the next PDF; the repeated prefixes agree. The table counts only new numbered blocks (1–150, 151–300, 301–600, 601–1,200). The HSK4 PDF physically skips #677: page 41 ends at #676 戴 and page 42 begins with #678 当时. HSK5’s actual 20-page file stops at #437 果实. It is a partial, mixed headword source, **not** an independent 1,300-word list. The HSK6 file includes repeated senses/readings, not 2,623 unique learner words. These are legacy-source comparisons, not claims about the HSK 3.0 syllabus.
