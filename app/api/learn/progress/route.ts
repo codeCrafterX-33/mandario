@@ -1,3 +1,6 @@
+import { quizHistory } from "@/lib/mini-course-quiz-history";
+import { randomUUID, randomInt } from "node:crypto";
+import { FINAL_QUIZ, PASS_SCORE, miniCourseQuiz } from "@/lib/mini-course-quiz";
 import { assertSameOrigin, readBoundedJson, RequestValidationError } from "@/lib/request-safety";
 import { mergeCourseStepsAtomic } from "@/lib/course-progress-write";
 import { NextResponse } from "next/server";
@@ -72,6 +75,7 @@ async function saveProgress(request: Request) {
     | { type: "visit"; lessonSlug?: unknown }
     | { type: "step"; lessonSlug?: unknown; stepId?: unknown }
     | { type: "mini-course-stamp"; courseId?: unknown; chapterId?: unknown; answers?: unknown }
+    | { type: "mini-course-quiz"; courseId?: unknown; attempt?: unknown; answers?: unknown }
     | { type: "merge"; progress?: unknown }
     | {
         type: "word";
@@ -124,6 +128,49 @@ async function saveProgress(request: Request) {
 
     const completedSteps = await mergeCourseStepsAtomic(prismadb, userId, miniCourseProgressSlug(courseId), [chapter.id]);
     return NextResponse.json({ synced: true, completedSteps });
+  }
+
+  if (body.type === "mini-course-quiz") {
+    const quiz = typeof body.courseId === "string" && miniCourseQuiz(body.courseId);
+    if (!quiz) return NextResponse.json({ error: "Unknown final quiz." }, { status: 404 });
+    const lessonSlug = miniCourseProgressSlug(quiz.course.id);
+    const row = await prismadb.courseLessonProgress.findUnique({
+      where: { userId_lessonSlug: { userId, lessonSlug } },
+      select: { completedSteps: true },
+    });
+    const completed = row?.completedSteps ?? [];
+    if (!quiz.course.chapters.every(chapter => completed.includes(chapter.id))) {
+      return NextResponse.json({ error: "Collect every chapter stamp to unlock the final quiz." }, { status: 403 });
+    }
+    if (body.attempt === undefined && body.answers === undefined) {
+      function shuffle<T>(items: T[]) {
+        for (let index = items.length - 1; index > 0; index--) {
+          const other = randomInt(index + 1);
+          [items[index], items[other]] = [items[other], items[index]];
+        }
+        return items;
+      }
+      return NextResponse.json({ attempt: randomUUID(), ...quizHistory(completed),
+        questions: shuffle(quiz.questions.map(({ id, prompt, audio, options }) => ({ id, prompt, audio, options: shuffle([...options]) }))),
+      });
+    }
+    if (typeof body.attempt !== "string" || !/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(body.attempt) ||
+        !Array.isArray(body.answers) || body.answers.length !== quiz.questions.length) {
+      return NextResponse.json({ error: "Answer every question before submitting." }, { status: 400 });
+    }
+    const answers: unknown[] = body.answers;
+    if (!quiz.questions.every(q => typeof answers[q.id] === "string" && q.options.includes(answers[q.id] as string))) {
+      return NextResponse.json({ error: "Invalid quiz answers." }, { status: 400 });
+    }
+    const missed = quiz.questions.filter(q => answers[q.id] !== q.answer);
+    const score = quiz.questions.length - missed.length;
+    const steps = [`quiz:${body.attempt}:${score}`];
+    if (score >= PASS_SCORE) steps.push(FINAL_QUIZ);
+    const completedSteps = await mergeCourseStepsAtomic(prismadb, userId, lessonSlug, steps);
+    const review = missed.map(({ id, answer, feedback, chapter }) => ({
+      id, answer, feedback, chapter, title: quiz.course.chapters.find(item => item.id === chapter)!.title,
+    }));
+    return NextResponse.json({ score, completedSteps, review, ...quizHistory(completedSteps) });
   }
 
   if (body.type === "merge") {

@@ -6,6 +6,7 @@ import { LaoshiMessage } from "@/components/LaoshiMessage";
 import { FixedStudyHeader } from "@/components/FixedStudyHeader";
 import { useTabScrollInsets } from "@/components/tabClearance";
 import { ContinueLearning } from "@/features/learn/ContinueLearning";
+import { MiniCourseShelf } from "@/features/learn/MiniCourseShelf";
 import { CourseChooser } from "@/features/learn/CourseChooser";
 import { CourseTools } from "@/features/learn/CourseTools";
 import { courseLibraryDestination } from "@/features/learn/courseRoutes";
@@ -53,6 +54,7 @@ function CourseLibrary() {
         )}
         <CourseChooser tracks={data?.tracks} />
         <CourseTools showPracticeCards />
+        <MiniCourseShelf />
         <LaoshiMessage message="Pick Mandario HSK for real-world HSK 1–6 proficiency missions, or Elementary Comprehensive I for the 30-lesson university classroom progression." />
       </ScrollView>
     </View>

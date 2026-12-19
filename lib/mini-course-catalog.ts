@@ -1,21 +1,201 @@
-import chineseNumbers from "@/content/course/mini-courses/chinese-numbers.json";
+import sentenceStructure from "../content/course/mini-courses/chinese-sentence-structure.json";
+import orderingFood from "../content/course/mini-courses/ordering-food.json";
+import moneyAndShopping from "../content/course/mini-courses/money-and-shopping.json";
+import measureWords from "../content/course/mini-courses/measure-words.json";
+import timeAndDates from "../content/course/mini-courses/time-and-dates.json";
+import masteringPinyin from "../content/course/mini-courses/mastering-pinyin.json";
+import chineseNumbers from "../content/course/mini-courses/chinese-numbers.json";
+import chineseTones from "../content/course/mini-courses/chinese-tones.json";
 
-type MasteryChapter = {
-  id: string;
-  questions: readonly { answer: string }[];
-};
-
-export const miniCourses: readonly {
-  id: string;
-  title: string;
-  description: string;
-  chapters: readonly MasteryChapter[];
-}[] = [{
+export const numbersCourse = {
   id: "chinese-numbers",
   title: "Chinese Numbers",
   description: "Count from zero into the thousands and practise with everyday Mandarin audio.",
+  intro: "Count from zero into the thousands, then use Mandarin numbers for prices, dates, and more. Hear the examples and try two questions in each chapter.",
+  tip: "Say each number aloud after you hear it. Try counting a few things around you in Mandarin.",
+  review: "Try saying a price, a date, or the time in Mandarin.",
+  audioRoot: "/mini-courses/chinese-numbers",
   chapters: chineseNumbers,
-}];
+};
+
+export const tonesCourse = {
+  id: "chinese-tones",
+  title: "Chinese Tones",
+  description: "Hear how pitch changes meaning, from individual syllables to everyday phrases.",
+  intro: "Trace the pitch of each syllable, hear words side by side and practise how tones change in conversation.",
+  tip: "Move your finger along each pitch line as you speak. Then look away and try the same sound again.",
+  review: "Try saying hello and ordering a cup of tea. Listen for the changes in your voice.",
+  audioRoot: null,
+  chapters: chineseTones,
+};
+
+export const pinyinCourse = {
+  id: "mastering-pinyin",
+  title: "Mastering Pinyin",
+  description: "Learn to read Mandarin sounds, hear tricky contrasts and put syllables together.",
+  intro: "Start with a single syllable and work up to whole words. Use your lips, tongue and breath to hear what makes similar sounds different.",
+  tip: "Read each example aloud before you play it. Then hide the pinyin and try again from memory.",
+  review: "Try reading the pinyin on a menu or a street sign before you look at the characters.",
+  audioRoot: "/mini-courses/mastering-pinyin",
+  pendingEntries: ["air-02"],
+  chapters: masteringPinyin,
+};
+
+export const timeAndDatesCourse = {
+  id: "time-and-dates",
+  title: "Time and Dates",
+  description: "Tell the time, share your birthday and make plans in Mandarin.",
+  intro: "Tell the time, read dates, and make plans in Mandarin.",
+  tip: "Look at the clock and say the time in Mandarin. Now imagine a friend asks when you’re free tomorrow.",
+  review: "Try inviting a friend to meet this weekend. Give the day, time of day and hour in that order.",
+  audioRoot: "/mini-courses/time-and-dates",
+  pendingEntries: [
+    "clock-02", "clock-04", "weekdays-04",
+    "birthdays-02", "birthdays-03", "birthdays-04", "meetings-06",
+  ],
+  chapters: timeAndDates,
+};
+
+export const measureWordsCourse = {
+  id: "measure-words",
+  title: "Measure Words",
+  description: "Choose the right measure words for books, drinks, clothing, people and more.",
+  intro: "Count a stack of books, order tea and ask how many guests are coming. Learn which measure words fit each situation.",
+  tip: "Look around you and pick three things to count. Say the number, the measure word, then the thing.",
+  review: "Try ordering two drinks and asking for three tickets in Mandarin.",
+  audioRoot: "/mini-courses/measure-words",
+  pendingEntries: [
+    "classifier-basics-03",
+    "classifier-basics-04",
+    "classifier-basics-05",
+    "books-and-sheets-03",
+    "books-and-sheets-04",
+    "books-and-sheets-05",
+    "containers-02",
+    "containers-03",
+    "containers-04",
+    "clothing-01",
+    "clothing-02",
+    "clothing-03",
+    "clothing-04",
+    "clothing-05",
+    "animals-and-guests-02",
+    "animals-and-guests-03",
+    "animals-and-guests-04",
+    "animals-and-guests-05",
+    "point-and-ask-02",
+    "point-and-ask-03",
+    "point-and-ask-04",
+    "point-and-ask-05"
+  ],
+  pendingPractice: ["classifier-basics", "clothing"],
+  chapters: measureWords,
+};
+
+export const moneyAndShoppingCourse = {
+  id: "money-and-shopping",
+  title: "Money and Shopping",
+  description: "Ask prices, compare items, read discounts and pay in Mandarin.",
+  intro: "Ask how much something costs, choose the right size and work out what you owe at the till.",
+  tip: "Pick two items in a shop or on a menu. Say each price, then tell me which one is cheaper.",
+  review: "Try asking for a price, checking a discount and paying in Mandarin.",
+  audioRoot: "/mini-courses/money-and-shopping",
+  pendingEntries: [
+    "shop-prices-03",
+    "shop-prices-04",
+    "shop-compare-04",
+    "shop-compare-05",
+    "shop-quantities-03",
+    "shop-quantities-05",
+    "shop-discounts-02",
+    "shop-discounts-03",
+    "shop-discounts-04",
+    "shop-discounts-05",
+    "shop-payment-03",
+    "shop-payment-04",
+    "shop-payment-05"
+  ],
+  chapters: moneyAndShopping,
+};
+
+export const orderingFoodCourse = {
+  id: "ordering-food",
+  title: "Ordering Food",
+  description: "Read a menu, order food and drinks, ask about ingredients and pay.",
+  intro: "Follow a meal from the menu to the bill. Practise saying what you want and checking what’s in it.",
+  tip: "Pick a dish and a drink. Say how many servings you want before you practise the whole order.",
+  review: "Try ordering a meal, asking about an ingredient and asking for the bill.",
+  audioRoot: "/mini-courses/ordering-food",
+  pendingEntries: [
+    "food-menu-05",
+    "food-order-02",
+    "food-order-03",
+    "food-order-04",
+    "food-order-05",
+    "food-drinks-05",
+    "food-taste-05",
+    "food-ingredients-02",
+    "food-ingredients-03",
+    "food-ingredients-04",
+    "food-ingredients-05",
+    "food-bill-03",
+    "food-bill-04",
+    "food-bill-05"
+  ],
+  chapters: orderingFood,
+};
+
+export const sentenceStructureCourse = {
+  id: "chinese-sentence-structure",
+  title: "Chinese Sentence Structure",
+  description: "Build statements, negatives and questions with everyday Mandarin word order.",
+  intro: "Start with a short statement. Then add a time or place, say what didn’t happen and ask a question.",
+  tip: "Say who is doing the action. Add the time and place before you say what they are doing.",
+  review: "Try saying what you did yesterday, where you did it and one question about tomorrow.",
+  audioRoot: "/mini-courses/chinese-sentence-structure",
+  pendingEntries: [
+    "sentence-order-02",
+    "sentence-order-03",
+    "sentence-order-04",
+    "sentence-predicates-02",
+    "sentence-predicates-03",
+    "sentence-predicates-04",
+    "sentence-time-02",
+    "sentence-time-03",
+    "sentence-time-04",
+    "sentence-place-02",
+    "sentence-place-03",
+    "sentence-place-04",
+    "sentence-negatives-02",
+    "sentence-negatives-03",
+    "sentence-negatives-04",
+    "sentence-yes-no-02",
+    "sentence-yes-no-03",
+    "sentence-yes-no-04",
+    "sentence-question-words-03",
+    "sentence-question-words-04"
+  ],
+  chapters: sentenceStructure,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse] as const;
+export type MiniCourse = (typeof miniCourses)[number];
+export type MiniChapter = MiniCourse["chapters"][number];
+
+export function chapterAudio(course: MiniCourse, chapter: MiniChapter) {
+  const root = course.audioRoot;
+  const entries = chapter.examples.map((_, index) => {
+    const key = `${chapter.id}-${String(index + 1).padStart(2, "0")}`;
+    if (!root || ("pendingEntries" in course && course.pendingEntries.includes(key))) return null;
+    return `${root}/entries/${key}.mp3`;
+  });
+  return {
+    entries,
+    sequence: root && entries.every(Boolean) ? `${root}/${chapter.id}-examples.mp3` : null,
+    practice: root && !("pendingPractice" in course && course.pendingPractice.includes(chapter.id))
+      ? `${root}/${chapter.id}-practice.mp3` : null,
+  };
+}
 
 export function findMiniCourse(courseId: string) {
   return miniCourses.find(({ id }) => id === courseId)?.chapters;
@@ -23,4 +203,34 @@ export function findMiniCourse(courseId: string) {
 
 export function miniCourseProgressSlug(courseId: string) {
   return `mini-courses/${courseId}`;
+}
+
+export const miniCourseCategories = {
+  Foundations: ["Chinese Numbers", "Chinese Tones", "Mastering Pinyin", "Chinese Radicals"],
+  "Daily Life": ["Time and Dates", "Money and Shopping", "Ordering Food", "Family and Relationships", "Asking for Directions", "Colours and Descriptions", "Survival Chinese", "Chinese for International Students"],
+  Grammar: ["Measure Words", "Chinese Sentence Structure", "The Many Uses of 了"],
+  Listening: ["Chinese Homophones", "Chinese Without Translation", "Chinese Listening Bootcamp"],
+  Culture: ["Everyday Chinese Expressions", "Chinese Internet Slang", "Think Like a Native Speaker", "Chinese Idioms (成语)"],
+};
+export type MiniCourseCategory = keyof typeof miniCourseCategories;
+export const categoryNames = Object.keys(miniCourseCategories) as MiniCourseCategory[];
+
+export function courseMastery(ids: readonly string[], saved: Iterable<string> = []) {
+  const completed = new Set(saved);
+  const stamps = ids.filter(id => completed.has(id));
+  return { stamps, mastered: ids.length > 0 && stamps.length === ids.length };
+}
+
+export function miniCourseShelf(category: MiniCourseCategory, progress?: Record<string, readonly string[]> | null) {
+  const titles = miniCourseCategories[category];
+  const courses = miniCourses.map(course => {
+    const saved = progress?.[miniCourseProgressSlug(course.id)] ?? [];
+    const chapters = courseMastery(course.chapters.map(ch => ch.id), saved);
+    return { course, stamps: chapters.stamps, mastered: chapters.mastered && saved.includes("final-quiz") };
+  });
+  return {
+    available: courses.filter(({ course }) => titles.includes(course.title)),
+    planned: titles.filter(title => !miniCourses.some(course => course.title === title)),
+    masteredCount: courses.filter(item => item.mastered).length,
+  };
 }

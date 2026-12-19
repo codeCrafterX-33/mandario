@@ -1,14 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { NumberPractice } from "@/components/learn/NumberPractice";
+import { MiniCourseQuestion } from "@/components/learn/MiniCourseQuestion";
 import { LessonStampBurst } from "@/components/learn/LessonStampBurst";
 import { useMiniCourseProgress } from "@/components/learn/MiniCourseProgress";
-import type chapters from "@/content/course/mini-courses/chinese-numbers.json";
+import type { MiniChapter } from "@/lib/mini-course-catalog";
 
-type Chapter = (typeof chapters)[number];
-
-export function ChapterPractice({ chapter }: { chapter: Chapter }) {
+export function ChapterPractice({ chapter, practiceUrl }: { chapter: MiniChapter; practiceUrl: string | null }) {
   const { mastered, available, collect } = useMiniCourseProgress();
   const earned = mastered.has(chapter.id);
   const [answers, setAnswers] = useState<Record<number, string>>({});
@@ -36,10 +34,11 @@ export function ChapterPractice({ chapter }: { chapter: Chapter }) {
       <h3 className="mt-8 font-serif text-2xl text-ink">Practice</h3>
       <div className="divide-y divide-ink/15">
         {chapter.questions.map((question, index) => (
-          <NumberPractice
+          <MiniCourseQuestion
             key={question.prompt}
             question={question}
-            chapterId={chapter.id}
+            reading={chapter.examples.find(([, text]) => text === question.clip)?.[2]}
+            audioUrl={practiceUrl}
             onCorrect={(answer) => setAnswers((previous) => ({ ...previous, [index]: answer }))}
           />
         ))}

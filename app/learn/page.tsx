@@ -4,8 +4,7 @@ import { WebScreenSkeleton } from '@/components/ui/WebScreenSkeleton';
 import { PenLine } from 'lucide-react';
 import { getLearningProgressUserId } from '@/lib/clerk-user-sync';
 import { loadStudyNextProgress } from '@/lib/study-next-progress';
-import { miniCourses, miniCourseProgressSlug } from '@/lib/mini-course-catalog';
-import { MiniCourseCard, MiniCourseCardProgress } from '@/components/learn/MiniCourseCard';
+import { MiniCourseShelf } from '@/components/learn/MiniCourseCard';
 import { chooseStudyAction } from '@/lib/study-next-action';
 import { findCourseResume } from '@/lib/course-resume';
 import { ContinueLearning } from '@/components/learn/ContinueLearning';
@@ -74,17 +73,9 @@ export default async function LearnPage({
           </Suspense>
           <section id="mini-courses" aria-labelledby="mini-courses-heading" className="mt-12 scroll-mt-28 border-t border-ink/20 pt-7">
             <h2 id="mini-courses-heading" className="font-serif text-3xl text-ink">Mini-courses</h2>
-            <div className="mt-4 space-y-4">
-              {miniCourses.map((course) => (
-                <MiniCourseCard key={course.id} course={course} progress={userId && (
-                  <Suspense fallback={null}>
-                    {data.then(({ savedProgress }) => (
-                      <MiniCourseCardProgress course={course} completed={savedProgress[miniCourseProgressSlug(course.id)]} />
-                    ))}
-                  </Suspense>
-                )} />
-              ))}
-            </div>
+            <Suspense fallback={<MiniCourseShelf />}>
+              {data.then(({ savedProgress }) => <MiniCourseShelf progress={userId ? savedProgress : null} />)}
+            </Suspense>
           </section>
         </div>
       </main>

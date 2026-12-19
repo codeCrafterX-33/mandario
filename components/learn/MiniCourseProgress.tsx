@@ -1,9 +1,14 @@
 "use client";
 
+import { courseMastery } from "@/lib/mini-course-catalog";
+import { useRouter } from "next/navigation";
 import { createContext, type ReactNode, useContext, useState } from "react";
 
 type Progress = {
   available: boolean;
+  userId: string | null;
+  saveQuiz: (steps: string[]) => void;
+  justCollected: string | null;
   mastered: ReadonlySet<string>;
   collect: (chapterId: string, answers: string[]) => Promise<void>;
 };
@@ -16,6 +21,8 @@ export function MiniCourseProgress({ children, courseId, userId, initialMastered
   userId: string | null;
   initialMastered: string[];
 }) {
+  const router = useRouter();
+  const [justCollected, setJustCollected] = useState<string | null>(null);
   const [mastered, setMastered] = useState(() => new Set(initialMastered));
 
   async function collect(chapterId: string, answers: string[]) {
@@ -33,11 +40,17 @@ export function MiniCourseProgress({ children, courseId, userId, initialMastered
     });
     if (!response.ok) throw new Error("Stamp save failed");
     const { completedSteps }: { completedSteps: string[] } = await response.json();
+    if (!completedSteps.includes(chapterId)) throw new Error("Missing saved stamp");
+    setJustCollected(chapterId);
+    router.refresh();
     setMastered((previous) => new Set([...previous, ...completedSteps]));
   }
 
   return (
-    <ProgressContext.Provider value={{ available: Boolean(userId), mastered, collect }}>
+    <ProgressContext.Provider value={{ available: Boolean(userId), userId, mastered, collect, justCollected, saveQuiz(steps) {
+      setMastered(previous => new Set([...previous, ...steps]));
+      router.refresh();
+    } }}>
       {children}
     </ProgressContext.Provider>
   );
@@ -52,21 +65,11 @@ export function useMiniCourseProgress() {
 export function MiniCourseStampCount({ chapterIds }: { chapterIds: string[] }) {
   const { mastered, available } = useMiniCourseProgress();
   if (!available) return null;
-  const count = chapterIds.filter((id) => mastered.has(id)).length;
+  const count = courseMastery(chapterIds, mastered).stamps.length;
   return (
-    <div className="learn-stamp mx-auto mt-5 [--accent:theme(colors.vermilion.700)]" role="status">
+    <div className="learn-stamp [--accent:theme(colors.vermilion.700)]" role="status">
       {count}
       <span>of {chapterIds.length} stamps</span>
     </div>
-  );
-}
-
-export function MiniCourseMasteredMark({ chapterId }: { chapterId: string }) {
-  const { mastered } = useMiniCourseProgress();
-  if (!mastered.has(chapterId)) return null;
-  return (
-    <span className="ml-2 inline-block rounded-full bg-vermilion-50 px-2 py-1 text-xs font-semibold text-vermilion-700">
-      ✓ Mastered
-    </span>
   );
 }

@@ -7,10 +7,13 @@ import { assetUrl } from "@/api/client";
 type PlayOptions = {
   url?: string | null; text: string; rate?: number; headers?: Record<string, string>;
   onStarted?: () => void; onFinished?: () => void; onError?: () => void;
+  recordingOnly?: boolean;
   onProgress?: (position: number, duration: number) => void;
   // Borrow a screen-owned useAudioPlayer for long-form audio. The screen owns
   // its source and volume; playback still participates in global interruption.
   transport?: AudioPlayer;
+  // Short recordings can opt into the same controls without a borrowed player.
+  allowPause?: boolean;
 };
 type PreparedClip = { uri: string; timer: ReturnType<typeof setTimeout>; player?: ReturnType<typeof createAudioPlayer> };
 type Owner = {
@@ -49,7 +52,8 @@ export function stopMandarioAudio() {
 }
 
 export function useMandarioAudio(source?: "words") {
-  const [isPlaying, setIsPlaying] = useState(false);
+  const [playbackState, setPlaybackState] = useState<"idle" | "loading" | "playing" | "paused" | "speaking">("idle");
+  const isPlaying = playbackState !== "idle" && playbackState !== "paused";
   const [owner] = useState<Owner>(() => ({}));
 
   const prepare = useCallback((uri: string) => {
@@ -83,11 +87,11 @@ export function useMandarioAudio(source?: "words") {
   }, [owner]);
   useEffect(() => () => { takePrepared(owner); stop(); }, [owner, stop]);
 
-  const play = useCallback(async ({ url, text, rate, headers, onStarted, onFinished, onError, onProgress, transport }: PlayOptions) => {
+  const play = useCallback(async ({ url, text, rate, headers, onStarted, onFinished, onError, onProgress, recordingOnly, transport, allowPause }: PlayOptions) => {
     stopMandarioAudio();
-    const controls: Owner["transport"] = transport ? { rate: rate ?? 1 } : undefined;
+    const controls: Owner["transport"] = transport || allowPause ? { rate: rate ?? 1 } : undefined;
     owner.transport = controls;
-    setIsPlaying(true);
+    setPlaybackState("loading");
 
     const release = (cleanup: (ended: boolean) => void) => {
       const finish = (ended = false) => {
@@ -95,7 +99,7 @@ export function useMandarioAudio(source?: "words") {
         activePlayback = undefined;
         owner.stop = undefined;
         owner.transport = undefined;
-        setIsPlaying(false);
+        setPlaybackState("idle");
         cleanup(ended);
       };
       owner.stop = finish;
@@ -144,17 +148,18 @@ export function useMandarioAudio(source?: "words") {
     function speak() {
       // A synthesized fallback has no seek or gain control. Never unexpectedly
       // speak over a muted recording, or report speech as measured playback.
-      if (transport || !text.trim()) {
+      if (recordingOnly || transport || !text.trim()) {
         stop();
-        setIsPlaying(false);
+        setPlaybackState("idle");
         onError?.();
         return;
       }
       const finish = release(ended => { if (!ended) interruptSpeech(); });
-      setIsPlaying(true);
+      owner.transport = undefined;
+      setPlaybackState("speaking");
       Speech.speak(text, {
         language: "zh-CN",
-        rate: rate ?? 0.92,
+        rate: controls?.rate ?? rate ?? 0.92,
         onStart: () => { if (activePlayback === finish) reportStart(); },
         onDone: () => {
           if (activePlayback !== finish) return;
@@ -211,6 +216,7 @@ export function useMandarioAudio(source?: "words") {
         if (status.playing && !status.isBuffering) {
           clearTimeout(timeout);
           timeout = undefined;
+          if (!started) setPlaybackState("playing");
           reportStart();
         } else if (!status.didJustFinish) {
           timeout ??= setTimeout(fallback, 15_000);
@@ -233,7 +239,7 @@ export function useMandarioAudio(source?: "words") {
         controls.togglePause = () => {
           try {
             paused = !paused;
-            setIsPlaying(!paused);
+            setPlaybackState(paused ? "paused" : "playing");
             if (paused) {
               clearTimeout(timeout);
               timeout = undefined;
@@ -259,5 +265,5 @@ export function useMandarioAudio(source?: "words") {
     }
   }, [owner, stop, source]);
 
-  return { play, stop, isPlaying, prepare, togglePause, changeRate };
+  return { play, stop, isPlaying, playbackState, prepare, togglePause, changeRate };
 }

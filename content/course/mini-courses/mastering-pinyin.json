@@ -1,0 +1,82 @@
+[
+  {
+    "id": "syllables",
+    "title": "Build a syllable",
+    "guide": ["Pinyin spells the sounds of Mandarin. In mā, the opening m is the initial, a is the final and the flat mark tells you to hold a high tone.", "Compare mā and mǎ. Keep your lips together for m, open them for a, then change the pitch. Try the same process with h + ǎo and ch + á."],
+    "examples": [["Mother","妈","mā"],["Horse","马","mǎ"],["Big","大","dà"],["You","你","nǐ"],["Good","好","hǎo"],["Tea","茶","chá"]],
+    "questions": [
+      {"prompt":"Which part of hǎo is the final?","options":["h","ǎo","o"],"answer":"ǎo","feedback":"The initial is h. Both vowels belong to the final ǎo."},
+      {"prompt":"Listen. Which spelling matches the sound?","clip":"马","options":["mā","mǎ","dà"],"answer":"mǎ","feedback":"Mǎ dips low. Mā stays high."}
+    ]
+  },
+  {
+    "id": "air",
+    "title": "Feel the puff of air",
+    "guide": ["Hold a palm just in front of your mouth. Say bā, then pà. Your lips start together for both, but p releases a stronger puff of air.", "Try d and t with the tip of your tongue behind your upper teeth. Move the contact to the back of your tongue for g and k. Feel the stronger puff on t and k."],
+    "examples": [["Eight","八","bā"],["Be afraid","怕","pà"],["Knife","刀","dāo"],["He","他","tā"],["Dog","狗","gǒu"],["Mouth","口","kǒu"]],
+    "questions": [
+      {"prompt":"Which set starts with a stronger puff of air?","options":["b, d, g","p, t, k","m, n, l"],"answer":"p, t, k","feedback":"Hold a thin piece of paper near your lips and watch it move as you say pà."},
+      {"prompt":"Listen. Which word did you hear?","clip":"口","options":["gǒu","kǒu","dāo"],"answer":"kǒu","feedback":"The puff before ǒu gives you kǒu, mouth."}
+    ]
+  },
+  {
+    "id": "front",
+    "title": "Separate j, q and x",
+    "guide": ["Rest the tip of your tongue behind your lower teeth. Raise the front of your tongue toward the roof of your mouth. Keep your lips slightly spread.", "For j, briefly block the air and release it. For q, add a puff. For x, keep a narrow stream of air flowing. Switch between jiā, qián and xiǎo."],
+    "examples": [["Home","家","jiā"],["Seven","七","qī"],["West","西","xī"],["Call","叫","jiào"],["Money","钱","qián"],["Small","小","xiǎo"]],
+    "questions": [
+      {"prompt":"Which initial lets you keep the air flowing without a stop?","options":["j","q","x"],"answer":"x","feedback":"You can hold the soft hiss of x before you add the vowel."},
+      {"prompt":"Listen. Which initial begins the syllable?","clip":"钱","options":["x","q","j"],"answer":"q","feedback":"Qián begins with a brief closure and a puff of air."}
+    ]
+  },
+  {
+    "id": "tongue",
+    "title": "Hear z, c, s and zh, ch, sh",
+    "guide": ["Say zǎo and zhǎo slowly. Keep the tip of your tongue near your teeth for z. Lift it slightly farther back for zh. The final and tone stay the same.", "Make the same shift for c and ch, then s and sh. In cì, chī, sì and shì, the written i sounds different from the vowel in qī. Keep your tongue close to its starting position as you add your voice."],
+    "examples": [["Early","早","zǎo"],["Look for","找","zhǎo"],["Time or occasion","次","cì"],["Eat","吃","chī"],["Four","四","sì"],["To be","是","shì"]],
+    "questions": [
+      {"prompt":"Which pair has the same final and tone but a different initial?","options":["cì and chī","zǎo and zhǎo","sì and qī"],"answer":"zǎo and zhǎo","feedback":"Both end in ǎo. Moving your tongue changes z to zh."},
+      {"prompt":"Listen. Which initial do you hear?","clip":"是","options":["s","ch","sh"],"answer":"sh","feedback":"Shì starts with the tongue raised farther back than in sì."}
+    ]
+  },
+  {
+    "id": "glides",
+    "title": "Glide between vowels",
+    "guide": ["Say mǎi, bēi, māo and lóu on one beat each. Glide from the first vowel into the second without a break.", "Put the tone mark on a if there is one, otherwise on e. In ou it goes on o. In iu and ui it goes on the last vowel. Compare jiǔ and shuǐ."],
+    "examples": [["Buy","买","mǎi"],["Cup","杯","bēi"],["Cat","猫","māo"],["Building","楼","lóu"],["Nine","九","jiǔ"],["Water","水","shuǐ"]],
+    "questions": [
+      {"prompt":"Where does the tone mark go in shui?","options":["On u","On both vowels","On i"],"answer":"On i","feedback":"In ui the second vowel carries the mark, giving shuǐ."},
+      {"prompt":"Listen. Which final do you hear?","clip":"楼","options":["ao","ou","ei"],"answer":"ou","feedback":"Lóu glides through ou with a rising tone."}
+    ]
+  },
+  {
+    "id": "nasals",
+    "title": "Finish with n or ng",
+    "guide": ["Hold the end of sān. Feel the tip of your tongue touch just behind your upper teeth. Now say shàng. The back of your tongue lifts for ng while the tip stays free.", "Compare the endings in zhēn and dēng, then jìn and qīng. Let the sound resonate through your nose. Finish ng without an extra hard g."],
+    "examples": [["Three","三","sān"],["Up","上","shàng"],["Real","真","zhēn"],["Lamp","灯","dēng"],["Enter","进","jìn"],["Light in weight","轻","qīng"]],
+    "questions": [
+      {"prompt":"Which part of your tongue closes the mouth for ng?","options":["The tip","The back","The left edge"],"answer":"The back","feedback":"Lift the back of your tongue as you finish qīng."},
+      {"prompt":"Listen. How does this syllable end?","clip":"进","options":["-ng","-n","An open vowel"],"answer":"-n","feedback":"Jìn ends with the tongue tip touching behind the upper teeth."}
+    ]
+  },
+  {
+    "id": "rounded",
+    "title": "Find the hidden ü",
+    "guide": ["Hold the vowel in xī and round your lips without moving your tongue back. You have found ü. Compare lù and lǜ. The dots matter after l and n.", "After j, q, x and y, the dots disappear in writing. The u in qù and yǔ still has the rounded front sound. Try it again at the start of the final in yuè."],
+    "examples": [["Female","女","nǚ"],["Road","路","lù"],["Green","绿","lǜ"],["Rain","雨","yǔ"],["Go","去","qù"],["Month","月","yuè"]],
+    "questions": [
+      {"prompt":"Which spelling keeps the dots over ü?","options":["qù","nǚ","yǔ"],"answer":"nǚ","feedback":"After n the dots distinguish ü from u."},
+      {"prompt":"Listen. Which spelling matches the word?","clip":"去","options":["qì","qù","kù"],"answer":"qù","feedback":"Qù has a rounded front vowel even though you see no dots."}
+    ]
+  },
+  {
+    "id": "words",
+    "title": "Read whole words",
+    "guide": ["Read each pair of syllables separately, then join them in one breath. In běi + jīng, let the first syllable stay low and the second stay high.", "The examples separate syllables to help you match each sound to a character. In ordinary pinyin, syllables in a word are usually written together. For example, shǒu + jī becomes shǒujī."],
+    "examples": [["China","中国","zhōng guó"],["Beijing","北京","běi jīng"],["Mobile phone","手机","shǒu jī"],["School","学校","xué xiào"],["Tomorrow","明天","míng tiān"],["Goodbye","再见","zài jiàn"]],
+    "questions": [
+      {"prompt":"Which spelling joins the two syllables of the word for mobile phone?","options":["shǒujī","shǒuqī","shǒuxī"],"answer":"shǒujī","feedback":"Shǒu ends in ou and jī starts with j."},
+      {"prompt":"Listen. Which word do you hear?","clip":"明天","options":["Běijīng","míngtiān","zàijiàn"],"answer":"míngtiān","feedback":"Míng ends in ng. Tiān starts with a puff of air and ends in n."}
+    ]
+  }
+]

@@ -807,6 +807,21 @@
   scroll-margin-top: 95px;
 }
 
+.mini-course-examples {
+  container-type: inline-size;
+}
+
+.mini-course-examples dd > span {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+@container (max-width: 30rem) {
+  .mini-course-examples [data-phrase] {
+    grid-column: 1 / -1;
+  }
+}
+
 .learn-panel h2:focus {
   outline: none;
 }
@@ -3532,3 +3547,54 @@
 
 .learn-resume .learn-quick-review {background:transparent;color:#175a67;text-decoration:underline;text-underline-offset:3px;padding:6px 0;min-height:44px}
 .learn-resume-dark .learn-quick-review {color:#dfc18e}
+
+.lesson-stamp-burst {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  overflow: clip;
+  animation: lesson-stamp-burst-fade 1.6s linear both;
+}
+
+.lesson-stamp-burst span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 6px;
+  border-radius: 80% 0 80% 0;
+  background: #bd4938;
+  animation: lesson-stamp-petal-flight 1.45s linear var(--burst-delay) both;
+}
+
+.lesson-stamp-burst span:nth-child(3n + 1) { background: #175a67; }
+.lesson-stamp-burst span:nth-child(3n + 2) { background: #d4897a; }
+.lesson-stamp-burst span:nth-child(even) { scale: 0.7; }
+
+@keyframes lesson-stamp-burst-fade {
+  82% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes lesson-stamp-petal-flight {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0);
+    animation-timing-function: cubic-bezier(0.15, 0.65, 0.3, 1);
+  }
+  8% { opacity: 1; }
+  45% {
+    transform: translate3d(calc(var(--burst-x) * 43vw), calc(var(--burst-y) * 32vh - 8vh), 0)
+      rotate(calc(var(--burst-spin) * 0.45));
+    animation-timing-function: ease-in;
+  }
+  100% {
+    transform: translate3d(calc(var(--burst-x) * 49vw), calc(var(--burst-y) * 28vh + 31vh), 0)
+      rotate(var(--burst-spin));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lesson-stamp-burst { visibility: hidden; }
+}

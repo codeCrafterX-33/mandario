@@ -1,0 +1,52 @@
+[
+  {
+    "id": "shop-prices",
+    "title": "Ask the price",
+    "guide": ["Ask 多少钱？ to find out the price. Point to an item and say 这个多少钱？ for “How much is this?”", "Prices in mainland China are given in yuan. 元 is the standard unit. 块 is common in speech. 二十块 means twenty yuan."],
+    "examples": [["Money","钱","qián"],["How much?","多少钱","duō shao qián"],["How much is this?","这个多少钱","zhè ge duō shao qián"],["Twenty yuan","二十块","èr shí kuài"],["Thirty-five yuan","三十五元","sān shí wǔ yuán"]],
+    "questions": [
+      {"prompt":"Which question asks for a price?","options":["这个多少钱？","这个多大？","这个在哪儿？"],"answer":"这个多少钱？","feedback":"多少钱 asks how much something costs."},
+      {"prompt":"Listen. What does the word refer to?","clip":"钱","options":["A size","Money","A quantity"],"answer":"Money","feedback":"钱 means money. 多少钱 asks how much money."}
+    ]
+  },
+  {
+    "id": "shop-compare",
+    "title": "Compare and bargain",
+    "guide": ["Use 贵 for expensive and 便宜 for inexpensive. 这件比那件贵 means this one costs more than that one.", "Where bargaining is customary, ask 能便宜一点吗？ to ask if the price could be a little lower. In a fixed-price shop, use the question to ask about any available discount."],
+    "examples": [["Expensive","贵","guì"],["Inexpensive","便宜","pián yi"],["Price","价格","jià gé"],["Can it be a little cheaper?","能便宜一点吗","néng pián yi yì diǎn ma"],["This one costs more than that one","这件比那件贵","zhè jiàn bǐ nà jiàn guì"]],
+    "questions": [
+      {"prompt":"Which word would you use for the lower-priced item?","options":["贵","便宜","大"],"answer":"便宜","feedback":"便宜 means inexpensive. 贵 means expensive."},
+      {"prompt":"Listen. How is the price described?","clip":"便宜","options":["Low","High","Unknown"],"answer":"Low","feedback":"便宜 describes something inexpensive."}
+    ]
+  },
+  {
+    "id": "shop-quantities",
+    "title": "Choose sizes and quantities",
+    "guide": ["Say a number, then a measure word, then the item. 两条裤子 means two pairs of trousers. 件 is common for tops and outerwear.", "Ask 有大一点的吗？ for a slightly larger one. When the item is clear, 这件 or 那件 is enough to identify a garment."],
+    "examples": [["Trousers","裤子","kù zi"],["Skirt or dress","裙子","qún zi"],["Two pairs of trousers","两条裤子","liǎng tiáo kù zi"],["One garment","一件衣服","yí jiàn yī fu"],["Do you have a slightly larger one?","有大一点的吗","yǒu dà yì diǎn de ma"]],
+    "questions": [
+      {"prompt":"Which phrase asks for two pairs of trousers?","options":["两件衣服","一条裤子","两条裤子"],"answer":"两条裤子","feedback":"条 is the usual measure word for trousers. 两 gives the quantity."},
+      {"prompt":"Listen. What item did you hear?","clip":"裤子","options":["Trousers","A skirt","A coat"],"answer":"Trousers","feedback":"裤子 means trousers."}
+    ]
+  },
+  {
+    "id": "shop-discounts",
+    "title": "Read discounts",
+    "guide": ["打折 means to give a discount. When a shop says 打八折, you pay eight tenths of the original price, or 80%.", "For example, an item originally priced at 100 yuan costs 80 yuan at 八折. Use 打折吗？ to ask if an item is discounted."],
+    "examples": [["Give a discount","打折","dǎ zhé"],["Is it discounted?","打折吗","dǎ zhé ma"],["Pay 80% of the original price","打八折","dǎ bā zhé"],["Pay 50% of the original price","打五折","dǎ wǔ zhé"],["Half price","半价","bàn jià"]],
+    "questions": [
+      {"prompt":"An item was ¥200. What is the price at 八折?","options":["¥40","¥160","¥180"],"answer":"¥160","feedback":"八折 means you pay 80% of ¥200."},
+      {"prompt":"Listen. What is the shop offering?","clip":"打折","options":["A different size","A refund","A discount"],"answer":"A discount","feedback":"打折 means to give a discount."}
+    ]
+  },
+  {
+    "id": "shop-payment",
+    "title": "Pay and check the total",
+    "guide": ["Ask 一共多少钱？ if you want the total. To ask about paying in cash, say 可以用现金吗？", "付款 means to make a payment. If the clerk offers 扫码付款, they are asking you to scan a code to pay. 找钱 means to give change."],
+    "examples": [["Cash","现金","xiàn jīn"],["Make a payment","付款","fù kuǎn"],["How much is it altogether?","一共多少钱","yí gòng duō shao qián"],["Can I pay in cash?","可以用现金吗","kě yǐ yòng xiàn jīn ma"],["Pay by scanning a code","扫码付款","sǎo mǎ fù kuǎn"]],
+    "questions": [
+      {"prompt":"Which question asks for the total?","options":["一共多少钱？","有没有大一点的？","可以用现金吗？"],"answer":"一共多少钱？","feedback":"一共 means altogether."},
+      {"prompt":"Listen. Which payment method is mentioned?","clip":"现金","options":["Card","Cash","QR code"],"answer":"Cash","feedback":"现金 means cash."}
+    ]
+  }
+]

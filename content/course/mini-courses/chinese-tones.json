@@ -1,0 +1,62 @@
+[
+  {
+    "id": "four-tones",
+    "title": "One syllable, four tones",
+    "guide": ["Say ma four ways. Keep the consonant and vowel the same. Change only the pitch and you can go from calling for your mother to talking about a horse.", "Trace each line from left to right. The first tone stays high, the second rises, the third dips low and the fourth falls sharply. Use a comfortable part of your own voice."],
+    "examples": [["1 · Mother","妈","mā"],["2 · Hemp","麻","má"],["3 · Horse","马","mǎ"],["4 · Scold","骂","mà"]],
+    "questions": [
+      {"prompt":"Which tone stays high and level?","options":["First","Second","Fourth"],"answer":"First","feedback":"The flat mark in mā shows that your pitch stays steady."},
+      {"prompt":"Listen. Which meaning goes with this sound?","clip":"马","options":["Mother","Horse","Scold"],"answer":"Horse","feedback":"The low dip in mǎ gives you the word for horse."}
+    ]
+  },
+  {
+    "id": "level-rising",
+    "title": "Level or rising?",
+    "guide": ["Hold a high note for the first tone. For the second, start closer to the middle of your range and glide up.", "Compare the words for soup and sugar. Imagine ordering one, then the other. Keep the vowel clear all the way to the end."],
+    "examples": [["Soup","汤","tāng"],["Sugar","糖","táng"],["Flower","花","huā"],["Slide","滑","huá"],["Pearl","珠","zhū"],["Bamboo","竹","zhú"]],
+    "questions": [
+      {"prompt":"How should your pitch move when you ask for sugar?","options":["Stay high","Rise","Fall sharply"],"answer":"Rise","feedback":"Sugar is táng. Holding the note high gives you tāng, soup."},
+      {"prompt":"Listen. Did the speaker say soup or sugar?","clip":"汤","options":["Sugar","Soup"],"answer":"Soup","feedback":"The pitch stays high throughout tāng."}
+    ]
+  },
+  {
+    "id": "low",
+    "title": "Find the low third tone",
+    "guide": ["Say the word for rice slowly. Let your pitch sink low, then come back up gently. In isolation you may hear the full dip.", "Before a first, second or fourth tone, the third tone usually stays low. Try the words for teacher, travel and cooked rice. Save the next pitch movement for the second syllable."],
+    "examples": [["Rice grain","米","mǐ"],["Good","好","hǎo"],["Teacher","老师","lǎo shī"],["Travel","旅行","lǚ xíng"],["Cooked rice","米饭","mǐ fàn"]],
+    "questions": [
+      {"prompt":"How does the first syllable of the word for teacher usually sound?","options":["High and level","Low","Sharply falling"],"answer":"Low","feedback":"In lǎoshī, keep lǎo low before the high first tone on shī."},
+      {"prompt":"Listen. Which syllable starts low and stays low?","clip":"米饭","options":["The first","The second","Both"],"answer":"The first","feedback":"Mǐ stays low. Fàn starts high and falls."}
+    ]
+  },
+  {
+    "id": "falling",
+    "title": "Make a clean fall",
+    "guide": ["Start high and drop straight down for the fourth tone. Let pitch do the work. You can practise quietly.", "Compare buy and sell. For buy, dip into the low part of your range. For sell, start much higher and finish low in one motion."],
+    "examples": [["Buy","买","mǎi"],["Sell","卖","mài"],["Pen","笔","bǐ"],["Must","必","bì"],["Small","小","xiǎo"],["Laugh","笑","xiào"]],
+    "questions": [
+      {"prompt":"Which movement makes a fourth tone?","options":["A low dip","A quick rise","A sharp fall"],"answer":"A sharp fall","feedback":"Start high and move straight down without a rebound."},
+      {"prompt":"Listen. Which word did you hear?","clip":"卖","options":["Buy","Sell"],"answer":"Sell","feedback":"Mài falls sharply. Mǎi dips low."}
+    ]
+  },
+  {
+    "id": "neutral",
+    "title": "Keep the neutral tone light",
+    "guide": ["Tap twice as you say each word. Give the first syllable a full beat and the second a short, light tap.", "The dot marks a neutral syllable. Its pitch depends on what comes before it. Look for a syllable without a tone mark in pinyin."],
+    "examples": [["Mum","妈妈","mā ma"],["Dad","爸爸","bà ba"],["Older sister","姐姐","jiě jie"],["Friend","朋友","péng you"],["Younger brother","弟弟","dì di"]],
+    "questions": [
+      {"prompt":"What does a dot after a pitch line mean here?","options":["Stop speaking","Repeat the tone","A light syllable"],"answer":"A light syllable","feedback":"The dot stands for a short neutral tone with no fixed pitch."},
+      {"prompt":"Listen. Which part of the word is lighter?","clip":"朋友","options":["The first syllable","The second syllable"],"answer":"The second syllable","feedback":"Péng rises and you is short and light."}
+    ]
+  },
+  {
+    "id": "changes",
+    "title": "Tone changes in phrases",
+    "guide": ["When two third tones meet, the first sounds like a second tone. Try saying hello as ní hǎo. The examples here show the spoken tones so you can follow the change.", "Before a fourth tone, bù becomes bú and yī becomes yí. Before a first, second or third tone, yī usually becomes yì when counting an item. Compare one cup with one serving."],
+    "examples": [["Hello","你好","ní hǎo"],["Very good","很好","hén hǎo"],["Is not","不是","bú shì"],["Not busy","不忙","bù máng"],["One cup","一杯","yì bēi"],["One serving","一份","yí fèn"]],
+    "questions": [
+      {"prompt":"What happens to the first of two consecutive third tones?","options":["It rises","It stays level","It becomes neutral"],"answer":"It rises","feedback":"The first syllable of nǐ hǎo sounds like ní in connected speech."},
+      {"prompt":"Listen. What happens to the first syllable?","clip":"不是","options":["It falls","It rises","It stays level"],"answer":"It rises","feedback":"Before the fourth tone in shì, bù changes to bú."}
+    ]
+  }
+]

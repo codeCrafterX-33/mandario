@@ -5,8 +5,9 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Check, ChevronDown } from "lucide-react-native";
 import type { LessonStep } from "@/api/types";
 
-export function LessonActivitySelector({ steps, currentIndex, stamps, onSelect }: {
-  steps: LessonStep[];
+export function LessonActivitySelector({ steps, currentIndex, stamps, onSelect, chapterMode = false }: {
+  steps: Pick<LessonStep, "id" | "title">[];
+  chapterMode?: boolean;
   currentIndex?: number;
   stamps: string[];
   onSelect: (id: string) => void;
@@ -16,7 +17,8 @@ export function LessonActivitySelector({ steps, currentIndex, stamps, onSelect }
   const insets = useSafeAreaInsets();
   const reduced = useReducedMotion();
   const close = () => setOpen(false);
-  const position = (i: number) => `Activity ${i + 1} of ${steps.length}`;
+  const section = chapterMode ? "Chapter" : "Activity";
+  const position = (i: number) => `${section} ${i + 1} of ${steps.length}`;
   const current = currentIndex === undefined ? undefined : steps[currentIndex];
   const count = currentIndex === undefined ? "" : position(currentIndex);
 
@@ -25,7 +27,7 @@ export function LessonActivitySelector({ steps, currentIndex, stamps, onSelect }
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={current ? `${count} · ${current.title}` : "Loading activities"}
-        accessibilityHint="Choose a lesson activity"
+        accessibilityHint={chapterMode ? "Choose a chapter" : "Choose a lesson activity"}
         accessibilityState={{ expanded: open, disabled: !current }}
         disabled={!current}
         onPress={() => setOpen(true)}
@@ -46,7 +48,7 @@ export function LessonActivitySelector({ steps, currentIndex, stamps, onSelect }
               style={[s.sheet, { paddingBottom: Math.max(insets.bottom, 12), paddingHorizontal: Math.max(insets.left, insets.right, 12) }]}
             >
               <View style={s.header}>
-                <Text accessibilityRole="header" style={s.heading}>Lesson activities</Text>
+                <Text accessibilityRole="header" style={s.heading}>{chapterMode ? "Chapters" : "Lesson activities"}</Text>
                 <Pressable accessibilityRole="button" accessibilityLabel="Close activities" onPress={close} style={s.close}>
                   <Text style={s.closeLabel}>Close</Text>
                 </Pressable>

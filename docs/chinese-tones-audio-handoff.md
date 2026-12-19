@@ -1,0 +1,64 @@
+# Ongoing main-lesson Gemini batches · Chinese Tones
+
+Add missing words to the ongoing main-lesson Gemini batches, in the next requests with spare capacity. Keep the current lesson order and existing retakes. Do not interrupt an active request or start a separate run. Use content/course/mini-courses/chinese-tones.json as the source of truth. Keep the examples, order, and questions unchanged. Target public/mini-courses/chinese-tones/ on web and Expo.
+
+Cover all 44 playback targets below. The first pass found 22 exact-text candidates and 10 words to queue. Six practice prompts reuse entries and six sequences are assembled from them. Search newer Gemini manifests and staged takes before filling spare request capacity. Candidates are exact text matches in course manifests, pending listening review. Generate only missing or rejected takes. Record only the Hanzi, once, in clear natural Standard Mandarin. No definitions or instructions. Check the tone of each isolated syllable, light endings, low third tones and spoken changes in the last chapter against the readings. Keep a consistent voice, pace and volume. Reuse the six matching entries for the quiz prompts.
+
+Build each chapter sequence from its checked entries with consistent pauses. Add actual start times to the shared cue table in lib/chinese-number-audio-cues.ts. Set tonesCourse.audioRoot in lib/mini-course-catalog.ts to /mini-courses/chinese-tones only after all files decode and match. Verify all targets, highlights at both speeds, chapter switches and prompts on web and Expo. Follow the project audio publishing workflow and record results here.
+
+## Next main-lesson batch
+
+Every mini-course recording must use Gemini audio. Verify Gemini provenance before reusing any individual example or practice prompt. Build full chapter sequences only from verified Gemini recordings and keep their source references. Treat missing clips and clips of non-Gemini or unverified origin as queue candidates. Reuse a verified exact Gemini match before requesting a replacement.
+
+The supplemental queue is `tmp/listening/sentences/chinese-tones-spare-capacity-queue.json`. Fill spare capacity in the latest open Mandario Gemini batch, whichever lesson or course it covers, after placing its scheduled lines and retakes. If the request has already been submitted, use the next open batch. Apply the same rule to future missing audio. Skip entries with verified exact recordings or an outstanding request. Keep each mini-course mapping with its saved take for publishing through the correct manifest.
+
+The HSK 1 release contains a newer Gemini take for 一杯 from `conversations-143-aligned-candidates-v2/104.mp3`. Its bytes match the release-review digest and it passed the transcript and automated contour screens. Hold it for listening review of yì bēi. The latest HSK 1 isolated 麻 and 骂 retakes are also available in the project 2 R2 receipt for comparison with the original candidates.
+
+Batch `conversations-161/gemini-v1` returned the nine remaining candidates alongside HSK 1 lesson lines and 怕 for Mastering Pinyin. The candidate cuts and transcript results are in `tmp/listening/sentences/conversations-161-mini-candidates/`. The 44 candidate files and measured sequence cues are staged in `tmp/listening/chinese-tones-review/`. Keep these items out of any new request while listening review is pending. Queue only rejected takes for a later regular batch.
+
+| Relative file | Mandarin | Spoken reading | Next action |
+|---|---|---|---|
+| `entries/four-tones-01.mp3` | 妈 | mā | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797479514/mandario/course-audio/hello-tone-gemini-2b29d3c49b762bd24e4055b9.mp3) |
+| `entries/four-tones-02.mp3` | 麻 | má | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797479512/mandario/course-audio/hello-tone-gemini-8541ae3959e585c116368b33.mp3) |
+| `entries/four-tones-03.mp3` | 马 | mǎ | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797479514/mandario/course-audio/hello-tone-gemini-a8c651e398bbb19c4bec9f90.mp3) |
+| `entries/four-tones-04.mp3` | 骂 | mà | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797479512/mandario/course-audio/hello-tone-gemini-328e81e972ec168cfcde8ac9.mp3) |
+| `four-tones-examples.mp3` | 妈。麻。马。骂。 | Keep a short pause between words | Assemble verified entries in order and save start times |
+| `four-tones-practice.mp3` | 马 | mǎ | Reuse verified entries/four-tones-03.mp3 |
+| `entries/level-rising-01.mp3` | 汤 | tāng | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353250/mandario/course-audio/hsk-4/word-gemini-e7fbef89b45681985dee5950.mp3) |
+| `entries/level-rising-02.mp3` | 糖 | táng | Queue for Gemini |
+| `entries/level-rising-03.mp3` | 花 | huā | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353293/mandario/course-audio/word-gemini-53081726a8d20c7ee363abf7.mp3) |
+| `entries/level-rising-04.mp3` | 滑 | huá | Queue for Gemini |
+| `entries/level-rising-05.mp3` | 珠 | zhū | Queue for Gemini |
+| `entries/level-rising-06.mp3` | 竹 | zhú | Queue for Gemini |
+| `level-rising-examples.mp3` | 汤。糖。花。滑。珠。竹。 | Keep a short pause between words | Assemble verified entries in order and save start times |
+| `level-rising-practice.mp3` | 汤 | tāng | Reuse verified entries/level-rising-01.mp3 |
+| `entries/low-01.mp3` | 米 | mǐ | Queue for Gemini |
+| `entries/low-02.mp3` | 好 | hǎo | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353276/mandario/course-audio/word-gemini-175f55e612805ab2a6c93e13.mp3) |
+| `entries/low-03.mp3` | 老师 | lǎo shī | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353277/mandario/course-audio/word-gemini-c9d391f6170a948017ac012e.mp3) |
+| `entries/low-04.mp3` | 旅行 | lǚ xíng | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353252/mandario/course-audio/hsk-4/word-gemini-0d203f89c078ab43e0ff9304.mp3) |
+| `entries/low-05.mp3` | 米饭 | mǐ fàn | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353278/mandario/course-audio/word-gemini-dd790aeda474eea745fd377a.mp3) |
+| `low-examples.mp3` | 米。好。老师。旅行。米饭。 | Keep a short pause between words | Assemble verified entries in order and save start times |
+| `low-practice.mp3` | 米饭 | mǐ fàn | Reuse verified entries/low-05.mp3 |
+| `entries/falling-01.mp3` | 买 | mǎi | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353281/mandario/course-audio/word-gemini-8834bda4dde552af0152b5fc.mp3) |
+| `entries/falling-02.mp3` | 卖 | mài | Queue for Gemini |
+| `entries/falling-03.mp3` | 笔 | bǐ | Queue for Gemini |
+| `entries/falling-04.mp3` | 必 | bì | Queue for Gemini |
+| `entries/falling-05.mp3` | 小 | xiǎo | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353173/mandario/course-audio/hsk-1/word-gemini-ac8d32c8f73093d8dce68ca2.mp3) |
+| `entries/falling-06.mp3` | 笑 | xiào | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353290/mandario/course-audio/word-gemini-f45b60036f50c0283b1d9112.mp3) |
+| `falling-examples.mp3` | 买。卖。笔。必。小。笑。 | Keep a short pause between words | Assemble verified entries in order and save start times |
+| `falling-practice.mp3` | 卖 | mài | Reuse verified entries/falling-02.mp3 |
+| `entries/neutral-01.mp3` | 妈妈 | mā ma | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353280/mandario/course-audio/word-gemini-52b882618eac5826d7d102d6.mp3) |
+| `entries/neutral-02.mp3` | 爸爸 | bà ba | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353280/mandario/course-audio/word-gemini-0daa7ab1673e4791453851a7.mp3) |
+| `entries/neutral-03.mp3` | 姐姐 | jiě jie | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353286/mandario/course-audio/word-gemini-6c2a93aa15361c8177527196.mp3) |
+| `entries/neutral-04.mp3` | 朋友 | péng you | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353278/mandario/course-audio/word-gemini-a48233475f919b384fd4d527.mp3) |
+| `entries/neutral-05.mp3` | 弟弟 | dì di | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353286/mandario/course-audio/word-gemini-9188233af3732ee0dd863e02.mp3) |
+| `neutral-examples.mp3` | 妈妈。爸爸。姐姐。朋友。弟弟。 | Keep a short pause between words | Assemble verified entries in order and save start times |
+| `neutral-practice.mp3` | 朋友 | péng you | Reuse verified entries/neutral-04.mp3 |
+| `entries/changes-01.mp3` | 你好 | ní hǎo | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353276/mandario/course-audio/word-gemini-5fcba7d88ffac8856d7efe37.mp3) |
+| `entries/changes-02.mp3` | 很好 | hén hǎo | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797478452/mandario/course-audio/hello-gemini-353230dcde3a0227229fe198.mp3) |
+| `entries/changes-03.mp3` | 不是 | bú shì | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797480747/mandario/course-audio/lesson04-gemini-carryover-female-14.mp3) |
+| `entries/changes-04.mp3` | 不忙 | bù máng | Check and reuse [Gemini candidate](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797480747/mandario/course-audio/lesson04-gemini-carryover-female-13.mp3) |
+| `entries/changes-05.mp3` | 一杯 | yì bēi | Check and reuse the newer HSK 1 Gemini candidate |
+| `entries/changes-06.mp3` | 一份 | yí fèn | Queue for Gemini |
+| `changes-examples.mp3` | 你好。很好。不是。不忙。一杯。一份。 | Keep a short pause between words | Assemble verified entries in order and save start times |
+| `changes-practice.mp3` | 不是 | bú shì | Reuse verified entries/changes-03.mp3 |

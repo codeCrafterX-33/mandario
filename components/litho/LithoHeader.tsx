@@ -194,6 +194,7 @@ function HeaderView({
     { title: "Learn", links: [
       { href: isHome ? "#home" : "/", label: "Home", icon: Home },
       { href: "/learn", label: "Learn Chinese", icon: BookOpen },
+      { href: "/learn/mini-courses", label: "Mini-courses", icon: Library },
       { href: "/learn/hsk/listening", label: "Listening Lab", icon: Headphones },
       { href: "/learn/characters", label: "Character Lab", icon: PenLine },
       { href: "/vocabulary", label: "Vocabulary", icon: Layers },
@@ -231,7 +232,8 @@ function HeaderView({
         </Link>
         <div className="litho-nav-actions">
           <ul className="litho-nav-list">
-            <li className="litho-primary-link"><Link className={activePath.startsWith("/learn") && !activePath.startsWith("/learn/hsk/listening") && !activePath.startsWith("/learn/characters") ? "litho-nav-active" : undefined} href="/learn" prefetch={false}>Learn Chinese</Link></li>
+            <li className="litho-primary-link"><Link className={activePath.startsWith("/learn") && !activePath.startsWith("/learn/mini-courses") && !activePath.startsWith("/learn/hsk/listening") && !activePath.startsWith("/learn/characters") ? "litho-nav-active" : undefined} href="/learn" prefetch={false}>Learn Chinese</Link></li>
+            <li className="litho-primary-link"><Link className={activePath.startsWith("/learn/mini-courses") ? "litho-nav-active" : undefined} href="/learn/mini-courses" prefetch={false}>Mini-courses</Link></li>
             <li className="litho-primary-link">
               <Link className={activePath.startsWith("/learn/hsk/listening") ? "litho-nav-active" : undefined} href="/learn/hsk/listening" prefetch={false}>Listening Lab</Link>
             </li>

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "classifier-basics",
+    "title": "Count with 个",
+    "guide": ["Mandarin usually puts a measure word between a number and a noun. The order is number, measure word, noun. For one person, say 一个人.", "Use 两 before a measure word when counting two things. Say 两个人 for two people. 个 is common, but many nouns have a more specific measure word."],
+    "examples": [["General measure word","个","gè"],["Person","人","rén"],["One person","一个人","yí ge rén"],["Two people","两个人","liǎng ge rén"],["One classmate","一个同学","yí ge tóng xué"]],
+    "questions": [
+      {"prompt":"Which expression means two people?","options":["两个人","人两个","一个人"],"answer":"两个人","feedback":"两 gives the number, 个 is the measure word and 人 is the noun."},
+      {"prompt":"Listen. How many people did you hear?","clip":"两个人","options":["One","Two","Three"],"answer":"Two","feedback":"Listen for 两 before 个."}
+    ]
+  },
+  {
+    "id": "books-and-sheets",
+    "title": "Count books and flat things",
+    "guide": ["Use 本 for bound volumes such as books and notebooks. 一本书 means one book.", "Use 张 for flat things such as sheets of paper and tickets. It also goes with tables. Compare 一本书 and 一张纸."],
+    "examples": [["For bound volumes","本","běn"],["For flat objects","张","zhāng"],["One book","一本书","yì běn shū"],["One sheet of paper","一张纸","yì zhāng zhǐ"],["One ticket","一张票","yì zhāng piào"]],
+    "questions": [
+      {"prompt":"Which expression means one ticket?","options":["一本票","一张票","一张书"],"answer":"一张票","feedback":"A ticket is counted with 张."},
+      {"prompt":"Listen. Which objects use this measure word?","clip":"本","options":["Books","Tickets","Shirts"],"answer":"Books","feedback":"本 counts bound volumes such as books."}
+    ]
+  },
+  {
+    "id": "containers",
+    "title": "Order cups, bottles and bowls",
+    "guide": ["A container can tell you how much you are ordering. Use 杯 for cups or glasses, 瓶 for bottles and 碗 for bowls.", "Keep the container between the number and the food or drink. 两杯茶 orders two cups of tea."],
+    "examples": [["Cup or glass","杯","bēi"],["One cup of water","一杯水","yì bēi shuǐ"],["One bottle of water","一瓶水","yì píng shuǐ"],["One bowl of rice","一碗饭","yì wǎn fàn"],["Two cups of tea","两杯茶","liǎng bēi chá"]],
+    "questions": [
+      {"prompt":"How do you order a bottle of water?","options":["一杯水","一瓶水","一碗饭"],"answer":"一瓶水","feedback":"瓶 means bottle. 杯 counts cups or glasses."},
+      {"prompt":"Listen. What quantity does this word measure?","clip":"杯","options":["A bottleful","A bowlful","A cupful"],"answer":"A cupful","feedback":"杯 is a cup or glass used as a measure."}
+    ]
+  },
+  {
+    "id": "clothing",
+    "title": "Count clothes and pairs",
+    "guide": ["Use 件 for many garments, especially tops and coats. 裤子 usually takes 条, so one pair of trousers is 一条裤子.", "Use 双 for pairs that are worn together, such as shoes. 一双鞋 means a pair of shoes."],
+    "examples": [["One garment","一件衣服","yí jiàn yī fu"],["One shirt","一件衬衫","yí jiàn chèn shān"],["One pair of trousers","一条裤子","yì tiáo kù zi"],["One pair of shoes","一双鞋","yì shuāng xié"],["Two pairs of shoes","两双鞋","liǎng shuāng xié"]],
+    "questions": [
+      {"prompt":"Which expression means one pair of trousers?","options":["一件裤子","一双裤子","一条裤子"],"answer":"一条裤子","feedback":"Trousers normally use 条."},
+      {"prompt":"Listen. How many pairs of shoes did you hear?","clip":"两双鞋","options":["Two","One","Three"],"answer":"Two","feedback":"两双 means two pairs."}
+    ]
+  },
+  {
+    "id": "animals-and-guests",
+    "title": "Count animals and address guests",
+    "guide": ["Use 只 for many animals, including cats and dogs. Fish commonly take 条. Compare 一只猫 and 一条鱼.", "For a person, 位 is a polite choice. A restaurant host may ask 几位？ to find out how many people are in your party."],
+    "examples": [["Polite measure word for people","位","wèi"],["One cat","一只猫","yì zhī māo"],["One dog","一只狗","yì zhī gǒu"],["One fish","一条鱼","yì tiáo yú"],["Two guests","两位客人","liǎng wèi kè rén"]],
+    "questions": [
+      {"prompt":"Which phrase counts a fish?","options":["一张鱼","一条鱼","一位鱼"],"answer":"一条鱼","feedback":"Fish commonly take 条."},
+      {"prompt":"Listen. Who can you count politely with this measure word?","clip":"位","options":["People","Fish","Cats"],"answer":"People","feedback":"位 is a polite measure word for people."}
+    ]
+  },
+  {
+    "id": "point-and-ask",
+    "title": "Point things out and ask how many",
+    "guide": ["Put the measure word after 这 or 那 when pointing to one item. 这本书 means this book. 那张票 means that ticket.", "Put a measure word after 几 to ask for a number, as in 几杯茶？ With 多少, you can often leave out the measure word, as in 多少人？"],
+    "examples": [["How many?","多少","duō shao"],["This book","这本书","zhè běn shū"],["That ticket","那张票","nà zhāng piào"],["How many cups of tea?","几杯茶","jǐ bēi chá"],["How many people?","多少人","duō shao rén"]],
+    "questions": [
+      {"prompt":"Which phrase means this book?","options":["那本书","这张书","这本书"],"answer":"这本书","feedback":"这 means this. 本 is used for books."},
+      {"prompt":"Listen. What information does the speaker want?","clip":"多少","options":["A colour","A quantity","A location"],"answer":"A quantity","feedback":"多少 asks how many or how much."}
+    ]
+  }
+]

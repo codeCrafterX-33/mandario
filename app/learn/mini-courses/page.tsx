@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MiniCourseCard, MiniCourseCardProgress } from "@/components/learn/MiniCourseCard";
+import { MiniCourseShelf } from "@/components/learn/MiniCourseCard";
 import { getLearningProgressUserId } from "@/lib/clerk-user-sync";
 import { miniCourses, miniCourseProgressSlug } from "@/lib/mini-course-catalog";
 import { prismadb } from "@/lib/prismadb";
@@ -19,7 +19,7 @@ export default async function MiniCoursesPage() {
       where: { userId, lessonSlug: { in: miniCourses.map(({ id }) => miniCourseProgressSlug(id)) } },
       select: { lessonSlug: true, completedSteps: true },
     });
-    return new Map(rows.map(({ lessonSlug, completedSteps }) => [lessonSlug, completedSteps]));
+    return Object.fromEntries(rows.map(({ lessonSlug, completedSteps }) => [lessonSlug, completedSteps]));
   })().catch(() => null);
 
   return (
@@ -32,13 +32,7 @@ export default async function MiniCoursesPage() {
         </header>
         <section aria-labelledby="available-mini-courses">
           <h2 id="available-mini-courses" className="sr-only">Available mini-courses</h2>
-          <div className="space-y-4">
-            {miniCourses.map((course) => (
-              <MiniCourseCard key={course.id} course={course} progress={progress && (
-                <MiniCourseCardProgress course={course} completed={progress.get(miniCourseProgressSlug(course.id))} />
-              )} />
-            ))}
-          </div>
+          <MiniCourseShelf progress={progress} />
         </section>
       </div>
     </main>

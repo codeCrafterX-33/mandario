@@ -1,0 +1,62 @@
+[
+  {
+    "id": "food-menu",
+    "title": "Read the menu",
+    "guide": ["Ask for the 菜单 when you sit down. Look for familiar words such as 饺子, 面条 and 米饭.", "Recognising one ingredient or dish type can help you read a longer name. Ask 这是什么菜？ if you need to know what a dish is."],
+    "examples": [["Menu","菜单","cài dān"],["Dumplings","饺子","jiǎo zi"],["Noodles","面条","miàn tiáo"],["Cooked rice","米饭","mǐ fàn"],["What dish is this?","这是什么菜","zhè shì shén me cài"]],
+    "questions": [
+      {"prompt":"Which menu item is noodles?","options":["米饭","面条","饺子"],"answer":"面条","feedback":"面条 means noodles. 米饭 means cooked rice."},
+      {"prompt":"Listen. What does the word refer to?","clip":"菜单","options":["The menu","The bill","A bowl"],"answer":"The menu","feedback":"菜单 is the list of food and drinks."}
+    ]
+  },
+  {
+    "id": "food-order",
+    "title": "Order a dish",
+    "guide": ["Say 我要 plus the dish you want. Add 一份 when ordering one serving, as in 我要一份饺子.", "You can also say 请给我一碗米饭 to ask politely for a bowl of rice. 碗 counts bowls."],
+    "examples": [["Want","要","yào"],["One serving of dumplings","一份饺子","yí fèn jiǎo zi"],["One bowl of noodles","一碗面条","yì wǎn miàn tiáo"],["One bowl of rice","一碗饭","yì wǎn fàn"],["I’d like one serving of dumplings","我要一份饺子","wǒ yào yí fèn jiǎo zi"]],
+    "questions": [
+      {"prompt":"Which phrase orders a bowl of noodles?","options":["我要一碗面条","我要一份饺子","我要一碗饭"],"answer":"我要一碗面条","feedback":"一碗 gives the quantity and 面条 names the dish."},
+      {"prompt":"Listen. Which meaning fits this word when ordering?","clip":"要","options":["Want","Finish","Bring back"],"answer":"Want","feedback":"Use 我要 to say what you would like."}
+    ]
+  },
+  {
+    "id": "food-drinks",
+    "title": "Choose a drink",
+    "guide": ["Use 杯 to order a cup or glass. 两杯茶 means two cups of tea.", "Ask for 热茶 if you want hot tea or 冰水 if you want chilled water. Put the temperature before the drink."],
+    "examples": [["Tea","茶","chá"],["Coffee","咖啡","kā fēi"],["Milk","牛奶","niú nǎi"],["Two cups of tea","两杯茶","liǎng bēi chá"],["Chilled water","冰水","bīng shuǐ"]],
+    "questions": [
+      {"prompt":"Which phrase orders two cups of tea?","options":["两杯咖啡","一杯茶","两杯茶"],"answer":"两杯茶","feedback":"两杯 means two cups. 茶 means tea."},
+      {"prompt":"Listen. Which drink was mentioned?","clip":"咖啡","options":["Coffee","Milk","Tea"],"answer":"Coffee","feedback":"咖啡 means coffee."}
+    ]
+  },
+  {
+    "id": "food-taste",
+    "title": "Say how you like it",
+    "guide": ["Ask 辣吗？ to find out if a dish is spicy. Say 请不要放辣椒 if you want to ask for no chilli peppers.", "好吃 describes food that tastes good. Use 好喝 for drinks and other things you sip."],
+    "examples": [["Spicy","辣","là"],["Salty","咸","xián"],["Tastes good (food)","好吃","hǎo chī"],["Tastes good (drink)","好喝","hǎo hē"],["Please leave out the chilli peppers","请不要放辣椒","qǐng bú yào fàng là jiāo"]],
+    "questions": [
+      {"prompt":"Which word describes a delicious glass of tea?","options":["好喝","好吃","咸"],"answer":"好喝","feedback":"好喝 describes drinks. 好吃 is for food."},
+      {"prompt":"Listen. Which taste did you hear?","clip":"辣","options":["Spicy","Sweet","Salty"],"answer":"Spicy","feedback":"辣 describes chilli heat."}
+    ]
+  },
+  {
+    "id": "food-ingredients",
+    "title": "Ask what’s in a dish",
+    "guide": ["Use 有…吗？ to check whether a dish contains an ingredient. 这道菜有鸡蛋吗？ asks if a dish has eggs.", "You can say 我不吃肉 to explain that you do not eat meat. When you make a request, name the specific ingredient you want left out."],
+    "examples": [["Eggs","鸡蛋","jī dàn"],["Meat","肉","ròu"],["Does this dish have eggs?","这道菜有鸡蛋吗","zhè dào cài yǒu jī dàn ma"],["I don’t eat meat","我不吃肉","wǒ bù chī ròu"],["Please leave out the eggs","请不要放鸡蛋","qǐng bú yào fàng jī dàn"]],
+    "questions": [
+      {"prompt":"Which question checks whether a dish has eggs?","options":["这道菜有鸡蛋吗？","这道菜辣吗？","这道菜多少钱？"],"answer":"这道菜有鸡蛋吗？","feedback":"有鸡蛋吗 asks if it contains eggs."},
+      {"prompt":"Listen. Which ingredient did you hear?","clip":"鸡蛋","options":["Eggs","Rice","Meat"],"answer":"Eggs","feedback":"鸡蛋 means eggs."}
+    ]
+  },
+  {
+    "id": "food-bill",
+    "title": "Ask for the bill",
+    "guide": ["Say 麻烦买单 to ask for the bill. 一共多少钱？ asks how much it costs in total.", "Ask 可以用现金吗？ if you want to pay in cash. 付款 means to make a payment."],
+    "examples": [["Cash","现金","xiàn jīn"],["Make a payment","付款","fù kuǎn"],["The bill, please","麻烦买单","má fan mǎi dān"],["How much altogether?","一共多少钱","yí gòng duō shao qián"],["Can I pay in cash?","可以用现金吗","kě yǐ yòng xiàn jīn ma"]],
+    "questions": [
+      {"prompt":"What do you say to ask for the bill?","options":["麻烦买单","我要看菜单","这道菜辣吗？"],"answer":"麻烦买单","feedback":"买单 means to settle the bill."},
+      {"prompt":"Listen. Which payment method was mentioned?","clip":"现金","options":["Cash","Card","QR code"],"answer":"Cash","feedback":"现金 is cash."}
+    ]
+  }
+]

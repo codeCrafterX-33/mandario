@@ -10,10 +10,15 @@ type AudioPromptPlayerProps = {
   preload?: "none";
   compactContent?: ReactNode;
   playbackGroup?: string;
+  recordingOnly?: boolean;
   onRecordingTime?: (seconds: number | null) => void;
 };
 
 const groupPlayback = new Map<string, () => void>();
+
+export function stopAudioPlaybackGroup(group: string) {
+  groupPlayback.get(group)?.();
+}
 
 export function stopAudioElement(audioElement: HTMLAudioElement | null): void {
   if (!audioElement) return;
@@ -44,7 +49,7 @@ function pickBestChineseVoice(): SpeechSynthesisVoice | null {
   return [...zhVoices].sort((a, b) => scoreVoice(b) - scoreVoice(a))[0] ?? null;
 }
 
-export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track", preload, compactContent, playbackGroup, onRecordingTime }: AudioPromptPlayerProps) {
+export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listening Track", preload, compactContent, playbackGroup, onRecordingTime, recordingOnly = false }: AudioPromptPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playbackTokenRef = useRef(0);
   const sourceRef = useRef<"recording" | "speech" | null>(null);
@@ -96,7 +101,7 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
 
   const startSpeechFallback = useCallback(
     (token: number) => {
-      if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      if (recordingOnly || typeof window === "undefined" || !("speechSynthesis" in window)) {
         if (playbackTokenRef.current === token) {
           sourceRef.current = null;
           setPlayback("retry");
@@ -133,12 +138,12 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
       setPlayback("loading");
       window.speechSynthesis.speak(utterance);
     },
-    [playbackRate, speechText],
+    [playbackRate, speechText, recordingOnly],
   );
 
   function recordingFailed(token: number) {
     if (token !== playbackTokenRef.current || sourceRef.current !== "recording") return;
-    if (speechSupported) startSpeechFallback(token);
+    if (!recordingOnly && speechSupported) startSpeechFallback(token);
     else {
       sourceRef.current = null;
       setPlayback("retry");
@@ -222,7 +227,7 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
         <button
           type="button"
           aria-label={active ? `Stop ${speechText}` : label}
-          disabled={!audioUrl && !speechSupported}
+          disabled={!audioUrl && (recordingOnly || !speechSupported)}
           onClick={handleTogglePlay}
           className="inline-flex min-h-11 max-w-full items-center gap-2 rounded-lg text-left text-ink hover:text-vermilion-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-vermilion-600 disabled:opacity-60"
         >
@@ -241,7 +246,7 @@ export function AudioPromptPlayer({ audioUrl, speechText, label = "Play Listenin
       <div className="audio-prompt-main flex items-center gap-3">
         <button
           className="audio-prompt-play inline-flex items-center gap-2 rounded-full bg-vermilion-500 px-4 py-2 text-xs font-bold text-white transition hover:bg-vermilion-600 disabled:opacity-50"
-          disabled={!audioUrl && !speechSupported}
+          disabled={!audioUrl && (recordingOnly || !speechSupported)}
           onClick={handleTogglePlay}
           type="button"
         >

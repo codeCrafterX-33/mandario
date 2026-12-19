@@ -1,0 +1,373 @@
+[
+  {
+    "id": "sentence-order",
+    "title": "Put the subject first",
+    "guide": [
+      "A basic statement often follows subject, verb, object. In 我喝茶, 我 is the subject, 喝 is the verb and 茶 is the object.",
+      "Change the subject to say who does the action. 她喝茶 follows the same pattern."
+    ],
+    "examples": [
+      [
+        "Drink",
+        "喝",
+        "hē"
+      ],
+      [
+        "I drink tea",
+        "我喝茶",
+        "wǒ hē chá"
+      ],
+      [
+        "She drinks tea",
+        "她喝茶",
+        "tā hē chá"
+      ],
+      [
+        "He reads books",
+        "他看书",
+        "tā kàn shū"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence means she drinks tea?",
+        "options": [
+          "她喝茶",
+          "她茶喝",
+          "我喝茶"
+        ],
+        "answer": "她喝茶",
+        "feedback": "The person comes before the verb. 她 means she."
+      },
+      {
+        "prompt": "Listen. Which action did you hear?",
+        "clip": "喝",
+        "options": [
+          "Read",
+          "Drink",
+          "Go"
+        ],
+        "answer": "Drink",
+        "feedback": "喝 means to drink."
+      }
+    ]
+  },
+  {
+    "id": "sentence-predicates",
+    "title": "Describe identity and qualities",
+    "guide": [
+      "Use 是 to connect a subject to an identity, as in 她是老师.",
+      "Common adjectives can describe the subject directly. In 她很高兴, 很 links the description naturally and can have little emphasis."
+    ],
+    "examples": [
+      [
+        "To be (identity)",
+        "是",
+        "shì"
+      ],
+      [
+        "She is a teacher",
+        "她是老师",
+        "tā shì lǎo shī"
+      ],
+      [
+        "She is happy",
+        "她很高兴",
+        "tā hěn gāo xìng"
+      ],
+      [
+        "He is tall",
+        "他很高",
+        "tā hěn gāo"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence describes how she feels?",
+        "options": [
+          "她很高兴",
+          "她是老师",
+          "她有一本书"
+        ],
+        "answer": "她很高兴",
+        "feedback": "很高兴 describes her feeling."
+      },
+      {
+        "prompt": "Listen. Which word links a person to their identity?",
+        "clip": "是",
+        "options": [
+          "To have",
+          "To be",
+          "To go"
+        ],
+        "answer": "To be",
+        "feedback": "是 links the subject to a noun identifying it."
+      }
+    ]
+  },
+  {
+    "id": "sentence-time",
+    "title": "Say when an action happens",
+    "guide": [
+      "Time commonly goes before the verb. Say 我明天去学校 for “I’m going to school tomorrow.”",
+      "You can put the time first when it sets the scene. 明天我去学校 keeps the same basic meaning."
+    ],
+    "examples": [
+      [
+        "Tomorrow",
+        "明天",
+        "míng tiān"
+      ],
+      [
+        "I’m going to school tomorrow",
+        "我明天去学校",
+        "wǒ míng tiān qù xué xiào"
+      ],
+      [
+        "Today I drink tea",
+        "今天我喝茶",
+        "jīn tiān wǒ hē chá"
+      ],
+      [
+        "She read yesterday",
+        "她昨天看书",
+        "tā zuó tiān kàn shū"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence places tomorrow before the action?",
+        "options": [
+          "我明天去学校",
+          "我去学校昨天",
+          "我今天去学校"
+        ],
+        "answer": "我明天去学校",
+        "feedback": "明天 comes before 去学校."
+      },
+      {
+        "prompt": "Listen. Which time did you hear?",
+        "clip": "明天",
+        "options": [
+          "Today",
+          "Tomorrow",
+          "Yesterday"
+        ],
+        "answer": "Tomorrow",
+        "feedback": "明天 means tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "sentence-place",
+    "title": "Put the place before the action",
+    "guide": [
+      "Use 在 plus a place before the action to say where it happens. 我在家看书 means I read at home.",
+      "When 在 is the main verb, it tells you where someone or something is. 她在学校 means she is at school."
+    ],
+    "examples": [
+      [
+        "At or be at",
+        "在",
+        "zài"
+      ],
+      [
+        "I read at home",
+        "我在家看书",
+        "wǒ zài jiā kàn shū"
+      ],
+      [
+        "She is at school",
+        "她在学校",
+        "tā zài xué xiào"
+      ],
+      [
+        "He studies at home",
+        "他在家学习",
+        "tā zài jiā xué xí"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence says he studies at home?",
+        "options": [
+          "他在家学习",
+          "他学习在家",
+          "他在学校学习"
+        ],
+        "answer": "他在家学习",
+        "feedback": "在家 tells where the studying happens."
+      },
+      {
+        "prompt": "Listen. Which word marks a location?",
+        "clip": "在",
+        "options": [
+          "Tomorrow",
+          "At",
+          "Read"
+        ],
+        "answer": "At",
+        "feedback": "在 introduces where a person is or an action happens."
+      }
+    ]
+  },
+  {
+    "id": "sentence-negatives",
+    "title": "Say no with 不 and 没",
+    "guide": [
+      "Put 不 before the verb for habits, choices and intentions. 我不喝茶 means I don’t drink tea.",
+      "Use 没 or 没有 to say an action did not happen. 我昨天没喝茶 means I didn’t drink tea yesterday. Use 没有 to say you do not have something."
+    ],
+    "examples": [
+      [
+        "Not have",
+        "没有",
+        "méi yǒu"
+      ],
+      [
+        "I don’t drink tea",
+        "我不喝茶",
+        "wǒ bù hē chá"
+      ],
+      [
+        "I didn’t drink tea yesterday",
+        "我昨天没喝茶",
+        "wǒ zuó tiān méi hē chá"
+      ],
+      [
+        "I don’t have a book",
+        "我没有书",
+        "wǒ méi yǒu shū"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence says an action did not happen yesterday?",
+        "options": [
+          "我昨天没喝茶",
+          "我明天不喝茶",
+          "我没有书"
+        ],
+        "answer": "我昨天没喝茶",
+        "feedback": "昨天 sets the time and 没 negates the event."
+      },
+      {
+        "prompt": "Listen. Which meaning fits this expression?",
+        "clip": "没有",
+        "options": [
+          "Am happy",
+          "Do not have",
+          "Am at home"
+        ],
+        "answer": "Do not have",
+        "feedback": "没有 negates 有."
+      }
+    ]
+  },
+  {
+    "id": "sentence-yes-no",
+    "title": "Ask a yes-or-no question",
+    "guide": [
+      "Add 吗 to the end of a statement to make a yes-or-no question. 你喝茶吗？ asks whether the listener drinks tea.",
+      "You can also repeat the verb with 不 between the two copies. 你喝不喝茶？ is another way to ask. These are two separate patterns."
+    ],
+    "examples": [
+      [
+        "To drink",
+        "喝",
+        "hē"
+      ],
+      [
+        "Do you drink tea?",
+        "你喝茶吗",
+        "nǐ hē chá ma"
+      ],
+      [
+        "Do you drink tea? (verb repetition)",
+        "你喝不喝茶",
+        "nǐ hē bù hē chá"
+      ],
+      [
+        "Are you a teacher?",
+        "你是老师吗",
+        "nǐ shì lǎo shī ma"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence uses 吗 in the right place?",
+        "options": [
+          "你喝茶吗？",
+          "你吗喝茶？",
+          "吗你喝茶？"
+        ],
+        "answer": "你喝茶吗？",
+        "feedback": "The particle 吗 comes at the end."
+      },
+      {
+        "prompt": "Listen. Which action could you ask about with this word?",
+        "clip": "喝",
+        "options": [
+          "Studying",
+          "Drinking",
+          "Writing"
+        ],
+        "answer": "Drinking",
+        "feedback": "喝 is the action in 你喝茶吗？."
+      }
+    ]
+  },
+  {
+    "id": "sentence-question-words",
+    "title": "Ask who, what and where",
+    "guide": [
+      "Put a question word where the answer would go. In 你喝什么？, 什么 takes the place of the drink.",
+      "Use 谁 for who and 哪里 for where. Ask 你在哪里？ to find out where someone is."
+    ],
+    "examples": [
+      [
+        "What",
+        "什么",
+        "shén me"
+      ],
+      [
+        "Who",
+        "谁",
+        "shéi"
+      ],
+      [
+        "What do you drink?",
+        "你喝什么",
+        "nǐ hē shén me"
+      ],
+      [
+        "Where are you?",
+        "你在哪里",
+        "nǐ zài nǎ lǐ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which question asks about the drink?",
+        "options": [
+          "你喝什么？",
+          "你在哪里？",
+          "谁喝茶？"
+        ],
+        "answer": "你喝什么？",
+        "feedback": "什么 occupies the object position after 喝."
+      },
+      {
+        "prompt": "Listen. What kind of information is requested?",
+        "clip": "什么",
+        "options": [
+          "Where it is",
+          "What something is",
+          "Who it is"
+        ],
+        "answer": "What something is",
+        "feedback": "什么 asks what."
+      }
+    ]
+  }
+]
