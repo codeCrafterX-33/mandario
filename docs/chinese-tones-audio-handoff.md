@@ -85,3 +85,11 @@ The other staged tone cuts still require listening review before release.
 - `entries/neutral-03.mp3` · 姐姐 · reused Gemini recording from `public/mini-courses/family-and-relationships/entries/family-siblings-02.mp3` · `6c2a93aa15361c8177527196008bec0296176a6ec36e1b6a935962e58c71f18b`
 - `entries/neutral-05.mp3` · 弟弟 · reused Gemini recording from `public/mini-courses/family-and-relationships/entries/family-siblings-03.mp3` · `9188233af3732ee0dd863e02486aa324172ae8b65896a848597029bfdc0778c4`
 - `entries/changes-01.mp3` · 你好 · reused Gemini recording from `public/mini-courses/everyday-chinese-expressions/entries/expressions-greet-01.mp3` · `5fcba7d88ffac8856d7efe373075df55bbabcdd619e09e8ce88c7dc9484b5afb`
+
+## Verified Gemini batch publication
+
+- `entries/four-tones-02.mp3` · 麻 · reused Gemini recording from `course/hsk-1/60e18da2c05685e1d3326c07ee75792a1c9ebf9b1081bf62633456fa92043f6d.mp3` · `60e18da2c05685e1d3326c07ee75792a1c9ebf9b1081bf62633456fa92043f6d`
+- `entries/four-tones-04.mp3` · 骂 · reused Gemini recording from `course/hsk-1/d927b07f4c864f7aa7d32a7ea04a09dfdfcdbdf19a84d2228b3ef344890c92c4.mp3` · `d927b07f4c864f7aa7d32a7ea04a09dfdfcdbdf19a84d2228b3ef344890c92c4`
+- `entries/level-rising-05.mp3` · 珠 · reused Gemini recording from `batch 161, transcript and level contour verified` · `16e981f3e4cae6b25a6a845394d73b8146ac7adeea1512e316c2b1df4c07d797`
+- `entries/low-04.mp3` · 旅行 · reused Gemini recording from `https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353252/mandario/course-audio/hsk-4/word-gemini-0d203f89c078ab43e0ff9304.mp3` · `0d203f89c078ab43e0ff93042d6ac0dd529408588daa54133d50dc1c9c9fe5e4`
+- `entries/changes-04.mp3` · 不忙 · reused Gemini recording from `course/elementary-1/82c089269ef846799f61a49dc874e1113bd2949635603acf3b0ba776a0d4ca99.mp3` · `82c089269ef846799f61a49dc874e1113bd2949635603acf3b0ba776a0d4ca99`
