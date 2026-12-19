@@ -199,10 +199,12 @@ async function main() {
       const required = clips.filter(({ text }) => !selectedTexts.length || selectedTexts.includes(text));
       if (!required.length || required.some(({ role, text }) => {
         const url = manifest[`${role}:${text}`];
+        const r2Track = url?.match(/^\/api\/audio\/vocabulary\?key=course%2F([\w-]+)%2F[a-f0-9]{64}\.mp3$/)?.[1];
+        if (r2Track === trackId) return false;
         return !url?.startsWith('https://res.cloudinary.com/') || !url.includes('/video/upload/') ||
           !url.includes(`/mandario/course-audio/${trackId}/`);
       })) {
-        throw new Error(`Publish all selected ${trackId} audio to Cloudinary before syncing to Postgres.`);
+        throw new Error(`Publish all selected ${trackId} audio before syncing to Postgres.`);
       }
     }
     manifests.set(trackId, manifest);
