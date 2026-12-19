@@ -1,0 +1,1629 @@
+[
+  {
+    "hskLevel": 5,
+    "hanzi": "锅",
+    "pinyin": "guō",
+    "english": "a deep cooking vessel, such as a pot or wok",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "锅",
+      "pinyin": "guō",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Faf70a99d1c471251b17ed5aeb38985a301260ce92f4bb288aae03bedebfde69c.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "乖",
+    "pinyin": "guāi",
+    "english": "behaves well, often said of a child",
+    "partOfSpeech": "adjective",
+    "audio": {
+      "hanzi": "乖",
+      "pinyin": "guāi",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F84d1103661d80be52f82b77828ce8ee57c1d2b890482148010ddab181b25ba47.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "布",
+    "pinyin": "bù",
+    "english": "woven material used to make or cover things",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "布",
+      "pinyin": "bù",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fb2c1797de6a1011c44e33ef146adbd3adcfbbb5db685bb5924cae65dfaa1a618.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "幅",
+    "pinyin": "fú",
+    "english": "counter for paintings, lengths of fabric, and similar broad pieces",
+    "partOfSpeech": "measure word",
+    "audio": {
+      "hanzi": "幅",
+      "pinyin": "fú",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ffcc0b2b47702e056aae47110518f5cae4bc3be6aa9e6c9a810fcf5212fc6deff.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "扶",
+    "pinyin": "fú",
+    "english": "steady someone by holding them up",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "扶",
+      "pinyin": "fú",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F29c343db7818311574ae81091536c22ffb8987423f40d188ad6625884be1a8ac.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "朝",
+    "pinyin": "cháo",
+    "english": "facing or heading in the direction of",
+    "partOfSpeech": "preposition",
+    "audio": {
+      "hanzi": "朝",
+      "pinyin": "cháo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F91ef833f4faaf3f896ac2f4e2610a8d66671567d0f56655553a1e5ede54aa363.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "非",
+    "pinyin": "fēi",
+    "english": "what is wrong, especially in a contrast between right and wrong",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "非",
+      "pinyin": "fēi",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fbee154152347fd2c2e9b0e800ba23d3c38726431a4fc3862cb7f0ca2b03080c1.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "割",
+    "pinyin": "gē",
+    "english": "cut through or cut something off with a blade",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "割",
+      "pinyin": "gē",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F1cf0d2ad1777bda9f096ed4175f21103b3a7a90924d2468d2192acc7ca347db3.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "劈",
+    "pinyin": "pī",
+    "english": "split something apart with a strong downward blow",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "劈",
+      "pinyin": "pī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F36e59050efe09bfad3889929e81f4b7981e2d5d5c35a38372d53a1d8bf6b0061.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "嫌",
+    "pinyin": "xián",
+    "english": "find something objectionable or not good enough",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "嫌",
+      "pinyin": "xián",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F583fe3df69df45a7e7d1bdf0cfc9d7c4cd71c8b6f2e91bb594b709150276a489.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "橙",
+    "pinyin": "chéng",
+    "english": "an orange fruit or the tree on which it grows",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "橙",
+      "pinyin": "chéng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fef16d6fe00b05a2532f5d15355a46fe27a1f5acd3f10992187ed5caee7256d8a.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 4,
+    "hanzi": "不好意思",
+    "pinyin": "bù hǎo yì si",
+    "english": "sorry to bother you; feel embarrassed",
+    "partOfSpeech": "expression",
+    "audio": {
+      "hanzi": "不好意思",
+      "pinyin": "bù hǎo yì si",
+      "recording": "/mini-courses/everyday-chinese-expressions/entries/expressions-sorry-02.mp3",
+      "sha256": "9f4d843fcfed1790320e1d51fff80f4ed86e1f97b05a39ebe4d720410b1bdc8f",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "催",
+    "pinyin": "cuī",
+    "english": "press someone to act or finish sooner",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "催",
+      "pinyin": "cuī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fe3f3045dec5e2124bb04eba6e9309a2528ea44309306c73b64df0bcdb1ee0a3a.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "冲",
+    "pinyin": "chōng",
+    "english": "rush forward or make a sudden dash",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "冲",
+      "pinyin": "chōng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ffe98897d3ecca83230ce92b11a47ff0b1e57c0e6dab59018cc66aa6113314efe.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "吹",
+    "pinyin": "chuī",
+    "english": "send out air, as by breathing or as the wind does",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "吹",
+      "pinyin": "chuī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ff8308fcd30c84b715488fbb063d25169f4592cf14179c53415f66f86b2e1ba6b.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "呆",
+    "pinyin": "dāi",
+    "english": "stay in one place; dull or slow to react",
+    "partOfSpeech": "verb; adjective",
+    "audio": {
+      "hanzi": "呆",
+      "pinyin": "dāi",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F3dbd5baa832b402ee396f7d253111db8ab08142d736a2cdc8f63e760d49f5855.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "插",
+    "pinyin": "chā",
+    "english": "put one thing into an opening or between other things",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "插",
+      "pinyin": "chā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F077ab2e2493003ba5a97e8c8be24165cb76955e5f04ff585387def2b661ead57.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "方",
+    "pinyin": "fāng",
+    "english": "square in shape; just now or only then (more formal)",
+    "partOfSpeech": "adjective; adverb",
+    "audio": {
+      "hanzi": "方",
+      "pinyin": "fāng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fa7e0cb7b8b98afc95f5c76621d9f59bf0724027eeeb3fab56710c6c16e31869e.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "滚",
+    "pinyin": "gǔn",
+    "english": "move by turning over; go away (rude command)",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "滚",
+      "pinyin": "gǔn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fa0ec6399de544b126cc09f4d3ecfc5904f1702d02fc1f021ceb9ab1303410342.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "滴",
+    "pinyin": "dī",
+    "english": "fall in drops; counter for individual drops of liquid",
+    "partOfSpeech": "verb; measure word",
+    "audio": {
+      "hanzi": "滴",
+      "pinyin": "dī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F5b553ee0fc5da873bfc284c32f97553e99fa6c0abe7a2a6f2248e6e51b0114de.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "翻",
+    "pinyin": "fān",
+    "english": "turn something over; turn through pages",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "翻",
+      "pinyin": "fān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F1ce7172227b525f366988db147937a9af6f2819ba833b1cac360daa1c1e32b56.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "趁",
+    "pinyin": "chèn",
+    "english": "make use of a moment or opportunity while it lasts",
+    "partOfSpeech": "preposition; verb",
+    "audio": {
+      "hanzi": "趁",
+      "pinyin": "chèn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ffcdbf07744b7c2aeae1125fde12f5773c6e158363a4ed6b19a878485bc922265.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "嗨",
+    "pinyin": "hāi",
+    "english": "hi; said to greet someone or get attention",
+    "partOfSpeech": "interjection",
+    "audio": {
+      "hanzi": "嗨",
+      "pinyin": "hāi",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fa5562a5e254a8d029f918191a4aba334bb278159865ced43ed2913df175b7a36.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "孔",
+    "pinyin": "kǒng",
+    "english": "a hole or small opening through something",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "孔",
+      "pinyin": "kǒng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F69e933cbea615b3f5b8a492c55af122ac75099af38c25df7e47c511cd54afb8a.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "愣",
+    "pinyin": "lèng",
+    "english": "freeze briefly in surprise or stare blankly",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "愣",
+      "pinyin": "lèng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fb0f72280118e8a8cca825f82237afe1a21013fbc54c76f373bff7c060747c708.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "憋",
+    "pinyin": "biē",
+    "english": "hold something in, such as your breath or what you want to say",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "憋",
+      "pinyin": "biē",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F80be466d42290322697efacc8cdfa02fdfc4e5b7245255c8da111188f688842d.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "扁",
+    "pinyin": "biǎn",
+    "english": "flat or flattened rather than round",
+    "partOfSpeech": "adjective",
+    "audio": {
+      "hanzi": "扁",
+      "pinyin": "biǎn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F2585b67617e2ae51822ff80335c884c1b99745c855b89df5cbb7fe1e141ad561.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "扎",
+    "pinyin": "zhā",
+    "english": "prick with a pointed object",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "扎",
+      "pinyin": "zhā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F6ecbe1d00705ee4dcccbade91981c1b43cbfa3f8c0ed1c8b90460b40a244f4de.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "折",
+    "pinyin": "zhé",
+    "english": "a discount expressed as tenths of the full price; bend or fold",
+    "partOfSpeech": "noun; verb",
+    "audio": {
+      "hanzi": "折",
+      "pinyin": "zhé",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F32a40d8e4f9925ece5decaf68071813f39ddf843673c795023b6478153e81f74.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "挪",
+    "pinyin": "nuó",
+    "english": "shift something to another position",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "挪",
+      "pinyin": "nuó",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fc62019947362130551f9aa0b152405aab23b69c4c5bab1c7fe86a71b12fe578b.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "捏",
+    "pinyin": "niē",
+    "english": "squeeze something between your fingers",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "捏",
+      "pinyin": "niē",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F243773a56c1279d5b286d50c9b091c311594cabf2420372ff8f39bedd85f112a.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "捞",
+    "pinyin": "lāo",
+    "english": "retrieve something from water or another liquid",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "捞",
+      "pinyin": "lāo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fa5bafac7cea54681cf69f46eeb286ea3dca934ed495a51b137eeb3124cdad12b.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "搭",
+    "pinyin": "dā",
+    "english": "take a ride on a vehicle",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "搭",
+      "pinyin": "dā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F7017a75973d0bcde7a6ec94508c821e86809c0d68e55f88a838521dce222e6bd.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "枝",
+    "pinyin": "zhī",
+    "english": "a twig or branch; counter for branch-shaped items",
+    "partOfSpeech": "noun; measure word",
+    "audio": {
+      "hanzi": "枝",
+      "pinyin": "zhī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F74ef47f4ae61708a10ba070af0912bc6fac506bcbf4b2c6dfdb8766238d02d09.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "染",
+    "pinyin": "rǎn",
+    "english": "give something a new color with dye",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "染",
+      "pinyin": "rǎn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fa418deabd1c8fc150fb5bab8dd62a7f20d628f7a51965fc9673c0458c7f89c8e.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "熬",
+    "pinyin": "áo",
+    "english": "simmer or boil for a long time; get through a difficult period",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "熬",
+      "pinyin": "áo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F45c00afda716c8b463abbd5c7bc0fd0c6a0e09082d778c22c11ae4ccd999e922.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "端",
+    "pinyin": "duān",
+    "english": "lift or carry something level, usually with the hands",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "端",
+      "pinyin": "duān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fc71e1fa52e55731c1c1c3e46033ddbd2e111a57016d7e6deaae929b7d5c8bded.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "趴",
+    "pinyin": "pā",
+    "english": "lie facedown or lean forward against a surface",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "趴",
+      "pinyin": "pā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fb57ec929c6c8b98e40d5c5c49ed1845dfa0526968efeaa8619d0cb45fad088d4.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "蹦",
+    "pinyin": "bèng",
+    "english": "spring up off the ground",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "蹦",
+      "pinyin": "bèng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fde39d848984fa0732b7f76bdc3539a798652cefefb0898cb21f493360af7ef11.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "蹲",
+    "pinyin": "dūn",
+    "english": "lower yourself by bending your knees close to the ground",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "蹲",
+      "pinyin": "dūn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F1bd4a95e9e07bc03d838061d8e745985313067e40027c3a24e528913bfa76c82.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "乘",
+    "pinyin": "chéng",
+    "english": "travel aboard a vehicle",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "乘",
+      "pinyin": "chéng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fefb082871c2f549bb8dd1c4fe27a8163964bf7910df5fadef136c7826ce7e096.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "井",
+    "pinyin": "jǐng",
+    "english": "a deep opening dug for drawing water",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "井",
+      "pinyin": "jǐng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Feba02cfe25828429e067ef70595630488c0d6b797af68340ed73e16330aca264.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "坡",
+    "pinyin": "pō",
+    "english": "a stretch of ground that rises or falls",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "坡",
+      "pinyin": "pō",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F4faf0743c68b7f85725add14e8c7e4ec20cad83babc0f6b707002e386e11e810.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "塌",
+    "pinyin": "tā",
+    "english": "cave in or fall down",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "塌",
+      "pinyin": "tā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F3ee4eade1c8178ab9b45c01c2ee560346a173a2d50089767078d322d88bf2b6a.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "拣",
+    "pinyin": "jiǎn",
+    "english": "choose and pick out what you want",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "拣",
+      "pinyin": "jiǎn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F2cdfa23bac8ba7d998dd6e008a23fc30132b62f9938b0575925883d25ce59a13.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "掏",
+    "pinyin": "tāo",
+    "english": "reach into a pocket or hollow and take something out",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "掏",
+      "pinyin": "tāo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F088d68a17c489597ad21a1915f2880c1e928e4aaa05c45929d3abda2eac3a44f.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "泼",
+    "pinyin": "pō",
+    "english": "throw or splash liquid onto something",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "泼",
+      "pinyin": "pō",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F363e7409075da429b467c63ab8a6f9643a8120b14a320d7eff6719f271d69717.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "疤",
+    "pinyin": "bā",
+    "english": "the mark left on skin after an injury heals",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "疤",
+      "pinyin": "bā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F01e4a27ff12d4fe53fdb3b976e8af511a40c2ab6fffc328f0a6e33959f5a3f9f.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "舱",
+    "pinyin": "cāng",
+    "english": "an enclosed section of a ship, aircraft, or spacecraft",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "舱",
+      "pinyin": "cāng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F051a89ebd84c78ed9e988e6cdcf2ad571d942107d9c206e938d110f975e9bbf5.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "蹬",
+    "pinyin": "dēng",
+    "english": "push down hard with the foot, as on a pedal",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "蹬",
+      "pinyin": "dēng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F86ad7d840164671ee38f563e8387b861c7e78725d05fae8c3ae950d68a327c33.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "颇",
+    "pinyin": "pō",
+    "english": "to a fairly large degree (formal)",
+    "partOfSpeech": "adverb",
+    "audio": {
+      "hanzi": "颇",
+      "pinyin": "pō",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F009ff5448693f099400d434cab60e92923aed31eb4387c4f40b6da12721c941a.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 3,
+    "hanzi": "黄河",
+    "pinyin": "Huáng Hé",
+    "english": "the Yellow River",
+    "partOfSpeech": "proper noun",
+    "audio": {
+      "hanzi": "黄河",
+      "pinyin": "Huáng Hé",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2Fb1058b8e88e171a471e49df9a869074fab178d3bd8dd87dbc84198707608821e.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 4,
+    "hanzi": "计算机",
+    "pinyin": "jì suàn jī",
+    "english": "computer",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "计算机",
+      "pinyin": "jì suàn jī",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2Fec004957495940718bbca436351a4c8cb1c57c4418acbb2f9e342f4e7407bd77.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "离婚",
+    "pinyin": "lí hūn",
+    "english": "legally end a marriage",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "离婚",
+      "pinyin": "lí hūn",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F382e40fd4749f06f4300059f5be33c8bab463dd1911a61a05cd214f3a7314891.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 4,
+    "hanzi": "排球",
+    "pinyin": "pái qiú",
+    "english": "volleyball",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "排球",
+      "pinyin": "pái qiú",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2Ffad046d02fca20512de59a0b484993c85dac386faf9554e792df98f429c88876.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 4,
+    "hanzi": "只有",
+    "pinyin": "zhǐ yǒu",
+    "english": "there is only; only if",
+    "partOfSpeech": "adverb; conjunction",
+    "audio": {
+      "hanzi": "只有",
+      "pinyin": "zhǐ yǒu",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F2cff8034c418bd34c0d63237128cc063ab0333d043c011d3859d179e4ba895f8.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "爱护",
+    "pinyin": "ài hù",
+    "english": "take care to keep someone or something from being hurt or damaged",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "爱护",
+      "pinyin": "ài hù",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F43d1e1c91861923e107d97575c1fee5b2d02863521f8ee9d089c5eea6c1f8b44.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "爱惜",
+    "pinyin": "ài xī",
+    "english": "value something enough to look after it and not waste it",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "爱惜",
+      "pinyin": "ài xī",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F689c81c8b44bb3e3e974986fbb5218a135115b49cca67c8dbdba6a5170f74fd0.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "爱心",
+    "pinyin": "ài xīn",
+    "english": "kindness that makes you want to help others",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "爱心",
+      "pinyin": "ài xīn",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2Ff96a999bbe0d6632b6f32e2a60c15ce6f66d7d00768d315827d179e7edfc18d1.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "安慰",
+    "pinyin": "ān wèi",
+    "english": "help someone feel less sad or upset",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "安慰",
+      "pinyin": "ān wèi",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F083b5f414077b9a2a73d0dd3ad5959f947f102ad04f17626a585d61b6b9f4dae.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "安装",
+    "pinyin": "ān zhuāng",
+    "english": "set up equipment or software so it is ready to use",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "安装",
+      "pinyin": "ān zhuāng",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F7fcfeb6431538d8b153ebf1c54d3bc754df4382ec8c4a5ad826b42f6bb0b0039.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "宝贵",
+    "pinyin": "bǎo guì",
+    "english": "valuable enough not to be wasted",
+    "partOfSpeech": "adjective",
+    "audio": {
+      "hanzi": "宝贵",
+      "pinyin": "bǎo guì",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F30e6749366f38055cad1f9f1bf2d99121bcd6a75eabb153e7bf2119f3c0e202e.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "悲观",
+    "pinyin": "bēi guān",
+    "english": "inclined to expect a bad outcome",
+    "partOfSpeech": "adjective",
+    "audio": {
+      "hanzi": "悲观",
+      "pinyin": "bēi guān",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F9fce0b5aeed2c7a1f1a45a2c2ba4da7efc079dd2b54fc69d2853e228e05b59ed.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "本科",
+    "pinyin": "běn kē",
+    "english": "the university stage leading to a bachelor's degree",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "本科",
+      "pinyin": "běn kē",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F298072e556ac80005854349422d66b51dbb934dfaed633e551000cb459cafd16.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "本领",
+    "pinyin": "běn lǐng",
+    "english": "a skill a person has developed and can put to use",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "本领",
+      "pinyin": "běn lǐng",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2Fca04c07ea11c7ed4501974eaa53ddae810d3883fb0da94aaf5c0f32da858f6c8.mp3",
+      "verification": "generated"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "偷",
+    "pinyin": "tōu",
+    "english": "take something that belongs to someone else without permission",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "偷",
+      "pinyin": "tōu",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F839efd73c5ad65d8e549fbb8e8238de1f4458258fafe4f3c2360481a44e76e1d.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "升",
+    "pinyin": "shēng",
+    "english": "move to a higher position or rank; liter, a unit of volume",
+    "partOfSpeech": "verb; measure word",
+    "audio": {
+      "hanzi": "升",
+      "pinyin": "shēng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ff05401efd51081fc67a162a813097c188d51de2d6333df8cba2b9c874a632bd9.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "县",
+    "pinyin": "xiàn",
+    "english": "a county, a local administrative district",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "县",
+      "pinyin": "xiàn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F695579f9cdb798af0435b4d0c671349b6ebcd41ee12e4b40b07f85c5e6b77ddc.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "团",
+    "pinyin": "tuán",
+    "english": "an organized group; counter for things gathered into a ball or lump",
+    "partOfSpeech": "noun; measure word",
+    "audio": {
+      "hanzi": "团",
+      "pinyin": "tuán",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F4264600a717ffa8663792bb4eecdff6e95f91fc80d0e3c1d4c307d44d847cf63.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "壶",
+    "pinyin": "hú",
+    "english": "a pot or kettle made to hold and pour liquid",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "壶",
+      "pinyin": "hú",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fb1f150de550cbbcdb778d3111e7751a5b3538a710e063bbeaca7d60d49aebdfe.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "外公",
+    "pinyin": "wài gōng",
+    "english": "your mother's father",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "外公",
+      "pinyin": "wài gōng",
+      "recording": "/mini-courses/family-and-relationships/entries/family-grandparents-03.mp3",
+      "verification": "reused",
+      "sha256": "1bee3cf20b0ba1700ffa8ac50da550d8b1e86596ef61e1b5b9eb932ac8952738"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "夜",
+    "pinyin": "yè",
+    "english": "the time after dark and before dawn",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "夜",
+      "pinyin": "yè",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F26bf4bc502ec9496578ab71d7709ef9943333b51df4b337e9aea553cc7a417a1.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "夸",
+    "pinyin": "kuā",
+    "english": "say something approving about someone's qualities or work",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "夸",
+      "pinyin": "kuā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F8365857256445e52443d88f61886c2a37870e402922475858acf6da8409777d5.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "平",
+    "pinyin": "píng",
+    "english": "level or even, without much difference in height",
+    "partOfSpeech": "adjective",
+    "audio": {
+      "hanzi": "平",
+      "pinyin": "píng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F05e9616d2e8135be2adb9729af4d6758d123ba8d405bdb94511c4fdbe4804ced.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "恨",
+    "pinyin": "hèn",
+    "english": "feel intense dislike or resentment toward someone or something",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "恨",
+      "pinyin": "hèn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F0d844f60c5f2998265c5358882d7a0be04b47409bb236724f12310b029ca96e1.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "戒",
+    "pinyin": "jiè",
+    "english": "give up a habit; guard against falling into it",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "戒",
+      "pinyin": "jiè",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F0cae2550ed3fff565237c22a218a4c213d56c5a66e3050a0a205f95caef41478.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "批",
+    "pinyin": "pī",
+    "english": "counter for people or goods handled in one batch; review and formally approve or comment on a document",
+    "partOfSpeech": "measure word; verb",
+    "audio": {
+      "hanzi": "批",
+      "pinyin": "pī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F6b7b00f19ca0f260e033831a7705e4c6c29230e513baa0720d67f03bcd5e1dab.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "抓",
+    "pinyin": "zhuā",
+    "english": "seize something and hold it firmly in the hand",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "抓",
+      "pinyin": "zhuā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F9a0444665e667e5b5910f0977ee53729cd749fd0170015cfb8a42190f702c9e8.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "拦",
+    "pinyin": "lán",
+    "english": "get in someone's way to stop them passing",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "拦",
+      "pinyin": "lán",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F88ac09beac5fb99c700eab8029cc6920227861a0b16f560f820f9fb662326fa2.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "挥",
+    "pinyin": "huī",
+    "english": "wave a hand or swing something through the air",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "挥",
+      "pinyin": "huī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fd88494de7e7ba3908c952767fec68e7ab147030b2faf78096f1fa6028a23520c.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "捐",
+    "pinyin": "juān",
+    "english": "give money or goods to help a person or cause",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "捐",
+      "pinyin": "juān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F65c24c6f4c1da52bcd108d00634ff593f1b4b4a8587d0fd6d76deaeee6d96e9f.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "摇",
+    "pinyin": "yáo",
+    "english": "move something repeatedly from side to side",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "摇",
+      "pinyin": "yáo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fa69ef92ee9147524dd5af785c494e6e0c3b95aba255e3471be13c0186d049196.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "摘",
+    "pinyin": "zhāi",
+    "english": "pick a fruit or flower; remove something you are wearing",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "摘",
+      "pinyin": "zhāi",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F2a6cb0678eb6fbdd92841876732c4e31c6bb0a7e6a19919d7c12d4230c67568e.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "撕",
+    "pinyin": "sī",
+    "english": "pull something such as paper or cloth apart by hand",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "撕",
+      "pinyin": "sī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ff8351ddc559285eca4698e8b1bc472ba7e185d85716c6a7ec974595149e04cdf.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "杀",
+    "pinyin": "shā",
+    "english": "cause a living being to die",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "杀",
+      "pinyin": "shā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fe47e107ffe82a9a28d7ab314ab56fd68503f4dddd42f529e3e988105d7acc1e9.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "枪",
+    "pinyin": "qiāng",
+    "english": "a gun; in older usage, a spear",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "枪",
+      "pinyin": "qiāng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F02fb570700319f9260fe03d654d94480908e0c1133d92f3ce1e3fefe5a43a5a4.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "浇",
+    "pinyin": "jiāo",
+    "english": "pour water over something, such as a plant",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "浇",
+      "pinyin": "jiāo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ff2a94f34bdaf73cf786c012718416561c599ddd35a4b3b189d8bd795b489a014.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "灰",
+    "pinyin": "huī",
+    "english": "fine ash or dust; gray in color",
+    "partOfSpeech": "noun; adjective",
+    "audio": {
+      "hanzi": "灰",
+      "pinyin": "huī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F0be91fe0a189763e2440767623ddfc760c6254e62bd0376c7f5e916b2ba6b41a.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "猪",
+    "pinyin": "zhū",
+    "english": "a pig",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "猪",
+      "pinyin": "zhū",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F13bf8369c83a79bcb43dcb873bba6bc49bbd4cd6153164529c8bf991b2ec7e52.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "盆",
+    "pinyin": "pén",
+    "english": "a basin or plant pot; counter for a basinful or a potted plant",
+    "partOfSpeech": "noun; measure word",
+    "audio": {
+      "hanzi": "盆",
+      "pinyin": "pén",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ffdd582369b4850c6819fd056b9a5107cabfba2be4b38d973078e7b312d091846.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "瞧",
+    "pinyin": "qiáo",
+    "english": "look at something or go to see someone (conversational)",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "瞧",
+      "pinyin": "qiáo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fce35605cad3095eb0401f5d726f77ba41f454a0318c797e6a359cd4ae9b9ecbe.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "碰",
+    "pinyin": "pèng",
+    "english": "bump against or touch something; meet someone by chance",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "碰",
+      "pinyin": "pèng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fc005e5b424579dae0c358c1c694afd225b4b85ae481eb5eeb5d9ee0c6c3245d1.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "签",
+    "pinyin": "qiān",
+    "english": "write your name to approve or acknowledge something; a slip used in a draw",
+    "partOfSpeech": "verb; noun",
+    "audio": {
+      "hanzi": "签",
+      "pinyin": "qiān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fc4016f423de6cfa8617d4035d5ab3e21f5a21cd045f315e36d30a81f5b5672f5.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "群",
+    "pinyin": "qún",
+    "english": "a crowd or flock; counter for people or animals gathered together",
+    "partOfSpeech": "noun; measure word",
+    "audio": {
+      "hanzi": "群",
+      "pinyin": "qún",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F3975d618d37df1a579f7bbe0aa642a58335cf68ff4f68b943f51020634f84023.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "胸",
+    "pinyin": "xiōng",
+    "english": "the front of the upper body below the neck",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "胸",
+      "pinyin": "xiōng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F25b7b6f47fdf321fbab1ff60136de1c924ca22c8a661956118c08efbd22dc6ba.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "腰",
+    "pinyin": "yāo",
+    "english": "the area between the lower ribs and the hips",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "腰",
+      "pinyin": "yāo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ffcde14bacf5b63d4824582f2576cd2aa5e5bff3090c182a4ab0bd12b64a11055.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "装",
+    "pinyin": "zhuāng",
+    "english": "put things into a space or container; pretend to be a certain way",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "装",
+      "pinyin": "zhuāng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ffcc2c1f37413e611fd16ef7ce3e393502b5a701575a061d0c4805274e0e27ce6.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "诗",
+    "pinyin": "shī",
+    "english": "a poem or poetry as a form of writing",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "诗",
+      "pinyin": "shī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ff68de139072bb8d0807a0340608b1c2513ca741136556e08af49aea1ee36f512.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "银",
+    "pinyin": "yín",
+    "english": "silver, the bright gray precious metal",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "银",
+      "pinyin": "yín",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F3bc404d761ce9b3321af7f2c48e4a85cfc8a737e6d6342b27ce1d7e92392b465.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "闻",
+    "pinyin": "wén",
+    "english": "use your nose to notice a smell; hear about something in a more formal expression",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "闻",
+      "pinyin": "wén",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fca0e0d48580cd0d76ceaeb390d775c4724eca7aa595cb733aa459b94a4edce92.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "阵",
+    "pinyin": "zhèn",
+    "english": "counter for short bursts such as a gust of wind, pain, or applause",
+    "partOfSpeech": "measure word",
+    "audio": {
+      "hanzi": "阵",
+      "pinyin": "zhèn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F4964c896567f671b1dd9f2d6771137e683724319204d51f8240dce9f0fd5b4dd.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "雷",
+    "pinyin": "léi",
+    "english": "the sound heard after lightning",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "雷",
+      "pinyin": "léi",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F804a56385a7a68b46e1df4dc12da3ee7a8f90666e1d4d9a2db49344a115b36ef.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "青",
+    "pinyin": "qīng",
+    "english": "blue-green or dark green, depending on what is described",
+    "partOfSpeech": "adjective; noun",
+    "audio": {
+      "hanzi": "青",
+      "pinyin": "qīng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F01396aff543a6a2e9c6d3950f1976231163ed5e0001ff5d3a0e9c9bbb7d9ff53.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "顿",
+    "pinyin": "dùn",
+    "english": "counter for meals or bouts of an action; pause briefly",
+    "partOfSpeech": "measure word; verb",
+    "audio": {
+      "hanzi": "顿",
+      "pinyin": "dùn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F4bc0d1414e7be2faa94e6d6d23b89cab6037547d4b09e8106b271bcc103fd53e.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "颗",
+    "pinyin": "kē",
+    "english": "counter for small round things, such as teeth, beans, or stars",
+    "partOfSpeech": "measure word",
+    "audio": {
+      "hanzi": "颗",
+      "pinyin": "kē",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F756adfacd49bb90f436ddbc84c8ec1369d51e597db5df417e176537e9114c438.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "飘",
+    "pinyin": "piāo",
+    "english": "move lightly through the air or drift with the wind",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "飘",
+      "pinyin": "piāo",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F03fd75f254190f79388dea1845d0fbd4aa3886ee6fd033ed5ce16d62d1dce739.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "扣",
+    "pinyin": "kòu",
+    "english": "fasten something shut; subtract an amount; a fastening such as a button",
+    "partOfSpeech": "verb; noun",
+    "audio": {
+      "hanzi": "扣",
+      "pinyin": "kòu",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F4042881e278f90e7f0ac4867719f13e1e5d3b123cd0a96433182157542f0086c.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "拨",
+    "pinyin": "bō",
+    "english": "push or move something aside with a finger; dial a phone number",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "拨",
+      "pinyin": "bō",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F3e82add72d406504e2c777a331badb91686926470e986e3617115811b73a23c0.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "摊",
+    "pinyin": "tān",
+    "english": "a small street stall; spread or lay something out flat",
+    "partOfSpeech": "noun; verb",
+    "audio": {
+      "hanzi": "摊",
+      "pinyin": "tān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F25a8457d340850af1e859fe6271adf3b8c132086f778bb99a167d04e0a70ede5.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "斑",
+    "pinyin": "bān",
+    "english": "a spot or patch that differs in color from its surroundings",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "斑",
+      "pinyin": "bān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ff49a30fe006e919a36756faccffac996536f0eaff317ab6448154b8a8014e0dd.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "煎",
+    "pinyin": "jiān",
+    "english": "cook food in a hot pan with a small amount of oil",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "煎",
+      "pinyin": "jiān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fc5f18fe7b174c19043064883bd0a6b2ea6bac7c505cd2c3e4783399af8e1198d.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "牵",
+    "pinyin": "qiān",
+    "english": "lead someone or something by holding or pulling gently",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "牵",
+      "pinyin": "qiān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fe3ca12ea1f383f99811c3821dd9d1de5d170faf1fb9af2b2d5310a513be1457c.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "砖",
+    "pinyin": "zhuān",
+    "english": "a rectangular block used in building",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "砖",
+      "pinyin": "zhuān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Faacee7a5a72816db21c579ec85373add00c50dd9384aee1f8cea4ee8675bbfcf.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "粒",
+    "pinyin": "lì",
+    "english": "counter for tiny pieces such as rice grains; an individual grain or pellet",
+    "partOfSpeech": "measure word; noun",
+    "audio": {
+      "hanzi": "粒",
+      "pinyin": "lì",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F0e0687b8499bb6f62df5d6eb3095963fa8b79ef28e55e277e8c6ce6309c4b565.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "切",
+    "pinyin": "qiē",
+    "english": "divide or separate food or another material with a blade",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "切",
+      "pinyin": "qiē",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F7b004bf82d92d78ef28a998b70c1116ce68033d66c6e92aecce90b2ce09a2482.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "哈",
+    "pinyin": "hā",
+    "english": "a brief sound of laughter or amused surprise",
+    "partOfSpeech": "interjection",
+    "audio": {
+      "hanzi": "哈",
+      "pinyin": "hā",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F780da49e585054c6a68852372bf48e97314d2e497bceb4cfa175514b37bb24d2.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "圈",
+    "pinyin": "quān",
+    "english": "a circular shape, line, or loop",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "圈",
+      "pinyin": "quān",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F4a50ad26ed8c297cea65fd9788901a123edcad37a1922fdc252c999f0e5fd743.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "抢",
+    "pinyin": "qiǎng",
+    "english": "grab something by force or try to get it before someone else does",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "抢",
+      "pinyin": "qiǎng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F13a0f446739b8b94745cdd258be2a79121bf0cd65b94ff424868821b17b7c993.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "正",
+    "pinyin": "zhèng",
+    "english": "straight or upright rather than tilted; correct rather than mistaken",
+    "partOfSpeech": "adjective",
+    "audio": {
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Ffe233fd6459012df08d7deae028757b06e674df2d5ae2de3648285f4fd2e45d1.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "歪",
+    "pinyin": "wāi",
+    "english": "leaning to one side rather than straight",
+    "partOfSpeech": "adjective",
+    "audio": {
+      "hanzi": "歪",
+      "pinyin": "wāi",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F59391d21422323ccb666e976ecce7767d0825f5c567757b0d389d2dcab9b3448.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "派",
+    "pinyin": "pài",
+    "english": "send someone to carry out a task; a group that shares a position or approach",
+    "partOfSpeech": "verb; noun",
+    "audio": {
+      "hanzi": "派",
+      "pinyin": "pài",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F53e047836fc758f76a089103554e2525e2f20612af9d8eda47354b4409871184.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "蛇",
+    "pinyin": "shé",
+    "english": "a snake, a reptile with a long body and no legs",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "蛇",
+      "pinyin": "shé",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2Fcbf7a62ff3a1f4096e99cb7372ef7a79078ada4acc38c72092281164900bc30e.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "追",
+    "pinyin": "zhuī",
+    "english": "go after someone or something to catch up with it",
+    "partOfSpeech": "verb",
+    "audio": {
+      "hanzi": "追",
+      "pinyin": "zhuī",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F3a977e6b98d6cc7ef29be6f80f78e91238bb0b847013800b0a60c7f7937125e8.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "卷",
+    "pinyin": "juǎn",
+    "english": "counter for material wound into a roll, such as paper or film",
+    "partOfSpeech": "measure word",
+    "audio": {
+      "hanzi": "卷",
+      "pinyin": "juǎn",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F816141569b5783210236eed772583908de9605e20e181f881dbb147e58909712.mp3",
+      "verification": "reused"
+    }
+  },
+  {
+    "hskLevel": 6,
+    "hanzi": "横",
+    "pinyin": "héng",
+    "english": "horizontal or positioned across something rather than along it",
+    "partOfSpeech": "adjective; verb",
+    "audio": {
+      "hanzi": "横",
+      "pinyin": "héng",
+      "recording": "/api/audio/vocabulary?key=characters%2Freview%2F7f9e91df28970ddf8c6a4500317e9a41a4f5ca63bd33c7b0d1894f52bfec29b4.mp3",
+      "verification": "reused"
+    }
+  }
+]

@@ -1,4 +1,5 @@
 import { isCourseTrackId, type CourseTrackId } from "./chinese-course-types";
+import { isSupplementalVocabularyId, normalizeVocabularyReading } from "./vocabulary-reading";
 
 function normalizeSearch(value: string) {
   return value.normalize("NFD").replace(/\p{M}/gu, "").trim().toLowerCase();
@@ -6,6 +7,7 @@ function normalizeSearch(value: string) {
 
 export function filterVocabularyEntries<
   T extends {
+    id?: string;
     hskLevel: number;
     hanzi: string;
     pinyin: string;
@@ -47,10 +49,15 @@ export function filterVocabularyEntries<
       });
   }
 
-  // Prefer HSK lesson cards and recordings when deduplicating by level and hanzi.
+  // Keep legacy deduplication unchanged unless a supplemental record actually
+  // introduces distinct readings for this headword in the same HSK level.
+  const wordKey = (item: T) => `${item.hskLevel}:${item.hanzi}`;
+  const wordsWithSupplement = new Set(items.filter(item => isSupplementalVocabularyId(item.id)).map(wordKey));
+  // Prefer HSK lesson cards and recordings over other duplicate references.
   const rank = (item: T) => {
     let score = 0;
     if (isCourseTrackId(item.trackId)) score += item.trackId === "elementary-1" ? 2 : 4;
+    if (isSupplementalVocabularyId(item.id)) score += 3;
     if (item.audioUrl) score += 1;
     return score;
   };
@@ -59,7 +66,9 @@ export function filterVocabularyEntries<
   for (const item of items) {
     // Elementary I shares a stored level with HSK 1, not its syllabus.
     if (selectedLevel !== "all" && (item.hskLevel !== selectedLevel || item.trackId === "elementary-1")) continue;
-    const key = `${item.hskLevel}:${item.hanzi}`;
+    if (selectedLesson !== "all" && item.lessonNumber !== selectedLesson) continue;
+    const word = wordKey(item);
+    const key = wordsWithSupplement.has(word) ? `${word}:${normalizeVocabularyReading(item.pinyin)}` : word;
     const existing = deduped.get(key);
     const preferred = preferEntry?.(item) ?? false;
     const existingPreferred = existing ? preferEntry?.(existing) ?? false : false;

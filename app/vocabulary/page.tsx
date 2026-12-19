@@ -5,7 +5,7 @@ import { syncCurrentClerkUser } from "@/lib/clerk-user-sync";
 import { canAccessLearningLibrary } from "@/lib/course-membership";
 import { courseTrackList, courseTracks } from "@/lib/chinese-course";
 import {
-  buildCourseVocabularyEntries,
+  buildVocabularyPreviewEntries,
   getCourseLessonDecks,
   getCourseVocabularyGlosses,
   parseVocabularyQuery,
@@ -87,7 +87,7 @@ export default async function VocabularyPage({
             : null,
         orderIndex: item.orderIndex,
       }))
-    : dueOnly || savedOnly ? [] : buildCourseVocabularyEntries(activeTrack,lesson).filter(item=>Boolean(activeTrack) || !level || item.hskLevel===level);
+    : dueOnly || savedOnly ? [] : buildVocabularyPreviewEntries(activeTrack,lesson).filter(item=>Boolean(activeTrack) || !level || item.hskLevel===level);
 
   const reviewAtById = Object.fromEntries(dbItems.flatMap(item => {
     const date = item.progress?.[0]?.nextReviewAt;

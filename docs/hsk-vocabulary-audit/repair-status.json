@@ -1,0 +1,154 @@
+{
+  "auditBaseline": "42b060a3757c009aeb1e677a508ca9bf2570119f",
+  "releasePatchBase": "ba75366536c9ec7f63aa8b1f16ecdffd87ac282d",
+  "actualVerificationUTC": "2026-12-19T14:24:46+00:00",
+  "coverage": [
+    {
+      "level": 1,
+      "pdfRows": 150,
+      "pdfHeadings": 150,
+      "pdfTaught": 148,
+      "pdfLive": 148,
+      "pdfPrepared": 148,
+      "checklistReference": 150,
+      "checklistTaught": 150,
+      "checklistLive": 150,
+      "checklistPrepared": 150,
+      "existingAudioCardsLive": 0,
+      "newAudioCardsPreparedNotLive": 0
+    },
+    {
+      "level": 2,
+      "pdfRows": 150,
+      "pdfHeadings": 149,
+      "pdfTaught": 149,
+      "pdfLive": 149,
+      "pdfPrepared": 149,
+      "checklistReference": 150,
+      "checklistTaught": 150,
+      "checklistLive": 150,
+      "checklistPrepared": 150,
+      "existingAudioCardsLive": 0,
+      "newAudioCardsPreparedNotLive": 0
+    },
+    {
+      "level": 3,
+      "pdfRows": 300,
+      "pdfHeadings": 298,
+      "pdfTaught": 289,
+      "pdfLive": 289,
+      "pdfPrepared": 290,
+      "checklistReference": 300,
+      "checklistTaught": 300,
+      "checklistLive": 300,
+      "checklistPrepared": 300,
+      "existingAudioCardsLive": 0,
+      "newAudioCardsPreparedNotLive": 1
+    },
+    {
+      "level": 4,
+      "pdfRows": 599,
+      "pdfHeadings": 599,
+      "pdfTaught": 584,
+      "pdfLive": 585,
+      "pdfPrepared": 588,
+      "checklistReference": 600,
+      "checklistTaught": 600,
+      "checklistLive": 600,
+      "checklistPrepared": 600,
+      "existingAudioCardsLive": 1,
+      "newAudioCardsPreparedNotLive": 3
+    },
+    {
+      "level": 5,
+      "pdfRows": 437,
+      "pdfHeadings": 388,
+      "pdfTaught": 54,
+      "pdfLive": 72,
+      "pdfPrepared": 81,
+      "checklistReference": 1300,
+      "checklistTaught": 172,
+      "checklistLive": 240,
+      "checklistPrepared": 250,
+      "existingAudioCardsLive": 68,
+      "newAudioCardsPreparedNotLive": 10
+    },
+    {
+      "level": 6,
+      "pdfRows": 2623,
+      "pdfHeadings": 2502,
+      "pdfTaught": 156,
+      "pdfLive": 187,
+      "pdfPrepared": 187,
+      "checklistReference": 2500,
+      "checklistTaught": 155,
+      "checklistLive": 197,
+      "checklistPrepared": 197,
+      "existingAudioCardsLive": 42,
+      "newAudioCardsPreparedNotLive": 0
+    }
+  ],
+  "hostedLevelDeckSizes": [
+    {
+      "level": 1,
+      "before": 205,
+      "after": 205,
+      "newIDs": 0,
+      "oldIDsLost": 0,
+      "lessonTrackIDChanges": 0
+    },
+    {
+      "level": 2,
+      "before": 184,
+      "after": 184,
+      "newIDs": 0,
+      "oldIDsLost": 0,
+      "lessonTrackIDChanges": 0
+    },
+    {
+      "level": 3,
+      "before": 337,
+      "after": 337,
+      "newIDs": 0,
+      "oldIDsLost": 0,
+      "lessonTrackIDChanges": 0
+    },
+    {
+      "level": 4,
+      "before": 600,
+      "after": 601,
+      "newIDs": 1,
+      "oldIDsLost": 0,
+      "lessonTrackIDChanges": 0
+    },
+    {
+      "level": 5,
+      "before": 365,
+      "after": 433,
+      "newIDs": 68,
+      "oldIDsLost": 0,
+      "lessonTrackIDChanges": 0
+    },
+    {
+      "level": 6,
+      "before": 382,
+      "after": 424,
+      "newIDs": 42,
+      "oldIDsLost": 0,
+      "lessonTrackIDChanges": 0
+    }
+  ],
+  "reusedHosted": 111,
+  "reusedWithAvailablePDFSource": 51,
+  "reusedChecklistOnly": 60,
+  "futureLexicalDraftsWithoutCompletedMedia": 103,
+  "generatedReturned": 24,
+  "generatedPrivatePublished": 14,
+  "generatedHeld": 10,
+  "generatedHostedRoute404": 14,
+  "existingIDsLost": 0,
+  "changedLessonTrackIDs": 0,
+  "releaseCommitted": false,
+  "releasePushed": false,
+  "manualDeployment": false
+}

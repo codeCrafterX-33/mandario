@@ -1,7 +1,11 @@
+import { isPlayableAudioKey } from "./r2-vocabulary-allowlist";
 import { directVocabularyPlaybackUrl, vocabularyPlaybackUrl } from "./r2-vocabulary";
 import { courseTracks, type CourseTrackId } from "./chinese-course";
 import { hskTrackIds, isCourseTrackId } from "./chinese-course-types";
-import { resolveCourseAudioUrl } from "./course-audio";
+import { manifestsByTrack, resolveCourseAudioUrl } from "./course-audio";
+import { indexTaughtVocabularyRecordings } from "./vocabulary-audio-reading";
+import { supplementalRecordingObjectKey, supplementalVocabulary, type SupplementalVocabularyItem } from "./supplemental-vocabulary";
+import { normalizeVocabularyReading } from "./vocabulary-reading";
 
 export type CourseVocabularyRecord = {
   id: string;
@@ -21,23 +25,33 @@ export type CourseVocabularyRecord = {
   orderIndex: number;
 };
 
+let taughtWordRecordings: ReturnType<typeof indexTaughtVocabularyRecordings> | undefined;
+function getTaughtWordRecordings() {
+  if (!taughtWordRecordings) {
+    const entries: Array<{ hanzi: string; pinyin: string; url: string }> = [];
+    for (const track of [...hskTrackIds, "elementary-1"] as const) {
+      const manifest = manifestsByTrack[track];
+      for (const lesson of courseTracks[track].lessons) {
+        for (const word of lesson.words ?? []) {
+          const key = "female:" + word.hanzi;
+          // Do not use the general course resolver here: its other-track
+          // fallbacks do not carry pronunciation or even lesson provenance.
+          const raw = Object.hasOwn(manifest, key) ? manifest[key]
+            : Object.hasOwn(manifest, word.hanzi) ? manifest[word.hanzi] : null;
+          if (raw) entries.push({ hanzi: word.hanzi, pinyin: word.pinyin, url: directVocabularyPlaybackUrl(raw) });
+        }
+      }
+    }
+    taughtWordRecordings = indexTaughtVocabularyRecordings(entries);
+  }
+  return taughtWordRecordings;
+}
 export function resolveStoredVocabularyPlayback(
   item: Pick<CourseVocabularyRecord, "hanzi" | "pinyin" | "audioUrl">,
 ): string | null {
   if (item.audioUrl) return directVocabularyPlaybackUrl(item.audioUrl);
 
-  // Loose cards can share a taught clip only when the full reading agrees.
-  const normalize = (pinyin: string) => pinyin.normalize("NFC").replace(/\s/g, "").toLowerCase();
-  const reading = normalize(item.pinyin);
-  for (const track of [...hskTrackIds, "elementary-1"] as const) {
-    const taught = courseTracks[track].lessons.some(lesson =>
-      lesson.words?.some(word => word.hanzi === item.hanzi && normalize(word.pinyin) === reading));
-    if (taught) {
-      const url = resolveCourseAudioUrl(item.hanzi, "female", track);
-      if (url) return directVocabularyPlaybackUrl(url);
-    }
-  }
-  return null;
+  return getTaughtWordRecordings().get(item.hanzi)?.get(normalizeVocabularyReading(item.pinyin)) ?? null;
 }
 
 export type CourseLessonDeck = {
@@ -97,6 +111,44 @@ export function buildCourseVocabularyEntries(
   }
 
   return entries;
+}
+
+export function buildSupplementalVocabularyEntries(
+  source: readonly SupplementalVocabularyItem[] = supplementalVocabulary,
+): CourseVocabularyRecord[] {
+  return source.map((entry, orderIndex) => {
+    const audioUrl = directVocabularyPlaybackUrl(entry.audio.recording);
+    const key = supplementalRecordingObjectKey(audioUrl);
+    if (key && !isPlayableAudioKey(key)) {
+      throw new Error(`Unrecognized supplemental vocabulary audio key for ${entry.hanzi}`);
+    }
+    return {
+      // The reading is part of the identity; a classification correction does
+      // not create a new learner card. A changed recording never changes its ID.
+      id: `supplemental:hsk:${entry.hanzi.normalize("NFC")}:${normalizeVocabularyReading(entry.pinyin)}`,
+      hskLevel: entry.hskLevel,
+      hanzi: entry.hanzi,
+      pinyin: entry.pinyin,
+      english: entry.english,
+      partOfSpeech: entry.partOfSpeech,
+      exampleHanzi: entry.example?.hanzi ?? null,
+      examplePinyin: entry.example?.pinyin ?? null,
+      exampleEnglish: entry.example?.english ?? null,
+      audioUrl,
+      trackId: null,
+      lessonNumber: null,
+      lessonSlug: null,
+      lessonTitle: null,
+      orderIndex,
+    };
+  });
+}
+
+export function buildVocabularyPreviewEntries(trackId?: CourseTrackId, lessonNumber?: number): CourseVocabularyRecord[] {
+  const taught = buildCourseVocabularyEntries(trackId, lessonNumber);
+  return trackId === undefined && lessonNumber === undefined
+    ? [...taught, ...buildSupplementalVocabularyEntries()]
+    : taught;
 }
 
 export function getCourseVocabularyGlosses(trackId?: CourseTrackId, lessonNumber?: number): Map<string, string> {

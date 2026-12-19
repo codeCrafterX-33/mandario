@@ -1,0 +1,194 @@
+sourcePDFLevel	levelOfNewCard	hanzi	pinyin	decision	evidenceOrHoldReason
+5		唉	āi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		岸	àn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		摆	bǎi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		薄	báo	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		背	bèi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		便	biàn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	布	bù	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour / independent Paraformer and SenseVoice with independently corroborating first contour
+5		踩	cǎi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		册	cè	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	插	chā	verified reuse candidate	byte-identical original generation and independent QA receipt
+5		拆	chāi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		炒	chǎo	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		抄	chāo	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	朝	cháo	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour
+5	5	趁	chèn	verified reuse candidate	byte-identical original generation and independent QA receipt
+5		称	chēng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	冲	chōng	verified reuse candidate	byte-identical original generation and independent QA receipt
+5		丑	chǒu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		臭	chòu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		闯	chuǎng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	吹	chuī	verified reuse candidate	byte-identical original generation and independent QA receipt / independent Paraformer and SenseVoice with independently corroborating first contour
+5		醋	cù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	催	cuī	verified reuse candidate	byte-identical original generation and independent QA receipt
+5	5	呆	dāi	verified reuse candidate	byte-identical original generation and independent QA receipt
+5		淡	dàn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		挡	dǎng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		递	dì	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		钓	diào	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		冻	dòng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		洞	dòng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		逗	dòu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		堆	duī	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		吨	dūn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	蹲	dūn	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating first contour
+5	5	翻	fān	verified reuse candidate	byte-identical original generation and independent QA receipt
+5	5	方	fāng	verified reuse candidate	byte-identical original generation and independent QA receipt
+5	5	非	fēi	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour
+5	5	扶	fú	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour
+5	5	幅	fú	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour
+5		盖	gài	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		搞	gǎo	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	乖	guāi	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour / byte-identical original generation and independent QA receipt
+5		官	guān	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	5	滚	gǔn	verified reuse candidate	byte-identical original generation and independent QA receipt
+5	5	锅	guō	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour / byte-identical original generation and independent QA receipt / independent Paraformer and SenseVoice with independently corroborating first contour
+5	5	滴	dī	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		丛	cóng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		串	chuàn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		丸	wán	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	井	jǐng	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating full-clip contour
+6		亦	yì	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		党	dǎng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		兜	dōu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		刺	cì	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		副	fù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	割	gē	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour
+6	6	劈	pī	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour
+6		叼	diāo	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		吊	diào	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		吼	hǒu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		呵	hē	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		咋	zǎ	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		哨	shào	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		哼	hēng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		啃	kěn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		啥	shá	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		啦	la	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	嗨	hāi	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		嘿	hēi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		坑	kēng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	坡	pō	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating first contour
+6		垫	diàn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	塌	tā	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating first contour
+6	6	嫌	xián	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour
+6	6	孔	kǒng	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		宰	zǎi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		屑	xiè	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		岔	chà	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		州	zhōu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		巷	xiàng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		弦	xián	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		愈	yù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	愣	lèng	verified reuse candidate	byte-identical original generation and independent QA receipt
+6	6	憋	biē	verified reuse candidate	byte-identical original generation and independent QA receipt
+6	6	扁	biǎn	verified reuse candidate	byte-identical original generation and independent QA receipt
+6	6	扎	zhā	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		扑	pū	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		扒	bā	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		扛	káng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	折	zhé	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		拄	zhǔ	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	拣	jiǎn	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating full-clip contour
+6		拧	níng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		拽	zhuài	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		拾	shí	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		挎	kuà	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	挪	nuó	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		捎	shāo	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	捏	niē	verified reuse candidate	byte-identical original generation and independent QA receipt
+6	6	捞	lāo	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		捧	pěng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	掏	tāo	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating first contour
+6		掐	qiā	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		掰	bāi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		揉	róu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		揍	zòu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		搀	chān	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		搁	gē	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		搂	lǒu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		搓	cuō	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	搭	dā	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		攒	zǎn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		晾	liàng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		束	shù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		枚	méi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	枝	zhī	verified reuse candidate	byte-identical original generation and independent QA receipt
+6	6	染	rǎn	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		栋	dòng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		株	zhū	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		桨	jiǎng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		梢	shāo	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	橙	chéng	verified reuse candidate	blind three-repeat Whisper with independently corroborating contour
+6	6	泼	pō	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating first contour
+6		淋	lín	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		渣	zhā	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		溅	jiàn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		溜	liū	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		溪	xī	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		烘	hōng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		熨	yùn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	熬	áo	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		犬	quǎn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		甭	béng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		畔	pàn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		番	fān	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	疤	bā	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating full-clip contour
+6		瘸	qué	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		皆	jiē	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		盛	shèng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		盯	dīng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		眨	zhǎ	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		眯	mī	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		瞪	dèng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		砸	zá	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		磅	bàng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		磕	kē	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		秃	tū	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		秤	chèng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		窜	cuàn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		窝	wō	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		竖	shù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	端	duān	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		筐	kuāng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		粥	zhōu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		绣	xiù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		罐	guàn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		翘	qiào	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		翼	yì	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		耍	shuǎ	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		耸	sǒng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		腥	xīng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		膜	mó	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		臂	bì	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		舔	tiǎn	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		舟	zhōu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	舱	cāng	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating first contour
+6		艘	sōu	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		茎	jīng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		贼	zéi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	趴	pā	verified reuse candidate	byte-identical original generation and independent QA receipt
+6		跌	diē	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		跨	kuà	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		跪	guì	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	蹦	bèng	verified reuse candidate	byte-identical original generation and independent QA receipt
+6	6	蹬	dēng	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating first contour
+6		迈	mài	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		逢	féng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		铺	pù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		锤	chuí	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		霞	xiá	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6	6	颇	pō	verified reuse candidate	independent Paraformer and SenseVoice with independently corroborating first contour
+6		馋	chán	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		丙	bǐng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		丁	dīng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5	6	乘	chéng	verified reuse candidate	independent Paraformer and SenseVoice with distinct corroborating contour methods
+5		岛	dǎo	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		肺	fèi	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+5		除	chú	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		勿	wù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		数	shù	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		组	zǔ	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+6		蒙	méng	hold	Published but phonetics, lexical tone, or signal quality not independently established; do not regenerate solely from this hold.
+4	4	不好意思	bù hǎo yì si	verified static reuse candidate	Public exact production SHA, original independent review and direct full phrase; source first occurs in HSK4.

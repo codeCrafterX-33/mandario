@@ -1,0 +1,158 @@
+canonicalChecklistLevel	hanzi	pinyin	publishedTransport	status	reason
+5	乙	yǐ	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	亮	liàng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	亿	yì	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	伸	shēn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	偷	tōu	True	qualified	sourceWavRequestCutAndAcousticQA; dualMandarinASREvidence
+5	傻	shǎ	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	克	kè	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	切	qiè	True	hold	available pronunciation excluded by exact numbered source; do not duplicate another reading
+5	切	qiē	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+5	划	huà	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	则	zé	True	hold	tone contour unavailable or conflicting; no lexical pronunciation inferred
+5	劝	quàn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	升	shēng	True	qualified	dualMandarinThreeRepeatWithF0
+5	占	zhàn	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	县	xiàn	True	qualified	dualMandarinThreeRepeatWithF0
+5	吐	tù	False	hold	Numbered entry 951 at https://www.hanzistroke.com/course/hsk-2-0-level-5/lesson-20 establishes this reading; published alternatives are tǔ, no exact existing reusable clip in audited inventory.
+5	吐	tǔ	True	hold	Published clip is tǔ; numbered entry 951 at https://www.hanzistroke.com/course/hsk-2-0-level-5/lesson-20 instead requires tù. Alternate must not be reused.
+5	吓	xià	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	吻	wěn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	咬	yǎo	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	哈	hā	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+5	哎	āi	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	喊	hǎn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	团	tuán	True	qualified	sourceWavRequestCutAndAcousticQA
+5	圆	yuán	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	圈	quān	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+5	墙	qiáng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	壶	hú	True	qualified	dualMandarinThreeRepeatWithF0
+5	外公	wài gōng	True	qualified	verifiedOriginalActionExactStaticShaASRAndTwoSyllableF0
+5	夜	yè	True	qualified	sourceWavRequestCutAndAcousticQA
+5	夸	kuā	True	qualified	dualMandarinThreeRepeatWithF0
+5	套	tào	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	娶	qǔ	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	嫁	jià	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	嫩	nèn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	届	jiè	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	平	píng	True	qualified	dualMandarinASREvidence
+5	弱	ruò	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	念	niàn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	恨	hèn	True	qualified	sourceWavRequestCutAndAcousticQA
+5	戒	jiè	True	qualified	dualMandarinThreeRepeatWithF0
+5	所	suǒ	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	批	pī	True	qualified	sourceWavRequestCutAndAcousticQA
+5	抓	zhuā	True	qualified	sourceWavRequestCutAndAcousticQA
+5	抢	qiǎng	True	qualified numbered delta	two independent recognizers matched identical reading on all three preserved copies; F0 independently corroborated
+5	披	pī	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	拍	pāi	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	拦	lán	True	qualified	dualMandarinThreeRepeatWithF0
+5	挣	zhèng	False	hold	Numbered entry 1209 at https://www.hanzistroke.com/course/hsk-2-0-level-5/lesson-25 establishes this reading; published alternatives are zhēng, no exact existing reusable clip in audited inventory.
+5	挣	zhēng	True	hold	Published clip is zhēng; numbered entry 1209 at https://www.hanzistroke.com/course/hsk-2-0-level-5/lesson-25 instead requires zhèng. Alternate must not be reused.
+5	挥	huī	True	qualified	sourceWavRequestCutAndAcousticQA; dualMandarinASREvidence
+5	捐	juān	True	qualified	sourceWavRequestCutAndAcousticQA
+5	捡	jiǎn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	摇	yáo	True	qualified	dualMandarinThreeRepeatWithF0
+5	摘	zhāi	True	qualified	sourceWavRequestCutAndAcousticQA
+5	摸	mō	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	撕	sī	True	qualified	dualMandarinThreeRepeatWithF0
+5	撞	zhuàng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	救	jiù	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	斜	xié	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	断	duàn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	晒	shài	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	晕	yūn	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	朵	duǒ	True	hold	tone contour unavailable or conflicting; no lexical pronunciation inferred
+5	杀	shā	True	qualified	sourceWavRequestCutAndAcousticQA; dualMandarinASREvidence
+5	枪	qiāng	True	qualified	sourceWavRequestCutAndAcousticQA
+5	某	mǒu	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	桃	táo	True	hold	tone contour unavailable or conflicting; no lexical pronunciation inferred
+5	梨	lí	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	欠	qiàn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	歇	xiē	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	正	zhèng	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+5	歪	wāi	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+5	洒	sǎ	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	派	pài	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+5	浅	qiǎn	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	浇	jiāo	True	qualified	dualMandarinThreeRepeatWithF0
+5	浓	nóng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	涨	zhǎng	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	滑	huá	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	漏	lòu	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	灰	huī	True	qualified	sourceWavRequestCutAndAcousticQA
+5	烂	làn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	烫	tàng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	煮	zhǔ	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	片	piàn	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	猪	zhū	True	qualified	sourceWavRequestCutAndAcousticQA
+5	甩	shuǎi	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	甲	jiǎ	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	痒	yǎng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	盆	pén	True	qualified	sourceWavRequestCutAndAcousticQA
+5	直	zhí	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	睁	zhēng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	瞎	xiā	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	瞧	qiáo	True	qualified	sourceWavRequestCutAndAcousticQA
+5	砍	kǎn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	硬	yìng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	碎	suì	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	碰	pèng	True	qualified	sourceWavRequestCutAndAcousticQA; dualMandarinASREvidence
+5	税	shuì	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	窄	zhǎi	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	签	qiān	True	qualified	dualMandarinThreeRepeatWithF0
+5	系	xì	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+5	紫	zǐ	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	绕	rào	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	群	qún	True	qualified	sourceWavRequestCutAndAcousticQA
+5	胃	wèi	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	胸	xiōng	True	qualified	dualMandarinThreeRepeatWithF0
+5	腰	yāo	True	qualified	dualMandarinThreeRepeatWithF0
+5	蛇	shé	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+5	血	xuè	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	装	zhuāng	True	qualified	dualMandarinThreeRepeatWithF0
+5	诗	shī	True	qualified	dualMandarinThreeRepeatWithF0
+5	软	ruǎn	True	hold	tone contour unavailable or conflicting; no lexical pronunciation inferred
+5	追	zhuī	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+5	退	tuì	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	逃	táo	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	醉	zuì	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	铃	líng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	银	yín	True	qualified	dualMandarinThreeRepeatWithF0
+5	闻	wén	True	qualified	sourceWavRequestCutAndAcousticQA; dualMandarinASREvidence
+5	阵	zhèn	True	qualified	dualMandarinThreeRepeatWithF0
+5	雷	léi	True	qualified	sourceWavRequestCutAndAcousticQA
+5	雾	wù	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	青	qīng	True	qualified	dualMandarinThreeRepeatWithF0
+5	靠	kào	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	项	xiàng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	顿	dùn	True	qualified	dualMandarinThreeRepeatWithF0
+5	颗	kē	True	qualified	dualMandarinThreeRepeatWithF0
+5	飘	piāo	True	qualified	sourceWavRequestCutAndAcousticQA
+5	首	shǒu	True	hold	tone contour unavailable or conflicting; no lexical pronunciation inferred
+5	骂	mà	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+5	龙	lóng	True	hold	tone contour unavailable or conflicting; no lexical pronunciation inferred
+6	削	xiāo	False	hold	Numbered entry 1980 at https://www.hanzistroke.com/course/hsk-2-0-level-6/lesson-40 establishes this reading; published alternatives are xuē, no exact existing reusable clip in audited inventory.
+6	削	xuē	True	hold	Published clip is xuē; numbered entry 1980 at https://www.hanzistroke.com/course/hsk-2-0-level-6/lesson-40 instead requires xiāo. Alternate must not be reused.
+6	剑	jiàn	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+6	卷	juǎn	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+6	嚷	rǎng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+6	坠	zhuì	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+6	塔	tǎ	True	hold	tone contour unavailable or conflicting; no lexical pronunciation inferred
+6	扣	kòu	True	qualified	sourceWavRequestCutAndAcousticQA
+6	拨	bō	True	qualified	dualMandarinASREvidence
+6	摊	tān	True	qualified	sourceWavRequestCutAndAcousticQA
+6	撇	piē	True	hold	Published clip is piē; numbered entry 1361 at https://www.hanzistroke.com/course/hsk-2-0-level-6/lesson-28 instead requires piě. Alternate must not be reused.
+6	撇	piě	False	hold	Numbered entry 1361 at https://www.hanzistroke.com/course/hsk-2-0-level-6/lesson-28 establishes this reading; published alternatives are piē, no exact existing reusable clip in audited inventory.
+6	斑	bān	True	qualified	dualMandarinThreeRepeatWithF0
+6	晃	huàng	False	hold	Numbered entry 811 at https://www.hanzistroke.com/course/hsk-2-0-level-6/lesson-17 establishes this reading; published alternatives are huǎng, no exact existing reusable clip in audited inventory.
+6	晃	huǎng	True	hold	Published clip is huǎng; numbered entry 811 at https://www.hanzistroke.com/course/hsk-2-0-level-6/lesson-17 instead requires huàng. Alternate must not be reused.
+6	横	héng	True	qualified numbered delta	production bytes identical to original exact request slot, stable transcript, and acoustic tone review
+6	煎	jiān	True	qualified	dualMandarinASREvidence
+6	牵	qiān	True	qualified	dualMandarinThreeRepeatWithF0
+6	玉	yù	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+6	砖	zhuān	True	qualified	sourceWavRequestCutAndAcousticQA
+6	粒	lì	True	qualified	dualMandarinThreeRepeatWithF0
+6	荤	hūn	True	hold	numbered sense resolved but matching clip did not meet independent phonetic/tone criteria
+6	钙	gài	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone
+6	铜	tóng	True	hold	both independent local recognizers did not conclusively recover the exact reading or unique same-tone homophone

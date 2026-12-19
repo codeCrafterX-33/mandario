@@ -1,6 +1,6 @@
 import { courseTrackList } from "@/lib/chinese-course";
 import {
-  buildCourseVocabularyEntries,
+  buildVocabularyPreviewEntries,
   getCourseLessonDecks,
   getCourseVocabularyGlosses,
   parseVocabularyQuery,
@@ -128,7 +128,7 @@ export async function GET(request: Request) {
               : null,
           progress: progressMap.get(item.id) ?? null,
         }))
-      : buildCourseVocabularyEntries(activeTrack, lesson).map((item) => ({
+      : buildVocabularyPreviewEntries(activeTrack, lesson).map((item) => ({
           ...item,
           progress: progressMap.get(item.id) ?? null,
         }));

@@ -19,6 +19,7 @@
     "course:publish-images": "node scripts/publish-course-images-cloudinary.mjs",
     "course:publish-audio": "node scripts/publish-course-audio-cloudinary.mjs",
     "course:publish-db": "tsx scripts/publish-course-content-db.ts",
+    "vocabulary:sync-supplemental": "tsx scripts/sync-supplemental-vocabulary.ts",
     "env:check": "node scripts/check-production-env.mjs",
     "verify": "npm run lint && npm test && npm run db:validate && npm run build && npm run typecheck",
     "deploy:build": "npm run env:check && npm run media:check-release && npm run verify",

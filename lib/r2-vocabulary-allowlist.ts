@@ -1,5 +1,6 @@
 // Server-side validation of opaque media keys. Keep catalogue and course
 // manifests out of the URL formatter shared with native Character Lab.
+import { supplementalVocabularyObjectKeys } from "./supplemental-vocabulary";
 import { manifestsByTrack } from "./course-audio";
 import miniCourseAudio from "../content/course/mini-courses/chinese-numbers-audio.json" with { type: "json" };
 import characters from "./r2-character-recordings.json" with { type: "json" };
@@ -20,6 +21,7 @@ export function isCourseAudioKey(key: string): boolean {
 
 const playableKeys = new Set([
   ...courseKeys,
+  ...supplementalVocabularyObjectKeys,
   ...Object.values(miniCourseAudio),
   ...Object.entries(objects).map(([prefix, suffix]) => `vocabulary/${prefix}${suffix}.mp3`),
   ...Object.values(migrated),
