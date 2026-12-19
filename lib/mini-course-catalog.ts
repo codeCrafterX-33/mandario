@@ -1,3 +1,4 @@
+import survivalChinese from "../content/course/mini-courses/survival-chinese.json";
 import internetSlang from "../content/course/mini-courses/chinese-internet-slang.json";
 import everydayExpressions from "../content/course/mini-courses/everyday-chinese-expressions.json";
 import coloursDescriptions from "../content/course/mini-courses/colours-and-descriptions.json";
@@ -278,7 +279,19 @@ export const internetSlangCourse = {
   chapters: internetSlang,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse] as const;
+export const survivalChineseCourse = {
+  id: "survival-chinese",
+  title: "Survival Chinese",
+  description: "Handle essential travel exchanges, ask for clarification and get help in Mandarin.",
+  intro: "Practise from the airport to your hotel. Learn short phrases you can say or show on your phone.",
+  tip: "Read a phrase aloud first. Then practise showing it on your phone as a backup.",
+  review: "Rehearse asking a taxi driver to go to your hotel and asking reception to speak more slowly.",
+  audioRoot: "/mini-courses/survival-chinese",
+  pendingEntries: ["survival-airport-04", "survival-taxi-03", "survival-taxi-04", "survival-hotel-02", "survival-hotel-03", "survival-hotel-04", "survival-transport-04", "survival-transport-05", "survival-food-03", "survival-food-04", "survival-clarify-02", "survival-clarify-03", "survival-clarify-04", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-03", "survival-urgent-04"],
+  chapters: survivalChinese,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

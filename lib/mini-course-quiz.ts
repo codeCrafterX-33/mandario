@@ -185,6 +185,19 @@ const reading: Record<string, string[]> = {
     "slang-register|Which response is clearest in a formal thank-you?|谢谢您的帮助|666|2333|A direct thank-you states the reason clearly.",
     "slang-register|What helps tell sincere praise from teasing?|The surrounding conversation|The number of digits alone|The sender’s profile picture alone|Read the message, situation and relationship together.",
   ],
+  "survival-chinese": [
+    "survival-airport|Which question asks where the luggage is?|行李在哪里？|地铁站在哪里？|几点退房？|行李 means luggage.",
+    "survival-taxi|How do you ask the driver to go to a displayed address?|请到这个地址。|请在这里停车。|请再说一遍。|到 gives the destination, and 地址 means address.",
+    "survival-taxi|A taxi has reached the right place. What do you say?|请在这里停车。|请到这个地址。|可以用现金吗？|在这里停车 means stop here.",
+    "survival-hotel|Which question asks for checkout time?|几点退房？|地铁站在哪里？|可以用现金吗？|退房 means check out of a hotel room.",
+    "survival-transport|Which phrase requests one ticket?|我要一张票。|我要一杯水。|我订了房间。|票 means ticket and 一张 counts one.",
+    "survival-food|Which question asks whether cash is accepted?|可以用现金吗？|几点退房？|行李在哪里？|用现金 means use cash.",
+    "survival-clarify|How do you ask someone to say it again?|请再说一遍。|请说慢一点。|请在这里停车。|再说一遍 asks for one repetition.",
+    "survival-health|Which phrase means it hurts here?|这里疼。|我没听懂。|我订了房间。|这里 means here and 疼 means hurt.",
+    "survival-health|Which request asks to see a doctor?|我需要看医生。|我需要一张票。|我订了房间。|看医生 means see a doctor.",
+    "survival-urgent|Which phrase is a direct request for help?|请帮帮我。|请再说一遍。|行李在哪里？|帮帮我 asks the listener to help you.",
+    "survival-urgent|Which details are most useful when asking for urgent help?|Where you are and what happened|Your hotel checkout time only|Your favourite place to visit|A location and a short description help others understand what help you need.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -201,6 +214,7 @@ const listening: Record<string, string[]> = {
   "colours-and-descriptions": ["colours-basic", "colours-size", "colours-compare", "colours-choose"],
   "everyday-chinese-expressions": ["expressions-greet", "expressions-thanks", "expressions-sorry", "expressions-react"],
   "chinese-internet-slang": ["slang-laughter", "slang-praise", "slang-numbers", "slang-initials"],
+  "survival-chinese": ["survival-airport", "survival-taxi", "survival-transport", "survival-health"],
 };
 
 export function miniCourseQuiz(courseId: string) {

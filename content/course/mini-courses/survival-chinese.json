@@ -1,0 +1,436 @@
+[
+  {
+    "id": "survival-airport",
+    "title": "Arrive at the airport",
+    "guide": [
+      "护照 means passport, and 行李 means luggage.",
+      "Ask 行李在哪里？ if you need help locating your luggage."
+    ],
+    "examples": [
+      [
+        "Airport",
+        "机场",
+        "jī chǎng"
+      ],
+      [
+        "Passport",
+        "护照",
+        "hù zhào"
+      ],
+      [
+        "Luggage",
+        "行李",
+        "xíng li"
+      ],
+      [
+        "Where is the luggage?",
+        "行李在哪里",
+        "xíng li zài nǎ lǐ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What do you show when asked for 护照?",
+        "options": [
+          "Your passport",
+          "Your luggage",
+          "Your hotel address"
+        ],
+        "answer": "Your passport",
+        "feedback": "护照 is your passport."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "护照",
+        "options": [
+          "Ticket",
+          "Passport",
+          "Luggage"
+        ],
+        "answer": "Passport",
+        "feedback": "护照 means passport."
+      }
+    ]
+  },
+  {
+    "id": "survival-taxi",
+    "title": "Give a taxi destination",
+    "guide": [
+      "Show the driver your 地址 (address). Say 请到这个地址 to ask them to take you there.",
+      "After reaching the right place, say 请在这里停车 to ask the driver to stop here."
+    ],
+    "examples": [
+      [
+        "Taxi",
+        "出租车",
+        "chū zū chē"
+      ],
+      [
+        "Address",
+        "地址",
+        "dì zhǐ"
+      ],
+      [
+        "Please go to this address",
+        "请到这个地址",
+        "qǐng dào zhè ge dì zhǐ"
+      ],
+      [
+        "Please stop here",
+        "请在这里停车",
+        "qǐng zài zhè lǐ tíng chē"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which instruction means please stop here?",
+        "options": [
+          "请在这里停车",
+          "请到这个地址",
+          "行李在哪里？"
+        ],
+        "answer": "请在这里停车",
+        "feedback": "地址 identifies the destination."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "地址",
+        "options": [
+          "Airport",
+          "Address",
+          "Ticket"
+        ],
+        "answer": "Address",
+        "feedback": "地址 means address."
+      }
+    ]
+  },
+  {
+    "id": "survival-hotel",
+    "title": "Check in at a hotel",
+    "guide": [
+      "Say 我订了房间 at reception if you booked a room. Have the name on the booking ready.",
+      "Ask 几点退房？ to check the checkout time."
+    ],
+    "examples": [
+      [
+        "Room",
+        "房间",
+        "fáng jiān"
+      ],
+      [
+        "Hotel",
+        "酒店",
+        "jiǔ diàn"
+      ],
+      [
+        "I booked a room",
+        "我订了房间",
+        "wǒ dìng le fáng jiān"
+      ],
+      [
+        "What time is checkout?",
+        "几点退房",
+        "jǐ diǎn tuì fáng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase tells reception you booked a room?",
+        "options": [
+          "我订了房间",
+          "几点退房？",
+          "我要一张票"
+        ],
+        "answer": "我订了房间",
+        "feedback": "房间 means room."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "房间",
+        "options": [
+          "Airport",
+          "Room",
+          "Train station"
+        ],
+        "answer": "Room",
+        "feedback": "房间 means room."
+      }
+    ]
+  },
+  {
+    "id": "survival-transport",
+    "title": "Get a ticket and find transport",
+    "guide": [
+      "Use 我要一张票 to ask for one ticket. Add the destination or show it on your phone.",
+      "If you want to travel by metro, ask 地铁站在哪里？ Railway stations are labelled 火车站."
+    ],
+    "examples": [
+      [
+        "Metro",
+        "地铁",
+        "dì tiě"
+      ],
+      [
+        "Railway station",
+        "火车站",
+        "huǒ chē zhàn"
+      ],
+      [
+        "Ticket",
+        "票",
+        "piào"
+      ],
+      [
+        "I’d like one ticket",
+        "我要一张票",
+        "wǒ yào yì zhāng piào"
+      ],
+      [
+        "Where is the metro station?",
+        "地铁站在哪里",
+        "dì tiě zhàn zài nǎ lǐ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which place is a railway station?",
+        "options": [
+          "火车站",
+          "医院",
+          "酒店"
+        ],
+        "answer": "火车站",
+        "feedback": "地铁 is the metro."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "地铁",
+        "options": [
+          "Taxi",
+          "Metro",
+          "Hotel"
+        ],
+        "answer": "Metro",
+        "feedback": "地铁 means metro."
+      }
+    ]
+  },
+  {
+    "id": "survival-food",
+    "title": "Order and pay",
+    "guide": [
+      "Say 我要一杯水 when you want a cup of water. Use 菜单 to ask about the menu.",
+      "可以用现金吗？ checks whether you can pay in cash."
+    ],
+    "examples": [
+      [
+        "Menu",
+        "菜单",
+        "cài dān"
+      ],
+      [
+        "Cash",
+        "现金",
+        "xiàn jīn"
+      ],
+      [
+        "I’d like a cup of water",
+        "我要一杯水",
+        "wǒ yào yì bēi shuǐ"
+      ],
+      [
+        "Can I pay in cash?",
+        "可以用现金吗",
+        "kě yǐ yòng xiàn jīn ma"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase asks for water?",
+        "options": [
+          "我要一杯水",
+          "我订了房间",
+          "我要一张票"
+        ],
+        "answer": "我要一杯水",
+        "feedback": "现金 means cash."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "现金",
+        "options": [
+          "Menu",
+          "Cash",
+          "Address"
+        ],
+        "answer": "Cash",
+        "feedback": "现金 means cash."
+      }
+    ]
+  },
+  {
+    "id": "survival-clarify",
+    "title": "Ask someone to repeat",
+    "guide": [
+      "Use 请问 to start a polite question. Say 我没听懂 if you did not understand what you heard.",
+      "请说慢一点 asks the person to slow down. 请再说一遍 asks them to repeat it."
+    ],
+    "examples": [
+      [
+        "Excuse me, may I ask",
+        "请问",
+        "qǐng wèn"
+      ],
+      [
+        "I didn’t understand",
+        "我没听懂",
+        "wǒ méi tīng dǒng"
+      ],
+      [
+        "Please speak more slowly",
+        "请说慢一点",
+        "qǐng shuō màn yì diǎn"
+      ],
+      [
+        "Please say it again",
+        "请再说一遍",
+        "qǐng zài shuō yí biàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase asks the speaker to slow down?",
+        "options": [
+          "请说慢一点",
+          "请再说一遍",
+          "我没听懂"
+        ],
+        "answer": "请说慢一点",
+        "feedback": "请问 introduces a polite question."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "请问",
+        "options": [
+          "Please stop here",
+          "Excuse me, may I ask",
+          "Please go to this address"
+        ],
+        "answer": "Excuse me, may I ask",
+        "feedback": "请问 means excuse me, may i ask."
+      }
+    ]
+  },
+  {
+    "id": "survival-health",
+    "title": "Ask for medical help",
+    "guide": [
+      "医院 means hospital. Say 我需要看医生 to tell someone you need to see a doctor.",
+      "Use 这里疼 while pointing to the painful area. To ask for an ambulance, say 请叫救护车."
+    ],
+    "examples": [
+      [
+        "Hospital",
+        "医院",
+        "yī yuàn"
+      ],
+      [
+        "Doctor",
+        "医生",
+        "yī shēng"
+      ],
+      [
+        "I need to see a doctor",
+        "我需要看医生",
+        "wǒ xū yào kàn yī shēng"
+      ],
+      [
+        "It hurts here",
+        "这里疼",
+        "zhè lǐ téng"
+      ],
+      [
+        "Please call an ambulance",
+        "请叫救护车",
+        "qǐng jiào jiù hù chē"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase asks for an ambulance?",
+        "options": [
+          "请叫救护车",
+          "请在这里停车",
+          "请说慢一点"
+        ],
+        "answer": "请叫救护车",
+        "feedback": "医院 is a hospital."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "医院",
+        "options": [
+          "Hotel",
+          "Hospital",
+          "Airport"
+        ],
+        "answer": "Hospital",
+        "feedback": "医院 means hospital."
+      }
+    ]
+  },
+  {
+    "id": "survival-urgent",
+    "title": "Ask for urgent help",
+    "guide": [
+      "请帮帮我 to get someone’s attention and ask for help. Say 我的护照丢了 to explain that your passport is missing.",
+      "In mainland China, 110 is for police, 119 for fire and 120 for medical emergencies. Give your location as clearly as possible. Ask a nearby person or staff member to help call if you cannot communicate."
+    ],
+    "examples": [
+      [
+        "Help out",
+        "帮忙",
+        "bāng máng"
+      ],
+      [
+        "Police officer",
+        "警察",
+        "jǐng chá"
+      ],
+      [
+        "Please help me",
+        "请帮帮我",
+        "qǐng bāng bang wǒ"
+      ],
+      [
+        "My passport is missing",
+        "我的护照丢了",
+        "wǒ de hù zhào diū le"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase says that your passport is missing?",
+        "options": [
+          "我的护照丢了",
+          "我订了房间",
+          "请叫救护车"
+        ],
+        "answer": "我的护照丢了",
+        "feedback": "警察 can refer to a police officer or the police."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "警察",
+        "options": [
+          "Doctor",
+          "Police officer",
+          "Driver"
+        ],
+        "answer": "Police officer",
+        "feedback": "警察 means police officer."
+      }
+    ]
+  }
+]
