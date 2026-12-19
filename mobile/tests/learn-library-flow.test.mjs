@@ -37,6 +37,7 @@ async function library(t, route, {
   const ui = await screen(t, route, async (path) => {
     requests.push(path);
     if (path === "/api/mobile/courses") return courses;
+    if (path === "/api/learn/progress") return { userId: "learner", progress: {} };
     if (path.startsWith("/api/mobile/bootstrap")) return overview;
     throw new Error("Unexpected request: " + path);
   }, {
@@ -230,6 +231,15 @@ test("Learn begins with the server's next activity, with review and reduced-moti
   assert.equal(ui.timings.length, 0);
 });
 
+test("Learn shows the real daily idiom and mini-course shelf", async t => {
+  const ui = await library(t, "(tabs)/learn");
+  assert.match(ui.text(), /Idiom of the day.*Literally.*In use/);
+  assert.match(ui.text(), /Mini-courses.*Foundations/);
+  assert.ok(ui.requests.includes("/api/learn/progress"));
+  await ui.press(/Read the story/);
+  assert.match(ui.routes[0], /^\/learn\/mini-courses\/chinese-idioms\?activity=idiom-[a-z]+$/);
+});
+
 test("Learn places both full-card practice actions after the books and keeps only the other shortcuts", async t => {
   const ui = await library(t, "(tabs)/learn");
   assert.match(ui.text(), /Browse HSK 1–6 levels → HSK 1–6 HSK Listening Lab .*Speaking Studio role-play\. Open Listening Lab → HSK 1–6 · HANDWRITING Character Lab .*stroke order, trace characters, and write from memory.*Open Character Lab → Placement Quick Review Revision/);
@@ -240,7 +250,12 @@ test("Learn places both full-card practice actions after the books and keeps onl
     assert.equal(ui.button(cta), card, "the CTA and copy should be one press target");
     await ui.press(cta);
   }
-  assert.ok(!ui.button(/^Listening$/) && !ui.button(/^Character Lab$/));
+  const listeningFilter = ui.button(/^Listening$/);
+  assert.equal(listeningFilter.accessibilityState.selected, false,
+    "the shelf's Listening filter is separate from the full-card Listening Lab route");
+  await ui.press(/^Listening$/);
+  assert.equal(ui.button(/^Listening$/).accessibilityState.selected, true);
+  assert.ok(!ui.button(/^Character Lab$/));
   for (const shortcut of [/^Placement$/, /^Quick Review$/, /^Revision$/]) await ui.press(shortcut);
   assert.deepEqual(ui.routes, ["/learn/hsk/listening", "/learn/characters", "/learn/placement", "/learn/quick-review", "/learn/revision"]);
 });

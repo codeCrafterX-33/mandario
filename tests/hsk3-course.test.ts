@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -89,12 +90,12 @@ test('All HSK 3 playback combinations have independent published recordings and 
   assert.equal(Object.keys(manifest).filter(key => !key.startsWith('dialogue:')).length, clips.length);
   for (const {role, text} of clips) {
     const url = manifest[`${role}:${text}`];
-    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-3\/(?:hsk3-.*|word-gemini-[a-f0-9]{24})\.mp3$/);
+    assert.ok(isPublishedCourseAudio(url, "hsk-3"), `Unregistered HSK 3 recording: ${role}:${text}`);
     assert.equal(resolveCourseAudioUrl(text, role, 'hsk-3'), url);
   }
   const entries = buildCourseVocabularyEntries('hsk-3');
   assert.equal(entries.length, hsk3Lessons.reduce((sum, lesson) => sum + lesson.words.length, 0));
-  assert.ok(entries.every(entry => entry.hskLevel === 3 && entry.trackId === 'hsk-3' && sourceAudioUrl(entry.audioUrl)?.includes('/hsk-3/')));
+  assert.ok(entries.every(entry => entry.hskLevel === 3 && entry.trackId === 'hsk-3' && isPublishedCourseAudio(entry.audioUrl, 'hsk-3')));
   assert.deepEqual(getCourseLessonDecks('hsk-3').map(deck => deck.number), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
   assert.deepEqual(parseVocabularyQuery({track: 'hsk-3', lesson: '4'}), {track: 'hsk-3', lesson: 4, level: undefined});
   assert.equal(parseVocabularyQuery({track: 'hsk-3', lesson: '13'}).lesson, undefined);
@@ -168,9 +169,3 @@ test('Completed HSK 3 teaches the reviewed grammar through real explanations and
   const comparisons = hsk3Lessons[4].grammar!.find(point => point.title.startsWith('How much more'))!;
   for (const marker of ['一点儿','一些','得多','多了']) assert.ok(comparisons.examples.some(example => example.zh.includes(marker)), `Missing taught comparison form: ${marker}`);
 });
-
-function sourceAudioUrl(url: string | null) {
-  return url?.startsWith("/api/audio/vocabulary?")
-    ? new URL(url, "https://mandario.test").searchParams.get("clip")
-    : url;
-}

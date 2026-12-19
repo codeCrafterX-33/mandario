@@ -1,5 +1,6 @@
 import { AwsClient } from "aws4fetch";
-import { isPlayableAudioKey, vocabularyObjectKey } from "@/lib/r2-vocabulary";
+import { isPlayableAudioKey } from "@/lib/r2-vocabulary-allowlist";
+import { vocabularyObjectKey } from "@/lib/r2-vocabulary";
 
 export async function GET(request: Request) {
   const query = new URL(request.url).searchParams;

@@ -1,5 +1,3 @@
-import { manifestsByTrack } from "./course-audio";
-import type { CourseTrackId } from "./chinese-course-types";
 import { vocabularyPlaybackUrl } from "./r2-vocabulary";
 import { characterRecording } from "./character-audio";
 
@@ -34,19 +32,18 @@ const readings: readonly (readonly [string, Example])[] = [
 
 // Pinned to the female:<exact word> course clips. Do not fall back to
 // isolated-character speech: an unrecorded word still has its authored pinyin.
-const recordings: Readonly<Partial<Record<string, CourseTrackId>>> = {
-  "打电话": "hsk-1",
-  "开车": "hsk-1",
-  "说话": "hsk-2",
-  "里边": "elementary-1",
-  "书店": "elementary-1",
-  "开会": "elementary-1",
-  "大学生": "elementary-1",
+const recordings: Readonly<Partial<Record<string, string>>> = {
+  "打电话": "/api/audio/vocabulary?key=course%2Fhsk-1%2F4c8ce4189c6a7a08d669bf896124d3d130728b825155335a642f74c1946161e5.mp3",
+  "开车": "/api/audio/vocabulary?key=course%2Fhsk-1%2F9ea81fe34c80c13c6e35afeeaac758dc84627ec7c2096a3f32871c22c0157bd5.mp3",
+  "说话": "/api/audio/vocabulary?key=course%2Fhsk-2%2F36416a788b2e004b04e5a2e9d085cb027b362bb6fa2151c9e49cd2979ba8dfb5.mp3",
+  "里边": "/api/audio/vocabulary?key=course%2Felementary-1%2F168c70ca41011220cc6a567ea58c4ab86e6a0b6024331fda5c3de3e70b0301ef.mp3",
+  "书店": "/api/audio/vocabulary?key=course%2Felementary-1%2F0a9a77b97f9e438b1aae34d78ca62fb574fe157144fa943603d53c5744912658.mp3",
+  "开会": "/api/audio/vocabulary?key=course%2Felementary-1%2Fc6a81e21ac776a865f27377252c4ef2ca265e8a9d65604d188ed65df5f6ae85b.mp3",
+  "大学生": "/api/audio/vocabulary?key=course%2Felementary-1%2Fc655e3d2d309102bb9f70286983430ea887d1ddfd99c2accd00f48bd5ace5d59.mp3",
 };
 
 function context([simplified, traditional, pinyin, meaning]: Example) {
-  const track = recordings[simplified];
-  const fallback = track ? manifestsByTrack[track]["female:" + simplified] : undefined;
+  const fallback = recordings[simplified];
   return {
     simplified, traditional, pinyin, meaning,
     audio: characterRecording(simplified, pinyin) ?? (fallback ? vocabularyPlaybackUrl(fallback) : undefined),

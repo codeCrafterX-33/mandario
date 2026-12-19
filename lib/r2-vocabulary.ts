@@ -1,6 +1,5 @@
-import { manifestsByTrack } from "./course-audio";
+// Native and web URL formatting only. Authorization belongs to the server allowlist.
 import miniCourseAudio from "../content/course/mini-courses/chinese-numbers-audio.json" with { type: "json" };
-import characters from "./r2-character-recordings.json" with { type: "json" };
 import objects from "./r2-vocabulary-objects.json" with { type: "json" };
 import migrated from "./r2-existing-audio-objects.json" with { type: "json" };
 
@@ -17,31 +16,6 @@ export function vocabularyPlaybackUrl(recording: string): string {
   return vocabularyObjectKey(recording)
     ? "/api/audio/vocabulary?" + new URLSearchParams({ clip: recording })
     : recording;
-}
-
-
-const courseKeys = new Set<string>();
-for (const [track, manifest] of Object.entries(manifestsByTrack)) {
-  for (const recording of Object.values(manifest)) {
-    const key = recording.match(/^\/api\/audio\/vocabulary\?key=(course%2F[\w-]+%2F[a-f0-9]{64}\.mp3)$/)?.[1];
-    if (key?.startsWith(`course%2F${track}%2F`)) courseKeys.add(decodeURIComponent(key));
-  }
-}
-
-export function isCourseAudioKey(key: string): boolean {
-  return courseKeys.has(key);
-}
-
-const playableKeys = new Set([
-  ...courseKeys,
-  ...Object.values(miniCourseAudio),
-  ...Object.entries(objects).map(([prefix, suffix]) => `vocabulary/${prefix}${suffix}.mp3`),
-  ...Object.values(migrated),
-  ...Object.values(characters),
-]);
-
-export function isPlayableAudioKey(key: string): boolean {
-  return playableKeys.has(key);
 }
 
 export function audioObjectPlaybackUrl(key: string): string {

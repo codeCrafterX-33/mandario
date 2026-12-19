@@ -100,9 +100,9 @@ test("direct course R2 playback requires an allowlisted course key", async () =>
     "@clerk/nextjs/server": { auth: async () => ({ userId: "learner" }) },
     [resolve("lib/env-flags.ts")]: { isClerkConfigured: () => true },
     [resolve("lib/course-audio.ts")]: { resolveCourseAudioUrl: () => recording },
+    [resolve("lib/r2-vocabulary-allowlist.ts")]: { isCourseAudioKey: (key: string) => key === validKey },
     [resolve("lib/r2-vocabulary.ts")]: {
       audioObjectPlaybackUrl: url,
-      isCourseAudioKey: (key: string) => key === validKey,
       vocabularyPlaybackUrl: (url: string) => url,
     },
   });

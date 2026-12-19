@@ -59,3 +59,23 @@ test("all comparisons use exact independent guides and exact whole-word recordin
     }
   }
 });
+
+test("the compact native fallback map still matches the exact designated course recordings", () => {
+  const designated = [
+    ["电", "打电话", "hsk-1"], ["车", "开车", "hsk-1"], ["说", "说话", "hsk-2"],
+    ["里", "里边", "elementary-1"], ["书", "书店", "elementary-1"],
+    ["会", "开会", "elementary-1"], ["大", "大学生", "elementary-1"],
+  ] as const;
+  let fallbackCount = 0;
+  for (const [glyph, word, track] of designated) {
+    const example = getScriptComparison(get(glyph), word)?.examples.find(entry => entry.simplified === word);
+    assert.ok(example, word);
+    const recording = characterRecording(word, example.pinyin);
+    if (!recording) fallbackCount++;
+    const manifest = JSON.parse(read(`content/course/${track}/audio-manifest.json`));
+    const fallback = manifest[`female:${word}`];
+    assert.ok(fallback, word);
+    assert.equal(example.audio, recording ?? vocabularyPlaybackUrl(fallback), word);
+  }
+  assert.ok(fallbackCount > 0, "exercise the exact course URL fallback, not only word recording overrides");
+});

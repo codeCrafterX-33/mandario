@@ -156,7 +156,22 @@ export async function screen(t, route, apiFetch, overrides = {}, components = {}
       loadModule("../src/features/characters/SyllableBreakdown.tsx", modules);
   }
   modules["@/features/learn/LessonAudioDock"] = loadModule("../src/features/learn/LessonAudioDock.tsx", modules);
-  if (route === "(tabs)/learn") modules["@/components/StudyPainting"] = { StudyPainting: native("painting") };
+  if (route === "(tabs)/learn") {
+    modules["@/components/StudyPainting"] = { StudyPainting: native("painting") };
+    modules["@/features/learn/DailyIdiom"] = loadModule("../src/features/learn/DailyIdiom.tsx", {
+      ...modules,
+      "react-native": {
+        AppState: { addEventListener: () => ({ remove() {} }) },
+        ...modules["react-native"],
+      },
+      "../../../../lib/daily-idiom": loadModule("../../lib/daily-idiom.ts"),
+    });
+    modules["@/features/learn/MiniCourseShelf"] = loadModule("../src/features/learn/MiniCourseShelf.tsx", {
+      ...modules,
+      "../../../../lib/mini-course-catalog": loadModule("../../lib/mini-course-catalog.ts"),
+      "./useMiniCourseProgress": loadModule("../src/features/learn/useMiniCourseProgress.ts", modules),
+    });
+  }
   if (route === "(tabs)/vocabulary") {
     Object.assign(icons, { ArrowRight:()=>null, ArrowLeft:()=>null, RotateCw:()=>null });
     modules["react-native-svg"] = new Proxy({__esModule:true}, { get: (target, key) => target[key] ?? (() => null) });

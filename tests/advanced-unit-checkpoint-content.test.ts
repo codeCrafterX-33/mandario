@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
@@ -89,7 +90,7 @@ for (const [level, expectedUnits, category] of [
         if (item.section === "LISTENING") {
           const line = item.audioText?.trim();
           assert.ok(line, `${label} has no recording`);
-          assert.match(audio[`female:${line}`] ?? audio[line] ?? "", /^https:\/\//, `${label} is missing its recording from its own level`);
+          assert.ok(isPublishedCourseAudio(audio[`female:${line}`] ?? audio[line], `hsk-${level}`), `${label} is missing its recording from its own level`);
           assert.ok(stringsIn(source).includes(line), `${label} recording is not from its referenced lesson`);
         }
         const fingerprint = JSON.stringify([normalized(item.questionText), item.audioText?.trim(), [...responses].sort()]);

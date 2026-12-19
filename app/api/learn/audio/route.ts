@@ -1,4 +1,5 @@
-import { audioObjectPlaybackUrl, isCourseAudioKey, vocabularyPlaybackUrl } from "@/lib/r2-vocabulary";
+import { isCourseAudioKey } from "@/lib/r2-vocabulary-allowlist";
+import { audioObjectPlaybackUrl, vocabularyPlaybackUrl } from "@/lib/r2-vocabulary";
 import { auth } from "@clerk/nextjs/server";
 import { isCourseTrackId } from "@/lib/chinese-course-types";
 import { resolveCourseAudioUrl } from "@/lib/course-audio";

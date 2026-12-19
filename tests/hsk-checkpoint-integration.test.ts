@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -206,7 +207,7 @@ test("insert-only publishing and a simulated start preserve all 24 assessments, 
       if (source.optionPinyin) assert.deepEqual(question.presentation?.optionPinyin, source.optionPinyin);
       if (source.section === "LISTENING") {
         assert.equal(question.audioUrl, audio[`female:${source.audioText}`]);
-        assert.match(question.audioUrl ?? "", /^https:\/\/res\.cloudinary\.com\/.*\.mp3$/);
+        assert.ok(isPublishedCourseAudio(question.audioUrl, `hsk-${cp.hskLevel}`));
       } else assert.equal(question.audioUrl, null);
     }
     const score = scoreExamAttempt(questions, Object.fromEntries(questions.map(q => [q.id, q.correctAnswer])));

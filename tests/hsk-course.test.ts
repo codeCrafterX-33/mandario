@@ -305,7 +305,7 @@ test('HSK 2 lessons have complete original activities, valid builders, and cumul
   }
 });
 
-test('Every HSK 2 playback clip is published to its own course namespace', async () => {
+test('Every HSK 2 playback clip resolves its explicit role and full-text manifest entry', async () => {
   const { collectTrackClips } = await import('../scripts/generate-hsk-course-audio.mjs');
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/course/hsk-2/audio-manifest.json'), 'utf8'));
   const clips: {role: 'female' | 'male'; text: string}[] = collectTrackClips('hsk-2');

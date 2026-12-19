@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -115,7 +116,7 @@ test('HSK 4 Unit 1 assessments use only cumulatively taught characters and conta
   }
 });
 
-test('HSK 4 vocabulary decks, Cloudinary audio manifest, and query parsing work cleanly', async () => {
+test('HSK 4 vocabulary decks, published audio manifest, and query parsing work cleanly', async () => {
   const { collectTrackClips } = await import('../scripts/generate-hsk-course-audio.mjs');
   const manifest: Record<string, string> = read('audio-manifest.json');
   const clips: { role: 'female' | 'male'; text: string }[] = collectTrackClips('hsk-4');
@@ -123,19 +124,13 @@ test('HSK 4 vocabulary decks, Cloudinary audio manifest, and query parsing work 
   assert.equal(Object.keys(manifest).filter(key => !key.startsWith('dialogue:')).length, clips.length);
   for (const { role, text } of clips) {
     const url = manifest[`${role}:${text}`];
-    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-4\/(?:hsk4-.*|word-gemini-[a-f0-9]{24})\.mp3$/);
+    assert.ok(isPublishedCourseAudio(url, "hsk-4"), `Unregistered HSK 4 recording: ${role}:${text}`);
     assert.equal(resolveCourseAudioUrl(text, role, 'hsk-4'), url);
   }
   const entries = buildCourseVocabularyEntries('hsk-4');
   assert.equal(entries.length, 600);
-  assert.ok(entries.every(entry => entry.hskLevel === 4 && entry.trackId === 'hsk-4' && sourceAudioUrl(entry.audioUrl)?.includes('/hsk-4/')));
+  assert.ok(entries.every(entry => entry.hskLevel === 4 && entry.trackId === 'hsk-4' && isPublishedCourseAudio(entry.audioUrl, 'hsk-4')));
   assert.deepEqual(getCourseLessonDecks('hsk-4').map(deck => deck.number), Array.from({ length: 20 }, (_, i) => i + 1));
   assert.deepEqual(parseVocabularyQuery({ track: 'hsk-4', lesson: '20' }), { track: 'hsk-4', lesson: 20, level: undefined });
   assert.equal(parseVocabularyQuery({ track: 'hsk-4', lesson: '21' }).lesson, undefined);
 });
-
-function sourceAudioUrl(url: string | null) {
-  return url?.startsWith("/api/audio/vocabulary?")
-    ? new URL(url, "https://mandario.test").searchParams.get("clip")
-    : url;
-}

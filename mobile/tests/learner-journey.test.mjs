@@ -50,7 +50,10 @@ async function mountPlacement(t, failOnce = false) {
 
 test("Learn opens placement, uses web decisions and starts at the first missed lesson", async t => {
   const paths = [];
-  const library = await screen(t, "(tabs)/learn", async () => {}, {
+  const library = await screen(t, "(tabs)/learn", async path => {
+    assert.equal(path, "/api/learn/progress");
+    return { userId: "learner", progress: {} };
+  }, {
     "expo-router": { useRouter: () => ({ push: target => paths.push(target) }), useLocalSearchParams: () => ({}) },
     "react-native-safe-area-context": { useSafeAreaInsets: () => ({ top: 0 }) },
     "@/features/learn/courseRoutes": courseRoutes, "@/features/learn/CourseTools": { CourseTools: () => null },
