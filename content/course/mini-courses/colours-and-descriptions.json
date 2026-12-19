@@ -1,0 +1,282 @@
+[
+  {
+    "id": "colours-basic",
+    "title": "Name common colours",
+    "guide": [
+      "Use 红 for red, 白 for white and 黑 for black. Add 色 (colour) to name a colour, as in 红色.",
+      "Place the colour before the noun with 的. 红色的包 means a red bag."
+    ],
+    "examples": [
+      [
+        "Red",
+        "红",
+        "hóng"
+      ],
+      [
+        "White",
+        "白",
+        "bái"
+      ],
+      [
+        "Black",
+        "黑",
+        "hēi"
+      ],
+      [
+        "Red (colour name)",
+        "红色",
+        "hóng sè"
+      ],
+      [
+        "A red bag",
+        "红色的包",
+        "hóng sè de bāo"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase describes a red bag?",
+        "options": [
+          "红色的包",
+          "白色的包",
+          "黑色的包"
+        ],
+        "answer": "红色的包",
+        "feedback": "红色 is red."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "红",
+        "options": [
+          "White",
+          "Red",
+          "Black"
+        ],
+        "answer": "Red",
+        "feedback": "红 means red."
+      }
+    ]
+  },
+  {
+    "id": "colours-size",
+    "title": "Describe size and length",
+    "guide": [
+      "大 and 小 describe overall size. 长 and 短 describe length.",
+      "一条短裙 is a short skirt. Say 大一点 to ask for something a little bigger."
+    ],
+    "examples": [
+      [
+        "Big",
+        "大",
+        "dà"
+      ],
+      [
+        "Small",
+        "小",
+        "xiǎo"
+      ],
+      [
+        "Long",
+        "长",
+        "cháng"
+      ],
+      [
+        "Short in length",
+        "短",
+        "duǎn"
+      ],
+      [
+        "A little bigger",
+        "大一点",
+        "dà yì diǎn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which word means short in length?",
+        "options": [
+          "短",
+          "高",
+          "大"
+        ],
+        "answer": "短",
+        "feedback": "短 is the opposite of 长."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "短",
+        "options": [
+          "Long",
+          "Short",
+          "Big"
+        ],
+        "answer": "Short",
+        "feedback": "短 means short."
+      }
+    ]
+  },
+  {
+    "id": "colours-shape",
+    "title": "Identify shapes",
+    "guide": [
+      "Use 圆形 for a circle or a circular shape. 正方形 is a square and 三角形 is a triangle.",
+      "To describe an object, use the shape followed by 的 and the noun, as in 圆形的桌子."
+    ],
+    "examples": [
+      [
+        "Circle or circular shape",
+        "圆形",
+        "yuán xíng"
+      ],
+      [
+        "Square",
+        "正方形",
+        "zhèng fāng xíng"
+      ],
+      [
+        "Triangle",
+        "三角形",
+        "sān jiǎo xíng"
+      ],
+      [
+        "Round table",
+        "圆形的桌子",
+        "yuán xíng de zhuō zi"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which term describes a square?",
+        "options": [
+          "正方形",
+          "圆形",
+          "三角形"
+        ],
+        "answer": "正方形",
+        "feedback": "正方形 means square."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "圆形",
+        "options": [
+          "Square",
+          "Circle",
+          "Triangle"
+        ],
+        "answer": "Circle",
+        "feedback": "圆形 means circle."
+      }
+    ]
+  },
+  {
+    "id": "colours-compare",
+    "title": "Compare two things",
+    "guide": [
+      "Use 比 between the things you compare, followed by the adjective. 这个比那个大 means this one is bigger than that one.",
+      "Use 一样 to express sameness. 这两个一样大 means these two are the same size."
+    ],
+    "examples": [
+      [
+        "Same",
+        "一样",
+        "yí yàng"
+      ],
+      [
+        "More or even more",
+        "更",
+        "gèng"
+      ],
+      [
+        "Tall or high",
+        "高",
+        "gāo"
+      ],
+      [
+        "This one is bigger than that one",
+        "这个比那个大",
+        "zhè ge bǐ nà ge dà"
+      ],
+      [
+        "These two are the same size",
+        "这两个一样大",
+        "zhè liǎng ge yí yàng dà"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence says the two items are the same size?",
+        "options": [
+          "这两个一样大",
+          "这个比那个大",
+          "这个更大"
+        ],
+        "answer": "这两个一样大",
+        "feedback": "一样大 means equally big."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "一样",
+        "options": [
+          "Bigger",
+          "The same",
+          "Taller"
+        ],
+        "answer": "The same",
+        "feedback": "一样 means the same."
+      }
+    ]
+  },
+  {
+    "id": "colours-choose",
+    "title": "Describe the item you want",
+    "guide": [
+      "Combine properties with the noun. 白色的小包 means a small white bag.",
+      "When the item is clear, you can leave the noun out. 我要白色的 means I want the white one."
+    ],
+    "examples": [
+      [
+        "Pretty",
+        "漂亮",
+        "piào liang"
+      ],
+      [
+        "Old or used",
+        "旧",
+        "jiù"
+      ],
+      [
+        "Small white bag",
+        "白色的小包",
+        "bái sè de xiǎo bāo"
+      ],
+      [
+        "I want the white one",
+        "我要白色的",
+        "wǒ yào bái sè de"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase asks for the white one?",
+        "options": [
+          "我要白色的",
+          "我要黑色的",
+          "我要红色的"
+        ],
+        "answer": "我要白色的",
+        "feedback": "白色的 refers to the white item."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "旧",
+        "options": [
+          "Pretty",
+          "Old or used",
+          "New"
+        ],
+        "answer": "Old or used",
+        "feedback": "旧 means old or used."
+      }
+    ]
+  }
+]

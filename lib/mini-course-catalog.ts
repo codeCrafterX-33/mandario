@@ -1,3 +1,4 @@
+import coloursDescriptions from "../content/course/mini-courses/colours-and-descriptions.json";
 import chineseRadicals from "../content/course/mini-courses/chinese-radicals.json";
 import askingForDirections from "../content/course/mini-courses/asking-for-directions.json";
 import familyRelationships from "../content/course/mini-courses/family-and-relationships.json";
@@ -238,7 +239,20 @@ export const chineseRadicalsCourse = {
   chapters: chineseRadicals,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse] as const;
+export const coloursDescriptionsCourse = {
+  id: "colours-and-descriptions",
+  title: "Colours and Descriptions",
+  description: "Describe colour, size and shape, then compare and choose everyday items.",
+  intro: "Find words for the things around you. Describe what they look like and tell someone which one you want.",
+  tip: "Pick two objects you can see. Say their colours and compare their sizes.",
+  review: "Describe something without naming it. Ask a friend to guess which object it is.",
+  audioRoot: "/mini-courses/colours-and-descriptions",
+  pendingEntries: ["colours-basic-04", "colours-basic-05", "colours-size-03", "colours-size-05", "colours-shape-01", "colours-shape-02", "colours-shape-03", "colours-shape-04", "colours-compare-04", "colours-compare-05", "colours-choose-03", "colours-choose-04"],
+  pendingPractice: ["colours-shape"],
+  chapters: coloursDescriptions,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

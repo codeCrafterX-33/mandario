@@ -146,6 +146,19 @@ const reading: Record<string, string[]> = {
     "radical-people|What can a radical usually tell you by itself?|A possible meaning category|The exact pronunciation|The whole definition|A radical can narrow down the meaning. Check the whole character.",
     "radical-speech|Which statement describes the parts of 说?|讠 is a meaning clue|讠 gives the exact pronunciation|兑 is the speech radical|讠 points to language. 兑 is the other component.",
   ],
+  "colours-and-descriptions": [
+    "colours-basic|Which colour is 白色?|White|Black|Red|白 means white.",
+    "colours-basic|How do you say a black bag?|黑色的包|红色的包|白色的包|黑色 describes the colour of 包.",
+    "colours-size|Which request asks for something slightly bigger?|大一点|小一点|短一点|大 means big and 一点 means a little.",
+    "colours-size|Which phrase describes a short skirt?|一条短裙|一条长裙|一条红裙|短 describes length. 红 describes colour.",
+    "colours-shape|Which shape has three sides?|三角形|正方形|圆形|三角形 means triangle.",
+    "colours-shape|Which phrase describes a round table?|圆形的桌子|正方形的桌子|圆形的包|圆形 describes the shape and 桌子 names the object.",
+    "colours-compare|这件比那件大。 Which item is bigger?|This one|That one|Both are the same size|The item before 比 has more of the quality described after the comparison.",
+    "colours-compare|How do you say these two are equally big?|这两个一样大|这个比那个大|我要白色的|一样大 expresses equal size.",
+    "colours-compare|Which phrase means even taller?|更高|一样高|更短|更 means more or even more, and 高 means tall.",
+    "colours-choose|Which phrase means a small white bag?|白色的小包|黑色的小包|白色的大包|白色 gives colour and 小 gives size.",
+    "colours-choose|The bags are already in front of you. What means I want the white one?|我要白色的|我要红色的|我要黑色的|When the item is clear, 白色的 stands for the white item.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -159,6 +172,7 @@ const listening: Record<string, string[]> = {
   "family-and-relationships": ["family-household", "family-siblings", "family-grandparents", "family-introductions"],
   "asking-for-directions": ["directions-places", "directions-location", "directions-distance", "directions-transport"],
   "chinese-radicals": ["radical-people", "radical-water", "radical-heart", "radical-speech"],
+  "colours-and-descriptions": ["colours-basic", "colours-size", "colours-compare", "colours-choose"],
 };
 
 export function miniCourseQuiz(courseId: string) {
