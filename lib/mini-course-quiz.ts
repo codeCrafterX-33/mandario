@@ -237,8 +237,22 @@ const reading: Record<string, string[]> = {
     "picture-actions|Which phrase matches the action happening now?|在写字|在看书|在喝茶|The pen is moving on the page, so 在写字 fits.|writing-characters",
     "picture-actions|How would you describe the activity using just the verb and its object?|写字|看书|喝茶|写字 pairs writing with 字, the characters.|writing-characters",
   ],
+  "think-like-a-native-speaker": [
+    "register-requests|You want to ask someone in a queue where the ticket counter is. Which opener signals a question?|请问|不客气|改天吧|请问 politely introduces the question.",
+    "register-requests|You need a colleague to hold a door while you carry a box. Which phrase asks for help?|可以帮我一下吗？|请等一下|可以说慢一点吗？|可以帮我一下吗？ makes your request for help explicit.",
+    "register-reassure|A neighbour thanks you for holding the door. Which reply acknowledges their thanks?|不客气|对不起|下次吧|不客气 is a conventional reply to 谢谢.",
+    "register-reassure|A guest apologises for arriving a few minutes late. Which reply tells them it’s okay?|没关系|谢谢|请问|没关系 reassures them about the delay.",
+    "register-agree|A colleague asks whether you can send a photo tonight. Which reply reassures them you can do it?|没问题|改天吧|我没听清|没问题 tells them the request is manageable.",
+    "register-agree|A friend asks to borrow your pen. Which reply gives permission?|可以|不用了，谢谢|请再说一遍|可以 here means they may borrow it.",
+    "register-decline|A clerk offers a bag, and you already have one. What fits?|不用了，谢谢|没问题|好的|不用了 declines the offer and 谢谢 acknowledges it.",
+    "register-decline|You can’t meet today and want to leave open the possibility of another day. What could you add after 今天不行?|改天吧|不客气|请等一下|改天吧 suggests meeting on another day without setting a date.",
+    "register-repair|There was a burst of noise just as someone spoke. How do you say you didn’t catch their words?|我没听清|没关系|今天不行|我没听清 tells them you didn’t hear clearly.",
+    "register-repair|You missed a phone number and want the same words again. Which request fits?|请再说一遍|请等一下|可以帮我一下吗？|再说一遍 asks the person to say it again.",
+    "register-repair|You can follow the conversation at a slower pace. What do you ask?|可以说慢一点吗？|今天不行|不用了，谢谢|说慢一点 asks the speaker to slow down a little.",
+  ],
 };
 const listening: Record<string, string[]> = {
+  "think-like-a-native-speaker": ["register-requests", "register-reassure", "register-agree", "register-repair"],
   "chinese-without-translation": ["picture-people", "picture-drinks", "picture-colours", "picture-position"],
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
   "chinese-tones": ["four-tones", "level-rising", "low", "neutral"],

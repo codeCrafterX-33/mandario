@@ -1,0 +1,267 @@
+[
+  {
+    "id": "register-requests",
+    "title": "Start a request",
+    "guide": [
+      "Use 请问 to open a question politely, especially with a stranger. Follow it with what you want to ask.",
+      "不好意思 can get someone’s attention when you’re interrupting. When you need a favour, 可以帮我一下吗？ gives the other person room to say no."
+    ],
+    "examples": [
+      [
+        "Excuse me, may I ask?",
+        "请问",
+        "qǐng wèn"
+      ],
+      [
+        "Excuse me (before interrupting)",
+        "不好意思",
+        "bù hǎo yì si"
+      ],
+      [
+        "Could you help me for a moment?",
+        "可以帮我一下吗？",
+        "kě yǐ bāng wǒ yí xià ma"
+      ],
+      [
+        "Could you wait a moment?",
+        "请等一下",
+        "qǐng děng yí xià"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "You want to ask a stranger where the entrance is. How could you open?",
+        "options": [
+          "可以帮我一下吗？",
+          "请问",
+          "请等一下"
+        ],
+        "answer": "请问",
+        "feedback": "请问 fits this situation."
+      },
+      {
+        "prompt": "Listen. What is the speaker saying?",
+        "clip": "请问",
+        "options": [
+          "Excuse me (before interrupting)",
+          "Excuse me, may I ask?",
+          "Could you help me for a moment?"
+        ],
+        "answer": "Excuse me, may I ask?",
+        "feedback": "The speaker said 请问."
+      }
+    ]
+  },
+  {
+    "id": "register-reassure",
+    "title": "Respond when someone apologises",
+    "guide": [
+      "Use 对不起 when you want to apologise directly. For a small interruption or awkward moment, 不好意思 is another common choice.",
+      "Use 没关系 when you want to tell someone their mistake is okay. Use 不客气 in response to thanks."
+    ],
+    "examples": [
+      [
+        "I’m sorry",
+        "对不起",
+        "duì bu qǐ"
+      ],
+      [
+        "It’s okay",
+        "没关系",
+        "méi guān xi"
+      ],
+      [
+        "You’re welcome",
+        "不客气",
+        "bú kè qi"
+      ],
+      [
+        "Thanks",
+        "谢谢",
+        "xiè xie"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A friend apologises for a small mistake. Which reply reassures them?",
+        "options": [
+          "不客气",
+          "没关系",
+          "谢谢"
+        ],
+        "answer": "没关系",
+        "feedback": "没关系 fits this situation."
+      },
+      {
+        "prompt": "Listen. What is the speaker saying?",
+        "clip": "没关系",
+        "options": [
+          "I’m sorry",
+          "It’s okay",
+          "You’re welcome"
+        ],
+        "answer": "It’s okay",
+        "feedback": "The speaker said 没关系."
+      }
+    ]
+  },
+  {
+    "id": "register-agree",
+    "title": "Accept a plan",
+    "guide": [
+      "When a friend proposes a plan, 行 is a short, casual way to say it works. 好的 is useful when acknowledging an arrangement.",
+      "可以 can accept a suggestion or give permission. 没问题 reassures the other person that you can do what they asked."
+    ],
+    "examples": [
+      [
+        "That works (casual)",
+        "行",
+        "xíng"
+      ],
+      [
+        "Okay, understood",
+        "好的",
+        "hǎo de"
+      ],
+      [
+        "Sure, you can",
+        "可以",
+        "kě yǐ"
+      ],
+      [
+        "No problem",
+        "没问题",
+        "méi wèn tí"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A friend says to meet at six. Which short reply uses the casual word meaning ‘that works’?",
+        "options": [
+          "好的",
+          "行",
+          "没问题"
+        ],
+        "answer": "行",
+        "feedback": "行 fits this situation."
+      },
+      {
+        "prompt": "Listen. What is the speaker saying?",
+        "clip": "行",
+        "options": [
+          "Okay, understood",
+          "That works (casual)",
+          "Sure, you can"
+        ],
+        "answer": "That works (casual)",
+        "feedback": "The speaker said 行."
+      }
+    ]
+  },
+  {
+    "id": "register-decline",
+    "title": "Decline without closing the door",
+    "guide": [
+      "Use 不用了，谢谢 when you’re turning down an offer of help or another serving.",
+      "Use 今天不行 when today doesn’t work. If you mean to suggest another day, you can add 改天吧."
+    ],
+    "examples": [
+      [
+        "No need, thanks",
+        "不用了，谢谢",
+        "bú yòng le xiè xie"
+      ],
+      [
+        "Today doesn’t work",
+        "今天不行",
+        "jīn tiān bù xíng"
+      ],
+      [
+        "Another day, perhaps",
+        "改天吧",
+        "gǎi tiān ba"
+      ],
+      [
+        "Next time, perhaps",
+        "下次吧",
+        "xià cì ba"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A host offers you a second helping and you’ve had enough. Which reply fits?",
+        "options": [
+          "改天吧",
+          "不用了，谢谢",
+          "下次吧"
+        ],
+        "answer": "不用了，谢谢",
+        "feedback": "不用了，谢谢 fits this situation."
+      },
+      {
+        "prompt": "Listen. What is the speaker saying?",
+        "clip": "不用了，谢谢",
+        "options": [
+          "Today doesn’t work",
+          "No need, thanks",
+          "Another day, perhaps"
+        ],
+        "answer": "No need, thanks",
+        "feedback": "The speaker said 不用了，谢谢."
+      }
+    ]
+  },
+  {
+    "id": "register-repair",
+    "title": "Keep a conversation going",
+    "guide": [
+      "An opener such as 对不起 can soften an interruption. Explain what you missed, then ask for one specific change.",
+      "Say 我没听清 when you didn’t catch the words. Ask 请再说一遍 for a repeat or 可以说慢一点吗？ for a slower pace."
+    ],
+    "examples": [
+      [
+        "Sorry (before interrupting)",
+        "对不起",
+        "duì bu qǐ"
+      ],
+      [
+        "I didn’t catch that",
+        "我没听清",
+        "wǒ méi tīng qīng"
+      ],
+      [
+        "Please say it again",
+        "请再说一遍",
+        "qǐng zài shuō yí biàn"
+      ],
+      [
+        "Could you speak a little more slowly?",
+        "可以说慢一点吗？",
+        "kě yǐ shuō màn yì diǎn ma"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "You heard your friend clearly after they repeated it, but want them to slow down for the rest. What do you ask?",
+        "options": [
+          "我没听清",
+          "可以说慢一点吗？",
+          "请再说一遍"
+        ],
+        "answer": "可以说慢一点吗？",
+        "feedback": "可以说慢一点吗？ fits this situation."
+      },
+      {
+        "prompt": "Listen. What is the speaker saying?",
+        "clip": "对不起",
+        "options": [
+          "I didn’t catch that",
+          "Sorry (before interrupting)",
+          "Please say it again"
+        ],
+        "answer": "Sorry (before interrupting)",
+        "feedback": "The speaker said 对不起."
+      }
+    ]
+  }
+]

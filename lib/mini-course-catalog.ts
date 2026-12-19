@@ -1,3 +1,4 @@
+import nativeSpeaker from "../content/course/mini-courses/think-like-a-native-speaker.json";
 import chineseWithoutTranslation from "../content/course/mini-courses/chinese-without-translation.json";
 import manyUsesOfLe from "../content/course/mini-courses/the-many-uses-of-le.json";
 import chineseHomophones from "../content/course/mini-courses/chinese-homophones.json";
@@ -331,7 +332,20 @@ export const chineseWithoutTranslationCourse = {
   chapters: chineseWithoutTranslation,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse] as const;
+export const nativeSpeakerCourse = {
+  id: "think-like-a-native-speaker",
+  title: "Think Like a Native Speaker",
+  description: "Choose conversational Mandarin that fits the person and the situation.",
+  intro: "Practise asking for help, responding to apologies, making plans and keeping a conversation going.",
+  tip: "Picture who you are talking to. Try the same request with a friend and with someone you’ve just met.",
+  review: "Imagine you missed a direction someone gave you. Ask them to repeat it, then thank them.",
+  audioRoot: "/mini-courses/think-like-a-native-speaker",
+  pendingEntries: ["register-requests-02", "register-requests-03", "register-requests-04", "register-agree-02", "register-agree-04", "register-decline-01", "register-decline-02", "register-decline-03", "register-decline-04", "register-repair-02", "register-repair-03", "register-repair-04"],
+  pendingPractice: ["register-decline"],
+  chapters: nativeSpeaker,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse, nativeSpeakerCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 
