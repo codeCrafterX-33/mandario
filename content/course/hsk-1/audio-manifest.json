@@ -235,7 +235,7 @@
   "female:太好了！": "/api/audio/vocabulary?key=course%2Fhsk-1%2F5cefbb4ae11e62d3939ca9ae8797db37327630dd1b3b3e64341baaa20edae1c3.mp3",
   "female:太漂亮了！": "/api/audio/vocabulary?key=course%2Fhsk-1%2F77c4e95bf2fe51fe989d0eddde4b28e3d8ff03e5457f9d3e35d798117955b459.mp3",
   "female:太贵了": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fe29995c5ceddc7084aded176153a6c7d939af8a3476b982df5bc8728e153e0b0.mp3",
-  "female:太贵了！": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318259/mandario/course-audio/hsk-1/hsk1-hd4-f-ddcad48d8448.mp3",
+  "female:太贵了！": "/api/audio/vocabulary?key=course%2Fhsk-1%2F8e5611857ed713ed72037c6cd88fefe3d302857a400c260fd3afff81a5387e65.mp3",
   "female:女儿": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353173/mandario/course-audio/hsk-1/word-gemini-2e25de387ba325d46f73a460.mp3",
   "female:她": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fa81b131505975796a27cd7e3f1dd72bc17ed61eb4a292fc6bdb82c8de5bf3514.mp3",
   "female:她不是老师。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F39faa367beb32b59bcc88ba0725347f0681462bb153f8631e91d46cff0a1e99f.mp3",
