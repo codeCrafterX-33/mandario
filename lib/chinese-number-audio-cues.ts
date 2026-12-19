@@ -3,6 +3,7 @@
 const exampleStarts: Record<string, readonly number[]> = {
   "picture-people": [0.0, 1.368, 2.928, 4.296],
   "register-reassure": [0.0, 1.368, 2.64, 3.984],
+  "register-repair": [0,1.368,2.943,4.728],
   "food-taste": [0.0, 0.936, 2.184, 3.672, 4.92],
   "sentence-question-words": [0.0, 1.32, 2.52, 4.41],
   "family-siblings": [0.0, 1.128, 2.352, 3.36, 4.416],

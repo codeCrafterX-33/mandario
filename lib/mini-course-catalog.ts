@@ -121,7 +121,7 @@ export const sentenceStructureCourse = {
   tip: "Say who is doing the action. Add the time and place before you say what they are doing.",
   review: "Try saying what you did yesterday, where you did it and one question about tomorrow.",
   audioRoot: "/mini-courses/chinese-sentence-structure",
-  pendingEntries: ["sentence-order-03", "sentence-predicates-02", "sentence-predicates-03", "sentence-time-03", "sentence-time-04", "sentence-place-03", "sentence-negatives-04", "sentence-yes-no-04"],
+  pendingEntries: ["sentence-order-03", "sentence-predicates-03", "sentence-time-03", "sentence-time-04", "sentence-place-03", "sentence-negatives-04", "sentence-yes-no-04"],
   chapters: sentenceStructure,
 };
 
@@ -206,7 +206,7 @@ export const survivalChineseCourse = {
   tip: "Read a phrase aloud first. Then practise showing it on your phone as a backup.",
   review: "Rehearse asking a taxi driver to go to your hotel and asking reception to speak more slowly.",
   audioRoot: "/mini-courses/survival-chinese",
-  pendingEntries: ["survival-taxi-03", "survival-hotel-02", "survival-food-03", "survival-clarify-03", "survival-clarify-04", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
+  pendingEntries: ["survival-taxi-03", "survival-hotel-02", "survival-food-03", "survival-clarify-03", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
   chapters: survivalChinese,
 };
 
@@ -255,7 +255,7 @@ export const nativeSpeakerCourse = {
   tip: "Picture who you are talking to. Try the same request with a friend and with someone you’ve just met.",
   review: "Imagine you missed a direction someone gave you. Ask them to repeat it, then thank them.",
   audioRoot: "/mini-courses/think-like-a-native-speaker",
-  pendingEntries: ["register-requests-04", "register-agree-02", "register-decline-04", "register-repair-03"],
+  pendingEntries: ["register-requests-04", "register-agree-02", "register-decline-04"],
 
   chapters: nativeSpeaker,
 };
