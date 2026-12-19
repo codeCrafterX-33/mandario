@@ -4,9 +4,21 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { createToneDrill, tonePairs, toneStorageKey, type ToneDrillView, type ToneRecorder } from "../lib/tone-contrast";
 
+type ReviewedEarlierTake = {
+  sourceManifestCommit: string;
+  retakeManifestCommit: string;
+  pinnedUrl: string;
+  pinnedSha256: string;
+  currentCourseUrl: string;
+  currentSha256: string;
+};
+
+const reviewedEarlier = JSON.parse(readFileSync("tests/fixtures/tone-contrast-source.json", "utf8")) as Record<string, ReviewedEarlierTake>;
+
 test("each minimal pair uses exact readings, senses and isolated clips from its own Mandario lesson", () => {
   const recordings = new Set<string>();
   const characters = new Set<string>();
+  const unclaimedReceipts = new Set(Object.keys(reviewedEarlier));
   assert.equal(tonePairs.length, 4);
   for (const pair of tonePairs) {
     const base = (s: string) => s.normalize("NFD").replace(/[\u0300\u0304]/g, "");
@@ -27,7 +39,26 @@ test("each minimal pair uses exact readings, senses and isolated clips from its 
         entry.hanzi === item.hanzi && entry.pinyin === item.pinyin && entry.meaning === item.meaning
       ), "Wrong lesson / reading / sense for " + item.hanzi);
       const clips = JSON.parse(readFileSync(root + "/audio-manifest.json", "utf8"));
-      assert.equal(item.url, clips["female:" + item.hanzi]);
+      const courseUrl = clips["female:" + item.hanzi];
+      const sourceKey = [item.track, item.lesson, item.hanzi, item.pinyin].join(":");
+      const earlier = reviewedEarlier[sourceKey];
+      if (earlier) {
+        // A separately verified retake is a new recording, not a transport alias.
+        assert.ok(unclaimedReceipts.delete(sourceKey));
+        assert.match(earlier.sourceManifestCommit, /^[a-f0-9]{40}$/);
+        assert.match(earlier.retakeManifestCommit, /^[a-f0-9]{40}$/);
+        assert.notEqual(earlier.sourceManifestCommit, earlier.retakeManifestCommit);
+        assert.match(earlier.pinnedSha256, /^[a-f0-9]{64}$/);
+        assert.match(earlier.currentSha256, /^[a-f0-9]{64}$/);
+        assert.notEqual(earlier.pinnedSha256, earlier.currentSha256);
+        assert.ok(earlier.currentCourseUrl.endsWith(earlier.currentSha256 + ".mp3"));
+        assert.equal(courseUrl, earlier.currentCourseUrl, "Course retake changed; re-check the curated audio receipt");
+        assert.equal(item.url, earlier.pinnedUrl, "Do not replace the exact approved isolated take");
+        assert.notEqual(item.url, courseUrl, "Distinct original and retake URLs are required");
+        assert.ok(isPublishedCourseAudio(courseUrl, item.track));
+      } else {
+        assert.equal(item.url, courseUrl);
+      }
       assert.ok(isPublishedCourseAudio(item.url));
       recordings.add(item.url);
       characters.add(item.hanzi);
@@ -35,6 +66,7 @@ test("each minimal pair uses exact readings, senses and isolated clips from its 
   }
   assert.equal(recordings.size, 8);
   assert.equal(characters.size, 8);
+  assert.equal(unclaimedReceipts.size, 0, "Orphaned curated audio receipt");
 });
 
 const clips = tonePairs.flat();
