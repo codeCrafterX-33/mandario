@@ -55,3 +55,13 @@ The final quiz uses the ready practice clips for airport, taxi, transport and me
 ## Emergency guidance reference
 
 Mainland China emergency numbers were checked against [Shanghai Municipal Government service hotlines](https://english.shanghai.gov.cn/en-EmergencyNumbers/20241210/cbc5280b9f96440a93234bfc5e0c1023.html) and [UK government travel advice](https://www.gov.uk/foreign-travel-advice/china/getting-help). The course covers the language for requesting help and identifies where these numbers apply.
+
+## Verified Gemini batch publication
+
+- `entries/survival-airport-04.mp3` · 行李在哪里 · Gemini batch 182 · `66c004e612d0ee9f65663a8656ca5f23f333f406bdfb2fa9e2667096b8f4a977`
+- `entries/survival-taxi-04.mp3` · 请在这里停车 · Gemini batch 182 · `241c594b57b065fce8939963261158921f2f66b3a1a3b23dc9f66776458d4a78`
+- `entries/survival-hotel-03.mp3` · 我订了房间 · Gemini batch 182 · `f4ae8d5bf16b144810fc92182c032662c2293d08f72d41927fdebb9bf7f6181a`
+- `entries/survival-hotel-04.mp3` · 几点退房 · Gemini batch 185 · `127605c4fa40c21eed203ea7b8ef6f438726278395eb660b4e82c32eb97051d8`
+- `entries/survival-transport-04.mp3` · 我要一张票 · Gemini batch 182 · `b56933e84d9bb3f80d3fc58cbe0532423a68f09b6655f67f185daa4d2bf6354f`
+- `entries/survival-clarify-02.mp3` · 我没听懂 · Gemini batch 183 · `ad126b937aa005fad2c85e14d44a6cdb7c805a23ab30401fa8e124553ed4cf14`
+- `entries/survival-urgent-03.mp3` · 请帮帮我 · Gemini batch 182 · `1948d89bd8e448f923b89551251ec45b9b9c7093649d601976c41be4001be829`

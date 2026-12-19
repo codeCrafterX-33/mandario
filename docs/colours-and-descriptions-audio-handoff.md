@@ -37,3 +37,16 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/colours-choose-02.mp3` to `colours-choose-practice.mp3` for 旧. Ready.
 
 The final quiz uses the ready practice clips for basic colours, size, comparisons and choosing items. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/colours-basic-05.mp3` · 红色的包 · Gemini batch 183 · `f7323a61ce163e1e332f8f74afe900c9098dbf31eb94fa3e3bc2a67cbaa027c4`
+- `entries/colours-size-05.mp3` · 大一点 · Gemini batch 181 · `b574c7a5db2bd1d53c0f029056df642ef62dc64ae13afbcb5e2ae879d5937df1`
+- `entries/colours-shape-01.mp3` · 圆形 · Gemini batch 180 · `3d31b80f80d15b8933b95e575021eb890af5604e398eff2d96bcf09d5b6ec64e`
+- `entries/colours-shape-02.mp3` · 正方形 · Gemini batch 180 · `4e04eb063323e6464f3ae0bac87d172dea4b871e2eb208e21fa26424c76ec499`
+- `entries/colours-shape-03.mp3` · 三角形 · Gemini batch 180 · `205cc398056ae5550c55eabfd681d609a4d692294138ece4568906167213f50a`
+- `entries/colours-shape-04.mp3` · 圆形的桌子 · Gemini batch 181 · `cb2352f83dc08ecf160cbe6a71d4eb36ba70083f0acd0032dd4ce372e339fdfc`
+- `entries/colours-compare-04.mp3` · 这个比那个大 · Gemini batch 181 · `8b820e5d31bea4678332ca702905206de54de589e9d46d1413148297f6cc0c23`
+- `entries/colours-compare-05.mp3` · 这两个一样大 · Gemini batch 180 · `aa97e79aaf9f5138e763bef2576c4691a5dbd7e54e41d420a7fbc45e2f4fcd72`
+- `entries/colours-choose-03.mp3` · 白色的小包 · Gemini batch 180 · `1e1d4d8c5fa70971864b2c2c2f4e22c8f600933f414a2c9e197dda75ba64deb1`
+- `entries/colours-choose-04.mp3` · 我要白色的 · Gemini batch 180 · `73bcb1704e45415927275e6e7a3795b3ffeb15cec1fc02aa179535abecd4b5aa`

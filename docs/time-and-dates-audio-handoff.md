@@ -56,3 +56,10 @@ After review, assemble each sequence in order with pauses, measure entry offsets
 | `entries/weekdays-11.mp3` | 星期五 | xīng qī wǔ | Batch |
 | `entries/weekdays-12.mp3` | 星期六 | xīng qī liù | Batch |
 | `entries/weekdays-13.mp3` | 星期日 | xīng qī rì | Batch |
+
+## Verified Gemini batch publication
+
+- `entries/weekdays-08.mp3` · 星期二 · Gemini batch 179 · `eab91ace8b434858a43e72b80884fbcadc9ba6370f84916665636b1f661559ab`
+- `entries/weekdays-10.mp3` · 星期四 · Gemini batch 179 · `39e4301abafac9e7673e7aca32882b97be5f962a1931545c3e994aae6350962e`
+- `entries/weekdays-12.mp3` · 星期六 · Gemini batch 179 · `507bda89101405d2c8f93461c046bb1c71b78b2fb87bae740dc5cb3ae26e48b2`
+- `entries/weekdays-13.mp3` · 星期日 · Gemini batch 179 · `b1d1458d2207c05062e712fbbbcf3983e6ff4dacf5f504b4ce1e66236a42ba25`

@@ -34,3 +34,12 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/register-repair-01.mp3` to `register-repair-practice.mp3` for 对不起. Ready.
 
 The final quiz uses the ready practice clips for requests, reassurance, agreeing and repairing a conversation. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/register-requests-03.mp3` · 可以帮我一下吗？ · Gemini batch 186 · `eb872f4efd32d56cbb26aecac48e26490736c97237c51ea0c977a50960795cd2`
+- `entries/register-decline-01.mp3` · 不用了，谢谢 · Gemini batch 186 · `f47e9332b4453e2f7d2c90772f0cb3b759efc2f57640e848787d2e08970b0156`
+- `entries/register-decline-02.mp3` · 今天不行 · Gemini batch 186 · `f469a86179b098713cbc47a107ba9eb5977924519c558ba2fc17a8a2d4af75eb`
+- `entries/register-decline-03.mp3` · 改天吧 · Gemini batch 186 · `5832d532b23ac98d4683b006646480cc0581cf35bb46215281358b6a8c415e4f`
+- `entries/register-repair-02.mp3` · 我没听清 · Gemini batch 186 · `643c903988744ae0b27c31b0adac1ab265ed5ab6a9a85820ccb3fa5668ba65b6`
+- `entries/register-repair-04.mp3` · 可以说慢一点吗？ · Gemini batch 186 · `b7cccdbb488ca306bb1df7e1ab40947e5e8301676a574eba1dc9b1dcf1706062`

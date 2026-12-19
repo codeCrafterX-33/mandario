@@ -32,3 +32,8 @@ Reuse the verified Gemini Elementary course recordings listed below. Add the fiv
 The final quiz uses the phone, route, anecdote and interview practice recordings. The interview question and answer reuse the verified female and male takes. After the new lines are verified, assemble chapter playback in display order, record the cue boundaries in `lib/chinese-number-audio-cues.ts` and clear the corresponding pending entry IDs in `lib/mini-course-catalog.ts`.
 
 The chapter progression uses examples of phone calls and short dialogues as reference. [Leaving a message](https://human.libretexts.org/Bookshelves/Languages/Chinese/Elementary_Chinese_I_%28Zhou%29/07%3A_Making_Phone_Calls/7.01%3A_Lesson_6_Dialogue_1-_Leaving_a_message) and [MIT Unit 7](https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/9ac5a3ef1007db50644516dee9a1d249_MITRES_21G_003S11_unit07.pdf).
+
+## Verified Gemini batch publication
+
+- `entries/bootcamp-hours-03.mp3` · 今天下午有会，图书馆五点关门。 · Gemini batch 190 · `a024bbcf8e6abaf5535b499c89d8f90d8c35008ae24be231e2530a2da2552e7b`
+- `entries/bootcamp-story-03.mp3` · 刚开始我找不到教室，后来有个同学带我过去。 · Gemini batch 190 · `58e9feae4a4ce82875ed63037b7c1b195ef5d9dfa9f1e6e7d0b1195d8df6e6ce`

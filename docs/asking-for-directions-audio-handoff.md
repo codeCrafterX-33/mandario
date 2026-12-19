@@ -39,3 +39,15 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/directions-transport-02.mp3` to `directions-transport-practice.mp3` for 出租车. Ready.
 
 The final quiz uses the ready practice clips for places, positions, distance and transport. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/directions-places-04.mp3` · 地铁站在哪里 · Gemini batch 179 · `6638a95bfee832da98a2c7da5e14a07143359133c8c73d91519385034ad84810`
+- `entries/directions-places-05.mp3` · 附近有银行吗 · Gemini batch 179 · `424ebe3c6bb6be1a6df12df526e4bdc73de97b006392a4350039c616b66a0192`
+- `entries/directions-location-05.mp3` · 学校在医院旁边 · Gemini batch 179 · `962bc0fe2eff121ca296456170f96d9445ff46582ec65d32ab2fa43251d30469`
+- `entries/directions-turns-02.mp3` · 一直走 · Gemini batch 179 · `e6da8ef5840b14f0cd6add3ec544049b1e5e948fbb6b42f808bae020533f7d3d`
+- `entries/directions-turns-03.mp3` · 往左拐 · Gemini batch 179 · `3dba05979b0da3a4e1f0240a786a91006c71745acb4c9e70c5509db019130b8f`
+- `entries/directions-turns-04.mp3` · 往右拐 · Gemini batch 179 · `ab5d2632100a4549d3cc9e5a7d7337223ba6259c045cbf46b7ce0107e3752ecc`
+- `entries/directions-distance-04.mp3` · 离这里远吗 · Gemini batch 179 · `1fc53eb463841d87c1e3c2ce4782edc98439925240de3201ee185fac18fbfbd0`
+- `entries/directions-distance-05.mp3` · 要走多久 · Gemini batch 179 · `84b8a061b07b2e5ab4f4474c4e1edacab8ae4ee9926afc41b5568dbeaa5ceb16`
+- `entries/directions-transport-05.mp3` · 怎么去火车站 · Gemini batch 179 · `ccd7382b8159ff68777e1e2205f9fb62517886ad7ec8b4aae915888b36e11198`

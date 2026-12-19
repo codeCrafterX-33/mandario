@@ -41,3 +41,12 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/family-introductions-01.mp3` to `family-introductions-practice.mp3` for 朋友. Ready.
 
 The final quiz uses the ready practice clips for household, siblings, grandparents and introductions. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/family-siblings-05.mp3` · 我有一个姐姐 · Gemini batch 177 · `0cd78ff1ab7b7fb08982ae4769a6c464f30db7185f5e8269bf89ccc1a0734204`
+- `entries/family-grandparents-03.mp3` · 外公 · Gemini batch 177 · `1bee3cf20b0ba1700ffa8ac50da550d8b1e86596ef61e1b5b9eb932ac8952738`
+- `entries/family-grandparents-05.mp3` · 这是我外婆 · Gemini batch 177 · `df467e0ae4d6a728432dc92d79e377997be4960746dc5f5fee34a59a6ee6dce1`
+- `entries/family-introductions-03.mp3` · 这是谁 · Gemini batch 178 · `6e4bc8252d5d7c093e6a50a7ec01ab5372d4adb3ca25e554d0f76a9431dad805`
+- `entries/family-introductions-04.mp3` · 这是我妈妈 · Gemini batch 178 · `84a36fa4405077acd72113fb2dda6107594f1135d56e8aa91363ac11fcb10398`
+- `entries/family-introductions-05.mp3` · 这是我的朋友 · Gemini batch 178 · `6a55928b188eec3b566d69c0647ad1db6d096ea544cd0681e0bfa2e4f7e257eb`

@@ -36,3 +36,10 @@ The sound contrasts chapter sequence is assembled and timed. Standalone homophon
 - Copy `entries/homophones-contrasts-02.mp3` to `homophones-contrasts-practice.mp3` for 马. Ready.
 
 The final quiz uses the ready practice clips for zài, zuò, shū and sound contrasts. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/homophones-zai-03.mp3` · 我在家 · Gemini batch 183 · `4aaccaa2aa04a7d7e74267a031c30c16f803701075f8d31ab3da5725ae726e5c`
+- `entries/homophones-shu-03.mp3` · 看书 · Gemini batch 183 · `dab8a2f91d3680b82b7fba95351a50b5180eda04dc8b57ed2682e3fdc66972b6`
+- `entries/homophones-zhu-03.mp3` · 我住在北京 · Gemini batch 183 · `d520fb6624eda91641dae70fddb0bb802298cd04ef11b8ea7f61c67e8fac0d20`
+- `entries/homophones-zhu-04.mp3` · 祝你生日快乐 · Gemini batch 185 · `1fe8187df381903c810e882d097ffe3bf7114d3f8705ba10431d61b3b12912d9`

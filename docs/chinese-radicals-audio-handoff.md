@@ -49,3 +49,8 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/radical-family-01.mp3` to `radical-family-practice.mp3` for 妈. Ready.
 
 The final quiz uses the ready practice clips for people, water, heart and speech. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/radical-wood-02.mp3` · 林 · Gemini batch 182 · `a19d4aceabda872a8f014b4543410f9e7e03cbbae36596bbac30ae59bf8e2189`
+- `entries/radical-family-03.mp3` · 妹 · Gemini batch 183 · `70fe5d051da6d34d97d4900ce09e8ea62a7dd2ef9099f4c1466a2e9b14ac0063`

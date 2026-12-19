@@ -34,3 +34,7 @@ The final quiz uses the ready practice clips for the four illustrated stories. E
 - [亡羊補牢](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=482)
 
 The course uses original retellings and modern usage examples. The built-in image generator produced a four-panel watercolor-and-ink atlas on warm paper with no text. The prompt pictured a painter adding feet to a snake, a farmer waiting beside a stump, a frog looking up from a well, and a keeper repairing a sheep pen. The four exported illustrations are in `public/images/mandario/mini-courses/chinese-idioms/`.
+
+## Verified Gemini batch publication
+
+- `entries/idiom-frog-01.mp3` · 井底之蛙 · Gemini batch 188 · `3ff0af2d1bb1904bff6dc6d0772bf80ea4a9df9577db5d88f9ee4671a349d874`

@@ -34,3 +34,19 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/particle-le-duration-01.mp3` to `particle-le-duration-practice.mp3` for 住. Ready.
 
 The final quiz uses the ready practice clips for event time, changes of situation, negation and anticipation. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/particle-le-event-03.mp3` · 我买了一本书 · Gemini batch 186 · `cb56a29324579a491a10384f91f0bdd6f6bda077f646dc1d18a98e7962915296`
+- `entries/particle-le-event-04.mp3` · 昨天我看了一部电影 · Gemini batch 183 · `e367beff3621fda23563258585eaba2be5e84864bbb14465c51a9ff4c7249fcd`
+- `entries/particle-le-change-02.mp3` · 下雨了 · Gemini batch 183 · `e6c62efe27720bbf8d6af6cbc2169344f7eceeb618cb4f98ff84bd781ea940fe`
+- `entries/particle-le-change-03.mp3` · 我来晚了 · Gemini batch 183 · `c3ac29a267bce010e8ef3ca6767a4f94d72ed45e2d680ccd919915efb34caf94`
+- `entries/particle-le-negative-02.mp3` · 还没 · Gemini batch 183 · `911c763733ab40aed11c90bd01e28c54dba7145bd81492ce854856281b5e267d`
+- `entries/particle-le-negative-03.mp3` · 我还没吃饭 · Gemini batch 183 · `bca7b2012faf192d54b4c1dd2e8ad613dc7cb89c570f5c12a954ca8d6e42330d`
+- `entries/particle-le-negative-04.mp3` · 我没买书 · Gemini batch 183 · `54e9d425e0040e599f1bf9fc81817c0a3854e0a4aee8bde3d4ac9cdf58f8ca12`
+- `entries/particle-le-soon-02.mp3` · 快下雨了 · Gemini batch 183 · `807a64d8bf8c98322462ec88986733329d838e51907104ec8576ab449aff26b9`
+- `entries/particle-le-soon-03.mp3` · 我快走了 · Gemini batch 183 · `1647153134ccece7a02be40afaf1f9846052a3fe3f047c715d7a883e56471b48`
+- `entries/particle-le-soon-04.mp3` · 我已经到了 · Gemini batch 183 · `3d8c26bccc8a5f2aaa29c87d8ad33791c3b5c70ae6fa662c2667ec3219095517`
+- `entries/particle-le-duration-02.mp3` · 三年 · Gemini batch 183 · `c3ba30d3fc5003e01960e90af9eedcb0e673ade7d38dd3b2eaae060154631bb0`
+- `entries/particle-le-duration-03.mp3` · 我在这里住了三年 · Gemini batch 183 · `26e6fa7dcd9b0b1324ab4136f91f5e3d4871376d4f9964de58703a58ab1847f9`
+- `entries/particle-le-duration-04.mp3` · 我在这里住了三年了 · Gemini batch 183 · `eb24f1a739220b0b76f442f5784e5760940d6d4ab936116afde83ed6ce12330f`

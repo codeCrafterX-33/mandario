@@ -44,3 +44,18 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/sentence-question-words-01.mp3` to `sentence-question-words-practice.mp3` for 什么. Ready.
 
 The final quiz uses the ready practice clips for identity, time, location and question words. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/sentence-order-02.mp3` · 我喝茶 · Gemini batch 174 · `4989c5588b6854bff873d981bb4378ae91518e92972375739044a200855c545c`
+- `entries/sentence-order-04.mp3` · 他看书 · Gemini batch 178 · `5259118285c6069d36bd5d671e8a17b15892a49a7036acdbd12810bc357cbd33`
+- `entries/sentence-predicates-04.mp3` · 他很高 · Gemini batch 190 · `abbe57d3ab543a981891d6b4e0ee2ffef22db2ccc0a72e48b2f134731e00c226`
+- `entries/sentence-time-02.mp3` · 我明天去学校 · Gemini batch 174 · `3e7aaa31a708bbca95028c000aad6c3b924169c4fd9c3c7bb3cc9d95d896f9a4`
+- `entries/sentence-place-02.mp3` · 我在家看书 · Gemini batch 174 · `f811c8b66b11949f693927bdad10c181df680881c32fe13bb7f84a005dacaa5b`
+- `entries/sentence-place-04.mp3` · 他在家学习 · Gemini batch 174 · `ed339e6bf0affecc531f3cce723aaaa3ac3959826b8a7e5d3e01f550b04348c4`
+- `entries/sentence-negatives-02.mp3` · 我不喝茶 · Gemini batch 174 · `c3e67f519081df60544f91030a9a5b219addd4f0508fb6ee8835ae6756ba4876`
+- `entries/sentence-negatives-03.mp3` · 我昨天没喝茶 · Gemini batch 174 · `6d09957b252684fa88d41fa9cffaa1255fe4ae51f7f862a1bf9991a56444be80`
+- `entries/sentence-yes-no-02.mp3` · 你喝茶吗 · Gemini batch 174 · `6c36139ed98fd3e84c6af061cc4f186fff25046d94db22337855008e3bab8db6`
+- `entries/sentence-yes-no-03.mp3` · 你喝不喝茶 · Gemini batch 174 · `9d0b7895542a9c6057f2a72790afb9bf2e2ef43d90faa96a4625acc209346b61`
+- `entries/sentence-question-words-03.mp3` · 你喝什么 · Gemini batch 174 · `6303227d98a01701c91706f63558b31d1bfe10de8c2ab8d42b1811f26dd4e475`
+- `entries/sentence-question-words-04.mp3` · 你在哪里 · Gemini batch 174 · `45b98478250b89414d96885ebc5e375eec487bdfde9de034792789423f64de45`

@@ -34,3 +34,11 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/picture-actions-01.mp3` to `picture-actions-practice.mp3` for 写字. Awaiting Gemini.
 
 The final quiz uses the ready practice clips for people, drinks, objects and position. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/picture-drinks-03.mp3` · 一杯茶 · Gemini batch 186 · `a615987116f5a2cd4165743281f0f0bf54988995835b58a113f4e5a306ba22a9`
+- `entries/picture-drinks-04.mp3` · 一杯咖啡 · Gemini batch 185 · `ddaaef9cf9bd7cb9d2226821d9ef6bb3a0270a34ca840cf058c03c4e12b3246b`
+- `entries/picture-colours-04.mp3` · 红色的自行车 · Gemini batch 185 · `ef9a9fa219045d2e1e6b5bc763ff76e9aaa409f486225a1fe0e9bfe38122d775`
+- `entries/picture-position-02.mp3` · 这个苹果 · Gemini batch 185 · `4fff0be8f7ed18051f864523cdcef5431c1adea0e3b86d10b95b0c72849e19a4`
+- `entries/picture-position-03.mp3` · 那个苹果 · Gemini batch 185 · `25d44f114abf876023830e6665d83d45208cd0c0b6124e79362e237ce457c814`

@@ -45,3 +45,14 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/food-bill-01.mp3` to `food-bill-practice.mp3` for 现金. Ready.
 
 The final quiz uses the ready practice clips for menus, drinks, taste and paying. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/food-order-02.mp3` · 一份饺子 · Gemini batch 179 · `cba1d4b6eb421c8777b5967306fff8fa37c3bd66215ede22d616dbe479a82a16`
+- `entries/food-order-03.mp3` · 一碗面条 · Gemini batch 174 · `14ea4a948b7b256bd8d36f0d57e298fad463e27b731e5f22550525de3d07ff96`
+- `entries/food-order-05.mp3` · 我要一份饺子 · Gemini batch 174 · `59f32c6aab5fed101867bf2b803ab0d2a4b127170a29caa787fccc596c5c6be7`
+- `entries/food-taste-05.mp3` · 请不要放辣椒 · Gemini batch 179 · `284b7c3e94afd7033f1b6da7995f60b4722081eac69f2e51d05852d3d046cb13`
+- `entries/food-ingredients-03.mp3` · 这道菜有鸡蛋吗 · Gemini batch 178 · `16e2873b6748a92a1c5a3023a7bb72b2bba761715ea538ecef3a69a767205483`
+- `entries/food-ingredients-04.mp3` · 我不吃肉 · Gemini batch 174 · `9b9bcb93e3620c18bc3dd43b9baf8bfdca16f939a1066784d1b7ede4df4dc4c3`
+- `entries/food-ingredients-05.mp3` · 请不要放鸡蛋 · Gemini batch 174 · `b81043d47ec3e22495f8a292802fbd9f22f6b9c6144435ae432af5ee71880d1c`
+- `entries/food-bill-03.mp3` · 麻烦买单 · Gemini batch 174 · `7807555fe36f09381f7e34911a5227ff8c9fc43221007d7311f54e1a4eb61f12`

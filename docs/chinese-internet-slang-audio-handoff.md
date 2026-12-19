@@ -40,3 +40,8 @@ The chapter examples are original. The sources cover documented informal usage, 
 - 666 and 2333 in games, livestreams and forum-style comments. [China News Service, 2017](https://www.chinanews.com/sh/2017/10-31/8364269.shtml) and [Southern Network, 2024](https://news.southcn.com/node_64549305f1/082123395a.shtml).
 - 88 as a farewell and 520 as an affectionate message. [Henan Cyberspace Administration, 2021](https://www.hnwx.gov.cn/2021/02-20/49888.html) and [Flexiclasses study guide, 2024](https://flexiclasses.com/wp-content/uploads/2024/05/FC-infographic-Study-kit-2-1.pdf).
 - xswl and yyds as pinyin initialisms. [Xinhua, 2019](https://www.xinhuanet.com/zgjx/2019-05/15/c_138059459.htm), [Xinhua, 2021](https://www.xinhuanet.com/2021-12/07/c_1128137881.htm) and [Xinhua via Gansu Daily, 2025](https://china.gansudaily.com.cn/system/2025/11/05/031272497.shtml).
+
+## Verified Gemini batch publication
+
+- `entries/slang-numbers-02.mp3` · 拜拜 · Gemini batch 185 · `f77910509b09168867bd98742d8727d4d774cbfe7925e895e3c5e72b80faa813`
+- `entries/slang-numbers-03.mp3` · 我爱你 · Gemini batch 185 · `f5995679538c12b0140d5397b1bccfaf282651b6435619be976321d90789a99a`

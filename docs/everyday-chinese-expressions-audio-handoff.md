@@ -38,3 +38,9 @@ Reuse the exact Gemini takes below. Add the remaining entries to the latest main
 - Copy `entries/expressions-react-02.mp3` to `expressions-react-practice.mp3` for 当然. Ready.
 
 The final quiz uses the ready practice clips for greetings, thanks, apologies and reactions. After all entries in a chapter are ready, assemble its recording in display order and add measured cues in lib/chinese-number-audio-cues.ts. Clear the resolved pending entries and practices in lib/mini-course-catalog.ts.
+
+## Verified Gemini batch publication
+
+- `entries/expressions-greet-04.mp3` · 明天见 · Gemini batch 181 · `43e93afb5efea3af7cee3055aae61ef643912799d28166e92597ee6129269305`
+- `entries/expressions-sorry-02.mp3` · 不好意思 · Gemini batch 182 · `9f4d843fcfed1790320e1d51fff80f4ed86e1f97b05a39ebe4d720410b1bdc8f`
+- `entries/expressions-agree-04.mp3` · 没问题 · Gemini batch 182 · `8b9351ff6f32ad640327b4cb6d823af316917bb25f6f4f82f185c7ef3172f394`
