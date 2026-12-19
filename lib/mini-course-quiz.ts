@@ -276,8 +276,22 @@ const reading: Record<string, string[]> = {
     "bootcamp-interview|You just heard the interviewer ask a question. What should you listen for in the next voice?|The guest’s answer and reason|A repeat of the greeting only|A list of unrelated facts|The question gives a topic. The other voice supplies the answer.",
     "bootcamp-interview|You understood the topic but missed one reason at normal speed. What’s a good next pass?|Listen for the reason, then return to normal speed|Try translating every word before replaying|Skip to an unrelated conversation|A narrow replay target helps you isolate the detail you missed.",
   ],
+  "chinese-for-international-students": [
+    "campus-registration|You’ve reached campus but don’t know where to report for registration. What should you ask?|请问，我在哪儿报到？|请问，什么时候开始选课？|校园卡怎么办？|在哪儿报到 asks where to check in on arrival.",
+    "campus-registration|You know where the office is, but need to ask what documents to take. What fits?|我需要带什么材料？|我在哪儿领钥匙？|在哪个教室上课？|材料 refers to the documents or materials you need to bring.",
+    "campus-dorm|The repair request is open, and the heating still isn’t fixed. Which line tells the dorm office that?|宿舍的暖气还没有修好。|我在哪儿领钥匙？|从宿舍到教室走路只要五分钟。|还没有修好 means it still hasn’t been fixed.",
+    "campus-dorm|You described a problem and want someone to inspect it. Which follow-up fits?|可以请人来看一下吗？|请问，我在哪儿报到？|这门课还能选吗？|请人来看一下 asks for someone to come and take a look.",
+    "campus-services|You want to find out how to obtain the card used for campus services. What do you ask?|校园卡怎么办？|图书馆在什么地方？|我在哪儿领钥匙？|校园卡 names the campus card and 怎么办 asks how to arrange it.",
+    "campus-services|In 学校食堂从上午十一点半到下午一点半开门, when does the stated opening period end?|1:30 p.m.|11:30 a.m.|1:30 a.m.|到 marks the end of the time range and 下午 makes it afternoon.",
+    "campus-class|You want to know whether a particular class is still available to select. Which phrase fits?|这门课还能选吗？|在哪个教室上课？|这次作业什么时候交？|还能选 asks whether you can still select it.",
+    "campus-class|You want to know the start date or time for course enrolment. What can you ask?|请问，什么时候开始选课？|请问，我在哪儿报到？|老师，我明天可以请假吗？|开始选课 asks when course selection starts.",
+    "campus-coursework|You need permission to miss class tomorrow. What can you ask your teacher?|老师，我明天可以请假吗？|这门课还能选吗？|这次作业什么时候交？|明天 gives the day and 请假 requests permission to be absent.",
+    "campus-coursework|You missed part of the teacher’s explanation. Which request asks them to explain it again?|您能再讲一遍吗？|我需要带什么材料？|我在哪儿领钥匙？|再讲一遍 means explain it one more time.",
+    "campus-coursework|In 我已经写完作业了, what does 写完 tell you?|The assignment is finished|The assignment was submitted online|The speaker has yet to start writing|完 marks completion of the writing. Submission is a separate action.",
+  ],
 };
 const listening: Record<string, string[]> = {
+  "chinese-for-international-students": ["campus-registration", "campus-dorm", "campus-services", "campus-class"],
   "chinese-listening-bootcamp": ["bootcamp-phone", "bootcamp-route", "bootcamp-story", "bootcamp-interview"],
   "chinese-idioms": ["idiom-snake", "idiom-rabbit", "idiom-frog", "idiom-sheep"],
   "think-like-a-native-speaker": ["register-requests", "register-reassure", "register-agree", "register-repair"],

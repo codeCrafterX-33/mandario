@@ -85,7 +85,7 @@ The chapter counts and build order for these seven proposals are still open.
 | Think Like a Native Speaker | Built with five chapters and a 15-question final quiz. Practise requests, reassurance, agreeing, declining and asking for clarification. [Audio handoff](../think-like-a-native-speaker-audio-handoff.md). |
 | Chinese Idioms (成语) | Built with four illustrated stories, four Gemini listening clues and a 15-question final quiz. [Audio handoff](../chinese-idioms-audio-handoff.md). |
 | Chinese Listening Bootcamp | Built with five chapters, five recorded comprehension checks and a 15-question final quiz. Practise calls, schedules, directions, stories and an interview. [Audio handoff](../chinese-listening-bootcamp-audio-handoff.md). |
-| Chinese for International Students | Use Mandarin in dormitories, around campus, during registration and in class. |
+| Chinese for International Students | Built with five chapters and a 15-question final quiz. Practise registration, dorm requests, campus services, class schedules and coursework. [Audio handoff](../chinese-for-international-students-audio-handoff.md). |
 
 ## Teaching references by course
 

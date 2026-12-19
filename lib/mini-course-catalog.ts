@@ -1,3 +1,4 @@
+import internationalStudents from "../content/course/mini-courses/chinese-for-international-students.json";
 import listeningBootcamp from "../content/course/mini-courses/chinese-listening-bootcamp.json";
 import idioms from "../content/course/mini-courses/chinese-idioms.json";
 import nativeSpeaker from "../content/course/mini-courses/think-like-a-native-speaker.json";
@@ -371,7 +372,19 @@ export const listeningBootcampCourse = {
   chapters: listeningBootcamp,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse, nativeSpeakerCourse, chineseIdiomsCourse, listeningBootcampCourse] as const;
+export const internationalStudentsCourse = {
+  id: "chinese-for-international-students",
+  title: "Chinese for International Students",
+  description: "Use Mandarin to check in, settle into a dorm and manage classes on campus.",
+  intro: "Practise the questions you might ask in your first week at a university, from finding the registration desk to turning in assignments.",
+  tip: "Choose one place you expect to visit on campus. Try asking where it is and when it opens.",
+  review: "Practise asking where to check in, which room your class is in and when your assignment is due.",
+  audioRoot: "/mini-courses/chinese-for-international-students",
+  pendingEntries: ["campus-registration-03", "campus-registration-04", "campus-dorm-02", "campus-dorm-04", "campus-services-04", "campus-class-01", "campus-class-02", "campus-class-04", "campus-coursework-01", "campus-coursework-03", "campus-coursework-04"],
+  chapters: internationalStudents,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse, nativeSpeakerCourse, chineseIdiomsCourse, listeningBootcampCourse, internationalStudentsCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

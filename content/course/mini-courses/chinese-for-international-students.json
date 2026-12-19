@@ -1,0 +1,272 @@
+[
+  {
+    "id": "campus-registration",
+    "title": "Check in on arrival",
+    "guide": [
+      "At the check-in desk, say you’re an international student, then ask where to report for registration. Follow the instructions in your own admission or orientation materials.",
+      "报到 is checking in or reporting in person. 注册 is registration or enrolment. Ask the staff which step they mean if you hear both."
+    ],
+    "examples": [
+      [
+        "I’m an international student.",
+        "我是留学生。",
+        "wǒ shì liú xué shēng"
+      ],
+      [
+        "Passport",
+        "护照",
+        "hù zhào"
+      ],
+      [
+        "Excuse me, where do I check in?",
+        "请问，我在哪儿报到？",
+        "qǐng wèn wǒ zài nǎr bào dào"
+      ],
+      [
+        "What documents do I need to bring?",
+        "我需要带什么材料？",
+        "wǒ xū yào dài shén me cái liào"
+      ],
+      [
+        "Put your passport in your bag, please.",
+        "请把护照放在包里。",
+        "qǐng bǎ hù zhào fàng zài bāo li"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "You’ve arrived and need to find the check-in desk. What do you ask?",
+        "options": [
+          "我是留学生。",
+          "请问，我在哪儿报到？",
+          "我需要带什么材料？"
+        ],
+        "answer": "请问，我在哪儿报到？",
+        "feedback": "在哪儿报到 asks where to report for check-in."
+      },
+      {
+        "prompt": "What does the speaker ask you to put in your bag?",
+        "clip": "请把护照放在包里。",
+        "options": [
+          "Your campus card",
+          "Your passport",
+          "Your class schedule"
+        ],
+        "answer": "Your passport",
+        "feedback": "护照 means passport, and 包里 means inside the bag."
+      }
+    ]
+  },
+  {
+    "id": "campus-dorm",
+    "title": "Find your room and report a problem",
+    "guide": [
+      "Ask where to collect the key, then check that you know your building and room number.",
+      "If a room needs attention, name one problem clearly. You can use 还没有修好 to say something still hasn’t been fixed."
+    ],
+    "examples": [
+      [
+        "Dormitory",
+        "宿舍",
+        "sù shè"
+      ],
+      [
+        "Where do I collect the key?",
+        "我在哪儿领钥匙？",
+        "wǒ zài nǎr lǐng yào shi"
+      ],
+      [
+        "The dorm heating still hasn’t been fixed.",
+        "宿舍的暖气还没有修好。",
+        "sù shè de nuǎn qì hái méi yǒu xiū hǎo"
+      ],
+      [
+        "Could you send someone to take a look?",
+        "可以请人来看一下吗？",
+        "kě yǐ qǐng rén lái kàn yí xià ma"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "You need to pick up your room key. What do you ask?",
+        "options": [
+          "宿舍的暖气还没有修好。",
+          "我在哪儿领钥匙？",
+          "可以请人来看一下吗？"
+        ],
+        "answer": "我在哪儿领钥匙？",
+        "feedback": "领钥匙 means collect the key."
+      },
+      {
+        "prompt": "What still needs repair?",
+        "clip": "宿舍的暖气还没有修好。",
+        "options": [
+          "The door lock",
+          "The heating",
+          "The shower"
+        ],
+        "answer": "The heating",
+        "feedback": "暖气 means heating. 还没有修好 means it still hasn’t been fixed."
+      }
+    ]
+  },
+  {
+    "id": "campus-services",
+    "title": "Get around and use campus services",
+    "guide": [
+      "Use 在什么地方 to ask where a building is. To check walking distance, ask how long it takes from one place to another.",
+      "At a service desk, ask how to get a campus card or when the service opens. The reply may give a location, a time or both."
+    ],
+    "examples": [
+      [
+        "Where is the library?",
+        "图书馆在什么地方？",
+        "tú shū guǎn zài shén me dì fang"
+      ],
+      [
+        "It takes only five minutes to walk from the dorm to the classroom.",
+        "从宿舍到教室走路只要五分钟。",
+        "cóng sù shè dào jiào shì zǒu lù zhǐ yào wǔ fēn zhōng"
+      ],
+      [
+        "The school canteen opens from 11:30 a.m. to 1:30 p.m.",
+        "学校食堂从上午十一点半到下午一点半开门。",
+        "xué xiào shí táng cóng shàng wǔ shí yī diǎn bàn dào xià wǔ yì diǎn bàn kāi mén"
+      ],
+      [
+        "How do I get a campus card?",
+        "校园卡怎么办？",
+        "xiào yuán kǎ zěn me bàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which question asks where the library is?",
+        "options": [
+          "学校食堂从上午十一点半到下午一点半开门。",
+          "图书馆在什么地方？",
+          "校园卡怎么办？"
+        ],
+        "answer": "图书馆在什么地方？",
+        "feedback": "图书馆 is the library and 在什么地方 asks where it is."
+      },
+      {
+        "prompt": "How long does the walk to class take?",
+        "clip": "从宿舍到教室走路只要五分钟。",
+        "options": [
+          "Ten minutes",
+          "Five minutes",
+          "Fifteen minutes"
+        ],
+        "answer": "Five minutes",
+        "feedback": "只要五分钟 means it takes only five minutes."
+      }
+    ]
+  },
+  {
+    "id": "campus-class",
+    "title": "Choose classes and follow the timetable",
+    "guide": [
+      "选课 means choosing courses. Ask whether you can still register for a particular class if you’re unsure.",
+      "Use 上课 for class starting or attending class and 下课 for class ending. Confirm the classroom and both times before the first meeting."
+    ],
+    "examples": [
+      [
+        "Can I still register for this course?",
+        "这门课还能选吗？",
+        "zhè mén kè hái néng xuǎn ma"
+      ],
+      [
+        "Which classroom is the class in?",
+        "在哪个教室上课？",
+        "zài nǎ ge jiào shì shàng kè"
+      ],
+      [
+        "We start class at 8:30 a.m. and finish at 11:15 a.m.",
+        "我们上午八点半上课，十一点一刻下课。",
+        "wǒ men shàng wǔ bā diǎn bàn shàng kè shí yī diǎn yí kè xià kè"
+      ],
+      [
+        "May I ask when course enrolment opens?",
+        "请问，什么时候开始选课？",
+        "qǐng wèn shén me shí hou kāi shǐ xuǎn kè"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "You know the time but need the room. What do you ask?",
+        "options": [
+          "这门课还能选吗？",
+          "在哪个教室上课？",
+          "请问，什么时候开始选课？"
+        ],
+        "answer": "在哪个教室上课？",
+        "feedback": "哪个教室 asks which classroom."
+      },
+      {
+        "prompt": "When does class finish?",
+        "clip": "我们上午八点半上课，十一点一刻下课。",
+        "options": [
+          "8:30 a.m.",
+          "11:15 a.m.",
+          "11:45 a.m."
+        ],
+        "answer": "11:15 a.m.",
+        "feedback": "十一点一刻 is 11:15 and 下课 marks the end of class."
+      }
+    ]
+  },
+  {
+    "id": "campus-coursework",
+    "title": "Ask about assignments and absences",
+    "guide": [
+      "Ask when an assignment is due or where to submit it. 作业 is coursework or homework, and 交作业 means to turn it in.",
+      "To ask permission to miss class, address the teacher politely, give a short reason if appropriate and ask how to catch up. Use 请假 for requesting time off."
+    ],
+    "examples": [
+      [
+        "When is this assignment due?",
+        "这次作业什么时候交？",
+        "zhè cì zuò yè shén me shí hou jiāo"
+      ],
+      [
+        "I’ve already finished the homework.",
+        "我已经写完作业了。",
+        "wǒ yǐ jīng xiě wán zuò yè le"
+      ],
+      [
+        "Teacher, may I ask for leave tomorrow?",
+        "老师，我明天可以请假吗？",
+        "lǎo shī wǒ míng tiān kě yǐ qǐng jià ma"
+      ],
+      [
+        "Could you explain it one more time?",
+        "您能再讲一遍吗？",
+        "nín néng zài jiǎng yí biàn ma"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which question asks for the homework deadline?",
+        "options": [
+          "老师，我明天可以请假吗？",
+          "这次作业什么时候交？",
+          "您能再讲一遍吗？"
+        ],
+        "answer": "这次作业什么时候交？",
+        "feedback": "什么时候交 asks when to turn it in."
+      },
+      {
+        "prompt": "What has the speaker already done?",
+        "clip": "我已经写完作业了。",
+        "options": [
+          "Asked for leave",
+          "Finished the homework",
+          "Explained the homework"
+        ],
+        "answer": "Finished the homework",
+        "feedback": "已经写完 means the work has already been finished."
+      }
+    ]
+  }
+]

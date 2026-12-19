@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { categoryNames, courseMastery, miniCourseCategories, miniCourses, miniCourseShelf } from "../lib/mini-course-catalog";
 
 test("all 22 roadmap titles appear once and every available course is reachable", () => {
@@ -13,7 +13,13 @@ test("all 22 roadmap titles appear once and every available course is reachable"
   });
   assert.equal(names.length, 22);
   assert.equal(new Set(names).size, names.length);
-  for (const course of miniCourses) assert.ok(names.includes(course.title));
+  assert.equal(miniCourses.length, names.length);
+  assert.equal(new Set(miniCourses.map(course => course.id)).size, names.length);
+  assert.deepEqual(new Set(miniCourses.map(course => course.title)), new Set(names));
+  for (const { id } of miniCourses) {
+    assert.ok(existsSync(`app/learn/mini-courses/${id}/page.tsx`), `Missing web route for ${id}`);
+    assert.ok(existsSync(`mobile/app/learn/mini-courses/${id}.tsx`), `Missing app route for ${id}`);
+  }
 });
 
 test("only complete saved chapter sets confer a single account-specific mastery stamp", () => {
