@@ -40,6 +40,7 @@ const exampleStarts: Record<string, readonly number[]> = {
   "meetings": [0,1.344,2.544,3.816,5.088,6.288],
   "containers": [0,0.936,2.591,4.211,5.806],
   "food-order": [0,0.96,2.655,4.61,6.205],
+  "food-bill": [0,1.536,3.072,4.867,6.554042],
   calendar: [0.0, 1.214, 2.38, 3.45, 4.496],
   "family-household": [0.0, 1.574, 2.956, 4.338, 6.328],
   "family-partners": [0.0, 1.358, 2.932, 4.29, 5.576],

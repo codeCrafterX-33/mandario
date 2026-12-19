@@ -92,17 +92,10 @@ export const moneyAndShoppingCourse = {
   audioRoot: "/mini-courses/money-and-shopping",
   pendingEntries: [
     "shop-prices-03",
-    "shop-prices-04",
-    "shop-compare-04",
     "shop-compare-05",
-    "shop-quantities-03",
     "shop-quantities-05",
     "shop-discounts-02",
-    "shop-discounts-03",
     "shop-discounts-04",
-    "shop-discounts-05",
-    "shop-payment-03",
-    "shop-payment-04",
     "shop-payment-05"
   ],
   chapters: moneyAndShopping,
@@ -116,7 +109,7 @@ export const orderingFoodCourse = {
   tip: "Pick a dish and a drink. Say how many servings you want before you practise the whole order.",
   review: "Try ordering a meal, asking about an ingredient and asking for the bill.",
   audioRoot: "/mini-courses/ordering-food",
-  pendingEntries: ["food-menu-05", "food-drinks-05", "food-ingredients-02", "food-bill-04", "food-bill-05"],
+  pendingEntries: ["food-menu-05", "food-drinks-05", "food-ingredients-02"],
   chapters: orderingFood,
 };
 
