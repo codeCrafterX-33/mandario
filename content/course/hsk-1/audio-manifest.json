@@ -933,5 +933,6 @@
   "female:我同学不会写中国菜。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fdb572dcee92aca37841a409a4f9630f07d13393d118eb87bfd7b3189a0b3002f.mp3",
   "female:我同学能说中国菜。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F69ea2db162f4bcf74787c9a3f434973a2fd9f0593280ba26f9e11540c71701e9.mp3",
   "female:我能做中国菜。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fbeb85e74ad220ee08a026580d34e690feb295200a93ae6e66a23f53b4dae3a2e.mp3",
-  "female:我能说中国菜。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fae6698e0323c56367aaea8d6be3c3023d7dc060eb015ca2144fbf1bf777b5dea.mp3"
+  "female:我能说中国菜。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fae6698e0323c56367aaea8d6be3c3023d7dc060eb015ca2144fbf1bf777b5dea.mp3",
+  "female:我同学能做中国菜。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F1c79674a16fe27c3851f7ee043036203e1e1b658239cd3b28d99b70e04dd2d48.mp3"
 }
