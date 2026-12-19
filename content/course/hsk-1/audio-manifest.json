@@ -503,7 +503,7 @@
   "female:电脑在桌子上。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Ffcfe9c28fa043a5df746b9ee9b5e2747492bf62b69d98faca539a1c9eb793060.mp3",
   "female:的": "/api/audio/vocabulary?key=course%2Fhsk-1%2F9f498ff974b7fea9739467b7644eb5b499bbc742a1f48763998460806df0721b.mp3",
   "female:看": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353176/mandario/course-audio/hsk-1/word-gemini-0ef34bc1151ea2d56a7068a4.mp3",
-  "female:看见": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318283/mandario/course-audio/hsk-1/hsk1-hd4-f-e3b3442d431f.mp3",
+  "female:看见": "/api/audio/vocabulary?key=course%2Fhsk-1%2F8ff53eeebfc222a9e3618e58788223b499677ea54228cbefd9dcc1bd00e5cd78.mp3",
   "female:看见 / 听见": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fd8a971b8268625dc974a3da1363c710160d13827d6ecbc2d4109456b781f6c9f.mp3",
   "female:睡觉": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353177/mandario/course-audio/hsk-1/word-gemini-6d4eba52cc31042b099cd7bb.mp3",
   "female:知道": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fd6bfd8ba250262ff536a1a33252c27c1d43083cf1bf31be4d5b203c2f77176b2.mp3",
@@ -545,7 +545,7 @@
   "female:谁": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353169/mandario/course-audio/hsk-1/word-gemini-914586d42ce9b1fed24e0c0e.mp3",
   "female:谢谢": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353167/mandario/course-audio/hsk-1/word-gemini-6d751f68d80ee50477f01f2f.mp3",
   "female:谢谢你！": "/api/audio/vocabulary?key=course%2Fhsk-1%2F63e1aab1db36f7f7cbc07c84457f546e5f10dcd5f8364e9482b2bcc75944ddcb.mp3",
-  "female:谢谢你的帮助！": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318287/mandario/course-audio/hsk-1/hsk1-hd4-f-770244554e08.mp3",
+  "female:谢谢你的帮助！": "/api/audio/vocabulary?key=course%2Fhsk-1%2F147577c3090f87c16a4d28482fa8ba95252fece2009dfdbfceb76488377f042b.mp3",
   "female:谢谢您！再见！": "/api/audio/vocabulary?key=course%2Fhsk-1%2Ffd0dabac7d02f0756898b163c57d4e210eb258c89a23a48fc70ffae3e44a75e0.mp3",
   "female:贵": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353175/mandario/course-audio/hsk-1/word-gemini-f69754aeb1e5151328e8a45d.mp3",
   "female:走": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353180/mandario/course-audio/hsk-1/word-gemini-85f2086153a62d999dac025b.mp3",
@@ -1076,5 +1076,12 @@
   "female:我坐飞机去火车站，十分钟到。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F5c5d7e8c60dbe64778d350269f90d60b75ca24e7794588a5f93e1dfd40cdcaf9.mp3",
   "female:我走路去火车站，两个小时到。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F904d0a57c183873e740a94ef4a7687cb087f35a41a0ed0f66282f3a000307735.mp3",
   "female:我走路去火车站，十分钟到。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fc9df3ac6578253b3672f255191b4fbbaec99756b1301b47c05e37a3319a9de67.mp3",
-  "female:我走路去学校，十分钟到。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F7b63adf7dc42e59dfbabe0626682b62265936f7cd5ec03e9a12ce2703e332234.mp3"
+  "female:我走路去学校，十分钟到。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F7b63adf7dc42e59dfbabe0626682b62265936f7cd5ec03e9a12ce2703e332234.mp3",
+  "female:晚上我正在看电视。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fdc91fb83bd16ceed8b8aa03b9dc727ff24e98cbaced6d942d4d34d6e7b919969.mp3",
+  "female:晚上林安回家看书。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F1cd15f465dc3c97934f60ce90ab756f996186c6119a5a3d2c7347afdfd33bdd4.mp3",
+  "female:晚上林安回家看电视。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F72429b29d77ae1f159d6d5294b1fddcc762db8622c308952d99e94eb115105ac.mp3",
+  "female:晚上林安正在休息。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F4aba850b1be445e5871b7226f5b89764dd52a7f6ebb393c20fe489c36d5103c6.mp3",
+  "female:晚上林安正在看书。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fb9d44aaa358faea31ecc20fdc2f432d6a300d76c831c9f77b4949c49bcc81416.mp3",
+  "female:晚上林安正在看电视。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Ff6482c5883bcca97f45138d972c02d7bf3e52c8c9e4e67feab8c97b386898eea.mp3",
+  "female:上午林安没去学校。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F7f073e8ac7170a7f42340dac3166f3f0475d85eb130904a3982f27acabcf6998.mp3"
 }
