@@ -172,6 +172,19 @@ const reading: Record<string, string[]> = {
     "expressions-agree|Someone asks whether they may sit here. Which reply gives permission?|可以|谢谢|再见|可以 can give permission.",
     "expressions-react|Which phrase expresses surprise and checks if news is true?|真的吗？|太好了|请稍等|真的吗 asks whether what you heard is true.",
   ],
+  "chinese-internet-slang": [
+    "slang-laughter|A friend replies 哈哈哈 to a joke. What are they expressing?|Laughter|A farewell|A request|Repeated 哈 imitates laughter.",
+    "slang-laughter|Which message is an older written laugh?|2333|520|88|2333 is a forum-style laugh.",
+    "slang-praise|A teammate lands a difficult move. What can 666 mean here?|Great play|I love you|Bye-bye|In this gaming context, 666 compliments the move.",
+    "slang-praise|What does 点赞 mean under a social post?|Give a like|Leave the group|Mute the account|点赞 means to give the post a like.",
+    "slang-numbers|A close friend texts 520 in an affectionate note. Which reading fits?|我爱你|再见|厉害|The digits approximate the sound of 我爱你 in this use.",
+    "slang-numbers|How should you interpret 520元 on a receipt?|520 yuan|A declaration of love|A farewell|元 marks a price, so the digits are literal.",
+    "slang-initials|Which abbreviation matches 笑死我了?|xswl|yyds|88|xswl uses the pinyin initials x-s-w-l.",
+    "slang-initials|A fan calls a favourite singer yyds. What does this convey?|Enthusiastic praise|A request to wait|A literal price|yyds abbreviates 永远的神 and praises someone strongly.",
+    "slang-initials|Which phrase expands yyds?|永远的神|笑死我了|我爱你|The initials are y-y-d-s.",
+    "slang-register|Which response is clearest in a formal thank-you?|谢谢您的帮助|666|2333|A direct thank-you states the reason clearly.",
+    "slang-register|What helps tell sincere praise from teasing?|The surrounding conversation|The number of digits alone|The sender’s profile picture alone|Read the message, situation and relationship together.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -187,6 +200,7 @@ const listening: Record<string, string[]> = {
   "chinese-radicals": ["radical-people", "radical-water", "radical-heart", "radical-speech"],
   "colours-and-descriptions": ["colours-basic", "colours-size", "colours-compare", "colours-choose"],
   "everyday-chinese-expressions": ["expressions-greet", "expressions-thanks", "expressions-sorry", "expressions-react"],
+  "chinese-internet-slang": ["slang-laughter", "slang-praise", "slang-numbers", "slang-initials"],
 };
 
 export function miniCourseQuiz(courseId: string) {

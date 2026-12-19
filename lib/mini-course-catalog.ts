@@ -1,3 +1,4 @@
+import internetSlang from "../content/course/mini-courses/chinese-internet-slang.json";
 import everydayExpressions from "../content/course/mini-courses/everyday-chinese-expressions.json";
 import coloursDescriptions from "../content/course/mini-courses/colours-and-descriptions.json";
 import chineseRadicals from "../content/course/mini-courses/chinese-radicals.json";
@@ -265,7 +266,19 @@ export const everydayExpressionsCourse = {
   chapters: everydayExpressions,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse] as const;
+export const internetSlangCourse = {
+  id: "chinese-internet-slang",
+  title: "Chinese Internet Slang",
+  description: "Decode laughter, number slang and pinyin initials in Chinese chats.",
+  intro: "Read short chat reactions and decide when familiar internet shorthand fits the conversation.",
+  tip: "Before you interpret a string of digits as slang, look at what the person was replying to.",
+  review: "Pick one abbreviation and explain its meaning, the tone it conveys and who might recognise it.",
+  audioRoot: "/mini-courses/chinese-internet-slang",
+  pendingEntries: ["slang-laughter-01", "slang-laughter-03", "slang-praise-02", "slang-numbers-02", "slang-numbers-03", "slang-initials-01", "slang-initials-02"],
+  chapters: internetSlang,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

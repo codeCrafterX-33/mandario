@@ -24,7 +24,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 - Check unlock eligibility and score on the server. Save each attempt, best score and passing status in the signed-in learner’s database progress.
 - Show the course stamp on the completion screen and on the course card in Learn and Mini-courses. Celebrate a first pass and respect reduced motion.
 - Verify quiz locking, failed saves, pass and fail, retries, repeat visits and account switches on web and Expo.
-- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The thirteen existing final quizzes reuse 52 recordings and require no additional clips.
+- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The fourteen existing final quizzes reuse 56 recordings and require no additional clips.
 | Final quiz | Reused listening clips |
 | --- | --- |
 | Chinese Numbers | Chapter practice clips for digits, tens, hundreds and thousands |
@@ -40,6 +40,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 | Chinese Radicals | Chapter practice clips for 你、河、忙 and 读 |
 | Colours and Descriptions | Chapter practice clips for 红、短、一样 and 旧 |
 | Everyday Chinese Expressions | Chapter practice clips for 你好、不客气、没关系 and 当然 |
+| Chinese Internet Slang | Chapter practice clips for 笑、厉害、再见 and 明白 |
 
 
 ## First eight courses
@@ -66,7 +67,7 @@ This list tracks the remaining recommendations and completed courses beyond the 
 | Chinese Radicals | 8 | Built with its final quiz. Recognise eight radicals and separate meaning clues from other components. [Audio handoff](../chinese-radicals-audio-handoff.md). |
 | Colours and Descriptions | 5 | Built with its final quiz. Describe and compare objects by colour, size and shape. [Audio handoff](../colours-and-descriptions-audio-handoff.md). |
 | Everyday Chinese Expressions | 6 | Built with its final quiz. Practise greetings, thanks, apologies, requests, agreement and reactions. [Audio handoff](../everyday-chinese-expressions-audio-handoff.md). |
-| Chinese Internet Slang | 5 | Interpret popular online expressions, abbreviations and number slang. |
+| Chinese Internet Slang | 5 | Built with its final quiz. Interpret casual reactions, abbreviations and number slang in context. [Audio handoff](../chinese-internet-slang-audio-handoff.md). |
 | Survival Chinese | 8 | Navigate airports, check into hotels, take taxis and ask for help in emergencies. |
 
 ## More distinctive Mandario courses
@@ -85,7 +86,7 @@ The chapter counts and build order for these seven proposals are still open.
 
 ## Teaching references by course
 
-Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the thirteen built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
+Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the fourteen built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
 
 Local PDFs live in `reference-assets/mini-courses/` and are ignored by Git. Use the linked sources to restore them on another machine.
 

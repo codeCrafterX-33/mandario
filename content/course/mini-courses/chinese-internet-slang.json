@@ -1,0 +1,257 @@
+[
+  {
+    "id": "slang-laughter",
+    "title": "Read laughter in a chat",
+    "guide": [
+      "哈哈哈 is written laughter. Repeating 哈 makes the reaction look longer.",
+      "2333 is an older forum-style way to show laughter. Read the surrounding message to tell delighted laughter from teasing."
+    ],
+    "examples": [
+      [
+        "Hahaha",
+        "哈哈哈",
+        "hā hā hā"
+      ],
+      [
+        "Laugh",
+        "笑",
+        "xiào"
+      ],
+      [
+        "Laughing hard",
+        "笑死我了",
+        "xiào sǐ wǒ le"
+      ],
+      [
+        "A comment",
+        "评论",
+        "píng lùn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What does 2333 usually express in an older forum comment?",
+        "options": [
+          "Laughter",
+          "An apology",
+          "Goodbye"
+        ],
+        "answer": "Laughter",
+        "feedback": "2333 is written laughter. The surrounding conversation helps you read the tone."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "笑",
+        "options": [
+          "Agree",
+          "Laugh",
+          "Leave"
+        ],
+        "answer": "Laugh",
+        "feedback": "笑 means laugh in this example."
+      }
+    ]
+  },
+  {
+    "id": "slang-praise",
+    "title": "Recognise playful praise",
+    "guide": [
+      "666 can praise an impressive move, especially in games and livestream chats. Depending on context, it can also be teasing.",
+      "厉害 can mean impressive when someone has done well. 点赞 means to give a post a like."
+    ],
+    "examples": [
+      [
+        "Impressive",
+        "厉害",
+        "lì hai"
+      ],
+      [
+        "Give a like",
+        "点赞",
+        "diǎn zàn"
+      ],
+      [
+        "Like",
+        "喜欢",
+        "xǐ huan"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A teammate makes a great play and someone types 666. What are they doing?",
+        "options": [
+          "Praising the play",
+          "Asking the time",
+          "Saying goodbye"
+        ],
+        "answer": "Praising the play",
+        "feedback": "Here 666 is praise for the teammate’s skill."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "厉害",
+        "options": [
+          "Ready",
+          "Impressive",
+          "Finished"
+        ],
+        "answer": "Impressive",
+        "feedback": "厉害 means impressive in this example."
+      }
+    ]
+  },
+  {
+    "id": "slang-numbers",
+    "title": "Decode numbers in messages",
+    "guide": [
+      "88 can stand for 拜拜, a casual goodbye. Look for it at the end of an informal conversation.",
+      "520 can stand for 我爱你, especially in an affectionate message. In a price or address, read it as a number."
+    ],
+    "examples": [
+      [
+        "Goodbye",
+        "再见",
+        "zài jiàn"
+      ],
+      [
+        "Bye-bye",
+        "拜拜",
+        "bái bái"
+      ],
+      [
+        "I love you",
+        "我爱你",
+        "wǒ ài nǐ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A friend types 88 at the end of a chat. What does it mean here?",
+        "options": [
+          "Bye-bye",
+          "I love you",
+          "Amazing play"
+        ],
+        "answer": "Bye-bye",
+        "feedback": "88 sounds like the casual farewell 拜拜."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "再见",
+        "options": [
+          "I love you",
+          "Goodbye",
+          "Really?"
+        ],
+        "answer": "Goodbye",
+        "feedback": "再见 means goodbye in this example."
+      }
+    ]
+  },
+  {
+    "id": "slang-initials",
+    "title": "Expand typed initials",
+    "guide": [
+      "xswl comes from the pinyin initials of 笑死我了. Like “I’m dying laughing,” it exaggerates the reaction.",
+      "yyds abbreviates 永远的神. It is enthusiastic praise, similar to calling a favourite performer the greatest. Both are casual internet expressions."
+    ],
+    "examples": [
+      [
+        "I’m dying laughing",
+        "笑死我了",
+        "xiào sǐ wǒ le"
+      ],
+      [
+        "Forever the best (slang praise)",
+        "永远的神",
+        "yǒng yuǎn de shén"
+      ],
+      [
+        "Right",
+        "对",
+        "duì"
+      ],
+      [
+        "I understand",
+        "明白",
+        "míng bai"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which expression does xswl stand for?",
+        "options": [
+          "笑死我了",
+          "永远的神",
+          "我爱你"
+        ],
+        "answer": "笑死我了",
+        "feedback": "The initials x-s-w-l match 笑死我了."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "明白",
+        "options": [
+          "I disagree",
+          "I understand",
+          "I’m leaving"
+        ],
+        "answer": "I understand",
+        "feedback": "明白 means i understand in this example."
+      }
+    ]
+  },
+  {
+    "id": "slang-register",
+    "title": "Choose the right register",
+    "guide": [
+      "Use 谢谢 or a specific compliment when writing to someone you do not know well. Save slang for conversations where people share the reference.",
+      "Check the context before reading private shorthand literally. 666 after praise feels different from the same digits in a receipt."
+    ],
+    "examples": [
+      [
+        "Thank you",
+        "谢谢",
+        "xiè xie"
+      ],
+      [
+        "Agree",
+        "同意",
+        "tóng yì"
+      ],
+      [
+        "Of course",
+        "当然",
+        "dāng rán"
+      ],
+      [
+        "Can or may",
+        "可以",
+        "kě yǐ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which reply suits a first message to a teacher who helped you?",
+        "options": [
+          "谢谢",
+          "666",
+          "xswl"
+        ],
+        "answer": "谢谢",
+        "feedback": "A clear thank-you fits a first message to a teacher."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "谢谢",
+        "options": [
+          "Of course",
+          "Thank you",
+          "Goodbye"
+        ],
+        "answer": "Thank you",
+        "feedback": "谢谢 means thank you in this example."
+      }
+    ]
+  }
+]
