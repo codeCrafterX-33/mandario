@@ -37,3 +37,12 @@ Reuse the verified Gemini Elementary course recordings listed below. Add the ele
 The final quiz reuses the ready practice recordings for registration, dorm, campus services and class. Once the pending entries are ready, assemble chapter sequences in display order, add measured cue boundaries in `lib/chinese-number-audio-cues.ts`, and clear the resolved entry IDs.
 
 The situations use campus registration and orientation guidance from [Peking University](https://isdplus.pku.edu.cn/ORIENTATION/English/UPON_YOUR_ARRIVAL/Registration1.htm) and [Tsinghua University](https://is.tsinghua.edu.cn/GettingStarted/Registratiorientation.htm). Procedures vary by institution. [MIT Unit 3](https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/7413ef603a88dea457928c1f6f8230bc_MITRES_21G_003S11_unit03.pdf#page=33) provides a classroom dialogue reference.
+
+## Verified Gemini batch publication
+
+- `entries/campus-registration-04.mp3` · 我需要带什么材料？ · Gemini batch 191 · `0bd962a448e7f49f3dd54d799ef5793859d392975bf0d4a4221a12c90a8119c4`
+- `entries/campus-dorm-04.mp3` · 可以请人来看一下吗？ · Gemini batch 191 · `e566637e03a3a32ddad08d75e2fae4f91e7932b7a629fdd34b09d85e95a3258f`
+- `entries/campus-class-02.mp3` · 在哪个教室上课？ · Gemini batch 191 · `1830f2267a283e8bba6a1ea90e15f28e7a33b212786bb174c6bfe5bf18aabf6b`
+- `entries/campus-class-04.mp3` · 请问，什么时候开始选课？ · Gemini batch 191 · `7ba7199a23079bcf8e049ef2080ce77448ee3e6fb294fea658e684dda0762d73`
+- `entries/campus-coursework-03.mp3` · 老师，我明天可以请假吗？ · Gemini batch 191 · `b8ccb797b3ba9f1e93194c6fdbfea195af4d23c8fcf00d9d2e941b29622b6b5d`
+- `entries/campus-coursework-04.mp3` · 您能再讲一遍吗？ · Gemini batch 191 · `e3a1fdcd36acb3107dfcdb10faa1890897c4d141eee243833d453ccdc53a214d`

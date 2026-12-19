@@ -287,7 +287,7 @@ export const listeningBootcampCourse = {
   tip: "Before pressing play, decide what you’re listening for. Try catching who, when or why before opening the transcript.",
   review: "Replay the longest passage at normal speed and give a one-sentence summary before checking the transcript.",
   audioRoot: "/mini-courses/chinese-listening-bootcamp",
-  pendingEntries: ["bootcamp-phone-04", "bootcamp-route-03", "bootcamp-interview-03"],
+  pendingEntries: ["bootcamp-route-03", "bootcamp-interview-03"],
   chapters: listeningBootcamp,
 };
 
@@ -299,7 +299,7 @@ export const internationalStudentsCourse = {
   tip: "Choose one place you expect to visit on campus. Try asking where it is and when it opens.",
   review: "Practise asking where to check in, which room your class is in and when your assignment is due.",
   audioRoot: "/mini-courses/chinese-for-international-students",
-  pendingEntries: ["campus-registration-03", "campus-registration-04", "campus-dorm-02", "campus-dorm-04", "campus-services-04", "campus-class-01", "campus-class-02", "campus-class-04", "campus-coursework-01", "campus-coursework-03", "campus-coursework-04"],
+  pendingEntries: ["campus-registration-03", "campus-dorm-02", "campus-services-04", "campus-class-01", "campus-coursework-01"],
   chapters: internationalStudents,
 };
 

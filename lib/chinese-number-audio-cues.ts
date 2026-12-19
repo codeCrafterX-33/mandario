@@ -28,6 +28,7 @@ const exampleStarts: Record<string, readonly number[]> = {
   "bootcamp-story": [0.0, 8.355, 13.7],
   "neutral": [0.0, 1.272, 2.544, 3.768, 5.136],
   "survival-transport": [0.0, 1.296, 3.024, 4.08, 6.11],
+  "bootcamp-phone": [0.0, 4.375, 7.6, 10.245],
   calendar: [0.0, 1.214, 2.38, 3.45, 4.496],
   "family-household": [0.0, 1.574, 2.956, 4.338, 6.328],
   "family-partners": [0.0, 1.358, 2.932, 4.29, 5.576],

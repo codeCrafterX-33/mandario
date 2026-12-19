@@ -37,3 +37,7 @@ The chapter progression uses examples of phone calls and short dialogues as refe
 
 - `entries/bootcamp-hours-03.mp3` · 今天下午有会，图书馆五点关门。 · Gemini batch 190 · `a024bbcf8e6abaf5535b499c89d8f90d8c35008ae24be231e2530a2da2552e7b`
 - `entries/bootcamp-story-03.mp3` · 刚开始我找不到教室，后来有个同学带我过去。 · Gemini batch 190 · `58e9feae4a4ce82875ed63037b7c1b195ef5d9dfa9f1e6e7d0b1195d8df6e6ce`
+
+## Verified Gemini batch publication
+
+- `entries/bootcamp-phone-04.mp3` · 我现在在上课，下课以后你再给我打电话吧。 · Gemini batch 191 · `ac6673fb6f147f9ecac2be0864259dbd643af3224148e72d8facba826aa46398`
