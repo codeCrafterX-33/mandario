@@ -11,14 +11,14 @@ test("the practice speaker chooses the exact written reading", () => {
   assert.equal(practiceRecording({hanzi:"长",pinyin:"cháng / zhǎng"}), undefined);
 });
 
-test("only a matching complete authored word can supply contextual audio", () => {
+test("the isolated reading takes priority over contextual audio", () => {
   const drill = {word:"中国",prompts:[{id:"中",pinyin:"zhōng"},{id:"国",pinyin:"guó"}]};
   assert.deepEqual(practiceRecording({hanzi:"中",pinyin:"zhōng"},drill), {
-    url:characterRecording("中国","zhōngguó"), text:"中国", pinyin:"zhōng guó", word:true,
+    url:characterRecording("中","zhōng"), text:"中", pinyin:"zhōng", word:false,
   });
   assert.equal(practiceRecording({hanzi:"中",pinyin:"zhòng"},drill),undefined);
-  assert.equal(practiceRecording({hanzi:"中",pinyin:"zhōng"},{...drill,prompts:drill.prompts.slice(0,1)}),undefined);
-  assert.equal(practiceRecording({hanzi:"中",pinyin:"zhōng"},{...drill,prompts:[...drill.prompts].reverse()}),undefined);
+  assert.deepEqual(practiceRecording({hanzi:"中",pinyin:"zhōng"},{...drill,prompts:drill.prompts.slice(0,1)}),practiceRecording({hanzi:"中",pinyin:"zhōng"}));
+  assert.deepEqual(practiceRecording({hanzi:"中",pinyin:"zhōng"},{...drill,prompts:[...drill.prompts].reverse()}),practiceRecording({hanzi:"中",pinyin:"zhōng"}));
 });
 
 test("display only a real catalogue radical, never a stroke or component guessed from the glyph", () => {

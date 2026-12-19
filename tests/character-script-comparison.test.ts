@@ -1,3 +1,4 @@
+import { characterRecording } from "../lib/character-audio";
 import { vocabularyPlaybackUrl } from "../lib/r2-vocabulary";
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -54,7 +55,7 @@ test("all comparisons use exact independent guides and exact whole-word recordin
     for (const example of c.examples) {
       assert.ok(example.simplified.includes(glyph));
       if (c.forms.length) assert.ok(example.traditional.includes(c.forms[1].hanzi));
-      if (example.audio) assert.ok(recordings.some(map => vocabularyPlaybackUrl(map["female:" + example.simplified] ?? "") === example.audio), example.simplified);
+      if (example.audio) assert.ok(characterRecording(example.simplified, example.pinyin) === example.audio || recordings.some(map => vocabularyPlaybackUrl(map["female:" + example.simplified] ?? "") === example.audio), example.simplified);
     }
   }
 });

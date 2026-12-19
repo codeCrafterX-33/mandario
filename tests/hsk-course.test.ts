@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -207,7 +208,7 @@ test("Every HSK 1 lesson audio clip resolves to a non-empty generated MP3 file",
       assert.ok(url, `Missing HSK 1 audio for ${role}:${text}`);
       const filename = path.basename(url);
       const fullPath = path.join(ROOT, "public", "audio", "hsk-1", filename);
-      if (url.startsWith("https://res.cloudinary.com/")) {
+      if (isPublishedCourseAudio(url)) {
         assert.ok(url.endsWith(".mp3"), `Expected MP3 URL for ${role}:${text}, got ${url}`);
         if (fs.existsSync(fullPath)) {
           assert.ok(fs.statSync(fullPath).size > 200, `Empty MP3 file ${fullPath}`);
@@ -304,14 +305,14 @@ test('HSK 2 lessons have complete original activities, valid builders, and cumul
   }
 });
 
-test('Every HSK 2 playback clip is published to its own Cloudinary namespace', async () => {
+test('Every HSK 2 playback clip is published to its own course namespace', async () => {
   const { collectTrackClips } = await import('../scripts/generate-hsk-course-audio.mjs');
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/course/hsk-2/audio-manifest.json'), 'utf8'));
   const clips: {role: 'female' | 'male'; text: string}[] = collectTrackClips('hsk-2');
   assert.ok(clips.length > 150);
   for (const {role, text} of clips) {
     const url = manifest[`${role}:${text}`];
-    assert.match(url ?? '', /^https:\/\/res\.cloudinary\.com\/[^/]+\/video\/upload\/.*mandario\/course-audio\/hsk-2\/(?:hsk2-.*|word-gemini-[a-f0-9]{24})\.mp3$/);
+    assert.ok(isPublishedCourseAudio(url, 'hsk-2'), `Unexpected HSK 2 audio for ${role}:${text}: ${url}`);
     assert.equal(resolveCourseAudioUrl(text, role, 'hsk-2'), url);
   }
 });

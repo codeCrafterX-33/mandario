@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
@@ -27,7 +28,7 @@ test("each minimal pair uses exact readings, senses and isolated clips from its 
       ), "Wrong lesson / reading / sense for " + item.hanzi);
       const clips = JSON.parse(readFileSync(root + "/audio-manifest.json", "utf8"));
       assert.equal(item.url, clips["female:" + item.hanzi]);
-      assert.match(item.url, /^https:\/\/res\.cloudinary\.com\/\w+\/video\/upload\/v\d+\/mandario\/course-audio\/(?:hsk-[1-6]\/)?[\w-]+\.mp3$/);
+      assert.ok(isPublishedCourseAudio(item.url));
       recordings.add(item.url);
       characters.add(item.hanzi);
     }

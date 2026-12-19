@@ -33,7 +33,7 @@ export const tonePairs: readonly (readonly [Take, Take])[] = [
   ],
   [
     { tone: 1, hanzi: "帮", pinyin: "bāng", meaning: "to help", track: "elementary-1", lesson: 22,
-      url: cdn + "v1797353287/mandario/course-audio/word-gemini-4b353151416740ecea0587e8.mp3" },
+      url: "/api/audio/vocabulary?key=course%2Felementary-1%2F4b353151416740ecea0587e88734a9a2dbcb03e438d50d4184bd2533b1753970.mp3" },
     { tone: 4, hanzi: "棒", pinyin: "bàng", meaning: "great; awesome; terrific", track: "hsk-4", lesson: 5,
       url: cdn + "v1797353225/mandario/course-audio/hsk-4/word-gemini-413fb582361ec2e71cf60e99.mp3" },
   ],

@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { hsk1Lessons } from "../lib/chinese-course";
@@ -8,7 +9,7 @@ import {
   parseVocabularyQuery,
 } from "../lib/course-vocabulary";
 
-test("buildCourseVocabularyEntries covers all 12 HSK 1 lessons in ascending order with Cloudinary audio", () => {
+test("buildCourseVocabularyEntries covers all 12 HSK 1 lessons in ascending order with published audio", () => {
   const entries = buildCourseVocabularyEntries("hsk-1");
   assert.ok(entries.length >= 160, `Expected >= 160 HSK 1 vocab items, got ${entries.length}`);
 
@@ -22,8 +23,8 @@ test("buildCourseVocabularyEntries covers all 12 HSK 1 lessons in ascending orde
     assert.equal(entry.trackId, "hsk-1");
     assert.equal(entry.hskLevel, 1);
     assert.ok(
-      sourceAudioUrl(entry.audioUrl)?.startsWith("https://res.cloudinary.com/") && sourceAudioUrl(entry.audioUrl)?.endsWith(".mp3"),
-      `Expected Cloudinary MP3 URL for ${entry.hanzi}, got ${entry.audioUrl}`,
+      isPublishedCourseAudio(entry.audioUrl),
+      `Expected published MP3 URL for ${entry.hanzi}, got ${entry.audioUrl}`,
     );
   }
 });
@@ -80,7 +81,7 @@ test('HSK 2 decks use level 2, taught lessons only, stable IDs, and published au
   const entries = buildCourseVocabularyEntries('hsk-2');
   assert.deepEqual(getCourseLessonDecks('hsk-2').map(d => d.number), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
   assert.ok(entries.length >= 60);
-  assert.ok(entries.every(e => e.hskLevel === 2 && e.trackId === 'hsk-2' && e.id.startsWith('course:hsk-2:') && sourceAudioUrl(e.audioUrl)?.includes('/hsk-2/')));
+  assert.ok(entries.every(e => e.hskLevel === 2 && e.trackId === 'hsk-2' && e.id.startsWith('course:hsk-2:') && isPublishedCourseAudio(e.audioUrl, 'hsk-2')));
   const deck = filterVocabularyEntries(buildCourseVocabularyEntries(), {selectedLevel: 'all', selectedTrack: 'hsk-2', selectedLesson: 2, query: ''});
   assert.deepEqual(deck.map(e => e.hanzi), entries.filter(e => e.lessonNumber === 2).map(e => e.hanzi));
   assert.deepEqual(parseVocabularyQuery({track: 'hsk-2', lesson: '4'}), {track: 'hsk-2', lesson: 4, level: undefined});
@@ -102,9 +103,3 @@ test("vocabulary search accepts pinyin with or without tone marks", () => {
     }
   }
 });
-
-function sourceAudioUrl(url: string | null) {
-  return url?.startsWith("/api/audio/vocabulary?")
-    ? new URL(url, "https://mandario.test").searchParams.get("clip")
-    : url;
-}

@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
@@ -217,14 +218,12 @@ test('tone detection, pinyin typing recall, dialogue word segmentation, and save
   const helloAudio = resolveCourseAudioUrl('你好', 'female');
   assert.ok(
     helloAudio &&
-      (helloAudio.startsWith('/audio/course/f-') ||
-        /^https:\/\/res\.cloudinary\.com\/.+\/course-audio\/word-gemini-[a-f0-9]{24}\.mp3$/.test(helloAudio)),
+      (helloAudio.startsWith('/audio/course/f-') || isPublishedCourseAudio(helloAudio)),
   );
   const maleLine = resolveCourseAudioUrl('你好！', 'male');
   assert.ok(
     maleLine &&
-      (maleLine.startsWith('/audio/course/m-') ||
-        /^https:\/\/res\.cloudinary\.com\/.+\/course-audio\/(?:course-hd\d+-)?m-[a-f0-9]+\.mp3$/.test(maleLine)),
+      (maleLine.startsWith('/audio/course/m-') || isPublishedCourseAudio(maleLine)),
   );
   assert.equal(resolveCourseAudioUrl('不存在的测试句子xyz', 'female'), null);
 

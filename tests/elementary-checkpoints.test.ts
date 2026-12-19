@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from "node:assert/strict";
 import { resolve } from "node:path";
 import { test } from "node:test";
@@ -73,7 +74,7 @@ test("all 30 Elementary lessons have distinct checkpoint practice with exact cou
         assert.ok(item.audioText && item.audioUrl);
         assert.ok(source.texts?.some(text => text.lines.some(line => line.chinese === item.audioText)), item.sourceLessonSlug);
         assert.equal(item.audioUrl, audio[`female:${item.audioText}` as keyof typeof audio]);
-        assert.match(item.audioUrl, /^https:\/\/res\.cloudinary\.com\/.*\.mp3$/);
+        assert.ok(isPublishedCourseAudio(item.audioUrl));
         recordings.add(item.audioUrl);
       } else assert.equal(item.audioUrl, null);
     }

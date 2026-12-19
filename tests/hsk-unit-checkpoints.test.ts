@@ -1,3 +1,4 @@
+import { isPublishedCourseAudio } from "./course-audio-assertions";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { QuestionSection } from "../generated/prisma/enums";
@@ -7,7 +8,7 @@ import {
   hskUnitCheckpoints,
 } from "../lib/hsk-unit-checkpoints";
 
-test("HSK 1 Unit 1–3 checkpoints have valid structure, answers, and Cloudinary DragonHD audio", () => {
+test("HSK 1 Unit 1–3 checkpoints have valid structure, answers, and published audio", () => {
   assert.deepEqual(
     hskUnitCheckpoints.filter(cp => cp.hskLevel === 1).map((cp) => cp.slug),
     [
@@ -41,9 +42,8 @@ test("HSK 1 Unit 1–3 checkpoints have valid structure, answers, and Cloudinary
 
       if (q.section === QuestionSection.LISTENING) {
         assert.ok(
-          q.audioUrl?.startsWith("https://res.cloudinary.com/") &&
-            q.audioUrl.endsWith(".mp3"),
-          `Missing Cloudinary MP3 URL for ${cp.slug}: ${q.audioText}`,
+          isPublishedCourseAudio(q.audioUrl),
+          `Missing published MP3 URL for ${cp.slug}: ${q.audioText}`,
         );
       }
     }
@@ -96,7 +96,7 @@ test('HSK 2 checkpoints are complete, cumulative, published, and isolated from H
       for (const char of JSON.stringify(q).match(/[\u4e00-\u9fff]/g) ?? []) assert.ok(taught.has(char), `${cp.slug}: untaught ${char}`);
       if (q.section === QuestionSection.LISTENING) {
         assert.ok(q.audioText);
-        assert.match(q.audioUrl ?? '', /res\.cloudinary\.com\/.*\/course-audio\/hsk-2\//);
+        assert.ok(isPublishedCourseAudio(q.audioUrl, 'hsk-2'));
         assert.equal(q.audioUrl, resolveCourseAudioUrl(q.audioText, 'female', 'hsk-2'));
       } else assert.equal(q.audioUrl, null);
     }
@@ -126,7 +126,7 @@ test('HSK 3 checkpoints are cumulative, use intermediate categories, and preserv
       assert.ok(q.explanation.length>25&&q.pinyin.length>0);
       for(const char of JSON.stringify(q).match(/[\u4e00-\u9fff]/g)??[])assert.ok(taught.has(char),`${cp.slug}: untaught ${char}`);
       if(q.section===QuestionSection.GRAMMAR){assert.ok(q.questionText.includes('___'));assert.ok(q.pinyin.includes('___'),'Pinyin must preserve the cloze gap');}
-      if(q.section===QuestionSection.LISTENING){assert.ok(q.audioText);assert.match(q.audioUrl??'',/res\.cloudinary\.com\/.*\/course-audio\/hsk-3\//);}else assert.equal(q.audioUrl,null);
+      if(q.section===QuestionSection.LISTENING){assert.ok(q.audioText);assert.ok(isPublishedCourseAudio(q.audioUrl, 'hsk-3'));}else assert.equal(q.audioUrl,null);
     }
   }
   assert.equal(getHskUnitCheckpointForLesson('hsk-3',9),null);

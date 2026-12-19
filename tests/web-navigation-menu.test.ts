@@ -41,7 +41,7 @@ test("the signed-in menu exposes the full practice and personal study sections i
   const { dropdown, groups } = await menu("/learn/revision", "student");
   assert.deepEqual([...groups.keys()], ["Learn", "Practice", "Your learning", "Account"]);
   assert.deepEqual(groups.get("Learn"), [
-    ["Home", "/"], ["Learn Chinese", "/learn"], ["Listening Lab", "/learn/hsk/listening"],
+    ["Home", "/"], ["Learn Chinese", "/learn"], ["Mini-courses", "/learn/mini-courses"], ["Listening Lab", "/learn/hsk/listening"],
     ["Character Lab", "/learn/characters"], ["Vocabulary", "/vocabulary"],
   ]);
   assert.deepEqual(groups.get("Practice"), practice);
