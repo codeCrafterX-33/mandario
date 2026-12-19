@@ -1,0 +1,315 @@
+[
+  {
+    "id": "expressions-greet",
+    "title": "Greet and say goodbye",
+    "guide": [
+      "Use 你好 as an everyday greeting. 您好 is more formal or respectful.",
+      "Say 再见 when leaving. If you know you will meet tomorrow, say 明天见."
+    ],
+    "examples": [
+      [
+        "Hello",
+        "你好",
+        "ní hǎo"
+      ],
+      [
+        "Hello (respectful)",
+        "您好",
+        "nín hǎo"
+      ],
+      [
+        "Goodbye",
+        "再见",
+        "zài jiàn"
+      ],
+      [
+        "See you tomorrow",
+        "明天见",
+        "míng tiān jiàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which greeting is more respectful?",
+        "options": [
+          "您好",
+          "再见",
+          "明天见"
+        ],
+        "answer": "您好",
+        "feedback": "您 is the respectful form of you."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "你好",
+        "options": [
+          "Thanks",
+          "Hello",
+          "Goodbye"
+        ],
+        "answer": "Hello",
+        "feedback": "你好 means hello."
+      }
+    ]
+  },
+  {
+    "id": "expressions-thanks",
+    "title": "Thank and acknowledge",
+    "guide": [
+      "Say 谢谢 to thank someone. 不客气 is a common reply.",
+      "太谢谢你了 expresses stronger thanks. Use it when someone has done you a real favour."
+    ],
+    "examples": [
+      [
+        "Thank you",
+        "谢谢",
+        "xiè xie"
+      ],
+      [
+        "You’re welcome",
+        "不客气",
+        "bú kè qi"
+      ],
+      [
+        "Thank you so much",
+        "太谢谢你了",
+        "tài xiè xie nǐ le"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which reply fits after someone thanks you?",
+        "options": [
+          "不客气",
+          "对不起",
+          "请稍等"
+        ],
+        "answer": "不客气",
+        "feedback": "不客气 acknowledges the thanks."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "不客气",
+        "options": [
+          "I’m sorry",
+          "You’re welcome",
+          "Please wait"
+        ],
+        "answer": "You’re welcome",
+        "feedback": "不客气 means you’re welcome."
+      }
+    ]
+  },
+  {
+    "id": "expressions-sorry",
+    "title": "Apologise and reassure",
+    "guide": [
+      "Use 对不起 for an apology. 不好意思 can soften a small apology or interruption.",
+      "Say 没关系 to reassure someone after an apology."
+    ],
+    "examples": [
+      [
+        "I’m sorry",
+        "对不起",
+        "duì bu qǐ"
+      ],
+      [
+        "Excuse me or sorry",
+        "不好意思",
+        "bù hǎo yì si"
+      ],
+      [
+        "It’s okay",
+        "没关系",
+        "méi guān xi"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Someone apologises for a small mistake. Which reply reassures them?",
+        "options": [
+          "没关系",
+          "太谢谢你了",
+          "您好"
+        ],
+        "answer": "没关系",
+        "feedback": "没关系 tells them it is okay."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "没关系",
+        "options": [
+          "See you tomorrow",
+          "It’s okay",
+          "You’re welcome"
+        ],
+        "answer": "It’s okay",
+        "feedback": "没关系 means it’s okay."
+      }
+    ]
+  },
+  {
+    "id": "expressions-request",
+    "title": "Ask politely",
+    "guide": [
+      "Use 请问 to start a question politely. Use 请 before the action you are requesting.",
+      "麻烦你 can soften a request that takes someone’s time. Say 请稍等 if you are asking someone to wait."
+    ],
+    "examples": [
+      [
+        "Excuse me, may I ask",
+        "请问",
+        "qǐng wèn"
+      ],
+      [
+        "Please",
+        "请",
+        "qǐng"
+      ],
+      [
+        "Trouble or bother",
+        "麻烦",
+        "má fan"
+      ],
+      [
+        "Could I trouble you",
+        "麻烦你",
+        "má fan nǐ"
+      ],
+      [
+        "Please wait a moment",
+        "请稍等",
+        "qǐng shāo děng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "How do you ask someone to wait briefly?",
+        "options": [
+          "请稍等",
+          "请问",
+          "没关系"
+        ],
+        "answer": "请稍等",
+        "feedback": "稍等 means wait a moment."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "请问",
+        "options": [
+          "Goodbye",
+          "Excuse me, may I ask",
+          "Thank you"
+        ],
+        "answer": "Excuse me, may I ask",
+        "feedback": "请问 means excuse me, may i ask."
+      }
+    ]
+  },
+  {
+    "id": "expressions-agree",
+    "title": "Agree and accept",
+    "guide": [
+      "好 often accepts a plan. 行 is an informal way to say that something works.",
+      "可以 can give permission or accept a suggestion. 没问题 reassures someone that a request is fine."
+    ],
+    "examples": [
+      [
+        "Okay",
+        "好",
+        "hǎo"
+      ],
+      [
+        "That works",
+        "行",
+        "xíng"
+      ],
+      [
+        "Can or may",
+        "可以",
+        "kě yǐ"
+      ],
+      [
+        "No problem",
+        "没问题",
+        "méi wèn tí"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which reply means no problem?",
+        "options": [
+          "没问题",
+          "不好意思",
+          "再见"
+        ],
+        "answer": "没问题",
+        "feedback": "问题 means problem. 没问题 means there is no problem."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "可以",
+        "options": [
+          "Excuse me",
+          "Can or may",
+          "I’m sorry"
+        ],
+        "answer": "Can or may",
+        "feedback": "可以 means can or may."
+      }
+    ]
+  },
+  {
+    "id": "expressions-react",
+    "title": "React in conversation",
+    "guide": [
+      "Say 对 when confirming that something is right. 当然 expresses stronger agreement.",
+      "Use 真的吗？ to show surprise and ask if something is true. 太好了 expresses delight when you hear good news."
+    ],
+    "examples": [
+      [
+        "Right",
+        "对",
+        "duì"
+      ],
+      [
+        "Of course",
+        "当然",
+        "dāng rán"
+      ],
+      [
+        "Really?",
+        "真的吗",
+        "zhēn de ma"
+      ],
+      [
+        "That’s great",
+        "太好了",
+        "tài hǎo le"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What is a natural reaction to good news?",
+        "options": [
+          "太好了",
+          "请稍等",
+          "对不起"
+        ],
+        "answer": "太好了",
+        "feedback": "太好了 expresses delight."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "当然",
+        "options": [
+          "Really?",
+          "Of course",
+          "That’s great"
+        ],
+        "answer": "Of course",
+        "feedback": "当然 means of course."
+      }
+    ]
+  }
+]

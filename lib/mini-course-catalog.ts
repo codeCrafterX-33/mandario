@@ -1,3 +1,4 @@
+import everydayExpressions from "../content/course/mini-courses/everyday-chinese-expressions.json";
 import coloursDescriptions from "../content/course/mini-courses/colours-and-descriptions.json";
 import chineseRadicals from "../content/course/mini-courses/chinese-radicals.json";
 import askingForDirections from "../content/course/mini-courses/asking-for-directions.json";
@@ -252,7 +253,19 @@ export const coloursDescriptionsCourse = {
   chapters: coloursDescriptions,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse] as const;
+export const everydayExpressionsCourse = {
+  id: "everyday-chinese-expressions",
+  title: "Everyday Chinese Expressions",
+  description: "Greet people, thank them, make polite requests and react naturally in conversation.",
+  intro: "Practise short expressions you can use from the start of a conversation to the goodbye.",
+  tip: "Say each expression as if someone were in front of you. Try saying it to a friend, then to a stranger.",
+  review: "Try a short exchange with a greeting, a polite request and a thank-you.",
+  audioRoot: "/mini-courses/everyday-chinese-expressions",
+  pendingEntries: ["expressions-greet-04", "expressions-thanks-03", "expressions-sorry-02", "expressions-request-04", "expressions-request-05", "expressions-agree-04", "expressions-react-03", "expressions-react-04"],
+  chapters: everydayExpressions,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

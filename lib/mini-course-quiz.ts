@@ -159,6 +159,19 @@ const reading: Record<string, string[]> = {
     "colours-choose|Which phrase means a small white bag?|白色的小包|黑色的小包|白色的大包|白色 gives colour and 小 gives size.",
     "colours-choose|The bags are already in front of you. What means I want the white one?|我要白色的|我要红色的|我要黑色的|When the item is clear, 白色的 stands for the white item.",
   ],
+  "everyday-chinese-expressions": [
+    "expressions-greet|You greet a guest in a formal setting. What fits?|您好|再见|没关系|您好 uses the respectful form 您.",
+    "expressions-greet|You are leaving and will meet tomorrow. What fits?|明天见|你好|当然|明天见 tells them you will see them tomorrow.",
+    "expressions-thanks|A classmate helps carry your books. What fits?|谢谢|对不起|你好|谢谢 expresses gratitude.",
+    "expressions-thanks|A friend thanks you for helping. What fits?|不客气|不好意思|真的吗？|不客气 is a common reply to thanks.",
+    "expressions-sorry|You accidentally step on someone’s foot. What fits?|对不起|太好了|没问题|对不起 apologises for what happened.",
+    "expressions-sorry|Which phrase often softens a small interruption?|不好意思|明天见|当然|不好意思 can introduce a small apology.",
+    "expressions-request|You want to ask a stranger where the station is. How can you start?|请问|再见|没关系|请问 politely introduces your question.",
+    "expressions-request|How do you ask someone to wait briefly?|请稍等|不客气|太谢谢你了|稍等 asks the listener to wait a moment.",
+    "expressions-agree|A friend suggests meeting at three. Which reply accepts the plan?|行|真的吗？|对不起|行 means the proposal works for you.",
+    "expressions-agree|Someone asks whether they may sit here. Which reply gives permission?|可以|谢谢|再见|可以 can give permission.",
+    "expressions-react|Which phrase expresses surprise and checks if news is true?|真的吗？|太好了|请稍等|真的吗 asks whether what you heard is true.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -173,6 +186,7 @@ const listening: Record<string, string[]> = {
   "asking-for-directions": ["directions-places", "directions-location", "directions-distance", "directions-transport"],
   "chinese-radicals": ["radical-people", "radical-water", "radical-heart", "radical-speech"],
   "colours-and-descriptions": ["colours-basic", "colours-size", "colours-compare", "colours-choose"],
+  "everyday-chinese-expressions": ["expressions-greet", "expressions-thanks", "expressions-sorry", "expressions-react"],
 };
 
 export function miniCourseQuiz(courseId: string) {
