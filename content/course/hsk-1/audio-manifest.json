@@ -337,7 +337,7 @@
   "female:我准备好了！": "/api/audio/vocabulary?key=course%2Fhsk-1%2Fc67a5d2c22280773c483bd02196359886ddbfd33b691de623224bb66ca252f99.mp3",
   "female:我去买药。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F7f47d0633429181a3108d14501f614fc3224e51aa2568cc73a49ccae7109885b.mp3",
   "female:我去商店买东西。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F0c61f62d777d64ecb53c29ccb3248c8cd4f84bf47bf693b71cdd061332e40b42.mp3",
-  "female:我去学校。": "https://res.cloudinary.com/dt4lwkxz4/video/upload/v1796318267/mandario/course-audio/hsk-1/hsk1-hd4-f-5851fe544fbb.mp3",
+  "female:我去学校。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F75e33f70860ab0897ba7ac468caccd6a00d04e004181cfc720d3a8ec1e1b8335.mp3",
   "female:我叫林安。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F309b99277c0ef76f268dd06995075566a3baedc0e817a7c6723e09c655e666d3.mp3",
   "female:我同学会做中国菜。": "/api/audio/vocabulary?key=course%2Fhsk-1%2Ffebc1ea7f6a851d4c576a07587befbc5dbf06ce0af8e6546aeec22dbb6dfb408.mp3",
   "female:我听老师说。": "/api/audio/vocabulary?key=course%2Fhsk-1%2F3d4a5c94b44895ed1c5fd7ac05fdf644e4f252613f52d4cce9325eb86ff7db76.mp3",
