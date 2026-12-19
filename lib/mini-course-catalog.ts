@@ -78,7 +78,7 @@ export const measureWordsCourse = {
   review: "Try ordering two drinks and asking for three tickets in Mandarin.",
   audioRoot: "/mini-courses/measure-words",
   pendingEntries: ["classifier-basics-05", "books-and-sheets-03", "clothing-02", "clothing-05", "animals-and-guests-04", "animals-and-guests-05", "point-and-ask-02", "point-and-ask-03", "point-and-ask-04", "point-and-ask-05"],
-  pendingPractice: ["classifier-basics", "clothing"],
+  pendingPractice: ["clothing"],
   chapters: measureWords,
 };
 
