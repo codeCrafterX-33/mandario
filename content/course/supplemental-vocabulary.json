@@ -1872,5 +1872,18 @@
       "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2F32e421dbd03f9ab36f0e78672a2642dbe9c418f0803ea548ef1d3eedf3ab3e2c.mp3",
       "verification": "generated"
     }
+  },
+  {
+    "hskLevel": 5,
+    "hanzi": "病毒",
+    "pinyin": "bìng dú",
+    "english": "an infectious agent that reproduces in living cells; also a harmful program that spreads between computers",
+    "partOfSpeech": "noun",
+    "audio": {
+      "hanzi": "病毒",
+      "pinyin": "bìng dú",
+      "recording": "/api/audio/vocabulary?key=vocabulary%2Fsupplemental%2Fb26290694273d365454e1b141bbea65f3ef2b386468c957f57f3212efc3e3903.mp3",
+      "verification": "generated"
+    }
   }
 ]
