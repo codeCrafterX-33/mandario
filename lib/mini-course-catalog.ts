@@ -39,7 +39,9 @@ export const tonesCourse = {
   intro: "Trace the pitch of each syllable, hear words side by side and practise how tones change in conversation.",
   tip: "Move your finger along each pitch line as you speak. Then look away and try the same sound again.",
   review: "Try saying hello and ordering a cup of tea. Listen for the changes in your voice.",
-  audioRoot: null,
+  audioRoot: "/mini-courses/chinese-tones",
+  pendingEntries: ["four-tones-01", "four-tones-02", "four-tones-04", "level-rising-02", "level-rising-03", "level-rising-04", "level-rising-05", "level-rising-06", "low-01", "low-02", "low-03", "low-04", "falling-01", "falling-02", "falling-03", "falling-04", "falling-05", "falling-06", "neutral-01", "neutral-02", "neutral-03", "neutral-05", "changes-01", "changes-02", "changes-03", "changes-04", "changes-05", "changes-06"],
+  pendingPractice: ["falling", "changes"],
   chapters: chineseTones,
 };
 

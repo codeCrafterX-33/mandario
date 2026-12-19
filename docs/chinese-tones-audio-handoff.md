@@ -62,3 +62,12 @@ Batch `conversations-161/gemini-v1` returned the nine remaining candidates along
 | `entries/changes-06.mp3` | 一份 | yí fèn | Queue for Gemini |
 | `changes-examples.mp3` | 你好。很好。不是。不忙。一杯。一份。 | Keep a short pause between words | Assemble verified entries in order and save start times |
 | `changes-practice.mp3` | 不是 | bú shì | Reuse verified entries/changes-03.mp3 |
+
+## Published chapter practice
+
+- `four-tones-practice.mp3` and `entries/four-tones-03.mp3` reuse the exact Gemini take already in the final quiz. SHA-256 `a8c651e398bbb19c4bec9f90b8b47dce0791dc1929934a12f82e4003be7581e2`.
+- `level-rising-practice.mp3` and `entries/level-rising-01.mp3` reuse the exact Gemini take already in the final quiz. SHA-256 `e7fbef89b45681985dee5950013b4c052d64a382f37a980d697c62237c4cad8a`.
+- `low-practice.mp3` and `entries/low-05.mp3` reuse the exact Gemini take already in the final quiz. SHA-256 `dd790aeda474eea745fd377a9b2e8d116612633cfc1f750ece589d393ba51d43`.
+- `neutral-practice.mp3` and `entries/neutral-04.mp3` reuse the exact Gemini take already in the final quiz. SHA-256 `a48233475f919b384fd4d527c054909142f91066e7f01bbb43bcbbefb3fa58f8`.
+
+The other staged tone cuts still require listening review before release.
