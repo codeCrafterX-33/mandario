@@ -51,3 +51,8 @@ The final quiz uses the ready practice clips for books and sheets, containers, a
 ## Verified Gemini batch publication
 
 - `entries/clothing-01.mp3` · 一件衣服 · reused Gemini recording from `public/mini-courses/money-and-shopping/entries/shop-quantities-04.mp3` · `45ba722c4da74bd1d11428b414d771c32cd76026b04cff8b135d6791f892e7e2`
+
+## Verified Gemini batch publication
+
+- `entries/classifier-basics-03.mp3` · 一个人 · Gemini batch 192 · `d46eff4bc7cc34433c4d140f8c0012895481a69fb3087b5fdc364bc9d13cf77c`
+- `entries/clothing-04.mp3` · 一双鞋 · Gemini batch 192 · `fe0d9ae613577c4e206fa525bb46899b99f2f4aa78c89741e71d5004d9b62897`

@@ -63,3 +63,10 @@ After review, assemble each sequence in order with pauses, measure entry offsets
 - `entries/weekdays-10.mp3` · 星期四 · Gemini batch 179 · `39e4301abafac9e7673e7aca32882b97be5f962a1931545c3e994aae6350962e`
 - `entries/weekdays-12.mp3` · 星期六 · Gemini batch 179 · `507bda89101405d2c8f93461c046bb1c71b78b2fb87bae740dc5cb3ae26e48b2`
 - `entries/weekdays-13.mp3` · 星期日 · Gemini batch 179 · `b1d1458d2207c05062e712fbbbcf3983e6ff4dacf5f504b4ce1e66236a42ba25`
+
+## Verified Gemini batch publication
+
+- `entries/clock-02.mp3` · 几点 · Gemini batch 192 · `e17684e4c10fc69fb8200febae8f153ddadae08c373cc281c2a7a54389ee7823`
+- `entries/weekdays-04.mp3` · 星期一 · Gemini batch 192 · `3019289e9345235d20fdadadd7005d0a797bcc2cfc3552d3cc79b9747b65871c`
+- `entries/weekdays-09.mp3` · 星期三 · Gemini batch 192 · `4ed54ba726c173a31fcf479c9b04febbcb247be1e4db19b8d324d02ffc7c7fdd`
+- `entries/weekdays-11.mp3` · 星期五 · Gemini batch 192 · `d704652352c3371a12863f4713ed105bcff9586a02abb093ad56df38e17f6699`

@@ -99,3 +99,8 @@ The other staged tone cuts still require listening review before release.
 - `entries/level-rising-03.mp3` · 花 · reused Gemini recording from `course/elementary-1/53081726a8d20c7ee363abf7f09d8bb49a739247ee67f49deb719cea290b87dc.mp3` · `53081726a8d20c7ee363abf7f09d8bb49a739247ee67f49deb719cea290b87dc`
 - `entries/changes-03.mp3` · 不是 · reused Gemini recording from `course/elementary-1/a8cbb9aac0c4437dcf5b4ebed7e235d39a4e4d8b5b6f9c749ac670197fb50bfe.mp3` · `a8cbb9aac0c4437dcf5b4ebed7e235d39a4e4d8b5b6f9c749ac670197fb50bfe`
 - `entries/changes-05.mp3` · 一杯 · reused Gemini recording from `course/hsk-1/abd3786b26c612fccde14c33ea90188579c2d09574797d5fba1c370e33aa1d41.mp3` · `abd3786b26c612fccde14c33ea90188579c2d09574797d5fba1c370e33aa1d41`
+
+## Verified Gemini batch publication
+
+- `entries/changes-02.mp3` · 很好 · Gemini batch 192 · `87cfb8fe68f7a48c3cf25271db0936a760db7b20cd01b6b4d1af093aec3000fd`
+- `entries/changes-06.mp3` · 一份 · Gemini batch 192 · `cbb9c1c096dd72cb1c2bdc7f57e4c3753ffac815f1d70fd18b7bf7c1f66ad0d6`
