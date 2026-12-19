@@ -1,0 +1,426 @@
+[
+  {
+    "id": "radical-people",
+    "title": "Spot the person radical",
+    "guide": [
+      "亻 often points to people. Use it as a clue, then check the whole character.",
+      "This is the left-side form of 人 (person). Radicals help organise dictionary entries. A character can also contain other components."
+    ],
+    "examples": [
+      [
+        "You",
+        "你",
+        "nǐ"
+      ],
+      [
+        "He",
+        "他",
+        "tā"
+      ],
+      [
+        "Live or reside",
+        "住",
+        "zhù"
+      ],
+      [
+        "Plural suffix for people",
+        "们",
+        "men"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which radical do you see in 你?",
+        "options": [
+          "亻",
+          "氵",
+          "口"
+        ],
+        "answer": "亻",
+        "feedback": "亻 is the dictionary radical in this character."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "你",
+        "options": [
+          "He",
+          "You",
+          "Live"
+        ],
+        "answer": "You",
+        "feedback": "你 means you."
+      }
+    ]
+  },
+  {
+    "id": "radical-water",
+    "title": "Spot the water radical",
+    "guide": [
+      "氵 often points to water or liquids. Use it as a clue, then check the whole character.",
+      "Its three dots appear at the left. In river and sweat, they provide a clue to the meaning."
+    ],
+    "examples": [
+      [
+        "River",
+        "河",
+        "hé"
+      ],
+      [
+        "Sweat",
+        "汗",
+        "hàn"
+      ],
+      [
+        "Sea",
+        "海",
+        "hǎi"
+      ],
+      [
+        "Wash",
+        "洗",
+        "xǐ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which radical do you see in 河?",
+        "options": [
+          "氵",
+          "亻",
+          "口"
+        ],
+        "answer": "氵",
+        "feedback": "氵 is the dictionary radical in this character."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "河",
+        "options": [
+          "Sea",
+          "River",
+          "Wash"
+        ],
+        "answer": "River",
+        "feedback": "河 means river."
+      }
+    ]
+  },
+  {
+    "id": "radical-mouth",
+    "title": "Spot the mouth radical",
+    "guide": [
+      "口 often points to the mouth, eating or making sounds. Use it as a clue, then check the whole character.",
+      "Look for the small square on the left in these examples. A square shape can have another function in other characters."
+    ],
+    "examples": [
+      [
+        "Eat",
+        "吃",
+        "chī"
+      ],
+      [
+        "Drink",
+        "喝",
+        "hē"
+      ],
+      [
+        "Call or shout",
+        "叫",
+        "jiào"
+      ],
+      [
+        "Sing",
+        "唱",
+        "chàng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which radical do you see in 喝?",
+        "options": [
+          "口",
+          "亻",
+          "氵"
+        ],
+        "answer": "口",
+        "feedback": "口 is the dictionary radical in this character."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "喝",
+        "options": [
+          "Eat",
+          "Drink",
+          "Sing"
+        ],
+        "answer": "Drink",
+        "feedback": "喝 means drink."
+      }
+    ]
+  },
+  {
+    "id": "radical-animals",
+    "title": "Spot the animal radical",
+    "guide": [
+      "犭 often points to animals. Use it as a clue, then check the whole character.",
+      "This left-side form is associated with 犬 (dog). It points to a category, so use the whole character to tell one animal from another."
+    ],
+    "examples": [
+      [
+        "Cat",
+        "猫",
+        "māo"
+      ],
+      [
+        "Dog",
+        "狗",
+        "gǒu"
+      ],
+      [
+        "Fox",
+        "狐",
+        "hú"
+      ],
+      [
+        "Wolf",
+        "狼",
+        "láng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which radical do you see in 狗?",
+        "options": [
+          "犭",
+          "亻",
+          "氵"
+        ],
+        "answer": "犭",
+        "feedback": "犭 is the dictionary radical in this character."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "狗",
+        "options": [
+          "Cat",
+          "Dog",
+          "Fox"
+        ],
+        "answer": "Dog",
+        "feedback": "狗 means dog."
+      }
+    ]
+  },
+  {
+    "id": "radical-heart",
+    "title": "Spot heart forms",
+    "guide": [
+      "忄 often points to feelings or states of mind. Use it as a clue, then check the whole character.",
+      "The heart radical has more than one shape. In these examples it appears at the left or as 心 (heart) at the bottom."
+    ],
+    "examples": [
+      [
+        "Think or miss",
+        "想",
+        "xiǎng"
+      ],
+      [
+        "Busy",
+        "忙",
+        "máng"
+      ],
+      [
+        "Afraid",
+        "怕",
+        "pà"
+      ],
+      [
+        "Feeling or situation",
+        "情",
+        "qíng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which radical do you see in 忙?",
+        "options": [
+          "忄",
+          "亻",
+          "氵"
+        ],
+        "answer": "忄",
+        "feedback": "忄 is the dictionary radical in this character."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "忙",
+        "options": [
+          "Afraid",
+          "Busy",
+          "Think"
+        ],
+        "answer": "Busy",
+        "feedback": "忙 means busy."
+      }
+    ]
+  },
+  {
+    "id": "radical-wood",
+    "title": "Spot the wood radical",
+    "guide": [
+      "木 often points to trees or wood. Use it as a clue, then check the whole character.",
+      "Look for the same tree shape at the left or repeated in the character. Some older connections, such as the one in the character for school, are harder to see today."
+    ],
+    "examples": [
+      [
+        "Tree",
+        "树",
+        "shù"
+      ],
+      [
+        "Woods",
+        "林",
+        "lín"
+      ],
+      [
+        "Dense woods",
+        "森",
+        "sēn"
+      ],
+      [
+        "School",
+        "校",
+        "xiào"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which radical do you see in 树?",
+        "options": [
+          "木",
+          "亻",
+          "氵"
+        ],
+        "answer": "木",
+        "feedback": "木 is the dictionary radical in this character."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "树",
+        "options": [
+          "Woods",
+          "Tree",
+          "School"
+        ],
+        "answer": "Tree",
+        "feedback": "树 means tree."
+      }
+    ]
+  },
+  {
+    "id": "radical-speech",
+    "title": "Spot the speech radical",
+    "guide": [
+      "讠 often points to speaking and language. Use it as a clue, then check the whole character.",
+      "In simplified characters this is the left-side form of 言 (speech). The other component may give a sound clue, though it may not match the modern reading exactly."
+    ],
+    "examples": [
+      [
+        "Speak",
+        "说",
+        "shuō"
+      ],
+      [
+        "Words or speech",
+        "话",
+        "huà"
+      ],
+      [
+        "Read",
+        "读",
+        "dú"
+      ],
+      [
+        "Please or invite",
+        "请",
+        "qǐng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which radical do you see in 读?",
+        "options": [
+          "讠",
+          "亻",
+          "氵"
+        ],
+        "answer": "讠",
+        "feedback": "讠 is the dictionary radical in this character."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "读",
+        "options": [
+          "Speak",
+          "Read",
+          "Invite"
+        ],
+        "answer": "Read",
+        "feedback": "读 means read."
+      }
+    ]
+  },
+  {
+    "id": "radical-family",
+    "title": "Spot the woman radical",
+    "guide": [
+      "女 often points to some words for women and family relationships. Use it as a clue, then check the whole character.",
+      "Find it on the left in these examples. The same radical also appears in characters whose everyday meanings may have no obvious connection to family."
+    ],
+    "examples": [
+      [
+        "Mum",
+        "妈",
+        "mā"
+      ],
+      [
+        "Older sister",
+        "姐",
+        "jiě"
+      ],
+      [
+        "Younger sister",
+        "妹",
+        "mèi"
+      ],
+      [
+        "Surname",
+        "姓",
+        "xìng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which radical do you see in 妈?",
+        "options": [
+          "女",
+          "亻",
+          "氵"
+        ],
+        "answer": "女",
+        "feedback": "女 is the dictionary radical in this character."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "妈",
+        "options": [
+          "Older sister",
+          "Mum",
+          "Surname"
+        ],
+        "answer": "Mum",
+        "feedback": "妈 means mum."
+      }
+    ]
+  }
+]

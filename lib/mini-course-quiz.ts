@@ -133,6 +133,19 @@ const reading: Record<string, string[]> = {
     "directions-transport|Which phrase suggests taking a taxi?|坐出租车|坐地铁|一直走|出租车 means taxi and 坐 can mean take a vehicle.",
     "directions-transport|Which phrase gives the airport as your destination?|到机场|到医院|到银行|机场 means airport, and 到 indicates the destination.",
   ],
+  "chinese-radicals": [
+    "radical-people|Which character has the person radical?|住|河|狗|亻 is at the left of 住.",
+    "radical-water|Which meaning is suggested by 氵 in 海?|Water|Speech|People|The three-dot radical is associated with water.",
+    "radical-mouth|Which pair shares the mouth radical?|吃 and 喝|河 and 海|猫 and 狗|Both 吃 and 喝 have 口 on the left.",
+    "radical-animals|Which character has the same radical as 猫?|狗|忙|你|Both 猫 and 狗 use 犭.",
+    "radical-heart|Where is the heart component in 想?|At the bottom|At the left|At the right|心 is at the bottom of 想.",
+    "radical-heart|Which character uses the left-side heart form?|怕|喊|汗|怕 starts with 忄, the left-side form of the heart radical.",
+    "radical-wood|Which character contains two copies of 木?|林|森|树|林 consists of two 木 shapes. 森 has three.",
+    "radical-speech|The left of 请 is 讠. What category does it suggest?|Language|Water|Animals|讠 is the simplified speech radical.",
+    "radical-family|Which character shares the radical in 妈?|姐|叫|住|女 appears at the left of both characters.",
+    "radical-people|What can a radical usually tell you by itself?|A possible meaning category|The exact pronunciation|The whole definition|A radical can narrow down the meaning. Check the whole character.",
+    "radical-speech|Which statement describes the parts of 说?|讠 is a meaning clue|讠 gives the exact pronunciation|兑 is the speech radical|讠 points to language. 兑 is the other component.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -145,6 +158,7 @@ const listening: Record<string, string[]> = {
   "chinese-sentence-structure": ["sentence-predicates", "sentence-time", "sentence-place", "sentence-question-words"],
   "family-and-relationships": ["family-household", "family-siblings", "family-grandparents", "family-introductions"],
   "asking-for-directions": ["directions-places", "directions-location", "directions-distance", "directions-transport"],
+  "chinese-radicals": ["radical-people", "radical-water", "radical-heart", "radical-speech"],
 };
 
 export function miniCourseQuiz(courseId: string) {

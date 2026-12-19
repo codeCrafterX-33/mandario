@@ -24,7 +24,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 - Check unlock eligibility and score on the server. Save each attempt, best score and passing status in the signed-in learner’s database progress.
 - Show the course stamp on the completion screen and on the course card in Learn and Mini-courses. Celebrate a first pass and respect reduced motion.
 - Verify quiz locking, failed saves, pass and fail, retries, repeat visits and account switches on web and Expo.
-- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The ten existing final quizzes reuse 40 recordings and require no additional clips.
+- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The eleven existing final quizzes reuse 44 recordings and require no additional clips.
 | Final quiz | Reused listening clips |
 | --- | --- |
 | Chinese Numbers | Chapter practice clips for digits, tens, hundreds and thousands |
@@ -37,6 +37,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 | Chinese Sentence Structure | Chapter practice clips for 是、明天、在 and 什么 |
 | Family and Relationships | Chapter practice clips for 爸爸、妹妹、奶奶 and 朋友 |
 | Asking for Directions | Chapter practice clips for 医院、右边、公里 and 出租车 |
+| Chinese Radicals | Chapter practice clips for 你、河、忙 and 读 |
 
 
 ## First eight courses
@@ -60,7 +61,7 @@ This list tracks the remaining recommendations and completed courses beyond the 
 | --- | ---: | --- |
 | Family and Relationships | 5 | Built with its final quiz. Name relatives and introduce people in a photo. [Audio handoff](../family-and-relationships-audio-handoff.md). |
 | Asking for Directions | 5 | Built with its final quiz. Ask about locations, distances and transport. [Audio handoff](../asking-for-directions-audio-handoff.md). |
-| Chinese Radicals | 8 | Recognise characters by identifying familiar radicals and other components. |
+| Chinese Radicals | 8 | Built with its final quiz. Recognise eight radicals and separate meaning clues from other components. [Audio handoff](../chinese-radicals-audio-handoff.md). |
 | Colours and Descriptions | 5 | Describe and compare objects by colour, size and shape. |
 | Everyday Chinese Expressions | 6 | Use natural phrases, reactions and conversational fillers in everyday exchanges. |
 | Chinese Internet Slang | 5 | Interpret popular online expressions, abbreviations and number slang. |
@@ -82,7 +83,7 @@ The chapter counts and build order for these seven proposals are still open.
 
 ## Teaching references by course
 
-Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the ten built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
+Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the eleven built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
 
 Local PDFs live in `reference-assets/mini-courses/` and are ignored by Git. Use the linked sources to restore them on another machine.
 

@@ -1,3 +1,4 @@
+import chineseRadicals from "../content/course/mini-courses/chinese-radicals.json";
 import askingForDirections from "../content/course/mini-courses/asking-for-directions.json";
 import familyRelationships from "../content/course/mini-courses/family-and-relationships.json";
 import sentenceStructure from "../content/course/mini-courses/chinese-sentence-structure.json";
@@ -225,7 +226,19 @@ export const askingForDirectionsCourse = {
   chapters: askingForDirections,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse] as const;
+export const chineseRadicalsCourse = {
+  id: "chinese-radicals",
+  title: "Chinese Radicals",
+  description: "Recognise eight common radicals and use them to read unfamiliar characters.",
+  intro: "Look inside simplified characters for clues to meaning. Learn where eight common radicals appear and how they can change shape.",
+  tip: "Cover the English meaning and look at the character. Find the radical, then guess a broad category.",
+  review: "Pick three characters in a lesson. Identify a shared radical and compare what the characters mean.",
+  audioRoot: "/mini-courses/chinese-radicals",
+  pendingEntries: ["radical-people-04", "radical-water-03", "radical-water-04", "radical-mouth-04", "radical-animals-03", "radical-animals-04", "radical-heart-03", "radical-heart-04", "radical-wood-02", "radical-wood-03", "radical-wood-04", "radical-speech-02", "radical-family-02", "radical-family-03", "radical-family-04"],
+  chapters: chineseRadicals,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 
