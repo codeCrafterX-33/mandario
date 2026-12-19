@@ -1,6 +1,12 @@
 // Example start times in seconds for the bundled chapter MP3s.
 // Update these boundaries when replacing a chapter recording.
 const exampleStarts: Record<string, readonly number[]> = {
+  "campus-class": [0.0, 2.705, 5.795, 10.175],
+  "campus-dorm": [0.0, 1.725, 3.845, 6.555],
+  "radical-water": [0.0, 1.38, 2.568, 4.403],
+  "sentence-place": [0.0, 1.02, 3.105, 5.325],
+  "sentence-predicates": [0.0, 1.068, 2.978, 5.163],
+  "sentence-order": [0.0, 1.404, 3.259, 5.569],
   "birthdays": [0.0,1.368,2.628,4.518],
   "animals-and-guests": [0.0,1.128,2.743,4.353,5.808],
   "food-menu": [0.0,1.44,2.736,4.104,5.28],

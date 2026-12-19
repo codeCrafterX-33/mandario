@@ -119,7 +119,7 @@ export const sentenceStructureCourse = {
   tip: "Say who is doing the action. Add the time and place before you say what they are doing.",
   review: "Try saying what you did yesterday, where you did it and one question about tomorrow.",
   audioRoot: "/mini-courses/chinese-sentence-structure",
-  pendingEntries: ["sentence-order-03", "sentence-predicates-03", "sentence-time-03", "sentence-time-04", "sentence-place-03", "sentence-negatives-04"],
+  pendingEntries: ["sentence-time-03", "sentence-negatives-04"],
   chapters: sentenceStructure,
 };
 
@@ -154,7 +154,7 @@ export const chineseRadicalsCourse = {
   tip: "Cover the English meaning and look at the character. Find the radical, then guess a broad category.",
   review: "Pick three characters in a lesson. Identify a shared radical and compare what the characters mean.",
   audioRoot: "/mini-courses/chinese-radicals",
-  pendingEntries: ["radical-people-04", "radical-water-03", "radical-mouth-04", "radical-animals-03", "radical-animals-04", "radical-heart-03", "radical-heart-04", "radical-wood-03", "radical-wood-04", "radical-family-02"],
+  pendingEntries: ["radical-people-04", "radical-mouth-04", "radical-animals-03", "radical-animals-04", "radical-heart-03", "radical-heart-04", "radical-wood-03", "radical-wood-04", "radical-family-02"],
   chapters: chineseRadicals,
 };
 
@@ -202,7 +202,7 @@ export const survivalChineseCourse = {
   tip: "Read a phrase aloud first. Then practise showing it on your phone as a backup.",
   review: "Rehearse asking a taxi driver to go to your hotel and asking reception to speak more slowly.",
   audioRoot: "/mini-courses/survival-chinese",
-  pendingEntries: ["survival-taxi-03", "survival-food-03", "survival-clarify-03", "survival-health-03", "survival-health-04", "survival-health-05", "survival-urgent-04"],
+  pendingEntries: ["survival-taxi-03", "survival-food-03", "survival-clarify-03", "survival-health-03", "survival-health-04", "survival-urgent-04"],
   chapters: survivalChinese,
 };
 
@@ -238,7 +238,7 @@ export const chineseWithoutTranslationCourse = {
   tip: "Before you look at the options, try naming one thing you see in Mandarin.",
   review: "Look around you and say one thing, one colour and one action in Mandarin.",
   audioRoot: "/mini-courses/chinese-without-translation",
-  pendingEntries: ["picture-colours-02", "picture-actions-01", "picture-actions-03", "picture-actions-04"],
+  pendingEntries: ["picture-colours-02", "picture-actions-01"],
   pendingPractice: ["picture-actions"],
   chapters: chineseWithoutTranslation,
 };
@@ -264,7 +264,7 @@ export const chineseIdiomsCourse = {
   tip: "Recall the picture first. Then say when you might use the idiom in your own life.",
   review: "Choose one idiom and explain how its picture relates to a situation you’ve experienced.",
   audioRoot: "/mini-courses/chinese-idioms",
-  pendingEntries: ["idiom-snake-01", "idiom-snake-03", "idiom-rabbit-01", "idiom-rabbit-03", "idiom-frog-03", "idiom-sheep-01", "idiom-sheep-03"],
+  pendingEntries: ["idiom-snake-01", "idiom-snake-03", "idiom-rabbit-01", "idiom-frog-03", "idiom-sheep-01", "idiom-sheep-03"],
   chapters: idioms,
 };
 
@@ -288,7 +288,7 @@ export const internationalStudentsCourse = {
   tip: "Choose one place you expect to visit on campus. Try asking where it is and when it opens.",
   review: "Practise asking where to check in, which room your class is in and when your assignment is due.",
   audioRoot: "/mini-courses/chinese-for-international-students",
-  pendingEntries: ["campus-registration-03", "campus-dorm-02", "campus-class-01", "campus-coursework-01"],
+  pendingEntries: ["campus-registration-03", "campus-coursework-01"],
   chapters: internationalStudents,
 };
 
