@@ -1,3 +1,4 @@
+import idioms from "../content/course/mini-courses/chinese-idioms.json";
 import nativeSpeaker from "../content/course/mini-courses/think-like-a-native-speaker.json";
 import chineseWithoutTranslation from "../content/course/mini-courses/chinese-without-translation.json";
 import manyUsesOfLe from "../content/course/mini-courses/the-many-uses-of-le.json";
@@ -345,7 +346,19 @@ export const nativeSpeakerCourse = {
   chapters: nativeSpeaker,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse, nativeSpeakerCourse] as const;
+export const chineseIdiomsCourse = {
+  id: "chinese-idioms",
+  title: "Chinese Idioms (成语)",
+  description: "Learn four Mandarin idioms through illustrated stories and everyday situations.",
+  intro: "Read the story behind each idiom and practise using it in a new situation.",
+  tip: "Recall the picture first. Then say when you might use the idiom in your own life.",
+  review: "Choose one idiom and explain how its picture relates to a situation you’ve experienced.",
+  audioRoot: "/mini-courses/chinese-idioms",
+  pendingEntries: ["idiom-snake-01", "idiom-snake-03", "idiom-rabbit-01", "idiom-rabbit-03", "idiom-frog-01", "idiom-frog-03", "idiom-sheep-01", "idiom-sheep-03"],
+  chapters: idioms,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse, nativeSpeakerCourse, chineseIdiomsCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

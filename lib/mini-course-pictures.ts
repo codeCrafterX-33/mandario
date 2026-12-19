@@ -6,7 +6,18 @@ const descriptions: Record<string, string> = {
   "writing-characters": "A person is putting a pen to an open notebook, with a book lying closed nearby.",
 };
 
+const idiomDescriptions: Record<string, string> = {
+  "snake-legs": "A painter adds a little foot to an ink drawing of a snake.",
+  "waiting-by-tree": "A farmer leaves a hoe by a tree stump and waits beside an empty path.",
+  "frog-in-well": "A frog looks up through the round opening of a stone well.",
+  "repairing-sheep-pen": "A keeper ties a wooden slat across a gap in a fence to keep the remaining sheep inside.",
+};
+
 export function miniCoursePicture(key?: string) {
-  const alt = key ? descriptions[key] : undefined;
+  if (!key) return undefined;
+  const storyAlt = idiomDescriptions[key];
+  if (storyAlt) return { src: `/images/mandario/mini-courses/chinese-idioms/${key}.webp`, alt: storyAlt };
+
+  const alt = descriptions[key];
   return alt ? { src: `/images/mandario/revision/${key}.webp`, alt } : undefined;
 }

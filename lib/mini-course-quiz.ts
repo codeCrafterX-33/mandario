@@ -250,8 +250,22 @@ const reading: Record<string, string[]> = {
     "register-repair|You missed a phone number and want the same words again. Which request fits?|请再说一遍|请等一下|可以帮我一下吗？|再说一遍 asks the person to say it again.",
     "register-repair|You can follow the conversation at a slower pace. What do you ask?|可以说慢一点吗？|今天不行|不用了，谢谢|说慢一点 asks the speaker to slow down a little.",
   ],
+  "chinese-idioms": [
+    "idiom-snake|A clear sign becomes unreadable after unnecessary decorations are added. Which idiom fits?|画蛇添足|守株待兔|亡羊补牢|The additions make a finished thing worse.",
+    "idiom-snake|A colleague says your last edit was 画蛇添足. What are they criticising?|An unnecessary addition that made the result worse|A refusal to fix an earlier mistake|A lack of first-hand experience|The drawing was already finished before the painter added feet.",
+    "idiom-snake|In the drawing story, what turns a likely win into a loss?|Adding feet after finishing the snake|Waiting for someone else to draw|Refusing to start the drawing|The extra detail spoils the finished snake.",
+    "idiom-rabbit|A lucky sale came in yesterday. The owner stops advertising and just waits for it to happen again. Which idiom fits?|守株待兔|画蛇添足|井底之蛙|The owner expects luck to repeat without acting.",
+    "idiom-rabbit|Which action would help a job seeker avoid 守株待兔?|Send new applications|Wait for another unexpected offer|Assume one company represents the industry|Taking action is the opposite of relying on a chance event.",
+    "idiom-rabbit|What makes the farmer abandon his usual work?|Expecting a chance event to happen again|Discovering a way to repair his fence|Wanting to see how big the world is|One accidental encounter leads the farmer to wait for another.",
+    "idiom-frog|I assumed every school worked like mine because I had only attended one. Which idiom might I use about myself?|井底之蛙|亡羊补牢|画蛇添足|I took a narrow experience for a view of the whole world.",
+    "idiom-frog|Which comment captures the lesson of 井底之蛙?|My own experience gives me only a small view|Every change makes things worse|It is time to fix the gap after a loss|The frog sees only the sky above the well.",
+    "idiom-sheep|After a leaked password caused trouble, a team switches on stronger account protection. Which idiom fits?|亡羊补牢|画蛇添足|守株待兔|The team fixes a problem to prevent another loss.",
+    "idiom-sheep|What is the point of repairing the pen after a sheep is gone?|Prevent the other sheep from escaping|Make the lost sheep return on its own|Make the pen more decorative|A prompt repair can prevent a repeat of the loss.",
+    "idiom-sheep|Which next step best illustrates 亡羊补牢 after missing a deadline?|Set reminders so future deadlines are visible|Wait for someone to extend every deadline|Add a decorative cover to the late report|The reminder addresses the cause of the setback.",
+  ],
 };
 const listening: Record<string, string[]> = {
+  "chinese-idioms": ["idiom-snake", "idiom-rabbit", "idiom-frog", "idiom-sheep"],
   "think-like-a-native-speaker": ["register-requests", "register-reassure", "register-agree", "register-repair"],
   "chinese-without-translation": ["picture-people", "picture-drinks", "picture-colours", "picture-position"],
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],

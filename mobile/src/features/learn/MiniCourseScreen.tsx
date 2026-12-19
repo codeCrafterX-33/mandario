@@ -232,6 +232,7 @@ function Chapter({ course, chapter, pinyin, showEnglish, earned, canSave, collec
   return (
     <>
       <Text style={styles.heading} accessibilityRole="header">{chapter.title}</Text>
+      {"picture" in chapter && <PicturePrompt pictureKey={chapter.picture} />}
       {chapter.guide.map((line, i) => <CourseRubyText key={line} prefix={`${i + 1}.`} text={line} showPinyin={pinyin} style={styles.body} readingSize={11} />)}
       {vocabulary.length > 0 && <>
         <Pressable accessibilityRole="button" accessibilityState={{ expanded: showVocabulary }} style={styles.button} onPress={() => setShowVocabulary(value => !value)}>

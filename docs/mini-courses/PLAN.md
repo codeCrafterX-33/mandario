@@ -83,7 +83,7 @@ The chapter counts and build order for these seven proposals are still open.
 | The Many Uses of 了 | Built with five chapters and its final quiz. Report events, changes, negatives and durations. [Audio handoff](../the-many-uses-of-le-audio-handoff.md). |
 | Chinese Without Translation | Built with five chapters and its 15-question final quiz. Match Mandarin to illustrated scenes of people, drinks, colours, positions and actions. [Audio handoff](../chinese-without-translation-audio-handoff.md). |
 | Think Like a Native Speaker | Built with five chapters and a 15-question final quiz. Practise requests, reassurance, agreeing, declining and asking for clarification. [Audio handoff](../think-like-a-native-speaker-audio-handoff.md). |
-| Chinese Idioms (成语) | Learn the meaning and use of idioms through illustrated short stories. |
+| Chinese Idioms (成语) | Built with four illustrated stories, four Gemini listening clues and a 15-question final quiz. [Audio handoff](../chinese-idioms-audio-handoff.md). |
 | Chinese Listening Bootcamp | Progress from slow, clear pronunciation to natural conversation. |
 | Chinese for International Students | Use Mandarin in dormitories, around campus, during registration and in class. |
 

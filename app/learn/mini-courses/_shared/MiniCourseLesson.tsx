@@ -1,3 +1,4 @@
+import { MiniCoursePicture } from "@/components/learn/MiniCoursePicture";
 import { guideVocabulary } from "@/lib/mini-course-quiz-english";
 import { FinalQuiz } from "./FinalQuiz";
 import { ChapterTabs } from "./ChapterTabs";
@@ -42,6 +43,7 @@ export async function MiniCourseLesson({ course }: { course: MiniCourse }) {
                 panel: (
                   <section key={chapter.id} id={chapter.id} aria-labelledby={`${chapter.id}-heading`} className="scroll-mt-28 learn-panel">
                     <h2 id={`${chapter.id}-heading`} tabIndex={-1} className="font-serif text-3xl text-ink">{index + 1}. {chapter.title}</h2>
+                    {"picture" in chapter && <MiniCoursePicture pictureKey={chapter.picture} />}
                     <ol className="mt-4 list-decimal space-y-3 pl-6 leading-relaxed">
                       {chapter.guide.map((paragraph) => <li key={paragraph}><RubyText text={paragraph} /></li>)}
                     </ol>
@@ -50,7 +52,7 @@ export async function MiniCourseLesson({ course }: { course: MiniCourse }) {
                       <summary className="cursor-pointer font-semibold min-h-11 flex items-center">Key words and meanings ({vocabulary.length})</summary>
                       <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 mt-2">
                         {vocabulary.map(({ word, meaning }) => <div key={word} className="border-b border-ink/15 pb-2">
-                          <dt><RubyText text={word} /></dt><dd className="text-ink/75">{meaning}</dd>
+                          <dt><RubyText text={word} /></dt><dd data-english-gloss className="text-ink/75">{meaning}</dd>
                         </div>)}
                       </dl>
                     </details>}

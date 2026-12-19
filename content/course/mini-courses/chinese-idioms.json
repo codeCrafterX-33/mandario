@@ -1,0 +1,198 @@
+[
+  {
+    "id": "idiom-snake",
+    "title": "Know when to stop",
+    "picture": "snake-legs",
+    "guide": [
+      "In a drawing contest, one person finishes a snake first. While everyone else is drawing, he gives his snake feet. Another contestant points out that snakes have no feet and takes the prize.",
+      "Use 画蛇添足 when an extra step makes a finished thing worse. Imagine someone cluttering a clear slide with so many animations that nobody can read it."
+    ],
+    "examples": [
+      [
+        "Spoil something by adding an unnecessary extra",
+        "画蛇添足",
+        "huà shé tiān zú"
+      ],
+      [
+        "Foot",
+        "脚",
+        "jiǎo"
+      ],
+      [
+        "Adding this would spoil it",
+        "加上这个就是画蛇添足",
+        "jiā shàng zhè ge jiù shì huà shé tiān zú"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "The map was readable until someone added extra colours and symbols. What fits?",
+        "options": [
+          "守株待兔",
+          "画蛇添足",
+          "亡羊补牢"
+        ],
+        "answer": "画蛇添足",
+        "feedback": "画蛇添足 fits because the extra decoration makes the map harder to use."
+      },
+      {
+        "prompt": "Listen to a Mandarin clue. Which idiom from the stories does it point to?",
+        "clip": "脚",
+        "options": [
+          "井底之蛙",
+          "画蛇添足",
+          "守株待兔"
+        ],
+        "answer": "画蛇添足",
+        "feedback": "The clue was 脚 (foot). The unnecessary feet spoil the snake drawing in 画蛇添足."
+      }
+    ]
+  },
+  {
+    "id": "idiom-rabbit",
+    "title": "Act instead of waiting for luck",
+    "picture": "waiting-by-tree",
+    "guide": [
+      "A rabbit runs into a tree stump, giving a farmer a surprise meal. The next day he leaves his field untended and sits by the stump, expecting the same thing to happen again.",
+      "Use 守株待兔 when someone counts on a lucky break without taking action. A job seeker who stops applying and waits for another offer out of the blue is relying on luck."
+    ],
+    "examples": [
+      [
+        "Wait for a lucky outcome instead of acting",
+        "守株待兔",
+        "shǒu zhū dài tù"
+      ],
+      [
+        "Wait",
+        "等",
+        "děng"
+      ],
+      [
+        "We can’t just wait for luck",
+        "我们不能守株待兔",
+        "wǒ men bù néng shǒu zhū dài tù"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A shop owner stops looking for customers because one big order once arrived by chance. What fits?",
+        "options": [
+          "井底之蛙",
+          "守株待兔",
+          "画蛇添足"
+        ],
+        "answer": "守株待兔",
+        "feedback": "守株待兔 fits because the owner expects luck instead of taking action."
+      },
+      {
+        "prompt": "Listen to a Mandarin clue. Which idiom from the stories does it point to?",
+        "clip": "等",
+        "options": [
+          "亡羊补牢",
+          "守株待兔",
+          "井底之蛙"
+        ],
+        "answer": "守株待兔",
+        "feedback": "The clue was 等 (wait). Wait for a lucky outcome instead of acting."
+      }
+    ]
+  },
+  {
+    "id": "idiom-frog",
+    "title": "See beyond your own experience",
+    "picture": "frog-in-well",
+    "guide": [
+      "A frog at the bottom of a well sees a little circle of sky. It knows every stone in the well and assumes that nothing beyond the circle could be much larger.",
+      "井底之蛙 describes someone whose limited experience gives them a narrow view. It can sound harsh when aimed at someone else. Use it about yourself when admitting there is more to learn."
+    ],
+    "examples": [
+      [
+        "Someone with a narrow view of the world",
+        "井底之蛙",
+        "jǐng dǐ zhī wā"
+      ],
+      [
+        "World",
+        "世界",
+        "shì jiè"
+      ],
+      [
+        "I was like a frog at the bottom of a well",
+        "我以前就像井底之蛙",
+        "wǒ yǐ qián jiù xiàng jǐng dǐ zhī wā"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A traveller admits they once assumed everywhere worked like their hometown. What fits?",
+        "options": [
+          "亡羊补牢",
+          "井底之蛙",
+          "守株待兔"
+        ],
+        "answer": "井底之蛙",
+        "feedback": "井底之蛙 fits because the traveller recognised the limits of their own experience."
+      },
+      {
+        "prompt": "Listen to a Mandarin clue. Which idiom from the stories does it point to?",
+        "clip": "世界",
+        "options": [
+          "画蛇添足",
+          "井底之蛙",
+          "亡羊补牢"
+        ],
+        "answer": "井底之蛙",
+        "feedback": "The clue was 世界 (world). Someone with a narrow view of the world."
+      }
+    ]
+  },
+  {
+    "id": "idiom-sheep",
+    "title": "Fix the cause after a setback",
+    "picture": "repairing-sheep-pen",
+    "guide": [
+      "A keeper finds a gap in the sheep pen after one sheep disappears. The keeper fixes the gap that afternoon, so the rest of the flock stays inside.",
+      "Use 亡羊补牢 when a loss or mistake has already happened and prompt action can prevent a repeat. Think of adding backups after losing an important file."
+    ],
+    "examples": [
+      [
+        "Repair the cause of a setback before it happens again",
+        "亡羊补牢",
+        "wáng yáng bǔ láo"
+      ],
+      [
+        "Repair",
+        "修理",
+        "xiū lǐ"
+      ],
+      [
+        "There’s still time to put things right",
+        "现在亡羊补牢还来得及",
+        "xiàn zài wáng yáng bǔ láo hái lái de jí"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "A power cut ruined a file. You set up automatic backups the same day. What fits?",
+        "options": [
+          "画蛇添足",
+          "亡羊补牢",
+          "井底之蛙"
+        ],
+        "answer": "亡羊补牢",
+        "feedback": "亡羊补牢 fits because setting up backups helps prevent another loss."
+      },
+      {
+        "prompt": "Listen to a Mandarin clue. Which idiom from the stories does it point to?",
+        "clip": "修理",
+        "options": [
+          "守株待兔",
+          "亡羊补牢",
+          "画蛇添足"
+        ],
+        "answer": "亡羊补牢",
+        "feedback": "The clue was 修理 (repair). Repair the cause of a setback before it happens again."
+      }
+    ]
+  }
+]

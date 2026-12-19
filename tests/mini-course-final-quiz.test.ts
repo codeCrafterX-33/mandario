@@ -55,3 +55,16 @@ test("Chinese Without Translation picture prompts use bundled illustrations with
     assert.ok(existsSync("public" + picture.src), picture.src);
   }
 });
+
+test("each Chinese Idioms story has a distinct bundled illustration and a recorded clue", async () => {
+  const { chineseIdiomsCourse: course, chapterAudio } = await import("../lib/mini-course-catalog");
+  const { miniCoursePicture } = await import("../lib/mini-course-pictures");
+  assert.equal(new Set(course.chapters.map(chapter => chapter.picture)).size, course.chapters.length);
+  for (const chapter of course.chapters) {
+    const picture = miniCoursePicture(chapter.picture);
+    assert.ok(picture?.alt.trim(), chapter.id);
+    assert.ok(existsSync("public" + picture.src), picture.src);
+    const clip = chapterAudio(course, chapter).practice;
+    assert.ok(clip && existsSync("public" + clip), chapter.id);
+  }
+});
