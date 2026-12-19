@@ -5,6 +5,7 @@ const exampleStarts: Record<string, readonly number[]> = {
   "family-household": [0.0, 1.574, 2.956, 4.338, 6.328],
   "family-partners": [0.0, 1.358, 2.932, 4.29, 5.576],
   "slang-register": [0.0, 1.334, 2.812, 4.338],
+  "homophones-contrasts": [0.0, 2.0002, 4.4882, 5.6542],
   syllables: [0.0, 2.0503, 4.5882, 5.6362, 6.9962, 8.6922],
   front: [0.0, 1.624, 2.912, 4.392, 5.608, 6.872],
   tongue: [0.0, 1.288, 2.672, 3.792, 5.128, 6.344],

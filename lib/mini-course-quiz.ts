@@ -198,6 +198,19 @@ const reading: Record<string, string[]> = {
     "survival-urgent|Which phrase is a direct request for help?|请帮帮我。|请再说一遍。|行李在哪里？|帮帮我 asks the listener to help you.",
     "survival-urgent|Which details are most useful when asking for urgent help?|Where you are and what happened|Your hotel checkout time only|Your favourite place to visit|A location and a short description help others understand what help you need.",
   ],
+  "chinese-homophones": [
+    "homophones-zai|Which character completes 我…家?|在|再|坐|Use 在 to identify the location.",
+    "homophones-zai|Which character fills 请…说一遍?|再|在|做|再 asks for another repetition.",
+    "homophones-zai|Can you tell 在 from 再 by hearing zài on its own?|No, the sound is identical|Yes, the tones differ|Yes, the initials differ|Both use zài. Use the phrase or sentence to learn which meaning fits.",
+    "homophones-zuo|Which character completes …饭 when you mean cook?|做|坐|在|做饭 means cook a meal.",
+    "homophones-zuo|Which character completes …地铁 when you mean take the metro?|坐|做|再|坐 can mean take a vehicle.",
+    "homophones-shu|Which character fills 他在看… when he is reading a book?|书|输|四|书 means book.",
+    "homophones-shu|In 输了比赛, what happened?|Someone lost the match|Someone read a book|Someone cooked a meal|输 means lose when followed by 比赛.",
+    "homophones-zhu|Which character completes 我…在北京?|住|祝|书|住 is live or stay somewhere.",
+    "homophones-zhu|Which character starts a birthday wish to someone?|祝|住|输|祝 introduces a wish.",
+    "homophones-contrasts|Why can you hear a difference between 妈 and 马?|They have different tones|They have different initials|They are identical in sound|妈 has a first tone. 马 has a third tone.",
+    "homophones-contrasts|Which pair has exactly the same syllable and tone?|书 and 输|妈 and 马|四 and 十|Both 书 and 输 are shū.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -215,6 +228,7 @@ const listening: Record<string, string[]> = {
   "everyday-chinese-expressions": ["expressions-greet", "expressions-thanks", "expressions-sorry", "expressions-react"],
   "chinese-internet-slang": ["slang-laughter", "slang-praise", "slang-numbers", "slang-initials"],
   "survival-chinese": ["survival-airport", "survival-taxi", "survival-transport", "survival-health"],
+  "chinese-homophones": ["homophones-zai", "homophones-zuo", "homophones-shu", "homophones-contrasts"],
 };
 
 export function miniCourseQuiz(courseId: string) {

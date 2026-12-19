@@ -1,3 +1,4 @@
+import chineseHomophones from "../content/course/mini-courses/chinese-homophones.json";
 import survivalChinese from "../content/course/mini-courses/survival-chinese.json";
 import internetSlang from "../content/course/mini-courses/chinese-internet-slang.json";
 import everydayExpressions from "../content/course/mini-courses/everyday-chinese-expressions.json";
@@ -291,7 +292,19 @@ export const survivalChineseCourse = {
   chapters: survivalChinese,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse] as const;
+export const chineseHomophonesCourse = {
+  id: "chinese-homophones",
+  title: "Chinese Homophones",
+  description: "Use context for identical sounds and hear contrasts in Mandarin initials and tones.",
+  intro: "Listen for the sound first. When two words sound the same, use the rest of the phrase to work out the meaning.",
+  tip: "Compare 在 and 再 aloud. Then say each in a full sentence and notice what gives its meaning away.",
+  review: "Write two short phrases that share one sound but have different meanings.",
+  audioRoot: "/mini-courses/chinese-homophones",
+  pendingEntries: ["homophones-zai-03", "homophones-zai-04", "homophones-zuo-03", "homophones-zuo-04", "homophones-shu-03", "homophones-shu-04", "homophones-zhu-02", "homophones-zhu-03", "homophones-zhu-04"],
+  chapters: chineseHomophones,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

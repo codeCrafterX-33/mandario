@@ -1,0 +1,267 @@
+[
+  {
+    "id": "homophones-zai",
+    "title": "Use context for zài",
+    "guide": [
+      "在 and 再 both sound like zài. 在 can tell you where something is. 再 can mean again or indicate a later action.",
+      "In 我在家, 家 is a place. In 请再说一遍, 再 asks for another repetition."
+    ],
+    "examples": [
+      [
+        "Be at",
+        "在",
+        "zài"
+      ],
+      [
+        "Again",
+        "再",
+        "zài"
+      ],
+      [
+        "I’m at home",
+        "我在家",
+        "wǒ zài jiā"
+      ],
+      [
+        "Please say it again",
+        "请再说一遍",
+        "qǐng zài shuō yí biàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence says where someone is?",
+        "options": [
+          "我在家",
+          "请再说一遍",
+          "我坐地铁"
+        ],
+        "answer": "我在家",
+        "feedback": "在家 means at home."
+      },
+      {
+        "prompt": "Listen. Which pronunciation matches the clip?",
+        "clip": "在",
+        "options": [
+          "zuò",
+          "zài",
+          "zhù"
+        ],
+        "answer": "zài",
+        "feedback": "The clip sounds like zài. Both 在 and 再 share that pronunciation."
+      }
+    ]
+  },
+  {
+    "id": "homophones-zuo",
+    "title": "Tell doing apart from sitting",
+    "guide": [
+      "做 and 坐 are both pronounced zuò. 做 often means do or make. 坐 can mean sit or take a vehicle.",
+      "Listen for the object. In 做饭 it is the meal. In 坐地铁 it is the mode of transport."
+    ],
+    "examples": [
+      [
+        "Do or make",
+        "做",
+        "zuò"
+      ],
+      [
+        "Sit or take transport",
+        "坐",
+        "zuò"
+      ],
+      [
+        "Cook a meal",
+        "做饭",
+        "zuò fàn"
+      ],
+      [
+        "Take the metro",
+        "坐地铁",
+        "zuò dì tiě"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase means cook a meal?",
+        "options": [
+          "做饭",
+          "坐地铁",
+          "我在家"
+        ],
+        "answer": "做饭",
+        "feedback": "饭 tells you the action is making a meal."
+      },
+      {
+        "prompt": "Listen. Which pronunciation matches the clip?",
+        "clip": "坐",
+        "options": [
+          "shū",
+          "zuò",
+          "zài"
+        ],
+        "answer": "zuò",
+        "feedback": "The clip sounds like zuò. With no context, it could match 做 or 坐."
+      }
+    ]
+  },
+  {
+    "id": "homophones-shu",
+    "title": "Recognise shū in phrases",
+    "guide": [
+      "书 and 输 both sound like shū. 书 means book. 输 can mean lose, as in losing a game.",
+      "Context distinguishes 看书 (read a book) from 输了比赛 (lost the match)."
+    ],
+    "examples": [
+      [
+        "Book",
+        "书",
+        "shū"
+      ],
+      [
+        "Lose (a game)",
+        "输",
+        "shū"
+      ],
+      [
+        "Read a book",
+        "看书",
+        "kàn shū"
+      ],
+      [
+        "Lost the match",
+        "输了比赛",
+        "shū le bǐ sài"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase means lost the match?",
+        "options": [
+          "输了比赛",
+          "看书",
+          "做饭"
+        ],
+        "answer": "输了比赛",
+        "feedback": "比赛 sets the context as a match and 输 means lose."
+      },
+      {
+        "prompt": "Listen. Which pronunciation matches the clip?",
+        "clip": "书",
+        "options": [
+          "shù",
+          "shū",
+          "zhù"
+        ],
+        "answer": "shū",
+        "feedback": "The first tone is high and level. 书 and 输 share this sound."
+      }
+    ]
+  },
+  {
+    "id": "homophones-zhu",
+    "title": "Distinguish living and wishing",
+    "guide": [
+      "住 and 祝 are both pronounced zhù. 住 often means live or stay somewhere.",
+      "祝 can introduce a wish. In 祝你生日快乐, 祝 introduces a birthday greeting."
+    ],
+    "examples": [
+      [
+        "Live or stay",
+        "住",
+        "zhù"
+      ],
+      [
+        "Wish someone well",
+        "祝",
+        "zhù"
+      ],
+      [
+        "I live in Beijing",
+        "我住在北京",
+        "wǒ zhù zài běi jīng"
+      ],
+      [
+        "Wish you a happy birthday",
+        "祝你生日快乐",
+        "zhù nǐ shēng rì kuài lè"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase gives a birthday wish?",
+        "options": [
+          "祝你生日快乐",
+          "我住在北京",
+          "我在家"
+        ],
+        "answer": "祝你生日快乐",
+        "feedback": "The words after 祝 tell you what the speaker wishes for the listener."
+      },
+      {
+        "prompt": "Listen. Which pronunciation matches the clip?",
+        "clip": "住",
+        "options": [
+          "zhú",
+          "zhù",
+          "zù"
+        ],
+        "answer": "zhù",
+        "feedback": "The clip has the retroflex initial zh and a falling tone. Both 住 and 祝 share it."
+      }
+    ]
+  },
+  {
+    "id": "homophones-contrasts",
+    "title": "Hear a real sound difference",
+    "guide": [
+      "妈 and 马 start with the same consonant and vowel. The tones differ: 妈 has a high first tone and 马 has a low third tone.",
+      "四 and 十 differ at the start and in tone. 四 begins with s and falls. 十 begins with sh and rises."
+    ],
+    "examples": [
+      [
+        "Mum",
+        "妈",
+        "mā"
+      ],
+      [
+        "Horse",
+        "马",
+        "mǎ"
+      ],
+      [
+        "Four",
+        "四",
+        "sì"
+      ],
+      [
+        "Ten",
+        "十",
+        "shí"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which pair differs by tone but has the same initial and final?",
+        "options": [
+          "妈 and 马",
+          "四 and 十",
+          "在 and 再"
+        ],
+        "answer": "妈 and 马",
+        "feedback": "妈 and 马 have different tones. 在 and 再 have the same pronunciation."
+      },
+      {
+        "prompt": "Listen. Which pronunciation matches the clip?",
+        "clip": "马",
+        "options": [
+          "mā",
+          "mǎ",
+          "mà"
+        ],
+        "answer": "mǎ",
+        "feedback": "马 has a third tone. Here pitch distinguishes it from 妈."
+      }
+    ]
+  }
+]
