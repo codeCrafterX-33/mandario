@@ -1,6 +1,7 @@
 // Example start times in seconds for the bundled chapter MP3s.
 // Update these boundaries when replacing a chapter recording.
 const exampleStarts: Record<string, readonly number[]> = {
+  "picture-people": [0.0, 1.368, 2.928, 4.296],
   calendar: [0.0, 1.214, 2.38, 3.45, 4.496],
   "family-household": [0.0, 1.574, 2.956, 4.338, 6.328],
   "family-partners": [0.0, 1.358, 2.932, 4.29, 5.576],

@@ -39,3 +39,19 @@ test("terms in every chapter explanation have a meaning or a labelled example", 
     }
   }
 });
+
+test("Chinese Without Translation picture prompts use bundled illustrations with descriptions", async () => {
+  const { chineseWithoutTranslationCourse: course } = await import("../lib/mini-course-catalog");
+  const { miniCoursePicture } = await import("../lib/mini-course-pictures");
+  const quiz = miniCourseQuiz(course.id)!;
+  const practicePictures = course.chapters.map(chapter => chapter.questions[0].picture);
+  const quizPictures = quiz.questions.flatMap(question => question.picture ? [question.picture] : []);
+
+  assert.equal(quizPictures.length, 11);
+  assert.equal(new Set(practicePictures).size, course.chapters.length);
+  for (const key of [...practicePictures, ...quizPictures]) {
+    const picture = miniCoursePicture(key);
+    assert.ok(picture?.alt.trim(), key);
+    assert.ok(existsSync("public" + picture.src), picture.src);
+  }
+});

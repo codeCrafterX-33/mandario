@@ -5,7 +5,10 @@ import { useId, useState } from "react";
 import { AudioPromptPlayer } from "@/components/exam/AudioPromptPlayer";
 import { RubyText } from "@/components/learn/steps/shared";
 
+import { MiniCoursePicture } from "@/components/learn/MiniCoursePicture";
+
 type Question = {
+  picture?: string;
   prompt: string;
   options: string[];
   answer: string;
@@ -33,6 +36,7 @@ export function MiniCourseQuestion({ question, reading, audioUrl, onCorrect }: {
     }}>
       <fieldset>
         <legend className="font-semibold text-ink"><RubyText text={question.prompt} /></legend>
+        <MiniCoursePicture pictureKey={question.picture} />
         {question.clip && (
           <>
             {audioUrl && <AudioPromptPlayer recordingOnly

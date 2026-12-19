@@ -2,14 +2,15 @@ import { guideVocabulary, quizEnglish } from "../../../../lib/mini-course-quiz-e
 import { useMiniCourseQuiz } from "../../../../lib/use-mini-course-quiz";
 import { quizHistory } from "../../../../lib/mini-course-quiz-history";
 import { useRef, useState } from "react";
-import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Image, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useQueryClient } from "@tanstack/react-query";
 import { courseMastery, chapterAudio, miniCourseProgressSlug, type MiniChapter, type MiniCourse } from "../../../../lib/mini-course-catalog";
 import { pitchPaths } from "../../../../lib/mini-course-pitch";
 import Svg, { Path } from "react-native-svg";
 import { miniCourseExampleAt } from "../../../../lib/chinese-number-audio-cues";
-import { apiFetch } from "@/api/client";
+import { miniCoursePicture } from "../../../../lib/mini-course-pictures";
+import { apiFetch, assetUrl } from "@/api/client";
 import { useMandarioAuth } from "@/auth/AuthProvider";
 import { LaoshiMessage } from "@/components/LaoshiMessage";
 import { FixedStudyHeader, StudyBackLink } from "@/components/FixedStudyHeader";
@@ -21,6 +22,14 @@ import { FONTS, PAPER_THEME, SPACING } from "@/theme/tokens";
 
 import { useMiniCourseProgress, type AccountProgress } from "./useMiniCourseProgress";
 import { CourseMasteryStamp } from "./MiniCourseShelf";
+
+function PicturePrompt({ pictureKey }: { pictureKey?: string }) {
+  const picture = miniCoursePicture(pictureKey);
+  if (!picture) return null;
+
+  return <Image source={{ uri: assetUrl(picture.src) }} resizeMode="contain"
+    accessible accessibilityRole="image" accessibilityLabel={picture.alt} style={styles.picture} />;
+}
 
 export function MiniCourseScreen({ course }: { course: MiniCourse }) {
   const { id: courseId, chapters, title } = course;
@@ -146,6 +155,7 @@ function FinalQuiz({ courseId, userId, getToken, unlocked, saved, pinyin, showEn
       </> : question ? <>
         <Text style={styles.body} accessibilityLiveRegion="polite">Question {quiz.index + 1} of 15 · {quiz.count} answered</Text>
         <CourseRubyText text={question.prompt} style={styles.subheading} showPinyin={pinyin} readingSize={11} />
+        <PicturePrompt pictureKey={question.picture} />
         {question.audio && <Control label="Hear the question" onPress={() => {
           setAudioError(false);
           void audio.play({ url: question.audio!, text: "", recordingOnly: true, onError: () => setAudioError(true) });
@@ -267,6 +277,7 @@ function Chapter({ course, chapter, pinyin, showEnglish, earned, canSave, collec
       {chapter.questions.map((question, i) => (
         <View key={question.prompt} style={styles.practice}>
           <CourseRubyText text={question.prompt} showPinyin={pinyin} style={styles.subheading} readingSize={11} />
+          <PicturePrompt pictureKey={"picture" in question ? question.picture : undefined} />
           {question.clip && <>
             {clips.practice && <Control label="Hear the question" onPress={() => playClip(clips.practice, question.clip!)} />}
             <Control label={transcripts[i] ? "Hide audio prompt" : "Read the audio prompt"}
@@ -311,6 +322,7 @@ function Control({ label, onPress, disabled }: { label: string; onPress: () => v
 }
 
 const styles = StyleSheet.create({
+  picture: { width: "100%", maxWidth: 560, aspectRatio: 3 / 2 },
   root: { flex: 1, backgroundColor: PAPER_THEME.bg },
   content: { width: "100%", maxWidth: 760, alignSelf: "center", padding: SPACING.lg, gap: SPACING.md },
   panel: { gap: SPACING.md, padding: SPACING.lg, borderWidth: 1, borderColor: PAPER_THEME.borderStrong, borderRadius: 16, backgroundColor: PAPER_THEME.cardSolid },

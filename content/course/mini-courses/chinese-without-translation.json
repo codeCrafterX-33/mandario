@@ -1,0 +1,272 @@
+[
+  {
+    "id": "picture-people",
+    "title": "Recognise people",
+    "examples": [
+      [
+        "Teacher",
+        "老师",
+        "lǎo shī"
+      ],
+      [
+        "Student",
+        "学生",
+        "xué shēng"
+      ],
+      [
+        "Friend",
+        "朋友",
+        "péng you"
+      ],
+      [
+        "Classmate",
+        "同学",
+        "tóng xué"
+      ]
+    ],
+    "questions": [
+      {
+        "picture": "teacher-and-student",
+        "prompt": "Which word fits the person standing by the board?",
+        "options": [
+          "学生",
+          "老师",
+          "朋友"
+        ],
+        "answer": "老师",
+        "feedback": "老师 means teacher."
+      },
+      {
+        "prompt": "Which meaning matches what you heard?",
+        "clip": "学生",
+        "options": [
+          "Teacher",
+          "Student",
+          "Friend"
+        ],
+        "answer": "Student",
+        "feedback": "学生 means student."
+      }
+    ],
+    "guide": [
+      "Look at the person’s role in the scene. A teacher leads the class, and a student listens or works.",
+      "Use 老师 for a teacher and 学生 for a student."
+    ]
+  },
+  {
+    "id": "picture-drinks",
+    "title": "Identify drinks",
+    "examples": [
+      [
+        "Tea",
+        "茶",
+        "chá"
+      ],
+      [
+        "Coffee",
+        "咖啡",
+        "kā fēi"
+      ],
+      [
+        "A cup of tea",
+        "一杯茶",
+        "yì bēi chá"
+      ],
+      [
+        "A cup of coffee",
+        "一杯咖啡",
+        "yì bēi kā fēi"
+      ]
+    ],
+    "questions": [
+      {
+        "picture": "tea-and-coffee",
+        "prompt": "Which word names the drink in the taller mug on the right?",
+        "options": [
+          "茶",
+          "咖啡",
+          "一杯茶"
+        ],
+        "answer": "咖啡",
+        "feedback": "咖啡 means coffee."
+      },
+      {
+        "prompt": "Which meaning matches what you heard?",
+        "clip": "茶",
+        "options": [
+          "Coffee",
+          "Tea",
+          "A cup of tea"
+        ],
+        "answer": "Tea",
+        "feedback": "茶 means tea."
+      }
+    ],
+    "guide": [
+      "Look for visual clues, such as tea leaves or coffee beans.",
+      "茶 and 咖啡 name the drinks. 一杯 says how much."
+    ]
+  },
+  {
+    "id": "picture-colours",
+    "title": "Describe what you see",
+    "examples": [
+      [
+        "Red",
+        "红色",
+        "hóng sè"
+      ],
+      [
+        "Green",
+        "绿色",
+        "lǜ sè"
+      ],
+      [
+        "Bicycle",
+        "自行车",
+        "zì xíng chē"
+      ],
+      [
+        "Red bicycle",
+        "红色的自行车",
+        "hóng sè de zì xíng chē"
+      ]
+    ],
+    "questions": [
+      {
+        "picture": "red-bicycle",
+        "prompt": "Which phrase describes the left bicycle?",
+        "options": [
+          "绿色",
+          "红色的自行车",
+          "自行车"
+        ],
+        "answer": "红色的自行车",
+        "feedback": "红色的自行车 means red bicycle."
+      },
+      {
+        "prompt": "Which meaning matches what you heard?",
+        "clip": "自行车",
+        "options": [
+          "Green",
+          "Bicycle",
+          "Red"
+        ],
+        "answer": "Bicycle",
+        "feedback": "自行车 means bicycle."
+      }
+    ],
+    "guide": [
+      "Use 红色 and 绿色 to name colours. A colour can go before a noun with 的.",
+      "Compare the two bicycles in the picture and say which one you see."
+    ]
+  },
+  {
+    "id": "picture-position",
+    "title": "Point to objects",
+    "examples": [
+      [
+        "Apple",
+        "苹果",
+        "píng guǒ"
+      ],
+      [
+        "This apple",
+        "这个苹果",
+        "zhè ge píng guǒ"
+      ],
+      [
+        "That apple",
+        "那个苹果",
+        "nà ge píng guǒ"
+      ],
+      [
+        "Table",
+        "桌子",
+        "zhuō zi"
+      ]
+    ],
+    "questions": [
+      {
+        "picture": "near-and-far-apples",
+        "prompt": "What would the person say to refer to the single apple near their hand?",
+        "options": [
+          "那个苹果",
+          "这个苹果",
+          "桌子"
+        ],
+        "answer": "这个苹果",
+        "feedback": "这个苹果 means this apple."
+      },
+      {
+        "prompt": "Which meaning matches what you heard?",
+        "clip": "苹果",
+        "options": [
+          "This apple",
+          "Apple",
+          "That apple"
+        ],
+        "answer": "Apple",
+        "feedback": "苹果 means apple."
+      }
+    ],
+    "guide": [
+      "这 points to something near you. 那 points to something farther away.",
+      "Use 这个苹果 for this apple and 那个苹果 for that apple."
+    ]
+  },
+  {
+    "id": "picture-actions",
+    "title": "Describe a scene",
+    "examples": [
+      [
+        "Write characters",
+        "写字",
+        "xiě zì"
+      ],
+      [
+        "Read a book",
+        "看书",
+        "kàn shū"
+      ],
+      [
+        "Is writing characters",
+        "在写字",
+        "zài xiě zì"
+      ],
+      [
+        "Is reading a book",
+        "在看书",
+        "zài kàn shū"
+      ]
+    ],
+    "questions": [
+      {
+        "picture": "writing-characters",
+        "prompt": "Which phrase describes what the person is doing?",
+        "options": [
+          "在看书",
+          "在写字",
+          "看书"
+        ],
+        "answer": "在写字",
+        "feedback": "在写字 means is writing characters."
+      },
+      {
+        "prompt": "Which meaning matches what you heard?",
+        "clip": "写字",
+        "options": [
+          "Read a book",
+          "Write characters",
+          "Is writing characters"
+        ],
+        "answer": "Write characters",
+        "feedback": "写字 means write characters."
+      }
+    ],
+    "guide": [
+      "Use 在 before an action to say it is happening now.",
+      "Say what you see in the picture using 在写字."
+    ]
+  }
+]

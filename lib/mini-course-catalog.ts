@@ -1,3 +1,4 @@
+import chineseWithoutTranslation from "../content/course/mini-courses/chinese-without-translation.json";
 import manyUsesOfLe from "../content/course/mini-courses/the-many-uses-of-le.json";
 import chineseHomophones from "../content/course/mini-courses/chinese-homophones.json";
 import survivalChinese from "../content/course/mini-courses/survival-chinese.json";
@@ -317,7 +318,20 @@ export const manyUsesOfLeCourse = {
   chapters: manyUsesOfLe,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse] as const;
+export const chineseWithoutTranslationCourse = {
+  id: "chinese-without-translation",
+  title: "Chinese Without Translation",
+  description: "Connect Mandarin directly to people, objects and actions in illustrated scenes.",
+  intro: "Look closely at each picture and match what you see to Mandarin. You can turn off English meanings at the top to practise making the connection directly.",
+  tip: "Before you look at the options, try naming one thing you see in Mandarin.",
+  review: "Look around you and say one thing, one colour and one action in Mandarin.",
+  audioRoot: "/mini-courses/chinese-without-translation",
+  pendingEntries: ["picture-drinks-03", "picture-drinks-04", "picture-colours-01", "picture-colours-02", "picture-colours-04", "picture-position-02", "picture-position-03", "picture-actions-01", "picture-actions-02", "picture-actions-03", "picture-actions-04"],
+  pendingPractice: ["picture-actions"],
+  chapters: chineseWithoutTranslation,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { MiniCoursePicture } from "@/components/learn/MiniCoursePicture";
 import { useEffect, useRef, useState } from "react";
 import { AudioPromptPlayer, stopAudioPlaybackGroup } from "@/components/exam/AudioPromptPlayer";
 import { LessonStampBurst } from "@/components/learn/LessonStampBurst";
@@ -64,6 +65,7 @@ function Quiz({ courseId, chapterIds }: { courseId: string; chapterIds: string[]
         {question.audio && <AudioPromptPlayer key={question.id} recordingOnly playbackGroup="mini-course" preload="none" audioUrl={question.audio} speechText="" label="Hear the question" />}
         <fieldset key={question.id} disabled={busy} className="space-y-2">
           <legend className="font-semibold"><RubyText text={question.prompt} /></legend>
+          <MiniCoursePicture pictureKey={question.picture} />
           {question.options.map(option => <label key={option} className="flex min-h-11 items-center gap-2 rounded-lg border border-ink/20 px-3">
             <input type="radio" name="final-quiz-answer" checked={quiz.answers[question.id] === option} onChange={() => quiz.answer(option)} />
             <span className="min-w-0"><RubyText text={option} />{quizEnglish(option) && <span data-english-gloss className="block text-sm font-normal text-ink/75">{quizEnglish(option)}</span>}</span>

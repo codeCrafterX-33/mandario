@@ -151,7 +151,7 @@ async function saveProgress(request: Request) {
         return items;
       }
       return NextResponse.json({ attempt: randomUUID(), ...quizHistory(completed),
-        questions: shuffle(quiz.questions.map(({ id, prompt, audio, options }) => ({ id, prompt, audio, options: shuffle([...options]) }))),
+        questions: shuffle(quiz.questions.map(({ id, prompt, audio, options, picture }) => ({ id, prompt, audio, picture, options: shuffle([...options]) }))),
       });
     }
     if (typeof body.attempt !== "string" || !/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(body.attempt) ||

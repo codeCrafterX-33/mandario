@@ -224,8 +224,22 @@ const reading: Record<string, string[]> = {
     "particle-le-duration|Which sentence usually implies a stay continuing into the present?|我在这里住了三年了|我买了一本书|昨天我看了一部电影|The final 了 presents the three-year duration as current.",
     "particle-le-duration|How long has the person lived here in 我在这里住了三年了?|Three years|Three days|Three months|三年 is three years.",
   ],
+  "chinese-without-translation": [
+    "picture-people|Which word fits the person standing by the board?|老师|学生|朋友|老师 names the teacher leading the class.|teacher-and-student",
+    "picture-people|Which word fits the person seated at the desk?|学生|老师|同学们|学生 names a student.|teacher-and-student",
+    "picture-drinks|Which word names the drink with loose leaves beside it?|茶|咖啡|牛奶|The loose leaves clue you in to 茶.|tea-and-coffee",
+    "picture-drinks|Which phrase fits the tall mug beside the beans?|一杯咖啡|一杯茶|一杯水|一杯 gives the amount, and 咖啡 names the drink.|tea-and-coffee",
+    "picture-colours|What colour is the bicycle on the right?|绿色|红色|蓝色|绿色 describes the bicycle on the right.|red-bicycle",
+    "picture-colours|Which phrase describes the bicycle on the left?|红色的自行车|绿色的自行车|红色的书包|红色 tells you the colour, and 自行车 names the bicycle.|red-bicycle",
+    "picture-colours|Both objects with wheels belong to which category?|自行车|书包|桌子|自行车 is the word you can use for either bicycle.|red-bicycle",
+    "picture-position|From the pointer’s viewpoint, which phrase fits the single apple in front?|这个苹果|那个苹果|这个杯子|这 refers to the apple close to the pointer.|near-and-far-apples",
+    "picture-position|Which word names the surface that holds the fruit?|桌子|书包|衣服|桌子 names the table under the fruit.|near-and-far-apples",
+    "picture-actions|Which phrase matches the action happening now?|在写字|在看书|在喝茶|The pen is moving on the page, so 在写字 fits.|writing-characters",
+    "picture-actions|How would you describe the activity using just the verb and its object?|写字|看书|喝茶|写字 pairs writing with 字, the characters.|writing-characters",
+  ],
 };
 const listening: Record<string, string[]> = {
+  "chinese-without-translation": ["picture-people", "picture-drinks", "picture-colours", "picture-position"],
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
   "chinese-tones": ["four-tones", "level-rising", "low", "neutral"],
   "mastering-pinyin": ["air", "front", "nasals", "rounded"],
@@ -249,8 +263,8 @@ export function miniCourseQuiz(courseId: string) {
   const course = miniCourses.find(c => c.id === courseId);
   if (!course || !reading[courseId]) return null;
   const questions = reading[courseId].map((row, id) => {
-    const [chapter, prompt, answer, distractorA, distractorB, feedback] = row.split("|");
-    return { id, chapter, prompt, answer, options: [answer, distractorA, distractorB], audio: null as string | null, feedback };
+    const [chapter, prompt, answer, distractorA, distractorB, feedback, picture] = row.split("|");
+    return { id, chapter, prompt, answer, options: [answer, distractorA, distractorB], audio: null as string | null, feedback, picture: picture || undefined };
   });
   for (const chapterId of listening[courseId]) {
     const chapter = course.chapters.find(ch => ch.id === chapterId)!;
@@ -259,11 +273,11 @@ export function miniCourseQuiz(courseId: string) {
       ? `/mini-courses/final-quiz/chinese-tones/${chapterId}.mp3`
       : chapterAudio(course, chapter).practice;
     questions.push({ id: questions.length, chapter: chapter.id, prompt: question.prompt,
-      answer: question.answer, options: question.options, feedback: question.feedback, audio });
+      answer: question.answer, options: question.options, feedback: question.feedback, audio, picture: undefined });
   }
   return { course, questions };
 }
 
-export type QuizQuestion = Pick<NonNullable<ReturnType<typeof miniCourseQuiz>>["questions"][number], "id" | "prompt" | "options" | "audio">;
+export type QuizQuestion = Pick<NonNullable<ReturnType<typeof miniCourseQuiz>>["questions"][number], "id" | "prompt" | "options" | "audio" | "picture">;
 export type QuizResult = { score: number; attempts: number; best: number; completedSteps: string[];
   review: { id: number; answer: string; feedback: string; chapter: string; title: string }[] };
