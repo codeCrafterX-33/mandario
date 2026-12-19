@@ -263,8 +263,22 @@ const reading: Record<string, string[]> = {
     "idiom-sheep|What is the point of repairing the pen after a sheep is gone?|Prevent the other sheep from escaping|Make the lost sheep return on its own|Make the pen more decorative|A prompt repair can prevent a repeat of the loss.",
     "idiom-sheep|Which next step best illustrates 亡羊补牢 after missing a deadline?|Set reminders so future deadlines are visible|Wait for someone to extend every deadline|Add a decorative cover to the late report|The reminder addresses the cause of the setback.",
   ],
+  "chinese-listening-bootcamp": [
+    "bootcamp-phone|You heard 晚上我再给你打电话吧. What should you expect?|Another call this evening|A call that already happened yesterday|A call at noon|晚上 gives the time and 再 signals another call.",
+    "bootcamp-phone|对不起，刚才没接到你的电话 is a normal response to which situation?|They missed your call|They answered immediately|They want to borrow a phone|没接到 tells you the call did not reach them.",
+    "bootcamp-hours|In 从上午十一点半到下午一点半, what identifies the ending time?|It follows the word for ‘to’|It follows the word for ‘from’|It has the higher number|从 opens the range and 到 introduces the endpoint.",
+    "bootcamp-hours|A notice gives 11:30 in the morning and 1:30 in the afternoon. What is the length of that interval?|Two hours|One hour|Three hours|The range crosses noon, from 11:30 to 13:30.",
+    "bootcamp-route|In 先去银行，然后去书店, which stop comes first?|The bank|The bookstore|The café|先 introduces the first stop.",
+    "bootcamp-route|Someone says 然后左拐一直走. How would you draw that part of the route?|Turn left, then go straight|Turn right, then stop|Go straight, then turn right|左拐 is the turn and 一直走 continues straight.",
+    "bootcamp-story|In a story, what does 后来 tell you to listen for?|A later event|The starting situation|An exact place name|后来 shifts the story forward in time.",
+    "bootcamp-story|他原来住在上海，后来通过工作调动搬到北京了. What caused his move?|A transfer at work|A holiday|A change in the weather|工作调动 explains why he moved.",
+    "bootcamp-interview|A speaker says 不冷不热 when explaining their favourite season. What are they describing?|Mild weather|Very cold weather|Very hot weather|They say the weather is neither cold nor hot.",
+    "bootcamp-interview|You just heard the interviewer ask a question. What should you listen for in the next voice?|The guest’s answer and reason|A repeat of the greeting only|A list of unrelated facts|The question gives a topic. The other voice supplies the answer.",
+    "bootcamp-interview|You understood the topic but missed one reason at normal speed. What’s a good next pass?|Listen for the reason, then return to normal speed|Try translating every word before replaying|Skip to an unrelated conversation|A narrow replay target helps you isolate the detail you missed.",
+  ],
 };
 const listening: Record<string, string[]> = {
+  "chinese-listening-bootcamp": ["bootcamp-phone", "bootcamp-route", "bootcamp-story", "bootcamp-interview"],
   "chinese-idioms": ["idiom-snake", "idiom-rabbit", "idiom-frog", "idiom-sheep"],
   "think-like-a-native-speaker": ["register-requests", "register-reassure", "register-agree", "register-repair"],
   "chinese-without-translation": ["picture-people", "picture-drinks", "picture-colours", "picture-position"],

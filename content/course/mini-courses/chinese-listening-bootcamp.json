@@ -1,0 +1,247 @@
+[
+  {
+    "id": "bootcamp-phone",
+    "title": "Catch the point of a call",
+    "guide": [
+      "On the first pass, listen for why the person called. A greeting can be quick and quiet. Give more attention to the words that identify the action.",
+      "On the second pass, pin down the timing. Try the recording at 0.8×, then hear it again at normal speed."
+    ],
+    "examples": [
+      [
+        "The caller asks why the listener didn’t pick up.",
+        "喂，我刚才给你打电话，你怎么没接？在忙什么呢？",
+        "wéi wǒ gāng cái gěi nǐ dǎ diàn huà nǐ zěn me méi jiē zài máng shén me ne"
+      ],
+      [
+        "The other person apologises for missing the call.",
+        "对不起，刚才没接到你的电话。",
+        "duì bu qǐ gāng cái méi jiē dào nǐ de diàn huà"
+      ],
+      [
+        "The caller offers to call again tonight.",
+        "晚上我再给你打电话吧。",
+        "wǎn shang wǒ zài gěi nǐ dǎ diàn huà ba"
+      ],
+      [
+        "The caller asks the other person to return the call.",
+        "我现在在上课，下课以后你再给我打电话吧。",
+        "wǒ xiàn zài zài shàng kè xià kè yǐ hòu nǐ zài gěi wǒ dǎ diàn huà ba"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which piece of information is most useful for deciding when to expect a call?",
+        "options": [
+          "The greeting",
+          "The time expression",
+          "The speaker’s name"
+        ],
+        "answer": "The time expression",
+        "feedback": "The time expression helps answer the listening task."
+      },
+      {
+        "prompt": "When does the person offer to call back?",
+        "clip": "晚上我再给你打电话吧。",
+        "options": [
+          "In the morning",
+          "Tonight",
+          "At noon"
+        ],
+        "answer": "Tonight",
+        "feedback": "The first word, 晚上, means tonight or in the evening."
+      }
+    ]
+  },
+  {
+    "id": "bootcamp-hours",
+    "title": "Pick out times and places",
+    "guide": [
+      "Listen for the place first. Next pick out the start time and the end time. If you miss one number, listen again for just that number.",
+      "Pair each number with its time-of-day word. A time heard by itself can be misleading if a notice gives both a morning and an afternoon time."
+    ],
+    "examples": [
+      [
+        "The school canteen opens from 11:30 a.m. to 1:30 p.m.",
+        "学校食堂从上午十一点半到下午一点半开门。",
+        "xué xiào shí táng cóng shàng wǔ shí yī diǎn bàn dào xià wǔ yì diǎn bàn kāi mén"
+      ],
+      [
+        "It takes five minutes to walk from the dorm to the classroom.",
+        "从宿舍到教室走路五分钟。",
+        "cóng sù shè dào jiào shì zǒu lù wǔ fēn zhōng"
+      ],
+      [
+        "The library closes at five this afternoon because of a meeting.",
+        "今天下午有会，图书馆五点关门。",
+        "jīn tiān xià wǔ yǒu huì tú shū guǎn wǔ diǎn guān mén"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "What do you need to catch if a notice gives two opening hours?",
+        "options": [
+          "Only the largest number spoken",
+          "Which time is the start and which is the end",
+          "The number of syllables in the place name"
+        ],
+        "answer": "Which time is the start and which is the end",
+        "feedback": "Which time is the start and which is the end helps answer the listening task."
+      },
+      {
+        "prompt": "When does the canteen close?",
+        "clip": "学校食堂从上午十一点半到下午一点半开门。",
+        "options": [
+          "11:30 a.m.",
+          "1:30 p.m.",
+          "1:30 a.m."
+        ],
+        "answer": "1:30 p.m.",
+        "feedback": "下午一点半 is 1:30 p.m. It follows 到, which marks the end of the time range."
+      }
+    ]
+  },
+  {
+    "id": "bootcamp-route",
+    "title": "Follow directions in order",
+    "guide": [
+      "Listen for the first step before trying to remember the route. A place name can anchor the first action in your memory.",
+      "Use the transition to find the second step. Mentally draw the route as you listen and compare it with the transcript afterward."
+    ],
+    "examples": [
+      [
+        "Take the subway to the east gate, then turn left and go straight.",
+        "你先坐地铁到东门，然后左拐一直走就到了！",
+        "nǐ xiān zuò dì tiě dào dōng mén rán hòu zuǒ guǎi yì zhí zǒu jiù dào le"
+      ],
+      [
+        "Go to the bank first, then go to the bookstore.",
+        "先去银行，然后去书店。",
+        "xiān qù yín háng rán hòu qù shū diàn"
+      ],
+      [
+        "Turn right at the bank and the bookstore is beside the café.",
+        "到银行以后右拐，书店就在咖啡馆旁边。",
+        "dào yín háng yǐ hòu yòu guǎi shū diàn jiù zài kā fēi guǎn páng biān"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which detail helps you remember the order of a route?",
+        "options": [
+          "The total number of words spoken",
+          "The words that mark the first and next actions",
+          "Whether the speaker greets you"
+        ],
+        "answer": "The words that mark the first and next actions",
+        "feedback": "The words that mark the first and next actions helps answer the listening task."
+      },
+      {
+        "prompt": "What should the listener do after reaching the east gate?",
+        "clip": "你先坐地铁到东门，然后左拐一直走就到了！",
+        "options": [
+          "Turn right and go straight",
+          "Turn left and go straight",
+          "Get on another subway train"
+        ],
+        "answer": "Turn left and go straight",
+        "feedback": "然后 introduces what comes next. 左拐 means turn left."
+      }
+    ]
+  },
+  {
+    "id": "bootcamp-story",
+    "title": "Follow a change in a story",
+    "guide": [
+      "Listen for the speaker’s situation at the start, then notice when it changes. On a first pass, a simple before-and-after summary is enough.",
+      "Replay at natural speed and catch why the change happened. The event between the two states often supplies the answer."
+    ],
+    "examples": [
+      [
+        "The speaker was nervous until the audience applauded.",
+        "刚开始有点儿紧张，后来听见观众的掌声，就不紧张了！真是难忘的一晚。",
+        "gāng kāi shǐ yǒu diǎnr jǐn zhāng hòu lái tīng jiàn guān zhòng de zhǎng shēng jiù bù jǐn zhāng le zhēn shì nán wàng de yì wǎn"
+      ],
+      [
+        "He used to live in Shanghai, then moved to Beijing for work.",
+        "他原来住在上海，后来通过工作调动搬到北京了。",
+        "tā yuán lái zhù zài shàng hǎi hòu lái tōng guò gōng zuò diào dòng bān dào běi jīng le"
+      ],
+      [
+        "At first the speaker couldn't find the classroom, but a classmate helped.",
+        "刚开始我找不到教室，后来有个同学带我过去。",
+        "gāng kāi shǐ wǒ zhǎo bú dào jiào shì hòu lái yǒu ge tóng xué dài wǒ guò qù"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "If a story says someone stopped feeling nervous, what should you listen for on replay?",
+        "options": [
+          "The character’s name only",
+          "The event that changed how they felt",
+          "Every number in the story"
+        ],
+        "answer": "The event that changed how they felt",
+        "feedback": "The event that changed how they felt helps answer the listening task."
+      },
+      {
+        "prompt": "What helped the speaker feel less nervous?",
+        "clip": "刚开始有点儿紧张，后来听见观众的掌声，就不紧张了！真是难忘的一晚。",
+        "options": [
+          "Leaving the room",
+          "Hearing the audience applaud",
+          "Practising the speech alone"
+        ],
+        "answer": "Hearing the audience applaud",
+        "feedback": "The change follows 听见观众的掌声, hearing the audience’s applause."
+      }
+    ]
+  },
+  {
+    "id": "bootcamp-interview",
+    "title": "Separate an opinion from its reason",
+    "guide": [
+      "Listen for what the speaker prefers, then for the reason. A question and an answer can contain the same topic, but the answer is where the preference appears.",
+      "For a natural-speed pass, listen to the two clips in order. Summarise the answer in a few words before reading the transcript."
+    ],
+    "examples": [
+      [
+        "The interviewer asks about a favourite season.",
+        "你最喜欢北京的哪个季节？",
+        "nǐ zuì xǐ huan běi jīng de nǎ ge jì jié"
+      ],
+      [
+        "The guest likes autumn because the weather is mild.",
+        "我最喜欢秋天，不冷不热，天气非常舒服。",
+        "wǒ zuì xǐ huan qiū tiān bù lěng bú rè tiān qì fēi cháng shū fu"
+      ],
+      [
+        "The guest likes spring because they can walk outside.",
+        "我最喜欢春天，天气暖和，我可以在外面散步。",
+        "wǒ zuì xǐ huan chūn tiān tiān qì nuǎn huo wǒ kě yǐ zài wài miàn sàn bù"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "If you already heard which season the speaker prefers, what should you focus on next?",
+        "options": [
+          "The speaker’s name",
+          "The reason for their preference",
+          "The interview greeting"
+        ],
+        "answer": "The reason for their preference",
+        "feedback": "The reason for their preference helps answer the listening task."
+      },
+      {
+        "prompt": "Why does the guest prefer autumn?",
+        "clip": "我最喜欢秋天，不冷不热，天气非常舒服。",
+        "options": [
+          "They enjoy heavy rain",
+          "The weather is neither cold nor hot",
+          "The days are very hot"
+        ],
+        "answer": "The weather is neither cold nor hot",
+        "feedback": "不冷不热 gives the guest’s reason. The weather is mild."
+      }
+    ]
+  }
+]

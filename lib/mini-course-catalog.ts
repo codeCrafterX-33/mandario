@@ -1,3 +1,4 @@
+import listeningBootcamp from "../content/course/mini-courses/chinese-listening-bootcamp.json";
 import idioms from "../content/course/mini-courses/chinese-idioms.json";
 import nativeSpeaker from "../content/course/mini-courses/think-like-a-native-speaker.json";
 import chineseWithoutTranslation from "../content/course/mini-courses/chinese-without-translation.json";
@@ -358,7 +359,19 @@ export const chineseIdiomsCourse = {
   chapters: idioms,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse, nativeSpeakerCourse, chineseIdiomsCourse] as const;
+export const listeningBootcampCourse = {
+  id: "chinese-listening-bootcamp",
+  title: "Chinese Listening Bootcamp",
+  description: "Build from short calls and notices to natural-speed stories and interviews.",
+  intro: "Start with the gist, then replay for one detail at a time. Try 0.8× when you need it and work back up to normal speed.",
+  tip: "Before pressing play, decide what you’re listening for. Try catching who, when or why before opening the transcript.",
+  review: "Replay the longest passage at normal speed and give a one-sentence summary before checking the transcript.",
+  audioRoot: "/mini-courses/chinese-listening-bootcamp",
+  pendingEntries: ["bootcamp-phone-04", "bootcamp-hours-03", "bootcamp-route-03", "bootcamp-story-03", "bootcamp-interview-03"],
+  chapters: listeningBootcamp,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse, chineseWithoutTranslationCourse, nativeSpeakerCourse, chineseIdiomsCourse, listeningBootcampCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

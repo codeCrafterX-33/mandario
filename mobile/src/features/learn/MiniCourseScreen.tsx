@@ -126,6 +126,7 @@ function FinalQuiz({ courseId, userId, getToken, unlocked, saved, pinyin, showEn
   onSave: (steps: string[], passed: boolean) => void;
 }) {
   const [audioError, setAudioError] = useState(false);
+  const [speed, setSpeed] = useState(1);
   const quiz = useMiniCourseQuiz(async payload => apiFetch("/api/learn/progress", {
     method: "POST",
     token: await getToken(),
@@ -156,10 +157,18 @@ function FinalQuiz({ courseId, userId, getToken, unlocked, saved, pinyin, showEn
         <Text style={styles.body} accessibilityLiveRegion="polite">Question {quiz.index + 1} of 15 · {quiz.count} answered</Text>
         <CourseRubyText text={question.prompt} style={styles.subheading} showPinyin={pinyin} readingSize={11} />
         <PicturePrompt pictureKey={question.picture} />
-        {question.audio && <Control label="Hear the question" onPress={() => {
-          setAudioError(false);
-          void audio.play({ url: question.audio!, text: "", recordingOnly: true, onError: () => setAudioError(true) });
-        }} />}
+        {question.audio && <View style={styles.options}>
+          <Control label={audio.isPlaying ? "Stop audio" : "Hear the question"} onPress={() => {
+            if (audio.isPlaying) {
+              audio.stop();
+              return;
+            }
+            setAudioError(false);
+            void audio.play({ url: question.audio, text: "", rate: speed, allowPause: true, recordingOnly: true,
+              onError: () => setAudioError(true) });
+          }} />
+          <SpeedControl speed={speed} onChange={next => { setSpeed(next); audio.changeRate(next); }} />
+        </View>}
         {audioError && <Text style={styles.body} accessibilityRole="alert">Audio couldn’t load. Try again.</Text>}
         {question.options.map(option => {
           const selected = quiz.answers[question.id] === option;
@@ -266,11 +275,7 @@ function Chapter({ course, chapter, pinyin, showEnglish, earned, canSave, collec
       </View>
       {course.audioRoot && <>
       {clips.sequence && <Control label="Hear the examples" onPress={() => playClip(clips.sequence, chapter.examples.map(([, text]) => text).join("。"), true)} />}
-      <Control label={`Playback speed: ${speed}×`} onPress={() => {
-        const next = speed === 1 ? 0.8 : 1;
-        setSpeed(next);
-        audio.changeRate(next);
-      }} />
+      <SpeedControl speed={speed} onChange={next => { setSpeed(next); audio.changeRate(next); }} />
       {audio.isPlaying && <Control label="Stop audio" onPress={audio.stop} />}
       </>}
       {audioError && <Text accessibilityRole="alert" style={styles.body}>Audio couldn’t load. Try again.</Text>}
@@ -312,6 +317,10 @@ function Chapter({ course, chapter, pinyin, showEnglish, earned, canSave, collec
       )}
     </>
   );
+}
+
+function SpeedControl({ speed, onChange }: { speed: number; onChange: (next: number) => void }) {
+  return <Control label={`Playback speed: ${speed}×`} onPress={() => onChange(speed === 1 ? 0.8 : 1)} />;
 }
 
 function Control({ label, onPress, disabled }: { label: string; onPress: () => void; disabled?: boolean }) {
