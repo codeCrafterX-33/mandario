@@ -4,6 +4,8 @@ import { WebScreenSkeleton } from '@/components/ui/WebScreenSkeleton';
 import { PenLine } from 'lucide-react';
 import { getLearningProgressUserId } from '@/lib/clerk-user-sync';
 import { loadStudyNextProgress } from '@/lib/study-next-progress';
+import { miniCourses, miniCourseProgressSlug } from '@/lib/mini-course-catalog';
+import { MiniCourseCard, MiniCourseCardProgress } from '@/components/learn/MiniCourseCard';
 import { chooseStudyAction } from '@/lib/study-next-action';
 import { findCourseResume } from '@/lib/course-resume';
 import { ContinueLearning } from '@/components/learn/ContinueLearning';
@@ -62,11 +64,28 @@ export default async function LearnPage({
               Pick a structured textbook track below to open its interactive 3D shelf,
               spoken tone labs, stroke practice, and real-world checkpoints.
             </p>
-            <Link className="lib-back-link" href="/learn/placement">Find my HSK level →</Link>
+            <div className="mt-3 flex flex-wrap justify-center gap-2">
+              <Link className="lib-back-link" href="/learn/placement">Find my HSK level →</Link>
+              <Link className="lib-back-link" href="/learn/mini-courses">Browse mini-courses →</Link>
+            </div>
           </header>
           <Suspense fallback={<WebScreenSkeleton variant="cards" count={2} label="Loading courses" decorative />}>
             {data.then(libraryBooks)}
           </Suspense>
+          <section id="mini-courses" aria-labelledby="mini-courses-heading" className="mt-12 scroll-mt-28 border-t border-ink/20 pt-7">
+            <h2 id="mini-courses-heading" className="font-serif text-3xl text-ink">Mini-courses</h2>
+            <div className="mt-4 space-y-4">
+              {miniCourses.map((course) => (
+                <MiniCourseCard key={course.id} course={course} progress={userId && (
+                  <Suspense fallback={null}>
+                    {data.then(({ savedProgress }) => (
+                      <MiniCourseCardProgress course={course} completed={savedProgress[miniCourseProgressSlug(course.id)]} />
+                    ))}
+                  </Suspense>
+                )} />
+              ))}
+            </div>
+          </section>
         </div>
       </main>
     );
