@@ -46,6 +46,7 @@ test("the audio route preserves track and voice precedence and routes migrated c
   for (const { text, role, track } of [
     { text: "你好！", role: "male", track: "elementary-1" },
     { text: "你好！", role: "male", track: "hsk-6" },
+    { text: "麻", role: "female", track: "hsk-1" },
     { text: "你好", role: "female", track: "hsk-4" },
   ] as const) {
     const expected = resolveCourseAudioUrl(text, role, track);
@@ -91,7 +92,7 @@ test("native audio URL lookup uses the same published recording and requires a s
   assert.equal((await signedOut.GET(request(`${path}&format=url`))).status, 401);
 });
 
-test("direct course R2 playback requires an allowlisted Elementary key", async () => {
+test("direct course R2 playback requires an allowlisted course key", async () => {
   const validKey = "course/elementary-1/" + "a".repeat(64) + ".mp3";
   const url = (key: string) => "/api/audio/vocabulary?" + new URLSearchParams({ key });
   let recording = url(validKey);
@@ -101,7 +102,7 @@ test("direct course R2 playback requires an allowlisted Elementary key", async (
     [resolve("lib/course-audio.ts")]: { resolveCourseAudioUrl: () => recording },
     [resolve("lib/r2-vocabulary.ts")]: {
       audioObjectPlaybackUrl: url,
-      isPlayableAudioKey: (key: string) => key === validKey,
+      isCourseAudioKey: (key: string) => key === validKey,
       vocabularyPlaybackUrl: (url: string) => url,
     },
   });

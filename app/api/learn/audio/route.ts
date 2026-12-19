@@ -1,4 +1,4 @@
-import { audioObjectPlaybackUrl, isPlayableAudioKey, vocabularyPlaybackUrl } from "@/lib/r2-vocabulary";
+import { audioObjectPlaybackUrl, isCourseAudioKey, vocabularyPlaybackUrl } from "@/lib/r2-vocabulary";
 import { auth } from "@clerk/nextjs/server";
 import { isCourseTrackId } from "@/lib/chinese-course-types";
 import { resolveCourseAudioUrl } from "@/lib/course-audio";
@@ -36,7 +36,7 @@ export async function GET(request: Request) {
   }
   if (url.origin === "https://mandario.invalid" && url.pathname === "/api/audio/vocabulary") {
     const key = url.searchParams.get("key");
-    if (key && /^course\/elementary-1\/[a-f0-9]{64}\.mp3$/.test(key) && isPlayableAudioKey(key)) {
+    if (key && isCourseAudioKey(key)) {
       return respond(audioObjectPlaybackUrl(key));
     }
   }

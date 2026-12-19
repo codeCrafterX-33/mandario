@@ -11,7 +11,7 @@ import type { CourseVoiceRole } from "./course-audio-request";
 
 export type { CourseVoiceRole } from "./course-audio-request";
 
-const manifestsByTrack: Record<CourseTrackId, Record<string, string>> = {
+export const manifestsByTrack: Record<CourseTrackId, Record<string, string>> = {
   "elementary-1": elementaryAudioManifest,
   "hsk-1": hsk1AudioManifest,
   "hsk-2": hsk2AudioManifest,
