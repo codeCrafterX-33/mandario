@@ -65,7 +65,7 @@ export const timeAndDatesCourse = {
   tip: "Look at the clock and say the time in Mandarin. Now imagine a friend asks when you’re free tomorrow.",
   review: "Try inviting a friend to meet this weekend. Give the day, time of day and hour in that order.",
   audioRoot: "/mini-courses/time-and-dates",
-  pendingEntries: ["clock-04", "birthdays-02", "birthdays-03", "birthdays-04", "meetings-06"],
+  pendingEntries: ["birthdays-02"],
   chapters: timeAndDates,
 };
 
@@ -77,7 +77,7 @@ export const measureWordsCourse = {
   tip: "Look around you and pick three things to count. Say the number, the measure word, then the thing.",
   review: "Try ordering two drinks and asking for three tickets in Mandarin.",
   audioRoot: "/mini-courses/measure-words",
-  pendingEntries: ["classifier-basics-04", "classifier-basics-05", "books-and-sheets-03", "books-and-sheets-04", "books-and-sheets-05", "containers-02", "containers-03", "containers-04", "clothing-02", "clothing-03", "clothing-05", "animals-and-guests-02", "animals-and-guests-03", "animals-and-guests-04", "animals-and-guests-05", "point-and-ask-02", "point-and-ask-03", "point-and-ask-04", "point-and-ask-05"],
+  pendingEntries: ["classifier-basics-05", "books-and-sheets-03", "clothing-02", "clothing-05", "animals-and-guests-04", "animals-and-guests-05", "point-and-ask-02", "point-and-ask-03", "point-and-ask-04", "point-and-ask-05"],
   pendingPractice: ["classifier-basics", "clothing"],
   chapters: measureWords,
 };
@@ -116,7 +116,7 @@ export const orderingFoodCourse = {
   tip: "Pick a dish and a drink. Say how many servings you want before you practise the whole order.",
   review: "Try ordering a meal, asking about an ingredient and asking for the bill.",
   audioRoot: "/mini-courses/ordering-food",
-  pendingEntries: ["food-menu-05", "food-order-04", "food-drinks-05", "food-ingredients-02", "food-bill-04", "food-bill-05"],
+  pendingEntries: ["food-menu-05", "food-drinks-05", "food-ingredients-02", "food-bill-04", "food-bill-05"],
   chapters: orderingFood,
 };
 
