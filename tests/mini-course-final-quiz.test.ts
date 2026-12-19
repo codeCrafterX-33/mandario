@@ -16,3 +16,16 @@ test("each available course has 15 reviewable questions and four bundled listeni
     }
   }
 });
+
+
+test("all Hanzi options in chapter practice and final quizzes have English meanings", async () => {
+  const { quizEnglish } = await import("../lib/mini-course-quiz-english");
+  for (const course of miniCourses) {
+    const questions = [...miniCourseQuiz(course.id)!.questions, ...course.chapters.flatMap(chapter => chapter.questions)];
+    for (const question of questions) {
+      for (const option of question.options) {
+        if (/\p{Script=Han}/u.test(option)) assert.ok(quizEnglish(option)?.trim(), `${course.id}: ${option}`);
+      }
+    }
+  }
+});

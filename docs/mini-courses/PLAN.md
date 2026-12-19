@@ -19,6 +19,7 @@ The shared catalog groups mini-courses by learner goal on desktop web, mobile we
 Keep chapter stamps and their progress count. Collect every chapter stamp to unlock the Final Quiz. A score of at least 12 of 15 (80%) earns the named course mastery stamp. Learners who completed chapters before the quiz was added keep those stamps and can open the quiz immediately.
 
 - Give every course 15 questions, including recording-based listening and course-specific reading and application. Map every question to a chapter for review.
+- Provide authored English meanings for every Hanzi answer choice, including distractors. Chapter practice shows English by default. The final quiz offers an English switch and displays translations in corrections. Keep the pinyin switch independent.
 - Shuffle question and answer order on each attempt. Allow unlimited retries. Show corrections and chapter links after submission.
 - Check unlock eligibility and score on the server. Save each attempt, best score and passing status in the signed-in learner’s database progress.
 - Show the course stamp on the completion screen and on the course card in Learn and Mini-courses. Celebrate a first pass and respect reduced motion.

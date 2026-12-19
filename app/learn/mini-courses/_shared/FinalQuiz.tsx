@@ -6,6 +6,7 @@ import { LessonStampBurst } from "@/components/learn/LessonStampBurst";
 import { useMiniCourseProgress } from "@/components/learn/MiniCourseProgress";
 import { RubyText } from "@/components/learn/steps/shared";
 import { LaoshiMessage } from "@/components/mascot/LaoshiMessage";
+import { quizEnglish } from "@/lib/mini-course-quiz-english";
 import { useMiniCourseQuiz } from "@/lib/use-mini-course-quiz";
 import { quizHistory } from "@/lib/mini-course-quiz-history";
 
@@ -17,6 +18,7 @@ export function FinalQuiz({ courseId, chapterIds }: { courseId: string; chapterI
 function Quiz({ courseId, chapterIds }: { courseId: string; chapterIds: string[] }) {
   const { userId, mastered, saveQuiz } = useMiniCourseProgress();
   const [burst, setBurst] = useState(false);
+  const [showEnglish, setShowEnglish] = useState(false);
   const quiz = useMiniCourseQuiz(async payload => {
     const response = await fetch("/api/learn/progress", {
       method: "POST",
@@ -50,19 +52,23 @@ function Quiz({ courseId, chapterIds }: { courseId: string; chapterIds: string[]
           {result.review.map(item => <li key={item.id}>
             <p className="font-semibold"><RubyText text={attempt?.questions.find(q => q.id === item.id)?.prompt ?? ""} /></p>
             <p>Correct answer · <RubyText text={item.answer} /></p>
+            {quizEnglish(item.answer) && <p className="text-sm text-ink/75">{quizEnglish(item.answer)}</p>}
             {item.feedback && <p>{item.feedback}</p>}
             <a className="lib-back-link" href={"#" + item.chapter}>Review {item.title}</a>
           </li>)}
         </ul>}
         <button className="learn-secondary-btn" disabled={busy} onClick={() => void quiz.run(false)}>Try again</button>
       </> : question && attempt ? <>
-        <p role="status">Question {quiz.index + 1} of 15 · {quiz.count} answered</p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p role="status">Question {quiz.index + 1} of 15 · {quiz.count} answered</p>
+          <button type="button" role="switch" aria-checked={showEnglish} className="learn-pinyin-toggle min-h-11" onClick={() => setShowEnglish(value => !value)}>English: {showEnglish ? "On" : "Off"}</button>
+        </div>
         {question.audio && <AudioPromptPlayer key={question.id} recordingOnly playbackGroup="mini-course" preload="none" audioUrl={question.audio} speechText="" label="Hear the question" />}
         <fieldset key={question.id} disabled={busy} className="space-y-2">
           <legend className="font-semibold"><RubyText text={question.prompt} /></legend>
           {question.options.map(option => <label key={option} className="flex min-h-11 items-center gap-2 rounded-lg border border-ink/20 px-3">
             <input type="radio" name="final-quiz-answer" checked={quiz.answers[question.id] === option} onChange={() => quiz.answer(option)} />
-            <span className="min-w-0"><RubyText text={option} /></span>
+            <span className="min-w-0"><RubyText text={option} />{showEnglish && quizEnglish(option) && <span className="block text-sm font-normal text-ink/75">{quizEnglish(option)}</span>}</span>
           </label>)}
         </fieldset>
         <div className="flex flex-wrap gap-2">
