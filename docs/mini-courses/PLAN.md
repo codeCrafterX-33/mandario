@@ -75,7 +75,7 @@ This list tracks the remaining recommendations and completed courses beyond the 
 
 ## More distinctive Mandario courses
 
-The chapter counts and build order for these seven proposals are still open.
+The seven courses below are implemented. Audio handoffs track clips still awaiting generation or verification.
 
 | Course | Learner goal |
 | --- | --- |
@@ -121,6 +121,14 @@ Local PDFs live in `reference-assets/mini-courses/` and are ignored by Git. Use 
 | Chinese Internet Slang | Recent dated public usage on two independent Chinese platforms per expression | Record links, dates, audience, meaning and offensiveness. Recheck before release. Older PDFs cannot establish current usage. |
 | Think Like a Native Speaker | MSU 5.2, 7.2 and MIT 11.3 | Check alternative phrasings with contemporary speakers for relationship, region and register. |
 | Chinese Idioms (成语) | [Ministry of Education idiom dictionary](https://dict.idioms.moe.edu.tw/) and MIT background supplement for context | Check origin, meaning, simplified spelling and modern usage for each idiom. Write original stories. |
+
+## Curriculum depth review
+
+The 22 mini-courses teach the specific outcomes in the roadmap. Their knowledge checks and final quizzes measure recognition and comprehension. When reviewing coverage against the source chapters, also check whether learners can produce an answer without choices and transfer the pattern to a new situation.
+
+- Chinese Idioms starts with four illustrated expressions. The daily Learn card reinforces their literal images and practical meanings. A broader reference would need more idioms across situations, independently checked meanings, and original usage examples. [Hanzi Guide](https://www.hanzi.guide/idioms/) is a presentation reference.
+- Listening Bootcamp has recorded comprehension checks across five situations. Its longest practice needs a connected exchange to assess turn-by-turn understanding.
+- For speaking-focused courses, a short unaided task provides a separate check from the multiple-choice final. Examples include ordering a meal from a new menu and asking for directions from an unfamiliar location.
 
 ## Checklist for each course
 

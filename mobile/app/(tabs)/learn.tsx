@@ -1,3 +1,4 @@
+import { DailyIdiom } from "@/features/learn/DailyIdiom";
 import { StudyPainting } from "@/components/StudyPainting";
 import React from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
@@ -54,6 +55,7 @@ function CourseLibrary() {
         )}
         <CourseChooser tracks={data?.tracks} />
         <CourseTools showPracticeCards />
+        <DailyIdiom />
         <MiniCourseShelf />
         <LaoshiMessage message="Pick Mandario HSK for real-world HSK 1–6 proficiency missions, or Elementary Comprehensive I for the 30-lesson university classroom progression." />
       </ScrollView>

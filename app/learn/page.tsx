@@ -1,3 +1,4 @@
+import { DailyIdiom } from "@/components/learn/DailyIdiom";
 import { Suspense } from 'react';
 import Link from 'next/link';
 import { WebScreenSkeleton } from '@/components/ui/WebScreenSkeleton';
@@ -71,6 +72,7 @@ export default async function LearnPage({
           <Suspense fallback={<WebScreenSkeleton variant="cards" count={2} label="Loading courses" decorative />}>
             {data.then(libraryBooks)}
           </Suspense>
+          <DailyIdiom />
           <section id="mini-courses" aria-labelledby="mini-courses-heading" className="mt-12 scroll-mt-28 border-t border-ink/20 pt-7">
             <h2 id="mini-courses-heading" className="font-serif text-3xl text-ink">Mini-courses</h2>
             <Suspense fallback={<MiniCourseShelf />}>
