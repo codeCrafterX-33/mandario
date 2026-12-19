@@ -1,0 +1,267 @@
+[
+  {
+    "id": "particle-le-event",
+    "title": "Report an event",
+    "guide": [
+      "Put 了 directly after an action verb to present the event as a whole. 我买了一本书 reports a purchase.",
+      "The time can come from context. 昨天我看了一部电影 makes the time explicit."
+    ],
+    "examples": [
+      [
+        "Buy",
+        "买",
+        "mǎi"
+      ],
+      [
+        "Yesterday",
+        "昨天",
+        "zuó tiān"
+      ],
+      [
+        "I bought a book",
+        "我买了一本书",
+        "wǒ mǎi le yì běn shū"
+      ],
+      [
+        "I watched a film yesterday",
+        "昨天我看了一部电影",
+        "zuó tiān wǒ kàn le yí bù diàn yǐng"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence reports a purchase?",
+        "options": [
+          "我买了一本书",
+          "我想买一本书",
+          "我还没买书"
+        ],
+        "answer": "我买了一本书",
+        "feedback": "买了 presents the buying as an event that took place."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "昨天",
+        "options": [
+          "Tomorrow",
+          "Yesterday",
+          "Now"
+        ],
+        "answer": "Yesterday",
+        "feedback": "昨天 sets the time. The verb suffix 了 presents the event."
+      }
+    ]
+  },
+  {
+    "id": "particle-le-change",
+    "title": "Announce a new situation",
+    "guide": [
+      "At the end of a sentence, 了 can mark a new situation. 下雨了 tells someone it has started raining or that the rain is now relevant.",
+      "Use 我来晚了 when arriving late and acknowledging the situation. The exact time comes from context."
+    ],
+    "examples": [
+      [
+        "Rain",
+        "下雨",
+        "xià yǔ"
+      ],
+      [
+        "It’s started raining",
+        "下雨了",
+        "xià yǔ le"
+      ],
+      [
+        "I’m late",
+        "我来晚了",
+        "wǒ lái wǎn le"
+      ],
+      [
+        "Sorry, I’m late",
+        "对不起，我来晚了。",
+        "duì bu qǐ wǒ lái wǎn le"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which announcement can tell a friend it has started raining?",
+        "options": [
+          "下雨了",
+          "昨天没下雨",
+          "明天可能下雨"
+        ],
+        "answer": "下雨了",
+        "feedback": "Sentence-final 了 presents the rain as a new situation."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "对不起，我来晚了。",
+        "options": [
+          "I haven’t arrived",
+          "Sorry, I’m late",
+          "I’ll come tomorrow"
+        ],
+        "answer": "Sorry, I’m late",
+        "feedback": "我来晚了 acknowledges that the speaker has arrived late."
+      }
+    ]
+  },
+  {
+    "id": "particle-le-negative",
+    "title": "Say an event hasn’t happened",
+    "guide": [
+      "Use 没 or 没有 before the verb to say an event did not happen. In this pattern leave out the event-marking 了.",
+      "还没 means not yet. 我还没吃饭 tells someone you haven’t eaten yet."
+    ],
+    "examples": [
+      [
+        "Did not or do not have",
+        "没有",
+        "méi yǒu"
+      ],
+      [
+        "Not yet",
+        "还没",
+        "hái méi"
+      ],
+      [
+        "I haven’t eaten yet",
+        "我还没吃饭",
+        "wǒ hái méi chī fàn"
+      ],
+      [
+        "I didn’t buy a book",
+        "我没买书",
+        "wǒ méi mǎi shū"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence means I didn’t buy a book?",
+        "options": [
+          "我没买书",
+          "我买了一本书",
+          "我想买一本书"
+        ],
+        "answer": "我没买书",
+        "feedback": "没 before 买 negates the purchase."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "没有",
+        "options": [
+          "Already",
+          "Did not or do not have",
+          "Will soon"
+        ],
+        "answer": "Did not or do not have",
+        "feedback": "没有 can negate an event or possession."
+      }
+    ]
+  },
+  {
+    "id": "particle-le-soon",
+    "title": "Look ahead with sentence-final 了",
+    "guide": [
+      "了 can appear when something is about to happen. In 快下雨了, 快 means soon and the whole sentence means it is about to rain.",
+      "Compare 已经 (already) with 快 (soon) to see whether a situation is already true or about to become true."
+    ],
+    "examples": [
+      [
+        "Already",
+        "已经",
+        "yǐ jīng"
+      ],
+      [
+        "It’s about to rain",
+        "快下雨了",
+        "kuài xià yǔ le"
+      ],
+      [
+        "I’m about to leave",
+        "我快走了",
+        "wǒ kuài zǒu le"
+      ],
+      [
+        "I’ve already arrived",
+        "我已经到了",
+        "wǒ yǐ jīng dào le"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence says it is about to rain?",
+        "options": [
+          "快下雨了",
+          "昨天没下雨",
+          "我已经到了"
+        ],
+        "answer": "快下雨了",
+        "feedback": "快…了 signals that the event is approaching."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "已经",
+        "options": [
+          "Yesterday",
+          "Already",
+          "Not yet"
+        ],
+        "answer": "Already",
+        "feedback": "已经 means already."
+      }
+    ]
+  },
+  {
+    "id": "particle-le-duration",
+    "title": "Talk about an ongoing duration",
+    "guide": [
+      "我在这里住了三年 can report a three-year period of living here. The context can tell you whether it has ended.",
+      "我在这里住了三年了 presents three years as the duration reached now and normally implies that the speaker still lives here."
+    ],
+    "examples": [
+      [
+        "Live or stay",
+        "住",
+        "zhù"
+      ],
+      [
+        "Three years",
+        "三年",
+        "sān nián"
+      ],
+      [
+        "I lived here for three years",
+        "我在这里住了三年",
+        "wǒ zài zhè lǐ zhù le sān nián"
+      ],
+      [
+        "I’ve lived here for three years and still do",
+        "我在这里住了三年了",
+        "wǒ zài zhè lǐ zhù le sān nián le"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which sentence usually suggests the speaker still lives here?",
+        "options": [
+          "我在这里住了三年了",
+          "我昨天买了一本书",
+          "我还没吃饭"
+        ],
+        "answer": "我在这里住了三年了",
+        "feedback": "The final 了 presents the duration as continuing up to now."
+      },
+      {
+        "prompt": "Listen. Which meaning matches the recording?",
+        "clip": "住",
+        "options": [
+          "Buy",
+          "Live or stay",
+          "Arrive"
+        ],
+        "answer": "Live or stay",
+        "feedback": "住 means live or stay."
+      }
+    ]
+  }
+]

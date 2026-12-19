@@ -1,3 +1,4 @@
+import manyUsesOfLe from "../content/course/mini-courses/the-many-uses-of-le.json";
 import chineseHomophones from "../content/course/mini-courses/chinese-homophones.json";
 import survivalChinese from "../content/course/mini-courses/survival-chinese.json";
 import internetSlang from "../content/course/mini-courses/chinese-internet-slang.json";
@@ -304,7 +305,19 @@ export const chineseHomophonesCourse = {
   chapters: chineseHomophones,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse] as const;
+export const manyUsesOfLeCourse = {
+  id: "the-many-uses-of-le",
+  title: "The Many Uses of 了",
+  description: "Use 了 to report events, announce changes and talk about durations.",
+  intro: "Read five situations where the position of 了 changes what a listener understands.",
+  tip: "Find the verb first. Then check whether 了 follows the verb or comes at the end of the sentence.",
+  review: "Try telling a friend what you did yesterday, what you haven’t done yet and what’s about to happen.",
+  audioRoot: "/mini-courses/the-many-uses-of-le",
+  pendingEntries: ["particle-le-event-03", "particle-le-event-04", "particle-le-change-02", "particle-le-change-03", "particle-le-negative-02", "particle-le-negative-03", "particle-le-negative-04", "particle-le-soon-02", "particle-le-soon-03", "particle-le-soon-04", "particle-le-duration-02", "particle-le-duration-03", "particle-le-duration-04"],
+  chapters: manyUsesOfLe,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse, chineseRadicalsCourse, coloursDescriptionsCourse, everydayExpressionsCourse, internetSlangCourse, survivalChineseCourse, chineseHomophonesCourse, manyUsesOfLeCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

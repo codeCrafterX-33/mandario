@@ -24,7 +24,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 - Check unlock eligibility and score on the server. Save each attempt, best score and passing status in the signed-in learner’s database progress.
 - Show the course stamp on the completion screen and on the course card in Learn and Mini-courses. Celebrate a first pass and respect reduced motion.
 - Verify quiz locking, failed saves, pass and fail, retries, repeat visits and account switches on web and Expo.
-- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The sixteen existing final quizzes reuse 64 recordings and require no additional clips.
+- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The seventeen existing final quizzes reuse 68 recordings and require no additional clips.
 | Final quiz | Reused listening clips |
 | --- | --- |
 | Chinese Numbers | Chapter practice clips for digits, tens, hundreds and thousands |
@@ -43,6 +43,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 | Chinese Internet Slang | Chapter practice clips for 笑、厉害、再见 and 明白 |
 | Survival Chinese | Chapter practice clips for 护照、地址、地铁 and 医院 |
 | Chinese Homophones | Chapter practice clips for 在、坐、书 and 马 |
+| The Many Uses of 了 | Chapter practice clips for 昨天、对不起，我来晚了、没有 and 已经 |
 
 
 ## First eight courses
@@ -79,7 +80,7 @@ The chapter counts and build order for these seven proposals are still open.
 | Course | Learner goal |
 | --- | --- |
 | Chinese Homophones | Built with five chapters and its final quiz. Distinguish similar sounds and use context for identical ones. [Audio handoff](../chinese-homophones-audio-handoff.md). |
-| The Many Uses of 了 | Recognise and use 了 for completed actions and changes of state. |
+| The Many Uses of 了 | Built with five chapters and its final quiz. Report events, changes, negatives and durations. [Audio handoff](../the-many-uses-of-le-audio-handoff.md). |
 | Chinese Without Translation | Connect Mandarin directly to pictures and everyday situations. |
 | Think Like a Native Speaker | Replace textbook expressions with natural Mandarin in conversation. |
 | Chinese Idioms (成语) | Learn the meaning and use of idioms through illustrated short stories. |
@@ -88,7 +89,7 @@ The chapter counts and build order for these seven proposals are still open.
 
 ## Teaching references by course
 
-Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the sixteen built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
+Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the seventeen built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
 
 Local PDFs live in `reference-assets/mini-courses/` and are ignored by Git. Use the linked sources to restore them on another machine.
 

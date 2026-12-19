@@ -211,6 +211,19 @@ const reading: Record<string, string[]> = {
     "homophones-contrasts|Why can you hear a difference between 妈 and 马?|They have different tones|They have different initials|They are identical in sound|妈 has a first tone. 马 has a third tone.",
     "homophones-contrasts|Which pair has exactly the same syllable and tone?|书 and 输|妈 and 马|四 and 十|Both 书 and 输 are shū.",
   ],
+  "the-many-uses-of-le": [
+    "particle-le-event|Where is the event-marking 了 in 我买了一本书?|Immediately after 买|Immediately after 我|At the end after 书|The suffix follows the verb 买.",
+    "particle-le-event|Which sentence reports watching a film yesterday?|昨天我看了一部电影|我想买一本书|我没买书|昨天 gives the time and 看了 reports the event.",
+    "particle-le-event|Does 了 by itself tell the listener the calendar date?|No, use context or a time expression|Yes, it always means yesterday|Yes, it always means today|了 marks how an event or situation is presented. The date comes from context.",
+    "particle-le-change|You look outside and notice the rain has started. What can you say?|下雨了|我没买书|我快走了|The sentence-final 了 tells the listener rain is now relevant.",
+    "particle-le-change|You just arrived after the agreed time. What fits?|我来晚了|我还没吃饭|快下雨了|我来晚了 acknowledges the late arrival.",
+    "particle-le-negative|Which sentence says the speaker has not eaten yet?|我还没吃饭|我已经到了|我快走了|还没 means not yet.",
+    "particle-le-negative|Which word negates the purchase in 我没买书?|没|买|书|没 goes immediately before the verb in this example.",
+    "particle-le-soon|What does 快 signal in 快下雨了?|Soon|Yesterday|Already|快 and final 了 together can signal an event about to happen.",
+    "particle-le-soon|A friend messages 我快走了. What does it mean?|I’m about to leave|I’ve already left|I haven’t eaten yet|快走了 says the departure is approaching.",
+    "particle-le-duration|Which sentence usually implies a stay continuing into the present?|我在这里住了三年了|我买了一本书|昨天我看了一部电影|The final 了 presents the three-year duration as current.",
+    "particle-le-duration|How long has the person lived here in 我在这里住了三年了?|Three years|Three days|Three months|三年 is three years.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -229,6 +242,7 @@ const listening: Record<string, string[]> = {
   "chinese-internet-slang": ["slang-laughter", "slang-praise", "slang-numbers", "slang-initials"],
   "survival-chinese": ["survival-airport", "survival-taxi", "survival-transport", "survival-health"],
   "chinese-homophones": ["homophones-zai", "homophones-zuo", "homophones-shu", "homophones-contrasts"],
+  "the-many-uses-of-le": ["particle-le-event", "particle-le-change", "particle-le-negative", "particle-le-soon"],
 };
 
 export function miniCourseQuiz(courseId: string) {
