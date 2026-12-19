@@ -50,3 +50,7 @@ The final quiz uses the ready practice clips for basic colours, size, comparison
 - `entries/colours-compare-05.mp3` · 这两个一样大 · Gemini batch 180 · `aa97e79aaf9f5138e763bef2576c4691a5dbd7e54e41d420a7fbc45e2f4fcd72`
 - `entries/colours-choose-03.mp3` · 白色的小包 · Gemini batch 180 · `1e1d4d8c5fa70971864b2c2c2f4e22c8f600933f414a2c9e197dda75ba64deb1`
 - `entries/colours-choose-04.mp3` · 我要白色的 · Gemini batch 180 · `73bcb1704e45415927275e6e7a3795b3ffeb15cec1fc02aa179535abecd4b5aa`
+
+## Verified Gemini batch publication
+
+- `entries/colours-size-03.mp3` · 长 · reused Gemini recording from `course/hsk-2/82f72b1d0814ed3638a26eccb90ec85213b5a6e459ecaee800b0dac9ef7dcc2e.mp3` · `82f72b1d0814ed3638a26eccb90ec85213b5a6e459ecaee800b0dac9ef7dcc2e`

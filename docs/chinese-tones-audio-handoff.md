@@ -93,3 +93,9 @@ The other staged tone cuts still require listening review before release.
 - `entries/level-rising-05.mp3` · 珠 · reused Gemini recording from `batch 161, transcript and level contour verified` · `16e981f3e4cae6b25a6a845394d73b8146ac7adeea1512e316c2b1df4c07d797`
 - `entries/low-04.mp3` · 旅行 · reused Gemini recording from `https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353252/mandario/course-audio/hsk-4/word-gemini-0d203f89c078ab43e0ff9304.mp3` · `0d203f89c078ab43e0ff93042d6ac0dd529408588daa54133d50dc1c9c9fe5e4`
 - `entries/changes-04.mp3` · 不忙 · reused Gemini recording from `course/elementary-1/82c089269ef846799f61a49dc874e1113bd2949635603acf3b0ba776a0d4ca99.mp3` · `82c089269ef846799f61a49dc874e1113bd2949635603acf3b0ba776a0d4ca99`
+
+## Verified Gemini batch publication
+
+- `entries/level-rising-03.mp3` · 花 · reused Gemini recording from `course/elementary-1/53081726a8d20c7ee363abf7f09d8bb49a739247ee67f49deb719cea290b87dc.mp3` · `53081726a8d20c7ee363abf7f09d8bb49a739247ee67f49deb719cea290b87dc`
+- `entries/changes-03.mp3` · 不是 · reused Gemini recording from `course/elementary-1/a8cbb9aac0c4437dcf5b4ebed7e235d39a4e4d8b5b6f9c749ac670197fb50bfe.mp3` · `a8cbb9aac0c4437dcf5b4ebed7e235d39a4e4d8b5b6f9c749ac670197fb50bfe`
+- `entries/changes-05.mp3` · 一杯 · reused Gemini recording from `course/hsk-1/abd3786b26c612fccde14c33ea90188579c2d09574797d5fba1c370e33aa1d41.mp3` · `abd3786b26c612fccde14c33ea90188579c2d09574797d5fba1c370e33aa1d41`

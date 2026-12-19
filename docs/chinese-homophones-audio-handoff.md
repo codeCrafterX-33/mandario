@@ -43,3 +43,8 @@ The final quiz uses the ready practice clips for zài, zuò, shū and sound cont
 - `entries/homophones-shu-03.mp3` · 看书 · Gemini batch 183 · `dab8a2f91d3680b82b7fba95351a50b5180eda04dc8b57ed2682e3fdc66972b6`
 - `entries/homophones-zhu-03.mp3` · 我住在北京 · Gemini batch 183 · `d520fb6624eda91641dae70fddb0bb802298cd04ef11b8ea7f61c67e8fac0d20`
 - `entries/homophones-zhu-04.mp3` · 祝你生日快乐 · Gemini batch 185 · `1fe8187df381903c810e882d097ffe3bf7114d3f8705ba10431d61b3b12912d9`
+
+## Verified Gemini batch publication
+
+- `entries/homophones-zuo-03.mp3` · 做饭 · reused Gemini recording from `course/elementary-1/063ed8a8721c512f653d18eb8375fd0658ee007dbd0314117a814a9d792565e1.mp3` · `063ed8a8721c512f653d18eb8375fd0658ee007dbd0314117a814a9d792565e1`
+- `entries/homophones-zhu-02.mp3` · 祝 · reused Gemini recording from `course/elementary-1/8e4de955d45eca18590552d53e90cedf0ee92385c18a233a8881ed6fc4331a81.mp3` · `8e4de955d45eca18590552d53e90cedf0ee92385c18a233a8881ed6fc4331a81`

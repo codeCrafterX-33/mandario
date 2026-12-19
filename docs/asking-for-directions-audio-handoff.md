@@ -51,3 +51,7 @@ The final quiz uses the ready practice clips for places, positions, distance and
 - `entries/directions-distance-04.mp3` · 离这里远吗 · Gemini batch 179 · `1fc53eb463841d87c1e3c2ce4782edc98439925240de3201ee185fac18fbfbd0`
 - `entries/directions-distance-05.mp3` · 要走多久 · Gemini batch 179 · `84b8a061b07b2e5ab4f4474c4e1edacab8ae4ee9926afc41b5568dbeaa5ceb16`
 - `entries/directions-transport-05.mp3` · 怎么去火车站 · Gemini batch 179 · `ccd7382b8159ff68777e1e2205f9fb62517886ad7ec8b4aae915888b36e11198`
+
+## Verified Gemini batch publication
+
+- `entries/directions-location-04.mp3` · 左边 · reused Gemini recording from `course/hsk-2/4d21a72eaba470f0db926a0c18b20af83224eb19c541add0fbb08e409cadc76b.mp3` · `4d21a72eaba470f0db926a0c18b20af83224eb19c541add0fbb08e409cadc76b`

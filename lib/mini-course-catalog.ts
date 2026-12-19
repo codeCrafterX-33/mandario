@@ -40,8 +40,8 @@ export const tonesCourse = {
   tip: "Move your finger along each pitch line as you speak. Then look away and try the same sound again.",
   review: "Try saying hello and ordering a cup of tea. Listen for the changes in your voice.",
   audioRoot: "/mini-courses/chinese-tones",
-  pendingEntries: ["level-rising-02", "level-rising-03", "level-rising-04", "level-rising-06", "low-01", "falling-02", "falling-03", "falling-04", "changes-02", "changes-03", "changes-05", "changes-06"],
-  pendingPractice: ["falling", "changes"],
+  pendingEntries: ["level-rising-02", "level-rising-04", "level-rising-06", "low-01", "falling-02", "falling-03", "falling-04", "changes-02", "changes-06"],
+  pendingPractice: ["falling"],
   chapters: chineseTones,
 };
 
@@ -152,7 +152,7 @@ export const askingForDirectionsCourse = {
   tip: "Think of a route from your home to a nearby shop. Try saying when to turn and how far to walk.",
   review: "Practise asking for the nearest metro station and giving directions back to your home.",
   audioRoot: "/mini-courses/asking-for-directions",
-  pendingEntries: ["directions-location-04", "directions-turns-05", "directions-transport-04"],
+  pendingEntries: ["directions-turns-05", "directions-transport-04"],
   chapters: askingForDirections,
 };
 
@@ -164,7 +164,7 @@ export const chineseRadicalsCourse = {
   tip: "Cover the English meaning and look at the character. Find the radical, then guess a broad category.",
   review: "Pick three characters in a lesson. Identify a shared radical and compare what the characters mean.",
   audioRoot: "/mini-courses/chinese-radicals",
-  pendingEntries: ["radical-people-04", "radical-water-03", "radical-water-04", "radical-mouth-04", "radical-animals-03", "radical-animals-04", "radical-heart-03", "radical-heart-04", "radical-wood-03", "radical-wood-04", "radical-speech-02", "radical-family-02", "radical-family-04"],
+  pendingEntries: ["radical-people-04", "radical-water-03", "radical-mouth-04", "radical-animals-03", "radical-animals-04", "radical-heart-03", "radical-heart-04", "radical-wood-03", "radical-wood-04", "radical-family-02"],
   chapters: chineseRadicals,
 };
 
@@ -176,7 +176,7 @@ export const coloursDescriptionsCourse = {
   tip: "Pick two objects you can see. Say their colours and compare their sizes.",
   review: "Describe something without naming it. Ask a friend to guess which object it is.",
   audioRoot: "/mini-courses/colours-and-descriptions",
-  pendingEntries: ["colours-basic-04", "colours-size-03"],
+  pendingEntries: ["colours-basic-04"],
 
   chapters: coloursDescriptions,
 };
@@ -225,7 +225,7 @@ export const chineseHomophonesCourse = {
   tip: "Compare 在 and 再 aloud. Then say each in a full sentence and notice what gives its meaning away.",
   review: "Write two short phrases that share one sound but have different meanings.",
   audioRoot: "/mini-courses/chinese-homophones",
-  pendingEntries: ["homophones-zai-04", "homophones-zuo-03", "homophones-zuo-04", "homophones-shu-04", "homophones-zhu-02"],
+  pendingEntries: ["homophones-zai-04", "homophones-zuo-04", "homophones-shu-04"],
   chapters: chineseHomophones,
 };
 

@@ -54,3 +54,9 @@ The final quiz uses the ready practice clips for people, water, heart and speech
 
 - `entries/radical-wood-02.mp3` · 林 · Gemini batch 182 · `a19d4aceabda872a8f014b4543410f9e7e03cbbae36596bbac30ae59bf8e2189`
 - `entries/radical-family-03.mp3` · 妹 · Gemini batch 183 · `70fe5d051da6d34d97d4900ce09e8ea62a7dd2ef9099f4c1466a2e9b14ac0063`
+
+## Verified Gemini batch publication
+
+- `entries/radical-water-04.mp3` · 洗 · reused Gemini recording from `course/elementary-1/a41550c1c5468c5cea62ff3e8ce08a72492431f8d8f6684504934ecce62d82f6.mp3` · `a41550c1c5468c5cea62ff3e8ce08a72492431f8d8f6684504934ecce62d82f6`
+- `entries/radical-speech-02.mp3` · 话 · reused Gemini recording from `course/elementary-1/44c742436755e64fcf273fa6326a21f5541ed5118d70326b33590214e0870adf.mp3` · `44c742436755e64fcf273fa6326a21f5541ed5118d70326b33590214e0870adf`
+- `entries/radical-family-04.mp3` · 姓 · reused Gemini recording from `course/elementary-1/55ca00fc82bd0ba3dff365c57abd52a20d5423174d8a60721fd091ac47d376cc.mp3` · `55ca00fc82bd0ba3dff365c57abd52a20d5423174d8a60721fd091ac47d376cc`
