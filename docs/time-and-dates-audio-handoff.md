@@ -22,7 +22,7 @@ After review, assemble each sequence in order with pauses, measure entry offsets
 | `entries/weekdays-05.mp3` | 星期天 | xīng qī tiān | Reuse Gemini from `tmp/listening/sentences/conversations-019-aligned-candidates-v2/122.mp3` |
 | `entries/weekdays-06.mp3` | 周末 | zhōu mò | [Reuse Gemini](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353290/mandario/course-audio/word-gemini-c9e27518fcde2da25cce2aa5.mp3) |
 | `weekdays-practice.mp3` | 昨天 | entries/weekdays-01.mp3 | Copy |
-| `weekdays-examples.mp3` | 昨天。今天。明天。星期一。星期天。周末。 | Chapter entries | Assemble |
+| `weekdays-examples.mp3` | 昨天。今天。明天。星期一。星期天。周末。星期。星期二。星期三。星期四。星期五。星期六。星期日。 | Chapter entries | Assemble |
 | `entries/calendar-01.mp3` | 年 | nián | [Reuse Gemini](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353279/mandario/course-audio/word-gemini-71315fdcc103a14a280a44a9.mp3) |
 | `entries/calendar-02.mp3` | 月 | yuè | [Reuse Gemini](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353279/mandario/course-audio/word-gemini-9d0c63232f1e8381fea3e6f2.mp3) |
 | `entries/calendar-03.mp3` | 号 | hào | [Reuse Gemini](https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353279/mandario/course-audio/word-gemini-89fa6c64b7aa89142fbe1eb1.mp3) |
@@ -44,3 +44,15 @@ After review, assemble each sequence in order with pauses, measure entry offsets
 | `entries/meetings-06.mp3` | 明天下午三点见 | míng tiān xià wǔ sān diǎn jiàn | Batch |
 | `meetings-practice.mp3` | 下午 | entries/meetings-03.mp3 | Copy |
 | `meetings-examples.mp3` | 上午。中午。下午。晚上。见面。明天下午三点见。 | Chapter entries | Assemble |
+
+## Expanded weekdays vocabulary
+
+| File | Script | Pinyin | Source or action |
+| --- | --- | --- | --- |
+| `entries/weekdays-07.mp3` | 星期 | xīng qī | https://res.cloudinary.com/dt4lwkxz4/video/upload/v1797353171/mandario/course-audio/hsk-1/word-gemini-90c8e169b2d268dcbbae115b.mp3 |
+| `entries/weekdays-08.mp3` | 星期二 | xīng qī èr | Batch |
+| `entries/weekdays-09.mp3` | 星期三 | xīng qī sān | Batch |
+| `entries/weekdays-10.mp3` | 星期四 | xīng qī sì | Batch |
+| `entries/weekdays-11.mp3` | 星期五 | xīng qī wǔ | Batch |
+| `entries/weekdays-12.mp3` | 星期六 | xīng qī liù | Batch |
+| `entries/weekdays-13.mp3` | 星期日 | xīng qī rì | Batch |

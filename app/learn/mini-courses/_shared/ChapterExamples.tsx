@@ -27,7 +27,7 @@ export function ChapterExamples({ chapterId, examples, audio, tones }: {
         {examples.map(([meaning, hanzi, pinyin], index) => (
           <div key={hanzi} data-phrase={hanzi.length > 2 || undefined} aria-current={current === index ? "true" : undefined}
             className="rounded-t-lg border-b border-ink/15 p-2 aria-[current=true]:border-vermilion-500 aria-[current=true]:bg-vermilion-100">
-            <dt className="text-sm">{meaning}</dt>
+            <dt data-english-gloss className="text-sm">{meaning}</dt>
             <dd>
               {tones && <span className="mt-2 flex gap-1" aria-hidden="true">
                 {pitchPaths(pinyin).map(({ path, color }, i) => (

@@ -29,3 +29,13 @@ test("all Hanzi options in chapter practice and final quizzes have English meani
     }
   }
 });
+
+
+test("terms in every chapter explanation have a meaning or a labelled example", async () => {
+  const { quizEnglish } = await import("../lib/mini-course-quiz-english");
+  for (const course of miniCourses) for (const chapter of course.chapters) {
+    for (const word of chapter.guide.flatMap(line => line.match(/\p{Script=Han}+/gu) ?? [])) {
+      assert.ok(quizEnglish(word) || chapter.examples.some(([, text]) => text === word), `${course.id}: ${word}`);
+    }
+  }
+});

@@ -120,6 +120,19 @@ const reading: Record<string, string[]> = {
     "family-introductions|Which sentence introduces a friend?|这是我的朋友。|这是我妈妈。|这是我爷爷。|朋友 means friend.",
     "family-introductions|Which phrase means my older sister?|我姐姐|我妹妹|我哥哥|Use 我 before a close family relationship. 姐姐 means older sister.",
   ],
+  "asking-for-directions": [
+    "directions-places|How do you ask where the hospital is?|医院在哪里？|银行在哪里？|附近有银行吗？|医院 names the hospital, and 在哪里 asks where it is.",
+    "directions-places|Which question asks whether a bank is nearby?|附近有银行吗？|医院在哪里？|怎么去火车站？|附近 means nearby and 银行 is a bank.",
+    "directions-location|银行在医院对面。 Where is the bank?|Across from the hospital|Beside the hospital|Inside the hospital|对面 means across from the reference point.",
+    "directions-location|Which expression means to the left of the bank?|银行左边|银行右边|银行对面|左边 indicates the left side.",
+    "directions-turns|Which instruction says keep going straight?|一直走|往左拐|往右拐|一直 means continuing without changing direction.",
+    "directions-turns|到路口往右拐。 What should you do first?|Reach the intersection|Turn left|Turn right immediately|到路口 gives the first action, then 往右拐 gives the turn.",
+    "directions-distance|Which word tells you that a destination is nearby?|近|远|公里|近 means near, and 远 means far.",
+    "directions-distance|The walk takes ten minutes. Which reply fits?|十分钟|十公里|十点|分钟 measures duration. 公里 measures distance.",
+    "directions-transport|How do you ask how to get to the railway station?|怎么去火车站？|银行在哪里？|要走多久？|怎么去 asks how to get to a destination.",
+    "directions-transport|Which phrase suggests taking a taxi?|坐出租车|坐地铁|一直走|出租车 means taxi and 坐 can mean take a vehicle.",
+    "directions-transport|Which phrase gives the airport as your destination?|到机场|到医院|到银行|机场 means airport, and 到 indicates the destination.",
+  ],
 };
 const listening: Record<string, string[]> = {
   "chinese-numbers": ["digits", "tens", "hundreds", "thousands"],
@@ -131,6 +144,7 @@ const listening: Record<string, string[]> = {
   "ordering-food": ["food-menu", "food-drinks", "food-taste", "food-bill"],
   "chinese-sentence-structure": ["sentence-predicates", "sentence-time", "sentence-place", "sentence-question-words"],
   "family-and-relationships": ["family-household", "family-siblings", "family-grandparents", "family-introductions"],
+  "asking-for-directions": ["directions-places", "directions-location", "directions-distance", "directions-transport"],
 };
 
 export function miniCourseQuiz(courseId: string) {

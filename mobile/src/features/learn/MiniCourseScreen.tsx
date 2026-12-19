@@ -1,4 +1,4 @@
-import { quizEnglish } from "../../../../lib/mini-course-quiz-english";
+import { guideVocabulary, quizEnglish } from "../../../../lib/mini-course-quiz-english";
 import { useMiniCourseQuiz } from "../../../../lib/use-mini-course-quiz";
 import { quizHistory } from "../../../../lib/mini-course-quiz-history";
 import { useRef, useState } from "react";
@@ -33,6 +33,7 @@ export function MiniCourseScreen({ course }: { course: MiniCourse }) {
   const activities = [...chapters, { id: "final-quiz", title: "Final Quiz" }];
   const index = Math.max(0, activities.findIndex(({ id }) => id === selected));
   const { userId, getToken } = useMandarioAuth();
+  const [showEnglish, setShowEnglish] = useState(true);
   const [pinyin, setPinyin] = useState(true);
   const queryClient = useQueryClient();
   const { queryKey, progress } = useMiniCourseProgress();
@@ -75,20 +76,23 @@ export function MiniCourseScreen({ course }: { course: MiniCourse }) {
         <Pressable accessibilityRole="switch" accessibilityLabel="Pinyin" accessibilityState={{ checked: pinyin }} style={styles.button} onPress={() => setPinyin(!pinyin)}>
           <Text style={styles.buttonLabel}>Pinyin: {pinyin ? "On" : "Off"}</Text>
         </Pressable>
+        <Pressable accessibilityRole="switch" accessibilityLabel="English meanings" accessibilityState={{ checked: showEnglish }} style={styles.button} onPress={() => setShowEnglish(value => !value)}>
+          <Text style={styles.buttonLabel}>English: {showEnglish ? "On" : "Off"}</Text>
+        </Pressable>
         {mastered && <CourseMasteryStamp title={title} />}
         <LaoshiMessage celebrate={mastered && earnedHere === userId}
           message={mastered ? `Well done! ${course.review}` : course.tip} />
         <LessonActivitySelector chapterMode steps={activities} currentIndex={index} stamps={mastered ? [...stamps, "final-quiz"] : stamps} onSelect={select} />
         {chapters.map((chapter, i) => (
           <View key={chapter.id} style={i === index ? styles.panel : styles.hidden}>
-            <Chapter key={userId} course={course} chapter={chapter} pinyin={pinyin} earned={stamps.includes(chapter.id)}
+            <Chapter key={userId} course={course} chapter={chapter} pinyin={pinyin} showEnglish={showEnglish} earned={stamps.includes(chapter.id)}
               canSave={Boolean(progress.data)} collect={(answers) => collect(chapter.id, answers)} audio={audio} />
             <Control label={`Next · ${activities[i + 1].title}`} onPress={() => select(activities[i + 1].id)} />
           </View>
         ))}
         <View style={index === chapters.length ? styles.panel : styles.hidden}>
           <FinalQuiz key={userId} courseId={courseId} userId={userId} getToken={getToken}
-            unlocked={unlocked} saved={saved} pinyin={pinyin} audio={audio} select={select}
+            unlocked={unlocked} saved={saved} pinyin={pinyin} showEnglish={showEnglish} audio={audio} select={select}
             onSave={(steps, passed) => {
               if (passed && !mastered) setEarnedHere(userId);
               saveProgress(steps);
@@ -100,19 +104,19 @@ export function MiniCourseScreen({ course }: { course: MiniCourse }) {
   );
 }
 
-function FinalQuiz({ courseId, userId, getToken, unlocked, saved, pinyin, audio, select, onSave }: {
+function FinalQuiz({ courseId, userId, getToken, unlocked, saved, pinyin, showEnglish, audio, select, onSave }: {
   courseId: string;
   userId: string | null;
   getToken: ReturnType<typeof useMandarioAuth>["getToken"];
   unlocked: boolean;
   saved: string[];
   pinyin: boolean;
+  showEnglish: boolean;
   audio: ReturnType<typeof useMandarioAudio>;
   select: (id: string) => void;
   onSave: (steps: string[], passed: boolean) => void;
 }) {
   const [audioError, setAudioError] = useState(false);
-  const [showEnglish, setShowEnglish] = useState(false);
   const quiz = useMiniCourseQuiz(async payload => apiFetch("/api/learn/progress", {
     method: "POST",
     token: await getToken(),
@@ -134,14 +138,13 @@ function FinalQuiz({ courseId, userId, getToken, unlocked, saved, pinyin, audio,
         {result.review.map(item => <View key={item.id} style={styles.practice}>
           <CourseRubyText text={attempt?.questions.find(q => q.id === item.id)?.prompt ?? ""} style={styles.subheading} showPinyin={pinyin} readingSize={11} />
           <CourseRubyText text={`Correct answer · ${item.answer}`} style={styles.body} showPinyin={pinyin} readingSize={11} />
-          {quizEnglish(item.answer) && <Text style={styles.body}>{quizEnglish(item.answer)}</Text>}
+          {showEnglish && quizEnglish(item.answer) && <Text style={styles.body}>{quizEnglish(item.answer)}</Text>}
           {item.feedback && <Text style={styles.body}>{item.feedback}</Text>}
           <Control label={`Review ${item.title}`} onPress={() => select(item.chapter)} />
         </View>)}
         <Control label="Try again" disabled={busy} onPress={() => void quiz.run(false)} />
       </> : question ? <>
         <Text style={styles.body} accessibilityLiveRegion="polite">Question {quiz.index + 1} of 15 · {quiz.count} answered</Text>
-        <Pressable accessibilityRole="switch" accessibilityLabel="English meanings" accessibilityState={{ checked: showEnglish }} style={styles.button} onPress={() => setShowEnglish(value => !value)}><Text style={styles.buttonLabel}>English: {showEnglish ? "On" : "Off"}</Text></Pressable>
         <CourseRubyText text={question.prompt} style={styles.subheading} showPinyin={pinyin} readingSize={11} />
         {question.audio && <Control label="Hear the question" onPress={() => {
           setAudioError(false);
@@ -172,10 +175,11 @@ function FinalQuiz({ courseId, userId, getToken, unlocked, saved, pinyin, audio,
   </>;
 }
 
-function Chapter({ course, chapter, pinyin, earned, canSave, collect, audio }: {
+function Chapter({ course, chapter, pinyin, showEnglish, earned, canSave, collect, audio }: {
   course: MiniCourse;
   chapter: MiniChapter;
   pinyin: boolean;
+  showEnglish: boolean;
   earned: boolean;
   canSave: boolean;
   collect: (answers: string[]) => Promise<void>;
@@ -187,7 +191,8 @@ function Chapter({ course, chapter, pinyin, earned, canSave, collect, audio }: {
   const [save, setSave] = useState<"idle" | "saving" | "error">("idle");
   const [transcripts, setTranscripts] = useState<Record<number, boolean>>({});
   const [audioError, setAudioError] = useState(false);
-  const [showEnglish, setShowEnglish] = useState(true);
+  const [showVocabulary, setShowVocabulary] = useState(false);
+  const vocabulary = guideVocabulary(chapter.guide, chapter.examples);
   const [currentExample, setCurrentExample] = useState(-1);
   const [speed, setSpeed] = useState(1);
   const clips = chapterAudio(course, chapter);
@@ -218,13 +223,22 @@ function Chapter({ course, chapter, pinyin, earned, canSave, collect, audio }: {
     <>
       <Text style={styles.heading} accessibilityRole="header">{chapter.title}</Text>
       {chapter.guide.map((line, i) => <CourseRubyText key={line} prefix={`${i + 1}.`} text={line} showPinyin={pinyin} style={styles.body} readingSize={11} />)}
+      {vocabulary.length > 0 && <>
+        <Pressable accessibilityRole="button" accessibilityState={{ expanded: showVocabulary }} style={styles.button} onPress={() => setShowVocabulary(value => !value)}>
+          <Text style={styles.buttonLabel}>{showVocabulary ? "Hide key words and meanings" : `Key words and meanings (${vocabulary.length})`}</Text>
+        </Pressable>
+        {showVocabulary && vocabulary.map(({ word, meaning }) => <View key={word} style={styles.practice}>
+          <CourseRubyText text={word} showPinyin={pinyin} style={styles.subheading} readingSize={11} />
+          {showEnglish && <Text style={styles.body}>{meaning}</Text>}
+        </View>)}
+      </>}
       <Text style={styles.subheading} accessibilityRole="header">Read and listen</Text>
       {!clips.entries.some(Boolean) && <Text style={styles.body}>Recordings are coming soon. For now, use the written prompts in Practice.</Text>}
       <View style={styles.options}>
         {chapter.examples.map(([meaning, hanzi, reading], i) => (
           <Pressable key={hanzi} disabled={!clips.entries[i]} accessibilityRole={clips.entries[i] ? "button" : "text"} accessibilityLabel={clips.entries[i] ? `Hear ${hanzi}` : undefined} style={[styles.example, audio.isPlaying && currentExample === i && styles.highlight]}
             onPress={() => playClip(clips.entries[i], hanzi)}>
-            <Text style={styles.body}>{meaning}</Text>
+            {showEnglish && <Text style={styles.body}>{meaning}</Text>}
             {course.id === "chinese-tones" && <View style={styles.options}>
               {pitchPaths(reading).map(({ path, color }, index) => (
                 <Svg key={index} width={44} height={24} viewBox="0 0 44 24">
@@ -250,7 +264,6 @@ function Chapter({ course, chapter, pinyin, earned, canSave, collect, audio }: {
       </>}
       {audioError && <Text accessibilityRole="alert" style={styles.body}>Audio couldn’t load. Try again.</Text>}
       <Text style={styles.subheading} accessibilityRole="header">Practice</Text>
-      {chapter.questions.some(q => q.options.some(quizEnglish)) && <Pressable accessibilityRole="switch" accessibilityLabel="English meanings" accessibilityState={{ checked: showEnglish }} style={styles.button} onPress={() => setShowEnglish(value => !value)}><Text style={styles.buttonLabel}>English: {showEnglish ? "On" : "Off"}</Text></Pressable>}
       {chapter.questions.map((question, i) => (
         <View key={question.prompt} style={styles.practice}>
           <CourseRubyText text={question.prompt} showPinyin={pinyin} style={styles.subheading} readingSize={11} />
@@ -270,7 +283,7 @@ function Chapter({ course, chapter, pinyin, earned, canSave, collect, audio }: {
                   setChecked({ ...checked, [i]: false });
                 }}>
                 <CourseRubyText text={option} showPinyin={pinyin} style={styles.buttonLabel} readingSize={11} />
-                {(showEnglish || (checked[i] && answers[i] === question.answer)) && quizEnglish(option) && <Text style={styles.body}>{quizEnglish(option)}</Text>}
+                {showEnglish && quizEnglish(option) && <Text style={styles.body}>{quizEnglish(option)}</Text>}
               </Pressable>
             ))}
           </View>

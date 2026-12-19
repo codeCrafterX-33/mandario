@@ -2,51 +2,331 @@
   {
     "id": "clock",
     "title": "Tell the time",
-    "guide": ["Ask 几点 to find out the time. Put the hour before 点. For two o’clock, say 两点.", "Add the minutes after 点. 八点十分 means 8:10. For half past, add 半. Use 分钟 for a length of time, as in 十分钟."],
-    "examples": [["O’clock","点","diǎn"],["What time?","几点","jǐ diǎn"],["2:30","两点半","liǎng diǎn bàn"],["8:10","八点十分","bā diǎn shí fēn"],["Minute (duration)","分钟","fēn zhōng"]],
+    "guide": [
+      "Ask 几点 to find out the time. Put the hour before 点. For two o’clock, say 两点.",
+      "Add the minutes after 点. 八点十分 means 8:10. For half past, add 半. Use 分钟 for a length of time, as in 十分钟."
+    ],
+    "examples": [
+      [
+        "O’clock",
+        "点",
+        "diǎn"
+      ],
+      [
+        "What time?",
+        "几点",
+        "jǐ diǎn"
+      ],
+      [
+        "2:30",
+        "两点半",
+        "liǎng diǎn bàn"
+      ],
+      [
+        "8:10",
+        "八点十分",
+        "bā diǎn shí fēn"
+      ],
+      [
+        "Minute (duration)",
+        "分钟",
+        "fēn zhōng"
+      ]
+    ],
     "questions": [
-      {"prompt":"Which time is half past eight?","options":["八点十分","两点半","八点半"],"answer":"八点半","feedback":"八点 gives the hour. 半 adds half an hour."},
-      {"prompt":"Listen. What time did you hear?","clip":"两点半","options":["2:10","2:30","8:30"],"answer":"2:30","feedback":"两点 means two o’clock. 半 adds thirty minutes."}
+      {
+        "prompt": "Which time is half past eight?",
+        "options": [
+          "八点十分",
+          "两点半",
+          "八点半"
+        ],
+        "answer": "八点半",
+        "feedback": "八点 gives the hour. 半 adds half an hour."
+      },
+      {
+        "prompt": "Listen. What time did you hear?",
+        "clip": "两点半",
+        "options": [
+          "2:10",
+          "2:30",
+          "8:30"
+        ],
+        "answer": "2:30",
+        "feedback": "两点 means two o’clock. 半 adds thirty minutes."
+      }
     ]
   },
   {
     "id": "weekdays",
     "title": "Name the day",
-    "guide": ["Start with 今天, today. Move back one day for 昨天 or forward one day for 明天.", "After 星期, count from 一 for Monday through 六 for Saturday. Sunday is 星期天 or 星期日. 周末 means the weekend."],
-    "examples": [["Yesterday","昨天","zuó tiān"],["Today","今天","jīn tiān"],["Tomorrow","明天","míng tiān"],["Monday","星期一","xīng qī yī"],["Sunday","星期天","xīng qī tiān"],["Weekend","周末","zhōu mò"]],
+    "guide": [
+      "Start with 今天 (today). Move back one day for 昨天 (yesterday) or forward one day for 明天 (tomorrow).",
+      "星期 means week. To name a weekday, add the number after 星期. 星期一 means Monday, and 星期六 means Saturday. Sunday is 星期天 or 星期日. 周末 means weekend."
+    ],
+    "examples": [
+      [
+        "Yesterday",
+        "昨天",
+        "zuó tiān"
+      ],
+      [
+        "Today",
+        "今天",
+        "jīn tiān"
+      ],
+      [
+        "Tomorrow",
+        "明天",
+        "míng tiān"
+      ],
+      [
+        "Monday",
+        "星期一",
+        "xīng qī yī"
+      ],
+      [
+        "Sunday",
+        "星期天",
+        "xīng qī tiān"
+      ],
+      [
+        "Weekend",
+        "周末",
+        "zhōu mò"
+      ],
+      [
+        "Week",
+        "星期",
+        "xīng qī"
+      ],
+      [
+        "Tuesday",
+        "星期二",
+        "xīng qī èr"
+      ],
+      [
+        "Wednesday",
+        "星期三",
+        "xīng qī sān"
+      ],
+      [
+        "Thursday",
+        "星期四",
+        "xīng qī sì"
+      ],
+      [
+        "Friday",
+        "星期五",
+        "xīng qī wǔ"
+      ],
+      [
+        "Saturday",
+        "星期六",
+        "xīng qī liù"
+      ],
+      [
+        "Sunday (alternative)",
+        "星期日",
+        "xīng qī rì"
+      ]
+    ],
     "questions": [
-      {"prompt":"Today is Thursday. What day is 明天?","options":["星期三","星期五","星期六"],"answer":"星期五","feedback":"明天 is tomorrow. The day after Thursday is Friday, 星期五."},
-      {"prompt":"Listen. Which day did you hear?","clip":"昨天","options":["Tomorrow","Today","Yesterday"],"answer":"Yesterday","feedback":"昨天 is the day before today."}
+      {
+        "prompt": "Today is Thursday. What day is 明天?",
+        "options": [
+          "星期三",
+          "星期五",
+          "星期六"
+        ],
+        "answer": "星期五",
+        "feedback": "明天 is tomorrow. The day after Thursday is Friday, 星期五."
+      },
+      {
+        "prompt": "Listen. Which day did you hear?",
+        "clip": "昨天",
+        "options": [
+          "Tomorrow",
+          "Today",
+          "Yesterday"
+        ],
+        "answer": "Yesterday",
+        "feedback": "昨天 is the day before today."
+      }
     ]
   },
   {
     "id": "calendar",
     "title": "Read a calendar date",
-    "guide": ["Say the year, month and day in that order. Read a year one digit at a time. For 2026, say 二零二六年.", "Put the month number before 月. Follow it with the day and 号 in conversation. Dates on calendars often end in 日 instead."],
-    "examples": [["Year","年","nián"],["Month","月","yuè"],["Day of the month (spoken)","号","hào"],["Day of the month (formal)","日","rì"],["February 12","二月十二日","èr yuè shí èr rì"]],
+    "guide": [
+      "Say the year, month and day in that order. Read a year one digit at a time. For 2026, say 二零二六年.",
+      "Put the month number before 月. Follow it with the day and 号 in conversation. Dates on calendars often end in 日 instead."
+    ],
+    "examples": [
+      [
+        "Year",
+        "年",
+        "nián"
+      ],
+      [
+        "Month",
+        "月",
+        "yuè"
+      ],
+      [
+        "Day of the month (spoken)",
+        "号",
+        "hào"
+      ],
+      [
+        "Day of the month (formal)",
+        "日",
+        "rì"
+      ],
+      [
+        "February 12",
+        "二月十二日",
+        "èr yuè shí èr rì"
+      ]
+    ],
     "questions": [
-      {"prompt":"Which date is May 3?","options":["三月五号","五月三号","五月十三号"],"answer":"五月三号","feedback":"五月 means May. 三号 is the third day of the month."},
-      {"prompt":"Listen. Which part of a date did you hear?","clip":"月","options":["Day","Year","Month"],"answer":"Month","feedback":"月 follows the month number, as in 五月."}
+      {
+        "prompt": "Which date is May 3?",
+        "options": [
+          "三月五号",
+          "五月三号",
+          "五月十三号"
+        ],
+        "answer": "五月三号",
+        "feedback": "五月 means May. 三号 is the third day of the month."
+      },
+      {
+        "prompt": "Listen. Which part of a date did you hear?",
+        "clip": "月",
+        "options": [
+          "Day",
+          "Year",
+          "Month"
+        ],
+        "answer": "Month",
+        "feedback": "月 follows the month number, as in 五月."
+      }
     ]
   },
   {
     "id": "birthdays",
     "title": "Talk about birthdays",
-    "guide": ["Ask 你的生日是几月几号？ to find out someone’s birthday. The first 几 asks for the month and the second asks for the day.", "Answer with just the date or start with 我的生日是. Try saying your own birthday, then wish a friend 生日快乐！"],
-    "examples": [["Birthday","生日","shēng rì"],["What date?","几月几号","jǐ yuè jǐ hào"],["May 3","五月三号","wǔ yuè sān hào"],["Happy birthday!","生日快乐","shēng rì kuài lè"]],
+    "guide": [
+      "Ask 你的生日是几月几号？ to find out someone’s birthday. The first 几 asks for the month and the second asks for the day.",
+      "Answer with just the date or start with 我的生日是. Try saying your own birthday, then wish a friend 生日快乐！"
+    ],
+    "examples": [
+      [
+        "Birthday",
+        "生日",
+        "shēng rì"
+      ],
+      [
+        "What date?",
+        "几月几号",
+        "jǐ yuè jǐ hào"
+      ],
+      [
+        "May 3",
+        "五月三号",
+        "wǔ yuè sān hào"
+      ],
+      [
+        "Happy birthday!",
+        "生日快乐",
+        "shēng rì kuài lè"
+      ]
+    ],
     "questions": [
-      {"prompt":"Which reply gives the date of your birthday?","options":["五月三号","下午三点","星期五"],"answer":"五月三号","feedback":"五月三号 gives both the month and the day. 星期五 only tells us the weekday."},
-      {"prompt":"Listen. What is the occasion?","clip":"生日","options":["A holiday","A meeting","A birthday"],"answer":"A birthday","feedback":"生日 means birthday. Add 快乐 to wish someone a happy birthday."}
+      {
+        "prompt": "Which reply gives the date of your birthday?",
+        "options": [
+          "五月三号",
+          "下午三点",
+          "星期五"
+        ],
+        "answer": "五月三号",
+        "feedback": "五月三号 gives both the month and the day. 星期五 only tells us the weekday."
+      },
+      {
+        "prompt": "Listen. What is the occasion?",
+        "clip": "生日",
+        "options": [
+          "A holiday",
+          "A meeting",
+          "A birthday"
+        ],
+        "answer": "A birthday",
+        "feedback": "生日 means birthday. Add 快乐 to wish someone a happy birthday."
+      }
     ]
   },
   {
     "id": "meetings",
     "title": "Arrange a meeting",
-    "guide": ["Ask 我们几点见面？ to agree on a time. Put the day before the part of the day, then give the hour. 明天下午三点 means tomorrow at 3 pm.", "Place the time before the action. Try 我们明天下午三点见面. To confirm, you can simply say 好，三点见！"],
-    "examples": [["Morning","上午","shàng wǔ"],["Noon","中午","zhōng wǔ"],["Afternoon","下午","xià wǔ"],["Evening","晚上","wǎn shang"],["Meet","见面","jiàn miàn"],["See you tomorrow at 3 pm","明天下午三点见","míng tiān xià wǔ sān diǎn jiàn"]],
+    "guide": [
+      "Ask 我们几点见面？ to agree on a time. Put the day before the part of the day, then give the hour. 明天下午三点 means tomorrow at 3 pm.",
+      "Place the time before the action. Try 我们明天下午三点见面. To confirm, you can simply say 好，三点见！"
+    ],
+    "examples": [
+      [
+        "Morning",
+        "上午",
+        "shàng wǔ"
+      ],
+      [
+        "Noon",
+        "中午",
+        "zhōng wǔ"
+      ],
+      [
+        "Afternoon",
+        "下午",
+        "xià wǔ"
+      ],
+      [
+        "Evening",
+        "晚上",
+        "wǎn shang"
+      ],
+      [
+        "Meet",
+        "见面",
+        "jiàn miàn"
+      ],
+      [
+        "See you tomorrow at 3 pm",
+        "明天下午三点见",
+        "míng tiān xià wǔ sān diǎn jiàn"
+      ]
+    ],
     "questions": [
-      {"prompt":"Which message confirms tomorrow at 3 pm?","options":["今天下午三点见","明天上午三点见","明天下午三点见"],"answer":"明天下午三点见","feedback":"明天 sets the day, 下午 tells you it is after noon and 三点 gives the hour."},
-      {"prompt":"Listen. When should you meet?","clip":"下午","options":["Morning","Afternoon","Evening"],"answer":"Afternoon","feedback":"下午 means afternoon. 上午 means morning."}
+      {
+        "prompt": "Which message confirms tomorrow at 3 pm?",
+        "options": [
+          "今天下午三点见",
+          "明天上午三点见",
+          "明天下午三点见"
+        ],
+        "answer": "明天下午三点见",
+        "feedback": "明天 sets the day, 下午 tells you it is after noon and 三点 gives the hour."
+      },
+      {
+        "prompt": "Listen. When should you meet?",
+        "clip": "下午",
+        "options": [
+          "Morning",
+          "Afternoon",
+          "Evening"
+        ],
+        "answer": "Afternoon",
+        "feedback": "下午 means afternoon. 上午 means morning."
+      }
     ]
   }
 ]

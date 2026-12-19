@@ -19,12 +19,12 @@ The shared catalog groups mini-courses by learner goal on desktop web, mobile we
 Keep chapter stamps and their progress count. Collect every chapter stamp to unlock the Final Quiz. A score of at least 12 of 15 (80%) earns the named course mastery stamp. Learners who completed chapters before the quiz was added keep those stamps and can open the quiz immediately.
 
 - Give every course 15 questions, including recording-based listening and course-specific reading and application. Map every question to a chapter for review.
-- Provide authored English meanings for every Hanzi answer choice, including distractors. Chapter practice shows English by default. The final quiz offers an English switch and displays translations in corrections. Keep the pinyin switch independent.
+- Provide authored English meanings for every Hanzi answer choice, including distractors. A single English switch at the top defaults on and controls meanings across examples, practice and the final quiz. Keep the pinyin switch independent. Define newly introduced terms explicitly and provide a glossary for explanation-only vocabulary.
 - Shuffle question and answer order on each attempt. Allow unlimited retries. Show corrections and chapter links after submission.
 - Check unlock eligibility and score on the server. Save each attempt, best score and passing status in the signed-in learner’s database progress.
 - Show the course stamp on the completion screen and on the course card in Learn and Mini-courses. Celebrate a first pass and respect reduced motion.
 - Verify quiz locking, failed saves, pass and fail, retries, repeat visits and account switches on web and Expo.
-- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The nine existing final quizzes reuse 36 recordings and require no additional clips.
+- Reuse verified Gemini audio whenever the script fits. Queue missing or rejected listening clips in the latest main-lesson batch. The ten existing final quizzes reuse 40 recordings and require no additional clips.
 | Final quiz | Reused listening clips |
 | --- | --- |
 | Chinese Numbers | Chapter practice clips for digits, tens, hundreds and thousands |
@@ -36,6 +36,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 | Ordering Food | Chapter practice clips for 菜单、咖啡、辣 and 现金 |
 | Chinese Sentence Structure | Chapter practice clips for 是、明天、在 and 什么 |
 | Family and Relationships | Chapter practice clips for 爸爸、妹妹、奶奶 and 朋友 |
+| Asking for Directions | Chapter practice clips for 医院、右边、公里 and 出租车 |
 
 
 ## First eight courses
@@ -45,7 +46,7 @@ Keep chapter stamps and their progress count. Collect every chapter stamp to unl
 | 1 | Chinese Numbers | 5 | Count, handle missing places and use prices and dates | Built locally. 40 Gemini targets present. Signed-in release checks pending. |
 | 2 | Chinese Tones | 6 | Pronounce the four tones and the neutral tone, hear the differences and recognise tone changes in speech | Built locally. [44 audio targets](../chinese-tones-audio-handoff.md) awaiting verified playback. |
 | 3 | Mastering Pinyin | 8 | Identify initials and finals, pronounce difficult sound contrasts and read whole words | Ready for local review. [62 of 64 targets](../mastering-pinyin-audio-handoff.md) available. 怕 is queued. Assemble the air chapter track after it arrives. |
-| 4 | Time and Dates | 5 | Tell time, name days and months, give birthdays and arrange a meeting | Built locally. [25 of 36 audio targets](../time-and-dates-audio-handoff.md) ready. Seven entries queued, four sequences awaiting those entries. |
+| 4 | Time and Dates | 5 | Tell time, name days and months, give birthdays and arrange a meeting | Built locally. [26 of 43 audio targets](../time-and-dates-audio-handoff.md) ready. Thirteen entries requested in the shared batches, including expanded weekday vocabulary. Four sequences await the outstanding entries. |
 | 5 | Measure Words | 6 | Choose 个、本、杯、张、件 and other common classifiers for everyday quantities | Built locally with a 15-question final quiz. [Audio handoff](../measure-words-audio-handoff.md) tracks 22 queued example clips. |
 | 6 | Money and Shopping | 5 | Ask prices, understand discounts, compare quantities, bargain and pay | Built locally with a 15-question final quiz. [Audio handoff](../money-and-shopping-audio-handoff.md). |
 | 7 | Ordering Food | 6 | Read a menu, order food and drinks, explain preferences and pay | Built locally with a 15-question final quiz. [Audio handoff](../ordering-food-audio-handoff.md). |
@@ -58,7 +59,7 @@ This list tracks the remaining recommendations and completed courses beyond the 
 | Course | Chapters | Learner goal |
 | --- | ---: | --- |
 | Family and Relationships | 5 | Built with its final quiz. Name relatives and introduce people in a photo. [Audio handoff](../family-and-relationships-audio-handoff.md). |
-| Asking for Directions | 5 | Ask about locations and distances, choose transport and follow directions. |
+| Asking for Directions | 5 | Built with its final quiz. Ask about locations, distances and transport. [Audio handoff](../asking-for-directions-audio-handoff.md). |
 | Chinese Radicals | 8 | Recognise characters by identifying familiar radicals and other components. |
 | Colours and Descriptions | 5 | Describe and compare objects by colour, size and shape. |
 | Everyday Chinese Expressions | 6 | Use natural phrases, reactions and conversational fillers in everyday exchanges. |
@@ -81,7 +82,7 @@ The chapter counts and build order for these seven proposals are still open.
 
 ## Teaching references by course
 
-Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the nine built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
+Before drafting or revising a chapter, open the sources below and record the sections actually consulted in the course notes. These are starting points for research, including for the ten built courses. Check vocabulary progression against Mandario’s existing *Developing Chinese – Elementary Comprehensive I* lessons. Write original explanations, examples, scripts, illustrations and questions. Keep textbook files and recordings out of the app. Use Gemini only for learner audio.
 
 Local PDFs live in `reference-assets/mini-courses/` and are ignored by Git. Use the linked sources to restore them on another machine.
 

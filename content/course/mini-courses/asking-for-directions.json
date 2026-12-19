@@ -1,0 +1,292 @@
+[
+  {
+    "id": "directions-places",
+    "title": "Find a place",
+    "guide": [
+      "Use 请问 to politely get someone's attention. Ask 地铁站在哪里？ to find the metro station.",
+      "Replace 地铁站 with your destination. 附近有银行吗？ asks whether there is a bank nearby."
+    ],
+    "examples": [
+      [
+        "Bank",
+        "银行",
+        "yín háng"
+      ],
+      [
+        "Hospital",
+        "医院",
+        "yī yuàn"
+      ],
+      [
+        "Nearby",
+        "附近",
+        "fù jìn"
+      ],
+      [
+        "Where is the metro station?",
+        "地铁站在哪里",
+        "dì tiě zhàn zài nǎ lǐ"
+      ],
+      [
+        "Is there a bank nearby?",
+        "附近有银行吗",
+        "fù jìn yǒu yín háng ma"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which question asks where the metro station is?",
+        "options": [
+          "地铁站在哪里？",
+          "医院在哪里？",
+          "附近有银行吗？"
+        ],
+        "answer": "地铁站在哪里？",
+        "feedback": "地铁站 is a metro station. 在哪里 asks where it is."
+      },
+      {
+        "prompt": "Listen. What place did you hear?",
+        "clip": "医院",
+        "options": [
+          "Bank",
+          "Hospital",
+          "School"
+        ],
+        "answer": "Hospital",
+        "feedback": "医院 means hospital."
+      }
+    ]
+  },
+  {
+    "id": "directions-location",
+    "title": "Describe where things are",
+    "guide": [
+      "Use 在 with a place or a relative position. 学校在医院旁边 means the school is beside the hospital.",
+      "对面 means across from something, and 右边 means to the right. Name the reference point first when you say 医院对面."
+    ],
+    "examples": [
+      [
+        "To the right",
+        "右边",
+        "yòu biān"
+      ],
+      [
+        "Beside",
+        "旁边",
+        "páng biān"
+      ],
+      [
+        "Across from",
+        "对面",
+        "duì miàn"
+      ],
+      [
+        "To the left",
+        "左边",
+        "zuǒ biān"
+      ],
+      [
+        "The school is beside the hospital",
+        "学校在医院旁边",
+        "xué xiào zài yī yuàn páng biān"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase means across from the hospital?",
+        "options": [
+          "医院对面",
+          "医院旁边",
+          "医院右边"
+        ],
+        "answer": "医院对面",
+        "feedback": "对面 is across from the reference point."
+      },
+      {
+        "prompt": "Listen. Which position did you hear?",
+        "clip": "右边",
+        "options": [
+          "To the left",
+          "To the right",
+          "Across from"
+        ],
+        "answer": "To the right",
+        "feedback": "右边 is to the right."
+      }
+    ]
+  },
+  {
+    "id": "directions-turns",
+    "title": "Follow turns and routes",
+    "guide": [
+      "Say 一直走 to tell someone to keep going straight. 到路口 means to reach the intersection.",
+      "Use 往左拐 or 往右拐 to tell someone which way to turn. In 到路口往右拐, reach the intersection first, then turn right."
+    ],
+    "examples": [
+      [
+        "Walk or go",
+        "走",
+        "zǒu"
+      ],
+      [
+        "Keep going straight",
+        "一直走",
+        "yì zhí zǒu"
+      ],
+      [
+        "Turn left",
+        "往左拐",
+        "wǎng zuǒ guǎi"
+      ],
+      [
+        "Turn right",
+        "往右拐",
+        "wǎng yòu guǎi"
+      ],
+      [
+        "Turn right at the intersection",
+        "到路口往右拐",
+        "dào lù kǒu wǎng yòu guǎi"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which instruction tells you to turn left?",
+        "options": [
+          "往左拐",
+          "往右拐",
+          "一直走"
+        ],
+        "answer": "往左拐",
+        "feedback": "左 indicates left."
+      },
+      {
+        "prompt": "Listen. Which action did you hear?",
+        "clip": "走",
+        "options": [
+          "Sit",
+          "Walk",
+          "Wait"
+        ],
+        "answer": "Walk",
+        "feedback": "走 means walk or go."
+      }
+    ]
+  },
+  {
+    "id": "directions-distance",
+    "title": "Ask how far",
+    "guide": [
+      "Ask 离这里远吗？ to find out if a destination is far from here. Use 远 for far and 近 for near.",
+      "Ask 要走多久？ to find out how long it takes to walk. 十分钟 gives a duration of ten minutes. 公里 measures distance."
+    ],
+    "examples": [
+      [
+        "Far",
+        "远",
+        "yuǎn"
+      ],
+      [
+        "Near",
+        "近",
+        "jìn"
+      ],
+      [
+        "Kilometre",
+        "公里",
+        "gōng lǐ"
+      ],
+      [
+        "Is it far from here?",
+        "离这里远吗",
+        "lí zhè lǐ yuǎn ma"
+      ],
+      [
+        "How long does it take to walk?",
+        "要走多久",
+        "yào zǒu duō jiǔ"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which question asks how long the walk takes?",
+        "options": [
+          "要走多久？",
+          "离这里远吗？",
+          "医院在哪里？"
+        ],
+        "answer": "要走多久？",
+        "feedback": "多久 asks for a duration."
+      },
+      {
+        "prompt": "Listen. Which measurement was mentioned?",
+        "clip": "公里",
+        "options": [
+          "Minutes",
+          "Kilometres",
+          "Hours"
+        ],
+        "answer": "Kilometres",
+        "feedback": "公里 measures distance."
+      }
+    ]
+  },
+  {
+    "id": "directions-transport",
+    "title": "Choose transport",
+    "guide": [
+      "Ask 怎么去火车站？ to find out how to get to the railway station. 坐地铁 means take the metro.",
+      "Use 到 for your destination, as in 到机场. Ask 可以坐地铁去吗？ to check whether you can get there by metro."
+    ],
+    "examples": [
+      [
+        "Metro",
+        "地铁",
+        "dì tiě"
+      ],
+      [
+        "Taxi",
+        "出租车",
+        "chū zū chē"
+      ],
+      [
+        "Railway station",
+        "火车站",
+        "huǒ chē zhàn"
+      ],
+      [
+        "Take the metro",
+        "坐地铁",
+        "zuò dì tiě"
+      ],
+      [
+        "How do I get to the railway station?",
+        "怎么去火车站",
+        "zěn me qù huǒ chē zhàn"
+      ]
+    ],
+    "questions": [
+      {
+        "prompt": "Which phrase means take the metro?",
+        "options": [
+          "坐地铁",
+          "坐出租车",
+          "去火车站"
+        ],
+        "answer": "坐地铁",
+        "feedback": "坐 names the transport action and 地铁 means metro."
+      },
+      {
+        "prompt": "Listen. Which transport did you hear?",
+        "clip": "出租车",
+        "options": [
+          "Metro",
+          "Taxi",
+          "Train"
+        ],
+        "answer": "Taxi",
+        "feedback": "出租车 means taxi."
+      }
+    ]
+  }
+]

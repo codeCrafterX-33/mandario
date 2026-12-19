@@ -744,3 +744,7 @@
 @media (prefers-reduced-motion: reduce) {
   .lib-grid .lib-book-cover { transition: none; }
 }
+
+[data-english="off"] [data-english-gloss] {
+  display: none;
+}

@@ -1,3 +1,4 @@
+import askingForDirections from "../content/course/mini-courses/asking-for-directions.json";
 import familyRelationships from "../content/course/mini-courses/family-and-relationships.json";
 import sentenceStructure from "../content/course/mini-courses/chinese-sentence-structure.json";
 import orderingFood from "../content/course/mini-courses/ordering-food.json";
@@ -51,7 +52,7 @@ export const timeAndDatesCourse = {
   review: "Try inviting a friend to meet this weekend. Give the day, time of day and hour in that order.",
   audioRoot: "/mini-courses/time-and-dates",
   pendingEntries: [
-    "clock-02", "clock-04", "weekdays-04",
+    "clock-02", "clock-04", "weekdays-04", "weekdays-08", "weekdays-09", "weekdays-10", "weekdays-11", "weekdays-12", "weekdays-13",
     "birthdays-02", "birthdays-03", "birthdays-04", "meetings-06",
   ],
   chapters: timeAndDates,
@@ -199,7 +200,32 @@ export const familyRelationshipsCourse = {
   chapters: familyRelationships,
 };
 
-export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse] as const;
+export const askingForDirectionsCourse = {
+  id: "asking-for-directions",
+  title: "Asking for Directions",
+  description: "Find destinations, follow route instructions and choose transport.",
+  intro: "Ask where you need to go, follow a route and check how far it is in Mandarin.",
+  tip: "Think of a route from your home to a nearby shop. Try saying when to turn and how far to walk.",
+  review: "Practise asking for the nearest metro station and giving directions back to your home.",
+  audioRoot: "/mini-courses/asking-for-directions",
+  pendingEntries: [
+    "directions-places-04",
+    "directions-places-05",
+    "directions-location-04",
+    "directions-location-05",
+    "directions-turns-02",
+    "directions-turns-03",
+    "directions-turns-04",
+    "directions-turns-05",
+    "directions-distance-04",
+    "directions-distance-05",
+    "directions-transport-04",
+    "directions-transport-05"
+  ],
+  chapters: askingForDirections,
+};
+
+export const miniCourses = [numbersCourse, tonesCourse, pinyinCourse, timeAndDatesCourse, measureWordsCourse, moneyAndShoppingCourse, orderingFoodCourse, sentenceStructureCourse, familyRelationshipsCourse, askingForDirectionsCourse] as const;
 export type MiniCourse = (typeof miniCourses)[number];
 export type MiniChapter = MiniCourse["chapters"][number];
 

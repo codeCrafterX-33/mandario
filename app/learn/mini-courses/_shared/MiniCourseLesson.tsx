@@ -1,3 +1,4 @@
+import { guideVocabulary } from "@/lib/mini-course-quiz-english";
 import { FinalQuiz } from "./FinalQuiz";
 import { ChapterTabs } from "./ChapterTabs";
 import Link from "next/link";
@@ -34,6 +35,7 @@ export async function MiniCourseLesson({ course }: { course: MiniCourse }) {
 
             <ChapterTabs chapters={[...chapters.map((chapter, index) => {
               const audio = chapterAudio(course, chapter);
+              const vocabulary = guideVocabulary(chapter.guide, chapter.examples);
               return {
                 id: chapter.id,
                 title: chapter.title,
@@ -44,6 +46,14 @@ export async function MiniCourseLesson({ course }: { course: MiniCourse }) {
                       {chapter.guide.map((paragraph) => <li key={paragraph}><RubyText text={paragraph} /></li>)}
                     </ol>
 
+                    {vocabulary.length > 0 && <details className="mt-4 text-sm">
+                      <summary className="cursor-pointer font-semibold min-h-11 flex items-center">Key words and meanings ({vocabulary.length})</summary>
+                      <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 mt-2">
+                        {vocabulary.map(({ word, meaning }) => <div key={word} className="border-b border-ink/15 pb-2">
+                          <dt><RubyText text={word} /></dt><dd className="text-ink/75">{meaning}</dd>
+                        </div>)}
+                      </dl>
+                    </details>}
                     <ChapterExamples audio={audio} tones={courseId === "chinese-tones"} chapterId={chapter.id} examples={chapter.examples} />
 
                     <ChapterPractice practiceUrl={audio.practice} chapter={chapter} />
